@@ -230,7 +230,7 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 
 ## Current checkpoint
 
-**Active: radiprodil.** Extend Q05 with native GluN2B-defined NMDA charge, receptor stoichiometry, and matched rapid recruitment. [Prespecified comparison](radiprodil/pretest.md)
+**Active: radiprodil.** Extend Q05 with native GluN2B-defined NMDA charge, receptor stoichiometry, and matched rapid recruitment. [Prespecified comparison](radiprodil/pretest.md) · [Opening receptor and clinical contrast](radiprodil/first_comparison.md)
 
 **Safinamide.** Retain as a conditional ex vivo MAO-B and state-dependent release comparator. Defer pediatric WWOX priority. The intact rat hippocampus showed loss of evoked Glu and GABA. The putative drug contrast does not match local MAO-B activity and the sodium sign varies by preparation. Reopen for verified juvenile free drug and matched native recruitment and MAO-B activity. [Dossier and replay](safinamide/README.md)
 
