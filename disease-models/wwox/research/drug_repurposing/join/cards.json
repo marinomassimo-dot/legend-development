@@ -205,7 +205,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "4ffbb6493a20cd57",
+     "digest": "aa8743681b317dd3",
      "locators": 1081,
      "origin_id": "N-01",
      "papers": 56,
@@ -939,7 +939,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -1625,7 +1625,7 @@
     "route": "BENEFICIO_PRECOCE",
     "schema_version": 1
    },
-   "input_sha256": "b70952af2f571da2a654a01ce5e44c33367ac8a4adea9704243e9b31d496e213",
+   "input_sha256": "9ef8859d59a7e7295831ffc8be814858d0afee649e65f986bd2708f6d9403997",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -1654,7 +1654,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "4ffbb6493a20cd57",
+    "digest": "aa8743681b317dd3",
     "locators": 1081,
     "origin_id": "N-01",
     "papers": 56,
@@ -2388,7 +2388,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -5504,7 +5504,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "6025b2ce0187758b",
+     "digest": "9eca8f4f86767514",
      "locators": 1639,
      "origin_id": "N-05",
      "papers": 90,
@@ -6415,7 +6415,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -7677,7 +7677,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "8f9d7c67f3bf150e109577e409d41795079fdce97eea5345641dd21c33f72cc1",
+   "input_sha256": "70cb272114a68a84ae91fc9f90b8379e526c56e360569d741c158c718112f50f",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -7703,7 +7703,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "6025b2ce0187758b",
+    "digest": "9eca8f4f86767514",
     "locators": 1639,
     "origin_id": "N-05",
     "papers": 90,
@@ -8614,7 +8614,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -9995,7 +9995,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "6bc1e45bcc380454",
+     "digest": "1c47f7ee40d6f40a",
      "locators": 1081,
      "origin_id": "N-06",
      "papers": 56,
@@ -10802,7 +10802,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -11412,12 +11412,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "*corrects/reports a biomarker, not the mechanism* — inverted: here the biomarker",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:855; evidence table digest 6bc1e45bcc380454"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:855; evidence table digest 1c47f7ee40d6f40a"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "8d8564f5913e36e8a4781a7d41f2a8a8a46eb1b50224015625806c500fc53b36",
+   "input_sha256": "5e1ccaf5ae8806bb8a31686bf70d89a6932f92c2f5162c986b7555d8d6b5d56e",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -11443,7 +11443,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "6bc1e45bcc380454",
+    "digest": "1c47f7ee40d6f40a",
     "locators": 1081,
     "origin_id": "N-06",
     "papers": 56,
@@ -12250,7 +12250,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -14237,7 +14237,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "0e5ff39d12ff8eb8",
+     "digest": "fc669a64d029ef37",
      "locators": 1028,
      "origin_id": "N-08",
      "papers": 51,
@@ -14872,7 +14872,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -16291,7 +16291,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "f882d3eb8561bd0549f52eab0dcf74521a235b644893b7a52c33a04a0b1dadda",
+   "input_sha256": "7a5c894f95ae07799986c2f1c5cdbf8eca6a5a3916816fd9d57703ed78e3dfc5",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -16317,7 +16317,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "0e5ff39d12ff8eb8",
+    "digest": "fc669a64d029ef37",
     "locators": 1028,
     "origin_id": "N-08",
     "papers": 51,
@@ -16952,7 +16952,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -18266,7 +18266,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "b9be056913a31c5d",
+     "digest": "9de036542a5067f4",
      "locators": 1447,
      "origin_id": "N-10",
      "papers": 76,
@@ -19094,7 +19094,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -20143,7 +20143,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "f07a6fec82f4db2371791afd0db84405b9d259a2053e78bc683e2979644ad52b",
+   "input_sha256": "8f1a1e643939af4cecd0faf0487ec483349b8c2a3cbf8bb1612bbf564d96b959",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -20169,7 +20169,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "b9be056913a31c5d",
+    "digest": "9de036542a5067f4",
     "locators": 1447,
     "origin_id": "N-10",
     "papers": 76,
@@ -20997,7 +20997,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -22576,7 +22576,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "36b09b8fb2328e2c",
+     "digest": "34a2777b2d3f5033",
      "locators": 1055,
      "origin_id": "N-11",
      "papers": 53,
@@ -23203,7 +23203,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -23957,7 +23957,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "120719d9fa7bf56aec4b0b1ce8e02150e441368e447a66e60d9f90ca30a17c98",
+   "input_sha256": "5cc0c8215746aff10b4294d974b3866eb819dec0d7492b4ab507fb35ca5a28f0",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -23986,7 +23986,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "36b09b8fb2328e2c",
+    "digest": "34a2777b2d3f5033",
     "locators": 1055,
     "origin_id": "N-11",
     "papers": 53,
@@ -24613,7 +24613,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -26306,7 +26306,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "b3fb5c4f616159d8",
+     "digest": "e46d08c7b78b569a",
      "locators": 1487,
      "origin_id": "N-13",
      "papers": 74,
@@ -27115,7 +27115,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -28213,7 +28213,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "c56de1ee15dcb6dc7e5cbbb1194ea86c33e0bcd8053f286025b967393a6228d0",
+   "input_sha256": "21d034d2e565eed154c4ab872a70998437aa805d59fcfb95a66b27f756306404",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -28239,7 +28239,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "b3fb5c4f616159d8",
+    "digest": "e46d08c7b78b569a",
     "locators": 1487,
     "origin_id": "N-13",
     "papers": 74,
@@ -29048,7 +29048,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -30817,7 +30817,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "fe06642e1e2be59b",
+     "digest": "ab61a0f08fdfa4db",
      "locators": 1154,
      "origin_id": "N-15",
      "papers": 58,
@@ -31474,7 +31474,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -32272,12 +32272,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "*corrects a biomarker (seizures) but not the mechanism (development)*. **Quoted",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:1151; evidence table digest fe06642e1e2be59b"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:1151; evidence table digest ab61a0f08fdfa4db"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "ed356bf237aa476a780171e32acd0c33a210f6fcde91206ab1c7d98fc3318caf",
+   "input_sha256": "e74248e0920469c7cd4a27bacc6c4a3d64a5a51489124c562554e3be4cf9c71b",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -32303,7 +32303,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "fe06642e1e2be59b",
+    "digest": "ab61a0f08fdfa4db",
     "locators": 1154,
     "origin_id": "N-15",
     "papers": 58,
@@ -32960,7 +32960,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -34358,7 +34358,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "7e265a078aa293f5",
+     "digest": "a2f99e8b699f419d",
      "locators": 1583,
      "origin_id": "N-17",
      "papers": 83,
@@ -35250,7 +35250,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -36321,12 +36321,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "*importing a disease's dominant modality because the pathway diagram looks like that disease, without checking which way the arrow points.* CHAIN C reads like a tauopathy — WWOX loss → GSK3β de-repressed → pTau S396/S404 up (`CLAIM 035`, `DL-MECH-019`) — and tauopathy's dominant modality is **tau-lowering**. In the only system where the question was asked, tau-lowering **removes the benefit of bot",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:1204; evidence table digest 7e265a078aa293f5"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:1204; evidence table digest a2f99e8b699f419d"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "f5e6035885f994a46a31f23017d7553e2325e5fb322e70e193a2220fedcedc80",
+   "input_sha256": "fa82e2aa5a731b77d49bae4a4b9a78dea5d31ab0b9ff990b942abcdc3175c006",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -36355,7 +36355,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "7e265a078aa293f5",
+    "digest": "a2f99e8b699f419d",
     "locators": 1583,
     "origin_id": "N-17",
     "papers": 83,
@@ -37247,7 +37247,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -43068,7 +43068,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "4861c880461bd670",
+     "digest": "51b43b2e48688f4c",
      "locators": 1093,
      "origin_id": "R-05",
      "papers": 53,
@@ -43671,7 +43671,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -44564,7 +44564,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "7b4b4bba08ace60e1b191442f11a3b591050c829e263aa6dc2e01a097a8640ae",
+   "input_sha256": "e35e1993082d6ac9b9755ff1ac4e17be90d319335f160b854463f8f512315ca1",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -44590,7 +44590,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "4861c880461bd670",
+    "digest": "51b43b2e48688f4c",
     "locators": 1093,
     "origin_id": "R-05",
     "papers": 53,
@@ -45193,7 +45193,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -46077,7 +46077,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "13df2142d0c04ce2",
+     "digest": "89e64b8251429266",
      "locators": 849,
      "origin_id": "R-06",
      "papers": 42,
@@ -46432,7 +46432,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -47216,12 +47216,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "class: IL-1β/NLRP3, MAPK/NF-κB or microglia-targeting agent",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:596; evidence table digest 13df2142d0c04ce2"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:596; evidence table digest 89e64b8251429266"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "a28eb77a0aff3d89b9414af8a61db432f6a8fc535fa124889933b2ff0530d1c7",
+   "input_sha256": "892b9df0922c5bc0aa6d25bd334da65a38702c56a454a25870b5e6217ba46837",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -47246,7 +47246,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "13df2142d0c04ce2",
+    "digest": "89e64b8251429266",
     "locators": 849,
     "origin_id": "R-06",
     "papers": 42,
@@ -47601,7 +47601,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -49545,7 +49545,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "1e8365a91d6d8665",
+     "digest": "132779835b79a81a",
      "locators": 1447,
      "origin_id": "R-08",
      "papers": 76,
@@ -50373,7 +50373,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -51368,12 +51368,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "cytosine base editor (C→T on the antisense strand) or prime editor",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:653; evidence table digest 1e8365a91d6d8665"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:653; evidence table digest 132779835b79a81a"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "e6fdadf541a6db135b7a7c849f4aefe562e493a8970651bb81b2d90a15ef24fb",
+   "input_sha256": "121ae14bee356e7f6b6651c4df1dba37d3d8e7ac0bfeb37aad1fb1d00497fcb6",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -51399,7 +51399,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "1e8365a91d6d8665",
+    "digest": "132779835b79a81a",
     "locators": 1447,
     "origin_id": "R-08",
     "papers": 76,
@@ -52227,7 +52227,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -53462,7 +53462,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "629ef731008ba580",
+     "digest": "24f62310ad02ea15",
      "locators": 1039,
      "origin_id": "R-09",
      "papers": 52,
@@ -54065,7 +54065,7 @@
        "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
        "pmid": "31340538",
        "reading_depth": "complete_fulltext_read",
-       "receipt_events": 6,
+       "receipt_events": 7,
        "receipt_id": "FTR-20260806-31340538-01",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
@@ -54732,12 +54732,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "conditional; **no molecule is design-ready**. Three families: site-specific pharmacological chaperone · kinetic stabilizer · indirect proteostasis regulator",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:679; evidence table digest 629ef731008ba580"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:679; evidence table digest 24f62310ad02ea15"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "9217936848503b452918bc6840bec9e8a0ee9d39882763ace291bc8fe6a52810",
+   "input_sha256": "019e32426507497584338248bc2b97cd3c88751b03c2e235e4762f9c1c1d6a08",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -54766,7 +54766,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "629ef731008ba580",
+    "digest": "24f62310ad02ea15",
     "locators": 1039,
     "origin_id": "R-09",
     "papers": 52,
@@ -55369,7 +55369,7 @@
       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID31340538.json",
       "pmid": "31340538",
       "reading_depth": "complete_fulltext_read",
-      "receipt_events": 6,
+      "receipt_events": 7,
       "receipt_id": "FTR-20260806-31340538-01",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
