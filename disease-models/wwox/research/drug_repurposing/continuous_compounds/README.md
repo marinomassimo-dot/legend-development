@@ -228,6 +228,7 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 | 222 | Nalfurafine, developmental KOR-dependent myelination versus acute neuronal suppression | At measured free parent and preserved recruitment, is post-washout first-sheath and conduction recovery dependent on oligodendroglial KOR? |
 | 223 | Lutein, retinal visual function versus postretinal transfer | At verified retinal exposure and matched optics, does retinal output explain a downstream change in WWOX, or is the principal limitation postretinal? |
 | 224 | Pyridoxamine, reactive carbonyls versus vitamin B6 salvage | At verified intact parent and matched PLP-dependent flux, does selective carbonyl buffering improve WWOX circuit recovery while preserving inhibition? |
+| 225 | Dichlorphenamide, extracellular carbonic anhydrase versus intracellular bicarbonate kinetics | At matched intracellular engagement, does differential preservation of extracellular buffering explain the late NMDA response in WWOX? |
 | Expansion | Reconcile unmapped pathways after each set of dossiers | Map remaining reproducible WWOX phenotypes, including metabolism, developmental cell fate and signaling, to a named molecule, an opposing mechanism and an accessible outcome. Include other drug classes and negative results. |
 
 **Research decisions.** Begin with the existing portfolio and active assignments to avoid duplicating a colleague's work. Before looking at the result, write which observation would favor each mechanism and what would lower priority. Prefer raw or processed primary datasets, matched comparisons and an independent system. Record provenance, units, exposure, replication unit and exclusions. Track seizure suppression, developmental change and adverse circuit effects separately. Distinguish tissue abundance, functional target engagement and organism-level response. Request a laboratory review when a contested assumption, denominator or sign could change the next experiment.
@@ -237,6 +238,8 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 **Resume.** Read the latest checkpoint below, the linked dossier and concurrent laboratory assignments. Continue unfinished work. When a further analysis could change the decision, run it. Otherwise record the stop/reopen condition, move to the next justified compound and advance immediately when running. The three-hour recall is a fallback for this same chat, effective around the clock until the operator changes it. Persist results on the shared repository, link the primary data and keep restricted source documents in their permitted location.
 
 ## Current checkpoint
+
+**Active: dichlorphenamide.** Compare extracellular pH buffering and late NMDA responses at matched intracellular carbonic anhydrase engagement. [Prespecified comparison](dichlorphenamide/pretest.md)
 
 **Completed: pyridoxamine.** Retain as a conditional ex vivo carbonyl-handling comparator. Park pediatric prioritization until native WWOX carbonyl excess and intact local exposure are measured. A direct-reaction exposure check and an acquired CNS counterexample limit transfer of adult plasma results. [Dossier and replay](pyridoxamine/README.md)
 
