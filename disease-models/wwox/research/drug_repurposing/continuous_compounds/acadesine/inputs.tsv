@@ -1,0 +1,11 @@
+source	contrast	baseline	comparison	unit	locator
+Jinadasa_2014	neural_pH_in_HEPES	7.20	7.55	pH	Fig. 15D and results
+Jinadasa_2014	neural_pH_in_bicarbonate	7.36	7.60	pH	Fig. 15F and results
+Jinadasa_2014	neural_acadesine_bath		1000	uM	Fig. 15D and F
+Van_Den_Neste_2013	parent_total_plasma_Cmax		38736	ng/mL	Table 4A Part I cohort 4 median
+Van_Den_Neste_2013	parent_total_plasma_Cmax_min		30431	ng/mL	Table 4A Part I cohort 4 minimum
+Van_Den_Neste_2013	parent_total_plasma_Cmax_max		64672	ng/mL	Table 4A Part I cohort 4 maximum
+Van_Den_Neste_2013	metabolite_whole_blood_Cmax		270988	ng/mL	Table 4B Part I cohort 4 median
+Domise_2019	colocalized_synaptic_puncta_48h	767	603	puncta	Fig. 3C and results
+PubChem	acadesine_molecular_weight		258.23	g/mol	CID 17513
+PubChem	ZMP_molecular_weight		338.21	g/mol	CID 65110
