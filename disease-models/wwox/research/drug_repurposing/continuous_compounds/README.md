@@ -229,7 +229,7 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 
 ## Current checkpoint
 
-**Active: safinamide.** Compare MAO-B-normalized effects with state-dependent sodium and excitatory/inhibitory release changes. [Prespecified comparison](safinamide/pretest.md)
+**Active: safinamide.** Compare MAO-B-normalized effects with state-dependent sodium and excitatory/inhibitory release changes. [Prespecified comparison](safinamide/pretest.md) · [Opening release and sodium observations](safinamide/first_comparison.md)
 
 **Acipimox.** Retain as a conditional HCAR2 and substrate-delivery comparator. Defer pediatric WWOX priority. C2C12 NAD rose at nominal 10 mM, around 269 times the adult mean total plasma peak. The paired older-adult muscle study did not detect a pool rise. Measured rat brain homogenate parent leaves free neural exposure unresolved. Reopen for parent-derived canonical NAD or a reproducible circuit benefit at matched fatty-acid delivery. [Dossier and replay](acipimox/README.md)
 
