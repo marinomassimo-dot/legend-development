@@ -1473,6 +1473,24 @@
      "accepted_at": "2026-11-28T19:47:59Z",
      "evidence": "brainstorm_20261116/corroboration_independence_sci_20261128/RESULT_CORROBORATION_INDEPENDENCE_SCI_20261128.md (prereg 846ea80a, second reading delegate); repairs offered to IT43 via ADV",
      "updated_at": "2026-11-28T20:00:07Z"
+    },
+    {
+     "step": "SCI BK item 0: record the 14 receipts owed by the corroboration-independence strand (queried_not_full_read) and rebuild the derived surfaces",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "checkpoint BJ section 2 item 0 (sha256 da1f5009...)",
+     "accepted_at": "2026-11-28T20:08:23Z",
+     "evidence": "commits 254617e84 (14 receipts) and 869707088 (derived surfaces); session_self_eval VERDICT PASS",
+     "updated_at": "2026-11-28T20:36:36Z"
+    },
+    {
+     "step": "SCI BK item 1: one RP-049/INV-06 contrast (can N2 at the same fixed distance separate onset offset from propagation in Repudi Fig 5D, against a distance series), register the missing observation, deliver to ADV",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "checkpoint BJ section 2 item 1; operator brief LAB-RESUME-COMPOUND-FOLLOWTHROUGH-20261128 route 1",
+     "accepted_at": "2026-11-28T20:13:37Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/n2_internal_control_sci_20261128/RESULT_N2CTRL_SCI_20261128.md; accepted by ADV 2026-11-28",
+     "updated_at": "2026-11-28T20:36:37Z"
     }
    ]
   }
@@ -2609,6 +2627,20 @@
    "at": "2026-11-28T19:47:59Z",
    "source": "ADV launch prompt of SCI successor BI, 2026-11-28 (checkpoint BI section 2 item 1)",
    "step_sha256": "1e3abaa1d0d5",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T20:08:23Z",
+   "source": "checkpoint BJ section 2 item 0 (sha256 da1f5009...)",
+   "step_sha256": "ad6c2cc619b6",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T20:13:37Z",
+   "source": "checkpoint BJ section 2 item 1; operator brief LAB-RESUME-COMPOUND-FOLLOWTHROUGH-20261128 route 1",
+   "step_sha256": "d787bf62e7d5",
    "reopened_block": false,
    "authorised_by": null
   }

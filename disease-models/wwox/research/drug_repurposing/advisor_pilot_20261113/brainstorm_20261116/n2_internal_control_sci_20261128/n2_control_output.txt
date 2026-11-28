@@ -1,0 +1,15 @@
+D from means +0.88 ms; D with N2 medians (N1 means) -0.19 ms
+predicted D: offset +0.00, prop_all +1.30, prop_N1_only -0.74
+SD of N2 per slice: control 2.96, S-KO 4.53 ms
+SD(N1) 0.3: best-case pairing  interval -2.91..+4.67; hypotheses inside: 3 of 3; slices per group offset/prop_all 117, offset/prop_N1_only 358, prop_all/prop_N1_only 47
+SD(N1) 0.3: unrelated          interval -3.24..+5.00; hypotheses inside: 3 of 3; slices per group offset/prop_all 138, offset/prop_N1_only 422, prop_all/prop_N1_only 56
+SD(N1) 0.3: worst case         interval -3.54..+5.30; hypotheses inside: 3 of 3; slices per group offset/prop_all 159, offset/prop_N1_only 487, prop_all/prop_N1_only 64
+SD(N1) 0.5: best-case pairing  interval -2.70..+4.46; hypotheses inside: 3 of 3; slices per group offset/prop_all 104, offset/prop_N1_only 320, prop_all/prop_N1_only 42
+SD(N1) 0.5: unrelated          interval -3.26..+5.02; hypotheses inside: 3 of 3; slices per group offset/prop_all 139, offset/prop_N1_only 427, prop_all/prop_N1_only 56
+SD(N1) 0.5: worst case         interval -3.75..+5.51; hypotheses inside: 3 of 3; slices per group offset/prop_all 174, offset/prop_N1_only 534, prop_all/prop_N1_only 71
+SD(N1) 1.0: best-case pairing  interval -2.18..+3.94; hypotheses inside: 3 of 3; slices per group offset/prop_all 76, offset/prop_N1_only 234, prop_all/prop_N1_only 31
+SD(N1) 1.0: unrelated          interval -3.36..+5.12; hypotheses inside: 3 of 3; slices per group offset/prop_all 146, offset/prop_N1_only 449, prop_all/prop_N1_only 59
+SD(N1) 1.0: worst case         interval -4.28..+6.04; hypotheses inside: 3 of 3; slices per group offset/prop_all 216, offset/prop_N1_only 663, prop_all/prop_N1_only 88
+Rictor per-slice slope SD, ms/mm: Control 0.15, CKO 0.93; control mean 3.55
+distance series, control SD only: slope difference 1.08 ms/mm (ln 0.266) needs 0.3 slices per group (normal approximation)
+distance series, pooled SD: slope difference 1.08 ms/mm (ln 0.266) needs 6.0 slices per group (normal approximation)
