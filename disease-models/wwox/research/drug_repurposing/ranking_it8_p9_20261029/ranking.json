@@ -6101,7 +6101,7 @@
     "source_artefacts.tsv": "efd24d2cf8eb3fdb",
     "target_roles.tsv": "eba59af50b33cfe8"
    },
-   "receipt_ledger_lines": 4048
+   "receipt_ledger_lines": 4053
   },
   "inventory": {
    "all_families_by_access_category": {
@@ -12914,7 +12914,7 @@
    "inputs": {
     "T1_cards": "4a9d41ae15511c68",
     "T2_pertinence": "40d3f822d9a26184",
-    "T3_receipts": "f6182a093d1d89cd",
+    "T3_receipts": "784e0ed520eedc28",
     "T4_needs": "614b4e0a41c6a227",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "30921a9013e88d22"
@@ -13179,7 +13179,7 @@
     "42735667",
     "9168839"
    ],
-   "receipts_on_cited_pmids": 221,
+   "receipts_on_cited_pmids": 222,
    "research_objective": "",
    "tracks": [
     "A"
@@ -13480,7 +13480,7 @@
    "inputs": {
     "T1_cards": "ab8d3fbbed8efbf8",
     "T2_pertinence": "4744af9e5e721d31",
-    "T3_receipts": "d4dcab2681a79ef2",
+    "T3_receipts": "773f602789dd28c8",
     "T4_needs": "a9f2ecba72fedb1c",
     "T5_pharmacology": "83e16cf80f0d93c6",
     "T6_identity": "d72dab466f7f0934"
@@ -13738,7 +13738,7 @@
     "42837646",
     "9872743"
    ],
-   "receipts_on_cited_pmids": 92,
+   "receipts_on_cited_pmids": 93,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -14188,7 +14188,7 @@
    "inputs": {
     "T1_cards": "cf9ea081e7ac7a0c",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "7e89a164ce822302",
+    "T3_receipts": "d1004f85f170254d",
     "T4_needs": "6cb13a89d47f10ac",
     "T5_pharmacology": "4cfc018740c85d41",
     "T6_identity": "c8a9075059e82981"
@@ -14292,7 +14292,7 @@
     "35292925",
     "36828035"
    ],
-   "receipts_on_cited_pmids": 101,
+   "receipts_on_cited_pmids": 102,
    "research_objective": "",
    "tracks": [
     "A"
@@ -15510,7 +15510,7 @@
    "inputs": {
     "T1_cards": "460612c9efa0ab7b",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "1496f001a290b951",
+    "T3_receipts": "c138a862027d3b94",
     "T4_needs": "a9f2ecba72fedb1c",
     "T5_pharmacology": "219331179cc8894b",
     "T6_identity": "bafc117d5dd84908"
@@ -15604,7 +15604,7 @@
     "36967744",
     "41489401"
    ],
-   "receipts_on_cited_pmids": 53,
+   "receipts_on_cited_pmids": 54,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
