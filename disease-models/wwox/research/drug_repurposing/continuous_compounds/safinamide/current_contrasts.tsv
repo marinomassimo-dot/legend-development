@@ -1,0 +1,9 @@
+primary	readout	control	safinamide	unit	percent_change
+Morari Fig. 6	peak current pulse 15/1 at 1 Hz	0.97	0.9	ratio	-7.22
+Morari Fig. 6	peak current pulse 15/1 at 10 Hz	0.89	0.67	ratio	-24.72
+Hung Fig. 6	peak-train decay 3 uM	65	107	ms	64.62
+Hung Fig. 6	peak-train decay 10 uM	65	124	ms	90.77
+Hung Fig. 8	ascending persistent current 3 uM	175	194	pA	10.86
+Hung Fig. 8	descending persistent current 3 uM	288	348	pA	20.83
+Hung Fig. 8	ascending persistent current 10 uM	175	219	pA	25.14
+Hung Fig. 8	descending persistent current 10 uM	288	389	pA	35.07
