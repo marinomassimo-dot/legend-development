@@ -1,0 +1,24 @@
+key	value	unit	locator
+vt_fixed_k	17.9	ng_per_mL	Takano et al., Table 3, parent and VT, fixed 100% maximum
+vt_fitted_k	5.4	ng_per_mL	Takano et al., Table 3, parent and VT, fitted maximum
+vt_fitted_max	57.4	percent	Takano et al., Table 3, parent and VT
+vt_fp_fixed_k	10.5	ng_per_mL	Takano et al., Table 3, parent and VT/fp, fixed 100% maximum
+vt_fp_fitted_k	1.8	ng_per_mL	Takano et al., Table 3, parent and VT/fp, fitted maximum
+vt_fp_fitted_max	54.8	percent	Takano et al., Table 3, parent and VT/fp
+human_parent_reference	5	ng_per_mL	Takano et al., p. 620, approximate adult reference for model sensitivity only
+parent_mw	403.22	g_per_mol	DailyMed oral tablet section 11
+mouse_parent_plasma_total	30.6	ng_per_mL	Kang et al. Table 4, mouse 4 h post oral
+mouse_parent_brain_total	18.2	ng_per_g	Kang et al. Table 4, mouse 4 h post oral
+mouse_parent_plasma_fu	1.26	percent	Kang et al. Table 4, unbound fraction mouse plasma
+mouse_parent_brain_fu	0.37	percent	Kang et al. Table 4, unbound fraction mouse brain homogenate
+mouse_brain_tissue_lloq	1.25	ng_per_g	Vanmierlo et al., Table 1, rat/mouse study mouse brain matrix LLOQ
+mouse_high_n_oxide_brain_report	0.44	ng_per_g	Vanmierlo et al., Table 1, mouse 0.5 h high exposure value flagged for below-LLOQ sensitivity
+gating_normal_z	-2.01	z	Heckman et al., Results and Fig. 3 Fz P50 lowest exposure contrast
+gating_low_parent_plasma	2.09	ng_per_mL	Heckman et al., Plasma levels, reported at testing
+gating_middle_parent_plasma	6.27	ng_per_mL	Heckman et al., Plasma levels, reported at testing
+gating_high_parent_plasma	8.19	ng_per_mL	Heckman et al., Plasma levels, reported at testing
+gilleen_hvlt_placebo_change	-1.67	points	Gilleen et al., HVLT-R Results, reported least-squares change
+gilleen_hvlt_low_change	0.27	points	Gilleen et al., HVLT-R Results, reported least-squares change
+gilleen_hvlt_high_change	1.07	points	Gilleen et al., HVLT-R Results, reported least-squares change
+topical_child_parent_auc	47.2	h_ng_per_mL	FDA label ZORYVE cream section 12.3, 0.05%, ages 2–5, day-14 mean AUC
+topical_child_n_oxide_auc	338	h_ng_per_mL	FDA label ZORYVE cream section 12.3, 0.05%, ages 2–5, day-14 mean AUC
