@@ -225,6 +225,7 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 | 219 | Rilmenidine, completed cargo disposal versus loss of usable mitochondrial reserve | Does verified local engagement improve completed cargo turnover, or does enhanced disposal deplete functional mitochondria faster than they are replaced? |
 | 220 | Salbutamol, β₂-sensitive glio-axonal reserve versus direct or systemic effects | At verified local parent and matched work, is late white-matter conduction recovery coupled to astrocytic β₂ signaling and substrate delivery? |
 | 221 | Roflumilast, PDE4-dependent cAMP decay versus prolonged late activity | At measured parent and N-oxide and matched initial recruitment, does PDE4 engagement extend useful recovery without increasing late recurrence? |
+| 222 | Nalfurafine, developmental KOR-dependent myelination versus acute neuronal suppression | At measured free parent and preserved recruitment, is post-washout first-sheath and conduction recovery dependent on oligodendroglial KOR? |
 | Expansion | Reconcile unmapped pathways after each set of dossiers | Map remaining reproducible WWOX phenotypes, including metabolism, developmental cell fate and signaling, to a named molecule, an opposing mechanism and an accessible outcome. Include other drug classes and negative results. |
 
 **Research decisions.** Begin with the existing portfolio and active assignments to avoid duplicating a colleague's work. Before looking at the result, write which observation would favor each mechanism and what would lower priority. Prefer raw or processed primary datasets, matched comparisons and an independent system. Record provenance, units, exposure, replication unit and exclusions. Track seizure suppression, developmental change and adverse circuit effects separately. Distinguish tissue abundance, functional target engagement and organism-level response. Request a laboratory review when a contested assumption, denominator or sign could change the next experiment.
@@ -234,6 +235,8 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 **Resume.** Read the latest checkpoint below, the linked dossier and concurrent laboratory assignments. Continue unfinished work. When a further analysis could change the decision, run it. Otherwise record the stop/reopen condition, move to the next justified compound and advance immediately when running. The three-hour recall is a fallback for this same chat, effective around the clock until the operator changes it. Persist results on the shared repository, link the primary data and keep restricted source documents in their permitted location.
 
 ## Current checkpoint
+
+**Active: nalfurafine.** Distinguish oligodendroglial KOR-dependent first-sheath formation and post-washout conduction from acute neuronal suppression and acquired repair. [Prespecified comparison](nalfurafine/pretest.md)
 
 **Roflumilast.** Retain as a conditional ex vivo PDE4 comparator and defer pediatric WWOX priority. Correcting for free tracer moved one macaque occupancy estimate by 24.4 percentage points, and parent and N-oxide co-varied across scans. Human brain distribution and oral pediatric systemic PK leave the juvenile free neural exposure and spontaneous network response unresolved. [Dossier and replay](roflumilast/README.md)
 
