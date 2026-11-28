@@ -1491,6 +1491,15 @@
      "accepted_at": "2026-11-28T20:13:37Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/n2_internal_control_sci_20261128/RESULT_N2CTRL_SCI_20261128.md; accepted by ADV 2026-11-28",
      "updated_at": "2026-11-28T20:36:37Z"
+    },
+    {
+     "step": "Route 2 of the 2026-11-28 lab-resume brief: baricitinib vs IL-1/microglial comparator, held developmental data (frozen rule, result, sentence list to IT)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "files/coordination/adv-codex-loop/meeting/TO-adv-LAB-RESUME-COMPOUND-FOLLOWTHROUGH-20261128.md item 2 (checkpoint BK section 2 item 1; ADV message of 2026-11-28)",
+     "accepted_at": "2026-11-28T21:06:06Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/route2_baricitinib_arms_sci_20261128/RESULT_ROUTE2_SCI_20261128.md (landed in 2b8b291c0 on development/main)",
+     "updated_at": "2026-11-28T21:06:14Z"
     }
    ]
   }
@@ -2641,6 +2650,13 @@
    "at": "2026-11-28T20:13:37Z",
    "source": "checkpoint BJ section 2 item 1; operator brief LAB-RESUME-COMPOUND-FOLLOWTHROUGH-20261128 route 1",
    "step_sha256": "d787bf62e7d5",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T21:06:06Z",
+   "source": "files/coordination/adv-codex-loop/meeting/TO-adv-LAB-RESUME-COMPOUND-FOLLOWTHROUGH-20261128.md item 2 (checkpoint BK section 2 item 1; ADV message of 2026-11-28)",
+   "step_sha256": "407734e2fdbe",
    "reopened_block": false,
    "authorised_by": null
   }
