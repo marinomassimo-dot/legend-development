@@ -1,0 +1,13 @@
+source	key	value	unit	locator
+Schroeder_2025	adult_serum_range_low	1.3	uM	Methods and Results Fig. 1
+Schroeder_2025	adult_serum_range_high	4.5	uM	Methods and Results Fig. 1
+Gisevius_2024	culture_low	10	uM	Fig. 1C
+Gisevius_2024	culture_mid	100	uM	Fig. 1C
+Gisevius_2024	culture_high	1000	uM	Fig. 1C
+Gisevius_2024	ffar_ptx_p_control	0.27	fraction_of_control	Supplement Table 1 Fig. 2C Condition100uM PA
+Gisevius_2024	ffar_ptx_p_alone	0.11	fraction_of_control	Supplement Table 1 Fig. 2C ConditionPTX
+Gisevius_2024	ffar_ptx_p_combined	0.13	fraction_of_control	Supplement Table 1 Fig. 2C ConditionPTX+PA
+Moser_2026	snfl_p_baseline	9.77	pg/mL	Results Fig. 2A B propionate
+Moser_2026	snfl_p_follow_up	8.02	pg/mL	Results Fig. 2A B propionate
+Moser_2026	snfl_control_baseline	9.90	pg/mL	Results Fig. 2A B placebo
+Moser_2026	snfl_control_follow_up	8.92	pg/mL	Results Fig. 2A B placebo
