@@ -1,0 +1,16 @@
+key	value	unit	source	locator
+base_mw	476.6	g_per_mol	https://pubchem.ncbi.nlm.nih.gov/compound/6445230	Computed molecular weight of neutral parent
+nanofiber_added	20	nM	https://doi.org/10.1002/glia.24583	Section 2.4 and Figure 1h–k; one tested nalfurafine concentration
+nac_log_half	-8.54	log10_M	https://doi.org/10.1124/molpharm.120.000124	Results Figure 4A
+nac_log_half_low	-8.72	log10_M	https://doi.org/10.1124/molpharm.120.000124	Results Figure 4A; 95% CI lower limit
+nac_log_half_high	-8.33	log10_M	https://doi.org/10.1124/molpharm.120.000124	Results Figure 4A; 95% CI upper limit
+rat_fu_plasma	0.327	fraction	https://pspp.ninds.nih.gov/TestResult/TestNalfurafine	Protein Binding table; rapid equilibrium dialysis
+rat_fu_homogenate	0.605	fraction	https://pspp.ninds.nih.gov/TestResult/TestNalfurafine	Protein Binding table; rapid equilibrium dialysis
+rat_low_male_kp_2h	0.74	reported_ratio	https://pspp.ninds.nih.gov/TestResult/TestNalfurafine	Pharmacokinetics parameter table; 2 h 100 microgram/kg SC
+rat_low_female_kp_2h	0.54	reported_ratio	https://pspp.ninds.nih.gov/TestResult/TestNalfurafine	Pharmacokinetics parameter table; 2 h 100 microgram/kg SC
+rat_high_male_kp_2h	1.02	reported_ratio	https://pspp.ninds.nih.gov/TestResult/TestNalfurafine	Pharmacokinetics parameter table; 2 h 1000 microgram/kg SC
+rat_high_female_kp_2h	0.96	reported_ratio	https://pspp.ninds.nih.gov/TestResult/TestNalfurafine	Pharmacokinetics parameter table; 2 h 1000 microgram/kg SC
+human_binding_low	0.733	fraction	https://www.pmda.go.jp/files/000153525.pdf	Section 4.(ii).A.(1) human biomaterials; 1–100 ng/mL in vitro
+human_binding_high	0.763	fraction	https://www.pmda.go.jp/files/000153525.pdf	Section 4.(ii).A.(1) human biomaterials; 1–100 ng/mL in vitro
+hd_repeat_low_cmax	5.70	pg_per_mL	https://www.pmda.go.jp/files/000153525.pdf	Printed p. 42; 820UPC06 after 12 days; n=7 across this arm
+hd_repeat_high_cmax	10.25	pg_per_mL	https://www.pmda.go.jp/files/000153525.pdf	Printed p. 42; 820UPC06 after 12 days; n=7 across this arm
