@@ -232,7 +232,7 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 
 ## Current checkpoint
 
-**Next: propionate.** Test the transfer of peripheral FFAR3 results to juvenile CNS models and separate carbon use from peripheral immune or feeding effects. [Queued comparison](propionate/pretest.md)
+**Active: propionate.** Test the transfer of peripheral FFAR3 results to juvenile CNS models and separate carbon use from peripheral immune or feeding effects. [Prespecified comparison](propionate/pretest.md) · [Opening source leads](propionate/first_comparison.md)
 
 **Acadesine.** Retain as a conditional ex vivo probe for native intracellular pH recovery and defer pediatric WWOX priority. The 1 mM neural bath is 6.67-fold the adult cohort median total plasma parent. Whole-blood ZMP is a separate matrix. Transporter RNA changes in opposite directions between mouse tissues and human organoids. Reopen for parent-derived ZMP, improved pH recovery at matched work and preserved evoked output. [Dossier and replay](acadesine/README.md)
 
