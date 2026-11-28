@@ -1,0 +1,11 @@
+quantity	value	unit
+pHi_change_HEPES	0.350	pH units
+pHi_change_bicarbonate	0.240	pH units
+total_parent_plasma_median	150.006	uM
+nominal_bath_over_total_plasma_median	6.666	fold
+total_parent_plasma_min	117.845	uM
+nominal_bath_over_total_plasma_min	8.486	fold
+total_parent_plasma_max	250.443	uM
+nominal_bath_over_total_plasma_max	3.993	fold
+whole_blood_ZMP_median	801.242	uM
+synaptic_puncta_change_at_48h	-21.382	%
