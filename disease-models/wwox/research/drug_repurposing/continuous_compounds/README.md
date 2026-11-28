@@ -233,7 +233,7 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 
 ## Current checkpoint
 
-**Next: rilmenidine.** Test whether increased completed cargo clearance preserves functional mitochondrial reserve at measured exposure and matched activity. [Queued comparison](rilmenidine/pretest.md)
+**Active: rilmenidine.** Test whether increased completed cargo clearance preserves functional mitochondrial reserve at measured exposure and matched activity. [Prespecified comparison](rilmenidine/pretest.md) · [Opening source leads](rilmenidine/first_comparison.md)
 
 **Propionate.** Retain as a conditional ex vivo probe and defer pediatric WWOX priority. In juvenile PDH deficiency, propionate-derived succinate M+3 reached 4.78% in cortex versus 1.12% in controls. Ketogenic diet plus propionate and diet alone have similar unadjusted sway means. At 100 µM, the human neurite-recovery interval crosses zero after accounting for donor clusters. Reopen for direct native receptor or flux-linked function at attainable juvenile exposure. [Dossier and replay](propionate/README.md)
 
