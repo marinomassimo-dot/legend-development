@@ -1,0 +1,10 @@
+key	value	unit	locator
+salbutamol_base_mass	239.31	g_per_mol	PubChem CID 2083, molecular weight of parent base
+pediatric_mdpi_cmax	353	pg_per_mL	FDA Clinical Pharmacology PREA NDA 205636, Table 4.2, geometric mean, 13 evaluable
+pediatric_hfa_cmax	278	pg_per_mL	FDA Clinical Pharmacology PREA NDA 205636, Table 4.2, geometric mean, 13 evaluable
+adult_mdpi_cmax	325	pg_per_mL	FDA Clinical Pharmacology PREA NDA 205636, Table 2.3, geometric mean, adult study 304, 16 evaluable
+rat_iv_brain_to_plasma_total	0.05	ratio	Caccia and Fong 1984 abstract, reported approximate total concentrations
+cortical_slice_salbutamol	100000	nM	Quach et al. 1988 abstract, nominal 10^-4 M, mouse cerebral cortical slices
+rat_midbrain_lowest_significant_sample	10	nM	Qian et al. 2011, rat mesencephalic neuron–glia, Fig. 1A, lowest tested significant salbutamol condition
+airway_camp_pec50	6.7	negative_log10_M	Rosethorne et al. 2015, Table 1, human bronchial smooth muscle cAMP
+clenbuterol_callosal_nominal	20	nM	Laureys et al. 2014, pp. 369 and 372, Methods and Fig. 3D/E, separate agonist

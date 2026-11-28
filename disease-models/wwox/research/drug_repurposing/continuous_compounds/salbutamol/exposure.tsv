@@ -1,0 +1,10 @@
+contrast	value	unit
+pediatric_mdpi_geometric_mean_total_cmax	1.4751	nM
+pediatric_hfa_geometric_mean_total_cmax	1.1617	nM
+adult_mdpi_geometric_mean_total_cmax	1.3581	nM
+human_bronchial_smooth_muscle_camp_ec50	199.53	nM
+airway_ec50_over_pediatric_mdpi_total_cmax	135.27	fold
+cortical_slice_salbutamol_over_pediatric_mdpi_total_cmax	67793.20	fold
+rat_midbrain_lowest_significant_sample_over_pediatric_mdpi_total_cmax	6.78	fold
+illustrative_total_scale_using_rat_ratio	0.0738	nM_equivalent
+rat_midbrain_sample_over_illustrative_total_scale	135.59	fold
