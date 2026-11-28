@@ -1,0 +1,17 @@
+key	value	unit	locator
+hd_vehicle_age	145.74	days	Rose et al., Results, Rilmenidine does not prevent weight loss or premature death in HD mice
+hd_rilmenidine_age	148.27	days	Rose et al., Results, Rilmenidine does not prevent weight loss or premature death in HD mice
+tdp_vehicle_age	36	days	Perera et al. 2021, p. 7, §3.4 and Fig. 4B
+tdp_rilmenidine_age	33	days	Perera et al. 2021, p. 7, §3.4 and Fig. 4B
+sod_vehicle_age	159	days	Perera et al. 2018, pp. 540–542, Fig. 7C and corresponding Results
+sod_rilmenidine_age	154	days	Perera et al. 2018, pp. 540–542, Fig. 7C and corresponding Results
+tdp_tomm20_drop	70	percent_of_vehicle	Perera et al. 2021, pp. 8–9, §3.5 and Fig. 5G/H
+sod_tomm20_drop	50	percent_of_vehicle	Perera et al. 2018, p. 545, Fig. 10C/D and corresponding Results
+adult_reference_cmax	3.73	ng_per_mL	PMID 19537523, abstract, reference formulation geometric mean total plasma Cmax
+adult_test_cmax	3.97	ng_per_mL	PMID 19537523, abstract, test formulation geometric mean total plasma Cmax
+rilmenidine_mw	180.25	g_per_mol	PubChem CID 68712, free base molecular weight
+rose_cortical_nominal	1	micromol_per_L	Rose et al., Materials and Methods, cell culture and Fig. 1E/F
+hd_recruited	18	participants	Underwood et al., Results and Fig. 1
+hd_pre_exposure_exit	1	participants	Underwood et al., Results and Fig. 1
+hd_trial_population	16	participants	Underwood et al., Results and Fig. 1
+hd_completers	12	participants	Underwood et al., Results and Fig. 1
