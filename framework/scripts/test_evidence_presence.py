@@ -78,6 +78,45 @@ class EvidencePresenceTest(unittest.TestCase):
         self.assertIn("NO LOCAL EVIDENCE", r.stdout)
         self.assertIn("absent: 1", r.stdout)
 
+    def write_notes(self, root: Path, *rows: str) -> None:
+        header = "pmid\tdeclared_path\tdeclared_sha256\tkind\treplacement_path\treplacement_sha256\treceipt_id\tnoted_on\tnote\n"
+        (root / "disease-models" / "wwox" / "research" / "evidence_artifact_notes.tsv").write_text(
+            header + "".join(r + "\n" for r in rows), encoding="utf-8")
+
+    def test_a_note_explains_an_absent_artefact_and_changes_no_state(self):
+        digest = hashlib.sha256(b"lost").hexdigest()
+        root = self.fixture(declared=digest, write_file=False)
+        self.write_notes(root, f"111\tfiles/fulltext/a.xml\t{digest}\tREPLACED\tfiles/fulltext/b.xml\t{'0' * 64}\tFTR-X-02\t2026-11-28\t")
+        text = self.run_tool(root)
+        self.assertIn("ABSENT: files/fulltext/a.xml", text.stdout)
+        self.assertIn("REPLACED by files/fulltext/b.xml (FTR-X-02, 2026-11-28)", text.stdout)
+        self.assertIn("absent: 1", text.stdout)
+        row = json.loads(self.run_tool(root, "--json").stdout.splitlines()[0])["artifacts"][0]
+        self.assertEqual((row["state"], row["note"]["kind"]), ("ABSENT", "REPLACED"))
+        self.assertEqual(self.run_tool(root, "--fail-on-mismatch").returncode, 0)
+
+    def test_not_held_note_carries_its_text(self):
+        digest = hashlib.sha256(b"lost").hexdigest()
+        root = self.fixture(declared=digest, write_file=False)
+        self.write_notes(root, f"111\tfiles/fulltext/a.xml\t{digest}\tNOT_HELD\t\t\t\t2026-11-28\tdigest search of five folders found nothing")
+        self.assertIn("NOT_HELD (2026-11-28): digest search of five folders found nothing", self.run_tool(root).stdout)
+
+    def test_a_stale_or_unknown_note_is_ignored_and_a_present_artefact_gets_none(self):
+        digest = hashlib.sha256(b"lost").hexdigest()
+        root = self.fixture(declared=digest, write_file=False)
+        self.write_notes(root,
+                         f"111\tfiles/fulltext/a.xml\t{'f' * 64}\tNOT_HELD\t\t\t\t2026-11-28\tstale: other bytes declared",
+                         f"111\tfiles/fulltext/a.xml\t{digest}\tWHATEVER\t\t\t\t2026-11-28\tunknown kind")
+        self.assertNotIn("note:", self.run_tool(root).stdout)
+
+    def test_a_present_artefact_gets_no_note(self):
+        root = self.fixture()
+        digest = hashlib.sha256(b"hello evidence").hexdigest()
+        self.write_notes(root, f"111\tfiles/fulltext/a.xml\t{digest}\tNOT_HELD\t\t\t\t2026-11-28\tshould not show")
+        out = self.run_tool(root).stdout
+        self.assertNotIn("note:", out)
+        self.assertIn("COMPLETE", out)
+
     def test_mismatch_is_a_distinct_state_from_absent(self):
         """The load-bearing distinction: changed bytes are not missing bytes."""
         r = self.run_tool(self.fixture(declared="0" * 64))
