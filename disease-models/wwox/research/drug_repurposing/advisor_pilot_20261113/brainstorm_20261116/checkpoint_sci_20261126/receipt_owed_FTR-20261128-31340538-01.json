@@ -1,0 +1,35 @@
+{
+ "analysis_at": "2026-11-28T21:06:34Z",
+ "analysis_time_precision": "minute",
+ "coverage": {
+  "abstract": "not_read",
+  "discussion": "not_read",
+  "figures": "not_read",
+  "introduction": "not_read",
+  "limitations": "not_read",
+  "methods": "not_read",
+  "references": "not_read",
+  "results": "not_read",
+  "supplementary": "not_read",
+  "tables": "not_read"
+ },
+ "event_at": "2026-11-28T21:06:34Z",
+ "event_id": "FTR-20261128-31340538-01",
+ "evidence_basis": [
+  "Route 2 analysis: keyword search of the held XML for seizure, glial, myelin and statistics sentences, figure captions of Figures 4 and 5 and references 12 and 13; held images of Figure 4 and Figure 5 inspected, values read by eye by one reader. Not a re-read of the paper."
+ ],
+ "evidence_depth": "queried_not_full_read",
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/route2_baricitinib_arms_sci_20261128/RESULT_ROUTE2_SCI_20261128.md"
+ ],
+ "prior_receipt": "FTR-20261029-31340538-01",
+ "record_kind": "contemporaneous_receipt",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "source_fingerprint": "02d5615819012880f6054935cf8a7b700a78690e9e8835b3e5364be7b60cf00c",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID31340538_Tochigi2019_PMC_r2.xml",
+ "study_id": {
+  "pmid": "31340538"
+ },
+ "workflow": "SCI route 2 of the 2026-11-28 lab-resume brief, context policy QUESTION_DRIVEN: can held developmental data separate JAK/IL-1 engagement from loss of trophic support?"
+}
