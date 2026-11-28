@@ -176,7 +176,7 @@
   "would_move": "R-05 (disease-models/wwox/analysis/mechanism_intervention_map.md:568)"
  },
  {
-  "dependence": "41_PAPERS_19_COMPLETE",
+  "dependence": "42_PAPERS_20_COMPLETE",
   "experiment_sketch": "one experiment holding target and endpoint fixed while the context dimension that is UNKNOWN is the only thing that varies",
   "external_hits": 1,
   "measurement": "the endpoint the rows disagree on, measured in one system that carries both contexts; UNKNOWN context dimensions are what keeps the comparison UNRESOLVED",
