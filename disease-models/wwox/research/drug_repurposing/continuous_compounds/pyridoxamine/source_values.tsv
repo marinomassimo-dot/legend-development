@@ -1,0 +1,29 @@
+key	value	unit	source	locator
+adult_parent_baseline	1.1	nM	https://doi.org/10.1016/j.clnu.2021.05.028	Results 3.2.1 and Figure 2A; n=5
+adult_parent_peak	2324	nM	https://doi.org/10.1016/j.clnu.2021.05.028	Results 3.2.1 and Figure 2A; around 3 h; n=5
+adult_parent_near_baseline_time	10	h	https://doi.org/10.1016/j.clnu.2021.05.028	Results 3.2.1; approximate
+adult_plp_peak	2787	nM	https://doi.org/10.1016/j.clnu.2021.05.028	Results 3.2.1 and Figure 2; around 10 h; n=5
+adult_pmp_peak	4.1	nM	https://doi.org/10.1016/j.clnu.2021.05.028	Results 3.2.1 and Figure 2; around 3 h; n=5
+pediatric_csf_parent_median	0.5	nM	https://doi.org/10.1371/journal.pone.0120972	Table 1; diagnostic cohort with no antiseizure medication; CSF n=41
+pediatric_csf_parent_treated_median	0.3	nM	https://doi.org/10.1371/journal.pone.0120972	Table 3; additional antiseizure-treated group n=35
+pediatric_csf_pl_median	28.2	nM	https://doi.org/10.1371/journal.pone.0120972	Table 1; CSF n=41
+pediatric_csf_plp_median	18.2	nM	https://doi.org/10.1371/journal.pone.0120972	Table 1; CSF n=41
+pm_go_kobs	6.5	M_inverse_h_inverse	https://doi.org/10.1007/s00726-008-0098-6	Adrover Table 2 observed second-order rate with reductive trapping
+pm_mgo_kobs	66	M_inverse_h_inverse	https://doi.org/10.1007/s00726-008-0098-6	Adrover Table 2 observed second-order rate with reductive trapping
+pm_glycolaldehyde_kobs	600	M_inverse_h_inverse	https://doi.org/10.1007/s00726-008-0098-6	Adrover Table 2 observed second-order rate with reductive trapping
+adult_rct_mgo_placebo_bl	248	nM	https://doi.org/10.1111/dom.14977	Table 2 baseline placebo mean
+adult_rct_mgo_placebo_fu	250	nM	https://doi.org/10.1111/dom.14977	Table 2 follow-up placebo mean
+adult_rct_mgo_high_bl	249	nM	https://doi.org/10.1111/dom.14977	Table 2 baseline higher-arm mean
+adult_rct_mgo_high_fu	228	nM	https://doi.org/10.1111/dom.14977	Table 2 follow-up higher-arm mean
+adult_rct_mgo_high_adjusted	-22	nM	https://doi.org/10.1111/dom.14977	Table 2 baseline-adjusted versus placebo; 95 percent CI −39 to −4
+adult_rct_bound_mgh1_high_bl	1574	nM	https://doi.org/10.1111/dom.14977	Table 2 baseline higher-arm mean
+adult_rct_bound_mgh1_high_adjusted	-211	nM	https://doi.org/10.1111/dom.14977	Table 2 baseline-adjusted versus placebo; 95 percent CI −371 to −52
+mouse_spinal_mgo_control	1976	nM_reported_in_tissue	https://doi.org/10.3390/ijms19051311	Wetzels Table 2; n=11
+mouse_spinal_mgo_pm	1977	nM_reported_in_tissue	https://doi.org/10.3390/ijms19051311	Wetzels Table 2; n=10
+mouse_spinal_mgo_control_sem	177	nM_reported_in_tissue	https://doi.org/10.3390/ijms19051311	Wetzels Table 2; n=11
+mouse_spinal_mgo_pm_sem	132	nM_reported_in_tissue	https://doi.org/10.3390/ijms19051311	Wetzels Table 2; n=10
+mouse_reported_gavage_solution	10	g_per_L	https://doi.org/10.3390/ijms19051311	Wetzels Methods §4.2
+mouse_reported_gavage_volume	0.5	mL	https://doi.org/10.3390/ijms19051311	Wetzels Methods §4.2
+mouse_reported_gavages_day	2	applications_per_day	https://doi.org/10.3390/ijms19051311	Wetzels Methods §4.2
+parent_mw_free_base	168.19	g_per_mol	https://pubchem.ncbi.nlm.nih.gov/compound/1052	nominal free-base molecular weight for unit sanity check only
+mgo_relative_efficacy	0.3333333333333333	fraction	https://doi.org/10.1172/JCI61319	Results and Figures 5E, 6A; approximate peak current at single high equal concentrations; illustrative efficacy assumption
