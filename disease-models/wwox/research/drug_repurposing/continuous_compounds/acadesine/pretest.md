@@ -1,0 +1,9 @@
+# Acadesine, intracellular energy sensing and native pH recovery
+
+28 November 2026 UTC · Queued continuous compound #217 · context_policy: QUESTION_DRIVEN.
+
+**Starting point.** Acadesine (AICAr riboside, CHEMBL1551724) appeared in the [LEGEND family-screen pilot](../../usable_compounds_it7_p2_20261029/pilot_subset.tsv) and the [later guard comparison](../../generation_it21_p2_20261103/results/actions_diff_guards_on_vs_off.tsv). Several AMPK-related edges were removed under the guard comparison. Verify the intracellular ribotide ZMP and substrate response rather than reusing those catalogue edges as direct parent engagement. Existing [Wwox pH and ASIC work](../amiloride/README.md) addresses extracellular event acidification. This comparison would test intracellular recovery and link it to preserved neural output. Primary reports identify AMPK–NHE5-related hippocampal pH recovery and AICAr–adenosine kinase dependence of an astrocyte substrate response. These are source leads at the opening checkpoint. [Primary pH study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4110295/) · [Primary astrocyte study](https://www.jneurosci.org/content/24/2/479)
+
+**Discriminating prediction.** At matched demand and first recruitment, a genotype-selective improvement in intracellular pH and energy recovery that accompanies ZMP and a native AMPK substrate response, and persists while the extracellular adenosine/A1 response is controlled, favors the intracellular branch. Recovery explained by lower recruitment and lost under A1 control favors suppression of workload. If native intracellular exposure and pathway response cannot be established, park the comparison.
+
+**Next.** Check free parent, intracellular ZMP and adenosine measurements, endogenous pH or energy readouts in held WWOX preparations and the feasibility of a matched-work reference. Reuse existing nucleotide-salvage and pH work.
