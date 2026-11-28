@@ -227,6 +227,7 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 | 221 | Roflumilast, PDE4-dependent cAMP decay versus prolonged late activity | At measured parent and N-oxide and matched initial recruitment, does PDE4 engagement extend useful recovery without increasing late recurrence? |
 | 222 | Nalfurafine, developmental KOR-dependent myelination versus acute neuronal suppression | At measured free parent and preserved recruitment, is post-washout first-sheath and conduction recovery dependent on oligodendroglial KOR? |
 | 223 | Lutein, retinal visual function versus postretinal transfer | At verified retinal exposure and matched optics, does retinal output explain a downstream change in WWOX, or is the principal limitation postretinal? |
+| 224 | Pyridoxamine, reactive carbonyls versus vitamin B6 salvage | At verified intact parent and matched PLP-dependent flux, does selective carbonyl buffering improve WWOX circuit recovery while preserving inhibition? |
 | Expansion | Reconcile unmapped pathways after each set of dossiers | Map remaining reproducible WWOX phenotypes, including metabolism, developmental cell fate and signaling, to a named molecule, an opposing mechanism and an accessible outcome. Include other drug classes and negative results. |
 
 **Research decisions.** Begin with the existing portfolio and active assignments to avoid duplicating a colleague's work. Before looking at the result, write which observation would favor each mechanism and what would lower priority. Prefer raw or processed primary datasets, matched comparisons and an independent system. Record provenance, units, exposure, replication unit and exclusions. Track seizure suppression, developmental change and adverse circuit effects separately. Distinguish tissue abundance, functional target engagement and organism-level response. Request a laboratory review when a contested assumption, denominator or sign could change the next experiment.
@@ -236,6 +237,8 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 **Resume.** Read the latest checkpoint below, the linked dossier and concurrent laboratory assignments. Continue unfinished work. When a further analysis could change the decision, run it. Otherwise record the stop/reopen condition, move to the next justified compound and advance immediately when running. The three-hour recall is a fallback for this same chat, effective around the clock until the operator changes it. Persist results on the shared repository, link the primary data and keep restricted source documents in their permitted location.
 
 ## Current checkpoint
+
+**Active: pyridoxamine.** Distinguish intact-parent carbonyl buffering from vitamin B6 cofactor salvage and from loss of an acute carbonyl-dependent inhibitory signal. [Prespecified comparison](pyridoxamine/pretest.md)
 
 **Completed: lutein.** Retain as a conditional retinal exposure and optical comparator. Park pediatric prioritization. The mixed-formula infant rod response used 39 descriptive records and a distinct adjusted subset. Reopen for verified retinal uptake and a matched retinal-to-cortical functional comparison in WWOX. [Dossier and replay](lutein/README.md)
 
