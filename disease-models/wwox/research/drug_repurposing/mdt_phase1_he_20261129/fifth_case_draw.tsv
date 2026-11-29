@@ -1,0 +1,232 @@
+# seed	20261129
+# checkpoint entries	235
+# park or defer entries	224
+# park or defer entries without a local folder link	0
+# population compounds	220
+# excluded	decanoic_acid (decision dossier OPP-08); oxcarbazepine (test case); sodium_lactate (decision dossier OPP-08); triheptanoin (decision dossier OPP-08)
+# eligible strata	14 of 21
+# negative control	oxcarbazepine	pool: oxcarbazepine, rufinamide
+# drawn stratum	development / missing_wwox_measurement (4 compounds)
+# fifth case	nicotinamide_riboside
+# fallback order	d_galactose, miglustat, nicotinamide
+compound	clinical_domain	park_reason	pathway	in_drawn_stratum
+acadesine	other	missing_wwox_measurement	Intracellular pH and purine signaling	
+acamprosate_calcium	other	missing_wwox_measurement		
+acetazolamide	seizure	other		
+acetoacetate	energy	exposure	Seizure circuits and substrate use	
+acetyl_l_carnitine	myelin_glia	exposure		
+acetylcysteine	myelin_glia	missing_wwox_measurement		
+acipimox	other	missing_wwox_measurement	NAD metabolism and fatty-acid supply	
+ademetionine	other	missing_wwox_measurement		
+agmatine	other	exposure	Seizure circuits	
+allopurinol	other	missing_wwox_measurement		
+alpha_gpc	other	missing_wwox_measurement	Myelin and glia	
+alpha_tocotrienol	energy	missing_wwox_measurement	Lipid redox and first myelination	
+amantadine	seizure	missing_wwox_measurement		
+ambroxol	development	exposure		
+amiloride	seizure	exposure	Seizure circuits	
+aminolevulinic_acid	energy	other	Energy metabolism	
+anakinra	other	developmental_stage		
+anserine	other	missing_wwox_measurement	Lipid aldehydes and glutathione competition	
+ascorbic_acid	other	other		
+baclofen	other	exposure		
+baricitinib	other	exposure	Myelin and glia	
+batyl_alcohol	other	missing_wwox_measurement	Myelin and glia	
+benfotiamine	energy	exposure		
+beta_alanine	other	developmental_stage	Lipid aldehydes and circuit effects	
+betaine	other	missing_wwox_measurement		
+bexarotene	myelin_glia	missing_wwox_measurement	Myelin and glia	
+bexicaserin	other	exposure		
+brivaracetam	seizure	negative_evidence		
+caffeine_citrate	seizure	exposure		
+calcitriol	myelin_glia	exposure	Myelin and glia	
+calcium_alpha_ketoglutarate	other	missing_wwox_measurement		
+cannabidiol	seizure	exposure		
+carabersat	seizure	exposure	Seizure circuits and propagation	
+carbamazepine	energy	exposure		
+carglumic_acid	other	safety		
+carisbamate	seizure	exposure		
+ceftriaxone	seizure	missing_wwox_measurement	Seizure circuits	
+celecoxib	other	exposure		
+cenobamate	other	missing_wwox_measurement		
+chlorzoxazone	other	missing_wwox_measurement	Seizure circuits	
+cilostazol	myelin_glia	missing_wwox_measurement	Myelin and glia	
+citicoline	myelin_glia	missing_wwox_measurement		
+clemastine	myelin_glia	exposure	Myelin and glia	
+clemizole	energy	exposure		
+clobazam	other	exposure		
+clonazepam	other	exposure	Seizure circuits	
+copper_histidinate	other	exposure		
+creatine	energy	negative_evidence		
+cysteamine_bitartrate	other	developmental_stage		
+d_bhb	energy	other		
+d_biotin	myelin_glia	missing_wwox_measurement		
+d_cycloserine	seizure	safety		
+d_galactose	development	missing_wwox_measurement		yes
+d_mannose	other	missing_wwox_measurement		
+d_pantothenate	energy	exposure		
+d_ribose	energy	exposure		
+dalfampridine	myelin_glia	exposure	Myelin and glia	
+dantrolene	energy	exposure		
+darigabat	seizure	missing_wwox_measurement	Seizure circuits	
+deferiprone	myelin_glia	missing_wwox_measurement		
+dextromethorphan	seizure	exposure		
+diazoxide	seizure	exposure		
+dichlorphenamide	other	other	Extracellular CA and NMDA afterdepolarization	
+dimethyl_fumarate	energy	exposure		
+dimethylglycine	energy	missing_wwox_measurement	Energy metabolism	
+dipyridamole	other	exposure		
+docosahexaenoic_acid	other	missing_wwox_measurement		
+doxecitine	energy	exposure		
+ebselen	energy	exposure		
+edaravone	energy	exposure		
+epalrestat	other	exposure		
+es_481	other	exposure		
+etifoxine	energy	exposure	Seizure circuits	
+fasudil	energy	other		
+felbamate	other	exposure		
+felodipine	other	exposure	Developmental signaling and cargo turnover	
+fenfluramine	other	exposure		
+fenofibrate	energy	developmental_stage	Energy metabolism	
+folinic_acid	energy	missing_wwox_measurement		
+fructose_bisphosphate	energy	exposure	Energy metabolism and seizure circuits	
+gabapentin	other	negative_evidence		
+gamma_glutamylcysteine	energy	exposure		
+geranylgeraniol	other	exposure		
+glycine	other	other		
+guanfacine	other	exposure		
+guanosine	other	missing_wwox_measurement		
+huperzine_a	seizure	missing_wwox_measurement	Seizure circuits	
+hydroxocobalamin	energy	missing_wwox_measurement		
+ibudilast	myelin_glia	missing_wwox_measurement	Inflammation and glial feedback	
+idebenone	energy	exposure		
+inosine	other	missing_wwox_measurement		
+istradefylline	seizure	missing_wwox_measurement	Seizure circuits	
+ivabradine	energy	missing_wwox_measurement		
+jbpos0101	other	exposure		
+l_4_chlorokynurenine	energy	missing_wwox_measurement	Seizure circuits and NMDA coagonist competition	
+l_arginine	other	exposure		
+l_asparagine	other	exposure		
+l_carnosine	other	other		
+l_citrulline	other	exposure		
+l_ergothioneine	other	missing_wwox_measurement		
+l_fucose	other	missing_wwox_measurement		
+l_glutamine	other	other		
+l_histidine	other	exposure	Seizure circuits	
+l_leucine	energy	developmental_stage		
+l_lysine	other	other		
+l_ornithine	other	missing_wwox_measurement		
+l_serine	other	missing_wwox_measurement		
+l_theanine	other	exposure		
+l_threonine	other	missing_wwox_measurement	Spinal motor circuit and amino-acid transport	
+l_tryptophan	other	exposure		
+l_valine	energy	exposure		
+lacosamide	seizure	missing_wwox_measurement		
+lamotrigine	other	developmental_stage		
+levacetylleucine	energy	missing_wwox_measurement		
+levetiracetam	seizure	missing_wwox_measurement		
+levocarnitine	other	other		
+losigamone	other	exposure	Seizure circuits and near-threshold recruitment	
+lutein	other	missing_wwox_measurement	Retinal visual function and postretinal transfer	
+magnesium_chloride	other	exposure		
+mavoglurant	other	missing_wwox_measurement		
+meclizine	energy	exposure	Energy metabolism	
+mefloquine	seizure	missing_wwox_measurement		
+melatonin	energy	exposure		
+menaquinone_4	energy	missing_wwox_measurement		
+metformin	other	developmental_stage		
+methsuximide	energy	exposure		
+methylene_blue	energy	exposure		
+miglustat	development	missing_wwox_measurement		yes
+minocycline	other	missing_wwox_measurement		
+mitapivat	energy	missing_wwox_measurement	Energy metabolism	
+mitoquinone	energy	exposure		
+montelukast	energy	exposure	Myelin and glia	
+myo_inositol	other	negative_evidence		
+n_acetyl_d_mannosamine	other	missing_wwox_measurement		
+n_acetylcysteine_amide	energy	missing_wwox_measurement		
+n_acetylglucosamine	myelin_glia	exposure		
+n_acetylneuraminic_acid	other	missing_wwox_measurement		
+nalfurafine	myelin_glia	exposure	Oligodendroglial KOR and first-sheath formation	
+nervonic_acid	other	missing_wwox_measurement	Myelin and glia	
+nicotinamide	development	missing_wwox_measurement		yes
+nicotinamide_riboside	development	missing_wwox_measurement		yes
+nicotinic_acid	myelin_glia	missing_wwox_measurement		
+olesoxime	other	missing_wwox_measurement		
+omaveloxolone	seizure	missing_wwox_measurement		
+ov329	other	safety		
+oxaloacetate	other	developmental_stage	Neurovascular glutamate and metabolism	
+oxytocin	other	exposure		
+padsevonil	other	missing_wwox_measurement	Seizure circuits	
+palmitoyl_oleoyl_phosphatidylserine	energy	missing_wwox_measurement		
+palmitoylethanolamide	myelin_glia	exposure		
+pantethine	other	missing_wwox_measurement		
+phenytoin	other	exposure		
+piracetam	other	exposure	Seizure circuits	
+pitolisant	seizure	missing_wwox_measurement		
+potassium_bromide	seizure	exposure		
+potassium_citrate	energy	missing_wwox_measurement		
+pregabalin	other	exposure		
+pregnenolone	other	missing_wwox_measurement		
+pridopidine	energy	missing_wwox_measurement	Energy metabolism and calcium homeostasis	
+primidone	energy	exposure		
+probenecid	seizure	exposure		
+procysteine	other	missing_wwox_measurement	Energy metabolism and glutathione	
+proglumide	other	missing_wwox_measurement	CCK-dependent recruitment and peptide turnover	
+propionate	development	exposure	Short-chain fatty acid sensing and carbon use	
+pyridoxamine	other	exposure	Carbonyl handling, GABA-A and vitamin B6 salvage	
+pyridoxine	other	missing_wwox_measurement		
+pyrroloquinoline_quinone	energy	developmental_stage	Energy metabolism	
+r_lipoic_acid	other	exposure		
+radiprodil	other	exposure	GluN2B-sensitive charge and late recurrence	
+relutrigine	other	exposure		
+remacemide	seizure	missing_wwox_measurement	Seizure circuits	
+ribitol	other	exposure		
+riboflavin	energy	negative_evidence		
+rilmenidine	energy	exposure	Mitochondrial turnover and reserve	
+riluzole	other	exposure		
+roflumilast	other	missing_wwox_measurement	PDE4, cAMP decay and late network response	
+rt001	energy	developmental_stage		
+rufinamide	seizure	missing_wwox_measurement		
+safinamide	other	developmental_stage	Sodium state, release and MAO-B	
+salbutamol	other	missing_wwox_measurement	Adrenergic signaling and glio-axonal energetic reserve	
+sapropterin	energy	missing_wwox_measurement		
+sarcosine	other	exposure		
+sobetirome	myelin_glia	missing_wwox_measurement		
+sodium_benzoate	other	exposure		
+sodium_dichloroacetate	energy	exposure	Energy metabolism	
+sodium_phenylbutyrate	energy	exposure		
+sodium_pyruvate	energy	exposure		
+sodium_selenate	energy	missing_wwox_measurement		
+sodium_selenite	other	exposure		
+soticlestat	other	exposure		
+spermidine	other	exposure		
+squalene	other	other		
+stiripentol	other	exposure		
+sulforaphane	myelin_glia	other		
+sultiame	energy	exposure		
+suvorexant	seizure	exposure	Seizure circuits	
+taurine	seizure	exposure		
+terazosin	energy	missing_wwox_measurement	Energy metabolism and synaptic reserve	
+tezampanel	other	exposure	Seizure circuits	
+thiamine	energy	developmental_stage		
+tiagabine	other	exposure		
+tideglusib	seizure	exposure	Developmental signalling	
+tocopheryl_acetate	energy	missing_wwox_measurement		
+topiramate	seizure	missing_wwox_measurement		
+trehalose	seizure	missing_wwox_measurement		
+triacetin	myelin_glia	missing_wwox_measurement		
+trimetazidine	energy	exposure	Fuel oxidation and mitochondrial stress	
+tudca	energy	missing_wwox_measurement		
+two_deoxy_d_glucose	seizure	exposure		
+ubiquinol	other	exposure		
+uridine_triacetate	other	negative_evidence		
+urolithin_a	energy	exposure		
+ursolic_acid	myelin_glia	exposure		
+valnoctamide	other	exposure	Seizure circuits and membrane lipid turnover	
+valproate	other	other		
+vatiquinone	energy	exposure		
+verapamil	other	exposure	Drug delivery and seizure circuits	
+vigabatrin	energy	missing_wwox_measurement		
+zinc_acetate	other	missing_wwox_measurement		
+zonisamide	energy	other		
