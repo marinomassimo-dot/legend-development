@@ -1658,9 +1658,9 @@
      "owner": "plan",
      "source": "checkpoint HE-AD section 3 item 2",
      "accepted_at": "2026-11-28T09:52:52Z",
-     "blocker": "dated item: not before 2026-11-29",
-     "no_condition": "the condition is a calendar date",
-     "updated_at": "2026-11-28T09:53:03Z"
+     "blocker": "Recheck done 2026-11-29T00:03Z (no consumer, digests match); deletion held: ADV said KEEP because the classifier refused the message that would authorise it; folder untouched, operator decides",
+     "no_condition": "waiting on the operator's decision to delete or keep files/adv174_negraes_custodian_he/; then HE deletes only that folder after re-checking the three digests",
+     "updated_at": "2026-11-29T00:04:17Z"
     },
     {
      "step": "ADV-315: blind extraction of Mu 2019, Crawford 2010, Palma 2022 calibration rows, then cell-by-cell comparison with the ADV-313 table",
@@ -1787,6 +1787,15 @@
      "accepted_at": "2026-11-28T16:18:11Z",
      "evidence": "commit d9a51f3da on development/main; advisor_pilot_20261113/brainstorm_20261116/adv336_blind_antibody_he_20261128/TABLE_ADV336_HE.md; receipts FTR-20261128-33914858-03, FTR-20261128-42397075-01",
      "updated_at": "2026-11-28T16:28:26Z"
+    },
+    {
+     "step": "Token-yield pilot follow-up IT-TOKEN-YIELD-FOLLOWUP-20261128: arm 1 on the CI follow-up of IT45's J01 landing b13ec1b69 (gate run #3007), registered before its outcome in HE_TOKEN_YIELD_RESULT.md; addendum with measured counts, acceptance and uncertainty",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "IT-TOKEN-YIELD-FOLLOWUP-20261128 (operator instruction in session; files/coordination/adv-codex-loop/meeting/TO-he-IT-TOKEN-YIELD-FOLLOWUP-20261128.md)",
+     "accepted_at": "2026-11-28T22:42:08Z",
+     "evidence": "files/coordination/adv-codex-loop/HE_TOKEN_YIELD_RESULT.md follow-up arm 1 outcome: gate run #3007 on b13ec1b6 success, counts recorded, comparison arm open",
+     "updated_at": "2026-11-28T23:21:52Z"
     }
    ]
   }
@@ -3168,6 +3177,13 @@
    "at": "2026-11-28T16:18:11Z",
    "source": "ADV-336 (cross-session message from ADV - CURRENT a5e6f2ad, 2026-11-28)",
    "step_sha256": "b76204634499",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T22:42:08Z",
+   "source": "IT-TOKEN-YIELD-FOLLOWUP-20261128 (operator instruction in session; files/coordination/adv-codex-loop/meeting/TO-he-IT-TOKEN-YIELD-FOLLOWUP-20261128.md)",
+   "step_sha256": "879acac795bc",
    "reopened_block": false,
    "authorised_by": null
   }
