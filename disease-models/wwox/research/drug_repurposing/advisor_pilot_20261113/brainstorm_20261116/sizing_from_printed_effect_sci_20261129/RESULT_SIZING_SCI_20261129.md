@@ -1,0 +1,16 @@
+# Animal-level sizing from the one printed Wwox cortical-slice effect (SCI, 2026-11-29; hypothesis level; reference genotype class only; no dose or regimen; not medical advice)
+
+**Why.** The shortlist of today (`missing_observation_shortlist_sci_20261129/SHORTLIST_SCI_20261129.md`) set "at least 6 animals per genotype" with no power basis and said so. ADV-303 was already delivered by IT on 2026-11-28 (`adv303_p47t_stage_markers_it_20261128/RESULT_ADV303_IT_20261128.md`, main `3206518d1`, blind recompute reproduced every number; step 0 of the assignment says stop), so this note takes the shortlist's own gap instead. It needs no laboratory data.
+
+**Rule fixed before computing.** Inputs only from the printed row: Breton 2021 (PMID 34634460) sIPSC mean amplitude 57.3 +/- 31.0 pA (S-control) against 27.5 +/- 19.4 pA (S-KO), text says standard deviation; 7 cells against 7 cells from 4 animals against 4 animals (programme table `inhibitory_defect_sci47_20261112/output/evidence.tsv`, rows E01 and E05; the animal components do not sum to the pooled 7 animals, so the animal counts are the weaker part). Method: two-sided alpha 0.05, power 0.8, normal approximation with a small-sample term, design effect 1 + (m - 1) x ICC for m cells per animal. The ICC is NOT printed anywhere in the held material, so it is a grid, not a result. Rejecting condition for the shortlist: if the animals per genotype needed under the printed effect exceed 6 at any ICC in the grid, the "6 per genotype" minimum is not defensible as a detection design.
+
+**Computed (pooled SD 25.86 pA; d = 1.15; recomputed from the two printed means and SDs).**
+
+| Effect assumed | Independent cells per group | m = 2 cells per animal, ICC 0.1 / 0.3 / 0.5 / 0.7 | m = 4, ICC 0.1 / 0.3 / 0.5 / 0.7 |
+|---|---|---|---|
+| Printed (d 1.15) | 13 | 8 / 9 / 10 / 12 animals per group | 5 / 7 / 9 / 11 |
+| Half of it (d 0.58, allowing for the usual shrinkage of a first reported effect) | 49 | 27 / 32 / 37 / 42 | 16 / 24 / 31 / 38 |
+
+**Reading.** (1) The printed cell-level contrast is itself marginal: with cells as the unit t is about 2.15 on 12 degrees of freedom (p about 0.05), and the animal-level contrast (4 against 4) cannot be tested from the print. (2) Under the printed effect, 6 animals per genotype suffices only with 4 cells per animal and an ICC at or below about 0.3; with 2 cells per animal it never does. Under half the effect no grid cell comes near 6. The rejecting condition is met for the minimum as written.
+
+**What changes.** In the shortlist, ranks 1, 2 and 4: replace "at least 6 animals per genotype" by "8 to 12 animals per genotype with at least 4 cells or samples per animal, litter as the cluster, and ICC estimated from the first cohort before any larger one is fixed"; the first cohort is an estimator of the variance the held material lacks, not a test. Limits: one readout (sIPSC amplitude under a 140 mM KCl pipette, which sets the chloride gradient and so says nothing about native E_GABA), one preparation, transfer to tissue panels (phospho-substrates, cytokines) is by analogy only because their between-animal variance is unmeasured; unit conversion and SDs are as printed, not re-read from the figure.
