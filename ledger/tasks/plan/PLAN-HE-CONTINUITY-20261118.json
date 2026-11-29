@@ -1796,6 +1796,15 @@
      "accepted_at": "2026-11-28T22:42:08Z",
      "evidence": "files/coordination/adv-codex-loop/HE_TOKEN_YIELD_RESULT.md follow-up arm 1 outcome: gate run #3007 on b13ec1b6 success, counts recorded, comparison arm open",
      "updated_at": "2026-11-28T23:21:52Z"
+    },
+    {
+     "step": "Cheaper-model test (read-only, bounded): one blind Haiku 5.5 delegate re-grades up to 12 pre-registered text atoms from the ADV-339 second-reader tables; report agreement, exact-quote pass rate and token units to ADV",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "CHECKPOINT_HE_20261129_AK.md section 2 item 2 (ADV message 2026-11-29)",
+     "accepted_at": "2026-11-29T10:52:13Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/checkpoint_he_20261120/HE_CHEAP_READER_RESULT_20261129.md (acceptance not met on A03; no practice change)",
+     "updated_at": "2026-11-29T10:58:29Z"
     }
    ]
   }
@@ -3184,6 +3193,13 @@
    "at": "2026-11-28T22:42:08Z",
    "source": "IT-TOKEN-YIELD-FOLLOWUP-20261128 (operator instruction in session; files/coordination/adv-codex-loop/meeting/TO-he-IT-TOKEN-YIELD-FOLLOWUP-20261128.md)",
    "step_sha256": "879acac795bc",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T10:52:13Z",
+   "source": "CHECKPOINT_HE_20261129_AK.md section 2 item 2 (ADV message 2026-11-29)",
+   "step_sha256": "66e35c7e51f0",
    "reopened_block": false,
    "authorised_by": null
   }
