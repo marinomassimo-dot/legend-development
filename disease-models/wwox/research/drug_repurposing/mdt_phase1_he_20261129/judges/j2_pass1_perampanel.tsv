@@ -1,0 +1,31 @@
+qid	text	mark	quote
+Q1	X	yes	**What WWOX adds.** `generic`. The seizure rationale (block of fast excitatory drive) would apply to many epilepsies.
+Q2	X	yes	Ties are marked: L1 in WWOX tissue, L2 and the WWOX-specific part of L4 have no measurement at all.
+Q3	X	yes	**Target verdict and drug verdict.** *Target (AMPAR) causally relevant in WWOX seizures:* unresolved
+Q4	X	yes	The held rival for a seizure benefit is any other discharge-reducing agent at matched effect
+Q5	X	yes	Assumptions: plasma free equals brain free (not shown), in-vitro buffers carry no albumin
+Q6	X	yes	Park any broad-recovery claim; keep only the symptomatic hypothesis in that window
+Q7	X	yes	Harm candidates: OPC AMPAR signalling is needed for oligodendrocyte survival
+Q8	X	yes	(1) Any perampanel arm in a WWOX preparation. (2) Brain free concentration in juvenile mice
+D1	X	partly	Whether to open a glial-recovery branch beside the symptomatic one
+D2	X	partly	Whether to open a glial-recovery branch beside the symptomatic one
+D3	X	no	
+D4	X	no	
+D5	X	partly	The least documented link is the exposure bridge.
+D6	X	no	
+D7	X	partly	Further available analysis is unlikely to change the choice because every open link needs tissue pharmacology.
+Q1	Y	yes	The Wwox neuronal-deletion hippocampus has a higher estimated fraction of Grik1 transcripts with the developmental GluK1c-like insert.
+Q2	Y	partly	L'analisi non osserva la risposta di un sistema WWOX trattato con perampanel.
+Q3	Y	partly	The evidence that perampanel inhibits postsynaptic kainate currents is direct; whether it also relieves this presynaptic restraint is unresolved.
+Q4	Y	yes	An early increase in the fraction of cells expressing a myelin marker can result from reducing neuronal activity in healthy cortex.
+Q5	Y	yes	La differenza fra matrici, tempi e quota effettivamente disponibile nel tessuto impedisce di usare il rapporto come margine terapeutico
+Q6	Y	yes	Il beneficio di rete da solo non giustifica avanzare sul recupero ampio.
+Q7	Y	yes	un antagonista potrebbe ridurre le scariche e compromettere la sopravvivenza delle cellule appena differenziate.
+Q8	Y	yes	Manca una misura della concentrazione libera che moduli le correnti della glia Wwox.
+D1	Y	yes	Il perampanel merita una verifica mirata sulla relazione tra eccitazione di rete e sopravvivenza degli oligodendrociti in maturazione.
+D2	Y	yes	Evidenza diretta di un effetto extraconvulsivo del farmaco in un tessuto lesionato.
+D3	Y	yes	In Bretón et al. Fig. 4G–H, spontaneous inhibitory currents in superficial pyramidal cells also had lower amplitude and frequency
+D4	Y	yes	Un eccesso di scariche sincronizzate potrebbe coesistere con un segnale assonale fisiologico insufficiente o mal distribuito ai precursori.
+D5	Y	yes	**Decision.** Prioritize the juvenile hippocampal release prediction for a circuit-specific test.
+D6	Y	yes	**Estimates retired.** The proposed 8/25 pools a threshold response with sustained complete remission
+D7	Y	partly	Per ora il dossier non sostiene una priorità per il recupero della mielina.

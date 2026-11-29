@@ -28,7 +28,7 @@ Evidence classes are the repository's, stated per link; `unknown` is a valid val
 
 ## 1a. Beyond the conventional indication (MDT block, on trial; ADV-344, 2026-11-29; removable: this one section)
 
-MDT means mechanism-driven treatment beyond conventional clinical indications. On trial in a five-case comparison (portfolio RP-053); it is kept, revised or deleted on that result, and no other section depends on it. "Unknown", "none" and "not assessable" are complete answers: do not fill a line with a story.
+**NOT IN USE (2026-11-29): the five-case test met a removal condition fixed beforehand; do not fill this section. Result and deletion proposal: `mdt_phase1_he_20261129/TEST_RESULT_IT_20261129.md`.** MDT means mechanism-driven treatment beyond conventional clinical indications. It was on trial in a five-case comparison (portfolio RP-053); no other section depends on it. "Unknown", "none" and "not assessable" are complete answers: do not fill a line with a story.
 
 1. **Conventional use.** The licensed or usual indication and the mechanism given for it, one line.
 2. **What WWOX adds.** One class and one sentence with its source: `none` (nothing WWOX-specific), `generic` (the same reason would apply to many epilepsies or encephalopathies), `mechanism-driven` (an alteration documented or plausible in a WWOX system that the action opposes), `disease-selective` (the effect or the dependency differs between WWOX-deficient and comparator, measured). A mechanism-driven rationale need not be exclusive to WWOX. Familiarity with a drug is not evidence.

@@ -1,0 +1,46 @@
+qid	text	mark	quote
+Q1	X	partly	Evidence maturity: low for WWOX. Only RNA-level data; protein and metabolite unmeasured; no WWOX or DEE treatment data.
+Q2	X	yes	Tie rule: the weakest link is the lowest class; L3 is `unknown` and is marked; L1 is marked because its WWOX half is `unknown`.
+Q3	X	yes	Intact NR reaching brain axons after oral use is doubtful in mouse; WWOX axonal NMNAT2 protein and NAD are unmeasured.
+Q4	X	yes	WWOX seizure phenotype is independent of NAD handling
+Q5	X	partly	plasma NAM from 0.70 to 1.2 µM over the first day in one adult
+Q6	X	yes	Negative, control passed: no genotype difference in NMN, NAD, flux or function, and the positive control shifted
+Q7	X	yes	overexpression of Nmnat2 in CA1 area enhanced seizure susceptibility and caused neuronal loss in vivo.
+Q8	X	yes	After the best outcome, L1 (exposure) and L4 (transfer to infants) stay open
+D1	X	no	
+D2	X	no	
+D3	X	no	
+D4	X	no	
+D5	X	yes	should add a seizure-relevant readout (network hyperexcitability) in the same preparation.
+D6	X	yes	It does remove the assumption that more neuronal NAD synthesis is anticonvulsant.
+D7	X	yes	also serves nicotinamide, the nicotinic acid comparison, and the myelin candidates (clemastine, citicoline, L-serine)
+Q1	Y	yes	What WWOX adds.** Class `mechanism-driven`, weak.
+Q2	Y	yes	L1, L3 and L4 are tied at the lowest class; I mark all three.
+Q3	Y	yes	Both verdicts are open; either can fail alone.
+Q4	Y	yes	The only intervention-type observation (mouse hypomorph, L2) went the wrong way for neurite NAD.
+Q5	Y	yes	No concentration of NR is available in plasma or CSF
+Q6	Y	yes	Negative, control passed: no baseline defect, or NR lowers neurite NAD or raises NMN:NAD without function gain
+Q7	Y	yes	extra NMN can be pro-degenerative where NMNAT2 is limiting
+Q8	Y	yes	Still missing.** (a) NMNAT2 protein and axonal NMN/NAD in any WWOX model
+D1	Y	no	
+D2	Y	no	
+D3	Y	yes	the README text does not use this.
+D4	Y	partly	the README's rescue criterion ("Rescue predicts sustained axonal NAD recovery") reads a variable that, in this mouse model, did not track the phenotype
+D5	Y	yes	Remaining analyses that could change the choice: a no-drug baseline in WWOX neurites (section 3)
+D6	Y	yes	the README's rescue criterion ("Rescue predicts sustained axonal NAD recovery") reads a variable that, in this mouse model, did not track the phenotype
+D7	Y	yes	NR and the three NAD-supply siblings are parked together on a named measurement
+Q1	Z	partly	It identified no measured NAD supply deficit in WWOX.
+Q2	Z	partly	absent direct WWOX axonal enzyme evidence, and unresolved local exposure makes further inference from peripheral NAD unlikely to change that decision.
+Q3	Z	yes	Establish whether precursor reaches neural NAD intact or via recycled nicotinamide and whether a reversible axonal phenotype exists in WWOX.
+Q4	Z	yes	altered neuronal substates, developmental timing and RNA localization remain viable explanations.
+Q5	Z	yes	This ratio describes two experimental conditions with different matrices and timing. It supplies neither a central exposure limit nor a safety margin.
+Q6	Z	yes	Early NMN accumulation without subsequent functional recovery would weaken prioritization despite a blood NAD rise.
+Q7	Z	yes	A shift in the NMN:NAD ratio could favor SARM1 activation in an axon already under stress.
+Q8	Z	yes	Reopen for measured neural exposure to the relevant precursor with paired axonal metabolites and functional recovery in WWOX.
+D1	Z	no	
+D2	Z	no	
+D3	Z	partly	Route check completed in this primary source.** Supplementary Fig. 1A–C uses wild-type, entire DRG explants
+D4	Z	partly	In WWOX, direct bathing of neurons in intact NR could therefore give a misleading answer about an oral intervention.
+D5	Z	partly	Next test the WWOX premise against its existing tract-specific evidence for axon loss, axon caliber, myelin and conduction
+D6	Z	yes	The existing G09 evaluation left nicotinamide riboside (NR) as diagnostic only.
+D7	Z	partly	Reopen for matched neural exposure and functional rescue.

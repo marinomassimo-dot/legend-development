@@ -1,0 +1,31 @@
+qid	text	mark	quote
+Q1	X	yes	**What WWOX adds.** `generic`. Reason: the one direct observation is acute seizure suppression in null mice
+Q2	X	yes	L1 and L4 are tied for lowest class and are both marked.
+Q3	X	yes	**Target verdict, drug verdict.** Target: not shown causally relevant
+Q4	X	yes	Strongest rival explanation for ethosuximide's pattern: a young-age effect plus a floor in wild type
+Q5	X	yes	coincide within 20%, so exposure cannot separate a WNT-marker route from a channel route
+Q6	X	yes	L1 down; effect general or age-plus-floor | Ethosuximide leaves first in vivo arm order
+Q7	X	yes	Cav3.1 knockdown shifts early cortical fate
+Q8	X	yes	**Still missing.** (a) any ethosuximide concentration in a Wwox-null pup, any matrix; (b) T-type current in Wwox neurons
+D1	X	partly	A second, developmental hypothesis (more cortical neurons through WNT/cell-cycle signalling) is a separate lead
+D2	X	partly	A second, developmental hypothesis (more cortical neurons through WNT/cell-cycle signalling) is a separate lead
+D3	X	no	
+D4	X	no	
+D5	X	yes	Remaining analyses likely to matter: a pup brain-level measurement (one experiment), then the shared native-current assay.
+D6	X	yes	the earlier ADV-158 line "three hits, none on a developing brain" did not use "prenatal".
+D7	X	partly	Whether the T-type attribution arm (parked, ADV-156) reopens
+Q1	Y	yes	Origin: the Wwox-null mouse PTZ experiment (WWOX-direct), not another disease.
+Q2	Y	partly	Premise: T-type block pulls back an excess created by loss of WWOX. UNKNOWN in WWOX.
+Q3	Y	partly	target expression is not drug selectivity or exposure
+Q4	Y	yes	the wild-type baseline is small but not zero, and lithium was still detected inside the same low range
+Q5	Y	yes	Culture medium, free brain exposure and human total plasma are different measurements.
+Q6	Y	yes	Adequate CaV3 engagement with unchanged initiation, maintenance and spread | Lower the proposed CaV3 contribution in this preparation.
+Q7	Y	yes	an acute reduction of seizures can coexist with a developmental cost in that model.
+Q8	Y	yes	the first measurement an exposure-controlled test needs is the brain exposure at the regimen of that experiment.
+D1	Y	yes	Our inference is that restoring cell-cycle exit in the appropriate progenitor state could increase neuronal yield.
+D2	Y	yes	Keep a developmental hypothesis for a direct perturbation test.
+D3	Y	yes	We independently read the pyramidal-cell firing curves in the original Supplementary Fig. S4A.
+D4	Y	yes	identical ethosuximide exposure could increase neuronal yield in a WNT-low compartment while having little benefit or a detrimental effect
+D5	Y	yes	prioritize one functional comparison of spontaneous cortical initiation and late maintenance.
+D6	Y	yes	Lower the priority of acute induction of a four-gene cell-cycle panel as a general neural mechanism of ethosuximide
+D7	Y	yes	the missing observation is ONE same-animal phospho-substrate panel (Wwox-null vs +/+, P14 and P20, lithium and ethosuximide arms)
