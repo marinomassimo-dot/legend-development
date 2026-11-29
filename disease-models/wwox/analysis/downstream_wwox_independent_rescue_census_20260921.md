@@ -741,3 +741,7 @@ Retrieved from **PubMed / PubMed Central**.
 ---
 
 **End of WAVE 2.** Not medical advice. Read-only toward every canonical file; nothing promoted, nothing committed.
+
+---
+
+**Dated annotation, 2026-11-29 (ADV; the census above is unchanged).** Row 6 (ethosuximide, 32000863) calls the effect "only in the null". Portfolio row RP-026 later qualified this: the null/wild-type difference is not separable from a young-age effect plus a floor effect (an inference from rat data), and no genotype-by-drug test exists. The MDT phase 1 proposal (mdt_phase1_he_20261129/PROPOSAL.md, section 0.1) restates the experiment (PTZ 30, ethosuximide pretreatment, Fig 7b) and keeps apart what it does not show: a causal role of Cav3, efficacy on spontaneous seizures, selectivity for the knockout. Read row 6 with those two notes.
