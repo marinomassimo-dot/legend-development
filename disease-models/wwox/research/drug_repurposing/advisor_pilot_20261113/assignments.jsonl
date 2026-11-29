@@ -875,3 +875,4 @@
 {"assessment": "HOST", "id": "ADV-343", "key": "mdt-05-critical-crosscheck-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-11-29T14:26:27Z"}
 {"assessment": "HOST", "id": "ADV-344", "key": "mdt-test-block-questions-cases-it", "origin": "host", "recipient": "Orchestrator", "state": "DRAFTED", "utc": "2026-11-29T14:27:14Z"}
 {"assessment": "HOST", "id": "ADV-345", "key": "mdt-five-case-production-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-11-29T14:42:43Z"}
+{"assessment": "HOST", "id": "ADV-346", "key": "mdt-test-five-items-check-he", "origin": "host", "recipient": "Harness", "state": "DRAFTED", "utc": "2026-11-29T17:23:09Z"}
