@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261128_014
-last_batch_commit_date: 2026-11-28
+last_batch_commit_id: BATCH_20261129_001
+last_batch_commit_date: 2026-11-29
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
 target_wm_version: WM_v7.29
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, IT successor 44; corroboration-independence batch ordered by ADV from the SCI result: sources behind CLAIM 014, 025, 028, 030, 036 and 038 named or pointed at, after a blind reader on the composed text). MINOR, no version bump.
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, IT successor 45; portfolio row RP-052: residual lde-rat Iba1-at-PND-5 wording in CLAIM 005 and 014, after a blind reader on the composed text). MINOR, no version bump.
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -164,8 +164,8 @@ and a mismatch is `BLOCK_SYSTEM` — reading history you cannot trust is worse t
 
 ```yaml
 fulltext_ledger_path: disease-models/wwox/registries/fulltext_read_receipts.jsonl
-fulltext_ledger_events: 4100
-fulltext_ledger_head: 583b47460c7e1b3a138c1814b2a91a8302db27cfed5431d6adf848657a2bdae2
+fulltext_ledger_events: 4101
+fulltext_ledger_head: 6d608b82d70bb584b3a37835d10c41b516a654cf7747d18d0d25aca1068eaf4a
 ```
 
 Maintained automatically — `fulltext_receipts.py record` re-anchors after every append.
