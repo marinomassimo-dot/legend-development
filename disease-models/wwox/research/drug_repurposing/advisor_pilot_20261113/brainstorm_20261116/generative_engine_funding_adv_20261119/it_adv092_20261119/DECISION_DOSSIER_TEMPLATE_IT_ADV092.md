@@ -37,6 +37,7 @@ MDT means mechanism-driven treatment beyond conventional clinical indications. O
 5. **Endpoint matched to the mechanism**, not only the indication's endpoint.
 6. **Still missing before a specialist could assess it**, one list.
 7. **Four separate lines, never merged:** scientific interest · evidence maturity · safety (field 2b) · Clinical Actionability (what a specialist could concretely discuss now; may be `none`).
+8. **Causal role, only where the hypothesis rests on one; one line per clinical domain** (seizure and motor apart): primary driver, amplifier, permissive, compensatory, downstream, concurrent independent, or `unresolved` (the default). Beside it the criteria that support it, each with a source or `not tested`: temporal precedence, necessity and sufficiency, anatomical dissociation, intervention, counterfactual, developmental stage, attribution to that phenotype.
 
 Guards: "no incremental rationale" and "parked again, with a stronger reason" are results. Two reports built on one paper are one source. Two speculative hypotheses that fit each other confirm neither. No regimen and no dose advice; research support for specialist evaluation, never a therapeutic recommendation.
 
