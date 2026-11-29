@@ -48,3 +48,7 @@ Q1 to Q8 follow the block's own lines, so B answering more of them is expected b
 ## Standing guards
 
 Two reports built on one paper are one source. Two speculative hypotheses that fit each other confirm neither. Scientific interest, evidence maturity, safety and Clinical Actionability stay four separate lines. No regimen, no dose advice. No individual-level information.
+
+## Dated corrections
+
+* **2026-11-29, after A' for case 4 (oxcarbazepine) had been run with the question table (ADV decision).** A' is the normal method without the block **and without the question table**; this file's "same reading exclusions" did not say so. SCI reruns A' for that case and runs the other two without the table. The first run is kept as **A'q** (question-aware, one case). A verifier reads each A' text, so source errors are counted on both arms. Consequence for reading the result: where the B producer had the table, a B against A' difference belongs to **block and questions together**, not to the block alone. A'q is judged as a side measure on that one case and reported apart (one case supports no general statement on what the questions alone give).
