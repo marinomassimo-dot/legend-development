@@ -1,0 +1,11 @@
+seed: 20261129
+checkpoint entries: 235
+park or defer entries: 224
+park or defer entries without a local folder link: 0
+population compounds: 220
+excluded: decanoic_acid (decision dossier OPP-08); oxcarbazepine (test case); sodium_lactate (decision dossier OPP-08); triheptanoin (decision dossier OPP-08)
+eligible strata: 14 of 21
+negative control: oxcarbazepine	pool: oxcarbazepine, rufinamide
+drawn stratum: development / missing_wwox_measurement (4 compounds)
+fifth case: nicotinamide_riboside
+fallback order: d_galactose, miglustat, nicotinamide

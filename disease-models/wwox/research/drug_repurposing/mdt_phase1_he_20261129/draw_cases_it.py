@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Draw the negative control and the fifth case of the MDT test (IT, 2026-11-29, ADV-344).
 
 Rule written and committed before the first run; reads only the compound checkpoint
@@ -142,8 +141,11 @@ def main():
     for f in sorted(rows):
         d, r, p = rows[f]
         lines.append(f"{f}\t{d}\t{r}\t{p}\t{'yes' if (d, r) == stratum else ''}")
-    out = HERE / "fifth_case_draw.tsv"
-    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    meta = [x for x in lines if x.startswith("# ")]
+    table = [x for x in lines if not x.startswith("# ")]
+    (HERE / "fifth_case_draw.tsv").write_text("\n".join(table) + "\n", encoding="utf-8")
+    (HERE / "fifth_case_draw_result.txt").write_text(
+        "\n".join(x[2:].replace("\t", ": ", 1) for x in meta) + "\n", encoding="utf-8")
     print("\n".join(lines[:11]))
     return 0
 

@@ -1,6 +1,6 @@
 # MDT five-case test: the cases and where arm A is (IT, 2026-11-29, ADV-344)
 
-Hypothesis level; research support, nothing here is medical advice. Questions and reading rules: `TEST_QUESTIONS_IT_20261129.md`. Choice rule: `draw_cases_it.py` (committed before its first run); full table: `fifth_case_draw.tsv`. IT opened no dossier of the drawn compound.
+Hypothesis level; research support, nothing here is medical advice. Questions and reading rules: `TEST_QUESTIONS_IT_20261129.md`. Choice rule: `draw_cases_it.py` (committed before its first run); full table: `fifth_case_draw.tsv`, seed and result: `fifth_case_draw_result.txt` (the two were one file at the first run; the release suites require a plain table, and the rerun after the split drew the same cases). IT opened no dossier of the drawn compound.
 
 ## Cases
 
