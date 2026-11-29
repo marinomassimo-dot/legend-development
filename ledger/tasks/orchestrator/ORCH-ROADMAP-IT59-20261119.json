@@ -763,6 +763,14 @@
      "accepted_at": "2026-11-28T19:25:07Z",
      "evidence": "ADV decision 2026-11-29 (message to IT45): ADV-339 closed, 8 of 23, BATCH_20261128_011 to 014",
      "updated_at": "2026-11-29T10:48:29Z"
+    },
+    {
+     "step": "ADV-344: MDT five-case test, IT part (block and recipes, pre-fixed questions, case choice, hand to SCI; then I and J as short plans after the test shows value)",
+     "status": "IN_PROGRESS",
+     "owner": "orchestrator",
+     "source": "ADV-344",
+     "accepted_at": "2026-11-29T14:37:46Z",
+     "updated_at": "2026-11-29T14:37:53Z"
     }
    ]
   }
@@ -1353,6 +1361,13 @@
    "at": "2026-11-28T19:25:07Z",
    "source": "ADV launch prompt of IT43 2026-11-28 and CHECKPOINT_IT_20261128_17 section 2 item 2",
    "step_sha256": "76ccd49aa8d3",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T14:37:46Z",
+   "source": "ADV-344",
+   "step_sha256": "2d161d4d34fb",
    "reopened_block": false,
    "authorised_by": null
   }
