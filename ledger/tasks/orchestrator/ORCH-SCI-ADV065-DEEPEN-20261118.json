@@ -1509,6 +1509,15 @@
      "accepted_at": "2026-11-29T19:21:59Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/RESULT_ADV348_SCI_20261129.md",
      "updated_at": "2026-11-29T19:35:15Z"
+    },
+    {
+     "step": "ADV-349: one compact reconciliation of the DisMech reports MDT_06 to MDT_09 against what LEGEND holds (contradictions, neglected evidence, new hypotheses, the 06b question, opportunities)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-349.md (ADV 2026-11-29, landed ddabba7d9)",
+     "accepted_at": "2026-11-29T20:35:00Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv349_dismech_reports_06_09_sci_20261129/RESULT_ADV349_SCI_20261129.md",
+     "updated_at": "2026-11-29T21:09:26Z"
     }
    ]
   }
@@ -2675,6 +2684,13 @@
    "step_sha256": "bcd9c047e63d",
    "reopened_block": false,
    "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T20:35:00Z",
+   "source": "assignments/ADV-349.md (ADV 2026-11-29, landed ddabba7d9)",
+   "step_sha256": "4d54b8d78baa",
+   "reopened_block": false,
+   "authorised_by": null
   }
  ],
  "DELEGATIONS": [
@@ -2717,7 +2733,8 @@
   "GSK-3 shared-premise follow-up: blind verification of the harm-cell statements (Ma 2017, Kim 2009, Hashimoto 2003 abstract, lithium label record, Cheng 2020 Fig 7 legends, tau anaesthesia source) (legend-delegate, 2026-11-20): asked sonnet/high; read back in the census: claude-sonnet-5-5 x10 turns, effort high x10; 16 tool uses, 9,716 output tokens, 527,975 cache-read tokens, born 22,643, peak context 93,115; blind (triples and primary sources only); no repository writes (report persisted verbatim: gsk3_shared_premise_sci_20261120/VERIFIER_REPORT_HARM_CELL_AS_DELIVERED_20261120.md). Result: all statements supported; narrowings applied: Kim 2009 mutant is Gsk3a-/- with conditional Gsk3b (alpha germline null), single-deletion no-phenotype is an unpublished observation; Ma 2017 n = 3 brains, genetic knockdown in a subset of cells; label statements carry hedges (may, bipolar I monotherapy only, hypo- or hyperthyroidism); Cheng 2020 text names only Wwox-/- for the LiCl result; tau hypothermia/anaesthesia source at abstract level (Planel 2007), post-mortem delay unreachable.",
   "ADV-280 increment 1: blind second reading of facts, five records (legend-delegate, 2026-11-25): asked sonnet/high; read back in the census: claude-sonnet-5-5 x31 turns, effort high x31; 56 tool uses, 27,937 output tokens, 3,360,709 cache-read tokens, peak context 198,004; blind (copies of the held source files and questions only; no repository, no first-reader conclusion); report returned as text (file write refused to it), condensed in BLIND_REPORT_INC1_SCI_20261125.md. Result: facts agreed with the first reader on all five records; its extra observations (unfilled placeholder, abstract against figure, identical SEMs) went into the result file.",
   "ADV-280 sentence-level second reading, ten records (legend-delegate, 2026-11-25): asked sonnet/high; read back in the census: claude-sonnet-5-5 x40 turns, effort high x40; 73 tool uses, 44,239 output tokens, 6,770,474 cache-read tokens, peak context 297,292; blind (copies of the held sources and the verbatim repository sentences; no first-reader conclusion); report returned as text, condensed in BLIND_SENTENCES_REPORT_ADV280_SCI_20261125.md. Result: MUST CHANGE on three sentences (two verified on the held files and graded strict, one kept loose), ADD on eight, STANDS on seven; the first reader's fact-level grading of strict 0 of 10 was thereby corrected to strict 2 of 10.",
-  "ADV-348 points (c) to (f), external literature and LEGEND comparison (legend-delegate, 2026-11-29): asked sonnet/high; read back in the census: claude-sonnet-5-5 x35 turns, effort high x35; 66 tool uses, 43,884 output tokens, 5,661,753 cache-read tokens, peak context 313,513; the delegate never saw the report (not supplied). Safeguard event: its first PubMed search for point (c) was stopped by a safety classifier; recorded, not retried, not reworded, no replacement search by me (a gap, not a negative). Result: d1 supported only in neonatal-rat injury models at abstract level, d2 has no memantine test and opposite-direction primaries, Manning 2011 full text read (protective exposure did not raise apoptosis; a thalamic signal at twice the single loading dose), no glutamate or excitotoxic-death measurement in any Wwox model. Three of its findings re-checked by me at the source (Manning quotations and thalamus p, the label's 15/8 step, the Breton burst passages): all reproduce."
+  "ADV-348 points (c) to (f), external literature and LEGEND comparison (legend-delegate, 2026-11-29): asked sonnet/high; read back in the census: claude-sonnet-5-5 x35 turns, effort high x35; 66 tool uses, 43,884 output tokens, 5,661,753 cache-read tokens, peak context 313,513; the delegate never saw the report (not supplied). Safeguard event: its first PubMed search for point (c) was stopped by a safety classifier; recorded, not retried, not reworded, no replacement search by me (a gap, not a negative). Result: d1 supported only in neonatal-rat injury models at abstract level, d2 has no memantine test and opposite-direction primaries, Manning 2011 full text read (protective exposure did not raise apoptosis; a thalamic signal at twice the single loading dose), no glutamate or excitotoxic-death measurement in any Wwox model. Three of its findings re-checked by me at the source (Manning quotations and thalamus p, the label's 15/8 step, the Breton burst passages): all reproduce.",
+  "ADV-349 D1 and D2, primary-level checks of the oligodendrocyte-lineage claims (13 papers) and of the PV, GABA-reversal and activity-myelin claims (14 papers) (legend-delegate, 2026-11-29, one at a time): asked sonnet/high; read back in the census: D1 claude-sonnet-5-5 x50 turns, effort high x50, 63 tool uses, 48,228 output tokens, peak context 219,243; D2 claude-sonnet-5-5 x77, effort high x77, 86 tool uses, 57,267 output tokens, peak context 270,702; neither saw the reports (paraphrased claims only, dose lines filtered). Access: Wiley, Taylor and Francis, Springer, Elsevier and one J Neurosci page blocked (403, challenge or redirect), recorded, not retried; 9 of 27 papers without published full text. D2 disclosed one mistyped identifier resembling the barred PMID 42422765 in an ID-conversion call: API error, no content, nothing read or used. Re-checked by me at the abstract: Manning 2008 (uninjured arm sentence), Wang 2026 (Wnt alone no effect), Kamen 2024 (title, quote), Rao 2023 (5/37, aminoglycosides), Repudi 2021, Lipkin 2023, Bravo-Rossainz Baez 2026: all reproduce; D1 called the protective-doses sentence the final sentence of the Manning abstract (it is the penultimate): immaterial."
  ],
  "WAVE_1_RESULT": {
   "WAVE": "ADV-280 (increments 1 and 2)",

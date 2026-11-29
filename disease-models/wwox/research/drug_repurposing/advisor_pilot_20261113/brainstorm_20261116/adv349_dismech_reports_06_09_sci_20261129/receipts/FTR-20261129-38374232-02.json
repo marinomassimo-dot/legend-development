@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-38374232-02",
+ "event_at": "2026-11-29T21:03:00Z",
+ "analysis_at": "2026-11-29T21:00Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "38374232",
+  "doi": "10.1038/s41598-024-53615-x"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "files/fulltext/PMID38374232_Kamen2024_epmc_core.json",
+ "source_fingerprint": "bd941b98b55d3bdb19f0f074d8b682bc8794b63c19a3580736d586874506998d",
+ "workflow": "ADV-349 SCI reconciliation of the external DisMech reports MDT_06 to MDT_09; context_policy QUESTION_DRIVEN; abstract from the Europe PMC REST core record (also read through the PubMed tool)",
+ "evidence_basis": [
+  "Abstract only (the delegate read the PMC full text: mouse OPCs from about 1 month to over 9 months, no neonatal cell). The title, read through PubMed, carries 'ageing'. Question: age of the OPCs behind the NMDAR-surface statement used in MDT_07 F6.",
+  "verbatim_locator [Abstract] \"We find that clemastine and metformin extend the window of NMDAR surface expression, promoting an NMDAR-rich OPC state.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv349_dismech_reports_06_09_sci_20261129/RESULT_ADV349_SCI_20261129.md"
+ ]
+}

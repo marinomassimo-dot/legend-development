@@ -1,0 +1,37 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-37690372-02",
+ "event_at": "2026-11-29T21:02:00Z",
+ "analysis_at": "2026-11-29T21:00Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "37690372",
+  "doi": "10.1016/j.seizure.2023.09.007"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "files/fulltext/PMID37690372_Rao2023_epmc_core.json",
+ "source_fingerprint": "839277b81535d8cce7982aee1188d55760d1822ec9d7d03e53424fcd6d11e97e",
+ "workflow": "ADV-349 SCI reconciliation of the external DisMech reports MDT_06 to MDT_09; context_policy QUESTION_DRIVEN; abstract from the Europe PMC REST core record (also read through the PubMed tool)",
+ "evidence_basis": [
+  "Abstract only; the per-trial counts behind 5/37 and 0/13 were not read in this review (they are held for the two trials in the ADV-065 note); question: the hearing-impairment counts and co-exposure quoted by MDT_07.",
+  "verbatim_locator [Abstract] \"Overall, hearing impairment was detected in 5/37 surviving infants in the bumetanide group vs. 0/13 in controls.\"",
+  "verbatim_locator [Abstract] \"Four of the five infants with hearing impairment had received aminoglycosides concurrently.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv349_dismech_reports_06_09_sci_20261129/RESULT_ADV349_SCI_20261129.md"
+ ]
+}
