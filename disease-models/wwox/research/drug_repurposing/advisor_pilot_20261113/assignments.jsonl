@@ -880,3 +880,4 @@
 {"assessment": "HOST", "id": "ADV-348", "key": "memantine-dismech-report-crosscheck-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-11-29T18:44:27Z"}
 {"assessment": "HOST", "id": "ADV-349", "key": "dismech-reports-06-09-reconciliation-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-11-29T20:32:35Z"}
 {"assessment": "HOST", "id": "ADV-350", "key": "dismech-mdt10-late-opc-reversibility-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-11-29T20:35:49Z"}
+{"assessment": "HOST", "id": "ADV-351", "key": "dismech-mdt11-sterol-cntn1-opc-reproduction-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-11-29T21:42:41Z"}
