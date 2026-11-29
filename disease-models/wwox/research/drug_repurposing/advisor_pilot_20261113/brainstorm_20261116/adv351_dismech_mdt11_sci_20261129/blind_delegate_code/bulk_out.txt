@@ -1,0 +1,143 @@
+cortex ['CRTX_S_Ctrl_1', 'CRTX_S_Ctrl_2', 'CRTX_S_Ctrl_3', 'CRTX_S_Ctrl_4', 'CRTX_S_KO_1', 'CRTX_S_KO_2', 'CRTX_S_KO_3'] {'transcripts': 111083, 'unmapped': 0, 'unmapped_tpm': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'genes': 34794, 'colsum': [1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0]}
+hippo ['S_Ctrl_1', 'S_Ctrl_2', 'S_KO_1', 'S_KO_2', 'S_KO_3', 'N_Ctrl_1', 'N_Ctrl_2', 'N_KO_1', 'N_KO_2', 'KO_1', 'KO_2', 'WT_1', 'WT_2', 'WT_3'] {'transcripts': 111083, 'unmapped': 0, 'unmapped_tpm': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'genes': 34794, 'colsum': [1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0, 1000000.0]}
+organoid ['cko1', 'cko2', 'cko3', 'cko4', 'cwt1', 'cwt2'] {'genes': 35337, 'dup': 0, 'lib': [38725700.0, 41153292.0, 38206349.0, 34206112.0, 37256192.0, 29979207.0]}
+
+Q1 cortex_S {"n": 19, "down": 17, "median": -0.4565020646429234, "mean": -0.3990619929441735, "rb": -0.36491950865949496, "bg_median": -0.19793440514286598, "bg_frac_down": 0.7148088807507439, "ngenes": 13126, "n_assign": 35, "rank_rb_low": 5, "rank_median_low": 2, "rank_relmedian_low": 1, "rank_ndown_high": 7, "rank_abs_rb": 10, "rank_abs_median": 2, "perm_rb_range": [-0.5479394297141342, 0.4997209205205735], "perm_med_range": [-0.5017491966636278, 0.44067441269931873], "missing_sterol": [], "per_gene": {"Hmgcr": -0.724, "Hmgcs1": -0.504, "Mvd": -0.478, "Mvk": -0.351, "Pmvk": -0.457, "Idi1": -0.476, "Fdft1": 0.047, "Sqle": -0.594, "Lss": -0.463, "Cyp51": -0.514, "Tm7sf2": -0.146, "Msmo1": -0.766, "Nsdhl": -0.263, "Hsd17b7": 0.048, "Ebp": -0.431, "Sc5d": -0.323, "Dhcr7": -0.225, "Dhcr24": -0.832, "Acat2": -0.128}}
+
+Q1 hippo_S {"n": 19, "down": 19, "median": -0.7814406031614274, "mean": -0.7718712361237507, "rb": -0.5447656271417438, "bg_median": -0.3818580880726279, "bg_frac_down": 0.8178435895527941, "ngenes": 13458, "n_assign": 10, "rank_rb_low": 3, "rank_median_low": 1, "rank_relmedian_low": 1, "rank_ndown_high": 2, "rank_abs_rb": 4, "rank_abs_median": 2, "perm_rb_range": [-0.6892860919319654, 0.7489709838999612], "perm_med_range": [-0.7814406031614274, 0.8162795297378684], "missing_sterol": [], "per_gene": {"Hmgcr": -0.781, "Hmgcs1": -0.945, "Mvd": -0.819, "Mvk": -0.778, "Pmvk": -0.349, "Idi1": -1.16, "Fdft1": -0.635, "Sqle": -0.682, "Lss": -1.179, "Cyp51": -0.832, "Tm7sf2": -1.083, "Msmo1": -1.373, "Nsdhl": -0.2, "Hsd17b7": -0.81, "Ebp": -0.687, "Sc5d": -0.279, "Dhcr7": -0.636, "Dhcr24": -0.991, "Acat2": -0.448}}
+
+Q1 hippo_N {"n": 19, "down": 19, "median": -0.991511990077786, "mean": -0.8744821566266694, "rb": -0.6905479673961572, "bg_median": -0.2518027468537887, "bg_frac_down": 0.7208918249380677, "ngenes": 13340, "n_assign": 6, "rank_rb_low": 1, "rank_median_low": 1, "rank_relmedian_low": 1, "rank_ndown_high": 2, "rank_abs_rb": 2, "rank_abs_median": 2, "perm_rb_range": [-0.6905479673961572, 0.6905479673961572], "perm_med_range": [-0.991511990077786, 0.991511990077786], "missing_sterol": [], "per_gene": {"Hmgcr": -0.995, "Hmgcs1": -1.307, "Mvd": -0.992, "Mvk": -1.107, "Pmvk": -0.457, "Idi1": -1.253, "Fdft1": -0.844, "Sqle": -1.127, "Lss": -0.122, "Cyp51": -1.196, "Tm7sf2": -0.774, "Msmo1": -1.469, "Nsdhl": -0.746, "Hsd17b7": -0.426, "Ebp": -1.004, "Sc5d": -0.286, "Dhcr7": -0.835, "Dhcr24": -0.997, "Acat2": -0.677}}
+
+Q1 hippo_null {"n": 19, "down": 19, "median": -0.5137496035409814, "mean": -0.4972191315305475, "rb": -0.5813528844359939, "bg_median": -0.20430480298201714, "bg_frac_down": 0.8079794856324006, "ngenes": 13278, "n_assign": 10, "rank_rb_low": 1, "rank_median_low": 1, "rank_relmedian_low": 1, "rank_ndown_high": 3, "rank_abs_rb": 2, "rank_abs_median": 1, "perm_rb_range": [-0.5813528844359939, 0.6822257771285443], "perm_med_range": [-0.5137496035409814, 0.44130167472514215], "missing_sterol": [], "per_gene": {"Hmgcr": -0.465, "Hmgcs1": -0.553, "Mvd": -0.434, "Mvk": -0.083, "Pmvk": -0.579, "Idi1": -0.739, "Fdft1": -0.285, "Sqle": -0.246, "Lss": -0.883, "Cyp51": -0.514, "Tm7sf2": -0.271, "Msmo1": -0.702, "Nsdhl": -0.428, "Hsd17b7": -0.144, "Ebp": -0.875, "Sc5d": -0.64, "Dhcr7": -0.676, "Dhcr24": -0.639, "Acat2": -0.291}}
+
+Q1 organoid {"n": 19, "down": 17, "median": -0.27636303298481213, "mean": -0.2936782609672128, "rb": -0.592747201150353, "bg_median": 0.0292353840896451, "bg_frac_down": 0.4671034290493449, "ngenes": 14367, "n_assign": 15, "rank_rb_low": 1, "rank_median_low": 1, "rank_relmedian_low": 1, "rank_ndown_high": 2, "rank_abs_rb": 3, "rank_abs_median": 1, "perm_rb_range": [-0.592747201150353, 0.6055859609995158], "perm_med_range": [-0.27636303298481213, 0.22993080143393385], "missing_sterol": [], "per_gene": {"HMGCR": 0.019, "HMGCS1": -0.537, "MVD": -0.573, "MVK": -0.234, "PMVK": -0.443, "IDI1": -0.63, "FDFT1": -0.279, "SQLE": -0.15, "LSS": -0.153, "CYP51A1": -0.276, "TM7SF2": -0.175, "MSMO1": -0.106, "NSDHL": -0.268, "HSD17B7": 0.02, "EBP": -0.568, "SC5D": -0.47, "DHCR7": -0.318, "DHCR24": -0.329, "ACAT2": -0.111}}
+
+Sensitivity of Q1 to filter threshold
+cortex_S 0.0 19 17 -0.457 -0.51 20492
+cortex_S 0.5 19 17 -0.457 -0.385 14328
+cortex_S 2.0 19 17 -0.457 -0.351 11671
+cortex_S 5.0 17 16 -0.457 -0.384 9390
+hippo_S 0.0 19 19 -0.781 -0.706 22308
+hippo_S 0.5 19 19 -0.781 -0.566 14699
+hippo_S 2.0 19 19 -0.781 -0.527 11977
+hippo_S 5.0 19 19 -0.781 -0.512 9650
+hippo_N 0.0 19 19 -0.992 -0.791 21925
+hippo_N 0.5 19 19 -0.992 -0.7 14577
+hippo_N 2.0 19 19 -0.992 -0.685 11908
+hippo_N 5.0 19 19 -0.992 -0.687 9619
+hippo_null 0.0 19 19 -0.514 -0.724 22390
+hippo_null 0.5 19 19 -0.514 -0.596 14520
+hippo_null 2.0 19 19 -0.514 -0.573 11766
+hippo_null 5.0 19 19 -0.514 -0.572 9271
+organoid 0.0 19 17 -0.276 -0.697 24639
+organoid 0.5 19 17 -0.276 -0.61 15561
+organoid 2.0 19 17 -0.276 -0.579 13179
+organoid 5.0 19 17 -0.276 -0.565 11449
+
+Q2
+shared genes 10718 collisions 0 sterol shared 19
+all shared: frac down in cortex 0.7343 organoid 0.4835 both 0.3386
+non-sterol frac both 0.3377
+sterol: down both 16 of 19 down cortex 17 down org 17
+sterol not down in both: [('FDFT1', 0.047, -0.279), ('HMGCR', -0.724, 0.019), ('HSD17B7', 0.048, 0.02)]
+expression-matched (2D 5x5 bins): expected 7.24 p 4.5e-05
+expression-matched (2D 10x10 bins): expected 7.07 p 4.5e-05
+expression-matched (2D 20x20 bins): expected 6.63 p 5e-06
+|change|-magnitude-matched (2D 5x5 bins): expected 6.39 p 1e-05
+|change|-magnitude-matched (2D 10x10 bins): expected 6.54 p 1e-05
+expression+magnitude matched (4D 4): expected 7.20 p 3e-05
+expression+magnitude matched (4D 5): expected 7.37 p 1.5e-05
+joint excess_fraction_down_both: observed 0.5044 rank 6/525 (p=0.0114) range [-0.424,0.584]
+joint n_sterol_down_both: observed 16.0000 rank 10/525 (p=0.0190) range [0.000,17.000]
+joint mean_rankbiserial: observed -0.4724 rank 13/525 (p=0.0248) range [-0.573,0.558]
+joint max_rankbiserial(weaker arm): observed -0.3641 rank 25/525 (p=0.0476) range [-0.557,0.605]
+
+Q5/Q6 bulk: log2 diff (ctrl mean linear, ko mean linear, passes filter)
+Cntn1    cortex_S    d=-0.094 ctrl=39.92 ko=36.80 pass=True overlap frac_genes_lower=0.621
+Cntn1    hippo_S     d=-0.752 ctrl=76.17 ko=44.84 pass=True all KO below frac_genes_lower=0.182
+Cntn1    hippo_N     d=-0.601 ctrl=72.14 ko=47.21 pass=True all KO below frac_genes_lower=0.220
+Cntn1    hippo_null  d=-0.162 ctrl=72.47 ko=64.66 pass=True all KO below frac_genes_lower=0.576
+Cntn1    organoid    d=-0.154 ctrl=37.82 ko=34.09 pass=True overlap frac_genes_lower=0.301
+Nrg1     cortex_S    d=-0.166 ctrl=2.77 ko=2.09 pass=True overlap frac_genes_lower=0.537
+Nrg1     hippo_S     d=-1.229 ctrl=6.86 ko=2.44 pass=True all KO below frac_genes_lower=0.040
+Nrg1     hippo_N     d=+0.219 ctrl=2.52 ko=3.33 pass=True overlap frac_genes_lower=0.851
+Nrg1     hippo_null  d=+0.197 ctrl=3.61 ko=4.07 pass=True overlap frac_genes_lower=0.935
+Nrg1     organoid    d=-0.271 ctrl=8.70 ko=7.33 pass=True overlap frac_genes_lower=0.188
+Nrg3     cortex_S    d=+0.039 ctrl=9.49 ko=9.66 pass=True overlap frac_genes_lower=0.752
+Nrg3     hippo_S     d=+0.167 ctrl=14.35 ko=16.56 pass=True overlap frac_genes_lower=0.887
+Nrg3     hippo_N     d=+0.629 ctrl=10.65 ko=17.17 pass=True all KO above frac_genes_lower=0.956
+Nrg3     hippo_null  d=+0.106 ctrl=13.77 ko=14.89 pass=True all KO above frac_genes_lower=0.895
+Nrg3     organoid    d=+0.206 ctrl=5.13 ko=6.14 pass=True overlap frac_genes_lower=0.690
+Nfasc    cortex_S    d=-0.993 ctrl=126.14 ko=62.53 pass=True all KO below frac_genes_lower=0.028
+Nfasc    hippo_S     d=-1.315 ctrl=107.88 ko=43.58 pass=True all KO below frac_genes_lower=0.030
+Nfasc    hippo_N     d=-0.971 ctrl=82.51 ko=43.23 pass=True all KO below frac_genes_lower=0.077
+Nfasc    hippo_null  d=-1.266 ctrl=67.07 ko=27.27 pass=True all KO below frac_genes_lower=0.008
+Nfasc    organoid    d=+0.366 ctrl=174.13 ko=225.85 pass=True all KO above frac_genes_lower=0.817
+Ncam1    cortex_S    d=-0.233 ctrl=138.33 ko=116.59 pass=True overlap frac_genes_lower=0.459
+Ncam1    hippo_S     d=+0.149 ctrl=82.08 ko=91.43 pass=True all KO above frac_genes_lower=0.881
+Ncam1    hippo_N     d=-0.332 ctrl=86.73 ko=68.83 pass=True all KO below frac_genes_lower=0.427
+Ncam1    hippo_null  d=-0.011 ctrl=68.21 ko=67.85 pass=True overlap frac_genes_lower=0.796
+Ncam1    organoid    d=+0.120 ctrl=323.30 ko=350.35 pass=True overlap frac_genes_lower=0.601
+Bdnf     cortex_S    d=+0.005 ctrl=2.47 ko=2.47 pass=True overlap frac_genes_lower=0.720
+Bdnf     hippo_S     d=-0.198 ctrl=7.12 ko=7.44 pass=True overlap frac_genes_lower=0.681
+Bdnf     hippo_N     d=-0.265 ctrl=7.41 ko=6.00 pass=True overlap frac_genes_lower=0.488
+Bdnf     hippo_null  d=-0.446 ctrl=7.93 ko=5.60 pass=True all KO below frac_genes_lower=0.166
+Bdnf     organoid    d=-0.129 ctrl=0.30 ko=0.19 pass=False overlap frac_genes_lower=nan
+Lingo1   cortex_S    d=-0.401 ctrl=327.71 ko=250.03 pass=True overlap frac_genes_lower=0.274
+Lingo1   hippo_S     d=-0.422 ctrl=141.95 ko=116.14 pass=True overlap frac_genes_lower=0.456
+Lingo1   hippo_N     d=-0.138 ctrl=135.85 ko=122.98 pass=True overlap frac_genes_lower=0.605
+Lingo1   hippo_null  d=-0.189 ctrl=99.72 ko=87.08 pass=True overlap frac_genes_lower=0.528
+Lingo1   organoid    d=-0.047 ctrl=223.24 ko=215.60 pass=True overlap frac_genes_lower=0.417
+Apoe     cortex_S    d=+0.059 ctrl=7587.97 ko=8006.95 pass=True overlap frac_genes_lower=0.769
+Apoe     hippo_S     d=-0.451 ctrl=3972.89 ko=3023.71 pass=True overlap frac_genes_lower=0.425
+Apoe     hippo_N     d=+0.227 ctrl=3671.09 ko=4299.17 pass=True all KO above frac_genes_lower=0.854
+Apoe     hippo_null  d=-0.070 ctrl=2649.10 ko=2534.17 pass=True overlap frac_genes_lower=0.725
+Apoe     organoid    d=+1.124 ctrl=40.03 ko=87.00 pass=True overlap frac_genes_lower=0.974
+Abca1    cortex_S    d=-0.486 ctrl=2.63 ko=1.52 pass=True overlap frac_genes_lower=0.200
+Abca1    hippo_S     d=+0.182 ctrl=6.43 ko=8.49 pass=True overlap frac_genes_lower=0.891
+Abca1    hippo_N     d=-0.220 ctrl=6.50 ko=5.39 pass=True all KO below frac_genes_lower=0.528
+Abca1    hippo_null  d=-0.341 ctrl=6.03 ko=4.52 pass=True all KO below frac_genes_lower=0.285
+Abca1    organoid    d=+0.537 ctrl=3.43 ko=5.50 pass=True all KO above frac_genes_lower=0.897
+Ldlr     cortex_S    d=-1.101 ctrl=13.48 ko=6.09 pass=True all KO below frac_genes_lower=0.019
+Ldlr     hippo_S     d=-0.952 ctrl=6.17 ko=2.86 pass=True all KO below frac_genes_lower=0.094
+Ldlr     hippo_N     d=-1.027 ctrl=5.67 ko=2.27 pass=True all KO below frac_genes_lower=0.065
+Ldlr     hippo_null  d=-0.895 ctrl=3.99 ko=1.70 pass=True all KO below frac_genes_lower=0.025
+Ldlr     organoid    d=+0.263 ctrl=206.51 ko=248.95 pass=True all KO above frac_genes_lower=0.741
+Srebf2   cortex_S    d=-0.680 ctrl=174.28 ko=109.44 pass=True all KO below frac_genes_lower=0.095
+Srebf2   hippo_S     d=-0.362 ctrl=102.17 ko=83.61 pass=True overlap frac_genes_lower=0.522
+Srebf2   hippo_N     d=-0.149 ctrl=90.25 ko=81.99 pass=True overlap frac_genes_lower=0.594
+Srebf2   hippo_null  d=-0.352 ctrl=73.95 ko=57.94 pass=True all KO below frac_genes_lower=0.269
+Srebf2   organoid    d=-0.167 ctrl=1315.01 ko=1173.04 pass=True overlap frac_genes_lower=0.288
+
+Q7
+organoid sterol n genes 19 of 19 mean<1: []
+organoid neuron n genes 3 of 3 mean<1: []
+organoid astro n genes 5 of 5 mean<1: ['AQP4']
+  cwt1            sterol +0.171 neuron +0.240 astro -0.412
+  cwt2            sterol +0.220 neuron +0.176 astro -0.724
+  cko1            sterol -0.129 neuron -0.222 astro +0.396
+  cko2            sterol +0.009 neuron +0.100 astro -0.224
+  cko3            sterol -0.211 neuron -0.334 astro +0.701
+  cko4            sterol -0.060 neuron +0.040 astro +0.263
+  organoid r(sterol,neuron) all=+0.920 within-genotype=+0.917
+  organoid r(sterol,astro) all=-0.979 within-genotype=-0.968
+  organoid r(neuron,astro) all=-0.907 within=-0.809
+  organoid sterol KO-ctrl mean score diff -0.294
+  organoid neuron KO-ctrl mean score diff -0.312
+  organoid astro KO-ctrl mean score diff +0.852
+cortex_S sterol n genes 19 of 19 mean<1: []
+cortex_S neuron n genes 3 of 3 mean<1: []
+cortex_S astro n genes 5 of 5 mean<1: []
+  CRTX_S_Ctrl_1   sterol +0.295 neuron -0.381 astro +0.070
+  CRTX_S_Ctrl_2   sterol +0.205 neuron +0.294 astro -0.068
+  CRTX_S_Ctrl_3   sterol -0.019 neuron +0.007 astro -0.380
+  CRTX_S_Ctrl_4   sterol +0.202 neuron -0.003 astro +0.044
+  CRTX_S_KO_1     sterol +0.143 neuron +0.049 astro +0.080
+  CRTX_S_KO_2     sterol -0.551 neuron -0.027 astro -0.089
+  CRTX_S_KO_3     sterol -0.276 neuron +0.061 astro +0.342
+  cortex_S r(sterol,neuron) all=-0.130 within-genotype=-0.056
+  cortex_S r(sterol,astro) all=-0.027 within-genotype=+0.474
+  cortex_S r(neuron,astro) all=-0.086 within=-0.169
+  cortex_S sterol KO-ctrl mean score diff -0.399
+  cortex_S neuron KO-ctrl mean score diff +0.049
+  cortex_S astro KO-ctrl mean score diff +0.194

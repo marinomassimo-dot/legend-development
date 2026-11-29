@@ -1,0 +1,96 @@
+contrast	set	left_out_kind	left_out	value1	value2
+cortex_S_GSE158682	STEROL_REPORT19	sample	CRTX_S_Ctrl_1	-0.373	-0.332
+cortex_S_GSE158682	STEROL_REPORT19	sample	CRTX_S_Ctrl_2	-0.462	-0.407
+cortex_S_GSE158682	STEROL_REPORT19	sample	CRTX_S_Ctrl_3	-0.495	-0.337
+cortex_S_GSE158682	STEROL_REPORT19	sample	CRTX_S_Ctrl_4	-0.420	-0.335
+cortex_S_GSE158682	STEROL_REPORT19	sample	CRTX_S_KO_1	-0.566	-0.425
+cortex_S_GSE158682	STEROL_REPORT19	sample	CRTX_S_KO_2	-0.288	-0.342
+cortex_S_GSE158682	STEROL_REPORT19	sample	CRTX_S_KO_3	-0.430	-0.230
+cortex_S_GSE158682	MYELIN	sample	CRTX_S_Ctrl_1	-0.869	-0.926
+cortex_S_GSE158682	MYELIN	sample	CRTX_S_Ctrl_2	-1.015	-0.938
+cortex_S_GSE158682	MYELIN	sample	CRTX_S_Ctrl_3	-1.110	-0.930
+cortex_S_GSE158682	MYELIN	sample	CRTX_S_Ctrl_4	-0.935	-0.912
+cortex_S_GSE158682	MYELIN	sample	CRTX_S_KO_1	-1.007	-0.868
+cortex_S_GSE158682	MYELIN	sample	CRTX_S_KO_2	-0.797	-0.910
+cortex_S_GSE158682	MYELIN	sample	CRTX_S_KO_3	-1.163	-0.953
+organoid_GSE156243	STEROL_REPORT19	sample	cwt1	-0.340	-0.646
+organoid_GSE156243	STEROL_REPORT19	sample	cwt2	-0.276	-0.506
+organoid_GSE156243	STEROL_REPORT19	sample	cko1	-0.257	-0.604
+organoid_GSE156243	STEROL_REPORT19	sample	cko2	-0.310	-0.635
+organoid_GSE156243	STEROL_REPORT19	sample	cko3	-0.242	-0.538
+organoid_GSE156243	STEROL_REPORT19	sample	cko4	-0.302	-0.565
+organoid_GSE156243	MYELIN	sample	cwt1	0.677	0.695
+organoid_GSE156243	MYELIN	sample	cwt2	0.222	0.265
+organoid_GSE156243	MYELIN	sample	cko1	0.386	0.625
+organoid_GSE156243	MYELIN	sample	cko2	0.696	0.716
+organoid_GSE156243	MYELIN	sample	cko3	0.377	0.509
+organoid_GSE156243	MYELIN	sample	cko4	0.484	0.614
+hippo_S_GSE158681	STEROL_REPORT19	sample	S_Ctrl_1	-0.746	-0.581
+hippo_S_GSE158681	STEROL_REPORT19	sample	S_Ctrl_2	-0.823	-0.445
+hippo_S_GSE158681	STEROL_REPORT19	sample	S_KO_1	-0.897	-0.668
+hippo_S_GSE158681	STEROL_REPORT19	sample	S_KO_2	-0.490	-0.358
+hippo_S_GSE158681	STEROL_REPORT19	sample	S_KO_3	-0.964	-0.489
+hippo_S_GSE158681	MYELIN	sample	S_Ctrl_1	-2.073	-0.977
+hippo_S_GSE158681	MYELIN	sample	S_Ctrl_2	-2.127	-0.863
+hippo_S_GSE158681	MYELIN	sample	S_KO_1	-2.295	-0.963
+hippo_S_GSE158681	MYELIN	sample	S_KO_2	-1.845	-0.932
+hippo_S_GSE158681	MYELIN	sample	S_KO_3	-2.281	-0.939
+hippo_Nestin_GSE158681	STEROL_REPORT19	sample	N_Ctrl_1	-0.796	-0.596
+hippo_Nestin_GSE158681	STEROL_REPORT19	sample	N_Ctrl_2	-1.084	-0.746
+hippo_Nestin_GSE158681	STEROL_REPORT19	sample	N_KO_1	-0.727	-0.664
+hippo_Nestin_GSE158681	STEROL_REPORT19	sample	N_KO_2	-1.155	-0.670
+hippo_Nestin_GSE158681	MYELIN	sample	N_Ctrl_1	-0.878	-0.560
+hippo_Nestin_GSE158681	MYELIN	sample	N_Ctrl_2	-1.566	-0.820
+hippo_Nestin_GSE158681	MYELIN	sample	N_KO_1	-0.877	-0.672
+hippo_Nestin_GSE158681	MYELIN	sample	N_KO_2	-1.829	-0.690
+hippo_null_GSE158681	STEROL_REPORT19	sample	WT_1	-0.574	-0.574
+hippo_null_GSE158681	STEROL_REPORT19	sample	WT_2	-0.392	-0.488
+hippo_null_GSE158681	STEROL_REPORT19	sample	WT_3	-0.495	-0.640
+hippo_null_GSE158681	STEROL_REPORT19	sample	KO_1	-0.319	-0.442
+hippo_null_GSE158681	STEROL_REPORT19	sample	KO_2	-0.629	-0.608
+hippo_null_GSE158681	MYELIN	sample	WT_1	-1.939	-0.990
+hippo_null_GSE158681	MYELIN	sample	WT_2	-1.777	-0.992
+hippo_null_GSE158681	MYELIN	sample	WT_3	-1.820	-0.992
+hippo_null_GSE158681	MYELIN	sample	KO_1	-1.590	-0.989
+hippo_null_GSE158681	MYELIN	sample	KO_2	-2.109	-0.988
+cortex_x_organoid	STEROL_REPORT19	gene	Hmgcr	down_both 16/18	rb_m -0.338; rb_h -0.625
+cortex_x_organoid	STEROL_REPORT19	gene	Hmgcs1	down_both 15/18	rb_m -0.350; rb_h -0.574
+cortex_x_organoid	STEROL_REPORT19	gene	Mvd	down_both 15/18	rb_m -0.352; rb_h -0.573
+cortex_x_organoid	STEROL_REPORT19	gene	Mvk	down_both 15/18	rb_m -0.366; rb_h -0.595
+cortex_x_organoid	STEROL_REPORT19	gene	Pmvk	down_both 15/18	rb_m -0.354; rb_h -0.578
+cortex_x_organoid	STEROL_REPORT19	gene	Idi1	down_both 15/18	rb_m -0.353; rb_h -0.572
+cortex_x_organoid	STEROL_REPORT19	gene	Fdft1	down_both 16/18	rb_m -0.414; rb_h -0.590
+cortex_x_organoid	STEROL_REPORT19	gene	Sqle	down_both 15/18	rb_m -0.344; rb_h -0.604
+cortex_x_organoid	STEROL_REPORT19	gene	Lss	down_both 15/18	rb_m -0.354; rb_h -0.604
+cortex_x_organoid	STEROL_REPORT19	gene	Cyp51	down_both 15/18	rb_m -0.350; rb_h -0.590
+cortex_x_organoid	STEROL_REPORT19	gene	Tm7sf2	down_both 15/18	rb_m -0.392; rb_h -0.601
+cortex_x_organoid	STEROL_REPORT19	gene	Msmo1	down_both 15/18	rb_m -0.337; rb_h -0.609
+cortex_x_organoid	STEROL_REPORT19	gene	Nsdhl	down_both 15/18	rb_m -0.377; rb_h -0.591
+cortex_x_organoid	STEROL_REPORT19	gene	Hsd17b7	down_both 16/18	rb_m -0.414; rb_h -0.625
+cortex_x_organoid	STEROL_REPORT19	gene	Ebp	down_both 15/18	rb_m -0.357; rb_h -0.573
+cortex_x_organoid	STEROL_REPORT19	gene	Sc5d	down_both 15/18	rb_m -0.369; rb_h -0.577
+cortex_x_organoid	STEROL_REPORT19	gene	Dhcr7	down_both 15/18	rb_m -0.382; rb_h -0.586
+cortex_x_organoid	STEROL_REPORT19	gene	Dhcr24	down_both 15/18	rb_m -0.335; rb_h -0.585
+cortex_x_organoid	STEROL_REPORT19	gene	Acat2	down_both 15/18	rb_m -0.394; rb_h -0.609
+cortex_x_organoid	STEROL_CANON22	gene	Hmgcr	down_both 19/21	rb_m -0.388; rb_h -0.618
+cortex_x_organoid	STEROL_CANON22	gene	Hmgcs1	down_both 18/21	rb_m -0.398; rb_h -0.575
+cortex_x_organoid	STEROL_CANON22	gene	Mvd	down_both 18/21	rb_m -0.400; rb_h -0.574
+cortex_x_organoid	STEROL_CANON22	gene	Mvk	down_both 18/21	rb_m -0.411; rb_h -0.592
+cortex_x_organoid	STEROL_CANON22	gene	Pmvk	down_both 18/21	rb_m -0.401; rb_h -0.578
+cortex_x_organoid	STEROL_CANON22	gene	Idi1	down_both 18/21	rb_m -0.400; rb_h -0.573
+cortex_x_organoid	STEROL_CANON22	gene	Fdft1	down_both 19/21	rb_m -0.453; rb_h -0.589
+cortex_x_organoid	STEROL_CANON22	gene	Sqle	down_both 18/21	rb_m -0.393; rb_h -0.601
+cortex_x_organoid	STEROL_CANON22	gene	Lss	down_both 18/21	rb_m -0.401; rb_h -0.600
+cortex_x_organoid	STEROL_CANON22	gene	Cyp51	down_both 18/21	rb_m -0.397; rb_h -0.589
+cortex_x_organoid	STEROL_CANON22	gene	Tm7sf2	down_both 18/21	rb_m -0.434; rb_h -0.598
+cortex_x_organoid	STEROL_CANON22	gene	Msmo1	down_both 18/21	rb_m -0.387; rb_h -0.605
+cortex_x_organoid	STEROL_CANON22	gene	Nsdhl	down_both 18/21	rb_m -0.421; rb_h -0.590
+cortex_x_organoid	STEROL_CANON22	gene	Hsd17b7	down_both 19/21	rb_m -0.453; rb_h -0.618
+cortex_x_organoid	STEROL_CANON22	gene	Ebp	down_both 18/21	rb_m -0.404; rb_h -0.574
+cortex_x_organoid	STEROL_CANON22	gene	Sc5d	down_both 18/21	rb_m -0.414; rb_h -0.577
+cortex_x_organoid	STEROL_CANON22	gene	Dhcr7	down_both 18/21	rb_m -0.425; rb_h -0.585
+cortex_x_organoid	STEROL_CANON22	gene	Dhcr24	down_both 18/21	rb_m -0.385; rb_h -0.585
+cortex_x_organoid	STEROL_CANON22	gene	Acat2	down_both 18/21	rb_m -0.436; rb_h -0.605
+cortex_x_organoid	STEROL_CANON22	gene	Fdps	down_both 18/21	rb_m -0.416; rb_h -0.583
+cortex_x_organoid	STEROL_CANON22	gene	Lbr	down_both 18/21	rb_m -0.381; rb_h -0.592
+cortex_x_organoid	STEROL_CANON22	gene	Srebf2	down_both 18/21	rb_m -0.389; rb_h -0.599

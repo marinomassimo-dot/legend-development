@@ -1,0 +1,14 @@
+fact	value
+unmapped_TPM_fraction_GSE158682	0.00000
+unmapped_TPM_fraction_GSE158681	0.00000
+hallmark_sets	50
+genes_shared_cortex_organoid	10718
+fraction_down_mouse	0.734
+fraction_down_human	0.483
+fraction_down_both	0.339
+samples_cortex_S_GSE158682	CRTX_S_Ctrl_1 CRTX_S_Ctrl_2 CRTX_S_Ctrl_3 CRTX_S_Ctrl_4 CRTX_S_KO_1 CRTX_S_KO_2 CRTX_S_KO_3
+samples_organoid_GSE156243	cwt1 cwt2 cko1 cko2 cko3 cko4
+nuclei_control	3182
+nuclei_ko	2920
+median_UMI_control	4770
+median_UMI_ko	4342

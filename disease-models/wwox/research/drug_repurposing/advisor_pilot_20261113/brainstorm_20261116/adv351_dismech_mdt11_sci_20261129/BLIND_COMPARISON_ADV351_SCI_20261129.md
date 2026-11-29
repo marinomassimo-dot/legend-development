@@ -1,0 +1,25 @@
+# ADV-351: blind recompute against the author's own values (2026-11-29)
+
+Delegate (legend-delegate, claude-sonnet-5-5, effort high, read back from its transcript) never saw the report, the predictions or the author's numbers; it fixed its nuclei class rule before counting by genotype (`blind_delegate_code/nuclei_rules.md`), with its own clustering (k-means on 2,000 variable genes, sterol genes and Cntn1 excluded) where the author used marker-score rules R1/R2. Verbatim hand-back: `BLIND_RECOMPUTE_REPORT_ADV351_VERBATIM.md`. Reading: an agreement of two code bases on the same deposit proves the arithmetic, not the biology; a disagreement marks a rule-dependent quantity.
+
+| Quantity | Author | Delegate | Verdict |
+|---|---|---|---|
+| Cortex (4 v 3): sterol down, median log2, rank-biserial, label rank | 17/19, -0.457, -0.365, 5 of 35 | 17/19, -0.457, -0.365, 5 of 35 | AGREE (identical) |
+| Hippocampus S (2 v 3), N (2 v 2), null (3 v 2): median; rb; rank | -0.78, -0.99, -0.51; ranks 3/10, 1/6, 1/10 | -0.781, -0.992, -0.514; rb -0.545, -0.691, -0.581; ranks 3/10, 1/6, 1/10 | AGREE |
+| Organoid (4 v 2): down, median, rb, rank | 17/19, -0.276, -0.593, 1/15 | 17/19, -0.276, -0.593, 1/15 | AGREE |
+| Down in both species; background | 16/19; 33.9% | 16/19; 33.9% | AGREE |
+| Matched resampling p | 0.0001 (10,000 draws, floor) | 5e-6 to 4.5e-5 (200,000 draws, seven matchings) | AGREE in direction; the author's value is the draw floor |
+| Joint label test, 525 labelings | rank 25 of 525 (0.048) for the weaker-arm statistic; best Hallmark set 28 of 525 | weaker-arm RB rank 25 (0.0476) identical; its primary statistic (fraction down in both minus the same for other genes) rank 6 (0.011); number down in both rank 10 (0.019); mean of the two RBs rank 13 (0.025) | AGREE on the same statistic; **the replicate-unit p depends on the statistic chosen, 0.011 to 0.048**; every one is far from the report's 1e-4 |
+| Control-sample sterol score v neuron and astrocyte panels, organoid | 0.92 and -0.98; genotype-mean-removed 0.92 and -0.94 | 0.920 and -0.979; removed 0.917 and -0.968 | AGREE (the removed astrocyte value is -0.94 to -0.97 by panel detail); cortex: no such relation in either |
+| Cntn1, excitatory nuclei | rb -0.254, rank 32 of 9,841 (R1), 26 (R2) | rb -0.244, rank 44 of 9,459 (46 under its second rule) | AGREE in size; rank depends on the class rule (26 to 46) |
+| Cntn1 expression by class (control pool) | OPC 1.99 > excitatory 1.85 (log1p per 1e4) | OPC 11.3 > excitatory 6.1 CP10k; COP-NFOL 10.1 | AGREE: OPC at least as high as excitatory |
+| Cntn1 bulk | -0.09, -0.75, -0.60, -0.16, -0.15 | -0.094, -0.752, -0.601, -0.162, -0.154 | AGREE (identical) |
+| Nfasc, Lingo1, Ldlr, Apoe, Abca1, Srebf2 in bulk | Nfasc -0.99 cortex; Ldlr -1.10; Abca1 -0.49 | same values; Nfasc and Ldlr down in all four mouse contrasts, up in organoid; Srebf2 down in all five | AGREE |
+| Oligodendrocyte lineage and OPC shares | R1: oligodendrocyte 9.1% to 1.9%, OPC 5.2% to 9.1% | mature 6.8% to 1.0%, OPC 4.8% to 8.3%, COP-NFOL 2.7% to 1.7% | AGREE in direction and in order of magnitude; sizes depend on the rule |
+| Astrocyte sterol competitive test | 0.017 (R1), 0.016 (R2); detection-matched 0.006, 0.019 | gene-label 0.033; detection-matched 0.0126 (mean), 0.0074 (median); per-nucleus rule 0.0034 | AGREE: small p, survives detection matching; effect size per gene tiny |
+| **Excitatory sterol competitive test** | detection-matched 0.009 (R1), 0.039; 0.085 and 0.18 under R2 | detection-matched 0.40 and 0.61; per-nucleus rule 0.44 | **DISAGREE: rule-dependent. The author's "excitatory nuclei also show a shift" is not robust and is withdrawn from the headline** |
+| Composition-only sterol change | -0.11 pooled; bulk predicted about a quarter or less | -0.15 (nucleus-weighted) and -0.12 (UMI-weighted); 15% to 19% of the hippocampal bulk fall | AGREE: composition explains a small part of the sterol fall, most of the myelin fall (not recomputed by the delegate) |
+
+Things the delegate found that the author's frozen method did not weigh: several large clusters are almost exclusive to one pool (astrocyte clusters 240/4 and 26/177, an excitatory cluster 506/24, an oligodendrocyte cluster 218/32), so within-class genotype contrasts mix biology with pool-level technical differences (ambient RNA, depth, dissociation); one pool per arm cannot separate them. Total UMI differs by pool (rank-biserial +0.16 in astrocytes, -0.10 in excitatory nuclei) and the background median follows it. The GEO page lists eight snRNA samples while one control and one knockout matrix are deposited. Not done by the delegate: Hallmark scan, gene-level leave-one-out, ligand-receptor products, myelin-set arithmetic.
+
+Consequences written into the result: (1) the joint replicate-unit p is quoted as a range 0.011 to 0.048 by statistic; (2) the excitatory-neuron sterol shift is reported as rule-dependent, only the astrocyte shift survives both code bases, and both are tiny; (3) the Cntn1 rank is quoted as 26 to 46 depending on the class rule.

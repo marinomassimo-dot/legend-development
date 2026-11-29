@@ -1,0 +1,41 @@
+contrast	species	replicate_unit	design	set	n_genes	n_down	median_log2_diff	rank_biserial_vs_all_genes	gene_label_p_descriptive_only	labelings_rb_le_observed	labelings_median_le_observed	labelings_total
+cortex_S_GSE158682	mouse	animal	3 KO vs 4 control	STEROL_REPORT19	19	17	-0.457	-0.365	0.0059	5	2	35
+cortex_S_GSE158682	mouse	animal	3 KO vs 4 control	STEROL_CANON22	22	20	-0.460	-0.409	0.00091	5	2	35
+cortex_S_GSE158682	mouse	animal	3 KO vs 4 control	PRE_SQUALENE	9	8	-0.457	-0.347	0.072	5	2	35
+cortex_S_GSE158682	mouse	animal	3 KO vs 4 control	POST_SQUALENE	12	11	-0.447	-0.421	0.012	4	2	35
+cortex_S_GSE158682	mouse	animal	3 KO vs 4 control	UPTAKE	5	5	-0.481	-0.547	0.034	4	3	35
+cortex_S_GSE158682	mouse	animal	3 KO vs 4 control	EXPORT	6	5	-0.478	-0.323	0.17	6	1	35
+cortex_S_GSE158682	mouse	animal	3 KO vs 4 control	MYELIN	11	11	-0.989	-0.936	7.8e-08	1	1	35
+cortex_S_GSE158682	mouse	animal	3 KO vs 4 control	H:Cholesterol Homeostasis	62	50	-0.284	-0.123	0.094	8	3	35
+organoid_GSE156243	human	library	4 KO vs 2 control	STEROL_REPORT19	19	17	-0.276	-0.593	7.7e-06	1	1	15
+organoid_GSE156243	human	library	4 KO vs 2 control	STEROL_CANON22	22	20	-0.272	-0.591	1.6e-06	2	1	15
+organoid_GSE156243	human	library	4 KO vs 2 control	PRE_SQUALENE	9	8	-0.345	-0.662	0.00059	2	1	15
+organoid_GSE156243	human	library	4 KO vs 2 control	POST_SQUALENE	12	11	-0.252	-0.551	0.00095	1	1	15
+organoid_GSE156243	human	library	4 KO vs 2 control	UPTAKE	5	2	0.182	0.170	0.51	12	15	15
+organoid_GSE156243	human	library	4 KO vs 2 control	EXPORT	6	2	0.368	0.316	0.18	11	15	15
+organoid_GSE156243	human	library	4 KO vs 2 control	MYELIN	6	1	0.478	0.644	0.0063	13	14	15
+organoid_GSE156243	human	library	4 KO vs 2 control	H:Cholesterol Homeostasis	70	36	-0.061	-0.099	0.15	3	1	15
+hippo_S_GSE158681	mouse	animal	3 KO vs 2 control	STEROL_REPORT19	19	19	-0.781	-0.545	4e-05	3	1	10
+hippo_S_GSE158681	mouse	animal	3 KO vs 2 control	STEROL_CANON22	22	21	-0.780	-0.472	0.00013	3	1	10
+hippo_S_GSE158681	mouse	animal	3 KO vs 2 control	PRE_SQUALENE	9	9	-0.781	-0.561	0.0035	3	1	10
+hippo_S_GSE158681	mouse	animal	3 KO vs 2 control	POST_SQUALENE	12	11	-0.748	-0.448	0.0073	2	1	10
+hippo_S_GSE158681	mouse	animal	3 KO vs 2 control	UPTAKE	5	5	-0.380	-0.141	0.59	5	1	10
+hippo_S_GSE158681	mouse	animal	3 KO vs 2 control	EXPORT	6	5	-0.590	-0.240	0.31	3	1	10
+hippo_S_GSE158681	mouse	animal	3 KO vs 2 control	MYELIN	11	11	-2.181	-0.951	4.7e-08	1	1	10
+hippo_S_GSE158681	mouse	animal	3 KO vs 2 control	H:Cholesterol Homeostasis	61	47	-0.377	-0.044	0.56	5	1	10
+hippo_Nestin_GSE158681	mouse	animal	2 KO vs 2 control	STEROL_REPORT19	19	19	-0.992	-0.691	1.9e-07	1	1	6
+hippo_Nestin_GSE158681	mouse	animal	2 KO vs 2 control	STEROL_CANON22	22	21	-0.875	-0.598	1.2e-06	1	1	6
+hippo_Nestin_GSE158681	mouse	animal	2 KO vs 2 control	PRE_SQUALENE	9	9	-0.992	-0.786	4.4e-05	1	1	6
+hippo_Nestin_GSE158681	mouse	animal	2 KO vs 2 control	POST_SQUALENE	12	11	-0.805	-0.522	0.0018	1	1	6
+hippo_Nestin_GSE158681	mouse	animal	2 KO vs 2 control	UPTAKE	5	3	-0.149	0.003	0.99	4	1	6
+hippo_Nestin_GSE158681	mouse	animal	2 KO vs 2 control	EXPORT	6	3	-0.066	0.325	0.17	6	3	6
+hippo_Nestin_GSE158681	mouse	animal	2 KO vs 2 control	MYELIN	11	11	-1.182	-0.722	3.3e-05	2	1	6
+hippo_Nestin_GSE158681	mouse	animal	2 KO vs 2 control	H:Cholesterol Homeostasis	59	52	-0.457	-0.262	0.0005	2	1	6
+hippo_null_GSE158681	mouse	animal	2 KO vs 3 control	STEROL_REPORT19	19	19	-0.514	-0.581	1.2e-05	1	1	10
+hippo_null_GSE158681	mouse	animal	2 KO vs 3 control	STEROL_CANON22	22	22	-0.490	-0.552	7.4e-06	1	1	10
+hippo_null_GSE158681	mouse	animal	2 KO vs 3 control	PRE_SQUALENE	9	9	-0.465	-0.553	0.004	1	1	10
+hippo_null_GSE158681	mouse	animal	2 KO vs 3 control	POST_SQUALENE	12	12	-0.576	-0.558	0.00082	1	1	10
+hippo_null_GSE158681	mouse	animal	2 KO vs 3 control	UPTAKE	5	4	-0.246	-0.061	0.81	4	1	10
+hippo_null_GSE158681	mouse	animal	2 KO vs 3 control	EXPORT	6	6	-0.358	-0.296	0.21	3	1	10
+hippo_null_GSE158681	mouse	animal	2 KO vs 3 control	MYELIN	11	11	-1.834	-0.993	1.2e-08	1	1	10
+hippo_null_GSE158681	mouse	animal	2 KO vs 3 control	H:Cholesterol Homeostasis	59	53	-0.309	-0.293	9.9e-05	2	1	10
