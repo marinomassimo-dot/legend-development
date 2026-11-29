@@ -2712,15 +2712,21 @@
   "STOP_LOG": []
  },
  "SESSION_BINDING": {
-  "session_id": "eba07919-1b3b-44bb-ab16-0991fce051ef",
-  "name_at_binding": "sci_mdt_20261129",
-  "bound_at": "2026-11-29T14:34:31Z",
-  "authorised_by": "ADV launched the successor from SCI checkpoint BM, 2026-11-29",
+  "session_id": "b2f62ba4-c91b-413a-b13e-3ad045c0f0bb",
+  "name_at_binding": "sci_memantine_20261129",
+  "bound_at": "2026-11-29T18:50:18Z",
+  "authorised_by": "ADV launched the successor from SCI checkpoint BO, 2026-11-29",
   "previous": {
-   "session_id": "ef86fba9-7dfb-49f1-aaaf-30d872a831c2",
-   "name_at_binding": "SCI successor BL",
-   "bound_at": "2026-11-29T07:46:46Z",
-   "authorised_by": "disease-models/wwox/research/drug_repurposing/roadmap_current.md section 12 'Autonomous scientific leadership and urgency' (permanent operator instruction 2026-11-18: ADV launches successors, operator is a boost not a dependency) and the operator's message of 2026-11-29 resuming the lab with one active window; the predecessor 40d17158 is state done, cannot release"
+   "session_id": "eba07919-1b3b-44bb-ab16-0991fce051ef",
+   "name_at_binding": "sci_mdt_20261129",
+   "bound_at": "2026-11-29T14:34:31Z",
+   "authorised_by": "ADV launched the successor from SCI checkpoint BM, 2026-11-29",
+   "previous": {
+    "session_id": "ef86fba9-7dfb-49f1-aaaf-30d872a831c2",
+    "name_at_binding": "SCI successor BL",
+    "bound_at": "2026-11-29T07:46:46Z",
+    "authorised_by": "disease-models/wwox/research/drug_repurposing/roadmap_current.md section 12 'Autonomous scientific leadership and urgency' (permanent operator instruction 2026-11-18: ADV launches successors, operator is a boost not a dependency) and the operator's message of 2026-11-29 resuming the lab with one active window; the predecessor 40d17158 is state done, cannot release"
+   }
   }
  }
 }
