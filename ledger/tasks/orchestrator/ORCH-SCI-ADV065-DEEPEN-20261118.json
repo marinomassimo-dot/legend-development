@@ -1527,6 +1527,13 @@
      "accepted_at": "2026-11-29T21:16:49Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv350_dismech_mdt10_sci_20261129/RESULT_ADV350_SCI_20261129.md",
      "updated_at": "2026-11-29T21:29:44Z"
+    },
+    {
+     "step": "ADV-351: independent reproduction of the external MDT_11 sterol/CNTN1 report on the original deposits (parts A, B, C)",
+     "status": "TODO",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-351.md (ADV 2026-11-29, landed 1b944d6a7)",
+     "accepted_at": "2026-11-29T21:48:10Z"
     }
    ]
   }
@@ -2705,6 +2712,13 @@
    "at": "2026-11-29T21:16:49Z",
    "source": "assignments/ADV-350.md (ADV 2026-11-29, landed 1a406f5ff)",
    "step_sha256": "f661c7a0ea18",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T21:48:10Z",
+   "source": "assignments/ADV-351.md (ADV 2026-11-29, landed 1b944d6a7)",
+   "step_sha256": "1f759c8d956c",
    "reopened_block": false,
    "authorised_by": null
   }
