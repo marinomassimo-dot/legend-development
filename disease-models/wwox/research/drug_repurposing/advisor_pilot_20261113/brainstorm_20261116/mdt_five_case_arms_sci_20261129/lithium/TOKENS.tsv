@@ -1,0 +1,5 @@
+case	arm	role	turns	model_turns	effort_turns	output	cache_read	cache_creation
+lithium	B	producer	31	{"claude-sonnet-5-5": 31}	{"high": 31}	32639	2311810	138510
+lithium	B	verifier	38	{"claude-sonnet-5-5": 38}	{"high": 38}	44523	2851694	127580
+lithium	Aprime	producer	21	{"claude-sonnet-5-5": 21}	{"high": 21}	36903	1853300	164448
+lithium	Aprime	verifier	24	{"claude-sonnet-5-5": 24}	{"high": 24}	44464	1748307	142412

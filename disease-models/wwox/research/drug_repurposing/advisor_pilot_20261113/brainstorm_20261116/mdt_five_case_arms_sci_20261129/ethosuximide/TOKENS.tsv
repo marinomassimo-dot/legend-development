@@ -1,0 +1,3 @@
+case	arm	role	turns	model_turns	effort_turns	output	cache_read	cache_creation
+ethosuximide	B	producer	26	{"claude-sonnet-5-5": 26}	{"high": 26}	36746	2395687	169932
+ethosuximide	B	verifier	34	{"claude-sonnet-5-5": 34}	{"high": 34}	43540	2617244	148230
