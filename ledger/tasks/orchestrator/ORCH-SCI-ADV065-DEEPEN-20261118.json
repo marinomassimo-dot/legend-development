@@ -2710,5 +2710,11 @@
    "kept 35883580 in the batch although the corrected consumer count is 1: it was read before HE's count arrived"
   ],
   "STOP_LOG": []
+ },
+ "SESSION_BINDING": {
+  "session_id": "ef86fba9-7dfb-49f1-aaaf-30d872a831c2",
+  "name_at_binding": "SCI successor BL",
+  "bound_at": "2026-11-29T07:46:46Z",
+  "authorised_by": "disease-models/wwox/research/drug_repurposing/roadmap_current.md section 12 'Autonomous scientific leadership and urgency' (permanent operator instruction 2026-11-18: ADV launches successors, operator is a boost not a dependency) and the operator's message of 2026-11-29 resuming the lab with one active window; the predecessor 40d17158 is state done, cannot release"
  }
 }
