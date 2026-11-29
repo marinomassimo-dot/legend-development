@@ -1805,6 +1805,15 @@
      "accepted_at": "2026-11-29T10:52:13Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/checkpoint_he_20261120/HE_CHEAP_READER_RESULT_20261129.md (acceptance not met on A03; no practice change)",
      "updated_at": "2026-11-29T10:58:29Z"
+    },
+    {
+     "step": "Landing selector: select test_manifest_receipt_provenance for manifest or receipt-ledger changes (one rule, one landing)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-11-29 (go on the HE proposal)",
+     "accepted_at": "2026-11-29T11:02:04Z",
+     "evidence": "framework/scripts/landing_suites.py rule + test_landing_suites 21 OK; replay: selects at 2ed7d3e98, suite green at its parent, red at it, green at 23cef2cdc",
+     "updated_at": "2026-11-29T11:02:04Z"
     }
    ]
   }
@@ -3200,6 +3209,13 @@
    "at": "2026-11-29T10:52:13Z",
    "source": "CHECKPOINT_HE_20261129_AK.md section 2 item 2 (ADV message 2026-11-29)",
    "step_sha256": "66e35c7e51f0",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T11:02:04Z",
+   "source": "ADV message 2026-11-29 (go on the HE proposal)",
+   "step_sha256": "e31016d89113",
    "reopened_block": false,
    "authorised_by": null
   }

@@ -57,6 +57,10 @@ RULES = [
     ("disease-models/wwox/analysis/scripts/test_derive_dismech_sidecar.py SerialisationTests.test_committed_sidecar_reproduces_byte_for_byte",
      lambda c: _any(c, "disease-models/*/registries/claim_registry_current.md", "disease-models/*/registries/paper_registry_current.md", "*fulltext_read_receipts.jsonl",
                     "disease-models/*/analysis/data/dismech_*")),
+    # #2962-#2973 (2026-11-28, 17:34Z to 19:04Z): a manifest landed whose receipt did not name its producer; all twelve gate runs were red on this one suite
+    # and no landing ran it. It reads the live manifest folder and the receipt ledger (about 3 s)
+    ("framework/scripts/test_manifest_receipt_provenance.py",
+     lambda c: _any(c, "disease-models/*/research/deepdive_manifests/*", "*fulltext_read_receipts.jsonl", "framework/scripts/manifest_receipt_provenance.py")),
     # #1994, #2109: a receipt recorded and the two derived pages not regenerated
     ("framework/scripts/test_coverage_report.py", lambda c: _any(c, "*fulltext_read_receipts.jsonl", "*coverage_report*")),
     ("framework/scripts/test_reading_state.py", lambda c: _any(c, "*fulltext_read_receipts.jsonl", "*reading_state*")),

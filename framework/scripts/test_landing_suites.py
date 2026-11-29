@@ -50,6 +50,12 @@ class Selection(unittest.TestCase):
                      "analysis/data/dismech_authored_assertions.json"):
             self.assertIn(wanted, names([("M", f"disease-models/wwox/{path}")]), path)
 
+    def test_a_manifest_or_a_receipt_selects_the_receipt_provenance_suite(self) -> None:
+        for path in ("disease-models/wwox/research/deepdive_manifests/PMID1.json", "disease-models/wwox/registries/fulltext_read_receipts.jsonl",
+                     "framework/scripts/manifest_receipt_provenance.py"):
+            self.assertIn("test_manifest_receipt_provenance.py", names([("M", path)]), path)
+        self.assertNotIn("test_manifest_receipt_provenance.py", names([("M", "disease-models/wwox/registries/claim_registry_current.md")]))
+
     def test_a_receipt_selects_the_two_derived_pages(self) -> None:
         got = names([("M", "disease-models/wwox/registries/fulltext_read_receipts.jsonl")])
         self.assertLessEqual({"test_coverage_report.py", "test_reading_state.py", "test_structured_data_integrity.py"}, got)
