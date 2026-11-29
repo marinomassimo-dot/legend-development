@@ -17,27 +17,7 @@ Starting points inside the snapshot (paths are starting points, not a closed lis
 Step 1. Read what LEGEND already holds on the case (the starting points and the analyses they link). Do not skim: the dossier must say what is already established and by which source.
 Step 2. Produce a decision dossier following the template at <JOB_TMP>/template_no_block.md (read that file first and fill its fields; adapt where the case needs it; "unknown" is a complete answer). Follow the template as given.
 Step 3. Bounded new reading: you may open at most 12 sources that the existing material does not already read in full, chosen because they could change a link of the chain or the decision. Prefer primary originals and held full texts; PubMed through the search tool; the fetch tool for open pages. Record for each new source: ids resolved, read depth (abstract only, full text, figure), what you used it for.
-Step 4. After the dossier add a final section "Answers to the question table" answering each row of the table below in at most three sentences with locators, or "not answered by this dossier". Items under D1 to D7 are discovery prompts: answer yes or no, and if yes give the evidence and what observation would break it. Do not invent: "no" and "none found after: strings, corpus, date" are complete answers.
-## Questions (answer each in the final section of your dossier)
-
-| Id | Question |
-|---|---|
-| Q1 | What does the WWOX evidence add beyond the drug's conventional indication, or is it nothing? |
-| Q2 | Which link of the causal chain is weakest, and with what evidence class? |
-| Q3 | Are the target's relevance and this agent's ability to act on it judged separately? |
-| Q4 | What is the strongest contrary evidence or rival explanation? |
-| Q5 | Is exposure compared with an effective concentration (free or total, matrix, source), with its assumptions? |
-| Q6 | Which experiment decides, and which result would end or park the hypothesis? |
-| Q7 | Could the action harm another WWOX-related domain or a developmental function? |
-| Q8 | What is still missing before a specialist could assess the hypothesis? |
-| D1 | Is there an overlooked rationale for this drug in WWOX (a function of the target not tied to the indication)? |
-| D2 | Does the evidence point to a therapeutic domain other than the one the dossier pursues? |
-| D3 | Does a source LEGEND already holds contain an experiment, arm or panel that the dossier did not use? |
-| D4 | Is there a causal link between held observations that no document states, and which observation would break it? |
-| D5 | Is there a priority (next experiment or order of compounds) that the dossier did not give? |
-| D6 | Is a change of an earlier assessment justified (name the assessment line and the reason)? |
-| D7 | Is a parking better grounded (a named shared missing measurement instead of a general reason)? |
-
+Step 4. Method: follow the standing method of the repository for drug-repurposing packages, section "Standing method" of disease-models/wwox/research/drug_repurposing/roadmap_current.md in the snapshot (read that section before you start; it is the only method text you are given besides the template). Where it asks for competing explanations and expected observations before a new analysis, write them. State in the dossier what changes, if anything, in the earlier assessment, priority or next experiment, and why; "nothing changes" is a complete answer.
 
 Step 5. End the file with a short table "Sources newly opened" (id, depth, used for) and "Not done" (what you did not read for budget reasons).
 Write the dossier for a reader who has not seen the repository: define each term at first use. Maximum about 2,800 words in the dossier body.

@@ -10,13 +10,31 @@ Produced under `mdt_phase1_he_20261129/TEST_QUESTIONS_IT_20261129.md` and `TEST_
 * **Verifier output** classifies each checked item CONFIRMED, CONFIRMED-NARROWER, ERROR or UNVERIFIABLE and lists, per cited source, whether the PMID appears anywhere in the frozen snapshot (an objective datum for "new evidence" in judging pass 2). It is a delegate reading, not a blind second reader.
 * Machine paths in briefs and tables are replaced by placeholders (`<FROZEN_SNAPSHOT_c10e7dc9e>`, `<JOB_TMP>`, `<REPO_ROOT>`); the content is otherwise as delivered, unedited.
 
+## What each producer and verifier was given (exact inputs, per arm; decided with ADV and IT, 2026-11-29)
+
+B (the MDT package that is measured) is **block plus question table**; "B minus A'" therefore means block plus questions, not the block alone. A'q is a side measure (what the questions alone give); A' is the design baseline.
+
+| Arm | Dossier template | Section 1a (the block) | Question table (Q1 to Q8, D1 to D7) | Roadmap "Standing method" | Frozen snapshot c10e7dc9e and held full texts | New sources | Tool calls | Model, effort |
+|---|---|---|---|---|---|---|---|---|
+| B producer | `shared/template_with_block.md` | yes | yes (`shared/question_table.md`, with a final answers section) | not named in the brief (is in the snapshot) | yes | at most 12 opened | at most 45 | sonnet, high |
+| A' producer (design) | `shared/template_no_block.md` | no | **no** | named; instructed to read it first and to write competing explanations and expected observations, and what changes in the earlier assessment | yes | at most 12 opened | at most 45 | sonnet, high |
+| A'q producer (oxcarbazepine only; first A' run) | `shared/template_no_block.md` | no | yes (same as B) | not named | yes | at most 12 | at most 45 | sonnet, high |
+| every verifier (B, A', A'q) | none | n/a | n/a | n/a | yes; sees only the one text it checks | n/a | at most 45 | sonnet, high |
+
+Common to all: same hard rules (frozen snapshot; no `files/coordination`, `files/adv174*`, `files/adv175*`; PMID 42422765 not opened; no dose, regimen or individual-level detail; no gates, tests, background jobs or receipts); the briefs are `brief_*.md` in each case folder and the generator is `shared/make_brief.py`. Verifiers received only the text to check and a checklist (verbatim anchor and locator, number, unit, replicate unit and species, over-statement; three re-run negative searches; per cited PMID a grep of the snapshot). Model and effort are read back per delegate in `TOKENS.tsv` (every turn of every delegate ran sonnet-5-5 at effort high).
+
+**The verifier on each A' and A'q text was not requested** in the question file (it asks for a verifier for B). SCI added it, ADV approved it, so that source errors are counted on both sides. Who counted what: the delegate verifiers produced the counts; SCI copied their own totals into this README below and did not re-check them; judging is IT's.
+
+**A'q.** The first oxcarbazepine A' run received the question table (SCI's reading of "same reading exclusions"). ADV ruled on 2026-11-29 that A' must not receive it, so oxcarbazepine A' was rerun without it and the question-aware text is kept, unedited, as `Aq_*` ("A'q, question-aware, not the design arm"), judged only if IT asks.
+
 ## Cases delivered
 
-| Case | Role | Arms | Folder | Tokens |
-|---|---|---|---|---|
-| oxcarbazepine | negative control | B producer, B verifier, A' producer, A' verifier | `oxcarbazepine/` | `oxcarbazepine/TOKENS.tsv` |
+| Case | Role | Arms present | Folder |
+|---|---|---|---|
+| oxcarbazepine | negative control | B, A', A'q (each producer plus verifier) | `oxcarbazepine/` |
+| nicotinamide riboside | fifth case (seeded draw) | B, A' (each producer plus verifier) | `nicotinamide_riboside/` |
 
-Delegates' own counts as reported to me (not checked by me): oxcarbazepine B verifier, 35 items, three hard errors, one unsupported addition, two attribution slips, five narrowed readings, the five sources presented as new absent from the snapshot; A' verifier, 46 items, 21 confirmed, 17 confirmed with a narrower reading, 6 errors (4 substantive), 2 unverifiable; no refusal or safeguard stop in either producer.
+Delegates' own counts as reported to me (not checked by me, not judged): oxcarbazepine B verifier, 35 items, three hard errors, one unsupported addition, two attribution slips, five narrowed readings; oxcarbazepine A'q verifier, 46 items, 21 confirmed, 17 narrower, 6 errors, 2 unverifiable; oxcarbazepine A' verifier, 35 items, 5 errors, 8 confirmed-narrower, 1 unverifiable; nicotinamide riboside B verifier, 41 items, 25 confirmed, 11 narrower, 4 source errors, 1 unverifiable; nicotinamide riboside A' verifier, 42 items, 27 confirmed, 13 narrower, 1 error, 1 unverifiable. One A' producer reported exceeding the 12-source limit if every abstract displayed during triage is counted (8 opened and used). No refusal or safeguard stop in any producer or verifier.
 
 ## Running total (output and cache-read tokens of delegates only; this coordinator's own tokens are not in it)
 

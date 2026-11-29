@@ -1,5 +1,11 @@
 case	arm	role	turns	model_turns	effort_turns	output	cache_read	cache_creation
 oxcarbazepine	B	producer	32	{"claude-sonnet-5-5": 32}	{"high": 32}	40180	2406480	145185
 oxcarbazepine	B	verifier	25	{"claude-sonnet-5-5": 25}	{"high": 25}	46552	1719248	125425
-oxcarbazepine	Aprime	producer	28	{"claude-sonnet-5-5": 28}	{"high": 28}	50192	2471182	160982
-oxcarbazepine	Aprime	verifier	21	{"claude-sonnet-5-5": 21}	{"high": 21}	54169	1606536	145498
+oxcarbazepine	Aq	producer	28	{"claude-sonnet-5-5": 28}	{"high": 28}	50192	2471182	160982
+oxcarbazepine	Aq	verifier	21	{"claude-sonnet-5-5": 21}	{"high": 21}	54169	1606536	145498
+nicotinamide_riboside	B	producer	27	{"claude-sonnet-5-5": 27}	{"high": 27}	37896	2323935	142980
+nicotinamide_riboside	B	verifier	28	{"claude-sonnet-5-5": 28}	{"high": 28}	40810	2028249	121561
+nicotinamide_riboside	Aprime	producer	30	{"claude-sonnet-5-5": 30}	{"high": 30}	33459	2106639	126159
+nicotinamide_riboside	Aprime	verifier	28	{"claude-sonnet-5-5": 28}	{"high": 28}	48770	2248897	132516
+oxcarbazepine	Aprime	producer	23	{"claude-sonnet-5-5": 23}	{"high": 23}	37682	1736756	138916
+oxcarbazepine	Aprime	verifier	30	{"claude-sonnet-5-5": 30}	{"high": 30}	46805	2307000	130365

@@ -24,7 +24,7 @@ HARD RULES (all roles)
 * Write exactly ONE file: {out} . Your reply is that path and at most 100 words. Write the file in English.
 """
 q = open(f'{O}/question_table.md').read()
-if role in ('B','Aprime'):
+if role in ('B','Aprime','Aq'):
     tpl = 'template_with_block.md' if role=='B' else 'template_no_block.md'
     task = f"""# Delegate brief: produce a comparative decision dossier on {name} (hypothesis level; research support for specialist evaluation; not medical advice)
 {common_rules}
@@ -34,8 +34,9 @@ Starting points inside the snapshot (paths are starting points, not a closed lis
 Step 1. Read what LEGEND already holds on the case (the starting points and the analyses they link). Do not skim: the dossier must say what is already established and by which source.
 Step 2. Produce a decision dossier following the template at {O}/{tpl} (read that file first and fill its fields; adapt where the case needs it; "unknown" is a complete answer). {'The template contains a section 1a (an added block of eight lines): fill it in full, each line answered or marked unknown, none, or not assessable.' if role=='B' else 'Follow the template as given.'}
 Step 3. Bounded new reading: you may open at most 12 sources that the existing material does not already read in full, chosen because they could change a link of the chain or the decision. Prefer primary originals and held full texts; PubMed through the search tool; the fetch tool for open pages. Record for each new source: ids resolved, read depth (abstract only, full text, figure), what you used it for.
-Step 4. After the dossier add a final section "Answers to the question table" answering each row of the table below in at most three sentences with locators, or "not answered by this dossier". Items under D1 to D7 are discovery prompts: answer yes or no, and if yes give the evidence and what observation would break it. Do not invent: "no" and "none found after: strings, corpus, date" are complete answers.
-{q}
+{(
+"Step 4. After the dossier add a final section \"Answers to the question table\" answering each row of the table below in at most three sentences with locators, or \"not answered by this dossier\". Items under D1 to D7 are discovery prompts: answer yes or no, and if yes give the evidence and what observation would break it. Do not invent: \"no\" and \"none found after: strings, corpus, date\" are complete answers.\n"+q+"\n") if role in ('B','Aq') else (
+"Step 4. Method: follow the standing method of the repository for drug-repurposing packages, section \"Standing method\" of disease-models/wwox/research/drug_repurposing/roadmap_current.md in the snapshot (read that section before you start; it is the only method text you are given besides the template). Where it asks for competing explanations and expected observations before a new analysis, write them. State in the dossier what changes, if anything, in the earlier assessment, priority or next experiment, and why; \"nothing changes\" is a complete answer.\n")}
 Step 5. End the file with a short table "Sources newly opened" (id, depth, used for) and "Not done" (what you did not read for budget reasons).
 Write the dossier for a reader who has not seen the repository: define each term at first use. Maximum about 2,800 words in the dossier body.
 """
