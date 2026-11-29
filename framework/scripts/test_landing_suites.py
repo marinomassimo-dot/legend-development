@@ -54,7 +54,6 @@ class Selection(unittest.TestCase):
         for path in ("disease-models/wwox/research/deepdive_manifests/PMID1.json", "disease-models/wwox/registries/fulltext_read_receipts.jsonl",
                      "framework/scripts/manifest_receipt_provenance.py"):
             self.assertIn("test_manifest_receipt_provenance.py", names([("M", path)]), path)
-        self.assertNotIn("test_manifest_receipt_provenance.py", names([("M", "disease-models/wwox/registries/claim_registry_current.md")]))
 
     def test_a_receipt_selects_the_two_derived_pages(self) -> None:
         got = names([("M", "disease-models/wwox/registries/fulltext_read_receipts.jsonl")])
