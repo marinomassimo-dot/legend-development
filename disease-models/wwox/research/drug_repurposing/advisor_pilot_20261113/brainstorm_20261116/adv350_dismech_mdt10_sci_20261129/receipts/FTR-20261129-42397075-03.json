@@ -1,0 +1,38 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-42397075-03",
+ "event_at": "2026-11-29T21:24:00Z",
+ "analysis_at": "2026-11-29T21:21Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "42397075",
+  "doi": "10.1093/brain/awag239"
+ },
+ "prior_receipt": "FTR-20261128-42397075-02",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "not_read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "not_present",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID42397075_Steinberg2026_OUP-AM_layout.txt",
+ "source_fingerprint": "5ba982b8a42f4d5c00ef5263f11b35522eb63a9c606558223128bd5b2798e9ee",
+ "workflow": "ADV-350 SCI check of the external DisMech report MDT_10; context_policy QUESTION_DRIVEN; targeted re-read of a held saved text",
+ "evidence_basis": [
+  "Targeted re-read of the rescue passage and the Figure 1 legend (week of infection, week of read-out, week of the first recorded hyperexcitability). Question: what the organoid rescue reversed and when; no oligodendrocyte or myelin measurement was looked for in this pass (held notes state none exists).",
+  "verbatim_locator [Results] \"we infected week 10 organoids with either AAV9-WWOX (see\"",
+  "verbatim_locator [Results] \"Remarkably, neuron-specific restoration of WWOX was sufficient to reduce\"",
+  "verbatim_locator [Results] \"week 7 of culture.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv350_dismech_mdt10_sci_20261129/RESULT_ADV350_SCI_20261129.md"
+ ]
+}

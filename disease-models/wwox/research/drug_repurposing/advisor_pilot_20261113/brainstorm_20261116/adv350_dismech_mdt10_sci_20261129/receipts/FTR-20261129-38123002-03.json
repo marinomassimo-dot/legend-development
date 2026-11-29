@@ -1,0 +1,37 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-38123002-03",
+ "event_at": "2026-11-29T21:22:00Z",
+ "analysis_at": "2026-11-29T21:21Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "38123002",
+  "doi": "10.1016/j.jchemneu.2023.102375"
+ },
+ "prior_receipt": "FTR-20261108-38123002-37",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "files/fulltext/PMID38123002_Xu2024_epmc_core.json",
+ "source_fingerprint": "86b18d094a8bb9acd78491d20194720c4005d578e00e6be4e0d3922488070cfd",
+ "workflow": "ADV-350 SCI check of the external DisMech report MDT_10; context_policy QUESTION_DRIVEN; abstract from the Europe PMC REST core record (also read through the PubMed tool)",
+ "evidence_basis": [
+  "Abstract only. Question: what manipulation sits behind MDT_10's 'Wnt brake' (drug class, model, process measured). Cuprizone demyelination, remyelination of already myelinated axons.",
+  "verbatim_locator [Abstract] \"Solifenacin (Sol), a selective M3 receptor antagonist\"",
+  "verbatim_locator [Abstract] \"Sol treatment inhibited the Wnt/β-catenin signaling pathway and reversed the effects of CPZ on OPCs differentiation.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv350_dismech_mdt10_sci_20261129/RESULT_ADV350_SCI_20261129.md"
+ ]
+}
