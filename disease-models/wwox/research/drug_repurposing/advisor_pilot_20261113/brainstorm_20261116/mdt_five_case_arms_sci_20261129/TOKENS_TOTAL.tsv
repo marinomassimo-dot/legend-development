@@ -1,0 +1,5 @@
+case	arm	role	turns	model_turns	effort_turns	output	cache_read	cache_creation
+oxcarbazepine	B	producer	32	{"claude-sonnet-5-5": 32}	{"high": 32}	40180	2406480	145185
+oxcarbazepine	B	verifier	25	{"claude-sonnet-5-5": 25}	{"high": 25}	46552	1719248	125425
+oxcarbazepine	Aprime	producer	28	{"claude-sonnet-5-5": 28}	{"high": 28}	50192	2471182	160982
+oxcarbazepine	Aprime	verifier	21	{"claude-sonnet-5-5": 21}	{"high": 21}	54169	1606536	145498
