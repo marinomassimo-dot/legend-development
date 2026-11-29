@@ -1,7 +1,7 @@
 import sys
 role, case, out = sys.argv[1], sys.argv[2], sys.argv[3]   # role: B | Aprime | V ; case key
-O = '/home/desktop/.claude/jobs/eba07919/tmp/mdt_arms'
-FZ = '/home/desktop/legend-development/.claude/worktrees/sci_bm_frozen_c10e7dc9e'
+O = '<JOB_TMP>'
+FZ = '<FROZEN_SNAPSHOT_c10e7dc9e>'
 D = 'disease-models/wwox/research/drug_repurposing'
 cases = {
  'oxcarbazepine': ('oxcarbazepine (and its metabolite mixture)', f'{D}/continuous_compounds/oxcarbazepine/ ; {D}/continuous_compounds/README.md (rows on oxcarbazepine) ; {D}/research_portfolio.tsv (rows naming oxcarbazepine or its metabolite)'),
@@ -15,7 +15,7 @@ common_rules = f"""
 HARD RULES (all roles)
 * Model: sonnet. Effort: high (the Agent tool has no effort parameter; this brief states it). One bounded task. No spend, no outside contact, no gates, no LINT, no repository tests, no background jobs, no git writes, no receipts, no `curl` with a browser user-agent. Do not retry a 403 or a challenge page: record it as a result. If a refusal or safeguard stop happens, say so in your file and do not work around it.
 * Your repository is a FROZEN snapshot: {FZ} (commit of 2026-11-29 11:06 UTC). Read only there. Do not cd elsewhere, do not read any other worktree or checkout. Later material is deliberately absent; its absence is not a gap to report.
-* Held full texts and figures (read only) are under /home/desktop/legend-development/files/fulltext/ and /home/desktop/legend-development/files/figures/ . Never open or search anything under /home/desktop/legend-development/files/coordination/ , nor any path matching files/adv174* or files/adv175* . Do not open PMID 42422765.
+* Held full texts and figures (read only) are under <REPO_ROOT>/files/fulltext/ and <REPO_ROOT>/files/figures/ . Never open or search anything under <REPO_ROOT>/files/coordination/ , nor any path matching files/adv174* or files/adv175* . Do not open PMID 42422765.
 * Never copy a dose, schedule, titration, regimen or administration advice, and never any detail about any individual person. Drug concentrations in plasma, CSF, brain or tissue from a published source ARE research data: you may tabulate them with matrix, free or total, species, age, source and assumption, but write nothing that reads as a prescription. If a source passage is a dosing sentence, skip it and write "skipped: dose/regimen text". Reference genotype class only. Nothing is medical advice.
 * Before writing "not held", "new", "used" or "never": resolve PMID, DOI and PMC id; check `python3 framework/scripts/fulltext_receipts.py status --pmid <PMID>` run from the repository root of the frozen snapshot (prints [] when nothing is recorded); search tracked files and held full texts by PMID, DOI and first author plus year. A negative states date (2026-11-29), exact query or string, and corpus. Never write "never"; write "not found after: strings, corpus, date".
 * Every sentence that says what a source shows carries a verbatim anchor sentence in quotation marks with its locator (file and section, or PMID and section), or the word INFERENCE. A species, preparation, vector or causal verb appears only if it occurs in the anchor text. Put the authors' own limit sentence beside any "so what". A quantifier carries its unit and replicate unit (animal, cell, patient, slice) and species. A value read from a figure says "by eye". Label every number carried from a table by file, sheet or panel, and row.
