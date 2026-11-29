@@ -1814,6 +1814,13 @@
      "accepted_at": "2026-11-29T11:02:04Z",
      "evidence": "framework/scripts/landing_suites.py rule + test_landing_suites 21 OK; replay: selects at 2ed7d3e98, suite green at its parent, red at it, green at 23cef2cdc",
      "updated_at": "2026-11-29T11:02:04Z"
+    },
+    {
+     "step": "ADV-340 MDT phase 1: read the four documents in full, deliver one consolidated proposal (deliverables A, B, C, G, H plus MVP, A-vs-B gain measurement, staged reassessment); read-only, no implementation",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV-340 (assignments/ADV-340.md), ADV message 2026-11-29, relaying the operator mandate",
+     "accepted_at": "2026-11-29T13:35:52Z"
     }
    ]
   }
@@ -3216,6 +3223,13 @@
    "at": "2026-11-29T11:02:04Z",
    "source": "ADV message 2026-11-29 (go on the HE proposal)",
    "step_sha256": "e31016d89113",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T13:35:52Z",
+   "source": "ADV-340 (assignments/ADV-340.md), ADV message 2026-11-29, relaying the operator mandate",
+   "step_sha256": "18970ba8f2ad",
    "reopened_block": false,
    "authorised_by": null
   }
