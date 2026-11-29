@@ -826,6 +826,8 @@ class and redirects attention to R-02.
 **`REVIVAL_TRIGGER`:** documented Na-blocker response in WWOX-BS cases, or a Nav dependence measured
 in a WWOX model.
 
+🔵 **Qualifier, 2026-11-29 (HE, ADV-346; checked against the held Breton 2021 full text, PMID 34634460, and DL-REPO-001).** The heading is an exclusion by contrast (INFERENZA), not a measurement. The held WWOX electrophysiology has no sodium-channel current, no tetrodotoxin-sensitive burst component and no sodium-blocker arm (tetrodotoxin appears only to isolate miniature currents; no sodium-channel term appears in its text), and the ledger entry's own documentary check of Na-blocker response in reported WWOX cases is not recorded as done. Read the heading as: **Nav involvement is unmeasured in WWOX models; the bursts are NMDAR- and gap-junction-dependent, which does not exclude a Nav contribution.** The revival trigger already names the missing measurement.
+
 ### N-04 — Broad GABAergic push (chronic high-dose benzodiazepines; vigabatrin as a mechanism play) → **premise unmeasured; a documented MRI-abnormality liability whose WWOX excess is not shown**
 **Source ids:** CLAIM 001, CLAIM 031, DL-MECH-035.
 **Failure mode:** *corrects a marker, not the mechanism* — plus an unmeasured premise. VABAM is
