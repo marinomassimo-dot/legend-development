@@ -60,6 +60,10 @@
 
 Per-animal PV fate-map count (ordering row 6); total CO2 or pH, age at draw and fasting state in P47T homozygotes (ADV-330); genotype counts at birth and at assay age (ADV-311); a deficient-tissue control for WWOX immunostaining (ADV-333/335); the dead-form arm and S540A beside S540E for eIF2B (ADV-319); S-KO lactate series (RP-023); heterozygote carrier latency (row 10); EEG or ECoG before P14 (row 11, the prerequisite of rank 1 where video-EEG is possible). Access items (row 13) stay on the operator's supply list.
 
+## Dated correction, 2026-11-29 (same day)
+
+The minimum of "at least 6 animals per genotype" in ranks 1, 2 and 4 fails the check in `sizing_from_printed_effect_sci_20261129/RESULT_SIZING_SCI_20261129.md`: use 8 to 12 per genotype with at least 4 cells or samples per animal, and let the first cohort estimate the animal-to-animal variance.
+
 ## What would reorder this page
 
 A neocortical single-nucleus table of a Wwox-null background or AES poster 1.019 (5 December 2026) would move rank 4 and the per-animal EEG rows. A laboratory that already holds a slice preparation takes rank 2 before rank 1.
