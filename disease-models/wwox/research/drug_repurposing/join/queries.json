@@ -42108,7 +42108,7 @@
   ],
   "curated_cards": [],
   "decisive_test": "in the **existing, characterized Wwox^P47T mouse** (survives >1 year, vs ~1 month for the null): does the agent reduce astro-microgliosis, slow Purkinje loss, and improve motor coordination?",
-  "digest": "79188d3366c7ab88",
+  "digest": "7c7f448c6aea9e4f",
   "intervention": "class: IL-1β/NLRP3, MAPK/NF-κB or microglia-targeting agent",
   "kind": "mechanism_record",
   "leads_named": [
@@ -42216,9 +42216,6 @@
     "DL-REPO-002"
    ],
    "30356099": [
-    "DL-REPO-002"
-   ],
-   "31340538": [
     "DL-REPO-002"
    ],
    "32368285": [

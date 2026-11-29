@@ -59,7 +59,7 @@
      "owner": "orchestrator",
      "source": "operator mandate 2026-11-19 (NEXT ITERATION - Restore verified publication and carry new science into useful decisions), section 6",
      "accepted_at": "2026-11-19T08:31:06Z",
-     "updated_at": "2026-11-21T15:36:15Z"
+     "updated_at": "2026-11-29T10:48:29Z"
     },
     {
      "step": "7 MAP SCI's R1 conduction extraction (PMID 33914858 figures and supplement): one open-question row and, if the table supports it, a dated line on F02 and H02 stating whether a myelin card gets a measurable readout; consumers citing the census sentence get the correction",
@@ -730,31 +730,39 @@
     },
     {
      "step": "ADV-337: complete read of PMID 33914858 as countable PAPER record with receipt, then blind comparison of the consuming sentences; PREREG first; composition check; report at 250k",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "orchestrator",
      "source": "ADV message 2026-11-28 (ADV-337)",
-     "accepted_at": "2026-11-28T16:35:30Z"
+     "accepted_at": "2026-11-28T16:35:30Z",
+     "evidence": "development/main 2ed7d3e98 BATCH_20261128_010 and adv337_repudi_it_20261128/RESULT_ADV337_IT_20261128.md (applied again by BATCH_20261128_011); checkpoint 40 bd5365d2a",
+     "updated_at": "2026-11-29T10:48:29Z"
     },
     {
      "step": "IT41: checkpoint 40 section 2 in order (CI of the fe1c40bd2 and bd5365d2 gate runs; CLAIM 003 myelin-endpoint wording by BATCH_COMMIT after a second reader and test_batch_queue; ADV-286 date re-check 2026-12-05)",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "orchestrator",
      "source": "launch brief of IT 41 and ADV message 2026-11-28 'Your order stands'",
-     "accepted_at": "2026-11-28T17:39:19Z"
+     "accepted_at": "2026-11-28T17:39:19Z",
+     "evidence": "CLAIM 003 wording applied by BATCH_20261128_011 (RESULT_ADV337 line 38); gate run #2962 red was the manifest-receipt ceiling, later runs #3007 and #3009 completed success; mp4 items on the operator list, ADV-286 dates in its own BLOCKED row",
+     "updated_at": "2026-11-29T10:48:59Z"
     },
     {
      "step": "ADV-339: enumerate-first audit of line/arm/genotype exclusivity sentences in the claim registry (PREREG before any source, second reader, rate with denominators, stop if the first six complete-read sentences hold)",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "orchestrator",
      "source": "ADV message 2026-11-28 'ADV-339 = your proposal, yes'",
-     "accepted_at": "2026-11-28T17:56:28Z"
+     "accepted_at": "2026-11-28T17:56:28Z",
+     "evidence": "ADV decision 2026-11-29 (message to IT45): ADV-339 closed, 8 of 23, BATCH_20261128_011 to 014",
+     "updated_at": "2026-11-29T10:48:29Z"
     },
     {
      "step": "ADV-339 continuation (IT43): two packets of about 6 counted CLAIM sentences to HE and SCI as independent readers, own first-reader table withheld, compare cell by cell, one batch for both-agree repairs, then the DREAM line",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "orchestrator",
      "source": "ADV launch prompt of IT43 2026-11-28 and CHECKPOINT_IT_20261128_17 section 2 item 2",
-     "accepted_at": "2026-11-28T19:25:07Z"
+     "accepted_at": "2026-11-28T19:25:07Z",
+     "evidence": "ADV decision 2026-11-29 (message to IT45): ADV-339 closed, 8 of 23, BATCH_20261128_011 to 014",
+     "updated_at": "2026-11-29T10:48:29Z"
     }
    ]
   }
