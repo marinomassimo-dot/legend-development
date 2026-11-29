@@ -9,3 +9,7 @@ nicotinamide_riboside	Aprime	producer	30	{"claude-sonnet-5-5": 30}	{"high": 30}	
 nicotinamide_riboside	Aprime	verifier	28	{"claude-sonnet-5-5": 28}	{"high": 28}	48770	2248897	132516
 oxcarbazepine	Aprime	producer	23	{"claude-sonnet-5-5": 23}	{"high": 23}	37682	1736756	138916
 oxcarbazepine	Aprime	verifier	30	{"claude-sonnet-5-5": 30}	{"high": 30}	46805	2307000	130365
+lithium	B	producer	31	{"claude-sonnet-5-5": 31}	{"high": 31}	32639	2311810	138510
+lithium	B	verifier	38	{"claude-sonnet-5-5": 38}	{"high": 38}	44523	2851694	127580
+lithium	Aprime	producer	21	{"claude-sonnet-5-5": 21}	{"high": 21}	36903	1853300	164448
+lithium	Aprime	verifier	24	{"claude-sonnet-5-5": 24}	{"high": 24}	44464	1748307	142412
