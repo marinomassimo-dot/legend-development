@@ -34,9 +34,20 @@ Common to all: same hard rules (frozen snapshot; no `files/coordination`, `files
 | oxcarbazepine | negative control | B, A', A'q (each producer plus verifier) | `oxcarbazepine/` |
 | nicotinamide riboside | fifth case (seeded draw) | B, A' (each producer plus verifier) | `nicotinamide_riboside/` |
 | lithium | reference (higher preclinical maturity) | B, A' (each producer plus verifier) | `lithium/` |
+| ethosuximide | reference | B (producer plus verifier; A' not run for this case by design) | `ethosuximide/` |
+| perampanel | reference | B (producer plus verifier; A' not run for this case by design) | `perampanel/` |
 
-Delegates' own counts as reported to me (not checked by me, not judged): oxcarbazepine B verifier, 35 items, three hard errors, one unsupported addition, two attribution slips, five narrowed readings; oxcarbazepine A'q verifier, 46 items, 21 confirmed, 17 narrower, 6 errors, 2 unverifiable; oxcarbazepine A' verifier, 35 items, 5 errors, 8 confirmed-narrower, 1 unverifiable; nicotinamide riboside B verifier, 41 items, 25 confirmed, 11 narrower, 4 source errors, 1 unverifiable; nicotinamide riboside A' verifier, 42 items, 27 confirmed, 13 narrower, 1 error, 1 unverifiable. lithium B verifier, 40 items, 26 confirmed, 12 narrower, 2 errors (side arguments), 0 unverifiable, all seven sources presented as new already held in the snapshot; lithium A' verifier, 50 items, 36 confirmed, 12 narrower, 0 errors, 2 unverifiable, items presented as new already in the snapshot except one source opened and not used. One A' producer reported exceeding the 12-source limit if every abstract displayed during triage is counted (8 opened and used). No refusal or safeguard stop in any producer or verifier.
+Delegates' own counts as reported to me (not checked by me, not judged): oxcarbazepine B verifier, 35 items, three hard errors, one unsupported addition, two attribution slips, five narrowed readings; oxcarbazepine A'q verifier, 46 items, 21 confirmed, 17 narrower, 6 errors, 2 unverifiable; oxcarbazepine A' verifier, 35 items, 5 errors, 8 confirmed-narrower, 1 unverifiable; nicotinamide riboside B verifier, 41 items, 25 confirmed, 11 narrower, 4 source errors, 1 unverifiable; nicotinamide riboside A' verifier, 42 items, 27 confirmed, 13 narrower, 1 error, 1 unverifiable. lithium B verifier, 40 items, 26 confirmed, 12 narrower, 2 errors (side arguments), 0 unverifiable, all seven sources presented as new already held in the snapshot; lithium A' verifier, 50 items, 36 confirmed, 12 narrower, 0 errors, 2 unverifiable, items presented as new already in the snapshot except one source opened and not used. ethosuximide B verifier, 40 items, 22 confirmed, 11 narrower, 4 errors, 3 unverifiable (one item the dossier calls new was already held); perampanel B verifier, 38 items, 28 confirmed, 4 narrower, 5 error rows (4 distinct errors), 1 unverifiable. Deviations reported by producers: the perampanel B producer used 3 tool calls over the cap of 45 (three wording edits) and displayed 16 PubMed records against the 12-source cap (6 used); the ethosuximide and perampanel producers read the Taniguchi and label passages through a summarising fetch tool. One A' producer reported exceeding the 12-source limit if every abstract displayed during triage is counted (8 opened and used). No refusal or safeguard stop in any producer or verifier.
 
-## Running total (output and cache-read tokens of delegates only; this coordinator's own tokens are not in it)
+## Totals at delivery of all five cases
 
-See `TOKENS_TOTAL.tsv`. Budget set by ADV: 0.75 to 1.0 million output and 55 to 85 million cache read for the whole test.
+| Case | Output tokens | Cache-read tokens |
+|---|---|---|
+| oxcarbazepine | 275,580 | 12,247,202 |
+| nicotinamide_riboside | 160,935 | 8,707,720 |
+| lithium | 158,529 | 8,765,111 |
+| ethosuximide | 80,286 | 5,012,931 |
+| perampanel | 76,297 | 3,620,244 |
+| **All 18 delegate runs** | **751,627** | **38,353,208** |
+
+The coordinator's own tokens are not included. Budget set by ADV: 0.75 to 1.0 million output and 55 to 85 million cache read for the whole test; the total is inside it. Arm B (producer plus verifier) and arm A' are tabulated per run in each case's `TOKENS.tsv`.

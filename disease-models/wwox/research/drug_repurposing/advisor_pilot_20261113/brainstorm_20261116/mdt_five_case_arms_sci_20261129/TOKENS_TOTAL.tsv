@@ -13,3 +13,7 @@ lithium	B	producer	31	{"claude-sonnet-5-5": 31}	{"high": 31}	32639	2311810	13851
 lithium	B	verifier	38	{"claude-sonnet-5-5": 38}	{"high": 38}	44523	2851694	127580
 lithium	Aprime	producer	21	{"claude-sonnet-5-5": 21}	{"high": 21}	36903	1853300	164448
 lithium	Aprime	verifier	24	{"claude-sonnet-5-5": 24}	{"high": 24}	44464	1748307	142412
+ethosuximide	B	producer	26	{"claude-sonnet-5-5": 26}	{"high": 26}	36746	2395687	169932
+ethosuximide	B	verifier	34	{"claude-sonnet-5-5": 34}	{"high": 34}	43540	2617244	148230
+perampanel	B	producer	26	{"claude-sonnet-5-5": 26}	{"high": 26}	43428	2239886	152486
+perampanel	B	verifier	21	{"claude-sonnet-5-5": 21}	{"high": 21}	32869	1380358	108913
