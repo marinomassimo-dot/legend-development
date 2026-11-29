@@ -1,0 +1,38 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-21624454-01",
+ "event_at": "2026-11-29T19:30:50Z",
+ "analysis_at": "2026-11-29T19:29Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "21624454",
+  "doi": "10.1016/j.ijdevneu.2011.05.005"
+ },
+ "prior_receipt": "FTR-20261118-21624454-01",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "partial_fulltext_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "not_present",
+  "discussion": "read",
+  "limitations": "not_read",
+  "supplementary": "not_present"
+ },
+ "source_kind": "fulltext_remote",
+ "source_locator": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3282022.1/PMC3282022.1.xml",
+ "source_fingerprint": "1443fb91550c886617652b126a2b612e9654ac95ea237efb365e1010b24d8d5e",
+ "workflow": "ADV-348 SCI cross-check of the external DisMech memantine report; context_policy QUESTION_DRIVEN; a delegate read the full text first, the Scientist re-read the passages that carry the safety statement",
+ "evidence_basis": [
+  "coverage_map: Results 3.1 and 3.2, the discussion passages on constitutive apoptosis and NMDAR subunits, the figure legends and the TUNEL methods paragraph were read; Results 3.3 (Western blots) and the introduction were not. Question: does memantine at neuroprotective exposure raise constitutive apoptosis in the uninjured developing rat. Exposure numbers deliberately not discussed beyond the ratio.",
+  "verbatim_locator [Results 3.1] \"memantine at the 20 mg/kg loading dose did not result in any increases in the level of constitutive apoptosis in any brain area compared to control\"",
+  "verbatim_locator [Results 3.1] \"Twice the neuroprotective loading dose (40 mg/kg) also did not cause a statistically significant increase the level of TUNEL positivity in most brain regions analyzed, with the exception of the thalamus (p = 0.004)\"",
+  "verbatim_locator [Results 3.2] \"Rats treated with memantine showed no increase in TUNEL positive cells compared to PBS treated control rats in all 5 regions examined\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/RESULT_ADV348_SCI_20261129.md"
+ ]
+}

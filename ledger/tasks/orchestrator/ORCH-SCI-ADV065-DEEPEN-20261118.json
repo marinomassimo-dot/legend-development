@@ -1500,6 +1500,15 @@
      "accepted_at": "2026-11-28T21:06:06Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/route2_baricitinib_arms_sci_20261128/RESULT_ROUTE2_SCI_20261128.md (landed in 2b8b291c0 on development/main)",
      "updated_at": "2026-11-28T21:06:14Z"
+    },
+    {
+     "step": "ADV-348: cross-check of the external DisMech memantine report (six scientific points, six error points, coverage of five identifiers) in the ADV-341/343 method",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-348.md (ADV 2026-11-29); checkpoint BO section 2",
+     "accepted_at": "2026-11-29T19:21:59Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/RESULT_ADV348_SCI_20261129.md",
+     "updated_at": "2026-11-29T19:35:15Z"
     }
    ]
   }
@@ -2659,6 +2668,13 @@
    "step_sha256": "407734e2fdbe",
    "reopened_block": false,
    "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T19:21:59Z",
+   "source": "assignments/ADV-348.md (ADV 2026-11-29); checkpoint BO section 2",
+   "step_sha256": "bcd9c047e63d",
+   "reopened_block": false,
+   "authorised_by": null
   }
  ],
  "DELEGATIONS": [
@@ -2700,7 +2716,8 @@
   "Interactome round: blind verification of the GSK3B partner row (Wang 2012, Cheng 2020, GSK-3 pharmacology) (legend-delegate, 2026-11-20): asked sonnet/high; read back in the census: claude-sonnet-5-5 x17 turns, effort high x17; 22 tool uses, 11,978 output tokens, 864,048 cache-read tokens, peak context 83,058; blind (triples and primary sources only; no registry claim, no producer reasoning); no repository writes (report persisted verbatim: VERIFIER_REPORT_GSK3B_AS_DELIVERED_20261120.md). Result: row meets (i) to (iii) at the registered levels with narrowings: directness not shown (no purified-to-purified binding), S9-independence not supported as worded (a correlative retinoic-acid time course; Cheng reports lower pS9 in the null brain), neuronal readout is SH-SY5Y with retinoic acid, no beta-specific constant for a non-lithium class read.",
   "GSK-3 shared-premise follow-up: blind verification of the harm-cell statements (Ma 2017, Kim 2009, Hashimoto 2003 abstract, lithium label record, Cheng 2020 Fig 7 legends, tau anaesthesia source) (legend-delegate, 2026-11-20): asked sonnet/high; read back in the census: claude-sonnet-5-5 x10 turns, effort high x10; 16 tool uses, 9,716 output tokens, 527,975 cache-read tokens, born 22,643, peak context 93,115; blind (triples and primary sources only); no repository writes (report persisted verbatim: gsk3_shared_premise_sci_20261120/VERIFIER_REPORT_HARM_CELL_AS_DELIVERED_20261120.md). Result: all statements supported; narrowings applied: Kim 2009 mutant is Gsk3a-/- with conditional Gsk3b (alpha germline null), single-deletion no-phenotype is an unpublished observation; Ma 2017 n = 3 brains, genetic knockdown in a subset of cells; label statements carry hedges (may, bipolar I monotherapy only, hypo- or hyperthyroidism); Cheng 2020 text names only Wwox-/- for the LiCl result; tau hypothermia/anaesthesia source at abstract level (Planel 2007), post-mortem delay unreachable.",
   "ADV-280 increment 1: blind second reading of facts, five records (legend-delegate, 2026-11-25): asked sonnet/high; read back in the census: claude-sonnet-5-5 x31 turns, effort high x31; 56 tool uses, 27,937 output tokens, 3,360,709 cache-read tokens, peak context 198,004; blind (copies of the held source files and questions only; no repository, no first-reader conclusion); report returned as text (file write refused to it), condensed in BLIND_REPORT_INC1_SCI_20261125.md. Result: facts agreed with the first reader on all five records; its extra observations (unfilled placeholder, abstract against figure, identical SEMs) went into the result file.",
-  "ADV-280 sentence-level second reading, ten records (legend-delegate, 2026-11-25): asked sonnet/high; read back in the census: claude-sonnet-5-5 x40 turns, effort high x40; 73 tool uses, 44,239 output tokens, 6,770,474 cache-read tokens, peak context 297,292; blind (copies of the held sources and the verbatim repository sentences; no first-reader conclusion); report returned as text, condensed in BLIND_SENTENCES_REPORT_ADV280_SCI_20261125.md. Result: MUST CHANGE on three sentences (two verified on the held files and graded strict, one kept loose), ADD on eight, STANDS on seven; the first reader's fact-level grading of strict 0 of 10 was thereby corrected to strict 2 of 10."
+  "ADV-280 sentence-level second reading, ten records (legend-delegate, 2026-11-25): asked sonnet/high; read back in the census: claude-sonnet-5-5 x40 turns, effort high x40; 73 tool uses, 44,239 output tokens, 6,770,474 cache-read tokens, peak context 297,292; blind (copies of the held sources and the verbatim repository sentences; no first-reader conclusion); report returned as text, condensed in BLIND_SENTENCES_REPORT_ADV280_SCI_20261125.md. Result: MUST CHANGE on three sentences (two verified on the held files and graded strict, one kept loose), ADD on eight, STANDS on seven; the first reader's fact-level grading of strict 0 of 10 was thereby corrected to strict 2 of 10.",
+  "ADV-348 points (c) to (f), external literature and LEGEND comparison (legend-delegate, 2026-11-29): asked sonnet/high; read back in the census: claude-sonnet-5-5 x35 turns, effort high x35; 66 tool uses, 43,884 output tokens, 5,661,753 cache-read tokens, peak context 313,513; the delegate never saw the report (not supplied). Safeguard event: its first PubMed search for point (c) was stopped by a safety classifier; recorded, not retried, not reworded, no replacement search by me (a gap, not a negative). Result: d1 supported only in neonatal-rat injury models at abstract level, d2 has no memantine test and opposite-direction primaries, Manning 2011 full text read (protective exposure did not raise apoptosis; a thalamic signal at twice the single loading dose), no glutamate or excitotoxic-death measurement in any Wwox model. Three of its findings re-checked by me at the source (Manning quotations and thalamus p, the label's 15/8 step, the Breton burst passages): all reproduce."
  ],
  "WAVE_1_RESULT": {
   "WAVE": "ADV-280 (increments 1 and 2)",

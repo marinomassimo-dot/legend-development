@@ -1,0 +1,37 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-20955720-01",
+ "event_at": "2026-11-29T19:31:20Z",
+ "analysis_at": "2026-11-29T19:30Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "20955720",
+  "doi": "10.1016/j.neuropharm.2010.10.008"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "files/fulltext/PMID20955720_Otton2011_epmc_core.json",
+ "source_fingerprint": "c36ee3a7fe98914c5001d83090ff90275462be39704a28d5bcdeba761e7e00c4",
+ "workflow": "ADV-348 SCI cross-check of the external DisMech memantine report; context_policy QUESTION_DRIVEN; abstract from the Europe PMC REST core record (the full text is not machine-retrievable: see the result note, section Part 3)",
+ "evidence_basis": [
+  "Abstract only; the Mg2+-present series at -80, -60 and -40 mV that the abstract announces is in the full text, which is subscription-only (Europe PMC 2026-11-29: not in PMC, not open access). Question: Mg2+ shift of memantine block of GluN1/GluN2A at the resting-potential end of the voltage range.",
+  "verbatim_locator [Abstract] \"In the presence of Mg(2+) (1mM) the equivalent IC(50) values were 165 ± 10 μM (n=6) and 6.6 ± 0.3 μM (n = 5).\"",
+  "verbatim_locator [Abstract] \"two-electrode voltage-clamp recordings were made at -80, -60 and -40 mV\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/RESULT_ADV348_SCI_20261129.md"
+ ]
+}
