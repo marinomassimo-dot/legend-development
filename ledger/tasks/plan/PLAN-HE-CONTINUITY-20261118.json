@@ -1817,10 +1817,12 @@
     },
     {
      "step": "ADV-340 MDT phase 1: read the four documents in full, deliver one consolidated proposal (deliverables A, B, C, G, H plus MVP, A-vs-B gain measurement, staged reassessment); read-only, no implementation",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV-340 (assignments/ADV-340.md), ADV message 2026-11-29, relaying the operator mandate",
-     "accepted_at": "2026-11-29T13:35:52Z"
+     "accepted_at": "2026-11-29T13:35:52Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/PROPOSAL.md, landed 694f9f6b2, reported to ADV",
+     "updated_at": "2026-11-29T13:55:25Z"
     }
    ]
   }
