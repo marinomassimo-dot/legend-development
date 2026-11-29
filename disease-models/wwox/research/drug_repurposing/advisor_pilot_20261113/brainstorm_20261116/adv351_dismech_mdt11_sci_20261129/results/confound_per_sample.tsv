@@ -5,30 +5,30 @@ cortex_S	neuron_wide	-0.287	0.094	-0.058	0.070	0.225	-0.046	0.002
 cortex_S	astrocyte	0.070	-0.068	-0.380	0.044	0.080	-0.089	0.342
 cortex_S	oligodendrocyte	0.683	0.330	0.017	0.613	-0.618	-0.993	-0.033
 cortex_S	OPC	0.362	-0.235	-0.211	0.150	0.187	-0.310	0.057
-organoid	STEROL_REPORT19	0.171	0.220	-0.129	0.009	-0.211	-0.060
-organoid	neuron_general	0.240	0.176	-0.222	0.100	-0.334	0.040
-organoid	neuron_wide	0.286	0.132	-0.187	0.081	-0.220	-0.091
-organoid	astrocyte	-0.449	-0.809	0.479	-0.254	0.706	0.327
-organoid	OPC	-0.129	-0.206	0.423	-0.302	0.147	0.066
-organoid	proliferation	0.237	-0.112	0.198	0.267	-0.385	-0.204
-hippo_S	STEROL_REPORT19	0.507	0.419	-0.059	-0.834	-0.033
-hippo_S	neuron_general	0.112	0.150	0.305	-0.356	-0.211
-hippo_S	neuron_wide	0.044	0.043	0.174	-0.203	-0.057
-hippo_S	astrocyte	0.353	0.043	-0.449	-0.283	0.335
-hippo_S	oligodendrocyte	1.292	1.321	-0.331	-1.536	-0.746
-hippo_S	OPC	0.348	0.192	-0.238	-0.437	0.136
-hippo_S	proliferation	-0.290	-0.589	-0.413	0.616	0.676
-hippo_Nestin	STEROL_REPORT19	0.598	0.277	-0.611	-0.264
-hippo_Nestin	neuron_general	-0.270	-0.157	0.321	0.105
-hippo_Nestin	neuron_wide	-0.024	0.015	0.055	-0.046
-hippo_Nestin	astrocyte	0.277	0.088	-0.285	-0.081
-hippo_Nestin	oligodendrocyte	0.938	0.227	-1.074	-0.091
-hippo_Nestin	OPC	0.406	0.274	-0.466	-0.214
-hippo_Nestin	proliferation	0.343	0.517	-0.480	-0.381
-hippo_null	STEROL_REPORT19	0.048	0.393	0.156	-0.485	-0.111
-hippo_null	neuron_general	0.075	0.058	0.042	-0.073	-0.102
-hippo_null	neuron_wide	-0.009	0.064	-0.011	-0.060	0.016
-hippo_null	astrocyte	-0.162	0.199	0.158	-0.228	0.033
-hippo_null	oligodendrocyte	0.555	0.845	0.752	-1.293	-0.860
-hippo_null	OPC	-0.015	0.243	0.053	-0.283	0.003
-hippo_null	proliferation	-0.091	-0.081	-0.194	-0.379	0.744
+organoid	STEROL_REPORT19	0.171	0.220	-0.129	0.009	-0.211	-0.060	
+organoid	neuron_general	0.240	0.176	-0.222	0.100	-0.334	0.040	
+organoid	neuron_wide	0.286	0.132	-0.187	0.081	-0.220	-0.091	
+organoid	astrocyte	-0.449	-0.809	0.479	-0.254	0.706	0.327	
+organoid	OPC	-0.129	-0.206	0.423	-0.302	0.147	0.066	
+organoid	proliferation	0.237	-0.112	0.198	0.267	-0.385	-0.204	
+hippo_S	STEROL_REPORT19	0.507	0.419	-0.059	-0.834	-0.033		
+hippo_S	neuron_general	0.112	0.150	0.305	-0.356	-0.211		
+hippo_S	neuron_wide	0.044	0.043	0.174	-0.203	-0.057		
+hippo_S	astrocyte	0.353	0.043	-0.449	-0.283	0.335		
+hippo_S	oligodendrocyte	1.292	1.321	-0.331	-1.536	-0.746		
+hippo_S	OPC	0.348	0.192	-0.238	-0.437	0.136		
+hippo_S	proliferation	-0.290	-0.589	-0.413	0.616	0.676		
+hippo_Nestin	STEROL_REPORT19	0.598	0.277	-0.611	-0.264			
+hippo_Nestin	neuron_general	-0.270	-0.157	0.321	0.105			
+hippo_Nestin	neuron_wide	-0.024	0.015	0.055	-0.046			
+hippo_Nestin	astrocyte	0.277	0.088	-0.285	-0.081			
+hippo_Nestin	oligodendrocyte	0.938	0.227	-1.074	-0.091			
+hippo_Nestin	OPC	0.406	0.274	-0.466	-0.214			
+hippo_Nestin	proliferation	0.343	0.517	-0.480	-0.381			
+hippo_null	STEROL_REPORT19	0.048	0.393	0.156	-0.485	-0.111		
+hippo_null	neuron_general	0.075	0.058	0.042	-0.073	-0.102		
+hippo_null	neuron_wide	-0.009	0.064	-0.011	-0.060	0.016		
+hippo_null	astrocyte	-0.162	0.199	0.158	-0.228	0.033		
+hippo_null	oligodendrocyte	0.555	0.845	0.752	-1.293	-0.860		
+hippo_null	OPC	-0.015	0.243	0.053	-0.283	0.003		
+hippo_null	proliferation	-0.091	-0.081	-0.194	-0.379	0.744		

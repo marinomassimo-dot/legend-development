@@ -68,5 +68,5 @@ for c in cons:
 R.write(a.out, "confound_proxy.tsv", ["contrast", "species", "replicate_unit", "n_samples", "proxy", "n_proxy_genes", "pearson_all_samples",
         "pearson_within_genotype", "fraction_expression_matched_sets_with_abs_within_r_as_large", "genotype_effect_on_sterol_score",
         "genotype_effect_adjusted_for_proxy_joint_fit", "part_predicted_by_within_genotype_slope"], rows)
-R.write(a.out, "confound_per_sample.tsv", ["contrast", "score", "s1", "s2", "s3", "s4", "s5", "s6", "s7"], per_sample)
+R.write(a.out, "confound_per_sample.tsv", ["contrast", "score", "s1", "s2", "s3", "s4", "s5", "s6", "s7"], [tuple(r) + ("",) * (9 - len(r)) for r in per_sample])
 print("done")
