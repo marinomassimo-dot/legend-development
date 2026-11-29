@@ -766,11 +766,13 @@
     },
     {
      "step": "ADV-344: MDT five-case test, IT part (block and recipes, pre-fixed questions, case choice, hand to SCI; then I and J as short plans after the test shows value)",
-     "status": "IN_PROGRESS",
+     "status": "BLOCKED",
      "owner": "orchestrator",
      "source": "ADV-344",
      "accepted_at": "2026-11-29T14:37:46Z",
-     "updated_at": "2026-11-29T14:37:53Z"
+     "updated_at": "2026-11-29T14:44:23Z",
+     "blocker": "waiting for SCI's delivery of the five cases (ADV-345, queued behind ADV-343); then two blind judges from this window, then I and J only if the test shows value (ADV message 2026-11-29)",
+     "no_condition": "SCI's output path is not fixed yet; SCI and ADV report delivery by message"
     }
    ]
   }
