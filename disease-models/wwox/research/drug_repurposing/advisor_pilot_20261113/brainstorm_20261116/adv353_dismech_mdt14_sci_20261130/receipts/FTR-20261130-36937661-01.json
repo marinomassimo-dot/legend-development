@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261130-36937661-01",
+ "event_at": "2026-11-30T22:45:31Z",
+ "analysis_at": "2026-11-30T22:40Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "36937661",
+  "doi": "10.3389/fnins.2023.1086462"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID36937661_PMC10017539_europepmc_2026-11-30.xml",
+ "source_fingerprint": "b724687557f52ae3abf9face6c8c9435d07c70a2165df1663fe3d459313948fb",
+ "workflow": "ADV-353 SCI check of the external DisMech report MDT_14; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Targeted sentence read: mutant mouse model, group sizes, effect on NMDA current and seizures, wild-type arm.",
+  "verbatim_locator [Text] \"The loss-of-function (LoF) mutation of NMDAR changed the excitatory/inhibitory balance of neural network, rendering animal more prone to seizures.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv353_dismech_mdt14_sci_20261130/RESULT_ADV353_SCI_20261130.md"
+ ]
+}

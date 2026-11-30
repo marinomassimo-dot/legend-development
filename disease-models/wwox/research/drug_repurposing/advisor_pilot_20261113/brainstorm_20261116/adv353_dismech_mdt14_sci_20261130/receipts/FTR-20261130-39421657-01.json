@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261130-39421657-01",
+ "event_at": "2026-11-30T22:45:31Z",
+ "analysis_at": "2026-11-30T22:40Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "39421657",
+  "doi": "10.1021/acsptsci.4c00229"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID39421657_PMC11480897_europepmc_2026-11-30.xml",
+ "source_fingerprint": "35795eb2346c36c3e8514cedad15305ebb6ced091b46e7967d14b9e8a417ca85",
+ "workflow": "ADV-353 SCI check of the external DisMech report MDT_14; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Keyword sentence read: seizure, child, metabolism and interaction statements.",
+  "verbatim_locator [Text] \"Efavirenz induces CYP3A and CYP2B6, and therefore, drugs that are metabolized by CYP3A or CYP2B6 may then have decreased plasma concentrations.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv353_dismech_mdt14_sci_20261130/RESULT_ADV353_SCI_20261130.md"
+ ]
+}
