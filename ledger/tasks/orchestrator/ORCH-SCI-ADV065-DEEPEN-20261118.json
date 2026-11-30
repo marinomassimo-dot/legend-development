@@ -1539,10 +1539,12 @@
     },
     {
      "step": "ADV-352: check of the external MDT_13 report (GSK-3beta/Fbw7/SREBP-2 chain, AACS and acetyl-CoA, ketogenic-diet myelin evidence, integration with ADV-351)",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "orchestrator",
      "source": "assignments/ADV-352.md (ADV 2026-11-30, main f4c2210c1)",
-     "accepted_at": "2026-11-30T15:41:48Z"
+     "accepted_at": "2026-11-30T15:41:48Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv352_dismech_mdt13_sci_20261130/RESULT_ADV352_SCI_20261130.md",
+     "updated_at": "2026-11-30T15:56:49Z"
     }
    ]
   }
