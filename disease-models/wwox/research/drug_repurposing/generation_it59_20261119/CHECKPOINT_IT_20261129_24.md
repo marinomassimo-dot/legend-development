@@ -20,3 +20,7 @@ Hypothesis level; nothing here is medical advice. Supersedes `_23`. Codex is nev
 
 ## Window
 Worktree `it_mdt_20261129`, branch `task/it46-mdt-20261129`. Disk about 19 GB. No recall armed by me. A successor is needed only if ADV assigns work.
+
+## Dated 2026-11-30 (resumed by the hourly watch)
+* Receipt verified: ADV consumed the result (ADV-346: five corrections, qualifiers on N-03 and OPP-03; ADV-347: verifier pass on OPP-03 and OPP-04). Open points 1 and 2 above are ADV's; point 2 is done by HE as far as ADV assigned it.
+* The one line HE left to IT or SCI, INV-04 `decisive.tsv` D06 ("rat and cat"), now carries a dated qualifier; the nine registry-reader suites pass.
