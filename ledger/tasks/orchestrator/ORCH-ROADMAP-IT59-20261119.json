@@ -55,11 +55,13 @@
     },
     {
      "step": "6 OPERATIONAL CONTINUATION: verify recipient receipt, record consumption or refusal, make the next executable step visible to the advisor; independent work during long verifications",
-     "status": "IN_PROGRESS",
+     "status": "BLOCKED",
      "owner": "orchestrator",
      "source": "operator mandate 2026-11-19 (NEXT ITERATION - Restore verified publication and carry new science into useful decisions), section 6",
      "accepted_at": "2026-11-19T08:31:06Z",
-     "updated_at": "2026-11-29T10:48:29Z"
+     "updated_at": "2026-11-30T10:40:10Z",
+     "blocker": "IT waits for an ADV assignment (ADV message 2026-11-30)",
+     "no_condition": "ADV assigns IT work by message; there is no artefact to watch"
     },
     {
      "step": "7 MAP SCI's R1 conduction extraction (PMID 33914858 figures and supplement): one open-question row and, if the table supports it, a dated line on F02 and H02 stating whether a myelin card gets a measurable readout; consumers citing the census sentence get the correction",
