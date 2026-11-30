@@ -1,0 +1,141 @@
+rule	class	set_or_gene	ctrl_nuclei	ko_nuclei	n_genes	mean_rank_biserial	n_negative_or_detection
+R1	excitatory	SREBP2_TARGETS	666	591	19	-0.0237	14
+R1	excitatory	SREBP1_LIPOGENIC	666	591	10	-0.0261	8
+R1	excitatory	Srebf1	666	591	1	0.0029	detected 0.04 to 0.04
+R1	excitatory	Srebf2	666	591	1	-0.1637	detected 0.42 to 0.26
+R1	excitatory	Fbxw7	666	591	1	0.0380	detected 0.66 to 0.66
+R1	excitatory	Gsk3b	666	591	1	-0.0073	detected 0.75 to 0.73
+R1	excitatory	Aacs	666	591	1	-0.0452	detected 0.22 to 0.18
+R1	excitatory	Acss2	666	591	1	-0.1287	detected 0.40 to 0.28
+R1	excitatory	Acly	666	591	1	-0.0072	detected 0.11 to 0.10
+R1	excitatory	Qk	666	591	1	0.0997	detected 0.68 to 0.73
+R1	inhibitory	SREBP2_TARGETS	310	308	19	0.0029	8
+R1	inhibitory	SREBP1_LIPOGENIC	310	308	10	0.0112	3
+R1	inhibitory	Srebf1	310	308	1	0.0200	detected 0.03 to 0.05
+R1	inhibitory	Srebf2	310	308	1	0.0018	detected 0.22 to 0.21
+R1	inhibitory	Fbxw7	310	308	1	-0.0111	detected 0.46 to 0.48
+R1	inhibitory	Gsk3b	310	308	1	0.0149	detected 0.72 to 0.73
+R1	inhibitory	Aacs	310	308	1	0.0049	detected 0.15 to 0.15
+R1	inhibitory	Acss2	310	308	1	-0.1073	detected 0.34 to 0.23
+R1	inhibitory	Acly	310	308	1	-0.0190	detected 0.12 to 0.10
+R1	inhibitory	Qk	310	308	1	-0.0088	detected 0.82 to 0.81
+R1	astrocyte	SREBP2_TARGETS	283	245	19	-0.0101	12
+R1	astrocyte	SREBP1_LIPOGENIC	283	245	10	0.0246	4
+R1	astrocyte	Srebf1	283	245	1	0.0804	detected 0.09 to 0.18
+R1	astrocyte	Srebf2	283	245	1	-0.1049	detected 0.30 to 0.20
+R1	astrocyte	Fbxw7	283	245	1	0.0571	detected 0.25 to 0.31
+R1	astrocyte	Gsk3b	283	245	1	0.0684	detected 0.53 to 0.57
+R1	astrocyte	Aacs	283	245	1	0.0041	detected 0.11 to 0.12
+R1	astrocyte	Acss2	283	245	1	-0.0613	detected 0.30 to 0.24
+R1	astrocyte	Acly	283	245	1	-0.0060	detected 0.15 to 0.14
+R1	astrocyte	Qk	283	245	1	0.0662	detected 0.93 to 0.87
+R1	OPC	SREBP2_TARGETS	165	266	18	-0.0041	9
+R1	OPC	SREBP1_LIPOGENIC	165	266	10	0.0020	3
+R1	OPC	Srebf1	165	266	1	0.0621	detected 0.02 to 0.09
+R1	OPC	Srebf2	165	266	1	0.0041	detected 0.13 to 0.14
+R1	OPC	Fbxw7	165	266	1	0.0697	detected 0.19 to 0.24
+R1	OPC	Gsk3b	165	266	1	0.0002	detected 0.56 to 0.56
+R1	OPC	Aacs	165	266	1	0.0236	detected 0.06 to 0.08
+R1	OPC	Acss2	165	266	1	0.0143	detected 0.11 to 0.12
+R1	OPC	Acly	165	266	1	0.0210	detected 0.07 to 0.09
+R1	OPC	Qk	165	266	1	0.2344	detected 0.90 to 0.91
+R1	COP_NFOL	SREBP2_TARGETS	143	77	18	-0.0439	16
+R1	COP_NFOL	SREBP1_LIPOGENIC	143	77	10	-0.0168	6
+R1	COP_NFOL	Srebf1	143	77	1	0.0769	detected 0.01 to 0.09
+R1	COP_NFOL	Srebf2	143	77	1	-0.1036	detected 0.22 to 0.12
+R1	COP_NFOL	Fbxw7	143	77	1	-0.0626	detected 0.26 to 0.18
+R1	COP_NFOL	Gsk3b	143	77	1	-0.0358	detected 0.59 to 0.51
+R1	COP_NFOL	Aacs	143	77	1	-0.0697	detected 0.19 to 0.12
+R1	COP_NFOL	Acss2	143	77	1	-0.0626	detected 0.15 to 0.09
+R1	COP_NFOL	Acly	143	77	1	0.0173	detected 0.15 to 0.16
+R1	COP_NFOL	Qk	143	77	1	0.1504	detected 0.92 to 0.87
+R1	oligodendrocyte	SREBP2_TARGETS	290	56	18	0.0523	4
+R1	oligodendrocyte	SREBP1_LIPOGENIC	290	56	10	-0.0078	4
+R1	oligodendrocyte	Srebf1	290	56	1	0.0359	detected 0.02 to 0.05
+R1	oligodendrocyte	Srebf2	290	56	1	-0.0360	detected 0.32 to 0.30
+R1	oligodendrocyte	Fbxw7	290	56	1	0.0007	detected 0.27 to 0.29
+R1	oligodendrocyte	Gsk3b	290	56	1	-0.0236	detected 0.52 to 0.55
+R1	oligodendrocyte	Aacs	290	56	1	-0.0200	detected 0.17 to 0.16
+R1	oligodendrocyte	Acss2	290	56	1	0.0329	detected 0.32 to 0.36
+R1	oligodendrocyte	Acly	290	56	1	0.1245	detected 0.11 to 0.25
+R1	oligodendrocyte	Qk	290	56	1	-0.0066	detected 0.91 to 0.77
+R1	microglia	SREBP2_TARGETS	223	233	18	0.0003	10
+R1	microglia	SREBP1_LIPOGENIC	223	233	10	0.0047	5
+R1	microglia	Srebf1	223	233	1	-0.0100	detected 0.03 to 0.02
+R1	microglia	Srebf2	223	233	1	-0.0376	detected 0.09 to 0.06
+R1	microglia	Fbxw7	223	233	1	-0.0113	detected 0.27 to 0.26
+R1	microglia	Gsk3b	223	233	1	0.0681	detected 0.34 to 0.39
+R1	microglia	Aacs	223	233	1	-0.0322	detected 0.08 to 0.04
+R1	microglia	Acss2	223	233	1	-0.0236	detected 0.08 to 0.06
+R1	microglia	Acly	223	233	1	-0.0164	detected 0.10 to 0.08
+R1	microglia	Qk	223	233	1	-0.0431	detected 0.83 to 0.82
+R2	excitatory	SREBP2_TARGETS	1065	1001	19	-0.0158	13
+R2	excitatory	SREBP1_LIPOGENIC	1065	1001	10	-0.0081	6
+R2	excitatory	Srebf1	1065	1001	1	0.0022	detected 0.04 to 0.04
+R2	excitatory	Srebf2	1065	1001	1	-0.1286	detected 0.38 to 0.26
+R2	excitatory	Fbxw7	1065	1001	1	0.0433	detected 0.63 to 0.65
+R2	excitatory	Gsk3b	1065	1001	1	0.0147	detected 0.74 to 0.75
+R2	excitatory	Aacs	1065	1001	1	-0.0283	detected 0.22 to 0.19
+R2	excitatory	Acss2	1065	1001	1	-0.1272	detected 0.38 to 0.27
+R2	excitatory	Acly	1065	1001	1	-0.0066	detected 0.12 to 0.11
+R2	excitatory	Qk	1065	1001	1	0.1115	detected 0.67 to 0.75
+R2	inhibitory	SREBP2_TARGETS	122	133	19	0.0064	9
+R2	inhibitory	SREBP1_LIPOGENIC	122	133	10	0.0154	3
+R2	inhibitory	Srebf1	122	133	1	0.0115	detected 0.04 to 0.05
+R2	inhibitory	Srebf2	122	133	1	0.0455	detected 0.20 to 0.24
+R2	inhibitory	Fbxw7	122	133	1	-0.0297	detected 0.52 to 0.53
+R2	inhibitory	Gsk3b	122	133	1	0.0043	detected 0.80 to 0.86
+R2	inhibitory	Aacs	122	133	1	0.0212	detected 0.17 to 0.20
+R2	inhibitory	Acss2	122	133	1	-0.0922	detected 0.41 to 0.32
+R2	inhibitory	Acly	122	133	1	-0.0816	detected 0.16 to 0.08
+R2	inhibitory	Qk	122	133	1	0.0306	detected 0.91 to 0.94
+R2	astrocyte	SREBP2_TARGETS	276	249	20	-0.0157	11
+R2	astrocyte	SREBP1_LIPOGENIC	276	249	10	0.0202	4
+R2	astrocyte	Srebf1	276	249	1	0.0603	detected 0.10 to 0.16
+R2	astrocyte	Srebf2	276	249	1	-0.0958	detected 0.31 to 0.22
+R2	astrocyte	Fbxw7	276	249	1	0.0393	detected 0.25 to 0.28
+R2	astrocyte	Gsk3b	276	249	1	0.0672	detected 0.56 to 0.59
+R2	astrocyte	Aacs	276	249	1	0.0025	detected 0.11 to 0.11
+R2	astrocyte	Acss2	276	249	1	-0.0938	detected 0.33 to 0.23
+R2	astrocyte	Acly	276	249	1	-0.0214	detected 0.16 to 0.14
+R2	astrocyte	Qk	276	249	1	0.0806	detected 0.95 to 0.88
+R2	OPC	SREBP2_TARGETS	55	97	18	-0.0066	11
+R2	OPC	SREBP1_LIPOGENIC	55	97	10	-0.0062	6
+R2	OPC	Srebf1	55	97	1	0.0928	detected 0.00 to 0.09
+R2	OPC	Srebf2	55	97	1	0.0620	detected 0.05 to 0.11
+R2	OPC	Fbxw7	55	97	1	0.0948	detected 0.07 to 0.16
+R2	OPC	Gsk3b	55	97	1	0.0274	detected 0.51 to 0.55
+R2	OPC	Aacs	55	97	1	0.0126	detected 0.02 to 0.03
+R2	OPC	Acss2	55	97	1	0.0399	detected 0.07 to 0.11
+R2	OPC	Acly	55	97	1	-0.0285	detected 0.11 to 0.08
+R2	OPC	Qk	55	97	1	0.4767	detected 0.98 to 1.00
+R2	COP_NFOL	SREBP2_TARGETS	84	59	18	-0.0145	11
+R2	COP_NFOL	SREBP1_LIPOGENIC	84	59	10	-0.0127	3
+R2	COP_NFOL	Srebf1	84	59	1	0.0847	detected 0.00 to 0.08
+R2	COP_NFOL	Srebf2	84	59	1	-0.0139	detected 0.15 to 0.14
+R2	COP_NFOL	Fbxw7	84	59	1	-0.0002	detected 0.23 to 0.20
+R2	COP_NFOL	Gsk3b	84	59	1	-0.0216	detected 0.62 to 0.54
+R2	COP_NFOL	Aacs	84	59	1	-0.1092	detected 0.18 to 0.07
+R2	COP_NFOL	Acss2	84	59	1	0.0167	detected 0.08 to 0.10
+R2	COP_NFOL	Acly	84	59	1	0.0553	detected 0.12 to 0.17
+R2	COP_NFOL	Qk	84	59	1	0.2875	detected 0.98 to 1.00
+R2	oligodendrocyte	SREBP2_TARGETS	342	58	18	0.0381	5
+R2	oligodendrocyte	SREBP1_LIPOGENIC	342	58	10	-0.0287	5
+R2	oligodendrocyte	Srebf1	342	58	1	0.0396	detected 0.03 to 0.07
+R2	oligodendrocyte	Srebf2	342	58	1	-0.0330	detected 0.32 to 0.29
+R2	oligodendrocyte	Fbxw7	342	58	1	-0.0035	detected 0.29 to 0.29
+R2	oligodendrocyte	Gsk3b	342	58	1	0.0412	detected 0.53 to 0.60
+R2	oligodendrocyte	Aacs	342	58	1	-0.0368	detected 0.17 to 0.14
+R2	oligodendrocyte	Acss2	342	58	1	0.0604	detected 0.31 to 0.36
+R2	oligodendrocyte	Acly	342	58	1	0.0977	detected 0.13 to 0.24
+R2	oligodendrocyte	Qk	342	58	1	0.0538	detected 0.91 to 0.81
+R2	microglia	SREBP2_TARGETS	143	184	17	-0.0028	10
+R2	microglia	SREBP1_LIPOGENIC	143	184	10	0.0180	2
+R2	microglia	Srebf1	143	184	1	0.0058	detected 0.02 to 0.03
+R2	microglia	Srebf2	143	184	1	-0.0269	detected 0.07 to 0.04
+R2	microglia	Fbxw7	143	184	1	-0.0436	detected 0.24 to 0.21
+R2	microglia	Gsk3b	143	184	1	0.0814	detected 0.34 to 0.41
+R2	microglia	Aacs	143	184	1	-0.0203	detected 0.07 to 0.05
+R2	microglia	Acss2	143	184	1	0.0084	detected 0.04 to 0.05
+R2	microglia	Acly	143	184	1	0.0211	detected 0.08 to 0.10
+R2	microglia	Qk	143	184	1	-0.0825	detected 0.87 to 0.86

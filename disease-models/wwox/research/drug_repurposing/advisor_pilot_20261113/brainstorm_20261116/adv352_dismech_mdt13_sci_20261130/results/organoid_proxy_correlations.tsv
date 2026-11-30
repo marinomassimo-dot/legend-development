@@ -1,0 +1,11 @@
+score	panel	pearson_all_libraries	pearson_genotype_means_removed	n_libraries
+SREBP2_TARGETS	neuron	0.984	0.944	6
+SREBP2_TARGETS	astrocyte	-0.383	-0.837	6
+SREBP1_LIPOGENIC	neuron	0.605	0.580	6
+SREBP1_LIPOGENIC	astrocyte	-0.770	-0.852	6
+SREBP1_LIPOGENIC_with_SCD_deviation	neuron	0.099	0.373	6
+SREBP1_LIPOGENIC_with_SCD_deviation	astrocyte	-0.715	-0.715	6
+SREBF2	neuron	0.833	0.822	6
+SREBF2	astrocyte	-0.755	-0.938	6
+SREBF1	neuron	0.907	0.826	6
+SREBF1	astrocyte	-0.479	-0.720	6
