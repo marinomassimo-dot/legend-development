@@ -1,6 +1,8 @@
 # BLIND_REPORT (independent recompute; no repository analysis files read)
 
-Code: scripts/bulk.py, scripts/nuc.py (numpy only; raw outputs bulk_out.txt, nuc_out.txt).
+(Verbatim from the delegate except line 3: its code paths were renamed from the delegate working folder to this package folder; nothing else changed.)
+
+Code: blind_delegate_code/bulk.py and blind_delegate_code/nuc.py (numpy only; raw outputs bulk_out.txt, nuc_out.txt).
 
 ## Task A: bulk, KO minus control, mean log2(x+1)
 
