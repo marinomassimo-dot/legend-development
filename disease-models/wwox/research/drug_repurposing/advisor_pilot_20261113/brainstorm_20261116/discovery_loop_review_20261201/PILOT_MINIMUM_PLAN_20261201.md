@@ -25,7 +25,7 @@ operate autonomously are judged separately; the case is not chosen to be easy.
   `batch_sci_20261105/map/open_questions_map.tsv` and the launch date D in this file and commit it **before** any
   candidate row or dossier is opened. Later map changes do not affect the draw.
 - **A (prospective):** candidates = rows at the pinned commit with `status == OPEN`, `executable_zero_spend` yes,
-  `claimed_by` empty, `blocking_reason` empty, and `last_touched` at least 7 days before D (this replaces "not written
+  `claimed_by` empty, and `last_touched` at least 7 days before D (this replaces "not written
   by ADV": the map has no author column). The case is the row with the lowest `sha256("pilot-20261201|" + qid)`.
   Neither ADV nor SCI chooses it. Allowed skip reasons, each recorded with the row id: it needs a dataset or file not
   held, it needs spend or outside contact, it is already answered by a held file named in one line. Then take the next
@@ -76,3 +76,6 @@ never the stop criterion for a discovery case.
 ## Not in the pilot
 No re-run of the MDT reports, no new row except where a result itself justifies a portfolio place, no new tool,
 registry, channel or rotation mechanism, no contact with SCI_CODEX or outside parties.
+
+## Amendment before any candidate was opened (2026-12-01, ADV)
+The filter written above first also required `blocking_reason` empty. At the pinned commit that filter returns 0 rows, because the column is used as a free note on OPEN rows (for example "Queued as input for the scientific queue"). The clause was dropped before any candidate row or dossier was opened; a row whose note shows a real block is handled by the allowed skip reasons. The pool and the draw are in `PILOT_PREREGISTRATION_20261201.md`.
