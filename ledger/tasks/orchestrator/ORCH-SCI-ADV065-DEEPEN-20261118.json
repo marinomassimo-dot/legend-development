@@ -1590,6 +1590,13 @@
      "accepted_at": "2026-12-01T18:48:53Z",
      "evidence": "advisor_pilot_20261113/brainstorm_20261116/pilot_caseA_rs_r6_sci_20261201/RESULT_CASEA_RS_R6_SCI_20261201.md (predictions committed first, 8ec60ac56); no delegate; landed on main with this record",
      "updated_at": "2026-12-01T18:55:12Z"
+    },
+    {
+     "step": "ADV-358: process the external report 'Could pharmacological proteostasis rescue restore WWOX Q230P function?' by the intake recipe (reuse ADV-356 package, write deltas; predictions before values; one blind delegate at most; result file Parts 1-6; receipts if full text is read; commit, land once, report)",
+     "status": "TODO",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-358.md (main f4187678a)",
+     "accepted_at": "2026-12-01T19:02:58Z"
     }
    ]
   }
@@ -2817,6 +2824,13 @@
    "at": "2026-12-01T18:48:53Z",
    "source": "ADV-357 assignment on main 156a2f43f",
    "step_sha256": "a3525b9210fd",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-01T19:02:58Z",
+   "source": "assignments/ADV-358.md (main f4187678a)",
+   "step_sha256": "f220513b4e90",
    "reopened_block": false,
    "authorised_by": null
   }
