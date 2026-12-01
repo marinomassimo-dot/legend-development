@@ -2827,35 +2827,41 @@
   "STOP_LOG": []
  },
  "SESSION_BINDING": {
-  "session_id": "801eceec-60fc-4b87-817b-9f617aebb12d",
-  "name_at_binding": "sci_mdt16_20261201",
-  "bound_at": "2026-12-01T07:40:37Z",
-  "authorised_by": "operator mandate 2026-12-01: MDT_16 priority; ADV registered ADV-354; previous SCI window finished and exited",
+  "session_id": "bbe8566f-b55a-4e82-a08f-bba224fb2fc2",
+  "name_at_binding": "sci_mdt17_20261201",
+  "bound_at": "2026-12-01T14:53:47Z",
+  "authorised_by": "operator mandate 2026-12-01: MDT_17 priority; ADV registered ADV-355; previous SCI window released",
   "previous": {
-   "session_id": "0de3676c-36b2-4e42-859e-4376765beb22",
-   "name_at_binding": "sci_mdt14_20261130",
-   "bound_at": "2026-11-30T22:07:18Z",
-   "authorised_by": "operator mandate 2026-11-30: MDT_14 priority; ADV registered ADV-353; old window released (resumed fork 5549c701 wrote MANDATE_RELEASED)",
+   "session_id": "801eceec-60fc-4b87-817b-9f617aebb12d",
+   "name_at_binding": "sci_mdt16_20261201",
+   "bound_at": "2026-12-01T07:40:37Z",
+   "authorised_by": "operator mandate 2026-12-01: MDT_16 priority; ADV registered ADV-354; previous SCI window finished and exited",
    "previous": {
-    "session_id": "b9ec2871-877d-4c17-9ef2-99aab377e265",
-    "name_at_binding": "sci_mdt11_20261129",
-    "bound_at": "2026-11-29T21:45:09Z",
-    "authorised_by": "operator mandate 2026-11-29: MDT_11 priority; ADV registered ADV-351; old window released",
+    "session_id": "0de3676c-36b2-4e42-859e-4376765beb22",
+    "name_at_binding": "sci_mdt14_20261130",
+    "bound_at": "2026-11-30T22:07:18Z",
+    "authorised_by": "operator mandate 2026-11-30: MDT_14 priority; ADV registered ADV-353; old window released (resumed fork 5549c701 wrote MANDATE_RELEASED)",
     "previous": {
-     "session_id": "b2f62ba4-c91b-413a-b13e-3ad045c0f0bb",
-     "name_at_binding": "sci_memantine_20261129",
-     "bound_at": "2026-11-29T18:50:18Z",
-     "authorised_by": "ADV launched the successor from SCI checkpoint BO, 2026-11-29",
+     "session_id": "b9ec2871-877d-4c17-9ef2-99aab377e265",
+     "name_at_binding": "sci_mdt11_20261129",
+     "bound_at": "2026-11-29T21:45:09Z",
+     "authorised_by": "operator mandate 2026-11-29: MDT_11 priority; ADV registered ADV-351; old window released",
      "previous": {
-      "session_id": "eba07919-1b3b-44bb-ab16-0991fce051ef",
-      "name_at_binding": "sci_mdt_20261129",
-      "bound_at": "2026-11-29T14:34:31Z",
-      "authorised_by": "ADV launched the successor from SCI checkpoint BM, 2026-11-29",
+      "session_id": "b2f62ba4-c91b-413a-b13e-3ad045c0f0bb",
+      "name_at_binding": "sci_memantine_20261129",
+      "bound_at": "2026-11-29T18:50:18Z",
+      "authorised_by": "ADV launched the successor from SCI checkpoint BO, 2026-11-29",
       "previous": {
-       "session_id": "ef86fba9-7dfb-49f1-aaaf-30d872a831c2",
-       "name_at_binding": "SCI successor BL",
-       "bound_at": "2026-11-29T07:46:46Z",
-       "authorised_by": "disease-models/wwox/research/drug_repurposing/roadmap_current.md section 12 'Autonomous scientific leadership and urgency' (permanent operator instruction 2026-11-18: ADV launches successors, operator is a boost not a dependency) and the operator's message of 2026-11-29 resuming the lab with one active window; the predecessor 40d17158 is state done, cannot release"
+       "session_id": "eba07919-1b3b-44bb-ab16-0991fce051ef",
+       "name_at_binding": "sci_mdt_20261129",
+       "bound_at": "2026-11-29T14:34:31Z",
+       "authorised_by": "ADV launched the successor from SCI checkpoint BM, 2026-11-29",
+       "previous": {
+        "session_id": "ef86fba9-7dfb-49f1-aaaf-30d872a831c2",
+        "name_at_binding": "SCI successor BL",
+        "bound_at": "2026-11-29T07:46:46Z",
+        "authorised_by": "disease-models/wwox/research/drug_repurposing/roadmap_current.md section 12 'Autonomous scientific leadership and urgency' (permanent operator instruction 2026-11-18: ADV launches successors, operator is a boost not a dependency) and the operator's message of 2026-11-29 resuming the lab with one active window; the predecessor 40d17158 is state done, cannot release"
+       }
       }
      }
     }
