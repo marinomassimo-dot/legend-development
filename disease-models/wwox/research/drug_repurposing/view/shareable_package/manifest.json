@@ -546,8 +546,8 @@
    "sha256": "54152f0f16019a9189e4bdd870bb3d22ab309c3d895a0958aa31a4e8ad3d9f64"
   },
   "TEXT_PROVENANCE.json": {
-   "bytes": 2286,
-   "sha256": "820249858a808b970b988291ea47f3d608dd6c035b98fa333f4cd61fa165ddf8"
+   "bytes": 680,
+   "sha256": "f9a600f65133605b2f4d927e43b3eb8d25b5e38f8ecd26e2ba340a4afd1d7bae"
   },
   "class_b/chembl_cc-by-sa-3.0/CREDIT.txt": {
    "bytes": 1726,
@@ -563,7 +563,7 @@
   },
   "index.html": {
    "bytes": 5127365,
-   "sha256": "b68ec653475b1fbced06122d3d15a6474eb73de0ca312762f77e566692156e8b"
+   "sha256": "09afd8c52dc1a2f0fc73f416da7762cebb25fea40a86b154de4ebbdef4e74c00"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123029,
