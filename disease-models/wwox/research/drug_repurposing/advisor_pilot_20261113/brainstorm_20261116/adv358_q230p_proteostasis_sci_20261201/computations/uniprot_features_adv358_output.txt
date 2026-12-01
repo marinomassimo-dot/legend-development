@@ -1,0 +1,32 @@
+accession Q9NZC7 | entry version 213 | last modified 2026-11-04 | length 414
+-- feature type counts
+Counter({'Natural variant': 13, 'Alternative sequence': 10, 'Mutagenesis': 8, 'Modified residue': 4, 'Region': 3, 'Beta strand': 3, 'Domain': 2, 'Binding site': 2, 'Chain': 1, 'Motif': 1, 'Active site': 1})
+-- selected features
+Domain 16 49 WW 1 [('ECO:0000255', 'PROSITE-ProRule', 'PRU00224')]
+Domain 57 90 WW 2 [('ECO:0000255', 'PROSITE-ProRule', 'PRU00224')]
+Region 1 23 Disordered [('ECO:0000256', 'SAM', 'MobiDB-lite')]
+Region 125 414 Interaction with MAPT [('ECO:0000250', None, None)]
+Region 209 273 Mediates targeting to the mitochondria [('ECO:0000250', None, None)]
+Motif 50 55 Nuclear localization signal [('ECO:0000250', None, None)]
+Active site 293 293 Proton acceptor [('ECO:0000250', None, None)]
+Binding site 131 137  [('ECO:0000250', None, None)]
+Modified residue 33 33 Phosphotyrosine [('ECO:0000269', 'PubMed', '15070730'), ('ECO:0000269', 'PubMed', '19366691')]
+Modified residue 287 287 Phosphotyrosine; by TNK2 [('ECO:0000269', 'PubMed', '16288044')]
+Natural variant 282 282 in dbSNP:rs3764340 [('ECO:0000269', 'PubMed', '11572989')]
+Mutagenesis 33 33 Loss of phosphorylation. [('ECO:0000269', 'PubMed', '12514174'), ('ECO:0000269', 'PubMed', '15070730')]
+Mutagenesis 33 33 Abolishes interaction with TP53, TP73, MAPK8 and ERBB4. Partial loss of interaction with TFAP2C. Loss of phosphorylation. Loss of the pro-apoptotic activity. Abolishes binding to VOPP1. [('ECO:0000269', 'PubMed', '12514174'), ('ECO:0000269', 'PubMed', '15070730'), ('ECO:0000269', 'PubMed', '30285739')]
+Mutagenesis 61 61 No effect on interaction with TP73. [('ECO:0000269', 'PubMed', '15070730')]
+Mutagenesis 287 287 Loss of phosphorylation by TNK2. [('ECO:0000269', 'PubMed', '16288044')]
+-- comments of interest
+FUNCTION | Putative oxidoreductase. Acts as a tumor suppressor and plays a role in apoptosis. Required for normal bone development (By similarity). May function synergistically with p53/TP53 to control genotoxic stress-induced cell death. Plays a role in TGFB1 signaling and TGFB1-mediated cell death. May also play a role in tumor necrosis factor (TNF)-mediated cell death. Inhibits Wnt signaling, probably by sequestering DVL2 in the cytoplasm [('ECO:0000250', None, None), ('ECO:0000269', 'PubMed', '11719429'), ('ECO:0000269', 'PubMed', '15070730'), ('ECO:0000269', 'PubMed', '15548692'), ('ECO:0000269', 'PubMed', '16061658'), ('ECO:0000269', 'PubMed', '16219768'), ('ECO:0000269', 'PubMed', '19366691'), ('ECO:0000269', 'PubMed', '19465938')]
+SUBUNIT | Interacts with TP53, p73/TP73 and MAPK8. Interacts with MAPT/TAU, RUNX2 and HYAL2 (By similarity). Forms a ternary complex with TP53 and MDM2. Interacts with ERBB4, LITAF and WBP1. Interacts with DVL1, DVL2 and DVL3. May interact with FAM189B and SCOTIN. Interacts with TNK2. Interacts with TMEM207. Interacts (via WW domain) with VOPP1 (PubMed:30285739) [('ECO:0000250', None, None), ('ECO:0000269', 'PubMed', '12514174'), ('ECO:0000269', 'PubMed', '15064722'), ('ECO:0000269', 'PubMed', '15070730'), ('ECO:0000269', 'PubMed', '15548692'), ('ECO:0000269', 'PubMed', '16061658'), ('ECO:0000269', 'PubMed', '16219768'), ('ECO:0000269', 'PubMed', '16288044'), ('ECO:0000269', 'PubMed', '19366691'), ('ECO:0000269', 'PubMed', '19465938'), ('ECO:0000269', 'PubMed', '22226915'), ('ECO:0000269', 'PubMed', '30285739')]
+SUBCELLULAR Cytoplasm [('ECO:0000269', 'PubMed', '14695174'), ('ECO:0000269', 'PubMed', '15070730'), ('ECO:0000269', 'PubMed', '16219768'), ('ECO:0000269', 'PubMed', '19366691'), ('ECO:0000269', 'PubMed', '19465938')]
+SUBCELLULAR Nucleus [('ECO:0000269', 'PubMed', '14695174'), ('ECO:0000269', 'PubMed', '15064722'), ('ECO:0000269', 'PubMed', '16219768'), ('ECO:0000269', 'PubMed', '19366691')]
+SUBCELLULAR Mitochondrion [('ECO:0000269', 'PubMed', '14695174')]
+SUBCELLULAR Golgi apparatus [('ECO:0000269', 'PubMed', '30285739')]
+SUBCELLULAR Lysosome [('ECO:0000269', 'PubMed', '30285739')]
+DOMAIN | The WW 1 domain mediates interaction with TP53, and probably TP73, TFAP2C, LITAF and WBP1 [('ECO:0000269', 'PubMed', '15064722'), ('ECO:0000269', 'PubMed', '15070730'), ('ECO:0000269', 'PubMed', '15548692')]
+PTM | Phosphorylated upon genotoxic stress. Phosphorylation of Tyr-33 regulates interaction with TP53, TP73 and MAPK8. May also regulate pro-apoptotic activity. Phosphorylation by TNK2 is associated with polyubiquitination and degradation [('ECO:0000269', 'PubMed', '15070730'), ('ECO:0000269', 'PubMed', '16288044'), ('ECO:0000269', 'PubMed', '19366691')]
+PTM | Ubiquitinated when phosphorylated by TNK2, leading to its degradation [('ECO:0000269', 'PubMed', '16288044')]
+-- sequence PPxY (PP.Y) matches in Q9NZC7 itself:
+[]

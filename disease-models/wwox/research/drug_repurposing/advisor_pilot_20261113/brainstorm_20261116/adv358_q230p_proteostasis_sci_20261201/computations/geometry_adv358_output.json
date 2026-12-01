@@ -1,0 +1,85 @@
+{
+ "n_residues": 414,
+ "rel_GLY137": 0.0105,
+ "rel_GLN230": 0.0,
+ "rel_PRO252": 0.4609,
+ "rel_PRO282": 0.0578,
+ "sdr_100_414_n": 315,
+ "n_rel_le_0.0": 29,
+ "n_rel_le_0.005": 48,
+ "n_rel_le_0.01": 63,
+ "n_rel_le_0.02": 82,
+ "residues_rel_eq_0": [
+  "ALA113",
+  "LEU117",
+  "ALA132",
+  "ALA141",
+  "SER143",
+  "PHE144",
+  "ALA149",
+  "VAL151",
+  "ILE152",
+  "LEU153",
+  "ALA161",
+  "VAL190",
+  "LEU204",
+  "LEU207",
+  "GLN230",
+  "LEU234",
+  "GLY235",
+  "LEU239",
+  "LEU243",
+  "LEU247",
+  "ILE268",
+  "LEU298",
+  "CYS299",
+  "SER304",
+  "ALA320",
+  "VAL321",
+  "GLY355",
+  "ALA356",
+  "VAL360"
+ ],
+ "share_sdr_residues_strictly_below_Q230": 0.0,
+ "rank_by_rel_order_Q230_tie_group": [
+  1,
+  29
+ ],
+ "min_heavy_atom_dist_WW1_16_49_to_125_414": 16.17,
+ "min_heavy_atom_dist_WW1_16_49_to_100_414": 8.16,
+ "min_heavy_atom_dist_WW2_57_90_to_125_414": 2.87,
+ "min_heavy_atom_dist_WW1_to_WW2": 2.96,
+ "mean_pLDDT_linker_91_124": 74.0,
+ "mean_pLDDT_100_414": 88.9,
+ "mean_pLDDT_125_414": 89.9,
+ "contact_sidechain_4.5A_other_residue_atoms_Q230": 30,
+ "contact_sidechain_4.5A_other_residue_atoms_Q230_percentile_in_SDR": 95.9,
+ "residues_with_sidechain_4.5A_count_27": [
+  "ILE116"
+ ],
+ "contact_heavy_atoms_within_8A_of_CB_Q230": 108,
+ "contact_heavy_atoms_within_8A_of_CB_Q230_percentile_in_SDR": 88.6,
+ "contact_heavy_atoms_within_10A_of_CB_Q230": 192,
+ "contact_heavy_atoms_within_10A_of_CB_Q230_percentile_in_SDR": 78.1,
+ "Q230_OE1_to_T221_OG1": 2.54,
+ "Q230_NE2_to_D223_OD2": 2.72,
+ "Q230_CA_to_Y293_OH": 13.7,
+ "Q230_nearest_sidechain_atom_to_Y293_OH": 14.88,
+ "Q230_CA_to_motif_131_137_nearest_atom": 14.05,
+ "Q230_sidechain_to_motif_131_137_nearest_atom": 14.08,
+ "P282_nearest_atom_to_Y287": 3.88,
+ "thermompnn_Xto_P_n_positions": 397,
+ "thermompnn_Q230P_ddG_pred": [
+  1.5143499374389648
+ ],
+ "thermompnn_Q230P_rank_among_nonP_positions_by_ddG_desc": [
+  280
+ ],
+ "thermompnn_sign_convention_note": "held table; the sign convention of ddG_pred is not asserted here; rank computed in both directions",
+ "thermompnn_Q230P_rank_ascending": [
+  118
+ ],
+ "thermompnn_wildtype_check_pos230": [
+  "Q"
+ ]
+}
