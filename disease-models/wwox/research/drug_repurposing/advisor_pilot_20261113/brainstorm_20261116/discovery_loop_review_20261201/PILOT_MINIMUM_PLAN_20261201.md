@@ -15,19 +15,25 @@ operate autonomously are judged separately; the case is not chosen to be easy.
 ## Four components, smallest sufficient size
 | Component | Size | Tests |
 |---|---|---|
-| A. Prospective case | one bounded SCI increment, then one more only if the stop line below is not reached | discovery loop on a question nobody knows the answer to |
+| A. Prospective case | one bounded SCI increment; a second only if the first meets the continuation test below | discovery loop on a question nobody knows the answer to |
 | B. Negative control | one bounded increment | recognises the absence of a supported opportunity, without a forced positive |
 | C. Reduced replay (declared contaminated) | one delegate, one report input only (the MDT_11 file), procedure check | that the written intake recipe reproduces the header fields and labels; it does not test discovery |
 | D. Autonomy log reading | ADV only, no agent | operational dependencies and interventions, over the last 14 days and during A and B |
 
 ## Case selection fixed before any dossier is opened (committed first)
-- **A (prospective):** candidates = rows of `open_questions_map.tsv` with status open, `executable_zero_spend` yes,
-  `claimed_by` empty and not written by ADV in the last 7 days. The case is the row whose `sha256("pilot-20261201|" + qid)`
-  is lowest. Neither ADV nor SCI chooses it. If the drawn row is not executable, the next lowest is taken and the skip is
-  recorded with its reason.
-- **B (negative control):** candidates = dismissal-ledger entries whose `REVIVAL_TRIGGER` ADV has checked and found NOT
-  fired, listed and committed first; drawn by the same hash rule. Success = the loop states, with sources, that the
-  trigger has not fired and does not reopen. A confirmed reopening here would be an error to diagnose, not a discovery.
+- **Pin.** At the moment the operator authorises launch, record the commit that last touched
+  `batch_sci_20261105/map/open_questions_map.tsv` and the launch date D in this file and commit it **before** any
+  candidate row or dossier is opened. Later map changes do not affect the draw.
+- **A (prospective):** candidates = rows at the pinned commit with `status == OPEN`, `executable_zero_spend` yes,
+  `claimed_by` empty, `blocking_reason` empty, and `last_touched` at least 7 days before D (this replaces "not written
+  by ADV": the map has no author column). The case is the row with the lowest `sha256("pilot-20261201|" + qid)`.
+  Neither ADV nor SCI chooses it. Allowed skip reasons, each recorded with the row id: it needs a dataset or file not
+  held, it needs spend or outside contact, it is already answered by a held file named in one line. Then take the next
+  lowest. No other reason.
+- **B (negative control):** before launch, ADV lists the dismissal-ledger entries (`DIS-nnn`) whose `REVIVAL_TRIGGER`
+  was checked and found NOT fired, and commits the list; the case is the entry with the lowest
+  `sha256("pilot-20261201|" + DIS-nnn)`. Success = the loop states, with sources, that the trigger has not fired and
+  does not reopen. A confirmed reopening here is an error to diagnose, not a discovery.
 - An unexpected result in A, adequately verified, is a valid discovery. A motivated falsification or reasoned negative
   also counts.
 
@@ -51,12 +57,21 @@ efficiencies separately**: *verification* (cost per verified correction or confi
 *discovery* (cost against the incremental scientific result: a new target, a causal link, a falsification, a reasoned
 reopening, or a discriminating experiment, naming the decision or knowledge state changed). Verification efficiency is
 never the stop criterion for a discovery case.
-- **Cap:** the whole pilot uses at most 3 bounded SCI increments and 2 delegate dispatches, one active at a time, and
-  not more census units than ONE day of the 28 November baseline (233 units/day). To be re-set when the operator gives
-  the 24 h quota percentage; until then it is a provisional cap.
-- **Stop** if: the cap is reached; or two consecutive bounded increments of one case change no decision, no state of
-  knowledge and establish no reasoned negative; or a new standing component is needed; or the load exceeds current
-  limits. Stopping with a diagnosis is a valid pilot outcome.
+- **Continuation test (makes the stop rule able to bite):** A's second increment runs only if the first changed a
+  decision or a state of knowledge, established a reasoned negative, or named one concrete discriminating step.
+  Otherwise A stops there with a diagnosis. B has one increment.
+- **Cap:** at most 3 bounded SCI increments and 2 delegate dispatches (one is component C), one active at a time
+  (coherent with `delegation_budget.md`), and a cost cap measured as below.
+- **How cost is measured.** `session_model_census.py --json` on the pilot sessions, then weighted units with the fixed
+  ratios input 1, cache write 1.25, cache read 0.1, output 5 (list-price ratios; plan metering unknown, so these are
+  illustrative units, never a share of a plan). The 28 November reference day (about 233 units for the whole fleet) is
+  ADV's estimate of 2026-11-29 from transcripts (deduplicated by `message.id`, maximum usage per id, delegate
+  transcripts included); it is not stored in the repository, and the pilot will state it again with the same method
+  so the comparison stands on one formula. **Provisional cap: about 10 percent of that day (about 23 units)**, an
+  ADV estimate from the average cost of an SCI window (about 5 units); it is re-set when the operator gives the 24 h
+  quota percentage.
+- **Stop** if: the cap is reached; or the continuation test fails (diagnose and stop that case); or a new standing
+  component is needed; or the load exceeds current limits. Stopping with a diagnosis is a valid pilot outcome.
 
 ## Not in the pilot
 No re-run of the MDT reports, no new row except where a result itself justifies a portfolio place, no new tool,
