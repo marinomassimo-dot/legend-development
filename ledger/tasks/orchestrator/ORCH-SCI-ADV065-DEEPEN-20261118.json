@@ -1572,6 +1572,13 @@
      "accepted_at": "2026-12-01T15:09:42Z",
      "evidence": "RESULT_ADV355_SCI_20261201.md; 14 receipts FTR-20261201-*; predictions d34f56be9",
      "updated_at": "2026-12-01T15:19:07Z"
+    },
+    {
+     "step": "ADV-356: critical intake of external report MDT_15 (genotype-specific pharmacology of residual WWOX function, Q230P and G137E): held-state, targeted verification, reconciliation, neglected sources, prioritisation, decisions for ADV",
+     "status": "TODO",
+     "owner": "orchestrator",
+     "source": "ADV-356 assignment on main 31a09694a; operator request 2026-12-01",
+     "accepted_at": "2026-12-01T18:03:05Z"
     }
    ]
   }
@@ -2785,6 +2792,13 @@
    "at": "2026-12-01T15:09:42Z",
    "source": "assignments/ADV-355.md (main d5f4e0502)",
    "step_sha256": "04fa0e56833c",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-01T18:03:05Z",
+   "source": "ADV-356 assignment on main 31a09694a; operator request 2026-12-01",
+   "step_sha256": "f02938e51665",
    "reopened_block": false,
    "authorised_by": null
   }
