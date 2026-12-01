@@ -3469,3 +3469,6 @@ supplement; a text conversion without front matter or image-only tables), and th
 whole-document negative. No tool checks it. CHANGE = NONE in the harness: the dispatch names the complete source files
 and states what the conversion drops. Candidate for the harness scout, not implemented here. Evidence:
 `session_evaluations/self_eval_orchestrator_it30_it31_20261128.md`. No external search, no spend.
+
+## 2026-12-01 - ADV, CellGemma (operator request, normal capability discovery)
+Gap: no model-based prediction of a transcriptomic response to a perturbation in a neuronal context; measured signature sets (LINCS) carry a documented anti-proliferative confound. Candidate: CellGemma (Google DeepMind, Apache 2.0, 15.6 GB, human genes, ten public perturbation sets, none neuronal). Verdict: TRIAL, conditional and desk-only for now. This machine cannot run it (no GPU, 15 GB RAM); decoders do not transfer across assays; fine-tuning sets include L1000, so it cannot independently check LINCS-based results. CHANGE = NONE in the harness. Smallest improvement: a zero-inference overlap of the shipped mean-shift vectors (about 2 MB) with the held WWOX-KO signature, one SCI increment, row RP-056. Evidence: `drug_repurposing/cellgemma_capability_20261201/ASSESSMENT_CELLGEMMA_20261201.md`.
