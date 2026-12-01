@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-39963730-02",
+ "event_at": "2026-12-01T07:50:38Z",
+ "analysis_at": "2026-12-01T07:45Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "39963730",
+  "doi": "10.1111/epi.18287"
+ },
+ "prior_receipt": "FTR-20261019-39963730-01",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID39963730_PMC12097479_efetch_2026-12-01.xml",
+ "source_fingerprint": "12465c8fda1dac7692c647fe28eea9bf490ca2743f07be6af17f91b725c9e148",
+ "workflow": "ADV-354 SCI check of the external DisMech report MDT_16; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Targeted read: abstract, key points and the three proposed mechanisms; authors are company-affiliated.",
+  "verbatim_locator [Text] \"The data support three potential mechanisms of action\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv354_dismech_mdt16_sci_20261201/RESULT_ADV354_SCI_20261201.md"
+ ]
+}

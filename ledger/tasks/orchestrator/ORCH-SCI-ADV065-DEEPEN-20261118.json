@@ -1554,6 +1554,15 @@
      "accepted_at": "2026-11-30T22:33:12Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv353_dismech_mdt14_sci_20261130/RESULT_ADV353_SCI_20261130.md",
      "updated_at": "2026-11-30T22:52:48Z"
+    },
+    {
+     "step": "ADV-354: targeted verification of external report MDT_16 (soticlestat, CYP46A1, NMDAR oxysterol site, efavirenz safety, four-report sterol reconciliation, industrial status, decision)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-354.md (main 08445332b)",
+     "accepted_at": "2026-12-01T07:42:43Z",
+     "evidence": "RESULT_ADV354_SCI_20261201.md; 16 receipts FTR-20261201-*; predictions 387f6f242",
+     "updated_at": "2026-12-01T07:53:58Z"
     }
    ]
   }
@@ -2753,6 +2762,13 @@
    "at": "2026-11-30T22:33:12Z",
    "source": "assignments/ADV-353.md (ADV 2026-11-30, main 76fc073b0)",
    "step_sha256": "1685e05e5aab",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-01T07:42:43Z",
+   "source": "assignments/ADV-354.md (main 08445332b)",
+   "step_sha256": "21652e55966f",
    "reopened_block": false,
    "authorised_by": null
   }
