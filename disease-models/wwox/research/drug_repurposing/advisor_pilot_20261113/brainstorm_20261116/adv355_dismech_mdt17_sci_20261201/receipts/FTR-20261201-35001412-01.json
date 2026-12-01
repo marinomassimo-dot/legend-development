@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-35001412-01",
+ "event_at": "2026-12-01T15:06:29Z",
+ "analysis_at": "2026-12-01T15:01Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "35001412",
+  "doi": "10.1111/bcp.15225"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "partial_fulltext_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "read",
+  "discussion": "read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID35001412_PMC9305210_efetch_2026-12-01.xml",
+ "source_fingerprint": "90d18bcefd2489354d5ba0932a19eb6bcc23f4dbe3aa472e6da8290b43e34f7f",
+ "workflow": "ADV-355 SCI check of the external DisMech report MDT_17 (radiprodil and the GluN2B NAM class); context_policy QUESTION_DRIVEN; read by a legend-delegate (sonnet, effort high); every verbatim locator and every headline number re-found by SCI in the saved text before this receipt",
+ "evidence_basis": [
+  "Plasma 24S-hydroxycholesterol in healthy adult volunteers: compartment, population, number randomised, range of percentage reduction; nothing measured in brain or CSF.",
+  "verbatim_locator [Text] \"AUEC24 ranged from 46.82% to 62.66%\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv355_dismech_mdt17_sci_20261201/RESULT_ADV355_SCI_20261201.md"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-16300633-01",
+ "event_at": "2026-12-01T15:06:29Z",
+ "analysis_at": "2026-12-01T15:01Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "16300633",
+  "doi": "10.1111/j.1471-4159.2005.03543.x"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "PubMed record (get_article_metadata, 2026-12-01)",
+ "source_fingerprint": null,
+ "workflow": "ADV-355 SCI check of the external DisMech report MDT_17 (radiprodil and the GluN2B NAM class); context_policy QUESTION_DRIVEN; read by a legend-delegate (sonnet, effort high); every verbatim locator and every headline number re-found by SCI in the saved text before this receipt",
+ "evidence_basis": [
+  "Abstract only, read through the PubMed tool by a delegate; the full-text route failed, was not attempted or is subscription-only (see RESULT_ADV355 section 9); no file saved and no verbatim locator recorded."
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv355_dismech_mdt17_sci_20261201/RESULT_ADV355_SCI_20261201.md"
+ ]
+}
