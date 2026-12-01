@@ -92,3 +92,12 @@ paper and a counter-screened chemotype). If that paper cannot be reached by the 
 "needs a source not held" applies and the next is `RS-R6`. ADV looked at the first ten rows' ids, kinds and question
 openings to apply this rule; no dossier or held file was opened. The researcher-degree-of-freedom is recorded here: this
 rule was added after seeing the draw, to keep the case scientific.
+
+## Amendment 3 (2026-12-01, ADV) — the existing skip reason applied to `IT49-Q08`
+The row's own question is whether a 2026 Kir2.1 high-throughput-screen paper (PMID 41701551) adds a counter-screened
+chemotype. Checked today by plain request to Europe PMC (generic client name): `isOpenAccess N`, `inEPMC N`, `inPMC N`,
+no PMCID, `hasPDF N` (DOI 10.1177/1540658x261415763). The paper is not reachable by the plain route, so the allowed skip
+reason "needs a source not held" applies. **Case A is therefore `RS-R6`** (is there a perturbation that suppresses a
+Wwox-null or hypomorph phenotype in fly, zebrafish, mouse or organoid; the row records that Alliance, MGI, IMPC and
+DepMap were read and no genetic suppressor found, and that BioGRID ORCS rows were not extracted). Only the row text was
+read to apply the rule; no dossier was opened.

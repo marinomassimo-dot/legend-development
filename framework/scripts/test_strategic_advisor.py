@@ -1381,10 +1381,11 @@ class Continuous(Proactive):
         self.assertEqual(sa.main(["check", "--campaign", str(self.campaign)]), 0)
 
     def test_the_pilot_expiry_does_not_stop_continuous_operation_and_removing_the_mode_restores_it(self) -> None:
-        self.at("2026-12-01T10:00:00Z")                                                 # the fixture's pilot was activated at the real clock: a month later it has expired
+        later = dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=30)                 # the fixture's pilot was activated at the real clock: a month later it has expired (never a fixed date: it turned red once the real clock passed it, 2026-11-30)
+        self.at(later.strftime("%Y-%m-%dT%H:%M:%SZ"))
         self.assertEqual(sa.tick(self.campaign)["verdict"], "EXPIRED")
         self.authorise()
-        self.land("SCI61 record COMPLETE; delivered"); self.at("2026-12-01T11:30:00Z")
+        self.land("SCI61 record COMPLETE; delivered"); self.at((later + dt.timedelta(minutes=90)).strftime("%Y-%m-%dT%H:%M:%SZ"))
         self.assertEqual(sa.tick(self.campaign)["verdict"], "EVALUATE")
         sa.main(["end-continuous", "--campaign", str(self.campaign), "--reason", "operator ended it"])
         self.assertTrue((self.campaign / sa.CONTINUOUS).exists())                    # history kept
