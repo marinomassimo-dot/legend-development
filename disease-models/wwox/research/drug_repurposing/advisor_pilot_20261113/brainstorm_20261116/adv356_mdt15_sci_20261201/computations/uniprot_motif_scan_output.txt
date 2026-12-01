@@ -1,0 +1,41 @@
+WWOX	Q9NZC7	414	>sp|Q9NZC7|WWOX_HUMAN WW domain-containing oxidoreductase OS=Homo sapiens OX=9606 GN=WWOX PE=1 SV=1
+WBP2	Q6ICG7	0	
+ERBB4	Q15303	1308	>sp|Q15303|ERBB4_HUMAN Receptor tyrosine-protein kinase erbB-4 OS=Homo sapiens OX=9606 GN=ERBB4 PE=1 SV=1
+TP73	O15350	636	>sp|O15350|P73_HUMAN Tumor protein p73 OS=Homo sapiens OX=9606 GN=TP73 PE=1 SV=1
+WBP1	Q96G27	269	>sp|Q96G27|WBP1_HUMAN WW domain-binding protein 1 OS=Homo sapiens OX=9606 GN=WBP1 PE=1 SV=1
+DVL2	O14641	736	>sp|O14641|DVL2_HUMAN Segment polarity protein dishevelled homolog DVL-2 OS=Homo sapiens OX=9606 GN=DVL2 PE=1 
+JUN	P05412	331	>sp|P05412|JUN_HUMAN Transcription factor Jun OS=Homo sapiens OX=9606 GN=JUN PE=1 SV=2
+EZR	P15311	586	>sp|P15311|EZRI_HUMAN Ezrin OS=Homo sapiens OX=9606 GN=EZR PE=1 SV=4
+RUNX2	Q13950	521	>sp|Q13950|RUNX2_HUMAN Runt-related transcription factor 2 OS=Homo sapiens OX=9606 GN=RUNX2 PE=1 SV=2
+SMAD3	P84022	425	>sp|P84022|SMAD3_HUMAN SMAD family member 3 OS=Homo sapiens OX=9606 GN=SMAD3 PE=1 SV=1
+SMAD4	Q13485	552	>sp|Q13485|SMAD4_HUMAN SMAD family member 4 OS=Homo sapiens OX=9606 GN=SMAD4 PE=1 SV=1
+HYAL2	Q12891	473	>sp|Q12891|HYAL2_HUMAN Hyaluronidase-2 OS=Homo sapiens OX=9606 GN=HYAL2 PE=1 SV=4
+ITCH	Q96J02	903	>sp|Q96J02|ITCH_HUMAN E3 ubiquitin-protein ligase Itchy homolog OS=Homo sapiens OX=9606 GN=ITCH PE=1 SV=2
+TP53	P04637	393	>sp|P04637|P53_HUMAN Cellular tumor antigen p53 OS=Homo sapiens OX=9606 GN=TP53 PE=1 SV=4
+GSK3B	P49841	420	>sp|P49841|GSK3B_HUMAN Glycogen synthase kinase-3 beta OS=Homo sapiens OX=9606 GN=GSK3B PE=1 SV=2
+MAPK8	P45983	427	>sp|P45983|MK08_HUMAN Mitogen-activated protein kinase 8 OS=Homo sapiens OX=9606 GN=MAPK8 PE=1 SV=2
+TMEM207	Q6UWW9	146	>sp|Q6UWW9|TM207_HUMAN Transmembrane protein 207 OS=Homo sapiens OX=9606 GN=TMEM207 PE=1 SV=1
+NFKBIA	P25963	317	>sp|P25963|IKBA_HUMAN NF-kappa-B inhibitor alpha OS=Homo sapiens OX=9606 GN=NFKBIA PE=1 SV=1
+
+WWOX residues: Y33=Y G137=G Q230=Q Y287=Y
+GxxxGxG matches (1-based start): [131]
+window 125-145: KVVVVTGANSGIGFETAKSFA
+window 224-236: GLETTFQVNHLGH
+window 28-40: KDGWVYYANHTEE
+PPxY WBP2: canonical [] ; [LP]Px Y degenerate-or-canonical []
+PPxY ERBB4: canonical [1032, 1053, 1298] ; [LP]Px Y degenerate-or-canonical [1032, 1053, 1298]
+PPxY TP73: canonical [404, 484] ; [LP]Px Y degenerate-or-canonical [404, 484]
+PPxY WBP1: canonical [124, 138] ; [LP]Px Y degenerate-or-canonical [124, 138]
+PPxY DVL2: canonical [565] ; [LP]Px Y degenerate-or-canonical [565]
+PPxY JUN: canonical [167] ; [LP]Px Y degenerate-or-canonical [167]
+PPxY EZR: canonical [475] ; [LP]Px Y degenerate-or-canonical [475]
+PPxY RUNX2: canonical [423] ; [LP]Px Y degenerate-or-canonical [423]
+PPxY SMAD3: canonical [181] ; [LP]Px Y degenerate-or-canonical [181]
+PPxY SMAD4: canonical [] ; [LP]Px Y degenerate-or-canonical []
+PPxY HYAL2: canonical [] ; [LP]Px Y degenerate-or-canonical [288]
+PPxY ITCH: canonical [] ; [LP]Px Y degenerate-or-canonical [661, 877]
+PPxY TP53: canonical [] ; [LP]Px Y degenerate-or-canonical []
+PPxY GSK3B: canonical [] ; [LP]Px Y degenerate-or-canonical []
+PPxY MAPK8: canonical [] ; [LP]Px Y degenerate-or-canonical []
+PPxY TMEM207: canonical [136] ; [LP]Px Y degenerate-or-canonical [136]
+PPxY NFKBIA: canonical [] ; [LP]Px Y degenerate-or-canonical []

@@ -1,0 +1,8 @@
+# Computations of ADV-356 (SCI, 2026-12-01)
+
+All run with `python3 -I`, scripts kept apart from data. Requests to UniProt and Ensembl were plain GETs with a generic client name; no e-mail address, no log-in.
+
+* `mask_dose_lines.py`: masks dose-like sentences and number-unit quantities before the external report is read (6 sentences withheld, 1 quantity masked). The masked copy is not committed.
+* `uniprot_motif_scan.py` (output: `uniprot_motif_scan_output.txt`): GxxxGxG in Q9NZC7 (one match, start 131) and PP.Y in 17 partners. The WBP2 accession in that script (Q6ICG7) was wrong and returned nothing; the correct entry was resolved by gene search (Q969T9, 261 aa): PP.Y at 167, 197, 249, 250 (reproduced). TMEM207 (Q6UWW9, 146 aa): canonical PP.Y at 136, context FGPLGSPPPYEEIVKT.
+* `geometry_distances.py`: run on `disease-models/wwox/analysis/data/WWOX_Q9NZC7_AlphaFold.pdb`. Torsion and hydrogen-bond values (computed inline, same numbers): residue 230 phi -65.4 psi -50.3; 137 phi -63.5 psi -39.6; 228 -66.0/-49.0; 229 -59.5/-47.9; 231 -66.8/-44.3; G135 phi +62.4; N230-O226 3.03; N137-O135 3.29; CA of G137 to CA-centroid of 131-137 3.0; to CA-centroid of 281, 293, 297 19.3; Q230 CA to triad centroid 8.3; script output gives nearest side-chain distances (Y33 to R25 3.24, to W44 3.76; Q230 to S281 OG 7.29).
+* Ensembl REST (rest.ensembl.org), transcript ENST00000566780 (WWOX, 414 aa, 9 exons), map/cds: c.409 -> chr16:78,115,154 (last base of exon 4, GRCh38), c.410 -> chr16:78,164,183 (first base of exon 5; exon 5 spans 78,164,183-78,164,289 = 107 nt, c.410-516), c.689 -> chr16:78,424,953 (inside exon 7).
