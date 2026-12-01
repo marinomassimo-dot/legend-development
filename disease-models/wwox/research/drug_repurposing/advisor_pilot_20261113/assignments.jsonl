@@ -884,3 +884,4 @@
 {"assessment": "HOST", "id": "ADV-352", "key": "dismech-mdt13-gsk3-fbw7-srebp2-ketogenic-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-11-30T15:33:46Z"}
 {"assessment": "HOST", "id": "ADV-353", "key": "dismech-mdt14-efavirenz-cyp46a1-sterol-targets-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-11-30T21:56:37Z"}
 {"assessment": "HOST", "id": "ADV-354", "key": "dismech-mdt16-soticlestat-cyp46a1-nmdar-oxysterol-site-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-01T07:37:41Z"}
+{"assessment": "HOST", "id": "ADV-355", "key": "dismech-mdt17-radiprodil-glun2b-nam-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-01T14:50:25Z"}
