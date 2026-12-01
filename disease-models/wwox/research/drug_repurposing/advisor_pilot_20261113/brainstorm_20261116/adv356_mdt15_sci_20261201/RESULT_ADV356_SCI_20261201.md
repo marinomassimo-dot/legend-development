@@ -26,7 +26,7 @@ Hypothesis level. Not medical advice. Variant-class level only; no individual-le
 4. **The 2004 versus 2020 "disagreement" on Tyr33 is mostly a difference of assay, and LEGEND held that tension from the start** (CLAIM 028; complete read of 15070730 vs abstract-level 32185845). In the 2004 paper the effect of Src on binding is inferential in its own Results, and none of its 20 Src sentences co-occurs with its binding or localisation arms. The 2020 paper measured affinity of a synthetic phosphorylated WW1 against a p73 peptide and found it decreased. The report's "complex recruitment" reading of the 2004 co-IP is its own inference, not data.
 5. **The pY33-apoptosis evidence is one laboratory's, with one independent but non-neuronal paper**, and none of it is developmental (Part 2, row P4).
 6. **The "null mice cannot test residual function" argument is correct and is already held in different words** (RP-026; the lever table, class A and B rows); it does not change how LEGEND reads lithium, GSK-3 or AAV evidence, but it makes the transfer conditional on class: for a class that is protein-null in neurons the downstream-lever evidence transfers; for a class that retains a folded protein it does not, and no held datum exists.
-7. **Highest information gain: the RNA outcome of c.410G>A** (patient-derived RNA or a minigene), already designed in LEGEND (class E row of the lever table), not run. It decides whether G137E belongs in a protein-directed arm at all. Second: the matched-expression abundance, solubility and turnover panel for WT, Q230P and G137E (held design; add the three requirements in Part 5).
+7. **Highest information gain: the RNA outcome of c.410G>A** (RNA from allele-carrying cells or a minigene), already designed in LEGEND (class E row of the lever table), not run. It decides whether G137E belongs in a protein-directed arm at all. Second: the matched-expression abundance, solubility and turnover panel for WT, Q230P and G137E (held design; add the three requirements in Part 5).
 8. **No REVIVAL_TRIGGER has fired** (DIS-003, 004, 006, 007). Nothing in the report is a measurement that meets a trigger text; each rests on rationale.
 
 ## Part 1. What LEGEND already holds (reuse; deltas only below)
@@ -147,7 +147,7 @@ Hypotheses: H1 Q230P protein reduced by clearance; H2 Q230P protein present but 
 
 | Readout | H1 | H2 | H3 | H4 | H5 | H6 | H7 |
 |---|---|---|---|---|---|---|---|
-| R1. RNA outcome of c.410G>A (patient-derived RNA or minigene), c.689A>C as splicing control | | | D: skipping or altered product favours H3; normal product disfavours H3 | I | I | | |
+| R1. RNA outcome of c.410G>A (RNA from allele-carrying cells or minigene), c.689A>C as splicing control | | | D: skipping or altered product favours H3; normal product disfavours H3 | I | I | | |
 | R2. Matched expression of WT, Q230P, G137E (same tag, promoter, cell, lysis): total, soluble and denaturing-recovered insoluble fractions | D: low total and low soluble, rises with the right clearance block favours H1; total normal and pellet enriched favours H2 | D: as H1 | I (cDNA bypasses splicing: says nothing on H3) | D: level near WT favours H4 | D: low level favours H5 | | |
 | R3. Cycloheximide chase with proteasome, lysosome and CMA arms | D: which route rescues the fast decay favours H1 and names the route | I | | I | D: fast decay favours H5 | | |
 | R4. Recombinant G137E and WT: NAD(H) binding and thermal stability with and without cofactor | | | | D: folded, cofactor binding lost, stability unchanged favours H4; stability recovered by cofactor or lost without it favours H5 | D | | |
@@ -158,7 +158,7 @@ Hypotheses: H1 Q230P protein reduced by clearance; H2 Q230P protein present but 
 
 | Rank | Readout | (a) | (b) | (c) feasibility (UNCONFIRMED; assumptions) | Held / designed / new |
 |---|---|---|---|---|---|
-| 1 | R1 RNA of c.410G>A | decides whether G137E enters any protein-directed arm; the whole genotype-class table of the report depends on it | one result can end the "missense class" status of G137E | assumes patient-derived RNA is unavailable inside LEGEND and a minigene needs a laboratory: both outside; inside LEGEND only the in-silico flag exists | **designed, not run**: lever table class E, "RNA from patient cells", BLOCK-1 not run; splice audit row 5 |
+| 1 | R1 RNA of c.410G>A | decides whether G137E enters any protein-directed arm; the whole genotype-class table of the report depends on it | one result can end the "missense class" status of G137E | assumes allele-carrying cells are not held inside LEGEND and a minigene needs a laboratory: both outside; inside LEGEND only the in-silico flag exists | **designed, not run**: lever table class E, "RNA from allele-carrying cells", BLOCK-1 not run; splice audit row 5 |
 | 2 | R2 plus R3 matched panel (with the three added requirements below) | decides H1 against H2 and names the clearance route; decides H4 against H5 for the allele made from cDNA | can end "Q230P is a clearance lesion" (if soluble level and total are normal) and "G137E is stable" | assumes a cell line with reliable WWOX detection and an antibody with a known epitope (antibody of the founding blot has unknown epitope) | **designed, not run** (`q230p_three_designs_one_experiment_20260922.md`, DIS-004 UPDATE design); new: the G137E arm and the route arms |
 | 3 | R4 cofactor binding and stability | separates H4 and H5 only after R2 shows a protein | moderate | assumes recombinant SDR-containing protein is expressible | new |
 | 4 | R5 and R6 Src arm | only matters if R1 and R2 leave a scaffold-competent G137E or a retained Q230P fraction | moderate; the sign is already in dispute | assumes a cell system where pY33 is measurable | new; note the 2020 full text is not open access |
@@ -176,7 +176,7 @@ Hypotheses: H1 Q230P protein reduced by clearance; H2 Q230P protein present but 
    *Initial compounds, non-binding:* saracatinib; dasatinib and bosutinib are not independent chemotypes for ACK1 (IT11 P2.4); a structurally distinct ACK1 tool is named there.
    *Inputs:* `ack1_it11_p24_20261031/README.md`; ADV-350 section on saracatinib; this result, Part 2a and Part 4.
    *Left open:* Codex may conclude the rationale is insufficient, that a different class (for example a cofactor-site precedent or chaperone-dependence precedent in SDR proteins) is better, or that the Src arm is moot if the RNA outcome (R1) makes G137E null-like.
-4. **Operator-reserved items (not actions):** patient-derived RNA or any laboratory work; the full text of 32185845 is not open access (a supply item for the operator through ADV).
+4. **Operator-reserved items (not actions):** RNA from allele-carrying cells or any laboratory work; the full text of 32185845 is not open access (a supply item for the operator through ADV).
 
 ## Cost, measured
 
