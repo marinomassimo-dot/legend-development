@@ -889,3 +889,4 @@
 {"assessment": "HOST", "id": "ADV-357", "key": "discovery-loop-pilot-case-a-rs-r6-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-01T18:43:58Z"}
 {"assessment": "HOST", "id": "ADV-358", "key": "dismech-q230p-proteostasis-rescue-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-01T18:54:12Z"}
 {"assessment": "HOST", "id": "ADV-359", "key": "mdt19-sdr-interactions-q230p-g137e-lean-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-01T21:07:59Z"}
+{"assessment": "HOST", "id": "ADV-360", "key": "mdt20-glun2b-pv-myelination-model-lean-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-01T22:32:31Z"}
