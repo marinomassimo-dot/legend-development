@@ -80,3 +80,15 @@ is an error to diagnose, not a discovery; if the screen above proves wrong, that
 
 ## Record
 Autonomy record, Verification Efficiency and Discovery Efficiency, stop rule and cap: see `PILOT_MINIMUM_PLAN_20261201.md`.
+
+## Amendment 2 (2026-12-01, ADV) — made AFTER the first draw was seen; disclosed
+The first row by key for case A is `DC-01` (kind `decision`): a documentation question about which README heading is
+CURRENT. It is not a scientific question and cannot test discovery, but the three allowed skip reasons did not cover it.
+The pool mixes kinds (30 `literature_executable`, 9 `engine_or_infrastructure`, 3 `decision`, 3 `monitor`, 1
+`wet_lab_measurement`). Rule added, applied mechanically down the whole ordered list and not by preference: **skip any
+row whose `kind` is not `literature_executable` or `wet_lab_measurement`** (reason: not a scientific question). The
+effect is that A is the first row of those kinds in key order: **`IT49-Q08`** (a 2026 Kir2.1 high-throughput-screen
+paper and a counter-screened chemotype). If that paper cannot be reached by the plain route, the existing skip reason
+"needs a source not held" applies and the next is `RS-R6`. ADV looked at the first ten rows' ids, kinds and question
+openings to apply this rule; no dossier or held file was opened. The researcher-degree-of-freedom is recorded here: this
+rule was added after seeing the draw, to keep the case scientific.
