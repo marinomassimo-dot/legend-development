@@ -1563,6 +1563,15 @@
      "accepted_at": "2026-12-01T07:42:43Z",
      "evidence": "RESULT_ADV354_SCI_20261201.md; 16 receipts FTR-20261201-*; predictions 387f6f242",
      "updated_at": "2026-12-01T07:53:58Z"
+    },
+    {
+     "step": "ADV-355: targeted deepening of external report MDT_17 (radiprodil and GluN2B NAM class, GRIN Therapeutics trials, GluN2B-PP1-GSK-3beta, cell and receptor selectivity, myelin safety, oxysterol-site antagonists, decision and discriminating experiment)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-355.md (main d5f4e0502)",
+     "accepted_at": "2026-12-01T15:09:42Z",
+     "evidence": "RESULT_ADV355_SCI_20261201.md; 14 receipts FTR-20261201-*; predictions d34f56be9",
+     "updated_at": "2026-12-01T15:19:07Z"
     }
    ]
   }
@@ -2769,6 +2778,13 @@
    "at": "2026-12-01T07:42:43Z",
    "source": "assignments/ADV-354.md (main 08445332b)",
    "step_sha256": "21652e55966f",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-01T15:09:42Z",
+   "source": "assignments/ADV-355.md (main d5f4e0502)",
+   "step_sha256": "04fa0e56833c",
    "reopened_block": false,
    "authorised_by": null
   }
