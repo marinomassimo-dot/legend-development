@@ -1608,6 +1608,15 @@
      "accepted_at": "2026-12-02T01:04:53Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv359_mdt19_sdr_partners_sci_20261202/RESULT_ADV359_SCI_20261202.md (predictions 483dbc3b0 before values; D1 table as delivered; computations; checkpoint BT)",
      "updated_at": "2026-12-02T01:17:05Z"
+    },
+    {
+     "step": "ADV-360: process the external report MDT_20 (GluN2B-selective inhibition, radiprodil, PV, myelination; rate-network model) with the fewest instructions: anchor paper first, predictions before values, deltas against ADV-348/354/355, one delegate, no dose",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "advisor_pilot_20261113/assignments/ADV-360.md",
+     "accepted_at": "2026-12-02T01:57:35Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv360_mdt20_glun2b_pv_myelination_sci_20261202/RESULT_ADV360_SCI_20261202.md",
+     "updated_at": "2026-12-02T01:57:36Z"
     }
    ]
   }
@@ -2849,6 +2858,13 @@
    "at": "2026-12-02T01:04:53Z",
    "source": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-359.md",
    "step_sha256": "c5569f4989af",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-02T01:57:35Z",
+   "source": "advisor_pilot_20261113/assignments/ADV-360.md",
+   "step_sha256": "404639e85888",
    "reopened_block": false,
    "authorised_by": null
   }
