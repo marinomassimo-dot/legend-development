@@ -1,0 +1,18 @@
+dossier dirs 231 files read 2705
+Q230P 1 ['sodium_phenylbutyrate']
+G137E 0 []
+c.410 0 []
+nonsense 0 []
+frameshift 0 []
+stop/readthrough 1 ['l_lysine']
+P47T 11 ['anakinra', 'baricitinib', 'celecoxib', 'citicoline', 'l_leucine', 'pyridoxine', 'riboflavin', 'rufinamide', 'sapropterin', 'soticlestat', 'terazosin']
+missense 8 ['baclofen', 'l_glutamine', 'l_lysine', 'lamotrigine', 'radiprodil', 'riboflavin', 'sodium_phenylbutyrate', 'tudca']
+GSE156243 165 
+GSE158681 162 
+GSE158682 162 
+GSE158684 101 
+GSE215425 5 ['celecoxib', 'l_leucine', 'riboflavin', 'sapropterin', 'soticlestat']
+germline/global null 49 
+Obeid ECoG 2 ['clonazepam', 'methsuximide']
+patient fibroblast 13 
+any of five GSE: 171 none: 60
