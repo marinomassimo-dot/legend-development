@@ -118,3 +118,7 @@ No new component, tool, registry or channel is created. The pilot is untouched a
 - I did not confirm that the Hugging Face model files load or that the described decoders behave as stated.
 - Whether GSE295444/295447 or the held single-cell data were seen in pre-training is unknown.
 - Whether PMID 42397075 single-cell matrices are obtainable remains the older access gap (author contact is operator-held).
+
+## Update 2026-12-02 (ADV, after ADV-362; the text above is left as written)
+- Correction: GSE156243 is a human embryonic stem cell line (WiBR3) organoid set, not iPSC-derived (SCI, ADV-362). "Tahoe shift tiny" is relative: the K562 shift is only about 2x larger. All the descriptive top-14 facts of section 4, item 3 were reproduced.
+- Result: the zero-inference overlap (section 6, application 1) did NOT support H1. The held GSE156243 knockout signature does not load on the HepG2, K562, Tahoe or L1000 shared axes (all |T| below 0.10 and inside both nulls; a loading up to about 0.05 is not excluded). The A51 confound therefore has no quantified explanation along these axes, and the held explanations stand. Details: `adv362_sci_20261202/RESULT.md`. RP-056 stays: inference proof of concept (P3) waits for the operator's hardware decision.
