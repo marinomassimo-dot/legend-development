@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-41162707-01",
+ "event_at": "2026-12-01T07:50:38Z",
+ "analysis_at": "2026-12-01T07:45Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "41162707",
+  "doi": "10.1038/s41586-025-09695-4"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID41162707_PMC12951714_efetch_2026-12-01.xml",
+ "source_fingerprint": "23eff4a5421fd8ef7d56ae5d60e2d637721ec0db3dca9be4ae4526ba8db37bf1",
+ "workflow": "ADV-354 SCI check of the external DisMech report MDT_16; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Targeted read: recombinant receptor, 24S-HC pocket in GluN2B, overlap with pregnenolone-sulphate site.",
+  "verbatim_locator [Text] \"binds to a juxtamembrane pocket in the GluN2B subunit and stabilizes the fully open-gate conformation\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv354_dismech_mdt16_sci_20261201/RESULT_ADV354_SCI_20261201.md"
+ ]
+}

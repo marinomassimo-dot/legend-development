@@ -1,0 +1,23 @@
+key	value	unit	source	locator
+old_dcp_ca2	38	nM_Ki	https://doi.org/10.1016/j.bmcl.2006.11.046	Table 1; historical hCA II value carried from earlier source
+old_dcp_ca14	345	nM_Ki	https://doi.org/10.1016/j.bmcl.2006.11.046	Table 1; full-length cloned hCA XIV
+old_aza_ca2	12	nM_Ki	https://doi.org/10.1016/j.bmcl.2006.11.046	Table 1; historical hCA II comparator
+old_aza_ca14	41	nM_Ki	https://doi.org/10.1016/j.bmcl.2006.11.046	Table 1; full-length cloned hCA XIV comparator
+old_dcp_bovine_ca4	380	nM_Ki	https://doi.org/10.3109/14756369909030328	Table I; bovine CA IV in this experiment
+old_aza_bovine_ca4	220	nM_Ki	https://doi.org/10.3109/14756369909030328	Table I; bovine CA IV in this experiment
+ftsa_dcp_ca2	3.2	nM_Kd	https://doi.org/10.1371/journal.pone.0253608	Table 1 first line of compound 2; FTSA
+ftsa_dcp_ca14	0.92	nM_Kd	https://doi.org/10.1371/journal.pone.0253608	Table 1 first line of compound 2; FTSA
+ftsa_dcp_ca4	6.3	nM_Kd	https://doi.org/10.1371/journal.pone.0253608	Table 1 first line of compound 2; FTSA
+ftsa_dcp_ca7	0.46	nM_Kd	https://doi.org/10.1371/journal.pone.0253608	Table 1 first line of compound 2; FTSA
+adult_total_peak	1148	ng_per_mL	https://doi.org/10.1002/cpdd.464	Table 2; earliest repeat-exposure cohort A; n=5
+adult_total_trough	726	ng_per_mL	https://doi.org/10.1002/cpdd.464	Table 2; earliest repeat-exposure cohort A; n=5
+adult_plasma_binding	0.88	fraction	https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d30a87b9-90fb-35b2-e053-2995a90aea2c	Prescribing information §12.3; approximate
+molecular_weight	305.16	g_per_mol	https://webbook.nist.gov/cgi/cbook.cgi?ID=120-97-8	Dichlorphenamide molecular weight, rounded to 2 decimals
+shah_wt_ph	0.04	pH_units	https://doi.org/10.1073/pnas.0508449102	Results and Figure 4A; n=16 slices
+shah_double_ko_ph	0.14	pH_units	https://doi.org/10.1073/pnas.0508449102	Results and Figure 4A; n=20 slices
+svichar_alkalosis_vehicle	0.18	pH_units_per_minute	https://doi.org/10.1523/JNEUROSCI.0036-09.2009	Results Figure 1; 19 cells from 3 coverslips
+svichar_alkalosis_bz	0.12	pH_units_per_minute	https://doi.org/10.1523/JNEUROSCI.0036-09.2009	Results Figure 1; 19 cells from 3 coverslips
+historical_epilepsy_cases	105	people	https://pubmed.ncbi.nlm.nih.gov/352085/	Historical series; primary abstract denominator
+historical_epilepsy_positive	83	people	https://pubmed.ncbi.nlm.nih.gov/352085/	Primary abstract favorable action; operational definition unverified
+historical_epilepsy_over_year	47	people	https://pubmed.ncbi.nlm.nih.gov/352085/	Primary abstract favorable action lasting more than one year
+historical_epilepsy_stop_intolerance	19	people	https://pubmed.ncbi.nlm.nih.gov/352085/	Primary abstract responders stopping for intolerance; not total adverse event incidence

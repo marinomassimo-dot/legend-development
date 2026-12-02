@@ -1,0 +1,86 @@
+pmid	in_reports	tracked_by_pmid_report	n_pmid	n_doi	n_pmc	n_title	cache_files	isOA	pmcid	doi	first	year	title
+10852832	08	0	0	0	0	0	0	Y	PMC1637813	10.1289/ehp.00108s3383	Olney	2000	Environmental agents that have the potential to trigger massive apoptotic neurodegeneratio
+11448448	08	0	0	0	0	0	0	N		10.1016/s0006-2952(01)00696-7	Ikonomidou	2001	Neurotransmitters and apoptosis in the developing brain.
+12408236	08	0	0	0	0	0	0	N	PMC8095833	10.1111/j.1750-3639.2002.tb00467.x	Olney	2002	Drug-induced apoptotic neurodegeneration in the developing brain.
+12520755	08	9	9	1	0	0	0	N		10.1016/s0161-813x(01)00092-4	Olney	2002	New insights and new issues in developmental neurotoxicology.
+12743362	07	0	0	0	0	0	0	N	PMC164527	10.1073/pnas.1136624100	Deng	2003	Calcium-permeable AMPA/kainate receptors mediate toxicity and preconditioning by oxygen-gl
+12829421	08	0	0	0	0	0	0	N		10.1080/1029842021000010875	Olney	2002	Glutamate and GABA receptor dysfunction in the fetal alcohol syndrome.
+15193300	08	0	0	0	0	0	0	N		10.1016/j.nbd.2004.03.013	Hansen	2004	Mechanisms leading to disseminated apoptosis following NMDA receptor blockade in the devel
+16438390	08	0	0	0	0	0	0	N		10.1515/jbcpp.2005.16.4.231	Rudin	2005	Single-dose ketamine administration induces apoptosis in neonatal mouse brain.
+17343551	07,08	0	0	0	0	0	0	N		10.1089/cap.2006.0044	Findling	2007	A pilot evaluation of the safety, tolerability, pharmacokinetics, and effectiveness of mem
+18046734	07	1	1	1	2	0	0	N	PMC2863073	10.1002/glia.20608	Bakiri	2008	Testing NMDA receptor block as a therapeutic strategy for reducing ischaemic damage to CNS
+18579741	07,08	2	3	1	1	0	0	N	PMC2800040	10.1523/jneurosci.1702-08.2008	Manning	2008	NMDA receptor blockade with memantine attenuates white matter injury in a rat model of per
+19307071	08	0	0	0	0	0	0	N		10.1016/j.braindev.2009.02.006	Ikonomidou	2009	Triggers of apoptosis in the immature brain.
+21319221	07	34	37	4	0	1	0	N		10.1002/glia.21122	Azim	2011	GSK3β negatively regulates oligodendrocyte differentiation and myelination in vivo.
+21795557	06	0	0	0	0	0	0	N	PMC3758549	10.1523/jneurosci.1234-11.2011	Hyde	2011	Expression of GABA signaling molecules KCC2, NKCC1, and GAD1 in cortical development and s
+22307216	08	4	4	1	3	0	0	Y	PMC3269340	10.1371/currents.rrn1291	Beconi	2011	Pharmacokinetics of memantine in rats and mice.
+22547529	07	0	0	0	0	0	0	N		10.1177/1073858412438697	Ben-Ari	2012	The GABA excitatory/inhibitory shift in brain maturation and neurological disorders.
+22863669	08	0	0	0	0	0	0	N		10.1254/jphs.12043fp	Moritoyo	2012	Effect of renal impairment on the pharmacokinetics of memantine.
+23022311	08	1	1	1	0	0	0	N		10.1016/j.brainres.2012.09.033	Mao	2012	Periventricular leukomalacia long-term prognosis may be improved by treatment with UDP-glu
+23234788	08	1	1	0	0	0	0	N			Li	2012	[Effect of single or combined application of UDP-glucose, GDNF and memantine on improvemen
+24399937	06	0	0	0	0	0	0	Y	PMC3872325	10.3389/fncir.2013.00205	Wlodarczyk	2013	Tonic GABAA conductance decreases membrane time constant and increases EPSP-spike precisio
+25453769	07	1	1	1	0	0	0	N		10.1016/j.neuroscience.2014.10.012	Li	2015	Treatment with UDP-glucose, GDNF, and memantine promotes SVZ and white matter self-repair 
+25678599	09	30	28	5	0	9	0	N		10.1158/1541-7786.mcr-14-0180	El-Hage	2015	The Tumor-Suppressor WWOX and HDAC3 Inhibit the Transcriptional Activity of the β-Catenin 
+25739948	07	0	1	0	0	0	0	N		10.1002/glia.22799	Fannon	2015	Neuronal activity and AMPA-type glutamate receptor activation regulates the morphological 
+26921222	07	2	2	0	0	0	0	N		10.1111/epi.13346	Erker	2016	The bumetanide prodrug BUM5, but not bumetanide, potentiates the antiseizure effect of phe
+27383052	06	0	0	0	0	0	0	Y	PMC4972537	10.7554/elife.15784	Micheva	2016	A large fraction of neocortical myelin ensheathes axons of local inhibitory neurons.
+28229892	09	0	0	0	0	0	0	N		10.1016/s1474-4422(16)30377-5	Cadavid	2017	Safety and efficacy of opicinumab in acute optic neuritis (RENEW): a randomised, placebo-c
+29029896	07,08,09	9	9	0	0	3	0	N		10.1016/s0140-6736(17)32346-2	Green	2017	Clemastine fumarate as a remyelinating therapy for multiple sclerosis (ReBUILD): a randomi
+29244098	09	12	12	2	1	2	0	N	PMC6394402	10.1093/brain/awx312	Cree	2018	Clemastine rescues myelination defects and promotes functional recovery in hypoxic brain i
+30306542	06	3	3	0	0	0	0	N		10.1111/epi.14574	Ruffolo	2018	A novel GABAergic dysfunction in human Dravet syndrome.
+30356099	06	183	188	24	16	17	3	Y	PMC6752669	10.1038/s41436-018-0339-3	Piard	2019	The phenotypic spectrum of WWOX-related disorders: 20 additional cases of WOREE syndrome a
+30406183	06	0	0	0	0	0	0	Y	PMC6220577	10.1523/eneuro.0297-18.2018	Micheva	2018	Distinctive Structural and Molecular Features of Myelinated Inhibitory Axons in Human Neoc
+30597612	06	2	2	0	0	0	0	N		10.1002/ana.25403	Blauwblomme	2019	Gamma-aminobutyric acidergic transmission underlies interictal epileptogenicity in pediatr
+31340538	09	260	249	33	45	22	1	Y	PMC6678113	10.3390/ijms20143596	Tochigi	2019	Loss of Wwox Causes Defective Development of Cerebral Cortex with Hypomyelination in a Rat
+31585093	09	2	2	0	0	0	0	Y	PMC6863391	10.1016/j.stem.2019.08.015	Neumann	2019	Metformin Restores CNS Remyelination Capacity by Rejuvenating Aged Stem Cells.
+31682950	07	0	0	0	0	0	0	N		10.1016/j.neuroscience.2019.10.016	Ma	2019	Memantine Mitigates Oligodendrocyte Damage after Repetitive Mild Traumatic Brain Injury.
+31951826	07	0	1	0	0	0	0	N		10.1016/j.trsl.2019.12.006	Li	2020	Lithium treatment mitigates white matter injury after intracerebral hemorrhage through bra
+32000863	07,08,09	597	630	51	65	24	4	Y	PMC6990504	10.1186/s40478-020-0883-3	Cheng	2020	Wwox deficiency leads to neurodevelopmental and degenerative neuropathies and glycogen syn
+33051462	06	0	0	1	1	0	0	Y	PMC7555533	10.1038/s41467-020-18984-7	Benamer	2020	Myelination of parvalbumin interneurons shapes the function of cortical sensory inhibitory
+33335032	06	0	0	0	0	0	0	N	PMC7931669	10.1126/science.abd2109	Yang	2020	Neuron class-specific responses govern adaptive myelin remodeling in the neocortex.
+33422763	09	0	0	0	0	0	0	N	PMC8748188	10.1016/j.jneuroim.2020.577468	Chaudhary	2021	Thyroid hormone and thyromimetics inhibit myelin and axonal degeneration and oligodendrocy
+33704414	06	0	0	0	0	0	0	N	PMC8196249	10.1093/cercor/bhab018	Micheva	2021	Conduction Velocity Along the Local Axons of Parvalbumin Interneurons Correlates With the 
+33914858	06,07,08,09	577	587	85	0	31	5	N		10.1093/brain/awab174	Repudi	2021	Neuronal deletion of Wwox, associated with WOREE syndrome, causes epilepsy and myelin defe
+33916893	09	123	126	17	14	11	2	Y	PMC8067556	10.3390/cells10040824	Banne	2021	Neurological Disorders Associated with WWOX Germline Mutations-A Comprehensive Overview.
+34058792	07	1	2	1	0	0	0	N	PMC9098259	10.1002/glia.24033	Roth	2021	HIV-induced neuroinflammation inhibits oligodendrocyte maturation via glutamate-dependent 
+34583957	06	3	3	0	1	0	0	N	PMC8580153	10.1523/jneurosci.0871-21.2021	Micheva	2021	Extensive Structural Remodeling of the Axonal Arbors of Parvalbumin Basket Cells during De
+34610304	06	0	0	0	0	0	0	N		10.1016/j.celrep.2021.109768	Lodge	2021	Sparsification of AP firing in adult-born hippocampal granule cells via voltage-dependent 
+34634460	06,07,08,09	666	656	72	111	27	3	Y	PMC8609180	10.1016/j.nbd.2021.105529	Breton	2021	Altered neocortical oscillations and cellular excitability in an in vitro Wwox knockout mo
+34747138	06,07,08,09	420	413	57	59	34	2	Y	PMC8649866	10.15252/emmm.202114599	Repudi	2021	Neonatal neuronal WWOX gene therapy rescues Wwox null phenotypes.
+34767548	06	0	0	0	0	0	0	Y	PMC8612559	10.1371/journal.pcbi.1009199	Lombardi	2021	Modelling the spatial and temporal constrains of the GABAergic influence on neuronal excit
+34942135	07	0	0	0	0	0	0	N		10.1016/s1474-4422(21)00369-0	Costa	2022	Safety, efficacy, and tolerability of memantine for cognitive and adaptive outcome measure
+35001871	06	3	3	0	1	0	0	Y	PMC8887893	10.7554/elife.73827	Dubey	2022	Myelination synchronizes cortical oscillations by consolidating parvalbumin-mediated phasi
+35066276	09	0	0	0	0	0	0	N		10.1016/j.msard.2022.103539	Ploughman	2022	Remyelination trial failures: Repercussions of ignoring neurorehabilitation and exercise i
+36052476	06	3	3	0	1	0	0	N	PMC9771935	10.1002/glia.24266	Borges	2023	Loss of oligodendrocyte ErbB receptor signaling leads to hypomyelination, reduced density 
+36092975	07	0	0	0	0	0	0	Y	PMC9450066	10.1016/j.conctc.2022.100982	Niemeyer	2022	Memantine as treatment for compulsivity in child and adolescent psychiatry: Descriptive fi
+36116011	09	6	6	2	2	0	0	Y	PMC9539389	10.1002/acn3.51662	Brown	2022	Remyelination varies between and within lesions in multiple sclerosis following bexarotene
+36256600	08	39	36	6	0	4	0	N		10.1093/brain/awac380	Schiller	2023	Randomized placebo-controlled crossover trial of memantine in children with epileptic ence
+36526850	09	0	0	0	0	0	0	N		10.1007/s11033-022-08181-8	Ghosouri	2023	Evaluation of in vivo lithium chloride effects as a GSK3-β inhibitor on human adipose deri
+36779245	07	282	280	46	27	18	3	Y	PMC10952634	10.1111/epi.17542	Oliver	2023	WWOX developmental and epileptic encephalopathy: Understanding the epileptology and the mo
+37596053	06	0	0	0	0	0	0	N	PMC10500977	10.1523/jneurosci.0605-23.2023	Lipkin	2023	Axon Initial Segment GABA Inhibits Action Potential Generation throughout Periadolescent D
+37690372	07	2	2	0	0	0	0	N		10.1016/j.seizure.2023.09.007	Rao	2023	Effects of bumetanide on neonatal seizures: A systematic review of animal and human studie
+37937413	09	0	0	0	0	0	0	N		10.1387/ijdb.230154ng	Ghosouri	2023	Valproic acid effects on human adipose-derived stem cell differentiation into oligodendroc
+38156945	09	0	0	0	0	0	0	N	PMC10997479	10.1002/mrm.29990	Liao	2024	High-resolution myelin-water fraction and quantitative relaxation mapping using 3D ViSTa-M
+38196746	09	0	0	0	0	0	0	Y	PMC10775347	10.48550/arxiv.2312.13523	Liao	2023	High-resolution myelin-water fraction and quantitative relaxation mapping using 3D ViSTa-M
+38374232	07	0	1	0	0	0	0	Y	PMC10876931	10.1038/s41598-024-53615-x	Kamen	2024	Clemastine and metformin extend the window of NMDA receptor surface expression in ageing o
+38426437	09	2	2	3	1	0	0	Y	PMC11290016	10.1177/13524585241233177	McMurran	2024	Bexarotene leads to durable improvements in visual evoked potential latency: A follow-up s
+38942888	09	33	31	5	8	3	1	Y	PMC11502491	10.1038/s41390-024-03326-w	Odell	2024	Minimum effective dose of clemastine in a mouse model of preterm white matter injury.
+38979727	09	0	0	0	0	0	0	N		10.1080/01616412.2024.2376310	Chen	2024	High-intensity interval training stimulates remyelination via the Wnt/β-catenin pathway in
+39106285	06	2	2	2	2	0	0	Y	PMC11788215	10.1093/brain/awae262	Bakouh	2025	Chloride deregulation and GABA depolarization in MTOR-related malformations of cortical de
+39641935	07	65	51	5	7	14	1	Y	PMC11827727	10.1111/epi.18190	Stevering	2025	Vigabatrin-associated brain magnetic resonance imaging abnormalities and clinical symptoms
+39707547	09	0	0	0	0	0	0	Y	PMC11662761	10.1186/s40478-024-01904-x	Kasheke	2024	Selective retinoid X receptor agonism promotes functional recovery and myelin repair in ex
+40327201	09	41	40	10	7	12	1	Y	PMC12055895	10.1007/s10142-025-01601-5	Hammouz	2025	Twenty-five years of WWOX insight in cancer: a treasure trove of knowledge.
+40885740	07	0	0	0	0	0	0	Y	PMC12398550	10.1038/s41467-025-63279-4	Kazakou	2025	Metformin alters mitochondria-related metabolism and enhances human oligodendrocyte functi
+41010403	07	0	0	0	0	0	0	Y	PMC12472110	10.3390/life15091461	Arosio	2025	Chloride Homeostasis in Neuronal Disorders: Bridging Measurement to Therapy.
+41275582	08	0	0	0	0	0	0	N		10.1016/j.eplepsyres.2025.107712	Chern	2026	Long-term administration of EQU-001 (ivermectin) suppresses spasms in a rat model of infan
+41361285	07,09	4	4	0	0	3	0	Y	PMC12683890	10.1186/s13063-025-09254-2	Riboni-Verri	2025	The Cambridge Centre for Myelin Repair trial Two (CCMR Two): a trial protocol for a phase 
+41489401	08	97	85	3	35	1	3	Y	PMC13075606	10.1002/epi.70090	Karnstedt	2026	Memantine treatment in individuals with GRIN gain-of-function variants is associated with 
+41531666	07	0	0	0	0	0	0	Y	PMC12793045	10.1002/hem3.70278	Koren	2026	MeMAGEN: A Phase IIa/IIb open-label trial of memantine testing safety and tolerability in 
+41922759	07	0	0	0	0	0	0	Y	PMC13275323	10.1038/s41586-026-10312-1	Call	2026	Flexible ensheathment of axons enables myelination of complex CNS networks.
+42128308	07	118	132	13	0	18	0	N		10.1016/j.nbd.2026.107446	Obeid	2026	WWOX in brain development and disease: Molecular mechanisms and therapeutic opportunities.
+42239330	09	4	4	2	2	0	0	Y	PMC13228336	10.64898/2026.05.21.726878	Yang	2026	Targeting UBE3A and downstream estrogen receptor-β signaling to restore oligodendroglial h
+42286171	06,07	0	0	0	0	0	0	Y	PMC13518328	10.1038/s41598-026-57482-6	Vigier	2026	CA1 parvalbumin interneurons display alterations of myelin patterning driven by microglios
+42400702	09	0	0	0	0	0	0	N		10.1007/s11910-026-01501-6	Ploughman	2026	The Potential of Rehabilitation to Amplify Experience-Induced Myelin Plasticity and Remyel
+42855710	09	2	2	6	6	1	0	Y	PMC13651182	10.1186/s40478-026-02437-1	Bravo-Rossainz Baez	2026	Altered oligodendroglial cell development and increased myelination in SCN2A gain-of-funct
+42865667	09	0	0	0	0	0	0	Y	PMC13655019	10.3389/fcell.2026.1966652	Tan	2026	From synapse to sheath: how OPCs couple neural activity to adaptive myelination and behavi
+43016522	09	0	0	0	0	0	0	Y	PMC13751466	10.3389/fncel.2026.1869788	Wang	2026	Opposing BMP and Wnt signaling drive astrocyte-like phenotypic transition of oligodendrocy

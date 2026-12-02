@@ -1,0 +1,41 @@
+{
+ "columns": [
+  "protein_variant",
+  "am_pathogenicity"
+ ],
+ "n_substitutions": 7866,
+ "G137E": 0.9936,
+ "pct_G137E": 94.1,
+ "Q230P": 0.8808,
+ "pct_Q230P": 66.7,
+ "pos137_n": 19,
+ "pos137_min": 0.859,
+ "pos137_mean": 0.978,
+ "pos230_min": [
+  "Q230A",
+  0.2057
+ ],
+ "pos230_max": [
+  "Q230W",
+  0.992
+ ],
+ "pos230_mean": 0.728,
+ "pos230_selected": {
+  "Q230A": 0.2057,
+  "Q230G": 0.2664,
+  "Q230E": 0.3503,
+  "Q230S": 0.3698,
+  "Q230W": 0.992,
+  "Q230Y": 0.9843,
+  "Q230F": 0.9806,
+  "Q230D": 0.97,
+  "Q230P": 0.8808
+ },
+ "pos137_mean_percentile": 96.9,
+ "pos230_mean_percentile": 56.0,
+ "Q230P_rank_among_19_at_230": 8,
+ "mean_AM_388_407": 0.439,
+ "mean_AM_SDR_110_414": 0.594,
+ "AM_L404A": 0.4312,
+ "AM_L311A": 0.5801
+}

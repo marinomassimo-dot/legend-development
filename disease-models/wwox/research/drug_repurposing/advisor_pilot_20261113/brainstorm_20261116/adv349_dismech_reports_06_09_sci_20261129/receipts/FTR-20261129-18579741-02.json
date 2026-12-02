@@ -1,0 +1,37 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-18579741-02",
+ "event_at": "2026-11-29T21:03:00Z",
+ "analysis_at": "2026-11-29T21:00Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "18579741",
+  "doi": "10.1523/JNEUROSCI.1702-08.2008"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "files/fulltext/PMID18579741_Manning2008_epmc_core.json",
+ "source_fingerprint": "fd0648586ed6d736f3df9daf9c4b1aeed56dab00d36fe42bd5a97e000771f6f1",
+ "workflow": "ADV-349 SCI reconciliation of the external DisMech reports MDT_06 to MDT_09; context_policy QUESTION_DRIVEN; abstract from the Europe PMC REST core record (also read through the PubMed tool)",
+ "evidence_basis": [
+  "Abstract only (the delegate read the PMC page text: uninjured pups, MBP and mantle thickness unchanged; not re-read by SCI beyond the abstract). Question: does memantine given to uninjured neonatal rats change myelin (MDT_07 versus MDT_08).",
+  "verbatim_locator [Abstract] \"These protective doses of memantine do not affect normal myelination or cortical growth.\"",
+  "verbatim_locator [Abstract] \"Here we show that preterm human developing OLs express NMDARs during the PVL period of susceptibility, presenting a potential therapeutic target.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv349_dismech_reports_06_09_sci_20261129/RESULT_ADV349_SCI_20261129.md"
+ ]
+}

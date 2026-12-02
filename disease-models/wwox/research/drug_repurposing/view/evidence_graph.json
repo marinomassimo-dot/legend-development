@@ -70,7 +70,7 @@
           "id": "o2",
           "col": "osservazione WWOX",
           "scope": "wwox",
-          "label": "Mutant rat cortex: about half the GFAP+ and Iba1+ cells of wild type from PND 5 (deficit)",
+          "label": "Mutant rat cortex: about half the GFAP+ cells of wild type from PND 5, fewer Iba1+ from PND 10 (deficit)",
           "pmids": [
             "31340538"
           ]

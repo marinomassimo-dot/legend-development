@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-24174662-02",
+ "event_at": "2026-12-01T07:50:38Z",
+ "analysis_at": "2026-12-01T07:45Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "24174662",
+  "doi": "10.1523/JNEUROSCI.2619-13.2013"
+ },
+ "prior_receipt": "FTR-20261130-24174662-01",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID24174662_PMC3812502_pmcpage_2026-12-01.html",
+ "source_fingerprint": "a016fa889ea30f0054a5c3e654713d4dcc4f96c56917ff6303a788769a1a50f0",
+ "workflow": "ADV-354 SCI check of the external DisMech report MDT_16; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Targeted read of the PMC article page (one plain request): preparations, EC50, subunit tests, brain-pool statement, synthetic analogues.",
+  "verbatim_locator [Text] \"EC50 estimates were 0.11 μm for SGE-201 (N = 7 cells), and 1.2 μm for 24(S)-HC (N = 5 cells).\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv354_dismech_mdt16_sci_20261201/RESULT_ADV354_SCI_20261201.md"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261130-30919030-70",
+ "event_at": "2026-11-30T17:00:00Z",
+ "analysis_at": "2026-11-30T17:00Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "30919030",
+  "doi": "10.1007/s00401-019-01985-2"
+ },
+ "prior_receipt": "FTR-20261113-30919030-68",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID30919030_PMC6570703_europepmc.xml",
+ "source_fingerprint": "2fc2021d832a45fa8016961b26cc426b9c4af424f1744cb48fd951e565ea5474",
+ "workflow": "ADV-352 SCI check of the external DisMech report MDT_13; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Targeted sentence read: diet window, process measured, cholesterol statements.",
+  "verbatim_locator [Results] \"Plp1tgB and control mice were given a ketogenic diet (KD) or standard a chow diet (SD) between 2 and 12 weeks of age\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv352_dismech_mdt13_sci_20261130/RESULT_ADV352_SCI_20261130.md"
+ ]
+}

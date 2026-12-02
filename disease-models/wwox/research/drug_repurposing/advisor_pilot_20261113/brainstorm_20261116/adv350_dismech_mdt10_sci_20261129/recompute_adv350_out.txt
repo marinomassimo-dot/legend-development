@@ -1,0 +1,39 @@
+A. Implied catch-up rate from a fraction of the deficit restored in 14 days (report: first order, f = 1 - exp(-lambda * dt), mouse to human by 345.8/20.3)
+   scale ratio 345.8/20.3 = 17.03
+   f=0.30  lambda_mouse=9.31 /yr  lambda_human=0.55 /yr  (report: 0.55 1.06 2.46 4.58)
+   f=0.50  lambda_mouse=18.08 /yr  lambda_human=1.06 /yr  (report: 0.55 1.06 2.46 4.58)
+   f=0.80  lambda_mouse=41.99 /yr  lambda_human=2.46 /yr  (report: 0.55 1.06 2.46 4.58)
+   f=0.95  lambda_mouse=78.16 /yr  lambda_human=4.59 /yr  (report: 0.55 1.06 2.46 4.58)
+   note: this treats a single end-point comparison as a rate; if the deficit was fully restored at 14 days, f is a LOWER bound and lambda has no upper bound; if no time course exists, the 30 to 95 percent grid is an assumption.
+
+B. Capacity clock: k = 0.057 per rat month; half-life; retained capacity relative to an age-6 reference at 1 rat month = 3 human years
+   half-life = 12.16 rat months (report 12.1)
+   human  1 y: 110 percent
+   human  2 y: 108 percent
+   human  5 y: 102 percent
+   human 10 y: 93 percent
+   human 18 y: 80 percent
+   human 30 y: 63 percent
+   human 40 y: 52 percent
+   report: 110 108 102 93 80 63 52
+
+C. Printed 'myelination runway' (fraction of the human program still ahead): 1 month 95, 6 months 69, 12 months 48, 24 months 28 percent; t50 = 345.8 days
+   implied logistic scale s = (t50 - t)/logit(R) from each printed point (a single symmetric logistic needs one value):
+     t=  30.4 d  R=0.95  logit=2.944  s=107 d
+     t= 182.6 d  R=0.69  logit=0.800  s=204 d
+     t= 365.2 d  R=0.48  logit=-0.080  s=243 d
+     t= 730.5 d  R=0.28  logit=-0.944  s=407 d
+   using s from the 6-month point (204 d), predicted R at 1 month, 12 months, 24 months:
+     t=  30.4 d  predicted 0.82  printed 0.95
+     t= 182.6 d  predicted 0.69  printed 0.69
+     t= 365.2 d  predicted 0.48  printed 0.48
+     t= 730.5 d  predicted 0.13  printed 0.28
+   using the term-birth anchor (5 percent at t = 0 gives s = 117 d):
+     t=  30.4 d  predicted 0.94  printed 0.95
+     t= 182.6 d  predicted 0.80  printed 0.69
+     t= 365.2 d  predicted 0.46  printed 0.48
+     t= 730.5 d  predicted 0.04  printed 0.28
+
+D. Cross-report: fraction of the myelination program still ahead at about 6 months
+   MDT_09 F006 printed 84 percent at 3 to 9 months (ADV-349 recompute from its stated calibration: 56 to 67 percent, 61 at 6 months);
+   MDT_10 printed 69 percent at 6 months; same quantity, different curve.

@@ -1,0 +1,9 @@
+source	construct	ic50_nM	ic50_ci_low_nM	ic50_ci_high_nM	hill	hill_sem	max_inhibition_pct	max_sem_pp	oocytes	locator
+Banke_2026	human_1a_2B_2B	29	23	35	1.4	0.1	91	1	13	Table 1
+Banke_2026	rat_1a_2B_2B	26	8.5	38	1.7	0.3	82	9	16	Table 1
+Banke_2026	rat_1b_2B_2B	130	81	170	1.9	0.1	83	3	19	Table 1
+Banke_2026	rat_1a_2A_2B	91	47	130	1.4	0.3	45	10	8	Table 1
+Banke_2026	rat_1a_2B_2C	35	26	41	1.7	0.1	64	5	13	Table 1
+Banke_2026	rat_1a_2B_2D	54	21	59	1.4	0.3	65	4	16	Table 1
+Han_2022	rat_1a_2A_2B_WT	50					29			Results and supplemental Fig. S2 fitted values
+Han_2022	rat_1a_2A_P552R_2B	135					54			Results and supplemental Fig. S2 fitted values

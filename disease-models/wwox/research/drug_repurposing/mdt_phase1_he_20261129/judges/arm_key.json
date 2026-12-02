@@ -1,0 +1,26 @@
+{
+ "oxcarbazepine": {
+  "X": "B",
+  "Y": "Aq",
+  "Z": "Aprime",
+  "W": "A"
+ },
+ "nicotinamide_riboside": {
+  "X": "Aprime",
+  "Y": "B",
+  "Z": "A"
+ },
+ "lithium": {
+  "X": "A",
+  "Y": "B",
+  "Z": "Aprime"
+ },
+ "ethosuximide": {
+  "X": "B",
+  "Y": "A"
+ },
+ "perampanel": {
+  "X": "B",
+  "Y": "A"
+ }
+}

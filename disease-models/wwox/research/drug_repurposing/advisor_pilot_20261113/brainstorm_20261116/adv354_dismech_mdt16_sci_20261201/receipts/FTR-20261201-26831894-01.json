@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-26831894-01",
+ "event_at": "2026-12-01T07:50:38Z",
+ "analysis_at": "2026-12-01T07:45Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "26831894",
+  "doi": "10.1186/s12879-016-1381-x"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID26831894_PMC4735961_efetch_2026-12-01.xml",
+ "source_fingerprint": "90f4a483d7d65cb472f30be0dc6892b5400b7d205f0160d6387ed69def6bf85b",
+ "workflow": "ADV-354 SCI check of the external DisMech report MDT_16; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Targeted read: four children, ages, presentation, CYP2B6 variants, outcome on stopping.",
+  "verbatim_locator [Text] \"All abnormal central nervous system manifestations abated after efavirenz discontinuation.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv354_dismech_mdt16_sci_20261201/RESULT_ADV354_SCI_20261201.md"
+ ]
+}

@@ -55,11 +55,13 @@
     },
     {
      "step": "6 OPERATIONAL CONTINUATION: verify recipient receipt, record consumption or refusal, make the next executable step visible to the advisor; independent work during long verifications",
-     "status": "IN_PROGRESS",
+     "status": "BLOCKED",
      "owner": "orchestrator",
      "source": "operator mandate 2026-11-19 (NEXT ITERATION - Restore verified publication and carry new science into useful decisions), section 6",
      "accepted_at": "2026-11-19T08:31:06Z",
-     "updated_at": "2026-11-21T15:36:15Z"
+     "updated_at": "2026-11-30T10:40:10Z",
+     "blocker": "IT waits for an ADV assignment (ADV message 2026-11-30)",
+     "no_condition": "ADV assigns IT work by message; there is no artefact to watch"
     },
     {
      "step": "7 MAP SCI's R1 conduction extraction (PMID 33914858 figures and supplement): one open-question row and, if the table supports it, a dated line on F02 and H02 stating whether a myelin card gets a measurable readout; consumers citing the census sentence get the correction",
@@ -657,10 +659,121 @@
     },
     {
      "step": "IT28: checkpoint 27 queue in ADV order: N02 wording on card F04 with the next card batch after a blind check; ADV-282 INC4-6 sentence set (section 3.1 five MUST CHANGE, section 4 ADD) plus DR-L01-003 addendum, each by blind packet with the whole source; ADV-285 S1-S8 with ADV-288 corrections; ADV-286 design note in parallel (start by 2026-12-01, freeze by 2026-12-04); DR-A01-002 stays withdrawn pending re-read; CI #2586 report to ADV; later SCI sentence sets (ADV-287 extension, ADV-295)",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "orchestrator",
      "source": "operator launch message 2026-11-26 (IT successor window 54ca757b); generation_it59_20261119/CHECKPOINT_IT_20261126_2.md section 2",
-     "accepted_at": "2026-11-26T02:24:14Z"
+     "accepted_at": "2026-11-26T02:24:14Z",
+     "evidence": "IT39 check 2026-11-28 against commit subjects on development/main: N02 and ADV-282 INC4-6 4e6ff476c; ADV-285/288 167edd98f; ADV-287 extension b190be1ba; ADV-295 bfd65f651 and 004230e5b; ADV-286 note frozen and C1 frozen 2c6ce8f8c (later dates held as their own step); CI #2586 not re-read, superseded by later green runs; DR-A01-002 remains withdrawn",
+     "updated_at": "2026-11-28T16:30:25Z"
+    },
+    {
+     "step": "IT32: apply ADV-accepted K1'-K3' (after HE ADV-315 re-read) to INV-06 next_test, clemastine callosal_propagation and sobetirome note, regenerate ranking and views, land; consume SCI ADV-314; write IT30+IT31 self-evaluation, capability scout, takeaways; one CI look per SHA",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV decision 2026-11-28 in the IT32 dispatch; CHECKPOINT_IT_20261128_5.md section 2",
+     "accepted_at": "2026-11-28T10:19:18Z",
+     "evidence": "bf55f66e75 (K1'-K3' and ADV-314 consumers, ranking, views); BATCH_20261128_006 CI repair; session_evaluations for IT30, IT31, IT32; checkpoint IT_20261128_6",
+     "updated_at": "2026-11-28T11:23:36Z"
+    },
+    {
+     "step": "ADV-321 (DisMech three prompts in the ROOT checkout file DISMECH-COMPOUND-QUESTIONS-20261128.md; trace of the priority display for non-top dossiers) and the ADV-317 Crawford 2010 consumers for INV-06/RP-049 where a decision changes",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV cross-session messages 2026-11-28 (ADV-321 text /home/desktop/.claude/jobs/a5e6f2ad/tmp/adv321.txt, ASSIGNMENT 1; ADV-317 note)",
+     "accepted_at": "2026-11-28T12:12:27Z",
+     "evidence": "part A b3ec0779e, part B 4fcfb2134; Crawford INV-06 sentence ab6b34093, RP-049 interval 34bab0cf1; the prompts are the operator's to paste (ADV 2026-11-28)",
+     "updated_at": "2026-11-28T16:30:25Z"
+    },
+    {
+     "step": "ADV-333: cross the 183 catalogued-only records without receipt with the decision cells of RP-016, RP-018, RP-042, RP-043; PREREG, whole read as PAPER record with receipt, second reader, deliver to ADV and row owner",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-11-28 (ADV-333, assignment accepted from IT37 proposal)",
+     "accepted_at": "2026-11-28T15:08:44Z",
+     "evidence": "05010b723, 3ba6334d6, fd60afcc2; complete read BATCH_20261128_009; ADV 2026-11-28: ADV-333 remainder none",
+     "updated_at": "2026-11-28T16:30:25Z"
+    },
+    {
+     "step": "IT38: complete read of PMID 31829254 (ADV-333 completion): PAPER record, receipt, second reader, BATCH_COMMIT",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV launch brief to IT38, 2026-11-28; checkpoint 37 section 2 item 3",
+     "accepted_at": "2026-11-28T15:52:00Z",
+     "evidence": "FTR-20261128-31829254-02; BATCH_20261128_009; RESULT_ADV333B_COMPLETE_READ_IT38_20261128.md",
+     "updated_at": "2026-11-28T15:52:00Z"
+    },
+    {
+     "step": "ADV-335: antibody and specificity control behind each repository statement placing WWOX protein in a neural cell type or region",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message ADV-335, 2026-11-28",
+     "accepted_at": "2026-11-28T16:00:25Z",
+     "evidence": "RESULT_ADV335_IT_20261128.md",
+     "updated_at": "2026-11-28T16:13:42Z"
+    },
+    {
+     "step": "ADV-286 dates: C1 re-check 2026-12-05; C2 not before 2026-12-06; UNRESOLVED 2026-12-12 if no printed poster date",
+     "status": "BLOCKED",
+     "owner": "orchestrator",
+     "source": "checkpoint 38 section 2 item 4; IT39 launch message 2026-11-28",
+     "accepted_at": "2026-11-28T16:30:25Z",
+     "blocker": "calendar: nothing to do before 2026-12-05",
+     "no_condition": "a date, not a repository event",
+     "updated_at": "2026-11-28T16:30:25Z"
+    },
+    {
+     "step": "IT39: second reading of the ADV-335 composition, compare with HE ADV-336, dated note on ADV-246/251, IT38 self-evaluation addendum",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "IT39 launch message 2026-11-28; ADV message 2026-11-28",
+     "accepted_at": "2026-11-28T16:30:25Z",
+     "evidence": "2e3ca7321 and this commit; ADV accepted, no registry edit",
+     "updated_at": "2026-11-28T16:30:25Z"
+    },
+    {
+     "step": "ADV-337: complete read of PMID 33914858 as countable PAPER record with receipt, then blind comparison of the consuming sentences; PREREG first; composition check; report at 250k",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-11-28 (ADV-337)",
+     "accepted_at": "2026-11-28T16:35:30Z",
+     "evidence": "development/main 2ed7d3e98 BATCH_20261128_010 and adv337_repudi_it_20261128/RESULT_ADV337_IT_20261128.md (applied again by BATCH_20261128_011); checkpoint 40 bd5365d2a",
+     "updated_at": "2026-11-29T10:48:29Z"
+    },
+    {
+     "step": "IT41: checkpoint 40 section 2 in order (CI of the fe1c40bd2 and bd5365d2 gate runs; CLAIM 003 myelin-endpoint wording by BATCH_COMMIT after a second reader and test_batch_queue; ADV-286 date re-check 2026-12-05)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "launch brief of IT 41 and ADV message 2026-11-28 'Your order stands'",
+     "accepted_at": "2026-11-28T17:39:19Z",
+     "evidence": "CLAIM 003 wording applied by BATCH_20261128_011 (RESULT_ADV337 line 38); gate run #2962 red was the manifest-receipt ceiling, later runs #3007 and #3009 completed success; mp4 items on the operator list, ADV-286 dates in its own BLOCKED row",
+     "updated_at": "2026-11-29T10:48:59Z"
+    },
+    {
+     "step": "ADV-339: enumerate-first audit of line/arm/genotype exclusivity sentences in the claim registry (PREREG before any source, second reader, rate with denominators, stop if the first six complete-read sentences hold)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-11-28 'ADV-339 = your proposal, yes'",
+     "accepted_at": "2026-11-28T17:56:28Z",
+     "evidence": "ADV decision 2026-11-29 (message to IT45): ADV-339 closed, 8 of 23, BATCH_20261128_011 to 014",
+     "updated_at": "2026-11-29T10:48:29Z"
+    },
+    {
+     "step": "ADV-339 continuation (IT43): two packets of about 6 counted CLAIM sentences to HE and SCI as independent readers, own first-reader table withheld, compare cell by cell, one batch for both-agree repairs, then the DREAM line",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV launch prompt of IT43 2026-11-28 and CHECKPOINT_IT_20261128_17 section 2 item 2",
+     "accepted_at": "2026-11-28T19:25:07Z",
+     "evidence": "ADV decision 2026-11-29 (message to IT45): ADV-339 closed, 8 of 23, BATCH_20261128_011 to 014",
+     "updated_at": "2026-11-29T10:48:29Z"
+    },
+    {
+     "step": "ADV-344: MDT five-case test, IT part (block and recipes, pre-fixed questions, case choice, hand to SCI; then I and J as short plans after the test shows value)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-344",
+     "accepted_at": "2026-11-29T14:37:46Z",
+     "updated_at": "2026-11-29T17:20:12Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/TEST_RESULT_IT_20261129.md; I and J not drafted: value not shown"
     }
    ]
   }
@@ -1174,6 +1287,90 @@
    "at": "2026-11-26T02:24:14Z",
    "source": "operator launch message 2026-11-26 (IT successor window 54ca757b); generation_it59_20261119/CHECKPOINT_IT_20261126_2.md section 2",
    "step_sha256": "32bbfa29b818",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T10:19:18Z",
+   "source": "ADV decision 2026-11-28 in the IT32 dispatch; CHECKPOINT_IT_20261128_5.md section 2",
+   "step_sha256": "57198b7b4c2a",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T12:12:27Z",
+   "source": "ADV cross-session messages 2026-11-28 (ADV-321 text /home/desktop/.claude/jobs/a5e6f2ad/tmp/adv321.txt, ASSIGNMENT 1; ADV-317 note)",
+   "step_sha256": "d0dfde4a5398",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T15:08:44Z",
+   "source": "ADV message 2026-11-28 (ADV-333, assignment accepted from IT37 proposal)",
+   "step_sha256": "d6153c403a49",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T15:52:00Z",
+   "source": "ADV launch brief to IT38, 2026-11-28; checkpoint 37 section 2 item 3",
+   "step_sha256": "e25225324703",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T16:00:25Z",
+   "source": "ADV message ADV-335, 2026-11-28",
+   "step_sha256": "f3c428f98b6b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T16:30:25Z",
+   "source": "checkpoint 38 section 2 item 4; IT39 launch message 2026-11-28",
+   "step_sha256": "b4bdd9667b77",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T16:30:25Z",
+   "source": "IT39 launch message 2026-11-28; ADV message 2026-11-28",
+   "step_sha256": "770d9cc067b3",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T16:35:30Z",
+   "source": "ADV message 2026-11-28 (ADV-337)",
+   "step_sha256": "ef605f99fe1b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T17:39:19Z",
+   "source": "launch brief of IT 41 and ADV message 2026-11-28 'Your order stands'",
+   "step_sha256": "e3449f6cd719",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T17:56:28Z",
+   "source": "ADV message 2026-11-28 'ADV-339 = your proposal, yes'",
+   "step_sha256": "176732fb7a47",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T19:25:07Z",
+   "source": "ADV launch prompt of IT43 2026-11-28 and CHECKPOINT_IT_20261128_17 section 2 item 2",
+   "step_sha256": "76ccd49aa8d3",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T14:37:46Z",
+   "source": "ADV-344",
+   "step_sha256": "2d161d4d34fb",
    "reopened_block": false,
    "authorised_by": null
   }

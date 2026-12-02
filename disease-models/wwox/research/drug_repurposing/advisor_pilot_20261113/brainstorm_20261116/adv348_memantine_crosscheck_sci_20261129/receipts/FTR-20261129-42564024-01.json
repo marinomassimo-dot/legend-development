@@ -1,0 +1,40 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-42564024-01",
+ "event_at": "2026-11-29T19:27:50Z",
+ "analysis_at": "2026-11-29T19:26Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "42564024",
+  "doi": "10.1002/cns3.20088"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "partial_fulltext_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_present",
+  "methods": "not_present",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "not_present",
+  "discussion": "read",
+  "limitations": "not_present",
+  "supplementary": "not_present"
+ },
+ "source_kind": "fulltext_remote",
+ "source_locator": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13359329.1/PMC13359329.1.xml",
+ "source_fingerprint": "8a8b735b7b3d77d66e7f22c957086460fadb0e19f4386b09e5295d0049f4e39b",
+ "workflow": "ADV-348 SCI cross-check of the external DisMech memantine report; context_policy QUESTION_DRIVEN; open-access copy from the PMC open-data bucket, read directly by the Scientist",
+ "evidence_basis": [
+  "coverage_map: the whole brief report text was read (patient description, discussion); the MRI figure was not viewed. Earlier holding was abstract level in a package that carried no ledger receipt. Question: age at memantine start, co-initiated treatments and the authors' own attribution.",
+  "verbatim_locator [Abstract] \"Memantine was complemented by the concurrent use of vigabatrin, initiated 4 days earlier due to emergence of epileptic spasms.\"",
+  "verbatim_locator [Patient Description] \"Magnesium was also initiated at\"",
+  "verbatim_locator [Discussion] \"Notably, vigabatrin was initiated on DOL‐100 and the dose was increased on the same day as memantine initiation (DOL‐104).\"",
+  "verbatim_locator [Discussion] \"Therefore, it is plausible that either vigabatrin or the combination of the two led to seizure improvement rather than memantine alone.\"",
+  "verbatim_locator [Patient Description] \"He died from respiratory failure at 4.5 months of life while receiving comfort‐focused care at home.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/RESULT_ADV348_SCI_20261129.md"
+ ]
+}

@@ -1272,6 +1272,351 @@
      "accepted_at": "2026-11-28T05:54:55Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv300_catalogued_triage_open_sci_20261128/RESULT_ADV300_SCI_20261128.md (not decidable under both readings; six receipts FTR-20261128-*; ADV accepted)",
      "updated_at": "2026-11-28T06:44:13Z"
+    },
+    {
+     "step": "ADV-302: consumer-first depth reading of the catalogued-only tail (step 1 list records without receipt that already have a consumer; step 2 read three at depth if at least 3)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-302",
+     "accepted_at": "2026-11-28T07:04:20Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv302_consumer_first_sci_20261128/RESULT_ADV302_SCI_20261128.md; receipts FTR-20261128-26041563-01, FTR-20261128-25703206-01 on development/main",
+     "updated_at": "2026-11-28T07:40:16Z"
+    },
+    {
+     "step": "ADV-305: divergent branch etifoxine versus ganaxolone or baricitinib versus microglial comparator (step 0 chooses; step 1 on the primary)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-305",
+     "accepted_at": "2026-11-28T07:40:16Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv305_divergent_etifoxine_sci_20261128/RESULT_ADV305_SCI_20261128.md",
+     "updated_at": "2026-11-28T07:40:16Z"
+    },
+    {
+     "step": "ADV-308: etifoxine burst-versus-spike split in a second dataset (held sources only)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-308",
+     "accepted_at": "2026-11-28T07:45:48Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv308_burst_split_sci_20261128/RESULT_ADV308_SCI_20261128.md",
+     "updated_at": "2026-11-28T07:45:48Z"
+    },
+    {
+     "step": "ADV-309: age-window decision table for held Wwox histology and the pup brief (E-A vs E-B frozen first)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-309",
+     "accepted_at": "2026-11-28T07:52:37Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv309_age_window_table_sci_20261128/RESULT_ADV309_SCI_20261128.md",
+     "updated_at": "2026-11-28T07:52:37Z"
+    },
+    {
+     "step": "ADV-310: Cheng 2020 first-hand rows for the age table, brief statements checked (E-A vs E-B frozen first)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-310",
+     "accepted_at": "2026-11-28T07:58:11Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv310_cheng_first_hand_sci_20261128/RESULT_ADV310_SCI_20261128.md; receipt FTR-20261128-32000863-01",
+     "updated_at": "2026-11-28T07:58:11Z"
+    },
+    {
+     "step": "ADV-311: pup-brief feasibility arithmetic from held genotype frequencies (E-A vs E-B frozen first)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-311",
+     "accepted_at": "2026-11-28T08:14:48Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv311_pup_feasibility_sci_20261128/RESULT_ADV311_SCI_20261128.md; receipts FTR-20261128-19936220-01, FTR-20261128-33914858-01",
+     "updated_at": "2026-11-28T08:14:48Z"
+    },
+    {
+     "step": "ADV-312: myelin structure-to-conduction calibration sources outside Wwox (E-A vs E-B frozen first)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-312",
+     "accepted_at": "2026-11-28T08:55:54Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv312_myelin_calibration_sci_20261128/RESULT_ADV312_SCI_20261128.md; receipts FTR-20261128-20858739-01, FTR-20261128-31318166-01, FTR-20261128-30703503-01",
+     "updated_at": "2026-11-28T08:59:18Z"
+    },
+    {
+     "step": "ADV-313 (myelin-calibration-table-to-four-counted-sources): bring the ADV-312 calibration table to at least 4 counted pairs or close STILL TOO FEW with dated queries and routes",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-313; ADV delivery message 2026-11-28; text /home/desktop/.claude/jobs/a5e6f2ad/tmp/adv313.txt",
+     "accepted_at": "2026-11-28T09:32:47Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv313_myelin_calibration_sci_20261128/RESULT_ADV313_SCI_20261128.md; published 336110982 on development/main (gate PASS); receipts FTR-20261128-34576288-01, -31140740-01, -30373833-01, -27008179-01, -23603111-01, -35441271-01, -29755326-01, -32676012-01, -30225359-01, -39576623-01",
+     "updated_at": "2026-11-28T09:59:14Z"
+    },
+    {
+     "step": "ADV-314 (key repudi-2021-n1-n2-component-question-for-the-latency-difference): third and last increment of the myelin calibration strand: what Repudi 2021 (PMID 33914858) prints for N1/N2 amplitude or area, latency, stimulus intensity and recording distance; E-A vs E-B allowed / not allowed / not printed with locators; frozen before reading figures",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-314 (ADV assignment text jobs/a5e6f2ad/tmp/adv314.txt; successor mandate prompt 2026-11-28)",
+     "accepted_at": "2026-11-28T10:07:23Z",
+     "evidence": "brainstorm_20261116/adv314_repudi_cap_components_sci_20261128/RESULT_ADV314_SCI_20261128.md; PREREG sha256 4dd86f6f; receipt FTR-20261128-33914858-02",
+     "updated_at": "2026-11-28T10:17:04Z"
+    },
+    {
+     "step": "ADV-316 (key partial-reads-with-consumers-read-depth-debt-second-tier): step 1 rank partial full-text records by consumer units, freeze E-A vs E-B first; step 2 depth read of top three only if at least 3 have a lawful route, else ACCESS-LIMITED",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-316 (ADV message after ADV-314 consumed; jobs/a5e6f2ad/tmp/adv316.txt)",
+     "accepted_at": "2026-11-28T10:23:55Z",
+     "updated_at": "2026-11-28T11:31:30Z",
+     "evidence": "RESULT_STEP2_ADV316_SCI_20261128.md FINAL, sentences to IT, receipts FTR-20261128-41744777-01 and FTR-20261128-42395553-01; landed bc8a41bde (folder brainstorm_20261116/adv316_partial_read_depth_sci_20261128)"
+    },
+    {
+     "step": "ADV-313 table dated addendum: IT31 7 MUST-CHANGE cells and HE ADV-315 6 provenance cells, original rows unedited; path to IT (waits for HE's report)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message after ADV-314 consumed (2026-11-28)",
+     "accepted_at": "2026-11-28T10:23:55Z",
+     "evidence": "addendum landed on main at 8857a232d, path sent to IT32 (checkpoint BB section 1)",
+     "updated_at": "2026-11-28T11:31:30Z"
+    },
+    {
+     "step": "ADV-317 closure (Crawford 2010 recruitment test, PMID 20858739): SCI image check of Fig 9B/table and Fig 5C, receipt, derived surfaces, RESULT final, deliver to ADV; compare with HE ADV-318 blind table when it lands",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-317 (SENT 2026-11-28T11:42:37Z); checkpoint BC section 2",
+     "accepted_at": "2026-11-28T11:53:35Z",
+     "evidence": "RESULT_CRAWFORD2010_ADV317 final; COMPARISON_ADV317_ADV318; receipt FTR-20261128-20858739-02; main ee1035669",
+     "updated_at": "2026-11-28T12:18:43Z"
+    },
+    {
+     "step": "ADV-319 RP-018 eIF2B S540E full-text read-depth question (bioRxiv 10.1101/2025.11.03.686297)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-319 (ADV message 2026-11-28, registered)",
+     "accepted_at": "2026-11-28T12:06:42Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv319_eif2b_s540e_sci_20261128/RESULT_ADV319_EIF2B_S540E_SCI_20261128.md (route result; exact missing observation registered)",
+     "updated_at": "2026-11-28T12:06:48Z"
+    },
+    {
+     "step": "ADV-320 Chornyy 2025 figures (PMID 41036104) read for CLAIM 047",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-320 (registered by ADV 2026-11-28)",
+     "accepted_at": "2026-11-28T12:18:43Z",
+     "evidence": "adv320_chornyy2025_figures_sci_20261128/RESULT_ADV320_CHORNYY2025_SCI_20261128.md; receipt FTR-20261128-41036104-02",
+     "updated_at": "2026-11-28T12:18:43Z"
+    },
+    {
+     "step": "ADV-322: decision note on 3 to 4 follow-ups outside the two top research-priority compounds (one different pathway, one mechanism-strong dossier with sparse clinical evidence), plus one line on IT's three DisMech prompt blocks",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-322",
+     "accepted_at": "2026-11-28T12:27:10Z",
+     "evidence": "RESULT_ADV322_COMPOUND_PRIORITY_NOTE_SCI_20261128.md in adv322_compound_priority_sci_20261128 (push follows this commit); one-line DisMech review inside the note",
+     "updated_at": "2026-11-28T12:36:26Z"
+    },
+    {
+     "step": "Compare HE ADV-323 blind table of Chornyy 2025 (Fig 4C, S1B, Table S1) with SCI ADV-320 table cell by cell; report differing cells to ADV before IT narrows CLAIM 047 bound (2)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-11-28 to SCI successor bd (ADV-323 comparison)",
+     "accepted_at": "2026-11-28T12:27:10Z",
+     "evidence": "COMPARISON_ADV320_ADV323_SCI_20261128.md on main 3b492f686; reported to ADV and IT 2026-11-28",
+     "updated_at": "2026-11-28T12:36:26Z"
+    },
+    {
+     "step": "ADV-325: GSK3-substrate phosphosite census over held WWOX full texts (frozen rule first; passes and fails with locators; consequence for the same-animal panel, the lithium-in-WT confound and RP-026)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-325",
+     "accepted_at": "2026-11-28T12:48:00Z",
+     "authorised_by": "ADV-325 message 2026-11-28 to SCI bd",
+     "evidence": "main b5993e42a: adv325_gsk3_phosphosite_census_sci_20261128/RESULT_ADV325_FINAL (second reader done), COMPARISON_ADV326_ADV325, SECOND_READER_ADV325; 7 receipts",
+     "updated_at": "2026-11-28T13:39:25Z"
+    },
+    {
+     "step": "ADV-327: does lithium change GSK3-pathway phosphorylation in wild-type developing rodent brain (prereg frozen 2026-11-28T13:34:30Z, sha256 417fd957; run the fixed search, second reader, deliver to ADV and IT)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV - CURRENT direction round 2026-11-28T13:17Z, message to SCI bf",
+     "accepted_at": "2026-11-28T13:39:33Z",
+     "updated_at": "2026-11-28T14:23:55Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv327_lithium_wt_developing_brain_sci_20261128/RESULT_ADV327_LITHIUM_WT_DEVELOPING_BRAIN_SCI.md; second reader two passes; receipts FTR-20261128-{18190791,21364661,22625652,23167932,24787352,27057548,32394966}-01; verdict not decidable at the pre-registered acute range"
+    },
+    {
+     "step": "ADV-332: held-source regimen audit of every in vivo drug-treated Wwox-deficient arm the repository cites, recorded dose against the primary methods sentence, with drug-treated WT arm present or not",
+     "status": "BLOCKED",
+     "owner": "orchestrator",
+     "source": "ADV-332 (ADV message 2026-11-28, SCI proposal accepted)",
+     "accepted_at": "2026-11-28T14:31:59Z",
+     "blocker": "extractor delegate stopped by a safety classifier; not retried or rerouted; waits for an operator decision on whether and how to run the audit",
+     "no_condition": "an operator decision has no file or commit that can be typed in advance",
+     "updated_at": "2026-11-28T14:33:11Z"
+    },
+    {
+     "step": "ADV-334: one design page for the first Wwox-null GSK3 same-animal panel (design only), hand to IT37 for the RP-026 consumer line",
+     "status": "BLOCKED",
+     "owner": "orchestrator",
+     "source": "ADV-334 (ADV message 2026-11-28)",
+     "accepted_at": "2026-11-28T15:18:33Z",
+     "blocker": "my own response was stopped by a safety classifier while preparing the page; no page written; not retried or reworded; waits for an operator decision",
+     "no_condition": "an operator decision has no file or commit that can be typed in advance",
+     "updated_at": "2026-11-28T15:19:48Z"
+    },
+    {
+     "step": "ADV-339 continuation: independent reading of IT43's ~6 claim-registry exclusivity-wording sentences against the whole source papers, table handed back before IT's reading is seen",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV launch brief of window SCI successor BH (2026-11-28); checkpoint BH section 3 item 1; ADV-339",
+     "accepted_at": "2026-11-28T19:26:17Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_sci_second_reader_20261128/sci_table.tsv handed to IT43 2026-11-28 (36 graded atoms: HOLDS 30, TOO_NARROW 2, NOT_SUPPORTED 2, UNSETTLED 1, plus 3 NOT_GRADED rows); IT43 acknowledged",
+     "updated_at": "2026-11-28T19:35:17Z"
+    },
+    {
+     "step": "Independence of corroboration behind claim-registry sentences asserting independent/two-source/confirmed-by support: enumerate, freeze rule, check held sources, second blind reading of failing sentences, deliver to ADV (repairs to IT43)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV launch prompt of SCI successor BI, 2026-11-28 (checkpoint BI section 2 item 1)",
+     "accepted_at": "2026-11-28T19:47:59Z",
+     "evidence": "brainstorm_20261116/corroboration_independence_sci_20261128/RESULT_CORROBORATION_INDEPENDENCE_SCI_20261128.md (prereg 846ea80a, second reading delegate); repairs offered to IT43 via ADV",
+     "updated_at": "2026-11-28T20:00:07Z"
+    },
+    {
+     "step": "SCI BK item 0: record the 14 receipts owed by the corroboration-independence strand (queried_not_full_read) and rebuild the derived surfaces",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "checkpoint BJ section 2 item 0 (sha256 da1f5009...)",
+     "accepted_at": "2026-11-28T20:08:23Z",
+     "evidence": "commits 254617e84 (14 receipts) and 869707088 (derived surfaces); session_self_eval VERDICT PASS",
+     "updated_at": "2026-11-28T20:36:36Z"
+    },
+    {
+     "step": "SCI BK item 1: one RP-049/INV-06 contrast (can N2 at the same fixed distance separate onset offset from propagation in Repudi Fig 5D, against a distance series), register the missing observation, deliver to ADV",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "checkpoint BJ section 2 item 1; operator brief LAB-RESUME-COMPOUND-FOLLOWTHROUGH-20261128 route 1",
+     "accepted_at": "2026-11-28T20:13:37Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/n2_internal_control_sci_20261128/RESULT_N2CTRL_SCI_20261128.md; accepted by ADV 2026-11-28",
+     "updated_at": "2026-11-28T20:36:37Z"
+    },
+    {
+     "step": "Route 2 of the 2026-11-28 lab-resume brief: baricitinib vs IL-1/microglial comparator, held developmental data (frozen rule, result, sentence list to IT)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "files/coordination/adv-codex-loop/meeting/TO-adv-LAB-RESUME-COMPOUND-FOLLOWTHROUGH-20261128.md item 2 (checkpoint BK section 2 item 1; ADV message of 2026-11-28)",
+     "accepted_at": "2026-11-28T21:06:06Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/route2_baricitinib_arms_sci_20261128/RESULT_ROUTE2_SCI_20261128.md (landed in 2b8b291c0 on development/main)",
+     "updated_at": "2026-11-28T21:06:14Z"
+    },
+    {
+     "step": "ADV-348: cross-check of the external DisMech memantine report (six scientific points, six error points, coverage of five identifiers) in the ADV-341/343 method",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-348.md (ADV 2026-11-29); checkpoint BO section 2",
+     "accepted_at": "2026-11-29T19:21:59Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/RESULT_ADV348_SCI_20261129.md",
+     "updated_at": "2026-11-29T19:35:15Z"
+    },
+    {
+     "step": "ADV-349: one compact reconciliation of the DisMech reports MDT_06 to MDT_09 against what LEGEND holds (contradictions, neglected evidence, new hypotheses, the 06b question, opportunities)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-349.md (ADV 2026-11-29, landed ddabba7d9)",
+     "accepted_at": "2026-11-29T20:35:00Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv349_dismech_reports_06_09_sci_20261129/RESULT_ADV349_SCI_20261129.md",
+     "updated_at": "2026-11-29T21:09:26Z"
+    },
+    {
+     "step": "ADV-350: MDT_10 late OPC reversibility check (four named sources at primary level, 42422765 from held records only, saracatinib/Src-Fyn-NOTCH1 held-status, two-block OPC hypothesis, three myelin processes labelled, fold contradictions into the ADV-349 table)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-350.md (ADV 2026-11-29, landed 1a406f5ff)",
+     "accepted_at": "2026-11-29T21:16:49Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv350_dismech_mdt10_sci_20261129/RESULT_ADV350_SCI_20261129.md",
+     "updated_at": "2026-11-29T21:29:44Z"
+    },
+    {
+     "step": "ADV-351: independent reproduction of the external MDT_11 sterol/CNTN1 report on the original deposits (parts A, B, C)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-351.md (ADV 2026-11-29, landed 1b944d6a7)",
+     "accepted_at": "2026-11-29T21:48:10Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv351_dismech_mdt11_sci_20261129/RESULT_ADV351_SCI_20261129.md",
+     "updated_at": "2026-11-29T22:04:12Z"
+    },
+    {
+     "step": "ADV-352: check of the external MDT_13 report (GSK-3beta/Fbw7/SREBP-2 chain, AACS and acetyl-CoA, ketogenic-diet myelin evidence, integration with ADV-351)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-352.md (ADV 2026-11-30, main f4c2210c1)",
+     "accepted_at": "2026-11-30T15:41:48Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv352_dismech_mdt13_sci_20261130/RESULT_ADV352_SCI_20261130.md",
+     "updated_at": "2026-11-30T15:56:49Z"
+    },
+    {
+     "step": "ADV-353: targeted deepening of the external MDT_14 report (efavirenz/CYP46A1, sterol-enzyme inhibitors against MDT_11, held datasets, separate-axis ranking, one decision for efavirenz)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-353.md (ADV 2026-11-30, main 76fc073b0)",
+     "accepted_at": "2026-11-30T22:33:12Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv353_dismech_mdt14_sci_20261130/RESULT_ADV353_SCI_20261130.md",
+     "updated_at": "2026-11-30T22:52:48Z"
+    },
+    {
+     "step": "ADV-354: targeted verification of external report MDT_16 (soticlestat, CYP46A1, NMDAR oxysterol site, efavirenz safety, four-report sterol reconciliation, industrial status, decision)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-354.md (main 08445332b)",
+     "accepted_at": "2026-12-01T07:42:43Z",
+     "evidence": "RESULT_ADV354_SCI_20261201.md; 16 receipts FTR-20261201-*; predictions 387f6f242",
+     "updated_at": "2026-12-01T07:53:58Z"
+    },
+    {
+     "step": "ADV-355: targeted deepening of external report MDT_17 (radiprodil and GluN2B NAM class, GRIN Therapeutics trials, GluN2B-PP1-GSK-3beta, cell and receptor selectivity, myelin safety, oxysterol-site antagonists, decision and discriminating experiment)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-355.md (main d5f4e0502)",
+     "accepted_at": "2026-12-01T15:09:42Z",
+     "evidence": "RESULT_ADV355_SCI_20261201.md; 14 receipts FTR-20261201-*; predictions d34f56be9",
+     "updated_at": "2026-12-01T15:19:07Z"
+    },
+    {
+     "step": "ADV-356: critical intake of external report MDT_15 (genotype-specific pharmacology of residual WWOX function, Q230P and G137E): held-state, targeted verification, reconciliation, neglected sources, prioritisation, decisions for ADV",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-356 assignment on main 31a09694a; operator request 2026-12-01",
+     "accepted_at": "2026-12-01T18:03:05Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv356_mdt15_sci_20261201/RESULT_ADV356_SCI_20261201.md",
+     "updated_at": "2026-12-01T18:19:25Z"
+    },
+    {
+     "step": "ADV-357 pilot case A (RS-R6): one bounded increment of the discovery loop",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV-357 assignment on main 156a2f43f",
+     "accepted_at": "2026-12-01T18:48:53Z",
+     "evidence": "advisor_pilot_20261113/brainstorm_20261116/pilot_caseA_rs_r6_sci_20261201/RESULT_CASEA_RS_R6_SCI_20261201.md (predictions committed first, 8ec60ac56); no delegate; landed on main with this record",
+     "updated_at": "2026-12-01T18:55:12Z"
+    },
+    {
+     "step": "ADV-358: process the external report 'Could pharmacological proteostasis rescue restore WWOX Q230P function?' by the intake recipe (reuse ADV-356 package, write deltas; predictions before values; one blind delegate at most; result file Parts 1-6; receipts if full text is read; commit, land once, report)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-358.md (main f4187678a)",
+     "accepted_at": "2026-12-01T19:02:58Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv358_q230p_proteostasis_sci_20261201/RESULT_ADV358_SCI_20261201.md (predictions 075ed338c before values; D1 and D2 tables as delivered; checkpoint BS)",
+     "updated_at": "2026-12-01T19:22:08Z"
+    },
+    {
+     "step": "ADV-359: lean check of external report MDT_19 (WWOX SDR-domain interactions with GSK-3beta, Tau and DVL2 in Q230P and G137E), deltas over ADV-356 and ADV-358, discovery loop on own judgement",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-359.md",
+     "accepted_at": "2026-12-02T01:04:53Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv359_mdt19_sdr_partners_sci_20261202/RESULT_ADV359_SCI_20261202.md (predictions 483dbc3b0 before values; D1 table as delivered; computations; checkpoint BT)",
+     "updated_at": "2026-12-02T01:17:05Z"
+    },
+    {
+     "step": "ADV-360: process the external report MDT_20 (GluN2B-selective inhibition, radiprodil, PV, myelination; rate-network model) with the fewest instructions: anchor paper first, predictions before values, deltas against ADV-348/354/355, one delegate, no dose",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "advisor_pilot_20261113/assignments/ADV-360.md",
+     "accepted_at": "2026-12-02T01:57:35Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv360_mdt20_glun2b_pv_myelination_sci_20261202/RESULT_ADV360_SCI_20261202.md",
+     "updated_at": "2026-12-02T01:57:36Z"
     }
    ]
   }
@@ -2256,6 +2601,272 @@
    "step_sha256": "025d7acd0370",
    "reopened_block": false,
    "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T07:04:20Z",
+   "source": "ADV-302",
+   "step_sha256": "740bae28c45d",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T07:40:16Z",
+   "source": "ADV-305",
+   "step_sha256": "e679c6ed6341",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T07:45:48Z",
+   "source": "ADV-308",
+   "step_sha256": "9672baec0a2e",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T07:52:37Z",
+   "source": "ADV-309",
+   "step_sha256": "999d76dba8ea",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T07:58:11Z",
+   "source": "ADV-310",
+   "step_sha256": "39d72a6ea4aa",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T08:14:48Z",
+   "source": "ADV-311",
+   "step_sha256": "78c91ee0cd54",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T08:55:54Z",
+   "source": "ADV-312",
+   "step_sha256": "898291abbd82",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T09:32:47Z",
+   "source": "ADV-313; ADV delivery message 2026-11-28; text /home/desktop/.claude/jobs/a5e6f2ad/tmp/adv313.txt",
+   "step_sha256": "b98f3decc61e",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T10:07:23Z",
+   "source": "ADV-314 (ADV assignment text jobs/a5e6f2ad/tmp/adv314.txt; successor mandate prompt 2026-11-28)",
+   "step_sha256": "596752212470",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T10:23:55Z",
+   "source": "ADV-316 (ADV message after ADV-314 consumed; jobs/a5e6f2ad/tmp/adv316.txt)",
+   "step_sha256": "54b3a38b327d",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T10:23:55Z",
+   "source": "ADV message after ADV-314 consumed (2026-11-28)",
+   "step_sha256": "e6d287df7f3c",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T11:53:35Z",
+   "source": "ADV-317 (SENT 2026-11-28T11:42:37Z); checkpoint BC section 2",
+   "step_sha256": "5603358c611a",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T12:06:42Z",
+   "source": "ADV-319 (ADV message 2026-11-28, registered)",
+   "step_sha256": "8767fdb75a32",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T12:18:43Z",
+   "source": "ADV-320 (registered by ADV 2026-11-28)",
+   "step_sha256": "b3002b3dac6b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T12:27:10Z",
+   "source": "ADV-322",
+   "step_sha256": "44c0ffc678bd",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T12:27:10Z",
+   "source": "ADV message 2026-11-28 to SCI successor bd (ADV-323 comparison)",
+   "step_sha256": "65dc2f841da7",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T12:48:00Z",
+   "source": "ADV-325",
+   "step_sha256": "73b50c8218c9",
+   "reopened_block": false,
+   "authorised_by": "ADV-325 message 2026-11-28 to SCI bd"
+  },
+  {
+   "at": "2026-11-28T13:39:33Z",
+   "source": "ADV - CURRENT direction round 2026-11-28T13:17Z, message to SCI bf",
+   "step_sha256": "f6d4b71b385f",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T14:31:59Z",
+   "source": "ADV-332 (ADV message 2026-11-28, SCI proposal accepted)",
+   "step_sha256": "0435ce05674d",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T15:18:33Z",
+   "source": "ADV-334 (ADV message 2026-11-28)",
+   "step_sha256": "c4e0c5213416",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T19:26:17Z",
+   "source": "ADV launch brief of window SCI successor BH (2026-11-28); checkpoint BH section 3 item 1; ADV-339",
+   "step_sha256": "4a76efc12f3a",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T19:47:59Z",
+   "source": "ADV launch prompt of SCI successor BI, 2026-11-28 (checkpoint BI section 2 item 1)",
+   "step_sha256": "1e3abaa1d0d5",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T20:08:23Z",
+   "source": "checkpoint BJ section 2 item 0 (sha256 da1f5009...)",
+   "step_sha256": "ad6c2cc619b6",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T20:13:37Z",
+   "source": "checkpoint BJ section 2 item 1; operator brief LAB-RESUME-COMPOUND-FOLLOWTHROUGH-20261128 route 1",
+   "step_sha256": "d787bf62e7d5",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T21:06:06Z",
+   "source": "files/coordination/adv-codex-loop/meeting/TO-adv-LAB-RESUME-COMPOUND-FOLLOWTHROUGH-20261128.md item 2 (checkpoint BK section 2 item 1; ADV message of 2026-11-28)",
+   "step_sha256": "407734e2fdbe",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T19:21:59Z",
+   "source": "assignments/ADV-348.md (ADV 2026-11-29); checkpoint BO section 2",
+   "step_sha256": "bcd9c047e63d",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T20:35:00Z",
+   "source": "assignments/ADV-349.md (ADV 2026-11-29, landed ddabba7d9)",
+   "step_sha256": "4d54b8d78baa",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T21:16:49Z",
+   "source": "assignments/ADV-350.md (ADV 2026-11-29, landed 1a406f5ff)",
+   "step_sha256": "f661c7a0ea18",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T21:48:10Z",
+   "source": "assignments/ADV-351.md (ADV 2026-11-29, landed 1b944d6a7)",
+   "step_sha256": "1f759c8d956c",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-30T15:41:48Z",
+   "source": "assignments/ADV-352.md (ADV 2026-11-30, main f4c2210c1)",
+   "step_sha256": "a02bb75439f9",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-30T22:33:12Z",
+   "source": "assignments/ADV-353.md (ADV 2026-11-30, main 76fc073b0)",
+   "step_sha256": "1685e05e5aab",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-01T07:42:43Z",
+   "source": "assignments/ADV-354.md (main 08445332b)",
+   "step_sha256": "21652e55966f",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-01T15:09:42Z",
+   "source": "assignments/ADV-355.md (main d5f4e0502)",
+   "step_sha256": "04fa0e56833c",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-01T18:03:05Z",
+   "source": "ADV-356 assignment on main 31a09694a; operator request 2026-12-01",
+   "step_sha256": "f02938e51665",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-01T18:48:53Z",
+   "source": "ADV-357 assignment on main 156a2f43f",
+   "step_sha256": "a3525b9210fd",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-01T19:02:58Z",
+   "source": "assignments/ADV-358.md (main f4187678a)",
+   "step_sha256": "f220513b4e90",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-02T01:04:53Z",
+   "source": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-359.md",
+   "step_sha256": "c5569f4989af",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-02T01:57:35Z",
+   "source": "advisor_pilot_20261113/assignments/ADV-360.md",
+   "step_sha256": "404639e85888",
+   "reopened_block": false,
+   "authorised_by": null
   }
  ],
  "DELEGATIONS": [
@@ -2297,7 +2908,10 @@
   "Interactome round: blind verification of the GSK3B partner row (Wang 2012, Cheng 2020, GSK-3 pharmacology) (legend-delegate, 2026-11-20): asked sonnet/high; read back in the census: claude-sonnet-5-5 x17 turns, effort high x17; 22 tool uses, 11,978 output tokens, 864,048 cache-read tokens, peak context 83,058; blind (triples and primary sources only; no registry claim, no producer reasoning); no repository writes (report persisted verbatim: VERIFIER_REPORT_GSK3B_AS_DELIVERED_20261120.md). Result: row meets (i) to (iii) at the registered levels with narrowings: directness not shown (no purified-to-purified binding), S9-independence not supported as worded (a correlative retinoic-acid time course; Cheng reports lower pS9 in the null brain), neuronal readout is SH-SY5Y with retinoic acid, no beta-specific constant for a non-lithium class read.",
   "GSK-3 shared-premise follow-up: blind verification of the harm-cell statements (Ma 2017, Kim 2009, Hashimoto 2003 abstract, lithium label record, Cheng 2020 Fig 7 legends, tau anaesthesia source) (legend-delegate, 2026-11-20): asked sonnet/high; read back in the census: claude-sonnet-5-5 x10 turns, effort high x10; 16 tool uses, 9,716 output tokens, 527,975 cache-read tokens, born 22,643, peak context 93,115; blind (triples and primary sources only); no repository writes (report persisted verbatim: gsk3_shared_premise_sci_20261120/VERIFIER_REPORT_HARM_CELL_AS_DELIVERED_20261120.md). Result: all statements supported; narrowings applied: Kim 2009 mutant is Gsk3a-/- with conditional Gsk3b (alpha germline null), single-deletion no-phenotype is an unpublished observation; Ma 2017 n = 3 brains, genetic knockdown in a subset of cells; label statements carry hedges (may, bipolar I monotherapy only, hypo- or hyperthyroidism); Cheng 2020 text names only Wwox-/- for the LiCl result; tau hypothermia/anaesthesia source at abstract level (Planel 2007), post-mortem delay unreachable.",
   "ADV-280 increment 1: blind second reading of facts, five records (legend-delegate, 2026-11-25): asked sonnet/high; read back in the census: claude-sonnet-5-5 x31 turns, effort high x31; 56 tool uses, 27,937 output tokens, 3,360,709 cache-read tokens, peak context 198,004; blind (copies of the held source files and questions only; no repository, no first-reader conclusion); report returned as text (file write refused to it), condensed in BLIND_REPORT_INC1_SCI_20261125.md. Result: facts agreed with the first reader on all five records; its extra observations (unfilled placeholder, abstract against figure, identical SEMs) went into the result file.",
-  "ADV-280 sentence-level second reading, ten records (legend-delegate, 2026-11-25): asked sonnet/high; read back in the census: claude-sonnet-5-5 x40 turns, effort high x40; 73 tool uses, 44,239 output tokens, 6,770,474 cache-read tokens, peak context 297,292; blind (copies of the held sources and the verbatim repository sentences; no first-reader conclusion); report returned as text, condensed in BLIND_SENTENCES_REPORT_ADV280_SCI_20261125.md. Result: MUST CHANGE on three sentences (two verified on the held files and graded strict, one kept loose), ADD on eight, STANDS on seven; the first reader's fact-level grading of strict 0 of 10 was thereby corrected to strict 2 of 10."
+  "ADV-280 sentence-level second reading, ten records (legend-delegate, 2026-11-25): asked sonnet/high; read back in the census: claude-sonnet-5-5 x40 turns, effort high x40; 73 tool uses, 44,239 output tokens, 6,770,474 cache-read tokens, peak context 297,292; blind (copies of the held sources and the verbatim repository sentences; no first-reader conclusion); report returned as text, condensed in BLIND_SENTENCES_REPORT_ADV280_SCI_20261125.md. Result: MUST CHANGE on three sentences (two verified on the held files and graded strict, one kept loose), ADD on eight, STANDS on seven; the first reader's fact-level grading of strict 0 of 10 was thereby corrected to strict 2 of 10.",
+  "ADV-348 points (c) to (f), external literature and LEGEND comparison (legend-delegate, 2026-11-29): asked sonnet/high; read back in the census: claude-sonnet-5-5 x35 turns, effort high x35; 66 tool uses, 43,884 output tokens, 5,661,753 cache-read tokens, peak context 313,513; the delegate never saw the report (not supplied). Safeguard event: its first PubMed search for point (c) was stopped by a safety classifier; recorded, not retried, not reworded, no replacement search by me (a gap, not a negative). Result: d1 supported only in neonatal-rat injury models at abstract level, d2 has no memantine test and opposite-direction primaries, Manning 2011 full text read (protective exposure did not raise apoptosis; a thalamic signal at twice the single loading dose), no glutamate or excitotoxic-death measurement in any Wwox model. Three of its findings re-checked by me at the source (Manning quotations and thalamus p, the label's 15/8 step, the Breton burst passages): all reproduce.",
+  "ADV-349 D1 and D2, primary-level checks of the oligodendrocyte-lineage claims (13 papers) and of the PV, GABA-reversal and activity-myelin claims (14 papers) (legend-delegate, 2026-11-29, one at a time): asked sonnet/high; read back in the census: D1 claude-sonnet-5-5 x50 turns, effort high x50, 63 tool uses, 48,228 output tokens, peak context 219,243; D2 claude-sonnet-5-5 x77, effort high x77, 86 tool uses, 57,267 output tokens, peak context 270,702; neither saw the reports (paraphrased claims only, dose lines filtered). Access: Wiley, Taylor and Francis, Springer, Elsevier and one J Neurosci page blocked (403, challenge or redirect), recorded, not retried; 9 of 27 papers without published full text. D2 disclosed one mistyped identifier resembling the barred PMID 42422765 in an ID-conversion call: API error, no content, nothing read or used. Re-checked by me at the abstract: Manning 2008 (uninjured arm sentence), Wang 2026 (Wnt alone no effect), Kamen 2024 (title, quote), Rao 2023 (5/37, aminoglycosides), Repudi 2021, Lipkin 2023, Bravo-Rossainz Baez 2026: all reproduce; D1 called the protective-doses sentence the final sentence of the Manning abstract (it is the penultimate): immaterial.",
+  "ADV-350 D3, primary-level check of five papers behind MDT_10 (26791223, 41364203, 35167164, 31514314, 31585093) (legend-delegate, 2026-11-29, one at a time): asked sonnet/high; read back in the census: claude-sonnet-5-5 x29 turns, effort high x29, 41 tool uses, 28,881 output tokens, peak context 117,402; did not see the report; barred from PMID 42422765 (no result it read named it; nothing about it was read or used from outside LEGEND's held notes). Access: full text (PMC HTML) for 26791223, 31514314, 31585093; abstract only for 41364203 (no PMC id) and 35167164 (publisher 403, recorded, not retried); Europe PMC XML 500 and empty PMC tool text recorded. Re-checked by me: 26791223 abstract and the saved text (8-week-old start of isolation, 16.2 and 27.5 percent MBP+ fibres, recomputed fractions); 41364203 abstract (no Src or Fyn named). Own work: held-record readings of 42397075 (re-read of the saved text) and 42422765 (held notes only, not opened), abstract receipts -03 for 38123002, 35964820, 26791223, 41364203 and a targeted receipt for 42397075. Found and disclosed an ADV-349 miss: the held 2026-11-20 GSK-3 reading note was not cited and several counter-papers were called unheld (erratum appended to RESULT_ADV349)."
  ],
  "WAVE_1_RESULT": {
   "WAVE": "ADV-280 (increments 1 and 2)",
@@ -2307,5 +2921,89 @@
    "kept 35883580 in the batch although the corrected consumer count is 1: it was read before HE's count arrived"
   ],
   "STOP_LOG": []
+ },
+ "SESSION_BINDING": {
+  "session_id": "ca07d999-eb72-4dd8-8c7d-245e88100e2d",
+  "name_at_binding": "sci_cellgemma_20261202",
+  "bound_at": "2026-12-02T02:34:16Z",
+  "authorised_by": "ADV host, operator standing mandate 2026-12-01 (ADV-362 CellGemma overlap, RP-056)",
+  "previous": {
+   "session_id": "5afcd121-58ed-4543-a7f9-6263f1663667",
+   "name_at_binding": "sci_pilotB_20261202",
+   "bound_at": "2026-12-02T02:11:42Z",
+   "authorised_by": "ADV host, operator standing mandate 2026-12-01 (pilot case B, ADV-361)",
+   "previous": {
+    "session_id": "c5f65bca-5d64-4372-8670-068e74cbd586",
+    "name_at_binding": "sci_mdt20_20261202",
+    "bound_at": "2026-12-02T01:25:03Z",
+    "authorised_by": "ADV host, operator standing mandate 2026-12-01 (ADV-360 successor)",
+    "previous": {
+     "session_id": "63415afb-d7a1-4a31-b916-1d22ff5da599",
+     "name_at_binding": "sci_mdt19_20261202",
+     "bound_at": "2026-12-02T00:57:19Z",
+     "authorised_by": "ADV host, operator standing mandate 2026-12-01 (ADV-359 successor)",
+     "previous": {
+      "session_id": "a530b4d9-3418-4061-bc72-4ea4e4f70607",
+      "name_at_binding": "sci_q230p_20261201",
+      "bound_at": "2026-12-01T18:59:55Z",
+      "authorised_by": "ADV host; operator 2026-12-01 ADV-358",
+      "previous": {
+       "session_id": "9d2348f4-e4dc-4a9e-9386-2fce925fa1e9",
+       "name_at_binding": "sci_pilotA_20261201",
+       "bound_at": "2026-12-01T18:46:12Z",
+       "authorised_by": "ADV host; operator 2026-12-01 pilot case A",
+       "previous": {
+        "session_id": "ab65c04d-f07e-4b48-8429-aefc423200ce",
+        "name_at_binding": "sci_mdt15_20261201",
+        "bound_at": "2026-12-01T17:32:07Z",
+        "authorised_by": "ADV host; operator 2026-12-01 MDT_15 processing",
+        "previous": {
+         "session_id": "bbe8566f-b55a-4e82-a08f-bba224fb2fc2",
+         "name_at_binding": "sci_mdt17_20261201",
+         "bound_at": "2026-12-01T14:53:47Z",
+         "authorised_by": "operator mandate 2026-12-01: MDT_17 priority; ADV registered ADV-355; previous SCI window released",
+         "previous": {
+          "session_id": "801eceec-60fc-4b87-817b-9f617aebb12d",
+          "name_at_binding": "sci_mdt16_20261201",
+          "bound_at": "2026-12-01T07:40:37Z",
+          "authorised_by": "operator mandate 2026-12-01: MDT_16 priority; ADV registered ADV-354; previous SCI window finished and exited",
+          "previous": {
+           "session_id": "0de3676c-36b2-4e42-859e-4376765beb22",
+           "name_at_binding": "sci_mdt14_20261130",
+           "bound_at": "2026-11-30T22:07:18Z",
+           "authorised_by": "operator mandate 2026-11-30: MDT_14 priority; ADV registered ADV-353; old window released (resumed fork 5549c701 wrote MANDATE_RELEASED)",
+           "previous": {
+            "session_id": "b9ec2871-877d-4c17-9ef2-99aab377e265",
+            "name_at_binding": "sci_mdt11_20261129",
+            "bound_at": "2026-11-29T21:45:09Z",
+            "authorised_by": "operator mandate 2026-11-29: MDT_11 priority; ADV registered ADV-351; old window released",
+            "previous": {
+             "session_id": "b2f62ba4-c91b-413a-b13e-3ad045c0f0bb",
+             "name_at_binding": "sci_memantine_20261129",
+             "bound_at": "2026-11-29T18:50:18Z",
+             "authorised_by": "ADV launched the successor from SCI checkpoint BO, 2026-11-29",
+             "previous": {
+              "session_id": "eba07919-1b3b-44bb-ab16-0991fce051ef",
+              "name_at_binding": "sci_mdt_20261129",
+              "bound_at": "2026-11-29T14:34:31Z",
+              "authorised_by": "ADV launched the successor from SCI checkpoint BM, 2026-11-29",
+              "previous": {
+               "session_id": "ef86fba9-7dfb-49f1-aaaf-30d872a831c2",
+               "name_at_binding": "SCI successor BL",
+               "bound_at": "2026-11-29T07:46:46Z",
+               "authorised_by": "disease-models/wwox/research/drug_repurposing/roadmap_current.md section 12 'Autonomous scientific leadership and urgency' (permanent operator instruction 2026-11-18: ADV launches successors, operator is a boost not a dependency) and the operator's message of 2026-11-29 resuming the lab with one active window; the predecessor 40d17158 is state done, cannot release"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
  }
 }

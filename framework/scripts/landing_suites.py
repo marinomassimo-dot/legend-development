@@ -46,6 +46,21 @@ RULES = [
     # #2370 (ADV-274): the queue also scans every `*_current.md` (a retracted PMID cited in the discovery ledger), not only the registries
     ("framework/scripts/test_batch_queue.py", lambda c: _any(c, "disease-models/*/registries/*", "disease-models/*_current.md")),
     ("framework/scripts/test_pathograph.py", lambda c: _any(c, "disease-models/*/registries/*", "disease-models/*/analysis/*")),
+    # 2026-11-28: BATCH_20261128_005 added a rat clause to a CLAIM 005 field; test_trace_claim_foundation stayed red on main for every later push (#2835 on), because no landing ran it.
+    # The suites below open the live claim or paper registry and assert on it, each under 4 s (timed 2026-11-28 on a loaded host, about 15 s together)
+    *[(suite, lambda c: _any(c, "disease-models/*/registries/claim_registry_current.md", "disease-models/*/registries/paper_registry_current.md"))
+      for suite in ("framework/scripts/test_trace_claim_foundation.py", "framework/scripts/test_growth_anchors.py", "framework/scripts/test_generate_semantic_graph.py",
+                    "framework/scripts/test_build_evidence_index.py", "framework/scripts/test_dependency_integrity.py", "framework/scripts/test_locator_count_crosscheck.py",
+                    "scripts/test_canonical_structure.py", "disease-models/wwox/analysis/scripts/test_dismech_independent_protocol.py")],
+    # #2811-#2826 (2026-11-28): BATCH_20261128_004 changed CLAIM 016 and the sealed DisMech sidecar stopped reproducing; the suite selected above passes on that tip (e8f112188),
+    # this one test does not. It alone, named in full so that a rename fails loudly (about 6 s). Its inputs are the two registries, the receipt ledger and the authored data files
+    ("disease-models/wwox/analysis/scripts/test_derive_dismech_sidecar.py SerialisationTests.test_committed_sidecar_reproduces_byte_for_byte",
+     lambda c: _any(c, "disease-models/*/registries/claim_registry_current.md", "disease-models/*/registries/paper_registry_current.md", "*fulltext_read_receipts.jsonl",
+                    "disease-models/*/analysis/data/dismech_*")),
+    # #2962-#2973 (2026-11-28, 17:34Z to 19:04Z): a manifest landed whose receipt did not name its producer; all twelve gate runs were red on this one suite
+    # and no landing ran it. It reads the live manifest folder and the receipt ledger (about 3 s)
+    ("framework/scripts/test_manifest_receipt_provenance.py",
+     lambda c: _any(c, "disease-models/*/research/deepdive_manifests/*", "*fulltext_read_receipts.jsonl", "framework/scripts/manifest_receipt_provenance.py")),
     # #1994, #2109: a receipt recorded and the two derived pages not regenerated
     ("framework/scripts/test_coverage_report.py", lambda c: _any(c, "*fulltext_read_receipts.jsonl", "*coverage_report*")),
     ("framework/scripts/test_reading_state.py", lambda c: _any(c, "*fulltext_read_receipts.jsonl", "*reading_state*")),

@@ -1,0 +1,6 @@
+rows 491 top60 60 top60 PP.Y positives 24
+['DVL2', 'ERBB4', 'FAM189B', 'TFAP2C', 'TP73', 'WBP2', 'TNK2', 'VOPP1', 'WBP1', 'SMAD3', 'AMOT', 'DVL1', 'SEC23IP', 'HNRNPUL1', 'RAPGEF2', 'DAZAP1', 'SPART', 'DGCR2', 'LITAF', 'CPSF6', 'SMARCC1', 'RPRD2', 'POLR2B', 'TMEM207']
+report-named positives NOT positive in top60 here: []
+report-named negatives that carry PP.Y here (any rank): []
+report-named negatives, rank in the list: {'TP53': 3, 'MDM2': 12, 'ATM': 13, 'ITCH': 20, 'TARDBP': 22, 'SMAD4': 38, 'BRCA1': 43, 'HSPA8': 46, 'HSPA1B': 47, 'PRKN': 58}
+top60 gene list not positives: ['TP53', 'FHIT', 'MAPK8', 'MDM2', 'ATM', 'HADHA', 'ITCH', 'HSD17B10', 'TARDBP', 'FARSA', 'ATAD3A', 'ATP2A1', 'CANX', 'CYFIP1', 'NUP133', 'LMNA', 'SMYD5', 'TIAF1', 'SMAD4', 'HYAL2', 'KIF2A', 'ADK', 'BRCA1', 'SF3A1', 'POLR2A', 'HSPA8', 'HSPA1B', 'TSG101', 'CPSF2', 'CPSF7', 'HDAC1', 'SFPQ', 'WDR33', 'PRKN', 'AFG3L2', 'PABPC1']

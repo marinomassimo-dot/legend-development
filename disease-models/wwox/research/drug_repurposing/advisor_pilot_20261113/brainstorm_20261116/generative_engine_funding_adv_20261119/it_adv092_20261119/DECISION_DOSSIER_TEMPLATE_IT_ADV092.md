@@ -26,6 +26,21 @@ Hypothesis level. Reference genotype class only. No dose, schedule or recommenda
 | L4 Transfer (to the reference genotype class and to the age that matters) | | | | |
 Evidence classes are the repository's, stated per link; `unknown` is a valid value and is printed as such. The weakest link is the one with the lowest class; ties are all marked.
 
+## 1a. Beyond the conventional indication (MDT block, on trial; ADV-344, 2026-11-29; removable: this one section)
+
+**NOT IN USE (2026-11-29): the five-case test met a removal condition fixed beforehand; do not fill this section. Result and deletion proposal: `mdt_phase1_he_20261129/TEST_RESULT_IT_20261129.md`.** MDT means mechanism-driven treatment beyond conventional clinical indications. It was on trial in a five-case comparison (portfolio RP-053); no other section depends on it. "Unknown", "none" and "not assessable" are complete answers: do not fill a line with a story.
+
+1. **Conventional use.** The licensed or usual indication and the mechanism given for it, one line.
+2. **What WWOX adds.** One class and one sentence with its source: `none` (nothing WWOX-specific), `generic` (the same reason would apply to many epilepsies or encephalopathies), `mechanism-driven` (an alteration documented or plausible in a WWOX system that the action opposes), `disease-selective` (the effect or the dependency differs between WWOX-deficient and comparator, measured). A mechanism-driven rationale need not be exclusive to WWOX. Familiarity with a drug is not evidence.
+3. **Target verdict and drug verdict, two lines.** Is the target causally relevant; does this agent reach and move it (state concentration, matrix, free or total, source and assumption). Either verdict can fail while the other stands.
+4. **The target's normal role** at the developmental stage that matters, and effects on other WWOX-related domains in both directions (help and harm), with the search strings, corpus and date.
+5. **Endpoint matched to the mechanism**, not only the indication's endpoint.
+6. **Still missing before a specialist could assess it**, one list.
+7. **Four separate lines, never merged:** scientific interest · evidence maturity · safety (field 2b) · Clinical Actionability (what a specialist could concretely discuss now; may be `none`).
+8. **Causal role, only where the hypothesis rests on one; one line per clinical domain** (seizure and motor apart): primary driver, amplifier, permissive, compensatory, downstream, concurrent independent, or `unresolved` (the default). Beside it the criteria that support it, each with a source or `not tested`: temporal precedence, necessity and sufficiency, anatomical dissociation, intervention, counterfactual, developmental stage, attribution to that phenotype.
+
+Guards: "no incremental rationale" and "parked again, with a stronger reason" are results. Two reports built on one paper are one source. Two speculative hypotheses that fit each other confirm neither. No regimen and no dose advice; research support for specialist evaluation, never a therapeutic recommendation.
+
 ## 2. What we know (three lines at most, each with its limit)
 
 ## 2a. Preferred intervention against its strongest rival

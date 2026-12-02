@@ -1,0 +1,37 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-8646415-01",
+ "event_at": "2026-11-29T19:31:30Z",
+ "analysis_at": "2026-11-29T19:30Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "8646415",
+  "doi": "10.1111/j.1476-5381.1996.tb15245.x"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "files/fulltext/PMID8646415_Frankiewicz1996_epmc_core.json",
+ "source_fingerprint": "e4f8f8019bfde51b5e884cb4a6a62ffaff6e470fffd44a7a5f535e66da93468b",
+ "workflow": "ADV-348 SCI cross-check of the external DisMech memantine report; context_policy QUESTION_DRIVEN; abstract from the Europe PMC REST core record (the full text is not machine-retrievable: see the result note, section Part 3)",
+ "evidence_basis": [
+  "Abstract only (Europe PMC REST core record, also read through the PubMed tool). PMC1909336 carries no machine-readable full text: the publisher disallows XML in PMC (NCBI efetch comment, 2026-11-29), Europe PMC fullTextXML returned HTTP 500, its PDF render and the DOI page returned HTTP 403 and a Cloudflare challenge; none was retried. Question: voltage dependence and unblock kinetics of memantine in the absence of Mg2+.",
+  "verbatim_locator [Abstract] \"Depolarizing steps from -70 mV to +50 mV in the continuous presence of memantine (10 microM) caused a rapid relief of blockade of NMDA-induced currents from 83.7 +/- 1.9% to 21.8 +/- 1.8% (n = 5).\"",
+  "verbatim_locator [Abstract] \"This relief was best fitted by a double exponential function (17.2 +/- 11.7 and 698 +/- 204 ms)\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/RESULT_ADV348_SCI_20261129.md"
+ ]
+}

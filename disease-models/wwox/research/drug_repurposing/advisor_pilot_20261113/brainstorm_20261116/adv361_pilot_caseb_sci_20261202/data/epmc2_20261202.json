@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-02T02:18:57.907349Z",
+ "queries": {
+  "X1_wwox_fastingtype_noseizure_window": {
+   "query": "(WWOX OR Wwox OR \"WW domain-containing oxidoreductase\" OR \"WW domain containing oxidoreductase\") AND ((fasting OR fasted OR \"caloric restriction\" OR \"calorie restriction\" OR \"dietary restriction\" OR \"food restriction\" OR \"time-restricted\" OR \"intermittent fasting\" OR \"glucose restriction\" OR \"2-deoxyglucose\") OR (ketogenic OR ketone OR ketones OR \"ketone body\" OR \"ketone bodies\" OR \"beta-hydroxybutyrate\" OR \"ketosis\" OR \"MCT diet\" OR \"modified Atkins\")) AND FIRST_PDATE:[2026-09-01 TO 2026-12-02]",
+   "hitCount": 3,
+   "n_listed": 3,
+   "hits": [
+    {
+     "id": "43004178",
+     "source": "MED",
+     "pmid": "43004178",
+     "pmcid": "PMC13746421",
+     "doi": "10.1186/s12711-026-01104-2",
+     "title": "Genetic and regulatory architecture of meat yield traits in commercial pig populations.",
+     "authorString": "Huang Y, Wang M, Zhou M, Xiao S, Zhang Z.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-11-09",
+     "journalTitle": "Genet Sel Evol",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y"
+    },
+    {
+     "id": "42929001",
+     "source": "MED",
+     "pmid": "42929001",
+     "pmcid": "PMC13696978",
+     "doi": "10.1002/cmdc.70548",
+     "title": "Natural Product-Induced Ferroptosis to Overcome Therapy Resistance in Aggressive Cancers.",
+     "authorString": "Antoniolli G.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-10-01",
+     "journalTitle": "ChemMedChem",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y"
+    },
+    {
+     "id": "42720877",
+     "source": "MED",
+     "pmid": "42720877",
+     "pmcid": "PMC13562175",
+     "doi": "10.1007/s11910-026-01514-1",
+     "title": "Genetic Diagnosis in Epilepsy: Implications for Clinical Management.",
+     "authorString": "Schatz KS, Lammert DB, Habela CW.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-09-10",
+     "journalTitle": "Curr Neurol Neurosci Rep",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y"
+    }
+   ]
+  },
+  "X2_wwox_dietther_window": {
+   "query": "(WWOX OR Wwox OR \"WW domain-containing oxidoreductase\" OR \"WW domain containing oxidoreductase\") AND (\"diet therapy\" OR \"dietary therapy\" OR \"ketogenic diet\" OR \"ketogenic therapy\" OR \"metabolic therapy\") AND FIRST_PDATE:[2026-09-01 TO 2026-12-02]",
+   "hitCount": 1,
+   "n_listed": 1,
+   "hits": [
+    {
+     "id": "42720877",
+     "source": "MED",
+     "pmid": "42720877",
+     "pmcid": "PMC13562175",
+     "doi": "10.1007/s11910-026-01514-1",
+     "title": "Genetic Diagnosis in Epilepsy: Implications for Clinical Management.",
+     "authorString": "Schatz KS, Lammert DB, Habela CW.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-09-10",
+     "journalTitle": "Curr Neurol Neurosci Rep",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y"
+    }
+   ]
+  },
+  "X3_ppr_wwox_window": {
+   "query": "(WWOX OR Wwox OR \"WW domain-containing oxidoreductase\" OR \"WW domain containing oxidoreductase\") AND SRC:PPR AND FIRST_PDATE:[2026-09-01 TO 2026-12-02]",
+   "hitCount": 2,
+   "n_listed": 2,
+   "hits": [
+    {
+     "id": "PPR1316475",
+     "source": "PPR",
+     "pmid": null,
+     "pmcid": null,
+     "doi": "10.21203/rs.3.rs-9950101/v1",
+     "title": "GWAS integrating maternal and child genetics reveals novel risk-modifying loci for fetal alcohol spectrum disorders (FASD)",
+     "authorString": "Carter R, Ruhela V, Lesseur C, Cilleros-Portet A, Jacobson SW, Jacobson JL, Meintjes E, Dodge N, Akkaya-Hocagil T, Hoyme HE, Cheng H, Chen J, Hao K, Deyssenroth MA, Tosto G.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-09-10",
+     "journalTitle": null,
+     "isOpenAccess": "N",
+     "inEPMC": "N"
+    },
+    {
+     "id": "PPR1380578",
+     "source": "PPR",
+     "pmid": null,
+     "pmcid": null,
+     "doi": "10.64898/2026.11.24.768193",
+     "title": "RecurSieve: A Python Package to Detect Subtle Gene Expression Differences Across Single-Cell RNA-seq Comparisons Using Iterative Machine Learning",
+     "authorString": "Mittal A, Chin G, Frankston C, BenAmeur L, Saunders AB, pavan k.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-11-27",
+     "journalTitle": null,
+     "isOpenAccess": "N",
+     "inEPMC": "N"
+    }
+   ]
+  },
+  "X4_ppr_wwox_fast_keto_window": {
+   "query": "(WWOX OR Wwox OR \"WW domain-containing oxidoreductase\" OR \"WW domain containing oxidoreductase\") AND ((fasting OR fasted OR \"caloric restriction\" OR \"calorie restriction\" OR \"dietary restriction\" OR \"food restriction\" OR \"time-restricted\" OR \"intermittent fasting\" OR \"glucose restriction\" OR \"2-deoxyglucose\") OR (ketogenic OR ketone OR ketones OR \"ketone body\" OR \"ketone bodies\" OR \"beta-hydroxybutyrate\" OR \"ketosis\" OR \"MCT diet\" OR \"modified Atkins\")) AND SRC:PPR",
+   "hitCount": 0,
+   "n_listed": 0,
+   "hits": []
+  },
+  "X5_wwox_fish_fly_window": {
+   "query": "(WWOX OR Wwox OR \"WW domain-containing oxidoreductase\" OR \"WW domain containing oxidoreductase\") AND (zebrafish OR drosophila OR \"C. elegans\" OR \"Danio\") AND (seizure* OR epilep* OR \"locomotor\" OR \"brain activity\") AND FIRST_PDATE:[2026-09-01 TO 2026-12-02]",
+   "hitCount": 1,
+   "n_listed": 1,
+   "hits": [
+    {
+     "id": "42909904",
+     "source": "MED",
+     "pmid": "42909904",
+     "pmcid": "PMC13684411",
+     "doi": "10.1093/braincomms/fcag385",
+     "title": "Alzheimer's disease risk gene &lt;i&gt;Wwox&lt;/i&gt; controls amyloid pathology through metabolic reprogramming.",
+     "authorString": "Lucas-Clarke HJ, Maddison DC, Amadio L, Buhl E, Regnault C, Peters OM, Hodge JJL, Smith GA.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-10-09",
+     "journalTitle": "Brain Commun",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y"
+    }
+   ]
+  },
+  "X6_wwox_mouse_seizure_window": {
+   "query": "(Wwox OR \"WWOX-deficient\" OR \"Wwox-null\") AND (mouse OR mice OR murine) AND (seizure* OR epilep* OR EEG OR electroenceph*) AND FIRST_PDATE:[2026-09-01 TO 2026-12-02]",
+   "hitCount": 4,
+   "n_listed": 4,
+   "hits": [
+    {
+     "id": "41135097",
+     "source": "MED",
+     "pmid": "41135097",
+     "pmcid": "PMC13653708",
+     "doi": "10.14336/ad.2025.0758",
+     "title": "Cellular Characterization and Neural Electrophysiology in Cerebral Organoid Models of Neurological Disorders.",
+     "authorString": "Zhou Q, Ma L, Guo B, Li P, Song Y.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-10-13",
+     "journalTitle": "Aging Dis",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y"
+    },
+    {
+     "id": "42942135",
+     "source": "MED",
+     "pmid": "42942135",
+     "pmcid": "PMC13705335",
+     "doi": "10.3390/ijms27209371",
+     "title": "MicroRNAs' Therapeutic Potential in Multiple Human Diseases.",
+     "authorString": "Zhang H, Cai Z.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-10-21",
+     "journalTitle": "Int J Mol Sci",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y"
+    },
+    {
+     "id": "42770556",
+     "source": "MED",
+     "pmid": "42770556",
+     "pmcid": "PMC13597084",
+     "doi": "10.7554/elife.101386",
+     "title": "PRMT1-SFPQ regulates intron retention to control matrix gene expression during craniofacial development.",
+     "authorString": "Lima JR, Ungvijanpunya N, Chen Q, Pham HQH, Rosen T, Park G, Vantankhah M, Yen S, Chai Y, Merrill AE, Liu Z, Chen JF, Yang Y, Peng W, Xu J.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-09-22",
+     "journalTitle": "Elife",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y"
+    },
+    {
+     "id": "42939870",
+     "source": "MED",
+     "pmid": "42939870",
+     "pmcid": "PMC13701765",
+     "doi": "10.3390/antiox15101296",
+     "title": "CDDO-EA Attenuates Acute Seizures and Suppresses Post-Status Epilepticus Epileptogenesis.",
+     "authorString": "Sheeni Y, Singh PK, Maurya S, Sandouka S, Shekh-Ahmad T.",
+     "pubYear": "2026",
+     "firstPublicationDate": "2026-10-07",
+     "journalTitle": "Antioxidants (Basel)",
+     "isOpenAccess": "Y",
+     "inEPMC": "Y"
+    }
+   ]
+  },
+  "X7_wwox_ketone_alltime": {
+   "query": "(WWOX OR Wwox OR \"WW domain-containing oxidoreductase\" OR \"WW domain containing oxidoreductase\") AND (ketogenic OR ketone OR ketones OR \"ketone body\" OR \"ketone bodies\" OR \"beta-hydroxybutyrate\" OR \"ketosis\" OR \"MCT diet\" OR \"modified Atkins\")",
+   "hitCount": 99,
+   "n_listed": 99,
+   "hits": [],
+   "note": "hit list not kept: instrument check, count only"
+  },
+  "X8_wwox_fast_alltime": {
+   "query": "(WWOX OR Wwox OR \"WW domain-containing oxidoreductase\" OR \"WW domain containing oxidoreductase\") AND (fasting OR fasted OR \"caloric restriction\" OR \"calorie restriction\" OR \"dietary restriction\" OR \"food restriction\" OR \"time-restricted\" OR \"intermittent fasting\" OR \"glucose restriction\" OR \"2-deoxyglucose\")",
+   "hitCount": 157,
+   "n_listed": 157,
+   "hits": [],
+   "note": "hit list not kept: instrument check, count only"
+  }
+ }
+}

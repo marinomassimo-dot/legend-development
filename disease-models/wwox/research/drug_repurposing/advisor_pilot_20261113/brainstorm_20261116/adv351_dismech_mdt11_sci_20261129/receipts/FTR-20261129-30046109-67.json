@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-30046109-67",
+ "event_at": "2026-11-29T22:10:00Z",
+ "analysis_at": "2026-11-29T22:10Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "30046109",
+  "doi": "10.1038/s41586-018-0360-3"
+ },
+ "prior_receipt": "FTR-20261113-30046109-66",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "not_read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMC6423962_PMID30046109_europepmc_fulltext_2026-11-13.xml",
+ "source_fingerprint": "b8ff6a406dd2246698f373701de84b99c632540ab77d43ff99d2f343668ddb85",
+ "workflow": "ADV-351 SCI check of the external DisMech report MDT_11; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "String search of the held text for teriflunomide (0 hits), statins and the named compounds; the statin sentence was read. No other coverage added.",
+  "verbatim_locator [Results] \"statin drugs and methyl β-cyclodextrin treatment depleted cholesterol levels comparably without enhancing oligodendrocyte formation\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv351_dismech_mdt11_sci_20261129/RESULT_ADV351_SCI_20261129.md"
+ ]
+}

@@ -1,0 +1,13 @@
+rule	class	ctrl_n	ctrl_total	ko_n	ko_total	odds_ratio_ko_vs_ctrl	wald_95_low	wald_95_high
+R1	oligodendrocyte	290	3182	56	2920	0.19	0.15	0.26
+R1	oligodendrocyte+COP_NFOL	433	3182	133	2920	0.30	0.25	0.37
+R1	OPC	165	3182	266	2920	1.83	1.50	2.24
+R1	endothelial	103	3182	168	2920	1.82	1.42	2.34
+R1	excitatory	666	3182	591	2920	0.96	0.85	1.09
+R1	astrocyte	283	3182	245	2920	0.94	0.78	1.12
+R2	oligodendrocyte	342	3182	58	2920	0.17	0.13	0.22
+R2	oligodendrocyte+COP_NFOL	426	3182	117	2920	0.27	0.22	0.33
+R2	OPC	55	3182	97	2920	1.95	1.40	2.73
+R2	endothelial	34	3182	56	2920	1.81	1.18	2.78
+R2	excitatory	1065	3182	1001	2920	1.04	0.93	1.15
+R2	astrocyte	276	3182	249	2920	0.98	0.82	1.17

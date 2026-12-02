@@ -1,0 +1,6 @@
+quantity	low_2.5	median	high_97.5	note
+Cntn1 excitatory	-0.312	-0.258	-0.183	nucleus resampling, 300 draws, descriptive
+Cntn1 OPC	-0.145	-0.042	0.071	nucleus resampling, 300 draws, descriptive
+Apoe excitatory	0.157	0.207	0.271	nucleus resampling, 300 draws, descriptive
+STEROL_REPORT19 mean rb astrocyte	-0.033	-0.015	0.000	nucleus resampling, 300 draws, descriptive
+STEROL_REPORT19 mean rb excitatory	-0.034	-0.026	-0.018	nucleus resampling, 300 draws, descriptive

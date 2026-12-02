@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261128_003
-last_batch_commit_date: 2026-11-28
+last_batch_commit_id: BATCH_20261129_001
+last_batch_commit_date: 2026-11-29
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
 target_wm_version: WM_v7.29
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, IT successor 28; one dated wording refinement of DL-MECH-170 after SCI found the held supplement). MINOR, WM_v7.29 preserved, no bump, no claim created, reversed or promoted: discovery ledger by fragment replacement; scope in state_history section 4
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, IT successor 45; portfolio row RP-052: residual lde-rat Iba1-at-PND-5 wording in CLAIM 005 and 014, after a blind reader on the composed text). MINOR, no version bump.
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -126,7 +126,7 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261128_BATCH_20261128_003
+last_lint_id: LINT_20261128_BATCH_20261128_010
 last_lint_date: 2026-11-28
 last_lint_result: WARN
 ```
@@ -164,8 +164,8 @@ and a mismatch is `BLOCK_SYSTEM` — reading history you cannot trust is worse t
 
 ```yaml
 fulltext_ledger_path: disease-models/wwox/registries/fulltext_read_receipts.jsonl
-fulltext_ledger_events: 3807
-fulltext_ledger_head: d6f63438f17522191ce1f95544550f2ad6158990a89dfd8f065bc4f70ad94d25
+fulltext_ledger_events: 4184
+fulltext_ledger_head: bd44cda89a95356cc1274ffceab36e0721d26c5cd04df4124d6774c5a99366b7
 ```
 
 Maintained automatically — `fulltext_receipts.py record` re-anchors after every append.
@@ -213,8 +213,8 @@ to make a suite green — the only way to move it is to have made the change you
 
 ```yaml
 growth_anchor_ledger: framework/state/growth_anchors.jsonl
-growth_anchor_events: 68
-growth_anchor_head: 04a0e9ad3d7a35849cd17f51b926ab3acbf269b828130695767fec3e35e8b5a6
+growth_anchor_events: 70
+growth_anchor_head: e7225f155ac7c0ea74a2e91988d7eda6dd202927734b2c2ae3182bd9d878208a
 ```
 
 ```bash
@@ -262,7 +262,7 @@ baseline below must equal the live count, never preserve historical padding.
 
 ```yaml
 unread_premise_baseline: 0
-unread_premise_measured_on: 2026-11-25
+unread_premise_measured_on: 2026-11-28
 ```
 
 **It is a ratchet, not a wall.** Blocking on the whole legacy backlog would only teach sessions

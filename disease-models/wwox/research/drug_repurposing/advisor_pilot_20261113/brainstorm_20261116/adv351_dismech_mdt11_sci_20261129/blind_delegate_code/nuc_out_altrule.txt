@@ -1,0 +1,154 @@
+duplicated or missing among genes of interest: []
+
+Q3 primary (cluster-based) rule
+class | ctrl n (%) | ko n (%) | ko/ctrl % ratio
+ExN           1638 ( 51.5%)   1491 ( 51.1%)  0.99
+InN            249 (  7.8%)    263 (  9.0%)  1.15
+Astro          533 ( 16.8%)    540 ( 18.5%)  1.10
+OPC            138 (  4.3%)    212 (  7.3%)  1.67
+COP_NFOL        90 (  2.8%)     49 (  1.7%)  0.59
+MOL            249 (  7.8%)     42 (  1.4%)  0.18
+Micro          180 (  5.7%)    186 (  6.4%)  1.13
+Vasc            68 (  2.1%)     99 (  3.4%)  1.59
+unassigned      22 (  0.7%)     26 (  0.9%)  1.29
+total 3182 2920
+
+Q3 secondary (per-nucleus) rule
+class | ctrl n (%) | ko n (%) | ko/ctrl % ratio
+ExN           1638 ( 51.5%)   1491 ( 51.1%)  0.99
+InN            249 (  7.8%)    263 (  9.0%)  1.15
+Astro          533 ( 16.8%)    540 ( 18.5%)  1.10
+OPC            138 (  4.3%)    212 (  7.3%)  1.67
+COP_NFOL        90 (  2.8%)     49 (  1.7%)  0.59
+MOL            249 (  7.8%)     42 (  1.4%)  0.18
+OL_unspecified    15 (  0.5%)     12 (  0.4%)  0.87
+Micro          180 (  5.7%)    186 (  6.4%)  1.13
+Vasc            68 (  2.1%)     99 (  3.4%)  1.59
+unassigned      22 (  0.7%)     26 (  0.9%)  1.29
+total 3182 2920
+agreement of the two rules over all nuclei: 1.000
+ExN primary n 3129 agree with per-nucleus 1.0
+Astro primary n 1073 agree with per-nucleus 1.0
+OPC primary n 350 agree with per-nucleus 1.0
+COP_NFOL primary n 139 agree with per-nucleus 1.0
+MOL primary n 291 agree with per-nucleus 1.0
+UMI per nucleus (median) ctrl/ko overall: 4770.0 4341.5
+  ExN         median UMI ctrl 6971 ko 6705
+  InN         median UMI ctrl 6563 ko 6420
+  Astro       median UMI ctrl 2524 ko 2617
+  OPC         median UMI ctrl 2492 ko 2402
+  COP_NFOL    median UMI ctrl 3138 ko 2546
+  MOL         median UMI ctrl 2963 ko 4889
+  Micro       median UMI ctrl 1140 ko 1256
+  Vasc        median UMI ctrl 1862 ko 2133
+  unassigned  median UMI ctrl 1778 ko 1083
+cluster x genotype counts for the cluster-level view:
+0:506/24 1:106/94 2:91/262 3:218/32 4:5/11 5:34/1 6:62/37 7:56/104 8:37/34 9:25/21 10:52/136 11:288/228 12:198/181 13:20/7 14:229/191 15:26/177 16:149/238 17:11/9 18:23/56 19:22/19 20:124/117 21:214/238 22:51/15 23:18/22 24:91/101 25:9/24 26:21/64 27:133/145 28:240/4 29:123/328
+
+=== Q4 Astro: n ctrl 533 ko 540; genes detected in any nucleus 20216, >5% 8623
+sterol genes detected >5%: 14 of 19; below: [('Mvd', 0.049), ('Mvk', 0.046), ('Tm7sf2', 0.04), ('Hsd17b7', 0.042), ('Ebp', 0.021)]
+per-gene RB (KO vs ctrl) and detection:
+  Hmgcr:+0.001(18%)  Hmgcs1:-0.059(18%)  Mvd:-0.013(5%)  Mvk:-0.003(5%)  Pmvk:+0.030(8%)  Idi1:-0.048(8%)  Fdft1:-0.024(19%)  Sqle:-0.041(12%)  Lss:-0.005(6%)  Cyp51:-0.029(12%)  Tm7sf2:-0.003(4%)  Msmo1:-0.097(32%)  Nsdhl:-0.039(12%)  Hsd17b7:-0.029(4%)  Ebp:+0.005(2%)  Sc5d:-0.018(10%)  Dhcr7:-0.023(6%)  Dhcr24:-0.030(6%)  Acat2:+0.015(6%)
+ (a) background = all non-sterol genes detected in >5% of class nuclei
+  sterol>5% only: n sterol 14, n bg 8609; sterol median RB -0.026 mean -0.026, n negative 11; bg median -0.0019 mean -0.0055; rank-biserial sterol vs bg -0.370; one-sided resampling p(mean<=obs) 0.061, p(median<=obs) 0.01435; bg frac RB<0 0.524
+  all 19 sterol (detected>0): n sterol 19, n bg 8609; sterol median RB -0.023 mean -0.022, n negative 15; bg median -0.0019 mean -0.0055; rank-biserial sterol vs bg -0.307; one-sided resampling p(mean<=obs) 0.08325, p(median<=obs) 0.01525; bg frac RB<0 0.524
+ (b) detection-fraction-matched (each sterol gene -> random one of its 40 nearest non-sterol genes by detection fraction, genes >=1% detected): n sterol 19, observed mean RB -0.022 median -0.023; matched-null mean -0.0021 sd 0.0072; p(mean<=obs) 0.0034; p(median<=obs) 0.00065
+     (b) restricted to sterol>5%: n 14, obs mean -0.026; null mean -0.0023; p 0.00695
+  pseudobulk log2(CP10k KO/ctrl) sterol: Hmgcr:-0.27  Hmgcs1:-0.32  Mvd:-0.09  Mvk:+0.02  Pmvk:+0.71  Idi1:-1.07  Fdft1:-0.23  Sqle:-0.50  Lss:-0.38  Cyp51:-0.50  Tm7sf2:-0.26  Msmo1:-0.55  Nsdhl:-0.26  Hsd17b7:-1.79  Ebp:+0.15  Sc5d:-0.12  Dhcr7:-0.62  Dhcr24:-0.33  Acat2:+0.98
+  median pseudobulk log2FC sterol -0.273; all genes>5% 0.069
+  median UMI/nucleus ctrl 2524 ko 2617; genes detected per nucleus median ctrl 1444 ko 1527
+  rank-biserial of total UMI (KO vs ctrl): -0.006
+
+=== Q4 ExN: n ctrl 1638 ko 1491; genes detected in any nucleus 23144, >5% 9564
+sterol genes detected >5%: 13 of 19; below: [('Mvd', 0.041), ('Mvk', 0.034), ('Idi1', 0.033), ('Tm7sf2', 0.046), ('Hsd17b7', 0.03), ('Ebp', 0.04)]
+per-gene RB (KO vs ctrl) and detection:
+  Hmgcr:-0.012(20%)  Hmgcs1:-0.018(15%)  Mvd:-0.011(4%)  Mvk:-0.003(3%)  Pmvk:-0.009(9%)  Idi1:-0.007(3%)  Fdft1:+0.011(19%)  Sqle:-0.016(9%)  Lss:+0.004(6%)  Cyp51:-0.014(13%)  Tm7sf2:+0.013(5%)  Msmo1:-0.058(13%)  Nsdhl:-0.043(5%)  Hsd17b7:-0.003(3%)  Ebp:-0.004(4%)  Sc5d:-0.004(13%)  Dhcr7:-0.002(7%)  Dhcr24:-0.031(6%)  Acat2:+0.009(8%)
+ (a) background = all non-sterol genes detected in >5% of class nuclei
+  sterol>5% only: n sterol 13, n bg 9551; sterol median RB -0.012 mean -0.014, n negative 10; bg median -0.0134 mean -0.0172; rank-biserial sterol vs bg +0.020; one-sided resampling p(mean<=obs) 0.5753, p(median<=obs) 0.5484; bg frac RB<0 0.650
+  all 19 sterol (detected>0): n sterol 19, n bg 9551; sterol median RB -0.007 mean -0.010, n negative 15; bg median -0.0134 mean -0.0172; rank-biserial sterol vs bg +0.089; one-sided resampling p(mean<=obs) 0.6891, p(median<=obs) 0.7455; bg frac RB<0 0.650
+ (b) detection-fraction-matched (each sterol gene -> random one of its 40 nearest non-sterol genes by detection fraction, genes >=1% detected): n sterol 19, observed mean RB -0.010 median -0.007; matched-null mean -0.0095 sd 0.0060; p(mean<=obs) 0.4393; p(median<=obs) 0.6119
+     (b) restricted to sterol>5%: n 13, obs mean -0.014; null mean -0.0122; p 0.415
+  pseudobulk log2(CP10k KO/ctrl) sterol: Hmgcr:+0.03  Hmgcs1:+0.07  Mvd:-0.51  Mvk:-0.09  Pmvk:-0.04  Idi1:+0.34  Fdft1:+0.18  Sqle:-0.19  Lss:+0.02  Cyp51:-0.23  Tm7sf2:+0.40  Msmo1:-0.74  Nsdhl:-1.27  Hsd17b7:-0.31  Ebp:+0.20  Sc5d:+0.07  Dhcr7:+0.08  Dhcr24:-0.76  Acat2:+0.40
+  median pseudobulk log2FC sterol 0.018; all genes>5% -0.036
+  median UMI/nucleus ctrl 6971 ko 6705; genes detected per nucleus median ctrl 2704 ko 2551
+  rank-biserial of total UMI (KO vs ctrl): -0.046
+
+=== Q5 Cntn1
+  detected >5% in ExN: n genes 9564; Cntn1 RB -0.237, detection 87.4%; rank (avg ties, 1=most decreased) 46.0; competition rank 46
+  detected >=1%: n genes 13733; Cntn1 RB -0.237, detection 87.4%; rank (avg ties, 1=most decreased) 46.0; competition rank 46
+  detected in any ExN nucleus: n genes 23144; Cntn1 RB -0.237, detection 87.4%; rank (avg ties, 1=most decreased) 46.0; competition rank 46
+  Cntn1 mean expression per class, control pool (CP10k mean | lognorm mean | % nuclei detected | n):
+   ExN           6.324 |  1.798 |  92.2% | n=1638
+   InN           5.320 |  1.593 |  86.7% | n=249
+   Astro         3.676 |  0.955 |  48.6% | n=533
+   OPC           8.534 |  1.839 |  79.7% | n=138
+   COP_NFOL      9.679 |  1.537 |  65.6% | n=90
+   MOL           2.615 |  0.749 |  41.4% | n=249
+   Micro         1.643 |  0.372 |  16.7% | n=180
+   Vasc          0.571 |  0.215 |  13.2% | n=68
+   unassigned    5.842 |  0.886 |  36.4% | n=22
+  Cntn1 in KO pool, same classes (CP10k mean):
+   ExN:4.758  InN:4.081  Astro:2.852  OPC:10.068  COP_NFOL:4.272  MOL:4.125  Micro:1.310  Vasc:0.907  unassigned:3.543
+
+=== Q6 excitatory nuclei: RB (KO vs ctrl), pseudobulk log2FC (CP10k), detection %
+  Nrg1    RB +0.239  log2FC +0.556  detection  79.9%
+  Nrg3    RB +0.333  log2FC +0.300  detection  99.0%
+  Nfasc   RB +0.235  log2FC +0.584  detection  75.8%
+  Ncam1   RB +0.153  log2FC +0.309  detection  92.8%
+  Bdnf    RB +0.050  log2FC +0.424  detection  20.8%
+  Lingo1  RB +0.098  log2FC +0.378  detection  55.8%
+  Apoe    RB +0.253  log2FC +0.950  detection  57.3%
+  Abca1   RB +0.034  log2FC +0.511  detection   7.7%
+  Ldlr    RB -0.003  log2FC -0.040  detection  10.4%
+  Srebf2  RB -0.104  log2FC -0.546  detection  27.7%
+  Cntn1   RB -0.237  log2FC -0.410  detection  87.4%
+  Astro nuclei for the same genes:
+  Nrg1    RB +0.174  log2FC +0.688  detection  54.1%
+  Nrg3    RB +0.227  log2FC +0.546  detection  65.7%
+  Nfasc   RB +0.100  log2FC +0.936  detection  32.3%
+  Ncam1   RB -0.089  log2FC -0.196  detection  80.0%
+  Bdnf    RB +0.043  log2FC +1.791  detection   6.4%
+  Lingo1  RB +0.051  log2FC +0.942  detection  17.4%
+  Apoe    RB +0.088  log2FC +0.354  detection  83.7%
+  Abca1   RB +0.071  log2FC +0.458  detection  31.7%
+  Ldlr    RB -0.010  log2FC -0.109  detection  19.4%
+  Srebf2  RB -0.101  log2FC -0.681  detection  22.0%
+
+=== Q8 composition-only expectation for sterol genes
+class composition ctrl%/ko%: {'ExN': (np.float64(51.7), np.float64(51.3)), 'InN': (np.float64(7.9), np.float64(9.0)), 'Astro': (np.float64(16.8), np.float64(18.6)), 'OPC': (np.float64(4.4), np.float64(7.3)), 'COP_NFOL': (np.float64(2.8), np.float64(1.7)), 'MOL': (np.float64(7.9), np.float64(1.4)), 'Micro': (np.float64(5.7), np.float64(6.4)), 'Vasc': (np.float64(2.1), np.float64(3.4)), 'unassigned': (np.float64(0.7), np.float64(0.9))}
+gene: composition-only log2 (CP10k nucleus-weighted) | (UMI-weighted) | observed pooled log2 (CP10k) | (UMI-weighted)
+  Hmgcr    -0.091 -0.053 | +0.021 +0.033
+  Hmgcs1   -0.215 -0.192 | -0.296 -0.340
+  Mvd      -0.252 -0.175 | -0.165 -0.305
+  Mvk      -0.194 -0.172 | +0.079 -0.033
+  Pmvk     +0.019 -0.016 | +0.148 +0.094
+  Idi1     -0.251 -0.200 | -0.524 -0.493
+  Fdft1    -0.071 -0.060 | +0.055 +0.055
+  Sqle     -0.084 -0.071 | -0.258 -0.430
+  Lss      -0.174 -0.105 | -0.391 -0.064
+  Cyp51    -0.135 -0.076 | -0.227 -0.169
+  Tm7sf2   +0.032 +0.045 | +0.011 +0.291
+  Msmo1    -0.103 -0.104 | -0.731 -0.573
+  Nsdhl    -0.200 -0.191 | -0.556 -0.962
+  Hsd17b7  -0.025 -0.047 | -0.344 -0.136
+  Ebp      -0.063 -0.060 | +0.199 +0.095
+  Sc5d     -0.006 -0.002 | -0.110 -0.110
+  Dhcr7    -0.065 -0.027 | -0.356 -0.199
+  Dhcr24   -0.131 -0.102 | -0.748 -0.788
+  Acat2    -0.079 -0.065 | +0.442 +0.276
+MEDIAN over 19 sterol genes: composition-only -0.091 (nucleus-wt) -0.071 (UMI-wt); observed pooled -0.227 -0.136
+number of sterol genes with composition-only log2<0: 17 / 18 (UMI-wt)
+ratio median composition-only / median observed pooled: 0.400 (nucleus-wt) 0.522 (UMI-wt)
+bootstrap (nuclei resampled within pool; ignores animal-level variance) 95% interval of composition-only median: nucleus-wt [-0.133, -0.057] UMI-wt [-0.098, -0.049]
+bulk scale (nucleus-wt): predicted median log2(TPM+1) diff from composition alone -0.090; observed hippo_S bulk median -0.781; fraction 0.115
+bulk scale (UMI-wt): predicted median log2(TPM+1) diff from composition alone -0.069; observed hippo_S bulk median -0.781; fraction 0.088
+share of pooled control sterol-gene signal (median over genes, nucleus-wt) by class:
+   ExN          37.4%
+   InN           4.4%
+   Astro        28.2%
+   OPC           3.8%
+   COP_NFOL      5.7%
+   MOL          13.7%
+   Micro         3.4%
+   Vasc          0.8%
+   unassigned    0.0%

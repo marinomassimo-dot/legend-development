@@ -1,0 +1,427 @@
+{
+ "n_residues": 414,
+ "sequence": "MAALRYAGLDDTDSEDELPPGWEERTTKDGWVYYANHTEEKTQWEHPKTGKRKRVAGDLPYGWEQETDENGQVFFVDHINKRTTYLDPRLAFTVDDNPTKPTTRQRYDGSTTAMEILQGRDFTGKVVVVTGANSGIGFETAKSFALHGAHVILACRNMARASEAVSRILEEWHKAKVEAMTLDLALLRSVQHFAEAFKAKNVPLHVLVCNAATFALPWSLTKDGLETTFQVNHLGHFYLVQLLQDVLCRSAPARVIVVSSESHRFTDINDSLGKLDFSRLSPTKNDYWAMLAYNRSKLCNILFSNELHRRLSPRGVTSNAVHPGNMMYSNIHRSWWVYTLLFTLARPFTKSMQQGAATTVYCAAVPELEGLGGMYFNNCCRCMPSPEAQSEETARTLWALSERLIQERLGSQSG",
+ "GID_388_407_seq": "AQSEETARTLWALSERLIQE",
+ "GID_388_407_rel": {
+  "A388": 0.013,
+  "Q389": 0.37,
+  "S390": 0.213,
+  "E391": 0.472,
+  "E392": 0.56,
+  "T393": 0.063,
+  "A394": 0.026,
+  "R395": 0.502,
+  "T396": 0.355,
+  "L397": 0.011,
+  "W398": 0.045,
+  "A399": 0.42,
+  "L400": 0.076,
+  "S401": 0.007,
+  "E402": 0.281,
+  "R403": 0.425,
+  "L404": 0.018,
+  "I405": 0.044,
+  "Q406": 0.603,
+  "E407": 0.37
+ },
+ "GID_388_407_mean_pLDDT": 97.8,
+ "GID_388_407_n_exposed_gt_0.25": 10,
+ "GID_388_407_n_residues": 20,
+ "GID_388_412_seq": "AQSEETARTLWALSERLIQERLGSQ",
+ "GID_388_412_rel": {
+  "A388": 0.013,
+  "Q389": 0.37,
+  "S390": 0.213,
+  "E391": 0.472,
+  "E392": 0.56,
+  "T393": 0.063,
+  "A394": 0.026,
+  "R395": 0.502,
+  "T396": 0.355,
+  "L397": 0.011,
+  "W398": 0.045,
+  "A399": 0.42,
+  "L400": 0.076,
+  "S401": 0.007,
+  "E402": 0.281,
+  "R403": 0.425,
+  "L404": 0.018,
+  "I405": 0.044,
+  "Q406": 0.603,
+  "E407": 0.37,
+  "R408": 0.226,
+  "L409": 0.252,
+  "G410": 0.378,
+  "S411": 0.497,
+  "Q412": 0.351
+ },
+ "GID_388_412_mean_pLDDT": 94.9,
+ "GID_388_412_n_exposed_gt_0.25": 14,
+ "GID_388_412_n_residues": 25,
+ "L296_320_seq": "SKLCNILFSNELHRRLSPRGVTSNA",
+ "L296_320_rel": {
+  "S296": 0.013,
+  "K297": 0.015,
+  "L298": 0.0,
+  "C299": 0.0,
+  "N300": 0.014,
+  "I301": 0.004,
+  "L302": 0.002,
+  "F303": 0.027,
+  "S304": 0.0,
+  "N305": 0.094,
+  "E306": 0.047,
+  "L307": 0.006,
+  "H308": 0.131,
+  "R309": 0.304,
+  "R310": 0.387,
+  "L311": 0.011,
+  "S312": 0.31,
+  "P313": 0.693,
+  "R314": 0.435,
+  "G315": 0.299,
+  "V316": 0.011,
+  "T317": 0.066,
+  "S318": 0.008,
+  "N319": 0.025,
+  "A320": 0.0
+ },
+ "L296_320_mean_pLDDT": 98.2,
+ "L296_320_n_exposed_gt_0.25": 6,
+ "L296_320_n_residues": 25,
+ "report_L234_248_seq": "LGHFYLVQLLQDVLC",
+ "report_L234_248_rel": {
+  "L234": 0.0,
+  "G235": 0.0,
+  "H236": 0.012,
+  "F237": 0.007,
+  "Y238": 0.075,
+  "L239": 0.0,
+  "V240": 0.006,
+  "Q241": 0.228,
+  "L242": 0.181,
+  "L243": 0.0,
+  "Q244": 0.165,
+  "D245": 0.323,
+  "V246": 0.04,
+  "L247": 0.0,
+  "C248": 0.182
+ },
+ "report_L234_248_mean_pLDDT": 98.7,
+ "report_L234_248_n_exposed_gt_0.25": 1,
+ "report_L234_248_n_residues": 15,
+ "L404_rel": 0.018,
+ "L311_rel": 0.011,
+ "dist_G137_any_atom_to_GID_388_407": 22.13,
+ "dist_G137_CA_to_GID_388_407": 22.13,
+ "dist_G137_any_atom_to_GID_388_412": 22.13,
+ "dist_G137_CA_to_GID_388_412": 22.13,
+ "dist_G137_any_atom_to_L296_320": 10.81,
+ "dist_G137_CA_to_L296_320": 11.23,
+ "dist_G137_any_atom_to_report_L234_248": 10.05,
+ "dist_G137_CA_to_report_L234_248": 10.05,
+ "dist_Q230_any_atom_to_GID_388_407": 7.93,
+ "dist_Q230_CA_to_GID_388_407": 8.29,
+ "dist_Q230_any_atom_to_GID_388_412": 6.54,
+ "dist_Q230_CA_to_GID_388_412": 8.29,
+ "dist_Q230_any_atom_to_L296_320": 6.54,
+ "dist_Q230_CA_to_L296_320": 7.57,
+ "dist_Q230_any_atom_to_report_L234_248": 2.78,
+ "dist_Q230_CA_to_report_L234_248": 3.99,
+ "residues_of_GID_388_407_within_8A_of_G137": [],
+ "residues_of_GID_388_412_within_8A_of_G137": [],
+ "residues_of_L296_320_within_8A_of_G137": [],
+ "residues_of_report_L234_248_within_8A_of_G137": [],
+ "residues_of_GID_388_407_within_8A_of_Q230": [
+  "I405"
+ ],
+ "residues_of_GID_388_412_within_8A_of_Q230": [
+  "I405",
+  "R408"
+ ],
+ "residues_of_L296_320_within_8A_of_Q230": [
+  "S296",
+  "N300"
+ ],
+ "residues_of_report_L234_248_within_8A_of_Q230": [
+  "L234",
+  "G235",
+  "H236",
+  "F237",
+  "Y238"
+ ],
+ "coupled_exposed_G137": {
+  "residues": [
+   "S134"
+  ],
+  "n": 1,
+  "sum_sasa_A2": 63.4,
+  "overlap_GID_388_407": [],
+  "overlap_L296_320": [],
+  "overlap_report_L234_248": []
+ },
+ "coupled_exposed_Q230": {
+  "residues": [
+   "R188",
+   "S219",
+   "L220",
+   "K222",
+   "G224"
+  ],
+  "n": 5,
+  "sum_sasa_A2": 448.5,
+  "overlap_GID_388_407": [],
+  "overlap_L296_320": [],
+  "overlap_report_L234_248": []
+ },
+ "total_SDR_110_414_sasa_A2_sampled": 13388.0,
+ "GID_388_407_sasa_A2": 1055.7,
+ "GID_388_412_sasa_A2": 1363.5,
+ "L296_320_sasa_A2": 595.0,
+ "report_L234_248_sasa_A2": 249.4,
+ "dist_GID388_407_to_loop131_137": 17.66,
+ "dist_GID388_407_to_WW2_57_90": 31.52,
+ "dist_GID388_407_to_Y293_K297": 6.8,
+ "dist_L404_to_Q230": 8.29,
+ "dist_L404_to_G137": 25.52,
+ "SDR_100_414_n": 315,
+ "SDR_n_rel_eq_0": 29,
+ "G137_rel": 0.0105,
+ "Q230_rel": 0.0,
+ "n_glycines": 25,
+ "gly_by_crowding_n_lt_4.5A_desc": [
+  [
+   "G372",
+   2.36,
+   18,
+   35
+  ],
+  [
+   "G137",
+   2.39,
+   14,
+   37
+  ],
+  [
+   "G148",
+   2.73,
+   14,
+   31
+  ],
+  [
+   "G355",
+   2.16,
+   13,
+   36
+  ],
+  [
+   "G235",
+   2.63,
+   12,
+   38
+  ],
+  [
+   "G324",
+   2.69,
+   6,
+   28
+  ]
+ ],
+ "G137_rank_by_atoms_lt_4.5A": 2,
+ "G137_virtual_CB_min_dist": 2.39,
+ "G137_rank_by_min_dist_asc": 3,
+ "LPxY_in_WWOX": [],
+ "window_Y287": "FSRLSPTKNDYWAMLAYNRS",
+ "PPxY_or_PY_strict": [],
+ "GID_5pos_scan_best_in_WWOX": {
+  "score_of_5": 3,
+  "n_positions": 7,
+  "positions": [
+   182,
+   243,
+   298,
+   303,
+   340,
+   361,
+   397
+  ]
+ },
+ "GID_5pos_scan_shuffle_best_dist": {
+  "2": 9,
+  "3": 791,
+  "4": 198,
+  "5": 2
+ },
+ "GID_scores_at_known_segments": {
+  "388_412": [
+   [
+    388,
+    0
+   ],
+   [
+    389,
+    1
+   ],
+   [
+    390,
+    1
+   ],
+   [
+    391,
+    0
+   ],
+   [
+    392,
+    0
+   ],
+   [
+    393,
+    2
+   ],
+   [
+    394,
+    1
+   ],
+   [
+    395,
+    0
+   ],
+   [
+    396,
+    1
+   ],
+   [
+    397,
+    3
+   ],
+   [
+    398,
+    0
+   ],
+   [
+    399,
+    1
+   ],
+   [
+    400,
+    2
+   ],
+   [
+    401,
+    1
+   ],
+   [
+    402,
+    2
+   ],
+   [
+    403,
+    0
+   ],
+   [
+    404,
+    1
+   ]
+  ],
+  "296_320": [
+   [
+    296,
+    0
+   ],
+   [
+    297,
+    1
+   ],
+   [
+    298,
+    3
+   ],
+   [
+    299,
+    0
+   ],
+   [
+    300,
+    1
+   ],
+   [
+    301,
+    0
+   ],
+   [
+    302,
+    1
+   ],
+   [
+    303,
+    3
+   ],
+   [
+    304,
+    2
+   ],
+   [
+    305,
+    0
+   ],
+   [
+    306,
+    0
+   ],
+   [
+    307,
+    2
+   ],
+   [
+    308,
+    1
+   ],
+   [
+    309,
+    0
+   ],
+   [
+    310,
+    0
+   ],
+   [
+    311,
+    1
+   ],
+   [
+    312,
+    1
+   ]
+  ],
+  "234_248": [
+   [
+    234,
+    1
+   ],
+   [
+    235,
+    2
+   ],
+   [
+    236,
+    2
+   ],
+   [
+    237,
+    1
+   ],
+   [
+    238,
+    1
+   ],
+   [
+    239,
+    2
+   ],
+   [
+    240,
+    1
+   ]
+  ]
+ }
+}

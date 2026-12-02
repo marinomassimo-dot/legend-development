@@ -1,0 +1,5 @@
+rule	set	n_genes	share_only_predicted_median_log2	observed_pooled_nuclei_median_log2	observed_hippo_S_bulk_median_log2	predicted_over_bulk
+R1	SREBP2_TARGETS	19	-0.116	-0.108	-0.807	0.14
+R1	SREBP1_LIPOGENIC	10	-0.022	-0.055	-0.537	0.04
+R2	SREBP2_TARGETS	19	-0.110	-0.108	-0.807	0.14
+R2	SREBP1_LIPOGENIC	10	-0.046	-0.055	-0.537	0.09

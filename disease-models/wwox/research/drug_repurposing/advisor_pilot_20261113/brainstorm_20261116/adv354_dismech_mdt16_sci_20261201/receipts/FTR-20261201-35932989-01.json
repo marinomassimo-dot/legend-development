@@ -1,0 +1,35 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-35932989-01",
+ "event_at": "2026-12-01T07:50:38Z",
+ "analysis_at": "2026-12-01T07:45Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "35932989",
+  "doi": "10.1016/j.nbd.2022.105835"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "PubMed record (get_article_metadata, 2026-12-01)",
+ "source_fingerprint": null,
+ "workflow": "ADV-354 SCI check of the external DisMech report MDT_16; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Abstract only, read through the PubMed tool; no file saved and no verbatim locator recorded. Question and use are in RESULT_ADV354."
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv354_dismech_mdt16_sci_20261201/RESULT_ADV354_SCI_20261201.md"
+ ]
+}

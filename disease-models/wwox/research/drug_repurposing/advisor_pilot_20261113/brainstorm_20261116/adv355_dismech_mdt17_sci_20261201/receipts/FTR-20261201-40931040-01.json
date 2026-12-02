@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-40931040-01",
+ "event_at": "2026-12-01T15:06:29Z",
+ "analysis_at": "2026-12-01T15:01Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "40931040",
+  "doi": "10.1038/s41401-025-01643-2"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "partial_fulltext_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "not_read",
+  "discussion": "read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID40931040_PMC12633600_efetch_2026-12-01.xml",
+ "source_fingerprint": "c7f3a3f45a4845c78e269815956f737b8f0489e5abc5b9626b3d31cbb14ebcfe",
+ "workflow": "ADV-355 SCI check of the external DisMech report MDT_17 (radiprodil and the GluN2B NAM class); context_policy QUESTION_DRIVEN; read by a legend-delegate (sonnet, effort high); every verbatim locator and every headline number re-found by SCI in the saved text before this receipt",
+ "evidence_basis": [
+  "GluN2A modulator MPX-004 only (no GluN2B compound tested); adult mouse prefrontal cortex; native NMDAR-EPSC fraction in PV and SST cells; n per arm.",
+  "verbatim_locator [Text] \"over 80% inhibition of both GluN1/2 A and GluN1/2 A/2B responses\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv355_dismech_mdt17_sci_20261201/RESULT_ADV355_SCI_20261201.md"
+ ]
+}

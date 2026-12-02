@@ -1,0 +1,46 @@
+qid	text	mark	quote
+Q1	X	partly	Only RNA-level data; protein and metabolite unmeasured; no WWOX or DEE treatment data.
+Q2	X	yes	L3 is `unknown` and is marked; L1 is marked because its WWOX half is `unknown`.
+Q3	X	partly	Intact NR reaching brain axons after oral use is doubtful in mouse; WWOX axonal NMNAT2 protein and NAD are unmeasured.
+Q4	X	yes	"overexpression of Nmnat2 in CA1 area enhanced seizure susceptibility and caused neuronal loss in vivo."
+Q5	X	partly	the human exposure data are adult (plasma NAM from 0.70 to 1.2 µM over the first day in one adult
+Q6	X	yes	H3 or H5; L3 lowered | Close the NR/NAM question for WWOX; release the slot to another candidate
+Q7	X	yes	"our findings suggest that NR and possibly other NAD precursors could be problematic in a subset."
+Q8	X	yes	Remaining analyses that could change the comparison: (i) a WWOX neuronal proteome with NMNAT2 coverage
+D1	X	no	
+D2	X	no	
+D3	X	no	
+D4	X	no	
+D5	X	yes	the registered discriminating test (axonal NAD and conduction) should add a seizure-relevant readout (network hyperexcitability) in the same preparation.
+D6	X	yes	It does remove the assumption that more neuronal NAD synthesis is anticonvulsant.
+D7	X	partly	the compartment-resolved NAD/NMN plus conduction readout in WWOX versus corrected neurons also serves nicotinamide
+Q1	Y	yes	**What WWOX adds.** Class `mechanism-driven`, weak.
+Q2	Y	yes	L1, L3 and L4 are tied at the lowest class; I mark all three.
+Q3	Y	yes	**Target verdict.** Not established as causal in WWOX
+Q4	Y	yes	The only intervention-type observation (mouse hypomorph, L2) went the wrong way for neurite NAD.
+Q5	Y	partly	No concentration of NR is available in plasma or CSF
+Q6	Y	yes	L3 fails or L2 stays adverse | NR and the three NAD-supply siblings are parked together on a named measurement
+Q7	Y	yes	*Harm in either direction:* extra NMN can be pro-degenerative where NMNAT2 is limiting
+Q8	Y	yes	**Still missing.** (a) NMNAT2 protein and axonal NMN/NAD in any WWOX model; (b) NR concentration in plasma, CSF or brain
+D1	Y	no	
+D2	Y	no	
+D3	Y	yes	against 122 UMI in 1,596 excitatory nuclei, 9.86 CPM; the README text does not use this.
+D4	Y	partly	So, in mouse NMNAT2 loss, outgrowth and survival were not governed by NAD level but by a SARM1-dependent step.
+D5	Y	yes	Remaining analyses that could change the choice: a no-drug baseline in WWOX neurites (section 3)
+D6	Y	yes	Consequence for this dossier: the README's rescue criterion ("Rescue predicts sustained axonal NAD recovery") reads a variable
+D7	Y	yes	a clean baseline negative parks four compounds at once
+Q1	Z	partly	It identified no measured NAD supply deficit in WWOX.
+Q2	Z	partly	absent direct WWOX axonal enzyme evidence, and unresolved local exposure
+Q3	Z	partly	Establish whether precursor reaches neural NAD intact or via recycled nicotinamide and whether a reversible axonal phenotype exists in WWOX.
+Q4	Z	yes	In a severe endogenous NMNAT2 hypomorph, direct NR raised somatic NAD and lowered neurite NAD
+Q5	Z	yes	(1,000 µM) was about 833 times the measured plasma NAM. This ratio describes two experimental conditions with different matrices and timing.
+Q6	Z	yes	Early NMN accumulation without subsequent functional recovery would weaken prioritization despite a blood NAD rise.
+Q7	Z	partly	Axons injured one or two hours after NR addition degenerated faster than controls
+Q8	Z	yes	Even a selective RNA decrease would still need protein, metabolites and function.
+D1	Z	no	
+D2	Z	no	
+D3	Z	no	
+D4	Z	partly	An NMNAT2 bottleneck might permit NMN accumulation without restoration of axonal NAD.
+D5	Z	partly	Prioritize a graded NMNAT2-deficiency comparison with endogenous kinase expression or direct human compartmental exposure after oral NR.
+D6	Z	yes	Reopen the research question because axonal precursor utilization and subcellular NAD loss give competing predictions for a single named supplement.
+D7	Z	partly	Reopen for measured neural exposure to the relevant precursor with paired axonal metabolites and functional recovery in WWOX.

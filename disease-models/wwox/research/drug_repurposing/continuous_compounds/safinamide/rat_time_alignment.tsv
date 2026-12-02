@@ -1,0 +1,10 @@
+rat_study_dose_mg_kg	time_after_parent_min	alignment	n	free_mean_uM	free_SD_uM	fu	inferred_total_uM
+5	40	veratridine-window	3	0.7	0.01	0.0327	21.407
+5	60	veratridine-window	3	0.44	0.06	0.0327	13.456
+5	80	follow-up	3	0.31	0.05	0.0327	9.480
+15	40	veratridine-window	3	1.89	0.76	0.0327	57.798
+15	60	veratridine-window	3	1.7	0.73	0.0327	51.988
+15	80	follow-up	3	1.37	1.14	0.0327	41.896
+30	40	veratridine-window	3	4.77	2.52	0.0327	145.872
+30	60	veratridine-window	3	3.04	0.86	0.0327	92.966
+30	80	follow-up	3	2.71	0.37	0.0327	82.875

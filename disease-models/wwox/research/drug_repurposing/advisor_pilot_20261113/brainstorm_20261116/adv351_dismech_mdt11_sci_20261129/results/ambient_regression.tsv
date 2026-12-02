@@ -1,0 +1,7 @@
+item	what	value1	value2	n_genes
+oligodendrocyte	slope of excitatory rank-biserial on (control mean in class minus control excitatory mean)	0.0087	0.048	9841
+OPC	slope of excitatory rank-biserial on (control mean in class minus control excitatory mean)	0.0328	0.136	9841
+Cntn1	control mean log1p(cp10k) excitatory vs oligodendrocyte	1.851	0.807	
+Cntn1	control mean log1p(cp10k) excitatory vs OPC	1.851	1.989	
+Wwox	control mean log1p(cp10k) excitatory vs oligodendrocyte	0.329	0.538	
+Wwox	control mean log1p(cp10k) excitatory vs OPC	0.329	0.701	

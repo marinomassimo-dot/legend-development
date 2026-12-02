@@ -1,0 +1,29 @@
+rule	set	n_genes	composition_only_predicted_median_log2	observed_pooled_nuclei_median_log2	observed_cortex_bulk_median_log2	observed_hippo_S_bulk_median_log2
+R1	STEROL_REPORT19	19	-0.107	-0.114	-0.457	-0.781
+R1	STEROL_CANON22	22	-0.099	-0.109	-0.460	-0.780
+R1	MYELIN	11	-1.206	-1.525	-0.989	-2.181
+R1	sterol19_share_in_class_excitatory	19	264 per 1e6 UMI		0.326 RNA fraction ctrl	
+R1	sterol19_share_in_class_dentate_granule	19	269 per 1e6 UMI		0.114 RNA fraction ctrl	
+R1	sterol19_share_in_class_inhibitory	19	240 per 1e6 UMI		0.117 RNA fraction ctrl	
+R1	sterol19_share_in_class_astrocyte	19	803 per 1e6 UMI		0.056 RNA fraction ctrl	
+R1	sterol19_share_in_class_OPC	19	358 per 1e6 UMI		0.028 RNA fraction ctrl	
+R1	sterol19_share_in_class_COP_NFOL	19	768 per 1e6 UMI		0.029 RNA fraction ctrl	
+R1	sterol19_share_in_class_oligodendrocyte	19	777 per 1e6 UMI		0.059 RNA fraction ctrl	
+R1	sterol19_share_in_class_microglia	19	289 per 1e6 UMI		0.029 RNA fraction ctrl	
+R1	sterol19_share_in_class_endothelial	19	297 per 1e6 UMI		0.026 RNA fraction ctrl	
+R1	sterol19_share_in_class_mural	19	433 per 1e6 UMI		0.024 RNA fraction ctrl	
+R1	sterol19_share_in_class_unassigned	19	276 per 1e6 UMI		0.192 RNA fraction ctrl	
+R2	STEROL_REPORT19	19	-0.105	-0.114	-0.457	-0.781
+R2	STEROL_CANON22	22	-0.103	-0.109	-0.460	-0.780
+R2	MYELIN	11	-1.246	-1.525	-0.989	-2.181
+R2	sterol19_share_in_class_excitatory	19	265 per 1e6 UMI		0.502 RNA fraction ctrl	
+R2	sterol19_share_in_class_dentate_granule	19	235 per 1e6 UMI		0.018 RNA fraction ctrl	
+R2	sterol19_share_in_class_inhibitory	19	219 per 1e6 UMI		0.052 RNA fraction ctrl	
+R2	sterol19_share_in_class_astrocyte	19	829 per 1e6 UMI		0.055 RNA fraction ctrl	
+R2	sterol19_share_in_class_OPC	19	329 per 1e6 UMI		0.007 RNA fraction ctrl	
+R2	sterol19_share_in_class_COP_NFOL	19	557 per 1e6 UMI		0.016 RNA fraction ctrl	
+R2	sterol19_share_in_class_oligodendrocyte	19	728 per 1e6 UMI		0.075 RNA fraction ctrl	
+R2	sterol19_share_in_class_microglia	19	304 per 1e6 UMI		0.016 RNA fraction ctrl	
+R2	sterol19_share_in_class_endothelial	19	236 per 1e6 UMI		0.004 RNA fraction ctrl	
+R2	sterol19_share_in_class_mural	19	0 per 1e6 UMI		0.000 RNA fraction ctrl	
+R2	sterol19_share_in_class_unassigned	19	319 per 1e6 UMI		0.254 RNA fraction ctrl	

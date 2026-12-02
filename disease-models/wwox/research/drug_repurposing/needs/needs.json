@@ -5709,7 +5709,7 @@
    "counter_evidence": [
     "Treats an effect (neuron-restricted rescue reduces gliosis); paediatric immunosuppression concerns; class-level only.",
     "Many anti-inflammatories failed in neurodegenerative disease (other-disease precedent, T4).",
-    "Opposite sign in the Wwox-mutant rat cortex (O4): glial cell density about half of wild type from PND 5; the authors of that paper state the contrast.",
+    "Opposite sign in the Wwox-mutant rat cortex (O4): GFAP-positive cell density about half of wild type from PND 5 and Iba1-positive cells fewer from PND 10 (no significant difference at PND 5); the authors of that paper state an apparent contrast, noting that different regions were examined.",
     "No reactive-astrocyte programme and no microglia in the WWOX-deficient human organoid (O7); canonical reactive and cytokine transcripts are not among the thresholded rows of the P47T mouse (O8, absence is not a measurement).",
     "Glial direction is context-dependent in the abstracts read (abstract-level, NOT WWOX EVIDENCE): neuronal STAT3 deletion reduced glial activation and damage in neonatal hypoxia-ischaemia (PMID 26669927) and astrocyte uncoupling preceded seizures in a temporal-lobe-epilepsy model (PMID 25765328), so glial change can be upstream of seizures and a glial lever is not simply 'less gliosis'; the commonly stated protective role of reactive astrocytes was NOT verified here.",
     "The null-hippocampus Tnf-a increase is not significant (Fig 4E); only Il6 is, although the authors' abstract and Discussion state that both cytokines are increased. Any proposal whose seed is the null-hippocampus TNF transcript (S085) rests on a non-significant observation; the P47T cerebellum TNF (n 6, p below 0.05) is a separate observation."

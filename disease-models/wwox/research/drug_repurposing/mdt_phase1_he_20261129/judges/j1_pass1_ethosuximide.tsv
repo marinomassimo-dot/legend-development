@@ -1,0 +1,31 @@
+qid	text	mark	quote
+Q1	X	yes	**What WWOX adds.** `generic`.
+Q2	X	yes	L1 and L4 are tied for lowest class and are both marked.
+Q3	X	yes	Target: not shown causally relevant; transcripts disagree and measure mRNA only (below). Drug: reaches a total concentration
+Q4	X	yes	Strongest rival explanation for ethosuximide's pattern: a young-age effect plus a floor in wild type
+Q5	X	yes	INFERENCE: the in vitro WNT-marker exposure (700 µM), the label total-plasma ceiling (about 708 µM) and the recombinant IC50
+Q6	X	yes	Ethosuximide leaves first in vivo arm order; stays only as positive control for specificity
+Q7	X	yes	Cav3.1 knockdown shifts early cortical fate
+Q8	X	yes	Still missing.** (a) any ethosuximide concentration in a Wwox-null pup, any matrix
+D1	X	partly	A second, developmental hypothesis (more cortical neurons through WNT/cell-cycle signalling) is a separate lead
+D2	X	partly	A second, developmental hypothesis (more cortical neurons through WNT/cell-cycle signalling) is a separate lead
+D3	X	no	
+D4	X	partly	so exposure cannot separate a WNT-marker route from a channel route
+D5	X	yes	Remaining analyses likely to matter: a pup brain-level measurement (one experiment), then the shared native-current assay.
+D6	X	partly	the earlier ADV-158 line "three hits, none on a developing brain" did not use "prenatal".
+D7	X	yes	The P13 to P17 cortical electrophysiology preparation (Breton) would serve the CaV3 reference candidate
+Q1	Y	yes	Transfer to human WOREE: untested; one experiment, one laboratory, symptomatic class at best.
+Q2	Y	partly	no T-type current measured in any Wwox system
+Q3	Y	yes	target expression is not drug selectivity or exposure
+Q4	Y	yes	Whether the contrast is a floor effect, a baseline effect or a real null-specific effect is not distinguished by these data.
+Q5	Y	yes	Culture medium, free brain exposure and human total plasma are different measurements.
+Q6	Y	yes	Adequate CaV3 engagement with unchanged initiation, maintenance and spread
+Q7	Y	yes	T-type blockers reduce progenitor viability in vitro (research compounds, rat, Cav3.1-dependent), significance unknown.
+Q8	Y	yes	PUP EXPOSURE IS UNKNOWN: no juvenile exposure of any kind was found by the routes read
+D1	Y	yes	Keep a developmental hypothesis for a direct perturbation test.
+D2	Y	partly	Our inference is that restoring cell-cycle exit in the appropriate progenitor state could increase neuronal yield.
+D3	Y	yes	We independently read the pyramidal-cell firing curves in the original Supplementary Fig. S4A.
+D4	Y	yes	Suppressing rebound could reduce synchrony even if the same intervention increases tonic spiking.
+D5	Y	yes	prioritize one functional comparison of spontaneous cortical initiation and late maintenance.
+D6	Y	yes	Lower the priority of acute induction of a four-gene cell-cycle panel as a general neural mechanism of ethosuximide
+D7	Y	yes	the missing observation is ONE same-animal phospho-substrate panel (Wwox-null vs +/+, P14 and P20, lithium and ethosuximide arms)

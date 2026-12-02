@@ -1,0 +1,61 @@
+qid	text	mark	quote
+Q1	W	partly	Oliver et al. Table 2: 2/13 have OXC in their trialled-medication list; neither has the drug underlined as current.
+Q2	W	partly	Cellular free exposure, current-component amplitudes and the state dependence of native channels are unresolved.
+Q3	W	partly	Bulk abundance gives no evidence for a conserved excess of this transcript, and cannot determine channel current or circuit localization.
+Q4	W	partly	Persistence of a genotype-specific effect across mixtures would weaken a stereoselective explanation.
+Q5	W	partly	Adult mean CSF S and R are roughly 28 and 7.9 μM (254.28 g/mol). Cellular free exposure
+Q6	W	yes	A lower burst count accompanied by deterioration of inhibitory recruitment weakens the hypothesized circuit benefit.
+Q7	W	partly	Verify whether inhibitory neurons lose rebound recruitment as well; that would alter the sign of the circuit inference.
+Q8	W	yes	Establish attainable concentrations and pediatric applicability before trial prioritization.
+D1	W	no	
+D2	W	no	
+D3	W	no	
+D4	W	partly	If a mixture effect on rebound persists after matching sodium-dependent repetitive firing and disappears on isolating the Cav3.2-dependent component
+D5	W	partly	New hypothesis: compare low-threshold rebound after standardized hyperpolarization with sustained spike trains separately.
+D6	W	no	
+D7	W	partly	Reopen for a selective effect on pathological bursts at measured attainable exposure with preserved evoked inhibition
+Q1	X	yes	The reason (damp recurrent excitation) applies to many epilepsies; no held source shows a WWOX-specific alteration that Nav blockade opposes.
+Q2	X	yes	Weakest link by the repository's classes: L2 (unknown, nothing run)
+Q3	X	yes	**Two verdicts.** Target: not established, neither supported nor excluded.
+Q4	X	yes	Strongest rival explanation for any positive result: non-selective suppression of firing that would appear in a wild-type control preparation
+Q5	X	yes	Adult mean CSF S 28.25 µM is about 66 times the 0.43 µM constant and 0.45 times the 62.61 µM constant
+Q6	X	yes	Nav-sensitive firing is not what sustains bursts in this preparation; supports N-03 as a measurement rather than an assessment
+Q7	X	yes	Harm: possible loss of interneuron spiking, hyponatremia, seizure aggravation (section 2b).
+Q8	X	yes	**Still missing.** (a) Nav and Cav3.2 current or availability in WWOX-deficient neurons; (b) free MHD in infant brain
+D1	X	no	
+D2	X	no	
+D3	X	yes	Held channel table not used in exposure.md (channel_screen.tsv, log2(1+expression), KO minus WT
+D4	X	partly	so the S-dominant mixture may behave more like a slow-inactivation enhancer; INFERENCE, untested for the mixture.
+D5	X	partly	Sharing adds a wild-type and a reference-sodium-blocker arm, and an age arm.
+D6	X	partly	names its own revival trigger as "a Nav dependence measured in a WWOX model", so it is an assessment, not a measurement.
+D7	X	partly	No held source applies a Nav or T-type blocker to any WWOX preparation
+Q1	Y	partly	The repository's own class verdict is against a causal Nav route.
+Q2	Y	yes	Ties on the lowest class (unknown): L2 and L3 are both marked.
+Q3	Y	partly	whether this reaches a Nav or Cav3.2 effect in a WWOX preparation, or any pediatric brain, is not measured.
+Q4	Y	yes	N-03: "the target is not causally downstream of WWOX".
+Q5	Y	yes	Adult CSF S-licarbazepine, 28 µM, is about 3.5 times below that lowest reported significant concentration (ratio computed here).
+Q6	Y	yes	D-a: park confirmed with a named reason | stop OXC probe; keep class comparators
+Q7	Y	partly	or burst fall only with loss of interneuron fidelity
+Q8	Y	yes	After the best outcome, L4 (transfer to the 0 to 4 year human brain) and the exposure bridge stay open.
+D1	Y	no	
+D2	Y	no	
+D3	Y	yes	The two OXC columns (6 and 9, row "Epilepsy syndrome") are both EIMFS
+D4	Y	no	
+D5	Y	yes	(D-b) whether S-licarbazepine is placed ahead of OXC in a shared first arm.
+D6	Y	no	
+D7	Y	yes	whether the spontaneous bursts of the S-KO cortical slice depend on sodium-channel availability at all
+Q1	Z	partly	that is design convenience, not efficacy.
+Q2	Z	yes	Weakest: L2 (unknown) and L4 (unknown); L3 is a tie held at inference.
+Q3	Z	partly	Engagement of a channel in WWOX tissue or at infant age: not measured.
+Q4	Z	yes	The only WWOX network fact is that bursts depend on other mechanisms.
+Q5	Z	yes	R's high-affinity constant (6.54 uM) sits near CSF R (7.9 uM), S's (0.43 uM) is far below CSF S; component amplitudes unknown.
+Q6	Z	yes	OXC removed from sodium-state questions; "parked" becomes closed for WWOX bursts, revival only by a cohort signal
+Q7	Z	partly	H5 Non-selective excitability loss: inhibition falls with excitation; no circuit benefit
+Q8	Z	yes	bridging to free brain interstitial exposure at infant age; collection of seizure-type-resolved cohort responses
+D1	Z	no	
+D2	Z	no	
+D3	Z	yes	in Oliver 2023 Table 2 both columns listing OXC (columns 6 and 9) carry the syndrome label EIMFS
+D4	Z	partly	INFERENCE: OXC use in these two children follows the syndrome (focal migrating seizures), so the listing is confounded by indication
+D5	Z	yes	next experiment unchanged in design with one precursor added (Nav dependence of WWOX bursts
+D6	Z	yes	Corrections to carry: the README clause "previously used in WWOX-DEE" should add that both listings are EIMFS columns
+D7	Z	yes	If bursts are Nav-independent, every sodium-state arm (OXC, relutrigine, lacosamide) falls together.

@@ -1,0 +1,17 @@
+contrast	value	unit
+hd_age_difference	2.53	days
+hd_relative_age_difference	1.74	percent
+tdp_age_difference	-3.00	days
+tdp_relative_age_difference	-8.33	percent
+sod_age_difference	-5.00	days
+sod_relative_age_difference	-3.14	percent
+tdp_mass_specific_capacity_if_marker_equals_mass	3.33	fold_of_vehicle
+sod_mass_specific_capacity_if_marker_equals_mass	2.00	fold_of_vehicle
+adult_reference_total_cmax	20.69	nmol_per_L
+nominal_cortical_bath_to_adult_reference_total_cmax	48.32	fold
+adult_test_total_cmax	22.02	nmol_per_L
+nominal_cortical_bath_to_adult_test_total_cmax	45.40	fold
+hd_exposed_from_flow	17	participants
+hd_completion_of_recruited	66.67	percent
+hd_completion_of_exposed	70.59	percent
+hd_completion_of_trial_population	75.00	percent

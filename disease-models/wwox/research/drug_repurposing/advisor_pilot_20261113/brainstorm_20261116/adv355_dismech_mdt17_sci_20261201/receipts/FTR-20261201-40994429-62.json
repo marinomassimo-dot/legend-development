@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-40994429-62",
+ "event_at": "2026-12-01T15:06:29Z",
+ "analysis_at": "2026-12-01T15:01Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "40994429",
+  "doi": "10.1093/brain/awaf355"
+ },
+ "prior_receipt": "FTR-20261128-40994429-01",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "partial_fulltext_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "read",
+  "discussion": "read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID40994429_ADV272_PMC12677382_pmcpage_20261125.html",
+ "source_fingerprint": "fe222c29bca4433c1057978216ff44fba621d46cf50b16c9f4cea0d29f11e52a",
+ "workflow": "ADV-355 SCI check of the external DisMech report MDT_17 (radiprodil and the GluN2B NAM class); context_policy QUESTION_DRIVEN; read by SCI",
+ "evidence_basis": [
+  "Targeted re-read of Table 1 (IC50, Hill slope, maximum inhibition, number of oocytes), the triheteromer and kinetics paragraphs and the Discussion on interneurons.",
+  "verbatim_locator [Text] \"the potency and extent of inhibition are reduced in triheteromeric assemblies compared with diheteromeric NMDARs that contain two copies of GluN2B.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv355_dismech_mdt17_sci_20261201/RESULT_ADV355_SCI_20261201.md"
+ ]
+}

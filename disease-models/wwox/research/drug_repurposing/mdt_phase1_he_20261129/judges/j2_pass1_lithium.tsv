@@ -1,0 +1,46 @@
+qid	text	mark	quote
+Q1	X	yes	A WWOX-specific disease-modifying rationale is not supported by the primary data.
+Q2	X	partly	The causal attribution to GSK3beta rests on lithium alone
+Q3	X	partly	Whether lithium moves GSK3beta Ser9 phosphorylation or kinase activity in a Wwox-null brain
+Q4	X	yes	SPECIFICITY FAILED: lithium suppressed the provoked seizure in all three genotypes, wild type included
+Q5	X	partly	Not in doubt for the class; WWOX-DEE exposure UNKNOWN.
+Q6	X	partly	the NX1 step (a drug-by-genotype test with a same-day control) stays the one decisive step.
+Q7	X	yes	beta-catenin stabilisation by lithium would push an axis that is already raised in WWOX-loss organoids
+Q8	X	yes	Whether lithium does anything in a Wwox-deficient system that it does not do in a wild-type one
+D1	X	no	
+D2	X	no	
+D3	X	yes	Cheng 2020 Fig 7c prints pSer9-GSK3B/actin ratios (one representative blot, no statistics, lower in Wwox-null in three regions
+D4	X	partly	Direction conflict (INFERENZA): beta-catenin stabilisation by lithium would push an axis that is already raised
+D5	X	yes	A GSK3 route (lithium direct comparator, tideglusib as pathway tool) conditional comparison, research priority above the others
+D6	X	yes	Read the original sentence as 'no substrate-level phospho datum'.
+D7	X	yes	the missing observation is ONE same-animal phospho-substrate panel (Wwox-null vs +/+, P14 and P20, lithium and ethosuximide arms)
+Q1	Y	yes	**What WWOX adds.** `mechanism-driven`, weak.
+Q2	Y	yes	Ties: L1b and L3 are both marked; L1b is lower (no datum at all).
+Q3	Y	yes	**Target verdict / drug verdict.** Target: GSK3 as cause of the null's seizure hypersusceptibility is unproven
+Q4	Y	yes	a general anticonvulsant property of lithium (same proportional effect in all genotypes, ratio 1; held reading stands)
+Q5	Y	yes	any ratio between these numbers would assume equal matrix and equal exposure and is not computed.
+Q6	Y	yes	Park lithium as a WWOX-specific lead; keep only as a symptomatic comparator
+Q7	Y	yes	so GSK3 inhibition could push the wrong way (inference).
+Q8	Y	yes	**Still missing before a specialist could assess it.** (a) Lithium level in pup brain and blood at the time of challenge
+D1	Y	yes	a possible cerebellar and myelin benefit, untested here.
+D2	Y	yes	a possible cerebellar and myelin benefit, untested here.
+D3	Y	yes	Wwox-null cerebellum shows "fusion of vermian lobules VI and VII" (CHENG, Results)
+D4	Y	yes	a genotype-different exposure (null pups are "severely dwarfism[ed] and survived for less than a month", CHENG, which may change lithium handling
+D5	Y	yes	so the first study is a measurement study, not an interaction study.
+D6	Y	no	
+D7	Y	partly	Exposure is the missing measurement for every link: no lithium level in any WWOX preparation
+Q1	Z	yes	lithium is general, ethosuximide's selectivity is open.
+Q2	Z	yes	L1 and L4 are tied at class `unknown` and both are marked.
+Q3	Z	partly	Whether lithium reaches the brain of a Wwox-null pup and changes GSK3 activity at the time of the seizure test is not measured.
+Q4	Z	yes	ADV-067: "Cheng's own panel cannot separate protection from a regimen artefact" (there is no lithium-alone arm)
+Q5	Z	partly	a lithium concentration in brain or plasma is measured at the time of the provoked seizure, matrix stated, species and age stated
+Q6	Z	yes	D1: lithium is reduced to a symptomatic comparator; D2 is dropped
+Q7	Z	yes	"Thus, lithium salts even in low doses can be highly toxic for the developing organism."
+Q8	Z	yes	A lithium-alone, vehicle-controlled series in wild-type P7-P28 brain with per-animal phospho-over-total
+D1	Z	no	
+D2	Z	no	
+D3	Z	yes	The tideglusib entry already asks for "time-resolved α/β activity", so the alpha/beta distinction exists in the programme for tideglusib
+D4	Z	yes	the seizure effect of lithium could run through either paralog.
+D5	Z	yes	the decision-bearing pilot is the attribution experiment above, not the interaction.
+D6	Z	yes	(2) the card's mechanism line should state that the one blot reads the beta paralog only
+D7	Z	no	

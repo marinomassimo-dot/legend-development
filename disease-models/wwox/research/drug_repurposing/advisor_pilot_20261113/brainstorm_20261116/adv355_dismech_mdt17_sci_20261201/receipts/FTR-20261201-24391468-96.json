@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261201-24391468-96",
+ "event_at": "2026-12-01T15:06:29Z",
+ "analysis_at": "2026-12-01T15:01Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "24391468",
+  "doi": "10.1371/journal.pbio.1001743"
+ },
+ "prior_receipt": "FTR-20261107-24391468-95",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "not_read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID24391468_PMC3876980_pmcpage_2026-12-01.html",
+ "source_fingerprint": "8ef52e3acd978c00771902f2faa23374ff6ef631930dc74abac9a7953e77e320",
+ "workflow": "ADV-355 SCI check of the external DisMech report MDT_17 (radiprodil and the GluN2B NAM class); context_policy QUESTION_DRIVEN; read by SCI",
+ "evidence_basis": [
+  "Targeted read: rat dorsal root ganglion and OPC cocultures, MK-801 block with and without neuregulin, subunits found in the cocultures, adult-rat remyelination lesion; no GluN2B-selective agent used.",
+  "verbatim_locator [Text] \"In NRG+MK-801, myelination was reduced to only 25% of the level seen in control conditions in the absence of NRG\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv355_dismech_mdt17_sci_20261201/RESULT_ADV355_SCI_20261201.md"
+ ]
+}

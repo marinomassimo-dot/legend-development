@@ -1,0 +1,39 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-19261873-01",
+ "event_at": "2026-11-29T19:27:40Z",
+ "analysis_at": "2026-11-29T19:25Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "19261873",
+  "doi": "10.1523/JNEUROSCI.3703-08.2009"
+ },
+ "prior_receipt": "FTR-20261118-19261873-01",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "partial_fulltext_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "read",
+  "discussion": "read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_remote",
+ "source_locator": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2679254.1/PMC2679254.1.xml",
+ "source_fingerprint": "d9d720cf7065b7ee77ac75e92d53b17f65a240c6ec35dccc719ab6c49371b587",
+ "workflow": "ADV-348 SCI cross-check of the external DisMech memantine report; context_policy QUESTION_DRIVEN; open-access copy from the PMC open-data bucket, read directly by the Scientist",
+ "evidence_basis": [
+  "coverage_map: the whole main text was read (the earlier receipt covered abstract, results and a table only). The supplement (equivalent Mg2+ values, the voltage-dependence model and the supplemental IC50 table at -26 mV) and the figure panels were not read. Question: does the voltage dependence of memantine block survive 1 mM Mg2+, by subunit.",
+  "verbatim_locator [Results] \"memantine concentration-inhibition curves were right-shifted by factors of 16.8 (NR1/2A), 18.2 (NR1/2B), 3.1 (NR1/2C), and 3.3 (NR1/2D)\"",
+  "verbatim_locator [Results] \"In contrast, over a range of 10's of mV around resting voltage in Mg2+o, memantine inhibition of all NMDAR subtypes was predicted to moderately increase (IC50s to decrease) with depolarization.\"",
+  "verbatim_locator [Discussion] \"Consistent with model predictions, the NR1/2A receptor IC50 measured at −26 mV is 6.34 μM (Supplemental Table).\"",
+  "verbatim_locator [Table 1 legend] \"are based on measurements from 3-4 cells for each condition\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/RESULT_ADV348_SCI_20261129.md"
+ ]
+}

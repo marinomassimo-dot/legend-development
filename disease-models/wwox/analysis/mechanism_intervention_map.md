@@ -157,6 +157,7 @@ developmental literature — and **not** `DATO` of any WWOX study
   is not reported in 34634460, and neuron-restricted re-expression is the arm that normalised glucose
   (PMID 34747138). Read: *the neuron-specific knockout exists; its metabolic state is not reported in the
   sources held.* The original text stays above as the record of what was claimed.
+  **Pointer (ADV-328, 2026-11-28, IT36).** Narrowed in line 23 of [[meta_gaba_paradox_current]]: "normalised glucose" is a plotted overlap with wild type read from the plot (PMID 34747138), in treated cohorts where the plotted percentage of NeuN-and-WWOX double-positive cells is about 52 to 71 (Fig 1E, mouse Wwox vector, P17, denominator not stated; Fig 2G, human WWOX vector, P19, legend: percentage of neurons showing the transgene; n = 3 mice per vector, not stated to be the glucose pups) and, although the authors report no peripheral WWOX, one pancreas panel is visibly stained but weaker than wild type and not quantified (corrected 2026-11-28, IT37: the earlier wording said the denominator was undefined for both figures); the same pups are described in the text as growing normally (plotted weights below wild type at most ages, indistinguishable by 6 weeks per the text) and as having no spontaneous seizures (a text statement, unquantified, no EEG or seizure scoring), so a plotted glucose overlap is not separated from a seizure or growth rescue. The text above stays as the record of what was claimed.
 - **The mechanism does not predict the outcome.** The depolarizing-GABA rationale predicts that
   GABAergic drugs underperform. In a published WWOX-null child, **vigabatrin resolved the spasms**
   (CLAIM 001, CLAIM 031). The mechanism survives as a mechanism; as a clinical predictor it was
@@ -399,7 +400,7 @@ an answer ([`proteostasis_rationale.md`](proteostasis_rationale.md) §2).
 clamping that region risks **rescuing abundance while abolishing function** — the "stable but inert"
 trap, with an experimentally identified victim function (working model, *SDR-domain function is
 measurable*). In WWOX, **stability and function are in structural tension: stability is bought with
-occlusion** ([[discovery_ledger_current#DL-MECH-049 — In WWOX **stabilità e funzione sono in TENSIONE STRUTTURALE**: la stabilità si compra con l'occlusione. Vincolo di progetto per qualunque stabilizzatore di Q230P.|DL-MECH-049]]).
+occlusion** ([[discovery_ledger_current#DL-MECH-049 — In WWOX **stabilità e funzione sono forse in TENSIONE STRUTTURALE**: WW2 stabilizza WW1 (lavori precedenti) e nella MD senza ligando ne copre in parte il solco (Fig 9, simulazione non verificata sperimentalmente); l'affinità misurata per otto peptidi PPXY è maggiore con WW2 presente. Vincolo di progetto ipotetico per uno stabilizzatore di Q230P.|DL-MECH-049]]).
 
 **Chain G (canonical splice-acceptor worked example, c.1057-2A>G):**
 ```
@@ -615,7 +616,7 @@ experiment closes.
 
 **Class:** `TRANSFER_HYPOTHESIS`.
 
-🔵 **Update 2026-10-29 (`BATCH_20261019_027`, `CC-20261029-INTEGRATOR-IT6-REGISTRIES-01`; IT6 P10; EXPLORATORY).** The direction of the glial change is NOT resolved across the Wwox models: the rat lde/lde cortex shows LOWER GFAP-positive and Iba1-positive cell density from PND 5, the null mouse and the P47T knock-in an excess, and the human knockout organoid no reactive programme at week 15; every glial read in the mouse is after the first seizures, and no glial compartment can be assigned as cause. The lead stays an abstention (card `J01_glial_reactivity_modulation`; `DL-REPO-002` update); the discriminating experiment is a within-species time course of glial density before and after the first spike.
+🔵 **Update 2026-10-29 (`BATCH_20261019_027`, `CC-20261029-INTEGRATOR-IT6-REGISTRIES-01`; IT6 P10; EXPLORATORY).** The direction of the glial change is NOT resolved across the Wwox models: the rat lde/lde cortex shows LOWER GFAP-positive and Iba1-positive cell density from PND 5, the null mouse and the P47T knock-in an excess, and the human knockout organoid no reactive programme at week 15; every glial read in the mouse is after the first seizures, and no glial compartment can be assigned as cause. The lead stays an abstention (card `J01_glial_reactivity_modulation`; `DL-REPO-002` update); the discriminating experiment is a within-species time course of glial density before and after the first spike. *(2026-11-29, `BATCH_20261129_001`; EXPLORATORY: «LOWER GFAP-positive and Iba1-positive cell density from PND 5» holds from PND 5 for GFAP-positive cells only. Iba1-positive cells are not separated from wild type at PND 5 (about 50 against 43 per mm2, read by eye, Figure 5D of PMID 31340538, male lde/lde rats) and are lower from PND 10.)*
 
 ---
 
@@ -824,6 +825,8 @@ SCN2A). The WWOX node is NMDAR/gap-junction. The value here is **differential** 
 class and redirects attention to R-02.
 **`REVIVAL_TRIGGER`:** documented Na-blocker response in WWOX-BS cases, or a Nav dependence measured
 in a WWOX model.
+
+🔵 **Qualifier, 2026-11-29 (HE, ADV-346; checked against the held Breton 2021 full text, PMID 34634460, and DL-REPO-001).** The heading is an exclusion by contrast (INFERENZA), not a measurement. The held WWOX electrophysiology has no sodium-channel current, no tetrodotoxin-sensitive burst component and no sodium-blocker arm (tetrodotoxin appears only to isolate miniature currents; no sodium-channel term appears in its text), and the ledger entry's own documentary check of Na-blocker response in reported WWOX cases is not recorded as done. Read the heading as: **Nav involvement is unmeasured in WWOX models; the bursts are NMDAR- and gap-junction-dependent, which does not exclude a Nav contribution.** The revival trigger already names the missing measurement.
 
 ### N-04 — Broad GABAergic push (chronic high-dose benzodiazepines; vigabatrin as a mechanism play) → **premise unmeasured; a documented MRI-abnormality liability whose WWOX excess is not shown**
 **Source ids:** CLAIM 001, CLAIM 031, DL-MECH-035.
@@ -1322,6 +1325,7 @@ Ordered by *information gained per unit cost*, not by ambition.
 3. **No conditional/cell-type-specific separation of the systemic-null confounder.** The allele that
    would separate cell-autonomous neuronal loss from secondary metabolic injury has existed since
    2009 and has not been used in this direction.
+   **Pointer (ADV-328, 2026-11-28, IT36).** Narrowed in line 23 of [[meta_gaba_paradox_current]]: the conditional allele has been used since 2021 (PMID 33914858), so the statement above that it has not been used in this direction is too wide; the neuron-restricted lines (Synapsin-Cre with seizures from P9 per the text, Nestin-Cre with tremors or seizures) have growth retardation, and no blood chemistry is reported for any conditional or null animal in PMID 33914858, so they do not by themselves separate the confounder. The text above stays as the record of what was claimed.
 4. **No functional readout on a stabilized SDR-missense protein.** Abundance has been measured;
    function has not — and the allelic series proves abundance does not predict severity.
 5. **No post-neonatal, post-onset gene-therapy efficacy datum.** The single most important

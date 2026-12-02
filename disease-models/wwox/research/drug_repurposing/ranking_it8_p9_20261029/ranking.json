@@ -1529,7 +1529,7 @@
    "need_direction": "restore",
    "need_id": "NEED-MYELINATION",
    "need_short": "Hypomyelination",
-   "next_test": "Measure the axonal activity-dependent myelination signal in the WWOX-deficient system against an isogenic control, before any compound; then decide whether the class is orderable. IT29: add an arm in Wwox-null precursor monoculture or the Wwox-null neuron co-culture, with a lipid-synthesis comparator beside the muscarinic one, crossed with a neuronal-activity manipulation. [IT36] existing co-culture separates neither contact or substrate integrity nor a soluble product; peripheral seizure-free DRG neurons; add a fixed-neuron arm and a factor arm. [SCI50 update] The conditioned-medium arm needs a fresh-medium baseline, a mixing arm, neuron purity, a dilution series, the B27/T3 caveat, a positive control and a detection limit taken from the monoculture's own variance; neuron-secreted CTGF is reported as necessary and sufficient to block OPC maturation in neuron-specific Tsc models (the authors' in vitro claim; no Wwox datum). Variant of step X3 behind gate 0 (T3 and T4 in the medium, blind reproduction of the null-neuron deficit, an OPC window with M1 tone): an M1-selective muscarinic antagonist and an EBP inhibitor without M1 affinity, crossed with neuron genotype; null contrasts are read only when positive; a persisting gap is predicted both by a neuronal ceiling on sheath structure and by an OPC-intrinsic block. The M1/EBP premise is unresolved. IPOTESI; [ADV-007] the held Wwox expression data neither support nor reverse a Wwox-CTGF link, and they do not separate it from cell composition: the one human knockout-organoid rise (log2 fold change 1.32, 4 against 2 libraries) is of the size a progenitor-state shift alone would carry, and the mouse bulk tables disagree in sign; expression is not secretion. The CTGF expression check is closed and is not repeated; CTGF does not become a demonstrated neuronal WWOX product; the conditioned-medium comparison (X1) stays a conditional design, reopened only with a pertinent measured premise (OQ11). [SCI51 update] The M1-selective arm is a design role, not a sourced reagent: the reagent named earlier has no public structure (a licence agreement withheld it; a correction and an expression of concern exist), whether it can be obtained from its developer is not stated in anything read, and its EBP activity is unmeasured in every source reached (unmeasured is not inactive). A role is filled only when a reagent of disclosed structure has its EBP activity measured in the OPC preparation (readout of a pathway intermediate or enzymatic assay) beside an EBP inhibitor; M1 tone is measured at a controlled plating density with an ACh add-back; the pair is read only after these gates, at submaximal doses with a T3 headroom arm. No M1-selective antagonist has an EBP datum in the sources reached (two antimuscarinic drugs have positive EBP data; four unnamed antimuscarinics were EBP-negative in one OPC line); the CW compounds are M1-low in one single-point assay, not shown M1-clean; the null-baseline occlusion is weaker than first stated but remains. IPOTESI; no reagent is qualified or disqualified. [ADV-160, 2026-11-21, targeted full-text, figure and source-data examination of one vanishing-white-matter mouse paper (partial full-text receipt); adjacent system, not WWOX: in that model the sterol transcripts, free cholesterol (about 20 percent lower) and labelled synthesis (about 24 percent lower) point the same way at group level in the contrast of the mutant against wild type, both drug-maintained, but they come from distinct preparations (different sex, age and assay); this does not show that the stress response alone caused the bulk difference, and a transcript is not a proxy for one animal or one cell lineage. After a 2-to-3-day drug withdrawal no clear change of the measured bulk pool was seen, and the labelling window cannot resolve an acute change of synthesis (a window limit, not a finding of no change). The text and the legend disagree on the withdrawal day for free cholesterol (3 versus 2 days), and the printed group sizes of the labelling panel (wild type 4, mutant 3) differ from the count in the source-data workbook (4 maintained points in each group, 3 after withdrawal); both are kept. The oligodendrocyte-lineage transcript contrast is a state contrast. The lipid-synthesis comparator should therefore read a measured pool (absolute free cholesterol with a labelled standard) and a labelled synthesis rate, with a window matched to turnover, beside the transcripts in the same preparation, and treat the transcript as a directional readout at group level; coincident ATF4 and sterol changes in a WWOX preparation would only qualify the state, not decide the mechanism. One discriminating prediction: if the sterol fall is mediated by the stress response, it should shrink when the stress response is independently lowered in the same neuronal context and persist when only the neuronal context is varied; if it depends on the neuron, the reverse. The bridge to WWOX stays conditional.] [ADV-161, 2026-11-21: the sterol readout stays an exploratory marker read within a named glial state and is not a discriminator between the two mechanisms; in an adjacent thyroid-hormone dataset (adult mouse cortex, thresholded list, 4 animals per condition) none of 26 sterol-synthesis and SREBP2-related genes was listed in precursor or oligodendrocyte states, but those genes are detected in only about 2 to 5 percent of such nuclei, so the absence is limited by coverage and is not a finding that the hormone leaves them alone.] [ADV-181 with Codex return 23, 2026-11-22, optional readout qualification (adjacent primary-culture source; test-design logic only): treat MBP-positive count and area as lineage or material readouts. Attribute an increase to newly formed sheaths only with an origin-resolved structural readout per cell, naming the field or culture denominator and controlling for retained MBP-bearing material where applicable (hiding a fluorescence channel visually does not exclude donor material from the analysed measurement). Two separate claims: origin-resolved morphology per cell can substantiate newly formed sheaths; conduction is reported separately as a functional outcome and cannot substitute for new-sheath evidence, because neuronal physiology can change conduction independently of new myelination. Keep cell counts, the per-cell result, the field or culture denominator and the biological replicate distinct. Residual only, no follow-up unless a decision depends on it: in the source, the NG2 share of one panel does not match the counts of two other panels.] [ADV-203, 2026-11-23, one readout constraint (adjacent mouse model of a different disease, X-linked dystonia-parkinsonism; males at postnatal day 21, three animals per genotype, broad Nestin-lineage model; preprint plus an abstract-only final paper; the Luxol fast blue p value was read from a figure image; SCI reading: causal transfer untested): where a readout asks whether a myelination deficit is a loss of the oligodendrocyte lineage or an arrest of maturation, report SOX10-positive cells per area and PDGFRA-positive cells as a fraction of SOX10-positive cells, region by region in the same sections of the same animals; single-label percentages of all nuclei cannot separate the two. No ranking, drug or priority change. Source: advisor_pilot_20261113/brainstorm_20261116/adv203_prakash_xdp_myelin_sci_20261123/RESULT_ADV203_PRAKASH_XDP_MYELIN_SCI_20261123.md] [ADV-208 item 1, 2026-11-24, two wording constraints for any continuous-compound reading carried against this row; no ranking, drug or priority change. (a) Stage: the cholinergic-lipid transcript contrast in the held juvenile hippocampal nuclei table (continuous_compounds/citicoline/cell_types.tsv; one pooled library per condition, marker-assigned classes; Codex strategic review 20, arithmetic reproduced by ADV and by IT from the held table) is worded by identity and maturation stage, not as 'early versus late' or 'early precursors are spared'. Slc44a1 knockout-to-control log2 ratio of counts per million is +0.53 in precursor cells (OPC) and -0.73 in mature oligodendrocytes (MOL), but -0.15 for the grouped OPC, COP and NFOL classes and -0.35 for the grouped MFOL and MOL classes; Pcyt1b is +0.38 (OPC), -0.84 (MOL), +0.48 grouped early and -1.00 grouped late. The sparing reading does not survive grouping three earlier states, and MOL Flvcr1 rests on 8 against 16 gene counts. Agreement across three normalisations is descriptive robustness, not replication, cell-autonomous expression, enzyme activity or flux; no cross-age inference. If a functional test is ever run, uptake limitation and downstream conversion stay rivals (precursor and product in the same maturity-matched class, with absolute lipid and viable-axon denominators). The citicoline dossier note (continuous_compounds/citicoline/myelin.md) belongs to its dossier owner and is pointed to, not edited. (b) Carnosine: tissue exposure, protection during injury, survival of mature oligodendrocytes and recovery of conduction are four separate questions. Neither the 2023 paper (PMID 37774767; abstract plus author preprint) nor the 2024 genetic paper (PMID 39360557) supports a claim of carnosine-induced remyelination: the 2024 study has no exogenous carnosine arm, and in the 2023 preprint a rise of tissue carnosine under cuprizone came with no reported benefit on callosal myelin protein or oligodendrocyte counts. A decisive observation would be preserved or recovered propagation after a verified rise of intact carnosine in the same WWOX tract and developmental window, read against surviving axons and mature oligodendrocytes, with homocarnosine measured separately; new-sheath claims need a stage-matched recovery contrast with coverage per eligible axon. The figure-level carnosine numbers are Codex's readings of the originals and were not verified by ADV or IT. Review-level compressions such as 'improved growth and myelination' are not imported over the held quantified readings of this row. Sources: Codex strategic reviews 20 and 23 (laboratory coordination directory (not in git)); continuous_compounds/citicoline/cell_types.tsv; continuous_compounds/l_carnosine/README.md] [ADV-209, 2026-11-24, one wording constraint for any claim of restored propagation, proposal level; no ranking, drug or priority change; no new apparatus. Source checked by IT in the published open-access paper (Ahuja et al. 2026, Lab on a Chip, PMID 41664646; partial full-text read, supplementary information not opened; figure values are graph readings): human induced neurons with or without induced oligodendrocytes on a microfluidic electrode platform, with no WWOX perturbation and no tested drug. At week 8 the plotted means are about 0.36 against 0.27 m/s (co-culture against monoculture) and, in the same figure, about 1.2 against 3.15 detected responses per microchannel; the authors state that monocultures showed more responses and attribute it to axon excitability, axonal density or arrangement. Speed is the latency at the start of the stimulation train over one path length (1,960 micrometres) assumed for every point, clusters are not tied to identified axons, monocultures are in separate devices, two co-culture networks were excluded for missing stimulation artifacts, and electron microscopy is shown only for co-culture as representative images. So a faster speed summary can sit beside a smaller responding set, and the paper neither shows nor excludes that this explains its speed difference: speed alone is not recovery. For any claim of restored propagation keep four estimands separate: (a) viable axons that can be followed; (b) stimulated spikes that arrive distally within identified axons; (c) latency or conduction speed among successful impulses; (d) cost per delivered impulse at comparable activity, only when metabolic conservation is the claimed effect. Rule: more speed in a subset with fewer distal successes lowers priority for a broad functional claim unless another endpoint, such as survival or correct recruitment, supplies the decision. A fixed, paired viable-axon path with better propagation across a train despite less recruitment is a different result from the same timing change in a changed responding population; where pulse-to-axon linkage is absent, carry the contrast as a proposal (the fraction of successful propagation that is missing), not as a result. The stage and tract controls of this row and its reopening condition still apply; the energy lead of the portfolio is untouched. A stylised mixture calculation from the displayed means (Codex strategic review 25) is an identification check only and does not reconstruct the paper's estimator. Sources: the published paper and the Codex strategic review 25 (laboratory coordination directory, not in git); receipt FTR-20261124-41664646-01]",
+   "next_test": "Measure the axonal activity-dependent myelination signal in the WWOX-deficient system against an isogenic control, before any compound; then decide whether the class is orderable. IT29: add an arm in Wwox-null precursor monoculture or the Wwox-null neuron co-culture, with a lipid-synthesis comparator beside the muscarinic one, crossed with a neuronal-activity manipulation. [IT36] existing co-culture separates neither contact or substrate integrity nor a soluble product; peripheral seizure-free DRG neurons; add a fixed-neuron arm and a factor arm. [SCI50 update] The conditioned-medium arm needs a fresh-medium baseline, a mixing arm, neuron purity, a dilution series, the B27/T3 caveat, a positive control and a detection limit taken from the monoculture's own variance; neuron-secreted CTGF is reported as necessary and sufficient to block OPC maturation in neuron-specific Tsc models (the authors' in vitro claim; no Wwox datum). Variant of step X3 behind gate 0 (T3 and T4 in the medium, blind reproduction of the null-neuron deficit, an OPC window with M1 tone): an M1-selective muscarinic antagonist and an EBP inhibitor without M1 affinity, crossed with neuron genotype; null contrasts are read only when positive; a persisting gap is predicted both by a neuronal ceiling on sheath structure and by an OPC-intrinsic block. The M1/EBP premise is unresolved. IPOTESI; [ADV-007] the held Wwox expression data neither support nor reverse a Wwox-CTGF link, and they do not separate it from cell composition: the one human knockout-organoid rise (log2 fold change 1.32, 4 against 2 libraries) is of the size a progenitor-state shift alone would carry, and the mouse bulk tables disagree in sign; expression is not secretion. The CTGF expression check is closed and is not repeated; CTGF does not become a demonstrated neuronal WWOX product; the conditioned-medium comparison (X1) stays a conditional design, reopened only with a pertinent measured premise (OQ11). [SCI51 update] The M1-selective arm is a design role, not a sourced reagent: the reagent named earlier has no public structure (a licence agreement withheld it; a correction and an expression of concern exist), whether it can be obtained from its developer is not stated in anything read, and its EBP activity is unmeasured in every source reached (unmeasured is not inactive). A role is filled only when a reagent of disclosed structure has its EBP activity measured in the OPC preparation (readout of a pathway intermediate or enzymatic assay) beside an EBP inhibitor; M1 tone is measured at a controlled plating density with an ACh add-back; the pair is read only after these gates, at submaximal doses with a T3 headroom arm. No M1-selective antagonist has an EBP datum in the sources reached (two antimuscarinic drugs have positive EBP data; four unnamed antimuscarinics were EBP-negative in one OPC line); the CW compounds are M1-low in one single-point assay, not shown M1-clean; the null-baseline occlusion is weaker than first stated but remains. IPOTESI; no reagent is qualified or disqualified. [ADV-160, 2026-11-21, targeted full-text, figure and source-data examination of one vanishing-white-matter mouse paper (partial full-text receipt); adjacent system, not WWOX: in that model the sterol transcripts, free cholesterol (about 20 percent lower) and labelled synthesis (about 24 percent lower) point the same way at group level in the contrast of the mutant against wild type, both drug-maintained, but they come from distinct preparations (different sex, age and assay); this does not show that the stress response alone caused the bulk difference, and a transcript is not a proxy for one animal or one cell lineage. After a 2-to-3-day drug withdrawal no clear change of the measured bulk pool was seen, and the labelling window cannot resolve an acute change of synthesis (a window limit, not a finding of no change). The text and the legend disagree on the withdrawal day for free cholesterol (3 versus 2 days), and the printed group sizes of the labelling panel (wild type 4, mutant 3) differ from the count in the source-data workbook (4 maintained points in each group, 3 after withdrawal); both are kept. The oligodendrocyte-lineage transcript contrast is a state contrast. The lipid-synthesis comparator should therefore read a measured pool (absolute free cholesterol with a labelled standard) and a labelled synthesis rate, with a window matched to turnover, beside the transcripts in the same preparation, and treat the transcript as a directional readout at group level; coincident ATF4 and sterol changes in a WWOX preparation would only qualify the state, not decide the mechanism. One discriminating prediction: if the sterol fall is mediated by the stress response, it should shrink when the stress response is independently lowered in the same neuronal context and persist when only the neuronal context is varied; if it depends on the neuron, the reverse. The bridge to WWOX stays conditional.] [ADV-161, 2026-11-21: the sterol readout stays an exploratory marker read within a named glial state and is not a discriminator between the two mechanisms; in an adjacent thyroid-hormone dataset (adult mouse cortex, thresholded list, 4 animals per condition) none of 26 sterol-synthesis and SREBP2-related genes was listed in precursor or oligodendrocyte states, but those genes are detected in only about 2 to 5 percent of such nuclei, so the absence is limited by coverage and is not a finding that the hormone leaves them alone.] [ADV-181 with Codex return 23, 2026-11-22, optional readout qualification (adjacent primary-culture source; test-design logic only): treat MBP-positive count and area as lineage or material readouts. Attribute an increase to newly formed sheaths only with an origin-resolved structural readout per cell, naming the field or culture denominator and controlling for retained MBP-bearing material where applicable (hiding a fluorescence channel visually does not exclude donor material from the analysed measurement). Two separate claims: origin-resolved morphology per cell can substantiate newly formed sheaths; conduction is reported separately as a functional outcome and cannot substitute for new-sheath evidence, because neuronal physiology can change conduction independently of new myelination. Keep cell counts, the per-cell result, the field or culture denominator and the biological replicate distinct. Residual only, no follow-up unless a decision depends on it: in the source, the NG2 share of one panel does not match the counts of two other panels.] [ADV-203, 2026-11-23, one readout constraint (adjacent mouse model of a different disease, X-linked dystonia-parkinsonism; males at postnatal day 21, three animals per genotype, broad Nestin-lineage model; preprint plus an abstract-only final paper; the Luxol fast blue p value was read from a figure image; SCI reading: causal transfer untested): where a readout asks whether a myelination deficit is a loss of the oligodendrocyte lineage or an arrest of maturation, report SOX10-positive cells per area and PDGFRA-positive cells as a fraction of SOX10-positive cells, region by region in the same sections of the same animals; single-label percentages of all nuclei cannot separate the two. No ranking, drug or priority change. Source: advisor_pilot_20261113/brainstorm_20261116/adv203_prakash_xdp_myelin_sci_20261123/RESULT_ADV203_PRAKASH_XDP_MYELIN_SCI_20261123.md] [ADV-208 item 1, 2026-11-24, two wording constraints for any continuous-compound reading carried against this row; no ranking, drug or priority change. (a) Stage: the cholinergic-lipid transcript contrast in the held juvenile hippocampal nuclei table (continuous_compounds/citicoline/cell_types.tsv; one pooled library per condition, marker-assigned classes; Codex strategic review 20, arithmetic reproduced by ADV and by IT from the held table) is worded by identity and maturation stage, not as 'early versus late' or 'early precursors are spared'. Slc44a1 knockout-to-control log2 ratio of counts per million is +0.53 in precursor cells (OPC) and -0.73 in mature oligodendrocytes (MOL), but -0.15 for the grouped OPC, COP and NFOL classes and -0.35 for the grouped MFOL and MOL classes; Pcyt1b is +0.38 (OPC), -0.84 (MOL), +0.48 grouped early and -1.00 grouped late. The sparing reading does not survive grouping three earlier states, and MOL Flvcr1 rests on 8 against 16 gene counts. Agreement across three normalisations is descriptive robustness, not replication, cell-autonomous expression, enzyme activity or flux; no cross-age inference. If a functional test is ever run, uptake limitation and downstream conversion stay rivals (precursor and product in the same maturity-matched class, with absolute lipid and viable-axon denominators). The citicoline dossier note (continuous_compounds/citicoline/myelin.md) belongs to its dossier owner and is pointed to, not edited. (b) Carnosine: tissue exposure, protection during injury, survival of mature oligodendrocytes and recovery of conduction are four separate questions. Neither the 2023 paper (PMID 37774767; abstract plus author preprint) nor the 2024 genetic paper (PMID 39360557) supports a claim of carnosine-induced remyelination: the 2024 study has no exogenous carnosine arm, and in the 2023 preprint a rise of tissue carnosine under cuprizone came with no reported benefit on callosal myelin protein or oligodendrocyte counts. A decisive observation would be preserved or recovered propagation after a verified rise of intact carnosine in the same WWOX tract and developmental window, read against surviving axons and mature oligodendrocytes, with homocarnosine measured separately; new-sheath claims need a stage-matched recovery contrast with coverage per eligible axon. The figure-level carnosine numbers are Codex's readings of the originals and were not verified by ADV or IT. Review-level compressions such as 'improved growth and myelination' are not imported over the held quantified readings of this row. Sources: Codex strategic reviews 20 and 23 (laboratory coordination directory (not in git)); continuous_compounds/citicoline/cell_types.tsv; continuous_compounds/l_carnosine/README.md] [ADV-209, 2026-11-24, one wording constraint for any claim of restored propagation, proposal level; no ranking, drug or priority change; no new apparatus. Source checked by IT in the published open-access paper (Ahuja et al. 2026, Lab on a Chip, PMID 41664646; partial full-text read, supplementary information not opened; figure values are graph readings): human induced neurons with or without induced oligodendrocytes on a microfluidic electrode platform, with no WWOX perturbation and no tested drug. At week 8 the plotted means are about 0.36 against 0.27 m/s (co-culture against monoculture) and, in the same figure, about 1.2 against 3.15 detected responses per microchannel; the authors state that monocultures showed more responses and attribute it to axon excitability, axonal density or arrangement. Speed is the latency at the start of the stimulation train over one path length (1,960 micrometres) assumed for every point, clusters are not tied to identified axons, monocultures are in separate devices, two co-culture networks were excluded for missing stimulation artifacts, and electron microscopy is shown only for co-culture as representative images. So a faster speed summary can sit beside a smaller responding set, and the paper neither shows nor excludes that this explains its speed difference: speed alone is not recovery. For any claim of restored propagation keep four estimands separate: (a) viable axons that can be followed; (b) stimulated spikes that arrive distally within identified axons; (c) latency or conduction speed among successful impulses; (d) cost per delivered impulse at comparable activity, only when metabolic conservation is the claimed effect. Rule: more speed in a subset with fewer distal successes lowers priority for a broad functional claim unless another endpoint, such as survival or correct recruitment, supplies the decision. A fixed, paired viable-axon path with better propagation across a train despite less recruitment is a different result from the same timing change in a changed responding population; where pulse-to-axon linkage is absent, carry the contrast as a proposal (the fraction of successful propagation that is missing), not as a result. The stage and tract controls of this row and its reopening condition still apply; the energy lead of the portfolio is untouched. A stylised mixture calculation from the displayed means (Codex strategic review 25) is an identification check only and does not reconstruct the paper's estimator. Sources: the published paper and the Codex strategic review 25 (laboratory coordination directory, not in git); receipt FTR-20261124-41664646-01] [ADV-313 and ADV-314, IT 2026-11-28, wording and measurement only; no ranking, drug or priority change. A structural myelin statement needs a named functional readout and an independent calibration. In seven non-Wwox studies with both a structural and a conduction measure (calibration table of ADV-313; in none are both shown in the same animals), the size of the structural change did not rank the size of the conduction change. In one cuprizone demyelination (mouse corpus callosum slices, 6 weeks; percentage of myelinated axons about 72 and 89 percent lower relative to sham at two coronal levels, read from group means in Figure 3E,F of PMID 31140740) the N1 velocity, from a single electrode distance (0.75 mm in the main text), was not significantly different from sham (n 8 to 10 mice per group, per the Figure 4 legend) while N1 area was lower and the N1 half-width was also lower (stated P < 0.001 at both levels, 1 mA stimulus; a timing change, so conduction is not shown unchanged); a brief therefore names which compound-action-potential component it measures and reports its amplitude or area together with its velocity and half-width. With one contrast chosen per preparation after reading, the conduction change had the sign of the headline structural change in 6 of 7 preparations (5 of 7 by g-ratio; in the Crawford preparation the thickness and g-ratio means include unmyelinated axons, Figure 5C of that paper and its Results text, so its thickness value is not sheath thickness alone); the count moves by one with the cuprizone contrast or the STZ spinal level, and size and significance were not compared. The seven preparations differ in tract, insult and conduction quantity (one is a rat); none is shown to give electron-microscopy structure and a distance-series velocity in the same animals (for the astrocyte-block paper the main text does not say). Named callosal measurement: N1 and N2 area and peak against stimulus intensity (input-output curve), with half-width; latency (onset and peak) at three or more measured distances; recording within the callosum for the N1/N2 reading, a cortical recording reported separately; same tract, matched coronal levels and recording conditions for both genotypes; the animal as the unit; electron microscopy from the same tract of the same animals. The held Wwox result (neuron-specific knockout, PMID 33914858, Fig. 5D) is a longer N1 latency in callosum-stimulated slices (one distance, slice level; no velocity; recording reported from cortical layer V; N2 latency not significantly different, equality not shown); it is not a measured conduction slowing. Records: adv313_consumers_it31_20261128 and adv314_repudi_cap_components_sci_20261128.] [ADV-317 and ADV-318: in callosal slices of ovariectomized female PLP-EGFP C57BL/6J mice with MOG35-55 EAE (PMID 20858739; vehicle-treated EAE at day 20 and day 36; 4 mice per group in the Fig. 8 legend, 4 to 8 in Methods), vehicle-treated EAE amplitude divided by normal was about 0.5 to 0.6 for N1 across the plotted stimuli (the paper tests significance at 2 to 4 mA) and about 0.42 to 0.58 for N2 above 1.0 mA, lower at higher currents (ratios of plotted group means, Fig. 8C and 8D, by eye). The Fig. 9 table prints, for the paired-pulse interval, 3.9 +/- 0.15 against 2.2 +/- 0.21 ms for N1 and 3.5 +/- 0.20 against 3.1 +/- 0.12 ms for N2 (vehicle-treated EAE against normal; labelled mean +/- SD in the legend and SEM in the Methods; the Results text prints other N2 values and calls the N2 differences not significant); the N1 values sit near 50 percent of the single-pulse response on the plotted fits, but the N2 curves plateau near 75 to 78 percent, so the printed N2 values correspond to about 40 percent of the single-pulse response, not to 50 percent (read at 50 percent the three N2 curves cross at about 3.8 to 4.2 ms and overlap; one blind reading, by eye). The paired-pulse stimulus strength and the recording temperature are not stated. As a design rule not tested in that paper, a latency or paired-pulse reading is compared at a matched recruitment level fixed before recording, read from each preparation's own input-output curve (state whether it is a fraction of each slice's own maximum or an absolute amplitude; the paper's amplitude comparisons in Fig. 8 were at fixed currents and its paired-pulse stimulus strength is unstated), and the stimulus current and absolute amplitude at that level are reported.]",
    "novelty_perimeter": "Queried: this need's three observation rows; the pro-myelinating class unit and its abstention; the search layer over the six myelination targets (546 associations, 313 families, none direction-coherent). The emptiness is a vocabulary mismatch this package measured, not a claim that no pro-myelinating literature exists.",
    "objective": "partial",
    "origin_class": "generated_by_legend",
@@ -5195,7 +5195,7 @@
    "could_rise": "already at the top group; it holds while no null, unfavourable or mixed WWOX-system result appears beside it | further questions: an overexpression or ceiling endpoint and a tumour-surveillance endpoint (none exists); whether the organoid radial-glia and SATB2 findings (same-laboratory human-system results, PMID 34268881 and 42397075, context only, not separate positions) hold | stored work-order statement: Quantified myelination would add a controlled row on the same need; a failure would move the card to C2 by rule; a treated-after-onset arm would show whether the word recovery may be used for that endpoint. A post-onset arm that moved a circuit readout but not quantified sheath structure would match the precedents. The reverse pattern would be the first of…",
    "counter_evidence_statements": "Rescue is not normalisation: unmyelinated axons per field remain about 52 versus about 26 in wild type. | The neuron-promoter vector corrected neuronal function without correcting radial-glia abnormalities (organoid arm); SATB2 mRNA overshoots wild type up to about eleven-fold in treated organoids. | No ceiling is measured and no tumour-surveillance or overexpression-toxicity endpoint exists in the mouse study; applied recombinant WWOX lowered viability of human ESC-derived cortical neurons in a preprint. More is not safer.",
    "depth_of_evidence": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5244,7 +5244,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no reading-limit flag (found: graphical_reading); a favourable WWOX readout carries no design-limit flag (found: one_experiment); one and the same readout meets all four | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
    "counter_evidence_statements": "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited at about 0.03 to 0.06 mM, about 4 to 8 times BELOW the shaded band (about 0.25 to 0.9 mM), while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses at about 0.4 to 1 mM, inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes. | IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged.",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5287,7 +5287,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no design-limit flag (found: nonspecific_also_in_wild_type, one_experiment_N6_arm); one and the same readout meets all four | further questions: GSK3beta/IMPase engagement at the exposure reached at tolerated levels (no activity row exists for lithium) | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5329,7 +5329,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no design-limit flag (found: one_experiment_n5_slices, tool_compound_d-APV); one and the same readout meets all four | further questions: gap-junction dependence (carbenoxolone, 87 percent reduction) and bursting in heterozygote slices as rival explanations of the d-APV result | stored work-order statement: E1 decides whether an NMDAR gain is present or the dependence is permissive; a partial blocker is read only after E1, and without E1 a memantine result cannot be attributed to pyramidal receptors. A titration that cannot lower bursts inside a reachable range closes the magnesium strand. A silencer that lowers firing without raising CTIP2/SATB2 would be read…",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "no class- or mechanism-level WWOX-system assertion at card level; a tool-compound result supports the evaluation of the MECHANISM only, not of any clinical agent",
    "evidence_of_molecule": "d-APV (competitive NMDAR block; a tool compound, not a candidate drug): tested in a WWOX system (1 assertion(s): 1 benefit)",
@@ -5384,7 +5384,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: If MYC difference vanishes within cell-cycle and potency strata, MYC is a marker and the need moves to inert for lever purposes. If genetic MYC lowering moves neuronal fractions in knockout beyond corrected cells and cell counts hold, the driver reading advances to a second model and the development question (a prenatal window) becomes the limit. If progeni…",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5425,7 +5425,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5471,7 +5471,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
    "evidence_of_mechanism_or_class": "no class- or mechanism-level WWOX-system assertion at card level",
    "evidence_of_molecule": "Vigabatrin: tested in a WWOX system (7 assertion(s): 2 benefit, 3 null, 1 partial_benefit, 1 unresolved)",
@@ -5560,7 +5560,7 @@
    "could_rise": "would rise to F2/F1 with a first signed result of the intervention in a WWOX system against an untreated same-genotype comparator; criteria not met now: a signed result of the intervention in a WWOX system exists; an outside-WWOX harm or null signal stands without a favourable outside signal; the signed rows behind this position were read beyond abstract, query or unknown depth (found: 2 row(s)) | further questions: a T-type measurement in the Wwox model, to test whether the ethosuximide sensitivity is T-type mediated at all | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
    "counter_evidence_statements": "IT12 P2.2 (dated 2026-10-31): the only WWOX link of apinocaltamide is the ethosuximide result, and that result should not be carried to apinocaltamide as T-type evidence: ethosuximide has a measured non-T-type target (GIRK) inside or below the labelled plasma range in oocytes (PMID 37275776 Fig 7B), and T-type mediation is not measured in any Wwox system. Group G4a is unchanged.",
    "depth_of_evidence": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5601,7 +5601,7 @@
    "could_rise": "already at the top group; it holds while no null, unfavourable or mixed WWOX-system result appears beside it | further questions: an overexpression or ceiling endpoint and a tumour-surveillance endpoint (none exists); whether the organoid radial-glia and SATB2 findings (same-laboratory human-system results, PMID 34268881 and 42397075, context only, not separate positions) hold | stored work-order statement: Quantified myelination would add a controlled row on the same need; a failure would move the card to C2 by rule; a treated-after-onset arm would show whether the word recovery may be used for that endpoint. A post-onset arm that moved a circuit readout but not quantified sheath structure would match the precedents. The reverse pattern would be the first of…",
    "counter_evidence_statements": "Rescue is not normalisation: unmyelinated axons per field remain about 52 versus about 26 in wild type. | The neuron-promoter vector corrected neuronal function without correcting radial-glia abnormalities (organoid arm); SATB2 mRNA overshoots wild type up to about eleven-fold in treated organoids. | No ceiling is measured and no tumour-surveillance or overexpression-toxicity endpoint exists in the mouse study; applied recombinant WWOX lowered viability of human ESC-derived cortical neurons in a preprint. More is not safer.",
    "depth_of_evidence": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5650,7 +5650,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no reading-limit flag (found: graphical_reading); a favourable WWOX readout carries no design-limit flag (found: one_experiment); one and the same readout meets all four | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
    "counter_evidence_statements": "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited at about 0.03 to 0.06 mM, about 4 to 8 times BELOW the shaded band (about 0.25 to 0.9 mM), while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses at about 0.4 to 1 mM, inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes. | IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged.",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5693,7 +5693,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no design-limit flag (found: nonspecific_also_in_wild_type, one_experiment_N6_arm); one and the same readout meets all four | further questions: GSK3beta/IMPase engagement at the exposure reached at tolerated levels (no activity row exists for lithium) | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5735,7 +5735,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no design-limit flag (found: one_experiment_n5_slices, tool_compound_d-APV); one and the same readout meets all four | further questions: gap-junction dependence (carbenoxolone, 87 percent reduction) and bursting in heterozygote slices as rival explanations of the d-APV result | stored work-order statement: E1 decides whether an NMDAR gain is present or the dependence is permissive; a partial blocker is read only after E1, and without E1 a memantine result cannot be attributed to pyramidal receptors. A titration that cannot lower bursts inside a reachable range closes the magnesium strand. A silencer that lowers firing without raising CTIP2/SATB2 would be read…",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "no class- or mechanism-level WWOX-system assertion at card level; a tool-compound result supports the evaluation of the MECHANISM only, not of any clinical agent",
    "evidence_of_molecule": "d-APV (competitive NMDAR block; a tool compound, not a candidate drug): tested in a WWOX system (1 assertion(s): 1 benefit)",
@@ -5790,7 +5790,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: If MYC difference vanishes within cell-cycle and potency strata, MYC is a marker and the need moves to inert for lever purposes. If genetic MYC lowering moves neuronal fractions in knockout beyond corrected cells and cell counts hold, the driver reading advances to a second model and the development question (a prenatal window) becomes the limit. If progeni…",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5831,7 +5831,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | further questions: an overexpression or ceiling endpoint and a tumour-surveillance endpoint (none exists); whether the organoid radial-glia and SATB2 findings (same-laboratory human-system results, PMID 34268881 and 42397075, context only, not separate positions) hold | stored work-order statement: It would resolve the two glucose rows and either remove the C2 or make it a C1.",
    "counter_evidence_statements": "Rescue is not normalisation: unmyelinated axons per field remain about 52 versus about 26 in wild type. | The neuron-promoter vector corrected neuronal function without correcting radial-glia abnormalities (organoid arm); SATB2 mRNA overshoots wild type up to about eleven-fold in treated organoids. | No ceiling is measured and no tumour-surveillance or overexpression-toxicity endpoint exists in the mouse study; applied recombinant WWOX lowered viability of human ESC-derived cortical neurons in a preprint. More is not safer.",
    "depth_of_evidence": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5880,7 +5880,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5926,7 +5926,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
    "evidence_of_mechanism_or_class": "no class- or mechanism-level WWOX-system assertion at card level",
    "evidence_of_molecule": "Vigabatrin: tested in a WWOX system (7 assertion(s): 2 benefit, 3 null, 1 partial_benefit, 1 unresolved)",
@@ -6015,7 +6015,7 @@
    "could_rise": "would rise to F2/F1 with a first signed result of the intervention in a WWOX system against an untreated same-genotype comparator; criteria not met now: a signed result of the intervention in a WWOX system exists; an outside-WWOX harm or null signal stands without a favourable outside signal; the signed rows behind this position were read beyond abstract, query or unknown depth (found: 2 row(s)) | further questions: a T-type measurement in the Wwox model, to test whether the ethosuximide sensitivity is T-type mediated at all | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
    "counter_evidence_statements": "IT12 P2.2 (dated 2026-10-31): the only WWOX link of apinocaltamide is the ethosuximide result, and that result should not be carried to apinocaltamide as T-type evidence: ethosuximide has a measured non-T-type target (GIRK) inside or below the labelled plasma range in oocytes (PMID 37275776 Fig 7B), and T-type mediation is not measured in any Wwox system. Group G4a is unchanged.",
    "depth_of_evidence": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
-   "evaluated_on": "2026-11-28",
+   "evaluated_on": "2026-12-02",
    "evaluation_depth": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -6046,7 +6046,7 @@
   }
  ],
  "summary": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-02",
   "classes": {
    "EXCL": "EXCLUDED FROM A SPECIFIC COMPARISON WITH REASON",
    "INSUFF": "STILL INSUFFICIENTLY EVALUATED",
@@ -6093,15 +6093,15 @@
    "coverage_generated_from": {
     "assertion_pertinence.tsv": "c9a9c8fa92207fb3",
     "card_links.json": "2aac19ca3b0b7686",
-    "cards_and_packets": "dace473d0f831898",
+    "cards_and_packets": "a0d0470db51cb117",
     "catalog.jsonl.gz": "75652786013b931d",
     "catalog_stats.json": "87ac308ce3ab9b3f",
-    "measure_next.json": "83b3a5f31d5b673e",
-    "needs.json": "8aecc9d8f743d933",
+    "measure_next.json": "bc42a7f4688d5d26",
+    "needs.json": "4b3faeecb5d42146",
     "source_artefacts.tsv": "efd24d2cf8eb3fdb",
     "target_roles.tsv": "eba59af50b33cfe8"
    },
-   "receipt_ledger_lines": 3807
+   "receipt_ledger_lines": 4184
   },
   "inventory": {
    "all_families_by_access_category": {
@@ -7108,9 +7108,9 @@
    ],
    "exploratory_it7": "None. Not in the P3 universe (card-linked families were firewalled out of every method) and P3 tested a transcript module, not protein fate. P2: a class with a catalogued target row only for HDAC at enzyme level; no chaperone target row in ChEMBL, GtoPdb or DGIdb.",
    "inputs": {
-    "T1_cards": "ed8c337df7a3361a",
+    "T1_cards": "d090323dcb20f923",
     "T2_pertinence": "91e62b924fe30a2a",
-    "T3_receipts": "53683f0952beb457",
+    "T3_receipts": "fb3b31f360c5dd8d",
     "T4_needs": "9ae567485b16c45c",
     "T5_pharmacology": "be0a401756e3e8c1",
     "T6_identity": "37847be0f29d1700"
@@ -7212,7 +7212,7 @@
     "41124647",
     "41274966"
    ],
-   "receipts_on_cited_pmids": 17,
+   "receipts_on_cited_pmids": 19,
    "research_objective": "broad_durable_recovery (restoring the function of residual protein)",
    "tracks": [
     "B"
@@ -7408,9 +7408,9 @@
    ],
    "exploratory_it7": "None; outside the P3 universe and not a transcript question.",
    "inputs": {
-    "T1_cards": "b16cee01e96dbb74",
+    "T1_cards": "789dd2c6c325a7ba",
     "T2_pertinence": "a99cbab9e0538513",
-    "T3_receipts": "3bc6767930a125a4",
+    "T3_receipts": "59da46afc199f739",
     "T4_needs": "9ae567485b16c45c",
     "T5_pharmacology": "895b485de4f247a9",
     "T6_identity": "7c588eecdff99806"
@@ -7477,7 +7477,7 @@
     "39041895",
     "41124647"
    ],
-   "receipts_on_cited_pmids": 11,
+   "receipts_on_cited_pmids": 13,
    "research_objective": "broad_durable_recovery (stabilise residual protein)",
    "tracks": [
     "B"
@@ -7661,9 +7661,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "3f6f6b08bbfab157",
+    "T1_cards": "5e12fe66aa37ba95",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "2985f0604e1f1074",
+    "T3_receipts": "c46d1b388082dbd1",
     "T4_needs": "9ae567485b16c45c",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "1736f240aa99dc64"
@@ -7725,7 +7725,7 @@
     "29808465",
     "41124647"
    ],
-   "receipts_on_cited_pmids": 9,
+   "receipts_on_cited_pmids": 11,
    "research_objective": "",
    "tracks": [
     "B"
@@ -7892,9 +7892,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "9e9900b69ea12c2a",
+    "T1_cards": "6454518642f2f6bd",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "f2357c73cbfbf215",
+    "T3_receipts": "ad9269304ee33b02",
     "T4_needs": "9ae567485b16c45c",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "e6f2c75717c7735a"
@@ -7955,7 +7955,7 @@
     "29808465",
     "41124647"
    ],
-   "receipts_on_cited_pmids": 8,
+   "receipts_on_cited_pmids": 10,
    "research_objective": "",
    "tracks": [
     "B"
@@ -8122,9 +8122,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "837e1653e0d34c3c",
+    "T1_cards": "5a36125327085675",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "f2357c73cbfbf215",
+    "T3_receipts": "ad9269304ee33b02",
     "T4_needs": "9ae567485b16c45c",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "0978e8cf6b505ee6"
@@ -8185,7 +8185,7 @@
     "29808465",
     "41124647"
    ],
-   "receipts_on_cited_pmids": 8,
+   "receipts_on_cited_pmids": 10,
    "research_objective": "",
    "tracks": [
     "B"
@@ -8388,9 +8388,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "529feffcb00a7b40",
+    "T1_cards": "56c5a7b807b9d1bc",
     "T2_pertinence": "e8ab801c472fdfe7",
-    "T3_receipts": "a4a14c0b60db99c5",
+    "T3_receipts": "f80b69650bd2dc15",
     "T4_needs": "aa528d3f09f497b0",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "8de4553275efa6a8"
@@ -8524,7 +8524,7 @@
     "36779245",
     "40875931"
    ],
-   "receipts_on_cited_pmids": 22,
+   "receipts_on_cited_pmids": 23,
    "research_objective": "",
    "tracks": [
     "B"
@@ -8744,9 +8744,9 @@
    ],
    "exploratory_it7": "None. Gene addition is not a compound question; P2 counts it as direction-evaluable by target only (zero signed records on the need target) and P3 did not touch it.",
    "inputs": {
-    "T1_cards": "0a3a9602124e693c",
+    "T1_cards": "19a4c3ccae5961f2",
     "T2_pertinence": "59d15d3c06233d6c",
-    "T3_receipts": "3b2ec6971423d1ff",
+    "T3_receipts": "7331554d95d510be",
     "T4_needs": "87e24b6b4eb37de3",
     "T5_pharmacology": "c8ec35a5f404ccca",
     "T6_identity": "186bd57e16d4aa8b"
@@ -8868,7 +8868,7 @@
     "42422765",
     "42587157"
    ],
-   "receipts_on_cited_pmids": 63,
+   "receipts_on_cited_pmids": 72,
    "research_objective": "broad_durable_recovery",
    "tracks": [
     "A"
@@ -9139,7 +9139,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "66e20b66a533bf69",
+    "T1_cards": "0264c7a24ae27c9a",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "4c5d7ee4b7cf4a15",
     "T4_needs": "66cebf15a40b040e",
@@ -9370,9 +9370,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "04c65396e855f68a",
+    "T1_cards": "046a12344d48b074",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "0a2eb77587256328",
+    "T3_receipts": "23702ccfad676580",
     "T4_needs": "10a1be2af4314710",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "5470a642a45c7869"
@@ -9433,7 +9433,7 @@
     "29808465",
     "42909904"
    ],
-   "receipts_on_cited_pmids": 16,
+   "receipts_on_cited_pmids": 18,
    "research_objective": "",
    "tracks": [
     "B"
@@ -9614,9 +9614,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "90834120048c9118",
+    "T1_cards": "8021f5869df6eb0c",
     "T2_pertinence": "8e52657c67b7cf9d",
-    "T3_receipts": "2a2ce6fa7102671b",
+    "T3_receipts": "5153c7b40ba5d4bf",
     "T4_needs": "a7a80e55c71b1e22",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "2302f3b36a077aa0"
@@ -9714,7 +9714,7 @@
     "40665325",
     "42397075"
    ],
-   "receipts_on_cited_pmids": 35,
+   "receipts_on_cited_pmids": 40,
    "research_objective": "",
    "tracks": [
     "A"
@@ -9967,9 +9967,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "1b03c19213149d81",
+    "T1_cards": "317f30dd61b40f91",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "121e5a8cd7ed72ab",
+    "T3_receipts": "a9f84825678448d4",
     "T4_needs": "55ff62f47762bab4",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "a51c161c63ba11d3"
@@ -10031,7 +10031,7 @@
     "34268881",
     "42397075"
    ],
-   "receipts_on_cited_pmids": 47,
+   "receipts_on_cited_pmids": 54,
    "research_objective": "",
    "tracks": [
     "A"
@@ -10253,9 +10253,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "d70eda537bee0cf0",
+    "T1_cards": "70cbd9ddea5e1aad",
     "T2_pertinence": "079230f81c69cb2e",
-    "T3_receipts": "4e9bffe6fc6b67e5",
+    "T3_receipts": "32f442fe385d762b",
     "T4_needs": "ac27518af19cc333",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "57198814e915cf0b"
@@ -10325,7 +10325,7 @@
     "42771346",
     "42909904"
    ],
-   "receipts_on_cited_pmids": 51,
+   "receipts_on_cited_pmids": 55,
    "research_objective": "",
    "tracks": [
     "A"
@@ -10545,9 +10545,9 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, minimum detectable effect about rho 0.15, independently verified): NO ADDED VALUE of a signed external network (rho 0.047) or a WWOX-enriched network (difference -0.0015) for ranking compounds by opposition of the six-gene module; the signature route is effect not detected, not excluded (rho 0.143, 0.007 under the 0.15 threshold, 90 pe…",
    "inputs": {
-    "T1_cards": "6247bc632fb3e1cc",
+    "T1_cards": "1937f3379ab2fcc2",
     "T2_pertinence": "1959a04e90dbf178",
-    "T3_receipts": "9bbbf16bdec4f428",
+    "T3_receipts": "b42b2dd1532d7c77",
     "T4_needs": "a3face7aa0d2e275",
     "T5_pharmacology": "07a3719a2976ec86",
     "T6_identity": "b95d3d12430d688c"
@@ -10715,7 +10715,7 @@
     "42035940",
     "42909904"
    ],
-   "receipts_on_cited_pmids": 73,
+   "receipts_on_cited_pmids": 78,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -10943,9 +10943,9 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, independently verified): the same result as CMP-04 - network routes NO ADDED VALUE, signature route not detected and not excluded (weak positive counter-evidence: lower bound 0.039, top-decile hit rate 15 percent); module transfer inconclusive (null 95th percentile 0.389 and p 0.060 on the producer's draw, 0.396 and 0.0595 on the verif…",
    "inputs": {
-    "T1_cards": "883fa306f76f63f5",
+    "T1_cards": "041e25346c3b91ad",
     "T2_pertinence": "4f588d870d868008",
-    "T3_receipts": "9e0dc63cec0e85ad",
+    "T3_receipts": "667792ea7ea6b16c",
     "T4_needs": "364bca1d317075b9",
     "T5_pharmacology": "dd38ed70d7c73b56",
     "T6_identity": "5947102b41b2b474"
@@ -11152,7 +11152,7 @@
     "42909904",
     "625308"
    ],
-   "receipts_on_cited_pmids": 103,
+   "receipts_on_cited_pmids": 111,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -11359,9 +11359,9 @@
    ],
    "exploratory_it7": "None. A diet has no compound target row, so neither P2 method applies, and the P3 negative says nothing about it.",
    "inputs": {
-    "T1_cards": "f6031e60997e2a0d",
+    "T1_cards": "bdfbd3f3fbb27ffd",
     "T2_pertinence": "d95f7e8dcd00a63d",
-    "T3_receipts": "c420b4c7507a3c1e",
+    "T3_receipts": "cbd235b7004b281a",
     "T4_needs": "744c0fd8813698d6",
     "T5_pharmacology": "ab6539460fdd860d",
     "T6_identity": "67350028339e1f89"
@@ -11467,7 +11467,7 @@
     "36828035",
     "42909904"
    ],
-   "receipts_on_cited_pmids": 58,
+   "receipts_on_cited_pmids": 61,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -11682,7 +11682,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "eee30198701a2d65",
+    "T1_cards": "e5ebee0a4d005e0d",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -11986,9 +11986,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "0ee15ad17336b705",
+    "T1_cards": "1db800f1ac544114",
     "T2_pertinence": "8b0a047e9ce40434",
-    "T3_receipts": "dcab56eca1c75397",
+    "T3_receipts": "1549a3586fb30425",
     "T4_needs": "503be10cec75e346",
     "T5_pharmacology": "5da5f03bb1490bdc",
     "T6_identity": "589dd4de63446384"
@@ -12140,7 +12140,7 @@
     "36537114",
     "37275776"
    ],
-   "receipts_on_cited_pmids": 35,
+   "receipts_on_cited_pmids": 37,
    "research_objective": "",
    "tracks": [
     "A"
@@ -12338,7 +12338,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "bde5aa726dc2af82",
+    "T1_cards": "6ee9f5c0ee07b4c4",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -12586,9 +12586,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "f410fc82ea406722",
+    "T1_cards": "28c9677ca9d3c25b",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "0eea1dc5323e0036",
+    "T3_receipts": "c6f1eac92273394f",
     "T4_needs": "e47c99263fff82cc",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "6bb7feb0f8155010"
@@ -12684,7 +12684,7 @@
     "24008736",
     "34268881"
    ],
-   "receipts_on_cited_pmids": 25,
+   "receipts_on_cited_pmids": 27,
    "research_objective": "",
    "tracks": [
     "A"
@@ -12912,9 +12912,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "7691df26591079a7",
+    "T1_cards": "bc2b3f855610630c",
     "T2_pertinence": "40d3f822d9a26184",
-    "T3_receipts": "8504f314fb713701",
+    "T3_receipts": "02f2f8c92de9c960",
     "T4_needs": "614b4e0a41c6a227",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "30921a9013e88d22"
@@ -13179,7 +13179,7 @@
     "42735667",
     "9168839"
    ],
-   "receipts_on_cited_pmids": 207,
+   "receipts_on_cited_pmids": 224,
    "research_objective": "",
    "tracks": [
     "A"
@@ -13478,9 +13478,9 @@
    ],
    "exploratory_it7": "None from P3 (a receptor-physiology question, not a transcript module; memantine and perampanel are card-linked and firewalled). P2: memantine and perampanel are usable by the network method (signed antagonist actions on GRIN and GRIA targets) and have no neural LINCS signature, so the signature method does not apply; the need has 179 linked records by targ…",
    "inputs": {
-    "T1_cards": "1e676d45bdf2c336",
+    "T1_cards": "1f645ff6fe0bd189",
     "T2_pertinence": "4744af9e5e721d31",
-    "T3_receipts": "64336f81bd208329",
+    "T3_receipts": "9d4ddf41eadd93b2",
     "T4_needs": "a9f2ecba72fedb1c",
     "T5_pharmacology": "83e16cf80f0d93c6",
     "T6_identity": "d72dab466f7f0934"
@@ -13738,7 +13738,7 @@
     "42837646",
     "9872743"
    ],
-   "receipts_on_cited_pmids": 86,
+   "receipts_on_cited_pmids": 97,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -13933,9 +13933,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "4a7914520be7e629",
+    "T1_cards": "b4379255bd412631",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "3c7856539de7c4f9",
+    "T3_receipts": "026e7e030a12f53c",
     "T4_needs": "c3cb663b4a8f81ca",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "1b6967b150a8ef31"
@@ -14001,7 +14001,7 @@
     "42397075",
     "42422765"
    ],
-   "receipts_on_cited_pmids": 96,
+   "receipts_on_cited_pmids": 111,
    "research_objective": "",
    "tracks": [
     "A"
@@ -14186,9 +14186,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "238d00bcc66194fb",
+    "T1_cards": "70e9062814585c1a",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "4e251fc4fa4c9a55",
+    "T3_receipts": "b94f264e72a12065",
     "T4_needs": "6cb13a89d47f10ac",
     "T5_pharmacology": "4cfc018740c85d41",
     "T6_identity": "c8a9075059e82981"
@@ -14292,7 +14292,7 @@
     "35292925",
     "36828035"
    ],
-   "receipts_on_cited_pmids": 96,
+   "receipts_on_cited_pmids": 103,
    "research_objective": "",
    "tracks": [
     "A"
@@ -14519,9 +14519,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "4ab5a7b8cd78a98a",
+    "T1_cards": "595b7cc99b89715d",
     "T2_pertinence": "db0343ccb25dda32",
-    "T3_receipts": "bf1a16e303205a2c",
+    "T3_receipts": "dfcdffb68d24aab3",
     "T4_needs": "f8af163a656e7af1",
     "T5_pharmacology": "8e5ccb8ab12853d1",
     "T6_identity": "c599af8bf00c008f"
@@ -14641,7 +14641,7 @@
     "32000863",
     "36537114"
    ],
-   "receipts_on_cited_pmids": 31,
+   "receipts_on_cited_pmids": 34,
    "research_objective": "",
    "tracks": [
     "A"
@@ -14874,9 +14874,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "725b0aec1d59462f",
+    "T1_cards": "d0a982ba9bbc3b79",
     "T2_pertinence": "904f40dca9a2c7f5",
-    "T3_receipts": "16fff434102ccf5f",
+    "T3_receipts": "e459b4b2b485416e",
     "T4_needs": "503be10cec75e346",
     "T5_pharmacology": "5da5f03bb1490bdc",
     "T6_identity": "61b1f388d5aca48f"
@@ -15019,7 +15019,7 @@
     "36537114",
     "40165594"
    ],
-   "receipts_on_cited_pmids": 25,
+   "receipts_on_cited_pmids": 27,
    "research_objective": "",
    "tracks": [
     "A"
@@ -15211,11 +15211,11 @@
    ],
    "exploratory_it7": "None from P3 (not the glycolysis module). P2: the need is exploration-only (direction uncertain) with 521 linked records by target association, 331 usable by the network method and 4 neural-signature records among them; association only, no direction toward a need, nothing evaluated.",
    "inputs": {
-    "T1_cards": "51727f4659ec4a59",
+    "T1_cards": "3e55bd9b7931272a",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "9ca304569d2c69a9",
+    "T3_receipts": "5179a9b366884ed6",
     "T4_needs": "34001ad580d89a15",
-    "T5_pharmacology": "39d3e6c4d9daea9a",
+    "T5_pharmacology": "be1496e7d6ce915a",
     "T6_identity": "b9cf666861d789c0"
    },
    "kind": "mechanism_class",
@@ -15289,7 +15289,7 @@
     "42111266",
     "42422765"
    ],
-   "receipts_on_cited_pmids": 88,
+   "receipts_on_cited_pmids": 105,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -15508,9 +15508,9 @@
    ],
    "exploratory_it7": "None. An ion has no signed target row for the network method and no neural LINCS perturbation; the P3 negative does not apply.",
    "inputs": {
-    "T1_cards": "8a1fc0a8bcf9e91f",
+    "T1_cards": "5e1d6923b689238d",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "1703f0a8cffe859d",
+    "T3_receipts": "034a0fad77cc0480",
     "T4_needs": "a9f2ecba72fedb1c",
     "T5_pharmacology": "219331179cc8894b",
     "T6_identity": "bafc117d5dd84908"
@@ -15604,7 +15604,7 @@
     "36967744",
     "41489401"
    ],
-   "receipts_on_cited_pmids": 52,
+   "receipts_on_cited_pmids": 55,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -15837,9 +15837,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "2b2934dafd1e3484",
+    "T1_cards": "02665d2c13b3e888",
     "T2_pertinence": "419afd58578b735f",
-    "T3_receipts": "22423b014a147a1c",
+    "T3_receipts": "86c25bf178bed40c",
     "T4_needs": "bbaa10de8747dfa1",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "8e6731310b854960"
@@ -15979,7 +15979,7 @@
     "42150425",
     "42909904"
    ],
-   "receipts_on_cited_pmids": 62,
+   "receipts_on_cited_pmids": 67,
    "research_objective": "",
    "tracks": [
     "A"
@@ -16167,7 +16167,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "5eee795fc2a18649",
+    "T1_cards": "d560da6f8f5374ce",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -16329,9 +16329,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "02615df48e3d3d35",
+    "T1_cards": "6e7e7e98bc8540d3",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "79bb0ad85aeca25d",
+    "T3_receipts": "fa46a8a1dbda3eda",
     "T4_needs": "e8f542e80e326fc9",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "c3a4ef400bf4e089"
@@ -16384,7 +16384,7 @@
     "36537114",
     "42422765"
    ],
-   "receipts_on_cited_pmids": 28,
+   "receipts_on_cited_pmids": 31,
    "research_objective": "",
    "tracks": [
     "A"
@@ -16489,7 +16489,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "4edb60af501eaaed",
+    "T1_cards": "7705b1f2c3bf5937",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c124efeb8d5edb82",
     "T4_needs": "97e5657152aa720b",
@@ -16682,9 +16682,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "e821d8a36c5fda20",
+    "T1_cards": "e524db1092d4a86c",
     "T2_pertinence": "1d8e37b50e10f4e0",
-    "T3_receipts": "169dab2a0035b762",
+    "T3_receipts": "aadbc8917409b621",
     "T4_needs": "04b598094105956f",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "af32521d73bf653e"
@@ -16887,7 +16887,7 @@
     "39684792",
     "42939870"
    ],
-   "receipts_on_cited_pmids": 43,
+   "receipts_on_cited_pmids": 47,
    "research_objective": "",
    "tracks": [
     "A"
@@ -17138,9 +17138,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "4a77ac07c9a083c0",
+    "T1_cards": "1db26b4d462ad5f0",
     "T2_pertinence": "403956ddfaf8ef49",
-    "T3_receipts": "d33f03703a3e44db",
+    "T3_receipts": "4639fb639b23f0c7",
     "T4_needs": "492f1e05d520cfd1",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "7de12fe35682551b"
@@ -17343,7 +17343,7 @@
     "40092791",
     "42397075"
    ],
-   "receipts_on_cited_pmids": 39,
+   "receipts_on_cited_pmids": 48,
    "research_objective": "",
    "tracks": [
     "A"

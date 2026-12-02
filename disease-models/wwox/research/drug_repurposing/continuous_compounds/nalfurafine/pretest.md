@@ -1,0 +1,11 @@
+# Nalfurafine, κ-opioid signaling and developmental myelination
+
+28 November 2026 UTC · Continuous compound #222 · context_policy: QUESTION_DRIVEN. [Program roadmap](../README.md)
+
+**Question.** Can κ-opioid receptor (KOR) engagement in an oligodendrocyte lineage improve first-sheath formation and conduction in WWOX loss? A separate acute neuronal response can reduce evoked release or recruitment. Remyelination after acquired injury, marker expression and pediatric developmental function represent distinct outcomes.
+
+**Prespecified comparison.** Verify free parent and native KOR response in matched developing WWOX and control preparations with a measurable myelin or conduction deficit. Track acute fixed-input recruitment and transmission, then count newly formed sheaths and measure absolute conduction after washout. Compare a lineage-restricted KOR perturbation with the unperturbed response, and keep a matched exposure and baseline viability assessment. Discriminate more precursors, greater maturation among surviving cells, and added myelin per axon. Biological unit is the animal or independent differentiation.
+
+**Discriminating prediction.** Durable improvement in sheath formation and conduction at matched retained axons and first recruitment, dependent on oligodendroglial KOR engagement, would support a developmental effect. A change confined to acute suppression, cell-number shifts, inflammatory injury contexts, or reporter-positive processes with unchanged conduction would lower priority. Separate any effect on spontaneous epileptiform activity from loss of physiological recruitment.
+
+**Source leads.** Compare acute neural pharmacology, oligodendrocyte differentiation and acquired remyelination against nalfurafine concentration and adjudicable clinical exposures. Verify which primary source shows lineage-specific KOR dependence and which reports functional conduction. No full-text coverage claimed here. [OPC and remyelination primary](https://doi.org/10.1002/glia.24583) · [Acquired demyelination study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7811802/) · [Neuronal KOR pharmacology](https://pmc.ncbi.nlm.nih.gov/articles/PMC7569314/) · [PMDA assessment](https://www.pmda.go.jp/files/000153525.pdf)

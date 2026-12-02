@@ -1,0 +1,39 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-42422765-04",
+ "event_at": "2026-11-29T22:10:00Z",
+ "analysis_at": "2026-11-29T22:10Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "42422765",
+  "doi": "10.1016/j.omta.2026.201791"
+ },
+ "prior_receipt": "FTR-20261128-42422765-03",
+ "reread_reason": "new_question_outside_prior_coverage",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "not_read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "read",
+  "tables": "not_read",
+  "discussion": "read",
+  "limitations": "not_read",
+  "supplementary": "read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID42422765_Obeid2026_PMC_r2.xml",
+ "source_fingerprint": "7bea83346b708e541d2c432e5da4029f69673e1abc3c6fe70926ad0e3ec2eef2",
+ "workflow": "ADV-351 SCI check of the external DisMech report MDT_11; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "One bounded read (operator lifted the restriction 2026-11-29) for five author questions; Figure 6, supplementary S7 and S8 viewed as images; no fetch, no contact.",
+  "verbatim_locator [Discussion] \"While transgene expression was not quantitatively normalized across promoter conditions\"",
+  "verbatim_locator [Discussion] \"Therapeutic rescue beyond this early postnatal window was not explored\"",
+  "verbatim_locator [Methods] \"Comparisons between two groups were performed using two-tailed unpaired Student’s t tests.\"",
+  "verbatim_locator [Methods] \"Data and code availability Not relevant.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv351_dismech_mdt11_sci_20261129/RESULT_ADV351_SCI_20261129.md"
+ ]
+}

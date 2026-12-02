@@ -1,0 +1,15 @@
+WW2 57-90 vs 125-414: [('TYR61:OH', 'TRP172:NE1', 2.87), ('TYR61:CD1', 'LEU146:O', 3.0), ('TYR61:CE2', 'GLY148:CA', 3.76), ('TYR61:CD2', 'HIS147:C', 3.96), ('ILE79:CG1', 'TRP172:CZ3', 4.13)]
+WW2 57-90 vs residues 91-124 linker: [('LEU90:C', 'ALA91:N', 1.33), ('ARG89:O', 'PHE92:N', 2.9), ('LEU90:O', 'PHE92:N', 3.02)]
+WW1 16-49 vs 100-124 (the report's SDR starts at 100): [('ASP16:OD2', 'ARG104:NH1', 8.16), ('THR49:CG2', 'ARG104:NH1', 10.77), ('ASP16:OD2', 'THR102:OG1', 11.45), ('ASP16:OD2', 'ARG106:NH2', 12.0), ('GLU17:N', 'ARG104:NH1', 12.18)]
+WW2-to-(125-414) heavy-atom pairs within 4.5 A: 37
+WW1-to-(100-414) heavy-atom pairs within 4.5 A: 0
+Q230 CA to Y293 OH: 13.70; to Y293 CA: 10.73
+Q230 CB to Y293 OH: 14.88; to Y293 CA: 11.79
+Q230 CD to Y293 OH: 17.06; to Y293 CA: 14.30
+Q230 CA to CA-centroid of residues 131-137 + 260: 17.41
+Q230 CA to all-atom centroid of residues 131-137 + 260: 17.34
+Q230 nearest atom (any) to residues 131-137 + 260 any atom: 12.05
+Q230 any atom to residue 260 any atom: 14.80
+Q230 any atom to Y293 any atom (nearest): 9.37
+Q230 side chain to Y293 side chain (nearest): 12.29
+Residue identities: {221: np.str_('THR'), 223: np.str_('ASP'), 230: np.str_('GLN'), 252: np.str_('PRO'), 282: np.str_('PRO'), 287: np.str_('TYR'), 293: np.str_('TYR'), 137: np.str_('GLY')}

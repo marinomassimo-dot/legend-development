@@ -1,0 +1,26 @@
+key	value	unit	source	locator
+rubin_randomized	203	infants	https://doi.org/10.1038/jp.2011.87	Results Study population
+rubin_cf_itt	91	infants	https://doi.org/10.1038/jp.2011.87	Table 2 control formula
+rubin_sf_itt	92	infants	https://doi.org/10.1038/jp.2011.87	Table 2 supplemented formula
+rubin_cf_rod_n	16	infants	https://doi.org/10.1038/jp.2011.87	Table 4 rod a-wave sensitivity and saturated amplitude
+rubin_sf_rod_n	23	infants	https://doi.org/10.1038/jp.2011.87	Table 4 rod a-wave sensitivity and saturated amplitude
+rubin_cf_rod_s	4.85	isomerizations_inverse_second_squared	https://doi.org/10.1038/jp.2011.87	Table 4 displayed descriptive mean
+rubin_sf_rod_s	5.73	isomerizations_inverse_second_squared	https://doi.org/10.1038/jp.2011.87	Table 4 displayed descriptive mean
+rubin_cf_rod_sem	0.50	isomerizations_inverse_second_squared	https://doi.org/10.1038/jp.2011.87	Table 4 displayed SEM
+rubin_sf_rod_sem	0.53	isomerizations_inverse_second_squared	https://doi.org/10.1038/jp.2011.87	Table 4 displayed SEM
+rubin_cf_rod_adj	4.1	isomerizations_inverse_second_squared	https://doi.org/10.1038/jp.2011.87	Table 4 note b; ROP excluded and adjusted for human milk intake
+rubin_sf_rod_adj	6.1	isomerizations_inverse_second_squared	https://doi.org/10.1038/jp.2011.87	Table 4 note b; ROP excluded and adjusted for human milk intake
+rubin_cf_plasma_baseline	1.71	ug_per_dL	https://doi.org/10.1038/jp.2011.87	Table 3 day 1; n=42
+rubin_sf_plasma_baseline	2.41	ug_per_dL	https://doi.org/10.1038/jp.2011.87	Table 3 day 1; n=37
+rubin_cf_plasma_40w	0.92	ug_per_dL	https://doi.org/10.1038/jp.2011.87	Table 3 40 weeks PMA; n=43
+rubin_sf_plasma_40w	10.30	ug_per_dL	https://doi.org/10.1038/jp.2011.87	Table 3 40 weeks PMA; n=36
+macaque_formula_lutein_cf	16	ug_per_L	https://doi.org/10.3390/nu9010051	Table 1 nonsupplemented formula
+macaque_formula_lutein_sf	248	ug_per_L	https://doi.org/10.3390/nu9010051	Table 1 supplemented mixed-carotenoid formula
+macaque_peripheral_lutein_cf	71	pmol_per_g	https://doi.org/10.3390/nu9010051	Results Section 3.4 and Figure 5; n=2
+macaque_peripheral_lutein_sf	196	pmol_per_g	https://doi.org/10.3390/nu9010051	Results Section 3.4 and Figure 5; n=2
+li_bco2_null_retina	0.55	ng_per_eye_pair	https://pmc.ncbi.nlm.nih.gov/articles/PMC5494257/	Results 3.3 Figure 3; mean of pooled determinations
+li_bco2_null_rpe_choroid	2.07	ng_per_eye_pair	https://pmc.ncbi.nlm.nih.gov/articles/PMC5494257/	Results 3.3 Figure 3; mean of pooled determinations
+aleman_mp_baseline	0.17	optical_density	https://doi.org/10.1167/iovs.06-0764	Results and Figure 4; eccentricity 0.2 degrees in analysis subset
+aleman_mp_followup	0.28	optical_density	https://doi.org/10.1167/iovs.06-0764	Results and Figure 4; eccentricity 0.2 degrees in analysis subset
+aleman_sensitivity_baseline	26.2	dB	https://doi.org/10.1167/iovs.06-0764	Results and Figure 4F; foveal absolute sensitivity
+aleman_sensitivity_followup	26.0	dB	https://doi.org/10.1167/iovs.06-0764	Results and Figure 4F; foveal absolute sensitivity

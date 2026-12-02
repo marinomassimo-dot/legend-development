@@ -1,0 +1,37 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-26791223-03",
+ "event_at": "2026-11-29T21:23:00Z",
+ "analysis_at": "2026-11-29T21:21Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "26791223",
+  "doi": "10.1523/JNEUROSCI.3608-15.2016"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "files/fulltext/PMID26791223_Liu2016_epmc_core.json",
+ "source_fingerprint": "0b67552b893b5e22c93af89479ccfe9325255cf72c35c4de8a21a2e71737212a",
+ "workflow": "ADV-350 SCI check of the external DisMech report MDT_10; context_policy QUESTION_DRIVEN; abstract from the Europe PMC REST core record (also read through the PubMed tool)",
+ "evidence_basis": [
+  "Abstract only by SCI (the delegate D3 read the full text; its table is kept beside the result). Question: which myelin process the adult clemastine rescue measured and what the abstract states about timing.",
+  "verbatim_locator [Abstract] \"Impaired myelination was rescued by oral clemastine treatment, and was associated with enhanced oligodendrocyte progenitor differentiation and epigenetic changes.\"",
+  "verbatim_locator [Abstract] \"for 2 weeks in adult mice following social isolation\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv350_dismech_mdt10_sci_20261129/RESULT_ADV350_SCI_20261129.md"
+ ]
+}

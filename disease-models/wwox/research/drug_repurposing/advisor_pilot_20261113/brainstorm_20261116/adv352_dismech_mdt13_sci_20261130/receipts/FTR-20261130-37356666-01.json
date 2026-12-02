@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261130-37356666-01",
+ "event_at": "2026-11-30T17:00:00Z",
+ "analysis_at": "2026-11-30T17:00Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "37356666",
+  "doi": "10.1016/j.jlr.2023.100407"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID37356666_PMC10388205_europepmc.xml",
+ "source_fingerprint": "7b1dec1501d3fd668d3284c5776cda8c048ecdc1fba621717d8c8ab07d004bc8",
+ "workflow": "ADV-352 SCI check of the external DisMech report MDT_13; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Targeted sentence read: brain evidence in the review.",
+  "verbatim_locator [Text] \"it is high in developing brain during the period of myelination and then is much lower in adult brain\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv352_dismech_mdt13_sci_20261130/RESULT_ADV352_SCI_20261130.md"
+ ]
+}

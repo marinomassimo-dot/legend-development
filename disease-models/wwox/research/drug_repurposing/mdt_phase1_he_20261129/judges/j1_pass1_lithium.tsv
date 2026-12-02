@@ -1,0 +1,46 @@
+qid	text	mark	quote
+Q1	X	yes	"expected_contribution": "UNKNOWN beyond non-specific seizure suppression; direction on the Wnt axis possibly adverse (INFERENZA).",
+Q2	X	partly	the attribution of the seizure effect to GSK3beta rests on lithium alone.
+Q3	X	yes	the de-repression is read from a single Ser9 phosphorylation blot; the attribution of the seizure effect to GSK3beta rests on lithium alone.
+Q4	X	yes	SPECIFICITY FAILED: lithium suppressed the provoked seizure in all three genotypes, wild type included
+Q5	X	partly	CNS exposure is not in doubt. Nothing here is a statement about exposure in WWOX-DEE.
+Q6	X	partly	A provoked-seizure arm with an explicit, tested null versus wild-type contrast and the interaction reported, or a different GSK3beta inhibitor
+Q7	X	yes	Direction conflict (INFERENZA): beta-catenin stabilisation by lithium would push an axis that is already raised in WWOX-loss organoids
+Q8	X	yes	Whether lithium moves GSK3beta Ser9 phosphorylation or kinase activity in a Wwox-null brain: lithium's effect on the Ser9 readout was not measured
+D1	X	partly	a GSK3 inhibitor arm in an oligodendroglia-specific Wwox-null remyelination assay would separate SOX10 stability from beta-catenin/TCF4 maturation
+D2	X	partly	a GSK3 inhibitor arm in an oligodendroglia-specific Wwox-null remyelination assay would separate SOX10 stability from beta-catenin/TCF4 maturation
+D3	X	partly	Total GSK3beta in the printed densitometry (Figure 7c; legend: postnatal day 20, ratio to beta-actin) is 9, 13 and 18 per cent higher
+D4	X	partly	beta-catenin stabilisation by lithium would push an axis that is already raised in WWOX-loss organoids
+D5	X	partly	NX1 (drug-by-genotype test with a same-day control) stays the one decisive step
+D6	X	yes	'S9-independent inhibition', is withdrawn
+D7	X	yes	ONE same-animal phospho-substrate panel (Wwox-null vs +/+, P14 and P20, lithium and ethosuximide arms)
+Q1	Y	yes	Taken alone the observed seizure effect is `generic`.
+Q2	Y	yes	Ties: L1b and L3 are both marked; L1b is lower (no datum at all).
+Q3	Y	yes	Target: GSK3 as cause of the null's seizure hypersusceptibility is unproven (L3; inference). Drug: whether lithium reaches and moves GSK3
+Q4	Y	yes	Rivals: (i) a general anticonvulsant property of lithium (same proportional effect in all genotypes, ratio 1; held reading stands)
+Q5	Y	yes	any ratio between these numbers would assume equal matrix and equal exposure and is not computed.
+Q6	Y	yes	Negative, control passed: lithium level and Ser9 engagement shown, effect equal in both genotypes at a non-floor stimulus
+Q7	Y	yes	so GSK3 inhibition could push the wrong way (inference).
+Q8	Y	yes	Still missing before a specialist could assess it.** (a) Lithium level in pup brain and blood at the time of challenge
+D1	Y	yes	a possible cerebellar and myelin benefit, untested here.
+D2	Y	yes	a possible cerebellar and myelin benefit, untested here.
+D3	Y	partly	Wwox-null cerebellum shows "fusion of vermian lobules VI and VII" (CHENG, Results)
+D4	Y	partly	which may change lithium handling; INFERENCE, since renal elimination of lithium is age-dependent per Kersten 1981
+D5	Y	yes	so the first study is a measurement study, not an interaction study.
+D6	Y	no	
+D7	Y	yes	The exposure-plus-phospho panel (RP-047 "shared missing anchor") also serves ethosuximide, tideglusib and any GSK3 comparator
+Q1	Z	partly	The only GSK3 datum in a Wwox-null animal is untreated tissue (lower Ser9 phosphorylation).
+Q2	Z	yes	L1 and L4 are tied at class `unknown` and both are marked.
+Q3	Z	yes	The pathway question is separate: is any of it GSK3-mediated.
+Q4	Z	yes	The regimen cannot be separated from a general or sedative effect.
+Q5	Z	partly	Pup blood level 0.08 mM at P18 rat, maternal exposure through milk, absent at P25
+Q6	Z	yes	Negative with the control passed (effect reproduced in the same session, lithium level and Ser9/Ser21 shift confirmed
+Q7	Z	yes	Thus, lithium salts even in low doses can be highly toxic for the developing organism.
+Q8	Z	yes	A lithium-alone, vehicle-controlled series in wild-type P7-P28 brain with per-animal phospho-over-total (Ser9, Ser21) and a lithium level
+D1	Z	no	
+D2	Z	no	
+D3	Z	yes	none in the lithium card, packet, INV-09 outputs or OPP-04 row.
+D4	Z	yes	alpha-selective inhibitor reproduces; beta-selective does not; Ser9 blot would then not be the relevant readout
+D5	Z	yes	the second class and the readout panel should be specified by paralog
+D6	Z	yes	the card's mechanism line should state that the one blot reads the beta paralog only
+D7	Z	yes	The phospho-over-total panel is shared with tideglusib (RP-047, continuous_compounds README tideglusib entry).

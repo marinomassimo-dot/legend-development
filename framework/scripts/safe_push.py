@@ -59,11 +59,11 @@ remote name and walk the whole push workflow (2026-09-24; nothing was published)
      applies to every publisher, `--serialize` or not; a repository without `framework/scripts/repurposing_view.py` skips it; nothing is loosened and nothing is written.
 
   12. Free space is checked at the START and again just before the gate (2026-11-24, ADV-207): `/` was 100% full (219 MB free) and a landing died midway with 'No space left on device'. The tool refuses,
-     before any lock, gate or merge, when the directory the gate builds a clone in (tempfile's: TMPDIR, else /tmp) or the repository's own filesystem has less than 2 GB free, names the number and
+     before any lock, gate or merge, when the directory the gate builds a clone in (tempfile's: TMPDIR, else /tmp) or the repository's own filesystem has less than MIN_FREE_GB free (1.5 GB, step 18; 2 GB until 2026-11-28), names the number and
      the path, and points at `tmp_clone_report.py` once that tool exists. 2 GB = twice the MEASURED peak of one release-mode gate clone: `public_release_gate.py --mode release` run with TMPDIR set to
      an empty folder and `du -sk` of it sampled every 2 s: peak 856,524 KB (tar of `git archive HEAD` 425 MB plus its extraction), clean tree, PASS. The staging-mode gate that this tool runs builds NO clone
      (same sampling: peak 4 KB). `--regenerate-derived` builds a candidate tree under `<tmp>/legend-candidate-tree-*` (the path of the 04:50Z incident): sampled the same way its peak is 444,432 KB with the
-     default checks and with `--all`, so the release-mode clone is the larger of the two. The merge writes only the changed files; the 2 GB is headroom for the larger run and the object store.
+     default checks and with `--all`, so the release-mode clone is the larger of the two. The merge writes only the changed files; the 2 GB set then was headroom for the larger run and the object store.
      `LEGEND_SAFE_PUSH_MIN_FREE_GB` overrides the threshold (tests, or an operator who knows better). Read-only; an unreadable filesystem does not refuse.
 
   13. Landing suites (THE DEFAULT under `--serialize` since 2026-11-25, ADV; `--landing-suites` asks by name, also without `--serialize`): after the merge and any regeneration, before the gate, the suites that
@@ -71,9 +71,11 @@ remote name and walk the whole push workflow (2026-09-24; nothing was published)
      in a throwaway shared clone of the remote tip, and only a failing test line that is not there refuses (a suite already red on the tip prints `PRE-EXISTING RED` with the failing tests and the push goes on, the §21d wording "turns no green
      suite red"). A selection that cannot be built is said and does not refuse. `--no-landing-suites` (with `--serialize`) skips them and adds an empty commit carrying the trailer `Landing-Suites: skipped
      (--no-landing-suites)`, so the skip is in the published history. This holds the landing lock for as long as the suites take (95 s for an 8-suite selection on 2026-11-25). A selection is not the release battery.
+     A publisher that has to WAIT for the lock first runs the selected short suites (release surface, structured data, documented commands) on its own HEAD against the merge base with the tracking ref, and a red one
+     refuses it before it takes the lock; the early run stops as soon as the lock is its to take (2026-11-28: five suite-red refusals in four days, each after a wait). The full selection still runs under the lock.
 
   14. Concurrent checks (THE DEFAULT under `--serialize`, 2026-11-25, ADV): the view checks, the gate and the landing suites start together instead of one after another. The gate reads the live worktree, so the
-     suites do not run in it: they run in a throwaway clone of the commit being gated (`git clone --no-hardlinks`, only `files/` hard-linked when the checkout has one), removed by this tool on success, refusal,
+     suites do not run in it: they run in a throwaway clone of the commit being gated (`git clone --shared`, the objects borrowed, only `files/` hard-linked when the checkout has one), removed by this tool on success, refusal,
      error, SIGTERM and Ctrl-C (a SIGKILL leaves `<tmp>/legend-landing-suites-*`). Refusals and their order are unchanged: suites, unclean tree, views, gate; a refusal stops what is still running. When no clone
      can be built the suites run in the worktree after the gate and the views have finished. `--serial-checks` runs everything one after another and adds an empty commit with the trailer
      `Landing-Checks: serial (--serial-checks)`. `LANDING CHECKS parallel: ...` gives the wall time and each part. Kept after the first ten such landings (median lock held 138.5 s against 250 s).
@@ -90,9 +92,13 @@ remote name and walk the whole push workflow (2026-09-24; nothing was published)
      about 0.93 GB, and the 2 GB floor of step 12 did not see a second one). A LIVE heavy run is a `safe_push.py` that has a child process (a publisher waiting in the queue has none and writes
      nothing), a `run_release_regressions.py`, a release-mode `public_release_gate.py` or a `candidate_tree_freshness.py`, seen in /proc, so older copies and other repositories count too; this
      process, its parents and its children are not counted, nor is a test fixture (LEGEND_SAFE_PUSH_ROOT set). Declared peaks: PEAK_GB. Under the lock, before the merge and the regeneration, and
-     again before the parallel checks, the floor is 2 GB PLUS the declared peaks of those runs: when it is not met the tool WAITS (`LEGEND_SAFE_PUSH_DISK_WAIT_S`, default 600 s) and refuses only
+     again before the parallel checks, the floor is MIN_FREE_GB PLUS the declared peaks of those runs: when it is not met the tool WAITS (`LEGEND_SAFE_PUSH_DISK_WAIT_S`, default 600 s) and refuses only
      if the space does not come back; with no live run it refuses at once, as before. At the start, a `--serialize` push whose shortage the live runs account for (they will give it back) joins the
      queue instead of being refused. A waiting publisher has no child, so two of them never wait for each other. Not covered: two publishers that pass the check in the same instant.
+
+  18. Floor and declared peak after the shared suite clone (2026-11-28, ADV decision; HE_DISK_PEAK_20261128.md). Two real pushes sampled: a candidate tree of 0.48 GB, then a suite clone of
+     0.48 GB, never both at once. Computed, not sampled: a red suite adds a base clone beside the suite clone, about 0.97 GB. MIN_FREE_GB = 1.5, the laboratory's 1.0 GB stop line plus one green
+     push; PEAK_GB of a publisher = 1.0, the red case. The release battery was not measured again and keeps 1.4.
 
 Usage: safe_push.py <remote> [<branch>] [--expect-sha <rev>] [--serialize [--lock-timeout <s>] [--no-regenerate-derived] [--no-landing-suites] [--serial-checks] [--no-copied-sentence-check]] [--landing-suites]      (default branch: main)
 """
@@ -185,14 +191,14 @@ def stale_derived_views(runner=None) -> str:
     return ""
 
 
-# Free space the gate needs where it builds its clean clone (tempfile's directory: TMPDIR, else /tmp). MEASURED 2026-11-24 (ADV-207): see the module docstring, item 12.
-MIN_FREE_GB = float(os.environ.get("LEGEND_SAFE_PUSH_MIN_FREE_GB", "2"))
+# Free space a push needs where it builds its temporary copies (tempfile's directory: TMPDIR, else /tmp) and in the repository. See the module docstring, items 12 and 18.
+MIN_FREE_GB = float(os.environ.get("LEGEND_SAFE_PUSH_MIN_FREE_GB", "1.5"))
 CLONE_REPORT = ROOT / "framework" / "scripts" / "tmp_clone_report.py"
 
 
-# Declared peak, in GB, of the scratch copies one live run of each tool holds (step 17; ADV-299 trace of 2026-11-28 for safe_push, the step 12 measurements for the other two; a battery is
-# taken as large as a publisher).
-PEAK_GB = {"safe_push.py": 1.4, "run_release_regressions.py": 1.4, "public_release_gate.py": 0.86, "candidate_tree_freshness.py": 0.45}
+# Declared peak, in GB, of the scratch copies one live run of each tool holds (steps 17 and 18: the sampled pushes of 2026-11-28 for safe_push, the step 12 measurements for the gate and the
+# regeneration; the battery keeps the 1.4 it was given as large as the publisher of that day, not measured since).
+PEAK_GB = {"safe_push.py": 1.0, "run_release_regressions.py": 1.4, "public_release_gate.py": 0.86, "candidate_tree_freshness.py": 0.45}
 DISK_WAIT_S = float(os.environ.get("LEGEND_SAFE_PUSH_DISK_WAIT_S", "600"))
 DISK_POLL_S = 10.0
 PROC = Path(os.environ.get("LEGEND_SAFE_PUSH_PROC_ROOT", "/proc"))
@@ -270,7 +276,7 @@ def free_space_refusal(floor: float | None = None, why: str = "") -> str:
     if worst is None:
         return ""
     hint = " List your dead clones with `python3 framework/scripts/tmp_clone_report.py`." if CLONE_REPORT.is_file() else ""
-    return (f"free space {worst[0]:.1f} GB at {worst[1]} is below {floor:g} GB ({why or 'twice the measured peak, 0.86 GB, of one release-mode gate clone'}): remove a clone or a scratch folder of yours first.{hint} "
+    return (f"free space {worst[0]:.1f} GB at {worst[1]} is below {floor:g} GB ({why or 'the 1.0 GB stop line plus the 0.5 GB one push writes'}): remove a clone or a scratch folder of yours first.{hint} "
             "Nothing was gated or pushed.")
 
 
@@ -374,14 +380,14 @@ class Background:
 
 @contextlib.contextmanager
 def suite_clone(sha: str, remote: str):
-    """(clone, '') of `sha` in a throwaway folder, or (None, why). The recipe of the release battery: `git clone --no-hardlinks`, only `files/` hard-linked (a hard-linked whole copy lets a suite
-    rewrite tracked files of the real checkout). The remote-tracking refs of `remote` are copied so a suite sees them as in the worktree. The folder is removed on the way out, whatever happened."""
+    """(clone, '') of `sha` in a throwaway folder, or (None, why). `git clone --shared` (the object database is borrowed, not copied: 816 of 1283 MB per push, 2026-11-28), a checkout of its own, only `files/` hard-linked
+    (a hard-linked whole copy lets a suite rewrite tracked files of the real checkout). The remote-tracking refs of `remote` are copied so a suite sees them as in the worktree. The folder is removed on the way out, whatever happened."""
     holder, clone, why = None, None, ""
     try:
         try:
             holder = Path(tempfile.mkdtemp(prefix=SUITE_CLONE_PREFIX))
             target = holder / "repo"
-            steps = [("git", "clone", "-q", "--no-hardlinks", "--no-checkout", str(ROOT), str(target))]
+            steps = [("git", "clone", "-q", "--shared", "--no-checkout", str(ROOT), str(target))]
             if (ROOT / "files").exists():
                 steps.append(("cp", "-al", str(ROOT / "files"), str(target / "files")))
             if remote in run("git", "remote").stdout.split():      # a URL or a path has no remote-tracking refs to copy
@@ -404,11 +410,34 @@ def suite_clone(sha: str, remote: str):
                 print(f"WARNING: the suite clone {holder} could not be removed completely; remove it by hand", flush=True)
 
 
-def _run_suite(entry: str, cwd: Path) -> tuple[str, set[str], str, float]:
-    """(PASS|RED|TIMEOUT, the failing test lines, one line saying why, seconds) of one selector entry (`path` or `path Class`) run in `cwd`."""
+def _run_or_yield(argv: list[str], yield_now, **kw):
+    """`subprocess.run` that gives up (None) as soon as `yield_now()` is true; the child is killed on that and on any exception (a SIGTERM raises here)."""
+    child = subprocess.Popen(argv, stdout=subprocess.PIPE, stderr=subprocess.PIPE, **kw)
+    deadline = time.time() + SUITE_TIMEOUT_S
+    try:
+        while True:
+            try:
+                out, err = child.communicate(timeout=1)
+                return subprocess.CompletedProcess(argv, child.returncode, out, err)
+            except subprocess.TimeoutExpired:
+                if time.time() > deadline:
+                    raise
+                if yield_now():
+                    return None
+    finally:
+        if child.poll() is None:
+            child.kill()
+            child.communicate()
+
+
+def _run_suite(entry: str, cwd: Path, yield_now=None) -> tuple[str, set[str], str, float]:
+    """(PASS|RED|TIMEOUT|YIELDED, the failing test lines, one line saying why, seconds) of one selector entry (`path` or `path Class`) run in `cwd`."""
     started, env = time.time(), dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
     try:
-        done = subprocess.run([sys.executable, "-B", *entry.split()], cwd=cwd, env=env, stdin=subprocess.DEVNULL, capture_output=True, text=True, errors="replace", timeout=SUITE_TIMEOUT_S)
+        argv, kw = [sys.executable, "-B", *entry.split()], dict(cwd=cwd, env=env, stdin=subprocess.DEVNULL, text=True, errors="replace")
+        done = _run_or_yield(argv, yield_now, **kw) if yield_now else subprocess.run(argv, capture_output=True, timeout=SUITE_TIMEOUT_S, **kw)
+        if done is None:
+            return "YIELDED", set(), "", time.time() - started
     except (subprocess.TimeoutExpired, OSError) as exc:
         return ("TIMEOUT" if isinstance(exc, subprocess.TimeoutExpired) else "RED"), {type(exc).__name__}, type(exc).__name__, time.time() - started
     if done.returncode == 0:
@@ -460,11 +489,14 @@ def landing_selection(base: str) -> list[str] | None:
         sys.dont_write_bytecode = wrote_bytecode
 
 
-def landing_check(base: str, picked: list[str], where: Path) -> str:
-    """Run `picked` in `where`. Returns '' when nothing this push turns red, else the refusal text."""
+def landing_check(base: str, picked: list[str], where: Path, yield_now=None) -> str:
+    """Run `picked` in `where`. Returns '' when nothing this push turns red, else the refusal text. With `yield_now`, give up ('', said) once it is true."""
     reds: dict[str, set[str]] = {}
     for entry in picked:
-        word, failing, why, seconds = _run_suite(entry, where)
+        word, failing, why, seconds = ("YIELDED", set(), "", 0.0) if yield_now and yield_now() else _run_suite(entry, where, yield_now)
+        if word == "YIELDED":
+            print(f"EARLY CHECK stopped at {entry}: the lock came free; the full selection runs under it", flush=True)
+            return ""
         if word != "PASS":
             reds[entry] = failing
         print(f"LANDING-SUITE {word} {entry} ({seconds:.0f}s)" + (f": {why[:200]}" if why else ""), flush=True)
@@ -546,6 +578,26 @@ def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> s
         return (f"publication gate exit {gate.returncode} -- not PASS. Nothing was pushed.\n"
                 + "\n".join(l for l in gate.stdout.splitlines() if "[BLOCK]" in l))
     return ""
+
+
+# 2026-11-28 (HE): the suites behind the five suite-red refusals of 2026-11-25..28, each of which had first waited in the queue (154-336 s) and held the lock (up to 156 s).
+# Together about 50 s. Run only by a publisher that has to wait anyway; the full selection still runs under the lock on the merged tip.
+EARLY_SUITES = ("scripts/test_release_surface.py", "scripts/test_structured_data_integrity.py", "scripts/test_documented_commands.py")
+
+
+def early_check(remote: str, branch: str, lock_is_mine) -> str:
+    """The selected EARLY_SUITES on HEAD while another publisher has the lock: '' when nothing is turned red or nothing can be judged, else the refusal. No fetch: a waiter that fetched could
+    collide with the holder's fetch on the shared refs, so the base is the merge base with the tracking ref as it stands."""
+    known = run("git", "rev-parse", "--verify", "--quiet", f"refs/remotes/{remote}/{branch}").stdout.strip()
+    base = run("git", "merge-base", known, "HEAD").stdout.strip() if known else ""
+    picked = [e for e in (landing_selection(base) or []) if e.split()[0] in EARLY_SUITES] if base else []
+    if not picked:
+        return ""
+    started = time.time()
+    print(f"EARLY CHECK while waiting: {len(picked)} of the landing suites on HEAD", flush=True)
+    refusal = landing_check(base, picked, ROOT, lock_is_mine)
+    print(f"EARLY CHECK {'RED' if refusal else 'ended'} after {time.time() - started:.0f}s", flush=True)
+    return refusal and (refusal + "\nSaid by the early check, before the lock. If the failure needs commits of the remote tip that you have not merged, merge it and run safe_push again.")
 
 
 def fail(msg: str) -> int:
@@ -664,6 +716,18 @@ def main(argv: list[str]) -> int:
             if not waited:
                 print(f"waiting for the landing lock {lock_path}: queue position {pos} of {n}" + (" (another publisher is gating)" if pos <= 1 else ""), flush=True)
                 waited = True
+                def lock_is_mine() -> bool:      # takes the lock when this ticket's turn has come: an idle lock must not wait for the early check
+                    if queue.position()[0] > 1:
+                        return False
+                    try:
+                        fcntl.flock(lock_fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                        return True
+                    except OSError:
+                        return False
+                red = early_check(remote, branch, lock_is_mine) if landing else ""
+                if red:
+                    return fail(red)
+                continue      # the lock may have come free while the early check ran
             if lock_timeout is not None and time.time() - t0 > lock_timeout:
                 return fail(f"the landing lock was not free within {lock_timeout}s. Nothing was gated or pushed.")
             time.sleep(2)

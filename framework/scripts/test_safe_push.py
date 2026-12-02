@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regressions for safe_push.py — every one is a refusal path, because the refusals are the tool."""
 from __future__ import annotations
-import os, subprocess, sys, time, unittest
+import fcntl, os, subprocess, sys, time, unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -276,6 +276,22 @@ class SafePushDiskCountsLiveRuns(unittest.TestCase):
         usage = mock.Mock(side_effect=lambda p: mock.Mock(free=free_gb.pop(0) * 1e9 if len(free_gb) > 1 else free_gb[0] * 1e9))
         return (mock.patch.object(sp.shutil, "disk_usage", usage), mock.patch.object(sp, "live_heavy_runs", side_effect=runs),
                 mock.patch.object(sp, "MIN_FREE_GB", 2.0), mock.patch.object(sp, "DISK_POLL_S", 0.01))
+
+    def test_the_declared_floor_and_publisher_peak_of_step_18(self) -> None:
+        from unittest import mock
+        with mock.patch.dict(os.environ):
+            os.environ.pop("LEGEND_SAFE_PUSH_MIN_FREE_GB", None)      # this module sets 0 for the other tests
+            sp = _load_tool()
+        self.assertEqual((sp.MIN_FREE_GB, sp.PEAK_GB["safe_push.py"], sp.PEAK_GB["run_release_regressions.py"]), (1.5, 1.0, 1.4))
+        free = lambda gb: mock.patch.object(sp.shutil, "disk_usage", return_value=mock.Mock(free=gb * 1e9))
+        with free(1.6):
+            self.assertEqual(sp.free_space_refusal(), "")
+        with free(1.4):
+            self.assertIn("below 1.5 GB", sp.free_space_refusal())
+        other = [(777, "safe_push.py", sp.PEAK_GB["safe_push.py"])]
+        for gb, refused in ((2.6, False), (2.4, True)):
+            with free(gb), mock.patch.object(sp, "live_heavy_runs", return_value=other), mock.patch.object(sp, "DISK_POLL_S", 0.01), mock_wait(sp, 0.05):
+                self.assertEqual("below 2.5 GB" in sp.wait_for_space(), refused, gb)
 
     def test_space_that_covers_one_clone_but_not_a_second_run_is_waited_for_then_refused(self) -> None:
         sp = _load_tool()
@@ -846,6 +862,75 @@ class SafePushLandingSuites(unittest.TestCase):
             self.assertEqual(self._remote_main(bare), before)
 
 
+class SafePushEarlyCheck(unittest.TestCase):
+    """A publisher that has to wait runs the short suites meanwhile (2026-11-28): a red one is said while the lock is still held by someone else."""
+    _repo = SafePushRefusals._repo
+    _with_bare_remote = SafePushRefusals._with_bare_remote
+    _remote_main = SafePushRefusals._remote_main
+    publish = SafePushLandingSuites.publish
+    commit_all = SafePushLandingSuites.commit_all
+    SELECT = ("def changes(root, base):\n    return [('M', 'x')]\n"
+              "def select(changed, root):\n    return ['scripts/test_release_surface.py']\n")
+
+    def start_behind_a_held_lock(self, td: str, suite: str):
+        root, bare = self._with_bare_remote(td)
+        for rel, text in (("framework/scripts/landing_suites.py", self.SELECT), ("scripts/test_release_surface.py", "print('ok')\n")):
+            (root / rel).parent.mkdir(parents=True, exist_ok=True)
+            (root / rel).write_text(text, encoding="utf-8")
+        self.commit_all(root, "green on the remote tip")
+        subprocess.run(["git", "-C", str(root), "push", "-q", "origin", "HEAD:refs/heads/main"], check=True)
+        (root / "scripts" / "test_release_surface.py").write_text(suite, encoding="utf-8")
+        self.commit_all(root, "mine")
+        lock = open(root / ".git" / "legend_land.lock", "a+")
+        self.addCleanup(lock.close)
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        env = dict(os.environ, LEGEND_SAFE_PUSH_ROOT=str(root), LEGEND_SAFE_PUSH_GATE=str(root / "scripts" / "gate.py"), LEGEND_SAFE_PUSH_REGEN=str(root.parent / "no_regen.py"))
+        child = subprocess.Popen([sys.executable, str(TOOL), "origin", "main", "--serialize", "--lock-timeout", "60"], stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, env=env)
+        self.addCleanup(lambda: child.poll() is None and child.kill())
+        return root, bare, lock, child
+
+    def test_a_red_short_suite_refuses_while_the_lock_is_still_held(self) -> None:
+        with TemporaryDirectory() as td:
+            root, bare, lock, child = self.start_behind_a_held_lock(td, SafePushLandingSuites.RED)
+            before = self._remote_main(bare)
+            out, err = child.communicate(timeout=50)
+            self.assertEqual(child.returncode, 1, out)
+            self.assertIn("EARLY CHECK RED", out)
+            self.assertNotIn("landing lock acquired", out)
+            self.assertIn("before the lock", err)
+            self.assertEqual(self._remote_main(bare), before)
+
+    def test_a_green_short_suite_goes_on_to_the_lock(self) -> None:
+        with TemporaryDirectory() as td:
+            root, bare, lock, child = self.start_behind_a_held_lock(td, "print('still ok')\n")
+            seen = ""
+            while "EARLY CHECK ended" not in seen:
+                line = child.stdout.readline()
+                self.assertTrue(line, seen)
+                seen += line
+            fcntl.flock(lock, fcntl.LOCK_UN)
+            out, err = child.communicate(timeout=50)
+            self.assertEqual(child.returncode, 0, err)
+            self.assertIn("PUBLISHED", out)
+
+    def test_the_early_run_stops_when_the_lock_comes_free(self) -> None:
+        with TemporaryDirectory() as td:
+            mark = str(Path(td) / "ran_once")
+            slow_first = f"import os, time\nif not os.path.exists({mark!r}):\n    open({mark!r}, 'w').close()\n    time.sleep(40)\n"
+            root, bare, lock, child = self.start_behind_a_held_lock(td, slow_first)
+            deadline = time.time() + 20
+            while not Path(mark).exists():
+                self.assertLess(time.time(), deadline)
+                time.sleep(0.1)
+            freed = time.time()
+            fcntl.flock(lock, fcntl.LOCK_UN)
+            out, err = child.communicate(timeout=50)
+            self.assertEqual(child.returncode, 0, err)
+            self.assertIn("EARLY CHECK stopped at", out)
+            self.assertIn("PUBLISHED", out)
+            self.assertLess(time.time() - freed, 30)
+
+
 class SafePushParallelChecks(unittest.TestCase):
     """Concurrent checks (2026-11-25, ADV): under `--serialize` the view checks, the gate and the landing suites run together, the suites in a throwaway clone of the gated commit because the gate
     reads the worktree. Refusals and their order are the serial ones; the clone is removed whatever happens; `--serial-checks` is recorded in the history."""
@@ -942,6 +1027,18 @@ class SafePushParallelChecks(unittest.TestCase):
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
             self.assertEqual((root / "files" / "held.bin").read_text(), "held\n")
             self.assertEqual((root / "files" / "held.bin").stat().st_nlink, 1)
+
+    def test_the_suite_clone_borrows_the_objects_instead_of_copying_them(self) -> None:
+        # 2026-11-28, disk: the copied object database was 816 of the clone's 1283 MB on every push.
+        with TemporaryDirectory() as td:
+            suite = ("import pathlib, sys\n"
+                     "objects = pathlib.Path('.git/objects')\n"
+                     "copied = [p for p in objects.rglob('*') if p.is_file() and p.parent.name != 'info']\n"
+                     "sys.exit(0 if (objects / 'info' / 'alternates').is_file() and not copied else 1)\n")
+            root, bare = self.with_suites(td, {"borrows.py": suite})
+            r = self.publish(root, "--serialize")
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertIn("LANDING-SUITE PASS suites/borrows.py", r.stdout)
 
     def test_serial_checks_run_in_the_worktree_and_are_recorded_in_the_history(self) -> None:
         with TemporaryDirectory() as td:

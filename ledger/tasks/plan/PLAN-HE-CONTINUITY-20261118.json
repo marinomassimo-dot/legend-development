@@ -1527,12 +1527,13 @@
     },
     {
      "step": "At the first normal resumption after the weekly quota reset, read the HE token-yield brief at /home/desktop/legend-development/files/coordination/adv-codex-loop/HE_TOKEN_YIELD_PILOT_20261128.md and apply it to the first suitable routine CI or landing verification in the existing queue. Measure through accepted delivery at identical verification coverage. Preserve SCI throughput and keep demonstrated savings in the existing guidance.",
-     "status": "IN_PROGRESS",
+     "status": "DONE",
      "owner": "plan",
      "source": "files/coordination/adv-codex-loop/HE_TOKEN_YIELD_PILOT_20261128.md",
      "accepted_at": "2026-11-26T18:39:33Z",
      "authorised_by": "Operator instruction 2026-11-26: take the HE pilot at the Claude Code quota reset using the existing recovery path",
-     "updated_at": "2026-11-28T06:36:35Z"
+     "updated_at": "2026-11-28T08:47:00Z",
+     "evidence": "files/coordination/adv-codex-loop/HE_TOKEN_YIELD_RESULT.md arms A and B (#2800, #2802 success; 3 calls against 10); one line in framework/scripts/README.md"
     },
     {
      "step": "safe_push disk rule counts overlapping gate clones (live gates' declared peaks), with a test, no gate bypass, no workflow edit",
@@ -1596,6 +1597,232 @@
      "accepted_at": "2026-11-28T07:06:40Z",
      "evidence": "disk: disease-models/wwox/research/drug_repurposing/rictor_slope_adv307_he_20261128/RESULT_ADV307_HE_20261128.md: INDETERMINATE, pooled rho -0.37; delivered ADV, IT",
      "updated_at": "2026-11-28T07:06:40Z"
+    },
+    {
+     "step": "safe_push: run the short landing suites while a publisher waits in the queue (open candidate of checkpoint HE-AC), measured from transcripts before building",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV a5e6f2ad message to HE 6fe75e26, 2026-11-28: fine micro-upgrade, build only if it recurs",
+     "accepted_at": "2026-11-28T07:38:10Z",
+     "evidence": "286a400367e3 and 80a7f1b24de0 on main, gate PASS; 5 suite-red refusals 2026-11-25..28 counted; test_safe_push + test_landing_suites 84 OK",
+     "updated_at": "2026-11-28T07:38:10Z"
+    },
+    {
+     "step": "CI #2770 red (test_verify_run Interruption KeyError cleanup): cause, reproduction, fix",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV a5e6f2ad message to HE 6fe75e26, 2026-11-28",
+     "accepted_at": "2026-11-28T08:56:58Z",
+     "evidence": "655ba20d8 / af3e65848 on main; real race (RUNNING saved before the SIGTERM handler); new test red before, 21/21 after; 1 red seen",
+     "updated_at": "2026-11-28T08:56:58Z"
+    },
+    {
+     "step": "Freshness tool exit 2 on a stale sealed sidecar leaving coverage_report and reading_state behind; PMID ledger lookup before writing not held",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV a5e6f2ad second message to HE 6fe75e26, 2026-11-28 (SCI sidecar trap)",
+     "accepted_at": "2026-11-28T09:01:37Z",
+     "evidence": "f6de3399c on main; sealed surfaces set aside, others committed; scripts README held-studies row; sidecar re-seal reported to ADV",
+     "updated_at": "2026-11-28T09:01:37Z"
+    },
+    {
+     "step": "Measure the disk transient of one push by component and shrink it if a third or more can go without changing what the gate verifies",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV a5e6f2ad direction round to HE 6fe75e26, 2026-11-28 about 09:20Z (disk)",
+     "accepted_at": "2026-11-28T09:27:06Z",
+     "updated_at": "2026-11-28T09:33:43Z",
+     "evidence": "1792bd8f3760; sampled suite clone 1294 MB -> 471 MB; CHECKPOINT_HE_20261128_AD_ADDENDUM.md"
+    },
+    {
+     "step": "Disk floor after the shared suite clone: sample real pushes, ADV decides, land MIN_FREE_GB 1.5 and publisher peak 1.0",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message to HE a2763bd3, 2026-11-28 (measure two pushes; DECISION yes)",
+     "accepted_at": "2026-11-28T09:52:52Z",
+     "evidence": "388324288 published (gate PASS); HE_DISK_PEAK_20261128.md",
+     "updated_at": "2026-11-28T09:52:52Z"
+    },
+    {
+     "step": "Sample one SCI push after the floor change and report its peak to ADV (every-publisher condition)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "operator HE brief 2026-11-28 (two measured pushes on every publisher)",
+     "accepted_at": "2026-11-28T09:52:52Z",
+     "evidence": "SCI push 336110982: candidate tree 462 MiB then suite clone 462 MiB; HE_DISK_PEAK_20261128.md; reported to ADV",
+     "updated_at": "2026-11-28T09:59:09Z"
+    },
+    {
+     "step": "2026-11-29: recheck and delete files/adv174_negraes_custodian_he/ in the root checkout (sealed, outside git)",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "checkpoint HE-AD section 3 item 2",
+     "accepted_at": "2026-11-28T09:52:52Z",
+     "blocker": "Recheck done 2026-11-29T00:03Z (no consumer, digests match); deletion held: ADV said KEEP because the classifier refused the message that would authorise it; folder untouched, operator decides",
+     "no_condition": "waiting on the operator's decision to delete or keep files/adv174_negraes_custodian_he/; then HE deletes only that folder after re-checking the three digests",
+     "updated_at": "2026-11-29T00:04:17Z"
+    },
+    {
+     "step": "ADV-315: blind extraction of Mu 2019, Crawford 2010, Palma 2022 calibration rows, then cell-by-cell comparison with the ADV-313 table",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-315, ADV message to HE a2763bd3 2026-11-28",
+     "accepted_at": "2026-11-28T10:10:47Z",
+     "evidence": "blind_calibration_he package: RESULT_ADV315_HE_20261128.md; table sha256 2e23f790 hashed before the comparison",
+     "updated_at": "2026-11-28T10:23:52Z"
+    },
+    {
+     "step": "Measure (no build): tracked-tree weight, what gates/suites/views read, what a worktree sparse checkout could omit, saving per worktree; and the hosted CI queue share from campaign-record-only pushes; one report to ADV",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV a5e6f2ad message 2026-11-28 to HE 4dc0566e (micro-upgrade accepted as measurement only)",
+     "accepted_at": "2026-11-28T10:39:54Z",
+     "evidence": "report sent to ADV a5e6f2ad 2026-11-28 (msg c044d46e): worktree 486 MB vs 175 MB sparse, gate/LINT block in sparse, 49 suites inside omitted folders, 49 of 235 fail; CI 18 open, 9 records-only; recommendation do not build",
+     "updated_at": "2026-11-28T11:27:20Z"
+    },
+    {
+     "step": "ADV-299 disk writer trace and browser profile leak fix (executed by HE window 888b4b03, recorded late by 4dc0566e)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-299",
+     "accepted_at": "2026-11-28T11:24:30Z",
+     "evidence": "eb890eef9 and 3f576e5b3 on main (05:20Z, 05:51Z 2026-11-28): trace, RESULT_ADV299_HE_20261128.md, test; done by HE 888b4b03, checked by 4dc0566e from git, not re-run",
+     "updated_at": "2026-11-28T11:24:30Z"
+    },
+    {
+     "step": "Put test_trace_claim_foundation.py and other registry-shaped suites into the safe_push landing set with measured run time and a test; add the worktree-removal rule line to the README row; confirm CI run for 66e92e2f (#2855)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV a5e6f2ad messages 2026-11-28 (landing-set; direction round items 2 and 4)",
+     "accepted_at": "2026-11-28T11:24:31Z",
+     "evidence": "615d0775 on main: 8 suites in landing_suites.py on claim/paper registry change, test, README removal rule; CI watch is its own step",
+     "updated_at": "2026-11-28T11:47:09Z"
+    },
+    {
+     "step": "Confirm CI gate runs #2855 (66e92e2f) and #2856 (c977798d) concluded and tell ADV in one line",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV a5e6f2ad direction 2026-11-28 (CI watch)",
+     "accepted_at": "2026-11-28T11:47:09Z",
+     "evidence": "#2855 completed failure (only test_trace_claim_foundation, predates 012cbea51), #2856 completed success; ci_runs.py status 2026-11-28",
+     "updated_at": "2026-11-28T12:29:34Z"
+    },
+    {
+     "step": "ADV-318: blind second reading of Crawford 2010 (PMID 20858739) for ADV-317, table plus one line to ADV",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-318 (message from ADV - CURRENT a5e6f2ad, 2026-11-28)",
+     "accepted_at": "2026-11-28T11:52:06Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/brainstorm_20261116/adv318_blind_crawford_he_20261128/BLIND_READING.md",
+     "updated_at": "2026-11-28T12:03:12Z"
+    },
+    {
+     "step": "ADV-323: blind second reading of Chornyy 2025 (PMID 41036104) for ADV-320, table plus one line to ADV",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-323 (message from ADV - CURRENT a5e6f2ad, 2026-11-28, adv323.txt)",
+     "accepted_at": "2026-11-28T12:25:40Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv323_blind_chornyy_he_20261128/BLIND_READING.md",
+     "updated_at": "2026-11-28T12:25:40Z"
+    },
+    {
+     "step": "ADV-324: blind re-run of the 40 misrouted programme cards, smallest fix to programme_cards, regenerate, README suites, land, before/after counts",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-324 (message from ADV - CURRENT a5e6f2ad, 2026-11-28, adv324.txt)",
+     "accepted_at": "2026-11-28T12:29:40Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv324_programme_cards_he_20261128/RESULT_ADV324_HE.md",
+     "updated_at": "2026-11-28T12:39:07Z"
+    },
+    {
+     "step": "ADV-326: independent blind numeric extraction of Cheng 2020 Fig 7c and Wang 2012 Fig 1d, 1e, 4b for SCI ADV-325",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-326 assignment, ADV - CURRENT a5e6f2ad peer message 2026-11-28 about 12:52Z",
+     "accepted_at": "2026-11-28T12:54:28Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv326_blind_gsk3_he_20261128/TABLE_ADV326_HE.md",
+     "updated_at": "2026-11-28T12:54:39Z"
+    },
+    {
+     "step": "ADV tick cost: measure where strategic_advisor.py tick spends its time, one smallest verdict-preserving change only if under 30 s is reachable, report benefit and cost, after the view suites",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV direction round 2026-11-28T13:17Z tick-cost peer message",
+     "accepted_at": "2026-11-28T13:17:45Z",
+     "evidence": "framework/scripts/strategic_advisor.py: bare tick 49-53 s to 9.1 s, assignment_states output identical on 327 assignments, 240 tests OK",
+     "updated_at": "2026-11-28T13:58:29Z"
+    },
+    {
+     "step": "Fix the i18n notice test that read a nested section's note as overview's own (IT35 report)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "IT35 peer report to HE 2026-11-28 i18n notice test",
+     "accepted_at": "2026-11-28T13:23:35Z",
+     "evidence": "framework/scripts/test_repurposing_view_i18n.py",
+     "updated_at": "2026-11-28T13:23:35Z"
+    },
+    {
+     "step": "ADV-329: independent blind reading of Repudi 2021 Brain (interneuron and glial readouts, blood chemistry/weight/survival, driver and ages) for IT ADV-328",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-329 assignment text adv329.txt, ADV - CURRENT a5e6f2ad 2026-11-28",
+     "accepted_at": "2026-11-28T14:01:40Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv329_blind_repudi_he_20261128/TABLE_ADV329_HE.md",
+     "updated_at": "2026-11-28T14:04:29Z"
+    },
+    {
+     "step": "ADV-331: independent blind read of P47T knock-in PMID 36828035 and held Supplementary Tables 2 and 3 (serum chemistry, glucose/CO2/BUN/Ca stage, sample/fasting/n, body weight and survival); labelled table, hand to ADV and IT; do not open ADV-330 folder/PREREG or dossier item 9",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-331 (cross-session message from ADV - CURRENT a5e6f2ad, 2026-11-28)",
+     "accepted_at": "2026-11-28T14:27:58Z",
+     "evidence": "commit 42f371257 on development/main; advisor_pilot_20261113/brainstorm_20261116/adv331_blind_p47t_he_20261128/TABLE_ADV331_HE.md; receipt FTR-20261128-36828035-07",
+     "updated_at": "2026-11-28T14:44:38Z"
+    },
+    {
+     "step": "ADV-336: blind image read, PMID 33914858 Supp Fig 1A-C and PMID 42397075 uncropped Supp Fig 1K (lanes, band sizes against ladder, antibody, loading control, n); table to ADV and IT39; do not open adv335_antibody_it_20261128",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-336 (cross-session message from ADV - CURRENT a5e6f2ad, 2026-11-28)",
+     "accepted_at": "2026-11-28T16:18:11Z",
+     "evidence": "commit d9a51f3da on development/main; advisor_pilot_20261113/brainstorm_20261116/adv336_blind_antibody_he_20261128/TABLE_ADV336_HE.md; receipts FTR-20261128-33914858-03, FTR-20261128-42397075-01",
+     "updated_at": "2026-11-28T16:28:26Z"
+    },
+    {
+     "step": "Token-yield pilot follow-up IT-TOKEN-YIELD-FOLLOWUP-20261128: arm 1 on the CI follow-up of IT45's J01 landing b13ec1b69 (gate run #3007), registered before its outcome in HE_TOKEN_YIELD_RESULT.md; addendum with measured counts, acceptance and uncertainty",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "IT-TOKEN-YIELD-FOLLOWUP-20261128 (operator instruction in session; files/coordination/adv-codex-loop/meeting/TO-he-IT-TOKEN-YIELD-FOLLOWUP-20261128.md)",
+     "accepted_at": "2026-11-28T22:42:08Z",
+     "evidence": "files/coordination/adv-codex-loop/HE_TOKEN_YIELD_RESULT.md follow-up arm 1 outcome: gate run #3007 on b13ec1b6 success, counts recorded, comparison arm open",
+     "updated_at": "2026-11-28T23:21:52Z"
+    },
+    {
+     "step": "Cheaper-model test (read-only, bounded): one blind Haiku 5.5 delegate re-grades up to 12 pre-registered text atoms from the ADV-339 second-reader tables; report agreement, exact-quote pass rate and token units to ADV",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "CHECKPOINT_HE_20261129_AK.md section 2 item 2 (ADV message 2026-11-29)",
+     "accepted_at": "2026-11-29T10:52:13Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/checkpoint_he_20261120/HE_CHEAP_READER_RESULT_20261129.md (acceptance not met on A03; no practice change)",
+     "updated_at": "2026-11-29T10:58:29Z"
+    },
+    {
+     "step": "Landing selector: select test_manifest_receipt_provenance for manifest or receipt-ledger changes (one rule, one landing)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-11-29 (go on the HE proposal)",
+     "accepted_at": "2026-11-29T11:02:04Z",
+     "evidence": "framework/scripts/landing_suites.py rule + test_landing_suites 21 OK; replay: selects at 2ed7d3e98, suite green at its parent, red at it, green at 23cef2cdc",
+     "updated_at": "2026-11-29T11:02:04Z"
+    },
+    {
+     "step": "ADV-340 MDT phase 1: read the four documents in full, deliver one consolidated proposal (deliverables A, B, C, G, H plus MVP, A-vs-B gain measurement, staged reassessment); read-only, no implementation",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV-340 (assignments/ADV-340.md), ADV message 2026-11-29, relaying the operator mandate",
+     "accepted_at": "2026-11-29T13:35:52Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/PROPOSAL.md, landed 694f9f6b2, reported to ADV",
+     "updated_at": "2026-11-29T13:55:25Z"
     }
    ]
   }
@@ -2830,6 +3057,181 @@
    "at": "2026-11-28T07:06:40Z",
    "source": "ADV-307 message from ADV a5e6f2ad 2026-11-28",
    "step_sha256": "33b142be11f5",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T07:38:10Z",
+   "source": "ADV a5e6f2ad message to HE 6fe75e26, 2026-11-28: fine micro-upgrade, build only if it recurs",
+   "step_sha256": "1c21b3fc6853",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T08:56:58Z",
+   "source": "ADV a5e6f2ad message to HE 6fe75e26, 2026-11-28",
+   "step_sha256": "3466e826547a",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T09:01:37Z",
+   "source": "ADV a5e6f2ad second message to HE 6fe75e26, 2026-11-28 (SCI sidecar trap)",
+   "step_sha256": "84083f57ad86",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T09:27:06Z",
+   "source": "ADV a5e6f2ad direction round to HE 6fe75e26, 2026-11-28 about 09:20Z (disk)",
+   "step_sha256": "854774ad9927",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T09:52:52Z",
+   "source": "ADV message to HE a2763bd3, 2026-11-28 (measure two pushes; DECISION yes)",
+   "step_sha256": "7f8b1bc36c3f",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T09:52:52Z",
+   "source": "operator HE brief 2026-11-28 (two measured pushes on every publisher)",
+   "step_sha256": "f76fc4d3765a",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T09:52:52Z",
+   "source": "checkpoint HE-AD section 3 item 2",
+   "step_sha256": "075d0ee45cc6",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T10:10:47Z",
+   "source": "ADV-315, ADV message to HE a2763bd3 2026-11-28",
+   "step_sha256": "1f527f56d0df",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T10:39:54Z",
+   "source": "ADV a5e6f2ad message 2026-11-28 to HE 4dc0566e (micro-upgrade accepted as measurement only)",
+   "step_sha256": "f7be81d7de4b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T11:24:30Z",
+   "source": "ADV-299",
+   "step_sha256": "0bd9900f5ad7",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T11:24:31Z",
+   "source": "ADV a5e6f2ad messages 2026-11-28 (landing-set; direction round items 2 and 4)",
+   "step_sha256": "31d53dd4ab7e",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T11:47:09Z",
+   "source": "ADV a5e6f2ad direction 2026-11-28 (CI watch)",
+   "step_sha256": "7ce343e2d450",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T11:52:06Z",
+   "source": "ADV-318 (message from ADV - CURRENT a5e6f2ad, 2026-11-28)",
+   "step_sha256": "271b1ec1e5f4",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T12:25:40Z",
+   "source": "ADV-323 (message from ADV - CURRENT a5e6f2ad, 2026-11-28, adv323.txt)",
+   "step_sha256": "4b91cc9d733f",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T12:29:40Z",
+   "source": "ADV-324 (message from ADV - CURRENT a5e6f2ad, 2026-11-28, adv324.txt)",
+   "step_sha256": "631eea0551d2",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T12:54:28Z",
+   "source": "ADV-326 assignment, ADV - CURRENT a5e6f2ad peer message 2026-11-28 about 12:52Z",
+   "step_sha256": "5148e7ca600a",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T13:17:45Z",
+   "source": "ADV direction round 2026-11-28T13:17Z tick-cost peer message",
+   "step_sha256": "eb7a7485a97d",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T13:23:35Z",
+   "source": "IT35 peer report to HE 2026-11-28 i18n notice test",
+   "step_sha256": "eb93cc91b930",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T14:01:40Z",
+   "source": "ADV-329 assignment text adv329.txt, ADV - CURRENT a5e6f2ad 2026-11-28",
+   "step_sha256": "a5160973edc0",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T14:27:58Z",
+   "source": "ADV-331 (cross-session message from ADV - CURRENT a5e6f2ad, 2026-11-28)",
+   "step_sha256": "412353346153",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T16:18:11Z",
+   "source": "ADV-336 (cross-session message from ADV - CURRENT a5e6f2ad, 2026-11-28)",
+   "step_sha256": "b76204634499",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-28T22:42:08Z",
+   "source": "IT-TOKEN-YIELD-FOLLOWUP-20261128 (operator instruction in session; files/coordination/adv-codex-loop/meeting/TO-he-IT-TOKEN-YIELD-FOLLOWUP-20261128.md)",
+   "step_sha256": "879acac795bc",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T10:52:13Z",
+   "source": "CHECKPOINT_HE_20261129_AK.md section 2 item 2 (ADV message 2026-11-29)",
+   "step_sha256": "66e35c7e51f0",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T11:02:04Z",
+   "source": "ADV message 2026-11-29 (go on the HE proposal)",
+   "step_sha256": "e31016d89113",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-11-29T13:35:52Z",
+   "source": "ADV-340 (assignments/ADV-340.md), ADV message 2026-11-29, relaying the operator mandate",
+   "step_sha256": "18970ba8f2ad",
    "reopened_block": false,
    "authorised_by": null
   }

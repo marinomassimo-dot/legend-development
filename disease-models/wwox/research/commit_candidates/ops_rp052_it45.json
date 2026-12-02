@@ -1,0 +1,14 @@
+[
+ {
+  "op": "replace-within",
+  "id": "CLAIM 005",
+  "old": "GFAP e Iba1 sono ridotti, non aumentati",
+  "new": "GFAP e Iba1 sono ridotti, non aumentati *(2026-11-29, `BATCH_20261129_001`, Figures 5B, 5D, 5E, read by eye: GFAP-positive cells are lower at PND 5, 10, 15 and 21; Iba1-positive cells are lower from PND 10 and not separated from wild type at PND 5; the Iba1 western is lower at all four ages and the GFAP western significantly lower only at PND 15)*"
+ },
+ {
+  "op": "replace-within",
+  "id": "CLAIM 014",
+  "old": "reduced cortical GFAP and Iba1 in lde/lde rat cortex at PND 5 to 21 only",
+  "new": "reduced cortical GFAP and Iba1 in lde/lde rat cortex at PND 5 to 21 only *(2026-11-29, `BATCH_20261129_001`: the ages sampled. At PND 5 the CNP-positive area is lower, while MBP has no measurable positive area (Figure 4B) and no western band (Figure 4E) in either genotype, although a few signals are seen near white matter (Figure 4A). The GFAP reduction from PND 5 to 21 is in cell number, GFAP protein being significantly lower only at PND 15. At PND 5 Iba1 protein is lower while Iba1-positive cells are not separated from wild type)*"
+ }
+]

@@ -63,6 +63,8 @@ so a restore is a local act that commits nothing.
 from __future__ import annotations
 
 import argparse
+import csv
+import functools
 import hashlib
 import json
 import sys
@@ -94,6 +96,39 @@ _BINARY_SUFFIXES = frozenset(
 _HTML_HEADS = (b"<!doctype html", b"<html", b"<?xml-stylesheet", b"<!doctype")
 
 _CHUNK = 1 << 20
+
+#: Why an ABSENT artefact is absent, kept BESIDE the manifests so that no manifest is edited by hand
+#: (HE, 2026-11-28). On that day the receipted HTML of PMID 23254685 had been replaced by a PMC XML
+#: with a new receipt, and the manifest still named the HTML; four other PMIDs had receipted bytes
+#: that a digest search of uploads, `files/`, jobs scratch, /tmp and Downloads could not find. A plain
+#: ABSENT says neither. One TSV per disease model, append-only by convention, one row per declared
+#: artefact: columns pmid, declared_path, declared_sha256, kind (REPLACED or NOT_HELD),
+#: replacement_path, replacement_sha256, receipt_id, noted_on, note. It annotates the report and nothing
+#: else: ABSENT stays ABSENT, no total moves and nothing gates.
+NOTES_GLOB = "disease-models/*/research/evidence_artifact_notes.tsv"
+NOTE_KINDS = ("REPLACED", "NOT_HELD")
+
+
+@functools.lru_cache(maxsize=8)
+def load_notes(root: str) -> dict:
+    """(pmid, declared_path) -> note row. A malformed or unknown-kind row is skipped, never an error."""
+    notes: dict = {}
+    for tsv in sorted(Path(root).glob(NOTES_GLOB)):
+        try:
+            with tsv.open(encoding="utf-8", newline="") as handle:
+                for row in csv.DictReader(handle, delimiter="\t"):
+                    if (row.get("kind") or "") in NOTE_KINDS and row.get("pmid") and row.get("declared_path"):
+                        notes[(row["pmid"], row["declared_path"])] = row
+        except (OSError, csv.Error):
+            continue
+    return notes
+
+
+def note_text(note: dict) -> str:
+    if note["kind"] == "REPLACED":
+        return (f"REPLACED by {note.get('replacement_path') or '?'} "
+                f"({note.get('receipt_id') or 'no receipt named'}, {note.get('noted_on') or 'undated'})")
+    return f"NOT_HELD ({note.get('noted_on') or 'undated'}): {note.get('note') or 'no note'}"
 
 
 def sha256_of(path: Path) -> str:
@@ -165,16 +200,21 @@ def audit_manifest(path: Path, root: Path) -> dict:
                 state = MASQUERADE        # fingerprinted, and not the artefact it is named
             else:
                 state = PRESENT
-        rows.append(
-            {
-                "index": index,
-                "path": rel,
-                "kind": (art or {}).get("kind"),
-                "state": state,
-                "declared_sha256": declared,
-                "actual_sha256": actual,
-            }
-        )
+        row = {
+            "index": index,
+            "path": rel,
+            "kind": (art or {}).get("kind"),
+            "state": state,
+            "declared_sha256": declared,
+            "actual_sha256": actual,
+        }
+        pmid_of_manifest = str(data.get("pmid") or path.stem.replace("PMID", ""))
+        note = load_notes(str(root)).get((pmid_of_manifest, rel)) if state == ABSENT else None
+        if note and declared and note.get("declared_sha256") and not declared.startswith(note["declared_sha256"][:16]):
+            note = None                      # the manifest now declares other bytes: the note is stale
+        if note:
+            row["note"] = {k: note.get(k) for k in ("kind", "replacement_path", "replacement_sha256", "receipt_id", "noted_on", "note")}
+        rows.append(row)
     return {
         "manifest": str(path.relative_to(root)),
         "pmid": str(data.get("pmid") or path.stem.replace("PMID", "")),
@@ -359,6 +399,8 @@ def main(argv: list[str] | None = None) -> int:
             for row in bad:
                 marker = "MISMATCH" if row["state"] == MISMATCH else row["state"]
                 print(f"            {marker}: {row['path']}")
+                if row.get("note"):
+                    print(f"              note: {note_text(row['note'])}")
 
     if args.search:
         pairs = recoverable(reports, index_by_digest([Path(d) for d in args.search]))

@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261130-33962394-01",
+ "event_at": "2026-11-30T17:00:00Z",
+ "analysis_at": "2026-11-30T17:00Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "33962394",
+  "doi": "10.18632/aging.202969"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "queried_not_full_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID33962394_PMC8148504_europepmc.xml",
+ "source_fingerprint": "44de6af17352e77403a41892959351262195c11d375a98cb8a818d516e24f55b",
+ "workflow": "ADV-352 SCI check of the external DisMech report MDT_13; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Targeted sentence read: what was measured (RNA enrichment, myelin staining at the injured site).",
+  "verbatim_locator [Results] \"Based on myelin staining, the myelin sheath area in the SCI_KD group was significantly larger than that in the spinal cord injury with standard diet (SCI_SD) group\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv352_dismech_mdt13_sci_20261130/RESULT_ADV352_SCI_20261130.md"
+ ]
+}

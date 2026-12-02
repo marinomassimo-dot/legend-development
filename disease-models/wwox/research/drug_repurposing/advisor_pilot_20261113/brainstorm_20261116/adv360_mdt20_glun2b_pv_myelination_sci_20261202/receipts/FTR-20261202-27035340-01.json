@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261202-27035340-01",
+ "event_at": "2026-12-02T01:55:25Z",
+ "analysis_at": "2026-12-02T01:50Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "27035340",
+  "doi": "10.1371/journal.pone.0152729"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "partial_fulltext_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "not_read",
+  "discussion": "read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID27035340_PMC4817977_efetch_2026-12-02.xml",
+ "source_fingerprint": "6f75456df54edfb2fbc478e58ccc3520e0a7f848db86b13713f091506cfa3734",
+ "workflow": "ADV-360 SCI processing of the external report MDT_20 (GluN2B-selective inhibition, radiprodil, PV and myelination); context_policy QUESTION_DRIVEN; read by a legend-delegate (sonnet, effort high); the verbatim locators and headline numbers re-found by SCI in the saved text before this receipt",
+ "evidence_basis": [
+  "Cynomolgus telemetry EEG: both GluN2B NAMs lowered beta and left gamma unchanged; ketamine also lowered beta 1; sleep induction named as a possible confound. Doses not carried.",
+  "verbatim_locator [Text] \"traxoprodil and BMT-108908 had no effect on gamma power. However, the NR2B NAMs produced robust decreases in alpha, beta 1 and beta 2 frequency bands.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv360_mdt20_glun2b_pv_myelination_sci_20261202/RESULT_ADV360_SCI_20261202.md"
+ ]
+}

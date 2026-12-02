@@ -1,0 +1,35 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261129-41785450-01",
+ "event_at": "2026-11-29T22:10:00Z",
+ "analysis_at": "2026-11-29T22:10Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "41785450",
+  "doi": "10.1042/CS20258150"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "PubMed record (get_article_metadata, 2026-11-29)",
+ "source_fingerprint": null,
+ "workflow": "ADV-351 SCI check of the external DisMech report MDT_11; context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Abstract only, read through the PubMed tool to check how the external report MDT_11 uses the citation; no file saved and no verbatim locator recorded (the question was the direction of the claim, answered in RESULT_ADV351 section 3, B1). Held-in-LEGEND status was resolved by PMID, DOI, PMC id and title first."
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv351_dismech_mdt11_sci_20261129/RESULT_ADV351_SCI_20261129.md"
+ ]
+}

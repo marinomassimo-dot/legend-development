@@ -1,0 +1,3 @@
+case	arm	role	turns	model_turns	effort_turns	output	cache_read	cache_creation
+perampanel	B	producer	26	{"claude-sonnet-5-5": 26}	{"high": 26}	43428	2239886	152486
+perampanel	B	verifier	21	{"claude-sonnet-5-5": 21}	{"high": 21}	32869	1380358	108913

@@ -1,0 +1,13 @@
+gene	cortex_S	hippo_S	hippo_Nestin	hippo_null	organoid
+Nat8l	-0.808	-1.284	-0.425	-0.520	-0.006
+Aspa	-0.909	-1.399	-0.601	-0.917	below_filter
+Acss1	-0.771	-0.914	-1.462	-0.481	0.382
+Acss2	-0.618	-0.792	-0.768	-0.638	0.015
+Nat8l_nuclei_excitatory	detected 0.16 control	detected 0.12 knockout			
+Nat8l_nuclei_oligodendrocyte	detected 0.04 control	detected 0.07 knockout			
+Nat8l_nuclei_OPC	detected 0.06 control	detected 0.06 knockout			
+Nat8l_nuclei_astrocyte	detected 0.06 control	detected 0.10 knockout			
+Aspa_nuclei_excitatory	detected 0.01 control	detected 0.01 knockout			
+Aspa_nuclei_oligodendrocyte	detected 0.67 control	detected 0.34 knockout			
+Aspa_nuclei_OPC	detected 0.02 control	detected 0.00 knockout			
+Aspa_nuclei_astrocyte	detected 0.06 control	detected 0.03 knockout			
