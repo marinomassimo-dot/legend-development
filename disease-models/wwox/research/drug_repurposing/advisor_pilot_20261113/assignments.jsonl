@@ -903,3 +903,4 @@
 {"assessment": "HOST", "id": "ADV-371", "key": "reading-batch-pv-and-myelin-regeneration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:28:55Z"}
 {"assessment": "HOST", "id": "ADV-372", "key": "allele-class-gate-table-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:46:25Z"}
 {"assessment": "HOST", "id": "ADV-373", "key": "rank2-slice-panel-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:58:07Z"}
+{"assessment": "HOST", "id": "ADV-374", "key": "cold-read-of-two-lab-briefs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T21:11:01Z"}
