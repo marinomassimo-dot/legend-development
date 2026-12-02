@@ -1,0 +1,36 @@
+{
+ "event_id": "FTR-20261202-29940337-91",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "29940337",
+  "doi": "10.1016/j.nbd.2018.06.015"
+ },
+ "analysis_at": "2026-12-02T17:30Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-367 SCI reading-debt increment; question-driven read by a legend-delegate (sonnet, effort medium); the verbatim locators and headline numbers re-found by SCI in the saved text before this receipt; no deepdive manifest schema v2 was built, so the depth is partial",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID29940337_R3b_PMC_r2.xml",
+ "source_fingerprint": "b939d730728ce5d30caff6bbe680769b93a5727e1d44ad57e630a63135c5e286",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "read",
+  "figures": "unavailable",
+  "tables": "read",
+  "supplementary": "not_present"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/delegates/NOTE_D3_P495_29940337.md",
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/RESULT_ADV367_SCI_20261202.md"
+ ],
+ "evidence_basis": [
+  "Preterm rabbit pups with induced intraventricular haemorrhage, one small-molecule GSK-3 inhibitor against vehicle, pup the replicate unit n=5 to 10; stage markers in separate cohorts at D3, D7, D14; human autopsy tissue only for beta-catenin and TCF4; all eleven figures not reachable (author manuscript, no images in the open-data bucket).",
+  "verbatim_locator [Results] \"p-GSK-3β (serine 9) levels were elevated (P=0.036) and p-GSK-3β (Tyr216) levels were reduced (P=0.03) upon AR-A014418 treatment in rabbits with IVH\""
+ ],
+ "prior_receipt": "FTR-20261124-29940337-01",
+ "reread_reason": "new_question_outside_prior_coverage"
+}

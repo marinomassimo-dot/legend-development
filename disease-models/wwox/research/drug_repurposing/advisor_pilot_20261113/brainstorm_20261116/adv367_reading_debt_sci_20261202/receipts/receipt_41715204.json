@@ -1,0 +1,36 @@
+{
+ "event_id": "FTR-20261202-41715204-91",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "41715204",
+  "doi": "10.1186/s12967-026-07881-0"
+ },
+ "analysis_at": "2026-12-02T17:30Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-367 SCI reading-debt increment; question-driven read by a legend-delegate (sonnet, effort medium); the verbatim locators and headline numbers re-found by SCI in the saved text before this receipt; no deepdive manifest schema v2 was built, so the depth is partial",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID41715204_Sun2026_PMC.xml",
+ "source_fingerprint": "fc8c26696b5ca08a41acc511499efa2f37eb3d7099770c7266d5a83c882cb7ef",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "read",
+  "figures": "read",
+  "tables": "read",
+  "supplementary": "read"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/delegates/NOTE_D2_P252_41715204.md",
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/RESULT_ADV367_SCI_20261202.md"
+ ],
+ "evidence_basis": [
+  "CerS2 conditional knockout mice (Nestin-Cre and an Olig-Cre line); whole-brain proteomics at 3 months, 4 versus 4 mice, total-protein ratios of GSK3B, CTNNB1 reproduced by SCI from the deposited LFQ columns of the proteomics workbook; no in vivo OPC stage ratio; no WWOX, GSK-3, beta-catenin readout in text or figures; supplementary video not viewed.",
+  "verbatim_locator [Results] \"Commencing from approximately 4 months of age, cKO-nestin mice developed convulsions\""
+ ],
+ "prior_receipt": "FTR-20261128-41715204-43",
+ "reread_reason": "new_question_outside_prior_coverage"
+}

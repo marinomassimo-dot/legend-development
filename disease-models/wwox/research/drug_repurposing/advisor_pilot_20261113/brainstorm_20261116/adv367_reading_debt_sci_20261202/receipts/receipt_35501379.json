@@ -1,0 +1,36 @@
+{
+ "event_id": "FTR-20261202-35501379-91",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "35501379",
+  "doi": "10.1038/s41593-022-01052-2"
+ },
+ "analysis_at": "2026-12-02T17:30Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-367 SCI reading-debt increment; question-driven read by a legend-delegate (sonnet, effort medium); the verbatim locators and headline numbers re-found by SCI in the saved text before this receipt; no deepdive manifest schema v2 was built, so the depth is partial",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID35501379_Knowles2022_PMC_r2.xml",
+ "source_fingerprint": "bbcc9f8b2385a85cec47418f42d57690ed1059422e967263ea69566548f34a3a",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "read",
+  "figures": "read",
+  "tables": "read",
+  "supplementary": "read"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/delegates/NOTE_D3_P497_35501379.md",
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/RESULT_ADV367_SCI_20261202.md"
+ ],
+ "evidence_basis": [
+  "Wag/Rij rats versus Wistar parent strain and Scn8a mice versus wild-type littermates; animal the replicate unit n=3 to 9; every myelin and lineage measure equals control at the pre-onset age and is increased after onset.",
+  "verbatim_locator [Results] \"Before seizure onset, at 1.5 months of age, control rats and Wag/Rij (seizure) rats exhibit equivalent OPC proliferation in the corpus callosum.\""
+ ],
+ "prior_receipt": "FTR-20261105-35501379-06",
+ "reread_reason": "new_question_outside_prior_coverage"
+}

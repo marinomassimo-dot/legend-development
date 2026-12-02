@@ -1,0 +1,35 @@
+{
+ "event_id": "FTR-20261202-22615609-91",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "22615609"
+ },
+ "analysis_at": "2026-12-02T17:30Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-367 SCI reading-debt increment; question-driven read by a legend-delegate (sonnet, effort medium); the verbatim locators and headline numbers re-found by SCI in the saved text before this receipt; no deepdive manifest schema v2 was built, so the depth is partial",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID22615609_Hsu2012_PMC_r2.xml",
+ "source_fingerprint": "a1b3b4ec0aa263105dc6ab2279076e4727ae20dfd5774f05d5aa15f75712c08c",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "read",
+  "figures": "read",
+  "tables": "not_present",
+  "supplementary": "read"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/delegates/NOTE_D1_CP325_22615609.md",
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/RESULT_ADV367_SCI_20261202.md"
+ ],
+ "evidence_basis": [
+  "HEK293 human embryonic kidney cell line, commercial phospho-WWOX antibody band after etoposide, n=3 experiments, read from graph; no total-WWOX blot, no site mutant, no binding assay, no neuronal system.",
+  "verbatim_locator [Results] \"Phospho-WWOX increased significantly and reached to 4 fold of zero time\""
+ ],
+ "prior_receipt": null,
+ "reread_reason": "first_read"
+}

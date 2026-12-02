@@ -1,0 +1,37 @@
+{
+ "event_id": "FTR-20261202-41124647-91",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "41124647",
+  "doi": "10.1002/advs.202507602"
+ },
+ "analysis_at": "2026-12-02T17:30Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-367 SCI reading-debt increment; question-driven read by a legend-delegate (sonnet, effort medium); the verbatim locators and headline numbers re-found by SCI in the saved text before this receipt; no deepdive manifest schema v2 was built, so the depth is partial",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID41124647_Zhang2025_PMC.xml",
+ "source_fingerprint": "4d48045e3a67f0dd0b86f6fbff12819b66a88c7d6ac6f60b545b1881a9a5b6cb",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "read",
+  "figures": "read",
+  "tables": "read",
+  "supplementary": "read"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/delegates/NOTE_D1_CP348_41124647.md",
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/RESULT_ADV367_SCI_20261202.md"
+ ],
+ "evidence_basis": [
+  "Two missense variants (P252A, P282A) in overexpressed constructs in human thyroid cancer cell lines, three independent experiments; the only RNA readout is qRT-PCR of total WWOX mRNA from an overexpressed cDNA; no minigene, no RT-PCR of proband RNA, no exon-boundary variant.",
+  "verbatim_locator [Introduction] \"The missense variants (P47R, Q230P, and G137E) were also observed in WOREE syndrome individuals.\"",
+  "verbatim_locator [Discussion] \"residual protein function to maintain the development of the neurological system\""
+ ],
+ "prior_receipt": "FTR-20261103-41124647-01",
+ "reread_reason": "new_question_outside_prior_coverage"
+}
