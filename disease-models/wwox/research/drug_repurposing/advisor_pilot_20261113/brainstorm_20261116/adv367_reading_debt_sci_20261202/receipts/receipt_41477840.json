@@ -1,0 +1,36 @@
+{
+ "event_id": "FTR-20261202-41477840-91",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "41477840",
+  "doi": "10.1126/sciadv.adv0588"
+ },
+ "analysis_at": "2026-12-02T17:30Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-367 SCI reading-debt increment; question-driven read by a legend-delegate (sonnet, effort medium); the verbatim locators and headline numbers re-found by SCI in the saved text before this receipt; no deepdive manifest schema v2 was built, so the depth is partial",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID41477840_Stamouli2026_PMC_r2.xml",
+ "source_fingerprint": "be891a76b4a103df9c4bb6a9de6e69dc05701c575b39ec6f3ba630b62396de05",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "read",
+  "figures": "read",
+  "tables": "read",
+  "supplementary": "read"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/delegates/NOTE_D2_P221_41477840.md",
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv367_reading_debt_sci_20261202/RESULT_ADV367_SCI_20261202.md"
+ ],
+ "evidence_basis": [
+  "One hESC line (RC17) derived human glial progenitors reprogrammed in 3D spheroids, snRNA-seq one sample per time point; WWOX observed, never perturbed; no protein; supplementary movie not viewed.",
+  "verbatim_locator [Results] \"There was a robust up-regulation of WWOX, RORA, and RBFOX3 as early as day 7\""
+ ],
+ "prior_receipt": "FTR-20261004-41477840-01",
+ "reread_reason": "new_question_outside_prior_coverage"
+}

@@ -547,7 +547,7 @@
   },
   "TEXT_PROVENANCE.json": {
    "bytes": 2286,
-   "sha256": "c7accbf9d1cffab47335ccd43557ea430a46c0c190ecb8e9b391a6535580bfb8"
+   "sha256": "b463da8ed78401323532ff5015b1e793604f257a6d9f8ca85e705890b571d0df"
   },
   "class_b/chembl_cc-by-sa-3.0/CREDIT.txt": {
    "bytes": 1726,
@@ -563,7 +563,7 @@
   },
   "index.html": {
    "bytes": 5127365,
-   "sha256": "c442d10dc8a8a3d31fde00e90b3cfe2b6a99dad08f4bd5ddb8db5ee1e1c3e317"
+   "sha256": "eb05bd4cc47c01d119e28f953b13507426a61f005f0f9a7997a5d91127aaaab5"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123029,
