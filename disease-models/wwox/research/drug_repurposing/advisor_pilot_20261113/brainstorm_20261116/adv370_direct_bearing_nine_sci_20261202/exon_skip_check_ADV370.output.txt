@@ -1,0 +1,10 @@
+exon 1: c.-124 to c.107  len 232  mod3 1  skip -> first stop at residue 2
+exon 2: c.108 to c.172  len 65  mod3 2  skip -> first stop at residue 46
+exon 3: c.173 to c.230  len 58  mod3 1  skip -> first stop at residue 60
+exon 4: c.231 to c.409  len 179  mod3 2  skip -> first stop at residue 103
+exon 5: c.410 to c.516  len 107  mod3 2  skip -> first stop at residue 138
+exon 6: c.517 to c.605  len 89  mod3 2  skip -> first stop at residue 239
+exon 7: c.606 to c.791  len 186  mod3 0  skip -> first stop at residue 353
+exon 8: c.792 to c.1056  len 265  mod3 1  skip -> first stop at residue 316
+exon 9: c.1057 to c.2116  len 1060  mod3 1  skip -> first stop at residue None
+skip exons 5+6 -> 166 ; 4+5 -> 82
