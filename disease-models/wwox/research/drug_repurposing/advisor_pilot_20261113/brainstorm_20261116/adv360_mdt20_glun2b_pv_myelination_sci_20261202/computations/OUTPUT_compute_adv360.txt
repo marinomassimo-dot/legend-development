@@ -1,0 +1,39 @@
+== C1. Breton 2021 (PMID 34634460), layer II/III pyramidal cells, printed text means (Fig. 4 text; event-level means, SD printed)
+  sEPSC amplitude (pA): S-CTL 23.3 -> S-KO 24.7: change +6.0 percent (report MDT_20 inputs: EPSC +40, IPSC amplitude -40, IPSC frequency -40)
+  sIPSC amplitude (pA): S-CTL 57.3 -> S-KO 27.5: change -52.0 percent (report MDT_20 inputs: EPSC +40, IPSC amplitude -40, IPSC frequency -40)
+  sIPSC frequency (Hz as printed): S-CTL 10.3 -> S-KO 8.4: change -18.4 percent (report MDT_20 inputs: EPSC +40, IPSC amplitude -40, IPSC frequency -40)
+
+== C2. Burst duty cycle, held rates vs the report's model
+  held: 2.29/min = 0.0382 Hz; x 0.66 s = duty cycle 2.5 percent
+  Supplementary Table S1 baseline reported by ADV-348 as 0.84 per minute: 0.0140 Hz, duty 0.9 percent
+  report model: 0.75 Hz (and 'duty cycle 17 percent at E close to 1'); ratio model/held = 20x (main text) or 54x (Table S1 rate)
+
+== C3. Jahr-Stevens Mg block relief, [Mg]=1 mM, B(V)=1/(1+[Mg]/3.57*exp(-0.062 V)), V in mV
+  report: -72 -> -65 mV: unblocked 3.95 -> 5.97 percent, fold 1.51
+  held Breton Table 1 means, pyramidal S-WT -> S-KO: -79.25 -> -73.62: unblocked 2.56 -> 3.59 percent, fold 1.40
+  held, bracket low (WT -79.25-1.99 -> KO -73.62+1.36): unblocked 2.27 -> 3.89 percent, fold 1.72
+  held, bracket high (WT -79.25+1.99 -> KO -73.62-1.36): unblocked 2.88 -> 3.30 percent, fold 1.15
+  held S-HT -75.51 vs S-WT -79.25: unblocked 2.56 -> 3.20 percent, fold 1.25
+
+== C4. Memantine subunit preference in 1 mM Mg2+ (IC50 ratios only, no concentration carried)
+  report MDT_20 (no PMID given): 2C 2.0, 2D 2.4, 2B 6.0, 2A 7.0 uM: 2B/2C 3.0, 2B/2D 2.5, 2A/2C 3.5, 2A/2D 2.9
+  held Kotermanski and Johnson 2009 (PMID 19261873; HEK293T, -66 mV): 2C 1.61, 2D 1.76, 2B 10.4, 2A 13.4 uM: 2B/2C 6.5, 2B/2D 5.9, 2A/2C 8.3, 2A/2D 7.6
+  held Yi (PMID 31541561; oocytes, -60 mV, 1 mM Mg): B/B 8.9 vs D/D 0.8 uM: ratio 11.1
+
+== C5. Potency and ceiling of radiprodil: report vs held primary table (Banke 2025, PMID 40994429, Table 1; oocytes, rat unless stated)
+  IC50 used by the report 5 nM; held GluN1-1a/2B 26 nM (rat), 29 nM (human), 130 nM (rat GluN1-1b): fold 5.2, 5.8, 26 (potency fold only; no exposure derived)
+  maximum inhibition: report assumes 'full efficacy' (1.0) at di-GluN2B; held 82 +/- 9 percent (rat, n=16), 91 +/- 1.0 (human, n=13)
+  triheteromer 2A/2B maximum 45 +/- 10 percent (n=8): relative to di-GluN2B 82 = 0.55; relative to human 91 = 0.49; report default 0.25, sweep 0.00-0.50
+
+== C6. Re-reading the report's own threshold table with the measured ceiling entered (arithmetic on a CONSTRUCTION; model code and parameters not supplied: NOT re-simulated)
+  2 months: report operating point pyramidal 58.8 / PV 30.5; required 55-55; unscaled margin +3.8 to +3.8
+      scaled by measured rat ceiling 0.82: 48.2 / 25.0; required 50-55 -> margin -6.8 to -1.8 points
+      scaled by measured human ceiling 0.91: 53.5 / 27.8; required 50-55 -> margin -1.5 to +3.5 points
+  6 months: report operating point pyramidal 50.7 / PV 18.3; required 50-50; unscaled margin +0.7 to +0.7
+      scaled by measured rat ceiling 0.82: 41.6 / 15.0; required 50-50 -> margin -8.4 to -8.4 points
+      scaled by measured human ceiling 0.91: 46.1 / 16.7; required 50-50 -> margin -3.9 to -3.9 points
+  (the scaling is applied to both cell types because the report puts the diheteromeric part at efficacy 1.0; triheteromer parts are not rescaled here)
+
+== C7. Replicate unit of the report's statistics
+  'wild type 0.00 Hz versus Wwox-KO 0.75 +/- 0.01 Hz, t = 181.0, d = 73.9, n = 12 seeds per genotype': the replicate is a simulation seed, not an animal or a slice; the statistic measures numerical noise of one parameter set
+  d from printed mean/spread with spread read as SD: 75.0; t = d*sqrt(6) = 183.7 (printed t = 181.0 and d = 73.9 are consistent with SD about 0.0101)

@@ -1,0 +1,36 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261202-42325837-01",
+ "event_at": "2026-12-02T01:55:25Z",
+ "analysis_at": "2026-12-02T01:50Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "42325837",
+  "doi": "10.3389/fnsyn.2026.1844197"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "partial_fulltext_read",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "figures": "captions_only",
+  "tables": "not_read",
+  "discussion": "read",
+  "limitations": "read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID42325837_PMC13279758_efetch_2026-12-02.xml",
+ "source_fingerprint": "f0924804cbff7826df1852789263349d500518c562f88738fa2dc0d89bb6f136",
+ "workflow": "ADV-360 SCI processing of the external report MDT_20 (GluN2B-selective inhibition, radiprodil, PV and myelination); context_policy QUESTION_DRIVEN; read by a legend-delegate (sonnet, effort high); the verbatim locators and headline numbers re-found by SCI in the saved text before this receipt",
+ "evidence_basis": [
+  "Human neocortical layer II-III pyramidal neurons (patients 38 to 79 years, aggregate), TBOA-elicited tonic current and slow inward currents; ifenprodil reverted the tonic current in 4 of 7 cells; no ifenprodil number for slow inward currents printed in this paper.",
+  "verbatim_locator [Text] \"In 7 cases, additional ifenprodil was applied. In 4 of these cases, the tonic inward currents by TBOA was successfully reverted.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv360_mdt20_glun2b_pv_myelination_sci_20261202/RESULT_ADV360_SCI_20261202.md"
+ ]
+}
