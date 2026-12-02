@@ -1,0 +1,30 @@
+variant	cls	outcome	source	pmid	pos	spliceai_max	bdgp_wt	bdgp_mut	abSplice
+NM_000495.5:c.1165G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108586747	0.76	0.99	0.79	0.28
+NM_000495.5:c.1423G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108591644	0.8	0.28	0.0	0.32
+NM_000495.5:c.1948G>T	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108598870	0.15	1.0	0.99	0.076
+NM_000495.5:c.1948G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108598870	0.06	1.0	0.99	0.068
+NM_000495.5:c.2244G>T	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108603061	0.56	0.25	0.0	0.21
+NM_000495.5:c.2509G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108615024	0.64	0.99	0.74	0.24
+NM_000495.5:c.2677G>C	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108620426	0.96	0.86	0.06	0.31
+NM_000495.5:c.2677G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108620426	0.96	0.86	0.05	0.33
+NM_000495.5:c.2767G>C	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108621892	0.97	0.8	0.06	0.3
+NM_000495.5:c.3373G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108655457	0.01	0.78	0.18	0.062
+NM_000495.5:c.3790G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108668504	0.68	1.0	0.98	0.32
+NM_000495.5:c.3924G>C	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108677633	0.91	0.96	0.39	0.33
+NM_000495.5:c.3997G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108680751	0.45	0.44	0.0	0.15
+NM_000495.5:c.4069G>C	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108680956	0.04	1.0	0.99	0.045
+NM_000495.5:c.4069G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108680956	0.02	1.0	0.99	0.05
+NM_000495.5:c.4688G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108692925	0.77	0.98	0.05	0.28
+NM_000495.5:c.4976G>A	donor_last	A	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108695439	0.76	0.92	0.22	0.32
+NM_000495.5:c.891A>T	donor_last	N	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108580738	0.02	0.99	0.98	posonly:A>G
+NM_000495.5:c.3106G>A	donor_last	N	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108625794	0.01	0.99	0.92	0.025
+NM_000495.5:c.4297G>A	donor_last	N	Alport COL4A5 last-nucleotide set, minigene (+3 in vivo)	35005319	X:108686129	0.11	1.0	0.94	0.039
+NM_000495.5:c.2678G>C	acc_first	A	Alport COL4A5 first-nucleotide set, minigene	38400605	X:108621803	0.56	0.79	0.17	0.047
+NM_000495.5:c.2918G>A	acc_first	A	Alport COL4A5 first-nucleotide set, minigene	38400605	X:108624236	0.07	0.65	0.34	posonly:G>C,G>T
+NM_000495.5:c.3017G>T	acc_first	N	Alport COL4A5 first-nucleotide set, minigene	38400605	X:108625705	0.05	0.89	0.49	0.025
+NM_000495.5:c.3107G>T	acc_first	N	Alport COL4A5 first-nucleotide set, minigene	38400605	X:108626210	0	0.9	0.49	
+NM_000693.4:c.666G>A	donor_last	A	ALDH1A3 patient fibroblast RT-PCR	24568872	15:100894082	0.54	0.97	0.23	0.22
+NM_000275.3:c.2139G>A	donor_last	A	OCA2 hybrid minigene	24361966	15:27871863	0.86	0.86	0.19	posonly:C>A,C>G,C>T
+NM_016373.4:c.410G>A	target	NOT MEASURED	held		16:78164183	0.02	0.81	0.58	
+NM_016373.4:c.516+1G>A	held_analogue	exon 5 loss (blood RNA, abstract-level, PMID 38407561)	held		16:78164290	1	1.0	0.0	
+NM_016373.4:c.953C>T	held_negative_S318L	no anomaly (leukocyte RT-PCR, PMID 30356099)	held		16:78432649	0			
