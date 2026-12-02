@@ -1,0 +1,14 @@
+decoder	n_genes_file	n_nonzero	n_UD	primary
+l1000	11923	11923	10957	True
+tahoe	19720	19491	15863	True
+k562	18238	16528	14418	True
+hepg2	18238	16285	14294	True
+jurkat	18238	16511	14438	False
+rpe1	18238	16357	14383	False
+vcc	18080	18075	15553	False
+norman	18149	15455	13858	False
+sciplex	18947	17826	15348	False
+emeraldbay	19860	19285	16030	False
+parse	18330	18330	15780	False
+dong	14985	14739	13706	False
+tisch	18542	18470	15948	False

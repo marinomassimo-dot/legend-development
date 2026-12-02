@@ -1,0 +1,105 @@
+signature	decoder	rho	n_genes	n_splits	p_perm	max_abs_rho_other_splits	deletion_contrast
+organoid_GSE156243_KO_v_WT	l1000	0.08498	10957	15	0.2	0.08787	
+organoid_GSE156243_KO_v_WT	tahoe	-0.03797	15863	15	0.4667	0.0738	
+organoid_GSE156243_KO_v_WT	k562	-0.03509	14418	15	0.5333	0.07834	
+organoid_GSE156243_KO_v_WT	hepg2	0.01129	14294	15	0.8	0.07005	
+organoid_GSE156243_KO_v_WT	jurkat	-0.0595	14438	15	0.5333	0.1089	
+organoid_GSE156243_KO_v_WT	rpe1	0.0177	14383	15	0.8	0.112	
+organoid_GSE156243_KO_v_WT	vcc	0.05468	15553	15	0.2667	0.07664	
+organoid_GSE156243_KO_v_WT	norman	0.06725	13858	15	0.2	0.09383	
+organoid_GSE156243_KO_v_WT	sciplex	-0.002449	15348	15	0.6	0.0126	
+organoid_GSE156243_KO_v_WT	emeraldbay	-0.03137	16030	15	0.4	0.07172	
+organoid_GSE156243_KO_v_WT	parse	-0.04335	15780	15	0.7333	0.1406	
+organoid_GSE156243_KO_v_WT	dong	-0.07477	13706	15	0.06667	0.06743	
+organoid_GSE156243_KO_v_WT	tisch	0.1235	15948	15	0.1333	0.1235	
+mouse_H_S	l1000	0.00527	8480	10	1	0.1718	True
+mouse_H_S	tahoe	-0.0005602	11340	10	1	0.03199	True
+mouse_H_S	k562	0.01193	10546	10	0.4	0.02428	True
+mouse_H_S	hepg2	-0.01603	10507	10	0.6	0.02643	True
+mouse_H_S	jurkat	-0.001459	10569	10	0.9	0.04844	True
+mouse_H_S	rpe1	-0.03779	10555	10	0.3	0.04001	True
+mouse_H_S	vcc	-0.01566	11064	10	0.6	0.04343	True
+mouse_H_S	norman	-0.008773	10206	10	0.7	0.04916	True
+mouse_H_S	sciplex	0.003825	10975	10	0.7	0.01997	True
+mouse_H_S	emeraldbay	-0.01833	11336	10	0.7	0.0792	True
+mouse_H_S	parse	0.06137	11249	10	0.6	0.1225	True
+mouse_H_S	dong	0.004879	10327	10	0.8	0.02684	True
+mouse_H_S	tisch	-0.04582	11317	10	0.5	0.06686	True
+mouse_H_N	l1000	0.01234	8404	6	1	0.126	True
+mouse_H_N	tahoe	0.02807	11225	6	0.6667	0.06448	True
+mouse_H_N	k562	0.07035	10441	6	0.3333	0.07035	True
+mouse_H_N	hepg2	0.03891	10406	6	0.6667	0.07277	True
+mouse_H_N	jurkat	0.09457	10468	6	0.6667	0.1222	True
+mouse_H_N	rpe1	0.0166	10455	6	0.6667	0.04006	True
+mouse_H_N	vcc	0.01375	10942	6	1	0.04332	True
+mouse_H_N	norman	0.0297	10113	6	0.3333	0.0297	True
+mouse_H_N	sciplex	0.0005992	10862	6	1	0.006828	True
+mouse_H_N	emeraldbay	0.02499	11221	6	1	0.0688	True
+mouse_H_N	parse	0.0585	11143	6	1	0.126	True
+mouse_H_N	dong	0.01009	10235	6	0.3333	0.01009	True
+mouse_H_N	tisch	0.03728	11201	6	0.6667	0.06212	True
+mouse_H_null	l1000	0.004225	8357	10	1	0.0896	True
+mouse_H_null	tahoe	-0.03162	11139	10	0.3	0.0475	True
+mouse_H_null	k562	-0.0596	10360	10	0.3	0.09849	True
+mouse_H_null	hepg2	-0.06753	10331	10	0.1	0.06675	True
+mouse_H_null	jurkat	-0.05311	10389	10	0.5	0.1342	True
+mouse_H_null	rpe1	-0.07858	10378	10	0.2	0.07954	True
+mouse_H_null	vcc	-0.005021	10867	10	0.9	0.04786	True
+mouse_H_null	norman	-0.06287	10021	10	0.4	0.1014	True
+mouse_H_null	sciplex	-0.009215	10783	10	0.5	0.01814	True
+mouse_H_null	emeraldbay	-0.003002	11135	10	1	0.08264	True
+mouse_H_null	parse	-0.01543	11052	10	0.7	0.1562	True
+mouse_H_null	dong	-0.006539	10146	10	0.9	0.0247	True
+mouse_H_null	tisch	-0.01706	11113	10	0.9	0.1285	True
+mouse_C_S	l1000	-0.06284	8472	35	0.7143	0.2445	True
+mouse_C_S	tahoe	0.06623	11325	35	0.3143	0.1103	True
+mouse_C_S	k562	-0.01826	10510	35	0.5714	0.06352	True
+mouse_C_S	hepg2	-0.0151	10488	35	0.6857	0.07983	True
+mouse_C_S	jurkat	-0.01668	10540	35	0.7429	0.1145	True
+mouse_C_S	rpe1	-0.03262	10527	35	0.4	0.09189	True
+mouse_C_S	vcc	-0.03998	11047	35	0.2857	0.06642	True
+mouse_C_S	norman	-0.09396	10175	35	0.3143	0.1278	True
+mouse_C_S	sciplex	0.003231	10957	35	0.6857	0.013	True
+mouse_C_S	emeraldbay	0.002244	11322	35	0.9714	0.1078	True
+mouse_C_S	parse	-0.002634	11234	35	1	0.1761	True
+mouse_C_S	dong	0.06462	10269	35	0.2571	0.0867	True
+mouse_C_S	tisch	-0.09234	11297	35	0.05714	0.103	True
+mouse_CC_SW	l1000	0.1579	8471	10	0.2	0.169	False
+mouse_CC_SW	tahoe	0.002403	11341	10	1	0.03993	False
+mouse_CC_SW	k562	-0.0672	10546	10	0.2	0.07479	False
+mouse_CC_SW	hepg2	-0.03174	10511	10	0.3	0.04359	False
+mouse_CC_SW	jurkat	-0.144	10576	10	0.2	0.1525	False
+mouse_CC_SW	rpe1	-0.01483	10564	10	0.6	0.03322	False
+mouse_CC_SW	vcc	-0.05703	11068	10	0.3	0.06418	False
+mouse_CC_SW	norman	-0.02823	10200	10	0.4	0.06033	False
+mouse_CC_SW	sciplex	-0.0001153	10979	10	1	0.01816	False
+mouse_CC_SW	emeraldbay	0.1369	11337	10	0.1	0.1338	False
+mouse_CC_SW	parse	-0.1857	11252	10	0.2	0.1868	False
+mouse_CC_SW	dong	-0.03084	10316	10	0.4	0.03651	False
+mouse_CC_SW	tisch	-0.09661	11315	10	0.2	0.1072	False
+mouse_CC_NW	l1000	0.1592	8463	10	0.2	0.1695	False
+mouse_CC_NW	tahoe	0.002974	11303	10	0.9	0.05096	False
+mouse_CC_NW	k562	-0.07767	10514	10	0.3	0.08306	False
+mouse_CC_NW	hepg2	-0.03831	10480	10	0.4	0.07558	False
+mouse_CC_NW	jurkat	-0.1691	10538	10	0.3	0.1716	False
+mouse_CC_NW	rpe1	-0.02469	10529	10	0.6	0.03454	False
+mouse_CC_NW	vcc	-0.06431	11028	10	0.2	0.06851	False
+mouse_CC_NW	norman	-0.04564	10177	10	0.4	0.06462	False
+mouse_CC_NW	sciplex	0.000615	10939	10	0.9	0.01203	False
+mouse_CC_NW	emeraldbay	0.1339	11299	10	0.1	0.1332	False
+mouse_CC_NW	parse	-0.2099	11216	10	0.1	0.2038	False
+mouse_CC_NW	dong	-0.02247	10285	10	0.6	0.02965	False
+mouse_CC_NW	tisch	-0.124	11278	10	0.2	0.1291	False
+mouse_CC_SN	l1000	-0.05278	8522	6	1	0.08934	False
+mouse_CC_SN	tahoe	0.002073	11413	6	1	0.03733	False
+mouse_CC_SN	k562	0.0661	10611	6	0.3333	0.0661	False
+mouse_CC_SN	hepg2	0.02858	10574	6	0.6667	0.0296	False
+mouse_CC_SN	jurkat	0.1315	10640	6	0.3333	0.1315	False
+mouse_CC_SN	rpe1	0.02465	10627	6	0.6667	0.0329	False
+mouse_CC_SN	vcc	0.04532	11136	6	0.3333	0.04532	False
+mouse_CC_SN	norman	0.06905	10262	6	0.3333	0.06905	False
+mouse_CC_SN	sciplex	0.004796	11045	6	1	0.01362	False
+mouse_CC_SN	emeraldbay	-0.0388	11409	6	0.3333	0.0388	False
+mouse_CC_SN	parse	0.134	11327	6	0.3333	0.134	False
+mouse_CC_SN	dong	-0.007966	10382	6	0.6667	0.01311	False
+mouse_CC_SN	tisch	0.1088	11390	6	0.3333	0.1088	False
