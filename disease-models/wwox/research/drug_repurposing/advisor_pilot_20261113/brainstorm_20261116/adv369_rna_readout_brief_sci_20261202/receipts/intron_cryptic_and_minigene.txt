@@ -1,0 +1,34 @@
+# 1. upstream cryptic acceptors in intron 4 (mutant background; the intronic bases after the AG are added to exon 5)
+AG_position(intron, -1 = last base)	extra_nt	mod3	inserted_frame_first_stop_codon	protein_len_aa	Pair_A_size(normal 228 + extra)	Pair_B_size(467 + extra)
+-229..-228	227	2	140	139	455	694
+-197..-196	195	0	149	148	423	662
+-190..-189	188	2	186	185	416	655
+-187..-186	185	2	185	184	413	652
+-147..-146	145	1	151	150	373	612
+-102..-101	100	1	142	141	328	567
+-84..-83	82	1	141	140	310	549
+-68..-67	66	0	141	140	294	533
+
+# 2. fetched genomic segments (GRCh38, plus strand; Ensembl REST sequence/region, 2026-12-02) and sha256
+segment	chr16_start	chr16_end	length	sha256
+ex4	78114976	78115154	179	2748520beec805217c2b4a0eb142d042f3ae9955b2ae1c93638a67f6c02df025
+in4_5p150	78115155	78115304	150	33d44fcec7e0b4b8c8bf86272fbffe03a5d502f40313e4148ffa05e2ece55daa
+in4_3p250	78163933	78164182	250	5784a20106fd9209947839ba83fcf7c4576b9d5d7ff179c718569d87a20f6990
+ex5	78164183	78164289	107	fcb6c4d6ec2bb51aec46bc2f97924b0f3b4a4798482f8460ed664a7f7134e9a7
+in5_5p250	78164290	78164539	250	abbc3fbf6299cdf7e2d2ab47b5de8d3d411e642eaed957e77f19c3c3a8a033ce
+in5_3p150	78386710	78386859	150	26358060e7e024924132d249e0fd02e78f9faff001e478296a4d7b714d0e4da3
+ex6	78386860	78386948	89	d1641485d049d1545cb80f552a5468e8e00ac95fa03d5b685376025914f81539
+in6_5p150	78386949	78387098	150	e26f07828a4fb06da64b6e9ab7b96900000766fb9f2e8af9882ff44139424652
+
+# 3. minigene insert sizes (genomic, nt); intron fragments are joined; M1 = exon 5 with short native flanks; M2 = native flanks with exons 4 and 6
+M1 insert = in4 3' 250 + exon 5 107 + in5 5' 250 = 607
+M2 insert = exon 4 179 + in4 5' 150 + in4 3' 250 + exon 5 107 + in5 5' 250 + in5 3' 150 + exon 6 89 = 1175
+M2 spliced product (cDNA part, exons 4+5+6) = 375; exon 5 skipped = 268; the vector contributes a constant V on each side that depends on the vector and the primers
+S318L c.953C>T genomic position = 78432649 (exon 8 starts c.792 at 78432488)
+exon 8 control insert (exon 8 265 + 250 flanks each side) = 765; coordinates intron 7 3' 250: 78432238-78432487; intron 8 5' 250: 78432753-78433002
+c.953 base in CDS = C (S318 codon c.952-954 = TCG -> S; mutant TCT -> S) 
+c.410G>A: ref base matches; codon 137 GGG(G) -> GAG(E); AG at c.410-411 created: True
+c.410G>T: ref base matches; codon 137 GGG(G) -> GTG(V); AG at c.410-411 created: False
+c.410G>C: ref base matches; codon 137 GGG(G) -> GCG(A); AG at c.410-411 created: False
+c.411G>T: ref base matches; codon 137 GGG(G) -> GGT(G); AG at c.410-411 created: False
+c.406A>G: ref base matches; codon 136 ATA(I) -> GTA(V); AG at c.410-411 created: False
