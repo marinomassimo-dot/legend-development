@@ -894,3 +894,6 @@
 {"assessment": "HOST", "id": "ADV-362", "key": "cellgemma-meanshift-overlap-confound-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T02:31:43Z"}
 {"assessment": "HOST", "id": "ADV-363", "key": "mdt-q230p-pharmacological-chaperones-lean-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T14:42:48Z"}
 {"assessment": "HOST", "id": "ADV-364", "key": "mdt-gsk3b-normalisation-strategies-lean-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T19:26:58Z"}
+{"assessment": "HOST", "id": "ADV-365", "key": "cumulative-record-synthesis-adv341-364-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T19:34:05Z"}
+{"assessment": "HOST", "id": "ADV-366", "key": "blind-verification-load-bearing-notes-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T19:34:05Z"}
+{"assessment": "HOST", "id": "ADV-367", "key": "reading-debt-catalogued-only-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T19:34:05Z"}
