@@ -67,3 +67,6 @@ Capability and case, not absence of opportunity. Capability: no public resource 
 
 ## Limits of this reading
 One page of one paper was viewed first-hand (Fig. 5, page 12); the other figure values come from the receipted manifest and are marked approximate. Supplementary tables of the fly paper were not re-opened. The held-text scan is a recall-limited screen over text-like files only. Nothing here is an absence claim about the literature. Nothing here is medical advice.
+
+---
+Dated line 2026-12-02 (ADV-366, SCI, blind verification): in the Ldh paragraph above, "the legend lists three genotypes" should read "the key of Fig. 5E lists three genotypes" (the legend text names only Wwox knockdown with Abeta42 and the Ldh knockdown); the three-genotype design, the absence of an Ldh-alone arm and the stale ORCS blocker were all reproduced (result: adv366_blind_verification_sci_20261202/RESULT_ADV366_SCI_20261202.md, S12 and S13).
