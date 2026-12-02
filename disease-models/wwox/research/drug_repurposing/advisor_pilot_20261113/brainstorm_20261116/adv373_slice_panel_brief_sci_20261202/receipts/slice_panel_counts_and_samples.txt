@@ -1,0 +1,63 @@
+## A. Events and recording time per slice (exact conditional binomial, two-sided alpha 0.05, power 0.80, equal windows)
+reduction | total events | baseline events | min at 2.29/min | min at 0.84/min | design x2 (events clustered, SPREAD NOT PRINTED) baseline events | min at 2.29 | min at 0.84
+ 25% | 405 | 231.4 | 101.1 | 275.5 | 463 | 202.1 | 551.0
+ 50% | 77 | 51.3 | 22.4 | 61.1 | 103 | 44.8 | 122.2
+ 75% | 23 | 18.4 | 8.0 | 21.9 | 37 | 16.1 | 43.8
+ 90% | 12 | 10.9 | 4.8 | 13.0 | 22 | 9.5 | 26.0
+Note: the baseline window and the drug window are each this long; washout and recovery windows are extra.
+Expected events in 10 min: baseline 22.9 (2.29) and 8.4 (0.84).
+
+## B. Baseline-bursting slices per arm for the per-slice readout (silent against slowed); exact binomial, slices treated as independent
+Rule 1 (graded mapping G rejected): observed silent fraction >= 0.30 among baseline-bursting slices (ADV-368 step 3).
+Null noise rate q0 = share of slices that fall silent for reasons other than the drug (NOT printed: sensitivity 0.05 and 0.10).
+Smallest n with P(obs >= 30% | q0) <= 0.05 and P(obs >= 30% | true silent q) >= 0.80:
+q0 | q=0.40 | q=0.50 | q=0.60
+0.05 | 22 | 8 | 4
+0.10 | 22 | 11 | 11
+Rule 2 (threshold mapping T rejected): observed silent fraction <= 0.10 (and median rate ratio <= 0.65, rate arm not computed here).
+Smallest n with P(obs <= 10% | q_T = 0.30) <= 0.05 and P(obs <= 10% | noise q0) >= 0.80:
+q0 0.00 | n = 14
+q0 0.05 | n = 20
+Clustering of slices within animal (ICC NOT printed; slices per animal 1.75 printed): design effect 1 + 0.75 x ICC
+reference n (q0 0.10, q 0.50) = 11 bursting slices per arm
+ICC 0.0: bursting slices 11, S-KO slices to cut 13, animals at 1.75 slices per animal 8 (per arm)
+ICC 0.2: bursting slices 13, S-KO slices to cut 16, animals at 1.75 slices per animal 10 (per arm)
+ICC 0.5: bursting slices 16, S-KO slices to cut 19, animals at 1.75 slices per animal 11 (per arm)
+Arms table (each arm its own slices; slow-dissociation agents are not washed out):
+arms | bursting slices per arm | S-KO slices per arm | total S-KO slices | animals at the printed 1.75 slices per animal | animals if each animal supplies one slice per arm
+3 | 11 | 13 | 39 | 23 | 13
+3 | 16 | 19 | 57 | 33 | 19
+4 | 11 | 13 | 52 | 30 | 13
+4 | 16 | 19 | 76 | 44 | 19
+6 | 11 | 13 | 78 | 45 | 13
+6 | 16 | 19 | 114 | 66 | 19
+
+## C. Native-fraction contrast, cells per type (two-sample, two-sided 0.05, power 0.80, normal approximation with a t correction)
+SD from Dong Fig 5g, mean +/- SEM: PV 7.94, SST 15.43 percentage points (SD = SEM x sqrt n)
+SD recovered from the Mierau bootstrap 0 to 34 as a difference of means with n 10 and 15: SE of difference 8.67, within-group SD 21.2 (crude; an asymmetric bootstrap interval)
+delta (points) | SD 7.9 (PV-like) | SD 15.4 (SST-like) | SD 21.2 (Mierau-derived)
+10 | 11 | 39 | 72
+15 | 6 | 18 | 33
+20 | 4 | 11 | 19
+
+Animals per genotype for the cells per type above (delta 15), m = cells per type per animal (NOT printed anywhere), ICC NOT printed -> sensitivity only; design effect 1+(m-1)*ICC
+SD source | cells per type (ICC 0) | m | animals at ICC 0 | ICC 0.2 | ICC 0.5
+PV-like 7.9 | 6 | 2 | 3 | 4 | 5
+PV-like 7.9 | 6 | 3 | 2 | 3 | 4
+SST-like 15.4 | 18 | 2 | 9 | 11 | 14
+SST-like 15.4 | 18 | 3 | 6 | 9 | 12
+Mierau-derived 21.2 | 33 | 2 | 17 | 20 | 25
+Mierau-derived 21.2 | 33 | 3 | 11 | 16 | 22
+
+## D. Late-recurrence charge, slices per arm (one slice per animal per arm not assumed)
+Only printed spread: d-APV remaining delayed response 0.41, error bar 0.07 to 0.10, TYPE NOT STATED, n = 6 slices (ADV-368 input e, graph read).
+If the bar is an SEM: SD = bar x sqrt(6); if it is an SD: SD = bar.
+bar read as SEM | SD 0.171 to 0.245 | difference in remaining fraction 0.10 | slices per arm 48 to 96
+bar read as SEM | SD 0.171 to 0.245 | difference in remaining fraction 0.15 | slices per arm 22 to 43
+bar read as SEM | SD 0.171 to 0.245 | difference in remaining fraction 0.20 | slices per arm 13 to 25
+bar read as SD | SD 0.070 to 0.100 | difference in remaining fraction 0.10 | slices per arm 9 to 17
+bar read as SD | SD 0.070 to 0.100 | difference in remaining fraction 0.15 | slices per arm 5 to 8
+bar read as SD | SD 0.070 to 0.100 | difference in remaining fraction 0.20 | slices per arm 3 to 5
+
+## E. Animal-level floor
+printed S-KO yield 42 slices / 24 mice = 1.75 per animal; bursting share 0.857; d-APV arm 5 slices / 3 animals = 1.67; evoked d-APV 6 slices / 3 animals = 2.0
