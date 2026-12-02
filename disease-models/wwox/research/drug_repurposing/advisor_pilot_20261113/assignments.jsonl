@@ -893,3 +893,4 @@
 {"assessment": "HOST", "id": "ADV-361", "key": "discovery-loop-pilot-case-b-dis38-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T02:08:51Z"}
 {"assessment": "HOST", "id": "ADV-362", "key": "cellgemma-meanshift-overlap-confound-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T02:31:43Z"}
 {"assessment": "HOST", "id": "ADV-363", "key": "mdt-q230p-pharmacological-chaperones-lean-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T14:42:48Z"}
+{"assessment": "HOST", "id": "ADV-364", "key": "mdt-gsk3b-normalisation-strategies-lean-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T19:26:58Z"}
