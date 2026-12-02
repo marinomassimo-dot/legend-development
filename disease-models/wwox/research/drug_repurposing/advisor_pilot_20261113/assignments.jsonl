@@ -898,3 +898,6 @@
 {"assessment": "HOST", "id": "ADV-366", "key": "blind-verification-load-bearing-notes-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T19:34:05Z"}
 {"assessment": "HOST", "id": "ADV-367", "key": "reading-debt-catalogued-only-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T19:34:05Z"}
 {"assessment": "HOST", "id": "ADV-368", "key": "three-computation-steps-from-synthesis-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T19:57:03Z"}
+{"assessment": "HOST", "id": "ADV-369", "key": "rank1-rna-readout-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:28:55Z"}
+{"assessment": "HOST", "id": "ADV-370", "key": "direct-bearing-nine-abstract-screen-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:28:55Z"}
+{"assessment": "HOST", "id": "ADV-371", "key": "reading-batch-pv-and-myelin-regeneration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:28:55Z"}
