@@ -891,3 +891,4 @@
 {"assessment": "HOST", "id": "ADV-359", "key": "mdt19-sdr-interactions-q230p-g137e-lean-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-01T21:07:59Z"}
 {"assessment": "HOST", "id": "ADV-360", "key": "mdt20-glun2b-pv-myelination-model-lean-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-01T22:32:31Z"}
 {"assessment": "HOST", "id": "ADV-361", "key": "discovery-loop-pilot-case-b-dis38-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T02:08:51Z"}
+{"assessment": "HOST", "id": "ADV-362", "key": "cellgemma-meanshift-overlap-confound-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T02:31:43Z"}
