@@ -1599,6 +1599,15 @@
      "accepted_at": "2026-12-01T19:02:58Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv358_q230p_proteostasis_sci_20261201/RESULT_ADV358_SCI_20261201.md (predictions 075ed338c before values; D1 and D2 tables as delivered; checkpoint BS)",
      "updated_at": "2026-12-01T19:22:08Z"
+    },
+    {
+     "step": "ADV-359: lean check of external report MDT_19 (WWOX SDR-domain interactions with GSK-3beta, Tau and DVL2 in Q230P and G137E), deltas over ADV-356 and ADV-358, discovery loop on own judgement",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-359.md",
+     "accepted_at": "2026-12-02T01:04:53Z",
+     "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv359_mdt19_sdr_partners_sci_20261202/RESULT_ADV359_SCI_20261202.md (predictions 483dbc3b0 before values; D1 table as delivered; computations; checkpoint BT)",
+     "updated_at": "2026-12-02T01:17:05Z"
     }
    ]
   }
@@ -2833,6 +2842,13 @@
    "at": "2026-12-01T19:02:58Z",
    "source": "assignments/ADV-358.md (main f4187678a)",
    "step_sha256": "f220513b4e90",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-02T01:04:53Z",
+   "source": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-359.md",
+   "step_sha256": "c5569f4989af",
    "reopened_block": false,
    "authorised_by": null
   }

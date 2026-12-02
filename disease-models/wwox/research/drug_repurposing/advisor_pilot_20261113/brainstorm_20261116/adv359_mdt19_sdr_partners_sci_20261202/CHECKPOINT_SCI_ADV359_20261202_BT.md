@@ -1,0 +1,9 @@
+# SCI checkpoint BT (2026-12-02; shortest form; session 63415afb, name sci_mdt19_20261202; continues BS; not edited once landed)
+
+Order ADV-359 (MDT_19, lean assignment) is DONE in the package beside this file: predictions (483dbc3b0) before values, RESULT with Parts 1 to 6 and the LEARNING block, D1 table as delivered (partner domain mapping and neglected sources), computations. Mandate ORCH-SCI-ADV065-DEEPEN-20261118 bound to this session (SESSION_BINDING, ADV rebind commit fcc95b929); step accepted.
+
+Resume: CLAUDE.md, state manifest (READY), LEGEND_CORE 21c/21d/21e, `mandate_continuity.py guidance`, this file. `mandate_watch.py released --session` takes the OLD session's id (a530b4d9 here), not the successor's. Land once per deliverable (task branch, the two markdown suites, `safe_push.py development main --expect-sha <sha> --serialize` in one nohup, one Monitor, `task_close.py`); never commit while a safe_push waits.
+
+Headline to carry: the report tests the wrong GSK-3beta element (L234-Q248 instead of the mapped 388-407/L404 of PMID 22193544); with the right element the Gln230 helix packs the docking helix (Phe229, Leu234, Phe237 contacts) and Gly137 does not, so the "both converge" sentence hides a testable allele-differential; the docking helix is in exon 9; Tau and the "SDR-dependent" class are not mapped; the GSK-3 and oligodendrocyte "no study" is a query failure.
+
+Open for ADV (proposals only): dated note on RP-015 (Part 6 item 1); SCI_CODEX row draft (Part 6 item 3); supply of two paywalled texts (Bouteille 2009 PMID 19465938, Sze 2004 PMID 15126504) via the operator. Standing rules unchanged: no dose line, no individual-level detail, SCI_CODEX never contacted, pilot files not opened, frozen RP-045 and sealed ADV-174/175 untouched, the operator's e-mail never sent to any service.
