@@ -1,0 +1,87 @@
+pLDDT 388 407 mean 97.81 min 96.12
+pLDDT 225 240 mean 98.34 min 96.38
+pLDDT 130 140 mean 94.41 min 90.50
+pLDDT 1 414 mean 85.60 min 29.50
+## 225-240
+LEU225	all-atom 4.42 (to LEU404)	sidechain 4.42 (to LEU404)	pLDDT 97.6
+GLU226	all-atom 8.78 (to LEU404)	sidechain 9.90 (to LEU404)	pLDDT 97.8
+THR227	all-atom 11.30 (to LEU404)	sidechain 13.37 (to LEU404)	pLDDT 98.2
+THR228	all-atom 11.06 (to LEU397)	sidechain 12.97 (to LEU404)	pLDDT 96.4
+PHE229	all-atom 3.99 (to LEU404)	sidechain 3.99 (to LEU404)	pLDDT 98.2
+GLN230	all-atom 7.93 (to ILE405)	sidechain 7.93 (to ILE405)	pLDDT 98.5
+VAL231	all-atom 10.69 (to LEU404)	sidechain 12.77 (to ILE405)	pLDDT 98.1
+ASN232	all-atom 9.61 (to SER401)	sidechain 10.85 (to LEU397)	pLDDT 98.0
+HIS233	all-atom 3.05 (to SER401)	sidechain 3.05 (to SER401)	pLDDT 98.7
+LEU234	all-atom 3.65 (to SER401)	sidechain 3.71 (to SER401)	pLDDT 98.7
+GLY235	all-atom 6.41 (to ILE405)	sidechain NA (no side chain)	pLDDT 98.8
+HIS236	all-atom 7.23 (to ILE405)	sidechain 9.27 (to ILE405)	pLDDT 98.9
+PHE237	all-atom 3.50 (to ILE405)	sidechain 3.50 (to ILE405)	pLDDT 98.9
+TYR238	all-atom 3.59 (to ILE405)	sidechain 3.59 (to ILE405)	pLDDT 98.8
+LEU239	all-atom 6.38 (to ILE405)	sidechain 8.73 (to ILE405)	pLDDT 98.9
+VAL240	all-atom 5.94 (to TRP398)	sidechain 5.94 (to TRP398)	pLDDT 98.9
+## 130-140
+THR130	all-atom 14.05 (to ILE405)	sidechain 14.05 (to ILE405)	pLDDT 98.6
+GLY131	all-atom 17.66 (to ILE405)	sidechain NA (no side chain)	pLDDT 95.3
+ALA132	all-atom 20.44 (to ILE405)	sidechain 21.62 (to ILE405)	pLDDT 96.3
+ASN133	all-atom 21.78 (to ILE405)	sidechain 21.78 (to ILE405)	pLDDT 91.8
+SER134	all-atom 24.08 (to LEU397)	sidechain 24.45 (to ILE405)	pLDDT 90.9
+GLY135	all-atom 24.19 (to ALA388)	sidechain NA (no side chain)	pLDDT 90.5
+ILE136	all-atom 19.12 (to ALA388)	sidechain 19.12 (to ALA388)	pLDDT 90.5
+GLY137	all-atom 22.13 (to LEU397)	sidechain NA (no side chain)	pLDDT 94.0
+PHE138	all-atom 24.39 (to ILE405)	sidechain 26.37 (to ILE405)	pLDDT 96.3
+GLU139	all-atom 25.60 (to ALA388)	sidechain 25.73 (to ALA388)	pLDDT 96.6
+THR140	all-atom 20.97 (to TRP398)	sidechain 20.97 (to TRP398)	pLDDT 97.8
+## pairs <= 4.5 A, all atoms (query residue vs segment 388-407)
+LEU225-LEU404 4.42
+PHE229-LEU404 3.99
+HIS233-LEU397 3.75
+HIS233-SER401 3.05
+LEU234-SER401 3.65
+LEU234-LEU404 4.24
+LEU234-ILE405 4.01
+PHE237-TRP398 3.55
+PHE237-SER401 3.56
+PHE237-GLU402 3.78
+PHE237-ILE405 3.50
+TYR238-ILE405 3.59
+## pairs <= 4.5 A, side-chain atoms (query residue vs segment 388-407)
+LEU225-LEU404 4.42
+PHE229-LEU404 3.99
+HIS233-LEU397 3.75
+HIS233-SER401 3.05
+LEU234-SER401 3.71
+LEU234-LEU404 4.24
+LEU234-ILE405 4.01
+PHE237-TRP398 3.55
+PHE237-SER401 3.56
+PHE237-GLU402 3.78
+PHE237-ILE405 3.50
+TYR238-ILE405 3.59
+## pairs <= 5.0 A, all atoms (query residue vs segment 388-407)
+LEU225-LEU404 4.42
+PHE229-LEU397 4.98
+PHE229-LEU404 3.99
+HIS233-LEU397 3.75
+HIS233-SER401 3.05
+LEU234-SER401 3.65
+LEU234-LEU404 4.24
+LEU234-ILE405 4.01
+PHE237-TRP398 3.55
+PHE237-SER401 3.56
+PHE237-GLU402 3.78
+PHE237-ILE405 3.50
+TYR238-ILE405 3.59
+## pairs <= 5.0 A, side-chain atoms (query residue vs segment 388-407)
+LEU225-LEU404 4.42
+PHE229-LEU397 4.98
+PHE229-LEU404 3.99
+HIS233-LEU397 3.75
+HIS233-SER401 3.05
+LEU234-SER401 3.71
+LEU234-LEU404 4.24
+LEU234-ILE405 4.01
+PHE237-TRP398 3.55
+PHE237-SER401 3.56
+PHE237-GLU402 3.78
+PHE237-ILE405 3.50
+TYR238-ILE405 3.59

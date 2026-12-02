@@ -1,0 +1,5 @@
+S1 up 517 unique 517 down 317 unique 317 overlap 0
+hepg2: entries 18238 nonnumeric 0 zeros 1953 | primary |U|=16285 up_in_U=458 down_in_U=290 T=+0.0414 | full-list N=18238 up=485 down=295 T=+0.0431
+k562: entries 18238 nonnumeric 0 zeros 1710 | primary |U|=16528 up_in_U=464 down_in_U=290 T=+0.0311 | full-list N=18238 up=485 down=295 T=+0.0381
+tahoe: entries 19720 nonnumeric 0 zeros 229 | primary |U|=19491 up_in_U=505 down_in_U=309 T=-0.0011 | full-list N=19720 up=505 down=309 T=-0.0011
+l1000: entries 11923 nonnumeric 0 zeros 0 | primary |U|=11923 up_in_U=378 down_in_U=223 T=+0.0407 | full-list N=11923 up=378 down=223 T=+0.0407
