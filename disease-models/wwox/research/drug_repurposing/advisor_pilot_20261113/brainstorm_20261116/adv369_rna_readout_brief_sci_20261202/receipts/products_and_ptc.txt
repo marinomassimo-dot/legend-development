@@ -1,0 +1,31 @@
+# check of the wild-type allele at the variant
+c.409-411 = GGG (G); c.410 = G; c.411 = G; mutant codon 137 = GAG (E)
+exon 5 first 12 nt GGTTCGAAACCG; intron 4 last 12 nt TTTAAACCATAG; mutant creates 'AG' at c.410-411: True
+
+outcome	deleted_nt	deleted_mod3	first_stop_codon	protein_len_aa	stop_in_cDNA_pos(c.)	last_junction_c_in_product	dist_PTC_to_last_junction_nt	NMD_rule(>=50nt)
+normal	0	0	415	414	1245	1056	-189	in frame, natural stop (no PTC)
+skip exon 5	107	2	138	137	414	949	535	premature stop: predicted NMD target (50-55 nt rule)
+skip exon 4	179	2	103	102	309	877	568	premature stop: predicted NMD target (50-55 nt rule)
+skip exon 6	89	2	239	238	717	967	250	premature stop: predicted NMD target (50-55 nt rule)
+skip exons 5+6	196	1	166	165	498	860	362	premature stop: predicted NMD target (50-55 nt rule)
+skip exons 4+5	286	1	82	81	246	770	524	premature stop: predicted NMD target (50-55 nt rule)
+skip exons 4+5+6	375	0	290	289	870	681	-189	in frame, natural stop (no PTC)
+skip exon 7 (in frame, for contrast)	186	0	353	352	1059	870	-189	in frame, natural stop (no PTC)
+cryptic acceptor at c.412 (2 nt deleted, mutant background)	2	2	162	161	486	1054	568	premature stop: predicted NMD target (50-55 nt rule)
+
+# AG dinucleotides in exon 5, c.410-470, mutant background; a cryptic acceptor there would delete the exonic bases up to the base before the first exonic base c.x
+AG_at_c(first_exonic_base_after_AG)	deleted_nt	deleted_mod3	first_stop_codon	protein_len	dist_PTC_to_last_junction
+AG at c.410-411; new exon starts c.412	2	2	162	161	568
+AG at c.425-426; new exon starts c.427	17	2	157	156	568
+AG at c.466-467; new exon starts c.468	58	1	150	149	548
+
+# AGs in the last 250 nt of intron 4, before the native acceptor AG (intron numbering from the native AG: -1 = last intron base). Use of one adds the intronic bases after it to the exon.
+AG_ends_at_intron_pos	extra_nt_in_mRNA	extra_mod3
+AG GTA|AG at -229..-228	227	2
+AG ACT|AG at -197..-196	195	0
+AG GCC|AG at -190..-189	188	2
+AG AGT|AG at -187..-186	185	2
+AG TCC|AG at -147..-146	145	1
+AG TTG|AG at -102..-101	100	1
+AG TTA|AG at -84..-83	82	1
+AG TAA|AG at -68..-67	66	0

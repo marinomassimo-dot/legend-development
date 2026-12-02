@@ -1,0 +1,25 @@
+pair	primer	c_start	c_end	exon	seq_5to3	len	Tm_NN_C	GC_pct
+A	F	330	353	4	CACCACTGCCATGGAAATTCTCCA	24	59.3	50
+A	R	536	557	6	AGAGCGAGGTCCAGGGTCATTG	22	60.1	59
+B	F	175	198	3	TTGCCATACGGATGGGAACAAGAA	24	58.5	46
+B	R	620	641	7	AAAGTTGCTGCGTTGCACACAA	22	59.0	45
+L	F	38	57	1	ACAGTGAGGACGAGCTGCCT	20	59.7	60
+L	R	1151	1172	9	TCGCTCTGAGCTTCTGGTGAGG	22	60.1	59
+
+outcome	pair_A	pair_B	pair_L
+normal	228	467	1135
+skip exon 5 (c.410-516)	121	360	1028
+cryptic acceptor c.412 (c.410-411 deleted)	226	465	1133
+cryptic acceptor c.427 (c.410-426 deleted)	211	450	1118
+cryptic acceptor c.468 (c.410-467 deleted)	170	409	1077
+skip exon 4	not amplified (primer site deleted)	288	956
+skip exon 6	not amplified (primer site deleted)	378	1046
+skip exons 4+5	not amplified (primer site deleted)	181	849
+skip exons 5+6	not amplified (primer site deleted)	271	939
+skip exons 4+5+6	not amplified (primer site deleted)	92	760
+skip exon 7 (contrast)	228	not amplified (primer site deleted)	949
+nominal-layout check (predictions file layout; F occupies the first range, R the second):
+  pair A: normal=218; skip exon 5 (c.410-516)=111; cryptic acceptor c.412 (c.410-411 deleted)=216; cryptic acceptor c.427 (c.410-426 deleted)=201; cryptic acceptor c.468 (c.410-467 deleted)=160; skip exon 4=n/a; skip exon 6=n/a; skip exons 4+5=n/a; skip exons 5+6=n/a; skip exons 4+5+6=n/a; skip exon 7 (contrast)=218
+  pair B: normal=473; skip exon 5 (c.410-516)=366; cryptic acceptor c.412 (c.410-411 deleted)=471; cryptic acceptor c.427 (c.410-426 deleted)=456; cryptic acceptor c.468 (c.410-467 deleted)=415; skip exon 4=294; skip exon 6=384; skip exons 4+5=187; skip exons 5+6=277; skip exons 4+5+6=98; skip exon 7 (contrast)=n/a
+
+nominal predicted (predictions file): pair A normal 218, skip5 111, c.412 216; pair B normal 473, skip5 366, c.412 471, skip6 384, skip5+6 277, skip4 294, skip4+5 187
