@@ -1626,6 +1626,13 @@
      "accepted_at": "2026-12-02T02:45:14Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/cellgemma_capability_20261201/adv362_sci_20261202/RESULT.md: H1 not supported, blind recompute of T reproduced",
      "updated_at": "2026-12-02T02:47:11Z"
+    },
+    {
+     "step": "Process the external report on direct-binding pharmacological chaperones for WWOX Q230P (ADV-363): deltas against ADV-356/358/359, targeted verification, learning, decisions for ADV",
+     "status": "TODO",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-363.md",
+     "accepted_at": "2026-12-02T14:50:08Z"
     }
    ]
   }
@@ -2881,6 +2888,13 @@
    "at": "2026-12-02T02:45:14Z",
    "source": "assignments/ADV-362.md",
    "step_sha256": "4baee51a2a1d",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-02T14:50:08Z",
+   "source": "assignments/ADV-363.md",
+   "step_sha256": "ccc6f95e9003",
    "reopened_block": false,
    "authorised_by": null
   }
