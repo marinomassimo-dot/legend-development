@@ -1635,6 +1635,15 @@
      "accepted_at": "2026-12-02T14:50:08Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv363_q230p_chaperones_sci_20261202/RESULT_ADV363_SCI_20261202.md",
      "updated_at": "2026-12-02T15:07:26Z"
+    },
+    {
+     "step": "ADV-364: external report on GSK-3beta normalisation strategies in WWOX-DEE (lean assignment): delta check against the held GSK-3, OPC, tideglusib and Tau records, blind source check, scoreboard, draft texts",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "assignments/ADV-364.md",
+     "accepted_at": "2026-12-02T19:43:19Z",
+     "evidence": "RESULT_ADV364_SCI_20261202.md and package in brainstorm_20261116/adv364_gsk3b_normalisation_sci_20261202/ (predictions ac1b0bc05, delegate table kept as delivered, computations); landed on development main by this window",
+     "updated_at": "2026-12-02T19:43:23Z"
     }
    ]
   }
@@ -2897,6 +2906,13 @@
    "at": "2026-12-02T14:50:08Z",
    "source": "assignments/ADV-363.md",
    "step_sha256": "ccc6f95e9003",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-02T19:43:19Z",
+   "source": "assignments/ADV-364.md",
+   "step_sha256": "a02d15f8640b",
    "reopened_block": false,
    "authorised_by": null
   }

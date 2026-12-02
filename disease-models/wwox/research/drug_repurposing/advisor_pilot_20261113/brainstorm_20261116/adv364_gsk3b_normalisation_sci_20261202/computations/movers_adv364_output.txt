@@ -1,0 +1,19 @@
+name composite_rank printed_rank move | rank_without_wnt_penalty
+AAV9                1  1 +0 |  1
+CBD                 2  2 +0 |  2
+Tideglusib          3  3 +0 |  3
+L803-mt             7  4 +3 |  4
+Li+adjunct          5  5 +0 |  5
+Lithium             6  6 +0 |  6
+TDZD-8             15  7 +8 |  7
+Indirubin/BIO-ac    8  8 +0 |  8
+AR-A014418         10  9 +1 |  9
+TCS2002            11 10 +1 | 10
+Dual HDAC6         13 11 +2 | 11
+6-BIO              14 12 +2 | 12
+SB-216763          16 13 +3 | 13
+Valproate           4 14 -10 | 14
+Metformin           9 15 -6 | 16  <-- differs
+Elraglusib         12 16 -4 | 15  <-- differs
+LY2090314          17 17 +0 | 17
+CHIR99021          18 18 +0 | 18
