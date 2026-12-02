@@ -1,0 +1,37 @@
+{
+ "event_id": "FTR-20261202-42536722-71",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "42536722",
+  "doi": "10.1126/sciadv.aec6065"
+ },
+ "analysis_at": "2026-12-02T20:38Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-371 SCI reading-batch increment; question-driven re-read by SCI itself (no delegate); predictions fixed in PREDICTIONS_FIXED_BEFORE_READING.md before opening the text; keyword audit of the saved text for the four topics; figures not viewed, only complete legends",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID42536722_Miao2026_PMC_r2.xml",
+ "source_fingerprint": "b66912f62c014a3b604fe62c7192185681225b1bff06e4b2fba90ce6e5626270",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "not_present",
+  "figures": "captions_only",
+  "tables": "not_present",
+  "supplementary": "not_read"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv371_reading_batch_sci_20261202/RESULT_ADV371_SCI_20261202.md"
+ ],
+ "evidence_basis": [
+  "Digenic Cacng2 stargazer heterozygous x Cacna1a heterozygous null mouse (adult, EEG and behaviour at >6 weeks; slice age not stated); N = animals, n = neurons; PV-Cre manipulations; no GluN2 or NMDAR readout, no myelin or OPC readout, no GSK-3 or Wnt readout, no age series of PV-cell function. Figures read as full legends only; supplementary figures S1 to S10 not read. Not WWOX evidence.",
+  "verbatim_locator | proposition: EEG recordings were in adult mice (more than 6 weeks), so no P13 to P17 or pre-onset window | Methods, EEG recordings | \"performed on adult (>6 weeks) mice for 4 hours\"",
+  "verbatim_locator | proposition: PV activation by DREADD suppressed seizures and rescued the social deficit in the digenic mouse | Abstract | \"chemogenetic activation of cortical and thalamic PV interneurons using DREADDs not only suppressed seizures but also rescued the impaired social behavior\"",
+  "verbatim_locator | proposition: replicate units are neurons (n) and animals (N) | Methods, Statistical analysis | \"Data are presented as mean ± SEM with “n” for neurons and “N” for animals.\""
+ ],
+ "prior_receipt": "FTR-20261105-42536722-05",
+ "reread_reason": "new_question_outside_prior_coverage"
+}
