@@ -1,0 +1,36 @@
+{
+ "event_id": "FTR-20261202-24065886-71",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "24065886",
+  "doi": "10.3389/fncel.2013.00156"
+ },
+ "analysis_at": "2026-12-02T20:38Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-371 SCI lead check: reference 21 of PMID 42536722, not held anywhere before (strings in RESULT); text and legends read by SCI through the PubMed full-text tool; figures not viewed",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_remote",
+ "source_locator": "PMC3776135 full text through the PubMed full-text tool, fetched 2026-12-02; bytes not saved",
+ "source_fingerprint": null,
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "not_present",
+  "figures": "captions_only",
+  "tables": "not_present",
+  "supplementary": "not_present"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv371_reading_batch_sci_20261202/RESULT_ADV371_SCI_20261202.md"
+ ],
+ "evidence_basis": [
+  "Adult homozygous stargazer (Cacng2) mouse and wild-type littermates; in vivo EEG after systemic NMDAR antagonist exacerbated spike-wave in stargazer and suppressed it in tottering; neocortical slices in zero-magnesium solution (n = 4 slices per group, animal numbers not stated): NMDAR antagonists reduced bursts in wild type and increased them in stargazer; the difference disappeared under GABA-A plus GABA-B blockade; stargazin only in PV cells of somatosensory cortex. Mouse, adult, not WWOX evidence; drug amounts not carried.",
+  "verbatim_locator | proposition: the animals were adult homozygous stargazer mutants | Materials and methods, Mice | \"Experiments used adult homozygous stargazer mutants on a C57BL6/J background (stg/stg) and their wild-type (WT) littermate controls (+/+).\"",
+  "verbatim_locator | proposition: NMDAR blockade raised slice excitability in stargazer cortex | Results, last in vitro paragraph | \"paradoxically increases neocortical excitability in stargazer cortex without the participation of subcortical circuitry\""
+ ],
+ "prior_receipt": null,
+ "reread_reason": "first_read"
+}
