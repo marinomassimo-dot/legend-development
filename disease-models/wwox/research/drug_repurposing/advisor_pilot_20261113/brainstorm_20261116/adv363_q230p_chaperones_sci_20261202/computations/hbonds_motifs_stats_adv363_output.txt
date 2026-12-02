@@ -1,0 +1,17 @@
+NH230_to_CO : {"222": 0.02, "223": 0.02, "224": 0.03, "225": 0.03, "226": -2.44, "227": 0.47}
+CO230_from_NH : {"232": 0.73, "233": 0.21, "234": 0.45, "235": -3.23, "236": -0.39, "237": -0.17}
+donor_i_to_acceptor_i-3/4/5_215_255 : {"215": {"i-3": 0.05, "i-4": -0.02, "i-5": -0.0}, "216": {"i-3": 0.02, "i-4": 0.05, "i-5": -0.01}, "217": {"i-3": null, "i-4": null, "i-5": null}, "218": {"i-3": -0.05, "i-4": 0.01, "i-5": -0.01}, "219": {"i-3": -0.08, "i-4": 0.04, "i-5": 0.02}, "220": {"i-3": 0.07, "i-4": 0.01, "i-5": -0.02}, "221": {"i-3": 0.03, "i-4": 0.02, "i-5": -0.02}, "222": {"i-3": -0.03, "i-4": 0.0, "i-5": -0.01}, "223": {"i-3": 0.08, "i-4": -0.03, "i-5": 0.01}, "224": {"i-3": -1.66, "i-4": 0.07, "i-5": 0.03}, "225": {"i-3": 0.25, "i-4": 0.02, "i-5": 0.16}, "226": {"i-3": -0.09, "i-4": -0.05, "i-5": -0.0}, "227": {"i-3": -0.02, "i-4": 0.01, "i-5": -0.01}, "228": {"i-3": 0.01, "i-4": -0.02, "i-5": -0.0}, "229": {"i-3...
+alpha_helical_i-i+4_runs_(first_acceptor,last_donor) : [[226, 233], [233, 244], [243, 250]]
+residues_226_to_240 : "ETTFQVNHLGHFYLV"
+gln230_sidechain_polar_neighbours_under_3.7 : [["OE1", 221, "THR", "OG1", 2.54], ["NE2", 223, "ASP", "OD2", 2.72], ["NE2", 185, "ALA", "O", 3.2], ["NE2", 184, "LEU", "O", 3.46], ["NE2", 186, "LEU", "N", 3.58]]
+KFERQ_strict_hits_full_length_1_414 : [[402, 406, "ERLIQ"]]
+KFERQ_strict_hits_in_SDR_120_414 : [[402, 406, "ERLIQ"]]
+KFERQ_relaxed_Q_or_N_flank_hits : [[402, 406, "ERLIQ"]]
+sequence_187_191 : "LRSVQ"
+shuffle_2000_strict_hit_count_distribution : {"0": 1453, "1": 472, "2": 68, "3": 6, "4": 1}
+shuffle_mean_hits : 0.315
+mann_whitney_complete_separation_n8_n6 : {"U": 48, "exact_two_sided_p": 0.000666000666000666, "exact_one_sided_p": 0.000333000333000333}
+mann_whitney_normal_approx : {"z": 3.098, "two_sided_p_no_continuity": 0.0019457736937391532, "two_sided_p_with_continuity": 0.002414648913758847}
+fold_arithmetic : {"Q230P/max_PAH": 3.37, "Q230P/median_responsive": 7.37, "median_responsive": 0.525, "median_severe": 0.53, "Q230P/P47T": 96.8, "G137E/P47T": 64.8}
+fold_arithmetic_if_R158Q_responsive : {"median_responsive": 0.32, "median_severe": 0.5800000000000001, "n": [5, 2]}
+PAH_class_permutation : {"observed_median_diff": -0.0050000000000000044, "n_labelings": 35, "two_sided_p": 1.0}

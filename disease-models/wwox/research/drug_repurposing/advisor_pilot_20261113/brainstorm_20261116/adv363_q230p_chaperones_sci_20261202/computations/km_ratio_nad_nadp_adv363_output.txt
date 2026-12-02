@@ -1,0 +1,9 @@
+5a-androstanedione Km(NAD+)/Km(NADP+) = 2.24 lower Km with NADP+ within 2.5-fold
+4-androstenedione Km(NAD+)/Km(NADP+) = 0.98 lower Km with NAD+ within 2.5-fold
+17b-estradiol Km(NAD+)/Km(NADP+) = 0.93 lower Km with NAD+ within 2.5-fold
+estrone Km(NAD+)/Km(NADP+) = 0.76 lower Km with NAD+ within 2.5-fold
+5a-DHP-allo Km(NAD+)/Km(NADP+) = 0.85 lower Km with NAD+ within 2.5-fold
+progesterone Km(NAD+)/Km(NADP+) = 1.4 lower Km with NADP+ within 2.5-fold
+testosterone Km(NAD+)/Km(NADP+) = 0.29 lower Km with NAD+ OUTSIDE 2.5-fold
+within 2.5-fold: 6 of 7
+substrates with lower Km for NADP+: 2 of 7

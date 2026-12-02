@@ -1,0 +1,4 @@
+G137E dV 78.3 RSA 0.0105 burial-weighted dV (1-RSA)*dV 77.5
+G372R dV 113.3 RSA 0.163 burial-weighted dV (1-RSA)*dV 94.8
+P47T dV 3.4 RSA 0.292 burial-weighted dV (1-RSA)*dV 2.4
+Q230P dV -31.1 RSA 0.0 burial-weighted dV (1-RSA)*dV -31.1
