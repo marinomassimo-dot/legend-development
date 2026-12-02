@@ -901,3 +901,4 @@
 {"assessment": "HOST", "id": "ADV-369", "key": "rank1-rna-readout-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:28:55Z"}
 {"assessment": "HOST", "id": "ADV-370", "key": "direct-bearing-nine-abstract-screen-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:28:55Z"}
 {"assessment": "HOST", "id": "ADV-371", "key": "reading-batch-pv-and-myelin-regeneration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:28:55Z"}
+{"assessment": "HOST", "id": "ADV-372", "key": "allele-class-gate-table-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-02T20:46:25Z"}
