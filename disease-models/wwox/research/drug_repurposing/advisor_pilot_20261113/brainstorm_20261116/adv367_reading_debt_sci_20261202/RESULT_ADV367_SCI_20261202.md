@@ -91,4 +91,15 @@ screening label, not a read. Europe PMC flags are those of 2026-12-02. Nothing h
 
 ## 7. Cost (session_model_census.py, own project folder)
 
-To be filled after the census at the end of the window (line below).
+`session_model_census.py --json --dir` on this window's project folder (worktree transcript only; the few turns before the worktree was entered are in the root project folder and are not counted) and on its `subagents` folder, 2026-12-02, one-response-once rule:
+
+| Part | Model and effort read back | Turns | Output tokens | Cache read | Peak context |
+|---|---|---:|---:|---:|---:|
+| SCI main window | sonnet-5-5, effort high | 95 | 66,734 | 12,286,966 | 210,096 |
+| D1 (CP325, CP348) | sonnet-5-5, medium (as dispatched) | 26 | 36,536 | 2,131,256 | 143,628 |
+| D2 (P221, P252) | sonnet-5-5, medium (as dispatched) | 56 | 50,730 | 6,175,263 | 186,285 |
+| D3 (P495, P497, P465) | sonnet-5-5, medium (as dispatched) | 37 | 69,298 | 4,951,371 | 241,150 |
+| Blind reader (P495) | sonnet-5-5, high (as dispatched) | 12 | 28,474 | 569,082 | 85,099 |
+| Delegates total | | 131 | 185,038 | 13,826,972 | |
+
+Receipts recorded: 7 (`FTR-20261202-<pmid>-91`, all `partial_fulltext_read`); coverage_report: catalogued-only 309 to 308, partial 304 to 305.
