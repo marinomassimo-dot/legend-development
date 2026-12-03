@@ -1,0 +1,18 @@
+2026-12-03T23:05:06Z	Q1	Q1	HTTP 200	hitCount=65	fetched=65	screen_survivors=65
+2026-12-03T23:05:13Z	Q2	Q2	HTTP 200	hitCount=89	fetched=89	screen_survivors=89
+2026-12-03T23:05:14Z	Q3	Q3	HTTP 200	hitCount=6	fetched=6	screen_survivors=6
+2026-12-03T23:05:25Z	Q4	Q4	HTTP 200	hitCount=24	fetched=24	screen_survivors=10
+2026-12-03T23:05:44Z	Q5	Q5	HTTP 200	hitCount=55	fetched=55	screen_survivors=55
+2026-12-03T23:05:44Z	Q6	Q6	HTTP 200	hitCount=34	fetched=34	screen_survivors=34
+2026-12-03T23:06:00Z	Q7	Q7	HTTP 200	hitCount=17	fetched=17	screen_survivors=17
+2026-12-03T23:06:05Z	Q8	Q8	HTTP 200	hitCount=20	fetched=20	screen_survivors=17
+2026-12-03T23:06:05Z	R3	R3_cit_27838344	HTTP 200	citations=9
+2026-12-03T23:07:44Z	Q9	Q9	HTTP 200	hitCount=5	fetched=5	screen_survivors=4
+2026-12-03T23:08:17Z	R3	R3_cit_34634460	HTTP 200	citations=8
+2026-12-03T23:30:00Z	R2	pubmed_genetic_1	PubMed connector search_articles	0 records (genetic AND epileptiform AND slices AND receptor-block terms AND immature terms)
+2026-12-03T23:31:00Z	R2	pubmed_opposite_1	PubMed connector search_articles	1 record (9535964, already in table); 0 new
+2026-12-03T23:32:00Z	R2	pubmed_genetic_2	PubMed connector search_articles	0 records (knockout mice slices spontaneous epileptiform bursts, two block terms)
+2026-12-03T23:40:00Z	R3	R3_cit_34634460	HTTP 200	citations=8 (Breton 2021 resolved to PMID 34634460; none a slice-burst receptor-block study)
+2026-12-03T23:45:00Z	R4	PMC9744639	HTTP 500 (full text endpoint; record is not open access); route ended for this id, not retried
+2026-12-03T23:45:10Z	R4	PMC4758894	HTTP 500 (same; not open access); route ended for this id, not retried
+2026-12-03T23:45:20Z	R4	PMC5397469	HTTP 200 (open access; keyword windows read; age P7-P12 from the Methods text)
