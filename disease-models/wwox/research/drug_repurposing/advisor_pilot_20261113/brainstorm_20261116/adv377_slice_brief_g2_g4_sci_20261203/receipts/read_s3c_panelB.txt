@@ -1,0 +1,5 @@
+red   5 uA: marker rows 259 to 261, value 0.079
+red  10 uA: marker rows 208 to 219, value 0.166
+red  40 uA: marker rows 114 to 126, value 0.341
+red  50 uA: marker rows 77 to 89, value 0.410
+red 100 uA: marker rows 52 to 63, value 0.458
