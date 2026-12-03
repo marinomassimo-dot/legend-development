@@ -1,0 +1,20 @@
+key	file_glob	ranges	label
+F1c	adv381_forecasts_ranks_1_3_sci_20261203/FORECASTS_ADV381_SCI_20261203.md	25-30	ADV-381 rank 1 category definitions
+F1f	adv381_forecasts_ranks_1_3_sci_20261203/FORECASTS_ADV381_SCI_20261203.md	59-63	ADV-381 rank 1 partition, forecast, what would make me wrong
+F2c	adv381_forecasts_ranks_1_3_sci_20261203/FORECASTS_ADV381_SCI_20261203.md	71-76	ADV-381 rank 2 category definitions
+F2f	adv381_forecasts_ranks_1_3_sci_20261203/FORECASTS_ADV381_SCI_20261203.md	83-93	ADV-381 rank 2 shifts, forecast, sub-forecasts, what would make me wrong, what would update
+F3c	adv381_forecasts_ranks_1_3_sci_20261203/FORECASTS_ADV381_SCI_20261203.md	99-103	ADV-381 rank 3 category definitions
+F3f	adv381_forecasts_ranks_1_3_sci_20261203/FORECASTS_ADV381_SCI_20261203.md	110-116	ADV-381 rank 3 forecast, what would make me wrong, what would update
+B369	adv369_rna_readout_brief_sci_20261202/COLLABORATOR_BRIEF_WWOX_c410GA_RNA_READOUT.md	58-66	RNA brief section 3 decision tree
+B391	adv369_rna_readout_brief_sci_20261202/COLLABORATOR_BRIEF_WWOX_c410GA_RNA_READOUT.md	255-257;259-262;272-273	RNA brief section 14: calls, releases, controls, 2-nt series
+B373	adv373_slice_panel_brief_sci_20261202/COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md	65-79	Slice brief section 3 decision tree
+B382	adv382_perampanel_ampa_arm_sci_20261203/ADDENDUM_AMPAR_ARM_TO_P13_P17_SLICE_PANEL_BRIEF.md	23-49	AMPAR addendum sections 2 to 5
+B390	adv390_pup_cohort_brief_sci_20261203/COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	62;119-155	Pup brief sections 8 to 10
+A380	adv380_premortem_sci_20261203/RESULT_ADV380_SCI_20261203.md	8;28-36;44;107-114	ADV-380 decision 2, RNA table, slice row 1, proposals
+A382	adv382_perampanel_ampa_arm_sci_20261203/RESULT_ADV382_SCI_20261203.md	7-20	ADV-382 decision first
+A395	adv395_pup_brief_cold_read_sci_20261203/RESULT_ADV395_SCI_20261203.md	7-12	ADV-395 decision first, gaps G1 to G4
+T365	adv365_cumulative_synthesis_sci_20261202/SYNTHESIS_ADV365_SCI_20261202.md	21-30;47;49;62;64;71-74;102-109	ADV-365 premises P1-P10, C4, what each outcome shows, row proposals
+T372	adv372_allele_class_gate_table_sci_20261202/RESULT_ADV372_SCI_20261202.md	11;43-62	ADV-372 decision 3, section 2 (outcome of P1 per row), section 3
+T375	adv375_synthesis_addendum_sci_20261202/ADDENDUM_ADV375_SCI_20261202.md	21;33-34;59;66	ADV-375 P1 row, P13, P14, rank 3 content, N6
+RP	PORTFOLIO	RP-015,RP-016,RP-017,RP-019,RP-024,RP-037,RP-045,RP-054,RP-055,RP-057,RP-058,RP-059	Portfolio rows: status and resume_when
+F5	adv381_forecasts_ranks_1_3_sci_20261203/FORECASTS_ADV381_SCI_20261203.md	125-129	ADV-381 section 5 what would update the sheet as a whole
