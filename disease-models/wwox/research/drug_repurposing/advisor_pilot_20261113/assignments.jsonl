@@ -935,3 +935,4 @@
 {"assessment": "HOST", "id": "ADV-402", "key": "rna-brief-g1-g2-open-vector-sequence-and-second-host-precedents-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:31:23Z"}
 {"assessment": "HOST", "id": "ADV-403", "key": "slice-brief-rate-ratio-sizing-and-block-curve-pilot-options-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:36:57Z"}
 {"assessment": "HOST", "id": "ADV-404", "key": "outcome-map-v1-1-second-reader-ampar-partial-branch-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:40:31Z"}
+{"assessment": "HOST", "id": "ADV-405", "key": "perampanel-myelin-stage1-collaborator-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T21:05:31Z"}
