@@ -83,4 +83,3 @@ R393	clock, long (16 wk cryorecovery + 16)	32	32	MATCH	R393:94	weeks
 SUM	Stage-1-of-each, animals, reference sizing (PUP 76 + SLC tier1 19 + MYE 32)	not stated	127	NEW	PUP:62; S403:29; MYE:54	animals
 SUM	Stage-1-of-each, animals, sized AMPAR arm (PUP 76 + SLC 43 + MYE 32)	not stated	151	NEW	PUP:62; S403:31; MYE:54	animals
 SUM	pup litters of the conditional cross at the 1/8 cross (S-WT controls), Stage 1	not stated	46	NEW	inference; 1/8 from R393:19, 7 pups from PUP:62	litters
-# rows 84; MATCH 78; DIFF 0; NEW 6

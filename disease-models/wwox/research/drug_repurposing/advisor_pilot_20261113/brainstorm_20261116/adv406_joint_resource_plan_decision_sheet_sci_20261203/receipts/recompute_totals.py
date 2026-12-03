@@ -110,4 +110,5 @@ print("brief\tquantity\tstated\trecomputed\tstatus\tsource\tunit")
 for r in rows:
     print("\t".join(str(x) for x in r))
 diff = [r for r in rows if r[4] == "DIFF"]
-print("# rows %d; MATCH %d; DIFF %d; NEW %d" % (len(rows), sum(r[4] == "MATCH" for r in rows), len(diff), sum(r[4] == "NEW" for r in rows)))
+import sys
+print("rows %d; MATCH %d; DIFF %d; NEW %d" % (len(rows), sum(r[4] == "MATCH" for r in rows), len(diff), sum(r[4] == "NEW" for r in rows)), file=sys.stderr)
