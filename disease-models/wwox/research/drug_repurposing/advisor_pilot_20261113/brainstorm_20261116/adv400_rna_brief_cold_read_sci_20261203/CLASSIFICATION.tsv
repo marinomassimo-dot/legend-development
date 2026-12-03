@@ -1,0 +1,109 @@
+item	list	class	link	note
+Q1	QUESTIONS	DESIGN_GAP	G1	vector sequence file (login) not read; the intact-exon assumption and V rest on it; R4/R5 state the dependency and 15.3 step 1 makes the laboratory read it first
+Q2	QUESTIONS	TEXT_REPAIR	R5	201 and 202 are not used in any size; V defined from primer positions
+Q3	QUESTIONS	TEXT_REPAIR	15.4	insert read in the plus-strand direction vector exon 2 to exon 3 stated beside the primers; confirmation on the vector file stays
+Q4	QUESTIONS	TEXT_REPAIR	R6, 15.4	tailed primers printed in the brief
+Q5	QUESTIONS	LAB_ONLY		gene synthesis or PCR from a template is the laboratory's choice; the coordinates (section 7, 15.4) define the insert
+Q6	QUESTIONS	LAB_ONLY		mutagenesis method; series and sibling are optional and placed in M2' (15.2)
+Q7	QUESTIONS	TEXT_REPAIR	15.2	core constructs listed; the series and sibling are optional and not needed for a release
+Q8	QUESTIONS	TEXT_REPAIR	15.1.1	rounding defined
+Q9	QUESTIONS	TEXT_REPAIR	15.1.4	round defined; each round has its own wild-type preparations
+Q10	QUESTIONS	TEXT_REPAIR	15.1.6	correction formula and denominator written
+Q11	QUESTIONS	TEXT_REPAIR	15.1.3	seen versus resolved separated
+Q12	QUESTIONS	TEXT_REPAIR	15.1.3	one floor from the hardest case applied to all products, rationale stated
+Q13	QUESTIONS	TEXT_REPAIR	15.1.3	series per construct size set, serves both hosts; L per construct and host
+Q14	QUESTIONS	LAB_ONLY		label position, dye, size standard and instrument
+Q15	QUESTIONS	TEXT_REPAIR	15.1.5	extension only after exactly one positive; asymmetry stated as a choice
+Q16	QUESTIONS	TEXT_REPAIR	15.1.8	calls state size, not kind; products reported beside the call
+Q17	QUESTIONS	TEXT_REPAIR	15.1.4	one test for every wild-type preparation
+Q18	QUESTIONS	TEXT_REPAIR	15.1.9	failed acceptor-loss control is a finding about the construct and releases nothing
+Q19	QUESTIONS	LAB_ONLY		plasmid masses and well format
+Q20	QUESTIONS	TEXT_REPAIR	R3, 15.2	same transfection day and capillary run as the construct controlled; whole plate counted
+Q21	QUESTIONS	TEXT_REPAIR	15.1.12	no-RT per preparation, mock per host and day, no-template per run
+Q22	QUESTIONS	DESIGN_GAP	G2	second host: culture state, transfection and whether the vector splices there are untested; needs the laboratory to show a wild-type construct transfects and gives the normal product in SH-SY5Y (15.3 step 3 and 5)
+Q23	QUESTIONS	TEXT_REPAIR	15.1.10	constructs called separately; release needs both
+Q24	QUESTIONS	NOT_DEFECT		intron-derived products are counted at face value and flagged as uncorrected (14.1)
+Q25	QUESTIONS	LAB_ONLY		primer-dimer and hairpin check of an untested pair; acceptance test in 15.1.11
+Q26	QUESTIONS	TEXT_REPAIR	15.1.13	standard carries the whole spliced product between the primer sites
+Q27	QUESTIONS	TEXT_REPAIR	15.1.6	three technical repeats for the curve as for the series
+Q28	QUESTIONS	LAB_ONLY		transfection reagent, mass and harvest time
+Q29	QUESTIONS	NOT_DEFECT		endogenous arm is optional (reading note 1; section 4 options 3 to 5)
+Q30	QUESTIONS	TEXT_REPAIR	R1	the three protein variants named in reading note 2; section 9 optional
+T1	TERMS	NOT_DEFECT		'held' is defined in reading note 1
+T2	TERMS	TEXT_REPAIR	R1	reading note 2 states that the receipts files stay with the programme and what replaces them
+T3	TERMS	NOT_DEFECT		a design for a bench experiment, stated in the opening paragraph
+T4	TERMS	TEXT_REPAIR	R2, R3	M2 read as M2' at the head of sections 3 and 5
+T5	TERMS	NOT_DEFECT		first exonic base is shown with its exon in 15.4
+T6	TERMS	NOT_DEFECT		scores explained in reading note 1
+T7	TERMS	NOT_DEFECT		avHet and snp151Common explained in reading note 1
+T8	TERMS	NOT_DEFECT		standard RT-PCR design terms
+T9	TERMS	LAB_ONLY		Tm program
+T10	TERMS	TEXT_REPAIR	R5	amplicon size convention stated
+T11	TERMS	NOT_DEFECT		naming of cryptic acceptors is defined in 13.5 note (a)
+T12	TERMS	NOT_DEFECT		frame wording of section 2
+T13	TERMS	NOT_DEFECT		nine AGs are read from the genome by the laboratory; not a defect
+T14	TERMS	LAB_ONLY		'used in turn' (clones alternate across preparations): laboratory's schedule
+T15	TERMS	TEXT_REPAIR	R1	L (floor) is not primer pair L
+T16	TERMS	NOT_DEFECT		'fitness' is explained by its own item 2
+T17	TERMS	TEXT_REPAIR	R1	plain gloss of the five calls
+T18	TERMS	TEXT_REPAIR	R1	'release' glossed
+T19	TERMS	TEXT_REPAIR	15.1.13	standards are DNA mixed by mass; curve mixtures by mass of amplicon
+T20	TERMS	TEXT_REPAIR	R1	2-nt size standard is a pair of templates
+T21	TERMS	TEXT_REPAIR	15.1.12	three blank lanes defined
+T22	TERMS	NOT_DEFECT		lineage claim limit stated in 14.2
+C1	CONFLICTS	TEXT_REPAIR	R7	note (e) gains the M1 exception of note (c)
+C2	CONFLICTS	TEXT_REPAIR	R2, R3	stale endogenous sizes pointed to 13.5
+C3	CONFLICTS	TEXT_REPAIR	R2	M2 read as M2'
+C4	CONFLICTS	TEXT_REPAIR	R2	'only the normal product' is the call NORMAL
+C5	CONFLICTS	TEXT_REPAIR	R2	'complete' is the call COMPLETE
+C6	CONFLICTS	NOT_DEFECT		Sanger of the dominant band is a back-up; the 2-nt product is counted by fragment analysis (13.6)
+C7	CONFLICTS	NOT_DEFECT		the series cannot lower L below the stated 0.05 choice; intended
+C8	CONFLICTS	TEXT_REPAIR	15.1.4	single test for the wild type; L above 0.10 blocks NORMAL by design
+C9	CONFLICTS	TEXT_REPAIR	15.1.1	rounding
+C10	CONFLICTS	TEXT_REPAIR	15.1.6	curve per construct; formula; uncorrected labelled
+C11	CONFLICTS	TEXT_REPAIR	15.1.2	one counted-product test
+C12	CONFLICTS	TEXT_REPAIR	15.1.5	asymmetry stated
+C13	CONFLICTS	TEXT_REPAIR	15.1.9	pass criterion of the aberrant COL4A5 control
+C14	CONFLICTS	NOT_DEFECT		species change must be written down (14.2); comparability limit stated there
+C15	CONFLICTS	TEXT_REPAIR	R3, 15.2	whole plate counted; 'same plate' replaced
+C16	CONFLICTS	TEXT_REPAIR	15.2	section 4 minimum separates skipping from a cryptic acceptor; 15.2 counts the core for a release
+C17	CONFLICTS	NOT_DEFECT		14.1 item 5 and 14.2 state what releases section 9; 15.2 counts it
+N1	NEEDS	DESIGN_GAP	G1	vector sequence file; see Q1
+N2	NEEDS	TEXT_REPAIR	R4	BP reaction with attP vector stated; recipe is the laboratory's
+N3	NEEDS	TEXT_REPAIR	R6, 15.4	insert parts and tailed primers printed for all five inserts
+N4	NEEDS	LAB_ONLY		template or synthesis vendor
+N5	NEEDS	LAB_ONLY		eleven mutagenesis steps; COL4A5 contexts now in 15.4
+N6	NEEDS	LAB_ONLY		host sources, media, transfection
+N7	NEEDS	LAB_ONLY		transfection reagent, mass, DNA carry-over control by the no-RT lane
+N8	NEEDS	TEXT_REPAIR	15.4	COL4A5 exons 34 and 35 coordinates, lengths, inserts, primers and sizes added (own public lookup, 2026-12-03; own_checks/col4a5_exons.py)
+N9	NEEDS	LAB_ONLY		RNA kit, RT, linear range
+N10	NEEDS	LAB_ONLY		polymerase and annealing optimisation
+N11	NEEDS	LAB_ONLY		dye and primer choice
+N12	NEEDS	LAB_ONLY		capillary instrument and conditions; whether 2-nt resolution holds at about 480 nt is tested by the series itself
+N13	NEEDS	LAB_ONLY		separating co-migrating bands for Sanger
+N14	NEEDS	TEXT_REPAIR	15.1.13, 15.2	seven standards named with sizes
+N15	NEEDS	LAB_ONLY		DNA quantitation method
+N16	NEEDS	NOT_DEFECT		positive controls listed in section 5 and 15.2
+N17	NEEDS	LAB_ONLY		Sanger primers across the insert
+N18	NEEDS	NOT_DEFECT		mock lane and the insulin-primer caution are in 13.4
+N19	NEEDS	NOT_DEFECT		optional arm, feasibility UNCONFIRMED (section 6)
+N20	NEEDS	LAB_ONLY		translation block and NMD control
+N21	NEEDS	DESIGN_GAP	G2	second host protocol and feasibility; see Q22
+N22	NEEDS	TEXT_REPAIR	R8	dated lines travel with the results
+N23	NEEDS	TEXT_REPAIR	15.1.6	curve per construct and fit by observed against known fraction; fit method is the laboratory's
+N24	NEEDS	LAB_ONLY		plate layout
+N25	NEEDS	LAB_ONLY		file formats
+N26	NEEDS	LAB_ONLY		label stability and run order
+N27	NEEDS	NOT_DEFECT		biosafety is the laboratory's own
+N28	NEEDS	NOT_DEFECT		calibration set is background, not needed to run
+N29	NEEDS	NOT_DEFECT		dated lines of section 12 are the version history
+K1	CLINICAL	NOT_DEFECT		none found; confirmed by the topic search of section 4 of the result
+O1	OWN	TEXT_REPAIR	15.1.11	pair V2 is the only calling pair and untested: acceptance test and fallback to V1 written (P-5)
+O2	OWN	TEXT_REPAIR	15.1.6	correction curve was stated for M2' only (P-4)
+O3	OWN	TEXT_REPAIR	15.2	whole-plate count (P-7; the delegate counted it in task B)
+O4	OWN	TEXT_REPAIR	15.4	COL4A5 exon boundaries resolved by public lookup; both variants are the first exonic base (P-8)
+O5	OWN	TEXT_REPAIR	R6, 15.4	primer file not provided to the laboratory (P-2)
+O6	OWN	TEXT_REPAIR	R4	'destination vector' wording against the BP route
+A1	DRYRUN	TEXT_REPAIR	15.1.1	set 1: same data NORMAL or ABERRANT depending on rounding
+A2	DRYRUN	TEXT_REPAIR	15.1.3	set 2: a floor from a 2-nt series applied to every product, stated as intended
+A3	DRYRUN	TEXT_REPAIR	15.1.6, 15.1.7, 15.1.8	set 3: skipped plus 2-nt product at the PARTIAL/COMPLETE edge; denominator, unresolved peaks and kind of lesion
