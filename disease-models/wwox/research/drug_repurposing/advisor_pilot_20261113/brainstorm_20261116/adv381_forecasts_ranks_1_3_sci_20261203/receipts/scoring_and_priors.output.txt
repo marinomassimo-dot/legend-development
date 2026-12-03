@@ -1,0 +1,53 @@
+== Part 1: RNA odds chain ==
+control odds of aberrant RNA given SpliceAI max < 0.2: 6/5 = 1.200 (p = 0.545)
+  multiplier 0.7: BDGP mutant acceptor score 0.58 above all four acceptor controls (post hoc, n=4)
+  multiplier 0.8: ascertainment, controls were tested because they were suspected
+odds after both multipliers 0.672 -> p(any aberrant product) = 0.402
+  Wilson end 0.280 -> 0.179 after the same multipliers
+  Wilson end 0.787 -> 0.674 after the same multipliers
+partition of the aberrant mass: skipping 0.70, cryptic acceptor 0.15, other 0.15
+  skipping: 0.281
+  cryptic: 0.060
+  other: 0.060
+  normal: 0.598
+
+== Part 2: slice panel, native NAM-sensitive fraction in pyramidal cells ==
+standard error of the Mierau difference of means with SD 21: 8.6 points
+  new cells 10, between-preparation SD tau 10: predictive SD 14.8; P(est <= 25) = 0.77; P(est >= 40) = 0.04
+  new cells 10, between-preparation SD tau 15: predictive SD 18.5; P(est <= 25) = 0.72; P(est >= 40) = 0.08
+  new cells 10, between-preparation SD tau 20: predictive SD 22.8; P(est <= 25) = 0.69; P(est >= 40) = 0.13
+  new cells 10, between-preparation SD tau 25: predictive SD 27.3; P(est <= 25) = 0.66; P(est >= 40) = 0.17
+  new cells 18, between-preparation SD tau 10: predictive SD 14.1; P(est <= 25) = 0.78; P(est >= 40) = 0.03
+  new cells 18, between-preparation SD tau 15: predictive SD 18.0; P(est <= 25) = 0.73; P(est >= 40) = 0.07
+  new cells 18, between-preparation SD tau 20: predictive SD 22.3; P(est <= 25) = 0.69; P(est >= 40) = 0.12
+  new cells 18, between-preparation SD tau 25: predictive SD 26.9; P(est <= 25) = 0.66; P(est >= 40) = 0.17
+  new cells 30, between-preparation SD tau 10: predictive SD 13.7; P(est <= 25) = 0.79; P(est >= 40) = 0.03
+  new cells 30, between-preparation SD tau 15: predictive SD 17.7; P(est <= 25) = 0.73; P(est >= 40) = 0.07
+  new cells 30, between-preparation SD tau 20: predictive SD 22.1; P(est <= 25) = 0.69; P(est >= 40) = 0.12
+  new cells 30, between-preparation SD tau 25: predictive SD 26.7; P(est <= 25) = 0.66; P(est >= 40) = 0.17
+
+== Part 3: scoring power ==
+RNA 5-way V/N/S/C/O: expected Brier of the forecast if it is true 0.630; of the uniform forecast 0.800; difference 0.170
+   n =  1 independent comparable events: P(forecast beats uniform on total Brier) = 0.54
+   n =  3 independent comparable events: P(forecast beats uniform on total Brier) = 0.75
+   n = 10 independent comparable events: P(forecast beats uniform on total Brier) = 0.92
+   n = 25 independent comparable events: P(forecast beats uniform on total Brier) = 0.98
+   n = 50 independent comparable events: P(forecast beats uniform on total Brier) = 1.00
+slice 5-way V/A/B/C/X: expected Brier of the forecast if it is true 0.722; of the uniform forecast 0.800; difference 0.078
+   n =  1 independent comparable events: P(forecast beats uniform on total Brier) = 0.88
+   n =  3 independent comparable events: P(forecast beats uniform on total Brier) = 0.75
+   n = 10 independent comparable events: P(forecast beats uniform on total Brier) = 0.90
+   n = 25 independent comparable events: P(forecast beats uniform on total Brier) = 0.97
+   n = 50 independent comparable events: P(forecast beats uniform on total Brier) = 1.00
+pup 3-way PRESENT/ABSENT/UNINF: expected Brier of the forecast if it is true 0.640; of the uniform forecast 0.667; difference 0.027
+   n =  1 independent comparable events: P(forecast beats uniform on total Brier) = 0.79
+   n =  3 independent comparable events: P(forecast beats uniform on total Brier) = 0.52
+   n = 10 independent comparable events: P(forecast beats uniform on total Brier) = 0.67
+   n = 25 independent comparable events: P(forecast beats uniform on total Brier) = 0.78
+   n = 50 independent comparable events: P(forecast beats uniform on total Brier) = 0.90
+
+== Part 4: smallest one-sided exact permutation p, two groups of n animals ==
+  n = 3 per arm: 20 labelings; smallest one-sided p = 0.0500; smallest two-sided p = 0.1000
+  n = 4 per arm: 70 labelings; smallest one-sided p = 0.0143; smallest two-sided p = 0.0286
+  n = 5 per arm: 252 labelings; smallest one-sided p = 0.0040; smallest two-sided p = 0.0079
+  n = 6 per arm: 924 labelings; smallest one-sided p = 0.0011; smallest two-sided p = 0.0022
