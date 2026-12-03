@@ -43,3 +43,9 @@ Every prediction is a hypothesis fixed before any measurement; the mapping from 
 
 ## Files
 `PREDICTIONS_ADV382_FIXED_BEFORE_ANY_COMPUTATION.md`, `ADDENDUM_AMPAR_ARM_TO_P13_P17_SLICE_PANEL_BRIEF.md`, `RESULT_ADV382_SCI_20261203.md` (this file), `DELEGATE_BRIEF_BLIND_RECOMPUTE.md`, `delegate_blind/` (`RESULT_BLIND_RECOMPUTE.md`, `compute.py`), `receipts/` (`ampa_arm_numbers.py`, `.txt`). Third-party raw files are not copied.
+
+> **Correction lines, 2026-12-03 (ADV-396, SCI; labels only, no sign or depth change).**
+> 1. The decay pair "5.18 against 4.84 ms" is WT 5.18 and KO 4.84 (Breton Results 2.3 text; the sentence does not state the error type).
+> 2. "A block verified near 0.9" (Digby 2017) is 89% in barrel cortex layer V; the 80.5% (n = 5, s.e.m.) is entorhinal layer III; both are below the reading threshold g of at least 0.9, so the precedent is "high but not near-complete".
+> 3. Human slice precedent: a second, different human series exists that this result does not cite (Wright 2020, PMID 32426918, resected paediatric tissue, discharge inhibited; held in the SCI_CODEX dossier). The FCD paper's abstract says "reduction in burst firing" while its Results text says ictal events were abolished.
+> 4. Label key: this result's E1, E2, E3 are the slice-AMPAR explanations (S-E1, S-E2, S-E3 in the consolidated addendum); ADV-383 and ADV-386 use E1, E2a, E2b for the myelin routes and ADV-385 uses E3a to E3c for neonatal burst readings.
