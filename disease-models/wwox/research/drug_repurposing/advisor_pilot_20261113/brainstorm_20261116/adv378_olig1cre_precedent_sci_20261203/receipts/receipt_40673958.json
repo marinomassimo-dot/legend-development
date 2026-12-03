@@ -1,0 +1,37 @@
+{
+ "event_id": "FTR-20261203-40673958-78",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "40673958",
+  "doi": "10.1007/s12264-025-01452-x"
+ },
+ "analysis_at": "2026-12-03T14:50Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-378 SCI: OL-first precedent with the same Olig1-Cre driver; Results section on the Myrf conditional knockout and the Fig 1 legend read from PMC13031610 (Europe PMC fullTextXML, CC BY 4.0); the earlier read (FTR-20261105-40673958-06) covered abstract and introduction only",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_remote",
+ "source_locator": "PMC13031610 full text via Europe PMC fullTextXML, fetched 2026-12-03; bytes not saved in the repo",
+ "source_fingerprint": null,
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "figures": "captions_only",
+  "tables": "not_present",
+  "supplementary": "not_read"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv378_olig1cre_precedent_sci_20261203/RESULT_ADV378_SCI_20261203.md"
+ ],
+ "evidence_basis": [
+  "Mouse, Olig1-Cre crossed to Myrf conditional allele (OL differentiation block). At P15: SOX10+ cell count lower (n >= 3, P = 0.0482) and fewer MYRF+ or CC1+ among SOX10+ cells; MBP not formed; recurrent spontaneous behavioural seizures at about P15, about 12 per day during the seizure periods, all mutants dead by P16. Seizure counts and ages are stated in text and Fig 1O,P; no EEG, no pre-P15 OL readout in the Fig 1 legend (mossy fibre ratio at P10 and P15 only, Fig 1S). Units: Fig 1I,J n >= 3 (animal or section not stated); mEPSC and mIPSC n = 8 cells from 4 control mice and 5 cells from 3 mutant mice, and n = 9 cells from 3 mice per group. Not WWOX evidence; the drug experiment in the paper is not carried.",
+  "verbatim_locator | proposition: age of the spontaneous seizures and of death in the Olig1-Cre Myrf conditional knockout | Results, first subsection | \"we recorded recurrent spontaneous behavioral seizures in Myrf -CKO mutant mice at around P15\"",
+  "verbatim_locator | proposition: lethality | Results, first subsection | \"all Myrf -CKO mice died by P16\"",
+  "verbatim_locator | proposition: myelin is not formed, OL differentiation stalled, at the seizure age | Results, first subsection | \"in Olig1 Cre ; Myrf -CKO mice, OL differentiation was stalled and the number of mature OLs decreased; furthermore, myelin was not formed throughout the entire CNS, including the hippocampus\""
+ ],
+ "prior_receipt": "FTR-20261105-40673958-06",
+ "reread_reason": "inadequate_prior_coverage"
+}

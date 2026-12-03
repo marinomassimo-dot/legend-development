@@ -1,0 +1,36 @@
+{
+ "event_id": "FTR-20261203-41990262-78",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "41990262",
+  "doi": "10.1002/advs.202516426"
+ },
+ "analysis_at": "2026-12-03T14:10Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-378 SCI: second-hand restatements of the constitutive Olig1-Cre Pdk1 result (PMID 33276084). Text and supplementary-file legends of PMC13334879 (CC BY 4.0) read by SCI through Europe PMC fullTextXML and the Europe PMC supplementaryFiles bundle; figure images not viewed; the 81 MB data archive in the bundle not opened",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_remote",
+ "source_locator": "PMC13334879 full text (Europe PMC fullTextXML) and Supporting File 1 (docx legends), fetched 2026-12-03; bytes not saved in the repo",
+ "source_fingerprint": null,
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "figures": "captions_only",
+  "tables": "not_present",
+  "supplementary": "captions_only"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv378_olig1cre_precedent_sci_20261203/RESULT_ADV378_SCI_20261203.md"
+ ],
+ "evidence_basis": [
+  "Mouse (Pdk1 flox crossed to Olig1-Cre, an OL-lineage constitutive deletion; same research group as the PMID 33276084 paper by affiliation). Text: the Olig1-Cre cross exhibited lethality around P21; supplementary legend Figure S3G: percent survival, all Olig1-Cre-mediated Pdk1 deletion mice died before P21, n = 10 mice per group. No seizure sentence in text or in the legend of S3. Not WWOX evidence; drug amounts printed in the paper are not carried.",
+  "verbatim_locator | proposition: the constitutive Olig1-Cre Pdk1 mice died by about P21 | Results, spinal cord / pain section, sentence after Figure 2B,C | \"We also generated Pdk1 fl/fl ;Olig1-Cre mice; However, these mice exhibited lethality around P21, precluding functional assessments (Figure S3G ).\"",
+  "verbatim_locator | proposition: n for the survival datum | Supporting File 1, Figure S3 legend, panel G | \"Percent survival rate of mice. All Olig1-Cre-mediated Pdk1 deletion mice died before P21 (n = 10 mice per group).\""
+ ],
+ "prior_receipt": "FTR-20261110-41990262-97",
+ "reread_reason": "inadequate_prior_coverage"
+}
