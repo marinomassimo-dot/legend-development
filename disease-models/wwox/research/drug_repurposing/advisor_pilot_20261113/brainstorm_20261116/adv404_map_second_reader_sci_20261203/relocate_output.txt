@@ -1,0 +1,238 @@
+A380 | old 8;28-36;44;107-114 | now spans L8-L114
+    new/changed L9: 3. **Measurement 1 (RNA) is the best guarded of the three and its remaining failure reasons are cheap**: a decision threshold for the partial outcome (NOT GUARD
+    new/changed L10: 4. **Measurement 2 (slice panel) fails first on animals and on definitions, not on biology**: slices per animal binds (D 2.3, S 2b), the late-charge quantity an
+    new/changed L11: 5. **Cheaper or earlier discriminators exist for the first two and are partly already held**: see section 4. For measurement 3 the public transcriptome the dele
+    new/changed L12: 6. **Where the delegate and I differ, both are kept**: top-three overlap is 2 of 3 for measurement 1, 1 of 3 for measurement 2 and 1 of 3 for measurement 3 (sec
+    new/changed L14: ## 1. What was done
+    new/changed L16: Predictions fixed and committed first (commit df8620873). I then read the three briefs, wrote my list, committed it, and only then opened the delegate output. T
+    new/changed L18: **Error in my input, found by the delegate (contradiction 1):** my description of measurement 2 said native E_GABA, native fractions and burst arms are read "in
+    new/changed L20: ## 2. Reconciled list per measurement
+    new/changed L22: Guard status is against the supplied text, after my own check where I disagree with the delegate. "Cheapest change" is the smaller of the two proposals. All pro
+    new/changed L24: ### Measurement 1: RNA outcome of c.410G>A (brief ADV-369)
+    new/changed L26: | Reason | From | Guard (reconciled) | Cheapest change |
+    new/changed L27: |---|---|---|---|
+    new/changed L38: Top three: mine M1-2, M1-1, M1-3; the delegate's 1.1, 1.4, 1.7. Agreed first two reasons (cell type, threshold).
+    new/changed L40: ### Measurement 2: slice panel (brief ADV-373)
+    new/changed L42: | Reason | From | Guard (reconciled) | Cheapest change |
+    new/changed L43: |---|---|---|---|
+    new/changed L45: | Late-charge stimulus, window, holding potential, burst detection undefined; the 0.41 remainder is not tied to burst abolition | D 2.1 (known ADV-374 open poin
+    new/changed L46: | Class pharmacology does not map to a subunit (mixed receptors only partly sensitive; unselective GluN2A arm; no in-session positive control) | S 2c, L M2-4, D
+    new/changed L47: | Mixture outcome unclassified; no primary contrast or margin for NAM against competitive antagonist at matched charge | D 2.8 | NOT GUARDED | one pre-stated pr
+    new/changed L48: | Deletion completeness per animal or per recorded cell not verified; line mismatch; reporter cross shrinks yield | L M2-1, D 2.5 | NOT GUARDED for deletion; GU
+    new/changed L49: | Donor-animal state at cutting (small, possibly hypoglycaemic, recent events) | L M2-2 (D none) | NOT GUARDED | record weight, litter and interval since the la
+    new/changed L50: | No blinding or randomisation of arm to slice; no baseline-incidence gate | L M2-3, D 2.4 | NOT GUARDED (my grep) | blind scoring with a fixed detection algori
+    new/changed L51: | Native-fraction arm names no genotype contrast; wild-type reference for every cell type | L M2-8, D 2.6 | NOT GUARDED | native fractions in both genotypes in 
+    new/changed L52: | Evoked fraction called the "decision quantity" yet not the burst drive | D 2.7 | PARTLY (pitfall 3 states the limit) | state that burst arms are primary and t
+    new/changed L53: | E_GABA protocol undefined (application mode, depth, tolerance) | D 2.9 | PARTLY | define protocol; younger wild-type slice as positive control |
+    new/changed L54: | Interneuron number may differ by genotype (germline null, hippocampus, two weeks: PMID 30290271, abstract read; not neocortex, not this line) | D 2.11 | NOT G
+    new/changed L55: | GABA-block arm saturates; Mg; age switch; line transfer | L M2-7, M2-9, D 2.10 | GUARDED | none |
+    new/changed L57: Top three: mine M2-1, M2-4 (with M2-8), M2-2; the delegate's 2.3, 2.1, 2.2. Shared: the pharmacology item.
+    new/changed L59: ### Measurement 3: pre-seizure pup cohort
+    new/changed L61: | Reason | From | Guard (reconciled) | Cheapest change |
+    new/changed L62: |---|---|---|---|
+    new/changed L63: | "Pre-seizure" cannot be certified: no recording below P14 exists in the germline null; EEG is an optional subset with size, age and electrodes open | S 3a, L 
+    new/changed L64: | No design: assays, ages, regions, tissue map, sample size, primary readout, rule for "a difference exists" and for "one block or two" | L M3-1, D 3.2, 3.8, 3.
+    new/changed L65: | One versus two blocks is not readable from a pre-seizure cross-section; windows may not overlap | D 3.3 (not predicted by me) | NOT GUARDED; accepted with the
+    new/changed L66: | Developmental delay masquerades as pathway difference | D 3.4 | PARTLY | two or three ages with weight as covariate |
+    new/changed L67: | Nutrition and glucose as the driver (germline null glucose low by P14, read from plots, pup text add-on e) | S 3b, L M3-5, D 3.5 | PARTLY: measured as optiona
+    new/changed L68: | Phospho-readouts depend on harvest handling (time to freeze, order, time of day, feeding) | S 3b, L M3-3, D 3.6 | NOT GUARDED | fixed written harvest protocol
+    new/changed L69: | EEG surgery contaminates tissue markers | D 3.7 | NOT GUARDED | tissue from non-surgical pups, EEG in a separate subset |
+    new/changed L70: | Phospho-state is not activity; substrate unnamed; STAT in bulk tissue reflects glia; bulk panel dominated by neurons | S 3c, L M3-6, M3-7, D 3.11 | NOT GUARDE
+    new/changed L71: | Oxysterol assay may be near the quantification limit at P7; its normaliser moves with maturation | D 3.12 | NOT GUARDED | wild-type age series first, limit of
+    new/changed L72: | Knockout scarcity and no variance: at the quoted 5.1 and 6.5 percent, 8 knockouts need about 18 to 23 litters (my arithmetic, 8 / (7 x 0.065) and 8 / (7 x 0.0
+    new/changed L73: | Deletion completeness; a pre-seizure difference is not a primary difference (earlier structural findings precede seizures in the germline null); litter and se
+    new/changed L75: Top three: mine M3-1, M3-3, M3-6 (with M3-7); the delegate's 3.1, 3.3, 3.2.
+    new/changed L77: ## 3. Score of my predictions
+    new/changed L79: | Predicted (S) | Delegate item | Where in the delegate's list | Verdict |
+    new/changed L80: |---|---|---|---|
+    new/changed L81: | 1a NMD hides the product | 1.3 | listed, GUARDED, medium | in the list, not top three, and guarded in the brief |
+    new/changed L82: | 1b wrong cell type or host | 1.1 | top 1 | hit |
+    new/changed L83: | 1c readout does not map; partial threshold | 1.4, 1.8 | top 2 (1.4) | hit |
+    new/changed L84: | 2a wrong line or age | 2.5, 2.6 | listed, medium | in the list, not top three |
+    new/changed L85: | 2b underpowered | 2.3 | top 1 | hit |
+    new/changed L86: | 2c readout does not map (subunit) | 2.2, 2.7 | top 3 (2.2) | hit |
+    new/changed L87: | 3a window not pre-seizure | 3.1 | top 1 | hit |
+    new/changed L88: | 3b body state, litter, handling | 3.5, 3.6, 3.15 | listed, high (3.5, 3.6) | in the list, not top three |
+    new/changed L89: | 3c bulk tissue, phospho is not activity | 3.11 | listed, medium-high | in the list, not top three |
+    new/changed L91: Strict hits 5 of 9 in the delegate's top three, 9 of 9 in its full list. Not predicted by me and important: D 2.1, D 2.8, D 3.2 and D 3.3. Items I raised that t
+    new/changed L93: ## 4. Cheaper or earlier discriminators (checked 2026-12-03)
+    new/changed L95: | Measurement | Candidate | State |
+    new/changed L96: |---|---|---|
+    new/changed L97: | 1 | Published RNA for this variant | Not found after: PubMed, `"Gly137Glu" OR "G137E" OR "c.410G>A" WWOX`, 2026-12-03, 0 records (delegate); `WWOX splice vari
+    new/changed L98: | 1 | Massively parallel splicing datasets (MaPSy, PMID 28416821, held in the missense-splice risk file; Vex-seq, PMID 29859120, not held, abstract level only) 
+    new/changed L99: | 1 | A WWOX minigene precedent for another variant (PMID 39101447, c.172+1G>C; verified by me: minigene assay, abstract only) | Could close the vector and prim
+    new/changed L100: | 1 | Submitter text of the public variant record | Not checked by anyone. |
+    new/changed L101: | 2 | Cell-type-by-age subunit expression in mouse neocortex (computation) | Not done (the delegate had no tool; my PubMed queries gave nothing usable). Held li
+    new/changed L102: | 2 | Breton 2021 raw per-animal values and definitions | Needs the authors; not contacted (outside contact is out of this assignment). |
+    new/changed L103: | 3 | Wwox deletion transcriptomes (GSE158685: P17, null, neuron-targeted and progenitor-targeted, 2 to 4 libraries per arm; held) | Already held and analysed (
+    new/changed L104: | 3 | Any recording below P14 in the germline null | None in the sources read (pup text, section Ages); so the cheap step is done and the answer is none. |
+    new/changed L105: | 3 | Reduced first pilot: one primary readout (phospho-Ser9 to total GSK-3 ratio) in two ages, no EEG; wild-type age series for the oxysterol and cholesterol m
+A382 | old 7-20 | now spans L7-L20
+A395 | old 7-12 | now spans L7-L12
+B369 | old 58-66 | now spans L62-L70
+B373 | old 65-79 | now spans L65-L78
+    new/changed L73: The words "low", "high", "similar" and "larger" in the patterns have no numerical cut-off yet (a design gap, closed by the laboratory's pilot: before the native
+B382 | old 23-49 | now spans L23-L47
+    new/changed L34: | Panel outcome | Burst incidence | Delayed-response amplitude (brief section 2.0) | Duration of surviving bursts | Curve against partial NMDAR block at matched
+    new/changed L36: | A: GluN2A larger, fast decay | investigated only | falls with incidence and per surviving burst | shortened | AMPAR curve to the left (bursts fall at smaller 
+    new/changed L37: | B: high, similar across cell types | investigated only | incidence falls, amplitude per surviving burst kept | kept | coincide, or the NMDAR curve to the left
+    new/changed L38: | C: cell-type-selective slow component | investigated only | as B; the GluN2B NAM lowers the amplitude more than the AMPAR arm at matched effect on the two axe
+    new/changed L45: Match on two axes in the same slices, never on one: (i) B (the block share of the delayed-response amplitude, as in the brief) and (ii) g (the fEPSP slope fract
+B390 | old 62;119-155 | now spans L62-L155
+    new/changed L64: **Seizure suppression (A4).** Use one class of anticonvulsant chosen by the laboratory, started before P9 and continued to harvest, with the exposure chosen and
+    new/changed L66: ## 5. The per-animal record and panel
+    new/changed L68: **Per animal, always:** unique code (assigned by a person who does not score), genotype, sex, litter, date of birth, body weight and crown-rump length at harves
+    new/changed L70: **Weight, glucose and milk-spot are required covariates**, not optional extras: the germline null has low glucose by P14 (null about 95 against wild type about 
+    new/changed L72: **Tissue map (one animal, one brain).**
+    new/changed L74: | Piece | Used for | Priority if tissue is short |
+    new/changed L76: | Left hemisphere, immersion-fixed, cryo- or paraffin-sectioned | oligodendrocyte stage counts (PDGFR-alpha, Olig2, CC1), NeuN counts and nuclei fraction, WWOX 
+    new/changed L77: | Right hemisphere cortex (fronto-parietal block) with underlying white matter taken as one piece, snap-frozen, weighed, then split by weight into two aliquots 
+    new/changed L78: | Remaining right hemisphere (hippocampus, cerebellum, rest) | frozen archive for the laboratory's follow-up | 4 |
+    new/changed L80: Regions for the counts: corpus callosum body at a defined coronal level (the P17 counts in Section 3 are callosal), and a defined cortical field of the same sec
+    new/changed L82: **Readouts, definitions and direction fixed now.**
+    new/changed L84: | Readout | Definition | Expected direction in knockouts if the premise holds |
+    new/changed L86: | R1 GSK-3 pattern | pSer9/total GSK-3 beta (**primary**); pTyr216/total and beta-catenin pSer33/37/Thr41/total (**secondary, descriptive**); Akt pSer473/total 
+    new/changed L87: | R2 sterols | lathosterol per microgram DNA of aliquot L, adjusted for the NeuN-positive nuclei fraction of the matched fixed region (**primary**); 24S-HC per 
+    new/changed L88: | R3 oligodendrocyte stage | log DI = ln(CC1-positive / PDGFR-alpha-positive) per animal, callosum body (**primary**); absolute densities of PDGFR-alpha-, CC1- 
+    new/changed L89: | R4 inflammatory signalling | pSTAT3 Tyr705 / total STAT3 (**primary**); pSTAT1 Tyr701/total (secondary) | higher |
+    new/changed L91: *If control animals have very few CC1-positive cells at an early age* (a floor decided **before unblinding** from the pooled, genotype-blind counts of the pilot
+    new/changed L93: **Assay validity (positive and negative controls, per run).** Phospho-readouts: a lysate treated with phosphatase (loss of signal), a lysate from stimulated cel
+    new/changed L95: **Delay versus pathway.** A knockout that is simply slower will differ in every age-dependent readout. For each readout the control age series gives a slope per
+    new/changed L97: **Harvest protocol.** Written before the first animal: same time-of-day window (+/-2 h), genotype-interleaved harvest order within each litter from a pre-genera
+    new/changed L99: **Deletion completeness, per animal.** Neuron-targeted: NeuN-positive cells with WWOX signal as a fraction, from the fixed hemisphere, against control animals (
+    new/changed L101: ## 6. Certifying "pre-seizure"
+    new/changed L103: 1. Continuous video of every animal (harvested and satellite), litter-housed with the dam, from P4 to harvest, scored blind for tonic-clonic and wild-running ev
+    new/changed L104: 2. A pup of A1 or B1 with **any** event on video before harvest is excluded from the pre-seizure arm and reported (it becomes a post-onset animal).
+    new/changed L105: 3. **Satellite arms S1 and S2**: video-EEG, implanted from P5 to P7 if the laboratory can (UNCONFIRMED; pup surgery is demanding), animals never used for tissue
+    new/changed L106: 4. Spike-wave discharges of the null are electrographic and invisible on video: video-only data cannot show their absence.
+    new/changed L108: ## 7. Sample size (from printed variances: none exist for this panel)
+    new/changed L110: **What variance is printed?** For none of the primary readouts is a per-animal spread printed in any Wwox preparation at any age: the pSer9 datum is one represe
+    new/changed L112: So the number of animals is fixed by what **can** be computed without a variance, and the pilot must supply the variance. (All numbers below are from a script, 
+    new/changed L114: 1. **Smallest attainable one-sided p.** Unpaired animal-level exact permutation test with k animals per arm: k = 3: 0.0500; 4: 0.0143; 5: 0.0040; 6: 0.0011; 8: 
+    new/changed L115: 2. **Break-even SD.** For power 0.80 (two-sided 0.05, t test), the smallest standardised difference detected is **1.51 with 8 per arm unpaired (1.16 for a paire
+    new/changed L116: 3. **Pilot rule, stated before data.** The first 5 knockout-control pairs of A1 and A2 (these are part of the 8, not extra) give the SD of each primary readout,
+    new/changed L117: 4. **Breeding.** Litters for 8 knockouts: conditional cross 5 (1.75 per litter); germline null 18 (6.5 percent), 23 (5.1 percent), 6 (19.5 percent); for 24 knoc
+B391 | old 255-257;259-262;272-273 | now spans L262-L280
+    new/changed L270: | Candidate | Catalogue record (Cellosaurus API, 2026-12-03) | Species | Source tissue term | Supplier numbers in the record |
+    new/changed L271: |---|---|---|---|---|
+    new/changed L272: | SH-SY5Y | CVCL_0019 | human | neuroblastoma | ATCC CRL-2266; DSMZ ACC-209; ECACC 94030304 |
+    new/changed L273: | Neuro-2a | CVCL_0470 | mouse | mouse neuroblastoma | ATCC CCL-131; DSMZ ACC-148; ECACC 89121404 |
+    new/changed L275: SH-SY5Y is the preferred second host because the insert is human. A minigene or splicing reporter transfected into SH-SY5Y is described in the abstracts of five
+    new/changed L277: ### 14.3 Controls added to the plate
+F1c | old 25-30 | now spans L25-L30
+F1f | old 59-63 | now spans L59-L63
+F2c | old 71-76 | now spans L71-L76
+F2f | old 83-93 | now spans L83-L93
+F3c | old 99-103 | now spans L99-L103
+F3f | old 110-116 | now spans L110-L116
+F5 | old 125-129 | now spans L125-L129
+T365 | old 21-30;47;49;62;64;71-74;102-109 | now spans L21-L109
+    new/changed L31: | P11 | The external reports are independent confirmations of one another | **CONTRADICTED.** MDT_15, the proteostasis report, MDT_19 and the chaperone report s
+    new/changed L32: | P12 | The slice and in vivo anchors are independent of one another | **CONSTRUCTED.** Breton 2021 and Repudi 2021 share the neuron-targeted line and the same 
+    new/changed L34: ## 2. Convergences and contradictions
+    new/changed L36: **Convergences (several packages reach the same point from different sides).**
+    new/changed L37: - *The decisive quantity is native and unmeasured.* ADV-348 (voltage and Mg gate), ADV-349 (X4, X6), ADV-354/355 (cell-type selectivity, myelin neutrality), ADV
+    new/changed L38: - *A structure-first label is not an abundance measurement.* ADV-358 (stability census inverted), ADV-359 (shuffled-sequence control: the motif scan is at chanc
+    new/changed L39: - *Every report that proposes a Q230P or G137E experiment proposes one LEGEND already holds in a stronger form* (ADV-356 to 363), and every one leaves out the s
+    new/changed L40: - *The band and the GSK-3 sign are one gap seen four times:* ADV-341 E5, ADV-349 X2, ADV-352 and ADV-364 each find that GSK-3 activity is unmeasured in Wwox tis
+    new/changed L41: - *Reversed or null directions travel together:* memantine in uninjured pups (ADV-349 X1), GluN2B "myelin-neutral" (ADV-355, 360), GSK-3beta inhibition on OPCs 
+    new/changed L43: **Contradictions between our own results, or a result resting on a premise another narrows** (each checked against the sources named; none changes a decision):
+    new/changed L44: | # | Statement | Narrowed or refuted by | Consequence |
+    new/changed L45: |---|---|---|---|
+    new/changed L46: | C1 | ADV-349 X2 cell "LEGEND": the held GSK-3 sign reading omitted; N8 "unheld" for four papers that were held at abstract level | ADV-350 erratum (held note 
+    new/changed L48: | C3 | ADV-352 decision 1: GSK-3beta "the only node with a WWOX seizure datum (lithium ...)" | ADV-341 E5: lithium lowered the provoked-seizure gap with the sam
+    new/changed L50: | C5 | Cofactor environment of Gln230: "outside" (held note, closest atom 10.0 angstrom from the glycine-rich motif) against "second shell" (ADV-363 transfer) |
+    new/changed L51: | C6 | Baseline burst rate | Main text 2.29 per minute against Supplementary Table S1 0.84 per minute, one paper (ADV-348, ADV-360 both note it) | Not a contrad
+    new/changed L53: Dated notes that depend on a refuted premise: none found. The cases where a dismissal verdict might have moved (DIS-001, 003, 004, 006, 007, N-12, DIS-38) are r
+    new/changed L55: ## 3. Decisive measurements (merged, ranked)
+    new/changed L57: Ordinal, no score: (a) open premises P1 to P12 and portfolio rows discriminated; (b) falsification value (can it end a major hypothesis); (c) cost class: comput
+    new/changed L59: | Rank | Measurement (merged from) | Premises | Rows | Falsification value | Cost | What held material could already do |
+    new/changed L60: |---|---|---|---|---|---|---|
+    new/changed L61: | 1 | **RNA outcome of c.410G>A** in allele-carrying cells or a minigene (ADV-356, 359, 363, RP-015 note) | P1 direct; gates the G137E arm of P2, P4 (docking), 
+    new/changed L63: | 3 | **Pre-seizure pup cohort, per-animal panel** (shortlist 1, RP-054, ADV-350 H1, ADV-354 point 5): deletion completeness, sex and litter per animal; EEG or 
+    new/changed L65: | 5 | Can a folded purified SDR domain be made at all; crude-extract allele series | P5 direct | RP-015, RP-057 | Gate of every cofactor-binding experiment | L 
+    new/changed L66: | 6 | Callosal multi-distance CAP then EM g-ratio; N-KO against S-KO equal sampling | P10 | RP-049, RP-017 | Moderate | O (raw series) or L | Published latency 
+    new/changed L67: | 7 | Source supply: Otton 2011, Schiller 2023, Frankiewicz 1996; Azim and Butt 2011 and Fannon 2015 at full text; Mierau 2004 numbers | P3, P4, memantine Mg nu
+    new/changed L68: | 8 | Fly genotype-by-perturbation test with the Wwox-intact arm for the Ldh rescue (pilot case A); ketogenic or fasting seizure assay in a Wwox model (DIS-38, 
+    new/changed L69: | 9 | CellGemma proof of concept | confound only | RP-056 | Low | spend or GPU, not authorised | the capability assessment |
+    new/changed L76: ## 4. New strategies (connections across packages)
+    new/changed L78: | # | Strategy | Built from | Prior-art check (2026-12-02) | Rejecting observation |
+    new/changed L79: |---|---|---|---|---|
+    new/changed L80: | N1 | **An allele-class gate on the GSK-3 line (ADV-364's decision-first carries no allele-class statement; read at that depth only).** Lithium evidence is fro
+    new/changed L81: | N2 | **One line-by-age grid** instead of six separate cohorts. S-KO (onset P9, slice platform P13 to P17, dies 3 to 4 weeks) is the only line that carries ons
+    new/changed L82: | N3 | **Normalise 24S-hydroxycholesterol to neuron number.** CYP46A1 is neuronal (background knowledge, not sourced here); the sterol RNA score tracks the neur
+    new/changed L83: | N4 | **Mitochondrial localisation is one premise under two strands.** Q230P hypothesis H7 (ADV-358) and the PDH/PDK arm (shortlist 5, card I01) both lean on W
+    new/changed L84: | N5 | **Report-generator error pattern as a design input, not a checklist.** Four reports on the same ground repeat route-blind defaults, tie-as-rank and no ex
+    new/changed L86: ## 5. One consolidated list: what needs the operator or an outside party
+    new/changed L88: | Item | Type | The question it settles |
+    new/changed L89: |---|---|---|
+    new/changed L90: | RNA from allele-carrying cells, or a minigene, for c.410G>A | laboratory / material | P1 (rank 1) |
+    new/changed L91: | P13 to P17 Wwox slices: native E_GABA; ifenprodil- and GluN2A-modulator-sensitive fractions by cell type; matched partial-block arms | laboratory | P3, P7, P9
+    new/changed L92: | Wwox pup cohort with EEG from P7 and the per-animal panel (S-KO, germline null, or both) | laboratory | P4, P6, P8, P10 (rank 3) |
+    new/changed L93: | Matched-expression panel with route and HSP70 arms; a purified folded SDR domain or crude-extract allele series | laboratory | P2, P5 |
+    new/changed L94: | Callosal raw conduction series (RP-049); N-KO against S-KO | operator-held data / laboratory | P10, conduction as an endpoint |
+    new/changed L95: | Full texts: Otton 2011, Schiller 2023, Frankiewicz 1996 (memantine Mg numbers); Azim and Butt 2011 and Fannon 2015 (decide the OPC GSK-3 and NMDAR-block direc
+    new/changed L96: | Authors of 42422765: per-animal myelin source data and the corpus-callosum panel | outside contact, operator's | P10 (RP-054) |
+    new/changed L97: | Authors of the 2011 NusA-WWOX paper (PMID 21476439): what happened in the purification attempts, and whether anyone holds recombinant SDR domain | outside con
+    new/changed L98: | A patch-clamp laboratory able to measure ifenprodil sensitivity in P13 to P17 Wwox-deletion layer II/III cells | outside party | P3 |
+    new/changed L99: | GPU or spend for a CellGemma proof of concept | hardware decision | RP-056 confound question only |
+    new/changed L100: | Whether to place the SCI_CODEX rows RP-057 and RP-058 under one mandate | ADV decision | avoids two readings of one Q230P question |
+T372 | old 11;43-62 | now spans L11-L62
+    new/changed L12: 4. **Class-independent strategies, in three senses** (section 3): by held evidence, none; by mechanism (the target exists in any genotype) the downstream-excita
+    new/changed L13: 5. **Predictions** (section 4): RP-054 has the most cells with a transfer (6 of 7), then RP-024 and RP-059 (5 each; same preparation), then RP-026 (3); excludin
+    new/changed L14: 6. **N3** (24S-hydroxycholesterol needs a neuron-count or per-nucleus normaliser) is **already carried** in RP-054 `next_action` (ADV decision on ADV-365, 2026-
+    new/changed L16: ## 1. The table (eight named rows, the sterol and GSK-3 lines split out, and the 231 compound dossiers as one block)
+    new/changed L18: Codes: **O** measured in that class or line; **T** not measured there, a held line applies the evidence there, transfer step named in the cell file; **Tc** the 
+    new/changed L20: | Row | Strategy | N | Q | G | X | P | GN | NS | cells with a transfer |
+    new/changed L21: |---|---|---|---|---|---|---|---|---|---|
+    new/changed L22: | RP-015 | matched-expression panel; abundance, route, function | NA | OT | A | A | O | NA | NA | 1 |
+    new/changed L23: | RP-037 | engineered suppressor tRNA | NA | NA | A | T | NA | OT | A | 2 |
+    new/changed L24: | RP-024 | NMDAR pore blocker and GluN2B NAM arm | T | Tc | A | Tc | A | T | OT | 5 |
+    new/changed L25: | RP-059 | subunit class carrying the slice bursts (same preparation) | T | Tc | A | Tc | A | T | OT | 5 |
+    new/changed L26: | RP-026 | lithium and ethosuximide | T | Tc | A | Tc | A | O | A | 3 |
+    new/changed L27: | RP-054a | OPC stage ratio before first seizure | A | A | A | A | A | T | OT | 2 |
+    new/changed L28: | RP-054b | GSK-3 line (N1) | T | Tc | A | Tc | A | O | A | 3 |
+    new/changed L29: | RP-054c | sterol and 24S-HC, soticlestat add-back | OT | A | A | A | OT | OT | OT | 4 |
+    new/changed L30: | RP-054 (union of a to c) | | | | | | | | | **6** |
+    new/changed L31: | RP-057 | clearance route, HSP70 sign (SCI_CODEX) | NA | OT | A | A | NA | NA | NA | 1 |
+    new/changed L32: | RP-058 | docking-helix missense, degron coupling (SCI_CODEX) | NA | A | A | T | T | NA | NA | 2 |
+    new/changed L33: | CB | 231 compound dossiers (read only), one block | OT | A | A | A | OT | OT | OT | 4 |
+    new/changed L35: What the cells say, in the order of the assignment's question:
+    new/changed L37: - **Obtained in the class (not transferred).** Q230P: the one fibroblast preparation, transcript and protein endpoints (RP-015, RP-057). P47T: RP-015 (protein p
+    new/changed L38: - **Transferred, with the step named** (all in the cell file): neuron-specific P13 to P17 slice to germline null (age, line, onset unbounded below in the null: 
+    new/changed L39: - **Absent, which is itself a result.** G137E: no cell in any row is O or T (the only Tc cells that touch it are conditional on P1). Nonsense or frameshift: no 
+    new/changed L40: - **A premise whose evidence lies in a class the row does not target.** RP-024 and RP-059 rest on one neuron-specific slice platform (P13 to P17) and carry its 
+    new/changed L41: - **The compound dossiers.** 171 of 231 directories use at least one of five public RNA deposits (GSE156243 in 165; GSE158681 and GSE158682 in 162 each; GSE1586
+T375 | old 21;33-34;59;66 | now spans L21-L66
+    new/changed L22: | P2 | UNDISCRIMINATED | **UNDISCRIMINATED (text changed)** | Q230P has two held endpoints in one preparation, not one: transcript level and length normal (qRT-
+    new/changed L23: | P3 | CONSTRUCTED, native number "unverified" | **CONSTRUCTED (label changed)** | The native NAM-sensitive fraction is **held and second-read**: Mierau 2004 (P
+    new/changed L24: | P4 | Activity UNMEASURED; sign CONTRADICTORY BY SYSTEM | **same state; one more system, allele-class note** | Third in vivo system: preterm rabbit with intrav
+    new/changed L25: | P5 | CONSTRUCTED | **CONSTRUCTED (no change)** | The single enzymology paper is reproduced: crude E. coli extract of a fusion, activity lost on every purifica
+    new/changed L26: | P6 | HELD-F one line, TRANSFERRED | **no change** | ADV-372 table cell RP-054a (germline null T, neuron-specific OT) restates it; no new datum. Cited-only: th
+    new/changed L27: | P7 | Dependence MEASURED, subunit UNMEASURED | **same state; qualifiers added** | d-APV eliminated bursts and was reversible (reproduced); carbenoxolone (non-
+    new/changed L28: | P8 | UNMEASURED; fall MEASURED but composition-confounded | **narrowed: the fall is allele-line dependent** | Sqle log2 change knockout minus control is negat
+    new/changed L29: | P9 | UNMEASURED | **no change** | Dated absences added: no chloride or E_GABA readout in either of two further papers (ADV-371 section 2) and none in Wwox sli
+    new/changed L30: | P10 | UNTESTED | **UNTESTED; comparators added** | Comparators outside Wwox: OPC-lineage inducible Pdk1 loss at P10 to P12 gives a differentiation block with 
+    new/changed L31: | P11 | CONTRADICTED | **no change; two more cases** | The two reports checked against their own anchor papers fail where the held roadmap clause 4 predicted: w
+    new/changed L32: | P12 | CONSTRUCTED | **no change** | ADV-372 adds the allele-class dimension (P13). |
+    new/changed L36: **Premises that did NOT move at all:** P5 (state), P6, P9, P11, P12 (state). **Moved in text or label only:** P1, P2, P3, P4, P7, P10. **Narrowed by new held da
+    new/changed L38: ## 2. Contradictions and corrections between the eight results and ADV-365
+    new/changed L40: | # | Statement | Narrowed or refuted by | Consequence |
+    new/changed L41: |---|---|---|---|
+    new/changed L42: | C7 | ADV-367 proposal 1 ranks PMID 31056747 first for a manual PDF "most likely to hold an RNA-level datum for a WWOX variant" | ADV-370 section 3 and section
+    new/changed L43: | C8 | ADV-367 table: none of the nine direct-bearing records has free full text | ADV-370 section 3: the PMC article page of 22071891 returned its body (21,589
+    new/changed L44: | C9 | ADV-365 P3: native fraction "unverified, through a summariser; PMC page returned a challenge page" | ADV-373 Decision first 2a; `wo11_mierau_it55_2026111
+    new/changed L45: | C10 | ADV-365 P1: nearest analogues list lacks 25403906 | ADV-370 Decision first 4a | Added (P1 row iii) |
+    new/changed L46: | C11 | ADV-365 P2: "one endpoint" | ADV-372 D2 Q1 and ADV-366 S3 | Two endpoints, one preparation (P2 row) |
+    new/changed L47: | C12 | ADV-358: region 209 to 273 has "no source" | ADV-368 section 2 | No source for the human annotation (by similarity); a probable primary source exists fo
+    new/changed L48: | C13 | ADV-368 table label "fall 0.28" | arithmetic: 0.81 to 0.58 is 0.23 absolute, 28 percent relative | Label ambiguity only; use "relative fall 28 percent" 
+    new/changed L50: Convergence worth recording: two independent transcript sources (Ensembl and RefSeq) and one blind recompute give the same stop at codon 138 (ADV-369, ADV-370);
+    new/changed L52: ## 3. Decisive measurements (ADV-365 section 3) re-checked: order unchanged
+    new/changed L54: I considered four reasons to reorder and rejected each: (1) the RNA brief and the slice brief now exist, but a brief changes cost and readiness, not information
+    new/changed L56: What changed inside each rank (cost and content only):
+    new/changed L57: - **Rank 1 (RNA of c.410G>A):** must include a first-base acceptor control with a known aberrant outcome (ADV-368); a read that resolves a 2-nt difference plus 
+    new/changed L58: - **Rank 2 (slice panel):** per-slice readout (silent against slowed) at matched block, graded partial block, a GABA-block arm, slices per animal as the binding
+    new/changed L60: - **Rank 4 and 5:** unchanged; the precedents for structural-site binders are weaker (P2).
+    new/changed L61: - **Rank 7 (supply):** remove Mierau 2004 numbers; the two PDFs 25403906 then 25411445 become the first supply items (they were on the 2026-10-21 operator wishl
+    new/changed L62: - **Ranks 6, 8, 9:** unchanged. Rank 9 (CellGemma inference): the zero-inference overlap is done and negative (ADV-362; independently recomputed, conclusion rep
+    new/changed L64: ## 4. New connections
