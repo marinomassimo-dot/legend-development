@@ -32,7 +32,6 @@
 .ca-section h3 span, .ca-archive > summary span { margin-left: .35rem; color: #4b6573; font-size: .9rem; }
 .ca-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: .8rem; }
 .ca-card { min-width: 0; border: 1px solid #cbd9df; border-top: 3px solid #72a2ad; border-radius: 12px; padding: 1rem; background: #fff; }
-#ca-dossier-priority .ca-card { border-top-color: #107664; background: #f6fbf9; }
 #ca-active .ca-card { border-top-color: #4b6199; background: #f7f9ff; }
 .ca-tag { display: inline-block; padding: .15rem .42rem; border-radius: 5px; background: #e7f0f3; color: #234d60; font-size: .78rem; font-weight: 700; }
 .ca-card h4 { margin: .42rem 0 .2rem; color: #17394b; font-size: 1.19rem; line-height: 1.22; }

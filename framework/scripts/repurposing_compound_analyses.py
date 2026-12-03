@@ -15,7 +15,6 @@ RETAINED_COMPARISON = re.compile(r"\bretain(?:ed)?\s+(?:as|for)\s+[^.!?]{0,65}\b
 # The checkpoint writes the base form too ("Park for pediatric WWOX trial priority").
 PARKED_OR_DEFERRED = re.compile(r"\b(?:park(?:ed|ing)?|defer(?:red|ring)?)\b", re.I)
 GROUPS = (
-    ("Flagged for follow-up in dossiers", "priority"),
     ("Targeted comparison", "comparison"),
     ("Lower-priority follow-up", "lower"),
     ("In progress", "active"),
@@ -238,7 +237,11 @@ def render(dr: Path, pdf_reports: set[str], cards: dict | None = None) -> str:
 
     sections = []
     for label, group in GROUPS:
-        rows = sorted(((slug, c) for slug, c in cards.items() if c["group"] == group), key=lambda row: row[1]["name"].casefold())
+        # A dossier's own priority describes its comparison. The public shortlist above
+        # is the only section that orders priorities across research questions.
+        source_groups = {"comparison", "priority"} if group == "comparison" else {group}
+        rows = sorted(((slug, c) for slug, c in cards.items() if c["group"] in source_groups),
+                      key=lambda row: row[1]["name"].casefold())
         if not rows:
             continue
         rendered = "".join(render_card(slug, card, label, pdf_reports) for slug, card in rows)
@@ -247,8 +250,7 @@ def render(dr: Path, pdf_reports: set[str], cards: dict | None = None) -> str:
         if group == "deferred":
             sections.append(f'<details class="ca-section ca-archive" id="ca-{group}"><summary>{label} <span>{len(rows)}</span></summary>{grid}</details>')
         else:
-            section_id = "ca-dossier-priority" if group == "priority" else f"ca-{group}"
-            sections.append(f'<div class="ca-section" id="{section_id}">{heading}{grid}</div>')
+            sections.append(f'<div class="ca-section" id="ca-{group}">{heading}{grid}</div>')
     return (f'<section id="compound-analyses" class="compound-analyses" aria-labelledby="ca-title"><header class="ca-hero">'
             f'<h2 id="ca-title">Compound Analyses</h2><p>Find the evidence, the biggest uncertainty and the next useful comparison for each WWOX research lead.</p>'
             f'<div class="ca-metrics"><span>{len(cards)} compounds</span><a href="#ca-browse">Browse all analyses</a></div></header>'

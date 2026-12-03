@@ -69,7 +69,11 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertIn("Check target engagement.", html)
         self.assertNotIn("An unpublished compound", html)
         self.assertEqual(cards["a_new_public_compound"]["group"], "pending")
-        self.assertLess(html.index('id="ca-priority"'), html.index('id="ca-dossier-priority"'))
+        self.assertLess(html.index('id="ca-priority"'), html.index('id="ca-comparison"'))
+        self.assertNotIn("Flagged for follow-up in dossiers", html)
+        comparison = html.split('id="ca-comparison"', 1)[1].split('id="ca-lower"', 1)[0]
+        self.assertIn('id="analysis-lead"', comparison)
+        self.assertEqual(html.count('id="analysis-lead"'), 1)
         self.assertNotIn("private/README", html)
         self.assertIn("An independent review.", html)
         self.assertNotIn("Codex", html)
