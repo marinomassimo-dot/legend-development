@@ -130,3 +130,9 @@ Held-check strings, all 2026-12-03 over `drug_repurposing/` markdown, tsv and js
 
 ## Next
 Whether the dossier carries a clinical-context section is a drafting decision for ADV. If yes, the section would hold: the boxed-warning class and its enrichment in ID-heavy DEE cohorts as the load-bearing caution; the inducer, stiripentol and inflammation exposure directions; the absence of clobazam/cannabidiol perampanel data; and the absence of juvenile occupancy. Two items worth a second reader before any decision rests on them: the label clobazam statement (verbatim section 12.3) and the single DEE cohort re-read.
+
+> **Correction lines, 2026-12-03 (ADV-396, SCI; ADV-385 already superseded items 1 to 3 in its own result; the text above is kept as written).**
+> 1. Q3 table, clobazam row, and the Prediction table row on clobazam: now LABEL_VERBATIM in the US and EU texts (clobazam does not change perampanel clearance; perampanel lowers clobazam exposure slightly); the "UNRESOLVED at verbatim level" is closed (ADV-385).
+> 2. Q3 table, cannabidiol row: "0 hits in the portions read" is a whole-document count of 0 in both texts (ADV-385).
+> 3. Q4 sentence "no perampanel record returned for immature animals", and the limit "EMA and non-US labels were not read": corrected by ADV-385 (developing-rodent records exist; the EU text was read).
+> 4. Records row 10 (Miao 2023, PMID 37329172): DOI 10.1002/acn3.51828; the held receipt FTR-20261126-37329172-01 is a partial full-text read (Results and Table 1, figure image not read), not "ABSTRACT + HELD_DOSSIER"; the cohort is 124 enrolled and 119 analysed.

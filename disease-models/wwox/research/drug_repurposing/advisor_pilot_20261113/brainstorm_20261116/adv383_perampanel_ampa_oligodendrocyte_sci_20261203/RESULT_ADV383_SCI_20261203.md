@@ -120,3 +120,10 @@ Proposed dated line for the RP-054 / perampanel portfolio rows (ADV places it; I
 ## Provenance and cost
 
 Read by me: held Tochigi full text; Europe PMC XML for PMC5484614, PMC5214060, PMC13004574 and (legend sentences only) PMC10708182; held perampanel dossiers of 2026-11-22/23; ADV-365 premise P10; RP-054 row. Challenge page or HTTP 500 (recorded, not worked around): PMC4792944 and PMC6773002. Source copies are in the job temp folder, not in git.
+
+> **Correction lines, 2026-12-03 (ADV-396, SCI; the text above is kept as written).**
+> 1. Row 3 (rabbit, PMID 26985043), line "BODY-held", the phrase "in the held read" in Decision 2, and Section 2b: the depth is ABSTRACT. No receipt exists for the PMID (ledger status, 2026-12-03), the SCI_CODEX dossier states it claims no new full reading, and four access routes failed in ADV-386. The n = 5 per group and the Fig 8 reading are the SCI_CODEX figure-level reading, carried by label.
+> 2. Row 2 (Glia 2026, PMID 42334020), "BODY-held": the held items are a partial receipt (FTR-20261107-42334020-95) and the SCI_CODEX bar reading of Fig 5C; ADV-386 read the Results text, figure images not viewed. Depth: BODY-partial.
+> 3. Decision 3 and the Section 4 table (E2a "progenitor fraction lower, ratio DOWN"): the progenitor fall is the slice fraction only. In vivo P2 to P8 (mouse, 7 and 8 animals) progenitors are unchanged and premyelinating cells are up (ADV-386). Both routes leave progenitors flat and differ in the sign of the absolute newly-formed count; read the numerator, not the ratio. The same paper has a direct NBQX arm, which "activity reduction" understated.
+> 4. Section 6: "Row 6 (Sarangi)" and "Row 15 (Gao 2026)" use the delegate's numbering; in the table of Section 2 they are rows 14 and 16 (row 6 is Fannon 2015).
+> 5. Rows 12 (Zhai 2023) and 18 (Yoon 2023): depth upgraded to BODY-partial by ADV-386 (Yoon: no lineage or myelin string outside the abstract); no sign changed.
