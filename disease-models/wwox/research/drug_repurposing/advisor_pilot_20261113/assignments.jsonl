@@ -923,3 +923,6 @@
 {"assessment": "HOST", "id": "ADV-390", "key": "rank3-pup-cohort-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T18:57:33Z"}
 {"assessment": "HOST", "id": "ADV-391", "key": "rank1-brief-fixes-and-public-splicing-prior-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T18:57:33Z"}
 {"assessment": "HOST", "id": "ADV-392", "key": "myrf-olig1cre-full-read-and-cre-specificity-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:11:11Z"}
+{"assessment": "HOST", "id": "ADV-393", "key": "class-selective-deletion-arm-feasibility-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:20:36Z"}
+{"assessment": "HOST", "id": "ADV-394", "key": "public-splicing-assay-prior-via-open-archives-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:25:44Z"}
+{"assessment": "HOST", "id": "ADV-395", "key": "cold-read-of-pup-brief-and-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:25:44Z"}
