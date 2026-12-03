@@ -1,0 +1,36 @@
+[
+ {
+  "transcript": "/home/desktop/.claude/projects/-home-desktop-legend-development--claude-worktrees-sci-adv387-20261203/4344f283-c028-4d2e-a6b9-ce98fc809e90.jsonl",
+  "windows": [
+   {
+    "turns": 39,
+    "birth_context": 32526,
+    "peak_context": 127758,
+    "cache_read": 2725393,
+    "output": 35851,
+    "mean_context": 72885
+   }
+  ],
+  "turns": 39,
+  "models": {
+   "claude-sonnet-5-5": 39
+  },
+  "changed_mid_run": false,
+  "changes": [],
+  "first_turn_context": 32526,
+  "peak_context": 127758,
+  "prompt_chars": 2720,
+  "efforts": {
+   "high": 39
+  },
+  "dispatch": {},
+  "asked_not_ran": "",
+  "totals": {
+   "cache_creation": 117053,
+   "cache_read": 2725393,
+   "output": 35851
+  },
+  "start_context_share_of_cache_read": 0.47,
+  "context_drops": 0
+ }
+]
