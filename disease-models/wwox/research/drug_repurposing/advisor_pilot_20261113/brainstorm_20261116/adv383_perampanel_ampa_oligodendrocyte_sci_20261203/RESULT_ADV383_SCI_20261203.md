@@ -49,6 +49,17 @@ Direction is for the AMPAR-block arm. Unit n and species are stated beside each 
 
 Not placed (candidates for the next reading): 29175488 Wang 2018 (OPC differentiation in epileptiform conditioned medium; antagonist identity and direction unclear in the abstract); 21880926 De Biase 2011 (NMDAR deletion in OPCs, AMPAR up-regulated); 25821912 Zonouzi 2015 (GABA-A, not AMPAR, in neonatal white-matter injury); 25130621 Bernal-Chico 2015 (indirect, AMPA excitotoxicity in EAE and toxin demyelination); 18579741 Manning 2008 (NMDAR block in preterm white-matter injury); 42865667 Tan 2026 (review).
 
+## 2b. Held or new, row by row (ADV coordination note of 2026-12-03; the SCI_CODEX packages were read before the search and none of their panels was recomputed)
+
+| Rows | Status | Where held |
+|---|---|---|
+| 1 (28608780 eLife 2017) | held as a one-line citation (the Enpp6+ figure, about 26 percent); body now read here: Pdgfra+ density unchanged P3-P70 (n=14 per group at P14), absolute counts and the 25 percent survival loss | `perampanel_20261122/README.md` |
+| 2 (42334020 Glia 2026) | held in full (Fig 5C and S5C values) | `perampanel_developmental_activity_20261123/README.md` |
+| 3 (26985043 rabbit) | held (Fig 8, n=5 per group, no healthy treated group) | `perampanel_20261122/README.md` |
+| 4 (31340538 Wwox rat) | held; new here: ages PND 5-21, APC counts PND 15-21, seizure onset after PND 16, lde/lde frameshift not null | `perampanel_20261122/README.md`, `fulltext_dossiers/PMID31340538.md` |
+| 5 to 18 | new (not found in the five perampanel packages by name or PMID: Hamilton 2017, Fannon 2015, Follett 2000, EAE records, Zhai 2023, the adult status-epilepticus papers, Wasser 2025, Gao 2026, Redondo 2007, Yoon 2023) | none |
+| Section 3 (age-window match) and section 4 (opposite predicted signs of the stage ratio) | new | none |
+
 Tally by model class, rows 8 and 11 counted once: injury, hypoxic or inflammatory (rows 3, 7, 8, 10, 12): 5 favourable; healthy developmental, genetic, slice or culture (rows 1, 5, 6, 16, 17): 3 unfavourable (rows 1, 16, 17), 1 mixed-unfavourable (row 6), 1 neutral (row 5); perampanel in a seizure model (rows 14, 15): neutral; immune or untested (rows 9, 13, 18): no myelin result. Counts of records are not weights: units differ (animals, slices, cultures), most rows are abstract depth, and several rows are one laboratory's NBQX work in 2000 to 2004.
 
 ## 3. Age gap against the P7-P17 window in the Wwox lines
