@@ -1,0 +1,22 @@
+# ADV-392 predictions, fixed 2026-12-03 before the body of PMID 40673958 beyond what ADV-378 and the IT29 receipt already say, and before any Cre-specificity search
+
+Assignment: `advisor_pilot_20261113/assignments/ADV-392.md`. Nothing here is a WWOX result and nothing is medical advice. Known before writing (from `RESULT_ADV378_SCI_20261203.md` and receipt `FTR-20261105-40673958-06`): Olig1-Cre crossed to a Myrf conditional allele; SOX10+ count lower and MBP absent at P15; seizures about P15; death by P16; a mossy-fibre readout at P10 and P15 (Fig 1S, per the ADV-378 receipt); the abstract also names an Adamts4 knockout and an early-postnatal pro-differentiation arm. Everything below that is not in that list is predicted, not known.
+
+## Two explanations of "OL lineage first" for this line
+- **H1, OL-lineage-first.** Loss of MYRF in the oligodendrocyte lineage is upstream; seizures follow with a short gap, possibly through a non-myelin route (mossy-fibre or axon development). Predicted observable: an abnormal readout at an age before the first seizure (the paper's P10 mossy-fibre readout, or an OL maturation readout at P10 or earlier), and rescue of that readout by the early pro-differentiation arm preceding the seizure effect.
+- **H2, driver or allele effect outside the OL lineage.** Olig1-Cre is a knock-in at the Olig1 locus; it may recombine in ventral progenitors that give interneurons, and the Cre allele may itself reduce Olig1 dose. Predicted observable: reporter or fate-mapping data showing non-OL labelling; a Cre-only or heterozygous-driver control in the paper; interneuron or neuron readouts abnormal in the knockout. For **Myrf** this explanation needs MYRF to act in a non-OL cell where Cre is active; I predict that is not shown anywhere in the reachable sources.
+- **Counterexample that would make an OL-first reading wrong:** MYRF protein or Myrf-dependent transcripts shown in a recombined non-OL cell type (interneuron, neuron, astrocyte) at the ages of interest; or seizures present in Olig1-Cre driver-only animals; or seizure onset with intact OL readouts in the same animals.
+
+## Predicted outcomes (ordinal, scored later)
+1. Pre-seizure readouts in 40673958 that concern the oligodendrocyte lineage itself (before P15): **0 or 1** (expected 0; the P10 readout, if any, is the mossy-fibre ratio and is neuronal-axonal). No EEG (agrees with ADV-378).
+2. Reporter or fate-mapping data for Olig1-Cre inside 40673958: **none** (about 80 percent). A Cre-only driver control stated: **not stated** (about 65 percent). Control genotype is the floxed allele without Cre.
+3. Unit n for seizure counts and survival: animals, **n of 3 to 6**, stated for some panels and not for survival.
+4. Supplement: figures and tables only, no raw per-animal source data, no video (about 70 percent).
+5. Cre-specificity open sources with data reachable: **2 to 4**, at least **one** showing non-OL (interneuron or neuronal) labelling by Olig1-Cre or an Olig1-lineage tracing (about 70 percent). A source stating the knock-in allele is a loss of one Olig1 copy: likely (about 60 percent).
+6. New OL-lineage-first seizure models found beyond Myrf, Pdk1, Kir4.1, Slc35a2, Shiverer, Tubb4a: **1 to 3** at abstract or body level. At least one OL-lineage-first model with **no** seizure statement stays unresolved.
+7. Matrix against the Wwox lines: no OL-lineage-first model has both a measured myelin or OL readout **before** seizures and an EEG; the Wwox germline-null line has the stated seizure ages but no OL readout before them in held sources.
+8. Verdict for P10: **stays UNTESTED**. The Myrf line supports "an OL maturation block can precede seizures and death" as a class statement with Cre-specificity concerns small for the floxed gene; it supports nothing about the order inside the Wwox null, and gives no age gap. Upgrade to "weakly supported by precedent" only if a pre-seizure OL readout is found in the paper.
+
+## Predicted observable and counterexample for the sentence P10 can carry
+- **Observable:** in Wwox-null pups, an OPC stage ratio or OL maturation fraction different from controls at a pre-onset age (P4 to P8, S-KO onset P9) before the first seizure.
+- **Counterexample:** no stage difference before the first seizure, appearing only after it (then seizure-amplified block only; Myrf line stays a class precedent for amplification, not for a primary block).
