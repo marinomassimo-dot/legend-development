@@ -1,0 +1,23 @@
+date	database	query	count_returned_or_total	note
+2026-12-03	PubMed	perampanel GRIN OR GRIA OR GRIK	76 (unparenthesised OR: noisy)	precedence problem; superseded
+2026-12-03	PubMed	perampanel children developmental epileptic encephalopathy	21
+2026-12-03	PubMed	perampanel pharmacokinetics children clobazam OR cannabidiol OR carbamazepine	31154 (unparenthesised OR: noisy)	superseded
+2026-12-03	PubMed	perampanel behavioral adverse events intellectual disability	4
+2026-12-03	PubMed	perampanel AMPA receptor occupancy PET	0
+2026-12-03	PubMed	perampanel immature rat OR neonatal OR juvenile seizures	941232 (unparenthesised OR: noisy)	superseded
+2026-12-03	PubMed	perampanel AND (GRIN1 OR GRIN2A OR GRIN2B OR GRIA2 OR GRIA3 OR NMDA)	47
+2026-12-03	PubMed	perampanel AND (pharmacokinetics OR drug interaction) AND (pediatric OR children)	63
+2026-12-03	PubMed	perampanel AND (immature OR neonatal OR juvenile OR developing) AND (rat OR mouse)	49
+2026-12-03	PubMed	perampanel AND (positron emission OR radioligand OR occupancy)	7
+2026-12-03	PubMed	perampanel AND (psychiatric OR behavioral OR irritability) AND (children OR pediatric OR adolescents)	198
+2026-12-03	PubMed	perampanel AND (infantile spasms OR West syndrome OR Dravet OR Lennox-Gastaut) from 2023	63
+2026-12-03	PubMed	perampanel, entry date 2026/11/09 to 2026/12/03	4	43011968, 43122032, 43033961, 43043570; none bears on Q1-Q4
+2026-12-03	PubMed	perampanel AND GRIN1	2	33403508 and erratum 33507418
+2026-12-03	PubMed	perampanel AND (GRIN2A OR GRIN2B OR GRIA2 OR GRIA3 OR GRIK2)	13
+2026-12-03	PubMed	perampanel AND clobazam AND (interaction OR concentration)	23
+2026-12-03	PubMed	perampanel AND cannabidiol	46
+2026-12-03	PubMed	perampanel AND (postnatal OR developing brain OR pup OR immature) AND (seizure OR anticonvulsant)	80
+2026-12-03	PubMed	perampanel AND Wwox	0
+2026-12-03	PubMed	perampanel AND (pediatric OR children) AND (adverse OR tolerability) AND (retrospective OR registry OR real-world) from 2022	120
+2026-12-03	PubMed (get_full_text_article)	PMC11615398, PMC9712465, PMC12462425	3 full texts returned	no refusal
+2026-12-03	all	-	-	No refusal, 403 or bot-check encountered. Europe PMC not queried.
