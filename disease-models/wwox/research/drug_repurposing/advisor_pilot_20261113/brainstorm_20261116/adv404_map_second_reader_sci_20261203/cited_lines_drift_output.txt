@@ -1,0 +1,25 @@
+A380 | 18 lines | not verbatim now: 0 | file changed: False
+A382 | 13 lines | not verbatim now: 0 | file changed: False
+A395 | 6 lines | not verbatim now: 0 | file changed: False
+B369 | 9 lines | not verbatim now: 0 | file changed: True
+B373 | 13 lines | not verbatim now: 1 | file changed: True
+    old L73: The three patterns are not exhaustive: a result that fits none (for example a high fraction in interneurons only, or a low fraction in every
+B382 | 23 lines | not verbatim now: 6 | file changed: True
+    old L34: | Panel outcome | Burst incidence | Late-recurrence charge | Duration of surviving bursts | Curve against partial NMDAR block at matched f |
+    old L36: | A: GluN2A larger, fast decay | investigated only | falls with incidence and per surviving burst | shortened | AMPAR curve to the left (bur
+    old L37: | B: high, similar across cell types | investigated only | incidence falls, charge per surviving burst kept | kept | coincide, or the NMDAR 
+    old L38: | C: cell-type-selective slow component | investigated only | as B; the GluN2B NAM lowers late charge more than the AMPAR arm at matched tot
+    old L45: Match on two axes in the same slices, never on one: (i) f (late NMDAR recurrence charge removed, as in the brief) and (ii) g (fast evoked ex
+    old L48: In baseline-bursting knockout slices at a verified g of at least 0.9 in the burst medium, with the NMDAR-neutrality and passive-property con
+B390 | 29 lines | not verbatim now: 0 | file changed: True
+B391 | 7 lines | not verbatim now: 0 | file changed: True
+F1c | 6 lines | not verbatim now: 0 | file changed: False
+F1f | 3 lines | not verbatim now: 0 | file changed: False
+F2c | 6 lines | not verbatim now: 0 | file changed: False
+F2f | 7 lines | not verbatim now: 0 | file changed: False
+F3c | 5 lines | not verbatim now: 0 | file changed: False
+F3f | 4 lines | not verbatim now: 0 | file changed: False
+F5 | 4 lines | not verbatim now: 0 | file changed: False
+T365 | 25 lines | not verbatim now: 0 | file changed: True
+T372 | 17 lines | not verbatim now: 0 | file changed: False
+T375 | 5 lines | not verbatim now: 0 | file changed: False

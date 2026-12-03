@@ -1,0 +1,15 @@
+# phrases searched: transfection efficienc*, efficiency of transfection, transfection rate, GFP-positive, 'transfected cells were', proportion of cells; all 12 full-text rows; 2026-12-03
+== F1 PMC8685500: 0 sentence(s)
+== F2 PMC9595628: 0 sentence(s)
+== F3 PMC7317903: 0 sentence(s)
+== F4 PMC12810641: 0 sentence(s)
+== F5 PMC5339911: 0 sentence(s)
+== F6 PMC3796306: 0 sentence(s)
+== F7 PMC9772828: 0 sentence(s)
+== F8 PMC5846454: 0 sentence(s)
+== F9 PMC3464207: 1 sentence(s)
+   (B–C) Statistical analysis of the number of (B) mGFP-positive neuromasts and (C) FM1–43-stained hair cells (HCs) in the following groups of claudin B-mGFP transgenic zebrafish (ZF; 72 hpf): non-injected (control, n = 20), zSrrm4 MO-injected (n = 25), zSrrm4 MO- and zSrrm4 bv -injected (n = 9), and S
+== F10 PMC6326789: 0 sentence(s)
+== F11 PMC6030917: 0 sentence(s)
+== F12 PMC3805565: 1 sentence(s)
+   Transfection efficiency was monitored by checking and counting GFP-fluorescent cells under an optic fluorescence microscope (Carl Zeiss, Germany).

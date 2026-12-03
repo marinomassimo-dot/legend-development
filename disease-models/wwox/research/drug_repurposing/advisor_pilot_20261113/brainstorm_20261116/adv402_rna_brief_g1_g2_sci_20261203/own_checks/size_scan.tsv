@@ -1,0 +1,15 @@
+pmcid	sentence
+PMC11842720	Illumina-compatible libraries were prepared by MIT BioMicroCenter using NEB II Ultra Directional RNA with poly(A) selection and sequenced on NovaSeq 6000 with 2 × 150 bp reads.
+PMC12038040	Minigene assay Briefly, a splicing reporter was prepared by amplifying the genomic region of Slc12a2 consisting of part of intron 20 (854 bp), exon 21 (48 bp), and part of intron 21 (616 bp).
+PMC13663244	Transfection with pSpliceExpress empty vector shows a 200 bp band consistent with the rat insulin exon sequence length.
+PMC13663244	Briefly, for each junction, we extracted all variants within 100,000 bp window of the tested locus and constructed a genotype matrix for samples with non-missing phenotype and covariate data.
+PMC4503601	The lower band of 235bp was the same in both cases and represents the insulin exons, which are present in the pSpliceExpress and are constitutively spliced together in most cases to serve as an internal positive control.
+PMC4503601	The uppermost band in lane 2 of 525 bp corresponds to the normally spliced wt mRNA of the exon 7 with exons 2 and 3 of insulin.
+PMC4503601	The upper band obtained with the normal exon splicing, around of 400bp, was slightly higher than the band obtained with the mutant exon and we found another band in lane 2 between the upper band and the lower band of insulin exons.
+PMC4503601	Two bands were observed on gel, one of 235bp corresponding to the insulin exons and one heavier band of 380bp ().
+PMC4503601	The uppermost band of 397 bp in lane 3 corresponds to the normally spliced wt mRNA of the exon 6 with exons 2 and 3 of insulin.
+PMC4503601	The higher band in both cases of 380 bp corresponds to the normally spliced wt mRNA of the exon 9 with exons 2 and 3 of insulin (sequence not shown).
+PMC6326789	The 262 bp Alu Yh3a3 element at NUP160 is oriented antisense with respect to the gene.
+PMC6326789	The 257 bp Alu Y is in the same orientation as the CCDC110 gene, which encodes Coiled-coil Domain Containing 110 protein.
+PMC6326789	At the first of these, a 284 bp Alu Yi6 maps 31 bp upstream of an alternatively used exon in the SLC2A9 gene that encodes Solute Carrier Family 2 Member 9 protein that is involved in transmembrane transport of urate and fructose (Figure ).
+PMC8807687	The minigene was constructed using pSpliceExpress, a previously described backbone, which contains rat insulin exons (), between which we inserted RIOK3 exons 8 and 9, intron 8, and 448 bp (upstream) and 250 bp (downstream) of the surrounding intronic region.

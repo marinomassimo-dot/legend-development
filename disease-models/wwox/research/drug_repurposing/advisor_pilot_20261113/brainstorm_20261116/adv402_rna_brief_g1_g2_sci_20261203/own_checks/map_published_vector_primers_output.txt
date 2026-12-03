@@ -1,0 +1,26 @@
+# primer placement on rat Ins2 cDNA (ENSRNOT00000027656, 446 nt) and rat Ins1 cDNA (ENSRNOT00000016052, 445 nt); exact full-length matches only
+
+## V1 [Payer 2019 (PMID 30418605; PMC6326789)]
+forward CAGCACCTTTGTGGTTCTCA: Ins2 [('+', 139, 158)]; Ins1 no exact match
+reverse AGAGCAGATGCTGGTGCAG: Ins2 [('-', 342, 360)]; Ins1 no exact match
+orientation OK (F plus, R minus). F cDNA 139-158; R cDNA 342-360; product V = 360 - 139 + 1 = 222 nt; junction between 244 and 245: F 3' end is 86 nt before it, R 3' end (cDNA 342) is 97 nt after it
+
+## V2 [designed in ADV-376 (not published)]
+forward GCGTGGATTCTTCTACACACCCAT: Ins2 [('+', 192, 215)]; Ins1 no exact match
+reverse TGCCAAGGTCTGAAGGTCACCT: Ins2 [('-', 279, 300)]; Ins1 no exact match
+orientation OK (F plus, R minus). F cDNA 192-215; R cDNA 279-300; product V = 300 - 192 + 1 = 109 nt; junction between 244 and 245: F 3' end is 29 nt before it, R 3' end (cDNA 279) is 34 nt after it
+
+## RIE2/RIE3 as labelled by Gordon 2024 (PMID 39737004; PMC11683094) [TGFB2 paper]
+forward CCTGCTCATCCTCTGGGAGC: Ins2 [('+', 93, 112)]; Ins1 no exact match
+reverse AGGTCTGAAGGTCACGGGCC: Ins2 no exact match; Ins1 no exact match
+no exact match for one primer on Ins2: product not computed
+
+## Ins2-F/Ins2-R as labelled by Junkiert-Czarnecka 2025 (PMID 41282475; PMC12630569) [COL5A1 paper]
+forward AGGTCTGAAGGTCACGGGCC: Ins2 no exact match; Ins1 no exact match
+reverse CCTGCTCATCCTCTGGGAGC: Ins2 [('+', 93, 112)]; Ins1 no exact match
+no exact match for one primer on Ins2: product not computed
+
+## UPF1 paper pair (Yuan 2026; PMID 42642428; PMC13507059) [UPF1 paper]
+forward GATCGATCCGCTTCCTGCCCC: Ins2 no exact match; Ins1 no exact match
+reverse CTGCCGGGCCACCTCCAGTGCC: Ins2 [('-', 297, 318)]; Ins1 no exact match
+no exact match for one primer on Ins2: product not computed
