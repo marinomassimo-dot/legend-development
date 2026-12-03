@@ -72,6 +72,7 @@ Relevance to the reference genotype class (held, read only): the held clobazam d
 ## Q5. Against the held AMPA comparison and the 2026-11-26 update
 
 Held statements checked by PMID and string, not re-tested: pocket sharing with the 2,3-benzodiazepine, kainate behaviour, surmountability, the IT41 pairing logic. Since 2026-11-09, four records entered PubMed under the perampanel searches; none bears on Q1 to Q4 (negatives file). One new-by-date adult aggression imaging report merely names perampanel (PMID 43122032, ABSTRACT). A 2026 mouse paper (PMID 41672997, ABSTRACT, published February 2026, so not new since 11-09) reports a perampanel-linked change in GluN2B and GluA1 expression in a depression model; it is adult, behavioural and not a juvenile cortical-burst experiment.
+- Internal, same day: `adv382_perampanel_ampa_arm_sci_20261203/` (landed on main while this window ran; header and section 0 to 2 read, result not re-checked) adds an AMPAR arm to the slice-panel brief with the same block-verification logic; it is a design, so it does not change the literature finding, and its reading that a null needs a verified block agrees with the held IT41 rule.
 - The decisive Wwox-slice measures proposed in the held design (fast-EPSC block fraction, NMDAR EPSC at working conditions, occlusion test) remain unmeasured; no paper substitutes for them.
 - Nothing found contradicts a row of the held 2026-11-26 update. The delegate did not compare rows in detail; SCI checked the Miao row against its abstract (match) and the abstracts of the delegate rows used here.
 
