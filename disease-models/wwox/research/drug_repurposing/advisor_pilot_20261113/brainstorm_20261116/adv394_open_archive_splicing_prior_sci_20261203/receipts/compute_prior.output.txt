@@ -1,0 +1,18 @@
+log: {'not_a_single_nucleotide_substitution': 95}
+variants with a sequence row and a single substitution: 1960
+position classes: {'intron_or_flank': 911, 'exon_internal': 1022, 'last_exonic_base': 17, 'first_exonic_base': 10}
+S1 first-base variants with AG before the exon: 10 ; without AG (excluded, listed): 0
+S2: 0 ; G>A at +1 any context: 2
+set	cut(pp)	n	k	k/n	CP_lo	CP_hi
+S1_first_exonic_base_AG_acceptor	10	10	4	0.400	0.122	0.738
+S1_first_exonic_base_AG_acceptor	20	10	2	0.200	0.025	0.556
+S1_first_base_G>A_any_context	10	2	1	0.500	0.013	0.987
+S1_first_base_G>A_any_context	20	2	1	0.500	0.013	0.987
+S2_rule	10	0	0	nan	nan	nan
+S2_rule	20	0	0	nan	nan	nan
+last_exonic_base_all_comparison_only	10	17	12	0.706	0.440	0.897
+last_exonic_base_all_comparison_only	20	17	11	0.647	0.383	0.858
+exon_internal_all_comparison_only	10	1022	234	0.229	0.204	0.256
+exon_internal_all_comparison_only	20	1022	84	0.082	0.066	0.101
+S1 K562 alone at 10 pp: 6/10 = 0.600 (0.262 to 0.878)
+S1 HepG2 alone at 10 pp: 5/10 = 0.500 (0.187 to 0.813)
