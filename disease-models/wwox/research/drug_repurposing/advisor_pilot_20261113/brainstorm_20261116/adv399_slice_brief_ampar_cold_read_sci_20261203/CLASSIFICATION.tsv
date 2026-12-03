@@ -1,0 +1,173 @@
+item	list	class	link	note
+Q1	QUESTIONS	TEXT_REPAIR	A1	f is defined by a pointer to a reading note that no longer holds it
+Q2	QUESTIONS	TEXT_REPAIR	A1	what is measured in place of the retired charge: the delayed-response amplitude and B
+Q3	QUESTIONS	LAB_ONLY		sampling rate and the window of the maximum: the brief says the laboratory states them
+Q4	QUESTIONS	TEXT_REPAIR	R4	n of animals for the peak time against 6 slices from 3 animals for the amplitude: not reconciled by the paper, now said
+Q5	QUESTIONS	LAB_ONLY		stimulus set and strength: the laboratory states them (brief section 10.1)
+Q6	QUESTIONS	TEXT_REPAIR	R1	A and A_baseline defined as the same slice's own baseline amplitude
+Q7	QUESTIONS	NOT_DEFECT		the brief already says the bar type is not stated and that it moves the slices fivefold
+Q8	QUESTIONS	TEXT_REPAIR	R5	the scale of drive removed is the 0 to 1 scale of B
+Q9	QUESTIONS	TEXT_REPAIR	A2	g defined once: fEPSP slope, layer II/III, layer V stimulus
+Q10	QUESTIONS	TEXT_REPAIR	A2	where g is measured: the same slice as the burst, in the burst bath; whole-cell as corroboration
+Q11	QUESTIONS	DESIGN_GAP	G1	a field slice and a patched cell in one preparation: the protocol and the disturbance of the burst by the evoked stimulus need a pilot
+Q12	QUESTIONS	TEXT_REPAIR	R6	GABA-A verified by sIPSC loss only; cell, pipette and time are the laboratory's
+Q13	QUESTIONS	DESIGN_GAP	G2	A_complete block in a slice that carried a non-washable compound: default last-step competitive antagonist, one more window, UNCONFIRMED
+Q14	QUESTIONS	NOT_DEFECT		the brief states 1.75 as the printed knockout slices per animal and asks for the laboratory's own yield first
+Q15	QUESTIONS	TEXT_REPAIR	R8	within-animal correlations 0, 0.2, 0.5 behind 11, 13, 16
+Q16	QUESTIONS	DESIGN_GAP	G4	no numerical cut-offs for low, high, similar, larger in the three patterns
+Q17	QUESTIONS	TEXT_REPAIR	R8	two groups of cells: genotypes or cell types
+Q18	QUESTIONS	TEXT_REPAIR	R8	the Mierau-derived SD is crude and said so
+Q19	QUESTIONS	TEXT_REPAIR	R8	Dong counts are slices used as cells, one cell per slice assumed, UNCONFIRMED
+Q20	QUESTIONS	DESIGN_GAP	G2	matched B for a NAM that is partial and not washable needs the A_complete block step of G2
+Q21	QUESTIONS	LAB_ONLY		early IPSC recording in the same slices is the laboratory's protocol
+Q22	QUESTIONS	LAB_ONLY		agonist, application, voltage protocol and perforation criteria of the E_GABA measurement
+Q23	QUESTIONS	LAB_ONLY		series resistance and coupling acceptance criteria for perforated patch
+Q24	QUESTIONS	NOT_DEFECT		the reader's own arithmetic on 119 bursts; the brief already says the two rates are unexplained
+Q25	QUESTIONS	LAB_ONLY		full ACSF, flow, chamber
+Q26	QUESTIONS	TEXT_REPAIR	R1	silent slice defined; the at-least-three-bursts start rule is quoted in section 2.0
+Q27	QUESTIONS	LAB_ONLY		the baseline drift limit is the laboratory's pre-stated limit (pitfall 5)
+Q28	QUESTIONS	LAB_ONLY		which subunit-independent blocker class
+Q29	QUESTIONS	LAB_ONLY		which competitive AMPA/kainate antagonist; the g rule stated
+Q30	QUESTIONS	TEXT_REPAIR	A4	reading zones for 10 to 60 percent silent
+Q31	QUESTIONS	TEXT_REPAIR	A4	40 percent rejects E1 (sizing), 10 percent ends the hypothesis; two decisions, now stated
+Q32	QUESTIONS	TEXT_REPAIR	A5	the seven arms named
+Q33	QUESTIONS	TEXT_REPAIR	A8	"""larger"" removed for a difference with p = 0.30"
+Q34	QUESTIONS	TEXT_REPAIR	R2	the brief overstated the Mg: the paper does not state the recording Mg (held note); brief corrected, addendum was right
+Q35	QUESTIONS	TEXT_REPAIR	A7	the unit of a sample in the dysplasia paper is not stated at the programme's reading depth
+Q36	QUESTIONS	NOT_DEFECT		the code and printed numbers are a handover-bundle matter, outside the text
+T1	TERMS	TEXT_REPAIR	R1	A, A_baseline, A_complete block defined
+T2	TERMS	TEXT_REPAIR	A1	f retired
+T3	TERMS	TEXT_REPAIR	A2	g one definition
+T4	TERMS	NOT_DEFECT		E3 is defined in one sentence under the table; adequate
+T5	TERMS	NOT_DEFECT		programme words are covered by the brief's reading note when the two are read as one file; the addendum's section 8 says receipts are not part
+T6	TERMS	TEXT_REPAIR	R1	S-KO defined
+T7	TERMS	TEXT_REPAIR	R1	plateau defined in plain words
+T8	TERMS	TEXT_REPAIR	R1	graph read defined
+T9	TERMS	TEXT_REPAIR	R1	graded and threshold mapping defined in one line each
+T10	TERMS	TEXT_REPAIR	R1	silent slice against silent synapses
+T11	TERMS	TEXT_REPAIR	R1	q0 defined as a symbol
+T12	TERMS	NOT_DEFECT		a statistical term a laboratory can read
+T13	TERMS	TEXT_REPAIR	R1	design effect defined; power is standard
+T14	TERMS	TEXT_REPAIR	R1	DF written out
+T15	TERMS	NOT_DEFECT		NAM is defined; ifenprodil-site class is defined by example in the reading note
+T16	TERMS	NOT_DEFECT		the compound is the laboratory's choice
+T17	TERMS	TEXT_REPAIR	A1	synonyms unified
+T18	TERMS	TEXT_REPAIR	A1	late-recurrence charge retired
+T19	TERMS	TEXT_REPAIR	A9	AMPAR quantum, burst-recording medium plain forms
+T20	TERMS	TEXT_REPAIR	A9	kainate part in plain words
+T21	TERMS	LAB_ONLY		compound choice for the same-pocket tool
+T22	TERMS	TEXT_REPAIR	A9	release-reducing manipulation given an example class
+T23	TERMS	NOT_DEFECT		terms a slice laboratory knows
+T24	TERMS	TEXT_REPAIR	A9	investigated only defined
+T25	TERMS	LAB_ONLY		how early disynaptic inhibition is measured is the laboratory's protocol
+T26	TERMS	NOT_DEFECT		the Maheshwari pattern is defined in brief section 2.2, in the same file
+T27	TERMS	LAB_ONLY		the paper's criteria for putative pyramidal cells; the laboratory's own
+T28	TERMS	NOT_DEFECT		arm-level and series slice are explained in prose in section 10.3
+T29	TERMS	TEXT_REPAIR	A6	Up states defined
+T30	TERMS	TEXT_REPAIR	A7	the Jahr and Stevens equation described and the resting potential used stated
+T31	TERMS	TEXT_REPAIR	A9	named by the question replaced
+T32	TERMS	TEXT_REPAIR	R1	ticket labels explained
+T33	TERMS	TEXT_REPAIR	R3	Banke 2026, PMID 40994429 resolved from the held notes
+T34	TERMS	NOT_DEFECT		S-CTL is defined in the reading note as the pooled group; the brief reports WT and HT separately by design
+C1	CONFLICTS	TEXT_REPAIR	A1	the cross-reference pointed to a place that no longer says it
+C2	CONFLICTS	TEXT_REPAIR	A1	matching on a quantity the brief says is not measured
+C3	CONFLICTS	TEXT_REPAIR	A1	f and g against B: one axis is now B, the other g
+C4	CONFLICTS	TEXT_REPAIR	A4	0.65 or higher (E2) against 0.65 or lower (threshold mapping): different hypotheses, now said
+C5	CONFLICTS	TEXT_REPAIR	A4	three thresholds for one decision: now reading zones
+C6	CONFLICTS	TEXT_REPAIR	A2	g defined as current, slope and charge
+C7	CONFLICTS	DESIGN_GAP	G1	the printed block of the same-pocket tool is 80.5 and 89 percent, about 94 at the top of a curve (n = 3): 0.9 not shown reachable with the clinical-class compound in slices
+C8	CONFLICTS	TEXT_REPAIR	R2	the brief said the bursts occur at 1.3 mM; the held note says the recording bath is not stated
+C9	CONFLICTS	TEXT_REPAIR	A3	NMDAR antagonist in the same slice after the AMPAR arm, but budgeted as separate slices: now a last step of every AMPAR-arm slice
+C10	CONFLICTS	TEXT_REPAIR	A5	my first reading and the reader's arithmetic were both wrong: 11 is 9 bursting / 0.857 (the addendum's own E1 rule); the defect is the unstated reference
+C11	CONFLICTS	TEXT_REPAIR	A5	26 against 30: different references (9 against 11 bursting), now stated
+C12	CONFLICTS	NOT_DEFECT		checked: 13 bursting slices need 16 to cut and 16 animals, 28 at three arms; the label 13 is right (own_checks)
+C13	CONFLICTS	TEXT_REPAIR	A3	the end-of-slice NMDAR antagonist is now in every AMPAR-arm slice
+C14	CONFLICTS	TEXT_REPAIR	R11	the claim that the solution compositions appear was too broad
+C15	CONFLICTS	TEXT_REPAIR	R4	same as Q4
+C16	CONFLICTS	NOT_DEFECT		the printed 1.18 and 0.84 use the unrounded 0.406 of section 10.2; held
+C17	CONFLICTS	NOT_DEFECT		276 and 13 use the unrounded baseline events; held
+C18	CONFLICTS	DESIGN_GAP	G3	the bursting-slice tables size the silent share only; the second condition (the rate ratio) of section 2.3 and of the E2 rule is not sized
+C19	CONFLICTS	TEXT_REPAIR	R9	third column added to the stages 1 to 3 row
+C20	CONFLICTS	TEXT_REPAIR	R5	a cumulative titration needs a measured A_complete block at the end
+C21	CONFLICTS	TEXT_REPAIR	R10	the stages do not carry every GABA-block replicate
+C22	CONFLICTS	TEXT_REPAIR	R8	replicate unit of the Dong counts stated
+C23	CONFLICTS	NOT_DEFECT		the receipts file is outside the document, said in the reading note
+C24	CONFLICTS	TEXT_REPAIR	A8	same as Q33
+C25	CONFLICTS	TEXT_REPAIR	A9	blank cells explained
+C26	CONFLICTS	NOT_DEFECT		the class is named as a laboratory tool and the document says so
+C27	CONFLICTS	NOT_DEFECT		the addendum's reference to the brief of 2026-12-02 is read, in the combined file, as the current text; the foot sections say so
+C28	CONFLICTS	TEXT_REPAIR	R1	"""section 4.N"" convention stated in both documents"
+C29	CONFLICTS	TEXT_REPAIR	R5	B = 1 is the competitive antagonist's plateau, not the wild-type floor
+C30	CONFLICTS	TEXT_REPAIR	A3	same as C9
+R1	RECOMPUTE	NOT_DEFECT		held
+R2	RECOMPUTE	NOT_DEFECT		held
+R3	RECOMPUTE	NOT_DEFECT		held
+R4	RECOMPUTE	NOT_DEFECT		held
+R5	RECOMPUTE	NOT_DEFECT		held
+R6	RECOMPUTE	NOT_DEFECT		held
+R7	RECOMPUTE	NOT_DEFECT		held
+R8	RECOMPUTE	NOT_DEFECT		held
+R9	RECOMPUTE	NOT_DEFECT		held
+R10	RECOMPUTE	NOT_DEFECT		held
+R11	RECOMPUTE	NOT_DEFECT		held
+R12	RECOMPUTE	NOT_DEFECT		held
+R13	RECOMPUTE	NOT_DEFECT		held
+R14	RECOMPUTE	TEXT_REPAIR	A5	the cells for g: 15 and 6 are t-based, the normal approximation gives 12 and 3 (own_checks/g_cells_check_output.txt)
+R15	RECOMPUTE	NOT_DEFECT		held
+R16	RECOMPUTE	NOT_DEFECT		held; the reader's label complaint was its own misreading (see C12)
+R17	RECOMPUTE	TEXT_REPAIR	A7	the resting potential behind the 4 to 7 fold stated; 5.4 to 10.1 for the control resting potential, reader's recomputation
+R18	RECOMPUTE	NOT_DEFECT		held
+R19	RECOMPUTE	NOT_DEFECT		no conflict
+N1	NEEDS	LAB_ONLY		mouse line, supplier, breeding
+N2	NEEDS	LAB_ONLY		PV and SST reporter lines or staining
+N3	NEEDS	LAB_ONLY		NMDAR compounds
+N4	NEEDS	LAB_ONLY		GABA-A and GABA-B antagonists
+N5	NEEDS	LAB_ONLY		perampanel, same-pocket tool and competitive antagonist: supplier and legal status are the laboratory's
+N6	NEEDS	LAB_ONLY		release-reducing method
+N7	NEEDS	LAB_ONLY		AMPAR isolation method
+N8	NEEDS	LAB_ONLY		gramicidin perforation protocol
+N9	NEEDS	LAB_ONLY		burst platform and filter code
+N10	NEEDS	LAB_ONLY		stimulator, rig, slice thickness
+N11	NEEDS	LAB_ONLY		chambers for 35 degrees and long recordings
+N12	NEEDS	LAB_ONLY		long baselines
+N13	NEEDS	LAB_ONLY		110 to 305 minute recordings
+N14	NEEDS	LAB_ONLY		slice yield per animal
+N15	NEEDS	LAB_ONLY		whole-cell in P13 to P17 pups
+N16	NEEDS	LAB_ONLY		evoked IPSC recording
+N17	NEEDS	LAB_ONLY		the papers and their supplements: a handover-bundle item
+N18	NEEDS	LAB_ONLY		mEPSC isolation
+N19	NEEDS	LAB_ONLY		NMDAR neutrality isolation
+N20	NEEDS	LAB_ONLY		passive-property protocol
+N21	NEEDS	TEXT_REPAIR	A2	two stimulus protocols in one slice stated in the addendum section 4
+N22	NEEDS	LAB_ONLY		data format
+N23	NEEDS	LAB_ONLY		mixed-model software
+N24	NEEDS	LAB_ONLY		the pilot
+N25	NEEDS	LAB_ONLY		age to the day, sex, litter
+CL1	CLINICAL	NOT_DEFECT		disclaimer
+CL2	CLINICAL	NOT_DEFECT		in vitro durations, not an exposure of a person
+CL3	CLINICAL	NOT_DEFECT		statements of what the result would not show
+CL4	CLINICAL	NOT_DEFECT		explicit non-recommendation
+CL5	CLINICAL	NOT_DEFECT		the compound is named as a laboratory tool
+CL6	CLINICAL	NOT_DEFECT		published precedent, no recommendation
+CL7	CLINICAL	NOT_DEFECT		dose-response of the burst in the slice
+CL8	CLINICAL	NOT_DEFECT		interpretive label of a slice result
+V1	VERIFIED_BLOCK	TEXT_REPAIR	A2	one definition of g
+V2	VERIFIED_BLOCK	TEXT_REPAIR	A2	the field slope in the burst slice is primary
+V3	VERIFIED_BLOCK	TEXT_REPAIR	A2	the same slice is required, whole-cell as corroboration
+V4	VERIFIED_BLOCK	LAB_ONLY		the stability criterion and the read times: the text now requires the laboratory to pre-state them
+V5	VERIFIED_BLOCK	TEXT_REPAIR	R2	the Mg is the laboratory's measured one
+V6	VERIFIED_BLOCK	TEXT_REPAIR	A2	per-slice point estimate rule with the interval reported (default, UNCONFIRMED)
+V7	VERIFIED_BLOCK	DESIGN_GAP	G1	whether 0.9 is reached with the clinical-class compound in P13 to P17 slices at 35 degrees is unmeasured
+V8	VERIFIED_BLOCK	TEXT_REPAIR	A2	mEPSC in step defined as comparable fractional reduction in separate cells
+V9	VERIFIED_BLOCK	DESIGN_GAP	G1	g in the GABA-blocked slices: not verified anywhere; part of the same pilot
+V10	VERIFIED_BLOCK	TEXT_REPAIR	A2	a rule for evoked responses coinciding with a burst required of the laboratory
+V11	VERIFIED_BLOCK	LAB_ONLY		the slope window is the laboratory's choice
+O1	OWN	TEXT_REPAIR	A1	found by me before the delegate and by the delegate (Q1, C1)
+O2	OWN	TEXT_REPAIR	R2	found by both; the direction (the brief was wrong, the addendum right) found by me from the held note, not by the reader
+O3	OWN	TEXT_REPAIR	A5	my pre-registered reading was wrong (11 is 9 bursting converted); the reader also read it wrong; the real defect is the unstated reference
+O4	OWN	TEXT_REPAIR	A2	found by both (C6)
+O5	OWN	DESIGN_GAP	G1	found by both (V1 to V11)
+O6	OWN	TEXT_REPAIR	R1	found by both (C28)
+O7	OWN	LAB_ONLY		found by both (N5, N6, T21)
+O8	OWN	TEXT_REPAIR	R3	found by both (T33); the identifier resolved by me (PMID 40994429)
+O9	OWN	DESIGN_GAP	G1	found by me only: the held audit of the same-pocket tool gives 80.5 and 89 percent at the exposure used and about 94 at the top of a curve (n = 3), so the addendum word near-complete was wrong

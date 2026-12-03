@@ -933,3 +933,5 @@
 {"assessment": "HOST", "id": "ADV-400", "key": "cold-read-of-rna-brief-sections-13-14-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:08:23Z"}
 {"assessment": "HOST", "id": "ADV-401", "key": "outcome-to-decision-map-three-decisive-measurements-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:12:48Z"}
 {"assessment": "HOST", "id": "ADV-402", "key": "rna-brief-g1-g2-open-vector-sequence-and-second-host-precedents-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:31:23Z"}
+{"assessment": "HOST", "id": "ADV-403", "key": "slice-brief-rate-ratio-sizing-and-block-curve-pilot-options-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:36:57Z"}
+{"assessment": "HOST", "id": "ADV-404", "key": "outcome-map-v1-1-second-reader-ampar-partial-branch-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:40:31Z"}
