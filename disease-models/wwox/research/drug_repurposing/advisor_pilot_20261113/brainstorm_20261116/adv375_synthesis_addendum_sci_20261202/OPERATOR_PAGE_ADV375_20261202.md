@@ -39,3 +39,5 @@ The pilot used about 2.1 million weighted tokens, about 9 percent of ADV's provi
 ## What this page does not ask
 
 No approval is needed to continue any internal work. Contacting the authors of the 2011 enzymology paper, the authors of the mouse myelin paper, or any patch-clamp laboratory remains yours and is lower in value than items 1 to 3 (ADV-365 section 5).
+
+**Update 2026-12-03 (ADV host; the page above is kept).** Where each decisive measurement stands for a receiving laboratory: rank 1 (RNA of c.410G>A): handover-ready in stages (ADV-400), vector sequence not reachable by open routes, second neural host a realistic gate (ADV-402). Rank 2 (slice panel with the AMPAR arm): ready in part; the AMPAR arm, the native-fraction arms and the E_GABA arm cannot start until a block-curve pilot and sizing exist (ADV-399, ADV-403). Rank 3 (pup cohort): ready for breeding, video housing and the pilot, not for the first tissue harvest (ADV-395, ADV-397, ADV-398). One page that maps every outcome to the decisions it moves: `adv404_map_second_reader_sci_20261203/SUMMARY_ONE_PAGE_ADV404.md` (long map v1.1 beside it). Nothing here needs approval to continue internal work.
