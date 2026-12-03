@@ -133,7 +133,7 @@ No ledger row, card, registry line or ranking input was added, so the derived-vi
 
 ## 7. Owed, and what would settle it
 
-1. **Read the correction** (a person with browser access to the publisher page, or a later route that the session may lawfully use): then check the five rows of section 2.2 and 2.7 against it. One sentence returns the status: until then every paper number is provisional.
+1. **Read the correction.** Not requested from the operator (standing rule: no PDF or full-text requests; this result stays at abstract depth for the correction and says so). Any later route that a session may lawfully use would settle it; then check the five rows of section 2.2 and 2.7 against it. One sentence returns the status: until then every paper number is provisional.
 2. **A direct read of the version of record** (Methods: cell identification and Cre line of the Fig. 5-6 slices, age of the Pvalb/Sst/Emx1 SWD recordings, recombination checks; Supplementary Table 1 p values): then a second independent reader on the cell-class rows, per the standing rule that a decision resting on a negative takes a second reader. I did not send a verifier to the same page after the reCAPTCHA result.
 3. **Not owed:** a PAPER record or a ledger receipt for this pair, because the read is partial.
 4. **Proposed dated lines (not landed here; the owners of those rows decide):** RP-019, RP-024, RP-059: "ADV-387 2026-12-03: GRIN2D pair (PMID 40200555, correction 43077319 unread) partial read; no change to P3, P7 or the resume conditions; one optional class-selective deletion arm proposed for the slice brief; see `adv387_grin2d_pair_sci_20261203/RESULT_ADV387_SCI_20261203.md`." The ADV-373/377 brief is not edited by this window.
