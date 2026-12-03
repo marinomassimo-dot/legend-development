@@ -922,3 +922,4 @@
 {"assessment": "HOST", "id": "ADV-389", "key": "spout1-gabrg2-synthesis-vs-degradation-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T18:51:51Z"}
 {"assessment": "HOST", "id": "ADV-390", "key": "rank3-pup-cohort-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T18:57:33Z"}
 {"assessment": "HOST", "id": "ADV-391", "key": "rank1-brief-fixes-and-public-splicing-prior-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T18:57:33Z"}
+{"assessment": "HOST", "id": "ADV-392", "key": "myrf-olig1cre-full-read-and-cre-specificity-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:11:11Z"}
