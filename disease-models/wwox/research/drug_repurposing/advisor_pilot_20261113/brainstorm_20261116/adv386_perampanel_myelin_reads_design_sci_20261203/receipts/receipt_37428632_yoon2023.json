@@ -1,0 +1,38 @@
+{
+  "analysis_at": "2026-12-03T18:50:00Z",
+  "analysis_time_precision": "date_only",
+  "coverage": {
+    "abstract": "read",
+    "discussion": "not_read",
+    "figures": "not_read",
+    "introduction": "not_read",
+    "limitations": "not_read",
+    "methods": "read",
+    "references": "not_read",
+    "results": "read",
+    "supplementary": "not_read",
+    "tables": "not_read"
+  },
+  "evidence_basis": [
+    "Results section 'Perampanel normalizes neuronal network activity and improves survival' and Methods 'Drug treatment' read as text; the whole Europe PMC XML was searched with the strings myelin, oligodendro, OPC, Olig2, MBP, Pdgfra and returned hits only in the abstract and one introduction sentence about unmyelinated axons (2026-12-03). Figure images and the supplement were not viewed.",
+    "verbatim_locator | proposition: the perampanel arm used slices for activity and live mice for survival, starting at P21, not before | Results, perampanel section | \"we injected ANK2-/-:Emx1-Cre and ANK2fl/fl mice with either the vehicle or perampanel for 40 days daily, starting at P21\"",
+    "verbatim_locator | proposition: a second anticonvulsant in the same model did not change mortality | Results, perampanel section | \"treatment with valproic acid, another anti-epileptic drug acting through increasing neuronal concentration of GABA, did not affect the mortality of ANK2-/-:Emx1-Cre mice\"",
+    "Negative with date, corpus and strings: no oligodendrocyte-lineage or myelin readout in the body of PMID 37428632 under the strings above (2026-12-03, Europe PMC fullTextXML of PMC10566302)."
+  ],
+  "evidence_depth": "partial_fulltext_read",
+  "outputs": [
+    "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv386_perampanel_myelin_reads_design_sci_20261203/RESULT_ADV386_SCI_20261203.md"
+  ],
+  "prior_receipt": null,
+  "record_kind": "contemporaneous_receipt",
+  "reread_reason": "first_read",
+  "source_fingerprint": null,
+  "source_kind": "fulltext_remote",
+  "source_locator": "PMC10566302 Europe PMC fullTextXML fetched 2026-12-03; bytes not saved in git (job temp folder only)",
+  "study_id": {
+    "doi": "10.1016/j.celrep.2023.112784",
+    "pmid": "37428632"
+  },
+  "workflow": "ADV-386 body read for the perampanel myelin evidence map, actor orchestrator. Prepared as a JSON file for the integrator; the ledger was not written by the preparing actor.",
+  "event_id": "FTR-20261203-37428632-86"
+}
