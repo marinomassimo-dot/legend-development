@@ -709,6 +709,23 @@ This is the SCI_CODEX work queue for the operator's continuous mandate of 23 Nov
 
 **Creatine monohydrate parked.** The transcript screen did not meet its two-model criterion. The healthy-child trial measured water-referenced total creatine. In a separate older SSRI-treated population, an apparent +9.76-point increase versus placebo in resting PCr/total phosphate in the highest arm became −0.10 points with β-NTP as the reference. Direct absolute WWOX metabolite and recovery measurements would reopen the question. The independent review found a negative Gamt contrast under every single-class omission; the estimated share attributable to class weights depends on the weighting scheme. [Dossier](creatine/README.md) · [Pediatric evidence and controls](creatine/mrs.md)
 
+## Research priorities by question
+
+This editorial shortlist puts the next WWOX research decisions in order, drawing on the comparisons below. Lead with comparisons that can resolve a specific mechanism or change the next experiment. Update the list when new evidence changes that choice. The compound is a probe or comparator for the question, and its individual dossier supplies the evidence and limitations.
+
+| Compound ID | Research question | What the comparison could resolve |
+|---|---|---|
+| radiprodil | What sustains recurrent discharges? | At comparable NMDA charge reduction, test whether the part of the current sensitive to radiprodil contributes to late recurrence. Measure the native response to the probe before interpreting a null result. |
+| clemastine | Is slower signaling linked to first-sheath formation? | Distinguish changes in propagation along the tract from a fixed latency offset. Check whether first-sheath formation and conduction change together. |
+| bexarotene | Does cholesterol reach the cells making myelin? | Follow labeled sterol from donor to recipient and check whether transfer supports functional first sheaths. Gene expression alone leaves this question open. |
+| baricitinib | Can inflammation be reduced while preserving signals needed for myelination? | Compare broad JAK inhibition with a more specific reference. Measure the inflammatory response alongside first sheaths and conduction. |
+| tideglusib | Which way does GSK3 activity need to move? | Establish the direction of native GSK3 activity before comparing inhibitors. That determines whether inhibition is a coherent approach in the relevant WWOX model. |
+| ganaxolone | Does tonic GABA current restrain firing? | Measure the native reversal potential relative to spike threshold and measure tonic current in the same cells. This helps distinguish a useful inhibitory comparison from a response whose direction remains uncertain. |
+| perampanel | Do AMPA and kainate effects point the same way? | Compare glutamate release and postsynaptic currents at similar burst suppression. The result can separate a postsynaptic effect from changes in presynaptic release. |
+| ethosuximide | Does CaV3 engagement change spontaneous firing? | Check whether the effect seen in an acute provoked-seizure model extends to spontaneous initiation, spread or sustained firing. |
+| ketamine | Does NMDA block also weaken inhibitory output? | Match NMDA charge across probes, then look separately at inhibitory release and recurrent activity. This can distinguish general block from a circuit effect that depends on the probe. |
+| pyrroloquinoline_quinone | Does energy reserve improve after the challenge? | Separate lasting ATP-linked recovery from a short-lived reduction in NMDA activity. Match workload and check whether recovery persists after washout. |
+
 ## Comparisons by research question
 
 The comparison summaries below link the existing dossiers to the public investigations. Each row states why the comparison is informative, where the evidence stops and what could change the decision. The pathway view presents distinct research uses. Follow-up changes go in these rows or in the existing checkpoint when a new result changes the evidence or next question.

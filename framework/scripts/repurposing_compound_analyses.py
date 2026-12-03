@@ -15,7 +15,7 @@ RETAINED_COMPARISON = re.compile(r"\bretain(?:ed)?\s+(?:as|for)\s+[^.!?]{0,65}\b
 # The checkpoint writes the base form too ("Park for pediatric WWOX trial priority").
 PARKED_OR_DEFERRED = re.compile(r"\b(?:park(?:ed|ing)?|defer(?:red|ring)?)\b", re.I)
 GROUPS = (
-    ("Priority follow-up", "priority"),
+    ("Flagged for follow-up in dossiers", "priority"),
     ("Targeted comparison", "comparison"),
     ("Lower-priority follow-up", "lower"),
     ("In progress", "active"),
@@ -204,6 +204,33 @@ def load_cards(dr: Path, public_compounds=()) -> dict:
     return cards
 
 
+def render_research_priorities(dr: Path, cards: dict) -> str:
+    register = read_register(dr, "continuous_compounds/README.md")
+    _, _, priorities = register.partition("\n## Research priorities by question\n")
+    priorities, _, _ = priorities.partition("\n## ")
+    entries = {}
+    for slug, question, decision in table(priorities):
+        card = cards.get(slug)
+        if not card or not all(card.get(field) for field in ("why", "limit", "next_step", "links")):
+            continue
+        if not question or not decision or slug in entries:
+            continue
+        name = escape(card["name"])
+        entries[slug] = (
+            '<li class="ca-priority-question">'
+            f'<h4>{escape(text(question))}</h4>'
+            f'<p>{escape(text(decision))}</p>'
+            f'<a href="#analysis-{slug}">{name} analysis</a></li>'
+        )
+    if not entries:
+        return ""
+    return ('<div class="ca-pathways" id="ca-priority" role="region" aria-labelledby="ca-pathways-title">'
+            '<h3 id="ca-pathways-title">Priority follow-up</h3>'
+            '<p>WWOX research priorities ordered by what the next comparison could resolve. '
+            'Open each analysis for the evidence and limits.</p>'
+            f'<ol class="ca-pathway-grid">{"".join(entries.values())}</ol></div>')
+
+
 def render(dr: Path, pdf_reports: set[str], cards: dict | None = None) -> str:
     cards = load_cards(dr) if cards is None else cards
     if not cards:
@@ -220,23 +247,14 @@ def render(dr: Path, pdf_reports: set[str], cards: dict | None = None) -> str:
         if group == "deferred":
             sections.append(f'<details class="ca-section ca-archive" id="ca-{group}"><summary>{label} <span>{len(rows)}</span></summary>{grid}</details>')
         else:
-            sections.append(f'<div class="ca-section" id="ca-{group}">{heading}{grid}</div>')
-    strands = {}
-    for slug, card in cards.items():
-        if card.get("why"):
-            strands.setdefault(card["strand"], []).append((slug, card))
-    choices = []
-    for strand, entries in strands.items():
-        items = "".join(f'<li><a href="#analysis-{slug}">{escape(card["name"])}</a>'
-                        f'<span>{escape(card["role"])}</span></li>' for slug, card in entries)
-        choices.append(f'<div><h4>{escape(strand)}</h4><ul>{items}</ul></div>')
-    research = (f'<div class="ca-pathways" role="region" aria-labelledby="ca-pathways-title"><h3 id="ca-pathways-title">'
-                f'Where to look next</h3><div class="ca-pathway-grid">{"".join(choices)}</div></div>') if choices else ""
+            section_id = "ca-dossier-priority" if group == "priority" else f"ca-{group}"
+            sections.append(f'<div class="ca-section" id="{section_id}">{heading}{grid}</div>')
     return (f'<section id="compound-analyses" class="compound-analyses" aria-labelledby="ca-title"><header class="ca-hero">'
             f'<h2 id="ca-title">Compound Analyses</h2><p>Find the evidence, the biggest uncertainty and the next useful comparison for each WWOX research lead.</p>'
             f'<div class="ca-metrics"><span>{len(cards)} compounds</span><a href="#ca-browse">Browse all analyses</a></div></header>'
-            + research +
-            '<p class="ca-method" id="ca-browse">The order reflects documented research priorities. Names within each group are alphabetical. Research use only. Not medical advice.</p>'
+            + render_research_priorities(dr, cards) +
+            '<h3 class="ca-browse-title" id="ca-browse">All compound analyses</h3>'
+            '<p class="ca-method">Groups reflect the individual dossier records. Names within each group are alphabetical. Research use only. Not medical advice.</p>'
             '<div class="ca-search" hidden><label for="ca-query">Find a compound</label>'
             '<input id="ca-query" type="search" placeholder="Search by name or mechanism"><span role="status"></span></div>'
             + "".join(sections) + "</section>")

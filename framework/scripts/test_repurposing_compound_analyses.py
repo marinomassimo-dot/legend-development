@@ -19,8 +19,14 @@ class CompoundAnalyses(unittest.TestCase):
                     "**Older parked.** [Second analysis](older/followup.md)\n"
                     "**Comparator parked for a trial.** Retained as a mechanistic probe. [Read](comparator/README.md)\n"
                     "**Counterexample parked.** [Outside](../../private/README.md)\n"
+                    "\n## Research priorities by question\n"
+                    "| comparator | Which cell type responds? | A response could change the next comparison. |\n"
+                    "| lead | Which mechanism explains recurrence? | Compare matched conditions. |\n"
+                    "| new | An unsupported question | Check the target. |\n"
+                    "| comparator | A duplicate question | Ignore the repeated row. |\n"
                     "\n## Comparisons by research question\n"
                     "| lead | Lead | Circuit | INV-05 | A functional probe | Source observation. | Unknown transfer. | Compare matched conditions. | [Read](../lead_20261123/README.md) |\n"
+                    "| comparator | Comparator | Glia | INV-06 | Mechanistic probe | Cell-specific response. | Unknown model transfer. | Check cell-specific engagement. | [Read](comparator/README.md) |\n"
                 ),
                 "cycle_20261123/README.md": (
                     "| Lead | Highest priority for a specific comparison. | [Evidence](../lead_20261123/README.md) |\n"
@@ -52,13 +58,18 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertIn('href="reports/lead.pdf"', html)
         self.assertIn('href="reports/a-new-public-compound.pdf"', html)
         self.assertIn('href="#INV-05">Related investigation', html)
-        self.assertIn("Where to look next", html)
+        priority = html.split('id="ca-priority"', 1)[1].split('id="ca-browse"', 1)[0]
+        self.assertIn("Priority follow-up", priority)
+        self.assertLess(priority.index('href="#analysis-comparator"'), priority.index('href="#analysis-lead"'))
+        self.assertEqual(priority.count('href="#analysis-comparator"'), 1)
+        self.assertNotIn("An unsupported question", priority)
+        self.assertEqual(html.count('id="analysis-comparator"'), 1)
         self.assertIn("Unknown transfer.", html)
         self.assertIn("Compare matched conditions.", html)
         self.assertIn("Check target engagement.", html)
         self.assertNotIn("An unpublished compound", html)
         self.assertEqual(cards["a_new_public_compound"]["group"], "pending")
-        self.assertLess(html.index('id="ca-priority"'), html.index('id="ca-deferred"'))
+        self.assertLess(html.index('id="ca-priority"'), html.index('id="ca-dossier-priority"'))
         self.assertNotIn("private/README", html)
         self.assertIn("An independent review.", html)
         self.assertNotIn("Codex", html)
