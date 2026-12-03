@@ -915,3 +915,4 @@
 {"assessment": "HOST", "id": "ADV-382", "key": "perampanel-slice-burst-ampa-arm-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T18:22:01Z"}
 {"assessment": "HOST", "id": "ADV-383", "key": "perampanel-myelin-opc-ampa-evidence-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T18:22:01Z"}
 {"assessment": "HOST", "id": "ADV-384", "key": "perampanel-clinical-safety-interaction-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T18:22:01Z"}
+{"assessment": "HOST", "id": "ADV-385", "key": "perampanel-open-items-clobazam-label-and-q5-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T18:44:44Z"}
