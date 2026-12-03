@@ -21,3 +21,11 @@ Hypothesis level. Not medical advice. Variant class WWOX c.410G>A (p.Gly137Glu);
 6. Weak-acceptor stratum fraction not lower than strong (when both have n at least 5): 0.65.
 7. Whatever the numbers, the ADV-381 rank-1 categories shift by no more than 0.05 on any one category (a prior from a different-design screen of alternative exons is weak evidence for a minigene of a constitutive-looking exon): 0.75. The "normal only" category is the one expected to move upward if S1 is informative and low.
 8. Blind recompute by the delegate reproduces k and n of S1 exactly: 0.80 (a rule on a table is mechanical; the likely failure is a coordinate or strand convention, not arithmetic).
+
+## Addendum A1 (written after the route logs and the file headers, before any S1/S2 value was computed)
+- Route facts seen before this addendum: GEO GSE113163 supplementary directory is open (raw per-variant PSI tables per replicate, 1.6 MB archive); the code deposit scottiadamson/Vex-seq (MIT) holds `processed_files/delta_PSI_values.tsv` (columns delta_PSI, delta_psi_K, delta_psi_H, in percentage points of PSI) and `preprocess_data/68_97_final_sequences_fixed.tsv` (exon coordinates, strand, reporter sequence). I saw the first three rows of the delta table (values between -3.7 and 3.4 points; none at an exon boundary) and the headers; no S1/S2 value.
+- "Absolute change of at least 0.10 in percent-spliced-in units" is read as **10 percentage points** of PSI (the table is in percent); sensitivity cut 20 points.
+- Primary call column: `delta_PSI` (the mean of the K562 and HepG2 deltas, as the table defines it); K562 alone and HepG2 alone are reported as sensitivity.
+- The dataset gives no aberrant call, so the pre-declared cut applies.
+- The BDGP/NNSplice acceptor score of the rule is not in any table and no installs are allowed: the weak/strong strata of S2 are computed only if S2 reaches n of 5, and then by the MaxEnt 3' value in `splice_site_max_ent.tsv` (a different scorer; the 0.90 cut is not transferable and is replaced by a median split, stated then). If S2 is below 5 this is moot.
+- Coordinate conventions are verified on the reporter sequences (AG before the first exonic base, GT after the last) before use.
