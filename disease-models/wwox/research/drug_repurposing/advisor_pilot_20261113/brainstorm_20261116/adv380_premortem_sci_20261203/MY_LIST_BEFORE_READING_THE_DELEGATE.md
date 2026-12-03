@@ -1,0 +1,58 @@
+# ADV-380: my own pre-mortem list, written after reading the three briefs and before opening the delegate output (SCI, 2026-12-03)
+
+Hypothesis level. Not medical advice. Guard status is against the supplied text: RNA brief = `adv369_rna_readout_brief_sci_20261202/COLLABORATOR_BRIEF_WWOX_c410GA_RNA_READOUT.md` (after the ADV-374 text repairs); slice brief = `adv373_slice_panel_brief_sci_20261202/COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md` (same); pup text = `experiment_brief_presidio013_sci_20261116/current_text_adv143_it_20261121/PUP_BRIEF_CURRENT_IT_20261121.md` (the text that governs). Section numbers are those of the files.
+
+**Finding that frames everything for measurement 3.** No brief exists for the ADV-365 rank-3 measurement (pre-seizure pup cohort, per-animal panel). The held pup text is a provoked-seizure drug design; it carries add-ons that touch the cohort (deletion completeness d, glucose e, calcium/weight/milk-spot e2 at P7/9/11/14, sex and litter h, optional video-EEG a) and an optional development cohort, but not the per-animal phospho-kinase panel, the sterol panel or the oligodendrocyte stage ratio. Most unguarded items below for measurement 3 are therefore "no design yet", not "design flaw".
+
+## Measurement 1 (RNA, c.410G>A)
+
+| # | Reason (mechanism) | Guard | Cheapest addition |
+|---|---|---|---|
+| M1-1 | Tissue- or cell-type-specific splicing: HEK-type host reads normal, brain would not (or the reverse) | PARTLY: section 8 asks for a second host of a different lineage "chosen by the laboratory"; section 3 row 1 says it does not show other cell types | name a neuron-derived host as one of the two (laboratory chooses the cell, but the brief should state the criterion: a neuronal or neural-progenitor line), no new experiment |
+| M1-2 | Positive controls cannot establish that the minigene can see an acceptor-side or first-exonic-base lesion: c.516+1G>A is a donor-side control from another system; c.410-2A>G is "never measured", so its outcome is part of the result, not an expectation | PARTLY (section 5) | add one published first-exonic-base variant with a known aberrant RNA from the ADV-368 calibration set (a control with a measured outcome in the same class), and one with a known normal outcome; both cost one construct each |
+| M1-3 | Partial outcome has no decision threshold: section 3 says "report the ratio" but gives no ratio at which the allele is called aberrant | NOT GUARDED | write the rule before the run (for example a ratio against the wild-type construct in the same experiment, with the preparation count) |
+| M1-4 | NMD hides the product in the endogenous arm; the minigene cannot test it | GUARDED for the limit (sections 4, 8); the endogenous arm itself is UNCONFIRMED (no edited line) | none needed: the brief already states the minigene reads splicing, not fate |
+| M1-5 | Minigene truncation of introns removes enhancers; wild-type construct may itself skip | GUARDED (section 8, M1 against M2, wild-type beside every variant, section 3 last row) | none |
+| M1-6 | Normal RNA read as "folded protein exists" | GUARDED (section 3 right column, section 8 "report RNA only") | none |
+| M1-7 | Design gap G1: vector-anchored primers and minigene product sizes not given; amplicon sizes in the table are endogenous only | KNOWN OPEN POINT (section 2 scope note; ADV-374 gap G1) | read the vector map and compute (a computation, no laboratory) |
+| M1-8 | PCR bias to the shorter product, 2-nt cryptic product co-migrating | GUARDED (section 8) | none |
+
+My top three, ranked: M1-2, M1-1, M1-3 (all three change whether a "normal" or an "aberrant" result may be believed). Compared with my fixed predictions: 1a (NMD hides the product) is guarded (M1-4); 1b (cell type) is M1-1; 1c (readout-premise, partial threshold) is M1-3 plus M1-6.
+
+## Measurement 2 (slice panel)
+
+| # | Reason | Guard | Cheapest addition |
+|---|---|---|---|
+| M2-1 | Recombination or deletion completeness varies by animal and slice; a "knockout" slice that is partly recombined bursts less and has a different native fraction | NOT GUARDED in the slice brief (genotype and Cre status are recorded, section 2.4; no per-animal or per-slice check that the gene is lost). The pup text has it as add-on (d), "deletion completeness per animal" | one per-animal protein or per-slice stain, recorded with the animal table |
+| M2-2 | Animal and slice state: the null-class animals are small, hypoglycaemic at P14 in the germline line (pup text add-on e), and may have had seizures shortly before cutting; slice excitability reflects that state | NOT GUARDED (slice brief has slice health, pitfall 5, but not donor-animal state) | record body weight, litter, and the interval since the last observed event at cutting; blood glucose if the laboratory can |
+| M2-3 | No blinding to genotype or arm and no randomisation of slices to arms; per-slice binary outcomes with exclusion rules chosen by the laboratory are easy to bias | NOT GUARDED (no mention of blinding or randomisation in the slice brief; the pup text has blinding) | one sentence of rule: scorer blind to arm, arm assigned to slices by a pre-written order, exclusion limits written before the first animal |
+| M2-4 | Ifenprodil-site NAMs have a ceiling on GluN2A/GluN2B triheteromers; a low NAM-sensitive fraction can reflect triheteromers, not low GluN2B content, and a GluN2A inhibitor's potency depends on co-agonist level | PARTLY (the arm table says "where the compound's ceiling allows; the maximum reached is itself a result"; triheteromers and co-agonist dependence are not named; the held 2026-11-09 package `nmda_composition_discrim_20261109/` has them) | name the issue in section 4 and require a recombinant or wild-type-slice positive control of the same compound batch |
+| M2-5 | Evoked synaptic NMDAR fraction is not the burst pool | GUARDED (pitfall 3; the held 2026-11-09 package names the same limit and a measurement at the burst) | none |
+| M2-6 | Underpowered: slices per animal is binding (1.75 printed); the baseline rates differ 2.7-fold; the bar type of the printed remainder changes the slices fivefold; within-animal correlation unprinted | GUARDED (section 5, and said to be a lower bound) | pilot first: the brief already says so |
+| M2-7 | Line transfer (neuron-targeted to germline; Synapsin-Cre to the human genotype class) and age (a P13 to P17 window at which the line is late-stage) | GUARDED (section 6 and pitfall 10) | none |
+| M2-8 | Native fraction measured in which genotype: the arm table does not say whether the native-fraction arm is in knockout, wild type or both; Mierau and Dong references are wild type; a genotype difference in the fraction is the claim of pattern B and C | NOT GUARDED (ambiguous) | one sentence: native fractions in both genotypes, same session |
+| M2-9 | Zero-Mg versus physiological Mg; Mg-free bath bursts not seizure | GUARDED (pitfall 1) | none |
+| M2-10 | Compensation under chronic deletion: GABA changes, subunit changes secondary to activity | PARTLY (GABA-block arm, E_GABA arm; no readout of subunit expression) | optional: subunit transcript or protein per animal beside the slice |
+
+Top three, ranked: M2-1, M2-4 (with M2-8), M2-2. Compared with my fixed predictions: 2a (wrong line/age) is guarded (M2-7) but recombination completeness (M2-1) is the unguarded half; 2b (power) is guarded (M2-6); 2c (readout-premise) is split into M2-4 (triheteromers), guarded M2-5 and M2-9.
+
+## Measurement 3 (pre-seizure pup cohort)
+
+| # | Reason | Guard | Cheapest addition |
+|---|---|---|---|
+| M3-1 | No document: the per-animal panel (phospho-kinase set, phospho-STAT, sterol, stage ratio) has no protocol, ages, regions, group sizes or stop rule | NOT GUARDED (no brief) | write the brief (a design task, no laboratory); see "decision" below |
+| M3-2 | The window is not pre-seizure: onset unbounded below P14 in the germline null; the pup text's own add-on (a) leaves subset, age and electrode plan open (OPEN-GAP Q60) | PARTLY | choose the line with a stated onset, or take EEG from P7 on every animal in the cohort rather than a subset |
+| M3-3 | Phospho-readouts depend on handling: time to freezing, anaesthesia, time of day, feeding state; pups of different sizes freeze at different speeds | NOT GUARDED | fixed, written sacrifice-to-freeze interval; sacrifice order balanced across genotype and litter; a phospho-stable control protein in the same blot |
+| M3-4 | Litter is the true replicate: about 7 pups per litter, knockout frequency about 0.4 to 0.5 per litter, so the number of litters binds; per-animal tests inflate n | PARTLY (pup text Animals: litter recorded; allocation open gaps Q46, Q48) | state litter as a random effect and compute litters needed from a pilot |
+| M3-5 | Nutrition and glucose confound genotype: milk intake, weight and glucose differ in the null; kinase phospho-state and sterol markers respond to feeding | PARTLY (add-ons e and e2 measure glucose, weight, milk-spot; but as optional measures, not as covariates of the panel) | make weight, glucose and milk-spot required covariates of the same animals |
+| M3-6 | Whole-region panel is dominated by neurons; oligodendrocyte-lineage signals are diluted at P7 to P8 (sterol fall already shown to be composition-confounded in the held RNA contrasts) | NOT GUARDED | add a lineage normaliser per animal (the panel names a neuron-count normaliser; add an oligodendrocyte-lineage one) and, if feasible, a cell-type-resolved readout in a subset |
+| M3-7 | Phospho-state is not activity (GSK-3 Ser9, Tyr216): a null phospho result says nothing about activity; the S9-independent substrate has no validated choice | NOT GUARDED in the pup text; the panel's description names the substrate without a choice | choose and validate the substrate readout in wild-type tissue before the cohort |
+| M3-8 | Deletion completeness in a germline null is trivial but the neuron-targeted line has partial recombination | PARTLY (add-on d; open gap Q56) | per-animal protein check |
+
+Top three, ranked: M3-1, M3-3, M3-6 (with M3-7). Compared with my fixed predictions: 3a is M3-2; 3b is M3-3 and M3-5; 3c is M3-6 and M3-7; M3-1 (no brief) I had not predicted.
+
+## Cheaper or earlier discriminators (my list)
+
+- M1: nothing replaces the RNA read (ADV-368). Searched 2026-12-03, PubMed, `WWOX splice variants exon`: 3 hits, all already held in the splice census (PMIDs 38407561, 30853297 and the ovarian-tumour paper 15870886 on a variant lacking exons 6 to 8); none on c.410G>A. Not found after: that query, PubMed, 2026-12-03. Untried and cheap: the submitter text of the ClinVar record of this variant; a public exon-inclusion table across tissues (computation or public data) for the natural inclusion level of exon 5.
+- M2: the composition part of the premise has a held public-literature package (`nmda_composition_discrim_20261109/`: ceilings on triheteromers, evoked versus burst pool) and Mierau 2016 (PMID 26185009; visual cortex L4 to L2/3, PV against pyramidal, three ages: P15, P30, P45; the NMDAR subunit switch is slower in PV than in pyramidal cells; held with a receipt). That already says a cell-type difference in the switch is expected in wild type at P15, which moves the prior for pattern C and is a cheaper input than a slice; it is visual cortex and not the platform's region.
+- M3: before breeding, search the held record for any recording below P14 in the germline null (the pup text states none exists); this was my prediction, and the pup text states it as held (section Ages, "no EEG before P14 exists in the sources read"), so the cheap step is already done and the answer is "none".
