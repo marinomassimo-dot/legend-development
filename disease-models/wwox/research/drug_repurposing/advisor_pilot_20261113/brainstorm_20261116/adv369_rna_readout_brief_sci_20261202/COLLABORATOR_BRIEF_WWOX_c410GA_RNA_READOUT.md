@@ -133,4 +133,107 @@ Sequences: Ensembl REST, transcript ENST00000566780 (plus strand, GRCh38), exons
 ## 12. Dated lines (history kept; the body above is the current text)
 
 - 2026-12-02 (ADV-374, cold read by a fresh delegate given only this document; classification in `adv374_cold_read_sci_20261202/CLASSIFICATION.tsv`). Text repairs only, no scientific content changed: (a) reading note added before section 0 (NMD, M1 and M2, "held", internal labels, SpliceAI and NNSplice, `avHet`, which parts are required and which optional); (b) section 1 heading: states that the table shows exons 3 to 8; (c) section 2, intron-4 row: the eight cryptic AGs listed by insertion length (66, 82, 100, 145, 185, 188, 195, 227 nt; only 66 and 195 keep the frame); old text named only "66-nt and 195-nt" and read as if 195 nt were the far end of the range, which is 227 nt (455 in pair A); (d) section 2, new scope paragraph: the sizes are for the endogenous transcript, minigene sizes need the vector map; (e) section 3: "216-226 range" replaced by 226 (the 216 was the value of the nominal pre-sequence layout, pair A 218 minus 2, not of the real primers: a stale number); (f) section 4, "Minimum" sentence: names a pair that spans exon 5 with one vector primer for the minigene arm and keeps pair A for the endogenous arm; options 3 to 5 marked optional; (g) section 5, row label "same acceptor" replaced by "loss of the acceptor of exon 5 itself"; (h) section 8: "named in advance" replaced by "chosen by the laboratory and written down before the run"; "point-nonsense-like target" replaced by a plain phrase; (i) section 9 marked optional, CMA expanded, "held panel" replaced. Not repaired because it needs a measurement or a decision, not text: the vector-anchored primers and minigene product sizes (design gap G1 of the ADV-374 result file). Everything else the delegate raised is a laboratory choice (reagents, vendors, cell lines, cycle numbers) or not a defect.
+- 2026-12-03 (ADV-376): section 13 added (vector-anchored primers, product sizes of the minigene arm, M2 replaced by M2' with intron 3 and intron 6 flanks, the 2-nt readout). Earlier text is kept; section 13 is current for the minigene arm.
 
+## 13. Vector-anchored readout of the minigene arm (ADV-376, 2026-12-03; closes design gap G1 of the ADV-374 cold read; where this section and an earlier section disagree about the minigene arm, this section is current: the scope paragraph under section 2, the M2 row and the "Minimum" sentence of section 4, the endogenous-co-amplification row of section 8 and the last limit of section 11)
+
+Numbers below come from `receipts/minigene_sizes.py` and `receipts/insert_primers.py` (folder `adv376_rna_minigene_primers_sci_20261203`, stdlib, run with `python3 -I`) and were recomputed blind by an independent reader from the sequences and rules only (all product sizes and the AG lists reproduced; `delegate_blind/`).
+
+### 13.1 What was read about the vector, and what was not
+
+- Public catalogue page of Addgene plasmid 32485 "pSpliceExpress" (page and its three public map images read 2026-12-03): a Gateway destination vector, 6,920 bp on the full map, with attP1, attP2, ccdB, chloramphenicol-resistance and ampicillin-resistance features. **The map does not annotate the two vector exons.** The full-sequence and partial-sequence files need a login; they were **not downloaded**, so the vector nucleotide sequence has not been read. Whoever orders the plasmid should read that file and check the assumption stated below.
+- The vector paper (Kishore S, Khanna A, Stamm S, Gene 2008; PMID 18930792; PMC2821805; DOI 10.1016/j.gene.2008.09.021): the vector is a Gateway cassette (ccdB and chloramphenicol resistance) placed in the intron between two constitutively spliced rat insulin exons of the Exontrap backbone; the insert is made by PCR with 5' tails (four G, the 25-nt attB1 site on the forward primer or attB2 on the reverse primer, then 18 to 25 nt of insert-specific sequence) and recombined by BP reaction; fragments up to about 4,000 nt recombine efficiently; RT-PCR is done across the two insulin exons. A 2021 review of the vector pair (PMID 34068052; PMC8152502; DOI 10.3390/ijms22105154) names them as exons 2 and 3 of rat insulin 2.
+- A published RT-PCR primer pair in the vector exons, used in 293T cells (Payer LM et al., Nucleic Acids Res 2019; PMID 30418605; PMC6326789; DOI 10.1093/nar/gky1086; methods, "primers binding within the rat insulin exons"): V1 below. Another user paper (KRAS exon reporters, PMC11974705) says its vector primers are in a supplementary table that was not reachable; not used.
+- **Assumption, stated once:** the two vector exons are intact copies of rat Ins2 exons 2 (201 nt) and 3 (202 nt) from the primer sites to their joint (Ensembl transcript ENSRNOT00000027656, GRCr8; both V1 primers match it exactly and each exactly once). If the vector exons are trimmed or edited, every size below shifts by the same constant V; the tables are written as V plus the insert-exon nt for that reason.
+
+### 13.2 Cloning route (hypothesis-level design; nothing ordered)
+
+BP recombination as in the paper. Gene-specific parts (the first and last 24 nt of each insert, Tm 51 to 64 C, not balanced: the laboratory may lengthen them) and the full tailed primers are in `receipts/insert_primers.txt`; attB1 (forward tail) `ACAAGTTTGTACAAAAAAGCAGGCT`, attB2 (reverse tail, primer orientation) `ACCACTTTGTACAAGAAAGCTGGGT`, each preceded by GGGG (public Gateway site sequences, checked in two independent public sources; the paper's own Table 1 was not in the text read). The plus strand of the insert is read from the vector exon 2 into the vector exon 3 (attB1 on the forward primer, as in the paper); confirm the orientation on the vector file, and by Sanger across the insert junctions of the clone. The variant, the series and the controls are made by mutagenesis of the insert before recombination (method: the laboratory's). The recombination sites then lie in the vector intron next to the insert, 150 to 250 nt from the outer splice signals of this design (the paper's equivalence test used inserts whose sites lay more than 500 nt away; no claim is made here that shorter spacing is neutral, and the wild-type construct beside every variant is the check).
+
+### 13.3 A second design gap found while reading the vector (G1b): M2 as written has no acceptor for exon 4 and no donor for exon 6
+
+In the reporter the insert sits between the vector's own exon donor and acceptor, so an insert exon is spliced only if it carries its own acceptor (upstream) and donor (downstream). M2 of section 4 starts at the first base of exon 4 (`CCATATAAATAAAAGAACCA`, with no intron-3 acceptor in front of it) and ends at the last base of exon 6 (`GCATTCAAGGCCAAGAATGT`, with no intron-6 donor behind it). Exons 4 and 6 are therefore not testable as spliced exons in M2 as written, and the "exons 4+5+6" normal product is not a prediction for it. Repair: **M2'** = last 250 nt of intron 3 (GRCh38 chr16:78,114,726-78,114,975) + M2 + first 150 nt of intron 6 (78,386,949-78,387,098); insert 1,575 nt. M1 (exon 5 alone, 607 nt) already carries 250 nt of intron 4 before and 250 nt of intron 5 after exon 5 and is unchanged. The exon 8 backbone control carries 250 nt of intron 7 and 250 nt of intron 8 (765 nt) and is unchanged. Every earlier use of "M2" in this brief should be read as M2'. Not verified by experiment: that the added flanks are sufficient for exons 4 and 6 to be recognised; the wild-type M2' must show the normal product (a failed wild type invalidates the run, section 5).
+
+### 13.4 Vector-anchored primer pairs (neither can amplify the host's WWOX transcript)
+
+Both primers of a pair lie in the vector exons, one in each, so the product of any construct is V + the insert-exon nt spliced between them; no primer lies in WWOX. Positions are in the cDNA of rat Ins2 (ENSRNOT00000027656); sites are unique in it.
+
+| Pair | Forward (exon 2) | Reverse (exon 3, as ordered) | Tm F / R | V (insulin exons joined, no insert exon) | Status |
+|---|---|---|---|---|---|
+| V1 | `CAGCACCTTTGTGGTTCTCA` (cDNA 139-158, 86 nt before the joint) | `AGAGCAGATGCTGGTGCAG` (342-360, 97 nt after the joint) | 54.7 / 56.6 C | **222 nt** | published pair (above); used in 293T cells |
+| V2 | `GCGTGGATTCTTCTACACACCCAT` (192-215, 29 nt before) | `TGCCAAGGTCTGAAGGTCACCT` (279-300, 34 nt after) | 58.9 / 59.6 C | **109 nt** | designed here; not published, not tested; chosen to give a short amplicon near the joint |
+
+Specificity (ungapped scan, both strands, 30 Ensembl human WWOX transcript cDNAs and 6 human INS transcript cDNAs, 2026-12-03; minimum mismatches of the full primer over every placement): WWOX 6 / 5 (V1 F / R) and 9 / 7 (V2 F / R); INS 5 / 2 (V1 F / R) and 4 / 6 (V2 F / R). The V1 reverse primer lies within 2 mismatches of human insulin (9 exact bases at its 3' end), so a host that expresses insulin could give a product; the host's insulin expression was not checked. Controls that settle it: RT-PCR of mock-transfected cells (expected no product) and a no-reverse-transcriptase reaction of every sample. No genome-wide or transcriptome-wide specificity search was run; the laboratory runs its own.
+
+### 13.5 Expected RT-PCR products of the reporter arm (nt of spliced cDNA, from one primer 5' end to the other primer 5' end)
+
+M1 (exon 5 alone; the normal product carries 107 insert-exon nt):
+
+| Outcome | V1 (published) | V2 (short) |
+|---|---|---|
+| normal | 329 | 216 |
+| exon 5 skipped (all 107 nt) | 222 | 109 |
+| cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG] | 327 | 214 |
+| cryptic acceptor c.427 (AG at c.425-426, 17 nt lost) | 312 | 199 |
+| cryptic acceptor c.468 (AG at c.466-467, 58 nt lost) | 271 | 158 |
+| cryptic acceptor c.480 (AG at c.478-479, 70 nt lost) | 259 | 146 |
+| cryptic acceptor c.486 (AG at c.484-485, 76 nt lost) | 253 | 140 |
+| cryptic acceptor c.491 (AG at c.489-490, 81 nt lost) | 248 | 135 |
+| cryptic acceptor c.494 (AG at c.492-493, 84 nt lost) | 245 | 132 |
+| cryptic acceptor c.509 (AG at c.507-508, 99 nt lost) | 230 | 117 |
+| cryptic acceptor c.512 (AG at c.510-511, 102 nt lost) | 227 | 114 |
+| intron-4 acceptor, +66 nt | 395 | 282 |
+| intron-4 acceptor, +82 nt | 411 | 298 |
+| intron-4 acceptor, +100 nt | 429 | 316 |
+| intron-4 acceptor, +145 nt | 474 | 361 |
+| intron-4 acceptor, +185 nt | 514 | 401 |
+| intron-4 acceptor, +188 nt | 517 | 404 |
+| intron-4 acceptor, +195 nt | 524 | 411 |
+| intron-4 acceptor, +227 nt | 556 | 443 |
+
+M2' (exons 4, 5 and 6 with native flanks):
+
+| Outcome | V1 (published) | V2 (short) |
+|---|---|---|
+| normal (exons 4+5+6) | 597 | 484 |
+| exon 5 skipped (all 107 nt) | 490 | 377 |
+| cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG] | 595 | 482 |
+| cryptic acceptor c.427 (AG at c.425-426, 17 nt lost) | 580 | 467 |
+| cryptic acceptor c.468 (AG at c.466-467, 58 nt lost) | 539 | 426 |
+| cryptic acceptor c.480 (AG at c.478-479, 70 nt lost) | 527 | 414 |
+| cryptic acceptor c.486 (AG at c.484-485, 76 nt lost) | 521 | 408 |
+| cryptic acceptor c.491 (AG at c.489-490, 81 nt lost) | 516 | 403 |
+| cryptic acceptor c.494 (AG at c.492-493, 84 nt lost) | 513 | 400 |
+| cryptic acceptor c.509 (AG at c.507-508, 99 nt lost) | 498 | 385 |
+| cryptic acceptor c.512 (AG at c.510-511, 102 nt lost) | 495 | 382 |
+| intron-4 acceptor, +66 nt | 663 | 550 |
+| intron-4 acceptor, +82 nt | 679 | 566 |
+| intron-4 acceptor, +100 nt | 697 | 584 |
+| intron-4 acceptor, +145 nt | 742 | 629 |
+| intron-4 acceptor, +185 nt | 782 | 669 |
+| intron-4 acceptor, +188 nt | 785 | 672 |
+| intron-4 acceptor, +195 nt | 792 | 679 |
+| intron-4 acceptor, +227 nt | 824 | 711 |
+| exon 4 skipped | 418 | 305 |
+| exon 6 skipped | 508 | 395 |
+| exons 4+5 skipped | 311 | 198 |
+| exons 5+6 skipped | 401 | 288 |
+| exons 4+6 skipped (exon 5 only) | 329 | 216 |
+| exons 4+5+6 skipped (insulin exons only) | 222 | 109 |
+
+Exon 8 backbone control (S318L construct and its wild type):
+
+| Outcome | V1 (published) | V2 (short) |
+|---|---|---|
+| normal (exon 8) | 487 | 374 |
+| exon 8 skipped (insulin exons only) | 222 | 109 |
+
+Notes. (a) The nine AG dinucleotides inside the mutant exon 5 are all listed (an earlier section named three); "cryptic acceptor c.N" means exon 5 would begin at c.N, the base after the AG. Which AG is used is not predicted. (b) The eight intron-4 AGs are those upstream of the canonical acceptor AG; their added lengths equal the section 2 list (66, 82, 100, 145, 185, 188, 195, 227 nt). (c) For M1, exon 5 skipped gives the size V, which is also the band of "no insert exon included"; in M1 the two cannot be told apart, in M2' they can (exon 5 skipped alone is V + 268). (d) The sizes of the endogenous arm (pairs A, B, L of section 2) are unchanged. (e) The smallest difference between two distinct outcomes in any construct is 2 nt (the acceptor at c.412 against the normal product); no two distinct outcomes in one construct share a size. (f) Positive controls of section 5 read in M2': donor loss of exon 5 gives the exon 5 skipped size (V1 490, V2 377); exon 6 skipping gives V1 508, V2 395.
+
+### 13.6 Which readout separates the 2-nt cryptic product
+
+The 2-nt product (c.412) is 595 against 597 (V1) or 482 against 484 (V2) in M2', and 327 against 329 or 214 against 216 in M1. This cannot be resolved on an agarose gel and is not reliably resolved on an ordinary polyacrylamide gel. The readout that separates it is **capillary fragment analysis of a fluorescently labelled primer (either primer of the pair) against an internal size standard, at single-nucleotide resolution, plus Sanger sequencing of every band**: peaks 2 nt apart are expected as two peaks; in Sanger of a band that mixes the two, the trace is single up to the junction (c.409 in M2'; the last base of the vector exon 2 in M1) and mixed after it. Prefer pair V2 for this: the same 2-nt difference sits in a product about 110 nt shorter (482 and 484 instead of 595 and 597), where single-nucleotide sizing is more dependable; this is an expectation of the method, not a result, and V2 has not been tested. Expect the polymerase's one-base A-addition to shift both products equally: read the 2-nt difference between the peaks, not the absolute size; run the wild-type construct and an equimolar mix of the two PCR products as size controls. Report the peak areas of each product with the number of independent RNA preparations, as in section 8.
+
+### 13.7 Limits of this section
+
+The vector sequence file was not read (login) and the vector exons are taken as intact rat Ins2 exons (13.1); V2 is untested; the specificity check is transcript-level only; the insert primers have not been ordered or checked; whether the flanks of M2' suffice for exons 4 and 6 is untested; no AG is predicted to be used; the minigene cannot test nonsense-mediated decay (section 8). The earlier statement of section 11, "the minigene vector map was not read", now reads: the public map image was read and does not annotate the vector exons; the sequence file was not read.

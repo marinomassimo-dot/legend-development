@@ -1,0 +1,9 @@
+red  40 uA: marker rows 146 to 157, value 0.909
+red  50 uA: marker rows 146 to 157, value 0.909
+red 100 uA: marker rows 136 to 147, value 0.992
+dgray  40 uA: marker rows 208 to 214, value 0.417
+dgray  50 uA: marker rows 209 to 216, value 0.405
+dgray 100 uA: marker rows 210 to 216, value 0.401
+lgray  40 uA: marker rows 92 to 103, value 1.355
+lgray  50 uA: marker rows 108 to 119, value 1.223
+lgray 100 uA: marker rows 100 to 110, value 1.293
