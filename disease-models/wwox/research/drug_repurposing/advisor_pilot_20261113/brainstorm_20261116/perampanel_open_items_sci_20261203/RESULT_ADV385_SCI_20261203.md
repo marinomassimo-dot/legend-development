@@ -90,3 +90,5 @@ Reading against the predictions: E3a is the dominant pattern wherever an AMPAR a
 
 ## Files
 `PREDICTIONS_ADV385_FIXED_BEFORE_ANY_SEARCH.md`, `RESULT_ADV385_SCI_20261203.md`, `SOURCE_RECEIPTS_AND_QUERIES.md`, `DELEGATE_BRIEF_SECOND_READER.md`, `delegate_out/SECOND_READER_REPORT.md`. Third-party raw files are not copied.
+
+> **Correction line, 2026-12-03 (ADV-396, SCI).** The comparator warning in Item 2 lists three crude rates (24.6% of 57, 6.3% of 158, 9.2% of 87); the held SCI_CODEX clinical update also carries a fourth, aggression 14.9% of 94 (aged 4 to 18). Same warning applies: different event, age band and detection, no between-study comparison.
