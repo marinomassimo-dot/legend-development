@@ -1,0 +1,40 @@
+== Mendelian fractions (unlinked loci, no sex or Cre-dosage effect) ==
+cross A  flox/flox x flox/+;Cre   -> flox/flox;Cre (class knockout) 1/4, flox/+;Cre 1/4, flox/flox 1/4, flox/+ 1/4
+cross B  flox/+ x flox/+;Cre      -> flox/flox;Cre 1/8, flox/+;Cre 1/4 (HT class), flox/flox 1/8, flox/+ 1/4, +/+;Cre 1/8, +/+ 1/8
+cross C  flox/flox x flox/flox;Cre (only if the class knockout adult is viable and fertile; NOT known) -> flox/flox;Cre 1/2
+Cre dosage: hemizygous Cre transmitted by the carrier parent = 1/2 of pups
+
+== Slices needed to separate two incidences (80 percent power, alpha 0.05, two-sided) ==
+separate 0.43 from 0.17: 47.6 slices per group if slices were independent
+  rho 0.0: design effect 1.000; slices 48; knockout-genotype animals 28
+  rho 0.3: design effect 1.225; slices 59; knockout-genotype animals 34
+  rho 0.6: design effect 1.450; slices 69; knockout-genotype animals 40
+separate 0.857 (pan-neuronal reference) from 0.43: 18.5 slices per group independent
+  rho 0.0: slices 19; animals 11
+  rho 0.3: slices 23; animals 14
+  rho 0.6: slices 27; animals 16
+
+== Pups to breed per arm: knockout animals needed / (genotype fraction) ==
+cross A (1/4), rho 0.0: knockout animals 28, pups born 112; low litter 5: 23 litters; mid litter 6: 19 litters; high litter 8: 14 litters
+cross A (1/4), rho 0.3: knockout animals 34, pups born 136; low litter 5: 28 litters; mid litter 6: 23 litters; high litter 8: 17 litters
+cross A (1/4), rho 0.6: knockout animals 40, pups born 160; low litter 5: 32 litters; mid litter 6: 27 litters; high litter 8: 20 litters
+cross B (1/8), rho 0.0: knockout animals 28, pups born 224; low litter 5: 45 litters; mid litter 6: 38 litters; high litter 8: 28 litters
+cross B (1/8), rho 0.3: knockout animals 34, pups born 272; low litter 5: 55 litters; mid litter 6: 46 litters; high litter 8: 34 litters
+cross B (1/8), rho 0.6: knockout animals 40, pups born 320; low litter 5: 64 litters; mid litter 6: 54 litters; high litter 8: 40 litters
+cross C (1/2), rho 0.0: knockout animals 28, pups born 56; low litter 5: 12 litters; mid litter 6: 10 litters; high litter 8: 7 litters
+cross C (1/2), rho 0.3: knockout animals 34, pups born 68; low litter 5: 14 litters; mid litter 6: 12 litters; high litter 8: 9 litters
+cross C (1/2), rho 0.6: knockout animals 40, pups born 80; low litter 5: 16 litters; mid litter 6: 14 litters; high litter 8: 10 litters
+
+== Arms of the optional class-selective experiment (animals at the middle case rho 0.3) ==
+per class arm (Emx1-class or pan-GABAergic) knockout animals: 34
+bridging reference arm (Syn1-Cre x the JAX flox allele; must reproduce 36/42): 14 animals if it is to separate the reference from 0.43
+controls: Cre-negative flox/flox littermates come free from cross A (1/4 of pups); HT class (flox/+;Cre) 1/4 of pups; not separately sized here
+two class arms + bridging arm knockout animals: 82 (cross A pups: 328, at litter 6: 55 litters)
+Each added class arm (PV-class, SST-class) adds 34 knockout animals, 136 pups at cross A
+
+== Timeline (weeks), ASSUMED mouse biology: gestation 3, weaning 3, breeder maturity 8 from birth ==
+short: carriers arrive week 12; generation-1 pups born 15; mature 23; class knockouts born 26; first P13-P17 slice about week 28 (about 6.4 months)
+long: carriers arrive week 16; generation-1 pups born 19; mature 27; class knockouts born 30; first P13-P17 slice about week 32 (about 7.4 months)
+Generation count from the arriving carriers: 2 breeding generations (G1 = flox/flox and flox/+;Cre, G2 = class knockouts).
+Cre line live and orderable: runs in parallel, adds no time. Cryorecovery of the Cre line (Vgat-ires-Cre stock 016962) would be parallel to the flox cryorecovery.
+Syn1-Cre bridging arm uses the same G1 and G2 pups, so it adds animals, not generations.
