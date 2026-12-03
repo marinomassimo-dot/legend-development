@@ -1,0 +1,50 @@
+## A. NMDAR Mg-unblock fraction, Jahr-Stevens form, 1.3 mM Mg (model arithmetic; assumptions: single Mg, no glycine/subunit dependence)
+S-WT    V  -79.25 mV | open fraction 0.0198 | fold over S-KO rest  0.71 | fold over S-WT rest  1.00
+S-HT    V  -75.51 mV | open fraction 0.0248 | fold over S-KO rest  0.89 | fold over S-WT rest  1.25
+S-KO    V  -73.62 mV | open fraction 0.0278 | fold over S-KO rest  1.00 | fold over S-WT rest  1.41
+-60 mV  V  -60.00 mV | open fraction 0.0624 | fold over S-KO rest  2.24 | fold over S-WT rest  3.16
+-50 mV  V  -50.00 mV | open fraction 0.1101 | fold over S-KO rest  3.96 | fold over S-WT rest  5.57
+-40 mV  V  -40.00 mV | open fraction 0.1870 | fold over S-KO rest  6.72 | fold over S-WT rest  9.45
+-30 mV  V  -30.00 mV | open fraction 0.2995 | fold over S-KO rest 10.77 | fold over S-WT rest 15.14
+S-KO over S-WT resting shift: fold 1.41 (ADV-360 got 1.40)
+Same at 1.0 and 2.0 mM Mg (recording Mg is not stated in the paper):
+Mg 1.0: S-KO over S-WT rest 1.40; -50 mV over S-KO rest 3.86; -40 mV over S-KO rest 6.42
+Mg 2.0: S-KO over S-WT rest 1.41; -50 mV over S-KO rest 4.08; -40 mV over S-KO rest 7.12
+
+## B. Cells to state the achieved fast-EPSC block fraction (SD from Digby SEM 3.9 x sqrt(5) = 8.72 percentage points; SD of a different tool at its own tested amount: a proxy, not the spread of this arm)
+half-width +/- 3 points: 35 cells (t-based; normal approximation 33)
+half-width +/- 5 points: 15 cells (t-based; normal approximation 12)
+half-width +/- 10 points: 6 cells (t-based; normal approximation 3)
+
+## C. Bursting slices per arm for the persistence test at verified high block (exact binomial; slices treated as independent)
+Rule: E1 (AMPAR-gated; true silent share q1) is rejected when the silent count k <= floor(0.40 n); E2 (persistence; true silent share q2 incl. noise) is retained.
+Smallest n from which, for every n up to n+9: P(k <= floor(0.40 n) | q1) <= 0.05 (wrong end of E1) and P(k <= floor(0.40 n) | q2) >= 0.80 (power to end E1 when E2 is true).
+q2 (silent share if E2 true) | q1=0.60 | q1=0.70 | q1=0.80
+0.00 | 21 | 9 | 6
+0.10 | 21 | 9 | 6
+0.20 | 21 | 9 | 6
+Mirror: smallest n to reject E2 (observed silent count > floor(0.40 n)) with error <= 0.05 under q2 and power >= 0.80 under q1:
+q2 | q1=0.60 | q1=0.70 | q1=0.80
+0.00 | 6 | 4 | 1
+0.10 | 6 | 5 | 5
+0.20 | 13 | 13 | 13
+reference cell (q2 0.10, q1 0.70): 9 bursting slices per arm
+
+## D. Animals for the staged design (each drug arm its own slice; slow-dissociation agents are not washed out within a slice: ASSUMED for the AMPAR class until M-A7 is measured)
+scenario | arms | bursting slices per arm | S-KO slices per arm | total S-KO slices | animals at printed 1.75 per animal | animals if every animal gives one slice per arm
+Stage 1: vehicle, complete NMDAR block, AMPAR block at verified high level | 3 | 9 | 11 | 33 | 19 | 11
+Stage 1: vehicle, complete NMDAR block, AMPAR block at verified high level | 3 | 13 | 16 | 48 | 28 | 16
+ADV-373 minimum (NAM, GluN2A inhibitor, partial competitive block, vehicle) | 4 | 9 | 11 | 44 | 26 | 11
+ADV-373 minimum (NAM, GluN2A inhibitor, partial competitive block, vehicle) | 4 | 13 | 16 | 64 | 37 | 16
+ADV-373 minimum plus one AMPAR arm | 5 | 9 | 11 | 55 | 32 | 11
+ADV-373 minimum plus one AMPAR arm | 5 | 13 | 16 | 80 | 46 | 16
+Stage 2 matched curve: vehicle + competitive block at 3 levels + AMPAR block at 3 levels | 7 | 9 | 11 | 77 | 44 | 11
+Stage 2 matched curve: vehicle + competitive block at 3 levels + AMPAR block at 3 levels | 7 | 13 | 16 | 112 | 64 | 16
+Stage 2 plus the GABA-block replicate of the AMPAR arm at the highest and one intermediate level | 9 | 9 | 11 | 99 | 57 | 11
+Stage 2 plus the GABA-block replicate of the AMPAR arm at the highest and one intermediate level | 9 | 13 | 16 | 144 | 83 | 16
+
+## E. Late-recurrence charge at matched effect (inherited from ADV-373 section D; no variance exists for an AMPAR arm)
+bar read as SEM | difference 0.15 | slices per arm 22 to 43
+bar read as SD | difference 0.15 | slices per arm 5 to 8
+
+printed yield 42/24 = 1.75 slices per animal; bursting share 0.857
