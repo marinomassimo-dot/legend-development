@@ -1,0 +1,38 @@
+G3 receipt, rule R3 joint, bursting slices per arm: E=50 tau=0.25 rho=0: 20; rho=0.5: 30; E=20 tau=0.5 rho=0.5: 31
+
+## Per arm: knockout slices to cut and rig hours (upper bound: every cut slice runs all its windows; one window = 22 or 61 min)
+Columns: reference n_b = 9 bursting slices, v = 1 | the extra window removed vs added | AMPAR arms sized by G3 (R3 joint at E=50, tau=0.25, rho=0.5) and v = 0.68
+arm | tier | windows without / with the last-step window | cut slices (ref) | rig hours ref without extra, W=22 / 61 | with extra, W=22 / 61 | cut slices (AMPAR G3-sized, v=0.68) | rig hours with extra W=22 / 61
+A1 time control (vehicle) | 1 | 2 / 2 | 11 | 8.1 / 22.4 | 8.1 / 22.4 | 11 | 8.1 / 22.4
+A2 complete NMDAR block (competitive, washable) | 1 | 2 / 2 | 11 | 8.1 / 22.4 | 8.1 / 22.4 | 11 | 8.1 / 22.4
+A3 AMPAR arm, g >= 0.9, then competitive antagonist as last step | 1 | 2 / 3 | 11 | 8.1 / 22.4 | 12.1 / 33.5 | 52 | 57.2 / 158.6
+A4 graded competitive block, one washable series slice (baseline, 3 levels, complete) | 2 | 5 / 5 | 11 | 20.2 / 55.9 | 20.2 / 55.9 | 11 | 20.2 / 55.9
+A5 GluN2B-class modulator at B = 0.5 (not washable) | 2 | 2 / 3 | 11 | 8.1 / 22.4 | 12.1 / 33.5 | 11 | 12.1 / 33.5
+A6 GluN2A-class inhibitor at B = 0.5 (washout not stated: counted not washable) | 2 | 2 / 3 | 11 | 8.1 / 22.4 | 12.1 / 33.5 | 11 | 12.1 / 33.5
+A7 AMPAR arm at g about 0.5 and 0.8 (2 arms) | 3 | 2 / 3 | 22 | 16.1 / 44.7 | 24.2 / 67.1 | 104 | 114.4 / 317.2
+A8 GABA-block alone | 4 | 2 / 2 | 11 | 8.1 / 22.4 | 8.1 / 22.4 | 11 | 8.1 / 22.4
+A9a GABA-block replicate of the AMPAR arm at g >= 0.9 | 4 | 2 / 3 | 11 | 8.1 / 22.4 | 12.1 / 33.5 | 52 | 57.2 / 158.6
+A9b GABA-block replicate of the competitive block at B = 0.5 (washable; complete block counted as its own window) | 4 | 3 / 3 | 11 | 12.1 / 33.5 | 12.1 / 33.5 | 11 | 12.1 / 33.5
+A9c GABA-block replicates of the GluN2B and GluN2A arms (2 arms, not washable) | 4 | 2 / 3 | 22 | 16.1 / 44.7 | 24.2 / 67.1 | 22 | 24.2 / 67.1
+A10 release-reducing control (washout unmeasured: counted not washable) | 5 | 2 / 3 | 11 | 8.1 / 22.4 | 12.1 / 33.5 | 11 | 12.1 / 33.5
+
+## Stage 1 of the addendum (A1, A2, A3: vehicle, complete NMDAR block, AMPAR arm at g >= 0.9), three variants
+reference 9 bursting per arm, all slices verified: cut A1 11, A2 11, A3 11; total 33 slices, 19 animals at 1.75; rig hours without the extra window 24.2 / 67.1, with 28.2 / 78.3 (W = 22 / 61 min)
+A3 sized by G3 (R3, E=50 tau=0.25 rho=0.5), v = 1: cut A1 11, A2 11, A3 35; total 57 slices, 33 animals at 1.75; rig hours without the extra window 41.8 / 115.9, with 54.6 / 151.5 (W = 22 / 61 min)
+A3 sized by G3, v = 0.68: cut A1 11, A2 11, A3 52; total 74 slices, 43 animals at 1.75; rig hours without the extra window 54.3 / 150.5, with 73.3 / 203.3 (W = 22 / 61 min)
+A3 sized by G3, v = 0.45: cut A1 11, A2 11, A3 78; total 100 slices, 58 animals at 1.75; rig hours without the extra window 73.3 / 203.3, with 101.9 / 282.6 (W = 22 / 61 min)
+
+## Cumulative budget in the proposed priority order (tier by tier), reference n_b = 9, extra window included; animals at 1.75 slices per animal, slices of different arms shared over animals
+through tier | arms added | cumulative cut slices (ref) | animals (ref) | cumulative cut slices (AMPAR sized by G3, v=0.68) | animals | rig hours (G3-sized, W=22 / 61)
+1 | A1, A2, A3 | 33 | 19 | 74 | 43 | 73 / 203
+2 | A4, A5, A6 | 66 | 38 | 107 | 62 | 118 / 326
+3 | A7 | 88 | 51 | 211 | 121 | 232 / 644
+4 | A8, A9a, A9b, A9c | 143 | 82 | 307 | 176 | 334 / 925
+5 | A10 | 154 | 88 | 318 | 182 | 346 / 959
+
+## Which arms fall out first under a cap on animals (priority order: tier 5 first out, then 4, 3, 2; tier 1 never)
+cap 19 animals (G3-sized AMPAR arms, v = 0.68): kept A1, A2; dropped A3, A4, A5, A6, A7, A8, A9a, A9b, A9c, A10
+cap 30 animals (G3-sized AMPAR arms, v = 0.68): kept A1, A2; dropped A3, A4, A5, A6, A7, A8, A9a, A9b, A9c, A10
+cap 45 animals (G3-sized AMPAR arms, v = 0.68): kept A1, A2, A3; dropped A4, A5, A6, A7, A8, A9a, A9b, A9c, A10
+cap 60 animals (G3-sized AMPAR arms, v = 0.68): kept A1, A2, A3, A4, A5; dropped A6, A7, A8, A9a, A9b, A9c, A10
+cap 90 animals (G3-sized AMPAR arms, v = 0.68): kept A1, A2, A3, A4, A5, A6; dropped A7, A8, A9a, A9b, A9c, A10
