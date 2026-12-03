@@ -1,0 +1,69 @@
+## A. Silent leg 'at most 10 percent silent' of rules R2 and R3: P(K <= floor(0.1 n)) when the true silent share is q0 (exact binomial, independent slices)
+n | q0 0.00 | q0 0.05 | q0 0.10 | q0 0.15
+5 | 1.000 | 0.774 | 0.590 | 0.444
+8 | 1.000 | 0.663 | 0.430 | 0.272
+9 | 1.000 | 0.630 | 0.387 | 0.232
+10 | 1.000 | 0.914 | 0.736 | 0.544
+12 | 1.000 | 0.882 | 0.659 | 0.443
+15 | 1.000 | 0.829 | 0.549 | 0.319
+17 | 1.000 | 0.792 | 0.482 | 0.252
+19 | 1.000 | 0.755 | 0.420 | 0.198
+20 | 1.000 | 0.925 | 0.677 | 0.405
+24 | 1.000 | 0.884 | 0.564 | 0.280
+29 | 1.000 | 0.825 | 0.435 | 0.168
+30 | 1.000 | 0.939 | 0.647 | 0.322
+40 | 1.000 | 0.952 | 0.629 | 0.263
+60 | 1.000 | 0.970 | 0.606 | 0.185
+100 | 1.000 | 0.989 | 0.583 | 0.099
+200 | 1.000 | 0.999 | 0.559 | 0.025
+q0=0.05: smallest n with power >= 0.80 for every n up to n+59: 20; maximum of the leg over n 10 to 399: 1.000
+q0=0.1: smallest n with power >= 0.80 for every n up to n+59: None; maximum of the leg over n 10 to 399: 0.736
+Silent leg 'at least 30 percent silent' (R1) at true silent share 0.40, 0.50: smallest stable n (power >= 0.80 for n..n+59)
+true 0.4: 22
+true 0.5: 8
+
+## B1. Per-slice verified share v = P(g >= 0.90) if g ~ Normal(mu, SD) (crude: g is bounded near 1; the per-slice rule of addendum section 1)
+mu \ SD (points) | 4 | 8.7 (held, entorhinal, from SEM x sqrt 5) | 12
+0.805 | 0.01 | 0.14 | 0.21
+0.850 | 0.11 | 0.28 | 0.34
+0.890 | 0.40 | 0.45 | 0.47
+0.940 | 0.84 | 0.68 | 0.63
+0.970 | 0.96 | 0.79 | 0.72
+0.990 | 0.99 | 0.85 | 0.77
+mean g needed for v = 0.80 / 0.70 / 0.50: SD 4: 0.934, 0.921, 0.900; SD 8.7: 0.973, 0.946, 0.900; SD 12: 1.001, 0.963, 0.900
+
+## B2. Fixed plan at the top exposure label R: k slices, 'reachable' if at least s verified. Error: declare reachable when true v = 0.30 (alpha <= 0.05); power: v = 0.75 (>= 0.80)
+k | s | alpha at v=0.30 | power at v=0.75 | power at v=0.80 | P(declared) at v=0.18 (held 80.5) | 0.45 (held 89) | 0.68 (held 94)
+9 | 6 | 0.025 | 0.834 | 0.914 | 0.002 | 0.166 | 0.683
+10 | 6 | 0.047 | 0.922 | 0.967 | 0.004 | 0.262 | 0.813
+11 | 7 | 0.022 | 0.885 | 0.950 | 0.001 | 0.174 | 0.744
+
+## B3. Truncated sequential plan (Wald log-likelihood-ratio boundaries for v0 = 0.30 against v1 = 0.75, alpha 0.05, beta 0.20; stop at kmax; exact enumeration)
+kmax = 10: outcomes REACHABLE (upper boundary), NOT REACHABLE (lower boundary), UNDECIDED (kmax reached between boundaries)
+true v | P(REACHABLE) | P(NOT REACHABLE) | P(UNDECIDED) | mean slices | worst case
+0.18 | 0.002 | 0.987 | 0.010 | 3.1 | 10
+0.30 | 0.023 | 0.906 | 0.071 | 4.2 | 10
+0.45 | 0.139 | 0.656 | 0.205 | 5.7 | 10
+0.68 | 0.620 | 0.195 | 0.185 | 6.5 | 10
+0.75 | 0.782 | 0.106 | 0.112 | 6.2 | 10
+0.90 | 0.981 | 0.012 | 0.007 | 4.9 | 10
+kmax = 12: outcomes REACHABLE (upper boundary), NOT REACHABLE (lower boundary), UNDECIDED (kmax reached between boundaries)
+true v | P(REACHABLE) | P(NOT REACHABLE) | P(UNDECIDED) | mean slices | worst case
+0.18 | 0.002 | 0.994 | 0.003 | 3.1 | 12
+0.30 | 0.024 | 0.941 | 0.034 | 4.3 | 12
+0.45 | 0.158 | 0.718 | 0.124 | 6.1 | 12
+0.68 | 0.678 | 0.214 | 0.108 | 6.8 | 12
+0.75 | 0.829 | 0.113 | 0.058 | 6.4 | 12
+0.90 | 0.986 | 0.012 | 0.002 | 4.9 | 12
+(slices must come from at least 3 animals, at most 2 per animal; with an intra-animal correlation of 0.5 the effective number is 1.375 times smaller)
+
+## C. Native-fraction cut-offs: largest SD (percentage points) at which a difference D is resolved (two-sided 0.05, power 0.80; normal approximation with the small-sample correction used in brief section 5)
+check against the brief section 5 table (SD 7.9 / 15.4 / 21 at D = 10, 15, 20): cells per type D10: 11, 39, 71; D15: 6, 18, 32; D20: 4, 11, 19  (brief: 11 39 72 / 6 18 33 / 4 11 19)
+cells per type | cells per animal 3: design effect rho 0 / 0.2 / 0.5 -> SD max at D = 15 | at D = 10 | at D = 20
+6 | 8.5 / 6.9 / 5.4 | 5.7 / 4.6 / 3.6 | 11.3 / 9.2 / 7.2
+12 | 12.6 / 10.4 / 8.5 | 8.4 / 7.0 / 5.7 | 16.8 / 13.9 / 11.3
+18 | 15.6 / 13.1 / 10.7 | 10.4 / 8.7 / 7.2 | 20.8 / 17.4 / 14.3
+24 | 18.2 / 15.2 / 12.6 | 12.1 / 10.2 / 8.4 | 24.2 / 20.3 / 16.8
+33 | 21.4 / 18.0 / 14.9 | 14.3 / 12.0 / 9.9 | 28.6 / 24.0 / 19.9
+57 | 28.3 / 23.9 / 19.9 | 18.9 / 15.9 / 13.2 | 37.8 / 31.8 / 26.5
+cells per type needed at D = 15 for an SD of 4 / 6 / 8 / 10 / 12 / 15.4 (rho 0; x1.4 at rho 0.2; x2 at rho 0.5): 3, 4, 6, 8, 12, 18
