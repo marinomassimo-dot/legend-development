@@ -48,7 +48,8 @@ for k, s in extra.items():
         tags.setdefault(k, set()).update(range(int(a), int(b or a) + 1))
 
 amount = re.compile(r"(?<![\w.])\d[\d.,]*\s?(?:µM|μM|uM|nM|mM|mg/kg|mg|µg|ng/mL)\b")
-red = lambda s: amount.sub("[amount removed]", s)
+link = re.compile(r"\]\(([^)]*)\)")
+red = lambda s: link.sub(r"] <link target: \1>", amount.sub("[amount removed]", s))
 
 o = ["# Source lines for the blind reader (ADV-396)\n",
      "\nLines copied verbatim from the cited files, line numbers as in the source file. Drug amounts (any concentration or dose) are replaced by [amount removed]. Tags V1 to V9 are SCI's own source checks of 2026-12-03.\n"]
