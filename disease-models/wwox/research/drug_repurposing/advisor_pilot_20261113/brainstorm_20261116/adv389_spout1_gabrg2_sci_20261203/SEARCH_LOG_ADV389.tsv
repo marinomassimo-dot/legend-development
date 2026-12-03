@@ -1,0 +1,18 @@
+id	date	corpus	query_or_route	returned	note
+S1	2026-12-03	repo disease-models, framework	grep strings 43079048, SPOUT1, PMC13796651, 769286, Mesika	hits only in ADV-379 files, ADV-387/388/389 assignments, this folder, and a gene-symbol universe table	SPOUT1 paper not held
+S2	2026-12-03	repo disease-models, framework	grep strings Q390X, Casteel	held neighbour PMID 38731820 (Poliquin 2024, Q390X, HRD1) in a deepdive manifest and two selection files; ADV-137 cytokine rows for the same mouse; preprint not held	preprint not held
+S3	2026-12-03	Europe PMC REST	EXT_ID:43079048 AND SRC:MED	1 record; PMC13796651; open access Y	identifiers resolved
+S4	2026-12-03	bioRxiv API	details/biorxiv/10.64898/2026.11.27.769286	1 record, v1, 2026-11-30, CC-BY, title and authors resolved	identifiers resolved
+S5	2026-12-03	PMC and bioRxiv JATS XML	fullTextXML for PMC13796651; source.xml for the preprint	both returned; read in full as text	files kept outside git
+S6	2026-12-03	Europe PMC REST	two SDR-class turnover searches (ANDed vocabulary, lite result)	HTTP 503 on both	service result, not retried with the same strings
+S7	2026-12-03	PubMed (MCP)	short-chain dehydrogenase, missense, mutant protein, degradation, proteasome, patient, fibroblasts	0	long ANDed form
+S8	2026-12-03	PubMed (MCP)	HSD17B10 OR HSD3B2 OR HSD11B2 OR RDH12 missense protein stability proteasome	1219 (query parsed with the AND binding to the last term only; not usable)	parse artefact
+S9	2026-12-03	PubMed (MCP)	RDH12 missense mutant protein instability proteasome	0
+S10	2026-12-03	PubMed (MCP)	HSD17B10 mutant protein stability degradation	1 (28888424)	recombinant, in vitro stability
+S11	2026-12-03	PubMed (MCP)	HSD3B2 missense mutants degradation cycloheximide	0
+S12	2026-12-03	PubMed (MCP)	3beta-hydroxysteroid dehydrogenase type II mutant proteasome degradation	0
+S13	2026-12-03	PubMed (MCP)	retinol dehydrogenase 12 mutations protein stability	1 (28540421, yeast ortholog, not relevant)
+S14	2026-12-03	PubMed (MCP)	HSD11B2 mutants proteasome	1 (17314322)	already held at abstract depth
+S15	2026-12-03	PubMed (MCP)	hydroxysteroid dehydrogenase deficiency missense mutant degradation proteasome MG132	0
+S16	2026-12-03	Europe PMC REST	EXT_ID:17314322 AND SRC:MED (lite)	1 record; inEPMC N, inPMC N	full text not reachable
+S17	2026-12-03	repo disease-models/wwox/analysis	grep HSD11B2, 11beta-HSD2, 17314322	hits in function_per_molecule_assay_design, q230p_minimum_discriminator, q230p_pharmacological_precedents, q230p_structural_mechanism, wwox_missense_stability_census	counterexample already held
