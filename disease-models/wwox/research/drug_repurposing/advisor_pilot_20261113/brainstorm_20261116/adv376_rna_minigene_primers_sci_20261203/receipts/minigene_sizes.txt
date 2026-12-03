@@ -1,0 +1,164 @@
+# 1. segments (GRCh38 plus strand, Ensembl REST, fetched 2026-12-03): length, sha256, and agreement with the ADV-369 receipt where one exists
+segment	chr16_start	chr16_end	length	sha256	matches_ADV369_receipt
+in3_3p250	78114726	78114975	250	d0cd15b77de72f063a24b28f582efd13014a680117807ca6ac5b22fecbbf1df8	new segment
+ex4	78114976	78115154	179	2748520beec805217c2b4a0eb142d042f3ae9955b2ae1c93638a67f6c02df025	YES
+in4_5p150	78115155	78115304	150	33d44fcec7e0b4b8c8bf86272fbffe03a5d502f40313e4148ffa05e2ece55daa	YES
+in4_3p250	78163933	78164182	250	5784a20106fd9209947839ba83fcf7c4576b9d5d7ff179c718569d87a20f6990	YES
+ex5	78164183	78164289	107	fcb6c4d6ec2bb51aec46bc2f97924b0f3b4a4798482f8460ed664a7f7134e9a7	YES
+in5_5p250	78164290	78164539	250	abbc3fbf6299cdf7e2d2ab47b5de8d3d411e642eaed957e77f19c3c3a8a033ce	YES
+in5_3p150	78386710	78386859	150	26358060e7e024924132d249e0fd02e78f9faff001e478296a4d7b714d0e4da3	YES
+ex6	78386860	78386948	89	d1641485d049d1545cb80f552a5468e8e00ac95fa03d5b685376025914f81539	YES
+in6_5p150	78386949	78387098	150	e26f07828a4fb06da64b6e9ab7b96900000766fb9f2e8af9882ff44139424652	YES
+in7_3p250	78432238	78432487	250	d3c1c17e85f69f41987e70e3c792cb8783a1d834fe0735422425d6c6d279fd8d	new segment
+ex8	78432488	78432752	265	c0a1d0cef7f52091b3df3a1832fab2244be1c308262f71696fb69e125d856872	new segment
+in8_5p250	78432753	78433002	250	57ceaee7f3163fa135b3cbb7fd3ce288e1ea7dd1a268ffa5cde3cf19ac54f966	new segment
+# exon sequences of the genomic segments equal c.231-409, c.410-516, c.517-605 and c.792-1056 of the CDS: YES
+
+# 2. vector exons (rat Ins2, Ensembl ENSRNOT00000027656, GRCr8; the public vector map does not annotate them; the vector sequence file needs a login and was not read)
+rat Ins2 exon lengths in transcript order = [43, 201, 202]; exon2|exon3 junction between cDNA nt 244 and 245 (1-based)
+published pair (Payer et al., NAR 2019, PMID 30418605, methods, 'primers binding within the rat insulin exons'; used in 293T cells)
+V1	F CAGCACCTTTGTGGTTCTCA cDNA 139-158 exon 2 (3' end 86 nt before the junction)	R AGAGCAGATGCTGGTGCAG (reverse strand) cDNA 342-360 exon 3 (97 nt after the junction)	Tm F 54.7 C, R 56.6 C	GC F 50% R 58%	insulin-only product V = 222 nt
+
+V2	F GCGTGGATTCTTCTACACACCCAT cDNA 192-215 exon 2 (3' end 29 nt before the junction)	R TGCCAAGGTCTGAAGGTCACCT (reverse strand) cDNA 279-300 exon 3 (34 nt after the junction)	Tm F 58.9 C, R 59.6 C	GC F 50% R 55%	insulin-only product V = 109 nt
+
+# 3. host specificity (ungapped; minimum mismatches of the full primer over every placement, and the longest exact match at the 3' end, over 30 WWOX and 6 INS Ensembl transcript cDNAs, both strands; scan of 2026-12-03)
+primer	best_placement_gene	min_mismatches_full_primer	longest_exact_3prime_match_nt_at_any_placement
+V1_F	WWOX (ENST00000682609)	6	10
+V1_F	INS (ENST00000250971)	5	4
+V1_R	WWOX (ENST00000408984)	5	7
+V1_R	INS (ENST00000250971)	2	9
+V2_F	WWOX (ENST00000539474)	9	9
+V2_F	INS (ENST00000250971)	4	4
+V2_R	WWOX (ENST00000682609)	7	8
+V2_R	INS (ENST00000250971)	6	5
+note: ungapped transcript-level scan only; no genome-wide or transcriptome-wide specificity search was run; the laboratory runs its own check
+
+# 4a. cryptic acceptor catalogue recomputed from the sequence (mutant background c.410G>A)
+AG dinucleotides inside exon 5 (mutant), 0-based offset in exon 5 -> exon 5 would start at the base after the AG: c.410-411 (loses 2 nt), c.425-426 (loses 17 nt), c.466-467 (loses 58 nt), c.478-479 (loses 70 nt), c.484-485 (loses 76 nt), c.489-490 (loses 81 nt), c.492-493 (loses 84 nt), c.507-508 (loses 99 nt), c.510-511 (loses 102 nt)
+AG dinucleotides in the last 250 nt of intron 4: 9 including the canonical acceptor AG at the intron's last two bases (extra 0 = the normal product); the 8 upstream ones add these nt to exon 5: [227, 195, 188, 185, 145, 100, 82, 66]
+exonic AGs verified in the mutant exon 5: offsets 0-1 (c.410-411), 15-16 (c.425-426; exon would start at c.427), 56-57 (c.466-467; start at c.468): YES
+
+## pair V1 (published) | M1 (exon 5 alone; 607-nt insert) | V = 222
+outcome	insert_exon_nt	product_nt
+normal	107	329
+exon 5 skipped (all 107 nt)	0	222
+cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG]	105	327
+cryptic acceptor c.427 (AG at c.425-426, 17 nt lost)	90	312
+cryptic acceptor c.468 (AG at c.466-467, 58 nt lost)	49	271
+cryptic acceptor c.480 (AG at c.478-479, 70 nt lost)	37	259
+cryptic acceptor c.486 (AG at c.484-485, 76 nt lost)	31	253
+cryptic acceptor c.491 (AG at c.489-490, 81 nt lost)	26	248
+cryptic acceptor c.494 (AG at c.492-493, 84 nt lost)	23	245
+cryptic acceptor c.509 (AG at c.507-508, 99 nt lost)	8	230
+cryptic acceptor c.512 (AG at c.510-511, 102 nt lost)	5	227
+intron-4 acceptor, +66 nt	173	395
+intron-4 acceptor, +82 nt	189	411
+intron-4 acceptor, +100 nt	207	429
+intron-4 acceptor, +145 nt	252	474
+intron-4 acceptor, +185 nt	292	514
+intron-4 acceptor, +188 nt	295	517
+intron-4 acceptor, +195 nt	302	524
+intron-4 acceptor, +227 nt	334	556
+smallest difference between two distinct outcomes in this construct: 2 nt (cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG] vs normal); outcomes with identical size: 0
+
+## pair V1 (published) | M2' (M2 plus intron 3 and intron 6 flanks; 1,575-nt insert) | V = 222
+outcome	insert_exon_nt	product_nt
+normal (exons 4+5+6)	375	597
+exon 5 skipped (all 107 nt)	268	490
+cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG]	373	595
+cryptic acceptor c.427 (AG at c.425-426, 17 nt lost)	358	580
+cryptic acceptor c.468 (AG at c.466-467, 58 nt lost)	317	539
+cryptic acceptor c.480 (AG at c.478-479, 70 nt lost)	305	527
+cryptic acceptor c.486 (AG at c.484-485, 76 nt lost)	299	521
+cryptic acceptor c.491 (AG at c.489-490, 81 nt lost)	294	516
+cryptic acceptor c.494 (AG at c.492-493, 84 nt lost)	291	513
+cryptic acceptor c.509 (AG at c.507-508, 99 nt lost)	276	498
+cryptic acceptor c.512 (AG at c.510-511, 102 nt lost)	273	495
+intron-4 acceptor, +66 nt	441	663
+intron-4 acceptor, +82 nt	457	679
+intron-4 acceptor, +100 nt	475	697
+intron-4 acceptor, +145 nt	520	742
+intron-4 acceptor, +185 nt	560	782
+intron-4 acceptor, +188 nt	563	785
+intron-4 acceptor, +195 nt	570	792
+intron-4 acceptor, +227 nt	602	824
+exon 4 skipped	196	418
+exon 6 skipped	286	508
+exons 4+5 skipped	89	311
+exons 5+6 skipped	179	401
+exons 4+6 skipped (exon 5 only)	107	329
+exons 4+5+6 skipped (insulin exons only)	0	222
+smallest difference between two distinct outcomes in this construct: 2 nt (cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG] vs normal (exons 4+5+6)); outcomes with identical size: 0
+
+## pair V1 (published) | exon 8 backbone control (765-nt insert) | V = 222
+outcome	insert_exon_nt	product_nt
+normal (exon 8)	265	487
+exon 8 skipped (insulin exons only)	0	222
+smallest difference between two distinct outcomes in this construct: 265 nt (exon 8 skipped (insulin exons only) vs normal (exon 8)); outcomes with identical size: 0
+
+## pair V2 (short, designed here) | M1 (exon 5 alone; 607-nt insert) | V = 109
+outcome	insert_exon_nt	product_nt
+normal	107	216
+exon 5 skipped (all 107 nt)	0	109
+cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG]	105	214
+cryptic acceptor c.427 (AG at c.425-426, 17 nt lost)	90	199
+cryptic acceptor c.468 (AG at c.466-467, 58 nt lost)	49	158
+cryptic acceptor c.480 (AG at c.478-479, 70 nt lost)	37	146
+cryptic acceptor c.486 (AG at c.484-485, 76 nt lost)	31	140
+cryptic acceptor c.491 (AG at c.489-490, 81 nt lost)	26	135
+cryptic acceptor c.494 (AG at c.492-493, 84 nt lost)	23	132
+cryptic acceptor c.509 (AG at c.507-508, 99 nt lost)	8	117
+cryptic acceptor c.512 (AG at c.510-511, 102 nt lost)	5	114
+intron-4 acceptor, +66 nt	173	282
+intron-4 acceptor, +82 nt	189	298
+intron-4 acceptor, +100 nt	207	316
+intron-4 acceptor, +145 nt	252	361
+intron-4 acceptor, +185 nt	292	401
+intron-4 acceptor, +188 nt	295	404
+intron-4 acceptor, +195 nt	302	411
+intron-4 acceptor, +227 nt	334	443
+smallest difference between two distinct outcomes in this construct: 2 nt (cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG] vs normal); outcomes with identical size: 0
+
+## pair V2 (short, designed here) | M2' (M2 plus intron 3 and intron 6 flanks; 1,575-nt insert) | V = 109
+outcome	insert_exon_nt	product_nt
+normal (exons 4+5+6)	375	484
+exon 5 skipped (all 107 nt)	268	377
+cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG]	373	482
+cryptic acceptor c.427 (AG at c.425-426, 17 nt lost)	358	467
+cryptic acceptor c.468 (AG at c.466-467, 58 nt lost)	317	426
+cryptic acceptor c.480 (AG at c.478-479, 70 nt lost)	305	414
+cryptic acceptor c.486 (AG at c.484-485, 76 nt lost)	299	408
+cryptic acceptor c.491 (AG at c.489-490, 81 nt lost)	294	403
+cryptic acceptor c.494 (AG at c.492-493, 84 nt lost)	291	400
+cryptic acceptor c.509 (AG at c.507-508, 99 nt lost)	276	385
+cryptic acceptor c.512 (AG at c.510-511, 102 nt lost)	273	382
+intron-4 acceptor, +66 nt	441	550
+intron-4 acceptor, +82 nt	457	566
+intron-4 acceptor, +100 nt	475	584
+intron-4 acceptor, +145 nt	520	629
+intron-4 acceptor, +185 nt	560	669
+intron-4 acceptor, +188 nt	563	672
+intron-4 acceptor, +195 nt	570	679
+intron-4 acceptor, +227 nt	602	711
+exon 4 skipped	196	305
+exon 6 skipped	286	395
+exons 4+5 skipped	89	198
+exons 5+6 skipped	179	288
+exons 4+6 skipped (exon 5 only)	107	216
+exons 4+5+6 skipped (insulin exons only)	0	109
+smallest difference between two distinct outcomes in this construct: 2 nt (cryptic acceptor c.412 (AG at c.410-411, 2 nt lost) [variant-made AG] vs normal (exons 4+5+6)); outcomes with identical size: 0
+
+## pair V2 (short, designed here) | exon 8 backbone control (765-nt insert) | V = 109
+outcome	insert_exon_nt	product_nt
+normal (exon 8)	265	374
+exon 8 skipped (insulin exons only)	0	109
+smallest difference between two distinct outcomes in this construct: 265 nt (exon 8 skipped (insulin exons only) vs normal (exon 8)); outcomes with identical size: 0
+
+# 4b. insert sizes
+M1 = 607; M2 as in the brief = 1175 (starts at the first base of exon 4, ends at the last base of exon 6: no acceptor for exon 4 and no donor for exon 6 inside the insert); M2' = in3 3' 250 + M2 + in6 5' 150 = 1575; exon 8 control = 765
+
+# 5. M2 as written: what lies at each end of the insert
+first 20 nt of M2 (exon 4 start): CCATATAAATAAAAGAACCA  (no intron 3 acceptor AG precedes it inside the insert)
+last 20 nt of M2 (exon 6 end): GCATTCAAGGCCAAGAATGT  (no intron 6 donor GT follows it inside the insert)
+first 12 nt of intron 6 (added in M2', the donor side of exon 6): GTGAGTGTTCCA
+last 12 nt of intron 3 (added in M2', the acceptor side of exon 4): TCTTTTGGGCAG
