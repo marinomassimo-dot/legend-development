@@ -1,0 +1,32 @@
+implied reference PSI outside 0..100 (plausibility check): 0 of 1049
+class	baseline_cut	stratum	n	k10	frac10	CP_lo	CP_hi	k20	frac20
+first	60	>=60	6	1	0.167	0.004	0.641	0	0.000
+first	60	<60	4	3	0.750	0.194	0.994	2	0.500
+last	60	>=60	8	7	0.875	0.473	0.997	7	0.875
+last	60	<60	9	5	0.556	0.212	0.863	4	0.444
+internal	60	>=60	638	93	0.146	0.119	0.176	28	0.044
+internal	60	<60	384	141	0.367	0.319	0.418	56	0.146
+first	70	>=70	6	1	0.167	0.004	0.641	0	0.000
+first	70	<70	4	3	0.750	0.194	0.994	2	0.500
+last	70	>=70	5	4	0.800	0.284	0.995	4	0.800
+last	70	<70	12	8	0.667	0.349	0.901	7	0.583
+internal	70	>=70	510	49	0.096	0.072	0.125	12	0.024
+internal	70	<70	512	185	0.361	0.320	0.405	72	0.141
+first	80	>=80	3	1	0.333	0.008	0.906	0	0.000
+first	80	<80	7	3	0.429	0.099	0.816	2	0.286
+last	80	>=80	4	4	1.000	0.398	1.000	4	1.000
+last	80	<80	13	8	0.615	0.316	0.861	7	0.538
+internal	80	>=80	307	10	0.033	0.016	0.059	1	0.003
+internal	80	<80	715	224	0.313	0.279	0.349	83	0.116
+
+S1 rows with implied reference PSI:
+chr11_85623692_G_T	ref_PSI~11.6	delta=-10.85
+chr15_66735618_G_C	ref_PSI~71.0	delta=7.43
+chr17_19449748_G_T	ref_PSI~83.5	delta=-18.66
+chr18_23615887_C_T	ref_PSI~43.2	delta=-24.12
+chr18_77736787_A_T	ref_PSI~73.0	delta=6.04
+chr19_50019371_G_A	ref_PSI~10.7	delta=-9.53
+chr22_30384469_G_C	ref_PSI~92.4	delta=0.24
+chr2_3425471_C_T	ref_PSI~32.2	delta=-30.49
+chr2_48722818_C_T	ref_PSI~82.8	delta=-2.37
+chr4_78870951_T_C	ref_PSI~75.9	delta=4.93
