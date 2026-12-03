@@ -1,0 +1,72 @@
+== T1 ==
+T1 power n=8 margin=0.75: 0.035
+T1 power n=12 margin=0.75: 0.146
+T1 power n=16 margin=0.75: 0.333
+T1 power n=20 margin=0.75: 0.506
+T1 power n=8 margin=1.0: 0.235
+T1 power n=12 margin=1.0: 0.534
+T1 power n=16 margin=1.0: 0.737
+T1 power n=20 margin=1.0: 0.856
+T1 power n=8 margin=1.5: 0.772
+T1 power n=12 margin=1.5: 0.944
+T1 power n=16 margin=1.5: 0.988
+T1 power n=20 margin=1.5: 0.997
+T1 smallest n margin=0.75: 32 (power 0.814)
+T1 smallest n margin=1.0: 18 (power 0.805)
+T1 smallest n margin=1.5: 9 (power 0.838)
+T1 smallest margin n=8: 1.540
+T1 smallest margin n=16: 1.059
+T1 smallest margin n=24: 0.858
+mstar {8: 1.5401, 12: 1.2335, 16: 1.0589, 20: 0.9424, 24: 0.8575}
+== T2 ==
+T2 M=1.0 P(n=8 chosen)=0.076
+T2 M=1.0 P(n=12 chosen)=0.176
+T2 M=1.0 P(n=16 chosen)=0.219
+T2 M=1.0 P(n=20 chosen)=0.190
+T2 M=1.0 P(n=24 chosen)=0.139
+T2 M=1.0 P(none)=0.200
+T2 M=1.0 mean n=14.957  P(claim)=0.624
+T2 M=1.5 P(n=8 chosen)=0.519
+T2 M=1.5 P(n=12 chosen)=0.332
+T2 M=1.5 P(n=16 chosen)=0.115
+T2 M=1.5 P(n=20 chosen)=0.028
+T2 M=1.5 P(n=24 chosen)=0.006
+T2 M=1.5 P(none)=0.001
+T2 M=1.5 mean n=10.670  P(claim)=0.918
+T2 boundary d=M=1.0: P(claim)=0.050  (pilot sd ignores labels so includes group shift)
+T2 boundary d=M=1.5: P(claim)=0.061  (pilot sd ignores labels so includes group shift)
+== T3 ==
+T3 n=8: 0.247
+T3 n=16: 0.630
+T3 n=20: 0.741
+== T4 ==
+T4a P(litter>=1 KO)=0.8665
+T4b target 0.8: L=9 (prob 0.893)
+T4b target 0.9: L=10 (prob 0.966)
+T4c L=11 (prob 0.838)
+T4d KO=56 controls=52 total=108 litters=32
+== T5 ==
+T5 m3.2 rho0.1: DE=1.22 k_eff=6.557 d=1.698
+T5 m3.2 rho0.5: DE=2.10 k_eff=3.810 d=2.475
+T5 independent: DE=1.00 k_eff=8.000 d=1.507
+== T6 ==
+T6a K=0: smallest U=5
+T6a K=1: smallest U=7
+T6a K=2: smallest U=9
+T6a K=3: smallest U=10
+T6b r=0: smallest lambda=0.285 (P=0.812)
+T6b r=0.25: smallest lambda=0.62 (P=0.801)
+T6c P(criterion) lambda=0.30 r=0: 0.844
+T6d K=0: smallest U=8
+T6d K=1: smallest U=12
+T6d K=2: smallest U=15
+T6d K=3: smallest U=18
+T6d (b, r=0) smallest lambda=0.215 (P=0.807)
+== T7 ==
+T7a n=8: 0.274
+T7a n=12: 0.360
+T7a n=16: 0.438
+T7b W2 n=8: 0.050
+T7b W2 n=16: 0.132
+T7c W3 n=8: 0.166
+T7c W3 n=16: 0.682
