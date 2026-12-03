@@ -1,0 +1,6 @@
+42422765 PMC13343157 Y Y 10.1016/j.omta.2026.201791 Neuron-specific WWOX gene therapy produces dose-dependent, durable res
+42128308 None N N 10.1016/j.nbd.2026.107446 WWOX in brain development and disease: Molecular mechanisms and therap
+34747138 PMC8649866 Y Y 10.15252/emmm.202114599 Neonatal neuronal WWOX gene therapy rescues Wwox null phenotypes.
+34831305 PMC8623516 Y Y 10.3390/cells10113082 WWOX-Related Neurodevelopmental Disorders: Models and Future Perspecti
+34634460 PMC8609180 Y Y 10.1016/j.nbd.2021.105529 Altered neocortical oscillations and cellular excitability in an in vi
+36828035 PMC10835625 Y Y 10.1016/j.pneurobio.2023.102425 WWOX P47T partial loss-of-function mutation induces epilepsy, progress
