@@ -1,0 +1,11 @@
+set	cut_pp	n	k	fraction	CP_lo	CP_hi
+S1_first_exonic_base_AG_acceptor	10	10	4	0.4000	0.1216	0.7376
+S1_first_exonic_base_AG_acceptor	20	10	2	0.2000	0.0252	0.5561
+S1_first_base_G>A_any_context	10	2	1	0.5000	0.0126	0.9874
+S1_first_base_G>A_any_context	20	2	1	0.5000	0.0126	0.9874
+S2_rule	10	0	0	nan	nan	nan
+S2_rule	20	0	0	nan	nan	nan
+last_exonic_base_all_comparison_only	10	17	12	0.7059	0.4404	0.8969
+last_exonic_base_all_comparison_only	20	17	11	0.6471	0.3833	0.8579
+exon_internal_all_comparison_only	10	1022	234	0.2290	0.2035	0.2560
+exon_internal_all_comparison_only	20	1022	84	0.0822	0.0661	0.1007
