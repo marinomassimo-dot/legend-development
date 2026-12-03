@@ -1,0 +1,16 @@
+burst share 0.8571, yield per animal 1.75
+bursting slices needed  9 -> knockout slices to cut per arm 11
+bursting slices needed 11 -> knockout slices to cut per arm 13
+bursting slices needed 13 -> knockout slices to cut per arm 16
+bursting slices needed 16 -> knockout slices to cut per arm 19
+bursting slices needed 22 -> knockout slices to cut per arm 26
+clustered case of the addendum: 9 x (1 + 0.75 x 0.5) = 12.375 -> 13 bursting -> 16 to cut
+
+arms     printed in addendum    recomputed from 9 / 13 bursting from the brief's 11 / 16 bursting
+3        19 (28)                19 (28)                      23 (33)                     
+4        26 (37)                26 (37)                      30 (44)                     
+5        32 (46)                32 (46)                      38 (55)                     
+7        44 (64)                44 (64)                      52 (76)                     
+9        57 (83)                57 (83)                      67 (98)                     
+
+Brief section 5, four arms, 13 to 19 slices cut: 30 to 44 animals (the brief prints 30 to 44).
