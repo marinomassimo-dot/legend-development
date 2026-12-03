@@ -1,0 +1,29 @@
+PASS M1 F full primer in 15.4
+PASS M1 R full primer in 15.4
+PASS M2P F full primer in 15.4
+PASS M2P R full primer in 15.4
+PASS E8 F full primer in 15.4
+PASS E8 R full primer in 15.4
+PASS COL4A5_ex34 F full primer in 15.4
+PASS COL4A5_ex34 insert coordinates and length in 15.4
+PASS COL4A5_ex34 R full primer in 15.4
+PASS COL4A5_ex34 insert coordinates and length in 15.4
+PASS COL4A5_ex35 F full primer in 15.4
+PASS COL4A5_ex35 insert coordinates and length in 15.4
+PASS COL4A5_ex35 R full primer in 15.4
+PASS COL4A5_ex35 insert coordinates and length in 15.4
+PASS exon 34 sizes
+PASS exon 35 sizes
+PASS insert lengths
+PASS exon coordinates 34
+PASS exon coordinates 35
+PASS M2' normal V2 484 / skipped 377 / 2-nt 482
+PASS M1 216 / 214
+PASS ex 8 control 374
+PASS 13 core constructs
+PASS 78 preparations, 26 clones
+PASS 160 capillary samples (78+78+4)
+PASS series 72 and curves 45 injections
+PASS optional 24 preparations
+PASS example delta 0.0467 below 0.05
+ALL PASS
