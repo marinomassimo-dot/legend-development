@@ -1,0 +1,280 @@
+
+====================================================================================================
+G1  Reach of ABSENT: exact power of two one-sided t tests (TOST), unpaired, n per arm, true difference 0, alpha 0.05 each
+====================================================================================================
+Margin in SD units of the within-group SD (the brief's standardised margin is 1.0 in units of the blinded pooled pilot SD).
+   n/arm  margin 0.75  margin 1.00  margin 1.50
+      5       0.011        0.069        0.418  
+      8       0.035        0.235        0.772  
+     10       0.077        0.391        0.886  
+     12       0.146        0.534        0.944  
+     16       0.333        0.737        0.988  
+     20       0.506        0.856        0.997  
+     24       0.640        0.923        0.999  
+     32       0.814        0.979        1.000  
+     40       0.907        0.995        1.000  
+Smallest n per arm reaching power 0.80 / 0.90 (exact, true difference 0):
+   margin 0.75 SD: n(0.80) = 32, n(0.90) = 40
+   margin 1.00 SD: n(0.80) = 18, n(0.90) = 23
+   margin 1.50 SD: n(0.80) = 9, n(0.90) = 11
+Smallest margin (SD units) at which n per arm reaches power 0.80:
+   n=8: 1.540, n=12: 1.233, n=16: 1.059, n=20: 0.942, n=24: 0.858
+Sensitivity to a non-zero true difference, margin 1.0 SD (power of the equivalence claim):
+   n/arm   theta=0   theta=0.25  theta=0.5
+      8      0.235     0.210     0.150
+     16      0.737     0.631     0.390
+     20      0.856     0.740     0.462
+Cross-check by simulation (200,000 draws, seed 398), margin 1.0 SD, true difference 0:
+   n= 8: simulated 0.2346, exact 0.2348
+   n=12: simulated 0.5332, exact 0.5337
+   n=16: simulated 0.7378, exact 0.7368
+   n=20: simulated 0.8564, exact 0.8558
+For log DI (margin 0.64 log units), n = 8 per arm, true difference 0, exact power by the SD of the per-animal log index
+   (0.43 / 0.64 / 0.85 are the brief's own break-even SDs, not estimates of the spread):
+   SD 0.43: margin/SD = 1.49: n=8: 0.763, n=12: 0.941, n=16: 0.986, n=20: 0.997
+   SD 0.64: margin/SD = 1.00: n=8: 0.235, n=12: 0.534, n=16: 0.737, n=20: 0.856
+   SD 0.85: margin/SD = 0.75: n=8: 0.036, n=12: 0.150, n=16: 0.339, n=20: 0.512
+Smallest n per arm for power 0.80 at the log DI margin 0.64:  SD 0.43: 9, SD 0.64: 18, SD 0.85: 31
+
+====================================================================================================
+G1 options: animals and litters of Stage 1 if arms A1 and A2 go to n per arm (A3 8, A4 8 + 8 controls, S1 8 + 4 unchanged)
+====================================================================================================
+   conditional cross, 1.75 knockouts per litter of 7 (litters rounded up to whole litters)
+   A1=A2    knockouts  controls  animals  litters   extra animals vs baseline  extra litters
+      8         40        36       76      23            0                  0
+     12         48        44       92      28           16                  5
+     16         56        52      108      32           32                  9
+     20         64        60      124      37           48                 14
+     24         72        68      140      42           64                 19
+
+====================================================================================================
+G1 sequential option: pilot of the first 5 pairs fixes the blinded pooled SD (10 animals, 9 d.f.), then a stated rule on n
+====================================================================================================
+Decision rule (computed): let m_hat = (absolute margin fixed by the laboratory before unblinding) / (blinded pooled SD of the pilot).
+   n per arm is the smallest of 8, 12, 16, 20, 24 whose exact TOST power at true difference 0 and margin m_hat is at least 0.80:
+   n =  8 if m_hat >= 1.540
+   n = 12 if m_hat >= 1.233 and < 1.540
+   n = 16 if m_hat >= 1.059 and < 1.233
+   n = 20 if m_hat >= 0.942 and < 1.059
+   n = 24 if m_hat >= 0.858 and < 0.942
+   m_hat < 0.858: no equivalence claim for that readout (it can be PRESENT or NOT SHOWN, never ABSENT); n stays 8.
+Operating characteristics by simulation (seed 398, 200,000 draws per row; pilot = first 5 per arm, final analysis uses the first n per arm,
+including the pilot animals; the final TOST uses the final within-group SD; true sigma = 1, so the true margin m0 = absolute margin):
+   m0    P(n=8) P(12) P(16) P(20) P(24) P(no-claim)  mean n/arm(excl.no-claim)  P(ABSENT shown)   fixed-8   fixed-16  fixed-20  fixed-24   mean n/arm(all, no-claim = 8)  fixed n = round(mean): power
+   0.50  0.000 0.002 0.006 0.011 0.018    0.962         20.71                 0.005        0.001     0.008     0.030     0.083      8.49                     n=8: 0.001
+   0.75  0.011 0.040 0.075 0.105 0.120    0.649         19.23                 0.195        0.035     0.333     0.506     0.640     11.94                     n=12: 0.146
+   1.00  0.076 0.175 0.216 0.192 0.140    0.201         16.72                 0.624        0.235     0.737     0.856     0.923     14.96                     n=15: 0.695
+   1.25  0.254 0.332 0.230 0.113 0.047    0.024         13.40                 0.848        0.537     0.930     0.975     0.991     13.27                     n=13: 0.853
+   1.50  0.520 0.332 0.114 0.028 0.005    0.001         10.66                 0.918        0.772     0.988     0.997     0.999     10.66                     n=11: 0.920
+   2.00  0.914 0.081 0.005 0.000 0.000    0.000          8.36                 0.981        0.969     1.000     1.000     1.000      8.36                     n=8: 0.969
+   3.00  1.000 0.000 0.000 0.000 0.000    0.000          8.00                 1.000        1.000     1.000     1.000     1.000      8.00                     n=8: 1.000
+Type I error check of the rule: true difference exactly at the margin (H0 boundary), P(ABSENT claimed) should be <= 0.05:
+   margin 1.0 SD, true difference = 1.0: P(claim) = 0.0485
+   margin 1.5 SD, true difference = 1.5: P(claim) = 0.0602
+
+====================================================================================================
+G1 standardised margin: the brief fixes the margin as 1.0 x the blinded pooled SD of the pilot (so m_hat is 1.0 by construction)
+====================================================================================================
+The realised margin in true-SD units is s_b / sigma, where s_b is the pilot SD (9 d.f.).  Power of the equivalence claim at true difference 0,
+averaged exactly over the distribution of s_b (1000-point midpoint quantile grid of the chi distribution), by final n per arm:
+   quantiles of s_b / sigma: 5 % 0.61, 25 % 0.81, 50 % 0.96, 75 % 1.12, 95 % 1.37
+   n =  8: fixed-margin-at-1.0 power 0.235;  averaged over the pilot SD error 0.247
+   n = 12: fixed-margin-at-1.0 power 0.534;  averaged over the pilot SD error 0.466
+   n = 16: fixed-margin-at-1.0 power 0.737;  averaged over the pilot SD error 0.630
+   n = 20: fixed-margin-at-1.0 power 0.856;  averaged over the pilot SD error 0.741
+   n = 24: fixed-margin-at-1.0 power 0.923;  averaged over the pilot SD error 0.815
+   n = 32: fixed-margin-at-1.0 power 0.979;  averaged over the pilot SD error 0.901
+
+====================================================================================================
+G2  Arm A4: litters and animals per route (7 pups per litter, 1/4 knockouts: knockouts per litter ~ Binomial(7, 0.25))
+====================================================================================================
+   chance a litter has at least one knockout: 0.867
+   number of litters L needed so that at least k litters have a knockout, with probability 0.5 / 0.8 / 0.9:
+      k =  5 litters with a knockout: L = 6, 6, 7
+      k =  7 litters with a knockout: L = 8, 9, 10
+      k =  8 litters with a knockout: L = 9, 10, 11
+      k = 10 litters with a knockout: L = 11, 13, 13
+   number of litters needed so that at least K knockouts are obtained, with probability 0.5 / 0.8 / 0.9 (K total knockouts ~ Binomial(7L, 0.25)):
+      K =  8 knockouts: L = 5, 6, 7   (mean-based, 1.75 per litter: 5)
+      K = 16 knockouts: L = 9, 11, 12   (mean-based, 1.75 per litter: 10)
+
+Route table (A4 = 8 knockouts + 8 treated controls harvested at P12; A2 untreated comparator 8 + 8 exists in Stage 1):
+   route                         extra animals   litters for A4                      treatment unit           suppression comparator
+   per-pup, own litters             16           5 (mean; 8 KO)                       animal, within litter    A2 untreated knockouts, 24 pup-days
+   per-pup, shared with A2          16           10 litters carry A2 + A4 (16 KO)      animal, within litter    same litters, within-litter allocation
+   dam treated                      16 or more   9 (80 %) to 10 (90 %) litters give 7 litters with a knockout    litter                   A2 untreated litters; treatment varies only between litters
+   no-suppression satellite          0           0 extra                             none                     none: the table rows that need A4 stay unreachable
+
+Design effect when the litter is the treatment unit (dam route).  ASSUMPTION: intra-litter correlation rho 0.1 to 0.5, none printed anywhere; DE = 1 + (m - 1) rho;
+m = harvested animals per litter in A4.  Effective animals per arm = 8 / DE.  Smallest standardised difference with power 0.80 (two-sided 0.05 t test, unpaired,
+fractional d.f. = 2 k_eff - 2, exact noncentral t by integration; compare 1.507 at 8 real animals per arm in ADV-390):
+   m (animals/litter)  rho    DE    k_eff   min detectable d
+     3.2              0.1    1.22   6.56     1.698
+     3.2              0.3    1.66   4.82     2.077
+     3.2              0.5    2.10   3.81     2.475
+     2.0              0.1    1.10   7.27     1.594
+     2.0              0.3    1.30   6.15     1.767
+     2.0              0.5    1.50   5.33     1.938
+     1.6              0.1    1.06   7.55     1.560
+     1.6              0.3    1.18   6.78     1.664
+     1.6              0.5    1.30   6.15     1.767
+   (m = 3.2: 16 animals in 5 litters; m = 2.0: 16 animals in 8 litters; m = 1.6: 16 animals in 10 litters.  Baseline 8 per arm independent animals: 1.507)
+   Exact permutation floors with litters as units (smallest one-sided p): unpaired L per group = 5: 0.0040, 7: 0.00029; litter-matched sign flip L pairs = 5: 0.0312, 7: 0.0078
+
+====================================================================================================
+G2  Suppression criterion: which untreated event rate makes the criterion checkable (events per pup-day, P9 to P12 = 3 days)
+====================================================================================================
+Criterion (brief Section 4): treated events per pup-day <= half the untreated, and the exact one-sided 95 % (two-sided 90 %) interval of the ratio excludes 1.
+Conditional on the total N of events, the treated count k ~ Binomial(N, p0) with p0 = Tt / (Tt + Tu); pass if k/Tt <= 0.5 u/Tu and the Clopper-Pearson
+upper 95 % bound of k/N is below p0.  Poisson events, no between-animal overdispersion (so the numbers are floors).
+
+   untreated A2 knockouts only: 8 x 3 = 24 pup-days; treated 8 x 3 = 24 pup-days
+   minimum untreated events for the criterion, by treated events: 0 treated -> 5, 1 treated -> 7, 2 treated -> 9, 3 treated -> 10
+   untreated rate (events per pup-day) at which P(criterion met) first reaches 0.50 / 0.80 / 0.90, by true suppression r = treated rate / untreated rate;
+   and the expected number of untreated events and of events per untreated knockout over the 3-day window at that rate:
+      r = 0.00:  P>=0.5: lambda=0.195 (E untreated events   4.7; per knockout 0.58); P>=0.8: lambda=0.285 (E untreated events   6.8; per knockout 0.85); P>=0.9: lambda=0.335 (E untreated events   8.0; per knockout 1.00)
+      r = 0.25:  P>=0.5: lambda=0.350 (E untreated events   8.4; per knockout 1.05); P>=0.8: lambda=0.620 (E untreated events  14.9; per knockout 1.86); P>=0.9: lambda=0.820 (E untreated events  19.7; per knockout 2.46)
+      r = 0.50:  P>=0.5: lambda=0.860 (E untreated events  20.6; per knockout 2.58); P>=0.8: not reached (max over rates 0.528); P>=0.9: not reached (max over rates 0.528)
+   P(criterion met) for chosen rates (r = 0 / 0.25):
+      lambda = 0.10 per pup-day (E untreated events   2.4): 0.096 / 0.057
+      lambda = 0.21 per pup-day (E untreated events   5.0): 0.566 / 0.267
+      lambda = 0.30 per pup-day (E untreated events   7.2): 0.844 / 0.428
+      lambda = 0.40 per pup-day (E untreated events   9.6): 0.962 / 0.580
+      lambda = 0.50 per pup-day (E untreated events  12.0): 0.992 / 0.700
+      lambda = 0.75 per pup-day (E untreated events  18.0): 1.000 / 0.873
+      lambda = 1.00 per pup-day (E untreated events  24.0): 1.000 / 0.947
+
+   A2 + S1 untreated knockouts pooled: 16 x 3 = 48 pup-days (an option, not in the brief); treated 8 x 3 = 24 pup-days
+   minimum untreated events for the criterion, by treated events: 0 treated -> 8, 1 treated -> 12, 2 treated -> 15, 3 treated -> 18
+   untreated rate (events per pup-day) at which P(criterion met) first reaches 0.50 / 0.80 / 0.90, by true suppression r = treated rate / untreated rate;
+   and the expected number of untreated events and of events per untreated knockout over the 3-day window at that rate:
+      r = 0.00:  P>=0.5: lambda=0.160 (E untreated events   7.7; per knockout 0.48); P>=0.8: lambda=0.215 (E untreated events  10.3; per knockout 0.64); P>=0.9: lambda=0.250 (E untreated events  12.0; per knockout 0.75)
+      r = 0.25:  P>=0.5: lambda=0.275 (E untreated events  13.2; per knockout 0.82); P>=0.8: lambda=0.480 (E untreated events  23.0; per knockout 1.44); P>=0.9: lambda=0.625 (E untreated events  30.0; per knockout 1.87)
+      r = 0.50:  P>=0.5: lambda=0.680 (E untreated events  32.6; per knockout 2.04); P>=0.8: not reached (max over rates 0.526); P>=0.9: not reached (max over rates 0.526)
+   P(criterion met) for chosen rates (r = 0 / 0.25):
+      lambda = 0.10 per pup-day (E untreated events   4.8): 0.113 / 0.064
+      lambda = 0.21 per pup-day (E untreated events  10.1): 0.787 / 0.356
+      lambda = 0.30 per pup-day (E untreated events  14.4): 0.975 / 0.554
+      lambda = 0.40 per pup-day (E untreated events  19.2): 0.999 / 0.717
+      lambda = 0.50 per pup-day (E untreated events  24.0): 1.000 / 0.822
+      lambda = 0.75 per pup-day (E untreated events  36.0): 1.000 / 0.944
+      lambda = 1.00 per pup-day (E untreated events  48.0): 1.000 / 0.974
+
+====================================================================================================
+G4  Block table: power of the age-by-genotype interaction and of each row of the table
+====================================================================================================
+Model (SCENARIO, provisional numerical readings for computing only; the brief has none): means of six cells (A1, A2, A4; knockout and control), n animals per cell,
+common SD 1, pooled over the six cells (6 (n-1) d.f.).  d1, d2, d4 = knockout minus control in A1, A2, A4 (a deficit is positive).
+interaction I = d2 - d1 (variance 4/n); suppression contrast R4 = d2 - d4 (variance 4/n; correlation 0.5 with I through d2).
+PRESENT leg: one-sided t test at 0.0125 (smallest Holm threshold) on d.  'I larger than zero': one-sided 0.05.
+'No change' / 'not larger' legs: the one-sided 95 % bound excludes an extra deficit of half the A1 deficit (+-0.5 e1 margin; TOST for no change).
+ABSENT at an age: TOST with margin 1.0 SD (the brief's standardised margin).  'A4 smaller than A2 by at least half the extra deficit': lower 95 % bound of R4 > 0.5 x.
+e1 = A1 deficit in SD units; e1 = 1.5 is the size that 8 per arm unpaired just detects with power 0.80 (d = 1.507, ADV-390); x = extra deficit at A2 = 0.5 e1 (SCENARIO).
+
+Single-claim exact powers of the interaction alone (one-sided 0.05; I true = shown; variance 4/n, 6 (n-1) d.f.):
+   e1     I true       n=8      n=12     n=16
+   1.5    0.75       0.274     0.360     0.438
+   1.5    1.50       0.671     0.823     0.909
+   2.0    1.00       0.400     0.528     0.633
+   2.0    2.00       0.872     0.963     0.990
+   3.0    1.50       0.671     0.823     0.909
+   3.0    3.00       0.994     1.000     1.000
+Exact power of 'interaction not larger' (upper 95 % bound < 0.5 e1, true I = 0):
+   e1 = 1.5: n=8: 0.274    n=12: 0.360    n=16: 0.438
+   e1 = 2.0: n=8: 0.400    n=12: 0.528    n=16: 0.633
+   e1 = 3.0: n=8: 0.671    n=12: 0.823    n=16: 0.909
+
+Row-level power, e1 = 1.5 SD (x = 0.75 SD), 200000 draws per cell of the table, seed 398; single legs, then joint, then minimum and product of the legs:
+  n = 8 per cell
+     R1 one block (A1 deficit, A2 same, A4 same)                            joint 0.000 | min leg 0.000, product 0.000 | A1 PRESENT 0.749; I not larger (upper bound < 0.5 e1) 0.274; A4 no change (TOST +-0.5 e1) 0.000
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)              joint 0.050 | min leg 0.130, product 0.027 | A1 PRESENT 0.747; I > 0 0.273; A4 smaller by >= x/2 0.130
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)                    joint 0.165 | min leg 0.256, product 0.129 | A1 ABSENT (TOST 1.0) 0.256; A2 PRESENT 0.748; A4 smaller (R4 > 0) 0.672
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)           joint 0.000 | min leg 0.000, product 0.000 | A1 ABSENT (TOST 1.0) 0.254; A2 PRESENT 0.748; A4 no change (TOST +-0.5 e1) 0.000
+     R5 no block (A1 none, A2 none)                                         joint 0.082 | min leg 0.255, product 0.065 | A1 ABSENT (TOST 1.0) 0.255; A2 ABSENT (TOST 1.0) 0.256
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = A2)     joint 0.000 | min leg 0.000, product 0.000 | A1 PRESENT 0.748; I > 0 0.273; A4 no change (TOST +-0.5 e1) 0.000
+  n = 12 per cell
+     R1 one block (A1 deficit, A2 same, A4 same)                            joint 0.000 | min leg 0.000, product 0.000 | A1 PRESENT 0.914; I not larger (upper bound < 0.5 e1) 0.361; A4 no change (TOST +-0.5 e1) 0.000
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)              joint 0.095 | min leg 0.158, product 0.052 | A1 PRESENT 0.912; I > 0 0.361; A4 smaller by >= x/2 0.158
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)                    joint 0.453 | min leg 0.564, product 0.424 | A1 ABSENT (TOST 1.0) 0.564; A2 PRESENT 0.914; A4 smaller (R4 > 0) 0.823
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)           joint 0.000 | min leg 0.000, product 0.000 | A1 ABSENT (TOST 1.0) 0.564; A2 PRESENT 0.914; A4 no change (TOST +-0.5 e1) 0.000
+     R5 no block (A1 none, A2 none)                                         joint 0.326 | min leg 0.565, product 0.320 | A1 ABSENT (TOST 1.0) 0.565; A2 ABSENT (TOST 1.0) 0.566
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = A2)     joint 0.000 | min leg 0.000, product 0.000 | A1 PRESENT 0.914; I > 0 0.360; A4 no change (TOST +-0.5 e1) 0.000
+  n = 16 per cell
+     R1 one block (A1 deficit, A2 same, A4 same)                            joint 0.002 | min leg 0.004, product 0.002 | A1 PRESENT 0.974; I not larger (upper bound < 0.5 e1) 0.437; A4 no change (TOST +-0.5 e1) 0.004
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)              joint 0.131 | min leg 0.184, product 0.078 | A1 PRESENT 0.974; I > 0 0.438; A4 smaller by >= x/2 0.184
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)                    joint 0.679 | min leg 0.754, product 0.667 | A1 ABSENT (TOST 1.0) 0.754; A2 PRESENT 0.974; A4 smaller (R4 > 0) 0.909
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)           joint 0.004 | min leg 0.005, product 0.004 | A1 ABSENT (TOST 1.0) 0.752; A2 PRESENT 0.974; A4 no change (TOST +-0.5 e1) 0.005
+     R5 no block (A1 none, A2 none)                                         joint 0.573 | min leg 0.755, product 0.571 | A1 ABSENT (TOST 1.0) 0.756; A2 ABSENT (TOST 1.0) 0.755
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = A2)     joint 0.003 | min leg 0.005, product 0.002 | A1 PRESENT 0.974; I > 0 0.439; A4 no change (TOST +-0.5 e1) 0.005
+
+Row-level power, e1 = 2.0 SD (x = 1.0 SD), 200000 draws per cell of the table, seed 398; single legs, then joint, then minimum and product of the legs:
+  n = 8 per cell
+     R1 one block (A1 deficit, A2 same, A4 same)                            joint 0.003 | min leg 0.004, product 0.002 | A1 PRESENT 0.950; I not larger (upper bound < 0.5 e1) 0.400; A4 no change (TOST +-0.5 e1) 0.004
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)              joint 0.115 | min leg 0.172, product 0.065 | A1 PRESENT 0.949; I > 0 0.401; A4 smaller by >= x/2 0.172
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)                    joint 0.224 | min leg 0.255, product 0.211 | A1 ABSENT (TOST 1.0) 0.255; A2 PRESENT 0.949; A4 smaller (R4 > 0) 0.873
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)           joint 0.003 | min leg 0.005, product 0.001 | A1 ABSENT (TOST 1.0) 0.255; A2 PRESENT 0.949; A4 no change (TOST +-0.5 e1) 0.005
+     R5 no block (A1 none, A2 none)                                         joint 0.083 | min leg 0.254, product 0.065 | A1 ABSENT (TOST 1.0) 0.254; A2 ABSENT (TOST 1.0) 0.256
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = A2)     joint 0.003 | min leg 0.005, product 0.002 | A1 PRESENT 0.950; I > 0 0.400; A4 no change (TOST +-0.5 e1) 0.005
+  n = 12 per cell
+     R1 one block (A1 deficit, A2 same, A4 same)                            joint 0.047 | min leg 0.079, product 0.042 | A1 PRESENT 0.995; I not larger (upper bound < 0.5 e1) 0.527; A4 no change (TOST +-0.5 e1) 0.079
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)              joint 0.173 | min leg 0.216, product 0.114 | A1 PRESENT 0.995; I > 0 0.529; A4 smaller by >= x/2 0.216
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)                    joint 0.543 | min leg 0.564, product 0.540 | A1 ABSENT (TOST 1.0) 0.564; A2 PRESENT 0.995; A4 smaller (R4 > 0) 0.963
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)           joint 0.051 | min leg 0.079, product 0.044 | A1 ABSENT (TOST 1.0) 0.563; A2 PRESENT 0.995; A4 no change (TOST +-0.5 e1) 0.079
+     R5 no block (A1 none, A2 none)                                         joint 0.326 | min leg 0.563, product 0.318 | A1 ABSENT (TOST 1.0) 0.563; A2 ABSENT (TOST 1.0) 0.566
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = A2)     joint 0.047 | min leg 0.079, product 0.041 | A1 PRESENT 0.995; I > 0 0.526; A4 no change (TOST +-0.5 e1) 0.079
+  n = 16 per cell
+     R1 one block (A1 deficit, A2 same, A4 same)                            joint 0.178 | min leg 0.266, product 0.169 | A1 PRESENT 1.000; I not larger (upper bound < 0.5 e1) 0.634; A4 no change (TOST +-0.5 e1) 0.266
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)              joint 0.222 | min leg 0.257, product 0.163 | A1 PRESENT 1.000; I > 0 0.633; A4 smaller by >= x/2 0.257
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)                    joint 0.747 | min leg 0.755, product 0.747 | A1 ABSENT (TOST 1.0) 0.755; A2 PRESENT 1.000; A4 smaller (R4 > 0) 0.990
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)           joint 0.205 | min leg 0.266, product 0.201 | A1 ABSENT (TOST 1.0) 0.756; A2 PRESENT 1.000; A4 no change (TOST +-0.5 e1) 0.266
+     R5 no block (A1 none, A2 none)                                         joint 0.572 | min leg 0.755, product 0.570 | A1 ABSENT (TOST 1.0) 0.755; A2 ABSENT (TOST 1.0) 0.755
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = A2)     joint 0.177 | min leg 0.265, product 0.167 | A1 PRESENT 1.000; I > 0 0.632; A4 no change (TOST +-0.5 e1) 0.265
+
+Row-level power, e1 = 3.0 SD (x = 1.5 SD), 200000 draws per cell of the table, seed 398; single legs, then joint, then minimum and product of the legs:
+  n = 8 per cell
+     R1 one block (A1 deficit, A2 same, A4 same)                            joint 0.245 | min leg 0.342, product 0.229 | A1 PRESENT 1.000; I not larger (upper bound < 0.5 e1) 0.670; A4 no change (TOST +-0.5 e1) 0.342
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)              joint 0.242 | min leg 0.273, product 0.184 | A1 PRESENT 1.000; I > 0 0.673; A4 smaller by >= x/2 0.273
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)                    joint 0.255 | min leg 0.256, product 0.255 | A1 ABSENT (TOST 1.0) 0.256; A2 PRESENT 1.000; A4 smaller (R4 > 0) 0.994
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)           joint 0.105 | min leg 0.256, product 0.088 | A1 ABSENT (TOST 1.0) 0.256; A2 PRESENT 1.000; A4 no change (TOST +-0.5 e1) 0.343
+     R5 no block (A1 none, A2 none)                                         joint 0.082 | min leg 0.255, product 0.065 | A1 ABSENT (TOST 1.0) 0.255; A2 ABSENT (TOST 1.0) 0.255
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = A2)     joint 0.246 | min leg 0.343, product 0.231 | A1 PRESENT 1.000; I > 0 0.672; A4 no change (TOST +-0.5 e1) 0.343
+  n = 12 per cell
+     R1 one block (A1 deficit, A2 same, A4 same)                            joint 0.549 | min leg 0.644, product 0.530 | A1 PRESENT 1.000; I not larger (upper bound < 0.5 e1) 0.823; A4 no change (TOST +-0.5 e1) 0.644
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)              joint 0.341 | min leg 0.360, product 0.296 | A1 PRESENT 1.000; I > 0 0.822; A4 smaller by >= x/2 0.360
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)                    joint 0.564 | min leg 0.564, product 0.564 | A1 ABSENT (TOST 1.0) 0.564; A2 PRESENT 1.000; A4 smaller (R4 > 0) 1.000
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)           joint 0.371 | min leg 0.563, product 0.364 | A1 ABSENT (TOST 1.0) 0.563; A2 PRESENT 1.000; A4 no change (TOST +-0.5 e1) 0.646
+     R5 no block (A1 none, A2 none)                                         joint 0.326 | min leg 0.564, product 0.319 | A1 ABSENT (TOST 1.0) 0.564; A2 ABSENT (TOST 1.0) 0.565
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = A2)     joint 0.548 | min leg 0.645, product 0.531 | A1 PRESENT 1.000; I > 0 0.823; A4 no change (TOST +-0.5 e1) 0.645
+  n = 16 per cell
+     R1 one block (A1 deficit, A2 same, A4 same)                            joint 0.756 | min leg 0.817, product 0.743 | A1 PRESENT 1.000; I not larger (upper bound < 0.5 e1) 0.909; A4 no change (TOST +-0.5 e1) 0.817
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)              joint 0.428 | min leg 0.439, product 0.399 | A1 PRESENT 1.000; I > 0 0.909; A4 smaller by >= x/2 0.439
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)                    joint 0.756 | min leg 0.756, product 0.756 | A1 ABSENT (TOST 1.0) 0.756; A2 PRESENT 1.000; A4 smaller (R4 > 0) 1.000
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)           joint 0.617 | min leg 0.754, product 0.616 | A1 ABSENT (TOST 1.0) 0.754; A2 PRESENT 1.000; A4 no change (TOST +-0.5 e1) 0.817
+     R5 no block (A1 none, A2 none)                                         joint 0.571 | min leg 0.754, product 0.568 | A1 ABSENT (TOST 1.0) 0.754; A2 ABSENT (TOST 1.0) 0.754
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = A2)     joint 0.754 | min leg 0.816, product 0.741 | A1 PRESENT 1.000; I > 0 0.908; A4 no change (TOST +-0.5 e1) 0.816
+
+====================================================================================================
+G4 larger n: joint row power at n per cell up to 48 (Monte Carlo, 60,000 draws per cell of the table, seed 398)
+====================================================================================================
+Same legs and worlds as above.  Smallest listed n per cell with joint power >= 0.80 is marked.
+  e1 = 1.5 SD
+     R1 one block (A1 deficit, A2 same, A4 same)                    8:0.00 12:0.00 16:0.00 20:0.02 24:0.09 32:0.25 40:0.42 48:0.56   first n with >=0.80: None
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)      8:0.05 12:0.09 16:0.13 20:0.17 24:0.19 32:0.24 40:0.30 48:0.34   first n with >=0.80: None
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)            8:0.16 12:0.45 16:0.68 20:0.83 24:0.91 32:0.98 40:0.99 48:1.00   first n with >=0.80: 20
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)   8:0.00 12:0.00 16:0.00 20:0.04 24:0.14 32:0.36 40:0.53 48:0.66   first n with >=0.80: None
+     R5 no block (A1 none, A2 none)                                 8:0.08 12:0.33 16:0.57 20:0.75 24:0.86 32:0.96 40:0.99 48:1.00   first n with >=0.80: 24
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = 8:0.00 12:0.00 16:0.00 20:0.02 24:0.09 32:0.26 40:0.42 48:0.56   first n with >=0.80: None
+  e1 = 2.0 SD
+     R1 one block (A1 deficit, A2 same, A4 same)                    8:0.00 12:0.05 16:0.18 20:0.33 24:0.46 32:0.68 40:0.82 48:0.90   first n with >=0.80: 40
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)      8:0.11 12:0.17 16:0.22 20:0.27 24:0.31 32:0.39 40:0.47 48:0.53   first n with >=0.80: None
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)            8:0.23 12:0.54 16:0.75 20:0.86 24:0.93 32:0.98 40:1.00 48:1.00   first n with >=0.80: 20
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)   8:0.00 12:0.05 16:0.20 20:0.38 24:0.53 32:0.74 40:0.86 48:0.93   first n with >=0.80: 40
+     R5 no block (A1 none, A2 none)                                 8:0.08 12:0.32 16:0.57 20:0.75 24:0.86 32:0.96 40:0.99 48:1.00   first n with >=0.80: 24
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = 8:0.00 12:0.05 16:0.18 20:0.33 24:0.46 32:0.68 40:0.82 48:0.90   first n with >=0.80: 40
+  e1 = 3.0 SD
+     R1 one block (A1 deficit, A2 same, A4 same)                    8:0.25 12:0.55 16:0.75 20:0.87 24:0.94 32:0.99 40:1.00 48:1.00   first n with >=0.80: 20
+     R2 two blocks (A1 deficit, A2 larger by x, A4 back to A1)      8:0.24 12:0.34 16:0.43 20:0.51 24:0.57 32:0.68 40:0.76 48:0.83   first n with >=0.80: 48
+     R3 seizure-dependent (A1 none, A2 deficit, A4 none)            8:0.26 12:0.57 16:0.76 20:0.87 24:0.93 32:0.98 40:1.00 48:1.00   first n with >=0.80: 20
+     R4 age-dependent, not seizure (A1 none, A2 deficit, A4 = A2)   8:0.10 12:0.37 16:0.62 20:0.79 24:0.89 32:0.97 40:0.99 48:1.00   first n with >=0.80: 24
+     R5 no block (A1 none, A2 none)                                 8:0.08 12:0.32 16:0.57 20:0.75 24:0.86 32:0.96 40:0.99 48:1.00   first n with >=0.80: 24
+     R6 amplification not removed (A1 deficit, A2 larger by x, A4 = 8:0.24 12:0.55 16:0.75 20:0.87 24:0.94 32:0.99 40:1.00 48:1.00   first n with >=0.80: 20

@@ -931,3 +931,4 @@
 {"assessment": "HOST", "id": "ADV-398", "key": "pup-brief-power-and-arm-a4-design-options-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:50:08Z"}
 {"assessment": "HOST", "id": "ADV-399", "key": "cold-read-of-slice-brief-with-ampar-arm-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:08:23Z"}
 {"assessment": "HOST", "id": "ADV-400", "key": "cold-read-of-rna-brief-sections-13-14-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:08:23Z"}
+{"assessment": "HOST", "id": "ADV-401", "key": "outcome-to-decision-map-three-decisive-measurements-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T20:12:48Z"}
