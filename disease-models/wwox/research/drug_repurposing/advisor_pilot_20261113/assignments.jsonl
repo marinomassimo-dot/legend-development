@@ -927,3 +927,5 @@
 {"assessment": "HOST", "id": "ADV-394", "key": "public-splicing-assay-prior-via-open-archives-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:25:44Z"}
 {"assessment": "HOST", "id": "ADV-395", "key": "cold-read-of-pup-brief-and-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:25:44Z"}
 {"assessment": "HOST", "id": "ADV-396", "key": "perampanel-consolidated-addendum-claude-side-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:40:16Z"}
+{"assessment": "HOST", "id": "ADV-397", "key": "repudi2021-methods-primary-read-line-identity-events-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:50:08Z"}
+{"assessment": "HOST", "id": "ADV-398", "key": "pup-brief-power-and-arm-a4-design-options-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T19:50:08Z"}

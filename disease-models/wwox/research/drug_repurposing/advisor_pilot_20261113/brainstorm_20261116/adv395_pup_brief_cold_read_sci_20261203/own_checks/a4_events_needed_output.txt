@@ -1,0 +1,6 @@
+treated events 0 -> smallest total 5 = untreated 5 (point ratio 0.00, upper bound of the share 0.451)
+treated events 1 -> smallest total 8 = untreated 7 (point ratio 0.14, upper bound of the share 0.471)
+treated events 2 -> smallest total 11 = untreated 9 (point ratio 0.22, upper bound of the share 0.470)
+treated events 3 -> smallest total 13 = untreated 10 (point ratio 0.30, upper bound of the share 0.495)
+treated events 4 -> smallest total 16 = untreated 12 (point ratio 0.33, upper bound of the share 0.484)
+treated events 5 -> smallest total 18 = untreated 13 (point ratio 0.38, upper bound of the share 0.498)

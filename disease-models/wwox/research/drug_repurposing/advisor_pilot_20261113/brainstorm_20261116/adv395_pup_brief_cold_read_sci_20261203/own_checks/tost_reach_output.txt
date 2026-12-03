@@ -1,0 +1,12 @@
+t critical, one-sided 0.05, df=14: 1.761
+n per arm 8 | margin 1.0 SD, true difference 0 | TOST power 0.23384
+n per arm 12 | margin 1.0 SD, true difference 0 | TOST power 0.53677
+n per arm 16 | margin 1.0 SD, true difference 0 | TOST power 0.73545
+n per arm 20 | margin 1.0 SD, true difference 0 | TOST power 0.85582
+n per arm 24 | margin 1.0 SD, true difference 0 | TOST power 0.92216
+log DI SD 0.2 | margin/SD 3.2 | n=8 TOST power at true difference 0: 0.99998
+log DI SD 0.3 | margin/SD 2.13 | n=8 TOST power at true difference 0: 0.98371
+log DI SD 0.43 | margin/SD 1.49 | n=8 TOST power at true difference 0: 0.76305
+log DI SD 0.64 | margin/SD 1.0 | n=8 TOST power at true difference 0: 0.23384
+log DI SD 0.85 | margin/SD 0.75 | n=8 TOST power at true difference 0: 0.03544
+n=8: at true difference 0 the margin/SD must exceed 0.881 for the median sample to pass
