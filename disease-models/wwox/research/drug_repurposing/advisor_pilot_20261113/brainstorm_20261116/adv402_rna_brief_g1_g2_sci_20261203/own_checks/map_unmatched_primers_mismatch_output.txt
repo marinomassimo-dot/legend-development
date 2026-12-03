@@ -1,0 +1,25 @@
+# best placement (fewest mismatches over the full primer, both strands) of primers printed in open user papers that have no exact match on rat Ins2 (ENSRNOT00000027656); cDNA positions 1-based
+RIE3/Ins2-F-labelled AGGTCTGAAGGTCACGGGCC -> mismatches 2 strand - cDNA 276 - 295 
+  plus-strand window: GGCAGGTGACCTTCAGACCT 
+  primer as placed  : GGCCCGTGACCTTCAGACCT
+UPF1-paper forward GATCGATCCGCTTCCTGCCCC -> mismatches 3 strand + cDNA 65 - 85 
+  plus-strand window: TGTGGATCCGCTTCCTGCCCC 
+  primer as placed  : GATCGATCCGCTTCCTGCCCC
+
+Ins2 cDNA 250-330: CAACTGGAGCTGGGTGGAGGCCCGGGGGCAGGTGACCTTCAGACCTTGGCACTGGAGGTGGCCCGGCAGAAGCGCGGCATC
+
+# exon-3 primer printed in open papers, aligned to Ins2 cDNA 276-295 (reverse strand)
+printed primer  5'- AGGTCTGAAGGTCACGGGCC -3'
+Ins2 reference  5'- AGGTCTGAAGGTCACCTGCC -3'
+mismatch positions counted from the primer 5' end: [16, 17] of 20 ; i.e. from the primer 3' end: [5, 4]
+those positions on the cDNA (plus strand, 1-based): [280, 279]
+V2 reverse primer TGCCAAGGTCTGAAGGTCACCT covers cDNA 279-300; its 3' end pairs with cDNA 279; mismatch cDNA positions inside it: [280, 279]
+product of the printed pair on native Ins2 if forward 93-112 and reverse 276-295 (5' end to 5' end): 203 nt
+
+# exon-3 primer printed on rat Ins1: fewest mismatches 3 at strand -, cDNA 276-295
+
+# V2 reverse on rat Ins1: fewest mismatches 3 at strand -, cDNA 279-300
+
+# exon-3 primer printed on rat Ins2: fewest mismatches 2 at strand -, cDNA 276-295
+
+# V2 reverse on rat Ins2: fewest mismatches 0 at strand -, cDNA 279-300
