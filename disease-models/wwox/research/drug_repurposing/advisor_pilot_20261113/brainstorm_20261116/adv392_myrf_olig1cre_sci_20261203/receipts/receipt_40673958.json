@@ -1,0 +1,41 @@
+{
+ "event_id": "FTR-20261203-40673958-92",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "40673958",
+  "doi": "10.1007/s12264-025-01452-x"
+ },
+ "analysis_at": "2026-12-03T19:25Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-392 SCI: complete read of the paper text (abstract, introduction, methods, results, discussion, all six figure legends), Figure 1 viewed as an image, supplementary PDF (legends of Fig S1 to S3; S1 and S3 images viewed) from PMC13031610 via the Europe PMC REST fullTextXML and supplementaryFiles endpoints (CC BY 4.0); earlier reads FTR-20261105-40673958-06 (abstract, introduction) and FTR-20261203-40673958-78 (methods, results, Fig 1 legend)",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_remote",
+ "source_locator": "PMC13031610 full text and supplementary files via the Europe PMC REST fullTextXML and supplementaryFiles endpoints, fetched 2026-12-03; the europepmc.org article bin pages answered HTTP 403 with a challenge page (recorded, not worked around); bytes not saved in the repo; supplementary video not viewed",
+ "source_fingerprint": null,
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "not_present",
+  "figures": "captions_only",
+  "tables": "not_present",
+  "supplementary": "captions_only"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv392_myrf_olig1cre_sci_20261203/RESULT_ADV392_SCI_20261203.md"
+ ],
+ "evidence_basis": [
+  "Mouse, Olig1-Cre crossed to a Myrf conditional allele. Readouts BEFORE seizure onset: only the mossy-fibre IMF/SMF length ratio at P10 and P15 (Fig 1S; read from the image: P10 about 0.55 control against about 0.68 mutant, p = 0.0279; P15 about 0.6 against about 0.87, p = 0.0019; n >= 3 per the legend, animal unit not stated); supplementary Fig S1 shows MYRF immunostaining and gold myelin absent in retrosplenial cortex, corpus callosum, CA3 and dentate gyrus at P14 (images, no quantification, n not stated). Oligodendrocyte-lineage readouts that are quantified (SOX10+ density, MYRF+/SOX10 and CC1+/SOX10 ratios, Fig 1I,J) are at P15, the seizure age. No EEG in the Myrf line (EEG only in adult Adamts4 mice after provoked seizures); no reporter or fate-mapping data for the Olig1-Cre driver; the control genotype and any Cre-only control are not stated; survival n not stated. Not WWOX evidence; the drug experiment of the paper is not carried.",
+  "verbatim_locator | proposition: mossy-fibre readout is before the first seizure | Results, second subsection | \"at P10 and P15, before the first seizure onset and the critical period for neural circuit formation in the hippocampus, respectively\"",
+  "verbatim_locator | proposition: Myrf is OL-restricted by the authors' statement | Results, first subsection | \"specifically expressed by differentiating and mature OLs\"",
+  "verbatim_locator | proposition: lethality and seizure frequency | Results, first subsection | \"all Myrf-CKO mice died by P16\"",
+  "verbatim_locator | proposition: cortex differs from hippocampus on pGluR1 | Results, second subsection | \"Myrf-CKO didn’t influence the expression of pGluR1 in the cortex (Fig. S2)\"",
+  "verbatim_locator | proposition: authors name the limit on region attribution | Discussion | \"It is also hard to evaluate the contribution to the occurrence of epilepsy that comes from brain regions outside of the hippocampus\"",
+  "verbatim_locator | proposition: statistics statement | Methods, Statistical Analysis | \"P < 0.05 was considered to be statistically significant (n ≥ 3)\""
+ ],
+ "prior_receipt": "FTR-20261203-40673958-78",
+ "reread_reason": "inadequate_prior_coverage",
+ "event_at": "2026-12-03T19:29:40Z"
+}
