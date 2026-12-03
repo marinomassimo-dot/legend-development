@@ -1,0 +1,28 @@
+=== variant level (unit: variant) ===
+all controls: 21/26 = 0.808; Clopper-Pearson 0.606-0.934; Wilson 0.621-0.915; Jeffreys 0.629-0.923
+SpliceAI max < 0.1: 5/9 = 0.556; Clopper-Pearson 0.212-0.863; Wilson 0.267-0.811; Jeffreys 0.254-0.827
+SpliceAI max < 0.2: 6/11 = 0.545; Clopper-Pearson 0.234-0.833; Wilson 0.280-0.787; Jeffreys 0.270-0.800
+SpliceAI max < 0.3: 6/11 = 0.545; Clopper-Pearson 0.234-0.833; Wilson 0.280-0.787; Jeffreys 0.270-0.800
+SpliceAI max >= 0.2: 15/15 = 1.000; Clopper-Pearson 0.782-1.000; Wilson 0.796-1.000; Jeffreys 0.848-1.000
+low score, donor last base: 5/8 = 0.625; Clopper-Pearson 0.245-0.915; Wilson 0.306-0.863; Jeffreys 0.295-0.881
+low score, acceptor first base: 1/3 = 0.333; Clopper-Pearson 0.008-0.906; Wilson 0.061-0.792; Jeffreys 0.039-0.823
+acceptor first base, any score: 2/4 = 0.500; Clopper-Pearson 0.068-0.932; Wilson 0.150-0.850; Jeffreys 0.123-0.877
+
+=== site level (unit: genomic site; a site counts aberrant if any listed substitution there is aberrant) ===
+low score, sites: 4/9 = 0.444; Clopper-Pearson 0.137-0.788; Wilson 0.189-0.733; Jeffreys 0.173-0.746
+sites with discordant substitutions: []
+
+=== source level (leave one source out, low-score set) ===
+drop PMID 35005319: 1/3 = 0.333; Clopper-Pearson 0.008-0.906; Wilson 0.061-0.792; Jeffreys 0.039-0.823
+drop PMID 38400605: 5/8 = 0.625; Clopper-Pearson 0.245-0.915; Wilson 0.306-0.863; Jeffreys 0.295-0.881
+only PMID 35005319: 5/8 = 0.625; Clopper-Pearson 0.245-0.915; Wilson 0.306-0.863; Jeffreys 0.295-0.881
+only PMID 38400605: 1/3 = 0.333; Clopper-Pearson 0.008-0.906; Wilson 0.061-0.792; Jeffreys 0.039-0.823
+
+=== cluster bootstrap over sites (low-score set; 20000 resamples, seed 1) ===
+variant-weighted rate, site-cluster bootstrap 95% percentile interval: 0.200-0.846; median 0.545
+
+=== likelihood ratio of a low score (post hoc; composition of the set is not a prior) ===
+P(low | aberrant) = 0.286; P(low | not aberrant) = 1.000; LR(low) = 0.286
+
+=== conversion used in the forecast sheet: odds of aberrant given low score ===
+odds = 6/5 = 1.200
