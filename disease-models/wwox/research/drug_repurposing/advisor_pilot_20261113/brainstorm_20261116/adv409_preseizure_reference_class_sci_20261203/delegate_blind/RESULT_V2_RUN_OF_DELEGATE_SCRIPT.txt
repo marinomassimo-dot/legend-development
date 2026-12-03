@@ -1,0 +1,140 @@
+## 1 Totals
+rows 19 counted {'Y': 9, 'X': 3, 'L': 7} primary cells 9 primary papers 8
+species primary {'mouse': 8, 'rat': 1} all rows {'mouse': 18, 'rat': 1}
+tier L added cells 16 papers 13
+## 2 Primary shares
+- all: cells=9; deficit=2, none=4, opposite=0, mixed=0, altered-other=3
+  - direction denominator=6
+  - direction lower: 2/6 = 0.333 [0.043, 0.777]
+  - direction upper: 2/6 = 0.333 [0.043, 0.777]
+  - any-difference: 5/9 = 0.556 [0.212, 0.863]
+- class=neuronal: cells=4; deficit=2, none=1, opposite=0, mixed=0, altered-other=1
+  - direction denominator=3
+  - direction lower: 2/3 = 0.667 [0.094, 0.992]
+  - direction upper: 2/3 = 0.667 [0.094, 0.992]
+  - any-difference: 3/4 = 0.750 [0.194, 0.994]
+- class=interneuron: cells=0; deficit=0, none=0, opposite=0, mixed=0, altered-other=0
+  - direction denominator=0
+  - direction lower: n/a
+  - direction upper: n/a
+  - any-difference: n/a
+- class=oligo: cells=2; deficit=0, none=2, opposite=0, mixed=0, altered-other=0
+  - direction denominator=2
+  - direction lower: 0/2 = 0.000 [0.000, 0.842]
+  - direction upper: 0/2 = 0.000 [0.000, 0.842]
+  - any-difference: 0/2 = 0.000 [0.000, 0.842]
+- class=astro: cells=2; deficit=0, none=1, opposite=0, mixed=0, altered-other=1
+  - direction denominator=1
+  - direction lower: 0/1 = 0.000 [0.000, 0.975]
+  - direction upper: 0/1 = 0.000 [0.000, 0.975]
+  - any-difference: 1/2 = 0.500 [0.013, 0.987]
+- class=metabolic: cells=0; deficit=0, none=0, opposite=0, mixed=0, altered-other=0
+  - direction denominator=0
+  - direction lower: n/a
+  - direction upper: n/a
+  - any-difference: n/a
+- class=signalling: cells=1; deficit=0, none=0, opposite=0, mixed=0, altered-other=1
+  - direction denominator=0
+  - direction lower: n/a
+  - direction upper: n/a
+  - any-difference: 1/1 = 1.000 [0.025, 1.000]
+- stratum=N: cells=2; deficit=1, none=0, opposite=0, mixed=0, altered-other=1
+  - direction denominator=1
+  - direction lower: 1/1 = 1.000 [0.025, 1.000]
+  - direction upper: 1/1 = 1.000 [0.025, 1.000]
+  - any-difference: 2/2 = 1.000 [0.158, 1.000]
+- stratum=G: cells=7; deficit=1, none=4, opposite=0, mixed=0, altered-other=2
+  - direction denominator=5
+  - direction lower: 1/5 = 0.200 [0.005, 0.716]
+  - direction upper: 1/5 = 0.200 [0.005, 0.716]
+  - any-difference: 3/7 = 0.429 [0.099, 0.816]
+- depth=abstract: cells=6; deficit=2, none=2, opposite=0, mixed=0, altered-other=2
+  - direction denominator=4
+  - direction lower: 2/4 = 0.500 [0.068, 0.932]
+  - direction upper: 2/4 = 0.500 [0.068, 0.932]
+  - any-difference: 4/6 = 0.667 [0.223, 0.957]
+- depth=body: cells=3; deficit=0, none=2, opposite=0, mixed=0, altered-other=1
+  - direction denominator=2
+  - direction lower: 0/2 = 0.000 [0.000, 0.842]
+  - direction upper: 0/2 = 0.000 [0.000, 0.842]
+  - any-difference: 1/3 = 0.333 [0.008, 0.906]
+- autonomy=A: cells=3; deficit=1, none=1, opposite=0, mixed=0, altered-other=1
+  - direction denominator=2
+  - direction lower: 1/2 = 0.500 [0.013, 0.987]
+  - direction upper: 1/2 = 0.500 [0.013, 0.987]
+  - any-difference: 2/3 = 0.667 [0.094, 0.992]
+- autonomy=X: cells=4; deficit=1, none=3, opposite=0, mixed=0, altered-other=0
+  - direction denominator=4
+  - direction lower: 1/4 = 0.250 [0.006, 0.806]
+  - direction upper: 1/4 = 0.250 [0.006, 0.806]
+  - any-difference: 1/4 = 0.250 [0.006, 0.806]
+- autonomy=U: cells=2; deficit=0, none=0, opposite=0, mixed=0, altered-other=2
+  - direction denominator=0
+  - direction lower: n/a
+  - direction upper: n/a
+  - any-difference: 2/2 = 1.000 [0.158, 1.000]
+- tier=P1: cells=2; deficit=1, none=0, opposite=0, mixed=0, altered-other=1
+  - direction denominator=1
+  - direction lower: 1/1 = 1.000 [0.025, 1.000]
+  - direction upper: 1/1 = 1.000 [0.025, 1.000]
+  - any-difference: 2/2 = 1.000 [0.158, 1.000]
+- tier=P2: cells=7; deficit=1, none=4, opposite=0, mixed=0, altered-other=2
+  - direction denominator=5
+  - direction lower: 1/5 = 0.200 [0.005, 0.716]
+  - direction upper: 1/5 = 0.200 [0.005, 0.716]
+  - any-difference: 3/7 = 0.429 [0.099, 0.816]
+## 3 PUP
+- PUP-int primary: cells=0; deficit=0, none=0, opposite=0, mixed=0, altered-other=0
+  - direction denominator=0
+  - direction lower: n/a
+  - direction upper: n/a
+  - any-difference: n/a
+- PUP-int primary+L: cells=2; deficit=2, none=0, opposite=0, mixed=0, altered-other=0
+  - direction denominator=2
+  - direction lower: 2/2 = 1.000 [0.158, 1.000]
+  - direction upper: 2/2 = 1.000 [0.158, 1.000]
+  - any-difference: 2/2 = 1.000 [0.158, 1.000]
+PUP-oligo 0
+PUP-sig 0
+PUP-sterol 0
+## 4
+- primary+L: cells=16; deficit=5, none=5, opposite=0, mixed=0, altered-other=6
+  - direction denominator=10
+  - direction lower: 5/10 = 0.500 [0.187, 0.813]
+  - direction upper: 5/10 = 0.500 [0.187, 0.813]
+  - any-difference: 11/16 = 0.688 [0.413, 0.890]
+- primary unflagged: cells=5; deficit=2, none=1, opposite=0, mixed=0, altered-other=2
+  - direction denominator=3
+  - direction lower: 2/3 = 0.667 [0.094, 0.992]
+  - direction upper: 2/3 = 0.667 [0.094, 0.992]
+  - any-difference: 4/5 = 0.800 [0.284, 0.995]
+- primary P1: cells=2; deficit=1, none=0, opposite=0, mixed=0, altered-other=1
+  - direction denominator=1
+  - direction lower: 1/1 = 1.000 [0.025, 1.000]
+  - direction upper: 1/1 = 1.000 [0.025, 1.000]
+  - any-difference: 2/2 = 1.000 [0.158, 1.000]
+- tier L alone: cells=7; deficit=3, none=1, opposite=0, mixed=0, altered-other=3
+  - direction denominator=4
+  - direction lower: 3/4 = 0.750 [0.194, 0.994]
+  - direction upper: 3/4 = 0.750 [0.194, 0.994]
+  - any-difference: 6/7 = 0.857 [0.421, 0.996]
+## 5 paper-level
+('A', 'astro') ['altered-other'] -> altered-other
+('D', 'neuronal') ['deficit'] -> deficit
+('E', 'astro') ['none'] -> none
+('F', 'oligo') ['none', 'none'] -> none
+('G', 'neuronal') ['altered-other'] -> altered-other
+('H', 'neuronal') ['deficit'] -> deficit
+('I', 'signalling') ['altered-other'] -> altered-other
+('J', 'neuronal') ['none'] -> none
+- paper-class: cells=8; deficit=2, none=3, opposite=0, mixed=0, altered-other=3
+  - direction denominator=5
+  - direction lower: 2/5 = 0.400 [0.053, 0.853]
+  - direction upper: 2/5 = 0.400 [0.053, 0.853]
+  - any-difference: 5/8 = 0.625 [0.245, 0.915]
+## 6
+unit 3 blind 3 both 3 P2 7
+[2.0, 7.0] 1
+## 7
+[0.5876288659793814, 0.6907216494845361, 0.4845360824742268, 0.4845360824742268]
+0.7440625000000001 0.6719865602687946

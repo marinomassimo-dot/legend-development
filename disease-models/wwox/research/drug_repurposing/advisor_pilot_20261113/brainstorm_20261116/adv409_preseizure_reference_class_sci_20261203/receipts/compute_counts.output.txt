@@ -1,0 +1,75 @@
+Rows: 19; counted tally {'Y': 12, 'L': 7}; unique ids True
+Primary cells 12; primary papers 10; species {'mouse': 11, 'rat': 1}; sensitivity (tier L added) cells 19, papers 15
+
+## Table 1. Primary class (counted = Y) by readout class
+| cell | n cells | deficit | none | opposite | mixed | altered-other | direction share lower (mixed=not deficit) | direction share upper (mixed=deficit) | any-difference share |
+|---|---|---|---|---|---|---|---|---|---|
+| ALL | 12 | 4 | 4 | 0 | 1 | 3 | 4/9 = 0.444 [0.137, 0.788] | 5/9 = 0.556 [0.212, 0.863] | 7/12 = 0.583 [0.277, 0.848] |
+| neuronal | 6 | 3 | 1 | 0 | 1 | 1 | 3/5 = 0.600 [0.147, 0.947] | 4/5 = 0.800 [0.284, 0.995] | 4/6 = 0.667 [0.223, 0.957] |
+| interneuron | 1 | 1 | 0 | 0 | 0 | 0 | 1/1 = 1.000 [0.025, 1.000] | 1/1 = 1.000 [0.025, 1.000] | 1/1 = 1.000 [0.025, 1.000] |
+| oligo | 2 | 0 | 2 | 0 | 0 | 0 | 0/2 = 0.000 [0.000, 0.842] | 0/2 = 0.000 [0.000, 0.842] | 0/2 = 0.000 [0.000, 0.842] |
+| astro | 2 | 0 | 1 | 0 | 0 | 1 | 0/1 = 0.000 [0.000, 0.975] | 0/1 = 0.000 [0.000, 0.975] | 1/2 = 0.500 [0.013, 0.987] |
+| metabolic | 0 | 0 | 0 | 0 | 0 | 0 | n/a (n=0) | n/a (n=0) | n/a (n=0) |
+| signalling | 1 | 0 | 0 | 0 | 0 | 1 | n/a (n=0) | n/a (n=0) | 1/1 = 1.000 [0.025, 1.000] |
+
+## Table 2. Primary by stratum
+| cell | n cells | deficit | none | opposite | mixed | altered-other | direction share lower (mixed=not deficit) | direction share upper (mixed=deficit) | any-difference share |
+|---|---|---|---|---|---|---|---|---|---|
+| N | 2 | 1 | 0 | 0 | 0 | 1 | 1/1 = 1.000 [0.025, 1.000] | 1/1 = 1.000 [0.025, 1.000] | 2/2 = 1.000 [0.158, 1.000] |
+| G | 10 | 3 | 4 | 0 | 1 | 2 | 3/8 = 0.375 [0.085, 0.755] | 4/8 = 0.500 [0.157, 0.843] | 5/10 = 0.500 [0.187, 0.813] |
+
+## Table 3. Primary by depth (E1)
+| cell | n cells | deficit | none | opposite | mixed | altered-other | direction share lower (mixed=not deficit) | direction share upper (mixed=deficit) | any-difference share |
+|---|---|---|---|---|---|---|---|---|---|
+| abstract | 7 | 3 | 2 | 0 | 0 | 2 | 3/5 = 0.600 [0.147, 0.947] | 3/5 = 0.600 [0.147, 0.947] | 5/7 = 0.714 [0.290, 0.963] |
+| body | 5 | 1 | 2 | 0 | 1 | 1 | 1/4 = 0.250 [0.006, 0.806] | 2/4 = 0.500 [0.068, 0.932] | 2/5 = 0.400 [0.053, 0.853] |
+
+## Table 4. Primary by cell autonomy (E2)
+| cell | n cells | deficit | none | opposite | mixed | altered-other | direction share lower (mixed=not deficit) | direction share upper (mixed=deficit) | any-difference share |
+|---|---|---|---|---|---|---|---|---|---|
+| A | 5 | 3 | 1 | 0 | 0 | 1 | 3/4 = 0.750 [0.194, 0.994] | 3/4 = 0.750 [0.194, 0.994] | 4/5 = 0.800 [0.284, 0.995] |
+| X | 5 | 1 | 3 | 0 | 1 | 0 | 1/5 = 0.200 [0.005, 0.716] | 2/5 = 0.400 [0.053, 0.853] | 1/5 = 0.200 [0.005, 0.716] |
+| U | 2 | 0 | 0 | 0 | 0 | 2 | n/a (n=0) | n/a (n=0) | 2/2 = 1.000 [0.158, 1.000] |
+
+## Table 5. Primary by tier
+| cell | n cells | deficit | none | opposite | mixed | altered-other | direction share lower (mixed=not deficit) | direction share upper (mixed=deficit) | any-difference share |
+|---|---|---|---|---|---|---|---|---|---|
+| P1 | 2 | 1 | 0 | 0 | 0 | 1 | 1/1 = 1.000 [0.025, 1.000] | 1/1 = 1.000 [0.025, 1.000] | 2/2 = 1.000 [0.158, 1.000] |
+| P2 | 10 | 3 | 4 | 0 | 1 | 2 | 3/8 = 0.375 [0.085, 0.755] | 4/8 = 0.500 [0.157, 0.843] | 5/10 = 0.500 [0.187, 0.813] |
+
+## Table 6. PUP-class cells (primary, then with tier L)
+| cell | n cells | deficit | none | opposite | mixed | altered-other | direction share lower (mixed=not deficit) | direction share upper (mixed=deficit) | any-difference share |
+|---|---|---|---|---|---|---|---|---|---|
+| PUP-int primary | 1 | 1 | 0 | 0 | 0 | 0 | 1/1 = 1.000 [0.025, 1.000] | 1/1 = 1.000 [0.025, 1.000] | 1/1 = 1.000 [0.025, 1.000] |
+| PUP-int incl. tier L | 3 | 3 | 0 | 0 | 0 | 0 | 3/3 = 1.000 [0.292, 1.000] | 3/3 = 1.000 [0.292, 1.000] | 3/3 = 1.000 [0.292, 1.000] |
+| PUP-oligo primary | 0 | 0 | 0 | 0 | 0 | 0 | n/a (n=0) | n/a (n=0) | n/a (n=0) |
+| PUP-sig primary | 0 | 0 | 0 | 0 | 0 | 0 | n/a (n=0) | n/a (n=0) | n/a (n=0) |
+| PUP-sterol primary | 0 | 0 | 0 | 0 | 0 | 0 | n/a (n=0) | n/a (n=0) | n/a (n=0) |
+
+## Table 7. Sensitivities
+| cell | n cells | deficit | none | opposite | mixed | altered-other | direction share lower (mixed=not deficit) | direction share upper (mixed=deficit) | any-difference share |
+|---|---|---|---|---|---|---|---|---|---|
+| primary + tier L | 19 | 7 | 5 | 0 | 1 | 6 | 7/13 = 0.538 [0.251, 0.808] | 8/13 = 0.615 [0.316, 0.861] | 13/19 = 0.684 [0.434, 0.874] |
+| primary, flagged rows removed | 5 | 2 | 1 | 0 | 0 | 2 | 2/3 = 0.667 [0.094, 0.992] | 2/3 = 0.667 [0.094, 0.992] | 4/5 = 0.800 [0.284, 0.995] |
+| primary, P1 only | 2 | 1 | 0 | 0 | 0 | 1 | 1/1 = 1.000 [0.025, 1.000] | 1/1 = 1.000 [0.025, 1.000] | 2/2 = 1.000 [0.158, 1.000] |
+| tier L alone | 7 | 3 | 1 | 0 | 0 | 3 | 3/4 = 0.750 [0.194, 0.994] | 3/4 = 0.750 [0.194, 0.994] | 6/7 = 0.857 [0.421, 0.996] |
+
+## Table 8. Paper-level dependence check (one cell per paper per class; modal outcome, tie coded mixed)
+| cell | n cells | deficit | none | opposite | mixed | altered-other | direction share lower (mixed=not deficit) | direction share upper (mixed=deficit) | any-difference share |
+|---|---|---|---|---|---|---|---|---|---|
+| paper x class | 11 | 4 | 3 | 0 | 1 | 3 | 4/8 = 0.500 [0.157, 0.843] | 5/8 = 0.625 [0.245, 0.915] | 7/11 = 0.636 [0.308, 0.891] |
+
+## Table 9. Reporting (primary)
+- unit stated as animal: 3/12 = 0.250 [0.055, 0.572]
+- blinding stated: 3/12 = 0.250 [0.055, 0.572]
+- both: 3/12 = 0.250 [0.055, 0.572]
+- tier P2 (label only): 10/12 = 0.833 [0.516, 0.979]
+- numeric gap rows: 2; gap values [2, 7]; at most 3 days: 1/2 = 0.500 [0.013, 0.987]
+
+## F3 mapping (section 5 of the predictions): q = 0.5 s + 0.015 (1 - s); F3 inputs inverted s = (q - 0.015) / 0.485
+- GSK-3 phospho-pattern: q = 0.3 gives s = 0.588
+- sterol markers: q = 0.35 gives s = 0.691
+- OPC stage ratio: q = 0.25 gives s = 0.485
+- pSTAT1/3: q = 0.25 gives s = 0.485
+- any-of-four by independence 0.744; sheet value 0.50; correlation factor 0.672; P(PRESENT) = 0.80 x 0.50 = 0.40
+- PUP-class cells with n >= 5 in the matching stratum: PUP-int primary n = 1 (germline 1, neuron-targeted 0); PUP-oligo, PUP-sig, PUP-sterol n = 0 -> no cell reaches n >= 5, F3 not updated by the rule
