@@ -1,0 +1,86 @@
+brief	quantity	stated	recomputed	status	source	unit
+PUP	Stage 1 knockouts	40	40	MATCH	PUP:62	animals
+PUP	Stage 1 controls	36	36	MATCH	PUP:62	animals
+PUP	Stage 1 animals	76	76	MATCH	PUP:62	animals
+PUP	Stage 1 litters (conditional cross)	23	23	MATCH	PUP:62	litters
+PUP	litters per 8 knockouts	5	5	MATCH	PUP:62,117	litters
+PUP	Stage 2 knockouts	24	24	MATCH	PUP:62	animals
+PUP	Stage 2 animals	44	44	MATCH	PUP:62	animals
+PUP	Stage 2 litters at knockout fraction 0.065	53	53	MATCH	PUP:62,117	litters
+PUP	Stage 2 litters at knockout fraction 0.051	68	68	MATCH	PUP:62,117	litters
+PUP	Stage 2 litters at knockout fraction 0.195	18	18	MATCH	PUP:62,117	litters
+PUP	Stage 1 + Stage 2 animals	not stated	120	NEW	sum of PUP:62	animals
+S398	Stage 1 animals, A1 and A2 at 12 per arm	92	92	MATCH	S398:22-26	animals
+S398	Stage 1 litters, A1 and A2 at 12 per arm	28	28	MATCH	S398:22-26	litters
+S398	Stage 1 animals, A1 and A2 at 16 per arm	108	108	MATCH	S398:22-26	animals
+S398	Stage 1 litters, A1 and A2 at 16 per arm	32	32	MATCH	S398:22-26	litters
+S398	Stage 1 animals, A1 and A2 at 20 per arm	124	124	MATCH	S398:22-26	animals
+S398	Stage 1 litters, A1 and A2 at 20 per arm	37	37	MATCH	S398:22-26	litters
+S398	Stage 1 animals, A1 and A2 at 24 per arm	140	140	MATCH	S398:22-26	animals
+S398	Stage 1 litters, A1 and A2 at 24 per arm	42	42	MATCH	S398:22-26	litters
+SLC	knockout slices to cut for 11 bursting	13	13	MATCH	SLC:110,149	slices
+SLC	knockout slices to cut for 22 bursting	26	26	MATCH	SLC:110,149	slices
+SLC	knockout slices to cut for 4 bursting	5	5	MATCH	SLC:110,149	slices
+SLC	full design with GABA block: animals for 286 slices	164	164	MATCH	SLC:153-157	animals
+SLC	full design with GABA block: animals for 572 slices	327	327	MATCH	SLC:153-157	animals
+SLC	full design with GABA block: animals for 110 slices	63	63	MATCH	SLC:153-157	animals
+SLC	Stage 1 (5 arm-levels): animals for 65 slices	38	38	MATCH	SLC:153-157	animals
+SLC	Stage 1 (5 arm-levels): animals for 130 slices	75	75	MATCH	SLC:153-157	animals
+SLC	Stage 1 (5 arm-levels): animals for 25 slices	15	15	MATCH	SLC:153-157	animals
+SLC	Stage 2 (6 arm-levels): animals for 78 slices	45	45	MATCH	SLC:153-157	animals
+SLC	Stage 2 (6 arm-levels): animals for 156 slices	90	90	MATCH	SLC:153-157	animals
+SLC	Stage 2 (6 arm-levels): animals for 30 slices	18	18	MATCH	SLC:153-157	animals
+SLC	Stage 3 (4 arm-levels): animals for 52 slices	30	30	MATCH	SLC:153-157	animals
+SLC	Stage 3 (4 arm-levels): animals for 104 slices	60	60	MATCH	SLC:153-157	animals
+SLC	Stage 3 (4 arm-levels): animals for 20 slices	12	12	MATCH	SLC:153-157	animals
+SLC	Stages 1 to 3 (15 arm-levels): animals for 195 slices	112	112	MATCH	SLC:153-157	animals
+SLC	Stages 1 to 3 (15 arm-levels): animals for 390 slices	223	223	MATCH	SLC:153-157	animals
+SLC	Stages 1 to 3 (15 arm-levels): animals for 75 slices	43	43	MATCH	SLC:153-157	animals
+SLC	arm-levels x 13 slices, Stage 1	65	65	MATCH	SLC:154	slices
+SLC	arm-levels x 13 slices, Stage 2	78	78	MATCH	SLC:155	slices
+SLC	arm-levels x 13 slices, Stage 3	52	52	MATCH	SLC:156	slices
+SLC	arm-levels x 13 slices, 15	195	195	MATCH	SLC:157	slices
+SLC	four arms at 13 to 19 slices -> animals (low)	30	30	MATCH	SLC:112	animals
+SLC	four arms at 13 to 19 slices -> animals (high)	44	44	MATCH	SLC:112	animals
+SLC	native-fraction, slices per compound (6+18+33 cells)	57	57	MATCH	SLC:161	slices
+SLC	native-fraction, slices per compound (33 in every group)	99	99	MATCH	SLC:161	slices
+SLC	native-fraction, two compounds, animals (low)	66	66	MATCH	SLC:161	animals
+SLC	native-fraction, two compounds, animals (high)	114	114	MATCH	SLC:161	animals
+SLC	22 slices per animal as a multiple of the yield	12.6	12.6	MATCH	SLC:153	ratio
+ADD	Stage 1 animals, 11 slices per arm, 3 arms	19	19	MATCH	ADD:55	animals
+ADD	four-arm minimum, animals (11 slices per arm)	26	26	MATCH	ADD:54-55	animals
+ADD	five-arm, animals (11 slices per arm)	32	32	MATCH	ADD:55	animals
+S403	Stage 1 of the addendum, 33 cut slices -> animals	19	19	MATCH	S403:29	animals
+S403	Stage 1 of the addendum, 57 cut slices -> animals	33	33	MATCH	S403:30	animals
+S403	Stage 1 of the addendum, 74 cut slices -> animals	43	43	MATCH	S403:31	animals
+S403	Stage 1 of the addendum, 100 cut slices -> animals	58	58	MATCH	S403:32	animals
+S403	Stage 1 sized, cut slices 11+11+35	57	57	MATCH	S403:30	slices
+S403	Stage 1 sized at verified 0.68, 11+11+52	74	74	MATCH	S403:31	slices
+S403	Stage 1 sized at verified 0.45, 11+11+78	100	100	MATCH	S403:32	slices
+S403	rig hours, 22-min windows, 33 slices, without extra window (2 windows each)	24	24	MATCH	S403:29,25	hours
+S403	rig hours, 22-min windows, with extra window (AMPAR arm 3 windows)	28	28	MATCH	S403:29,25	hours
+MYE	Stage 1 counted animals	24	24	MATCH	MYE:54,122	animals
+MYE	Stage 1 sentinels	8	8	MATCH	MYE:54,87	animals
+MYE	Stage 1 counted + sentinels	not stated	32	NEW	MYE:54	animals
+MYE	dam route litters	24	24	MATCH	MYE:60	litters
+MYE	FLAT option, 14 per arm	42	42	MATCH	MYE:126,211	animals
+MYE	Stage 2 (P14, 14 per arm)	42	42	MATCH	MYE:197	animals
+MYE	Stage 3 per age	84	84	MATCH	MYE:198	animals
+MYE	Stage 3 two ages	168	168	MATCH	MYE:198	animals
+MYE	Arm Cb (optional)	8	8	MATCH	MYE:52	animals
+RNA	core constructs	13	13	MATCH	RNA:311-316	constructs
+RNA	independent preparations, two hosts	78	78	MATCH	RNA:318	preparations
+RNA	independent preparations, one host (inference)	not stated	39	NEW	inference from RNA:318	preparations
+RNA	sequenced clones	26	26	MATCH	RNA:318	clones
+RNA	capillary samples (78 RT + 78 no-RT + 4 mock)	160	160	MATCH	RNA:318	samples
+RNA	series injections	72	72	MATCH	RNA:318	injections
+RNA	curve injections	45	45	MATCH	RNA:318	injections
+RNA	optional series, preparations at two hosts	24	24	MATCH	RNA:318	preparations
+R393	pups from animals at 1/4 cross	328	328	MATCH	R393:9	pups
+R393	litters at 6 pups	55	55	MATCH	R393:9	litters
+R393	clock, short (12 wk cryorecovery + 16)	28	28	MATCH	R393:94	weeks
+R393	clock, long (16 wk cryorecovery + 16)	32	32	MATCH	R393:94	weeks
+SUM	Stage-1-of-each, animals, reference sizing (PUP 76 + SLC tier1 19 + MYE 32)	not stated	127	NEW	PUP:62; S403:29; MYE:54	animals
+SUM	Stage-1-of-each, animals, sized AMPAR arm (PUP 76 + SLC 43 + MYE 32)	not stated	151	NEW	PUP:62; S403:31; MYE:54	animals
+SUM	pup litters of the conditional cross at the 1/8 cross (S-WT controls), Stage 1	not stated	46	NEW	inference; 1/8 from R393:19, 7 pups from PUP:62	litters
+# rows 84; MATCH 78; DIFF 0; NEW 6
