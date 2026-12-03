@@ -1,0 +1,90 @@
+== 1. Smallest attainable one-sided p of an exact permutation test, three arms, pairwise contrasts
+   unpaired animal-level test, k per arm: 1 / C(2k,k); litter-blocked sign-flip test, k litters: 1 / 2^k
+   Holm over 3 pairwise contrasts: smallest threshold 0.05/3 = 0.0167
+   k   unpaired_floor   blocked_floor
+    4  0.014286       0.062500
+    5  0.003968       0.031250
+    6  0.001082       0.015625
+    7  0.000291       0.007812
+    8  0.000078       0.003906
+    9  0.000021       0.001953
+   10  0.000005       0.000977
+   11  0.000001       0.000488
+   12  0.000000       0.000244
+   smallest k with one-sided floor <= 0.0167: unpaired 4, litter-blocked 6
+   TWO-SIDED floors (the brief's tests are two-sided: both signs are predicted by different routes): 2 / C(2k,k) and 2 / 2^k
+   k   unpaired_2s    blocked_2s
+    4  0.028571      0.125000
+    5  0.007937      0.062500
+    6  0.002165      0.031250
+    7  0.000583      0.015625
+    8  0.000155      0.007812
+    9  0.000041      0.003906
+   smallest k with two-sided floor <= 0.0167: unpaired 5, litter-blocked 7; blocked confirmation at raw 0.05 needs k >= 6
+
+== 2. Smallest standardised difference d detected with power 0.80 (exact noncentral t, two-sided)
+   U: unpaired two arms, nu = 2k-2, alpha 0.05 | UH: pooled over 3 arms, nu = 3(k-1), alpha 0.05/3 (Holm first step)
+   B: litter-blocked paired contrast, nu = k-1, alpha 0.05, d_z = mean within-litter difference / SD of within-litter differences
+   BH: same with alpha 0.05/3
+   k    U      UH     B      BH
+    6  1.796  2.070  1.435  1.877
+    8  1.507  1.738  1.156  1.450
+   10  1.325  1.529  0.996  1.223
+   14  1.100  1.270  0.810  0.975
+
+== 3. Break-even SD = |log effect| / d.  The largest between-animal SD of the log count at which an effect of that size is detected with power 0.80.
+   Effects as natural-log sizes (and the ratio they stand for).  26 percent lower is the printed size of the Enpp6-positive change (Kougioumtzidou, P14, 14 per group).
+   -- U (unpaired, alpha 0.05); columns k = 6, 8, 10, 14
+   10 percent                   ln = 0.095   0.053  0.063  0.072  0.087
+   15 percent                   ln = 0.140   0.078  0.093  0.105  0.127
+   20 percent lower             ln = 0.223   0.124  0.148  0.168  0.203
+   26 percent lower (printed)   ln = 0.301   0.168  0.200  0.227  0.274
+   35 percent                   ln = 0.300   0.167  0.199  0.227  0.273
+   50 percent                   ln = 0.405   0.226  0.269  0.306  0.369
+   -- UH (3-arm pooled, alpha 0.0167); columns k = 6, 8, 10, 14
+   10 percent                   ln = 0.095   0.046  0.055  0.062  0.075
+   15 percent                   ln = 0.140   0.068  0.080  0.091  0.110
+   20 percent lower             ln = 0.223   0.108  0.128  0.146  0.176
+   26 percent lower (printed)   ln = 0.301   0.145  0.173  0.197  0.237
+   35 percent                   ln = 0.300   0.145  0.173  0.196  0.236
+   50 percent                   ln = 0.405   0.196  0.233  0.265  0.319
+   -- B (blocked, SD of within-litter differences, alpha 0.05); columns k = 6, 8, 10, 14
+   10 percent                   ln = 0.095   0.066  0.082  0.096  0.118
+   15 percent                   ln = 0.140   0.097  0.121  0.140  0.173
+   20 percent lower             ln = 0.223   0.156  0.193  0.224  0.275
+   26 percent lower (printed)   ln = 0.301   0.210  0.260  0.302  0.372
+   35 percent                   ln = 0.300   0.209  0.260  0.301  0.370
+   50 percent                   ln = 0.405   0.283  0.351  0.407  0.500
+   Reading: a log SD of 0.20 is a coefficient of variation near 20 percent.  Whether the preparation reaches it is unknown (no per-animal spread of these counts is held).
+
+== 4. Reach of the FLAT outcome (O5): two one-sided tests, true difference exactly zero, margin m in units of the between-animal SD of the log count
+   unpaired two-arm contrast, k per arm, alpha 0.05 each side (deterministic quadrature)
+   m (margin/SD):       0.50   0.75   1.00   1.25   1.50   2.00   2.50   3.00
+   k =  8              0.001  0.035  0.235  0.537  0.772  0.969  0.998  1.000
+   k = 10              0.001  0.077  0.391  0.703  0.886  0.992  1.000  1.000
+   k = 14              0.004  0.237  0.648  0.885  0.973  1.000  1.000  1.000
+   k = 20              0.030  0.506  0.856  0.975  0.997  1.000  1.000  1.000
+   Margins as log sizes: 20 percent = 0.223, 26 percent = 0.301.  SD tolerated for a given m: SD = margin / m.
+   m needed for reach 0.80 at k = 8, 10, 14, 20:
+     k =  8: m = 1.540 -> SD at most 0.145 (20 percent margin), 0.196 (26 percent margin)
+     k = 10: m = 1.361 -> SD at most 0.164 (20 percent margin), 0.221 (26 percent margin)
+     k = 14: m = 1.136 -> SD at most 0.196 (20 percent margin), 0.265 (26 percent margin)
+     k = 20: m = 0.942 -> SD at most 0.237 (20 percent margin), 0.320 (26 percent margin)
+   Reach at k = 8 for SD values (20 percent margin, 26 percent margin):
+     SD 0.10: m = 2.23 -> 0.990;  m = 3.01 -> 1.000
+     SD 0.15: m = 1.49 -> 0.763;  m = 2.01 -> 0.970
+     SD 0.20: m = 1.12 -> 0.375;  m = 1.51 -> 0.776
+     SD 0.30: m = 0.74 -> 0.033;  m = 1.00 -> 0.239
+
+== 5. Animals and litters, Stage 1 (pups per litter 7: held planning value of ADV-390, not a colony measurement)
+   counted animals: 3 arms x 8 = 24
+   litter-blocked allocation (one pup per arm per litter): 8 litters, each needs at least 3 pups, 24 counted pups; at 7 per litter 4 pups per litter remain
+   engagement sentinels: vehicle and test-compound arms, 4 each = 8 pups (unpaired exact floor with 4 per arm: 0.0143)
+   cluster allocation if exposure can only be given through the dam: litter is the unit of its arm: 8 litters per arm, 24 litters in total (one value per litter: mean of its pups)
+   Stage 2 (P14), 14 per arm: 42 animals; Stage 3 (two genotypes x three arms), 14 per cell: 84 per age, 168 for two ages
+   optional second comparator arm: +8 animals at Stage 1 (not counted above)
+
+== 6. Pilot rule numbers (first 4 of the 8 litters: 12 counted pups; blinded pooled SD, arm and litter ignored)
+   break-even SD for the printed 26 percent size, unpaired at k = 8: 0.200
+   break-even SD for the printed 26 percent size, blocked at 8 litters: 0.260
+   the blinded pooled SD ignores arm and litter, so it overstates the residual SD when there is a true effect or a litter effect: a rule that errs towards 'underpowered'
