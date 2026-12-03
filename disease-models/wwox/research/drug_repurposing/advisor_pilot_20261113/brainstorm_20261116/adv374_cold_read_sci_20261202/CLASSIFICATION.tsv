@@ -1,0 +1,118 @@
+brief	item	list	class	link	note
+1	Q1	QUESTIONS	DESIGN_GAP	G1	cloning route and vector exon structure for the minigene: vector map not read in the brief
+1	Q2	QUESTIONS	DESIGN_GAP	G1	no vector-anchored primers or product sizes for M1/M2
+1	Q3	QUESTIONS	NOT_DEFECT		SpliceAI source is background, not needed to run the experiment
+1	Q4	QUESTIONS	TEXT_REPAIR	R1.2	eight intron-4 AGs not listed in the text; receipt has them
+1	Q5	QUESTIONS	TEXT_REPAIR	R1.2	"codons 141 and 149 of the inserted frame" unclear wording
+1	Q6	QUESTIONS	TEXT_REPAIR	R1.1	216 is a stale nominal-layout value; real primers give 226
+1	Q7	QUESTIONS	NOT_DEFECT		section 3 already says sequence every band; donor change may give other outcomes
+1	Q8	QUESTIONS	DESIGN_GAP	G1	exon-8 backbone control sizes depend on the vector
+1	Q9	QUESTIONS	TEXT_REPAIR	R1.9	"named in advance" does not say by whom
+1	Q10	QUESTIONS	LAB_ONLY		plasmid masses, cell numbers, harvest time
+1	Q11	QUESTIONS	LAB_ONLY		cycles, polymerase, RT priming
+1	Q12	QUESTIONS	TEXT_REPAIR	R1.7	endogenous arm is optional; say so
+1	Q13	QUESTIONS	LAB_ONLY		heterozygous line choice (optional arm)
+1	Q14	QUESTIONS	TEXT_REPAIR	R1.5	section 9 is an optional follow-on, not the requested RNA readout
+1	Q15	QUESTIONS	TEXT_REPAIR	R1.6	table shows exons 3 to 8 only
+1	Q16	QUESTIONS	LAB_ONLY		brief says the executing laboratory runs its own specificity checks
+1	T1	TERMS	TEXT_REPAIR	R1.0	gloss SpliceAI
+1	T2	TERMS	TEXT_REPAIR	R1.0	gloss BDGP/NNSplice
+1	T3	TERMS	TEXT_REPAIR	R1.0	ADV-368 is an internal label
+1	T4	TERMS	NOT_DEFECT		VCV numbers are ClinVar record accessions, stated as ClinVar
+1	T5	TERMS	TEXT_REPAIR	R1.0	internal file name
+1	T6	TERMS	NOT_DEFECT		plain enough
+1	T7	TERMS	TEXT_REPAIR	R1.0	NMD never expanded
+1	T8	TERMS	NOT_DEFECT		minor wording
+1	T9	TERMS	TEXT_REPAIR	R1.0	M1 and M2 used before their definition
+1	T10	TERMS	NOT_DEFECT		heading says ranked by what each can and cannot detect
+1	T11	TERMS	TEXT_REPAIR	R1.0	avHet and snp151Common
+1	T12	TERMS	TEXT_REPAIR	R1.10	"positive control, same acceptor" confusing
+1	T13	TERMS	TEXT_REPAIR	R1.0	"held" is programme vocabulary
+1	T14	TERMS	NOT_DEFECT		linear range of PCR is ordinary
+1	T15	TERMS	TEXT_REPAIR	R1.5	CMA and route arms, inside the optional section 9
+1	T16	TERMS	TEXT_REPAIR	R1.5	inside the optional section 9
+1	T17	TERMS	TEXT_REPAIR	R1.8	"point-nonsense-like target" unclear
+1	C1	CONFLICTS	DESIGN_GAP	G1	pairs B and L cannot read M2 (exons 4 to 6 only); pair A co-amplifies the endogenous transcript; minigene sizes not given
+1	C2	CONFLICTS	TEXT_REPAIR	R1.2	delegate read 195 against 227 as an arithmetic conflict; they are two different AGs in the receipt (227 nt frameshift is the far end of the range, 195 nt is in frame); text is ambiguous, not wrong
+1	C3	CONFLICTS	TEXT_REPAIR	R1.1	genuine internal number error missed by the numeric recompute: 216 belongs to the nominal layout (218), not the real primers
+1	C4	CONFLICTS	TEXT_REPAIR	R1.6	"9 of 9" against six tabulated exons
+1	C5	CONFLICTS	NOT_DEFECT		other variants, stated as published outcomes
+1	C6	CONFLICTS	DESIGN_GAP	G1	"minimum" line names pair A, which does not apply to the minigene arm as written
+1	N1	NEEDS	DESIGN_GAP	G1	vector map to be read before primers can be placed
+1	N2	NEEDS	LAB_ONLY		synthesis vendor and insert retrieval from the stated coordinates
+1	N3	NEEDS	LAB_ONLY		mutagenesis method
+1	N4	NEEDS	LAB_ONLY		cell supply and authentication
+1	N5	NEEDS	LAB_ONLY		capillary instrument
+1	N6	NEEDS	LAB_ONLY		long-read platform
+1	N7	NEEDS	LAB_ONLY		Sanger service
+1	N8	NEEDS	LAB_ONLY		translation-block reagent left to the laboratory
+1	N9	NEEDS	LAB_ONLY		NMD control transcript
+1	N10	NEEDS	LAB_ONLY		genome editing (optional arm)
+1	N11	NEEDS	LAB_ONLY		mixing-control standards
+1	N12	NEEDS	LAB_ONLY		transfection and RNA kits
+1	N13	NEEDS	LAB_ONLY		source of WWOX-null host
+1	N14	NEEDS	LAB_ONLY		expression vectors and antibodies (optional section 9)
+1	N15	NEEDS	NOT_DEFECT		delegate itself notes no gap
+1	N16	NEEDS	LAB_ONLY		heterozygous line (optional arm)
+1	N17	NEEDS	LAB_ONLY		bioinformatic tools
+2	Q1	QUESTIONS	NOT_DEFECT		brief already says the laboratory's own yield is the first number to report
+2	Q2	QUESTIONS	DESIGN_GAP	G2	no operational definition of the evoked delayed response and its late charge (stimulus, window, holding potential, AMPA isolation)
+2	Q3	QUESTIONS	DESIGN_GAP	G2	no definition of a burst or detection threshold
+2	Q4	QUESTIONS	DESIGN_GAP	G4	how three levels are reached per slice or per animal
+2	Q5	QUESTIONS	TEXT_REPAIR	R2.1	f is the fraction removed; levels 0.3/0.5/0.7 are fractions remaining; not stated
+2	Q6	QUESTIONS	DESIGN_GAP	G3	the 0.41 remainder against the three levels: where bursts vanish on the late-charge scale is not anchored
+2	Q7	QUESTIONS	NOT_DEFECT		brief says the maximum reached is itself a result
+2	Q8	QUESTIONS	DESIGN_GAP	G4	slices per animal for the GABA-block replicate
+2	Q9	QUESTIONS	LAB_ONLY		holding potential, isolation pharmacology (pitfall 1 asks to state them)
+2	Q10	QUESTIONS	LAB_ONLY		drift limit is the laboratory's pre-stated limit by design
+2	Q11	QUESTIONS	NOT_DEFECT		brief says report which baseline its own data have
+2	Q12	QUESTIONS	LAB_ONLY		model and multiplicity rule
+2	Q13	QUESTIONS	LAB_ONLY		arm durations and equilibration
+2	Q14	QUESTIONS	TEXT_REPAIR	R2.8	patterns are not exhaustive; say what to report if none fits
+2	Q15	QUESTIONS	TEXT_REPAIR	R2.9	Dong's "modulator" is read as an inhibitor because it removed a share of the current
+2	Q16	QUESTIONS	LAB_ONLY		verification patch choice
+2	Q17	QUESTIONS	TEXT_REPAIR	R2.0	receipts and result file are not part of the document
+2	T1	TERMS	TEXT_REPAIR	R2.0	gloss NAM
+2	T2	TERMS	TEXT_REPAIR	R2.0	"hypothesis level" and "allele-class"
+2	T3	TERMS	TEXT_REPAIR	R2.0	three names for the same late charge; one name and a pointer to G2
+2	T4	TERMS	NOT_DEFECT		positive control used consistently as "reproduces a known effect"
+2	T5	TERMS	NOT_DEFECT		defined in section 2.1
+2	T6	TERMS	TEXT_REPAIR	R2.1	see Q5
+2	T7	TERMS	NOT_DEFECT		rules stated in 2.3
+2	T8	TERMS	TEXT_REPAIR	R2.0	spell out S-WT, S-HT, S-CTL
+2	T9	TERMS	NOT_DEFECT		ordinary statistics
+2	T10	TERMS	NOT_DEFECT		defined in section 5
+2	T11	TERMS	NOT_DEFECT		ordinary for an electrophysiology laboratory
+2	T12	TERMS	LAB_ONLY		optional arm, compounds not named by design
+2	T13	TERMS	NOT_DEFECT		class named
+2	T14	TERMS	TEXT_REPAIR	R2.0	"held", "record", "receipts" programme vocabulary
+2	C1	CONFLICTS	TEXT_REPAIR	R2.4	figures reproduce; the table shows the smallest N from which power stays at or above 0.80, not the first crossing; the rule is not stated
+2	C2	CONFLICTS	TEXT_REPAIR	R2.5	the test, null and power rule behind the slice table are not stated; the numbers were recomputed blind under the stated rule in ADV-373 (11 of 12 cells first, then 12 of 12 after a search-start fix)
+2	C3	CONFLICTS	TEXT_REPAIR	R2.5	13 to 19 knockout slices per arm covers only the reference to clustered cases; the 22-slice cell and the threshold-rejection case need up to about 26
+2	C4	CONFLICTS	NOT_DEFECT		delegate error: 1.75 is knockout slices per animal and 13 to 19 are already knockout slices to cut; 4 x 13 / 1.75 = 29.7 and 4 x 19 / 1.75 = 43.4 reproduce; using 1.5 bursting slices per animal would apply the 0.857 twice
+2	C5	CONFLICTS	TEXT_REPAIR	R2.4	"not detectable" should read "not practical in one slice"; slice lifetime is a laboratory matter
+2	C6	CONFLICTS	TEXT_REPAIR	R2.2	genuine wrong cross-reference: "section 4.6" for heterozygous controls is pitfall 7 (pitfall 6 is cell identification); "4.4" is pitfall 4
+2	C7	CONFLICTS	TEXT_REPAIR	R2.3	genuine wording error: P6 to P8 lies before the window P13 to P17, not within it
+2	C8	CONFLICTS	DESIGN_GAP	G3	the 0.3 level lies below the 0.41 remainder that accompanied a burst-free state; the levels do not bracket the remainder
+2	C9	CONFLICTS	NOT_DEFECT		0.20 to 0.67 is a 3.3-fold range as the text says
+2	C10	CONFLICTS	TEXT_REPAIR	R2.5	the 30 percent prediction of the threshold mapping is stated only in section 5
+2	C11	CONFLICTS	NOT_DEFECT		reproduces; the limits of the SD inputs are already stated in section 5
+2	C12	CONFLICTS	NOT_DEFECT		reproduces; 43/8 is about 5
+2	C13	CONFLICTS	DESIGN_GAP	G4	"same animals" and "each drug arm its own slice" leave the slice budget per arm and level open; the 4-arm example omits complete block, levels and GABA replicate
+2	N1	NEEDS	LAB_ONLY		animal lines and breeding
+2	N2	NEEDS	LAB_ONLY		competitive antagonist choice
+2	N3	NEEDS	LAB_ONLY		GluN2B NAM choice
+2	N4	NEEDS	LAB_ONLY		GluN2A inhibitor choice
+2	N5	NEEDS	LAB_ONLY		subunit-independent blocker choice
+2	N6	NEEDS	LAB_ONLY		GABA antagonists
+2	N7	NEEDS	LAB_ONLY		gap-junction and pannexin blockers (optional)
+2	N8	NEEDS	LAB_ONLY		reporter lines
+2	N9	NEEDS	LAB_ONLY		perforated-patch protocol
+2	N10	NEEDS	LAB_ONLY		cutting solution and recording solutions beyond those printed
+2	N11	NEEDS	LAB_ONLY		internal solutions
+2	N12	NEEDS	DESIGN_GAP	G2	burst detection method and recording mode
+2	N13	NEEDS	LAB_ONLY		fluorescence rig and histology
+2	N14	NEEDS	LAB_ONLY		colony records, blinding
+2	N15	NEEDS	LAB_ONLY		animal-ethics approval
+2	N16	NEEDS	NOT_DEFECT		the brief itself prescribes the pilot
+2	N17	NEEDS	TEXT_REPAIR	R2.0	script and result file not part of the document
