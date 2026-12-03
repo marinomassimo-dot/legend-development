@@ -1,0 +1,35 @@
+{
+ "event_id": "FTR-20261203-42203765-78",
+ "record_kind": "contemporaneous_receipt",
+ "study_id": {
+  "pmid": "42203765",
+  "doi": null
+ },
+ "analysis_at": "2026-12-03T14:30Z",
+ "analysis_time_precision": "minute",
+ "workflow": "ADV-378 SCI: Cre-specificity question for the Olig1-Cre driver. Targeted passages (Results on the Olig1-Cre rescue and its Supplementary Fig 11 citation, Methods on the Rosa-tdTomato cross) of PMC13216556 (CC BY) read by SCI through Europe PMC fullTextXML; the paper is not a complete read and its supplementary figures were not viewed",
+ "evidence_depth": "partial_fulltext_read",
+ "source_kind": "fulltext_remote",
+ "source_locator": "PMC13216556 full text via Europe PMC fullTextXML, fetched 2026-12-03; bytes not saved in the repo",
+ "source_fingerprint": null,
+ "coverage": {
+  "abstract": "not_read",
+  "introduction": "not_read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "figures": "captions_only",
+  "tables": "not_present",
+  "supplementary": "not_read"
+ },
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv378_olig1cre_precedent_sci_20261203/RESULT_ADV378_SCI_20261203.md"
+ ],
+ "evidence_basis": [
+  "Mouse. Passages only (grep with context): Olig1-Cre expression is stated detected in ventral progenitor cells and not in dorsal progenitor cells at E14.5 (Supplementary Fig 11c-e, not viewed), and OLIG1 is stated widely expressed in progenitors of both oligodendrocytes and interneurons; Olig1-Cre restoration of a Chd8 allele normalised differentiation of both DLX1+ interneuron-lineage and PDGFRa+ OL-lineage EdU+ cells (Fig 6h-j legend: n = 6 per genotype, E15.5 EdU pulse, 24 h). Not a seizure paper; not WWOX evidence.",
+  "verbatim_locator | proposition: the Olig1-Cre driver is active in ventral forebrain progenitors that give interneurons as well as OLs | Results, Olig1-Cre restoration paragraph | \"OLIG1 is widely expressed in the progenitors of both oligodendrocytes and interneurons\""
+ ],
+ "prior_receipt": null,
+ "reread_reason": "first_read"
+}
