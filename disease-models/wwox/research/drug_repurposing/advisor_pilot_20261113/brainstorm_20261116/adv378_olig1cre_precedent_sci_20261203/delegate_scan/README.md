@@ -1,0 +1,1 @@
+Delegate output kept as delivered (2026-12-03, one dispatch, sonnet, effort medium). Not evidence by itself: see section 5 of `../RESULT_ADV378_SCI_20261203.md` for the corrections (PTZ-provoked seizures in the Kir4.1 Mog-iCre row; the "Myrf 0 hits" negative overturned; abstract-level rows carry no weight).
