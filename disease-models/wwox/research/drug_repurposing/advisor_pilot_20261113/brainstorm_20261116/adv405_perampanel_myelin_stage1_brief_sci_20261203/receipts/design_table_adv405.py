@@ -9,10 +9,10 @@ Hypothesis level.  No compound amount anywhere.
 Inputs and their sources (all restated in the brief):
   * 8 animals per arm: the group size at which the in vivo activity-reduction study of the
     oligodendrocyte lineage (Glia 2026, PMID 42334020, Fig 2, P2 to P8, mice) detected a shift
-    in premyelinating cells (7 control and 8 treated animals), as carried in ADV-386 section 1.
+    in premyelinating cells (7 control and 8 treated animals), as carried in the programme notes.
   * 26 percent lower newly formed (Enpp6-positive) cell density, mouse, P14, 14 per group,
     constitutive genetic loss in the lineage (Kougioumtzidou 2017, PMID 28608780, Fig 7D, as
-    carried in ADV-383/386; the unit of n was not checked against the paper by this script).
+    carried in the programme notes; the unit of n was not checked against the paper by this script).
   * pups per litter 7: the planning value of the ADV-390 brief (a held planning value, not a
     measurement of any colony).
   * no between-animal SD of any count in this preparation is held.  None is used here.
