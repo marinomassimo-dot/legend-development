@@ -42,3 +42,5 @@ The fish side arm and the zebrafish brain readout are dropped [A433, A427]. The 
 - **If GO:** the order in force goes into the portfolio rows by dated lines; the RNA brief and the replacement brief can go to a laboratory in the register you choose; the pup and slice briefs after their boxes land; the partner drafts after ADV rules them ready.
 - **If NO-GO:** the 2026-12-02 order stands; this page stays a dated pointer.
 - **If inconclusive:** reach is quoted only as "conditional", never as an effect.
+
+> **Dated ruling (ADV host, 2026-12-04, after ADV-443 landed).** The Current values boxes now exist on main (pup Section 19, slice Section 13; ADV-443), so item 4 no longer waits: the pup and slice briefs can go to a laboratory with their boxes; the pup reach figures are on the nested basis (0.16, 0.47, 0.65, 0.77, 0.84 at 8, 12, 16, 20, 24 per arm), and the cross that produces a Cre-positive wild-type class is the partner's choice. Item 3: ADV rules the RNA addendum v2 ready as a draft (with the dated rulings at its foot); the partner index is not marked ready until plan v1.4 and index v3.3 (ADV-448, one page) land and you answer decision 1.
