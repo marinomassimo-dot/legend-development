@@ -49,10 +49,12 @@ rep("W4W5",
     "**Words that mean two things in this text.** \"A1\" is this addendum, its Section A1 and, in Section A2, rows A1, A2, A5 and A6 of an "
     "antibody census; " + "\"R" + BS + "*\" here is the highest ratio below the first ratio that is not EQUIVALENT for one statement (Section A1), "
     "whereas the brief's \"CR\" is one ratio per allele and readout domain at which every statement and Q4 are EQUIVALENT; \"R\" is the "
-    "reference arm and \"N\" the null floor; V0 and V0-swap are conditions, not validity conditions; \"GO\" is, in the brief, a dated line "
-    "of the programme and appears here only in \"the brief calls such a line a GO\", while the rows \"GO action\" and \"NO-GO "
-    "consequence\" of Section A11 are the labels of the validation rule for the choice to carry the arm or not; the codes D23, D24, L13 "
-    "and PQ6 of Section A10 are codes of the partner index page, not conditions of this measurement (D1, D2, L1 and L2 of this text "
+    "reference arm; V0 and V0-swap are conditions, not validity conditions; \"GO\" and \"NO-GO\" are, in the brief, dated lines of the "
+    "programme (\"GO gate\" is the brief's term) and are used here in that sense in Section A8, while the rows \"GO action\" and \"NO-GO "
+    "consequence\" of Section A11 are the labels of the validation rule for the choice to carry the arm or not; \"C\" is competition "
+    "(Section A3, X8) and also the code \"C (conditional)\" of the programme's matrix in Section A8; \"N\" is the null floor and also the "
+    "origin tag [N], an inference of this addendum; the codes D23, D24, L13 and PQ6 of Section A10 are codes of the partner index page, "
+    "not conditions of this measurement (D1, D2, L1 and L2 of this text "
     "are controls).")
 
 # ---- RPb, W9: validity conditions V1 ----------------------------------------------------------------------------------
@@ -72,12 +74,12 @@ rep("W7",
     "**localisation only**; amount, solubility and co-expression with wild type are not stated in the abstract |",
     "**localisation only**; amount, solubility and co-expression with wild type are not stated in the abstract; the abstract names "
     "transcripts with deletions of exons 5-8 or of exons 6-8 together and does not separate the in-frame exons 6 to 8 product from the "
-    "out-of-frame exons 5 to 8 product, so the localisation cannot be attributed to the in-frame product alone |")
+    "out-of-frame exons 5 to 8 product, so the localisation cannot be attributed to the in-frame product alone [N] |")
 
 # ---- W3: A4 AV1 / AV2 ---------------------------------------------------------------------------------------------------
 rep("W3", "A failed AV1 or AV2 makes the statements it governs UNRESOLVED.",
     "A failed AV1 or AV2 makes the statements it governs UNRESOLVED; in the order of Section A7 that is X0 for the product it governs "
-    "(AV2 is checked for each product on its own; AV1 is read on tagged wild type and applies to every product read by that antibody).")
+    "(AV2 is checked for each product on its own).")
 
 # ---- W2 (label), RPb: A5 --------------------------------------------------------------------------------------------------
 rep("W2label",
@@ -101,7 +103,8 @@ rep("RPd2", "D1 and D2; P; PC; N and R at the second harvest", "D1 and D2; IC; P
 rep("W1a", "A product that is ABSENT or whose V2 fails ends there", "A product that is NOT DETECTED or whose V2 fails ends there")
 rep("W1b", "A product that is ABSENT costs only Step A.", "A product that is NOT DETECTED costs only Step A.")
 rep("RPc2", "reproduces ten printed cells of the brief's Tables 2 and 2b and runs",
-    "reproduces ten printed cells of the brief's Tables 2 and 2b (version 1.1; Table 3 in version 1.3) and runs")
+    "reproduces ten printed cells of the brief's Tables 2 and 2b (version 1.1; Table 3 in version 1.3, whose 28- and 35-row columns were "
+    "recomputed by quadrature for this version and agree with the brief's printed values) and runs")
 rep("RPc3", "the brief's v1.1 counts after qualification are 138 at k = 3 and 230 at k = 5)",
     "the brief's counts after qualification, versions 1.1 to 1.3, are 138 at k = 3 and 230 at k = 5)")
 rep("RPc4", "same convention as the brief's Table 2b):", "same convention as the brief's Table 3 of version 1.3, called Table 2b in version 1.1):")
@@ -136,8 +139,8 @@ rep("W8",
     "F more likely than S or I for both products; I the least likely; the data may say otherwise. Stated basis [N]: both products lose a "
     "large internal region of the SDR domain, including catalytic-region residues (Section A3), and a large internal deletion of a "
     "folded domain is generally expected to be poorly tolerated; no basis is held for the order of S against I, and no rule of this "
-    "addendum uses the prior. Against it: transcripts with these deletions were reported to encode proteins in transfected cells "
-    "(PMID 11719429, abstract and index terms only; amount not stated).")
+    "addendum uses the prior. Against it: transcripts lacking exons 5-8 or 6-8 (not exon 7 alone) were reported to encode proteins with "
+    "abnormal nuclear localisation in transfected cells (PMID 11719429, abstract; the two deletions are not separated; amount not stated).")
 
 # ---- W2 (A8), W6, RPb: A8, A9, A11 ----------------------------------------------------------------------------------------------
 rep("W2A8",
@@ -149,13 +152,13 @@ rep("W6",
     "whether that line makes a deleted protein is not stated in the abstract and its WWOX status is a complex rearrangement: the abstract "
     "describes a complex set of other heterozygous deletions (some overlapping to give homozygous deletions of 25 and 50 kb) and a third "
     "copy of the distal region in an unbalanced translocation, and does not say whether any allele makes full-length protein, so a band "
-    "read with an N-terminal reagent in this line cannot be attributed to the exons 6 to 8 allele without size resolution.")
+    "read with an N-terminal reagent in this line cannot be attributed to the exons 6 to 8 allele without size resolution [N].")
 rep("RPb4", "(the brief's, when no readout can be qualified on the per-molecule Tier-2 signal; no Q3 row)",
     "(the brief's, when no readout domain passes V1(b), the Tier 2 part of the qualification, so that no readout can be qualified on the "
     "per-molecule Tier-2 signal; no Q3 row)")
 rep("RPb6", "qualification of the brief passed for the product read (V1),", "qualification of the brief passed for the product read (V1(a)),")
 rep("RPb7W1", "V1, V3a, AV1 or AV2 fail, or a product is UNSETTLED:",
-    "V1(a), V3a, AV1 or AV2 fail, or a product's state is NOT SHOWN (X9):")
+    "V1(a), V3a, AV1 or AV2 fail, or the outcome is X9 (not settled):")
 
 
 def main():
