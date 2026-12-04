@@ -5,7 +5,7 @@ Hypothesis level; no treatment guidance; no amount of anything; no individual de
 ## Done
 - Duplicate check by content: no A1 v1.1 exists (see the predictions file).
 - `PREDICTIONS_ADV458_FIXED_BEFORE_THE_BUILD.md` (written before any replacement).
-- `scripts/build_a1_v1_1.py`: 37 asserted replacements, every one applied at its expected count on the first run (prediction P1 was 50 percent).
+- `disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv458_addendum_a1_v1_1_sci_20261204/scripts/build_a1_v1_1.py`: 37 asserted replacements, every one applied at its expected count on the first run (prediction P1 was 50 percent).
   Outputs: `ADDENDUM_A1_V1_1_...md` (sha256 a393c389bc3167042847a1357eedcefa6104f7b6ba80c76aac021de59c640a53),
   `BUILD_RECEIPT_A1_V1_1.json`, `CHANGED_LINES_A1_V1_1.md`, `DIFF_A1_DRAFT1_VS_V1_1.txt`. A1 draft 1 and the ADV-455 files are unedited.
 - PubMed metadata resolved for PMID 37974179 (PMC10652538, doi 10.1186/s12920-023-01731-4) and read for 16288044 (Tyr287 named in the abstract).
