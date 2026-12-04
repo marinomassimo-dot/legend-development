@@ -71,3 +71,6 @@ Version 1.1 was **not** re-read by a second reader (the order allows one delegat
 ## 4. Limits
 
 Published items are at abstract depth (PubMed metadata), not full text; allele and abundance facts are carried from the held census through ADV-428's cited lines. The three product-state labels rest on thin held data (P47T: unreadable methods and an unquantified input lane; G372R: unquantified immunofluorescence in n = 2 against 2; Q230P: abstract). The ratio band is a derivation from two held ranges (organoids, unit unstated; mouse, one blot of three lanes). No function readout of the needed kind exists; feasibility of every cell-line step is UNCONFIRMED. The PubMed tool requires every term, so zero counts are weak negatives. The brief is long; a partner may want a one-page cover note, which this window did not write.
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-449; the text above is kept): brief v1.1 is NOT offered to the operator as a ready draft: one BLOCKING defect (D1, a GO to R* reachable via O4/O8 without V3a/V3b) and a count grid that skips k = 7. Repair assigned as ADV-452 (v1.2 beside v1.1; register choice left open; the in-frame exon-deleted products arm is a separate addendum, ADV-451).

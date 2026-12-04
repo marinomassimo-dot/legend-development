@@ -34,3 +34,6 @@ Dispositions: 15 accepted, 0 rejected, 0 partly accepted in the sense of a count
 ## Page length
 
 PAGE21 is 7,136 bytes and 1,210 words against 6,958 and 1,184 for v2 (one page by the v2 standard; +2 percent). Item 4 of v2's "What changed" and the old "Printed counts only" paragraph were compressed to make room for K1, K2 and K15.
+
+
+Dated correction (ADV host, 2026-12-04, from ADV-449; the text above is kept): the organoid replacement arm of Steinberg 2026 (PMID 42397075) is settled at primary level, from the accepted manuscript text and the Fig 6 legend: infection at week 10, six weeks of culture, reading at week 16; week 7 is a separate untreated baseline cohort (Fig 1), not a second reading of the arm. The wording that the sources "print two reading times" (K11, P17) misread the ambiguous item 5 of ADV-412. P17 verdict UNMEASURED is unchanged. Source: adv449_brief_cold_read_and_organoid_timing_sci_20261204/ORGANOID_TIMING_AND_CORRECTION_LISTS_ADV449_SCI_20261204.md (List 3).

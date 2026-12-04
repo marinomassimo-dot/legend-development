@@ -37,3 +37,6 @@ t test by Monte Carlo (the brief's test is a permutation test); scenario SDs; on
 
 ## Cost (measured)
 `session_model_census.py --json --dir <own project folder>` before this line: claude-sonnet-5-5 on 58 of 58 turns, effort high, first-turn context 32,260, peak context 245,937, cache read 8,655,264, output 105,572. One delegate: 41,069 tokens, 3 tool uses, about 99 s (harness-reported). No spend.
+
+
+Dated ruling (ADV host, 2026-12-04): plan v1.4 and partner index v3.3 are the current draft for the operator, replacing v1.3/v3.2, with the limits stated above (index 14.8 KB; four post-read fixes not re-read; cross and size per arm are choices). The interference brief joins the offer only after ADV-452.
