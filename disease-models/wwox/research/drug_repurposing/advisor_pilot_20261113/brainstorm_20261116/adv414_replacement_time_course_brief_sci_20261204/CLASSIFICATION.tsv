@@ -1,0 +1,60 @@
+id	class	reason	repair_or_open_question
+Q1	NOT_A_DEFECT	order sheet is a separate funder page by design	
+Q2	DESIGN_GAP	criterion for 'shortened survival' partly repaired (first deaths before about P30, laboratory states count); animals and decision remain open	Q2; open question 1
+Q3	LAB_ONLY	genotyping assay and turnaround	
+Q4	TEXT_REPAIR	primary model stated; blot, batch, litter as sensitivity	Q4,Q4b
+Q5	TEXT_REPAIR	common unit for age comparisons, age-matched unit for class and region	Q5
+Q6	TEXT_REPAIR	one-sample t, k-1 degrees of freedom stated	Q6
+Q7	TEXT_REPAIR	one common lysate per region	Q7
+Q8	TEXT_REPAIR	spare rule: every harvested animal analysed	Q8
+Q9	TEXT_REPAIR	age assigned on the day genotype is known; deaths before assignment or age recorded, not reassigned	Q9,C7
+Q10	TEXT_REPAIR	constraint when supply allows, otherwise recorded	T2:Never more
+Q11	TEXT_REPAIR	Q4 is a two-group contrast of per-animal log ratios; break-even of point 3 applies	C6,Q11
+Q12	TEXT_REPAIR	Q6 read per region and age where the class difference is shown	Q12,Q12b
+Q13	LAB_ONLY	minimum number of nuclei per field	
+Q14	TEXT_REPAIR	Purkinje denominator and threshold rule	Q14
+Q15	LAB_ONLY	host-reference gene and qPCR or ddPCR; copies are investigated only	
+Q16	LAB_ONLY	bound for equal detection of human and mouse protein	
+Q17	LAB_ONLY	daily weighing and dam acceptance (wording: applied alike to every arm)	Q17
+Q18	LAB_ONLY	vehicle composition and volume	
+Q19	TEXT_REPAIR	milk spot defined	T1,T3,T5,T8,T9,T11,T12
+Q20	TEXT_REPAIR	V2 now an upper bound below 0.5 at P30	Q20
+T1	TEXT_REPAIR	reach defined	T1,T3,T5,T8,T9,T11,T12
+T2	TEXT_REPAIR	group replaces cell	T2
+T3	TEXT_REPAIR	held and the programme defined	T1,T3,T5,T8,T9,T11,T12
+T4	TEXT_REPAIR	earlier readers reworded, programme defined	C2
+T5	TEXT_REPAIR	closure formula	T5b
+T6	TEXT_REPAIR	stratum E named in its definition	T6
+T7	TEXT_REPAIR	bridge: the held pattern listed (V2)	Q20
+T8	TEXT_REPAIR	lambda defined	T1,T3,T5,T8,T9,T11,T12
+T9	TEXT_REPAIR	FVB defined	T1,T3,T5,T8,T9,T11,T12
+T10	TEXT_REPAIR	spike-wave and sentinel littermates defined in Section 14	own
+T11	TEXT_REPAIR	milk spot defined	T1,T3,T5,T8,T9,T11,T12
+T12	TEXT_REPAIR	symbols d, sigma, k defined	T1,T3,T5,T8,T9,T11,T12
+T13	TEXT_REPAIR	pre-mortem replaced	T13
+T14	TEXT_REPAIR	W sections use the same threshold	T14
+C1	TEXT_REPAIR	median of the bracket is 0.308; text and script corrected	C1
+C2	TEXT_REPAIR	'32 printed numbers' replaced by 'every value of this table'	C2
+C3	TEXT_REPAIR	protein relative to wild type is share over W share times per-cell level	C3
+C4	TEXT_REPAIR	K row agrees with Q3	C4
+C5	TEXT_REPAIR	same as Q12	Q12,Q12b
+C6	TEXT_REPAIR	break-even values stated for two-group contrasts; one-sided bounds have own reach	C6,Q11
+C7	TEXT_REPAIR	age assigned before and without reference to the animal's condition	Q9,C7
+C8	TEXT_REPAIR	which groups have which surrogate stated; glucose at harvest	C8a,C8b
+C9	TEXT_REPAIR	S1 depth label split text against lane values	C9
+N1	NOT_A_DEFECT	order sheet travels separately	
+N2	DESIGN_GAP	class-finding animals are outside the 64 (same cluster as Q2)	open question 1
+N3	LAB_ONLY	genotyping protocol	
+N4	LAB_ONLY	antibodies, recombinant proteins, markers	
+N5	LAB_ONLY	total-protein stain, imager, linear range	
+N6	LAB_ONLY	injection protocol, volume, rate, anaesthesia	
+N7	LAB_ONLY	copy-number assay primers	
+N8	LAB_ONLY	imaging, software, thresholding	
+N9	NOT_A_DEFECT	the design script travels with the brief	
+N10	LAB_ONLY	dissection landmarks	
+N11	DESIGN_GAP	no untreated null of P20 and P30 for the floor and threshold; stored younger null assumes age-stable background	open question 2
+N12	LAB_ONLY	breeding capacity	
+N13	LAB_ONLY	clasping scale and neonatal glucose meter	
+N14	LAB_ONLY	three roles: key holder, injector, scorer	
+N15	LAB_ONLY	ethics approval and humane endpoints	
+N16	LAB_ONLY	own colony values for the litter formula	

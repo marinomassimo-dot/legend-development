@@ -949,3 +949,4 @@
 {"assessment": "HOST", "id": "ADV-415", "key": "class-resolved-aggregate-counts-from-published-per-patient-tables-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:00:13Z"}
 {"assessment": "HOST", "id": "ADV-416", "key": "nonsense-allele-class-lever-delta-check-and-cns-precedents-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:03:11Z"}
 {"assessment": "HOST", "id": "ADV-417", "key": "replication-check-of-class-contrasts-in-other-published-series-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:19:41Z"}
+{"assessment": "HOST", "id": "ADV-418", "key": "joint-resource-plan-v1-1-with-replacement-brief-and-partner-index-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:28:32Z"}
