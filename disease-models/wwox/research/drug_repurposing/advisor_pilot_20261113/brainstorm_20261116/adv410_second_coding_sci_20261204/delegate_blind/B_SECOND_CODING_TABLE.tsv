@@ -44,10 +44,3 @@ pmid	species	age_label	tier	region	stratum	stratum_sub	model_label	block	timing	
 28473802	mouse	P8-P10	T1	hippocampus incl. subiculum	A	A-other	raised-potassium interictal- and ictal-like discharges	NMDAR	E	reduced	body	U	"during d-AP5 application, the Sub-origin ictal-like discharges (IDs) were abolished"	AP5; subicular ictal-like abolished, interictal-like and CA3-origin events persisted (component); PMC5397469
 36382903	rat	immature (no number reachable)	T2	hippocampus CA1 minislices	A	A-other	GABA-A blocked all-or-none network bursts	NMDAR	E	unchanged	abstract	U	"Neither N-methyl-d-aspartate (NMDA) nor group I metabotropic glutamate (mGlu1) receptor antagonists blocked the network-driven bursts"	not blocked; partial reduction not excluded
 36382903	rat	immature (no number reachable)	T2	hippocampus CA1 minislices	A	A-other	GABA-A blocked all-or-none network bursts	AMPAR	E	abolished	abstract	U	"an α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) receptor blocker abolished them"	
-
-## Route log
-- PubMed connector get_article_metadata used for all 28 PMIDs (two batches); no refusal or non-200 answers.
-- Open full text (PMC) read beyond the abstract: PMC5397469 (PMID 28473802, Results on the AP5 experiment).
-- Full text also requested for PMC2184932 (18185849), PMC9744639 (36382903), PMC1159019 (8799893): connector returned abstract-length text only, so those stayed at abstract depth.
-- 1687473 has no PMC id; the CNQX outcome is in its truncated abstract, listed not_codable.
-- No other route used; no repository file opened other than the brief.
