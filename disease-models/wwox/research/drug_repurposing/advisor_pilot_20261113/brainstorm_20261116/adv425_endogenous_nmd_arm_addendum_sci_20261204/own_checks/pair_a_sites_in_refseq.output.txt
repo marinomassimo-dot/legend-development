@@ -1,0 +1,13 @@
+NM_016373.4: length 2241
+  A_F (exon 4, c.330-353): min mismatches 0 (strand +, record position 455)
+  A_R (exon 6, c.536-557): min mismatches 0 (strand -, record position 661)
+NM_130791.3: length 1015
+  A_F (exon 4, c.330-353): min mismatches 0 (strand +, record position 696)
+  A_R (exon 6, c.536-557): min mismatches 8 (strand +, record position 298)
+NM_130791.5: length 737
+  A_F (exon 4, c.330-353): min mismatches 0 (strand +, record position 455)
+  A_R (exon 6, c.536-557): min mismatches 8 (strand +, record position 57)
+long c.497-516 (last 20 nt of exon 5): CACGCATTTTAGAAGAATGG
+long c.517-536 (first 20 nt of exon 6): CATAAAGCCAAGGTAGAAGC
+NM_130791.3: exon 5 end found at 863; next 20 nt AAAACAAAATACCACCCTCC; equal to long exon 6 start: False
+NM_130791.5: exon 5 end found at 622; next 20 nt AAAACAAAATACCACCCTCC; equal to long exon 6 start: False

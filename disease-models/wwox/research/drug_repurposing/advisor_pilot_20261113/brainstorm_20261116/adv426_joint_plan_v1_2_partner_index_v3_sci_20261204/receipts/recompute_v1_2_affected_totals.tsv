@@ -1,0 +1,44 @@
+id	quantity	unit_and_species	value	inputs_and_formula	source_lines
+C1_0.25	null litters, one frequency for both briefs: 1/4 at P0-P1 (REP planning value)	litters (mouse, mode G, no loss)	pup 14 + replacement 31 = 45	ceil(24/(7 f)) + ceil(53/(7 f)), f=0.25	PUP:62,117; REP:160-161
+C1_0.065	null litters, one frequency for both briefs: 6.5 percent at P5-P12 (Cheng 2020 line)	litters (mouse, mode G, no loss)	pup 53 + replacement 117 = 170	ceil(24/(7 f)) + ceil(53/(7 f)), f=0.065	PUP:62,117; REP:160-161
+C1_0.051	null litters, one frequency for both briefs: 5.1 percent at P5-P12 (Cheng 2020 line)	litters (mouse, mode G, no loss)	pup 68 + replacement 149 = 217	ceil(24/(7 f)) + ceil(53/(7 f)), f=0.051	PUP:62,117; REP:160-161
+C1_0.195	null litters, one frequency for both briefs: 19.5 percent at day 3 (Ludes-Meyers 2009 line)	litters (mouse, mode G, no loss)	pup 18 + replacement 39 = 57	ceil(24/(7 f)) + ceil(53/(7 f)), f=0.195	PUP:62,117; REP:160-161
+C1_loss0.1	replacement litters at 1/4 with 10 percent loss before harvest	litters	34	ceil(53/(7 x 0.25 x 0.90))	REP:161 (prints 34 and 38)
+C1_loss0.2	replacement litters at 1/4 with 20 percent loss before harvest	litters	38	ceil(53/(7 x 0.25 x 0.80))	REP:161 (prints 34 and 38)
+C1_modeR_quarter	mode R at 1/4 (REP:161 prints 34; its 60 uninjected pups have no stated composition, so mode R is not recomputed at the other frequencies)	litters	pup 14 + replacement 34 = 48	ceil(24/(7 x 0.25)) + 34 printed	PUP:62; REP:161
+C1_loss_before_P5_0.051	share of expected nulls absent at P5-P12 if the share at birth is 1/4	fraction	0.796	1 - f/0.25 (inference: assumes the same line)	PUP:117; REP:161
+C1_loss_before_P5_0.065	share of expected nulls absent at P5-P12 if the share at birth is 1/4	fraction	0.74	1 - f/0.25 (inference: assumes the same line)	PUP:117; REP:161
+C1_old_sum	v1.1 sum: PUP 53 to 68 plus REP 31 to 34	litters	84 to 102	adds two frequencies (6.5 and 5.1 percent for PUP, 1/4 for REP): not one colony	sheet A.1
+C4_D6_20	D6: A1, A2, A4 at 20 knockouts + 20 controls each, A3 and S1 unchanged	animals / knockouts / litters (mouse, 1/4 cross)	148 / 76 / 44	3 x 2k + 16 + 12; knockouts 3k + 8 + 8; litters = ko/1.75 rounded up	PUP:62,128; S398:22-26
+C4_D6_24	D6: A1, A2, A4 at 24 knockouts + 24 controls each, A3 and S1 unchanged	animals / knockouts / litters (mouse, 1/4 cross)	172 / 88 / 51	3 x 2k + 16 + 12; knockouts 3k + 8 + 8; litters = ko/1.75 rounded up	PUP:62,128; S398:22-26
+C4_D3_8	D3: A1 and A2 at 8 per arm (A3, A4, S1 as the brief)	animals / litters (mouse, 1/4 cross)	76 / 23	4k + 44; knockouts 2k + 24; litters = ko/1.75 rounded up	S398:22-26
+C4_D3_12	D3: A1 and A2 at 12 per arm (A3, A4, S1 as the brief)	animals / litters (mouse, 1/4 cross)	92 / 28	4k + 44; knockouts 2k + 24; litters = ko/1.75 rounded up	S398:22-26
+C4_D3_16	D3: A1 and A2 at 16 per arm (A3, A4, S1 as the brief)	animals / litters (mouse, 1/4 cross)	108 / 32	4k + 44; knockouts 2k + 24; litters = ko/1.75 rounded up	S398:22-26
+C4_D3_20	D3: A1 and A2 at 20 per arm (A3, A4, S1 as the brief)	animals / litters (mouse, 1/4 cross)	124 / 37	4k + 44; knockouts 2k + 24; litters = ko/1.75 rounded up	S398:22-26
+C4_D3_24	D3: A1 and A2 at 24 per arm (A3, A4, S1 as the brief)	animals / litters (mouse, 1/4 cross)	140 / 42	4k + 44; knockouts 2k + 24; litters = ko/1.75 rounded up	S398:22-26
+C5_19	slice litters for 19 knockout animals (existing budget)	litters (mouse)	11 at 1/4 cross; 22 at 1/8 cross	animals / (7 x 1/4) or / (7 x 1/8), rounded up	S403:29-32; SLC:60,88; R393:19
+C5_33	slice litters for 33 knockout animals (rate rule)	litters (mouse)	19 at 1/4 cross; 38 at 1/8 cross	animals / (7 x 1/4) or / (7 x 1/8), rounded up	S403:29-32; SLC:60,88; R393:19
+C5_43	slice litters for 43 knockout animals (verified share 0.68)	litters (mouse)	25 at 1/4 cross; 50 at 1/8 cross	animals / (7 x 1/4) or / (7 x 1/8), rounded up	S403:29-32; SLC:60,88; R393:19
+C5_58	slice litters for 58 knockout animals (verified share 0.45)	litters (mouse)	34 at 1/4 cross; 67 at 1/8 cross	animals / (7 x 1/4) or / (7 x 1/8), rounded up	S403:29-32; SLC:60,88; R393:19
+C5_pup_1_4	pup Stage 1 litters at the 1/4 cross	litters	23	40 / 1.75	PUP:62
+C5_pup_1_8	pup Stage 1 litters at the 1/8 cross	litters	46	40 / 0.875	R393:19
+C5_shared_1_8	shared colony at the 1/8 cross: pup + slice	litters	68 to 113	46 + slice	SC5, D14
+C5_shared_1_4	shared colony at the 1/4 cross: pup + slice	litters	34 to 57	23 + slice	SC5, D14
+C5_litters_up_1_8	slice litters as a share of the pup litters at the 1/8 cross	ratio	0.48 to 1.46	slice litters / 46	derived
+C6_19	programme Stage 1 sum, slice existing budget	animals (mixed units, lower bound)	counted 183; scheduled 195; v1.1 hybrid 191	76 + 19 + myelin 24 (or 32) + replacement 64 (or 68)	sheet A.1; MYE:54,60; REP:160
+C6_33	programme Stage 1 sum, slice rate rule	animals (mixed units, lower bound)	counted 197; scheduled 209; v1.1 hybrid 205	76 + 33 + myelin 24 (or 32) + replacement 64 (or 68)	sheet A.1; MYE:54,60; REP:160
+C6_43	programme Stage 1 sum, slice verified share 0.68	animals (mixed units, lower bound)	counted 207; scheduled 219; v1.1 hybrid 215	76 + 43 + myelin 24 (or 32) + replacement 64 (or 68)	sheet A.1; MYE:54,60; REP:160
+C6_58	programme Stage 1 sum, slice verified share 0.45	animals (mixed units, lower bound)	counted 222; scheduled 234; v1.1 hybrid 230	76 + 58 + myelin 24 (or 32) + replacement 64 (or 68)	sheet A.1; MYE:54,60; REP:160
+C6_sham_counted	sum with the optional Sham arm, slice 43, counted	animals	213	76 + 43 + 24 + 70	REP:84
+C6_sham_scheduled	sum with the optional Sham arm, slice 43, scheduled	animals	225	76 + 43 + 32 + 74	REP:84
+C6_without_REP_counted	sums without the replacement brief (v1.0 values 127, 151), counted-only	animals	119 and 143	76 + slice + 24	ADV-406
+C6_without_REP_hybrid	sums without the replacement brief, hybrid (v1.0 values)	animals	127 and 151	76 + slice + 32	ADV-406
+C7_rho0.5_v1.0	slice Stage 1, AMPAR arm sized at rho 0.5 (30 bursting), verified share 1.0	knockout slices / animals (mouse, 1.75 per animal)	arm 35; stage 57 slices / 33 animals	ceil(30/0.857/1.0) + 11 + 11	S403:29-32 and reading note 'rho 0 to 0.5 moves 20 to 30'
+C7_rho0.5_v0.68	slice Stage 1, AMPAR arm sized at rho 0.5 (30 bursting), verified share 0.68	knockout slices / animals (mouse, 1.75 per animal)	arm 52; stage 74 slices / 43 animals	ceil(30/0.857/0.68) + 11 + 11	S403:29-32 and reading note 'rho 0 to 0.5 moves 20 to 30'
+C7_rho0.5_v0.45	slice Stage 1, AMPAR arm sized at rho 0.5 (30 bursting), verified share 0.45	knockout slices / animals (mouse, 1.75 per animal)	arm 78; stage 100 slices / 58 animals	ceil(30/0.857/0.45) + 11 + 11	S403:29-32 and reading note 'rho 0 to 0.5 moves 20 to 30'
+C7_rho0.0_v1.0	slice Stage 1, AMPAR arm sized at rho 0.0 (20 bursting), verified share 1.0	knockout slices / animals (mouse, 1.75 per animal)	arm 24; stage 46 slices / 27 animals	ceil(20/0.857/1.0) + 11 + 11	S403:29-32 and reading note 'rho 0 to 0.5 moves 20 to 30'
+C7_rho0.0_v0.68	slice Stage 1, AMPAR arm sized at rho 0.0 (20 bursting), verified share 0.68	knockout slices / animals (mouse, 1.75 per animal)	arm 35; stage 57 slices / 33 animals	ceil(20/0.857/0.68) + 11 + 11	S403:29-32 and reading note 'rho 0 to 0.5 moves 20 to 30'
+C7_rho0.0_v0.45	slice Stage 1, AMPAR arm sized at rho 0.0 (20 bursting), verified share 0.45	knockout slices / animals (mouse, 1.75 per animal)	arm 52; stage 74 slices / 43 animals	ceil(20/0.857/0.45) + 11 + 11	S403:29-32 and reading note 'rho 0 to 0.5 moves 20 to 30'
+C9_real	real decisions among the 32 rows (ADV-420 rule)	rows	23	DECISION_TEST_32_ADV420.tsv: 23 REAL, 9 RESTATEMENT	ADV-420
+C9_after_splits	real decisions after splitting L2 into 2 and L10 into 2 (2 bundled rows become 4)	rows	25	L2: last step vs plateau; one slice per animal per arm. L10: mode G or R; Sham arm	own reading of L2 (S403:8,22,35), L10 (REP:68-70,161,211)
+C3_shares	candidates kept / distinct shares that save something / coordination notes / rejected	candidates	8 / 6 / 1 / 14	kept SC4b, SC5, SC6, SC8b, SC13, SC14, SC15, SC16; SC4b and SC15 one share; SC13 the note; 22 - 8 = 14	TABLE_B v1.2
