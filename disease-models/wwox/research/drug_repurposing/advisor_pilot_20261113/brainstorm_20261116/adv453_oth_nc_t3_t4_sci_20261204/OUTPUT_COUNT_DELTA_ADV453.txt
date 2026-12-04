@@ -1,0 +1,39 @@
+== state (a): printed ADV-423 matrix, OTH column as one
+OTH reach 2 A 1 U 9 X 0 | all cells A or C 69 of 88, A 11
+A or C cells in the 7 non-deletion columns: 62
+
+== state (b) OTH replaced by OTH-IF (ADV-447 prose coding, not recoded here)
+OTHIF_ADV447_PROSE   reach 9 A 1 U 0 X 2
+columns 8, cells 88, A or C 76 (delta vs printed +7), A 11 (delta +0)
+in-class share of A or C cells in non-deletion columns, 3 in-class (printed): 3 / 69 = 0.043 (printed: 3 / 62 = 0.048)
+in-class share of A or C cells in non-deletion columns, 4 in-class (after the ADV-428 dated line): 4 / 69 = 0.058 (printed: 4 / 62 = 0.065)
+
+== state (c) (b) plus T3 and T4 as two further columns
+OTHIF_ADV447_PROSE   reach 9 A 1 U 0 X 2
+T3                   reach 10 A 1 U 0 X 1
+T4                   reach 9 A 1 U 0 X 2
+columns 10, cells 110, A or C 95 (delta vs printed +26), A 13 (delta +2)
+in-class share of A or C cells in non-deletion columns, 3 in-class (printed): 3 / 88 = 0.034 (printed: 3 / 62 = 0.048)
+in-class share of A or C cells in non-deletion columns, 4 in-class (after the ADV-428 dated line): 4 / 88 = 0.045 (printed: 4 / 62 = 0.065)
+
+== per-line reach across the three new/changed columns
+L02 OTH printed C | IF C | T3 C | T4 C
+L03 OTH printed U | IF C | T3 C | T4 C
+L04 OTH printed U | IF C | T3 C | T4 C
+L05 OTH printed U | IF C | T3 C | T4 C
+L06 OTH printed A | IF A | T3 A | T4 A
+L07 OTH printed U | IF C | T3 C | T4 C
+L08 OTH printed U | IF C | T3 C | T4 C
+L09 OTH printed U | IF X | T3 X | T4 X
+L10 OTH printed U | IF X | T3 C | T4 X
+L11 OTH printed U | IF C | T3 C | T4 C
+L12 OTH printed U | IF C | T3 C | T4 C
+
+== allele-directed lines (L09 to L12) reaching T3 and T4
+T3 ['L10', 'L11', 'L12']
+T4 ['L11', 'L12']
+
+== interference brief (ADV-431 v1.1) condition counts, delta of one added 'T4 product' arm
+k=3: printed 138 conditions after qualification; with the arm 162; delta +24
+k=5: printed 230 conditions after qualification; with the arm 270; delta +40
+constructs: printed about 16; the arm adds 2 (tag B and tag-swap), so about 18; delta +2. Animals: 0.
