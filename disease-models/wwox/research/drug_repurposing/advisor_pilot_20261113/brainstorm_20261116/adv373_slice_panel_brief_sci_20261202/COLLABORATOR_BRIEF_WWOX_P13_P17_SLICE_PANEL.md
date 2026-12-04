@@ -173,3 +173,48 @@ Source: `adv403_slice_rate_ratio_budget_pilot_sci_20261203/DESIGN_OPTIONS_SHEET_
 - **Block-curve pilot.** Nine curve slices fixed (reachable if 6 or more verify) or a sequential design of at most 12, plus 3 vehicle series slices. A verified share of 0.80 would need a mean block of 0.97 at the held SD of 8.7, above the best held value (about 94 percent): reaching g of at least 0.9 on every slice is not assured.
 - **Native-fraction cut-offs of 15 points** are reachable at 18 cells per type for an SD up to 15.6, 13.1 and 10.7 points (correlation 0, 0.2, 0.5).
 - The funder's and the laboratory's choices are listed in section 5 of the sheet. No dose or amount is proposed.
+
+## 13. Dated line: Current values box, the four Stage 1 definitions and the 57 and 33 (2026-12-04, ADV-443; history kept; the body above is the current text, except the sizes of Section 12 and the Stage 1 naming below)
+
+No version number was assigned to this brief before; cite it as "slice brief, state of 2026-12-04". Hypothesis level, research use only; no drug amount, concentration, regimen or exposure appears here. Where an earlier sentence and the box differ, the box holds. In this brief "ADV" and "the programme" mean the programme coordinator who wrote it; a decision marked "for ADV" goes to the programme's contact, not to the laboratory. The arithmetic of 13.1 and 13.2 was recomputed by the programme's own script from the printed inputs (36 of 42 knockout slices burst; 42 slices from 24 animals); every printed Stage 1 figure reproduced; one reader.
+
+**Current values** (values and the section that carries them; read this box first)
+
+| Item | Current value | Source |
+|---|---|---|
+| Evoked readout | amplitude of the delayed negative field deflection (not a charge); the retired name "late charge" in the addendum reads as this | Section 2.0; reading note |
+| Block levels | B = 0.25, 0.5, 0.75 and 1 of the complete-block amplitude removed in the same slice; the competitive-antagonist plateau is about 0.41 of baseline (graph read, knockout, 6 slices from 3 animals) | Reading note; Sections 2.1 and 10.2 |
+| Platform | 36 of 42 knockout slices burst, 24 mice; 1.75 knockout slices per animal; fraction bursting 0.857 | Sections 0 and 5 |
+| Baseline burst rate | 2.29 and 0.84 per minute are both printed by the paper and both stand; the laboratory states which its own baseline has | Sections 2.0 and 2.5 |
+| Bath magnesium | the paper's ACSF is given as 1.3 mM Mg; the Mg of the recording bath itself is not stated, so bursts at 1.3 mM is an inference | Section 4 item 1 |
+| Decision rules | graded mapping rejected at 30 percent or more of baseline-bursting slices silent with the rate of the others within 15 percent; threshold mapping rejected at 10 percent or less silent with a median rate ratio of 0.65 or **lower**; the AMPAR rule uses 0.65 or **higher**, on purpose | Section 2.3; addendum Section 5 |
+| Bursting slices per arm | 9 for the first AMPAR rule (E1, addendum); for the "at most 10 percent silent" leg 20 at a baseline silent fraction of 0.05 and 30 at an intra-animal correlation of 0.5 (assumed), not reachable at a baseline silent fraction of 0.10; the "within 15 percent" rule 38 to 58 slices; the earlier 11 / 16 / 4 to 22 of Section 5 stay only for the rules they were computed for | Section 12; addendum Section 6; Section 5 |
+| Stage 1 | two designs carry the name; see 13.1. Stage 1 (AMPAR), the one Section 12 and the programme's joint plan use: 33 slices and 19 animals at 9 bursting slices per arm; **57 slices and 33 animals** with the AMPAR arm sized at 30 bursting slices (correlation 0.5, assumed; 46 and 27 at correlation 0); 74 and 43 at a verified share of 0.68 and 100 and 58 at 0.45 (both assumed); +17 percent rig time for the extra last-step window | 13.1, 13.2; Section 12 |
+| What the counts include | knockout slices only; wild-type slices (Cre-positive wild-type is the primary control, Section 4 item 7) are not priced in any sizing | Sections 4, 10.3, 12; open |
+| Native-fraction cut-offs | none adopted; cells per type for a 15-point difference: 6 / 18 / 33 at an SD of 7.9 / 15.4 / 21 points; 15 points is reachable at 18 cells per type for an SD up to 15.6 / 13.1 / 10.7 (correlation 0 / 0.2 / 0.5) | Sections 3 and 5; Section 12 |
+| AMPAR arm | a slice counts as verified when its point estimate of g is at least 0.9 at the start and at the end of the count window; zones by silent share at verified g of at least 0.9: 60 percent or more supports E1, 40 percent or fewer rejects E1, 10 percent or fewer with a rate ratio of 0.65 or higher ends the AMPAR hypothesis for this phenotype; reaching g of at least 0.9 on every slice is not assured | Addendum Sections 1 and 5; Section 12 |
+
+### 13.1 The four definitions of Stage 1 (cell 3)
+
+| # | Definition | Where printed | Sizes printed | Reproduced |
+|---|---|---|---|---|
+| 1 | time control, complete block and the competitive antagonist at B = 0.25, 0.5, 0.75 (five arm-levels), each arm-level at 11 / 22 / 4 bursting slices | Section 10.3, table row "Stage 1" | 65 / 130 / 25 knockout slices; 38 / 75 / 15 animals | yes (13 / 26 / 5 slices to cut per arm-level, times 5) |
+| 2 | the same five arm-levels, with 11 or 22 bursting slices at the middle level only and 4 at the other four | Section 10.3, last table row | **33** / 46 slices; **19** / 27 animals | yes (13 + 4 x 5 = 33; 26 + 20 = 46) |
+| 3 | one series slice carries the baseline, the three levels and the complete block, plus time-control slices | Section 10.3, sentence after the table | 13 + 13 = 26 slices; 15 animals | yes |
+| 4 | vehicle, complete NMDAR block and the AMPAR arm (three arms; 9 bursting slices per arm, 11 slices to cut per arm) | addendum Section 6 (the sentence on Stage 1); Section 12 here; the programme's slice sizing and joint resource plan v1.2.1 | **33** slices; **19** animals at the printed yield of 1.75 slices per animal (11 animals if each animal gave one slice per arm); clustered reference of 13 bursting slices per arm: 16 and 28 animals on the same two readings | yes (3 x 11 = 33; 3 x 16 = 48 slices, 28 animals) |
+
+"33 slices and 19 animals" is therefore the printed result of **two different designs** (rows 2 and 4), which agree only by arithmetic. The Stage 1 of Section 12 is row 4: Section 12 names no arms, but the sizing it quotes (the AMPAR arm at a verified share, +17 percent rig time for the last-step window) exists only for row 4. Naming used from here on: **Stage 1 (graded NMDAR block)** for rows 1 to 3 and **Stage 1 (AMPAR)** for row 4. The sizing of the programme's joint resource plan uses Stage 1 (AMPAR): its slice animal counts 19, 33, 43 and 58 are the four rows of 13.2.
+
+### 13.2 Derivation of "57 slices and 33 animals" (kept, derived)
+
+The figure is not 3 arms of 19 slices (19 is an animal count; no sizing rule gives 19 slices per arm). It is the sum for Stage 1 (AMPAR) in which the time control and the complete block stay at 9 bursting slices (11 to cut each, 9 divided by 0.857) and the AMPAR arm is sized by the "at most 10 percent silent" leg of Section 12: 30 bursting slices at an intra-animal correlation of 0.5 (an assumption), 30 divided by 0.857 = 35 to cut. 11 + 11 + 35 = **57** knockout slices; 57 divided by 1.75 = 32.6, so **33** animals. The same rule at a correlation of 0 (20 bursting slices) gives 11 + 11 + 24 = 46 slices and 27 animals. At a verified share of 0.68 the AMPAR arm needs 52 to cut (30 divided by 0.68, then by 0.857): 74 slices, 43 animals; at 0.45, 78 to cut: 100 slices, 58 animals. All of these assume every slice is cut and run once; the verified shares are assumed.
+
+### 13.3 Minimum redirections (read these at the earlier places; no earlier text was changed)
+
+1. Sections 9, 11 and 12, "the body above is the current text": read "except the sizes of Section 12 and the Stage 1 naming of 13.1".
+2. Section 5 (the 11 / 16 / 4 to 22 bursting slices) and the Stage 1 rows of Section 10.3: for the "at most 10 percent silent" leg the size is in Section 12.
+3. Addendum Section 6 (counts of 9 and 13 bursting slices and its Stage 1): see Section 12 and 13.2 of the brief.
+4. Addendum, the words "late charge": read "delayed-response amplitude".
+5. Reading note: the ticket labels also include ADV-403 (Section 12) and ADV-443 (this section); "ADV" is explained at the top of this section.
+6. Section 12, first bullet: the "first decision rule" is the E1 rule of the addendum (9 bursting slices); the "second and third" are the "at most 10 percent silent" legs of Section 2.3 and addendum Section 5 (reading of the programme, not a quotation).
+7. Section 3, the words low, high, similar and larger: no cut-off is adopted; the 15 points of Section 12 show only what is reachable.
