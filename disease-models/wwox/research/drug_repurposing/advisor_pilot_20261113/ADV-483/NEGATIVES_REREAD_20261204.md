@@ -1,0 +1,61 @@
+# ADV-483 · re-reading the zero-hit and "not checkable" negatives of the review series (ADV-469, ADV-471, ADV-472, ADV-479)
+
+**Retrieval rule (the one added): a PMC `efetch` record without a `<body>` element is abstract-only, so a zero-hit or "not in the text" result from it is not a negative: search the PMC HTML page, a publisher open page or an open PDF, or write "abstract only".**
+
+Reviewer: SCI window, 2026-12-04, no mandate bound, own worktree. NEW dated record: no earlier record is edited. Research use only; not medical advice. No dose, regimen, concentration or exposure figure of any drug is written; no individual-level detail; SCI_CODEX not contacted and its branches not opened (only the review records and public sources were used; dossier wording is taken from the review records' quotations); no delegate; nothing integrated. ADV-470 has no record on `main`: out of scope. Predictions: [`PREDICTIONS_before_reading.md`](PREDICTIONS_before_reading.md). Per-negative table: [`negatives_inventory.tsv`](negatives_inventory.tsv); body presence of 38 PMC records: [`body_presence_table.tsv`](body_presence_table.tsv).
+
+## 1 · What was done
+
+1. Every negative in the five records was listed (30 items; classes in the inventory): **A** zero hit or "not located" on a full text (12), **B** route-limited "not checkable" (9), **C** "the abstract gives no X" (4), **D** corpus or repository absence (4), plus one label-provenance statement (P1).
+2. Before any search, the efetch record of each of 38 PMC ids was checked for `<body>` (table). **Nine have none**: Shin (PMC4365067), the JCI notice (PMC6486347), Sugiura (PMC8944237), the progeria trial (PMC3478615), Tanaka (PMC1386237), Warren and Jones (PMC6793706), Waddell and Butler (PMC293216), Klatte (PMC6619718), Cheli (PMC6199407). The hashes of the efetch records equal the ones ADV-479 recorded (Chang, Bjorkli, PMC4981022; the label SPL), so the route is reproducible.
+3. For each body-less record a route with text was tried once: PMC HTML page worked for Shin, Warren, Klatte, Cheli and the progeria trial; Tanaka's page is scanned images (metadata and references only) and its PMC PDF route returned a "Preparing to download" challenge page: **recorded and stopped**. Nothing was retried or worked around. One publisher supplement file (Beesley Reporting Summary) was fetched from the publisher's supplement host (200).
+
+## 2 · Result
+
+Of the 30 negatives: **19 re-read here, 10 not re-attempted because the route is a closed publisher or challenge page recorded by the original window (B4–B9 and C1–C4), 1 not re-readable without opening a SCI_CODEX dossier (P1).**
+
+| Outcome of the 19 re-read | n | Items |
+|---|---:|---|
+| Overturned outright (sentence, figure or number found; FAILS/NOT FOUND/NOT CHECKABLE becomes supported) | 6 | A1 Chang n=5, A2 Bjorkli CSF legend, A3 label counts, A4 "13/25" (the four also re-found by ADV-479), **B2 Warren and Jones, B3 Klatte (new here)** |
+| Partly overturned | 1 | A7 (ADV-479's own "no knockout cohort by the strings" in PMC4981022: the strings hit; Fig 7a and 7d are knockout-cortex panels) |
+| Statement true of the text read, verdict changed by another text | 3 | A5, A6 (author manuscript against the final text, ADV-479), **A8 (main text lacks randomisation and blinding wording; the Reporting Summary has both)** |
+| Confirmed, nothing changes | 8 | A9 Wang reagent species, A10 Lopalco no hydrolysis term, A11 35 samples from 43 volunteers, A12 "first sheath" only in proposed readouts, D1–D4 (corpus and repository) |
+| Still not checkable after a re-attempt | 1 | B1 Tanaka (challenge page) |
+
+**Count requested by the assignment: 19 negatives re-read; 6 overturned outright, 1 partly, 3 with a changed verdict (10 of 19 changed in some way, 53%; 6 of 19 outright, 32%).** Of those, 7 changes were already made by ADV-479 and are here only re-confirmed; **for negatives nobody had re-read before (12: A8 to A12, B1 to B3, D1 to D4): 3 changed (B2, B3, A8; 25%), 2 outright (17%), 9 held or stayed closed.**
+
+**Where the changes came from (10 changes):** (i) record without body: A4, B2, B3 (3); (ii) text read was a different version of the paper: A5, A6 (2); (iii) a string search on a text WITH a body missed a legend or a table: A1, A2, A3, A7 (4); (iv) a supplement item not fetched: A8 (1). **The ADV-479 explanation (body-less efetch) covers 3 of 10; four come from literal-string searches on bodied texts** (counts and legends written as "n=5", "27/63", "t6"). All four sit in the lonafarnib records; none appeared among the negatives re-read first-hand here on bodied texts with a wider string list (A9 to A12).
+
+## 3 · What the series can and cannot say about its negatives
+
+- **Prazosin (ADV-471): no zero-hit string negative on a source text exists in the record** (its negatives are findings inside the sources, plus the label provenance P1, not re-read). All six prazosin PMC records have a body. Nothing to overturn.
+- **Ethyl pyruvate (ADV-471):** two bodied-record negatives (Lopalco A10, PLOS ONE A11) **confirmed**; the one body-less record (Shin) was read through its HTML page: claim 9 (cell-free dye effects at higher nominal levels, pyruvate absorbing) **was NOT CHECKED, now REPRODUCES** (text: the chelation effect needed an excess of the ester, and the 330 nm decrease with pyruvate is attributed to absorbance by pyruvate, Supplementary Fig S1); claim 7's locator is resolved (highest level in Fig 1B, the two lower in Fig 1C). The abstract-only Zeng 2007 and the closed full text stay as recorded (C1, B8).
+- **Trimethadione (ADV-469):** claim 10 **now REPRODUCES** (low-threshold spike activation potential −54.8 ± 1.1 mV, reticular, n = 18; −70.1 ± 0.8 mV, ventral posterior, n = 31; mouse slices; Fig 4G–H; the 15.3 difference is the source's ">15 mV"); claim 14 (Obeid) **now REPRODUCES**: n = 5 pups per group in the Fig 7 legend, recording electrode epidural over the right dorsal cortex. Claim 7 (Tanaka's population details) stays NOT CHECKABLE. New tally: 15 of 16 outright, 1 partial, 0 fail.
+- **D-serine (ADV-469):** claim 10 (Klatte) **now REPRODUCES** (65 ± 12% and 134 ± 31% increases, n = 8 and 9, p = 0.04; seizure frequency 0.6 vs 0.9 per day, p = 0.43, n = 15 per group; the source's "control" and "epileptic" are the dossier's "sham" and "post-status"); claim 15 **now REPRODUCES** (Reporting Summary: random post-status allocation; "all analysis was done blind"). The main-text negative stays true as a statement about the main text. The dossier's "no WWOX-specific D-serine data": PubMed 2026-12-04, `(WWOX OR Wwox) AND ("D-serine" OR "serine racemase" OR "D-amino acid oxidase" OR "NMDA receptor")` returns 1 record, a type 2 diabetes association study in which SRR and MAF/WWOX are separate loci (PMID 21767287), not D-serine biology: not found after those strings, that corpus, that date. Still NOT CHECKABLE: claim 13; the Kim preprint bars.
+- **Lactoferrin (ADV-469, ADV-472):** the primary behind pretest sentence 9c (Cheli 2018, body-less record, HTML page read) says oligodendrocyte iron uptake falls, hypomyelination follows and the percentage of myelinated axons falls; the strings "first sheath", "first-sheath", "first myelin", "initiat" give 0 hits. ADV-472's qualifier (the pretest wording is stronger than the held record) **stands and now has its primary behind it**. PubMed negatives (lactoferrin/transferrin 0; iron terms the same 3 PMIDs) reproduce.
+- **Lonafarnib (ADV-471, ADV-479):** the four re-found items (A1 to A4) were each re-read here independently (the efetch records of Chang and Bjorkli and the label SPL have the same hash prefixes as ADV-479's; the progeria page was read from the live HTML page, whose hash is not expected to repeat) and agree with ADV-479. A5 and A6 (final Hernandez text) rest on ADV-479's reading of the laboratory PDF and were not re-read: the link is in the dossier README, not opened here. **A7 is a correction to ADV-479** (see inventory): its sentence about PMC4981022 is true for pT181 and for the Introduction and not supported as "no knockout-mouse data" by those strings.
+
+**No dossier verdict (decision sentence) changes, and no claim flips between supported and unsupported in either direction; seven claim rows move from NOT CHECKABLE or NOT CHECKED to REPRODUCES (trimethadione 10 and 14, D-serine 10 and 15, ethyl pyruvate 9, plus the lonafarnib rows already moved by ADV-479).**
+
+## 4 · New items found while reading (not negatives)
+
+- Related to the ethyl pyruvate dossier's "no WWOX exposure data": PubMed `(WWOX OR Wwox) AND (pyruvate OR "ethyl pyruvate" OR HMGB1)` 2026-12-04: 2 records. PMID 23666471 (an osteosarcoma review listing WWOX and HMGB1 among many genes) is not relevant. PMID 42909904 ([DOI](https://doi.org/10.1093/braincomms/fcag385), Lucas-Clarke 2026, Brain Commun) is a held paper (a deep-dive manifest exists on `main`): Wwox knockdown in a fly amyloid model raises lactate dehydrogenase, and lowering it rescues locomotion, pointing to dysregulated pyruvate metabolism. No pyruvate or ester was given, so "no WWOX exposure data" stands; the pyruvate-metabolism adjacency is a stated link for the ethyl pyruvate rationale that the dossier and its review do not mention. Per PubMed.
+- First-time searches (no query was recorded originally): `WWOX AND (prazosin, alpha-1 adrenergic, noradrenaline, norepinephrine)` 0 records; `WWOX AND (lonafarnib, farnesyltransferase, farnesylation, Rhes)` 0 records; both 2026-12-04, PubMed connector only.
+
+## 5 · Predictions against outcome
+
+- Predicted: about 25% of all negatives overturned; observed 32% outright and 53% any change on the 19 re-read, 17% and 25% on the 12 never re-read before: fair for the first-time group, higher overall because lonafarnib dominates. Outside lonafarnib: predicted 0 to 2 overturned and at most 1 verdict-changing; observed **2 overturned (Warren, Klatte) and 1 verdict-changing (Beesley)**: at the top of the range.
+- Cause: predicted none of type (iii); **observed 4 of 10 (all in the lonafarnib records)**: wrong, and it matters for the rule.
+- **H1 (route-specific defect) is refuted as the whole story:** counterexample sought and found (Chang, Bjorkli, the label, PMC4981022: bodied texts, negatives overturned). **H2 holds in part:** literal-string searches for counts and legends fail on bodied texts; the same window's negatives written as "not found after: strings, corpus, date" with a body check and a wider string list held (A9 to A12).
+
+## 6 · Validation rule
+
+- **Decision named:** how far the review series' negatives can be trusted as recorded, and whether any dossier verdict changes from unsupported to supported or the reverse.
+- **Minimum useful result:** the list of every negative with its source, route and body flag (done: 30 items, 38 PMC records); the count re-read and overturned (done: 19 and 10); one retrieval rule (done, top).
+- **GO action:** treat a series negative as a negative only when (a) the source's body flag is recorded, (b) the string list includes number-format variants, and (c) a second read or a sentence "not found after: strings, corpus, date" backs it; label the 12 never-re-read items by their new status in the series' own tables (this record is the source); do not use the four closed-route abstracts (C1 to C4) as evidence of absence.
+- **NO-GO consequence:** had more than half of the first-time negatives flipped, the series' "unsupported" labels would all need a second read; it is 3 of 12, so a second read stays proportional to the stakes, not universal.
+- **Inconclusive use:** the 10 closed-route items (publisher challenge pages, closed full texts) stay NOT CHECKABLE and say nothing either way; the lonafarnib final-text negatives (A5, A6) rest on one reading (ADV-479).
+
+## 7 · Access log (2026-12-04)
+
+PMC efetch (38 records), PMC HTML pages (Klatte, Warren, Shin, Cheli, Tanaka, progeria trial: 200 each; Tanaka's content is scanned images), PMC PDF route for Tanaka: challenge page (stopped), publisher supplement host for the Beesley Reporting Summary: 200, DailyMed SPL: 200, PubMed connector queries. No 403 met in this window; no classifier or safeguard refusal met; nothing retried. Local copies of third-party files are in the private job folder, outside git.
