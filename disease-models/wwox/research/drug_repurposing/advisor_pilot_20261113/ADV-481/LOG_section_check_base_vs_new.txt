@@ -1,0 +1,17 @@
+base 241 01f0013282e181ce33204bfe62c38e92f7d3c53c9eae3c445f2a8853c1f8999a 444613
+new  241 1e372c434b9bcf18f94fd5368d4d0963176f55d2a41965881cef8f4813a519fa 447819
+added []
+removed []
+changed ['ganaxolone', 'lithium', 'tideglusib']
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True
+order identical: True 241 241
+group label per card unchanged: True
+section skeleton (group headers, counts) identical: True
+ganaxolone: chars 1598 -> 2507; dose-pattern hits base [] new []
+tideglusib: chars 3671 -> 5075; dose-pattern hits base [] new []
+lithium: chars 1424 -> 2299; dose-pattern hits base [] new []
+radiprodil identical: True | perampanel identical: True
+ganaxolone ends: ing prediction Details and conventions PAQR and progenitor fate Geometry and competing explanations Metabolic test Disposition and replay Reviewed corrections, 2026-12-04
+tideglusib ends: if that dependency is not met. This is a statement about research order, not about use. Engagement and disposition DisMech decision audit Reviewed corrections, 2026-12-04
+lithium ends: erified washout and new connections. Link to this analysis Related investigation Evidence and scientific detail Quantitative figure audit Reviewed corrections, 2026-12-04

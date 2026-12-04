@@ -18,3 +18,17 @@ Research use only. Not medical advice. No dose, concentration or exposure figure
 - **Does:** keeps the ganaxolone/Kv3 inversion as a conditional prediction and the current order. The in-silico delta is to test whether the two compounds change order when the model keeps the shunt and moves from the continuous train to a short burst, interval and new event, with initial load and recruitment explicit, using the distributions LEGEND already extracted, and with late discharge and pre-event recovery compared separately. If the inversion appears only with the continuous train, it is restricted to that regime. If it survives in WWOX-compatible regimes, the prediction on spiking and recovery is fixed before the next check. The first challenge stays a verified Kv3 improvement in inhibitory recruitment.
 - **Does not change:** the order of compounds, the ranking, any clinical priority, any reason to send a test to the Founder. No duplicate assignment to SCI_CODEX: the burst window and the Magloire precedent are already in the verified dossier.
 - **Not claimed:** that ganaxolone helps or harms; any exposure, regimen or transfer to a patient.
+
+## Qualifier repairs applied to the public card, 2026-12-04 (ADV-481, from the blind read ADV-477)
+
+Research use only. Not medical advice. No dose, concentration or exposure figure of any drug appears in this section.
+
+| Card sentence changed | What it says now, and its source | Label |
+|---|---|---|
+| "the model's leak reversal (−60 mV) differs from the observed knockout resting potential (−73.62 mV)" | The −60 mV is named as the leak reversal an external exploratory simulation chose (not published here, not a measurement). The −73.62 mV is the mean resting potential of layer II/III pyramidal neurons in neuron-specific (Synapsin-Cre) Wwox-knockout mouse neocortical slices, 40 cells from 15 mice, ages P13 to P17; wild type −79.25 mV, 13 cells from 5 mice (Bretón 2021, PMID 34634460, Table 1, row "Resting membrane potential", columns "PY – S-WT" and "PY – S-KO"; the table does not name the error type, so none is printed). A leak reversal and a resting potential are different quantities. | Printed numbers unchanged |
+| "published inhibitory-current recordings" | Names the paper: Bretón 2021, mouse neocortical slices; the high-chloride solution is its own Methods choice for spontaneous inhibitory currents (ADV-477 read). | which paper |
+| "before ranking ganaxolone against a Kv3 probe" | "Which of ganaxolone and a Kv3 probe ... changes the simulated outcome more under each pattern is the open comparison." The word "ranking" read as a preference list. | wording only |
+| glosses | tonic current, Kv3, shunt control and C19 each carry one clause. | wording only |
+| collapsed text, "Retain as a symptomatic antiseizure research comparator" | "Stays a research comparator; the term 'antiseizure' names its drug class, and no seizure effect of ganaxolone is shown in the WWOX evidence held here." The first words are chosen so that the page generator keeps the card in the same group as before (the group is derived from the text; a build showed no card moved). | recommendation reading replaced |
+
+The corrections table above is unchanged. Not claimed: that the simulation is wrong; only that the card cannot present its −60 mV as an observation.
