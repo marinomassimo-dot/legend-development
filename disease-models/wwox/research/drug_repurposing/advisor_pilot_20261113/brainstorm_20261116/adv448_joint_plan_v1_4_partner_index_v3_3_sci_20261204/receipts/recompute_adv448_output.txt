@@ -1,0 +1,77 @@
+ADV-448 recompute (own script, numpy only)
+
+PART 1  pup reach (two one-sided t tests at 0.05 each = 90 percent CI inside the margin; true difference 0; SD of the animal scale = 1)
+  reps 2,000,000 per cell (known SD also by the same simulation; MC error <= 0.0004)
+n_per_arm	KNOWN	EXTRA_PILOT	NESTED_blindedSD	NESTED_withinSD
+8	0.235	0.247	0.163	0.203
+12	0.534	0.466	0.466	0.471
+16	0.737	0.630	0.652	0.640
+20	0.856	0.741	0.766	0.747
+24	0.923	0.815	0.837	0.817
+
+  smallest n per arm with simulated reach >= 0.80, true difference 0 (coarse 300k scan, then 3,000,000 at the crossing)
+margin_SD	basis	n_for_0.80	reach_at_n	reach_at_n-1
+0.75	NESTED_BLIND	40	0.8084	0.7984
+1.0	NESTED_BLIND	22	0.8050	0.7864
+1.5	NESTED_BLIND	10	0.8349	0.7916
+0.75	EXTRA	41	0.8049	0.7962
+1.0	EXTRA	24	0.8154	0.7994
+1.5	EXTRA	11	0.8128	0.7741
+0.75	KNOWN	32	0.8141	0.7974
+1.0	KNOWN	18	0.8046	0.7729
+1.5	KNOWN	9	0.8382	0.7721
+
+PART 2  pup crosses, exact enumeration of the 16 gamete pairs (Mendelian, unlinked, no selection)
+  X1 Cre+ flox/+ x flox/flox (Section 3)
+    classes: Cre+ flox/+ 1/4; Cre+ flox/flox 1/4; Cre- flox/+ 1/4; Cre- flox/flox 1/4
+    knockout share 1/4; Cre+ wild-type share 0; Cre- wild-type share 0; litters (7 pups) for 8 KO: 5; for Stage 1 40 KO: 23
+  X1b Cre on the flox/flox parent instead
+    classes: Cre+ flox/+ 1/4; Cre+ flox/flox 1/4; Cre- flox/+ 1/4; Cre- flox/flox 1/4
+    knockout share 1/4; Cre+ wild-type share 0; Cre- wild-type share 0; litters (7 pups) for 8 KO: 5; for Stage 1 40 KO: 23
+  X2 flox/+ x flox/+, one parent Cre+
+    classes: Cre+ +/+ 1/8; Cre+ flox/+ 1/4; Cre+ flox/flox 1/8; Cre- +/+ 1/8; Cre- flox/+ 1/4; Cre- flox/flox 1/8
+    knockout share 1/8; Cre+ wild-type share 1/8; Cre- wild-type share 1/8; litters (7 pups) for 8 KO: 10; for Stage 1 40 KO: 46
+  X3 flox/+ x flox/+, both parents Cre+ (hemizygous)
+    classes: Cre+ +/+ 3/16; Cre+ flox/+ 3/8; Cre+ flox/flox 3/16; Cre- +/+ 1/16; Cre- flox/+ 1/8; Cre- flox/flox 1/16
+    knockout share 3/16; Cre+ wild-type share 3/16; Cre- wild-type share 1/16; litters (7 pups) for 8 KO: 7; for Stage 1 40 KO: 31
+
+PART 3  pup Stage 1 by size per arm n (A1 and A2 scale, as D3 prices it; A3, A4, S1 stay 8 + 8, 8 + 8, 8 + 4)
+  Stage 1 animals = 76 + 4 (n - 8); knockouts = 40 + 2 (n - 8); controls = 36 + 2 (n - 8); litters = ceil(knockouts / (7 x share))
+n_per_arm	animals	knockouts	controls	litters_X1	litters_X2	litters_X3
+8	76	40	36	23	46	31
+10	84	44	40	26	51	34
+12	92	48	44	28	55	37
+16	108	56	52	32	64	43
+20	124	64	60	37	74	49
+22	132	68	64	39	78	52
+24	140	72	68	42	83	55
+40	204	104	100	60	119	80
+  cross-check against the brief's D3 row (X1): 76/23, 92/28, 108/32, 124/37, 140/42 -> 76/23, 92/28, 108/32, 124/37, 140/42
+
+PART 4  slice Stage 1, AMPAR definition (time control + complete block + AMPAR arm)
+  time control and complete block: 9 bursting each -> 11 slices to cut each (9 / (6/7) = 10.500)
+  correlation 0.5 (30 bursting; input of the ADV-403 sheet, not re-derived): AMPAR arm 30/1.00/(6/7) = 35.000 -> 35 to cut; total 11 + 11 + 35 = 57 slices; / 1.75 = 32.57 -> 33 animals
+  correlation 0   (20 bursting; input of the ADV-403 sheet, not re-derived): AMPAR arm 20/1.00/(6/7) = 23.333 -> 24 to cut; total 11 + 11 + 24 = 46 slices; / 1.75 = 26.29 -> 27 animals
+  verified share 0.68 (assumed), 30 bursting: AMPAR arm 30/0.68/(6/7) = 51.471 -> 52 to cut; total 11 + 11 + 52 = 74 slices; / 1.75 = 42.29 -> 43 animals
+  verified share 0.45 (assumed), 30 bursting: AMPAR arm 30/0.45/(6/7) = 77.778 -> 78 to cut; total 11 + 11 + 78 = 100 slices; / 1.75 = 57.14 -> 58 animals
+  the 33 / 19 of the existing-budget sizing: 3 x 11 = 33 slices; / 1.75 = 18.86 -> 19 animals
+  same Stage 1 under a plain design effect on the 20 bursting slices: 20 x (1 + (1.75 - 1) x 0.5) = 27.5; the sheet's 30 is a first-stable-size search, not that product
+
+PART 5  programme sums and shared-colony litters with the pup size per arm
+  v1.3 columns (with the late arm) taken as the starting point: slice animals -> (counted-only, scheduled)
+  columns at pup size n: v1.3 value + 4 (n - 8) in both measures (A1 and A2 knockouts and controls are counted animals; spares are not added to the pup row)
+n_per_arm	slice19_counted	slice19_scheduled	slice33_counted	slice33_scheduled	slice43_counted	slice43_scheduled	slice58_counted	slice58_scheduled
+8	194	208	208	222	218	232	233	247
+12	210	224	224	238	234	248	249	263
+16	226	240	240	254	250	264	265	279
+20	242	256	256	270	266	280	281	295
+22	250	264	264	278	274	288	289	303
+24	258	272	272	286	282	296	297	311
+  shared neuron-targeted colony (SC5, D14): pup Stage 1 litters + slice litters (each rounded up once; share per cross)
+cross	pup_n	pup_litters	slice_litters_for_19/33/43/58	together_range
+X1	8	23	11/19/25/34	34 to 57
+X1	22	39	11/19/25/34	50 to 73
+X2	8	46	22/38/50/67	68 to 113
+X2	22	78	22/38/50/67	100 to 145
+X3	8	31	15/26/33/45	46 to 76
+X3	22	52	15/26/33/45	67 to 97
