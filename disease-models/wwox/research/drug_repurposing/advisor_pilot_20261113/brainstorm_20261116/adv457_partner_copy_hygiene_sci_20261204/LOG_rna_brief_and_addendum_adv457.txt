@@ -1,0 +1,18 @@
+[rna_brief] source numbers 1675, copy numbers 1646; source labels 494, copy labels 475
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {'1': 1, '2': 1, '20261202': 1, '20261203': 4, '368': 2, '369': 1, '374': 4, '376': 3, '391': 3, '400': 7, '402': 3}
+  numbers added by glosses (net): {'14': 1}
+  label tokens that leave (net): {'ADV-368': 2, 'ADV-374': 3, 'ADV-376': 2, 'ADV-391': 3, 'ADV-400': 6, 'ADV-402': 1, 'CLASSIFICATION': 2}
+  label tokens added by glosses (net): {}
+  line check: PASS (15 changed lines of 356, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
+[rna_addendum_v2] source numbers 508, copy numbers 505; source labels 398, copy labels 395
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {'438': 2, '8': 1}
+  numbers added by glosses (net): {}
+  label tokens that leave (net): {'A8': 1, 'ADV': 1, 'ADV-438': 1}
+  label tokens added by glosses (net): {}
+  line check: PASS (1 changed lines of 148, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
