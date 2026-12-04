@@ -1,0 +1,20 @@
+== Part 1: cell recoding
+ADV-453 state (c)                  reach T3 10, T4 9 | cells A or C 95 of 110 (+26 vs printed 69), A 13 (+2 vs printed 11)
+cells listed as changed: 0
+after ADV-456 answers              reach T3 10, T4 9 | cells A or C 95 of 110 (+26 vs printed 69), A 13 (+2 vs printed 11)
+delta in A-or-C cells: +0; delta in A cells: +0
+in-class share, 3 in-class cells: 3 / 88 = 0.034 (ADV-453: 3 / 88 = 0.034)
+
+== Part 2: interference brief v1.2 condition counts (after qualification), delta only
+per run: stage 1 = 19; stage 2 = v1.2 as printed: 27; + T4 block (residues 1 to 352): 35; + A1 Option 1 (2 products): 43; + T4 block + A1 Option 1: 51
+qualification (unchanged by either addition): c candidate controls 1/2/3 -> 12/13/14 per run, 48/52/56 in all
+k | v1.2 as printed | + T4 block (residues 1 to 352) | + A1 Option 1 (2 products) | + T4 block + A1 Option 1
+3 | 138 (+0) | 162 (+24) | 186 (+48) | 210 (+72)
+4 | 184 (+0) | 216 (+32) | 248 (+64) | 280 (+96)
+5 | 230 (+0) | 270 (+40) | 310 (+80) | 350 (+120)
+6 | 276 (+0) | 324 (+48) | 372 (+96) | 420 (+144)
+7 | 322 (+0) | 378 (+56) | 434 (+112) | 490 (+168)
+8 | 368 (+0) | 432 (+64) | 496 (+128) | 560 (+192)
+v1.1 printed totals reproduced by the same arithmetic: k=3 138, k=5 230 -> 138 230
+constructs: brief 'about 16'; T4 block +2 (tag B, tag A); A1 +4 (2 products x 2 tags); both +6 -> about 22. Animals 0.
+independent runs: unchanged when folded into stage 2 (4 qualification + 2 stages x k).

@@ -1,0 +1,33 @@
+NM_016373.4 length 2241
+exon 9 (mRNA coords) (1182, 2241) | RefSeq polyA signal (2217, 2222) AATAAA | polyA site 2241
+record core GRCh38 79211588..79211816 ; mRNA positions of the exonic part of the core: 1182..1390
+sequence at annotated signal (2217, 2222) (should equal AATAAA): AATAAA
+polyA signal genomic GRCh38 79212643..79212648 ; polyA site genomic 79212667
+signal inside deleted core? False
+3 prime UTR after the stop: stop codon ends at c.1245 = mRNA 1370; UTR length 871 nt; remnant after the core 851 nt
+other canonical hexamers (AATAAA, ATTAAA) in the remnant, mRNA position (distance to polyA site):
+  AATAAA at 2116 (125 from site)
+  AATAAA at 2217 (24 from site)
+Limits: core only; the true deletion may be larger (uncertain outer ends; submitter: extends beyond the assayed region).
+
+=== (a) gene content, RefSeq annotation window 79,100,001..79,405,000 (GRCh38)
+  gene WWOX         <1..112667  GRCh38 79100001..79212667
+  gene LOC107984806 <1..2022  GRCh38 79100001..79102022
+  gene MAF          complement(102622..>305000)  GRCh38 79202622..79405000 (window end)
+  gene RNA5SP431    164454..164573  GRCh38 79264454..79264573
+  deleted cores: 99 kb record GRCh37 79,172,680..79,271,549 = GRCh38 79138783..79237652 ; 299 kb record GRCh38 79,103,200..79,402,155
+=== MAF transcripts in 79,590,001..79,601,000 (NM_ = curated; XM_/XR_ = computational models)
+  XR_002957804.2 misc_RNA GRCh38 79598785..79600737
+  XR_001751902.3 misc_RNA GRCh38 79598785..79600737
+  XR_002957803.2 misc_RNA GRCh38 79598785..79600737
+  XR_002957802.2 misc_RNA GRCh38 79598785..79600737
+  XM_024450279.2 mRNA GRCh38 79598785..79600737
+  XM_017023234.3 mRNA GRCh38 79598785..79600737
+  XM_017023235.3 mRNA GRCh38 79598785..79600737
+  XM_017023233.3 mRNA GRCh38 79598785..79600737
+  NM_005360.5 mRNA GRCh38 79593838..79600737
+  NM_001031804.3 mRNA GRCh38 79593838..79600737
+  CDS (curated protein) GRCh38 79594460..79599902
+  CDS (curated protein) GRCh38 79598781..79599902
+The XM_/XR_ MAF models listed in the first window run from GRCh38 79,202,622 (their 3 prime end, minus strand) upward;
+the curated MAF CDS lies at about 79.594 to 79.600 Mb, outside both cores (299 kb core ends 79,402,155).
