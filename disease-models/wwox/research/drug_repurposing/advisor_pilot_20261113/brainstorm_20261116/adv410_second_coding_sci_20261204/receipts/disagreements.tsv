@@ -1,0 +1,7 @@
+field	rows	pmid	block	A_value	B_value	A_row_note	B_fragment_or_note
+species	R39|B43	28473802	NMDAR	rat	mouse	subiculum-origin ictal abolished, CA3-origin unaffected (site-specific)	AP5; subicular ictal-like abolished, interictal-like and CA3-origin events persisted (component); PMC5397469
+tier	R24|B29	10536239	AMPAR	T2	T1	depressed, not blocked, alone	CNQX; same sentence as NMDAR
+tier	R25|B30	10536239	BOTH	T2	T1	combination blocked	CPP plus CNQX
+tier	R23|B28	10536239	NMDAR	T2	T1	depressed, not blocked, alone	abstract does not separate age groups for the blocker experiments; juvenile assumed
+tier	R14|B16	7909934	AMPAR	T2	T1	interictal and ictal abolished	CNQX
+tier	R21|B22	9466430	AMPAR	T2	T1	reversibly blocked	discharges also blocked by glutamate antagonist CNQX (same sentence); class AMPAR as non-NMDA agent; NMDAR not tested

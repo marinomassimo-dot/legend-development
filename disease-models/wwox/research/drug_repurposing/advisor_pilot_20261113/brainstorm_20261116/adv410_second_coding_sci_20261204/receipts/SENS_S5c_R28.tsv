@@ -1,0 +1,51 @@
+row	pmid	year	species	age_label	tier	region	stratum	model	family	block	timing	outcome	depth	verified	counted	note
+R01	2877418	1986	rat	neonatal-derived organotypic explant	T2	neocortex	A-other	bicuculline	-	NMDAR	E	reduced	abstract	U	Y	late plateau component sensitive
+R02	2904365	1988	rat	immature	T2	hippocampus	A-other	penicillin	-	BOTH	E	abolished	abstract	U	Y	broad-spectrum agent; afterdischarges suppressed
+R03	2904365	1988	rat	immature	T2	hippocampus	A-other	penicillin	-	NMDAR	E	unchanged	abstract	U	Y	afterdischarges spared
+R04	2539997	1989	rat	immature	T2	neocortex	A-LowMg	zero added Mg	-	NMDAR	E	abolished	abstract	U	Y	rapid reversible suppression
+R05	2575165	1989	rat	P0-P18 (blocks at or below P12)	T2	hippocampus CA3	O	giant depolarising potentials	-	NMDAR	E	reduced	abstract	U	Y	reduced in frequency or blocked
+R06	1963215	1990	rat	10-30 days	T2	hippocampus CA3	A-other	4-aminopyridine	F1	AMPAR	E	abolished	abstract	U	Y	interictal and ictal blocked
+R07	1687473	1991	rat	8-15 days	T1	neocortex	A-other	picrotoxin	-	NMDAR	E	reduced	abstract	U	Y	amplitude and duration decreased; AMPAR outcome in truncated abstract: not codable
+R08	1347414	1992	rat	immature	T2	hippocampus	A-other	4-aminopyridine	-	AMPAR	E	abolished	abstract	U	Y	epileptiform activity blocked
+R09	1347414	1992	rat	immature	T2	hippocampus	A-other	4-aminopyridine	-	NMDAR	E	unchanged	abstract	U	Y	blocked spreading depression episodes but not epileptiform activity
+R10	7901344	1993	rat	10-24 days	T2	hippocampus CA3	A-other	4-aminopyridine	F1	AMPAR	E	abolished	abstract	U	Y	interictal-like and ictal-like blocked
+R11	7901344	1993	rat	10-24 days	T2	hippocampus CA3	A-other	4-aminopyridine	F1	NMDAR	E	unchanged	abstract	U	Y	none consistently modified
+R12	7901349	1993	rat	1-2 weeks	T1	hippocampus CA3	A-other	GABA-A antagonist	-	AMPAR	E	reduced	abstract	U	Y	mixed: abolished in small minislices, not in larger (tie rule)
+R13	7901349	1993	rat	1-2 weeks	T1	hippocampus CA3	A-other	GABA-A antagonist	-	BOTH	E	reduced	abstract	U	Y	broad-spectrum agent, same mixed result
+R14	7909934	1994	rat	juvenile	T1	hippocampus CA3	A-other	4-aminopyridine	F1	AMPAR	E	abolished	abstract	U	Y	interictal and ictal abolished
+R15	8064347	1994	rat and guinea pig	P7-P34 at lesion	T2	neocortex	O	chronic partial isolation	-	NMDAR	E	reduced	abstract	U	Y	blocked in most but not all slices
+R16	8583396	1995	rat	immature	T2	hippocampus	O	giant depolarising potentials	-	BOTH	E	abolished	abstract	U	Y	broad-spectrum agent blocked
+R17	8799893	1996	rat	juvenile	T2	hippocampus CA3	A-other	4-aminopyridine	F1	AMPAR	E	abolished	abstract	U	Y	interictal and ictal abolished
+R18	8964271	1996	rat	P10-P15	T1	hippocampus CA1	A-LowMg	Mg-free	-	NMDAR	E	reduced	abstract	U	Y	ictal converted to interictal (component)
+R19	9535964	1998	rat	P16-P22	T2	olfactory (piriform) cortex	A-other	muscarinic agonist	-	NMDAR	E	reduced	abstract	U	Y	pooled sentence: abolished or reduced by several agents
+R20	9535964	1998	rat	P16-P22	T2	olfactory (piriform) cortex	A-other	muscarinic agonist	-	AMPAR	E	reduced	abstract	U	Y	pooled sentence, as R19
+R21	9466430	1998	rat	immature	T1	hippocampus CA3	A-other	GABA-A antagonist plus cholinergic agonist	-	AMPAR	E	abolished	abstract	U	Y	reversibly blocked
+R22	9658031	1998	rat	newborn lesion; age at recording not in abstract	T2	neocortex	O	neonatal malformation lesion	-	NMDAR	E	abolished	abstract	U	N	blocked | ADV-410: dropped (I2 undecided at abstract)
+R23	10536239	1999	rat	P8-P20 (juvenile group; pooled sentence)	T2	hippocampus CA3	A-other	bicuculline	-	NMDAR	E	reduced	abstract	U	Y	depressed, not blocked, alone
+R24	10536239	1999	rat	P8-P20 (juvenile group; pooled sentence)	T2	hippocampus CA3	A-other	bicuculline	-	AMPAR	E	reduced	abstract	U	Y	depressed, not blocked, alone
+R25	10536239	1999	rat	P8-P20 (juvenile group; pooled sentence)	T2	hippocampus CA3	A-other	bicuculline	-	BOTH	E	abolished	abstract	U	Y	combination blocked
+R26	10444662	1999	rat	juvenile	T2	hippocampus CA3	A-other	4-aminopyridine plus bicuculline	F1	NMDAR	E	unchanged	abstract	U	Y	ictal events not modified
+R27	10444662	1999	rat	juvenile	T2	hippocampus CA3	A-other	4-aminopyridine plus bicuculline	F1	AMPAR	E	abolished	abstract	U	Y	ictal activity blocked
+R28	12020871	2002	rat	P15 (juvenile)	T1	hippocampal-entorhinal	A-other	bicuculline (low)	-	AMPAR	E	unchanged	abstract	U	Y	blocked, graded with level
+R29	14706872	2004	rat	P10-P20	T1	neocortex	A-other	bicuculline plus cholinergic agonist	-	BOTH	E	abolished	abstract	U	Y	combination blocked; single blocks not stated
+R30	16029200	2005	rat	organotypic, donors P4, cultured over 6 weeks	T2	hippocampus	O	spontaneous recurrent events in culture	-	AMPAR	E	abolished	abstract	U	Y	reversibly blocked
+R31	16490284	2006	rat	P9-P13	T1	hippocampus CA3	A-LowMg	low Mg	-	AMPAR	E	unchanged	abstract	U	Y	did not block; reduction not stated
+R32	18185849	2005	rat	neonatal lesion; age at recording not in abstract	T2	barrel cortex (thalamocortical slice)	O	neonatal freeze lesion, thalamic stimulation	-	NMDAR	E	reduced	abstract	U	Y	duration shortened by about two thirds
+R33	18185849	2005	rat	neonatal lesion; age at recording not in abstract	T2	barrel cortex (thalamocortical slice)	O	neonatal freeze lesion, thalamic stimulation	-	AMPAR	E	abolished	abstract	U	Y	totally abolished
+R34	19884320	2009	rat	P8-P21 (2nd-3rd week)	T1	hippocampus CA3 minislice	A-other	GABA-A and GABA-B antagonists	-	NMDAR	E	unchanged	abstract	U	Y	bursts still prolonged under it
+R35	19884320	2009	rat	P8-P21 (2nd-3rd week)	T1	hippocampus CA3 minislice	A-other	GABA-A and GABA-B antagonists	-	AMPAR	E	abolished	abstract	U	Y	blocked the remaining bursts
+R36	26763603	2016	mouse	P8-P10 and P13-P16	T1	somatosensory cortex	O	hypoxia or inflammation in vivo, high K slices	-	NMDAR	E	reduced	abstract	U	Y	frequency reduced in injured groups
+R37	26763603	2016	mouse	P8-P10 and P13-P16	T1	somatosensory cortex	O	hypoxia or inflammation in vivo, high K slices	-	AMPAR	E	abolished	abstract	U	Y	suppressed remaining activity (applied after the NMDAR block)
+R38	26763603	2016	mouse	P8-P10 and P13-P16	T1	somatosensory cortex	A-other	sham, high K	-	NMDAR	E	unchanged	abstract	U	Y	no reduction in sham group
+R39	28473802	2017	mouse	P7-P12	T1	hippocampus and subiculum	A-other	high K	-	NMDAR	E	reduced	body	U	Y	subiculum-origin ictal abolished, CA3-origin unaffected (site-specific)
+R40	36382903	2022	rat	immature (age not in abstract)	T2	hippocampus CA1 minislice	A-other	GABA-A block	-	NMDAR	E	unchanged	abstract	U	Y	network bursts not blocked
+R41	36382903	2022	rat	immature (age not in abstract)	T2	hippocampus CA1 minislice	A-other	GABA-A block	-	AMPAR	E	abolished	abstract	U	Y	abolished
+R42	18329015	2008	rat	juvenile	T2	neocortex	A-other	aconitine	-	NMDAR	P	abolished	abstract	U	S	co-administered with the convulsant (prevention); sensitivity only
+R43	26093168	2015	rodent (species not read)	juvenile	T2	hippocampus	A-other	hypoglycaemia	-	AMPAR	P	abolished	abstract	U	S	initiation prevented; sensitivity only
+R44	26093168	2015	rodent (species not read)	juvenile	T2	hippocampus	A-other	hypoglycaemia	-	NMDAR	P	abolished	abstract	U	S	initiation prevented; sensitivity only
+R45	29335819	2018	rat	neonate to young	T2	hippocampus	unresolved	not stated in abstract	-	NMDAR	E	reduced	abstract	U	S	broad block reduced event number; stratum not codable at abstract
+R46	16725129	2006	rat	1-3 weeks	T2	hippocampus CA1	A-other	caesium-induced evoked field potential	-	AMPAR	E	unchanged	abstract	U	N	named opposite-direction case; not counted (I3: single evoked potential, not recurrent)
+R47	16725129	2006	rat	1-3 weeks	T2	hippocampus CA1	A-other	caesium-induced evoked field potential	-	NMDAR	E	unchanged	abstract	U	N	as R46
+R48	34634460	2021	mouse	P13-P17	T1	neocortex	G	Wwox neuron-specific deletion, spontaneous bursts (index preparation)	-	NMDAR	E	abolished	body	U	N	INDEX preparation of the programme, held full text; not counted (circular)
+R49	2575165	1989	rat	second postnatal week	T1	hippocampus CA3	A-other	bicuculline interictal discharges	-	NMDAR	E	reduced	abstract	U	Y	ADV-410 addition (second coder): amplitude and duration reduced
+R50	16029200	2005	rat	organotypic, donors P4, cultured over 6 weeks	T2	hippocampus	O	spontaneous recurrent events in culture	-	NMDAR	E	unchanged	abstract	U	Y	ADV-410 addition (second coder): not blocked by the NMDAR antagonist

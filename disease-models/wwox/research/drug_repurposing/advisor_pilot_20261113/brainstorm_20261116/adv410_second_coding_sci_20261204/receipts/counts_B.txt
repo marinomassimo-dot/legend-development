@@ -1,0 +1,46 @@
+== PRIMARY (counted=Y, tiers T1+T2, timing E, depth body+abstract)
+AMPAR	G	n=0	abolished=0	reduced=0	unchanged=0	increased=0	M1_red_or_abol=0/0=nan [0.000,0.000]	M2_abol=0/0=nan [0.000,0.000]	persist_M1=0/0	rise=0/0
+AMPAR	A	n=14	abolished=10	reduced=3	unchanged=1	increased=0	M1_red_or_abol=13/14=0.929 [0.661,0.998]	M2_abol=10/14=0.714 [0.419,0.916]	persist_M1=1/14	rise=0/14
+AMPAR	A-LowMg	n=1	abolished=0	reduced=0	unchanged=1	increased=0	M1_red_or_abol=0/1=0.000 [0.000,0.975]	M2_abol=0/1=0.000 [0.000,0.975]	persist_M1=1/1	rise=0/1
+AMPAR	A-other	n=13	abolished=10	reduced=3	unchanged=0	increased=0	M1_red_or_abol=13/13=1.000 [0.753,1.000]	M2_abol=10/13=0.769 [0.462,0.950]	persist_M1=0/13	rise=0/13
+AMPAR	O	n=3	abolished=3	reduced=0	unchanged=0	increased=0	M1_red_or_abol=3/3=1.000 [0.292,1.000]	M2_abol=3/3=1.000 [0.292,1.000]	persist_M1=0/3	rise=0/3
+NMDAR	G	n=0	abolished=0	reduced=0	unchanged=0	increased=0	M1_red_or_abol=0/0=nan [0.000,0.000]	M2_abol=0/0=nan [0.000,0.000]	persist_M1=0/0	rise=0/0
+NMDAR	A	n=15	abolished=1	reduced=7	unchanged=7	increased=0	M1_red_or_abol=8/15=0.533 [0.266,0.787]	M2_abol=1/15=0.067 [0.002,0.319]	persist_M1=7/15	rise=0/15
+NMDAR	A-LowMg	n=2	abolished=1	reduced=1	unchanged=0	increased=0	M1_red_or_abol=2/2=1.000 [0.158,1.000]	M2_abol=1/2=0.500 [0.013,0.987]	persist_M1=0/2	rise=0/2
+NMDAR	A-other	n=13	abolished=0	reduced=6	unchanged=7	increased=0	M1_red_or_abol=6/13=0.462 [0.192,0.749]	M2_abol=0/13=0.000 [0.000,0.247]	persist_M1=7/13	rise=0/13
+NMDAR	O	n=4	abolished=0	reduced=3	unchanged=1	increased=0	M1_red_or_abol=3/4=0.750 [0.194,0.994]	M2_abol=0/4=0.000 [0.000,0.602]	persist_M1=1/4	rise=0/4
+BOTH	G	n=0	abolished=0	reduced=0	unchanged=0	increased=0	M1_red_or_abol=0/0=nan [0.000,0.000]	M2_abol=0/0=nan [0.000,0.000]	persist_M1=0/0	rise=0/0
+BOTH	A	n=4	abolished=3	reduced=1	unchanged=0	increased=0	M1_red_or_abol=4/4=1.000 [0.398,1.000]	M2_abol=3/4=0.750 [0.194,0.994]	persist_M1=0/4	rise=0/4
+BOTH	A-LowMg	n=0	abolished=0	reduced=0	unchanged=0	increased=0	M1_red_or_abol=0/0=nan [0.000,0.000]	M2_abol=0/0=nan [0.000,0.000]	persist_M1=0/0	rise=0/0
+BOTH	A-other	n=4	abolished=3	reduced=1	unchanged=0	increased=0	M1_red_or_abol=4/4=1.000 [0.398,1.000]	M2_abol=3/4=0.750 [0.194,0.994]	persist_M1=0/4	rise=0/4
+BOTH	O	n=1	abolished=1	reduced=0	unchanged=0	increased=0	M1_red_or_abol=1/1=1.000 [0.025,1.000]	M2_abol=1/1=1.000 [0.025,1.000]	persist_M1=0/1	rise=0/1
+== T1 only
+AMPAR	A	T1	n=7	abolished=4	reduced=2	unchanged=1	increased=0	M1_red_or_abol=6/7=0.857 [0.421,0.996]	M2_abol=4/7=0.571 [0.184,0.901]	persist_M1=1/7	rise=0/7
+AMPAR	O	T1	n=1	abolished=1	reduced=0	unchanged=0	increased=0	M1_red_or_abol=1/1=1.000 [0.025,1.000]	M2_abol=1/1=1.000 [0.025,1.000]	persist_M1=0/1	rise=0/1
+NMDAR	A	T1	n=7	abolished=0	reduced=5	unchanged=2	increased=0	M1_red_or_abol=5/7=0.714 [0.290,0.963]	M2_abol=0/7=0.000 [0.000,0.410]	persist_M1=2/7	rise=0/7
+NMDAR	O	T1	n=1	abolished=0	reduced=1	unchanged=0	increased=0	M1_red_or_abol=1/1=1.000 [0.025,1.000]	M2_abol=0/1=0.000 [0.000,0.975]	persist_M1=0/1	rise=0/1
+BOTH	A	T1	n=3	abolished=2	reduced=1	unchanged=0	increased=0	M1_red_or_abol=3/3=1.000 [0.292,1.000]	M2_abol=2/3=0.667 [0.094,0.992]	persist_M1=0/3	rise=0/3
+BOTH	O	T1	n=0	abolished=0	reduced=0	unchanged=0	increased=0	M1_red_or_abol=0/0=nan [0.000,0.000]	M2_abol=0/0=nan [0.000,0.000]	persist_M1=0/0	rise=0/0
+== depth split (E1): abstract vs body, stratum A
+AMPAR	A	abstract	n=14	abolished=10	reduced=3	unchanged=1	increased=0	M1_red_or_abol=13/14=0.929 [0.661,0.998]	M2_abol=10/14=0.714 [0.419,0.916]	persist_M1=1/14	rise=0/14
+AMPAR	A	body	n=0	abolished=0	reduced=0	unchanged=0	increased=0	M1_red_or_abol=0/0=nan [0.000,0.000]	M2_abol=0/0=nan [0.000,0.000]	persist_M1=0/0	rise=0/0
+NMDAR	A	abstract	n=14	abolished=1	reduced=6	unchanged=7	increased=0	M1_red_or_abol=7/14=0.500 [0.230,0.770]	M2_abol=1/14=0.071 [0.002,0.339]	persist_M1=7/14	rise=0/14
+NMDAR	A	body	n=1	abolished=0	reduced=1	unchanged=0	increased=0	M1_red_or_abol=1/1=1.000 [0.025,1.000]	M2_abol=0/1=0.000 [0.000,0.975]	persist_M1=0/1	rise=0/1
+== family F1 collapsed (one count for the 4-aminopyridine juvenile CA3 family, modal outcome), AMPAR, A
+F1 AMPAR rows: 5 Counter({'abolished': 5})
+AMPAR	A	F1 collapsed to one row	n=10	abolished=6	reduced=3	unchanged=1	increased=0	M1_red_or_abol=9/10=0.900 [0.555,0.997]	M2_abol=6/10=0.600 [0.262,0.878]	persist_M1=1/10	rise=0/10
+== paper-level (one count per paper per block class, stratum ignored; modal outcome, tie -> reduced), A+O
+AMPAR	paper-level	n=17	abolished=13	reduced=3	unchanged=1	increased=0	M1_red_or_abol=16/17=0.941 [0.713,0.999]	M2_abol=13/17=0.765 [0.501,0.932]	persist_M1=1/17	rise=0/17
+NMDAR	paper-level	n=17	abolished=1	reduced=9	unchanged=7	increased=0	M1_red_or_abol=10/17=0.588 [0.329,0.816]	M2_abol=1/17=0.059 [0.001,0.287]	persist_M1=7/17	rise=0/17
+BOTH	paper-level	n=5	abolished=4	reduced=1	unchanged=0	increased=0	M1_red_or_abol=5/5=1.000 [0.478,1.000]	M2_abol=4/5=0.800 [0.284,0.995]	persist_M1=0/5	rise=0/5
+== sensitivity: add timing-P rows and unresolved stratum (counted=S)
+AMPAR	all Y+S	n=17	abolished=13	reduced=3	unchanged=1	increased=0	M1_red_or_abol=16/17=0.941 [0.713,0.999]	M2_abol=13/17=0.765 [0.501,0.932]	persist_M1=1/17	rise=0/17
+NMDAR	all Y+S	n=19	abolished=1	reduced=10	unchanged=8	increased=0	M1_red_or_abol=11/19=0.579 [0.335,0.797]	M2_abol=1/19=0.053 [0.001,0.260]	persist_M1=8/19	rise=0/19
+== shrunk prior (Dirichlet, prior 0.6/0.3/0.1 under M1; strength n0), only cells with n>=5
+AMPAR	A	n=14	n0=5	RA=0.842	P=0.132	U=0.026
+AMPAR	A	n=14	n0=10	RA=0.792	P=0.167	U=0.042
+AMPAR	A-LowMg	n=1	not informative (n<5), prior not updated
+AMPAR	A-other	n=13	n0=5	RA=0.889	P=0.083	U=0.028
+AMPAR	A-other	n=13	n0=10	RA=0.826	P=0.130	U=0.043
+AMPAR	O	n=3	not informative (n<5), prior not updated
+== exclusion of sensitivity: M2 shrunk (prior RA=abolished only is not defined in the prior; not computed)
