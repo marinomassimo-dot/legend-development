@@ -6,6 +6,8 @@ import re
 
 REPOSITORY = "https://github.com/marinomassimo-dot/legend-development/blob/main/"
 DATA_PATH = "disease-models/wwox/research/drug_repurposing/"
+# A linked PDF that is older than its card says so in its own link label (ADV-484; remove an entry when the report is regenerated).
+PDF_LABEL_NOTES = {"baricitinib": "version of 28 November 2026, not updated for the 2026-12-04 corrections"}
 LINK = re.compile(r"\[([^\]\n]+)\]\(([^)\s]+)\)")
 DOSSIER = re.compile(r"(?:continuous_compounds/)?[a-z0-9_-]+/[a-zA-Z0-9_.-]+\.md")
 RUNTIME_LABEL = re.compile(r"\b(?:(?:SCI(?:ENCE)?[ _-]+)?CODEX(?:[ _-]+STRATEGY)?|CLAUDE(?:[ _-]+CODE)?)\b", re.I)
@@ -137,7 +139,8 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     title = escape(card["name"])
     links = "".join(f'<li><a href="{REPOSITORY}{DATA_PATH}{p}">{escape(t)}</a></li>' for p, t in card["links"].items())
     report_slug = slug if slug in pdf_reports else slug.replace("_", "-")
-    pdf = f'<a href="reports/{report_slug}.pdf">Research report (PDF)</a>' if report_slug in pdf_reports else ""
+    pdf_note = f"; {escape(PDF_LABEL_NOTES[slug])}" if slug in PDF_LABEL_NOTES else ""
+    pdf = f'<a href="reports/{report_slug}.pdf">Research report (PDF{pdf_note})</a>' if report_slug in pdf_reports else ""
     strand = f'<p class="ca-strand">{escape(card["strand"])}</p>' if card["strand"] else ""
     role = card.get("role")
     rationale, *reopen = re.split(r"(?<=[.!?])\s+(?=Reopen\s+(?:for|when|if)\s+)", card["result"], maxsplit=1, flags=re.I)
