@@ -56,3 +56,7 @@ Numbers carried into the dossiers were labelled by sheet, row and panel as in th
 ## Files
 
 `ADV-464/PREDICTIONS_before_build.md`, `COVERAGE_TABLE.md`, `PARTB_DEPLOY_NOTE.md`, `section_check.py`, `branches_readonly.py`, `LOG_section_check_base_vs_new.txt`; dossiers `continuous_compounds/amlexanox/`, `continuous_compounds/btx_a51/`; register edits in `continuous_compounds/README.md`. Private (not in git): `files/coordination/adv464_coverage_20261204/coverage_wooree_rounds.tsv`.
+
+## Landing (added after the push)
+
+Landed on `development/main` as 514eef6b4 (gate PASS on the exact SHA, verified by ls-remote). A fresh build from a `git archive` of that commit gives 241 cards and section SHA-256 `1531c6e736d396e1d4d7b5de798fc928574f32b891c0c469f70f122ab863ba73`, identical to the pre-push build (no added, removed or changed card ids). The live page is not yet updated: that needs the deploy in Part B.
