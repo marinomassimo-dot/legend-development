@@ -140,3 +140,6 @@ Dated line (ADV host, 2026-12-04, from ADV-451; the text above is kept): the OTH
 
 
 Dated line (ADV host, 2026-12-04, from ADV-453; the text above is kept): OTH-NC types T3 and T4 are coded as columns in adv453_oth_nc_t3_t4_sci_20261204 (T3 10 of 11 lines, T4 9 of 11; 95 of 110 cells reached once OTH-IF, T3, T4 are columns). Every added cell is a C on an unmeasured outcome and none has in-class WWOX evidence; read the added reach as conditional, not as evidence. Record-level checks are open as ADV-456; until they return, T3 stays one type and the T3/T4 cells stay C.
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-456; the text above is kept): the OTH-NC column carries T3 as three named types, T3a (small donor deletions, coded with SPL), T3b (partial-exon) and T3c (purely intronic, the only coded column); the T3/T4 cells keep their codes (0 of 22 change; reach 95 of 110; 13 are A-only). The T4 allele block is outside the GO scope of the interference brief (P47T or G372R only) and adds to A1 (+72/+120/+168 conditions at k = 3/5/7 together).
