@@ -72,3 +72,6 @@ Added: none. Removed: none. Changed: `perampanel` only. Local checks: `repurposi
 ## Files
 
 `ADV-468/PREDICTIONS_before_edit.md`, `ADV-468/LOG_section_check_base_vs_new.txt`; `continuous_compounds/perampanel/reviewed_delta_20261204.md` (new section 5, decision and closing sections updated); one cell of the perampanel row in `continuous_compounds/README.md`.
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-474; the text above is kept): the rendered card was read blind: every number reproduces and no sentence reads as efficacy, availability or recommendation; five missing-qualifier repairs are assigned as ADV-475 and the Pages package must carry them before the deploy is called final; dosing statements elsewhere on the package are handled by ADV-476.
