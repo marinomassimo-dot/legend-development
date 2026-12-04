@@ -1,0 +1,98 @@
+one-sided 0.95 t quantiles computed here (df = k-1): {3: 2.92, 4: 2.3534, 5: 2.1318, 6: 2.015, 7: 1.9432, 8: 1.8946}
+check: reach at true ratio equal to the margin must be 0.050 for every k: [0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
+
+Table 1 (largest SD at which a true ratio 1.00 is shown in the median case): {3: 0.132, 4: 0.19, 5: 0.234, 6: 0.271, 7: 0.304, 8: 0.333}
+
+One-row reach at true ratio 1.00 (the grid now includes k = 7):
+SD    | k=3 | k=4 | k=5 | k=6 | k=7 | k=8
+0.060 | 0.983 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000
+0.080 | 0.902 | 0.992 | 1.000 | 1.000 | 1.000 | 1.000
+0.086 | 0.868 | 0.984 | 0.999 | 1.000 | 1.000 | 1.000
+0.100 | 0.782 | 0.950 | 0.991 | 0.998 | 1.000 | 1.000
+0.120 | 0.664 | 0.872 | 0.957 | 0.986 | 0.996 | 0.999
+0.121 | 0.659 | 0.868 | 0.954 | 0.985 | 0.995 | 0.999
+0.150 | 0.521 | 0.729 | 0.857 | 0.928 | 0.964 | 0.983
+
+Whole-allele product and smallest k with product >= 0.80 (grid 3,4,5,6,7,8):
+
+35 rows (both Q3 domains; 20 Q1-Q3 rows + 15 Q4 rows)
+SD    | k=3 | k=4 | k=5 | k=6 | k=7 | k=8 | smallest k
+0.060 | 0.540 | 0.995 | 1.000 | 1.000 | 1.000 | 1.000 | 4
+0.080 | 0.027 | 0.750 | 0.983 | 0.999 | 1.000 | 1.000 | 5
+0.086 | 0.007 | 0.566 | 0.949 | 0.996 | 1.000 | 1.000 | 5
+0.100 | 0.000 | 0.169 | 0.721 | 0.946 | 0.991 | 0.999 | 6
+0.120 | 0.000 | 0.008 | 0.213 | 0.619 | 0.866 | 0.959 | 7
+0.121 | 0.000 | 0.007 | 0.195 | 0.595 | 0.853 | 0.954 | 7
+0.150 | 0.000 | 0.000 | 0.005 | 0.072 | 0.280 | 0.546 | above 8
+
+28 rows (one Q3 domain; 16 + 12)
+SD    | k=3 | k=4 | k=5 | k=6 | k=7 | k=8 | smallest k
+0.060 | 0.611 | 0.996 | 1.000 | 1.000 | 1.000 | 1.000 | 4
+0.080 | 0.056 | 0.795 | 0.986 | 0.999 | 1.000 | 1.000 | 5
+0.086 | 0.019 | 0.634 | 0.959 | 0.997 | 1.000 | 1.000 | 5
+0.100 | 0.001 | 0.241 | 0.770 | 0.957 | 0.993 | 0.999 | 6
+0.120 | 0.000 | 0.022 | 0.291 | 0.682 | 0.892 | 0.967 | 7
+0.121 | 0.000 | 0.019 | 0.270 | 0.660 | 0.881 | 0.963 | 7
+0.150 | 0.000 | 0.000 | 0.013 | 0.122 | 0.362 | 0.616 | above 8
+
+21 rows (Tier 1 only; 12 + 9)
+SD    | k=3 | k=4 | k=5 | k=6 | k=7 | k=8 | smallest k
+0.060 | 0.691 | 0.997 | 1.000 | 1.000 | 1.000 | 1.000 | 4
+0.080 | 0.115 | 0.842 | 0.990 | 0.999 | 1.000 | 1.000 | 4
+0.086 | 0.051 | 0.711 | 0.969 | 0.997 | 1.000 | 1.000 | 5
+0.100 | 0.006 | 0.344 | 0.822 | 0.967 | 0.995 | 0.999 | 5
+0.120 | 0.000 | 0.056 | 0.396 | 0.750 | 0.918 | 0.975 | 7
+0.121 | 0.000 | 0.051 | 0.375 | 0.733 | 0.909 | 0.972 | 7
+0.150 | 0.000 | 0.001 | 0.039 | 0.206 | 0.466 | 0.695 | above 8
+
+20 rows (the v1.1 basis, Q1-Q3 only)
+SD    | k=3 | k=4 | k=5 | k=6 | k=7 | k=8 | smallest k
+0.060 | 0.703 | 0.997 | 1.000 | 1.000 | 1.000 | 1.000 | 4
+0.080 | 0.127 | 0.849 | 0.990 | 0.999 | 1.000 | 1.000 | 4
+0.086 | 0.059 | 0.722 | 0.970 | 0.998 | 1.000 | 1.000 | 5
+0.100 | 0.007 | 0.362 | 0.829 | 0.969 | 0.995 | 0.999 | 5
+0.120 | 0.000 | 0.065 | 0.414 | 0.760 | 0.921 | 0.976 | 7
+0.121 | 0.000 | 0.058 | 0.393 | 0.743 | 0.913 | 0.973 | 7
+0.150 | 0.000 | 0.002 | 0.046 | 0.222 | 0.484 | 0.707 | above 8
+
+Planning-SD factors (upper 80 percent limit), kq = 3 / 4 / 6: {3: 2.117, 4: 1.728, 6: 1.461}
+measured SD 0.07 with kq = 4 -> planning SD 0.1209
+   rows 35: smallest k = 7; products at k=4..8: 0.007, 0.196, 0.597, 0.854, 0.954
+   rows 28: smallest k = 7; products at k=4..8: 0.019, 0.272, 0.662, 0.881, 0.963
+   rows 21: smallest k = 7; products at k=4..8: 0.051, 0.376, 0.734, 0.910, 0.972
+   rows 20: smallest k = 7; products at k=4..8: 0.059, 0.394, 0.745, 0.914, 0.974
+measured SD 0.05 with kq = 4 -> planning SD 0.0864
+   rows 35: smallest k = 5; products at k=4..8: 0.553, 0.946, 0.995, 1.000, 1.000
+   rows 28: smallest k = 5; products at k=4..8: 0.623, 0.956, 0.996, 1.000, 1.000
+   rows 21: smallest k = 5; products at k=4..8: 0.701, 0.967, 0.997, 1.000, 1.000
+   rows 20: smallest k = 5; products at k=4..8: 0.713, 0.969, 0.997, 1.000, 1.000
+
+Qualification conditions per run with c candidate controls (11 fixed + c); four runs:
+   c = 1: 12 per run, 48 in all
+   c = 2: 13 per run, 52 in all
+   c = 3: 14 per run, 56 in all
+Staged totals after qualification (shared 11 + per allele 8, P counted once): stage A 19 per run, stage B 27 per run
+   k = 3: 57 + 81 = 138
+   k = 4: 76 + 108 = 184
+   k = 5: 95 + 135 = 230
+   k = 6: 114 + 162 = 276
+   k = 7: 133 + 189 = 322
+   k = 8: 152 + 216 = 368
+
+Bin edges (variant:wild type) for factor f:
+  f = 1.5: 1:8: 0.083 to 0.188; 1:2: 0.333 to 0.750; 1:1: 0.667 to 1.500; 3:1: 2.000 to 4.500
+     1:8 upper 0.188 vs 1:2 lower 0.333: no overlap
+     1:2 upper 0.750 vs 1:1 lower 0.667: OVERLAP
+     1:1 upper 1.500 vs 3:1 lower 2.000: no overlap
+  f = 1.4: 1:8: 0.089 to 0.175; 1:2: 0.357 to 0.700; 1:1: 0.714 to 1.400; 3:1: 2.143 to 4.200
+     1:8 upper 0.175 vs 1:2 lower 0.357: no overlap
+     1:2 upper 0.700 vs 1:1 lower 0.714: no overlap
+     1:1 upper 1.400 vs 3:1 lower 2.143: no overlap
+
+Monte Carlo cross-check (200000 draws) vs quadrature, one-row reach at true ratio 1.00:
+   k=3 SD=0.08: quadrature 0.9020, Monte Carlo 0.9018
+   k=5 SD=0.1: quadrature 0.9907, Monte Carlo 0.9908
+   k=6 SD=0.1: quadrature 0.9984, Monte Carlo 0.9984
+   k=7 SD=0.12: quadrature 0.9959, Monte Carlo 0.9958
+   k=5 SD=0.086: quadrature 0.9985, Monte Carlo 0.9986
+largest absolute difference 0.0002

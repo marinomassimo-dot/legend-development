@@ -1,0 +1,350 @@
+=== region 1: replace  old[25:26] new[25:26]
+  - Among children with severe WWOX disease, some carry an allele that removes a whole exon-level block of the protein while keeping the reading frame:
+  + The held case series and variant records contain WWOX alleles that remove a whole exon-level block of the protein while keeping the reading frame:
+=== region 2: replace  old[27:30] new[27:31]
+  - In every held table that prints the type of an in-frame allele, such alleles are exon-level, not single-codon [H:ADV-447].
+  - **Nobody has measured the protein that such an allele would make** [Section A2 gives the searches]:
+  - whether it is made at all, whether it stays soluble, and whether it gets in the way of a wild-type copy.
+  + Where a held table prints the type of an in-frame allele at all, it is exon-level, not single-codon (7 of 7 in one case series;
+  + 16 of 17 pathogenic or likely pathogenic in-frame records of a gene-level extract;
+  + counts in Section A2) [H:ADV-447].
+  + **No measurement of the amount or solubility of the protein that such an allele would make, or of its effect on a wild-type copy, was found** (Section A2 gives the searches and the one report of where such a product sits in the cell).
+=== region 3: replace  old[33:34] new[34:35]
+  - **it is not made or does not persist (unstable), it persists and leaves the added wild-type copy alone (stable, inert), or it persists and lowers the amount, solubility or partner engagement of the added copy (stable, interfering)**.
+  + **it is not made or does not persist (reading F), it persists and leaves the added wild-type copy alone (reading S, stable and inert), or it persists and lowers the amount, solubility or partner engagement of the added copy (reading I, interfering)**.
+=== region 4: replace  old[77:78] new[78:80]
+  - no readout that depends on the catalytic domain can be qualified today), Q4 specificity (the catalytic-dead full-length construct **D** at two ratios and the unrelated load protein **U** do not depress Q1a, Q1b, Q3 or raise Q2), Q5 association by pull-down (discovery only;
+  + no readout that depends on the catalytic domain can be qualified today), Q4 specificity (the catalytic-dead full-length construct **D**, at the ratios 1:1 and 3:1, and the unrelated load protein **U** do not depress Q1a, Q1b, Q3 or raise Q2;
+  + D and U are control constructs, not readings), Q5 association by pull-down (discovery only;
+=== region 5: replace  old[83:84] new[85:87]
+  - V3b **a candidate interference control reads ADVERSE on that readout (required for any statement of "no interference" and for any GO)**;
+  + V3b **a candidate interference control reads ADVERSE on that readout (required for any statement of "no interference" and for any programme line that rests on a no-effect reading;
+  + the brief calls such a line a GO)**;
+=== region 6: insert  old[88:88] new[91:96]
+  + *R\** is the highest ratio below the first ratio that is not EQUIVALENT (per statement).
+  + *V0 and V0-swap* are names of **conditions** (the variant species alone, tag B and tag A), not validity conditions.
+  + *The bin rule*:
+  + a well belongs to a nominal ratio when its measured ratio lies within a factor of 1.5 of it, and a well outside every bin is reported, re-run and never binned (brief v1.1 section 2;
+  + a factor of 1.5 makes the 1:2 and 1:1 bins overlap, a defect that the repair under way is expected to remove, so this addendum takes whatever factor the brief then states).
+=== region 7: replace  old[210:211] new[218:221]
+  - none is a result):
+  + none is a result).
+  + **Pelleted** is a descriptor reported beside any reading, not a reading:
+  + a product held in the pellet can be inert (an inactive aggregate) or interfering (an aggregate that traps the added copy), and only the added copy's own rows (Q1a, Q1b, Q2, Q3) tell which.
+=== region 8: replace  old[216:220] new[226:230]
+  - | **U, unstable or insoluble product**
+  - the product is not made, is made at a small fraction of wild type, or sits in the pellet;
+  - it does not reach the ratios
+  - product amount at a small fraction of the added wild type at the same input, or not detected, or pellet share raised;
+  + | **F, fails to persist**
+  + the product is not made, or is made at a small fraction of wild type;
+  + it does not reach the higher ratios
+  + product amount at a small fraction of the added wild type at the same input, or not detected;
+=== region 9: replace  old[221:222] new[231:232]
+  - product amount with a lower bound at or above M **and** pellet share like wild type |
+  + product amount with a lower bound at or above M |
+=== region 10: replace  old[226:227] new[236:237]
+  - D, U also EQUIVALENT;
+  + D and U also EQUIVALENT;
+=== region 11: replace  old[229:230] new[239:240]
+  - | **I, stable, interfering** (variant-specific route that this design cannot divide into association and other routes;
+  + | **I, interfering** (a variant-specific route that this design cannot divide into association and other routes;
+=== region 12: replace  old[233:234] new[243:244]
+  - EQUIVALENT everywhere with V3a and V3b passed, or the same fall with D or U (that is the brief's explanation C, a load or partner-competition effect, which a WW-domain-intact product could produce and which D, also WW-intact, would show too) |
+  + EQUIVALENT everywhere with V3a and V3b passed, or the same fall with D or U (the brief's explanation C, a load or partner-competition effect, which a WW-domain-intact product could produce and which D, also WW-intact, would show too) |
+=== region 13: replace  old[236:237] new[246:247]
+  - D and U separate C from I;
+  + the controls D and U separate C from I;
+=== region 14: replace  old[238:239] new[248:249]
+  - **New to this arm and discriminating U from S:
+  + **New to this arm and discriminating F from S:
+=== region 15: insert  old[251:251] new[261:266]
+  + Why a junction codon exists:
+  + exon boundaries are not codon boundaries (exon 6 is 89 nt, exon 7 is 186 nt, exon 8 is 265 nt, by the exon lengths of the programme's ADV-416 on the reference transcript NM_016373.4).
+  + The exons 6 to 8 deletion (c.517 to c.1056, 540 nt) starts at the first base of codon 173 and ends at the last base of codon 352, so no junction codon is formed.
+  + The exon 7 deletion (c.606 to c.791, 186 nt) starts at the third base of codon 202 and ends at the second base of codon 264, so the codon at the junction is built from the first two bases of codon 202 and the first base of exon 8 (c.792);
+  + the allele table's notation p.Pro203_Arg264del is the conventional way of writing the result, and which residue stands at the junction is read from the sequence.
+=== region 16: replace  old[289:291] new[304:309]
+  - the product itself.** Per product, from V0 and V0-swap against R of the same run, harvest and gel, both in molar units by the calibrator, at the same input and the same total input:
+  - - **p** = product amount in the total fraction divided by added wild-type amount in R:
+  + the product itself.** Per product, from V0 (tag B) against R of the same run, harvest and gel, both in molar units by the calibrator.
+  + V0 carries the product at the same input as the wild-type input of R and the remainder as empty vector, so the total input is the same.
+  + V0-swap (tag A) is the tag control:
+  + if its amount differs from V0 by more than M, or its pellet share by more than 0.10, the statements for that product are UNRESOLVED (the brief's rule V1 for the variant tag swap).
+  + - **p** = product amount in the total fraction (V0) divided by added wild-type amount in R:
+=== region 17: replace  old[292:295] new[310:314]
+  - - **PRODUCT AT WILD-TYPE LEVEL**:
+  - lower bound of p at least M.
+  - **PRODUCT LOW**:
+  + - **Amount label.** **AT WILD-TYPE LEVEL**:
+  + lower bound of p at least M (that is, at least 0.80;
+  + this is the brief's margin carried to a new quantity, and no biological justification of 0.80 for a product's abundance is held).
+  + **LOW**:
+=== region 18: replace  old[296:298] new[315:317]
+  - **PRODUCT NOT DETECTED**:
+  - signal not above N in any run on both tags (V0 and V0-swap).
+  + **NOT DETECTED**:
+  + in no run of the stage does either tag (V0, V0-swap) read above N.
+=== region 19: replace  old[300:302] new[319:321]
+  - - **Pellet share of the product** against the pellet share of the wild-type species in R:
+  - **PELLETED** if the point estimate of the difference exceeds 0.10 and its lower bound exceeds 0;
+  + - **Solubility label** (pellet share of the product against that of the wild-type species in R):
+  + **PELLETED** if the difference exceeds 0.10 and its lower bound exceeds 0;
+=== region 20: replace  old[305:312] new[324:336]
+  - - **Product state** (one per product, decided in this order):
+  - ABSENT (NOT DETECTED) → LOW (PRODUCT LOW;
+  - the amount is reported as p with its interval;
+  - whether "low" is poor making or fast loss is separated only by the optional turnover read) → STABLE, PELLETED (AT WILD-TYPE LEVEL and PELLETED) → STABLE, SOLUBLE (AT WILD-TYPE LEVEL and SOLUBLE LIKE WILD TYPE) → UNSETTLED.
+  - M is the brief's convention carried to a new quantity;
+  - **no biological justification of 0.80 for a product's abundance is held**;
+  - the state is a label of what this host makes from a cDNA, not a measurement of any native product (Section A7).
+  + - **Product state** is the pair (amount label, solubility label), reported as such.
+  + Reading F is NOT DETECTED or LOW;
+  + reading S needs AT WILD-TYPE LEVEL and SOLUBLE LIKE WILD TYPE;
+  + reading I is decided only by the added copy's own rows (Section A7).
+  + Whether LOW means poor making or fast loss is separated only by the optional turnover read.
+  + - **What Step A can and cannot show at k = 3** (degrees of freedom 2;
+  + the brief's Tables 1 and 2):
+  + AT WILD-TYPE LEVEL needs the spread of the per-run log ratio to be below about 0.13 (a true ratio of 1.00, median case), and at a spread of 0.10 one such statement is reached with probability about 0.78;
+  + LOW and NOT DETECTED need no equivalence and are decided at k = 3 more easily.
+  + A product state of NOT SHOWN is therefore expected at k = 3 when the spread is large;
+  + it is not a negative.
+  + The label is a statement of what this host makes from a cDNA, **not** a measurement of any native product (Section A9).
+=== region 21: replace  old[314:315] new[338:339]
+  - A ratio is *reached* when wells fall in its bin by the brief's bin rule as the repaired text states it.
+  + A ratio is *reached* when wells fall in its bin by the bin rule defined in Section A1.
+=== region 22: replace  old[321:322] new[345:346]
+  - **V4**:
+  + **V4** (the brief's condition on the variant alone):
+=== region 23: replace  old[325:326] new[349:350]
+  - Q4 adds 12 rows (D1, D2 and U on the same four statements) shared by every allele and both products and counted once.
+  + Q4 adds 12 rows (D1, D2 and U on Q1a, Q1b, Q2 and Q3) shared by every allele and both products and counted once.
+=== region 24: replace  old[329:330] new[353:368]
+  - **No new shared control and no new qualification run.** The comparator for the product is the added wild-type species in R, so no extra wild-type-tag-B condition is needed.
+  + **No new shared control and no new qualification run.** The brief's 11 shared conditions per run are:
+  + N;
+  + R;
+  + L1 and L2;
+  + U;
+  + D1 and D2;
+  + P;
+  + PC;
+  + N and R at the second harvest (1+1+2+1+2+1+1+2).
+  + The brief's counts of 138 (k = 3) and 230 (k = 5) after qualification are the **two variant stages together** (stage 1:
+  + 19 conditions per run, one allele;
+  + stage 2:
+  + 27 per run, two alleles;
+  + k runs each).
+  + The comparator for the product is the added wild-type species in R, so no extra wild-type-tag-B condition is needed.
+=== region 25: replace  old[410:411] new[448:450]
+  - a product needs **no more runs than an allele of the brief at the same spread**, because it has fewer rows;
+  + judged on its own 16 rows a product needs **no more runs than an allele of the brief at the same spread** (the brief's 20 rows include a second Q3 domain that cannot be qualified);
+  + if the 12 shared Q4 rows are counted with it (28 rows), it needs one more run than the brief's column at spreads of 0.08, 0.10 and 0.12;
+=== region 26: replace  old[413:414] new[452:453]
+  - the **product state of Tier 0 does not depend on that** (it needs no whole-allele product), so Step A is informative at the brief's floor of three runs.
+  + the **product state of Tier 0 does not depend on that** (it needs no whole-allele product), so Step A can end a product at the brief's floor of three runs when its amount label is NOT DETECTED or LOW (Section A5 states what AT WILD-TYPE LEVEL needs).
+=== region 27: replace  old[416:424] new[455:485]
+  - **Order of evaluation, per product.** (1) **Validity**:
+  - V1, V3a, V5, V6, AV1, AV2.
+  - If V1, V3a, AV1 or AV2 fail → **X0, no reading**.
+  - (2) **Product state** of Tier 0.
+  - (3) **Interference rows**, on the ratios reached, with Q4.
+  - **No sentence of the form "no interference" or "the product is inert towards the added copy" and no dated line of Section A8 that rests on a no-effect reading is available unless V3a and V3b are both passed for the readout it rests on**;
+  - if V3b fails the interference result is **X7**.
+  - (4) Outcomes below are exclusive in this order.
+  + **Order of evaluation, per product;
+  + the outcomes X0 to X9 are exclusive because they are decided in this order.**
+  + 1.
+  + **Validity of the product read**:
+  + V1, V5, V6, AV1, AV2 and the tag-swap rule of Section A5.
+  + Any failure → **X0** (no reading).
+  + (V3a and V3b are not needed for the product's own amount and solubility labels;
+  + they govern only the interference statements below.)
+  + 2.
+  + **Product not detected** (amount label NOT DETECTED) → **X1**;
+  + the interference rows are not read (the brief's rule that a variant not detected by its tag falls under its O9).
+  + 3.
+  + **A confirmed shortfall of the added copy** (ADVERSE CONFIRMED on a statement at a ratio the product reaches;
+  + an observed effect does not need V3b, which is about seeing an effect that is absent):
+  + if D or U is ADVERSE on the same statement, or Q4 is NOT SHOWN → **X8**;
+  + otherwise, with Q4 EQUIVALENT:
+  + Q1a, Q1b or Q2 inside the band → **X4**;
+  + only Q3 → **X5**.
+  + A shortfall that appears only above the band is not placed here (it goes to X9 with R\* reported and the brief's wording that an effect above the band is not transferred).
+  + 4.
+  + **No ADVERSE CONFIRMED.** If V3a or V3b is not passed → **X7**.
+  + Otherwise, product PELLETED → **X6**;
+  + product AT WILD-TYPE LEVEL and SOLUBLE LIKE WILD TYPE with every row EQUIVALENT at all four ratios and Q4 EQUIVALENT → **X3**;
+  + product LOW with every row EQUIVALENT at the ratios reached and Q4 EQUIVALENT → **X2**.
+  + 5.
+  + Everything else (rows NOT SHOWN, a SIGNAL not yet repeated, amount label NOT SHOWN) → **X9**, the one catch-all:
+  + "not settled", every estimate and interval reported with R\*;
+  + no outcome is chosen after the data.
+  + **No sentence of the form "no interference" or "the product is inert towards the added copy", and no dated line of Section A8 that rests on a no-effect reading, is available unless V3a and V3b are both passed for the readout it rests on** (X2, X3 and, for its "excluded" wording, X6 require them;
+  + X7 is the outcome when they are not).
+=== region 28: replace  old[429:430] new[490:491]
+  - | **X0** validity failed (V1, V3a, V5, V6, AV1 or AV2)
+  + | **X0** product read invalid
+=== region 29: replace  old[434:436] new[495:497]
+  - | **X1** product state ABSENT, validity passed
+  - **U**
+  + | **X1** NOT DETECTED
+  + **F**
+=== region 30: replace  old[439:442] new[500:506]
+  - | **X2** product LOW, no ADVERSE CONFIRMED at the ratios reached (V3a, V3b passed)
+  - **U**, with the reached ratios read as S
+  - the amount as a fraction p of wild type with its interval, and interference excluded to the highest ratio reached (R\*, the brief's wording)
+  + | **X2** LOW;
+  + all rows EQUIVALENT at the ratios reached;
+  + Q4 EQUIVALENT;
+  + V3a and V3b passed
+  + **F**, with the ratios reached read as S
+  + the amount as a fraction p of wild type with its interval, and no shortfall of the added copy up to the highest ratio reached (R\*)
+=== region 31: replace  old[444:445] new[508:509]
+  - | **X3** STABLE, SOLUBLE;
+  + | **X3** AT WILD-TYPE LEVEL, SOLUBLE;
+=== region 32: replace  old[451:454] new[515:518]
+  - that the same holds at native level or in a neuron;
+  - any statement without V3b |
+  - | **X4** product present (LOW or STABLE) with Q1a, Q1b or Q2 ADVERSE CONFIRMED inside the band, Q4 EQUIVALENT
+  + that the same holds at native level or in a neuron |
+  + | **X4** ADVERSE CONFIRMED on Q1a, Q1b or Q2 inside the band;
+  + Q4 EQUIVALENT
+=== region 33: replace  old[456:458] new[520:524]
+  - the mechanism (a positive pull-down supports association) or a size in a person |
+  - | **X5** only Q3 ADVERSE CONFIRMED (partner engagement per total tag A falls without a loss of protein), Q4 EQUIVALENT
+  + the mechanism (a positive pull-down supports association);
+  + a size in a person |
+  + | **X5** only Q3 ADVERSE CONFIRMED (partner engagement per total tag A falls without a loss of protein);
+  + Q4 EQUIVALENT
+=== region 34: replace  old[462:468] new[528:536]
+  - | **X6** STABLE, PELLETED, with or without A4 or A5
+  - **I through trapping**, or an aggregating species
+  - an amount like wild type held in the pellet;
+  - reported beside the Q2 row
+  - whether the aggregate sequesters the added copy (that needs Q2 ADVERSE) |
+  - | **X7** V3b not passed (no candidate interference control depressed the readout)
+  + | **X6** product PELLETED, no ADVERSE CONFIRMED, V3a and V3b passed
+  + an aggregate;
+  + **I** only if Q2 later turns ADVERSE
+  + the product (at its amount label) is held in the pellet and the added copy is not shown to be affected at the ratios reached
+  + whether an aggregate sequesters the added copy at a ratio not reached or at native level;
+  + any inert reading before V3b |
+  + | **X7** no ADVERSE CONFIRMED;
+  + V3a or V3b not passed
+=== region 35: replace  old[469:471] new[537:539]
+  - product state (Tier 0) stands;
+  - interference is **not demonstrable** in this run
+  + product state stands;
+  + an effect on the added copy is **not demonstrable** in this run
+=== region 36: replace  old[472:476] new[540:544]
+  - GO is unavailable |
+  - | **X8** D or U ADVERSE on the same statement as a product arm
+  - **C**, a load or partner-competition effect
+  - the effect is not product-specific (D only:
+  + any no-effect line is unavailable |
+  + | **X8** a CONFIRMED shortfall that D or U also shows, or with Q4 NOT SHOWN
+  + **C**, a load or partner-competition effect, or specificity not established
+  + the effect is not shown to be product-specific (D only:
+=== region 37: replace  old[480:481] new[548:549]
+  - | **X9** none of the above, margin not met
+  + | **X9** none of the above
+=== region 38: replace  old[483:488] new[551:555]
+  - equivalence |
+  - If a result fits none of X0 to X9 the study reports "not settled" with every estimate;
+  - no outcome is chosen after the data.
+  - Fixed expectations of the programme before reading any data (a prior, not evidence):
+  - U more likely than S or I for both products;
+  + equivalence;
+  + an effect |
+  + Fixed expectation of the programme before reading any data (a prior, not evidence):
+  + reading F more likely than S or I for both products;
+=== region 39: replace  old[493:494] new[560:561]
+  - for each strategy line, the cell currently depends on one unmeasured property, that the product exists, is stable and is inert;
+  + for each strategy line, the cell currently depends on one unmeasured property set (the product exists, is stable and is inert);
+=== region 40: replace  old[497:500] new[564:569]
+  - the route assumes that product is made, persists and is useful.
+  - This arm can bear on **two of the three** properties (persists;
+  - does not interfere) and on **none of the third (useful, that is functional)**.
+  + the route assumes that the product is made, persists and is useful.
+  + Both rest on the same three properties:
+  + **persists, does not interfere, is useful**.
+  + This arm bears on the first two, for amount, solubility and WW1 partner engagement only, in one host;
+  + it bears on **none of the third** (useful, that is functional).
+=== region 41: replace  old[501:502] new[570:571]
+  - OTH-IF row (programme writes a dated line)
+  + OTH-IF row (the programme writes a dated line)
+=== region 42: replace  old[504:506] new[573:576]
+  - | **X1, X2** (U)
+  - the cells that depend on "the product persists" are coded as **leaning null-like for the product tested, in this system only**, with p reported;
+  + | **X1, X2** (F)
+  + the cells that depend on "the product persists" are recorded as **not shown to persist in this system** (X1) or **persisting at a fraction p of wild type, no shortfall of the added copy to R\*** (X2);
+  + the null-like reading is a hypothesis held with p, not a native-level result;
+=== region 43: replace  old[507:508] new[577:578]
+  - one of its two necessary conditions is **not met in this host**:
+  + one of its necessary conditions (persists) is **not met in this host** (X1) or only partly (X2):
+=== region 44: replace  old[509:510] new[579:580]
+  - not closed (native level, a skipped transcript with its own context) |
+  + not closed |
+=== region 45: replace  old[511:512] new[581:582]
+  - the cells are coded **C with the product named as persistent and inert towards the added copy, tested for WW1 partner engagement only**;
+  + the cells are coded **C with the product named as persistent, soluble and not shown to affect the added copy, tested for amount, solubility and WW1 partner engagement only**;
+=== region 46: replace  old[513:515] new[583:585]
+  - both necessary conditions (persists;
+  - does not interfere) are met in vitro;
+  + the first two necessary conditions (persists;
+  + does not interfere) are met in this host **for amount, solubility and WW1 partner engagement only**;
+=== region 47: replace  old[517:522] new[587:592]
+  - | **X4, X5, X6** (I)
+  - the row is coded **conditional with a named monitor**:
+  - replacement-by-addition does not carry the "reaches every class" wording for this class;
+  - the brief's own consequence for O2 and O3 applies
+  - skipping would create an interfering product:
+  + | **X4** (I)
+  + the row is coded **conditional with a named monitor (the added copy's amount or solubility)**;
+  + the wording "reaches every class" is not used for this class;
+  + the brief's consequence for its O2 applies
+  + skipping would create a product that lowers the added copy in this system:
+=== region 48: replace  old[523:524] new[593:605]
+  - | **X7**
+  + | **X5** (I or C)
+  + conditional with a named monitor (WW1 partner engagement per total tag A);
+  + association and competition are not separated
+  + held, with the finding named;
+  + the lead is **not** closed because competition by any WW-intact product is not specific to this one |
+  + | **X6** (aggregate)
+  + **C with the product named as persisting in the pellet**;
+  + the added copy not shown affected to R\*;
+  + monitor:
+  + pellet share
+  + held, with the finding named |
+  + | **X7, X8, X9, X0**
+=== region 49: replace  old[525:526] new[606:607]
+  - product state recorded;
+  + product state recorded where valid;
+=== region 50: delete  old[528:531] new[609:609]
+  - | **X8, X9**
+  - wording only
+  - wording only |
+=== region 51: replace  old[532:533] new[610:611]
+  - none is a statement about a person or a clinical action.
+  + none is a statement about a person or a clinical action, and "NO-GO" on the skipping lead means only that the programme does not carry that idea forward on this evidence.
+=== region 52: replace  old[613:615] new[691:694]
+  - Step A for both products in a null host with qualification passed (V1, V3a, V3b), constructs verified across the junction (AV2), the product read by tag and by an N-terminal-region antibody beside the full-length lane (AV1), p with its interval and the pellet share against R in k runs of the stage, the margin and k written before the first variant well, every culture's exit status;
+  - reported as a product state per product.
+  + Step A for both products in a null host with qualification of the brief passed for the product read (V1), constructs verified across the junction (AV2), the product read by tag and by an N-terminal-region antibody beside the full-length lane (AV1), p with its interval and the pellet share against R in k runs of the stage, the margin and k written before the first variant well, every culture's exit status;
+  + reported as a product state (amount label, solubility label) per product;
+  + any statement about the added copy additionally needs V3a and V3b.
+=== region 53: replace  old[616:617] new[695:696]
+  - | **GO action**
+  + | **GO action** (carry the arm)
+=== region 54: replace  old[618:619] new[697:698]
+  - the OTH-IF row's first measurement is the product's amount and solubility in this system, and the programme writes the dated lines of Section A8 for whichever outcome (X0 to X9) follows.
+  + the OTH-IF row's first measurement is the product's amount and solubility in this system, and the programme writes the dated lines of Section A8 for whichever outcome of X0 to X9 follows.
+=== region 55: replace  old[620:621] new[699:700]
+  - | **NO-GO consequence**
+  + | **NO-GO consequence** (do not carry it)
+=== region 56: replace  old[631:632] new[710:711]
+  - X7 (V3b not passed) is inconclusive for every interference statement and conclusive for the product state.
+  + X7 (V3a or V3b not passed) is inconclusive for every no-effect statement and conclusive for the product state.
+TOTAL regions: 56; old sentences 684, new sentences 763

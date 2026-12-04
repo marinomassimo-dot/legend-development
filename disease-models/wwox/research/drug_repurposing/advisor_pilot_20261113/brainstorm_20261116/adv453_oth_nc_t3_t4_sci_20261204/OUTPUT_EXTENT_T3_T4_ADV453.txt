@@ -1,0 +1,20 @@
+=== T3 (8 records expected)
+  VCV001067495 | NM_016373.4(WWOX):c.605_605+3del | span 4 bp (c.) | PART of exon(s): E6 1/89 nt ; splice dinucleotide: donor+1/+2 of E6 | beyond gene end: 0 bp | Likely pathogenic | criteria provided, multiple submit
+  VCV001521012 | NC_000016.9:g.(?_78148926)_(78166880_?)del | span 17955 bp (core, GRCh37 lowered) | PART of exon(s): E4 126/179 nt ; splice dinucleotide: donor+1/+2 of E4 | beyond gene end: 0 bp | Likely pathogenic | criteria provided, single submitte
+  VCV000625820 | GRCh37/hg19 16q23.1(chr16:78458774-78463512) | span 4739 bp (range, GRCh37 lowered) | PART of exon(s): E7 179/186 nt ; splice dinucleotide: donor+1/+2 of E7 | beyond gene end: 0 bp | Pathogenic | criteria provided, single submitte
+  VCV000689191 | GRCh37/hg19 16q23.1(chr16:78272827-78367613)x1 | span 94787 bp (range, GRCh37 lowered) | purely intronic core | beyond gene end: 0 bp | Pathogenic | no assertion criteria provided
+  VCV000473015 | NC_000016.9:g.(?_78352643)_(78420837_?)dup | span 68195 bp (core, GRCh37 lowered) | PART of exon(s): E6 81/89 nt ; splice dinucleotide: acceptor-2/-1 of E6 | beyond gene end: 0 bp | Pathogenic | criteria provided, single submitte
+  VCV002629747 | NM_016373.4(WWOX):c.409_409+14del | span 15 bp (c.) | PART of exon(s): E4 1/179 nt ; splice dinucleotide: donor+1/+2 of E4 | beyond gene end: 0 bp | Pathogenic | criteria provided, single submitte
+  VCV000689058 | GRCh37/hg19 16q23.1(chr16:78308767-78371608)x1 | span 62842 bp (range, GRCh37 lowered) | purely intronic core | beyond gene end: 0 bp | Pathogenic | no assertion criteria provided
+  VCV000180248 | NM_016373.4(WWOX):c.516+62335_517-3413del | span 156824 bp (c.) | purely intronic core | beyond gene end: 0 bp | Pathogenic | no assertion criteria provided
+  records listed: 8
+=== T4 (8 records expected)
+  VCV000545213 | NC_000016.10:g.(?_79103200)_(79402155_?)del | span 298956 bp (core, GRCh38) | WHOLE exon(s): E9 ; splice dinucleotide: acceptor-2/-1 of E9 | beyond gene end: 189855 bp | Likely pathogenic | criteria provided, single submitte
+  VCV000686651 | GRCh37/hg19 16q23.1-23.2(chr16:79172680-79271549)x1 | span 98870 bp (range, GRCh37 lowered) | WHOLE exon(s): E9 ; splice dinucleotide: acceptor-2/-1 of E9 | beyond gene end: 25352 bp | Pathogenic | no assertion criteria provided
+  VCV003243517 | NC_000016.9:g.(?_78458747)_(79245693_?)del | span 786947 bp (core, GRCh37 lowered) | WHOLE exon(s): E7,E8,E9 ; splice dinucleotide: donor+1/+2 of E7; acceptor-2/-1 of E7; donor+1/+2 of E8; acceptor-2/-1 of E8; acceptor-2/-1 of E9 | beyond gene end: 0 bp | Pathogenic | criteria provided, single submitte
+  VCV003243515 | NC_000016.9:g.(?_78420737)_(81991603_?)del | span 3570867 bp (core, GRCh37 lowered) | WHOLE exon(s): E6,E7,E8,E9 ; splice dinucleotide: donor+1/+2 of E6; acceptor-2/-1 of E6; donor+1/+2 of E7; acceptor-2/-1 of E7; donor+1/+2 of E8; acceptor-2/-1 of E8; acceptor-2/-1 of E9 | beyond gene end: 2745406 bp | Pathogenic | criteria provided, single submitte
+  VCV000655227 | NC_000016.10:g.(?_78278583)_(80589366_?)del | span 2310784 bp (core, GRCh38) | WHOLE exon(s): E6,E7,E8,E9 ; splice dinucleotide: donor+1/+2 of E6; acceptor-2/-1 of E6; donor+1/+2 of E7; acceptor-2/-1 of E7; donor+1/+2 of E8; acceptor-2/-1 of E8; acceptor-2/-1 of E9 | beyond gene end: 1377066 bp | Pathogenic | criteria provided, single submitte
+  VCV000657908 | NC_000016.10:g.(?_79211588)_(79211816_?)del | span 229 bp (core, GRCh38) | WHOLE exon(s): E9 ; splice dinucleotide: acceptor-2/-1 of E9 | beyond gene end: 0 bp | Pathogenic | criteria provided, single submitte
+  VCV000059517 | GRCh38/hg38 16q23.1-24.2(chr16:78704275-87819342)x1 | span 9115068 bp (range, GRCh38) | WHOLE exon(s): E9 ; splice dinucleotide: acceptor-2/-1 of E9 | beyond gene end: 8607042 bp | Pathogenic | criteria provided, single submitte
+  VCV000145976 | GRCh38/hg38 16q23.1-23.3(chr16:78790450-83255421)x1 | span 4464972 bp (range, GRCh38) | WHOLE exon(s): E9 ; splice dinucleotide: acceptor-2/-1 of E9 | beyond gene end: 4043121 bp | Pathogenic | no assertion criteria provided
+  records listed: 8
