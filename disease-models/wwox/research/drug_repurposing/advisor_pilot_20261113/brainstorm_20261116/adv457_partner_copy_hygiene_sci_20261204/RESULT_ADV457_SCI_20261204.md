@@ -1,6 +1,6 @@
 # RESULT ADV-457 (SCI, 2026-12-04): partner copies of the five stable documents, ids removed by script
 
-Hypothesis level, research use only. Not medical advice. No dose, amount or concentration anywhere. No individual detail. No outside contact; no refusal or challenge. No mandate bound or touched; SCI_CODEX not contacted; the held ADV-407 worktree and the sealed ADV-174/ADV-175 material not read. One delegate (sonnet, medium), read-only receiver. Own worktree `sci-adv457-20261204`. Cost: not measured (usage limit reached before the census was run; run `session_model_census.py --json --dir` on this window's project folder).
+Hypothesis level, research use only. Not medical advice. No dose, amount or concentration anywhere. No individual detail. No outside contact; no refusal or challenge. No mandate bound or touched; SCI_CODEX not contacted; the held ADV-407 worktree and the sealed ADV-174/ADV-175 material not read. One delegate (sonnet, medium), read-only receiver. Own worktree `sci-adv457-20261204`. Cost (session model census, `--dir` own project folder): 78 turns, model claude-sonnet-5-5 (76 of 78; 2 synthetic turns at the usage-limit stop), effort high; first-turn context 32,249; peak context 196,170; cache read 8,892,915; cache creation 185,462; output 72,135 tokens; plus one delegate (sonnet, medium, about 179k subagent tokens).
 
 ## Answer first
 | Item | State |
@@ -38,5 +38,5 @@ Reported by the receiver, not verified by me, source defects outside this task (
 - **NO-GO:** if the operator wants no companion documents sent, the slice and pup briefs and the index are not readable cold; a pass that restates the missing definitions in the copies is needed.
 - **Inconclusive use:** the mapping and the script stay as the record of every removed id.
 
-## Not done (usage limit)
-Cost census; `repurposing_view.py check` (no card or receipt added); landing with `safe_push.py`; the message to ADV.
+## Landing
+The usage limit interrupted the window after the commit; resumed, main merged, census added, landed with `safe_push.py`. `repurposing_view.py check` run (no card or receipt added).
