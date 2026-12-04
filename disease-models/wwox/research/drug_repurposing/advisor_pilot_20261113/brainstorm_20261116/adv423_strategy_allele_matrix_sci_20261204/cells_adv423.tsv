@@ -1,0 +1,13 @@
+line	portfolio_rows	name	counted	evid_level	DEL	NSN	NSE	FS	SPL	MWW	MSD	OTH	ANY
+L01	RP-015 (rank 1)	RNA readout of c.410G>A (diagnostic gate, not an intervention)	no	n/a	X	X	X	X	X	X	C	X	D
+L02	RP-040, RP-043 (ADV-412)	gene replacement, neuronal AAV9 (allele-agnostic route)	yes	3	A	C	C	C	C	C	C	C	IC
+L03	RP-016, RP-024, RP-059 (ADV-408, ADV-410)	AMPAR antagonist, seizure arm (perampanel class)	yes	2	A	C	C	C	C	C	C	U	IC
+L04	RP-017, RP-049, RP-054a (ADV-405, ADV-418)	AMPAR antagonist, myelination arm (Stage 1 brief)	yes	2	C	C	C	C	C	C	C	U	IC
+L05	RP-024, RP-059	NMDAR pore blocker and GluN2B NAM, slice and in vivo arm	yes	2	A	C	C	C	C	C	C	U	IC
+L06	RP-026	lithium and ethosuximide (provoked-seizure arm)	yes	3	A	A	A	A	A	A	A	A	I
+L07	RP-054b (ADV-364)	GSK-3beta normalisation (docking helix, stage sign)	yes	2	C	C	C	C	C	C	C	U	IC
+L08	RP-054c	sterol and 24S-hydroxycholesterol add-back	yes	1	C	C	C	C	C	C	C	U	IC
+L09	RP-037	stop-codon levers: engineered suppressor tRNA and read-through	yes	2	X	C	C	X	U	X	X	U	D
+L10	RP-037 (exon-7 option, ADV-416)	splice-switching antisense (exon skipping or inclusion)	yes	2	X	C	X	C	C	X	C	U	D
+L11	RP-015, RP-057, RP-058 (ADV-358, ADV-363)	chaperone and proteostasis levers (matched-expression panel)	yes	2	X	C	C	C	C	C	C	U	D
+L12	RP-055	Src-family arm for retained-protein alleles	yes	1	X	C	C	C	C	C	C	U	D
