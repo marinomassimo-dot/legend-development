@@ -1,0 +1,24 @@
+# ADV-443 part 2
+
+## 1. Sequential release for log DI (absolute margin 0.64): own implementation; sheet values of ADV-398 in the last columns for validation
+margin/SD	P(claim)	mean n	P(no claim possible)	fixed8 P(claim)	ADV-398 sheet: P(claim) / mean n / P(no claim)
+0.75	0.194	11.9	0.65	0.035	0.195 / 11.9 / 0.65
+1.0	0.620	14.9	0.20	0.235	0.624 / 15.0 / 0.20
+1.25	0.846	13.2	0.02	0.537	0.848 / 13.3 / 0.02
+1.5	0.918	10.7	0.00	0.772	0.918 / 10.7 / 0.00
+2.0	0.982	8.4	0.00	0.969	0.981 / 8.4 / 0.00
+
+Log-DI true SD 0.43 / 0.64 / 0.85 correspond to margin/SD = 1.488 / 1.000 / 0.753:
+sigma 0.43: P(claim) 0.916, mean n 10.8, P(no claim possible) 0.00; fixed 8: 0.763; fixed 16: 0.986
+sigma 0.64: P(claim) 0.620, mean n 14.9, P(no claim possible) 0.20; fixed 8: 0.235; fixed 16: 0.737
+sigma 0.85: P(claim) 0.198, mean n 11.9, P(no claim possible) 0.65; fixed 8: 0.036; fixed 16: 0.339
+
+## 2. What a 10-animal pilot SD (9 df) says about the true SD
+s_hat/sigma 2.5th and 97.5th percentile: 0.548, 1.454; so the true SD lies between 0.688 and 1.826 times the pilot SD (95 percent interval)
+pilot SD 0.43: true SD in [0.30, 0.79]; fixed-8 reach at the two ends 0.986 and 0.067
+pilot SD 0.64: true SD in [0.44, 1.17]; fixed-8 reach at the two ends 0.736 and 0.002
+pilot SD 0.85: true SD in [0.58, 1.55]; fixed-8 reach at the two ends 0.349 and 0.000
+
+## 3. Independent pure-Python check of the NESTED blind-pilot reach (margin 1.0 SD; numpy MC value in brackets)
+n=8: 0.163  (0.163)
+n=12: 0.466  (0.467)
