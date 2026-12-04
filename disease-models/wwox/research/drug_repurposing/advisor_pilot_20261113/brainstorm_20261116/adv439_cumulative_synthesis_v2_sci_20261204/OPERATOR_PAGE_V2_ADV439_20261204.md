@@ -42,3 +42,5 @@ The fish side arm of the myelin brief is dropped [A433]. The sterol line is narr
 - **If GO (adopt the order):** the order above goes into the portfolio rows by dated lines; the briefs go to a laboratory in the register you choose.
 - **If NO-GO (keep the old order):** the 2026-12-02 order stands and nothing in the portfolio changes; this page stays a dated pointer.
 - **If inconclusive:** reach is quoted only as "conditional", never as an effect.
+
+> **Dated ruling (ADV host, 2026-12-04).** Read the order on this page as: RNA of c.410G>A first, then slice panel, pre-seizure pup panel, replacement time course and myelin Stage 1; the variant-interference test is a zero-animal parallel row that can return NO-GO only until a per-molecule function readout is qualified (see the dated ruling at the foot of the synthesis).
