@@ -1,0 +1,38 @@
+== per line reach (A or C) across 8 classes; A only; evidence level (3 own intervention in WWOX-deficient; 2 class in non-WWOX or target datum only; 1 mechanism or RNA only)
+L02 reach 8 A-only 1 U 0 X 0 evid 3 | gene replacement, neuronal AAV9 (allele-agnostic route)
+L03 reach 7 A-only 1 U 1 X 0 evid 2 | AMPAR antagonist, seizure arm (perampanel class)
+L04 reach 7 A-only 0 U 1 X 0 evid 2 | AMPAR antagonist, myelination arm (Stage 1 brief)
+L05 reach 7 A-only 1 U 1 X 0 evid 2 | NMDAR pore blocker and GluN2B NAM, slice and in vivo arm
+L06 reach 8 A-only 8 U 0 X 0 evid 3 | lithium and ethosuximide (provoked-seizure arm)
+L07 reach 7 A-only 0 U 1 X 0 evid 2 | GSK-3beta normalisation (docking helix, stage sign)
+L08 reach 7 A-only 0 U 1 X 0 evid 1 | sterol and 24S-hydroxycholesterol add-back
+L09 reach 2 A-only 0 U 2 X 4 evid 2 | stop-codon levers: engineered suppressor tRNA and read-through
+L10 reach 4 A-only 0 U 1 X 3 evid 2 | splice-switching antisense (exon skipping or inclusion)
+L11 reach 6 A-only 0 U 1 X 1 evid 2 | chaperone and proteostasis levers (matched-expression panel)
+L12 reach 6 A-only 0 U 1 X 1 evid 1 | Src-family arm for retained-protein alleles
+
+== per class: lines reached (A or C) / A only / lines coded U / lines coded X; of which allele-directed
+DEL reached 7 A-only 4 U 0 X 4 allele-directed reached 0 []
+NSN reached 11 A-only 1 U 0 X 0 allele-directed reached 4 ['L09', 'L10', 'L11', 'L12']
+NSE reached 10 A-only 1 U 0 X 1 allele-directed reached 3 ['L09', 'L11', 'L12']
+FS reached 10 A-only 1 U 0 X 1 allele-directed reached 3 ['L10', 'L11', 'L12']
+SPL reached 10 A-only 1 U 1 X 0 allele-directed reached 3 ['L10', 'L11', 'L12']
+MWW reached 9 A-only 1 U 0 X 2 allele-directed reached 2 ['L11', 'L12']
+MSD reached 10 A-only 1 U 0 X 1 allele-directed reached 3 ['L10', 'L11', 'L12']
+OTH reached 2 A-only 1 U 9 X 0 allele-directed reached 0 []
+
+== E2 test: A or C cells in the seven non-deletion columns and how many carry in-class WWOX evidence
+cells 62 in-class 3 share 0.048 [('L08', 'MWW'), ('L11', 'MSD'), ('L11', 'MWW')]
+all 8 columns: cells 69 A only 11 C 58
+
+== lines with reach >= 7 and their evidence level (rule for question b)
+L02 8 3 gene replacement, neuronal AAV9 (allele-agnostic route)
+L03 7 2 AMPAR antagonist, seizure arm (perampanel class)
+L04 7 2 AMPAR antagonist, myelination arm (Stage 1 brief)
+L05 7 2 NMDAR pore blocker and GluN2B NAM, slice and in vivo arm
+L06 8 3 lithium and ethosuximide (provoked-seizure arm)
+L07 7 2 GSK-3beta normalisation (docking helix, stage sign)
+L08 7 1 sterol and 24S-hydroxycholesterol add-back
+
+== lines coded A in every column (prediction 4)
+['L06']
