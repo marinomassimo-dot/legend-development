@@ -1,0 +1,32 @@
+exon	transcript	len	mod3	n_stop_alleles
+1	1-232	232	1	1
+2	233-297	65	2	4
+3	298-355	58	1	5
+4	356-534	179	2	4
+5	535-641	107	2	1
+6	642-730	89	2	2
+7	731-916	186	0	4
+8	917-1181	265	1	3
+9	1182-2241	1060	1	8
+
+in-frame contiguous skips of exons 2..8 (sum of lengths divisible by 3); protein recomputed from the sequence
+skipped	nt	protein_len(aa)	first_stop_ok	WW1	WW2	Y293	stop_alleles_inside
+7	186	352	True	kept	kept	kept (shifted)	4: Gln244* Ser250* Ser260* Arg264*
+2+3	123	373	True	touched	touched	kept (shifted)	9: Gln43* Trp44* Trp44* Arg54* Tyr61* Tyr61* Gly62* Glu66* Gln72*
+3+4	237	335	True	kept	touched	kept (shifted)	9: Tyr61* Tyr61* Gly62* Glu66* Gln72* Tyr85* Tyr107* Tyr107* Gly135*
+4+5+6	375	289	True	kept	touched	kept (shifted)	7: Tyr85* Tyr107* Tyr107* Gly135* Glu171* Gln191* Glu195*
+6+7+8	540	234	True	kept	kept	touched	9: Gln191* Glu195* Gln244* Ser250* Ser260* Arg264* Trp288* Trp288* Trp335*
+4+5+6+7	561	227	True	kept	touched	kept (shifted)	11: Tyr85* Tyr107* Tyr107* Gly135* Glu171* Gln191* Glu195* Gln244* Ser250* Ser260* Arg264*
+
+one-exon skip, out of frame: first new stop (residue, codon, +4), from the sequence
+exon	first_stop_residue	codon	plus4	nt_to_last_junction
+1	start codon lost	-	-	-
+2	46	UGA	T	853
+3	60	UAA	A	818
+4	103	UGA	A	568
+5	138	UAA	A	535
+6	239	UAA	C	250
+8	316	UGA	T	-157
+9	None
+
+wild-type residue 137 / 138 (reference): G F
