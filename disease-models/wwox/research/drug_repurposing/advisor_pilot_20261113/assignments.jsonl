@@ -1014,3 +1014,4 @@
 {"assessment": "HOST", "id": "ADV-479", "key": "lonafarnib-dossier-coverage-completion-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:15:47Z"}
 {"assessment": "HOST", "id": "ADV-480", "key": "changed-cards-rendered-blind-check-remaining-three-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:22:11Z"}
 {"assessment": "HOST", "id": "ADV-481", "key": "ganaxolone-tideglusib-lithium-card-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:27:18Z"}
+{"assessment": "HOST", "id": "ADV-482", "key": "perampanel-card-round-claims-reviewed-integration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:31:42Z"}
