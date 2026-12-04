@@ -1,0 +1,37 @@
+rank_in_this_order	pmid	pmcid	assignments_with_depth_label	assignments_naming_pmid	route1_pmc_article_page	route2_europepmc_render	route3_pmc_oa_bucket	outcome	held_body_read_found_by_content_no_request
+excluded	26985043	PMC4792944	8	11	-	-	-	EXCLUDED (already upgraded: read in this window (Dohare 2016, PMC page 200))	read on the PMC page in ADV-437 (2026-12-04)
+1	22071891	PMC3283189	7	13	HTTP 200 FULL_HTML (sections Abstract, Introduction, Materials and methods, Results, Discussion; 138,650 bytes)	not needed	not needed	FULL TEXT; already body-read in ADV-370; CONFIRMS held lines	body read on the PMC article page in ADV-370 (2026-12-02; TABLE_NINE_ADV370.md row, RESULT_ADV370 section 3; ADV-375 C8); re-read here
+2	36893203	PMC9997918	5	7	"HTTP 200 reCAPTCHA challenge page (""Checking your browser - reCAPTCHA"", 21,434 bytes, 23 words); route stopped"	not tried (stop rule)	not tried (stop rule)	CHALLENGE; PMC route stopped here, not retried	
+3	42485389	PMC13416842	5	6	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+4	28608780	PMC5484614	4	11	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+5	40540154	PMC12569333	4	7	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+6	15128855	PMC6729451	4	6	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+7	18579741	PMC2800040	4	6	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	"held ADV-349 TABLE_D1_ADV349_AS_DELIVERED.md row 1: ""Full text via PMC web page ... Read in full"" (supplementary figures not opened); no receipt seen"
+excluded	33975920	PMC8221590	4	6	-	-	-	EXCLUDED (already upgraded: already upgraded by ADV-433 (Piller 2021))	upgraded by ADV-433 (positive control of ADV-437)
+8	37428632	PMC10566302	3	7	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+9	43115778	PMC13818827	3	7	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+10	21880926	PMC3179911	3	6	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+11	39627316	PMC11615398	3	5	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+12	19036979	PMC6671804	3	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+13	21706018	PMC3145042	3	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+14	34058792	PMC9098259	3	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+15	38374232	PMC10876931	3	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+16	35654603	PMC9295835	2	7	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+17	39350791	PMC11440516	2	6	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+18	20062057	PMC2857674	2	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+19	28815446	PMC5559406	2	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+20	29596047	PMC5903864	2	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	"held ADV-378 delegate_scan/notes.md ""Reading depth"": PMC body via Europe PMC fullTextXML (Larson 2018)"
+21	32033960	PMC7132796	2	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+22	41036177	PMC12483584	2	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+23	42865667	PMC13655019	2	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+24	12743362	PMC164527	2	3	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	held ADV-349 TABLE_D1_ADV349_AS_DELIVERED.md row 13: PMC web page, targeted windows (Fig 3 to 6 text not read in full); partial
+25	19515974	PMC2704469	2	3	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+26	24948802	PMC4147624	2	3	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+27	34642237	PMC8515201	2	3	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+28	35128409	PMC8729178	2	3	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+29	36161652	PMC10092096	2	3	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+30	41018689	PMC12462425	2	3	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+31	26120275	PMC4480446	1	6	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+32	38064562	PMC10708182	1	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+33	42615842	PMC13526221	1	4	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
+34	34583957	PMC8580153	1	3	not attempted (route stopped at order 2)	not attempted (stop rule)	not attempted (stop rule)	NOT ATTEMPTED	
