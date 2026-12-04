@@ -1,0 +1,55 @@
+shared 11 per_allele 8 qual/run 12
+one allele 19 | three alleles 35 | stage-2 (two alleles) 27
+k=3: stage1 57 + stage2 81 = 138
+k=4: stage1 76 + stage2 108 = 184
+k=5: stage1 95 + stage2 135 = 230
+qualification 4 runs: 48
+rows per allele: 4 ratios x (Q1a,Q1b,Q2,Q3WW1,Q3SDR) = 20 ; with one Q3 domain = 16
+
+Table 1 (largest SD, median case, true ratio 1):
+ k 3 0.132
+ k 4 0.19
+ k 5 0.234
+ k 6 0.271
+ k 8 0.333
+ M=0.67,k=3: 0.238
+
+Table 2 (one row; true ratio 1.00 / 0.95 / 0.90):
+ k=3 sd=0.08: 0.902 / 0.758 / 0.515
+ k=3 sd=0.1: 0.782 / 0.612 / 0.393
+ k=4 sd=0.1: 0.950 / 0.826 / 0.565
+ k=6 sd=0.15: 0.928 / 0.776 / 0.506
+
+Table 2b (product of 20 one-row reaches at true ratio 1.00):
+ sd=0.06: k3=0.70, k4=1.00, k5=1.00, k6=1.00, k7=1.00, k8=1.00 -> smallest k>=0.80: 4
+ sd=0.08: k3=0.13, k4=0.85, k5=0.99, k6=1.00, k7=1.00, k8=1.00 -> smallest k>=0.80: 4
+ sd=0.1: k3=0.01, k4=0.36, k5=0.83, k6=0.97, k7=0.99, k8=1.00 -> smallest k>=0.80: 5
+ sd=0.12: k3=0.00, k4=0.06, k5=0.41, k6=0.76, k7=0.92, k8=0.98 -> smallest k>=0.80: 7
+ sd=0.15: k3=0.00, k4=0.00, k5=0.05, k6=0.22, k7=0.48, k8=0.71 -> smallest k>=0.80: None
+ same with 16 rows (one Q3 domain):
+  sd=0.06: k3=0.75, k4=1.00, k5=1.00, k6=1.00, k7=1.00, k8=1.00 -> 4
+  sd=0.08: k3=0.19, k4=0.88, k5=0.99, k6=1.00, k7=1.00, k8=1.00 -> 4
+  sd=0.1: k3=0.02, k4=0.44, k5=0.86, k6=0.97, k7=1.00, k8=1.00 -> 5
+  sd=0.12: k3=0.00, k4=0.11, k5=0.49, k6=0.80, k7=0.94, k8=0.98 -> 6
+  sd=0.15: k3=0.00, k4=0.01, k5=0.08, k6=0.30, k7=0.56, k8=0.76 -> None
+
+Table 4 (planning SD factor, upper 80% limit of SD from kq runs):
+ kq=3: 2.117
+ kq=4: 1.728
+ kq=6: 1.461
+ example: 0.07*1.728 = 0.121 ; 0.05*1.728 = 0.086
+
+Worked examples of Section 8 (Table 4 line), smallest k with 20-row product >= 0.80:
+ measured 0.07 -> planning 0.121: k3=0.00, k4=0.06, k5=0.39, k6=0.74, k7=0.91, k8=0.97 -> k = 7
+ measured 0.05 -> planning 0.086: k3=0.06, k4=0.71, k5=0.97, k6=1.00, k7=1.00, k8=1.00 -> k = 5
+
+Extra 1: whole-allele reach if the Q4 rows are included (O1 needs Q4 EQUIVALENT).
+ D1, D2, U x (Q1a, Q1b, Q2, Q3 WW1, Q3 SDR) = 15 more rows; 20 + 15 = 35 rows (independence assumed as in Table 2b)
+ sd=0.08: k3=0.03, k4=0.75, k5=0.98, k6=1.00, k7=1.00, k8=1.00 -> smallest k>=0.80: 5
+ sd=0.1: k3=0.00, k4=0.17, k5=0.72, k6=0.95, k7=0.99, k8=1.00 -> smallest k>=0.80: 6
+ sd=0.12: k3=0.00, k4=0.01, k5=0.21, k6=0.62, k7=0.87, k8=0.96 -> smallest k>=0.80: 7
+
+Extra 2: overlap of the 'within a factor 1.5' bins (variant:WT as a number)
+ 1:8 [0.083, 0.188] vs 1:2 [0.333, 0.750]: no overlap
+ 1:2 [0.333, 0.750] vs 1:1 [0.667, 1.500]: OVERLAP [0.667, 0.750]
+ 1:1 [0.667, 1.500] vs 3:1 [2.000, 4.500]: no overlap
