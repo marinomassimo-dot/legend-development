@@ -379,6 +379,7 @@ RECALL_PROMPT = ("Proactive Strategic Advisor pilot, hourly mechanical check. Ru
                  "First inspect the independent meeting field: when actionable, apply cross-session transport section 13 (MEETING) and run `strategic_advisor.py meeting --campaign {campaign} --open` or resume its existing record. The ordinary verdict NONE does not cancel a due meeting. Use the hosting session, existing messages and current sources; no extra evaluation or cron is required. "
                   "Apply cross-session transport section 12, Laboratory ownership: the ADV host is accountable for programme performance and chooses the next useful question at deliveries and closures; the analyst is a consultant, not permission to act. "
                   "For EMPATHY use the tick's current operator_guidance, not a remembered instruction: choose the relevant situation, its rationale and scope; read the linked original when needed. "
+                 "Read research_continuity before treating a quiet verdict as a status update. RESUME_WORK or CHOOSE_WORK is a host action in this recall, even with no new event. Apply the Engine rule in roles/advisor.md, choose or recover one useful authorised step and check take-in-charge. A due MEETING can inform the direction; do not defer work already selectable. "
                  "Apply the PERMANENT operator instruction of 2026-11-18 (roadmap_current.md, section 12 \"Autonomous scientific leadership and urgency\"): the operator is a boost, not a dependency; at each consumed delivery run the candidate-to-candidate loop (result, alternative, comparison, deepening, consumers, next choice) and say what \"more promising\" means; a general wait needs an updated evaluation and its ending condition. "
                  "If the verdict is NONE, DEFERRED, RUNNING, PAUSED, RESOURCES or DISABLED/EXPIRED/BUDGET, stay quiet unless something actionable changed; these mechanical verdicts do not establish that all useful work is exhausted: a blocked path is not a blocked portfolio, and an EVALUATE left unrun needs its excluded paths and a resume condition. If EVALUATE, apply the current legend-strategic-advisor skill: reconcile current originals, choose and register a host decision with `strategic_advisor.py assign --campaign {campaign} --text-file <FILE>` when no further consultation is useful, or start `strategic_advisor.py evaluate --campaign {campaign}` "
                  "in the background (run_in_background) for a separate perspective. Read drafted assignments with `status`, check each recipient is listed live by `claude agents --json`, "
@@ -1850,6 +1851,8 @@ def tick(campaign: Path) -> dict[str, Any]:
         elif outcome.get("stated") and outcome.get("outcome") in ("continue", "switch", "assign", "queue") and obs["queue"]["exhausted"] and hours is not None and hours >= float(cont.get("min_hours_between", 4)):
             verdict, why = "EVALUATE", "the previous choice leaves no executable work: choose what is next from the standing portfolio"
     recall = recall_status(state, now)
+    if cont and (armed_tag := (state.get("recall") or {}).get("tag")) and f"[text {armed_tag}]" not in recall_prompt(campaign):
+        recall.update(renew_due=True, note="the recorded recall text changed: compare CronList and renew the one marked recall with the current text")
     if verdict in ("NONE", "DEFERRED") and cont and recall["renew_due"]:
         why += f"; RECALL RENEWAL DUE: {recall['note']}"
     ref = obs.get("main_ref") or {"ref": "main", "sha": "", "state": "NO_REMOTE", "note": "no reference was observed", "fetch": {}, "fetch_age_min": None, "local_main": {}, "checkout": {}}
@@ -1863,11 +1866,25 @@ def tick(campaign: Path) -> dict[str, Any]:
     if behind:
         why += "; " + behind
     activity = session_activity(now, recipients=_budget(campaign).get("recipients"))
-    named = idle_without_blocker((activity.get("recipients") or {}), obs["waits"]) if activity.get("available") else []
+    recipients = activity.get("recipients") or {}
+    named = idle_without_blocker(recipients, obs["waits"]) if activity.get("available") else []
     if not activity.get("available"):
         why += "; ACTIVITY UNAVAILABLE: the runtime's session listing could not be read (claude not found or `claude agents --json` failed), so the idle rule cannot be applied from this tick"
     if named:
         why += "; IDLE WITHOUT A BLOCKER THAT NAMES IT: " + "; ".join(named)         # facts about the recipients, not a verdict on useful work
+    research_continuity = ""
+    roles = recipients.get("roles") or {}
+    if (cont and verdict in ("NONE", "DEFERRED") and activity.get("available") and roles
+            and all(row.get("state") in ("UNRESOLVED", "AMBIGUOUS")
+                    or (row.get("state") == "RESOLVED" and row.get("status") == "idle") for row in roles.values())):
+        if obs["queue"]["exhausted"]:
+            research_continuity = ("CHOOSE_WORK: no assignment recipient is verified working. Compare the current line with an independent roadmap or portfolio "
+                                   "alternative, then assign one worthwhile executable step in this recall. Local waits stay local. If routing fails, record the scoped "
+                                   "next action in the portfolio and recover the recipient through the existing route.")
+        else:
+            research_continuity = ("RESUME_WORK: written work is executable but no assignment recipient is verified working. Reconcile ownership and take-in-charge "
+                                   "in this recall. If the step is actually blocked, choose an independent next step from the roadmap.")
+        why += "; " + research_continuity
     due = due_waits(obs["waits"], now)
     if due:
         why += "; WAIT NAMES A TIME THAT HAS PASSED: " + "; ".join(due[:4])
@@ -1908,7 +1925,9 @@ def tick(campaign: Path) -> dict[str, Any]:
         alignment = meeting_status(campaign)
     except (OSError, ValueError, TypeError, KeyError) as exc:
         alignment = {"state": "ERROR", "actionable": False, "why": str(exc)}
-    return {"verdict": verdict, "why": why, "mode": "continuous" if cont else "pilot", "presidio": presidio_state(verdict, why, bool(cont), outcome, obs["queue"]["exhausted"], streak, unacc_wait),
+    return {"verdict": verdict, "why": why, "mode": "continuous" if cont else "pilot",
+            "research_continuity": research_continuity,
+            "presidio": research_continuity or presidio_state(verdict, why, bool(cont), outcome, obs["queue"]["exhausted"], streak, unacc_wait),
             "meeting": alignment,
             "operator_guidance": mc.operator_guidance(ROOT),
             "last_outcome": {k: outcome.get(k) for k in ("outcome", "reason", "excluded", "resume_when", "stated", "evaluation") if outcome.get(k) not in (None, "")},

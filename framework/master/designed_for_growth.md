@@ -14,6 +14,13 @@
 > day. Batches follow batches, exports are periodic and in principle endless, and the model is
 > corrected as it grows — correction is not an exception, it is the product.
 
+**Research never ends (operator, 2026-12-04).** An exhausted line frees effort for a better
+question. The ambition for WWOX is a cure that reaches every affected child, supported by
+published evidence of benefit across the relevant disease and patient groups. Established
+benefit then opens work on development across ages, comorbidities and quality of life. Apply
+this within the current mandate, resources and evidence. The ADV host applies it at every
+[recall or work closure](../../roles/advisor.md#the-hosts-charter-operator-confirmation-2026-11-19).
+
 **Calibrate before designing.** At the time this principle was written: ~15 complete reads, 39
 canonical claims, 49 integrated papers, 356 corpus placeholders. One PubMed query on one gene
 returns 706 records. The intended trajectory is **hundreds of thousands of full texts and

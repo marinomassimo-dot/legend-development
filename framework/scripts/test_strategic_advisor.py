@@ -1644,6 +1644,43 @@ class ValueContinuity(Continuous):
         for part in ("every open question waits on a recipient's reading", "a Harness refactor", "record:ORCH-W=COMPLETE"):
             self.assertIn(part, quiet["presidio"])                          # the excluded alternatives, the reason and the resume condition are on the one line the recall reads
 
+    def test_scoped_wait_does_not_idle_a_continuous_lab(self) -> None:
+        self.started(); self.complete("ORCH-A")
+        self.write_waiting("ORCH-W", "Science is waiting for an operator decision", other_step="DONE")
+        self.at("2026-11-13T12:00:00Z")
+        self.assertEqual(sa.tick(self.campaign)["verdict"], "EVALUATE")
+        self.evaluate_with(self.WAIT % "record:ORCH-W=COMPLETE")
+        attempts_before_recall = sa._attempts(self.campaign)
+        self.at("2026-11-13T20:00:00Z")
+        roles = {"Science": {"name": "SCI", "state": "RESOLVED", "status": "idle", "idle_min": 180},
+                 "Orchestrator": {"name": "IT", "state": "UNRESOLVED"}}
+        activity = {"available": True, "recipients": {"roles": roles}}
+        with patch.object(sa, "session_activity", return_value=activity):
+            quiet = sa.tick(self.campaign)
+            self.assertEqual(quiet["verdict"], "NONE")
+            self.assertTrue(quiet["queue"]["exhausted"])
+            self.assertTrue(quiet["research_continuity"].startswith("CHOOSE_WORK:"))
+            self.assertEqual(quiet["presidio"], quiet["research_continuity"])
+            self.assertTrue(quiet["waiting_on"])
+            self.assertEqual(sa._attempts(self.campaign), attempts_before_recall)
+
+            roles["Science"]["status"] = "working"
+            self.assertEqual(sa.tick(self.campaign)["research_continuity"], "")
+            roles["Science"]["status"] = "idle"
+            (self.campaign / "DISABLED").touch()
+            self.assertEqual(sa.tick(self.campaign)["research_continuity"], "")
+
+    def test_quiet_recall_recovers_existing_executable_work_before_choosing_more(self) -> None:
+        self.started()
+        self.at("2026-11-13T12:00:00Z")
+        activity = {"available": True, "recipients": {"roles": {
+            "Science": {"name": "SCI", "state": "RESOLVED", "status": "idle", "idle_min": 60}}}}
+        with patch.object(sa, "session_activity", return_value=activity):
+            quiet = sa.tick(self.campaign)
+        self.assertEqual(quiet["verdict"], "NONE")
+        self.assertFalse(quiet["queue"]["exhausted"])
+        self.assertTrue(quiet["research_continuity"].startswith("RESUME_WORK:"))
+
     def test_a_met_resume_condition_a_passed_time_or_a_new_result_reconsiders_the_choice(self) -> None:
         self.started(); self.complete("ORCH-A")
         self.write_waiting("ORCH-W", "battery run 77 in progress", other_step="DONE")
@@ -2183,6 +2220,7 @@ class ValueContinuity(Continuous):
         self.assertIn("an EVALUATE left unrun needs its excluded paths and a resume condition", text)
         self.assertIn("the operator is a boost, not a dependency", text)                                    # ADV-049: the 2026-11-18 permanent instruction reaches the hourly recall
         self.assertEqual(text.count(sa.RECALL_MARK), 1)
+        self.assertIn("Read research_continuity", text)
         tag = re.search(r"\[text ([0-9a-f]{8})\]", text)
         self.assertTrue(tag and text.index(tag.group(0)) < 120, "the digest tag must sit where CronList shows the prompt")
         self.assertEqual(tag.group(1), sa.recall_digest(text.replace(" " + tag.group(0), "", 1).replace(str(sa.ROOT), "<root>")))      # eight hex digits of the text without the tag, the path as a placeholder
@@ -2279,6 +2317,16 @@ class ObservedRef(ProactiveFixture):
         self.at("2026-11-15T11:00:00Z")
         two = sa.tick(self.campaign)
         self.assertEqual((two["recall"]["job_id"], two["recall"]["renew_due"]), ("069fe752", False))
+        state = sa._load_state(self.campaign)
+        recorded_tag = state["recall"]["tag"]
+        state["recall"]["tag"] = "00000000"
+        sa._save_state(self.campaign, state)
+        changed = sa.tick(self.campaign)
+        self.assertTrue(changed["recall"]["renew_due"])
+        self.assertIn("recorded recall text changed", changed["recall"]["note"])
+        state = sa._load_state(self.campaign)
+        state["recall"]["tag"] = recorded_tag
+        sa._save_state(self.campaign, state)
         self.at("2026-11-18T12:00:00Z")
         due = sa.tick(self.campaign)
         self.assertTrue(due["recall"]["renew_due"])
