@@ -1,0 +1,28 @@
+PASS F1 v3.3 source unchanged (sha-256)
+PASS F2 ADV-459 package index copy unchanged (sha-256)
+PASS F3 ADV-459 annex file unchanged (sha-256)
+PASS A1 same number of lines v3.3 / v3.4
+PASS A2 changed lines v3.3 -> v3.4 = [1, 5, 7, 18] (expected [1, 5, 7, 18])
+     numbers added by v3.4: {'3.4': 1, '1': 1, '64': 1, '17': 2, '25': 1}; removed: {'3.3': 1, '4': 1}
+     labels added by v3.4: {'D1': 1, 'D17': 1, 'D25': 1, 'P17': 1}; removed: {}
+PASS A3 numbers: added 3.4 (title), 64 (row 6), 1/17/25 (digits of D1, D17, D25) and one more 17 (the second 'P17' of question 3); removed 3.3 (title) and one 4 (the duplicate)
+PASS A4 labels: added D1, D17, D25 (order-sheet gloss) and one P17 (second mention in question 3); nothing removed
+PASS B1 no negative count while applying the mappings
+PASS B2 numbers: source - removed + added + annex == final copy
+PASS B3 labels: source - removed + added + annex == final copy
+PASS B4 the final copy ends with the annex, byte for byte
+PASS C1 same number of lines final / ADV-459 copy
+PASS C2 lines differing from the ADV-459 v3.3 package copy = [1, 5, 7, 18] (expected [1, 5, 7, 18]: title, row 6, the order-sheet gloss sentence, question 3)
+PASS C3 annex identical to the ADV-459 annex (keys unchanged: 40 codes, PQ1-PQ8)
+PASS C4 40 code rows in the annex (expected 40)
+PASS C5 PQ3 row of the annex unchanged: '| PQ3 | question 3 above | L9 |'
+PASS D1 question 3 found
+PASS D2 no 'undissected' and no 'stores' in question 3
+PASS D3 question 3 names 'hippocampus, cerebellum, rest' as the pup brief's words
+PASS D4 question 3 keeps P17, P15, P20, P30 and 'two days'
+PASS D5 question 3 says the cortex block goes to the pup brief's own aliquots
+PASS D6 question 3 asks which of the five regions, not 'can the remainder be dissected'
+PASS D7 the duplicate '(4) (4)' is gone
+PASS E1 residual internal ids in the final copy: []
+PASS E2 no mg, mg/kg, mM, uM, nM, ug token in the final copy
+RESULT PASS
