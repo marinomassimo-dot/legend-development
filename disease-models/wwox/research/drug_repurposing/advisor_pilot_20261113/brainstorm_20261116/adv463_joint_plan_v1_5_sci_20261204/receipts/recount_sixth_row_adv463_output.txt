@@ -1,0 +1,58 @@
+t quantiles (own bisection, 0.95 one-sided): {3: 2.9202, 4: 2.3535, 5: 2.1318, 6: 2.015, 7: 1.9432, 8: 1.8946}
+
+CHECK 1 - brief Table 1 (median-case SD limit), printed 0.132 / 0.190 / 0.234 / 0.271 / 0.304 / 0.333:
+   {3: 0.132, 4: 0.19, 5: 0.234, 6: 0.271, 7: 0.304, 8: 0.333}
+  with M = 0.67, k = 3, printed 0.238: 0.238
+
+CHECK 2 - brief Table 2 (one-row reach at true ratio 1.00 / 0.95 / 0.90):
+   k=3 SD=0.08: own 0.902 / 0.758 / 0.515   printed 0.902 / 0.758 / 0.515
+   k=3 SD=0.1: own 0.782 / 0.612 / 0.393   printed 0.782 / 0.612 / 0.393
+   k=4 SD=0.1: own 0.950 / 0.826 / 0.565   printed 0.950 / 0.826 / 0.565
+   k=6 SD=0.15: own 0.928 / 0.776 / 0.506   printed 0.928 / 0.776 / 0.506
+
+CHECK 3 - brief Table 3 whole-allele product, true ratio 1.00 (printed cells in brackets):
+   rows=35 k=3 SD=0.06: own 0.539  [printed 0.54]  diff 0.001
+   rows=35 k=4 SD=0.08: own 0.750  [printed 0.75]  diff 0.000
+   rows=35 k=5 SD=0.1: own 0.721  [printed 0.72]  diff 0.001
+   rows=35 k=6 SD=0.12: own 0.619  [printed 0.62]  diff 0.001
+   rows=35 k=7 SD=0.12: own 0.866  [printed 0.87]  diff 0.004
+   rows=35 k=8 SD=0.15: own 0.546  [printed 0.55]  diff 0.004
+   largest difference 0.004  (prediction 3: within 0.01) -> HELD
+
+Table 4 examples (planning SD 0.121 and 0.086), printed: k=6 0.60, k=7 0.85; k=4 0.55, k=5 0.95:
+   0.121: {6: 0.595, 7: 0.853}  0.086: {4: 0.566, 5: 0.949}
+
+SMALLEST k with product >= 0.80, grid 3 to 8 (35 / 28 / 21 rows); '>8' when none:
+   SD 0.06: 35 rows 4, 28 rows 4, 21 rows 4   (k=3 product 35 rows 0.54, 20-row basis 0.70)
+   SD 0.08: 35 rows 5, 28 rows 5, 21 rows 4   (k=3 product 35 rows 0.03, 20-row basis 0.13)
+   SD 0.1: 35 rows 6, 28 rows 6, 21 rows 5   (k=3 product 35 rows 0.00, 20-row basis 0.01)
+   SD 0.12: 35 rows 7, 28 rows 7, 21 rows 7   (k=3 product 35 rows 0.00, 20-row basis 0.00)
+   SD 0.15: 35 rows >8, 28 rows >8, 21 rows >8   (k=3 product 35 rows 0.00, 20-row basis 0.00)
+   brief printed: 0.06: 4/4/4; 0.08: 5/5/4; 0.10: 6/6/5; 0.12: 7/7/7; 0.15: >8/>8/>8
+
+v1.1 basis (20 rows) smallest k, to show what the v1.4 sixth row carried:
+   SD 0.06: 20 rows 4   product at k=3 0.70
+   SD 0.08: 20 rows 4   product at k=3 0.13
+   SD 0.1: 20 rows 5   product at k=3 0.01
+   SD 0.12: 20 rows 7   product at k=3 0.00
+   SD 0.15: 20 rows >8   product at k=3 0.00
+
+CONDITION COUNTS (per run: stage 1 P47T 19; stage 2 G372R + Q230P 27; qualification 12 per run with one candidate
+control, 13 or 14 with two or three, 4 runs; T4 block 8 per run in stage 2; A1 step A 4, step B 6, full 16, own stage 27 per run)
+k | after qual | in all (qual 48 / 56) | runs | wells at 2 per cond (in all, qual 48 / 56) | +T4 | +A1 step A | +A1 full | +A1 own | +both(T4+full)
+3 | 138 | 186 / 194 | 10 | 372 / 388 | +24 | +12 | +48 | +81 | +72
+4 | 184 | 232 / 240 | 12 | 464 / 480 | +32 | +16 | +64 | +108 | +96
+5 | 230 | 278 / 286 | 14 | 556 / 572 | +40 | +20 | +80 | +135 | +120
+6 | 276 | 324 / 332 | 16 | 648 / 664 | +48 | +24 | +96 | +162 | +144
+7 | 322 | 370 / 378 | 18 | 740 / 756 | +56 | +28 | +112 | +189 | +168
+8 | 368 | 416 / 424 | 20 | 832 / 848 | +64 | +32 | +128 | +216 | +192
+A1 own stage: independent runs 4 + 3 stages x k: {3: 13, 5: 19}
+A1 full arm in stage 2, after qualification, k=3 / k=5: (186, 310)
+A1 full arm, in all with 48 of qualification, k=3 / k=5: (234, 358)
+A1 own stage, after qualification, k=3 / k=5: (219, 365)
+T4 block constructs +2; A1 +4; both +6.
+
+OPERATOR PAGE v3.1 choice 4 and 5 arithmetic (pup Stage 1: 76 animals, 40 knockouts at n = 8; only A1 and A2 scale):
+   n=8: animals 76, knockouts 40, litters X1/X2/X3 [23, 46, 31]
+   n=22: animals 132, knockouts 68, litters X1/X2/X3 [39, 78, 52]
+   n=24: animals 140, knockouts 72, litters X1/X2/X3 [42, 83, 55]

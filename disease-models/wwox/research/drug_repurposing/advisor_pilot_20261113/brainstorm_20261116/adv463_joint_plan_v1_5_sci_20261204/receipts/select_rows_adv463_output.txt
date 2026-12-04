@@ -1,0 +1,7 @@
+SC14 ['L9', 'PQ3', 'archive', 'lysate', 'right-hemisphere', 'undissected']
+SC18 ['lysate']
+SC21 ['INT:']
+SC22 ['INT:']
+SC23 ['lysate']
+SC24 ['INT:']
+selected: ['SC14', 'SC18', 'SC21', 'SC22', 'SC23', 'SC24']
