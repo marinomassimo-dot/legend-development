@@ -1,0 +1,37 @@
+# run 2026-12-04T15:39Z corpus=PubMed via NCBI esearch (default relevance sort), retmax=40
+# Q1 count=0 query=slice[tiab] AND (NBQX[tiab] OR CNQX[tiab] OR GYKI[tiab]) AND (neocortex[tiab] OR neocortical[tiab] OR cortical[tiab]) AND (postnatal[tiab] OR neonatal[tiab] OR immature[tiab] OR juvenile[tiab] OR developing[tiab]) AND 2018:2026[dp]
+# Q2 count=0 query=slices[tiab] AND (NBQX[tiab] OR CNQX[tiab] OR GYKI[tiab]) AND (neocortex[tiab] OR neocortical[tiab] OR cortical[tiab]) AND (postnatal[tiab] OR neonatal[tiab] OR immature[tiab] OR juvenile[tiab] OR developing[tiab]) AND 2018:2026[dp]
+# Q3 count=0 query=(slice[tiab] OR slices[tiab]) AND (epileptiform[tiab] OR bursts[tiab] OR bursting[tiab] OR seizure-like[tiab]) AND (NBQX[tiab] OR CNQX[tiab] OR AMPA[tiab]) AND (knockout[tiab] OR mutant[tiab] OR Cre[tiab] OR deletion[tiab]) AND (cortex[tiab] OR neocortex[tiab] OR cortical[tiab]) AND 2018:2026[dp]
+# Q4 count=11 query=(slice[tiab] OR slices[tiab]) AND (NBQX[tiab] OR CNQX[tiab] OR GYKI[tiab] OR perampanel[tiab]) AND (mice[tiab] OR mouse[tiab] OR rat[tiab] OR rats[tiab]) AND (cortex[tiab] OR neocortex[tiab] OR cortical[tiab]) AND 2018:2026[dp]
+4	41646256	2025	Front Cell Neurosci	Frank R	Farkas E	Glutamate load fosters spreading depolarization under osmotic stress in brain slices.
+4	37553625	2023	J Headache Pain	Vitale M	Pietrobon D	Mechanisms of initiation of cortical spreading depression.
+4	37428632	2023	Cell Rep	Yoon S	Penzes P	Early developmental deletion of forebrain Ank2 causes seizure-related phenotypes by reshaping the synaptic proteome.
+4	36515167	2023	J Physiol	Kida H	Mitsushima D	Motor training promotes both synaptic and intrinsic plasticity of layer V pyramidal neurons in the primary motor cortex.
+4	35131296	2022	Neuropharmacology	Ye L	Chou D	Prelimbic cortex miR-34a contributes to (2R,6R)-hydroxynorketamine-mediated antidepressant-relevant actions.
+4	35103859	2022	Brain Struct Funct	Domínguez-Sala E	Geijo-Barrientos E	Properties of the epileptiform activity in the cingulate cortex of a mouse model of LIS1 dysfunction.
+4	33516817	2021	Brain Res	Voss LJ	Garcia V	Electrophysiological field potential identification of an intact GABAergic system in mouse cortical slices.
+4	31734290	2020	Neurosci Lett	Mayer J	Lange F	Perampanel attenuates epileptiform phenotype in C6 glioma.
+4	30769291	2019	Chemosphere	Diamandakis D	Lazarewicz JW	Tetrabromobisphenol A-induced depolarization of rat cerebellar granule cells: ex vivo and in vitro studies.
+4	30018551	2018	Front Pharmacol	Vinokurova D	Valeeva G	Pharmacodynamics of the Glutamate Receptor Antagonists in the Rat Barrel Cortex.
+4	29848697	2018	Anticancer Res	Radin DP	Lippa A	Ampakines Attenuate Staurosporine-induced Cell Death in Primary Cortical Neurons: Implications in the 'Chemo-Brain' Phenomenon.
+# Q5 count=0 query=(slice[tiab] OR slices[tiab]) AND ("postnatal day 14"[tiab] OR P14[tiab] OR P15[tiab] OR P16[tiab] OR "P13"[tiab] OR P17[tiab]) AND (cortex[tiab] OR neocortex[tiab] OR cortical[tiab]) AND (AMPA[tiab] OR NBQX[tiab] OR CNQX[tiab]) AND 2018:2026[dp]
+# Q6 count=0 query=(slice[tiab] OR slices[tiab]) AND ("AMPA receptor"[tiab] OR AMPAR[tiab]) AND (epilepsy[tiab] OR epileptic[tiab] OR seizure[tiab] OR seizures[tiab]) AND (neonatal[tiab] OR postnatal[tiab] OR immature[tiab] OR developing[tiab] OR juvenile[tiab]) AND (cortex[tiab] OR neocortex[tiab] OR cortical[tiab]) AND 2018:2026[dp]
+# Q7 count=18 query=(slice[tiab] OR slices[tiab]) AND ("developmental and epileptic encephalopathy"[tiab] OR "epileptic encephalopathy"[tiab] OR "neurodevelopmental disorder"[tiab]) AND (cortex[tiab] OR neocortex[tiab] OR cortical[tiab]) AND ("patch-clamp"[tiab] OR "whole-cell"[tiab] OR electrophysiology[tiab]) AND (mice[tiab] OR mouse[tiab]) AND 2018:2026[dp]
+7	41705663	2026	Elife	Wengert ER	Goldberg EM	Impaired excitability of fast-spiking neurons in a novel mouse model of KCNC1 epileptic encephalopathy.
+7	41640626	2026	Biol Psychiatry Glob Open Sci	Howard MA	Brumback AC	Behavioral and Prefrontal Circuit Deficits in a Newly Developed Setbp1 Haploinsufficiency Mouse Model.
+7	41491494	2026	Mol Autism	Liiwand M	Ryazantseva M	Loss of the Mecp2 gene in parvalbumin interneurons leads to an inhibitory deficit in the amygdala and affects its functional connectivity.
+7	41260308	2025	Neurobiol Dis	Kshetri R	Richardson BD	Shank3 establishes AMPA receptor subunit composition at cerebellar mossy fiber-granule cell synapses and is associated with altered regional microglial morphology.
+7	40908583	2026	Exp Physiol	Ordemann GJ	Brumback AC	Fmr1 knockout disrupts multiple intrinsic properties via reduced HCN channel activity in mediodorsal thalamocortical neurons.
+7	40766466	2025	bioRxiv	Kshetri R	Richardson BD	Shank3 establishes AMPA receptor subunit composition at cerebellar mossy fiber-granule cell synapses and shapes regional microglia activation.
+7	40622667	2025	Epilepsia	Zhu L	Mattis J	Medial septum parvalbumin-expressing inhibitory neurons are impaired in a mouse model of Dravet syndrome.
+7	40482731	2025	Neurobiol Dis	Denomme N	Isom LL	Neuromodulation of voltage-gated sodium channels by Gβ1γ2 subunits: Implications for GNB1-linked encephalopathy.
+7	39975001	2025	bioRxiv	Ordemann GJ	Brumback AC	Fmr1 KO causes delayed rebound spike timing in mediodorsal thalamocortical neurons through regulation of HCN channel activity.
+7	39733957	2025	Neurobiol Dis	Mao M	Maljevic S	Developmental dysfunction in a preclinical model of Kcnq2 developmental and epileptic encephalopathy.
+7	39554146	2024	bioRxiv	Zhu L	Mattis J	Medial septum parvalbumin-expressing inhibitory neurons are impaired in a mouse model of Dravet Syndrome.
+7	39386579	2024	bioRxiv	Wengert ER	Goldberg EM	Impaired excitability of fast-spiking neurons in a novel mouse model of KCNC1 epileptic encephalopathy.
+7	38443186	2024	J Neurosci	Liebergall SR	Goldberg EM	Ndnf Interneuron Excitability Is Spared in a Mouse Model of Dravet Syndrome.
+7	36054371	2022	Epilepsia	Gataullina S	Huberfeld G	GluN2C selective inhibition is a target to develop new antiepileptic compounds.
+7	35389519	2022	J Physiol	Biba-Maazou N	Aniksztejn L	Time-limited alterations in cortical activity of a knock-in mouse model of KCNQ2-related developmental and epileptic encephalopathy.
+7	34776868	2021	Front Cell Neurosci	Layer N	Wuttke TV	Dravet Variant SCN1A (A1783V) Impairs Interneuron Firing Predominantly by Altered Channel Activation.
+7	32527982	2020	J Neurosci	van Lier M	Levelt CN	Disruption of Critical Period Plasticity in a Mouse Model of Neurofibromatosis Type 1.
+7	30082419	2018	J Neurosci	Rotaru DC	Elgersma Y	Adult Ube3a Gene Reinstatement Restores the Electrophysiological Deficits of Prefrontal Cortex Layer 5 Neurons in a Mouse Model of Angelman Syndrome.

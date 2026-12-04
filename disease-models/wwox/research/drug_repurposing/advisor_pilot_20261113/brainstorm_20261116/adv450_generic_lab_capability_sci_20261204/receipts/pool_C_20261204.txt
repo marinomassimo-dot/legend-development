@@ -1,0 +1,164 @@
+# run 2026-12-04T15:44Z corpus=PubMed via NCBI esearch+esummary, retmax=150, default sort
+# Q1 count=42 retrieved=42 query=(iPSC[tiab] OR iPSCs[tiab] OR "induced pluripotent"[tiab] OR organoid[tiab] OR organoids[tiab]) AND ("patient-derived"[tiab] OR isogenic[tiab] OR CRISPR[tiab]) AND (missense[tiab] OR variants[tiab] OR variant[tiab] OR mutation[tiab]) AND ("epileptic encephalopathy"[tiab] OR epilepsy[tiab] OR epileptic[tiab]) AND ("patch-clamp"[tiab] OR "multi-electrode"[tiab] OR MEA[tiab] OR "calcium imaging"[tiab] OR electrophysiology[tiab] OR electrophysiological[tiab] OR "network activity"[tiab]) AND 2018:2026[dp]
+C	1	43090244	PMC13805773	2026	Micromachines (Basel)	Pigareva Y	Pimashkin A	Glioma-on-a-Chip: Microengineering Platforms for Unraveling Tumor-Induced Epileptogenesis and Personalized Neuro-Oncology.
+C	1	43031738	PMC13759366	2026	Front Cell Neurosci	Pickering C	Mazarakis ND	Astroglial dysfunction in models of CDKL5 deficiency disorder.
+C	1	43009472	PMC13752259	2026	Nat Commun	Uy JA	Singh KK	The sodium channel SCN2A regulates cortical excitatory and inhibitory neurogenesis.
+C	1	42984270		2026	Epilepsia	Sáez González M	Mikkers HMM	Human induced pluripotent stem cell-derived cortical neurons from monozygotic twins with the Gα(o1) (K278del) mutation reveal disease mechanisms relevant to GNAO1-related encephalopathy.
+C	1	42733558	PMC13571225	2026	Biol Psychiatry Glob Open Sci	Wilkinson G	Harwood AJ	CACNA1C Genetic Variants Differentially Affect Neuronal Networks Through Divergent Pathways.
+C	1	42474867		2026	Neuromolecular Med	Li X	Yue W	Sleep Duration and Epilepsy Risk: Mendelian Randomization and Functional Validation of CACNA1A rs2228130-Related Inhibitory Synaptic Dysfunction.
+C	1	42395457	PMC13320776	2026	bioRxiv	Nettles D	Berto S	Characterization of Electrophysiological and Transcriptomic Alterations in Patient-Derived Neurons from CHAMP1 Syndrome.
+C	1	42239050	PMC13228328	2026	bioRxiv	Panda S	Adney SK	Excitatory Dysfunction and Phenotypic Rescue in a Human Neuronal Model of SCN2A-Related Disorders.
+C	1	42085324	PMC13525597	2026	Epilepsia	Mattei C	Maljevic S	Disrupted inhibitory interneuron development in SCN1A Dravet syndrome revealed by patient-derived subpallial organoids.
+C	1	42056090	PMC13333874	2026	Nat Commun	Golinski SR	Smith RS	RNA targeting therapy for a prenatally enriched potassium channel associated with severe childhood epilepsy and premature death.
+C	1	41851324	PMC13133249	2026	Sci Rep	Zaboroski-Silva I	Shigunov P	Impact of the CYFIP2 R87C variant in a human neuronal model in vitro.
+C	1	41699918	PMC13634638	2026	Brain	Niu J	Colecraft HM	Tiered modelling of a CACNA1A D1634N mutation linked to ataxia, epilepsy and cognitive deficits.
+C	1	41576935	PMC12903092	2026	Stem Cell Reports	Hommersom MP	van Bokhoven H	Human neuronal networks on micro-electrode arrays as a tool to assess genotype-phenotype correlation in CACNA1A-related disorders.
+C	1	40930428	PMC12529510	2025	Neurobiol Dis	Glass MR	Sahin M	Excitatory cortical neurons from CDKL5 deficiency disorder patient-derived organoids show early hyperexcitability not identified in neurogenin2 induced neurons.
+C	1	40766585	PMC12324337	2025	bioRxiv	Simkin D	Kiskinis E	Machine Learning Resolves Functional Phenotypes and Therapeutic Responses in KCNQ2 Developmental Epileptic Encephalopathy iPSC Models.
+C	1	40540154	PMC12569333	2025	Neurosci Bull	Yang Y	Ding J	Human Cortical Organoids with a Novel SCN2A Variant Exhibit Hyperexcitability and Differential Responses to Anti-Seizure Compounds.
+C	1	40514452	PMC12165946	2025	Cell Mol Life Sci	Musante I	Scudieri P	CACNA1A loss-of-function affects neurogenesis in human iPSC-derived neural models.
+C	1	40418734	PMC13042307	2025	Brain	Lai D	Heinzen EL	SLC35A2 loss-of-function variants affect glycomic signatures, neuronal fate and network dynamics.
+C	1	40198980		2025	Comput Biol Med	Kim J	Kang HC	Precision medicine approach for in vitro modeling and computational screening of anti-epileptic drugs in pediatric epilepsy patients with SCN2A (R1629L) mutation.
+C	1	40181518		2025	Brain	Østergaard M	Sørensen JB	SNAP25 variant I67N: synaptic phenotypes, drug response and proteome changes in human neurons.
+C	1	39763953	PMC11703275	2024	bioRxiv	Lai D	Heinzen EL	SLC35A2 loss of function variants affect glycomic signatures, neuronal fate, and network dynamics.
+C	1	39605742	PMC11601297	2024	bioRxiv	Glass MR	Sahin M	Excitatory Cortical Neurons from CDKL5 Deficiency Disorder Patient-Derived Organoids Show Early Hyperexcitability Not Identified in Neurogenin2 Induced Neurons.
+C	1	39460936	PMC11969466	2025	Brain	Hommersom MP	van Bokhoven H	CACNA1A haploinsufficiency leads to reduced synaptic function and increased intrinsic excitability.
+C	1	38484778	PMC11102591	2024	Hum Mol Genet	Öttl M	Verhage M	Reduced synaptic depression in human neurons carrying homozygous disease-causing STXBP1 variant L446F.
+C	1	38260021	PMC10801733	2023	Front Neurosci	Ali G	Stanton LW	Characterization of a loss-of-function NSF attachment protein beta mutation in monozygotic triplets affected with epilepsy and autism using cortical neurons from proband-derived and CRISPR-corrected induced pluripotent stem cell lines.
+C	1	39637139		2024		Noebels JL	Parent JM	Functional Exploration of Epilepsy Genes in Patient-Derived Cells.
+C	1	38148154	PMC10883610	2024	J Neurosci	Mao M	Petrou S	Distinctive In Vitro Phenotypes in iPSC-Derived Neurons From Patients With Gain- and Loss-of-Function SCN2A Developmental and Epileptic Encephalopathy.
+C	1	37935051	PMC10994535	2024	Brain	Qu G	Goldberg EM	Targeted blockade of aberrant sodium current in a stem cell-derived neuron model of SCN3A encephalopathy.
+C	1	37605213	PMC10441704	2023	J Biomed Sci	Wu YT	Wei YH	Mitochondrial impairment and synaptic dysfunction are associated with neurological defects in iPSCs-derived cortical neurons of MERRF patients.
+C	1	37195288	PMC10321384	2023	Hum Mol Genet	Teunissen MWA	Nadif Kasri N	ANK2 loss-of-function variants are associated with epilepsy, and lead to impaired axon initial segment plasticity and hyperactive network activity in hiPSC-derived neuronal networks.
+C	1	37010102	PMC10281746	2023	Hum Mol Genet	Asadollahi R	Rauch A	Pathogenic SCN2A variants cause early-stage dysfunction in patient-derived neurons.
+C	1	36405918	PMC9669751	2022	Front Psychiatry	Buttermore ED	Gonzalez-Heydrich J	16p13.11 deletion variants associated with neuropsychiatric disorders cause morphological and synaptic changes in induced pluripotent stem cell-derived neurons.
+C	1	34823607	PMC8620942	2021	Stem Cell Res Ther	Casalia ML	Pitossi FJ	A familiar study on self-limited childhood epilepsy patients using hIPSC-derived neurons shows a bias towards immaturity at the morphological, electrophysiological and gene expression levels.
+C	1	34766239		2022	Mol Neurobiol	Zhao H	Li Z	Ameliorating Effect of Umbilical Cord Mesenchymal Stem Cells in a Human Induced Pluripotent Stem Cell Model of Dravet Syndrome.
+C	1	34716231	PMC8660047	2021	J Neurosci	Que Z	Yang Y	Hyperexcitability and Pharmacological Responsiveness of Cortical Neurons Derived from Human iPSCs Carrying Epilepsy-Associated Sodium Channel Nav1.2-L1342P Genetic Variant.
+C	1	34535765	PMC8873005	2021	Mol Psychiatry	Brant B	Stern S	IQSEC2 mutation associated with epilepsy, intellectual disability, and autism results in hyperexcitability of patient-derived neurons and deficient synaptic transmission.
+C	1	33141462	PMC7756336	2021	J Neurosci Res	Ahn LY	Miranda HC	An epilepsy-associated ACTL6B variant captures neuronal hyperexcitability in a human induced pluripotent stem cell model.
+C	1	33076974	PMC7574213	2020	Mol Autism	Alsaqati M	Harwood AJ	Pharmacological intervention to restore connectivity deficits of neuronal networks derived from ASD patient iPSC with a TSC2 mutation.
+C	1	32968789	PMC7780473	2020	Brain	Tidball AM	Parent JM	Variant-specific changes in persistent or resurgent sodium current in SCN8A-related epilepsy patient-derived neurons.
+C	1	32887745	PMC7548701	2020	J Neurosci	Llamosas N	Rumbaugh G	SYNGAP1 Controls the Maturation of Dendrites, Synaptic Function, and Network Activity in Developing Human Neurons.
+C	1	32320658		2020	Cell Rep	Klein Gunnewiek TM	Kozicz T	m.3243A > G-Induced Mitochondrial Dysfunction Impairs Human Neuronal Development and Reduces Neuronal Network Activity and Synchronicity.
+C	1	31786370		2020	Neurobiol Dis	Xie Y	O'Dowd DK	Comparisons of dual isogenic human iPSC pairs identify functional alterations directly caused by an epilepsy associated SCN1A mutation.
+# Q2 count=11 retrieved=11 query=WWOX[tiab] AND (iPSC[tiab] OR iPSCs[tiab] OR organoid[tiab] OR organoids[tiab] OR "induced pluripotent"[tiab] OR "neural stem"[tiab] OR "neural progenitor"[tiab]) AND 2018:2026[dp]
+C	2	43036373	PMC13769701	2026	Epilepsy Curr	Bedrosian TA	Bedrosian TA	A Window Into WOREE: WWOX, Organoids, and Epilepsy.
+C	2	42397075		2026	Brain	Steinberg DJ	Aqeilan RI	Disrupted WWOX-MYC interplay impairs neurogenesis in human brain organoids.
+C	2	42128308		2026	Neurobiol Dis	Obeid M	Aqeilan RI	WWOX in brain development and disease: Molecular mechanisms and therapeutic opportunities.
+C	2	34831305	PMC8623516	2021	Cells	Steinberg DJ	Aqeilan RI	WWOX-Related Neurodevelopmental Disorders: Models and Future Perspectives.
+C	2	34268881	PMC8350905	2021	EMBO Mol Med	Steinberg DJ	Aqeilan RI	Modeling genetic epileptic encephalopathies using brain organoids.
+C	2	34204789	PMC8231639	2021	Cancers (Basel)	Kałuzińska Ż	Płuciennik E	PLEK2, RRM2, GCSH: A Novel WWOX-Dependent Biomarker Triad of Glioblastoma at the Crossroads of Cytoskeleton Reorganization and Metabolism Alterations.
+C	2	33914858		2021	Brain	Repudi S	Aqeilan RI	Neuronal deletion of Wwox, associated with WOREE syndrome, causes epilepsy and myelin defects.
+C	2	32581702	PMC7300205	2020	Front Neurosci	Iacomino M	Salpietro V	Loss of Wwox Perturbs Neuronal Migration and Impairs Early Cortical Development.
+C	2	31543760	PMC6730490	2019	Front Cell Neurosci	Kośla K	Bednarek AK	The WWOX Gene Influences Cellular Pathways in the Neuronal Differentiation of Human Neural Progenitor Cells.
+C	2	30805310	PMC6378284	2019	Front Oncol	Chen YA	Chang NS	WW Domain-Containing Proteins YAP and TAZ in the Hippo Pathway as Key Regulators in Stemness Maintenance, Tissue Homeostasis, and Tumorigenesis.
+C	2	30290271	PMC7104842	2019	Neurobiol Dis	Hussain T	Aldaz CM	Wwox deletion leads to reduced GABA-ergic inhibitory interneuron numbers and activation of microglia and astrocytes in mouse hippocampus.
+# Q3 count=5 retrieved=5 query=WWOX[tiab] AND (HEK293[tiab] OR "HEK 293"[tiab] OR fibroblasts[tiab] OR "patient-derived"[tiab] OR lymphoblastoid[tiab] OR transfection[tiab] OR transfected[tiab]) AND (variant[tiab] OR variants[tiab] OR missense[tiab] OR mutation[tiab] OR mutations[tiab]) AND 2018:2026[dp]
+C	3	42397075		2026	Brain	Steinberg DJ	Aqeilan RI	Disrupted WWOX-MYC interplay impairs neurogenesis in human brain organoids.
+C	3	41677633	PMC12897155	2026	Cells	Su YH	Hsu LJ	WWOX Induction Promotes Bcl-X(L) and Mcl-1 Degradation Through a Lysosomal Pathway upon Stress Responses.
+C	3	37897534	PMC10613160	2023	Cell Mol Life Sci	Cheng HC	Hsu LJ	Loss of fragile WWOX gene leads to senescence escape and genome instability.
+C	3	34268881	PMC8350905	2021	EMBO Mol Med	Steinberg DJ	Aqeilan RI	Modeling genetic epileptic encephalopathies using brain organoids.
+C	3	29808465		2018	Neurogenetics	Johannsen J	Santer R	A novel missense variant in the SDR domain of the WWOX gene leads to complete loss of WWOX protein with early-onset epileptic encephalopathy and severe developmental delay.
+# Q4 count=101 retrieved=101 query=(iPSC[tiab] OR iPSCs[tiab] OR "induced pluripotent"[tiab] OR organoid[tiab] OR organoids[tiab] OR "human neurons"[tiab]) AND ("developmental and epileptic encephalopathy"[tiab] OR "epileptic encephalopathy"[tiab]) AND (variant[tiab] OR variants[tiab] OR mutation[tiab] OR "patient-derived"[tiab]) AND 2018:2026[dp]
+C	4	43095092	PMC13798158	2026	Front Pharmacol	Calamaio S	Rivolta I	Derivation and characterization of a patient-derived hiPSC line carrying the HCN2 p.G460D variant with neuronal and cardiac differentiation potential.
+C	4	43059702	PMC13778857	2026	bioRxiv	Chi W	Kiskinis E	Allele-agnostic KCNH1 suppression rescues gain-of-function developmental epileptic encephalopathy.
+C	4	43031738	PMC13759366	2026	Front Cell Neurosci	Pickering C	Mazarakis ND	Astroglial dysfunction in models of CDKL5 deficiency disorder.
+C	4	42898427	PMC13677832	2026	Front Genet	Liu WH	Meng H	Molecular characterization and pathogenicity stratification of YWHAG missense variants in developmental and epileptic encephalopathy.
+C	4	42868745		2026	Stem Cell Res	Yang Y	Liu J	Generation of a human induced pluripotent stem cell line, PKUHSCi001-A, from a patient with infantile epileptic spasms syndrome carrying a de novo PHF21A variant.
+C	4	42650175	PMC13512211	2026	Genes (Basel)	Delahanty AJ	Kang JQ	4-Phenylbutyrate Plus Wildtype GAT-1 Augmentation: A Dual Therapy to Rescue SLC6A1 Variant-Associated Developmental and Epileptic Encephalopathy.
+C	4	42612424	PMC13659736	2026	Stem Cell Res	Chen C	Buttermore ED	Development of a human iPSC and patient phenotyping resource for preclinical investigations of neurodevelopmental disorders.
+C	4	42603519		2026	Stem Cell Res	Stewart R	Allen NM	Generation of induced pluripotent stem cell lines from a patient withKCNQ2-developmental and epileptic encephalopathy pathogenic variant c.783A > C; p.Phe261Leu, and a sibling control.
+C	4	42530523	PMC13675769	2026	Epilepsia	Olivero-Acosta MI	Yang Y	Epilepsy-associated SCN2A-L1342P mutation drives network hyperexcitability and widespread transcriptomic changes in human cortical organoids.
+C	4	42521212	PMC13413088	2026	Ann Clin Transl Neurol	Saravanan A	Dang LT	Augmenting and Assaying Nav1.1 Protein Quantity for Dravet Syndrome Therapy.
+C	4	42516310	PMC13402893	2026	Hum Mutat	Su S	Zhang H	Novel ALG13 Variants and an Expanded Neurodevelopmental Spectrum: Genotype-Phenotype Correlations.
+C	4	42327277	PMC13277895	2026	bioRxiv	Delahanty AJ	Kang JQ	4 Phenylbutyrate Plus Gene augmentation: A Dual Therapy To Rescue of SLC6A1 Variant Associated Developmental And Epileptic Encephalopathy.
+C	4	42249507		2026	Brain	Dirkx N	Weckhuysen S	Kv7.2 loss-of-function causes early hyperexcitability and network remodelling.
+C	4	42085324	PMC13525597	2026	Epilepsia	Mattei C	Maljevic S	Disrupted inhibitory interneuron development in SCN1A Dravet syndrome revealed by patient-derived subpallial organoids.
+C	4	42051158	PMC13126102	2026	J Neurochem	Martins M	Guimarães MZP	Urine-Derived iPSC Neurospheres Uncover Proteomic Correlates of Clinical Severity in Dravet Syndrome.
+C	4	42012897	PMC13221227	2026	J Clin Invest	Mencacci NE	Krainc D	Pathogenic variants in BORCS5 cause a spectrum of neurodevelopmental and neurodegenerative disorders with lysosomal dysfunction.
+C	4	41887224	PMC13087471	2026	Am J Hum Genet	De Pace R	Vanderver A	BLOC1S1 variants cause lysosomal and autophagic defects resulting in a hypomyelinating leukodystrophy with epileptic encephalopathy.
+C	4	41851324	PMC13133249	2026	Sci Rep	Zaboroski-Silva I	Shigunov P	Impact of the CYFIP2 R87C variant in a human neuronal model in vitro.
+C	4	41574838	PMC12910655	2026	J Med Chem	Kim DG	Ahn JH	Development of Novel Small-Molecule Targeting SCN1A-Associated Severe Myoclonic Epilepsy of Infancy.
+C	4	41535455	PMC12881492	2026	Sci Rep	Sato E	Saitoh S	Brain organoid models of SZT2-related disease reveal an overproduction of outer radial glial cells through mTORC1 activation.
+C	4	41370402		2025	Sci Transl Med	Kurganov E	Pan JQ	Characterization of the functional and clinical impacts of CACNA1A missense variants found in neurodevelopmental disorders.
+C	4	41323276	PMC12661309	2025	iScience	Turpin-Moreno I	Acosta S	Variability vs. phenotype: Multimodal analysis of Dravet syndrome brain organoids powered by deep learning.
+C	4	41294808	PMC12651897	2025	Cells	Volovikov EA	Lagarkova MA	The GNAO1-B Splice Variant Is the Predominant Isoform in Human Astrocytes and Localizes to Retraction Fibers and Migrasomes.
+C	4	41248596		2025	Stem Cell Res	Ovchinnikov DA	Petrou S	Heterozygous GAT1 (GABA transporter 1) G307R variant-carrying iPSC line (FINi007-A) from a male SLC6A1 epileptic encephalopathy patient.
+C	4	41015095	PMC12745820	2025	Neurobiol Dis	Sundberg M	Sahin M	Human iPSC-derived glutamatergic neurons with pathogenic KCNQ2 variants display hyperactive bursting phenotypes.
+C	4	40998073		2025	Neurobiol Dis	Rosa F	Wuttke TV	K(V)7.2 channel dysfunction delays neuronal maturation and undermines early network development in a hiPSC model of KCNQ2-DEE.
+C	4	40930428	PMC12529510	2025	Neurobiol Dis	Glass MR	Sahin M	Excitatory cortical neurons from CDKL5 deficiency disorder patient-derived organoids show early hyperexcitability not identified in neurogenin2 induced neurons.
+C	4	40929753		2025	Stem Cell Res	Herbrich S	Distelmaier F	CRISPR/Cas9-mediated editing of COQ4 in induced pluripotent stem cells: A model for investigating COQ4-associated human coenzyme Q(10) deficiency.
+C	4	40925365	PMC12674601	2025	Cell Rep	McCrimmon CM	Samarasinghe RA	Cortical versus hippocampal network dysfunction in a human brain assembloid model of epilepsy and intellectual disability.
+C	4	40894722	PMC12393314	2025	bioRxiv	Olivero-Acosta MI	Yang Y	Epilepsy-Associated SCN2A-L1342P Mutation Drives Network Hyperexcitability and Widespread Transcriptomic Changes in Human Cortical Organoids.
+C	4	40791729	PMC12338918	2025	medRxiv	De Pace R	Vanderver A	BLOC1S1 variants cause lysosomal and autophagic defects resulting in a hypomyelinating leukodystrophy with epileptic encephalopathy.
+C	4	40766585	PMC12324337	2025	bioRxiv	Simkin D	Kiskinis E	Machine Learning Resolves Functional Phenotypes and Therapeutic Responses in KCNQ2 Developmental Epileptic Encephalopathy iPSC Models.
+C	4	40763036	PMC12487680	2025	JCI Insight	Ramos-Mondragon R	Isom LL	Altered cardiac excitability and arrhythmia in models of SCN1B-linked developmental and epileptic encephalopathy.
+C	4	40181518		2025	Brain	Østergaard M	Sørensen JB	SNAP25 variant I67N: synaptic phenotypes, drug response and proteome changes in human neurons.
+C	4	40110879		2025	Epilepsia	Luo S	China Epilepsy Gene 1.0 Project	De novo TANC2 variants caused developmental and epileptic encephalopathy and epilepsy.
+C	4	39946203	PMC11981616	2025	JCI Insight	Tang S	Carvill GL	Antisense oligonucleotides modulate aberrant inclusion of poison exons in SCN1A-related Dravet syndrome.
+C	4	39849855	PMC11924187	2025	Hum Mol Genet	Langhammer F	Zweier C	Deregulated ion channels contribute to RHOBTB2-associated developmental and epileptic encephalopathy.
+C	4	39738582		2025	Mamm Genome	Zbikowski A	Łukasiewicz K	Understanding PACS2 syndrome's pathomechanism by studying E209K and E211K mutations.
+C	4	39605742	PMC11601297	2024	bioRxiv	Glass MR	Sahin M	Excitatory Cortical Neurons from CDKL5 Deficiency Disorder Patient-Derived Organoids Show Early Hyperexcitability Not Identified in Neurogenin2 Induced Neurons.
+C	4	39484453	PMC11527169	2024	bioRxiv	Golinski SR	Smith RS	Gene therapy for targeting a prenatally enriched potassium channel associated with severe childhood epilepsy and premature death.
+C	4	39282353	PMC11398483	2024	bioRxiv	McCrimmon CM	Samarasinghe RA	Modeling Cortical Versus Hippocampal Network Dysfunction in a Human Brain Assembloid Model of Epilepsy and Intellectual Disability.
+C	4	39174524	PMC11341845	2024	Nat Commun	Banks E	McPherson PS	Loss of symmetric cell division of apical neural progenitors drives DENND5A-related developmental and epileptic encephalopathy.
+C	4	39136782	PMC11335273	2024	Cell Mol Life Sci	Massey S	Van Bergen NJ	Novel CDKL5 targets identified in human iPSC-derived neurons.
+C	4	39048611	PMC11269603	2024	Sci Rep	Taira R	Sakai Y	Gnao1 is a molecular switch that regulates the Rho signaling pathway in differentiating neurons.
+C	4	38681799	PMC11047245	2024	Ther Adv Rare Dis	Fox PM	Noebels JL	Developing a pathway to clinical trials for CACNA1A-related epilepsies: A patient organization perspective.
+C	4	38638299	PMC11024992	2024	Front Cell Neurosci	Niu W	Parent JM	Abnormal cell sorting and altered early neurogenesis in a human cortical organoid model of Protocadherin-19 clustering epilepsy.
+C	4	38479087		2024	Stem Cell Res	Ovchinnikov DA	Petrou S	An iPSC line (FINi003-A) from a male with late-onset developmental and epileptic encephalopathy caused by a heterozygous p.E1211K variant in the SCN2A gene encoding the voltage-gated sodium channel Na(v)1.2.
+C	4	38422816		2024	Stem Cell Res	Duff C	Baruteau J	Generation of induced pluripotent stem cells (UCLi024-A) from a patient with argininosuccinate lyase deficiency carrying a homozygous c.437G > A (p.Arg146Gln) mutation.
+C	4	38411501	PMC10911398	2024	Elife	Kádková A	Sørensen JB	SNAP25 disease mutations change the energy landscape for synaptic exocytosis due to aberrant SNARE interactions.
+C	4	38352438	PMC10863025	2024	medRxiv	Banks E	McPherson PS	Loss of symmetric cell division of apical neural progenitors drives DENND5A-related developmental and epileptic encephalopathy.
+C	4	39637100		2024		Noebels JL	Isom LL	Sodium Channelopathies in Human and Animal Models of Epilepsy and Neurodevelopmental Disorders.
+C	4	38148154	PMC10883610	2024	J Neurosci	Mao M	Petrou S	Distinctive In Vitro Phenotypes in iPSC-Derived Neurons From Patients With Gain- and Loss-of-Function SCN2A Developmental and Epileptic Encephalopathy.
+C	4	38110787	PMC10890977	2024	Hum Cell	Alowaysi M	Alsayegh K	Generation of iPSC lines (KAIMRCi003A, KAIMRCi003B) from a Saudi patient with Dravet syndrome carrying homozygous mutation in the CPLX1 gene and heterozygous mutation in SCN9A.
+C	4	37659345		2023	Stem Cell Res	Stewart R	Allen NM	Generation of three induced pluripotent stem cell lines from a patient with KCNQ2 developmental and epileptic encephalopathy as a result of the pathogenic variant c.881C > T; p.Ala294Val (NUIGi059-A, NUIGi059-B, NUIGi059-C) and 3 healthy controls (NUIGi060-A, NUIGi060-B, NUIGi060-C).
+C	4	37646972		2023	Hum Cell	Silva ILZ	Shigunov P	Generation of an induced pluripotent stem cell line from a patient with epileptic encephalopathy caused by the CYFIP2 R87C variant.
+C	4	37597357		2023	Stem Cell Res	Ovchinnikov DA	Petrou S	Generation of an iPSC line (FINi001-A) from a girl with developmental and epileptic encephalopathy due to a heterozygous gain-of-function p.R1882Q variant in the voltage-gated sodium channel Na(v)1.2 protein encoded by the SCN2A gene.
+C	4	37443005	PMC10347817	2023	BMC Biol	Dirkx N	Koeleman BPC	Increased prime edit rates in KCNQ2 and SCN1A via single nicking all-in-one plasmids.
+C	4	37331110		2023	Stem Cell Res	Gao L	Feng J	Generation of a human iPSC line (ZJSHDPi001-A) from peripheral blood mononuclear cells of a patient with Developmental epileptic encephalopathy-47 carrying FGF12 gene mutation (c.334G > A).
+C	4	37315734		2023	Neuroscience	Taura Y	Iehara T	Myosin Va, a Novel Interaction Partner of STXBP1, Is Required to Transport Syntaxin1A to the Plasma Membrane.
+C	4	37071954		2023	Stem Cell Res	Stewart R	Allen NM	Generation of three induced pluripotent stem cell lines from a patient with KCNQ2 developmental and epileptic encephalopathy as a result of the pathogenic variant c.638C > T; p.Arg213Gln (NUIGi063-A, NUIGi063-B, NUIGi063-C) and 3 healthy controls (NUIGi064-A, NUIGi064-B, NUIGi064-C).
+C	4	37014712	PMC10243808	2023	JCI Insight	Yang H	Gao G	Rescue of GM3 synthase deficiency by spatially controlled, rAAV-mediated ST3GAL5 delivery.
+C	4	37010102	PMC10281746	2023	Hum Mol Genet	Asadollahi R	Rauch A	Pathogenic SCN2A variants cause early-stage dysfunction in patient-derived neurons.
+C	4	36645181	PMC10162430	2023	Hum Mol Genet	Hayashi T	Yoshida T	Involvement of mTOR pathway in neurodegeneration in NSF-related developmental and epileptic encephalopathy.
+C	4	35853415		2022	Stem Cell Res	Zhang P	Chen Q	Generation of a human induced pluripotent stem cell line (CIPi002-A) from an early infantile epileptic encephalopathy patient with a heterozygous mutation in SCN8A.
+C	4	35675510	PMC10893886	2022	Brain	Guerrini R	Fassio A	Phenotypic and genetic spectrum of ATP6V1A encephalopathy: a disorder of lysosomal homeostasis.
+C	4	35537242		2022	Stem Cell Res	Luo X	Chen Y	Induced pluripotent stem cells (SHCDNi006-A cells) isolated from the peripheral blood mononuclear cells of a five-month-old Chinese girl with the heterozygous missense mutation (c.2800 G>A) in the KCNT1 gene.
+C	4	35184021		2022	Stem Cell Res	Xu Y	Zhou Y	Generation of an induced pluripotent stem cell line (FDCHI007-A) derived from a patient with developmental and epileptic encephalopathy Type 31 carrying heterozygous c.545C > A mutation in DNM1 gene.
+C	4	35121198		2022	Stem Cell Res	Gong X	Jia N	Generation of an isogenic gene-corrected iPSC line (OGHFUi001-A-1) from a type 1 early infantile epileptic encephalopathy (EIEE1) patient with a hemizygous R330L mutation in the ARX gene.
+C	4	35066241		2022	Stem Cell Res	Tian Y	Chen WX	Generation of an induced pluripotent stem cell line (GWCMCi005-A) from a patient with Lennox-Gastaut syndrome carrying TANC2 Gln1441Ter mutation.
+C	4	34968892		2022	Stem Cell Res	Wang C	Chen Y	Generation of an induced pluripotent stem cell line from an Ohtahara syndrome patient with the hemizygous mutation p.Q503Afs*28 (c.1507_1508del) in the ARX gene.
+C	4	34953328		2022	Stem Cell Res	Xu M	Fang F	Generation of an iPSC line from a patient with early-onset epileptic encephalopathy carrying CARS2 (p.G476R) mutation.
+C	4	34716231	PMC8660047	2021	J Neurosci	Que Z	Yang Y	Hyperexcitability and Pharmacological Responsiveness of Cortical Neurons Derived from Human iPSCs Carrying Epilepsy-Associated Sodium Channel Nav1.2-L1342P Genetic Variant.
+C	4	34268881	PMC8350905	2021	EMBO Mol Med	Steinberg DJ	Aqeilan RI	Modeling genetic epileptic encephalopathies using brain organoids.
+C	4	34201522	PMC8268119	2021	J Clin Med	Borghi R	Compagnucci C	Dissecting the Role of PCDH19 in Clustering Epilepsy by Exploiting Patient-Specific Models of Neurogenesis.
+C	4	34087996		2021	Stem Cell Res	Jia N	Xiao X	Generation of an induced pluripotent stem cell line (OGHFUi001-A) from a type 1 early infantile epileptic encephalopathy with ARX mutation.
+C	4	33914858		2021	Brain	Repudi S	Aqeilan RI	Neuronal deletion of Wwox, associated with WOREE syndrome, causes epilepsy and myelin defects.
+C	4	33607466		2021	Stem Cell Res	Guo Y	Feng J	Establishment of an induced pluripotent stem cell line (ZJSHi001-A) from a patient with epileptic encephalopathy carrying KCNB1 Glu330Asp mutation.
+C	4	33482465		2021	Stem Cell Res	Rabinski T	Vatine GD	Reprogramming of two induced pluripotent stem cell lines from a heterozygous GRIN2D developmental and epileptic encephalopathy (DEE) patient (BGUi011-A) and from a healthy family relative (BGUi012-A).
+C	4	33421754		2021	Stem Cell Res	Alowaysi M	Adamo A	Generation of iPSC lines (KAUSTi011-A, KAUSTi011-B) from a Saudi patient with epileptic encephalopathy carrying homozygous mutation in the GLP1R gene.
+C	4	33372033	PMC7986544	2021	eNeuro	McCabe MP	Weston MC	Altered Fast Synaptic Transmission in a Mouse Model of DNM1-Associated Developmental Epileptic Encephalopathy.
+C	4	33232902		2020	Stem Cell Res	Gong P	Yang Z	Generation of a human iPSC line from an epileptic encephalopathy patient with electrical status epilepticus during sleep carrying KCNA2 (p.P405L) mutation.
+C	4	33141462	PMC7756336	2021	J Neurosci Res	Ahn LY	Miranda HC	An epilepsy-associated ACTL6B variant captures neuronal hyperexcitability in a human induced pluripotent stem cell model.
+C	4	32977294		2020	Stem Cell Res	Zhao H	Li Z	Generation of a tdTomato-GAD67 reporter human epilepsia mutation induced pluripotent stem cell line, USTCi001-A-2, using CRISPR/Cas9 editing.
+C	4	32968789	PMC7780473	2020	Brain	Tidball AM	Parent JM	Variant-specific changes in persistent or resurgent sodium current in SCN8A-related epilepsy patient-derived neurons.
+C	4	32899411	PMC7503973	2020	Int J Mol Sci	Takai A	Chiyonobu T	Investigating Developmental and Epileptic Encephalopathy Using Drosophila melanogaster.
+C	4	32887745	PMC7548701	2020	J Neurosci	Llamosas N	Rumbaugh G	SYNGAP1 Controls the Maturation of Dendrites, Synaptic Function, and Network Activity in Developing Human Neurons.
+C	4	32540721		2020	Stem Cell Res	Arbini A	Allen NM	Generation of three induced pluripotent stem cell (iPSC) lines from a patient with developmental epileptic encephalopathy due to the pathogenic KCNA2 variant c.869T>G; p.Leu290Arg (NUIGi052-A, NUIGi052-B, NUIGi052-C).
+C	4	32513829	PMC7363476	2020	J Neurosci	Hannan S	Smart TG	Differential Coassembly of α1-GABA(A)Rs Associated with Epileptic Encephalopathy.
+C	4	32473276		2020	Neuroscience	D'Adamo MC	Imbrici P	Ion Channels Involvement in Neurodevelopmental Disorders.
+C	4	32001716	PMC6992768	2020	Nat Commun	Hengel H	Reversade B	Loss-of-function mutations in UDP-Glucose 6-Dehydrogenase cause recessive developmental epileptic encephalopathy.
+C	4	31904127		2019	Epilepsia	Mantegazza M	Broccoli V	SCN1A/Na(V) 1.1 channelopathies: Mechanisms in expression systems, animal models, and human iPSC models.
+C	4	31465893		2019	Stem Cell Res	Uysal B	Schwarz N	Generation of an induced pluripotent stem cell (iPSC) line (HIHDNEi003-A) from a patient with developmental and epileptic encephalopathy carrying a KCNA2 (p.Thr374Ala) mutation.
+C	4	31350261	PMC6759030	2019	J Neurosci	Quraishi IH	Kaczmarek LK	An Epilepsy-Associated KCNT1 Mutation Enhances Excitability of Human iPSC-Derived Neurons by Increasing Slack K(Na) Currents.
+C	4	31186344		2018	Cold Spring Harb Symp Quant Biol	Sun Y	Dolmetsch RE	Investigating the Therapeutic Mechanism of Cannabidiol in a Human Induced Pluripotent Stem Cell (iPSC)-Based Model of Dravet Syndrome.
+C	4	31075689		2019	Stem Cell Res	Schwarz N	Lerche H	Establishment of a human induced pluripotent stem cell (iPSC) line (HIHDNEi002-A) from a patient with developmental and epileptic encephalopathy carrying a KCNA2 (p.Arg297Gln) mutation.
+C	4	31031012	PMC6507050	2019	Am J Hum Genet	Bell S	Campeau PM	Mutations in ACTL6B Cause Neurodevelopmental Deficits and Epilepsy and Lead to Loss of Dendrites in Human Neurons.
+C	4	30292882		2018	Stem Cell Res	Schwarz N	Lerche H	Generation of an induced pluripotent stem cell (iPSC) line from a patient with developmental and epileptic encephalopathy carrying a KCNA2 (p.Leu328Val) mutation.
+C	4	30146492	PMC6135724	2018	Stem Cell Reports	Frasier CR	Isom LL	Channelopathy as a SUDEP Biomarker in Dravet Syndrome Patient-Derived Cardiac Myocytes.
+C	4	29981888		2018	Stem Cell Res	Tanaka Y	Hirose S	Establishment of a human induced stem cell line (FUi002-A) from Dravet syndrome patient carrying heterozygous R1525X mutation in SCN1A gene.
+C	4	29763708		2018	Neurobiol Dis	Homan CC	Gecz J	PCDH19 regulation of neural progenitor cell differentiation suggests asynchrony of neurogenesis as a mechanism contributing to PCDH19 Girls Clustering Epilepsy.
+C	4	29453127		2018	Stem Cell Res	Tanaka Y	Hirose S	Generation of D1-1 TALEN isogenic control cell line from Dravet syndrome patient iPSCs using TALEN-mediated editing of the SCN1A gene.

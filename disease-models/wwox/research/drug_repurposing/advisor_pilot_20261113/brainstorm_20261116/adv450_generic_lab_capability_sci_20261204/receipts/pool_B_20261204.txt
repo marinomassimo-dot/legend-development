@@ -1,0 +1,95 @@
+# run 2026-12-04T15:43Z corpus=PubMed via NCBI esearch+esummary, retmax=200, default sort
+# Q1 count=56 retrieved=56 query=(oligodendrocyte[tiab] OR oligodendrocytes[tiab] OR OPC[tiab] OR OPCs[tiab] OR "oligodendrocyte precursor"[tiab] OR "oligodendrocyte progenitor"[tiab] OR NG2[tiab]) AND ("AMPA receptor"[tiab] OR "AMPA receptors"[tiab] OR AMPAR[tiab] OR GluA2[tiab] OR NBQX[tiab] OR CNQX[tiab] OR GYKI[tiab] OR perampanel[tiab] OR "AMPA"[tiab]) AND 2018:2026[dp]
+B	1	42985291	PMC13732179	2026	Front Mol Neurosci	Sulej Z	Zielińska M	Integrating multi-receptor and neuron-glia mechanisms of ketamine's antidepressant action: a convergence framework for understanding efficacy.
+B	1	42939750	PMC13702437	2026	Biomolecules	Spyridakos D	Karagogeos D	Enhancement of Endocannabinoid Signaling by Dual MAGL/ABHD6 Inhibition Reduces Neurodegeneration and Neuro-Inflammation Following AMPA-Mediated Excitotoxicity.
+B	1	42865667	PMC13655019	2026	Front Cell Dev Biol	Tan R	Tian Y	From synapse to sheath: how OPCs couple neural activity to adaptive myelination and behavioral plasticity.
+B	1	42828603		2026	Neuromolecular Med	Mazumder A	Mitra P	Markers and Enrichment Strategies for Brain-Derived Extracellular Vesicles: Current Evidence, Limitations and Future Directions.
+B	1	42774108	PMC13593437	2026	Front Cell Neurosci	Kompier NF	Kettenmann H	Diversity of glutamate receptors in glial cells of the mouse optic nerve.
+B	1	42399626	PMC13616901	2026	Transl Psychiatry	Santerre M	Sawaya BE	Neuroinflammation and depression: immune-brain interface mechanisms, biomarker stratification, and therapeutic strategies.
+B	1	42334020	PMC13288302	2026	Glia	Allen TE	Macklin WB	Early Developmental Neuronal Activity Impacts Oligodendrocyte Differentiation Through AMPA Receptors.
+B	1	41904006		2026	Adv Protein Chem Struct Biol	Kc B	Priyadarshini P	Understanding the impact of cytoskeleton disruption on synaptic plasticity in Alzheimer's disease.
+B	1	41781676		2026	Nat Aging	Gao W	Zhang J	ACSS2 maintains oligodendrocyte progenitor cell pool and is required for myelination during development and aging.
+B	1	41331743	PMC12672973	2026	Glia	Tascio D	Seifert G	AMPA Receptors in NG2 Glia Differently Affect Signal Transduction in the Hippocampus and Cerebellum.
+B	1	41279286	PMC12632843	2025	bioRxiv	Allen T	Macklin W	Early developmental neuronal activity inhibits oligodendrocyte differentiation through AMPA receptor activation.
+B	1	41079616	PMC12509198	2025	iScience	Kamen Y	Káradóttir RT	Oligodendrocyte precursor cell AMPA receptors differ with age and brain region while kainate receptors remain stable.
+B	1	40602692		2025	Brain Res Bull	Qin M	Li L	Sevoflurane aggravates hypoxic-ischemic encephalopathy in preterm neonates via VGluT1 upregulation and myelinogenesis impairment.
+B	1	40109348	PMC11921447	2025	Front Immunol	Sindi M	Albrecht P	Positive allosteric modulation of AMPA receptors via PF4778574 leads to reduced demyelination and clinical disability in experimental models of multiple sclerosis.
+B	1	39569383	PMC11577175	2024	iScience	Mey GM	DeSilva TM	Inhibiting AMPA receptor signaling in oligodendrocytes rescues synapse loss in a model of autoimmune demyelination.
+B	1	39308638	PMC11412434	2024	Adv Funct Mater	Lee E	Lee KB	Real-Time, Non-Invasive Monitoring of Neuronal Differentiation Using Intein-Enabled Fluorescence Signal Translocation in Genetically Encoded Stem Cell-Based Biosensors.
+B	1	38667756		2024	Curr Opin Neurol	Papi C	Spatola M	Mechanisms of autoimmune encephalitis.
+B	1	37848708		2024	Mol Psychiatry	Huang C	Yang C	Myelin-associated oligodendrocytic basic protein-dependent myelin repair confers the long-lasting antidepressant effect of ketamine.
+B	1	37428632	PMC10566302	2023	Cell Rep	Yoon S	Penzes P	Early developmental deletion of forebrain Ank2 causes seizure-related phenotypes by reshaping the synaptic proteome.
+B	1	36849260	PMC10027183	2023	eNeuro	Mulvey B	Dougherty JD	Cnih3 Deletion Dysregulates Dorsal Hippocampal Transcription across the Estrous Cycle.
+B	1	36835546	PMC9967469	2023	Int J Mol Sci	Kukley M	Kukley M	Recent Insights into the Functional Role of AMPA Receptors in the Oligodendrocyte Lineage Cells In Vivo.
+B	1	36453615		2023	Glia	Perez-Gianmarco L	Kukley M	Technical approaches and challenges to study AMPA receptors in oligodendrocyte lineage cells: Past, present, and future.
+B	1	36243932		2022	Iran J Allergy Asthma Immunol	Soltani M	Bagheri N	A Study of Autoantibodies against Some Central Nervous System Antigens and the IL-35 Serum Level in Schizophrenia.
+B	1	36243931		2022	Iran J Allergy Asthma Immunol	Mohammadi Kordkhayli M	Saboor-Yaraghi AA	Influence of Vitamins A and D on the Expression of MicroRNA27-3p Isoforms and GATA3 in Experimental Autoimmune Encephalomyelitis.
+B	1	35959434	PMC9360600	2022	Front Pharmacol	Bayón-Cordero L	Sánchez-Gómez MV	GABA Receptor Agonists Protect From Excitotoxic Damage Induced by AMPA in Oligodendrocytes.
+B	1	35935830	PMC9355480	2022	Front Pharmacol	Zhang Y	Tang Y	ATP indirectly stimulates hippocampal CA1 and CA3 pyramidal neurons via the activation of neighboring P2X7 receptor-bearing astrocytes and NG2 glial cells, respectively.
+B	1	35326487	PMC8947002	2022	Cells	Svirin E	Strekalova T	Predation Stress Causes Excessive Aggression in Female Mice with Partial Genetic Inactivation of Tryptophan Hydroxylase-2: Evidence for Altered Myelination-Related Processes.
+B	1	35223826	PMC8873586	2022	Front Cell Dev Biol	Vellosillo L	Paíno CL	Oligodendroglia Generated From Adult Rat Adipose Tissue by Direct Cell Conversion.
+B	1	34795563	PMC8592894	2021	Front Cell Neurosci	Heflin JK	Sun W	Novel Toolboxes for the Investigation of Activity-Dependent Myelination in the Central Nervous System.
+B	1	34672294		2021	Acta Neurobiol Exp (Wars)	Al-Griw MA	Wood IC	Inhibition of ionotropic GluR signaling preserves oligodendrocyte lineage and myelination in an ex vivo rat model of white matter ischemic injury.
+B	1	34177466	PMC8222826	2021	Front Cell Neurosci	Hardt S	Seifert G	Auxiliary Subunits Control Function and Subcellular Distribution of AMPA Receptor Complexes in NG2 Glia of the Developing Hippocampus.
+B	1	34058792	PMC9098259	2021	Glia	Roth LM	Jordan-Sciutto KL	HIV-induced neuroinflammation inhibits oligodendrocyte maturation via glutamate-dependent activation of the PERK arm of the integrated stress response.
+B	1	34010640	PMC8185898	2021	Cell Rep	Khawaja RR	Kang SH	GluA2 overexpression in oligodendrocyte progenitors promotes postinjury oligodendrocyte regeneration.
+B	1	33975920	PMC8221590	2021	J Neurosci	Piller M	Kucenas S	Glutamate Signaling via the AMPAR Subunit GluR4 Regulates Oligodendrocyte Progenitor Cell Migration in the Developing Spinal Cord.
+B	1	33741250	PMC8292179	2021	Semin Cell Dev Biol	Nishiyama A	Richardson WD	Life-long oligodendrocyte development and plasticity.
+B	1	32907470	PMC8454216	2021	Mult Scler	Kunchok A	Pittock SJ	MOG-IgG1 and co-existence of neuronal autoantibodies.
+B	1	32670018	PMC7331598	2020	Front Mol Neurosci	O'Hare Doig RL	Hodgetts SI	Acute Cellular and Functional Changes With a Combinatorial Treatment of Ion Channel Inhibitors Following Spinal Cord Injury.
+B	1	32161029		2020	Neurology	Martinez-Hernandez E	Dalmau J	Clinical significance of anti-NMDAR concurrent with glial or neuronal surface antibodies.
+B	1	32060978		2020	Glia	Ruiz A	Matute C	Mitochondrial division inhibitor 1 disrupts oligodendrocyte Ca(2+) homeostasis and mitochondrial function.
+B	1	32052483		2020	Ann Neurol	Matute C	Dalmau J	N-Methyl-D-Aspartate Receptor Antibodies in Autoimmune Encephalopathy Alter Oligodendrocyte Function.
+B	1	31934627	PMC6949032	2020	Sci Adv	Evonuk KS	DeSilva TM	Reduction of AMPA receptor activity on mature oligodendrocytes attenuates loss of myelinated axons in autoimmune neuroinflammation.
+B	1	31707117		2020	Neurobiol Dis	Cui Y	Kim BG	Axonal degeneration in an in vitro model of ischemic white matter injury.
+B	1	31571652	PMC6921343	2020	Neural Regen Res	Chen TJ	Kukley M	Glutamate receptors and glutamatergic signalling in the peripheral nerves.
+B	1	31313856	PMC6771819	2019	Glia	Barron T	Kim JH	Neuronal input triggers Ca(2+) influx through AMPA receptors and voltage-gated Ca(2+) channels in oligodendrocytes.
+B	1	30559305	PMC6328990	2019	EMBO Mol Med	de Rosa V	Boscia F	D-Aspartate treatment attenuates myelin damage and stimulates myelin repair.
+B	1	30485550		2019	Glia	Zhang T	Chen L	Cognitive deficits in mice lacking Nsun5, a cytosine-5 RNA methyltransferase, with impairment of oligodendrocyte precursor cells.
+B	1	30355492		2018	Cell Rep	Chen TJ	Kukley M	In Vivo Regulation of Oligodendrocyte Precursor Cell Proliferation and Differentiation by the AMPA-Receptor Subunit GluA2.
+B	1	30271323	PMC6146035	2018	Front Mol Neurosci	Canedo-Antelo M	Sánchez-Gómez MV	Inhibition of Casein Kinase 2 Protects Oligodendrocytes From Excitotoxicity by Attenuating JNK/p53 Signaling Cascade.
+B	1	30015755		2019	J Hypertens	Underwood CF	Hildreth CM	Increased excitatory regulation of the hypothalamic paraventricular nucleus and circulating vasopressin results in the hypertension observed in polycystic kidney disease.
+B	1	30006682		2018	Neurotox Res	Rebai O	Amri M	Chlorogenic Acid Prevents AMPA-Mediated Excitotoxicity in Optic Nerve Oligodendrocytes Through a PKC and Caspase-Dependent Pathways.
+B	1	29766217	PMC11105518	2018	Cell Mol Life Sci	Pál B	Pál B	Involvement of extrasynaptic glutamate in physiological and pathophysiological changes of neuronal excitability.
+B	1	29704264	PMC6220837	2018	Glia	Begum G	Fulton D	NF-Y-dependent regulation of glutamate receptor 4 expression and cell survival in cells of the oligodendrocyte lineage.
+B	1	29623602	PMC6763517	2018	J Mol Neurosci	Wang Q	Ding F	Inhibition of Astrocyte Connexin 43 Channels Facilitates the Differentiation of Oligodendrocyte Precursor Cells Under Hypoxic Conditions In Vitro.
+B	1	29495345	PMC5877512	2018	Int J Mol Sci	Papazian I	Probert L	Mesenchymal Stem Cell Protection of Neurons against Glutamate Excitotoxicity Involves Reduction of NMDA-Triggered Calcium Responses and Surface GluR1, and Is Partly Mediated by TNF.
+B	1	29175488		2018	Brain Res	Wang Y	Jiang L	Influence of the epileptiform discharge microenvironment on the differentiation of oligodendrocyte precursor cells.
+B	1	28461116		2018	Schizophr Res	Mantere O	Suvisaari J	Anti-neuronal anti-bodies in patients with early psychosis.
+# Q2 count=30 retrieved=30 query=(oligodendrocyte[tiab] OR oligodendrocytes[tiab] OR OPC[tiab] OR OPCs[tiab] OR "oligodendrocyte precursor"[tiab] OR "oligodendrocyte progenitor"[tiab]) AND ("glutamate receptor"[tiab] OR "glutamatergic"[tiab] OR "neuronal activity"[tiab] OR "synaptic input"[tiab]) AND (myelination[tiab] OR differentiation[tiab] OR maturation[tiab] OR proliferation[tiab]) AND (postnatal[tiab] OR developing[tiab] OR neonatal[tiab] OR pups[tiab] OR development[tiab]) AND (mice[tiab] OR mouse[tiab] OR rat[tiab] OR rats[tiab]) AND 2018:2026[dp]
+B	2	42809343	PMC13826161	2026	JCI Insight	Ke X	Varberg KM	Sex-dependent effects of neonatal hyperoxia on prefrontal cortex development.
+B	2	42550772		2026	Thyroid	Molenaar A	Pfluger PT	Central Thyroid Hormone Deprivation Disrupts Cortical Cilia and Oligodendrocyte Lineage in an Allan-Herndon-Dudley Syndrome Mouse Model.
+B	2	42334020	PMC13288302	2026	Glia	Allen TE	Macklin WB	Early Developmental Neuronal Activity Impacts Oligodendrocyte Differentiation Through AMPA Receptors.
+B	2	42055213		2026	Neuropharmacology	Rigat L	Priller J	Region- and sex-dependent single-cell transcriptomic signatures of neurons and glia in the prefrontal cortex and nucleus accumbens in a rat model of alcohol relapse.
+B	2	41980417	PMC13092863	2026	Neurotherapeutics	Qiao P	Chen G	Targeting enhancing myelin regeneration reverses cognitive deficits in a mouse model of intellectual disability.
+B	2	41918881	PMC13033504	2026	Front Cell Neurosci	Esuaikoh V	King MV	Altered lipid peroxidation, perineuronal net and oligodendrocyte markers in the frontal cortex of a dual-hit neurodevelopmental model support its relevance to schizophrenia.
+B	2	41549174	PMC12970208	2026	Adv Sci (Weinh)	Lynch CMK	Cryan JF	The Microbiota Shapes Central Nervous System Myelination in Early Life.
+B	2	41279286	PMC12632843	2025	bioRxiv	Allen T	Macklin W	Early developmental neuronal activity inhibits oligodendrocyte differentiation through AMPA receptor activation.
+B	2	41078222	PMC12530117	2025	J Neurochem	Cheli VT	Paez PM	Voltage-Gated and Chemogenetic Modulation of Calcium Signaling in Oligodendrocyte Development and Synaptic Integration.
+B	2	40460907		2025	Neuropharmacology	Rullo L	Candeletti S	Prolonged nicotine exposure, via electronic cigarette, selectively increases Bdnf/TrkB transcription, dynorphin peptide levels and OLIG2 in male rat VTA.
+B	2	40155271		2025	Trends Neurosci	Li J	Agarwal A	Spatiotemporal calcium dynamics orchestrate oligodendrocyte development and myelination.
+B	2	39571961		2025	Neuroscience	Foutch K	Cocas L	Adolescent seizure impacts oligodendrocyte maturation, neuronal-glial circuit Formation, and myelination in the mammalian forebrain.
+B	2	38816530	PMC11303248	2024	Nat Neurosci	Pan Y	Monje M	Nf1 mutation disrupts activity-dependent oligodendroglial plasticity and motor learning in mice.
+B	2	38177161	PMC10767123	2024	Nat Commun	Iyer M	Zuchero JB	Oligodendrocyte calcium signaling promotes actin-dependent myelin sheath extension.
+B	2	37813563	PMC10598642	2023	eNeuro	Moura D	Cocas L	Neuronal Activity Changes the Number of Neurons That Are Synaptically Connected to OPCs.
+B	2	37226895		2023	Glia	Vana NS	Dietrich D	Early cortical oligodendrocyte precursor cells are transcriptionally distinct and lack synaptic connections.
+B	2	37090556	PMC10120717	2023	bioRxiv	Iyer M	Zuchero JB	Oligodendrocyte calcium signaling sculpts myelin sheath morphology.
+B	2	36802096		2023	Glia	Timmermann A	Steinhäuser C	Dysfunction of NG2 glial cells affects neuronal plasticity and behavior.
+B	2	36217300	PMC10092722	2022	Eur J Neurosci	Nicholson M	Murray SS	Remodelling of myelinated axons and oligodendrocyte differentiation is stimulated by environmental enrichment in the young adult brain.
+B	2	35394697	PMC9290774	2022	IET Syst Biol	Xie S	Zhang Y	Disrupted myelination network in the cingulate cortex of Parkinson's disease.
+B	2	34746151	PMC8567174	2021	Front Cell Dev Biol	Zhao N	Kirchhoff F	L-Type Ca(2+) Channels of NG2 Glia Determine Proliferation and NMDA Receptor-Dependent Plasticity.
+B	2	34672294		2021	Acta Neurobiol Exp (Wars)	Al-Griw MA	Wood IC	Inhibition of ionotropic GluR signaling preserves oligodendrocyte lineage and myelination in an ex vivo rat model of white matter ischemic injury.
+B	2	34573170	PMC8468792	2021	Brain Sci	Kisby BR	Ponomarev I	Alcohol Dependence in Rats Is Associated with Global Changes in Gene Expression in the Central Amygdala.
+B	2	33863642		2021	Semin Cell Dev Biol	Fletcher JL	Young KM	Oligodendrogenesis and myelination regulate cortical development, plasticity and circuit function.
+B	2	32579270		2020	Glia	Bres EE	Faissner A	Lipoprotein receptor loss in forebrain radial glia results in neurological deficits and severe seizures.
+B	2	32331232	PMC7226153	2020	Cells	Ruiz-Perera LM	Kaltschmidt B	A Matter of Choice: Inhibition of c-Rel Shifts Neuronal to Oligodendroglial Fate in Human Stem Cells.
+B	2	31571668	PMC6921341	2020	Neural Regen Res	Hirose-Ikeda M	Espinosa-Jeffrey A	Trophic factors are essential for the survival of grafted oligodendrocyte progenitors and for neuroprotection after perinatal excitotoxicity.
+B	2	31313856	PMC6771819	2019	Glia	Barron T	Kim JH	Neuronal input triggers Ca(2+) influx through AMPA receptors and voltage-gated Ca(2+) channels in oligodendrocytes.
+B	2	30574070	PMC6291523	2018	Front Cell Neurosci	Ortolani D	Angulo MC	In vivo Optogenetic Approach to Study Neuron-Oligodendroglia Interactions in Mouse Pups.
+B	2	29413892		2018	Int Rev Cell Mol Biol	Adnani L	Schuurmans C	Mechanisms of Cortical Differentiation.
+# Q3 count=5 retrieved=5 query=(perampanel[tiab] OR talampanel[tiab] OR "AMPA receptor antagonist"[tiab] OR "AMPA receptor antagonists"[tiab] OR NBQX[tiab]) AND (myelin[tiab] OR myelination[tiab] OR remyelination[tiab] OR oligodendrocyte[tiab] OR oligodendrocytes[tiab] OR demyelination[tiab]) AND 2018:2026[dp]
+B	3	43033961		2026	Brain Res	Sinha S	Tripathi M	Impact of PPAR agonists on seizure suppression to disease modification using status-epilepticus experimental model: Role of the PPAR in metabolic-inflammatory pathway.
+B	3	41766232	PMC13004574	2026	Indian J Pharmacol	Sarangi SC	Tripathi M	Neuroprotective effects of Vitamin D3 supplementation combination with valproate and perampanel in an experimental model using status epilepticus induction.
+B	3	37428632	PMC10566302	2023	Cell Rep	Yoon S	Penzes P	Early developmental deletion of forebrain Ank2 causes seizure-related phenotypes by reshaping the synaptic proteome.
+B	3	34698933		2022	J Neurol	Yang Y	Zhang Y	GABRB3-related epilepsy: novel variants, clinical features and therapeutic implications.
+B	3	29175488		2018	Brain Res	Wang Y	Jiang L	Influence of the epileptiform discharge microenvironment on the differentiation of oligodendrocyte precursor cells.
