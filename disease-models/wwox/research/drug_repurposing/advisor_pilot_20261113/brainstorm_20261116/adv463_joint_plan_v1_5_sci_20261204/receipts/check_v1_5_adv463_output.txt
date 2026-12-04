@@ -1,0 +1,66 @@
+PASS  unedited: JOINT_RESOURCE_PLAN_AND_DECISION_SHEET_V1_4_20261204.md sha256 1fe899aa2bffd242
+PASS  unedited: TABLE_A_RESOURCES_V1_4.tsv sha256 f9988023182a2de7
+PASS  unedited: TABLE_B_SHARING_V1_4.tsv sha256 32a617e4c7142b03
+PASS  unedited: TABLE_C_DECISIONS_V1_4.tsv sha256 768366bc73de3c9c
+PASS  unedited: PARTNER_INDEX_V3_4_20261204.md sha256 46a6e6736da5966c
+PASS  Table A: all v1.4 columns kept in order, two columns added ('v1.5 change', 'v1.4 text replaced (comparison)')
+PASS  Table A: every v1.4 row id present in v1.5
+PASS  Table A: new ids []
+PASS  Table A: v1.4 row order preserved
+PASS  Table A: changed cells exactly the expected set (4 cells): [('Variant interference test (sixth brief, no rank in the sources read)', 'label'), ('Variant interference test (sixth brief, no rank in the sources read)', 'recomputed'), ('Variant interference test (sixth brief, no rank in the sources read)', 'source'), ('Variant interference test (sixth brief, no rank in the sources read)', 'totals_as_stated')]
+PASS  Table A: 73 v1.4 cells byte-identical
+PASS  Table A: Variant interference test (sixth brief, no rank in the sources read) / label: v1.4 text kept in the comparison column
+PASS  Table A: Variant interference test (sixth brief, no rank in the sources read) / totals_as_stated: v1.4 text kept in the comparison column
+PASS  Table A: Variant interference test (sixth brief, no rank in the sources read) / recomputed: v1.4 text kept in the comparison column
+PASS  Table A: Variant interference test (sixth brief, no rank in the sources read) / source: v1.4 text kept in the comparison column
+PASS  Table B: all v1.4 columns kept in order, two columns added ("v1.5 re-test (rows chosen by script: the remainder, a lysate, an archive, PQ3, L9, an INT line or the sixth brief's constructs)", 'v1.4 text replaced (comparison)')
+PASS  Table B: every v1.4 row id present in v1.5
+PASS  Table B: new ids []
+PASS  Table B: v1.4 row order preserved
+PASS  Table B: changed cells exactly the expected set (2 cells): [('SC14', 'candidate (inference unless a source is cited)'), ('SC14', 'rejecting or keeping observation (source)')]
+PASS  Table B: 278 v1.4 cells byte-identical
+PASS  Table B: SC14 / candidate (inference unless a : v1.4 text kept in the comparison column
+PASS  Table B: SC14 / rejecting or keeping observati: v1.4 text kept in the comparison column
+PASS  Table C: all v1.4 columns kept in order, two columns added ('v1.5 change', 'v1.4 text replaced (comparison)')
+PASS  Table C: every v1.4 row id present in v1.5
+PASS  Table C: new ids ['D26', 'D27']
+PASS  Table C: v1.4 row order preserved
+PASS  Table C: changed cells exactly the expected set (3 cells): [('D24', 'options as the briefs define them (cost in animals, litters, slices, preparations)'), ('D24', 'source'), ('L9', 'options as the briefs define them (cost in animals, litters, slices, preparations)')]
+PASS  Table C: 477 v1.4 cells byte-identical
+PASS  Table C: L9 / options as the briefs define t: v1.4 text kept in the comparison column
+PASS  Table C: D24 / options as the briefs define t: v1.4 text kept in the comparison column
+PASS  Table C: D24 / source: v1.4 text kept in the comparison column
+sheet lines v1.4 130, v1.5 165, identical lines kept 112
+v1.4 lines changed or removed (line number, start):
+    (1, '# Joint resource plan and funder decision sheet, version 1.4: six coll')
+    (3, 'Hypothesis level. Mouse-line, allele-class and cell-culture questions;')
+    (5, '## 0. What changed from version 1.3 (may be skipped: the sheet is comp')
+    (21, '### A.1 Per brief (full rows in `TABLE_A_RESOURCES_V1_3.tsv`)')
+    (23, 'Rows for RNA, slice, pup, myelin and the optional class-selective line')
+    (49, 'Counted-only = myelin 24 and replacement as above; scheduled = myelin ')
+    (62, '**Sixth row (INT), zero animals; unit: the independent run** (wells ar')
+    (66, '### A.2 Where one preparation could serve more than one question (28 c')
+    (70, "- **SC14, with a condition added:** the pup null Stage 2's stored P17 ")
+    (102, '## Part B. One decision sheet (28 decisions + 12 information requests;')
+    (104, 'Columns as in 1.2.1 plus **v1.3 change** and **v1.4 change** (with the')
+    (106, '**New decisions, each with two live options and a named consequence:**')
+    (108, '**Overlaps kept visible:** D3, D4, D6, D2, D19, D20 are one equivalenc')
+    (112, '### B.2 Questions for the partner (PQ1 to PQ3 as in 1.2.1; PQ4 to PQ7 ')
+    (113, '- **PQ1** (null share at P0-P1 and at P5-P12 for the null line the lab')
+    (121, 'As in 1.2.1, plus (v1.4: the definitions that the index no longer carr')
+    (124, "Counts are the briefs' planning values (7 pups per litter, one quarter")
+    (129, '3. **Wording not applied (left to the authors):** the other ADV-438 wo')
+PASS  sheet: at most 20 v1.4 lines changed (18)
+PASS  Annex: 40 codes found in the package copy (expected 40)
+PASS  Annex: every code is a Table C v1.5 row id (missing: [])
+PASS  Annex: PQ1 to PQ8 each appear as a bold key in the sheet (missing: [])
+PASS  index v3.4 question 3 found
+PASS  sheet PQ3 carries the pup brief's wording of the remainder that index question 3 carries
+PASS  sheet PQ3 (a) asks the identical sentence as index question 3
+PASS  sheet: no use of 'stored P17 lysate' other than the two quoted mentions of its withdrawal
+PASS  table C header sane
+PASS  Table C L9 options cell no longer says 'stored null lysate'
+PASS  no dose, concentration or titre unit in the new text ([])
+PASS  no e-mail address in the new text
+
+RESULT: ALL PASS
