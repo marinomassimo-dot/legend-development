@@ -1,0 +1,11 @@
+source_group	species	wmg_tissue_term	tissue_cells_or_nuclei	tissue_level_detection	n_qualifying_controls	control_match
+mouse_brain_all_WMG	mouse	UBERON:0000955	3489337	0.2528	4	MATCHED
+human_eye_all_WMG	human	UBERON:0000970	7665934	0.4907	0	UNMATCHED
+human_brain_all_WMG	human	UBERON:0000955	16440762	0.487	0	UNMATCHED
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	324244	0.3556	5	MATCHED
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	384906	0.085	1	UNMATCHED
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	311710	0.7716	0	UNMATCHED
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	55506	0.6262	0	UNMATCHED
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	265490	0.7068	0	UNMATCHED
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	258094	0.7093	0	UNMATCHED
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	2908911	0.5155	0	UNMATCHED
