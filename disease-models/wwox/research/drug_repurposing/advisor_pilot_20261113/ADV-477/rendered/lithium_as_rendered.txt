@@ -1,0 +1,11 @@
+Targeted comparison
+## Lithium
+Developmental signalling
+Compound with an acute Wwox model comparison
+**Why it matters**The published seizure curves are a starting point for comparing acute effects with Ethosuximide and assessing how much depends on the readout.
+**What is still uncertain**Acute challenge results do not establish developmental benefit or identify GSK3 as the causal target. Lithium also lowers the stage in +/+ and +/- mice in the same figure (Cheng 2020 Fig 7d), so the effect is not shown to be WWOX-specific; the conditional GSK3 comparison with tideglusib is recorded in the tideglusib entry above. The Tau-site overlap with WWOX is at least pSer396, in two different experiments (Wang 2012 Fig. 1d in SH-SY5Y cells, Fig. 4b in a recombinant assay); a causal link to GSK3B in the loss arm, a signal in WWOX-null cortical neurons and correction by lithium are not shown, and Thr231 is not a universal negative control.
+**What would move it forward**Use the curve audit to choose an interpretable comparison, with an independent measure of target engagement. Keep lithium a postmitotic probe: test whether it improves the late response in already active connections without changing the first response, and separate recovery, persistence after a verified washout and new connections.
+Link to this analysis [->#analysis-lithium]Related investigation [->#INV-09]
+Evidence and scientific detail
+- Quantitative figure audit [->repo:disease-models/wwox/research/drug_repurposing/fig7_quant_ethosuximide_lithium_sci_20261115/README.md]
+- Reviewed corrections, 2026-12-04 [->repo:disease-models/wwox/research/drug_repurposing/continuous_compounds/lithium/reviewed_delta_20261204.md]
