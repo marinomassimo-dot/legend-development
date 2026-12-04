@@ -1,0 +1,27 @@
+# ADV-454 own PubMed queries (PubMed through the connector, 2026-12-04; no date filter unless stated). Built BEFORE opening ADV-450 strings.
+# Order = order run. count = total_count returned by the connector. PMIDs listed when count <= 8; larger sets only counted.
+
+Q-a  count=5   (perampanel OR talampanel OR "GYKI 52466" OR NBQX) AND (neonatal OR pups OR "postnatal day") AND (oligodendrocyte OR myelination OR "myelin basic protein")
+     -> 26985043, 15128855, 17429000, 11125001, 15201401
+Q-b  count=0   AMPA receptor antagonist healthy neonatal rat oligodendrocyte progenitor proliferation differentiation in vivo   (free text; over-narrow, shown as unreliable)
+Q-c  count=49  perampanel AND (neonatal OR developing OR immature) AND (rat OR mouse)   (40 PMIDs returned; epilepsy-dominant; titles NOT screened: limit)
+Q-d  count=4   topiramate AND (neonatal OR newborn OR pups) AND (myelin OR oligodendrocyte OR "white matter") AND (rat OR mouse)
+     -> 16009561, 23254278, 15128855, 19639524
+Q-e  count=1   (AMPA OR kainate) AND receptor AND (antagonist OR knockout) AND "oligodendrocyte precursor" AND (postnatal OR neonatal) AND (myelination OR differentiation)
+     -> 26985043
+Q-f  count=8   perampanel AND (myelin OR oligodendrocyte OR oligodendroglia OR "white matter")
+     -> 41036177, 34698933, 37428632, 26985043, 43033961, 32752208, 41766232, 28815446
+Q-g  count=7   (NBQX OR CNQX OR "GYKI 52466" OR talampanel) AND ("oligodendrocyte precursor" OR OPC OR NG2) AND (rat OR mouse) AND (postnatal OR neonatal OR pups OR developing)
+     -> 17342781, 27796063, 20484634, 20554883, 21812016, 12743362, 23982745
+Q-h  count=1   (NBQX OR "AMPA receptor antagonist" OR "AMPA/kainate antagonist" OR GYKI) AND (neonatal OR "postnatal day" OR pups) AND (NG2 OR "oligodendrocyte progenitor" OR "oligodendrocyte precursor" OR Olig2 OR PDGFRA) AND (intraperitoneal OR systemic OR injection)
+     -> 26985043
+Q-i  count=0   (AMPA OR kainate) AND receptor AND antagonist AND (neonatal OR immature) AND "oligodendrocyte" AND (rat OR mouse) AND 2018:2026[dp]
+Q-j  count=4   WWOX AND (minigene OR "splicing reporter" OR "splice site" OR "aberrant splicing" OR "exon skipping") AND (c.517-2A OR "splice variant" OR "splice-site")
+     -> 21983861 (breast cancer alterations), 38407561 (clinical splice-site case), 42721537 (clinical case series), 30853297 (clinical variants); none a splicing reporter
+
+# Europe PMC (REST, 2026-12-04): scripts and outputs in this folder
+E-Q1 abstract/title: drug x lineage x age            hitCount 21
+E-Q2 abstract/title: drug x lineage                  hitCount 102
+E-Q3 full text, open access: drug x lineage x age x route   hitCount 1163 (1000 retrieved, relevance order)
+E-Q4 abstract/title: drug x age x myelin/oligodendro hitCount 13
+Body screen: first 400 of 992 unique PMC ids (Q3 then Q4, relevance order) through NCBI efetch (db=pmc); one sentence must carry a drug name, a route word and an age word, and the body >= 3 oligodendrocyte-lineage words. Europe PMC body route returned 503 or timeouts after the first 89 and was dropped (the 89 rows are not kept).

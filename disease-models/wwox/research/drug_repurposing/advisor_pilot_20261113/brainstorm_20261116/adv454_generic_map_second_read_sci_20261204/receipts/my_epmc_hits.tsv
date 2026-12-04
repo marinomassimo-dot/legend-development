@@ -1,0 +1,124 @@
+query_tag	hitCount	source	id	pmid	pmcid	year	title
+Q1_abs_drug_lineage_age	21	MED	26985043	26985043	PMC4792944	2016	AMPA-Kainate Receptor Inhibition Promotes Neurologic Recovery in Premature Rabbits with Intraventricular Hemorrhage.
+Q1_abs_drug_lineage_age	21	MED	40462216	40462216	PMC12135295	2025	SCN2A gene mutations with epilepsy: single center experience.
+Q1_abs_drug_lineage_age	21	MED	11125001	11125001	PMC6773002	2000	NBQX attenuates excitotoxic injury in developing white matter.
+Q1_abs_drug_lineage_age	21	MED	23982745	23982745		2014	Rat cerebellar slice cultures exposed to bilirubin evidence reactive gliosis, excitotoxicity and impaired myelinogenesis that is prevented by AMPA and TNF-α inhibitors.
+Q1_abs_drug_lineage_age	21	MED	21812016	21812016	PMC3209489	2012	Axon-glia synapses are highly vulnerable to white matter injury in the developing brain.
+Q1_abs_drug_lineage_age	21	MED	17429000	17429000	PMC6672529	2007	White matter axon vulnerability to AMPA/kainate receptor-mediated ischemic injury is developmentally regulated.
+Q1_abs_drug_lineage_age	21	MED	23254278	23254278		2013	Plasma topiramate concentrations resulting from doses associated with neuroprotection against white matter injury and stroke in two strains of rat pups.
+Q1_abs_drug_lineage_age	21	MED	19639524	19639524		2009	Protective effects of topiramate against hyperoxic brain injury in the developing brain.
+Q1_abs_drug_lineage_age	21	MED	26763603	26763603	PMC4758894	2016	Mild systemic inflammation and moderate hypoxia transiently alter neuronal excitability in mouse somatosensory cortex.
+Q1_abs_drug_lineage_age	21	MED	26269645	26269645	PMC4532766	2015	Oligodendrocytes Are Targets of HIV-1 Tat: NMDA and AMPA Receptor-Mediated Effects on Survival and Development.
+Q1_abs_drug_lineage_age	21	MED	16112106	16112106		2005	The effects of AMPA receptor antagonists in models of stroke and neurodegeneration.
+Q1_abs_drug_lineage_age	21	MED	26389893	26389893	PMC4613313	2015	Neuroprotective Strategies after Neonatal Hypoxic Ischemic Encephalopathy.
+Q1_abs_drug_lineage_age	21	MED	19368848	19368848	PMC2696174	2009	Impaired axonal transport and neurofilament compaction occur in separate populations of injured axons following diffuse brain injury in the immature rat.
+Q1_abs_drug_lineage_age	21	MED	15201401	15201401		2004	Brain injury induced by intracerebral injection of interleukin-1beta and tumor necrosis factor-alpha in the neonatal rat.
+Q1_abs_drug_lineage_age	21	MED	16009561	16009561		2005	Topiramate prevents excitotoxic damage in the newborn rodent brain.
+Q1_abs_drug_lineage_age	21	MED	15330341	15330341		2004	Mechanism of acute ischemic injury of oligodendroglia in early myelinating white matter: the importance of astrocyte injury and glutamate release.
+Q1_abs_drug_lineage_age	21	MED	10191304	10191304	PMC6782276	1999	"Synchronized paroxysmal activity in the developing thalamocortical network mediated by corticothalamic projections and ""silent"" synapses."
+Q1_abs_drug_lineage_age	21	MED	19895872	19895872		2010	Neuroprotection of locomotor networks after experimental injury to the neonatal rat spinal cord in vitro.
+Q1_abs_drug_lineage_age	21	MED	16139822	16139822		2005	Neuroprotective effects of topiramate after hypoxia-ischemia in newborn piglets.
+Q1_abs_drug_lineage_age	21	MED	8120580	8120580		1993	Excitation of lumbar motoneurons by the medial longitudinal fasciculus in the in vitro brain stem spinal cord preparation of the neonatal rat.
+Q1_abs_drug_lineage_age	21	MED	8985688	8985688		1996	Characterization of neuronal migration disorders in neocortical structures: I. Expression of epileptiform activity in an animal model.
+Q2_abs_drug_lineage	102	MED	41781676	41781676		2026	ACSS2 maintains oligodendrocyte progenitor cell pool and is required for myelination during development and aging.
+Q2_abs_drug_lineage	102	MED	29175488	29175488		2018	Influence of the epileptiform discharge microenvironment on the differentiation of oligodendrocyte precursor cells.
+Q2_abs_drug_lineage	102	PPR	PPR1374985			2026	A homozygous start-codon variant in PEX10 presenting as West syndrome: a case report
+Q2_abs_drug_lineage	102	MED	26985043	26985043	PMC4792944	2016	AMPA-Kainate Receptor Inhibition Promotes Neurologic Recovery in Premature Rabbits with Intraventricular Hemorrhage.
+Q2_abs_drug_lineage	102	MED	42568280	42568280		2026	Asparagine synthetase deficiency: clinical features and experience with asparagine supplementation.
+Q2_abs_drug_lineage	102	MED	40462216	40462216	PMC12135295	2025	SCN2A gene mutations with epilepsy: single center experience.
+Q2_abs_drug_lineage	102	MED	40103938	40103938	PMC11913685	2025	Gene mutations linked to drug-resistant epilepsy in astrocytoma.
+Q2_abs_drug_lineage	102	MED	23982745	23982745		2014	Rat cerebellar slice cultures exposed to bilirubin evidence reactive gliosis, excitotoxicity and impaired myelinogenesis that is prevented by AMPA and TNF-α inhibitors.
+Q2_abs_drug_lineage	102	MED	41036177	41036177	PMC12483584	2025	Systemic increase of AMPA receptors associated with cognitive impairment of long COVID.
+Q2_abs_drug_lineage	102	MED	36312663	36312663	PMC9595224	2022	Neurological Manifestations of Chronic Methadone Maintenance Therapy: A Case Report and Literature Review.
+Q2_abs_drug_lineage	102	MED	38135344	38135344		2024	TREX-1 related Aicardi-Goutières syndrome improved by Janus kinase inhibitor.
+Q2_abs_drug_lineage	102	MED	26577399	26577399		2016	Developmental cuprizone exposure impairs oligodendrocyte lineages differentially in cortical and white matter tissues and suppresses glutamatergic neurogenesis signals and synaptic plasticity in the hippocampal dentate gyrus of rats.
+Q2_abs_drug_lineage	102	MED	15128855	15128855	PMC6729451	2004	Glutamate receptor-mediated oligodendrocyte toxicity in periventricular leukomalacia: a protective role for topiramate.
+Q2_abs_drug_lineage	102	MED	11125001	11125001	PMC6773002	2000	NBQX attenuates excitotoxic injury in developing white matter.
+Q2_abs_drug_lineage	102	MED	9760116	9760116		1998	Multiple classes of the oligodendrocyte lineage are highly vulnerable to excitotoxicity.
+Q2_abs_drug_lineage	102	MED	31019917	31019917	PMC6465744	2019	Ketamine's Effects on the Glutamatergic and GABAergic Systems: A Proteomics and Metabolomics Study in Mice.
+Q2_abs_drug_lineage	102	MED	34698933	34698933		2022	GABRB3-related epilepsy: novel variants, clinical features and therapeutic implications.
+Q2_abs_drug_lineage	102	MED	10926962	10926962		2000	White matter injury in spinal cord ischemia: protection by AMPA/kainate glutamate receptor antagonism.
+Q2_abs_drug_lineage	102	MED	21812016	21812016	PMC3209489	2012	Axon-glia synapses are highly vulnerable to white matter injury in the developing brain.
+Q2_abs_drug_lineage	102	MED	12218414	12218414		2002	Grey matter and white matter ischemic damage is reduced by the competitive AMPA receptor antagonist, SPD 502.
+Q2_abs_drug_lineage	102	MED	26269645	26269645	PMC4532766	2015	Oligodendrocytes Are Targets of HIV-1 Tat: NMDA and AMPA Receptor-Mediated Effects on Survival and Development.
+Q2_abs_drug_lineage	102	MED	28063880	28063880		2017	GluR3B Ab's induced oligodendrocyte precursor cells excitotoxicity via mitochondrial dysfunction.
+Q2_abs_drug_lineage	102	MED	17429000	17429000	PMC6672529	2007	White matter axon vulnerability to AMPA/kainate receptor-mediated ischemic injury is developmentally regulated.
+Q2_abs_drug_lineage	102	MED	26763603	26763603	PMC4758894	2016	Mild systemic inflammation and moderate hypoxia transiently alter neuronal excitability in mouse somatosensory cortex.
+Q2_abs_drug_lineage	102	MED	12743362	12743362	PMC164527	2003	Calcium-permeable AMPA/kainate receptors mediate toxicity and preconditioning by oxygen-glucose deprivation in oligodendrocyte precursors.
+Q2_abs_drug_lineage	102	MED	11404409	11404409	PMC6762765	2001	Ampa/kainate receptor activation mediates hypoxic oligodendrocyte death and axonal injury in cerebral white matter.
+Q2_abs_drug_lineage	102	MED	32752208	32752208	PMC7465165	2020	Diagnosis and Management of Type 1 Sialidosis: Clinical Insights from Long-Term Care of Four Unrelated Patients.
+Q2_abs_drug_lineage	102	MED	23254278	23254278		2013	Plasma topiramate concentrations resulting from doses associated with neuroprotection against white matter injury and stroke in two strains of rat pups.
+Q2_abs_drug_lineage	102	MED	15925103	15925103		2005	AMPA/kainate receptors mediate axonal morphological disruption in hypoxic white matter.
+Q2_abs_drug_lineage	102	MED	34258135	34258135	PMC8260484	2021	Cerebral folate deficiency in two siblings caused by biallelic variants including a novel mutation of <i>FOLR1</i> gene: Intrafamilial heterogeneity following early treatment and the role of ketogenic diet.
+Q2_abs_drug_lineage	102	MED	29651133	29651133	PMC5897555	2018	Refined protocols of tamoxifen injection for inducible DNA recombination in mouse astroglia.
+Q2_abs_drug_lineage	102	MED	16112106	16112106		2005	The effects of AMPA receptor antagonists in models of stroke and neurodegeneration.
+Q2_abs_drug_lineage	102	MED	9519278	9519278		1998	2,3-Dihydroxy-6-nitro-7-sulfamoyl-benzo(F)-quinoxaline (NBQX) increases fibroblast growth factor mRNA levels after contusive spinal cord injury.
+Q2_abs_drug_lineage	102	MED	28966065	28966065		2018	Involvement of neuronal and glial activities in control of the extracellular d-serine concentrations by the AMPA glutamate receptor in the mouse medial prefrontal cortex.
+Q2_abs_drug_lineage	102	MED	19639524	19639524		2009	Protective effects of topiramate against hyperoxic brain injury in the developing brain.
+Q2_abs_drug_lineage	102	MED	12365832	12365832		2002	Glutamate AMPA receptor antagonist treatment for ischaemic stroke.
+Q2_abs_drug_lineage	102	MED	33798315	33798315		2021	[Influence of electroacupuncture on the expression of AMPA receptor subunit GluR1 in the spinal injured area of the rats with acute spinal cord injury].
+Q2_abs_drug_lineage	102	MED	7965063	7965063	PMC6577225	1994	Dose-dependent reduction of tissue loss and functional impairment after spinal cord trauma with the AMPA/kainate antagonist NBQX.
+Q2_abs_drug_lineage	102	MED	17229577	17229577		2007	Excitotoxicity in a chronic model of multiple sclerosis: Neuroprotective effects of cannabinoids through CB1 and CB2 receptor activation.
+Q2_abs_drug_lineage	102	MED	19368848	19368848	PMC2696174	2009	Impaired axonal transport and neurofilament compaction occur in separate populations of injured axons following diffuse brain injury in the immature rat.
+Q2_abs_drug_lineage	102	MED	34102826	34102826		2021	[Clinical features of epilepsy in children with IRF2BPL gene variation].
+Q2_abs_drug_lineage	102	MED	26389893	26389893	PMC4613313	2015	Neuroprotective Strategies after Neonatal Hypoxic Ischemic Encephalopathy.
+Q2_abs_drug_lineage	102	MED	15130951	15130951		2004	Simultaneous neuroprotection and blockade of inflammation reverses autoimmune encephalomyelitis.
+Q2_abs_drug_lineage	102	MED	15330341	15330341		2004	Mechanism of acute ischemic injury of oligodendroglia in early myelinating white matter: the importance of astrocyte injury and glutamate release.
+Q2_abs_drug_lineage	102	MED	15042683	15042683		2004	5-fluorouracil-induced oligodendrocyte death and inhibitory effect of cycloheximide, Trolox, and Z-VAD-FMK in murine cortical culture.
+Q2_abs_drug_lineage	102	MED	16009561	16009561		2005	Topiramate prevents excitotoxic damage in the newborn rodent brain.
+Q2_abs_drug_lineage	102	ETH	274192			2003	Mechanisms of Zn2+- and excitotoxin-induced oligodendrocyte progenitor cell injury
+Q2_abs_drug_lineage	102	MED	9870974	9870974	PMC6782398	1999	2,3-Dihydroxy-6-nitro-7-sulfamoyl-benzo(f)quinoxaline reduces glial loss and acute white matter pathology after experimental spinal cord contusion.
+Q2_abs_drug_lineage	102	MED	9500601	9500601		1998	Oligodendrocytes from forebrain are highly vulnerable to AMPA/kainate receptor-mediated excitotoxicity.
+Q2_abs_drug_lineage	102	MED	12490009	12490009		2002	Both MK801 and NBQX reduce the neuronal damage after impact-acceleration brain injury.
+Q2_abs_drug_lineage	102	MED	19895872	19895872		2010	Neuroprotection of locomotor networks after experimental injury to the neonatal rat spinal cord in vitro.
+Q2_abs_drug_lineage	102	MED	17342781	17342781		2007	Kainic acid triggers oligodendrocyte precursor cell proliferation and neuronal differentiation from striatal neural stem cells.
+Q2_abs_drug_lineage	102	MED	23553703	23553703	PMC4120886	2013	Reduced extracellular zinc levels facilitate glutamate-mediated oligodendrocyte death after trauma.
+Q2_abs_drug_lineage	102	MED	15201401	15201401		2004	Brain injury induced by intracerebral injection of interleukin-1beta and tumor necrosis factor-alpha in the neonatal rat.
+Q2_abs_drug_lineage	102	MED	8994060	8994060	PMC6573164	1997	Role of NMDA and non-NMDA ionotropic glutamate receptors in traumatic spinal cord axonal injury.
+Q2_abs_drug_lineage	102	MED	28815446	28815446	PMC5559406	2017	A human PET study of [<sup>11</sup>C]HMS011, a potential radioligand for AMPA receptors.
+Q2_abs_drug_lineage	102	PMC	PMC7607343		PMC7607343	2020	O22 An inflammatory journey from brain to skin: a case of En Coupe De Sabre scleroderma presenting with raised intracranial pressure, seizures, and uveitis
+Q2_abs_drug_lineage	102	MED	25914618	25914618	PMC4391264	2015	Potentiation of NMDA receptor-mediated transmission in striatal cholinergic interneurons.
+Q2_abs_drug_lineage	102	MED	10648723	10648723	PMC6774174	2000	Mechanisms of ionotropic glutamate receptor-mediated excitotoxicity in isolated spinal cord white matter.
+Q2_abs_drug_lineage	102	MED	8531221	8531221		1995	AMPA receptors shape Ca2+ responses in cortical oligodendrocyte progenitors and CG-4 cells.
+Q2_abs_drug_lineage	102	MED	10407058	10407058	PMC6783104	1999	Novel injury mechanism in anoxia and trauma of spinal cord white matter: glutamate release via reverse Na+-dependent glutamate transport.
+Q2_abs_drug_lineage	102	MED	7927651	7927651		1994	Excitatory amino acid receptors in glial progenitor cells: molecular and functional properties.
+Q2_abs_drug_lineage	102	MED	11720790	11720790		2001	Na(+)-K(+)-ATPase inhibition and depolarization induce glutamate release via reverse Na(+)-dependent transport in spinal cord white matter.
+Q2_abs_drug_lineage	102	MED	16139822	16139822		2005	Neuroprotective effects of topiramate after hypoxia-ischemia in newborn piglets.
+Q2_abs_drug_lineage	102	MED	22027603	22027603		2011	[Modern methods of neurovisualization and preventive treatment of migraine].
+Q2_abs_drug_lineage	102	MED	18687344	18687344		2008	Traditional AMPA receptor antagonists partially block Na v1.6-mediated persistent current.
+Q2_abs_drug_lineage	102	MED	12682273	12682273		2003	Human T cells express a functional ionotropic glutamate receptor GluR3, and glutamate by itself triggers integrin-mediated adhesion to laminin and fibronectin and chemotactic migration.
+Q2_abs_drug_lineage	102	MED	18754924	18754924		2008	Acute encephalopathy with biphasic seizures and late restricted diffusion on MRI in a Japanese child living in the USA.
+Q2_abs_drug_lineage	102	MED	14751777	14751777		2004	Antiapoptotic signaling by a remyelination-promoting human antimyelin antibody.
+Q2_abs_drug_lineage	102	MED	10663390	10663390		2000	Non-N-methyl-D-aspartate (NMDA) receptor antagonist 1,2,3, 4-tetrahydro-6-nitro-2,3-dioxo-benzo(f)quinoxaline-7-sulphonamide (NBQX) decreases functional disorders in cytotoxic brain oedema.
+Q2_abs_drug_lineage	102	MED	22584867	22584867	PMC3427857	2012	Convergent functional genomics of schizophrenia: from comprehensive understanding to genetic risk prediction.
+Q2_abs_drug_lineage	102	MED	15144859	15144859		2004	Concentrations of glutamate released following spinal cord injury kill oligodendrocytes in the spinal cord.
+Q2_abs_drug_lineage	102	MED	14575882	14575882		2003	Intracerebral injection of AMPA causes axonal damage in vivo.
+Q2_abs_drug_lineage	102	MED	9217092	9217092		1997	Delayed antagonism of AMPA/kainate receptors reduces long-term functional deficits resulting from spinal cord trauma.
+Q2_abs_drug_lineage	102	MED	8545082	8545082		1995	Functional brain block preparation of the rat auditory cortex.
+Q2_abs_drug_lineage	102	MED	21770930	21770930		2011	Pathophysiology of chronic migraine and mode of action of preventive medications.
+Q2_abs_drug_lineage	102	MED	1350497	1350497		1992	Synaptic potentials and effects of amino acid antagonists in the auditory cortex.
+Q2_abs_drug_lineage	102	MED	1982216	1982216		1990	Contribution of quisqualate/kainate and NMDA receptors to excitatory synaptic transmission in the rat's visual cortex.
+Q2_abs_drug_lineage	102	MED	9236718	9236718		1997	Rapid alteration of tau in oligodendrocytes after focal ischemic injury in the rat: involvement of free radicals.
+Q2_abs_drug_lineage	102	MED	7916138	7916138		1994	Long-term potentiation in the auditory cortex of adult rats.
+Q2_abs_drug_lineage	102	MED	9796285	9796285		1998	[Glutamate neurotoxicity during spinal cord ischemia--neuroprotective effects of glutamate receptor antagonists].
+Q2_abs_drug_lineage	102	MED	9453219	9453219		1997	Optical imaging of dynamic horizontal spread of excitation in rat auditory cortex slices.
+Q2_abs_drug_lineage	102	MED	10191304	10191304	PMC6782276	1999	"Synchronized paroxysmal activity in the developing thalamocortical network mediated by corticothalamic projections and ""silent"" synapses."
+Q2_abs_drug_lineage	102	MED	11746386	11746386		2001	3-Ureidopropionate contributes to the neuropathology of 3-ureidopropionase deficiency and severe propionic aciduria: a hypothesis.
+Q2_abs_drug_lineage	102	MED	15062988	15062988		2004	Distinct glutamate receptors govern differential levels of nitric oxide production in a layer-specific manner in the rat cerebellar cortex.
+Q2_abs_drug_lineage	102	MED	10564367	10564367		1999	Acetylcholine suppresses the spread of excitation in the visual cortex revealed by optical recording: possible differential effect depending on the source of input.
+Q2_abs_drug_lineage	102	MED	9498236	9498236		1998	Efficacy of glutamate receptor antagonists in the management of functional disorders in cytotoxic brain oedema induced by hexachlorophene.
+Q2_abs_drug_lineage	102	MED	12106052	12106052		1990	The Involvement of N-Methyl-D-Aspartate Receptors in Induction and Maintenance of Long-Term Potentiation in Rat Visual Cortex.
+Q2_abs_drug_lineage	102	MED	2366952	2366952		1990	Long-term synaptic changes in rat cerebellar slices reflected in extracellular K+ activity.
+Q2_abs_drug_lineage	102	MED	8120580	8120580		1993	Excitation of lumbar motoneurons by the medial longitudinal fasciculus in the in vitro brain stem spinal cord preparation of the neonatal rat.
+Q2_abs_drug_lineage	102	MED	8985688	8985688		1996	Characterization of neuronal migration disorders in neocortical structures: I. Expression of epileptiform activity in an animal model.
+Q2_abs_drug_lineage	102	MED	1362731	1362731		1992	Fast inhibitory postsynaptic potentials and responses to inhibitory amino acids of sympathetic preganglionic neurons in the adult cat.
+Q2_abs_drug_lineage	102	MED	1349038	1349038		1992	Presynaptic modulation by GABAB receptors of glutamatergic excitation and GABAergic inhibition of neostriatal neurons.
+Q2_abs_drug_lineage	102	MED	1675672	1675672		1991	Synaptic responses of guinea pig cingulate cortical neurons in vitro.
+Q2_abs_drug_lineage	102	MED	1978337	1978337		1990	Excitatory synaptic currents in Purkinje cells.
+Q2_abs_drug_lineage	102	MED	9007547	9007547		1996	Spatial pattern of evoked synaptic excitation in the mouse neostriatum in vitro.
+Q2_abs_drug_lineage	102	MED	1363285	1363285		1992	The effects of selective glutamate receptor antagonists on synchronized firing bursts in layer III of rat visual cortex.
+Q2_abs_drug_lineage	102	MED	8105549	8105549		1993	Depression of glutamatergic and GABAergic synaptic responses in striatal spiny neurons by stimulation of presynaptic GABAB receptors.
+Q2_abs_drug_lineage	102	MED	8389838	8389838		1993	Actions of 5-hydroxytryptamine on neurons of the rat cingulate cortex.
+Q2_abs_drug_lineage	102	MED	7673598	7673598		1995	Membrane properties and synaptic potentials in rat sympathetic preganglionic neurons studied in horizontal spinal cord slices in vitro.
+Q2_abs_drug_lineage	102	MED	8734614	8734614		1996	Intracellular blockade of inhibitory synaptic responses in visual cortical layer IV neurons.
+Q2_abs_drug_lineage	102	MED	1359027	1359027		1992	Calcium transients evoked by climbing fiber and parallel fiber synaptic inputs in guinea pig cerebellar Purkinje neurons.
