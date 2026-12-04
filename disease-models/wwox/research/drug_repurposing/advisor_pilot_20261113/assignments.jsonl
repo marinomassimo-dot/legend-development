@@ -951,3 +951,6 @@
 {"assessment": "HOST", "id": "ADV-417", "key": "replication-check-of-class-contrasts-in-other-published-series-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:19:41Z"}
 {"assessment": "HOST", "id": "ADV-418", "key": "joint-resource-plan-v1-1-with-replacement-brief-and-partner-index-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:28:32Z"}
 {"assessment": "HOST", "id": "ADV-419", "key": "comorbidity-mechanism-map-vision-sleep-feeding-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:40:07Z"}
+{"assessment": "HOST", "id": "ADV-420", "key": "joint-plan-v1-1-second-reader-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:56:30Z"}
+{"assessment": "HOST", "id": "ADV-421", "key": "after-rank-1-decision-map-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:56:30Z"}
+{"assessment": "HOST", "id": "ADV-422", "key": "comorbidity-endpoints-feasibility-in-myelin-and-pup-briefs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:56:30Z"}
