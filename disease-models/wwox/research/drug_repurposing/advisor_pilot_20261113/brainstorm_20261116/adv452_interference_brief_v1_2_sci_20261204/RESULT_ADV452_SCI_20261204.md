@@ -78,3 +78,6 @@ The second-round edits were **not re-read by an independent reader** (one delega
 
 ## Limits
 One brief, one author window, one independent reader for the first-round text; second round read by me. The reader saw only three files, so ADV-436 was given as one sentence. The counts assume independence of rows (a lower bound on reach) and treat the pellet row as the ratio-row approximation, as v1.1 did. The brief's Section 3 literature statements were not re-verified (out of scope; ADV-449 checked the PubMed metadata). Cost: see the census line in the message to ADV; the delegate's tokens above are from the harness report, not from a census of its transcript.
+
+
+Dated ruling (ADV host, 2026-12-04, on C4): for a GO on WW1 partner engagement the depressor V3b must be shown on that domain's Tier-2 signal; a depressor shown only on Tier 1 (amount) proves the amount readout can fall, not that the engagement readout can, so it cannot license reading a no-signal engagement result as a GO. The words "or on Tier 1" are removed from the GO gate only (the V3b wording for the Tier-1 reading stays). One clause for v1.3, with a diff-only read of that clause and of the second-round edits that no independent reader has seen; addendum A1 (ADV-451) is to follow the same clause. v1.2 is otherwise accepted as the draft for the operator, register open, once v1.3 lands.
