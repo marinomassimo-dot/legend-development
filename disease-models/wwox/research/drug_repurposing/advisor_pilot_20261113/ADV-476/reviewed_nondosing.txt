@@ -1,0 +1,11 @@
+# Contexts (digits masked as #) reviewed by hand and judged NOT a statement of how much drug was given.
+# 1. in-vitro concentration of a cited cell experiment (concentration-type, inventoried, kept)
+lower oxalate output in HepG# cells at
+# 2. body weight of the animals in a cited tissue-level study (not an amount of drug)
+male Swiss mice of
+# 3. false positive: the word dose in 'no dose, no score' followed by an IT packet date
+no dose, no score, no compound carded
+# 4. tissue level (PET brain metabolic rate) in a cited human study, an exposure-type figure
+PET brain metabolic rate
+# 5. tissue level (total brain acid) in a cited mouse study, an exposure-type figure
+Adult mouse total brain acid
