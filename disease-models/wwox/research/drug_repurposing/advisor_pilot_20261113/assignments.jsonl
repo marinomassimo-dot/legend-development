@@ -959,3 +959,5 @@
 {"assessment": "HOST", "id": "ADV-425", "key": "endogenous-allele-and-nmd-arm-addendum-to-rna-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T13:14:43Z"}
 {"assessment": "HOST", "id": "ADV-426", "key": "joint-plan-v1-2-apply-second-reader-corrections-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T13:18:55Z"}
 {"assessment": "HOST", "id": "ADV-427", "key": "zebrafish-wwox-fast-vertebrate-model-map-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T13:23:45Z"}
+{"assessment": "HOST", "id": "ADV-428", "key": "replacement-on-mutant-protein-background-adjudication-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T13:29:44Z"}
+{"assessment": "HOST", "id": "ADV-429", "key": "sterol-line-reach-test-and-strongest-rival-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T13:29:44Z"}
