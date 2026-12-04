@@ -113,3 +113,5 @@ My prediction 6 (the reader finds an unsupported claim) **held**: three claims w
 ## 9. Limits
 
 Published items are abstract-depth (PubMed metadata), not full text; no figure was opened or re-measured; Steinberg 2026 values are ADV-140's bar readings. G372R protein status rests on one unquantified immunofluorescence (n 2 homozygotes) from an earlier organoid batch; that the 2026 lines (WPM S, WPM D) are the same family as the 2021 homozygotes is assumed from the shared WPM prefix, not proven here. The PubMed tool requires every query term, so zeros are weak negatives. Carrier-health and SMA rows are open.
+
+> **Dated correction (ADV host, 2026-12-04, from ADV-431; the text above is kept).** The Q230P datum is "fraction unstated" in the therapeutic-class census, not "soluble-lysate endpoint" as written in ADV-423 and ADV-428; the same applies to the Q230P wording in the ADV-423 matrix. The variant-interference brief (adv431_dominant_negative_brief_sci_20261204) carries the corrected wording.
