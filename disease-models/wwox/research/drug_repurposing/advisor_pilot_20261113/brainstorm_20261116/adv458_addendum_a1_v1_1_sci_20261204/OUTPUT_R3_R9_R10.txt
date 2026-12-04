@@ -1,0 +1,15 @@
+t critical one-sided 95 percent: {2: 2.92, 3: 2.3534, 4: 2.1318, 5: 2.015, 6: 1.9432, 7: 1.8946}
+check one-row reach vs the brief's printed 0.902 (k=3, sd .08), 0.782 (k=3, sd .10), 0.950 (k=4, sd .10):  0.902 0.782 0.95
+16 rows, sd 0.12, k=6 reach: 0.8032
+rows 16: smallest k at sd [0.06, 0.08, 0.1, 0.12, 0.15] -> [4, 4, 5, 6, None]
+rows 20: smallest k at sd [0.06, 0.08, 0.1, 0.12, 0.15] -> [4, 4, 5, 7, None]
+rows 28: smallest k at sd [0.06, 0.08, 0.1, 0.12, 0.15] -> [4, 5, 6, 7, None]
+R3 sentence: 28 rows vs 20 rows at 0.08 / 0.10 / 0.12: [(0.08, 5, 4), (0.1, 6, 5), (0.12, 7, 7)]
+A1 table (16 rows) 4/4/5/6/above 8 : [4, 4, 5, 6, None] ; 28 rows 4/5/6/7/above 8 : [4, 5, 6, 7, None] ; 20 rows 4/4/5/7/above 8 : [4, 4, 5, 7, None]
+CDS start (transcript, 1-based): 126 protein length 414
+codon 202 (c.604-606): GTG V ; protein residue 202: V
+junction codon c.604,c.605 + c.792: GTA V
+c.606_791del and c.607_792del give the same protein: True ; length 352
+product equals wild type without residues 203-264: True
+residue 203: P residue 264: R
+Tyr287 codon c.859-861: TAT Y ; residue 287: Y ; exon 8 is c.792-1056: True
