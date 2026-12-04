@@ -1,0 +1,18 @@
+Targeted comparison
+## Ganaxolone
+Seizure circuits
+Comparator for tonic inhibition
+**Why it matters**A direct comparison can ask whether increasing tonic current helps in the affected circuit given its native chloride gradient.
+**What is still uncertain**Circulating steroid levels do not establish the direction of neural inhibition or who may respond. The published inhibitory-current recordings use a high-chloride pipette solution, which does not measure the native gradient, and the model's leak reversal (−60 mV) differs from the observed knockout resting potential (−73.62 mV). A shunt control that lets the GABA reversal follow the membrane potential is zero by construction.
+**What would move it forward**Compare native GABA reversal relative to spike threshold and tonic current in the same affected population. In silico, keep the shunt and compare a short burst, interval and new event with a continuous train before ranking ganaxolone against a Kv3 probe.
+Link to this analysis [->#analysis-ganaxolone]Related investigation [->#INV-10]
+Evidence and scientific detail
+Retain as a symptomatic antiseizure research comparator. Plasma and hippocampal changes can oppose each other, and separate-ligand responses do not give a fixed sign for C19 substrate-to-product substitution. Reopen for a measured WWOX neural mixture that impairs inhibition and is corrected by physiological add-back.
+- Native conductance and chloride recovery [->repo:disease-models/wwox/research/drug_repurposing/ganaxolone_chloride_recovery_20261123/README.md]
+- Quantitative transfer and sign-changing prediction [->repo:disease-models/wwox/research/drug_repurposing/ganaxolone_tonic_conductance_20261123/README.md]
+- Details and conventions [->repo:disease-models/wwox/research/drug_repurposing/ganaxolone_steroid_biomarker_20261123/README.md]
+- PAQR and progenitor fate [->repo:disease-models/wwox/research/drug_repurposing/ganaxolone_paqr_survival_20261123/README.md]
+- Geometry and competing explanations [->repo:disease-models/wwox/research/drug_repurposing/ganaxolone_opc_geometry_20261123/README.md]
+- Metabolic test [->repo:disease-models/wwox/research/drug_repurposing/ganaxolone_steroid_flux_20261123/README.md]
+- Disposition and replay [->repo:disease-models/wwox/research/drug_repurposing/continuous_compounds/ganaxolone/neurosteroid_replacement_and_disposition_20261127.md]
+- Reviewed corrections, 2026-12-04 [->repo:disease-models/wwox/research/drug_repurposing/continuous_compounds/ganaxolone/reviewed_delta_20261204.md]

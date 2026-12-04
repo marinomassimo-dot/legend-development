@@ -1,0 +1,19 @@
+object	identifiers	route	http_result	depth_reached	sha256_prefix_of_local_copy	date
+Wang 2012	PMID 22193544; PMC3354054	ADV-471 (PMC efetch XML, body present; body re-confirmed here)	200	open full text	-	2026-12-04
+Chang 2015	PMID 25650666; PMC4414138	PMC efetch XML, body present	200	open full text (Fig. 5 legend D read)	834f6047dc2d208c	2026-12-04
+Hernandez 2019 final text	PMID 30918111; DOI 10.1126/scitranslmed.aat3005	laboratory-hosted PDF linked by the dossier	200 (application/pdf, 18 pages)	final published text, full	9b8a31512f024a57	2026-12-04
+Hernandez 2019 supplement (fig. S2G, S9A-B)	PMC7961212 bin files	PMC instance bin docx (one request; the same host had returned a challenge page for another PMC supplement)	200 but reCAPTCHA HTML page	NOT REACHED (route stopped)	-	2026-12-04
+Gamache 2019	PMID 31171783; PMC6554306	PMC efetch XML, body present	200	open full text	-	2026-12-04
+Sugiura 2022	PMID 35121635; PMC8944237	PMC efetch XML (no body); PMC HTML page; Europe PMC fullTextXML; Europe PMC pdf=render; Europe PMC preprint search; journal PDF (ADV-471, not retried)	200 no body; 200 reCAPTCHA page; 500; 403; 0 hits; 403 (ADV-471)	abstract only; panel level NOT REACHED	-	2026-12-04
+Bjorkli 2022	PMID 36052130; PMC9426773	PMC efetch XML, body present	200	open full text (Fig. 2I legend and CSF text read)	1dff85a248879bdf	2026-12-04
+Otvos 1994	PMID 7534834; DOI 10.1002/jnr.490390607	PubMed efetch abstract	200	abstract (full text closed; none requested)	5dbf5333ad161ba9	2026-12-04
+Kieran 2007	PMID 17634493; DOI 10.1200/JCO.2006.09.4243	PubMed abstract (ADV-471)	200	abstract (the dossier cites the abstract)	-	2026-12-04
+Progeria trial main text	PMID 23012407; PMC3478615; DOI 10.1073/pnas.1202529109	PMC efetch XML (no body, PDF-only record); PMC HTML page	200; 200	main text full (HTML page)	7e4e6b64718c3082 (HTML)	2026-12-04
+Progeria trial supplement (Table S6, Fig. S4B-C)	PMC3478615 SI PDF; PNAS suppl; Europe PMC supplementaryFiles	PMC bin PDF; pnas.org suppl; Europe PMC REST	200 reCAPTCHA page; 403; not open access message	NOT REACHED (routes stopped)	-	2026-12-04
+US label	DailyMed set id 97391d0c-943e-4c5a-8423-68e163aa7f50	DailyMed SPL XML v2	200	full label (adverse-reaction table read)	bd9b26abed48f1e5	2026-12-04
+EMA assessment report	zokinvy EPAR public assessment report	ema.europa.eu PDF	200 (140 pages)	full	7df6d8fcd595fe4a	2026-12-04
+PK supplement	JCI Insight 2025 PMID 39625789; DOI 10.1172/jci.insight.182704; PMC11721293	CloudFront PDF linked by the dossier	200 (23 pages)	full supplement (Tables 3A and 3B read)	185612fa9fdc84e2	2026-12-04
+PMC4981022	PMID 27551439; DOI 10.1038/cddiscovery.2015.3	PMC efetch XML, body present	200	open full text (Introduction read; keyword scan of the body)	bfa8d0bb81568b9f	2026-12-04
+GSE158681 / GSE158682	GEO	public TPM tables (ADV-471)	200	data, recomputed by ADV-471	-	2026-12-04
+GSE156243	GEO (15 weeks, WiBR3; 2 untreated, 4 KO)	series supplementary count table via NCBI FTP over HTTPS	200	data, recomputed (all ten genes equal)	54259fc10f09567f	2026-12-04
+GSE158684	GEO	six matrix/barcode/feature files via NCBI FTP over HTTPS	200	data; pool level recomputed; class labels not public	1b5e2de95eef52a4 (ctrl matrix); aa422129d7ba922a (ko matrix)	2026-12-04
