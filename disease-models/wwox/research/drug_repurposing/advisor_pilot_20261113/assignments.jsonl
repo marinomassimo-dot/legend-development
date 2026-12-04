@@ -985,3 +985,5 @@
 {"assessment": "HOST", "id": "ADV-451", "key": "in-frame-exon-deleted-products-arm-for-the-interference-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:43:22Z"}
 {"assessment": "HOST", "id": "ADV-452", "key": "interference-brief-v1-2-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:49:45Z"}
 {"assessment": "HOST", "id": "ADV-453", "key": "oth-nc-types-t3-t4-reach-row-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:57:21Z"}
+{"assessment": "HOST", "id": "ADV-454", "key": "generic-lab-map-second-reader-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T16:01:38Z"}
+{"assessment": "HOST", "id": "ADV-455", "key": "addendum-a1-second-read-and-two-checks-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T16:10:43Z"}

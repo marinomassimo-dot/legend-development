@@ -176,3 +176,6 @@ It does not rank laboratories, state capacity, funding, willingness or timing, a
 - **GO action:** record the chosen types and sources by a dated line in the portfolio rows RP-040, RP-041 and RP-015 (done by ADV or the owner of those rows, not here).
 - **NO-GO consequence:** the briefs go out without a stated laboratory type or line source; decisions 3 and 4 stay open; nothing else is lost.
 - **Inconclusive use:** if a reader finds a row that is a recommendation, an availability claim or untraceable, repair it and re-read; the repository table stands on its own.
+
+
+Dated correction (ADV host, 2026-12-04, from ADV-450; the text above is kept): the held Steinberg 2021 paper (PMID 34268881) reports cell-attached recordings in WWOX patient-derived organoid neurons, in addition to the 2026 abstract on hyperexcitability that this map cites; the WWOX-specific lead for a human neural variant-model laboratory therefore rests on both. Source: adv450_generic_lab_capability_sci_20261204/RESULT_ADV450_SCI_20261204.md.
