@@ -1,0 +1,44 @@
+transcript length 2241
+ATG positions (1-based) giving a 414-aa ORF: [126]
+protein length 414 CDS start (1-based transcript) 126
+residues: P47 M114 H173 V202 P203 Q230 N232 S260 R264 F265 Y293 K297 M352 Q353 G372
+exon 1: len 232 mod3 1  c.-124..c.107
+exon 2: len 65 mod3 2  c.108..c.172
+exon 3: len 58 mod3 1  c.173..c.230
+exon 4: len 179 mod3 2  c.231..c.409
+exon 5: len 107 mod3 2  c.410..c.516
+exon 6: len 89 mod3 2  c.517..c.605
+exon 7: len 186 mod3 0  c.606..c.791
+exon 8: len 265 mod3 1  c.792..c.1056
+exon 9: len 1060 mod3 1  c.1057..c.2116
+exons 5-8 total nt: 647  mod3: 2
+
+exons 6-8 (c.517_1056): deleted nt 540; product 234 aa; ends with stop: True
+  first deleted base in codon 173 (position in codon 1); last deleted base in codon 352 (position 3)
+  product residues around the junction: EWQQGA (product positions 171 to 176 )
+  wild-type residues around the cut:    EWHK ... MQQG
+  junction product residue Q173; wild-type residue at codon 173 is H, at codon 352 is M
+  product equals conventional codon-aligned deletion of residues 173_352: False
+  codon-aligned; product == wild type minus residues 173 to 352 : True
+  size difference at 110 Da per residue: 19.8 kDa
+  Y293, K297 in product: see below
+
+exon 7 (c.606_791): deleted nt 186; product 352 aa; ends with stop: True
+  first deleted base in codon 202 (position in codon 3); last deleted base in codon 264 (position 2)
+  product residues around the junction: KNVFTD (product positions 200 to 205 )
+  wild-type residues around the cut:    KNVP ... RFTD
+  junction product residue V202; wild-type residue at codon 202 is V, at codon 264 is R
+  product equals conventional codon-aligned deletion of residues 203_264: True
+  size difference at 110 Da per residue: 6.8 kDa
+  Y293, K297 in product: see below
+
+exon-7 product residue at 231 / 235: Y K  (wild type 293 / 297: Y K )
+bases: c.606 = G  c.792 = A  c.791 = G  c.605 = T
+c.607_792del gives same cDNA as c.606_791del: False
+exon 6-8 product = residues 1-172 + 353-414: True
+
+exons 5-8 skipped (c.410_1056, 647 nt, mod3 = 2): product 311 residues (stop included: True)
+  shared N-terminal residues with wild type: 136
+  product tail after the junction: GANSGIATGSCHHRVLCCCPRTGGSGRDVLQQLLPLHALTRSSERRDGPDPVGAQREADPRTAWQPVRLSGAQSGWAHTPALCVSPHASARAGPLPNVPPTQIRKSKGNKSSHNRVKNLKYQWEAGNSWGKVSLFWGWARHRSLCFLVVACLKVKTCLVCRFRISLEKHQQFSFFYCYRIA*
+  Y33: Y33  Y287: Y287 (in exon 8 c.792..c.1056: codon 287 = c.859..c.861)
+  Y287 deleted by exons 6-8 product (173..352)?  True ; by exon 7 product (203..264)?  False

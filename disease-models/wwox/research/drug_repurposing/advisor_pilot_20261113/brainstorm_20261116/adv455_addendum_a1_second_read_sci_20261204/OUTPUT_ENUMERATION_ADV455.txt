@@ -1,0 +1,37 @@
+combinations enumerated (after removing combinations that cannot occur by definition): 1920
+ordered procedure, outcome counts: {'FALLTHROUGH': 108, 'X0': 960, 'X1': 240, 'X2': 6, 'X3': 1, 'X4': 72, 'X5': 36, 'X6': 36, 'X7': 108, 'X8': 216, 'X9': 137}
+combinations with no branch in the ordered procedure (literal fall-through to the catch-all): 108
+   FALLTHROUGH (True, 'AT_WT', 'PELLETED', True, True, True, True, 'ADV_OTHER_STATEMENT', 'SOME_NS_OR_SIGNAL')
+   FALLTHROUGH (True, 'AT_WT', 'PELLETED', True, True, True, False, 'ADV_OTHER_STATEMENT', 'SOME_NS_OR_SIGNAL')
+   FALLTHROUGH (True, 'AT_WT', 'PELLETED', True, True, False, True, 'ADV_OTHER_STATEMENT', 'SOME_NS_OR_SIGNAL')
+   FALLTHROUGH (True, 'AT_WT', 'PELLETED', True, True, False, False, 'ADV_OTHER_STATEMENT', 'SOME_NS_OR_SIGNAL')
+   FALLTHROUGH (True, 'AT_WT', 'PELLETED', True, False, True, True, 'ADV_OTHER_STATEMENT', 'SOME_NS_OR_SIGNAL')
+   FALLTHROUGH (True, 'AT_WT', 'PELLETED', True, False, True, False, 'ADV_OTHER_STATEMENT', 'SOME_NS_OR_SIGNAL')
+   FALLTHROUGH (True, 'AT_WT', 'PELLETED', False, True, True, True, 'ADV_OTHER_STATEMENT', 'SOME_NS_OR_SIGNAL')
+   FALLTHROUGH (True, 'AT_WT', 'PELLETED', False, True, True, False, 'ADV_OTHER_STATEMENT', 'SOME_NS_OR_SIGNAL')
+  table-header outcomes for these: Counter({('X9',): 108})
+LOW product with no ratio reached mapped to X2 by vacuous truth: 2
+   VACUOUS (True, 'LOW', 'SOLUBLE', True, False, False, False, 'EQUIV', 'ALL_EQUIV_REACHED_NONE')
+   VACUOUS (True, 'LOW', 'NOT_SHOWN', True, False, False, False, 'EQUIV', 'ALL_EQUIV_REACHED_NONE')
+table-header overlaps (>1 row header satisfied; only the order separates them):
+   ('X0', 'X8'): 216 combinations; e.g. (False, 'AT_WT', 'PELLETED', True, True, True, True, 'NOT_SHOWN', 'SOME_NS_OR_SIGNAL')
+   ('X0', 'X7'): 108 combinations; e.g. (False, 'AT_WT', 'PELLETED', False, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+   ('X0', 'X1'): 84 combinations; e.g. (False, 'NOT_DETECTED', 'PELLETED', True, True, True, True, 'ADV_OTHER_STATEMENT', 'SOME_NS_OR_SIGNAL')
+   ('X1', 'X8'): 72 combinations; e.g. (True, 'NOT_DETECTED', 'PELLETED', True, True, True, True, 'NOT_SHOWN', 'SOME_NS_OR_SIGNAL')
+   ('X0', 'X4'): 72 combinations; e.g. (False, 'AT_WT', 'PELLETED', True, True, True, True, 'EQUIV', 'SOME_NS_OR_SIGNAL')
+   ('X0', 'X1', 'X8'): 72 combinations; e.g. (False, 'NOT_DETECTED', 'PELLETED', True, True, True, True, 'NOT_SHOWN', 'SOME_NS_OR_SIGNAL')
+   ('X1', 'X7'): 36 combinations; e.g. (True, 'NOT_DETECTED', 'PELLETED', False, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+   ('X0', 'X5'): 36 combinations; e.g. (False, 'AT_WT', 'PELLETED', True, False, True, True, 'EQUIV', 'SOME_NS_OR_SIGNAL')
+   ('X0', 'X1', 'X7'): 36 combinations; e.g. (False, 'NOT_DETECTED', 'PELLETED', False, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+   ('X0', 'X6'): 33 combinations; e.g. (False, 'AT_WT', 'PELLETED', True, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+   ('X1', 'X4'): 24 combinations; e.g. (True, 'NOT_DETECTED', 'PELLETED', True, True, True, True, 'EQUIV', 'SOME_NS_OR_SIGNAL')
+   ('X0', 'X1', 'X4'): 24 combinations; e.g. (False, 'NOT_DETECTED', 'PELLETED', True, True, True, True, 'EQUIV', 'SOME_NS_OR_SIGNAL')
+   ('X1', 'X5'): 12 combinations; e.g. (True, 'NOT_DETECTED', 'PELLETED', True, False, True, True, 'EQUIV', 'SOME_NS_OR_SIGNAL')
+   ('X1', 'X6'): 12 combinations; e.g. (True, 'NOT_DETECTED', 'PELLETED', True, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+   ('X0', 'X1', 'X5'): 12 combinations; e.g. (False, 'NOT_DETECTED', 'PELLETED', True, False, True, True, 'EQUIV', 'SOME_NS_OR_SIGNAL')
+   ('X0', 'X1', 'X6'): 12 combinations; e.g. (False, 'NOT_DETECTED', 'PELLETED', True, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+   ('X0', 'X2'): 6 combinations; e.g. (False, 'LOW', 'SOLUBLE', True, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+   ('X2', 'X6'): 3 combinations; e.g. (True, 'LOW', 'PELLETED', True, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+   ('X0', 'X2', 'X6'): 3 combinations; e.g. (False, 'LOW', 'PELLETED', True, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+   ('X0', 'X3'): 1 combinations; e.g. (False, 'AT_WT', 'SOLUBLE', True, False, False, False, 'EQUIV', 'ALL_EQUIV_ALL4')
+ordered result NOT among the table-header outcomes: 0
