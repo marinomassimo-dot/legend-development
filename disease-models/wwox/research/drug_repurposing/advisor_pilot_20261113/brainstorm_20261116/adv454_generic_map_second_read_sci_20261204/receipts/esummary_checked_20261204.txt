@@ -1,0 +1,10 @@
+21983861 2012 Med Oncol | first: Ekizoglu S | last: Buyru N | Genetic alterations of the WWOX gene in breast cancer.
+38407561 2024 Am J Med Genet A | first: Nishino M | last: Takada H | Identification of a novel splice-site WWOX variant with paternal uniparental isodisomy in a patient with infantile epileptic encephalopathy.
+42721537 2026 Seizure | first: Guevara J | last: Caraballo R | WWOX-related developmental and epileptic encephalopathy (WOREE): A case series of seven patients from Argentina.
+30853297 2019 Eur J Paediatr Neurol | first: Weisz-Hubshman M | last: Heimer G | Novel WWOX deleterious variants cause early infantile epileptic encephalopathy, severe developmental delay and dysmorphism among Yemenite Jews.
+35103859 2022 Brain Struct Funct | first: Domínguez-Sala E | last: Geijo-Barrientos E | Properties of the epileptiform activity in the cingulate cortex of a mouse model of LIS1 dysfunction.
+33863780 2021 eNeuro | first: Hou B | last: Tzingounis AV | Loss of KCNQ2 or KCNQ3 Leads to Multifocal Time-Varying Activity in the Neonatal Forebrain Ex Vivo.
+33453138 2021 Dev Neurobiol | first: Pires J | last: Meredith RM | Spontaneous synchronous network activity in the neonatal development of mPFC in mice.
+37325697 2023 Front Synaptic Neurosci | first: Ueberbach T | last: Mittmann T | Tonic activation of GABA(B) receptors via GAT-3 mediated GABA release reduces network activity in the developing somatosensory cortex in GAD67-GFP mic
+34268881 2021 EMBO Mol Med | first: Steinberg DJ | last: Aqeilan RI | Modeling genetic epileptic encephalopathies using brain organoids.
+34634460 2021 Neurobiol Dis | first: Breton VL | last: Carlen PL | Altered neocortical oscillations and cellular excitability in an in vitro Wwox knockout mouse model of epileptic encephalopathy.
