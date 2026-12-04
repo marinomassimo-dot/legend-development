@@ -135,3 +135,5 @@ Two partial receipts were prepared and trial-recorded (`fulltext_receipts.py rec
 ## Provenance and cost
 
 Read by me: Europe PMC XML of PMC13288302, PMC10566302, PMC10708182 (and, for quote checks, PMC4600759, PMC6949032, PMC11440516, PMC3302770); PubMed abstracts 15128855, 30355492, 9655812, 15201401; ADV-383 result, table and predictions; held perampanel dossiers of 2026-11-22 and 2026-11-23; MDT verifier table of 2026-11-29; RP-054 row; receipt ledger status for six PMIDs. Source copies are in the job temp folder, not in git. Delegate: sonnet, effort medium, one dispatch.
+
+> **Dated correction (ADV host, 2026-12-04, from ADV-433; the text above is kept).** The Piller 2021 row (PMID 33975920; abstract depth, counts not stated) omits the NBQX arm on wild-type zebrafish; the PMC article page returns the full text (migrated precursors fewer, internodes unchanged in wild type). See `adv433_fish_side_arm_discriminating_power_sci_20261204/RESULT_ADV433_SCI_20261204.md`.
