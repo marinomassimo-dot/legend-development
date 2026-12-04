@@ -1,0 +1,39 @@
+pmc_id	dossier_or_record	first_author_year	efetch_http	efetch_bytes	body_elements	sha256_prefix	route_used_for_the_text_read_here	date
+PMC11089000	prazosin	Rupprecht 2024	200	223212	1	c6ac0abf7c0f	efetch XML	2026-12-04
+PMC3858490	prazosin	Ding 2013	200	100983	1	1208767be87c	efetch XML	2026-12-04
+PMC2699218	prazosin	Hillman 2009	200	126716	1	4b6a4f9d8549	efetch XML	2026-12-04
+PMC3547749	prazosin	Harati 2012	200	130026	1	30099d8fb709	efetch XML	2026-12-04
+PMC5700900	prazosin	Keeshin 2017	200	93204	1	78e087a23b72	efetch XML	2026-12-04
+PMC8019540	prazosin	Hudson 2021	200	48392	1	61dc5ac0ac21	efetch XML	2026-12-04
+PMC4899222	ethyl pyruvate	Moro 2016	200	133954	1	04d871c28420	efetch XML	2026-12-04
+PMC4814373	ethyl pyruvate	Lopalco 2016	200	76668	1	7c8387afe5a3	efetch XML (searched)	2026-12-04
+PMC4365067	ethyl pyruvate	Shin 2015	200	9801	0	41a7735911e1	PMC HTML page (200, 50k chars of text; read)	2026-12-04
+PMC6085627	ethyl pyruvate	He 2018	200	74236	1	93721c31b954	efetch XML	2026-12-04
+PMC7546475	ethyl pyruvate	PLOS ONE 2020 whole blood	200	88617	1	f2e0ac714660	efetch XML (searched)	2026-12-04
+PMC6486347	ethyl pyruvate	JCI retraction notice 2019	200	8359	0	fa690e4e52a1	not re-read here (ADV-471 read the journal web page)	2026-12-04
+PMC7104842	ethyl pyruvate	Hussain 2019	200	178386	1	ea6e0fa2fa11	not re-read here	2026-12-04
+PMC3354054	lonafarnib	Wang 2012	200	96230	1	1697fbd744e2	efetch XML	2026-12-04
+PMC4414138	lonafarnib	Chang 2015	200	102595	1	834f6047dc2d	efetch XML (searched; hash equals ADV-479)	2026-12-04
+PMC7961212	lonafarnib	Hernandez 2019 author manuscript	200	196937	1	9f1c51e8b8f5	efetch XML (searched)	2026-12-04
+PMC6554306	lonafarnib	Gamache 2019	200	118789	1	98bfe748b91c	efetch XML	2026-12-04
+PMC8944237	lonafarnib	Sugiura 2022	200	13752	0	64427d3d5c6d	not retried (ADV-479: HTML page challenge, Europe PMC refused)	2026-12-04
+PMC9426773	lonafarnib	Bjorkli 2022	200	138164	1	1dff85a24887	efetch XML (searched; hash equals ADV-479)	2026-12-04
+PMC3478615	lonafarnib	Gordon 2012 progeria trial	200	15906	0	4fd57d77089d	PMC HTML page (200; text searched)	2026-12-04
+PMC4981022	lonafarnib	Chang 2016 (related article)	200	96216	1	bfa8d0bb8156	efetch XML (searched; hash equals ADV-479)	2026-12-04
+PMC1386237	trimethadione	Tanaka 1987	200	5358	0	bab0fb22dee0	PMC HTML page = metadata and references only (5,856 chars; scanned pages); PMC PDF route: "Preparing to download" challenge page, stopped	2026-12-04
+PMC4596025	trimethadione	Dinday 2015	200	184811	1	1259ed75f131	not re-read here	2026-12-04
+PMC6793706	trimethadione	Warren and Jones 1997	200	7049	0	14db5690ad08	PMC HTML page (200, 88k chars of text; read)	2026-12-04
+PMC293216	trimethadione	Waddell and Butler 1959	200	4706	0	ee3719f2e724	not re-read here (ADV-469 read a public PDF)	2026-12-04
+PMC8609180	trimethadione	Breton 2021	200	153423	1	b01bfa4f6a9c	not re-read here	2026-12-04
+PMC13343157	trimethadione	Obeid 2026	200	170134	1	7bea83346b70	efetch XML (searched)	2026-12-04
+PMC4803205	D-serine	Meunier 2016	200	135328	1	09512b088395	not re-read here	2026-12-04
+PMC9365314	D-serine	Bossi 2022	200	215340	1	a849c6d5b53e	not re-read here	2026-12-04
+PMC7532172	D-serine	Beesley 2020	200	100142	1	24b2d314521f	efetch XML (searched); Reporting Summary PDF from the publisher supplement host (200, sha 'de91e772e173')	2026-12-04
+PMC6443828	D-serine	Ma 2019	200	92572	1	11d58d3eeffd	not re-read here	2026-12-04
+PMC6619718	D-serine	Klatte 2013	200	9147	0	ae9a66736944	PMC HTML page (200, 88k chars of text; read)	2026-12-04
+PMC6233196	D-serine	Grand 2018	200	123336	1	f5c975277d84	not re-read here	2026-12-04
+PMC6356450	bovine lactoferrin	ELFIN 2019	200	115123	1	80362098180d	not re-read here	2026-12-04
+PMC7096260	bovine lactoferrin	Ochoa 2020	200	137654	1	660b93bb4f8d	not re-read here	2026-12-04
+PMC4284122	bovine lactoferrin	van de Looij 2015	200	121924	1	c92bd2d54b57	not re-read here	2026-12-04
+PMC4451802	bovine lactoferrin	Wang 2015	200	78499	1	560079c80b9a	efetch XML (searched)	2026-12-04
+PMC6199407	bovine lactoferrin (held-record primary)	Cheli 2018	200	10500	0	325d30d47176	PMC HTML page (200, 88k chars of text; read)	2026-12-04
