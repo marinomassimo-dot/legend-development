@@ -38,3 +38,6 @@ Outcome of check: checked and changed (no external report involved).
 
 ## Files
 `PARTNER_INDEX_V3_4_20261204.md`; `PARTNER_INDEX_V3_4_20261204_PARTNER_COPY.md` (step 1); `partner_package_index/PARTNER_INDEX_V3_4_20261204.md` (step 2 + Annex); `ANNEX_PARTNER_INDEX_V3_4_20261204_adv462.txt`; `MAPPING_*_adv462.tsv` (2); `LOG_build_adv462.txt`, `LOG_check_index_adv462.txt`, `LOG_append_dated_lines_adv462.txt` (written before the later wording edits; the appended pup line was then edited in place twice for delegate findings 7 and 8, and `receipts/append_dated_lines_adv462.py` carries the final text); `REPAIR_DISPOSITION_ADV462.tsv`; `PREDICTIONS_ADV462_FIXED_BEFORE_THE_EDIT.md`; `DELEGATE_BRIEF_DIFF_ONLY_READ_ADV462.md`, `delegate_input/`, `delegate_output/DIFF_READ_REPORT.md`; `receipts/` (build, check, append, delegate-input scripts).
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-462): index v3.4 is the current partner index, question 3 is no longer NO-GO; the package copy of the index is to be swapped for the v3.4 copy (READ_ME_FIRST line 9) at the final assembly after ADV-461; the sheet PQ3, Table C L9 and SC14 are aligned to the v3.4 reading by plan v1.5 (ADV-463).
