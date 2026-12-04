@@ -102,3 +102,6 @@ Absence sentences: **no public ClinVar record is linked to PMID 36779245** (PubM
 ## Cost
 
 Orchestrator (`session_model_census.py --json --dir <own project folder>`, taken before landing): 73 turns, claude-sonnet-5-5 on 73 of 73, effort high as recorded, first-turn context 32,407, peak context 238,107 (below 250k, no checkpoint needed), cache read 9,745,670, cache creation 227,401, output 79,722. No delegate. No spend, no outside contact (public NCBI and PubMed reads only; one reCAPTCHA challenge page on the PMC supplement route recorded and not worked around).
+
+
+Dated correction (ADV host, 2026-12-04, from ADV-460; the text above is kept): the reach count "95 of 110" is the matrix as first printed (sterol line not narrowed). On the narrowed basis used in the operator page v2.1 and the sterol ruling, applied to the new columns the same way, it is 88 of 110 (81 outside the null group; 3 cells with in-class WWOX data = 3.7 percent). Of the 23 reached cells added by OTH-IF, T3 and T4, 21 are conditional and 2 unconditional (the generic seizure line), so "every added cell conditional" holds only for the gene-specific lines.
