@@ -57,6 +57,10 @@ Scanner `ADV-476/conc_inventory.py` (unit of count: a distinct sentence with a c
 - Hand check: 32 sentences sampled (8 per kind, seed 5); 4 were mixed (a sentence holding both a plasma level and a potency) or in the neighbouring class. The count is therefore ordinal, not a measurement.
 - The perampanel exploration candidate F01 (a potency range quoted from a source paper, flagged by ADV-474) is of the potency kind; unchanged.
 
+## After the merge with ADV-475 (main moved before landing)
+
+Merged `development/main` at `469d07905` (it carries ADV-475's perampanel edit). Rebuild of the merged tree: 241 cards; changed against the pre-merge base `calcitriol`, `ov329` (this assignment) and `perampanel` (ADV-475); **section hash `e1cfb92d013647087b195179a71ead7fc0e920659b7ee708210e5bf8e8286cee`** is the one to compare after the deploy; re-scan `TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42`; `repurposing_view.py check` current for both editions. The hash given in the headline (`ff60125e...`) is this assignment's edit alone, before ADV-475.
+
 ## Step 4: REBUILD and re-scan
 
 `python3 framework/scripts/repurposing_view.py package --pages-out <empty dir>` built from this tree; `ADV-464/section_check.py <base> <new>`: base 241 cards; new 241 cards; added none; removed none; changed `calcitriol`, `ov329` (exactly the two cards with a removed sentence); `amlexanox` and `btx_a51` present. Re-scan: `ADV-476/dose_scan.py <pages> --reviewed ADV-476/reviewed_nondosing.txt` gives `TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42`. The same tracked old phrases are gone from `git grep` over the tree except in the two delivery records named above.
