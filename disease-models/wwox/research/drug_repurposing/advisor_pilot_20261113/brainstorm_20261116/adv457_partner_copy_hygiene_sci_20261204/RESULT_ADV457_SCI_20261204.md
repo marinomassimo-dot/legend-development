@@ -40,3 +40,6 @@ Reported by the receiver, not verified by me, source defects outside this task (
 
 ## Landing
 The usage limit interrupted the window after the commit; resumed, main merged, census added, landed with `safe_push.py`. `repurposing_view.py check` run (no card or receipt added).
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-457; the text above is kept): the six partner copies are clean of internal ids but are NOT yet a set a partner can read alone; they are not offered to the operator until ADV-459 supplies the manifest (key table, AMPAR addendum copy, sheet extract) and the cuts. The register stays the operator choice.

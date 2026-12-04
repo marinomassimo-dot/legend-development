@@ -990,3 +990,4 @@
 {"assessment": "HOST", "id": "ADV-456", "key": "oth-nc-t3-t4-record-level-checks-and-rebase-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T16:19:49Z"}
 {"assessment": "HOST", "id": "ADV-457", "key": "partner-copy-hygiene-pass-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T16:27:38Z"}
 {"assessment": "HOST", "id": "ADV-458", "key": "addendum-a1-v1-1-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T16:32:12Z"}
+{"assessment": "HOST", "id": "ADV-459", "key": "partner-package-self-contained-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T17:46:47Z"}
