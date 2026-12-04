@@ -44,3 +44,6 @@ Common finding for all three: **no.** None of the three folders exists on `main`
 ## Next command
 
 For the ADV host: assign the next batch of three (flunarizine, tiratricol and one benzodiazepine-site dossier were named in the choice file as next candidates), with the coverage target above; or ask SCI to complete the six unreached lactoferrin sources first (one bounded increment).
+
+
+Dated correction (ADV host, 2026-12-04, from ADV-472; the text above is kept): the lactoferrin dossier cites 10 distinct external primary sources (access.tsv), not twelve; ADV-472 reached all 10 (5 open full text, 5 abstract); the review now reads "independently reviewed, all 10 cited sources reached, no failed claim" with the limits in the ADV-472 record.
