@@ -1,0 +1,33 @@
+margin M = 0.8  (-ln M = 0.2231)
+
+Table 1. Largest SD of the per-run log ratio at which a TRUE ratio of 1.00 is shown equivalent in the median case (bound = mean - t * SD / sqrt(k) >= ln M):
+k runs | t(0.95, k-1) | SD limit (log scale) | approx. run-to-run spread, percent
+     3 |        2.920 |                0.132 |   14.2
+     4 |        2.353 |                0.190 |   20.9
+     5 |        2.132 |                0.234 |   26.4
+     6 |        2.015 |                0.271 |   31.2
+     8 |        1.895 |                0.333 |   39.5
+
+Table 2. Reach = probability that equivalence is SHOWN (bound >= ln M), by k, assumed SD of the per-run log ratio and true ratio (noncentral t, exact):
+k | SD   | true ratio 1.00 | true ratio 0.95 | true ratio 0.90
+3 | 0.08 |           0.902 |           0.758 |           0.515
+3 | 0.10 |           0.782 |           0.612 |           0.393
+3 | 0.15 |           0.521 |           0.380 |           0.242
+3 | 0.20 |           0.368 |           0.268 |           0.177
+4 | 0.08 |           0.992 |           0.938 |           0.722
+4 | 0.10 |           0.950 |           0.826 |           0.565
+4 | 0.15 |           0.729 |           0.546 |           0.337
+4 | 0.20 |           0.529 |           0.379 |           0.236
+6 | 0.08 |           1.000 |           0.997 |           0.923
+6 | 0.10 |           0.998 |           0.973 |           0.795
+6 | 0.15 |           0.928 |           0.776 |           0.506
+6 | 0.20 |           0.757 |           0.567 |           0.346
+
+Check: reach at zero shift (must be 0.050 for every df): [0.05, 0.05, 0.05, 0.05, 0.05]
+
+Table 3. Conditions per independent run (counts only).
+shared conditions per run: 8; per allele: 5
+alleles 1: 13 conditions per run; at 3 runs = 39 conditions; at 6 runs = 78; two wells per condition = 26 wells per run
+alleles 3: 23 conditions per run; at 3 runs = 69 conditions; at 6 runs = 138; two wells per condition = 46 wells per run
+
+Qualification step (no variant, 3 runs): null floor 1 + reference 1 + reduction 2 + second independent reference 1 + tag controls (untagged and tag-B wild type) 2 = 7 conditions per run.
