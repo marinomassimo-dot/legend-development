@@ -1018,3 +1018,5 @@
 {"assessment": "HOST", "id": "ADV-483", "key": "review-series-zero-hit-negatives-reread-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:35:14Z"}
 {"assessment": "HOST", "id": "ADV-484", "key": "baricitinib-creatine-radiprodil-card-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:39:19Z"}
 {"assessment": "HOST", "id": "ADV-485", "key": "diranersen-round-source-level-review-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:51:49Z"}
+{"assessment": "HOST", "id": "ADV-486", "key": "wooree-rounds-existing-card-content-read-batch2-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:57:17Z"}
+{"assessment": "HOST", "id": "ADV-487", "key": "codex-continuous-dossiers-review-batch4-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:57:22Z"}
