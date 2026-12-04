@@ -41,3 +41,6 @@ One reader family, twice; the second read saw changed lines only; the fixed text
 
 ## Cost (measured)
 `session_model_census.py --json --dir <own project folder>` before this file, whole session (ADV-460 plus ADV-460B): claude-sonnet-5-5 on 69 of 69 turns, effort high, first-turn context 32,058, peak context 195,437, cache creation 184,731, cache read 8,345,732, output 62,499. Delegate of this round: 33,517 tokens (the first round's: 31,209). No spend.
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-460B): operator page v3.1 is accepted as the current page for the operator and replaces v2.1 if the operator accepts it; the length miss (body about 600 words) is accepted because the receiver read asked for clarifications that cost words; the text fixed after the second receiver read was not re-read. Row 2 literature record and the absences bullet may become a pointer if one printed page is wanted.
