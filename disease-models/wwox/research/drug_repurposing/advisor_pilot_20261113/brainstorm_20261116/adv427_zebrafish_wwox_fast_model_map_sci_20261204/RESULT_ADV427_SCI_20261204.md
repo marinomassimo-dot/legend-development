@@ -1,0 +1,45 @@
+# RESULT ADV-427: Wwox fast vertebrate (zebrafish) model map (SCI, 2026-12-04)
+
+Hypothesis level. Not medical advice. Reference genotype class and published aggregates only; no individual-level record; no dose, regimen, concentration or exposure figure of any drug in this folder (checked by grep for mM, uM, nM, mg, ug patterns: none). Codex dossiers not opened, SCI_CODEX not contacted, no mandate bound or touched, no outside contact, no spend, no full text requested from the operator, the held ADV-407 worktree not read or cited, the frozen RP-045 prediction and the sealed ADV-174/ADV-175 material untouched. Order: `assignments/ADV-427.md` (main 94b3eeb19). Method was mine. No external report is involved.
+
+Cost (`session_model_census.py --json --dir <own project folder>`, this window, before the closing message): 74 turns, model claude-sonnet-5-5 (74 of 74), effort label high, peak context 216,370 tokens, cache read 9,004,623, output 66,445. One delegate (legend-delegate, sonnet, effort medium, one blind reader): 56,626 tokens, 4 tool uses, about 133 s.
+
+Files in this folder: `PREDICTIONS_ADV427_FIXED_BEFORE_SEARCH.md`, `MAP_ADV427.md` (the map, final), `SOURCE_LINES_ADV427.md` (verbatim source blocks), `QUERIES_ADV427.tsv` (every query with count and date), `DELEGATE_BRIEF_ADV427.md`, `DELEGATE_BLIND_ADV427_AS_DELIVERED.md` (reader's report as delivered), and `MAP_ADV427_AS_GIVEN_TO_READER.md` with `SOURCE_LINES_ADV427_AS_GIVEN_TO_READER.md` (what the reader saw, before the corrections below).
+
+## Decision first
+
+1. **No consolidated Wwox fast-model map existed** (duplicate check by content, map section 0; strings, corpus and date there). The map was built.
+2. **The wwox fish literature is thinner than the programme assumed, and it contains no brain readout that could replace a mouse one.** One knockdown paper (PMID 25649963: one morpholino, one siRNA, embryos, oedema, Ca2+ after oedema formed; held), one NEW datum not held before (Lee 2025, PMID 40539845: the same morpholino sequence was among 39 candidate-gene morpholinos in a chemoconvulsant-sensitised 5 dpf locomotor screen; hyperactivity was reported only for the slc25a22a/b morphants, so a wwox morphant negative is INFERRED, not shown, and the supplement panels Figs S1 to S3 could not be read: one route returned a non-PDF page and the other an HTTP 403 challenge, recorded and stopped), and a catalogue entry listing four germline alleles (two stop_gained, two splice_donor) and three transgene insertions with NO phenotype annotation. wwox is not among the 37 to 40 CRISPR epilepsy-gene lines of the largest fish epilepsy resource (0 occurrences of the strings in its full text).
+3. **Larval assays exist for three of the four readouts; the fourth, the one rank 2 depends on, does not.** Seizure-like activity (locomotion with electrographic cross-check, with documented failures: seven drugs without effect in one mutant, eight of nine without effect in another), rest/wake tracking (20 mutant lines, two lines per gene, more than 7,500 larvae) and oligodendrocyte-lineage live imaging (activity dependence of sheath number, an AMPAR subunit mutant with abnormal OPC migration) are established. AMPAR-versus-other-receptor dependence of network bursting has no larval assay with a negative control in the sources read; one perampanel-in-fish paper reads a learning test.
+4. **Pairing**: of six programme questions, two cannot be represented by a fish readout (rank 1 RNA splicing of a human sequence; replacement time course), three only in part (rank 2 slice, rank 3 pup cohort, Myelin Stage 1), and one stands best if a germline line is viable (the sleep gap). The closest cheap test is not a wwox line at all: wild-type OL-reporter larvae with an AMPAR antagonist beside Myelin Stage 1 (no such fish study found; to be built). The only vertebrate sleep datum a fish could add needs a viable germline line, and viability is the one fact nobody has published.
+5. **The premise "a fish arm is a cheaper version of several mouse questions" is half right**: cheaper for the sleep row and for the wild-type myelin question; not for the rank-1 to rank-3 mouse questions, which a fish can only inform as hypotheses. Two decisions are written separately in the map's validation rule (wild-type-larva side arm for Myelin Stage 1; wwox germline line as the first vertebrate sleep readout).
+
+## Predictions against outcomes
+
+| Prediction | Outcome |
+|---|---|
+| P1 at least one wwox germline mutant fish study beyond 25649963 (E_B, 55 %) | **Refuted** for papers: none found (PubMed, Europe PMC, catalogue). Alleles exist in the catalogue without phenotype annotation. E_A (single knockdown paper) is favoured. |
+| P2 no wwox fish study reports a seizure, sleep, circadian or OL readout | **Partly refuted**: Lee 2025 puts wwox in a chemoconvulsant-sensitised locomotor morphant screen (negative by inference only). Sleep, circadian and OL readouts: none, as predicted. |
+| P3 no wwox compensation reported | **Holds** (none found; no allele analysed). |
+| P4 assays exist; at least one published null | **Holds**: nulls in S2e, S6b. |
+| P5 an AMPAR antagonist applied to a fish seizure or network phenotype | **Mostly refuted**: one perampanel-in-PTZ-fish paper, with a learning readout; no larval network study. |
+| P6 at least 3 of 6 questions marked cannot stand in whole or in part | **Holds**: 5 of 6. |
+| P7 no dose, concentration or amount | **Holds** (grep). |
+| Blind reader: at least 3 CANNOT | **Holds**: 19 CANNOT (below). |
+
+## Blind reader (one sonnet delegate, medium; report as delivered)
+
+75 statements checked against the cited lines only: MATCH 50, MISMATCH 6, CANNOT 19. No dose, concentration or exposure figure found. What changed (all applied to the final map; the reader's version is kept as the `AS_GIVEN_TO_READER` files):
+- six mismatches: "siblings and blind genotyping stated" (only blind post hoc genotyping is stated; the missing sentence was added and "siblings" dropped); compensation after nonsense alleles "a known risk" (reworded: described for mutants versus knockdowns, hedged mechanism, untested for wwox); "13 drugs agreed for the majority" (13 is the re-test number; no denominator stated); "1 of 9 restored velocity" (only valproate changed swimming, the other eight did not restore distance); "reproduced across independent laboratories" (reworded to two 2015 papers, independence of laboratories not checked, plus the two other papers named for what they actually show); "documented transcriptional adaptation" (reworded to suggested).
+- CANNOT items: source lines added for the Ca2+ time point, the single zebrafish record in the held Alliance orthologue query (wording "single ortholog" withdrawn), the four early-death lines, the DL-MECH-013 sentence and the bone phenotype (cited to the review); "sub-threshold" and "adult" removed; own counts (section 0, section 6) now carried in `QUERIES_ADV427.tsv` and labelled own counts; the A2 behaviour row rewritten as an inference.
+- pairing-table corrections: the rank-2 row no longer says an allele is "available"; the Myelin Stage 1 row now says no AMPAR-antagonist fish study was found and carries the age-mapping caveat; the sleep-gap row cites S11b and states the viability condition.
+- partner misreadings: egg counts are not the percentages' denominators (stated); "by cost" and "everything germline" removed; the validation rule was split in two (the original mixed a wwox-line minimum with a wild-type-larva decision, let the oedema control pass either way, and merged NO-GO with inconclusive).
+Not re-verified by a second read after the corrections.
+
+## Absence sentences (query, corpus, date; full text in the map and `QUERIES_ADV427.tsv`)
+
+Not found after the listed PubMed and Europe PMC queries and the catalogue read, 2026-12-04: a wwox germline-mutant fish paper with a phenotype; any wwox fish seizure, sleep, circadian or oligodendrocyte readout (beyond the inferred morphant locomotor negative); wwox in the largest fish epilepsy-gene line resource; a larval AMPAR-antagonist seizure or network study; any compensation report for wwox; wwox in medaka, killifish, Xenopus, stickleback or cavefish (title screen only).
+
+## Limits
+
+Abstract-level for most assay papers; Lee 2025 main text only, supplement not acquired; the Europe PMC result lists were screened by title and a retrieval of one candidate (Guerrini 2023) failed; the Alliance expression summary returned nothing, so brain expression of fish wwox rests on a heart-dominant in situ and one unread supplement panel; background statements marked "not sourced here" (larval pallium versus cortex, spinal cord and hindbrain emphasis, fish sleep defined by inactivity) have no cited line; the 40-versus-37 line count in the epilepsy resource and the two-line agreement in the sleep screen were not reconciled; no reading receipt is claimed for any paper in this act and no registry, roadmap, portfolio or card was edited, so any dated line for RP-049, RP-031 or RP-017 is left to the owners of those files.
