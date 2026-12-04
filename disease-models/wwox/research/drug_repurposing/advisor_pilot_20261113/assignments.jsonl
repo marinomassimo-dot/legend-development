@@ -946,3 +946,4 @@
 {"assessment": "HOST", "id": "ADV-412", "key": "allele-agnostic-gene-replacement-evidence-map-and-go-no-go-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T11:40:45Z"}
 {"assessment": "HOST", "id": "ADV-413", "key": "published-aggregate-endpoints-and-age-windows-map-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T11:40:45Z"}
 {"assessment": "HOST", "id": "ADV-414", "key": "replacement-expression-time-course-collaborator-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T11:58:01Z"}
+{"assessment": "HOST", "id": "ADV-415", "key": "class-resolved-aggregate-counts-from-published-per-patient-tables-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:00:13Z"}
