@@ -999,3 +999,4 @@
 {"assessment": "HOST", "id": "ADV-465", "key": "package-final-assembly-a1-v1-3-index-v3-5-page-v3-2-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:52:09Z"}
 {"assessment": "HOST", "id": "ADV-466", "key": "compound-cards-reviewed-deltas-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:56:36Z"}
 {"assessment": "HOST", "id": "ADV-467", "key": "mdt26-kainate-subunits-verification-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T19:11:05Z"}
+{"assessment": "HOST", "id": "ADV-468", "key": "perampanel-card-mdt26-limited-facts-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T19:23:45Z"}
