@@ -1016,3 +1016,4 @@
 {"assessment": "HOST", "id": "ADV-481", "key": "ganaxolone-tideglusib-lithium-card-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:27:18Z"}
 {"assessment": "HOST", "id": "ADV-482", "key": "perampanel-card-round-claims-reviewed-integration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:31:42Z"}
 {"assessment": "HOST", "id": "ADV-483", "key": "review-series-zero-hit-negatives-reread-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:35:14Z"}
+{"assessment": "HOST", "id": "ADV-484", "key": "baricitinib-creatine-radiprodil-card-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:39:19Z"}
