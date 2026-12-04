@@ -1,0 +1,66 @@
+
+## G_ex7 (at least one in-frame exon 7 deletion allele) | patients: 2
+  D2  drug-resistant                                       1/2
+  D3  profound (vs severe or unspecified)                  2/2
+  D4  not walking                                          2/2
+  D4  not sitting                                          2/2
+  D4  hypotonia (any)                                      2/2
+  D4  spasticity or hypertonia                             2/2
+  D4  movement disorder named                              1/2
+  D4  scoliosis or kyphosis                                2/2
+  D5  no speech                                            2/2
+  D6  absent or poor eye contact                           2/2
+  D6  fundus abnormal                                      1/2
+  D6  ERG or VEP abnormal                                  1/1 (nr 1)
+  D8  feeding tube                                         1/2
+  D8  OFC <= -3 SD at last exam                            0/2
+  D8  height <= -3 SD at last exam                         1/2
+  D9  MRI abnormal named                                   2/2
+  D9  thin, hypoplastic or atrophic CC named               2/2
+  D9  atrophy named                                        0/2
+  D9  WM hypersignal named                                 0/2
+  D9  delayed myelination named                            0/2
+
+## G_ex68del (at least one in-frame exon 6-8 deletion allele) | patients: 3
+  D2  drug-resistant                                       3/3
+  D3  profound (vs severe or unspecified)                  3/3
+  D4  not walking                                          3/3
+  D4  not sitting                                          3/3
+  D4  hypotonia (any)                                      1/3
+  D4  spasticity or hypertonia                             2/3
+  D4  movement disorder named                              3/3
+  D4  scoliosis or kyphosis                                3/3
+  D5  no speech                                            2/3
+  D6  absent or poor eye contact                           2/3
+  D6  fundus abnormal                                      2/3
+  D6  ERG or VEP abnormal                                  2/3
+  D8  feeding tube                                         2/3
+  D8  OFC <= -3 SD at last exam                            0/3
+  D8  height <= -3 SD at last exam                         0/3
+  D9  MRI abnormal named                                   2/3
+  D9  thin, hypoplastic or atrophic CC named               2/3
+  D9  atrophy named                                        2/3
+  D9  WM hypersignal named                                 1/3
+  D9  delayed myelination named                            0/3
+
+## G_I (any in-frame exon-level allele; = ADV-415 class I) | patients: 6
+  D2  drug-resistant                                       5/6
+  D3  profound (vs severe or unspecified)                  6/6
+  D4  not walking                                          6/6
+  D4  not sitting                                          6/6
+  D4  hypotonia (any)                                      4/6
+  D4  spasticity or hypertonia                             5/6
+  D4  movement disorder named                              5/6
+  D4  scoliosis or kyphosis                                6/6
+  D5  no speech                                            5/6
+  D6  absent or poor eye contact                           4/6
+  D6  fundus abnormal                                      3/6
+  D6  ERG or VEP abnormal                                  3/4 (nr 2)
+  D8  feeding tube                                         4/6
+  D8  OFC <= -3 SD at last exam                            0/6
+  D8  height <= -3 SD at last exam                         1/6
+  D9  MRI abnormal named                                   5/6
+  D9  thin, hypoplastic or atrophic CC named               5/6
+  D9  atrophy named                                        2/6
+  D9  WM hypersignal named                                 1/6
+  D9  delayed myelination named                            0/6
