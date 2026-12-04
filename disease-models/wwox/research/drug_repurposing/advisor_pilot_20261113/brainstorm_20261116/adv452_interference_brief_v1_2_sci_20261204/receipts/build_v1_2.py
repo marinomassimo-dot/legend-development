@@ -244,6 +244,9 @@ rep("**Scope of a GO (ADV-436).**", "**Scope of a GO (programme ruling).**", tag
 rep("without the gate the result is O7. **D2:**",
     "without the gate the result is O7; a GO also needs the readout to be WW1 partner engagement and a CR at which every statement is EQUIVALENT (never a ratio that is only NOT SHOWN). **D2:**", tag="15b D1")
 
+rep("(4) A second variant of the same class as each of the three alleles. None is requested.",
+    "(4) A second variant of the same class as each of the three alleles. None is requested. **Pointer:** an addendum on in-frame exon-deleted products (exon 7; exons 6 to 8) is kept as a separate file beside version 1.1, `adv451_in_frame_exon_deleted_arm_sci_20261204/ADDENDUM_A1_IN_FRAME_EXON_DELETED_PRODUCTS_TO_THE_INTERFERENCE_TEST_20261204.md`; it is not part of this brief.", tag="ADV-451 pointer")
+
 # ---------------------------------------------------------------- global residual replacements (asserted at the end)
 n_rstar = 0
 _out = []
