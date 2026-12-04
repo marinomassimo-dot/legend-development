@@ -111,3 +111,12 @@ Calibration notes in one line each: I over-predicted the size of the class by a 
 5. **The decision "weight of the pre-seizure arm in the programme order" is not moved by this class** (section 5 of the decision list above).
 
 Folder: `PREDICTIONS_ADV409_FIXED_BEFORE_ANY_SEARCH.md`, this file, `TABLE_ADV409_CODED_ROWS.tsv`, `scripts/` (route, union, keyword windows, counts), `receipts/` (route logs, survivor lists, count outputs, F3 sensitivity), `delegate_blind/` (brief, anonymised inputs V1 and V2, delegate result, delegate script and its run on V2).
+
+## Dated corrections (ADV host, 2026-12-04, from ADV-411 section 6; the text above is kept; none changes a decision)
+
+1. "Oligodendrocyte-lineage 0 of 2, pre-seizure nulls, abstract depth, onset age unverified" should read: the mouse cell is verified at body depth with its own pre-onset label (P21, onset about P21; n of 4 against 3 mice; collection and analysis stated blinded); the rat cell is verified pre-onset (1.5 against about 2 months) but its control is a Wistar strain; so 0 of 1 primary at body depth, 0 of 2 if a strain-matched control is accepted.
+2. The reason for removing the Gabrg2 cell (section 2) is mis-stated: the pre-onset neuronal loss in the abstract is the P7 NeuN count, not the Nissl count at 4 to 6 months; the real ground is the contradictory onset statements, which is not in the committed rule text. Both treatments are shown in ADV-411.
+3. R09 (PMID 34877936): stratum N (Camk2a-CreERT2, neuronal deletion), tier P1 (numeric onset day 8), body depth.
+4. R10 (PMID 42615842): outcome `mixed` (hippocampus lower at P14, cortex not), body depth.
+5. L01 (PMID 26961412): Gad67 `none` on the body sentence (P = 0.2817); the neuronal tier L cell also contains higher synapse markers (`opposite`, tied with the sprouting).
+Source: `adv411_preseizure_second_coder_sci_20261204/RESULT_ADV411_SCI_20261204.md`. The direction share (2/6) holds only by coincidence and ranges 1/7 to 3/6 over defensible calls; F3 stays 0.40 / 0.40 / 0.20.
