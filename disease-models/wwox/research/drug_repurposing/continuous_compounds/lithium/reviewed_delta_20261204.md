@@ -18,3 +18,18 @@ Research use only. Not medical advice. No dose, concentration or exposure figure
 - **Does:** wherever a dossier says "zero overlap" or uses Thr231 to exclude GSK3 engagement, it is corrected to "at least Ser396 overlaps in two experiments; causal link open". Lithium stays a conditional mechanistic probe (postmitotic, not a candidate). The prediction worth keeping: it improves the late response in already active connections without changing the first response. For the developmental strand, test separately recovery at matched recruitment, persistence after a verified washout, and the appearance of connections previously not detectable; washout alone cannot tell new synapses from durable strengthening of existing ones.
 - **Does not change:** lithium's status, the GSK-3 assignments already running (no new SCI_CODEX assignment), the ranking, or any clinical position. The report's score is exploratory and motivates no clinical decision.
 - **Not claimed:** that lithium acts through GSK-3 or inositol in WWOX; any exposure or regimen.
+
+## Qualifier repairs applied to the public card, 2026-12-04 (ADV-481, from the blind read ADV-477)
+
+Research use only. Not medical advice. No dose, concentration or exposure figure of any drug appears in this section.
+
+| Card sentence changed | What it says now, and its source | Label |
+|---|---|---|
+| "the tideglusib entry above" | **Error corrected.** The card now says "recorded on the tideglusib card", which holds in any card order. | cross-reference |
+| "Lithium also lowers the stage in +/+ and +/- mice" | Scale and challenge stated: Cheng 2020 (PMID 32000863) Fig. 7d, mouse, chemical seizure challenge, age at challenge not stated in the Methods or the legend (searched in the held PMC XML, 2026-12-04); "stage" is the modified Racine scale, 0 to 6, stage 6 = dead (Methods); groups of 6 to 12 mice per arm (12 and 8, 12 and 12, 6 and 7, read from the Fig. 7d panel legends). Observation added from the printed curves: the untreated +/+ and +/- scores are already mostly at or below about stage 1. | numbers unchanged |
+| Wang 2012 Fig. 1d and 4b | PMID added; Fig. 1d is WWOX RNAi in SH-SY5Y cells (raises pTau S396); Fig. 4b is a cell-free recombinant kinase assay (WWOX lowers both S396 and S404). | which paper |
+| "Keep lithium a postmitotic probe: test whether ..." | "The proposed role is a postmitotic probe. The open prediction ... comes from tauopathy-model mice (Zhong 2026, PMID 41691604 / PMC13589833)": P301S Tau mice of about 4 months, prefrontal-to-mediodorsal-thalamus synapses, optogenetic 10 Hz train; ratio of the 30th to the 1st response 0.43 to 0.55 with lithium (Fig. 7B, 10 to 12 cells from 3 to 4 mice per group); first response not significantly changed (Fig. 7C); 5xFAD mice 0.44 to 0.47, no significant effect (Fig. 8E). "Late response" there means the 30th response relative to the 1st within a train; the card now says so. Full text read (PMC) for these figures only; no receipt issued. | origin stated |
+| "with Ethosuximide" | lower case. | typography |
+| Collapsed evidence panel with two links and no text | **Not repaired.** That panel is built from a checkpoint entry; lithium has none, and adding one would change how the page builder derives the card. The evidence the panel lacked (mouse result, cell and cell-free Tau result) is now in the visible uncertainty text. | NOT APPLIED, reason stated |
+
+The corrections table above is unchanged.

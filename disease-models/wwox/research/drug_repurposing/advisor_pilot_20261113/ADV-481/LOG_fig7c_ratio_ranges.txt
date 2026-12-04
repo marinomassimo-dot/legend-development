@@ -1,0 +1,3 @@
+cerebellum: pSer9 KO/WT 1.3/2.7, total KO/WT 2.4/2.2; ratio 0.4414; one-decimal rounding range 0.399 to 0.488
+hippocampus: pSer9 KO/WT 2.0/3.6, total KO/WT 2.6/2.3; ratio 0.4915; one-decimal rounding range 0.454 to 0.532
+cortex: pSer9 KO/WT 2.5/3.9, total KO/WT 2.6/2.2; ratio 0.5424; one-decimal rounding range 0.503 to 0.584
