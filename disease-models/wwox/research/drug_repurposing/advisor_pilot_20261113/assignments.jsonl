@@ -1007,3 +1007,5 @@
 {"assessment": "HOST", "id": "ADV-472", "key": "lactoferrin-dossier-coverage-completion-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T22:54:03Z"}
 {"assessment": "HOST", "id": "ADV-473", "key": "wooree-rounds-existing-card-content-read-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T22:54:06Z"}
 {"assessment": "HOST", "id": "ADV-474", "key": "perampanel-card-rendered-blind-check-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T22:54:09Z"}
+{"assessment": "HOST", "id": "ADV-475", "key": "perampanel-card-qualifier-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:04:44Z"}
+{"assessment": "HOST", "id": "ADV-476", "key": "public-package-dose-figure-scan-and-removal-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:04:48Z"}
