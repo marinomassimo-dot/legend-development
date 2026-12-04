@@ -1009,3 +1009,6 @@
 {"assessment": "HOST", "id": "ADV-474", "key": "perampanel-card-rendered-blind-check-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T22:54:09Z"}
 {"assessment": "HOST", "id": "ADV-475", "key": "perampanel-card-qualifier-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:04:44Z"}
 {"assessment": "HOST", "id": "ADV-476", "key": "public-package-dose-figure-scan-and-removal-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:04:48Z"}
+{"assessment": "HOST", "id": "ADV-477", "key": "changed-cards-rendered-blind-check-three-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:00:00Z"}
+{"assessment": "HOST", "id": "ADV-478", "key": "radiprodil-perampanel-round-claims-source-level-review-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:15:22Z"}
+{"assessment": "HOST", "id": "ADV-479", "key": "lonafarnib-dossier-coverage-completion-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:15:47Z"}
