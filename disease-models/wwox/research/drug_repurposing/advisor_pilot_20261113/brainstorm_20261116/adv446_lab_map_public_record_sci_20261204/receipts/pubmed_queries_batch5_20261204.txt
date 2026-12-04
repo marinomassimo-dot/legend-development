@@ -1,0 +1,24 @@
+# run 2026-12-04T15:27Z corpus=PubMed via NCBI esearch (default relevance sort), retmax=3
+# Q1 count=6 query=Wwox knockout mice epilepsy
+1	34634460	2021	Neurobiol Dis	Breton VL	Carlen PL	Altered neocortical oscillations and cellular excitability in an in vitro Wwox knockout mouse model of epileptic encephalopathy.
+1	33914858	2021	Brain	Repudi S	Aqeilan RI	Neuronal deletion of Wwox, associated with WOREE syndrome, causes epilepsy and myelin defects.
+1	32000863	2020	Acta Neuropathol Commun	Cheng YY	Hsu LJ	Wwox deficiency leads to neurodevelopmental and degenerative neuropathies and glycogen synthase kinase 3β-mediated epileptic seizure activity in mice.
+# Q2 count=136 query=WWOX[Title] AND (splicing OR splice OR transcript OR isoform)
+2	43115778	2026	J Intensive Med	Zhang W	Wang C	WWOX alleviates acute lung injury by suppressing macrophage glycolysis and mitochondrial dysfunction through HIF-1α lactylation.
+2	42909904	2026	Brain Commun	Lucas-Clarke HJ	Smith GA	Alzheimer's disease risk gene Wwox controls amyloid pathology through metabolic reprogramming.
+2	42721537	2026	Seizure	Guevara J	Caraballo R	WWOX-related developmental and epileptic encephalopathy (WOREE): A case series of seven patients from Argentina.
+# Q3 count=30 query=Wwox[Title] AND (rat OR mouse OR mice) AND (neurons OR brain OR seizures)
+3	42422765	2026	Mol Ther Adv	Obeid M	Aqeilan RI	Neuron-specific WWOX gene therapy produces dose-dependent, durable rescue in a model of WWOX-related epileptic encephalopathy.
+3	42128308	2026	Neurobiol Dis	Obeid M	Aqeilan RI	WWOX in brain development and disease: Molecular mechanisms and therapeutic opportunities.
+3	39868255	2025	bioRxiv	De La Cruz P	Machado RF	Partial Wwox Loss of Function Increases Severity of Murine Sepsis and Neuroinflammation.
+# Q4 count=10 query=WWOX AND "dominant negative"
+4	25779665	2015	Oncotarget	Chen SJ	Chang NS	UV irradiation/cold shock-mediated apoptosis is switched to bubbling cell death at low temperatures.
+4	24008736	2013	Cell Death Dis	Tsai CW	Hsu LJ	WWOX suppresses autophagy for inducing apoptosis in methotrexate-treated human squamous cell carcinoma.
+4	22855598	2012	Blood	Vasmatzis G	Feldman AL	Genome-wide analysis reveals recurrent structural abnormalities of TP63 and other p53-related genes in peripheral T-cell lymphomas.
+# Q5 count=2 query=WWOX[Title] AND (HEK293 OR transfected) AND variant
+5	29808465	2018	Neurogenetics	Johannsen J	Santer R	A novel missense variant in the SDR domain of the WWOX gene leads to complete loss of WWOX protein with early-onset epileptic encephalopathy and severe developmental delay.
+5	20074932	2010	Eur J Cancer	Paige AJ	Gabra H	WWOX tumour suppressor gene polymorphisms and ovarian cancer pathology and prognosis.
+# Q6 count=74 query=WWOX[Title] AND (gene therapy OR AAV OR rescue OR restores)
+6	43115778	2026	J Intensive Med	Zhang W	Wang C	WWOX alleviates acute lung injury by suppressing macrophage glycolysis and mitochondrial dysfunction through HIF-1α lactylation.
+6	42909904	2026	Brain Commun	Lucas-Clarke HJ	Smith GA	Alzheimer's disease risk gene Wwox controls amyloid pathology through metabolic reprogramming.
+6	42422765	2026	Mol Ther Adv	Obeid M	Aqeilan RI	Neuron-specific WWOX gene therapy produces dose-dependent, durable rescue in a model of WWOX-related epileptic encephalopathy.

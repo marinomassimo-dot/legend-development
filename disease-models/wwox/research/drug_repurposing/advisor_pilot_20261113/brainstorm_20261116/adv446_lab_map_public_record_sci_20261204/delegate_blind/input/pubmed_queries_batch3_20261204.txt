@@ -1,0 +1,25 @@
+# run 2026-12-04T15:18Z corpus=PubMed via NCBI esearch (default relevance sort), retmax=8
+# Q1 count=10 query=AMPA receptor AND oligodendrocyte precursor AND myelination AND in vivo
+1	42334020	2026	Glia	Allen TE	Macklin WB	Early Developmental Neuronal Activity Impacts Oligodendrocyte Differentiation Through AMPA Receptors.
+1	36835546	2023	Int J Mol Sci	Kukley M	Kukley M	Recent Insights into the Functional Role of AMPA Receptors in the Oligodendrocyte Lineage Cells In Vivo.
+1	34010640	2021	Cell Rep	Khawaja RR	Kang SH	GluA2 overexpression in oligodendrocyte progenitors promotes postinjury oligodendrocyte regeneration.
+1	33975920	2021	J Neurosci	Piller M	Kucenas S	Glutamate Signaling via the AMPAR Subunit GluR4 Regulates Oligodendrocyte Progenitor Cell Migration in the Developing Spinal Cord.
+1	30559305	2019	EMBO Mol Med	de Rosa V	Boscia F	D-Aspartate treatment attenuates myelin damage and stimulates myelin repair.
+1	30355492	2018	Cell Rep	Chen TJ	Kukley M	In Vivo Regulation of Oligodendrocyte Precursor Cell Proliferation and Differentiation by the AMPA-Receptor Subunit GluA2.
+1	26311781	2015	J Neurosci	Harlow DE	Macklin WB	Myelin Proteolipid Protein Complexes with αv Integrin and AMPA Receptors In Vivo and Regulates AMPA-Dependent Oligodendrocyte Progenitor Cell Migration through the Modulation of Cell-Surface GluR2 Expression.
+1	25739948	2015	Glia	Fannon J	Fulton D	Neuronal activity and AMPA-type glutamate receptor activation regulates the morphological development of oligodendrocyte precursor cells.
+# Q2 count=7 query=AMPA receptor antagonist AND oligodendrocyte AND developing brain AND mice
+2	27796063	2017	Glia	Hamilton NB	Attwell D	Endogenous GABA controls oligodendrocyte lineage cell number, myelination, and CNS internode length.
+2	20554883	2010	J Neurosci	Kukley M	Dietrich D	The fate of synaptic input to NG2 glial cells: neurons specifically downregulate transmitter release onto differentiating oligodendroglial cells.
+2	17429000	2007	J Neurosci	McCarran WJ	Goldberg MP	White matter axon vulnerability to AMPA/kainate receptor-mediated ischemic injury is developmentally regulated.
+2	16009561	2005	Neurobiol Dis	Sfaello I	Gressens P	Topiramate prevents excitotoxic damage in the newborn rodent brain.
+2	14556941	2003	Brain Res	Gilgun-Sherki Y	Offen D	Riluzole suppresses experimental autoimmune encephalomyelitis: implications for the treatment of multiple sclerosis.
+2	11404409	2001	J Neurosci	Tekkök SB	Goldberg MP	Ampa/kainate receptor activation mediates hypoxic oligodendrocyte death and axonal injury in cerebral white matter.
+2	8957016	1996	Ann Neurol	McDonald JW	Choi DW	Cyclosporine induces neuronal apoptosis and selective oligodendrocyte death in cortical cultures.
+# Q3 count=2 query=NBQX AND oligodendrocyte precursor AND proliferation
+3	27796063	2017	Glia	Hamilton NB	Attwell D	Endogenous GABA controls oligodendrocyte lineage cell number, myelination, and CNS internode length.
+3	15128855	2004	J Neurosci	Follett PL	Jensen FE	Glutamate receptor-mediated oligodendrocyte toxicity in periventricular leukomalacia: a protective role for topiramate.
+# Q4 count=0 query=neocortical slices AND spontaneous bursts AND AMPA AND NMDA AND mouse model epilepsy
+# Q5 count=1 query=nonsense-mediated decay AND knock-in mouse AND brain AND inhibitor
+5	17216605	2007	Genesis	Contet C	Kieffer BL	Knock-in mice reveal nonsense-mediated mRNA decay in the brain.
+# Q6 count=0 query=minigene AND capillary electrophoresis AND splicing AND neuronal cell line

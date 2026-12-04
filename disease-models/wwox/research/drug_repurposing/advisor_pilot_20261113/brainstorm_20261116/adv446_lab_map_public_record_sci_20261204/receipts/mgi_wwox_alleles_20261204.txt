@@ -1,0 +1,16 @@
+# MGI_PhenotypicAllele.rpt rows whose allele symbol starts Wwox<, fetched 2026-12-04
+symbol	mgi_id	type	attributes
+Wwox<em1Gpt>	MGI:7377500	Endonuclease-mediated	Null/knockout
+Wwox<em1Mald>	MGI:7541100	Endonuclease-mediated	Humanized sequence
+Wwox<em1Smoc>	MGI:7627007	Endonuclease-mediated	Null/knockout
+Wwox<em2Gpt>	MGI:7377501	Endonuclease-mediated	Conditional ready|No functional change
+Wwox<em2Smoc>	MGI:7766886	Endonuclease-mediated	Null/knockout
+Wwox<Gt(W088C04)Wrst>	MGI:4123234	Gene trapped	Null/knockout|Reporter
+Wwox<Gt(XG218)Byg>	MGI:3775954	Gene trapped	Hypomorph|Reporter
+Wwox<tm1.1Lhsu>	MGI:5819376	Targeted	Null/knockout
+Wwox<tm1.1Mald>	MGI:4415792	Targeted	Null/knockout
+Wwox<tm1Mald>	MGI:4415791	Targeted	Conditional ready|No functional change
+Wwox<tm1Ria>	MGI:3704944	Targeted	Null/knockout|Reporter
+Wwox<tm2.1Lhsu>	MGI:5819378	Targeted	Null/knockout
+Wwox<tm2.1Ria>	MGI:5499852	Targeted	Null/knockout
+Wwox<tm2Ria>	MGI:5499851	Targeted	Conditional ready|No functional change

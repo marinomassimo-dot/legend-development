@@ -1,0 +1,18 @@
+# run 2026-12-04T15:19Z corpus=PubMed via NCBI esearch (default relevance sort), retmax=8
+# Q1 count=1 query=neocortical slices AND spontaneous bursting AND knockout mice AND NMDA
+1	11683898	2001	Eur J Neurosci	Sancini G	Avanzini G	Potentially epileptogenic dysfunction of cortical NMDA- and GABA-mediated neurotransmission in Otx1-/- mice.
+# Q2 count=0 query=AAV9 AND intracerebroventricular AND neonatal AND epilepsy AND mice AND rescue
+# Q3 count=4 query=WWOX AND (fibroblasts OR lymphoblastoid) AND (RT-PCR OR "mRNA level")
+3	26675548	2016	Oncotarget	Abu-Odeh M	Aqeilan RI	WWOX modulates the ATR-mediated DNA damage checkpoint response.
+3	21115974	2011	Blood	Fu J	Xiao G	The tumor suppressor gene WWOX links the canonical and noncanonical NF-κB pathways in HTLV-I Tax-mediated tumorigenesis.
+3	16491499	2006	Chembiochem	Yamamoto Y	Komiyama M	Chemical-reaction-based site-selective DNA cutter for PCR-free gene manipulation.
+3	16219768	2005	J Biol Chem	Chang NS	Hong Q	WOX1 is essential for tumor necrosis factor-, UV light-, staurosporine-, and p53-mediated cell death, and its tyrosine 33-phosphorylated form binds and stabilizes serine 46-phosphorylated p53.
+# Q4 count=34 query=WWOX AND (HEK293 OR "cell lines") AND (mutation OR variant) AND (stability OR degradation OR protein level)
+4	41963310	2026	Cell Death Discov	Fagbohun OF	Kincaid R	Berry-derived gold nanoparticles induce integrated ROS-mediated apoptosis, immune modulation, and transcriptomic remodeling in 4T1 triple-negative cancer cells.
+4	37897534	2023	Cell Mol Life Sci	Cheng HC	Hsu LJ	Loss of fragile WWOX gene leads to senescence escape and genome instability.
+4	29808465	2018	Neurogenetics	Johannsen J	Santer R	A novel missense variant in the SDR domain of the WWOX gene leads to complete loss of WWOX protein with early-onset epileptic encephalopathy and severe developmental delay.
+4	26675548	2016	Oncotarget	Abu-Odeh M	Aqeilan RI	WWOX modulates the ATR-mediated DNA damage checkpoint response.
+4	26592150	2015	FEBS Lett	Choi HJ	Oh SM	Pc2-mediated SUMOylation of WWOX is essential for its suppression of DU145 prostate tumorigenesis.
+4	25331887	2014	Proc Natl Acad Sci U S A	Abu-Odeh M	Aqeilan RI	WWOX, the common fragile site FRA16D gene product, regulates ATM activation and the DNA damage response.
+4	24510053	2014	Exp Biol Med (Maywood)	Gardenswartz A	Aqeilan RI	WW domain-containing oxidoreductase's role in myriad cancers: clinical significance and future implications.
+4	24473991	2014	Int J Cancer	Bleau AM	Montuenga LM	New syngeneic inflammatory-related lung cancer metastatic model harboring double KRAS/WWOX alterations.

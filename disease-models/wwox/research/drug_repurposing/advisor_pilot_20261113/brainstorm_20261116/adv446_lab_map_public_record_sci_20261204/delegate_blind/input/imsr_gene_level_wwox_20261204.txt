@@ -1,0 +1,27 @@
+# IMSR gene-level report query=Wwox, fetched 2026-12-04; distinct strain/stock rows. The gene-level report omits allele-linked JAX stocks (ADV-393 section 7).
+strain_id	name	repository	state	type
+MMRRC:028984-UCD	SIGTR ES cell line DC0470	MMRRC	ES Cell	unclassified
+MMRRC:025184-UCD	SIGTR ES cell line CC0794	MMRRC	ES Cell	unclassified
+MMRRC:019549-UCD	SIGTR ES cell line CC0165	MMRRC	ES Cell	unclassified
+MMRRC:024489-UCD	SIGTR ES cell line AG0153	MMRRC	ES Cell	unclassified
+MMRRC:017478-UCD	SIGTR ES cell line AF0553	MMRRC	ES Cell	unclassified
+MMRRC:021654-UCD	SIGTR ES cell line AD0893	MMRRC	ES Cell	unclassified
+MMRRC:023002-UCD	SIGTR ES cell line AD0705	MMRRC	ES Cell	unclassified
+MMRRC:018817-UCD	SIGTR ES cell line AD0413	MMRRC	ES Cell	unclassified
+MMRRC:022900-UCD	SIGTR ES cell line AB0323	MMRRC	ES Cell	unclassified
+MMRRC:022878-UCD	SIGTR ES cell line AB0142	MMRRC	ES Cell	unclassified
+MMRRC:064819-UCD	KOMP ES cell line Wwox<tm1e(KOMP)Mbp>	MMRRC	ES Cell	mutant strain
+MMRRC:064818-UCD	KOMP ES cell line Wwox<tm1a(KOMP)Wtsi>	MMRRC	ES Cell	mutant strain
+TIGM:IST14871A7	C57BL/6N-Wwox<Gt(IST14871A7)Tigm>	TIGM	ES Cell	unclassified
+TIGM:IST13558D9	C57BL/6N-Wwox<Gt(IST13558D9)Tigm>	TIGM	ES Cell	unclassified
+TIGM:IST12992G6	C57BL/6N-Wwox<Gt(IST12992G6)Tigm>	TIGM	ES Cell	unclassified
+TIGM:IST12661D7	C57BL/6N-Wwox<Gt(IST12661D7)Tigm>	TIGM	ES Cell	unclassified
+TIGM:IST11827H5	C57BL/6N-Wwox<Gt(IST11827H5)Tigm>	TIGM	ES Cell	unclassified
+TIGM:IST11786H10	C57BL/6N-Wwox<Gt(IST11786H10)Tigm>	TIGM	ES Cell	unclassified
+TIGM:IST11725C1	C57BL/6N-Wwox<Gt(IST11725C1)Tigm>	TIGM	ES Cell	unclassified
+TIGM:IST11145B11	C57BL/6N-Wwox<Gt(IST11145B11)Tigm>	TIGM	ES Cell	unclassified
+TIGM:IST10411C4	C57BL/6N-Wwox<Gt(IST10411C4)Tigm>	TIGM	ES Cell	unclassified
+NM-KO-231792	C57BL/6JSmo-Wwox<em2Smoc>	SMOC	sperm	mutant strain
+NM-KO-202150	C57BL/6JSmo-Wwox<em1Smoc>	SMOC	sperm	mutant strain
+GPT:T026095	C57BL/6JGpt-Wwox<em1Cflox>/Gpt	GPT	sperm	coisogenic strain
+GPT:T035455	C57BL/6JGpt-Wwox<em1Cd>/Gpt	GPT	sperm	coisogenic strain
