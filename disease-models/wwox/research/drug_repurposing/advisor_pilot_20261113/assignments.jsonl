@@ -978,3 +978,4 @@
 {"assessment": "HOST", "id": "ADV-444", "key": "pmc-id-batch-of-36-abstract-depth-sources-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T14:59:35Z"}
 {"assessment": "HOST", "id": "ADV-445", "key": "synthesis-v2-1-apply-second-reader-corrections-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:04:50Z"}
 {"assessment": "HOST", "id": "ADV-446", "key": "which-laboratories-could-run-the-briefs-public-record-map-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:12:04Z"}
+{"assessment": "HOST", "id": "ADV-447", "key": "other-allele-classes-what-they-are-and-who-reaches-them-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:14:42Z"}
