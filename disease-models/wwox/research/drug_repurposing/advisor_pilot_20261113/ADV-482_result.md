@@ -5,7 +5,7 @@ Date 2026-12-04. Window: SCI (fresh, no mandate bound, ACTOR_ID orchestrator by 
 | Header | |
 |---|---|
 | Outcome | checked: each of the 11 REPRODUCES claims by content against the card, delta and kainate dossier, and PMIDs, DOIs and PMC ids re-resolved (PubMed); confirmed: 0 of 11 already present, 11 entered with depth; changed: the perampanel register cell and a new dated section 6 in the delta; recomputed: the Cacng8 contrast from the GSE215425 count table (own run) |
-| Build | `repurposing_shareable_package.py --pages-out` on the merged tip 13818e5fc before and after the edit, 42 files each, exit 0 |
+| Build | `repurposing_shareable_package.py --pages-out` on landed `main` b6a4b5ca9 before and after the edit (first also on 13818e5fc), 42 files each, exit 0 |
 | Live | **Nothing is live.** The deploy by the Actions-authorized role is the next step. |
 
 ## Duplicate check by content (2026-12-04)
@@ -46,12 +46,14 @@ Searched the perampanel register cell, `continuous_compounds/perampanel/reviewed
 
 | Build | Cards | Section SHA-256 (`<section id="compound-analyses">`) | Bytes |
 |---|---:|---|---:|
-| Base: merged tip 13818e5fc, before my edits | 241 | `01f0013282e181ce33204bfe62c38e92f7d3c53c9eae3c445f2a8853c1f8999a` | 444,613 |
-| New: after the register cell and delta section 6 | 241 | `dcef77bc43cd0b8562f33af2b1bee55cbf9e8f786903fa4bd0fa32369200a66b` | 447,543 |
+| Base: landed `main` b6a4b5ca9 (carries ADV-481), before my edits | 241 | `1e372c434b9bcf18f94fd5368d4d0963176f55d2a41965881cef8f4813a519fa` | 447,819 |
+| New: that tip merged with my register cell and delta section 6 | 241 | `14ece331d14f64aaacd82446f2a4b697a386769a985408d3609aecadb835444e` | 450,749 |
 
-Added: none. Removed: none. Changed: `perampanel` only; radiprodil unchanged. The base hash equals the one ADV-475 recorded as expected live. The perampanel card text grew from 3,357 to 6,285 characters (added 2,928, removed 0), is printed whole to its last added word ("…the order of the two comparisons stays.") and is followed by the next card's link row: no clip. Automated check (script `ADV-482/check_no_dosing.py`, log `ADV-482/LOG_no_dosing_check.txt`): no match for mg, mg/kg, µM, nM, mM, IC50, dose, dosing, dosage, concentration, exposure, titration, ppm, µg, ng/mL in the added card text, in the whole new card, or in the added delta lines. Local checks: `repurposing_view.py check` exit 0 (full/it and shareable/en current); `test_repurposing_compound_analyses.py` OK; `scripts/public_release_gate.py` exit 0.
+Before ADV-481 landed (base 13818e5fc, hash `01f00132…999a`, the value ADV-475 recorded) the same edit gave `dcef77bc43cd0b8562f33af2b1bee55cbf9e8f786903fa4bd0fa32369200a66b`; the hash above supersedes it. The perampanel article is identical in both builds (3,357 to 6,285 characters of text).
 
-**New section hash to expect after the deploy: `dcef77bc…a66b`**, only if `main` carries nothing else that changes the section by then (ADV-481 and ADV-476 edit other cards in parallel; recompute with `section_check.py` and compare card by card if one lands first).
+Added: none. Removed: none. Changed: `perampanel` only; radiprodil unchanged. The perampanel card text grew from 3,357 to 6,285 characters (added 2,928, removed 0), is printed whole to its last added word ("…the order of the two comparisons stays.") and is followed by the next card's link row: no clip. Automated check (script `ADV-482/check_no_dosing.py`, log `ADV-482/LOG_no_dosing_check.txt`): no match for mg, mg/kg, µM, nM, mM, IC50, dose, dosing, dosage, concentration, exposure, titration, ppm, µg, ng/mL in the added card text, in the whole new card, or in the added delta lines. Local checks: `repurposing_view.py check` exit 0 (full/it and shareable/en current); `test_repurposing_compound_analyses.py` OK; `scripts/public_release_gate.py` exit 0.
+
+**New section hash to expect after the deploy: `14ece331…444e`**, only if `main` carries nothing else that changes the section by then (ADV-476 edits other cards in parallel; recompute with `section_check.py` and compare card by card if it lands first).
 
 ## Limits
 
@@ -67,8 +69,8 @@ Added: none. Removed: none. Changed: `perampanel` only; radiprodil unchanged. Th
 
 - **Decision named:** whether the perampanel card ships with the independently reviewed round claims and their limits before the next deploy; which section hash to expect.
 - **Minimum useful result:** the 11 claims on the card at their reviewed depth, none of the open or NOT CHECKABLE rows entered, only perampanel changed, no dosing or concentration figure added, a new hash. Met locally.
-- **GO action:** deploy `main` after this lands; compare the live section hash with `dcef77bc…` (or a fresh `repurposing_shareable_package.py --pages-out` build of the landed `main`) and open `#analysis-perampanel`.
-- **NO-GO consequence:** a live hash still equal to `01f00132…` after a deploy of the landed `main` is a publishing failure; if ADV-481 or ADV-476 landed first, expect a different hash and compare card by card.
+- **GO action:** deploy `main` after this lands; compare the live section hash with `14ece331…` (or a fresh `repurposing_shareable_package.py --pages-out` build of the landed `main`) and open `#analysis-perampanel`.
+- **NO-GO consequence:** a live hash equal to the base `1e372c43…` after a deploy of the landed `main` is a publishing failure; if ADV-476 or another line landed first, expect a different hash and compare card by card.
 - **Inconclusive use:** a different hash from other landed lines does not invalidate the integration; recompare the perampanel article only. The abstract-level rows are statements of what an abstract says, not verified results.
 
 ## Files
