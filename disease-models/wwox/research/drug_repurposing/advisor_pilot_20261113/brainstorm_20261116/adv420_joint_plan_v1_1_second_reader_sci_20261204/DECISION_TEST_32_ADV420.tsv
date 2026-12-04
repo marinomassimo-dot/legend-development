@@ -1,0 +1,33 @@
+id	test_result	live_options_in_the_row	named_consequence	reason (rule: REAL = at least two live options the sources name AND a consequence in animals, litters, slices, preparations or a named blocker; RESTATEMENT = an information request, a parameter to report, a pointer to another row or a duplicate)
+D1	RESTATEMENT	none ("four items, no amount")	blocks first counted myelin animal	An order-sheet content list (compound, comparator, background, contact). No two live options; D17 is the same shape.
+D2	REAL	3 (accept 8 per arm; 14 per arm; margin 20 to 26 percent)	24 to 42 animals; 8 to 14 litters; SD ceiling 0.145 to 0.196	Options and cost verified at MYE:125 (0.145, 0.196) and by recompute (42 = 3 x 14).
+D3	REAL	5 (8, 12, 16, 20, 24 per arm)	76/23 to 140/42 animals/litters	Recomputed. Prices A1 and A2 only (see correction C4 for the block-table rows D6).
+D4	REAL	3 (1.0 SD, 1.5 SD, absolute difference)	n per arm 32/18/9 and realised reach 0.25 to 0.82	Real; model label of the realised reach missing (correction C8).
+D5	REAL	2 (decision arm; exploratory) plus route options	16 animals, 5 or 10 litters; dam route 9 to 10 litters	Real. The "inside the 76" statement is not an inference: PUP:62 defines Stage 1 as A1 to A4 plus S1.
+D6	REAL, COST MISSING	2 (full table; only reachable rows)	rows 3 and 5 at 20 to 24 per cell; no animal or litter figure in the row	A choice, but the row names no cost; per-cell needs A1, A2 and A4 (148 to 172 animals, 44 to 51 litters; correction C4).
+D7	REAL	2 (run null Stage 2; do not)	44 animals; 18 to 68 litters	Gate stated at PUP:62. Litter range carries the frequency problem of C1.
+D8	REAL	3 units (animals, rig hours, calendar) plus tiers	19|43 to 88|182 animals	Real. Tier "19" and "33" labels lack the assumed correlation (C7).
+D9	REAL, CONDITIONAL	2 (floor below 0.9; another tool) after a pilot of 9 to 12 slices	pilot 9 to 12 + 3 slices	Real but decidable only after the pilot; consequence named.
+D10	REAL	2 (AMPAR arm outranks subunit arms; does not)	24 to 37 slices at 100 percent verified, 52 at 0.68	Real.
+D11	REAL	2 (platform allele from the originating laboratory; catalogue allele with cryorecovery)	28 to 32 weeks; bridging arm	Real; owner "laboratory (cost to the funder)" is a mixed owner.
+D12	REAL, DEFERRABLE	2 (add the class-selective arm; keep optional)	82 animals, 328 pups, 55 litters	Real; blocks nothing and has an ADV fallback; the sheet lists it among 32 although it can be skipped.
+D13	REAL	2 (core 78 preparations; plus optional +24, +6, +3+3)	78 to 108+ preparations	Real; "39 at one host cannot release NORMAL" confirmed by RNA 14.2.
+D14	REAL	3 (1/4 cross; flox/+ x flox/+; two colonies)	pup litters 23 or 46; slice litters not given (C5)	Real but half-priced: the slice side of the colony is missing.
+L1	RESTATEMENT	none (state q0 and a cut above it)	power cannot reach 0.80 at q0 0.10	A parameter the laboratory reports, with a constraint; not a choice between options.
+L2	REAL, BUNDLED	4 sub-choices; two have named options (last step against group plateau; one slice per animal per arm)	+17 percent rig time; 24 to 45 animals against 14 to 26	Bundled row: window length and stabilisation time are parameters; the other two are decisions.
+L3	RESTATEMENT	none (cut-offs and pilot SD to be stated)	reachable at 18 cells per type if SD at most 15.6, 13.1 or 10.7	A measurement to report; the sheet itself says the cut-offs are the laboratory's to state before unblinding.
+L4	RESTATEMENT (duplicate)	"see D5"	none	The sheet states D5 and L4 are one A4 decision.
+L5	RESTATEMENT	none (list of text-only tasks)	none	A work list, not a choice.
+L6	RESTATEMENT (pointer)	none ("see MYE:175")	blocks first counted myelin animal	A pointer to eight laboratory items; the only real choice inside it (pup or dam route: 8 against 24 litters) is not stated as an option in the row.
+L7	REAL, LOW STAKE	2 + 2 (SH-SY5Y or Neuro-2a; pair V2 or V1)	host 1 round 1 can start after the vector read	Real but each leg is a one-line laboratory choice.
+D15	REAL, DEFERRED	2 (buy Stages 2 and 3; not)	42 animals; 84 to 168 animals	Real; "blocks nothing now": a decision that cannot be taken before Stage 1 is read.
+D16	REAL	2 (A4 compound now; after myelin Stage 1)	A4 timing; compound class excluded if it acts on oligodendrocyte maturation	Real.
+L8	RESTATEMENT	none (laboratory's own yield and attrition)	every slice and myelin sizing divides by 1.75	A number to report, not a decision.
+D17	RESTATEMENT	none ("four items, no amount")	blocks first counted replacement animal	Same shape as D1.
+D18	REAL	2 (proceed without a class-finding result; do not)	unbudgeted class-finding animals	Real; the number of class-finding animals is a funder-visible cost left unpriced.
+D19	REAL	2 (per age; pooled over P10 to P30)	reach 0.49 against at least 0.84 in the brief's own bracket	Real.
+D20	REAL	3 (4, 6, 8 per group)	64/84/104 counted; 31 to 34/42 to 46/54 to 57 litters	Recomputed.
+D21	REAL, PREMISE UNSTABLE	2 (one null line; two)	84 to 102 litters as printed	Real decision; its number mixes two null frequencies (C1).
+L9	REAL	2 (check age-stability of antibody background; different floor)	blocks first counted replacement animal	Real; consequence given in the Blocks column, "none" in the Options column.
+L10	REAL, BUNDLED	6 sub-choices (mode G or R; Sham; P20 null group; cerebellar split; antibodies; blot format)	31 against 34 litters; +6 animals	Bundled: mode and Sham are costed decisions, the rest are laboratory format choices.
+L11	RESTATEMENT	none	none	A to-do list (manufacture, titration, injection set-up, humane endpoints).

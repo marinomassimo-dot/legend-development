@@ -1,0 +1,28 @@
+quantity (unit; species)	my recompute (written and run before the author's script)	author's printed value	author's script re-run afterwards	verdict
+Stage 1 sum, slice 19 + pup 76 + myelin 32 + replacement 64 (animals; mouse)	191	191	191	REPRODUCED
+Stage 1 sum, slice 33 (animals; mouse)	205	205	205	REPRODUCED
+Stage 1 sum, slice 43 (animals; mouse)	215	215	215	REPRODUCED
+Stage 1 sum, slice 58 (animals; mouse)	230	230	230	REPRODUCED
+Stage 1 sum, slice 43 with Sham 70 (animals; mouse)	221	221	221	REPRODUCED
+Sums without replacement, slice 19 and 43 (animals; mouse)	127 and 151	127 and 151	127 and 151 (two MATCH rows)	REPRODUCED
+SC13 pup null litters at 6.5 and 5.1 percent (litters; mouse)	53 and 68	53 to 68	53 and 68	REPRODUCED (arithmetic)
+SC13 replacement litters mode G and R (litters; mouse)	31 and 34	31 to 34	31 and 34	REPRODUCED (arithmetic)
+SC13 sum 53+31 and 68+34 (litters; mouse)	84 and 102	84 to 102	84 and 102	REPRODUCED (arithmetic); premise not additive, see C1
+SC13 at 19.5 percent, 18+31 (litters; mouse)	49	49	49	REPRODUCED (arithmetic)
+SC13 with one frequency for both briefs (litters; mouse)	45 (1/4), 170 (6.5 pct), 217 (5.1 pct), 57 (19.5 pct)	not printed	not computed	NEW, see C1
+SC5 pup Stage 1 litters, 1/4 and 1/8 cross (litters; mouse)	23 and 46	23 and 46	23 and 46	REPRODUCED
+SC5 slice litters, 1/4 and 1/8 cross, for 19, 33, 43, 58 animals (litters; mouse)	11, 19, 25, 34 and 22, 38, 50, 67	not printed	not computed	NEW, see C5
+Pup Stage 1 (animals; mouse): 40 knockouts + 36 controls	76	76	76	REPRODUCED
+Pup A1 and A2 at 12, 16, 20, 24 per arm (animals / litters; mouse)	92/28, 108/32, 124/37, 140/42	same	same	REPRODUCED
+Pup Stage 2 (animals; mouse)	44	44	44	REPRODUCED
+Slice Stage 1 at 33, 57, 74, 100 slices (animals; mouse)	19, 33, 43, 58	19, 33, 43, 58	19, 33, 43, 58	REPRODUCED
+Slice brief 10.3 Stage 1 to Stages 1-3 and full design (animals; mouse)	38, 45, 30, 112, 164	same	same	REPRODUCED
+Myelin counted, with sentinels, litters (animals, litters; mouse)	24, 32, 8	24, 32, 8	24, 32, 8	REPRODUCED
+Replacement counted, scheduled nulls, scheduled animals (animals; mouse)	64, 53, 68	64, 53, 68	64, 53, 68	REPRODUCED
+Replacement litters mode G, mode R, 10 and 20 percent loss (litters; mouse)	31, 34, 34, 38	31, 34, 34, 38	31, 34, 34, 38	REPRODUCED
+Replacement at 6 and 8 per group: counted / litters (animals / litters; mouse)	84/42, 104/54	84/42, 104/54	84/42, 104/54	REPRODUCED
+RNA core plate: constructs, preparations at two hosts and one host, clones (cell preparations; human and mouse cell lines)	13, 78, 39, 26	13, 78, 39, 26	13, 78, 39, 26	REPRODUCED
+Pup equivalence reach at 8, 12, 16, 20, 24 per arm, pilot SD independent (probability; mouse, animal unit)	0.247, 0.466, 0.629, 0.742, 0.815	0.25, 0.47, 0.63, 0.74, 0.82	not in the author's script (taken from S398 and PUP:220)	REPRODUCED under the S398 independence model
+Same, pilot animals inside the final sample (the brief's design)	0.163, 0.466, 0.651, 0.765, 0.836	not printed	not computed	NEW, model-dependent, see C8
+Smallest n per arm for 0.80, S398 model	23 gives 0.799, 24 gives 0.815	24	not computed	REPRODUCED (borderline at 23)
+Author's script, whole table	not applicable	129 + 1 + 1 + 14 = 145	MATCH 130, DIFF 1, NEW 14, output identical to the recorded .tsv	REPRODUCED
