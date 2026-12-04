@@ -1,0 +1,15 @@
+combinations: 8064
+version v1.1: {'X0': 4032, 'X1': 1008, 'X2': 4, 'X3': 1, 'X4': 288, 'X5': 108, 'X6': 12, 'X7': 972, 'X8': 1188, 'X9': 451} sum 8064
+version v1.2: {'X0': 4032, 'X1': 1008, 'X2': 4, 'X3': 1, 'X4': 288, 'X5': 108, 'X6': 9, 'X7': 972, 'X8': 1188, 'X9': 454} sum 8064
+version v1.3: {'X0': 4032, 'X1': 1008, 'X2': 4, 'X3': 1, 'X4': 288, 'X5': 108, 'X6': 4, 'X7': 972, 'X8': 1188, 'X9': 459} sum 8064
+v1.1 equals the ADV-458 output: True ; v1.2 equals the ADV-461 output: True ; n == 8064: True
+combinations with no outcome: 0 ; every combination in exactly one outcome in each version: True
+
+changes v1.2 -> v1.3 (outcome in v1.2, outcome in v1.3): count {('X6', 'X9'): 5}
+moved combinations by (amount label, rows state): {('AT_WT', 'REACHED_NONE'): 1, ('LOW', 'REACHED_NONE'): 1, ('NOT_SHOWN', 'ALL4'): 1, ('NOT_SHOWN', 'REACHED_NONE'): 1, ('NOT_SHOWN', 'REACHED_SOME'): 1}
+X6 of v1.3 by (amount label, rows state): {('AT_WT', 'ALL4'): 1, ('AT_WT', 'REACHED_SOME'): 1, ('LOW', 'ALL4'): 1, ('LOW', 'REACHED_SOME'): 1}
+X6 = 4 ; X9 = 459 ; any outcome other than X6 and X9 changed: False
+X6 combinations in v1.3 with no ratio reached: 0 ; with amount NOT SHOWN: 0
+acceptance violations (no-effect outcome without V3a, V3b per molecule, Q4 EQUIVALENT, Q3 run, nothing confirmed; X6 outside its v1.3 conditions): 0
+no-effect outcomes by (outcome, V3a, V3b, Q4, config): {('X2', True, 'PM', 'EQUIV', 'Q3_RUN'): 4, ('X3', True, 'PM', 'EQUIV', 'Q3_RUN'): 1, ('X6', True, 'PM', 'EQUIV', 'Q3_RUN'): 4}
+every no-effect outcome has V3a True, V3b PM, Q4 EQUIV, config Q3_RUN: True

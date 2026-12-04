@@ -1,0 +1,6 @@
+source OPERATOR_PAGE_V3_1_ADV460B_20261204.md sha256 d3d158832f44fae1486da1ba52c3e75cef3aa173f54dec38c37041256b3d1a78
+output OPERATOR_PAGE_V3_2_ADV465_20261204.md sha256 8295c0d3ed4aa620b02c2a569c20d1a059e029a3816dd5dfb9f5308791608a2a
+P-ver	version label	count 1
+P-qual-range-and-k7	addition 1 (48 to 56) and addition 2 (k = 7)	count 1
+P-choice3-total	consequence of addition 1 on the page's own total in choice 3	count 1
+body words v3.1 1293, v3.2 1324, difference 31

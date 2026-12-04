@@ -1,0 +1,35 @@
+STEP 0 (v3.4 source -> v3.5 source; asserted replacements)
+[partner_index_v3_5_step0] source numbers 415, copy numbers 432; source labels 167, copy labels 179
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {'18': 1, '24': 1, '25': 2, '28': 2, '3': 1, '3.4': 1}
+  numbers added by glosses (net): {'0': 1, '0.12': 1, '1': 5, '12': 1, '14': 1, '17': 1, '194': 1, '2': 1, '20': 1, '20261204': 1, '26': 2, '27': 2, '286': 1, '3.5': 1, '30': 2, '4': 1, '56': 1, '7': 1}
+  label tokens that leave (net): {'D24': 1, 'D25': 1, 'WWOX': 1}
+  label tokens added by glosses (net): {'A0': 1, 'A1': 4, 'A12': 1, 'A2': 1, 'D26': 1, 'D27': 2, 'GO': 1, 'INT': 2, 'P17': 1, 'WW': 1}
+  line check: PASS (5 changed lines of 25, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
+STEP 1 (ADV-457 method, ADV-462 replacements)
+[partner_index_v3_5_step1] source numbers 432, copy numbers 408; source labels 179, copy labels 162
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {'1': 2, '103,160': 1, '117': 1, '143': 1, '149,194,198': 1, '15,17,25': 1, '161,165,240': 1, '198': 1, '22,29': 1, '241': 1, '31,56,60,62,78,97,105,116': 1, '31,82': 1, '318,325': 1, '32': 1, '403': 2, '54,60,87': 1, '55': 1, '59,75': 1, '78': 1, '79,122,139': 1, '81,84,92': 1, '85,134': 1}
+  numbers added by glosses (net): {}
+  label tokens that leave (net): {'A1': 2, 'ADD': 2, 'INT': 3, 'MYE': 2, 'PUP': 2, 'REP': 2, 'RNA': 2, 'S403': 2}
+  label tokens added by glosses (net): {}
+  line check: PASS (2 changed lines of 25, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
+STEP 2 (ADV-459 method, ADV-462 replacements)
+[partner_index_v3_5_step2] source numbers 408, copy numbers 411; source labels 162, copy labels 162
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {}
+  numbers added by glosses (net): {'2': 1, '20261204': 1, '410': 1}
+  label tokens that leave (net): {}
+  label tokens added by glosses (net): {}
+  line check: PASS (4 changed lines of 25, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
+ANNEX KEYS re-derived from Table C v1.5:
+  ids: Table C has 42 rows; the Annex has 42 codes; the two sets are equal
+  kinds checked 42; parties checked 42; numbers of the glosses found in their row 78; deferred status agrees 42
+  decisions 30 (information requests 12): ready 26, deferred 4 ['D12', 'D15', 'D27', 'D9']; funder 20, brief owners 3 ['D12', 'D14', 'D16'], laboratory 7 ['D11', 'L10a', 'L10b', 'L2a', 'L2b', 'L7', 'L9']
+annex appended: 66 lines; v3.5 source sha-256 b109fb2be18ddcf7c05ed5823a3d8cbb94f4c9a7b3d29bffbfa319d088566647; step-1 copy dd51c7095d9ee10e0cf54bd4db838e88e2f01df019778cb04e64a48815c24750; package copy f240544d30147caa88d3bab8823c00d8f751b73ee26734401f452b2b431c640c

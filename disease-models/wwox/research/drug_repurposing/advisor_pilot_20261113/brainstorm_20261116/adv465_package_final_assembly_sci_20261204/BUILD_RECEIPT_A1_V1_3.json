@@ -1,0 +1,62 @@
+{
+ "source": "ADDENDUM_A1_V1_2_IN_FRAME_EXON_DELETED_PRODUCTS_TO_THE_INTERFERENCE_TEST_20261204.md",
+ "source_sha256": "432eddc197c40ca2c191cee056c0b4fff4b18b4b32c741d678ee1ab101d21eb7",
+ "output": "ADDENDUM_A1_V1_3_IN_FRAME_EXON_DELETED_PRODUCTS_TO_THE_INTERFERENCE_TEST_20261204.md",
+ "output_sha256": "ee1b30425c690d3dc6cb12a5087621c937ca80818a1cab1e3cbd30c808a6b9b7",
+ "replacements": [
+  {
+   "id": "W-X6-step4",
+   "ruling": "X6vac+X6amt",
+   "count": 1,
+   "line": 124
+  },
+  {
+   "id": "W-X6-step5",
+   "ruling": "X6vac",
+   "count": 1,
+   "line": 125
+  },
+  {
+   "id": "W-X6-table-row",
+   "ruling": "X6vac+X6amt",
+   "count": 1,
+   "line": 137
+  },
+  {
+   "id": "W-X6-A8-line",
+   "ruling": "X6vac+X6amt",
+   "count": 1,
+   "line": 154
+  },
+  {
+   "id": "W-A5-no-go",
+   "ruling": "A5",
+   "count": 1,
+   "line": 83
+  },
+  {
+   "id": "W-ver-title",
+   "ruling": "version label",
+   "count": 1,
+   "line": 1
+  },
+  {
+   "id": "W-ver-what-this-is",
+   "ruling": "version label",
+   "count": 1,
+   "line": 5
+  }
+ ],
+ "total_occurrences": 7,
+ "lines_v12": 207,
+ "lines_v13": 207,
+ "changed_lines": [
+  1,
+  5,
+  83,
+  124,
+  125,
+  137,
+  154
+ ]
+}

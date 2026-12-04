@@ -1,0 +1,77 @@
+margin M = 0.8  (-ln M = 0.2231)
+
+Table 1. Largest SD of the per-run log ratio at which a TRUE ratio of 1.00 is shown equivalent in the median case (bound = mean - t * SD / sqrt(k) >= ln M):
+k runs | t(0.95, k-1) | SD limit (log scale) | approx. run-to-run spread, percent
+     3 |        2.920 |                0.132 |   14.2
+     4 |        2.353 |                0.190 |   20.9
+     5 |        2.132 |                0.234 |   26.4
+     6 |        2.015 |                0.271 |   31.2
+     8 |        1.895 |                0.333 |   39.5
+
+Table 2. Reach = probability that equivalence is SHOWN (bound >= ln M), by k, assumed SD of the per-run log ratio and true ratio (noncentral t, exact):
+k | SD   | true ratio 1.00 | true ratio 0.95 | true ratio 0.90
+3 | 0.08 |           0.902 |           0.758 |           0.515
+3 | 0.10 |           0.782 |           0.612 |           0.393
+3 | 0.15 |           0.521 |           0.380 |           0.242
+3 | 0.20 |           0.368 |           0.268 |           0.177
+4 | 0.08 |           0.992 |           0.938 |           0.722
+4 | 0.10 |           0.950 |           0.826 |           0.565
+4 | 0.15 |           0.729 |           0.546 |           0.337
+4 | 0.20 |           0.529 |           0.379 |           0.236
+6 | 0.08 |           1.000 |           0.997 |           0.923
+6 | 0.10 |           0.998 |           0.973 |           0.795
+6 | 0.15 |           0.928 |           0.776 |           0.506
+6 | 0.20 |           0.757 |           0.567 |           0.346
+
+Table 2b. Whole-allele EQUIVALENT: product of 20 rows (4 ratios x Q1 soluble, Q1 total, Q2, Q3 first-WW-domain, Q3 SDR), each row given the ratio-row reach at true ratio 1.00 (independence assumed; rows from the same wells are positively correlated, so the true reach is higher than the product; the Q2 row is approximated by the ratio-row reach):
+k | SD   | reach of one row | product over 20 rows
+3 | 0.06 |            0.983 |                0.703
+3 | 0.08 |            0.902 |                0.127
+3 | 0.10 |            0.782 |                0.007
+3 | 0.12 |            0.664 |                0.000
+3 | 0.15 |            0.521 |                0.000
+4 | 0.06 |            1.000 |                0.997
+4 | 0.08 |            0.992 |                0.849
+4 | 0.10 |            0.950 |                0.362
+4 | 0.12 |            0.872 |                0.065
+4 | 0.15 |            0.729 |                0.002
+5 | 0.06 |            1.000 |                1.000
+5 | 0.08 |            1.000 |                0.990
+5 | 0.10 |            0.991 |                0.829
+5 | 0.12 |            0.957 |                0.414
+5 | 0.15 |            0.857 |                0.046
+6 | 0.06 |            1.000 |                1.000
+6 | 0.08 |            1.000 |                0.999
+6 | 0.10 |            0.998 |                0.969
+6 | 0.12 |            0.986 |                0.760
+6 | 0.15 |            0.928 |                0.222
+8 | 0.06 |            1.000 |                1.000
+8 | 0.08 |            1.000 |                1.000
+8 | 0.10 |            1.000 |                0.999
+8 | 0.12 |            0.999 |                0.976
+8 | 0.15 |            0.983 |                0.707
+
+Check: reach at zero shift (must be 0.050 for every df): [0.05, 0.05, 0.05, 0.05, 0.05]
+
+Table 4. Upper 80 percent limit of an SD estimated from kq qualification runs (factor on the measured SD)
+kq | df | factor | check: chi-square cdf at the table value (must be 0.200)
+ 3 |  2 | 2.117  | 0.200
+ 4 |  3 | 1.728  | 0.200
+ 6 |  5 | 1.461  | 0.200
+Example: measured SD 0.07 from kq = 4 runs -> planning SD 0.07 x 1.728 = 0.121 (a single row could be shown at k = 3, Table 1; a whole allele needs k = 8, Table 2b rule below).
+Floor on the margin: M may be widened to no less than 0.67; with M = 0.67 (-ln M = 0.4005) the k = 3 SD limit is 0.238
+
+Table 3. Conditions per independent run (counts only).
+shared conditions per run: 11; per allele: 8
+alleles 1 in one run: 19 conditions; two wells per condition = 38 wells per run
+alleles 3 in one run: 35 conditions; two wells per condition = 70 wells per run
+Staged plan: P47T alone 19 conditions per run; G372R and Q230P together 27 per run; both stages 46 per run-pair; at k = 3 runs per stage = 57 + 81 = 138 conditions
+Qualification (no variant), kq = 4 runs: N, R, R2, L1, L2, TC1, TC2, U, D1, D2, P, PC = 12 conditions per run, 48 in all; plus once before it a titration of the wild-type input (5 conditions) to find L1 and L2.
+Pull-downs and messenger-RNA reads use extra wells of existing conditions (the 1:1 arm of each allele and one negative pairing), not extra conditions.
+
+Rule of the brief: choose the smallest k whose 20-row product at the planning SD is at least 0.80 (a convention); if that k exceeds 8, widen M (floor 0.67) or accept that the expected outcome is O8.
+planning SD 0.06: smallest k = 4
+planning SD 0.08: smallest k = 4
+planning SD 0.10: smallest k = 5
+planning SD 0.12: smallest k = 8
+planning SD 0.15: smallest k = above 8
