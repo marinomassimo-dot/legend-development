@@ -1,0 +1,352 @@
+{
+ "replacement": {
+  "R0 brief as printed": {
+   "counted": 64,
+   "sched_null": 53,
+   "wild_types": 15,
+   "scheduled_plan_convention": 68,
+   "litters_G": 31,
+   "litters_R": 34,
+   "R_injected_pups": 176,
+   "R_uninjected_pool": 60,
+   "G_loss10": 34,
+   "G_loss20": 38,
+   "shared_line_G": {
+    "1/4": 31,
+    "19.5 percent": 39,
+    "6.5 percent": 117,
+    "5.1 percent": 149
+   },
+   "counted_with_sham": 70
+  },
+  "R1 + T-H-late, two harvests, P20 null group counted (A on grid)": {
+   "counted": 75,
+   "sched_null": 66,
+   "wild_types": 15,
+   "scheduled_plan_convention": 81,
+   "litters_G": 38,
+   "litters_R": 38,
+   "R_injected_pups": 176,
+   "R_uninjected_pool": 88,
+   "G_loss10": 42,
+   "G_loss20": 48,
+   "shared_line_G": {
+    "1/4": 38,
+    "19.5 percent": 49,
+    "6.5 percent": 146,
+    "5.1 percent": 185
+   },
+   "counted_with_sham": 81
+  },
+  "R2 + T-H-late, one harvest, no P20 null group": {
+   "counted": 68,
+   "sched_null": 58,
+   "wild_types": 15,
+   "scheduled_plan_convention": 73,
+   "litters_G": 34,
+   "litters_R": 34,
+   "R_injected_pups": 176,
+   "R_uninjected_pool": 60,
+   "G_loss10": 37,
+   "G_loss20": 42,
+   "shared_line_G": {
+    "1/4": 34,
+    "19.5 percent": 43,
+    "6.5 percent": 128,
+    "5.1 percent": 163
+   },
+   "counted_with_sham": 74
+  },
+  "R3 + T-H-late, one harvest, P20 null group kept": {
+   "counted": 71,
+   "sched_null": 61,
+   "wild_types": 15,
+   "scheduled_plan_convention": 76,
+   "litters_G": 35,
+   "litters_R": 35,
+   "R_injected_pups": 176,
+   "R_uninjected_pool": 68,
+   "G_loss10": 39,
+   "G_loss20": 44,
+   "shared_line_G": {
+    "1/4": 35,
+    "19.5 percent": 45,
+    "6.5 percent": 135,
+    "5.1 percent": 171
+   },
+   "counted_with_sham": 77
+  },
+  "R4 + T-H-late, two harvests off the age grid (two new ages)": {
+   "counted": 84,
+   "sched_null": 69,
+   "wild_types": 21,
+   "scheduled_plan_convention": 90,
+   "litters_G": 40,
+   "litters_R": 40,
+   "R_injected_pups": 176,
+   "R_uninjected_pool": 100,
+   "G_loss10": 44,
+   "G_loss20": 50,
+   "shared_line_G": {
+    "1/4": 40,
+    "19.5 percent": 51,
+    "6.5 percent": 152,
+    "5.1 percent": 194
+   },
+   "counted_with_sham": 90
+  },
+  "R5 = R1 + optional vehicle-injected null group at A (4 + 1 spare)": {
+   "counted": 79,
+   "sched_null": 71,
+   "wild_types": 15,
+   "scheduled_plan_convention": 86,
+   "litters_G": 41,
+   "litters_R": 41,
+   "R_injected_pups": 176,
+   "R_uninjected_pool": 108,
+   "G_loss10": 46,
+   "G_loss20": 51,
+   "shared_line_G": {
+    "1/4": 41,
+    "19.5 percent": 53,
+    "6.5 percent": 157,
+    "5.1 percent": 199
+   },
+   "counted_with_sham": 85
+  }
+ },
+ "gate_outcomes": {
+  "POST-ONSET or LATE (arm run, ICV feasible at A)": "R1 row (or R2 to R5 by the funder's choice)",
+  "GATE FAILED (PO-A) or ICV not feasible at A (PO-A2)": "R0 row (brief without the arm)",
+  "observation step if no untreated-null record (outside the counted animals)": {
+   "nulls": 6,
+   "litters_G": 4,
+   "litters_G_loss10": 4,
+   "litters_G_loss20": 5
+  }
+ },
+ "programme_sums": {
+  "v1.2.1 baseline (R0)": [
+   {
+    "slice_animals": 19,
+    "counted_only": 183,
+    "scheduled": 195
+   },
+   {
+    "slice_animals": 33,
+    "counted_only": 197,
+    "scheduled": 209
+   },
+   {
+    "slice_animals": 43,
+    "counted_only": 207,
+    "scheduled": 219
+   },
+   {
+    "slice_animals": 58,
+    "counted_only": 222,
+    "scheduled": 234
+   }
+  ],
+  "v1.3 with the arm (R1)": [
+   {
+    "slice_animals": 19,
+    "counted_only": 194,
+    "scheduled": 208
+   },
+   {
+    "slice_animals": 33,
+    "counted_only": 208,
+    "scheduled": 222
+   },
+   {
+    "slice_animals": 43,
+    "counted_only": 218,
+    "scheduled": 232
+   },
+   {
+    "slice_animals": 58,
+    "counted_only": 233,
+    "scheduled": 247
+   }
+  ]
+ },
+ "shared_null_line_modeG": {
+  "replacement without arm (53 nulls)": {
+   "1/4": {
+    "pup": 14,
+    "replacement": 31,
+    "together": 45
+   },
+   "19.5 percent": {
+    "pup": 18,
+    "replacement": 39,
+    "together": 57
+   },
+   "6.5 percent": {
+    "pup": 53,
+    "replacement": 117,
+    "together": 170
+   },
+   "5.1 percent": {
+    "pup": 68,
+    "replacement": 149,
+    "together": 217
+   }
+  },
+  "replacement with arm R1 (66 nulls)": {
+   "1/4": {
+    "pup": 14,
+    "replacement": 38,
+    "together": 52
+   },
+   "19.5 percent": {
+    "pup": 18,
+    "replacement": 49,
+    "together": 67
+   },
+   "6.5 percent": {
+    "pup": 53,
+    "replacement": 146,
+    "together": 199
+   },
+   "5.1 percent": {
+    "pup": 68,
+    "replacement": 185,
+    "together": 253
+   }
+  }
+ },
+ "pup_stage1_litters_quarter": 23,
+ "slice_litters_quarter": {
+  "19": 11,
+  "33": 19,
+  "43": 25,
+  "58": 34
+ },
+ "slice_litters_eighth": {
+  "19": 22,
+  "33": 38,
+  "43": 50,
+  "58": 67
+ },
+ "shared_colony_pup_slice_quarter": [
+  34,
+  57
+ ],
+ "shared_colony_pup_slice_eighth": [
+  68,
+  113
+ ],
+ "interference": {
+  "k=3": {
+   "k": 3,
+   "qualification_runs": 4,
+   "qualification_conditions": 48,
+   "stage1_P47T": 57,
+   "stage2_G372R_Q230P": 81,
+   "after_qualification": 138,
+   "total_conditions": 186,
+   "independent_runs": 10,
+   "wells_at_two_per_condition": 372,
+   "titration_conditions": "5 levels x 3 harvest times, once before qualification (not in the sum)"
+  },
+  "k=4": {
+   "k": 4,
+   "qualification_runs": 4,
+   "qualification_conditions": 48,
+   "stage1_P47T": 76,
+   "stage2_G372R_Q230P": 108,
+   "after_qualification": 184,
+   "total_conditions": 232,
+   "independent_runs": 12,
+   "wells_at_two_per_condition": 464,
+   "titration_conditions": "5 levels x 3 harvest times, once before qualification (not in the sum)"
+  },
+  "k=5": {
+   "k": 5,
+   "qualification_runs": 4,
+   "qualification_conditions": 48,
+   "stage1_P47T": 95,
+   "stage2_G372R_Q230P": 135,
+   "after_qualification": 230,
+   "total_conditions": 278,
+   "independent_runs": 14,
+   "wells_at_two_per_condition": 556,
+   "titration_conditions": "5 levels x 3 harvest times, once before qualification (not in the sum)"
+  },
+  "k=6": {
+   "k": 6,
+   "qualification_runs": 4,
+   "qualification_conditions": 48,
+   "stage1_P47T": 114,
+   "stage2_G372R_Q230P": 162,
+   "after_qualification": 276,
+   "total_conditions": 324,
+   "independent_runs": 16,
+   "wells_at_two_per_condition": 648,
+   "titration_conditions": "5 levels x 3 harvest times, once before qualification (not in the sum)"
+  },
+  "k=8": {
+   "k": 8,
+   "qualification_runs": 4,
+   "qualification_conditions": 48,
+   "stage1_P47T": 152,
+   "stage2_G372R_Q230P": 216,
+   "after_qualification": 368,
+   "total_conditions": 416,
+   "independent_runs": 20,
+   "wells_at_two_per_condition": 832,
+   "titration_conditions": "5 levels x 3 harvest times, once before qualification (not in the sum)"
+  }
+ },
+ "interference_placement_note_basis_k3": {
+  "k": 3,
+  "qualification": 21,
+  "stage1": 39,
+  "stage2": 54,
+  "total": 114
+ },
+ "rna_addendum": {
+  "4 lines": {
+   "lines": 4,
+   "core_two_routes": 48,
+   "with_gate0": 51,
+   "with_extension_up_to": 99,
+   "with_extension_shared_sets": 87,
+   "plus_third_and_second_mock_clone": 147,
+   "plus_third_clone_also_extended": 171
+  },
+  "5 lines": {
+   "lines": 5,
+   "core_two_routes": 60,
+   "with_gate0": 63,
+   "with_extension_up_to": 111,
+   "with_extension_shared_sets": 99,
+   "plus_third_and_second_mock_clone": 159,
+   "plus_third_clone_also_extended": 183
+  }
+ },
+ "programme_sum_deltas": [
+  {
+   "slice_animals": 19,
+   "counted": 11,
+   "scheduled": 13
+  },
+  {
+   "slice_animals": 33,
+   "counted": 11,
+   "scheduled": 13
+  },
+  {
+   "slice_animals": 43,
+   "counted": 11,
+   "scheduled": 13
+  },
+  {
+   "slice_animals": 58,
+   "counted": 11,
+   "scheduled": 13
+  }
+ ]
+}
