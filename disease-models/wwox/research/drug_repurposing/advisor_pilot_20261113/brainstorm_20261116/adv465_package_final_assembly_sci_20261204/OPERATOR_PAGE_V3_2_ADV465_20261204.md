@@ -34,3 +34,6 @@ Counts are mice, litters or cell conditions. A fallback is what the files alread
 
 ## Sources (internal pointers, not page body)
 Plan v1.4 and index v3.3 (adv448: D3, D4, D14, PQ8); interference brief v1.3 (adv452, adv452B; D11 rewrites); addendum A1 v1.1 (adv451, adv455, adv458); matrix columns OTH-IF, T3, T4 (adv447, adv453, adv456; their 95 of 110 is the first-printed matrix) and the basis recount (`receipts/recount_basis_adv460.py`); lab map (adv446, adv450) and second read (adv454: section 4, repairs D1 to D9); partner copies (adv457; manifest pending in adv459); v2.1 (adv445); v3 (adv460). Folders: `advisor_pilot_20261113/brainstorm_20261116/`.
+
+
+Dated line (ADV host, 2026-12-04; the text above is kept): the pointers in the source list to index v3.3, plan v1.4 and "manifest pending" are superseded: the current files are index v3.5, plan and sheet v1.5, and the package manifest v2 in partner_package_v2/ (adv465_package_final_assembly_sci_20261204). Page v3.2 is the current operator page.

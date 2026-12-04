@@ -50,3 +50,6 @@ One reader family, one read; the text corrected after it (A0) was not re-read; t
 
 ## Dated line
 2026-12-04: ADV-465 package final assembly (SCI). Prediction: stale facts spread beyond the host's list; X6 4, X9 459. Observed: both held; 7 replacements in A1 v1.3; Annex of 42 codes derived from Table C v1.5; receiver read 0 BLOCKING, 15 disagreements (one mine, fixed).
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-465; the text above is kept): the assembled package (8 partner copies, READ_ME_FIRST, manifest v2), A1 v1.3, index v3.5 and operator page v3.2 are accepted as the single current set for the operator. The two changes beyond the order (index totals 186-194 and 278-286; choice 3 wording at 48 of qualification, 8 more at 56) are accepted. Items N6 to N13 of the repair list are carried for the next version and are NOT applied now: none blocks an operator choice, and the copies are re-issued after the register choice anyway, so fixing them first would be redone; N12 (ship the delta output file) and N10 (pup superseded figures, redirected by its Section 19 box) go with that re-issue.
