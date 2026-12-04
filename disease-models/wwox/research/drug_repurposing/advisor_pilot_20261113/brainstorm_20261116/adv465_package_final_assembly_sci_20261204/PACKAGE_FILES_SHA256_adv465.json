@@ -1,0 +1,58 @@
+{
+ "ADDENDUM_A1_IN_FRAME_EXON_DELETED_PRODUCTS_TO_THE_INTERFERENCE_TEST_20261204.md": {
+  "made_from": "A1 v1.3 partner copy (this window)",
+  "sha256": "fea0cd69055624175487a9733820c3da736f3cff9e106aa8212dcd8a773ef3ab"
+ },
+ "ADDENDUM_AMPAR_ARM_TO_P13_P17_SLICE_PANEL_BRIEF.md": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "7eaf6a0dc72817ab52f51f89d9d55e228453f9f74a57470c919d493b0b291daa"
+ },
+ "ADDENDUM_WWOX_c410GA_ENDOGENOUS_ALLELE_NMD_ARM_V2_20261204.md": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "3aa73ee44049adfd9bd87f7ade6dceafaf595bedd9ec1bc362541baf916e58ac"
+ },
+ "COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "71fa887c5981503c56a9a3602478c3cce7ef16f979df1f4a4ec42a6c84e2e6ce"
+ },
+ "COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "cfa6ab00334c3780074a7dd5205659166bd1096733619948410728c706a73a4b"
+ },
+ "COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TEST.md": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "1b19fd738aafc34cca48f65541defe1429cc207b6e4c09956387a6566f309ff1"
+ },
+ "COLLABORATOR_BRIEF_WWOX_c410GA_RNA_READOUT.md": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "576b782c19d2c5ac0674386ed69e71d83e554afea2e1bf70dfa87bd79a6d23cc"
+ },
+ "PARTNER_INDEX_V3_5_20261204.md": {
+  "made_from": "index v3.5 partner copy with the re-derived Annex (this window)",
+  "sha256": "f240544d30147caa88d3bab8823c00d8f751b73ee26734401f452b2b431c640c"
+ },
+ "READ_ME_FIRST.md": {
+  "made_from": "ADV-459 READ_ME_FIRST by 5 asserted replacements",
+  "sha256": "09f9d5d9d61ba678affad01c9453884dd427d1e0ef42ab8aeb90c0f987113647"
+ },
+ "files_that_travel/delta_counts_adv452.py": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "c034444ac6a16db97488df50da453325d6f6152484131a0ecb30f179e41dab7c"
+ },
+ "files_that_travel/design_table.py": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "6306019fd004c856b76d7bb39230f2c024327d35a12ccf347869d65cf6c89b0e"
+ },
+ "files_that_travel/design_table.txt": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "a7130b3b738f32da9904fe56a15c31c9f6dfc512c91debe126a28d1e994940a1"
+ },
+ "files_that_travel/design_table_adv431.txt": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "724120f37627818c1e627d01ffe086803821e5e762576866dcefac707d6f9852"
+ },
+ "files_that_travel/design_table_adv431_standalone.py": {
+  "made_from": "ADV-459 package file, byte-identical",
+  "sha256": "dab162d4f1c7fbaa60348299d0140ba75f89079aaa2860fe7d7c088cec244418"
+ }
+}

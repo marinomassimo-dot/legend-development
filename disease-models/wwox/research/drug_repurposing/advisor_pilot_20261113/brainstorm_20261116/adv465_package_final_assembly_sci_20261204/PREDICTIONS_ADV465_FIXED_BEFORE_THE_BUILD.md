@@ -1,0 +1,22 @@
+# Predictions ADV-465, fixed before any file of this assignment was built (SCI window, 2026-12-04)
+
+Hypothesis level, research use only; no dose, amount or concentration; no individual detail. Two explanations first, each with an observable and a counterexample; then numbers with a stated probability. Written after reading the five RESULT files, the A1 v1.2 text, the index v3.4 package copy and the operator page v3.1, before any build or enumeration run.
+
+## Two explanations of why five landings left disagreements
+* **E-local**: each disagreement is one stale token left by a single landing (a count, a name); a fix is one replacement per place. Observable: every stale place found by script is a number or name already listed in the assignment. Counterexample: a stale place that is not on the host's list.
+* **E-spread**: a changed fact (brief v1.3's 48 to 56 qualification conditions, k = 7, 30 decisions, the exon-deleted addendum now being in the package) is printed in more places than the host listed (the index body, its Annex, the READ_ME, the package manifest, the A1 partner copy's own annex). Observable: a scan of the eight partner copies and the page for each changed fact finds places beyond the listed ones. Counterexample: the scan finds none.
+My weights: E-spread 75 %, E-local 25 %. The two are not exclusive; the number of places beyond the list is the test.
+
+## Numbers
+1. **Enumeration (A1 v1.3).** In the 8,064-combination state space, X6 under v1.2 holds 9 combinations = {amount AT WILD-TYPE LEVEL, LOW, NOT SHOWN} x {rows ALL4, REACHED_SOME, REACHED_NONE}. Ruling 1 removes the 3 with no ratio reached; ruling 2 removes the 3 with amount NOT SHOWN; one combination is in both. Prediction: **X6 = 4, X9 = 459** (v1.2: 9 and 454), exactly 5 combinations move X6 to X9, no other outcome changes (90 %). If instead the host's count "6 remain" followed by 3 more were additive, X6 would be 3: I put that at 5 %.
+2. Every combination in exactly one outcome; 0 no-effect outcome (X2, X3, X6) without V3a, V3b per molecule and Q4 EQUIVALENT (95 %).
+3. **Replacements into A1 v1.3**: step 4 (X6 clause), the step-5 list, the X6 row of the outcome table, A8's X6 line, the A5 sentence, the version label: between 6 and 12 occurrences, all at their expected count on the first run (60 %). v1.2's "X6 ... every row EQUIVALENT at the ratios reached" is stated in 3 places (step 4, X6 table row, A8 X6 line) and the step-5 list needs one new item.
+4. **Sheet A.5 counts against A1 v1.2/v1.3**: the per-run counts (step A 4, full arm 16, own stage 27, step B 6, constructs +4) are unchanged by v1.2 and v1.3 (100 % for v1.3 against v1.2, since v1.3 changes rules only; 85 % that v1.2 against the sheet's v1.1 counts also agree); the only mismatch is the label "counts of version 1.1; version 1.2 in preparation" (95 %).
+5. **Index v3.5**: places that change beyond the five ruled items, found by script scan: at least 3 (60 %): the qualification count "48" (brief v1.3 prints 48 to 56), the totals "186 / 278" that follow it, the Annex row count (40 to 42 codes) and the Annex "files of this package" paragraph (now eight files). 0 Annex code of the 40 changes its kind, party or brief (85 %). The Annex keys re-derived from sheet v1.5 Table C: 40 of the 42 rows' ids found, D26 and D27 new (100 %).
+6. **Operator page v3.2**: exactly two additions (48 to 56 with its consequence on the totals in all; k = 7); body words +25 to +45 (70 %).
+7. **Assembled package**: eight partner copies; READ_ME_FIRST changes in at least 4 places (index file name, interference row's "not in this version" clause, the final "What this package does not yet contain" paragraph, an A1 row) (80 %); the manifest v2 as a new file; the repair list reduced from 9 rows to at most 4 still open (60 %: rows 1, 2, 3 and 7 are already carried or resolved; 6 and 8 are still open in the sources).
+8. **Receiver read (one delegate, sonnet, medium, only the package folder)**: it finds at least 3 numbers or codes on which two documents differ or that do not resolve (80 %); at least 1 BLOCKING (35 %); a disagreement involving the name A1 or the new 42-code Annex (50 %).
+9. Check scripts (independent of the builds) pass after at most one fix of my own expectation (65 %).
+
+## Not decided here
+The register (D11 list unapplied); whether to send; any scientific sentence beyond the three rulings; the sources' own unedited files.

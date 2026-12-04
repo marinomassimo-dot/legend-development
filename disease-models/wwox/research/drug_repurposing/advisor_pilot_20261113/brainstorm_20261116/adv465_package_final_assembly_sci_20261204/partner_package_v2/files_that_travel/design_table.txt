@@ -1,0 +1,83 @@
+== 1. Smallest attainable one-sided p of an exact permutation test
+   unpaired animal-level test, k per arm: 1 / C(2k, k); litter-matched sign-flip test, k pairs: 1 / 2^k
+   k   unpaired_floor   paired_floor
+    3  0.050000       0.125000
+    4  0.014286       0.062500
+    5  0.003968       0.031250
+    6  0.001082       0.015625
+    7  0.000291       0.007812
+    8  0.000078       0.003906
+    9  0.000021       0.001953
+   10  0.000005       0.000977
+   11  0.000001       0.000488
+   12  0.000000       0.000244
+   Holm over 4 primary questions: smallest threshold = 0.05/4 = 0.0125
+   smallest k with floor <= 0.0125: unpaired 5, litter-matched 7
+
+== 2. Smallest standardised difference d (mean difference / SD) detected with power 0.80, two-sided 0.05, t test (exact noncentral t)
+   unpaired two-sample (k per arm; nu = 2k-2, ncp = d*sqrt(k/2)); paired (k pairs; d_z = mean pair difference / SD of pair differences; nu = k-1, ncp = d_z*sqrt(k))
+   k   d_unpaired   d_z_paired
+    3  3.071        3.264
+    4  2.381        2.128
+    5  2.024        1.682
+    6  1.796        1.435
+    8  1.507        1.156
+   10  1.325        0.996
+   12  1.197        0.889
+
+== 3. Held effect sizes, germline null, corpus callosum, P17, per field, 3 mice per genotype, plot reads (approximate)
+   PDGFRA+ ko/wt = 1.642, ln = 0.496
+   CC1+    ko/wt = 0.453, ln = -0.792
+   stage ratio PDGFRA+/CC1+: wt 0.312, ko 1.130; ln(ko/wt) = 1.288
+   Break-even SD = effect / d_detectable: the largest between-animal SD of the log quantity at which an effect of the stated size is still detected with power 0.80
+   rows: effect (fraction of the held P17 effect); columns: animals per arm (unpaired)
+   quantity                 fraction  k= 5  k= 6  k= 8  k=10  k=12
+   ln stage ratio           1.00      0.64  0.72  0.85  0.97  1.08
+   ln stage ratio           0.50      0.32  0.36  0.43  0.49  0.54
+   ln stage ratio           0.25      0.16  0.18  0.21  0.24  0.27
+   ln PDGFRA+ density       1.00      0.24  0.28  0.33  0.37  0.41
+   ln PDGFRA+ density       0.50      0.12  0.14  0.16  0.19  0.21
+   ln PDGFRA+ density       0.25      0.06  0.07  0.08  0.09  0.10
+   ln CC1+ density          1.00      0.39  0.44  0.53  0.60  0.66
+   ln CC1+ density          0.50      0.20  0.22  0.26  0.30  0.33
+   ln CC1+ density          0.25      0.10  0.11  0.13  0.15  0.17
+   context only (different quantity, not transferable): knockout PTZ-alone seizure score, log SD 0.54 to 0.94 (Cheng 2020 Fig. 7, N = 6 to 7 knockouts)
+
+== 4. Litters for a number of knockout animals (pups per litter 7; rounded UP to whole litters)
+   scheme                               KO/litter   8 KO   16 KO   24 KO   40 KO
+   conditional cross, 1/4 knockouts       1.750       5     10     14     23
+   germline null, 6.5 % (P5-P12)          0.455      18     36     53     88
+   germline null, 5.1 % (P5-P12)          0.357      23     45     68    113
+   germline null, 19.5 % (day 3)          1.365       6     12     18     30
+   expected fraction of litters with at least one germline-null pup (7 pups): 5.1 % -> 0.307, 6.5 % -> 0.375, 19.5 % -> 0.781
+
+== 5. Arms, animals and litters (8 knockouts and 8 litter-matched controls per harvested cell)
+   A1 neuron-targeted, P6, untreated                          KO  8  controls  8
+   A2 neuron-targeted, P12, untreated                         KO  8  controls  8
+   A3 neuron-targeted, P17, untreated                         KO  8  controls  8
+   A4 neuron-targeted, P12, seizure-suppressed (treated)      KO  8  controls  8
+   S1 neuron-targeted, video-EEG satellite, no tissue         KO  8  controls  4
+   B1 germline null, P7, untreated                            KO  8  controls  8
+   B2 germline null, P17, untreated                           KO  8  controls  8
+   S2 germline null, video-EEG satellite, no tissue           KO  8  controls  4
+   stage 1 (neuron-targeted): KO 40, controls 36, animals 76, litters 23 (at 1.75 KO per litter)
+   stage 2 (germline null) at germline null, 6.5 % (P5-P12): KO 24, controls 20, animals 44, litters 53
+   stage 2 (germline null) at germline null, 5.1 % (P5-P12): KO 24, controls 20, animals 44, litters 68
+   stage 2 (germline null) at germline null, 19.5 % (day 3): KO 24, controls 20, animals 44, litters 18
+   controls per litter available in the conditional cross: 3.5 of 7 (two non-knockout genotype classes of a quarter each, plus the remaining quarter classes); the control demand (8 per cell) is below the knockout-limited supply
+   stage 1 litters for 8 KO at P6: 5
+   stage 1 litters for 8 KO at P12: 5
+   stage 1 litters for 8 KO at P17: 5
+   stage 1 litters for 8 KO at P12 treated: 5
+   satellite: 8 KO litters 5 (conditional); at 6.5 %: 18
+
+== 6. One-sided 95 % upper bound on the proportion of knockouts with an onset earlier than the youngest age at which none of n was seen to seize (exact binomial, zero events)
+   n =  6: 1 - 0.05^(1/n) = 0.393
+   n =  8: 1 - 0.05^(1/n) = 0.312
+   n = 10: 1 - 0.05^(1/n) = 0.259
+   n = 12: 1 - 0.05^(1/n) = 0.221
+
+== 7. Margin between harvest age and the earliest documented event, days
+   neuron-targeted: documented onset P9 (camera sentence); harvest P6 -> 3 days; P12 -> after onset by 3 days; P17 -> 8 days after
+   germline null: behavioural seizures 'commonly observed after P12' (no onset age printed); first recorded spike-wave age P14; harvest P7 -> 5 days before P12, 7 days before P14, but nothing was recorded below P12
+   Holm thresholds for 4 questions: 0.0125, 0.0167, 0.0250, 0.0500
