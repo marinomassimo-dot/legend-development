@@ -1,0 +1,9 @@
+base 239 25e41d5c7efe18c517794715c705efa24170be16f59b3f872d9dc04afebefc57 434809
+new  241 1531c6e736d396e1d4d7b5de798fc928574f32b891c0c469f70f122ab863ba73 437953
+added ['amlexanox', 'btx_a51']
+removed []
+changed []
+amlexanox in new section: True | in base: False
+btx_a51 in new section: True | in base: False
+-- amlexanox   Targeted comparison  Amlexanox  Allele-specific rescue  Conditional comparator for nonsense-allele readthrough    Why it matters  The WWOX p.Arg264Ter reporter row responds to three other compounds on the reporter scale, so the local sequence context is measurable.    What is still uncertain  Amlexanox has no value on that row and its pilot validation was negative. The reporter does not measure 
+-- btx_a51   Targeted comparison  BTX-A51  Developmental signalling  Experimental benchmark for MYC-linked neurogenesis    Why it matters  In one engineered-knockout organoid differentiation the neuronal marker fraction rose after treatment.    What is still uncertain  One clone, one differentiation, no treated wild-type arm and no patient-derived line. A fraction can rise while absolute neuron number falls.
