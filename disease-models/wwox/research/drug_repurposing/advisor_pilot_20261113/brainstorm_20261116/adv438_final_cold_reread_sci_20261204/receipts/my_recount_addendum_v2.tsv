@@ -1,0 +1,22 @@
+quantity	value	note
+gate0	3	
+round_4lines	24	
+round_5lines	30	
+plate_4	48	
+plate_5	60	
+plate_4+g0	51	
+plate_5+g0	63	
+ext_ARM+BASELINE_one_clone_route	12	
+ext_ARM_only	12	
+ext_BASELINE_only	6	
+max_ext_no_sharing	48	
+max_ext_shared_parent_set	36	text does not say whether sharing is allowed; 48 is the no-sharing ceiling
+total_4_max	99	
+total_5_max	111	
+third_clone	24	
+second_mock	24	
+upper_bound_text_159	159	
+upper_bound_4lines_variant	147	four-line base plus both contingencies
+third_clone_extended_both_routes	24	not priced in the text
+upper_bound_if_third_clone_extended	183	
+mock_NMDdis_preps_two_rounds	6	feed no call as written; savable, not an error
