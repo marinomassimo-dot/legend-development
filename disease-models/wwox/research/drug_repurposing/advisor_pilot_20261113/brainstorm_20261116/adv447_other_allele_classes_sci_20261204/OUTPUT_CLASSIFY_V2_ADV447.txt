@@ -1,0 +1,205 @@
+records 1327
+type                                                                                  P/LP     VUS   CONFL    B/LBother/none     ALL  column
+exon-level deletion [out-of-frame by exon content]                                      34       4       0       0       1      39  DEL
+exon-level deletion [includes exon 1: start codon removed]                              13       2       0       1       0      16  DEL
+whole-gene or larger gain (dup); P/LP label not WWOX-specific                           24       3       0       0       1      28  DEL (large CNV)
+whole-gene or larger deletion                                                            2       3       0       0       2       7  DEL (large CNV)
+frameshift                                                                              18       4       0       0       0      22  FS
+missense                                                                                11     398      29      18       5     461  MWW/MSD
+nonsense                                                                                28       6       2       0       0      36  NSN/NSE
+deeper intronic (beyond +6 / -3)                                                         1       7       2     228       3     241  OTH-candidate
+synonymous                                                                               0       4       5     225       1     235  OTH-candidate
+exon-level duplication [includes a terminal exon: frame not stated]                      1      46       0       6       0      53  OTH-candidate
+3' UTR                                                                                   0       3       1      28       1      33  OTH-candidate
+exon-level deletion [in-frame by exon content]                                          14       9       0       2       0      25  OTH-candidate
+splice-region intronic (+3..+6, -3)                                                      1      16       1       3       1      22  OTH-candidate
+intragenic deletion, no whole exon                                                       7       5       0      10       0      22  OTH-candidate
+title uninformative ("Single allele"/"Multiple alleles")                                 3       2       0       0       8      13  OTH-candidate
+5' UTR                                                                                   0       2       0       6       0       8  OTH-candidate
+exon-level deletion [includes last exon: stop codon and 3 prime end removed]             8       0       0       0       0       8  OTH-candidate
+exon-level duplication [in-frame by exon content]                                        2       5       0       0       0       7  OTH-candidate
+intragenic duplication, no whole exon                                                    1       1       0       3       0       5  OTH-candidate
+in-frame small del/dup/ins (protein-level)                                               1       4       0       0       0       5  OTH-candidate
+exon-level duplication [out-of-frame by exon content]                                    3       0       0       0       1       4  OTH-candidate
+no c. HGVS (single nucleotide variant)                                                   0       0       0       2       0       2  OTH-candidate
+start-loss / initiation codon                                                            2       0       0       0       0       2  OTH-candidate
+stop-loss / C-terminal extension                                                         0       2       0       0       0       2  OTH-candidate
+translocation                                                                            1       0       0       0       0       1  OTH-candidate
+genomic record, extent not parsed                                                        0       1       0       0       0       1  OTH-candidate
+canonical splice                                                                        21       1       0       0       0      22  SPL
+canonical splice (incl. small del touching donor/acceptor)                               4       1       0       2       0       7  SPL
+TOTAL                                                                                  200     529      40     534      24    1327
+
+P/LP records by matrix column (this window's rules): {'OTH-candidate': 45, 'MWW/MSD': 11, 'NSN/NSE': 28, 'SPL': 25, 'DEL': 47, 'DEL (large CNV)': 26, 'FS': 18}
+
+exon sets (type -> exon set | band : count):
+   exon-level duplication [includes a terminal exon: frame not  | E1 | VUS : 1
+   exon-level duplication [includes a terminal exon: frame not  | E1+E2+E3 | VUS : 1
+   exon-level duplication [includes a terminal exon: frame not  | E1+E2+E3+E4 | B/LB : 1
+   exon-level duplication [includes a terminal exon: frame not  | E1+E2+E3+E4 | VUS : 4
+   exon-level duplication [includes a terminal exon: frame not  | E1+E2+E3+E4+E5 | B/LB : 2
+   exon-level duplication [includes a terminal exon: frame not  | E1+E2+E3+E4+E5 | VUS : 14
+   exon-level duplication [includes a terminal exon: frame not  | E1+E2+E3+E4+E5+E6 | VUS : 1
+   exon-level duplication [includes a terminal exon: frame not  | E1+E2+E3+E4+E5+E6+E7 | VUS : 2
+   exon-level duplication [includes a terminal exon: frame not  | E1+E2+E3+E4+E5+E6+E7+E8 | B/LB : 3
+   exon-level duplication [includes a terminal exon: frame not  | E1+E2+E3+E4+E5+E6+E7+E8 | VUS : 18
+   exon-level duplication [includes a terminal exon: frame not  | E5+E6+E7+E8+E9 | VUS : 1
+   exon-level duplication [includes a terminal exon: frame not  | E7+E8+E9 | VUS : 1
+   exon-level duplication [includes a terminal exon: frame not  | E9 | P/LP : 1
+   exon-level duplication [includes a terminal exon: frame not  | E9 | VUS : 3
+   exon-level deletion [includes exon 1: start codon removed] | E1 | P/LP : 2
+   exon-level deletion [includes exon 1: start codon removed] | E1 | VUS : 1
+   exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4 | P/LP : 4
+   exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4 | VUS : 1
+   exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5 | P/LP : 2
+   exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5+E6+E7+E8 | B/LB : 1
+   exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5+E6+E7+E8 | P/LP : 4
+   exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5+E6+E7+E8+E9 | P/LP : 1
+   exon-level deletion [in-frame by exon content] | E3+E4 | P/LP : 1
+   exon-level deletion [in-frame by exon content] | E6+E7+E8 | B/LB : 2
+   exon-level deletion [in-frame by exon content] | E6+E7+E8 | P/LP : 10
+   exon-level deletion [in-frame by exon content] | E6+E7+E8 | VUS : 8
+   exon-level deletion [in-frame by exon content] | E7 | P/LP : 3
+   exon-level deletion [in-frame by exon content] | E7 | VUS : 1
+   exon-level duplication [out-of-frame by exon content] | E3+E4+E5+E6+E7+E8 | P/LP : 1
+   exon-level duplication [out-of-frame by exon content] | E5 | other/none : 1
+   exon-level duplication [out-of-frame by exon content] | E6 | P/LP : 1
+   exon-level duplication [out-of-frame by exon content] | E7+E8 | P/LP : 1
+   exon-level deletion [out-of-frame by exon content] | E2 | P/LP : 1
+   exon-level deletion [out-of-frame by exon content] | E2+E3+E4+E5 | P/LP : 1
+   exon-level deletion [out-of-frame by exon content] | E4 | P/LP : 1
+   exon-level deletion [out-of-frame by exon content] | E4+E5 | P/LP : 1
+   exon-level deletion [out-of-frame by exon content] | E5 | P/LP : 10
+   exon-level deletion [out-of-frame by exon content] | E5 | VUS : 1
+   exon-level deletion [out-of-frame by exon content] | E5 | other/none : 1
+   exon-level deletion [out-of-frame by exon content] | E6 | P/LP : 14
+   exon-level deletion [out-of-frame by exon content] | E6 | VUS : 2
+   exon-level deletion [out-of-frame by exon content] | E6+E7 | P/LP : 3
+   exon-level deletion [out-of-frame by exon content] | E6+E7 | VUS : 1
+   exon-level deletion [out-of-frame by exon content] | E7+E8 | P/LP : 2
+   exon-level deletion [out-of-frame by exon content] | E8 | P/LP : 1
+   exon-level deletion [includes last exon: stop codon and 3 pr | E6+E7+E8+E9 | P/LP : 2
+   exon-level deletion [includes last exon: stop codon and 3 pr | E7+E8+E9 | P/LP : 1
+   exon-level deletion [includes last exon: stop codon and 3 pr | E9 | P/LP : 5
+   exon-level duplication [in-frame by exon content] | E6+E7+E8 | P/LP : 2
+   exon-level duplication [in-frame by exon content] | E6+E7+E8 | VUS : 5
+
+ALL P/LP records in OTH-candidate or DEL columns (variant name only):
+OTH-candidate | translocation |  | t(5;16)(p15.31;q23.1) | no assertion criteria provid
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | NC_000016.10:g.(?_78278583)_(78432772_?)del | criteria provided, single su
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5+E6+E7+E8 | GRCh37/hg19 16q23.1(chr16:77981957-79037091)x1 | criteria provided, single su
+OTH-candidate | exon-level duplication [out-of-frame by exon content] | E7+E8 | NC_000016.9:g.(?_78458747)_(78466669_?)dup | criteria provided, single su
+OTH-candidate | intragenic deletion, no whole exon |  | NM_016373.4(WWOX):c.605_605+3del | criteria provided, multiple 
+DEL | exon-level deletion [out-of-frame by exon content] | E8 | NC_000016.10:g.(?_78432468)_(78432772_?)del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | GRCh37/hg19 16q23.1(chr16:78159696-78320350)x0 | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | GRCh37/hg19 16q23.1(chr16:78198080-78198186) | criteria provided, single su
+OTH-candidate | exon-level deletion [includes last exon: stop codon and 3 prime end re | E9 | NC_000016.10:g.(?_79103200)_(79402155_?)del | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16q22.2-24.3(chr16:71641395-90161959)x3 | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | NM_016373.4:c.517-92_606-43del | criteria provided, single su
+OTH-candidate | exon-level duplication [out-of-frame by exon content] | E6 | NC_000016.9:g.(?_78420737)_(78420865_?)dup | criteria provided, single su
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | NM_016373.4:c.(516+1_517-1)_(1056+1_1057-1)del | criteria provided, single su
+OTH-candidate | deeper intronic (beyond +6 / -3) |  | NM_016373.4(WWOX):c.517-33804G>A | criteria provided, single su
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | NM_016373.4:c.(516+1_517-1)_(1056+1_1057-1)del | criteria provided, single su
+OTH-candidate | exon-level duplication [out-of-frame by exon content] | E3+E4+E5+E6+E7+E8 | NC_000016.9:g.(?_78143655)_(78466669_?)dup | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | NC_000016.9:g.78159969_78320350del | criteria provided, single su
+OTH-candidate | exon-level duplication [in-frame by exon content] | E6+E7+E8 | GRCh37/hg19 16q23.1(chr16:78395881-78468596)x3 | criteria provided, single su
+OTH-candidate | intragenic deletion, no whole exon |  | NC_000016.9:g.(?_78148926)_(78166880_?)del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | NC_000016.10:g.78152047_78188346del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | GRCh37/hg19 16q23.1(chr16:78186513-78257627)x1 | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | GRCh37/hg19 16q23.1(chr16:78413243-78439784)x1 | no assertion criteria provid
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | GRCh37/hg19 16q23.1(chr16:78374562-78469453)x1 | no assertion criteria provid
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | GRCh37/hg19 16q23.1(chr16:78402398-78504169)x1 | no assertion criteria provid
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4 | GRCh37/hg19 16q23.1(chr16:78128313-78151480)x1 | no assertion criteria provid
+OTH-candidate | exon-level deletion [includes last exon: stop codon and 3 prime end re | E9 | GRCh37/hg19 16q23.1-23.2(chr16:79172680-79271549)x1 | no assertion criteria provid
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | GRCh37/hg19 16q23.1(chr16:78384724-78504169)x1 | no assertion criteria provid
+OTH-candidate | title uninformative ("Single allele"/"Multiple alleles") |  | Single allele | criteria provided, single su
+OTH-candidate | intragenic deletion, no whole exon |  | GRCh37/hg19 16q23.1(chr16:78458774-78463512) | criteria provided, single su
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5+E6+E7+E8+E9 | NC_000016.9:g.(?_78133676)_(79633799_?)del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | NC_000016.10:g.78346685_78388773del | no assertion criteria provid
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16q11.2-24.3(chr16:46432879-90294753)x3 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16q22.2-24.3(chr16:72515938-90155062)x3 | no assertion criteria provid
+OTH-candidate | start-loss / initiation codon |  | NM_016373.4(WWOX):c.1A>C (p.Met1Leu) | criteria provided, single su
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | GRCh37/hg19 16q23.1(chr16:78420757-78466649)x1 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16q21-24.1(chr16:62746020-84485022)x3 | criteria provided, single su
+OTH-candidate | start-loss / initiation codon |  | NM_016373.4(WWOX):c.2T>C (p.Met1Thr) | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16p13.3-q24.3(chr16:69193-90274381)x3 | no assertion criteria provid
+OTH-candidate | title uninformative ("Single allele"/"Multiple alleles") |  | Single allele | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | NM_016373.3:c.410-17474_516+10296del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E7+E8 | NM_016373.4:c.606-870_1056+126154del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E4+E5 | NC_000016.9:g.(?_78148853)_(78198206_?)del | criteria provided, single su
+OTH-candidate | intragenic deletion, no whole exon |  | GRCh37/hg19 16q23.1(chr16:78272827-78367613)x1 | no assertion criteria provid
+OTH-candidate | intragenic duplication, no whole exon |  | NC_000016.9:g.(?_78352643)_(78420837_?)dup | criteria provided, single su
+OTH-candidate | exon-level deletion [in-frame by exon content] | E7 | NC_000016.10:g.(?_78424850)_(78425075_?)del | criteria provided, single su
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5 | GRCh38/hg38 16q23.1(chr16:78064581-78164300)x1 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16q11.2-24.3(chr16:46503968-90155062)x3 | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | NC_000016.9:g.(78198187_78420756)_(78420846_78458766)del | criteria provided, single su
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1 | GRCh38/hg38 16q23.1(chr16:78099236-78100272)x0 | criteria provided, single su
+OTH-candidate | intragenic deletion, no whole exon |  | NM_016373.4(WWOX):c.409_409+14del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | NC_000016.10:g.(?_78278583)_(78386968_?)del | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16q22.1-23.2(chr16:70607067-81561138)x3 | criteria provided, single su
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5+E6+E7+E8 | NC_000016.10:g.(?_78099759)_(78432772_?)del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E7+E8 | NC_000016.10:g.(?_78424850)_(78432772_?)del | criteria provided, single su
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1 | NC_000016.10:g.(?_78099759)_(78099909_?)del | criteria provided, single su
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4 | NC_000016.10:g.(?_78099759)_(78115174_?)del | criteria provided, single su
+OTH-candidate | intragenic deletion, no whole exon |  | GRCh37/hg19 16q23.1(chr16:78308767-78371608)x1 | no assertion criteria provid
+OTH-candidate | exon-level deletion [in-frame by exon content] | E7 | NM_016373.4(WWOX):c.606-1778_792-2744del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | GRCh37/hg19 16q23.1(chr16:78409180-78431277) | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | NM_016373.4:c.517-11252_606-17640del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E4 | NC_000016.9:g.(?_78148853)_(78149071_?)del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6+E7 | NC_000016.9:g.(?_78420737)_(78458972_?)del | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16q13-24.3(chr16:57051473-89797669)x3 | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | GRCh37/hg19 16q23.1(chr16:78180603-78208482)x0 | no assertion criteria provid
+OTH-candidate | in-frame small del/dup/ins (protein-level) |  | NM_016373.4(WWOX):c.1129AAC[1] (p.Asn378del) | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16p13.3-q24.3(chr16:85881-90155062) | no assertion criteria provid
+OTH-candidate | exon-level deletion [in-frame by exon content] | E7 | GRCh37/hg19 16q23.1(chr16:78458767-78458953) | no assertion criteria provid
+OTH-candidate | exon-level deletion [includes last exon: stop codon and 3 prime end re | E7+E8+E9 | NC_000016.9:g.(?_78458747)_(79245693_?)del | criteria provided, single su
+OTH-candidate | exon-level deletion [includes last exon: stop codon and 3 prime end re | E6+E7+E8+E9 | NC_000016.9:g.(?_78420737)_(81991603_?)del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E2+E3+E4+E5 | NC_000016.9:g.(?_78142300)_(78198206_?)del | criteria provided, single su
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4 | NC_000016.9:g.(?_78133676)_(78149071_?)del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | NC_000016.9:g.78179358_78219143delins[78185355_78199419inv] | criteria provided, single su
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | NM_016373.4:c.517-94998_1056+78427del | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16p13.3-q24.3(chr16:85881-90155062)x3 | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | NM_016373.4:c.410-13782_516+59745del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | GRCh37/hg19 16q23.1(chr16:78371498-78426119)x1 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q21-24.3(chr16:65511483-90096995)x3 | no assertion criteria provid
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q23.1-24.3(chr16:76336203-90088654)x3 | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | GRCh37/hg19 16q23.1(chr16:78377245-78439072)x1 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q22.1-23.3(chr16:69053457-83274681)x3 | no assertion criteria provid
+OTH-candidate | title uninformative ("Single allele"/"Multiple alleles") |  | Multiple alleles | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | GRCh37/hg19 16q23.1(chr16:78407453-78449752)x1 | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6+E7 | GRCh37/hg19 16q23.1(chr16:78384725-78466128)x1 | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | GRCh37/hg19 16q23.1(chr16:78386071-78439170)x1 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q21-24.3(chr16:64389378-90081985)x3 | no assertion criteria provid
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q12.2-24.3(chr16:52899183-90088654)x3 | no assertion criteria provid
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q21-23.3(chr16:65957829-83611443)x3 | no assertion criteria provid
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5 | NM_016373.3(WWOX):c.-366-?_516+?del | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | NM_016373.4(WWOX):c.517-44258_606-268del | no assertion criteria provid
+OTH-candidate | exon-level duplication [includes a terminal exon: frame not stated] | E9 | GRCh38/hg38 16q23.1-24.3(chr16:78816291-90081985)x3 | criteria provided, single su
+OTH-candidate | exon-level duplication [in-frame by exon content] | E6+E7+E8 | NM_016373.4:c.517-24594_1056+2408dup | criteria provided, single su
+OTH-candidate | exon-level deletion [includes last exon: stop codon and 3 prime end re | E6+E7+E8+E9 | NC_000016.10:g.(?_78278583)_(80589366_?)del | criteria provided, single su
+OTH-candidate | exon-level deletion [includes last exon: stop codon and 3 prime end re | E9 | NC_000016.10:g.(?_79211588)_(79211816_?)del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E2 | NC_000016.9:g.(?_78142310)_(78142394_?)del | criteria provided, single su
+OTH-candidate | intragenic deletion, no whole exon |  | NM_016373.4(WWOX):c.516+62335_517-3413del | no assertion criteria provid
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh37/hg19 16q23.1-24.3(chr16:74872514-90274440)x3 | criteria provided, single su
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | NC_000016.9:g.(?_78420747)_(78466659_?)del | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q23.1-24.3(chr16:75377981-90081992)x3 | no assertion criteria provid
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4 | NC_000016.9:g.(?_78133671)_(78149061_?)del | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q21-24.3(chr16:65313395-90081985)x3 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q22.1-24.3(chr16:70514631-90081985)x3 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q23.1-24.3(chr16:76873569-90081985)x3 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger deletion |  | GRCh38/hg38 16q22.3-23.3(chr16:73049467-82576326)x1 | criteria provided, single su
+OTH-candidate | exon-level deletion [includes last exon: stop codon and 3 prime end re | E9 | GRCh38/hg38 16q23.1-24.2(chr16:78704275-87819342)x1 | criteria provided, single su
+OTH-candidate | exon-level deletion [in-frame by exon content] | E3+E4 | GRCh37/hg19 16q23.1(chr16:78143268-78154701) | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | NM_016373.4:c.(516+1_517-1)_(605+1_606-1)del | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6+E7 | NC_000016.9:g.(?_78420747)_(78458962_?)del | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q23.1-24.3(chr16:77262369-90338345)x3 | criteria provided, single su
+DEL | exon-level deletion [out-of-frame by exon content] | E6 | NC_000016.10:g.(?_78386840)_(78386968_?)del | criteria provided, single su
+DEL (large CNV) | whole-gene or larger deletion |  | GRCh38/hg38 16q22.1-24.1(chr16:70414573-84908120)x1 | no assertion criteria provid
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5+E6+E7+E8 | GRCh37/hg19 16q23.1(chr16:77960665-78530885)x1 | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q22.1-24.3(chr16:70749398-90096995)x3 | no assertion criteria provid
+OTH-candidate | exon-level deletion [in-frame by exon content] | E6+E7+E8 | NC_000016.10:g.(?_78386840)_(78432772_?)del | criteria provided, single su
+DEL (large CNV) | whole-gene or larger gain (dup); P/LP label not WWOX-specific |  | GRCh38/hg38 16q21-24.1(chr16:62925929-84585795)x3 | no assertion criteria provid
+DEL | exon-level deletion [includes exon 1: start codon removed] | E1+E2+E3+E4+E5+E6+E7+E8 | GRCh38/hg38 16q23.1(chr16:75541502-79154140)x1 | no assertion criteria provid
+OTH-candidate | exon-level deletion [includes last exon: stop codon and 3 prime end re | E9 | GRCh38/hg38 16q23.1-23.3(chr16:78790450-83255421)x1 | no assertion criteria provid
+DEL | exon-level deletion [out-of-frame by exon content] | E5 | NC_000016.10:g.(?_78164163)_(78164309_?)del | criteria provided, single su
+OTH-candidate | splice-region intronic (+3..+6, -3) |  | NM_016373.4(WWOX):c.605+5G>A | criteria provided, multiple 

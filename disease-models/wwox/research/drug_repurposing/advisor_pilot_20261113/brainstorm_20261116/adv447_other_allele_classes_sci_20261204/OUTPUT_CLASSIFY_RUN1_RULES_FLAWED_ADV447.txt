@@ -1,0 +1,23 @@
+records 1327
+type                                                P/LP     VUS   CONFL    B/LBother/none     ALL
+missense                                              11     396      28      18       5     458
+deeper intronic                                        7       7       2     239       3     258
+synonymous                                             0       4       5     225       1     235
+CNV gain                                              26      40       0       6       1      73
+CNV loss                                              31      23       0       5       2      61
+no c. HGVS (Deletion)                                 41       0       0       0       3      44
+nonsense                                              28       7       2       0       0      37
+3' UTR                                                 0       3       1      28       1      33
+no c. HGVS (Duplication)                               6      17       0       0       5      28
+canonical splice (+/-1,2)                             24       1       0       0       0      25
+near-splice intronic (+3..+6, -3)                      1      17       1       4       1      24
+frameshift                                            18       4       0       0       0      22
+5' UTR                                                 1       2       0       7       0      10
+start-loss / initiation codon                          2       3       1       0       0       6
+in-frame del/dup/ins (protein-level)                   1       4       0       0       0       5
+no c. HGVS (Indel)                                     2       0       0       0       1       3
+no c. HGVS (single nucleotide variant)                 0       0       0       2       0       2
+translocation                                          1       0       0       0       0       1
+no c. HGVS (Complex)                                   0       1       0       0       0       1
+inversion (genomic)                                    0       0       0       0       1       1
+TOTAL                                                200     529      40     534      24    1327
