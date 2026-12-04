@@ -67,3 +67,6 @@ Measured (`session_model_census.py --json --dir` on this window's project folder
 ## Limits
 
 Abstract depth for every published source; the antibody reagents are census rows (HELD-ANALYSIS), their suitability is the laboratory's; the 16 and 28 row counts assume independence like the brief's Table 2b; no one has re-read the repaired addendum; the "prior" in A7 is a prior, not evidence.
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-455; the text above is kept): the repairs R1 to R10 and the C4 clause (depressor V3b on the per-molecule Tier-2 signal, 8 places) are to be applied as a new A1 v1.1 (assignment ADV-458); until then A1 is a draft with known repairs, not a ready draft. Where this result says the 16288044 stability line "does not transfer" it is partly too strong (Tyr287 lies in exon 8; R9).
