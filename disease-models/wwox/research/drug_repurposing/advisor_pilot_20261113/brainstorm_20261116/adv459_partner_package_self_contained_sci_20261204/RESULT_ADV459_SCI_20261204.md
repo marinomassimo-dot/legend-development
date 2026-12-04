@@ -32,3 +32,6 @@ GO for questions 1, 2 and 8 and the briefs; NO-GO for question 3 as written unti
 
 ## Files
 `PACKAGE_MANIFEST_ADV459.md`, `REPAIR_LIST_FOR_OWNERS_20261204.md`, `CUT_AUDIT_adv459.tsv`, `partner_package/`, `MAPPING_*_adv459.tsv` (every replacement), `ANNEX_*_adv459.txt`, `LOG_build_adv459.txt`, `LOG_check_package_adv459.txt`, `receipts/` (build, check, cut audit; reuse the ADV-457 library), `DELEGATE_BRIEF_SECOND_RECEIVER_ADV459.md`, `delegate_output/SECOND_RECEIVER_REPORT.md`.
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-459; the text above is kept): the package is accepted as ready EXCEPT question 3 of the index; question 3 is NO-GO as written until ADV-462 makes it coherent with the pup brief; A1 joins as the eighth copy after ADV-461. Procedure: scope changes go to a window as a registered assignment, not as a peer message; ADV-459 was right to decline.

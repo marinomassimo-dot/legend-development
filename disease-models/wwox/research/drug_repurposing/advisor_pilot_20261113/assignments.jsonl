@@ -992,3 +992,5 @@
 {"assessment": "HOST", "id": "ADV-458", "key": "addendum-a1-v1-1-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T16:32:12Z"}
 {"assessment": "HOST", "id": "ADV-459", "key": "partner-package-self-contained-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T17:46:47Z"}
 {"assessment": "HOST", "id": "ADV-460", "key": "operator-page-v3-decisions-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T17:53:21Z"}
+{"assessment": "HOST", "id": "ADV-461", "key": "a1-v1-2-and-eighth-partner-copy-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:16:37Z"}
+{"assessment": "HOST", "id": "ADV-462", "key": "index-q3-pup-remainder-and-owner-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:16:40Z"}
