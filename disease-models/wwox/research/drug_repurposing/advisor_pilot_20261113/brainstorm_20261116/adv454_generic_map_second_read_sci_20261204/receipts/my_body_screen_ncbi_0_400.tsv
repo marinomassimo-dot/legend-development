@@ -1,0 +1,401 @@
+pmcid	pmid	year	title	status	first_sentence	n_sent	n_OL_words
+PMC13288302	42334020	2026	Early Developmental Neuronal Activity Impacts Oligodendrocyte Differentiation Through AMPA Receptors.	OK		0	284
+PMC13138279	42088398	2026	Advancements in Neonatal Brain Injury Treatment: Nanomedicine-Based Strategies.	OK	Currently, therapeutic hypothermia stands as the only widely approved neuroprotective intervention for infants with HIE.16 However, its application is constrained by a narrow therapeutic window (initiation within 6 hours after birth) and offers only partial neuroprotection,17,18 with approximately 40% of treated neonates still experiencing death or significant neurodevelopmental impairment.19,20 R	2	24
+PMC12859018	41423560	2025	Chromatin remodeling factor BAF155 coordinates oligodendroglial-neuronal communications linked to regional myelination and autism-like behavioral deficits in mice.	OK		0	371
+PMC13747303	43005693	2026	Clinical characterization and &lt;i&gt;in silico&lt;/i&gt; structural analysis of microtubule-related gene variants in eleven patients.	OK		0	0
+PMC12987384	41505254	2026	Cell-type-selective synaptogenesis during the development of layer 6 corticothalamic neuron connectivity in the mammalian neocortex.	OK		0	0
+PMC12661281	40742426	2025	Topiramate for the treatment of neonatal seizures and beyond.	OK	 Key points Topiramate is an attractive antiseizure medication (ASM) to test in neonatal seizures because of multiple mechanisms of action, neuroprotective effect, and proven efficacy in children.Preclinical data demonstrate neuroprotective effect by neuropathology and behavior in multiple animal models of hypoxia–ischemia, without excess apoptosis.Clinical studies in human newborns show promising	3	0
+PMC13424661	42539873	2026	Single-nucleus transcriptomics identifies cell cycle and synaptic pathway dysregulation during OPC-to-glioma progression.	OK		0	152
+PMC13315746	42026046	2026	Charting the transition from in vitro gliogenesis to the in vivo maturation of human glial progenitor cells transplanted into the hypomyelinated mouse brain.	OK		0	164
+PMC13476701	42601829	2026	The cGAS-STING Pathway Drives Astrocyte-Mediated Demyelination in Multiple Sclerosis Through Clusterin Secretion.	OK		0	78
+PMC12943511	41745709	2026	Ketogenic Strategies in Neonatal Hypoxic-Ischemic Encephalopathy-The Road to Opening Up: A Scoping Review.	OK		0	27
+PMC11534971	39075243	2024	Protection from oxygen-glucose deprivation by neurosteroid treatment in primary neurons and oligodendrocytes.	OK		0	103
+PMC12503491	41055205	2025	A unified rodent atlas reveals the cellular complexity and evolutionary divergence of the dorsal vagal complex.	OK		0	151
+PMC13655162	42860424	2026	A topographic protomap in mouse subplate neurons precedes the onset of sensory experience.	OK		0	0
+PMC13807470	43093433	2026	Appraising Evidence for Hippocampal Synaptic Restoration by Traditional Chinese Medicine-Derived Antidepressant Interventions: Causality, Exposure, and Translation.	OK		0	13
+PMC13100008	41803111	2026	Purkinje cell intrinsic activity shapes cerebellar development and function.	OK		0	0
+PMC11717811	39789409	2025	Identification of a Subpopulation of Astrocyte Progenitor Cells in the Neonatal Subventricular Zone: Evidence that Migration is Regulated by Glutamate Signaling.	OK		0	31
+PMC13439767	42216076	2026	ATM-kinase deficiency triggers early multi-compartment remodeling of the cerebellar microenvironment.	OK		0	81
+PMC13800172	43089019	2026	Endogenous Molecules as Candidate Neuroprotectants in Neonatal Hypoxic-Ischemic Encephalopathy: Mechanistic Insights and Therapeutic Potential.	OK		0	3
+PMC11794938	39446241	2025	Early Postnatal Pharmacological Intervention Rescues the Disruption of Developmental Connectivity in MAO-A KO Mice.	OK		0	47
+PMC11259024	39035452	2024	Intrinsic organization of the corpus callosum.	OK		0	283
+PMC13219442	41927921	2026	Gestational choline supplementation regulates hippocampal granule neuron development and emotion-like behavior.	OK		0	2
+PMC13802400	43091852	2026	Endogenous Neuronal-like Phenotypic Remodeling of Astrocyte-Associated Cells in the Ischemic Cortex After Stroke.	OK		0	1
+PMC12398550	40885740	2025	Metformin alters mitochondria-related metabolism and enhances human oligodendrocyte function.	OK		0	303
+PMC11628657	39248596	2025	Suppression of Hippocampal Neurogenesis and Oligodendrocyte Maturation Similar to Developmental Hypothyroidism by Maternal Exposure of Rats to Ammonium Perchlorate, a Gunpowder Raw Material and Known Environmental Contaminant.	OK		0	53
+PMC13429557	42542984	2026	Mild malformation of cortical development with oligodendroglial hyperplasia in epilepsy (MOGHE): genetics, mechanisms and precision therapy.	OK		0	53
+PMC10709653	38065932	2023	Norepinephrine regulates calcium signals and fate of oligodendrocyte precursor cells in the mouse cerebral cortex.	OK		0	524
+PMC8185898	34010640	2021	GluA2 overexpression in oligodendrocyte progenitors promotes postinjury oligodendrocyte regeneration.	OK		0	176
+PMC9967469	36835546	2023	Recent Insights into the Functional Role of AMPA Receptors in the Oligodendrocyte Lineage Cells In Vivo.	OK		0	227
+PMC12246190	40640134	2025	Hypomyelination in autism-associated neuroligin-3 mutant mice impairs parvalbumin interneuron excitability, gamma oscillations, and sensory discrimination.	OK		0	349
+PMC13606515	42793014	2026	Architects of Aggression: The Molecular Blueprint of Glioma Progression.	OK		0	22
+PMC13732179	42985291	2026	Integrating multi-receptor and neuron-glia mechanisms of ketamine's antidepressant action: a convergence framework for understanding efficacy.	OK		0	59
+PMC11424474	39169185	2024	Oligodendrocytes and myelin limit neuronal plasticity in visual cortex.	OK		0	168
+PMC13436961	42549988	2026	Deletion of neuroligins from astrocytes does not detectably alter synapse numbers or astrocyte cytoarchitecture by maturity.	OK		0	9
+PMC10713661	38081969	2023	Characterization of a new mouse line triggering transient oligodendrocyte progenitor depletion.	OK		0	259
+PMC13008923	41884089	2026	When the gatekeeper falls: developmental vulnerability of the thalamic reticular nucleus in neonatal and pediatric hypoxic-ischemic brain injury.	OK		0	2
+PMC13511505	42651840	2026	Selected Molecular Targets for Counteracting Epileptogenesis: What Do We Know About Its Effective Inhibition?	OK		0	1
+PMC13582638	42756223	2026	Clinical utility and tolerability of ketamine as adjunctive rescue therapy for refractory neonatal status epilepticus: a case report of a late preterm infant with multifocal hemorrhagic brain injury.	OK		0	0
+PMC13221535	41714564	2026	Kainate Receptors in Sensory Neurons: Molecular Identity and Functional Relevance to Pain.	OK		0	11
+PMC11266704	39043661	2024	Single-nucleus RNA sequencing reveals glial cell type-specific responses to ischemic stroke in male rodents.	OK		0	257
+PMC11638336	39666093	2024	Clinical features and treatment of stroke-like episodes in mitochondrial disease: a cohort-based study.	OK		0	0
+PMC12740093	41283828	2026	Calorie Restriction Attenuates Transcriptional Aging Signatures in White Matter Oligodendrocytes and Immune Cells of the Monkey Brain.	OK		0	111
+PMC13665241	42883972	2026	Advanced Drug Delivery in Pediatric Neurology: Developmental Barriers, Nanocarrier Strategies, and Translational Challenges.	OK		0	11
+PMC10901100	38420427	2024	Differential effects of antiseizure medications on neurogenesis: Evidence from cells to animals.	OK	The dosing schedule, temporal administration of the drug, the studied brain region or specific molecular markers, and normal or disease context may affect neurogenesis (Table 1, Table 2, Table 3, Table 4).Table 1Antiseizure medications increase neurogenesis.Table 1ASMModelAdministrationEffectRefGabapentinNPC isolated from adult hippocampal of mouse1 nMPromotes neurogenesisIncrease the MAP2 express	1	12
+PMC11965974	39563426	2025	Neuroprotection for neonatal hypoxic-ischemic encephalopathy: A review of novel therapies evaluated in clinical studies.	OK	The NeoNATI phase II trial of 44 infants found that those who received topiramate in combination with therapeutic hypothermia demonstrated no change in the rate of death or severe neurological impairment when compared to therapeutic hypothermia alone. 36 A separate multicenter trial in Spain 37 of 110 infants with HIE similarly found that compared to therapeutic hypothermia alone, combined topiram	3	1
+PMC13197796	42183389	2026	Identification of De Novo &lt;i&gt;ZBTB18&lt;/i&gt; Variant in a Patient With Global Developmental Delay, Seizures, and Juvenile Facies.	OK		0	5
+PMC13206787	42196443	2026	Uncovering the Key Circuit FOSL2/FOS/EGR3/EGR1, Contributing to the Hyperexcitability of Excitatory Neurons in the Epileptic Temporal Cortex and Hippocampus.	OK		0	34
+PMC12717443	41420389	2025	Characterization of optogenetically activated inhibitory inputs onto cholinergic motor neurons in the spinal dorsolateral nucleus.	OK		0	0
+PMC12396346	40541184	2025	Cholinergic neuronal activity promotes diffuse midline glioma growth through muscarinic signaling.	OK		0	67
+PMC7901941	33634057	2021	Impaired Oligodendrocyte Development Following Preterm Birth: Promoting GABAergic Action to Improve Outcomes.	OK		0	194
+PMC8927409	35296664	2022	Impaired bidirectional communication between interneurons and oligodendrocyte precursor cells affects social cognitive behavior.	OK		0	263
+PMC10471311	37662111	2023	Engineered neurogenesis in naïve adult rat cortex by Ngn2-mediated neuronal reprogramming of resident oligodendrocyte progenitor cells.	OK		0	135
+PMC13385693	42185328	2026	Expanding the phenotypic spectrum of FGF12-epilepsy-does prompt precision therapy affect outcomes?	OK		0	0
+PMC12837453	41594844	2026	Cancer Neuroscience: Linking Neuronal Plasticity with Brain Tumor Growth and Resistance.	OK		0	31
+PMC13153343	42082605	2026	The therapeutic potential of zinc-nanoparticles against the cerebellar neurotoxicity induced by bacterial lipopolysaccharides in female rats and their pups.	OK		0	5
+PMC13270217	42311234	2026	A Novel Gain-of-Function GLUL Variant Is Associated With Developmental and Epileptic Encephalopathy With Enlarged Perivascular Spaces.	OK		0	3
+PMC12781457	41331425	2025	Pharmacological targeting and characterization of Voltage-Gated Sodium Channels (VGSCs) expressed in the high-grade glioma microenvironment.	OK		0	42
+PMC13379389	42469214	2026	Repetitive neuronal activation regulates cellular maturation state via nuclear reprogramming.	OK		0	0
+PMC13421323	42162428	2026	Astrocyte glucocorticoid receptor signalling restricts neuronal plasticity.	OK		0	17
+PMC12501280	41053028	2025	A knock-in mouse model for GABRG2-related epileptic encephalopathy displays spontaneous generalized seizures and cognitive impairment.	OK		0	2
+PMC13171810	42147436	2026	Long-term consequences of prenatal saccharin exposure: evidence of sex-specific molecular programing in the prefrontal cortex and behavior of adolescent rats.	OK		0	1
+PMC13759407	43031652	2026	Neuron-tumor communication as a target for neuromodulatory drug delivery in cancer.	OK		0	2
+PMC13345903	42129557	2026	An X-linked long non-coding RNA, PTCHD1-AS, and the core features of autism.	OK		0	20
+PMC13705553	42941401	2026	Precision Therapeutics for Monogenic Epilepsies: From Molecular Mechanisms to Disease Modification in Developmental and Epileptic Encephalopathies and Neurodevelopmental Disorders with Epilepsy.	OK		0	5
+PMC12966429	41792118	2026	Dynamic transcriptomic remodeling in grafted human neural progenitor cells uncovers mechanisms for vision preservation in a rat model of retinitis pigmentosa.	OK		0	38
+PMC12942292	41745581	2026	Myoclonus in Pediatric Metabolic Diseases: Clinical Spectrum, Mechanisms, and Treatable Causes-A Systematic Review.	OK	The modified Atkins diet and triheptanoin supplementation have shown efficacy in reducing episode frequency [10,11,13]. metabolites-16-00098-t001_Table 1Table 1Inherited metabolic disorders associated with myoclonus, summarized by ICIMD category.Name of DisorderMutationType of MyoclonusAge of OnsetOther Neurological SymptomsOther SymptomsEEGMRIBiomarkersTreatmentSourcesINTERMEDIARY METABOLISM: NUT	1	23
+PMC13686248	42905476	2026	Single-Cell Integration of Mouse Models of Autism Reveals Conserved Transcriptomic Signatures of Excitatory-Inhibitory Imbalance and Glial Dysfunction.	OK		0	45
+PMC12361620	40836925	2025	Inducible NMDA receptor knockdown reveals a maintenance phase in dendritic refinement of barrel cortex neurons.	OK		0	0
+PMC12612223	41224757	2025	Age-impaired remyelination is associated with dysregulated microglial transitions.	OK		0	251
+PMC13217189	42220944	2026	Pediatric migraine: Neurodevelopmental mechanisms, clinical phenotypes, and modern therapeutics.	OK		0	8
+PMC12929708	41731309	2026	Neuronal Activity Promotes Node-Like Cluster Assembly Prior to Myelination and Remyelination in the Central Nervous System.	OK		0	155
+PMC11794477	39904981	2025	Suppressing recurrence in Sonic Hedgehog subgroup medulloblastoma using the OLIG2 inhibitor CT-179.	OK		0	314
+PMC10070809	37025700	2023	Effects of bilirubin on the development and electrical activity of neural circuits.	OK		0	20
+PMC13510509	42651842	2026	Magnesium Sulfate in Neonatal Hypoxic-Ischemic Encephalopathy: Bridging the Gap Between Molecular Neuroprotection and Clinical Outcomes.	OK		0	3
+PMC12985085	41827895	2026	From Brain Organoids to Translational Neurology: Exploring Neuroprotective Targets and Molecular Approaches in Perinatal Brain Injury.	OK		0	8
+PMC13769100	43034672	2026	The RNA and protein landscapes of mouse brain organoids.	OK		0	6
+PMC13598664	42781316	2026	Pathological neural and immune synapses in glioblastoma progression: mechanisms and therapeutic opportunities.	OK		0	6
+PMC13386163	42483167	2026	Epileptic spasms in the acute phase of pediatric anti-N-methyl-d-aspartate receptor encephalitis: a case series.	OK		0	0
+PMC13206964	42196434	2026	Aspartate-Glutamate Carrier 1 (&lt;i&gt;SLC25A12&lt;/i&gt;) Deficiency: Malate-Aspartate Shuttle Failure, Neurodevelopmental Epileptic Encephalopathy, and Ketone-Based Metabolic Therapy.	OK		0	29
+PMC13394327	41782195	2026	Developmental and Epileptic Encephalopathy due to Biallelic Pathogenic Variants in PIGM.	OK		0	18
+PMC13513136	42652791	2026	IDH-Mutant Diffuse Glioma: From Metabolic Origins to Targeted Therapy.	OK		0	18
+PMC12562570	41155490	2025	Pharmacological Therapies for Consequences of Perinatal Hypoxic-Ischemic Brain Injury: Where Are We Now?	OK		0	2
+PMC13676817	42893407	2026	PBRM1 Deficiency in Microglia Leads to Excessive Neurogenesis and Autism-Like Behaviors via the CCL5-CCR1/5-β-catenin Signaling Axis.	OK		0	8
+PMC13091388	42004620	2026	A dual-functional engineered exosome-laden hydrogel redirects endogenous neural stem cell fate for spinal cord injury repair.	OK		0	43
+PMC9958491	36852281	2023	High-throughput screening for myelination promoting compounds using human stem cell-derived oligodendrocyte progenitor cells.	OK		0	237
+PMC9169792	35301426	2022	Chronic stress disrupts the homeostasis and progeny progression of oligodendroglial lineage cells, associating immune oligodendrocytes with prefrontal cortex hypomyelination.	OK		0	209
+PMC13579404	42715820	2026	Next-generation therapeutics for glioblastoma: Challenges and future directions.	OK		0	1
+PMC8804499	35115904	2021	Neuron to Oligodendrocyte Precursor Cell Synapses: Protagonists in Oligodendrocyte Development and Myelination, and Targets for Therapeutics.	OK		0	641
+PMC12259299	40661989	2025	Pontocerebellar Hypoplasia Type 3 With Two Novel &lt;i&gt;PCLO&lt;/i&gt; Gene Mutations: A Case Report.	OK		0	0
+PMC13718095	42958602	2026	Glioblastoma as a dynamic tumor ecosystem: from molecular alterations to therapeutic translation.	OK		0	21
+PMC12264561	40345526	2025	Deciphering the Dialogue between Brain Tumors, Neurons, and Astrocytes.	OK		0	27
+PMC13317409	42093016	2026	Loss of astrocytic Bmal1 promotes blood-brain barrier disruption and synaptic dysfunction during systemic inflammation.	OK		0	5
+PMC8421799	34504417	2021	Current Therapies for Neonatal Hypoxic-Ischaemic and Infection-Sensitised Hypoxic-Ischaemic Brain Damage.	OK	Preclinical studies have shown that intraperitoneal topiramate injection in P7 rodent pups provides short-term neuroprotection by affecting GABA levels and improving learning ability after HI.	2	20
+PMC13760479	43032515	2026	DNA methylation episignature for White-Sutton syndrome due to &lt;i&gt;POGZ&lt;/i&gt; variants.	OK		0	0
+PMC13149046	42059021	2026	Developmental Exposure to Endocrine Disruptors and Persistent Pollutants Heightens Addiction Risk via Toxicological Mechanisms.	OK		0	3
+PMC10488269	37686294	2023	Impact of Developmental Changes of GABA<sub>A</sub> Receptors on Interneuron-NG2 Glia Transmission in the Hippocampus.	OK		0	92
+PMC12140333	40305761	2025	Oxytocin Improves Autistic Behaviors by Positively Shifting GABA Reversal Potential via NKCC1 in Early-Postnatal-Stage.	OK		0	1
+PMC13232767	42246053	2026	The cumulative impact of seizures: the science underlying how seizures beget seizures.	OK		0	45
+PMC12520486	40926561	2025	Cancer Neuroscience: Decoding Neural Circuitry in Tumor Evolution for Targeted Therapy.	OK		0	11
+PMC12221749	40611912	2025	Seizure control in glycine encephalopathy using the Ketamine-Dextromethorphan-Sodium benzoate triple therapy.	OK	No changes were observed in any of the aforementioned parameters and no side effects were noted.Table 1Glycine encephalopathy patients successfully treated with intravenous ketamine for status epilepticus in the neonatal period.Patients(reference)Patient 1Dhamija et al. 2012Patient 2Tegtmeyer et al, 1995Patient 3This studyAge at presentation (days)2117Clinical manifestationsApnea, seizuresSeizures	1	1
+PMC12933599	41756022	2026	Differentiation of human iPSCs into dopaminergic neurons: comparative analysis of 2D and 3D protocols for disease modeling and pharmacology.	OK		0	27
+PMC13084050	41862769	2026	Bazedoxifene reverses sexually dimorphic autistic-like abnormalities in biallelic MDGA1-mutant mice.	OK		0	0
+PMC13042307	40418734	2025	SLC35A2 loss-of-function variants affect glycomic signatures, neuronal fate and network dynamics.	OK		0	6
+PMC11570421	39559284	2024	Neonatal Encephalopathy due to Glutaminase Deficiency in a Neonate.	OK		0	6
+PMC11120636	38786016	2024	Neuronal Circuit Dysfunction in Amyotrophic Lateral Sclerosis.	OK		0	3
+PMC9519617	36185360	2022	Neuroblasts contribute to oligodendrocytes generation upon demyelination in the adult mouse brain.	OK		0	241
+PMC5484614	28608780	2017	Signalling through AMPA receptors on oligodendrocyte precursors promotes myelination by enhancing oligodendrocyte survival.	OK		0	188
+PMC13701995	42939983	2026	Photothrombotic Ischemic Stroke in Rats: A Systematic Review of Experimental Parameters and Therapeutic Applications in Neuroprotection, Neuromodulation, and Post-Stroke Recovery.	OK		0	5
+PMC10628439	37941607	2023	Nanomaterial payload delivery to central nervous system glia for neural protection and repair.	OK		0	54
+PMC11506222	39454007	2024	Reprogramming astroglia into neurons with hallmarks of fast-spiking parvalbumin-positive interneurons by phospho-site-deficient Ascl1.	OK		0	34
+PMC12680653	41350397	2025	MicroRNA-mediated neuronal detargeting alters astrocyte cell fate conversion trajectories in vivo.	OK		0	36
+PMC12460312	41019422	2025	The interaction between resilience framework and neuron-astrocyte-synapse dynamics in AD.	OK		0	15
+PMC13816999	42303637	2026	Decoding neurodevelopmental changes in schizophrenia: a comprehensive systematic review of neurogenic alterations.	OK		0	6
+PMC13084205	41454799	2026	Electro-clinical features of Mowat-Wilson syndrome: A retrospective study of 31 children in mainland China.	OK		0	1
+PMC12135295	40462216	2025	SCN2A gene mutations with epilepsy: single center experience.	OK		0	2
+PMC13791501	43069142	2026	Swine in Biomedical Research 2024 Conference.	OK	As such, asphyxia was induced in neonatal Göttingen Minipigs and four drugs (midazolam (MDZ), fentanyl (FNT), phenobarbital (PHB), and topiramate (TPM)) were intravenously administered under four conditions: control (C), therapeutic hypothermia (TH), hypoxia (H), hypoxia + TH (H+TH).	1	11
+PMC11296446	39093737	2024	Current status and controversies in the treatment of neonatal hypoxic-ischemic encephalopathy: A review.	OK		0	1
+PMC12984914	41828472	2026	Icariin Against Neurodegeneration: A Focus in Cell Death Pathways.	OK		0	6
+PMC13631194	42418103	2026	The malignant synapse: architecture, signal integration, and therapeutic vulnerabilities in glioma.	OK		0	0
+PMC13361795	42452325	2026	Clinical Features and Gene Mutation of Neonatal Seizures.	OK		0	1
+PMC13260836	41980938	2026	Early differential impact of MeCP2 mutations on functional networks in Rett syndrome patient-derived human cortical organoids.	OK		0	1
+PMC12795691	41536633	2026	Prenatal exposure to di(2-ethylhexyl) phthalate alters the association of glutamatergic proteins with PTEN in the hippocampus of male rat offspring.	OK		0	2
+PMC13745495	43005169	2026	Clinical features of ROHHAD syndrome and treatment outcomes following rituximab therapy: a descriptive case series of Chinese children.	OK		0	1
+PMC10257179	37301929	2023	Comparing the efficacy in reducing brain injury of different neuroprotective agents following neonatal hypoxia-ischemia in newborn rats: a multi-drug randomized controlled screening trial.	OK	Dosing regimens were designed to cover the first 72 h after birth, the time window used to cool newborns with NE (Table 1).Table 1List of drug candidates.Drug dose concentration per injectionDrug dose treatment2-Iminobiotin50 mg/kg1 h before hypoxia, 12, 24, 36, and 48 h after 1st doseAllopurinol100 mg/kg1 h before hypoxia, 12, 24, 36, and 48 h after 1st doseAzithromycin45 mg/kg 1st dose, then 22.	1	5
+PMC10932253	38473812	2024	Intrinsic and Microenvironmental Drivers of Glioblastoma Invasion.	OK		0	18
+PMC4459267	25821912	2015	GABAergic regulation of cerebellar NG2 cell development is altered in perinatal white matter injury.	OK		0	172
+PMC12487609	40911404	2025	Oxytocinergic signalling in the respiratory parafacial region increases the activity of chemosensitive neurons and respiratory output.	OK		0	1
+PMC13189203	42138518	2026	Single-Cell Sequencing Analysis Reveals Dysregulated Energy Metabolism and Altered Synaptic Connectivity in the Mouse Retina Following Dark Rearing.	OK		0	1
+PMC13441911	42310454	2026	Cortical development dynamics across autism spectrum disorder mouse models.	OK		0	13
+PMC13586501	41531321	2026	Solitary fibrous tumor: an updated review.	OK		0	2
+PMC8453861	34060113	2021	ACSA-2 and GLAST classify subpopulations of multipotent and glial-restricted cerebellar precursors.	OK		0	37
+PMC8567174	34746151	2021	L-Type Ca<sup>2+</sup> Channels of NG2 Glia Determine Proliferation and NMDA Receptor-Dependent Plasticity.	OK		0	245
+PMC13628690	42825045	2026	Neurocognitive sequelae following seronegative anti-NMDA receptor encephalitis with ovarian teratoma in a pediatric patient: A six-year follow-up case report.	OK		0	0
+PMC13216224	42221008	2026	Navigating the complexities of dual CNV findings: a case of DEE7 caused by a &lt;i&gt;de novo KCNQ2&lt;/i&gt; deletion and a Co-occurring chromosome 13 duplication - a case report and literature review.	OK		0	1
+PMC11017579	38616269	2024	Olfactory bulb anomalies in KBG syndrome mouse model and patients.	OK		0	18
+PMC11121719	38791487	2024	Targeting the Multiple Complex Processes of Hypoxia-Ischemia to Achieve Neuroprotection.	OK	Newborns treated with 10 mg/kg topiramate once a day during the first three days of life showed a tendency for better seizure control and no adverse effects [70].	1	2
+PMC7698134	33187183	2020	Interactions between Tumor Cells, Neurons, and Microglia in the Glioma Microenvironment.	OK		0	7
+PMC6763517	29623602	2018	Inhibition of Astrocyte Connexin 43 Channels Facilitates the Differentiation of Oligodendrocyte Precursor Cells Under Hypoxic Conditions In Vitro.	OK		0	134
+PMC12340740	40792418	2025	Development and Validation of a LC-MS/MS Method for Ripretinib and Its Metabolite: Example of a Journey From Laboratory Bench to Routine Application With a Greenness Assessment.	OK		0	1
+PMC13339248	42068099	2026	Movement Disorders in Developmental and Epileptic Encephalopathies.	OK		0	0
+PMC12357958	40819006	2025	Human neural organoid microphysiological systems show the building blocks necessary for basic learning and memory.	OK		0	5
+PMC7244403	31439936	2020	Early-life stress impairs postnatal oligodendrogenesis and adult emotional behaviour through activity-dependent mechanisms.	OK		0	136
+PMC13487861	42615388	2026	The genetic architecture of epilepsy across molecular mechanisms and clinical heterogeneity.	OK		0	2
+PMC13391536	42495254	2026	Early arterial blood gas parameters, clinical features, and neuroimaging findings in neonates undergoing therapeutic hypothermia for suspected hypoxic-ischemic encephalopathy: a retrospective single-center study.	OK	One patient also received midazolam infusion, phenytoin, and topiramate in the neonatal intensive care unit.	1	0
+PMC11040293	38227515	2024	Brain dysfunctions and neurotoxicity induced by psychostimulants in experimental models and humans: an overview of recent findings.	OK		0	2
+PMC13568626	41467392	2026	Mild and repetitive mild traumatic brain injury: Changes in microglial cells and synapses.	OK		0	6
+PMC11087533	38730262	2024	Maternal gastrointestinal nematode infection alters hippocampal neuroimmunity, promotes synaptic plasticity, and improves resistance to direct infection in offspring.	OK		0	35
+PMC7039819	32133356	2020	Current Evidence on Cell Death in Preterm Brain Injury in Human and Preclinical Models.	OK		0	38
+PMC12734430	41470225	2025	Infantile Spasms (West Syndrome): Integrating Genetic, Neurotrophic, and Hormonal Mechanisms Toward Precision Therapy.	OK		0	3
+PMC13237051	42026029	2026	Concurrent maternal stress and THC exposure alters maternal regulation and downstream adolescent corticolimbic programs.	OK		0	5
+PMC13577303	42746598	2026	A 21-Year Diagnostic Odyssey in TBC1D24-Associated Developmental and Epileptic Encephalopathy With Favorable Response to Corpus Callosotomy: A Case Report.	OK		0	0
+PMC12487675	40923316	2025	Ataxia and cerebellar hypoexcitability in a mouse model of SCN1B-linked Dravet syndrome.	OK		0	0
+PMC13656582	42464356	2026	Transplantation of human iPSC-derived microglia ameliorates neuropathology and circuit dysfunction in progranulin-deficient mice.	OK		0	16
+PMC13027783	41901519	2026	Cerebellar Abnormalities: A Component of Autism Pathophysiology.	OK		0	2
+PMC9922869	36793543	2023	Differential impacts of <i>Cntnap2</i> heterozygosity and <i>Cntnap2</i> null homozygosity on axon and myelinated fiber development in mouse.	OK		0	134
+PMC12012376	40265103	2025	Injectable Brain Extracellular Matrix Hydrogels Enhance Neuronal Migration and Functional Recovery After Intracerebral Hemorrhage.	OK		0	8
+PMC12249921	40650012	2025	Dysregulation of the Cannabinoid System in Childhood Epilepsy: From Mechanisms to Therapy.	OK		0	1
+PMC9292252	34314531	2021	Transient astrocyte-like NG2 glia subpopulation emerges solely following permanent brain ischemia.	OK		0	320
+PMC13218937	42168599	2026	The exercise hormone irisin has neuroprotective effects in a mouse model of multiple sclerosis.	OK		0	6
+PMC12462433	40998803	2025	Targeting prostaglandin E&lt;sub&gt;2&lt;/sub&gt; receptor 2 in Schwann cells inhibits inflammatory pain but not inflammation.	OK		0	7
+PMC11794873	39904987	2025	OLIG2 mediates a rare targetable stem cell fate transition in sonic hedgehog medulloblastoma.	OK		0	208
+PMC13375653	42443609	2026	Spatial mapping and senolytic targeting of senescent and disease-associated microglia in aged mouse brain white matter.	OK		0	18
+PMC13651791		2026	A Rare Case of PCH10 With CLP1 Mutation: Clinical Features and Dental Management of Riga–Fede Lesion in a Pediatric Patient	OK		0	1
+PMC10861716	38352654	2024	Understanding the role of AMPA receptors in autism: insights from circuit and synapse dysfunction.	OK		0	0
+PMC6104814	30078729	2018	Transcriptional Convergence of Oligodendrocyte Lineage Progenitors during Development.	OK		0	313
+PMC12644824	41286411	2025	Permethrin induces epileptic susceptibility via activation of Na&lt;sup&gt;+&lt;/sup&gt; channels and rise in glutamate.	OK		0	2
+PMC13317486	42382660	2026	Two novel kindreds with autosomal recessive STAT2 deficiency.	OK		0	0
+PMC12360208	40480833	2025	Novel ADAR2 variants in children with seizures, intellectual disability, and motor delay have reduced RNA editing.	OK		0	0
+PMC13510780	42650333	2026	Developmental and/or Epileptic Encephalopathy with Spike-Wave Activation in Sleep: From Thalamocortical Mechanisms to Precision Therapy.	OK		0	0
+PMC12323186	40764607	2025	Role of extracellular vesicle-carried ncRNAs in the interactive 'dialogue' within the brain and beyond: emerging theranostic epigenetic modifiers in brain-derived nanoplatforms.	OK		0	33
+PMC6328990	30559305	2019	D-Aspartate treatment attenuates myelin damage and stimulates myelin repair.	OK		0	391
+PMC13740629	42996911	2026	Cochlear Implantation with Intracochlear Schwannoma In Situ in a Complex Mosaic NF2 Patient with Severe Visual Impairment: A Case Report and Literature Review.	OK		0	0
+PMC13565062	42738905	2026	Neuroinflammation in Central Nervous System Tumors.	OK		0	1
+PMC12267771	40668477	2025	Advances in the treatment of malignant tumors with neurological drugs.	OK		0	4
+PMC10043159	36229714	2023	The Oncogenesis of Glial Cells in Diffuse Gliomas and Clinical Opportunities.	OK		0	39
+PMC12623599	41148575	2025	One Size Does Not Fit All: Novel Individualized Use of Dexamethasone in Infantile Epileptic Spasms Syndrome.	OK		0	1
+PMC12664562	40987706	2025	Neuroprotective role of DNTαβ Cell transplantation on modulating immune microenvironment in spinal cord injured mice.	OK		0	5
+PMC11932765	39814050	2025	Newborn with Refractory Seizures due to Hemimegalencephaly and Tuberous Sclerosis Complex: Case Report and Literature Review.	OK		0	0
+PMC13339114	42297634	2026	Data-Driven Insights into Hyperkinetic Disorders in Neurodevelopmental Syndromes and Epileptic Encephalopathies.	OK		0	1
+PMC12976559	41419420	2026	Infantile epileptic spasms syndrome: Mechanisms and therapeutic approaches.	OK		0	1
+PMC11946904	39972132	2025	GABAergic neuron-to-glioma synapses in diffuse midline gliomas.	OK		0	23
+PMC13822095	43114310	2026	Identification of a novel homozygous FRRS1L variant in a Chinese girl with development delay and epilepsy: a case report.	OK		0	3
+PMC13553309	42601455	2026	PLCG2 downregulation impairs synaptic function and increases Alzheimer's disease hallmarks in neuronal cultures.	OK		0	2
+PMC3615735	23492777	2013	Olig2/Plp-positive progenitor cells give rise to Bergmann glia in the cerebellum.	OK	Tamoxifen was injected at P0 followed by subsequent MK-801 or NBQX treatment.	1	156
+PMC12905143	41547823	2026	Molecular heterogeneity of the non-human primate cochlea.	OK		0	19
+PMC13056361	41945640	2026	Increased reluctant vesicles underlie synaptic depression by GPR55 in axon terminals of rat cerebellar Purkinje cells.	OK		0	0
+PMC6053401	30026565	2018	Microglia permit climbing fiber elimination by promoting GABAergic inhibition in the developing cerebellum.	OK		0	11
+PMC12208540	40338662	2025	GluN2B suppression restores phenylalanine-induced neuroplasticity and cognition impairments in a mouse model of phenylketonuria.	OK		0	0
+PMC10316783	36729681	2023	Cortical interneuron development is affected in 4H leukodystrophy.	OK		0	75
+PMC12969159	41810174	2026	Genetic spectrum of unexplained neonatal seizures: a single-center study.	OK		0	0
+PMC9723066	36357661	2022	Brain Tumor Networks in Diffuse Glioma.	OK		0	13
+PMC13631685	42823914	2026	Consensus Guidelines for Diagnosis and Management of Pyruvate Dehydrogenase Complex Deficiency.	OK		0	2
+PMC12059696	40342533	2025	A case of early epileptic encephalopathy caused by new mutation at W218C in &lt;i&gt;KCNQ2&lt;/i&gt; and review literature.	OK		0	0
+PMC9188427	35589394	2022	Oxidative Stress-Induced Damage to the Developing Hippocampus Is Mediated by GSK3β.	OK		0	3
+PMC13277040	42057109	2026	Clinical spectrum, diagnosis, cognitive outcomes and therapeutic strategies in pediatric Rasmussen syndrome: a 10-year cohort from a tertiary pediatric center.	OK		0	0
+PMC11988349	40218241	2025	A Clinical and Genetic Evaluation of Cases with Folate Receptor α Gene Mutation: A Case Series from Türkiye.	OK		0	4
+PMC12844881	41592133	2026	TRPV3 channel activity helps cortical neurons stay active during fever.	OK		0	1
+PMC8273702	34262438	2021	An Autism-Associated Neuroligin-3 Mutation Affects Developmental Synapse Elimination in the Cerebellum.	OK		0	0
+PMC11076989	38715283	2024	Inhibition of ADORA3 promotes microglial phagocytosis and alleviates chronic ischemic white matter injury.	OK		0	76
+PMC5214060	27796063	2017	Endogenous GABA controls oligodendrocyte lineage cell number, myelination, and CNS internode length.	OK		0	234
+PMC13269467	42295509	2026	HIV-1 Tat-driven Glutamate Dysregulation: Implications for Cognitive Impairment in HAND.	OK		0	2
+PMC6291523	30574070	2018	<i>In vivo</i> Optogenetic Approach to Study Neuron-Oligodendroglia Interactions in Mouse Pups.	OK		0	78
+PMC10273029	37332846	2023	Maternal immune activation and role of placenta in the prenatal programming of neurodevelopmental disorders.	OK		0	22
+PMC13760212	43032307	2026	Oocyte lipid damage from maternal ageing marks neurodevelopment in mouse offspring.	OK		0	8
+PMC12518714	41083803	2025	Expanding the clinical and genetic spectrum of GLUL-related developmental and epileptic encephalopathy.	OK		0	7
+PMC12826321	41560101	2026	Clinical and genotypic characteristics of 19 children with STXBP1-encephalopathy.	OK		0	1
+PMC8752825	35017668	2022	Elevated microglial oxidative phosphorylation and phagocytosis stimulate post-stroke brain remodeling and cognitive function recovery in mice.	OK		0	94
+PMC12423301	40931022	2025	Astrocytic monoamine oxidase B (MAOB)-gamma-aminobutyric acid (GABA) axis as a molecular brake on repair following spinal cord injury.	OK		0	37
+PMC11989424	40217683	2025	Clinical, Genetic, EEG, Neuroimaging Insights and Conservative Treatment in Pediatric Focal Epilepsy: A Retrospective Observational Study.	OK		0	0
+PMC13218555	42220679	2026	Resistant Epilepsy and Developmental Delay in a Syndromic Infant: A Case of Congenital Disorder of Glycosylation Type Ik From India.	OK		0	1
+PMC13267090	42297044	2026	Experiences with the use of asfotase alfa in three patients with childhood-onset hypophosphatasia.	OK		0	0
+PMC5601459	28916793	2017	Oligodendroglial excitability mediated by glutamatergic inputs and Nav1.2 activation.	OK		0	114
+PMC10492485	37692459	2023	Lidocaine as a potential therapeutic option for super-refractory status epilepticus: A case report.	OK		0	0
+PMC7540704	32557778	2020	Amyloidosis is associated with thicker myelin and increased oligodendrogenesis in the adult mouse brain.	OK		0	361
+PMC6566241	31108947	2019	Glial Cell AMPA Receptors in Nervous System Health, Injury and Disease.	OK		0	199
+PMC13026608	41898755	2026	Cannabidiol in Developmental Epilepsy: Organoid-Guided Precision Medicine Across Critical Neurodevelopmental Windows.	OK		0	1
+PMC11591432	39594506	2024	Role of Plant Phytochemicals: Resveratrol, Curcumin, Luteolin and Quercetin in Demyelination, Neurodegeneration, and Epilepsy.	OK		0	85
+PMC12711786	41424796	2025	Endothelium glutamate receptors in brain pathology.	OK		0	9
+PMC13049760	41933351	2026	AFG2A-related encephalopathy, expanding the neurodevelopmental and epileptic spectrum.	OK		0	1
+PMC12234947	40622635	2025	MiR-124 and MiR-155 as Therapeutic Targets in Microglia-Mediated Inflammation in Multiple Sclerosis.	OK		0	76
+PMC12376965	40780964	2025	Single-Cell Approaches Define the Murine Leptomeninges: Cortical Brain Interface as a Distinct Cellular Neighborhood Composed of Neural and Non-neural Cell Types.	OK		0	73
+PMC12404794	40794555	2025	Deep learning-based cell type profiles reveal signatures of Alzheimer's disease resilience and resistance.	OK		0	22
+PMC10129034	36436500	2023	Progesterone as a Neuroprotective Agent in Neonatal Hypoxic-Ischaemic Encephalopathy: A Systematic Review.	OK		0	3
+PMC4600759	26439639	2015	Neuronal activity regulates remyelination via glutamate signalling to oligodendrocyte progenitors.	OK		0	354
+PMC6751198	31534164	2019	Developmental cell death regulates lineage-related interneuron-oligodendroglia functional clusters and oligodendrocyte homeostasis.	OK		0	374
+PMC12110120	40699779	2025	Neurotransmission Sex Dichotomy in the Rat Hypothalamic Paraventricular Nucleus in Healthy and Infantile Spasm Model.	OK		0	2
+PMC12546255	41141423	2025	Case Report: Unraveling clinical heterogeneity in DEPDC5-related epilepsy: a genotype-phenotype correlation study in eight pediatric cases.	OK		0	2
+PMC13518366	42661811	2026	Depression of synaptic outputs by reduction of Ca&lt;sup&gt;2+&lt;/sup&gt; influx, but not RRP vesicles, becomes evident upon CB2R hyper-expression at cerebellar Purkinje cell terminals.	OK		0	0
+PMC13067776	41572507	2026	Compensatory Interplay Between Clarin-1 and Clarin-2 Deafness-Associated Proteins Governs Phenotypic Variability in Hearing.	OK		0	1
+PMC8626789	34753794	2021	Structure, Function, and Pharmacology of Glutamate Receptor Ion Channels.	OK		0	7
+PMC11003057	38594715	2024	Clinical-functional correlation with brain volumetry in severe perinatal asphyxia: a case report.	OK		0	2
+PMC13773890	43039892	2026	Nectin3 on prefrontal excitatory and inhibitory neurons distinctly mediates adolescent stress-induced cognitive and social deficits.	OK		0	1
+PMC13359379	42445897	2026	Neurooncology: 2026 update.	OK		0	2
+PMC12591165	40850934	2025	Human iPSC-Derived Mononuclear Phagocytes Improve Cognition and Neural Health across Multiple Mouse Models of Aging and Alzheimer's Disease.	OK		0	11
+PMC12355202	40814286	2025	Decoding Pain: Next-Generation In Vitro Systems for Mechanistic Insights and Drug Discovery.	OK		0	11
+PMC5570671	28561815	2017	Effects of therapeutic hypothermia on white matter injury from murine neonatal hypoxia-ischemia.	OK		0	7
+PMC10472811	36397619	2023	The Regulated Cell Death and Potential Interventions in Preterm Infants after Intracerebral Hemorrhage.	OK		0	4
+PMC10009094	36922996	2023	Generation of self-organized autonomic ganglion organoids from fibroblasts.	OK		0	2
+PMC11827756	39679816	2025	TSPO-PET in pre-surgical evaluations: Correlation of neuroinflammation and SEEG epileptogenicity mapping in drug-resistant focal epilepsy.	OK		0	0
+PMC10348989	37004686	2023	Considerations for modelling diffuse high-grade gliomas and developing clinically relevant therapies.	OK		0	49
+PMC11870732	39739422	2024	Disrupted callosal connectivity underlies long-lasting sensory-motor deficits in an NMDA receptor antibody encephalitis mouse model.	OK		0	0
+PMC13533279	42378088	2026	Immunotherapy with B28, an antibody to Aβ oligomers, potently decreases amyloid plaques, microgliosis, and memory decline in APP knock-in mice.	OK		0	0
+PMC12165946	40514452	2025	CACNA1A loss-of-function affects neurogenesis in human iPSC-derived neural models.	OK		0	10
+PMC9556304	36224417	2022	Maturation and circuit integration of transplanted human cortical organoids.	OK		0	18
+PMC10070589	36195634	2023	Neuroprotective therapies in the NICU in term infants: present and future.	OK		0	2
+PMC9599606	36289861	2022	Cell Reprogramming for Regeneration and Repair of the Nervous System.	OK		0	45
+PMC13287771	41936701	2026	Cochlear nucleus spatial transcriptomes of normal and hearing loss mice reveal a critical role of Spp1 in bushy cells.	OK		0	23
+PMC11604916	39609393	2024	Simultaneous surgery for gastrostomy and laryngotracheal separation in a patient with Tay‒Sachs disease.	OK		0	0
+PMC8003757	33808912	2021	Anticonvulsant Action of GluN2A-Preferring Antagonist PEAQX in Developing Rats.	OK		0	1
+PMC11057380	38685945	2024	Hyperbaric oxygen therapy for the treatment of hypoxic/ischemic injury upon perinatal asphyxia-are we there yet?	OK		0	2
+PMC8700367	34943311	2021	The Current Status of Neuroprotection in Congenital Heart Disease.	OK		0	10
+PMC12583499	41184254	2025	Metabolic reprogramming in ischemic stroke: when glycolytic overdrive meets lipid storm.	OK		0	12
+PMC10998430	38582917	2024	Cellular and molecular mechanisms of aspartoacylase and its role in Canavan disease.	OK		0	110
+PMC11427714	39347262	2024	The Potential of Ambroxol as a Panacea for Neonatal Diseases: A Scoping Review.	OK		0	3
+PMC7779639	33408624	2020	Clmp Regulates AMPA and Kainate Receptor Responses in the Neonatal Hippocampal CA3 and Kainate Seizure Susceptibility in Mice.	OK		0	8
+PMC6771819	31313856	2019	Neuronal input triggers Ca<sup>2+</sup> influx through AMPA receptors and voltage-gated Ca<sup>2+</sup> channels in oligodendrocytes.	OK		0	55
+PMC4840312	26763608	2016	Maturation and electrophysiological properties of human pluripotent stem cell-derived oligodendrocytes.	OK		0	394
+PMC10171432	37180951	2023	Brain region dependent molecular signatures and myelin repair following chronic demyelination.	OK		0	377
+PMC13383177	42472778	2026	Abstracts from the 19th European Headache Congress (EHC).	OK		0	3
+PMC10805403	37905592	2024	Perspective from single-cell sequencing: Is inflammation in acute ischemic stroke beneficial or detrimental?	OK		0	64
+PMC9355480	35935830	2022	ATP indirectly stimulates hippocampal CA1 and CA3 pyramidal neurons <i>via</i> the activation of neighboring P2X7 receptor-bearing astrocytes and NG2 glial cells, respectively.	OK		0	46
+PMC11327346	39147853	2024	A single-cell transcriptomic landscape of cadmium-hindered brain development in mice.	OK		0	42
+PMC13592474	42274306	2026	Diagnosis and management guidelines for infantile epileptic spasms syndrome around the world: A scoping review and comparative study of international approaches.	OK		0	0
+PMC11508655	39459534	2024	The Microbiota-Gut-Brain Axis and Neurological Disorders: A Comprehensive Review.	OK		0	28
+PMC12432126	40960121	2025	Challenging Mild Hypoxic-Ischemic Encephalopathy: Insights Into Neurological Outcomes.	OK	The collected data included maternal and antenatal characteristics, perinatal and neonatal clinical data, initial blood gas parameters (pH, base excess, lactate, bicarbonate), therapeutic hypothermia administration, adjunctive neuroprotective therapies (such as erythropoietin, allopurinol, melatonin, magnesium sulfate, and topiramate), and supportive therapies (such as invasive mechanical ventilat	1	0
+PMC11989965	40217631	2025	Sturge-Weber Syndrome: A Narrative Review of Clinical Presentation and Updates on Management.	OK		0	1
+PMC10545881	37795244	2023	Exome sequencing identified novel variants in three Chinese patients with 5,10-methenyltetrahydrofolate synthetase deficiency.	OK		0	15
+PMC13359238	42563912	2025	Pyridoxal phosphate binding protein (PLPBP) deficiency mimicking opsoclonus-myoclonus-ataxia syndrome.	OK		0	0
+PMC12619268	41239321	2025	Harnessing the microbiota-gut-brain axis to prevent and treat pediatric neurodevelopmental disorders: translational insights and strategies.	OK		0	8
+PMC13118607	42076023	2026	The Dual Role of Connexins in Stroke, Neurotrauma, Neurodegenerative and Psychiatric Disorders: A Global Systematic Review.	OK		0	55
+PMC8156732	34067762	2021	Glutamatergic Mechanisms in Glioblastoma and Tumor-Associated Epilepsy.	OK		0	1
+PMC13209794	42188676	2026	Population-Based Study of Drug-Resistant Epilepsy Before Age Two: Predominance of Developmental and Epileptic Encephalopathies.	OK		0	0
+PMC13638470	41760908	2026	Systematic review of terminology, definitions, and eligibility criteria in trials of neonatal encephalopathy, hypoxic-ischemic encephalopathy, and perinatal asphyxia.	OK		0	0
+PMC6926058	31772009	2019	Palmitoylation of BMPR1a regulates neural stem cell fate.	OK		0	40
+PMC12038215		2025	The International BNA 2025 Festival of Neuroscience	OK		0	64
+PMC12015151	40263931	2025	The Rare Syndrome Aicardi-Goutières 4: A Case Report and Literature Review.	OK		0	0
+PMC11084724	38732138	2024	D-Bifunctional Protein Deficiency Diagnosis-A Challenge in Low Resource Settings: Case Report and Review of the Literature.	OK		0	2
+PMC13801460	43088475	2026	Creatine as a Neuroenergetic and Molecular Target in Depression: A Narrative Review of Mechanistic and Clinical Evidence.	OK		0	0
+PMC13664519	42882447	2026	Tuberculous Meningitis Alters the Proteomic Landscape of Brain-Derived Extracellular Vesicles.	OK		0	3
+PMC8783570	35103199	2021	Pure Insular Cortex Infarct in Sepsis-Induced Hypoxic Ischemic Encephalopathy.	OK		0	5
+PMC10607511	37892791	2023	Advances in Therapies to Treat Neonatal Hypoxic-Ischemic Encephalopathy.	OK	The study concluded that the administration of topiramate to newborns with HIE is safe but does not reduce the combined frequency of mortality and severe neurological disability in HIE patients [114].	1	4
+PMC11015095	38617375	2024	Infantile epileptic spasms syndrome in a child with lissencephaly associated with <i>de novo PAFAH1B1 v</i>ariant and coincidental CMV infection.	OK		0	1
+PMC12990821	41413202	2026	Prenatal maternal immune activation triggers lasting cell-specific transcriptomic dysregulation in the amygdala of primate offspring.	OK		0	17
+PMC11405402	39285222	2024	Genotype-driven therapeutics in DEE and metabolic epilepsy: navigating treatment efficacy and drug resistance.	OK		0	3
+PMC5120819	27880801	2016	AMPA Receptor Antagonist NBQX Decreased Seizures by Normalization of Perineuronal Nets.	OK		0	2
+PMC12883771	41669398	2025	Characterizing molecular and behavioral changes arising from ROMK potassium channel deficiency in the cerebellum.	OK		0	3
+PMC11740666	39819452	2025	Multidisciplinary, multicenter consensus for the care of patients affected with Sturge-Weber syndrome.	OK		0	1
+PMC10722926	38107744	2023	Surgical Resection of Focal Cortical Dysplasia in a Neonate with Novel TSC1 Mutation Leading to Resolution of Refractory Seizures: Case Report.	OK		0	2
+PMC9800937	36590303	2022	SARS-CoV-2 (COVID-19) as a possible risk factor for neurodevelopmental disorders.	OK		0	13
+PMC12447327	40930062	2025	The KAP1 chromatin regulator and Paupar long non-coding RNA control subventricular zone neural stem cell maintenance and neurogenesis.	OK		0	0
+PMC12499699	41054158	2025	Ketogenic diet for alternating hemiplegia of childhood: Case report and literature review.	OK		0	0
+PMC11306544	38656594	2024	Perinatal outcome in anti-NMDAr encephalitis during pregnancy-a systematic review with individual patients' data analysis.	OK		0	0
+PMC11874448	40034633	2025	Homozygous Mutation in the QARS1 Gene Causing Developmental Epileptic Encephalopathy in Siblings in the Southeast Asian Region: An Interesting Case Report and Discussion.	OK		0	0
+PMC12599755	41204502	2025	Breath-holding spells comorbidity with epileptic seizures in children: VEEG and clinical outcomes.	OK		0	1
+PMC10275409	37334223	2023	Efficacy and safety of ketamine for neonatal refractory status epilepticus: case report and systematic review.	OK		0	0
+PMC11752882	39845785	2024	Mechanistic insight of curcumin: a potential pharmacological candidate for epilepsy.	OK		0	4
+PMC11012983	38612920	2024	X-Linked Epilepsies: A Narrative Review.	OK		0	1
+PMC10917689	38267524	2024	Oligodendrocyte-axon metabolic coupling is mediated by extracellular K&lt;sup&gt;+&lt;/sup&gt; and maintains axonal health.	OK		0	66
+PMC8003344	33808671	2021	Stem Cell Therapy for Neonatal Hypoxic-Ischemic Encephalopathy: A Systematic Review of Preclinical Studies.	OK		0	1
+PMC13319420	42389067	2026	Epilepsy: Epidemiology, Molecular Pathogenesis, and Clinical Management.	OK		0	0
+PMC10267159	37316510	2023	Single neonatal estrogen implant sterilizes female animals by decreasing hypothalamic KISS1 expression.	OK		0	4
+PMC9643508	36347848	2022	Spatially resolved gene regulatory and disease-related vulnerability map of the adult Macaque cortex.	OK		0	53
+PMC8987684	35299293	2022	Glial and Vascular Cell Regulation of the Blood-Brain Barrier in Diabetes.	OK		0	71
+PMC12703185	40958413	2025	Epigenetic mechanisms of HIV and opioid-induced neuropathology: Potential therapies and interventions.	OK		0	5
+PMC11199327	38923322	2024	Clinical characteristics of a case of multiple mitochondrial dysfunction syndrome 3.	OK		0	1
+PMC4843764	27199883	2016	Rodent Hypoxia-Ischemia Models for Cerebral Palsy Research: A Systematic Review.	OK	Administration of the AMPA blocker NBQX prevented brain damage in animals at PND7, but not at PND4 and PND11.	1	25
+PMC6914689	31920617	2019	An Assessment of Melatonin's Therapeutic Value in the Hypoxic-Ischemic Encephalopathy of the Newborn.	OK		0	4
+PMC13099374	41981306	2026	Antisense oligonucleotide-mediated knockdown therapy in two infants with severe KCNT1 epileptic encephalopathy.	OK		0	0
+PMC10570141	37697166	2023	Transcriptional and epigenetic decoding of the microglial aging process.	OK		0	39
+PMC8961792	35203556	2022	Pathophysiology of Perinatal Asphyxia in Humans and Animal Models.	OK		0	1
+PMC11900340	40076738	2025	Microenvironmental Drivers of Glioma Progression.	OK		0	7
+PMC10360079	37282477	2023	Activation of medial septum cholinergic neurons restores cognitive function in temporal lobe epilepsy.	OK		0	0
+PMC11646438	39679432	2024	The Role of Mechanosensitive Piezo Channels in Chronic Pain.	OK		0	6
+PMC13533845	42527551	2026	cGAS-mediated type I IFN signaling contributes to disease progression in drug-refractory epilepsy.	OK		0	3
+PMC10298803	37368868	2023	Preservation of developmental spontaneous activity enables early auditory system maturation in deaf mice.	OK		0	1
+PMC10705051	38076609	2023	Human Parechovirus Associated Critical Illness in Neonates and Infants: Case Series and Review of Literature.	OK		0	0
+PMC10216320	37345193	2023	Interdependencies of the Neuronal, Immune and Tumor Microenvironment in Gliomas.	OK		0	26
+PMC12372720	40654084	2025	Perinatal Arterial Stroke Treated With Stromal Cells Intranasally: 2-Year Safety and Neurodevelopment.	OK		0	0
+PMC11536958	39501195	2024	Pyridoxine-dependent epilepsy caused by an ALDH7A1 mutation in an infant girl: the first case report in Syria.	OK		0	0
+PMC13211846	40808385	2026	Voltage-gated sodium channels in the nervous system: Molecular physiology to therapeutic interventions.	OK		0	15
+PMC12718276	41420751	2025	The Neuroimmunology of Autism.	OK		0	14
+PMC12026708	40331981	2025	Cyclosporine A Accelerates Neurorecovery Transcriptional Trajectory in a Swine Model of Diffuse Traumatic Brain Injury.	OK		0	4
+PMC5567905	28829781	2017	Different patterns of neuronal activity trigger distinct responses of oligodendrocyte precursor cells in the corpus callosum.	OK		0	175
+PMC6915633	31653108	2019	Caffeine and Clinical Outcomes in Premature Neonates.	OK		0	4
+PMC10865547	38355526	2024	Clinical and electroencephalogram characteristics of methylmalonic acidemia with MMACHC and MUT gene mutations.	OK		0	6
+PMC4915441	26409031	2016	Perinatal brain damage: The term infant.	OK	There is a clinical trial currently running on safety and efficacy of topiramate in neonates with hypoxic ischaemic encephalopathy treated with hypothermia (NeoNATI) (NCT01241019) where 10 mg/kg of topiramate is being administered orally in the first 3 days of life with neurologic and neuroradiologic outcome at 24 months.	1	4
+PMC12384912	40867132	2025	Tremor: Clinical Frameworks, Network Dysfunction and Therapeutics.	OK		0	4
+PMC13715693	42950037	2026	Trans-synaptic interaction of orphan GPCR GPR88 and adhesion GPCR BAI3 through C1ql1 maintains synapse integrity.	OK		0	1
+PMC12357938	40819187	2025	Per2 deficiency in microglia alleviates motor dysfunction by inhibiting ferroptosis in spinal cord injury.	OK		0	12
+PMC10897398	38177913	2024	An analogue of the Prolactin Releasing Peptide reduces obesity and promotes adult neurogenesis.	OK		0	5
+PMC4618663	26235894	2015	Activating Endogenous Neural Precursor Cells Using Metformin Leads to Neural Repair and Functional Recovery in a Model of Childhood Brain Injury.	OK		0	10
+PMC10529320	37761422	2023	Mimicking Hypoxic-Ischemic Encephalopathy in a Newborn with 21q Deletion Originating from Ring Chromosome 21.	OK		0	0
+PMC11202702	38921008	2024	Exploring the Genetic Landscape of Chorea in Infancy and Early Childhood: Implications for Diagnosis and Treatment.	OK		0	1
+PMC9966820	36834863	2023	Triac Treatment Prevents Neurodevelopmental and Locomotor Impairments in Thyroid Hormone Transporter Mct8/Oatp1c1 Deficient Mice.	OK		0	23
+PMC12694624	40313098	2026	Synaptic pruning mechanisms and application of emerging imaging techniques in neurological disorders.	OK		0	10
+PMC12978741		2026	Abstracts - IANCON 2025	OK		0	171
+PMC11866544	39809264	2025	High cellular plasticity state of medulloblastoma local recurrence and distant dissemination.	OK		0	3
+PMC12011721	40264468	2025	Compound heterozygous variants of the &lt;i&gt;NARS2&lt;/i&gt; gene in siblings with refractory seizures: two case report and literature review.	OK		0	1
+PMC8060274	33883545	2021	AAV2/9-mediated silencing of PMP22 prevents the development of pathological features in a rat model of Charcot-Marie-Tooth disease 1 A.	OK		0	97
+PMC13310587	42366021	2026	ePoster.	OK		0	155
+PMC11248744	39008905	2024	Stereo electroencephalography-guided radiofrequency ablation in focal epilepsia partialis continua: illustrative case.	OK		0	0
+PMC9119944	35452744	2022	Sex differences in methamphetamine use disorder perused from pre-clinical and clinical studies: Potential therapeutic impacts.	OK		0	0
+PMC13274620	42308317	2026	NPAS3-regulated astrocyte mitochondrial bioenergetics is required for cognition.	OK		0	1
+PMC6402213	30915118	2019	Melatonin in Hypoxic-Ischemic Brain Injury in Term and Preterm Babies.	OK		0	13
+PMC11291286	38961289	2024	Adenosine signalling to astrocytes coordinates brain metabolism and function.	OK		0	2
+PMC13083265	41882358	2026	Androgen activity in the male embryonic hindbrain drives lethal PFA ependymoma.	OK		0	5
+PMC10701582	38073866	2024	A rare presentation of asymmetric limb hypertrophy and diffuse capillary malformations in a pediatric patient with Loeys-Dietz syndrome type 3.	OK		0	1
+PMC8868026	35064022	2022	Late-Onset Behavioral and Synaptic Consequences of L-Type Ca<sup>2+</sup> Channel Activation in the Basolateral Amygdala of Developing Rats.	OK		0	1
+PMC11907007	40092993	2025	Central nervous system and immune cells interactions in cancer: unveiling new therapeutic avenues.	OK		0	10
+PMC10022729	36937531	2023	Case report: Neonatal diabetes mellitus caused by <i>KCNJ11</i> mutation presenting with intracranial hemorrhage.	OK		0	0
+PMC10790029	38229888	2024	Abnormality in GABAergic postsynaptic transmission associated with anxiety in <i>Bronx waltzer</i> mice with an <i>Srrm4</i> mutation.	OK		0	1
+PMC10970414	38540325	2024	Genetic Advancements in Infantile Epileptic Spasms Syndrome and Opportunities for Precision Medicine.	OK		0	4
+PMC9674855	36400760	2022	Deletion of the Notch ligand Jagged1 during cochlear maturation leads to inner hair cell defects and hearing loss.	OK		0	5
+PMC9184643	35680927	2022	An in vitro model of neuronal ensembles.	OK		0	13
+PMC11988916	40243517	2025	Genetic Alterations in Atypical Cerebral Palsy Identified Through Chromosomal Microarray and Exome Sequencing.	OK		0	3
+PMC13745766	43005289	2026	Butyrate Deficiency due to Microbial Dysbiosis Promotes Anxiety.	OK		0	1
+PMC7205035	32425815	2020	Modulation of Stem Cells as Therapeutics for Severe Mental Disorders and Cognitive Impairments.	OK		0	89
+PMC6211591	30382869	2018	Symptomatic seizures in preterm newborns: a review on clinical features and prognosis.	OK		0	4
+PMC12210276	40516534	2025	Major-depressive-disorder-associated dysregulation of ZBTB7A in orbitofrontal cortex promotes astrocyte-mediated stress susceptibility.	OK		0	6
+PMC9649966	36386598	2022	The impact of early-life environment on absence epilepsy and neuropsychiatric comorbidities.	OK		0	0
+PMC9338208	35610531	2022	A Narrative Review on Axonal Neuroprotection in Multiple Sclerosis.	OK		0	98
+PMC11300358	39108836	2024	Epigenetics in rare neurological diseases.	OK		0	4
+PMC11216181	38811170	2024	Glioblastoma microenvironment-from biology to therapy.	OK		0	9
+PMC12842178	41596607	2026	Whole-Exome Sequencing Identifies Novel Genetic Variants Associated with Unexplained Neurodevelopmental Disorders in Children.	OK		0	1
+PMC10834496	38302444	2024	Neuronal DSCAM regulates the peri-synaptic localization of GLAST in Bergmann glia for functional synapse formation.	OK		0	8
+PMC11068114	38408864	2024	How do we get from hyperexcitability to excitotoxicity in amyotrophic lateral sclerosis?	OK		0	0
+PMC13001697	40879273	2025	Recessive Loss of PI4K2A Function Causes a Developmental and Epileptic Dyskinetic Encephalopathy with Prominent Orolingual Dyskinesia.	OK		0	0
+PMC10432263	37421948	2023	Stretch-activated ion channel TMEM63B associates with developmental and epileptic encephalopathies and progressive neurodegeneration.	OK		0	25
+PMC9917079	36768896	2023	Aging Effects on Optic Nerve Neurodegeneration.	OK		0	48
+PMC13241829	41242751	2026	LPC18:0 Secreted by Exogenous Neural Stem Cells Potentiates Neurogenesis and Functional Recovery via GPR55-Mediated Signalling in Spinal Cord Injury.	OK		0	6
+PMC10903178	38425576	2023	Epilepsy and sudden unexpected death in epilepsy in a mouse model of human <i>SCN1B</i>-linked developmental and epileptic encephalopathy.	OK		0	2
+PMC6719896	31433818	2019	Astroglial dysfunctions drive aberrant synaptogenesis and social behavioral deficits in mice with neonatal exposure to lengthy general anesthesia.	OK		0	1
+PMC3408792	22801498	2012	Oligodendroglia metabolically support axons and contribute to neurodegeneration.	OK		0	116
+PMC11220825	38848215	2024	Lineage specification in glioblastoma is regulated by METTL7B.	OK		0	25
+PMC9421158	36046471	2022	The effects of ruminant milk treatments on hippocampal, striatal, and prefrontal cortex gene expression in pigs as a model for the human infant.	OK		0	20
+PMC10299538	37373548	2023	Molecular Pathways of Altered Brain Development in Fetuses Exposed to Hypoxia.	OK		0	3
+PMC10972566	38536959	2024	Kit Ligand and Kit receptor tyrosine kinase sustain synaptic inhibition of Purkinje cells.	OK		0	0
+PMC10527548	37759536	2023	Inborn Errors of Metabolism with Ataxia: Current and Future Treatment Options.	OK		0	6
+PMC11942513	40141064	2025	Zα and Zβ Localize ADAR1 to Flipons That Modulate Innate Immunity, Alternative Splicing, and Nonsynonymous RNA Editing.	OK		0	1
+PMC4191167	25346720	2014	Could cord blood cell therapy reduce preterm brain injury?	OK		0	47
+PMC9018799	35440587	2022	Astroblastomas exhibit radial glia stem cell lineages and differential expression of imprinted and X-inactivation escape genes.	OK		0	3
+PMC8977407	35386198	2022	Clinical Study of 8 Cases of <i>CHD2</i> Gene Mutation-Related Neurological Diseases and Their Mechanisms.	OK		0	0
+PMC11351275	39206282	2024	Natural history and outcome of nonketotic hyperglycinemia in China.	OK		0	0
+PMC10605361	37887549	2023	A Review of the Clinical Features and Management of Systemic Congenital Mastocytosis through the Presentation of An Unusual Prenatal-Onset Case.	OK		0	2
+PMC10550530	37354430	2023	Cronobacter brain abscess and refractory epilepsy in a newborn: role of epilepsy surgery. Illustrative case.	OK		0	0
+PMC10655665	38020815	2023	GAMT Deficiency Among Pediatric Population: Clinical and Molecular Characteristics and Management.	OK		0	0
+PMC9068247	35525527	2022	Effects of spike protein and toxin-like peptides found in COVID-19 patients on human 3D neuronal/glial model undergoing differentiation: Possible implications for SARS-CoV-2 impact on brain development.	OK		0	9
+PMC11455614	39178853	2024	Thyroid hormone remodels cortex to coordinate body-wide metabolism and exploration.	OK		0	22
+PMC12134216	40461535	2025	Forebrain neural progenitors effectively integrate into host brain circuits and improve neural function after ischemic stroke.	OK		0	0
+PMC11231675	38988838	2024	Aicardi-Goutières Syndrome Type 1: A Novel Missense Variant and Review of the Mutational Spectrum.	OK		0	0
+PMC11659410	39702477	2024	Reliability of high-quantity human brain organoids for modeling microcephaly, glioma invasion and drug screening.	OK		0	3
+PMC11876345	40033126	2025	Maternal immune activation followed by peripubertal stress combinedly produce reactive microglia and confine cerebellar cognition.	OK		0	19
+PMC8585508	34758338	2021	Prenatal interleukin 6 elevation increases glutamatergic synapse density and disrupts hippocampal connectivity in offspring.	OK		0	4
+PMC12169398	40079849	2025	The cerebellum in epilepsy.	OK		0	0
+PMC11247339	39010865	2024	Update of the scientific opinion on tetrabromobisphenol A (TBBPA) and its derivatives in food.	OK		0	9
+PMC10297221	37371190	2023	SARS-CoV-2 Infection during Pregnancy Followed by Thalamic Neonatal Stroke-Case Report.	OK		0	0
+PMC9930104	36819097	2023	Developmental deficits of MGE-derived interneurons in the <i>Cntnap2</i> knockout mouse model of autism spectrum disorder.	OK		0	3
+PMC8966887	35370549	2022	Loss of KCC2 in GABAergic Neurons Causes Seizures and an Imbalance of Cortical Interneurons.	OK		0	0
+PMC9668291	36383659	2022	Carbonic anhydrase 4 disruption decreases synaptic and behavioral adaptations induced by cocaine withdrawal.	OK		0	1
+PMC8033520	33665914	2021	The enhancement of activity rescues the establishment of Mecp2 null neuronal phenotypes.	OK		0	8
+PMC6696322	31387202	2019	Glial Dysfunction in MeCP2 Deficiency Models: Implications for Rett Syndrome.	OK		0	36
