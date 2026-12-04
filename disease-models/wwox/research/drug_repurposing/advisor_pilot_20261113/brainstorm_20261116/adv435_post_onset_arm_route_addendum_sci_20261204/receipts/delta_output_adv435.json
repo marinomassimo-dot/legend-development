@@ -1,0 +1,88 @@
+{
+  "brief_reproduced": {
+    "counted": 64,
+    "scheduled_nulls": 53,
+    "litters_G": 31,
+    "litters_R": 34
+  },
+  "post_onset_arm_two_harvests": {
+    "groups": 2,
+    "counted": 75,
+    "delta_counted": 11,
+    "scheduled_nulls": 66,
+    "delta_scheduled_nulls": 13,
+    "litters_G": 38,
+    "delta_litters_G": 7,
+    "total_pups_R": 264,
+    "litters_R": 38,
+    "delta_litters_R": 4
+  },
+  "post_onset_arm_one_harvest_no_P20_null": {
+    "groups": 1,
+    "counted": 68,
+    "delta_counted": 4,
+    "scheduled_nulls": 58,
+    "delta_scheduled_nulls": 5,
+    "litters_G": 34,
+    "delta_litters_G": 3,
+    "total_pups_R": 236,
+    "litters_R": 34,
+    "delta_litters_R": 0
+  },
+  "post_onset_arm_one_harvest_with_P20_null": {
+    "groups": 1,
+    "counted": 71,
+    "delta_counted": 7,
+    "scheduled_nulls": 61,
+    "delta_scheduled_nulls": 8,
+    "litters_G": 35,
+    "delta_litters_G": 4,
+    "total_pups_R": 244,
+    "litters_R": 35,
+    "delta_litters_R": 1
+  },
+  "post_onset_arm_two_harvests_off_grid_two_new_ages": {
+    "groups": 2,
+    "counted": 84,
+    "delta_counted": 20,
+    "scheduled_nulls": 69,
+    "delta_scheduled_nulls": 16,
+    "litters_G": 40,
+    "delta_litters_G": 9,
+    "total_pups_R": 276,
+    "litters_R": 40,
+    "delta_litters_R": 6
+  },
+  "per_extra_group_scheduled_nulls": 5,
+  "per_extra_group_litters_alone": 2.86,
+  "late_arm_alone_two_harvests": {
+    "scheduled_nulls": 10,
+    "litters_no_loss": 6,
+    "litters_loss10": 7,
+    "litters_loss20": 8
+  },
+  "gate_observation_step_6_untreated_nulls": {
+    "nulls": 6,
+    "litters_no_loss": 4,
+    "litters_loss10": 4,
+    "litters_loss20": 5
+  },
+  "plan_convention_scheduled": {
+    "brief": 68,
+    "with_arm_two_harvests": 81
+  },
+  "full_design_with_loss": {
+    "loss_0pct": {
+      "brief_alone": 31,
+      "with_arm": 38
+    },
+    "loss_10pct": {
+      "brief_alone": 34,
+      "with_arm": 42
+    },
+    "loss_20pct": {
+      "brief_alone": 38,
+      "with_arm": 48
+    }
+  }
+}
