@@ -1,0 +1,16 @@
+id	date	service	query	count	note
+Q1	2026-12-04	PubMed (MCP)	wwox zebrafish	2	PMIDs 30370248, 25649963
+Q2	2026-12-04	PubMed (MCP)	wwox[Title/Abstract] AND (mutant OR knockout OR CRISPR OR morpholino) AND (zebrafish OR medaka OR "Danio rerio" OR fish)	2	PMIDs 30370248, 16221525 (unrelated fragile-site review)
+Q3	2026-12-04	Europe PMC REST (search, lite)	(wwox OR WWOX) AND (zebrafish OR "Danio rerio") AND (mutant OR knockout OR CRISPR OR morphant OR morpholino OR larvae)	115	full-text-aware; first 100 titles screened; 6 opened (see map section 6)
+Q4	2026-12-04	Europe PMC REST	(WWOX OR wwox) AND (zebrafish OR "Danio rerio") AND (seizure OR epilep* OR locomotor OR behavio*)	95	first 40 titles screened; no new wwox fish study by title
+Q5	2026-12-04	Europe PMC REST	(wwox) AND (medaka OR killifish OR Xenopus OR "Oryzias" OR "stickleback" OR "cavefish")	72	top 20 titles screened; none a wwox fish-model title
+Q6	2026-12-04	Europe PMC REST	TITLE_ABS:"zebrafish" AND TITLE_ABS:"perampanel"	1	PMID 30844417
+Q7	2026-12-04	Europe PMC REST	TITLE_ABS:"zebrafish" AND (TITLE_ABS:"AMPA" OR "NBQX" OR "CNQX") AND (TITLE_ABS:"seizure" OR "epilepsy" OR "convulsant")	2	PMIDs 38325264, 35052712; not used
+Q8	2026-12-04	PubMed (MCP)	zebrafish larvae perampanel OR NBQX OR AMPA receptor antagonist seizure	2319	dominated by clinical items; 15 identifiers returned, 6 opened, none fish
+Q9	2026-12-04	Alliance of Genome Resources REST	/api/gene/ZFIN:ZDB-GENE-040426-858 (alleles; phenotypes)	7 alleles; 4 phenotype records	no allele phenotype; all phenotype records cite PMID 25649963
+Q10	2026-12-04	Alliance of Genome Resources REST	/api/gene/ZFIN:ZDB-GENE-040426-858/expression-summary	no usable record	non-JSON or empty reply
+Q11	2026-12-04	PMC / Europe PMC supplement routes	PMC12208195 supplementary PDF	-	Europe PMC supplementaryFiles: main figures only; PMC instance link: 1,817-byte HTML page; europepmc.org bin link: HTTP 403 "Just a moment" challenge. Route stopped.
+Q12	2026-12-04	Held-corpus grep	zebrafish/danio/medaka/morpholino/larva within 80 characters of wwox (both orders), directories disease-models framework governance roles analysis	180 line hits	about 50 files; see map section 0
+Q13	2026-12-04	Held-corpus grep	40539845 | slc25a22 | PMC12208195 | dmm.052275	0 files	Lee 2025 not held before this window
+Q14	2026-12-04	Europe PMC fullTextXML	PMC8175701 searched for wwox|Wwox|WWOX	0 occurrences	Griffin 2021
+Q15	2026-12-04	Europe PMC fullTextXML	PMC9576177 (Guerrini 2023)	retrieval failed (150-byte reply)	not read
