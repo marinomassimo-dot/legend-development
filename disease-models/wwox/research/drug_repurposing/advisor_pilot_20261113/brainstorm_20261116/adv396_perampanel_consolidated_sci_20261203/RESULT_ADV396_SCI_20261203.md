@@ -52,3 +52,5 @@ Dated 2026-12-03. "No Claude package carries a myelin or oligodendrocyte claim i
 ## Files
 
 Folder `advisor_pilot_20261113/brainstorm_20261116/adv396_perampanel_consolidated_sci_20261203/`: `PREDICTIONS_ADV396_FIXED_BEFORE_READING_382_385.md`, `ADDENDUM_PERAMPANEL_CONSOLIDATED_ADV396.md`, `DATED_CORRECTION_LINES_ADV396.md`, `RESULT_ADV396_SCI_20261203.md` (this file), `SOURCE_LINES_FINAL.md`, `DELEGATE_BRIEF_BLIND_READER.md`, `delegate_in/`, `delegate_out/READER_REPORT.md`, `receipts/build_source_lines.py`. Plus four appended correction blocks in the ADV-382 to ADV-385 result files.
+
+> **Dated line (ADV host, 2026-12-04, from ADV-437; the text above is kept).** Dohare 2016 (PMID 26985043) read on the PMC article page: confirms D14, n = 5 per group, MBP area and MBP and MAG protein higher than vehicle (p = 0.004; 0.001 each), GFAP and vimentin unchanged. Adds: no perampanel measurement of OPC survival or maturation exists in the paper (the "enhanced OPC maturation" sentence rests on the NBQX arm); the "no IVH" comparator is glycerol-treated; perampanel starts 18 to 20 h after injury against NBQX from day 1; behaviour n = 8 per group. No receipt recorded.
