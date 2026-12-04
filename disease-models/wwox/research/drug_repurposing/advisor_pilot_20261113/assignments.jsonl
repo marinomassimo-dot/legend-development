@@ -943,3 +943,5 @@
 {"assessment": "HOST", "id": "ADV-409", "key": "reference-class-for-pre-seizure-deficits-in-genetic-epilepsy-mouse-models-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-03T23:22:01Z"}
 {"assessment": "HOST", "id": "ADV-410", "key": "independent-second-coder-for-slice-burst-reference-class-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T07:14:44Z"}
 {"assessment": "HOST", "id": "ADV-411", "key": "independent-second-coder-for-pre-seizure-reference-class-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T07:14:44Z"}
+{"assessment": "HOST", "id": "ADV-412", "key": "allele-agnostic-gene-replacement-evidence-map-and-go-no-go-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T11:40:45Z"}
+{"assessment": "HOST", "id": "ADV-413", "key": "published-aggregate-endpoints-and-age-windows-map-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T11:40:45Z"}
