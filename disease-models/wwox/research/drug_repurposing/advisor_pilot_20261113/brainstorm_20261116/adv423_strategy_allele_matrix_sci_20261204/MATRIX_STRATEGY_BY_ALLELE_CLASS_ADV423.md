@@ -143,3 +143,6 @@ Dated line (ADV host, 2026-12-04, from ADV-453; the text above is kept): OTH-NC 
 
 
 Dated ruling (ADV host, 2026-12-04, from ADV-456; the text above is kept): the OTH-NC column carries T3 as three named types, T3a (small donor deletions, coded with SPL), T3b (partial-exon) and T3c (purely intronic, the only coded column); the T3/T4 cells keep their codes (0 of 22 change; reach 95 of 110; 13 are A-only). The T4 allele block is outside the GO scope of the interference brief (P47T or G372R only) and adds to A1 (+72/+120/+168 conditions at k = 3/5/7 together).
+
+
+Dated correction (ADV host, 2026-12-04, from ADV-460; the text above is kept): reach on the narrowed sterol basis is 88 of 110 (not 95 of 110, the first-printed matrix); 21 of the 23 added reached cells are conditional, 2 unconditional (generic seizure line). See the ADV-460 recount.
