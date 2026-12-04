@@ -167,3 +167,6 @@ Abstract and record depth for all literature (no PDF requests); GEO values recom
 
 ---
 Cost (session_model_census.py --json, this window, 48 turns at census time, model claude-sonnet-5-5, effort high): peak context 206767 tokens, cache read 5,114,790, output 63,171, cache creation 196,062. No delegate. Figures are measured at census time, before the final landing turns.
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-468; the text above is kept): the allowed items of this verification were integrated into the perampanel dossier delta (section 5) and the register row by ADV-468 (0c2637086), each with its source and limit; the not-to-enter items stayed out; the card verdict is unchanged; the content is not live until the deploy.
