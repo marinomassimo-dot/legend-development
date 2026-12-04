@@ -1,0 +1,9 @@
+# run 2026-12-04T15:38Z corpus=PubMed via NCBI esearch (default relevance sort), retmax=25
+# Q1 count=1 query=(neocortex OR neocortical OR cortical) AND slice* AND (NBQX OR CNQX OR GYKI OR "AMPA receptor antagonist" OR "AMPA receptor blocker") AND (postnatal OR neonatal OR immature OR juvenile) AND (mouse OR mice OR rat OR rats) AND ("2018"[dp]:"2026"[dp])
+1	36382903	2022	J Neurophysiol	Shao LR	Dudek FE	Enhanced burst discharges in the CA1 area of the immature versus adult hippocampus: patterns and cellular mechanisms.
+# Q2 count=1 query=(spontaneous OR network) AND (bursts OR bursting OR "epileptiform") AND (neocortical OR cortical) AND slice* AND (AMPA OR NBQX OR CNQX) AND (mouse OR mice) AND (knockout OR "knock-out" OR mutant OR "conditional") AND ("2018"[dp]:"2026"[dp])
+2	30256804	2018	PLoS One	Balakrishnan S	Mironov SL	Regenerative glutamate release in the hippocampus of Rett syndrome model mice.
+# Q3 count=0 query="brain slices"[MeSH] AND "epileptiform" AND (NBQX OR CNQX OR "AMPA receptor") AND (P14 OR P15 OR P16 OR P13 OR P17 OR "postnatal day 14" OR "postnatal day 15") AND ("2018"[dp]:"2026"[dp])
+# Q4 count=0 query=("developmental epileptic encephalopathy" OR "epileptic encephalopathy" OR "neurodevelopmental") AND ("acute slices" OR "brain slices" OR "cortical slices") AND ("patch-clamp" OR "patch clamp" OR "whole-cell") AND (NBQX OR CNQX OR "AMPA receptor antagonist") AND mice AND ("2018"[dp]:"2026"[dp])
+# Q5 count=0 query=("early network oscillations" OR "giant depolarizing potentials" OR "spontaneous synchronous" OR "Up states" OR "up-states") AND neocortex AND (NBQX OR CNQX OR "AMPA receptor") AND (postnatal OR neonatal OR immature) AND ("2018"[dp]:"2026"[dp])
+# Q6 count=0 query="slice" AND "epileptic" AND ("AMPA receptors") AND ("neonatal" OR "developing" OR "immature") AND (neocortex OR cortex) AND ("knockout mice" OR "mouse model") AND ("2018"[dp]:"2026"[dp])

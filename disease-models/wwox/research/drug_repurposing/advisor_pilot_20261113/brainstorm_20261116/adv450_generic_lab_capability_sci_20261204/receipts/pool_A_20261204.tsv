@@ -1,0 +1,142 @@
+# run 2026-12-04T15:40Z corpus=PubMed via NCBI esearch+esummary, retmax=200, default sort
+# Q1 count=60 retrieved=60 query=(slice[tiab] OR slices[tiab]) AND (cortex[tiab] OR cortical[tiab] OR neocortex[tiab] OR neocortical[tiab]) AND (epilepsy[tiab] OR epileptic[tiab] OR seizure[tiab] OR seizures[tiab] OR epileptiform[tiab] OR hyperexcitability[tiab]) AND (mice[tiab] OR mouse[tiab] OR rat[tiab] OR rats[tiab]) AND (neonatal[tiab] OR postnatal[tiab] OR immature[tiab] OR juvenile[tiab] OR developing[tiab] OR P14[tiab] OR P15[tiab] OR P16[tiab]) AND 2018:2026[dp]
+A	1	42738910	PMC13564657	2026	Cells	Kelemen V	Varró P	Individual and Sex Differences in Behavior and Cortical Excitability in the Rat Valproate Model of Autism.
+A	1	42737794	PMC13565759	2026	Int J Mol Sci	Amakhin DV	Zaitsev AV	GABAB-Dependent Negative Feedback Contributes to Earlier Epileptiform Discharge Termination Within Malformed Cortex.
+A	1	42563189	PMC13449690	2026	Acta Neuropathol Commun	Kostritskaia Y	Kovermann P	Overactive EAAT1 Cl(-) channels impair GABAergic tonic inhibition in SLC1A3-associated episodic ataxia.
+A	1	42411441		2026	J Integr Neurosci	Pineda H	Schmid S	Long-Term Effects of Early Postnatal Administration of R-Baclofen on Neuronal Properties in the Cntnap2 Knockout Rat.
+A	1	42399407		2026	Sci Rep	Nishikawa M	Kinoshita M	A hypofunctional PREX1 variant (p.Y191C) leads to neurodevelopmental abnormalities and epilepsy by attenuating RAC1 signaling.
+A	1	42331276		2026	Exp Neurol	Martins de Lima T	Calcagnotto ME	Age-dependent effects of cannabidiol on cortical hyperexcitability in an experimental model of malformation of cortical development.
+A	1	42104415	PMC13192180	2026	J Neuroinflammation	Malorny N	Kann O	TNF-α and IFN-γ impair neural oscillations and induce neurodegeneration by microglial nitric oxide, metabolic and oxidative stress.
+A	1	41841337	PMC13285258	2026	Epilepsia	Genin A	Cresto N	Long-lasting remodeling of astrocytes in an Scna1(+/-) mouse model of Dravet syndrome.
+A	1	41705663	PMC12916103	2026	Elife	Wengert ER	Goldberg EM	Impaired excitability of fast-spiking neurons in a novel mouse model of KCNC1 epileptic encephalopathy.
+A	1	41699918	PMC13634638	2026	Brain	Niu J	Colecraft HM	Tiered modelling of a CACNA1A D1634N mutation linked to ataxia, epilepsy and cognitive deficits.
+A	1	41053811	PMC12502544	2025	Acta Neuropathol Commun	Suryavanshi P	Glykys J	Dendritic beading during early brain development impairs signal transmission and synaptic plasticity.
+A	1	40962047		2025	Neuroscience	Chinnasamy V	Shao LR	Increased seizure susceptibility and neocortical excitability in TcMAC21 Down syndrome mice.
+A	1	40956609	PMC12643521	2025	JCI Insight	Liddiard GT	Glykys J	Recurrent neonatal seizures increase tonic inhibition and respond to enhancers of δ-containing GABAA receptors.
+A	1	40177888	PMC12404780	2025	Brain	Aiba I	Noebels JL	Persistent Na+ current couples spreading depolarization to seizures in Scn8a gain-of-function mice.
+A	1	40095026	PMC11914712	2025	Cell Mol Life Sci	Berden L	Quintens R	Interneuron migration impairment and brain region-specific DNA damage response following irradiation during early neurogenesis in mice.
+A	1	40007579	PMC11851066	2025	PNAS Nexus	Sanchez-Sanchez JM	Sanchez-Vives MV	Control of cortical slow oscillations and epileptiform discharges with photoswitchable type 1 muscarinic ligands.
+A	1	39548550	PMC11566200	2024	J Neuroinflammation	Tarhini S	Bauer S	Cytomegalovirus infection of the fetal brain: intake of aspirin during pregnancy blunts neurodevelopmental pathogenesis in the offspring.
+A	1	39386579	PMC11463657	2024	bioRxiv	Wengert ER	Goldberg EM	Impaired excitability of fast-spiking neurons in a novel mouse model of KCNC1 epileptic encephalopathy.
+A	1	39214703	PMC11466074	2024	J Neurosci	Suryavanshi P	Glykys J	Brief and Diverse Excitotoxic Insults Increase the Neuronal Nuclear Membrane Permeability in the Neonatal Brain, Resulting in Neuronal Dysfunction and Cell Death.
+A	1	39140591		2024	J Neurophysiol	Bak A	Koch H	Temporal dynamics of neocortical development in organotypic mouse brain cultures: a comprehensive analysis.
+A	1	38890758	PMC11184795	2024	Neural Dev	Campbell PW	Guido W	Development of reciprocal connections between the dorsal lateral geniculate nucleus and the thalamic reticular nucleus.
+A	1	38886064	PMC11232372	2024	eNeuro	Suryavanshi P	Glykys J	Trauma in Neonatal Acute Brain Slices Alters Calcium and Network Dynamics and Causes Calpain-Mediated Cell Death.
+A	1	38717560		2024	Epilepsia	Pineau L	Burnashev N	Pathogenic MTOR somatic variant causing focal cortical dysplasia drives hyperexcitability via overactivation of neuronal GluN2C N-methyl-D-aspartate receptors.
+A	1	38710875	PMC11156583	2024	Nat Neurosci	Ribierre T	Baulac S	Targeting pathological cells with senolytic drugs reduces seizures in neurodevelopmental mTOR-related epilepsy.
+A	1	38606882		2024	Acta Physiol (Oxf)	Vitale C	Benfenati F	The homeostatic effects of the RE-1 silencing transcription factor on cortical networks are altered under ictogenic conditions in the mouse.
+A	1	38176909	PMC10869160	2024	J Neurosci	Liddiard GT	Glykys J	Enhancing GABAergic Tonic Inhibition Reduces Seizure-Like Activity in the Neonatal Mouse Hippocampus and Neocortex.
+A	1	37812817	PMC10994531	2024	Brain	Yuan Y	Isom LL	Antisense oligonucleotides restore excitability, GABA signalling and sodium current density in a Dravet syndrome model.
+A	1	37325697	PMC10267986	2023	Front Synaptic Neurosci	Ueberbach T	Mittmann T	Tonic activation of GABA(B) receptors via GAT-3 mediated GABA release reduces network activity in the developing somatosensory cortex in GAD67-GFP mice.
+A	1	36359395	PMC9687150	2022	Biomedicines	Zironi I	Aicardi G	Hypoxia Depresses Synaptic Transmission in the Primary Motor Cortex of the Infant Rat-Role of Adenosine A(1) Receptors and Nitric Oxide.
+A	1	36168798	PMC9742288	2022	Epilepsia	Langton RL	Glykys J	Lacosamide decreases neonatal seizures without increasing apoptosis.
+A	1	36054371		2022	Epilepsia	Gataullina S	Huberfeld G	GluN2C selective inhibition is a target to develop new antiepileptic compounds.
+A	1	36002261	PMC9480876	2022	J Neurosci	Kang YJ	Smith BN	Adult Born Dentate Granule Cell Mediated Upregulation of Feedback Inhibition in a Mouse Model of Traumatic Brain Injury.
+A	1	35936501	PMC9350930	2022	Front Cell Neurosci	Goisis RC	Losi G	GABA tonic currents and glial cells are altered during epileptogenesis in a mouse model of Dravet syndrome.
+A	1	35811528	PMC10493004	2022	J Alzheimers Dis	Zhu MH	Antic SD	Evoked Cortical Depolarizations Before and After the Amyloid Plaque Accumulation: Voltage Imaging Study.
+A	1	35640552		2022	Dev Neurosci	Májer T	Világi I	Epileptiform Events and Kainate Receptor Activity Changes Considerably during Entorhinal Cortex Development: An ex vivo Study.
+A	1	35513164		2022	Prog Neurobiol	Meneghini S	Becchetti A	The β2(V287L) nicotinic subunit linked to sleep-related epilepsy differently affects fast-spiking and regular spiking somatostatin-expressing neurons in murine prefrontal cortex.
+A	1	35389519		2022	J Physiol	Biba-Maazou N	Aniksztejn L	Time-limited alterations in cortical activity of a knock-in mouse model of KCNQ2-related developmental and epileptic encephalopathy.
+A	1	35037242		2022	Epilepsia	Ling DSF	Goodman JH	Brivaracetam prevents the development of epileptiform activity when administered early after cortical neurotrauma in rats.
+A	1	34411234		2022	Cereb Cortex	Ihbe N	Mittmann T	Adaptive Mechanisms of Somatostatin-Positive Interneurons after Traumatic Brain Injury through a Switch of α Subunits in L-Type Voltage-Gated Calcium Channels.
+A	1	34015428		2021	Brain Behav Immun	Schilling S	Kann O	TLR2- and TLR3-activated microglia induce different levels of neuronal network dysfunction in a context-dependent manner.
+A	1	33961962		2021	Neuroscience	Lisgaras CP	Psarropoulou C	Region-specific Effects of Early-life Status Epilepticus on the Adult Hippocampal CA3 - Medial Entorhinal Cortex Circuitry In vitro: Focus on Interictal Spikes and Concurrent High-frequency Oscillations.
+A	1	33863780	PMC8143017	2021	eNeuro	Hou B	Tzingounis AV	Loss of KCNQ2 or KCNQ3 Leads to Multifocal Time-Varying Activity in the Neonatal Forebrain Ex Vivo.
+A	1	33444673		2021	Neurosci Lett	Wang R	Lin Q	Prolonged ketamine exposure induces enhanced excitatory GABAergic synaptic activity in the anterior cingulate cortex of neonatal rats.
+A	1	32853051		2020	Brain Inj	Cantu D	Dulla C	In vivo KPT-350 treatment decreases cortical hyperexcitability following traumatic brain injury.
+A	1	32782006	PMC7418331	2020	J Neuroinflammation	Dikmen HO	Kann O	GM-CSF induces noninflammatory proliferation of microglia and disturbs electrical neuronal network rhythms in situ.
+A	1	32717394		2020	Brain Stimul	Smirnova EY	Zaitsev AV	Presynaptic GABA(B) receptors underlie the antiepileptic effect of low-frequency electrical stimulation in the 4-aminopyridine model of epilepsy in brain slices of young rats.
+A	1	32705128		2020	Cereb Cortex	Bassetti D	Luhmann HJ	Haploinsufficiency of Tsc2 Leads to Hyperexcitability of Medial Prefrontal Cortex via Weakening of Tonic GABAB Receptor-mediated Inhibition.
+A	1	32401131	PMC7311733	2020	J Neurophysiol	Goz RU	LoTurco JJ	BRAFV600E expression in neural progenitors results in a hyperexcitable phenotype in neocortical pyramidal neurons.
+A	1	32083308	PMC7442713	2021	J Neurochem	Hamad MIK	Förster E	Reelin signaling modulates GABA(B) receptor function in the neocortex.
+A	1	31954921		2020	Epilepsy Res	Benson MJ	Velíšek L	Prenatal betamethasone exposure increases corticotropin-releasing hormone expression along with increased hippocampal slice excitability in the developing hippocampus.
+A	1	31550521		2019	Brain Res Bull	Szádeczky-Kardoss K	Világi I	Kainate receptors have different modulatory effect in seizure-like events and slow rhythmic activity in entorhinal cortex ex vivo.
+A	1	31102767		2019	Neurobiol Dis	Zaqout S	Kaindl AM	Altered inhibition and excitation in neocortical circuits in congenital microcephaly.
+A	1	30899185	PMC6422549	2018	Malays J Med Sci	Lah MHC	Abdullah JM	Role of Pre-Synaptic NMDA Receptors in the Modulation of Inhibitory Synaptic Transmission in Sensory-Motor and Visual Cortical Pyramidal Neurons in Brain Slices of Young Epileptic Mice.
+A	1	30838929	PMC6610375	2019	Epilepsy Curr	Lopez-Santiago L	Isom LL	Dravet Syndrome: A Developmental and Epileptic Encephalopathy.
+A	1	30711483	PMC6459411	2019	Neurobiol Dis	Glykys J	Staley KJ	Mannitol decreases neocortical epileptiform activity during early brain development via cotransport of chloride and water.
+A	1	30609012		2019	Epilepsia	Prager O	Kovács R	Seizure-induced microvascular injury is associated with impaired neurovascular coupling and blood-brain barrier dysfunction.
+A	1	30538627	PMC6277496	2018	Front Synaptic Neurosci	Rigas P	Skaliora I	Long-Term Effects of Early Life Seizures on Endogenous Local Network Activity of the Mouse Neocortex.
+A	1	30248303		2018	Neuropharmacology	Brandt C	Löscher W	Bumepamine, a brain-permeant benzylamine derivative of bumetanide, does not inhibit NKCC1 but is more potent to enhance phenobarbital's anti-seizure efficacy.
+A	1	30104343	PMC6125809	2018	J Neurosci	Favero M	Goldberg EM	A Transient Developmental Window of Fast-Spiking Interneuron Dysfunction in a Mouse Model of Dravet Syndrome.
+A	1	29575911		2018	Acta Biol Hung	Varró P	Világi I	T-2 mycotoxin treatment of newborn rat pups does not significantly affect nervous system functions in adulthood.
+# Q2 count=51 retrieved=51 query=(slice[tiab] OR slices[tiab]) AND (spontaneous[tiab]) AND (bursts[tiab] OR bursting[tiab] OR synchronous[tiab] OR "network activity"[tiab] OR "Up states"[tiab]) AND (cortex[tiab] OR cortical[tiab] OR neocortex[tiab] OR neocortical[tiab]) AND (mice[tiab] OR mouse[tiab] OR rat[tiab] OR rats[tiab]) AND 2018:2026[dp]
+A	2	42647001	PMC13517805	2026	Toxics	Meng C	Lü XY	A Comparison of the Application of Four MEA-Based Neurotoxicity Screening Methods in Ni(2+) Neurotoxicity Assessment.
+A	2	42630321	PMC13493577	2026	Front Neural Circuits	Kaplanian A	Skaliora I	α5-containing nicotinic acetylcholine receptors regulate state transitions in cortical networks and modulate susceptibility to epileptiform discharges.
+A	2	41822170	PMC12975598	2026	Front Cell Neurosci	Petrillo S	Piemonte F	Molecular mechanisms underlying the ferroptosis-induced epileptiform activity in mouse cortical slices.
+A	2	40994051	PMC13232046	2026	Brain	Stawarski M	Bettler B	Normalization of network activity in an epilepsy model with a constitutively active GABBR2 variant.
+A	2	40962047		2025	Neuroscience	Chinnasamy V	Shao LR	Increased seizure susceptibility and neocortical excitability in TcMAC21 Down syndrome mice.
+A	2	40241754	PMC12002667	2025	iScience	Ziebarth T	Reiner A	Atypical plume-like events contribute to glutamate accumulation in metabolic stress conditions.
+A	2	40013665	PMC12153516	2025	J Neurophysiol	Lu X	Mennerick S	δ-Containing GABA(A) receptors on parvalbumin interneurons modulate neuronal excitability and network dynamics in the mouse medial prefrontal cortex.
+A	2	39900899	PMC11791040	2025	Nat Commun	Vargas-Ortiz J	Che A	Translaminar synchronous neuronal activity is required for columnar synaptic strengthening in the mouse neocortex.
+A	2	39122122		2024	Neurobiol Dis	Shu H	Gu F	Increased excitatory connectivity and epileptiform activity in thrombospondin1/2 knockout mice following cortical trauma.
+A	2	39039998	PMC11370821	2024	J Comp Neurol	Krishnan V	Minassian BA	Clinicopathologic Dissociation: Robust Lafora Body Accumulation in Malin KO Mice Without Observable Changes in Home-Cage Behavior.
+A	2	38752861	PMC11251866	2024	Epilepsia	Lau LA	Lillis KP	Cellular resolution contributions to ictal population signals.
+A	2	38378836	PMC10879511	2024	Transl Psychiatry	Ntoulas G	Antoniou K	Multi-level profiling of the Fmr1 KO rat unveils altered behavioral traits along with aberrant glutamatergic function.
+A	2	38114761		2024	Mol Neurobiol	Trofimova AM	Zaitsev AV	Light-Driven Sodium Pump as a Potential Tool for the Control of Seizures in Epilepsy.
+A	2	38050146	PMC10860659	2024	J Neurosci	Gulledge AT	Gulledge AT	Cholinergic Activation of Corticofugal Circuits in the Adult Mouse Prefrontal Cortex.
+A	2	37745312	PMC10515855	2023	bioRxiv	Krishnan V	Minassian BA	Clinicopathologic Dissociation: Robust Lafora Body Accumulation in Malin KO Mice Without Observable Changes in Home-cage Behavior.
+A	2	37499956		2023	J Pharmacol Toxicol Methods	Zhai J	Lagrutta A	Comparative study for the IMI2-NeuroDeRisk project on microelectrode arrays to derisk drug-induced seizure liability.
+A	2	37325697	PMC10267986	2023	Front Synaptic Neurosci	Ueberbach T	Mittmann T	Tonic activation of GABA(B) receptors via GAT-3 mediated GABA release reduces network activity in the developing somatosensory cortex in GAD67-GFP mice.
+A	2	37163128	PMC10168390	2023	bioRxiv	Gulledge AT	Gulledge AT	Cholinergic activation of corticofugal circuits in the adult mouse prefrontal cortex.
+A	2	36035261	PMC9401097	2022	Front Cell Neurosci	Döhne N	Strauss U	Interferon-γ augments GABA release in the developing neocortex via nitric oxide synthase/soluble guanylate cyclase and constrains network activity.
+A	2	35760098		2022	Exp Neurol	Gimeno-Ferrer F	Richter F	From spreading depolarization to epilepsy with neuroinflammation: The role of CGRP in cortex.
+A	2	35640552		2022	Dev Neurosci	Májer T	Világi I	Epileptiform Events and Kainate Receptor Activity Changes Considerably during Entorhinal Cortex Development: An ex vivo Study.
+A	2	35579422	PMC9142149	2022	Elife	Matityahu L	Plotkin JL	A tonic nicotinic brake controls spike timing in striatal spiny projection neurons.
+A	2	35051403		2022	Brain Res	Voss LJ	Voss LJ	A systematic exploration of local network state space in neocortical mouse brain slices.
+A	2	35037242		2022	Epilepsia	Ling DSF	Goodman JH	Brivaracetam prevents the development of epileptiform activity when administered early after cortical neurotrauma in rats.
+A	2	34899190	PMC8663723	2021	Front Cell Neurosci	Lu YL	Scharfman HE	New Insights and Methods for Recording and Imaging Spontaneous Spreading Depolarizations and Seizure-Like Events in Mouse Hippocampal Slices.
+A	2	34857650	PMC8936615	2022	J Neurosci	Suryavanshi P	Brennan KC	Action Potentials Are Critical for the Propagation of Focally Elicited Spreading Depolarizations.
+A	2	34710537		2021	Neuroscience	Righes Marafiga J	Calcagnotto ME	In vitro Oscillation Patterns Throughout the Hippocampal Formation in a Rodent Model of Epilepsy.
+A	2	33782119	PMC8040628	2021	Proc Natl Acad Sci U S A	Graf J	Kirmse K	A limited role of NKCC1 in telencephalic glutamatergic neurons for developing hippocampal network dynamics and behavior.
+A	2	33453138	PMC8048581	2021	Dev Neurobiol	Pires J	Meredith RM	Spontaneous synchronous network activity in the neonatal development of mPFC in mice.
+A	2	33340499		2021	Exp Neurol	Yang L	Ling DSF	Early intervention with levetiracetam prevents the development of cortical hyperexcitability and spontaneous epileptiform activity in two models of neurotrauma in rats.
+A	2	33324179	PMC7725680	2020	Front Syst Neurosci	Liang J	Zhou C	Hopf Bifurcation in Mean Field Explains Critical Avalanches in Excitation-Inhibition Balanced Neuronal Networks: A Mechanism for Multiscale Variability.
+A	2	33157028	PMC7846278	2021	Curr Biol	Maldonado PP	Lohmann C	Oxytocin Shapes Spontaneous Activity Patterns in the Developing Visual Cortex by Activating Somatostatin Interneurons.
+A	2	33131134		2021	Eur J Neurosci	Hay YA	Magloire V	Cholinergic modulation of Up-Down states in the mouse medial entorhinal cortex in vitro.
+A	2	32457067	PMC7307633	2020	eNeuro	Moreno-Velasquez L	Johenning FW	Circuit-Specific Dendritic Development in the Piriform Cortex.
+A	2	31945385		2020	Neuropharmacology	Zerimech S	Mantegazza M	Cholinergic modulation inhibits cortical spreading depression in mouse neocortex through activation of muscarinic receptors and decreased excitatory/inhibitory drive.
+A	2	31906100	PMC7016939	2019	Cells	Felix L	Rose CR	Spontaneous Ultraslow Na(+) Fluctuations in the Neonatal Mouse Brain.
+A	2	31823754	PMC6902402	2019	BMC Neurosci	Kreuzer M	Drexler B	Diazepam and ethanol differently modulate neuronal activity in organotypic cortical cultures.
+A	2	31587522	PMC6778598	2019	Physiol Rep	Codadu NK	Parrish RR	Divergent paths to seizure-like events.
+A	2	31550521		2019	Brain Res Bull	Szádeczky-Kardoss K	Világi I	Kainate receptors have different modulatory effect in seizure-like events and slow rhythmic activity in entorhinal cortex ex vivo.
+A	2	31547806	PMC6757377	2019	BMC Neurosci	Olivares-Moreno R	Rojas-Piloni G	Mouse corticospinal system comprises different functional neuronal ensembles depending on their hodology.
+A	2	31179725		2019	Brain Connect	Balogh V	Borbély S	Analysis of Propagation of Slow Rhythmic Activity Induced in Ex Vivo Rat Brain Slices.
+A	2	31132598	PMC6643284	2019	Epilepsy Res	Nigam A	Patel MK	Inhibition of T-Type calcium channels in mEC layer II stellate neurons reduces neuronal hyperexcitability associated with epilepsy.
+A	2	30860602	PMC6502689	2019	Alcohol Clin Exp Res	Hughes BA	Morrow AL	Chronic Ethanol Exposure and Withdrawal Impair Synaptic GABA(A) Receptor-Mediated Neurotransmission in Deep-Layer Prefrontal Cortex.
+A	2	30713994	PMC6354785	2018	eNeuro	Tikhonova TB	Gonzalez-Burgos G	Cell Type- and Layer-Specific Muscarinic Potentiation of Excitatory Synaptic Drive onto Parvalbumin Neurons in Mouse Prefrontal Cortex.
+A	2	30538627	PMC6277496	2018	Front Synaptic Neurosci	Rigas P	Skaliora I	Long-Term Effects of Early Life Seizures on Endogenous Local Network Activity of the Mouse Neocortex.
+A	2	30472273		2019	Neuropharmacology	Koerling AL	Hay YA	Partial restoration of physiological UP-state activity by GABA pathway modulation in an acute brain slice model of epilepsy.
+A	2	30429776	PMC6220423	2018	Front Neural Circuits	Kalemaki K	Karagogeos D	Mice With Decreased Number of Interneurons Exhibit Aberrant Spontaneous and Oscillatory Activity in the Cortex.
+A	2	30004010	PMC6338339	2018	Neuroscience	Chu P	Brumberg JC	The Impact of Perineuronal Net Digestion Using Chondroitinase ABC on the Intrinsic Physiology of Cortical Neurons.
+A	2	29908312	PMC6069533	2018	Neuroimage	Pan WJ	Keilholz S	Detection of neural light-scattering activity in vivo: optical transmittance studies in the rat brain.
+A	2	29459821	PMC5807346	2018	Front Cell Neurosci	Gerrard LB	Bekkers JM	Pre- and Postsynaptic Activation of GABA(B) Receptors Modulates Principal Cell Excitation in the Piriform Cortex.
+A	2	29106499		2018	Cereb Cortex	Unichenko P	Luhmann HJ	Autism Related Neuroligin-4 Knockout Impairs Intracortical Processing but not Sensory Inputs in Mouse Barrel Cortex.
+# Q3 count=27 retrieved=27 query=(slice[tiab] OR slices[tiab]) AND (cortex[tiab] OR cortical[tiab] OR neocortex[tiab] OR neocortical[tiab]) AND ("knockout mice"[tiab] OR "knock-in"[tiab] OR "conditional knockout"[tiab] OR "mouse model"[tiab]) AND (epileptic[tiab] OR epilepsy[tiab] OR seizures[tiab] OR hyperexcitability[tiab] OR hyperexcitable[tiab]) AND ("patch-clamp"[tiab] OR "whole-cell"[tiab] OR electrophysiology[tiab] OR "field potential"[tiab]) AND 2018:2026[dp]
+A	3	42767294	PMC13798235	2026	Biol Psychiatry	Shedd AM	Huber KM	A Cell Type-Specific Switch in GluN2D NMDA Receptors Drives Cortical Circuit Hyperexcitability and Sensory-Driven Cortical Synchronization Deficits in a Fragile X Syndrome Model.
+A	3	41959475	PMC13060901	2026	bioRxiv	Singh A	Osterweil EK	FMR1 reduction alters cellular and circuit properties in human cortex.
+A	3	41800756	PMC13730570	2026	Brain	Shandilya MCV	Vossel K	Selective disruption of tau-SH3 interactions rescues seizure and sleep phenotypes.
+A	3	41705663	PMC12916103	2026	Elife	Wengert ER	Goldberg EM	Impaired excitability of fast-spiking neurons in a novel mouse model of KCNC1 epileptic encephalopathy.
+A	3	41699918	PMC13634638	2026	Brain	Niu J	Colecraft HM	Tiered modelling of a CACNA1A D1634N mutation linked to ataxia, epilepsy and cognitive deficits.
+A	3	40908143	PMC12509502	2025	J Neurosci	Rodemer W	Lee VM	Network Dysfunction Precedes Neurodegeneration in a dox-Regulatable TDP-43 Mouse Model of ALS-FTD.
+A	3	40622667	PMC12258622	2025	Epilepsia	Zhu L	Mattis J	Medial septum parvalbumin-expressing inhibitory neurons are impaired in a mouse model of Dravet syndrome.
+A	3	40482731	PMC12531703	2025	Neurobiol Dis	Denomme N	Isom LL	Neuromodulation of voltage-gated sodium channels by Gβ1γ2 subunits: Implications for GNB1-linked encephalopathy.
+A	3	39851507	PMC11764219	2025	Cells	Hauptman JS	Cepeda C	Chronic Rapamycin Prevents Electrophysiological and Morphological Alterations Produced by Conditional Pten Deletion in Mouse Cortex.
+A	3	39733957		2025	Neurobiol Dis	Mao M	Maljevic S	Developmental dysfunction in a preclinical model of Kcnq2 developmental and epileptic encephalopathy.
+A	3	39554146	PMC11565850	2024	bioRxiv	Zhu L	Mattis J	Medial septum parvalbumin-expressing inhibitory neurons are impaired in a mouse model of Dravet Syndrome.
+A	3	39386579	PMC11463657	2024	bioRxiv	Wengert ER	Goldberg EM	Impaired excitability of fast-spiking neurons in a novel mouse model of KCNC1 epileptic encephalopathy.
+A	3	39122122		2024	Neurobiol Dis	Shu H	Gu F	Increased excitatory connectivity and epileptiform activity in thrombospondin1/2 knockout mice following cortical trauma.
+A	3	38840676	PMC11148741	2024	Transl Pediatr	Shi GA	Chen ZH	CABP4 mutation in mice shows alteration in protein expression level and neuron discharge frequency.
+A	3	38606882		2024	Acta Physiol (Oxf)	Vitale C	Benfenati F	The homeostatic effects of the RE-1 silencing transcription factor on cortical networks are altered under ictogenic conditions in the mouse.
+A	3	38443186	PMC11044195	2024	J Neurosci	Liebergall SR	Goldberg EM	Ndnf Interneuron Excitability Is Spared in a Mouse Model of Dravet Syndrome.
+A	3	36749029	PMC10010687	2023	Elife	Valakh V	Nelson SB	A transcriptional constraint mechanism limits the homeostatic response to activity deprivation in mammalian neocortex.
+A	3	36002261	PMC9480876	2022	J Neurosci	Kang YJ	Smith BN	Adult Born Dentate Granule Cell Mediated Upregulation of Feedback Inhibition in a Mouse Model of Traumatic Brain Injury.
+A	3	35389519		2022	J Physiol	Biba-Maazou N	Aniksztejn L	Time-limited alterations in cortical activity of a knock-in mouse model of KCNQ2-related developmental and epileptic encephalopathy.
+A	3	35346832	PMC9169414	2022	Neurobiol Dis	Gertler TS	George AL Jr	K(Na)1.1 gain-of-function preferentially dampens excitability of murine parvalbumin-positive interneurons.
+A	3	34776868	PMC8581729	2021	Front Cell Neurosci	Layer N	Wuttke TV	Dravet Variant SCN1A (A1783V) Impairs Interneuron Firing Predominantly by Altered Channel Activation.
+A	3	34411234		2022	Cereb Cortex	Ihbe N	Mittmann T	Adaptive Mechanisms of Somatostatin-Positive Interneurons after Traumatic Brain Injury through a Switch of α Subunits in L-Type Voltage-Gated Calcium Channels.
+A	3	34279736	PMC8302497	2021	Pflugers Arch	Bassetti D	Kirischuk S	Presynaptic GABA(B) receptor-mediated network excitation in the medial prefrontal cortex of Tsc2(+/-) mice.
+A	3	30899185	PMC6422549	2018	Malays J Med Sci	Lah MHC	Abdullah JM	Role of Pre-Synaptic NMDA Receptors in the Modulation of Inhibitory Synaptic Transmission in Sensory-Motor and Visual Cortical Pyramidal Neurons in Brain Slices of Young Epileptic Mice.
+A	3	30210302	PMC6123792	2018	Front Cell Neurosci	Song H	Zhang L	Contributions of the Hippocampal CA3 Circuitry to Acute Seizures and Hyperexcitability Responses in Mouse Models of Brain Ischemia.
+A	3	29924712		2018	J Neurophysiol	Zhang J	Huang Z	Anticonvulsant effect of dipropofol by enhancing native GABA currents in cortical neurons in mice.
+A	3	29024712		2018	Neurobiol Dis	Chang M	Valiante TA	Brief activation of GABAergic interneurons initiates the transition to ictal events through post-inhibitory rebound excitation.
