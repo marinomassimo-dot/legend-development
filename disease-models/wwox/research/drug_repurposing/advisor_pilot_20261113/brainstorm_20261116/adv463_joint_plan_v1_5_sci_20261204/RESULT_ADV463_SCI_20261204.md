@@ -89,3 +89,6 @@ The fixed text was not changed after the read, so no second read is owed. 1 dele
 
 ## Cost (measured)
 `session_model_census.py --json --dir <own project folder>` taken before the commit of this file: claude-sonnet-5-5 on 72 of 72 turns, effort high, first-turn context 32,222, peak context 253,680, cache creation 242,974, cache read 10,408,406, output 98,264. One delegate: 48,530 tokens, 5 tool uses, about 75 s (harness-reported). No spend.
+
+## Late note (before landing)
+ADV-461 landed A1-INT version 1.2 on main while this window was working (merged before the push). The sheet phrase "version 1.2 is in preparation" was true when it was built; the A.5 counts of the sheet are those of version 1.1 and were not re-checked against version 1.2 (its result states a re-pointed k table consistent with brief v1.3 and 3 combinations moving from X6 to X9, an outcome rule and not a count). A one-line pointer to v1.2 in the next sheet version is owed; no cell of v1.5 depends on it.
