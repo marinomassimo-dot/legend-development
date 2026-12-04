@@ -1,0 +1,4 @@
+length 414
+Met positions (first 8): [1, 114, 158, 180, 290, 326, 327, 352]
+exons 6-8 deletion (c.517_1056del) first residue H 173 last residue M 352 residues removed 180 of 414
+exon 7 deletion (c.606_791del) first residue P 203 last residue R 264 residues removed 62 of 414

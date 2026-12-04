@@ -1,0 +1,12 @@
+field labels containing "mut" or "geno" or "variant": ['Mutation type', 'Mutation at the cDNA level', 'Mutation at the mRNA level', 'Mutation at the protein level (not based on experimental evidence)']
+patients with a row in this field: 18
+patients without a printed genotype: 0 | patients with genotype: 18 | of which homozygous entries (allele counted twice): 5
+alleles counted (two per patient): 36
+  missense                        14
+  in-frame exon-level event        7
+  frameshift                       5
+  out-of-frame deletion/dup        4
+  stop gained                      3
+  exon deletion                    2
+  splice site                      1
+unparsed strings (variant letters masked): []
