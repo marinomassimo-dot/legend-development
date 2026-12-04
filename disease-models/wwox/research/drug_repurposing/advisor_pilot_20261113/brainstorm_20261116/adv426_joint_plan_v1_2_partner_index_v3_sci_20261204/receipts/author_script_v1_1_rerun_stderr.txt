@@ -1,0 +1,2 @@
+rows 145; MATCH 130; DIFF 1; NEW 14
+DIFF: ('REP', 'Q2 reach over four ages at sigma 0.1, 6 per group (at 0.10 the unrounded value is 0.6551, which prints 0.66; the brief prints 0.65)', 0.65, 0.66, 'DIFF', 'REP:163', 'probability')
