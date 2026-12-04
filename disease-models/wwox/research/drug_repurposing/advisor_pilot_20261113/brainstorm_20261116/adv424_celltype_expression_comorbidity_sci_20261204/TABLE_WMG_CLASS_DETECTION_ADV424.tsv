@@ -1,0 +1,568 @@
+source_group	species	wmg_tissue_term	class_labels_aliases	cells_or_nuclei_in_class	expressing	detection_fraction	wilson95_lo	wilson95_hi	mean_expr_of_expressing_source_log_units	n_qualifying_controls	control_match	control_median_detection	ratio_over_control_median
+human_brain_all_WMG	human	UBERON:0000955	cell	16440229	8006476	0.4871	0.4868	0.4872	2.287	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neural cell	14911036	7364745	0.4939	0.4937	0.4942	2.276	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neuron	9583381	4105982	0.4285	0.4281	0.4288	2.050	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	secretory cell	5077386	2289089	0.4508	0.4504	0.4513	2.055	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neuron associated cell	4504222	2912147	0.6465	0.6461	0.6470	2.597	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	glial cell	4472129	2906523	0.6499	0.6495	0.6504	2.598	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	central nervous system neuron	4141464	1900315	0.4589	0.4584	0.4593	2.005	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	cerebral cortex neuron	3687534	1780466	0.4828	0.4823	0.4833	1.991	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	glutamatergic neuron	3493204	1312064	0.3756	0.3751	0.3761	1.976	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	macroglial cell	3249887	2538445	0.7811	0.7806	0.7815	2.654	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	oligodendrocyte	2175004	1680240	0.7725	0.7720	0.7731	2.586	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	intratelencephalic-projecting glutamatergic cortical neuron	1859491	813409	0.4374	0.4367	0.4381	1.858	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L2/3-6 intratelencephalic projecting glutamatergic neuron	1845091	809211	0.4386	0.4379	0.4393	1.858	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	GABAergic neuron	1543440	961815	0.6232	0.6224	0.6239	2.165	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	interneuron	1422936	891796	0.6267	0.6259	0.6275	2.161	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	precursor cell	1324919	543416	0.4112	0.4093	0.4110	2.401	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	inhibitory interneuron	1282171	846387	0.6601	0.6593	0.6609	2.160	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	cortical interneuron	1216525	813089	0.6684	0.6675	0.6692	2.144	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	GABAergic interneuron	1196646	801603	0.6699	0.6690	0.6707	2.144	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	cerebral cortex GABAergic interneuron	1190180	797499	0.6701	0.6692	0.6709	2.144	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	astrocyte	1042967	843550	0.8088	0.8080	0.8096	2.793	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	radial glial cell	913137	208262	0.2281	0.2272	0.2289	2.003	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	progenitor cell	515327	376113	0.7303	0.7286	0.7311	2.548	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	oligodendrocyte precursor cell	458868	374007	0.8151	0.8139	0.8162	2.550	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neuroblast (sensu Vertebrata)	442144	62249	0.1408	0.1398	0.1418	1.961	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	hematopoietic cell	406851	227814	0.5604	0.5584	0.5615	2.480	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	leukocyte	403053	227611	0.5647	0.5632	0.5662	2.480	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	mononuclear cell	397812	225399	0.5666	0.5651	0.5681	2.480	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	myeloid cell	396339	223163	0.5636	0.5615	0.5646	2.478	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	myeloid leukocyte	392547	222960	0.5680	0.5664	0.5695	2.479	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	mononuclear phagocyte|phagocyte	392530	222958	0.5680	0.5665	0.5696	2.479	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	professional antigen presenting cell	392446	222953	0.5681	0.5666	0.5697	2.479	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	macrophage	392428	222949	0.5681	0.5666	0.5697	2.479	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	tissue-resident macrophage	382315	220471	0.5767	0.5751	0.5782	2.483	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	central nervous system macrophage	380855	220223	0.5782	0.5767	0.5798	2.484	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	cerebellar neuron	365709	102599	0.2805	0.2791	0.2820	2.243	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	pvalb GABAergic cortical interneuron	312253	233388	0.7474	0.7459	0.7490	2.092	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	efferent neuron	307475	71578	0.2328	0.2313	0.2343	2.171	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	pyramidal neuron	306051	19849	0.0649	0.0640	0.0657	1.855	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	Purkinje cell	305103	70833	0.2322	0.2307	0.2337	2.170	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	vip GABAergic cortical interneuron	299239	205827	0.6878	0.6862	0.6895	2.100	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	sst GABAergic cortical interneuron	287006	187550	0.6535	0.6517	0.6552	2.144	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L2/3 intratelencephalic projecting glutamatergic neuron	268705	83663	0.3114	0.3096	0.3131	1.768	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	microglial cell	263183	152018	0.5776	0.5757	0.5795	2.473	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	cerebral cortex pyramidal neuron	193408	18795	0.0972	0.0959	0.0985	1.865	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	glioblast	180971	82785	0.4574	0.4552	0.4597	2.174	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neural progenitor cell	167397	20274	0.1211	0.1196	0.1227	1.996	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	lamp5 GABAergic cortical interneuron	163218	141545	0.8672	0.8656	0.8689	2.310	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	astrocyte of the cerebral cortex	136153	129417	0.9505	0.9494	0.9517	2.879	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	granule cell	134474	47748	0.3551	0.3525	0.3576	2.291	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	epithelial cell	130483	57502	0.4407	0.4380	0.4434	2.549	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neural stem cell	109469	33297	0.3042	0.3014	0.3069	2.027	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	connective tissue cell	103777	55484	0.5347	0.5316	0.5377	2.407	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neuroblast (sensu Nematoda and Protostomia)	99242	33290	0.3354	0.3325	0.3384	2.027	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	corticothalamic-projecting glutamatergic cortical neuron	91425	50776	0.5554	0.5522	0.5586	1.866	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L6b glutamatergic cortical neuron	83728	42537	0.5080	0.5047	0.5114	1.920	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	endothelial cell	82931	35122	0.4235	0.4201	0.4269	2.366	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	extratelencephalic-projecting glutamatergic cortical neuron	82890	9474	0.1143	0.1121	0.1165	1.843	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	forebrain radial glial cell	76075	9841	0.1294	0.1270	0.1318	2.163	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	cerebellum glutamatergic neuron	59397	31748	0.5345	0.5305	0.5385	2.407	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	cerebellar granule cell	58474	31743	0.5429	0.5388	0.5469	2.407	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	near-projecting glutamatergic cortical neuron	58288	33401	0.5730	0.5690	0.5770	1.905	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	hippocampal neuron	56493	21002	0.3718	0.3678	0.3758	1.940	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	fibroblast	54963	31109	0.5660	0.5619	0.5701	2.476	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	perivascular cell	53654	32301	0.6020	0.5979	0.6062	2.473	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	ciliated cell	46920	22311	0.4755	0.4710	0.4800	2.839	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	columnar/cuboidal epithelial cell	46888	22330	0.4763	0.4717	0.4808	2.838	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	ciliated epithelial cell	46732	22309	0.4774	0.4729	0.4819	2.839	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	ependymal cell	46731	22309	0.4774	0.4729	0.4819	2.839	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	contractile cell	44001	26505	0.6024	0.5978	0.6069	2.472	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L6 intratelencephalic projecting glutamatergic neuron	41719	13069	0.3133	0.3088	0.3177	1.762	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	sncg GABAergic cortical interneuron	41677	26199	0.6286	0.6240	0.6332	2.078	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	mural cell	40619	24728	0.6088	0.6040	0.6135	2.457	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	dopaminergic neuron	37415	14234	0.3804	0.3755	0.3854	1.906	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	caudal ganglionic eminence derived interneuron	37181	15114	0.4065	0.4015	0.4115	2.141	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neuron of the forebrain	34886	8987	0.2626	0.2530	0.2622	1.804	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	hippocampal granule cell	34220	8987	0.2626	0.2580	0.2673	1.804	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	pericyte|supporting cell	33541	20000	0.5963	0.5910	0.6015	2.421	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	choroid plexus epithelial cell	32679	9906	0.3031	0.2982	0.3081	2.586	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neuron associated cell (sensu Vertebrata)	31840	5514	0.1732	0.1691	0.1774	2.380	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	stellate neuron	31613	8218	0.2600	0.2552	0.2648	2.463	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	chandelier cell	24875	13712	0.5512	0.5450	0.5574	1.968	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	chandelier pvalb GABAergic cortical interneuron	24385	13523	0.5546	0.5483	0.5608	1.969	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	hippocampal astrocyte	23570	21413	0.9085	0.9047	0.9121	3.037	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L6 corticothalamic-projecting glutamatergic cortical neuron	23119	11299	0.4887	0.4823	0.4952	1.840	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	mesothelial fibroblast	22801	16548	0.7258	0.7199	0.7315	2.598	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	vascular leptomeningeal cell	22678	16491	0.7272	0.7213	0.7329	2.601	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	endothelial cell of vascular tree	22256	6947	0.3121	0.3061	0.3183	2.437	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L4 intratelencephalic projecting glutamatergic neuron	20288	6061	0.2987	0.2925	0.3051	1.868	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	midbrain dopaminergic neuron	19760	1999	0.1012	0.0970	0.1054	1.850	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	stem cell	19281	2062	0.1268	0.1027	0.1114	1.946	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	forebrain neuroblast	17105	3389	0.1981	0.1922	0.2042	2.144	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	medium spiny neuron	15534	7582	0.4881	0.4802	0.4960	1.799	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	stromal cell	15067	4373	0.2903	0.2830	0.2975	1.860	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	extracellular matrix secreting cell	15040	4364	0.2902	0.2830	0.2975	1.860	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	mature microglial cell	14812	8097	0.5467	0.5386	0.5547	2.701	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	unipolar brush cell	14676	2737	0.1865	0.1803	0.1929	2.615	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	leptomeningeal cell	13072	4348	0.3326	0.3246	0.3407	1.860	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	medial ganglionic eminence derived interneuron	12979	2902	0.2236	0.2165	0.2308	2.154	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L6b glutamatergic neuron of the primary motor cortex	12895	7707	0.5977	0.5892	0.6061	1.887	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L5 extratelencephalic projecting glutamatergic cortical neuron	12781	8680	0.6791	0.6710	0.6872	1.860	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	hippocampal pyramidal neuron	12342	4721	0.3825	0.3740	0.3911	1.796	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L5/6 near-projecting glutamatergic neuron	12176	6495	0.5334	0.5246	0.5423	1.878	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	squamous epithelial cell	12084	3754	0.3107	0.3025	0.3190	2.451	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	blood vessel endothelial cell	12082	3753	0.3106	0.3024	0.3189	2.450	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	Bergmann glial cell	11993	9956	0.8302	0.8233	0.8368	2.745	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	medial ganglionic eminence derived GABAergic cortical interneuron	10593	1522	0.1437	0.1371	0.1505	2.166	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	muscle cell|smooth muscle cell	10460	6505	0.6219	0.6126	0.6311	2.628	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	hippocampal interneuron	9931	7294	0.7345	0.7257	0.7431	2.200	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L5 intratelencephalic projecting glutamatergic neuron	9638	2635	0.2734	0.2646	0.2824	1.808	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	brain vascular cell	9219	4964	0.5385	0.5283	0.5486	2.271	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	mesenchymal cell	8269	1340	0.1621	0.1543	0.1702	1.907	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	direct pathway medium spiny neuron	7989	4055	0.5076	0.4966	0.5185	1.810	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	indirect pathway medium spiny neuron	7319	3435	0.4693	0.4579	0.4808	1.784	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	somatic stem cell	7252	4	0.0009	0.0002	0.0014	1.531	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L4/5 intratelencephalic projecting glutamatergic neuron	7153	2286	0.3196	0.3089	0.3305	1.838	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neural crest cell	6596	1932	0.2929	0.2820	0.3040	1.962	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	fibroblast of choroid plexus	6194	1229	0.1984	0.1887	0.2085	1.914	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	perivascular macrophage	5549	3215	0.5794	0.5663	0.5923	2.445	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	immature astrocyte	5470	3207	0.5863	0.5732	0.5993	2.360	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	lymphocyte	5282	2441	0.4621	0.4487	0.4756	2.564	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	retinal progenitor cell	5149	124	0.0241	0.0202	0.0286	1.696	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	cerebellar granule cell precursor	4654	2825	0.6070	0.5929	0.6209	2.426	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	Cajal-Retzius cell	4612	500	0.1084	0.0998	0.1177	2.130	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	capillary endothelial cell|microvascular endothelial cell	4329	1561	0.3606	0.3464	0.3750	2.424	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neuroepithelial stem cell	4308	4	0.0009	0.0004	0.0024	1.531	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L6 intratelencephalic projecting glutamatergic neuron of the primary motor cortex	4206	1517	0.3607	0.3463	0.3753	1.742	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	cerebral cortex endothelial cell	3851	1852	0.4809	0.4652	0.4967	2.353	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	erythroid lineage cell	3644	169	0.0510	0.0400	0.0537	1.958	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	T cell	3643	1605	0.4406	0.4245	0.4567	2.616	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	blood cell	3073	37	0.0121	0.0087	0.0166	1.675	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	vascular associated smooth muscle cell	3035	1945	0.6409	0.6236	0.6577	2.614	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	erythrocyte	3030	36	0.0119	0.0086	0.0164	1.650	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	endothelial cell of artery	2749	1215	0.4420	0.4235	0.4606	2.551	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	neuroplacodal cell	2485	78	0.0314	0.0252	0.0390	1.735	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	glycinergic neuron	2455	765	0.3116	0.2936	0.3302	2.329	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	brainstem motor neuron|motor neuron	2372	745	0.3141	0.2957	0.3330	2.245	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	afferent neuron|neuronal receptor cell|sensory neuron	2246	224	0.0997	0.0880	0.1128	1.915	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	mature astrocyte	2204	615	0.2790	0.2607	0.2981	2.840	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	differentiation-committed oligodendrocyte precursor	2152	1158	0.5381	0.5170	0.5591	2.239	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	eye photoreceptor cell|photoreceptor cell	1797	39	0.0217	0.0159	0.0295	1.722	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	vein endothelial cell	1750	919	0.5251	0.5017	0.5485	2.395	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	mucosa-associated lymphoid tissue macrophage|secondary lymphoid organ macrophage	1460	248	0.1699	0.1515	0.1900	1.793	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	Schwann cell	1390	542	0.3899	0.3646	0.4158	2.259	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	hypothalamus cell	1282	28	0.0218	0.0152	0.0314	1.778	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	Mueller cell	1238	68	0.0549	0.0436	0.0691	1.760	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	innate lymphoid cell	1234	640	0.5186	0.4907	0.5464	2.439	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	L5/6 near-projecting glutamatergic neuron of the primary motor cortex	1215	704	0.5794	0.5515	0.6069	1.922	0	UNMATCHED		
+human_brain_all_WMG	human	UBERON:0000955	group 1 innate lymphoid cell|natural killer cell	1207	632	0.5236	0.4954	0.5517	2.447	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	cell	265490	187637	0.7068	0.7050	0.7085	2.296	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	neural cell	246913	173490	0.7026	0.7008	0.7044	2.274	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	neuron	138159	93690	0.6781	0.6757	0.6806	2.099	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	CL:0000095|CL:0000125|macroglial cell	97466	73017	0.7492	0.7464	0.7519	2.475	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	oligodendrocyte	82648	59749	0.7229	0.7199	0.7260	2.420	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	astrocyte	14818	13268	0.8954	0.8904	0.9002	2.723	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	CL:0011026|CL:0011115|oligodendrocyte precursor cell	13401	10583	0.7897	0.7827	0.7965	2.498	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	CL:0000988|leukocyte	10484	5690	0.5427	0.5332	0.5523	2.512	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	CL:0000113|CL:0000145|CL:0000234|CL:0000235|CL:0000763|CL:0000766|CL:0000842|CL:0000864|central nervous system macrophage	9833	5485	0.5578	0.5480	0.5676	2.511	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	epithelial cell	3655	3037	0.8309	0.8184	0.8427	2.841	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	CL:0000064|CL:0000067|CL:0000075|ependymal cell	2807	2615	0.9316	0.9217	0.9404	2.908	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	connective tissue cell	2122	1474	0.6946	0.6747	0.7139	2.593	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	fibroblast	1496	1087	0.7266	0.7035	0.7486	2.623	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	choroid plexus epithelial cell	1455	1298	0.8921	0.8751	0.9070	2.696	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	endothelial cell	848	422	0.4976	0.4641	0.5312	2.424	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	contractile cell|perivascular cell	829	533	0.6429	0.6097	0.6748	2.532	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	CL:0000630|CL:0008034|pericyte	626	387	0.6182	0.5795	0.6554	2.509	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	Bergmann glial cell	291	266	0.9141	0.8763	0.9411	2.788	0	UNMATCHED		
+human_brainstem_HBCA_Siletti2023	human	UBERON:0000955	CL:0000187|CL:0000192|vascular associated smooth muscle cell	203	146	0.7192	0.6538	0.7765	2.595	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	cell	7663299	3760793	0.4908	0.4904	0.4911	2.432	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	neural cell	4443526	2172126	0.4888	0.4884	0.4893	2.319	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	neuron	3507466	1606573	0.4580	0.4575	0.4586	2.202	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	interneuron	1564840	686987	0.4390	0.4382	0.4398	2.203	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	afferent neuron|neuronal receptor cell|photoreceptor cell|sensory neuron	1461780	653438	0.4470	0.4462	0.4478	2.276	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	eye photoreceptor cell	1460448	652711	0.4469	0.4461	0.4477	2.276	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	epithelial cell	1454042	761667	0.5238	0.5230	0.5246	2.549	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	secretory cell	1312060	569130	0.4338	0.4329	0.4346	2.187	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	retinal rod cell	1293380	573137	0.4431	0.4423	0.4440	2.293	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	connective tissue cell	1020182	429398	0.4209	0.4199	0.4219	2.572	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	fibroblast	940765	405353	0.4309	0.4299	0.4319	2.574	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	bipolar neuron	805353	296317	0.3679	0.3669	0.3690	2.195	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	glutamatergic neuron|retinal bipolar neuron	805299	296304	0.3679	0.3669	0.3690	2.195	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	glial cell|neuron associated cell	701646	442014	0.6300	0.6288	0.6311	2.742	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	amacrine cell	648318	349209	0.5386	0.5374	0.5399	2.211	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	columnar/cuboidal epithelial cell	492442	360389	0.7318	0.7306	0.7331	2.559	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	retinal ganglion cell	480579	266143	0.5538	0.5524	0.5552	2.019	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	GABAergic amacrine cell|GABAergic interneuron|GABAergic neuron|inhibitory interneuron	369354	204767	0.5544	0.5528	0.5560	2.160	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	midget ganglion cell of retina	358488	215835	0.6021	0.6005	0.6037	2.013	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	OFF-bipolar cell	347765	122316	0.3517	0.3501	0.3533	2.214	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	contractile cell	342079	215293	0.6294	0.6277	0.6310	2.641	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	endothelial cell	339149	145814	0.4299	0.4283	0.4316	2.544	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	ON-bipolar cell	322310	125795	0.3903	0.3886	0.3920	2.166	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	pigmented epithelial cell	296318	190211	0.6419	0.6402	0.6436	2.389	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	hematopoietic cell	295644	116469	0.3940	0.3922	0.3957	2.473	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	leukocyte	295096	116207	0.3938	0.3920	0.3956	2.473	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	radial glial cell	291831	207337	0.7105	0.7088	0.7121	2.706	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	Mueller cell	291818	207333	0.7105	0.7088	0.7121	2.706	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	mononuclear cell	285911	113253	0.3962	0.3943	0.3979	2.473	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	pigmented ciliary epithelial cell	266478	170700	0.6406	0.6388	0.6424	2.390	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	muscle cell	262817	191280	0.7278	0.7261	0.7295	2.655	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	smooth muscle cell	262675	191274	0.7282	0.7265	0.7299	2.655	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	melanocyte	253589	135198	0.5331	0.5312	0.5351	2.625	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	ciliary muscle cell	236134	177897	0.7534	0.7516	0.7551	2.656	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	retinal pigment epithelial cell	231953	122802	0.5294	0.5274	0.5315	2.332	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	keratocyte	219280	48564	0.2215	0.2197	0.2232	2.302	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	Schwann cell	210287	70264	0.3341	0.3321	0.3362	2.537	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	precursor cell	196696	89218	0.4536	0.4514	0.4558	2.559	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	OFF midget ganglion cell	195406	120935	0.6189	0.6167	0.6210	2.022	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	myeloid cell	176997	78703	0.4447	0.4423	0.4470	2.479	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	myeloid leukocyte	176449	78441	0.4446	0.4422	0.4469	2.479	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	endothelial cell of vascular tree	170741	77144	0.4518	0.4495	0.4542	2.496	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	mononuclear phagocyte	169024	75906	0.4492	0.4467	0.4515	2.478	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	phagocyte	168994	75906	0.4492	0.4468	0.4515	2.478	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	macroglial cell	166357	140356	0.8437	0.8420	0.8454	2.878	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	non-pigmented ciliary epithelial cell	165767	143384	0.8650	0.8633	0.8666	2.734	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	retinal cone cell	165532	79058	0.4776	0.4752	0.4800	2.150	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	professional antigen presenting cell	155040	71782	0.4631	0.4605	0.4655	2.485	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	macrophage	154394	71578	0.4636	0.4611	0.4661	2.485	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	ON midget ganglion cell	148303	89856	0.6059	0.6034	0.6084	2.003	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	flat midget bipolar cell	138528	45248	0.3266	0.3242	0.3291	2.183	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	stem cell	130782	68550	0.5242	0.5214	0.5269	2.681	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	glycinergic amacrine cell|glycinergic neuron	129366	65553	0.5067	0.5040	0.5094	2.225	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	squamous epithelial cell	125472	66994	0.5339	0.5312	0.5367	2.730	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	retinal progenitor cell	117434	56043	0.4772	0.4744	0.4801	2.573	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	lymphocyte	116887	37347	0.3195	0.3168	0.3222	2.462	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	retina horizontal cell	110482	41236	0.3732	0.3704	0.3761	2.188	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	rod bipolar cell	109592	44382	0.4050	0.4021	0.4079	2.122	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	astrocyte	108955	96741	0.8879	0.8860	0.8898	2.963	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	trabecular meshwork cell	106402	41672	0.3916	0.3887	0.3946	2.601	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	perivascular cell	100826	36209	0.3591	0.3562	0.3621	2.585	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	invaginating midget bipolar cell	98465	43062	0.4373	0.4342	0.4404	2.175	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	blood vessel endothelial cell	96728	41409	0.4281	0.4250	0.4312	2.486	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	mural cell|pericyte|supporting cell	79262	24013	0.3030	0.2998	0.3062	2.532	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	endothelial cell of venule	68496	34683	0.5064	0.5026	0.5101	2.512	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	diffuse bipolar 2 cell	66629	22526	0.3381	0.3345	0.3417	2.179	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	progenitor cell	65914	20668	0.3136	0.3100	0.3171	2.154	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	H1 horizontal cell	61167	26562	0.4343	0.4303	0.4382	2.154	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	oligodendrocyte	53883	43379	0.8051	0.8017	0.8084	2.694	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	diffuse bipolar 1 cell	49273	23526	0.4775	0.4731	0.4819	2.306	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	T cell	46917	16957	0.3614	0.3571	0.3658	2.514	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	diffuse bipolar 4 cell	45163	16519	0.3658	0.3613	0.3702	2.174	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	conjunctival epithelial cell	37980	7573	0.1994	0.1954	0.2034	2.069	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	fenestrated cell	36972	21992	0.5948	0.5898	0.5998	2.596	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	diffuse bipolar 3b cell	36148	14812	0.4098	0.4047	0.4148	2.212	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	endothelial cell of arteriole	30540	16224	0.5312	0.5256	0.5368	2.530	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	corneal epithelial cell	28744	25585	0.8901	0.8864	0.8937	3.127	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	non-myelinating Schwann cell	27110	11957	0.4411	0.4352	0.4470	2.606	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	giant bipolar cell	24179	11495	0.4754	0.4691	0.4817	2.268	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	lymphocyte of B lineage	24055	8427	0.3503	0.3443	0.3564	2.443	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	vascular associated smooth muscle cell	21564	12196	0.5656	0.5589	0.5722	2.689	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	diffuse bipolar 3a cell	21209	9478	0.4469	0.4402	0.4536	2.227	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	B cell	18991	6108	0.3216	0.3150	0.3283	2.439	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	corneal endothelial cell	18922	15945	0.8427	0.8374	0.8478	2.726	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	parasol ganglion cell of retina	18705	12611	0.6743	0.6675	0.6809	1.998	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	diffuse bipolar 6 cell	18472	7174	0.3884	0.3814	0.3954	2.222	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	blood vessel smooth muscle cell	18221	10152	0.5572	0.5499	0.5644	2.656	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	starburst amacrine cell	18191	12928	0.7107	0.7040	0.7172	2.432	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	OFFx cell	15906	4925	0.3096	0.3025	0.3169	2.238	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	central nervous system macrophage|microglial cell|tissue-resident macrophage	15162	7274	0.4798	0.4718	0.4877	2.525	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	monocyte	13986	4124	0.2949	0.2874	0.3025	2.349	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	basal cell|epithelial fate stem cell|somatic stem cell	13302	12505	0.9401	0.9359	0.9440	3.162	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	retinal astrocyte	13255	10901	0.8224	0.8158	0.8288	2.894	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	group 1 innate lymphoid cell|innate lymphoid cell|natural killer cell	12654	4687	0.3704	0.3620	0.3788	2.548	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	H2 horizontal cell	11816	5645	0.4777	0.4687	0.4868	2.258	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	lens epithelial cell	11435	10849	0.9488	0.9446	0.9526	2.954	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	OFF parasol ganglion cell	10430	7503	0.7194	0.7107	0.7279	2.012	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	cone retinal bipolar cell	9301	162	0.0174	0.0150	0.0203	1.730	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	myelinating Schwann cell	8301	3194	0.3848	0.3744	0.3953	2.577	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	ON parasol ganglion cell	8273	5108	0.6174	0.6069	0.6278	1.978	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	S cone cell	8199	5761	0.7026	0.6927	0.7124	2.249	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	mast cell	6452	2206	0.3419	0.3304	0.3536	2.523	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	anterior lens cell	6160	5810	0.9432	0.9371	0.9487	2.924	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	antibody secreting cell|plasma cell	5064	2319	0.4579	0.4443	0.4717	2.454	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	endothelial cell of lymphatic vessel	4914	1038	0.2112	0.2000	0.2229	2.346	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	oligodendrocyte precursor cell	3106	2321	0.7473	0.7317	0.7622	2.483	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	ON-blue cone bipolar cell	2892	1181	0.4084	0.3906	0.4264	2.242	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	capillary endothelial cell|microvascular endothelial cell	2646	1369	0.5174	0.4983	0.5364	2.439	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	alpha-beta T cell|mature T cell|mature alpha-beta T cell	2623	584	0.2226	0.2071	0.2390	2.067	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	lens fiber cell	2544	2364	0.9292	0.9186	0.9386	2.832	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	retinal blood vessel endothelial cell	2461	737	0.2995	0.2817	0.3179	2.022	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	endothelial cell of artery	1982	958	0.4834	0.4614	0.5054	2.331	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	secondary lens fiber	1676	1630	0.9726	0.9636	0.9794	2.806	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	CD4-positive, alpha-beta T cell	1615	368	0.2279	0.2081	0.2490	2.071	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	glandular epithelial cell	1466	274	0.1869	0.1678	0.2077	2.579	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	smooth muscle cell of sphincter of pupil	1286	578	0.4495	0.4225	0.4768	2.345	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	CL:4033095	1228	572	0.4658	0.4380	0.4938	2.297	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	CL:4033085	1217	504	0.4141	0.3868	0.4420	2.232	0	UNMATCHED		
+human_eye_all_WMG	human	UBERON:0000970	acinar cell	1171	42	0.0359	0.0266	0.0481	1.618	0	UNMATCHED		
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	cell	55506	34758	0.6262	0.6222	0.6302	2.065	0	UNMATCHED		
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	neural cell	54776	34194	0.6243	0.6202	0.6283	2.056	0	UNMATCHED		
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	neuron	50011	30609	0.6120	0.6078	0.6163	1.989	0	UNMATCHED		
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	CL:0000095|CL:0000125|macroglial cell	4125	3218	0.7801	0.7672	0.7925	2.629	0	UNMATCHED		
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	oligodendrocyte	3025	2314	0.7650	0.7495	0.7797	2.572	0	UNMATCHED		
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	astrocyte	1100	904	0.8218	0.7981	0.8433	2.775	0	UNMATCHED		
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	CL:0000988|leukocyte	657	369	0.5616	0.5235	0.5991	2.548	0	UNMATCHED		
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	CL:0000113|CL:0000145|CL:0000234|CL:0000235|CL:0000763|CL:0000766|CL:0000842|CL:0000864|central nervous system macrophage	639	366	0.5728	0.5341	0.6106	2.546	0	UNMATCHED		
+human_hypothalamus_HBCA_Siletti2023	human	UBERON:0000955	CL:0011026|CL:0011115|oligodendrocyte precursor cell	569	453	0.7961	0.7611	0.8272	2.584	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	cell	311710	240503	0.7716	0.7701	0.7730	2.652	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	neural cell	306374	236869	0.7731	0.7717	0.7746	2.652	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	CL:0000095|glial cell	236887	196303	0.8287	0.8272	0.8302	2.777	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	macroglial cell	216837	183739	0.8474	0.8458	0.8489	2.792	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	oligodendrocyte	160684	132703	0.8259	0.8240	0.8277	2.748	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	neuron	69487	40566	0.5838	0.5801	0.5875	2.050	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	astrocyte	56153	51036	0.9089	0.9065	0.9112	2.908	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	CL:0000113|CL:0000145|CL:0000234|CL:0000235|CL:0000738|CL:0000763|CL:0000766|CL:0000842|CL:0000864|CL:0000878|CL:0000988|microglial cell	20050	12564	0.6266	0.6199	0.6333	2.546	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	epithelial cell	2483	1718	0.6919	0.6735	0.7098	2.732	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	CL:4033054|mural cell	2153	1385	0.6433	0.6228	0.6633	2.576	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	endothelial cell	1322	714	0.5401	0.5131	0.5668	2.407	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	CL:0000064|CL:0000067|CL:0000075|ependymal cell	1161	1004	0.8648	0.8439	0.8832	2.963	0	UNMATCHED		
+human_hypothalamus_HYPOMAP_Tadross2025	human	UBERON:0000955	CL:0002320|fibroblast	700	531	0.7586	0.7255	0.7888	2.702	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	cell	255459	181906	0.7121	0.7103	0.7138	2.683	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	neural cell	198963	146840	0.7380	0.7361	0.7400	2.688	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000095|glial cell	129509	109541	0.8458	0.8438	0.8478	2.822	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	macroglial cell	110488	95501	0.8644	0.8623	0.8664	2.830	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	astrocyte	72859	65494	0.8989	0.8967	0.9011	2.928	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	neuron	61874	33726	0.5451	0.5411	0.5490	2.304	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	oligodendrocyte	37629	30007	0.7974	0.7934	0.8015	2.614	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000006|CL:0000101|CL:0000210|CL:0000526|eye photoreceptor cell	33161	18524	0.5586	0.5533	0.5639	2.356	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	retinal rod cell	30452	16981	0.5576	0.5520	0.5632	2.373	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	connective tissue cell	27205	17402	0.6397	0.6339	0.6453	2.698	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	interneuron	26295	13779	0.5240	0.5180	0.5300	2.264	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	fibroblast	25518	16439	0.6442	0.6383	0.6501	2.700	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	secretory cell	23225	12189	0.5248	0.5184	0.5312	2.272	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	epithelial cell	20730	11108	0.5358	0.5290	0.5426	2.421	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000103|CL:0000679|retinal bipolar neuron	17112	8422	0.4922	0.4847	0.4997	2.261	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	retinal astrocyte	12521	10881	0.8690	0.8630	0.8748	2.896	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000988|leukocyte	11510	6076	0.5279	0.5188	0.5370	2.567	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	mononuclear cell	11445	6035	0.5273	0.5182	0.5364	2.564	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000681|Mueller cell	10640	9498	0.8927	0.8866	0.8984	2.871	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000763|myeloid leukocyte	10157	5503	0.5418	0.5321	0.5515	2.553	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000234|mononuclear phagocyte|professional antigen presenting cell	10118	5474	0.5410	0.5313	0.5507	2.550	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	macrophage	10092	5462	0.5412	0.5315	0.5509	2.550	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	ON-bipolar cell	9143	4761	0.5207	0.5105	0.5310	2.255	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000115|endothelial cell of vascular tree	8946	4688	0.5240	0.5137	0.5344	2.477	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	OFF-bipolar cell	7969	3661	0.4594	0.4485	0.4704	2.269	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	melanocyte	7625	5104	0.6694	0.6587	0.6798	2.807	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	retinal pigment epithelial cell	7580	3573	0.4714	0.4602	0.4826	2.221	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000864|CL:0000878|microglial cell	7544	4133	0.5479	0.5366	0.5591	2.541	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000076|blood vessel endothelial cell	7277	3767	0.5177	0.5062	0.5291	2.447	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	amacrine cell	6392	3951	0.6181	0.6061	0.6300	2.289	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	rod bipolar cell	5181	2704	0.5219	0.5083	0.5355	2.219	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000498|CL:0000617|CL:0011005|GABAergic amacrine cell	3769	2377	0.6307	0.6151	0.6459	2.264	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	contractile cell|perivascular cell	3475	2011	0.5787	0.5622	0.5950	2.733	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	invaginating midget bipolar cell	2881	1461	0.5071	0.4889	0.5254	2.289	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	flat midget bipolar cell	2806	1133	0.4038	0.3858	0.4221	2.210	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	retina horizontal cell	2791	1406	0.5038	0.4852	0.5223	2.213	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0011026|CL:0011115|oligodendrocyte precursor cell	2756	2029	0.7362	0.7194	0.7523	2.463	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	retinal cone cell	2709	1543	0.5696	0.5509	0.5881	2.168	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000075|pigmented epithelial cell	2688	1920	0.7143	0.6969	0.7310	2.548	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:2000008|capillary endothelial cell	2646	1369	0.5174	0.4983	0.5364	2.439	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	H1 horizontal cell	2470	1249	0.5057	0.4860	0.5254	2.191	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	retinal ganglion cell	2418	1423	0.5885	0.5688	0.6080	2.005	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:1001509|glycinergic amacrine cell	2279	1349	0.5919	0.5716	0.6119	2.332	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	midget ganglion cell of retina	1962	1145	0.5836	0.5616	0.6052	1.991	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	diffuse bipolar 2 cell	1896	767	0.4045	0.3827	0.4268	2.242	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000187|CL:0000192|vascular associated smooth muscle cell	1794	1053	0.5870	0.5640	0.6095	2.802	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:0000630|CL:0008034|pericyte	1681	958	0.5699	0.5461	0.5934	2.658	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	endothelial cell of venule	1669	921	0.5518	0.5279	0.5755	2.598	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	fenestrated cell	1516	927	0.6115	0.5867	0.6357	2.647	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	lymphocyte	1327	561	0.4228	0.3964	0.4495	2.702	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	OFF midget ganglion cell	1325	772	0.5826	0.5559	0.6089	1.981	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:4033095	1228	572	0.4658	0.4380	0.4938	2.297	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:4033085	1217	504	0.4141	0.3868	0.4420	2.232	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	diffuse bipolar 3b cell	1060	533	0.5028	0.4728	0.5329	2.280	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	diffuse bipolar 3a cell	994	556	0.5594	0.5283	0.5899	2.312	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	diffuse bipolar 1 cell	983	574	0.5839	0.5528	0.6144	2.375	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	T cell	974	403	0.4138	0.3832	0.4450	2.709	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	Schwann cell	837	409	0.4886	0.4549	0.5225	2.705	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	non-myelinating Schwann cell	770	370	0.4805	0.4454	0.5158	2.685	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	ON midget ganglion cell	637	373	0.5856	0.5469	0.6232	2.011	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	giant bipolar cell	588	344	0.5850	0.5448	0.6242	2.352	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	diffuse bipolar 6 cell	430	222	0.5163	0.4691	0.5632	2.330	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	H2 horizontal cell	321	157	0.4891	0.4349	0.5436	2.387	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	OFFx cell	230	98	0.4261	0.3639	0.4907	2.230	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	B cell|CL:0000945	222	90	0.4054	0.3430	0.4711	2.655	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	parasol ganglion cell of retina	197	126	0.6396	0.5705	0.7034	1.997	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	CL:4033096	190	80	0.4211	0.3531	0.4921	2.277	0	UNMATCHED		
+human_optic_nerve_atlas_mixed_with_retina	human	UBERON:0000970	S cone cell	189	141	0.7460	0.6795	0.8028	2.387	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	neural cell	2908911	1499494	0.5155	0.5149	0.5161	2.252	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	CL:0000000	2908909	1499494	0.5155	0.5149	0.5161	2.252	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	neuron	2683298	1305986	0.4867	0.4861	0.4873	2.182	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	interneuron	1215976	563524	0.4634	0.4625	0.4643	2.185	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	secretory cell	1095403	503671	0.4598	0.4589	0.4607	2.178	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	CL:0000006|CL:0000101|CL:0000210|CL:0000526|eye photoreceptor cell	1079381	505362	0.4682	0.4673	0.4691	2.257	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	retinal rod cell	964087	442465	0.4589	0.4580	0.4599	2.274	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	CL:0000103|CL:0000679|retinal bipolar neuron	633881	247027	0.3897	0.3885	0.3909	2.188	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	amacrine cell	513308	286529	0.5582	0.5568	0.5596	2.185	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	retinal ganglion cell	387941	237100	0.6112	0.6096	0.6127	2.015	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	CL:0000498|CL:0000617|CL:0011005|GABAergic amacrine cell	343358	194613	0.5668	0.5651	0.5684	2.154	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	midget ganglion cell of retina	341815	209651	0.6133	0.6117	0.6150	2.014	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	OFF-bipolar cell	306858	113278	0.3692	0.3674	0.3709	2.214	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	ON-bipolar cell	276929	116954	0.4223	0.4205	0.4242	2.166	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	CL:0000095|glial cell	224846	193277	0.8596	0.8582	0.8610	2.725	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	CL:0000681|Mueller cell	207081	179490	0.8668	0.8653	0.8682	2.724	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	OFF midget ganglion cell	194081	120163	0.6191	0.6170	0.6213	2.023	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	ON midget ganglion cell	147666	89483	0.6060	0.6035	0.6085	2.003	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	flat midget bipolar cell	131323	43099	0.3282	0.3257	0.3307	2.182	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	CL:1001509|glycinergic amacrine cell	118164	62031	0.5250	0.5221	0.5278	2.216	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	retinal cone cell	115294	62897	0.5455	0.5427	0.5484	2.139	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	invaginating midget bipolar cell	94118	41170	0.4374	0.4343	0.4406	2.171	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	rod bipolar cell	93906	40257	0.4287	0.4255	0.4319	2.118	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	retina horizontal cell	68787	29968	0.4357	0.4320	0.4394	2.167	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	diffuse bipolar 2 cell	62362	21152	0.3392	0.3355	0.3429	2.177	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	H1 horizontal cell	58220	25033	0.4300	0.4260	0.4340	2.153	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	diffuse bipolar 1 cell	46686	22327	0.4782	0.4737	0.4828	2.306	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	diffuse bipolar 4 cell	44872	16443	0.3664	0.3620	0.3709	2.175	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	diffuse bipolar 3b cell	32384	13553	0.4185	0.4131	0.4239	2.209	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	giant bipolar cell	23591	11151	0.4727	0.4663	0.4791	2.265	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	diffuse bipolar 3a cell	18913	8482	0.4485	0.4414	0.4556	2.221	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	diffuse bipolar 6 cell	17613	6782	0.3851	0.3779	0.3923	2.219	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	starburst amacrine cell	17384	12650	0.7277	0.7210	0.7342	2.441	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	parasol ganglion cell of retina	16122	11259	0.6984	0.6912	0.7054	2.007	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	OFFx cell	15190	4665	0.3071	0.2998	0.3145	2.235	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	CL:0000126|astrocyte	13133	11465	0.8730	0.8672	0.8786	2.788	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	H2 horizontal cell	10567	4935	0.4670	0.4575	0.4765	2.242	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	OFF parasol ganglion cell	10018	7292	0.7279	0.7191	0.7365	2.015	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	S cone cell	7703	5358	0.6956	0.6852	0.7057	2.228	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	ON parasol ganglion cell	6102	3967	0.6501	0.6381	0.6620	1.992	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	CL:0000113|CL:0000145|CL:0000234|CL:0000235|CL:0000738|CL:0000763|CL:0000766|CL:0000842|CL:0000864|CL:0000878|CL:0000988|microglial cell	4632	2322	0.5013	0.4869	0.5157	2.498	0	UNMATCHED		
+human_retina_atlas_8datasets_adult	human	UBERON:0000970	ON-blue cone bipolar cell	2829	1151	0.4069	0.3889	0.4251	2.240	0	UNMATCHED		
+mouse_brain_all_WMG	mouse	UBERON:0000955	cell	3489337	881967	0.2528	0.2523	0.2532	2.143	4	MATCHED	0.2450	1.032
+mouse_brain_all_WMG	mouse	UBERON:0000955	neural cell	3257812	845156	0.2594	0.2589	0.2599	2.139	4	MATCHED	0.2387	1.087
+mouse_brain_all_WMG	mouse	UBERON:0000955	neuron	2832820	723270	0.2553	0.2548	0.2558	2.122	4	MATCHED	0.2367	1.079
+mouse_brain_all_WMG	mouse	UBERON:0000955	secretory cell	2393939	624097	0.2607	0.2601	0.2613	2.120	4	MATCHED	0.2315	1.126
+mouse_brain_all_WMG	mouse	UBERON:0000955	glutamatergic neuron	2007636	514597	0.2563	0.2557	0.2569	2.173	4	MATCHED	0.2063	1.242
+mouse_brain_all_WMG	mouse	UBERON:0000955	central nervous system neuron	1964316	558941	0.2845	0.2839	0.2852	2.162	4	MATCHED	0.2025	1.405
+mouse_brain_all_WMG	mouse	UBERON:0000955	cerebral cortex neuron	1415635	245044	0.1731	0.1725	0.1737	1.752	4	MATCHED	0.2321	0.746
+mouse_brain_all_WMG	mouse	UBERON:0000955	CL:4023008|L2/3-6 intratelencephalic projecting glutamatergic neuron	782907	108552	0.1387	0.1379	0.1394	1.688	4	MATCHED	0.2009	0.690
+mouse_brain_all_WMG	mouse	UBERON:0000955	cerebellar neuron	537225	311298	0.5795	0.5781	0.5808	2.488	4	MATCHED	0.0892	6.498
+mouse_brain_all_WMG	mouse	UBERON:0000955	CL:0000120|CL:2000028|cerebellar granule cell	498583	293938	0.5895	0.5882	0.5909	2.523	4	MATCHED	0.0908	6.491
+mouse_brain_all_WMG	mouse	UBERON:0000955	glial cell|neuron associated cell	401298	114337	0.2849	0.2835	0.2863	2.228	4	MATCHED	0.2668	1.068
+mouse_brain_all_WMG	mouse	UBERON:0000955	L4/5 intratelencephalic projecting glutamatergic neuron	390667	49208	0.1260	0.1249	0.1270	1.682	4	MATCHED	0.2286	0.551
+mouse_brain_all_WMG	mouse	UBERON:0000955	GABAergic neuron	386213	109461	0.2834	0.2820	0.2848	1.874	4	MATCHED	0.3017	0.939
+mouse_brain_all_WMG	mouse	UBERON:0000955	L4/5 intratelencephalic projecting glutamatergic neuron of the primary motor cortex	347109	35860	0.1033	0.1023	0.1043	1.657	4	MATCHED	0.2545	0.406
+mouse_brain_all_WMG	mouse	UBERON:0000955	macroglial cell	329340	106332	0.3229	0.3213	0.3245	2.215	4	MATCHED	0.2242	1.440
+mouse_brain_all_WMG	mouse	UBERON:0000955	interneuron	303617	124613	0.4104	0.4087	0.4122	2.104	4	MATCHED	0.2200	1.866
+mouse_brain_all_WMG	mouse	UBERON:0000955	inhibitory interneuron	278073	109913	0.3953	0.3935	0.3971	2.041	4	MATCHED	0.2276	1.737
+mouse_brain_all_WMG	mouse	UBERON:0000955	cortical interneuron	241337	76731	0.3179	0.3161	0.3198	1.860	4	MATCHED	0.2563	1.240
+mouse_brain_all_WMG	mouse	UBERON:0000955	GABAergic interneuron	239392	78168	0.3265	0.3247	0.3284	1.866	4	MATCHED	0.2514	1.299
+mouse_brain_all_WMG	mouse	UBERON:0000955	cerebral cortex GABAergic interneuron	235410	75599	0.3211	0.3193	0.3230	1.862	4	MATCHED	0.2553	1.258
+mouse_brain_all_WMG	mouse	UBERON:0000955	corticothalamic-projecting glutamatergic cortical neuron	200361	26084	0.1302	0.1287	0.1317	1.691	4	MATCHED	0.2368	0.550
+mouse_brain_all_WMG	mouse	UBERON:0000955	L6 corticothalamic-projecting glutamatergic cortical neuron	176717	23849	0.1350	0.1334	0.1366	1.697	4	MATCHED	0.2252	0.599
+mouse_brain_all_WMG	mouse	UBERON:0000955	astrocyte	161884	55907	0.3454	0.3430	0.3477	2.157	4	MATCHED	0.1955	1.767
+mouse_brain_all_WMG	mouse	UBERON:0000955	precursor cell	152478	20453	0.1345	0.1324	0.1359	2.204	4	MATCHED	0.4452	0.302
+mouse_brain_all_WMG	mouse	UBERON:0000955	pyramidal neuron	147168	20108	0.1366	0.1349	0.1384	1.685	4	MATCHED	0.2058	0.664
+mouse_brain_all_WMG	mouse	UBERON:0000955	oligodendrocyte	142198	39451	0.2774	0.2751	0.2798	2.221	4	MATCHED	0.2358	1.176
+mouse_brain_all_WMG	mouse	UBERON:0000955	cerebral cortex pyramidal neuron	124718	18416	0.1477	0.1457	0.1496	1.692	4	MATCHED	0.2007	0.736
+mouse_brain_all_WMG	mouse	UBERON:0000955	hematopoietic cell	94743	13417	0.1431	0.1394	0.1438	2.365	4	MATCHED	0.4591	0.312
+mouse_brain_all_WMG	mouse	UBERON:0000955	leukocyte	92776	13394	0.1459	0.1421	0.1466	2.365	4	MATCHED	0.4616	0.316
+mouse_brain_all_WMG	mouse	UBERON:0000955	mononuclear cell	92537	13394	0.1459	0.1425	0.1470	2.365	4	MATCHED	0.4618	0.316
+mouse_brain_all_WMG	mouse	UBERON:0000955	L6 intratelencephalic projecting glutamatergic neuron	91775	9182	0.1000	0.0981	0.1020	1.657	4	MATCHED	0.2120	0.472
+mouse_brain_all_WMG	mouse	UBERON:0000955	myeloid cell	89328	13328	0.1503	0.1469	0.1516	2.366	4	MATCHED	0.4412	0.341
+mouse_brain_all_WMG	mouse	UBERON:0000955	mononuclear phagocyte	87398	13305	0.1534	0.1499	0.1546	2.367	4	MATCHED	0.4446	0.345
+mouse_brain_all_WMG	mouse	UBERON:0000955	myeloid leukocyte	87361	13305	0.1534	0.1499	0.1547	2.367	4	MATCHED	0.4435	0.346
+mouse_brain_all_WMG	mouse	UBERON:0000955	professional antigen presenting cell	86987	13305	0.1534	0.1506	0.1554	2.367	4	MATCHED	0.4429	0.346
+mouse_brain_all_WMG	mouse	UBERON:0000955	macrophage|phagocyte	86711	13305	0.1534	0.1511	0.1559	2.367	4	MATCHED	0.4446	0.345
+mouse_brain_all_WMG	mouse	UBERON:0000955	L6 intratelencephalic projecting glutamatergic neuron of the primary motor cortex	83902	7031	0.0838	0.0819	0.0857	1.630	4	MATCHED	0.2294	0.365
+mouse_brain_all_WMG	mouse	UBERON:0000955	progenitor cell	83358	12496	0.1507	0.1475	0.1523	2.079	4	MATCHED	0.3490	0.432
+mouse_brain_all_WMG	mouse	UBERON:0000955	oligodendrocyte precursor cell	82947	12496	0.1507	0.1482	0.1531	2.079	4	MATCHED	0.3469	0.434
+mouse_brain_all_WMG	mouse	UBERON:0000955	central nervous system macrophage|tissue-resident macrophage	74564	8845	0.1186	0.1163	0.1210	2.377	4	MATCHED	0.4583	0.259
+mouse_brain_all_WMG	mouse	UBERON:0000955	microglial cell	71958	8005	0.1112	0.1090	0.1136	2.391	4	MATCHED	0.4617	0.241
+mouse_brain_all_WMG	mouse	UBERON:0000955	L2/3 intratelencephalic projecting glutamatergic neuron	69786	18495	0.2650	0.2618	0.2683	1.718	4	MATCHED	0.0682	3.888
+mouse_brain_all_WMG	mouse	UBERON:0000955	hippocampal neuron	63766	5495	0.0862	0.0840	0.0884	1.713	4	MATCHED	0.2686	0.321
+mouse_brain_all_WMG	mouse	UBERON:0000955	sst GABAergic cortical interneuron	63284	21100	0.3334	0.3298	0.3371	1.831	4	MATCHED	0.2523	1.321
+mouse_brain_all_WMG	mouse	UBERON:0000955	vip GABAergic cortical interneuron	55568	12579	0.2264	0.2229	0.2299	1.822	4	MATCHED	0.2627	0.862
+mouse_brain_all_WMG	mouse	UBERON:0000955	lamp5 GABAergic cortical interneuron	52821	14340	0.2715	0.2677	0.2753	1.802	4	MATCHED	0.2822	0.962
+mouse_brain_all_WMG	mouse	UBERON:0000955	epithelial cell	52484	8538	0.1627	0.1595	0.1659	2.204	4	MATCHED	0.4451	0.365
+mouse_brain_all_WMG	mouse	UBERON:0000955	CL:4023012|L5/6 near-projecting glutamatergic neuron	48336	13266	0.2745	0.2705	0.2784	1.807	4	MATCHED	0.2301	1.193
+mouse_brain_all_WMG	mouse	UBERON:0000955	pvalb GABAergic cortical interneuron	47108	25018	0.5311	0.5266	0.5356	1.957	4	MATCHED	0.2409	2.204
+mouse_brain_all_WMG	mouse	UBERON:0000955	endothelial cell	42813	7331	0.1712	0.1677	0.1748	2.204	4	MATCHED	0.4489	0.381
+mouse_brain_all_WMG	mouse	UBERON:0000955	CL:4023009|L5 extratelencephalic projecting glutamatergic cortical neuron	40816	11385	0.2789	0.2746	0.2833	1.731	4	MATCHED	0.1418	1.967
+mouse_brain_all_WMG	mouse	UBERON:0000955	L5/6 near-projecting glutamatergic neuron of the primary motor cortex	38609	9169	0.2375	0.2333	0.2418	1.768	4	MATCHED	0.2739	0.867
+mouse_brain_all_WMG	mouse	UBERON:0000955	L6b glutamatergic cortical neuron	37962	3524	0.0928	0.0900	0.0958	1.709	4	MATCHED	0.2524	0.368
+mouse_brain_all_WMG	mouse	UBERON:0000955	efferent neuron	34695	14804	0.4267	0.4215	0.4319	1.891	4	MATCHED	0.0661	6.451
+mouse_brain_all_WMG	mouse	UBERON:0000955	Purkinje cell	34660	14791	0.4267	0.4215	0.4320	1.891	4	MATCHED	0.0658	6.486
+mouse_brain_all_WMG	mouse	UBERON:0000955	L5 intratelencephalic projecting glutamatergic neuron	32230	11453	0.3554	0.3501	0.3606	1.734	4	MATCHED	0.0305	11.633
+mouse_brain_all_WMG	mouse	UBERON:0000955	glioblast	32206	846	0.0263	0.0246	0.0281	1.845	4	MATCHED	0.5970	0.044
+mouse_brain_all_WMG	mouse	UBERON:0000955	connective tissue cell	22643	9538	0.4212	0.4148	0.4277	2.446	4	MATCHED	0.3398	1.240
+mouse_brain_all_WMG	mouse	UBERON:0000955	neuroblast (sensu Vertebrata)	20492	6972	0.3402	0.3338	0.3467	2.483	4	MATCHED	0.1991	1.709
+mouse_brain_all_WMG	mouse	UBERON:0000955	Bergmann glial cell	17697	9578	0.5412	0.5339	0.5486	2.215	4	MATCHED	0.0401	13.509
+mouse_brain_all_WMG	mouse	UBERON:0000955	astrocyte of the cerebellum	16679	10181	0.6104	0.6030	0.6178	2.343	4	MATCHED	0.0910	6.709
+mouse_brain_all_WMG	mouse	UBERON:0000955	sncg GABAergic cortical interneuron	16629	2562	0.1541	0.1487	0.1596	1.725	4	MATCHED	0.2821	0.546
+mouse_brain_all_WMG	mouse	UBERON:0000955	neural progenitor cell	16277	138	0.0085	0.0072	0.0100	1.542	4	MATCHED	0.7352	0.012
+mouse_brain_all_WMG	mouse	UBERON:0000955	fibroblast	15112	6360	0.4209	0.4130	0.4287	2.446	4	MATCHED	0.3683	1.143
+mouse_brain_all_WMG	mouse	UBERON:0000955	L2/3 intratelencephalic projecting glutamatergic neuron of the primary motor cortex	13955	1743	0.1249	0.1195	0.1305	1.648	4	MATCHED	0.2181	0.573
+mouse_brain_all_WMG	mouse	UBERON:0000955	blood vessel endothelial cell|endothelial cell of vascular tree|squamous epithelial cell	10772	2119	0.1967	0.1893	0.2043	2.208	4	MATCHED	0.5425	0.363
+mouse_brain_all_WMG	mouse	UBERON:0000955	medium spiny neuron	9950	2364	0.2376	0.2293	0.2461	1.785	4	MATCHED	0.0103	23.063
+mouse_brain_all_WMG	mouse	UBERON:0000955	tanycyte	9737	881	0.0905	0.0849	0.0963	2.050	4	MATCHED	0.2875	0.315
+mouse_brain_all_WMG	mouse	UBERON:0000955	columnar/cuboidal epithelial cell	9671	1207	0.1248	0.1184	0.1315	2.200	4	MATCHED	0.4287	0.291
+mouse_brain_all_WMG	mouse	UBERON:0000955	perivascular cell	9479	2077	0.2191	0.2109	0.2276	2.315	4	MATCHED	0.4026	0.544
+mouse_brain_all_WMG	mouse	UBERON:0000955	mural cell	8649	1715	0.1983	0.1900	0.2068	2.300	4	MATCHED	0.4125	0.481
+mouse_brain_all_WMG	mouse	UBERON:0000955	CL:4023054|vascular leptomeningeal cell	8443	2954	0.3499	0.3398	0.3601	2.371	4	MATCHED	0.4754	0.736
+mouse_brain_all_WMG	mouse	UBERON:0000955	ciliated cell|ciliated epithelial cell|ependymal cell	7282	1135	0.1559	0.1477	0.1644	2.241	4	MATCHED	0.3557	0.438
+mouse_brain_all_WMG	mouse	UBERON:0000955	cerebellar granule cell precursor	6383	1982	0.3105	0.2993	0.3220	2.584	4	MATCHED	0.1278	2.430
+mouse_brain_all_WMG	mouse	UBERON:0000955	endothelial stalk cell	6121	2094	0.3421	0.3303	0.3541	2.217	4	MATCHED	0.3715	0.921
+mouse_brain_all_WMG	mouse	UBERON:0000955	lymphocyte	5139	89	0.0174	0.0141	0.0213	2.159	4	MATCHED	0.7450	0.023
+mouse_brain_all_WMG	mouse	UBERON:0000955	contractile cell	4922	1610	0.3271	0.3141	0.3403	2.330	4	MATCHED	0.3123	1.047
+mouse_brain_all_WMG	mouse	UBERON:0000955	pericyte|supporting cell	4873	1605	0.3294	0.3163	0.3427	2.331	4	MATCHED	0.3118	1.056
+mouse_brain_all_WMG	mouse	UBERON:0000955	cerebellar Golgi cell	3982	2569	0.6452	0.6302	0.6599	1.974	4	MATCHED	0.0102	63.432
+mouse_brain_all_WMG	mouse	UBERON:0000955	T cell	3237	75	0.0233	0.0185	0.0289	2.263	4	MATCHED	0.7594	0.031
+mouse_brain_all_WMG	mouse	UBERON:0000955	mature alpha-beta T cell	3063	17	0.0056	0.0035	0.0089	1.641	4	MATCHED	0.7906	0.007
+mouse_brain_all_WMG	mouse	UBERON:0000955	alpha-beta T cell|mature T cell	3046	17	0.0056	0.0035	0.0089	1.641	4	MATCHED	0.7906	0.007
+mouse_brain_all_WMG	mouse	UBERON:0000955	stromal cell	2658	1573	0.5918	0.5730	0.6103	2.566	4	MATCHED	0.2393	2.473
+mouse_brain_all_WMG	mouse	UBERON:0000955	CL:0000327|leptomeningeal cell	2404	1571	0.6535	0.6342	0.6723	2.567	4	MATCHED	0.1976	3.307
+mouse_brain_all_WMG	mouse	UBERON:0000955	hypendymal cell	2389	72	0.0301	0.0240	0.0378	1.557	4	MATCHED	0.6509	0.046
+mouse_brain_all_WMG	mouse	UBERON:0000955	sst chodl GABAergic cortical interneuron	2226	217	0.0975	0.0858	0.1105	1.630	4	MATCHED	0.3798	0.257
+mouse_brain_all_WMG	mouse	UBERON:0000955	blood cell	2142	1	0.0005	0.0001	0.0026	1.692	4	MATCHED	0.3473	0.002
+mouse_brain_all_WMG	mouse	UBERON:0000955	erythroid lineage cell	1967	23	0.0117	0.0078	0.0175	2.127	4	MATCHED	0.3378	0.035
+mouse_brain_all_WMG	mouse	UBERON:0000955	erythrocyte	1904	1	0.0005	0.0001	0.0030	1.692	4	MATCHED	0.3398	0.002
+mouse_brain_all_WMG	mouse	UBERON:0000955	CD8-positive, alpha-beta T cell	1884	11	0.0058	0.0033	0.0104	1.696	4	MATCHED	0.7848	0.007
+mouse_brain_all_WMG	mouse	UBERON:0000955	unipolar brush cell	1191	146	0.1226	0.1052	0.1424	2.421	4	MATCHED	0.1163	1.054
+mouse_brain_all_WMG	mouse	UBERON:0000955	CD4-positive, alpha-beta T cell	1162	6	0.0052	0.0024	0.0112	1.542	4	MATCHED	0.7887	0.007
+mouse_brain_all_WMG	mouse	UBERON:0000955	lymphocyte of B lineage	1091	11	0.0102	0.0056	0.0180	1.633	4	MATCHED	0.6856	0.015
+mouse_brain_all_WMG	mouse	UBERON:0000955	B cell	1076	11	0.0102	0.0057	0.0182	1.633	4	MATCHED	0.6840	0.015
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	cell	384906	32730	0.0850	0.0842	0.0859	1.872	1	UNMATCHED	0.0678	1.254
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	neural cell	345166	29993	0.0869	0.0860	0.0878	1.867	1	UNMATCHED	0.0617	1.408
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	neuron	219356	21368	0.0974	0.0962	0.0987	1.822	1	UNMATCHED	0.0602	1.619
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	CL:0000095|glial cell	125029	8560	0.0685	0.0671	0.0699	1.975	1	UNMATCHED	0.0646	1.060
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	macroglial cell	110726	7979	0.0721	0.0706	0.0736	1.973	1	UNMATCHED	0.0704	1.023
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	astrocyte	61922	5215	0.0842	0.0821	0.0864	1.993	1	UNMATCHED	0.0985	0.855
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	oligodendrocyte	48804	2764	0.0566	0.0546	0.0587	1.935	1	UNMATCHED	0.0348	1.628
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	CL:0011026|CL:0011115|oligodendrocyte precursor cell	19865	1768	0.0890	0.0851	0.0930	1.922	1	UNMATCHED	0.0272	3.268
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	epithelial cell	14738	766	0.0520	0.0485	0.0557	1.916	1	UNMATCHED	0.2749	0.189
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	myeloid cell	14344	581	0.0406	0.0374	0.0439	2.008	1	UNMATCHED	0.0196	2.074
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	CL:0000113|CL:0000145|CL:0000234|CL:0000235|CL:0000738|CL:0000766|CL:0000842|CL:0000864|CL:0000878|CL:0000988|microglial cell	14303	581	0.0406	0.0375	0.0440	2.008	1	UNMATCHED	0.0194	2.090
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	endothelial cell	10261	503	0.0490	0.0450	0.0534	1.924	1	UNMATCHED	0.3878	0.126
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	tanycyte	9737	881	0.0905	0.0849	0.0963	2.050	1	UNMATCHED	0.0544	1.662
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	columnar/cuboidal epithelial cell	4477	263	0.0587	0.0522	0.0660	1.901	1	UNMATCHED	0.0163	3.603
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	CL:0000064|CL:0000067|ependymal cell	4425	262	0.0592	0.0526	0.0666	1.901	1	UNMATCHED	0.0158	3.743
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	CL:4033054|mural cell	3776	110	0.0291	0.0242	0.0350	1.844	1	UNMATCHED	0.0434	0.671
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	CL:0002320|fibroblast	1372	94	0.0685	0.0563	0.0831	2.455	1	UNMATCHED	0.0248	2.765
+mouse_hypothalamus_HypoMap_Steuernagel2022	mouse	UBERON:0000955	pituitary gland cell	729	64	0.0878	0.0693	0.1106	2.162	1	UNMATCHED	0.0370	2.370
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	cell	324244	115302	0.3556	0.3540	0.3573	2.197	5	MATCHED	0.3329	1.068
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	neural cell	322612	114849	0.3560	0.3543	0.3577	2.198	5	MATCHED	0.3320	1.072
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	neuron	306288	110523	0.3608	0.3591	0.3625	2.209	5	MATCHED	0.3271	1.103
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	interneuron	188331	75718	0.4020	0.3998	0.4043	2.198	5	MATCHED	0.3063	1.313
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	secretory cell	184183	74812	0.4062	0.4039	0.4084	2.200	5	MATCHED	0.3073	1.322
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:0000103|CL:0000679|retinal bipolar neuron	144985	67059	0.4625	0.4600	0.4651	2.222	5	MATCHED	0.2625	1.762
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	cone retinal bipolar cell	102810	48458	0.4713	0.4683	0.4744	2.231	5	MATCHED	0.2722	1.732
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	retinal ganglion cell	81442	13798	0.1694	0.1669	0.1720	1.709	5	MATCHED	0.5431	0.312
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	amacrine cell	43146	8623	0.1999	0.1961	0.2037	2.019	5	MATCHED	0.3277	0.610
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:0000749|rod bipolar cell	42029	18545	0.4412	0.4365	0.4460	2.199	5	MATCHED	0.2390	1.847
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 5 cone bipolar cell (sensu Mus)	39676	16052	0.4046	0.3998	0.4094	2.164	5	MATCHED	0.2537	1.595
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:0000006|CL:0000101|CL:0000210|CL:0000526|eye photoreceptor cell	36515	21007	0.5753	0.5702	0.5804	2.575	5	MATCHED	0.2141	2.687
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	retinal rod cell	31790	18575	0.5843	0.5789	0.5897	2.625	5	MATCHED	0.2200	2.656
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:0000498|CL:0000617|CL:0011005|GABAergic amacrine cell	29460	5183	0.1759	0.1716	0.1803	1.894	5	MATCHED	0.3737	0.471
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 6 cone bipolar cell (sensu Mus)	19915	13675	0.6867	0.6802	0.6931	2.422	5	MATCHED	0.3070	2.237
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 5a cone bipolar cell	18504	8786	0.4748	0.4676	0.4820	2.207	5	MATCHED	0.2333	2.035
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:0000095|glial cell	15964	4317	0.2704	0.2636	0.2774	1.917	5	MATCHED	0.2352	1.150
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 7 cone bipolar cell (sensu Mus)	15630	7083	0.4532	0.4454	0.4610	2.118	5	MATCHED	0.2675	1.694
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 3b cone bipolar cell	11181	3986	0.3565	0.3477	0.3654	2.110	5	MATCHED	0.2186	1.631
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:1001509|glycinergic amacrine cell	9738	2570	0.2639	0.2553	0.2728	2.259	5	MATCHED	0.3167	0.833
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 5b cone bipolar cell	9396	3123	0.3324	0.3229	0.3420	2.060	5	MATCHED	0.2871	1.158
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 3a cone bipolar cell	7931	4669	0.5887	0.5778	0.5995	2.220	5	MATCHED	0.2933	2.007
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:0000681|Mueller cell	7924	2429	0.3065	0.2965	0.3168	1.959	5	MATCHED	0.1607	1.908
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:0000113|CL:0000145|CL:0000234|CL:0000235|CL:0000738|CL:0000763|CL:0000766|CL:0000842|CL:0000864|CL:0000878|CL:0000988|microglial cell	6081	1312	0.2158	0.2056	0.2263	1.881	5	MATCHED	0.3537	0.610
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	retinal cone cell	4725	2432	0.5147	0.5005	0.5289	2.192	5	MATCHED	0.2317	2.221
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 8 cone bipolar cell (sensu Mus)	2798	1376	0.4918	0.4733	0.5103	2.181	5	MATCHED	0.2184	2.252
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 9 cone bipolar cell (sensu Mus)	2742	1327	0.4840	0.4653	0.5027	2.144	5	MATCHED	0.2783	1.739
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:0000126|astrocyte	1959	576	0.2940	0.2743	0.3146	1.819	5	MATCHED	0.2256	1.303
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 1 cone bipolar cell (sensu Mus)	1785	123	0.0689	0.0581	0.0816	2.252	5	MATCHED	0.2964	0.233
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	epithelial cell	1591	376	0.2363	0.2161	0.2578	1.863	5	MATCHED	0.3155	0.749
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	endothelial cell	1231	367	0.2981	0.2732	0.3243	1.856	5	MATCHED	0.3469	0.859
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 2 cone bipolar cell (sensu Mus)	676	109	0.1612	0.1354	0.1909	2.078	5	MATCHED	0.3343	0.482
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	type 4 cone bipolar cell (sensu Mus)	476	58	0.1218	0.0955	0.1543	1.978	5	MATCHED	0.3025	0.403
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	CL:0000183|CL:0000630|CL:0002320|CL:0008034|CL:4033054|pericyte	401	86	0.2145	0.1771	0.2572	2.143	5	MATCHED	0.3940	0.544
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	retinal pigment epithelial cell	360	9	0.0250	0.0132	0.0468	2.145	5	MATCHED	0.3167	0.079
+mouse_retina_MRCA_Li2024	mouse	UBERON:0000970	retina horizontal cell	200	36	0.1800	0.1329	0.2391	1.715	5	MATCHED	0.5350	0.336

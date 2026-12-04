@@ -1,0 +1,512 @@
+{
+ "fetal_medulla_only": {
+  "datasets_ok": 1,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 123161,
+  "n_donor_ids": 12,
+  "stages": {
+   "10th week post-fertilization stage": 1,
+   "14th week post-fertilization stage": 1,
+   "9th week post-fertilization stage": 1,
+   "Carnegie stage 18": 1,
+   "Carnegie stage 20": 1
+  },
+  "assays": {
+   "10x 3' v2": 1,
+   "10x 3' v3": 1
+  },
+  "suspension": {
+   "cell": 1
+  },
+  "collection": "Comprehensive cell atlas of the first-trimester developing human brain",
+  "collection_ref": [
+   "10.1126/science.adf1226",
+   "Science",
+   2023,
+   "Braun"
+  ],
+  "titles": [
+   "Medulla"
+  ]
+ },
+ "human_hbca_brainstem_only": {
+  "datasets_ok": 9,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 265500,
+  "n_donor_ids": 3,
+  "stages": {
+   "42-year-old stage": 9,
+   "50-year-old stage": 9,
+   "29-year-old stage": 8
+  },
+  "assays": {
+   "10x 3' v3": 9
+  },
+  "suspension": {
+   "nucleus": 9
+  },
+  "collection": "Human Brain Cell Atlas v1.0",
+  "collection_ref": [
+   "10.1126/science.add7046",
+   "Science",
+   2023,
+   "Siletti"
+  ],
+  "titles": [
+   "Dissection: Myelencephalon (medulla oblongata) (Mo) - afferent nuclei of cranial nerves in medulla oblongata - MoAN",
+   "Dissection: Myelencephalon (medulla oblongata) (Mo) - medullary reticular formation (MoRF) & efferent nuclei of cranial nerves in the medulla oblongata (MoEN) - MoRF-MoEN",
+   "Dissection: Myelencephalon (medulla oblongata) (Mo) - precerebellar nuclei (PrCbN) - inferior olive - IO",
+   "Dissection: Myelencephalon (medulla oblongata) (Mo) - sensory relay nuclei in medulla oblongata - MoSR",
+   "Dissection: Pons (Pn) - Pontine Nucleus - PN"
+  ]
+ },
+ "human_hbca_hypothalamus_only": {
+  "datasets_ok": 3,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 55508,
+  "n_donor_ids": 2,
+  "stages": {
+   "42-year-old stage": 3,
+   "29-year-old stage": 2
+  },
+  "assays": {
+   "10x 3' v3": 3
+  },
+  "suspension": {
+   "nucleus": 3
+  },
+  "collection": "Human Brain Cell Atlas v1.0",
+  "collection_ref": [
+   "10.1126/science.add7046",
+   "Science",
+   2023,
+   "Siletti"
+  ],
+  "titles": [
+   "Dissection: Hypothalamus (HTH) - mammillary region of HTH (HTHma) - tuberal region of HTH - HTHtub",
+   "Dissection: Hypothalamus (HTH) - preoptic region of HTH - HTHpo (medial preoptic nucleus, MPN) - supraoptic region of HTH - HTHso (paraventricular nucleus, PV)",
+   "Dissection: Hypothalamus (HTH) - supraoptic region of HTH - HTHso (anterior hypothalamic nucleus, AHN) - tuberal region of HTH - HTHtub (ventromedial and dorsomedial hypothalamic nucleic nuclei, VMH, DMH)"
+  ]
+ },
+ "human_hypomap": {
+  "datasets_ok": 1,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 433369,
+  "n_donor_ids": 11,
+  "stages": {
+   "29-year-old stage": 1,
+   "42-year-old stage": 1,
+   "50-year-old stage": 1,
+   "59-year-old stage": 1,
+   "63-year-old stage": 1,
+   "67-year-old stage": 1,
+   "83-year-old stage": 1,
+   "88-year-old stage": 1,
+   "91-year-old stage": 1,
+   "92-year-old stage": 1,
+   "94-year-old stage": 1
+  },
+  "assays": {
+   "10x 3' v3": 1
+  },
+  "suspension": {
+   "nucleus": 1
+  },
+  "collection": "HYPOMAP: A comprehensive spatio-cellularmap of the human hypothalamus",
+  "collection_ref": [
+   "10.1038/s41586-024-08504-8",
+   "Nature",
+   2025,
+   "Tadross"
+  ],
+  "titles": [
+   "Human HYPOMAP single-nucleus data"
+  ]
+ },
+ "human_optic_nerve": {
+  "datasets_ok": 5,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 1665239,
+  "n_donor_ids": 83,
+  "stages": {
+   "10-year-old stage": 5,
+   "11-year-old stage": 5,
+   "15-year-old stage": 5,
+   "16-year-old stage": 5,
+   "17-year-old stage": 5,
+   "18-year-old stage": 5,
+   "21-year-old stage": 5,
+   "25-year-old stage": 4,
+   "27-year-old stage": 5,
+   "3-year-old stage": 5,
+   "30-year-old stage": 5,
+   "32-year-old stage": 5,
+   "33-year-old stage": 5,
+   "34-year-old stage": 5,
+   "37-year-old stage": 5,
+   "42-year-old stage": 5,
+   "43-year-old stage": 5,
+   "45-year-old stage": 5,
+   "46-year-old stage": 5,
+   "47-year-old stage": 5,
+   "50-year-old stage": 5,
+   "52-year-old stage": 5,
+   "53-year-old stage": 5,
+   "54-year-old stage": 5,
+   "56-year-old stage": 5,
+   "58-year-old stage": 5,
+   "60-year-old stage": 5,
+   "61-year-old stage": 5,
+   "62-year-old stage": 5,
+   "63-year-old stage": 5,
+   "64-year-old stage": 5,
+   "65-year-old stage": 5,
+   "67-year-old stage": 5,
+   "68-year-old stage": 5,
+   "69-year-old stage": 5,
+   "70-year-old stage": 5,
+   "71-year-old stage": 5,
+   "72-year-old stage": 5,
+   "74-year-old stage": 5,
+   "75-year-old stage": 5,
+   "76-year-old stage": 5,
+   "77-year-old stage": 5,
+   "81-year-old stage": 5,
+   "82-year-old stage": 5,
+   "85-year-old stage": 5,
+   "90 year-old and over stage": 5,
+   "newborn stage (0-28 days)": 4
+  },
+  "assays": {
+   "10x 3' v3": 5
+  },
+  "suspension": {
+   "nucleus": 5
+  },
+  "collection": "Single cell atlas of the human optic nerve",
+  "collection_ref": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "titles": [
+   "snRNA-seq of human optic nerve and optic nerve head - all cells",
+   "snRNA-seq of human optic nerve and optic nerve head - astrocytes",
+   "snRNA-seq of human optic nerve and optic nerve head - endothelial cells",
+   "snRNA-seq of human optic nerve and optic nerve head - fibroblasts",
+   "snRNA-seq of human optic nerve and optic nerve head - oligodendrocytes"
+  ]
+ },
+ "human_retina_atlas": {
+  "datasets_ok": 17,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 7547960,
+  "n_donor_ids": 189,
+  "stages": {
+   "10-year-old stage": 13,
+   "11-year-old stage": 14,
+   "16-year-old stage": 13,
+   "21-year-old stage": 14,
+   "25-year-old stage": 13,
+   "27-year-old stage": 14,
+   "30-year-old stage": 14,
+   "32-year-old stage": 14,
+   "34-year-old stage": 14,
+   "43-year-old stage": 15,
+   "46-year-old stage": 13,
+   "47-year-old stage": 14,
+   "50-year-old stage": 13,
+   "53-year-old stage": 15,
+   "58-year-old stage": 13,
+   "60-year-old stage": 16,
+   "62-year-old stage": 14,
+   "63-year-old stage": 15,
+   "64-year-old stage": 17,
+   "65-year-old stage": 16,
+   "68-year-old stage": 16,
+   "69-year-old stage": 16,
+   "71-year-old stage": 16,
+   "72-year-old stage": 14,
+   "77-year-old stage": 14,
+   "81-year-old stage": 15,
+   "82-year-old stage": 16,
+   "86-year-old stage": 17,
+   "90 year-old and over stage": 15,
+   "newborn stage (0-28 days)": 9,
+   "17-year-old stage": 12,
+   "1-month-old stage": 1,
+   "10th week post-fertilization stage": 1,
+   "11th week post-fertilization stage": 1,
+   "12th week post-fertilization stage": 1,
+   "13th week post-fertilization stage": 1,
+   "15th week post-fertilization stage": 1,
+   "16th week post-fertilization stage": 1,
+   "17th week post-fertilization stage": 1,
+   "19th week post-fertilization stage": 1,
+   "21st week post-fertilization stage": 1,
+   "22nd week post-fertilization stage": 1,
+   "24th week post-fertilization stage": 1,
+   "27th week post-fertilization stage": 1,
+   "39-year-old stage": 1,
+   "40-year-old stage": 1,
+   "41-year-old stage": 6,
+   "52-year-old stage": 7,
+   "54-year-old stage": 3,
+   "6-month-old stage": 1,
+   "61-year-old stage": 1,
+   "75-year-old stage": 7,
+   "76-year-old stage": 7,
+   "78-year-old stage": 9,
+   "79-year-old stage": 1,
+   "80-year-old stage": 8,
+   "83-year-old stage": 7,
+   "84-year-old stage": 7,
+   "88-year-old stage": 7,
+   "89-year-old stage": 3,
+   "60-79 year-old stage": 6,
+   "66-year-old stage": 6,
+   "67-year-old stage": 6,
+   "73-year-old stage": 6,
+   "74-year-old stage": 8,
+   "85-year-old stage": 6,
+   "eighth decade stage": 6,
+   "late adult stage": 6,
+   "prime adult stage": 6,
+   "15-year-old stage": 5,
+   "18-year-old stage": 5,
+   "24-year-old stage": 4,
+   "3-year-old stage": 5,
+   "70-year-old stage": 5,
+   "80 year-old and over stage": 5,
+   "42-year-old stage": 2,
+   "adult stage": 2
+  },
+  "assays": {
+   "10x 3' v3": 17,
+   "10x 5' v2": 9,
+   "10x 3' v2": 3
+  },
+  "suspension": {
+   "nucleus": 14,
+   "cell": 3
+  },
+  "collection": "Single cell atlas of the human retina",
+  "collection_ref": [
+   "10.1038/s41588-025-02454-1",
+   "Nat Genet",
+   2026,
+   "Li"
+  ],
+  "titles": [
+   "scRNA-seq of human of the human retinal pigment epithelium and the choroid",
+   "scRNA-seq of human retina - all cells",
+   "scRNA-seq of human retina - bipolar cell subclass",
+   "snRNA-seq of human of the human retinal pigment epithelium and the choroid - Immune cells",
+   "snRNA-seq of human of the human retinal pigment epithelium and the choroid - Melanocytes"
+  ]
+ },
+ "human_retina_exact": {
+  "datasets_ok": 8,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 5517112,
+  "n_donor_ids": 124,
+  "stages": {
+   "21-year-old stage": 6,
+   "27-year-old stage": 6,
+   "30-year-old stage": 6,
+   "32-year-old stage": 6,
+   "34-year-old stage": 6,
+   "43-year-old stage": 6,
+   "47-year-old stage": 6,
+   "52-year-old stage": 6,
+   "60-79 year-old stage": 6,
+   "60-year-old stage": 8,
+   "62-year-old stage": 6,
+   "63-year-old stage": 6,
+   "64-year-old stage": 8,
+   "65-year-old stage": 8,
+   "66-year-old stage": 6,
+   "67-year-old stage": 6,
+   "68-year-old stage": 8,
+   "69-year-old stage": 8,
+   "71-year-old stage": 8,
+   "72-year-old stage": 6,
+   "73-year-old stage": 6,
+   "74-year-old stage": 8,
+   "75-year-old stage": 6,
+   "76-year-old stage": 6,
+   "77-year-old stage": 6,
+   "78-year-old stage": 8,
+   "81-year-old stage": 6,
+   "83-year-old stage": 6,
+   "84-year-old stage": 6,
+   "85-year-old stage": 6,
+   "86-year-old stage": 8,
+   "88-year-old stage": 6,
+   "90 year-old and over stage": 6,
+   "eighth decade stage": 6,
+   "late adult stage": 6,
+   "prime adult stage": 6,
+   "10-year-old stage": 5,
+   "11-year-old stage": 5,
+   "15-year-old stage": 5,
+   "16-year-old stage": 5,
+   "17-year-old stage": 5,
+   "18-year-old stage": 5,
+   "24-year-old stage": 4,
+   "25-year-old stage": 5,
+   "3-year-old stage": 5,
+   "41-year-old stage": 5,
+   "46-year-old stage": 5,
+   "50-year-old stage": 5,
+   "53-year-old stage": 7,
+   "58-year-old stage": 5,
+   "70-year-old stage": 5,
+   "80 year-old and over stage": 5,
+   "80-year-old stage": 7,
+   "82-year-old stage": 7,
+   "42-year-old stage": 2,
+   "54-year-old stage": 2,
+   "89-year-old stage": 2,
+   "adult stage": 2
+  },
+  "assays": {
+   "10x 3' v3": 8,
+   "10x 3' v2": 2
+  },
+  "suspension": {
+   "nucleus": 6,
+   "cell": 2
+  },
+  "collection": "Single cell atlas of the human retina",
+  "collection_ref": [
+   "10.1038/s41588-025-02454-1",
+   "Nat Genet",
+   2026,
+   "Li"
+  ],
+  "titles": [
+   "scRNA-seq of human retina - all cells",
+   "scRNA-seq of human retina - bipolar cell subclass",
+   "snRNA-seq of human retina - all cells",
+   "snRNA-seq of human retina - amacrine cell subset",
+   "snRNA-seq of human retina - bipolar cell subset"
+  ]
+ },
+ "mouse_hypomap": {
+  "datasets_ok": 1,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 384925,
+  "n_donor_ids": 18,
+  "stages": {
+   "1-week-old stage": 1,
+   "2-month-old stage": 1,
+   "2-week-old stage": 1,
+   "23-day-old stage": 1,
+   "26-day-old stage": 1,
+   "4-week-old stage": 1,
+   "6-week-old stage": 1,
+   "8-week-old stage": 1,
+   "9-week-old stage": 1,
+   "juvenile stage": 1
+  },
+  "assays": {
+   "10x 3' v1": 1,
+   "10x 3' v2": 1,
+   "10x 3' v3": 1,
+   "Drop-seq": 1
+  },
+  "suspension": {
+   "nucleus": 1
+  },
+  "collection": "HypoMap \u2013 a unified single cell gene expression atlas of the murine hypothalamus",
+  "collection_ref": [
+   "10.1038/s42255-022-00657-y",
+   "Nat Metab",
+   2022,
+   "Steuernagel"
+  ],
+  "titles": [
+   "HypoMap \u2013 a unified single cell gene expression atlas of the murine hypothalamus"
+  ]
+ },
+ "mouse_retina_unified": {
+  "datasets_ok": 4,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 600178,
+  "n_donor_ids": 61,
+  "stages": {
+   "11-week-old stage": 4,
+   "12-week-old stage": 4,
+   "2-week-old stage": 4,
+   "25-week-old stage": 4,
+   "4-month-old stage": 4,
+   "5-week-old stage": 4,
+   "7-week-old stage": 4,
+   "8-week-old stage": 4,
+   "9-week-old stage": 4,
+   "postnatal stage": 2,
+   "prime adult stage": 1
+  },
+  "assays": {
+   "10x 3' v2": 4,
+   "10x 3' v3": 4,
+   "Drop-seq": 2
+  },
+  "suspension": {
+   "cell": 4
+  },
+  "collection": "Unified comprehensive single-cell atlas of the mouse retina",
+  "collection_ref": [
+   "10.1016/j.isci.2024.109916",
+   "iScience",
+   2024,
+   "Li"
+  ],
+  "titles": [
+   "MRCA: scRNA-seq of the mouse retina - RGC subclass",
+   "MRCA: scRNA-seq of the mouse retina - all cells",
+   "MRCA: scRNA-seq of the mouse retina - amacrine cell subclass",
+   "MRCA: scRNA-seq of the mouse retina - bipolar cell subclass"
+  ]
+ },
+ "mouse_zeisel_census": {
+  "datasets_ok": 1,
+  "datasets_fail": 0,
+  "cells_total_in_datasets": 159976,
+  "n_donor_ids": 36,
+  "stages": {
+   "2-week-old stage": 1,
+   "21-day-old stage": 1,
+   "22-day-old stage": 1,
+   "23-day-old stage": 1,
+   "24-day-old stage": 1,
+   "25-day-old stage": 1,
+   "26-day-old stage": 1,
+   "27-day-old stage": 1,
+   "4-week-old stage": 1,
+   "6-week-old stage": 1,
+   "8-week-old stage": 1,
+   "immature stage": 1,
+   "juvenile stage": 1
+  },
+  "assays": {
+   "10x 3' v1": 1,
+   "10x 3' v2": 1
+  },
+  "suspension": {
+   "cell": 1
+  },
+  "collection": "A detailed census of cell types in the mouse nervous system",
+  "collection_ref": [
+   "10.1016/j.cell.2018.06.021",
+   "Cell",
+   2018,
+   "Zeisel"
+  ],
+  "titles": [
+   "AdolescentMouseBrain"
+  ]
+ }
+}
