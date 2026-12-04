@@ -1,0 +1,78 @@
+=== ADV-417: nine contrasts, held three vs independent pool (secondary), M missense/missense vs N null/null ===
+
+C1 thin CC: held three M 5/11 (45% [17,77]) vs N 14/15 (93% [68,100]), diff -0.48, Fisher p 0.021
+   independent (secondary pool) M 3/4 (75% [19,99]) vs N 13/15 (87% [60,98])
+   verdict, secondary pool: diff -0.12 [-0.58,+0.20], Fisher p 0.530 | REPLICATED, direction only (interval includes 0)
+   verdict, primary pool: NOT ESTIMABLE (M class has 0 patients in reports with >= 3 own patients)
+   pooled all (held three + independent secondary): M 8/15 (53% [27,79]) vs N 27/30 (90% [73,98]), diff -0.37, crude Fisher p 0.009
+
+C2 drug-resistant: held three M 6/7 (86% [42,100]) vs N 11/11 (100% [72,100]), diff -0.14, Fisher p 0.389
+   independent (secondary pool) M 4/5 (80% [28,99]) vs N 14/17 (82% [57,96])
+   verdict, secondary pool: diff -0.02 [-0.46,+0.26], Fisher p 1.000 | REPLICATED, direction only (interval includes 0)
+   verdict, primary pool: NOT ESTIMABLE (M class has 0 patients in reports with >= 3 own patients)
+   pooled all (held three + independent secondary): M 10/12 (83% [52,98]) vs N 25/28 (89% [72,98]), diff -0.06, crude Fisher p 0.627
+
+C3 profound delay: held three M 4/7 (57% [18,90]) vs N 9/11 (82% [48,98]), diff -0.25, Fisher p 0.326
+   independent (secondary pool) M 2/2 (100% [16,100]) vs N 9/9 (100% [66,100])
+   verdict, secondary pool: NOT ESTIMABLE (M or N assessed < 3)
+   verdict, primary pool: NOT ESTIMABLE (M class has 0 patients in reports with >= 3 own patients)
+   pooled all (held three + independent secondary): M 6/9 (67% [30,93]) vs N 18/20 (90% [68,99]), diff -0.23, crude Fisher p 0.287
+
+C4 not ambulant: held three M 10/11 (91% [59,100]) vs N 16/16 (100% [79,100]), diff -0.09, Fisher p 0.407
+   independent (secondary pool) M 2/3 (67% [9,99]) vs N 4/4 (100% [40,100])
+   verdict, secondary pool: diff -0.33 [-0.79,+0.23], Fisher p 0.429 | NO DIRECTION to replicate (held |diff|<0.10)
+   verdict, primary pool: NOT ESTIMABLE (M class has 0 patients in reports with >= 3 own patients)
+   pooled all (held three + independent secondary): M 12/14 (86% [57,98]) vs N 20/20 (100% [83,100]), diff -0.14, crude Fisher p 0.162
+
+C5 hypotonia: held three M 7/7 (100% [59,100]) vs N 9/11 (82% [48,98]), diff +0.18, Fisher p 0.497
+   independent (secondary pool) M 1/2 (50% [1,99]) vs N 15/16 (94% [70,100])
+   verdict, secondary pool: NOT ESTIMABLE (M or N assessed < 3)
+   verdict, primary pool: NOT ESTIMABLE (M class has 0 patients in reports with >= 3 own patients)
+   pooled all (held three + independent secondary): M 8/9 (89% [52,100]) vs N 24/27 (89% [71,98]), diff +0.00, crude Fisher p 1.000
+
+C6 no speech: held three M 7/7 (100% [59,100]) vs N 10/11 (91% [59,100]), diff +0.09, Fisher p 1.000
+   independent (secondary pool) M 2/3 (67% [9,99]) vs N not tallied
+   verdict, secondary pool: NOT ESTIMABLE (M or N assessed < 3)
+   verdict, primary pool: NOT ESTIMABLE (M class has 0 patients in reports with >= 3 own patients)
+
+C7 eye contact: held three M 5/7 (71% [29,96]) vs N 10/11 (91% [59,100]), diff -0.19, Fisher p 0.528
+   independent (secondary pool) M 1/2 (50% [1,99]) vs N 7/7 (100% [59,100])
+   verdict, secondary pool: NOT ESTIMABLE (M or N assessed < 3)
+   verdict, primary pool: NOT ESTIMABLE (M class has 0 patients in reports with >= 3 own patients)
+   pooled all (held three + independent secondary): M 6/9 (67% [30,93]) vs N 17/18 (94% [73,100]), diff -0.28, crude Fisher p 0.093
+
+C8 feeding tube: held three M 4/7 (57% [18,90]) vs N 9/10 (90% [55,100]), diff -0.33, Fisher p 0.250
+   independent (secondary pool) M 3/3 (100% [29,100]) vs N 6/6 (100% [54,100])
+   verdict, secondary pool: diff +0.00 [-0.56,+0.39], Fisher p 1.000 | NOT REPLICATED (difference exactly zero)
+   verdict, primary pool: NOT ESTIMABLE (M class has 0 patients in reports with >= 3 own patients)
+   pooled all (held three + independent secondary): M 7/10 (70% [35,93]) vs N 15/16 (94% [70,100]), diff -0.24, crude Fisher p 0.264
+
+C9 atrophy: held three M 8/11 (73% [39,94]) vs N 11/15 (73% [45,92]), diff -0.01, Fisher p 1.000
+   independent (secondary pool) M 2/3 (67% [9,99]) vs N 13/15 (87% [60,98])
+   verdict, secondary pool: diff -0.20 [-0.67,+0.17], Fisher p 0.442 | NO DIRECTION to replicate (held |diff|<0.10)
+   verdict, primary pool: NOT ESTIMABLE (M class has 0 patients in reports with >= 3 own patients)
+   pooled all (held three + independent secondary): M 10/14 (71% [42,92]) vs N 24/30 (80% [61,92]), diff -0.09, crude Fisher p 0.701
+
+=== First pass (frozen before recount) against final, cells that changed ===
+C1 thin CC: first pass M 3/4 N 12/12; final M 3/4 N 13/15
+C2 drug-resistant: first pass M 4/4 N 12/12; final M 4/5 N 14/17
+C8 feeding tube: first pass M 3/3 N 6/6; final M 3/3 N 6/6
+C9 atrophy: first pass M 2/3 N 13/13; final M 2/3 N 13/15
+
+=== Stratified exact tests (series as strata), contrasts with per-series held rows ===
+C1 thin CC: stratified exact p, held three only 0.052; held three + independent 0.046
+   leave out OLI: stratified exact p 0.046
+   leave out PIA: stratified exact p 0.039
+   leave out ALB: stratified exact p 0.617
+   leave out INDEP: stratified exact p 0.052
+   crude pooled all: M 8/15 N 27/30, Fisher p 0.009; without ALB crude: M 8/11 N 23/26, Fisher p 0.335
+C2 drug-resistant: stratified exact p, held three only 0.222; held three + independent 0.313
+   leave out OLI: stratified exact p 1.000
+   leave out PIA: stratified exact p 0.313
+   leave out INDEP: stratified exact p 0.222
+   crude pooled all: M 10/12 N 25/28, Fisher p 0.627; without ALB crude: M 10/12 N 25/28, Fisher p 0.627
+C8 feeding tube: stratified exact p, held three only 0.524; held three + independent 0.524
+   leave out OLI: stratified exact p 0.196
+   leave out PIA: stratified exact p 1.000
+   leave out INDEP: stratified exact p 0.524
+   crude pooled all: M 7/10 N 15/16, Fisher p 0.264; without ALB crude: M 7/10 N 15/16, Fisher p 0.264
