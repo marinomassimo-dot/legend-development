@@ -1,0 +1,9 @@
+[a1_v1_2] source numbers 1094, copy numbers 1075; source labels 655, copy labels 641
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {'008': 1, '08': 1, '1.1': 1, '2656620': 1, '416': 5, '421': 2, '4280076': 1, '436': 1, '447': 5, '449': 1, '451': 2, '5': 1, '557': 1, '6230': 1, '67': 1, '7': 1, '891987': 1, '9': 2}
+  numbers added by glosses (net): {'09956387': 1, '1429': 1, '19': 1, '207': 1, '309': 1, '34': 1, '48': 1, '65541': 1, '6566': 1, '738': 1}
+  label tokens that leave (net): {'ADV-416': 5, 'ADV-421': 2, 'ADV-436': 1, 'ADV-447': 5, 'ADV-449': 1}
+  label tokens added by glosses (net): {}
+  line check: PASS (11 changed lines of 207, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
