@@ -218,3 +218,5 @@ The figure is not 3 arms of 19 slices (19 is an animal count; no sizing rule giv
 5. Reading note: the ticket labels also include ADV-403 (Section 12) and ADV-443 (this section); "ADV" is explained at the top of this section.
 6. Section 12, first bullet: the "first decision rule" is the E1 rule of the addendum (9 bursting slices); the "second and third" are the "at most 10 percent silent" legs of Section 2.3 and addendum Section 5 (reading of the programme, not a quotation).
 7. Section 3, the words low, high, similar and larger: no cut-off is adopted; the 15 points of Section 12 show only what is reachable.
+
+> **Dated pointer (SCI, 2026-12-04, ADV-462; the text above is kept).** Section 13.1, last sentence of the note after the table ("its slice animal counts 19, 33, 43 and 58 are the four rows of 13.2") reads: 19 is the animal count of 13.1 row 4 (33 slices at 1.75 slices per animal); 33, 43 and 58 are animal counts of 13.2 (57 slices at a correlation of 0.5, 74 slices at a verified share of 0.68, 100 slices at 0.45); 13.2 also derives 46 slices and 27 animals at a correlation of 0, which the sentence does not name.
