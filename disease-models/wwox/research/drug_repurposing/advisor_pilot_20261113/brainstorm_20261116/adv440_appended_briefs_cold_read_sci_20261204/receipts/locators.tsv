@@ -1,0 +1,110 @@
+id	file	line	snippet
+P01a	PUP	3	Version 1.1 (version 1 repaired after a cold read
+P01b	PUP	3	Date of this text: 2026-12-03
+P01c	PUP	3	Two files travel with this brief
+P01d	PUP	236	version 1.4
+P01e	PUP	216	version 1.2
+P01f	PUP	226	version 1.3
+P02a	PUP	123	(about 0.54 at 12, 0.74 at 16 and 0.86 at 20 per arm
+P02b	PUP	220	0.25, 0.47, 0.63, 0.74 and 0.82 at 8, 12, 16, 20 and 24 per arm
+P02c	PUP	220	The figure "0.86 at 20 per arm" above should read 0.74
+P02d	PUP	195	(power 0.74 to 0.86 at the margin of 1.0 SD)
+P02e	PUP	123	for log DI with the margin 0.64 it is 0.76 at an SD of 0.43, 0.23 at 0.64 and 0.04 at 0.85
+P02f	PUP	220	32, 18 and 9 at margins of 0.75, 1.0 and 1.5 SD
+P03a	PUP	34	**Line identity is not given here.**
+P03b	PUP	206	Two loxP sites flank exon 1
+P03c	PUP	207	Synapsin I Cre, repository stock #003966
+P03d	PUP	210	Not stated in any open source read
+P04a	PUP	47	The suggested cross gives **three** non-knockout genotypes
+P04b	PUP	31	one parent Cre-positive and floxed/wild-type, other floxed/floxed
+P04c	PUP	208	Three groups, all Cre-positive: S-KO (floxed/floxed), S-HT (floxed/+), S-WT (wild type for Wwox)
+P04d	PUP	214	the laboratory may take the cross and the control classes of Section 3 as printed here
+P04e	PUP	214	whether the unrecombined floxed class without Cre is a useful additional control
+P05a	PUP	41	Counts for the neuron-targeted line at P17 to P18 are reported in the neuron-deletion paper but are not carried into this text
+P05b	PUP	177	the programme has not read them
+P05c	PUP	212	cerebellar CC1 and NG2 positive cells at P17
+P05d	PUP	212	whether n is sections or animals is not stated
+P06a	PUP	214	The margins of Section 6 stay as written
+P06b	PUP	31	P6: 3 days before; P12: 3 days after; P17: 8 days after
+P07a	PUP	64	Suppression criterion, fixed now
+P07b	PUP	64	at most half of those in untreated knockouts of A2
+P07c	PUP	222	and cannot succeed at 50 percent
+P07d	PUP	222	0.285 events per pup-day for complete suppression and 0.62 for 75 percent suppression
+P07e	PUP	230	Because A4 is probably unusable (Section 16)
+P07f	PUP	64	at least 5 events in total (if the treated knockouts show none), 7 (one treated event), 9 (two) or 10 (three)
+P08a	PUP	7	whether the delayed maturation of oligodendrocyte-lineage cells seen in these mice is **one block present from the start, or a second, seizure-amplified block added on top of it**
+P08b	PUP	130	| A1 (P6, before) | A2 (P12, after) | A4 (P12, suppression criterion met) | Reading |
+P08c	PUP	223	The full block table is not obtainable at 8 to 16 per cell.
+P08d	PUP	223	The interaction alone has power 0.27, 0.36 and 0.44 at 8, 12 and 16 per cell
+P08e	PUP	155	| Block table (Section 8) | the stated reading of log DI only
+P09a	PUP	47	Every tissue arm has **8 knockouts and 8 control littermates**
+P09b	PUP	114	**8 per cell** is adopted
+P09c	PUP	195	raise the tissue arms A1 and A2 to about 16 to 20 per arm
+P09d	PUP	224	**Decisions that belong to the funder** are listed first in the sheet (F1 to F4)
+P10a	PUP	62	about 23 litters of the conditional cross
+P10b	PUP	196	about 5 litters per 8 knockouts fall below the 7 units
+P10c	PUP	222	The per-pup route needs 16 extra animals and 5 litters (10 if shared with A2)
+P10d	PUP	222	the dam route needs 9 to 10 litters for 7 units
+P11a	PUP	87	lathosterol per microgram DNA of aliquot L, adjusted for the NeuN-positive nuclei fraction
+P11b	PUP	240	Score R2 in both directions as a secondary test.
+P11c	PUP	241	Adjust R2 for the lineage densities that R3 already measures
+P12a	PUP	15	the fuller notes of the programme behind this document are not supplied
+P12b	PUP	218	Source: `adv398_pup_design_options_sci_20261203/RESULT_ADV398_SCI_20261203.md`
+P12c	PUP	228	Source: `adv422_comorbidity_endpoints_feasibility_sci_20261204/RESULT_ADV422_SCI_20261204.md`
+P12d	PUP	238	Source: `adv429_sterol_reach_rival_sci_20261204/RESULT_ADV429_SCI_20261204.md`
+P12e	PUP	233	the perampanel myelin Stage 1 brief uses wild-type pups
+P13a	PUP	70	**Weight, glucose and milk-spot are required covariates**
+P13b	PUP	230	as a labelled extra read-out, outside any multiplicity family
+P14a	PUP	62	**Stage 1** is A1 to A4 plus S1 (40 knockouts, 36 controls, 76 animals
+P14b	PUP	117	for 24 knockouts, 14, 53, 68, 18 respectively
+S01a	SLICE	137	history kept; the body above is the current text
+S01b	SLICE	163	history kept; the body above is the current text
+S01c	SLICE	167	history kept; the body above is the current text
+S01d	SLICE	169	the earlier sentences stay as written
+S02a	SLICE	171	The nine bursting slices per arm of the addendum size the first decision rule only.
+S02b	SLICE	171	the first stable size is 20 bursting slices (24 knockout slices, 14 animals) at a baseline silent fraction of 0.05, and 30 at an intra-animal correlation of 0.5
+S02c	SLICE	171	At a baseline silent fraction of 0.10 the leg cannot reach power 0.80 at any size (maximum 0.736)
+S02d	SLICE	171	38 to 58 slices; unreachable inside 60 at correlation 0.5
+S02e	SLICE	110	needs 14 bursting slices (no noise) to 20 (q0 0.05)
+S02f	SLICE	112	at the printed yield of 1.75 slices per animal, 30 to 44 animals per genotype group
+S02g	SLICE	112	With 4 usable slices per animal the same design needs 13 to 19 animals
+S03a	SLICE	158	| Stage 1 with 11 or 22 bursting slices at the middle level only and 4 at the other four arm-levels | 5 | 33 / 46 | 19 / 27 |
+S03b	SLICE	154	| Stage 1: time control, complete block, competitive antagonist at B = 0.25, 0.5, 0.75 | 5 | 65 / 130 / 25 | 38 / 75 / 15 |
+S03c	SLICE	172	stage 1 goes from 33 slices and 19 animals to 57 and 33 with the sizing, and to 74 and 43 at a verified share of 0.68
+S03d	SLICE	160	With series slices, stage 1 needs 13 series slices and 13 time-control slices, 26 in all, 15 animals
+S04a	SLICE	36	one more window per slice, which section 10.3 does not count
+S04b	SLICE	172	costs rig time only (+17 percent for stage 1, no extra slice or animal)
+S05a	SLICE	173	A verified share of 0.80 would need a mean block of 0.97 at the held SD of 8.7
+S05b	SLICE	173	reaching g of at least 0.9 on every slice is not assured
+S06a	SLICE	42	the threshold mapping is rejected if at most 10 percent fall silent and the median rate ratio in the bursting slices is 0.65 or lower
+S06b	SLICE	171	Before freezing the second and third rules the laboratory should state its baseline silent fraction and a silent cut above it
+S07a	SLICE	73	have no numerical cut-off yet
+S07b	SLICE	174	**Native-fraction cut-offs of 15 points** are reachable at 18 cells per type
+S08a	SLICE	5	"ADV-374", "ADV-377" and "ADV-399" in sections 9 to 11 are its internal ticket labels
+S08b	SLICE	167	## 12. Dated line: sizing of the decision rules
+S08c	SLICE	171	for the laboratory and for ADV
+S09a	SLICE	30	2.29 [1.1 to 4.2] bursts per minute
+S09b	SLICE	48	0.84 per minute (Supplementary Table S1, row baseline
+S10a	SLICE	82	the paper does not state the Mg of the recording bath itself
+S10b	SLICE	88	Include Cre-positive wild-type littermates as primary control
+S10c	SLICE	88	Keep them separate for the burst readouts
+S11a	SLICE	139	levels 0.3, 0.5 and 0.7 of baseline being fractions remaining
+S11b	SLICE	141	block levels changed from fractions remaining 0.3, 0.5, 0.7 to block shares B = 0.25, 0.5, 0.75 and 1
+A01a	ADD	48	a rise of incidence or late charge at every level ends the direction
+A01b	ADD	5	are retired and are replaced by B and "delayed-response amplitude" throughout
+A02a	ADD	19	the extra window is not counted in section 6
+A02b	ADD	27	at most 10 percent fall silent; median rate ratio 0.65 or higher
+A02c	ADD	48	ends it (E2)
+A02d	ADD	48	(little slowing; the brief's section 2.3 uses "0.65 or lower" for a different hypothesis
+A03a	ADD	53	9 if E1 would silence 70 percent of slices, 6 if 80 percent, 21 if 60 percent
+A03b	ADD	53	To reject E2 in the opposite direction: 4 to 6 (noise 0 to 0.10), 13 at noise 0.20
+A03c	ADD	54	9 bursting slices per arm (the E1 rule above at 70 percent silent, noise 0.10) need 9 / 0.857 = 11 knockout slices to cut
+A03d	ADD	54	so the two documents differ in reference, not in arithmetic
+A03e	ADD	55	raises its animal count from 26 to 32 at the printed yield (37 to 46 clustered)
+A03f	ADD	55	19 animals at the printed yield of 1.75 slices per animal (16 and 28 with the clustered reference of 13 bursting slices)
+A03g	ADD	14	a slice counts as verified when its point estimate of g is at least 0.9 at the start and at the end of the count window
+A04a	ADD	3	section numbers below refer to that brief
+A04b	ADD	38	the two axes of section 4
+A04c	ADD	48	the rule that section 6 sizes
+A05a	ADD	3	Written 2026-12-03 as an addition to the measurement brief of 2026-12-02
+A05b	ADD	48	ADV may veto
