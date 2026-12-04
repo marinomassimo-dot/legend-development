@@ -44,4 +44,3 @@ addendum, gate 0 + core, 4 lines (index: 51)	51	51	MATCH
 addendum, gate 0 + core, 5 lines (index: 63)	63	63	MATCH
 addendum, at most with extensions, 5 lines (index: 111)	111	111	MATCH
 addendum, at most with extensions, 4 lines (index: 99)	99	99	MATCH
-# 45 rows, 45 MATCH, 0 DIFF

@@ -78,4 +78,5 @@ print("item\tcomputed\tprinted\tresult")
 for r in rows:
     print("\t".join(str(x) for x in r))
 bad = [r for r in rows if r[3] != "MATCH"]
-print(f"# {len(rows)} rows, {len(rows) - len(bad)} MATCH, {len(bad)} DIFF")
+import sys
+print(f"# {len(rows)} rows, {len(rows) - len(bad)} MATCH, {len(bad)} DIFF", file=sys.stderr)
