@@ -137,3 +137,6 @@ Sixty-nine of 88 line-class cells are A or C (11 A, 58 C). The 11 A cells are L0
 
 
 Dated line (ADV host, 2026-12-04, from ADV-451; the text above is kept): the OTH-IF row now has its measurement in addendum A1 (adv451_in_frame_exon_deleted_arm_sci_20261204): outcomes X0-X9 give each C cell a named product state (not made / stable inert / interfering); until the product is measured the cells stay conditional.
+
+
+Dated line (ADV host, 2026-12-04, from ADV-453; the text above is kept): OTH-NC types T3 and T4 are coded as columns in adv453_oth_nc_t3_t4_sci_20261204 (T3 10 of 11 lines, T4 9 of 11; 95 of 110 cells reached once OTH-IF, T3, T4 are columns). Every added cell is a C on an unmeasured outcome and none has in-class WWOX evidence; read the added reach as conditional, not as evidence. Record-level checks are open as ADV-456; until they return, T3 stays one type and the T3/T4 cells stay C.
