@@ -1,0 +1,9 @@
+[slice_brief] source numbers 1235, copy numbers 1207; source labels 294, copy labels 274
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {'2': 1, '20261202': 1, '20261203': 4, '3': 1, '374': 4, '377': 4, '399': 7, '4': 2, '403': 3, '443': 2}
+  numbers added by glosses (net): {'13': 1}
+  label tokens that leave (net): {'ADV': 4, 'ADV-374': 3, 'ADV-377': 3, 'ADV-399': 5, 'ADV-403': 2, 'ADV-443': 2, 'CLASSIFICATION': 1}
+  label tokens added by glosses (net): {}
+  line check: PASS (15 changed lines of 221, each holds a listed occurrence; line count unchanged)
+  RESULT PASS

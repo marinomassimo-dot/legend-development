@@ -1,0 +1,29 @@
+source sha-256 values printed in the build scripts: 6
+
+== interference_v1_3: PASS  (replacements 23; source sha known True; numbers True; labels True; source unmodified in git True)
+   removed numbers (net) 14, removed labels (net) 24, added numbers (net) 1
+   removed label tokens: {'ADV-369': 1, 'ADV-412': 1, 'ADV-414': 2, 'ADV-418': 1, 'ADV-426': 1, 'ADV-428': 5, 'ADV-449': 1, 'D1': 2, 'D10': 2, 'D2': 1, 'D3': 1, 'D4': 1, 'D5': 1, 'D6': 1, 'D7': 1, 'D8': 1, 'D9': 1}
+   residual adv-n in a file or folder name (case-insensitive): 6 ['_adv431.', '_adv431_', '_adv452.']
+
+== pup_brief: PASS  (replacements 9; source sha known True; numbers True; labels True; source unmodified in git True)
+   removed numbers (net) 18, removed labels (net) 6, added numbers (net) 9
+   removed label tokens: {'ADV-397': 2, 'ADV-398': 1, 'ADV-422': 1, 'ADV-429': 1, 'ADV-443': 1}
+
+== slice_brief: PASS  (replacements 17; source sha known True; numbers True; labels True; source unmodified in git True)
+   removed numbers (net) 29, removed labels (net) 20, added numbers (net) 1
+   removed label tokens: {'ADV': 4, 'ADV-374': 3, 'ADV-377': 3, 'ADV-399': 5, 'ADV-403': 2, 'ADV-443': 2, 'CLASSIFICATION': 1}
+
+== rna_brief: PASS  (replacements 16; source sha known True; numbers True; labels True; source unmodified in git True)
+   removed numbers (net) 30, removed labels (net) 19, added numbers (net) 1
+   removed label tokens: {'ADV-368': 2, 'ADV-374': 3, 'ADV-376': 2, 'ADV-391': 3, 'ADV-400': 6, 'ADV-402': 1, 'CLASSIFICATION': 2}
+
+== rna_addendum_v2: PASS  (replacements 1; source sha known True; numbers True; labels True; source unmodified in git True)
+   removed numbers (net) 3, removed labels (net) 3, added numbers (net) 0
+   removed label tokens: {'A8': 1, 'ADV': 1, 'ADV-438': 1}
+
+== partner_index_v3_3: PASS  (replacements 2; source sha known True; numbers True; labels True; source unmodified in git True)
+   removed numbers (net) 24, removed labels (net) 17, added numbers (net) 0
+   removed label tokens: {'A1': 2, 'ADD': 2, 'INT': 3, 'MYE': 2, 'PUP': 2, 'REP': 2, 'RNA': 2, 'S403': 2}
+
+TOTAL replacements across the six files: 68
+RESULT PASS

@@ -1,0 +1,9 @@
+[pup_brief] source numbers 1295, copy numbers 1286; source labels 553, copy labels 547
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {'20261203': 2, '20261204': 4, '397': 2, '398': 3, '422': 3, '429': 3, '443': 1}
+  numbers added by glosses (net): {'03': 1, '04': 2, '12': 3, '2026': 3}
+  label tokens that leave (net): {'ADV-397': 2, 'ADV-398': 1, 'ADV-422': 1, 'ADV-429': 1, 'ADV-443': 1}
+  label tokens added by glosses (net): {}
+  line check: PASS (9 changed lines of 297, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
