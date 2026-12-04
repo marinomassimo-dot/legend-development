@@ -49,7 +49,7 @@ the one held localisation observation says the products may be nuclear (R7).
 
 ## 2. Diff of the repaired A1 against ADDENDUM_AS_SENT, and whether each repair closes its path (part 2)
 
-Own script `scripts/worddiff_adv455.py` (sentence-level, 56 changed regions; raw: `DIFF_AS_SENT_VS_REPAIRED_RAW.txt`). The 56 regions
+Own script `worddiff_adv455.py` (subfolder scripts of this folder) (sentence-level, 56 changed regions; raw: `DIFF_AS_SENT_VS_REPAIRED_RAW.txt`). The 56 regions
 group into: (a) the two BLOCKING repairs; (b) a relabelling of reading U to F (and S, I), of product states to amount and solubility
 labels, and of outcomes X1 to X9; (c) new text (junction paragraph, 11 shared conditions and the 138/230 explanation, "what Step A can
 show at k = 3", the 28-row comparison, an explicit ordered procedure, the "excluded" sentence); (d) A8 rewritten per outcome; (e) A11.
@@ -70,7 +70,7 @@ show at k = 3", the 28-row comparison, an explicit ordered procedure, the "exclu
   Step A" sentences), "UNSETTLED" in A11 "Inconclusive use", and A7's parenthesis "for its 'excluded' wording, X6" refers to wording that
   X6 no longer has (X6's lines now read "the added copy is not shown to be affected" and "any inert reading before V3b").
 
-**Exclusivity and exhaustiveness of X0 to X9** (own script `scripts/enumerate_outcomes_adv455.py`, output
+**Exclusivity and exhaustiveness of X0 to X9** (own script `enumerate_outcomes_adv455.py` (subfolder scripts of this folder), output
 `OUTPUT_ENUMERATION_ADV455.txt`). Conditions enumerated (every combination, impossible ones removed by definition): product read valid
 or not; amount label (AT WILD-TYPE LEVEL, LOW, NOT DETECTED, NOT SHOWN); solubility label (PELLETED, SOLUBLE LIKE WILD TYPE, NOT SHOWN);
 V3a and V3b both passed or not; confirmed shortfall flags (Q1a, Q1b or Q2 inside the band; Q3 inside the band; above the band only);
@@ -92,8 +92,8 @@ EQUIVALENT at four ratios; all EQUIVALENT at the ratios reached, some; none reac
 
 ## 3. Recomputed figures (part 3; scripts written before `arm_counts_adv451.py` was opened)
 
-Own scripts: `scripts/geometry_from_sequence_adv455.py` (the held GenBank record of NM_016373.4, 2 241 nt; CDS start found by search,
-126) and `scripts/counts_and_k_grid_adv455.py` (one-row reach by quadrature of the non-central t; checked first against the brief's own
+Own scripts: `geometry_from_sequence_adv455.py` (subfolder scripts of this folder) (the held GenBank record of NM_016373.4, 2 241 nt; CDS start found by search,
+126) and `counts_and_k_grid_adv455.py` (subfolder scripts of this folder) (one-row reach by quadrature of the non-central t; checked first against the brief's own
 Tables 1 and 2: 0.902, 0.782, 0.950, 0.928 and the limits 0.132, 0.190, 0.234, 0.271, 0.333, all reproduced; and against brief Table 2b
 for 20 rows: 0.70, 0.85, 0.83, 0.36, 0.98, 0.76, 0.71, all reproduced). Outputs `OUTPUT_GEOMETRY_ADV455.txt`, `OUTPUT_COUNTS_AND_K_ADV455.txt`.
 
