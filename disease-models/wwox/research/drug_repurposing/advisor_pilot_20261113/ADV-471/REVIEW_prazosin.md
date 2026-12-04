@@ -62,7 +62,7 @@ Replay: `replay.py` executed on the SHA-identical workbook; its 23 output rows e
 
 ## 4 · Counts
 
-20 claim groups (claims 1–18 plus 15b, 19; 20 interpretive excluded from counts): **16 reproduce outright; 2 reproduce with an added unstated limit (17, 18); 1 partly (11); 1 different number inside the source (13); 1 not checked (19); 0 fail** in the sense of a carried number that disagrees with its source. Claim 13 is the nearest to a failure: a number the source states two ways.
+20 claim groups (claims 1–19 including 15b; claim 20 is interpretive and not counted): **15 reproduce outright (1–10, 12, 14, 15, 15b, 16); 2 reproduce with an added unstated limit (17, 18); 1 partly (11); 1 different number inside the source (13); 1 not checked (19); 0 fail** in the sense of a carried number that disagrees with its source. Claim 13 is the nearest to a failure: a number the source states two ways.
 
 ## 5 · Unstated limits found
 
