@@ -1,0 +1,17 @@
+line	class	T1_RNA	T2_protein	T3_metabolite	T4_function	T5_rescue	note
+L08	DEL	H_down	N	N	phenotype_H_link_N	N	P17 mouse x4, 15-week engineered human null; ADV-352 set_statistics
+L08	NSN	T	N	N	N	N	carried from DEL; NMD predicted never assayed
+L08	NSE	T	N	N	N	N	carried
+L08	FS	T	N	N	N	N	carried
+L08	SPL	T	N	N	N	N	carried
+L08	MWW	H_UP	N	N	N	N	adult P47T 4 regions, set rb +0.40 to +0.61
+L08	MSD	T	N	N	N	N	carried; no sterol datum for any SDR missense
+L08	OTH	N	N	N	N	N	nothing held
+L04	DEL	N	N	N	phenotype_H_link_N	N	EM P17 neuron-targeted; P17 germline-null counts
+L04	NSN	N	N	N	N	N
+L04	NSE	N	N	N	N	N
+L04	FS	N	N	N	N	N
+L04	SPL	N	N	N	N	N
+L04	MWW	N	N	N	N	N	human proxy thin corpus callosum pooled missense only (ADV-415, ADV-417)
+L04	MSD	N	N	N	N	N	same proxy, pooled missense
+L04	OTH	N	N	N	N	N
