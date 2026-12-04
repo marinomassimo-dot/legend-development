@@ -1,0 +1,38 @@
+# run 2026-12-04T15:18Z corpus=PubMed via NCBI esearch (default relevance sort), retmax=8
+# Q1 count=5 query=perampanel AND (oligodendrocyte OR myelin)
+1	43033961	2026	Brain Res	Sinha S	Tripathi M	Impact of PPAR agonists on seizure suppression to disease modification using status-epilepticus experimental model: Role of the PPAR in metabolic-inflammatory pathway.
+1	41766232	2026	Indian J Pharmacol	Sarangi SC	Tripathi M	Neuroprotective effects of Vitamin D3 supplementation combination with valproate and perampanel in an experimental model using status epilepticus induction.
+1	37428632	2023	Cell Rep	Yoon S	Penzes P	Early developmental deletion of forebrain Ank2 causes seizure-related phenotypes by reshaping the synaptic proteome.
+1	34698933	2022	J Neurol	Yang Y	Zhang Y	GABRB3-related epilepsy: novel variants, clinical features and therapeutic implications.
+1	26985043	2016	J Neurosci	Dohare P	Ballabh P	AMPA-Kainate Receptor Inhibition Promotes Neurologic Recovery in Premature Rabbits with Intraventricular Hemorrhage.
+# Q2 count=0 query=AMPA receptor antagonist AND oligodendrocyte precursor AND postnatal AND mice
+# Q3 count=5 query=WWOX AND (nonsense OR NMD)
+3	30362252	2019	Hum Mutat	Davids M	Malicdan MCV	Early infantile-onset epileptic encephalopathy 28 due to a homozygous microdeletion involving the WWOX gene in a region of uniparental disomy.
+3	25802472	2015	Exp Biol Med (Maywood)	Chang NS	Chang NS	Introduction to a thematic issue for WWOX.
+3	25411445	2015	J Med Genet	Mignot C	Philippe C	WWOX-related encephalopathies: delineation of the phenotypical spectrum and emerging genotype-phenotype correlation.
+3	25403906	2015	J Mol Neurosci	Ben-Salem S	Al-Gazali L	A novel whole exon deletion in WWOX gene causes early epilepsy, intellectual disability and optic atrophy.
+3	24456803	2014	Orphanet J Rare Dis	Abdel-Salam G	Bolz HJ	The supposed tumor suppressor gene WWOX is mutated in an early lethal microcephaly syndrome with epilepsy, growth retardation and retinal degeneration.
+# Q4 count=10 query=WWOX AND "dominant negative"
+4	25779665	2015	Oncotarget	Chen SJ	Chang NS	UV irradiation/cold shock-mediated apoptosis is switched to bubbling cell death at low temperatures.
+4	24008736	2013	Cell Death Dis	Tsai CW	Hsu LJ	WWOX suppresses autophagy for inducing apoptosis in methotrexate-treated human squamous cell carcinoma.
+4	22855598	2012	Blood	Vasmatzis G	Feldman AL	Genome-wide analysis reveals recurrent structural abnormalities of TP63 and other p53-related genes in peripheral T-cell lymphomas.
+4	22534828	2012	Cell Death Dis	Chang JY	Chang NS	TIAF1 self-aggregation in peritumor capsule formation, spontaneous activation of SMAD-responsive promoter in p53-deficient environment, and cell death.
+4	19484134	2009	PLoS One	Hong Q	Chang NS	Complement C1q activates tumor suppressor WWOX to induce apoptosis in prostate cancer cells.
+4	18371080	2008	Eur J Neurosci	Lo CP	Chen ST	MPP+-induced neuronal death in rats involves tyrosine 33 phosphorylation of WW domain-containing oxidoreductase WOX1.
+4	16219768	2005	J Biol Chem	Chang NS	Hong Q	WOX1 is essential for tumor necrosis factor-, UV light-, staurosporine-, and p53-mediated cell death, and its tyrosine 33-phosphorylated form binds and stabilizes serine 46-phosphorylated p53.
+4	15870886	2005	Int J Oncol	Gourley C	Gabra H	WWOX mRNA expression profile in epithelial ovarian cancer supports the role of WWOX variant 1 as a tumour suppressor, although the role of variant 4 remains unclear.
+# Q5 count=2 query=WWOX AND (P47T OR G372R OR Q230P)
+5	39868255	2025	bioRxiv	De La Cruz P	Machado RF	Partial Wwox Loss of Function Increases Severity of Murine Sepsis and Neuroinflammation.
+5	36828035	2023	Prog Neurobiol	Hussain T	Aldaz CM	WWOX P47T partial loss-of-function mutation induces epilepsy, progressive neuroinflammation, and cerebellar degeneration in mice phenocopying human SCAR12.
+# Q6 count=6 query=WWOX AND organoid
+6	43036373	2026	Epilepsy Curr	Bedrosian TA	Bedrosian TA	A Window Into WOREE: WWOX, Organoids, and Epilepsy.
+6	42397075	2026	Brain	Steinberg DJ	Aqeilan RI	Disrupted WWOX-MYC interplay impairs neurogenesis in human brain organoids.
+6	42128308	2026	Neurobiol Dis	Obeid M	Aqeilan RI	WWOX in brain development and disease: Molecular mechanisms and therapeutic opportunities.
+6	34831305	2021	Cells	Steinberg DJ	Aqeilan RI	WWOX-Related Neurodevelopmental Disorders: Models and Future Perspectives.
+6	34268881	2021	EMBO Mol Med	Steinberg DJ	Aqeilan RI	Modeling genetic epileptic encephalopathies using brain organoids.
+6	33914858	2021	Brain	Repudi S	Aqeilan RI	Neuronal deletion of Wwox, associated with WOREE syndrome, causes epilepsy and myelin defects.
+# Q7 count=0 query=Wwox AND (slice OR patch-clamp)
+# Q8 count=3 query=WWOX AND AAV
+8	43115778	2026	J Intensive Med	Zhang W	Wang C	WWOX alleviates acute lung injury by suppressing macrophage glycolysis and mitochondrial dysfunction through HIF-1α lactylation.
+8	42128308	2026	Neurobiol Dis	Obeid M	Aqeilan RI	WWOX in brain development and disease: Molecular mechanisms and therapeutic opportunities.
+8	34747138	2021	EMBO Mol Med	Repudi S	Aqeilan RI	Neonatal neuronal WWOX gene therapy rescues Wwox null phenotypes.
