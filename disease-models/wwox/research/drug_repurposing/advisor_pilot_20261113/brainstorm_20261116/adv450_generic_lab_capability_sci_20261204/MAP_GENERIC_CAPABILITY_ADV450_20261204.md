@@ -22,13 +22,13 @@ Date filter used: publication date 2018 to 2026 (`2018:2026[dp]`, about 8 years)
 
 | Receipt | Query family | Counts returned (query order) |
 |---|---|---|
-| `queries_A_slice_20261204.tsv` | A, quoted phrases and wildcard (the ADV-446 style) | 1, 1, 0, 0, 0, 0 |
-| `queries_A_slice_batch2_20261204.tsv` | A, `[tiab]` terms with antagonist names | 0, 0, 0, 11, 0, 0, 18 |
-| `queries_A_pmc_20261204.tsv` (PMC full text, db=pmc) | A, method strings | 2, 14, 8, 1, 216 |
-| `pool_A_20261204.tsv` | A, broad pool: slice, cortex, epilepsy terms, immature | 60, 51, 27 (123 distinct PMIDs, 83 with PMC id) |
-| `pool_A2_20261204.tsv` | A, Up states and spontaneous activity; epileptiform in mouse models; AMPA and epileptic encephalopathy and slice | 11, 22, 0 (33 distinct; 24 with PMC id) |
-| `pool_B_20261204.tsv` | B, oligodendrocyte-lineage AND AMPA terms; glutamatergic input and myelination in development; antagonist names AND myelin | 56, 30, 5 (85 distinct; 53 with PMC id) |
-| `pool_C_20261204.tsv` | C, iPSC or organoid and variant and epilepsy and functional readout; WWOX and stem cells or organoids; WWOX and HEK293 or fibroblasts and variants; DEE and human neurons | 42, 11, 5, 101 (142 distinct; 89 with PMC id) |
+| `queries_A_slice_20261204.txt` | A, quoted phrases and wildcard (the ADV-446 style) | 1, 1, 0, 0, 0, 0 |
+| `queries_A_slice_batch2_20261204.txt` | A, `[tiab]` terms with antagonist names | 0, 0, 0, 11, 0, 0, 18 |
+| `queries_A_pmc_20261204.txt` (PMC full text, db=pmc) | A, method strings | 2, 14, 8, 1, 216 |
+| `pool_A_20261204.txt` | A, broad pool: slice, cortex, epilepsy terms, immature | 60, 51, 27 (123 distinct PMIDs, 83 with PMC id) |
+| `pool_A2_20261204.txt` | A, Up states and spontaneous activity; epileptiform in mouse models; AMPA and epileptic encephalopathy and slice | 11, 22, 0 (33 distinct; 24 with PMC id) |
+| `pool_B_20261204.txt` | B, oligodendrocyte-lineage AND AMPA terms; glutamatergic input and myelination in development; antagonist names AND myelin | 56, 30, 5 (85 distinct; 53 with PMC id) |
+| `pool_C_20261204.txt` | C, iPSC or organoid and variant and epilepsy and functional readout; WWOX and stem cells or organoids; WWOX and HEK293 or fibroblasts and variants; DEE and human neurons | 42, 11, 5, 101 (142 distinct; 89 with PMC id) |
 
 Lesson stated as a result: strict AND queries with quoted phrases and wildcards returned 0 or 1 records because the antagonist name and the age live in the methods, not the abstract; the `[tiab]` pool queries returned tens of records but cannot see the antagonist. Method-level facts below come from the PMC full-text screen of the pooled records that have an open-access body: A 81 of 96 PMC-listed records had a body, B 49 of 53, C 73 of 89; the others returned an abstract-only or empty body through efetch (recorded, not retried; no challenge page was returned by efetch).
 
