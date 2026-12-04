@@ -1,0 +1,49 @@
+[ampar_addendum] source numbers 313, copy numbers 307; source labels 192, copy labels 185
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {'20261203': 1, '3': 1, '377': 1, '399': 6}
+  numbers added by glosses (net): {'03': 1, '12': 1, '2026': 1}
+  label tokens that leave (net): {'ADV': 1, 'ADV-377': 1, 'ADV-399': 5}
+  label tokens added by glosses (net): {}
+  line check: PASS (7 changed lines of 75, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
+[PARTNER_INDEX_V3_3_20261204.md] source numbers 387, copy numbers 392; source labels 146, copy labels 149
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {'4': 1}
+  numbers added by glosses (net): {'1': 1, '17': 1, '2': 1, '20261204': 1, '25': 1, '410': 1}
+  label tokens that leave (net): {}
+  label tokens added by glosses (net): {'D1': 1, 'D17': 1, 'D25': 1}
+  line check: PASS (5 changed lines of 25, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
+[PARTNER_INDEX_V3_3_20261204.md] annex appended: 64 lines
+[COLLABORATOR_BRIEF_WWOX_c410GA_RNA_READOUT.md] no pointer replacement (copy of the ADV-457 file)
+[ADDENDUM_WWOX_c410GA_ENDOGENOUS_ALLELE_NMD_ARM_V2_20261204.md] source numbers 505, copy numbers 506; source labels 395, copy labels 395
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {}
+  numbers added by glosses (net): {'159': 1}
+  label tokens that leave (net): {}
+  label tokens added by glosses (net): {}
+  line check: PASS (1 changed lines of 148, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
+[COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TEST.md] no pointer replacement (copy of the ADV-457 file)
+[COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md] no pointer replacement (copy of the ADV-457 file)
+[COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md] annex appended: 11 lines
+[COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md] source numbers 1286, copy numbers 1286; source labels 547, copy labels 547
+  number check: PASS (every number of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  label check: PASS (every outcome label / capitalised code of the source is in the copy with the same multiplicity, except the ones inside the removed fragments below)
+  numbers that leave with removed fragments (net): {}
+  numbers added by glosses (net): {}
+  label tokens that leave (net): {}
+  label tokens added by glosses (net): {}
+  line check: PASS (1 changed lines of 297, each holds a listed occurrence; line count unchanged)
+  RESULT PASS
+[COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md] annex appended: 13 lines
+[travel design_table_adv431_standalone.py] script output of source and copy identical: True (exit 0/0, 4991 chars)
+[travel design_table_adv431.txt] copied byte-identical: True
+[travel delta_counts_adv452.py] script output of source and copy identical: True (exit 0/0, 5194 chars)
+[travel design_table.py] script output of source and copy identical: True (exit 0/0, 5510 chars)
+[travel design_table.txt] copied byte-identical: True
+[travel] stdout of design_table.py equals design_table.txt: True
+[travel] stdout of design_table_adv431_standalone.py equals design_table_adv431.txt: True

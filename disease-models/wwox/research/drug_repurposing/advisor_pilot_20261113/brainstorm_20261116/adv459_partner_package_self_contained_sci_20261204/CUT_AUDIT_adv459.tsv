@@ -1,0 +1,15 @@
+doc	section	lines	numbers_in_section	unique_numbers	unique_number_list	unique_labels
+COLLABORATOR_BRIEF_WWOX_c410GA_RNA_READOUT.md	## 12. Dated lines (history kept; the body above i	139-146	101	6	01 1321 200 218 235 280	G2 HEK HEK293 NCBI
+ADDENDUM_WWOX_c410GA_ENDOGENOUS_ALLELE_NMD_ARM_V	> **Dated note (2026-12-04; the text above is kept	147-147	12	3	183 36 87	
+COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TES	## 15. Changes after the cold reads (2026-12-04)	240-247	86	0		REDUCED
+COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md	## 9. Dated lines (history kept; the body above is	137-142	53	1	4.6	
+COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md	## 10. Closing the three open points (2026-12-03; 	143-162	162	29	0.21 0.31 0.406 0.408 0.423 0.72 1.01 1.30 1.56 10.1 104 110 112 114 12.6 156 164 195 198 223 286 305 327 390 45 572 6.9 66 99	
+COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md	## 11. Dated line: second cold read, with the AMPA	163-166	35	1	133	
+COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md	## 12. Dated line: sizing of the decision rules, t	167-176	47	5	0.002 0.736 0.97 8.7 94	
+COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md	## 13. Dated line: Current values box, the four St	177-223	290	5	13.2 13.3 28 32.6 48	
+ADDENDUM_AMPAR_ARM_TO_P13_P17_SLICE_PANEL_BRIEF.	## 9. Dated line: first cold read of this addendum	73-75	26	1	133	
+COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	## 14. Changes after the cold read, and open desig	187-199	67	7	256 27395114 3082 35337458 5673090 59 9.1	
+COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	## 16. Correction of the reach limit and the desig	216-225	70	11	0.060 0.07 0.1 0.5 0.57 0.68 0.8 1.2 1.25 1.70 2.48	ASSUMPTION
+COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	## 17. Optional comorbidity read-outs and one coll	226-235	6	1	1.3	VEP
+COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	## 18. Amendment of read-out R2 (sterol-synthesis 	236-244	6	0		
+COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	## 19. Current values and three cells settled (add	245-299	327	43	0.00 0.004 0.01 0.02 0.03 0.15 0.16 0.20 0.202 0.247 0.34 0.466 0.51 0.534 0.630 0.65 0.69 0.737 0.741 0.77 0.805 0.808 0.815 0.835 0.84 0.8	TRUE X1 X2 X3

@@ -1,0 +1,11 @@
+
+---
+
+## Annex: the quantities of Sections 12 and 13 that are defined in the addendum
+
+Added for the partner; nothing above this line changes meaning except file-name pointers. The addendum `ADDENDUM_AMPAR_ARM_TO_P13_P17_SLICE_PANEL_BRIEF.md` travels with this brief and is the authority; the passages below are copied from it unchanged so that this brief can be read without opening it first.
+
+- **g** (reading note of the addendum): "g is the fraction of the fast evoked excitatory transmission removed, read as the slope of the fast field EPSP (fEPSP) evoked in layer II/III by the same layer V stimulus as the delayed response, in the same slice as the burst recording and in the burst-recording bath; the whole-cell fast EPSC amplitude in separate cells is a corroboration, never the primary reading".
+- **A slice counts as verified** (addendum Section 1, block-verification row): "a slice counts as verified when its point estimate of g is at least 0.9 at the start and at the end of the count window, with the interval from the pre-drug scatter of its own slope reported". **Verified share** (as used in Sections 12 and 13 of this brief): the fraction of the AMPAR-arm slices that count as verified in this sense; a verified share of 0.68 means that 0.68 of those slices verify.
+- **E1** (addendum Section 2): "the AMPAR quantum supplies the depolarisation that unblocks the NMDAR; a verified AMPAR block lowers burst incidence with silent slices (the event is all or none)". **E2**: "the NMDAR is unblocked by another source (depolarising GABA, electrical coupling, persistent intrinsic current, 3.5 mM K), or the synapses carry no AMPAR". The rule of Section 6 of the addendum that this brief sizes (9 bursting slices per arm) is the E1 rule.
+- **Decision zones** (addendum Section 5): "Reading zones by the silent share at a verified g of at least 0.9 (added 2026-12-03, from the numbers already in this addendum, no new number; the programme's contact may veto): 60 percent or more silent supports E1; 40 percent or fewer silent rejects E1 (the rule that section 6 sizes); 10 percent or fewer silent with the rate ratio condition ends the AMPAR hypothesis for this phenotype; between 10 and 40 percent silent E1 is rejected but E2 is not confirmed (a mixture); between 40 and 60 percent nothing is concluded".

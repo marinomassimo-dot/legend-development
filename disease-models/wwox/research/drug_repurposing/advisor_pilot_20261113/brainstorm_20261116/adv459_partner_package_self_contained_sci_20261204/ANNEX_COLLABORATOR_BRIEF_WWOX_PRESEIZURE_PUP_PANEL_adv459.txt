@@ -1,0 +1,13 @@
+
+---
+
+## Annex: the four funder decisions F1 to F4 named in Sections 16 and 19
+
+Added for the partner; nothing above this line changes meaning except one pointer. Sections 16 and 19 refer to F1 to F4, four decisions that belong to the funder, not to the laboratory (in the index of the briefs they are D3 to D6). Each is given as in the sender's option sheet: the decision, then its options. The current chance of showing equivalence at each size is the box of Section 19.1 (it supersedes the values of Section 16).
+
+| Code | Decision | Options |
+|---|---|---|
+| F1 | How far to buy "ABSENT" in A1 and A2 | accept 8 per arm; 16; 24; or a wider margin |
+| F2 | The margin itself | 1.0 SD (convention), 1.5 SD, or an absolute difference the laboratory calls worth acting on |
+| F3 | Whether A4 is a decision arm or exploratory | decision arm (needs the untreated event rate first); exploratory |
+| F4 | Which rows of the block table are bought | the full table; only the rows that can be reached |

@@ -1,0 +1,26 @@
+PARTNER_INDEX_V3_3_20261204.md: numbers 538 labels 248; number check PASS; label check PASS
+COLLABORATOR_BRIEF_WWOX_c410GA_RNA_READOUT.md: numbers 1646 labels 475; number check PASS; label check PASS
+ADDENDUM_WWOX_c410GA_ENDOGENOUS_ALLELE_NMD_ARM_V2_20261204.md: numbers 506 labels 395; number check PASS; label check PASS
+COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TEST.md: numbers 1182 labels 764; number check PASS; label check PASS
+COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md: numbers 1241 labels 293; number check PASS; label check PASS
+COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md: numbers 1310 labels 563; number check PASS; label check PASS
+ADDENDUM_AMPAR_ARM_TO_P13_P17_SLICE_PANEL_BRIEF.md: numbers 307 labels 185; number check PASS; label check PASS
+annex key: numbers of each gloss found in its Table C row: PASS
+annex key: 40 codes (28 decisions + 12 information requests expected: 28 D and 12 I), 8 PQ rows
+index codes printed above the annex: 42; keyed: 42; missing a key: []
+decisions by who: funder (incl. deferred, with laboratory) 18, brief owners 3, laboratory 7 (index states 18, 3, 7)
+slice annex: 5 quoted passages, 5 found verbatim in the AMPAR addendum copy
+slice annex: numbers all in the AMPAR copy or the slice copy: PASS
+pup annex: 4 F rows, decision and options verbatim from the option sheet: True; numbers from sheet, copy or Table C ids: PASS
+  RESIDUAL COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TEST.md line 3 [adv-n in a file or folder name (case-insensitive)]: ...'at travel with this brief: `design_table_adv431_standalone.py` and its output `design_ta'
+  RESIDUAL COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TEST.md line 3 [adv-n in a file or folder name (case-insensitive)]: ...'ndalone.py` and its output `design_table_adv431.txt` (the version 1.1 receipt: its k gri'
+  RESIDUAL COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TEST.md line 3 [adv-n in a file or folder name (case-insensitive)]: ...'w, Section 8 governs), and `delta_counts_adv452.py` with its output (the version 1.2 cou'
+  RESIDUAL COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TEST.md line 73 [adv-n in a file or folder name (case-insensitive)]: ...'n** (counts reconcile with `design_table_adv431.txt`):\n\n| Group | Conditions | Count |\n|'
+  RESIDUAL COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TEST.md line 143 [adv-n in a file or folder name (case-insensitive)]: ...'ercent t bound and k runs (`design_table_adv431_standalone.py` for Tables 1, 2 and 4, an'
+  RESIDUAL COLLABORATOR_BRIEF_WWOX_VARIANT_INTERFERENCE_TEST.md line 143 [adv-n in a file or folder name (case-insensitive)]: ...'for Tables 1, 2 and 4, and `delta_counts_adv452.py` for Table 3 and the worked examples,'
+  RESIDUAL READ_ME_FIRST.md line 12 [adv-n in a file or folder name (case-insensitive)]: ...'s in `files_that_travel/` (`design_table_adv431_standalone.py`, its output `design_table'
+  RESIDUAL READ_ME_FIRST.md line 12 [adv-n in a file or folder name (case-insensitive)]: ...'standalone.py`, its output `design_table_adv431.txt`, `delta_counts_adv452.py`) | an opt'
+  RESIDUAL READ_ME_FIRST.md line 12 [adv-n in a file or folder name (case-insensitive)]: ...'`design_table_adv431.txt`, `delta_counts_adv452.py`) | an optional addendum on in-frame '
+residual id scan over the package: 9 hits (the file-name tokens adv431 and adv452 inside the interference brief are expected)
+git: modified or deleted tracked files under the brainstorm folder: 0 []
+RESULT PASS
