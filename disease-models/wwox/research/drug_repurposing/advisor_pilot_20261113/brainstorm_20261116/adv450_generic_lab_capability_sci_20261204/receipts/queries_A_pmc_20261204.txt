@@ -1,0 +1,61 @@
+# run 2026-12-04T15:39Z corpus=pmc via NCBI esearch (default relevance sort), retmax=30
+# Q1 count=2 query="neocortical slices" AND NBQX AND ("spontaneous" AND "bursts") AND (P14 OR P15 OR P16 OR P13 OR P17) AND (knockout OR mutant OR conditional) AND 2018:2026[pdat]
+1	6050349	2018	Physiol Rev	Verkhratsky A	Nedergaard M	Physiology of Astroglia.
+1	5990604	2018	Front Mol Neurosci	Yin XL	Yin SK	Accelerated Development of the First-Order Central Auditory Neurons With Spontaneous Activity.
+# Q2 count=14 query="acute slices" AND (NBQX OR CNQX OR GYKI) AND "epileptiform" AND (P14 OR P15 OR P16 OR P13 OR P17) AND ("epileptic encephalopathy" OR "knock-in" OR "conditional knockout") AND 2018:2026[pdat]
+2	13755421	2026	Nat Commun	Desiato G	Pozzi D	Elevated prenatal IL-6 levels disrupt early patterns of hippocampal electrical activity and chloride homeostasis by targeting GABAergic signaling at perinatal stage.
+2	13449690	2026	Acta Neuropathol Commun	Kostritskaia Y	Kovermann P	Overactive EAAT1 Cl(-) channels impair GABAergic tonic inhibition in SLC1A3-associated episodic ataxia.
+2	12038215	2025	Brain Neurosci Adv			The International BNA 2025 Festival of Neuroscience.
+2	11919732	2025	Mol Psychiatry	Eid L	Rossignol E	Both GEF domains of the autism and developmental epileptic encephalopathy-associated Trio protein are required for proper tangential migration of GABAergic interneurons.
+2	10637775	2023	Elife	Taylor SR	Lippi G	MicroRNA-218 instructs proper assembly of hippocampal networks.
+2	9118754	2022	iScience	Dentel B	Tsai PT	Increased glycine contributes to synaptic dysfunction and early mortality in Nprl2 seizure model.
+2	8826940	2022	Nat Commun	Cheung G	Rouach N	Physiological synaptic activity and recognition memory require astroglial glutamine.
+2	8553559	2021	J Clin Invest	Auffenberg E	Freilinger T	Hyperexcitable interneurons trigger cortical spreading depression in an Scn1a migraine model.
+2	7132201	2020	EMBO Rep	Mavrovic M	Puskarjov M	Loss of non-canonical KCC2 functions promotes developmental apoptosis of cortical projection neurons.
+2	7712469	2020	Cell Rep	Shore AN	Weston MC	Reduced GABAergic Neuron Excitability, Altered Synaptic Connectivity, and Seizures in a KCNT1 Gain-of-Function Mouse Model of Childhood Epilepsy.
+2	7425361	2020	Brain Commun	Kovermann P	Fahlke C	Increased glutamate transporter-associated anion currents cause glial apoptosis in episodic ataxia 6.
+2	6352714	2019	Cell Rep	Spoljaric I	Kaila K	KCC2-Mediated Cl(-) Extrusion Modulates Spontaneous Hippocampal Network Events in Perinatal Rats and Mice.
+2	6050349	2018	Physiol Rev	Verkhratsky A	Nedergaard M	Physiology of Astroglia.
+2	5811213	2018	Elife	Homma N	Hirokawa N	KIF2A regulates the development of dentate granule cells and postnatal hippocampal wiring.
+# Q3 count=8 query=("cortical slices" OR "neocortical slices") AND (NBQX OR CNQX OR GYKI) AND ("postnatal day 14" OR "postnatal day 15" OR "postnatal day 16") AND "spontaneous" AND ("burst" OR "bursts" OR "epileptiform") AND 2018:2026[pdat]
+3	13176465	2026	Neural Plast	Basha S	Mahato KK	Metabotropic Glutamate Receptor-Dependent Synaptic Plasticity in Age-Related Neurodegenerative Disorders.
+3	13007837	2026	Epilepsia	Lévesque M	Avoli M	Spreading depolarization and its influence on epileptiform activity.
+3	10450510	2023	Front Synaptic Neurosci	Bod R	Wittner L	Synaptic alterations and neuronal firing in human epileptic neocortical excitatory networks.
+3	10412446	2023	Nature	Green J	Harvey CD	A cell-type-specific error-correction signal in the posterior parietal cortex.
+3	10387348	2023	Dis Model Mech	Marcelino BLM	Sequerra EB	Zika virus infection histories in brain development.
+3	8317585	2020	Epilepsia	Klein P	Löscher W	Repurposed molecules for antiepileptogenesis: Missing an opportunity to prevent epilepsy?
+3	7132201	2020	EMBO Rep	Mavrovic M	Puskarjov M	Loss of non-canonical KCC2 functions promotes developmental apoptosis of cortical projection neurons.
+3	7794508	2021	Commun Biol	Bertocchi I	Sprengel R	Voltage-independent GluN2A-type NMDA receptor Ca(2+) signaling promotes audiogenic seizures, attentional and cognitive deficits in mice.
+# Q4 count=1 query="slices" AND "epileptiform" AND NBQX AND APV AND ("P13" OR "P14" OR "P15" OR "P16" OR "P17") AND ("Syn1-Cre" OR "Emx1-Cre" OR "Nex-Cre" OR "Camk2a-Cre") AND 2018:2026[pdat]
+4	6018836	2018	Cereb Cortex	Huang JY	Lu HC	mGluR5 Tunes NGF/TrkA Signaling to Orient Spiny Stellate Neuron Dendrites Toward Thalamocortical Axons During Whisker-Barrel Map Formation.
+# Q5 count=216 query="slices" AND "perampanel" AND ("epileptiform" OR "bursts") AND (neocortex OR cortical) AND 2018:2026[pdat]
+5	13069173	2026	Semin Pediatr Neurol	Smidth CKL	Knowles JK	Preclinical models of Lennox-Gastaut syndrome: Progress and priorities.
+5	13822820	2026	Brain Commun	Moaiyed V	Wagels L	Investigating aggression in epilepsy patients: behavioural and neuroimaging insights.
+5	13800886	2026	Biomolecules	Antenucci P	Rocchi L	Paired-Pulse TMS as a Window into Cortical Microcircuits: Mechanistic Insights and Translational Challenges.
+5	13768758	2026	Epilepsia Open	Romozzi M	Iannone LF	Calcitonin gene-related peptide (CGRP) in epilepsy: Mechanistic insights from preclinical models.
+5	13760056	2026	Research (Wash D C)	Yin K	Zhang Y	The Sv DC Field: Large-Scale and Hierarchical Functions Regulator.
+5	13731669	2026	J Natl Cancer Cent	Martins EP	Costa BM	Hijacking of neural circuits by malignant glioma: mechanistic insights and clinical implications.
+5	13731657	2026	Signal Transduct Target Ther	Sha L	Chen L	Epilepsy: epidemiology, risk factors, classification, pathophysiology, clinical features, diagnosis and management.
+5	13723139	2026	Mol Brain	Ge R	Yu J	Differential circadian time modulates of dentate gyrus and CA1 excitation-inhibition balance and seizure threshold.
+5	12588389	2025	Eur J Hum Genet			Abstracts from the 58(th) European Society of Human Genetics (ESHG) Conference: ePosters.
+5	13716902	2026	Signal Transduct Target Ther	Sun J	Tang TS	Synaptic transmission and plasticity: molecular mechanisms, biological functions and therapeutic opportunities in neurodegenerative diseases.
+5	13700436	2026	BMC Med Imaging	Zhao X	Zhu W	Substantia nigra iron-related alterations, white matter disruption, and functional network dysconnectivity in temporal lobe epilepsy: a multimodal neuroimaging study.
+5	13675777	2026	Epilepsia	Bialer M	Wirrell E	Progress report on new epilepsy treatments: A summary of the Eighteenth Eilat Conference on New Antiepileptic Drugs and Devices (EILAT XVIII). II. Treatments in more advanced clinical development.
+5	13675778	2026	Epilepsia	Bialer M	Wirrell E	Progress report on new epilepsy treatments: A summary of the Eighteenth Eilat Conference on New Antiepileptic Drugs and Devices (EILAT XVIII). I. Treatments in preclinical and early clinical development.
+5	13581764	2026	Front Synaptic Neurosci	Li Y	Zhang X	Activation of silent synapses driven by emerging technologies: mechanisms, disease associations, and prospects for clinical translation.
+5	13532922	2026	J Physiol	Li M	Huang P	Photosensitive response mouse model: A potential tool for studying mechanisms of photosensitive epilepsy and initial screening of anti-epileptic drugs.
+5	13516588	2026	Pharmaceutics	Chang W	Lee JH	Epilepsy as a Multiscale Network Disorder: Integrating Precision Therapeutics and Emerging Experimental Platforms.
+5	13513612	2026	Int J Mol Sci	Zwierzyńska E	Pietrzak B	Cognitive and Neurochemical Effects of Brivaracetam Co-Administered with Ethanol: A Preclinical Study.
+5	13509269	2026	Biomedicines	Alekseeva O	Demchenko I	Distinct Roles of NMDA and AMPA Receptors in the Pathogenesis of Hyperbaric Oxygen-Induced Seizures.
+5	13466846	2026	Int J Mol Sci	Trofimov A	Tokay T	Anti-Inflammatory and Antioxidant Strategies in Epilepsy: From Molecular Mechanisms to Threshold Management.
+5	13394038	2025	Epilepsia Open	Joshi S	Kapur J	Status epilepticus: Updates on mechanisms and treatments.
+5	13340581	2026	Neuropharmacology	Reddy SD	Reddy DS	Comprehensive evaluation of neurosteroid monotherapy and neurosteroid-midazolam combination therapy in mitigating the nerve agent soman-induced chronic neuropsychiatric dysfunction, epileptogenesis, neuroinflammation and neurodegeneration in pediatric models.
+5	13319420	2026	MedComm (2020)	Liu J	Zhang T	Epilepsy: Epidemiology, Molecular Pathogenesis, and Clinical Management.
+5	13310587	2026	Eur J Neurol			ePoster.
+5	13270264	2026	Transl Cancer Res	Tian YF	Pu J	Neuro-glioma activity-dependent growth mechanisms: an actionable circuit from NLGN3-ADAM10 to AMPA synapses.
+5	13265495	2026	Front Psychiatry	Nguyen S	Cornelius MC	"Homicide and Zonisamide": a review of the literature and illustrative case report on second and third generation antiseizure medications and psychiatric effects.
+5	13238790	2026	Epilepsia Open	Pelkonen A	Malm T	Microelectrode array scaled for human hippocampal slices.
+5	13231451	2026	Brain Commun	Whitmarsh S	Navarro V	Sleep increases firing rate modulation during interictal epileptiform discharges in mesial temporal structures.
+5	13204247	2026	Curr Issues Mol Biol	Yasir M	Chun W	Natural Products in Epilepsy Treatment: From Traditional Medicine Towards Computational Drug Discovery.
+5	13198725	2026	Int J Neuropsychopharmacol	El Mansari M	Blier P	Increase of the AMPA-evoked response of pyramidal neurons in the rat medial prefrontal cortex following acute administration of ketamine and S-ketamine, but not R-ketamine.
+5	13106211	2026	Front Pharmacol	Khan MN	Narula AS	Enhanced therapeutic potential of paeoniflorin and vitamin B12 in intracerebropeduncle ethidium bromide-induced multiple sclerosis-like pathology.
