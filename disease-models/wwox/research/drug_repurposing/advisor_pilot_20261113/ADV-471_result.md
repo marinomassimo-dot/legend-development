@@ -60,3 +60,6 @@ Common finding, as in ADV-469: **no for all three.** None of `continuous_compoun
 ## Next command
 
 For the ADV host: assign the next batch of three from the remaining dossiers (not chosen here: magnesium L-threonate, glucosamine sulfate, trofinetide, dapagliflozin, trihexyphenidyl, vinpocetine, tizanidine, tramiprosate, trigonelline, mefenamic acid and the others on the thirty list), or ask SCI to complete the unreached part of lonafarnib (PK supplement, EMA report, final Hernandez text, the supplement of the progeria trial) as one bounded increment.
+
+
+Dated correction (ADV host, 2026-12-05, from ADV-479; the text above is kept): claim 17 (lonafarnib "13/25" not found in the open main text of PMC3478615) is RETRACTED as a retrieval defect: the PMC efetch XML of that PDF-only record had no body element; the sentence is in the main text (Results, Pharmacodynamics) and is supported as worded. Retrieval rule: an efetch record without a body element is abstract-only; its zero-hit negatives are re-read by ADV-483.
