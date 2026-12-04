@@ -1,0 +1,93 @@
+RNA core constructs	13	RNA 15.2 table
+RNA preparations, 2 hosts x 3	78	RNA 15.2
+RNA preparations, 1 host	39	RNA 15.2 (39 per host)
+RNA clones, 2 per construct	26	RNA 15.2
+RNA optional +4 constructs x 3 x 2 hosts	24	RNA 15.2
+RNA series injections 2 sets x 4 levels x 3 repeats x 3 runs	72	RNA 15.2
+RNA curve injections 3 constructs x 5 levels x 3	45	RNA 15.2
+slice: cut slices for 9 bursting	11	ADD 6 (11)
+slice: cut slices for 11 bursting (brief 10.3 reference)	13	SLC 10.3 (13)
+slice addendum Stage 1, 9 bursting/arm: slices	33	ADD 6; S403 sec 2 (33)
+slice addendum Stage 1: animals	19	S403 sec 2 (19)
+slice Stage 1 with A3 sized R3 rho 0 (24 slices): slices	46	S403 sec 2
+slice Stage 1 with A3 sized R3 rho 0 (24 slices): animals	27	S403 sec 2
+slice Stage 1 with A3 sized R3 rho 0.5 (35): slices	57	S403 sec 2
+slice Stage 1 with A3 sized R3 rho 0.5 (35): animals	33	S403 sec 2
+slice Stage 1 with A3 at v 0.68 (52): slices	74	S403 sec 2
+slice Stage 1 with A3 at v 0.68 (52): animals	43	S403 sec 2
+slice Stage 1 with A3 at v 0.45 (78): slices	100	S403 sec 2
+slice Stage 1 with A3 at v 0.45 (78): animals	58	S403 sec 2
+slice SLC 10.3 Stage 1: slices at 11 bursting	65	SLC 10.3
+slice SLC 10.3 Stage 1: animals	38	SLC 10.3
+slice Stage 2: slices at 11 bursting	78	SLC 10.3
+slice Stage 2: animals	45	SLC 10.3
+slice Stage 3: slices at 11 bursting	52	SLC 10.3
+slice Stage 3: animals	30	SLC 10.3
+slice Stages 1-3: slices at 11 bursting	195	SLC 10.3
+slice Stages 1-3: animals	112	SLC 10.3
+slice full design: slices at 11 bursting	286	SLC 10.3
+slice full design: animals	164	SLC 10.3
+pup Stage 1 knockouts	40	PUP 4
+pup Stage 1 controls	36	PUP 4
+pup Stage 1 animals	76	PUP 4 (76)
+pup Stage 1 litters at 1.75 KO/litter (1/4 cross)	23	PUP 4 (23)
+pup Stage 1 litters at 0.875 KO/litter (1/8 cross)	46	inference from PUP 4, R393 cross
+pup A4 animals (inside the 76)	16	PUP 4
+pup A1,A2 at 12/arm: animals	92	S398 sec 1
+pup A1,A2 at 12/arm: litters	28	S398 sec 1
+pup A1,A2 at 16/arm: animals	108	S398 sec 1
+pup A1,A2 at 16/arm: litters	32	S398 sec 1
+pup A1,A2 at 20/arm: animals	124	S398 sec 1
+pup A1,A2 at 20/arm: litters	37	S398 sec 1
+pup A1,A2 at 24/arm: animals	140	S398 sec 1
+pup A1,A2 at 24/arm: litters	42	S398 sec 1
+pup Stage 2 animals	44	PUP 4 (44)
+pup Stage 2 litters at KO frequency 0.065	53	PUP 7 item 4
+pup Stage 2 litters at KO frequency 0.051	68	PUP 7 item 4
+pup Stage 2 litters at KO frequency 0.195	18	PUP 7 item 4
+pup Stage 2 litters at 1/4 (planning value)	14	inference (not in any brief)
+pup Stage 1 + Stage 2 animals	120	Table A (120)
+myelin counted animals 3 arms x 8	24	MYE 4
+myelin counted + sentinels	32	MYE 4
+myelin litters (one pup per arm per litter)	8	MYE 4
+myelin FLAT option 14/arm animals	42	MYE 8 / Table C D2
+REP counted	64	REP 4 (64)
+REP scheduled nulls	53	REP 8 (53)
+REP scheduled animals (nulls + W)	68	REP 8
+REP litters mode G at 1.75 nulls/litter	31	REP 8 item 2 (31)
+REP mode R pups total	236	REP 8 (236)
+REP mode R litters	34	REP 8 (34)
+REP litters mode G at 10 pct loss	34	REP 8 (34)
+REP litters mode G at 20 pct loss	38	REP 8 (38)
+REP wild types available at 31 litters	54	REP 8 (54)
+REP with Sham	70	REP 4 (70)
+REP at 6/group counted	84	REP 8 item 6 (84 / 104)
+REP at 6/group scheduled nulls	73	REP 8 item 6 (73 / 93)
+REP at 6/group litters mode G	42	REP 8 item 6 (42 / 54)
+REP at 8/group counted	104	REP 8 item 6 (84 / 104)
+REP at 8/group scheduled nulls	93	REP 8 item 6 (73 / 93)
+REP at 8/group litters mode G	54	REP 8 item 6 (42 / 54)
+programme Stage 1 sum, slice 19	191	my sum of the per-brief rows above
+programme Stage 1 sum, slice 33	205	my sum of the per-brief rows above
+programme Stage 1 sum, slice 43	215	my sum of the per-brief rows above
+programme Stage 1 sum, slice 58	230	my sum of the per-brief rows above
+programme Stage 1 sum, slice 43 + Sham	221	my sum
+programme sum without REP, slice 19 / 43	(127, 151)	my sum
+slice litters for 19 KO animals, 1/4 cross	11	inference from PUP 4 planning value
+slice litters for 19 KO animals, 1/8 cross	22	inference
+slice litters for 33 KO animals, 1/4 cross	19	inference from PUP 4 planning value
+slice litters for 33 KO animals, 1/8 cross	38	inference
+slice litters for 43 KO animals, 1/4 cross	25	inference from PUP 4 planning value
+slice litters for 43 KO animals, 1/8 cross	50	inference
+slice litters for 58 KO animals, 1/4 cross	34	inference from PUP 4 planning value
+slice litters for 58 KO animals, 1/8 cross	67	inference
+SC13 one frequency 1/4 at P0-P1 (REP): pup litters / replacement litters (mode G) / sum	(14, 31, 45)	my recompute, both briefs priced at the same frequency
+SC13 one frequency 6.5 pct (PUP): pup litters / replacement litters (mode G) / sum	(53, 117, 170)	my recompute, both briefs priced at the same frequency
+SC13 one frequency 5.1 pct (PUP): pup litters / replacement litters (mode G) / sum	(68, 149, 217)	my recompute, both briefs priced at the same frequency
+SC13 one frequency 19.5 pct (PUP, other line): pup litters / replacement litters (mode G) / sum	(18, 39, 57)	my recompute, both briefs priced at the same frequency
+SC13 as printed in the sheet	(84, 102, 49)	sheet A.1 / Table C D21
+equivalence reach n=8: (a) pilot animals inside the final sample / (b) pilot SD independent (ADV-398 model) / (c) known margin 1.0 SD	(0.163, 0.247, 0.235)	own Monte Carlo 200000 draws, seed 420; compare PUP 220 (0.25 0.47 0.63 0.74 0.82) and S398 G1 (0.235 0.534 0.737 0.856 0.923)
+equivalence reach n=12: (a) pilot animals inside the final sample / (b) pilot SD independent (ADV-398 model) / (c) known margin 1.0 SD	(0.466, 0.466, 0.534)	own Monte Carlo 200000 draws, seed 420; compare PUP 220 (0.25 0.47 0.63 0.74 0.82) and S398 G1 (0.235 0.534 0.737 0.856 0.923)
+equivalence reach n=16: (a) pilot animals inside the final sample / (b) pilot SD independent (ADV-398 model) / (c) known margin 1.0 SD	(0.651, 0.629, 0.736)	own Monte Carlo 200000 draws, seed 420; compare PUP 220 (0.25 0.47 0.63 0.74 0.82) and S398 G1 (0.235 0.534 0.737 0.856 0.923)
+equivalence reach n=20: (a) pilot animals inside the final sample / (b) pilot SD independent (ADV-398 model) / (c) known margin 1.0 SD	(0.765, 0.742, 0.855)	own Monte Carlo 200000 draws, seed 420; compare PUP 220 (0.25 0.47 0.63 0.74 0.82) and S398 G1 (0.235 0.534 0.737 0.856 0.923)
+equivalence reach n=24: (a) pilot animals inside the final sample / (b) pilot SD independent (ADV-398 model) / (c) known margin 1.0 SD	(0.836, 0.815, 0.923)	own Monte Carlo 200000 draws, seed 420; compare PUP 220 (0.25 0.47 0.63 0.74 0.82) and S398 G1 (0.235 0.534 0.737 0.856 0.923)
