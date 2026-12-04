@@ -997,3 +997,5 @@
 {"assessment": "HOST", "id": "ADV-463", "key": "joint-plan-v1-5-align-sheet-with-index-v3-4-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:32:30Z"}
 {"assessment": "HOST", "id": "ADV-464", "key": "compound-analyses-dashboard-integration-of-codex-results-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:35:17Z"}
 {"assessment": "HOST", "id": "ADV-465", "key": "package-final-assembly-a1-v1-3-index-v3-5-page-v3-2-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:52:09Z"}
+{"assessment": "HOST", "id": "ADV-466", "key": "compound-cards-reviewed-deltas-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:56:36Z"}
+{"assessment": "HOST", "id": "ADV-467", "key": "mdt26-kainate-subunits-verification-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T19:11:05Z"}
