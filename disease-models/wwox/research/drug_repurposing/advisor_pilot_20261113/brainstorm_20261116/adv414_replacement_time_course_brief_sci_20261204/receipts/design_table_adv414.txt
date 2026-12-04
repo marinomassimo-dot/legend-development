@@ -55,7 +55,7 @@
    midbrain H     mean   2.37 SD  0.45  CV 0.19  log-SD (lognormal conversion) 0.188
    cerebellum L   mean   0.63 SD  0.12  CV 0.19  log-SD (lognormal conversion) 0.189
    cerebellum H   mean   0.47 SD  0.25  CV 0.53  log-SD (lognormal conversion) 0.499
-   bracket of log-SD: 0.152 to 0.499; median 0.322
+   bracket of log-SD: 0.152 to 0.499; median 0.308
    cells of the bracket for which a two-fold difference has power >= 0.80 at k = 4: 3 of 8 (break-even SD 0.291)
    cells of the bracket for which a two-fold difference has power >= 0.80 at k = 6: 7 of 8 (break-even SD 0.386)
 

@@ -189,7 +189,7 @@ def main():
         lsd = math.sqrt(math.log(1 + cv * cv))
         sds.append(lsd)
         P(f"   {name:14s} mean {m:6.2f} SD {s:5.2f}  CV {cv:.2f}  log-SD (lognormal conversion) {lsd:.3f}")
-    P(f"   bracket of log-SD: {min(sds):.3f} to {max(sds):.3f}; median {sorted(sds)[len(sds)//2]:.3f}")
+    P(f"   bracket of log-SD: {min(sds):.3f} to {max(sds):.3f}; median {float(np.median(sds)):.3f}")
     for k in (4, 6):
         ok = [x for x in sds if ln(2.0) / d[k] >= x]
         P(f"   cells of the bracket for which a two-fold difference has power >= 0.80 at k = {k}: {len(ok)} of {len(sds)} (break-even SD {ln(2.0)/d[k]:.3f})")
