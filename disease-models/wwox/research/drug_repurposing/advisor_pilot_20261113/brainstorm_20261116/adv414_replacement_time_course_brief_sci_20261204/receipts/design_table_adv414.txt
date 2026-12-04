@@ -1,0 +1,83 @@
+== 1. Counted animals per cell and in total (every animal is terminal: one harvest, one age)
+   ages: P5, P10, P15, P20 (time course) and P30 (bridge to the held P30 measurement)
+   arm T-L: 20 counted animals
+   arm T-H: 20 counted animals
+   arm W: 15 counted animals
+   arm N: 9 counted animals
+   counted total (no optional sham arm): 64
+   optional sham arm S (wild type, vehicle-injected, P10 and P20, 3 each): +6 -> 70
+   scheduled nulls with one spare in each P20 and P30 cell of T-L and T-H: T-L 22, T-H 22, N 9 -> 53
+
+== 2. Litters from planning values (7 pups per litter; null fraction 1/4; no prenatal or pre-injection loss assumed)
+   nulls per litter at the planning values: 1.75
+   MODE G (genotype known before injection: only nulls injected): litters = ceil(53 / 1.75) = 31
+      wild-type reference pups needed 15; available in those litters at the same values: 54.2
+   MODE R (genotype unknown at injection: pups allocated at random to class L, class H or uninjected; counted: nulls of L and H, wild types and nulls of the uninjected pups)
+      pups needed: L 88 (= 22 nulls x 4), H 88, uninjected 60 (= 15 wild types x 4; nulls among them 15, needed 9) -> 236 pups; litters = ceil(236/7) = 34
+   formula the laboratory re-runs with its own colony values: litters = ceil(scheduled nulls / (pups per litter x null fraction x (1 - loss before harvest)))
+      MODE G with loss before harvest 0%: 31 litters
+      MODE G with loss before harvest 10%: 34 litters
+      MODE G with loss before harvest 20%: 38 litters
+   extension of the cells T-L and T-H to k counted animals (spares kept: one in each of P20 and P30); W and N unchanged
+      k = 6: counted T-L 30, T-H 30, W 15, N 9 -> 84; scheduled nulls 73; litters mode G 42, mode R 46
+      k = 8: counted T-L 40, T-H 40, W 15, N 9 -> 104; scheduled nulls 93; litters mode G 54, mode R 57
+
+== 3. Smallest attainable two-sided p of an exact permutation test, unpaired, k per arm: 2 / C(2k, k)
+   k = 3: 0.1000
+   k = 4: 0.0286
+   k = 5: 0.0079
+   k = 6: 0.0022
+   k = 8: 0.0002
+   k = 3 per arm can never reach 0.05; k = 4 is the smallest group that can.
+
+== 4. Smallest standardised difference d detected with power 0.80 (exact noncentral t, two-sided alpha 0.05, unpaired, k per arm, nu = 2k-2)
+   k = 3: d = 3.071
+   k = 4: d = 2.381
+   k = 5: d = 2.024
+   k = 6: d = 1.796
+   k = 8: d = 1.507
+
+== 5. Break-even SD = |log fold change| / d  (the largest between-animal SD of the natural-log value at which that fold change is detected with power 0.80)
+   fold:         1.50   2.00   2.14   2.40   3.00
+   k = 3:       0.132  0.226  0.248  0.285  0.358
+   k = 4:       0.170  0.291  0.320  0.368  0.461
+   k = 5:       0.200  0.342  0.376  0.432  0.543
+   k = 6:       0.226  0.386  0.424  0.488  0.612
+   k = 8:       0.269  0.460  0.505  0.581  0.729
+   2.14 is the ratio of the two vector classes of the held study; 2.4 is the held high-class over low-class cortex protein ratio at P30 (11.13 / 4.73).
+
+== 6. Bracket of plausible spread from the held P30 lane table (NOT a transfer of any SD: n = 3 lanes, one blot, single wild-type lane as denominator, survivors, other laboratory, other assay)
+   cortex L       mean   4.73 SD  1.42  CV 0.30  log-SD (lognormal conversion) 0.294
+   cortex H       mean  11.13 SD  1.70  CV 0.15  log-SD (lognormal conversion) 0.152
+   hippocampus L  mean  14.30 SD  5.15  CV 0.36  log-SD (lognormal conversion) 0.349
+   hippocampus H  mean  14.03 SD  4.64  CV 0.33  log-SD (lognormal conversion) 0.322
+   midbrain L     mean   1.43 SD  0.50  CV 0.35  log-SD (lognormal conversion) 0.340
+   midbrain H     mean   2.37 SD  0.45  CV 0.19  log-SD (lognormal conversion) 0.188
+   cerebellum L   mean   0.63 SD  0.12  CV 0.19  log-SD (lognormal conversion) 0.189
+   cerebellum H   mean   0.47 SD  0.25  CV 0.53  log-SD (lognormal conversion) 0.499
+   bracket of log-SD: 0.152 to 0.499; median 0.322
+   cells of the bracket for which a two-fold difference has power >= 0.80 at k = 4: 3 of 8 (break-even SD 0.291)
+   cells of the bracket for which a two-fold difference has power >= 0.80 at k = 6: 7 of 8 (break-even SD 0.386)
+
+== 7. Reach of the 'near parity' statement: the one-sided 95 percent lower bound of the cerebellum-over-cortex ratio of the neuron fraction exceeds a margin
+   true ratio taken as 0.92 (the 2021 vector, Fig 1E / 2G, P17 and P19, n = 3 mice; a different vector and dose class), margin 0.80; log distance 0.140
+   reach at one age; rows sigma = between-animal SD of the log ratio; columns k animals per cell
+   sigma | one age: k=4 k=6 k=8 | four ages P10 to P30 (reach^4): k=4 k=6 k=8 | five ages (reach^5): k=4 k=6 k=8 | pooled over 4 ages (4k animals, nu = 4(k-1)): k=4 k=6
+   0.03  | 1.000 1.000 1.000 | 1.000 1.000 1.000 | 1.000 1.000 1.000 | 1.000 1.000
+   0.05  | 0.992 1.000 1.000 | 0.968 1.000 1.000 | 0.961 1.000 1.000 | 1.000 1.000
+   0.08  | 0.836 0.976 0.997 | 0.489 0.908 0.988 | 0.409 0.887 0.986 | 1.000 1.000
+   0.10  | 0.685 0.899 0.971 | 0.220 0.653 0.888 | 0.151 0.587 0.862 | 1.000 1.000
+   0.15  | 0.421 0.625 0.766 | 0.031 0.152 0.344 | 0.013 0.095 0.263 | 0.969 0.997
+   0.20  | 0.291 0.434 0.554 | 0.007 0.035 0.095 | 0.002 0.015 0.052 | 0.838 0.951
+   one-age reach 0.80 needs sigma <= 0.085 at k = 4
+   one-age reach 0.80 needs sigma <= 0.118 at k = 6
+   one-age reach 0.80 needs sigma <= 0.143 at k = 8
+
+== 8. Reach of the 'bulk ratio is low' statement: the one-sided 95 percent upper bound of the cerebellum-over-cortex protein ratio is below 0.5 (k = 4, one age)
+   true ratio 0.13: reach for sigma 0.2 / 0.4 / 0.6: 1.000  0.999  0.952
+   true ratio 0.04: reach for sigma 0.2 / 0.4 / 0.6: 1.000  1.000  1.000
+   true ratio 0.3: reach for sigma 0.2 / 0.4 / 0.6: 0.982  0.621  0.374
+
+== 9. Pilot rule numbers (first fill: the ages P10 and P15 of the two vector classes, 16 counted animals; blinded pooled SD of the log values, arm and age ignored, which overstates the residual SD)
+   break-even SD for a two-fold difference at k = 4: 0.291
+   break-even SD for a two-fold difference at k = 6: 0.386
