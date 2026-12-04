@@ -1,0 +1,27 @@
+A cells (counted=Y): 41 papers: 28
+B rows: 45 B rows counted (E, T1/T2, valid stratum, 4-category outcome): 41 papers with a B counted cell: 26
+B not-eligible / not_codable / other rows: [('1687473', 'not_codable', 'AMPAR'), ('8064347', 'not_eligible', 'NMDAR'), ('8799893', 'not_codable', 'NMDAR'), ('9658031', 'not_eligible', 'NMDAR')]
+B timing-P or other S rows: []
+
+CELL SET: paired 39 of 41 A cells; only A 2: [(('8064347', 'NMDAR'), 'R15', 'O', 'reduced'), (('9658031', 'NMDAR'), 'R22', 'O', 'abolished')]; only B 2: [(('16029200', 'NMDAR'), 'B34', 'O', 'unchanged'), (('2575165', 'NMDAR'), 'B08', 'A-other', 'reduced')]
+
+FIELD AGREEMENT on matched cells (exact category; species and region as classes):
+  species: 38/39=0.974 [0.865,0.999]
+  tier: 34/39=0.872 [0.726,0.957]
+  region_class: 39/39=1.000 [0.910,1.000]
+  stratum: 39/39=1.000 [0.910,1.000]
+  outcome: 39/39=1.000 [0.910,1.000]
+  M1_binary: 39/39=1.000 [0.910,1.000]
+  depth: 39/39=1.000 [0.910,1.000]
+  timing: 39/39=1.000 [0.910,1.000]
+  Cohen kappa (outcome, 4 categories): 1.000 (po 1.000, pe 0.366)
+  outcome confusion (A rows, B columns):
+   	abolished	reduced	unchanged	increased
+   abolished	18	0	0	0
+   reduced	0	13	0	0
+   unchanged	0	0	8	0
+   increased	0	0	0	0
+  outcome disagreement direction (severity rank abolished > reduced > unchanged > increased): {}
+  M1-relevant disagreements by direction: {}
+
+Disagreement rows written: 6
