@@ -1012,3 +1012,4 @@
 {"assessment": "HOST", "id": "ADV-477", "key": "changed-cards-rendered-blind-check-three-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:00:00Z"}
 {"assessment": "HOST", "id": "ADV-478", "key": "radiprodil-perampanel-round-claims-source-level-review-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:15:22Z"}
 {"assessment": "HOST", "id": "ADV-479", "key": "lonafarnib-dossier-coverage-completion-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:15:47Z"}
+{"assessment": "HOST", "id": "ADV-480", "key": "changed-cards-rendered-blind-check-remaining-three-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:22:11Z"}
