@@ -1,0 +1,48 @@
+M1 MATCH | healthy (wild-type) mouse pups
+M2 MATCH | work in a disease model, choose an amount, or study any mutant
+M3 MATCH | perfusion-fixed brain, laboratory's method
+M4 MATCH | layer 4 of the somatosensory cortex (primary), and the midline corpus 
+M5 MATCH | a satellite group never used for tissue (surgery contaminates tissue m
+M6 MATCH | a stated, identical time from the last handling to the perfusion in ev
+M7 MATCH | weight at the start of exposure and at harvest
+M8 MATCH | identical handling in all arms including vehicle
+M9 MATCH | Stage 3, a Wwox mutant line against wild-type littermates, three arms,
+M10 MATCH | The line, its onset age and its seizure monitoring are given by the or
+M11 MATCH | it is an age at which a healthy wild-type mouse has no seizure to conf
+M12 MATCH | a functional myelin readout (no sheath, conduction or behaviour is mea
+M13 MATCH | the comparator is not a placebo, it is the control for "any drug that 
+P1 MATCH | (a drop of trunk blood at the moment of decapitation, same method in a
+P2 MATCH | Weight, glucose and milk-spot are required covariates
+P3 MATCH | no value exists below P10
+P4 MATCH | Left hemisphere, immersion-fixed, cryo- or paraffin-sectioned
+P4b MATCH | 1 (never dropped)
+P5 MATCH | Remaining right hemisphere (hippocampus, cerebellum, rest)
+P5b MATCH | frozen archive for the laboratory's follow-up
+P6 MATCH | corpus callosum body at a defined coronal level
+P7 MATCH | Continuous video of every animal (harvested and satellite), litter-hou
+P8 MATCH | any change after unblinding is reported as exploratory
+P9 MATCH | interval from separation to freezing recorded for every animal and use
+P10 MATCH | if a readout moves with glucose, report it adjusted and unadjusted
+P11 MATCH | Oligodendrocyte-lineage cells keep Wwox in the neuron-targeted line
+P12 MATCH | Synapsin I Cre
+P13 MATCH | Seizure suppression has not been shown in the neuron-targeted line
+P14 MATCH | cannot succeed at 50 percent
+P16 MATCH | beginning at P9
+P17 MATCH | surgery contaminates tissue markers
+P18 MATCH | body weight and crown-rump length at harvest
+
+absence/count greps (case-insensitive), myelin brief | pup brief
+optic          0 |   0
+VEP            0 |   0
+visual         0 |   0
+retina         0 |   0
+hypothalam     0 |   0
+brainstem      0 |   0
+electron       0 |   0
+glucose        0 |   9
+feeding        0 |   1
+food intake    0 |   0
+sleep          1 |   0
+EEG            2 |   8
+
+quotes not matching: 0
