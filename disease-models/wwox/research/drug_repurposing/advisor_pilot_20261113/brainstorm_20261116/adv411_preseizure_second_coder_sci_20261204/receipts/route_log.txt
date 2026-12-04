@@ -1,0 +1,16 @@
+ADV-411 route log (SCI, 2026-12-04). One request per route per paper; a non-200 answer or a timeout ends that route and is not retried.
+
+Delegate (legend-delegate, sonnet, effort medium): PubMed connector article metadata for 15 PMIDs; PMC full text through the PubMed connector for 13 papers (read by keyword windows in the saved output); 38214769 no free text returned; 39374769 and 30593850 no PMC id. No WebFetch, no PDF, no challenge page, no refusal, no failed route (delegate report).
+
+SCI, own source checks:
+- PubMed connector convert_article_ids (32033960, 41053028): ok.
+- PubMed connector get_full_text_article PMC7132796 (Arx): ok, read in the result.
+- PubMed connector get_full_text_article PMC12501280 (Gabrg2): ok, saved by the harness, keyword windows.
+- Europe PMC search (EXT_ID) for PMC ids of 42615842, 34877936, 35501379, 41841337, 26003087, 42424614, 26961412: HTTP 200 each (lite records).
+- Europe PMC fullTextXML PMC13526221 (42615842): HTTP 200.
+- Europe PMC fullTextXML PMC8675202 (34877936): HTTP 200.
+- Europe PMC fullTextXML PMC9076538 (35501379): TIMEOUT, route ended, not retried. Read instead through PubMed connector get_full_text_article PMC9076538 (a different tool; ok).
+- Europe PMC fullTextXML PMC13285258 (41841337): HTTP 200.
+- Europe PMC fullTextXML PMC4785342 (26961412): HTTP 200.
+- Not requested: PMC13533332 (42424614) and PMC4468035 (26003087): the first returned HTTP 500 in ADV-409 (not repeated); the second is not open access.
+No challenge page and no refusal occurred. Full texts were kept only in the job temp folder, not in the repository.

@@ -1,0 +1,7 @@
+B (base, literal rule): cells 10; direction lower 2/6 = 0.333 [0.043, 0.777]; upper 3/6 = 0.500 [0.118, 0.882]; any-difference 6/10 = 0.600 [0.262, 0.878]
+B + rat oligo (strain-matched control accepted): cells 11; direction lower 2/7 = 0.286 [0.037, 0.710]; upper 3/7 = 0.429 [0.099, 0.816]; any-difference 6/11 = 0.545 [0.234, 0.833]
+B + layer thickness (tissue morphology accepted): cells 11; direction lower 2/7 = 0.286 [0.037, 0.710]; upper 3/7 = 0.429 [0.099, 0.816]; any-difference 6/11 = 0.545 [0.234, 0.833]
+B + pS6 (age accepted): cells 11; direction lower 2/6 = 0.333 [0.043, 0.777]; upper 3/6 = 0.500 [0.118, 0.882]; any-difference 7/11 = 0.636 [0.308, 0.891]
+B - Gabrg2 (two cells; ADV-409 reading): cells 8; direction lower 1/5 = 0.200 [0.005, 0.716]; upper 2/5 = 0.400 [0.053, 0.853]; any-difference 4/8 = 0.500 [0.157, 0.843]
+B - Gabrg2 + rat + layer thickness (lowest): cells 10; direction lower 1/7 = 0.143 [0.004, 0.579]; upper 2/7 = 0.286 [0.037, 0.710]; any-difference 4/10 = 0.400 [0.122, 0.738]
+B with KCC2 as deficit (ADV-409 abstract reading of that cell): cells 10; direction lower 3/6 = 0.500 [0.118, 0.882]; upper 3/6 = 0.500 [0.118, 0.882]; any-difference 7/10 = 0.700 [0.348, 0.933]

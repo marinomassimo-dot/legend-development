@@ -1,0 +1,27 @@
+id	pmid	species	model	stratum	class	pup_label	outcome	autonomy	depth	counted	note
+B01	26003087	mouse	Tsc1-GFAP cKO, cytokine mRNA 2 wk	N	signalling	-	altered-other	U	body	Y	class astro vs signalling: abstract does not decide (D08)
+B02	30593850	mouse	stargazer, AMPAR subunits PN13-15	G	neuronal	-	deficit	U	abstract	Y	agreed
+B03	41841337	mouse	Scn1a+/-, GFAP presymptomatic	G	astro	-	none	X	body	Y	agreed
+B04	41841337	mouse	Scn1a+/-, cell-layer thickness presymptomatic	G	neuronal	-	none	U	body	N	I4 literal: macroscopic layer thickness not a listed cellular readout; sensitivity (D09)
+B05	35501379	mouse	Scn8a+/mut, OPC proliferation and OL number P21	G	oligo	-	none	X	body	Y	agreed; counts not an OPC-to-differentiating ratio so PUP-oligo not assigned
+B06	35501379	rat	Wag/Rij, OPC proliferation 1.5 mo	G	oligo	-	none	X	body	N	I5 literal: Wistar is a related strain, not a littermate; pre-onset verified in body; sensitivity (D04)
+B07	34877936	mouse	Tsc1 fl/fl Camk2a-CreERT2, hippocampal RNA before onset	N	neuronal	-	altered-other	U	body	Y	stratum N: deletion in CAMK2A neurons (D03)
+B08	42615842	mouse	Tsc1-GFAP cKO, KCC2 P14	N	neuronal	-	mixed	U	body	Y	hippocampus P14 lower, cortex P14 not different (D01)
+B09	42615842	mouse	Tsc1-GFAP cKO, pS6	N	signalling	-	altered-other	U	body	N	age of the pS6 panel not confirmed; sensitivity (D02)
+B10	39374769	mouse	Scn1a E1099X/+, mTOR signalling	G	signalling	-	altered-other	U	abstract	Y	agreed
+B11	42424614	mouse	Scn1a+/-, synapse counts P13-17	G	neuronal	-	none	U	body	Y	agreed
+B12	41053028	mouse	Gabrg2+/A105T, NeuN count P7	G	neuronal	-	deficit	A	body	Y	rule text I3 satisfied by the paper's own label; onset statements contradict (D06)
+B13	41053028	mouse	Gabrg2+/A105T, chemokine and cytokine mRNA P1 P7 P14	G	signalling	-	altered-other	U	body	Y	same as B12 (D06)
+B14	32033960	mouse	Arx(GCG)10+7, apoptosis P1-P14 and NeuN P14	G	neuronal	-	mixed	X	body	N	I3: P7 at spasm onset by the paper's words; removal stands
+B15	32033960	mouse	Arx(GCG)10+7, Arx+ density P7	G	interneuron	PUP-int	deficit	A	body	N	I3: same; removal stands
+L01	26961412	mouse	Pten cKO POMC-Cre, synapse markers and mossy-fibre sprouting 6 wk	N	neuronal	-	mixed	A	body	L	onset 8-10 wk: tier L; synapse markers higher (opposite) plus sprouting (altered-other)
+L02	26961412	mouse	Pten cKO POMC-Cre, Gad67 6 wk	N	interneuron	PUP-int	none	X	body	L	body P=0.2817 against abstract 'decreased' (D11)
+L03	26961412	mouse	Pten cKO POMC-Cre, Gfap 6 wk	N	astro	-	altered-other	X	body	L	not coded by ADV-409
+L04	21962519	mouse	Cntnap2 KO, GAD1 interneurons	G	interneuron	PUP-int	deficit	U	body	L	onset over 6 months: tier L
+L05	21962519	mouse	Cntnap2 KO, neuronal positioning	G	neuronal	-	altered-other	U	body	L	positioning has no deficit direction (D11)
+L06	34826216	mouse	Scn8a N1768D, GFAP area P21-24	G	astro	-	none	X	body	L	onset 8-16 wk: tier L
+L07	38348743	mouse	Scn8a N1768D, OXPHOS pathway pre-TC	G	metabolic	-	altered-other	U	abstract	L	females up, males not stated: sex-dimorphic (D11)
+L08	38348743	mouse	Scn8a N1768D, gliosis pathway pre-TC	G	astro	-	altered-other	X	abstract	L	second coder row; ADV-409 coded one metabolic row only
+L09	38348743	mouse	Scn8a N1768D, CREB pathway pre-TC	G	signalling	-	altered-other	U	abstract	L	second coder row
+L10	38214769	mouse	Syn2 KO, endocannabinoid levels	G	metabolic	-	altered-other	U	abstract	L	tier L
+L11	38214769	mouse	Syn2 KO, CB1 distribution	G	signalling	-	altered-other	U	abstract	L	tier L
