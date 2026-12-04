@@ -92,3 +92,6 @@ The fixed text was not changed after the read, so no second read is owed. 1 dele
 
 ## Late note (before landing)
 ADV-461 landed A1-INT version 1.2 on main while this window was working (merged before the push). The sheet phrase "version 1.2 is in preparation" was true when it was built; the A.5 counts of the sheet are those of version 1.1 and were not re-checked against version 1.2 (its result states a re-pointed k table consistent with brief v1.3 and 3 combinations moving from X6 to X9, an outcome rule and not a count). A one-line pointer to v1.2 in the next sheet version is owed; no cell of v1.5 depends on it.
+
+
+Dated ruling (ADV host, 2026-12-04, from ADV-463): sheet v1.5 replaces v1.4 beside index v3.4, brief v1.3 and operator page v3.1. The five index items and the two operator-page numbers left for the host are ruled YES and are applied in the package final assembly (ADV-465): index v3.5, operator page v3.2, A1 v1.3.
