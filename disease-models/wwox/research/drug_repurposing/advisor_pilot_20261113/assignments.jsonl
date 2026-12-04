@@ -981,3 +981,4 @@
 {"assessment": "HOST", "id": "ADV-447", "key": "other-allele-classes-what-they-are-and-who-reaches-them-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:14:42Z"}
 {"assessment": "HOST", "id": "ADV-448", "key": "joint-plan-v1-4-absorb-brief-boxes-and-one-page-index-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:20:33Z"}
 {"assessment": "HOST", "id": "ADV-449", "key": "interference-test-brief-v1-1-final-cold-read-and-organoid-timing-check-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:25:54Z"}
+{"assessment": "HOST", "id": "ADV-450", "key": "lab-map-generic-capability-half-slice-and-organoid-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T15:34:44Z"}
