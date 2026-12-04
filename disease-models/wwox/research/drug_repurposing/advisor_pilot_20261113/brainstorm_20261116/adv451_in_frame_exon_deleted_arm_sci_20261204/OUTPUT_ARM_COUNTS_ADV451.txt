@@ -1,0 +1,67 @@
+A. Exon arithmetic (nt; ADV-416 section 5; exon 1 holds the start codon, exon 9 the stop codon and 3' UTR)
+  exon 7: 186 nt; mod 3 = 0; in frame = True; codons removed = 62
+  exons 6-8: 540 nt; mod 3 = 0; in frame = True; codons removed = 180
+  exons 5-8: 647 nt; mod 3 = 2; in frame = False; codons removed = n/a (frameshift)
+  exon 6: 89 nt; mod 3 = 2; in frame = False; codons removed = n/a (frameshift)
+  exon 8: 265 nt; mod 3 = 1; in frame = False; codons removed = n/a (frameshift)
+
+  Deleted segments (ADV-447 T1) and the products:
+  exons 6-8: residues 173-352 = 180 deleted; product = 234 residues; mass shift about 20 kDa (110 Da per residue, rough)
+     c. check: exons 6-8 nt removed = 540
+  exon 7: residues 203-264 = 62 deleted; product = 352 residues; mass shift about 7 kDa (110 Da per residue, rough)
+     c. check: exon 7 nt removed = 186
+
+  Where the held residues of the brief sit relative to the deleted segments:
+  Q230 (Q230P allele)        inside exons 6-8 segment: True   inside exon 7 segment: True 
+  N232 (D candidate)         inside exons 6-8 segment: True   inside exon 7 segment: True 
+  S260 (D candidate)         inside exons 6-8 segment: True   inside exon 7 segment: True 
+  Y293 (D candidate)         inside exons 6-8 segment: True   inside exon 7 segment: False
+  K297 (D candidate)         inside exons 6-8 segment: True   inside exon 7 segment: False
+  P47 (P47T allele; WW1)     inside exons 6-8 segment: False  inside exon 7 segment: False
+  G372 (G372R allele)        inside exons 6-8 segment: False  inside exon 7 segment: False
+  Retained N-terminal reagents (epitope census A1, A2, A6) against both segments (start of the earliest segment = 173):
+  A1 HPA050992 aa 32-110: wholly before 173 = True
+  A2 Aldaz-lab aa 16-93: wholly before 173 = True
+  A6 exons 1-5 aa 1-172: wholly before 173 = True
+  A5 exons 1-7 (aa 1 to about 280) overlaps both segments: True
+  Retained C-terminal stretch: exons 6-8 product 62 residues (353-414); exon 7 product 150 residues (265-414)
+
+B. Check of the reach function against the brief's printed numbers
+  zero-shift reach per df (must be 0.050): {2: 0.05, 3: 0.05, 4: 0.05, 5: 0.05, 6: 0.05, 7: 0.05}
+  Table 2 k=3 SD=0.08: mine (0.902, 0.758, 0.515) printed (0.902, 0.758, 0.515) MATCH
+  Table 2 k=3 SD=0.1: mine (0.782, 0.612, 0.393) printed (0.782, 0.612, 0.393) MATCH
+  Table 2 k=4 SD=0.1: mine (0.95, 0.826, 0.565) printed (0.95, 0.826, 0.565) MATCH
+  Table 2 k=6 SD=0.15: mine (0.928, 0.776, 0.506) printed (0.928, 0.776, 0.506) MATCH
+  Table 2b (20 rows) k=3 SD=0.06: mine 0.7 printed 0.7
+  Table 2b (20 rows) k=4 SD=0.08: mine 0.85 printed 0.85
+  Table 2b (20 rows) k=5 SD=0.1: mine 0.83 printed 0.83
+  Table 2b (20 rows) k=6 SD=0.12: mine 0.76 printed 0.76
+  Table 2b (20 rows) k=8 SD=0.12: mine 0.98 printed 0.98
+  Table 2b (20 rows) k=8 SD=0.15: mine 0.71 printed 0.71
+  ALL PRINTED CELLS REPRODUCED: True
+  ADV-449 D5 cell, k=7 SD=0.12, 20 rows: 0.92 (ADV-449 printed 0.92)
+
+C. Smallest k (grid 3-8 with 7) with product of one-row reaches >= 0.80, true ratio 1.00, independence assumed
+   rows: brief v1.1 per allele 20 (two Q3 domains); this arm per product 16 (WW1 readout only); per product + the shared Q4 rows 28
+   planning SD | 20 rows (brief) | 16 rows (arm product) | 28 rows (arm product + shared Q4) | 35 rows (ADV-449 count)
+   0.06        | k=4 (product 1.0) | k=4 (product 1.0) | k=4 (product 1.0) | k=4 (product 0.99)
+   0.08        | k=4 (product 0.85) | k=4 (product 0.88) | k=5 (product 0.99) | k=5 (product 0.98)
+   0.10        | k=5 (product 0.83) | k=5 (product 0.86) | k=6 (product 0.96) | k=6 (product 0.95)
+   0.12        | k=7 (product 0.92) | k=6 (product 0.8) | k=7 (product 0.89) | k=7 (product 0.87)
+   0.15        | k=>8 (product 0.71) | k=>8 (product 0.76) | k=>8 (product 0.62) | k=>8 (product 0.55)
+   Reading: the arm adds no row beyond its own 16; a stage's k is set by the same rule from the measured spread, so the arm does not raise k;
+   it raises the number of whole-product rows the programme must read, each product being judged alone (alleles and products are never pooled).
+
+D. Condition counts (brief v1.1 sections 4 and 8; ADV-449 reproduced them)
+  v1.1 stage 1 = 19 per run, stage 2 = 27 per run; qualification 12 x 4 = 48 (unchanged by the arm)
+  per product: 8 conditions (step A 2: V0, V0-swap; step B 6: four ratios, 1:1 at H2, MIX)
+  Option 1 (fold into stage 2, both products, full): stage 2 per run = 43 ; delta per run = 16
+  Option 2 (own stage 3, both products): per run = 27 (shared 11 repeated)
+  Option 3 (gated): step A for both products rides in stage 1 (+4 per run), step B added to stage 2 per product that passes V2 (+6 per run per product)
+
+  k  | v1.1 after qualification | Opt 1 delta | Opt 1 total | Opt 2 delta | Opt 2 total | Opt 3 step A delta | Opt 3 step B delta (1 product / 2) | Opt 3 max total
+  3  |                      138 |          48 |         186 |          81 |         219 |                 12 |               18 / 36             | 186
+  5  |                      230 |          80 |         310 |         135 |         365 |                 20 |               30 / 60             | 310
+  Independent runs: unchanged by Option 1 and Option 3 (the arm joins existing stages); Option 2 adds k runs (3 -> 13 in all, 5 -> 19 with 4 qualification runs).
+  Constructs: brief 'about 16'; the arm adds 4 (two products, each with tag B and tag A); no other construct, no new host, no new qualification run.
+  Wells: at least two per condition (brief), so wells = 2 x conditions. Animals: 0.
