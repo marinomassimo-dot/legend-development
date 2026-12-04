@@ -995,3 +995,4 @@
 {"assessment": "HOST", "id": "ADV-461", "key": "a1-v1-2-and-eighth-partner-copy-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:16:37Z"}
 {"assessment": "HOST", "id": "ADV-462", "key": "index-q3-pup-remainder-and-owner-repairs-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:16:40Z"}
 {"assessment": "HOST", "id": "ADV-463", "key": "joint-plan-v1-5-align-sheet-with-index-v3-4-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:32:30Z"}
+{"assessment": "HOST", "id": "ADV-464", "key": "compound-analyses-dashboard-integration-of-codex-results-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T18:35:17Z"}
