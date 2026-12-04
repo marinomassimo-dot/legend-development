@@ -1,0 +1,18 @@
+Targeted comparisonPerampanel
+Seizure circuits
+Comparator for AMPA and kainate effects
+Why it matters
+It makes it possible to ask whether postsynaptic suppression and presynaptic effects on glutamate release point in the same direction.
+What is still uncertain
+A juvenile mouse RNA signal for one kainate-receptor isoform is model-specific. Its sign does not establish a functional drug effect. In the Breton voltage-clamp data the intercepts of +6, −31 and −36 mV are estimated reversal values of the clamped signal, not membrane potentials, and do not separate AMPA, kainate, NMDA or circuit contributions. Perampanel action at kainate receptors depends on subunit and preparation, and engagement in Wwox cortex is not shown. Subunit transcripts, mRNA only: in bulk mouse cortex and hippocampus at P17 (four series, 2 to 4 animals per arm) and adult P47T forebrain (5 against 5 animals), Grik5 mRNA is about 14 to 41 times Grik1 mRNA, which is also the baseline of the control arms; the human organoid (143-fold on a few dozen reads) and P47T cerebellum (3.6-fold) lie outside that band. Units (TPM or CPM) and ages differ across series, the three P47T regions are the same animals, and the single-nucleus data are one pool per arm. In adult wild-type mouse hippocampus and cerebellum protein, GluK2 and GluK3 are the major subunits, GluK5 additional, GluK4 very low and GluK1 undetectable, so an mRNA hierarchy is not a receptor hierarchy; GluK4 and GluK5 each need a GluK1 to GluK3 partner. A link between WWOX and Neto is a hypothesis only: no PPxY motif in GRIK1 to GRIK5, a PPHY motif in NETO1 and NETO2, no WWOX–NETO record, and the motif argument excludes only the canonical route.
+What would move it forward
+Compare presynaptic release and postsynaptic currents at comparable burst suppression. Keep early recruitment common, report currents and inhibitory recruitment in absolute terms, and use an AMPA reference to separate the kainate share.
+Link to this analysisRelated investigation
+Evidence and scientific detail
+Highest priority for testing two potentially opposing hippocampal effects. The juvenile Grik1c-like insert estimate rose 17.0 percentage points in neuronal-deletion hippocampus. Adult P47T junction counts had the same sign but missed the prespecified coverage threshold. The myelin-stage signature was shared with acquired injury.
+Research question At juvenile CA3 output measure presynaptic glutamate release under selective GluK1 antagonism and perampanel while measuring postsynaptic kainate/AMPA currents separately. Hold burst suppression comparable.
+Kainate circuit analysis
+Perampanel correction
+Human AMPA splice coverage
+Stage-resolved comparison
+Reviewed corrections, 2026-12-04
