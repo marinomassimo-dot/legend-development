@@ -13,8 +13,8 @@ O = os.path.join(B, "adv446_lab_map_public_record_sci_20261204")
 I = os.path.join(O, "delegate_blind", "input")
 os.makedirs(I, exist_ok=True)
 shutil.copy(os.path.join(O, "MAP_LABORATORY_LEADS_BY_BRIEF_ADV446_20261204.md"), os.path.join(I, "MAP.md"))
-for n in ["pubmed_records_batch1_20261204.tsv", "pubmed_queries_batch2_20261204.tsv", "pubmed_queries_batch3_20261204.tsv",
-          "pubmed_queries_batch4_20261204.tsv", "mgi_wwox_alleles_20261204.tsv", "imsr_gene_level_wwox_20261204.tsv"]:
+for n in ["pubmed_records_batch1_20261204.tsv", "pubmed_queries_batch2_20261204.txt", "pubmed_queries_batch3_20261204.txt",
+          "pubmed_queries_batch4_20261204.txt", "mgi_wwox_alleles_20261204.txt", "imsr_gene_level_wwox_20261204.txt"]:
     shutil.copy(os.path.join(O, "receipts", n), os.path.join(I, n))
 shutil.copy(glob.glob(os.path.join(B, "adv434*", "PARTNER_INDEX_V3_1_20261204.md"))[0], os.path.join(I, "CITED_partner_index_v3_1.md"))
 shutil.copy(glob.glob(os.path.join(B, "adv393*", "RESULT_ADV393_SCI_20261203.md"))[0], os.path.join(I, "CITED_ADV393_result.md"))
