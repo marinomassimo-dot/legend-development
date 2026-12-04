@@ -1,0 +1,9 @@
+TABLE A: 'not one of the four briefs' -> 'five briefs'
+TABLE A: 'six open routes' now cites R402:7-8 for the count and RNA:145 only for the login
+TABLE A: internal receipt path removed
+TABLE B: copied verbatim
+TABLE C: D7 'blocks B1, B2, S2' defined
+SHEET: title and header paragraph replaced (internal paths, receipts, prediction files, other versions removed)
+SHEET: section 0 heading says it may be skipped
+SHEET: B.3 vocabulary defined in place of 'as v1.1'
+SHEET: sections B.4 and Validation rule removed from the sent copy (internal records)

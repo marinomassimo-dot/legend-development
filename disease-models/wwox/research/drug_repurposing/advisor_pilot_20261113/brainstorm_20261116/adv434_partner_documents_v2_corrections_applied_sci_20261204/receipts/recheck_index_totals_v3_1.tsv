@@ -1,0 +1,47 @@
+item	computed	printed	result
+pup 24 knockouts at 0.25	14	14	MATCH
+replacement 53 nulls at 0.25	31	31	MATCH
+sum at 0.25	45	45	MATCH
+pup 24 knockouts at 0.195	18	18	MATCH
+replacement 53 nulls at 0.195	39	39	MATCH
+sum at 0.195	57	57	MATCH
+pup 24 knockouts at 0.065	53	53	MATCH
+replacement 53 nulls at 0.065	117	117	MATCH
+sum at 0.065	170	170	MATCH
+pup 24 knockouts at 0.051	68	68	MATCH
+replacement 53 nulls at 0.051	149	149	MATCH
+sum at 0.051	217	217	MATCH
+pup null Stage 2 animals	44	44	MATCH
+replacement scheduled animals (53 nulls + 15 wild types)	68	68	MATCH
+slice 19 animals, 1/4 cross	11	11	MATCH
+slice 19 animals, 1/8 cross	22	22	MATCH
+slice 33 animals, 1/4 cross	19	19	MATCH
+slice 33 animals, 1/8 cross	38	38	MATCH
+slice 43 animals, 1/4 cross	25	25	MATCH
+slice 43 animals, 1/8 cross	50	50	MATCH
+slice 58 animals, 1/4 cross	34	34	MATCH
+slice 58 animals, 1/8 cross	67	67	MATCH
+pup 40 knockouts, 1/4	23	23	MATCH
+pup 40 knockouts, 1/8	46	46	MATCH
+one colony 1/4: 23 + 11	34	34	MATCH
+one colony 1/4: 23 + 34	57	57	MATCH
+one colony 1/8: 46 + 22	68	68	MATCH
+one colony 1/8: 46 + 67	113	113	MATCH
+replacement mode G 53 nulls at 1/4	31	31	MATCH
+replacement 64 counted + 4 spares	68	68	MATCH
+myelin 24 + 8 sentinels	32	32	MATCH
+pup knockouts: 5 groups of 8	40	40	MATCH
+pup controls: 4 arms of 8 + 4 satellite	36	36	MATCH
+pup animals	76	76	MATCH
+RNA preparations per host	39	39	MATCH
+RNA preparations two hosts	78	78	MATCH
+sharing rows kept: 22 - 14	8	8	MATCH
+sharing rows that make shares: 8 - 1 coordination note	7	7	MATCH
+shares: 7 rows less one doubled (SC4b with SC15)	6	6	MATCH
+decisions: 22 ready + 3 deferred	25	25	MATCH
+owners: 15 funder + 3 brief owners + 7 laboratory	25	25	MATCH
+addendum, gate 0 + core, 4 lines (index: 51)	51	51	MATCH
+addendum, gate 0 + core, 5 lines (index: 63)	63	63	MATCH
+addendum, at most with extensions, 5 lines (index: 111)	111	111	MATCH
+addendum, at most with extensions, 4 lines (index: 99)	99	99	MATCH
+# 45 rows, 45 MATCH, 0 DIFF
