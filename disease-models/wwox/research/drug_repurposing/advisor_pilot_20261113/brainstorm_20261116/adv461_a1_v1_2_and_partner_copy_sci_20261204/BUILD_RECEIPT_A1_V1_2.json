@@ -1,0 +1,184 @@
+{
+ "input": "ADDENDUM_A1_V1_1_IN_FRAME_EXON_DELETED_PRODUCTS_TO_THE_INTERFERENCE_TEST_20261204.md",
+ "input_sha256": "a393c389bc3167042847a1357eedcefa6104f7b6ba80c76aac021de59c640a53",
+ "replacements": [
+  {
+   "id": "H1",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPe1",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPe2",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "H2",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W4W5",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPb1",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPa",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPe3",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W7",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W3",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W2label",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPb2",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W11",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPc1",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPd1",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPd2",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W1a",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W1b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPc2",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPc3",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPc4",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPc5",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPc6",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPc7",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPc8",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPb3",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W2step4",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W2step5",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W2row",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W8",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W2A8",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "W6",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPb4",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPb6",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "RPb7W1",
+   "expected": 1,
+   "found_before_applying": 1
+  }
+ ],
+ "output": "ADDENDUM_A1_V1_2_IN_FRAME_EXON_DELETED_PRODUCTS_TO_THE_INTERFERENCE_TEST_20261204.md",
+ "output_sha256": "432eddc197c40ca2c191cee056c0b4fff4b18b4b32c741d678ee1ab101d21eb7",
+ "n_replacements": 35
+}

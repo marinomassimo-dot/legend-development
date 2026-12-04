@@ -1,0 +1,15 @@
+combinations: 8064
+version 1.1 reproduced: {'X0': 4032, 'X1': 1008, 'X2': 4, 'X3': 1, 'X4': 288, 'X5': 108, 'X6': 12, 'X7': 972, 'X8': 1188, 'X9': 451} -> equals the ADV-458 output: True
+version 1.2:            {'X0': 4032, 'X1': 1008, 'X2': 4, 'X3': 1, 'X4': 288, 'X5': 108, 'X6': 9, 'X7': 972, 'X8': 1188, 'X9': 454}
+combinations with no outcome: 0 ; every combination in exactly one outcome (procedure is a function): True
+
+changes v1.1 -> v1.2 (outcome in v1.1, outcome in v1.2, rows state): count
+   ('X6', 'X9', 'NS_OR_SIGNAL') 3
+combinations that move X6 -> X9: 3
+any other change: 0
+E-local: every moved combination has rows NS_OR_SIGNAL and moves X6 -> X9: True
+X6 of v1.2 by rows state: {'ALL4': 3, 'REACHED_SOME': 3, 'REACHED_NONE': 3}  (E-hidden: REACHED_NONE present -> True )
+acceptance violations (no-effect outcome without V3a, V3b per molecule, Q4 EQUIVALENT, Q3 run, nothing confirmed): 0
+no-effect outcomes by (outcome, V3a, V3b, Q4, config): {('X2', True, 'PM', 'EQUIV', 'Q3_RUN'): 4, ('X3', True, 'PM', 'EQUIV', 'Q3_RUN'): 1, ('X6', True, 'PM', 'EQUIV', 'Q3_RUN'): 9}
+every no-effect outcome has V3a True, V3b PM, Q4 EQUIV, config Q3_RUN: True
+not applied, for ADV: {"X6->X9 if 'at least one ratio reached' were added": 3}

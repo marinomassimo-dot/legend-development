@@ -1,0 +1,8 @@
+t critical one-sided 95 percent: {2: 2.92, 3: 2.3534, 4: 2.1318, 5: 2.015, 6: 1.9432, 7: 1.8946}
+check against brief v1.3 Table 2 printed cells: k=3 sd .08 0.902; k=3 sd .10 0.782; k=4 sd .10 0.950; k=6 sd .15 0.928: 0.902 0.782 0.95 0.928
+rows 16: smallest k at sd [0.06, 0.08, 0.1, 0.12, 0.15] -> [4, 4, 5, 6, 'above 8']
+rows 21: smallest k at sd [0.06, 0.08, 0.1, 0.12, 0.15] -> [4, 4, 5, 7, 'above 8']
+rows 28: smallest k at sd [0.06, 0.08, 0.1, 0.12, 0.15] -> [4, 5, 6, 7, 'above 8']
+rows 35: smallest k at sd [0.06, 0.08, 0.1, 0.12, 0.15] -> [4, 5, 6, 7, 'above 8']
+brief v1.3 Table 3 printed (35 rows): 4, 5, 6, 7, above 8; (28): 4, 5, 6, 7, above 8; (21): 4, 4, 5, 7, above 8
+35 rows, sd 0.06, k=3 product (printed 0.54): 0.54 ; sd 0.08 k=4 (printed 0.75): 0.75 ; sd 0.10 k=5 (0.72): 0.72 ; sd 0.12 k=6 (0.62), k=7 (0.87): 0.62 0.87 ; sd 0.15 k=8 (0.55): 0.55

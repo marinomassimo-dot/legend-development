@@ -1,0 +1,15 @@
+
+---
+
+## Annex: the codes and numbers of Section A10
+
+Added for the partner; nothing above this line changes meaning except the removal of internal ids, the file reference in the first paragraph and one pointer in Section A10. Section A10 uses four codes of the partner index page (`PARTNER_INDEX_V3_3_20261204.md` of this package, whose own Annex keys every code) and a numbering of sharing candidates. Nothing in Section A10 asks anything of the laboratory; the table below says who answers each code on the index page.
+
+| Code | Kind | Who answers | What it is |
+|---|---|---|---|
+| D23 | decision | funder (the laboratory proposes, the funder acknowledges in writing) | the equivalence margin M of the sixth brief |
+| D24 | decision | funder | runs per variant stage in the sixth brief: accept the floor of 3, or buy the k that the qualification's planning SD requires |
+| L13 | information request | laboratory | the null host (supplier and edit of the candidate lines) and the functional readout per domain, the first WW domain and the catalytic domain (questions 6 and 7) |
+| PQ6 | question | laboratory | question 6 of the eight questions of the index page; it asks the information request L13 |
+
+**SC21 to SC24** are the sender's numbering of four possibilities for sharing work between briefs; Section A10 states each in words, and none needs an answer. The heading "Item (v1.4 ids)" of that table names the version of the sender's joint plan in which the candidates are numbered.

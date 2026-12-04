@@ -1,0 +1,9 @@
+1. mapping rows 13; removed fragment missing from the running multiset: False; number check PASS; label check PASS (source numbers 1094, copy numbers 1096; source labels 655, copy labels 656)
+2. copy ends with the annex file byte for byte: True; lines before the annex 206 vs source 206
+3. annex numbers: per-code glosses found in their Table C row or the copy: PASS; other annex numbers not in the copy body: []
+4. residual internal ids in the copy: 0
+5. v1.1 sha a393c389bc31 (expected a393c389bc31): True; v1.2 sha matches the build receipt: True
+   git: modified or deleted tracked files under the brainstorm folder: 0 []
+6. v1.1 -> v1.2 (informational): numbers added {'0': 2, '0.089': 1, '0.175': 1, '0.357': 1, '0.700': 1, '0.714': 1, '008': 1, '1': 4, '1.2': 2, '1.3': 8, '1.4': 1, '1.400': 1, '10': 1, '11719429': 1, '13': 1, '2': 5, '2.143': 1, '23': 1, '24': 1, '25': 1, '2656620': 1, '28': 4, '3': 6, '35': 5, '4': 1, '4.200': 1, '4280076': 1, '5': 4, '50': 1, '557': 1, '6': 8, '6230': 1, '67': 1, '8': 8, '891987': 1}; numbers removed {'0.08': 1, '0.10': 1, '0.12': 1, '007': 1, '1.1': 3, '1.5': 2, '20': 2, '3668': 1, '65274242': 1, '76': 1, '995515': 1}
+   codes added {'A1': 3, 'A10': 1, 'A2': 2, 'A3': 1, 'A5': 1, 'A6': 1, 'A8': 1, 'AV2': 1, 'CR': 1, 'D1': 1, 'D2': 1, 'D23': 1, 'D24': 1, 'DETECTED': 2, 'EQUIVALENT': 6, 'GO': 4, 'IC': 2, 'L1': 1, 'L13': 1, 'L2': 1, 'LOW': 1, 'NO-GO': 2, 'NOT': 3, 'PMID': 1, 'PQ6': 1, 'Q3': 3, 'Q4': 3, 'SDR': 1, 'SHOWN': 1, 'SIGNAL': 1, 'V0': 2, 'V1': 1, 'WW1': 1, 'X0': 1, 'X8': 1, 'X9': 1}; codes removed {'A9': 1, 'ABSENT': 2, 'UNSETTLED': 1, 'V3b': 1}
+RESULT PASS
