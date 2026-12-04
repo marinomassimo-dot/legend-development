@@ -1,0 +1,10 @@
+gene	mouse4_mean_log2FC	mouse4_n_negative	mouse4_stouffer_z	P47T3_mean_log2FC	P47T3_n_negative	P47T3_stouffer_z_if_independent	P47T3_mean_z_if_same_animals_fully_correlated
+Grik1	0.02501	3	1.301	0.07218	1	0.8762	0.5059
+Grik2	-0.3833	4	-3.19	-0.2585	3	-3.867	-2.233
+Grik3	-0.5527	4	-8.99	-0.2165	3	-3.019	-1.743
+Grik4	-0.2852	4	-2.685	0.04466	1	0.6712	0.3875
+Grik5	0.2191	1	2.93	0.04377	1	1.034	0.5968
+Neto1	-0.2105	3	-1.331	-0.09745	2	-1.419	-0.8194
+Neto2	-0.3905	4	-4.938	-0.1297	3	-1.754	-1.013
+Slc12a5	-0.3533	3	-5.782	-0.2069	3	-3.139	-1.812
+Mbp	-1.708	4	-8.806	-0.5799	3	-3.818	-2.204
