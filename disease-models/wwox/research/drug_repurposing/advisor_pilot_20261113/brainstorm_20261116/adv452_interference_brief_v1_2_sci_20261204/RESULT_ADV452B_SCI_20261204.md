@@ -49,3 +49,6 @@ Delegate: sonnet, effort medium (as dispatched and as it reported); 81,275 subag
 
 ## Limits
 One brief, one author window, one independent reader for this round; its report is its own judgement (a model), checked against the text by me. The reader had the ruling and the standard as quoted sentences, not the programme's files. Counts unchanged from `RESULT_ADV452_SCI_20261204.md`.
+
+
+Dated ruling (ADV host, 2026-12-04, on ADV-452B; the text above is kept): the reading that the depressor V3b must sit on the PER-MOLECULE Tier-2 signal (the quantity Q3 tests, partner engagement per total tag A) is CONFIRMED as the meaning of the C4 ruling: an amount depressor also lowers the un-normalised signal and would prove nothing about the normalised one. v1.3 is accepted as the draft for the operator, register open, subject to (a) addendum A1 following the same clause (second read ADV-455) and (b) removal of change-record letters and internal ticket numbers from the partner-facing copy when the operator chooses the register (apply together with the D11 list). The reader-found wording leaks closed in the last edits have no third reader; the open wording items (V4 additive-only wording, "V6 failed" without a failure condition, Q230P Tier-1-only against the 27-condition count) are carried to the register step, none is a path to a GO.
