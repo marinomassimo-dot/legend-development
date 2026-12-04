@@ -1,0 +1,3 @@
+before ADV-429: cells total 88 = 11 lines x 8; reached 69 (A 11, C 58); non-null reached 62; in-class 4 = 6.5 percent; in-class cells [('L02', 'MSD'), ('L08', 'MWW'), ('L11', 'MSD'), ('L11', 'MWW')]
+cells removed by the narrowing: [('L08', 'NSE'), ('L08', 'SPL'), ('L08', 'MWW'), ('L08', 'MSD')]
+after ADV-429: cells total 88 = 11 lines x 8; reached 65 (A 11, C 54); non-null reached 58; in-class 3 = 5.2 percent; in-class cells [('L02', 'MSD'), ('L11', 'MSD'), ('L11', 'MWW')]

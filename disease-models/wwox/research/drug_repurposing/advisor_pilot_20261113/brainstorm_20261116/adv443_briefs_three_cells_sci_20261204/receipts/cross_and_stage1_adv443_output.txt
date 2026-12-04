@@ -1,0 +1,69 @@
+# ADV-443 cell 2: control classes by cross (Mendelian enumeration over 16 gamete pairs)
+
+X1 = brief section 3 cross: parent 1 FW Cre +, parent 2 FF Cre -
+  Cre+     floxed/floxed             1/4 = 0.2500  <- KNOCKOUT
+  Cre+     floxed/wild-type          1/4 = 0.2500
+  Cre-     floxed/floxed             1/4 = 0.2500
+  Cre-     floxed/wild-type          1/4 = 0.2500
+  knockout share 1/4 = 0.2500; knockouts per litter of 7: 1.7500; litters for 8 knockouts: 8/1.7500 = 4.57 -> 5
+  Cre-positive wild-type/wild-type (S-WT of Breton 2021) share: 0 = 0.0000
+  Cre-negative floxed/floxed share: 1/4; Cre-positive floxed/wild-type (any Cre copy number): 1/4
+
+X1b = Cre carried by the floxed/floxed parent: parent 1 FF Cre +, parent 2 FW Cre -
+  Cre+     floxed/floxed             1/4 = 0.2500  <- KNOCKOUT
+  Cre+     floxed/wild-type          1/4 = 0.2500
+  Cre-     floxed/floxed             1/4 = 0.2500
+  Cre-     floxed/wild-type          1/4 = 0.2500
+  knockout share 1/4 = 0.2500; knockouts per litter of 7: 1.7500; litters for 8 knockouts: 8/1.7500 = 4.57 -> 5
+  Cre-positive wild-type/wild-type (S-WT of Breton 2021) share: 0 = 0.0000
+  Cre-negative floxed/floxed share: 1/4; Cre-positive floxed/wild-type (any Cre copy number): 1/4
+
+X2 = both parents floxed/wild-type, one Cre-positive: parent 1 FW Cre +, parent 2 FW Cre -
+  Cre+     floxed/floxed             1/8 = 0.1250  <- KNOCKOUT
+  Cre+     floxed/wild-type          1/4 = 0.2500
+  Cre+     wild-type/wild-type       1/8 = 0.1250
+  Cre-     floxed/floxed             1/8 = 0.1250
+  Cre-     floxed/wild-type          1/4 = 0.2500
+  Cre-     wild-type/wild-type       1/8 = 0.1250
+  knockout share 1/8 = 0.1250; knockouts per litter of 7: 0.8750; litters for 8 knockouts: 8/0.8750 = 9.14 -> 10
+  Cre-positive wild-type/wild-type (S-WT of Breton 2021) share: 1/8 = 0.1250
+  Cre-negative floxed/floxed share: 1/8; Cre-positive floxed/wild-type (any Cre copy number): 1/4
+
+X3 = both parents floxed/wild-type, both Cre-positive (transgene copy number then mixed): parent 1 FW Cre +, parent 2 FW Cre +
+  Cre+     floxed/floxed             1/8 = 0.1250  <- KNOCKOUT
+  Cre+     floxed/wild-type          1/4 = 0.2500
+  Cre+     wild-type/wild-type       1/8 = 0.1250
+  Cre-     floxed/floxed            1/16 = 0.0625
+  Cre-     floxed/wild-type          1/8 = 0.1250
+  Cre-     wild-type/wild-type      1/16 = 0.0625
+  Cre/Cre  floxed/floxed            1/16 = 0.0625  <- KNOCKOUT
+  Cre/Cre  floxed/wild-type          1/8 = 0.1250
+  Cre/Cre  wild-type/wild-type      1/16 = 0.0625
+  knockout share 3/16 = 0.1875; knockouts per litter of 7: 1.3125; litters for 8 knockouts: 8/1.3125 = 6.10 -> 7
+  Cre-positive wild-type/wild-type (S-WT of Breton 2021) share: 3/16 = 0.1875
+  Cre-negative floxed/floxed share: 1/16; Cre-positive floxed/wild-type (any Cre copy number): 3/8
+
+# ADV-443 cell 3: slice Stage 1 arithmetic (inputs: 36 of 42 knockout slices burst = 6/7; 42 slices from 24 animals = 1.75 per animal)
+
+## Definition 1: brief section 10.3 table row 'Stage 1' (time control, complete block, competitive antagonist at B = 0.25, 0.5, 0.75; 5 arm-levels)
+  11 bursting per arm-level -> 13 cut per arm-level -> 65 slices -> 38 animals   (brief prints 65/130/25 slices; 38/75/15 animals)
+  22 bursting per arm-level -> 26 cut per arm-level -> 130 slices -> 75 animals   (brief prints 65/130/25 slices; 38/75/15 animals)
+  4 bursting per arm-level -> 5 cut per arm-level -> 25 slices -> 15 animals   (brief prints 65/130/25 slices; 38/75/15 animals)
+
+## Definition 2: brief section 10.3 last table row (same five arm-levels; 11 or 22 bursting at the middle level, 4 at the other four)
+  middle 11: 13 + 4 x 5 = 33 slices -> 19 animals   (brief prints 33/46 slices; 19/27 animals)
+  middle 22: 26 + 4 x 5 = 46 slices -> 27 animals   (brief prints 33/46 slices; 19/27 animals)
+
+## Definition 3: brief section 10.3 series-slice sentence (one slice carries baseline, three levels and complete block; plus time-control slices)
+  13 series + 13 time control = 26 slices -> 15 animals   (brief prints 26 and 15)
+
+## Definition 4: addendum Stage 1 (vehicle, complete NMDAR block, AMPAR arm), also the Stage 1 of ADV-403 and of joint plan v1.2.1
+  existing budget, 9 bursting per arm: 3 x 11 = 33 slices -> 19 animals   (addendum prints 11 per arm and 19 animals)
+  clustered reference, 13 bursting per arm: 3 x 16 = 48 slices -> 28 animals   (addendum prints 28 animals clustered)
+  ADV-403 sizing of the AMPAR arm (A3) only; time control (A1) and complete block (A2) stay at 9 bursting = 11 cut:
+    30 bursting (R3 at correlation 0.5), all verified: 11 + 11 + 35 = 57 slices -> 33 animals
+    20 bursting (R3 at correlation 0), all verified: 11 + 11 + 24 = 46 slices -> 27 animals
+    30 bursting, verified share 0.68: 11 + 11 + 52 = 74 slices -> 43 animals
+    30 bursting, verified share 0.45: 11 + 11 + 78 = 100 slices -> 58 animals
+
+  57 = 11 + 11 + 35, 35 = 30 / (6/7); coincidence noted: 3 x 19 = 57 as well, but no sizing rule gives 19 slices per arm (19 is an animal count).
