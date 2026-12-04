@@ -1,0 +1,15 @@
+# ADV-481 predictions (2026-12-04), fixed before any source was opened and before any edit
+
+Research use only. Not medical advice. No dose, concentration or exposure figure of any drug appears here.
+
+What I had seen when I wrote this: the assignment, ADV-477_result.md (its REPAIR list), the three reviewed_delta notes, the three register rows and the two checkpoint entries (README lines 450, 452) as they stand on main f1f5158f0. No primary paper, no figure. (The first attempt to save this file was refused by the harness's worktree check, so it was saved by the Write tool a few minutes later; no source had been opened in between.)
+
+| # | Prediction | Counterexample that would reject it |
+|---|---|---|
+| P1 | Of the 17 items, 14 to 15 settle fully from open sources (PMC full text of Wang 2012 and Cheng 2020, Bretón 2021 Table 1, PubMed abstracts). Unsettled or only partly settled: R-T4 (the Engel primary may be abstract-only and the "counts read from a graph" detail needs the paper), R-L3 (Zhong 2026 primary), and R-G1's antecedent, which cannot be settled because the model is private; for G1 the card says what it may say and removes nothing true. | Engel and Zhong full texts open and all details checkable (then 16 to 17 settle) or Fig. 4b not open (then fewer) |
+| P2 | R-T2 explanation A: Wang 2012 Fig. 4b is a cell-free recombinant kinase assay in which GST-WWOX lowers phosphorylation of Tau at both S396 and S404 (so "SH-SY5Y cells only" is false). Explanation B: the earlier text merged Fig. 1d (cells) with the whole paper (the IT44 correction of 2026-11-28 touched only Fig. 7c). Observable under A: a gel with pS396 and pS404 bands falling as GST-WWOX rises, no cells in the lane description. | Fig. 4b legend describing a cell lysate, or one site only |
+| P3 | No repair changes a printed number: −73.62, −79.25, 0.44 / 0.49 / 0.54 and the group sizes 12/8, 12/12, 6/7 stay as printed; repairs add rounding, replicate unit, species, age and scale. | any source row that disagrees with a numeral the card prints (ADV-477 reproduced them all) |
+| P4 | The tideglusib ratios survive rounding only as "lower in all three regions"; the order of the regions is not resolved at one-decimal printing. Age: the legend and Methods disagree (P20 v P14) and the card says so without choosing. | a Fig. 7c legend or Methods that gives one age |
+| P5 | Lithium Fig. 7d scale: the y axis is the modified Racine stage, 0 to 6; age at challenge is not stated in Methods or legend. | Methods that state the age |
+| P6 | Rebuilt package: 241 cards; against the build of landed main only ganaxolone, tideglusib and lithium differ; radiprodil does not change; the section hash is new. | a fourth card differs (explanation: a shared checkpoint line or link text feeds another card; observable: card-by-card diff) |
+| P7 | An automated check over the three cards' text and the files I author finds no mass, molar or per-body-weight figure introduced. | a hit in text I wrote (a hit in unchanged inherited text is reported, not edited) |
