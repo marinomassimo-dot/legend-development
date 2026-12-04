@@ -1,0 +1,194 @@
+{
+ "input": "adv451_in_frame_exon_deleted_arm_sci_20261204/ADDENDUM_A1_IN_FRAME_EXON_DELETED_PRODUCTS_TO_THE_INTERFERENCE_TEST_20261204.md",
+ "input_sha256": "444ba6c01de4daad80f85ebc062f3e8b2ae81da1fb0ec1ca2161fe9b0820ccca",
+ "replacements": [
+  {
+   "id": "H1",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "H2",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R5",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4a",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R7a",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4b2",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R10",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R7b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R6",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R3",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R1a",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4c",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "E1a",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R2a",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "E1b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4d",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4e-R2b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4e-R6b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4e-E1c",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4e-R7c",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4e-X7",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R1b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4f-X2a",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4f-X2b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4f-X3a",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4f-X3b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R7d",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4f-X6",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4f-X7",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R8a",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R8b",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R8c",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "R9",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4g",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4h-min",
+   "expected": 1,
+   "found_before_applying": 1
+  },
+  {
+   "id": "C4h-inc",
+   "expected": 1,
+   "found_before_applying": 1
+  }
+ ],
+ "output": "adv458_addendum_a1_v1_1_sci_20261204/ADDENDUM_A1_V1_1_IN_FRAME_EXON_DELETED_PRODUCTS_TO_THE_INTERFERENCE_TEST_20261204.md",
+ "output_sha256": "a393c389bc3167042847a1357eedcefa6104f7b6ba80c76aac021de59c640a53",
+ "n_replacements": 37
+}

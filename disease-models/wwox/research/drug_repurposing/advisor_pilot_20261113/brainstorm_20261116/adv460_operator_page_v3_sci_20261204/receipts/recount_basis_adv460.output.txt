@@ -1,0 +1,6 @@
+basis P printed, printed 8 columns: cells 88, reached (A or C) 69, A-only 11, reached outside the null column 62
+basis P printed, OTH split + T3 + T4: cells 110, reached (A or C) 95, A-only 13, reached outside the null column 88
+basis N narrowed, printed 8 columns: cells 88, reached (A or C) 65, A-only 11, reached outside the null column 58
+basis N narrowed, OTH split + T3 + T4: cells 110, reached (A or C) 88, A-only 13, reached outside the null column 81
+L08 codes in printed columns: {'DEL': 'C', 'NSN': 'C', 'NSE': 'C', 'FS': 'C', 'SPL': 'C', 'MWW': 'C', 'MSD': 'C', 'OTH': 'U'}
+L08 codes in new columns: {'OTHIF_ADV447_PROSE': 'C', 'T3': 'C', 'T4': 'C'}

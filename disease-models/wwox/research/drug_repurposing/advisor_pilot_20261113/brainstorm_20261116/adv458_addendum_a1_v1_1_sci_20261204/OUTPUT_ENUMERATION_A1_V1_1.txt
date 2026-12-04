@@ -1,0 +1,21 @@
+CALIBRATION draft 1 over its own axes: 1920 {'NO_BRANCH': 108, 'X0': 960, 'X1': 240, 'X2': 6, 'X3': 1, 'X4': 72, 'X5': 36, 'X6': 36, 'X7': 108, 'X8': 216, 'X9': 137}
+  matches the earlier second read: True
+
+VERSION 1.1 combinations: 8064
+outcome counts: {'X0': 4032, 'X1': 1008, 'X2': 4, 'X3': 1, 'X4': 288, 'X5': 108, 'X6': 12, 'X7': 972, 'X8': 1188, 'X9': 451}
+combinations with no outcome: 0
+X3 reached by 1 combination(s)
+
+changes draft 1 -> v1.1 on the same combinations (V3 of draft 1 read as V3a and V3b on Tier 1 or Tier 2):
+  NO_BRANCH -> X8: 396   [class 1: confirmed in-band shortfall, D or U ADVERSE on another statement: no branch -> X8]
+  X9 -> X7: 130   [class 3b: catch-all after the V3 test (nothing confirmed, V3a passed, V3b on Tier 1 only): X9 -> X7]
+  X6 -> X7: 72   [class 3: no-effect outcome with V3b on Tier 1 only (or not shown per-molecule / Tier-1-only): -> X7]
+  X6 -> X9: 24   [class E1: PELLETED with Q4 not EQUIVALENT: X6 -> X9]
+  X2 -> X7: 12   [class 3: no-effect outcome with V3b on Tier 1 only (or not shown per-molecule / Tier-1-only): -> X7]
+  X3 -> X7: 2   [class 3: no-effect outcome with V3b on Tier 1 only (or not shown per-molecule / Tier-1-only): -> X7]
+  X2 -> X9: 2   [class 2: LOW product reaching no ratio: X2 -> X9]
+unclassified changes: 0
+acceptance violations: 0
+no-effect outcomes by (outcome, V3a, V3b, Q4, config): {('X6', True, 'PM', 'EQUIV', 'Q3_RUN'): 12, ('X3', True, 'PM', 'EQUIV', 'Q3_RUN'): 1, ('X2', True, 'PM', 'EQUIV', 'Q3_RUN'): 4}
+every no-effect outcome has V3a True, V3b PM, Q4 EQUIV, config Q3_RUN: True
+X4, X5, X8 reachable with V3 not passed (observed effects need no V3b): True
