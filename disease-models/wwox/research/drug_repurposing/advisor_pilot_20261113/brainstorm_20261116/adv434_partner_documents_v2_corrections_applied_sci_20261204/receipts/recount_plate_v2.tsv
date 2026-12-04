@@ -1,0 +1,20 @@
+quantity	value	note
+core plate, 4 lines (no donor-edit line)	48	per round {'route 1': 24, 'route 2': 24}
+core plate, 5 lines (with donor-edit line)	60	per round {'route 1': 30, 'route 2': 30}
+gate 0 (untreated parent)	3	before editing
+independent preparations, core + gate 0, 4 lines	51	
+independent preparations, core + gate 0, 5 lines	63	
+no-RT reactions, 4 lines (one per preparation)	51	
+no-RT reactions, 5 lines (one per preparation)	63	
+floors L formed (one per route round)	2	each from 3 parent control-condition preparations of its round
+one extension (one clone, one route)	12	clone arm + clone control + parent arm + parent control
+extension cells (clones x routes)	4	
+worst case extensions	48	
+worst case total, 5 lines, with gate 0	111	
+worst case total, 4 lines, with gate 0	99	
+BASELINE-only extension (one clone, one route): clone control 3 + parent control 3	6	
+one added line (third clone or second mock-edited clone), per route	12	
+one added line, both routes	24	
+upper bound: five lines, gate 0, all extensions, third clone and second mock-edited clone (parent sets not shared)	159	
+first-version staged order, core harvest events	60	same total; but the parent control condition of route 2 and of the later route-1 clones sits in other harvests than the step-3 parent
+first-version: parent control-condition preparations available at step 1 / step 3 / after step 4	0 / 3 / 6	L defined on six of 'the first round' needs all six
