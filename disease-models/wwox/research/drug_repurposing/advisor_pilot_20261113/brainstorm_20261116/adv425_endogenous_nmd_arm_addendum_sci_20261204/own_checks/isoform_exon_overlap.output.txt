@@ -1,0 +1,14 @@
+pair A forward site (78115075, 78115098) reverse site (78386879, 78386900)
+id	name	canonical	n_exons	A_F_site	A_R_site	exon4	exon5	exon6	exon7	exon8	j4-5	j5-6	j4-6(skip)	protein_len
+ENST00000627394	WWOX-217	0	10	True	True	True	True	True	True	True	True	True	False	446
+ENST00000402655	WWOX-202	0	5	True	False	True	False	False	False	False	False	False	False	311
+ENST00000406884	WWOX-203	0	6	True	False	True	True	False	False	False	True	False	False	234
+ENST00000539474	WWOX-205	0	6	True	False	True	False	False	False	False	False	False	False	213
+ENST00000566780	WWOX-214	1	9	True	True	True	True	True	True	True	True	True	False	414
+ENST00000569818	WWOX-216	0	1	False	False	False	False	False	False	False	False	False	False	36
+ENST00000355860	WWOX-201	0	6	True	False	True	True	False	False	False	True	False	False	189
+ENST00000408984	WWOX-204	0	10	True	True	True	True	True	True	True	True	True	False	363
+ENST00001064004	WWOX-227	0	5	False	False	False	True	False	False	False	False	False	False	102
+ENST00001064005	WWOX-228	0	3	False	False	False	False	False	False	False	False	False	False	45
+ENST00001120146	WWOX-229	0	6	True	False	True	True	False	False	False	True	False	False	179
+ENST00001135986	WWOX-230	0	9	True	True	True	True	True	True	True	True	True	False	414
