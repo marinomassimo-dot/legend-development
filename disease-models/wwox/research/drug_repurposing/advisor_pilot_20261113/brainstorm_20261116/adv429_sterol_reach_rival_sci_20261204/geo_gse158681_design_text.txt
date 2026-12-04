@@ -1,0 +1,3 @@
+!Series_title = Understanding the transcriptional changes in Hippocampi of the mutant Wwox mice models
+!Series_geo_accession = GSE158681
+!Series_overall_design = RNA was isolated from whole hippocampi of the Wwox mutant along with their corresponding controls at P17. Total of 14 samples are analyzed, 7 samples are control. Samples are grouped. WT (n=3) vs KO (n=2), S-Ctrl (n=2) vs S-KO (n=3), N-WT (n=2) vs N-KO (n=2)
