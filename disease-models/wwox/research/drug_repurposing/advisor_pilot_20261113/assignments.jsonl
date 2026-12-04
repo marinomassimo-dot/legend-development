@@ -957,3 +957,4 @@
 {"assessment": "HOST", "id": "ADV-423", "key": "strategy-by-allele-class-applicability-matrix-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:59:35Z"}
 {"assessment": "HOST", "id": "ADV-424", "key": "wwox-cell-type-expression-comorbidity-tissues-public-data-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T12:59:35Z"}
 {"assessment": "HOST", "id": "ADV-425", "key": "endogenous-allele-and-nmd-arm-addendum-to-rna-brief-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T13:14:43Z"}
+{"assessment": "HOST", "id": "ADV-426", "key": "joint-plan-v1-2-apply-second-reader-corrections-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T13:18:55Z"}
