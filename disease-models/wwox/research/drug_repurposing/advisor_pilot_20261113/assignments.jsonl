@@ -1069,3 +1069,5 @@
 {"assessment": "HOST", "id": "ADV-533", "key": "repair-round-2-tiagabine-lacosamide-rufinamide-after-second-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T05:23:42Z"}
 {"assessment": "HOST", "id": "ADV-534", "key": "blind-reading-bexicaserin-soticlestat-carisbamate-felbamate-after-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T05:46:46Z"}
 {"assessment": "HOST", "id": "", "key": "repair-round-bexicaserin-soticlestat-carisbamate-felbamate-after-blind-reading-sci", "state": "DUPLICATE", "utc": "2026-12-05T05:58:28Z", "why": "key already drafted or already named in a task record"}
+{"assessment": "HOST", "id": "", "key": "repair-round-bexicaserin-soticlestat-carisbamate-felbamate-after-blind-reading-sci", "state": "DUPLICATE", "utc": "2026-12-05T06:00:19Z", "why": "key already drafted or already named in a task record"}
+{"assessment": "HOST", "id": "ADV-535", "key": "apply-adv534-wording-fixes-to-four-live-cards-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T06:00:30Z"}
