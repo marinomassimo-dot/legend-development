@@ -2,7 +2,7 @@
 
 Window: SCI, one bounded increment, 2026-12-05, own worktree `sci-adv550` (branch `worktree-sci-adv550`, main merged at b71a173f0 and again before the final build, see 5). No delegate, no web-fetch helper, no mandate bound, SCI_CODEX not contacted, no link edited. No dose, regimen, concentration or exposure figure of any drug is written here: every card sentence quoted below has its digits replaced by `#`, and removed figures are described by kind, unit and place. Predictions were fixed first in [`predictions_before_reading.md`](predictions_before_reading.md).
 
-Cost (`session_model_census.py --json --dir <own project folder>`): COST_PLACEHOLDER
+Cost (`session_model_census.py --json --dir <own project folder>`): model claude-sonnet-5-5 on all 139 turns, effort high, no mid-run model change, no delegate; birth context 32,463, peak context 249,376, mean context 159,997; cache read 22,000,730 tokens, cache creation 238,670, output 110,220 (measured before the landing commit; the landing itself adds a few turns).
 
 ## Headline
 
@@ -177,7 +177,21 @@ Card text characters before → after (whole visible card text): acetyl_l_carnit
 
 ## 5. Rebuild and checks
 
-FINAL_CHECKS_PLACEHOLDER
+Build: `repurposing_shareable_package.py --pages-out` (the `repurposing_view.py package` route of the order), once on the landed main 1b9d1f80e (ADV-551 included; built in a detached worktree) and once on this branch after merging that main (merge commit f3e704a8a). Section check (`ADV-464/section_check.py`, `LOG_section_check.txt`):
+
+| | cards | section sha256 | bytes |
+|---|---:|---|---:|
+| landed main 1b9d1f80e | 242 | `b185be0475b695bbda8f364eb0e18c76dcb66879131c061b8c55cd3730c25da8` | 486,494 |
+| this branch (the expected hash of the next deploy, if main does not move) | 242 | `32b8b580d0e96cb29b884923f7cf41238eebe4fa82e69709a2db4c8252934d73` | 486,325 |
+
+Added cards 0, removed 0, changed 31 (the list of section 4). Earlier base of the same work (main at b71a173f0, before ADV-551 landed) was `6774570bebf37491cdca9310dd926e00928656aafd916803412a4172f631aaf9`; the 31 changed cards are the same on both bases.
+
+- **Tag, title, strand, role, link targets, link labels:** identical on all 31 changed cards (`compare_cards.py`, `LOG_compare_cards.txt`: 31 lines, every line "DIFFERENT []"); the Decision box is present before and after on idebenone and trehalose, the only changed cards that carry one; the other 211 cards are byte-identical.
+- **Dose scan** (`ADV-476/dose_scan.py --reviewed`, `LOG_dose_scan.txt`): `TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42`.
+- **Figure scan** (`ADV-548/figure_scan.py`, `LOG_figure_scan_after.txt`): cards with a unit-bearing figure 42 → 33; none of the 19 class (1) figures occurs anywhere in the built page (checked on every page file against the figure strings, which are kept out of this repository).
+- **Own files:** a scan of this result, the predictions and the 20 dated notes for number-plus-unit patterns finds none.
+- **Structured-data integrity** (`scripts/test_structured_data_integrity.py`, read before committing): Ran 5 tests, OK.
+- **Tests, final lines:** `test_repurposing_compound_analyses.py`: "Ran 11 tests in 0.013s" / "OK" (10 existing plus the new one). `test_repurposing_view.py`: "Ran 241 tests in 944.515s" / "OK" (the last output lines are the browser-fixture lines of the suite; exit status 0). `repurposing_view.py check`: "view is current (full, it)" and "view is current (shareable, en)", exit 0. All three run on the merged tree (f3e704a8a).
 
 ## 6. Validation rule
 
