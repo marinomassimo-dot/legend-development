@@ -1,0 +1,38 @@
+changed: ['clemastine', 'sodium_dichloroacetate', 'sultiame']
+
+== clemastine
+tag same: True | title same: True | strand same: True | link targets same (order too): True | details block same: True
+  OLD [Why it matters] Mature-cell markers rose while callosal conduction slowed in a developmental drug study. In Wwox knockout, a fixed offset and slower travel both fit the later N1 peak at one geometry.
+  OLD [What is still uncertain] The Wwox study supplies one electrode geometry and lacks a same-field eligible callosal denominator.
+  OLD [What would move it forward] Compare latency across measured path lengths at matched absolute recruitment, with same-tract ensheathment by caliber and axonal survival.
+  NEW [Decision] Parked for trial prioritization.
+  NEW [Why it matters] Mature-cell markers rose while callosal conduction slowed in a developmental drug study. In Wwox knockout, a fixed offset and slower travel both fit the later N1 peak at one geometry.
+  NEW [What is still uncertain] The Wwox study supplies one electrode geometry and lacks a same-field eligible callosal denominator.
+  NEW [What would move it forward] Compare latency across measured path lengths at matched absolute recruitment, with same-tract ensheathment by caliber and axonal survival.
+  internal-text hit in new Decision: False
+  internal-text hit anywhere in new card: False
+  boxes added: ['Decision'] | removed: [] | other boxes changed: []
+
+== sodium_dichloroacetate
+tag same: True | title same: True | strand same: True | link targets same (order too): True | details block same: True
+  OLD [Why it matters] Existing data let us distinguish changes in lactate from function and ask whether a PDK bottleneck is actually present in WWOX.
+  OLD [What is still uncertain] The sources do not establish a disease-specific neural PDH bottleneck or recovery of ATP.
+  OLD [What would move it forward] Establish abnormal oxidation in the relevant system before interpreting any compound effect as selective rescue.
+  NEW [Decision] No unselected pediatric WWOX trial is proposed now, and it is retained as a PDK comparator.
+  NEW [Why it matters] Existing data let us distinguish changes in lactate from function and ask whether a PDK bottleneck is actually present in WWOX.
+  NEW [What is still uncertain] The sources do not establish a disease-specific neural PDH bottleneck or recovery of ATP.
+  NEW [What would move it forward] Establish abnormal oxidation in the relevant system before interpreting any compound effect as selective rescue.
+  internal-text hit in new Decision: False
+  internal-text hit anywhere in new card: False
+  boxes added: ['Decision'] | removed: [] | other boxes changed: []
+
+== sultiame
+tag same: True | title same: True | strand same: True | link targets same (order too): True | details block same: True
+  OLD [What the analysis found] No unselected pediatric WWOX trial is proposed now, and it is retained as a mechanistic comparator. A low nominal sodium-current bath might be reachable under some adult transfer scenarios. Free pediatric brain concentrations and an exposure-matched WWOX response are unknown.
+  OLD [What would move it forward] Reopen if a selective within-stage circuit effect preserves inhibitory recruitment, neuronal survival and ATP recovery at measured free exposure.
+  NEW [Decision] No unselected pediatric WWOX trial is proposed now, and it is retained as a mechanistic comparator.
+  NEW [What the analysis found] A low nominal sodium-current bath might be reachable under some adult transfer scenarios. Free pediatric brain concentrations and an exposure-matched WWOX response are unknown.
+  NEW [What would move it forward] Reopen if a selective within-stage circuit effect preserves inhibitory recruitment, neuronal survival and ATP recovery at measured free exposure.
+  internal-text hit in new Decision: False
+  internal-text hit anywhere in new card: False
+  boxes added: ['Decision'] | removed: [] | other boxes changed: ['What the analysis found']

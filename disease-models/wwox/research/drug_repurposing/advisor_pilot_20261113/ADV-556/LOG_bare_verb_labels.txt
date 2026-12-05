@@ -1,0 +1,9 @@
+checkpoint lines with links: 234 | distinct slugs: 233
+bare-verb labels (parked/deferred + at most one more word):
+  sultiame | group=comparison | label='Sultiame parked.' | first sentence='No unselected pediatric WWOX trial is proposed now, and it is retained as a mechanistic comparator.'
+  sodium_dichloroacetate | group=comparison | label='Sodium dichloroacetate parked.' | first sentence='No unselected pediatric WWOX trial is proposed now, and it is retained as a PDK comparator.'
+  ascorbic_acid | group=deferred | label='L-ascorbic acid parked.' | first sentence=''
+  glycine | group=deferred | label='Glycine parked.' | first sentence='All six human libraries passed input integrity checks.'
+  l_carnosine | group=deferred | label='L-carnosine parked.' | first sentence='Its buffer reaction is faster with acrolein than with 4-HNE.'
+  taurine | group=deferred | label='Taurine parked.' | first sentence='In cell-attached recordings of P2-P4 mouse cortex (Sava et al.), taurine at a culture-bath level increased fir'
+  creatine | group=deferred | label='Creatine monohydrate parked.' | first sentence='Park creatine pending a WWOX-specific metabolic test; no pediatric WWOX study of creatine is proposed here.'

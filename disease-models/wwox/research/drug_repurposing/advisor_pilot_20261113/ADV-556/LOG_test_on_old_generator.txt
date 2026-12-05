@@ -1,0 +1,8 @@
+test_a_bare_verb_label_in_the_comparison_group_shows_the_leads_decision_sentence_once (__main__.CompoundAnalyses.test_a_bare_verb_label_in_the_comparison_group_shows_the_leads_decision_sentence_once) ... FAIL
+test_the_first_checkpoint_line_of_a_slug_that_yields_a_decision_gives_the_box (__main__.CompoundAnalyses.test_the_first_checkpoint_line_of_a_slug_that_yields_a_decision_gives_the_box) ... FAIL
+FAIL: test_a_bare_verb_label_in_the_comparison_group_shows_the_leads_decision_sentence_once (__main__.CompoundAnalyses.test_a_bare_verb_label_in_the_comparison_group_shows_the_leads_decision_sentence_once)
+AssertionError: '' != 'No unselected pediatric WWOX trial is pro[54 chars]tor.'
+FAIL: test_the_first_checkpoint_line_of_a_slug_that_yields_a_decision_gives_the_box (__main__.CompoundAnalyses.test_the_first_checkpoint_line_of_a_slug_that_yields_a_decision_gives_the_box)
+AssertionError: '' != 'Parked for trial prioritization.'
+Ran 14 tests in 0.013s
+FAILED (failures=2)

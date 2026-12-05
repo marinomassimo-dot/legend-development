@@ -1,0 +1,15 @@
+.................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 241 tests in 928.284s
+
+OK
+view is current (full, it)
+view is current (shareable, en)
+STALE: /home/desktop/legend_browser_tmp/tmp66z3wx2b/x.html differs from a fresh shareable build (en); run: python3 -B framework/scripts/repurposing_view.py run --source shareable
+wrote /home/desktop/legend_browser_tmp/tmp66z3wx2b/x.html (5,127,431 bytes, source shareable, language en)
+view is current (shareable, en)
+STALE: /home/desktop/legend_browser_tmp/tmp66z3wx2b/x.html differs from a fresh full build (it); run: python3 -B framework/scripts/repurposing_view.py run
+/home/desktop/legend_browser_tmp/tmp3pe6dhks/good.html: PASS (0 violation(s))
+/home/desktop/legend_browser_tmp/tmp3pe6dhks/bad.html: FAIL (1 violation(s))
+      1  forbidden-name
+      forbidden-name @ data:.rows[].name: 'phathalimide' (CAT:DGIDB:00348081035f)
