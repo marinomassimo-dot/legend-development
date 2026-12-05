@@ -1,0 +1,28 @@
+cards 242
+reading 1: at least one PMID anywhere on the card -> pass 23 fail 219
+reading 2: every source-bearing sentence of the card carries a PMID -> fail 242 pass 0
+cards with a PMID but not on every sentence: 23
+cards whose text holds no sentence of 4+ words (nothing to source): 0
+  with PMID: amlexanox 1/10 sentences
+  with PMID: baricitinib 3/19 sentences
+  with PMID: bexicaserin 3/13 sentences
+  with PMID: btx_a51 1/10 sentences
+  with PMID: calcitriol 2/10 sentences
+  with PMID: carisbamate 6/12 sentences
+  with PMID: creatine 5/18 sentences
+  with PMID: d_mannose 3/7 sentences
+  with PMID: diranersen 4/16 sentences
+  with PMID: felbamate 3/12 sentences
+  with PMID: fenfluramine 4/10 sentences
+  with PMID: ganaxolone 1/13 sentences
+  with PMID: hydroxocobalamin 3/7 sentences
+  with PMID: lacosamide 4/7 sentences
+  with PMID: lithium 4/11 sentences
+  with PMID: nicotinamide_riboside 5/11 sentences
+  with PMID: perampanel 6/27 sentences
+  with PMID: pridopidine 3/14 sentences
+  with PMID: radiprodil 1/17 sentences
+  with PMID: rufinamide 3/8 sentences
+  with PMID: soticlestat 4/13 sentences
+  with PMID: tiagabine 5/9 sentences
+  with PMID: tideglusib 4/20 sentences

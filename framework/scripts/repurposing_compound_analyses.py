@@ -26,9 +26,39 @@ GROUPS = (
 )
 
 
+# Working-log tags that mark who wrote a paragraph and when ("[IT45]", "[IT46 audit]", "[SCI49 update 3]") and the placeholder the shareable payload
+# leaves where a private file was cited. Neither is public text (ADV-537); the full row stays on the page in the compound list.
+INTERNAL_TAG = re.compile(r"\s*\[(?:IT|SCI|HE|ADV)[ _]?\d[^\]\n]*\](?!\()")
+PRIVATE_RECORD = re.compile(r"\s*\(?\s*a repository record \(not included in this package\)\s*\)?", re.I)
+SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
+
+
 def text(markdown: str) -> str:
     plain = LINK.sub(r"\1", markdown).replace("**", "").replace("`", "")
     return " ".join(RUNTIME_LABEL.sub("", plain).split())
+
+
+def public_text(value: str) -> str:
+    """Row text for a public card: links reduced to their labels, working-log tags and private-record placeholders removed."""
+    plain = PRIVATE_RECORD.sub("", INTERNAL_TAG.sub("", str(value or "")))
+    return re.sub(r"\s+([.;,:])", r"\1", text(plain)).strip()
+
+
+def first_sentence(value: str) -> str:
+    return SENTENCE_END.split(public_text(value), maxsplit=1)[0]
+
+
+def lead_sentence(body: str) -> str:
+    """The register text before the first link. A line that opens with a link names a heading, not a sentence: the label is dropped, and the text after it is kept
+    only when it holds a sentence (a line that is a list of links has no lead). The cut accepts a link with or without whitespace before it (ADV-537)."""
+    opening = re.match(r"\[[^\]\n]+\]\([^)\s]+\)", body)
+    rest = body[opening.end():] if opening else body
+    lead = re.split(r"\s+\[|(?<!\s)\[(?=[^\]\n]+\]\()", rest, maxsplit=1)[0].replace(" · ", "").rstrip()
+    if opening:
+        lead = lead.lstrip(" ·,;:–-")
+        if not (len(lead.split()) >= 3 and re.search(r"[.!?]", lead)):
+            return ""
+    return lead
 
 
 def table(source: str, columns: int = 3):
@@ -85,7 +115,7 @@ def programme_cards(dr: Path):
         if question is None:
             question = next((v for k, v in questions.items() if k.startswith(key + " ") or key.startswith(k + " ")), None)
         _, strand, question = question or (name, "", "")
-        lead = re.split(r"\s+\[", body, maxsplit=1)[0].replace(" · ", "").rstrip()
+        lead = lead_sentence(body)
         disposition = label + " " + lead
         group = "unranked"
         if label.startswith("Active compound:"):
@@ -154,6 +184,8 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     pinned = f'<a class="ca-permalink" href="#analysis-{slug}" aria-label="Link to {title} analysis">Link to this analysis</a>'
     investigation = card.get("investigation")
     thread = f'<a href="#{investigation}">Related investigation</a>' if investigation else ""
+    row = card.get("row")
+    thread += f'<a href="#cv-{escape(row)}">Full investigation row</a>' if row else ""
     # The collapsed paragraph exists for text the boxes above do not show; when every sentence of the
     # register paragraph is already in a visible box (a rationale plus one reopen sentence) it is not repeated (ADV-515).
     shown = " ".join(value for _, value in fields if value)
@@ -189,6 +221,19 @@ def public_slug(label: str) -> str:
     return {"dichloroacetate": "sodium_dichloroacetate"}.get(key, key.replace(" ", "_"))
 
 
+def pending_card(label: str, item: dict) -> dict:
+    """A compound named in an investigation row with no analysis of its own. The card shows the row's own label, action, rationale and counter-reading, the first sentence of
+    its next test, and a link to the full row on the same page; working-log tags and private-record placeholders never reach it (ADV-537). The row is a list entry,
+    so it can name several compounds: the card says which one it is titled with."""
+    name = label[:1].upper() + label[1:]
+    row = public_text(item.get("label")).rstrip(".")
+    rest = " ".join(s for s in (public_text(item.get("action")), public_text(item.get("rationale"))) if s)
+    why = (f"{name} is named in the investigation row \u201c{row}\u201d. {rest}" if row else "").strip()
+    next_step = first_sentence(item.get("next_test") or "") or "Establish what this compound can distinguish in the published comparison."
+    return dict(name=label, strand="", role="Named in an investigation", result="", why=why, limit=public_text(item.get("counter")),
+                next_step=next_step, question="", row=item.get("item_id") or "", group="pending", links={})
+
+
 def load_cards(dr: Path, public_compounds=()) -> dict:
     cards = cycle_cards(dr)
     for slug, card in programme_cards(dr).items():
@@ -204,9 +249,7 @@ def load_cards(dr: Path, public_compounds=()) -> dict:
             slug = public_slug(label)
             if not slug or slug in cards:
                 continue
-            question = text(str(item.get("next_test") or "")) or "Establish what this compound can distinguish in the published comparison."
-            cards[slug] = dict(name=label, strand="", role="Named in an investigation", result="",
-                               question=question, group="pending", links={})
+            cards[slug] = pending_card(label, item)
     return cards
 
 

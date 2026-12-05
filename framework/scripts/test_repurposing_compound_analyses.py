@@ -101,6 +101,65 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertEqual(groups, {"basepark": "deferred", "keepdefer": "comparison", "retainpark": "comparison", "retainlate": "comparison",
                                   "stays": "comparison", "resultword": "deferred", "none": "unranked"})
 
+    def test_a_register_line_that_opens_with_a_link_never_leaks_the_label_into_the_first_sentence(self):
+        # ADV-537: `programme_cards` cut the lead at " [" and could not match a link at the very start of the line, so the link label was glued to the first sentence on 7 live cards.
+        lines = {
+            "heading": "**Heading parked.** [Paired comparison](heading/flux.md) Gene RNA is lower in all three datasets. A second sentence. [More](heading/more.md)",
+            "labels": "**Labels parked.** [Exposure and formulation](labels/a.md) · [Human stage comparison](labels/b.md).",
+            "and": "**And parked.** [Pediatric data](and/a.md) and [central exposure](and/b.md).",
+            "tight": "**Tight parked.** A result sentence.[Read](tight/README.md)",
+            "plain": "**Plain parked.** A result sentence. [Read](plain/README.md)",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            dr = Path(directory)
+            (dr / "continuous_compounds").mkdir()
+            (dr / "continuous_compounds/README.md").write_text("## Current checkpoint\n" + "\n".join(lines.values()) + "\n", encoding="utf-8")
+            for path in ("heading/flux.md", "heading/more.md", "labels/a.md", "labels/b.md", "and/a.md", "and/b.md", "tight/README.md", "plain/README.md"):
+                (dr / "continuous_compounds" / path).parent.mkdir(parents=True, exist_ok=True)
+                (dr / "continuous_compounds" / path).write_text("", encoding="utf-8")
+            cards = analyses.programme_cards(dr)
+            html = analyses.render(dr, set(), cards)
+        self.assertEqual(cards["heading"]["result"], "Gene RNA is lower in all three datasets. A second sentence.")
+        self.assertEqual(cards["labels"]["result"], "")
+        self.assertEqual(cards["and"]["result"], "")
+        self.assertEqual(cards["tight"]["result"], "A result sentence.")
+        self.assertEqual(cards["plain"]["result"], "A result sentence.")
+        # The labels stay reachable as the dossier links.
+        self.assertIn("Exposure and formulation", html)
+        self.assertNotIn("<dd>Exposure and formulation", html)
+        self.assertNotIn("<dd>Paired comparison", html)
+
+    def test_pending_card_shows_the_rows_own_fields_and_one_sentence_of_the_next_test_without_working_log_tags(self):
+        # ADV-537: the pending card printed the whole next_test, including 745 words of working log with [IT45] to [SCI49] tags, and never described its compound.
+        item = {"item_id": "V10", "names_public": [{"label": "carbenoxolone"}],
+                "label": "Kv7 opening and gap-junction block: abstain",
+                "action": "Opening of Kv7 channels, or block of connexin and pannexin channels, proposed in earlier readings.",
+                "rationale": "A response would not show a defect of the target in these cells.",
+                "open_premise": "NOT SHOWN: an open premise.",
+                "counter": "Smaller cells with a seal leak would give the same observations.",
+                "moves": "NOT SHOWN: moves.",
+                "next_test": "Nominate nothing before a difference current is smaller per pF. [IT45] Joined with RNA by cell class, a second paragraph. "
+                             "[IT46 audit] Source: a repository record (not included in this package). [SCI49 update 3] A last paragraph."}
+        with tempfile.TemporaryDirectory() as directory:
+            dr = Path(directory)
+            (dr / "continuous_compounds").mkdir()
+            (dr / "continuous_compounds/README.md").write_text("", encoding="utf-8")
+            cards = analyses.load_cards(dr, [item])
+            html = analyses.render(dr, set(), cards)
+        card = html.split('id="analysis-carbenoxolone"', 1)[1].split("</article>", 1)[0]
+        self.assertIn("Carbenoxolone is named in the investigation row", card)
+        for field in ("Kv7 opening and gap-junction block: abstain", "Opening of Kv7 channels", "A response would not show a defect",
+                      "Smaller cells with a seal leak", "Nominate nothing before a difference current is smaller per pF."):
+            self.assertIn(field, card)
+        for hidden in ("[IT45]", "IT46", "SCI49", "repository record", "not included in this package", "Joined with RNA", "A last paragraph", "NOT SHOWN"):
+            self.assertNotIn(hidden, card)
+        self.assertIn('href="#cv-V10">Full investigation row', card)
+        self.assertEqual(cards["carbenoxolone"]["group"], "pending")
+        # A row without the descriptive fields keeps the old behaviour: its next test is the card.
+        bare = analyses.load_cards(Path(directory), [{"names_public": [{"label": "A bare compound"}], "next_test": "Check target engagement."}])
+        self.assertEqual(bare["a_bare_compound"]["next_step"], "Check target engagement.")
+        self.assertEqual(bare["a_bare_compound"]["why"], "")
+
     def test_collapsed_paragraph_repeats_only_text_the_boxes_do_not_show(self):
         base = dict(name="Probe", strand="Circuit", question="Which readout decides?", group="comparison", links={})
         detail = lambda html: html.partition("<details>")[2]

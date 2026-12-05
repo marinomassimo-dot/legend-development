@@ -1,0 +1,7 @@
+base 242 1cecad0c5ce1088ccbfc30dd9a6a50a8dc58588eb274078402497996cc556d93 476809
+new  242 9d978b7fba206898ff398896f1ccedb2f5de4212c1e9c4c32bc1aacd9a34bc4e 476175
+added []
+removed []
+changed ['ascorbic_acid', 'carbenoxolone', 'd_mannose', 'hydroxocobalamin', 'ifenprodil', 'nbqx', 'nicotinamide_riboside', 'oxcarbazepine', 'squalene', 'taurine', 'traxoprodil', 'valproate']
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True

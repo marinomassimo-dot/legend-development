@@ -1,0 +1,73 @@
+cards 242 242 changed 12
+
+== ascorbic_acid | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=22
+  OLD first block: [What the analysis found] Exposure and formulation ·
+  NEW boxes: ['What would move it forward'] words=18
+  NEW first block: [What would move it forward] Does reduced ascorbate above a replete baseline reach the implicated lineage stage and restore first sheaths in WWOX?
+
+== carbenoxolone | tag/title/strand/role identical: True  | links added: ['#cv-V10'] dropped: []
+  OLD boxes: ['What would move it forward'] words=773
+  OLD first block: [What would move it forward] Nominate nothing before a Ba2+- or XE-991-sensitive difference current smaller per pF in Wwox neurons with capacitance measured directly and the junction potential measured; a reversal near E_K alone does not separate a K+ loss from a smaller cell with a shunt
+  NEW boxes: ['Why it matters', 'What is still uncertain', 'What would move it forward'] words=111
+  NEW first block: [Why it matters] Carbenoxolone is named in the investigation row “Kv7 opening and gap-junction block: abstain”. Opening of Kv7 channels, or block of connexin and pannexin channels, proposed in earlier readings. A response would not show a defect of the target in these cells.
+
+== d_mannose | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=77
+  OLD first block: [What the analysis found] The tracer and developmental controls distinguish carbon substitution, precursor turnover and Golgi processing. SV2A N498 and N573 are detectable human fetal glycopeptide controls. PLXNB2 N844 is a candidate site for an intact-glycoform readout. The next evide
+  NEW boxes: ['What the analysis found', 'What would move it forward'] words=182
+  NEW first block: [What the analysis found] In human fibroblasts, 25 to 30% of N-glycan mannose came directly from added mannose, and 80% in fibroblasts deficient in phosphomannose isomerase (PMID 24407290; abstract only); these are fibroblast data, not WWOX or neural data. The tracer and developmental 
+
+== hydroxocobalamin | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=99
+  OLD first block: [What the analysis found] Paired propionate and transcript comparison MTR, MTRR, MMAA and MUT/MMUT RNA decrease across three untreated WWOX datasets. Only MMAA also decreases within both excitatory and inhibitory nuclear pools. In a published WWOX child total vitamin B12 was reported h
+  NEW boxes: ['What the analysis found', 'What would move it forward'] words=202
+  NEW first block: [What the analysis found] MTR, MTRR, MMAA and MUT/MMUT RNA are lower in all three untreated WWOX datasets (mouse cortex, mouse hippocampus, human organoids); the human-organoid MTR and MTRR differences are small. Only MMAA also decreases, by about 46% in each class, within both excitat
+
+== ifenprodil | tag/title/strand/role identical: True  | links added: ['#cv-V02'] dropped: []
+  OLD boxes: ['What would move it forward'] words=29
+  OLD first block: [What would move it forward] Measure its removable fraction in the isolated NMDA-receptor current first; compare with the control only up to that fraction. A second modulator of the same site controls chemotype only.
+  NEW boxes: ['Why it matters', 'What is still uncertain', 'What would move it forward'] words=85
+  NEW first block: [Why it matters] Ifenprodil is named in the investigation row “Ifenprodil-site GluN2B negative modulator, used as a tool”. Negative allosteric modulation of GluN2B-containing receptors at the ifenprodil site. A burst effect at a smaller removed fraction than the control needs 
+
+== nbqx | tag/title/strand/role identical: True  | links added: ['#cv-V03'] dropped: []
+  OLD boxes: ['What would move it forward'] words=26
+  OLD first block: [What would move it forward] Measure the achieved block and the NMDA-receptor current at the working concentration; test survival of the bursts under a verified block; d-APV only if bursts persist.
+  NEW boxes: ['Why it matters', 'What is still uncertain', 'What would move it forward'] words=123
+  NEW first block: [Why it matters] NBQX is named in the investigation row “AMPA/kainate block arm: a pair of two mechanisms”. Block of AMPA and kainate receptors with a noncompetitive 2,3-benzodiazepine and, as the independent partner, the competitive NBQX; perampanel shares the benzodiazepine'
+
+== nicotinamide_riboside | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=126
+  OLD first block: [What the analysis found] Oral exposure and conditions to reopen NMNAT2 decreases in three WWOX bulk profiles. Mouse brain tracer data favor nicotinamide recycling. Matched human blood and brain responses differ by time and reference signal. In a partial NMNAT2-deficiency model, two ne
+  NEW boxes: ['What the analysis found', 'What would move it forward'] words=229
+  NEW first block: [What the analysis found] NMNAT2 RNA decreases in three WWOX bulk profiles (mouse cortex, mouse hippocampus, human organoids). Mouse brain tracer data favor nicotinamide recycling (PMID 29685734). In a spectroscopy study of healthy adults given oral NR (PMID 41858901), whole-blood NAD 
+
+== oxcarbazepine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=21
+  OLD first block: [What the analysis found] Pediatric subgroup data and reopening criteria and
+  NEW boxes: ['What would move it forward'] words=14
+  NEW first block: [What would move it forward] Does the human CSF mixture preserve inhibitory recruitment at matched suppression of recurrent firing?
+
+== squalene | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=16
+  OLD first block: [What the analysis found] Conversion and human positive control and
+  NEW boxes: ['What would move it forward'] words=10
+  NEW first block: [What would move it forward] Does added substrate support first ensheathment at matched intracellular exposure?
+
+== taurine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=21
+  OLD first block: [What the analysis found] Native-chloride firing,
+  NEW boxes: ['What would move it forward'] words=19
+  NEW first block: [What would move it forward] At the same osmolarity, can receptor-dependent currents be separated from a volume or chloride effect in immature WWOX neurons?
+
+== traxoprodil | tag/title/strand/role identical: True  | links added: ['#cv-V08'] dropped: []
+  OLD boxes: ['What would move it forward'] words=15
+  OLD first block: [What would move it forward] Read primary sources for maximum effect and site only if a further chemotype is needed.
+  NEW boxes: ['Why it matters', 'What is still uncertain', 'What would move it forward'] words=71
+  NEW first block: [Why it matters] Traxoprodil is named in the investigation row “Class recorded on a GluN1/GluN2B assembly record, no maximum effect”. Antagonism recorded on the two-gene GRIN1/GRIN2B record of a curated mechanism table. Possible chemotype controls if V02 and V05 do not give on
+
+== valproate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=24
+  OLD first block: [What the analysis found] Clinical attribution and reopening criterion.
+  NEW boxes: ['What would move it forward'] words=19
+  NEW first block: [What would move it forward] At matched activity suppression and free exposure, do sheath formation and axonal conduction recover or diverge by lineage stage?
