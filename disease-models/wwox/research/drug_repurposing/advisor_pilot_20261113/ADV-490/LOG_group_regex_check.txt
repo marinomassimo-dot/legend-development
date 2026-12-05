@@ -1,0 +1,5 @@
+unranked (Assessment available)      <- Stays a conditional Tau-reduction control for the GSK3β–Tau branch.
+comparison (Targeted comparison)     <- Stays a conditional Tau-reduction comparator for the GSK3β–Tau branch.
+comparison (Targeted comparison)     <- Retain as a conditional Tau-reduction control for the GSK3β–Tau branch.
+comparison (Targeted comparison)     <- Retain as a conditional Tau-reduction comparator for the GSK3β–Tau branch.
+unranked (Assessment available)      <- Diranersen (reviewed, integrated 2026-12-05). Limited, conditional Tau-reduction control; no promotion.

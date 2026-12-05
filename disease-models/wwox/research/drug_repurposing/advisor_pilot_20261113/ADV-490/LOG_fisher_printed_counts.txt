@@ -1,0 +1,4 @@
+Fig 1A: convulsive SE, tau-/- 17/44 vs WT 42/49: KO 38.64% WT 85.71% diff -47.08 points, two-sided Fisher p=3.49e-06
+Fig 2A: SRS after SE, tau-/- 10/17 vs WT 38/42: KO 58.82% WT 90.48% diff -31.65 points, two-sided Fisher p=0.00885
+Fig 2B: SRS without SE, tau-/- 8/29 vs WT 2/7: KO 27.59% WT 28.57% diff -0.99 points, two-sided Fisher p=1
+denominator check: Fig 2A N + Fig 2B N for tau-/- = 46 vs Fig 1A N = 44 ; WT: 49 vs 49
