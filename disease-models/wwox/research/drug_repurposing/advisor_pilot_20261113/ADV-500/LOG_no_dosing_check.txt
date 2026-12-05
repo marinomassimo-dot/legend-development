@@ -1,0 +1,13 @@
+fingolimod card chars base/new: 1196 2705 | added 1509 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure']
+stiripentol card chars base/new: 604 2055 | added 1451 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure']
+relutrigine card chars base/new: 891 2281 | added 1390 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure']
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure', 'exposure', 'exposure', 'exposure'] | digit+unit hits: []
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure'] | digit+unit hits: []
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure'] | digit+unit hits: []
+RESULT PASS
