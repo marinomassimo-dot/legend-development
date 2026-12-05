@@ -3,6 +3,7 @@
 import html
 import json
 import re
+import statistics
 
 
 def reading_trials(path, compound):
@@ -60,6 +61,50 @@ def public_runs(output):
             )
         )
     return rows
+
+
+def report_totals(rows):
+    if not rows:
+        return ""
+    # An overnight review spans midnight; identify its series by its slot sequence.
+    start = next((i for i in range(len(rows) - 1, -1, -1) if rows[i]["hour"] == 1), 0)
+    batch = rows[start:]
+    completed = sum(r["complete"] for r in batch)
+    examined = sum(r["examined"] for r in batch)
+    anchored = sum(r["supported_links"] for r in batch)
+    text = f"<h2>Bilancio del ciclo</h2><p>{completed} verifiche completate su {len(batch)} registrate. Il curatore ha esaminato {examined} estratti e ha registrato {anchored} collegamenti con riscontro testuale.</p>"
+    comparable = [
+        r["reading_comparison"]["results"]
+        for r in batch
+        if {"registro", "atlante", "sintesi"}.issubset(
+            r.get("reading_comparison", {}).get("results", {})
+        )
+    ]
+    if not comparable:
+        return text
+    formulas = (
+        ("registro", "Registro già filtrato"),
+        ("atlante", "Scheda integrale"),
+        ("sintesi", "Sintesi"),
+    )
+    lines = []
+    for mode, label in formulas:
+        trials = [r[mode] for r in comparable]
+        correct = sum(r["correct"] for r in trials)
+        total = sum(r["possible"] for r in trials)
+        tokens = round(statistics.median(r["input_tokens"] for r in trials))
+        secs = statistics.median(r["seconds"] for r in trials)
+        lines.append(
+            f"<li>{label} · {correct}/{total} campi esatti · {tokens} token in ingresso mediani · {secs:.1f} s mediani</li>"
+        )
+    return (
+        text
+        + f"<p>Confronto a parità di domanda su {len(comparable)} composti con tutti e tre i formati. "
+        "Le misure riguardano il recupero di otto campi dopo aver già trovato le fonti. "
+        "Il tempo di orientamento di uno Scientist resta da misurare.</p><ul>"
+        + "".join(lines)
+        + "</ul>"
+    )
 
 
 def render(rows, benchmark, links):
@@ -147,6 +192,7 @@ def render(rows, benchmark, links):
         '<a href="./">Torna all’atlante</a><h1>Verifiche del curatore</h1><p>'
         + str(len(rows))
         + " verifiche registrate. Ogni verifica segue una domanda scientifica fino alla fonte e registra gli eventuali collegamenti sostenuti dal testo.</p>"
+        + report_totals(rows)
         + measured
         + annotated
         + "".join(items)
