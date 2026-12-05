@@ -1,0 +1,145 @@
+slug	line	form	keyed_variant	old_sentence	new_sentence
+dichlorphenamide	242	and defer	0	Retain as a conditional ex vivo CA perturbation and defer pediatric prioritization.	Retain as a conditional ex vivo CA perturbation; no pediatric prioritization is assigned now.
+pyridoxamine	244	Park	0	Park pediatric prioritization until native WWOX carbonyl excess and intact local exposure are measured.	No pediatric prioritization is assigned now; that waits until native WWOX carbonyl excess and intact local exposure are measured.
+lutein	246	Park	0	Park pediatric prioritization.	No pediatric prioritization is assigned now.
+nalfurafine	248	Park	0	Park pediatric prioritization pending a verified free exposure window with oligodendroglial engagement, preserved recruitment and post-washout developmental conduction.	No pediatric prioritization is assigned now; that waits on a verified free exposure window with oligodendroglial engagement, preserved recruitment and post-washout developmental conduction.
+roflumilast	250	and defer	0	Retain as a conditional ex vivo PDE4 comparator and defer pediatric WWOX priority.	Retain as a conditional ex vivo PDE4 comparator; no pediatric WWOX priority is assigned now.
+salbutamol	252	and defer	0	Retain as a conditional ex vivo comparator and defer pediatric WWOX priority.	Retain as a conditional ex vivo comparator; no pediatric WWOX priority is assigned now.
+rilmenidine	254	Park	0	Park pediatric WWOX prioritization.	No pediatric WWOX prioritization is assigned now.
+propionate	256	and defer	0	Retain as a conditional ex vivo probe and defer pediatric WWOX priority.	Retain as a conditional ex vivo probe; no pediatric WWOX priority is assigned now.
+acadesine	258	and defer	0	Retain as a conditional ex vivo probe for native intracellular pH recovery and defer pediatric WWOX priority.	Retain as a conditional ex vivo probe for native intracellular pH recovery; no pediatric WWOX priority is assigned now.
+safinamide	262	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+acipimox	264	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+proglumide	266	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+losigamone	268	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+valnoctamide	270	and defer	0	Retain as a conditional ex vivo phasic-current comparator and defer pediatric WWOX priority.	Retain as a conditional ex vivo phasic-current comparator; no pediatric WWOX priority is assigned now.
+procysteine	272	and defer	0	Retain as a conditional preclinical tracer and defer pediatric WWOX priority.	Retain as a conditional preclinical tracer; no pediatric WWOX priority is assigned now.
+l_4_chlorokynurenine	274	and defer	0	Retain as a conditional preclinical comparator and defer pediatric WWOX priority.	Retain as a conditional preclinical comparator; no pediatric WWOX priority is assigned now.
+l_threonine	276	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+trimetazidine	278	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+beta_alanine	280	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+l_histidine	282	and defer	0	Retain as a conditional precursor comparator and defer pediatric WWOX priority.	Retain as a conditional precursor comparator; no pediatric WWOX priority is assigned now.
+tezampanel	284	and defer	0	Retain as a mixed AMPA/GluK1 comparator in calibrated tissue assays and defer pediatric WWOX priority.	Retain as a mixed AMPA/GluK1 comparator in calibrated tissue assays; no pediatric WWOX priority is assigned now.
+pyrroloquinoline_quinone	286	and defer	0	Retain as a conditional reserve and NMDA-redox comparator and defer pediatric WWOX priority.	Retain as a conditional reserve and NMDA-redox comparator; no pediatric WWOX priority is assigned now.
+carabersat	288	and defer	0	Retain as a conditional preclinical comparator of circuit recurrence and defer pediatric WWOX priority.	Retain as a conditional preclinical comparator of circuit recurrence; no pediatric WWOX priority is assigned now.
+terazosin	290	and defer	0	Retain as a conditional PGK1 comparator and defer pediatric WWOX priority.	Retain as a conditional PGK1 comparator; no pediatric WWOX priority is assigned now.
+remacemide	292	and defer	0	Keep resolved desglycinyl-remacemide as a conditional circuit comparator and defer pediatric WWOX priority.	Keep resolved desglycinyl-remacemide as a conditional circuit comparator; no pediatric WWOX priority is assigned now.
+anserine	294	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+alpha_tocotrienol	296	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+oxaloacetate	298	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+acetoacetate	300	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+agmatine	302	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+cilostazol	304	and defer	0	Retain as a conditional ex vivo PDE3/cAMP comparator for first myelination and defer systemic pediatric WWOX priority.	Retain as a conditional ex vivo PDE3/cAMP comparator for first myelination; no systemic pediatric WWOX priority is assigned now.
+pridopidine	306	and defer	0	Retain as a conditional ex vivo SIGMAR1 perturbation and defer systemic pediatric WWOX priority (a priority for laboratory work, not advice about treating anyone).	Retain as a conditional ex vivo SIGMAR1 perturbation; no systemic pediatric WWOX priority is assigned now (a priority for laboratory work, not advice about treating anyone).
+meclizine	308	and defer	0	Retain as a conditional ex vivo metabolic perturbation and defer systemic pediatric WWOX priority.	Retain as a conditional ex vivo metabolic perturbation; no systemic pediatric WWOX priority is assigned now.
+clonazepam	310	Defer	0	Defer pediatric WWOX priority.	No pediatric WWOX priority is assigned now.
+ceftriaxone	312	and defer	0	Retain as a conditional ex vivo comparison and defer systemic pediatric WWOX priority.	Retain as a conditional ex vivo comparison; no systemic pediatric WWOX priority is assigned now.
+mitapivat	314	and defer	0	Retain as a conditional ex vivo PKM2 comparator and defer systemic pediatric WWOX priority.	Retain as a conditional ex vivo PKM2 comparator; no systemic pediatric WWOX priority is assigned now.
+darigabat	316	and defer	0	Retain as a conditional ex vivo comparator and defer pediatric WWOX priority.	Retain as a conditional ex vivo comparator; no pediatric WWOX priority is assigned now.
+aminolevulinic_acid	318	and defer	0	Retain as a conditional metabolic comparator and defer systemic pediatric priority.	Retain as a conditional metabolic comparator; no systemic pediatric priority is assigned now.
+suvorexant	320	and defer	0	Retain as a conditional sleep-state comparator and defer pediatric WWOX antiseizure priority.	Retain as a conditional sleep-state comparator; no pediatric WWOX antiseizure priority is assigned now.
+padsevonil	322	and defer	0	Retain as a conditional ex vivo comparator and defer systemic pediatric WWOX priority.	Retain as a conditional ex vivo comparator; no systemic pediatric WWOX priority is assigned now.
+dalfampridine	324	and defer	0	Retain as a conditional ex vivo propagation probe and defer systemic pediatric WWOX priority.	Retain as a conditional ex vivo propagation probe; no systemic pediatric WWOX priority is assigned now.
+dimethylglycine	326	and defer	0	Retain as a conditional parent-versus-product tracer and defer systemic pediatric WWOX priority.	Retain as a conditional parent-versus-product tracer; no systemic pediatric WWOX priority is assigned now.
+montelukast	328	and defer	0	Retain as a conditional developmental comparator and defer systemic pediatric WWOX priority.	Retain as a conditional developmental comparator; no systemic pediatric WWOX priority is assigned now.
+etifoxine	330	and defer	0	Retain as a secondary laboratory probe and defer systemic pediatric WWOX priority.	Retain as a secondary laboratory probe; no systemic pediatric WWOX priority is assigned now.
+alpha_gpc	340	and defer	0	Retain as a membrane turnover comparator and defer pediatric WWOX trial priority.	Retain as a membrane turnover comparator; no pediatric WWOX trial priority is assigned now.
+chlorzoxazone	342	and defer	0	Retain as a conditional SK/BK circuit comparator and defer pediatric WWOX trial priority.	Retain as a conditional SK/BK circuit comparator; no pediatric WWOX trial priority is assigned now.
+nervonic_acid	344	priority deferred (passive)	0	Retain as a conditional C24:1 tracer and precursor comparator, with pediatric WWOX study priority deferred.	Retain as a conditional C24:1 tracer and precursor comparator, with no pediatric WWOX study priority assigned now.
+fenofibrate	346	priority deferred (passive)	0	Retain as a conditional metabolism and circuit probe, with pediatric WWOX study priority deferred.	Retain as a conditional metabolism and circuit probe, with no pediatric WWOX study priority assigned now.
+fructose_bisphosphate	356	Defer	0	Defer systemic pediatric WWOX priority.	No systemic pediatric WWOX priority is assigned now.
+istradefylline	358	and defer	0	Retain as a conditional A2A probe and defer systemic pediatric WWOX priority.	Retain as a conditional A2A probe; no systemic pediatric WWOX priority is assigned now.
+verapamil	360	Defer	0	Defer systemic pediatric WWOX priority.	No systemic pediatric WWOX priority is assigned now.
+oxytocin	370	and defer	0	Retain as a stage-specific preclinical probe and defer pediatric WWOX priority.	Retain as a stage-specific preclinical probe; no pediatric WWOX priority is assigned now.
+geranylgeraniol	372	and defer	0	Retain as a conditional donor-salvage probe and defer pediatric WWOX priority.	Retain as a conditional donor-salvage probe; no pediatric WWOX priority is assigned now.
+epalrestat	374	and defer	0	Retain as a conditional aldose reductase probe and defer pediatric WWOX intervention priority.	Retain as a conditional aldose reductase probe; no pediatric WWOX intervention priority is assigned now.
+ursolic_acid	376	and defer	0	Retain as a conditional astrocyte–OPC trophic comparator and defer pediatric WWOX intervention priority.	Retain as a conditional astrocyte–OPC trophic comparator; no pediatric WWOX intervention priority is assigned now.
+methsuximide	378	Defer	0	Defer pediatric WWOX intervention priority pending measured exposure, regional Cav3 engagement and reduced late recurrence with first recruitment preserved.	No pediatric WWOX intervention priority is assigned now; that waits on measured exposure, regional Cav3 engagement and reduced late recurrence with first recruitment preserved.
+l_valine	380	priority deferred (passive)	0	Retain as a conditional substrate and tracer, with pediatric WWOX intervention priority deferred.	Retain as a conditional substrate and tracer, with no pediatric WWOX intervention priority assigned now.
+calcitriol	382	and defer	0	Retain as a conditional glial VDR comparator and defer pediatric WWOX study priority.	Retain as a conditional glial VDR comparator; no pediatric WWOX study priority is assigned now.
+piracetam	384	and defer	0	Retain as a conditional circuit comparator and defer pediatric WWOX study priority.	Retain as a conditional circuit comparator; no pediatric WWOX study priority is assigned now.
+doxecitine	386	and defer	0	Retain as a conditional mitochondrial substrate tracer and defer pediatric WWOX study priority.	Retain as a conditional mitochondrial substrate tracer; no pediatric WWOX study priority is assigned now.
+carbamazepine	388	and defer	0	Retain as a conditional comparator and defer pediatric WWOX study priority.	Retain as a conditional comparator; no pediatric WWOX study priority is assigned now.
+phenytoin	390	and defer	0	Retain as a conditional comparator for sodium availability and defer pediatric WWOX study priority.	Retain as a conditional comparator for sodium availability; no pediatric WWOX study priority is assigned now.
+diazoxide	392	and defer	0	Retain as a conditional KATP probe and defer pediatric WWOX trial priority.	Retain as a conditional KATP probe; no pediatric WWOX trial priority is assigned now.
+methylene_blue	400	and defer	0	Retain as a conditional preclinical electron-routing comparator and defer pediatric WWOX trial priority.	Retain as a conditional preclinical electron-routing comparator; no pediatric WWOX trial priority is assigned now.
+ademetionine	402	and defer	0	Retain as a conditional methyl-donor probe and defer pediatric WWOX trial priority.	Retain as a conditional methyl-donor probe; no pediatric WWOX trial priority is assigned now.
+l_ornithine	404	Park for	1	Park for pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now.
+l_arginine	406	and defer	0	Retain as a conditional substrate-flux comparator and defer pediatric WWOX trial priority.	Retain as a conditional substrate-flux comparator; no pediatric WWOX trial priority is assigned now.
+minocycline	408	and defer	0	Retain as a conditional broad-response comparator and defer pediatric WWOX trial priority.	Retain as a conditional broad-response comparator; no pediatric WWOX trial priority is assigned now.
+n_acetylcysteine_amide	410	and defer	0	Retain as a conditional preclinical comparator and defer pediatric WWOX trial priority.	Retain as a conditional preclinical comparator; no pediatric WWOX trial priority is assigned now.
+nicotinamide	412	and defer	0	Retain as a conditional axonal NAD turnover comparator and defer pediatric WWOX trial priority.	Retain as a conditional axonal NAD turnover comparator; no pediatric WWOX trial priority is assigned now.
+primidone	414	and defer	0	Retain as a conditional TRPM3 comparator and defer pediatric WWOX trial priority.	Retain as a conditional TRPM3 comparator; no pediatric WWOX trial priority is assigned now.
+dimethyl_fumarate	416	and defer	0	Retain as a conditional preclinical comparator and defer pediatric WWOX trial priority.	Retain as a conditional preclinical comparator; no pediatric WWOX trial priority is assigned now.
+metformin	418	and defer	0	Retain as a conditional AMPK/lipid-synthesis comparator and defer pediatric WWOX trial priority.	Retain as a conditional AMPK/lipid-synthesis comparator; no pediatric WWOX trial priority is assigned now.
+anakinra	420	and defer	0	Retain as a conditional preclinical IL-1R1 probe and defer pediatric WWOX trial priority.	Retain as a conditional preclinical IL-1R1 probe; no pediatric WWOX trial priority is assigned now.
+olesoxime	422	and defer	0	Retain as a conditional preclinical stress probe and defer pediatric WWOX trial priority.	Retain as a conditional preclinical stress probe; no pediatric WWOX trial priority is assigned now.
+sapropterin	424	and defer	0	Retain as a conditional preclinical cofactor probe and defer pediatric WWOX trial priority.	Retain as a conditional preclinical cofactor probe; no pediatric WWOX trial priority is assigned now.
+rt001	426	and defer	0	Retain as a conditional preclinical membrane probe and defer pediatric WWOX trial priority.	Retain as a conditional preclinical membrane probe; no pediatric WWOX trial priority is assigned now.
+vatiquinone	428	and defer	0	Retain as a conditional preclinical redox probe and defer pediatric WWOX trial priority.	Retain as a conditional preclinical redox probe; no pediatric WWOX trial priority is assigned now.
+pregnenolone	430	and defer	0	Retain as a conditional C21 precursor probe and defer pediatric WWOX trial priority.	Retain as a conditional C21 precursor probe; no pediatric WWOX trial priority is assigned now.
+omaveloxolone	432	and defer	0	Retain as a conditional NRF2 probe and defer pediatric WWOX trial priority.	Retain as a conditional NRF2 probe; no pediatric WWOX trial priority is assigned now.
+ribitol	434	and defer	0	Retain as a conditional developmental adhesion probe and defer WWOX clinical priority.	Retain as a conditional developmental adhesion probe; no WWOX clinical priority is assigned now.
+pregabalin	436	and defer	0	Retain as a conditional circuit probe and defer pediatric WWOX trial priority.	Retain as a conditional circuit probe; no pediatric WWOX trial priority is assigned now.
+sobetirome	438	and defer	0	Retain as a conditional glial maturation probe and defer pediatric WWOX trial priority.	Retain as a conditional glial maturation probe; no pediatric WWOX trial priority is assigned now.
+zinc_acetate	440	and defer	0	Retain as a conditional circuit probe and defer pediatric WWOX trial priority.	Retain as a conditional circuit probe; no pediatric WWOX trial priority is assigned now.
+l_fucose	442	and defer	0	Retain as a conditional salvage-pathway probe and defer pediatric WWOX trial priority.	Retain as a conditional salvage-pathway probe; no pediatric WWOX trial priority is assigned now.
+soticlestat	444	and defer	0	Keep as an exposure-conditional CYP46A1 comparator and defer pediatric WWOX trial priority.	Keep as an exposure-conditional CYP46A1 comparator; no pediatric WWOX trial priority is assigned now.
+bexicaserin	448	and defer	0	Keep as an exposure-conditional 5-HT₂C comparator and defer pediatric WWOX trial priority.	Keep as an exposure-conditional 5-HT₂C comparator; no pediatric WWOX trial priority is assigned now.
+relutrigine	454	and defer	0	Retain as a conditional persistent-current comparator and defer pediatric WWOX trial priority.	Retain as a conditional persistent-current comparator; no pediatric WWOX trial priority is assigned now.
+es_481	456	and defer	0	Keep as a γ8-dependent AMPA comparator and defer pediatric WWOX trial priority.	Keep as a γ8-dependent AMPA comparator; no pediatric WWOX trial priority is assigned now.
+clemizole	458	and defer	0	Retain as an exposure-conditional mechanism comparator and defer pediatric WWOX trial priority.	Retain as an exposure-conditional mechanism comparator; no pediatric WWOX trial priority is assigned now.
+guanosine	460	Park	1	Park pediatric trial priority.	Follow-up deferred: no pediatric trial priority is assigned now.
+azetukalner	462	and hold	0	Retain as a measured-exposure Kv7 comparator and hold pediatric WWOX trial priority.	Retain as a measured-exposure Kv7 comparator; no pediatric WWOX trial priority is assigned now.
+benfotiamine	464	and park	0	Retain an exposure-conditional preclinical comparator and park pediatric trial priority.	Retain an exposure-conditional preclinical comparator; no pediatric trial priority is assigned now.
+sarcosine	466	and park	0	Retain as a measured-exposure preclinical comparator and park pediatric WWOX trial priority.	Retain as a measured-exposure preclinical comparator; no pediatric WWOX trial priority is assigned now.
+carglumic_acid	468	Park for ... trial	0	Park for an unselected pediatric WWOX trial.	No unselected pediatric WWOX trial is proposed now.
+mitoquinone	470	and park	0	Retain as an exposure-conditional preclinical comparator and park pediatric WWOX trial priority.	Retain as an exposure-conditional preclinical comparator; no pediatric WWOX trial priority is assigned now.
+mavoglurant	472	Park	0	Park pediatric WWOX trial priority.	No pediatric WWOX trial priority is assigned now.
+sodium_selenate	474	Park	0	Park pediatric WWOX trial priority.	No pediatric WWOX trial priority is assigned now.
+ov329	476	and park	0	Retain as a preclinical ABAT comparator and park pediatric WWOX trial priority.	Retain as a preclinical ABAT comparator; no pediatric WWOX trial priority is assigned now.
+jbpos0101	478	Parked for	1	Parked for pediatric WWOX trial prioritization.	Follow-up deferred: no pediatric WWOX trial prioritization is assigned now.
+carisbamate	480	and park	0	Retain as an exposure-conditional comparator for late recruitment and park pediatric WWOX trial priority.	Retain as an exposure-conditional comparator for late recruitment; no pediatric WWOX trial priority is assigned now.
+dipyridamole	482	and park	0	Retain as an exposure-conditional preclinical transport probe and park pediatric WWOX trial priority.	Retain as an exposure-conditional preclinical transport probe; no pediatric WWOX trial priority is assigned now.
+probenecid	484	Parked for	1	Parked for pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now.
+l_asparagine	486	Parked for	1	Parked for pediatric WWOX trial prioritization.	Follow-up deferred: no pediatric WWOX trial prioritization is assigned now.
+ibudilast	488	Parked for	1	Parked for pediatric WWOX trial prioritization.	Follow-up deferred: no pediatric WWOX trial prioritization is assigned now.
+deferiprone	490	Parked for	1	Parked for pediatric WWOX trial prioritization.	Follow-up deferred: no pediatric WWOX trial prioritization is assigned now.
+two_deoxy_d_glucose	492	and park	0	Retain as a preclinical glycolytic-demand probe and park pediatric trial priority.	Retain as a preclinical glycolytic-demand probe; no pediatric trial priority is assigned now.
+dextromethorphan	494	and park	0	Retain an exposure-conditional pair comparison and park pediatric trial priority.	Retain an exposure-conditional pair comparison; no pediatric trial priority is assigned now.
+fasudil	496	and park	0	Retain a stage-specific ROCK probe and park pediatric trial priority.	Retain a stage-specific ROCK probe; no pediatric trial priority is assigned now.
+copper_histidinate	498	Park	1	Park pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now.
+celecoxib	500	and park	0	Retain a preclinical post-activity COX-2 probe and park pediatric trial priority.	Retain a preclinical post-activity COX-2 probe; no pediatric trial priority is assigned now.
+d_cycloserine	502	Park	0	Park pediatric clinical priority given the epilepsy contraindication.	No pediatric clinical priority is assigned now, given the epilepsy contraindication.
+pitolisant	504	and defer	0	Retain as an H3 and vigilance comparator and defer pediatric WWOX antiseizure trial priority.	Retain as an H3 and vigilance comparator; no pediatric WWOX antiseizure trial priority is assigned now.
+n_acetyl_d_mannosamine	506	and defer	0	Retain as a precursor comparator and defer pediatric WWOX trial priority.	Retain as a precursor comparator; no pediatric WWOX trial priority is assigned now.
+acamprosate_calcium	508	Park for ... and retain	0	Park for pediatric WWOX trial priority and retain the calcium/counterion control.	No pediatric WWOX trial priority is assigned now; retain the calcium/counterion control.
+sodium_lactate	510	and defer	0	Retain as an energy and circuit probe and defer pediatric WWOX trial priority.	Retain as an energy and circuit probe; no pediatric WWOX trial priority is assigned now.
+nicotinic_acid	512	and defer	0	Retain a mechanistic comparison and defer pediatric WWOX trial priority.	Retain a mechanistic comparison; no pediatric WWOX trial priority is assigned now.
+ebselen	514	and defer	0	Retain a mechanistic perturbation and defer pediatric trial priority.	Retain a mechanistic perturbation; no pediatric trial priority is assigned now.
+l_tryptophan	516	Defer	1	Defer direct WWOX pediatric trial priority.	Follow-up deferred: no direct WWOX pediatric trial priority is assigned now.
+riluzole	518	and defer ... trial	0	Retain a conditional mechanistic probe and defer a direct WWOX trial.	Retain a conditional mechanistic probe; no direct WWOX trial is proposed now.
+menaquinone_4	520	Defer ... trial	0	Defer a direct WWOX trial.	No direct WWOX trial is proposed now.
+cysteamine_bitartrate	522	and defer ... trial	0	Retain as a CTNS positive control and defer a direct WWOX trial.	Retain as a CTNS positive control; no direct WWOX trial is proposed now.
+potassium_citrate	524	Park for ... and retain	0	Park for direct WWOX trial priority and retain the ketogenic acid-base comparison.	No direct WWOX trial priority is assigned now; retain the ketogenic acid-base comparison.
+palmitoyl_oleoyl_phosphatidylserine	526	Park for	1	Park for pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now.
+pantethine	528	Park <product> for ... priority	1	Park oral pantethine for pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now for oral pantethine.
+felbamate	530	and park	0	Retain as a conditional circuit comparator and park for pediatric WWOX trial priority.	Retain as a conditional circuit comparator; no pediatric WWOX trial priority is assigned now.
+edaravone	532	and park	0	Retain as a preclinical probe of lipid oxidation and park for pediatric trial priority.	Retain as a preclinical probe of lipid oxidation; no pediatric trial priority is assigned now.
+sodium_phenylbutyrate	534	Park for	1	Park for pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now.
+n_acetylglucosamine	536	Park for ... trial	1	Park for an unselected pediatric WWOX trial.	Follow-up deferred: no unselected pediatric WWOX trial is proposed now.
+l_theanine	540	Park for	1	Park for unselected pediatric WWOX trial priority.	Follow-up deferred: no unselected pediatric WWOX trial priority is assigned now.
+gamma_glutamylcysteine	542	Park for	1	Park for pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now.
+guanfacine	544	and park	0	Retain α2A as a regional preclinical probe and park for unselected pediatric WWOX trial priority.	Retain α2A as a regional preclinical probe; no unselected pediatric WWOX trial priority is assigned now.
+melatonin	546	Park for	0	Park for unselected pediatric WWOX antiseizure or metabolic-rescue priority.	No unselected pediatric WWOX antiseizure or metabolic-rescue priority is assigned now.
+allopurinol	548	Parked for	1	Parked for pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now.
+urolithin_a	550	Parked for ... trial	1	Parked for an unselected pediatric WWOX trial.	Follow-up deferred: no unselected pediatric WWOX trial is proposed now.
+spermidine	552	Parked for ... trial	1	Parked for an unselected pediatric WWOX trial.	Follow-up deferred: no unselected pediatric WWOX trial is proposed now.
+acetyl_l_carnitine	554	Parked for	1	Parked for pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now.
+miglustat	556	Parked for	1	Parked for pediatric WWOX trial priority.	Follow-up deferred: no pediatric WWOX trial priority is assigned now.
+ambroxol	570	Parked for	0	Parked for pediatric WWOX trial priority.	No pediatric WWOX trial priority is assigned now.
+n_acetylneuraminic_acid	572	Deferred for	0	Deferred for pediatric WWOX trial priority.	No pediatric WWOX trial priority is assigned now.
+caffeine_citrate	574	Deferred for	0	Deferred for pediatric WWOX trial priority.	No pediatric WWOX trial priority is assigned now.
+sultiame	590	Parked for ... trial and retained	0	Parked for an unselected pediatric WWOX trial and retained as a mechanistic comparator.	No unselected pediatric WWOX trial is proposed now, and it is retained as a mechanistic comparator.
+sodium_dichloroacetate	592	Parked for ... trial and retained	0	Parked for an unselected pediatric WWOX trial and retained as a PDK comparator.	No unselected pediatric WWOX trial is proposed now, and it is retained as a PDK comparator.
+stiripentol	606	Parked for	0	Parked for pediatric WWOX trial priority.	No pediatric WWOX trial priority is assigned now.

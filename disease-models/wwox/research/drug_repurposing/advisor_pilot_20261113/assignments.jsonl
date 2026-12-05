@@ -1057,3 +1057,5 @@
 {"assessment": "HOST", "id": "ADV-522", "key": "source-level-review-bexicaserin-soticlestat-carisbamate-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:40:17Z"}
 {"assessment": "HOST", "id": "ADV-523", "key": "wooree-rounds-existing-card-content-read-batch5-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:43:53Z"}
 {"assessment": "HOST", "id": "ADV-524", "key": "perampanel-repair-after-third-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:48:16Z"}
+{"assessment": "HOST", "id": "ADV-525", "key": "source-level-review-tiagabine-lacosamide-rufinamide-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:54:34Z"}
+{"assessment": "HOST", "id": "ADV-526", "key": "bexicaserin-soticlestat-carisbamate-felbamate-card-reviewed-integration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:59:27Z"}
