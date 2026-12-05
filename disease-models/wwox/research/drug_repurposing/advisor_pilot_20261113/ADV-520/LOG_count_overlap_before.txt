@@ -1,0 +1,7 @@
+A 'WWOX trial priority' (cs, full card text): 58
+B 'defer pediatric' (cs, full card text): 60
+C 'defer pediatric' (case-insensitive, visible part only, ADV-512 method): 42
+D 'defer pediatric' (case-insensitive, full card text): 74
+A and B: 31 | A not B: 27 | B not A: 29
+C inside B: 40 | C not in B (opening 'Defer pediatric' in capital): 2 | B not in C (only in the collapsed part): 20
+D minus B (capital 'Defer pediatric' only): 14
