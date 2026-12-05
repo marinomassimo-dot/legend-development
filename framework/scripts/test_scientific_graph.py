@@ -105,11 +105,11 @@ class ScientistGraphTest(unittest.TestCase):
             graph = {"commit": "pinned", "nodes": {}}
             source = src.DRUG + "continuous_compounds/acadesine/README.md"
             snapshot = p / "snapshot_10.tsv"
-            header = "file\\tcomposto iniziale associato\\tstato indice\\n"
-            text = header + source + "\\tAcadesina\\tassociato\\n"
+            header = "file\tcomposto iniziale associato\tstato indice\n"
+            text = header + source + "\tAcadesina\tassociato\n"
             (p / "catalogo_9.tsv").write_text(text)
             self.assertEqual(atlas.catalog_links(graph, p, snapshot, 10, {"Acadesina"}), ({}, {}))
-            (p / "catalogo_10.tsv").write_text(text + "../hidden.md\\tAcadesina\\tassociato\\n")
+            (p / "catalogo_10.tsv").write_text(text + "../hidden.md\tAcadesina\tassociato\n")
             with patch.object(src, "tree_blobs", return_value=("pinned", {source: "blob"})):
                 links, meta = atlas.catalog_links(graph, p, snapshot, 10, {"Acadesina"})
             self.assertEqual(links["Acadesina"], {("source:" + source, "catalogo_10.tsv:row 2")})
