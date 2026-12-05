@@ -1,0 +1,8 @@
+base 241 fbce4aea457dfa2988018e03cea7800a2ff71fc8e230bb73635b28752ed96735 454018
+new  242 c5a5e70e1ee5580cc60db8850603f7e25f9cb8948d9756b3ad5299c8af6318a2 456497
+added ['diranersen']
+removed []
+changed []
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True
+-- diranersen   Assessment available  Diranersen  Developmental signalling  Conditional Tau-reduction control for the GSK3β–Tau branch    Why it matters  In WWOX-null mice pT181-Tau aggregate immunoreactivity is higher (hemisphere sections), and WWOX limits GSK3β-dependent Tau phosphorylation at S396 and S404 in a cell-free assay. Tau reduction (knockout or other antisense oligonucleotides) lowered seizure meas
