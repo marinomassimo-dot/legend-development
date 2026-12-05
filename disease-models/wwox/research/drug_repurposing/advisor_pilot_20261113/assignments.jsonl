@@ -1071,3 +1071,4 @@
 {"assessment": "HOST", "id": "", "key": "repair-round-bexicaserin-soticlestat-carisbamate-felbamate-after-blind-reading-sci", "state": "DUPLICATE", "utc": "2026-12-05T05:58:28Z", "why": "key already drafted or already named in a task record"}
 {"assessment": "HOST", "id": "", "key": "repair-round-bexicaserin-soticlestat-carisbamate-felbamate-after-blind-reading-sci", "state": "DUPLICATE", "utc": "2026-12-05T06:00:19Z", "why": "key already drafted or already named in a task record"}
 {"assessment": "HOST", "id": "ADV-535", "key": "apply-adv534-wording-fixes-to-four-live-cards-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T06:00:30Z"}
+{"assessment": "HOST", "id": "ADV-536", "key": "blind-audit-four-live-cards-never-read-cold-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T06:18:29Z"}
