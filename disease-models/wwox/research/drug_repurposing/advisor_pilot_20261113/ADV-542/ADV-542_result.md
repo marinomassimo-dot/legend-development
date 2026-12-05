@@ -6,7 +6,7 @@ Scope as ordered: wording only, in the register checkpoint cells of `continuous_
 
 ## Headline
 
-All four cards are repaired and rebuilt: **242 cards, only these four differ, section sha256 `1225bd57dfa7ddd6e008164204322f6940b963a52022170be92486a74f5dbff0` (484,799 bytes) against the live `ccadac4061db...` (482,868 bytes); 0 unreviewed dosing hits; tag, strand, role, title, Decision box, card link, detail summary and every detail link (label and target) identical.**
+All four cards are repaired and rebuilt: **242 cards, only these four differ, section sha256 `b35970c77896ff6ebf2279e2a50739773c1dcc9a6ec9b3ae9af85ee727d5d04a` (484,570 bytes) against the build of landed main a219a1502, `0bd121f54fb1...` (482,639 bytes; the live deploy `ccadac4061db...` is older, ADV-540 landed in between); 0 unreviewed dosing hits; tag, strand, role, title, Decision box, card link, detail summary and every detail link (label and target) identical.**
 **The ADV-541 templates were not used as written: on re-opening, 8 template clauses needed a change** (one of them the riboflavin fix itself), against my prediction that at least one would. The rule "a clause that cannot be verified is dropped" removed 2 of the template's assertions. The corrections change the reading in three places: (1) the riboflavin FAD pool was measured in **three** FLAD1-variant fibroblast lines, "within the control range" for the child only; (2) citicoline in the cuprizone mouse **accelerated early remyelination (gone by week 6)**, which is not "remyelination" without qualification; (3) the Raju trial is "43 patients", not "43 adults".
 
 ## 1 · Predictions (`predictions_before_reading.md`, fixed before any source was opened) against what was found
@@ -81,8 +81,9 @@ This is more than the 15 to 30 words ADV-541 foresaw (here +65, +68, +110, +49 w
 
 | check | result |
 |---|---|
-| base | `repurposing_view.py package --pages-out` on this worktree before any edit (main acf908ae8 merged): 242 cards, section sha256 `ccadac4061db...`, 482,868 bytes = the live hash |
-| new | same command after the edits: 242 cards, sha256 `1225bd57dfa7ddd6e008164204322f6940b963a52022170be92486a74f5dbff0`, 484,799 bytes |
+| base (first pass) | `repurposing_view.py package --pages-out` on this worktree before any edit (main acf908ae8 merged): 242 cards, section sha256 `ccadac4061db...`, 482,868 bytes = the live hash; same four cards changed, new hash then `1225bd57dfa7...` |
+| base (final) | after merging main a219a1502 (ADV-540 landed): the same command with the register README restored to main's version: 242 cards, `0bd121f54fb18d969a827bfc9c0ea60e830e16ca88be4be197ff9c5d04cab8f1`, 482,639 bytes |
+| new (final) | same command with my edits on the merged tree: 242 cards, `b35970c77896ff6ebf2279e2a50739773c1dcc9a6ec9b3ae9af85ee727d5d04a`, 484,570 bytes |
 | ADV-464/section_check.py | added [], removed [], **changed ['citicoline', 'levocarnitine', 'riboflavin', 'tocopheryl_acetate']** (`LOG_section_check_base_vs_new.txt`) |
 | ADV-476/dose_scan.py --reviewed | `TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42`, same as the base (`LOG_dose_scan_new.txt`) |
 | tag / strand / role / title / Decision / links | `diff` of the rendered boxes outside the two edited ones: identical (`cards_as_rendered_base.txt`, `cards_as_rendered_new.txt`) |
