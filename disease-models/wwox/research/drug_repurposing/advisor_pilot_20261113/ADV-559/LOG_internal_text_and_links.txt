@@ -1,0 +1,3 @@
+base internal-text hits: [] | hrefs 791 | hrefs sha-set True
+new internal-text hits: [] | hrefs 791 | hrefs sha-set True
+hrefs identical in order across whole section: True 791

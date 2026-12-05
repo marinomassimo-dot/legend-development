@@ -1,0 +1,7 @@
+base 242 a8cbe5ee471a64f22dc35601b2cbeb1b2c4d27d1dfe0e551c961ef2112eb04bf 485637
+new  242 e877c76b9175e836badccc553bdd0df97405cc87e16e7d4f7b7a905c6690c7f2 485661
+added []
+removed []
+changed ['felbamate', 'fenfluramine']
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True

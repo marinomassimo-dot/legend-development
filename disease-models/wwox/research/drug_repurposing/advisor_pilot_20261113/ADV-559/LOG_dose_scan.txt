@@ -1,0 +1,8 @@
+== base, --reviewed
+TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42
+== base, --reviewed --mass-units
+TOTAL unreviewed mass-unit hits: 0 | reviewed: 2
+== new, --reviewed
+TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42
+== new, --reviewed --mass-units
+TOTAL unreviewed mass-unit hits: 0 | reviewed: 2
