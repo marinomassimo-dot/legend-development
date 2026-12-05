@@ -7,7 +7,7 @@ import re
 REPOSITORY = "https://github.com/marinomassimo-dot/legend-development/blob/main/"
 DATA_PATH = "disease-models/wwox/research/drug_repurposing/"
 # A linked PDF that is older than its card says so in its own link label (ADV-484; remove an entry when the report is regenerated).
-PDF_LABEL_NOTES = {"baricitinib": "version of 28 November 2026, not updated for the 2026-12-04 corrections"}
+PDF_LABEL_NOTES = {"baricitinib": "earlier version of the report, 28 November 2026"}
 LINK = re.compile(r"\[([^\]\n]+)\]\(([^)\s]+)\)")
 DOSSIER = re.compile(r"(?:continuous_compounds/)?[a-z0-9_-]+/[a-zA-Z0-9_.-]+\.md")
 RUNTIME_LABEL = re.compile(r"\b(?:(?:SCI(?:ENCE)?[ _-]+)?CODEX(?:[ _-]+STRATEGY)?|CLAUDE(?:[ _-]+CODE)?)\b", re.I)
