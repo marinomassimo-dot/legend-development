@@ -62,6 +62,11 @@ def public_text(value: str) -> str:
     return re.sub(r"\s+([.;,:])", r"\1", text(plain)).strip()
 
 
+# ADV-554: the Decision box was printed for "deferred" cards only, so a decision the register parks ("N-acetylcysteine parked for trial prioritization, retained as a mechanistic probe.")
+# never reached a card that RETAINED_COMPARISON also matches (0 of 146 Targeted-comparison cards carried one). It is printed for any card whose register label states the decision;
+# decision_phrase() still returns "" for a label with no parked/deferred verb, so a Targeted-comparison card whose label is not parked gets no box (no new claim).
+DECISION_GROUPS = ("deferred", "comparison")
+
 DECISION_VERB = re.compile(r"\s+((?:parked|deferred)\b.*)$", re.I | re.S)
 
 
@@ -179,7 +184,7 @@ def programme_cards(dr: Path):
         if (dr / dossier).is_file():
             links = {dossier: "Full dossier", **links}
         cards[slug] = dict(name=name[0].upper() + name[1:], strand=strand, question=question, result=public_text(lead), group=group, links=links,
-                           decision=decision_phrase(label) if group == "deferred" else "")
+                           decision=decision_phrase(label) if group in DECISION_GROUPS else "")
 
     # A newly published README can appear before the next checkpoint update.
     for path in sorted((dr / "continuous_compounds").glob("*/README.md")):

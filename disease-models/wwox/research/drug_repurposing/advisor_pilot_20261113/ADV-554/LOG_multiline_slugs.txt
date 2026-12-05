@@ -1,0 +1,2 @@
+slugs with a checkpoint line: 233 | with more than one line: 1
+clemastine first phrase: '' | later phrases: [(462, 'Parked for trial prioritization.')]
