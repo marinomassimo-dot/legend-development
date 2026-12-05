@@ -113,7 +113,9 @@ class Graph:
                 edges.add((start, end, kind, basis, note))
             else:
                 self.unresolved[kind] += 1
-        self.edges = sorted(edges)
+        # Put deposited objections and qualifications in bounded previews, in both directions.
+        priority = {"contradicts": 0, "qualifies": 1}
+        self.edges = sorted(edges, key=lambda edge: (priority.get(edge[2], 2), edge))
 
     def references(self, node, body, basis):
         for tool in set(TOOL.findall(body)):
