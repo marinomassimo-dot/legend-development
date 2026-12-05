@@ -1,0 +1,16 @@
+## GSE158681 samples 14 Grik1 transcripts in cassette map with nonzero total: 14
+Syn_ctrl     n=2  Grik5=113.57 Grik4=22.89 Grik3=5.24 Grik2=11.92 Grik1=4.67  Grik5/Grik1=24.33
+Syn_cKO      n=3  Grik5=145.19 Grik4=17.42 Grik3=3.46 Grik2=8.07 Grik1=4.42  Grik5/Grik1=32.85
+Nestin_ctrl  n=2  Grik5=104.50 Grik4=21.19 Grik3=5.05 Grik2=12.50 Grik1=4.10  Grik5/Grik1=25.49
+Nestin_cKO   n=2  Grik5=161.91 Grik4=19.53 Grik3=3.15 Grik2=9.04 Grik1=3.99  Grik5/Grik1=40.55
+germline_WT  n=3  Grik5=80.46 Grik4=11.91 Grik3=4.68 Grik2=11.56 Grik1=4.75  Grik5/Grik1=16.93
+germline_KO  n=2  Grik5=80.92 Grik4=10.01 Grik3=3.35 Grik2=10.82 Grik1=5.85  Grik5/Grik1=13.84
+   insert fraction (mean of libraries) Syn_ctrl     0.3804   libraries ['0.336', '0.425']
+   insert fraction (mean of libraries) Syn_cKO      0.5506   libraries ['0.592', '0.449', '0.611']
+   insert fraction (mean of libraries) Nestin_ctrl  0.5499   libraries ['0.609', '0.491']
+   insert fraction (mean of libraries) Nestin_cKO   0.5058   libraries ['0.540', '0.471']
+   insert fraction (mean of libraries) germline_WT  0.5962   libraries ['0.321', '0.740', '0.728']
+   insert fraction (mean of libraries) germline_KO  0.6263   libraries ['0.873', '0.380']
+## GSE158682 samples 7 Grik1 transcripts in cassette map with nonzero total: 7
+Syn_ctrl     n=4  Grik5=194.61 Grik4=10.54 Grik3=15.00 Grik2=7.88 Grik1=4.82  Grik5/Grik1=40.38
+Syn_cKO      n=3  Grik5=182.43 Grik4=8.44 Grik3=11.12 Grik2=5.84 Grik1=4.57  Grik5/Grik1=39.94
