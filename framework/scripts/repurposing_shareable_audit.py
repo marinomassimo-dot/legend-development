@@ -621,7 +621,7 @@ def link_checks(text: str, rep: Report, rendered_hrefs: list[str] | None = None)
     from repurposing_research_reports import BASENAME
     from repurposing_compound_analyses import DATA_PATH, DOSSIER, REPOSITORY
 
-    pages = {"index.html"}
+    pages = {"index.html", "atlante/"}
     is_report = lambda path: re.fullmatch(rf"reports/{BASENAME}\.pdf", path)
     bad = [h for h in hrefs if not (h.startswith(("#", "https://", "http://")) or h.split("#")[0] in pages or is_report(h))]
     for h in bad:

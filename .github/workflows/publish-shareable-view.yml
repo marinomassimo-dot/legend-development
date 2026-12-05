@@ -25,6 +25,11 @@ on:
       - disease-models/wwox/research/drug_repurposing/cycle_20261123/README.md
       - disease-models/wwox/research/drug_repurposing/view/assets/compound_analyses.*
       - framework/scripts/repurposing_compound_analyses.py
+      - framework/graph_curator/**
+      - framework/scripts/scientific_graph*
+      - disease-models/wwox/registries/**
+      - disease-models/wwox/research/**
+      - ledger/**
       - .github/workflows/publish-shareable-view.yml
 
 permissions:
@@ -87,6 +92,7 @@ jobs:
         id: build
         run: |
           python3 -B framework/scripts/repurposing_view.py package --pages-out "$RUNNER_TEMP/legend-pages"
+          python3 -B framework/graph_curator/pages.py "$RUNNER_TEMP/legend-pages/atlante"
           echo "index_sha256=$(sha256sum "$RUNNER_TEMP/legend-pages/index.html" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
         with:
@@ -115,9 +121,10 @@ jobs:
           url="${PAGE_URL:-https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/}"
           for i in 1 2 3 4 5 6; do
             code=$(curl -s -o live.html -w "%{http_code}" "$url" || true)
-            [ "$code" = "200" ] && break
+            if [ "$code" = "200" ] && [ "$(sha256sum live.html | cut -d' ' -f1)" = "$EXPECTED_INDEX_SHA" ]; then break; fi
             sleep 20
           done
+          curl -fsSL "${url%/}/atlante/indice.json" | python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["revision"] == sys.argv[1] and all(d["ranking"].values())' "$GITHUB_SHA"
           echo "live status: $code at $url"
           [ "$code" = "200" ]
           want="$EXPECTED_INDEX_SHA"

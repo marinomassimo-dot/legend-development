@@ -43,7 +43,7 @@ def partition(key):
     return v
 
 
-def publish(db, root, folder, semantic, status):
+def publish(db, root, folder, semantic, status, *, public_page=None, notes=None):
     assets = folder / "nav"
     assets.mkdir(mode=0o700, parents=True, exist_ok=True)
     sources = []
@@ -56,15 +56,22 @@ def publish(db, root, folder, semantic, status):
         "select id,scope,path,mode,bytes,base from src order by scope,path"
     ):
         i, scope, path, mode, size, base = row
-        sources.append([i, scope, path, mode, size, base])
+        sources.append([i, scope, path, mode, size, "" if public_page else base])
         indexed[scope, path] = i
     rank_source = semantic.get("working", {}).get("directory", "")
     for n in semantic["nodes"].values():
         i = indexed.get(("integrato", n["path"])) or indexed.get(
             ("laboratorio", n["path"])
         )
+        if not i and public_page:
+            i = indexed.get(("SCI_CODEX", n["path"])) or indexed.get(("ADV", n["path"]))
         if not i and rank_source and "/" not in n["path"]:
-            i = indexed.get(("laboratorio", rank_source + "/" + n["path"]))
+            i = indexed.get(
+                (
+                    "integrato" if public_page else "laboratorio",
+                    rank_source + "/" + n["path"],
+                )
+            )
         if i:
             semantic_ids[i].append([n["id"], n["label"], n["kind"]])
     for i, key, line in db.execute(
@@ -88,8 +95,16 @@ def publish(db, root, folder, semantic, status):
         history[idx].append([seen, before, after])
     groups = defaultdict(dict)
     for i, scope, path, mode, size, base in sources:
-        if i in refs or i in semantic_ids or i in sections or i in history:
+        if (
+            i in refs
+            or i in semantic_ids
+            or i in sections
+            or i in history
+            or (notes and i in notes)
+        ):
             groups[i // 100][i] = [refs[i], semantic_ids[i], sections[i], history[i]]
+            if notes and i in notes:
+                groups[i // 100][i].append(notes[i])
     used = set()
 
     def shard(table):
@@ -131,7 +146,7 @@ def publish(db, root, folder, semantic, status):
     script = asset(assets, ("window.LEGEND_CATALOG=" + pack(meta) + ";").encode())
     used.add(script)
     template = (HERE / "portal.html").read_text()
-    page = root / "files" / "atlante-legend.html"
+    page = public_page or root / "files" / "atlante-legend.html"
     url = os.path.relpath(assets, page.parent)
     atomic(
         page,

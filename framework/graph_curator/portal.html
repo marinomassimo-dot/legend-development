@@ -301,6 +301,9 @@
         ? "Lavoro · " + r[1].split("/").pop()
         : r[1];
     }
+    function repoSource(r) {
+      return "https://github.com/marinomassimo-dot/legend-development/blob/" + d.state.revision + "/" + r[2].split("/").map(encodeURIComponent).join("/");
+    }
     function showHits() {
       get("total").textContent =
         found.length.toLocaleString("it") + " risultati";
@@ -334,7 +337,7 @@
             linked.has(r[0]) ||
             terms.every((t) => r[2].toLowerCase().includes(t))),
       );
-      if (location.protocol !== "file:" && q) {
+      if (!d.state.public && location.protocol !== "file:" && q) {
         try {
           const resp = await fetch("/search?q=" + encodeURIComponent(q));
           if (resp.ok) {
@@ -386,7 +389,7 @@
         box = get("detail");
       const chunk = await read(d.groups[Math.floor(r[0] / 100)]);
       if (token !== detailGen) return;
-      const [refs, concepts, sections, history = []] = chunk[r[0]] || [
+      const [refs, concepts, sections, history = [], note = ""] = chunk[r[0]] || [
         [],
         [],
         [],
@@ -396,12 +399,13 @@
         dom("small", groupName(r) + " · " + r[3]),
         dom("p", r[2]),
       );
+      if (note) box.append(dom("p", note));
       const localUrl =
         "file://" +
         r[5].split("/").map(encodeURIComponent).join("/") +
         "/" +
         r[2].split("/").map(encodeURIComponent).join("/");
-      if (location.protocol === "file:") {
+      if (d.state.public || location.protocol === "file:") {
         if (r[1] === "integrato" && r[3] !== "collegamento") {
           box.append(
             link(
@@ -413,7 +417,7 @@
             ),
           );
         }
-        box.append(link("Apri la copia locale", localUrl));
+        if (!d.state.public) box.append(link("Apri la copia locale", localUrl));
       } else
         box.append(link("Leggi il testo indicizzato", "/source?id=" + r[0]));
       if (r[1] === "integrato")
@@ -553,10 +557,13 @@
         }),
       );
       chips(box, "Sezioni e record", sections, ([line, title]) =>
-        location.protocol === "file:"
+        d.state.public && r[1] === "integrato"
+          ? link(title, repoSource(r) + "#L" + line)
+          : d.state.public || location.protocol === "file:"
           ? dom("small", title + " · riga " + line)
           : link(title, "/source?id=" + r[0] + "#L" + line),
       );
+      if (d.state.public && refs.length) chips(box, "Pubblicazioni su PubMed", refs.filter(([k]) => /^PMID:\d+$/.test(k)), ([k]) => link(k, "https://pubmed.ncbi.nlm.nih.gov/" + k.slice(5) + "/"));
       for (const b of document.querySelectorAll(".hit"))
         b.setAttribute(
           "aria-current",
@@ -603,7 +610,11 @@
       option.value = key;
       get("scope").append(option);
     }
-    get("fullsearch").hidden = location.protocol !== "file:";
+    if (d.state.public) {
+      get("fullsearch").remove();
+      get("scope").replaceChildren(new Option("Tutti gli ambiti", ""));
+      for (const name of Object.keys(d.state.scopes)) get("scope").add(new Option(name,name));
+    } else get("fullsearch").hidden = location.protocol !== "file:";
     if (location.hash)
       get("q").value = decodeURIComponent(location.hash.slice(1));
     else
