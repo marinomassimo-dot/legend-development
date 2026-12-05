@@ -1,0 +1,13 @@
+keys with clem: ['clemizole', 'clemastine'] n= 234
+group: current='comparison'
+          second-line='deferred'
+decision: current='Parked for trial prioritization.'
+             second-line='Parked for trial prioritization.'
+result: current='The Wwox neuronal knockout N1 peak is about 0.74 ms later at the published electrode geometry (a difference between two values read off the plotted bars by this repository; the paper prints no millisecond value in its text or legend). A fixed offset and a propagation delay reproduce that value. The held material lacks mouse-linked callosal fields and multi-distance traces. Reopen for absolute recruitment and tracked latency at measured path lengths paired with same-tract caliber-resolved ensheathment. Clemastine stays a preclinical comparator.'
+           second-line='A neuronal genetic comparator supports improved thickness in already ensheathed axons. Its conduction rescue used a different drug. The required same-tract denominator for first-sheath rescue remains open in WWOX. Reopen for functional improvement at measured attainable exposure and compatible glial survival.'
+strand: current='oligodendrocyte differentiation and myelin'
+           second-line='oligodendrocyte differentiation and myelin'
+question: current='Would a shift in lineage markers persist as more functional sheaths and improved conduction when firing is matched? Treat existing results and cholinergic effects as competing explanations.'
+             second-line='Would a shift in lineage markers persist as more functional sheaths and improved conduction when firing is matched? Treat existing results and cholinergic effects as competing explanations.'
+links current: ['continuous_compounds/clemastine/README.md', 'continuous_compounds/clemastine/axonal_denominator.md', 'continuous_compounds/clemastine/callosal_propagation.md', 'continuous_compounds/clemastine/purinergic.md']
+links second-line: ['continuous_compounds/clemastine/README.md', 'continuous_compounds/clemastine/axonal_denominator.md', 'continuous_compounds/clemastine/purinergic.md']

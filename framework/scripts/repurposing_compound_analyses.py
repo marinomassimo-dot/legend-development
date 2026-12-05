@@ -79,6 +79,33 @@ def decision_phrase(label: str) -> str:
     return phrase[:1].upper() + phrase[1:] + "." if len(phrase.split()) > 1 else ""
 
 
+# ADV-556 rule (a): a bare-verb label ("Sultiame parked.") has no phrase, and the decision sits in the lead's first sentence ("No unselected pediatric WWOX trial is proposed now,
+# and it is retained as a mechanistic comparator."). For a card of the comparison group (its tag, "Targeted comparison", does not say the compound is parked; the tag of a deferred
+# card already says "Follow-up deferred", which is why ADV-539 found a bare verb adds nothing there: 5 deferred cards also have a bare verb and their first sentence is a finding)
+# the Decision box shows that first sentence when it itself states a trial decision. No new text: the sentence moves out of the found box (see render_card).
+DECISION_SENTENCE = re.compile(r"\b(?:no|not)\b[^.!?]{0,80}\btrial\b[^.!?]{0,40}\b(?:proposed|assigned|planned|recommended)\b", re.I)
+
+
+def is_bare_verb(label: str) -> bool:
+    found = DECISION_VERB.search(public_text(label.split(": ", 1)[-1]))
+    return bool(found) and len(found.group(1).rstrip(". ").split()) <= 1
+
+
+def line_decision(label: str, lead: str, group: str) -> tuple[str, bool]:
+    """The Decision a checkpoint line gives its card, and whether it is the lead's own first sentence (rule (a)). Only a card of DECISION_GROUPS has one; a label with a phrase
+    keeps the phrase; a bare-verb label in the comparison group takes the lead's first sentence when that sentence states a trial decision."""
+    if group not in DECISION_GROUPS:
+        return "", False
+    phrase = decision_phrase(label)
+    if phrase:
+        return phrase, False
+    if group == "comparison" and is_bare_verb(label):
+        sentence = first_sentence(lead)
+        if DECISION_SENTENCE.search(sentence):
+            return sentence, True
+    return "", False
+
+
 # ADV-543: the repository never defines "parked"; ADV decided this wording (each half is a repository statement; "means" is ADV's choice). Printed once, in the method paragraph, with typographic quotes like the rest of the page text.
 PARKED_MEANING = ('In the deferred group, “parked” means the register assigns the compound no pediatric WWOX trial priority now; '
                   'a deferred intervention can still be an informative probe.')
@@ -159,6 +186,11 @@ def programme_cards(dr: Path):
         slug = next(iter(links)).split("/")[1]
         if slug in cards:
             cards[slug]["links"].update(links)
+            # ADV-556 rule (b): a slug with several checkpoint lines is built from the first (name, group, result); the first line that yields a decision phrase gives the Decision
+            # (clemastine: the first line, "Completed targeted follow-up", states none and a later one says "parked for trial prioritization"). Only the box is taken: a later
+            # line never changes the tag, the text or the group, and never supplies the lead's first sentence (rule (a) uses the lead of the line the card is built from).
+            if not cards[slug]["decision"]:
+                cards[slug]["decision"] = line_decision(label, "", cards[slug]["group"])[0]
             continue
         name = re.split(r"\s+(?:parked|deferred|retained)\b", label.split(": ", 1)[-1], maxsplit=1, flags=re.I)[0].rstrip(".")
         key = name_key(name)
@@ -183,8 +215,9 @@ def programme_cards(dr: Path):
         dossier = f"continuous_compounds/{slug}/README.md"
         if (dr / dossier).is_file():
             links = {dossier: "Full dossier", **links}
+        decision, from_lead = line_decision(label, lead, group)
         cards[slug] = dict(name=name[0].upper() + name[1:], strand=strand, question=question, result=public_text(lead), group=group, links=links,
-                           decision=decision_phrase(label) if group in DECISION_GROUPS else "")
+                           decision=decision, decision_from_lead=from_lead)
 
     # A newly published README can appear before the next checkpoint update.
     for path in sorted((dr / "continuous_compounds").glob("*/README.md")):
@@ -232,6 +265,11 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     if not next_step and reopen:
         next_step = re.split(r"(?<=[.!?])\s+(?=[A-Z])", reopen[0], maxsplit=1)[0]
     decision = card.get("decision")
+    if decision and card.get("decision_from_lead") and not card.get("why"):
+        # ADV-556: the Decision is the first sentence of this very text; it moves to its own box instead of printing twice.
+        head, *tail = SENTENCE_END.split(rationale, maxsplit=1)
+        if head == decision:
+            rationale = tail[0] if tail else ""
     if decision and decision_is_repeated(decision, card.get("why") or rationale):
         decision = ""
     fields = [("Decision", decision),

@@ -209,6 +209,55 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertEqual(html.count("<dt>Decision</dt>"), 1)
         self.assertIn("<dt>Decision</dt><dd>Parked for pediatric WWOX trial priority, retained as a calcium probe.</dd>", html)
 
+    def _programme(self, lines, extra=None):
+        with tempfile.TemporaryDirectory() as directory:
+            dr = Path(directory)
+            (dr / "continuous_compounds").mkdir()
+            (dr / "continuous_compounds/README.md").write_text("## Current checkpoint\n" + "\n".join(lines) + "\n", encoding="utf-8")
+            for slug in {line.rsplit("](", 1)[1].split("/")[0] for line in lines}:
+                (dr / "continuous_compounds" / slug).mkdir()
+                (dr / "continuous_compounds" / slug / "README.md").write_text("", encoding="utf-8")
+            cards = analyses.programme_cards(dr)
+            return cards, analyses.render(dr, set(), cards)
+
+    def test_a_bare_verb_label_in_the_comparison_group_shows_the_leads_decision_sentence_once(self):
+        # ADV-556 rule (a): "Sultiame parked." has no phrase, and the decision is the lead's first sentence. A comparison card whose first sentence states a trial decision
+        # shows it as the Decision, moved out of the found box (no copy, no new text). A first sentence that is a finding gets no box, and a deferred card (its tag already
+        # says "Follow-up deferred") keeps none: five deferred cards have a bare verb and a finding as first sentence.
+        decision = "No unselected pediatric WWOX trial is proposed now, and it is retained as a mechanistic comparator."
+        cards, html = self._programme([
+            f"**Bare compound parked.** {decision} A second sentence. A third sentence. [Read](bare/README.md)",
+            "**Finding compound parked.** The assay passed its checks. Retained as a mechanistic comparator. [Read](finding/README.md)",
+            "**Deferred compound parked.** No unselected pediatric WWOX trial is proposed now. A finding sentence. [Read](deferred/README.md)",
+        ])
+        self.assertEqual((cards["bare"]["group"], cards["finding"]["group"], cards["deferred"]["group"]), ("comparison", "comparison", "deferred"))
+        self.assertEqual(cards["bare"]["decision"], decision)
+        self.assertEqual(cards["finding"]["decision"], "")
+        self.assertEqual(cards["deferred"]["decision"], "")
+        self.assertEqual(html.count("<dt>Decision</dt>"), 1)
+        self.assertIn(f"<dt>Decision</dt><dd>{decision}</dd>", html)
+        self.assertIn("<dt>What the analysis found</dt><dd>A second sentence. A third sentence.</dd>", html)
+        self.assertEqual(html.count(decision), 1)
+
+    def test_the_first_checkpoint_line_of_a_slug_that_yields_a_decision_gives_the_box(self):
+        # ADV-556 rule (b): a slug with several checkpoint lines is built from the first; clemastine's first line states no decision and a later one says "parked for trial
+        # prioritization". The box is taken from the first line that has one; the card is not rebuilt from the later line (group, text and links of the first line stay).
+        cards, html = self._programme([
+            "**Completed targeted follow-up: multi.** A result sentence. Retained as a mechanistic comparator. [Read](multi/README.md)",
+            "**Multi parked for trial prioritization.** Another sentence. [Again](multi/README.md)",
+            "**Multi parked for another reason.** A third sentence. [Third](multi/README.md)",
+        ])
+        self.assertEqual(cards["multi"]["decision"], "Parked for trial prioritization.")
+        self.assertEqual(cards["multi"]["group"], "comparison")
+        self.assertEqual(cards["multi"]["result"], "A result sentence. Retained as a mechanistic comparator.")
+        self.assertEqual(html.count("<dt>Decision</dt>"), 1)
+        # the first line that states a decision still wins over a later one
+        cards, _ = self._programme([
+            "**First compound parked for pediatric WWOX trial priority, retained as a probe.** A result sentence. [Read](first/README.md)",
+            "**First compound parked for trial prioritization.** Another sentence. [Again](first/README.md)",
+        ])
+        self.assertEqual(cards["first"]["decision"], "Parked for pediatric WWOX trial priority, retained as a probe.")
+
     def test_the_decision_box_is_not_printed_when_the_first_sentence_under_it_already_says_it(self):
         # ADV-540: ambroxol, caffeine citrate and stiripentol opened with "No pediatric WWOX trial priority is assigned now." right under a box that said "Parked for
         # pediatric WWOX trial priority."; no card repeated the box word for word. A longer first sentence with words of its own (fenfluramine) keeps the box.
