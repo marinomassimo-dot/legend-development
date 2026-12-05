@@ -1066,3 +1066,4 @@
 {"assessment": "HOST", "id": "ADV-530", "key": "repair-round-bexicaserin-soticlestat-carisbamate-felbamate-after-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T04:50:52Z"}
 {"assessment": "HOST", "id": "ADV-531", "key": "repair-round-tiagabine-lacosamide-rufinamide-after-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T04:57:51Z"}
 {"assessment": "HOST", "id": "ADV-532", "key": "second-blind-reading-tiagabine-lacosamide-rufinamide-after-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T05:12:18Z"}
+{"assessment": "HOST", "id": "ADV-533", "key": "repair-round-2-tiagabine-lacosamide-rufinamide-after-second-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T05:23:42Z"}
