@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "hour": 1,
+    "started": "2026-12-05T23:41:01.405887+00:00",
+    "finished": "2026-12-05T23:41:16.202240+00:00",
+    "compound": "Ganaxolone",
+    "question": "Una posizione in graduatoria conduce alla prova che potrebbe cambiarla?",
+    "checked_score": true,
+    "checked_absence": false,
+    "answer_bytes": 6119,
+    "revision": "9397e3d16773805cb3b3176f5a885be00ad4e297",
+    "examined": 0,
+    "supported_links": 0,
+    "complete": false
+  }
+]
