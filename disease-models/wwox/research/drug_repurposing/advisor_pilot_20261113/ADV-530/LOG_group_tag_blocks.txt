@@ -1,0 +1,15 @@
+cards base/new: 242 242 | group+tag differing: []
+groups: ['Analysis pending 4', 'Assessment available 1', 'Lower-priority follow-up 1', 'Targeted comparison 146']
+bexicaserin group/tag: ('Targeted comparison 146', 'Targeted comparison')
+   base blocks (label, chars): [('What the analysis found', 187), ('What would move it forward', 140)]
+   new  blocks (label, chars): [('What the analysis found', 187), ('What would move it forward', 140)]
+soticlestat group/tag: ('Targeted comparison 146', 'Targeted comparison')
+   base blocks (label, chars): [('What the analysis found', 275), ('What would move it forward', 103)]
+   new  blocks (label, chars): [('What the analysis found', 414), ('What would move it forward', 103)]
+carisbamate group/tag: ('Targeted comparison 146', 'Targeted comparison')
+   base blocks (label, chars): [('What the analysis found', 305), ('What would move it forward', 126)]
+   new  blocks (label, chars): [('What the analysis found', 460), ('What would move it forward', 126)]
+felbamate group/tag: ('Targeted comparison 146', 'Targeted comparison')
+   base blocks (label, chars): [('What the analysis found', 1391), ('What would move it forward', 181)]
+   new  blocks (label, chars): [('What the analysis found', 520), ('What would move it forward', 116)]
+RESULT PASS

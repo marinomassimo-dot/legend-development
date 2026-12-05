@@ -37,4 +37,12 @@ Absence statement (Three checks, clause 1): the three PMIDs and the two PMC ids 
 | The round's own post-status-epilepticus depletion value (mass per tissue weight) | Same source |
 | Fig. S2 supplementary counts (the vehicle seizure-free symbols) | Counted by the earlier review from the supplement picture; not re-read here |
 
+## Wording corrections of 2026-12-05 (ADV-530, after the blind reading of ADV-528; dated addition, rows above unchanged)
+
+Each correction was re-checked against the primary record first. No number changed.
+
+- **Seizure-free counts.** The 20 and 22 mice belong to the separate video-EEG cohort of the Dravet-model paper (Fig. 4C legend: 60% and 33% seizure free; Fig. 4E legend: 8 and 17 mice with at least one generalized tonic-clonic seizure, so 12 of 20 and 5 of 22 seizure free); the 48 treated mice of Table 2 belong to the larger video cohort of Fig. 2. The P value of 0.027 is computed here; the paper's text gives p < 0.03. The card now keeps the two cohorts apart and says it is a mouse-model result.
+- **Depletion magnitude.** The front block now names the model and age of the 26 to 37% range (uninjured adult mouse brain) and points to the second magnitude in juvenile Dravet-model mice, not pooled. The 49.6 is printed as a mean with its SD (Table 2, "Mean", "SD"), as percent of vehicle.
+- **Sterol addition.** The slices are from adult male mice.
+
 The numeric extractions, recomputations and interpretation are original notes. The underlying papers remain with their providers.

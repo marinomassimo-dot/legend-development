@@ -34,4 +34,12 @@ Absence statement (Three checks, clause 1): PMIDs 18494790 and 21123672 and thei
 | Masked scoring, absence of EEG, duration of effect against clearance (kainate study) | Only the abstract is reachable: the PMC record has no body element and the PMC article page returned a browser-check page; route stopped |
 | "Same order of plasma level" between the two rat studies; dominant event type in the post-traumatic recordings | Only the abstract is reachable (efetch record without a body); route stopped |
 
+## Wording corrections of 2026-12-05 (ADV-530, after the blind reading of ADV-528; dated addition, rows above unchanged)
+
+Each correction was re-checked against the primary record first. No number changed.
+
+- **The two rat studies.** The kainate abstract (PMID 18494790) names male Sprague-Dawley rats and gives no age; the head-injury abstract (PMID 21123672) names fluid-percussion injury in the adolescent rat, reports no antiepileptogenic and an equivocal transient antiepileptic effect, and says its findings contrast with earlier preclinical data. The card now says "different outcomes", not "opposite", and no longer says "adult".
+- **Scale comparison.** The card sentence on adult plasma now says what the disposition note's adult benchmark supports: measured plasma in healthy adults, with the free level estimated, sits closer to the bath levels of the rat neuron and synaptic assays than to those at which the recombinant CaV3.1 current was reduced. It is a cross-system scale comparison, not an exposure estimate; the synaptic range overlaps the CaV3.1 range in part, so the sentence names no ordering against it.
+- **Access.** "Abstract-only by every open route" is replaced by the routes tried on 5 December 2026. On the same date a direct NCBI efetch of both PMC records returned a record without a body (the publisher does not allow full text in that form).
+
 The numeric extractions and interpretation are original notes. The underlying papers remain with their providers.

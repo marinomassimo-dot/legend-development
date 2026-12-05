@@ -45,4 +45,13 @@ Absence statement (Three checks, clause 1): the PMIDs, DOIs and PMC ids of the f
 | Contents of the sponsor release of 2026-12-04 (baseline data) | Published after the ADV-522 review; not reviewed |
 | Whether the sponsor's full analysis will carry a genotype breakdown | Announced for 2027 |
 
+## 5 · Wording corrections of 2026-12-05 (ADV-530, after the blind reading of ADV-528; dated addition, rows above unchanged)
+
+Each correction was re-checked against the primary record first. No number changed.
+
+- **B4.** The card now says what the paper counts: males with spike-wave discharges on video-EEG (9 of 12 restored against 20 of 27 global-null males, a proportion, not a frequency) and premature death (43 of 77 against 36 of 95 males). The sentence "the cohorts were not concurrent" in the limit column above is not a statement of the paper (the full text does not say whether the two lines were studied together); the card now says only that the two are separate lines, the paper does not state their timing, and restoration was partial, so the difference is not read as harm from restoration.
+- **B1, B3.** The card names the 1 December release as a top-line press release, not peer reviewed, for a mixed developmental and epileptic encephalopathy (DEE) trial, with no result for WWOX-related developmental and epileptic encephalopathy (WOREE); the registry is named (ClinicalTrials.gov); the poster sentence no longer carries an internal card date. The 4 December release stays open (section 4).
+- **B5.** The card says the delta-subunit antisense is a genetic manipulation, not the compound, and that no source tests WWOX; the prolactin sentence names the repeated dosing and the authors' hedge ("suggesting ... not sustained").
+- **B7.** The card names the comparator (knockout against control), the transcript, the species and age, and the deposit (neuron-specific deletion, one pool per genotype).
+
 The numeric extractions, recomputations and interpretation are original notes. The underlying papers, deposits and releases remain with their providers.
