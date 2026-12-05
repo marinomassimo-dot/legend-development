@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import scientific_graph as atlas
 import scientific_graph_sources as src
@@ -97,6 +98,22 @@ class ScientistGraphTest(unittest.TestCase):
             self.assertEqual(len(public["nodes"]), 1)
             self.assertEqual(len(private["edges"]), 2)
             self.assertTrue(all(e[1] == node["id"] for e in private["edges"]))
+
+    def test_rank_catalog_joins_across_languages_only_for_the_same_iteration(self):
+        with tempfile.TemporaryDirectory() as temp:
+            p = Path(temp)
+            graph = {"commit": "pinned", "nodes": {}}
+            source = src.DRUG + "continuous_compounds/acadesine/README.md"
+            snapshot = p / "snapshot_10.tsv"
+            header = "file\\tcomposto iniziale associato\\tstato indice\\n"
+            text = header + source + "\\tAcadesina\\tassociato\\n"
+            (p / "catalogo_9.tsv").write_text(text)
+            self.assertEqual(atlas.catalog_links(graph, p, snapshot, 10, {"Acadesina"}), ({}, {}))
+            (p / "catalogo_10.tsv").write_text(text + "../hidden.md\\tAcadesina\\tassociato\\n")
+            with patch.object(src, "tree_blobs", return_value=("pinned", {source: "blob"})):
+                links, meta = atlas.catalog_links(graph, p, snapshot, 10, {"Acadesina"})
+            self.assertEqual(links["Acadesina"], {("source:" + source, "catalogo_10.tsv:row 2")})
+            self.assertEqual(meta["names_with_catalogued_sources"], 1)
 
     def test_usage_is_aggregate_and_locally_reproducible(self):
         with tempfile.TemporaryDirectory() as temp:

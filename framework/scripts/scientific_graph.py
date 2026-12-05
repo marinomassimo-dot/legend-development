@@ -179,6 +179,41 @@ def rankings(root, directory, goal, scenario, term, limit):
             "available_goals": sorted({r["goal"] for r in table}), "items": rows[:limit]}
 
 
+def catalog_links(g, root, snapshot, iteration, compounds):
+    """Only follow associations explicitly recorded in the same numbered SCI_CODEX catalogue."""
+    catalog = snapshot.with_name("catalogo_" + str(iteration) + ".tsv")
+    if not catalog.is_file():
+        return {}, {}
+    raw = catalog.read_bytes()
+    rows = csv.DictReader(io.StringIO(raw.decode()), delimiter="\t")
+    required = {"file", "composto iniziale associato", "stato indice"}
+    if not required.issubset(rows.fieldnames or []):
+        raise ValueError("Unsupported ranking catalogue: " + catalog.name)
+    declared = defaultdict(set)
+    _, tracked = source.tree_blobs(root, g["commit"])
+    for number, row in enumerate(rows, 2):
+        name, path = row["composto iniziale associato"], row["file"]
+        if row["stato indice"] != "associato" or name not in compounds:
+            continue
+        parts = Path(path).parts
+        if not parts or ".." in parts or Path(path).is_absolute():
+            continue
+        if path.startswith(source.BASE) and path in tracked:
+            target = next((prefix + path for prefix in ("doc:", "source:") if prefix + path in g["nodes"]),
+                          "source:" + path)
+            kind = "source document"
+        elif path.startswith("files/coordination/adv-codex-loop/") and path.endswith(".md"):
+            target, kind = "working-source:" + path, "private dossier reference"
+        else:
+            continue
+        if target not in g["nodes"]:
+            g["nodes"][target] = dict(id=target, kind=kind, label=path, path=path, line=1,
+                                      anchor="", status="catalogued reference", details={})
+        declared[name].add((target, catalog.name + ":row " + str(number)))
+    return declared, {"catalogue": catalog.name, "catalogue_sha256": hashlib.sha256(raw).hexdigest(),
+                      "names_with_catalogued_sources": len(declared)}
+
+
 def working_layer(graph, root, directory):
     iteration, path, digest, table = ranking_table(root, directory)
     g = dict(graph, nodes=dict(graph["nodes"]), edges=list(graph["edges"]))
@@ -189,15 +224,27 @@ def working_layer(graph, root, directory):
             cid = "compound:" + n["id"].split(":", 1)[1]
             aliases[source.slug(n["label"])].add(cid)
             aliases[source.slug(cid.split(":", 1)[1])].add(cid)
+    linked, meta = catalog_links(g, root, path, iteration, {r["compound"] for r in table})
     for index, r in enumerate(table, 2):
         nid = "working:" + ":".join([r["scenario"], r["goal"], r["compound"]])
         g["nodes"][nid] = dict(id=nid, kind="private working rank", label=r["compound"],
             line=index, path=path.name, anchor="row " + str(index), status=r["goal"] + " · " + r["scenario"],
             details={**r, "SCI_CODEX iteration": iteration, "snapshot digest": digest})
+        name = r["compound"]
+        if linked.get(name):
+            group = "working-compound:" + name
+            if group not in g["nodes"]:
+                g["nodes"][group] = dict(id=group, kind="private ranked compound", label=name,
+                    path=meta["catalogue"], line=1, anchor=name, status="SCI_CODEX catalogue",
+                    details={"linked references": len(linked[name])})
+                for target, basis in sorted(linked[name]):
+                    g["edges"].append((group, target, "catalogued dossier association", basis,
+                                       "Association recorded by SCI_CODEX; no inference of efficacy"))
+            g["edges"].append((nid, group, "working evaluation of", path.name, ""))
         targets = aliases[source.slug(r["compound"])]
         if len(targets) == 1:
             g["edges"].append((nid, next(iter(targets)), "same registered name", path.name, "working priority"))
-    g["working"] = {"iteration": iteration, "source": path.name, "sha256": digest, "rank_rows": len(table)}
+    g["working"] = {"iteration": iteration, "source": path.name, "sha256": digest, "rank_rows": len(table), **meta}
     return g
 
 

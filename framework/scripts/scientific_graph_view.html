@@ -57,7 +57,7 @@ let selected='',limit=24,edgeLimit=40;
 if(g.working)el('counts').textContent+=' · Graduatorie private, giro '+g.working.iteration;
 if(g.changes)el('counts').textContent+=' · Dal '+g.changes.from.slice(0,8)+': '+g.changes.added.total+' aggiunte, '+g.changes.revised.total+' riviste, '+g.changes.removed.total+' rimosse';
 const chips=n=>n.kind+(n.status?' · '+n.status:'')+(diffs&&diffs.added.has(n.id)?' · aggiunta':diffs&&diffs.revised.has(n.id)?' · rivista':'');
-function sourceLink(n){if(n.kind==='private working rank')return make('p','Fonte privata · '+n.path+' · '+n.anchor);const a=make('a',n.path+(n.anchor?' · '+n.anchor:''));a.href=displaySource(n);a.target='_blank';a.rel='noopener';return a}
+function sourceLink(n){if(n.kind.startsWith('private '))return make('p','Fonte privata · '+n.path+' · '+n.anchor);const a=make('a',n.path+(n.anchor?' · '+n.anchor:''));a.href=displaySource(n);a.target='_blank';a.rel='noopener';return a}
 function show(id,push=true){
  if(!g.nodes[id])return;
  selected=id;edgeLimit=40;
