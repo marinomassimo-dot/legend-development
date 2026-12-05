@@ -1,0 +1,4 @@
+index.html: cards=242 unreviewed_hits=0 reviewed_nondosing=3
+reports/acetoacetate.pdf: cards=0 unreviewed_hits=0 reviewed_nondosing=1
+reports/fenofibrate.pdf: cards=0 unreviewed_hits=0 reviewed_nondosing=1
+TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42

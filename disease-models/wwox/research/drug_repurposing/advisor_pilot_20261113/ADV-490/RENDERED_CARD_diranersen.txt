@@ -1,0 +1,16 @@
+
+Assessment available
+Diranersen
+Developmental signalling
+Conditional Tau-reduction control for the GSK3β–Tau branch
+Why it matters
+In WWOX-null mice pT181-Tau aggregate immunoreactivity is higher (hemisphere sections), and WWOX limits GSK3β-dependent Tau phosphorylation at S396 and S404 in a cell-free assay. Tau reduction (knockout or other antisense oligonucleotides) lowered seizure measures in a Dravet mouse model against a non-targeting ASO and in chemoconvulsant and kainate models, and lowered baseline network activity in human iPSC neurons.
+What is still uncertain
+Tau reduction is not shown in any WWOX model in the records read, and a Tau signal in WWOX-null neurons is not shown (see the lithium card). The seizure and network results come from knockouts and other ASOs, not from diranersen. Its own human data are change from baseline in CSF total Tau in open-label extension subgroups of adults with mild Alzheimer&#x27;s disease, not placebo-adjusted and not brain tissue. Depletion in the human iPSC panels is marked, dose-dependent by MAPT allele number, and not complete. The Dravet cohort denominators sit in a supplement that was not read, and the kainate counts are descriptive with a group-size mismatch inside the source. Later-phase programme status is unverified at source; five rows are listed as not read in the dossier.
+What would move it forward
+First show a neuron-resolved rise in Tau phosphorylation in WWOX-null neurons. Then, with knockdown depth measured per well, compare Tau reduction against a non-targeting control, a phospho-state correction and both together on one pre-specified network or morphology outcome.
+Link to this analysis
+[#INV-09] Related investigation
+Evidence and scientific detail
+[https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/diranersen/README.md] Full dossier
+
