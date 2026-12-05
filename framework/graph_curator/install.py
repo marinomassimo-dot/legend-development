@@ -34,6 +34,7 @@ def install(root, thread):
     here = Path(__file__).resolve().parent
     private = root / "files/graph-curation/bin/framework"
     for name in (
+        "annotations.py",
         "catalog.py",
         "records.py",
         "attachments.py",

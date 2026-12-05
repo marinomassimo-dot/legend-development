@@ -309,6 +309,7 @@ CREATE INDEX IF NOT EXISTS ref_key ON ref(key);
 CREATE TABLE IF NOT EXISTS directed(src INT REFERENCES src(id) ON DELETE CASCADE,line INT,subject TEXT,predicate TEXT,object TEXT,qualifiers TEXT);
 CREATE INDEX IF NOT EXISTS directed_src ON directed(src);
 CREATE TABLE IF NOT EXISTS change_log(seq INTEGER PRIMARY KEY,seen TEXT DEFAULT CURRENT_TIMESTAMP,scope TEXT,path TEXT,before_stamp TEXT,after_stamp TEXT);
+CREATE INDEX IF NOT EXISTS change_source ON change_log(scope,path,seen);
 CREATE TABLE IF NOT EXISTS state(k TEXT PRIMARY KEY,v TEXT);
 """
 

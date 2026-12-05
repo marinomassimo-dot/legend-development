@@ -7,6 +7,7 @@ import subprocess
 import tempfile
 import unittest
 
+from annotations import checked, apply_annotations
 from catalog import SCHEMA, update
 from curator import search, matching_sources
 from portal import publish
@@ -99,6 +100,45 @@ class CuratorTest(unittest.TestCase):
         _, delta, errors, _ = self.scan([("unmounted", self.root / "unmounted")])
         self.assertTrue(errors)
         self.assertNotIn("ritirate", delta)
+
+    def test_curator_proposals_require_exact_evidence_and_retire_on_source_change(self):
+        self.scan()
+        stamp = self.db.execute(
+            "select stamp from src where path='files/note.jsonl'"
+        ).fetchone()[0]
+        source = dict(
+            key="sample",
+            scope="laboratorio",
+            path="files/note.jsonl",
+            stamp=stamp,
+            line=1,
+            excerpt=self.doc.read_text(),
+        )
+        edge = dict(
+            key="sample",
+            subject="note",
+            relation="records",
+            object="draft alpha",
+            anchor="draft alpha",
+        )
+        response = dict(verbale="Verifica", esaminati=["sample"], relazioni=[edge])
+        audit = checked(response, [source])
+        report = self.files / "reviews"
+        report.mkdir()
+        (report / "one.json").write_text(json.dumps(audit))
+        graph = {"nodes": {}, "edges": []}
+        annotated, counts = apply_annotations(graph, self.db, report)
+        self.assertEqual(len(annotated["edges"]), 1)
+        self.assertEqual(counts["visibili"], 1)
+        self.assertEqual(graph["edges"], [])
+        edge["anchor"] = "unrecorded"
+        with self.assertRaises(ValueError):
+            checked(response, [source])
+        self.doc.write_text("revision")
+        self.scan()
+        newer, counts = apply_annotations(graph, self.db, report)
+        self.assertEqual(newer["edges"], [])
+        self.assertEqual(counts["da_rivedere"], 1)
 
     def test_offline_navigation_and_declared_edges(self):
         self.scan()

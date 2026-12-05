@@ -18,6 +18,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
+from annotations import apply_annotations
 from catalog import SCHEMA, update
 from attachments import enrich
 from portal import atomic, publish
@@ -132,7 +133,9 @@ def refresh(args, out):
                 errors.append(
                     ("SCI_CODEX", str(directory.relative_to(args.root)), str(exc))
                 )
+        graph, curation = apply_annotations(graph, db, out / "reviews")
         state = {
+            "curation": curation,
             "checked": stamp(),
             "revision": sha,
             "changes": delta,
