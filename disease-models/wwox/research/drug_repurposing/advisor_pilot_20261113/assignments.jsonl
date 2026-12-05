@@ -1087,3 +1087,4 @@
 {"assessment": "HOST", "id": "ADV-549", "key": "convergence-test-reread-of-six-cards-after-two-kind-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T09:44:30Z"}
 {"assessment": "HOST", "id": "ADV-550", "key": "two-card-fixes-reopen-splitter-and-in-vivo-exposure-figures-after-adv548-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T10:00:30Z"}
 {"assessment": "HOST", "id": "ADV-551", "key": "last-round-seven-identifier-fixes-on-tiagabine-carisbamate-nr-riboflavin-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T10:03:30Z"}
+{"assessment": "HOST", "id": "ADV-552", "key": "sixth-cold-audit-six-unread-live-cards-after-adv548-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T10:40:55Z"}
