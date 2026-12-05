@@ -154,7 +154,11 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     pinned = f'<a class="ca-permalink" href="#analysis-{slug}" aria-label="Link to {title} analysis">Link to this analysis</a>'
     investigation = card.get("investigation")
     thread = f'<a href="#{investigation}">Related investigation</a>' if investigation else ""
-    summary = card["result"] if card.get("why") or reopen else ""
+    # The collapsed paragraph exists for text the boxes above do not show; when every sentence of the
+    # register paragraph is already in a visible box (a rationale plus one reopen sentence) it is not repeated (ADV-515).
+    shown = " ".join(value for _, value in fields if value)
+    new_text = any(s not in shown for s in re.split(r"(?<=[.!?])\s+(?=[A-Z])", card["result"]) if s)
+    summary = card["result"] if (card.get("why") or reopen) and new_text else ""
     details = f'<p>{escape(summary)}</p>' if summary else ""
     if next_step and card["question"] and card["question"] != next_step:
         details += f'<p><strong>Research question</strong> {escape(card["question"])}</p>'
