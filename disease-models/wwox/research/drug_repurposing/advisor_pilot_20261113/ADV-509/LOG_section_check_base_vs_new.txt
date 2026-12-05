@@ -1,0 +1,7 @@
+base 242 3d91ae5a95c2c32c204df770ed41b6d4abf7207ea8ccf8f7e97cb274cbccc28b 480363
+new  242 22b15400ec10b4115ead17447cda61e712330db1d80b1f6311f5dd4df01713a4 484646
+added []
+removed []
+changed ['fingolimod', 'relutrigine', 'stiripentol']
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True
