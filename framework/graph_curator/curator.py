@@ -33,11 +33,28 @@ def counts(db, query):
     return dict(db.execute(query))
 
 
-def search(db, q, limit):
-    terms = re.findall(r"\w+", q, re.UNICODE)[:12]
-    if not terms:
+def search_expression(q):
+    words = re.findall(r"\w+", q, re.UNICODE)
+    return " AND ".join('"' + word + '"' for word in words)
+
+
+def matching_sources(db, query):
+    expression = search_expression(query)
+    if not expression:
         return []
-    hit = " AND ".join('"' + x + '"' for x in terms)
+    return [
+        row[0]
+        for row in db.execute(
+            "select distinct p.src from search join part p on p.id=search.rowid where search match ?",
+            (expression,),
+        )
+    ]
+
+
+def search(db, q, limit):
+    hit = search_expression(q)
+    if not hit:
+        return []
     return db.execute(
         """select s.id,s.scope,s.path,p.line,p.title,snippet(search,0,'[',']',' … ',18)
         from search join part p on p.id=search.rowid join src s on s.id=p.src
@@ -252,9 +269,8 @@ def serve(root, out, port):
                         "file:" + str(out / "catalog.sqlite") + "?mode=ro", uri=True
                     ) as db:
                         if url.path == "/search":
-                            items = search(db, q.get("q", [""])[0], 600)
                             data = json.dumps(
-                                list(dict.fromkeys(i[0] for i in items))
+                                matching_sources(db, q.get("q", [""])[0])
                             ).encode()
                             mime = "application/json"
                         else:

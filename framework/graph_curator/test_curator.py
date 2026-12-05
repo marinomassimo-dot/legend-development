@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 from catalog import SCHEMA, update
-from curator import search
+from curator import search, matching_sources
 from portal import publish
 
 
@@ -26,8 +26,8 @@ class CuratorTest(unittest.TestCase):
         git("init", "-q")
         table = self.root / "new-register.tsv"
         table.write_text(
-            "subject\trelation\tobject\tstatus\tsource_pmid\n"
-            "WWOX\tlinks to\tB\thypothesis\t20530675\n"
+            "subject\trelation\tobject\tstatus\tsource_pmid\tstrength\n"
+            "WWOX\tlinks to\tB\thypothesis\t20530675\tprovisional\n"
         )
         (self.root / ".gitignore").write_text("files/\n")
         git("add", ".")
@@ -66,6 +66,11 @@ class CuratorTest(unittest.TestCase):
         ).fetchone()
         self.assertEqual(record[:4], (2, "WWOX", "links to", "B"))
         self.assertEqual(json.loads(record[4])["status"], "hypothesis")
+        self.assertEqual(json.loads(record[4])["strength"], "provisional")
+        self.assertEqual(
+            set(matching_sources(self.db, "20530675")),
+            {row[0] for row in search(self.db, "20530675", 10)},
+        )
         original = search(self.db, "alpha", 2)[0][0]
         self.assertFalse(self.scan()[1])
         self.doc.write_text('{"result":"beta"}\n')

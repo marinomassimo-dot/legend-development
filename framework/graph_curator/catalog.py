@@ -324,7 +324,7 @@ def update(db, root, rev, extra):
         )
     }
     old_parser = not db.execute(
-        "select 1 from state where k='parser' and v='2'"
+        "select 1 from state where k='parser' and v='3'"
     ).fetchone()
     delta = Counter()
 
@@ -420,7 +420,7 @@ def update(db, root, rev, extra):
                 remove(i)
                 delta["ritirate"] += 1
         db.execute("insert or replace into state values('revision',?)", (sha,))
-        db.execute("insert or replace into state values('parser','2')")
+        db.execute("insert or replace into state values('parser','3')")
         db.commit()
     finally:
         blobs.close()
