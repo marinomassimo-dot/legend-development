@@ -1045,3 +1045,4 @@
 {"assessment": "HOST", "id": "ADV-510", "key": "blind-reading-fenfluramine-pridopidine-diranersen-after-adv504-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T01:44:39Z"}
 {"assessment": "HOST", "id": "ADV-511", "key": "repair-round-seven-cards-after-fourth-blind-reading-attempt-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T01:48:07Z"}
 {"assessment": "HOST", "id": "ADV-512", "key": "blind-reading-fingolimod-stiripentol-relutrigine-after-adv509-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T01:53:48Z"}
+{"assessment": "HOST", "id": "ADV-513", "key": "repair-round-fenfluramine-pridopidine-diranersen-after-second-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T01:57:42Z"}
