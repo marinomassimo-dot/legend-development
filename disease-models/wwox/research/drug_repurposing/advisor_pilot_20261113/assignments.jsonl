@@ -1020,3 +1020,5 @@
 {"assessment": "HOST", "id": "ADV-485", "key": "diranersen-round-source-level-review-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:51:49Z"}
 {"assessment": "HOST", "id": "ADV-486", "key": "wooree-rounds-existing-card-content-read-batch2-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:57:17Z"}
 {"assessment": "HOST", "id": "ADV-487", "key": "codex-continuous-dossiers-review-batch4-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-04T23:57:22Z"}
+{"assessment": "HOST", "id": "ADV-488", "key": "predeploy-second-blind-reading-perampanel-ganaxolone-tideglusib-lithium-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T00:02:08Z"}
+{"assessment": "HOST", "id": "ADV-489", "key": "predeploy-second-blind-reading-baricitinib-creatine-radiprodil-new-cards-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T00:02:11Z"}
