@@ -1,0 +1,17 @@
+bexicaserin card chars base/new: 711 2381 | added 1385 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure', 'exposure', 'exposure', 'exposure']
+soticlestat card chars base/new: 780 2281 | added 1165 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure', 'exposure', 'exposure']
+carisbamate card chars base/new: 875 2329 | added 1065 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure', 'exposure', 'exposure']
+felbamate card chars base/new: 792 1807 | added 1052 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['µM', 'exposure']
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure', 'nm', 'exposure', 'exposure', 'dose'] | digit+unit hits: []
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure', 'exposure', 'Exposure'] | digit+unit hits: []
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure', 'exposure', 'dose', 'Exposure'] | digit+unit hits: []
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure', 'dose', 'dose'] | digit+unit hits: []
+RESULT PASS
