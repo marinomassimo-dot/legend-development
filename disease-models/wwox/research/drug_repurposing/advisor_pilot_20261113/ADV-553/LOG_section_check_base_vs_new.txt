@@ -1,0 +1,7 @@
+base 242 32b8b580d0e96cb29b884923f7cf41238eebe4fa82e69709a2db4c8252934d73 486325
+new  242 f2b7aac8f3be055faa116b049f3ac4b086c27285d06ed6019b732f2935f750c4 484863
+added []
+removed []
+changed ['bexicaserin', 'carisbamate', 'felbamate', 'fenfluramine', 'fingolimod', 'lacosamide', 'pridopidine', 'relutrigine', 'rufinamide', 'soticlestat', 'stiripentol']
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True

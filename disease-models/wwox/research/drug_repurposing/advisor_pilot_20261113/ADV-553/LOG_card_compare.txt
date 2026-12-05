@@ -1,0 +1,33 @@
+== soticlestat: card text chars 3008 -> 2882 (+-126); skeleton identical True; link targets identical True (3 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05, each at its stated depth and none changing the disposition, comparison or next step.
+  NEW: (none)
+== fingolimod: card text chars 4971 -> 4872 (+-99); skeleton identical True; link targets identical True (3 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05, each at its stated depth and none changing this disposition. None of these additions is a WWOX preparation: they come from healthy or non-WWOX mouse and rat cultures and animals and from one small patient series.
+  NEW: None of the findings below is a WWOX preparation: they come from healthy or non-WWOX mouse and rat cultures and animals and from one small patient series.
+== bexicaserin: card text chars 2980 -> 2857 (+-123); skeleton identical True; link targets identical True (3 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05, each at its stated depth, none changing the disposition, comparison or next step.
+  NEW: (none)
+== relutrigine: card text chars 4000 -> 3898 (+-102); skeleton identical True; link targets identical True (3 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05, each at its stated depth and none changing this disposition.
+  NEW: (none)
+== carisbamate: card text chars 3143 -> 3017 (+-126); skeleton identical True; link targets identical True (3 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05, each at its stated depth and none changing the disposition, comparison or next step.
+  NEW: (none)
+== felbamate: card text chars 3221 -> 3095 (+-126); skeleton identical True; link targets identical True (3 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05, each at its stated depth and none changing the disposition, comparison or next step.
+  NEW: (none)
+== stiripentol: card text chars 4029 -> 3927 (+-102); skeleton identical True; link targets identical True (4 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05, each at its stated depth and none changing this disposition.
+  NEW: (none)
+== fenfluramine: card text chars 3750 -> 3651 (+-99); skeleton identical True; link targets identical True (4 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05, each at its stated depth, do not change that disposition.
+  NEW: (none)
+== rufinamide: card text chars 2079 -> 1943 (+-136); skeleton identical True; link targets identical True (4 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05 (one paper in open full text, one at abstract depth) do not change this card's deferred status.
+  NEW: (none)
+== lacosamide: card text chars 2052 -> 1952 (+-100); skeleton identical True; link targets identical True (4 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05 (open full text) do not change this card's deferred status.
+  NEW: (none)
+== pridopidine: card text chars 4582 -> 4269 (+-313); skeleton identical True; link targets identical True (5 links); Decision block identical True
+  OLD: Source-reviewed additions of 2026-12-05 (the full table is the dated note beside the dossier), none changing the disposition (a conditional ex vivo SIGMAR1 probe; systemic pediatric WWOX priority not advanced; a priority for laboratory work and not advice about treating anyone), the comparison or the next step.
+  NEW: (none)
