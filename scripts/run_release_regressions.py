@@ -80,6 +80,7 @@ PRIORITY_TESTS = (
     "framework/scripts/test_lit_status.py",
     "framework/scripts/test_batch_commit.py",
     "framework/scripts/test_generate_semantic_graph.py",
+    "framework/scripts/test_scientific_graph.py",
     "framework/scripts/test_coverage_report.py",
     "framework/scripts/test_batch_queue.py",
     "framework/scripts/test_pubmed_clipboard_to_seed.py",

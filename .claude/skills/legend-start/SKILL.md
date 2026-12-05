@@ -53,8 +53,13 @@ Paths are relative to the repo root.
    `literature_tracking_log_current.md` whole** (402 KB + 480 KB on 2026-09-11, growing at every
    commit). Their relevant records come back entire, with provenance, from
    `python3 framework/scripts/registry_records.py get --pmid <PMID> --hops 1`. The working model
-   and the claim registry are still loaded whole: they are the global state, and a claim a paper
-   contradicts may not be linked to that paper.
+   and claim registry are consulted globally when validating a global claim or propagating a change.
+   For ordinary WWOX discovery, ranking, a handoff or a resumed research question, start with
+   `python3 framework/scripts/scientific_graph.py overview` (or `search` for a known question).
+   Follow the relevant nodes to full records, contrary evidence and missing measurements.
+   A SOURCE_FIRST reading admits this view only at comparison. If unavailable, use the
+   original registries as usual. The [scientist's guide](../../../framework/manuals/scientific_graph.md)
+   covers navigation, the visual atlas and private working scores.
 6. Runs the structural LINT:
    `python3 framework/scripts/legend_lint.py .`
    LINT reads the canonical files from disk in every profile; its checks do not require

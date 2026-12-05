@@ -172,6 +172,7 @@ Run everything as `python3 <path> --help` first. Paths are repo-relative.
 | structural LINT over the canonical state — the gate before any `BATCH_COMMIT` | `framework/scripts/legend_lint.py .` |
 | claim pairs that state incompatible things about one entity and endpoint — **a screen, not a verdict** | `framework/scripts/cross_claim_contradiction_census.py` |
 | what a paper DEPENDS ON, screened rather than the paper alone | `framework/scripts/dependency_integrity.py` |
+| the current WWOX scientific frontier, provenance, research conditions, compound comparisons and the visual atlas | `framework/scripts/scientific_graph.py overview` · [navigation and measurements](../manuals/scientific_graph.md) |
 | the causal graph LEGEND already declares, with every untyped edge named as untyped | `framework/scripts/pathograph.py` |
 | a non-canonical Markdown/Obsidian semantic graph from the public registries | `framework/scripts/generate_semantic_graph.py` |
 | registry cardinality and both debt ratchets | `framework/scripts/growth_anchors.py check` |
@@ -303,6 +304,7 @@ not by running it.
 
 | Module | What it defines |
 |---|---|
+| `framework/scripts/scientific_graph_sources.py` | adapters from immutable scientific records and the tool catalogue to the scientist’s navigation graph |
 | `framework/scripts/browser_scratch.py` | how a test runs a headless browser and leaves no profile folder or child process behind (`run_browser`, `remove_tree`; the 247 stale `~/legend_browser_tmp/tmp*` profiles of 2026-11-28) |
 | `framework/scripts/repo_root.py` | where the repository authority root is — one answer or a refusal, never a guess |
 | `framework/scripts/screen_verdict.py` | the verdict contract every screen in `framework/scripts/` returns |

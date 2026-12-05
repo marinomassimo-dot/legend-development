@@ -70,6 +70,7 @@ Three facts bind before you have finished reading anything else:
 | **Scientific rotation** after three increments in one strand, the **daily portfolio reconciliation** (Europe/Rome) and **DREAM reinforcement** of significant results | [cross-session transport §12, the subsection of that name](framework/protocols/cross_session_transport.md#scientific-rotation-daily-portfolio-reconciliation-and-dream-reinforcement-operator-2026-11-20-permanent) · `python3 framework/scripts/strategic_advisor.py rotation --campaign <DIR>` |
 | Persistent opportunities for ADV and the sessions, with source and mandate links | [Living Research Portfolio](disease-models/wwox/research/drug_repurposing/research_portfolio.tsv) · `python3 framework/scripts/strategic_advisor.py portfolio` |
 | **MEETING** — six-hour or significant-event team alignment; priority-ordered pending work and prospects, actual participant replies, strategic and operational decisions | [cross-session transport §13](framework/protocols/cross_session_transport.md#13--meeting) · `strategic_advisor.py meeting --campaign <DIR>` |
+| Orienting a WWOX discovery session, following a compound to its evidence or resuming after handoff | [Scientific graph](framework/manuals/scientific_graph.md) |
 | The disease-level model | [`disease-models/wwox/registries/working_model_current.md`](disease-models/wwox/registries/working_model_current.md) |
 
 ### The multi-agent laboratory
