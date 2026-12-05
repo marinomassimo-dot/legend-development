@@ -37,3 +37,5 @@ Order the measurements: (1) mature transcript from the allele in the neuronal li
 - Private full reports are not published. This page cites public sources only.
 
 **Dated line, 2026-12-05 (ADV-502).** Toledano 2024 (PMID 39174735, PMC11387191), Methods "Readthrough compounds" (full text read, 2026-12-05): "a panel of 20 compounds reported to have readthrough activity"; eight were validated (SRI, clitocine, SJ6986, DAP, G418, gentamicin, CC90009, FUr) and the other twelve gave no detectable readthrough in that system; amlexanox is among the twelve (Supplementary Table 2 row 26, as recorded above). The card's first claim now cites this, and its 13- to 15-fold values are stated as one reported value per compound with read-count entries behind them, not replicates.
+
+**Dated line, 2026-12-05 (ADV-511).** The card now says first what amlexanox is and what is held about it (one of 20 compounds in the Toledano 2024 library, not among the eight reproduced, no column in the per-variant screen table), then the 13- to 15-fold values of three other compounds for comparison, still with the read-count limit. No figure added or changed.
