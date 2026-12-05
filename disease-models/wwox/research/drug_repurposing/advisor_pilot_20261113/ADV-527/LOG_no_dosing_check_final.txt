@@ -1,0 +1,13 @@
+tiagabine card chars base/new: 594 1854 | added 1260 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure']
+lacosamide card chars base/new: 597 1940 | added 1343 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure']
+rufinamide card chars base/new: 542 1842 | added 1300 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): []
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure', 'exposure', 'exposure'] | digit+unit hits: []
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure', 'exposure'] | digit+unit hits: []
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure'] | digit+unit hits: []
+RESULT PASS
