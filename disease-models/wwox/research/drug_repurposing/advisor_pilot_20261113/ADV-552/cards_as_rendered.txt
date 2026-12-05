@@ -1,0 +1,71 @@
+==================== ribitol
+TAG: Targeted comparison
+TITLE: Ribitol
+STRAND: CDP-ribitol delivery and radial glial dystroglycan function
+[What the analysis found] Retain as a conditional developmental adhesion probe; no WWOX clinical priority is assigned now. Whole-cell donor can rise while phosphoribitol incorporation fails. Positive ribitol studies pairing donor with functional product concern muscle.   (243 chars, 32 words)
+[What would move it forward] Reopen for a replicated untreated WWOX endfoot ligand-binding deficit and sequential correction at measured local exposure.   (123 chars, 16 words)
+CARD LINKS: [('Link to this analysis', '#analysis-ribitol')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question Does ribitol restore a WWOX ligand-binding glycan deficit and attachment after parent conversion, or is Golgi delivery, transfer capacity or lineage state limiting?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/ribitol/README.md
+DETAIL LINK: label='Reproducible first comparison' -> REPO:continuous_compounds/ribitol/first_comparison_20261127.md
+DETAIL LINK: label='Developmental controls and disposition' -> REPO:continuous_compounds/ribitol/golgi_and_radial_glia_controls_20261127.md
+==================== lamotrigine
+TAG: Follow-up deferred
+TITLE: Lamotrigine
+STRAND: dendritic HCN current and inhibitory recruitment
+[Decision] Parked for WWOX pediatric trial prioritization.   (47 chars, 6 words)
+[What the analysis found] At [figure redacted] the juvenile cortical field response falls with the number of detectable sites. Direct evidence on recruited inhibition is at [figure redacted] in adult hippocampus.   (161 chars, 27 words)
+[What would move it forward] Reopen for a matched WWOX cortical measurement of propagation and inhibitory charge, or an attributable clinical response.   (122 chars, 17 words)
+CARD LINKS: [('Link to this analysis', '#analysis-lamotrigine')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question Does the drug preferentially restrain dendritic excitation or impair recruitment of dendrite-targeting interneurons at matched free exposure?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/lamotrigine/README.md
+DETAIL LINK: label='Final circuit comparison' -> REPO:continuous_compounds/lamotrigine/circuit.md
+DETAIL LINK: label='Independent clinical review' -> REPO:continuous_compounds/lamotrigine/clinical_review.md
+==================== acetylcysteine
+TAG: Targeted comparison
+TITLE: N-acetylcysteine
+STRAND: redox balance and glutamate handling
+[What the analysis found] Across three untreated WWOX bulk datasets, SLC1A1, SLC7A11 and SLC1A2 all declined; the decline in SLC1A2 reversed in a pooled hippocampal astrocyte-enriched subset. The next decisive observation is neuronal GSH synthesis coupled to recovered function without sustained glutamate accumulation at matched exposure.   (313 chars, 42 words)
+[What would move it forward] Would recovery of the glutathione pool coincide with altered extracellular glutamate? Which cell type and exposure determine the direction?   (139 chars, 19 words)
+CARD LINKS: [('Link to this analysis', '#analysis-acetylcysteine')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/acetylcysteine/README.md
+DETAIL LINK: label='WWOX contrasts and competing mechanisms' -> REPO:continuous_compounds/acetylcysteine/mechanism.md
+DETAIL LINK: label='Pediatric oral and human central measures' -> REPO:continuous_compounds/acetylcysteine/exposure.md
+==================== ambroxol
+TAG: Follow-up deferred
+TITLE: Ambroxol hydrochloride
+STRAND: lysosomal GCase handling and glycosphingolipid turnover
+[What the analysis found] No pediatric WWOX trial priority is assigned now. Wild-type and GBA1-variant cells separate synthetic-substrate activity, lysosomal protein maturation and autophagic turnover.   (175 chars, 21 words)
+[What would move it forward] Reopen for native WWOX substrate and mature lysosomal enzyme correction after washout at attainable exposure.   (109 chars, 15 words)
+CARD LINKS: [('Link to this analysis', '#analysis-ambroxol')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question Does GCase delivery produce sustained correction of endogenous substrate and WWOX neural function independently of direct occupancy or bulk lysosomal pH?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/ambroxol/README.md
+DETAIL LINK: label='Cellular comparisons and disposition' -> REPO:continuous_compounds/ambroxol/cellular_turnover_and_disposition_20261126.md
+DETAIL LINK: label='CSF and assay controls' -> REPO:continuous_compounds/ambroxol/compartment_exposure_20261126.md
+==================== cenobamate
+TAG: Targeted comparison
+TITLE: Cenobamate
+STRAND: persistent sodium current and GABA-dependent recruitment
+[What the analysis found] Retained for symptomatic circuit comparison. Primary recovery kinetics require matching both persistent current and recovery between pulses before attributing an added effect to GABA. Adolescent plasma is measured. Free developing brain exposure and an attributable WWOX response remain unresolved.   (298 chars, 39 words)
+[What would move it forward] At matched burst suppression, does the combined mechanism preserve evoked inhibitory recruitment better than a single-mechanism comparator?   (139 chars, 17 words)
+CARD LINKS: [('Link to this analysis', '#analysis-cenobamate')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/cenobamate/README.md
+DETAIL LINK: label='Reproducible kinetics and disposition' -> REPO:continuous_compounds/cenobamate/kinetics_and_disposition_20261126.md
+DETAIL LINK: label='Adolescent exposure' -> REPO:continuous_compounds/cenobamate/adolescent_exposure_20261126.md
+==================== acetazolamide
+TAG: Follow-up deferred
+TITLE: Acetazolamide
+STRAND: carbonic anhydrase and GABA signaling
+[Decision] Parked for trial prioritization.   (32 chars, 4 words)
+[What the analysis found] Prolonged discharges remain a mechanistic lead. Pediatric genetic epilepsy series have limited typical treatment duration, and the WWOX phenotype and free central exposure have yet to be bridged.   (195 chars, 28 words)
+[What would move it forward] Does intracellular bicarbonate regeneration sustain late depolarization in the WWOX network at its developmental stage?   (119 chars, 15 words)
+CARD LINKS: [('Link to this analysis', '#analysis-acetazolamide')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/acetazolamide/README.md
+DETAIL LINK: label='Clinical denominators and exposure' -> REPO:continuous_compounds/acetazolamide/exposure.md
+DETAIL LINK: label='Genetic and network controls' -> REPO:continuous_compounds/acetazolamide/burden.md

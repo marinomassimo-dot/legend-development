@@ -1,0 +1,6 @@
+ribitol: card 109 words; first block 57; found paragraph 32 words / 243 chars; detail 38; blocks ['What the analysis found', 'What would move it forward']
+lamotrigine: card 104 words; first block 60; found paragraph 27 words / 161 chars; detail 31; blocks ['Decision', 'What the analysis found', 'What would move it forward']
+acetylcysteine: card 99 words; first block 70; found paragraph 42 words / 313 chars; detail 17; blocks ['What the analysis found', 'What would move it forward']
+ambroxol: card 96 words; first block 45; found paragraph 21 words / 175 chars; detail 37; blocks ['What the analysis found', 'What would move it forward']
+cenobamate: card 90 words; first block 65; found paragraph 39 words / 298 chars; detail 12; blocks ['What the analysis found', 'What would move it forward']
+acetazolamide: card 83 words; first block 57; found paragraph 28 words / 195 chars; detail 14; blocks ['Decision', 'What the analysis found', 'What would move it forward']
