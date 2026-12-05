@@ -1053,3 +1053,5 @@
 {"assessment": "HOST", "id": "ADV-518", "key": "third-blind-reading-perampanel-after-adv514-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:19:05Z"}
 {"assessment": "HOST", "id": "ADV-519", "key": "wooree-rounds-existing-card-content-read-batch4-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:23:08Z"}
 {"assessment": "HOST", "id": "ADV-520", "key": "page-wide-parked-trial-priority-wording-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:29:53Z"}
+{"assessment": "HOST", "id": "ADV-521", "key": "repair-round-fenfluramine-pridopidine-diranersen-after-third-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:33:18Z"}
+{"assessment": "HOST", "id": "ADV-522", "key": "source-level-review-bexicaserin-soticlestat-carisbamate-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:40:17Z"}
