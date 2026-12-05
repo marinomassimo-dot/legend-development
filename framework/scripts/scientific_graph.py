@@ -400,7 +400,9 @@ def cli():
                 raise ValueError("Unknown node: " + a.node)
             n = g["nodes"][a.node]
             adjacent = link_index(g)[a.node]
-            result = {**n, "total_links": len(adjacent), "links": adjacent[:a.limit]}
+            result = {**n, "total_links": len(adjacent),
+                      "links_by_type": dict(sorted(Counter(edge[2] for edge in adjacent).items())),
+                      "links": adjacent[:a.limit]}
         elif a.action in ("impact", "path"):
             result = walk(g, a.node, getattr(a, "to", None), a.hops, a.limit, a.action == "impact")
         elif a.action == "diff":
