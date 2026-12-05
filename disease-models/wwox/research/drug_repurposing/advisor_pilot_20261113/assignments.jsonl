@@ -1093,3 +1093,4 @@
 {"assessment": "HOST", "id": "ADV-555", "key": "carisbamate-felbamate-fenfluramine-undefined-referents-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T11:22:31Z"}
 {"assessment": "HOST", "id": "ADV-556", "key": "decision-box-bare-verb-lead-and-multiline-slug-first-phrase-wins-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T11:35:51Z"}
 {"assessment": "HOST", "id": "ADV-557", "key": "mass-per-volume-and-mass-per-mass-unit-scan-of-built-section-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T11:49:02Z"}
+{"assessment": "HOST", "id": "ADV-558", "key": "blind-rendered-reread-of-cards-given-added-text-or-decision-box-after-adv-554-to-556-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T12:40:53Z"}
