@@ -1,0 +1,8 @@
+Fig7c cerebellum: KO/WT of pSer9/total = 0.4414; rounding range 0.399 to 0.488
+Fig7c hippocampus: KO/WT of pSer9/total = 0.4915; rounding range 0.454 to 0.532
+Fig7c cortex: KO/WT of pSer9/total = 0.5424; rounding range 0.503 to 0.584
+PF inhibition % [49.6, 52.7, 47.5, 63.0, 44.6]
+CF inhibition % [69.4, 74.2, 65.4, 63.5, 81.6]
+PF 51.47 +/- 3.17; CF 70.82 +/- 3.27; Welch-type t = 4.25
+pooled unpaired t = 4.249, df 8, two-sided p = 0.0028 (sheet prints 0.0028)
+insert fraction contrast, percentage points: 17.021
