@@ -1,0 +1,7 @@
+base cards 242 section sha256 86a708df48fc4f48b848df782e51b449c084729addc4164d5746e56bc3563e3e bytes 486824
+new cards 242 section sha256 88906dfab4886d12fdc1fe62680a15e917f590ea193fb64e800d533c7e59478f bytes 450981
+added [] | removed []
+cards changed 92
+changed cards that differ only by the removed collapsed paragraph: 92 of 92
+changed cards where a removed sentence is absent from the new card: 0
+cards with a collapsed paragraph left unchanged: 78

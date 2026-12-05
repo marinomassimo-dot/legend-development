@@ -101,6 +101,21 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertEqual(groups, {"basepark": "deferred", "keepdefer": "comparison", "retainpark": "comparison", "retainlate": "comparison",
                                   "stays": "comparison", "resultword": "deferred", "none": "unranked"})
 
+    def test_collapsed_paragraph_repeats_only_text_the_boxes_do_not_show(self):
+        base = dict(name="Probe", strand="Circuit", question="Which readout decides?", group="comparison", links={})
+        detail = lambda html: html.partition("<details>")[2]
+        # A rationale plus one reopen sentence: both boxes together show the whole paragraph, so nothing is repeated.
+        single = analyses.render_card("probe", {**base, "result": "Park pending a test. Reopen for a matched readout."}, "L", set())
+        self.assertIn("Reopen for a matched readout.", single)
+        self.assertNotIn("Park pending a test. Reopen", detail(single))
+        self.assertEqual(single.count("Reopen for a matched readout."), 1)
+        # A second reopen sentence is shown nowhere else, so the paragraph stays collapsed and complete.
+        longer = analyses.render_card("probe", {**base, "result": "Park pending a test. Reopen for a matched readout. A later addition."}, "L", set())
+        self.assertIn("<p>Park pending a test. Reopen for a matched readout. A later addition.</p>", detail(longer))
+        # No reopen sentence: the box holds the whole paragraph and none is collapsed (unchanged behaviour).
+        plain = analyses.render_card("probe", {**base, "result": "Park pending a test."}, "L", set())
+        self.assertNotIn("Park pending a test.", detail(plain))
+
     def test_dossier_backlink_exception_is_limited_to_authored_navigation(self):
         normal = '<a href="#analysis-example">Example</a>'
         new_label = '<a href="#analysis-example">Example with extra text</a>'
