@@ -32,7 +32,7 @@ def lead_sentence(body: str) -> str:
     return lead
 ```
 
-The cut also accepts a link with no whitespace before it (`word[Read](x)`). Lines that do not start with a link behave as before.
+The cut also accepts a link with no whitespace before it (a link written directly after a word, with a space missing). Lines that do not start with a link behave as before.
 Two explanations tested (see predictions): A cut position (confirmed: all 7 lines begin with `[`; ADV-536 and `LOG_cards_starting_with_link_label.txt`), B intended heading (rejected: no test, register note or document asks for the label on the card, and five of the seven print only a label list).
 
 Effect on the 7 (old first block -> new; full text in [`LOG_compare_cards.txt`](LOG_compare_cards.txt)):
