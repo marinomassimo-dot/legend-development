@@ -1090,3 +1090,4 @@
 {"assessment": "HOST", "id": "ADV-552", "key": "sixth-cold-audit-six-unread-live-cards-after-adv548-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T10:40:55Z"}
 {"assessment": "HOST", "id": "ADV-553", "key": "delete-orphan-source-reviewed-additions-lead-in-on-eleven-cards-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T10:52:43Z"}
 {"assessment": "HOST", "id": "ADV-554", "key": "lamotrigine-wording-and-decision-box-on-targeted-cards-with-parked-label-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T10:59:39Z"}
+{"assessment": "HOST", "id": "ADV-555", "key": "carisbamate-felbamate-fenfluramine-undefined-referents-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T11:22:31Z"}
