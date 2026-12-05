@@ -32,6 +32,8 @@ deploy them as they are. The repairs are sentence-level and the three cards are 
 | dose scan (ADV-476 `dose_scan.py <pages-out> --reviewed reviewed_nondosing.txt`) | unreviewed dosing hits 0; reviewed non-dosing hits 5; files scanned 42 (log: `ADV-505/LOG_dose_scan_new_build.txt`). My own pattern search of the three card texts for mg, nM, uM, ng, mL, dose, regimen found only the words "exposure" (no figure) |
 | expected live section hash | the one above if the cards deploy unchanged; any repair changes it and the three cards stay the only changed cards if repairs touch only their sources |
 
+Main moved before landing (merge `28ee15ca1`): later commits change the cards of other compounds (amlexanox, btx_a51, calcitriol, radiprodil and the `continuous_compounds/README.md` lines of others; checked by `git diff`: no line about fingolimod, stiripentol or relutrigine changed). The hash above is for `f3f75a5b3` and will differ on current main; rebuild before comparing with the live page.
+
 Not run: `repurposing_view.py check` (no card or receipt was added by me; I changed nothing in the module).
 
 ## What I had seen before writing Part A
