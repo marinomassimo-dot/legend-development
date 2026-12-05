@@ -1,0 +1,3 @@
+exc ctrl gene_UMI 157 of 12375958 | ko gene_UMI 109 of 10347442 | CPM 12.6859 -> 10.534 | exact p = 0.152
+inh ctrl gene_UMI 27 of 1651743 | ko gene_UMI 20 of 1875814 | CPM 16.3464 -> 10.662 | exact p = 0.189
+OPC ctrl gene_UMI 14 of 910170 | ko gene_UMI 31 of 1267376 | CPM 15.3817 -> 24.46 | exact p = 0.19
