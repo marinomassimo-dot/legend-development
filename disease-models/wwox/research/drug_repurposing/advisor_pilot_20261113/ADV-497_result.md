@@ -6,7 +6,7 @@ Files (folder `advisor_pilot_20261113/ADV-497/`): `PREDICTIONS_before_edit.md` (
 
 ## Headline
 
-**The perampanel row now carries the n and the three ranges of the 17.0 points and no longer says "Highest priority". Against the build of landed main `c202fe812` (242 cards) only the perampanel card changed (3,548 to 4,279 characters), the card keeps its tag "Targeted comparison", and the new section hash is `d947fb87500004daf8335162e779f86536e24d8133504a55648c4b0b6abe09fc`.** The expected live hash after a deploy of this landing replaces `6e533eed…1647`.
+**The perampanel row now carries the n and the three ranges of the 17.0 points and no longer says "Highest priority". Against the build of landed main `c202fe812` (242 cards) only the perampanel card changed (3,548 to 4,279 characters), the card keeps its tag "Targeted comparison", and the new section hash is `7f081f7d8e531c066f1558dc8a011fb64272c30c007f290e5a21013a26f9f677` on landed main `59805bae0` (base `1c9e4299…0945`; on `c202fe812` alone it was `d947fb87…18de3`, from `6e533eed…1647`).** The expected live hash after a deploy of this landing replaces whatever earlier hash was recorded.
 
 ## Predictions against outcome
 
@@ -32,6 +32,15 @@ New first block of the row (replaces two sentences): "Prioritize a juvenile test
 | Base: this worktree at the landed main `c202fe812` (hash equals ADV-492's recorded `6e533eed…1647`) | 242 | `6e533eede496364bcbfa4cc6dc6049cbdeaf35db9e33dc5fa914578aa1be1647` | 455,681 |
 | New: that tip with this increment | 242 | `d947fb87500004daf8335162e779f86536e24d8133504a55648c4b0b6abe09fc` | 456,414 |
 
+**Re-measured after merging the landed `main` `59805bae0` (ADV-493 and ADV-495 had landed first; the card count stays 242):**
+
+| Build | Cards | Section SHA-256 | Bytes |
+|---|---:|---|---:|
+| Base: landed `main` `59805bae0` (built from `git archive`) | 242 | `1c9e4299f3b86d0068b1eac4731cebaccf8fcc60c4b71d1f0df10729579a0945` | 464,732 |
+| New: that tip plus this increment | 242 | `7f081f7d8e531c066f1558dc8a011fb64272c30c007f290e5a21013a26f9f677` | 465,465 |
+
+Changed against that base: `perampanel` only (`LOG_section_check_landed_59805bae0_vs_new.txt`; no-dosing, numbers and dose-scan logs with the suffix `_after_merge`: 0 unreviewed hits, no dosing pattern, no number outside the held sources). **The hash to expect after a deploy of this landing, if nothing else lands first, is therefore `7f081f7d…f677`; the earlier pair (`6e533eed…1647` to `d947fb87…18de3`) is the build on `c202fe812` before ADV-493 and ADV-495 landed. Any further landing changes the section hash again; compare card ids first.**
+
 Built with `repurposing_shareable_package.py --pages-out <empty dir>` (the script ADV-464 used) and compared with the ADV-464 method (`ADV-492/card_text.py --compare`). Changed: `perampanel` only; added none, removed none. Local checks: `repurposing_view.py check` exit 0, `repurposing_shareable_package.py --check` exit 0 ("package is current"), `test_repurposing_compound_analyses.py` OK. Automated no-dosing check (`check_added_text.py`): no match for mg, mg/kg, µM, nM, mM, IC50, dose, dosing, concentration, exposure, titration, ppm, µg, ng/mL, body weight, per kg, i.p. in the added card text, the whole new card, the whole row or the dated paragraph. Dose scan with its reviewed list (ADV-476): 0 unreviewed, 5 reviewed non-dosing.
 
 ## For ADV (observations outside the perimeter, nothing edited)
@@ -42,8 +51,8 @@ Built with `repurposing_shareable_package.py --pages-out <empty dir>` (the scrip
 
 ## Validation rule
 
-- **Decision named:** whether the perampanel card is clean for the final blind reading; the live section hash to expect (`d947fb87…18de3`, 242 cards).
+- **Decision named:** whether the perampanel card is clean for the final blind reading; the live section hash to expect (`7f081f7d…f677` on `59805bae0`, 242 cards).
 - **Minimum useful result:** reached: the 17.0 points carries n, replicate unit, species, both ranges and "descriptive, not a test", the ranges re-derived from the per-library table; "Highest priority" replaced by what is ordered against what and on which basis.
-- **GO action:** deploy `main` after this lands and compare the live section hash with `d947fb87…18de3`; then assign the final blind reading of the perampanel card only.
+- **GO action:** deploy `main` after this lands and compare the live section hash with `7f081f7d…f677` (or recompute the base if more landed); then assign the final blind reading of the perampanel card only.
 - **NO-GO consequence:** if the row wording is rejected, the perampanel card keeps an unqualified "rose 17.0 percentage points" and "Highest priority" with no stated basis in its collapsed evidence block.
 - **Inconclusive use:** the unread ILAE book and the figure marks left open by ADV-492 decide nothing here.
