@@ -1,0 +1,31 @@
+pool A minus (b): 29
+rank | slug | tag | cell located in | distinct link targets in cell | PMIDs in cell | rendered links | card words
+1 | riboflavin | Follow-up deferred | checkpoint | 4 | 0 | 5 | 88
+2 | citicoline | Follow-up deferred | checkpoint | 3 | 0 | 4 | 87
+3 | d_bhb | Follow-up deferred | checkpoint | 2 | 0 | 3 | 83
+4 | docosahexaenoic_acid | Follow-up deferred | checkpoint | 2 | 0 | 3 | 47
+5 | levocarnitine | Follow-up deferred | checkpoint | 2 | 0 | 3 | 93
+6 | tocopheryl_acetate | Follow-up deferred | checkpoint | 2 | 0 | 3 | 102
+7 | d_galactose | Follow-up deferred | checkpoint | 2 | 0 | 2 | 88
+8 | calcium_alpha_ketoglutarate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 99
+9 | d_biotin | Follow-up deferred | checkpoint | 1 | 0 | 2 | 87
+10 | d_pantothenate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 101
+11 | decanoic_acid | Follow-up deferred | checkpoint | 1 | 0 | 2 | 87
+12 | inosine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 85
+13 | ivabradine | Targeted comparison | checkpoint | 1 | 0 | 2 | 68
+14 | l_carnosine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 79
+15 | l_citrulline | Follow-up deferred | checkpoint | 1 | 0 | 2 | 82
+16 | l_glutamine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 77
+17 | l_serine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 79
+18 | myo_inositol | Follow-up deferred | checkpoint | 1 | 0 | 2 | 93
+19 | phosphopantetheine | Targeted comparison | checkpoint | 1 | 0 | 2 | 101
+20 | potassium_bromide | Follow-up deferred | checkpoint | 1 | 0 | 2 | 84
+21 | pyridoxine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 75
+22 | r_lipoic_acid | Follow-up deferred | checkpoint | 1 | 0 | 2 | 82
+23 | sodium_selenite | Follow-up deferred | checkpoint | 1 | 0 | 2 | 100
+24 | thiamine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 85
+25 | triacetin | Follow-up deferred | checkpoint | 1 | 0 | 2 | 80
+26 | ubiquinol | Follow-up deferred | checkpoint | 1 | 0 | 2 | 95
+27 | uridine_triacetate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 97
+28 | fosmetpantotenate | Targeted comparison | checkpoint | 1 | 0 | 1 | 111
+29 | ketamine | Targeted comparison | checkpoint | 1 | 0 | 1 | 154
