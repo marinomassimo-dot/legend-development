@@ -1,0 +1,4 @@
+cards 238
+no why + Reopen sentence (the ADV-511 condition): 100
+why + non-empty result: 70
+any Reopen sentence: 137
