@@ -38,3 +38,22 @@ Absence statement: the PMIDs, DOIs and PMC ids above and first author with subje
 | Adjacent rows noticed (rufinamide and tiagabine rows of the rat slice paper that is held for another purpose) | Each needs its own claim check; none entered. |
 
 The extractions and the interpretation are original notes. The underlying papers remain with their providers.
+
+## 5 · Dated correction after the first blind reading (2026-12-05, ADV-531; the text above is unchanged)
+
+A blind reader of the public card (ADV-529) found wording on the card that disagreed with the sources; each item was re-opened in its primary record and the card text was changed (register checkpoint cell of `continuous_compounds/README.md`).
+
+- **Lin (PMID 33745195), species.** The abstract text names no species ("native neurons and mammalian models"); the PubMed record carries the indexing terms Mice and Mice, Inbred C57BL, which is the indexers' assignment, not the authors' sentence. The card no longer says "mouse" for this paper.
+- **Lin, the opposite condition.** The abstract also says that where the intervals between bursts are not so hyperpolarized phenytoin could be better because of its higher affinity; the card now carries that.
+- **Metcalf (PMID 31440726).** "Protected" means a Racine score of 0 to 2; the valproate comparator protected all eight at one of its several tested levels (not at every level); rufinamide was tested at one level only. The authors group rufinamide with the sodium-channel blockers that were not efficacious, or only at poorly tolerated levels, in this model. The card now says this is a negative in one rat model at one tested level and not a test of Lennox-Gastaut-type seizures.
+- **Abbas (PMID 40959935), abstract only.** The study is in male BALB/c mice; the rise suppressed is that of BDNF and TrkB mRNA; the abstract also reports reduced seizure progression and an anxiolytic action, which the card does not carry (see the result file of ADV-531, open item).
+- **Access wording.** The card now says only that the Lin figure panels were not read because no full text was available to us; the HTTP 403 detail stays in this note (table above).
+- The card states that none of this is a WWOX experiment (parity with the tiagabine card).
+
+## 6 · Dated correction after the second blind reading (2026-12-05, ADV-533; sections 1 to 5 above are unchanged)
+
+A second blind reader of the repaired card (ADV-532, `advisor_pilot_20261113/ADV-532/PART_A_blind_reading.md` section 4) found two wording faults. Each clause added or reworded was re-opened in its primary record before it was written (source locators in `advisor_pilot_20261113/ADV-533_result.md`). Facts moved out of the card by ADV decision stay in this note: the pentylenetetrazole-mouse clause is row R5 above and the Abbas paragraph of section 5; nothing here is deleted.
+
+- **F-R1 (opening sentences).** The two unreferenced sentences are replaced by sourced ones. Elamin et al. 2023, PMID 37329181 (open full text): one Dup15q iPSC-derived line against its CRISPR-corrected isogenic line; the Results state that the Dup15q neurons had higher firing frequency and higher action potential amplitude (Fig. 3A and 3B; corrected n = 27, Dup15q n = 15 cells), and that the drug lowered both (Fig. 4F and 4G, 22 weeks). Breton et al. 2021, PMID 34634460 (open full text): Table 1, layer II/III pyramidal cells, first action potential at rheobase: amplitude lower and input resistance higher in the knockout than in wild type (both marked p < 0.05); the Dup15q direction for spike amplitude is the opposite.
+- **F-R2 (BDNF clause).** The pentylenetetrazole-mouse clause leaves the card (length decision), so the "mRNA" wording problem and the abstract's seizure result no longer sit on the card. In this note: the abstract (PMID 40959935) says the drug suppressed the progression of full-bloom seizures and the PTZ-induced upregulation of BDNF/TrkB signalling; the mRNA is the assay.
+- **Depth bracket.** With that clause gone the card says "one paper in open full text, one at abstract depth".

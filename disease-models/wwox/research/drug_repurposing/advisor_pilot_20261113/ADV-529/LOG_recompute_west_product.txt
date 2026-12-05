@@ -1,0 +1,10 @@
+product 0.9072
+cov-bound range (SD=SEM*sqrt(N), N=7): 0.8399 0.9746
+N=6 variant: 0.8495 0.965
+level 2 product 0.789
+level 3 product 0.521
+level 4 product 0.244
+1-SEM corners: [0.728, 0.868, 0.927, 1.106]
+rho -1 SE of product 0.03
+rho 0 SE of product 0.135
+rho 1 SE of product 0.189

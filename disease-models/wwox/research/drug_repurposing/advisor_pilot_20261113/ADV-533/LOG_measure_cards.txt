@@ -1,0 +1,11 @@
+index.html outside the compound-analyses section identical: True
+cards base/new: 242 242 same ids: True
+cards that differ anywhere outside the "What the analysis found" paragraph: []
+cards that differ at all: ['lacosamide', 'rufinamide', 'tiagabine']
+tag identical for all: True | strand identical: True
+link targets identical for all: True
+cards with a paragraph: 166 | median 262.5 | max 3291
+lacosamide paragraph characters before 1731 after 1593 (change -138); x median 6.07
+rufinamide paragraph characters before 1561 after 1656 (change 95); x median 6.31
+tiagabine paragraph characters before 1828 after 1868 (change 40); x median 7.12
+rank among cards with the paragraph (after): [('lacosamide', 4), ('rufinamide', 3), ('tiagabine', 2)]
