@@ -68,7 +68,7 @@ Source rows: `generation_it41_20261109/compound_view.tsv` row V10, `name_full` "
 | C-8 | "[IT46 audit] ... R5a ... R5b ... the animal is the statistical unit" | Design text of this project, not a source claim. Contains protocol detail (levels, dynamic clamp) for a reader who cannot see what is being tested. |
 
 ### Nicotinamide riboside chloride (first block: 9 sentences; fused heading "Oral exposure and conditions to reopen")
-Register line: `continuous_compounds/README.md` line 652 begins with the link `[Oral exposure and conditions to reopen](nicotinamide_riboside/oral_exposure.md)`; the card's first sentence is that label plus "NMNAT2 decreases ...".
+Register line: `continuous_compounds/README.md` line 652 begins with a link whose label is "Oral exposure and conditions to reopen" (target oral_exposure.md in the same dossier folder); the card's first sentence is that label plus "NMNAT2 decreases ...".
 | # | Sentence | Source verdict |
 |---|---|---|
 | N-1 | "Oral exposure and conditions to reopen NMNAT2 decreases in three WWOX bulk profiles." | Label fused with the sentence (generator cause 1). The count is CONFIRMED against the dossier's `bulk.tsv`: NMNAT2 mouse cortex 46.5 to 39.4 TPM (4 control, 3 knockout libraries), mouse hippocampus 35.4 to 29.6 (2 and 3), human organoids 53.0 to 31.9 CPM (2 and 4). It is RNA, one direction in each, a library count of 2 to 4 per arm. |
