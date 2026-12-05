@@ -9,3 +9,8 @@ no dose, no score, no compound carded
 PET brain metabolic rate
 # 5. tissue level (total brain acid) in a cited mouse study, an exposure-type figure
 Adult mouse total brain acid
+# ADV-557 (2026-12-05), mass-per-volume pass
+# 6. in-vitro bath of a cited cell experiment, mass-per-volume spelled out in words (HepG# cells), lead card E02, outside the Compound Analyses section
+lower oxalate output in HepG# cells at
+# 7. enzyme activity normalised per milligram of lysate (assay normalisation phrase in a lead card, no drug amount)
+Activity is per milligram of lysate
