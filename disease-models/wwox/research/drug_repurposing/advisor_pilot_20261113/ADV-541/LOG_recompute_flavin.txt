@@ -1,0 +1,17 @@
+sha256 d654f6bdd2a4ac5b3e24741f16962503a711575c72aa92a2c729a7a0cf04c18c
+HPC libraries ['HPC_WT/WT_M3', 'HPC_WT/WT_M2', 'HPC_WT/WT_M1', 'HPC_WT/WT_F5', 'HPC_WT/WT_F4', 'HPC_P47T/P47T_M7', 'HPC_P47T/P47T_M6', 'HPC_P47T/P47T_F9', 'HPC_P47T/P47T_F8', 'HPC_P47T/P47T_F10']
+group sizes {('WT', 'F'): 2, ('WT', 'M'): 3, ('P47T', 'F'): 3, ('P47T', 'M'): 2}
+ADULT HPC Slc52a2: F -0.009  M +0.188  mean-of-sexes +0.089  raw counts WT [563, 536, 558, 629, 573] P47T [749, 581, 477, 522, 499]
+ADULT HPC Rfk: F +0.067  M +0.160  mean-of-sexes +0.114  raw counts WT [3319, 3274, 3299, 3746, 3333] P47T [4085, 3597, 2838, 3057, 3427]
+ADULT HPC Flad1: F -0.088  M -0.176  mean-of-sexes -0.132  raw counts WT [1133, 1177, 1066, 1155, 1063] P47T [1380, 764, 786, 807, 1037]
+ADULT HPC Slc25a32: F +0.148  M +0.050  mean-of-sexes +0.099  raw counts WT [693, 716, 707, 637, 647] P47T [779, 742, 527, 657, 621]
+GSE158682 (neuronal Del cortex, juvenile) header ['Name', 'Length', 'EffectiveLength', 'CRTX_S_Ctrl_1', 'CRTX_S_Ctrl_2', 'CRTX_S_Ctrl_3', 'CRTX_S_Ctrl_4', 'CRTX_S_KO_1', 'CRTX_S_KO_2', 'CRTX_S_KO_3']
+   Slc52a2 not in table
+   Rfk not in table
+   Flad1 not in table
+   Slc25a32 not in table
+GSE158681 (Wwox mutant hippocampus, juvenile) header ['Name', 'Length', 'EffectiveLength', 'S_Ctrl_1', 'S_Ctrl_2', 'S_KO_1', 'S_KO_2', 'S_KO_3', 'N_Ctrl_1', 'N_Ctrl_2', 'N_KO_1', 'N_KO_2', 'KO_1', 'KO_2']
+   Slc52a2 not in table
+   Rfk not in table
+   Flad1 not in table
+   Slc25a32 not in table
