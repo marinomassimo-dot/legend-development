@@ -1,0 +1,25 @@
+bexicaserin card chars base/new: 2381 3286 | added 1316 removed 411
+  allowed phrases in added text: []
+  added-text pattern hits: [] | digit+unit hits: []
+  removed-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure', 'exposure', 'exposure', 'exposure']
+soticlestat card chars base/new: 2281 2895 | added 684 removed 70
+  allowed phrases in added text: []
+  added-text pattern hits: [] | digit+unit hits: []
+  removed-text pattern hits: ['exposure', 'exposure'] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure', 'exposure', 'exposure']
+carisbamate card chars base/new: 2329 2831 | added 752 removed 250
+  allowed phrases in added text: ['an exposure estimate', 'an exposure estimate']
+  added-text pattern hits: [] | digit+unit hits: []
+  removed-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure', 'exposure', 'exposure', 'exposure', 'exposure']
+felbamate card chars base/new: 1807 2953 | added 1366 removed 220
+  allowed phrases in added text: ['exposure-matched']
+  added-text pattern hits: [] | digit+unit hits: []
+  removed-text pattern hits: ['µM'] | digit+unit hits: ['# µM']
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure']
+bexicaserin appended section pattern hits: ['dosing'] | digit+unit hits: []
+soticlestat appended section pattern hits: [] | digit+unit hits: []
+carisbamate appended section pattern hits: ['exposure'] | digit+unit hits: []
+felbamate appended section pattern hits: ['concentration'] | digit+unit hits: []
+RESULT PASS

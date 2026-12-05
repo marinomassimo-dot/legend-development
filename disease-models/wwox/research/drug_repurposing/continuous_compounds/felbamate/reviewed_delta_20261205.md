@@ -36,4 +36,12 @@ Absence statement (Three checks, clause 1): PMIDs 8640345 and 10691107 are not f
 | The early-versus-later contrast of the status-epilepticus study and the pooled later study | Figure not reached; the later article was not located by identifier |
 | The shifted availability rows of the round | Depend on the unreachable Pisani figure |
 
+## Wording corrections of 2026-12-05 (ADV-530, after the blind reading of ADV-528; dated addition, rows above unchanged)
+
+Each correction was re-checked against the primary record first. No number changed.
+
+- **Structure.** The register sentence "Reopen the mechanism for" reads "Reopen for", the form the generator splits on, so the question prints in the next-step block and the summary in the first block.
+- **A concentration figure on the card.** The card sentence on selected rat assays carried a nominal bath figure with no assay named. Both assays are open: an NMDA-current patch-clamp study in rat hippocampal neurons (PMID 14742679: late sustained current inhibited, micromolar-NMDA currents negligibly inhibited or enhanced) and a spontaneous excitatory current study in rat entorhinal cortex slices (PMID 17980555: lower event frequency, occluded by an NMDA antagonist). The card now names the two assays and sources, says the figure is a nominal bath level, and does not print it; the figure stays in the dossier, where its meaning (nominal bath against estimated free plasma) is stated.
+- **Resting-potential paragraph.** The card now says the knockout is neuron-specific and the slices are mouse neocortical, gives cells and animals (40 from 15 against 13 from 5; interneurons 6 from 5 against 5 from 4), states the P < 0.05 marking against wild type in Table 1 of the source, and names the assumed curve as the round's own; "when it is removed" reads "when magnesium is removed".
+
 The numeric extractions, recomputations and interpretation are original notes. The underlying papers remain with their providers.
