@@ -1032,3 +1032,4 @@
 {"assessment": "HOST", "id": "ADV-497", "key": "perampanel-cycle-row-p5-p6-closure-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T00:42:44Z"}
 {"assessment": "HOST", "id": "ADV-498", "key": "third-blind-reading-seven-repaired-cards-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T00:47:16Z"}
 {"assessment": "HOST", "id": "ADV-499", "key": "first-blind-reading-diranersen-fenfluramine-pridopidine-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T00:53:14Z"}
+{"assessment": "HOST", "id": "ADV-500", "key": "fingolimod-stiripentol-relutrigine-card-reviewed-integration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T00:56:52Z"}
