@@ -1,0 +1,8 @@
+median card 116.0 mean 169.4 max 1636 n 242
+median first 65.0 mean 90.7 max 908 n 242
+median wtaf 29.0 mean 33.1 max 501 n 242
+median detail 34.0 mean 63.5 max 711 n 242
+magnesium_chloride {'card': 98, 'first': 72, 'wtaf': 44, 'detail': 12}
+levacetylleucine {'card': 92, 'first': 53, 'wtaf': 29, 'detail': 26}
+levetiracetam {'card': 88, 'first': 64, 'wtaf': 38, 'detail': 11}
+palmitoylethanolamide {'card': 98, 'first': 69, 'wtaf': 43, 'detail': 15}
