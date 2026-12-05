@@ -90,3 +90,6 @@ Marks: S = settled and written; P = partly; N = NOT SETTLED marker on the card; 
 - **GO action** (if ADV judges the six partial items and the two NOT SETTLED markers acceptable as disclosed): the role with Actions authorization re-runs the Pages workflow after this commit is on `main`, compares the live section hash with the new hash (a local build of exactly the landed commit is the comparison, because later register edits by other windows will move it), and ADV assigns one blind reading of the **ov329 and calcitriol cards and of the sentences changed here** (baricitinib "why it matters", creatine C1/C2/C5, radiprodil R2, amlexanox A1/A2, BTX-A51 T1).
 - **NO-GO consequence:** hold the deploy; the open items are the six readability items and the two NOT SETTLED markers.
 - **Inconclusive use:** Banke values and the Wwox-null against wild-type direction stay marked on the cards; Merege-Filho's imaging subsample and the fold values of A1 stay at the depth stated.
+
+
+Dated line (ADV host, 2026-12-05, from ADV-493): the line "more GFAP/Iba1 in KO CA3" (baricitinib reviewed_delta_20261204.md line 18) is a figure reading; the Repudi text states only reduced astrocyte and microglia activation in rescued KO mice at P19 (Fig 3E-G). Direction against wild type is NOT SETTLED; ADV-498 re-checks it.
