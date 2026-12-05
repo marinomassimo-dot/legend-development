@@ -1,0 +1,3 @@
+mode=tree meta={'files': 2240} sentences_with_unit=682 with_number=628
+by class (all): {'MEASURED': 251, 'UNCLEAR': 175, 'DOSING': 130, 'BATH': 63, 'MEASURED_WEAK': 63} | by class (numeric): {'MEASURED': 227, 'UNCLEAR': 166, 'DOSING': 126, 'BATH': 52, 'MEASURED_WEAK': 57}
+numeric without identifier in sentence: 488

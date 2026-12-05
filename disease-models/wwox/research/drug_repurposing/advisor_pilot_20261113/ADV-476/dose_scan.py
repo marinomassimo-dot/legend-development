@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ADV-476 dose scan. Usage: dose_scan.py <pages_dir_or_root> [--tree] [--json OUT]
+"""ADV-476 dose scan. Usage: dose_scan.py <pages_dir_or_root> [--tree] [--json OUT] [--reviewed FILE] [--mass-units]
 
 Scans (a) every *.html/*.json/*.js file of a rendered Pages package and (b) with --tree the
 card-feeding sources under continuous_compounds/ and the exploration data, for DOSING statements
@@ -61,6 +61,80 @@ def find_hits(text):
             continue
         merged.append(h)
     return merged
+
+
+# ---------------------------------------------------------------------------------------------
+# ADV-557: mass-per-volume and mass-per-mass units. A SEPARATE function; find_hits() above is unchanged
+# and does not see these units (its amount_any pattern even excludes a unit followed by /L or /mL).
+# A hit is a unit, with or without a number: on a card it can be a measured tissue or fluid level, an
+# in-vitro bath or feed concentration, or a dose written in disguise; the classification is done by
+# ADV-557/mass_unit_scan.py and by hand, not here.
+_MASS = r"(?:ng|[uµμ]g|mcg|pg|mg|kg|g|fg|nanograms?|micrograms?|milligrams?|picograms?|grams?)"
+_VOL = r"(?:[mnuµμ]?L|dL|ml|millilit(?:er|re)s?|lit(?:er|re)s?|microlit(?:er|re)s?|decilit(?:er|re))"
+_SEP = r"\s*(?:/|per)\s*"
+MASS_UNIT_PATTERNS = [
+    ("mass_per_volume", re.compile(rf"(?<![A-Za-z]){_MASS}{_SEP}(?:\d+\s*)?{_VOL}(?![A-Za-z])", re.I)),
+    ("mass_per_mass", re.compile(rf"(?<![A-Za-z]){_MASS}{_SEP}(?:\d+\s*)?(?:g|mg|kg|grams?|milligrams?|kilograms?|gram of (?:tissue|brain|wet|dry|body)|tissue)(?![A-Za-z])", re.I)),
+    ("per_gram_of_x", re.compile(r"\bper (?:gram|g|mg|milligram|kilogram|kg) (?:of )?(?:tissue|brain|wet|dry|body|protein|lysate|feed|diet|chow|food)\b", re.I)),
+    ("per_mass_unit_word", re.compile(r"\b(?:nanograms?|micrograms?|milligrams?|picograms?)\s+per\s+(?:milliliter|millilitre|liter|litre|gram|kilogram|deciliter|decilitre)\b", re.I)),
+    ("mass_percent_of_diet", re.compile(r"\d+(?:[.,]\d+)?\s*(?:%|percent)\s*(?:w/w|w/v|v/v|of (?:the )?diet|in (?:the )?(?:diet|chow|feed|drinking water))", re.I)),
+    ("ppm_ppb", re.compile(r"\b\d+(?:[.,]\d+)?\s*(?:ppm|ppb)\b", re.I)),
+    ("mg_percent", re.compile(r"\bmg\s*%|\bmg/dL\b|[uµμ]g/dL\b|\bg/L\b|\bg/dL\b", re.I)),
+]
+
+
+def find_mass_unit_hits(text):
+    """Same return shape as find_hits (start, end, kind, masked context), for the ADV-557 unit patterns only."""
+    out = []
+    for kind, rx in MASS_UNIT_PATTERNS:
+        for m in rx.finditer(text):
+            a, b = max(0, m.start() - 90), min(len(text), m.end() + 60)
+            out.append((m.start(), m.end(), kind, mask(text[a:b]).replace("\n", " ")))
+    out.sort()
+    merged = []
+    for h in out:
+        if merged and h[0] < merged[-1][1]:
+            continue
+        merged.append(h)
+    return merged
+# ---------------------------------------------------------------------------------------------
+
+
+# ---------------------------------------------------------------------------------------------
+# ADV-557: mass-per-volume and mass-per-mass units. A SEPARATE function; find_hits() above is unchanged
+# and does not see these units (its amount_any pattern even excludes a unit followed by /L or /mL).
+# A hit is a unit, with or without a number: on a card it can be a measured tissue or fluid level, an
+# in-vitro bath or feed concentration, or a dose written in disguise; the classification is done by
+# ADV-557/mass_unit_scan.py and by hand, not here.
+_MASS = r"(?:ng|[uµμ]g|mcg|pg|mg|kg|g|fg|nanograms?|micrograms?|milligrams?|picograms?|grams?)"
+_VOL = r"(?:[mnuµμ]?L|dL|ml|millilit(?:er|re)s?|lit(?:er|re)s?|microlit(?:er|re)s?|decilit(?:er|re))"
+_SEP = r"\s*(?:/|per)\s*"
+MASS_UNIT_PATTERNS = [
+    ("mass_per_volume", re.compile(rf"(?<![A-Za-z]){_MASS}{_SEP}(?:\d+\s*)?{_VOL}(?![A-Za-z])", re.I)),
+    ("mass_per_mass", re.compile(rf"(?<![A-Za-z]){_MASS}{_SEP}(?:\d+\s*)?(?:g|mg|kg|grams?|milligrams?|kilograms?|gram of (?:tissue|brain|wet|dry|body)|tissue)(?![A-Za-z])", re.I)),
+    ("per_gram_of_x", re.compile(r"\bper (?:gram|g|mg|milligram|kilogram|kg) (?:of )?(?:tissue|brain|wet|dry|body|protein|lysate|feed|diet|chow|food)\b", re.I)),
+    ("per_mass_unit_word", re.compile(r"\b(?:nanograms?|micrograms?|milligrams?|picograms?)\s+per\s+(?:milliliter|millilitre|liter|litre|gram|kilogram|deciliter|decilitre)\b", re.I)),
+    ("mass_percent_of_diet", re.compile(r"\d+(?:[.,]\d+)?\s*(?:%|percent)\s*(?:w/w|w/v|v/v|of (?:the )?diet|in (?:the )?(?:diet|chow|feed|drinking water))", re.I)),
+    ("ppm_ppb", re.compile(r"\b\d+(?:[.,]\d+)?\s*(?:ppm|ppb)\b", re.I)),
+    ("mg_percent", re.compile(r"\bmg\s*%|\bmg/dL\b|[uµμ]g/dL\b|\bg/L\b|\bg/dL\b", re.I)),
+]
+
+
+def find_mass_unit_hits(text):
+    """Same return shape as find_hits (start, end, kind, masked context), for the ADV-557 unit patterns only."""
+    out = []
+    for kind, rx in MASS_UNIT_PATTERNS:
+        for m in rx.finditer(text):
+            a, b = max(0, m.start() - 90), min(len(text), m.end() + 60)
+            out.append((m.start(), m.end(), kind, mask(text[a:b]).replace("\n", " ")))
+    out.sort()
+    merged = []
+    for h in out:
+        if merged and h[0] < merged[-1][1]:
+            continue
+        merged.append(h)
+    return merged
+# ---------------------------------------------------------------------------------------------
 
 
 def card_spans(raw):
@@ -138,6 +212,23 @@ def main():
         for h in keep:
             print(f"   [{h['where']}{(' near ' + h['near']) if h.get('near') else ''}] {h['kind']}: ...{h['context']}...")
     print("TOTAL unreviewed dosing hits:", total, "| reviewed non-dosing hits:", rev, "| files scanned:", len(report))
+    if "--mass-units" in sys.argv:  # ADV-557: separate pass, separate totals; the dosing totals above are unchanged
+        mu_keep = mu_ok = 0
+        for p in files:
+            if p.suffix == ".pdf":
+                raw = subprocess.run(["pdftotext", "-layout", str(p), "-"], capture_output=True, text=True).stdout
+            else:
+                raw = p.read_text(encoding="utf-8", errors="replace")
+                if p.suffix == ".html":
+                    raw = strip_tags(re.sub(r"<style.*?</style>", " ", raw, flags=re.S))  # scripts stay: embedded card data lives there
+            raw = re.sub(r"\s+", " ", html.unescape(raw))
+            for s_, e_, kind, ctx in find_mass_unit_hits(raw):
+                if any(x in ctx for x in reviewed):
+                    mu_ok += 1
+                    continue
+                mu_keep += 1
+                print(f"   [mass-unit {p.relative_to(root)}] {kind}: ...{ctx}...")
+        print("TOTAL unreviewed mass-unit hits:", mu_keep, "| reviewed:", mu_ok)
 
 
 if __name__ == "__main__":
