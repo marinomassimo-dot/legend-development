@@ -15,6 +15,7 @@ import sqlite3
 from pathlib import Path
 
 from portal import atomic
+from evaluation_log import public_runs
 
 DATA = Path("disease-models/wwox/research/scientific_atlas")
 LOOP = Path("files/coordination/adv-codex-loop")
@@ -145,6 +146,12 @@ def export(root, output):
         "".join(
             json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n"
             for r in annotations
+        ).encode(),
+    )
+    atomic(
+        output / "evaluations.json",
+        (
+            json.dumps(public_runs(dbpath.parent), ensure_ascii=False, indent=2) + "\n"
         ).encode(),
     )
     return len(records)

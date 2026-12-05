@@ -9,6 +9,7 @@ import argparse
 import fcntl
 from pathlib import Path
 import subprocess
+from datetime import datetime, timezone
 import sys
 import tempfile
 
@@ -82,6 +83,18 @@ def sync(root):
                     head,
                     "--serialize",
                 )
+            except Exception:
+                # Preserve any locally committed candidate by name for investigation, even if the gate refused it.
+                head = run(wt, "git", "rev-parse", "HEAD", capture=True).stdout.strip()
+                if head != commit:
+                    branch = (
+                        "codex/atlas-recovery-"
+                        + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+                        + "-"
+                        + head[:8]
+                    )
+                    run(root, "git", "branch", branch, head)
+                raise
             finally:
                 run(root, "git", "worktree", "remove", "--force", wt)
 

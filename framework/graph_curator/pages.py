@@ -16,6 +16,7 @@ from catalog import Blobs, classify, keys, tree
 from portal import publish
 from published_inputs import DATA
 from shared_annotations import project
+from evaluation_log import render as render_evaluations
 from records import declared_relations
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -368,6 +369,9 @@ def build(root, out):
         )
     evidence_files(out, graph)
     dashboard(out, state, graph)
+    evaluations = json.loads((data / "evaluations.json").read_text())
+    write_json(out / "verifiche.json", evaluations)
+    (out / "verifiche.html").write_text(render_evaluations(evaluations))
     findings = []
     scan_privacy_and_secrets(out, findings)
     blocks = [(f.code, f.path) for f in findings if f.severity == "BLOCK"]
