@@ -1,0 +1,2 @@
+view is current (full, it)
+view is current (shareable, en)

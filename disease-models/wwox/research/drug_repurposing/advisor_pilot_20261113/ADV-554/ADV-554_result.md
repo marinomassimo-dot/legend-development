@@ -1,6 +1,6 @@
 # ADV-554 — lamotrigine wording (item A) and the Decision box on parked Targeted-comparison cards (item B) (result)
 
-Window: SCI, one bounded increment, 2026-12-05, own worktree `sci-adv554`, branch `worktree-sci-adv554`, main merged at e06935ccf (the assignment commit). No delegate, no mandate bound, SCI_CODEX not contacted. No dose, regimen, concentration or exposure figure of any drug is written here or kept on any card by this change. ADV-553 had **not** landed when the final build was made (checked with `git fetch development main` at the end: no commit after e06935ccf); whoever lands second merges main and rebuilds, the changed-card lists do not overlap (ADV-553's 11 cards are not among these six).
+Window: SCI, one bounded increment, 2026-12-05, own worktree `sci-adv554`, branch `worktree-sci-adv554`, main merged at e06935ccf (the assignment commit). No delegate, no mandate bound, SCI_CODEX not contacted. No dose, regimen, concentration or exposure figure of any drug is written here or kept on any card by this change. ADV-553 landed while this window worked (d2e31fd01); **main was merged before the final build** (merge commit 25fca2bb9), and the final section check below is against a build of d2e31fd01 itself. The first build (against e06935ccf, sections 2 to 4) gave the same six changed cards; its hashes are kept in `LOG_section_check.txt`.
 
 Cost: see the message to ADV (measured with `session_model_census.py --json --dir` on this window's project folder; no delegate).
 
@@ -8,7 +8,7 @@ Cost: see the message to ADV (measured with `session_model_census.py --json --di
 
 1. **Generator (item B):** the Decision box is now printed for every card whose register label states a parked or deferred decision, not only for "Follow-up deferred" cards (`DECISION_GROUPS = ("deferred", "comparison")` in `framework/scripts/repurposing_compound_analyses.py`; `decision_phrase()`, tag stripping and the skip-when-restated rule unchanged). **Five Targeted-comparison cards gain a box: acetylcysteine, cenobamate, dantrolene, ivabradine and bexicaserin.** Four of the seven cards ADV named are among them; **sultiame, sodium dichloroacetate and clemastine do not (section 3.3)**.
 2. **Lamotrigine (item A):** S1 rewritten at abstract depth (KIND A), S2 deleted (KIND B). The found paragraph is 161 characters before and 154 after (not longer). The card no longer prints a concentration of the drug.
-3. **Rebuild:** 242 cards before and after, 6 changed (the five above plus lamotrigine); new section hash `e2dfed4d4302055c680a6e64b01e3c71f570822a3c480928f6e321d28e326d46` (base `32b8b580d0e96cb29b884923f7cf41238eebe4fa82e69709a2db4c8252934d73`, build of e06935ccf). Tag, title, strand, role, link targets and the details block are identical on all six; no card gains internal text; 0 unreviewed dosing hits.
+3. **Rebuild (after merging main d2e31fd01, ADV-553 included):** 242 cards before and after, 6 changed (the five above plus lamotrigine); **new section hash `58979064dc849893d870a798cde155784d4d7861c5a0ab417aa4ad78ffd35f48`** (base `f2b7aac8f3be055faa116b049f3ac4b086c27285d06ed6019b732f2935f750c4`, build of d2e31fd01). Tag, title, strand, role, link targets and the details block are identical on all six; no card gains internal text; 0 unreviewed dosing hits.
 4. **Tests:** a new regression test fails on the old generator (section 2.3); the two compound-analyses tests I touched pass; see section 6 for the final lines.
 5. **Open for ADV (section 3.3):** the "same decision_phrase() rule" does not reach three of the seven cards; why, and the two small options.
 
@@ -82,21 +82,21 @@ Found paragraph: **161 characters before, 154 after** (does not lengthen). Card 
 
 ## 5. Rebuild
 
-`repurposing_shareable_package.py --pages-out` on the merged main e06935ccf before the change (`LOG_base_build.txt`) and on the branch after (`LOG_new_build.txt`); `ADV-464/section_check.py` (`LOG_section_check.txt`):
+`repurposing_shareable_package.py --pages-out` on the landed main d2e31fd01 (extracted with `git archive`, built outside the repository) and on this branch after merging that main (`LOG_section_check_final_after_merge.txt`):
 
 ```
-base 242 32b8b580d0e96cb29b884923f7cf41238eebe4fa82e69709a2db4c8252934d73 486325
-new  242 e2dfed4d4302055c680a6e64b01e3c71f570822a3c480928f6e321d28e326d46 486735
+base 242 f2b7aac8f3be055faa116b049f3ac4b086c27285d06ed6019b732f2935f750c4 484863
+new  242 58979064dc849893d870a798cde155784d4d7861c5a0ab417aa4ad78ffd35f48 485273
 added []   removed []
 changed ['acetylcysteine', 'bexicaserin', 'cenobamate', 'dantrolene', 'ivabradine', 'lamotrigine']
 ```
 
-By item: B only: acetylcysteine, bexicaserin, cenobamate, dantrolene, ivabradine; A only: lamotrigine. Tag, strand, role, title, link targets and the details block are identical on all six and the other 236 cards are byte-identical (`LOG_card_compare.txt`). Dose scan (`ADV-476/dose_scan.py` with `reviewed_nondosing.txt`): `TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42` (base: the same). Deploy hash to expect after landing: `e2dfed4d...6d46` (if ADV-553 lands first and is merged, the hash changes by its 11 cards; this build is on e06935ccf).
+First build, before ADV-553 landed (base on e06935ccf, `32b8b580...4d73`, new `e2dfed4d...6d46`), same six cards. By item: B only: acetylcysteine, bexicaserin, cenobamate, dantrolene, ivabradine; A only: lamotrigine. Tag, strand, role, title, link targets and the details block are identical on all six and the other 236 cards are byte-identical (`LOG_card_compare_final_after_merge.txt`, 6 of 6 lines true). Dose scan (`ADV-476/dose_scan.py` with `reviewed_nondosing.txt`, final build, `LOG_dose_scan_final_after_merge.txt`): `TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42`. **Deploy hash to expect after landing: `58979064...5f48`** (if another build-affecting change lands first, merge and rebuild).
 
 ## 6. Checks
 
 - `test_repurposing_compound_analyses.py`: `Ran 12 tests ... OK`
-- `test_repurposing_view.py`: `Ran 241 tests in 1014.710s` then `OK` (complete run, `LOG_test_repurposing_view.txt`)
+- `test_repurposing_view.py`: `Ran 241 tests in 1014.710s` then `OK` (complete run before merging ADV-553, `LOG_test_repurposing_view.txt`; ADV-553 edits register text only; not re-run after the merge, the quick suites and the view check were)
 - `repurposing_view.py check`: `view is current (full, it)` and `view is current (shareable, en)` (`LOG_view_check.txt`).
 - Structured-data integrity (`scripts/test_structured_data_integrity.py`), read before committing: `Ran 5 tests ... OK`, final run read in `LOG_structured_data_integrity.txt`. (A first run during the view test failed one case because my own empty log file existed at that moment: `no public file is empty`; it passes with the log filled, final run below.)
 

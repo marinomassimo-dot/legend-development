@@ -1,0 +1,68 @@
+changed: ['acetylcysteine', 'bexicaserin', 'cenobamate', 'dantrolene', 'ivabradine', 'lamotrigine']
+
+== acetylcysteine
+tag same: True | title same: True | strand same: True | link targets same (order too): True | details block same: True
+  OLD [What the analysis found] Across three untreated WWOX bulk datasets, SLC1A1, SLC7A11 and SLC1A2 all declined; the decline in SLC1A2 reversed in a pooled hippocampal astrocyte-enriched subset. The next decisive observation is neuronal GSH synthesis coupled to recovered function without sustained glutamate accumulation at matched exposure.
+  OLD [What would move it forward] Would recovery of the glutathione pool coincide with altered extracellular glutamate? Which cell type and exposure determine the direction?
+  NEW [Decision] Parked for trial prioritization, retained as a mechanistic probe.
+  NEW [What the analysis found] Across three untreated WWOX bulk datasets, SLC1A1, SLC7A11 and SLC1A2 all declined; the decline in SLC1A2 reversed in a pooled hippocampal astrocyte-enriched subset. The next decisive observation is neuronal GSH synthesis coupled to recovered function without sustained glutamate accumulation at matched exposure.
+  NEW [What would move it forward] Would recovery of the glutathione pool coincide with altered extracellular glutamate? Which cell type and exposure determine the direction?
+  internal-text hit in new Decision: False
+  internal-text hit anywhere in new card: False
+  boxes added: ['Decision'] | removed: [] | other boxes changed: []
+
+== bexicaserin
+tag same: True | title same: True | strand same: True | link targets same (order too): True | details block same: True
+  OLD [What the analysis found] Keep as an exposure-conditional 5-HT₂C comparator; no pediatric WWOX trial priority is assigned now. In the complete control library (human cerebral organoid, run SRR12453540 of series GSE156243), no read passed the frozen filters for the five HTR2C editing sites or the two splice junctions, so editing state cannot be inferred from it.
+  OLD [What would move it forward] Reopen for a receptor-dependent genotype-selective effect at measured local exposure with native inhibition and early recruitment preserved.
+  NEW [Decision] Parked for pediatric WWOX trial prioritization.
+  NEW [What the analysis found] Keep as an exposure-conditional 5-HT₂C comparator; no pediatric WWOX trial priority is assigned now. In the complete control library (human cerebral organoid, run SRR12453540 of series GSE156243), no read passed the frozen filters for the five HTR2C editing sites or the two splice junctions, so editing state cannot be inferred from it.
+  NEW [What would move it forward] Reopen for a receptor-dependent genotype-selective effect at measured local exposure with native inhibition and early recruitment preserved.
+  internal-text hit in new Decision: False
+  internal-text hit anywhere in new card: False
+  boxes added: ['Decision'] | removed: [] | other boxes changed: []
+
+== cenobamate
+tag same: True | title same: True | strand same: True | link targets same (order too): True | details block same: True
+  OLD [What the analysis found] Retained for symptomatic circuit comparison. Primary recovery kinetics require matching both persistent current and recovery between pulses before attributing an added effect to GABA. Adolescent plasma is measured. Free developing brain exposure and an attributable WWOX response remain unresolved.
+  OLD [What would move it forward] At matched burst suppression, does the combined mechanism preserve evoked inhibitory recruitment better than a single-mechanism comparator?
+  NEW [Decision] Parked for pediatric WWOX trial priority.
+  NEW [What the analysis found] Retained for symptomatic circuit comparison. Primary recovery kinetics require matching both persistent current and recovery between pulses before attributing an added effect to GABA. Adolescent plasma is measured. Free developing brain exposure and an attributable WWOX response remain unresolved.
+  NEW [What would move it forward] At matched burst suppression, does the combined mechanism preserve evoked inhibitory recruitment better than a single-mechanism comparator?
+  internal-text hit in new Decision: False
+  internal-text hit anywhere in new card: False
+  boxes added: ['Decision'] | removed: [] | other boxes changed: []
+
+== dantrolene
+tag same: True | title same: True | strand same: True | link targets same (order too): True | details block same: True
+  OLD [What the analysis found] Retained as a calcium probe. Rat free-brain estimates differ about twofold across methods, and the reported free CSF ratio exceeds the corresponding brain ratio by 2.82-fold. The adult plasma sensitivity does not establish pediatric central exposure.
+  OLD [What would move it forward] Reopen for genotype-selective late ER event rescue at measured free exposure with preserved mitochondrial and circuit function.
+  NEW [Decision] Parked for pediatric WWOX trial priority.
+  NEW [What the analysis found] Retained as a calcium probe. Rat free-brain estimates differ about twofold across methods, and the reported free CSF ratio exceeds the corresponding brain ratio by 2.82-fold. The adult plasma sensitivity does not establish pediatric central exposure.
+  NEW [What would move it forward] Reopen for genotype-selective late ER event rescue at measured free exposure with preserved mitochondrial and circuit function.
+  internal-text hit in new Decision: False
+  internal-text hit anywhere in new card: False
+  boxes added: ['Decision'] | removed: [] | other boxes changed: []
+
+== ivabradine
+tag same: True | title same: True | strand same: True | link targets same (order too): True | details block same: True
+  OLD [What the analysis found] The active metabolite had weaker HCN1 potency and lower barrier-model permeability than parent. Retain Ih as a mechanistic probe.
+  OLD [What would move it forward] Do channel state and free exposure permit a direct central effect in WWOX at comparable voltage excursions?
+  NEW [Decision] Parked for systemic WWOX trial priority.
+  NEW [What the analysis found] The active metabolite had weaker HCN1 potency and lower barrier-model permeability than parent. Retain Ih as a mechanistic probe.
+  NEW [What would move it forward] Do channel state and free exposure permit a direct central effect in WWOX at comparable voltage excursions?
+  internal-text hit in new Decision: False
+  internal-text hit anywhere in new card: False
+  boxes added: ['Decision'] | removed: [] | other boxes changed: []
+
+== lamotrigine
+tag same: True | title same: True | strand same: True | link targets same (order too): True | details block same: True
+  OLD [Decision] Parked for WWOX pediatric trial prioritization.
+  OLD [What the analysis found] At 3 µM the juvenile cortical field response falls with the number of detectable sites. Direct evidence on recruited inhibition is at 25 µM in adult hippocampus.
+  OLD [What would move it forward] Reopen for a matched WWOX cortical measurement of propagation and inhibitory charge, or an attributable clinical response.
+  NEW [Decision] Parked for WWOX pediatric trial prioritization.
+  NEW [What the analysis found] In rat prefrontal-cortex slices, lamotrigine inhibited field-potential amplitude and propagation concentration-dependently (PMID 16498613, abstract only).
+  NEW [What would move it forward] Reopen for a matched WWOX cortical measurement of propagation and inhibitory charge, or an attributable clinical response.
+  internal-text hit in new Decision: False
+  internal-text hit anywhere in new card: False
+  boxes added: [] | removed: [] | other boxes changed: ['What the analysis found']
