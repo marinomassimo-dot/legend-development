@@ -1085,3 +1085,4 @@
 {"assessment": "HOST", "id": "ADV-547", "key": "repair-sixteen-items-on-six-cards-by-correcting-to-source-or-deleting-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T09:10:26Z"}
 {"assessment": "HOST", "id": "ADV-548", "key": "fifth-cold-audit-six-unread-live-cards-after-adv544-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T09:36:19Z"}
 {"assessment": "HOST", "id": "ADV-549", "key": "convergence-test-reread-of-six-cards-after-two-kind-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T09:44:30Z"}
+{"assessment": "HOST", "id": "ADV-550", "key": "two-card-fixes-reopen-splitter-and-in-vivo-exposure-figures-after-adv548-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T10:00:30Z"}
