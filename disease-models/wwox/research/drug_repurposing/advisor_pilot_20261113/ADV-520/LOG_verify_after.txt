@@ -1,0 +1,12 @@
+PASS card ids identical (242 base, 242 new)
+PASS tag identical for all cards (242 cards; moved: [])
+PASS changed cards == cards of changes.tsv (144 changed, 144 listed)
+PASS card order identical (group membership and alphabetical order)
+PASS section outside the cards byte-identical
+PASS sentence level: only the matched sentence differs on every changed card []
+PASS changed card with old sentence put back == base card text (visible and collapsed text) []
+PASS register: same number of lines
+PASS register: differing lines == lines of changes.tsv (144 lines)
+PASS register: each differing line equals the old line with only the sentence replaced
+PASS no digit enters the new sentences
+ALL PASS

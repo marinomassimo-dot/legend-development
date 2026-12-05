@@ -1,0 +1,13 @@
+cards 242
+pattern | flags | cards (full card text) | occurrences | cards (visible part only)
+'WWOX trial priority' | cs | 58 | 62 | 56
+'trial priority' | I | 68 | 72 | 66
+'defer pediatric' | cs | 60 | 63 | 40
+'Defer pediatric' | cs | 14 | 14 | 2
+'defer pediatric' | I | 74 | 77 | 42
+'Parked for' | cs | 15 | 16 | 13
+'Park for' | cs | 10 | 10 | 10
+'Park pediatric' | cs | 9 | 9 | 5
+'Deferred for' | cs | 2 | 2 | 2
+'park' | I | 50 | 52 | 43
+'defer' | I | 191 | 199 | 138
