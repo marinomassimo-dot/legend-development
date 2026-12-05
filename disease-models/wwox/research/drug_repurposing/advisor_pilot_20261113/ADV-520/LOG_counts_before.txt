@@ -10,4 +10,4 @@ pattern | flags | cards (full card text) | occurrences | cards (visible part onl
 'Park pediatric' | cs | 9 | 9 | 5
 'Deferred for' | cs | 2 | 2 | 2
 'park' | I | 50 | 52 | 43
-'defer' | I | 191 | 199 | 138
+'defer' | I | 191 | 198 | 138
