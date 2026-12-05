@@ -1,0 +1,13 @@
+Assessment availableDiranersen
+Developmental signalling
+Conditional Tau-reduction control for the GSK3β–Tau branch
+Why it matters
+In 3-week-old systemic WWOX-null mice pT181-Tau aggregate immunoreactivity is higher (whole-hemisphere sections, not neuron-resolved), and WWOX limits GSK3β-dependent Tau phosphorylation at S396 and S404 in a cell-free assay. In mice, Tau reduction by knockout or by other antisense oligonucleotides (ASOs; not diranersen) lowered seizure measures in a Dravet model against a non-targeting ASO and in chemoconvulsant and kainate models; Tau-knockout human iPSC neurons showed lower baseline network activity, which the authors call an impairment. None of this was tested in a WWOX model.
+What is still uncertain
+Diranersen is an antisense oligonucleotide that targets the Tau gene (MAPT); its trial paper calls the compound MAPTRx (ISIS 814907 / BIIB080), a pairing with the register name that is taken from the register and not stated in that paper. Nothing here proposes it for WWOX disease. Tau reduction is not shown in any WWOX model in the records read, and a Tau signal in WWOX-null neurons is not shown (see the lithium card in this section). The seizure and network results come from knockouts and other ASOs, not from diranersen. Its own human data are change from baseline in cerebrospinal fluid (CSF) total Tau in open-label extension subgroups of adults with mild Alzheimer's disease, not placebo-adjusted and not brain tissue. Depletion in the human iPSC panels is marked, graded by MAPT allele number (copy number, not an administered amount), and not complete. The Dravet cohort denominators sit in a supplement that was not read, and the kainate counts are descriptive with a group-size mismatch inside the source. No source read here states the status of any later-phase programme; five items are listed as not read in the dossier (one is the sponsor update).
+What would move it forward
+First show a neuron-resolved rise in Tau phosphorylation in WWOX-null neurons. Then, with knockdown depth measured per well, compare Tau reduction against a non-targeting control, a phospho-state correction and both together on one pre-specified network or morphology outcome.
+[Link to this analysis -> #analysis-diranersen][Related investigation -> #INV-09]
+Evidence and scientific detail
+- [Full dossier -> https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/diranersen/README.md]
+
