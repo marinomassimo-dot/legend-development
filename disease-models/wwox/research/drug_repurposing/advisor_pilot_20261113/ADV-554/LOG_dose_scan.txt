@@ -1,0 +1,2 @@
+reports/fenofibrate.pdf: cards=0 unreviewed_hits=0 reviewed_nondosing=1
+TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42

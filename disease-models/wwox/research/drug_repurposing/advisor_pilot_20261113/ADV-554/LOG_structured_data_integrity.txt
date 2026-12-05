@@ -1,0 +1,11 @@
+test_csv_and_tsv_rows_have_consistent_width (__main__.StructuredDataIntegrityTests.test_csv_and_tsv_rows_have_consistent_width) ... ok
+test_ideas_portfolio_ids_are_unique_and_arm_tables_name_only_known_ideas (__main__.StructuredDataIntegrityTests.test_ideas_portfolio_ids_are_unique_and_arm_tables_name_only_known_ideas)
+2026-11-16: two ideas were both named I16 until renumbered (RP-006 row 7). The ideas portfolio must not repeat an id, and every idea token (I<number>) in the `idea` column of an ... ok
+test_json_assets_parse (__main__.StructuredDataIntegrityTests.test_json_assets_parse) ... ok
+test_no_public_file_is_empty (__main__.StructuredDataIntegrityTests.test_no_public_file_is_empty) ... ok
+test_text_assets_are_utf8 (__main__.StructuredDataIntegrityTests.test_text_assets_are_utf8) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 13.963s
+
+OK
