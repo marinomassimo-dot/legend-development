@@ -1,0 +1,17 @@
+Patnaik 2020, fraction of vehicle deficit closed (neurite intersections), all printed means
+  Mecp2: raw 84.7%, wild-type change subtracted 76.4%
+  Cdkl5: raw 41.4%, wild-type change subtracted 45.5%
+  Mecp2 treated / wild-type vehicle: 94.4%
+Kartalou 2020, late LTP, % of baseline (slices; 11/3, 8/3, 8/3, 8/3)
+  APP/PS1 treated - vehicle = 28.3 ; wild-type treated - vehicle = -16.6
+Berecki 2024, Table 1 (F1651C v wild type)
+  persistent current ratio 4.58 ; inactivation midpoint shift 12.78 mV (depolarising)
+Breton 2021 (Table 1, pyramidal) and Mistry 2014 (Table 4, F1 wild type)
+  resting-potential difference 5.63 mV
+  P14-15 offset +0 mV: availability 0.9641 -> 0.9175 ; relative loss 4.82% ; absolute 4.65 points
+  P14-15 offset -10 mV: availability 0.9922 -> 0.9815 ; relative loss 1.08% ; absolute 1.07 points
+  P21-24 offset +0 mV: availability 0.8727 -> 0.7601 ; relative loss 12.89% ; absolute 11.25 points
+  P21-24 offset -10 mV: availability 0.9642 -> 0.9258 ; relative loss 3.99% ; absolute 3.85 points
+Relutrigine arithmetic: 1/0.8 = 1.25 ; 1/0.9 = 1.11
+Kahlig 2022 Table 1 ratios (peak-block midpoint / persistent midpoint) were recomputed from the printed midpoints in the job tmp, not committed (the midpoints are drug concentrations): 60.1, 1.92, 2.25
+Dates: 2026-04-25 to 2026-10-26 = 184 days (6 months)
