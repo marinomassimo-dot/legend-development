@@ -59,7 +59,7 @@ Paths are relative to the repo root.
    Follow the relevant nodes to full records, contrary evidence and missing measurements.
    A SOURCE_FIRST reading admits this view only at comparison. If unavailable, use the
    original registries as usual. The [scientist's guide](../../../framework/manuals/scientific_graph.md)
-   covers navigation, the visual atlas and private working scores.
+   covers navigation and the private working scores. The [public atlas](https://marinomassimo-dot.github.io/legend-development/atlante/) also offers the current model, source-linked SCI_CODEX rankings and a compact agent index. In a session with the LEGEND atlas MCP enabled, use `legend_overview` or `legend_compound` for the corresponding view.
 6. Runs the structural LINT:
    `python3 framework/scripts/legend_lint.py .`
    LINT reads the canonical files from disk in every profile; its checks do not require

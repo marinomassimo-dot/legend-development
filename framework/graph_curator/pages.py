@@ -17,6 +17,7 @@ from portal import publish
 from published_inputs import DATA
 from shared_annotations import project
 from evaluation_log import render as render_evaluations
+from evaluate_public import evaluate
 from records import declared_relations
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -104,12 +105,16 @@ def evidence_files(out, graph):
         if kind == "located in paper":
             by_paper[b].append(a)
         if kind in ("contradicts", "qualifies"):
-            for ident in (a, b):
-                paper_id = ":".join(ident.split(":")[:2])
-                if kind == "contradicts" or ident == a:
-                    contrasts[paper_id].append(
-                        {"from": a, "to": b, "relation": kind, "basis": basis}
-                    )
+            edge = {
+                "from": a,
+                "to": b,
+                "relation": kind,
+                "basis": basis,
+                "from_record": source_url(graph["nodes"][a]),
+                "to_record": source_url(graph["nodes"][b]),
+            }
+            for paper_id in {":".join(ident.split(":")[:2]) for ident in (a, b)}:
+                contrasts[paper_id].append(edge)
     for paper in graph["nodes"].values():
         if paper["kind"] != "paper evidence" or not re.fullmatch(
             r"PMID:\d{6,9}", paper["id"]
@@ -271,6 +276,27 @@ def dashboard(out, state, graph):
             for goal, rows in groups.items()
         },
     }
+    unlinked = [
+        n for n in names if not dossier_links.get("working-compound:" + n["compound"])
+    ]
+    orientation["missing_dossier_associations"] = unlinked
+    gaps = ", ".join(
+        '<a href="catalogo.html?q='
+        + quote(n["compound"], safe="")
+        + '">'
+        + e(n["compound"])
+        + "</a>"
+        for n in unlinked
+    )
+    gap_html = (
+        "<details><summary>Associazioni a dossier da verificare ("
+        + str(len(unlinked))
+        + ")</summary><p>Nel catalogo del giro manca un collegamento esplicito per questi composti. Il nome apre la ricerca nelle fonti.</p><p>"
+        + gaps
+        + "</p></details>"
+        if gaps
+        else ""
+    )
     write_json(out / "orientamento.json", orientation)
     titles = {
         "modello": "Modello WWOX",
@@ -301,7 +327,7 @@ def dashboard(out, state, graph):
     template = (Path(__file__).parent / "pages.html").read_text()
     (out / "index.html").write_text(
         template.replace("RANKING_TABLES", "".join(tables))
-        .replace("ORIENTATION_LINKS", "".join(panels))
+        .replace("ORIENTATION_LINKS", "".join(panels) + gap_html)
         .replace("QUALIFICATIONS", qualifications)
         .replace("UPDATE_DATE", e(state["checked"][:10]))
         .replace("ROUND_NUMBER", str(brief["iteration"]))
@@ -369,9 +395,11 @@ def build(root, out):
         )
     evidence_files(out, graph)
     dashboard(out, state, graph)
+    benchmark = evaluate(out, data, graph["working"]["iteration"])
+    write_json(out / "benchmark.json", benchmark)
     evaluations = json.loads((data / "evaluations.json").read_text())
     write_json(out / "verifiche.json", evaluations)
-    (out / "verifiche.html").write_text(render_evaluations(evaluations))
+    (out / "verifiche.html").write_text(render_evaluations(evaluations, benchmark))
     findings = []
     scan_privacy_and_secrets(out, findings)
     blocks = [(f.code, f.path) for f in findings if f.severity == "BLOCK"]

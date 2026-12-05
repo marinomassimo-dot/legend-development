@@ -54,7 +54,7 @@ def sync(root):
                 ).stdout.splitlines()
                 if not changed:
                     print("Public research records already up to date.")
-                    return
+                    return False
                 if not all(p.startswith(DATA + "/") for p in changed):
                     raise RuntimeError("Unexpected staged path")
                 run(
@@ -83,6 +83,7 @@ def sync(root):
                     head,
                     "--serialize",
                 )
+                return True
             except Exception:
                 # Preserve any locally committed candidate by name for investigation, even if the gate refused it.
                 head = run(wt, "git", "rev-parse", "HEAD", capture=True).stdout.strip()
@@ -102,4 +103,9 @@ def sync(root):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("laboratory", type=Path)
-    sync(p.parse_args().laboratory.resolve())
+    root = p.parse_args().laboratory.resolve()
+    # A review may finish while the previous version is being gated. Re-read the
+    # source and converge without waiting another hour for the timer.
+    for _ in range(3):
+        if not sync(root):
+            break
