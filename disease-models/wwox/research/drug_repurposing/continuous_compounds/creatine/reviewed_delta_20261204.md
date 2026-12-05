@@ -36,3 +36,11 @@ Research use only. Not medical advice. No dose, concentration or exposure figure
 | "Gamt contrast under every single-class omission" | Register README of this folder: omitting myelin-forming oligodendrocytes kept the total difference negative and moved the class-weight component from −1.050 to +0.096 CPM; "every single-class omission preserved the negative within-class component". | The card now says the within-class component, and adds one pool per genotype, nine shared classes, mouse hippocampal nuclei. |
 | "two-model criterion" | Register README: mouse cortex and human organoid RNA-seq, joint decrease of at least 0.5 in both fixed before extraction. | Card says "prespecified joint decrease in both models" with the two systems named. |
 | "healthy-child trial" | `mrs.md`: Merege-Filho, 10 to 12 years, seven days, 26 of 67 completers selected for imaging, five missed the baseline scan. | Citation, age, duration and imaging count added; the primary was not re-opened. **Not settled** at primary level beyond `mrs.md`. |
+
+## Repairs of 2026-12-05 (ADV-502)
+
+Research use only. Not medical advice. No dose or amount is written in this section.
+
+- Merege-Filho: PMID 28079396, Appl Physiol Nutr Metab 2017 (online 2016), randomized double-blind placebo-controlled trial; abstract (PubMed, 2026-12-05): 67 healthy participants aged 10 to 12, creatine or placebo for 7 days, 1H-MRS in a random subsample, creatine content not significantly different between groups in the three regions. The card now names creatine against placebo and carries the year and PMID. Abstract level only.
+- Kondo: PMID 26907087 (Amino Acids 2016), placebo-controlled study with three active arms; the abstract reports the percent change of frontal-lobe PCr for the three active arms and for placebo (+4.6, +4.1, +9.1 and −0.7%); the card says "one placebo arm and three active arms" and names no amount.
+- Gamt by class: from the held counts in `nuclei.tsv` (UMI of Gamt over all UMI, per pool and class), Gamt is lower in the knockout pool in 7 of 9 classes (exc, inh, astro, microglia, OPC, COP, MOL) and higher in NFOL and MFOL; nuclei with a Gamt count per class and pool range from 0 to 28. This is a reading of two pools; the card states it beside the single-class-omission result.
