@@ -1,0 +1,39 @@
+=== tiagabine ===
+Follow-up deferred
+Tiagabine hydrochloride
+GABA uptake and recurrent inhibition
+What the analysis found
+Healthy adult short-interval inhibition weakened, long-interval measures strengthened under a different protocol, and post-train suppression in rat CA1 required interpreting exposure and recovery together. Source-reviewed additions of 2026-12-05, each at its stated depth, do not change that disposition. The PET sentence concerns the human study with the GABA-A benzodiazepine-site tracer flumazenil; a separate primate study (PMID 40908122; four rhesus macaques, tiagabine blocking scans with GAT-1 tracers, one blocking condition) estimated GAT-1 occupancy by the drug itself, reproducibly with one tracer and not in one animal with the other, so human GAT-1 occupancy remains unmeasured. In the S295L GAT-1 mouse (bioRxiv preprint, PMID 41648160; replicate counts not printed in the text) GAT-1-sensitive uptake in synaptosomes is low, microdialysate GABA is comparable at one month and higher at seven, evoked inhibitory currents decay more slowly, and tiagabine lengthens them much less than in wild type. In partial-loss GAT-1 mice (PMID 37501613; animals as units) the GAT-1 blocker NO-711, a tool compound and not tiagabine, increased spike-and-wave load, so blocking the transporter raised rather than lowered discharge load; one omnibus statistic in the knockout legend is not reconciled with the text's "no effect". None of this is a WWOX experiment, and none changes the verdict, comparison or next step.
+What would move it forward
+Does prolonged GABA action suppress test spikes while preserving normal transmission, and does tonic inhibition instead increase rebound in a thalamic circuit?
+[Link to this analysis]{#analysis-tiagabine}
+Evidence and scientific detail
+[Full dossier]{https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/tiagabine/README.md}
+[Timing, exposure and decision]{https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/tiagabine/timing.md}
+[Reviewed additions of 2026-12-05]{https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/tiagabine/reviewed_delta_20261205.md}
+=== lacosamide ===
+Follow-up deferred
+Lacosamide
+sustained firing and axonal propagation
+What the analysis found
+Human tissue evidence concerns prolonged firing, with the waveform analysis restricted to persistent spikes under drug. Juvenile WWOX data support measuring distinct cell types at native and matched starting voltage. Source-reviewed additions of 2026-12-05, each at its stated depth, do not change that disposition. In a vehicle-controlled crossover in post-kainate rats (PMID 32420627; animals as units, 9 to 10 per arm) seizure rate per day was the same on baseline, drug and vehicle, 1 of 10 animals on drug and 3 of 9 on vehicle were seizure-free, and the authors say the design was powered only for differences of at least 80%; the once-daily schedule is short against the rat half-life, and the paper notes that its criteria ignore pharmacokinetics. In entorhinal slices of kainate rats (PMID 30328622; lowest of four tested levels, seven slices) discharge frequency fell to 74.0% of baseline but duration rose to 122.6%, so burst time per unit of time fell only to about 91% (own product; range 85 to 97%). In lithium-pilocarpine rats (PMID 33316769; mostly polypharmacy arms) the text puts the lacosamide-alone arm at 2.14 seizures per day with many generalized seizures; its control comparison is figure-only. In an AGTPBP1-knockout human neuroblastoma line (PMID 40347376) the knockout has excess neurite length, lacosamide shortens it and lowers total CRMP2, survival after a glutamate challenge is not improved, and the authors call the CRMP2 effect inconclusive. None changes the verdict, comparison or next step.
+What would move it forward
+Is suppression of prolonged discharges selective at attainable exposure, and is there independent evidence for a developmental action through CRMP2?
+[Link to this analysis]{#analysis-lacosamide}
+Evidence and scientific detail
+[Full dossier]{https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/lacosamide/README.md}
+[Contrasts, exposure and reopening criteria]{https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/lacosamide/timing.md}
+[Reviewed additions of 2026-12-05]{https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/lacosamide/reviewed_delta_20261205.md}
+=== rufinamide ===
+Follow-up deferred
+Rufinamide
+state-dependent sodium-channel gating
+What the analysis found
+The treated Dup15q cells started with a different intrinsic phenotype. In the WWOX mouse, weaker spikes and higher pyramidal input resistance change the interpretation of a lower firing rate. Source-reviewed additions of 2026-12-05, each at its stated depth, do not change that disposition. In lamotrigine-resistant fully kindled rats (PMID 31440726; animals as units, one tested level, eight animals, no randomisation, animals reused) rufinamide protected none and all eight showed behavioural impairment, and the authors report much worse tolerability in kindled than in naive rats, while the valproate comparator protected all eight; this bounds the sodium-channel hypothesis for established convulsive seizures and says nothing about Lennox-Gastaut-type seizures. Abstract depth only: Lin et al. (PMID 33745195; mouse neurons and two mouse spike-wave models) report that rufinamide binds the inactivated sodium channel much faster than phenytoin, is distinctively effective when bursts are short and the intervals between them hyperpolarized, and suppressed spike-wave-associated seizures where phenytoin did not; a rufinamide study in pentylenetetrazole-kindled mice (PMID 40959935) reports a reduced rise of BDNF and TrkB mRNA. Open: the Lin figure panels (closed access; the publisher route returned an HTTP 403 challenge page, and that route is stopped), so no figure value of that paper is entered. None changes the verdict, comparison or next step.
+What would move it forward
+Does changing burst duration or interval reveal a selective effect on excitation while preserving inhibitory recruitment?
+[Link to this analysis]{#analysis-rufinamide}
+Evidence and scientific detail
+[Full dossier]{https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/rufinamide/README.md}
+[Transfer analysis and reopening condition]{https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/rufinamide/transfer.md}
+[Reviewed additions of 2026-12-05]{https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/continuous_compounds/rufinamide/reviewed_delta_20261205.md}
