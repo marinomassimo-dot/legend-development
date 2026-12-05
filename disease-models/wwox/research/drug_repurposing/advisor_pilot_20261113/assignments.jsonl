@@ -1068,3 +1068,4 @@
 {"assessment": "HOST", "id": "ADV-532", "key": "second-blind-reading-tiagabine-lacosamide-rufinamide-after-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T05:12:18Z"}
 {"assessment": "HOST", "id": "ADV-533", "key": "repair-round-2-tiagabine-lacosamide-rufinamide-after-second-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T05:23:42Z"}
 {"assessment": "HOST", "id": "ADV-534", "key": "blind-reading-bexicaserin-soticlestat-carisbamate-felbamate-after-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T05:46:46Z"}
+{"assessment": "HOST", "id": "", "key": "repair-round-bexicaserin-soticlestat-carisbamate-felbamate-after-blind-reading-sci", "state": "DUPLICATE", "utc": "2026-12-05T05:58:28Z", "why": "key already drafted or already named in a task record"}
