@@ -5,6 +5,29 @@ import json
 import re
 
 
+def reading_trials(path, compound):
+    if not path.is_file():
+        return {}
+    raw = json.loads(path.read_text())
+    if raw.get("compound") != compound or not raw.get("eligible"):
+        return {}
+    safe = {}
+    for mode in ("registro", "atlante", "sintesi"):
+        trial = raw.get("trials", {}).get(mode)
+        if trial:
+            usage = trial["usage"]
+            safe[mode] = {
+                "correct": int(trial["correct"]),
+                "possible": int(trial["possible"]),
+                "seconds": float(trial["seconds"]),
+                "bytes": int(trial["material_bytes"]),
+                "input_tokens": int(usage["input_tokens"]),
+                "cached_input_tokens": int(usage.get("cached_input_tokens", 0)),
+                "output_tokens": int(usage["output_tokens"]),
+            }
+    return {"revision": raw["revision"], "results": safe} if safe else {}
+
+
 def public_runs(output):
     rows = []
     for path in sorted(output.glob("evaluations-*/hour-*.json")):
@@ -26,6 +49,10 @@ def public_runs(output):
                 checked_score=bool(check.get("score_and_barrier_verified")),
                 checked_absence=bool(check.get("explicit_absence_verified")),
                 answer_bytes=check.get("answer_bytes"),
+                reading_comparison=reading_trials(
+                    path.with_name(path.name.replace("hour-", "comparison-")),
+                    raw["compound"],
+                ),
                 revision=check.get("published_revision"),
                 examined=review.get("examined", 0),
                 supported_links=review.get("supported_links", 0),
@@ -74,6 +101,29 @@ def render(rows, benchmark, links):
             if r["checked_absence"]
             else "Verifica del sito da completare"
         )
+        comparison = r.get("reading_comparison", {}).get("results", {})
+        test = ""
+        if comparison:
+            formats = {
+                "registro": "Registro già filtrato",
+                "atlante": "Scheda integrale",
+                "sintesi": "Sintesi",
+            }
+            cases = []
+            for mode, result in comparison.items():
+                cases.append(
+                    f"<tr><th>{formats[mode]}</th><td>{int(result['correct'])}/{int(result['possible'])}</td>"
+                    f"<td>{int(result['input_tokens'])} ({int(result['cached_input_tokens'])})</td>"
+                    f"<td>{int(result['output_tokens'])}</td><td>{float(result['seconds']):.1f} s</td></tr>"
+                )
+            test = (
+                "<details><summary>Prova di lettura con lo stesso modello</summary><p>La prova comincia a documenti già individuati. "
+                "Confronta otto campi con la fonte. I token comprendono il contesto della sessione. "
+                'Il tempo include l’avvio.</p><div style="overflow:auto"><table><thead><tr><th>Formato</th><th>Campi esatti</th>'
+                "<th>Token in ingresso (in cache)</th><th>In uscita</th><th>Tempo</th></tr></thead><tbody>"
+                + "".join(cases)
+                + "</tbody></table></div></details>"
+            )
         items.append(
             "<article><h2>"
             + e(str(r["hour"]) + ". " + r["compound"])
@@ -87,7 +137,9 @@ def render(rows, benchmark, links):
             + str(int(r["examined"]))
             + " estratti esaminati, "
             + str(int(r["supported_links"]))
-            + " relazioni con riscontro nel testo.</p></article>"
+            + " relazioni con riscontro nel testo.</p>"
+            + test
+            + "</article>"
         )
     return (
         '<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Verifiche del curatore · LEGEND</title>'

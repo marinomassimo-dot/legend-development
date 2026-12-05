@@ -84,6 +84,24 @@ class PublicAtlasTest(unittest.TestCase):
             "manca un collegamento esplicito", compound_page("A", {}, [], {}, 2)
         )
 
+    def test_compact_mode_reads_the_same_edition_and_goal_values(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "sintesi").mkdir()
+            record = "0123456789abcdef.json"
+            entry = {"compound": "A", "record": "composti/" + record}
+            (root / "indice.json").write_text(
+                json.dumps({"revision": "v1", "iteration": 7, "compounds": [entry]})
+            )
+            brief = {
+                "compound": "A",
+                "revision": "v1",
+                "iteration": 7,
+                "goals": {"crisi": {"score": "1"}, "sviluppo": {"score": "2"}},
+            }
+            (root / "sintesi" / record).write_text(json.dumps(brief))
+            self.assertEqual(Atlas(root).compound("A", True)["goals"], brief["goals"])
+
     def test_source_revision_retracts_annotation(self):
         with tempfile.TemporaryDirectory() as temp:
             filename = Path(temp) / "notes.jsonl"

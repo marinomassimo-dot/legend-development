@@ -17,7 +17,7 @@ class Atlas:
 
     def read(self, name):
         if not re.fullmatch(
-            r"(?:indice|orientamento|(?:composti|dossiers)/[0-9a-f]{16}|fonti/PMID[0-9]{6,9})\.json",
+            r"(?:indice|orientamento|(?:composti|dossiers|sintesi)/[0-9a-f]{16}|fonti/PMID[0-9]{6,9})\.json",
             name,
         ):
             raise ValueError("Unknown atlas resource")
@@ -44,7 +44,7 @@ class Atlas:
             ],
         }
 
-    def compound(self, term):
+    def compound(self, term, brief=False):
         name = term.strip().casefold()
         if not name:
             raise ValueError("Enter a compound name")
@@ -64,7 +64,12 @@ class Atlas:
                         if name in c["compound"].casefold()
                     ][:15],
                 }
-            card = self.read(entry["record"])
+            record = (
+                entry["record"].replace("composti/", "sintesi/", 1)
+                if brief
+                else entry["record"]
+            )
+            card = self.read(record)
             if (
                 card.get("revision") == data["revision"]
                 and card["iteration"] == data["iteration"]
@@ -99,9 +104,9 @@ def main():
         return atlas.ranks(goal, limit)
 
     @server.tool()
-    def legend_compound(name: str) -> dict:
-        """Read both scores, barriers, decision, required evidence and explicitly associated dossiers for one compound."""
-        return atlas.compound(name)
+    def legend_compound(name: str, brief: bool = False) -> dict:
+        """Read both goals and barriers. Set brief=true for the compact decision card, or keep the default for associated dossiers."""
+        return atlas.compound(name, brief)
 
     @server.tool()
     def legend_dossier(dossier_id: str) -> dict:

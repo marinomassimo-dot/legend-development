@@ -255,6 +255,28 @@ def dashboard(out, state, graph, dossier_index, bibliography):
                 "dossiers": dossier_links.get("working-compound:" + compound, []),
             },
         )
+        write_json(
+            out / "sintesi" / name,
+            {
+                "compound": compound,
+                "revision": state["revision"],
+                "iteration": graph["working"]["iteration"],
+                "goals": {
+                    goal: {
+                        field: row[field]
+                        for field in (
+                            "rank",
+                            "score",
+                            "qualified",
+                            "barrier",
+                            "decision",
+                        )
+                    }
+                    for goal, row in rows.items()
+                },
+                "full_record": "composti/" + name,
+            },
+        )
         (out / card_urls[compound]).write_text(
             compound_page(
                 compound,

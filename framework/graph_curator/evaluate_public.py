@@ -42,6 +42,7 @@ def evaluate(out, data, iteration):
     index = json.loads((out / "indice.json").read_bytes())
     seen = set()
     sizes = []
+    brief_sizes = []
     with_dossier = 0
     checked_dossiers = {}
     cited_pmids = set()
@@ -51,6 +52,21 @@ def evaluate(out, data, iteration):
         if card["revision"] != graph["commit"] or card["iteration"] != iteration:
             raise ValueError("Compound from a different atlas edition")
         sizes.append(len(raw_card))
+        brief_raw = (out / "sintesi" / entry["record"].split("/")[-1]).read_bytes()
+        brief = json.loads(brief_raw)
+        if (
+            brief["revision"] != card["revision"]
+            or brief["full_record"] != entry["record"]
+        ):
+            raise ValueError("Invalid compact card revision or record")
+        for goal in ("crisi", "sviluppo"):
+            for field in ("rank", "score", "qualified", "barrier", "decision"):
+                if (
+                    brief["goals"][goal][field]
+                    != reference["base", goal, entry["compound"]][field]
+                ):
+                    raise ValueError("Compact answer differs from source register")
+        brief_sizes.append(len(brief_raw))
         with_dossier += bool(card.get("dossiers"))
         if not (out / entry["record"]).with_suffix(".html").is_file():
             raise ValueError("Missing human-readable compound card")
@@ -94,6 +110,7 @@ def evaluate(out, data, iteration):
         linked_dossiers=len(checked_dossiers),
         indexed_linked_dossiers=sum(checked_dossiers.values()),
         distinct_cited_pmids=len(cited_pmids),
+        median_brief_bytes=statistics.median_low(brief_sizes),
         median_answer_bytes=statistics.median_low(sizes),
         whole_map_html_bytes=len(raw),
         orientation_bytes=(out / "orientamento.json").stat().st_size,
