@@ -32,3 +32,15 @@ Research use only. Not medical advice. No dose, concentration or exposure figure
 | collapsed text, "Retain as a symptomatic antiseizure research comparator" | "Stays a research comparator; the term 'antiseizure' names its drug class, and no seizure effect of ganaxolone is shown in the WWOX evidence held here." The first words are chosen so that the page generator keeps the card in the same group as before (the group is derived from the text; a build showed no card moved). | recommendation reading replaced |
 
 The corrections table above is unchanged. Not claimed: that the simulation is wrong; only that the card cannot present its −60 mV as an observation.
+
+## Second repair round, 2026-12-05 (ADV-492, from the second blind reading ADV-488)
+
+Research use only. Not medical advice. No dose, concentration or exposure figure of any drug appears in this section.
+
+| Item (ADV-488) | Status | What the card says now, and its source |
+|---|---|---|
+| G1 | APPLIED, re-read | Bretón 2021 (PMID 34634460, PMC8609180) Table 1, row "Resting membrane potential", columns PY – S-WT (−79.25 ± 1.99) and PY – S-KO (−73.62 ± 1.36, marked "*"), last row "N's (# cells/# animals)" 13/5 and 40/15; the table's note: "* indicates p < 0.05 as compared to S-WT controls. Unpaired t-test"; the table does not name the type of the ±. The card adds the p < 0.05 mark and the unnamed error type. |
+| G2 | APPLIED | "or who may respond" removed from the first sentence of the limit cell. |
+| G3 | APPLIED | The reopen condition is worded from `neurosteroid_replacement_and_disposition_20261127.md` (one comparison and reopen condition): a matrix-matched mixture deficit that closes after selective restoration of the measured physiological composition in a common receptor preparation. |
+| G4 | APPLIED | Re-worded from the same note, section on the substrate and product comparison and the regional study: in a mouse study without Wwox manipulation (germ-free against conventional, Diviccaro et al.) one steroid fell in plasma and rose in hippocampus; in adult wild-type dentate granule cells (Carver and Reddy, each ligand tested separately; point estimates) the product-minus-precursor difference changes sign with the level tested. Levels and p values are not copied; they are in the note. |
+| G5 | PARTLY APPLIED | The link label "Disposition and replay" now reads "Neurosteroid replacement and disposition note". The labels "Details and conventions" and "PAQR and progenitor fate" belong to the cycle register of 2026-11-23 (outside this assignment). |

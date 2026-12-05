@@ -33,3 +33,15 @@ Research use only. Not medical advice. No dose, concentration or exposure figure
 | Collapsed evidence panel with two links and no text | **Not repaired.** That panel is built from a checkpoint entry; lithium has none, and adding one would change how the page builder derives the card. The evidence the panel lacked (mouse result, cell and cell-free Tau result) is now in the visible uncertainty text. | NOT APPLIED, reason stated |
 
 The corrections table above is unchanged.
+
+## Second repair round, 2026-12-05 (ADV-492, from the second blind reading ADV-488)
+
+Research use only. Not medical advice. No dose, concentration or exposure figure of any drug appears in this section (the source states lithium chloride amounts per body weight; they are not copied).
+
+| Item (ADV-488) | Status | What the card says now, and its source |
+|---|---|---|
+| L1 (first rank) | SETTLED against the primary | Zhong 2026 (PMID 41691604, PMC13589833, DOI 10.1113/JP289018), full text re-read on 2026-12-05: P301S Tau mice of about 4 months were given lithium chloride (the paper's "GSK3β inhibitor"); prefrontal-to-mediodorsal-thalamus synapses, optogenetic 10 Hz train; Fig. 7B ratio of the 30th to the 1st response 0.43 ± 0.03 with saline and 0.55 ± 0.03 with lithium chloride, post hoc p = 0.017, 10 to 12 cells from 3 to 4 mice per group; Fig. 7C first-pulse amplitude not significantly altered (treatment p = 0.9); Fig. 8E, 5xFAD mice: 0.44 ± 0.03 against 0.47 ± 0.03, post hoc p = 0.9. The card now names lithium chloride and the ratio, and says "raises the ratio" (research-status wording), not "improves". |
+| L2 | APPLIED | The two halves are joined: lithium also lowers the score in +/+ and +/- mice; untreated scores there are already mostly at or below about stage 1, so the absolute drop is small. **Not settled here:** ADV-488 read four asterisks on the Fig. 7d panels while the legend defines one three-asterisk mark ("*** P < 0.001"); this window did not re-read the figure image, so the remark is not on the card. |
+| L3 | APPLIED, with an attribution correction | The Tau sites on which WWOX and GSK3B can both act include at least pSer396; GSK3B can also phosphorylate Thr231 (PMID 14690523, J Neurochem 2004, Cho and Johnson; the ADV-488 text called this paper "Li et al.", which is wrong). So Thr231 cannot serve as a negative control that rules GSK3B out. |
+| L4 | APPLIED | The fragment "This is a mouse result." was removed; the species is stated in the sentence. |
+| L5 | PARTLY APPLIED | "P301S Tau mice (a human tau mutation)" and "5xFAD mice (an amyloid model)" are glossed. The collapsed evidence panel with two links and no text is not repaired (ADV-481: it is built from a checkpoint entry the lithium card does not have). |

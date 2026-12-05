@@ -38,3 +38,19 @@ Research use only. Not medical advice. No dose, concentration or exposure figure
 | "defer pediatric WWOX trial priority", "Clinical position unchanged", "Research slot above ..." | "No clinical use or trial is proposed here"; the research order moved to a sentence that points to the internal decision note and says it is not about use. Codes ADV-322, IT44 and DisMech now carry a gloss. | recommendation reading replaced |
 
 The corrections table above is unchanged.
+
+## Second repair round, 2026-12-05 (ADV-492, from the second blind reading ADV-488)
+
+Research use only. Not medical advice. No dose, concentration or exposure figure of any drug appears in this section.
+
+| Item (ADV-488) | Status | What the card says now, and its source |
+|---|---|---|
+| T1 (first rank) | SETTLED against the primary | Engel 2018 (PMID 30237424, held PDF and text, Fig. 4a and 4b legends and Results re-read on 2026-12-05): tideglusib and, separately, a second GSK-3 inhibitor were given into the brain ventricle before the challenge; vehicle, tideglusib and second inhibitor, n = 10 per group (legend); total seizure power over the 40-minute recording similar to vehicle with either inhibitor (the text: "Neither Tideglusib nor NP103 had a significant effect on seizure severity"; the legend's Fig. 4a carries a "*p < 0.05" definition that the text does not use for a drug effect, so the text is followed); neurodegeneration in the ipsilateral hippocampus at 24 h higher with either (legend: *p < 0.05 and **p < 0.01, two-way ANOVA with Fisher's post hoc test); injury counts read from a graph; free brain exposure not measured. The first repair round had worded it as if the finding belonged to tideglusib alone. |
+| T2 | APPLIED | The bare codes IT44 and ADV-481 left the card: "two earlier wordings were corrected after source checks on 2026-11-28 and 2026-12-04 … the corrections are in the linked reviewed note"; the second correction note uses "a source check on 2026-11-28". The codes stay here and in the section above. |
+| T3 | APPLIED | Both cells now say that the figure prints pSer9 and total GSK3B each as a ratio to β-actin and that the pSer9-to-total ratio is derived (Fig. 7c legend: "the numbers depict the ratio of phosphorylated or total GSK3β to β-actin protein level"). |
+| T4 | APPLIED | "dose-dependent" replaced by "falling as the amount of WWOX protein rises" (Fig. 4b legend, cell-free assay). |
+| T5 | APPLIED | "the corrected human denominator and decision arithmetic" removed; the decision audit "places the measurement of basal GSK3 activity ahead of an experiment on steroid replacement (restoring a missing steroid)". The wording is the card's gloss of the audit, which was not re-read here. |
+| T6 | APPLIED | "GSK3α and GSK3β" for "α/β"; "pentylenetetrazol (PTZ, a chemical convulsant)" glossed at its one remaining use. |
+| T7 | SETTLED from the held ADV-214 preregistration and sweep script | Corpus: tabular files (.xlsx, .xls, .csv, .tsv, tabular .txt) under the held supplement, figure, reach-audit, deepening-download and proteome folders; strings: GSK3A, GSK3B, MAPT and upstream-regulator and substrate gene symbols, Tau and GSK3B phosphosite strings (for example S396, S404, Ser9, Tyr216), whole-token, case-insensitive; date 2026-11-24; 121 files with a hit across 37 studies and 3 non-study folders, every WWOX-deficient one opened by hand; the phospho-term token was too loose and was not relied on. The card carries the corpus, a short string list and the date; the full list stays in `advisor_pilot_20261113/brainstorm_20261116/adv214_gsk3b_tau_held_tables_sci_20261124/PREREG_ADV214_SCI_20261124.md`. Not re-run in this round. |
+
+The Fig. 7c numbers (0.44, 0.49, 0.54 and their rounding ranges) and the Deng 2026 sentence were not changed; they reproduced in ADV-488 and in the earlier recompute (`ADV-481/LOG_fig7c_ratio_ranges.txt`).
