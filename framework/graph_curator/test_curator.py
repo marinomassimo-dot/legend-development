@@ -1,0 +1,118 @@
+"""Exercise the normal catalogue update on an isolated repository and private overlay."""
+
+import json
+from pathlib import Path
+import sqlite3
+import subprocess
+import tempfile
+import unittest
+
+from catalog import SCHEMA, update
+from curator import search
+from portal import publish
+
+
+class CuratorTest(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+
+        def git(*args):
+            subprocess.run(
+                ["git", "-C", str(self.root), *args], check=True, capture_output=True
+            )
+
+        git("init", "-q")
+        table = self.root / "new-register.tsv"
+        table.write_text(
+            "subject\trelation\tobject\tstatus\tsource_pmid\n"
+            "WWOX\tlinks to\tB\thypothesis\t20530675\n"
+        )
+        (self.root / ".gitignore").write_text("files/\n")
+        git("add", ".")
+        git(
+            "-c",
+            "user.name=Test",
+            "-c",
+            "user.email=test@example.invalid",
+            "commit",
+            "-qm",
+            "initial",
+        )
+        self.files = self.root / "files"
+        self.files.mkdir()
+        self.doc = self.files / "note.jsonl"
+        self.doc.write_text('{"pmid":"20530675","result":"draft alpha"}\n')
+        self.db = sqlite3.connect(":memory:")
+        self.addCleanup(self.db.close)
+        self.db.executescript(SCHEMA)
+
+    def scan(self, extra=()):
+        return update(self.db, self.root, "HEAD", extra)
+
+    def test_new_registry_revisions_and_removal(self):
+        _, delta, errors, _ = self.scan()
+        self.assertFalse(errors)
+        self.assertEqual(delta["aggiunte"], 3)
+        self.assertEqual(
+            self.db.execute("select key from ref where key like 'PMID:%'").fetchone()[
+                0
+            ],
+            "PMID:20530675",
+        )
+        record = self.db.execute(
+            "select line,subject,predicate,object,qualifiers from directed"
+        ).fetchone()
+        self.assertEqual(record[:4], (2, "WWOX", "links to", "B"))
+        self.assertEqual(json.loads(record[4])["status"], "hypothesis")
+        original = search(self.db, "alpha", 2)[0][0]
+        self.assertFalse(self.scan()[1])
+        self.doc.write_text('{"result":"beta"}\n')
+        self.assertEqual(self.scan()[1], {"riviste": 1})
+        self.assertFalse(search(self.db, "alpha", 2))
+        self.assertEqual(search(self.db, "beta", 2)[0][0], original)
+        self.doc.unlink()
+        self.assertEqual(self.scan()[1], {"ritirate": 1})
+        self.assertFalse(search(self.db, "beta", 2))
+        self.assertEqual(
+            self.db.execute(
+                "select count(*) from change_log where path='files/note.jsonl'"
+            ).fetchone()[0],
+            3,
+        )
+
+    def test_inaccessible_scope_and_generated_files(self):
+        excluded = self.files / "graph-curation/output"
+        excluded.mkdir(parents=True)
+        (excluded / "hidden.txt").write_text("generated")
+        (self.files / ".env.local").write_text("ignored")
+        (self.files / "external").symlink_to("/etc")
+        self.scan()
+        self.assertEqual(self.db.execute("select count(*) from src").fetchone()[0], 3)
+        self.doc.unlink()
+        _, delta, errors, _ = self.scan([("unmounted", self.root / "unmounted")])
+        self.assertTrue(errors)
+        self.assertNotIn("ritirate", delta)
+
+    def test_offline_navigation_and_declared_edges(self):
+        self.scan()
+        output = self.files / "graph-curation/output"
+        page = publish(
+            self.db, self.root, output, {"nodes": {}}, {"revision": "a" * 40}
+        )
+        self.assertTrue(page.is_file())
+        shards = list((output / "nav").glob("*.js"))
+        main = next(
+            p.read_text()
+            for p in shards
+            if p.read_text().startswith("window.LEGEND_CATALOG=")
+        )
+        data = json.loads(main.removeprefix("window.LEGEND_CATALOG=").removesuffix(";"))
+        self.assertEqual(len(data["sources"]), 3)
+        pages = next(iter(data["edge_pages"].values()))
+        self.assertIn("hypothesis", (output / "nav" / pages[0]).read_text())
+
+
+if __name__ == "__main__":
+    unittest.main()

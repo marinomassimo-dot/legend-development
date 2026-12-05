@@ -38,3 +38,22 @@ python3 framework/scripts/scientific_graph.py map files/atlante-interno.html --w
 **Copertura.** Il riepilogo conta separatamente registri, dossier, schede, confronti per endpoint, finestre biologiche dichiarate, questioni aperte, prove con locator, ipotesi e strumenti. Le sezioni dei dossier offrono un estratto per orientarsi e un rinvio al testo. Le affermazioni sperimentali mantengono i campi disponibili per contesto, direzione, profondità della lettura e fonte. Gli strumenti fanno capo alla tabella di routing e alle skill che li citano. Le relazioni senza destinazione risolta sono contate per tipo. Il materiale di altre directory e le ricerche private non ancora integrate possono contenere ulteriori prove.
 
 **Uso nel tempo.** `python3 framework/scripts/scientific_graph.py usage` mostra numero di consultazioni CLI, tempi e byte mediani per operazione in questa copia di lavoro. Il log locale conserva data, operazione, durata e dimensione della risposta. `--measure` riporta la singola misura. I token richiedono la telemetria effettiva del modello. Per valutare la comprensione, confrontare decisioni di ricerca nel tempo con i dossier originali e verificare se il ricercatore ha riconosciuto prove contrarie, età o modelli incompatibili e l'esperimento discriminante. Una consultazione o un record visualizzato non attestano lettura scientifica.
+
+## Curatore del grafo e atlante interno
+
+Aprire `files/atlante-legend.html` per cercare nell'inventario del laboratorio. Da una fonte si possono seguire gli identificativi verso gli altri documenti, aprire le righe delle tabelle che dichiarano relazioni e raggiungere il grafo scientifico. Quest'ultimo offre prospettive per assi di ricerca, domini biologici, prove e contraddizioni, composti e interventi. Il lettore può seguire il verso di ogni arco e leggere la qualificazione registrata alla fonte.
+
+Il censimento comprende l'albero della revisione Git richiesta, i cambiamenti nelle copie di lavoro registrate e gli archivi privati del laboratorio. I percorsi nuovi entrano alla scansione successiva. La cronologia Git resta consultabile per documento. Per gli allegati il catalogo distingue testo disponibile, indice di archivio, immagine, dato voluminoso e necessità di verifica. Il conteggio delle fonti include materiali censiti solo per percorso. Configurazioni con credenziali, cache, collegamenti esterni a directory e prodotti generati dal curatore sono esclusi. Archivi esterni possono essere aggiunti con `refresh --include nome=/percorso`.
+
+Il curatore conserva revisioni, qualificazioni, contraddizioni e forza delle prove dichiarate dai responsabili. Una tabella di ipotesi conserva il suo stato anche quando espone colonne direzionali. La citazione condivisa permette di navigare tra documenti. La convalida scientifica richiede il registro e la fonte primaria.
+
+Su un laboratorio Linux con servizi utente systemd, dalla copia con il codice aggiornato:
+
+```bash
+python3 framework/graph_curator/install.py --root /percorso/laboratorio --review-thread UUID_DEL_CURATORE
+systemctl --user start legend-graph-curator.service
+```
+
+L'installazione copia il programma nella cartella privata `files/graph-curation/bin`, programma il censimento ogni dieci minuti e abilita la ricerca nel testo dal collegamento privato nell’atlante. Il servizio ascolta solo sull’interfaccia locale e richiede l’accesso aperto dal file del laboratorio. Il sito pubblico ha un ciclo di pubblicazione separato. La verifica delle 07:00 ora di Roma usa la conversazione assegnata al curatore, in sola lettura, e conserva il verbale privato in `files/graph-curation/output/reviews/`. Il primo controllo può essere svolto direttamente nella conversazione dedicata. `status.json` contiene revisione, ora, ambiti, copertura ed errori dell'ultimo ciclo completato. `history.jsonl` conserva il riepilogo nel tempo. Le variazioni di ogni fonte sono registrate nella tabella locale `change_log`.
+
+Per controllare un aggiornamento, usare la ricerca per identificativo su una fonte nota e controllare la relativa scheda. Con il servizio web attivo è disponibile anche la ricerca nel contenuto. La vista aperta direttamente da file supporta la ricerca per nome, percorso e identificativo. Il comando `python3 framework/graph_curator/curator.py --root /percorso/laboratorio find "testo cercato"` restituisce riferimenti, righe ed estratti. La consultazione e l'estrazione automatica lasciano ai lettori scientifici la responsabilità di registrare le letture e di valutarne la forza.
