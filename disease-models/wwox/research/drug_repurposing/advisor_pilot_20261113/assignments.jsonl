@@ -1048,3 +1048,4 @@
 {"assessment": "HOST", "id": "ADV-513", "key": "repair-round-fenfluramine-pridopidine-diranersen-after-second-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T01:57:42Z"}
 {"assessment": "HOST", "id": "ADV-514", "key": "perampanel-short-repair-after-blind-reading-adv508-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:02:23Z"}
 {"assessment": "HOST", "id": "ADV-515", "key": "generator-duplicated-register-paragraph-detail-block-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:02:26Z"}
+{"assessment": "HOST", "id": "ADV-516", "key": "third-blind-reading-fenfluramine-pridopidine-diranersen-after-adv513-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:10:40Z"}
