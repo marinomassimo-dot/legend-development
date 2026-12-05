@@ -1,0 +1,20 @@
+card characters: base 3548, new 4279
+other cards that differ between the builds: none
+added only to the new build: none | removed: none
+dosing patterns in added card text: none
+dosing patterns in whole new card: none
+dosing patterns in dated correction paragraph: none
+dosing patterns in whole perampanel row: none
+numbers in the added text (string, held in base card or source tables?):
+  17  held
+  1  held
+  38.0  held
+  55.1  held
+  2  held
+  3  held
+  +12.6  held
+  +22.1  held
+  +1.5  held
+  +27.9  held
+  −1.3  held
+  +32.6  held
