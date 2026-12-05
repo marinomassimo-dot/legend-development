@@ -56,6 +56,10 @@ def decision_phrase(label: str) -> str:
     return phrase[:1].upper() + phrase[1:] + "." if len(phrase.split()) > 1 else ""
 
 
+# ADV-543: the repository never defines "parked"; ADV decided this wording (each half is a repository statement; "means" is ADV's choice). Printed once, in the method paragraph, with typographic quotes like the rest of the page text.
+PARKED_MEANING = ('In the deferred group, “parked” means the register assigns the compound no pediatric WWOX trial priority now; '
+                  'a deferred intervention can still be an informative probe.')
+
 NO_PRIORITY_NOW = re.compile(r"^No\b[^.!?]{0,60}\bpriorit(?:y|ization)\b[^.!?]{0,30}\bassigned now\.?$", re.I)
 
 
@@ -335,7 +339,7 @@ def render(dr: Path, pdf_reports: set[str], cards: dict | None = None) -> str:
             f'<div class="ca-metrics"><span>{len(cards)} compounds</span><a href="#ca-browse">Browse all analyses</a></div></header>'
             + render_research_priorities(dr, cards) +
             '<h3 class="ca-browse-title" id="ca-browse">All compound analyses</h3>'
-            '<p class="ca-method">Groups reflect the individual dossier records. Names within each group are alphabetical. Research use only. Not medical advice.</p>'
+            '<p class="ca-method">Groups reflect the individual dossier records. Names within each group are alphabetical. ' + escape(PARKED_MEANING, quote=False) + ' Research use only. Not medical advice.</p>'
             '<div class="ca-search" hidden><label for="ca-query">Find a compound</label>'
             '<input id="ca-query" type="search" placeholder="Search by name or mechanism"><span role="status"></span></div>'
             + "".join(sections) + "</section>")
