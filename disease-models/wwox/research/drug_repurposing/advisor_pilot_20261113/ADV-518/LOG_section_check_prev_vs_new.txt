@@ -1,0 +1,7 @@
+base 242 f3fb4152939cd572555e701526cef54f0d0f95b4730de1234f23bd00c3d74489 487433
+new  242 076a044ccfffa9ba2828717da9c6940e0d66493836f31a6eb4ef28110f088a6d 488815
+added []
+removed []
+changed ['perampanel']
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True

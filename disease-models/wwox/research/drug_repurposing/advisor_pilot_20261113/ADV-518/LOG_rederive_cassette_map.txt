@@ -1,0 +1,14 @@
+cassette length 29
+Grik1 transcripts in r92: 11 held map: 11
+identical to held map: True
+ENSMUST00000023652.15 skip skip
+ENSMUST00000072256.12 insert insert
+ENSMUST00000114137.1 other other
+ENSMUST00000210700.1 other other
+ENSMUST00000210910.1 other other
+ENSMUST00000211444.1 other other
+ENSMUST00000211635.1 other other
+ENSMUST00000226447.1 other other
+ENSMUST00000227986.1 insert insert
+ENSMUST00000228034.1 other other
+ENSMUST00000228188.1 skip skip
