@@ -40,3 +40,7 @@ Expected live section hash after the Pages workflow is re-run from the commit th
 - **Inconclusive use:** if the hash differs but only these two cards differ from a build of the landed commit, a later commit moved another card; compare with `ADV-464/section_check.py`.
 
 Not claimed: nothing is live. The baricitinib PDF itself is still the 28 November file; regenerate/keep/remove remains the operator item of ADV-502.
+
+## Landing note (2026-12-05)
+
+Landed on `development/main` as `440d81743` (gate PASS on the exact SHA, verified by ls-remote; the landing lock merged other windows' commits first). A fresh build of that commit gives 242 cards and section SHA-256 `3d91ae5a95c2c32c204df770ed41b6d4abf7207ea8ccf8f7e97cb274cbccc28b` (480,363 bytes). Against this window's pre-merge build, only `diranersen`, `fenfluramine` and `pridopidine` differ (other assignments' cards); `baricitinib` and `ov329` are byte-identical to the build measured above, so the two edits survived the merge. The expected live hash is the one of the landed commit at deploy time, not `be6e1e2c…`, which is the hash before the merge.
