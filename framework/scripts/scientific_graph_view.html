@@ -15,6 +15,8 @@ section,aside{background:#fff;border:1px solid var(--edge);padding:16px;border-r
 #list,.scroll{max-height:65vh;overflow:auto}#list button,.neighbour{background:none;border:0;border-top:1px solid var(--edge);padding:9px 4px;text-align:left;width:100%}
 #list small,.muted,small{color:var(--muted)}#list small{display:block}#list [aria-current=true]{background:var(--wash)}
 svg{width:100%;height:auto;display:block}svg line{stroke:#a5b9b1;stroke-width:2}svg g{cursor:pointer}svg rect{stroke:#7b9e8c;fill:#e6f0e5}
+#map .ordinary{stroke:#698179}#map .contradiction{stroke:#a43c28;stroke-width:3}#map .qualification{stroke:#75551c;stroke-width:2.5;stroke-dasharray:6 3}
+#map .edge-symbol{font-weight:bold;fill:#713418;paint-order:stroke;stroke:#fff;stroke-width:3}
 svg .center rect{fill:var(--accent)}svg .center text{fill:#fff}svg text{font-family:system-ui,sans-serif;font-size:12px;fill:var(--ink);pointer-events:none}
 #details,#edges{overflow-wrap:anywhere}#details dl{margin:12px 0}#details dt{margin-top:10px;font-weight:600}#details dd{margin:2px 0;white-space:pre-wrap}
 a{color:#13654d}#more,#home{background:#fff;border:1px solid var(--edge);padding:7px 12px;border-radius:4px}#more[hidden]{display:none}
@@ -54,7 +56,10 @@ const displaySource=n=>{
 el('version').textContent='Revisione '+g.commit.slice(0,10);
 el('counts').textContent=all.length.toLocaleString('it')+' nodi · '+g.edges.length.toLocaleString('it')+' relazioni · '+g.coverage['source files'].toLocaleString('it')+' file indicizzati';
 let selected='',limit=24,edgeLimit=40;
-if(g.working)el('counts').textContent+=' · Graduatorie private, giro '+g.working.iteration;
+if(g.working){
+ el('counts').textContent+=' · Graduatorie private, giro '+g.working.iteration;
+ document.querySelector('footer').textContent='Copia privata del laboratorio. Punteggi e associazioni ai dossier provengono dal giro indicato. La fonte e il contesto di ogni prova sono consultabili nella scheda.';
+}
 if(g.changes)el('counts').textContent+=' · Dal '+g.changes.from.slice(0,8)+': '+g.changes.added.total+' aggiunte, '+g.changes.revised.total+' riviste, '+g.changes.removed.total+' rimosse';
 const chips=n=>n.kind+(n.status?' · '+n.status:'')+(diffs&&diffs.added.has(n.id)?' · aggiunta':diffs&&diffs.revised.has(n.id)?' · rivista':'');
 function sourceLink(n){if(n.kind.startsWith('private '))return make('p','Fonte privata · '+n.path+' · '+n.anchor);const a=make('a',n.path+(n.anchor?' · '+n.anchor:''));a.href=displaySource(n);a.target='_blank';a.rel='noopener';return a}
@@ -77,9 +82,34 @@ function edgeList(){
 const ns='http://www.w3.org/2000/svg';
 function svg(tag,attrs){const x=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,v);return x}
 function draw(n,connections){
- const canvas=el('map');canvas.replaceChildren();const peers=[...new Set(connections.map(x=>x.dst).filter(x=>x!==n.id))];
- const view=peers.slice(0,8);const spots=view.map((id,i)=>{const angle=-Math.PI/2+2*Math.PI*i/view.length;return [id,305+207*Math.cos(angle),180+140*Math.sin(angle)]});
- for(const [,x,y] of spots)canvas.append(svg('line',{x1:305,y1:180,x2:x,y2:y}));
+ const canvas=el('map');canvas.replaceChildren();
+ const byPeer=new Map();
+ for(const edge of connections){
+  if(edge.dst===n.id)continue;
+  if(!byPeer.has(edge.dst))byPeer.set(edge.dst,[]);
+  byPeer.get(edge.dst).push(edge);
+ }
+ const peers=[...byPeer.keys()], view=peers.slice(0,8);
+ const defs=svg('defs',{});canvas.append(defs);
+ const colours={ordinary:'#698179',contradiction:'#a43c28',qualification:'#75551c'};
+ for(const [type,fill] of Object.entries(colours)){
+  const marker=svg('marker',{id:'tip-'+type,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:5,markerHeight:5,orient:'auto-start-reverse'});
+  marker.append(svg('path',{d:'M0 0 L10 5 L0 10 Z',fill}));defs.append(marker);
+ }
+ const spots=view.map((id,i)=>{const angle=-Math.PI/2+2*Math.PI*i/view.length;return [id,305+207*Math.cos(angle),180+140*Math.sin(angle)]});
+ for(const [id,x,y] of spots){
+  const group=byPeer.get(id), kinds=new Set(group.map(e=>e.r));
+  const type=kinds.has('contradicts')?'contradiction':kinds.has('qualifies')?'qualification':'ordinary';
+  const dx=x-305,dy=y-180,trim=Math.min(84/Math.abs(dx),22/Math.abs(dy));
+  const line=svg('line',{x1:305+trim*dx,y1:180+trim*dy,x2:x-trim*dx,y2:y-trim*dy,class:type});
+  if(group.some(e=>e.dir==='→'))line.setAttribute('marker-end','url(#tip-'+type+')');
+  if(group.some(e=>e.dir==='←'))line.setAttribute('marker-start','url(#tip-'+type+')');
+  const tooltip=svg('title',{});tooltip.textContent=group.map(e=>e.dir+' '+e.r).join(' · ');line.append(tooltip);canvas.append(line);
+  if(type!=='ordinary'){
+   const symbol=svg('text',{x:(305+x)/2,y:(180+y)/2-4,'text-anchor':'middle',class:'edge-symbol'});
+   symbol.textContent=type==='contradiction'?'!':'≈';canvas.append(symbol);
+  }
+ }
  for(const [id,x,y] of [[n.id,305,180],...spots]){
   const group=svg('g',{class:id===n.id?'center':'peer',tabindex:0,role:'button','aria-label':g.nodes[id].label});
   group.append(svg('rect',{x:x-82,y:y-20,width:164,height:40,rx:6}));
@@ -87,7 +117,7 @@ function draw(n,connections){
   const full=svg('title',{});full.textContent=title;group.append(full);
   group.onclick=()=>show(id);group.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();show(id)}};canvas.append(group);
  }
- el('legend').textContent='Al centro il record aperto. '+view.length+' vicini visibili su '+peers.length+'. Direzione, natura e fonte di ogni relazione compaiono sotto.';
+ el('legend').textContent='Al centro il record aperto. '+view.length+' vicini visibili su '+peers.length+'. La freccia segue il verso registrato. ! indica una prova contraria, ≈ una precisazione. Tipo e fonte sono elencati sotto.';
 }
 function table(){
  const q=el('term').value.toLowerCase().trim(), terms=q.split(/\s+/).filter(Boolean), kind=el('kind').value, context=el('condition').value.toLowerCase();
