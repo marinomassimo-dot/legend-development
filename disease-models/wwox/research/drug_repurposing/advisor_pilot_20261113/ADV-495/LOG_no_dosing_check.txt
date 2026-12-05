@@ -1,0 +1,9 @@
+fenfluramine card chars base/new: 554 2127 | added 1573 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure', 'exposure']
+pridopidine card chars base/new: 1192 2664 | added 1472 removed 0
+  added-text pattern hits: [] | digit+unit hits: []
+  whole new card pattern hits (existing wording included): ['exposure']
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure', 'dose', 'exposure', 'exposure', 'concentration', 'dosing', 'concentration'] | digit+unit hits: []
+reviewed_delta_20261205.md pattern hits: ['dose', 'concentration', 'exposure', 'concentration', 'exposure', 'concentration'] | digit+unit hits: []
+RESULT PASS

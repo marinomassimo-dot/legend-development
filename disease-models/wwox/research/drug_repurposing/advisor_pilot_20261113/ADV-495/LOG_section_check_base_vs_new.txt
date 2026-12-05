@@ -1,0 +1,7 @@
+base 242 c5a5e70e1ee5580cc60db8850603f7e25f9cb8948d9756b3ad5299c8af6318a2 456497
+new  242 115dabc26d86a78ab3dc74146cbe7311c4a4f546f5e1aa72d323a38926960cb6 459737
+added []
+removed []
+changed ['fenfluramine', 'pridopidine']
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True
