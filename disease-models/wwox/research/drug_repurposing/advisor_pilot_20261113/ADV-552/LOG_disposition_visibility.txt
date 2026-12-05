@@ -1,0 +1,4 @@
+Targeted comparison cards: 146
+visible disposition words (priority/parked/deferred/not advanced): 119
+none: 27
+register label says parked/deferred but the card is silent: 7 ['acetylcysteine', 'cenobamate', 'clemastine', 'dantrolene', 'ivabradine', 'sodium_dichloroacetate', 'sultiame']

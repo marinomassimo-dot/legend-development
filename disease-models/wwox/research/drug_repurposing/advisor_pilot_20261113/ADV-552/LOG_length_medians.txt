@@ -1,0 +1,2 @@
+242 cards: median card 120.0 first block 67.0 found words (all) 30.0 found chars (all) 216.5 detail 34.0
+with found paragraph 162 median words 40.0 median chars 283.0

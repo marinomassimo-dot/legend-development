@@ -1,0 +1,6 @@
+astro Slc1a2 ctrl UMI 7175 of 1461293 (nuclei 417), ko UMI 9278 of 1720745 (nuclei 479), CPM ratio ko/ctrl 1.098, counting-noise exact p 2.50e-09
+astro Slc7a11 ctrl UMI 515 of 1461293 (nuclei 417), ko UMI 143 of 1720745 (nuclei 479), CPM ratio ko/ctrl 0.236, counting-noise exact p 1.63e-64
+astro Slc1a1 ctrl UMI 83 of 1461293 (nuclei 417), ko UMI 88 of 1720745 (nuclei 479), CPM ratio ko/ctrl 0.900, counting-noise exact p 4.91e-01
+exc Slc1a2 ctrl UMI 2717 of 12375958 (nuclei 1596), ko UMI 2466 of 10347442 (nuclei 1262), CPM ratio ko/ctrl 1.086, counting-noise exact p 3.25e-03
+exc Slc7a11 ctrl UMI 108 of 12375958 (nuclei 1596), ko UMI 54 of 10347442 (nuclei 1262), CPM ratio ko/ctrl 0.598, counting-noise exact p 2.00e-03
+exc Slc1a1 ctrl UMI 1571 of 12375958 (nuclei 1596), ko UMI 1010 of 10347442 (nuclei 1262), CPM ratio ko/ctrl 0.769, counting-noise exact p 5.74e-11
