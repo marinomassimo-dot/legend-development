@@ -1,0 +1,8 @@
+libraries: 2 control, 3 KO
+primary: control 38.04%  KO 55.06%  difference +17.02 points
+leave-one-out (5 runs): min +12.56  max +22.09   all: +12.56, +21.48, +14.94, +22.09, +14.03
+adversarial unclassified, all libraries kept: +1.53 to +27.87
+combined (drop one library, then adversarial): -1.31 to +32.62
+MIXED range the earlier text printed (lower end of combined, upper end of single): -1.31 to +27.87
+relabelings: 10; equal or larger positive: 1; equal or larger absolute: 2
+stored row (points): delta +17.02  LOO +12.56 to +22.09  all_TPM +1.53 to +27.87  combined -1.31 to +32.62
