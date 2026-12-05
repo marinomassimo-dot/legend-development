@@ -35,8 +35,8 @@ checked: `ADV-560_predictions.md` (one of its two predictions was missed, see C2
 | Item | What the paper states (body text) |
 |---|---|
 | Family | Four-generation pedigree, first-cousin consanguinity in the third generation (text) |
-| Members | **One affected** individual. Genotyped and named in the text: the affected proband, the mother (heterozygous), one unaffected sibling (heterozygous). **Father: no genotype stated in the text** (FIGURE-ONLY whether he was sampled). Total numbers of unaffected members: not stated in the text (FIGURE-ONLY) |
-| Segregation | Homozygous in the proband; heterozygous in mother and in one unaffected sibling. With a single affected person this is consistent with recessive inheritance and does not test it |
+| Members | **One affected** individual. Genotyped in the text: the affected proband (homozygous), one parent and one unaffected sibling (both heterozygous). **The other parent: no genotype stated in the text** (FIGURE-ONLY whether sampled). Total numbers of unaffected members: not stated in the text (FIGURE-ONLY) |
+| Segregation | Homozygous in the proband; heterozygous in one parent and in one unaffected sibling. With a single affected person this is consistent with recessive inheritance and does not test it |
 | Seizures | Onset 8 months; generalized tonic-clonic; no seizure frequency, syndrome name, response to treatment or other types stated |
 | Development / cognition | Developmental delay; intellectual disability graded **moderate**; "cognitive impairment" |
 | Imaging, EEG | **None reported** (the Methods say only basic clinical assessment was possible) |
@@ -139,7 +139,7 @@ backed by a stated species list. They do not add function, stability or a second
   NEVER TESTED verdict, and add F237L to the candidate list for the matched-expression panel only
   if the panel's choice rule admits VUS-level alleles.
 - **NO-GO consequence:** nothing downstream changes; the census keeps two empty cells.
-- **Inconclusive use:** the figure-dependent items (father's genotype, number of unaffected
+- **Inconclusive use:** the figure-dependent items (second parent's genotype, number of unaffected
   members, species in the alignment) stay open until the figures can be opened; they do not move
   any placement above.
 
