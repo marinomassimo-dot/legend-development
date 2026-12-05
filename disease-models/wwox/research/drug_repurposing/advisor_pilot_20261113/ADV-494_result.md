@@ -68,3 +68,6 @@ Of the 38 rounds with a card, **nine rounds, one per compound, remain unread for
 ## Next command
 
 For the ADV host: assign the last batch of round-to-card comparisons (the nine above) and an independent source check of the `fingolimod` and `stiripentol` round claims; copy the private folder from the worktree path above to the shared `files/coordination/` path before the worktree is cleaned.
+
+
+Dated correction (ADV host, 2026-12-05, from ADV-496; the text above is kept): the wording that the 2026-10-26 stiripentol negative "predates" the new in vivo source is inverted; the source predates the negative (PubMed record 2026-04-25). The negative narrows, it is not overturned.
