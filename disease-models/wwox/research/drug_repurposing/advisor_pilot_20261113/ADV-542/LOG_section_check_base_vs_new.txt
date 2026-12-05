@@ -1,0 +1,7 @@
+base 242 0bd121f54fb18d969a827bfc9c0ea60e830e16ca88be4be197ff9c5d04cab8f1 482639
+new  242 b35970c77896ff6ebf2279e2a50739773c1dcc9a6ec9b3ae9af85ee727d5d04a 484570
+added []
+removed []
+changed ['citicoline', 'levocarnitine', 'riboflavin', 'tocopheryl_acetate']
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True
