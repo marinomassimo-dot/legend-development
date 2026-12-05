@@ -101,6 +101,11 @@ Several of you read at once. These are the measured lessons of the waves of 2026
 One PMID at a time, to completion, then commit, then the next. A locator captured from memory is
 the failure this repository has already paid for.
 
+For a WWOX research question, a ranking comparison, or a handoff, open the
+[scientific graph](../manuals/scientific_graph.md) at the current revision. Follow the
+decision and the strongest contrary evidence to the underlying record. For first contact
+with a paper, defer this orientation to M4b.
+
 **M0 · duplicate-work check.** `python3 framework/scripts/paper_packet.py packet --pmid <PMID>` —
 identity, artefacts with digests verified, prior coverage and the sections a resume owes, routes
 already tried, applicable checks, peer work. It carries **no claim, dossier, candidate or prior

@@ -516,7 +516,11 @@ def parse_records(root: Path, disease: str, stem: str) -> list[Record]:
     path = root / rel
     if not path.is_file():
         return []
-    text = path.read_text(encoding="utf-8")
+    return parse_record_text(stem, rel, path.read_text(encoding="utf-8"))
+
+
+def parse_record_text(stem: str, rel: str, text: str) -> list[Record]:
+    """Parse the same record boundaries from working bytes or an immutable Git blob."""
     heads = heading_lines(text)
     levels = IDENTITY_LEVELS.get(stem, (2,))
     spans = []

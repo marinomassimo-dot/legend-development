@@ -57,13 +57,12 @@ scientifico pertinente e caricarne il contesto. Le letture full-text, i receipt,
 - insight locale
 
 **Caricare**
-- `working_model_current.md` e `claim_registry_current.md` per intero (46 KB + 112 KB): sono lo
-  stato globale del modello, e una claim che il paper contraddice può non essere collegata al
-  paper — un recupero selettivo non può garantirlo. **Misurato, non solo affermato** (Benchmark I,
-  2026-09-25, [`I3_DECISION.md`](../eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/I3_DECISION.md)): su
-  22 eventi storici `get --pmid --hops 1` raggiunge 13 delle 29 claim toccate (17 dopo K1,
-  2026-09-26 — la decisione resta NOT SUPPORTED); il recupero
-  letterale che le raggiunge quasi tutte restituisce l'83 % del registro
+- Per orientamento, discovery e ranking WWOX partire dal [grafo scientifico](scientific_graph.md).
+  Aprire il record intero per verificare contesto, prove contrarie e decisioni.
+  Caricare modello e claim registry per intero quando il confronto richiede lo stato globale.
+  Nel [benchmark storico](../eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/I3_DECISION.md)
+  il recupero per PMID lasciava fuori claim pertinenti. Una ricerca vuota o un singolo percorso
+  del grafo non attestano completezza. La prima lettura di una fonte segue l'ordine sotto.
 - `paper_registry_current.md` e `literature_tracking_log_current.md` **per record, non per
   intero**: 402 KB + 480 KB il 2026-09-11, che crescono a ogni commit. I record pertinenti si
   ottengono interi con
@@ -97,7 +96,7 @@ scientifico pertinente e caricarne il contesto. Le letture full-text, i receipt,
 - insight strutturati
 
 **Caricare**
-- `working_model_current.md` e `claim_registry_current.md` per intero
+- Per una domanda di ricerca iniziare dal grafo (§1.1). Aprire modello e claim registry per intero per un confronto globale o una modifica scientifica.
 - `paper_registry_current.md` e `literature_tracking_log_current.md` **per record** —
   `registry_records.py get`, come in § 1.1; ampliare con `--hops 2` o con `--theme` quando il
   confronto apre una domanda nuova, ed è un ampliamento esplicito, non un preload
@@ -139,8 +138,7 @@ scientifico pertinente e caricarne il contesto. Le letture full-text, i receipt,
 # 2. FILE DA USARE (PRATICA)
 
 ## Core scientifico (MINIMAL / STANDARD / FULL; per HARNESS vedere §1.0)
-- working_model_current.md — intero
-- claim_registry_current.md — intero
+- Modello e claim registry: ingresso dal grafo per orientamento e ricerca mirata; lettura integrale per verifica globale e FULL.
 - paper_registry_current.md — **per record** (`registry_records.py get`), intero solo in FULL
   > Quale strumento risponde a quale domanda: [`framework/scripts/README.md`](../scripts/README.md).
   > 🔴 I due registri grandi non si leggono mai con `grep`: un frammento perde il caveat due righe

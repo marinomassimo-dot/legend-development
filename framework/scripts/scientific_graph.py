@@ -1,0 +1,388 @@
+#!/usr/bin/env python3
+"""Navigate the LEGEND scientific graph. All public inputs come from a single committed Git tree."""
+from __future__ import annotations
+
+import argparse
+from collections import Counter, defaultdict, deque
+import csv
+from datetime import datetime, timezone
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import statistics
+import gzip
+import hashlib
+import io
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+import time
+
+import scientific_graph_sources as source
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+SCOPE = ("Committed WWOX registries, manifest locators, Pathograph, intervention cards, curated chains, "
+         "research questions, compound records and the tool catalogue. Unlinked evidence may exist. "
+         "A reference, a search hit and a network path do not establish a biological effect or an independent replication.")
+
+
+def atomic(path, payload):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as temp:
+        name = temp.name
+        try:
+            temp.write(payload)
+            temp.flush()
+            os.fsync(temp.fileno())
+        except BaseException:
+            os.unlink(name)
+            raise
+    try:
+        os.replace(name, path)
+    finally:
+        Path(name).unlink(missing_ok=True)
+
+
+def graph_at(root, rev):
+    sha, files = source.tree_blobs(root, rev)
+    signature = hashlib.sha256()
+    for name in ("scientific_graph.py", "scientific_graph_sources.py", "registry_records.py", "repurposing_compound_analyses.py"):
+        signature.update((HERE / name).read_bytes())
+    # Tool availability depends on the tracked filenames as well as the scientific blobs.
+    for path, oid in files.items():
+        if source.selected(path) or source.TOOL.fullmatch(path):
+            signature.update((path + "\0" + oid + "\n").encode())
+    cache = root / "files/scientific_graph_cache" / (signature.hexdigest() + ".json.gz")
+    try:
+        data = json.loads(gzip.decompress(cache.read_bytes()))
+    except (OSError, EOFError, ValueError):
+        data = source.build(root, sha, files)
+        try:
+            packed = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
+            atomic(cache, gzip.compress(packed, compresslevel=2, mtime=0))
+        except OSError:  # A read-only checkout remains navigable without the cache.
+            pass
+    data["commit"] = sha
+    return data
+
+
+def link_index(graph):
+    adjacent = defaultdict(list)
+    for a, b, kind, basis, note in graph["edges"]:
+        adjacent[a].append((b, "out", kind, basis, note))
+        adjacent[b].append((a, "in", kind, basis, note))
+    return adjacent
+
+
+def concise(node):
+    return {k: node[k] for k in ("id", "label", "kind", "status", "path", "line", "anchor")}
+
+
+def overview(g, limit=10):
+    counts = Counter(n["kind"] for n in g["nodes"].values())
+    axes = sorted((n for n in g["nodes"].values() if n["kind"] in ("research strand", "evidence chain")),
+                  key=lambda n: (n["kind"] != "evidence chain", n["label"]))
+    return {"scope": SCOPE, "counts": dict(sorted(counts.items())), "edges": len(g["edges"]),
+            "sources": g["coverage"], "unresolved_references": g["unresolved"],
+            "orientation_total": len(axes), "orientation": [concise(n) for n in axes[:limit]],
+            "next": "search WORDS, open ID, path FROM TO, impact ID, diff REV, map FILE, rankings"}
+
+
+def search(g, query, kind="", context="", status=""):
+    terms = query.casefold().split()
+    matches = []
+    for n in g["nodes"].values():
+        if kind and n["kind"].casefold() != kind.casefold():
+            continue
+        if status and status.casefold() not in n["status"].casefold():
+            continue
+        fields = source.compact(n["details"]).casefold()
+        if context and context.casefold() not in fields:
+            continue
+        title, ident = n["label"].casefold(), n["id"].casefold()
+        haystack = " ".join((title, ident, fields, n["status"].casefold(), n["kind"].casefold()))
+        if all(t in haystack for t in terms):
+            exact = query.casefold() in (title, ident)
+            rank = (not exact, -sum(t in title for t in terms), -sum(t in ident for t in terms), ident)
+            matches.append((rank, n))
+    return [n for _, n in sorted(matches, key=lambda pair: pair[0])]
+
+
+def walk(g, start, end, hops, limit, impact=False):
+    for ident in (start, end):
+        if ident and ident not in g["nodes"]:
+            raise ValueError("Unknown node: " + ident)
+    adjacent = link_index(g)
+    queue = deque([(start, [])])
+    visited = {start}
+    matches = []
+    while queue:
+        node, route = queue.popleft()
+        if impact and node != start and g["nodes"][node]["kind"] in (
+                "compound", "compound comparison", "research portfolio", "research need", "open question",
+                "intervention card", "evidence chain"):
+            matches.append({"node": concise(g["nodes"][node]), "route": route})
+        if not impact and node == end:
+            return {"route": route, "found": True}
+        if len(route) >= hops:
+            continue
+        for dest, direction, relation, basis, note in adjacent[node]:
+            if dest not in visited:
+                visited.add(dest)
+                step = dict(start=node, end=dest, direction=direction, relation=relation, basis=basis, note=note)
+                queue.append((dest, route + [step]))
+    if impact:
+        return {"within_hops": hops, "matched": len(matches), "items": matches[:limit]}
+    return {"found": False, "within_hops": hops, "scope": "declared links in this view only"}
+
+
+def diff(old, new, limit):
+    before, after = old["nodes"], new["nodes"]
+    added = sorted(after.keys() - before.keys())
+    removed = sorted(before.keys() - after.keys())
+    # Source line moves are navigational changes, not changes to the proposition.
+    def content(n):
+        return {k: v for k, v in n.items() if k != "line"}
+    changed = sorted(k for k in before.keys() & after.keys() if content(before[k]) != content(after[k]))
+    def edges(g):
+        return set(map(tuple, g["edges"]))
+    left, right = edges(old), edges(new)
+    groups = dict(added=added, removed=removed, revised=changed,
+                  added_edges=sorted(right-left), removed_edges=sorted(left-right))
+    return {"from": old["commit"], "to": new["commit"],
+            **{k: {"total": len(v), "items": v[:limit]} for k, v in groups.items()}}
+
+
+def ranking_table(root, directory):
+    directory = directory or (root / "files/coordination/adv-codex-loop/wooree_sab_ranking_dinamico_20261204")
+    snapshots = [(int(m[1]), p) for p in directory.glob("snapshot_*.tsv")
+                 if (m := re.fullmatch(r"snapshot_(\d+)\.tsv", p.name))]
+    if not snapshots:
+        raise ValueError("No local SCI_CODEX ranking snapshots available at " + str(directory))
+    iteration, path = max(snapshots)
+    raw = path.read_bytes()
+    table = list(csv.DictReader(io.StringIO(raw.decode()), delimiter="\t"))
+    if not table or not {"goal", "compound", "scenario", "score", "decision", "qualified"}.issubset(table[0]):
+        raise ValueError("Incomplete or unsupported SCI_CODEX ranking snapshot")
+    return iteration, path, hashlib.sha256(raw).hexdigest(), table
+
+
+def rankings(root, directory, goal, scenario, term, limit):
+    iteration, path, digest, table = ranking_table(root, directory)
+    rows = [r for r in table if (not goal or r["goal"] == goal) and r["scenario"] == scenario
+            and term.casefold() in r["compound"].casefold()]
+    return {"scope": "private working snapshot; research priorities", "iteration": iteration,
+            "source": str(path), "sha256": digest, "matched": len(rows),
+            "available_goals": sorted({r["goal"] for r in table}), "items": rows[:limit]}
+
+
+def working_layer(graph, root, directory):
+    iteration, path, digest, table = ranking_table(root, directory)
+    g = dict(graph, nodes=dict(graph["nodes"]), edges=list(graph["edges"]))
+    # Bind names only when an authoritative spelling matches. The others remain searchable.
+    aliases = defaultdict(set)
+    for n in g["nodes"].values():
+        if n["kind"] in ("compound", "compound comparison"):
+            cid = "compound:" + n["id"].split(":", 1)[1]
+            aliases[source.slug(n["label"])].add(cid)
+            aliases[source.slug(cid.split(":", 1)[1])].add(cid)
+    for index, r in enumerate(table, 2):
+        nid = "working:" + ":".join([r["scenario"], r["goal"], r["compound"]])
+        g["nodes"][nid] = dict(id=nid, kind="private working rank", label=r["compound"],
+            line=index, path=path.name, anchor="row " + str(index), status=r["goal"] + " · " + r["scenario"],
+            details={**r, "SCI_CODEX iteration": iteration, "snapshot digest": digest})
+        targets = aliases[source.slug(r["compound"])]
+        if len(targets) == 1:
+            g["edges"].append((nid, next(iter(targets)), "same registered name", path.name, "working priority"))
+    g["working"] = {"iteration": iteration, "source": path.name, "sha256": digest, "rank_rows": len(table)}
+    return g
+
+
+
+def map_bytes(g):
+    template = (HERE / "scientific_graph_view.html").read_text()
+    # Source prose remains data even for strings containing a closing script tag.
+    data = json.dumps(g, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    return template.replace("GRAPH_DATA_SLOT", data).encode()
+
+
+def serve(root, rev, port):
+    """Serve the public-scope view only. A change of revision is visible on refresh."""
+    class LocalView(BaseHTTPRequestHandler):
+        def do_GET(self):
+            if self.path not in ("/", "/revision"):
+                self.send_error(404)
+                return
+            try:
+                sha = subprocess.check_output(["git", "rev-parse", "--verify", "--end-of-options",
+                                               rev + "^{commit}"], cwd=root, text=True).strip()
+                if self.path == "/revision":
+                    payload, mime = sha.encode(), "text/plain"
+                elif self.headers.get("If-None-Match") == '"' + sha + '"':
+                    self.send_response(304)
+                    self.end_headers()
+                    return
+                else:
+                    payload, mime = map_bytes(graph_at(root, sha)), "text/html"
+                self.send_response(200)
+                self.send_header("Content-Type", mime + "; charset=utf-8")
+                self.send_header("Content-Length", str(len(payload)))
+                self.send_header("Cache-Control", "no-cache")
+                self.send_header("ETag", '"' + sha + '"')
+                self.end_headers()
+                self.wfile.write(payload)
+            except (OSError, ValueError, subprocess.CalledProcessError):
+                self.send_error(503, "Graph unavailable")
+    with ThreadingHTTPServer(("127.0.0.1", port), LocalView) as server:
+        print("Local view: http://127.0.0.1:" + str(server.server_port), flush=True)
+        server.serve_forever()
+
+
+def usage_file(root):
+    return root / "files/scientific_graph_cache/usage.jsonl"
+
+
+def record_usage(root, action, elapsed, size):
+    # No terms, names, ranking values or provider estimates enter the event stream.
+    event = dict(utc=datetime.now(timezone.utc).isoformat(), action=action,
+                 wall_seconds=round(elapsed, 4), output_bytes=size)
+    path = usage_file(root)
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("a", encoding="utf-8") as log:
+            log.write(json.dumps(event) + "\n")
+    except OSError:
+        pass
+
+
+def usage(root):
+    path = usage_file(root)
+    rows = []
+    if path.is_file():
+        for line in path.read_text().splitlines():
+            try:
+                rows.append(json.loads(line))
+            except ValueError:
+                continue
+    groups = defaultdict(list)
+    for row in rows:
+        groups[row["action"]].append(row)
+    return {"observations": len(rows), "actions": {k: {
+        "uses": len(rs), "median_wall_seconds": statistics.median(r["wall_seconds"] for r in rs),
+        "median_output_bytes": statistics.median(r["output_bytes"] for r in rs)}
+        for k, rs in sorted(groups.items())},
+        "provider_tokens": None, "scientific_comprehension": "requires independent outcome review"}
+
+
+
+def render_text(result):
+    lines = []
+    for name, value in result.items():
+        if isinstance(value, list):
+            lines.append(f"{name} ({len(value)})")
+            for v in value:
+                if isinstance(v, dict) and "id" in v:
+                    lines.append(f"  {v['id']} | {v['label']} | {v['kind']} | {v['path']}:{v['line']}")
+                else:
+                    lines.append("  " + source.compact(v))
+        elif name == "details" and isinstance(value, dict):
+            for field, item in value.items():
+                lines.append(field + " · " + source.compact(item))
+        else:
+            lines.append(name + " · " + source.compact(value))
+    return "\n".join(lines)
+
+
+def cli():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--root", type=Path, default=ROOT)
+    p.add_argument("--rev", default="HEAD", help="committed tree; defaults to current checkout")
+    p.add_argument("--json", action="store_true")
+    p.add_argument("--limit", type=int, default=10)
+    p.add_argument("--measure", action="store_true", help="report wall time and output bytes; provider tokens unknown")
+    sub = p.add_subparsers(dest="action")
+    sub.add_parser("overview")
+    sub.add_parser("usage")
+    sub.add_parser("serve").add_argument("--port", type=int, default=8765)
+    s = sub.add_parser("search")
+    s.add_argument("question")
+    s.add_argument("--kind", default="")
+    s.add_argument("--context", default="")
+    s.add_argument("--status", default="")
+    for action in ("open", "impact", "path"):
+        s = sub.add_parser(action)
+        s.add_argument("node")
+        if action == "path":
+            s.add_argument("to")
+        if action != "open":
+            s.add_argument("--hops", type=int, default=3)
+    sub.add_parser("diff").add_argument("previous")
+    m = sub.add_parser("map")
+    m.add_argument("output", type=Path)
+    m.add_argument("--since", help="compare with an earlier committed snapshot")
+    m.add_argument("--with-working-rankings", action="store_true")
+    m.add_argument("--ranking-directory", type=Path)
+    s = sub.add_parser("rankings")
+    s.add_argument("compound", default="", nargs="?")
+    s.add_argument("--directory", type=Path)
+    s.add_argument("--goal", default="")
+    s.add_argument("--scenario", default="base")
+    a = p.parse_args()
+    if a.limit < 1 or getattr(a, "hops", 1) < 0:
+        p.error("Limit must be positive and hops non-negative")
+    start = time.monotonic()
+    if a.action == "serve":
+        return serve(a.root, a.rev, a.port)
+    if a.action == "usage":
+        result = usage(a.root)
+    elif a.action == "rankings":
+        result = rankings(a.root, a.directory, a.goal, a.scenario, a.compound, a.limit)
+    else:
+        g = graph_at(a.root, a.rev)
+        if a.action in (None, "overview"):
+            result = overview(g, a.limit)
+        elif a.action == "search":
+            items = search(g, a.question, a.kind, a.context, a.status)
+            result = {"matched": len(items), "shown": min(len(items), a.limit),
+                      "items": [concise(n) for n in items[:a.limit]], "scope": SCOPE}
+        elif a.action == "open":
+            if a.node not in g["nodes"]:
+                raise ValueError("Unknown node: " + a.node)
+            n = g["nodes"][a.node]
+            adjacent = link_index(g)[a.node]
+            result = {**n, "total_links": len(adjacent), "links": adjacent[:a.limit]}
+        elif a.action in ("impact", "path"):
+            result = walk(g, a.node, getattr(a, "to", None), a.hops, a.limit, a.action == "impact")
+        elif a.action == "diff":
+            result = diff(graph_at(a.root, a.previous), g, a.limit)
+        else:
+            if a.output.suffix.lower() != ".html":
+                raise ValueError("Choose an HTML output file")
+            if a.since:
+                g["changes"] = diff(graph_at(a.root, a.since), g, len(g["nodes"]) + len(g["edges"]))
+            if a.with_working_rankings:
+                if not a.output.resolve().is_relative_to((a.root / "files").resolve()):
+                    raise ValueError("Save maps carrying private working scores under this checkout's files directory")
+                g = working_layer(g, a.root, a.ranking_directory)
+            if a.ranking_directory and not a.with_working_rankings:
+                raise ValueError("--ranking-directory requires --with-working-rankings")
+            atomic(a.output, map_bytes(g))
+            result = {"map": str(a.output.resolve()), "scope": "private working view" if a.with_working_rankings else "committed sources"}
+        result = {"commit": g["commit"], **result}
+    output = json.dumps(result, ensure_ascii=False, indent=2) if a.json else render_text(result)
+    print(output)
+    if a.action != "usage":
+        record_usage(a.root, a.action or "overview", time.monotonic()-start, len((output + "\n").encode()))
+    if a.measure:
+        print(json.dumps({"wall_seconds": round(time.monotonic()-start, 4),
+                          "output_bytes": len((output + "\n").encode()), "provider_tokens": None}), file=sys.stderr)
+
+
+if __name__ == "__main__":
+    try:
+        cli()
+    except (ValueError, OSError, KeyError, subprocess.CalledProcessError) as err:
+        sys.exit("Graph unavailable: " + str(err) + ". Open the original registry or use registry_records.py.")
