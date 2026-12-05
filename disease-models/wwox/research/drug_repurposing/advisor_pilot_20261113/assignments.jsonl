@@ -1035,3 +1035,6 @@
 {"assessment": "HOST", "id": "ADV-500", "key": "fingolimod-stiripentol-relutrigine-card-reviewed-integration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T00:56:52Z"}
 {"assessment": "HOST", "id": "ADV-501", "key": "final-blind-reading-perampanel-card-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T00:59:53Z"}
 {"assessment": "HOST", "id": "ADV-502", "key": "repair-round-seven-cards-after-third-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T01:10:10Z"}
+{"assessment": "HOST", "id": "ADV-503", "key": "perampanel-card-repair-after-final-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T01:15:45Z"}
+{"assessment": "HOST", "id": "ADV-504", "key": "repair-round-fenfluramine-pridopidine-diranersen-after-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T01:20:35Z"}
+{"assessment": "HOST", "id": "ADV-505", "key": "first-blind-reading-fingolimod-stiripentol-relutrigine-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T01:20:38Z"}

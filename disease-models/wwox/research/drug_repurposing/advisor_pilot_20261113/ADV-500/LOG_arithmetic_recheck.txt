@@ -1,0 +1,17 @@
+== Patnaik et al. (PMC7247704): printed group means, cortical neuron cultures, 7 days in vitro
+Mecp2 total intersections (Fig. 4G): vehicle deficit 14.89; fraction closed, treated mutant vs vehicle WT 85%; with the WT treatment change subtracted 76%; treated mutant / vehicle WT 94%
+Mecp2 total neurite length, um (Fig. 4I): vehicle deficit 176.10; fraction closed, treated mutant vs vehicle WT 78%; with the WT treatment change subtracted 71%; treated mutant / vehicle WT 92%
+Cdkl5 total intersections (Fig. 5G): vehicle deficit 8.33; fraction closed, treated mutant vs vehicle WT 41%; with the WT treatment change subtracted 45%; treated mutant / vehicle WT 89%
+Cdkl5 total neurite length, um (Fig. 5I): vehicle deficit 98.90; fraction closed, treated mutant vs vehicle WT 51%; with the WT treatment change subtracted 63%; treated mutant / vehicle WT 91%
+TrkB-Fc, healthy hippocampal neurons, pERK1/2-positive fraction (Fig. 3G): vehicle 1.000, parent 1.862, vehicle+TrkB-Fc 1.000, parent+TrkB-Fc 1.291
+  remaining increment with TrkB-Fc: 0.338
+== Kartalou et al. (PMC7734581): Fig. 3B fEPSP slope 45-60 min after tetanus, % of baseline
+APP/PS1 change with treatment 28.3 | WT change with treatment -16.6 | difference of differences 44.9 | treated APP/PS1 minus vehicle WT 2.5
+== Relutrigine arithmetic (hypothetical inputs; availability = 1/(1+exp((V-V1/2)/k)))
+shift 5.63 mV
+P14-15 (Mistry Table 4, F1.WT), common offset +0 mV: availability 0.9641 -> 0.9175, relative loss 4.8%
+P14-15 (Mistry Table 4, F1.WT), common offset -10 mV: availability 0.9922 -> 0.9815, relative loss 1.1%
+P21-24 (Mistry Table 4, F1.WT), common offset +0 mV: availability 0.8727 -> 0.7601, relative loss 12.9%
+P21-24 (Mistry Table 4, F1.WT), common offset -10 mV: availability 0.9642 -> 0.9258, relative loss 4.0%
+late-to-peak ratio at constant absolute late charge: peak x0.8 -> 1.25 fold; peak x0.9 -> 1.111 fold
+== Berecki et al. (PMC11706276) Table 1, WT vs F1651C: persistent fraction ratio 4.58 | inactivation midpoint shift 12.78 mV | recovery time constant ratio 0.56
