@@ -69,3 +69,6 @@ The section hash moves for the whole section: base `86a708df…` to new `88906df
 
 ## Cost (session_model_census.py --json, this window's own project folder, taken before landing)
 68 turns, all `claude-sonnet-5-5` (no mid-run change), effort high; peak context 110,074 tokens, first-turn context 32,035; cache read 5,348,841, cache creation 99,368, output 35,471 tokens. No delegate was used; no spend; no outside contact.
+
+## After merging development/main before landing
+A fresh build of the merged tree (this change plus other windows' landings up to the merge) gives 242 cards and section SHA-256 `9b52191f3ad6f026d2aea05584628252bdfa16ea2bc4cd0a96a9618f0091180d` (454,693 bytes). Against this window's own new build, 7 cards differ (including `diranersen`), which came with the merge and are not part of this change; `repurposing_view.py check` is current and the compound-analyses suite passes (4 tests) on the merged tree. The reference for the live comparison is a build of the exact landed commit, not either hash above.
