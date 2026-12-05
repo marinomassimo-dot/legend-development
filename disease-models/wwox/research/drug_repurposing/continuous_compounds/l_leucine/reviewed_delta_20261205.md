@@ -1,0 +1,5 @@
+# L-leucine: source-reviewed corrections of 2026-12-05
+
+Research use only. Not medical advice. No dose, regimen, concentration or exposure figure of any drug is written here. This note is dated; earlier text of the dossier is not edited. The register checkpoint line of this compound was reworded on 2026-12-05 after a cold reading of its public card (ADV-544) and a source re-check (ADV-546, `advisor_pilot_20261113/ADV-546/ADV-546_result.md`, which holds the old / new / locator table of every sentence).
+
+**Referents added, no number changed.** Fly: Aβ42 background raw-area ratio 0.528 (one-pool omission range 0.485 to 0.591), LacZ 1.094 (0.913 to 1.244), five replicate pools of ten fly heads per arm (`fly_reintegration_20261126.md`, Result table and its header line). Human: GSE126075 gene table, one library per condition after differentiation; centred LARS1 difference −0.03 or +0.01 against a median log2 difference of −1.34 over 6,859 background genes (`neural_cage_interpretation_20261126.md`). The card now says what the peak is, which gene was knocked down, the replicate unit and why the verb is cautious.

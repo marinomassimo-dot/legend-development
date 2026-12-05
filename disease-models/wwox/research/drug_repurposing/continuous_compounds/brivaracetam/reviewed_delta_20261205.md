@@ -1,0 +1,9 @@
+# Brivaracetam: source-reviewed corrections of 2026-12-05
+
+Research use only. Not medical advice. No dose, regimen, concentration or exposure figure of any drug is written here. This note is dated; earlier text of the dossier is not edited. The register checkpoint line of this compound was reworded on 2026-12-05 after a cold reading of its public card (ADV-544) and a source re-check (ADV-546, `advisor_pilot_20261113/ADV-546/ADV-546_result.md`, which holds the old / new / locator table of every sentence).
+
+**Attribution corrected.** The checkpoint line listed the rat astrocyte study among analyses that "did not identify" suppression. Its abstract (PMID 35562864, primary cultured rat astrocytes, artificial high-frequency burst schedules) reports that subchronic brivaracetam suppressed fast-ripple-induced glutamate release and plasma-membrane Cx43 and SV2A expression. The line now says that, and that this is not a measure of absolute excitatory input.
+
+**Scope stated.** No brivaracetam experiment exists in WWOX tissue: the WWOX recordings (neuronal Wwox-knockout mouse neocortex, PMID 34634460, abstract) do not mention the drug; the occupancy comparison is a calculation on adult healthy-volunteer imaging data (this dossier, exposure note); the direct firing study (PMID 25444522, abstract) used cultured rat cortical and adult mouse CA1 neurons; the simulation is PMID 33916190 (abstract: currents in a pituitary-derived cell line and a hippocampal cell line, then a simulated hippocampal neuron). "Independent" was dropped from the firing sentence (the firing study is by the sponsor's laboratory).
+
+**Label.** The bare "Brivaracetam parked." became "parked for pediatric WWOX trial priority", the dossier's own disposition (park for a discriminating measurement), so the card prints its Decision.
