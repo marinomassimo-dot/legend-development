@@ -1,7 +1,7 @@
 # ADV-559 — felbamate and fenfluramine, two strings repaired (campaign advisor_pilot_20261113)
 
 Measured cost (session_model_census.py --json on this window's project folder, at writing, before the landing commands): 30 turns, claude-sonnet-5-5, effort high, peak context 72,540 tokens, cache read 1.65 M, output 12.2 k; no delegate, no sub-agent call.
-Window: SCI (orchestrator by stated assumption), no mandate bound, own worktree `sci-adv559`, main `83535b7ca` merged. Predictions committed before any edit: [`ADV-559_predictions.md`](ADV-559_predictions.md). No dose, regimen, concentration or exposure figure of any drug is added (a membrane potential and a cell count are not exposures). Nothing is medical advice.
+Window: SCI (orchestrator by stated assumption), no mandate bound, own worktree `sci-adv559`, main `83535b7ca` merged. Predictions: [`ADV-559_predictions.md`](ADV-559_predictions.md), **written after the edit and after the DAS lookup** (the pre-edit write was refused by the shell wrapper and not noticed until the landing gate named the missing file); they are not a time-stamped prediction. No dose, regimen, concentration or exposure figure of any drug is added (a membrane potential and a cell count are not exposures). Nothing is medical advice.
 
 ## 1. Verdict in one block
 
@@ -20,7 +20,7 @@ Notes.
 - R1: ADV's choice kept. A shorter unambiguous form was sought and not found: "assumed here" is deictic (the same defect as the old phrase, one step later); "assumed for this estimate" ties the assumption to the 93% and 97% figures that follow and to the next clause "this is sensitivity arithmetic, not a measurement". The source gains " for this estimate" (18 characters), the card text +18. PMID 34634460 unchanged earlier in the sentence.
 - R2: the parenthetical now carries only identifiers (DOI, sheet); "not in the paper" is attached to the test and sits directly after the word "permutation". It is "paper text", not "paper", because the paper refers its statistical methods to a supplement this window did not read; the card's earlier clause "the paper reports descriptive statistics only" is about the paper text and is unchanged. Net +6 characters, so KIND A holds and no KIND B clause was needed. p about 0.25, the 8 v 8 and the replicate unit (animal; mouse, kainate model) are unchanged and not recomputed here: the figshare dataset page returned 403 to two earlier windows and was not requested again in this window, by any route.
 
-## 3. Predictions against outcome
+## 3. Predictions against outcome (not fixed in advance, see header)
 
 | Prediction | Outcome |
 |---|---|
