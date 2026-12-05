@@ -158,6 +158,36 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertIn("<dt>Decision</dt><dd>Parked for pediatric WWOX trial priority.</dd>", html)
         self.assertNotIn("IT45", html)
 
+    def test_the_decision_box_is_not_printed_when_the_first_sentence_under_it_already_says_it(self):
+        # ADV-540: ambroxol, caffeine citrate and stiripentol opened with "No pediatric WWOX trial priority is assigned now." right under a box that said "Parked for
+        # pediatric WWOX trial priority."; no card repeated the box word for word. A longer first sentence with words of its own (fenfluramine) keeps the box.
+        self.assertTrue(analyses.decision_is_repeated("Parked for pediatric WWOX trial priority.", "No pediatric WWOX trial priority is assigned now. Cells separate three readouts."))
+        self.assertTrue(analyses.decision_is_repeated("Parked for trial prioritization.", "No pediatric WWOX trial priority is assigned now."))
+        self.assertTrue(analyses.decision_is_repeated("Parked for an unselected trial.", "Parked for an unselected trial. A second sentence."))
+        self.assertFalse(analyses.decision_is_repeated(
+            "Parked for WWOX disease-modification trial priority.",
+            "Parked: not advanced as a priority for a WWOX disease-modification pediatric trial (this concerns disease modification, not seizure control); follow-up is not scheduled."))
+        self.assertFalse(analyses.decision_is_repeated("Parked for trial prioritization.", "No pediatric WWOX trial priority is assigned until a free exposure is measured."))
+        self.assertFalse(analyses.decision_is_repeated("Parked for trial prioritization.", "A result sentence."))
+        self.assertFalse(analyses.decision_is_repeated("Parked for trial prioritization.", ""))
+        lines = {
+            "restated": "**Restated compound parked for pediatric WWOX trial priority.** No pediatric WWOX trial priority is assigned now. A result sentence. [Read](restated/README.md)",
+            "plain": "**Plain compound parked for pediatric WWOX trial priority.** A result sentence. [Read](plain/README.md)",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            dr = Path(directory)
+            (dr / "continuous_compounds").mkdir()
+            (dr / "continuous_compounds/README.md").write_text("## Current checkpoint\n" + "\n".join(lines.values()) + "\n", encoding="utf-8")
+            for slug in lines:
+                (dr / "continuous_compounds" / slug).mkdir()
+                (dr / "continuous_compounds" / slug / "README.md").write_text("", encoding="utf-8")
+            cards = analyses.programme_cards(dr)
+            html = analyses.render(dr, set(), cards)
+        # The card keeps its decision in its data; only the printed box is skipped, and the sentence stays visible.
+        self.assertEqual(cards["restated"]["decision"], "Parked for pediatric WWOX trial priority.")
+        self.assertEqual(html.count("<dt>Decision</dt>"), 1)
+        self.assertIn("<dt>What the analysis found</dt><dd>No pediatric WWOX trial priority is assigned now.", html)
+
     def test_pending_card_shows_the_rows_own_fields_and_one_sentence_of_the_next_test_without_working_log_tags(self):
         # ADV-537: the pending card printed the whole next_test, including 745 words of working log with [IT45] to [SCI49] tags, and never described its compound.
         item = {"item_id": "V10", "names_public": [{"label": "carbenoxolone"}],

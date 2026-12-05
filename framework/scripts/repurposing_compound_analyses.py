@@ -56,6 +56,18 @@ def decision_phrase(label: str) -> str:
     return phrase[:1].upper() + phrase[1:] + "." if len(phrase.split()) > 1 else ""
 
 
+NO_PRIORITY_NOW = re.compile(r"^No\b[^.!?]{0,60}\bpriorit(?:y|ization)\b[^.!?]{0,30}\bassigned now\.?$", re.I)
+
+
+def decision_is_repeated(decision: str, found: str) -> bool:
+    """The Decision box is not printed when the first sentence of the block under it already says the same: the identical words, or the register's bare restatement
+    "No pediatric WWOX trial priority is assigned now." (ADV-540: 0 cards repeat the box word for word; ambroxol, caffeine citrate and stiripentol repeat it in that form).
+    A longer first sentence that adds words of its own (fenfluramine) keeps the box."""
+    first = SENTENCE_END.split(public_text(found), maxsplit=1)[0]
+    squash = lambda s: re.sub(r"[^a-z0-9]+", " ", s.casefold()).strip()
+    return bool(first) and (squash(first) == squash(decision) or bool(NO_PRIORITY_NOW.match(first)))
+
+
 def first_sentence(value: str) -> str:
     return SENTENCE_END.split(public_text(value), maxsplit=1)[0]
 
@@ -190,7 +202,10 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     next_step = card.get("next_step")
     if not next_step and reopen:
         next_step = re.split(r"(?<=[.!?])\s+(?=[A-Z])", reopen[0], maxsplit=1)[0]
-    fields = [("Decision", card.get("decision")),
+    decision = card.get("decision")
+    if decision and decision_is_repeated(decision, card.get("why") or rationale):
+        decision = ""
+    fields = [("Decision", decision),
               ("Why it matters" if card.get("why") else "What the analysis found", card.get("why") or rationale),
               ("What is still uncertain", card.get("limit")),
               ("What would move it forward", next_step or card["question"])]
