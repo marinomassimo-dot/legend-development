@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+import json
+from pathlib import Path
+import subprocess
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import scientific_graph as atlas
+import scientific_graph_sources as src
+
+
+class ScientistGraphTest(unittest.TestCase):
+    def test_immutable_revision_and_diffs(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                return subprocess.check_output(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid", *args], cwd=root)
+            git("init", "-q")
+            path = root / src.PORTFOLIO
+            path.parent.mkdir(parents=True)
+            header = "id\ttheme\topportunity\tdecision\tpriority\tstatus\n"
+            path.write_text(header + "RP-001\tglia\tfirst question\tcompare\tP1\topen\n")
+            git("add", ".")
+            git("commit", "-qm", "initial")
+            original = atlas.graph_at(root, "HEAD")
+            path.write_text(header + "RP-001\tglia\trevised question\tcompare\tP1\topen\n")
+            self.assertEqual(atlas.graph_at(root, "HEAD")["nodes"]["RP-001"]["label"], "first question")
+            git("add", str(path))
+            git("commit", "-qm", "revision")
+            updated = atlas.graph_at(root, "HEAD")
+            delta = atlas.diff(original, updated, 2)
+            self.assertEqual(delta["revised"]["items"], ["RP-001"])
+            self.assertEqual(atlas.graph_at(root, "HEAD^")["nodes"], original["nodes"])
+
+    def test_negative_and_context_travel_with_assertions(self):
+        g = src.Graph()
+        obj = {"input": {"candidate": {"name": "example"}, "evidence_against": ["competing explanation"],
+                         "drug_assertions": [{"id": "A1", "target_id": "network response", "direction": "DECREASE",
+                                             "context": {"species": "mouse", "developmental_stage": "juvenile"}}]},
+               "epistemic_status": "hypothesis"}
+        src.card(g, "x.card.json", json.dumps(obj))
+        g.finish()
+        self.assertEqual(g.nodes["card:x"]["details"]["evidence_against"], ["competing explanation"])
+        matches = atlas.search({"nodes": g.nodes}, "network", "drug assertions", "juvenile")
+        self.assertEqual([n["id"] for n in matches], ["card:x:A1"])
+        self.assertEqual(atlas.search({"nodes": g.nodes}, "network", context="adult"), [])
+        self.assertTrue(any(e[2] == "in context: species" for e in g.edges))
+
+    def test_locators_preserve_direction_of_qualification(self):
+        g = src.Graph()
+        path = src.RESEARCH + "deepdive_manifests/PMID12345678.json"
+        data = {"pmid": "12345678", "verbatim_locators": {"entries": [
+            {"proposition": "text conclusion", "snippet": "first", "anchor": "results"},
+            {"proposition": "panel qualifier", "snippet": "second", "anchor": "panel B",
+             "panel_text_relation": "panel_qualifies_text", "qualifies": "entries[0]"}]}}
+        src.manifest(g, path, json.dumps(data))
+        g.finish()
+        a, b = [g.aliases[path + "|entries[" + str(i) + "]"] for i in (0, 1)]
+        graph = {"nodes": g.nodes, "edges": g.edges}
+        route = atlas.walk(graph, a, b, 1, 2)["route"][0]
+        self.assertEqual((route["relation"], route["direction"], route["basis"]), ("qualifies", "in", path + "|entries[1]"))
+        self.assertFalse(atlas.walk(graph, a, b, 0, 2)["found"])
+
+    def test_evidence_identity_and_cross_reference_have_different_edges(self):
+        g = src.Graph()
+        data = {"kind": "claim_node", "id": "CLAIM 001", "evidential_papers": ["PAPER 001"],
+                "cross_reference_papers": ["PAPER 002"]}
+        src.pathograph(g, src.PATHOGRAPH, json.dumps(data))
+        for id_ in ("claim_registry_current:CLAIM 001", "paper_registry_current:PAPER 001",
+                    "paper_registry_current:PAPER 002"):
+            g.node(id_, "record", id_, "fixture")
+        g.finish()
+        self.assertEqual({e[1]: e[2] for e in g.edges}, {
+            "paper_registry_current:PAPER 001": "declared evidence",
+            "paper_registry_current:PAPER 002": "cross-reference only"})
+
+    def test_map_treats_markup_as_data(self):
+        g = {"nodes": {"a": {"label": "</script><script>untrusted()"}}, "edges": []}
+        output = atlas.map_bytes(g).decode()
+        self.assertNotIn("</script><script>untrusted()", output)
+        payload = output.split('type="application/json">', 1)[1].split("</script>", 1)[0]
+        self.assertEqual(json.loads(payload), g)
+
+    def test_local_scores_numeric_order_goal_and_scope(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for cycle in (9, 10):
+                (root / f"snapshot_{cycle}.tsv").write_text(
+                    "goal\tcompound\tscenario\tscore\tdecision\tqualified\n"
+                    f"crisi\tTest name\tbase\t{cycle}\tcheck\tno\n"
+                    "sviluppo\tTest name\tbase\t5\tcheck\tno\n")
+            subset = atlas.rankings(root, root, "crisi", "base", "Test", 1)
+            self.assertEqual((subset["iteration"], subset["items"][0]["score"]), (10, "10"))
+            node = {"kind": "compound", "id": "compound:test_name", "label": "Test name"}
+            public = {"nodes": {node["id"]:node}, "edges": []}
+            private = atlas.working_layer(public, root, root)
+            self.assertEqual(len(public["nodes"]), 1)
+            self.assertEqual(len(private["edges"]), 2)
+            self.assertTrue(all(e[1] == node["id"] for e in private["edges"]))
+
+    def test_rank_catalog_joins_across_languages_only_for_the_same_iteration(self):
+        with tempfile.TemporaryDirectory() as temp:
+            p = Path(temp)
+            graph = {"commit": "pinned", "nodes": {}}
+            source = src.DRUG + "continuous_compounds/acadesine/README.md"
+            snapshot = p / "snapshot_10.tsv"
+            header = "file\tcomposto iniziale associato\tstato indice\n"
+            text = header + source + "\tAcadesina\tassociato\n"
+            (p / "catalogo_9.tsv").write_text(text)
+            self.assertEqual(atlas.catalog_links(graph, p, snapshot, 10, {"Acadesina"}), ({}, {}))
+            (p / "catalogo_10.tsv").write_text(text + "../hidden.md\tAcadesina\tassociato\n")
+            with patch.object(src, "tree_blobs", return_value=("pinned", {source: "blob"})):
+                links, meta = atlas.catalog_links(graph, p, snapshot, 10, {"Acadesina"})
+            self.assertEqual(links["Acadesina"], {("source:" + source, "catalogo_10.tsv:row 2")})
+            self.assertEqual(meta["names_with_catalogued_sources"], 1)
+
+    def test_usage_is_aggregate_and_locally_reproducible(self):
+        with tempfile.TemporaryDirectory() as temp:
+            p = Path(temp)
+            atlas.record_usage(p, "open", 0.1, 500)
+            atlas.record_usage(p, "open", 0.3, 900)
+            self.assertEqual(atlas.usage(p)["actions"]["open"]["median_output_bytes"], 700)
+            self.assertIsNone(atlas.usage(p)["provider_tokens"])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
