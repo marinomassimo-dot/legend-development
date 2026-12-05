@@ -129,6 +129,35 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertNotIn("<dd>Exposure and formulation", html)
         self.assertNotIn("<dd>Paired comparison", html)
 
+    def test_a_deferred_card_shows_the_decision_its_register_lead_states(self):
+        # ADV-539: the bold lead ("X parked for pediatric WWOX trial priority") fed the group and the title only; the card showed the tag "Follow-up deferred" and lost
+        # what was decided and why, on about 70 live cards.
+        lines = {
+            "reasoned": "**Racemic baclofen parked for pediatric WWOX trial priority.** A result sentence. [Read](reasoned/README.md)",
+            "bare": "**Bare compound parked.** A result sentence. [Read](bare/README.md)",
+            "tagged": "**Tagged compound deferred for an unselected trial [IT45].** A result sentence. [Read](tagged/README.md)",
+            "kept": "**Kept compound parked for trial prioritization, retained as a mechanistic probe.** A result sentence. [Read](kept/README.md)",
+            "named": "**Deferiprone.** A result sentence. [Read](named/README.md)",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            dr = Path(directory)
+            (dr / "continuous_compounds").mkdir()
+            (dr / "continuous_compounds/README.md").write_text("## Current checkpoint\n" + "\n".join(lines.values()) + "\n", encoding="utf-8")
+            for slug in lines:
+                (dr / "continuous_compounds" / slug).mkdir()
+                (dr / "continuous_compounds" / slug / "README.md").write_text("", encoding="utf-8")
+            cards = analyses.programme_cards(dr)
+            html = analyses.render(dr, set(), cards)
+        self.assertEqual(cards["reasoned"]["decision"], "Parked for pediatric WWOX trial priority.")
+        self.assertEqual(cards["tagged"]["decision"], "Deferred for an unselected trial.")
+        self.assertEqual(cards["bare"]["decision"], "")
+        self.assertEqual(cards["named"]["decision"], "")
+        self.assertEqual(cards["kept"]["group"], "comparison")
+        self.assertEqual(cards["kept"]["decision"], "")
+        self.assertEqual(html.count("<dt>Decision</dt>"), 2)
+        self.assertIn("<dt>Decision</dt><dd>Parked for pediatric WWOX trial priority.</dd>", html)
+        self.assertNotIn("IT45", html)
+
     def test_pending_card_shows_the_rows_own_fields_and_one_sentence_of_the_next_test_without_working_log_tags(self):
         # ADV-537: the pending card printed the whole next_test, including 745 words of working log with [IT45] to [SCI49] tags, and never described its compound.
         item = {"item_id": "V10", "names_public": [{"label": "carbenoxolone"}],

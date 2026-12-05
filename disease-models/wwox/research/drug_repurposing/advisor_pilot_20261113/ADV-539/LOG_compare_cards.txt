@@ -1,0 +1,385 @@
+cards 242 242 changed 64
+
+== acetazolamide | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=43
+  OLD first block: [What the analysis found] Prolonged discharges remain a mechanistic lead. Pediatric genetic epilepsy series have limited typical treatment duration, and the WWOX phenotype and free central exposure have yet to be bridged.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=47
+  NEW first block: [Decision] Parked for trial prioritization.
+
+== ambroxol | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=36
+  OLD first block: [What the analysis found] No pediatric WWOX trial priority is assigned now. Wild-type and GBA1-variant cells separate synthetic-substrate activity, lysosomal protein maturation and autophagic turnover.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=42
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== baclofen | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=48
+  OLD first block: [What the analysis found] A racemic wrapping bath contained about 10 µM R-baclofen, 103 times the highest oral clinical CSF R-baclofen sample. Rat CA3 inhibitory input changes at much lower nominal exposures.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=54
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== betaine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=31
+  OLD first block: [What the analysis found] Two brain enzymology studies disagree about local methyl transfer. Old and new data distinguish downstream histone effects, respiratory reserve, and compound exposure.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=36
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== caffeine_citrate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=41
+  OLD first block: [What the analysis found] No pediatric WWOX trial priority is assigned now. Human cortical event amplitude and frequency dissociate during adenosine challenge. Mouse A1/A2A controls separate basal transmission from plasticity.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=47
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== calcium_alpha_ketoglutarate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=54
+  OLD first block: [What the analysis found] Mouse CSF supports qualitative tracer detection with an isotope discrepancy. The held neural records lack paired HIF hydroxylation and functional rescue at measured exposure. The independent tracer review confirmed the text/transition discrepancy in the source
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=60
+  NEW first block: [Decision] Parked for WWOX pediatric trial prioritization.
+
+== cannabidiol | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=37
+  OLD first block: [What the analysis found] At nominal 10 µM, CBD reduced the stimulated purine peak in epileptic rat slices. A separate genetic comparison implicated both ENT1 and ENT2 in efflux.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=43
+  NEW first block: [Decision] Parked for a WWOX adenosine-directed trial.
+
+== citicoline | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=44
+  OLD first block: [What the analysis found] Mouse evidence supports remyelination in defined non-WWOX settings. Precursor proliferation can also raise myelin markers. A fixed cohort of mature WWOX cells with simultaneous flux, new sheaths and conduction would reopen the question.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=49
+  NEW first block: [Decision] Parked for WWOX trial prioritization.
+
+== clobazam | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=44
+  OLD first block: [What the analysis found] At matched 20% α1 potentiation the predicted α2 shift was +1.12 to +1.37 points under equal partition, with sign reversals in sensitivity analyses. Clinical reports measure different tolerance denominators.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=50
+  NEW first block: [Decision] Parked for WWOX-selective pediatric trial prioritization.
+
+== d_bhb | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=44
+  OLD first block: [What the analysis found] The robust signal in human open data is stimulus-dependent evoked cortical gain on the native amplitude scale. WWOX-specific ketone delivery, oxidation and network stabilization remain unverified.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=49
+  NEW first block: [Decision] Parked for pediatric trial priority.
+
+== d_biotin | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=50
+  OLD first block: [What the analysis found] The stage-specific Acaca RNA contrast and synthetic fiber wrapping result leave cofactor occupancy and functional myelin unresolved. Pediatric drug cohorts suggest altered metabolism in selected exposures but do not establish persistent cerebral deficiency.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=56
+  NEW first block: [Decision] Parked for an unselected WWOX trial.
+
+== d_galactose | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=51
+  OLD first block: [What the analysis found] The source workbooks separate normalized organelle abundance and membrane tracer retention. A matched neural experiment would still need isomer-resolved donor, Golgi access and same-cargo maturation plus a functional readout.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=56
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== d_mannose | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=182
+  OLD first block: [What the analysis found] In human fibroblasts, 25 to 30% of N-glycan mannose came directly from added mannose, and 80% in fibroblasts deficient in phosphomannose isomerase (PMID 24407290; abstract only); these are fibroblast data, not WWOX or neural data. The tracer and developmental 
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=187
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== d_pantothenate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=62
+  OLD first block: [What the analysis found] A residual-PANK2 fibroblast response was observed at concentrations overlapping adult plasma. The neural experiment used a much higher addition in a selected patient model. Five adult baseline CSF measurements provide a reference for scale. WWOX-specific recov
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=68
+  NEW first block: [Decision] Parked for an unselected WWOX trial.
+
+== d_ribose | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=50
+  OLD first block: [What the analysis found] Direct brain entry under experimental conditions and high-concentration preconditioning have support. Independent review confirmed the human conversion to circulating glucose and found no measurement of intact oral ribose in a neural compartment.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=55
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== decanoic_acid | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=29
+  OLD first block: [What the analysis found] Pediatric nonesterified plasma C10 cannot establish free brain exposure. Astrocyte respiration separates ATP production from proton leak.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=34
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== docosahexaenoic_acid | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found'] words=15
+  OLD first block: [What the analysis found] The oral carrier replication, opposing channel effects, native inhibitory circuit and pediatric formulation limit transfer.
+  NEW boxes: ['Decision', 'What the analysis found'] words=22
+  NEW first block: [Decision] Parked for unselected pediatric WWOX trial priority.
+
+== fenfluramine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=516
+  OLD first block: [What the analysis found] Parked: not advanced as a priority for a WWOX disease-modification pediatric trial (this concerns disease modification, not seizure control); follow-up is not scheduled. The pediatric plasma comparison, the adult human brain spectroscopy and two sigma assays w
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=522
+  NEW first block: [Decision] Parked for WWOX disease-modification trial priority.
+
+== folinic_acid | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=54
+  OLD first block: [What the analysis found] One direct WOREE report explicitly includes folate in a normal metabolic work-up. Analyte-specific CSF and paired plasma values were unavailable. Correction of the CSF marker in a mitochondrial comparator did not ensure functional recovery.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=59
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== gabapentin | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=39
+  OLD first block: [What the analysis found] WWOX cortical miniature currents, a rat injury model and a sensory–spinal TSP4 comparison do not establish selective reduction of excess new recurrent contacts with interneuron recruitment preserved.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=43
+  NEW first block: [Decision] Parked for trial prioritization.
+
+== hydroxocobalamin | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=202
+  OLD first block: [What the analysis found] MTR, MTRR, MMAA and MUT/MMUT RNA are lower in all three untreated WWOX datasets (mouse cortex, mouse hippocampus, human organoids); the human-organoid MTR and MTRR differences are small. Only MMAA also decreases, by about 46% in each class, within both excitat
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=207
+  NEW first block: [Decision] Parked for an unselected trial.
+
+== idebenone | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=51
+  OLD first block: [What the analysis found] Oral mouse CSF contained 5–15 nM parent. The 10 µM acute neuronal comparison and the delayed 10 nM ATP response in an identity-contested cell line address different mechanisms. QS10 reduction alone did not predict ATP rescue.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=57
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== inosine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=44
+  OLD first block: [What the analysis found] Transport blockade separated the response to exogenous inosine from endogenous mobilization. Human evidence leaves the neural exposure and net adenylate response unresolved.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=49
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== l_citrulline | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=23
+  OLD first block: [What the analysis found] Systemic synthesis rises in pediatric MELAS. WWOX RNA gives discordant compartment effects.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=30
+  NEW first block: [Decision] Parked for an unselected pediatric WWOX trial.
+
+== l_ergothioneine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=35
+  OLD first block: [What the analysis found] Total plasma and baseline-subtracted whole blood have different time courses. The strongest in vivo TrkB comparator is dietary repletion.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=41
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== l_glutamine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=37
+  OLD first block: [What the analysis found] The fly feature lacks a specific assignment. A reported plasma value falls within range, and preferential inhibitory recovery is unmeasured.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=42
+  NEW first block: [Decision] Parked for pediatric trial priority.
+
+== l_leucine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=53
+  OLD first block: [What the analysis found] The standard-assigned fly peak is 0.53 of control after knockdown in the Aβ42 background and has no stable decrease in LacZ. Differentiated human CAGE does not isolate a LARS1-specific transcript effect from a library-wide shift.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=60
+  NEW first block: [Decision] Parked for an unselected pediatric WWOX trial.
+
+== l_lysine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=47
+  OLD first block: [What the analysis found] The fly depletion survives pool exclusions. The long enzyme isoform shows opposing regional and deletion-model directions, and a mammalian substrate-limited translation defect has yet to be demonstrated.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=52
+  NEW first block: [Decision] Parked for pediatric trial priority.
+
+== l_serine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=41
+  OLD first block: [What the analysis found] The mouse astroglial PHGDH signal survives depth matching. Atypical sphingoid bases paired with functional rescue could reopen a substrate-competition mechanism in WWOX.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=47
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== lacosamide | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=278
+  OLD first block: [What the analysis found] In neocortex of neuron-specific Wwox-knockout mice (Breton et al. 2021, PMID 34634460) pyramidal cells were more depolarized than wild type but interneurons were not significantly different, which motivates measuring cell types separately at native and at matc
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=283
+  NEW first block: [Decision] Parked for WWOX trial prioritization.
+
+== lamotrigine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=44
+  OLD first block: [What the analysis found] At 3 µM the juvenile cortical field response falls with the number of detectable sites. Direct evidence on recruited inhibition is at 25 µM in adult hippocampus.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=50
+  NEW first block: [Decision] Parked for WWOX pediatric trial prioritization.
+
+== levacetylleucine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=44
+  OLD first block: [What the analysis found] Mouse brain entries were blank at the parent plasma peak. Human neurite preservation used nominal baths 21–104 times the mean human plasma peak. SLC16A7 remains a native fuel-transfer signal.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=121
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== levetiracetam | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=55
+  OLD first block: [What the analysis found] A positive short pediatric trial supports focal-seizure efficacy. WWOX clinical attribution, local zinc engagement and developmental benefit remain unresolved. Human cortical exposure crossed the culture reference in two of three surgical cases although all ex
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=72
+  NEW first block: [Decision] Parked for an unselected WWOX trial.
+
+== levocarnitine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=56
+  OLD first block: [What the analysis found] A randomized pediatric valproate study supports a short-term difference in ammonia. CNS substrate-specific functional rescue in WWOX remains unmeasured. Three reported WWOX profiles and a CNS-specific control constrain how peripheral measures can be interprete
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=60
+  NEW first block: [Decision] Parked for trial prioritization.
+
+== magnesium_chloride | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=63
+  OLD first block: [What the analysis found] Adult ventricular exposure gives at most 2.66 percentage points additional loss of Mg-free NMDA current across twelve fits. WWOX serum panels omit magnesium, and the two evoked cortical peaks follow one stimulus. A measured deficiency or a selective circuit re
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=168
+  NEW first block: [Decision] Parked for unselected pediatric trial priority.
+
+== myo_inositol | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=56
+  OLD first block: [What the analysis found] The substrate-only channel effect, brief high-concentration hippocampal infusion effect and CSF changes in a PLCB1 case cannot establish WWOX rescue. The developmental safety signal matters. Independent re-extraction confirmed both control discrepancies and th
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=61
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== nicotinamide_riboside | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=229
+  OLD first block: [What the analysis found] NMNAT2 RNA decreases in three WWOX bulk profiles (mouse cortex, mouse hippocampus, human organoids). Mouse brain tracer data favor nicotinamide recycling (PMID 29685734). In a spectroscopy study of healthy adults given oral NR (PMID 41858901), whole-blood NAD 
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=235
+  NEW first block: [Decision] Parked for an unselected WWOX trial.
+
+== oxcarbazepine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What would move it forward'] words=14
+  OLD first block: [What would move it forward] Does the human CSF mixture preserve inhibitory recruitment at matched suppression of recurrent firing?
+  NEW boxes: ['Decision', 'What would move it forward'] words=19
+  NEW first block: [Decision] Parked for an unselected trial.
+
+== palmitoylethanolamide | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=60
+  OLD first block: [What the analysis found] Cultured glia show a PPAR-alpha-dependent CB2 response at nominal 100 nM. An early neurobehavioral signal after asphyxia is endpoint dependent, and acute high-dose adult exposure reduces movement. Reopen on measured intact WWOX glial exposure, receptor depende
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=121
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== potassium_bromide | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=44
+  OLD first block: [What the analysis found] Spontaneous discharges disappeared during juvenile slice exposure although 8/10 slices retained an abnormal evoked response. The WWOX cortical delayed response and hippocampal preservation control define a specific reopening comparison.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=49
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== pyridoxine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=32
+  OLD first block: [What the analysis found] The GAD65 comparator confirms a large demand-dependent difference; pediatric B6 forms disagree and no WWOX-specific response has been established.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=37
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== r_lipoic_acid | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=43
+  OLD first block: [What the analysis found] Young-adult pure-R pharmacokinetics and an independent chiral crossover support a short exposure. Whether a pulse restores endogenous cofactor and neural function in WWOX remains open.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=48
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== riboflavin | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=41
+  OLD first block: [What the analysis found] The RNA signal failed independent adult transfer; compound-specific neural rescue was limited even in the positive-control disorder. Direct WWOX cofactor formation and neural recovery remain open.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=46
+  NEW first block: [Decision] Parked for WWOX trial prioritization.
+
+== rufinamide | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=269
+  OLD first block: [What the analysis found] In Dup15q (15q duplication) iPSC-derived neurons (Elamin et al. 2023, PMID 37329181; one cell line against its gene-corrected isogenic line) spike amplitude and firing were higher before rufinamide, which lowered both; in neuronal Wwox-knockout mouse neocortex
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=274
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== sodium_benzoate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=48
+  OLD first block: [What the analysis found] Mouse cerebellar DAO engagement overlaps the upper adult plasma range in units of total plasma parent. The historical pediatric result was from enteral combination exposure, and free developing forebrain exposure remains unresolved.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=54
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== sodium_pyruvate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=32
+  OLD first block: [What the analysis found] Available pediatric CSF values precede treatment. The organoid medium already supplies pyruvate under the documented Gibco scenario.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=38
+  NEW first block: [Decision] Parked for an unselected WWOX trial.
+
+== sodium_selenite | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=43
+  OLD first block: [What the analysis found] The medium already supplies selenium, the neuronal rescue assay used an aggregate GPX activity readout at higher exposure than the protection EC50s, and an incorporation disorder separates blood selenium from functional recovery.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=48
+  NEW first block: [Decision] Parked for an unselected trial.
+
+== squalene | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What would move it forward'] words=10
+  OLD first block: [What would move it forward] Does added substrate support first ensheathment at matched intracellular exposure?
+  NEW boxes: ['Decision', 'What would move it forward'] words=16
+  NEW first block: [Decision] Parked for pediatric developmental trial prioritization.
+
+== stiripentol | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=84
+  OLD first block: [What the analysis found] No pediatric WWOX trial priority is assigned now. A monotherapy rise in the heat-seizure threshold is plausible, not established, in young Scn1a mutant mice (six mice per age group, reconstructed from rounded published numbers, no age-matched vehicle); an inde
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=89
+  NEW first block: [Decision] Parked for pediatric trial priority.
+
+== sulforaphane | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=50
+  OLD first block: [What the analysis found] A transferable astrocyte survival effect remains plausible. Adult central exposure was mostly below quantification. The developing human network did not show a significant firing response, and the WWOX sulfur genes did not appear in the sulforaphane add-on lis
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=54
+  NEW first block: [Decision] Parked for trial prioritization.
+
+== taurine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What would move it forward'] words=19
+  OLD first block: [What would move it forward] At the same osmolarity, can receptor-dependent currents be separated from a volume or chloride effect in immature WWOX neurons?
+  NEW boxes: ['What the analysis found', 'What would move it forward'] words=72
+  NEW first block: [What the analysis found] In cell-attached recordings of P2-P4 mouse cortex (Sava et al.), taurine at a culture-bath level increased firing in 20 of 35 pyramidal neurons and 17 of 30 GABAergic interneurons, so in this immature tissue the net action seen is excitation, not inhibition; W
+
+== thiamine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=51
+  OLD first block: [What the analysis found] Juvenile hippocampal nuclei support lower mitochondrial carrier RNA within broad cell classes, but neither the mitochondrial cofactor nor a selective WWOX flux rescue has been measured. Positive-control disorders and rat brain demonstrate why whole-cell vitami
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=55
+  NEW first block: [Decision] Parked for trial prioritization.
+
+== tiagabine | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=307
+  OLD first block: [What the analysis found] In eight healthy adults (Werhahn et al. 1999, PMID 10332104) tiagabine weakened paired-pulse inhibition at 3 ms but strengthened it at 160 ms; in rat CA1 slices (Jackson et al. 1999, PMID 10085346) it enhanced suppression of the population spike after a 100 Hz
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=313
+  NEW first block: [Decision] Parked for an unselected WWOX trial.
+
+== tocopheryl_acetate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=42
+  OLD first block: [What the analysis found] Small epilepsy trials differ by age, formulation and endpoint. The adult study reports discrepant lipid-marker analyses, and the transport-deficient mouse separates spinal inflammatory RNA from detectable lipid injury.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=48
+  NEW first block: [Decision] Parked for an unselected WWOX trial.
+
+== topiramate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=105
+  OLD first block: [What the analysis found] Hippocampal Grik1 was enriched in inhibitory nuclei and lower in WWOX knockout. The randomized infant trial found no significant effect on its focal-seizure endpoint and measured a fall in serum CO₂. Rat GluK1 stimulation increases spontaneous inhibitory frequ
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=110
+  NEW first block: [Decision] Parked for an unselected trial.
+
+== trehalose | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=53
+  OLD first block: [What the analysis found] Oral macaque CSF mean is about 1.6 µM, while the lowest identified neural preconditioning bath is 100 µM. Reporter responses depend on tissue, route and assay, and chronic wild-type oral exposure reduced male dentate firing.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=59
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== triacetin | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=40
+  OLD first block: [What the analysis found] Chronic treatment improved rat motor function and relative galactocerebroside signal. Absolute drug-derived myelin synthesis and functional ensheathment in WWOX remain open.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=46
+  NEW first block: [Decision] Parked for WWOX pediatric trial prioritization.
+
+== triheptanoin | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=39
+  OLD first block: [What the analysis found] The tissue, even-chain comparator and ketogenic background determine what a biochemical change means. The controlled Glut1DS study did not establish seizure efficacy.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=43
+  NEW first block: [Decision] Parked for trial prioritization.
+
+== tudca | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=49
+  OLD first block: [What the analysis found] Intact parent is measurable in perfused adult mouse brain under altered endogenous bile-acid metabolism. Oral pediatric neural exposure and WWOX functional response are unresolved.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=55
+  NEW first block: [Decision] Parked for pediatric WWOX trial priority.
+
+== ubiquinol | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=40
+  OLD first block: [What the analysis found] The pediatric crossover establishes use of the reduced formulation and systemic exposure, with imprecise functional outcomes. In the GEMIN5 comparator, restoring the cellular quinone pool did not consistently restore respiration.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=45
+  NEW first block: [Decision] Parked for WWOX trial priority.
+
+== uridine_triacetate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=32
+  OLD first block: [What the analysis found] Raising two cellular deoxynucleotide pools failed to restore mtDNA in the RRM2B comparator. The human brain spectroscopy study measured membrane precursors.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=38
+  NEW first block: [Decision] Parked for an unselected WWOX trial.
+
+== valproate | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What would move it forward'] words=19
+  OLD first block: [What would move it forward] At matched activity suppression and free exposure, do sheath formation and axonal conduction recover or diverge by lineage stage?
+  NEW boxes: ['Decision', 'What would move it forward'] words=24
+  NEW first block: [Decision] Parked for developmental trial prioritization.
+
+== vigabatrin | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=33
+  OLD first block: [What the analysis found] Direct Wwox muscle data make mitochondrial mass and tissue composition essential denominators. Cortical GABA abundance alone cannot resolve carbon turnover.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=37
+  NEW first block: [Decision] Parked for disease modification.
+
+== zonisamide | tag/title/strand/role identical: True  | links added: [] dropped: []
+  OLD boxes: ['What the analysis found', 'What would move it forward'] words=44
+  OLD first block: [What the analysis found] Published brackets in Fig. 5A and S2B leave the drug-specific xCT increment unresolved. Neurite and metabolic responses also occur in neuron-focused preparations. An ADV review of Fig. 5C remains open.
+  NEW boxes: ['Decision', 'What the analysis found', 'What would move it forward'] words=50
+  NEW first block: [Decision] Parked for unselected pediatric disease modification.

@@ -44,6 +44,18 @@ def public_text(value: str) -> str:
     return re.sub(r"\s+([.;,:])", r"\1", text(plain)).strip()
 
 
+DECISION_VERB = re.compile(r"\s+((?:parked|deferred)\b.*)$", re.I | re.S)
+
+
+def decision_phrase(label: str) -> str:
+    """The decision a checkpoint line states in its bold lead, in the register's own words ("Racemic baclofen parked for pediatric WWOX trial priority." gives
+    "Parked for pediatric WWOX trial priority."). The lead was used for the tag and the title only, so a card showed "Follow-up deferred" and lost what was decided and why
+    (ADV-539). A bare verb ("X parked.") adds nothing to the tag and gives no phrase."""
+    found = DECISION_VERB.search(public_text(label.split(": ", 1)[-1]))
+    phrase = found.group(1).rstrip(". ") if found else ""
+    return phrase[:1].upper() + phrase[1:] + "." if len(phrase.split()) > 1 else ""
+
+
 def first_sentence(value: str) -> str:
     return SENTENCE_END.split(public_text(value), maxsplit=1)[0]
 
@@ -132,7 +144,8 @@ def programme_cards(dr: Path):
         dossier = f"continuous_compounds/{slug}/README.md"
         if (dr / dossier).is_file():
             links = {dossier: "Full dossier", **links}
-        cards[slug] = dict(name=name[0].upper() + name[1:], strand=strand, question=question, result=text(lead), group=group, links=links)
+        cards[slug] = dict(name=name[0].upper() + name[1:], strand=strand, question=question, result=text(lead), group=group, links=links,
+                           decision=decision_phrase(label) if group == "deferred" else "")
 
     # A newly published README can appear before the next checkpoint update.
     for path in sorted((dr / "continuous_compounds").glob("*/README.md")):
@@ -177,7 +190,8 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     next_step = card.get("next_step")
     if not next_step and reopen:
         next_step = re.split(r"(?<=[.!?])\s+(?=[A-Z])", reopen[0], maxsplit=1)[0]
-    fields = [("Why it matters" if card.get("why") else "What the analysis found", card.get("why") or rationale),
+    fields = [("Decision", card.get("decision")),
+              ("Why it matters" if card.get("why") else "What the analysis found", card.get("why") or rationale),
               ("What is still uncertain", card.get("limit")),
               ("What would move it forward", next_step or card["question"])]
     facts = "".join(f'<div><dt>{heading}</dt><dd>{escape(value)}</dd></div>' for heading, value in fields if value)
