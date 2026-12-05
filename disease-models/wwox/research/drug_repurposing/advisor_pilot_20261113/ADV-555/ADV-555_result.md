@@ -1,12 +1,12 @@
 # ADV-555 — three undefined referents repaired on the carisbamate, felbamate and fenfluramine cards (campaign advisor_pilot_20261113)
 
 Measured cost (session_model_census.py --json on this window project folder, at writing): 31 turns, claude-sonnet-5-5, effort high, peak context 93,357 tokens, cache read 1.94 M, output 14.7 k; one fetch sub-call (web-fetch, 6.5 k tokens, one DOI redirect and one 403) and no legend-delegate.
-Window: SCI (orchestrator by stated assumption), no mandate bound, own worktree `sci-adv555`, base main `7320a2989` (fetch of development/main: already up to date; `fd534ad01` is an ancestor). Predictions: `ADV-555_predictions.md` (committed before any edit, build or lookup).
+Window: SCI (orchestrator by stated assumption), no mandate bound, own worktree `sci-adv555`, base main `7320a2989`, merged with `877aeea74` (ADV-554) before the final build; `fd534ad01` is an ancestor. Predictions: `ADV-555_predictions.md` (committed before any edit, build or lookup).
 No dose, regimen, concentration or exposure figure of any drug is added: three phrases are replaced by wording and one public dataset identifier.
 
 ## 1. Verdict in one block
 
-All three phrases are repaired by KIND A, each as one string in `continuous_compounds/README.md` (3 insertions, 3 deletions). Rebuilt Pages section: 242 cards, **only carisbamate, felbamate and fenfluramine differ** (`section_check.py`), base hash `f2b7aac8f3be055faa116b049f3ac4b086c27285d06ed6019b732f2935f750c4` (= ADV-553's new hash, reproduced from main `7320a2989` in this window), **new section hash `0093466cf5fa5bbed33bc2d08ad03c83118c12e063e0e70c9ae49e32c98bd2b2`** (484,994 bytes, +131 against 484,863); 0 unreviewed dosing hits on base and new; HTML skeleton, link targets (3, 3, 4) and Decision block text identical on the three cards. **Deviation to read first:** the fenfluramine identifier (the figshare DOI) was resolved only as far as a redirect; the dataset page returned 403 (section 4). ADV-554 had not landed on development/main when I worked (main tip `7320a2989`), so no merge conflict arose and the hash above is on that base; if ADV-554 lands first, the new hash must be rebuilt (the three edits touch none of the lamotrigine or generator lines, but the section hash will move with ADV-554's own edits).
+All three phrases are repaired by KIND A, each as one string in `continuous_compounds/README.md` (3 insertions, 3 deletions). Rebuilt Pages section after merging main `877aeea74` (ADV-554 landed while I worked; clean merge, no conflict): 242 cards, **only carisbamate, felbamate and fenfluramine differ** (`section_check.py`), base hash (main `877aeea74`, built in this window) `58979064dc849893d870a798cde155784d4d7861c5a0ab417aa4ad78ffd35f48` (485,273 bytes), **new section hash `59f1433bfaca714f183347990d8cc1b7e7058d277cffab87200f917faaefa361`** (485,404 bytes, +131); 0 unreviewed dosing hits on base and new; HTML skeleton, link targets (3, 3, 4) and Decision block text identical on the three cards. (Before the merge, on main `7320a2989`: base `f2b7aac8...50c4`, new `0093466c...d2b2`; superseded.) **Deviation to read first:** the fenfluramine identifier (the figshare DOI) was resolved only as far as a redirect; the dataset page returned 403 (section 4).
 
 ## 2. Predictions against outcome
 
@@ -15,7 +15,7 @@ All three phrases are repaired by KIND A, each as one string in `continuous_comp
 | 1. Item 1 as ADV states, +26 characters, row 116 unchanged (0.9) | Held. Source string +26; the rendered card prints the sentence twice (the "What would move it forward" line and the paragraph), so `card_compare` reads +52 on the card. Row 116 untouched. |
 | 2. Curve not tied to an identifier; KIND A "assumed"; 93%/97% reproduce (0.75) | Held. No held source states midpoint -55 mV / slope 7 mV (the felbamate dated note says the round's shifted-availability rows depend on an unreachable figure); a Boltzmann curve with those two numbers gives 0.935 and 0.970 at -73.62 and -79.25 mV (own recompute, printed values are "about 93%" and "about 97%": consistent). |
 | 3. Figshare DOI only in ADV-499_result.md; KIND A possible if it resolves (0.65) | Held in part: the DOI appears in no card source and in one held result; it resolves (HTTP 302) to a figshare article slug carrying the paper's exact title, but the page itself is a 403; KIND A done with that limit stated (section 4). |
-| 4. 3 cards, 0 dosing hits, links unchanged; merge conflict with ADV-554 (0.8 / 0.3) | Held: 3 cards, 0 hits, links unchanged. No conflict: ADV-554 has not landed. |
+| 4. 3 cards, 0 dosing hits, links unchanged; merge conflict with ADV-554 (0.8 / 0.3) | Held: 3 cards, 0 hits, links unchanged. No conflict: ADV-554 landed during the window, merge clean. |
 
 Explanations: E1 (leftover referent from the 2026-12-05 pass) held for items 1 and 2; E2 (hidden content) held for item 3, the workbook identity existed only in ADV-499_result.md. Counterexamples sought: a held source for the curve (none found by grep of the felbamate folder for "-55" and "midpoint"; the only hit is the paper's resting-potential row); a DOI that resolves to another paper (not seen: the slug names this paper).
 
@@ -42,8 +42,8 @@ Identifiers resolved: Stocker et al. PMID 43106051, DOI 10.1002/epi4.70387, PMC1
 
 | Check | Result |
 |---|---|
-| Base build from main `7320a2989` in a detached temporary worktree (`repurposing_shareable_package.py --pages-out`) | section hash `f2b7aac8...50c4`, 242 cards, 484,863 bytes |
-| New build | 242 cards, hash `0093466c...d2b2`, 484,994 bytes |
+| Base build from main `877aeea74` in a detached temporary worktree (`repurposing_shareable_package.py --pages-out`) | section hash `58979064...5f48`, 242 cards, 485,273 bytes |
+| New build | 242 cards, hash `59f1433b...a361`, 485,404 bytes |
 | `ADV-464/section_check.py` base v new | added [], removed []; changed = carisbamate, felbamate, fenfluramine (`LOG_section_check_base_vs_new.txt`) |
 | `card_compare.py` (copy of ADV-553's, three cards) | skeleton, link targets (3, 3, 4) and Decision text identical; one sentence-level difference per card (`LOG_card_compare.txt`) |
 | `ADV-476/dose_scan.py` with the reviewed list, base and new | TOTAL unreviewed dosing hits 0, reviewed non-dosing hits 5, 42 files, both (`LOG_dose_scan_new.txt`). A first run without the reviewed list printed 5 hits: those are the same 5 reviewed non-dosing contexts, in files other than the three cards |
@@ -60,10 +60,10 @@ Identifiers resolved: Stocker et al. PMID 43106051, DOI 10.1002/epi4.70387, PMC1
 
 ## 7. Validation rule (ADV-555)
 
-- **Decision changed.** The wording of the three cards and the expected section hash: new hash `0093466c...d2b2` on base `7320a2989`.
+- **Decision changed.** The wording of the three cards and the expected section hash: new hash `59f1433b...a361` on base `877aeea74`.
 - **Minimum useful result.** Old / new / kind / characters per card, the base and new hashes, the 3-card-only change, 0 dosing hits: delivered.
 - **GO action.** ADV reads section 3 as a diff; if it holds, deploy the landed commit. Separate decision: keep the figshare DOI (KIND A, as landed) or reduce item 3 to KIND B because the dataset page was a 403.
-- **NO-GO consequence.** The three edits are independent; a faulty one is reverted alone. After ADV-554 lands, rebuild and report the section hash again.
+- **NO-GO consequence.** The three edits are independent; a faulty one is reverted alone. The hash is on a base that already contains ADV-554; any later landing moves it.
 - **Inconclusive use.** If the DOI is judged unproven, the card still reads correctly with "recomputed from the authors' deposited workbook" and no number moves.
 
 ## 8. Limits
