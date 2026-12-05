@@ -7,6 +7,7 @@ are never inputs to the website builder.
 
 import argparse
 import csv
+import hashlib
 import io
 import json
 import re
@@ -109,8 +110,11 @@ def export(root, output):
                 if BIB_ID.fullmatch(key)
             ]
             note = ""
-            if group == "SCI_CODEX":
-                document = (root / path).read_text()
+            version = ""
+            if group == "SCI_CODEX" or (group == "ADV" and "Nota_critica" in path):
+                body = (root / path).read_bytes()
+                version = hashlib.sha256(body).hexdigest()
+                document = body.decode()
                 paragraphs = [
                     p.strip() for p in re.split(r"\n\s*\n", document) if p.strip()
                 ]
@@ -122,7 +126,10 @@ def export(root, output):
                         "**", ""
                     )
                     note = note[:1300].strip()
-            records.append([group, label, mode, refs, note])
+            records.append([group, label, mode, refs, note, version])
+        from shared_annotations import exportable
+
+        annotations = exportable(root, db)
     output.mkdir(parents=True, exist_ok=True)
     for name, raw in ((ranking.name, scores), (catalogue.name, associations)):
         atomic(output / name, raw)
@@ -131,6 +138,13 @@ def export(root, output):
         "".join(
             json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n"
             for r in records
+        ).encode(),
+    )
+    atomic(
+        output / "annotations.jsonl",
+        "".join(
+            json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n"
+            for r in annotations
         ).encode(),
     )
     return len(records)

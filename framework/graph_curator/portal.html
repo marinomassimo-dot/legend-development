@@ -306,7 +306,7 @@
     }
     function showHits() {
       get("total").textContent =
-        found.length.toLocaleString("it") + " risultati";
+        found.length.toLocaleString("it") + (found.length === 1 ? " risultato" : " risultati");
       const box = get("hits");
       box.replaceChildren();
       for (const r of found.slice(0, limit)) {

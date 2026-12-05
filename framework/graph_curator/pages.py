@@ -15,6 +15,7 @@ from urllib.parse import quote
 from catalog import Blobs, classify, keys, tree
 from portal import publish
 from published_inputs import DATA
+from shared_annotations import project
 from records import declared_relations
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -33,7 +34,7 @@ def write_json(path, value):
     )
 
 
-def index_sources(db, root, files, lab):
+def index_sources(db, root, files, laboratory):
     db.executescript("""
         create table src(id integer primary key,scope,path,mode,bytes,base);
         create table ref(src integer,key text,firstline integer);
@@ -81,8 +82,7 @@ def index_sources(db, root, files, lab):
                     )
     finally:
         blobs.close()
-    for text in lab.read_text().splitlines():
-        scope, path, mode, refs, note = json.loads(text)
+    for scope, path, mode, refs, note, _ in laboratory:
         idx = db.execute(
             "insert into src values(null,?,?,?,?,?)", (scope, path, mode, 0, "")
         ).lastrowid
@@ -96,6 +96,56 @@ def source_url(node):
     return "atlante-wwox.html#" + quote(node["id"], safe="")
 
 
+def evidence_files(out, graph):
+    by_paper = defaultdict(list)
+    contrasts = defaultdict(list)
+    for a, b, kind, basis, note in graph["edges"]:
+        if kind == "located in paper":
+            by_paper[b].append(a)
+        if kind in ("contradicts", "qualifies"):
+            for ident in (a, b):
+                paper_id = ":".join(ident.split(":")[:2])
+                if kind == "contradicts" or ident == a:
+                    contrasts[paper_id].append(
+                        {"from": a, "to": b, "relation": kind, "basis": basis}
+                    )
+    for paper in graph["nodes"].values():
+        if paper["kind"] != "paper evidence" or not re.fullmatch(
+            r"PMID:\d{6,9}", paper["id"]
+        ):
+            continue
+        number = paper["id"].split(":")[1]
+        locators = by_paper[paper["id"]]
+        relations = list(
+            {
+                (r["from"], r["to"], r["relation"]): r for r in contrasts[paper["id"]]
+            }.values()
+        )
+        examples = []
+        for label in ("contradicts", "qualifies"):
+            examples.extend([r for r in relations if r["relation"] == label][:3])
+        write_json(
+            out / "fonti" / ("PMID" + number + ".json"),
+            {
+                "pmid": number,
+                "revision": graph["commit"],
+                "pubmed": "https://pubmed.ncbi.nlm.nih.gov/" + number + "/",
+                "record": source_url(paper),
+                "locators_total": len(locators),
+                "locators": [
+                    {
+                        "finding": graph["nodes"][n]["label"],
+                        "anchor": graph["nodes"][n]["anchor"],
+                        "record": source_url(graph["nodes"][n]),
+                    }
+                    for n in locators[:5]
+                ],
+                "qualified_or_contrary_edges_total": len(relations),
+                "examples": examples,
+            },
+        )
+
+
 def dashboard(out, state, graph):
     e = html.escape
     goals = {"crisi": "Epilessia post-spasmi", "sviluppo": "Sviluppo"}
@@ -104,6 +154,17 @@ def dashboard(out, state, graph):
         r = n["details"]
         if n["kind"] == "private working rank" and r["scenario"] == "base":
             grouped[r["compound"]][r["goal"]] = n
+    dossier_links = defaultdict(list)
+    for source, target, kind, basis, _ in graph["edges"]:
+        if kind == "catalogued dossier association":
+            dossier = graph["nodes"][target]
+            dossier_links[source].append(
+                {
+                    "path": dossier["path"],
+                    "basis": basis,
+                    "catalogue": "catalogo.html?q=" + quote(dossier["path"], safe=""),
+                }
+            )
     groups = {}
     names = []
     for compound, items in sorted(grouped.items()):
@@ -116,8 +177,10 @@ def dashboard(out, state, graph):
             out / "composti" / name,
             {
                 "compound": compound,
+                "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
                 "goals": rows,
+                "dossiers": dossier_links.get("working-compound:" + compound, []),
             },
         )
     tables = []
@@ -166,9 +229,79 @@ def dashboard(out, state, graph):
         "compounds": names,
     }
     write_json(out / "indice.json", brief)
+    routes = {}
+    for key, kind in (
+        ("modello", "working_model"),
+        ("filoni", "research strand"),
+        ("prove", "evidence chain"),
+        ("domande", "open question"),
+        ("negativi", "dismissal_ledger"),
+    ):
+        records = [
+            n
+            for n in graph["nodes"].values()
+            if n["kind"] == kind and (key != "domande" or n["status"] == "OPEN")
+        ]
+        routes[key] = {
+            "total": len(records),
+            "examples": [
+                {
+                    "title": n["label"],
+                    "status": n["status"],
+                    "record": source_url(n),
+                    "source": n["path"],
+                }
+                for n in records[:3]
+            ],
+        }
+    orientation = {
+        "revision": state["revision"],
+        "round": brief["iteration"],
+        "curated_edges": state["curated_edges"],
+        "routes": routes,
+        "counts": {
+            goal: {
+                "ranked": len(rows),
+                "qualified": sum(
+                    str(r["qualified"]).casefold() in ("yes", "sì", "si", "true")
+                    for r in rows
+                ),
+            }
+            for goal, rows in groups.items()
+        },
+    }
+    write_json(out / "orientamento.json", orientation)
+    titles = {
+        "modello": "Modello WWOX",
+        "filoni": "Filoni di ricerca",
+        "prove": "Catene delle prove",
+        "domande": "Domande aperte",
+        "negativi": "Ipotesi riesaminate",
+    }
+    panels = []
+    for key, route in routes.items():
+        items = "".join(
+            '<li><a href="' + e(row["record"]) + '">' + e(row["title"]) + "</a></li>"
+            for row in route["examples"]
+        )
+        panels.append(
+            "<details><summary>"
+            + titles[key]
+            + " ("
+            + str(route["total"])
+            + ")</summary><ul>"
+            + items
+            + "</ul></details>"
+        )
+    qualifications = " · ".join(
+        goals[k] + ": " + str(v["qualified"]) + " qualificati su " + str(v["ranked"])
+        for k, v in orientation["counts"].items()
+    )
     template = (Path(__file__).parent / "pages.html").read_text()
     (out / "index.html").write_text(
         template.replace("RANKING_TABLES", "".join(tables))
+        .replace("ORIENTATION_LINKS", "".join(panels))
+        .replace("QUALIFICATIONS", qualifications)
         .replace("UPDATE_DATE", e(state["checked"][:10]))
         .replace("ROUND_NUMBER", str(brief["iteration"]))
         .replace("NODE_COUNT", format(brief["nodes"], ",").replace(",", "."))
@@ -181,15 +314,26 @@ def build(root, out):
     commit, files = tree(root, "HEAD")
     data = root / DATA
     graph = science.working_layer(science.graph_at(root, commit), root, data)
+    laboratory = [
+        json.loads(line)
+        for line in (data / "laboratory.jsonl").read_text().splitlines()
+    ]
+    versions = {row[1]: row[5] for row in laboratory if row[5]}
+    annotated = project(graph, data / "annotations.jsonl", files, versions)
     graph.update(public_atlas=True, private_catalogue="catalogo.html")
     graph["working"]["directory"] = DATA.as_posix()
     for node in graph["nodes"].values():
         # Retain the finding, locator, qualifiers and route to the original source.
         for field in ("snippet", "excerpt"):
             node["details"].pop(field, None)
-        if PARENT_ORIGIN.search(node["label"]):
+        case_description = node["kind"] == "source locator" and re.search(
+            r"\b(?:proband|patients?|partecipant[ei]|pazient[ei]|index case|family|families|child with|individual with)\b",
+            node["label"],
+            re.I,
+        )
+        if PARENT_ORIGIN.search(node["label"]) or case_description:
             node["label"] = (
-                "Osservazione genetica · "
+                "Rimando allo studio originale · "
                 + node["path"].rsplit("/", 1)[-1]
                 + " · "
                 + node["anchor"]
@@ -206,11 +350,12 @@ def build(root, out):
     )
     (out / "atlante-wwox.html").write_bytes(map_html)
     with sqlite3.connect(":memory:") as db:
-        notes = index_sources(db, root, files, data / "laboratory.jsonl")
+        notes = index_sources(db, root, files, laboratory)
         state = {
             "public": True,
             "revision": commit,
             "semantic_nodes": len(graph["nodes"]),
+            "curated_edges": annotated,
             "errors": [],
             "checked": subprocess.check_output(
                 ["git", "show", "-s", "--format=%cI", commit], cwd=root, text=True
@@ -221,6 +366,7 @@ def build(root, out):
         publish(
             db, root, out, graph, state, public_page=out / "catalogo.html", notes=notes
         )
+    evidence_files(out, graph)
     dashboard(out, state, graph)
     findings = []
     scan_privacy_and_secrets(out, findings)
