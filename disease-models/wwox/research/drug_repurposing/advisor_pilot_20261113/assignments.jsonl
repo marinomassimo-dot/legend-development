@@ -1050,3 +1050,5 @@
 {"assessment": "HOST", "id": "ADV-515", "key": "generator-duplicated-register-paragraph-detail-block-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:02:26Z"}
 {"assessment": "HOST", "id": "ADV-516", "key": "third-blind-reading-fenfluramine-pridopidine-diranersen-after-adv513-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:10:40Z"}
 {"assessment": "HOST", "id": "ADV-517", "key": "repair-round-fingolimod-stiripentol-relutrigine-after-second-blind-reading-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:14:45Z"}
+{"assessment": "HOST", "id": "ADV-518", "key": "third-blind-reading-perampanel-after-adv514-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:19:05Z"}
+{"assessment": "HOST", "id": "ADV-519", "key": "wooree-rounds-existing-card-content-read-batch4-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:23:08Z"}
