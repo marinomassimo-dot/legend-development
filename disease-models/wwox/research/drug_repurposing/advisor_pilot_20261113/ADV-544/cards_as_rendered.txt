@@ -1,0 +1,79 @@
+==================== brivaracetam
+TAG: Follow-up deferred
+TITLE: Brivaracetam
+STRAND: presynaptic vesicle release and synchrony
+[What the analysis found] The WWOX series, target-occupancy comparison and astrocyte schedules did not identify selective absolute suppression of excitatory input. An independent direct-firing comparison lowers priority for an intrinsic firing correction inferred from simulation.   (254 chars, 31 words)
+[What would move it forward] Reopen for matched absolute excitatory/inhibitory drug responses on relevant patterns or an interpretable WWOX-specific response.   (129 chars, 15 words)
+CARD LINKS: [('Link to this analysis', '#analysis-brivaracetam')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question Does reducing release preferentially attenuate recurrent excitation, or also reduce recruitment of inhibitory neurons enough to offset it? Assess spontaneous-network outcomes separately from activity-independent maturation.
+DETAIL LINK: label='Dossier and disposition' -> REPO:continuous_compounds/brivaracetam/README.md
+DETAIL LINK: label='Exposure' -> REPO:continuous_compounds/brivaracetam/exposure.md
+DETAIL LINK: label='Astrocytes' -> REPO:continuous_compounds/brivaracetam/astrocytes.md
+DETAIL LINK: label='Ion currents and firing' -> REPO:continuous_compounds/brivaracetam/intrinsic.md
+==================== l_leucine
+TAG: Follow-up deferred
+TITLE: L-leucine
+STRAND: LAT1 transport, nutrient signalling and branched-chain carbon use
+[Decision] Parked for an unselected pediatric WWOX trial.   (46 chars, 7 words)
+[What the analysis found] The standard-assigned fly peak is 0.53 of control after knockdown in the Aβ42 background and has no stable decrease in LacZ. Differentiated human CAGE does not isolate a LARS1-specific transcript effect from a library-wide shift.   (229 chars, 35 words)
+[What would move it forward] Reopen for joint free leucine, matched-ATP charging and labelled oxidative product in stage-matched WWOX neurons under controlled demand.   (137 chars, 18 words)
+CARD LINKS: [('Link to this analysis', '#analysis-l_leucine')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question At a replete baseline, does incremental leucine restore activity-linked translation and ATP recovery or accumulate with limited oxidation and displace competing large neutral amino acids?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/l_leucine/README.md
+DETAIL LINK: label='Fly re-extraction and decision' -> REPO:continuous_compounds/l_leucine/fly_reintegration_20261126.md
+DETAIL LINK: label='Human CAGE comparison' -> REPO:continuous_compounds/l_leucine/neural_cage_interpretation_20261126.md
+DETAIL LINK: label='Charging and exposure limits' -> REPO:continuous_compounds/l_leucine/charging_capacity_20261126.md
+==================== l_ergothioneine
+TAG: Follow-up deferred
+TITLE: L-ergothioneine
+STRAND: transport-dependent redox protection and mitochondrial recovery
+[Decision] Parked for pediatric WWOX trial priority.   (41 chars, 6 words)
+[What the analysis found] Total plasma and baseline-subtracted whole blood have different time courses. The strongest in vivo TrkB comparator is dietary repletion.   (137 chars, 19 words)
+[What would move it forward] Reopen for measured intact parent, genotype-selective mature neuronal output or evoked recovery, and preserved chloride-dependent inhibition.   (141 chars, 16 words)
+CARD LINKS: [('Link to this analysis', '#analysis-l_ergothioneine')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question Does intracellular intact parent selectively preserve neural mitochondrial recovery, with blood-cell retention and extracellular quenching controlled?
+DETAIL LINK: label='WWOX uptake comparison' -> REPO:continuous_compounds/l_ergothioneine/README.md
+DETAIL LINK: label='Disposition, primary comparisons and replay' -> REPO:continuous_compounds/l_ergothioneine/plasma_and_development_20261126.md
+DETAIL LINK: label='Cortical accumulation' -> REPO:continuous_compounds/l_ergothioneine/transport_and_cortex_20261126.md
+==================== sodium_dichloroacetate
+TAG: Targeted comparison
+TITLE: Sodium dichloroacetate
+STRAND: Energy metabolism
+ROLE: PDK comparator for metabolic bottlenecks
+[Why it matters] Existing data let us distinguish changes in lactate from function and ask whether a PDK bottleneck is actually present in WWOX.   (127 chars, 21 words)
+[What is still uncertain] The sources do not establish a disease-specific neural PDH bottleneck or recovery of ATP.   (89 chars, 14 words)
+[What would move it forward] Establish abnormal oxidation in the relevant system before interpreting any compound effect as selective rescue.   (112 chars, 15 words)
+CARD LINKS: [('Link to this analysis', '#analysis-sodium_dichloroacetate'), ('Related investigation', '#INV-07')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: No unselected pediatric WWOX trial is proposed now, and it is retained as a PDK comparator. A historical adolescent case directly measured DCA in CSF during oral accumulation. The randomized PDCD trial separated lower lactate from an inconclusive motor outcome. Reopen for WWOX-selective labelled oxidation and ATP recovery at measured attainable intracellular exposure. Research slot lowered on 2026-11-28 (ADV-322; the clinical position above is unchanged): the one held WWOX-depleted human measurement of PDH activity, in fibroblasts, found none, and the neural transcripts do not support the premise of low neural PDC activity, which the measurement does not refute either. Timed reopening on the first of: a PDHA1-phosphorylation or labelled-flux dataset in WWOX-deficient neural material; the portfolio reconciliation of 2026-12-28 with a dated fresh search.
+DETAIL P: Research question Can PDK inhibition restore labelled oxidative flux and neural recovery in WWOX, given a possible independent limit from DLAT oxidation?
+DETAIL LINK: label='Fibroblast datum and its limits' -> REPO:continuous_compounds/sodium_dichloroacetate/README.md
+DETAIL LINK: label='Pediatric concentration and disposition' -> REPO:continuous_compounds/sodium_dichloroacetate/pediatric_csf_20261126.md
+DETAIL LINK: label='Central exposure and WWOX RNA' -> REPO:continuous_compounds/sodium_dichloroacetate/central_target_20261126.md
+==================== topiramate
+TAG: Follow-up deferred
+TITLE: Topiramate
+STRAND: GluK1-dependent inhibitory recruitment
+[Decision] Parked for an unselected trial.   (31 chars, 5 words)
+[What the analysis found] Hippocampal Grik1 was enriched in inhibitory nuclei and lower in WWOX knockout. The randomized infant trial found no significant effect on its focal-seizure endpoint and measured a fall in serum CO₂. Rat GluK1 stimulation increases spontaneous inhibitory frequency and raises evoked failures; topiramate opposes both. WWOX early and late bursts have different mixed-current reversals; the sIPSC protocol imposed chloride. The 13-person cohort lists four exposed patients. A separate child had two roughly three-month intervals without recurrence on successive regimens. The other exact-name case passages do not document an attributable withdrawal or rechallenge.   (663 chars, 92 words)
+[What would move it forward] Do spontaneous bursts and evoked inhibitory charge respond differently with preserved physiological transmission?   (113 chars, 13 words)
+CARD LINKS: [('Link to this analysis', '#analysis-topiramate')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL LINK: label='Prespecified comparison' -> REPO:continuous_compounds/topiramate/README.md
+DETAIL LINK: label='WWOX timelines and search index' -> REPO:continuous_compounds/topiramate/clinical_timeline.md
+DETAIL LINK: label='Circuit and exposure comparison' -> REPO:continuous_compounds/topiramate/circuit.md
+==================== dimethyl_fumarate
+TAG: Targeted comparison
+TITLE: Dimethyl fumarate
+STRAND: covalent glycolysis inhibition and delayed redox recovery
+[What the analysis found] Retain as a conditional preclinical comparator; no pediatric WWOX trial priority is assigned now. In naïve mouse slices, a nominal [concentration redacted: rule on drug concentration figures] MMF transiently reduces spontaneous excitatory frequency by about 20%. The fitted delayed injury-survival effects require higher nominal concentrations in different preparations.   (314 chars, 43 words)
+[What would move it forward] Reopen for verified local exposure with preserved inhibitory recruitment and a selective late energy or circuit benefit in matched WWOX tissue.   (143 chars, 21 words)
+CARD LINKS: [('Link to this analysis', '#analysis-dimethyl_fumarate')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question Does the exposure supported by oral parent and monomethyl fumarate improve late redox and ATP recovery in WWOX, or limit early glycolytic reserve through GAPDH modification or thiol consumption?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/dimethyl_fumarate/README.md
+DETAIL LINK: label='Functional comparison and disposition' -> REPO:continuous_compounds/dimethyl_fumarate/functional_exposure_and_disposition_20261127.md
+DETAIL LINK: label='Exposure and WWOX RNA' -> REPO:continuous_compounds/dimethyl_fumarate/exposure_and_native_rna_20261127.md

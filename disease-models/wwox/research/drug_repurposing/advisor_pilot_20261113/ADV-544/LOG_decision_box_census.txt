@@ -1,0 +1,5 @@
+{('Targeted comparison', False): 146, ('Follow-up deferred', True): 60, ('Follow-up deferred', False): 30, ('Analysis pending', False): 4, ('Assessment available', False): 1, ('Lower-priority follow-up', False): 1}
+deferred cards without a Decision box: 30
+['acetyl_l_carnitine', 'allopurinol', 'amantadine', 'ambroxol', 'ascorbic_acid', 'brivaracetam', 'caffeine_citrate', 'copper_histidinate', 'creatine', 'deferiprone', 'gamma_glutamylcysteine', 'glycine', 'guanosine', 'ibudilast', 'jbpos0101', 'l_asparagine', 'l_carnosine', 'l_ornithine', 'l_theanine', 'l_tryptophan', 'miglustat', 'n_acetylglucosamine', 'palmitoyl_oleoyl_phosphatidylserine', 'pantethine', 'probenecid', 'sodium_phenylbutyrate', 'spermidine', 'stiripentol', 'taurine', 'urolithin_a']
+cards whose visible text carries an internal id/term: 2
+[('sodium_dichloroacetate', ['ADV-322', 'Research slot', 'portfolio reconciliation']), ('tideglusib', ['ADV-214', 'ADV-322'])]
