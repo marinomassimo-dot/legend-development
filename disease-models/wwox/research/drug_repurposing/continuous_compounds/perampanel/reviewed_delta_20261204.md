@@ -158,3 +158,6 @@ Research use only. Not medical advice. No dose, concentration or exposure figure
 | P10 | PARTLY APPLIED | The one paragraph of about 5,000 characters is now one paragraph of about 2,500; Grik1 to Grik5, GluK1 to GluK5, P17, P47T and Neto are glossed. "Research question At juvenile CA3 …" lacks its colon because the page generator prints the heading and the text of the cycle row without punctuation; the generator and the cycle row are outside this assignment. |
 
 **Not settled in this round.** The ILAE 2026 congress abstract (p. 179; book not reachable); the full texts and supplements listed under "Open, not entered" above; the card's "Highest priority" sentence and its unqualified 17.0-point sentence (outside perimeter, see P5 and P6).
+
+
+Dated pointer (ADV host, 2026-12-05, from ADV-497): section 7 above says the P5/P6 sentences were NOT changed; that was true on 2026-12-04. Since ADV-497 (faa665116) the perampanel row of cycle_20261123/README.md carries n, ranges and "descriptive, not a test", and "Highest priority" is replaced by a research-order sentence. Section 7 is kept as written.
