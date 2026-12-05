@@ -15,7 +15,7 @@ Of the 27 ADV-488 items, **the six first-rank items are repaired against their p
 | 1. 23 to 26 of 27 settle from open or held sources; expected NOT SETTLED: preprint beyond abstract (P3), T7 strings, P6 ranking | **Settled or applied: 23 of 27 in full, 4 in part (P6, P10, G5, L5); 27 of 27 were checkable against a held or open source except the two cycle-row sentences, which were readable but not editable.** P3 settled at abstract level (bioRxiv API, the abstract does give tissue source); T7 settled from the held ADV-214 preregistration. Not repaired: P6 (ranking sentence outside perimeter, ranking file not opened) and the unqualified P5 sentence (outside perimeter). Also unresolved and not a numbered item: the ILAE p. 179 book, and the L2 four-asterisk observation (figure image not re-read) |
 | 2. P1 and P2 are explanation (a): the delta kept the stronger limit, the card dropped it | **Confirmed for both.** Delta section 6 row 1 has "at the highest level tested"; row 5 has "low … or … weak". PubMed abstracts (PMID 22433907; PMID 41866772) agree with the delta, not the first-round card. Counterexample not found. |
 | 3. Shortening changes no printed number that stays | **Confirmed.** 24 numbers left the card; all 24 appear as strings in the delta or the kainate README (`LOG_numbers_audit.txt`); numbers new on the card are the repaired ones and were each re-read against a primary or held record |
-| 4. 241 cards, only the four cards change, 0 unreviewed dosing hits, no dosing string added | **Confirmed** (below). The build is 241 because ADV-490's diranersen row had not landed on `d50d2b02e` |
+| 4. 241 cards, only the four cards change, 0 unreviewed dosing hits, no dosing string added | **Confirmed** (below). The first build is 241 because ADV-490's diranersen row had not landed on `d50d2b02e`; after the merge of `7479eda5b` the count is 242 and the section hash differs (second table) |
 
 ## Measured
 
@@ -24,7 +24,16 @@ Of the 27 ADV-488 items, **the six first-rank items are repaired against their p
 | Base: landed `main` `d50d2b02e` (carries ADV-488's record; hash equals ADV-488's `fbce4aea…`) | 241 | `fbce4aea457dfa2988018e03cea7800a2ff71fc8e230bb73635b28752ed96735` | 454,018 |
 | New: that tip with this increment | 241 | `8e826555eedca7371ec243c39886048a6ccf48dde632c562811dda8a7a639638` | 453,202 |
 
-Changed against the base: `ganaxolone`, `lithium`, `perampanel`, `tideglusib` and no other card; added none, removed none (`ADV-464`-method script, `LOG_section_check_base_vs_new.txt`). **New section hash to expect after a deploy: `8e826555…9638`**, if `main` carries nothing else that changes the section by then (if ADV-490 lands first the count is 242 and the hash differs: compare card by card with `ADV-492/card_text.py --compare`). Visible text of the cards, characters, before then after: perampanel 6,283 to 3,548; ganaxolone 2,517 to 3,115; tideglusib 5,090 to 6,039; lithium 2,299 to 2,665 (the three other cards grow because their qualifiers and glosses are added).
+**Re-measured after merging the landed `main` `7479eda5b` (ADV-490's diranersen row and ADV-491 had landed first, so the card count is now 242):**
+
+| Build | Cards | Section SHA-256 | Bytes |
+|---|---:|---|---:|
+| Base: landed `main` `7479eda5b` (built from `git archive`) | 242 | `c5a5e70e1ee5580cc60db8850603f7e25f9cb8948d9756b3ad5299c8af6318a2` | 456,497 |
+| New: that tip plus this increment (merge `a75ad196e`) | 242 | `6e533eede496364bcbfa4cc6dc6049cbdeaf35db9e33dc5fa914578aa1be1647` | 455,681 |
+
+Changed against that base: `ganaxolone`, `lithium`, `perampanel`, `tideglusib` and no other card, none added, none removed (`LOG_section_check_landed_7479eda5b_vs_new.txt`). **The hash to expect after a deploy of this landing is therefore `6e533eed…1647` (242 cards); `8e826555…9638` is the 241-card build before ADV-490 landed and applies only if the diranersen row is absent.**
+
+Changed against the earlier 241-card base: `ganaxolone`, `lithium`, `perampanel`, `tideglusib` and no other card; added none, removed none (`ADV-464`-method script, `LOG_section_check_base_vs_new.txt`). (241-card figures above: superseded by the 242-card build below.) Visible text of the cards, characters, before then after: perampanel 6,283 to 3,548; ganaxolone 2,517 to 3,115; tideglusib 5,090 to 6,039; lithium 2,299 to 2,665 (the three other cards grow because their qualifiers and glosses are added).
 Automated checks: `dose_scan.py` (ADV-476) on the new build with its reviewed list: 0 unreviewed dosing hits, 5 reviewed non-dosing hits, 42 files (same as base). `ADV-492/check_no_dosing.py`: no match for mg, mg/kg, µM, nM, mM, IC50, dose, dosing, concentration, exposure, titration, ppm, µg, ng/mL, body weight, i.p. in the **added card text** of any of the four cards (the only unit-bearing numbers added are the measured source values 12 mV, 17.0 points, 38.0%, 55.1%, 29-amino-acid); matches in the files are the words of the "no dose, concentration or exposure figure" disclaimers and pre-existing "free exposure not measured" wording on lines that were rewritten as a whole, none with an amount. Local: `repurposing_view.py check` exit 0, `repurposing_shareable_package.py --check` "package is current", `test_repurposing_compound_analyses.py` OK, `scripts/public_release_gate.py` exit 0.
 
 ## Per item (27; origin and fix in ADV-488's result)
@@ -51,8 +60,8 @@ Automated checks: `dose_scan.py` (ADV-476) on the new build with its reviewed li
 
 ## Validation rule
 
-- **Decision named:** whether the four cards ship with the first-round meaning-level losses repaired and the perampanel card at readable length; the expected live section hash.
+- **Decision named:** whether the four cards ship with the first-round meaning-level losses repaired and the perampanel card at readable length; the expected live section hash (`6e533eed…1647`, 242 cards).
 - **Minimum useful result:** reached for the six first-rank items, the shortening (3,548 characters, every removed number held in the delta) and the build checks.
-- **GO action:** deploy `main` after this lands and compare the live section hash with `8e826555…9638`; then assign the final blind reading of the perampanel card only. If ADV wants the evidence-block sentences repaired, a one-row edit of `cycle_20261123/README.md` is the only remaining change.
+- **GO action:** deploy `main` after this lands and compare the live section hash with `6e533eed…1647` (242 cards); then assign the final blind reading of the perampanel card only. If ADV wants the evidence-block sentences repaired, a one-row edit of `cycle_20261123/README.md` is the only remaining change.
 - **NO-GO consequence:** if the cycle-row sentences are judged a blocker, perampanel deploys with an unqualified "rose 17.0 percentage points" in its collapsed evidence block, directly under a card whose limit cell gives the full range.
 - **Inconclusive use:** the unread ILAE book and the unread figure marks decide nothing above.
