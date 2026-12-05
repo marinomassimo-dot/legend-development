@@ -1,0 +1,8 @@
+# ADV-492 predictions (fixed 2026-12-05 before any primary source was re-opened; the ADV-488 result and the four register cells had been read; the perampanel delta had only been grepped for P1/P2 wording)
+
+Research use only. Not medical advice. No dose, concentration or exposure figure of any drug is written here.
+
+1. Of the 27 ADV-488 items, 23 to 26 settle from open or held sources (PubMed abstracts for P1, P2, P3; held Engel PDF for T1; PubMed full text for L1; the held perampanel isoform table for P5; internal linked notes for G3, G4, P6). Expected NOT SETTLED: the preprint beyond its abstract (P3, if the abstract has no tissue detail), the strings of the internal 121-file search (T7, if not recoverable), possibly the ranking claim (P6).
+2. Two explanations for the first-rank losses P1 and P2: (a) the ADV-482 source reading already carried the stronger limit and the card wording dropped it in compression (observable: the delta section 6 holds "at the highest level tested" and "or"); (b) the ADV-482 reading itself was the narrower one (observable: the delta lacks it too). Prediction: (a) for both. Counterexample that would refute (a): the delta also reads "no effect" without the level qualifier, or "both are low".
+3. The shortening to about 3,500 characters or fewer changes no printed number that stays on the card; the numbers that leave the card (per-paper figures) remain in the delta section 6. Counterexample: a number printed on the card has no row in the delta table.
+4. Builds: 241 cards (242 only if ADV-490 landed first); only the four cards change against the landed-main build; the dose scan finds 0 unreviewed hits; no mg, mM, IC50, dose or exposure string is added.
