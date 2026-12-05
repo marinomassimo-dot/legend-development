@@ -1,0 +1,52 @@
+==================== riboflavin
+TAG: Follow-up deferred
+TITLE: Riboflavin
+STRAND: cellular uptake and flavin-dependent mitochondrial enzymes
+[Decision] Parked for WWOX trial prioritization.   (37 chars, 5 words)
+[What the analysis found] The RNA signal failed independent adult transfer; compound-specific neural rescue was limited even in the positive-control disorder. Direct WWOX cofactor formation and neural recovery remain open.   (196 chars, 26 words)
+[What would move it forward] Can new cofactor synthesis and functional recovery reveal a reversible bottleneck despite normal whole-cell FAD?   (112 chars, 15 words)
+CARD LINKS: [('Link to this analysis', '#analysis-riboflavin')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/riboflavin/README.md
+DETAIL LINK: label='WWOX and primary metabolic comparison' -> REPO:continuous_compounds/riboflavin/flavins.md
+DETAIL LINK: label='Culture-medium audit' -> REPO:continuous_compounds/riboflavin/medium.md
+DETAIL LINK: label='Pediatric exposure' -> REPO:continuous_compounds/riboflavin/exposure.md
+DETAIL LINK: label='Neural comparison and decision' -> REPO:continuous_compounds/riboflavin/neurons.md
+==================== citicoline
+TAG: Follow-up deferred
+TITLE: Citicoline
+STRAND: phosphatidylcholine supply and developmental myelin
+[Decision] Parked for WWOX trial prioritization.   (37 chars, 5 words)
+[What the analysis found] Mouse evidence supports remyelination in defined non-WWOX settings. Precursor proliferation can also raise myelin markers. A fixed cohort of mature WWOX cells with simultaneous flux, new sheaths and conduction would reopen the question.   (236 chars, 33 words)
+[What would move it forward] Does precursor availability limit first-sheath formation and evoked conduction in WWOX?   (87 chars, 11 words)
+CARD LINKS: [('Link to this analysis', '#analysis-citicoline')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/citicoline/README.md
+DETAIL LINK: label='Mechanism and reanalysis' -> REPO:continuous_compounds/citicoline/tracer.md
+DETAIL LINK: label='Mouse and cell-class results' -> REPO:continuous_compounds/citicoline/myelin.md
+DETAIL LINK: label='Human clinical audit' -> REPO:continuous_compounds/citicoline/human.md
+==================== tocopheryl_acetate
+TAG: Follow-up deferred
+TITLE: RRR-alpha-tocopheryl acetate
+STRAND: nonenzymatic lipid oxidation
+[Decision] Parked for an unselected WWOX trial.   (36 chars, 6 words)
+[What the analysis found] Small epilepsy trials differ by age, formulation and endpoint. The adult study reports discrepant lipid-marker analyses, and the transport-deficient mouse separates spinal inflammatory RNA from detectable lipid injury.   (218 chars, 28 words)
+[What would move it forward] Reopen for WWOX-selective recovery of evoked activity coupled to lower oxidation per parent lipid.   (98 chars, 14 words)
+CARD LINKS: [('Link to this analysis', '#analysis-tocopheryl_acetate')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question Does membrane delivery of free alpha-tocopherol suppress excess oxidation per unit parent lipid and improve neural function in WWOX?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/tocopheryl_acetate/README.md
+DETAIL LINK: label='Clinical comparison and decision' -> REPO:continuous_compounds/tocopheryl_acetate/epilepsy.md
+DETAIL LINK: label='Central exposure' -> REPO:continuous_compounds/tocopheryl_acetate/exposure.md
+==================== levocarnitine
+TAG: Follow-up deferred
+TITLE: Levocarnitine
+STRAND: mitochondrial long-chain substrate use
+[Decision] Parked for trial prioritization.   (32 chars, 4 words)
+[What the analysis found] A randomized pediatric valproate study supports a short-term difference in ammonia. CNS substrate-specific functional rescue in WWOX remains unmeasured. Three reported WWOX profiles and a CNS-specific control constrain how peripheral measures can be interpreted.   (262 chars, 34 words)
+[What would move it forward] Does restoring free carnitine recover substrate-selective flux in untreated WWOX cells, or does improvement track secondary deficiency under valproate or nutritional limitation?   (177 chars, 22 words)
+CARD LINKS: [('Link to this analysis', '#analysis-levocarnitine')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/levocarnitine/README.md
+DETAIL LINK: label='Disposition' -> REPO:continuous_compounds/levocarnitine/decision.md
+DETAIL LINK: label='Blood, CSF and neural evidence' -> REPO:continuous_compounds/levocarnitine/compartments.md
