@@ -125,7 +125,8 @@ Commands: `repurposing_view.py package --pages-out <empty dir>` on main bf718bfa
 - Tag, title, strand and role identical on all 12. Link targets identical except one added same-page link on each of the 4 pending cards (`#cv-V10`, `#cv-V02`, `#cv-V03`, `#cv-V08`); no link dropped or edited ([`LOG_compare_cards.txt`](LOG_compare_cards.txt)).
 - Dose scan on the new build: **TOTAL unreviewed dosing hits: 0** | reviewed non-dosing hits: 5 | files scanned: 42, identical to the base build ([`LOG_dose_scan_new.txt`](LOG_dose_scan_new.txt)).
 - The full 745-word V10 row is still on the page outside the section (counts identical in both builds).
-- TESTS_PLACEHOLDER
+- Tests (final lines): `framework/scripts/test_repurposing_compound_analyses.py` -> `Ran 6 tests ... OK` (4 old plus the 2 new; both new tests fail on the old generator); `framework/scripts/test_repurposing_view.py` (complete run) -> `Ran 241 tests in 1019.481s` / `OK`; `test_repurposing_view_i18n.py` -> `OK`; `repurposing_view.py check` -> `view is current (full, it)` and `view is current (shareable, en)`.
+- Cost (session_model_census.py --json, own project folder, taken before landing): 150 turns, all claude-sonnet-5-5, effort high; cache_creation 257,783; cache_read 24,800,667; output 103,411 tokens; peak context 268,488; no delegate, no spend. A pgrep-by-name wait I wrote matched its own command line and had to be stopped (the router's rule: wait by PID).
 
 ## (F) Flag only: PMIDs on cards (not decided here)
 
@@ -156,4 +157,4 @@ Confirmed: the label is glued by the cut position (explanation A); a literal cut
 
 ## Landing
 
-LANDING_PLACEHOLDER
+Rebuilt after merging development/main 3bc591a9c (ADV-538 files only; no register or generator change): Compound Analyses section sha256 `9d978b7fba206898ff398896f1ccedb2f5de4212c1e9c4c32bc1aacd9a34bc4e`, 242 cards, the same 12 changed. The landing commit and its gate result are given in the chat message to ADV; if main moves a register or generator line before the deploy, recompute with `repurposing_view.py package --pages-out <empty dir>` and `ADV-464/section_check.py`.
