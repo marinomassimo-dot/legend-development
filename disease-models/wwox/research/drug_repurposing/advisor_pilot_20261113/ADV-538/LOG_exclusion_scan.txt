@@ -1,0 +1,146 @@
+files scanned (after ignoring ADV-536 self lists) 333
+census/list files (name >= 25 cards):
+   146 ADV-520/changes.tsv
+   39 ADV-520_result.md
+   26 ADV-486_result.md
+tier A 40
+tier B 98
+excluded 104
+TIER B acetylcysteine | n-acetylcysteine | ADV-486_result.md,ADV-520/changes.tsv
+TIER B agmatine | agmatine sulfate | ADV-520/changes.tsv
+TIER B alpha_gpc | alpha-gpc | ADV-520/changes.tsv
+TIER B alpha_tocotrienol | alpha-tocotrienol | ADV-520/changes.tsv
+TIER B amiloride | amiloride | ADV-520_result.md
+TIER B aminolevulinic_acid | 5-aminolevulinate | ADV-520/changes.tsv
+TIER B anserine | anserine | ADV-520/changes.tsv
+TIER A ascorbic_acid | l-ascorbic acid | 
+TIER B batyl_alcohol | batyl alcohol | ADV-520_result.md
+TIER B bexarotene | bexarotene | ADV-520_result.md
+TIER A calcium_alpha_ketoglutarate | calcium alpha-ketoglutarate | 
+TIER B carabersat | carabersat | ADV-520/changes.tsv
+TIER B ceftriaxone | ceftriaxone | ADV-520/changes.tsv
+TIER B celecoxib | celecoxib | ADV-520/changes.tsv
+TIER B chlorzoxazone | chlorzoxazone | ADV-520/changes.tsv
+TIER B cilostazol | cilostazol | ADV-520/changes.tsv
+TIER A citicoline | citicoline | 
+TIER B clemizole | clemizole hydrochloride (epx-100) | ADV-520/changes.tsv
+TIER B clonazepam | clonazepam | ADV-520/changes.tsv
+TIER B cysteamine_bitartrate | cysteamine bitartrate | ADV-520/changes.tsv
+TIER A d_bhb | d-β-hydroxybutyrate | 
+TIER A d_biotin | d-biotin | 
+TIER A d_galactose | d-galactose | 
+TIER A d_pantothenate | d-pantothenate | 
+TIER B dalfampridine | dalfampridine | ADV-520/changes.tsv
+TIER A decanoic_acid | decanoic acid | 
+TIER B dextromethorphan | dextromethorphan | ADV-520/changes.tsv
+TIER B diazoxide | diazoxide | ADV-520/changes.tsv
+TIER B dichlorphenamide | dichlorphenamide | ADV-520/changes.tsv
+TIER B dimethyl_fumarate | dimethyl fumarate | ADV-520/changes.tsv
+TIER B dimethylglycine | dimethylglycine | ADV-520/changes.tsv,ADV-520_result.md
+TIER B dipyridamole | dipyridamole | ADV-520/changes.tsv
+TIER A docosahexaenoic_acid | nonesterified dha | 
+TIER B doxecitine | doxecitine | ADV-520/changes.tsv
+TIER B ebselen | ebselen | ADV-520/changes.tsv
+TIER B edaravone | edaravone | ADV-520/changes.tsv
+TIER B epalrestat | epalrestat | ADV-520/changes.tsv
+TIER A folinic_acid | folinic acid | 
+TIER A fosmetpantotenate | fosmetpantotenate | 
+TIER B gamma_glutamylcysteine | γ-l-glutamyl-l-cysteine | ADV-520/changes.tsv,ADV-520_result.md
+TIER B geranylgeraniol | all-trans-geranylgeraniol | ADV-520/changes.tsv
+TIER B guanfacine | guanfacine | ADV-520/changes.tsv
+TIER B guanosine | guanosine | ADV-520/changes.tsv,ADV-520_result.md
+TIER B huperzine_a | huperzine a | ADV-520_result.md
+TIER B ibudilast | ibudilast | ADV-520/changes.tsv,ADV-520_result.md
+TIER A ifenprodil | ifenprodil | 
+TIER A inosine | inosine | 
+TIER B istradefylline | istradefylline | ADV-520/changes.tsv
+TIER A ivabradine | ivabradine | 
+TIER B jbpos0101 | jbpos0101 | ADV-520/changes.tsv,ADV-520_result.md
+TIER A ketamine | ketamine | 
+TIER B l_4_chlorokynurenine | l-4-chlorokynurenine (av-101) | ADV-520/changes.tsv
+TIER B l_arginine | l-arginine | ADV-520/changes.tsv
+TIER B l_asparagine | l-asparagine | ADV-520/changes.tsv,ADV-520_result.md
+TIER A l_carnosine | l-carnosine | 
+TIER A l_citrulline | l-citrulline | 
+TIER B l_fucose | l-fucose | ADV-520/changes.tsv
+TIER A l_glutamine | l-glutamine | 
+TIER B l_histidine | l-histidine | ADV-520/changes.tsv
+TIER B l_ornithine | l-ornithine | ADV-520/changes.tsv,ADV-520_result.md
+TIER A l_serine | l-serine | 
+TIER B l_threonine | l-threonine | ADV-520/changes.tsv
+TIER B l_tryptophan | l-tryptophan | ADV-520/changes.tsv,ADV-520_result.md
+TIER B l_valine | l-valine | ADV-520/changes.tsv
+TIER A levacetylleucine | levacetylleucine | 
+TIER A levetiracetam | levetiracetam | 
+TIER A levocarnitine | levocarnitine | 
+TIER B lutein | lutein | ADV-520/changes.tsv
+TIER A magnesium_chloride | magnesium chloride | 
+TIER B meclizine | meclizine | ADV-520/changes.tsv
+TIER B mefloquine | racemic erythro-mefloquine | ADV-520_result.md
+TIER B melatonin | melatonin | ADV-520/changes.tsv,ADV-520_result.md
+TIER B menaquinone_4 | menaquinone-4 | ADV-520/changes.tsv
+TIER B methsuximide | methsuximide | ADV-520/changes.tsv,ADV-520_result.md
+TIER B methylene_blue | methylene blue chloride | ADV-520/changes.tsv
+TIER B miglustat | miglustat | ADV-520/changes.tsv,ADV-520_result.md
+TIER B minocycline | minocycline hydrochloride | ADV-520/changes.tsv
+TIER B mitapivat | mitapivat | ADV-520/changes.tsv
+TIER B mitoquinone | mitoquinone mesylate | ADV-520/changes.tsv
+TIER B montelukast | montelukast | ADV-520/changes.tsv
+TIER A myo_inositol | myo-inositol | 
+TIER B n_acetylcysteine_amide | n-acetylcysteine amide | ADV-520/changes.tsv
+TIER B n_acetylglucosamine | n-acetylglucosamine | ADV-520/changes.tsv,ADV-520_result.md
+TIER B n_acetylneuraminic_acid | free n-acetylneuraminic acid | ADV-520/changes.tsv
+TIER A nbqx | nbqx | 
+TIER B nervonic_acid | nervonic acid | ADV-520/changes.tsv
+TIER B nicotinic_acid | nicotinic acid | ADV-520/changes.tsv
+TIER B olesoxime | olesoxime | ADV-520/changes.tsv
+TIER B omaveloxolone | omaveloxolone | ADV-520/changes.tsv
+TIER A oxcarbazepine | oxcarbazepine | 
+TIER B oxytocin | oxytocin | ADV-520/changes.tsv
+TIER B padsevonil | padsevonil | ADV-520/changes.tsv
+TIER B palmitoyl_oleoyl_phosphatidylserine | 16:0/18:1 phosphatidylserine (pops) | ADV-520/changes.tsv,ADV-520_result.md
+TIER A palmitoylethanolamide | palmitoylethanolamide | 
+TIER A phosphopantetheine | 4′-phosphopantetheine (coa-z) | 
+TIER B pitolisant | pitolisant | ADV-520/changes.tsv
+TIER A potassium_bromide | potassium bromide | 
+TIER B potassium_citrate | tripotassium citrate | ADV-520/changes.tsv
+TIER B pregnenolone | pregnenolone | ADV-520/changes.tsv
+TIER B primidone | primidone | ADV-520/changes.tsv
+TIER B probenecid | probenecid | ADV-520/changes.tsv,ADV-520_result.md
+TIER B procysteine | procysteine | ADV-520/changes.tsv
+TIER B proglumide | proglumide | ADV-520/changes.tsv
+TIER B pyridoxamine | pyridoxamine | ADV-520/changes.tsv,ADV-520_result.md
+TIER A pyridoxine | pyridoxine | 
+TIER B pyrroloquinoline_quinone | pyrroloquinoline quinone (pqq) | ADV-520/changes.tsv
+TIER A r_lipoic_acid | r-alpha-lipoic acid | 
+TIER B remacemide | remacemide | ADV-520/changes.tsv
+TIER B ribitol | ribitol | ADV-520/changes.tsv
+TIER A riboflavin | riboflavin | 
+TIER B rilmenidine | rilmenidine | ADV-520/changes.tsv
+TIER B roflumilast | roflumilast | ADV-520/changes.tsv
+TIER B rt001 | rt001 | ADV-520/changes.tsv
+TIER B safinamide | safinamide | ADV-520/changes.tsv
+TIER B sapropterin | sapropterin dihydrochloride | ADV-520/changes.tsv
+TIER B sobetirome | sobetirome | ADV-520/changes.tsv
+TIER B sodium_lactate | sodium l-lactate | ADV-520/changes.tsv
+TIER A sodium_selenite | sodium selenite | 
+TIER B spermidine | spermidine | ADV-520/changes.tsv,ADV-520_result.md
+TIER A squalene | squalene | 
+TIER B sultiame | sultiame | ADV-520/changes.tsv
+TIER B suvorexant | suvorexant | ADV-520/changes.tsv
+TIER A taurine | taurine | 
+TIER B terazosin | terazosin | ADV-520/changes.tsv
+TIER B tezampanel | tezampanel | ADV-520/changes.tsv
+TIER A thiamine | thiamine | 
+TIER A tocopheryl_acetate | rrr-alpha-tocopheryl acetate | 
+TIER A triacetin | triacetin | 
+TIER B triheptanoin | triheptanoin | ADV-486_result.md
+TIER B trimetazidine | trimetazidine | ADV-520/changes.tsv
+TIER A ubiquinol | ubiquinol-10 | 
+TIER A uridine_triacetate | uridine triacetate | 
+TIER B urolithin_a | urolithin a | ADV-520/changes.tsv,ADV-520_result.md
+TIER B ursolic_acid | ursolic acid | ADV-520/changes.tsv
+TIER B valnoctamide | valnoctamide | ADV-520/changes.tsv
+TIER B vatiquinone | vatiquinone | ADV-520/changes.tsv
+TIER B verapamil | verapamil | ADV-520/changes.tsv
+TIER B zonisamide | zonisamide | ADV-486_result.md
