@@ -1061,3 +1061,4 @@
 {"assessment": "HOST", "id": "ADV-526", "key": "bexicaserin-soticlestat-carisbamate-felbamate-card-reviewed-integration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T02:59:27Z"}
 {"assessment": "HOST", "id": "ADV-527", "key": "tiagabine-lacosamide-rufinamide-card-reviewed-integration-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T04:22:38Z"}
 {"assessment": "HOST", "id": "ADV-528", "key": "first-blind-reading-bexicaserin-soticlestat-carisbamate-felbamate-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T04:32:44Z"}
+{"assessment": "HOST", "id": "ADV-529", "key": "first-blind-reading-tiagabine-lacosamide-rufinamide-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T04:39:31Z"}
