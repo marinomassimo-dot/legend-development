@@ -129,6 +129,30 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertNotIn("<dd>Exposure and formulation", html)
         self.assertNotIn("<dd>Paired comparison", html)
 
+    def test_an_internal_remark_in_parentheses_never_reaches_the_card_text(self):
+        # ADV-546: `programme_cards` kept the register lead through `text()` only, so "(ADV-322; ...)" and "(internal decision note ADV-322)" printed on two live cards,
+        # and a rule that dropped every parenthesis holding an identifier would also drop the search scope of a negative that sits in the same parenthesis.
+        lines = {
+            "leading": "**Leading parked.** A first sentence. A result on 2026-11-28 (ADV-322; the clinical position above is unchanged): the measurement found a difference. [Read](leading/README.md)",
+            "whole": "**Whole parked.** Recorded on 2026-11-28 (internal decision note ADV-322) as one comparison. [Read](whole/README.md)",
+            "scope": "**Scope parked.** No table carries it (search of 2026-11-24: 121 files across 37 studies; the string list is in the internal ADV-214 record; figures were not searched). [Read](scope/README.md)",
+            "plain": "**Plain parked.** A result in mice (three per group; PMID 30237424). [Read](plain/README.md)",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            dr = Path(directory)
+            (dr / "continuous_compounds").mkdir()
+            (dr / "continuous_compounds/README.md").write_text("## Current checkpoint\n" + "\n".join(lines.values()) + "\n", encoding="utf-8")
+            for slug in lines:
+                (dr / "continuous_compounds" / slug).mkdir()
+                (dr / "continuous_compounds" / slug / "README.md").write_text("", encoding="utf-8")
+            cards = analyses.programme_cards(dr)
+        self.assertEqual(cards["leading"]["result"], "A first sentence. A result on 2026-11-28: the measurement found a difference.")
+        self.assertEqual(cards["whole"]["result"], "Recorded on 2026-11-28 as one comparison.")
+        self.assertEqual(cards["scope"]["result"], "No table carries it (search of 2026-11-24: 121 files across 37 studies; figures were not searched).")
+        self.assertEqual(cards["plain"]["result"], "A result in mice (three per group; PMID 30237424).")
+        for internal in ("ADV-", "SCI_CODEX", "research slot", "mandate"):
+            self.assertNotIn(internal, " ".join(card["result"] for card in cards.values()))
+
     def test_a_deferred_card_shows_the_decision_its_register_lead_states(self):
         # ADV-539: the bold lead ("X parked for pediatric WWOX trial priority") fed the group and the title only; the card showed the tag "Follow-up deferred" and lost
         # what was decided and why, on about 70 live cards.

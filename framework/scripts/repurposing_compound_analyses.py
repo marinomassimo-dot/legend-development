@@ -31,6 +31,24 @@ GROUPS = (
 INTERNAL_TAG = re.compile(r"\s*\[(?:IT|SCI|HE|ADV)[ _]?\d[^\]\n]*\](?!\()")
 PRIVATE_RECORD = re.compile(r"\s*\(?\s*a repository record \(not included in this package\)\s*\)?", re.I)
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
+# ADV-546: working-log vocabulary inside a parenthesis ("(ADV-322; the clinical position above is unchanged)", "(internal decision note ADV-322)") printed on two live cards.
+# An assignment or window identifier (ADV, SCI, IT, HE plus a number), "research slot", "portfolio reconciliation", SCI_CODEX, Codex or mandate marks a clause as internal.
+INTERNAL_MARK = re.compile(r"\b(?:ADV|SCI|IT|HE)[ _-]?\d+\b|(?i:\bresearch slot\b|\bportfolio reconciliation\b|\bSCI[_ ]?CODEX\b|\bcodex\b|\bmandate\b)")
+INNER_PARENTHESIS = re.compile(r"\s*\(([^()]*)\)")
+
+
+def strip_internal_parentheses(value: str) -> str:
+    """Drop an internal remark in parentheses. A parenthesis whose FIRST ';'-clause carries an internal marker is removed whole ("(ADV-322; ...)"); in any other parenthesis only the
+    marked clauses go, so the scope of a negative that sits in the same parenthesis (a search date, a file count) is kept."""
+    def keep(found):
+        clauses = [c.strip() for c in found.group(1).split(";")]
+        if not INTERNAL_MARK.search(found.group(1)):
+            return found.group(0)
+        if INTERNAL_MARK.search(clauses[0]):
+            return ""
+        kept = [c for c in clauses if not INTERNAL_MARK.search(c)]
+        return f" ({'; '.join(kept)})"
+    return INNER_PARENTHESIS.sub(keep, str(value or ""))
 
 
 def text(markdown: str) -> str:
@@ -39,8 +57,8 @@ def text(markdown: str) -> str:
 
 
 def public_text(value: str) -> str:
-    """Row text for a public card: links reduced to their labels, working-log tags and private-record placeholders removed."""
-    plain = PRIVATE_RECORD.sub("", INTERNAL_TAG.sub("", str(value or "")))
+    """Row text for a public card: links reduced to their labels, working-log tags, private-record placeholders and internal parentheses removed."""
+    plain = strip_internal_parentheses(PRIVATE_RECORD.sub("", INTERNAL_TAG.sub("", str(value or ""))))
     return re.sub(r"\s+([.;,:])", r"\1", text(plain)).strip()
 
 
@@ -160,7 +178,7 @@ def programme_cards(dr: Path):
         dossier = f"continuous_compounds/{slug}/README.md"
         if (dr / dossier).is_file():
             links = {dossier: "Full dossier", **links}
-        cards[slug] = dict(name=name[0].upper() + name[1:], strand=strand, question=question, result=text(lead), group=group, links=links,
+        cards[slug] = dict(name=name[0].upper() + name[1:], strand=strand, question=question, result=public_text(lead), group=group, links=links,
                            decision=decision_phrase(label) if group == "deferred" else "")
 
     # A newly published README can appear before the next checkpoint update.

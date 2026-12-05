@@ -1,0 +1,7 @@
+# Topiramate: source-reviewed corrections of 2026-12-05
+
+Research use only. Not medical advice. No dose, regimen, concentration or exposure figure of any drug is written here. This note is dated; earlier text of the dossier is not edited. The register checkpoint line of this compound was reworded on 2026-12-05 after a cold reading of its public card (ADV-544) and a source re-check (ADV-546, `advisor_pilot_20261113/ADV-546/ADV-546_result.md`, which holds the old / new / locator table of every sentence).
+
+**Referents added and two claims moved out of the card text.** Mouse hippocampal nuclei (README of this folder); the infant trial is PMID 20089937 (abstract: double-blind, placebo-controlled, infants with refractory partial-onset seizures); the amygdala study is PMID 19417176 (abstract: rat basolateral amygdala slices; a GluK1 agonist enhanced spontaneous and suppressed evoked inhibitory currents, and topiramate suppressed the first and blocked the second); the single-child sentence is PMID 39101447 (full text re-opened: about three months without recurrence on the first regimen, topiramate added after a tonic episode, about three months again, spasms at eight months). The mouse neocortex reversal-potential sentence and the 13-child cohort sentence remain in `circuit.md` and `clinical_timeline.md`; they were the least-loss claims to leave the card's found paragraph (92 words before and after).
+
+**Not re-opened.** The serum CO₂ clause is not in the trial abstract and was kept as written.
