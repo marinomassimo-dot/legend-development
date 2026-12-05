@@ -52,3 +52,17 @@ Research use only. Not medical advice. No dose, regimen, concentration or exposu
 | R-5 | no strand line; disposition printed twice | not changed | The strand line comes from a numbered row of the programme table that relutrigine does not have (a new row is a scope decision, not a wording fix). The repeat of the whole lead inside the collapsed block is the generator's design for every card (`render_card`), not edited |
 
 State after this round: R-1, R-2, R-3, R-4 settled; R-5 not settled.
+
+## Repair round of 2026-12-05 (ADV-517, after the second blind reading of ADV-512; dated addition, nothing above is edited)
+
+Research use only; not medical advice; no amount of any drug is written here. Every item was re-read against its source before the card text changed.
+
+| item | what changed on the card | source re-read |
+|---|---|---|
+| R-B1 (sign and replicate unit of the 5.63 mV; ADV-505 R-2) | "resting-potential difference" is now "difference in resting membrane potential, the knockout neurons being more depolarised (40 cells from 15 animals against 13 cells from 5 animals ...)"; the Mistry preparation now says "10 neurons at each age"; "resting membrane potential" is used so that it does not collide with block "at rest" (a channel state) | Breton 2021 (PMID 34634460, PMC8609180) Table 1, layer II/III pyramidal neurons, mice aged postnatal days 13 to 17, both sexes: control (S-WT) -79.25 +/- 1.99 mV, knockout (S-KO) -73.62 +/- 1.36 mV (p < 0.05), N (cells/animals) 13/5 and 40/15; text "resting membrane potential was depolarized"; Mistry 2014 (PMID 24434335, PMC3968814) Table 4, F1.WT hippocampal neurons: n 10 at postnatal days 14-15 and 10 at 21-24, recordings at room temperature |
+| R-B2 | one clause on why the F1651C table is on the card: a different channel and a disease variant, not a WWOX result, kept because a sponsor-slide claim about variant classes could not be checked | Berecki 2024 (PMID 38939966, PMC11706276) Table 1 (unchanged); the sponsor-slide row of this delta (slides 69-71: "variant classes") |
+| R-B3 | one name for the quantity: "persistent (late) current" at first use, "persistent current" and "persistent-to-peak ratio" after; the repeated-stimulation two-fold arm now says it comes from a fit whose maximal block is 75% | Kahlig 2022 (PMID 35037706, PMC9304232) Table 1: use-dependent block at 10 Hz "MAX = 75%", ratio to persistent 2 |
+| R-B4 | after the trial sentence: "the inclusion lines of that record name no gene. This card makes no statement about who could take part." | ClinicalTrials.gov API v2 record NCT07010471 fetched 2026-12-05: active, not recruiting; last update posted 2026-08-04; primary completion 2026-12 (estimated); inclusion lines name a documented developmental and epileptic encephalopathy and no gene; "WWOX" absent from the whole record |
+| R-5 (strand line, Research question line) | **not settled**: relutrigine has no numbered row in the programme table of `continuous_compounds/README.md`; a new numbered row is a scope decision (reported to ADV, not made here) | n/a |
+
+State after this round (items on this card): R-B1, R-B2, R-B3, R-B4 settled; ADV-505 R-2 settled with R-B1; R-5 still not settled.
