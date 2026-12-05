@@ -1,0 +1,6 @@
+brivaracetam: card 107 words; first block 55; found paragraph 31 words / 254 chars; detail 40; blocks ['What the analysis found', 'What would move it forward']
+l_leucine: card 129 words; first block 70; found paragraph 35 words / 229 chars; detail 44; blocks ['Decision', 'What the analysis found', 'What would move it forward']
+l_ergothioneine: card 96 words; first block 51; found paragraph 19 words / 137 chars; detail 32; blocks ['Decision', 'What the analysis found', 'What would move it forward']
+sodium_dichloroacetate: card 243 words; first block 62; found paragraph 0 words / 0 chars; detail 164; blocks ['Why it matters', 'What is still uncertain', 'What would move it forward']
+topiramate: card 145 words; first block 120; found paragraph 92 words / 663 chars; detail 15; blocks ['Decision', 'What the analysis found', 'What would move it forward']
+dimethyl_fumarate: card 133 words; first block 73; found paragraph 43 words / 314 chars; detail 45; blocks ['What the analysis found', 'What would move it forward']

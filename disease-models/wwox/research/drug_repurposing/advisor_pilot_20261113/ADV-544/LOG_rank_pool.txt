@@ -1,0 +1,20 @@
+pool A minus (b): 18
+rank | slug | tag | cell located in | distinct link targets in cell | PMIDs in cell | rendered links | card words
+1 | d_biotin | Follow-up deferred | checkpoint | 1 | 0 | 2 | 87
+2 | decanoic_acid | Follow-up deferred | checkpoint | 1 | 0 | 2 | 87
+3 | inosine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 85
+4 | ivabradine | Targeted comparison | checkpoint | 1 | 0 | 2 | 68
+5 | l_carnosine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 79
+6 | l_citrulline | Follow-up deferred | checkpoint | 1 | 0 | 2 | 82
+7 | l_glutamine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 77
+8 | l_serine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 79
+9 | myo_inositol | Follow-up deferred | checkpoint | 1 | 0 | 2 | 93
+10 | phosphopantetheine | Targeted comparison | checkpoint | 1 | 0 | 2 | 101
+11 | potassium_bromide | Follow-up deferred | checkpoint | 1 | 0 | 2 | 84
+12 | pyridoxine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 75
+13 | r_lipoic_acid | Follow-up deferred | checkpoint | 1 | 0 | 2 | 82
+14 | sodium_selenite | Follow-up deferred | checkpoint | 1 | 0 | 2 | 100
+15 | triacetin | Follow-up deferred | checkpoint | 1 | 0 | 2 | 80
+16 | ubiquinol | Follow-up deferred | checkpoint | 1 | 0 | 2 | 95
+17 | uridine_triacetate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 97
+18 | fosmetpantotenate | Targeted comparison | checkpoint | 1 | 0 | 1 | 111

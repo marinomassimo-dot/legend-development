@@ -1,0 +1,228 @@
+pool A minus (b): 226
+rank | slug | tag | cell | targets | PMIDs | rendered | words | tier | hit folders/files
+1 | riboflavin | Follow-up deferred | checkpoint | 4 | 1 | 5 | 171 | excluded | ADV-541;ADV-542
+2 | brivaracetam | Follow-up deferred | checkpoint | 4 | 0 | 4 | 107 | B | ADV-486_result.md
+3 | citicoline | Follow-up deferred | checkpoint | 3 | 2 | 4 | 160 | excluded | ADV-541;ADV-542
+4 | l_leucine | Follow-up deferred | checkpoint | 3 | 0 | 4 | 129 | excluded | ADV-495_result.md
+5 | creatine | Follow-up deferred | checkpoint | 3 | 7 | 3 | 932 | excluded | ADV-464;ADV-466_result.md;ADV-471_result.md;ADV-473_result.md;ADV-477_result.md;ADV-480
+6 | l_ergothioneine | Follow-up deferred | checkpoint | 3 | 0 | 3 | 96 | excluded | ADV-495_result.md;ADV-499;ADV-499_result.md;ADV-510
+7 | pridopidine | Targeted comparison | checkpoint | 3 | 0 | 3 | 670 | excluded | ADV-486_result.md;ADV-491_result.md;ADV-494_result.md;ADV-495;ADV-495_result.md;ADV-499
+8 | sodium_dichloroacetate | Targeted comparison | checkpoint | 3 | 0 | 3 | 243 | excluded | ADV-476;ADV-520
+9 | topiramate | Follow-up deferred | checkpoint | 3 | 0 | 3 | 145 | excluded | ADV-473_result.md;ADV-478_result.md
+10 | soticlestat | Targeted comparison | checkpoint | 3 | 3 | 2 | 468 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-520;ADV-522_result.md;ADV-526
+11 | ganaxolone | Targeted comparison | comparison-row | 2 | 1 | 8 | 470 | excluded | ADV-464;ADV-466;ADV-466_result.md;ADV-473_result.md;ADV-477
+12 | acetazolamide | Follow-up deferred | checkpoint | 2 | 0 | 3 | 83 | excluded | ADV-473_result.md;ADV-478_result.md
+13 | acetylcysteine | Targeted comparison | checkpoint | 2 | 0 | 3 | 99 | B | ADV-486_result.md;ADV-520
+14 | ambroxol | Follow-up deferred | checkpoint | 2 | 0 | 3 | 96 | excluded | ADV-520;ADV-540
+15 | anakinra | Targeted comparison | checkpoint | 2 | 0 | 3 | 120 | B | ADV-520
+16 | cenobamate | Targeted comparison | checkpoint | 2 | 0 | 3 | 90 | excluded | ADV-476;ADV-486_result.md;ADV-494_result.md;ADV-519_result.md
+17 | d_bhb | Follow-up deferred | checkpoint | 2 | 0 | 3 | 83 | excluded | ADV-541
+18 | dimethyl_fumarate | Targeted comparison | checkpoint | 2 | 0 | 3 | 133 | B | ADV-520
+19 | docosahexaenoic_acid | Follow-up deferred | checkpoint | 2 | 0 | 3 | 47 | excluded | ADV-541
+20 | fenfluramine | Follow-up deferred | checkpoint | 2 | 4 | 3 | 559 | excluded | ADV-486_result.md;ADV-491_result.md;ADV-494_result.md;ADV-495;ADV-495_result.md;ADV-499
+21 | lacosamide | Follow-up deferred | checkpoint | 2 | 4 | 3 | 320 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-525_result.md;ADV-527;ADV-527_result.md
+22 | lamotrigine | Follow-up deferred | checkpoint | 2 | 0 | 3 | 104 | excluded | ADV-476_result.md;ADV-529;ADV-529_result.md;ADV-531_result.md;ADV-532
+23 | levocarnitine | Follow-up deferred | checkpoint | 2 | 1 | 3 | 142 | excluded | ADV-541;ADV-542
+24 | metformin | Targeted comparison | checkpoint | 2 | 0 | 3 | 123 | excluded | ADV-473_result.md;ADV-478_result.md;ADV-520
+25 | n_acetylneuraminic_acid | Targeted comparison | checkpoint | 2 | 0 | 3 | 112 | B | ADV-520
+26 | ribitol | Targeted comparison | checkpoint | 2 | 0 | 3 | 109 | B | ADV-520
+27 | rt001 | Targeted comparison | checkpoint | 2 | 0 | 3 | 119 | B | ADV-520
+28 | rufinamide | Follow-up deferred | checkpoint | 2 | 4 | 3 | 309 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-525_result.md;ADV-527;ADV-527_result.md
+29 | sapropterin | Targeted comparison | checkpoint | 2 | 0 | 3 | 128 | B | ADV-520
+30 | stiripentol | Follow-up deferred | checkpoint | 2 | 0 | 3 | 617 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-496_result.md;ADV-500;ADV-500_result.md;ADV-505
+31 | sultiame | Targeted comparison | checkpoint | 2 | 0 | 3 | 118 | B | ADV-520
+32 | tiagabine | Follow-up deferred | checkpoint | 2 | 6 | 3 | 350 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-525_result.md;ADV-527;ADV-527_result.md
+33 | tideglusib | Targeted comparison | comparison-row | 2 | 2 | 3 | 941 | excluded | ADV-464;ADV-466;ADV-466_result.md;ADV-477
+34 | tocopheryl_acetate | Follow-up deferred | checkpoint | 2 | 4 | 3 | 212 | excluded | ADV-541;ADV-542
+35 | triheptanoin | Follow-up deferred | checkpoint | 2 | 0 | 3 | 81 | B | ADV-486_result.md
+36 | acamprosate_calcium | Targeted comparison | checkpoint | 2 | 0 | 2 | 122 | B | ADV-520
+37 | acetyl_l_carnitine | Follow-up deferred | checkpoint | 2 | 0 | 2 | 115 | excluded | ADV-476;ADV-520;ADV-520_result.md
+38 | allopurinol | Follow-up deferred | checkpoint | 2 | 0 | 2 | 110 | excluded | ADV-476;ADV-520;ADV-520_result.md
+39 | baclofen | Follow-up deferred | checkpoint | 2 | 0 | 2 | 111 | A | 
+40 | baricitinib | Targeted comparison | checkpoint | 2 | 0 | 2 | 748 | excluded | ADV-464;ADV-466_result.md;ADV-477_result.md;ADV-480;ADV-480_result.md
+41 | bexicaserin | Targeted comparison | checkpoint | 2 | 3 | 2 | 440 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-520;ADV-522_result.md;ADV-526
+42 | carisbamate | Targeted comparison | checkpoint | 2 | 6 | 2 | 484 | excluded | ADV-476;ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-520;ADV-522_result.md
+43 | d_cycloserine | Targeted comparison | checkpoint | 2 | 0 | 2 | 102 | excluded | ADV-469;ADV-520;ADV-520_result.md
+44 | d_galactose | Follow-up deferred | checkpoint | 2 | 0 | 2 | 88 | excluded | ADV-541
+45 | dantrolene | Targeted comparison | checkpoint | 2 | 0 | 2 | 169 | excluded | ADV-476;ADV-515_result.md
+46 | diazoxide | Targeted comparison | checkpoint | 2 | 0 | 2 | 110 | B | ADV-520
+47 | ebselen | Targeted comparison | checkpoint | 2 | 0 | 2 | 97 | B | ADV-520
+48 | felbamate | Targeted comparison | checkpoint | 2 | 3 | 2 | 492 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-520;ADV-522_result.md;ADV-526
+49 | fingolimod | Targeted comparison | checkpoint | 2 | 0 | 2 | 776 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-496_result.md;ADV-500;ADV-500_result.md;ADV-505
+50 | gamma_glutamylcysteine | Follow-up deferred | checkpoint | 2 | 0 | 2 | 127 | B | ADV-520;ADV-520_result.md
+51 | glycine | Follow-up deferred | checkpoint | 2 | 0 | 2 | 69 | excluded | ADV-469;ADV-520;ADV-520_result.md;ADV-535
+52 | guanfacine | Targeted comparison | checkpoint | 2 | 0 | 2 | 127 | B | ADV-520
+53 | idebenone | Follow-up deferred | checkpoint | 2 | 0 | 2 | 111 | excluded | ADV-476_result.md
+54 | l_tryptophan | Follow-up deferred | checkpoint | 2 | 0 | 2 | 93 | B | ADV-520;ADV-520_result.md
+55 | lithium | Targeted comparison | comparison-row | 2 | 4 | 2 | 434 | excluded | ADV-464;ADV-466;ADV-466_result.md;ADV-473_result.md;ADV-477
+56 | melatonin | Targeted comparison | checkpoint | 2 | 0 | 2 | 111 | B | ADV-520;ADV-520_result.md
+57 | miglustat | Follow-up deferred | checkpoint | 2 | 0 | 2 | 114 | B | ADV-520;ADV-520_result.md
+58 | n_acetyl_d_mannosamine | Targeted comparison | checkpoint | 2 | 0 | 2 | 90 | excluded | ADV-464;ADV-487;ADV-520
+59 | nicotinic_acid | Targeted comparison | checkpoint | 2 | 0 | 2 | 100 | B | ADV-520
+60 | phenytoin | Targeted comparison | checkpoint | 2 | 0 | 2 | 130 | excluded | ADV-476_result.md;ADV-520;ADV-525_result.md;ADV-528_result.md;ADV-529;ADV-529_result.md
+61 | pitolisant | Targeted comparison | checkpoint | 2 | 0 | 2 | 111 | B | ADV-520
+62 | relutrigine | Targeted comparison | checkpoint | 2 | 0 | 2 | 597 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-496_result.md;ADV-500;ADV-500_result.md;ADV-505
+63 | riluzole | Targeted comparison | checkpoint | 2 | 0 | 2 | 106 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-520
+64 | sobetirome | Targeted comparison | checkpoint | 2 | 0 | 2 | 120 | B | ADV-520
+65 | sodium_lactate | Targeted comparison | checkpoint | 2 | 0 | 2 | 112 | B | ADV-520
+66 | trehalose | Follow-up deferred | checkpoint | 2 | 0 | 2 | 120 | excluded | ADV-476
+67 | tudca | Follow-up deferred | checkpoint | 2 | 0 | 2 | 116 | excluded | ADV-500_result.md
+68 | urolithin_a | Follow-up deferred | checkpoint | 2 | 0 | 2 | 114 | B | ADV-520;ADV-520_result.md
+69 | vatiquinone | Targeted comparison | checkpoint | 2 | 0 | 2 | 116 | B | ADV-520
+70 | zinc_acetate | Targeted comparison | checkpoint | 2 | 0 | 2 | 160 | excluded | ADV-515_result.md;ADV-520
+71 | acetoacetate | Targeted comparison | checkpoint | 2 | 0 | 1 | 184 | excluded | ADV-476_result.md;ADV-500_result.md;ADV-520;ADV-520_result.md
+72 | agmatine | Targeted comparison | checkpoint | 2 | 0 | 1 | 177 | B | ADV-520
+73 | alpha_tocotrienol | Targeted comparison | checkpoint | 2 | 0 | 1 | 183 | B | ADV-520
+74 | amiloride | Targeted comparison | checkpoint | 2 | 0 | 1 | 175 | B | ADV-520_result.md
+75 | aminolevulinic_acid | Targeted comparison | checkpoint | 2 | 0 | 1 | 177 | B | ADV-520
+76 | batyl_alcohol | Targeted comparison | checkpoint | 2 | 0 | 1 | 153 | B | ADV-520_result.md
+77 | bexarotene | Targeted comparison | checkpoint | 2 | 0 | 1 | 188 | B | ADV-520_result.md
+78 | calcitriol | Targeted comparison | checkpoint | 2 | 1 | 1 | 340 | excluded | ADV-476_result.md;ADV-488_result.md;ADV-489;ADV-489_result.md;ADV-493
+79 | ceftriaxone | Targeted comparison | checkpoint | 2 | 0 | 1 | 164 | B | ADV-520
+80 | chlorzoxazone | Targeted comparison | checkpoint | 2 | 0 | 1 | 162 | B | ADV-520
+81 | cilostazol | Targeted comparison | checkpoint | 2 | 0 | 1 | 184 | B | ADV-520
+82 | dalfampridine | Targeted comparison | checkpoint | 2 | 0 | 1 | 219 | B | ADV-520
+83 | darigabat | Targeted comparison | checkpoint | 2 | 0 | 1 | 169 | excluded | ADV-476;ADV-520
+84 | dimethylglycine | Targeted comparison | comparison-row | 2 | 0 | 1 | 179 | B | ADV-520;ADV-520_result.md
+85 | etifoxine | Targeted comparison | checkpoint | 2 | 0 | 1 | 192 | excluded | ADV-476_result.md;ADV-520
+86 | felodipine | Targeted comparison | checkpoint | 2 | 0 | 1 | 159 | excluded | ADV-485_result.md;ADV-490;ADV-490_result.md;ADV-520_result.md
+87 | fenofibrate | Targeted comparison | checkpoint | 2 | 0 | 1 | 181 | excluded | ADV-476_result.md;ADV-500_result.md;ADV-520
+88 | fructose_bisphosphate | Targeted comparison | checkpoint | 2 | 0 | 1 | 173 | excluded | ADV-476;ADV-520
+89 | huperzine_a | Targeted comparison | checkpoint | 2 | 0 | 1 | 162 | B | ADV-520_result.md
+90 | istradefylline | Targeted comparison | checkpoint | 2 | 0 | 1 | 184 | B | ADV-520
+91 | l_fucose | Targeted comparison | checkpoint | 2 | 0 | 1 | 112 | B | ADV-520
+92 | l_valine | Targeted comparison | checkpoint | 2 | 0 | 1 | 116 | B | ADV-520
+93 | mitapivat | Targeted comparison | checkpoint | 2 | 0 | 1 | 160 | B | ADV-520
+94 | montelukast | Targeted comparison | checkpoint | 2 | 0 | 1 | 183 | B | ADV-520
+95 | nervonic_acid | Targeted comparison | checkpoint | 2 | 0 | 1 | 191 | B | ADV-520
+96 | oxaloacetate | Targeted comparison | checkpoint | 2 | 0 | 1 | 189 | excluded | ADV-476;ADV-520
+97 | padsevonil | Targeted comparison | checkpoint | 2 | 0 | 1 | 190 | B | ADV-520
+98 | piracetam | Targeted comparison | checkpoint | 2 | 0 | 1 | 174 | excluded | ADV-520;ADV-527_result.md;ADV-532;ADV-532_result.md;ADV-533;ADV-533_result.md
+99 | suvorexant | Targeted comparison | checkpoint | 2 | 0 | 1 | 186 | B | ADV-520
+100 | verapamil | Targeted comparison | checkpoint | 2 | 0 | 1 | 196 | B | ADV-520
+101 | ethosuximide | Targeted comparison | checkpoint | 1 | 0 | 7 | 194 | excluded | ADV-469;ADV-469_result.md;ADV-477
+102 | memantine | Lower-priority follow-up | comparison-row | 1 | 0 | 5 | 178 | excluded | ADV-469;ADV-508_result.md;ADV-540
+103 | perampanel | Targeted comparison | checkpoint | 1 | 0 | 5 | 1636 | excluded | ADV-464;ADV-464_result.md;ADV-466;ADV-466_result.md;ADV-468;ADV-468_result.md
+104 | clemastine | Targeted comparison | checkpoint | 1 | 0 | 4 | 224 | excluded | ADV-476_result.md
+105 | ademetionine | Targeted comparison | checkpoint | 1 | 0 | 2 | 91 | B | ADV-520
+106 | betaine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 127 | excluded | ADV-515_result.md;ADV-537
+107 | caffeine_citrate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 93 | excluded | ADV-520;ADV-540
+108 | calcium_alpha_ketoglutarate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 99 | excluded | ADV-541
+109 | cannabidiol | Follow-up deferred | checkpoint | 1 | 0 | 2 | 96 | A | 
+110 | cannabidivarin | Targeted comparison | checkpoint | 1 | 0 | 2 | 104 | excluded | ADV-471;ADV-471_result.md
+111 | clobazam | Follow-up deferred | checkpoint | 1 | 0 | 2 | 102 | excluded | ADV-505;ADV-512
+112 | d_biotin | Follow-up deferred | checkpoint | 1 | 0 | 2 | 87 | A | 
+113 | d_pantothenate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 101 | excluded | ADV-541
+114 | d_ribose | Follow-up deferred | checkpoint | 1 | 0 | 2 | 89 | excluded | ADV-476;ADV-486_result.md;ADV-494_result.md;ADV-519_result.md
+115 | decanoic_acid | Follow-up deferred | checkpoint | 1 | 0 | 2 | 87 | A | 
+116 | folinic_acid | Follow-up deferred | checkpoint | 1 | 0 | 2 | 92 | excluded | ADV-537
+117 | gabapentin | Follow-up deferred | checkpoint | 1 | 0 | 2 | 78 | excluded | ADV-476
+118 | inosine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 85 | A | 
+119 | ivabradine | Targeted comparison | checkpoint | 1 | 0 | 2 | 68 | A | 
+120 | l_arginine | Targeted comparison | checkpoint | 1 | 0 | 2 | 104 | B | ADV-520
+121 | l_carnosine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 79 | A | 
+122 | l_citrulline | Follow-up deferred | checkpoint | 1 | 0 | 2 | 82 | A | 
+123 | l_glutamine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 77 | A | 
+124 | l_lysine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 87 | excluded | ADV-500_result.md
+125 | l_ornithine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 97 | B | ADV-520;ADV-520_result.md
+126 | l_serine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 79 | A | 
+127 | l_theanine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 129 | excluded | ADV-476;ADV-520;ADV-520_result.md
+128 | methylene_blue | Targeted comparison | checkpoint | 1 | 0 | 2 | 118 | B | ADV-520
+129 | minocycline | Targeted comparison | checkpoint | 1 | 0 | 2 | 117 | B | ADV-520
+130 | myo_inositol | Follow-up deferred | checkpoint | 1 | 0 | 2 | 93 | A | 
+131 | n_acetylcysteine_amide | Targeted comparison | checkpoint | 1 | 0 | 2 | 116 | B | ADV-520
+132 | n_acetylglucosamine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 131 | B | ADV-520;ADV-520_result.md
+133 | nicotinamide | Targeted comparison | checkpoint | 1 | 0 | 2 | 190 | excluded | ADV-476_result.md;ADV-515_result.md;ADV-520;ADV-537
+134 | olesoxime | Targeted comparison | checkpoint | 1 | 0 | 2 | 108 | B | ADV-520
+135 | omaveloxolone | Targeted comparison | checkpoint | 1 | 0 | 2 | 125 | B | ADV-520
+136 | phosphopantetheine | Targeted comparison | checkpoint | 1 | 0 | 2 | 101 | A | 
+137 | potassium_bromide | Follow-up deferred | checkpoint | 1 | 0 | 2 | 84 | A | 
+138 | pregabalin | Targeted comparison | checkpoint | 1 | 0 | 2 | 102 | excluded | ADV-482_result.md;ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-520;ADV-527_result.md
+139 | pregnenolone | Targeted comparison | checkpoint | 1 | 0 | 2 | 110 | B | ADV-520
+140 | primidone | Targeted comparison | checkpoint | 1 | 0 | 2 | 116 | B | ADV-520
+141 | pyridoxine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 75 | A | 
+142 | r_lipoic_acid | Follow-up deferred | checkpoint | 1 | 0 | 2 | 82 | A | 
+143 | radiprodil | Targeted comparison | checkpoint | 1 | 0 | 2 | 567 | excluded | ADV-464;ADV-464_result.md;ADV-466;ADV-466_result.md;ADV-468;ADV-468_result.md
+144 | sodium_benzoate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 111 | excluded | ADV-471_result.md;ADV-476
+145 | sodium_pyruvate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 87 | excluded | ADV-471;ADV-476
+146 | sodium_selenite | Follow-up deferred | checkpoint | 1 | 0 | 2 | 100 | A | 
+147 | spermidine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 108 | B | ADV-520;ADV-520_result.md
+148 | sulforaphane | Follow-up deferred | checkpoint | 1 | 0 | 2 | 89 | excluded | ADV-476_result.md
+149 | thiamine | Follow-up deferred | checkpoint | 1 | 0 | 2 | 85 | A | 
+150 | triacetin | Follow-up deferred | checkpoint | 1 | 0 | 2 | 80 | A | 
+151 | ubiquinol | Follow-up deferred | checkpoint | 1 | 0 | 2 | 95 | A | 
+152 | uridine_triacetate | Follow-up deferred | checkpoint | 1 | 0 | 2 | 97 | A | 
+153 | vigabatrin | Follow-up deferred | checkpoint | 1 | 0 | 2 | 139 | excluded | ADV-476;ADV-480_result.md;ADV-515_result.md
+154 | zonisamide | Follow-up deferred | checkpoint | 1 | 0 | 2 | 84 | B | ADV-486_result.md
+155 | acadesine | Targeted comparison | checkpoint | 1 | 0 | 1 | 116 | B | ADV-520
+156 | acipimox | Targeted comparison | checkpoint | 1 | 0 | 1 | 168 | excluded | ADV-476;ADV-520
+157 | alpha_gpc | Targeted comparison | checkpoint | 1 | 0 | 1 | 156 | B | ADV-520
+158 | amantadine | Follow-up deferred | checkpoint | 1 | 0 | 1 | 135 | B | ADV-520_result.md
+159 | amlexanox | Targeted comparison | comparison-row | 1 | 1 | 1 | 325 | excluded | ADV-464;ADV-464_result.md;ADV-476_result.md;ADV-480
+160 | anserine | Targeted comparison | checkpoint | 1 | 0 | 1 | 186 | B | ADV-520
+161 | azetukalner | Targeted comparison | checkpoint | 1 | 0 | 1 | 91 | B | ADV-520
+162 | benfotiamine | Targeted comparison | checkpoint | 1 | 0 | 1 | 96 | B | ADV-520
+163 | beta_alanine | Targeted comparison | checkpoint | 1 | 0 | 1 | 168 | excluded | ADV-515_result.md;ADV-520
+164 | btx_a51 | Targeted comparison | comparison-row | 1 | 1 | 1 | 314 | excluded | ADV-464;ADV-464_result.md;ADV-476_result.md;ADV-480
+165 | carabersat | Targeted comparison | checkpoint | 1 | 0 | 1 | 167 | B | ADV-520
+166 | carbamazepine | Targeted comparison | checkpoint | 1 | 0 | 1 | 146 | excluded | ADV-476_result.md;ADV-520
+167 | carglumic_acid | Targeted comparison | checkpoint | 1 | 0 | 1 | 109 | B | ADV-520
+168 | celecoxib | Targeted comparison | checkpoint | 1 | 0 | 1 | 116 | B | ADV-520
+169 | clemizole | Targeted comparison | checkpoint | 1 | 0 | 1 | 59 | B | ADV-520
+170 | clonazepam | Targeted comparison | checkpoint | 1 | 0 | 1 | 178 | B | ADV-520
+171 | copper_histidinate | Follow-up deferred | checkpoint | 1 | 0 | 1 | 109 | excluded | ADV-471;ADV-471_result.md;ADV-520;ADV-520_result.md
+172 | cysteamine_bitartrate | Targeted comparison | checkpoint | 1 | 0 | 1 | 109 | B | ADV-520
+173 | deferiprone | Follow-up deferred | checkpoint | 1 | 0 | 1 | 94 | excluded | ADV-469;ADV-472;ADV-483;ADV-520;ADV-520_result.md
+174 | dextromethorphan | Targeted comparison | checkpoint | 1 | 0 | 1 | 101 | B | ADV-520
+175 | dichlorphenamide | Targeted comparison | checkpoint | 1 | 0 | 1 | 153 | B | ADV-520
+176 | dipyridamole | Targeted comparison | checkpoint | 1 | 0 | 1 | 111 | B | ADV-520
+177 | diranersen | Assessment available | comparison-row | 1 | 7 | 1 | 594 | excluded | ADV-464;ADV-464_result.md;ADV-485_result.md;ADV-490
+178 | doxecitine | Targeted comparison | checkpoint | 1 | 0 | 1 | 114 | B | ADV-520
+179 | edaravone | Targeted comparison | checkpoint | 1 | 0 | 1 | 114 | B | ADV-520
+180 | epalrestat | Targeted comparison | checkpoint | 1 | 0 | 1 | 120 | B | ADV-520
+181 | es_481 | Targeted comparison | checkpoint | 1 | 0 | 1 | 64 | excluded | ADV-482_result.md;ADV-520
+182 | fasudil | Targeted comparison | checkpoint | 1 | 0 | 1 | 107 | excluded | ADV-486_result.md;ADV-494_result.md;ADV-519_result.md;ADV-520
+183 | fosmetpantotenate | Targeted comparison | checkpoint | 1 | 0 | 1 | 111 | A | 
+184 | geranylgeraniol | Targeted comparison | checkpoint | 1 | 0 | 1 | 132 | B | ADV-520
+185 | guanosine | Follow-up deferred | checkpoint | 1 | 0 | 1 | 88 | B | ADV-520;ADV-520_result.md
+186 | ibudilast | Follow-up deferred | checkpoint | 1 | 0 | 1 | 133 | B | ADV-520;ADV-520_result.md
+187 | jbpos0101 | Follow-up deferred | checkpoint | 1 | 0 | 1 | 103 | B | ADV-520;ADV-520_result.md
+188 | ketamine | Targeted comparison | checkpoint | 1 | 0 | 1 | 154 | excluded | ADV-540
+189 | l_4_chlorokynurenine | Targeted comparison | checkpoint | 1 | 0 | 1 | 172 | B | ADV-520
+190 | l_asparagine | Follow-up deferred | checkpoint | 1 | 0 | 1 | 97 | B | ADV-520;ADV-520_result.md
+191 | l_histidine | Targeted comparison | checkpoint | 1 | 0 | 1 | 159 | B | ADV-520
+192 | l_threonine | Targeted comparison | checkpoint | 1 | 0 | 1 | 174 | B | ADV-520
+193 | losigamone | Targeted comparison | checkpoint | 1 | 0 | 1 | 163 | excluded | ADV-476;ADV-520
+194 | lutein | Targeted comparison | checkpoint | 1 | 0 | 1 | 184 | B | ADV-520
+195 | mavoglurant | Targeted comparison | checkpoint | 1 | 0 | 1 | 92 | excluded | ADV-476;ADV-520
+196 | meclizine | Targeted comparison | checkpoint | 1 | 0 | 1 | 193 | B | ADV-520
+197 | mefloquine | Targeted comparison | checkpoint | 1 | 0 | 1 | 118 | B | ADV-520_result.md
+198 | menaquinone_4 | Targeted comparison | checkpoint | 1 | 0 | 1 | 105 | B | ADV-520
+199 | methsuximide | Targeted comparison | checkpoint | 1 | 0 | 1 | 115 | B | ADV-520;ADV-520_result.md
+200 | mitoquinone | Targeted comparison | checkpoint | 1 | 0 | 1 | 108 | B | ADV-520
+201 | nalfurafine | Targeted comparison | checkpoint | 1 | 0 | 1 | 177 | excluded | ADV-476;ADV-476_result.md;ADV-520;ADV-520_result.md
+202 | ov329 | Targeted comparison | checkpoint | 1 | 0 | 1 | 338 | excluded | ADV-474;ADV-474_result.md;ADV-475_result.md;ADV-476;ADV-476_result.md;ADV-488_result.md
+203 | oxytocin | Targeted comparison | checkpoint | 1 | 0 | 1 | 120 | B | ADV-520
+204 | palmitoyl_oleoyl_phosphatidylserine | Follow-up deferred | checkpoint | 1 | 0 | 1 | 107 | B | ADV-520;ADV-520_result.md
+205 | pantethine | Follow-up deferred | checkpoint | 1 | 0 | 1 | 115 | B | ADV-520;ADV-520_result.md
+206 | potassium_citrate | Targeted comparison | checkpoint | 1 | 0 | 1 | 97 | B | ADV-520
+207 | probenecid | Follow-up deferred | checkpoint | 1 | 0 | 1 | 97 | B | ADV-520;ADV-520_result.md
+208 | procysteine | Targeted comparison | checkpoint | 1 | 0 | 1 | 163 | B | ADV-520
+209 | proglumide | Targeted comparison | checkpoint | 1 | 0 | 1 | 171 | B | ADV-520
+210 | propionate | Targeted comparison | checkpoint | 1 | 0 | 1 | 180 | excluded | ADV-520;ADV-537
+211 | pyridoxamine | Targeted comparison | checkpoint | 1 | 0 | 1 | 200 | B | ADV-520;ADV-520_result.md
+212 | pyrroloquinoline_quinone | Targeted comparison | checkpoint | 1 | 0 | 1 | 150 | B | ADV-520
+213 | remacemide | Targeted comparison | checkpoint | 1 | 0 | 1 | 180 | B | ADV-520
+214 | rilmenidine | Targeted comparison | checkpoint | 1 | 0 | 1 | 185 | B | ADV-520
+215 | roflumilast | Targeted comparison | checkpoint | 1 | 0 | 1 | 181 | B | ADV-520
+216 | safinamide | Targeted comparison | checkpoint | 1 | 0 | 1 | 110 | B | ADV-520
+217 | salbutamol | Targeted comparison | checkpoint | 1 | 0 | 1 | 196 | excluded | ADV-476_result.md;ADV-520
+218 | sarcosine | Targeted comparison | checkpoint | 1 | 0 | 1 | 113 | excluded | ADV-469;ADV-520
+219 | sodium_phenylbutyrate | Follow-up deferred | checkpoint | 1 | 0 | 1 | 122 | excluded | ADV-476_result.md;ADV-520;ADV-520_result.md
+220 | sodium_selenate | Targeted comparison | checkpoint | 1 | 0 | 1 | 98 | excluded | ADV-485_result.md;ADV-490_result.md;ADV-520
+221 | terazosin | Targeted comparison | checkpoint | 1 | 0 | 1 | 175 | B | ADV-520
+222 | tezampanel | Targeted comparison | checkpoint | 1 | 0 | 1 | 161 | B | ADV-520
+223 | trimetazidine | Targeted comparison | checkpoint | 1 | 0 | 1 | 187 | B | ADV-520
+224 | two_deoxy_d_glucose | Targeted comparison | checkpoint | 1 | 0 | 1 | 104 | excluded | ADV-476;ADV-520
+225 | ursolic_acid | Targeted comparison | checkpoint | 1 | 0 | 1 | 109 | B | ADV-520
+226 | valnoctamide | Targeted comparison | checkpoint | 1 | 0 | 1 | 177 | B | ADV-520
