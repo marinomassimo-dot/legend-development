@@ -1,0 +1,71 @@
+==================== sapropterin
+TAG: Targeted comparison
+TITLE: Sapropterin dihydrochloride
+STRAND: biopterin redox state and nitric oxide coupling
+[What the analysis found] Retain as a conditional preclinical cofactor probe; no pediatric WWOX trial priority is assigned now. The low hippocampal planning scenario is below the published electrochemical BH4 quantification limit, and the more sensitive LC–MS/MS comparison can become limited by BH2 dilution and handling oxidation.   (306 chars, 43 words)
+[What would move it forward] Reopen for paired matrix recovery at known P17 input and a local BH4 response or reversible cofactor deficit.   (109 chars, 18 words)
+CARD LINKS: [('Link to this analysis', '#analysis-sapropterin')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question At fixed local arginine, does restoration of reduced biopterin improve paired NOS products and circuit recovery, or does a different redox or monoamine effect explain the result?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/sapropterin/README.md
+DETAIL LINK: label='Assay margin and disposition' -> REPO:continuous_compounds/sapropterin/juvenile_assay_and_disposition_20261127.md
+DETAIL LINK: label='Exposure and NOS comparison' -> REPO:continuous_compounds/sapropterin/exposure_and_nos_coupling_20261127.md
+==================== metformin
+TAG: Targeted comparison
+TITLE: Metformin hydrochloride
+STRAND: energy sensing and developmental myelin
+[What the analysis found] Retain as a conditional AMPK/lipid-synthesis comparator; no pediatric WWOX trial priority is assigned now. PSENEN RNA falls in the assigned neuronal pools and rises in OPC assignments. The developmental reference detects ACC1 Ser79 and the FASN control distinguishes first ensheathment from existing sheath thickness.   (317 chars, 44 words)
+[What would move it forward] Reopen for stage- and lineage-matched parent, native substrate or flux and selective net functional improvement.   (112 chars, 15 words)
+CARD LINKS: [('Link to this analysis', '#analysis-metformin')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question At measured intracellular parent, can restoring AMPK substrate signaling recover the neuron–oligodendrocyte energy coupling required for first sheaths without depressing respiration or early recruitment?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/metformin/README.md
+DETAIL LINK: label='Native target audit and disposition' -> REPO:continuous_compounds/metformin/native_targets_and_disposition_20261127.md
+DETAIL LINK: label='Exposure and paired donor replay' -> REPO:continuous_compounds/metformin/exposure_and_ampk_20261127.md
+==================== anakinra
+TAG: Targeted comparison
+TITLE: Anakinra
+STRAND: inducible IL-1 receptor activity and cortical recurrence
+[What the analysis found] Retain as a conditional preclinical IL-1R1 probe; no pediatric WWOX trial priority is assigned now. The anti-NMDAR 60% EEG signal compares treated mice with their own baseline. Early anakinra after juvenile cortical injury did not detectably reduce late spontaneous EEG events.   (277 chars, 41 words)
+[What would move it forward] Reopen for measured native juvenile WWOX IL-1R1 activity or excess sensitivity at equal input, with selective late circuit response and preserved potentiation.   (159 chars, 22 words)
+CARD LINKS: [('Link to this analysis', '#analysis-anakinra')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question Does local receptor antagonism reduce a juvenile WWOX excess in IL-1 bioactivity and recurrence while preserving initial recruitment?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/anakinra/README.md
+DETAIL LINK: label='Disposition and reproducible comparison' -> REPO:continuous_compounds/anakinra/spontaneous_seizures_and_disposition_20261127.md
+DETAIL LINK: label='Exposure and WWOX replay' -> REPO:continuous_compounds/anakinra/csf_exposure_and_reporter_20261127.md
+==================== rt001
+TAG: Targeted comparison
+TITLE: RT001
+STRAND: 11,11-dideuterated ethyl linoleate and membrane lipid oxidation
+[What the analysis found] Retain as a conditional preclinical membrane probe; no pediatric WWOX trial priority is assigned now. Wild-type age shifts differ by intact PE species. Low D1 recovery can overlap blank under the idealized nominal isotope correction.   (233 chars, 35 words)
+[What would move it forward] Reopen for qualified low-label recovery in an age-matched neural matrix and a species-resolved WWOX PE oxidation or recovery phenotype.   (135 chars, 19 words)
+CARD LINKS: [('Link to this analysis', '#analysis-rt001')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question At equal total precursor incorporation, is the cerebral phospholipid protection confined to isotope-labeled chains or does it also extend to unlabeled species and selective WWOX functional recovery?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/rt001/README.md
+DETAIL LINK: label='Disposition and replay' -> REPO:continuous_compounds/rt001/intact_pe_and_disposition_20261127.md
+DETAIL LINK: label='Exposure and isotope audit' -> REPO:continuous_compounds/rt001/isotope_accounting_and_transfer_20261127.md
+==================== sultiame
+TAG: Targeted comparison
+TITLE: Sultiame
+STRAND: intracellular pH and activity-dependent GABA signaling
+[What the analysis found] No unselected pediatric WWOX trial is proposed now, and it is retained as a mechanistic comparator. A low nominal sodium-current bath might be reachable under some adult transfer scenarios. Free pediatric brain concentrations and an exposure-matched WWOX response are unknown.   (276 chars, 40 words)
+[What would move it forward] Reopen if a selective within-stage circuit effect preserves inhibitory recruitment, neuronal survival and ATP recovery at measured free exposure.   (145 chars, 19 words)
+CARD LINKS: [('Link to this analysis', '#analysis-sultiame')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL P: Research question Can attainable free exposure selectively affect the late GABA response in WWOX when intracellular acidification and early firing are controlled?
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/sultiame/README.md
+DETAIL LINK: label='Disposition, calculations and developmental countercheck' -> REPO:continuous_compounds/sultiame/disposition_20261126.md
+DETAIL LINK: label='Kv7 and acid–base alternatives' -> REPO:continuous_compounds/sultiame/bicarbonate_kv7_20261126.md
+==================== n_acetylneuraminic_acid
+TAG: Targeted comparison
+TITLE: Free N-acetylneuraminic acid
+STRAND: terminal sialylation and neural glycoconjugates
+[What the analysis found] No pediatric WWOX trial priority is assigned now. A comparison across donors shows why mature ganglioside and NCAM-associated chemistry must be measured separately from GM3 and the free parent. The two NANS-deficient siblings' sampled plasma maxima around [a micromolar plasma figure, redacted in this file under the no-exposure-figure rule; it is printed on the live card] leave oral CNS exposure and a WWOX-specific deficit unresolved. Retained as a tracer and mechanistic comparator.   (377 chars, 55 words)
+[What would move it forward] Does the free parent restore limiting donor and absolute products in WWOX, or does the signal diverge at Golgi access or individual branches?   (141 chars, 23 words)
+CARD LINKS: [('Link to this analysis', '#analysis-n_acetylneuraminic_acid')]
+DETAIL SUMMARY: Evidence and scientific detail
+DETAIL LINK: label='Full dossier' -> REPO:continuous_compounds/n_acetylneuraminic_acid/README.md
+DETAIL LINK: label='Exposure and decision' -> REPO:continuous_compounds/n_acetylneuraminic_acid/developmental_exposure_and_disposition_20261126.md
+DETAIL LINK: label='Donor-level countercheck' -> REPO:continuous_compounds/n_acetylneuraminic_acid/sialin_line_countercheck_20261126.md
