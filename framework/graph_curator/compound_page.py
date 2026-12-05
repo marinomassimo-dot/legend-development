@@ -1,0 +1,57 @@
+"""Accessible, standalone compound view of the two priorities and their documentary sources."""
+
+from html import escape
+from urllib.parse import quote
+
+
+def compound_page(compound, goals, dossiers, bibliography, iteration):
+    e = escape
+    panels = []
+    for key, label in (("crisi", "Epilessia post-spasmi"), ("sviluppo", "Sviluppo")):
+        if key not in goals:
+            continue
+        row = goals[key]
+        fields = (
+            ("Limite principale", row["barrier"]),
+            ("Prova che potrebbe cambiare la priorità", row["decision"]),
+            ("Motivo della qualificazione", row["qualification_basis"]),
+        )
+        details = "".join(
+            "<dt>" + title + "</dt><dd>" + e(str(value)) + "</dd>"
+            for title, value in fields
+        )
+        panels.append(
+            f'<section><h2>{label}</h2><p><strong>{e(str(row["score"]))}/100</strong> · posizione {e(str(row["rank"]))} · qualificato: {e(str(row["qualified"]))}</p><dl>{details}</dl><a href="../{e(row["record"])}">Vedi la decisione nel grafo</a></section>'
+        )
+    documents = []
+    for dossier in dossiers:
+        path = dossier["path"]
+        links = []
+        for reference in bibliography[path]:
+            number = e(reference["pmid"])
+            link = f'<a href="{e(reference["pubmed"])}">PMID {number}</a>'
+            if "source" in reference:
+                link += f' · <a href="{e(reference["source"])}">citazione alla riga {int(reference["line"])}</a>'
+            if "evidence" in reference:
+                link += f' · <a href="../atlante-wwox.html#PMID%3A{number}">riscontri nel grafo</a>'
+            links.append("<li>" + link + "</li>")
+        label = path.rsplit("/", 2)
+        title = label[-2] if label[-1].lower() == "readme.md" else label[-1]
+        citations = (
+            "<ul>" + "".join(links) + "</ul>"
+            if links
+            else "<p>Il catalogo non riporta PMID per questo documento.</p>"
+        )
+        documents.append(
+            f'<details><summary>{e(title)} · {len(links)} PMID</summary><p><a href="../{e(dossier["catalogue"])}">Apri il dossier nel catalogo</a> · {e(dossier["basis"])}</p>{citations}</details>'
+        )
+    if not documents:
+        documents.append(
+            '<p>Per questo composto manca un collegamento esplicito nel catalogo SCI_CODEX. <a href="../catalogo.html?q='
+            + quote(compound, safe="")
+            + '">Cerca il composto nelle fonti</a>.</p>'
+        )
+    title = e(compound)
+    return f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · Atlante LEGEND</title>
+<style>:root{{font:16px/1.5 system-ui,sans-serif;color:#172e28;background:#f6f7f3}}*{{box-sizing:border-box}}body{{margin:0}}header,main{{padding:1rem max(5vw,calc((100vw - 1080px)/2))}}header{{background:#163d33;color:white}}header a{{color:white}}h1,h2{{font-family:Georgia,serif;font-weight:500;line-height:1.12}}h1{{font-size:clamp(2rem,5vw,3.5rem)}}a{{color:#135e4b;text-underline-offset:3px}}.goals{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}}section,details{{background:white;border:1px solid #c3d5cb;padding:1rem;border-radius:4px}}section h2{{margin-top:0}}dt,summary{{font-weight:600}}dd{{margin:0 0 .8rem}}details{{margin:.5rem 0;overflow-wrap:anywhere}}summary{{cursor:pointer}}a:focus-visible,summary:focus-visible{{outline:3px solid #cc7800;outline-offset:2px}}</style></head>
+<body><header><a href="../">Atlante LEGEND</a></header><main><h1>{title}</h1><p>Priorità di ricerca SCI_CODEX · giro {int(iteration)} · scenario base</p><div class="goals">{"".join(panels)}</div><h2>Dossier e studi citati</h2><p>Ogni PMID apre lo studio originale. I riscontri nel grafo permettono di verificarne il ruolo quando è disponibile una scheda.</p>{"".join(documents)}</main></body></html>"""

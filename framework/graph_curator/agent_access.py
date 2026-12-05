@@ -17,7 +17,7 @@ class Atlas:
 
     def read(self, name):
         if not re.fullmatch(
-            r"(?:indice|orientamento|composti/[0-9a-f]{16}|fonti/PMID[0-9]{6,9})\.json",
+            r"(?:indice|orientamento|(?:composti|dossiers)/[0-9a-f]{16}|fonti/PMID[0-9]{6,9})\.json",
             name,
         ):
             raise ValueError("Unknown atlas resource")
@@ -102,6 +102,13 @@ def main():
     def legend_compound(name: str) -> dict:
         """Read both scores, barriers, decision, required evidence and explicitly associated dossiers for one compound."""
         return atlas.compound(name)
+
+    @server.tool()
+    def legend_dossier(dossier_id: str) -> dict:
+        """Return the PMIDs explicitly cited by an associated dossier, with available line locators and evidence cards."""
+        if not re.fullmatch("[0-9a-f]{16}", dossier_id):
+            raise ValueError("Use the dossier id from legend_compound")
+        return {**atlas.read("dossiers/" + dossier_id + ".json"), "base_url": PUBLIC}
 
     @server.tool()
     def legend_evidence(pmid: str) -> dict:

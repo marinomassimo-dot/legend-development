@@ -43,6 +43,8 @@ def evaluate(out, data, iteration):
     seen = set()
     sizes = []
     with_dossier = 0
+    checked_dossiers = {}
+    cited_pmids = set()
     for entry in index["compounds"]:
         raw_card = (out / entry["record"]).read_bytes()
         card = json.loads(raw_card)
@@ -50,6 +52,29 @@ def evaluate(out, data, iteration):
             raise ValueError("Compound from a different atlas edition")
         sizes.append(len(raw_card))
         with_dossier += bool(card.get("dossiers"))
+        if not (out / entry["record"]).with_suffix(".html").is_file():
+            raise ValueError("Missing human-readable compound card")
+        for link in card["dossiers"]:
+            record = link["record"]
+            if record not in checked_dossiers:
+                dossier = json.loads((out / record).read_bytes())
+                if (
+                    dossier["revision"] != graph["commit"]
+                    or link["path"] != dossier["path"]
+                ):
+                    raise ValueError(
+                        "Dossier differs from its declared path or revision"
+                    )
+                checked_dossiers[record] = dossier["source_indexed"]
+                for citation in dossier["references"]:
+                    if (
+                        "evidence" in citation
+                        and not (out / citation["evidence"]).is_file()
+                    ):
+                        raise ValueError(
+                            "Missing evidence card for " + citation["pmid"]
+                        )
+                    cited_pmids.add(citation["pmid"])
         for goal, row in card["goals"].items():
             k = "base", goal, entry["compound"]
             if k in seen:
@@ -66,6 +91,9 @@ def evaluate(out, data, iteration):
         verified_base_answers=len(seen),
         compounds=len(sizes),
         with_catalogued_dossier=with_dossier,
+        linked_dossiers=len(checked_dossiers),
+        indexed_linked_dossiers=sum(checked_dossiers.values()),
+        distinct_cited_pmids=len(cited_pmids),
         median_answer_bytes=statistics.median_low(sizes),
         whole_map_html_bytes=len(raw),
         orientation_bytes=(out / "orientamento.json").stat().st_size,

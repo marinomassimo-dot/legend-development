@@ -12,6 +12,7 @@ import subprocess
 import sys
 from urllib.parse import quote
 
+from compound_page import compound_page
 from catalog import Blobs, classify, keys, tree
 from portal import publish
 from published_inputs import DATA
@@ -91,6 +92,8 @@ def index_sources(db, root, files, laboratory):
         db.executemany("insert into ref values(?,?,?)", ((idx, key, 1) for key in refs))
         if note and not PARENT_ORIGIN.search(note):
             notes[idx] = note
+    db.execute("create index src_path on src(path)")
+    db.execute("create index ref_source on ref(src)")
     return notes
 
 
@@ -152,7 +155,67 @@ def evidence_files(out, graph):
         )
 
 
-def dashboard(out, state, graph):
+def dossier_records(out, db, graph):
+    """Export references declared by an associated dossier, separately from scored findings."""
+    records = {}
+    bibliography = {}
+    for _, target, kind, _, _ in graph["edges"]:
+        if kind != "catalogued dossier association":
+            continue
+        path = graph["nodes"][target]["path"]
+        if path in records:
+            continue
+        record_id = hashlib.sha256(path.encode()).hexdigest()[:16]
+        src = db.execute(
+            """select id, scope from src where path=? and scope in ('integrato', 'SCI_CODEX')
+               order by case scope when 'integrato' then 0 else 1 end limit 1""",
+            (path,),
+        ).fetchone()
+        references = []
+        if src:
+            for key, firstline in db.execute(
+                "select key, min(firstline) from ref where src=? and key like 'PMID:%' group by key order by key",
+                (src[0],),
+            ):
+                pmid = key.removeprefix("PMID:")
+                item = {
+                    "pmid": pmid,
+                    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/" + pmid + "/",
+                }
+                if src[1] == "integrato":
+                    item["line"] = firstline
+                    item["source"] = (
+                        "https://github.com/marinomassimo-dot/legend-development/blob/"
+                        + graph["commit"]
+                        + "/"
+                        + quote(path)
+                        + "#L"
+                        + str(firstline)
+                    )
+                if (
+                    key in graph["nodes"]
+                    and graph["nodes"][key]["kind"] == "paper evidence"
+                ):
+                    item["evidence"] = "fonti/PMID" + pmid + ".json"
+                references.append(item)
+        bibliography[path] = references
+        records[path] = {"id": record_id, "record": "dossiers/" + record_id + ".json"}
+        write_json(
+            out / records[path]["record"],
+            {
+                "revision": graph["commit"],
+                "path": path,
+                "scope": src[1] if src else None,
+                "source_indexed": bool(src),
+                "references": references,
+                "reference_type": "PMID citati nel dossier. Il sostegno a un risultato richiede una verifica nel testo originale.",
+                "catalogue": "catalogo.html?q=" + quote(path, safe=""),
+            },
+        )
+    return records, bibliography
+
+
+def dashboard(out, state, graph, dossier_index, bibliography):
     e = html.escape
     goals = {"crisi": "Epilessia post-spasmi", "sviluppo": "Sviluppo"}
     grouped = defaultdict(dict)
@@ -166,6 +229,7 @@ def dashboard(out, state, graph):
             dossier = graph["nodes"][target]
             dossier_links[source].append(
                 {
+                    **dossier_index[dossier["path"]],
                     "path": dossier["path"],
                     "basis": basis,
                     "catalogue": "catalogo.html?q=" + quote(dossier["path"], safe=""),
@@ -173,9 +237,11 @@ def dashboard(out, state, graph):
             )
     groups = {}
     names = []
+    card_urls = {}
     for compound, items in sorted(grouped.items()):
         name = hashlib.sha256(compound.encode()).hexdigest()[:16] + ".json"
         names.append({"compound": compound, "record": "composti/" + name})
+        card_urls[compound] = "composti/" + name.replace(".json", ".html")
         rows = {}
         for goal, node in items.items():
             rows[goal] = {**node["details"], "record": source_url(node)}
@@ -188,6 +254,15 @@ def dashboard(out, state, graph):
                 "goals": rows,
                 "dossiers": dossier_links.get("working-compound:" + compound, []),
             },
+        )
+        (out / card_urls[compound]).write_text(
+            compound_page(
+                compound,
+                rows,
+                dossier_links.get("working-compound:" + compound, []),
+                bibliography,
+                graph["working"]["iteration"],
+            )
         )
     tables = []
     for key, title in goals.items():
@@ -214,13 +289,15 @@ def dashboard(out, state, graph):
             + e(row["compound"])
             + "</a></th><td>"
             + e(str(row["score"]))
-            + "</td></tr>"
+            + '</td><td><a href="'
+            + card_urls[row["compound"]]
+            + '">Scheda</a></td></tr>'
             for row in groups[key]
         )
         tables.append(
             "<section><h2>"
             + title
-            + "</h2><table><thead><tr><th>Pos.</th><th>Composto</th><th>Score / 100</th></tr></thead><tbody>"
+            + "</h2><table><thead><tr><th>Pos.</th><th>Composto</th><th>Score / 100</th><th>Confronto</th></tr></thead><tbody>"
             + rows
             + "</tbody></table></section>"
         )
@@ -279,6 +356,27 @@ def dashboard(out, state, graph):
     unlinked = [
         n for n in names if not dossier_links.get("working-compound:" + n["compound"])
     ]
+    curator_links = []
+    for first, last, relation, basis, _ in graph["edges"]:
+        if not (first.startswith("curatore:") and last.startswith("curatore:")):
+            continue
+        left, right = graph["nodes"][first], graph["nodes"][last]
+        curator_links.append(
+            {
+                "subject": left["label"],
+                "relation": relation,
+                "object": right["label"],
+                "source": basis,
+                "record": source_url(left),
+            }
+        )
+    write_json(
+        out / "curatore.json", {"revision": brief["revision"], "links": curator_links}
+    )
+    orientation["curator_relations"] = {
+        "total": len(curator_links),
+        "record": "curatore.json",
+    }
     orientation["missing_dossier_associations"] = unlinked
     gaps = ", ".join(
         '<a href="catalogo.html?q='
@@ -393,13 +491,17 @@ def build(root, out):
         publish(
             db, root, out, graph, state, public_page=out / "catalogo.html", notes=notes
         )
+        dossier_index, bibliography = dossier_records(out, db, graph)
     evidence_files(out, graph)
-    dashboard(out, state, graph)
+    dashboard(out, state, graph, dossier_index, bibliography)
     benchmark = evaluate(out, data, graph["working"]["iteration"])
     write_json(out / "benchmark.json", benchmark)
     evaluations = json.loads((data / "evaluations.json").read_text())
     write_json(out / "verifiche.json", evaluations)
-    (out / "verifiche.html").write_text(render_evaluations(evaluations, benchmark))
+    curator = json.loads((out / "curatore.json").read_bytes())
+    (out / "verifiche.html").write_text(
+        render_evaluations(evaluations, benchmark, curator["links"])
+    )
     findings = []
     scan_privacy_and_secrets(out, findings)
     blocks = [(f.code, f.path) for f in findings if f.severity == "BLOCK"]

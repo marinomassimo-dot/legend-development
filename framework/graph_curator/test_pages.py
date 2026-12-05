@@ -7,6 +7,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from agent_access import Atlas
+from compound_page import compound_page
 from shared_annotations import project
 
 
@@ -41,6 +42,47 @@ class PublicAtlasTest(unittest.TestCase):
             self.assertFalse(client.compound("missing")["ranked"])
             with self.assertRaises(ValueError):
                 client.read("../other.json")
+
+    def test_citations_have_separate_source_and_evidence_links(self):
+        row = dict(
+            score="75",
+            rank="1",
+            qualified="no",
+            barrier="missing endpoint",
+            decision="check surface",
+            qualification_basis="unmeasured",
+            record="atlante-wwox.html#rank",
+        )
+        dossier = {
+            "path": "folder/test/README.md",
+            "basis": "catalogo:row 1",
+            "catalogue": "catalogo.html?q=test",
+        }
+        bibliography = {
+            dossier["path"]: [
+                {
+                    "pmid": "12345678",
+                    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/12345678/",
+                    "source": "source/path#L9",
+                    "line": 9,
+                    "evidence": "fonti/PMID12345678.json",
+                }
+            ]
+        }
+        html = compound_page(
+            "A & B", {"crisi": row, "sviluppo": row}, [dossier], bibliography, 2
+        )
+        for value in (
+            "A &amp; B",
+            "Epilessia post-spasmi",
+            "Sviluppo",
+            "citazione alla riga 9",
+            "riscontri nel grafo",
+        ):
+            self.assertIn(value, html)
+        self.assertIn(
+            "manca un collegamento esplicito", compound_page("A", {}, [], {}, 2)
+        )
 
     def test_source_revision_retracts_annotation(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -35,7 +35,7 @@ def public_runs(output):
     return rows
 
 
-def render(rows, benchmark):
+def render(rows, benchmark, links):
     e = html.escape
     measured = (
         f"<p>Il controllo del giro {int(benchmark['round'])} ha confrontato "
@@ -44,6 +44,27 @@ def render(rows, benchmark):
         f"La scheda di un composto occupa in mediana {int(benchmark['median_answer_bytes'])} byte. "
         '<a href="benchmark.json">Risultati riproducibili</a>.</p>'
     )
+    annotated = ""
+    if links:
+        entries = []
+        for link in links:
+            label = f"{link['subject']} · {link['relation']} · {link['object']}"
+            entries.append(
+                '<li><a href="'
+                + e(link["record"])
+                + '">'
+                + e(label)
+                + "</a><br><small>"
+                + e(link["source"])
+                + "</small></li>"
+            )
+        annotated = (
+            "<details><summary>Relazioni del curatore con fonte verificabile ("
+            + str(len(entries))
+            + ")</summary><ul>"
+            + "".join(entries)
+            + "</ul></details>"
+        )
     items = []
     for r in reversed(rows):
         outcome = (
@@ -75,6 +96,7 @@ def render(rows, benchmark):
         + str(len(rows))
         + " verifiche registrate. Ogni verifica segue una domanda scientifica fino alla fonte e registra gli eventuali collegamenti sostenuti dal testo.</p>"
         + measured
+        + annotated
         + "".join(items)
         + '<p><a href="verifiche.json">Dati delle verifiche</a></p></html>'
     )
