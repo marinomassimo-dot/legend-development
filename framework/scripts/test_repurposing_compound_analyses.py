@@ -1,3 +1,4 @@
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -276,6 +277,22 @@ class CompoundAnalyses(unittest.TestCase):
         # No reopen sentence: the box holds the whole paragraph and none is collapsed (unchanged behaviour).
         plain = analyses.render_card("probe", {**base, "result": "Park pending a test."}, "L", set())
         self.assertNotIn("Park pending a test.", detail(plain))
+
+    def test_a_reopen_sentence_goes_to_the_forward_block_whatever_word_follows_reopen(self):
+        """ADV-550: the splitter recognised only "Reopen for|when|if", so a register sentence such as "Reopen with ..." stayed inside the findings box and the
+        forward block fell back to the research question (11 live cards)."""
+        base = dict(name="Probe", strand="Circuit", question="Which readout decides?", group="comparison", links={})
+        box = lambda html, heading: re.search(rf"<dt>{heading}</dt><dd>(.*?)</dd>", html).group(1)
+        for word in ("for", "when", "if", "with", "on", "at", "after", "the"):
+            sentence = f"Reopen {word} a matched readout."
+            card = analyses.render_card("probe", {**base, "result": f"Park pending a test. {sentence}"}, "L", set())
+            self.assertEqual(box(card, "What the analysis found"), "Park pending a test.", word)
+            self.assertEqual(box(card, "What would move it forward"), sentence, word)
+            self.assertEqual(card.count(sentence), 1, word)
+        # The sentence is split out only at a sentence start: the word inside a sentence leaves the paragraph whole.
+        inside = analyses.render_card("probe", {**base, "result": "Park pending a test, then Reopen with a readout."}, "L", set())
+        self.assertEqual(box(inside, "What the analysis found"), "Park pending a test, then Reopen with a readout.")
+        self.assertEqual(box(inside, "What would move it forward"), "Which readout decides?")
 
     def test_dossier_backlink_exception_is_limited_to_authored_navigation(self):
         normal = '<a href="#analysis-example">Example</a>'
