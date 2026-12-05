@@ -1,0 +1,12 @@
+bexicaserin: tag=True strand=True hrefs=True linktext=True skeleton=True next_step_same=True research_q_same=True
+   first block words 25 -> 52; detail first paragraph words 385 -> 318; whole card words 480 -> 440; detail all 416 -> 349
+   first block chars 187 -> 337; detail paragraph 2.. same: True
+soticlestat: tag=True strand=True hrefs=True linktext=True skeleton=True next_step_same=True research_q_same=True
+   first block words 65 -> 90; detail first paragraph words 304 -> 308; whole card words 439 -> 468; detail all 337 -> 341
+   first block chars 414 -> 550; detail paragraph 2.. same: True
+carisbamate: tag=True strand=True hrefs=True linktext=True skeleton=True next_step_same=True research_q_same=True
+   first block words 71 -> 121; detail first paragraph words 270 -> 282; whole card words 422 -> 484; detail all 308 -> 320
+   first block chars 460 -> 766; detail paragraph 2.. same: True
+felbamate: tag=True strand=True hrefs=True linktext=True skeleton=True next_step_same=True research_q_same=True
+   first block words 77 -> 135; detail first paragraph words 288 -> 285; whole card words 437 -> 492; detail all 324 -> 321
+   first block chars 520 -> 860; detail paragraph 2.. same: True
