@@ -1,0 +1,8 @@
+baricitinib: base ['19.55 nM'] | new ['19.5 nM'] | added ['19.5 nM']
+creatine: base [] | new [] | added []
+radiprodil: base ['100 nM'] | new ['100 nM'] | added []
+ov329: base [] | new [] | added []
+calcitriol: base ['100 nM', '50 nM'] | new ['100 nM', '50 nM'] | added []
+amlexanox: base [] | new [] | added []
+btx_a51: base [] | new [] | added []
+ADDED UNIT FIGURES: 1 (the one listed for baricitinib is the same measured value as the base card's 19.55 nM, rounded to the source's three figures)
