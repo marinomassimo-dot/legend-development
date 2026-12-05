@@ -57,3 +57,18 @@ Research use only. Not medical advice. No dose, regimen, concentration or exposu
 | S-7 | the 1,645-character lead held the additions; the disposition was not visible | The sentence "Reopen on a within-stage ..." was changed to "Reopen for a within-stage ..." so the generator's own sentence split puts the additions in the collapsed "Evidence and scientific detail" block, and a one-sentence disposition ("Parked for pediatric WWOX trial priority.") opens the lead | `framework/scripts/repurposing_compound_analyses.py` `render_card` splits only before "Reopen for/when/if"; no generator change. Visible side effect: "What would move it forward" now shows the reopen sentence and the research question moves into the collapsed block, as on the other cards |
 
 State after this round: all seven settled.
+
+## Repair round of 2026-12-05 (ADV-517, after the second blind reading of ADV-512; dated addition, nothing above is edited)
+
+Research use only; not medical advice; no amount of any drug is written here. Every item was re-read against its source before the card text changed.
+
+| item | what changed on the card | source re-read |
+|---|---|---|
+| S-B1 | "the LDH-activity part stands" replaced by "the LDH-activity part is unchanged so far, because the two second-hand reports of a brain LDH change have not been read at source" | the two reports were not opened at source in this round either; nothing new was found for the LDH-activity question in a primary animal measurement |
+| S-B2 | "monotherapy effect on the heat-seizure threshold" replaced by "monotherapy rise in the heat-seizure threshold" (the direction is a rise) | held `model_comparison.md` reconstruction (not recomputed) |
+| S-B3 | the sentence on the 5-animal lactate result now puts the limit first (no concurrent vehicle arm, so a change over time cannot be separated from a drug effect) and says the LDH action is one the authors take from earlier reports and did not assay | Ashley 2026 (PMID 42035056, PMC13267632): n = 5 male mice, 24-hour baseline then 24 hours after one injection; the vehicle arm exists only in the separate 5-day histology cohort; the authors cite earlier reports for LDH inhibition and do not measure it |
+| S-B4 | one sentence added before the lactate measurement: stiripentol is reported to act on GABA-A receptors and to inhibit LDH; the transcript results in this card ask whether WWOX loss changes the targets of each, and neither tests the drug | held `stiripentol/README.md` (GABA-A potentiation assays) and Ashley 2026 (names both mechanisms) |
+
+Lead recorded, not on the card: PMID 42035940 (2026 glioblastoma-cell study of stiripentol; abstract depth, read 2026-12-05): "Inhibition of LDH by STP was moderate but not potent". It is a tumour-cell result and does not measure brain tissue; it is a lead for the LDH-attribution question and is not used as evidence.
+
+State after this round (items on this card): S-B1, S-B2, S-B3, S-B4 settled.
