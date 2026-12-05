@@ -1,4 +1,4 @@
-"""Run the recurring provenance review in the assigned graph curator's conversation."""
+"""Run the recurring provenance review for the assigned graph curator, using its private review history."""
 
 from annotations import checked, sample
 from portal import atomic
@@ -43,8 +43,12 @@ def review(root, thread, codex):
     }
     digest["recent_changes_sample"] = changes
     digest["estratti"] = sources
+    previous = sorted(reviews.glob("*.md"))
+    if previous:
+        digest["ultimo_verbale"] = previous[-1].read_text()[:2200]
+    digest["curatore_responsabile"] = thread
     prompt = (
-        "Prosegui come Curatore del grafo LEGEND nel mandato Harness già assegnato. "
+        "Sei il turno automatico del Curatore del grafo LEGEND, assegnato da Strategy Lead a Harness Engineering (actor plan). "
         "Questo è il controllo quotidiano privato. Usa il censimento e verifica una variazione "
         "alla fonte. Esamina copertura, identità ambigue, eventuali relazioni o pesi scientifici "
         "cambiati e documentazione ancora non leggibile. Indica cosa è verificato, il percorso e "
@@ -62,28 +66,28 @@ def review(root, thread, codex):
     today = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     with tempfile.TemporaryDirectory(dir=reviews) as scratch:
         result = Path(scratch) / "review.md"
-        subprocess.run(
-            [
-                codex,
-                "-a",
-                "never",
-                "exec",
-                "-s",
-                "read-only",
-                "resume",
-                "-o",
-                str(result),
-                thread,
-                "-",
-            ],
-            input=prompt,
-            text=True,
-            cwd=root,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-            timeout=1800,
-            check=True,
-        )
+        with (reviews / "last-run.log").open("w") as diagnostic:
+            subprocess.run(
+                [
+                    codex,
+                    "-a",
+                    "never",
+                    "exec",
+                    "-s",
+                    "read-only",
+                    "--ephemeral",
+                    "-o",
+                    str(result),
+                    "-",
+                ],
+                input=prompt,
+                text=True,
+                cwd=root,
+                stdout=subprocess.DEVNULL,
+                stderr=diagnostic,
+                timeout=1800,
+                check=True,
+            )
         if not result.is_file() or not result.read_text().strip():
             raise RuntimeError("Il curatore non ha restituito un verbale")
         report = (
@@ -94,6 +98,7 @@ def review(root, thread, codex):
             .strip()
         )
         audit = checked(json.loads(report), sources)
+        audit["owner_thread"] = thread
         atomic(
             reviews / (today + ".json"), json.dumps(audit, ensure_ascii=False).encode()
         )
