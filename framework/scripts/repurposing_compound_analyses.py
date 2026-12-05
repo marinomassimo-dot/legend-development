@@ -220,7 +220,9 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     pdf = f'<a href="reports/{report_slug}.pdf">Research report (PDF{pdf_note})</a>' if report_slug in pdf_reports else ""
     strand = f'<p class="ca-strand">{escape(card["strand"])}</p>' if card["strand"] else ""
     role = card.get("role")
-    rationale, *reopen = re.split(r"(?<=[.!?])\s+(?=Reopen\s+(?:for|when|if)\s+)", card["result"], maxsplit=1, flags=re.I)
+    # A sentence that opens with "Reopen" is the reopening condition whatever word follows ("Reopen for|when|if|with|on|at|after|the ..."): it goes to the
+    # forward block with the others (ADV-550; the first version recognised only for|when|if and left 11 cards with the condition inside the findings box).
+    rationale, *reopen = re.split(r"(?<=[.!?])\s+(?=Reopen\s+\w)", card["result"], maxsplit=1, flags=re.I)
     next_step = card.get("next_step")
     if not next_step and reopen:
         next_step = re.split(r"(?<=[.!?])\s+(?=[A-Z])", reopen[0], maxsplit=1)[0]
