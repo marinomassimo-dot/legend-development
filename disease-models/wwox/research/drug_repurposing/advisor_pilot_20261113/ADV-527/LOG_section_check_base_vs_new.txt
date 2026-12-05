@@ -1,0 +1,7 @@
+base 242 033bcb86751753b8e96a4d003cbf001cf9c1a6960386c32e3bb14cfa2fc73f94 461479
+new  242 dd0135abda46b598ab196be4c0d42991591c9c36644c1976434836ace4179fb1 465960
+added []
+removed []
+changed ['lacosamide', 'rufinamide', 'tiagabine']
+amlexanox in new section: True | in base: True
+btx_a51 in new section: True | in base: True
