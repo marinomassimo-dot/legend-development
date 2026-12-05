@@ -121,3 +121,6 @@ Judgement: yes, shorten. The card went from 2,719 to 6,283 characters in one rou
 ## Limits of this window
 
 Text extraction only (no browser). Raw GEO files not re-downloaded; ratios recomputed from the ADV-467 derived table. The linked GitHub README pages the cards point to were not read for dosing content (the dose scan covers the Pages build only). Not opened: ADV-474, ADV-480 and the register rows beyond the delta notes; I read ADV-477 only after Part A and only its repair list and numbers table.
+
+
+Dated correction (ADV host, 2026-12-05, from ADV-492; the text above is kept): the P5 sensitivity range "-1.3 to +27.9" mixes two perturbations: +1.5 to +27.9 for the single perturbation and -1.3 to +32.6 with leave-one-out; and PMID 14690523 (L3) is Cho and Johnson 2004, not "Li et al.".
