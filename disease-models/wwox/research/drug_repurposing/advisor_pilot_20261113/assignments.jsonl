@@ -1081,3 +1081,4 @@
 {"assessment": "HOST", "id": "ADV-543", "key": "print-the-parked-glossary-sentence-in-the-method-paragraph-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T08:28:17Z"}
 {"assessment": "HOST", "id": "ADV-544", "key": "fourth-cold-audit-six-unread-live-cards-after-adv541-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T08:48:42Z"}
 {"assessment": "HOST", "id": "ADV-545", "key": "cold-reread-of-six-cards-after-repair-introduced-faults-check-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T08:54:04Z"}
+{"assessment": "HOST", "id": "ADV-546", "key": "repair-six-cards-and-strip-internal-references-from-public-text-after-adv544-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T09:02:17Z"}
