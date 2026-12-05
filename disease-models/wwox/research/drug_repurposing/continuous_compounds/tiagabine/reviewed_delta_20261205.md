@@ -41,3 +41,13 @@ Absence statement (clause 1 and 3 of the roadmap's "three checks"): PMIDs 416481
 | Adjacent rows noticed in other papers (a tiagabine row of a rat lamotrigine-resistant kindling paper and of a rat crossover paper) | Each needs its own claim check before entry; none entered. |
 
 The numeric extractions and the interpretation are original notes. The underlying papers remain with their providers.
+
+## 5 · Dated correction after the first blind reading (2026-12-05, ADV-531; the text above is unchanged)
+
+A blind reader of the public card (ADV-529) found wording on the card that disagreed with the sources; each item was re-opened in its primary record and the card text was changed (register checkpoint cell of `continuous_compounds/README.md`).
+
+- **NO-711 (Lindquist, PMID 37501613).** The text says the blocker provoked continuous spike-and-wave discharges in wild-type mice and in heterozygous knockout mice, and dramatically increased them in S295L/+ mice; in homozygous knockouts it had no effect (one omnibus statistic in that figure's legend, at 7 pm, is not reconciled with "no effect"). The card named only "partial-loss" mice and never introduced "the knockout"; both are fixed.
+- **Primate study (Gravel, PMID 40908122).** With one tracer the occupancy estimates were consistent across the animals shown; with the other, one animal gave an unrealistic reference volume (negative) and a second animal had a large standard error (53%). The card said "one animal"; it now says one gave an implausible estimate and another a large standard error. The human-occupancy negative now carries its date and corpus: not found in PubMed on 2026-12-05 after three abstract-level queries (ADV-529, B.3 T-neg); the paper itself says its lead tracer will progress to human studies. A second reader is needed if a decision rests on that negative.
+- **Preprint (Zavalin, PMID 41648160).** Total synaptosomal uptake is about half of wild type and the deficit is normalized when GAT-1 is blocked (the paper's own statement); microdialysate GABA at baseline is comparable at one month and higher at seven months, and comparable again during a potassium challenge; the preprint is not peer reviewed.
+- **Added clause, opposite sign (Metcalf, PMID 31440726).** In lamotrigine-resistant fully kindled rats the abstract reports dose-dependent efficacy of tiagabine against convulsive seizures; the authors do not list tiagabine among the compounds they call highly effective. The card carries one clause with no dose and no figure; model, species and compound differ from the NO-711 result.
+- **Wording.** The card no longer refers to "that disposition", "the PET sentence" or "the verdict, comparison or next step", which had no referent on a card without its register heading.

@@ -38,3 +38,14 @@ Absence statement: the PMIDs, DOIs and PMC ids above and first author with subje
 | Adjacent rows noticed (rufinamide and tiagabine rows of the rat slice paper that is held for another purpose) | Each needs its own claim check; none entered. |
 
 The extractions and the interpretation are original notes. The underlying papers remain with their providers.
+
+## 5 · Dated correction after the first blind reading (2026-12-05, ADV-531; the text above is unchanged)
+
+A blind reader of the public card (ADV-529) found wording on the card that disagreed with the sources; each item was re-opened in its primary record and the card text was changed (register checkpoint cell of `continuous_compounds/README.md`).
+
+- **Lin (PMID 33745195), species.** The abstract text names no species ("native neurons and mammalian models"); the PubMed record carries the indexing terms Mice and Mice, Inbred C57BL, which is the indexers' assignment, not the authors' sentence. The card no longer says "mouse" for this paper.
+- **Lin, the opposite condition.** The abstract also says that where the intervals between bursts are not so hyperpolarized phenytoin could be better because of its higher affinity; the card now carries that.
+- **Metcalf (PMID 31440726).** "Protected" means a Racine score of 0 to 2; the valproate comparator protected all eight at one of its several tested levels (not at every level); rufinamide was tested at one level only. The authors group rufinamide with the sodium-channel blockers that were not efficacious, or only at poorly tolerated levels, in this model. The card now says this is a negative in one rat model at one tested level and not a test of Lennox-Gastaut-type seizures.
+- **Abbas (PMID 40959935), abstract only.** The study is in male BALB/c mice; the rise suppressed is that of BDNF and TrkB mRNA; the abstract also reports reduced seizure progression and an anxiolytic action, which the card does not carry (see the result file of ADV-531, open item).
+- **Access wording.** The card now says only that the Lin figure panels were not read because no full text was available to us; the HTTP 403 detail stays in this note (table above).
+- The card states that none of this is a WWOX experiment (parity with the tiagabine card).
