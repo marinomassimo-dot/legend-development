@@ -1,0 +1,10 @@
+study	drug	readout	cell_type	metric	value	ctrl_mean	drug_mean	unit	sem	n_cells_ctrl	n_cells_drug	locator
+Kang 2020 PMID 31550457	phenytoin	persistent Na current peak (TTX-subtracted ramp)	PV basket cell (PV-Cre x Ai9, tdTomato+, biocytin morphology)	remaining_fraction	0.225	175.0	39.3	pA		6	6	Results, Fig. 6E
+Kang 2020 PMID 31550457	phenytoin	persistent Na current peak (TTX-subtracted ramp)	CA1 pyramidal (location and morphology)	remaining_fraction	0.354	176.3	62.4	pA		6	5	Results, Fig. 8D
+Kang 2020 PMID 31550457	phenytoin	firing rate, 1 s step at +700 pA	PV basket cell	remaining_fraction	0.034	149.0	5.1	Hz		6	6	Results, Fig. 7B
+Kang 2020 PMID 31550457	phenytoin	firing rate, 1 s step at +700 pA	CA1 pyramidal	remaining_fraction	0.424	37.0	15.7	Hz		6	9	Results, Fig. 9B
+Pothmann 2014 PMID 25031410	carbamazepine	maximal firing rate, 1 s current injection	CA1 pyramidal	percent_reduction	20.1			percent	2.3	9	9	Results, Figs. 1D, 2B, 3
+Pothmann 2014 PMID 25031410	carbamazepine	maximal firing rate, 1 s current injection	basket cell (post hoc morphology)	percent_reduction	23.6			percent	7.6	7	7	Results, Figs. 1D, 2B, 3
+Pothmann 2014 PMID 25031410	carbamazepine	maximal firing rate, 1 s current injection	OLM interneuron	percent_reduction	27.2			percent	6.7	7	7	Results, Figs. 1D, 2B, 3
+Pothmann 2014 PMID 25031410	carbamazepine	maximal firing rate, 1 s current injection	proximal-dendrite-targeting interneuron	percent_reduction	55.2			percent	7.6	7	7	Results, Figs. 1D, 2B, 3
+derived	carbamazepine	basket cell minus pyramidal, reduction	difference	percentage_points	3.5			points				paper reports post hoc differences only for the proximal-dendrite class versus the other three
