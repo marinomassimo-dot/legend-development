@@ -19,7 +19,7 @@ class Atlas:
 
     def read(self, name):
         if not re.fullmatch(
-            r"(?:indice|orientamento|catalogue-index|(?:composti|dossiers|sintesi|storia)/[0-9a-f]{16}|storia/(?:indice|fonti)|fonti/PMID[0-9]{6,9}(?:-passaggi)?)\.json",
+            r"(?:indice|orientamento|catalogue-index|(?:composti|dossiers|sintesi|storia|scenari)/[0-9a-f]{16}|storia/(?:indice|fonti)|scenari/indice|fonti/PMID[0-9]{6,9}(?:-passaggi)?)\.json",
             name,
         ):
             raise ValueError("Unknown atlas resource")
@@ -137,22 +137,32 @@ class Atlas:
             + quote_query(term),
         }
 
-    def ranks(self, goal, limit):
+    def ranks(self, goal, limit, scenario="base"):
         if goal not in ("crisi", "sviluppo"):
             raise ValueError("Use crisi or sviluppo")
-        data = self.read("indice.json")
+        data = self.read("indice.json" if scenario == "base" else "scenari/indice.json")
+        if scenario == "base":
+            ranks = data["ranking"][goal]
+        else:
+            if scenario not in data["ranking"]:
+                raise ValueError("Unknown ranking scenario")
+            ranks = data["ranking"][scenario][goal]
         return {
             "revision": data["revision"],
             "round": data["iteration"],
             "goal": goal,
-            "scenario": "base",
+            "scenario": scenario,
             "ranking": [
                 {**row, "record": urljoin(PUBLIC, row["record"])}
-                for row in data["ranking"][goal][: max(1, min(25, limit))]
+                for row in ranks[: max(1, min(25, limit))]
             ],
         }
 
-    def compound(self, term, brief=False):
+    def compound(self, term, brief=False, scenarios=False):
+        if brief and scenarios:
+            raise ValueError(
+                "Choose either the compact decision or sensitivity scenarios"
+            )
         name = term.strip().casefold()
         if not name:
             raise ValueError("Enter a compound name")
@@ -184,6 +194,8 @@ class Atlas:
                 if brief
                 else entry["record"]
             )
+            if scenarios:
+                record = entry["record"].replace("composti/", "scenari/", 1)
             card = self.read(record)
             if (
                 card.get("revision") == data["revision"]
@@ -219,14 +231,16 @@ def main():
         return atlas.sources(query, scope, limit)
 
     @server.tool()
-    def legend_rankings(goal: str, limit: int = 5) -> dict:
+    def legend_rankings(goal: str, limit: int = 5, scenario: str = "base") -> dict:
         """Read the separate research priorities for crisi (post-spasm epilepsy) or sviluppo (development)."""
-        return atlas.ranks(goal, limit)
+        return atlas.ranks(goal, limit, scenario)
 
     @server.tool()
-    def legend_compound(name: str, brief: bool = False) -> dict:
-        """Read both goals and barriers. Set brief=true for the compact decision card, or keep the default for associated dossiers."""
-        return atlas.compound(name, brief)
+    def legend_compound(
+        name: str, brief: bool = False, scenarios: bool = False
+    ) -> dict:
+        """Read both goals and barriers. Set brief=true for the compact decision card, use scenarios=true for the weighted criteria under all three scenarios, or keep the default for dossiers."""
+        return atlas.compound(name, brief, scenarios)
 
     @server.tool()
     def legend_history(name: str) -> dict:

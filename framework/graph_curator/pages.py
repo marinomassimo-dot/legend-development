@@ -228,10 +228,52 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
     e = html.escape
     goals = {"crisi": "Epilessia post-spasmi", "sviluppo": "Sviluppo"}
     grouped = defaultdict(dict)
+    variants = defaultdict(lambda: defaultdict(dict))
+    scenario_rankings = defaultdict(lambda: defaultdict(list))
     for n in graph["nodes"].values():
         r = n["details"]
-        if n["kind"] == "private working rank" and r["scenario"] == "base":
-            grouped[r["compound"]][r["goal"]] = n
+        if n["kind"] != "private working rank":
+            continue
+        name, scenario, goal = r["compound"], r["scenario"], r["goal"]
+        variants[name][scenario][goal] = {
+            k: r[k]
+            for k in (
+                "rank",
+                "score",
+                "low",
+                "high",
+                "qualified",
+                "specificita",
+                "funzione",
+                "copertura",
+                "esposizione",
+                "sicurezza",
+                "fattibilita",
+            )
+        }
+        variants[name][scenario][goal]["record"] = source_url(n)
+        scenario_rankings[scenario][goal].append(
+            {
+                "compound": name,
+                "rank": r["rank"],
+                "score": r["score"],
+                "qualified": r["qualified"],
+                "record": source_url(n),
+            }
+        )
+        if scenario == "base":
+            grouped[name][goal] = n
+    for goals_for_scenario in scenario_rankings.values():
+        for ranking in goals_for_scenario.values():
+            ranking.sort(key=lambda row: int(row["rank"]))
+    write_json(
+        out / "scenari/indice.json",
+        {
+            "revision": state["revision"],
+            "iteration": graph["working"]["iteration"],
+            "ranking": scenario_rankings,
+        },
+    )
     dossier_links = defaultdict(list)
     for source, target, kind, basis, _ in graph["edges"]:
         if kind == "catalogued dossier association":
@@ -287,6 +329,15 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                 "full_record": "composti/" + name,
             },
         )
+        write_json(
+            out / "scenari" / name,
+            {
+                "compound": compound,
+                "revision": state["revision"],
+                "iteration": graph["working"]["iteration"],
+                "scenarios": variants[compound],
+            },
+        )
         (out / card_urls[compound]).write_text(
             compound_page(
                 compound,
@@ -295,6 +346,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                 bibliography,
                 graph["working"]["iteration"],
                 history["compounds"][compound],
+                variants[compound],
             )
         )
     tables = []

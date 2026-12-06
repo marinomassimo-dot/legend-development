@@ -45,12 +45,40 @@ def evaluate(out, data, iteration):
     brief_sizes = []
     with_dossier = 0
     checked_dossiers = {}
+    checked_scenarios = set()
     cited_pmids = set()
     for entry in index["compounds"]:
         raw_card = (out / entry["record"]).read_bytes()
         card = json.loads(raw_card)
         if card["revision"] != graph["commit"] or card["iteration"] != iteration:
             raise ValueError("Compound from a different atlas edition")
+        scenarios = json.loads(
+            (out / "scenari" / entry["record"].split("/")[-1]).read_bytes()
+        )
+        if scenarios["revision"] != card["revision"]:
+            raise ValueError("Scenario record from a different source edition")
+        for scenario, scenario_goals in scenarios["scenarios"].items():
+            for goal, scores in scenario_goals.items():
+                k = (scenario, goal, entry["compound"])
+                original = reference[k]
+                for field in (
+                    "rank",
+                    "score",
+                    "low",
+                    "high",
+                    "qualified",
+                    "specificita",
+                    "funzione",
+                    "copertura",
+                    "esposizione",
+                    "sicurezza",
+                    "fattibilita",
+                ):
+                    if scores[field] != original[field]:
+                        raise ValueError(
+                            "The sensitivity record differs from the source register"
+                        )
+                checked_scenarios.add(k)
         sizes.append(len(raw_card))
         brief_raw = (out / "sintesi" / entry["record"].split("/")[-1]).read_bytes()
         brief = json.loads(brief_raw)
@@ -99,6 +127,8 @@ def evaluate(out, data, iteration):
             seen.add(k)
     if seen != set(k for k in reference if k[0] == "base"):
         raise ValueError("Incomplete compound-goal answers")
+    if checked_scenarios != set(reference):
+        raise ValueError("Incomplete scenario comparison")
     history = json.loads((out / "storia/fonti.json").read_bytes())["rounds"]
     expected_observations = sum(source["base_rows"] for source in history.values())
     observed = 0
@@ -147,6 +177,7 @@ def evaluate(out, data, iteration):
         round=iteration,
         source_rows=len(rows),
         verified_graph_rows=len(ranks),
+        verified_scenario_answers=len(checked_scenarios),
         verified_base_answers=len(seen),
         compounds=len(sizes),
         with_catalogued_dossier=with_dossier,
