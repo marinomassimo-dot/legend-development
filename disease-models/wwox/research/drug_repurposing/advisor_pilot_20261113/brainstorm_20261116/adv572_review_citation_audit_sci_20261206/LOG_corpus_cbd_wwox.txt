@@ -1,0 +1,2 @@
+files in folder 4092 | with a WWOX string 682 | with a WWOX-cannabidiol window 1
+PMID41898755_EPMC_PMC13026608_2026-10-21.xml	5	="bibr">75 , 76 , 77 ]. Collectively, these findings provide human-specific validation that CBD can normalize neuronal network hyperexcitability and mitigate redox imbalance in developing cortical circuits. 9.2. Impact on Human Neu
