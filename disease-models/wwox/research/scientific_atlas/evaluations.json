@@ -54,7 +54,38 @@
     "checked_score": true,
     "checked_absence": false,
     "answer_bytes": 4796,
-    "reading_comparison": {},
+    "reading_comparison": {
+      "revision": "b02f283e736211d801cab199ebab801dbb71bece",
+      "results": {
+        "registro": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 6.89,
+          "bytes": 973,
+          "input_tokens": 16617,
+          "cached_input_tokens": 12288,
+          "output_tokens": 154
+        },
+        "atlante": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 6.7,
+          "bytes": 4796,
+          "input_tokens": 17964,
+          "cached_input_tokens": 12288,
+          "output_tokens": 154
+        },
+        "sintesi": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 9.1,
+          "bytes": 737,
+          "input_tokens": 16530,
+          "cached_input_tokens": 12288,
+          "output_tokens": 154
+        }
+      }
+    },
     "revision": "b02f283e736211d801cab199ebab801dbb71bece",
     "examined": 5,
     "supported_links": 5,
