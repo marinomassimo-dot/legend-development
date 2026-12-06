@@ -41,6 +41,21 @@ class PublicAtlasTest(unittest.TestCase):
             self.assertEqual(read_row(projected), {**source, "barrier": "Reviewed wording"})
             self.assertEqual(english_ranking(projected, root), projected)
 
+    def test_rankings_accept_english_goal_and_scenario_names(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            row = {"compound": "Probe", "record": "atlante-wwox.html#rank"}
+            write_json(root / "scenari/indice.json", {
+                "revision": "v1",
+                "iteration": 5,
+                "ranking": {"meccanismo_preclinico": {"sviluppo": [row]}},
+            })
+            atlas = Atlas(root)
+            ranks = atlas.ranks("development", 1, "preclinical mechanism")
+            self.assertEqual(ranks, atlas.ranks("sviluppo", 1, "meccanismo_preclinico"))
+            self.assertEqual(ranks["goal_label"], "development")
+            self.assertEqual(ranks["scenario_label"], "preclinical mechanism")
+
     def test_map_navigation_retains_direction_scope_and_each_edge_source(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

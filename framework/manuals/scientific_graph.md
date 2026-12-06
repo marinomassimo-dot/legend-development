@@ -86,6 +86,6 @@ Each indexed study has a public record at `fonti/PMID<id>.html` with its recorde
 
 `legend_sources(query, scope, limit)` searches the public source index. The page and MCP use the same checksummed records. Results identify a path match or a match to a linked identifier. If a molecule is missing from the rankings, `legend_compound` can surface ADV documents with that molecule in their paths.
 
-Open **Score breakdown** on a compound record for six criteria and their plausible ranges. The MCP `legend_compound` accepts `scenarios=true`, and `legend_rankings` accepts the scenario keys `base`, `meccanismo_preclinico`, or `accesso_e_fattibilita`. The goals retain separate rankings.
+Open **Score breakdown** on a compound record for six criteria and their plausible ranges. The MCP `legend_compound` accepts `scenarios=true`, and `legend_rankings` accepts `base`, `preclinical mechanism`, or `access and feasibility` for `post-spasm epilepsy` and `development`. The goals retain separate rankings.
 
 Public pages check `revisione.json` on opening and every ten minutes while visible. Reloading preserves the path, search, or node in the address.
