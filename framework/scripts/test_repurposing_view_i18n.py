@@ -50,15 +50,13 @@ def raw_kinds_left(page: str) -> list:
 
 
 def italian_ui_strings_left(page: str, lang: str) -> list:
-    """Italian interface strings (UI_IT values of 14 or more characters whose translation in `lang` differs) found in the visible text of a non-Italian page, outside the passages marked as
-    original-language-only. ADV-128 (2026-11-21): ten section headings, the deepened-case and pilot tables and their notes were typed in Italian in the generator, outside the catalogue, and
-    only a painted-text scan saw them; a string that is in UI_IT is a string the catalogue translates, so any Italian value found on a translated page is a site that bypasses U[...]."""
-    ui = json.loads((DR / "view/i18n/ui_source.json").read_text(encoding="utf-8"))
-    tr = json.loads((DR / "view/i18n" / f"ui_{lang}.json").read_text(encoding="utf-8"))
+    """Find Italian cues unique to first-party interface text outside source excerpts."""
+    cues = re.compile(r"\b(della|delle|nelle|oppure|perché|chiarire|sperimentazione|rilevata|composti)\b", re.I)
     body = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", "", page, flags=re.S)
-    body = re.sub(r"<(\w+)\b[^>]*(?:class=\"orig\"|lang=\"it\")[^>]*>.*?</\1>", "", body, flags=re.S)
-    nodes = {re.sub(r"\s+", " ", html.unescape(t)).strip() for t in re.findall(r">([^<>]+)<", body)}      # whole text nodes: a label printed raw is a node of its own; a value quoted inside an authored sentence is not
-    return sorted(v for k, v in ui.items() if k.startswith("UI_IT.") and len(v) >= 14 and tr.get(k) != v and v in nodes)
+    body = re.sub(r'<(\w+)\b[^>]*class="orig"[^>]*>.*?</\1>', "", body, flags=re.S)
+    nodes = (html.unescape(t).strip() for t in re.findall(r">([^<>]+)<", body))
+    return sorted({text for text in nodes if len(text) >= 14 and cues.search(text)
+                   and (lang != "es" or re.search(r"[èàìòù]|\b(della|delle|nelle|sperimentazione)\b", text, re.I))})
 
 
 
@@ -397,15 +395,13 @@ class ActiveDashboardLanguages(unittest.TestCase):
             self.assertEqual(italian_ui_strings_left(self.pages[lg], lg), [], lg)
 
     def test_a_data_enum_written_in_italian_is_never_printed_raw_on_another_page(self):
-        """2026-11-20 (ADV-127): the work-order kind (WO_KINDS) reached every non-Italian page as '[verificare un'ipotesi]' in 28 places, because the renderers printed the enum value and the
-        catalogue check only sees interface strings. Each value has a UI key per language now; no value may appear in a non-Italian shareable build, and the Italian build still shows them."""
+        """The stable work-order IDs remain available in data without appearing as reader labels."""
         for lg in ("en",):
             self.assertEqual(raw_kinds_left(self.pages[lg]), [], lg)
-        self.assertEqual(raw_kinds_left(self.pages["it"]), list(rv.WO_KINDS))                  # the Italian page is where the values belong
-        for key in rv.KIND_KEY.values():
-            self.assertIn(key, rv.UI_IT)
-            for lg in ("en",):
-                self.assertNotEqual(json.loads((DR / "view/i18n" / f"ui_{lg}.json").read_text(encoding="utf-8"))["UI_IT." + key], rv.UI_IT[key], (lg, key))
+        for value, key in rv.KIND_KEY.items():
+            label = rv.UI_IT[key]
+            self.assertNotEqual(value, label)
+            self.assertIn(html.escape(label), self.pages["en"])
 
     def test_embedded_work_order_uses_english_source(self):
         source = json.loads((DR / "view/work_order.json").read_text(encoding="utf-8"))

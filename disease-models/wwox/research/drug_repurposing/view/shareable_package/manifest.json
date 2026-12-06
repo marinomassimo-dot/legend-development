@@ -318,7 +318,7 @@
    "label": "chembl",
    "licence": "CC BY-SA 3.0 Unported",
    "path": "class_b/chembl_cc-by-sa-3.0/chembl_cc-by-sa-3.0.jsonl",
-   "records_of": "the ChEMBL records the module's cards name, plus those of the compounds named by identifier in the published first-screen investigations and in the informative negatives (selected through the repository's card-to-catalogue link table and un registro del repository (non incluso in questo pacchetto), not shipped here)"
+   "records_of": "the ChEMBL records the module's cards name, plus those of the compounds named by identifier in the published first-screen investigations and in the informative negatives (selected through the repository's card-to-catalogue link table and a repository record (not included in this package), not shipped here)"
   }
  ],
  "comparison": {
@@ -518,8 +518,8 @@
  ],
  "files": {
   "COMPARISON.md": {
-   "bytes": 7408,
-   "sha256": "b710cd495ee3e12a0a87a312eba8315023df1ce4b3dd134d6959e639c4f8b382"
+   "bytes": 7409,
+   "sha256": "929813e97b1596cf64839614089494dc526674b2a25ead602353ffe2fbcf739b"
   },
   "LICENSES/CC-BY-4.0.txt": {
    "bytes": 18657,
@@ -538,8 +538,8 @@
    "sha256": "e5dfa90d88e2069a2e4fd13429e8ebaefb7bd92fbbaede065af905656bc7ba87"
   },
   "NOTICE.md": {
-   "bytes": 13731,
-   "sha256": "97425d4cadc2408a7ebab289c3e64d294383c6535c8f36b8b820af159d44382f"
+   "bytes": 13722,
+   "sha256": "7c89e49bc4601382d5c1b904b30f3549689a93f285c57455a12b8380ded0322c"
   },
   "README.md": {
    "bytes": 4730,
@@ -562,8 +562,8 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5131657,
-   "sha256": "4a04ba281bb7e0805e795e26dc7db2677d102a3249d0235858e04501ba781df0"
+   "bytes": 5131614,
+   "sha256": "c36222f7851d59483061461f82a2314a3d96555223d4f5474a3e6104801af09d"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123105,
@@ -742,9 +742,9 @@
   "lead_field_redactions": 11,
   "pair_status_rule": "pairs[].p.cr.pha[1] (status classes of the row) is dropped in the shareable build: a status class derives from ChEMBL max_phase, DGIdb approved flags, MATRIX and openFDA together, and the build does not re-derive a class-A-only status per row.",
   "pairs_status_class_dropped": 1034,
-  "repository_file_names_described": 0,
+  "repository_file_names_described": 342,
   "rule": "IT5 P13 fix. Own analysis stays in the shareable build: a conclusion at the level of a need, a class or a card subject, in our own words, short, attributed to a published work. Withheld: (1) a sentence that states a compound-target(-action) pair together with its database of origin when the pair is asserted only by a class-B/C catalogue source; (2) a compound named in prose whose only provenance in the repository is a class-B/C catalogue row (it appears in no cited full text and is not a card subject); (3) a per-compound status, phase, approval or access statement attributed to a class-B/C source; (4) repository file names, which cannot be used outside the repository. The replacement keeps the research conclusion and names the withheld source class with the phrase in withheld_phrase. The FULL build keeps everything. The audit enforces (1) and (2) by derivation from the catalogue, (3) and (4) by pattern, and every redaction below must match exactly once or more: a stale redaction fails the build.",
-  "withheld_phrase": "dato di una fonte non inclusa in questa versione"
+  "withheld_phrase": "data from a source not included in this version"
  },
  "schema": "legend.wwox.repurposing_view.shareable_package/1",
  "withheld": {
