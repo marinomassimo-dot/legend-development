@@ -225,7 +225,7 @@
   "reference": {
    "catalogue_records": 44211,
    "co_attested": {
-    "forbidden-name": 3666,
+    "forbidden-name": 3667,
     "forbidden-wording": 24
    },
    "co_attested_wording": [
@@ -547,7 +547,7 @@
   },
   "TEXT_PROVENANCE.json": {
    "bytes": 2286,
-   "sha256": "b463da8ed78401323532ff5015b1e793604f257a6d9f8ca85e705890b571d0df"
+   "sha256": "8319d44750f0c9f26255348526e3dc3f4a728c30cecbe3b6459341628932ca7b"
   },
   "class_b/chembl_cc-by-sa-3.0/CREDIT.txt": {
    "bytes": 1726,
@@ -562,16 +562,16 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5130244,
-   "sha256": "d19107a117c2b2b60fbb35a603c807c6a354ee9eb7501f470f00ba005e51530e"
+   "bytes": 5130194,
+   "sha256": "84e9cb5fd14fe5ef9a7208eef2420b6b4f68c8e81e702abcdea99e64a4846da6"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123105,
    "sha256": "08c9c5906c6226ef0b2ff2f512f4cf293ef4bc5ead4e9b91b9a281895004b490"
   },
   "reports/agmatine.pdf": {
-   "bytes": 135087,
-   "sha256": "22317746b7c1b7d2eaf795f101c35e80c9cbfa08d63c7fc75dadc16149597b3a"
+   "bytes": 135072,
+   "sha256": "5672223eae9145d4379b429035ac675c18695a373f0740f8e048dcc96003d70b"
   },
   "reports/amiloride.pdf": {
    "bytes": 126360,
