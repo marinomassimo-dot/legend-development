@@ -81,8 +81,10 @@ def install(root, thread, publish_atlas=False):
     }
     calendars = {"legend-graph-curator": "*-*-* *:00/10:00"}
     if publish_atlas:
-        sync_script = root / "files/graph-curation/bin/public-atlas/sync_pages.py"
-        atomic(sync_script, (here / "sync_pages.py").read_bytes())
+        public_bin = root / "files/graph-curation/bin/public-atlas"
+        for name in ("sync_pages.py", "agent_access.py", "map_assets.py"):
+            atomic(public_bin / name, (here / name).read_bytes())
+        sync_script = public_bin / "sync_pages.py"
         jobs["legend-atlas-public-sync"] = (
             "Aggiornamento delle fonti e delle annotazioni pubblicabili di LEGEND",
             "oneshot",
