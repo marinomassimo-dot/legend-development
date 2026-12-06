@@ -46,6 +46,8 @@ env:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    outputs:
+      index_sha256: ${{ steps.build.outputs.index_sha256 }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Every package file, manifest.json included, equals its digest in DEPLOY.md and in the manifest
@@ -73,6 +75,16 @@ jobs:
           sys.exit(1 if bad else 0)
           PY
 
+      - name: Build the audited Pages publication from this commit
+        id: build
+        run: |
+          python3 -B framework/scripts/repurposing_view.py package --pages-out "$RUNNER_TEMP/legend-pages"
+          python3 -B framework/graph_curator/pages.py "$RUNNER_TEMP/legend-pages/atlante"
+          echo "index_sha256=$(sha256sum "$RUNNER_TEMP/legend-pages/index.html" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: ${{ runner.temp }}/legend-pages
+
   deploy:
     needs: verify
     runs-on: ubuntu-latest
@@ -82,24 +94,15 @@ jobs:
       id-token: write
     outputs:
       page_url: ${{ steps.deployment.outputs.page_url }}
-      index_sha256: ${{ steps.build.outputs.index_sha256 }}
+      index_sha256: ${{ needs.verify.outputs.index_sha256 }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Build the audited Pages publication from this commit
-        id: build
-        run: |
-          python3 -B framework/scripts/repurposing_view.py package --pages-out "$RUNNER_TEMP/legend-pages"
-          python3 -B framework/graph_curator/pages.py "$RUNNER_TEMP/legend-pages/atlante"
-          echo "index_sha256=$(sha256sum "$RUNNER_TEMP/legend-pages/index.html" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
         with:
           enablement: true  # IT19: tries to enable Pages (source: GitHub Actions) when it is off; free for a public repository; fails visibly if the token cannot
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
-        with:
-          path: ${{ runner.temp }}/legend-pages
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
@@ -143,4 +146,30 @@ jobs:
                   if name.startswith("reports/"):
                       with urllib.request.urlopen(url.rstrip("/") + "/" + name, timeout=20) as response:
                           assert hashlib.sha256(response.read()).hexdigest() == spec["sha256"], name
+          PYCODE
+      - name: Check that the live atlas and the source ranking refer to this revision
+        env:
+          PAGE_URL: ${{ needs.deploy.outputs.page_url }}
+        run: |
+          python3 - <<'PYCODE'
+          import json, os, time
+          from urllib.error import URLError
+          from urllib.request import urlopen
+          root = os.environ["PAGE_URL"].rstrip("/") + "/atlante/"
+          expected = os.environ["GITHUB_SHA"]
+          for attempt in range(18):
+              try:
+                  versions = []
+                  for name in ("revisione.json", "indice.json"):
+                      with urlopen(root + name + "?release=" + expected, timeout=15) as result:
+                          versions.append(json.load(result)["revision"])
+                  if versions == [expected, expected]:
+                      print("Confirmed live atlas and ranking:", expected)
+                      break
+              except (URLError, KeyError, ValueError) as error:
+                  print("Waiting for the deployed revision:", type(error).__name__)
+              if attempt < 17:
+                  time.sleep(10)
+          else:
+              raise SystemExit("The live atlas does not identify the deployed revision")
           PYCODE
