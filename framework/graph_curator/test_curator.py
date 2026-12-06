@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 import unittest
 
-from annotations import checked, checked_labels, review_inputs, apply_annotations
+from annotations import checked, checked_labels, review_inputs, apply_annotations, sample
 from catalog import SCHEMA, update
 from curator import search, matching_sources
 from portal import publish
@@ -147,6 +147,26 @@ class CuratorTest(unittest.TestCase):
         newer, counts = apply_annotations(graph, self.db, report)
         self.assertEqual(newer["edges"], [])
         self.assertEqual(counts["da_rivedere"], 1)
+
+        self.doc.write_text(source["excerpt"] + '{"added":"later context"}\n')
+        self.scan()
+        priority = sample(self.db, report, per_group=1)[0]
+        self.assertEqual(priority["path"], source["path"])
+        self.assertIn("review_reason", priority)
+        self.assertNotEqual(priority["stamp"], source["stamp"])
+        revised = checked(
+            dict(
+                response,
+                esaminati=[priority["key"]],
+                relazioni=[dict(edge, key=priority["key"], anchor="draft alpha")],
+            ),
+            [priority],
+        )
+        (report / "two.json").write_text(json.dumps(revised))
+        current, counts = apply_annotations(graph, self.db, report)
+        self.assertEqual(counts, {"visibili": 1, "da_rivedere": 0})
+        self.assertEqual(len(current["edges"]), 1)
+        self.assertEqual(json.loads((report / "one.json").read_text()), audit)
 
     def test_offline_navigation_and_declared_edges(self):
         self.scan()

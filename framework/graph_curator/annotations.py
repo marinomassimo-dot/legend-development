@@ -14,10 +14,76 @@ def reviews(folder):
             yield json.load(stream)
 
 
+def annotation_versions(db, audits):
+    """A validated current copy supersedes earlier copies of the identical assertion at the same line."""
+    versions = {}
+    current = {}
+    pending = {}
+    for audit in audits:
+        for edge in audit.get("edges", []):
+            source = (edge["scope"], edge["path"])
+            if source not in versions:
+                row = db.execute(
+                    "select stamp from src where scope=? and path=?", source
+                ).fetchone()
+                versions[source] = row[0] if row else None
+            key = (
+                *source,
+                edge["line"],
+                edge["subject"],
+                edge["relation"],
+                edge["object"],
+                edge["anchor"],
+            )
+            if versions[source] == edge["stamp"]:
+                current[key] = edge
+            else:
+                pending[key] = edge
+    return list(current.values()), [
+        edge for key, edge in pending.items() if key not in current
+    ]
+
+
 def sample(db, folder, per_group=3):
-    seen = {key for audit in reviews(folder) for key in audit.get("reviewed", [])}
+    audits = list(reviews(folder))
+    seen = {key for audit in audits for key in audit.get("reviewed", [])}
     picked = []
     paths = set()
+    _, pending = annotation_versions(db, audits)
+    for edge in pending:
+        scope, path = edge["scope"], edge["path"]
+        if (scope, path) in paths:
+            continue
+        row = db.execute(
+            """select s.stamp,p.line,p.id from src s join part p on p.src=s.id
+                            where s.scope=? and s.path=? and p.line<=? order by p.line desc limit 1""",
+            (scope, path, edge["line"]),
+        ).fetchone()
+        if not row:
+            continue
+        stamp, line, part = row
+        key = identity(scope, path, stamp, line, part)
+        if key in seen:
+            continue
+        excerpt = db.execute(
+            "select substr(content,1,2800) from search where rowid=?", (part,)
+        ).fetchone()
+        if not excerpt or not excerpt[0].strip():
+            continue
+        picked.append(
+            dict(
+                key=key,
+                scope=scope,
+                path=path,
+                stamp=stamp,
+                line=line,
+                excerpt=excerpt[0],
+                review_reason="La fonte di un collegamento precedente ha cambiato versione",
+            )
+        )
+        paths.add((scope, path))
+        if len(picked) >= per_group:
+            break
     for recent in (True, False):
         where = (
             """and exists(select 1 from change_log c where s.scope=c.scope and
@@ -127,37 +193,29 @@ def checked(result, sources):
 def apply_annotations(graph, db, folder):
     """Only display a proposition while its underlying source version is current."""
     graph = dict(graph, nodes=dict(graph["nodes"]), edges=list(graph["edges"]))
-    current = stale = 0
-    for audit in reviews(folder):
-        for edge in audit.get("edges", []):
-            path, scope = edge["path"], edge["scope"]
-            hit = db.execute(
-                "select stamp from src where scope=? and path=?", (scope, path)
-            ).fetchone()
-            if not hit or hit[0] != edge["stamp"]:
-                stale += 1
-                continue
-            ids = []
-            for name in (edge["subject"], edge["object"]):
-                nid = "curatore:" + identity(scope, path, edge["line"], name)
-                graph["nodes"][nid] = dict(
-                    id=nid,
-                    kind="private curator concept",
-                    label=name,
-                    path=path,
-                    line=edge["line"],
-                    anchor="riga " + str(edge["line"]),
-                    status="annotazione del curatore",
-                    details={"citazione": edge["anchor"], "ambito": scope},
-                )
-                ids.append(nid)
-            graph["edges"].append(
-                (
-                    *ids,
-                    edge["relation"],
-                    f"{path}:{edge['line']}",
-                    "Annotazione del curatore · verificare la fonte",
-                )
+    active, pending = annotation_versions(db, reviews(folder))
+    for edge in active:
+        scope, path = edge["scope"], edge["path"]
+        ids = []
+        for name in (edge["subject"], edge["object"]):
+            nid = "curatore:" + identity(scope, path, edge["line"], name)
+            graph["nodes"][nid] = dict(
+                id=nid,
+                kind="private curator concept",
+                label=name,
+                path=path,
+                line=edge["line"],
+                anchor="riga " + str(edge["line"]),
+                status="annotazione del curatore",
+                details={"citazione": edge["anchor"], "ambito": scope},
             )
-            current += 1
-    return graph, {"visibili": current, "da_rivedere": stale}
+            ids.append(nid)
+        graph["edges"].append(
+            (
+                *ids,
+                edge["relation"],
+                f"{path}:{edge['line']}",
+                "Annotazione del curatore · verificare la fonte",
+            )
+        )
+    return graph, {"visibili": len(active), "da_rivedere": len(pending)}
