@@ -4569,7 +4569,8 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** PeerJ
 **Identifier:** PMID 25649963 / PMC4312067 / DOI 10.7717/peerj.727
 **Tier (FASE 1):** B
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261206-25649963-01`, record [[paper_registry_current#PAPER 572]]; kept as history (dated 2026-12-06, IT, ADV-566 triage; the FASE 1 note below is the triage-time state)
+**Promoted to:** [[paper_registry_current#PAPER 572]] (placeholder kept as history; link added 2026-12-06)
 **LIT link:** LIT-0318
 **Primary pathway:** oncology / tumor suppressor biology
 **Model/species:** zebrafish
@@ -5668,7 +5669,8 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** Int J Mol Sci
 **Identifier:** PMID 36498839 / PMC9739312 / DOI 10.3390/ijms232314510
 **Tier (FASE 1):** B
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261206-36498839-01`, record [[paper_registry_current#PAPER 138]]; kept as history (dated 2026-12-06, IT, ADV-566 triage; the FASE 1 note below is the triage-time state)
+**Promoted to:** [[paper_registry_current#PAPER 138]] (placeholder kept as history; link added 2026-12-06)
 **LIT link:** LIT-0372
 **Primary pathway:** P9 — immune / glia / inflammation
 **Model/species:** mouse
@@ -8418,14 +8420,14 @@ Purpose: restore the paper↔claim audit trail. These corpus IDs (181–220 batc
 **Identifier:** PMID 36498839 / PMCID PMC9739312 / DOI 10.3390/ijms232314510
 **Status:** processed
 **Record provenance:** created by `CC-20261003-B-REGISTRY-01` (intake wave 2 2026-10-03, Scientist B). Provisional number: if `PAPER 138` is taken when this batch runs, the integrator renumbers and updates the `LIT link`.
-**Evidence depth:** `partial_fulltext_read` — receipt `FTR-20261003-36498839-02`; manifest `deepdive_manifests/PMID36498839.json`; dossier `research/fulltext_dossiers/PMID36498839.md`
+**Evidence depth:** `complete_fulltext_read` (**full text**; upgraded 2026-12-06, ADV-566 triage re-read, IT; receipt `FTR-20261206-36498839-01`, `inadequate_prior_coverage`, prior receipts `FTR-20260920-36498839-01` and `FTR-20261003-36498839-02`, both `partial_fulltext_read`; all seven main figures and all 15 pages of the supplementary PDF (S1 to S5) inspected as images; no table-wrap and no limitations section in the deposit; 64 references read as entries, none opened; 51 verbatim locators); the earlier receipt `FTR-20261003-36498839-02` is the producer receipt on the manifest; manifest `deepdive_manifests/PMID36498839.json`; dossier `research/fulltext_dossiers/PMID36498839.md`
 **Primary pathway:** P4 — proteostasis / aggregation cascade; P7 — heterozygote endpoints
 **Model/species:** Wwox+/+, +/− and −/− MEF; SK-N-SH; 3×Tg-AD mice; Wwox+/− and Wwox+/+ mice at 3, 10 and 11 months
 **Genotype/model:** constitutive Wwox heterozygote and null (mouse); the treated cohort is 3×Tg-AD with wild-type Wwox
 **Transferability:** T3 for the cascade; **T2 for the heterozygote behavioural endpoint**, which is a null/wild-type genotype measured on a cognitive readout
 **clinical relevance:** MODERATE — carries the first cognitive endpoint in a WWOX heterozygote found in this corpus
 **Claim links:** 032 (fires its stated `REVIVAL_TRIGGER`: *«an EEG/cognitive endpoint in any WWOX heterozygote of any allele»*) · 043 (evidence-class bound)
-**Role:** 🟢 The usable content is Figure 5: Wwox+/− mice at 10–11 months perform worse than wild type on novel-object recognition and in the water maze (n = 5; ANOVA with Bonferroni) and carry more hippocampal TPC6AΔ plaques (** p < 0.01), while the authors themselves report that pS37-TIAF1, TIAF1, wild-type TPC6A and pT181-tau are **not** significantly increased in the heterozygote. 🔴 The headline pT12-WWOX result is **contradicted by its own panel**: Figure 7C's immunointensity chart reports **p > 0.05**, and the significant plaque count rests on n = 3 with one of three animals near zero. 🔴 Three internal inconsistencies: Methods say three weekly injections and Results say four; Methods say five mice per group and the Figure 3 legend says ten, naming the groups *«sham»* and *«control»* with no Zfra group; the Figure 5 legend says n = 5 and then n = 20 for the same panels, and Figure 5B's y-axis says *«% Exploration time»* for an escape-latency curve. ⚠️ The paper declares a patent on the intervention it evaluates. ⚠️ Supplementary Figures S1–S5 (including the pT12-WWOX antibody characterisation) were acquired but **not opened**.
+**Role:** 🟢 The usable content is Figure 5: Wwox+/− mice at 10–11 months perform worse than wild type on novel-object recognition and in the water maze (n = 5; ANOVA with Bonferroni) and carry more hippocampal TPC6AΔ plaques (** p < 0.01), while the authors themselves report that pS37-TIAF1, TIAF1, wild-type TPC6A and pT181-tau are **not** significantly increased in the heterozygote. 🔴 The headline pT12-WWOX result is **contradicted by its own panel**: Figure 7C's immunointensity chart reports **p > 0.05**, and the significant plaque count rests on n = 3 with one of three animals near zero. 🔴 Three internal inconsistencies: Methods say three weekly injections and Results say four; Methods say five mice per group and the Figure 3 legend says ten, whose parenthetical names a control group (sham, n = 10) and a Zfra injection group (Zfra4-10, n = 10), while the Results sentence on the probe test labels the two groups *«sham»* and *«control»* (sham: n = 10; control: n = 10) [corrected 2026-12-06 at the legend and the Results text: the earlier wording 'with no Zfra group' was wrong]; the Figure 5 legend says n = 5 and then n = 20 for the same panels, and Figure 5B's y-axis says *«% Exploration time»* for an escape-latency curve. ⚠️ The paper declares a patent on the intervention it evaluates. ⚠️ Supplementary Figures S1–S5 were opened in the 2026-12-06 re-read (receipt `FTR-20261206-36498839-01`; values read by eye from 750-pixel images, approximate): total TPC6AΔ in the MPP+ series is not dose-dependent (about 100, 85, 110 and 85 % of control, Fig S1); the plaque count of Fig 7C is printed ** p<0.001 and *p<0.002 in Fig S4C and could not be reproduced from the plotted dots (n = 3; reader's approximation about p 0.17); the pT12-WWOX antiserum is characterised only by one band in five NOD-SCID lysates, with no null, phosphatase or blocking-peptide lane although the Methods cite peptide blocking (Fig S5). Figure 5A: the novel-object short-term panel carries no significance mark and the long-term panel one asterisk over the 10-month wild-type bar, the comparison it marks not defined in the legend; the probe test (5B) carries two asterisks. The Zfra4-10 behavioural result was obtained in 3xTg-AD mice with intact Wwox only; the Discussion's 'may lead to acceleration of the degradation of WWOX' is the authors' untested hypothesis and points the wrong way for a rescue lever in a residual-WWOX genotype class.
 **LIT link:** [[literature_tracking_log_current#LIT-0436]]
 **Note:** class-level record; no individual-level detail is carried in this public edition. This paper belongs to a corpus in which one laboratory supplies every record of the mechanism: PubMed 2026-10-02 returns 0 records for `WWOX AND TIAF1 NOT Chang NS[au]` and 4 for `"TRAPPC6A" AND (aggregation OR plaque)`, all four of them this group's. Not medical advice.
 
@@ -18538,3 +18540,24 @@ Purpose: restore the paper↔claim audit trail. These corpus IDs (181–220 batc
 **LIT link:** none
 **Note:** class-level record; no individual-level detail. Not medical advice.
 
+## PAPER 572
+**Short title:** Tsuruwaka 2015 — wwox knockdown (translation-blocking MO, siRNA) in zebrafish embryos gives pericardial edema, smaller eyes and body, and one still Ca2+ image; rescue by an ADH-domain fragment, shown for morphometry; not a neural or missense system
+**Full title:** Loss of wwox expression in zebrafish embryos causes edema and alters Ca(2+) dynamics
+**Authors:** Tsuruwaka et al.
+**Year:** 2015
+**Source type:** primary research — zebrafish embryo knockdown, morphometry, in situ hybridization, FRET Ca2+ imaging
+**Journal/source:** *PeerJ* 2015;3:e727
+**Identifier:** PMID 25649963 / PMC4312067 / DOI 10.7717/peerj.727
+**Status:** processed
+**Record provenance:** created from receipt `FTR-20261206-25649963-01` (ADV-566 triage re-read, IT 2026-12-06) as the PAPER identity record of the identifier previously held as `CORPUS P318` (placeholder kept; it points here). Number assigned at integration (BATCH_20261206_003).
+**Evidence depth:** `complete_fulltext_read` (**full text**) — receipt `FTR-20261206-25649963-01` (re-read, `inadequate_prior_coverage`; prior receipts `FTR-20260921-25649963-01`, `FTR-20261003-25649963-02`, `FTR-20261029-25649963-01`, all `partial_fulltext_read`); manifest `deepdive_manifests/PMID25649963.json` (producer receipt on the manifest: `FTR-20261003-25649963-02`; this re-read replaced its locators with 30); all four figures inspected as images; no tables, no supplement, no limitations section in the deposit; 24 references enumerated, none opened.
+**Primary pathway:** wwox loss in zebrafish development (heart, edema, growth); intracellular Ca2+ shown as one image per condition
+**Model/species:** zebrafish embryo, 24 to 48 hpf; knockdown only (translation-blocking MO, WW-domain siRNA)
+**Genotype/model:** no mutant allele; no missense; the rescue RNA is an ADH-domain fragment that lacks both WW domains and the NLS (Fig 1A coordinates)
+**Transferability:** T4 — knockdown in a non-neural, non-missense embryonic system; the quantified endpoints are eye diameter (about 270, 265, 205, 280 micrometres for WT, control, phenotype, rescue, read by eye) and body length (about 3.4, 3.45, 3.0, 3.35 mm), 30 embryos in three experiments; edema penetrance 56% and 62% with an unstated denominator; Ca2+ has no number, n or rescue.
+**clinical relevance:** BACKGROUND. Not medical advice.
+**Claim links:** none
+**Role:** background source; no open row or card is narrowed by it (checked: WO-01, WO-03, RS-R6, RS-NP3B1, WO-24, card C02).
+**Next action:** none owed; optionally narrow the RC5 row "construct identity unresolved" to the points that remain (fragment start codon and tag, no protein check) and note in DL-MECH-021 that Fig 2E carries no reagent label.
+**LIT link:** LIT-0318
+**Note:** class-level record; no individual-level detail. Not medical advice.

@@ -1,0 +1,35 @@
+# Delegate brief: one complete full-text read (ADV-566 triage, IT 2026-12-06)
+
+Role: producer. Model sonnet, effort medium (requested; the Orchestrator reads it back). Do not start agents. Do not commit. Do not record receipts. Hypothesis level; nothing here is medical advice. Public edition: no individual-level data.
+
+## Paper
+
+* **P372**: Lin et al. 2022, Int J Mol Sci, "Zfra Inhibits the TRAPPC6AΔ-Initiated Pathway of Neurodegeneration", PMID 36498839, PMC9739312, DOI 10.3390/ijms232314510. Open access. (P318 was a separate package, already done; ignore it.)
+
+## context_policy: SOURCE_FIRST
+
+First pass: read the paper's own text and figures only. Before you finish the first pass do NOT open the working model, the claim registry, `paper_registry_current.md`, the discovery ledger or the open-questions map. **Do NOT run `fulltext_receipts.py status` before the first pass**: the previous reader found that it prints earlier receipts' evidence text and so anchors the reader. The Orchestrator gives you the receipt lineage: earlier receipts are FTR-20260920-36498839-01 and FTR-20261003-36498839-02 (both `partial_fulltext_read`); the latest is -02. Run `status` only after the transition line, to confirm the id of `prior_receipt`. Allowed before the source is opened: the protocol `framework/protocols/fulltext_read_receipt.md` (read it whole: evidence-depth states, coverage map, verbatim locators, schema v2).
+
+## Why a re-read
+
+Two earlier receipts for this PMID are `partial_fulltext_read` with figures `unavailable`. The new receipt is `reread_reason: inadequate_prior_coverage`, `prior_receipt` FTR-20261003-36498839-02 (confirm after the transition). The earlier manifest is `disease-models/wwox/research/deepdive_manifests/PMID36498839.json`: read it only AFTER the transition line, for field shapes; your reading is of the article, not of that manifest's conclusions. Set the new manifest's `receipt` field per the provenance rule the previous reader met: the earliest event that names that manifest path is the existing -02 receipt; keep that, and the Orchestrator will check `manifest_receipt_provenance.py`.
+
+## What to do
+
+1. Read the JATS XML `/home/desktop/legend-development/files/fulltext/PMID36498839_Lin2022_PMC.xml` section by section: abstract, introduction, methods, results, every table, discussion, limitations (if present), references (state whether you checked them), supplementary (state `not_present` or `unavailable` with the reason from the XML).
+2. **Inspect every figure as an image.** No figure images are held locally for this PMID. Fetch them (open access) into `/home/desktop/legend-development/files/fulltext/PMID36498839_assets/`: the route that worked for another PMC article is the Europe PMC REST `https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/supplementaryFiles` (a zip of the article's figure JPEGs and GIFs; unzip into that assets folder, keep the zip's SHA-256 in the notes); direct `europepmc.org/.../bin/` and `ncbi.nlm.nih.gov/pmc/.../bin/` URLs returned HTTP 403, which is a result. Open each JPEG with the Read tool. If no route yields images, say so and set figures to `captions_only` honestly: then the read is NOT complete and you must report that instead of staging a complete receipt. `captions_only` cannot support a complete read. For each figure: panel letters, what each panel shows, the unit and sample for each number you carry (embryos or cells or experiments; replicate unit; species and stage), and whether the text and the panel agree. Record the image SHA-256 you inspected.
+3. Reading notes (markdown) in your folder: a compact dossier, labels on every number (panel/table row, unit, n, stage, species), a "text versus panel" check, limitations the authors state and ones you see. At the end of the first pass write the line `FIRST-PASS OBSERVATIONS COMPLETE -> PRIOR KNOWLEDGE ADMITTED FOR COMPARISON` and name what you admit next.
+4. After that line only: you may query LEGEND with `python3 framework/scripts/registry_records.py get --pmid 36498839 --hops 1` and then answer: **what does this paper change, if anything, for the open premises (open_questions_map rows, `disease-models/wwox/research/drug_repurposing/batch_sci_20261105/map/open_questions_map.tsv`; grep by content, not by name) or for the repurposing cards (`disease-models/wwox/research/drug_repurposing/cards/`)? "Nothing" is a valid answer if you show what you checked.** Do not edit those files. Also check the card `C*` files that cite Zfra, TRAPPC6A or WWOX-neurodegeneration, and the premises rows on Zfra/TRAPPC6A/peptide intervention.
+5. Stage the machine files in your folder (never in the repo tree):
+   * `spec.json` for `python3 framework/scripts/manifest_scaffold.py --spec <spec> --root /home/desktop/legend-development --out <your folder>` (read the script's docstring and `build()`; follow an existing schema-v2 manifest for the field shapes). Locators: every statement you carry out has an exact verbatim sentence from the body (not the abstract) with section or figure and surface; visual locators bind to the inspected image hash. Numbers carry unit and panel.
+   * the staged receipt JSON (`complete_fulltext_read`, full coverage map without `not_read`, `prior_receipt`, `reread_reason`, a `workflow` that names the route in past tense and never says what the ledger contains) in the shape `fulltext_receipts.py record --receipt` expects; do **not** run `record`. Run `python3 framework/scripts/staged_receipt_check.py --help` and use it on your staged file if it applies.
+   * a proposed PAPER record text (`## PAPER NNN`-shaped, number left as `NNN`) following the shape of a recent complete-read record in `disease-models/wwox/registries/paper_registry_current.md` (open one for form only, after the first pass).
+   Run `python3 framework/scripts/deepdive_manifest.py --workspace <a scratch copy is not needed> --artifact-workspace /home/desktop/legend-development --disease wwox --pmid 36498839 --verify-artifacts --require-current-schema` is the validator the Orchestrator will run on the manifest after copying it into `disease-models/wwox/research/deepdive_manifests/`; you may run the scaffold and read its output, and say what the validator would still need.
+
+## Where you write
+
+Only `disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv566_20261206/complete_read_p372_20261206/` (this folder). Nothing else, except: if a figure image is missing from the shared `files/` tree, you may fetch it from PMC (open access) into `/home/desktop/legend-development/files/fulltext/PMID36498839_assets/`. No contact with authors; a 403 or challenge page is a result, report it. Never put an e-mail address into any request.
+
+## Report (last message)
+
+What you completed, which files, the real counts (figures inspected N of N, locators N, tables N), anything you could not complete and why, what the paper changes for the premises or cards (or "nothing" with what you checked), and the exact commands the Orchestrator should run next. If you stop early, write a `RESUME` line.

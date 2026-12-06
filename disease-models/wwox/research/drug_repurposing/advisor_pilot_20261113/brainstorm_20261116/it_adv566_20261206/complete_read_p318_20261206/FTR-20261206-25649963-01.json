@@ -1,0 +1,39 @@
+{
+ "analysis_at": "2026-12-06T00:00:00Z",
+ "analysis_time_precision": "date_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "figures": "read",
+  "tables": "not_present",
+  "discussion": "read",
+  "limitations": "not_present",
+  "references": "read",
+  "supplementary": "not_present"
+ },
+ "event_at": "2026-12-06T12:00:00Z",
+ "event_id": "FTR-20261206-25649963-01",
+ "evidence_basis": [
+  "coverage_map",
+  "work_manifest",
+  "JATS body read section by section (Introduction, Methods, Results, Discussion, Conclusion, Declarations); all four figure images (g001 to g004) opened and inspected as native JPEGs, SHA-256 bound in the manifest; the JATS carries no table-wrap, no supplementary-material and no limitations section; the 24 references were enumerated and read as entries and none was opened. Figure values are read by eye from 750-pixel images and are marked approximate. 30 verbatim locators (24 body, 6 figure)."
+ ],
+ "evidence_depth": "complete_fulltext_read",
+ "outputs": [
+  "disease-models/wwox/research/deepdive_manifests/PMID25649963.json",
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv566_20261206/complete_read_p318_20261206/READING_NOTES_P318.md"
+ ],
+ "prior_receipt": "FTR-20261029-25649963-01",
+ "record_kind": "contemporaneous_receipt",
+ "reread_reason": "inadequate_prior_coverage",
+ "source_fingerprint": "6988f5167e213d7b6b48372699cd672db740914c388bde38c63a5b2c2b8d8146",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+ "study_id": {
+  "doi": "10.7717/peerj.727",
+  "pmid": "25649963"
+ },
+ "workflow": "ADV-566 triage re-read, one delegate (legend-delegate, producer; sonnet, medium requested); context_policy SOURCE_FIRST. The local JATS XML was read section by section and the four figure JPEGs were opened and inspected; first-pass observations and the transition line were written before registry_records.py get --pmid was run. Verbatim locators were scaffolded into a schema-v2 manifest with manifest_scaffold.py and checked with deepdive_manifest.py in a scratch workspace. The receipt was prepared as a JSON file for the integrator and was not appended at preparation time."
+}

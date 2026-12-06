@@ -1,0 +1,39 @@
+{
+ "analysis_at": "2026-12-06T00:00:00Z",
+ "analysis_time_precision": "date_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "figures": "read",
+  "tables": "not_present",
+  "discussion": "read",
+  "limitations": "not_present",
+  "references": "read",
+  "supplementary": "read"
+ },
+ "event_at": "2026-12-06T12:00:00Z",
+ "event_id": "FTR-20261206-36498839-01",
+ "evidence_basis": [
+  "coverage_map",
+  "work_manifest",
+  "JATS body read section by section (Introduction, Results 2.1 to 2.7, Discussion, Materials and Methods 4.1 to 4.8, Conclusions, Patents); all seven main-figure JPEGs (g001 to g007) and all 15 rendered pages of the supplementary PDF (Figures S1 to S5) opened and inspected as images, SHA-256 bound in the manifest; the JATS carries no table-wrap and no limitations section; the 64 references were read as entries (author, title, journal) and none was opened. Figure values are read by eye from 750-pixel images and are marked approximate. 51 verbatim locators (31 body, 20 figure or supplementary page)."
+ ],
+ "evidence_depth": "complete_fulltext_read",
+ "outputs": [
+  "disease-models/wwox/research/deepdive_manifests/PMID36498839.json",
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv566_20261206/complete_read_p372_20261206/READING_NOTES_P372.md"
+ ],
+ "prior_receipt": "FTR-20261003-36498839-02",
+ "record_kind": "contemporaneous_receipt",
+ "reread_reason": "inadequate_prior_coverage",
+ "source_fingerprint": "e250cd1951de087f2349294c43f5c5ac9a29f47fe3ef7fbacf12bb37482b1c9d",
+ "source_kind": "fulltext_local",
+ "source_locator": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+ "study_id": {
+  "doi": "10.3390/ijms232314510",
+  "pmid": "36498839"
+ },
+ "workflow": "ADV-566 triage re-read, one delegate (legend-delegate, producer; sonnet, medium requested); context_policy SOURCE_FIRST. The local JATS XML was read section by section; the seven figure JPEGs and the supplementary PDF were fetched from the Europe PMC supplementaryFiles route into files/fulltext/PMID36498839_assets/, the supplementary PDF was rendered to page images, and every figure and every supplementary page was opened and inspected. First-pass observations and the transition line were written before registry_records.py get --pmid was run. Verbatim locators were scaffolded into a schema-v2 manifest with manifest_scaffold.py and checked with deepdive_manifest.py in a scratch workspace. The receipt was prepared as a JSON file for the integrator and was not appended at preparation time."
+}

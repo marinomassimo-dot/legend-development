@@ -1,241 +1,948 @@
 {
-  "schema_version": 2,
-  "pmid": "36498839",
-  "doi": "10.3390/ijms232314510",
-  "receipt": "FTR-20261003-36498839-02",
-  "landing": [
-    "FTR-20261003-36498839-02",
-    "disease-models/wwox/research/fulltext_dossiers/PMID36498839.md",
-    "disease-models/wwox/research/intake_wave_20261003_B.md"
-  ],
-  "skills_considered": [
-    {
-      "skill": "legend-deepdive",
-      "used": false,
-      "reason": "Run inline; figure inspection and locator capture had to come from the same open document as the text reading."
-    },
-    {
-      "skill": "find-fulltext",
-      "used": false,
-      "reason": "Europe PMC fullTextXML returned HTTP 200 with a body on the first attempt; figures, PDF and supplements came from the PMC open-access S3 mirror, which needed no cascade."
-    },
-    {
-      "skill": "legend-locator-audit",
-      "used": false,
-      "reason": "OWED. This reading narrows claims that the working model may rest on and carries text-versus-panel contradictions, which is exactly the trigger."
-    }
-  ],
-  "group_assessment": {
-    "performed": true,
-    "research_type": "experimental_lab",
-    "is_primary_group_for_disease": false,
-    "is_primary_group_for_gene": false,
-    "total_publications": 0,
-    "publications_on_gene": 0,
-    "counts_note": "total_publications and publications_on_gene are 0 because no per-author output count was measured in this pass. A zero here means NOT MEASURED, not zero publications.",
-    "note": "Research-group knowledge base excluded from the public edition; this rests on measured PubMed counts and the paper's own author and reference lists.",
-    "counts_measured": "PubMed esearch 2026-10-02 (tool=LEGEND-research): 'WWOX AND TIAF1' 9 records and 'WWOX AND TIAF1 NOT Chang NS[au]' 0 records; '\"TRAPPC6A\" AND (aggregation OR plaque)' 4 records, all four from this laboratory; 'Zfra' 17 records and 'Zfra NOT Chang NS[au]' 1 record, which is an unrelated zebrafish androgen-receptor paper matching the string by accident; 'WWOX AND \"dorsal root ganglion\"' 1 record, the group's own.",
-    "self_citation_measured": "Of this paper's 64 references 61 carry a PMID; 28 of those have Chang NS as an author, and all three PMID-less references are his (PubMed esummary author lists, 2026-10-02). That is 31 of 64, 48 percent.",
-    "weighting": "Same laboratory as B1, B2 and B4. The paper also declares a patent held by two of its authors on the intervention it evaluates, which is a development interest in the result."
+ "schema_version": 2,
+ "pmid": "36498839",
+ "doi": "10.3390/ijms232314510",
+ "receipt": "FTR-20261003-36498839-02",
+ "context_policy": "SOURCE_FIRST",
+ "landing": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv566_20261206/complete_read_p372_20261206/READING_NOTES_P372.md"
+ ],
+ "skills_considered": [
+  {
+   "skill": "find-fulltext",
+   "used": true
   },
-  "field_density": {
-    "wwox_directed": true,
-    "queries": [
-      {
-        "query": "WWOX AND TIAF1 NOT Chang NS[au]",
-        "route": "PubMed esearch 2026-10-02",
-        "count": 0
-      },
-      {
-        "query": "\"TRAPPC6A\" AND (aggregation OR plaque)",
-        "route": "PubMed esearch 2026-10-02",
-        "count": 4
-      }
-    ],
-    "note": "Maximum density for the mechanism, zero density outside one laboratory."
+  {
+   "skill": "legend-deepdive",
+   "used": true,
+   "reason": "Run inline; the manifest and the analysis note carry what the skill would produce."
   },
-  "multihop": {
-    "performed": false,
-    "references_enumerated": 64,
-    "gene_direct_refs_in_source": [],
-    "enumeration_method": "64 references parsed from the JATS back matter; 61 carry a PMID and were resolved by PubMed esummary for authorship only.",
-    "resolved": [],
-    "queued": []
+  {
+   "skill": "legend-discovery",
+   "used": false,
+   "reason": "Leads are staged in a commit candidate; the shared ledger is written by the Orchestrator."
   },
-  "corpus_crossquery": {
-    "performed": true,
-    "query": "Is the Wwox heterozygote memory and aggregation phenotype reported by any other laboratory?",
-    "hits": 0,
-    "finding": "No. Every heterozygote behavioural or aggregation datum in the corpus is this laboratory's."
+  {
+   "skill": "legend-hypothesis-forge",
+   "used": false,
+   "reason": "No lever matured by this reading."
   },
-  "retraction_check": {
-    "performed": true,
-    "at": "2026-10-02",
-    "route": "PubMed esummary pubtype for 36498839 and exact DOI/PMID match against files/retraction_watch/retractionwatch_20261002.csv (72870 rows)",
-    "result": "No retraction, no expression of concern, no erratum; no Retraction Watch row.",
-    "hold": false,
-    "dependencies": {
-      "flagged": [],
-      "noted": [],
-      "paper_verdict": "SCREENED_CLEAN",
-      "reference_source": "network",
-      "references_declared": 64,
-      "references_screened": 57,
-      "references_with_doi": 57,
-      "schema": "retraction_check.dependencies/1",
-      "screened": true,
-      "snapshot": {
-        "date": "2026-09-10",
-        "days_since_fetch": 22,
-        "rows": 72476,
-        "sha256": "8ff64393b342e18ec2c04b06d54dba834e37e77575913c97fa93c8da41dde3d5"
-      },
-      "tool": "framework/scripts/dependency_integrity.py screen --manifest-block",
-      "unscreenable": {
-        "UNSCREENABLE_NO_DOI": 7
-      }
-    }
+  {
+   "skill": "legend-safety-triage",
+   "used": false,
+   "reason": "No molecule is triaged."
   },
-  "source_artifacts": [
-    {
-      "path": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
-      "sha256": "e250cd1951de087f2349294c43f5c5ac9a29f47fe3ef7fbacf12bb37482b1c9d",
-      "kind": "article_text",
-      "acquisition_recipe": {
-        "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/fullTextXML",
-        "http_method": "GET",
-        "tier": "europepmc_rest_fulltextxml",
-        "user_agent_policy": "none",
-        "acquired_on": "2026-10-02",
-        "derived": false,
-        "result_sha256": "e250cd1951de087f2349294c43f5c5ac9a29f47fe3ef7fbacf12bb37482b1c9d"
-      }
-    },
-    {
-      "path": "files/figures/PMID36498839/native/ijms-23-14510-g001.jpg",
-      "sha256": "7274dc5743531b50b23078dfd71d618f220e4be978ff82ce83e689fc1965cf63",
-      "kind": "figure",
-      "acquisition_recipe": {
-        "resolved_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9739312.1/ijms-23-14510-g001.jpg",
-        "http_method": "GET",
-        "tier": "pmc_oa_opendata_s3",
-        "user_agent_policy": "none",
-        "acquired_on": "2026-10-02",
-        "derived": false,
-        "result_sha256": "7274dc5743531b50b23078dfd71d618f220e4be978ff82ce83e689fc1965cf63"
-      }
-    },
-    {
-      "path": "files/figures/PMID36498839/native/ijms-23-14510-g005.jpg",
-      "sha256": "89dc6880dcd2e9ed563f85be4d5738ce522cf704d0b6c3bc59c94c40d2ade867",
-      "kind": "figure",
-      "acquisition_recipe": {
-        "resolved_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9739312.1/ijms-23-14510-g005.jpg",
-        "http_method": "GET",
-        "tier": "pmc_oa_opendata_s3",
-        "user_agent_policy": "none",
-        "acquired_on": "2026-10-02",
-        "derived": false,
-        "result_sha256": "89dc6880dcd2e9ed563f85be4d5738ce522cf704d0b6c3bc59c94c40d2ade867"
-      }
-    },
-    {
-      "path": "files/figures/PMID36498839/native/ijms-23-14510-g007.jpg",
-      "sha256": "b0402b137c84c19ff3eaa4f062212409ec1be58df46530c0f0bf1ead5ded43f8",
-      "kind": "figure",
-      "acquisition_recipe": {
-        "resolved_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9739312.1/ijms-23-14510-g007.jpg",
-        "http_method": "GET",
-        "tier": "pmc_oa_opendata_s3",
-        "user_agent_policy": "none",
-        "acquired_on": "2026-10-02",
-        "derived": false,
-        "result_sha256": "b0402b137c84c19ff3eaa4f062212409ec1be58df46530c0f0bf1ead5ded43f8"
-      }
-    }
-  ],
-  "verbatim_locators": {
-    "waived": false,
-    "source_fulltext_indexed": true,
-    "source_fulltext_indexed_evidence": "Europe PMC JATS XML fingerprinted; all seven figure rasters and the supplementary zip retrieved from the PMC open-access S3 mirror. Figures 1, 5 and 7 were inspected as images; the supplementary zip (Figures S1-S5) was downloaded but its contents were NOT opened, so the supplementary coverage of this reading is not_read.",
-    "abstract_anchoring_waived": "No locator is abstract-anchored; each entry bounds a claim the abstract or the Discussion makes.",
-    "entries": [
-      {
-        "proposition": "THE PAPER'S HEADLINE WWOX FINDING IS CONTRADICTED BY ITS OWN PANEL. The text asserts pT12-WWOX aggregates in the heterozygous cortex but not in wild type; Figure 7C's immunointensity bar chart for pT12-WWOX reports p > 0.05.",
-        "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 7C 'pT12-WWOX': upper bar chart '% changes in immunointensity' Wwox+/+ vs Wwox+/- labelled p > 0.05; lower bar chart '# Plaques' with three visible data points on the Wwox+/- bar at roughly 45, 22 and 1, mean about 22 with an error bar reaching about 45, against a wild-type bar at about 0, labelled ** p < 0.001.",
-        "surface": "figure",
-        "artifact": "files/figures/PMID36498839/native/ijms-23-14510-g007.jpg",
-        "anchor": "Figure 7C, native PMC open-access raster",
-        "panel_text_relation": "text_contradicted_by_panel",
-        "contradicts": "entries[1]",
-        "contradicts_needle": "pT12-WWOX aggregates or plaques were shown in the cortex"
-      },
-      {
-        "proposition": "The sentence the panel contradicts, quoted verbatim.",
-        "snippet": "pT12-WWOX aggregates or plaques were shown in the cortex",
-        "surface": "body",
-        "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
-        "anchor": "Results 2.7, 'Identification of pT12-WWOX as Protein Aggregates in the Cortex of Old Heterozygous Wwox Mice'",
-        "panel_text_relation": "text_only"
-      },
-      {
-        "proposition": "Methods and Results disagree on the dosing schedule of the prevention experiment: Methods say three consecutive weekly injections, Results say four.",
-        "snippet": "3-month-old 3xTg mice received Zfra4-10 peptide or PBS via tail vein injections once per week for 3 consecutive weeks",
-        "surface": "body",
-        "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
-        "anchor": "Methods 4.4, 'Animals'",
-        "panel_text_relation": "text_only"
-      },
-      {
-        "proposition": "Methods state five animals per group for the restoration experiment (the sentence quoted here opens 'five 10-month-old 3xTg mice'); the Figure 3 legend states ten per group and names the two groups 'sham' and 'control', naming no Zfra group at all. No sentence in the paper reconciles the two numbers. Dose and route are in this same sentence: 2 mM Zfra4-10 in 100 microlitres of PBS by tail vein, weekly.",
-        "snippet": "received four consecutive injections of Zfra4–10 solution (2 mM in PBS, 100 μL each injection)",
-        "surface": "body",
-        "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
-        "anchor": "Methods 4.4, 'Animals'",
-        "panel_text_relation": "text_only"
-      },
-      {
-        "proposition": "The paper's only WWOX-genotype cell system is mouse embryonic fibroblasts, not neurons, and the aggregation readout is a single blot with a '% increase in expression' row and no replicate count.",
-        "snippet": "The knockout MEF cells exhibited constitutive phosphorylation",
-        "surface": "body",
-        "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
-        "anchor": "Results 2.1",
-        "panel_text_relation": "text_only"
-      },
-      {
-        "proposition": "FIGURE ATTESTATION qualifying the sentence above. Figure 1A has four lanes (Wwox +/+ and -/-, each +/- TGF-beta1) with a '% increase in expression' row and no error bars and no n; Figure 1B, the NFT panel, has no Wwox+/+ lane at all - it compares +/- with -/- - so the paper's statement that NFT levels are elevated in the knockout has no wild-type comparator in the panel that shows it.",
-        "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 1A: TPC6A/TIAF1/JNK1 blots, lanes Wwox +/+ and -/- x TGF-beta1 -/+, row '% increase in expression' 0, -0.1, 2.7, 7.4 (TPC6A), 0, 2.1, 31, 44 (TIAF1), 0, 1.3, 1, 20 (JNK1). Fig 1B: NFT blot, lanes Wwox +/- and -/- only, with alpha-tubulin loading control.",
-        "surface": "figure",
-        "artifact": "files/figures/PMID36498839/native/ijms-23-14510-g001.jpg",
-        "anchor": "Figure 1, panels A and B, native PMC open-access raster",
-        "panel_text_relation": "panel_qualifies_text",
-        "qualifies": "entries[4]",
-        "qualifies_needle": "knockout MEF cells exhibited constitutive phosphorylation"
-      },
-      {
-        "proposition": "The neuronal model for the MPP+ arm is a neuroblastoma cell line, and the dose-response blots are declared as two repeats with no statistics.",
-        "snippet": "Two individual repeats were performed for each experiment",
-        "surface": "body",
-        "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
-        "anchor": "Figure 2 legend",
-        "panel_text_relation": "text_only"
-      },
-      {
-        "proposition": "The paper declares a patent on the intervention it evaluates, held by its senior author and one co-author. That does not make the measurements wrong; it is a development interest that travels with the framing.",
-        "snippet": "Method for treating Alzheimer’s disease",
-        "surface": "body",
-        "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
-        "anchor": "Section 6, 'Patents'",
-        "panel_text_relation": "text_only"
-      },
-      {
-        "proposition": "FIGURE ATTESTATION. Figure 5B's learning-curve y-axis is labelled '% Exploration time' while the legend and the Results call it escape latency in the Morris water maze; and the Figure 5 legend states n = 5 in one sentence and n = 20 in the next for the same panels.",
-        "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 5B left panel: y-axis '% Exploration time', x-axis 'Day' 0-5, two curves labelled Wwox+/- and Wwox+/+ with * at day 3 and *** at day 4; right panel '% Time in target quadrant' with 'n = 5' printed on the plot.",
-        "surface": "figure",
-        "artifact": "files/figures/PMID36498839/native/ijms-23-14510-g005.jpg",
-        "anchor": "Figure 5B, native PMC open-access raster",
-        "panel_text_relation": "panel_only"
-      }
-    ]
+  {
+   "skill": "legend-commit",
+   "used": false,
+   "reason": "Scientists do not touch the four current files."
   }
+ ],
+ "group_assessment": {
+  "total_publications": 0,
+  "publications_on_gene": 0,
+  "research_type": "experimental_lab",
+  "is_primary_group_for_disease": false,
+  "is_primary_group_for_gene": false,
+  "weighting": "Carried from the earlier manifest of this paper (PubMed counts of 2026-10-02: the mechanism's records are all one laboratory's; 28 of the paper's 61 PMID-bearing references list Chang NS as an author); not re-measured in this re-read. The paper declares a patent held by two authors on the intervention it evaluates. total_publications and publications_on_gene are 0 meaning NOT MEASURED."
+ },
+ "field_density": {
+  "queries": [
+   {
+    "query": "WWOX AND TIAF1 NOT Chang NS[au]",
+    "count": 0,
+    "source": "carried from the earlier manifest (PubMed esearch 2026-10-02); not re-run in this re-read"
+   }
+  ],
+  "note": "Carried count, not re-measured on 2026-12-06."
+ },
+ "multihop": {
+  "performed": false,
+  "references_enumerated": 64,
+  "gene_direct_refs_in_source": [],
+  "resolved": [],
+  "queued": [],
+  "enumeration_method": "64 reference entries read (author, title, journal) from the JATS reference list; none opened or followed in this re-read. Ref 5 (Lee et al., Zfra and 3xTg mice), ref 63 (the 3xTg line's behaviour paper) and ref 64 (sexual dimorphism in 3xTg-AD mice) bear on the cohort; they were not opened."
+ },
+ "corpus_crossquery": {
+  "query": "registry_records.py get --pmid 36498839 --hops 1 (run after the first pass)",
+  "hits": 4,
+  "note": "Identity records CORPUS P372, PAPER 138, LIT-0372, LIT-0436; linked from CLAIM 032 and CLAIM 043; see READING_NOTES_P372.md part C."
+ },
+ "retraction_check": {
+  "checked": true,
+  "result": "Carried from the earlier manifest (PubMed pubtype and Retraction Watch check of 2026-10-02: no retraction, expression of concern or erratum); not re-screened in this re-read.",
+  "dependencies": {
+   "flagged": [],
+   "noted": [],
+   "paper_verdict": "SCREENED_CLEAN",
+   "reference_source": "network",
+   "references_declared": 64,
+   "references_screened": 57,
+   "references_with_doi": 57,
+   "schema": "retraction_check.dependencies/1",
+   "screened": true,
+   "snapshot": {
+    "date": "2026-09-10",
+    "days_since_fetch": 22,
+    "rows": 72476,
+    "sha256": "8ff64393b342e18ec2c04b06d54dba834e37e77575913c97fa93c8da41dde3d5"
+   },
+   "tool": "framework/scripts/dependency_integrity.py screen --manifest-block",
+   "unscreenable": {
+    "UNSCREENABLE_NO_DOI": 7
+   }
+  }
+ },
+ "source_artifacts": [
+  {
+   "path": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+   "kind": "article_text",
+   "sha256": "e250cd1951de087f2349294c43f5c5ac9a29f47fe3ef7fbacf12bb37482b1c9d",
+   "acquisition_recipe": {
+    "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/fullTextXML",
+    "http_method": "GET",
+    "tier": "europepmc_rest_fulltextxml",
+    "user_agent_policy": "none",
+    "acquired_on": "2026-10-02",
+    "derived": false,
+    "result_sha256": "e250cd1951de087f2349294c43f5c5ac9a29f47fe3ef7fbacf12bb37482b1c9d"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/ijms-23-14510-g001.jpg",
+   "kind": "figure",
+   "sha256": "7274dc5743531b50b23078dfd71d618f220e4be978ff82ce83e689fc1965cf63",
+   "acquisition_recipe": {
+    "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/supplementaryFiles",
+    "http_method": "GET",
+    "tier": "europepmc_rest_supplementaryfiles_zip",
+    "user_agent_policy": "identified",
+    "acquired_on": "2026-12-06",
+    "derived": false,
+    "result_sha256": "7274dc5743531b50b23078dfd71d618f220e4be978ff82ce83e689fc1965cf63"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/ijms-23-14510-g002.jpg",
+   "kind": "figure",
+   "sha256": "5318b27979e8f6c5f2b17a8d9baf46600f7e479a8fa3069361a7f5123b113786",
+   "acquisition_recipe": {
+    "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/supplementaryFiles",
+    "http_method": "GET",
+    "tier": "europepmc_rest_supplementaryfiles_zip",
+    "user_agent_policy": "identified",
+    "acquired_on": "2026-12-06",
+    "derived": false,
+    "result_sha256": "5318b27979e8f6c5f2b17a8d9baf46600f7e479a8fa3069361a7f5123b113786"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/ijms-23-14510-g003.jpg",
+   "kind": "figure",
+   "sha256": "82a8049ea0e12614c7d0e373d4e41e53d27fe39448ab8c63690493c8d7d35cd0",
+   "acquisition_recipe": {
+    "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/supplementaryFiles",
+    "http_method": "GET",
+    "tier": "europepmc_rest_supplementaryfiles_zip",
+    "user_agent_policy": "identified",
+    "acquired_on": "2026-12-06",
+    "derived": false,
+    "result_sha256": "82a8049ea0e12614c7d0e373d4e41e53d27fe39448ab8c63690493c8d7d35cd0"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/ijms-23-14510-g004.jpg",
+   "kind": "figure",
+   "sha256": "ffdf98b7665ee5ec0eba2cb021a503ae267c34f1099f29ba706c90fe708ae703",
+   "acquisition_recipe": {
+    "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/supplementaryFiles",
+    "http_method": "GET",
+    "tier": "europepmc_rest_supplementaryfiles_zip",
+    "user_agent_policy": "identified",
+    "acquired_on": "2026-12-06",
+    "derived": false,
+    "result_sha256": "ffdf98b7665ee5ec0eba2cb021a503ae267c34f1099f29ba706c90fe708ae703"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/ijms-23-14510-g005.jpg",
+   "kind": "figure",
+   "sha256": "89dc6880dcd2e9ed563f85be4d5738ce522cf704d0b6c3bc59c94c40d2ade867",
+   "acquisition_recipe": {
+    "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/supplementaryFiles",
+    "http_method": "GET",
+    "tier": "europepmc_rest_supplementaryfiles_zip",
+    "user_agent_policy": "identified",
+    "acquired_on": "2026-12-06",
+    "derived": false,
+    "result_sha256": "89dc6880dcd2e9ed563f85be4d5738ce522cf704d0b6c3bc59c94c40d2ade867"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/ijms-23-14510-g006.jpg",
+   "kind": "figure",
+   "sha256": "979e6ebfb12329603969373bc2f63e16aa3f463932d6a51975fc1972edc56465",
+   "acquisition_recipe": {
+    "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/supplementaryFiles",
+    "http_method": "GET",
+    "tier": "europepmc_rest_supplementaryfiles_zip",
+    "user_agent_policy": "identified",
+    "acquired_on": "2026-12-06",
+    "derived": false,
+    "result_sha256": "979e6ebfb12329603969373bc2f63e16aa3f463932d6a51975fc1972edc56465"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/ijms-23-14510-g007.jpg",
+   "kind": "figure",
+   "sha256": "b0402b137c84c19ff3eaa4f062212409ec1be58df46530c0f0bf1ead5ded43f8",
+   "acquisition_recipe": {
+    "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/supplementaryFiles",
+    "http_method": "GET",
+    "tier": "europepmc_rest_supplementaryfiles_zip",
+    "user_agent_policy": "identified",
+    "acquired_on": "2026-12-06",
+    "derived": false,
+    "result_sha256": "b0402b137c84c19ff3eaa4f062212409ec1be58df46530c0f0bf1ead5ded43f8"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+   "kind": "supplement_binary",
+   "sha256": "41eca9095576237c5474a72e9916e06709a6c143008ad9e1c06414c70a5303cb",
+   "acquisition_recipe": {
+    "resolved_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9739312/supplementaryFiles",
+    "http_method": "GET",
+    "tier": "europepmc_rest_supplementaryfiles_zip_nested_s001",
+    "user_agent_policy": "identified",
+    "acquired_on": "2026-12-06",
+    "derived": false,
+    "result_sha256": "41eca9095576237c5474a72e9916e06709a6c143008ad9e1c06414c70a5303cb"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-01.jpg",
+   "kind": "figure",
+   "sha256": "a9801365c3986932f1216678b0b9e0d4a65ba58a2d473503a9f1cf4cb3833678",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "a9801365c3986932f1216678b0b9e0d4a65ba58a2d473503a9f1cf4cb3833678"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-02.jpg",
+   "kind": "figure",
+   "sha256": "b6a08aceaa2858f78914d899e4a56562fd38ec13c7bbdd423ef5e7960cea885b",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "b6a08aceaa2858f78914d899e4a56562fd38ec13c7bbdd423ef5e7960cea885b"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-03.jpg",
+   "kind": "figure",
+   "sha256": "790b60d14976e6bc65421b87fc2622277003d6cbbbf3a29b6d47c8654a63b64a",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "790b60d14976e6bc65421b87fc2622277003d6cbbbf3a29b6d47c8654a63b64a"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-04.jpg",
+   "kind": "figure",
+   "sha256": "be316d6a5083de657443d35b222c627c92a6c326e71d1eec18091c73f6bc2e5a",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "be316d6a5083de657443d35b222c627c92a6c326e71d1eec18091c73f6bc2e5a"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-05.jpg",
+   "kind": "figure",
+   "sha256": "8bba12acad3f4de549aef8b70cf491752b12858d3bb58eef9687afd57cd5dce7",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "8bba12acad3f4de549aef8b70cf491752b12858d3bb58eef9687afd57cd5dce7"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-06.jpg",
+   "kind": "figure",
+   "sha256": "4403ab2deacb85b8a5b60c39f9de5571ac3dfa4e2cb50efa9905c33f05ecb24c",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "4403ab2deacb85b8a5b60c39f9de5571ac3dfa4e2cb50efa9905c33f05ecb24c"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-07.jpg",
+   "kind": "figure",
+   "sha256": "60f4e793b3fe943901ba3ddc576bbf24366e4cb5578850393032fc3489f8e594",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "60f4e793b3fe943901ba3ddc576bbf24366e4cb5578850393032fc3489f8e594"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-08.jpg",
+   "kind": "figure",
+   "sha256": "9cd0a7d88bb9d8cae071dc55f574e0b7172cec88592759e76c776d0e9b8c3b98",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "9cd0a7d88bb9d8cae071dc55f574e0b7172cec88592759e76c776d0e9b8c3b98"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-09.jpg",
+   "kind": "figure",
+   "sha256": "c3702e5b38a45ad4935b112b3cdaa8b0df1a4915a88610d82e8f4e7e967e5e05",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "c3702e5b38a45ad4935b112b3cdaa8b0df1a4915a88610d82e8f4e7e967e5e05"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-10.jpg",
+   "kind": "figure",
+   "sha256": "db03100327bb492f15e8685232f1d86ed2e3dd506697bfd844e7333e8fe49e42",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "db03100327bb492f15e8685232f1d86ed2e3dd506697bfd844e7333e8fe49e42"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-11.jpg",
+   "kind": "figure",
+   "sha256": "2acb0abca456e05b772e65771a8d87a51fed8c63aba82359c63f472d65a75aef",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "2acb0abca456e05b772e65771a8d87a51fed8c63aba82359c63f472d65a75aef"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-12.jpg",
+   "kind": "figure",
+   "sha256": "e27982d740be64a9406c436f257c59d3c5f21aee184a979c8e46a1841339803d",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "e27982d740be64a9406c436f257c59d3c5f21aee184a979c8e46a1841339803d"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-13.jpg",
+   "kind": "figure",
+   "sha256": "c786b12104e307f0fa7a4e7d9703ca616f2b8276f337b91f111faab6da62a8ca",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "c786b12104e307f0fa7a4e7d9703ca616f2b8276f337b91f111faab6da62a8ca"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-14.jpg",
+   "kind": "figure",
+   "sha256": "391afd50eeeb15e50a85c3f4dd3a09d8ebd43d026f33a810d7733e8d876cfe3f",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "391afd50eeeb15e50a85c3f4dd3a09d8ebd43d026f33a810d7733e8d876cfe3f"
+   }
+  },
+  {
+   "path": "files/fulltext/PMID36498839_assets/supp_pages/s-15.jpg",
+   "kind": "figure",
+   "sha256": "1311f4f6190a88a1194cafa2becd5edd101cfe35533d0537383eda7a538bd391",
+   "acquisition_recipe": {
+    "derived": true,
+    "derived_from": "files/fulltext/PMID36498839_assets/ijms-1941526-supplementary.pdf",
+    "extractor": {
+     "name": "poppler pdftoppm",
+     "version": "24.02.0",
+     "call": "pdftoppm -r 80 -jpeg <pdf> supp_pages/s",
+     "join": ""
+    },
+    "acquired_on": "2026-12-06",
+    "result_sha256": "1311f4f6190a88a1194cafa2becd5edd101cfe35533d0537383eda7a538bd391"
+   }
+  }
+ ],
+ "verbatim_locators": {
+  "waived": false,
+  "source_fulltext_indexed": true,
+  "source_fulltext_indexed_evidence": "The article's full text is in the local JATS deposit with a non-empty body element (about 32 thousand characters of section text); body quotes are verifiable against that file.",
+  "abstract_anchoring_waived": "No locator uses the abstract as evidence; every locator quotes the body, a table, a supplement text layer or a figure image.",
+  "entries": [
+   {
+    "proposition": "Fig 3 design, mouse (3xTg, 10 months at injection), Zfra4-10 vs PBS tail vein, once a week for 4 weeks (Results).",
+    "snippet": "3xTg mice received tail vein injections of PBS (sham control) or Zfra4-10 peptide (2 mM in 100 μL PBS) once per week for 4 consecutive weeks, followed by resting for another week.",
+    "anchor": "Results 2.3, para 1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Fig 3 sample size stated in Results: 10 mice per arm (unit: mice), with the arms named sham and control.",
+    "snippet": "Zfra vs. control experiments; sham: n = 10; control: n = 10",
+    "anchor": "Results 2.3, para 4",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Methods give five 10-month-old 3xTg mice for the Zfra-restoration experiment (unit: mice), against n = 10 in Results and the Fig 3 legend.",
+    "snippet": "five 10-month-old 3xTg mice (body weight: 31~35 g) received four consecutive injections of Zfra4–10 solution (2 mM in PBS, 100 μL each injection) via the tail veins on a weekly basis",
+    "anchor": "Methods 4.4, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Fig 4 schedule in Methods: 3 weekly injections from 3 months of age (3xTg mice).",
+    "snippet": "3-month-old 3xTg mice received Zfra4-10 peptide or PBS via tail vein injections once per week for 3 consecutive weeks.",
+    "anchor": "Methods 4.4, para 3",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Fig 4 schedule in Results: 4 weekly injections from 3 months of age (3xTg mice); disagrees with Methods and the Fig 4 legend (3 weeks).",
+    "snippet": "3-month-old 3xTg mice received Zfra4-10 peptides via tail vein injections once per week for 4 consecutive weeks.",
+    "anchor": "Results 2.4, para 1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Fig 4A short-term memory: Results state the ANOVA was p = 0.06 (not significant) for Zfra-treated 3xTg mice against decline.",
+    "snippet": "However, Zfra-treated mice did not show memory decline in novel ORT (Figure 4A, p = 0.06 ANOVA).",
+    "anchor": "Results 2.4, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Results 2.4 cites Figure 5A for the 3xTg control decline; Figure 5 is the Wwox heterozygote experiment (text label error).",
+    "snippet": "In the short-term memory task, the control mice tended to have age-related decline in novel ORT (Figure 5A).",
+    "anchor": "Results 2.4, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Heterozygote behaviour claim, Wwox+/- vs +/+ mice at 10 months (novel object recognition, short- and long-term; Morris water maze): text says wild type significantly better in both short- and long-term memory.",
+    "snippet": "In both short- and long-term memory analyses, wild-type mice performed significantly better than heterozygous Wwox mice, suggesting that WWOX plays a critical role in the maintenance of non-spatial and spatial memory (Figure 5A,B)",
+    "anchor": "Results 2.5, para 1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Hippocampal TPC6A-delta IHC, 10-month-old wild type vs Wwox+/- (text says 10 months; Fig 5C legend says 11 months).",
+    "snippet": "the 10-month-old wild-type mice had significantly reduced amounts of TPC6AΔ in the hippocampus compared to the heterozygous Wwox mice, as determined by immunohistochemistry (Figure 5C)",
+    "anchor": "Results 2.5, para 1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Cortex IHC at 11 months, Wwox+/- vs +/+: significant increase for pS35-TPC6A-delta and SH3GLB2; the text assigns SH3GLB2 to Figure 6C.",
+    "snippet": "Significant increases in protein aggregates such as pS35-TPC6AΔ (Figure 6A) and SH3GLB2 (Figure 6C) were observed in the cortex of 11-month-old heterozygous mice.",
+    "anchor": "Results 2.6, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Cortex IHC at 11 months: pS37-TIAF1, TIAF1, wild-type TPC6A and pT181-Tau not significantly increased in the heterozygote.",
+    "snippet": "Aggregation of pS37-TIAF1, TIAF1, wild-type TPC6A, and pT181-Tau were not significantly increased",
+    "anchor": "Results 2.6, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "pT12-WWOX aggregates in cortex of 11-month-old Wwox+/- but not wild-type mice.",
+    "snippet": "In stark contrast, pT12-WWOX aggregates or plaques were shown in the cortex of 11-month-old heterozygous Wwox mice, but not in the wild-type mice (Figure 7C).",
+    "anchor": "Results 2.7, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Sufficiency inference drawn from the pT12-WWOX IHC (mouse cortex, 11 months): phosphorylation at T12 is said to be sufficient to cause aggregation; no manipulation of T12 is reported.",
+    "snippet": "The data suggest that increased phosphorylation at T12 is sufficient to cause WWOX to undergo aggregation.",
+    "anchor": "Results 2.7, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "pY33- and pY287-WWOX immunointensity increased in Wwox+/- cortex (11 months) by IHC.",
+    "snippet": "Increased phosphorylation of WWOX at Y33 and Y287 was observed in the cortex of heterozygous Wwox mice, as reflected by increased immunogenicity for these proteins (Figure 7A,B).",
+    "anchor": "Results 2.7, para 1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Design: human neuroblastoma SK-N-SH cells, MPP+ 24 h, non-reducing SDS-PAGE and Western blot.",
+    "snippet": "Neuroblastoma SK-N-SH cells were treated with various doses of MPP+ in vitro for 24 h at 37 °C.",
+    "anchor": "Results 2.2, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Fig 2C text: TPC6A-delta polymerisation from 62.5 uM MPP+ rising at 125 and 250 uM (SK-N-SH, non-reducing PAGE, band-level reading, no quantification in Fig 2).",
+    "snippet": "followed by gradual increase in polymerization at 125 and 250",
+    "anchor": "Results 2.2, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Text on the supplementary MPP+ quantification: APP unchanged; pY33-WWOX suppressed and Abeta increased, citing Figures S1 and S2.",
+    "snippet": "MPP+ had no apparent effect on APP expression (Figures S1 and S2). However, MPP+ significantly suppressed the expression of pY33-WWOX, and yet significantly increased the expression of Aβ (Figures S1 and S2)",
+    "anchor": "Results 2.2, para 2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Discussion statement that MPP+ upregulates TPC6A-delta (SK-N-SH, 24 h).",
+    "snippet": "By treating neuroblastoma SK-N-SH cells with neurotoxin MPP+, upregulation and aggregation of TPC6AΔ, along with aggregation of TIAF1, SH3GLB2, Aβ, and tau occurred.",
+    "anchor": "Discussion, para 3",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Fig 1A text: Wwox knockout MEF show elevated aggregated TIAF1 while wild-type TPC6A and JNK1 stay relatively unchanged (mouse embryonic fibroblasts, one blot).",
+    "snippet": "the Wwox knockout cells exhibited intracellularly elevated levels of aggregated TIAF1, whereas the levels of wild-type TPC6A and JNK1 remained relatively unchanged",
+    "anchor": "Results 2.1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Fig 1C text names TGF-beta2 (the Fig 1 legend names TGF-beta1 for panel C).",
+    "snippet": "TGF–β2 increased the polymerization during treatment for 1 h (Figure 1C).",
+    "anchor": "Results 2.1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Methods state the pT12-WWOX antibody was characterised by Western blotting and peptide blocking 'as previously described'; no blocking experiment is reported in the article or its supplement.",
+    "snippet": "The generated antibody was characterized by Western blotting and peptide blocking, as previously described [61].",
+    "anchor": "Methods 4.3",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Stated statistics: two-tailed t-test for IHC protein expression; Mann-Whitney for behaviour (a different test from the ANOVA/Bonferroni in the legends).",
+    "snippet": "a two-tailed unpaired t-test (protein expression in immunohistochemistry)",
+    "anchor": "Methods 4.8",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "IHC quantification unit: pictures per microscopic field (10 per field); animals vs fields as the n is not stated.",
+    "snippet": "Microscopy was carried out, and 10 pictures per microscopic field were taken (OLYMPUS BX51 Microscope).",
+    "anchor": "Methods 4.7",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Peptide identity: Zfra4-10 is the 7-residue RRSSSCK.",
+    "snippet": "The Zfra4–10 (RRSSSCK) peptide was synthesized by Genemed Synthesis (San Antonio, TX, USA).",
+    "anchor": "Methods 4.2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Peptide dose in Methods: diluted to 1-4 mM in 100 uL PBS for tail vein injection (Results and 4.4 state 2 mM).",
+    "snippet": "the peptide stock solution was freshly diluted to 1–4 mM in 100 μL degassed phosphate-buffered saline (PBS)",
+    "anchor": "Methods 4.2",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Discussion: Zfra binds WWOX and this may accelerate WWOX degradation (relevant to any WWOX-deficient use of the peptide; stated as a possibility, not tested here).",
+    "snippet": "Zfra binds WWOX to the N- and C-terminal domains of WWOX, and this may lead to acceleration of the degradation of WWOX",
+    "anchor": "Discussion, para 5",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Discussion claim that Zfra4-10 can be used for therapy and prevention of age-related AD.",
+    "snippet": "Zfra4-10 peptide can be used for both therapy and prevention of age-related AD.",
+    "anchor": "Discussion, para 1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Discussion states a clinical trial of Zfra has been planned (no registry id, no reference).",
+    "snippet": "Indeed, a clinical trial for Zfra in has been planned in the near future.",
+    "anchor": "Discussion, para 1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Authors state it is not established whether pT12-WWOX aggregation induces TPC6A-delta polymerisation.",
+    "snippet": "whether pT12-WWOX aggregates induce TPC6AΔ polymerization remains to be established",
+    "anchor": "Discussion, para 8",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Conclusion that Zfra4-10 retards age-dependent neurodegeneration in 3xTg mice (behaviour readouts only in this paper).",
+    "snippet": "The first critical discovery in this study is that the Zfra4-10 peptide effectively retards age-dependent neurodegeneration in 3xTg mice",
+    "anchor": "Conclusions, para 1",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Patent on the intervention evaluated is listed under section 6.",
+    "snippet": "Nan-Shan Chang and Yu-Min Kuo. Method for treating Alzheimer’s disease and a method for downregulating protein aggregation in the brain. U.S. patent #10344065. 6 March 2018.",
+    "anchor": "Section 6, Patents",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID36498839_Lin2022_PMC.xml",
+    "panel_text_relation": "text_only"
+   },
+   {
+    "proposition": "Fig 1A, mouse embryonic fibroblasts Wwox+/+ vs -/-, +/- TGF-beta1 5 ng/mL 1 h, reducing SDS-PAGE: TPC6A, TIAF1, JNK1 blots with a printed '% Increase in expression' row (TPC6A 0, -0.1, 2.7, 7.4; TIAF1 0, 2.1, 31, 44; JNK1 0, 1.3, 1, 20; unit %, one blot, no n or error bar). TIAF1 bands visibly stronger in -/-; TPC6A change small.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 1A has three blots (TPC6A, TIAF1, JNK1) with four lanes each (+/+ and -/-, minus and plus TGF-b1) and a row labelled '% Increase in expression' reading 0, -0.1, 2.7, 7.4 (TPC6A), 0, 2.1, 31, 44 (TIAF1) and 0, 1.3, 1, 20 (JNK1); no n, error bar or statistic.",
+    "anchor": "Figure 1, panel A; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g001.jpg",
+    "panel_text_relation": "text_confirmed_by_panel",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig 1B-C, MEF: NFT blot Wwox+/- vs -/- with TNF-alpha (printed % increase 0, 3.1, 20, 21) and TPC6A oligomer ladder (TPC6A)2/3/4 in cytosol vs nucleus +/- TGF-beta2 (printed % 0, 17, 23, 35); panel C label says TGF-beta2, the legend says TGF-beta1; the tubulin bands of the nuclear lanes are visibly weaker than the cytosol lanes.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 1B shows an NFT blot with '% Increase in expression' 0, 3.1, 20, 21 and an alpha-tubulin strip; Fig 1C shows cytosol and nucleus lanes with TGF-b2 minus/plus, a (TPC6A)4/(TPC6A)3/(TPC6A)2/TPC6A ladder, values 0, 17, 23, 35 and a tubulin strip whose nuclear lanes are fainter than the cytosol lanes.",
+    "anchor": "Figure 1, panels B-C; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g001.jpg",
+    "panel_text_relation": "panel_qualifies_text",
+    "found_or_sought": "found",
+    "qualifies": "entries[19]",
+    "qualifies_needle": "TGF–β2 increased the polymerization during treatment for 1 h"
+   },
+   {
+    "proposition": "Fig 2A-E, human SK-N-SH, MPP+ 0/62.5/125/250 uM 24 h, non-reducing 6% PAGE, two repeats (legend), representative blot only, no quantification: SH3GLB2 band (~70 kDa) rises with dose; TIAF1 bands visible only at 250 uM; TPC6A-delta bands near 130, 70-80 and 45 kDa, the ~130 band stronger at 125 and 250; pS35 bands at 125-250; tubulin slightly stronger in 125 and 250 lanes. The monomeric TPC6A-delta (17 kDa) lies below the lowest marker (40 kDa).",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 2 has five blots over four MPP+ doses (0, 62.5, 125, 250 uM): SH3GLB2 (A), TIAF1 (B), TPC6A-delta (C), pS35-TPC6A-delta (D) and tubulin (E), with arrowheads on higher-molecular-weight bands, a size key, and no quantification or error bar; the lowest marker is 40 kDa.",
+    "anchor": "Figure 2, panels A-E; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g002.jpg",
+    "panel_text_relation": "text_confirmed_by_panel",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig 3A, 3xTg mice 10 months old, PBS vs Zfra4-10 (legend n = 10 per arm), novel object recognition, % exploration time, bars with error bars and no individual points: acquisition ~49 vs ~51; short-term (2 h) ~52 vs ~72 (*); long-term (24 h) ~50 vs ~64 (*).",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 3A has three bar charts, PBS (black) against Zfra4-10 (white): acquisition about 49 and 51 with no mark, short-term memory about 52 and 72 with one asterisk, long-term memory about 50 and 64 with one asterisk; no individual data points.",
+    "anchor": "Figure 3, panel A; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g003.jpg",
+    "panel_text_relation": "text_confirmed_by_panel",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig 3B, same 3xTg cohort: escape latency (s) days 1-4 (PBS ~105 s vs Zfra ~75 s on day 3 ***, day 4 **) and target-quadrant probe (PBS ~35% with a large error bar vs Zfra ~64%, ***).",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 3B has a learning curve of escape latency in seconds over days 1 to 4 with PBS above Zfra4-10 on day 3 (three asterisks) and day 4 (two asterisks), and a probe bar chart of % time in target quadrant, PBS about 35 and Zfra4-10 about 64 (three asterisks).",
+    "anchor": "Figure 3, panel B; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g003.jpg",
+    "panel_text_relation": "text_confirmed_by_panel",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig 4A, 3xTg mice treated from 3 months, tested at 3, 6, 9 months (legend n = 5 per group); bars 1-3 control, 4-6 Zfra: acquisition ~47-54; short-term control ~48, 45, 41 vs Zfra ~52, 51 (*), 48 (*); long-term control ~52, 45, 38 vs Zfra ~53, 57 (*), 59 (**). Zfra short-term bars sit near 50%.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 4A has acquisition, short-term and long-term bar charts with bars 1-3 (control, 3, 6, 9 months) and 4-6 (Zfra, 3, 6, 9 months); short-term Zfra bars at 6 and 9 months carry one asterisk each at about 51 and 48; long-term Zfra bars carry one asterisk (6 months, about 57) and two (9 months, about 59).",
+    "anchor": "Figure 4, panel A; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g004.jpg",
+    "panel_text_relation": "panel_qualifies_text",
+    "found_or_sought": "found",
+    "qualifies": "entries[5]",
+    "qualifies_needle": "Zfra-treated mice did not show memory decline in novel ORT"
+   },
+   {
+    "proposition": "Fig 4B, same 3xTg cohort: escape latency days 1-4 (day 3 ***, day 4 **) and probe PBS ~40% vs Zfra ~67% (**); bar fill colours are swapped relative to Fig 4A.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 4B has a learning curve with PBS above Zfra4-10 at day 3 (three asterisks) and day 4 (two asterisks) and a probe chart of % time in target quadrant, PBS about 40 and Zfra4-10 about 67 (two asterisks).",
+    "anchor": "Figure 4, panel B; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g004.jpg",
+    "panel_text_relation": "text_confirmed_by_panel",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig 5A, Wwox+/- (bars 1-2) vs Wwox+/+ (bars 3-4) at 3 and 10 months, novel object recognition: short-term ~58, 49, 63, 61 with no significance mark; long-term ~69, 49, 75, 63 with a single asterisk over the 10-month wild-type bar; acquisition ~54-60. The text says wild type is significantly better in both short- and long-term memory.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 5A short-term memory bars 1 to 4 (3-month and 10-month Wwox+/-, then 3-month and 10-month Wwox+/+) read about 58, 49, 63 and 61 and carry no asterisk; long-term memory bars read about 69, 49, 75 and 63 with one asterisk above bar 4.",
+    "anchor": "Figure 5, panel A; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g005.jpg",
+    "panel_text_relation": "text_contradicted_by_panel",
+    "found_or_sought": "found",
+    "contradicts": "entries[7]",
+    "contradicts_needle": "wild-type mice performed significantly better than heterozygous Wwox mice"
+   },
+   {
+    "proposition": "Fig 5B, Wwox+/- vs +/+ mice: learning curve (y-axis mislabelled '% Exploration time'; escape latency in other panels is in seconds), day 3 (*), day 4 (***); probe time in target quadrant het ~37% vs wild type ~53% (**), printed n = 5 (the legend says n = 20 for the probe).",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 5B has a learning curve whose y-axis reads '% Exploration time' with stars at day 3 (one) and day 4 (three), and a probe chart, Wwox+/- about 37 and Wwox+/+ about 53 (two asterisks), with 'n = 5' printed on the panel.",
+    "anchor": "Figure 5, panel B; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g005.jpg",
+    "panel_text_relation": "panel_only",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig 5C, hippocampus DAB IHC for TPC6A-delta, wild type vs Wwox+/- (legend: 11 months, n = 20, 200x): plaques per microscopic field het ~13 vs wild type ~8 (**); the wild-type bar is not zero; representative wild-type micrographs show no obvious plaques; the unit of n = 20 is not stated.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 5C shows hippocampal micrographs of wild type and Wwox+/- with a red dashed box on the het image and a bar chart of '# Plaques' with Wwox+/- about 13 and Wwox+/+ about 8 and two asterisks.",
+    "anchor": "Figure 5, panel C; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g005.jpg",
+    "panel_text_relation": "text_confirmed_by_panel",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig 6A and 6E, cortex IHC at 11 months, Wwox+/+ vs +/- (plaques per field, Student's t): A pS35-TPC6A-delta wild type ~1.2 (~10 dots) vs het ~6.3 (~11 dots), *p<0.05; E SH3GLB2 ~1.4 (5 dots) vs ~9.8 (5 dots), **p<0.001. SH3GLB2 is panel E, not C.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 6A pS35-TPC6A-delta shows about ten wild-type dots (mean about 1.2) and eleven Wwox+/- dots (mean about 6.3) with '*p<0.05'; Fig 6E SH3GLB2 shows five dots per genotype (means about 1.4 and 9.8) with '**p<0.001'; the lettering of the six panels runs A pS35-TPC6A-delta, B TPC6A, C pS37-TIAF1, D TIAF1, E SH3GLB2, F pT181-Tau.",
+    "anchor": "Figure 6, panels A and E; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g006.jpg",
+    "panel_text_relation": "text_contradicted_by_panel",
+    "found_or_sought": "found",
+    "contradicts": "entries[9]",
+    "contradicts_needle": "SH3GLB2 (Figure 6C) were observed in the cortex"
+   },
+   {
+    "proposition": "Fig 6B, C, D, F, cortex IHC at 11 months: wild-type TPC6A ~0.3 vs ~0.15, pS37-TIAF1 ~0.2 vs ~0.6, TIAF1 ~0.4 vs ~0.75, pT181-Tau ~4.5 vs ~7.7 plaques per field (wild type vs Wwox+/-), all p>0.05; the no-primary negative control is shown only with the pT181-Tau panel.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 6B, 6C, 6D and 6F each print 'p>0.05' over wild-type and Wwox+/- bars (about 0.3 and 0.15; 0.2 and 0.6; 0.4 and 0.75; 4.5 and 7.7); only panel F carries a 'Negative control' pair of images.",
+    "anchor": "Figure 6, panels B, C, D, F; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g006.jpg",
+    "panel_text_relation": "text_confirmed_by_panel",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig 7A-B, cortex IHC at 11 months: pY287-WWOX and pY33-WWOX immunointensity wild type 100 vs Wwox+/- about 190 and 175 (% of wild type, mean +/- SD, **p<0.001, legend n = 5).",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 7A and 7B bar charts of '% changes in immunointensity' show wild type at 100 and Wwox+/- at about 190 (pY287) and 175 (pY33), each marked '** p<0.001'.",
+    "anchor": "Figure 7, panels A-B; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g007.jpg",
+    "panel_text_relation": "text_confirmed_by_panel",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig 7C, pT12-WWOX in cortex at 11 months: immunointensity wild type 100 vs Wwox+/- about 108, p>0.05 (legend n = 5); plaques per field wild type ~0.7 (three dots near 0-1) vs Wwox+/- ~22 (three dots at about 3, 17 and 46; SD about 22), marked ** p<0.001 in Fig 7C and * p<0.002 in the enlarged Fig S4C; legend n = 3. A pooled t on the read-off dots gives t about 1.7, df 4, p about 0.17 (reader's approximation).",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 7C has an immunointensity chart with wild type at 100 and Wwox+/- at about 108 labelled 'p>0.05', and a '# Plaques' chart with three dots for Wwox+/- at about 3, 17 and 46 (mean about 22) and three dots near 0 to 1 for wild type, labelled '** p<0.001'.",
+    "anchor": "Figure 7, panel C; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g007.jpg",
+    "panel_text_relation": "panel_qualifies_text",
+    "found_or_sought": "found",
+    "qualifies": "entries[12]",
+    "qualifies_needle": "increased phosphorylation at T12 is sufficient to cause WWOX to undergo aggregation"
+   },
+   {
+    "proposition": "Fig 7D-E, pS14-WWOX immunointensity wild type 100 vs Wwox+/- about 108 (p>0.05); E is a no-primary-antibody negative control pair (cortex, 11 months).",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 7D shows pS14-WWOX micrographs with an immunointensity chart at about 100 and 108 labelled 'p>0.05'; Fig 7E shows two negative-control micrograph pairs without primary antibody.",
+    "anchor": "Figure 7, panels D-E; native JPEG inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/ijms-23-14510-g007.jpg",
+    "panel_text_relation": "panel_only",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig S1 (supplement p1), SK-N-SH, MPP+ 24 h, non-reducing, n = 3: total TPC6A-delta about 100, 85, 110 (*), 85 % of control at 0, 62.5, 125, 250 uM; pS35-TPC6A-delta about 100, 102, 116 (*), 92; APP and alpha-tubulin flat. The caption title says MPP+ 'induces the expression of TPC6A-delta in a dose-dependent manner'.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig S1B bar charts show TPC6A-delta at about 100, 85, 110 (one asterisk) and 85 percent of control and pS35-TPC6A-delta at about 100, 102, 116 (one asterisk) and 92, with APP and alpha-tubulin flat; the caption is titled 'MPP+ induces the expression of TPC6AD in a dose-dependent manner'.",
+    "anchor": "Supplementary Figure S1 (PDF page 1); rendered page inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/supp_pages/s-01.jpg",
+    "panel_text_relation": "panel_qualifies_text",
+    "found_or_sought": "found",
+    "qualifies": "entries[17]",
+    "qualifies_needle": "upregulation and aggregation of TPC6AΔ, along with aggregation of TIAF1"
+   },
+   {
+    "proposition": "Fig S2 (supplement p2), SK-N-SH, MPP+ 125 uM time course 0-24 h, n = 3: pY33-WWOX falls to about 35% at 12 and 24 h (**); TPC6A-delta about 105, 112, 110, 70, 45 (**) at 12 h, about 90 at 24 h; Abeta about 100, 118, 95 (*), 105 (**), 120 (**), 128 (no mark); APP flat. Panel letters: B APP, C pY33-WWOX, D tubulin, E Abeta, F TPC6A-delta.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig S2 charts show pY33-WWOX at about 35 percent at 12 and 24 h (two asterisks), TPC6A-delta at about 45 percent at 12 h (two asterisks) and 90 at 24 h, Abeta at about 118, 95 (one asterisk), 105 (two), 120 (two) and 128 (no mark), APP flat.",
+    "anchor": "Supplementary Figure S2 (PDF page 2); rendered page inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/supp_pages/s-02.jpg",
+    "panel_text_relation": "panel_qualifies_text",
+    "found_or_sought": "found",
+    "qualifies": "entries[16]",
+    "qualifies_needle": "MPP+ significantly suppressed the expression of pY33-WWOX"
+   },
+   {
+    "proposition": "Fig S3 (supplement pp 3-9) is the enlarged Fig 6, same dots and p values for panels A-F (A pS35-TPC6A-delta *p<0.05; E SH3GLB2 **p<0.001; B, C, D, F p>0.05); no new data.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Supplementary pages 3 to 8 show panels A to F of enlarged Fig 6 with the same dot plots and labels as the main figure; page 9 carries the caption 'Digitally enlarged Figure 6'.",
+    "anchor": "Supplementary Figure S3 (PDF pages 3-9); rendered pages inspected",
+    "surface": "figure",
+    "artifact": [
+     "files/fulltext/PMID36498839_assets/supp_pages/s-03.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-04.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-05.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-06.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-07.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-08.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-09.jpg"
+    ],
+    "panel_text_relation": "text_confirmed_by_panel",
+    "found_or_sought": "found"
+   },
+   {
+    "proposition": "Fig S4 (supplement pp 10-14) is the enlarged Fig 7; in S4C the plaque chart reads 'plaques per microscopic field', three dots for Wwox+/- (about 3, 17, 46) and the label '*p<0.002' (main Fig 7C: '** p<0.001').",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Supplementary page 12 (S4C) shows a chart of 'Plaques per microscopic field' with Wwox+/- dots at about 3, 17 and 46 and wild-type dots near 0 to 1, labelled '*p<0.002'; pages 10, 11 and 13 repeat Fig 7A, 7B and 7D and page 14 Fig 7E with the caption.",
+    "anchor": "Supplementary Figure S4 (PDF pages 10-14); rendered pages inspected",
+    "surface": "figure",
+    "artifact": [
+     "files/fulltext/PMID36498839_assets/supp_pages/s-10.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-11.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-12.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-13.jpg",
+     "files/fulltext/PMID36498839_assets/supp_pages/s-14.jpg"
+    ],
+    "panel_text_relation": "panel_qualifies_text",
+    "found_or_sought": "found",
+    "qualifies": "entries[11]",
+    "qualifies_needle": "pT12-WWOX aggregates or plaques were shown in the cortex of 11-month-old heterozygous Wwox mice"
+   },
+   {
+    "proposition": "Fig S5 (supplement p15): pT12-WWOX and pS14-WWOX antibody test on whole-brain extracts of 5 NOD-SCID mice (reducing SDS-PAGE): a ~46 kDa band in all five pT12 lanes and a fainter ~46 kDa band for pS14; no peptide-block, dephosphorylation or Wwox-null lane on the page.",
+    "snippet": "[figure attestation - pixels cannot be quote-matched] Fig S5 shows two blots of five lanes each labelled pT12 46 kDa and pS14 46 kDa, with one band per lane near the 48 kDa marker, no knockout lane, no blocking-peptide lane and no phosphatase-treated lane.",
+    "anchor": "Supplementary Figure S5 (PDF page 15); rendered page inspected",
+    "surface": "figure",
+    "artifact": "files/fulltext/PMID36498839_assets/supp_pages/s-15.jpg",
+    "panel_text_relation": "panel_qualifies_text",
+    "found_or_sought": "found",
+    "qualifies": "entries[20]",
+    "qualifies_needle": "characterized by Western blotting and peptide blocking, as previously described"
+   }
+  ]
+ }
 }

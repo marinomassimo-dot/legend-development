@@ -1,0 +1,307 @@
+{
+ "pmid": "25649963",
+ "doi": "10.7717/peerj.727",
+ "receipt": "FTR-20261003-25649963-02",
+ "context_policy": "SOURCE_FIRST",
+ "landing": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv566_20261206/complete_read_p318_20261206/READING_NOTES_P318.md"
+ ],
+ "group_assessment": {
+  "total_publications": 10,
+  "publications_on_gene": 1,
+  "research_type": "experimental_lab",
+  "is_primary_group_for_disease": false,
+  "weighting": "Carried from the earlier manifest of this paper (an author search of 2026-10-02 found 10 records, one on WWOX); not re-measured in this re-read. A zebrafish live-imaging group; every WWOX statement in the Discussion cites other species' work."
+ },
+ "field_density": {
+  "queries": [{"query": "wwox AND zebrafish", "count": 2, "source": "PubMed search 2026-12-06 (PMID 25649963 and PMID 30370248)"}],
+  "note": "Two records intersect WWOX and zebrafish in PubMed on 2026-12-06; this paper is the only primary zebrafish wwox study among them."
+ },
+ "multihop": {
+  "performed": true,
+  "references_enumerated": 24,
+  "gene_direct_refs_in_source": [],
+  "resolved": [],
+  "queued": [],
+  "enumeration_method": "24 references enumerated and read as entries (author, year, title, journal) from the JATS reference list; the deposit carries no PMID element on them, so none was resolved by identifier and none was opened."
+ },
+ "corpus_crossquery": {
+  "query": "registry_records.py get --pmid 25649963 --hops 1 (run after the first pass)",
+  "hits": 4,
+  "note": "CORPUS P318 and LIT-0318 identity records, DL-MECH-021 (linked) and DL-METH-114 (mention); see READING_NOTES_P318.md part C."
+ },
+ "retraction_result": "Not re-screened in this re-read; the JATS custom-meta carries is-retracted = no. An earlier manifest records a PubMed publication-type check of 2026-10-02.",
+ "artifacts": [
+  {
+   "path": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "kind": "article_text"
+  },
+  {
+   "path": "files/fulltext/PMID25649963_assets/peerj-03-727-g001.jpg",
+   "kind": "figure"
+  },
+  {
+   "path": "files/fulltext/PMID25649963_assets/peerj-03-727-g002.jpg",
+   "kind": "figure"
+  },
+  {
+   "path": "files/fulltext/PMID25649963_assets/peerj-03-727-g003.jpg",
+   "kind": "figure"
+  },
+  {
+   "path": "files/fulltext/PMID25649963_assets/peerj-03-727-g004.jpg",
+   "kind": "figure"
+  }
+ ],
+ "entries": [
+  {
+   "proposition": "Species, stage and design: zebrafish embryos injected at the single-cell stage with a translation-blocking MO or an siRNA; edema penetrance is stated per reagent at 48 hpf.",
+   "snippet": "with 56% and 62% penetrance of edema in 48 hpf embryos after injections with MOs and siRNA, respectively",
+   "anchor": "Results, Knockdown and detection of zebrafish wwox, para 1",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The egg counts are eggs injected, not embryos scored; the denominator of the penetrance percentages is not stated.",
+   "snippet": "Numbers of eggs were 2460 in wwox MO, 2590 in wwox siRNA, and 770 in rescue experiments",
+   "anchor": "Methods, Microinjection",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The morphometric n is 30 embryos in three independent experiments (unit: embryos; whether 30 is per experiment or in total is not stated).",
+   "snippet": "body length images were measured from the head to the tail along with body axis in lateral view (n = 30) in three independent experiments",
+   "anchor": "Methods, Microinjection",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "Statistics: Student's t-test, threshold p < 0.01, no multiple-comparison correction stated.",
+   "snippet": "differences between groups were identified using Student’s t-test and were considered significant when p < 0.01",
+   "anchor": "Methods, Microinjection",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The rescue construct is the ADH domain region only (Methods, first of three statements).",
+   "snippet": "RNA rescue experiments were performed after preparing wwox mRNA (ADH domain region) by replacing pTAC-2 with the pCS-2 vector",
+   "anchor": "Methods, Polymerase chain reaction (PCR) and cDNA cloning",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The rescue RNA is co-injected and is described as not binding the MO or siRNA (ADH domain design).",
+   "snippet": "phenotype rescue was achieved by co-injection of a target gene RNA (ADH domain) that does not bind MO or siRNA",
+   "anchor": "Methods, Construction of antisense MOs and siRNA",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The siRNA targets the N-terminal WW domain sequence and the MO blocks translation, so a fragment lacking both target sites escapes both reagents.",
+   "snippet": "wwox MO was designed to disrupt wwox translation, and wwox siRNA was designed to target the N-terminal wwox WW domain sequence",
+   "anchor": "Methods, Construction of antisense MOs and siRNA",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The standard control MO is called a positive control in the Methods; no embryo outcome for it is reported.",
+   "snippet": "The standard MO control 5′-CCTCTTACCTCAGTTACAATTTATA-3′ (3′-fluorescein) was obtained from Gene Tools and was used as a positive control",
+   "anchor": "Methods, Construction of antisense MOs and siRNA",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The Results state the rescue in one sentence, naming 'wwox mRNA' and pointing to Figs 2C and 2D (single images); no rescue penetrance is given.",
+   "snippet": "However, wwox mRNA rescued the phenotype in MO and siRNA injected embryos (Figs. 2C and 2D)",
+   "anchor": "Results, Knockdown and detection of zebrafish wwox, para 1",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_confirmed_by_panel"
+  },
+  {
+   "proposition": "Knockdown reduces eye size and body length and gives twisted backbones (Fig. 2E).",
+   "snippet": "Knockdown of wwox caused noticeable reductions in eye sizes and body lengths, and embryos had twisted backbones (Fig. 2E)",
+   "anchor": "Results, Knockdown and detection of zebrafish wwox, para 1",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_confirmed_by_panel"
+  },
+  {
+   "proposition": "Fig 2E legend: n and replicate unit as stated by the authors.",
+   "snippet": "30 embryos were examined in three independent experiments and data are expressed as means ± SEM",
+   "anchor": "Figure 2 legend, panel E",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "wwox mRNA is detected at every stage tested by RT-PCR normalised to beta-actin.",
+   "snippet": "Subsequent RT-PCR analyses indicated that wwox was expressed at each embryonic developmental stage of zebrafish (Fig. 1B)",
+   "anchor": "Results, Homology between zebrafish wwox and human WWOX sequences, last sentence",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_confirmed_by_panel"
+  },
+  {
+   "proposition": "Sequence identity zebrafish versus human is 72% at amino-acid level.",
+   "snippet": "Amino acid homology between these species was 72% (Fig. 1A)",
+   "anchor": "Results, Homology between zebrafish wwox and human WWOX sequences, para 1",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_confirmed_by_panel"
+  },
+  {
+   "proposition": "Tissue-section staining is said to use in situ hybridization and 'immunocytochemical staining'; the Methods describe no immunocytochemistry and no panel shows it.",
+   "snippet": "further visualized in tissue sections using in situ hybridization and immunocytochemical staining methods",
+   "anchor": "Results, Knockdown and detection of zebrafish wwox, para 1",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "Cardiac expression: ventricle above atrium, weak signal in optic nerves.",
+   "snippet": "Ventricles had higher wwox expression than atriums, and weak localized expression was detected in optic nerves (Fig. 3B)",
+   "anchor": "Results, Knockdown and detection of zebrafish wwox, para 1",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_confirmed_by_panel"
+  },
+  {
+   "proposition": "The Ca2+ comparison is made after edema formation, in siRNA-injected embryos co-injected with YC2.12.",
+   "snippet": "we analyzed intracellular Ca2+ dynamics after edema formation in embryos that had been simultaneous transfected with yellow cameleon, YC2.12, and siRNA",
+   "anchor": "Results, Analysis of intracellular Ca2+ dynamics after edema formation, para 1",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The Ca2+ result is stated qualitatively (no number) at 30 hpf.",
+   "snippet": "Patterns of Ca2+ dynamics strikingly differed between wwox knockdown embryos and normal fish (Fig. 4), with maximal Ca2+ levels at the boundary between the edema and yolk",
+   "anchor": "Results, Analysis of intracellular Ca2+ dynamics after edema formation, para 1",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "Imaging stage and its limit: prim-15 / 30 hpf, because imaging fails after 33 hpf.",
+   "snippet": "Embryos at prim-15 stage (30 h post fertiliation; hpf) were analyzed because Ca2+ imaging could not be performed after 33 hpf",
+   "anchor": "Methods, Ca2+ imaging",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "'Rates' of Ca2+ dynamics are claimed from one static ratio image per condition; heart tissue and putative digestive organs are named as expressing sites.",
+   "snippet": "Relatively high rates of intracellular Ca2+ dynamics were observed among areas of heart tissue and in putative digestive organs that expressed wwox",
+   "anchor": "Results, Analysis of intracellular Ca2+ dynamics, last paragraph",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The authors raise a non-cell-autonomous reading of the phenotype.",
+   "snippet": "Therefore, inhibition of wwox could have pointed a non-cell-autonomous phenotype",
+   "anchor": "Discussion, final paragraph",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The authors leave open whether the edema reflects a carcinogenic process.",
+   "snippet": "However, further studies are required to determine whether the present zebrafish edema was derived from carcinogenic processes",
+   "anchor": "Discussion, final paragraph",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "The authors infer multiple organ failure as the cause of death from Ca2+ alterations at 'various sites'.",
+   "snippet": "alterations of Ca2+ dynamics at various sites suggest that multiple organ failure have led to death in the present embryos",
+   "anchor": "Discussion, para 2",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "Conclusion: loss of wwox function (knockdown) causes edema, small eyes, short body, altered Ca2+ dynamics.",
+   "snippet": "Loss of wwox function caused edema in the pectoral region, developmental retardations such as small eyes and short body lengths, and altered Ca2+ dynamics",
+   "anchor": "Conclusion",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "No funding was received.",
+   "snippet": "The authors declare there was no funding for this work.",
+   "anchor": "Funding Statement",
+   "surface": "body",
+   "artifact": "files/fulltext/PMID25649963_Tsuruwaka2015_PMC.xml",
+   "panel_text_relation": "text_only"
+  },
+  {
+   "proposition": "Fig 1A: alignment with domain boxes; WW domains aa 18-47 and 59-87, NLS aa 50-55, ADH aa 121-330, Tyr33 asterisk; human 414 aa, zebrafish 412 aa (protein sequence, human vs zebrafish).",
+   "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 1A (alignment) shows two red WW boxes, a yellow NLS bar, one blue ADH box running from the second line to about residue 330, an asterisk over Tyr33, and end numbers 414 (human) and 412 (zebrafish).",
+   "anchor": "Figure 1, panel A; native JPEG inspected",
+   "surface": "figure",
+   "artifact": "files/fulltext/PMID25649963_assets/peerj-03-727-g001.jpg",
+   "panel_text_relation": "text_confirmed_by_panel",
+   "found_or_sought": "found"
+  },
+  {
+   "proposition": "Fig 1B: relative wwox/beta-actin band intensity (unitless ratio) by stage, whole zebrafish embryos, 6 repeats stated in Methods, mean +- SEM; highest at 4-cell (about 0.87), about 0.5 at 1k-cell and Shield, about 0.7 at 90%-epiboly, 9-somite and Prim-5, about 0.58 at 25-somite, about 0.53 at Prim-25, lowest at long-pec (about 0.44); values read by eye.",
+   "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 1B gel (wwox 1419 bp, No RT lane empty, beta-actin 463 bp) and bar chart 'wwox expression levels' vs stage: 4-cell about 0.87; 1k-cell about 0.50 although its gel lane looks faintest; Shield about 0.49; 90%-epiboly about 0.70; 9-somite about 0.72; 25-somite about 0.58; Prim-5 about 0.68; Prim-25 about 0.53; Long-pec about 0.44.",
+   "anchor": "Figure 1, panel B; native JPEG inspected",
+   "surface": "figure",
+   "artifact": "files/fulltext/PMID25649963_assets/peerj-03-727-g001.jpg",
+   "panel_text_relation": "panel_only",
+   "found_or_sought": "found"
+  },
+  {
+   "proposition": "Fig 2E left (body length, mm) and right (eye size, micrometres): WT, Control, Phenotype, Rescue; zebrafish long-pec stage 48 hpf; 30 embryos in three experiments; body length about 3.4, 3.45, 3.0, 3.35 mm; eye size about 270, 265, 205, 280 micrometres; ** brackets over WT versus Phenotype and Phenotype versus Rescue only; values by eye (about +-0.1 mm, +-10 micrometres). The panel does not say whether Phenotype and Rescue are MO or siRNA embryos or both.",
+   "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 2E two bar charts, four bars each (WT, Control, Phenotype, Rescue); Phenotype bar lowest in both; the eye-size Phenotype bar carries a long error bar; significance brackets drawn WT-Phenotype and Phenotype-Rescue with **; no bracket for Control versus Phenotype or WT versus Rescue; no reagent label under the bars.",
+   "anchor": "Figure 2, panel E; native JPEG inspected",
+   "surface": "figure",
+   "artifact": "files/fulltext/PMID25649963_assets/peerj-03-727-g002.jpg",
+   "panel_text_relation": "text_confirmed_by_panel",
+   "found_or_sought": "found"
+  },
+  {
+   "proposition": "Fig 2A-D: A(i) wild type, (ii) 5-mismatch control MO, (iii) wwox MO with arrow on pericardial edema; lower fluorescence image shows green signal in all three including the uninjected wild type (i); B siRNA embryo with edema (bright-field only); C rescued MO embryo (bright-field and fluorescence); D rescued siRNA embryo (bright-field only); scale bars 250 micrometres; one embryo per panel, no count or percentage in any panel.",
+   "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 2A lower fluorescence panel: green signal in (i) wild type, (ii) and (iii); 2B and 2D have a bright-field image only; 2C has bright-field and fluorescence; each panel is one embryo and carries no n or percentage.",
+   "anchor": "Figure 2, panels A-D; native JPEG inspected",
+   "surface": "figure",
+   "artifact": "files/fulltext/PMID25649963_assets/peerj-03-727-g002.jpg",
+   "panel_text_relation": "panel_only",
+   "found_or_sought": "found"
+  },
+  {
+   "proposition": "Fig 3: A upper heart (arrow at ventricle region) and lower tail (arrowheads) at long-pec; B tissue section labelled right eye, left eye, atrium, ventricle with two arrowheads near the eyes; C prim-5 and prim-25 whole embryos with arrows at the putative ventricle; single-probe fluorescence, no sense-probe or no-probe control panel, no quantification, no n.",
+   "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 3 contains in situ fluorescence images only (A, B, C); no panel shows an antibody stain, a sense or no-probe control, or a wild-type versus knockdown comparison.",
+   "anchor": "Figure 3, panels A-C; native JPEG inspected",
+   "surface": "figure",
+   "artifact": "files/fulltext/PMID25649963_assets/peerj-03-727-g003.jpg",
+   "panel_text_relation": "panel_only",
+   "found_or_sought": "found"
+  },
+  {
+   "proposition": "Fig 4: prim-15 (30 hpf) embryos, wild type (A) and wwox knockdown (B), one embryo each; upper bright-field, lower colour-coded FRET ratio image with an H-to-L colour bar carrying no numbers; B labels edema, heart, common cardinal vein, supraintestinal artery, dorsal aorta and posterior cardinal vein, pronephric duct, yolk; the whitest (highest) signal in B sits at the edema-yolk border, and the whole B embryo including the yolk is warmer than A. No n, no ratio scale, no statistic, no control-siRNA embryo, no rescue embryo.",
+   "snippet": "[figure attestation - pixels cannot be quote-matched] Fig 4 has four images (A and B, bright-field and colour-coded), a colour bar H to L with no numeric ticks, and no axis, n, error bar or statistic; B shows white at the edema-yolk border and green-cyan across the yolk where A is dark blue.",
+   "anchor": "Figure 4, panels A-B; native JPEG inspected",
+   "surface": "figure",
+   "artifact": "files/fulltext/PMID25649963_assets/peerj-03-727-g004.jpg",
+   "panel_text_relation": "panel_qualifies_text",
+   "found_or_sought": "found",
+   "qualifies": "entries[16]",
+   "qualifies_needle": "maximal Ca2+ levels at the boundary between the edema and yolk"
+  }
+ ],
+ "indexed_evidence": "The article's full text is in the local JATS deposit with a non-empty body element (about 28 thousand characters of body text); body quotes are verifiable against that file."
+}

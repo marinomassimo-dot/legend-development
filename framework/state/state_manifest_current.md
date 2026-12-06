@@ -107,7 +107,7 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261206_002
+last_batch_commit_id: BATCH_20261206_003
 last_batch_commit_date: 2026-12-06
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
@@ -126,7 +126,7 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261206_BATCH_20261206_002
+last_lint_id: LINT_20261206_BATCH_20261206_003
 last_lint_date: 2026-12-06
 last_lint_result: WARN
 ```
@@ -164,8 +164,8 @@ and a mismatch is `BLOCK_SYSTEM` — reading history you cannot trust is worse t
 
 ```yaml
 fulltext_ledger_path: disease-models/wwox/registries/fulltext_read_receipts.jsonl
-fulltext_ledger_events: 4197
-fulltext_ledger_head: b7abef82417cc5b0020d4c0e76b3d50de2e567f81bc260a6144b0d83135bd089
+fulltext_ledger_events: 4199
+fulltext_ledger_head: 83db2b9d9bd94800892390b1df4bce28e9a96a79ecb4842857df793339f04502
 ```
 
 Maintained automatically — `fulltext_receipts.py record` re-anchors after every append.
@@ -213,8 +213,8 @@ to make a suite green — the only way to move it is to have made the change you
 
 ```yaml
 growth_anchor_ledger: framework/state/growth_anchors.jsonl
-growth_anchor_events: 70
-growth_anchor_head: e7225f155ac7c0ea74a2e91988d7eda6dd202927734b2c2ae3182bd9d878208a
+growth_anchor_events: 71
+growth_anchor_head: afa490f1606be93a8b412c11601e7341760da38a0444a59edb3f8f1b46b64171
 ```
 
 ```bash
@@ -262,7 +262,7 @@ baseline below must equal the live count, never preserve historical padding.
 
 ```yaml
 unread_premise_baseline: 0
-unread_premise_measured_on: 2026-11-28
+unread_premise_measured_on: 2026-12-06
 ```
 
 **It is a ratchet, not a wall.** Blocking on the whole legacy backlog would only teach sessions

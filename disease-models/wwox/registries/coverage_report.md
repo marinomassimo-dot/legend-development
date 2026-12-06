@@ -21,23 +21,23 @@ the whole known corpus, not the part already processed.
 
 | Depth | Records | Share | What it means |
 |---|---:|---:|---|
-| **Full text depth** | 314 | 33% | complete receipt or legacy registry declaration; trace split below |
-| Partial full text | 305 | 32% | some sections read; explicitly declared incomplete |
+| **Full text depth** | 316 | 33% | complete receipt or legacy registry declaration; trace split below |
+| Partial full text | 303 | 32% | some sections read; explicitly declared incomplete |
 | Abstract / screened | 13 | 1% | classified from metadata and abstract; no full text read |
-| Catalogued only | 308 | 32% | known, deduplicated, never analytically processed — **the debt** |
+| Catalogued only | 309 | 32% | known, deduplicated, never analytically processed — **the debt** |
 | Filtered / superseded | 10 | 1% | explicitly set aside, with the reason preserved |
 
-- Of the **308** catalogued-only records, **127** carry a receipt owned by another registry entry (88 complete, 39 partial: the placeholder duplicates a processed record) and **181** have no receipt (the headline count is unchanged)
-- **Sections read, best state** (union of the surviving receipts of each study): **11181** section-reads across **3089** studies; the latest receipt alone marks **9820**, so **1361** are read only in an earlier receipt (**281** of **587** studies with 2+ receipts have a latest receipt that marks fewer sections read than an earlier one). The depth table above already uses the deepest receipt; this line is about sections, not depth, and changes no number above
-- **561** promoted `PAPER` records · **389** `CORPUS` placeholders
+- Of the **309** catalogued-only records, **128** carry a receipt owned by another registry entry (90 complete, 38 partial: the placeholder duplicates a processed record) and **181** have no receipt (the headline count is unchanged)
+- **Sections read, best state** (union of the surviving receipts of each study): **11183** section-reads across **3089** studies; the latest receipt alone marks **9825**, so **1358** are read only in an earlier receipt (**280** of **587** studies with 2+ receipts have a latest receipt that marks fewer sections read than an earlier one). The depth table above already uses the deepest receipt; this line is about sections, not depth, and changes no number above
+- **562** promoted `PAPER` records · **389** `CORPUS` placeholders
 - **825** lifecycle entries in the literature tracking log
 - **835** unique PMIDs known across the registries
 
 ## Receipt trace
 
 - Authoritative ledger: `disease-models/wwox/registries/fulltext_read_receipts.jsonl`
-- **4197** append-only events: **4170** contemporaneous · **22** conservative legacy reconstructions · **1** invalidation(s) · **4** identity correction(s)
-- **311** registry records have a persisted `complete_fulltext_read` receipt
+- **4199** append-only events: **4172** contemporaneous · **22** conservative legacy reconstructions · **1** invalidation(s) · **4** identity correction(s)
+- **313** registry records have a persisted `complete_fulltext_read` receipt
 - **3** records still rely on a historical registry full-text declaration without a surviving complete coverage receipt
 - **2872** receipt event(s) do not yet map to a registry record
 
