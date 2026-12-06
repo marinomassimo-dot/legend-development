@@ -136,5 +136,51 @@
     "examined": 3,
     "supported_links": 3,
     "complete": true
+  },
+  {
+    "hour": 4,
+    "started": "2026-12-06T02:41:01.361202+00:00",
+    "finished": "2026-12-06T02:41:38.127535+00:00",
+    "compound": "Levetiracetam",
+    "question": "La direzione di un effetto rimane legata a preparazione e tipo cellulare?",
+    "checked_score": true,
+    "checked_absence": false,
+    "answer_bytes": 2928,
+    "reading_comparison": {
+      "revision": "1bf394add755b4fc4ded139e25706d06d30cc3d6",
+      "results": {
+        "registro": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 7.14,
+          "bytes": 1071,
+          "input_tokens": 16659,
+          "cached_input_tokens": 12288,
+          "output_tokens": 166
+        },
+        "atlante": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 6.91,
+          "bytes": 2928,
+          "input_tokens": 17300,
+          "cached_input_tokens": 15232,
+          "output_tokens": 166
+        },
+        "sintesi": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 6.96,
+          "bytes": 797,
+          "input_tokens": 16545,
+          "cached_input_tokens": 15232,
+          "output_tokens": 166
+        }
+      }
+    },
+    "revision": "1bf394add755b4fc4ded139e25706d06d30cc3d6",
+    "examined": 5,
+    "supported_links": 4,
+    "complete": true
   }
 ]
