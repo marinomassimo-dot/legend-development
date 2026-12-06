@@ -467,7 +467,7 @@ the goal: the other 19 are classified below, and two of the four classes (c, d) 
 
 **Batch chosen, and why.** (1) Lithium and (2) memantine are the two partial-benefit candidates whose records had
 three and five complete readings and *no* curated card, and whose read-outs are easy to over-read (lithium's one WWOX
-experiment failed its specificity test; memantine was never given, only a competitive antagonist as a tool). (3) AAV9 is
+experiment did not show a knockout-specific effect and cannot decide whether it is larger there; memantine was never given, only a competitive antagonist as a tool). (3) AAV9 is
 the broad-functional-recovery case: card C01 holds one endpoint (spike-wave discharges) as an assertion and the other
 families only as prose, so the join could see one row of a study with several. (4) Wnt/tankyrase (D02) and (5) the
 ketogenic diet (EB-KD-01 for the clinical seizure rows, E04 for the lactate and PDH rationale) already had pertinent
