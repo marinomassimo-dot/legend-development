@@ -64,6 +64,6 @@ for kind in ("all", "gaba_any", "gaba_any_E0", "gaba_any_Epos", "no_gaba"):
 for kind in ("G1", "G2", "S1"):
     for lab, lo, hi in (("T1_low", -1, edges[0]), ("T2_mid", edges[0], edges[1]), ("T3_high", edges[1], 1e12)):
         add(kind, f"{lab} (pooled total-UMI tercile)", {a: mk(a, kind) & (A[a][1] > lo) & (A[a][1] <= hi) for a in A})
-rows.append(["tercile_edges_total_UMI", f"{edges[0]:.0f}", f"{edges[1]:.0f}"])
+rows.append(["tercile_edges_total_UMI", f"{edges[0]:.0f}_and_{edges[1]:.0f}"] + [""] * 9)
 out.write_text("\n".join("\t".join(str(x) for x in r) for r in rows) + "\n")
 print(out.read_text())
