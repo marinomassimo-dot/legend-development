@@ -1101,3 +1101,4 @@
 {"assessment": "HOST", "id": "ADV-563", "key": "gse158684-third-inhibitory-assignment-pvalb-direction-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T18:05:53Z"}
 {"assessment": "HOST", "id": "ADV-564", "key": "breton-2021-supplement-second-reading-s4-interneuron-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T18:05:53Z"}
 {"assessment": "HOST", "id": "ADV-565", "key": "sodium-channel-use-dependence-fast-spiking-vs-pyramidal-published-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T18:05:53Z"}
+{"assessment": "HOST", "id": "ADV-566", "key": "it-seat-held-mdt-items-and-pv-premise-open-questions", "origin": "host", "recipient": "Orchestrator", "state": "DRAFTED", "utc": "2026-12-06T18:14:45Z"}
