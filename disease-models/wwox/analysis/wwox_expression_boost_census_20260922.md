@@ -15,11 +15,11 @@
 ## 0 · The question, and why it is being asked today
 
 `therapeutic_hypotheses_ledger_current.md:216` (`HYP-20260709-02`) closed non-allele-specific WWOX
-upregulation on this sentence, verbatim:
+upregulation on this premise, translated below.
 
-> *«L'allele di sito accettore del genotipo di riferimento (c.1057-2A>G) produce trascritto aberrante
-> **destinato a NMD**: up-regolarlo spinge solo più trascritto verso la degradazione, senza proteina
-> utile.»*
+> The reference genotype's acceptor-site allele (c.1057-2A>G) produces an aberrant transcript
+> **destined for NMD**. Increasing its expression would send more transcript into degradation
+> without yielding usable protein.
 
 That premise was **withdrawn today**. Under the surviving splice outcome there is no PTC, so a boost
 would raise output from **both** alleles rather than predominantly one. The axis is live again —
@@ -48,12 +48,13 @@ the literature addresses it.
 
 ### 1.2 · The three documented levers on endogenous WWOX the repo already carries
 
-From `therapeutic_hypotheses_ledger_current.md:214`, verbatim:
+From `therapeutic_hypotheses_ledger_current.md:214`, translated.
 
-> *«tre leve indipendenti documentate su WWOX endogeno — **miR-153** (repressore, 3'UTR), contesto
-> **Kozak rs11545028** (l'allele T, −5 dall'ATG, **abbassa** traduzione: luciferasi p<0.05 in 3 linee,
-> qPCR, IHC p=0.022, eQTL GTEx), sito **Sp1/Sp3 rs11644322** (introne 8; allele G lega Sp1 più forte
-> → più WWOX; EMSA + supershift). Tutte agiscono sul **trascritto endogeno, non allele-specificamente**.»*
+> Three independent influences on endogenous WWOX are documented. **miR-153** represses via the 3'UTR.
+> The **Kozak rs11545028** T allele, −5 from ATG, **reduces** translation (luciferase p<0.05 in 3
+> lines, qPCR, IHC p=0.022, and GTEx eQTL). At the **Sp1/Sp3 rs11644322** site (intron 8), the G
+> allele binds Sp1 more strongly → more WWOX (EMSA and supershift). All affect the **endogenous
+> transcript** through effects that are not allele-specific.
 
 **None of the three is an agent.** Two are germline polymorphisms — facts about *variance between people*,
 not levers anyone can pull. Only the first (miR-153) has a corresponding molecule, and it is already
@@ -62,11 +63,11 @@ flagged 🔴 red.
 ### 1.3 · The Sp1 precedent — the specificity standard this census is held to
 
 `paper_registry_current.md:6535` (`PAPER 050`, Schirmer 2016, PMID 26857392 / PMC4859408 /
-[DOI](https://doi.org/10.1093/jnci/djv387)), verbatim:
+[DOI](https://doi.org/10.1093/jnci/djv387)), translated.
 
-> *«**Segnale su Sp1:** l'allele G lega Sp1/Sp3 più forte → più WWOX (EMSA + supershift + siRNA).
-> ⚠️ **Non un candidato terapeutico**: quasi tutti i modulatori di Sp1 disponibili lo **inibiscono**
-> (direzione sbagliata), e Sp1 controlla migliaia di geni.»*
+> **Sp1 result.** The G allele binds Sp1/Sp3 more strongly → more WWOX (EMSA, supershift and siRNA).
+> ⚠️ **Therapeutic priority is unsupported.** Nearly all available modulators **inhibit** Sp1,
+> which moves in the opposite direction, and Sp1 controls thousands of genes.
 
 **Two independent kill criteria in one sentence: wrong direction, and a shotgun.** Section 4 applies
 exactly this test to every agent class below.
@@ -74,23 +75,22 @@ exactly this test to every agent class below.
 ### 1.4 · The anti-miR arm, already closed twice on two different grounds
 
 - `therapeutic_hypotheses_ledger_current.md:231` — `HYP-20260709-03` (anti-miR-153):
-  🔴 **red**, *«Non è WWOX-specifico… miR-153 ha molti altri bersagli documentati (PTEN, AKT) → un
-  antagomiR è pleiotropico»*; kept *«perché **dimostra il principio** … non perché sia la molecola»*.
-- `discovery_ledger_current.md:1815` — `DL-MECH-069b`, on the miR-186-5p site, verbatim:
-  > *«**Perché un antagomiR NON è un candidato per questo genotipo:** togliere la repressione … può
-  > alzare l'output solo di un allele che produce un mRNA con 3′UTR … il cui problema è che la proteina
-  > è instabile, non che l'mRNA sia scarso. **Più trascritto di una proteina destabilizzata è più
-  > substrato di degradazione, non più funzione** (`PROTEIN_STATE_IDENTITY_GATE`).»*
+  🔴 **Red.** “miR-153 has many other documented targets (PTEN, AKT), so an antagomiR has
+  pleiotropic effects.” It remains an example that **demonstrates the principle**.
+- `discovery_ledger_current.md:1815` — `DL-MECH-069b`, on the miR-186-5p site, translated.
+  > **Why an antagomiR lacks support for this genotype.** Relieving repression … can increase
+  > output only from an allele that produces an mRNA with the 3′UTR … the identified concern is
+  > unstable protein. **More transcript encoding an unstable protein can increase the substrate
+  > available for degradation without restoring function** (`PROTEIN_STATE_IDENTITY_GATE`).
 
 ⚠️ **The 2026-08 reasoning above is the general form of the argument, and it does not depend on NMD.**
 It survives today's withdrawal intact, and it now applies to *both* alleles rather than one.
 
 ### 1.5 · Where the repo already names the boost tools
 
-- `discovery_ledger_current.md:96` — `DL-MOL-004`, *"dCas9-VPR/CRISPRa sul promotore WWOX; small-molecule
-  **WWOX-agonist** (toosendanin/TSN come tool, non clinico)"*, with the caveat, verbatim:
-  *«⚠️ TSN è un tool di ricerca oncologico, non un farmaco pediatrico: serve solo a provare che WWOX
-  è "drogabile" verso l'alto.»*
+- `discovery_ledger_current.md:96` — `DL-MOL-004`, “dCas9-VPR/CRISPRa at the WWOX promoter and
+  small-molecule **WWOX agonism** (toosendanin/TSN as a research tool).” The accompanying caveat
+  describes TSN as an oncology research tool used to test whether WWOX can be increased pharmacologically.
 - `downstream_wwox_independent_rescue_census_20260921.md:79` — Toosendanin, PMID 34015398:
   *"hepatocellular carcinoma lines — ❌ **WWOX is being induced** … **NOT TRANSFERABLE** … **Category
   error for WOREE.** An agent that works by raising WWOX has nothing to raise in a null"*.
@@ -226,8 +226,8 @@ Three records, and they do **not** all say the same thing:
 with gain. Every one of these experiments is a *too-little* experiment.** The repository holds **no**
 experiment in which WWOX was raised above wild-type and tumours followed. **The oncological direction
 of a boost is, as far as anything measured goes, safe** — which the ledger already says
-(`HYP-20260709-02`: *"In tutti e tre, ↓WWOX = peggio → la direzione «aumentare WWOX» è oncologicamente
-sicura"*).
+(`HYP-20260709-02`: *"In all three experiments, ↓WWOX worsens the outcome. The hypothesis therefore favors increasing
+WWOX on oncological grounds"*).
 
 ⚠️ **But the agents are not.** The tumour-suppressor risk here attaches to the **modality**, not to
 WWOX: decitabine and azacitidine are cytotoxic nucleoside analogues that hypomethylate the genome
@@ -238,10 +238,11 @@ tumour suppressor by a non-significant margin, is a risk profile no reading of t
 
 ### 3.2 · The proteotoxic flag — now on both alleles
 
-`HYP-20260709-02` carries it verbatim:
-> *«🟡 **giallo.** Non per tossicità d'organo, ma per **rischio proteotossico** … Più sintesi di una
-> proteina destabilizzata (ΔΔG +1.51 kcal/mol) in un neurone può essere neutro **o dannoso**. …
-> **L'obiettivo è ripristinare la funzione fisiologica, non sovra-attivare.**»*
+`HYP-20260709-02` records this assessment.
+
+> 🟡 **Yellow for proteotoxic risk.** … Increasing synthesis of an unstable protein
+> (ΔΔG +1.51 kcal/mol) in a neuron can have a neutral or **harmful** effect. …
+> **The aim is to restore physiological function within its normal range.**
 
 The withdrawal **widens** this flag rather than relieving it: `CC-20260922-NMD-PREMISE-WITHDRAWAL-01` §3
 states *"🟡 **The proteotoxic safety flag stands — and now applies to both alleles, not one.**"* Under
@@ -272,8 +273,8 @@ rise accompanies death.**
 - PMID **27845895** ([DOI](https://doi.org/10.18632/oncotarget.13268)) — *"the Hyal-2/WWOX complex was
   accumulated in the apoptotic nuclei of neurons in the rat brains in 24 hr post injury"*; and
   *"causes **bubbling cell death** when the signaling complex is **overexpressed**."*
-- The repo's own line, `HYP-20260709-02`: *"WWOX è pro-apoptotico in contesti sperimentali (Drosophila:
-  WWOX↑ → ROS↑, potenzia l'eliminazione cellulare Egr/TNFα-mediata)"*; and `N-05`: *"**Neither too
+- The repo's own line, `HYP-20260709-02`: *"WWOX is pro-apoptotic in some experimental settings (Drosophila:
+  WWOX↑ → ROS↑, enhancing Egr/TNFα-mediated cell elimination)"*; and `N-05`: *"**Neither too
   little nor too much WWOX.**"*
 
 ⚠️ **The honest reading of these, stated with its limits.** They do **not** show that raising WWOX kills
@@ -312,7 +313,7 @@ Applying the `PAPER 050` standard from §1.3 (**wrong direction** ∨ **thousand
 |---|---|---|---|
 | Decitabine / 5-aza-dC | the **entire methylome**; A1's own control gene set (FHIT, FUS1, PTEN) moved in the same patients, and A4 measured *"Alteration of global methylation levels was not observed"* while A1 used **LINE-1 global methylation** as its surrogate | 🔴 **No — maximal shotgun** | **Fails.** And note A1 found WWOX change did **not** correlate with LINE-1 demethylation (Spearman r = **−0.04**, P = **0.87**, n = 19) — so even the *mechanism* is not demonstrated |
 | HDAC inhibitors (valproate, TSA) | thousands, plus valproate's own non-HDAC pharmacology | 🔴 **No** | **Fails on specificity.** Direction is right; selectivity is absent |
-| Sp1 modulators | *"Sp1 controlla migliaia di geni"* and *"quasi tutti … lo inibiscono"* | 🔴 **No** | **Already failed — twice over.** This is the repo's own precedent |
+| Sp1 modulators | *"Sp1 controls thousands of genes"* and *"nearly all … inhibit Sp1"* | 🔴 **No** | **Already failed — twice over.** This is the repo's own precedent |
 | STAT3 modulation | thousands; and the reported direction is WWOX **suppression** by leptin/STAT3 | 🔴 **No** | **Fails on both criteria** |
 | antagomiR-153 / -186-5p | miR-153 has documented targets incl. **PTEN and AKT**; the WWOX 3′UTR has **eleven** reported miRNA inputs | 🔴 **No** | **Fails.** Already 🔴 red in the ledger |
 | Toosendanin | screened out of a 19,050-gene knockout library; a triterpenoid neurotoxin | 🔴 **No**, and 🔴 **direction not even demonstrated** | **Fails on evidence class before specificity is reached** |
@@ -417,8 +418,7 @@ unreachable in this act. Everything above is from PubMed and the committed tree.
    Every agent in §2 stays unscored until then.
 5. 🟢 **One free full text that LEGEND does not hold.** The miR-153 primary (D1) is **PMID 25708809 /
    PMC4414157 / [DOI](https://doi.org/10.18632/oncotarget.2927), open access** — and the repository's
-   entire record of it is second-hand prose in `HYP-20260709-03`, including the caveat that *"la
-   sequenza/posizione del sito 3'UTR è **solo in figura**, non nel testo"* and that the paper carries
+   entire record of it is second-hand prose in `HYP-20260709-03`, including the caveat that *"the 3'UTR site sequence and position appear **only in the figure**"* and that the paper carries
    substantive typos. **It is the only experiment in this census in which inhibiting a repressor raised
    WWOX protein in a living animal**, and nobody here has read it. Reading it costs one call and would
    convert D1's magnitude from `not quantified` to a number — or expose the row as unsupportable. It
