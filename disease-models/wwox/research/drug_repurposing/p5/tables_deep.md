@@ -25,7 +25,7 @@ Candidates first (5), then abstentions (7); within each group the order is the c
 | Benefit: the ONE endpoint | Return of Q230P protein from an undetectable baseline by blocking its degradation, read as total, soluble and pellet protein, native-state fraction and then function against a wild-type ruler. | `input.p4_fields.endpoint_pursued` |
 | Benefit: symptomatic or modifying (card's expected contribution) | Recovery of residual protein only if Q230P is lost at the proteasome; function of any recovered protein is the unanswered question. | `input.p4_card.expected_contribution` |
 | Evidence: state | not verified for this disease; and exposure-or-toxicity limit shown by its own precedent (other windows toxic to controls). | `input.p4_card.state_of_known_roads` |
-| Evidence: functional evidence available | None for WWOX. CBS (cytosolic enzyme): activity and plasma homocysteine restored in mice for some alleles, none for others; ASPA C152W: insoluble protein, no activity detectable; HIKESHI: partial protein return with function-adjacent readouts. | `input.p4_fields.functional_evidence_available` |
+| Evidence: functional evidence available | None for WWOX. CBS (cytosolic enzyme): activity and plasma homocysteine restored in mice for some alleles, none for others; ASPA C152W: insoluble protein whose activity was not measured; [cut: the card's field continues] | `input.p4_fields.functional_evidence_available` |
 | Risk (class-level, as the card carries it) | UNKNOWN for WWOX; toxicity-bounded exposure window in the closest precedent (values not reproduced). | `input.p4_card.pharmacology` |
 | BLOCK-1 status | **UNKNOWN** (no BLOCK-1 field or statement on this card; UNKNOWN is not a pass) | `(none)` |
 | Time to ACCESS | UNKNOWN. Not documented in the repository. | `input.p4_card.time_to_access` |
@@ -64,7 +64,7 @@ Candidates first (5), then abstentions (7); within each group the order is the c
 
 | Dimension | Cell (the card's own field, verbatim, or UNKNOWN) | Card field |
 |---|---|---|
-| Benefit: the ONE endpoint | Restoration of cortical neurogenesis in a WWOX-deficient neural model; progenitor identity is restored, layer-neuron production is not. | `input.p4_fields.endpoint_pursued` |
+| Benefit: the ONE endpoint | Restoration of cortical neurogenesis in a WWOX-deficient neural model; [cut: the card's field continues] | `input.p4_fields.endpoint_pursued` |
 | Benefit: symptomatic or modifying (card's expected contribution) | Compensation of a downstream signal; not recovery of WWOX function. | `input.p4_card.expected_contribution` |
 | Evidence: state | partial (progenitors yes, layer neurons no), with an exposure-or-toxicity limit that is unmeasured rather than favourable. | `input.p4_card.state_of_known_roads` |
 | Evidence: functional evidence available | Cell-identity markers only; no WWOX-function biomarker, no electrophysiology, no seizure endpoint, no myelin readout. | `input.p4_fields.functional_evidence_available` |
@@ -118,7 +118,7 @@ Candidates first (5), then abstentions (7); within each group the order is the c
 | Time to ACCESS | **UNKNOWN** | `input.p4_card.time_to_access` |
 | Time to BENEFIT | **UNKNOWN** | `input.p4_card.time_to_benefit` |
 | Feasibility: what must exist to test it | A chase paired with a chaperone-function perturbation on the exact variant from a detectable baseline. | `input.p4_card.next_measurement` |
-| ABSTENTION: the missing datum | The direction of effect of HSP70-axis modulation on Q230P: amplifying the axis may accelerate delivery of the mutant to degradation (HSC70 delivers it to the lysosome in the P252A bridge hypothesis), and blocking it stabilised an insoluble protein, with no [cut: the card's field continues] | `input.abstention_card.missing_datum` |
+| ABSTENTION: the missing datum | The direction of effect of HSP70-axis modulation on Q230P: amplifying the axis may accelerate delivery of the mutant to degradation (HSC70 delivers it to the lysosome in the P252A bridge hypothesis), and blocking it stabilised an insoluble protein, whose [cut: the card's field continues] | `input.abstention_card.missing_datum` |
 
 ### P4-B-02 · PTC read-through class · ABSTENTION · bridge `directional_summary` = UNRESOLVED
 
@@ -173,10 +173,10 @@ Candidates first (5), then abstentions (7); within each group the order is the c
 | Benefit: symptomatic or modifying (card's expected contribution) | **UNKNOWN** | `input.p4_card.expected_contribution` |
 | Evidence: state | known-roads § 2.4(c), § 2.2; R3 §§ 1.2, 8 | `input.p4_card.state_of_known_roads` |
 | Evidence: functional evidence available | **UNKNOWN** | `input.p4_fields.functional_evidence_available` |
-| Risk (class-level, as the card carries it) | **UNKNOWN** | `input.p4_card.pharmacology` |
+| Risk (class-level, as the card carries it) | NOT WWOX EVIDENCE, class level (HE ADV-098 batch 9, public databases, 2026-11-20): five non-lithium GSK-3 inhibitors were queried, with beta potencies in vitro from sub-nanomolar to micromolar depending on the document and assay (tideglusib also has [cut: the card's field continues] | `input.p4_card.pharmacology` |
 | BLOCK-1 status | **UNKNOWN** (no BLOCK-1 field or statement on this card; UNKNOWN is not a pass) | `(none)` |
 | Time to ACCESS | **UNKNOWN** | `input.p4_card.time_to_access` |
 | Time to BENEFIT | **UNKNOWN** | `input.p4_card.time_to_benefit` |
-| Feasibility: what must exist to test it | Activation-step measurement (reporter, nuclear beta-catenin) in a WWOX-deficient neural system, then the dose-by-timing series. | `input.p4_card.next_measurement` |
+| Feasibility: what must exist to test it | A GSK-3 substrate-phosphorylation panel in the cortex of the Wwox neuronal-deletion line at postnatal day 17 (tau phospho-sites over total tau, Ser9 over total GSK3beta, beta-catenin), designed with a decision per outcome and no data yet (SCI v2.2 and v3.1; [cut: the card's field continues] | `input.p4_card.next_measurement` |
 | ABSTENTION: the missing datum | A dose-by-timing series of Wnt/GSK3/CK1 modulation in a developing cortex with progenitor, layer-neuron and electrographic endpoints, in any WWOX system; and a measured activation step (reporter or nuclear/cytosolic beta-catenin). [cut: the card's field continues] | `input.abstention_card.missing_datum` |
 
