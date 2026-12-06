@@ -4,12 +4,15 @@ import argparse
 from collections import defaultdict
 import json
 import hashlib
+import gzip
 from functools import lru_cache
 from pathlib import Path
 import re
 from urllib.error import HTTPError
 from urllib.parse import quote, urljoin
 from urllib.request import Request, urlopen
+
+from map_assets import bucket, record as map_record, source_for
 
 PUBLIC = "https://marinomassimo-dot.github.io/legend-development/atlante/"
 
@@ -20,16 +23,21 @@ class Atlas:
 
     def read(self, name):
         if not re.fullmatch(
-            r"(?:revisione|indice|orientamento|catalogue-index|(?:composti|dossiers|sintesi|storia|scenari)/[0-9a-f]{16}|storia/(?:indice|fonti)|scenari/indice|fonti/PMID[0-9]{6,9}(?:-passaggi)?)\.json",
+            r"(?:mappa/(?:indice|[0-9a-f]{2})|revisione|indice|orientamento|catalogue-index|(?:composti|dossiers|sintesi|storia|scenari)/[0-9a-f]{16}|storia/(?:indice|fonti)|scenari/indice|fonti/PMID[0-9]{6,9}(?:-passaggi)?)\.json",
             name,
         ):
             raise ValueError("Unknown atlas resource")
         if self.folder:
             return json.loads((self.folder / name).read_bytes())
         with urlopen(
-            Request(PUBLIC + name, headers={"User-Agent": "LEGEND-Atlas-MCP/1"}),
+            Request(
+                PUBLIC + name,
+                headers={"User-Agent": "LEGEND-Atlas-MCP/1", "Accept-Encoding": "gzip"},
+            ),
             timeout=20,
         ) as response:
+            if response.headers.get("Content-Encoding") == "gzip":
+                return json.loads(gzip.decompress(response.read()))
             return json.load(response)
 
     @lru_cache(maxsize=1)
@@ -62,83 +70,138 @@ class Atlas:
                     adjacent[b].append(edge)
         return graph["nodes"], adjacent
 
-    def explore(self, query="", node_id="", direction="both", offset=0, limit=8):
+    @lru_cache(maxsize=16)
+    def map_part(self, revision, part):
+        try:
+            data = self.read(f"mappa/{part}.json")
+        except (FileNotFoundError, HTTPError) as exc:
+            if isinstance(exc, HTTPError) and exc.code != 404:
+                raise
+            return None  # The deployed release may predate the lookup files.
+        if data["revision"] != revision:
+            raise ValueError("Atlas release changed while reading. Retry the request.")
+        return data
+
+    def explore(
+        self, query="", node_id="", direction="both", offset=0, limit=8, field="all"
+    ):
         if direction not in ("both", "in", "out") or offset < 0 or not 1 <= limit <= 30:
             raise ValueError("Use both, in or out, offset >= 0 and limit 1 to 30")
-        if bool(query.strip()) == bool(node_id):
-            raise ValueError("Supply a search query or one exact node id")
+        term = query.casefold().strip()
+        if not term and not node_id:
+            raise ValueError("Supply a search query or an exact node id")
+        if field not in ("all", "title", "target", "model", "endpoint"):
+            raise ValueError("Use all, title, target, model or endpoint")
         revision = self.read("revisione.json")["revision"]
-        nodes, adjacent = self.map_graph(revision)
 
-        def record(node):
-            details = node.get("details") or {}
-            return {
-                "id": node["id"],
-                "label": node["label"],
-                "kind": node["kind"],
-                "status": node.get("status", ""),
-                "path": node.get("path", ""),
-                "line": node.get("line"),
+        def public(node):
+            # Opening the node separately exposes the full qualified edges.
+            result = {
+                **node,
                 "map": PUBLIC + "atlante-wwox.html#" + quote_query(node["id"]),
-                **{
-                    k: details[k]
-                    for k in (
-                        "direction",
-                        "endpoint",
-                        "epistemic_status",
-                        "evidence_scope",
-                    )
-                    if k in details
-                },
             }
+            source = result.get("source") or source_for(node, revision)
+            if source:
+                result["source"] = urljoin(PUBLIC, source)
+            return result
 
-        if query.strip():
-            term = query.casefold().strip()
-            tokens = term.split()
-            matches = [
-                n
-                for n in nodes.values()
-                if all(t in (n["label"] + " " + n["id"]).casefold() for t in tokens)
-            ]
-            matches.sort(
-                key=lambda n: (
-                    term not in (n["label"].casefold(), n["id"].casefold()),
-                    n["label"].casefold(),
-                    n["id"],
+        nearby = []
+        center = None
+        if node_id:
+            part = self.map_part(revision, bucket(node_id))
+            if part is None:
+                nodes, links = self.map_graph(revision)
+                center = (
+                    map_record(nodes[node_id], revision) if node_id in nodes else None
+                )
+                nearby = links.get(node_id, [])
+                peers = {
+                    key: map_record(nodes[key], revision)
+                    for edge in nearby
+                    for key in edge[:2]
+                }
+            else:
+                center = (
+                    part["nodes"].get(node_id) if node_id in part["adjacency"] else None
+                )
+                nearby = part["adjacency"].get(node_id, [])
+                peers = part["nodes"]
+            if center is None:
+                return {"revision": revision, "found": False}
+        if term:
+            part = self.map_part(revision, "indice")
+            records = (
+                part["records"]
+                if part is not None
+                else (
+                    map_record(node, revision)
+                    for node in self.map_graph(revision)[0].values()
                 )
             )
+            omitted = {node_id, *(key for edge in nearby for key in edge[:2])}
+            matches = []
+            tokens = term.split()
+            for node in records:
+                if node["id"] in omitted:
+                    continue
+                context = node.get("context", {})
+                fields = {
+                    "title": node["label"] + " " + node["id"],
+                    "target": str(node.get("target_id", "")),
+                    "model": json.dumps(context, ensure_ascii=False) if context else "",
+                    "endpoint": str(node.get("endpoint", "")),
+                }
+                hits = [
+                    key
+                    for key, value in fields.items()
+                    if (field == "all" or field == key)
+                    and all(token in value.casefold() for token in tokens)
+                ]
+                if hits:
+                    exact = term in (node["label"].casefold(), node["id"].casefold())
+                    precision = (
+                        0 if exact else 1 if any(key != "title" for key in hits) else 2
+                    )
+                    matches.append(
+                        (precision, node["label"].casefold(), node["id"], hits, node)
+                    )
+            matches.sort()
             return {
                 "revision": revision,
                 "total": len(matches),
                 "offset": offset,
-                "records": [record(n) for n in matches[offset : offset + limit]],
+                **(
+                    {"center": public(center), "relation": "retrieval match"}
+                    if center
+                    else {}
+                ),
+                "records": [
+                    {**public(node), "matched_fields": hits}
+                    for _, _, _, hits, node in matches[offset : offset + limit]
+                ],
             }
-        if node_id not in nodes:
-            return {"revision": revision, "found": False}
         edges = [
-            e
-            for e in adjacent.get(node_id, ())
-            if direction == "both"
-            or (e[0] == node_id if direction == "out" else e[1] == node_id)
-        ]
-        relations = [
-            {
-                "from": a,
-                "to": b,
-                "relation": r,
-                "basis": basis,
-                "qualification": note,
-                "neighbor": record(nodes[b if a == node_id else a]),
-            }
-            for a, b, r, basis, note in edges[offset : offset + limit]
+            edge
+            for edge in nearby
+            if direction == "both" or edge[0 if direction == "out" else 1] == node_id
         ]
         return {
             "revision": revision,
             "found": True,
-            "center": record(nodes[node_id]),
+            "center": public(center),
             "total_relations": len(edges),
             "offset": offset,
-            "relations": relations,
+            "relations": [
+                {
+                    "from": a,
+                    "to": b,
+                    "relation": r,
+                    "basis": basis,
+                    "qualification": note,
+                    "neighbor": public(peers[b if a == node_id else a]),
+                }
+                for a, b, r, basis, note in edges[offset : offset + limit]
+            ],
         }
 
     @lru_cache(maxsize=6)
@@ -324,11 +387,40 @@ def main():
     parser.add_argument(
         "--atlas-dir", type=Path, help="Read a locally built public atlas"
     )
+    parser.add_argument("--query", help="Find map records by label or recorded field")
+    parser.add_argument(
+        "--node", help="Open a record by ID, or use with --query for lateral matches"
+    )
+    parser.add_argument(
+        "--field",
+        default="all",
+        choices=("all", "title", "target", "model", "endpoint"),
+    )
+    parser.add_argument("--limit", default=8, type=int)
+    parser.add_argument("--offset", default=0, type=int)
+    parser.add_argument("--direction", default="both", choices=("both", "in", "out"))
     args = parser.parse_args()
+    atlas = Atlas(args.atlas_dir)
+    if args.query is not None or args.node is not None:
+        print(
+            json.dumps(
+                atlas.explore(
+                    query=args.query or "",
+                    node_id=args.node or "",
+                    field=args.field,
+                    limit=args.limit,
+                    offset=args.offset,
+                    direction=args.direction,
+                ),
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+        return
+
     from mcp.server.mcpserver import MCPServer
 
     server = MCPServer("LEGEND scientific atlas")
-    atlas = Atlas(args.atlas_dir)
 
     @server.tool()
     def legend_overview() -> dict:
@@ -342,9 +434,10 @@ def main():
         direction: str = "both",
         offset: int = 0,
         limit: int = 8,
+        field: str = "all",
     ) -> dict:
-        """Find a map node by name or ID, or inspect the recorded neighborhood of an exact node. Each link keeps its own direction, source and qualification. Choose any neighbor to explore further."""
-        return atlas.explore(query, node_id, direction, offset, limit)
+        """Find records by title, target, model or endpoint. Open an exact node to see its directed edges and sources. Supply both node_id and query to find lateral text matches outside its immediate neighborhood. Matches are navigation, with the matched fields indicated."""
+        return atlas.explore(query, node_id, direction, offset, limit, field)
 
     @server.tool()
     def legend_sources(query: str, scope: str = "", limit: int = 8) -> dict:

@@ -566,8 +566,11 @@ const navigatorMap = (() => {
       const t = -Math.PI / 2 + (2 * Math.PI * i) / peers.length;
       points.set(id, [cx + Math.cos(t) * w * (narrow ? 0.32 : 0.34), cy + Math.sin(t) * h * 0.32]);
     });
+    const ring = new Set(points.keys());
+    const expanded = !cycle && branches.size ? drawBranches(points, w, h + 24) : null;
+    canvas.classList.toggle('nv-expanded', Boolean(expanded));
     canvas.replaceChildren();
-    canvas.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    canvas.setAttribute('viewBox', '0 0 ' + w + ' ' + (expanded?.height || h));
     canvas.setAttribute('aria-label', 'Intorno a ' + g.nodes[current].label);
     const defs = svg('defs');
     const marker = svg('marker', {
@@ -582,6 +585,10 @@ const navigatorMap = (() => {
     marker.append(svg('path', { d: 'M0 0L8 4L0 8Z', fill: '#536d61' }));
     defs.append(marker);
     canvas.append(defs);
+    if (expanded) {
+      canvas.append(svg('path', { d: 'M20 ' + h + 'H' + (w - 20), stroke: '#c7d6c9' }));
+      canvas.append(textAt(cx, h + 17, 'Rami aperti', 'nv-small'));
+    }
     canvas.append(
       svg('ellipse', {
         cx,
@@ -599,9 +606,12 @@ const navigatorMap = (() => {
       for (const e of adjacency.get(from) || []) {
         if (e.dir !== 'out' || !points.has(e.b) || drawn.has(e.i)) continue;
         if (cycle && !cycle.some((step) => step.i === e.i)) continue;
+        const onRing = ring.has(e.a) && ring.has(e.b);
+        const inBranch = expanded?.pairs.get(e.a)?.has(e.b) || expanded?.pairs.get(e.b)?.has(e.a);
+        if (!onRing && !inBranch) continue;
         if (!cycle && filter !== 'all' && (e.a === current || e.b === current)) {
-          if ((filter === 'out' && e.a !== current) || (filter === 'in' && e.b !== current)) continue;
-          if (filter === 'contrast' && !['contradicts', 'qualifies'].includes(e.r)) continue;
+          if (!inBranch && ((filter === 'out' && e.a !== current) || (filter === 'in' && e.b !== current))) continue;
+          if (!inBranch && filter === 'contrast' && !['contradicts', 'qualifies'].includes(e.r)) continue;
         }
         drawn.set(e.i, e);
         const key = JSON.stringify([e.a, e.b]);
@@ -713,13 +723,242 @@ const navigatorMap = (() => {
           } else pick(id);
         },
       );
+      point.setAttribute('data-map-node', id);
       if (here) point.setAttribute('data-center', '');
       canvas.append(point);
+      if (!cycle && !here && branchNeighbors(id).length) {
+        const opened = branches.has(id);
+        const toggle = control(
+          [
+            svg('circle', { cx: x + 17, cy: y - 15, r: 8, fill: opened ? '#25654e' : '#fff', stroke: '#25654e' }),
+            textAt(x + 17, y - 11.6, opened ? '−' : '+', opened ? 'nv-plus-open' : 'nv-plus'),
+          ],
+          (opened ? 'Chiudi ramo di ' : 'Espandi vicini di ') + mapLabel(n),
+          () => {
+            toggleBranch(id);
+            [...canvas.querySelectorAll('[data-expansion]')].find((item) => item.dataset.expansion === id)?.focus();
+          },
+        );
+        toggle.dataset.expansion = id;
+        toggle.setAttribute('aria-pressed', String(opened));
+        canvas.append(toggle);
+      }
     }
     el('nv-key').textContent =
       'Freccia: verso registrato · ↔ associazione · ? inferenza · ! prova contraria · ≈ precisazione. ↑ e ↓ indicano il verso dell’esito dichiarato nel record.';
     return { near, ids, npage };
   }
+  // Expansions belong to the current anchor. Opening one does not navigate away.
+  const branches = new Map();
+  let branchPage = 0;
+  let lateral = { open: false, query: '', field: 'all', page: 0 };
+  const branchSize = () => (mobile.matches ? 2 : 3);
+  const expandedPageSize = 3;
+
+  const branchIndex = new Map();
+  function branchNeighbors(id) {
+    if (!branchIndex.has(id)) {
+      const ids = [...new Set((adjacency.get(id) || []).map((edge) => edge.dst))];
+      branchIndex.set(id, ids.filter((to) => to !== id && to !== current).sort(compareIds));
+    }
+    return branchIndex.get(id);
+  }
+  function toggleBranch(id) {
+    if (branches.has(id)) branches.delete(id);
+    else {
+      branches.set(id, 0);
+      branchPage = Math.floor((branches.size - 1) / expandedPageSize);
+    }
+    render();
+  }
+  function expandControl(box, id) {
+    if (!branchNeighbors(id).length) return;
+    const opened = branches.has(id);
+    const button = action(
+      opened ? '−' : '+',
+      () => {
+        toggleBranch(id);
+        // The explorer replaces its contents after a toggle.
+        side.querySelectorAll('[data-expansion]').forEach((el) => {
+          if (el.dataset.expansion === id) el.focus({ preventScroll: true });
+        });
+      },
+      box,
+    );
+    button.dataset.expansion = id;
+    button.className = 'nv-expand';
+    button.setAttribute('aria-label', (opened ? 'Chiudi ramo di ' : 'Espandi vicini di ') + mapLabel(g.nodes[id]));
+    button.setAttribute('aria-pressed', String(opened));
+  }
+  function neighborRow(box, id, label = '') {
+    const item = make('div', '');
+    item.className = 'nv-neighbor';
+    box.append(item);
+    nodeRow(item, id, label);
+    expandControl(item, id);
+  }
+  function renderBranches(box) {
+    if (!branches.size) return;
+    const heading = make('h3', 'Rami aperti · ' + branches.size);
+    heading.id = 'nv-branches-title';
+    box.append(heading);
+    const start = branchPage * expandedPageSize;
+    for (const [id, page] of [...branches.entries()].slice(start, start + expandedPageSize)) {
+      const group = make('section', '');
+      group.className = 'nv-branch';
+      box.append(group);
+      neighborRow(group, id, 'Ramo aperto');
+      const list = branchNeighbors(id);
+      const size = branchSize();
+      for (const dst of list.slice(page * size, (page + 1) * size)) {
+        const first = ordered((adjacency.get(id) || []).filter((link) => link.dst === dst))[0];
+        neighborRow(group, dst, (first.dir === 'in' ? '← ' : '→ ') + edgeMark(first));
+      }
+      pager(
+        group,
+        list.length,
+        page,
+        (next) => {
+          branches.set(id, next);
+          render();
+        },
+        size,
+      );
+    }
+    pager(
+      box,
+      branches.size,
+      branchPage,
+      (next) => {
+        branchPage = next;
+        render();
+      },
+      expandedPageSize,
+    );
+  }
+  function drawBranches(points, width, top) {
+    branchPage = Math.min(branchPage, Math.max(0, Math.ceil(branches.size / expandedPageSize) - 1));
+    const visible = [...branches.entries()].slice(branchPage * expandedPageSize, (branchPage + 1) * expandedPageSize);
+    const pairs = new Map();
+    const rowHeight = 99;
+    visible.forEach(([id, page], index) => {
+      const y = top + rowHeight * index + 29;
+      // A branch origin can be on another ring page. Keep it visible with its own neighbors.
+      if (!points.has(id)) points.set(id, [width * 0.18, y]);
+      const peers = branchNeighbors(id).slice(page * branchSize(), (page + 1) * branchSize());
+      pairs.set(id, new Set(peers));
+      peers.forEach((key, slot) => {
+        if (!points.has(key)) points.set(key, [width * (0.41 + 0.24 * slot), y]);
+      });
+    });
+    return { pairs, height: top + visible.length * rowHeight };
+  }
+  const lateralFields = {
+    all: 'Tutti i campi',
+    title: 'Titolo o identificativo',
+    target: 'Bersaglio',
+    model: 'Modello o contesto',
+    endpoint: 'Esito',
+  };
+  function renderLateral(box, nearby) {
+    const panel = make('details', '');
+    panel.className = 'nv-lateral';
+    panel.open = lateral.open;
+    panel.ontoggle = () => {
+      lateral.open = panel.open;
+    };
+    panel.append(make('summary', 'Cerca richiami laterali'));
+    const form = make('form', '');
+    const label = make('label', 'Bersaglio, modello o esito');
+    label.htmlFor = 'nv-lateral-term';
+    const input = document.createElement('input');
+    input.type = 'search';
+    input.id = label.htmlFor;
+    input.value = lateral.query;
+    input.required = true;
+    const field = document.createElement('select');
+    field.setAttribute('aria-label', 'Campo del richiamo');
+    for (const [value, name] of Object.entries(lateralFields)) field.add(new Option(name, value));
+    field.value = lateral.field;
+    const output = make('div', '');
+    output.setAttribute('aria-live', 'polite');
+    output.className = 'nv-lateral-results';
+    const submit = make('button', 'Cerca');
+    submit.type = 'submit';
+    form.append(label, input, field, submit);
+    panel.append(form, output);
+    box.append(panel);
+    function showResults() {
+      const term = lateral.query.trim().toLowerCase();
+      output.replaceChildren();
+      if (!term) return;
+      const terms = term.split(/\s+/);
+      const matches = [];
+      for (const x of indexed) {
+        const n = x.n;
+        if (n.id === current || nearby.has(n.id)) continue;
+        const d = n.details || {};
+        const texts = {
+          title: x.title + ' ' + n.id,
+          target: String(d.target_id || ''),
+          model: d.context ? JSON.stringify(d.context) : '',
+          endpoint: String(d.endpoint || ''),
+        };
+        const fields = Object.keys(texts).filter(
+          (key) =>
+            (lateral.field === 'all' || lateral.field === key) &&
+            terms.every((token) => texts[key].toLowerCase().includes(token)),
+        );
+        if (fields.length) matches.push({ id: n.id, fields });
+      }
+      matches.sort(
+        (a, b) =>
+          Number(a.fields.length === 1 && a.fields[0] === 'title') -
+            Number(b.fields.length === 1 && b.fields[0] === 'title') || compareIds(a.id, b.id),
+      );
+      output.append(
+        make('p', matches.length + ' richiami testuali per «' + lateral.query + '». Apri la fonte per valutarli.'),
+      );
+      const size = 5;
+      for (const match of matches.slice(lateral.page * size, (lateral.page + 1) * size)) {
+        const item = make('div', '');
+        item.className = 'nv-lateral-match';
+        const n = g.nodes[match.id];
+        item.dataset.lateralNode = match.id;
+        row(
+          item,
+          short(mapLabel(n), 135),
+          match.fields.map((key) => lateralFields[key]).join(' · '),
+          () => pick(match.id),
+          color(match.id),
+        );
+        const where = n.label.toLowerCase().indexOf(terms[0]);
+        if (where >= 130) {
+          const start = Math.max(0, where - 42);
+          item.append(make('p', '…' + n.label.slice(start, start + 110) + '…'));
+        }
+        item.append(sourceLink(n));
+        output.append(item);
+      }
+      pager(
+        output,
+        matches.length,
+        lateral.page,
+        (next) => {
+          lateral.page = next;
+          showResults();
+        },
+        size,
+      );
+    }
+    form.onsubmit = (ev) => {
+      ev.preventDefault();
+      lateral = { open: true, query: input.value.trim(), field: field.value, page: 0 };
+      showResults();
+    };
+    if (lateral.query) showResults();
+  }
+
   let signedView = '',
     pins = [],
     searchPage = 0;
@@ -916,6 +1155,7 @@ const navigatorMap = (() => {
             : 'Nessun ciclo trovato entro quattro passaggi.',
         ),
       );
+    renderLateral(side, near);
     side.append(make('h3', 'Dintorni · ' + near.size + ' vicini'));
     const select = document.createElement('select');
     select.setAttribute('aria-label', 'Vicini da mostrare');
@@ -938,7 +1178,7 @@ const navigatorMap = (() => {
     for (const id of ids.slice(slice * npage, (slice + 1) * npage)) {
       const relations = near.get(id),
         first = ordered(relations)[0];
-      nodeRow(
+      neighborRow(
         side,
         id,
         (first.dir === 'in' ? '← ' : '→ ') +
@@ -956,6 +1196,7 @@ const navigatorMap = (() => {
       },
       npage,
     );
+    renderBranches(side);
   }
   function renderTrail() {
     const box = el('nv-trail');
@@ -977,8 +1218,11 @@ const navigatorMap = (() => {
     el('nv-title').textContent = local ? mapLabel(g.nodes[current]) : 'Mappa della ricerca';
     el('nv-return').hidden = local || !current;
     if (local) displayed = drawLocal();
-    else if (group !== null) drawGroup();
-    else drawOverview();
+    else {
+      canvas.classList.remove('nv-expanded');
+      if (group !== null) drawGroup();
+      else drawOverview();
+    }
     renderSide();
     renderTrail();
   }
@@ -1036,6 +1280,12 @@ const navigatorMap = (() => {
   });
   return {
     locate(id) {
+      if (id !== current) {
+        branches.clear();
+        branchIndex.clear();
+        branchPage = 0;
+        lateral = { open: false, query: '', field: 'all', page: 0 };
+      }
       if (id !== current || view !== 'near') filter = 'all';
       current = id;
       view = 'near';
@@ -1045,6 +1295,10 @@ const navigatorMap = (() => {
       render();
     },
     home() {
+      branches.clear();
+      branchIndex.clear();
+      branchPage = 0;
+      lateral = { open: false, query: '', field: 'all', page: 0 };
       current = '';
       view = 'atlas';
       clearChoice();
