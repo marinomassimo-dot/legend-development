@@ -215,14 +215,41 @@ def shows(line: str, name: str, end: str = r"(\s{2,}|\s*$)") -> bool:
     return any(re.match(re.escape(name[-size:]) + end, rest) for size in range(len(name) - len(head) - 1, NAME_TAIL - 1, -1))
 
 
-def rename_row(view, current: str, wanted: str, steps: int = 80) -> str:
-    """Move to the row named `current`, type `wanted`, save only if the selected row then shows it. Returns the line saved."""
-    for _ in range(steps):
-        if shows(selected_line(view.screen()), current):
-            break
+MORE_ROW = re.compile(r"(?:…|\.\.\.)\s*\d+\s+more\b")
+ROW_STEPS = 700          # above the number of rows: 346 on 2026-12-06, the old row 234 down (a walk of 0.8 s a key)
+
+
+def expand_list(view) -> bool:
+    """Open the collapsed 'completed' list; True when it was collapsed. The view shows 31 rows and '… N more'
+    (2026-12-06: 306 more), so a walk from the top never reached a row below them. End selects the last row; ONE Enter on
+    the 'N more' row expands everything. Enter on any other row OPENS that session, so the key is sent only when the
+    selected line is the 'more' row, never otherwise. Home then puts the pointer back on the first row."""
+    view.key("End")
+    expanded = bool(MORE_ROW.search(selected_line(view.screen())))
+    if expanded:
+        view.key("Enter")
+    view.key("Home")
+    return expanded
+
+
+def reach_row(view, current: str, steps: int = ROW_STEPS) -> None:
+    """Walk Down from the top until the selected row is `current`; stops at once when the pointer wraps to where it began."""
+    first = selected_line(view.screen())
+    for walked in range(steps):
+        line = selected_line(view.screen())
+        if shows(line, current):
+            return
+        if walked and line == first:
+            raise Refused(f"row '{current}' is not in the list: the pointer went round after {walked} keys")
         view.key("Down")
     if not shows(selected_line(view.screen()), current):
         raise Refused(f"row '{current}' not reached in {steps} keys; selected line: {selected_line(view.screen())[:100]!r}")
+
+
+def rename_row(view, current: str, wanted: str, steps: int = ROW_STEPS) -> str:
+    """Move to the row named `current`, type `wanted`, save only if the selected row then shows it. Returns the line saved."""
+    expand_list(view)
+    reach_row(view, current, steps)
     view.key("C-r")
     if RENAME_HINT not in view.screen():
         view.key("Escape")
