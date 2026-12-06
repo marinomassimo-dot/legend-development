@@ -43,7 +43,7 @@ replicated_into: the common AUTHORITY & ROUTING section of every worktree CLAUDE
 | APPLICABLE_GOVERNANCE_FINGERPRINT composition [v3.1.1] | Plan (governed change) |
 | Learning lifecycle | Mirror for epistemic curation, Plan for durable records |
 | Changes to Mirror's rubric or methods | Requires independent validation (G.2) |
-| Promotion from BOOTSTRAP_CONTROLLER to Orchestrator | Annex I protocol, which requires recorded designation |
+| Promotion from BOOTSTRAP_CONTROLLER to Orchestrator | Annex I protocol, which requires recorded promotion |
 
 > **AMENDMENT 2026-09-05 — `DEC-20260905-AGILE-HARNESS-MODE` (operator decision, H.1 rows
 > “Spending, MAJOR approval and governance” and “Overall strategy”).** The table above is

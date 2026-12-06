@@ -61,7 +61,7 @@ RECOVERY:   Plan reconstructs from durable state and marks RECONSTRUCTED
             Reconstructed closure events also carry CLOSES_EVENT_ID
 ```
 
-Mirror primarily uses the ledger to analyze the laboratory and derive the autonomy ledger and review yield. The 50 chats remain available for human inspection.
+Mirror primarily analyzes the laboratory through the ledger, without having to consult 50 chats. Derive the autonomy ledger and review yield from it. Chats remain available for human inspection.
 
 ### J.2 · Actor and laboratory state machines
 
