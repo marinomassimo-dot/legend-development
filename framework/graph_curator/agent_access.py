@@ -112,6 +112,18 @@ class Atlas:
                         + quote_query(path),
                     }
                 )
+                if group == "ADV":
+                    family = re.match(
+                        r"MDT_(\d+[a-z]?)_", path.rsplit("/", 1)[-1], re.I
+                    )
+                    if family:
+                        identifier = "MDT-" + family[1].upper()
+                        rows[-1]["dossier_group"] = {
+                            "identifier": identifier,
+                            "catalogue": PUBLIC
+                            + "catalogo.html?scope=ADV&q="
+                            + quote_query(identifier),
+                        }
         return {
             "revision": pointer["revision"],
             "query": term,

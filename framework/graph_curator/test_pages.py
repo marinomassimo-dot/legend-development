@@ -163,7 +163,7 @@ class PublicAtlasTest(unittest.TestCase):
                     "state": {"revision": "v", "scopes": {"ADV": 1, "integrato": 1}},
                     "identities": {str(bucket): ids},
                     "sources": [
-                        [1, "ADV", "query-Tiratricol", "testo", 0, ""],
+                        [1, "ADV", "MDT_38_Tiratricol.md", "testo", 0, ""],
                         [2, "integrato", "entry", "testo", 0, ""],
                     ],
                 },
@@ -181,6 +181,12 @@ class PublicAtlasTest(unittest.TestCase):
             )
             self.assertEqual(
                 client.sources("Tiratricol", "ADV")["results"][0]["match"], "percorso"
+            )
+            self.assertEqual(
+                client.sources("Tiratricol", "ADV")["results"][0]["dossier_group"][
+                    "identifier"
+                ],
+                "MDT-38",
             )
             (root / "nav" / ids).write_text("unrelated")
             with self.assertRaises(ValueError):
