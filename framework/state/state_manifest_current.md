@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261129_001
-last_batch_commit_date: 2026-11-29
+last_batch_commit_id: BATCH_20261206_001
+last_batch_commit_date: 2026-12-06
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
 target_wm_version: WM_v7.29
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, IT successor 45; portfolio row RP-052: residual lde-rat Iba1-at-PND-5 wording in CLAIM 005 and 014, after a blind reader on the composed text). MINOR, no version bump.
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, IT successor 47; ADV-566: one append-only dated line in discovery ledger DL-REPO-001, held since ADV-346). MINOR, WM_v7.29 preserved, no bump; scope in state_history section 4.
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -126,8 +126,8 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261128_BATCH_20261128_010
-last_lint_date: 2026-11-28
+last_lint_id: LINT_20261206_BATCH_20261206_001
+last_lint_date: 2026-12-06
 last_lint_result: WARN
 ```
 
