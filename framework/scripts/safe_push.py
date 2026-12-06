@@ -587,7 +587,7 @@ def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> s
     verdict = [l for l in gate.stdout.splitlines() if l.startswith("VERDICT")]
     print(verdict[0] if verdict else "(gate printed no VERDICT line)", flush=True)
     for line in gate.stderr.splitlines():      # how the side scans ran (serial, fallback) and why a gate failed closed reach the landing log
-        if line.startswith(("GATE_SIDE_SCANS:", "GATE_ERROR:")):
+        if line.startswith(("GATE_SIDE_SCANS:", "GATE_PRIVACY_SHARES:", "GATE_ERROR:")):
             print(line, flush=True)
     if gate.returncode != 0:
         return (f"publication gate exit {gate.returncode} -- not PASS. Nothing was pushed.\n"
