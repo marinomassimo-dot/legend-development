@@ -79,3 +79,7 @@ The privacy scan now skips a search for a file that cannot match it: each guard 
 The base suite grew by the eleven `SideScanTests` (76 to 87). They run the gate in subprocesses, so they add no
 fixture to the differential comparison of this note: the privacy function, its cache and its comparison are unchanged.
 The command-line half of the proof (the whole base suite with the cache switched on) now runs those tests too.
+
+## Update 2026-12-06 (HE): the uncached privacy scan is split over processes; the cache is still off and unchanged
+
+The base suite of the gate grew from 87 to 89 tests (two for the split), so the count in `test_public_release_gate_cache.py` moved with it; the two add no cache fixture. A full gate run without the cache now scans the privacy file list in up to three processes (`scan_privacy_split`), failing closed like the side scans; the scan's body, its search guards and the cache path are unchanged, and `LEGEND_GATE_SERIAL=1` restores one process. The approval asked above is still open: nothing here enables `LEGEND_GATE_CACHE`.
