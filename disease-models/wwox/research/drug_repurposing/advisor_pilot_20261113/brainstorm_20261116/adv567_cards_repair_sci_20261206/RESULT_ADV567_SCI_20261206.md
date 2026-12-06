@@ -39,6 +39,8 @@ Comparator and units are stated in the lines; each number below was read in the 
 
 Length: each line is about 280 to 310 words, of which the shared two-paper summary is about 150. If ADV wants it shorter, the summary can move to one dossier note and each card can point to it; I kept it inline so that each card stands alone.
 
+**Landing line (added after the push).** Landed on `development/main` as merge `df5b34e3d` (gate PASS; my commits `da6aac04b`, `a5d3ab3b0`). Main moved by another window's commit during the landing queue, so the live section on `df5b34e3d` is **`7d136d273dc7f18c60c8ff48f774f9007e862810b3cce9de976bf0e076780e4f`** (486,197 bytes, 242 cards), built with the same `package --pages-out` command; it differs from my branch-only hash `d1ebf401...` by other cards' changes (acadesine, acetoacetate, amantadine, baclofen, carbamazepine and others, not mine). Compare the live page with `7d136d27...` if the deploy is exactly `df5b34e3d`; otherwise rebuild. The full `test_repurposing_view.py` suite ran 241 tests with 27 failures and errors; the same 27 fail on the untouched base `5bee43847` (re-run by class on a clean detached worktree: Italian-section, matching-direction, curated, browser and brief tests), so none comes from this repair. Not fixed here.
+
 ## 3. Not done, and why
 
 * ADV-564 section 6 items 2 to 4 (dossier addendum of 2026-10-19, ADV-085 first-pass line, ADV-561 row M5) concern registers and other assignments' files, not cards; not edited here.
@@ -56,7 +58,7 @@ Strings "unstated class", "31550457", "30 to 10 UMI" and "30→10" across `advis
 
 ## 6. Cost and path
 
-(a) First useful finding: the public-section comparison showed that only two cards render the changed sentences; the premise itself lives in dossiers, so the dated lines belong there. (b) Route: held files, PubMed tools, NCBI PMC XML and PMC article page (both HTTP 200); no refusal. (c) Lateral link: the same "state the rule beside the count" repair applies to `minocycline/matrix_nuclei.tsv`, and a rule column in the shared nuclear-class writer would settle all three tables at once. (d) Comparable earlier work: ADV-549 to ADV-559 repair series (method). Own cost: see the cross-session message to ADV (session_model_census.py --json, own project folder).
+(a) First useful finding: the public-section comparison showed that only two cards render the changed sentences; the premise itself lives in dossiers, so the dated lines belong there. (b) Route: held files, PubMed tools, NCBI PMC XML and PMC article page (both HTTP 200); no refusal. (c) Lateral link: the same "state the rule beside the count" repair applies to `minocycline/matrix_nuclei.tsv`, and a rule column in the shared nuclear-class writer would settle all three tables at once. (d) Comparable earlier work: ADV-549 to ADV-559 repair series (method). Own cost (`session_model_census.py --json --dir` own project folder, measured before the final landing steps): 127 turns, model claude-sonnet-5-5 throughout, effort high, no delegate; birth context 32,805, peak context 213,543, output 57,232 tokens, cache read 18,995,878, cache creation 202,837.
 
 ## 7. Validation rule
 
