@@ -22,7 +22,7 @@
    "chembl_ids": "CHEMBL3989409;CHEMBL3989801",
    "decisive_uncertainty": "Whether the same step clears the Q230P-class protein in neural cells, and whether spared protein is functional (the degron and the GSK3B docking site may be one conformational event, giving a stable but inert protein). HSC70 also folds proteins, so blocking it may harm instead of help; the mirrored harm arm is carried as a second conditional arm. IT22: the weakest link is the substrate itself: no WWOX missense protein is shown above the assay floor, so gate 0 is a KO-controlled blot for the protein (the G372R line first).",
    "direction_state": "resolved",
-   "evidence_available": "WWOX-system: the Q230P class shows no protein band with a normal transcript; a different missense (P252A) over-expressed in non-neural cells is cleared faster and restored by lysosomal inhibitors but not by a proteasome inhibitor. Compound side: a curated inhibitor action on HSPA8 exists; the one reference reports impaired HSC70 refolding and lower lysosomal degradation in lupus-mouse B cells (abstract-level reading). Nothing shows that the route and the allele are the same. IT22 P6: the peptide's measured binding is micromolar (7.32 uM by surface plasmon resonance), refolding is inhibited at 40 uM, and its own paper reads its action as flux slowing like a lysosomal-acidification inhibitor; the one measured rescue of a WWOX missense is over-expressed P252A in non-neural cells.",
+   "evidence_available": "WWOX-system: the Q230P class shows no protein band with a normal transcript; a different missense (P252A) over-expressed in non-neural cells is cleared faster and restored by lysosomal inhibitors but not by a proteasome inhibitor. Compound side: a curated inhibitor action on HSPA8 exists; the one reference reports impaired HSC70 refolding and lower lysosomal degradation in lupus-mouse B cells (abstract-level reading). Nothing shows that the route and the allele are the same. IT22 P6: the peptide's measured binding is micromolar (by surface plasmon resonance), refolding is inhibited in vitro, and its own paper reads its action as flux slowing like a lysosomal-acidification inhibitor; the one measured rescue of a WWOX missense is over-expressed P252A in non-neural cells.",
    "evidence_depth": "Conditional hypothesis: the drug-side action is curated and its one reference was read at abstract level; no measurement in a WWOX-deficient neural cell connects the lysosomal step to the allele (no ranked unit, so no evaluation depth applies: this is not a depth of zero)",
    "feasibility": "Development feasibility: low as a drug (a peptide whose one distribution study shows lungs and spleen, with no CNS exposure) and high as a cell-level probe. It depends on the allele and cannot serve a variant that makes no protein.",
    "intervention": "HSC70 (HSPA8) inhibitor peptide forigerimod, with lysosomal and genetic controls",
@@ -58,7 +58,7 @@
    "chembl_ids": "",
    "decisive_uncertainty": "Whether catalytic inhibition reproduces knockdown at SLC2A1 in a human neural cell: knockdown is not catalytic inhibition when the enzyme acts mostly as a scaffold. The premise is refuted if a catalytic-dead rescue restores SLC2A1 like wild type, if compound X leaves SLC2A1 unchanged while knockdown moves it and its cellular engagement of HDAC5 has been shown (without that, a null cannot separate scaffold function from non-engagement); a class-I-only inhibitor that reproduces the knockdown is ambiguous, because HDAC5 repression runs through HDAC3, and does not refute it alone; if inhibition raises SLC2A1 the lever inverts. Whether a change in SLC2A1 is favourable, compensatory or harmful in WWOX-deficient neural cells is itself unresolved, and a change in SLC2A1 is not a benefit. Potency of the broader HDAC compounds on HDAC5 cannot be compared until the methods of the three potency papers are readable (WO-29, data access blocked).",
    "direction_state": "unresolved",
-   "evidence_available": "Edge: HDAC5 to SLC2A1 traces to one origin, human primary muscle cells, where HDAC5 knockdown reduced GLUT1 expression (PMID 22991226, abstract level); the one drug tested there was pan-HDAC and was reported for GLUT4 only. Class IIa enzymes have very low intrinsic activity on standard substrates and repress largely as scaffolds; in neurons the separating experiments exist for HDAC4, not HDAC5; cardiomyocyte data show catalytic activity mattering for HDAC5 with the opposite sign (inhibition raises the output). Compound side: Compound X identity confirmed by full InChIKey (CHEMBL3110004); ChEMBL values from one paper, HDAC4 130, HDAC5 80, HDAC7 40, HDAC9 20 nM, in a recombinant catalytic-domain assay, cross-paper values vary and whether each was measured or quoted was not checked; whether compound X engages HDAC5 in cells at the cited exposures is not determined. Attribution gap of the pan-class comparator in this thread: vorinostat is held on main_target_weak_attribution (HDAC5 Ki 3600 against HDAC1 1.3 nM, fold 2769.2), so an effect of that compound would read as class I. Counter-premise carried in the generator: class I and pan-HDAC inhibition are signed adverse for oligodendrocyte maturation; for class IIa the CNS sign is unknown, the only myelin datum is a peripheral Schwann-cell double mutant of Hdac4 and Hdac5 (PMID 29472387, partial full text), and WWOX neuron-deleted mice are hypomyelinated. WWOX-system: HDAC5 mRNA nominally lower and SLC2A1 nominally higher in the P47T mouse, an mRNA association only; the human organoid shows SLC2A1 higher on transcript. IT32 reading of neural precedents: a catalytic-domain mutant of HDAC5 (two cysteines) lost deacetylase activity in vitro and abolished the effect of nuclear HDAC5 on one transcript and on a behaviour in rat nucleus accumbens (PMID 39923817, full text; no SLC2A1 or glucose readout, and loss of binding to another factor is not excluded), so the earlier statement that no neural catalytic arm exists is out of date; a catalytic-site mutant of the paralog HDAC4 rescued survival like the wild type in mouse cortical neurons (PMID 23141539); an inhibitor matched knockdown on neurite growth in neural cells but was inert where knockdown of HDAC7 acted (PMID 31572723; PMID 41962726, abstract only). Catalytic dependence is therefore specific to paralog, cell type and output. IT32 action-level reading (NB-3b): the premise source tested knockdown only, that is protein amount, and its pan-inhibitor arm names no GLUT1 result (abstract level); results for the paralog HDAC4 on GLUT1 go in both directions in non-neural cells; the direction of SLC2A1 in WWOX-deficient systems differs between the organoid, mouse brain and shWWOX neural cells, and no source reads SLC2A1 after HDAC5 manipulation in a neural cell. [IT36] the abstract reports GLUT4 promoter activity and no GLUT1 promoter result; sign is paralogue- and tissue-dependent; HDAC4 results are never carried to HDAC5. [IT36] HDAC5 and HIF-1alpha: knockdown or inhibition lowers hypoxic HIF-1alpha and GLUT1/CA9 mRNA in human cancer cell lines through a cytosolic, catalytic route (PMID 26061431, full text); association with the inhibitory domain raises transactivation without stabilisation (PMID 19071119, abstract); HDAC5 silencing lowers HIF1A in an epilepsy-model neuron (PMID 34021541); opposite-sign reports exist (abstracts). Scaffold and catalytic readings are both reported and the sign is context-dependent; HIF-1alpha is a candidate mediator of undetermined sign in neural cells; no therapeutic link in WWOX is shown. [IT39] Corrections carried from the repeat: the ketogenic paper, the MC1568 and Bdnf statement, the pooled SPR range, lithium specificity and the source type of ICP0 were each misstated in an external report; human primary muscle cells with HDAC5 knockdown show lower GLUT1 expression (opposite in sign to that report's table); a route through HDAC4, MEF2A and GLUT1 exists. [IT 2026-11-25, ADV-244: the human organoid transcript set is four knockout organoids of one CRISPR clone (1B) against two parental organoids, apparently from one batch (authors' Methods: organoids from the same batch unless stated otherwise), so 'higher in the organoid' is not shown to be independent of the clone; the other clone was not sequenced.] [IT 2026-11-25, ADV-247: the P47T region libraries come from the same mice (five per group; cerebellum four against three), so agreement across regions is one set of animals seen several times, not replication.] [IT 2026-11-25, ADV-239: in the P47T mouse the higher SLC2A1 transcript is a forebrain reading (log2 +0.19 to +0.27, 5 against 5); cerebellum goes the other way (-0.17, 3 P47T against 4 wild type); the genotypes overlap in all four regions, and in cortex removing one wild-type animal (F5) leaves less than half of the rise.]",
+   "evidence_available": "Edge: HDAC5 to SLC2A1 traces to one origin, human primary muscle cells, where HDAC5 knockdown reduced GLUT1 expression (PMID 22991226, abstract level); the one drug tested there was pan-HDAC and was reported for GLUT4 only. Class IIa enzymes have very low intrinsic activity on standard substrates and repress largely as scaffolds; in neurons the separating experiments exist for HDAC4, not HDAC5; cardiomyocyte data show catalytic activity mattering for HDAC5 with the opposite sign (inhibition raises the output). Compound side: Compound X identity confirmed by full InChIKey (CHEMBL3110004); ChEMBL values from one paper, HDAC4, HDAC5, HDAC7 and HDAC9 values in the nanomolar range, in a recombinant catalytic-domain assay, cross-paper values vary and whether each was measured or quoted was not checked; whether compound X engages HDAC5 in cells at the cited exposures is not determined. Attribution gap of the pan-class comparator in this thread: vorinostat is held on main_target_weak_attribution (HDAC5 Ki against HDAC1 Ki, fold 2769.2), so an effect of that compound would read as class I. Counter-premise carried in the generator: class I and pan-HDAC inhibition are signed adverse for oligodendrocyte maturation; for class IIa the CNS sign is unknown, the only myelin datum is a peripheral Schwann-cell double mutant of Hdac4 and Hdac5 (PMID 29472387, partial full text), and WWOX neuron-deleted mice are hypomyelinated. WWOX-system: HDAC5 mRNA nominally lower and SLC2A1 nominally higher in the P47T mouse, an mRNA association only; the human organoid shows SLC2A1 higher on transcript. IT32 reading of neural precedents: a catalytic-domain mutant of HDAC5 (two cysteines) lost deacetylase activity in vitro and abolished the effect of nuclear HDAC5 on one transcript and on a behaviour in rat nucleus accumbens (PMID 39923817, full text; no SLC2A1 or glucose readout, and loss of binding to another factor is not excluded), so the earlier statement that no neural catalytic arm exists is out of date; a catalytic-site mutant of the paralog HDAC4 rescued survival like the wild type in mouse cortical neurons (PMID 23141539); an inhibitor matched knockdown on neurite growth in neural cells but was inert where knockdown of HDAC7 acted (PMID 31572723; PMID 41962726, abstract only). Catalytic dependence is therefore specific to paralog, cell type and output. IT32 action-level reading (NB-3b): the premise source tested knockdown only, that is protein amount, and its pan-inhibitor arm names no GLUT1 result (abstract level); results for the paralog HDAC4 on GLUT1 go in both directions in non-neural cells; the direction of SLC2A1 in WWOX-deficient systems differs between the organoid, mouse brain and shWWOX neural cells, and no source reads SLC2A1 after HDAC5 manipulation in a neural cell. [IT36] the abstract reports GLUT4 promoter activity and no GLUT1 promoter result; sign is paralogue- and tissue-dependent; HDAC4 results are never carried to HDAC5. [IT36] HDAC5 and HIF-1alpha: knockdown or inhibition lowers hypoxic HIF-1alpha and GLUT1/CA9 mRNA in human cancer cell lines through a cytosolic, catalytic route (PMID 26061431, full text); association with the inhibitory domain raises transactivation without stabilisation (PMID 19071119, abstract); HDAC5 silencing lowers HIF1A in an epilepsy-model neuron (PMID 34021541); opposite-sign reports exist (abstracts). Scaffold and catalytic readings are both reported and the sign is context-dependent; HIF-1alpha is a candidate mediator of undetermined sign in neural cells; no therapeutic link in WWOX is shown. [IT39] Corrections carried from the repeat: the ketogenic paper, the MC1568 and Bdnf statement, the pooled SPR range, lithium specificity and the source type of ICP0 were each misstated in an external report; human primary muscle cells with HDAC5 knockdown show lower GLUT1 expression (opposite in sign to that report's table); a route through HDAC4, MEF2A and GLUT1 exists. [IT 2026-11-25, ADV-244: the human organoid transcript set is four knockout organoids of one CRISPR clone (1B) against two parental organoids, apparently from one batch (authors' Methods: organoids from the same batch unless stated otherwise), so 'higher in the organoid' is not shown to be independent of the clone; the other clone was not sequenced.] [IT 2026-11-25, ADV-247: the P47T region libraries come from the same mice (five per group; cerebellum four against three), so agreement across regions is one set of animals seen several times, not replication.] [IT 2026-11-25, ADV-239: in the P47T mouse the higher SLC2A1 transcript is a forebrain reading (log2 +0.19 to +0.27, 5 against 5); cerebellum goes the other way (-0.17, 3 P47T against 4 wild type); the genotypes overlap in all four regions, and in cortex removing one wild-type animal (F5) leaves less than half of the rise.]",
    "evidence_depth": "Conditional hypothesis: the edge has one muscle origin read at abstract level and the compound side is compiled data; a catalytic-domain mutant of HDAC5 exists in rat neurons for other outputs (PMID 39923817) but none reads SLC2A1 in a human neural cell (no ranked unit, so no evaluation depth applies: this is not a depth of zero)",
    "feasibility": "Wet-lab measurement; no neural line with the constructs is held in the module. As a drug question, no statement of CNS exposure of the compounds is carried here. A compound result on this row would be read as a premise result, never as evidence that any compound works.",
    "intervention": "Class IIa-selective tool compound X against HDAC5 knockdown, with catalytic-dead and localisation-mutant HDAC5 rescue, a class-I-only inhibitor and an HDAC6 inhibitor as controls, in human neural cells",
@@ -74,14 +74,14 @@
   },
   {
    "chembl_ids": "",
-   "decisive_uncertainty": "Branch A, compensatory Ih: blocking it worsens or leaves bursts; weakened if bursts fall. Branch B, pro-excitatory Ih through the depolarised resting potential: blocking it lowers bursts at matched membrane potential; weakened if bursts do not fall. Branch C, bystander: no effect on bursts although sag falls; weakened by any burst change. The sag itself must first be shown to be Ih (sensitive to the blocker), and a blocker that shifts the resting potential acts on the premises of A and B at once. Branch D, added from an unguided expansion (IT35): the higher input resistance of the knockout and the heterozygote is the opposite of what a larger Ih alone would give (in a rat cortical dysplasia model reduced Ih came with a higher input resistance, reversed by an Ih blocker, PMID 21795624; there the resting potential is hyperpolarised, so it is not a mirror image), so a second or alternative change, such as loss of a resting potassium conductance (Kir, K2P or Kv7 channels), is a rival explanation; weakened if blocker-sensitive potassium currents do not differ. [IT40] A3 Whether the excess sag and rebound persist at matched potential and matched deflection, whether capacitance differs, and whether the recordings were under synaptic blockade; only then whether a blocker-sensitive current differs. A blocker response shows that the current contributes, not that it is defective in Wwox cells. [SCI43] Measured shares in wild-type neurons of other preparations: a Ba2+-sensitive resting conductance about 23 percent (adult mouse L2/3 auditory cortex, one preprint, verifier could not open it), a KCNQ2-dependent share about 20 percent when the cell rests near −67 mV (P15–P20), Ih about 6 percent (same preprint), Kv7 expected small at the Wwox rest (activation near −70 mV; XE-991 weak at hyperpolarised potentials). The Wwox pair implies a net loss of about 28 percent of the resting conductance (2.7 nS). A blocker effect shows contribution, not alteration. [IT44] Which family carries a lost resting conductance decides whether any opener is relevant: the TREK and TRAAK channels are blocked only at millimolar Ba2+ (a source reports no effect at 0.8 mM), so a current lost at 200 micromolar Ba2+ or less points to Kir-type channels (or TWIK-1), whereas the openers found in the catalogue act on the Ba2+-weak K2P subfamily; the only Kir2 opener reached is Kir2.1-only with no neuronal data; TASK-1, TASK-3 and THIK-1 were not reached. [IT45 from SCI45] A pH-closed TREK-1 pool is weakly Ba2+-sensitive (IC50 0.56 mM), so it would not appear in the 60 uM Ba2+ difference current; the TASK-3 element is refuted as quantitatively sufficient (pH50 6.3-6.5); 'lactate lowers tissue pH' is demoted. No K2P tool has been tested at two pH. A pH effect only in perforated patch points to the KATP route (PH4). Source: ph_k2p_sci45_20261111/consumer_delta.md rows 1,5,6,11. [IT45 from SCI45-N1] The K2P route (partial at best) and the NMDAR proton route have opposite signs on excitability; the net sign across K2P, NMDAR and ASIC is not defined (different axes). ASIC1a does not open for 7.4 to 7.2. [IT47 SCI47] Unit-of-analysis note for the Wwox slice paper: the change in inhibitory-current frequency is shown only by a distribution test on pooled events (no per-cell or per-animal test); the pipette of the excitatory-current recordings holds about 12 mM chloride (E_Cl about -63 mV), so their isolation at -70 mV is not chloride-free; burst frequency differs between the Results (median interval 26.2 s) and the supplementary table (0.84 per minute); animal counts do not sum (4+4 against 7). Source: inhibitory_defect_sci47_20261112/output/source_table.tsv.",
+   "decisive_uncertainty": "Branch A, compensatory Ih: blocking it worsens or leaves bursts; weakened if bursts fall. Branch B, pro-excitatory Ih through the depolarised resting potential: blocking it lowers bursts at matched membrane potential; weakened if bursts do not fall. Branch C, bystander: no effect on bursts although sag falls; weakened by any burst change. The sag itself must first be shown to be Ih (sensitive to the blocker), and a blocker that shifts the resting potential acts on the premises of A and B at once. Branch D, added from an unguided expansion (IT35): the higher input resistance of the knockout and the heterozygote is the opposite of what a larger Ih alone would give (in a rat cortical dysplasia model reduced Ih came with a higher input resistance, reversed by an Ih blocker, PMID 21795624; there the resting potential is hyperpolarised, so it is not a mirror image), so a second or alternative change, such as loss of a resting potassium conductance (Kir, K2P or Kv7 channels), is a rival explanation; weakened if blocker-sensitive potassium currents do not differ. [IT40] A3 Whether the excess sag and rebound persist at matched potential and matched deflection, whether capacitance differs, and whether the recordings were under synaptic blockade; only then whether a blocker-sensitive current differs. A blocker response shows that the current contributes, not that it is defective in Wwox cells. [SCI43] Measured shares in wild-type neurons of other preparations: a Ba2+-sensitive resting conductance about 23 percent (adult mouse L2/3 auditory cortex, one preprint, verifier could not open it), a KCNQ2-dependent share about 20 percent when the cell rests near −67 mV (P15–P20), Ih about 6 percent (same preprint), Kv7 expected small at the Wwox rest (activation near −70 mV; XE-991 weak at hyperpolarised potentials). The Wwox pair implies a net loss of about 28 percent of the resting conductance (2.7 nS). A blocker effect shows contribution, not alteration. [IT44] Which family carries a lost resting conductance decides whether any opener is relevant: the TREK and TRAAK channels are blocked only at millimolar Ba2+ (a source reports no effect at a sub-millimolar concentration), so a current lost at a sub-millimolar Ba2+ concentration points to Kir-type channels (or TWIK-1), whereas the openers found in the catalogue act on the Ba2+-weak K2P subfamily; the only Kir2 opener reached is Kir2.1-only with no neuronal data; TASK-1, TASK-3 and THIK-1 were not reached. [IT45 from SCI45] A pH-closed TREK-1 pool is weakly Ba2+-sensitive (IC50 far above the working concentration), so it would not appear in the working-concentration Ba2+ difference current; the TASK-3 element is refuted as quantitatively sufficient (pH50 6.3-6.5); 'lactate lowers tissue pH' is demoted. No K2P tool has been tested at two pH. A pH effect only in perforated patch points to the KATP route (PH4). Source: ph_k2p_sci45_20261111/consumer_delta.md rows 1,5,6,11. [IT45 from SCI45-N1] The K2P route (partial at best) and the NMDAR proton route have opposite signs on excitability; the net sign across K2P, NMDAR and ASIC is not defined (different axes). ASIC1a does not open for 7.4 to 7.2. [IT47 SCI47] Unit-of-analysis note for the Wwox slice paper: the change in inhibitory-current frequency is shown only by a distribution test on pooled events (no per-cell or per-animal test); the pipette of the excitatory-current recordings holds chloride at a stated level (E_Cl about -63 mV), so their isolation at -70 mV is not chloride-free; burst frequency differs between the Results (median interval 26.2 s) and the supplementary table (0.84 per minute); animal counts do not sum (4+4 against 7). Source: inhibitory_defect_sci47_20261112/output/source_table.tsv.",
    "direction_state": "unresolved",
-   "evidence_available": "WWOX-system, one preparation read in full and re-extracted (PMID 34634460, Table 1 and Figure 6): resting potential -79.25, -75.51, -73.62 mV and sag at a fixed -200 pA step 1.18, 2.04, 2.57 mV grade with gene dose, input resistance saturates at one allele, rebound is marked larger only in the knockout (the printed p cannot be reproduced from the Table 1 means and dispersion under stated assumptions), and bursts occur in 36 of 42 knockout, 4 of 23 heterozygote and 0 of 11 wild-type slices; the authors name control of the resting membrane potential as a factor underlying the hyperexcitability (the frequency-current slope does not differ once the curves are shifted to one step below rheobase; supplement not read) and cite discordant Ih-blocker precedents, including worsening of 4-AP events. Compound side: Ih-acting tools exist in the catalogue (a clinically used HCN blocker and several research blockers, identities resolved), found by the need search without naming any; their cellular potency in a cortical pyramidal neuron and their selectivity among HCN isoforms were not assessed here. No Ih-blocker experiment in a Wwox-deficient preparation is recorded in the entries read. [IT39] Ivabradine blocks sag and hyperpolarises cortical L5 and L6 neurons in normal rat slices, and injection into somatosensory cortex cut absence-seizure time by 96 percent against 40 percent in thalamic VB (abstract); the GAERS authors read Ih as not an adaptive response to spike-wave discharges (input resistance fell, resting potential and sag unchanged), which sits beside the discordant precedents. [IT40] A7 Tool notes: the research Ih blocker used in thalamic neurons (20 umol/L: about 17 mV hyperpolarisation, sag 0.4-2.1 mV left) is reported to block sodium and T-type current (abstract level for those papers); the Kv7 openers (a withdrawn antiseizure drug and a research compound) were read at abstract level only; K2P and Kir tool papers exist but none is shown to work in layer II/III pyramidal neurons.",
+   "evidence_available": "WWOX-system, one preparation read in full and re-extracted (PMID 34634460, Table 1 and Figure 6): resting potential -79.25, -75.51, -73.62 mV and sag at a fixed -200 pA step 1.18, 2.04, 2.57 mV grade with gene dose, input resistance saturates at one allele, rebound is marked larger only in the knockout (the printed p cannot be reproduced from the Table 1 means and dispersion under stated assumptions), and bursts occur in 36 of 42 knockout, 4 of 23 heterozygote and 0 of 11 wild-type slices; the authors name control of the resting membrane potential as a factor underlying the hyperexcitability (the frequency-current slope does not differ once the curves are shifted to one step below rheobase; supplement not read) and cite discordant Ih-blocker precedents, including worsening of 4-AP events. Compound side: Ih-acting tools exist in the catalogue (a clinically used HCN blocker and several research blockers, identities resolved), found by the need search without naming any; their cellular potency in a cortical pyramidal neuron and their selectivity among HCN isoforms were not assessed here. No Ih-blocker experiment in a Wwox-deficient preparation is recorded in the entries read. [IT39] Ivabradine blocks sag and hyperpolarises cortical L5 and L6 neurons in normal rat slices, and injection into somatosensory cortex cut absence-seizure time by 96 percent against 40 percent in thalamic VB (abstract); the GAERS authors read Ih as not an adaptive response to spike-wave discharges (input resistance fell, resting potential and sag unchanged), which sits beside the discordant precedents. [IT40] A7 Tool notes: the research Ih blocker used in thalamic neurons (at its working concentration: about 17 mV hyperpolarisation, sag 0.4-2.1 mV left) is reported to block sodium and T-type current (abstract level for those papers); the Kv7 openers (a withdrawn antiseizure drug and a research compound) were read at abstract level only; K2P and Kir tool papers exist but none is shown to work in layer II/III pyramidal neurons.",
    "evidence_depth": "Conditional hypothesis: the observations are verified, the sign of the intervention is open in all three branches, and no Ih-blocker experiment exists in the system. (no ranked unit, so no evaluation depth applies: this is not a depth of zero)",
    "feasibility": "Ex vivo slice electrophysiology in an existing Wwox neuron-deleted line; tool compounds only; no brain-exposure statement is carried here and none is implied for any clinically used member. [IT41] Decision: whether any HCN-directed tool arm is run. Possible in silico: an ortholog and isoform census of the tools. New measure: sag and rebound at matched potential and deflection, with capacitance and access resistance by genotype. Reopen if: the excess sag persists at matched conditions. Priority: after the matched recording and after INV-05's minimum experiment; no HCN compound is nominated before it. [IT45] Possible in silico: done: the Kv7 lever joined to the cell class (neuron-enriched RNA for the Kv7 genes against astrocytic Kir4.1) fixes the order of difference currents. New measure: the Ba2+-, Kv7-blocker- and Ih-blocker-sensitive difference currents in the same slices, and a Kv7 opener arm only against an equal current-injection hyperpolarisation. Reopen if: Kv7 expression at P13-17 layer II/III, or the Kv7 current at rest, is measured. [IT46 cell context] The IT45 join compared neurons with astrocytes only. Against every class of the held tables the Kv7 genes are not cleanly neuronal: KCNQ2 is highest in P7 mouse neurons (30.68 FPKM) but OPC (P17) reaches 10.68 (under the 3-fold convention, so 'shared'); KCNQ3 is 4.27 in neurons against 4.57 in newly formed oligodendrocytes (P17) (shared); the one human neuron sample reads KCNQ2 at 0.10 against 4.30 in astro_fetal_ctx; KCNQ4 and KCNQ5 were not queried (unknown). A Kv7-blocker-sensitive difference current therefore needs a cell-specific control too, as a Ba2+-sensitive one does; RNA class means, P7, not current. Machine reading (cell_context.py): KCNQ2 (mouse shared, human enriched elsewhere); KCNQ3 (mouse shared, human shared); not in any table (unknown): KCNQ4, KCNQ5. An effect or difference current attributed to KCNQ2, KCNQ3 cannot be assigned to neurons from these tables (shared, elsewhere, not detected, or the tables disagree): it needs a cell-specific control. [IT47 update] KCNQ4 and KCNQ5 are now queried (RNA class means, same inputs): KCNQ5 is neuron-enriched in both tables (mouse 9.40 against 0.98 in the oligodendrocyte lineage; human sample 15.00), KCNQ4 is shared in mouse and not detected in the human sample. Of the four Kv7 genes only KCNQ5 is neuron-enriched in every table that carries it; the statement that a Kv7-blocker-sensitive current needs a cell-specific control stands for KCNQ2 and KCNQ3. RNA is not current. Source: generation_it47_20261112/b1_cellclass/scored_it47.md. [IT47 update 2] The held human KCNQ2 value (0.1 in one neuron sample, 0.2-1.5 in whole cortex) is low across that table and its cause is unknown: it is not a species difference. A second human nuclei table (source dataset not verified) gives neuronal KCNQ2 with OPC at 0.73 of the neuronal maximum, so an OPC contribution to a bath-applied opener is a plausible alternative to control, not shown. RNA is not current. [SCI49 update 3] Verified by an independent reader: the second human table is the HPA single-nuclei brain table, which the HPA documentation attributes to Siletti et al. 2023 (about 2.6 million nuclei, 11 regions, 48 cell types; the paper itself was not reached). OPC KCNQ2 RNA is 0.73 of forebrain projection neurons (0.68 of the highest neuronal cluster; 8th of 48 clusters; mouse P17 OPC 0.35 of P7 neurons). The held human 0.1 is a reporting floor, not a measured level. A Kv7-blocker-sensitive current in OPC is reported in one study in cultured rat cells; nothing is known in slice or at P13-P17. An OPC control is required only to state that a bath-applied opener acts through neurons (identified NG2-cell recordings in the same slices; a cell-restricted Kcnq2 manipulation if a current exists), not to report the bath effect, its Kv7 dependence or a genotype-by-drug component. RNA is not protein or current. [IT50 cell class] In the held RNA class tables no Kir2-family subunit gene is neuron-enriched: KCNJ2 is enriched in other classes in both tables (mouse neurons P7 0.74 FPKM against an endothelial class 41.80; the one human neuron sample 1.40 against an oligodendrocyte-class sample 6.64, n=1); KCNJ4 and KCNJ12 are shared in the mouse table and not detected in the human one; KCNJ14 is in no held table (unknown, not low). The astrocytic Kir gene KCNJ10 is enriched in astrocytes in both tables (mouse 184.76 against 8.12 in neurons; human 126.02 against 9.00). So a Ba2+- or Kir2-directed effect cannot be assigned to neurons from these tables: the glial (Kir4.1) arm is required for the statement that a Ba2+ share is neuronal, and a native-cell positive control for a Kir2 probe is not identifiable from them (a heterologous control is the default). RNA class means of different ages; not protein, current or subunit composition.",
    "intervention": "Ih (HCN) channel blockers of at least two chemotypes as a tool arm in Wwox-deficient cortical slices, read with sag, resting potential and burst incidence in the same slices",
    "inv_id": "INV-18",
-   "next_test": "In knockout, heterozygote and wild-type slices: sag, resting potential, input resistance, rebound and burst incidence before and after two Ih blockers of different chemotypes (the second so that an off-target action is not read as Ih), with a current-clamp step that matches the resting potential and the peak potential, with a smaller cell or immature membrane listed as its own candidate beside branch D, and a voltage-clamp read of the blocker-sensitive current in a subset of cells; animals, not cells, are the replicates. Branch D adds the potassium-current arm: the potassium currents sensitive to a Kv7 blocker and to a Kir-channel blocker in voltage clamp, and input resistance read with synaptic transmission blocked. [IT36] A first-generation Ih blocker at 50 uM is about 40 times its sodium-current IC50 in DRG neurons (age not stated); read a second chemotype and the blocker-sensitive current in voltage clamp; nickel/Z944 and Kv7 arms separate. [IT40] A4 Report access resistance, bridge balance and capacitance by genotype; add a Ba2+- or Kv7-blocker-sensitive difference current with its zero-crossing against E_K (about -97 to -98 mV from the declared solutions; the recorded potentials need a junction correction of about -13 mV that 34634460 did not measure, which puts the estimated sag peaks about 16-21 mV below E_K, so the prediction applies to the voltage-clamp difference current, not to the sag peak). [SCI43] Order of arms: (0) capacitance measured directly by genotype and the cell-selection rule stated (pyramidal identity was confirmed from Rin and tau); (1) the same cells with and without synaptic blockers, in bursting and non-bursting slices; (2) Ba2+-sensitive current per pF and Rin share (a low micromolar concentration; a higher concentration and a K2P-blocker group as 2b); (3) XE-991-sensitive current at about −55 to −45 mV, not at rest, with a second Kv7 blocker; (4) current sensitive to an Ih blocker, repeated with a second Ih blocker; (5) dynamic-clamp leak of about 2.7 nS as sufficiency only, with a control leak at the WT rest; (6) an opener only after step 3. An implied reversal near E_K does not separate a K+ loss from a smaller cell with a shunt. [SCI44] Add a KATP arm to step 2b: perforated or cell-attached recording with ATP undisturbed, diazoxide and a sulfonylurea in KO and wild type, lactate or pyruvate add-back; state pipette ATP and glucose. Juvenile barrel-cortex neurons show KATP modulation of Vm, Rin and firing and lactate-driven KATP closure (34766906); this is a conditional metabolic upstream of the K branch (PH4), not a repair. [SCI44-C] The KATP arm of step 2b carries a size expectation: in juvenile barrel cortex the KATP share of resting conductance is about 11-17 percent (INFERENZA, upper bound, ATP-free whole-cell, glutamatergic regular-spiking cells, species and temperature unstated), so a KATP deficit alone would not account for 28 percent; state pipette ATP, record per-cell temperature and cell identity. The Wwox whole-cell internal solution contains 2 mM Na2ATP, so a lactate-closed KATP conductance is weakened for the published values and kept for ATP-undisturbed recordings. [IT45 from SCI45] Add a pHo arm: pHo step (7.4 to 7.1, with 7.7) per cell, whole-cell (pHi clamped by 10 mM HEPES) and sibling perforated-patch cells; pH-sensitive current per pF by genotype; both K2P family-level tools at both pHo. Stop criterion: a genotype difference in interstitial pHo below 0.1 unit stops the pH route; a larger one makes it a partial contributor only (TREK-1 Imin 0.25). Source: ph_k2p_sci45_20261111/output/experiment_ladder.tsv, outcome_matrix.tsv. IPOTESI. [IT45 from SCI45-N1] Add burst incidence and the NMDAR-dependent component to the pHo-step arm; a lower pHo in the knock-out may be a protective state against bursts (IPOTESI). Vehicle and d-APV are run at each pH: GluN2B-containing receptors are themselves proton-inhibited (pH IC50 7.3-7.6 in recombinant diheteromers, a further 21-36 percent loss for 7.4 to 7.2; oocytes, magnesium-free), so an apparent drug-by-pH interaction is read against that baseline. Source: nmda_asic_ph_sci45_20261111 (net_sign.tsv, output/proton_sensitivity.tsv). [IT46 audit] The IT45 comparison of an opener in the bath with an equal injected current does not hold on burst incidence (a slice-level event that one injected cell cannot change; a direct current also leaves input resistance unchanged while an opener lowers it). Corrected: R5a, the opener lowers the burst rate within each slice against a vehicle time control and the effect is reversed or occluded by a Kv7 blocker (or reproduced by a second opener of another chemotype); R5b, a non-Kv7 hyperpolarising manipulation of the slice is compared at matched shift of the recorded cells' membrane potential and matched input-resistance change, at three or more levels; single-cell comparisons use dynamic clamp on cell-level endpoints only; the animal is the statistical unit. A Kv7-blocker-sensitive current that is not smaller in the knockout does not refute an opener lever (it tests a deficit, not the lever). Useful in general and specific to the Wwox lesion are separate tests: the second needs a genotype-by-drug interaction against a non-Wwox hyperexcitable preparation matched on baseline burst rate. Source: generation_it46_20261111/p4_audit_it46.md; verify_p4/VERDICTS.md. [IT48 update] The eight SCI43 rows that stood producer-read only were read again against the original full texts by a distinct verifier: 5 supported, 3 partly, none unsupported, 13 files kept with SHA-256 (sci43_reopen_it48_20261112/verify). The 23 percent figure survives as printed arithmetic but is the increment of one 60 uM Ba2+ dose in P28-P42 mouse auditory cortex (the preprint itself calls that age juvenile), not a measured Kir2 share; the cohorts of the Ba2+ and Ih panels are different cells. No row measures a Ba2+-sensitive resting conductance in layer II/III at about P13-P17; the juvenile evidence is Kv7 only (about 20 percent at a rest of -67 mV with synaptic blockers at room temperature, one study; the developmental Kv7 difference is not significant). The size of a resting lever in the juvenile slice therefore stays a transfer from an older age, not a measurement; the Kir2 drug-name search has not been run. No rank, sign or qualification changed. [SCI49 update] A Kir2-directed step is testable at family level with a blocker probe once KATP is blocked pharmacologically, the range is kept subthreshold (hERG block within about 2.7-fold of Kir2.1 on one platform), a positive control is recorded the same day, and pipette versus bath delivery is used if the site of action permits; it cannot separate Kir2 isoforms or exclude K2P, and a bath effect cannot separate neuron from glia. IPOTESI; direction of benefit not assumed.",
+   "next_test": "In knockout, heterozygote and wild-type slices: sag, resting potential, input resistance, rebound and burst incidence before and after two Ih blockers of different chemotypes (the second so that an off-target action is not read as Ih), with a current-clamp step that matches the resting potential and the peak potential, with a smaller cell or immature membrane listed as its own candidate beside branch D, and a voltage-clamp read of the blocker-sensitive current in a subset of cells; animals, not cells, are the replicates. Branch D adds the potassium-current arm: the potassium currents sensitive to a Kv7 blocker and to a Kir-channel blocker in voltage clamp, and input resistance read with synaptic transmission blocked. [IT36] A first-generation Ih blocker at its working concentration is about 40 times its sodium-current IC50 in DRG neurons (age not stated); read a second chemotype and the blocker-sensitive current in voltage clamp; nickel/Z944 and Kv7 arms separate. [IT40] A4 Report access resistance, bridge balance and capacitance by genotype; add a Ba2+- or Kv7-blocker-sensitive difference current with its zero-crossing against E_K (about -97 to -98 mV from the declared solutions; the recorded potentials need a junction correction of about -13 mV that 34634460 did not measure, which puts the estimated sag peaks about 16-21 mV below E_K, so the prediction applies to the voltage-clamp difference current, not to the sag peak). [SCI43] Order of arms: (0) capacitance measured directly by genotype and the cell-selection rule stated (pyramidal identity was confirmed from Rin and tau); (1) the same cells with and without synaptic blockers, in bursting and non-bursting slices; (2) Ba2+-sensitive current per pF and Rin share (a low micromolar concentration; a higher concentration and a K2P-blocker group as 2b); (3) XE-991-sensitive current at about −55 to −45 mV, not at rest, with a second Kv7 blocker; (4) current sensitive to an Ih blocker, repeated with a second Ih blocker; (5) dynamic-clamp leak of about 2.7 nS as sufficiency only, with a control leak at the WT rest; (6) an opener only after step 3. An implied reversal near E_K does not separate a K+ loss from a smaller cell with a shunt. [SCI44] Add a KATP arm to step 2b: perforated or cell-attached recording with ATP undisturbed, diazoxide and a sulfonylurea in KO and wild type, lactate or pyruvate add-back; state pipette ATP and glucose. Juvenile barrel-cortex neurons show KATP modulation of Vm, Rin and firing and lactate-driven KATP closure (34766906); this is a conditional metabolic upstream of the K branch (PH4), not a repair. [SCI44-C] The KATP arm of step 2b carries a size expectation: in juvenile barrel cortex the KATP share of resting conductance is about 11-17 percent (INFERENZA, upper bound, ATP-free whole-cell, glutamatergic regular-spiking cells, species and temperature unstated), so a KATP deficit alone would not account for 28 percent; state pipette ATP, record per-cell temperature and cell identity. The Wwox whole-cell internal solution contains Na2ATP at a stated level, so a lactate-closed KATP conductance is weakened for the published values and kept for ATP-undisturbed recordings. [IT45 from SCI45] Add a pHo arm: pHo step (7.4 to 7.1, with 7.7) per cell, whole-cell (pHi clamped by HEPES in the internal solution) and sibling perforated-patch cells; pH-sensitive current per pF by genotype; both K2P family-level tools at both pHo. Stop criterion: a genotype difference in interstitial pHo below 0.1 unit stops the pH route; a larger one makes it a partial contributor only (TREK-1 Imin 0.25). Source: ph_k2p_sci45_20261111/output/experiment_ladder.tsv, outcome_matrix.tsv. IPOTESI. [IT45 from SCI45-N1] Add burst incidence and the NMDAR-dependent component to the pHo-step arm; a lower pHo in the knock-out may be a protective state against bursts (IPOTESI). Vehicle and d-APV are run at each pH: GluN2B-containing receptors are themselves proton-inhibited (pH IC50 7.3-7.6 in recombinant diheteromers, a further 21-36 percent loss for 7.4 to 7.2; oocytes, magnesium-free), so an apparent drug-by-pH interaction is read against that baseline. Source: nmda_asic_ph_sci45_20261111 (net_sign.tsv, output/proton_sensitivity.tsv). [IT46 audit] The IT45 comparison of an opener in the bath with an equal injected current does not hold on burst incidence (a slice-level event that one injected cell cannot change; a direct current also leaves input resistance unchanged while an opener lowers it). Corrected: R5a, the opener lowers the burst rate within each slice against a vehicle time control and the effect is reversed or occluded by a Kv7 blocker (or reproduced by a second opener of another chemotype); R5b, a non-Kv7 hyperpolarising manipulation of the slice is compared at matched shift of the recorded cells' membrane potential and matched input-resistance change, at three or more levels; single-cell comparisons use dynamic clamp on cell-level endpoints only; the animal is the statistical unit. A Kv7-blocker-sensitive current that is not smaller in the knockout does not refute an opener lever (it tests a deficit, not the lever). Useful in general and specific to the Wwox lesion are separate tests: the second needs a genotype-by-drug interaction against a non-Wwox hyperexcitable preparation matched on baseline burst rate. Source: generation_it46_20261111/p4_audit_it46.md; verify_p4/VERDICTS.md. [IT48 update] The eight SCI43 rows that stood producer-read only were read again against the original full texts by a distinct verifier: 5 supported, 3 partly, none unsupported, 13 files kept with SHA-256 (sci43_reopen_it48_20261112/verify). The 23 percent figure survives as printed arithmetic but is the increment of one bath Ba2+ dose in P28-P42 mouse auditory cortex (the preprint itself calls that age juvenile), not a measured Kir2 share; the cohorts of the Ba2+ and Ih panels are different cells. No row measures a Ba2+-sensitive resting conductance in layer II/III at about P13-P17; the juvenile evidence is Kv7 only (about 20 percent at a rest of -67 mV with synaptic blockers at room temperature, one study; the developmental Kv7 difference is not significant). The size of a resting lever in the juvenile slice therefore stays a transfer from an older age, not a measurement; the Kir2 drug-name search has not been run. No rank, sign or qualification changed. [SCI49 update] A Kir2-directed step is testable at family level with a blocker probe once KATP is blocked pharmacologically, the range is kept subthreshold (hERG block within about 2.7-fold of Kir2.1 on one platform), a positive control is recorded the same day, and pipette versus bath delivery is used if the site of action permits; it cannot separate Kir2 isoforms or exclude K2P, and a bath effect cannot separate neuron from glia. IPOTESI; direction of benefit not assumed.",
    "novelty_perimeter": "Queried on 2026-11-07: the needs table (no HCN target in any need before this one), the IT14 P3 package, the investigations table, the stage proposals S12 and S13 (no HCN main target or chain) and the catalogue by target and by id; a search of this module, not a statement about the literature.",
    "origin_class": "known_in_wwox",
    "origin_detail": "Known in the WWOX system: the observations and the Ih discussion are in PMID 34634460; the rival 'intrinsic state' and its Ih arm were written in IT14 P3 and are consumed here, for the first time, by a need (NEED-INTRINSIC-EXCITABILITY) and an investigation row.",
@@ -1405,7 +1405,7 @@
    "below_the_line": "",
    "below_the_line_reason": "",
    "chembl_ids": "",
-   "decisive_uncertainty": "Whether the carded effect is a T-type effect at all, which isoform carries it, and whether it is genotype-dependent. Whether the two agents really differ in isoform reach at the concentrations used is itself unmeasured. The same effect from two compounds is compatible with a common target (the T-type class) and does not by itself weaken the T-type attribution; it only fails to discriminate isoforms. What would weaken the attribution is no effect of either agent at on-target exposure, an effect that tracks off-target activity rather than T-type potency, or an equal effect in wild type (no genotype dependence). [IT36] Z944 was measured on Cav3.2 only in the source read (human clone, HEK293T, whole cell); Cav3.1 and Cav3.3 values and mouse brain exposure are not obtained; the blocker class has not discriminated between isoforms. [ADV-009] The qualified proposal stands and the question narrows to the values and conditions still missing (the pair has one agent measured on the three isoforms and one measured on Cav3.2 only): for the Cav3.2-only agent, Cav3.1 and Cav3.3 (three-isoform profile only at abstract level, in oocytes); a same-condition comparison of the two agents; and hERG or QT values (none for the Cav3.2-only agent; for the other agent hERG differs about 100-fold between one patch-clamp abstract and binding or screening values, not reconciled). The three-isoform agent's values (Kd 530, 3552 and 837 nM on Cav3.1, 3.2 and 3.3) come from rat channels in HEK cells; the Cav3.2-only agent's values (IC50 2.9 uM racemate on Cav3.2) from human Cav3.2a in a Fluo-4 influx assay; no margin of any kind is computed across different assays.",
+   "decisive_uncertainty": "Whether the carded effect is a T-type effect at all, which isoform carries it, and whether it is genotype-dependent. Whether the two agents really differ in isoform reach at the concentrations used is itself unmeasured. The same effect from two compounds is compatible with a common target (the T-type class) and does not by itself weaken the T-type attribution; it only fails to discriminate isoforms. What would weaken the attribution is no effect of either agent at on-target exposure, an effect that tracks off-target activity rather than T-type potency, or an equal effect in wild type (no genotype dependence). [IT36] Z944 was measured on Cav3.2 only in the source read (human clone, HEK293T, whole cell); Cav3.1 and Cav3.3 values and mouse brain exposure are not obtained; the blocker class has not discriminated between isoforms. [ADV-009] The qualified proposal stands and the question narrows to the values and conditions still missing (the pair has one agent measured on the three isoforms and one measured on Cav3.2 only): for the Cav3.2-only agent, Cav3.1 and Cav3.3 (three-isoform profile only at abstract level, in oocytes); a same-condition comparison of the two agents; and hERG or QT values (none for the Cav3.2-only agent; for the other agent hERG differs about 100-fold between one patch-clamp abstract and binding or screening values, not reconciled). The three-isoform agent's values (Kd values on Cav3.1, 3.2 and 3.3) come from rat channels in HEK cells; the Cav3.2-only agent's values (an IC50 for the racemate on Cav3.2) from human Cav3.2a in a Fluo-4 influx assay; no margin of any kind is computed across different assays.",
    "direction_state": "resolved",
    "direction_state_label": "the need states an up/down intervention direction",
    "evidence_available": "WWOX-system: a T-type blocker suppressed the late phase of the provoked seizure score in the null mouse, one experiment, genotype specificity not established by an interaction. Catalogue: direction-coherent blocker actions on CACNA1G, CACNA1H and CACNA1I, at group and single-protein level, from curated mechanism rows. [IT39] The panel of 'structurally unrelated' antagonists is not independent: two of the listed antagonists are the same molecule under different names (one of them is Z944), and Z944 and TTA-P2 share a core chemical scaffold.",
@@ -1479,10 +1479,10 @@
    "below_the_line": "",
    "below_the_line_reason": "",
    "chembl_ids": "",
-   "decisive_uncertainty": "Whether a partial, clinically achievable block suffices, and whether the carded effect is a subunit effect or a pore-block effect. A pore blocker's potency depends on voltage and on magnesium, so the unreported bath is itself the obstacle. [IT36] A GluN2B NAM effect would show participation of GluN2B-containing receptors in sustaining bursts, not that the lesion lies in GluN2B; it needs a target-specific control (matched-current d-APV). [IT40] B5 Radiprodil is GluN2B-selective in oocytes (the selectivity sentence rests on an unread supplementary figure) with 45 percent maximum inhibition of GluN2A/GluN2B triheteromers and very slow washout; its use or activity dependence was not tested; its slice precedent is CA1 at P17-P22 with bath magnesium stated as 1.5 mM in the Methods and 0.2 mM in the legends. TCN-201 acts on recombinant GluN2A only, potency set by glycine, maximum inhibition 73-81 percent, so a TCN-201 arm needs a measured slice co-agonist level.",
+   "decisive_uncertainty": "Whether a partial, clinically achievable block suffices, and whether the carded effect is a subunit effect or a pore-block effect. A pore blocker's potency depends on voltage and on magnesium, so the unreported bath is itself the obstacle. [IT36] A GluN2B NAM effect would show participation of GluN2B-containing receptors in sustaining bursts, not that the lesion lies in GluN2B; it needs a target-specific control (matched-current d-APV). [IT40] B5 Radiprodil is GluN2B-selective in oocytes (the selectivity sentence rests on an unread supplementary figure) with 45 percent maximum inhibition of GluN2A/GluN2B triheteromers and very slow washout; its use or activity dependence was not tested; its slice precedent is CA1 at P17-P22 with bath magnesium stated at two different levels (Methods and legends). TCN-201 acts on recombinant GluN2A only, potency set by glycine, maximum inhibition 73-81 percent, so a TCN-201 arm needs a measured slice co-agonist level.",
    "direction_state": "resolved",
    "direction_state_label": "the need states an up/down intervention direction",
-   "evidence_available": "WWOX-system: blocking NMDAR abolished the burst in the WWOX-deficient slice, one drug, one preparation. The recording bath magnesium is not stated in the source, and the incubation solution already contains magnesium. [IT36] Memantine block of extrasynaptic current was about 1.9-fold that of synaptic in one autaptic design; a later paper in culture found little extrasynaptic selectivity at 2 uM; preference is not exclusion and the minutes-scale premise is untested at WWOX burst durations. [IT36] burst duration median 0.66 s (Supplementary Table S1), intermediate between a synaptic pulse and the minutes-scale activation of the memantine premise; the premise is untested at this scale. [IT39] Selfotel: the head-injury trial was stopped after a signal in a stroke study, and a later analysis did not confirm excess mortality in head injury (abstract level). Perzinfotel is NR2A-preferring. The carbenoxolone half of the gap-junction logic carries its own caveat (it is not specific to gap junctions). [ADV-004 2026-11-14] The WWOX-side evidence of this row comes from the same Wwox slice paper whose unit-of-analysis limits are recorded under INV-10 [IT47 SCI47]: the change in inhibitory-current frequency rests on a distribution test on pooled events (no per-cell or per-animal test), the excitatory-current pipette holds about 12 mM chloride so isolation at -70 mV is not chloride-free, and burst frequency differs between the Results and the supplementary table (inhibitory_defect_sci47_20261112/output/source_table.tsv).",
+   "evidence_available": "WWOX-system: blocking NMDAR abolished the burst in the WWOX-deficient slice, one drug, one preparation. The recording bath magnesium is not stated in the source, and the incubation solution already contains magnesium. [IT36] Memantine block of extrasynaptic current was about 1.9-fold that of synaptic in one autaptic design; a later paper in culture found little extrasynaptic selectivity at a stated nominal concentration; preference is not exclusion and the minutes-scale premise is untested at WWOX burst durations. [IT36] burst duration median 0.66 s (Supplementary Table S1), intermediate between a synaptic pulse and the minutes-scale activation of the memantine premise; the premise is untested at this scale. [IT39] Selfotel: the head-injury trial was stopped after a signal in a stroke study, and a later analysis did not confirm excess mortality in head injury (abstract level). Perzinfotel is NR2A-preferring. The carbenoxolone half of the gap-junction logic carries its own caveat (it is not specific to gap junctions). [ADV-004 2026-11-14] The WWOX-side evidence of this row comes from the same Wwox slice paper whose unit-of-analysis limits are recorded under INV-10 [IT47 SCI47]: the change in inhibitory-current frequency rests on a distribution test on pooled events (no per-cell or per-animal test), the excitatory-current pipette holds chloride at a stated level so isolation at -70 mV is not chloride-free, and burst frequency differs between the Results and the supplementary table (inhibitory_defect_sci47_20261112/output/source_table.tsv).",
    "evidence_depth": "E4 - card reviewed, 1 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "feasibility": "The slice preparation exists; the change is a reported bath and one added arm. [IT41] Decision: whether a GluN2B-directed comparison is the better question (needs the d-APV abolition threshold x and one modulator's removable fraction, read at the burst). Possible in silico or from public sources: a primary source for the site and maximum effect of a second modulator; qualification of the AMPA tools. New measure: isolated NMDA-receptor current, x, removable fraction, measured bath magnesium and pH. Reopen if: a second modulator is shown to have a different ceiling at the same site, or the AMPA-tool qualification is delivered. Priority: first among the compound-facing investigations, because it is the cheapest measurement that decides whether the other arms are asked.",
    "intervention": "NMDAR antagonism (the carded tool compound and the clinically used class)",
@@ -1664,7 +1664,7 @@
    "below_the_line": "",
    "below_the_line_reason": "",
    "chembl_ids": "",
-   "decisive_uncertainty": "Whether the separation of symptomatic response and development seen in WWOX-DEE cases differs from the base rate of genetic and structural DEEs, in which a responder with poor development is the expected case (in unknown aetiology the two are coupled, so the base rate does not extend to DEE generally); whether any WWOX-DEE case shows a change on a continuous developmental measure after a symptomatic response; whether a sustained response, which no published child achieved, is followed by gain; and whether the separation holds for residual-function alleles. The earlier contradiction with the mechanism argument is not unexplained: other genetic DEE cohorts (STXBP1, Dravet, KCNQ2; partial full-text and abstract depth, not WWOX evidence) report a developmental component independent of seizure control. [IT36] caregiver-rated global improvement anchored at about 31 percent reduction (slight) and 49.6 percent (much) in Lennox-Gastaut; not WWOX evidence. [IT46] Correction to the base-rate wording: the cohorts support 'a majority outcome in infantile-spasm cohorts' (72 and 65 percent), not 'near-universal in genetic strata' (the genetic bound counts children who were not responders; one stratum has trisomy 21 in five of nine; two KCNQ2 cohorts show 67 and 80 percent); in the largest cohort 145 of 175 responders also received prednisolone, and in another 39 of 61 responders relapsed. Separately, a GABA-raising lever can aggravate absence-type seizures, so any effect is seizure-type dependent before it is lesion-specific. Source: generation_it46_20261111/verify_s7/VERDICTS.md (R6, R7). [IT47 SCI47] Unit-of-analysis note for the Wwox slice paper: the change in inhibitory-current frequency is shown only by a distribution test on pooled events (no per-cell or per-animal test); the pipette of the excitatory-current recordings holds about 12 mM chloride (E_Cl about -63 mV), so their isolation at -70 mV is not chloride-free; burst frequency differs between the Results (median interval 26.2 s) and the supplementary table (0.84 per minute); animal counts do not sum (4+4 against 7). Source: inhibitory_defect_sci47_20261112/output/source_table.tsv.",
+   "decisive_uncertainty": "Whether the separation of symptomatic response and development seen in WWOX-DEE cases differs from the base rate of genetic and structural DEEs, in which a responder with poor development is the expected case (in unknown aetiology the two are coupled, so the base rate does not extend to DEE generally); whether any WWOX-DEE case shows a change on a continuous developmental measure after a symptomatic response; whether a sustained response, which no published child achieved, is followed by gain; and whether the separation holds for residual-function alleles. The earlier contradiction with the mechanism argument is not unexplained: other genetic DEE cohorts (STXBP1, Dravet, KCNQ2; partial full-text and abstract depth, not WWOX evidence) report a developmental component independent of seizure control. [IT36] caregiver-rated global improvement anchored at about 31 percent reduction (slight) and 49.6 percent (much) in Lennox-Gastaut; not WWOX evidence. [IT46] Correction to the base-rate wording: the cohorts support 'a majority outcome in infantile-spasm cohorts' (72 and 65 percent), not 'near-universal in genetic strata' (the genetic bound counts children who were not responders; one stratum has trisomy 21 in five of nine; two KCNQ2 cohorts show 67 and 80 percent); in the largest cohort 145 of 175 responders also received prednisolone, and in another 39 of 61 responders relapsed. Separately, a GABA-raising lever can aggravate absence-type seizures, so any effect is seizure-type dependent before it is lesion-specific. Source: generation_it46_20261111/verify_s7/VERDICTS.md (R6, R7). [IT47 SCI47] Unit-of-analysis note for the Wwox slice paper: the change in inhibitory-current frequency is shown only by a distribution test on pooled events (no per-cell or per-animal test); the pipette of the excitatory-current recordings holds chloride at a stated level (E_Cl about -63 mV), so their isolation at -70 mV is not chloride-free; burst frequency differs between the Results (median interval 26.2 s) and the supplementary table (0.84 per minute); animal counts do not sum (4+4 against 7). Source: inhibitory_defect_sci47_20261112/output/source_table.tsv.",
    "direction_state": "resolved",
    "direction_state_label": "the need states an up/down intervention direction",
    "evidence_available": "Clinical reports only. Children counted once across 14 reports: 36 to 38 exposed to at least one of vigabatrin, hormonal therapy, ketogenic diet or cannabidiol (partial full-text depth in 11 reports, one source at abstract level). Both a symptomatic and a developmental outcome are recorded for 6. In 4 of them, a partial or transient improvement came with no developmental progress recorded; in 2, neither moved. No sustained, instrumented response is recorded, and no developmental gain follows any of the four classes. Vigabatrin: 5 children with both endpoints in 4 reports (4 discordant, 1 concordant non-response); these are not independent of the other classes, since three of the five also supply them and all five were on co-therapy. Children with both endpoints, by class, of those exposed: hormonal 3 of 11; ketogenic diet 2 of 12; cannabidiol 1 of 7. Counts only, no percentage (n below 10). Developmental statements are clinical narratives without a scale. A brain-imaging safety signal is recorded beside them in two children (abstract level, a report selected for the finding), so it is not a frequency. No WWOX child is recorded with a developmental gain after a symptomatic improvement. Four children in three reports (two of them in one report) had a partial, transient or clinically-defined improvement with development not progressing; two had neither. That is what the baseline in other genetic and structural early-onset encephalopathies predicts (a responder with poor development is the majority outcome in infantile spasms and near-universal in genetic strata), so it is not by itself a WWOX-specific feature. The comparison holds only as a binary: the baseline uses standardised scores with a cut, every WWOX developmental statement is a clinician narrative, and no WWOX child had a sustained, instrumented response. Non-WWOX DEE baseline (batch_sci_20261105 a2_baseline; not WWOX evidence): in a prospective IESS cohort read at partial full-text depth, 72 percent of responders (126 of 175, computed from its Table 1) were below the developmental cut at 3 years, and no genetic-aetiology child reached a favourable outcome (0 of 49, a count over all genetic-aetiology children, not a responder rate). In two randomised IESS trials (abstract level), arms that raised early spasm cessation by 15 to 19 points showed no demonstrated developmental difference, with about one chance in four of detecting the difference that full mediation would predict. In TSC, two randomised trials of pre-onset prevention changed seizure endpoints without changing development to 36 months; they test prevention before onset, not response after onset. The person-level association (ICISS, abstract level: 15.9 VABS points higher with early cessation) is carried by unknown aetiology and a normal first neurological examination. [IT36] the 2024 vigabatrin case: developmental statements uninstrumented, stall from spasm onset before drug; seizure-free at home while video-EEG still showed events. [IT39] The transfer from KCNQ2 and TSC is analogy; genotype stratification is established for mortality only; lithium is not the only existing-drug node (ethosuximide was also tested).",
@@ -4769,31 +4769,31 @@
  },
  "matching_pilot": [
   {
-   "action": "Blocco competitivo NMDAR; sonda sperimentale.",
+   "action": "Competitive NMDAR blockade. Experimental probe.",
    "as_of": "2026-10-30",
-   "benefit_hypothesis": "Ridurre il readout di ipereccitabilità senza perdere funzione di rete o maturazione; il secondo punto è da verificare.",
+   "benefit_hypothesis": "Reduce the hyperexcitability readout while preserving network function and maturation. Verify the latter in the experiment.",
    "case_id": "NMDA-tool",
    "compound": "d-APV",
-   "context": "Sistema WWOX-deficiente con readout di burst; confronto con controllo trattato necessario per la specificità.",
+   "context": "A WWOX-deficient system with a burst readout. A treated control is needed to establish specificity.",
    "development_requirements": [
     {
-     "question": "Trasferibilità dalla sonda a un agente clinico",
-     "reason": "Il risultato di d-APV non dimostra il beneficio di un altro antagonista.",
+     "question": "Transferability from the probe to a clinical agent",
+     "reason": "The d-APV result leaves the benefit of another antagonist unestablished.",
      "state": "unknown"
     }
    ],
-   "development_scope": "Trasferimento dalla sonda sperimentale a un intervento utilizzabile.",
+   "development_scope": "Transfer from an experimental probe to a usable intervention.",
    "development_status": {
     "favorable": [],
     "unfavorable": [],
     "unknown": [
-     "Trasferibilità dalla sonda a un agente clinico"
+     "Transferability from the probe to a clinical agent"
     ]
    },
    "discovery_logic": [
     "direct_phenotypic_perturbation"
    ],
-   "evidence_limit": "DR-W2-001 documenta una riduzione dei burst, non un recupero globale né un risultato di memantina.",
+   "evidence_limit": "DR-W2-001 documents a decrease in bursts. Global recovery and a memantine effect remain unestablished.",
    "evidence_of_this_member": {
     "assertion_ids": [
      "DR-W2-001"
@@ -4808,49 +4808,49 @@
     ],
     "tested_in_wwox_system": "yes"
    },
-   "generating_path": "Perturbazione fenotipica diretta: un composto-strumento (d-APV) con un readout funzionale in un sistema WWOX-deficiente (scheda F01); non nasce da un percorso di grafo.",
+   "generating_path": "Direct phenotypic perturbation with a tool compound (d-APV) and a functional readout in a WWOX-deficient system (card F01). The finding comes from the experiment.",
    "goals": [
     "partial_benefit"
    ],
    "mechanism_context": "no class- or mechanism-level WWOX-system assertion at card level; a tool-compound result supports the evaluation of the MECHANISM only, not of any clinical agent",
    "member_key": "INT:F01_glutamate_receptor_node:tool",
-   "refutation": "Un effetto uguale nel controllo corretto o wild-type (non specifico), oppure perdita di funzione o maturazione di rete insieme alla riduzione dei burst; un esito negativo non si trasferisce ad altri antagonisti.",
-   "research_despite_requirements": "La trasferibilità della sonda a un agente clinico è sconosciuta, ma la domanda di specificità del risultato per genotipo si misura con la sonda stessa e non dipende da quel requisito.",
-   "research_priority": "Verificare la specificità del risultato già osservato.",
-   "research_question": "Confrontare corrente NMDAR e funzione/maturazione nei sistemi WWOX-deficiente e corretto; non trasferire il risultato a memantina.",
+   "refutation": "An equal effect in the corrected or wild-type control would rule out specificity, and fewer bursts accompanied by reduced network function or maturation would weaken the result. A negative result applies to this antagonist.",
+   "research_despite_requirements": "Transfer to a clinical agent is unknown. Use the probe itself to test genotype specificity independently of clinical transfer.",
+   "research_priority": "Verify the specificity of the observed result.",
+   "research_question": "Compare NMDAR current and network function or maturation in WWOX-deficient and corrected systems. Test memantine separately.",
    "source_pointers": [
     "cards/F01_glutamate_receptor_node.packet.json:DR-W2-001",
     "ranking_it8_p9_20261029/unit_caveats.tsv:U21"
    ],
-   "supporting_evidence": "DR-W2-001: riduzione dei burst nel sistema WWOX-deficiente con d-APV; un solo composto-strumento e un solo readout.",
+   "supporting_evidence": "DR-W2-001 reports reduced bursts with d-APV in the WWOX-deficient system, based on a single tool compound and readout.",
    "unit_id": "U21"
   },
   {
-   "action": "Antagonismo NMDAR con farmacologia diversa dalla sonda d-APV.",
+   "action": "NMDAR antagonist with pharmacology distinct from d-APV.",
    "as_of": "2026-10-30",
-   "benefit_hypothesis": "Beneficio parziale sull’ipereccitabilità, da misurare sulla molecola stessa.",
+   "benefit_hypothesis": "Partial benefit for hyperexcitability to be measured with the compound itself.",
    "case_id": "NMDA-member",
-   "compound": "Memantina",
-   "context": "Ipotesi di intervento nel sistema WWOX-deficiente; i precedenti GRIN e il risultato d-APV sono contesti distinti.",
+   "compound": "Memantine",
+   "context": "Hypothesis for intervention in a WWOX-deficient system. The GRIN precedents and the d-APV experiment come from distinct contexts.",
    "development_requirements": [
     {
-     "question": "Beneficio della molecola nel sistema WWOX",
-     "reason": "Nessuna asserzione WWOX attribuita a memantina nella scheda; d-APV non vale come prova sostitutiva.",
+     "question": "Compound benefit in a WWOX system",
+     "reason": "The card contains no WWOX finding attributable to memantine. Direct evidence would be required.",
      "state": "unknown"
     }
    ],
-   "development_scope": "Sviluppo di memantina per un beneficio WWOX-specifico.",
+   "development_scope": "Development of memantine for a WWOX-specific benefit.",
    "development_status": {
     "favorable": [],
     "unfavorable": [],
     "unknown": [
-     "Beneficio della molecola nel sistema WWOX"
+     "Compound benefit in a WWOX system"
     ]
    },
    "discovery_logic": [
     "mechanistic_disease_analogy"
    ],
-   "evidence_limit": "Precedenti esterni con esiti diversi restano esterni. L’assenza di un risultato attribuito non dimostra inattività.",
+   "evidence_limit": "External precedents have varied outcomes. A direct result for the compound is still needed to determine activity.",
    "evidence_of_this_member": {
     "assertion_ids": [],
     "depth": "",
@@ -4859,54 +4859,54 @@
     "source_pmids": [],
     "tested_in_wwox_system": "no"
    },
-   "generating_path": "Analogia di meccanismo: stesso nodo (NMDAR) della sonda d-APV; nessun percorso WWOX proprio della molecola.",
+   "generating_path": "Mechanistic analogy via the NMDAR node shared with d-APV. A compound-specific WWOX path is unestablished.",
    "goals": [
     "partial_benefit"
    ],
    "mechanism_context": "no class- or mechanism-level WWOX-system assertion at card level; a tool-compound result supports the evaluation of the MECHANISM only, not of any clinical agent",
    "member_key": "FAM:CAT:CHEMBL1699",
-   "refutation": "Nessuna risposta funzionale, oppure tolleranza di rete peggiorata, a esposizione definita nel sistema WWOX-deficiente rispetto al corretto.",
-   "research_despite_requirements": "Il requisito (beneficio della molecola nel sistema WWOX) è sconosciuto e non sfavorevole: manca la misura, ed è proprio la domanda di ricerca.",
-   "research_priority": "Test sulla molecola condizionato alla qualificazione del nodo.",
-   "research_question": "Misurare risposta funzionale e tollerabilità di rete a esposizione definita; includere controlli di genotipo e veicolo.",
+   "refutation": "No functional response, or worse network tolerability, at defined exposure in WWOX-deficient versus corrected systems.",
+   "research_despite_requirements": "Whether the compound benefits a WWOX system is unknown. Measuring this outcome is the research question.",
+   "research_priority": "Testing the compound depends on qualifying the target node.",
+   "research_question": "Measure functional response and network tolerability at a defined exposure, with genotype and vehicle controls.",
    "source_pointers": [
     "cards/F01_glutamate_receptor_node.packet.json:DR-W2-001..005"
    ],
-   "supporting_evidence": "Nessuna asserzione WWOX attribuita a memantina; il risultato d-APV vale per il meccanismo e non per la molecola; i precedenti GRIN esterni hanno esiti diversi.",
+   "supporting_evidence": "A WWOX finding has yet to be attributed to memantine. The d-APV finding concerns the mechanism, and outcomes vary in external GRIN studies.",
    "unit_id": "U21"
   },
   {
-   "action": "Inibizione NKCC1; ipotesi condizionata al gradiente del cloruro.",
+   "action": "NKCC1 inhibition. The hypothesis depends on the chloride gradient.",
    "as_of": "2026-10-30",
-   "benefit_hypothesis": "Beneficio parziale solo se spostare E_GABA è funzionalmente favorevole nel modello.",
+   "benefit_hypothesis": "Partial benefit requires a functionally favorable change in E_GABA in the model.",
    "case_id": "chloride",
    "compound": "Bumetanide",
-   "context": "Neuroni WWOX-deficienti a stadi definiti; esposizione diretta in vitro distinta dall’esposizione cerebrale sistemica.",
+   "context": "WWOX-deficient neurons at defined stages. Distinguish direct in vitro exposure from systemic brain exposure.",
    "development_requirements": [
     {
-     "question": "Esposizione cerebrale libera pertinente nel modello e alla dose prevista",
-     "reason": "La scarsa penetrazione è un ostacolo noto; manca qui una misura di esposizione sufficiente nel contesto WWOX prescelto.",
+     "question": "Relevant unbound brain exposure in the model at the planned dose",
+     "reason": "Limited penetration is a known obstacle. Sufficient exposure remains unmeasured in the selected WWOX context.",
      "state": "unknown"
     },
     {
-     "question": "Direzione funzionalmente utile del gradiente del cloruro",
-     "reason": "E_GABA nel sistema WWOX prescelto non è misurato nella scheda.",
+     "question": "Functionally favorable direction of the chloride gradient",
+     "reason": "The card contains no E_GABA measurement for the selected WWOX system.",
      "state": "unknown"
     }
    ],
-   "development_scope": "Uso sistemico per un effetto neuronale nel SNC, distinto dalla fattibilità della prova in vitro.",
+   "development_scope": "Systemic use for a neuronal effect in the CNS, evaluated separately from the feasibility of an in vitro test.",
    "development_status": {
     "favorable": [],
     "unfavorable": [],
     "unknown": [
-     "Esposizione cerebrale libera pertinente nel modello e alla dose prevista",
-     "Direzione funzionalmente utile del gradiente del cloruro"
+     "Relevant unbound brain exposure in the model at the planned dose",
+     "Functionally favorable direction of the chloride gradient"
     ]
    },
    "discovery_logic": [
     "directional_pathway"
    ],
-   "evidence_limit": "Astensione attuale sulla premessa biologica; non è un risultato negativo di trattamento. Il limite di esposizione non annulla l’utilità di misurare E_GABA.",
+   "evidence_limit": "The biological premise is unresolved and treatment has yet to be evaluated. Measuring E_GABA remains informative despite limited exposure.",
    "evidence_of_this_member": {
     "assertion_ids": [],
     "depth": "",
@@ -4915,50 +4915,50 @@
     "source_pmids": [],
     "tested_in_wwox_system": "no"
    },
-   "generating_path": "Via diretta con direzione (gradiente del cloruro e segnalazione GABA) sulla scheda F03; la scheda è oggi un'astensione sulla premessa biologica.",
+   "generating_path": "The direct path with direction in card F03 covers the chloride gradient and GABA signaling. The biological premise is unresolved.",
    "goals": [
     "partial_benefit"
    ],
    "mechanism_context": "not applicable: a single intervention, not a class",
    "member_key": "UNIT",
-   "refutation": "E_GABA non spostato o già favorevole nei neuroni WWOX-deficienti, o rapporto NKCC1/KCC2 invariato: la premessa cadrebbe e il farmaco non andrebbe testato.",
-   "research_despite_requirements": "L'esposizione cerebrale libera è un ostacolo noto allo sviluppo sistemico, ma non annulla l'utilità di misurare E_GABA e di provare il farmaco in bagno; priorità di ricerca e requisiti restano separati.",
-   "research_priority": "Risolvere la premessa prima del test farmacologico.",
-   "research_question": "Misurare E_GABA con patch perforato e rapporto NKCC1/KCC2 nei genotipi; solo dopo valutare il farmaco in bagno.",
+   "refutation": "The premise would fail if E_GABA were unchanged or already favorable in WWOX-deficient neurons, or if the NKCC1/KCC2 ratio were unchanged. Drug testing depends on establishing the premise.",
+   "research_despite_requirements": "Unbound brain exposure is a known obstacle for systemic development. Measuring E_GABA and testing direct bath exposure remain informative for the research question.",
+   "research_priority": "Resolve the biological premise before drug testing.",
+   "research_question": "Measure E_GABA using perforated patch and determine the NKCC1/KCC2 ratio across genotypes. Then consider direct bath exposure to the drug.",
    "source_pointers": [
     "cards/F03_bumetanide_chloride_gradient.packet.json",
     "pharmacological_qualification_it8_p3_20261029/comparison.tsv"
    ],
-   "supporting_evidence": "Nessun risultato WWOX sul gradiente del cloruro; il candidato poggia su un'ipotesi di meccanismo, non su una misura nel sistema.",
+   "supporting_evidence": "The candidate is supported by a mechanistic hypothesis. The chloride gradient remains unmeasured in a WWOX system.",
    "unit_id": "U23"
   },
   {
-   "action": "Ipotesi di modulazione della proteostasi; recupero funzionale da distinguere da aumento di proteina.",
+   "action": "Proteostasis modulation hypothesis. Assess functional recovery separately from protein abundance.",
    "as_of": "2026-10-30",
-   "benefit_hypothesis": "Recuperare una funzione WWOX residua, se il prodotto e la funzione sono recuperabili.",
+   "benefit_hypothesis": "Recover a residual WWOX function if both the product and its function are recoverable.",
    "case_id": "residual-product",
-   "compound": "4-PBA / acido fenilbutirrico",
-   "context": "Solo alleli e modelli con prodotto residuo realmente presente; destino di Q230P non assunto.",
+   "compound": "4-PBA / phenylbutyric acid",
+   "context": "Applies only to alleles and models that produce residual protein. The fate of Q230P is unresolved.",
    "development_requirements": [
     {
-     "question": "Presenza e recuperabilità funzionale del prodotto variante",
-     "reason": "I precedenti su SLC6A1 e altre proteine non dimostrano recupero di WWOX o Q230P.",
+     "question": "Presence and functional recoverability of the variant product",
+     "reason": "SLC6A1 and other protein precedents leave WWOX and Q230P recovery unestablished.",
      "state": "unknown"
     }
    ],
-   "development_scope": "Sviluppo per una lesione WWOX definita, non per ogni perdita di funzione.",
+   "development_scope": "Development for a defined WWOX lesion. Applicability depends on the lesion.",
    "development_status": {
     "favorable": [],
     "unfavorable": [],
     "unknown": [
-     "Presenza e recuperabilità funzionale del prodotto variante"
+     "Presence and functional recoverability of the variant product"
     ]
    },
    "discovery_logic": [
     "residual_product_rescue",
     "mechanistic_disease_analogy"
    ],
-   "evidence_limit": "Nessun risultato WWOX attribuito a questa molecola. Più proteina non equivale a recupero funzionale.",
+   "evidence_limit": "A WWOX finding has yet to be attributed to this compound. Increased abundance leaves functional recovery unestablished.",
    "evidence_of_this_member": {
     "assertion_ids": [],
     "depth": "",
@@ -4967,49 +4967,49 @@
     "source_pmids": [],
     "tested_in_wwox_system": "no"
    },
-   "generating_path": "Recupero del prodotto residuo e analogia di meccanismo (proteostasi); nessun percorso di grafo.",
+   "generating_path": "Recovery of residual protein and mechanistic analogy through proteostasis. There is no graph path for this candidate.",
    "goals": [
     "restore_wwox_function"
    ],
    "mechanism_context": "no class- or mechanism-level WWOX-system assertion at card level",
    "member_key": "FAM:CAT:CHEMBL1469",
-   "refutation": "Assenza di prodotto variante (Q230P senza banda), oppure più proteina senza funzione recuperata.",
-   "research_despite_requirements": "Presenza e recuperabilità del prodotto sono sconosciute: sono la premessa da risolvere, non una ragione per non fare la ricerca.",
-   "research_priority": "Risolvere prodotto residuo e readout funzionale prima di selezionare il composto.",
-   "research_question": "Stabilire riferimento funzionale WT e presenza/destino del prodotto variante; distinguere quantità, solubilità, localizzazione e funzione.",
+   "refutation": "Absence of the variant product (no Q230P band), or higher protein abundance without functional recovery.",
+   "research_despite_requirements": "Determining whether the product is present and recoverable is the research question.",
+   "research_priority": "Determine whether residual protein is present and establish a functional readout before selecting the compound.",
+   "research_question": "Establish a wild-type functional benchmark and determine the presence and fate of the variant product. Distinguish quantity, solubility, localization and function.",
    "source_pointers": [
     "cards/A01_pba_class.packet.json:DR-A01-001",
     "cards/A01_pba_class.packet.json:p4_fields"
    ],
-   "supporting_evidence": "Nessun risultato WWOX attribuito alla molecola; i precedenti su altre proteine (SLC6A1) non si trasferiscono a WWOX o a Q230P.",
+   "supporting_evidence": "No WWOX finding has been attributed to the compound. Evidence from other proteins (SLC6A1) leaves transfer to WWOX and Q230P unestablished.",
    "unit_id": "U01"
   },
   {
-   "action": "Riduzione HIF-1α descritta in contesti oncologici; selettività nel contesto neurale da qualificare.",
+   "action": "Reduced HIF-1α has been described in oncology. Selectivity in a neural context remains to be established.",
    "as_of": "2026-10-30",
-   "benefit_hypothesis": "Compensare un’eventuale componente dannosa della riprogrammazione metabolica; ruolo adattativo o dannoso irrisolto.",
+   "benefit_hypothesis": "Compensate for a potentially harmful component of metabolic reprogramming. Whether it is adaptive or harmful remains unresolved.",
    "case_id": "HIF-emergent",
    "compound": "PX-478",
-   "context": "Ipotesi HIF in neuroni/organoidi WWOX-deficienti; segnale RNA neurale distinto da proteina e dai risultati WWOX non neurali.",
+   "context": "HIF hypothesis in WWOX-deficient neurons or organoids. Distinguish the neural RNA signal from protein and non-neural WWOX results.",
    "development_requirements": [
     {
-     "question": "Premessa HIF proteica e ruolo funzionale nel modello neurale",
-     "reason": "Il precedente WWOX-HIF è non neurale; RNA e propagazione di rete non misurano proteina né beneficio.",
+     "question": "HIF protein premise and functional role in the neural model",
+     "reason": "The WWOX–HIF precedent is non-neural. RNA and network propagation leave protein and benefit unmeasured.",
      "state": "unknown"
     },
     {
-     "question": "Esposizione e tollerabilità pediatriche nel SNC",
-     "reason": "Non qualificate qui; struttura con allerta mustard, dati esterni e limiti tossicologici descritti in E-01.",
+     "question": "Pediatric CNS exposure and tolerability",
+     "reason": "These remain unqualified. The compound has a mustard structural alert. External evidence and toxicology limitations are described in E-01.",
      "state": "unknown"
     }
    ],
-   "development_scope": "Uso sistemico pediatrico nel SNC; separato dall’eventuale utilità ex vivo della sonda.",
+   "development_scope": "Systemic pediatric use targeting the CNS, considered separately from any ex vivo use of the probe.",
    "development_status": {
     "favorable": [],
     "unfavorable": [],
     "unknown": [
-     "Premessa HIF proteica e ruolo funzionale nel modello neurale",
-     "Esposizione e tollerabilità pediatriche nel SNC"
+     "HIF protein premise and functional role in the neural model",
+     "Pediatric CNS exposure and tolerability"
     ]
    },
    "discovery_logic": [
@@ -5017,7 +5017,7 @@
     "signed_network_propagation",
     "mechanistic_context_transfer"
    ],
-   "evidence_limit": "Candidato emergente IT9 per una domanda, non efficacia. Non dimostrata selettività; la rete non è conferma indipendente dei suoi seed.",
+   "evidence_limit": "IT9 candidate for a research question. Efficacy and selectivity remain unestablished, and the graph shares evidence with its seed observations.",
    "evidence_of_this_member": {
     "assertion_ids": [],
     "depth": "",
@@ -5026,70 +5026,70 @@
     "source_pmids": [],
     "tested_in_wwox_system": "no"
    },
-   "generating_path": "Propagazione di rete con segni (motore a semi IT9, domanda Q2, braccio «opposes»), poi qualificazione IT9 P4c-e; in IT10 il ruolo del cambiamento HIF è riaperto in entrambe le direzioni (H-harm e H-protect).",
+   "generating_path": "Signed network propagation (IT9 seed-based engine, question Q2, “opposes” branch), followed by IT9 P4c-e qualification. IT10 reopened both interpretations of the HIF change (H-harm and H-protect).",
    "goals": [
     "compensate_wwox_loss",
     "partial_benefit"
    ],
    "mechanism_context": "not applicable: a single intervention, not a class",
    "member_key": "FAM:CAT:CHEMBL4061538",
-   "refutation": "Nel cervello di topo a P17 nessuna elevazione dei trascritti HIF; HIF-α proteico non più alto nelle cellule neurali WWOX-deficienti (compartimento e ossigeno); knockdown che non muove lattato e captazione di glucosio; vitalità che peggiora (ruolo adattativo); spiegazioni rivali (stato di coltura, attività, MYC).",
-   "research_despite_requirements": "Esposizione e tollerabilità pediatriche nel SNC sono sconosciute e la molecola ha un'allerta mustard, ma la premessa HIF si misura con perturbazione genetica senza il composto: la ricerca non dipende da quei requisiti.",
-   "research_priority": "Passo 0 sulla premessa neurale; eventuale uso come sonda, non priorità clinica.",
-   "research_question": "Misurare HIF-1α/HIF-2α proteina, compartimenti e ossigeno nei sistemi WWOX-deficiente e corretto. Se pertinente, perturbazione genetica prima/con la sonda e readout di funzione e vitalità.",
+   "refutation": "Potential disconfirming results include normal HIF transcripts in P17 mouse brain, no increase in HIF-α protein in WWOX-deficient neural cells after considering compartment and oxygen, and unchanged lactate and glucose uptake after knockdown. Reduced viability would support an adaptive role. Culture state, activity and MYC are competing explanations.",
+   "research_despite_requirements": "Pediatric CNS exposure and tolerability are unknown, and the compound has a mustard structural alert. Test the HIF premise genetically, independently of those development requirements.",
+   "research_priority": "Step 0 tests the neural premise and determines whether to use the compound as a probe. Clinical development is outside this priority.",
+   "research_question": "Measure HIF-1α and HIF-2α protein, compartment and oxygen in WWOX-deficient and corrected systems. If relevant, use genetic perturbation before or alongside the probe, with functional and viability readouts.",
    "source_pointers": [
     "cards/K01_hif_axis_glycolytic_shift.packet.json:DR-K01-001..004",
     "qualification_it9_p4c_e_20261030/records/E-01_PX-478.md:5,6,8"
    ],
-   "supporting_evidence": "HIF-1α nucleare più alto e rescue con knockdown di HIF1A in MEF Wwox-null (non neurale, un laboratorio); trascritti EPAS1, HK2 e SLC2A1 più alti nell'organoide knockout (4 contro 2 librerie).",
+   "supporting_evidence": "Higher nuclear HIF-1α and rescue after HIF1A knockdown in Wwox-null MEFs (non-neural, one laboratory). EPAS1, HK2 and SLC2A1 transcripts were higher in the knockout organoid (4 versus 2 libraries).",
    "unit_id": "U28"
   },
   {
-   "action": "Attivatore di NRF2 (via KEAP1); potenza sul bersaglio nelle cellule neurali non misurata.",
+   "action": "NRF2 activator via KEAP1. Target potency in neural cells is unmeasured.",
    "as_of": "2026-10-31",
-   "benefit_hypothesis": "Braccio citochine: abbassare Il6 e Il1b SE sono dannose E se esiste un compartimento che le esprime. Braccio redox: aumentare la capacità antiossidante SE le ROS sono dannose e il tono di NRF2 non è già massimo. Ruolo sconosciuto: entrambi condizionali.",
+   "benefit_hypothesis": "For the cytokine branch, lower Il6 and Il1b if they are harmful and an expressing compartment exists. For the redox branch, increase antioxidant capacity if ROS are harmful and NRF2 tone can increase further. Both remain conditional.",
    "case_id": "NRF2-omaveloxolone",
    "compound": "Omaveloxolone",
-   "context": "Sonda ex vivo in colture neurali isogeniche WWOX-deficiente e corretto che includano microglia o cellule simil-macrofagiche; il ruolo di ROS e citochine è sconosciuto, quindi il beneficio è condizionale.",
+   "context": "Ex vivo probe in isogenic WWOX-deficient and corrected neural cultures that contain microglia or macrophage-like cells. Benefit is conditional because the roles of ROS and cytokines are unknown.",
    "development_requirements": [
     {
-     "question": "Età di indicazione e sicurezza pediatrica",
-     "reason": "Etichetta: indicato da 16 anni in su; sicurezza ed efficacia non stabilite sotto i 16 anni.",
+     "question": "Indicated age and pediatric safety",
+     "reason": "The cited label lists an indication from 16 years onward. Safety and efficacy below 16 years were unestablished.",
      "state": "unfavorable"
     },
     {
-     "question": "Esposizione perinatale",
-     "reason": "Etichetta: nel ratto l'esposizione perinatale ha peggiorato la funzione neurocomportamentale della prole a tutte le dosi.",
+     "question": "Perinatal exposure",
+     "reason": "The cited label reports impaired neurobehavioral function in rat offspring at all perinatal exposure doses.",
      "state": "unfavorable"
     },
     {
-     "question": "Interazioni con induttori del CYP3A4 (molti antiepilettici)",
-     "reason": "L'etichetta chiede di evitare induttori forti o moderati; quali antiepilettici lo siano non è stato recuperato.",
+     "question": "Interactions with CYP3A4 inducers, including many antiseizure medications",
+     "reason": "The cited label advises avoiding strong or moderate inducers. The relevant antiseizure medications were not identified in this review.",
      "state": "unknown"
     },
     {
-     "question": "Esposizione cerebrale libera e potenza nelle cellule neurali",
-     "reason": "Nella scimmia il contenuto cerebrale è simile al plasma ma l'induzione dei bersagli è modesta; ChEMBL non ha righe di potenza sul bersaglio; legame alle proteine elevato.",
+     "question": "Unbound brain exposure and potency in neural cells",
+     "reason": "In monkeys, brain content resembles plasma while target induction is modest. ChEMBL lacks target-potency rows, and protein binding is high.",
      "state": "unknown"
     }
    ],
-   "development_scope": "Uso sistemico pediatrico per un effetto neurale WWOX-specifico. È DISTINTO dalla sonda ex vivo: verdetto sonda condizionale (via libera condizionato al passo 0), verdetto di sviluppo oggi non supportato.",
+   "development_scope": "Systemic pediatric use for a WWOX-specific neural effect remains unsupported for development. Ex vivo use as a probe is conditional on step 0.",
    "development_status": {
     "favorable": [],
     "unfavorable": [
-     "Età di indicazione e sicurezza pediatrica",
-     "Esposizione perinatale"
+     "Indicated age and pediatric safety",
+     "Perinatal exposure"
     ],
     "unknown": [
-     "Interazioni con induttori del CYP3A4 (molti antiepilettici)",
-     "Esposizione cerebrale libera e potenza nelle cellule neurali"
+     "Interactions with CYP3A4 inducers, including many antiseizure medications",
+     "Unbound brain exposure and potency in neural cells"
     ]
    },
    "discovery_logic": [
     "signed_network_propagation",
     "mechanistic_context_transfer"
    ],
-   "evidence_limit": "Nessun dato su NRF2, ROS o proteina citochinica in cellule neurali WWOX-deficienti di mammifero; il meccanismo citochinico viene da macrofagi di midollo (Il6 e Il1b giù, Tnf invariato). Un'etichetta senza la stringa «seizure» non è efficacia.",
+   "evidence_limit": "NRF2, ROS and cytokine protein data are unavailable in mammalian WWOX-deficient neural cells. The cytokine mechanism comes from bone marrow macrophages, where Il6 and Il1b decrease and Tnf is unchanged. Absence of the term “seizure” from a label does not demonstrate efficacy.",
    "evidence_of_this_member": {
     "assertion_ids": [],
     "depth": "",
@@ -5098,63 +5098,63 @@
     "source_pmids": [],
     "tested_in_wwox_system": "no"
    },
-   "generating_path": "Grafo con segni, motore v4 con giunzione di membri: NFE2L2 -T(-)-> IL1B (arco terminale singolo, record con PMID letto) dai semi IL1B (cervelletto P47T) e IL6 (ippocampo null, l'unica citochina significativa); più il braccio redox aggiunto in IT10 P2.2.",
+   "generating_path": "Signed graph, engine v4 with member mapping: NFE2L2 -T(-)-> IL1B, a single terminal edge with a reading record linked by PMID, from the IL1B seed (P47T cerebellum) and IL6 seed (null hippocampus, the only significant cytokine). IT10 P2.2 added the redox branch.",
    "goals": [
     "partial_benefit"
    ],
    "mechanism_context": "not applicable: a single intervention, not a class",
    "member_key": "FAM:CAT:CHEMBL4303525",
-   "refutation": "Nel passo 0 nessuna differenza di ROS o di tono NRF2 e nessuna proteina citochinica sopra la soglia; attivazione che non cambia nulla mentre il knockdown di NFE2L2 non cambia nulla (asse inerte); un effetto che sopravvive al knockdown di NFE2L2 (fuori bersaglio); organoide senza cellule che esprimono citochine.",
-   "research_despite_requirements": "I requisiti di sviluppo sistemico sono sfavorevoli o sconosciuti, ma il passo 0 e il braccio genetico (KEAP1, NFE2L2) non usano il composto e rispondono alla domanda di ruolo per ogni leva Q5; il verdetto della sonda ex vivo è separato da quello dello sviluppo e non è annullato da esso.",
-   "research_priority": "Passo 0 (una o due settimane): dice se esiste un compartimento citochinico o un eccesso di ROS prima di qualsiasi test del composto; priorità di ricerca media.",
-   "research_question": "Tono di NRF2, ROS e proteina IL-6/IL-1β nelle cellule WWOX-deficienti e corrette; poi attivazione con controllo di dipendenza da NFE2L2 (prima il knockdown di KEAP1; omaveloxolone e fumarato come due chemotipi) e knockdown di NFE2L2 come controllo di specificità.",
+   "refutation": "Disconfirming observations include no differences in ROS or NRF2 tone and no cytokine protein above threshold in step 0, no response to either activation or NFE2L2 knockdown (inactive axis), persistence of an effect after NFE2L2 knockdown (off-target effect), or an organoid lacking cytokine-expressing cells.",
+   "research_despite_requirements": "Systemic development requirements are unfavorable or unknown. Step 0 and the genetic branch (KEAP1, NFE2L2) can establish the role of each Q5 lever without the compound. Evaluate ex vivo probe use separately from development.",
+   "research_priority": "Step 0 takes one or two weeks and establishes whether a cytokine compartment or excess ROS exists before compound testing. Medium research priority.",
+   "research_question": "Measure NRF2 tone, ROS and IL-6/IL-1β protein in WWOX-deficient and corrected cells. Then test activation for NFE2L2 dependence, starting with KEAP1 knockdown and using omaveloxolone and fumarate as two chemotypes. Include NFE2L2 knockdown as the specificity control.",
    "source_pointers": [
     "cards/L01_nrf2_axis.packet.json:DR-L01-001..004",
     "axis_it10_p22_20261031/candidates.tsv:P22-01",
     "axis_it10_p22_20261031/premises.tsv:PR1,PR4-PR8"
    ],
-   "supporting_evidence": "NRF2 attivato abbassa Il6 e Il1b e lascia Tnf invariato nei macrofagi (non neurale); ROS più alte nel moscerino con knockdown neuronale e nei MEF Wwox-null a passaggio tardivo; contenuto cerebrale simile al plasma nella scimmia. Nessun risultato in un sistema WWOX di mammifero.",
+   "supporting_evidence": "NRF2 activation lowers Il6 and Il1b and leaves Tnf unchanged in non-neural macrophages. ROS are higher after neuronal knockdown in flies and in late-passage Wwox-null MEFs. Brain content is similar to plasma in monkeys. A result in a mammalian WWOX model is unavailable.",
    "unit_id": "U59"
   },
   {
-   "action": "Inibizione del sito ATP di ACK1 (TNK2) e di SRC/ABL (non selettivo): sonda di meccanismo, non un trattamento.",
+   "action": "Inhibition of ATP sites in ACK1 (TNK2) and SRC/ABL. A nonselective mechanistic probe.",
    "as_of": "2026-10-31",
-   "benefit_hypothesis": "Emivita e livello stazionario di WWOX più lunghi SE la via Tyr287-ACK1 limita WWOX in quella cellula; solo quantità di proteina, la funzione non è prevista. Condizionale alla presenza di proteina.",
+   "benefit_hypothesis": "Longer WWOX half-life and higher steady-state protein if Tyr287–ACK1 limits WWOX in that cell. The prediction concerns abundance and depends on protein being present. Functional effects remain unpredicted.",
    "case_id": "ACK1-dasatinib",
    "compound": "Dasatinib",
-   "context": "Solo cellule con una banda WWOX (linee tumorali con ACK1 attivo, poi cellule neurali o organoidi con proteina residua); non si applica a Q230P finché il dato unico resta una non-rilevazione.",
+   "context": "Applies to cells with a detectable WWOX band, starting with tumor lines with active ACK1 and then neural cells or organoids with residual protein. For Q230P, the only result is non-detection.",
    "development_requirements": [
     {
-     "question": "Proteina WWOX presente nel sistema di interesse",
-     "reason": "Per Q230P il dato unico è una non-rilevazione con un limite di sensibilità; senza proteina la leva non si applica.",
+     "question": "WWOX protein present in the system of interest",
+     "reason": "The sole Q230P observation is non-detection within the assay's sensitivity limit. The strategy requires detectable protein.",
      "state": "unknown"
     },
     {
-     "question": "Esposizione e tollerabilità nel SNC",
-     "reason": "Non valutate; entrambi i composti sono antineoplastici multi-bersaglio.",
+     "question": "CNS exposure and tolerability",
+     "reason": "These were not evaluated. Both compounds are multitarget antineoplastics.",
      "state": "unknown"
     },
     {
-     "question": "ACK1 espresso e attivo nei neuroni",
-     "reason": "Solo RNA da atlante, in tutti i tessuti; la proteina non è stata controllata.",
+     "question": "ACK1 expression and activity in neurons",
+     "reason": "The atlas provides only RNA across tissues. Protein remains unchecked.",
      "state": "unknown"
     }
    ],
-   "development_scope": "Uso di un chinasi-inibitore antineoplastico multi-bersaglio in un contesto neurale pediatrico, distinto dalla sonda in cellule.",
+   "development_scope": "Use of a multitarget antineoplastic kinase inhibitor in pediatric neural disease, a separate question from use as a cellular probe.",
    "development_status": {
     "favorable": [],
     "unfavorable": [],
     "unknown": [
-     "Proteina WWOX presente nel sistema di interesse",
-     "Esposizione e tollerabilità nel SNC",
-     "ACK1 espresso e attivo nei neuroni"
+     "WWOX protein present in the system of interest",
+     "CNS exposure and tolerability",
+     "ACK1 expression and activity in neurons"
     ]
    },
    "discovery_logic": [
     "residual_product_rescue",
     "mechanistic_context_transfer"
    ],
-   "evidence_limit": "Nessun composto è stato dato a un sistema WWOX; le osservazioni ACK1-WWOX vengono da cancro (prostata, fegato) a livello di abstract; i valori ChEMBL ripetuti sono valori di letteratura riportati fra articoli, non repliche. Nessuna scheda e nessuna voce ordinata: la voce N12 non ha scheda. Dasatinib non è selettivo per ACK1 (34 bersagli più forti in un documento di profilazione) e bosutinib non è un chemotipo indipendente; il dato di knockdown è una linea di carcinoma epatocellulare, un costrutto, stato stazionario (IT11 P2.4).",
+   "evidence_limit": "No compound has been given to a WWOX system. ACK1–WWOX observations come from cancer models (prostate and liver) at abstract depth. Repeated ChEMBL values are literature values quoted across papers. N12 has no card or ranked entry. Dasatinib has 34 targets stronger than ACK1 in one profiling report and bosutinib is not an independent chemotype. The knockdown result comes from one construct in a hepatocellular carcinoma line at steady state (IT11 P2.4).",
    "evidence_of_this_member": {
     "assertion_ids": [],
     "depth": "",
@@ -5163,22 +5163,22 @@
     "source_pmids": [],
     "tested_in_wwox_system": "no"
    },
-   "generating_path": "Percorso non da grafo: Q1 non ha via di grafo; la ricerca complementare dei regolatori della stabilità della proteina trova ACK1, che fosforila WWOX in Tyr287 con poliubiquitinazione e degradazione (cellule LNCaP, abstract) e il cui knockdown alza WWOX in linee di epatocarcinoma (solo la direzione, abstract).",
+   "generating_path": "Q1 has no graph path. A separate search for protein stability regulators identified ACK1, which phosphorylates WWOX at Tyr287 with polyubiquitination and degradation in LNCaP cells. Its knockdown increased WWOX in hepatocarcinoma lines. Both observations are abstract-level, and the latter reports only direction.",
    "goals": [
     "restore_wwox_function"
    ],
    "mechanism_context": "uncarded item N12 (no card, no unit; class STILL INSUFFICIENTLY EVALUATED): Q1 complement (IT10 P2.3): Q1 has no graph route, and a complementary search for regulators of WWOX protein stability yields one usable slice, a mechanism experiment on protein level only. ACK1 over-expression with an engineered activated kinase phosphorylates WWOX, predominantly at Tyr287, and is…",
    "member_key": "UNCARDED",
-   "refutation": "Nessuna variazione di emivita o di livello di WWOX con l'inibitore o con il knockdown di TNK2 in cellule neurali o con variante; risposta a un solo inibitore (fuori bersaglio); nessuna proteina in Q230P; ACK1 non attivo nei neuroni; sensibilizzazione all'apoptosi con ACK1 inibita nei neuroni granulari cerebellari di ratto.",
-   "research_despite_requirements": "Presenza di proteina, esposizione nel SNC e tollerabilità sono sconosciute: non tolgono la domanda su cosa limiti l'emivita di WWOX in una cellula che ha una banda, misurabile in vitro con la regola di concordanza. La voce resta senza scheda finché non c'è il testo completo di Mahajan 2005.",
-   "research_priority": "Prima il testo completo di Mahajan 2005 e il dato sul destino della proteina; poi, se c'è proteina, il confronto dasatinib, bosutinib e knockdown di TNK2.",
-   "research_question": "Emivita (cicloesimide) e livello stazionario di WWOX con composto, knockdown di TNK2 come comparatore genetico, WWOX Tyr287Phe come controllo insensibile; regola di concordanza fra i due inibitori e il knockdown; lettura di funzione separata dalla quantità. Bracci distinti per chemotipo e bracci genetici (Tnk2-null, un secondo shRNA con mRNA di WWOX) come primo passo.",
+   "refutation": "Disconfirming observations include unchanged WWOX half-life or abundance with the inhibitor or TNK2 knockdown in neural or variant cells, response to only one inhibitor (off-target), absent protein for Q230P, inactive ACK1 in neurons, or sensitization to apoptosis after ACK1 inhibition in rat cerebellar granule neurons.",
+   "research_despite_requirements": "Protein availability, CNS exposure and tolerability are unknown. What limits WWOX half-life in cells with a detectable band can be measured in vitro using the agreement rule. The entry remains without a card while the Mahajan 2005 full text is outstanding.",
+   "research_priority": "First examine the Mahajan 2005 full text and protein-fate evidence. If protein is present, compare dasatinib, bosutinib and TNK2 knockdown.",
+   "research_question": "Measure WWOX half-life (cycloheximide) and steady-state abundance after compound exposure. Use TNK2 knockdown as a genetic comparator and WWOX Tyr287Phe as an insensitive control. Require agreement across the two inhibitors and knockdown. Measure function separately from abundance. Start with distinct chemotype and genetic arms (Tnk2-null and a second shRNA with WWOX mRNA).",
    "source_pointers": [
     "recovery_it10_p23_20261031/README.md sections 1-3, 11",
     "recovery_it10_p23_20261031/candidates_it10_p23.tsv:T1,T2",
     "ranking_it8_p9_20261029/uncarded_items.tsv:N12"
    ],
-   "supporting_evidence": "Due sistemi tumorali indipendenti (prostata, fegato; solo abstract); inibitori catalogati con potenza nanomolare misurata su TNK2 (valori di letteratura riportati fra articoli, non repliche). Nessun dato in una cellula neurale o con variante.",
+   "supporting_evidence": "Two independent tumor systems (prostate and liver, abstract only) and cataloged inhibitors with measured nanomolar TNK2 potency. Shared literature values are distinct from replications. Neural and variant-cell data are unavailable.",
    "unit_id": "N12"
   }
  ],
@@ -5242,7 +5242,7 @@
    "could_fall": "a signed null, unfavourable or mixed result beside the favourable rows lowers the group by one step; a counter-evidence group (C1/C2) is reached only when the null stands as the lead; for a thin readout, a failed replication or a drug-by-genotype test showing the effect in wild type too moves it down within the group",
    "could_leave": "the decisive premise is falsified (see the card's 'premise missing' / 'not known' fields), or the identity is corrected so that the evidence attaches to a different compound",
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no reading-limit flag (found: graphical_reading); a favourable WWOX readout carries no design-limit flag (found: one_experiment); one and the same readout meets all four | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
-   "counter_evidence_statements": "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited at about 0.03 to 0.06 mM, about 4 to 8 times BELOW the shaded band (about 0.25 to 0.9 mM), while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses at about 0.4 to 1 mM, inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes. | IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged.",
+   "counter_evidence_statements": "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited BELOW the shaded band, while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes. | IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged.",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evaluated_on": "2026-12-03",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
@@ -5253,7 +5253,7 @@
    ],
    "group": "G2b",
    "intervention": "Ethosuximide",
-   "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is above 5 mM (screening bound) or 600 uM with target unspecified, against a labelled plasma range of about 283 to 708 uM: T-type mediation of the observed effect is not measured",
+   "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured",
    "main_reason": "Favourable but thin, specificity uncertain or untested: lead position F2 on 'Ethosuximide sensitivity of provoked seizure in Wwox loss' (NEED-T-TYPE-CALCIUM). On that need: 1 benefit; outside WWOX 0 favourable and 1 null or harm row(s) (some may be class-level rows from other compounds, see the limits). Mechanism: 1 catalogue family(ies); L2 over 2 (family, need) cell(s): 1 coherent, 1 direction_unresolved. ",
    "next_experiment_or_control": "Does the ethosuximide sensitivity reflect T-type involvement, given that no T-type measurement exists and a class-level progenitor-viability harm signal is recorded?",
    "next_experiment_priority": "NX1: decisive: the discriminating next experiment would change a decision (lift or stop)",
@@ -5569,7 +5569,7 @@
    ],
    "group": "G4a",
    "intervention": "Apinocaltamide (T-type calcium channel blocker, clinical-stage)",
-   "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is above 5 mM or 600 uM with no target against a labelled plasma range of about 283 to 708 uM; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
+   "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
    "main_reason": "Target-based hypothesis, direction-consistent action documented: lead position F3 on 'Ethosuximide sensitivity of provoked seizure in Wwox loss' (NEED-T-TYPE-CALCIUM). On that need: no signed WWOX-system assertion; outside WWOX 2 favourable and 2 null or harm row(s) (some may be class-level rows from other compounds, see the limits). Mechanism: 1 catalogue family(ies); L2 over 2 (family, need) cell(s): 1 coherent, 1 direction_unresolved. Reading depth of the evidence row: queried or abstract only, not a full read. ",
    "next_experiment_or_control": "Does the ethosuximide sensitivity reflect T-type involvement, given that no T-type measurement exists and a class-level progenitor-viability harm signal is recorded?",
    "next_experiment_priority": "NX1: decisive: the discriminating next experiment would change a decision (lift or stop)",
@@ -5648,7 +5648,7 @@
    "could_fall": "a signed null, unfavourable or mixed result beside the favourable rows lowers the group by one step; a counter-evidence group (C1/C2) is reached only when the null stands as the lead; for a thin readout, a failed replication or a drug-by-genotype test showing the effect in wild type too moves it down within the group",
    "could_leave": "the decisive premise is falsified (see the card's 'premise missing' / 'not known' fields), or the identity is corrected so that the evidence attaches to a different compound",
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no reading-limit flag (found: graphical_reading); a favourable WWOX readout carries no design-limit flag (found: one_experiment); one and the same readout meets all four | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
-   "counter_evidence_statements": "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited at about 0.03 to 0.06 mM, about 4 to 8 times BELOW the shaded band (about 0.25 to 0.9 mM), while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses at about 0.4 to 1 mM, inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes. | IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged.",
+   "counter_evidence_statements": "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited BELOW the shaded band, while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes. | IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged.",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evaluated_on": "2026-12-03",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
@@ -5659,7 +5659,7 @@
    ],
    "group": "G2b",
    "intervention": "Ethosuximide",
-   "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is above 5 mM (screening bound) or 600 uM with target unspecified, against a labelled plasma range of about 283 to 708 uM: T-type mediation of the observed effect is not measured",
+   "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured",
    "main_reason": "Favourable but thin, specificity uncertain or untested: lead position F2 on 'Ethosuximide sensitivity of provoked seizure in Wwox loss' (NEED-T-TYPE-CALCIUM). On that need: 1 benefit; outside WWOX 0 favourable and 1 null or harm row(s) (some may be class-level rows from other compounds, see the limits). Mechanism: 1 catalogue family(ies); L2 over 2 (family, need) cell(s): 1 coherent, 1 direction_unresolved. ",
    "next_experiment_or_control": "Does the ethosuximide sensitivity reflect T-type involvement, given that no T-type measurement exists and a class-level progenitor-viability harm signal is recorded?",
    "next_experiment_priority": "NX1: decisive: the discriminating next experiment would change a decision (lift or stop)",
@@ -6024,7 +6024,7 @@
    ],
    "group": "G4a",
    "intervention": "Apinocaltamide (T-type calcium channel blocker, clinical-stage)",
-   "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is above 5 mM or 600 uM with no target against a labelled plasma range of about 283 to 708 uM; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
+   "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
    "main_reason": "Target-based hypothesis, direction-consistent action documented: lead position F3 on 'Ethosuximide sensitivity of provoked seizure in Wwox loss' (NEED-T-TYPE-CALCIUM). On that need: no signed WWOX-system assertion; outside WWOX 2 favourable and 2 null or harm row(s) (some may be class-level rows from other compounds, see the limits). Mechanism: 1 catalogue family(ies); L2 over 2 (family, need) cell(s): 1 coherent, 1 direction_unresolved. Reading depth of the evidence row: queried or abstract only, not a full read. ",
    "next_experiment_or_control": "Does the ethosuximide sensitivity reflect T-type involvement, given that no T-type measurement exists and a class-level progenitor-viability harm signal is recorded?",
    "next_experiment_priority": "NX1: decisive: the discriminating next experiment would change a decision (lift or stop)",
@@ -6093,11 +6093,11 @@
    "coverage_generated_from": {
     "assertion_pertinence.tsv": "c9a9c8fa92207fb3",
     "card_links.json": "2aac19ca3b0b7686",
-    "cards_and_packets": "a0d0470db51cb117",
+    "cards_and_packets": "b74ed608ad83e04a",
     "catalog.jsonl.gz": "75652786013b931d",
     "catalog_stats.json": "87ac308ce3ab9b3f",
-    "measure_next.json": "bc42a7f4688d5d26",
-    "needs.json": "4b3faeecb5d42146",
+    "measure_next.json": "dbe861c221e4d76d",
+    "needs.json": "d356de8fdfb6ec59",
     "source_artefacts.tsv": "efd24d2cf8eb3fdb",
     "target_roles.tsv": "eba59af50b33cfe8"
    },
@@ -7108,11 +7108,11 @@
    ],
    "exploratory_it7": "None. Not in the P3 universe (card-linked families were firewalled out of every method) and P3 tested a transcript module, not protein fate. P2: a class with a catalogued target row only for HDAC at enzyme level; no chaperone target row in ChEMBL, GtoPdb or DGIdb.",
    "inputs": {
-    "T1_cards": "d090323dcb20f923",
+    "T1_cards": "f0c61cbabd04f0a2",
     "T2_pertinence": "91e62b924fe30a2a",
     "T3_receipts": "a9c1bfdbae9b3483",
     "T4_needs": "9ae567485b16c45c",
-    "T5_pharmacology": "be0a401756e3e8c1",
+    "T5_pharmacology": "5a8cb0a3e0569a83",
     "T6_identity": "37847be0f29d1700"
    },
    "kind": "drug_class",
@@ -7408,7 +7408,7 @@
    ],
    "exploratory_it7": "None; outside the P3 universe and not a transcript question.",
    "inputs": {
-    "T1_cards": "789dd2c6c325a7ba",
+    "T1_cards": "29b109bbcdb313d8",
     "T2_pertinence": "a99cbab9e0538513",
     "T3_receipts": "49fbbcfad053678c",
     "T4_needs": "9ae567485b16c45c",
@@ -7661,7 +7661,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "5e12fe66aa37ba95",
+    "T1_cards": "26b7c035fd19335b",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "7f52a116621e2516",
     "T4_needs": "9ae567485b16c45c",
@@ -7892,7 +7892,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "6454518642f2f6bd",
+    "T1_cards": "be1fa6e6c10de191",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a21e0e1f6bb3f8b0",
     "T4_needs": "9ae567485b16c45c",
@@ -8122,7 +8122,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "5a36125327085675",
+    "T1_cards": "adabd06529b3ba69",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a21e0e1f6bb3f8b0",
     "T4_needs": "9ae567485b16c45c",
@@ -8388,7 +8388,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "56c5a7b807b9d1bc",
+    "T1_cards": "e77c023229b4fd58",
     "T2_pertinence": "e8ab801c472fdfe7",
     "T3_receipts": "f80b69650bd2dc15",
     "T4_needs": "aa528d3f09f497b0",
@@ -8744,7 +8744,7 @@
    ],
    "exploratory_it7": "None. Gene addition is not a compound question; P2 counts it as direction-evaluable by target only (zero signed records on the need target) and P3 did not touch it.",
    "inputs": {
-    "T1_cards": "19a4c3ccae5961f2",
+    "T1_cards": "c008f0654f148c77",
     "T2_pertinence": "59d15d3c06233d6c",
     "T3_receipts": "7331554d95d510be",
     "T4_needs": "87e24b6b4eb37de3",
@@ -9139,7 +9139,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "0264c7a24ae27c9a",
+    "T1_cards": "febfe06880775955",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "4c5d7ee4b7cf4a15",
     "T4_needs": "66cebf15a40b040e",
@@ -9370,7 +9370,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "046a12344d48b074",
+    "T1_cards": "e61d36ece5844649",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "23702ccfad676580",
     "T4_needs": "10a1be2af4314710",
@@ -9614,7 +9614,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "8021f5869df6eb0c",
+    "T1_cards": "c8ac7de5e0a15637",
     "T2_pertinence": "8e52657c67b7cf9d",
     "T3_receipts": "5153c7b40ba5d4bf",
     "T4_needs": "a7a80e55c71b1e22",
@@ -9901,7 +9901,7 @@
     "P_pharmacology": {
      "brain_penetration": "UNKNOWN",
      "human_exposure": "UNKNOWN",
-     "potency_with_assay_context": "NOT WWOX EVIDENCE, class level (HE ADV-098 batch 9, public databases, 2026-11-20): five non-lithium GSK-3 inhibitors were queried, with beta potencies in vitro from sub-nanomolar to micromolar depending on the document and assay (tideglusib also has bound-only rows above ten and above thirty microm…",
+     "potency_with_assay_context": "NOT WWOX EVIDENCE, class level (HE ADV-098 batch 9, public databases, 2026-11-20): five non-lithium GSK-3 inhibitors were queried, with beta potencies in vitro from sub-nanomolar to micromolar depending on the document and assay (tideglusib also has bound-only rows, greater-than values in the tens…",
      "record": "",
      "state": "not in the pharmacological comparison table; card text only (potency, exposure and nervous-system data UNKNOWN unless the card says otherwise)"
     },
@@ -9967,7 +9967,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "317f30dd61b40f91",
+    "T1_cards": "f0821d86712db0d3",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a9f84825678448d4",
     "T4_needs": "55ff62f47762bab4",
@@ -10253,7 +10253,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "70cbd9ddea5e1aad",
+    "T1_cards": "12c1c379d5096f2f",
     "T2_pertinence": "079230f81c69cb2e",
     "T3_receipts": "32f442fe385d762b",
     "T4_needs": "ac27518af19cc333",
@@ -10545,7 +10545,7 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, minimum detectable effect about rho 0.15, independently verified): NO ADDED VALUE of a signed external network (rho 0.047) or a WWOX-enriched network (difference -0.0015) for ranking compounds by opposition of the six-gene module; the signature route is effect not detected, not excluded (rho 0.143, 0.007 under the 0.15 threshold, 90 pe…",
    "inputs": {
-    "T1_cards": "1937f3379ab2fcc2",
+    "T1_cards": "669d1bd28472f478",
     "T2_pertinence": "1959a04e90dbf178",
     "T3_receipts": "b42b2dd1532d7c77",
     "T4_needs": "a3face7aa0d2e275",
@@ -10943,7 +10943,7 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, independently verified): the same result as CMP-04 - network routes NO ADDED VALUE, signature route not detected and not excluded (weak positive counter-evidence: lower bound 0.039, top-decile hit rate 15 percent); module transfer inconclusive (null 95th percentile 0.389 and p 0.060 on the producer's draw, 0.396 and 0.0595 on the verif…",
    "inputs": {
-    "T1_cards": "041e25346c3b91ad",
+    "T1_cards": "b940d98cf4191aa2",
     "T2_pertinence": "4f588d870d868008",
     "T3_receipts": "667792ea7ea6b16c",
     "T4_needs": "364bca1d317075b9",
@@ -11359,7 +11359,7 @@
    ],
    "exploratory_it7": "None. A diet has no compound target row, so neither P2 method applies, and the P3 negative says nothing about it.",
    "inputs": {
-    "T1_cards": "bdfbd3f3fbb27ffd",
+    "T1_cards": "e01c3b40d8e92e0c",
     "T2_pertinence": "d95f7e8dcd00a63d",
     "T3_receipts": "cbd235b7004b281a",
     "T4_needs": "744c0fd8813698d6",
@@ -11682,9 +11682,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "e5ebee0a4d005e0d",
+    "T1_cards": "0a2b2ff124b7a885",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "5814cc40fa21030d",
+    "T3_receipts": "e8b228bc2fe176d4",
     "T4_needs": "c2293d59cfe3febe",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "c9cae65ddbc78cd7"
@@ -11766,9 +11766,11 @@
    ],
    "pmids": [
     "30361190",
-    "36537114"
+    "34268881",
+    "36537114",
+    "37566028"
    ],
-   "receipts_on_cited_pmids": 12,
+   "receipts_on_cited_pmids": 35,
    "research_objective": "",
    "tracks": [
     "A"
@@ -11816,7 +11818,7 @@
       "feasibility": "not stated",
       "kind": "",
       "need": "",
-      "question": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it.",
+      "question": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it. 2026-12-06 (ADV-572): answered for the held corpus as a negative (Steinberg 2021 and the 682 held WWOX full texts hold no cannabidiol test); the 2026-10-21 PubMed and Europe PMC queries were not repeated, so never tested is not claimed.",
       "would_change": ""
      },
      "next_priority": {
@@ -11865,12 +11867,12 @@
    ],
    "caveats": {
     "counter": [
-     "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited at about 0.03 to 0.06 mM, about 4 to 8 times BELOW the shaded band (about 0.25 to 0.9 mM), while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses at about 0.4 to 1 mM, inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes.",
+     "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited BELOW the shaded band, while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes.",
      "IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged."
     ],
     "limit": [
      "same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide",
-     "ethosuximide T-type potency in ChEMBL is above 5 mM (screening bound) or 600 uM with target unspecified, against a labelled plasma range of about 283 to 708 uM: T-type mediation of the observed effect is not measured"
+     "ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured"
     ],
     "note": [
      "the one outside-WWOX harm row is class-level (other T-type blockers lowered progenitor viability; ethosuximide was not tested), not ethosuximide data",
@@ -11986,7 +11988,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "1db800f1ac544114",
+    "T1_cards": "c49b507565a1e100",
     "T2_pertinence": "8b0a047e9ce40434",
     "T3_receipts": "1549a3586fb30425",
     "T4_needs": "503be10cec75e346",
@@ -12158,12 +12160,12 @@
     "partial": {
      "caveat_limits": [
       "same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide",
-      "ethosuximide T-type potency in ChEMBL is above 5 mM (screening bound) or 600 uM with target unspecified, against a labelled plasma range of about 283 to 708 uM: T-type mediation of the observed effect is not measured"
+      "ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured"
      ],
      "contested": false,
      "counter_needs": [],
      "counter_statements": [
-      "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited at about 0.03 to 0.06 mM, about 4 to 8 times BELOW the shaded band (about 0.25 to 0.9 mM), while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses at about 0.4 to 1 mM, inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes.",
+      "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited BELOW the shaded band, while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes.",
       "IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged."
      ],
      "criteria_not_met": [
@@ -12208,7 +12210,7 @@
        "benefit": 1
       }
      },
-     "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is above 5 mM (screening bound) or 600 uM with target unspecified, against a labelled plasma range of about 283 to 708 uM: T-type mediation of the observed effect is not measured",
+     "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured",
      "member": true,
      "next": {
       "date": "2026-10-29",
@@ -12338,7 +12340,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "6ee9f5c0ee07b4c4",
+    "T1_cards": "268e0c72f60418bc",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -12586,7 +12588,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "28c9677ca9d3c25b",
+    "T1_cards": "bde705568f2c93fc",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c6f1eac92273394f",
     "T4_needs": "e47c99263fff82cc",
@@ -12912,7 +12914,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "bc2b3f855610630c",
+    "T1_cards": "aa334d9a2d00a27d",
     "T2_pertinence": "40d3f822d9a26184",
     "T3_receipts": "02f2f8c92de9c960",
     "T4_needs": "614b4e0a41c6a227",
@@ -13478,7 +13480,7 @@
    ],
    "exploratory_it7": "None from P3 (a receptor-physiology question, not a transcript module; memantine and perampanel are card-linked and firewalled). P2: memantine and perampanel are usable by the network method (signed antagonist actions on GRIN and GRIA targets) and have no neural LINCS signature, so the signature method does not apply; the need has 179 linked records by targ…",
    "inputs": {
-    "T1_cards": "1f645ff6fe0bd189",
+    "T1_cards": "2e67fb0107914ebd",
     "T2_pertinence": "4744af9e5e721d31",
     "T3_receipts": "9d4ddf41eadd93b2",
     "T4_needs": "a9f2ecba72fedb1c",
@@ -13933,7 +13935,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "b4379255bd412631",
+    "T1_cards": "1e2cf88cbda1d834",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "fbaa23d16ae15f96",
     "T4_needs": "c3cb663b4a8f81ca",
@@ -14186,7 +14188,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "70e9062814585c1a",
+    "T1_cards": "be54ccb2becad334",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "b94f264e72a12065",
     "T4_needs": "6cb13a89d47f10ac",
@@ -14519,7 +14521,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "595b7cc99b89715d",
+    "T1_cards": "be5d66d06132cda2",
     "T2_pertinence": "db0343ccb25dda32",
     "T3_receipts": "dfcdffb68d24aab3",
     "T4_needs": "f8af163a656e7af1",
@@ -14762,7 +14764,7 @@
      "IT12 P2.2 (dated 2026-10-31): the only WWOX link of apinocaltamide is the ethosuximide result, and that result should not be carried to apinocaltamide as T-type evidence: ethosuximide has a measured non-T-type target (GIRK) inside or below the labelled plasma range in oocytes (PMID 37275776 Fig 7B), and T-type mediation is not measured in any Wwox system. Group G4a is unchanged."
     ],
     "limit": [
-     "the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is above 5 mM or 600 uM with no target against a labelled plasma range of about 283 to 708 uM; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration"
+     "the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration"
     ],
     "note": [
      "IT28 (compare_it28_p9_20261105): the proposed pair is a convergence and selectivity contrast, not an efficacy comparison; isoform potency, CNS exposure and hERG/QT values are missing for the pair, and Cav3 deletions diverge across models (protective, aggravating, no rescue), so the isoforms are not interchangeable."
@@ -14874,7 +14876,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "d0a982ba9bbc3b79",
+    "T1_cards": "8cff149946a407b4",
     "T2_pertinence": "904f40dca9a2c7f5",
     "T3_receipts": "e459b4b2b485416e",
     "T4_needs": "503be10cec75e346",
@@ -15036,7 +15038,7 @@
     },
     "partial": {
      "caveat_limits": [
-      "the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is above 5 mM or 600 uM with no target against a labelled plasma range of about 283 to 708 uM; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration"
+      "the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration"
      ],
      "contested": false,
      "counter_needs": [],
@@ -15080,7 +15082,7 @@
       "wwox_null_harm_mixed": 0,
       "wwox_signs": {}
      },
-     "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is above 5 mM or 600 uM with no target against a labelled plasma range of about 283 to 708 uM; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
+     "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
      "member": true,
      "next": {
       "date": "2026-10-29",
@@ -15211,7 +15213,7 @@
    ],
    "exploratory_it7": "None from P3 (not the glycolysis module). P2: the need is exploration-only (direction uncertain) with 521 linked records by target association, 331 usable by the network method and 4 neural-signature records among them; association only, no direction toward a need, nothing evaluated.",
    "inputs": {
-    "T1_cards": "3e55bd9b7931272a",
+    "T1_cards": "2fb80bdff9859758",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5179a9b366884ed6",
     "T4_needs": "34001ad580d89a15",
@@ -15508,11 +15510,11 @@
    ],
    "exploratory_it7": "None. An ion has no signed target row for the network method and no neural LINCS perturbation; the P3 negative does not apply.",
    "inputs": {
-    "T1_cards": "5e1d6923b689238d",
+    "T1_cards": "06e74ea85e38721f",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "034a0fad77cc0480",
     "T4_needs": "a9f2ecba72fedb1c",
-    "T5_pharmacology": "219331179cc8894b",
+    "T5_pharmacology": "9644dfa436726655",
     "T6_identity": "bafc117d5dd84908"
    },
    "kind": "nutrient_ion",
@@ -15837,7 +15839,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "02665d2c13b3e888",
+    "T1_cards": "f0c45a33c0f4e33a",
     "T2_pertinence": "419afd58578b735f",
     "T3_receipts": "86c25bf178bed40c",
     "T4_needs": "bbaa10de8747dfa1",
@@ -16167,7 +16169,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "d560da6f8f5374ce",
+    "T1_cards": "401ec19ec4f58a3c",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -16329,7 +16331,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "6e7e7e98bc8540d3",
+    "T1_cards": "6d55bb7f934d4c4e",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "fa46a8a1dbda3eda",
     "T4_needs": "e8f542e80e326fc9",
@@ -16489,7 +16491,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "7705b1f2c3bf5937",
+    "T1_cards": "4c8ab1674c204ecc",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c124efeb8d5edb82",
     "T4_needs": "97e5657152aa720b",
@@ -16682,7 +16684,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "e524db1092d4a86c",
+    "T1_cards": "bc47e3ee4447eb47",
     "T2_pertinence": "1d8e37b50e10f4e0",
     "T3_receipts": "aadbc8917409b621",
     "T4_needs": "04b598094105956f",
@@ -17138,7 +17140,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "1db26b4d462ad5f0",
+    "T1_cards": "0b73fb8b291b401f",
     "T2_pertinence": "403956ddfaf8ef49",
     "T3_receipts": "4639fb639b23f0c7",
     "T4_needs": "492f1e05d520cfd1",

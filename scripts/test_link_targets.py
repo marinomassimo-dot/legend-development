@@ -162,6 +162,7 @@ class LinkTargetTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.files = markdown_files()
+        cls.known = set(cls.files)  # membership only: `in cls.files` was 55 million Path comparisons, most of this suite's time (HE 2026-12-06)
         cls.by_name: dict[str, list[Path]] = {}
         for path in cls.files:
             for key in {path.name.casefold(), path.stem.casefold()}:
@@ -172,7 +173,7 @@ class LinkTargetTests(unittest.TestCase):
         candidates = [
             candidate
             for candidate in (direct, direct.with_suffix(".md"))
-            if candidate in self.files
+            if candidate in self.known
         ]
         if candidates:
             return list(dict.fromkeys(candidates))

@@ -6,7 +6,7 @@ const navigatorMap = (() => {
   const palette = ['#18786c', '#ac6035', '#7463a1', '#3c76a0', '#947121', '#ad536b', '#586860'];
   const families = [
     [
-      'Composti e interventi',
+      'Compounds and interventions',
       [
         'compound',
         'compound comparison',
@@ -17,15 +17,15 @@ const navigatorMap = (() => {
       ],
     ],
     [
-      'Modelli e meccanismi',
+      'Models and mechanisms',
       ['working_model', 'meccanismo', 'experimental context', 'osservazione WWOX', 'evidence chain'],
     ],
     [
-      'Affermazioni',
-      ['drug assertions', 'disease assertions', 'claim_registry', 'relation candidate', 'annotazione del curatore'],
+      'Claims',
+      ['drug assertions', 'disease assertions', 'claim_registry', 'relation candidate', 'curator annotation'],
     ],
     [
-      'Studi e passaggi',
+      'Studies and passages',
       [
         'source locator',
         'paper evidence',
@@ -37,7 +37,7 @@ const navigatorMap = (() => {
       ],
     ],
     [
-      'Domande e ricerca',
+      'Questions and research',
       [
         'open question',
         'research need',
@@ -52,7 +52,7 @@ const navigatorMap = (() => {
       ],
     ],
     [
-      'Dossier e documenti',
+      'Dossiers and documents',
       [
         'compound dossier',
         'dossier section',
@@ -62,16 +62,16 @@ const navigatorMap = (() => {
         'research record',
       ],
     ],
-    ['Strumenti e altri record', []],
+    ['Tools and other records', []],
   ];
   const signs = {
-    INCREASE: '↑ Aumento',
-    DECREASE: '↓ Diminuzione',
-    NO_CHANGE: '= Invariato',
-    UNKNOWN: '? Direzione ignota',
+    INCREASE: '↑ Increase',
+    DECREASE: '↓ Decrease',
+    NO_CHANGE: '= Unchanged',
+    UNKNOWN: '? Unknown direction',
   };
   const familyIndex = new Map(families.flatMap(([_, kinds], i) => kinds.map((k) => [k, i])));
-  const groupNames = { biology: [...domains.map((d) => d[1]), 'Altri temi'], kind: families.map((f) => f[0]) };
+  const groupNames = { biology: [...domains.map((d) => d[1]), 'Other topics'], kind: families.map((f) => f[0]) };
   const records = new Map(),
     layers = new Map(),
     loopCache = new Map();
@@ -135,9 +135,9 @@ const navigatorMap = (() => {
   function mapLabel(n, relativeTo = '') {
     const d = n.details || {};
     if (n.kind === 'private working rank' && d.goal && d.scenario) {
-      const goal = { crisi: 'Epilessia', sviluppo: 'Sviluppo' }[d.goal] || d.goal;
+      const goal = { crisi: 'Epilepsy', sviluppo: 'Development' }[d.goal] || d.goal;
       const scenario =
-        { base: 'base', meccanismo_preclinico: 'meccanismo', accesso_e_fattibilita: 'accesso' }[d.scenario] ||
+        { base: 'base', meccanismo_preclinico: 'mechanism', accesso_e_fattibilita: 'access' }[d.scenario] ||
         d.scenario;
       return (relativeTo === n.label ? '' : n.label + ' · ') + goal + ' · ' + scenario;
     }
@@ -159,40 +159,40 @@ const navigatorMap = (() => {
     return n.label;
   }
   function typeLabel(n) {
-    if (n.kind === 'private working rank') return 'Rango ' + (n.details.rank || '–');
+    if (n.kind === 'private working rank') return 'Rank ' + (n.details.rank || '–');
     return (
       {
-        'private ranked compound': 'Composto SCI_CODEX',
-        'private dossier reference': 'Dossier del laboratorio',
+        'private ranked compound': 'SCI_CODEX compound',
+        'private dossier reference': 'Lab dossier',
         'compound dossier': 'Dossier',
-        'source document': 'Documento',
-        'research strand': 'Filone di ricerca',
-        'paper evidence': 'Scheda di studio',
-        'source locator': 'Passaggio della fonte',
-        'experimental context': 'Contesto sperimentale',
-        'drug assertions': 'Affermazione sul composto',
-        'disease assertions': 'Affermazione sulla malattia',
-        'compound comparison': 'Confronto fra composti',
-      }[n.kind] || n.kind
+        'source document': 'Document',
+        'research strand': 'Research strand',
+        'paper evidence': 'Study record',
+        'source locator': 'Source passage',
+        'experimental context': 'Experimental context',
+        'drug assertions': 'Compound claim',
+        'disease assertions': 'Disease claim',
+        'compound comparison': 'Compound comparison',
+      }[n.kind] || displayTerm(n.kind)
     );
   }
   const edgeMark = (e) =>
     ({
-      contradicts: '! Prova contraria',
-      qualifies: '≈ Precisazione',
-      'declared evidence': 'Prova citata',
-      'working evaluation of': 'Valutazione di',
-      'catalogued dossier association': 'Dossier associato',
-      'dossier evidence': 'Fonte del dossier',
-      'located in paper': 'Passaggio in',
-      'same registered name': 'Stesso nome',
-      'listed under': 'Classificato in',
-      'PMID mentioned': 'PMID citato',
-      'extracted from': 'Estratto da',
-      inferenza: 'Inferenza',
-      associazione: 'Associazione',
-      'navigation only': 'Rimando di navigazione',
-    })[e.r] || e.r;
+      contradicts: '! Contrary evidence',
+      qualifies: '≈ Limitation',
+      'declared evidence': 'Cited evidence',
+      'working evaluation of': 'Evaluation of',
+      'catalogued dossier association': 'Associated dossier',
+      'dossier evidence': 'Dossier source',
+      'located in paper': 'Passage in',
+      'same registered name': 'Same registered name',
+      'listed under': 'Classified in',
+      'PMID mentioned': 'PMID cited',
+      'extracted from': 'Extracted from',
+      inferenza: 'Inference',
+      associazione: 'Association',
+      'navigation only': 'Navigation link',
+    })[e.r] || displayTerm(e.r);
   const edgeColor = (e) =>
     ({ contradicts: '#a13f40', qualifies: '#915f20', inferenza: '#725a96', associazione: '#387d88' })[e.r] ||
     '#73847a';
@@ -251,10 +251,10 @@ const navigatorMap = (() => {
     const band = make('div', '');
     band.className = 'nv-nav';
     box.append(band);
-    action('←', () => set(page - 1), band).setAttribute('aria-label', 'Pagina precedente');
+    action('←', () => set(page - 1), band).setAttribute('aria-label', 'Previous page');
     band.lastChild.disabled = page === 0;
     band.append(make('small', page * size + 1 + '–' + Math.min((page + 1) * size, count) + ' / ' + count));
-    action('→', () => set(page + 1), band).setAttribute('aria-label', 'Pagina successiva');
+    action('→', () => set(page + 1), band).setAttribute('aria-label', 'Next page');
     band.lastChild.disabled = (page + 1) * size >= count;
   }
   function nodeRow(box, id, detail = '') {
@@ -269,16 +269,19 @@ const navigatorMap = (() => {
   }
   function edgeDetail(e) {
     side.append(make('h3', edgeMark(e)));
-    nodeRow(side, e.a, 'Origine');
-    nodeRow(side, e.b, 'Destinazione');
-    side.append(make('p', 'Relazione registrata: ' + e.r), make('p', 'Fonte: ' + (e.basis || 'non indicata')));
+    nodeRow(side, e.a, 'Source node');
+    nodeRow(side, e.b, 'Target node');
+    side.append(
+      make('p', 'Recorded relationship: ' + displayTerm(e.r)),
+      make('p', 'Source: ' + (e.basis || 'unspecified')),
+    );
     const ref =
       /^(disease-models\/[^#:]+?|framework\/[^#:]+?|ledger\/[^#:]+?)\.(md|jsonl?|tsv|csv|py)(?=[:#]|$)(?:[:#]L?(\d+))?/.exec(
         e.basis,
       );
     if (ref && !ref[1].split('/').includes('..')) {
       const file = ref[1] + '.' + ref[2];
-      const link = make('a', ref[3] ? 'Apri la fonte alla riga ' + ref[3] : 'Apri il documento sorgente');
+      const link = make('a', ref[3] ? 'Open source at line ' + ref[3] : 'Open source document');
       link.href =
         'https://github.com/marinomassimo-dot/legend-development/blob/' +
         g.commit +
@@ -347,7 +350,7 @@ const navigatorMap = (() => {
         ];
     canvas.replaceChildren();
     canvas.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
-    canvas.setAttribute('aria-label', 'Vista d’insieme per ' + el('nv-lens').selectedOptions[0].textContent);
+    canvas.setAttribute('aria-label', 'Overview by ' + el('nv-lens').selectedOptions[0].textContent);
     const focus = current ? records.get(current)[lens] : [];
     for (const [key, items] of pairs) {
       const [a, b] = key.split('/').map(Number),
@@ -365,7 +368,7 @@ const navigatorMap = (() => {
       canvas.append(
         control(
           [line, svg('path', { d, class: 'nv-hit' })],
-          groups[a].name + ' ↔ ' + groups[b].name + ' · ' + items.length + ' relazioni',
+          groups[a].name + ' ↔ ' + groups[b].name + ' · ' + items.length + ' relationships',
           () => enterBridge(key),
         ),
       );
@@ -395,12 +398,12 @@ const navigatorMap = (() => {
         textAt(
           x,
           y + r + 17 + lines.length * 15,
-          (here ? '● Qui · ' : '') + c.ids.length.toLocaleString('it') + ' record',
+          (here ? '● You are here · ' : '') + c.ids.length.toLocaleString('en') + ' record',
           'nv-small',
         ),
       );
       canvas.append(
-        control(shapes, c.name + ' · ' + c.ids.length + ' record' + (here ? ' · posizione attuale' : ''), () =>
+        control(shapes, c.name + ' · ' + c.ids.length + ' record' + (here ? ' · current position' : ''), () =>
           enterGroup(c.i),
         ),
       );
@@ -426,9 +429,9 @@ const navigatorMap = (() => {
     }
     el('nv-key').textContent =
       (lens === 'biology'
-        ? 'Domini riconosciuti nel titolo; un record può comparire in più domini. '
-        : 'Gruppi per tipo di record. ') +
-      'I punti aprono singoli record. Le linee riuniscono i collegamenti registrati fra gruppi.';
+        ? 'Domains are matched in the title. A record can appear in more than one domain. '
+        : 'Groups are organized by record type. ') +
+      'Open a dot to see its record. Lines combine recorded connections between groups.';
   }
   function groupPageSize() {
     return mobile.matches ? 6 : 8;
@@ -444,7 +447,7 @@ const navigatorMap = (() => {
       h = narrow ? 510 : 454;
     canvas.replaceChildren();
     canvas.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
-    canvas.setAttribute('aria-label', 'Record del gruppo ' + c.name);
+    canvas.setAttribute('aria-label', 'Records in ' + c.name);
     canvas.append(
       svg('ellipse', {
         cx: w / 2,
@@ -489,16 +492,16 @@ const navigatorMap = (() => {
       const lines = wrap(mapLabel(n), narrow ? 107 : 170, 2);
       lines.forEach((s, i) => shapes.push(textAt(x, y + 24 + i * 14, s)));
       if (effect(id) || here)
-        shapes.push(textAt(x, y + 25 + lines.length * 14, (here ? '● Qui ' : '') + effect(id), 'nv-small'));
+        shapes.push(textAt(x, y + 25 + lines.length * 14, (here ? '● You are here ' : '') + effect(id), 'nv-small'));
       canvas.append(control(shapes, n.label + ' · ' + n.kind, () => pick(id)));
     }
     const lines = wrap(c.name, narrow ? 135 : 195, 2);
     lines.forEach((s, i) => canvas.append(textAt(w / 2, h / 2 + i * 16, s)));
     el('nv-key').textContent =
       ids.length +
-      ' record su ' +
-      c.ids.length.toLocaleString('it') +
-      ' nel gruppo. Le linee interne corrispondono a relazioni registrate. Cambia pagina per esplorare gli altri record.';
+      ' records out of ' +
+      c.ids.length.toLocaleString('en') +
+      ' in this group. Lines show recorded relationships. Change pages to see more records.';
   }
   function neighborhood(id) {
     const near = new Map();
@@ -571,7 +574,7 @@ const navigatorMap = (() => {
     canvas.classList.toggle('nv-expanded', Boolean(expanded));
     canvas.replaceChildren();
     canvas.setAttribute('viewBox', '0 0 ' + w + ' ' + (expanded?.height || h));
-    canvas.setAttribute('aria-label', 'Intorno a ' + g.nodes[current].label);
+    canvas.setAttribute('aria-label', 'Around ' + g.nodes[current].label);
     const defs = svg('defs');
     const marker = svg('marker', {
       id: 'nv-arrow',
@@ -587,7 +590,7 @@ const navigatorMap = (() => {
     canvas.append(defs);
     if (expanded) {
       canvas.append(svg('path', { d: 'M20 ' + h + 'H' + (w - 20), stroke: '#c7d6c9' }));
-      canvas.append(textAt(cx, h + 17, 'Rami aperti', 'nv-small'));
+      canvas.append(textAt(cx, h + 17, 'Open branches', 'nv-small'));
     }
     canvas.append(
       svg('ellipse', {
@@ -711,11 +714,11 @@ const navigatorMap = (() => {
       const lineWidth = narrow ? 100 : 165,
         lines = wrap(mapLabel(n, here ? '' : g.nodes[current].label), lineWidth, 2);
       for (const [j, s] of lines.entries()) shapes.push(textAt(x, y + r + 17 + j * 14, s));
-      const below = [here ? '● Qui' : '', effect(id) || typeLabel(n)].filter(Boolean).join(' · ');
+      const below = [here ? '● You are here' : '', effect(id) || typeLabel(n)].filter(Boolean).join(' · ');
       if (below) shapes.push(textAt(x, y + r + 18 + lines.length * 14, below, 'nv-small'));
       const point = control(
         shapes,
-        (here ? 'Posizione attuale · ' : '') + n.label + ' · ' + n.kind + (effect(id) ? ' · ' + effect(id) : ''),
+        (here ? 'Current position · ' : '') + n.label + ' · ' + n.kind + (effect(id) ? ' · ' + effect(id) : ''),
         () => {
           if (here) {
             inspected = null;
@@ -733,7 +736,7 @@ const navigatorMap = (() => {
             svg('circle', { cx: x + 17, cy: y - 15, r: 8, fill: opened ? '#25654e' : '#fff', stroke: '#25654e' }),
             textAt(x + 17, y - 11.6, opened ? '−' : '+', opened ? 'nv-plus-open' : 'nv-plus'),
           ],
-          (opened ? 'Chiudi ramo di ' : 'Espandi vicini di ') + mapLabel(n),
+          (opened ? 'Collapse branch for ' : 'Expand neighbors of ') + mapLabel(n),
           () => {
             toggleBranch(id);
             [...canvas.querySelectorAll('[data-expansion]')].find((item) => item.dataset.expansion === id)?.focus();
@@ -745,7 +748,7 @@ const navigatorMap = (() => {
       }
     }
     el('nv-key').textContent =
-      'Freccia: verso registrato · ↔ associazione · ? inferenza · ! prova contraria · ≈ precisazione. ↑ e ↓ indicano il verso dell’esito dichiarato nel record.';
+      'Arrow: recorded direction · ↔ association · ? inference · ! contrary evidence · ≈ limitation. ↑ and ↓ show the recorded outcome direction.';
     return { near, ids, npage };
   }
   // Expansions belong to the current anchor. Opening one does not navigate away.
@@ -787,7 +790,10 @@ const navigatorMap = (() => {
     );
     button.dataset.expansion = id;
     button.className = 'nv-expand';
-    button.setAttribute('aria-label', (opened ? 'Chiudi ramo di ' : 'Espandi vicini di ') + mapLabel(g.nodes[id]));
+    button.setAttribute(
+      'aria-label',
+      (opened ? 'Collapse branch for ' : 'Expand neighbors of ') + mapLabel(g.nodes[id]),
+    );
     button.setAttribute('aria-pressed', String(opened));
   }
   function neighborRow(box, id, label = '') {
@@ -799,7 +805,7 @@ const navigatorMap = (() => {
   }
   function renderBranches(box) {
     if (!branches.size) return;
-    const heading = make('h3', 'Rami aperti · ' + branches.size);
+    const heading = make('h3', 'Open branches · ' + branches.size);
     heading.id = 'nv-branches-title';
     box.append(heading);
     const start = branchPage * expandedPageSize;
@@ -807,7 +813,7 @@ const navigatorMap = (() => {
       const group = make('section', '');
       group.className = 'nv-branch';
       box.append(group);
-      neighborRow(group, id, 'Ramo aperto');
+      neighborRow(group, id, 'Open branch');
       const list = branchNeighbors(id);
       const size = branchSize();
       for (const dst of list.slice(page * size, (page + 1) * size)) {
@@ -854,11 +860,11 @@ const navigatorMap = (() => {
     return { pairs, height: top + visible.length * rowHeight };
   }
   const lateralFields = {
-    all: 'Tutti i campi',
-    title: 'Titolo o identificativo',
-    target: 'Bersaglio',
-    model: 'Modello o contesto',
-    endpoint: 'Esito',
+    all: 'All fields',
+    title: 'Title or identifier',
+    target: 'Target',
+    model: 'Model or context',
+    endpoint: 'Outcome',
   };
   function renderLateral(box, nearby) {
     const panel = make('details', '');
@@ -867,9 +873,9 @@ const navigatorMap = (() => {
     panel.ontoggle = () => {
       lateral.open = panel.open;
     };
-    panel.append(make('summary', 'Cerca richiami laterali'));
+    panel.append(make('summary', 'Find related mentions'));
     const form = make('form', '');
-    const label = make('label', 'Bersaglio, modello o esito');
+    const label = make('label', 'Target, model, or outcome');
     label.htmlFor = 'nv-lateral-term';
     const input = document.createElement('input');
     input.type = 'search';
@@ -877,13 +883,13 @@ const navigatorMap = (() => {
     input.value = lateral.query;
     input.required = true;
     const field = document.createElement('select');
-    field.setAttribute('aria-label', 'Campo del richiamo');
+    field.setAttribute('aria-label', 'Matching field');
     for (const [value, name] of Object.entries(lateralFields)) field.add(new Option(name, value));
     field.value = lateral.field;
     const output = make('div', '');
     output.setAttribute('aria-live', 'polite');
     output.className = 'nv-lateral-results';
-    const submit = make('button', 'Cerca');
+    const submit = make('button', 'Search');
     submit.type = 'submit';
     form.append(label, input, field, submit);
     panel.append(form, output);
@@ -917,7 +923,7 @@ const navigatorMap = (() => {
             Number(b.fields.length === 1 && b.fields[0] === 'title') || compareIds(a.id, b.id),
       );
       output.append(
-        make('p', matches.length + ' richiami testuali per «' + lateral.query + '». Apri la fonte per valutarli.'),
+        make('p', matches.length + ' text matches for “' + lateral.query + '”. Open a source to assess the match.'),
       );
       const size = 5;
       for (const match of matches.slice(lateral.page * size, (lateral.page + 1) * size)) {
@@ -990,7 +996,7 @@ const navigatorMap = (() => {
   function renderSide() {
     side.replaceChildren();
     if (inspected) {
-      action('← Torna', () => {
+      action('← Back', () => {
         inspected = null;
         renderSide();
       });
@@ -1000,13 +1006,13 @@ const navigatorMap = (() => {
     if (view === 'atlas') {
       const { groups, pairs } = layer();
       if (signedView) {
-        action('← Tutti i gruppi', () => {
+        action('← All groups', () => {
           signedView = '';
           render();
         });
-        side.append(make('h3', 'Direzione dell’esito'));
+        side.append(make('h3', 'Outcome direction'));
         const select = document.createElement('select');
-        select.setAttribute('aria-label', 'Direzione dichiarata');
+        select.setAttribute('aria-label', 'Recorded direction');
         for (const [k, v] of Object.entries(signs)) select.add(new Option(v, k));
         select.value = signedView;
         select.onchange = () => {
@@ -1016,33 +1022,33 @@ const navigatorMap = (() => {
         };
         side.append(select);
         const list = withSign.filter((n) => n.details.direction === signedView);
-        side.append(make('p', list.length + ' record con direzione dichiarata.'));
+        side.append(make('p', list.length + ' records with that direction.'));
         pagedRows(list, (n) => nodeRow(side, n.id, n.details.endpoint));
         return;
       }
       if (bridge !== null) {
         const [a, b] = bridge.split('/').map(Number),
           es = pairs.get(bridge) || [];
-        action('← Tutti i gruppi', () => {
+        action('← All groups', () => {
           clearChoice();
           render();
         });
         side.append(
           make('h3', groups[a].name + ' ↔ ' + groups[b].name),
-          make('p', es.length + ' relazioni fra record dei due gruppi.'),
+          make('p', es.length + ' relationships between these groups.'),
         );
         pagedRows(es, (e) => edgeRow(side, e));
         return;
       }
       if (group !== null) {
         const c = groups[group];
-        action('← Tutti i gruppi', () => {
+        action('← All groups', () => {
           clearChoice();
           render();
         });
         side.append(
           make('h3', c.name),
-          make('p', c.ids.length.toLocaleString('it') + ' record. Scegli da dove entrare.'),
+          make('p', c.ids.length.toLocaleString('en') + ' records. Choose a starting point.'),
         );
         const size = groupPageSize();
         for (const id of c.ids.slice(sidePage * size, (sidePage + 1) * size)) nodeRow(side, id);
@@ -1059,12 +1065,12 @@ const navigatorMap = (() => {
         );
         return;
       }
-      side.append(make('h3', 'Esplora i gruppi'));
+      side.append(make('h3', 'Explore the groups'));
       for (const c of groups)
         if (c.ids.length)
-          row(side, c.name, c.ids.length.toLocaleString('it') + ' record', () => enterGroup(c.i), palette[c.i]);
+          row(side, c.name, c.ids.length.toLocaleString('en') + ' record', () => enterGroup(c.i), palette[c.i]);
       if (withSign.length)
-        action('Esplora gli esiti ↑ ↓ = ?', () => {
+        action('Explore outcomes ↑ ↓ = ?', () => {
           signedView = 'INCREASE';
           sidePage = 0;
           renderSide();
@@ -1074,27 +1080,27 @@ const navigatorMap = (() => {
     const n = g.nodes[current];
     if (!n) return;
     if (cycle) {
-      action('← Intorno al record', () => {
+      action('← Record neighborhood', () => {
         cycle = null;
         render();
       });
       side.append(
-        make('h3', 'Ciclo di ' + cycle.length + ' relazioni'),
-        make('p', 'Le frecce tornano al punto di partenza. Ogni passaggio conserva il significato della fonte.'),
+        make('h3', 'Cycle of ' + cycle.length + ' relationships'),
+        make('p', 'Arrows lead back to the starting record. Each step retains the source’s meaning.'),
       );
       cycle.forEach((e) => edgeRow(side, e));
       return;
     }
     if (loopList) {
-      action('← Intorno al record', () => {
+      action('← Record neighborhood', () => {
         loopList = null;
         renderSide();
       });
-      side.append(make('h3', 'Cicli diretti attraverso questo record'));
+      side.append(make('h3', 'Directed cycles through this record'));
       loopList.found.forEach((path, i) =>
         row(
           side,
-          '↻ ' + path.length + ' passaggi',
+          '↻ ' + path.length + ' hops',
           path
             .map((e) => g.nodes[e.a].label)
             .concat(n.label)
@@ -1108,7 +1114,7 @@ const navigatorMap = (() => {
       side.append(
         make(
           'p',
-          'Ricerca locale fino a quattro passaggi, sei esempi al massimo. Un ritorno fra documenti può essere un rimando bibliografico.',
+          'Search covers up to four hops and shows up to six examples. Document cycles can reflect citation links.',
         ),
       );
       return;
@@ -1120,7 +1126,7 @@ const navigatorMap = (() => {
     side.append(bar);
     const pinned = pins.includes(current);
     action(
-      pinned ? 'Rimuovi segnalibro' : 'Segna questo punto',
+      pinned ? 'Remove bookmark' : 'Bookmark this point',
       () => {
         pins = pinned ? pins.filter((id) => id !== current) : [...pins, current];
         renderTrail();
@@ -1128,7 +1134,7 @@ const navigatorMap = (() => {
       },
       bar,
     ).setAttribute('aria-pressed', String(pinned));
-    const deep = make('a', 'Apri scheda e fonti ↓');
+    const deep = make('a', 'Open record and sources ↓');
     deep.href = '#details-title';
     deep.onclick = (ev) => {
       ev.preventDefault();
@@ -1139,7 +1145,7 @@ const navigatorMap = (() => {
     const loopInfo = loops(current);
     if (loopInfo.found.length)
       action(
-        '↻ ' + loopInfo.found.length + (loopInfo.limited ? ' o più' : '') + ' cicli trovati',
+        '↻ ' + loopInfo.found.length + (loopInfo.limited ? ' or more' : '') + ' cycles found',
         () => {
           loopList = loopInfo;
           renderSide();
@@ -1150,21 +1156,19 @@ const navigatorMap = (() => {
       bar.append(
         make(
           'small',
-          loopInfo.limited
-            ? 'Nessun ciclo trovato entro il limite di ricerca.'
-            : 'Nessun ciclo trovato entro quattro passaggi.',
+          loopInfo.limited ? 'No cycle found within the search limit.' : 'No cycle found within four hops.',
         ),
       );
     renderLateral(side, near);
-    side.append(make('h3', 'Dintorni · ' + near.size + ' vicini'));
+    side.append(make('h3', 'Neighborhood · ' + near.size + ' neighbors'));
     const select = document.createElement('select');
-    select.setAttribute('aria-label', 'Vicini da mostrare');
+    select.setAttribute('aria-label', 'Neighbors to show');
     for (const [k, v] of Object.entries({
-      all: 'Tutti i vicini',
-      in: 'Collegamenti entranti',
-      out: 'Collegamenti uscenti',
-      effect: 'Esiti con direzione',
-      contrast: 'Contraddizioni e precisazioni',
+      all: 'All neighbors',
+      in: 'Incoming links',
+      out: 'Outgoing links',
+      effect: 'Outcomes with a direction',
+      contrast: 'Contradictions and limitations',
     }))
       select.add(new Option(v, k));
     select.value = filter;
@@ -1174,7 +1178,7 @@ const navigatorMap = (() => {
       render();
     };
     side.append(select);
-    if (!ids.length) side.append(make('p', 'Nessun vicino in questa selezione.'));
+    if (!ids.length) side.append(make('p', 'No neighbors match this filter.'));
     for (const id of ids.slice(slice * npage, (slice + 1) * npage)) {
       const relations = near.get(id),
         first = ordered(relations)[0];
@@ -1210,12 +1214,12 @@ const navigatorMap = (() => {
         if (id === current) b.setAttribute('aria-current', 'location');
       }
     }
-    append(trail, 'Visitati');
-    append(pins, 'Segnalibri');
+    append(trail, 'Visited');
+    append(pins, 'Bookmarks');
   }
   function render() {
     const local = view === 'near' && Boolean(current);
-    el('nv-title').textContent = local ? mapLabel(g.nodes[current]) : 'Mappa della ricerca';
+    el('nv-title').textContent = local ? mapLabel(g.nodes[current]) : 'Research map';
     el('nv-return').hidden = local || !current;
     if (local) displayed = drawLocal();
     else {
@@ -1236,7 +1240,7 @@ const navigatorMap = (() => {
     );
     const score = (x) => (x.title === q || x.n.id.toLowerCase() === q ? 2 : x.title.startsWith(q) ? 1 : 0);
     matches.sort((a, b) => score(b) - score(a) || compareIds(a.n.id, b.n.id));
-    results.append(make('p', matches.length + ' risultati'));
+    results.append(make('p', matches.length + ' results'));
     const size = 5;
     for (const x of matches.slice(searchPage * size, (searchPage + 1) * size)) nodeRow(results, x.n.id);
     pager(

@@ -17,6 +17,14 @@ from map_assets import bucket, record as map_record, source_for
 PUBLIC = "https://marinomassimo-dot.github.io/legend-development/atlante/"
 
 
+RANK_GOALS = {"crisi": "post-spasm epilepsy", "sviluppo": "development"}
+RANK_SCENARIOS = {
+    "base": "base",
+    "meccanismo_preclinico": "preclinical mechanism",
+    "accesso_e_fattibilita": "access and feasibility",
+}
+
+
 class Atlas:
     def __init__(self, folder=None):
         self.folder = folder
@@ -311,25 +319,38 @@ class Atlas:
         }
 
     def ranks(self, goal, limit, scenario="base"):
-        if goal not in ("crisi", "sviluppo"):
-            raise ValueError("Use crisi or sviluppo")
+        goal_keys = {label: key for key, label in RANK_GOALS.items()}
+        scenario_keys = {label: key for key, label in RANK_SCENARIOS.items()}
+        goal = goal_keys.get(goal.strip().casefold().replace("_", " "), goal)
+        scenario = scenario_keys.get(scenario.strip().casefold().replace("_", " "), scenario)
+        if goal not in RANK_GOALS:
+            raise ValueError("Use post-spasm epilepsy or development")
+        if scenario not in RANK_SCENARIOS:
+            raise ValueError("Use base, preclinical mechanism, or access and feasibility")
         data = self.read("indice.json" if scenario == "base" else "scenari/indice.json")
-        if scenario == "base":
-            ranks = data["ranking"][goal]
-        else:
-            if scenario not in data["ranking"]:
-                raise ValueError("Unknown ranking scenario")
-            ranks = data["ranking"][scenario][goal]
+        ranking = data["ranking"] if scenario == "base" else data["ranking"][scenario]
         return {
             "revision": data["revision"],
             "round": data["iteration"],
             "goal": goal,
+            "goal_label": RANK_GOALS[goal],
             "scenario": scenario,
+            "scenario_label": RANK_SCENARIOS[scenario],
             "ranking": [
                 {**row, "record": urljoin(PUBLIC, row["record"])}
-                for row in ranks[: max(1, min(25, limit))]
+                for row in ranking[goal][: max(1, min(25, limit))]
             ],
         }
+
+    @staticmethod
+    def compound_entry(data, name):
+        return next((
+            entry for entry in data["compounds"]
+            if name in (
+                entry["compound"].casefold(),
+                entry.get("label", entry["compound"]).casefold(),
+            )
+        ), None)
 
     def compound(self, term, brief=False, scenarios=False):
         if brief and scenarios:
@@ -341,9 +362,7 @@ class Atlas:
             raise ValueError("Enter a compound name")
         for _ in range(2):
             data = self.read("indice.json")
-            entry = next(
-                (c for c in data["compounds"] if c["compound"].casefold() == name), None
-            )
+            entry = self.compound_entry(data, name)
             if entry is None:
                 try:
                     mentions = self.sources(term, "ADV", 3)["results"]
@@ -357,9 +376,10 @@ class Atlas:
                     "ADV_catalogue_mentions": mentions,
                     "search_catalogue": PUBLIC + "catalogo.html?q=" + quote_query(term),
                     "matches": [
-                        c["compound"]
+                        c.get("label", c["compound"])
                         for c in data["compounds"]
-                        if name in c["compound"].casefold()
+                        if name in c.get("label", c["compound"]).casefold()
+                        or name in c["compound"].casefold()
                     ][:15],
                 }
             record = (
@@ -446,7 +466,7 @@ def main():
 
     @server.tool()
     def legend_rankings(goal: str, limit: int = 5, scenario: str = "base") -> dict:
-        """Read the separate research priorities for crisi (post-spasm epilepsy) or sviluppo (development)."""
+        """Read the research priorities for post-spasm epilepsy or development. Scenarios are base, preclinical mechanism, and access and feasibility."""
         return atlas.ranks(goal, limit, scenario)
 
     @server.tool()
@@ -460,15 +480,12 @@ def main():
     def legend_history(name: str) -> dict:
         """Read the observed changes in base rank, score and qualification across archived rounds for both research goals."""
         for _ in range(2):
+            current = atlas.read("indice.json")
             index = atlas.read("storia/indice.json")
-            record = next(
-                (
-                    path
-                    for compound, path in index["compounds"].items()
-                    if compound.casefold() == name.strip().casefold()
-                ),
-                None,
-            )
+            if current["revision"] != index["revision"]:
+                continue
+            entry = atlas.compound_entry(current, name.strip().casefold())
+            record = index["compounds"].get(entry["compound"]) if entry else None
             if not record:
                 return {"found": False, "revision": index["revision"]}
             history = atlas.read(record)

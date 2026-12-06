@@ -1,0 +1,15 @@
+index.html: 9 exposure_term=1 spelled=2 symbol=6
+     symbol | ilepsy responded to a ketogenic diet in # (patients #, # and #); the lactate range of [[#.# to #.# mmol/L]] in # individual is a registry statement (ADV-###) not fou
+     symbol | onyl and cofactor comparator Why it matters #-week adult plasma methylglyoxal fell by [[## nM]], while the single-pulse trapping scenario gave #.###% at th
+     symbol | tal parent peak held for ## h. Spinal methylglyoxal in a separate mouse study differed by [[# nM]]. What is still uncertain The kinetic scenario depends on th
+     exposure_term |  primary NMDA probe. At the assay's stated Mg²⁺ level, the human recombinant GluN#/GluN#A [[IC₅₀ was ##]] times the same-assay memantine value. # of # children
+     spelled | tion was still present and # animal was moribund. Homocysteine fell by about half (mean [[### to ### micromolar]], significant linear trend, compared with the starting value
+     symbol | ilepsy responded to a ketogenic diet in # (patients #, # and #); the lactate range of [[#.# to #.# mmol/L]] in # individual is a registry statement (ADV-###) not fou
+     spelled | e and CNS exposure in a pup or in WOREE (a total brain value exists in male Swiss mice of [[## to ## grams]], no age given; potency at T-type channels is reported incon
+     symbol | ance is not shown to change with age. IT## P#.#: the n # v # #-fold claim is qPCR only ([[# M]] + # F, unpaired Student's t, ##S, exact p not …","model":"m
+     symbol | ilepsy responded to a ketogenic diet in # (patients #, # and #); the lactate range of [[#.# to #.# mmol/L]] in # individual is a registry statement (ADV-###) not fou
+reports/acetoacetate.pdf: 3 spelled=2 symbol=1
+     symbol | lular chloride was not measured. Adult dietary ketosis increased plasma acetoacetate from [[#.# to #.# mM]] and PET brain metabolic rate from #.# to #.# micromoles per
+     spelled | etosis increased plasma acetoacetate from #.# to #.# mM and PET brain metabolic rate from [[#.# to #.# micromoles]] per ### grams per minute. Plasma and PET do not measure unb
+     spelled | etoacetate from #.# to #.# mM and PET brain metabolic rate from #.# to #.# micromoles per [[### grams]] per minute. Plasma and PET do not measure unbound presynapt
+TOTAL 12 in 42 text files; distinct windows 10; exposure_term=1 spelled=4 symbol=7

@@ -61,15 +61,15 @@ def project(graph, filename, tracked, laboratory_versions):
             node_id = "curatore:" + identity(edge["scope"], path, edge["line"], name)
             graph["nodes"][node_id] = dict(
                 id=node_id,
-                kind="annotazione del curatore",
+                kind="curator annotation",
                 label=name,
                 path=path,
                 line=edge["line"],
-                anchor="riga " + str(edge["line"]),
-                status="annotazione ancorata alla fonte",
+                anchor="line " + str(edge["line"]),
+                status="source-anchored annotation",
                 details={
-                    "versione fonte": current,
-                    "impronta del passaggio": edge["anchor_sha256"],
+                    "source version": current,
+                    "excerpt digest": edge["anchor_sha256"],
                 },
             )
             ids.append(node_id)
@@ -78,7 +78,7 @@ def project(graph, filename, tracked, laboratory_versions):
                 *ids,
                 edge["relation"],
                 f"{path}:{edge['line']}",
-                "Annotazione del curatore · verificare la fonte",
+                "Curator annotation · verify at source",
             ]
         )
         count += 1

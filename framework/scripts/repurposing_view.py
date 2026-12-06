@@ -41,6 +41,7 @@ COUNTED_KINDS = {"intervention_target", "disease_gene_product", "pathway_member"
 # translation, or whose original changed since it was translated, is shown in the original language with a visible marker. Nothing scientific
 # (identifiers, values, sources, epistemic labels' data) is translated here: it is the same JSON in every page.
 LANGS = ("en", "it", "fr", "es", "de")
+OUTPUT_LANGS = ("en", "fr", "es", "de")  # Italian remains an internal source-inventory render.
 PUBLIC_LANGS = ("en",)  # the hosted and downloadable dashboard
 LANG_FILE = {"en": "index.html", "it": "it.html", "fr": "fr.html", "es": "es.html", "de": "de.html"}      # names inside the shareable package
 CUR = {"lang": "it", "collect": None}
@@ -175,20 +176,6 @@ def lx(text, tag="span") -> str:
         return f'<{tag} lang="{lang}">{E(localise_formulas(found))}</{tag}>'
     return f'<{tag} lang="en" class="orig" title="{E(UI_IT["orig_only_title"])}">{E(text)}</{tag}>'
 
-
-def lxi(text, tag="span") -> str:
-    """Italian-authored passage (a data file's own wording) in the page language: the Italian page keeps it, another page shows the translation looked up by hash, or the
-    Italian original with the `orig` marker. Used where the passage sits inside a sentence the node pass cannot see whole."""
-    text = str(text)
-    if CUR["collect"] is not None:
-        CUR["collect"][text_hash(text)] = {"text": text, "src": "it"}
-    lang = CUR["lang"]
-    if lang == "it":
-        return E(text)
-    found = TRANS.get(lang, {}).get("content", {}).get(text_hash(text)) or TRANS.get(lang, {}).get("content", {}).get(text_hash(source_identity(text)))
-    if found:
-        return E(localise_formulas(found))
-    return f'<{tag} lang="it" class="orig" title="{E(UI_IT["orig_only_title"])}">{E(text)}</{tag}>'
 
 
 IT_WORDS = re.compile(r"\b(di|che|il|la|le|sono|una|del|della|dei|nel|nella|è|può|più|gli|dal|alla|nei|anche|ogni|questo|questa|degli|delle|dello|nelle|nello|tra|fra)\b")
@@ -366,9 +353,9 @@ OUT_NAME = {"full": "index.html", "shareable": "index_shareable.html"}
 
 
 def out_name(src: str, lang: str) -> str:
-    """File name of one rendering in view/: the shareable English page keeps the historical name, the other languages sit beside it; the full view is one language (default Italian)."""
+    """The English render of each edition keeps the established default filename."""
     base = OUT_NAME[src]
-    if (src == "shareable" and lang == "en") or (src == "full" and lang == "it"):
+    if lang == "en":
         return base
     return base.replace(".html", f".{lang}.html")
 
@@ -381,8 +368,8 @@ def check_langs_for(src: str, lang):
 def langs_for(src: str, lang):
     """The hosted build is English. Other locales can still be rendered explicitly."""
     if lang in (None, ""):
-        return list(PUBLIC_LANGS) if src == "shareable" else ["it"]
-    return list(LANGS) if lang == "all" else [lang]
+        return list(PUBLIC_LANGS)
+    return list(OUTPUT_LANGS) if lang == "all" else [lang]
 
 
 LEVELS = ["L1_documented_link", "L2_mechanistic_coherence", "L3_observed_effect", "L4_observed_recovery_in_wwox_system"]
@@ -671,7 +658,7 @@ def apply_prose_policy(P: dict, allow: dict) -> dict:
         if d.get("card"):
             d["card"] = UI_IT["card_word"] + " " + Path(d["card"]).name.split(".")[0]
         if d.get("record"):
-            d["record"] = "registro di ricerca del repository (non incluso in questo pacchetto)"
+            d["record"] = "research log of the repository (not included in this package)"
     P["leads"] = leads
     t = P["tech"]
     t["regeneration"] = pol.get("regeneration_text") or "see the package README"
@@ -1053,7 +1040,7 @@ UI_IT = {
     "wo_h": "Piano di verifiche per bisogno",
     "wo_note": "Un elenco per bisogno, nell'ordine del registro dei bisogni: non è una sequenza di lavoro, non è una graduatoria di bisogni né di trattamenti e non ha punteggio. Per ogni bisogno: il motivo del prossimo studio (verificare un'ipotesi, chiarire una controevidenza o risolvere una premessa, coerente con le posizioni F, C, P del bisogno), una riga in italiano, la domanda, i dati che potrebbero risolverla, che cosa cambierebbe e la fattibilità realmente nota («non nota» quando non lo è).",
     "wo_update": "Aggiornamento della ricerca", "wo_catalogue": "Catalogo costruito il", "wo_dates_note": "due date diverse: la prima è l'ultimo aggiornamento di questo ordine di lavoro, la seconda la costruzione del catalogo dei composti",
-    "wo_kind": "Motivo del prossimo studio", "wo_kind_v": "verificare un'ipotesi", "wo_kind_c": "chiarire una controevidenza", "wo_kind_p": "risolvere una premessa", "sec_funnel": "Imbuto dal catalogo ai valutati: che cosa è contato, in quale unità", "sec_access": "Distribuzione per categoria di accesso", "sec_filters": "Filtri per la matrice completa", "sec_filters_note": "sezioni seguenti", "sec_needs": "Bisogni: direzione, Track, obiettivo, prove, livelli, lacune", "sec_matrix": "Matrice: interventi e famiglie di composti x bisogni", "sec_prio": "Disposizioni: una per coppia, con motivi per criterio", "sec_leads": "Piste derivate dal catalogo e loro disposizioni", "sec_limits": "Limiti dichiarati", "sec_tech": "Versioni, fonti, impronte digitali e rigenerazione", "sec_footer": "Fonti e licenze", "dc_sum": "Casi approfonditi a confronto", "dc_sum_short": "Casi approfonditi", "dc_n_note": "casi approfonditi sono consultabili nell'edizione completa locale; questa edizione non riporta i nomi dei composti.", "dc_intro": "Ogni caso risponde alle stesse domande. Il livello dice che tipo di sostegno esiste, non quanto il composto sia promettente: nessun livello è un punteggio di efficacia e la copertura di un percorso descrive collegamenti, non una quota di malattia trattata. Una misura funzionale può essere non specifica (per esempio ridurre le crisi anche nel tipo selvatico). Sconosciuto non significa negativo.", "dc_note_short": "In questa edizione i casi riportano la classe di composti e non i singoli nomi. Il precedente esterno e le misure farmacologiche (valori e testi derivati da ChEMBL, CC BY-SA 3.0, e da lavori di terzi) restano nell'edizione completa locale: nessun valore di potenza è riportato qui.", "dc_h_q": "Domanda biologica e livello", "dc_h_cls": "Classe di composti e azione", "dc_h_cmp": "Composto e azione", "dc_h_ev": "Evidenza WWOX", "dc_h_pharm": "Misura farmacologica e suoi limiti", "dc_limits": "Limiti:", "pl_sum": "Matching v3: composto, azione, contesto e beneficio — pilota", "sec_en_src": "Il testo di questa sezione è scritto in inglese, la lingua originale in cui è stato redatto dal gruppo: non è tradotto.", "sec_en_part": "Alcuni brani di questa sezione sono in inglese, la lingua originale in cui li ha redatti il gruppo: non sono tradotti.", "pl_working_note": "Nota di lavoro, solo in italiano: i campi dei sette casi pilota non vengono tradotti e restano nella lingua in cui sono stati scritti.", "pl_intro": "Interpretazioni delle schede esistenti. Priorità di ricerca e requisiti di sviluppo restano separati. Sconosciuto non significa negativo; un risultato di classe non è una prova sulla singola molecola. Nessun punteggio di efficacia.", "pl_h_ctx": "Contesto e beneficio", "pl_h_next": "Prossima ricerca", "pl_h_req": "Requisiti per lo sviluppo", "pl_benefit": "Beneficio ipotizzato:", "pl_why": "Perché è emerso", "pl_support": "Evidenza a sostegno", "pl_refute": "Che cosa potrebbe confutarlo", "pl_sources": "Fonti e logica", "pl_despite": "Perché merita ricerca nonostante i requisiti irrisolti:", "pl_none": "nessun risultato WWOX attribuito a questa molecola", "wo_q": "Domanda", "wo_data": "Dati che potrebbero risolverla", "wo_change": "Che cosa cambierebbe", "wo_feas": "Fattibilità (solo ciò che è noto)",
+    "wo_kind": "Motivo del prossimo studio", "wo_kind_v": "verificare un'ipotesi", "wo_kind_c": "chiarire una controevidenza", "wo_kind_p": "risolvere una premessa", "sec_funnel": "Imbuto dal catalogo ai valutati: che cosa è contato, in quale unità", "sec_access": "Distribuzione per categoria di accesso", "sec_filters": "Filtri per la matrice completa", "sec_filters_note": "sezioni seguenti", "sec_needs": "Bisogni: direzione, Track, obiettivo, prove, livelli, lacune", "sec_matrix": "Matrice: interventi e famiglie di composti x bisogni", "sec_prio": "Disposizioni: una per coppia, con motivi per criterio", "sec_leads": "Piste derivate dal catalogo e loro disposizioni", "sec_limits": "Limiti dichiarati", "sec_tech": "Versioni, fonti, impronte digitali e rigenerazione", "sec_footer": "Fonti e licenze", "dc_sum": "Casi approfonditi a confronto", "dc_sum_short": "Casi approfonditi", "dc_n_note": "casi approfonditi sono consultabili nell'edizione completa locale; questa edizione non riporta i nomi dei composti.", "dc_intro": "Ogni caso risponde alle stesse domande. Il livello dice che tipo di sostegno esiste, non quanto il composto sia promettente: nessun livello è un punteggio di efficacia e la copertura di un percorso descrive collegamenti, non una quota di malattia trattata. Una misura funzionale può essere non specifica (per esempio ridurre le crisi anche nel tipo selvatico). Sconosciuto non significa negativo.", "dc_note_short": "In questa edizione i casi riportano la classe di composti e non i singoli nomi. Il precedente esterno e le misure farmacologiche (valori e testi derivati da ChEMBL, CC BY-SA 3.0, e da lavori di terzi) restano nell'edizione completa locale: nessun valore di potenza è riportato qui.", "dc_h_q": "Domanda biologica e livello", "dc_h_cls": "Classe di composti e azione", "dc_h_cmp": "Composto e azione", "dc_h_ev": "Evidenza WWOX", "dc_h_pharm": "Misura farmacologica e suoi limiti", "dc_limits": "Limiti:", "pl_sum": "Matching v3: composto, azione, contesto e beneficio — pilota", "sec_en_src": "Il testo di questa sezione è scritto in inglese, la lingua originale in cui è stato redatto dal gruppo: non è tradotto.", "sec_en_part": "Alcuni brani di questa sezione sono in inglese, la lingua originale in cui li ha redatti il gruppo: non sono tradotti.", "pl_intro": "Interpretazioni delle schede esistenti. Priorità di ricerca e requisiti di sviluppo restano separati. Sconosciuto non significa negativo; un risultato di classe non è una prova sulla singola molecola. Nessun punteggio di efficacia.", "pl_h_ctx": "Contesto e beneficio", "pl_h_next": "Prossima ricerca", "pl_h_req": "Requisiti per lo sviluppo", "pl_benefit": "Beneficio ipotizzato:", "pl_why": "Perché è emerso", "pl_support": "Evidenza a sostegno", "pl_refute": "Che cosa potrebbe confutarlo", "pl_sources": "Fonti e logica", "pl_despite": "Perché merita ricerca nonostante i requisiti irrisolti:", "pl_none": "nessun risultato WWOX attribuito a questa molecola", "wo_q": "Domanda", "wo_data": "Dati che potrebbero risolverla", "wo_change": "Che cosa cambierebbe", "wo_feas": "Fattibilità (solo ciò che è noto)",
     "wo_date": "Data", "wo_upd": "Aggiornato da", "wo_cards": "Schede coinvolte", "wo_pos": "Posizioni del bisogno", "wo_no_pos": "nessuna scheda collegata",
     "ws_prevented_early_window": "prevenzione (finestra precoce)", "ws_recovered_post_onset_model": "recupero dopo l'esordio (solo in un modello)",
     "ws_symptom_suppression_reversible": "soppressione sintomatica reversibile", "ws_unmeasured": "non misurato",
@@ -1165,7 +1152,7 @@ UI_IT7 = {
     # contexts
     "ctx_h": "Confronto tra contesti: concordanze e discordanze tra i sistemi con perdita di WWOX",
     "ctx_lead": "Per ogni quantità, che cosa mostrano i sistemi in cui WWOX è perso. Livello del trascritto salvo dove indicato; i contesti sono più numerosi dei modelli indipendenti.",
-    "ctx_facts": "{cells} celle ({contexts} contesti × {quantities} quantità): {measured} con una misura o un dato riportato e {unknown} sconosciute. Le sconosciute sono lacune, non zeri. Contando i modelli e non le colonne, i sistemi indipendenti sono circa {models}.",
+    "ctx_facts": "{cells} cells ({contexts} contexts × {quantities} quantities): {measured} with a measurement or a reported datum and {unknown} unknown. The unknowns are gaps, not zeros. Counting models and not columns, the independent systems number about {models}.",
     "ctx_no_subgroup": "Nessun sottogruppo di pazienti è sostenuto da questi dati: nessuna etichetta di risposta, nessun gruppo computazionale offerto come biomarcatore. I contesti sono sistemi modello, non pazienti.",
     "ctx_models_h": "Modelli", "ctx_c_q": "Quantità", "ctx_c_hi": "più alto (n. contesti)", "ctx_c_lo": "più basso (n. contesti)", "ctx_c_ns": "nessun segno (n. contesti)", "ctx_c_unk": "sconosciuto (n. contesti)", "ctx_c_models": "modelli con segno risolto", "ctx_c_verdict": "Lettura",
     "ctx_v_concordant": "concordante", "ctx_v_discordant": "discordante", "ctx_v_single_system": "un solo sistema", "ctx_v_no_data": "nessun dato",
@@ -1766,11 +1753,13 @@ def validate_work_order(doc: dict, need_ids: list, groups_by_need: dict, card_id
             errs.append(f"{w}: unknown field {k!r} (no score, rank or probability field exists)")
         for k in ("question", "data", "would_change", "feasibility", "summary_it", "feasibility_it"):
             if not str(e.get(k) or "").strip():
-                errs.append(f"{w}: {k} is empty (write 'non nota' in feasibility_it when feasibility is not known)")
-        if "not known" in str(e.get("feasibility")) and "non nota" not in str(e.get("feasibility_it")):
-            errs.append(f"{w}: the English feasibility says 'not known' but feasibility_it does not say 'non nota'")
-        if re.search(r"\bnon nota\b", str(e.get("feasibility"))):
-            errs.append(f"{w}: Italian words inside the English feasibility text; put them in feasibility_it")
+                errs.append(f"{w}: {k} is empty")
+        if "not known" in str(e.get("feasibility")).casefold() and not re.search(
+            r"\b(?:unknown|not known|not available)\b", str(e.get("feasibility_it")), flags=re.I
+        ):
+            errs.append(f"{w}: the short feasibility statement must preserve the unknown status")
+        if any(re.search(r"\bnon nota\b", str(e.get(field)), flags=re.I) for field in ("feasibility", "feasibility_it")):
+            errs.append(f"{w}: use English in both feasibility fields")
         if not ISO_DATE_RE.match(str(e.get("date") or "")):
             errs.append(f"{w}: date must be an ISO date")
         if e.get("kind") not in WO_KINDS:
@@ -2147,7 +2136,7 @@ def validate_contexts(cv: dict, rows: list[dict], stats: dict) -> list[str]:
             errs.append(f"context {c} has no model")
     for m in set(cv.get("models", {}).values()):
         if m not in cv.get("model_labels_it", {}):
-            errs.append(f"model {m} has no Italian label")
+            errs.append(f"model {m} has no display label")
     if set(cv.get("verdicts", {})) != set(qs):
         errs.append("a name and a note are required for every quantity and for no other")
     for q, v in (cv.get("verdicts") or {}).items():
@@ -3724,9 +3713,9 @@ def render_work_order(P: dict) -> str:
         items.append(
             f'<article class="wo-item" id="wo-{E(e["need"])}" data-need="{E(e["need"])}" data-kind="{E(e["kind"])}"><h4>{E(NEED_IT.get(e["need"], n["short"]))} <span class="mut">{E(e["need"])}</span></h4>'
             f'<div class="wo-meta"><span class="chip wo-k wo-k-{kcls[e["kind"]]}" title="{E(U["wo_kind"])}">{E(U["wo_kind"])}: <b>{E(U[KIND_KEY[e["kind"]]])}</b></span> <span class="mini mut">{E(U["wo_pos"])}:</span> {pos}</div>'
-            f'<p class="wo-sum"><b>{E(U["wo_brief"])}.</b> {lxi(e["summary_it"])}</p><p class="wo-q"><b>{E(U["wo_q"])}.</b> {E(e["question"])}</p>{fig}{win}'
+            f'<p class="wo-sum"><b>{E(U["wo_brief"])}.</b> {lx(e["summary_it"])}</p><p class="wo-q"><b>{E(U["wo_q"])}.</b> {E(e["question"])}</p>{fig}{win}'
             f'<details class="inl"><summary>{E(U["wo_more"])}</summary><dl class="wo-dl"><dt>{E(U["wo_data"])}</dt><dd>{E(e["data"])}</dd><dt>{E(U["wo_change"])}</dt><dd>{E(e["would_change"])}</dd>'
-            f'<dt>{E(U["wo_feas"])}</dt><dd class="wo-feas"><b>{lxi(e["feasibility_it"])}</b><br>{E(e["feasibility"])}</dd><dt>{E(U["wo_date"])}</dt><dd>{E(e["date"])}</dd>{upd}<dt>{E(U["wo_cards"])}</dt><dd>{cards}</dd></dl>'
+            f'<dt>{E(U["wo_feas"])}</dt><dd class="wo-feas"><b>{lx(e["feasibility_it"])}</b><br>{E(e["feasibility"])}</dd><dt>{E(U["wo_date"])}</dt><dd>{E(e["date"])}</dd>{upd}<dt>{E(U["wo_cards"])}</dt><dd>{cards}</dd></dl>'
             f'<p class="mini mut">{E(U["wo_text_en"])}</p></details></article>')
     return (f'<div id="work-order" class="wo-wrap"><h3>{E(U["wo_h"])}</h3><p class="note">{E(U["wo_note"])}</p>'
             f'<p class="meta-line"><b>{E(U["wo_update"])}:</b> <span data-k="cur.work_order_date" data-v="{E(wo["research_update"])}">{E(wo["research_update"])}</span> · <b>{E(U["wo_catalogue"])}:</b> <span data-k="cur.catalogue_generated" data-v="{E(cat)}">{E(cat)}</span> <span class="mini mut">({E(U["wo_dates_note"])})</span></p>'
@@ -3842,31 +3831,31 @@ def render_predictive(P: dict) -> str:
     pr, cx = cur["predictive"], cur["contexts"]
     vrows = []
     for vi, v in enumerate(pr["verdicts"]):
-        nums = "; ".join(f'{lxi(n["id"])} <b data-k="pred.v{vi}.{ni}" data-v="{n["value"]}">{E(dec_it(n["value"], n["digits"]))}</b>' for ni, n in enumerate(v["numbers"]))
-        vrows.append(f'<tr data-verdict="{E(v["verdict"])}"><td data-label="{E(U["pred_c_cmp"])}">{lxi(v["comparison_it"])}</td><td data-label="{E(U["pred_c_verdict"])}"><span class="chip vd vd-{E(v["verdict"])}">{E(U["pred_v_" + v["verdict"]])}</span></td><td data-label="{E(U["pred_c_num"])}">{nums}</td><td class="mini" data-label="{E(U["pred_c_reopen"])}">{E(v["reopen_it"])}</td></tr>')
-    meths = "".join(f'<li><b>{E(m["id"])}</b> {lxi(m["it"])}</li>' for m in pr["methods"])
+        nums = "; ".join(f'{lx(n["id"])} <b data-k="pred.v{vi}.{ni}" data-v="{n["value"]}">{E(dec_it(n["value"], n["digits"]))}</b>' for ni, n in enumerate(v["numbers"]))
+        vrows.append(f'<tr data-verdict="{E(v["verdict"])}"><td data-label="{E(U["pred_c_cmp"])}">{lx(v["comparison_it"])}</td><td data-label="{E(U["pred_c_verdict"])}"><span class="chip vd vd-{E(v["verdict"])}">{E(U["pred_v_" + v["verdict"]])}</span></td><td data-label="{E(U["pred_c_num"])}">{nums}</td><td class="mini" data-label="{E(U["pred_c_reopen"])}">{lx(v["reopen_it"])}</td></tr>')
+    meths = "".join(f'<li><b>{E(m["id"])}</b> {lx(m["it"])}</li>' for m in pr["methods"])
     uni = pr["universe"]
     uni_txt = (f'<b data-k="pred.universe" data-v="{uni["families"]}">{E(fmt_it(uni["families"]))}</b> ' + E(U["pred_universe_txt"].format(s=fmt_it(uni["signatures"]), p=fmt_it(uni["pilot_families"]), c=fmt_it(uni["catalogue_families"]))))
     thr = E(U["pred_threshold_txt"].format(t=dec_it(pr["threshold"], 2), n=uni["families"], m=dec_it(pr["minimum_detectable_effect"], 3)))
     crow = []
     for r in cx["rows"]:
         lab = lambda k: E(U[k])
-        crow.append(f'<tr data-q="{E(r["id"])}" data-verdict="{E(r["verdict"])}"><th scope="row">{lxi(r["quantity_it"])}<div class="mini mut">{E(r["id"])} · {lxi(r["note_it"])}</div></th>'
+        crow.append(f'<tr data-q="{E(r["id"])}" data-verdict="{E(r["verdict"])}"><th scope="row">{lx(r["quantity_it"])}<div class="mini mut">{E(r["id"])} · {lx(r["note_it"])}</div></th>'
                     f'<td data-label="{lab("ctx_c_hi")}">{numit("ctx." + r["id"] + ".higher", r["higher"])}</td><td data-label="{lab("ctx_c_lo")}">{numit("ctx." + r["id"] + ".lower", r["lower"])}</td>'
                     f'<td data-label="{lab("ctx_c_ns")}">{numit("ctx." + r["id"] + ".other", r["other"])}</td><td data-label="{lab("ctx_c_unk")}">{numit("ctx." + r["id"] + ".unknown", r["unknown"])}</td>'
                     f'<td data-label="{lab("ctx_c_models")}">{numit("ctx." + r["id"] + ".models", r["models_resolved"])} / {numit("ctx." + r["id"] + ".measured", r["models_measured"])}</td>'
                     f'<td data-label="{lab("ctx_c_verdict")}"><span class="chip vd vd-{E(r["verdict"])}">{E(U["ctx_v_" + r["verdict"]])}</span></td></tr>')
     heads = "".join(f"<th>{E(c)}</th>" for c in cx["context_ids"])
-    wide = "".join(f'<tr><th scope="row">{lxi(r["quantity_it"])}<div class="mini mut">{E(r["id"])}</div></th>' + "".join(f"<td>{E(U['ctx_d_' + d])}</td>" for d in r["directions"]) + "</tr>" for r in cx["rows"])
-    mod = "; ".join(f'{E(c)}: {lxi(cx["model_labels_it"][cx["models_of"][c]])}' for c in cx["context_ids"])
+    wide = "".join(f'<tr><th scope="row">{lx(r["quantity_it"])}<div class="mini mut">{E(r["id"])}</div></th>' + "".join(f"<td>{E(U['ctx_d_' + d])}</td>" for d in r["directions"]) + "</tr>" for r in cx["rows"])
+    mod = "; ".join(f'{E(c)}: {lx(cx["model_labels_it"][cx["models_of"][c]])}' for c in cx["context_ids"])
     facts = U["ctx_facts"].format(cells=f'<b data-k="ctx.cells" data-v="{cx["cells"]}">{fmt_it(cx["cells"])}</b>', contexts=f'<b data-k="ctx.contexts" data-v="{cx["contexts"]}">{cx["contexts"]}</b>',
                                   quantities=f'<b data-k="ctx.quantities" data-v="{cx["quantities"]}">{cx["quantities"]}</b>', measured=f'<b data-k="ctx.measured" data-v="{cx["measured"]}">{cx["measured"]}</b>',
                                   unknown=f'<b data-k="ctx.unknown" data-v="{cx["unknown"]}">{cx["unknown"]}</b>', models=f'<b data-k="ctx.models" data-v="{cx["models"]}">{cx["models"]}</b>')
     return (f'<section id="predictive" aria-labelledby="h-pred"><h2 id="h-pred">{E(U["pred_h"])}</h2><p class="note"><b>{E(U["pred_label"])}</b></p>'
-            f'<dl class="pred-dl"><dt>{E(U["pred_q"])}</dt><dd>{E(pr["question_it"])}</dd><dt>{E(U["pred_methods"])}</dt><dd><ul class="mini">{meths}</ul></dd>'
+            f'<dl class="pred-dl"><dt>{E(U["pred_q"])}</dt><dd>{lx(pr["question_it"])}</dd><dt>{E(U["pred_methods"])}</dt><dd><ul class="mini">{meths}</ul></dd>'
             f'<dt>{E(U["pred_prereg"])}</dt><dd>{E(U["pred_prereg_txt"])}</dd><dt>{E(U["pred_universe"])}</dt><dd>{uni_txt}</dd><dt>{E(U["pred_threshold"])}</dt><dd>{thr}</dd></dl>'
             f'<h3>{E(U["pred_verdict_h"])}</h3><div class="scrollx"><table class="tbl pred-t stk"><thead><tr><th>{E(U["pred_c_cmp"])}</th><th>{E(U["pred_c_verdict"])}</th><th>{E(U["pred_c_num"])}</th><th>{E(U["pred_c_reopen"])}</th></tr></thead><tbody>{"".join(vrows)}</tbody></table></div>'
-            f'<h3>{E(U["pred_limits_h"])}</h3><ul class="mini">{"".join("<li>" + lxi(x) + "</li>" for x in pr["limits_it"])}</ul><p class="mini"><b>{E(U["sel_warn_prob"])}</b></p>'
+            f'<h3>{E(U["pred_limits_h"])}</h3><ul class="mini">{"".join("<li>" + lx(x) + "</li>" for x in pr["limits_it"])}</ul><p class="mini"><b>{E(U["sel_warn_prob"])}</b></p>'
             f'<h2 id="contexts">{E(U["ctx_h"])}</h2><p class="lead">{E(U["ctx_lead"])}</p><p>{facts}</p><div class="note"><b>{E(U["ctx_no_subgroup"])}</b></div><p class="mini mut">{E(U["ctx_def"])}</p>'
             f'<div class="scrollx"><table class="tbl ctx-t stk"><thead><tr><th>{E(U["ctx_c_q"])}</th><th>{E(U["ctx_c_hi"])}</th><th>{E(U["ctx_c_lo"])}</th><th>{E(U["ctx_c_ns"])}</th><th>{E(U["ctx_c_unk"])}</th><th>{E(U["ctx_c_models"])}</th><th>{E(U["ctx_c_verdict"])}</th></tr></thead><tbody>{"".join(crow)}</tbody></table></div>'
             f'<details class="inl"><summary>{E(U["ctx_full"])}</summary><p class="mini mut">{E(U["ctx_models_h"])}: {mod}</p><div class="scrollx"><table class="tbl"><thead><tr><th></th>{heads}</tr></thead><tbody>{wide}</tbody></table></div></details>'
@@ -4280,7 +4269,7 @@ UI_IT8 = {
     "rk_groups_h": "Gruppi di priorità",
     "rk_i_cstat": "Controevidenza (affermazioni dal record dei bisogni)", "rk_i_notes": "Note",
     "rk_cov_note": "Questa vista elenca un solo intervento per un limite di copertura dei test, non del campo: solo l'aggiunta genica è stata provata in un sistema WWOX.",
-    "rk_g_G1": "G1 · Caso più forte oggi, specifico per WWOX (nel topo nullo)", "rk_g_G2a": "G2a · Favorevole ma sottile, esito WWOX con limiti di lettura o disegno",
+    "rk_g_G1": "G1 · Strongest case today, specific to WWOX (in the knockout mouse)", "rk_g_G2a": "G2a · Favorevole ma sottile, esito WWOX con limiti di lettura o disegno",
     "rk_g_G2b": "G2b · Favorevole ma sottile, specificità incerta o non testata", "rk_g_G3": "G3 · Provato in un sistema WWOX: risultati misti, nulli o a livello di caso",
     "rk_g_G4a": "G4a · Ipotesi dal bersaglio, azione coerente documentata", "rk_g_G4b": "G4b · Ipotesi dal bersaglio, direzione non stabilita",
     "rk_g_G5": "G5 · Pertinenza debole o controevidenza fuori da WWOX", "rk_g_GU": "GU · Non ancora ordinabile: premessa mancante",
@@ -5563,9 +5552,7 @@ def rk_unit_detail(R: dict, u: dict, full: bool) -> str:
 OBJ_IT = {"broad": "Recupero ampio e duraturo", "partial": "Beneficio parziale o ponte"}
 
 
-# ADV-130 (2026-11-21): a compound name written in the data file as an Italian/English pair ("4-PBA / acido fenilbutirrico") was printed as it stands on every page; the data file is authored and
-# is not edited here, the generator shows the name in the page language. A name not listed is printed as it is.
-PILOT_COMPOUND_L10N = {"4-PBA / acido fenilbutirrico": {"en": "4-PBA / phenylbutyric acid", "fr": "4-PBA / acide phénylbutyrique", "de": "4-PBA / Phenylbuttersäure", "es": "4-PBA / ácido fenilbutírico"}}
+PILOT_COMPOUND_L10N = {"4-PBA / phenylbutyric acid": {"fr": "4-PBA / acide phénylbutyrique", "de": "4-PBA / Phenylbuttersäure", "es": "4-PBA / ácido fenilbutírico"}}
 
 
 def render_matching_pilot(cases: list[dict]) -> str:
@@ -5577,22 +5564,22 @@ def render_matching_pilot(cases: list[dict]) -> str:
     for c in cases:
         ev = c["evidence_of_this_member"]
         direct = ", ".join(ev["assertion_ids"]) or U["pl_none"]
-        requirements = "".join(f'<li><b>{E(states[r["state"]])}</b>: {lxi(r["question"])} — {lxi(r["reason"])}</li>' for r in c["development_requirements"])
+        requirements = "".join(f'<li><b>{E(states[r["state"]])}</b>: {lx(r["question"])} — {lx(r["reason"])}</li>' for r in c["development_requirements"])
         sources = "; ".join(c["source_pointers"])
-        rows.append(f'<tr><th scope="row">{E(PILOT_COMPOUND_L10N.get(c["compound"], {}).get(CUR["lang"], c["compound"]))}<br><span class="mini">{lxi(c["action"])}</span></th>'
-                    f'<td>{lxi(c["context"])}<br><b>{E(U["pl_benefit"])}</b> {lxi(c["benefit_hypothesis"])}'
-                    f'<br><span class="mini">{E(direct)}. {lxi(c["evidence_limit"])}</span>'
-                    f'<dl class="mini pilot-why"><dt>{E(U["pl_why"])}</dt><dd>{lxi(c["generating_path"])}</dd>'
-                    f'<dt>{E(U["pl_support"])}</dt><dd>{lxi(c["supporting_evidence"])}</dd>'
-                    f'<dt>{E(U["pl_refute"])}</dt><dd>{lxi(c["refutation"])}</dd></dl>'
+        rows.append(f'<tr><th scope="row">{E(PILOT_COMPOUND_L10N.get(c["compound"], {}).get(CUR["lang"], c["compound"]))}<br><span class="mini">{lx(c["action"])}</span></th>'
+                    f'<td>{lx(c["context"])}<br><b>{E(U["pl_benefit"])}</b> {lx(c["benefit_hypothesis"])}'
+                    f'<br><span class="mini">{E(direct)}. {lx(c["evidence_limit"])}</span>'
+                    f'<dl class="mini pilot-why"><dt>{E(U["pl_why"])}</dt><dd>{lx(c["generating_path"])}</dd>'
+                    f'<dt>{E(U["pl_support"])}</dt><dd>{lx(c["supporting_evidence"])}</dd>'
+                    f'<dt>{E(U["pl_refute"])}</dt><dd>{lx(c["refutation"])}</dd></dl>'
                     f'<details><summary>{E(U["pl_sources"])}</summary><p class="mini">{E(sources)}</p>'
                     f'<p class="mini">{E(", ".join(c["discovery_logic"]))}</p></details></td>'
-                    f'<td>{lxi(c["research_priority"])}<br>{lxi(c["research_question"])}</td>'
-                    f'<td>{lxi(c["development_scope"])}<ul class="mini">{requirements}</ul>'
-                    f'<p class="mini"><b>{E(U["pl_despite"])}</b> {lxi(c["research_despite_requirements"])}</p></td></tr>')
+                    f'<td>{lx(c["research_priority"])}<br>{lx(c["research_question"])}</td>'
+                    f'<td>{lx(c["development_scope"])}<ul class="mini">{requirements}</ul>'
+                    f'<p class="mini"><b>{E(U["pl_despite"])}</b> {lx(c["research_despite_requirements"])}</p></td></tr>')
     return ('<details class="inl" id="matching-v3"><summary>' + E(U["pl_sum"]) + '</summary>'
             '<p class="mini">' + E(U["pl_intro"]) + '</p>'
-            + ('' if CUR["lang"] == "it" else '<p class="mini mut pilot-note">' + E(U["pl_working_note"]) + '</p>') +
+            + ('' if CUR["lang"] == "en" else '<p class="mini mut pilot-note">' + E(U["sec_en_src"]) + '</p>') +
             '<table class="tbl"><thead><tr><th>' + E(U["dc_h_cmp"]) + '</th><th>' + E(U["pl_h_ctx"]) + '</th>'
             '<th>' + E(U["pl_h_next"]) + '</th><th>' + E(U["pl_h_req"]) + '</th></tr></thead><tbody>' + "".join(rows) + '</tbody></table></details>')
 
@@ -5814,27 +5801,25 @@ def fill_tokens(text: str) -> str:
     return TOKEN_RE.sub(one, text)
 
 
-def lxt(text) -> str:
-    """Plain-text analogue of lxi() for strings that a script prints (the embedded data object): the translation looked up by hash, else the Italian original unchanged. Registers the passage
-    in the inventory like lxi()."""
-    text = str(text)
-    if CUR["collect"] is not None:
-        CUR["collect"][text_hash(text)] = {"text": text, "src": "it"}
-    lang = CUR["lang"]
-    if lang == "it":
-        return text
-    tr = TRANS.get(lang, {}).get("content", {})
-    return tr.get(text_hash(text)) or tr.get(text_hash(source_identity(text))) or text
+WORK_ORDER_TEXT_FIELDS = ("summary_it", "feasibility_it")  # Stable fields used by the dashboard script.
 
 
-IT_DATA_FIELDS = ("summary_it", "feasibility_it")   # Italian-authored work-order fields that curated.js prints as they are: ADV-129 (a plain E() or a script bypasses the content catalogue)
-
-
-def localise_it_fields(obj):
+def localise_embedded_text(obj):
     if isinstance(obj, dict):
-        return {k: (lxt(v) if k in IT_DATA_FIELDS and isinstance(v, str) else localise_it_fields(v)) for k, v in obj.items()}
+        result = {}
+        catalogue = TRANS.get(CUR["lang"], {}).get("content", {})
+        for key, value in obj.items():
+            if key in WORK_ORDER_TEXT_FIELDS and isinstance(value, str):
+                result[key] = catalogue.get(text_hash(value), value)
+            elif key in ("predictive", "contexts"):
+                result[key] = _map_strings(
+                    value, lambda text: catalogue.get(text_hash(text), text)
+                )
+            else:
+                result[key] = localise_embedded_text(value)
+        return result
     if isinstance(obj, list):
-        return [localise_it_fields(x) for x in obj]
+        return [localise_embedded_text(x) for x in obj]
     return obj
 
 
@@ -5844,7 +5829,7 @@ def render(P: dict, dr: Path = DEFAULT_DR, *, compound_analyses: bool = False) -
     if P["source"] == "shareable":
         _allow = load_allowlist(dr)
         P["ui"] = _map_strings(P["ui"], lambda x: scrub_file_tokens(x, _allow))
-    data = json.dumps(P if CUR["lang"] == "it" else localise_it_fields(P), ensure_ascii=False, sort_keys=True, separators=(",", ":")).replace("</", "<\\/").replace("<!--", "<\\!--")
+    data = json.dumps(P if CUR["lang"] == "it" else localise_embedded_text(P), ensure_ascii=False, sort_keys=True, separators=(",", ":")).replace("</", "<\\/").replace("<!--", "<\\!--")
     public = P["source"] == "shareable"
     analyses = ""
     if public:
@@ -5880,7 +5865,7 @@ def render(P: dict, dr: Path = DEFAULT_DR, *, compound_analyses: bool = False) -
     page = page.replace("__CSS__", CSS + read_asset(dr, "curated.css") + read_asset(dr, "editorial.css") + analysis_css).replace("__JS__", JS).replace("__CJS__", read_asset(dr, "curated.js") + analysis_js)
     page = page.replace("__CURATED__", (render_gene_therapy() if public else "") + cur_html).replace("__FOOTER__", render_footer(P))
     if analyses:
-        page = page.replace('<a href="#navigate">__NP_CMP__</a>', '<a href="#compound-analyses">Compound Analyses</a><a href="atlante/">Atlante LEGEND</a><a href="#navigate">__NP_CMP__</a>', 1)
+        page = page.replace('<a href="#navigate">__NP_CMP__</a>', '<a href="#compound-analyses">Compound Analyses</a><a href="atlante/">LEGEND Atlas</a><a href="#navigate">__NP_CMP__</a>', 1)
         page = page.replace('<section id="ranking"', analyses + '<section id="ranking"', 1)
     for k, key in (("TITLE", "page_title"), ("SKIP", "skip"), ("H1", "h1"), ("SUB", "sub"), ("BRAND", "brand"), ("BRAND_CTX", "brand_ctx"), ("BRAND_STATE", "brand_state"), ("BRAND_STATE_T", "brand_state_title"), ("NP_PRI", "np_pri"), ("NP_BIO", "np_bio"), ("NP_CMP", "np_cmp"), ("NP_EVI", "np_evi"), ("NP_ALL", "np_all"), ("NAVLABEL", "nav_label"), ("N_OV", "nav_overview"), ("N_QK", "nav_start"), ("N_XP", "nav_explore"), ("N_FU", "nav_funnel"), ("N_RK", "nav_ranking"), ("N_TH", "nav_threads"), ("N_EG", "nav_chains"), ("N_CH", "nav_charts"), ("N_SE", "nav_selection"), ("N_HY", "nav_hyp"), ("N_PR2", "nav_pred"), ("N_NAV", "nav_navigate"),
                    ("N_CA", "nav_cards"), ("N_PR", "nav_priority"), ("N_CP", "nav_compare"), ("N_TD", "nav_tech"), ("TD_SUM", "td_sum"), ("TD_NOTE", "td_note"), ("SEC_FUNNEL", "sec_funnel"), ("SEC_ACCESS", "sec_access"), ("SEC_FILTERS", "sec_filters"), ("SEC_FILTERS_NOTE", "sec_filters_note"), ("SEC_NEEDS", "sec_needs"), ("SEC_MATRIX", "sec_matrix"), ("SEC_PRIO", "sec_prio"), ("SEC_LEADS", "sec_leads"), ("SEC_LIMITS", "sec_limits"), ("SEC_TECH", "sec_tech"), ("SEC_FOOTER", "sec_footer")):
@@ -5917,7 +5902,7 @@ def render(P: dict, dr: Path = DEFAULT_DR, *, compound_analyses: bool = False) -
 
 
 def build(dr: Path = DEFAULT_DR, source: str = "full", lang: str | None = None, *, compound_analyses: bool = False) -> str:
-    lang = lang or ("en" if source == "shareable" else "it")          # the shareable edition opens in English; the local full view stays Italian unless asked
+    lang = lang or "en"
     if lang not in LANGS:
         raise SystemExit(f"unknown language {lang!r}: one of {', '.join(LANGS)}")
     load_translations(dr)
@@ -6464,7 +6449,7 @@ def i18n_collect(dr: Path) -> tuple[dict, dict]:
     body = re.sub(r"<(span|b|dd)\b[^>]*\blang=\"en\"[^>]*>.*?</\1>", "", body, flags=re.S)
     for raw in TEXT_NODE.findall(body):
         t = html.unescape(raw).strip()
-        low = t.lower()
+        low = re.sub(r"\bil-\d+[a-z0-9-]*\b", " ", t.lower())
         if text_hash(t) in EN_SCOPE:                  # ADV-131: a listed English-authored raw node is inventoried as English source
             content.setdefault(text_hash(t), {"text": t, "src": "en"})
             continue
@@ -6538,7 +6523,7 @@ def main(argv=None) -> int:
     ap.add_argument("--source", choices=list(SOURCES), default=None,
                     help="run: full (default) embeds every row, written to view/index.html; shareable embeds only allowlisted rows (view/shareable_sources.json), written to view/index_shareable.html. check: both unless given")
     ap.add_argument("--out", type=Path, default=None, help="output file (default: <dr>/view/index.html or index_shareable.html); with check and no --source, only valid for one source")
-    ap.add_argument("--lang", choices=list(LANGS) + ["all"], default=None, help="run: page language (shareable: English; full: Italian for local analysis); i18n: collect or check the translation files")
+    ap.add_argument("--lang", choices=list(OUTPUT_LANGS) + ["all"], default=None, help="run: page language (English by default); i18n: collect or check the translation files")
     ap.add_argument("--what", choices=["collect", "check"], default="check", help="i18n: collect writes view/i18n/ui_source.json and content_source.json; check verifies the translation files")
     ap.add_argument("--refresh", action="store_true", help="titles: fetch the missing titles (NCBI esummary, keyless, one call per 100 ids, no e-mail or tool parameter) into view/source_titles.json")
     ap.add_argument("--refetch", action="store_true", help="titles --refresh: fetch every referenced PMID again, not only the missing ones")
@@ -6609,6 +6594,8 @@ def main(argv=None) -> int:
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(text, encoding="utf-8")
             print(f"wrote {out} ({len(text.encode('utf-8')):,} bytes, source {src}, language {lg})")
+            if src == "full" and lg == "en" and not a.out:
+                (out.parent / "index.en.html").write_text(text, encoding="utf-8")
         return 0
     rc = 0
     for src in ([a.source] if a.source else list(SOURCES)):

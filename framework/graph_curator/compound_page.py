@@ -9,42 +9,42 @@ def compound_page(
 ):
     e = escape
     panels = []
-    for key, label in (("crisi", "Epilessia post-spasmi"), ("sviluppo", "Sviluppo")):
+    for key, label in (("crisi", "Post-spasm epilepsy"), ("sviluppo", "Development")):
         if key not in goals:
             continue
         row = goals[key]
         fields = (
-            ("Limite principale", row["barrier"]),
-            ("Prova che potrebbe cambiare la priorità", row["decision"]),
-            ("Motivo della qualificazione", row["qualification_basis"]),
+            ("Main limitation", row["barrier"]),
+            ("Evidence that could change priority", row["decision"]),
+            ("Basis for qualification", row["qualification_basis"]),
         )
         details = "".join(
             "<dt>" + title + "</dt><dd>" + e(str(value)) + "</dd>"
             for title, value in fields
         )
         panels.append(
-            f'<section><h2>{label}</h2><p><strong>{e(str(row["score"]))}/100</strong> · posizione {e(str(row["rank"]))} · qualificato: {e(str(row["qualified"]))}</p><dl>{details}</dl><a href="../{e(row["record"])}">Vedi la decisione nel grafo</a></section>'
+            f'<section><h2>{label}</h2><p><strong>{e(str(row["score"]))}/100</strong> · rank {e(str(row["rank"]))} · qualified: {e(str(row["qualified"]))}</p><dl>{details}</dl><a href="../{e(row["record"])}">View the decision in the graph</a></section>'
         )
     sensitivity = ""
     if scenarios:
         labels = {
             "base": "Base",
-            "meccanismo_preclinico": "Meccanismo preclinico",
-            "accesso_e_fattibilita": "Accesso e fattibilità",
+            "meccanismo_preclinico": "Preclinical mechanism",
+            "accesso_e_fattibilita": "Access and feasibility",
         }
         criteria = (
-            ("specificita", "Specificità WWOX"),
-            ("funzione", "Funzione"),
-            ("copertura", "Copertura"),
-            ("esposizione", "Esposizione"),
-            ("sicurezza", "Sicurezza"),
-            ("fattibilita", "Fattibilità"),
+            ("specificita", "WWOX specificity"),
+            ("funzione", "Function"),
+            ("copertura", "Coverage"),
+            ("esposizione", "Exposure"),
+            ("sicurezza", "Safety"),
+            ("fattibilita", "Feasibility"),
         )
         headers = "".join("<th>" + label + "</th>" for _, label in criteria)
         tables = []
         for goal, title in (
-            ("crisi", "Epilessia post-spasmi"),
-            ("sviluppo", "Sviluppo"),
+            ("crisi", "Post-spasm epilepsy"),
+            ("sviluppo", "Development"),
         ):
             lines = []
             for scenario, results in sorted(
@@ -77,21 +77,21 @@ def compound_page(
             tables.append(
                 "<h3>"
                 + title
-                + '</h3><div style="overflow:auto"><table><thead><tr><th>Scenario</th><th>Pos.</th><th>Score</th><th>Estremi plausibili</th>'
+                + '</h3><div style="overflow:auto"><table><thead><tr><th>Scenario</th><th>Rank</th><th>Score</th><th>Plausible range</th>'
                 + headers
                 + "</tr></thead><tbody>"
                 + "".join(lines)
                 + "</tbody></table></div>"
             )
         sensitivity = (
-            "<details><summary>Da cosa dipende il punteggio</summary><p>Ogni riga riporta i contributi in punti della rubrica SCI_CODEX. "
-            "Gli estremi accostano i giudizi plausibili sui criteri. Il nome dello scenario apre la valutazione nel grafo.</p>"
+            "<details><summary>Score breakdown</summary><p>Each row shows the contribution of the SCI_CODEX criteria. "
+            "The range reflects plausible assessments for the criteria. Open a scenario to see its graph record.</p>"
             + "".join(tables)
             + "</details>"
         )
     timeline = ""
     if history:
-        headings = {"crisi": "Epilessia post-spasmi", "sviluppo": "Sviluppo"}
+        headings = {"crisi": "Post-spasm epilepsy", "sviluppo": "Development"}
         tables = []
         for goal, spans in history.items():
             rows = []
@@ -103,14 +103,14 @@ def compound_page(
             tables.append(
                 "<h3>"
                 + headings[goal]
-                + "</h3><table><thead><tr><th>Giri</th><th>Posizione</th><th>Score</th><th>Qualificato</th></tr></thead><tbody>"
+                + "</h3><table><thead><tr><th>Rounds</th><th>Rank</th><th>Score</th><th>Qualified</th></tr></thead><tbody>"
                 + "".join(rows)
                 + "</tbody></table>"
             )
         timeline = (
-            "<details><summary>Come è cambiata la priorità</summary><p>I periodi consecutivi con gli stessi valori sono raggruppati. "
-            "La posizione dipende anche dagli altri composti presenti in quel giro. "
-            '<a href="../storia/fonti.json">Istantanee con impronta della fonte</a>.</p>'
+            "<details><summary>Priority over time</summary><p>Consecutive periods with the same values are grouped. "
+            "Rank also depends on the other compounds assessed in each round. "
+            '<a href="../storia/fonti.json">Source snapshots with checksums</a>.</p>'
             + "".join(tables)
             + "</details>"
         )
@@ -122,10 +122,10 @@ def compound_page(
             number = e(reference["pmid"])
             link = f'<a href="{e(reference["pubmed"])}">PMID {number}</a>'
             if "source" in reference:
-                link += f' · <a href="{e(reference["source"])}">citazione alla riga {int(reference["line"])}</a>'
+                link += f' · <a href="{e(reference["source"])}">citation at line {int(reference["line"])}</a>'
             if "evidence" in reference:
                 link += (
-                    f' · <a href="../fonti/PMID{number}.html">riscontri nel grafo</a>'
+                    f' · <a href="../fonti/PMID{number}.html">graph evidence</a>'
                 )
             links.append("<li>" + link + "</li>")
         label = path.rsplit("/", 2)
@@ -133,18 +133,18 @@ def compound_page(
         citations = (
             "<ul>" + "".join(links) + "</ul>"
             if links
-            else "<p>Il catalogo non riporta PMID per questo documento.</p>"
+            else "<p>The catalog lists no PMID for this document.</p>"
         )
         documents.append(
-            f'<details><summary>{e(title)} · {len(links)} PMID</summary><p><a href="../{e(dossier["catalogue"])}">Apri il dossier nel catalogo</a> · {e(dossier["basis"])}</p>{citations}</details>'
+            f'<details><summary>{e(title)} · {len(links)} PMID</summary><p><a href="../{e(dossier["catalogue"])}">Open the dossier in the catalog</a> · {e(dossier["basis"])}</p>{citations}</details>'
         )
     if not documents:
         documents.append(
-            '<p>Per questo composto manca un collegamento esplicito nel catalogo SCI_CODEX. <a href="../catalogo.html?q='
+            '<p>An explicit SCI_CODEX catalog link is pending for this compound. <a href="../catalogo.html?q='
             + quote(compound, safe="")
-            + '">Cerca il composto nelle fonti</a>.</p>'
+            + '">Search sources for this compound</a>.</p>'
         )
     title = e(compound)
-    return f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · Atlante LEGEND</title>
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · LEGEND Atlas</title>
 <style>:root{{font:16px/1.5 system-ui,sans-serif;color:#172e28;background:#f6f7f3}}*{{box-sizing:border-box}}body{{margin:0}}header,main{{padding:1rem max(5vw,calc((100vw - 1080px)/2))}}header{{background:#163d33;color:white}}header a{{color:white}}h1,h2{{font-family:Georgia,serif;font-weight:500;line-height:1.12}}h1{{font-size:clamp(2rem,5vw,3.5rem)}}a{{color:#135e4b;text-underline-offset:3px}}.goals{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}}section,details{{background:white;border:1px solid #c3d5cb;padding:1rem;border-radius:4px}}section h2{{margin-top:0}}dt,summary{{font-weight:600}}table{{border-collapse:collapse}}th,td{{padding:.25rem .65rem;text-align:left;border-bottom:1px solid #d8e1dc}}dd{{margin:0 0 .8rem}}details{{margin:.5rem 0;overflow-wrap:anywhere}}summary{{cursor:pointer}}a:focus-visible,summary:focus-visible{{outline:3px solid #cc7800;outline-offset:2px}}</style></head>
-<body><header><a href="../">Atlante LEGEND</a></header><main><h1>{title}</h1><p>Priorità di ricerca SCI_CODEX · giro {int(iteration)} · scenario base</p><div class="goals">{"".join(panels)}</div>{sensitivity}{timeline}<h2>Dossier e studi citati</h2><p>Ogni PMID apre lo studio originale. I riscontri nel grafo permettono di verificarne il ruolo quando è disponibile una scheda.</p>{"".join(documents)}</main></body></html>"""
+<body><header><a href="../">LEGEND Atlas</a></header><main><h1>{title}</h1><p>SCI_CODEX research priority · round {int(iteration)} · base scenario</p><div class="goals">{"".join(panels)}</div>{sensitivity}{timeline}<h2>Dossiers and cited studies</h2><p>Each PMID opens the original study. Where available, the graph record documents how the study was used.</p>{"".join(documents)}</main></body></html>"""

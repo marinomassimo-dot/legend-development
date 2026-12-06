@@ -1668,8 +1668,9 @@ class SideScans:
     on stderr says which: that serial result is then the one reported.
     """
 
-    def __init__(self, root: Path, scans):
-        self.root, self.scans, self.pid, self.source = root, scans, None, None
+    def __init__(self, root: Path, scans, tag: str = "GATE_SIDE_SCANS",
+                 running: str = f"second process (links, provenance, README); {SERIAL_SIDE_SCANS_ENV}=1 runs them in one"):
+        self.root, self.scans, self.pid, self.source, self.tag = root, scans, None, None, tag
         if os.environ.get(SERIAL_SIDE_SCANS_ENV) == "1":
             self._say(f"serial ({SERIAL_SIDE_SCANS_ENV}=1)")
             return
@@ -1707,11 +1708,10 @@ class SideScans:
                 os._exit(status)
         os.close(write_end)
         self.pid, self.source = pid, os.fdopen(read_end, "rb")
-        self._say(f"second process (links, provenance, README); {SERIAL_SIDE_SCANS_ENV}=1 runs them in one")
+        self._say(running)
 
-    @staticmethod
-    def _say(words: str) -> None:
-        print(f"GATE_SIDE_SCANS: {words}", file=sys.stderr, flush=True)    # stderr: the report on stdout is unchanged
+    def _say(self, words: str) -> None:
+        print(f"{self.tag}: {words}", file=sys.stderr, flush=True)    # stderr: the report on stdout is unchanged
 
     def result(self) -> list[Finding]:
         if self.pid is None:
@@ -1741,6 +1741,47 @@ class SideScans:
             finally:
                 self.pid = None
                 self.source.close()
+
+
+# The privacy scan is one loop over independent files (about 20,900 on 2026-12-06, 65 to 106 s on one core, the critical path of every landing), so it is split over processes.
+# Its body is not touched: each process runs it over its own share of the file list. Findings are the same set; `deduplicate` orders them by path, line and code, and every tie is within one file, hence one share.
+PRIVACY_PROCESSES_MAX = 3
+
+
+def privacy_processes() -> int:
+    if os.environ.get(SERIAL_SIDE_SCANS_ENV) == "1" or not hasattr(os, "fork"):
+        return 1
+    return max(1, min(PRIVACY_PROCESSES_MAX, (os.cpu_count() or 1) - 1))
+
+
+def _privacy_share(files: list[Path]):
+    def scan(root: Path, found: list[Finding]) -> None:
+        global PRIVACY_FILES
+        PRIVACY_FILES = files
+        try:
+            scan_privacy_and_secrets(root, found)
+        finally:
+            PRIVACY_FILES = None
+    return scan
+
+
+def scan_privacy_split(root: Path, findings: list[Finding], processes: int) -> None:
+    """The privacy scan over `processes` shares: the first here, each other in a forked process that fails closed like the side scans."""
+    if processes <= 1:
+        scan_privacy_and_secrets(root, findings)
+        return
+    files = list(iter_privacy_files(root))
+    others: list[SideScans] = []
+    try:
+        for number in range(1, processes):
+            others.append(SideScans(root, (_privacy_share(files[number::processes]),), tag="GATE_PRIVACY_SHARES",
+                                    running=f"process {number + 1} of {processes} for the privacy scan; {SERIAL_SIDE_SCANS_ENV}=1 runs it in one"))
+        _privacy_share(files[0::processes])(root, findings)
+        for other in others:
+            findings.extend(other.result())
+    finally:
+        for other in others:
+            other.close()
 
 
 def main() -> int:
@@ -1776,8 +1817,10 @@ def main() -> int:
                 print("GATE_ERROR: CACHE_MISMATCH: the stored privacy result differs from a fresh scan for: "
                       + ", ".join(stats["mismatch"][:20]), file=sys.stderr)
                 return 3
-        else:
+        elif precheck:
             scan_privacy_and_secrets(root, findings)
+        else:
+            scan_privacy_split(root, findings, privacy_processes())
         if precheck:    # tree-level scans and the clean clone belong to the gate, not to the pre-check
             scan_links(root, findings)
             scan_readme_consistency(root, findings)

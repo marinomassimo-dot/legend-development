@@ -1,5 +1,8 @@
 """Regression exercises for scientist/agent navigation of the published atlas."""
 
+import csv
+import hashlib
+import io
 import json
 import hashlib
 import tempfile
@@ -13,10 +16,46 @@ from map_assets import bucket, publish as publish_map
 from pages import write_json
 from rank_history import collect
 from paper_page import locate, summarize
+from published_inputs import RANK_ENGLISH, RANK_FIELDS, RANK_TEXT_FIELDS, english_ranking
 from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def test_rank_translation_matches_source_text_and_preserves_scores(self):
+        def read_row(raw):
+            return next(csv.DictReader(io.StringIO(raw.decode()), delimiter="\t"))
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            translations = {field: {} for field in RANK_TEXT_FIELDS}
+            digest = hashlib.sha256(b"Original wording").hexdigest()
+            translations["barrier"][digest] = "Reviewed wording"
+            (root / RANK_ENGLISH).write_text(json.dumps(translations))
+            source = dict.fromkeys(RANK_FIELDS, "")
+            source.update(score="51", rank="3", barrier="Original wording", decision="New wording")
+            out = io.StringIO()
+            writer = csv.DictWriter(out, RANK_FIELDS, delimiter="\t", lineterminator="\n")
+            writer.writeheader()
+            writer.writerow(source)
+            projected = english_ranking(out.getvalue().encode(), root)
+            self.assertEqual(read_row(projected), {**source, "barrier": "Reviewed wording"})
+            self.assertEqual(english_ranking(projected, root), projected)
+
+    def test_rankings_accept_english_goal_and_scenario_names(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            row = {"compound": "Probe", "record": "atlante-wwox.html#rank"}
+            write_json(root / "scenari/indice.json", {
+                "revision": "v1",
+                "iteration": 5,
+                "ranking": {"meccanismo_preclinico": {"sviluppo": [row]}},
+            })
+            atlas = Atlas(root)
+            ranks = atlas.ranks("development", 1, "preclinical mechanism")
+            self.assertEqual(ranks, atlas.ranks("sviluppo", 1, "meccanismo_preclinico"))
+            self.assertEqual(ranks["goal_label"], "development")
+            self.assertEqual(ranks["scenario_label"], "preclinical mechanism")
+
     def test_map_navigation_retains_direction_scope_and_each_edge_source(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -186,14 +225,14 @@ class PublicAtlasTest(unittest.TestCase):
         )
         for value in (
             "A &amp; B",
-            "Epilessia post-spasmi",
-            "Sviluppo",
-            "citazione alla riga 9",
-            "riscontri nel grafo",
+            "Post-spasm epilepsy",
+            "Development",
+            "citation at line 9",
+            "graph evidence",
         ):
             self.assertIn(value, html)
         self.assertIn(
-            "manca un collegamento esplicito", compound_page("A", {}, [], {}, 2)
+            "An explicit SCI_CODEX catalog link is pending", compound_page("A", {}, [], {}, 2)
         )
 
     def test_compact_mode_reads_the_same_edition_and_goal_values(self):
@@ -201,18 +240,19 @@ class PublicAtlasTest(unittest.TestCase):
             root = Path(temp)
             (root / "sintesi").mkdir()
             record = "0123456789abcdef.json"
-            entry = {"compound": "A", "record": "composti/" + record}
+            entry = {"compound": "L-serina", "label": "L-serine", "record": "composti/" + record}
             (root / "indice.json").write_text(
                 json.dumps({"revision": "v1", "iteration": 7, "compounds": [entry]})
             )
             brief = {
-                "compound": "A",
+                "compound": "L-serina",
                 "revision": "v1",
                 "iteration": 7,
                 "goals": {"crisi": {"score": "1"}, "sviluppo": {"score": "2"}},
             }
             (root / "sintesi" / record).write_text(json.dumps(brief))
-            self.assertEqual(Atlas(root).compound("A", True)["goals"], brief["goals"])
+            self.assertEqual(Atlas(root).compound("L-serina", True)["goals"], brief["goals"])
+            self.assertEqual(Atlas(root).compound("L-serine", True)["goals"], brief["goals"])
 
     def test_historical_rank_groups_only_consecutive_observed_rounds(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -156,6 +156,71 @@ def diff(old, new, limit):
             **{k: {"total": len(v), "items": v[:limit]} for k, v in groups.items()}}
 
 
+RANKING_COMPOUND_LABELS = {
+    "2-deossi-D-glucosio": "2-deoxy-D-glucose",
+    "Acadesina": "Acadesine",
+    "Acetil-L-carnitina": "Acetyl-L-carnitine",
+    "Acido folinico": "Folinic acid",
+    "Ambroxolo": "Ambroxol",
+    "Cannabidiolo purificato": "Purified cannabidiol",
+    "Cenobamato": "Cenobamate",
+    "Citicolina": "Citicoline",
+    "Clemastina": "Clemastine",
+    "Creatina": "Creatine",
+    "D-biotina": "D-biotin",
+    "D-ribosio": "D-ribose",
+    "D-serina": "D-serine",
+    "D-β-idrossibutirrato": "D-β-hydroxybutyrate",
+    "DHA non esterificato": "Unesterified DHA",
+    "Destrometorfano": "Dextromethorphan",
+    "Dicloroacetato": "Dichloroacetate",
+    "Etosuccimide": "Ethosuximide",
+    "Felbamato": "Felbamate",
+    "Fenfluramina": "Fenfluramine",
+    "Fenilbutirrato sodico": "Sodium phenylbutyrate",
+    "Fenitoina": "Phenytoin",
+    "Geranilgeraniolo": "Geranylgeraniol",
+    "Glicerolo fenilbutirrato": "Glycerol phenylbutyrate",
+    "Glicina": "Glycine",
+    "Ketamina": "Ketamine",
+    "L-citrullina": "L-citrulline",
+    "L-serina": "L-serine",
+    "Lamotrigina": "Lamotrigine",
+    "Litio": "Lithium",
+    "Mecasermina": "Mecasermin",
+    "Memantina": "Memantine",
+    "Metformina": "Metformin",
+    "Minociclina": "Minocycline",
+    "N-acetilcisteina": "N-acetylcysteine",
+    "Nicotinamide riboside cloruro": "Nicotinamide riboside chloride",
+    "Oxcarbazepina": "Oxcarbazepine",
+    "Piperina": "Piperine",
+    "Piruvato sodico": "Sodium pyruvate",
+    "Pridopidina": "Pridopidine",
+    "Retigabina": "Retigabine",
+    "Ribitolo": "Ribitol",
+    "Riluzolo": "Riluzole",
+    "Stiripentolo": "Stiripentol",
+    "Taurina": "Taurine",
+    "Tiagabina": "Tiagabine",
+    "Tiamina": "Thiamine",
+    "Tipepidina": "Tipepidine",
+    "Topiramato": "Topiramate",
+    "Trealosio": "Trehalose",
+    "Trieptanoina": "Triheptanoin",
+    "Ubichinolo-10": "Ubiquinol-10",
+    "Uridina triacetato": "Uridine triacetate",
+    "Valproato": "Valproate",
+    "eNRG1 ricombinante": "Recombinant eNRG1",
+    "γ-L-glutammil-L-cisteina": "γ-L-glutamyl-L-cysteine",
+}
+
+
+def ranking_compound_label(compound):
+    """Use English display names while retaining the ranking and catalogue keys."""
+    return RANKING_COMPOUND_LABELS.get(compound, compound)
+
+
 def ranking_table(root, directory):
     directory = directory or (root / "files/coordination/adv-codex-loop/wooree_sab_ranking_dinamico_20261204")
     snapshots = [(int(m[1]), p) for p in directory.glob("snapshot_*.tsv")
@@ -173,7 +238,8 @@ def ranking_table(root, directory):
 def rankings(root, directory, goal, scenario, term, limit):
     iteration, path, digest, table = ranking_table(root, directory)
     rows = [r for r in table if (not goal or r["goal"] == goal) and r["scenario"] == scenario
-            and term.casefold() in r["compound"].casefold()]
+            and any(term.casefold() in name.casefold() for name in
+                    (r["compound"], ranking_compound_label(r["compound"])))]
     return {"scope": "private working snapshot; research priorities", "iteration": iteration,
             "source": str(path), "sha256": digest, "matched": len(rows),
             "available_goals": sorted({r["goal"] for r in table}), "items": rows[:limit]}
@@ -227,14 +293,14 @@ def working_layer(graph, root, directory):
     linked, meta = catalog_links(g, root, path, iteration, {r["compound"] for r in table})
     for index, r in enumerate(table, 2):
         nid = "working:" + ":".join([r["scenario"], r["goal"], r["compound"]])
-        g["nodes"][nid] = dict(id=nid, kind="private working rank", label=r["compound"],
+        g["nodes"][nid] = dict(id=nid, kind="private working rank", label=ranking_compound_label(r["compound"]),
             line=index, path=path.name, anchor="row " + str(index), status=r["goal"] + " · " + r["scenario"],
             details={**r, "SCI_CODEX iteration": iteration, "snapshot digest": digest})
         name = r["compound"]
         if linked.get(name):
             group = "working-compound:" + name
             if group not in g["nodes"]:
-                g["nodes"][group] = dict(id=group, kind="private ranked compound", label=name,
+                g["nodes"][group] = dict(id=group, kind="private ranked compound", label=ranking_compound_label(name),
                     path=meta["catalogue"], line=1, anchor=name, status="SCI_CODEX catalogue",
                     details={"linked references": len(linked[name])})
                 for target, basis in sorted(linked[name]):

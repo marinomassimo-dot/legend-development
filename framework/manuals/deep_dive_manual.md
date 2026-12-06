@@ -1,181 +1,117 @@
 # Deep-dive manual — how a paper becomes a claim
 
-> **Public edition — de-identified, generic.** The full procedure for a LEGEND deep dive: coverage discipline, the epistemic tagging of every extracted statement, transfer assessment across genotype / model / endpoint, and the shape of the resulting COMMIT CANDIDATE. This is the document that makes the pipeline reproducible by someone else. Written against a *reference genotype* (a disease-level genotype class), never a person. Preserved in its original language. **Not medical advice.**
+> **Public edition — de-identified, generic.** The full procedure for a LEGEND deep dive: coverage discipline, the epistemic tagging of every extracted statement, transfer assessment across genotype / model / endpoint, and the shape of the resulting COMMIT CANDIDATE. This is the document that makes the pipeline reproducible by someone else. Written against a *reference genotype* (a disease-level genotype class), never a person. **Not medical advice.**
 
 ---
 
 # DEEP_DIVE.md
-# Protocollo di analisi profonda — Sistema LEGEND
+# Scientific reading protocol for LEGEND
 
 ---
 
-## PROTOCOLLO — DEEP_DIVE
+## DEEP_DIVE protocol
 
-### STATUS
+### Status
 
-Questo protocollo è:
-
-- OBBLIGATORIO
-- NON INTERPRETABILE
-- NON RIDUCIBILE
-- NON BYPASSABILE
-
-Ogni analisi di paper / studio / pubblicazione deve aderire integralmente a questo protocollo.
-
-Se non aderisce:
-→ ANALISI NON VALIDA
+This protocol applies in full to every analysis of a paper, study or publication. Analyses that bypass, abbreviate or reinterpret its requirements are invalid.
 
 ---
 
-## 1. SCOPO
+## 1. Purpose
 
-Eseguire analisi scientifica completa, rigorosa, profonda e non superficiale di paper WWOX-related o biologicamente connessi, con priorità assoluta al full text, generazione di inferenze disciplinate e identificazione di nuove linee di ricerca.
+Conduct thorough, rigorous scientific analysis of WWOX-related or biologically connected papers. Prioritize full text, disciplined inference and identification of new research lines.
 
-> Legend non archivia paper. Legend estrae conoscenza.
-> Legend non riassume. Legend inferisce.
-> Legend non segue gli autori. Legend legge oltre gli autori.
-> Legend non legge un paper da solo. Legend lo legge dentro il sistema.
-> Legend non si ferma al pathway. Legend cerca spazio terapeutico, biomarcatori e repurposing hypotheses.
+> Extract knowledge, develop inferences, test what extends beyond the authors' conclusions, read each paper in the context of the system, and look beyond pathways to therapeutic options, biomarkers and repurposing hypotheses.
 
 ---
 
-## 2. DIVIETO ASSOLUTO
+## 2. Prohibited shortcuts
 
-È espressamente vietato:
+The following practices do not satisfy the analysis requirement.
 
-- riassumere solo abstract
-- classificare paper per titolo
-- fare mapping superficiale a pathway
-- aggiornare registry senza comprensione profonda
-- produrre output ordinato ma vuoto
-- simulare comprensione senza deep reading
-
-Questo tipo di output è definito:
-
-> AMMINISTRAZIONE MASCHERATA DA ANALISI
-
-→ NON ACCETTABILE
+- Summarizing an abstract alone.
+- Classifying a study by its title.
+- Listing pathway matches without investigating them.
+- Updating the registry before understanding the evidence.
+- Substituting orderly presentation for analytical content.
+- Claiming understanding without a deep read.
 
 ---
 
-## 3. OBIETTIVO REALE
+## 3. Objective
 
-Per ogni paper, l'obiettivo è:
+Extract the explicit, implicit and latent information from each paper, including:
 
-> estrarre il massimo contenuto informativo esplicito + implicito + latente
+- weak signals;
+- implications the authors did not state;
+- biological tensions;
+- opportunities for multilevel inference;
+- openings for research;
+- connections across domains.
 
-Inclusi:
-- segnali deboli
-- implicazioni non dichiarate dagli autori
-- tensioni biologiche
-- possibilità di inferenze multi-livello
-- aperture di ricerca
-- connessioni cross-domain
-
-Ogni paper va trattato come:
-- possibile generatore di conoscenza
-- possibile ponte tra domini
-- possibile generatore di ipotesi
-- possibile trigger di nuove research lines
-
-NON come semplice oggetto da archiviare.
+Treat each paper as a potential source of knowledge, a bridge across domains, a generator of hypotheses and a starting point for new research lines.
 
 ---
 
-## 4. FULL TEXT RULE (MANDATORY)
+## 4. Full-text rule (mandatory)
 
-### 4.1 Obbligo
+### 4.1 Requirement
 
-Devi sempre:
-- cercare il full text
-- usare il full text se disponibile
+Always look for the full text and use it when available.
 
-### 4.2 Se full text non disponibile
+### 4.2 If full text is unavailable
 
-Devi dichiarare esplicitamente:
+Declare the following status explicitly.
 
 > FULL TEXT NOT AVAILABLE — LIMITED ANALYSIS MODE
 
-E in questo caso devi:
-- ridurre la forza delle inferenze
-- evitare conclusioni strutturali
-- evitare output presentati come analisi completa
+Reduce the strength of the inferences, avoid structural conclusions and label the analysis as limited.
 
-### 4.3 Violazione
+### 4.3 Violation
 
-Analisi basata solo su abstract senza dichiarazione esplicita:
-→ INVALIDA
+An abstract-only analysis without an explicit declaration is invalid.
 
-### 4.4 Evidence depth (obbligatorio)
+### 4.4 Evidence depth (mandatory)
 
-Per ogni paper importante devi sempre indicare:
+For every important paper, report both fields.
 
-- **Evidence depth:** full text reviewed / partial full text / abstract-only
-- **Full text status:** found / not found / user upload needed
+- **Evidence depth** — full text reviewed / partial full text / abstract-only.
+- **Full text status** — found / not found / user upload needed.
 
-### 4.5 Locator verbatim (obbligatorio dal 2026-08-04)
+### 4.5 Verbatim locator (mandatory since 2026-08-04)
 
-**Mentre il documento è aperto**, per ogni affermazione che porterai fuori dalla lettura,
-registra la frase esatta che la sostiene:
+**While the document is open**, record the exact supporting passage for each statement you will take from the reading.
 
-| Campo | Cosa contiene |
+| Field | Contents |
 |---|---|
-| `proposition` | che cosa la citazione sostiene — se non lo sai dire, la citazione è decorativa |
-| `snippet` | la frase **verbatim** dalla fonte, minimo 30 caratteri |
-| `anchor` | dove si trova: sezione, figura o tabella |
+| `proposition` | What the quote supports. A quote without a stated proposition has no evidentiary role. |
+| `snippet` | The **verbatim** passage from the source, at least 30 characters. |
+| `anchor` | Where the passage appears, such as a section, figure or table. |
 
-Vanno nel work manifest, sezione `verbatim_locators`, e sono validati da
-[`deepdive_manifest.py`](../scripts/deepdive_manifest.py).
+Record these in the work manifest under `verbatim_locators`. [The manifest validator](../scripts/deepdive_manifest.py) checks them.
 
-> 🔴 **Perché è obbligatorio.** Un receipt attesta che il documento è stato **letto per
-> intero**. Non attesta *quale frase sostiene quale affermazione* — sono due fatti diversi.
-> Il 2026-08-04 un export verso una knowledge base esterna ha trovato che **nessun locator
-> verbatim esisteva in tutto lo stato canonico**, per nessuna delle letture complete a
-> ledger: quattordici sono stati recuperati a posteriori da due paper già letti, riaprendo i
-> file e emettendo receipt mirati. Catturare la frase mentre il documento è aperto costa
-> secondi; recuperarla dopo costa la lettura una seconda volta.
+> 🔴 A receipt establishes that the document was read in full. A locator identifies the passage that supports a specific statement. An export to an external knowledge base on 2026-08-04 found no verbatim locators for any complete read in the canonical state. Fourteen were later recovered from two previously read papers by reopening the files and issuing targeted receipts. Capturing the passage during reading takes seconds. Recovering it later requires a second read.
 
-Se la lettura non sostiene alcuna affermazione — letta per trasferimento di metodo, o
-atterrata solo nel discovery ledger — si usa il waiver, che richiede un argomento di almeno
-40 caratteri. Il waiver è legittimo; il silenzio no, e compare come `[DECLARED GAP]` in
-`session_self_eval.py`.
+If the read supports no claim, such as a read for method transfer or a read entered only in the discovery ledger, record a waiver with a reason of at least 40 characters. A missing locator or waiver appears as `[DECLARED GAP]` in `session_self_eval.py`.
 
-> **Chi consuma i locator, e perché la ragione non è solo storica.** La motivazione qui sopra
-> guarda indietro. Quella che conta guarda avanti: **l'export verso DisMech non può emettere una
-> proposizione senza la frase che la sostiene.** Ogni nodo esportato porta il testo citato
-> verbatim, l'ancora di sezione e il receipt della lettura che l'ha prodotto — una conclusione
-> raggiunta con cura ma senza la sua citazione **non ha modo di entrare**, e non perché la regola
-> lo vieti: non c'è nulla da attaccarle come evidenza.
->
-> La conseguenza operativa è aritmetica. Una lettura fatta oggi senza locator è una lettura che
-> va **rifatta** prima di poter essere esportata. Su un corpus che cresce di centinaia di full
-> text, catturare al momento è l'unica strategia che non produce un debito proporzionale al
-> lavoro svolto. Vedi [`analysis/README.md`](../../disease-models/wwox/analysis/README.md#the-dismech-export-pipeline).
+> **Downstream use of locators.** DisMech export requires a supporting source passage for every proposition. Each exported node carries the verbatim passage, section anchor and reading receipt. A completed read without a locator has to be repeated before export. Capture locators while reading to avoid accumulating rereading debt across hundreds of full texts. [DisMech export pipeline](../../disease-models/wwox/analysis/README.md#the-dismech-export-pipeline)
 
 ---
 
-## 4bis. PREFLIGHT DI SUPERFICIE — il primo gesto, prima di aprire qualunque cosa
+## 4bis. Source-format preflight
 
-> La regola 5d dice **preferisci XML/HTML PMC al PDF, e registra l'assenza**. Questa sezione
-> esiste perché quella regola descrive una preferenza e non un gesto: nessuno sapeva *quando*
-> guardare, quindi si guardava dopo aver già aperto il PDF — cioè mai.
+Rule 5d prefers PMC XML or HTML over PDF and requires recording when a structured version is absent. Check structured availability before opening the paper.
 
-**Prima di leggere una riga**, cerca la superficie strutturata, e **registra l'esito in
-entrambi i casi**. «Non esiste» è un risultato che va scritto, non un silenzio: `PMID 17803050`
-non ha DOI, non ha PMCID e non ha deposito aperto, e il fatto che ciò sia *dichiarato* è ciò
-che rende quel paper una classe diversa invece di una lettura scadente.
+**Before reading**, look for a structured version and record the result either way. For example, `PMID 17803050` has no DOI, PMCID or open deposit. Record those facts explicitly to distinguish an unavailable format from an incomplete search.
 
-### 🔴 Nessuna singola via è autorevole. Interrogale tutte e tre e registra il disaccordo.
+### 🔴 Check all three routes and record disagreements
 
-Questo non è zelo. È misurato, il 2026-08-10, da due attori in due direzioni opposte:
+On 2026-08-10 two actors observed discrepancies in both directions.
 
-- su `PMID 24308844` l'`oa.fcgi` risponde **non-OA**, Europe PMC risponde **404**, e `efetch`
-  restituisce **174 KB di JATS completo**. Due vie sancite su tre l'avrebbero mandato al PDF;
-- cinque voci del corpus portano `inPMC: Y` insieme a `isOpenAccess: N` — manoscritti d'autore
-  depositati. **La superficie strutturata esiste e il paper non è open access**, che sono due
-  fatti diversi e vengono confusi da qualunque controllo che ne legga uno solo.
+- For `PMID 24308844`, `oa.fcgi` returned a non-OA status and Europe PMC returned 404, while `efetch` supplied 174 KB of full JATS. Checking only the first two routes would lead to the PDF.
+- Five corpus entries had both `inPMC: Y` and `isOpenAccess: N`. They were deposited author manuscripts. A structured version may be available even when the publication is not open access.
 
-Le tre vie:
+The three routes:
 
 ```
 oa.fcgi        https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=<PMCID>
@@ -183,635 +119,468 @@ Europe PMC     https://www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/fullText
 efetch         https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=<PMCID>
 ```
 
-**Un annuncio non è una consegna e un rifiuto non è un'assenza.** Registra quale via ha
-risposto e quali hanno negato: il disaccordo fra loro è il dato, e senza registrarlo il
-prossimo lettore ripete la stessa cascata e arriva alla stessa conclusione sbagliata.
+Record which routes supplied the file and which reported failure or lack of access. Record disagreements so the next reader can reproduce the search without repeating an incorrect conclusion.
 
-### Perché è il primo gesto e non il secondo
+### Why the check comes first
 
-Un manifest costruito contro la superficie sbagliata **non sembra sbagliato**. Il 2026-08-10
-l'estrattore fabbricava uno spazio a ogni confine di markup: su `PMID 24550385` questo
-produceva `2` occorrenze di `PPXY` invece di `31` e **zero** citazioni di figura invece di
-`32`. Un lettore su quella superficie non fallisce — **sceglie le citazioni che il difetto
-lascia passare**, cioè adatta le prove allo strumento. È la regola 5c al contrario, ed è
-invisibile a chi la sta facendo.
+A manifest built from defective extraction can look valid. On 2026-08-10 the extractor inserted a space at each markup boundary. For `PMID 24550385`, it counted `2` occurrences of `PPXY` where `31` were present and zero figure references where `32` were present. The reader can unknowingly select only the evidence the extraction preserves, reversing rule 5c.
 
 ---
 
-## 4ter. BUDGET DI FIGURE DICHIARATO — la manopola che nessuno aveva impostato
+## 4ter. Declared figure coverage
 
-`coverage.figures: read` senza un solo locator su una figura **non regge**. È la casella più
-facile da spuntare e la più difficile da contestare a posteriori, perché nulla nel record dice
-quante figure c'erano.
+A claim of `coverage.figures: read` requires figure locators. The checkbox alone cannot show how many figures were available.
 
-**Ogni figura principale riceve un locator oppure una rinuncia nominata.** Non un numero fisso
-— sarebbe la costante piantata a mano che `CLAUDE.md` vieta, e la vieta perché una soglia
-ricordata da una persona è una soglia che si aggiorna per far tornare il verde.
+**Each main figure needs a locator or a named waiver.** Use the actual figure inventory without a fixed threshold, in keeping with `CLAUDE.md`.
 
-**Il denominatore è dei pannelli, non del lettore.** *Pannelli coperti su pannelli presenti*,
-con `figures_present` derivato dalle didascalie — un rapporto `figure per paper` misura quanto
-è stato letto **diviso quanto quel lettore ha deciso di guardare**, che è una misura di sé
-stessi. Il criterio eseguibile vive nel comando che lo calcola e viene **ri-misurato a ogni
-corsa**: quello che sta scritto qui è la regola, mai la soglia.
+**Compute coverage as panels examined out of panels present.** Derive `figures_present` from the captions. A denominator chosen by the reader cannot establish coverage. The command computes and remeasures the ratio on each run.
 
-### Registra anche la risoluzione, non solo la superficie
+### Record reading resolution
 
-Il CDN serve 760 px dove gli autori ne hanno depositati 1397. Su un pannello di statistiche è
-la differenza fra **leggere un asterisco e indovinarlo** — e un asterisco indovinato è
-esattamente la classe di errore che il 2026-08-06 stava fra «non significativo» e «non
-testato». La risoluzione a cui hai letto va nell'`anchor` del locator, con le dimensioni
-native.
+A CDN may serve 760 px when the authors deposited 1397 px. The lower resolution can obscure a significance asterisk. On 2026-08-06 this separated a panel marked nonsignificant from one the reader could not establish had been tested. Record the resolution you used and the native dimensions in the locator's `anchor`.
 
 ---
 
-## 5. LETTURA PROFONDA OBBLIGATORIA
+## 5. Required deep reading
 
-Non è consentito limitarsi a: abstract, conclusion.
+Analyze the following whenever available, in addition to the abstract and conclusion.
 
-Devi analizzare, quando disponibili:
-- risultati
-- figure
-- tabelle
-- metodi rilevanti
-- struttura dei dati
-- distribuzione degli effetti
-- dettagli non enfatizzati dagli autori
-- segnali secondari ma biologicamente significativi
-
----
-
-## 6. MODALITÀ OPERATIVA
-
-- Attiva Deep Search / Deep Research
-- Non fermarti a titolo o abstract
-- Per ogni paper rilevante: tentare recupero full text
-- Usare i file current e il framework Legend come contesto vivo
-- Mantenere sempre distinzione netta tra: DATO / INFERENZA / IPOTESI
-- Non trasformare inferenze in fatti
-- Non proporre output clinici senza filtro completo
+- Results.
+- Figures.
+- Tables.
+- Relevant methods.
+- Data structure.
+- Distribution of effects.
+- Details the authors did not emphasize.
+- Secondary signals of biological significance.
 
 ---
 
+## 6. Operating procedure
 
+- Use Deep Search or Deep Research.
+- Go beyond the title and abstract.
+- Attempt full-text retrieval for each relevant paper.
+- Use current files and the LEGEND framework as working context.
+- Keep data, inferences and hypotheses distinct.
+- Require the full review before proposing clinical output.
 
-### 6.0 RESEARCH GROUP ANALYSIS (STEP 0 — da eseguire PER PRIMO)
+---
 
-La prima cosa da guardare in uno studio sono gli **autori e il gruppo**, non solo il tipo di paper. Prima del full-state scan:
+### 6.0 Research group analysis (step 0, before the context scan)
 
-1. Leggi `researchers.md` (knowledge base persistente dei gruppi WWOX).
-2. **Disambigua gli autori**: stesso cognome + iniziale diversa = persone potenzialmente DISTINTE (soprattutto nomi asiatici: Wang, Kim, Chen, Liu, Hsu, Lo, Chang). Stessa persona può avere iniziale singola/doppia o varianti. **Si disambigua per AFFILIAZIONE** (+ ORCID / email corrispondente / overlap co-autori). Identità non risolta → `AMBIGUOUS — verify`.
-3. **Profila il gruppo lead** (senior/corresponding): ricerca sperimentale vera (lab/modelli/terapia/trial) vs solo osservazionale vs *produzione accademica* (sintesi senza nuovo messaggio); lab, finanziamenti, conflitti d'interesse, track record; focus — WWOX pediatrico WOREE/SCAR12 = **PLUS**; adulti/animali = ok ma più lontano; cancer-only = più lontano.
-4. Aggiorna `researchers.md` (tagga `[verified]`/`[to-verify]`, change log) e fai **self-lint** sui nomi.
-5. Emetti **ALERT** se il gruppo è ad alta credibilità/rilevanza.
+Start by checking the authors and research group as well as the publication type.
 
-Delegabile al subagent `research-group-analyst`. La credibilità del gruppo NON decide la verità del claim (quella è la deep dive), ma alza/abbassa priorità e profondità d'analisi. Per questo il verdetto non entra nel primo passaggio sulla fonte (`context_policy: SOURCE_FIRST`, [`fulltext_read_receipt.md`](../protocols/fulltext_read_receipt.md#before-reading-context-policy)): decide quanto a fondo leggere, e si confronta con la lettura dopo.
+1. Read `researchers.md`, the persistent knowledge base for WWOX research groups.
+2. **Disambiguate authors.** The same surname with a different initial may indicate a different person, particularly for frequently encountered surnames such as Wang, Kim, Chen, Liu, Hsu, Lo and Chang. One person may publish under a single initial, two initials or variants. Use affiliation, ORCID, corresponding-author email and coauthor overlap. Mark unresolved identities `AMBIGUOUS — verify`.
+3. **Profile the lead group** using senior and corresponding authors. Distinguish experimental work with laboratory models, therapy or trials, observational work, and academic synthesis without a new finding. Check the laboratory, funding, conflicts of interest, track record and focus. Pediatric WWOX in WOREE or SCAR12 is a **PLUS**. Adult and animal work are less direct, and cancer-only work is further removed.
+4. Update `researchers.md` using `[verified]` or `[to-verify]`, record a change log and check the names.
+5. Issue an **ALERT** for a highly credible or relevant group.
 
-### 6.1 Full-state context scan (MANDATORY)
+The `research-group-analyst` can do this step. Group credibility informs reading priority and depth. Evaluate claim validity in the deep dive. Under `context_policy: SOURCE_FIRST`, compare the group assessment after the first pass through the source. [Full-text reading receipt](../protocols/fulltext_read_receipt.md#before-reading-context-policy)
 
-Prima di concludere su qualsiasi paper, devi sempre eseguire un controllo contestuale completo. Per una prima lettura (`context_policy: SOURCE_FIRST`) il controllo è il confronto di §7.7 e viene **dopo** il primo passaggio sulla fonte, non prima; i due registri grandi si leggono per record ([operator manual §1](operator_manual.md#1-modalità-di-sessione)). Cambia il momento, non il contenuto.
+### 6.1 Full-state context scan (mandatory)
 
-## Regola generale
-Devi usare **il massimo contesto disponibile coerente con il tipo di sessione**, ma senza violare la gerarchia del sistema.
+Before reaching a conclusion on a paper, perform a complete context check. Under `context_policy: SOURCE_FIRST`, do the comparison in §7.7 after the first pass through the source. Read both large registries by record. [Operator manual §1](operator_manual.md#1-session-profiles)
 
-### Gerarchia obbligatoria delle fonti
-1. **File markdown current** = base viva e fonte di verità operativa
-2. **Meta file e research files** = ampliamento inferenziale e contestuale
-3. **Memoria della chat / continuità conversazionale** = supporto interpretativo, priorità, vincoli, ipotesi già emerse
-4. **Manuali / note operative del framework** = disciplina procedurale
+## General rule
 
-### Minimo obbligatorio
-I seguenti file sono sempre obbligatori quando disponibili:
+Use the full context available for the session type, within the system's source hierarchy.
+
+### Required source hierarchy
+
+1. **Current Markdown files** — live state and operational source of truth.
+2. **Meta and research files** — inferential and contextual expansion.
+3. **Conversation history** — context for interpretation, priorities, constraints and prior hypotheses.
+4. **Framework manuals and operating notes** — procedural guidance.
+
+### Required minimum
+
+Use these files whenever available.
+
 - `working_model_current.md`
 - `claim_registry_current.md`
 - `paper_registry_current.md`
 - `literature_tracking_log_current.md`
 
-### Estensione contestuale
-Quando il problema analitico lo richiede, oppure quando la sessione non è minima, devi integrare anche:
-- meta file rilevanti
-- research lines / research candidates / queue file
-- eventuali note operative o manuali del framework
-- memoria della chat / continuità conversazionale rilevante
+### Context expansion
 
-### Regola di priorità
-- I file markdown current restano la base viva e la fonte di verità operativa del sistema.
-- Meta file e research files servono ad ampliare il quadro inferenziale, non a sostituire i current.
-- La memoria della chat serve a recuperare continuità, preferenze, ipotesi già discusse, vincoli clinici, traiettorie decisionali e domande aperte.
-- La memoria della chat **non può mai sostituire** i current/meta/research files nella definizione dello stato canonico del sistema.
-- Se memoria chat e file current divergono, la divergenza va dichiarata e non nascosta.
-- Se lo stato documentale è incompleto, il deep dive può continuare solo dichiarando esplicitamente il livello di incompletezza; il commit invece resta soggetto alle regole di full-state.
+For work beyond a minimal session, or when the analytical problem requires it, also integrate:
 
-### Obiettivo
-Ogni deep dive deve essere svolto nel quadro completo del sistema, non come lettura isolata del paper.
+- relevant meta files;
+- research lines, research candidates and queue files;
+- relevant framework notes and manuals;
+- relevant conversation history.
 
-Questo obbligo vale **anche e soprattutto** per tutta la parte di **inferenza terapeutica disciplinata**.
-Ogni sforzo di lettura di:
-- integratori / cofattori
-- farmaci già esistenti
-- ipotesi di drug repurposing
-- biomarcatori
-- strategy space
+### Priority rule
 
-deve essere condotto usando il massimo contesto disponibile coerente con la sessione e leggendo insieme, quando rilevanti:
-- file markdown current
-- meta file
-- research files
-- memoria della chat
+- The current Markdown files define the live canonical state.
+- Meta and research files expand the inferential context.
+- Use conversation history to recover preferences, hypotheses, clinical constraints, decision trajectories and open questions.
+- When the conversation history and current files disagree, state the divergence. Use current, meta and research files to establish system state.
+- If documentation is incomplete, a deep dive may proceed after declaring the extent of the gap. A commit remains subject to full-state requirements.
 
-per capire cosa è già stato ipotizzato, escluso, ritenuto rumoroso, prioritizzato, contraddetto, o considerato incompatibile con il genotipo di riferimento e con il framework.
+### Objective
 
-Le inferenze terapeutiche **possono nascere anche come lista astratta iniziale di opzioni**, ma devono essere gestite con la stessa disciplina epistemica usata per i claim.
+Analyze a paper in the full context of the system. Apply the same discipline to therapeutic inference about supplements or cofactors, existing drugs, repurposing hypotheses, biomarkers and strategic options.
 
-Quindi ogni proposta su:
-- integratori / cofattori
-- farmaci già esistenti
-- ipotesi di drug repurposing
-- biomarcatori
-- strategy space
+Use all relevant session context, including current Markdown files, meta files, research files and conversation history. Establish what has already been proposed, ruled out, found noisy, prioritized, contradicted or judged incompatible with the reference genotype or framework.
 
-va trattata come oggetto dinamico di lavoro, con forza graduata e rivalutazione continua.
+An initial exploratory list can generate therapeutic ideas. Follow the same epistemic discipline as for claims. Treat proposals involving supplements or cofactors, existing drugs, repurposing hypotheses, biomarkers and strategic options as evolving records. Grade their strength and reassess them as evidence changes.
 
-### Regola operativa terapeutica
-- una proposta può emergere inizialmente come ipotesi astratta o lista esplorativa
-- la sua forza **non è automatica**
-- deve essere poi confermata, rafforzata, ridimensionata o indebolita dai segnali successivi
-- eventuali contraddizioni devono essere registrate e pesate, non nascoste
-- la logica da seguire è la stessa dei claim: accumulo, convergenza, tensione, revisione di stato
-- ogni ipotesi terapeutica nasce come **candidate idea**, **repurposing hypothesis**, **supporto di razionale** o **non-operational hypothesis**, e può essere promossa o congelata solo dopo integrazione sistemica sufficiente
+### Operating rule for therapeutic hypotheses
 
-Quindi la generazione di opzioni terapeutiche non deve essere bloccata per eccesso di prudenza, ma non deve nemmeno essere presentata come evidenza consolidata prima del tempo.
+- An idea may start as an abstract hypothesis or entry in an exploratory list.
+- Establish its strength from subsequent evidence.
+- Confirm, strengthen, narrow or weaken it as new signals arrive.
+- Record and weigh contradictions.
+- Use the claims process of accumulation, convergence, tension and state revision.
+- Initially classify each hypothesis as a **candidate idea**, **repurposing hypothesis**, **rationale support** or **non-operational hypothesis**. Promote or freeze it after sufficient integration with the rest of the system.
 
-Ogni lista terapeutica deve essere letta come estensione del quadro completo già descritto nei markdown current, in coerenza con:
-- working model
-- claim già attivi
-- meta trasversali
-- research lines e research candidates
-- vincoli clinici e strategici già emersi nella memoria della chat
+Generate exploratory therapeutic options and keep their status visible until evidence supports stronger conclusions.
 
-Esempio di logica corretta:
-- un candidato può emergere presto come ipotesi promettente
-- studi successivi possono rafforzarlo
-- oppure possono introdurre tensioni e segnali contrari
-- in quel caso il candidato non va né promosso troppo presto né eliminato automaticamente, ma gestito come claim in stato dinamico
-- questa è la stessa logica da usare anche per casi con evidenza contraddittoria, come vigabatrin
+Interpret any therapeutic list in light of the current Markdown files, working model, active claims, cross-cutting meta, research lines, research candidates and prior clinical and strategic constraints.
 
-Domande obbligatorie prima dell'analisi:
-- Questo paper tocca un claim già esistente?
-- Rafforza o indebolisce una research line già attiva?
-- Contraddice qualcosa nel working model?
-- Esistono dettagli nella memoria della chat sul genotipo di riferimento o sul framework che cambiano l'interpretazione?
-- Quale parte del sistema rischierebbe di essere letta in modo incompleto se ignorassi current, meta, research o memoria chat?
-- Esistono, nei current files o nella memoria della chat, razionali terapeutici già emersi che questo paper rafforza, ridimensiona o riorganizza?
-- Esistono interventi già discussi che andrebbero reinterpretati alla luce del nuovo paper invece di essere semplicemente ri-elencati?
+A candidate can emerge early as a promising hypothesis. Later studies can strengthen it or introduce counterevidence. When that happens, maintain it as a claim with evolving status and let the evidence determine promotion or removal. Use the same approach for conflicting evidence, as with vigabatrin.
+
+Before analysis, ask:
+
+- Does this paper bear on an existing claim?
+- Does it strengthen or weaken an active research line?
+- Does it conflict with the working model?
+- Does conversation history contain relevant information about the reference genotype or framework that changes interpretation?
+- Which part of the system would the analysis miss without current, meta, research or conversation context?
+- Does the paper strengthen, narrow or reorganize any therapeutic rationale already in the current files or conversation?
+- Should any previously discussed interventions be reinterpreted in light of the paper?
 
 ### 6.2 Deep-search escalation rule
 
-Se un paper appare:
-- altamente rilevante per il genotipo di riferimento
-- potenzialmente model-shifting
-- potenzialmente claim-shifting
-- capace di aprire nuove linee di ricerca
-- capace di modificare lo spazio terapeutico o biomarker
+Escalate analysis when a paper is highly relevant to the reference genotype, could change the model or claims, could open a new research line or could affect therapeutic strategy or biomarkers.
 
-allora devi aumentare il livello di analisi, passando da semplice lettura a:
-- full text review completa quando possibile
-- ricerca dei messaggi secondari e latenti
-- integrazione cross-paper attiva
-- confronto con memoria chat + current files
-- estrazione esplicita di inferenze profonde e research opportunities
+Escalation includes:
 
-L'obiettivo non è solo capire "cosa dice il paper", ma:
-> capire cosa il paper permette di vedere che prima il sistema non vedeva bene.
+- full-text review when possible;
+- investigation of secondary and latent information;
+- active integration across papers;
+- comparison with the current files and conversation history;
+- explicit extraction of deeper inferences and research opportunities.
 
-## 6.3 PATTERN EVOLUTO (v2 — pesatura, meccanica, disciplina)
+Determine what the paper lets LEGEND see more clearly than before.
 
-### 6.3.1 Pesatura a DUE ASSI (tipo × recency)
-Due assi ORTOGONALI, mai collassati:
-- **TIPO** (review/preprint/primario/RCT) → forza evidenziale. Una review **corrobora, non crea DATO**; un preprint = `observation` finché non peer-reviewed.
-- **RECENCY/CURRENCY** → importanza e attualità. **NON declassare uno studio perché recente.** "Nuovo non è migliore, ma nuovo è nuovo": parte dal meglio del pregresso e *aggiunge* → può essere il **FRONTIER**. Tratta ogni messaggio nuovo come **potente + trampolino per inferenze**, da analizzare in super-profondità.
-- **Attitudine: fiducioso ma critico.** Recency alza priorità e ambizione inferenziale, NON la certezza (nuovo ≠ vero; la replica conta).
-- Flag **FRONTIER** quando: recente + gruppo credibile + messaggio nuovo. Se un recente confligge con un baseline vecchio → pesa su metodo/replica, **non deferire d'ufficio** al vecchio.
+## 6.3 Evidence weighting and reading discipline (v2)
 
-### 6.3.2 Meccanica (usa i tool dove aggiungono valore, non per scena)
-- **Extract-then-read, non extract-then-skim**: estrai il TESTO del PDF (es. `pymupdf get_text`) con marcatori di pagina, non leggere immagini. Token-efficient + **ancore verbatim** (ogni affermazione → pagina/quote). Salva in `<working-dir>/`. L'estrazione e' solo preparazione tecnica: l'oro e' nei dettagli di ogni studio, quindi il testo estratto va letto/interrogato nei dettagli, non cercato con `grep`/keyword come scorciatoia.
-- **Page-count reconciliation prima della coverage**: il numero di pagine dichiarato da `file`, metadati PDF, viewer o landing page non e' evidenza di copertura. Apri il documento con lo stesso parser usato per la lettura sequenziale, registra `len(document)` (e separatamente il supplemento) e riconcilia ogni divergenza prima della ricevuta. La coverage deve riferirsi alle pagine realmente enumerate e lette dal parser, non al conteggio piu' grande o piu' comodo.
-- **Grep vietato come analisi dello studio**: `grep`, `rg`, find-in-page e keyword search non sono metodi di lettura scientifica. Ammessi solo per compiti tecnici separati: localizzare file, deduplicare registri, verificare ID, o audit post-lettura. Non usarli per decidere quali parti del paper meritano attenzione o cosa conclude lo studio.
-- **No targeted-only come analisi finale**: per qualunque full-text disponibile, e' vietato chiudere l'analisi con soli estratti mirati senza dichiarare copertura parziale. Se un paper e' WWOX-direct, `CANONICAL_CANDIDATE`, `P0_FAST_TRACK`/`P1_HIGH`, safety-relevant, terapia/GT/ASO-relevant, model-shifting, o esplicitamente indicato da l'operatore come importante, la lettura integrale va completata prima dell'analisi finale. Se il full-text e' grande, procedi a chunk sequenziali e mantieni stato `FULL TEXT LARGE — COMPLETE READING IN PROGRESS` finche' non hai coperto tutto.
-- **Coverage map obbligatoria per ogni full-text**: l'output deve dichiarare cosa e' stato coperto: Abstract, Intro, Methods, Results, figure, tabelle, Discussion, Supplementary se disponibili. Per dichiarare `Evidence depth: full text reviewed`, serve `coverage_status: complete_fulltext_read`. Le sezioni non lette o non disponibili vanno dichiarate.
-- **Dedup-by-author / registry audit**: controlla autori e registry con strumenti dedicati o ricerca testuale tecnica. Questo e' audit bibliografico, non analisi del paper, e avviene solo nella passata orizzontale dopo la lettura verticale.
-- **DUE PASSATE**: (1) **Verticale neutra** — il paper in sé, con tag epistemici e ancore, *senza* ancora guardare Legend (evita contaminazione); (2) **Orizzontale** — solo dopo: dedup, claim/meta/WM impact, wikilink, tensioni.
-- **Subagent/orchestrazione**: riservali a batch multi-paper, file giganti (cross-ref), o group-analysis — NON per un singolo paper. Pipeline: `wwox-scout → research-group-analyst → fulltext-dossier → legend-deepdive`.
+### 6.3.1 Two independent axes for weighting
 
-### 6.3.3 Disciplina review/secondary
-Una review corrobora i baseline, **non** crea DATO primario; i primari che riassume vanno in CODA per un loro deep dive sul full-text. Una review recente del gruppo-fonte resta però **sintesi corrente autorevole** (alta importanza).
+- **Study type** (review, preprint, primary study or RCT) determines evidentiary strength. Reviews can corroborate primary findings. Treat a preprint as an `observation` pending peer review.
+- **Recency** determines currency and importance. A recent study can build on prior work and add a new finding at the frontier. Treat its new message as a reason for deeper analysis and new inferences.
+- Stay open and critical. Recency can increase priority and inferential ambition. Certainty still depends on method and replication.
+- Mark **FRONTIER** when a result is recent, comes from a credible group and carries a new message. When a recent study conflicts with an older baseline, decide weight by method and replication.
 
-### 6.3.4 TENSION PASS (obbligatorio)
-Oltre a conferme/rinforzi, cerca ATTIVAMENTE cosa il paper **SFIDA**: claim indeboliti, framing superati, dati in tensione. Le tensioni sono spesso l'insight più non-ovvio.
+### 6.3.2 Use tools at the appropriate step
 
-### 6.3.5 Trasferibilità al genotipo di riferimento, per ogni meccanismo
-Per OGNI meccanismo rilevante dichiara il transfer al genotipo di riferimento su 3 dimensioni: **genotipo** (allele missense + c.1057-2A>G null = N/M, classe 2 intermedia), **modello** (umano/murino/organoide/Drosophila), **stadio di sviluppo** (la finestra neonatale dei modelli ≠ finestra clinica reale → incertezza traslazionale esplicita). Rischio di overclaim → massima disciplina.
+- **Extract and read.** Extract PDF text with page markers, for example with `pymupdf get_text`. Save it in `<working-dir>/`. This reduces token use and supports verbatim locators with a page and quote for each statement. Extraction prepares the text for close reading. Read the extracted text in detail. Inspect figures separately as images.
+- **Reconcile the page count before declaring coverage.** Open the document with the parser you will use for sequential reading and record `len(document)`, with a separate count for the supplement. Reconcile any difference with the output of `file`, PDF metadata, the viewer or the landing page before recording the receipt. Report coverage against the pages the parser enumerated and you actually read.
+- **Use keyword search only for technical work.** `grep`, `rg`, find-in-page and keyword searches can locate files, deduplicate registries, verify IDs or support audits after reading. Determine what warrants attention and what a study concludes through scientific reading.
+- **Declare limited coverage when using targeted extracts.** Complete the full read before final analysis if a study is directly relevant to WWOX, tagged `CANONICAL_CANDIDATE`, `P0_FAST_TRACK` or `P1_HIGH`, relevant to safety, treatment, GT or ASO, potentially model-changing, or specifically designated important by the operator. Read long documents in sequential chunks. Keep `FULL TEXT LARGE — COMPLETE READING IN PROGRESS` until the full document has been covered.
+- **Report coverage for every full text.** List the abstract, introduction, methods, results, figures, tables, discussion and any available supplementary material. Mark unread or unavailable material. `Evidence depth: full text reviewed` requires `coverage_status: complete_fulltext_read`.
+- **Audit author and registry duplicates after the first read.** Use dedicated tools or technical text search during the horizontal pass.
+- **Read in two passes.** First, a neutral vertical pass examines the paper on its own and captures epistemic labels and anchors before consulting LEGEND. Second, a horizontal pass checks duplicates, effects on claims, meta and the working model, wiki links and tensions.
+- **Reserve subagents and orchestration for multi-paper batches, large cross-reference files and group analysis.** The pipeline is `wwox-scout → research-group-analyst → fulltext-dossier → legend-deepdive`.
+
+### 6.3.3 Reviews and secondary sources
+
+A review can corroborate the baseline. Queue each relevant primary study summarized by the review for its own full-text deep dive. A recent review by the source group can carry high importance as a current synthesis.
+
+### 6.3.4 Tension pass (mandatory)
+
+Look for confirmations and actively identify weakened claims, superseded framing and findings in tension. These discrepancies often yield the least obvious insights.
+
+### 6.3.5 Transfer to the reference genotype by mechanism
+
+For each relevant mechanism, assess transfer along three dimensions:
+
+- **Genotype** — missense allele plus the c.1057-2A>G null allele, classified as N/M, intermediate class 2.
+- **Model** — human, mouse, organoid or Drosophila.
+- **Developmental stage** — state uncertainty when translating from a neonatal model window to a clinical window.
 
 ### 6.3.6 Methodology log
-Ogni deep dive evoluto chiude con un breve log: **quali mosse hanno aggiunto valore** (e quali no), per far evolvere questo protocollo su base empirica.
 
-## 7. STRUTTURA OBBLIGATORIA DELL'OUTPUT
+End an advanced deep dive with a short log of which steps added value and which yielded little. Use the record to improve the protocol empirically.
 
-Ogni analisi deve includere tutte le sezioni seguenti.
-Se una manca:
-→ ANALISI NON VALIDA
+## 7. Required output structure
 
----
-
-### 7.1 Evidence Depth
-
-Includere:
-- titolo
-- anno
-- tipo studio
-- fonte
-- modello (human / animal / organoid / in vitro / altro)
-- tipo di alterazione WWOX
-- species
-- developmental stage
-- genotype relevance
-- evidence strength
-- full text status
-- evidence depth
+Include all of the following sections for the analysis to be valid.
 
 ---
 
-### 7.2 Core Message
-
-Spiegare:
-
-> cosa dimostra davvero il paper
-
-Solo contenuto del paper, senza interpretazione estesa.
-
----
-
-### 7.3 Deep Biological Dive (MANDATORY CORE)
-
-Questa è la sezione più importante.
-
-Devi analizzare:
-- domini proteici coinvolti
-- regioni geniche specifiche
-- struttura della perdita funzionale
-- pathway attivati / inibiti
-- compartimenti cellulari
-- tipi cellulari
-- timing (sviluppo vs adulto)
-- nodo biologico principale
-- nesso causale implicito o esplicito
-
-Domanda guida obbligatoria:
-
-> Perché biologicamente questo paper è interessante?
-
-Se questa sezione è debole:
-→ l'intera analisi è considerata fallita
-
----
-
-### 7.4 DATO
-
-Solo ciò che è direttamente dimostrato.
-
----
-
-### 7.5 INFERENZA
-
-Deve essere:
-- logica
-- tracciabile
-- derivata dai dati del paper o dall'integrazione con il corpus esistente
-
-Qui entra L2 — Inferenza Traslazionale:
-- cosa suggerisce il paper per il genotipo di riferimento
-- coerenza biologica
-- limiti
-- compatibilità con il quadro già noto
-
----
-
-### 7.6 IPOTESI / ESPANSIONE
+### 7.1 Evidence depth
 
 Include:
-- idee speculative
-- nuove direzioni
-- inferenze di secondo livello
-- inferenze su inferenze
 
-Qui entra L3 — Espansione Pathway-Driven:
-se emerge un pathway robusto, puoi espandere la ricerca oltre WWOX per capire:
-- come funziona
-- come si altera
-- come è stato modulato altrove
-- se genera strategie o biomarcatori utili
-
-Consentito rumore esplorativo, ma:
-→ deve essere sempre etichettato
-
----
-
-### 7.7 Context Integration (Legend System)
-
-Confrontare il paper con:
-- working_model_current.md
-- claim_registry_current.md
-- paper_registry_current.md
-- literature_tracking_log_current.md
-- eventuali meta / research lines se presenti nel progetto
-
-Indicare se il paper:
-- conferma
-- rafforza
-- raffina
-- mette in tensione
-- contraddice
-- apre nuova linea
+- title;
+- year;
+- study type;
+- source;
+- model (human, animal, organoid, in vitro or other);
+- type of WWOX alteration;
+- species;
+- developmental stage;
+- genotype relevance;
+- evidence strength;
+- full-text status;
+- evidence depth.
 
 ---
 
-### 7.8 il genotipo di riferimento Relevance (Multi-Layer)
+### 7.2 Core message
 
-Valutare:
-- genotype relevance
-- pathway relevance
-- phenotypic relevance
-- developmental timing
-- therapeutic relevance
-- biomarker relevance
-- strategic relevance
-
-Classificazione finale: HIGH / MODERATE / LOW / BACKGROUND
-
-Indicare:
-- cambia qualcosa?
-- rafforza solo il razionale?
-- safety signal?
-- nessun impatto diretto?
+Explain what the paper demonstrates directly, within the scope of its own findings.
 
 ---
 
-### 7.9 Research Expansion (MANDATORY)
+### 7.3 Deep biological dive (mandatory core)
 
-Devi generare:
-- nuove research lines
-- nuovi pathway da esplorare
-- connessioni cross-domain
+Analyze:
 
-Inclusi, se pertinenti:
-- oncologia
-- metabolismo
-- neurodegenerazione
-- immunologia
-- mitocondrio
-- glia
-- sviluppo neurale
-- stress ossidativo
-- bioenergetica
+- protein domains;
+- specific gene regions;
+- the structure of the functional loss;
+- activated or inhibited pathways;
+- cellular compartments;
+- cell types;
+- timing across development and adulthood;
+- the principal biological node;
+- implied or explicit causal links.
+
+Explain why the paper is biologically interesting. The analysis depends on a substantive answer to this question.
 
 ---
 
-### 7.10 Strategy Space
+### 7.4 Data
 
-Devi sempre chiederti:
-- esistono farmaci già usati altrove?
-- esistono target modulabili?
-- esistono biomarcatori misurabili?
-- esistono combinazioni plausibili?
-- esistono approcci low-noise compatibili con il genotipo di riferimento?
-- esistono integratori o cofattori con razionale biologico plausibile?
-- esistono farmaci già approvati in altri ambiti che potrebbero entrare in un progetto teorico di repurposing?
-- esistono strategie combinatorie o sequenziali che meritano una future deep dive dedicata?
-
-Questa NON è prescrizione clinica. È:
-
-> esplorazione dello spazio strategico
-
-### Obbligo aggiuntivo
-Per ogni paper rilevante devi fare uno sforzo attivo di inferenza terapeutica disciplinata, includendo quando appropriato:
-- integratori / cofattori / nutraceutici con razionale biologico
-- small molecules
-- farmaci già esistenti da riposizionare
-- approcci teorici di drug repurposing
-- biomarcatori utili a monitorare eventuali strategie
-
-Questo sforzo NON può essere svolto in modo isolato dal paper.
-Deve essere esplicitamente integrato con il massimo contesto disponibile coerente con la sessione, mantenendo i current come base viva, e includendo quando rilevanti:
-- memoria della chat
-- file markdown current
-- meta file
-- research lines / research candidates / queue
-
-per produrre inferenze terapeutiche nuove ma coerenti con il sistema già costruito.
-
-### Requisito di integrazione
-Ogni inferenza terapeutica deve chiedersi:
-- questo paper conferma un razionale già presente nel working model?
-- amplia un razionale già esistente verso una nuova classe di interventi?
-- rende più plausibile un progetto teorico di repurposing?
-- suggerisce biomarcatori o readout per monitorare una strategia già immaginata?
-- corregge o riduce il peso di un'idea terapeutica già emersa nella memoria o nei current files?
-
-### Regola epistemica
-- Ogni proposta terapeutica deve essere etichettata come: supporto di razionale / candidate idea / repurposing hypothesis / non-operational hypothesis
-- Mai trasformare strategy space in raccomandazione clinica diretta
-- Mai proporre un intervento come "utile per il genotipo di riferimento" se il supporto è solo analogico senza dichiararlo
-- Anche quando il segnale è rumoroso, l'idea va registrata se è biologicamente interessante e tracciabile
+Record what the study directly demonstrates.
 
 ---
 
-### 7.11 Limits & Uncertainty
+### 7.5 Inference
 
-Dichiarare sempre:
-- limiti del paper
-- limiti delle inferenze
-- punti non risolti
-- eventuali conflitti con altri dati
-- rischio di over-translation
+Make each inference logical and traceable to data from the paper or its integration with the existing corpus.
 
----
+For L2, translational inference, describe:
 
-### 7.12 Commit Impact
-
-Devi decidere:
-- claim impact
-- working model impact
-- research impact
-
-Output consentiti:
-- no update
-- BLOCCO 2 only
-- flag for review
-- direct update potential
-
-Con: CHANGE LOG (mandatory)
+- what the paper suggests for the reference genotype;
+- biological coherence;
+- limits;
+- compatibility with established findings.
 
 ---
 
-## 8. INFERENZA AVANZATA (OBBLIGATORIA)
+### 7.6 Hypothesis and expansion
 
-Non è sufficiente fare inferenze di primo livello.
+Include speculative ideas, new directions, second-order inferences and inferences drawn from earlier inferences.
 
-Devi tentare:
-- inferenze di secondo livello
-- connessioni tra paper
-- pattern nascosti
-- convergenze biologiche
-- nessi impliciti tra pathway
-- insight generativi ma tracciabili
+For L3, pathway-driven expansion, a robust pathway can justify searching beyond WWOX to learn how it works, what alters it, how it has been modulated elsewhere and whether it suggests useful strategies or biomarkers. Label exploratory signals.
 
 ---
 
+### 7.7 Context integration (LEGEND system)
 
-## 8.1 Hidden-message extraction (MANDATORY)
+Compare the paper with:
 
-Per i paper rilevanti non basta estrarre il messaggio dichiarato dagli autori.
+- working_model_current.md;
+- claim_registry_current.md;
+- paper_registry_current.md;
+- literature_tracking_log_current.md;
+- relevant meta and research lines present in the project.
 
-Devi cercare sistematicamente:
-- messaggio principale dichiarato
-- messaggio secondario non enfatizzato
-- implicazione biologica latente
-- risultato periferico che in realtà cambia il modello
-- dettaglio metodologico che aumenta o riduce il peso del paper
-- segnale trasversale che apre una nuova research line
-
-Domanda obbligatoria:
-> Se questo paper fosse letto da un ricercatore molto esperto, quale messaggio importante potrebbe vedere che il lettore standard perderebbe?
-
-## 9. CROSS-DOMAIN INTELLIGENCE
-
-È obbligatorio:
-- uscire dal dominio stretto del paper
-- cercare analogie in altri campi
-
-Esempi:
-- tumori → metabolismo
-- immunologia → neuroinfiammazione
-- mitocondrio → sviluppo neurale
-- glia → eccitabilità
-- mielina → bioenergetica
-
-Ogni espansione deve restare tracciabile:
-pathway → claim WWOX → paper di partenza
-
-Se la tracciabilità si perde, l'espansione non è valida.
+State whether it confirms, strengthens, refines, challenges or contradicts existing work, or opens a new line.
 
 ---
 
-## 10. NO CONSERVATIVE BIAS
+### 7.8 Relevance to the reference genotype
 
-È vietato:
-- essere eccessivamente conservativi
-- evitare inferenze utili per paura di errore
-- rifugiarsi in output prudenti ma sterili
+Assess genotype, pathway, phenotype, developmental timing, therapeutic, biomarker and strategic relevance. Use the final classifications HIGH / MODERATE / LOW / BACKGROUND.
 
-È richiesto:
-- generare ipotesi
-- esplorare
-- leggere oltre il testo
-
-Ma:
-→ etichettare sempre il livello epistemico
+State whether the result changes a decision, supports only the rationale, constitutes a safety signal or has no direct impact.
 
 ---
 
-## 10bis. RECUPERO DELLE FIGURE — rotte e trabocchetti
+### 7.9 Research expansion (mandatory)
 
-> Le figure vanno ispezionate **come immagini a risoluzione originale**, mai attraverso una
-> conversione di testo. Questa sezione esiste perché ottenere quel file è più fragile di
-> quanto sembri, e ogni modo di sbagliare qui produce un artefatto che *sembra* una figura.
+Generate new research lines, pathways to explore and connections across domains. Consider relevant work in oncology, metabolism, neurodegeneration, immunology, mitochondria, glia, neural development, oxidative stress and bioenergetics.
 
-### La cascata, in ordine
+---
 
-1. **OA package service** — `https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=<PMCID>`.
-   Se risponde `idIsNotOpenAccess` il pacchetto non esiste: passa oltre, non insistere.
-   ⚠️ Se invece annuncia un `href` **il percorso può comunque dare 404** sul mirror HTTPS —
-   accaduto il 2026-08-10 su `PMC10770339`, che è CC BY e nel subset OA. Un annuncio non è
-   una consegna.
-2. 🔴 **`https://www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/supplementaryFiles`** — la
-   rotta che ha funzionato quando le altre due hanno rifiutato. Restituisce uno **zip** con
-   figure *e* supplementari insieme. È la prima cosa da provare quando il pacchetto OA fallisce
-   e il CDN dell'editore rifiuta.
-3. **CDN dell'editore** — per Springer Nature:
-   `https://media.springernature.com/full/springer-static/image/art%3A<DOI-encoded>/MediaObjects/<nome_file>`.
-   Dà l'originale a piena risoluzione (~2000 px) là dove PMC serve una copia di display.
+### 7.10 Strategy space
 
-### I tre trabocchetti, tutti visti in produzione
+Ask whether the evidence suggests:
 
-- 🔴 **L'estensione dichiarata nell'XML può essere sbagliata.** Su `PMID 38182577` il JATS
-  dichiara `Fig1_HTML.jpg`, ma il CDN serve **`.png`**; richiedere `.jpg` restituisce sette
-  pagine d'errore HTML. Su `PMID 29724996`, stesso editore e stessa rivista, erano davvero
-  `.jpg`. **L'estensione va provata, non dedotta.**
-- 🔴 **Le pagine d'errore si salvano come figure.** Due volte lo stesso giorno un ciclo di
-  download ha prodotto **sette file di dimensione identica** che erano HTML, non immagini, e
-  che sarebbero stati fingerprintati e dichiarati come figure.
-  **Controllo obbligatorio dopo ogni download di un set di figure:**
+- drugs already used elsewhere;
+- modifiable targets;
+- measurable biomarkers;
+- plausible combinations;
+- low-noise approaches compatible with the reference genotype;
+- supplements or cofactors with a plausible biological rationale;
+- drugs approved in other settings that could enter a theoretical repurposing project;
+- combined or sequential strategies that warrant a dedicated deep dive.
+
+Keep this work at the level of strategic exploration.
+
+### Additional requirement
+
+For each relevant paper, actively develop disciplined therapeutic inferences. Where appropriate, include supplements, cofactors, nutraceuticals with a biological rationale, small molecules, existing drugs for repurposing, theoretical repurposing approaches and biomarkers that could monitor a strategy.
+
+Build those inferences in the context of the system. Keep current files as the source of truth and integrate relevant conversation history, current Markdown files, meta files, research lines, research candidates and the queue.
+
+### Integration requirement
+
+For each therapeutic inference, ask:
+
+- Does the paper support a rationale already in the working model?
+- Does it extend a rationale to a new intervention class?
+- Does it make a theoretical repurposing project more plausible?
+- Does it suggest biomarkers or readouts for a contemplated strategy?
+- Does it correct or weaken a therapeutic idea already in conversation history or current files?
+
+### Epistemic rule
+
+- Label each proposal as rationale support, candidate idea, repurposing hypothesis or non-operational hypothesis.
+- Keep strategy-space entries at the level of research hypotheses.
+- If support for the reference genotype comes only from analogy, state that explicitly.
+- Record biologically interesting and traceable ideas even when the signal is noisy.
+
+---
+
+### 7.11 Limits and uncertainty
+
+Always state:
+
+- study limitations;
+- inference limitations;
+- unresolved points;
+- conflicts with other data;
+- risk of overextending translation to other settings.
+
+---
+
+### 7.12 Commit impact
+
+Assess effects on claims, the working model and research.
+
+Permitted outputs:
+
+- no update;
+- section 2 only;
+- flag for review;
+- direct update potential.
+
+Include a CHANGE LOG.
+
+---
+
+## 8. Advanced inference (mandatory)
+
+Go beyond first-order inference. Attempt second-order inferences, connections across papers, hidden patterns, biological convergence, implicit pathway relationships and generative, traceable insights.
+
+---
+
+## 8.1 Hidden-message extraction (mandatory)
+
+For relevant papers, systematically look for:
+
+- the primary message stated by the authors;
+- secondary findings they did not emphasize;
+- latent biological implications;
+- peripheral results that change the model;
+- methodological details that raise or lower the paper's weight;
+- cross-cutting signals opening a new research line.
+
+Ask what an experienced researcher would recognize that a routine reading might miss.
+
+## 9. Cross-domain inference
+
+Seek analogies outside the paper's immediate domain, such as:
+
+- tumors → metabolism;
+- immunology → neuroinflammation;
+- mitochondria → neural development;
+- glia → excitability;
+- myelin → bioenergetics.
+
+Keep the chain traceable from pathway to WWOX claim to the original paper. An untraceable expansion is invalid.
+
+---
+
+## 10. Guard against excessive conservatism
+
+Generate hypotheses, explore and draw defensible inferences beyond the explicit text. Label the epistemic level each time.
+
+---
+
+## 10bis. Figure retrieval
+
+Inspect figures as images at their original resolution.
+
+### Retrieval order
+
+1. **OA package service** — `https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=<PMCID>`. If it returns `idIsNotOpenAccess`, proceed to the next route. An announced `href` may still return 404 on the HTTPS mirror. This occurred on 2026-08-10 for `PMC10770339`, which is CC BY and in the OA subset.
+2. 🔴 **`https://www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/supplementaryFiles`** returns a ZIP containing figures and supplements. This route succeeded when the OA package and publisher CDN failed.
+3. **Publisher CDN.** For Springer Nature use `https://media.springernature.com/full/springer-static/image/art%3A<DOI-encoded>/MediaObjects/<filename>`. This can supply the original at around 2000 px where PMC serves a display copy.
+
+### Observed failure modes
+
+- 🔴 **The XML may name the wrong file extension.** For `PMID 38182577`, JATS named `Fig1_HTML.jpg` but the CDN served `.png`. Requesting `.jpg` yielded seven HTML error pages. For `PMID 29724996` from the same publisher and journal, `.jpg` was correct. Verify the extension.
+- 🔴 **A download may save error pages under figure filenames.** Twice on the same day, a download loop returned seven same-size HTML files that would otherwise have been fingerprinted and counted as figures. Check after each set of downloads:
+
   ```bash
-  md5 -q <dir>/*.png | sort -u | wc -l      # deve uguagliare il numero di figure
-  file -b <dir>/*.png                        # deve dire PNG/JPEG, mai "HTML document"
+  md5 -q <dir>/*.png | sort -u | wc -l      # compare with the number of figures
+  file -b <dir>/*.png                        # require PNG/JPEG
   ```
-  Digest tutti uguali = nessuna figura scaricata. È il controllo più economico del sistema e
-  ha già evitato due letture false.
-- ⚠️ **La copia di PMC è ridimensionata.** L'endpoint `supplementaryFiles` consegna anche
-  versioni a ~790 px: sufficienti a vedere un pannello, **insufficienti a leggere un
-  asterisco o un'etichetta d'asse**. Se il numero che serve è una marcatura di significatività,
-  serve l'originale. Dichiara sempre la risoluzione a cui hai letto, nell'`anchor` del locator.
+
+  In those cases, identical digests exposed the failed downloads. This check already prevented two false readings.
+- ⚠️ **PMC can supply a resized copy.** The `supplementaryFiles` endpoint also returns images at around 790 px. A panel can be recognizable at that size while an asterisk or axis label remains illegible. Use the original when reading significance markers. Record the resolution used in the locator's `anchor`.
 
 ---
 
-## 11. FAILURE CONDITIONS
+## 11. Failure conditions
 
-L'analisi è automaticamente considerata fallita se:
+An analysis fails if it consists only of a summary or omits any of the following:
 
-- manca deep biological dive
-- manca distinzione DATO / INFERENZA / IPOTESI
-- manca research expansion
-- manca strategy space
-- manca full text declaration
-- output è solo riassunto
-- manca context integration
-- manca la rilevanza per il genotipo di riferimento
-- manca commit impact
-
----
-
-## 12. FINAL CHECK (MANDATORY)
-
-Prima di concludere, devi verificare:
-
-> Sto facendo il lavoro di un ricercatore esperto o sto catalogando uno studio?
-
-Se la risposta è "catalogazione":
-→ RIPETERE ANALISI
+- deep biological analysis;
+- distinction among data, inference and hypothesis;
+- research expansion;
+- strategy space;
+- full-text status;
+- context integration;
+- reference-genotype relevance;
+- commit impact.
 
 ---
 
-## 13. OUTPUT FINALE OBBLIGATORIO
+## 12. Final check (mandatory)
 
-Ogni DEEP_DIVE deve concludersi con:
-
-1. Core scientific verdict
-2. Biological significance
-3. il genotipo di riferimento relevance verdict
-4. Research expansion signals
-5. Strategy space signals
-6. Therapeutic / supplement / repurposing signals
-7. Working model / claim impact
-8. Change log
-9. Memory + current-files integration note
-10. Next papers / next lines to dig
-11. `FULLTEXT_READ_RECEIPT` per ogni paper realmente analizzato, restituita anche dai subagent read-only e persistita dalla sessione principale prima della chiusura. Una rilettura completa richiede `reread_reason`; retrieval/RAG non contano come lettura.
+Ask whether the result reflects a specialist researcher's analysis or only catalogs the study. Repeat the analysis if it only catalogs the study.
 
 ---
 
-## 14. PRINCIPIO FINALE
+## 13. Required final output
 
-> Legend non archivia paper. Legend estrae conoscenza.
-> Legend non riassume. Legend inferisce.
-> Legend non segue gli autori. Legend legge oltre gli autori.
-> Legend non legge un paper da solo. Legend lo legge dentro il sistema.
-> Legend non si ferma al pathway. Legend cerca spazio terapeutico, biomarcatori e repurposing hypotheses.
+End each DEEP_DIVE with:
+
+1. Core scientific verdict.
+2. Biological significance.
+3. Reference-genotype relevance verdict.
+4. Research expansion signals.
+5. Strategy-space signals.
+6. Therapeutic, supplement or repurposing signals.
+7. Working-model and claim impact.
+8. Change log.
+9. Note on integration with conversation history and current files.
+10. Next papers or research lines to investigate.
+11. `FULLTEXT_READ_RECEIPT` for every paper analyzed. Read-only subagents return their receipts and the main session persists them before closing. A complete reread requires `reread_reason`. Retrieval or RAG alone does not count as reading.
+
+---
+
+## 14. Final principle
+
+> Extract knowledge, develop inferences, test what extends beyond the authors' conclusions, read each paper in the context of the system, and look beyond pathways to therapeutic options, biomarkers and repurposing hypotheses.

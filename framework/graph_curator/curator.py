@@ -113,7 +113,7 @@ def refresh(args, out):
         )
         if args.fetch and not remote_ok:
             errors.append(
-                ("Git", "development/main", "aggiornamento remoto non riuscito")
+                ("Git", "development/main", "remote update failed")
             )
         extracted = enrich(db, args.root, args.attachment_seconds)
         sys.path.insert(0, str(HERE.parent / "scripts"))
@@ -162,7 +162,7 @@ def refresh(args, out):
         graph["private_catalogue"] = "atlante-legend.html"
         payload = scientific_graph.map_bytes(graph).replace(
             b"</header>",
-            b'<a style="color:white" href="atlante-legend.html">Catalogo integrale</a></header>',
+            b'<a style="color:white" href="atlante-legend.html">Full catalog</a></header>',
             1,
         )
         atomic(args.root / "files/atlante-wwox.html", payload)
@@ -215,10 +215,10 @@ def serve(root, out, port):
     token = secrets.token_urlsafe(48)
     # This file is the private entry point; the capability never appears in a URL or a log.
     entry = (
-        '<!doctype html><html lang="it"><meta charset=utf-8><title>Ricerca privata LEGEND</title>'
+        '<!doctype html><html lang="en"><meta charset=utf-8><title>LEGEND private search</title>'
         '<meta name="referrer" content="no-referrer"><form method="post" '
         f'action="http://127.0.0.1:{port}/access"><input type="hidden" name="access" '
-        f'value="{token}"><button>Apri la ricerca privata nel testo</button></form></html>'
+        f'value="{token}"><button>Open private text search</button></form></html>'
     )
     atomic(out / "ricerca-locale.html", entry.encode())
 
@@ -297,9 +297,9 @@ def serve(root, out, port):
                                 for n, txt in rows
                             )
                             data = (
-                                '<!doctype html><html lang="it"><meta charset=utf-8><title>'
+                                '<!doctype html><html lang="en"><meta charset=utf-8><title>'
                                 + html.escape(item[0])
-                                + '</title><a href="/">Atlante LEGEND</a><h1>'
+                                + '</title><a href="/">LEGEND Atlas</a><h1>'
                                 + html.escape(item[0])
                                 + "</h1><p>"
                                 + html.escape(item[1])
@@ -331,7 +331,7 @@ def serve(root, out, port):
                 self.end_headers()
                 self.wfile.write(data)
             except (OSError, sqlite3.Error, KeyError, ValueError):
-                self.send_error(503, "Risorsa non disponibile")
+                self.send_error(503, "Resource unavailable")
 
         def log_message(self, *args):
             pass

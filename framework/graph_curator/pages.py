@@ -229,7 +229,7 @@ def dossier_records(out, db, graph):
                 "scope": src[1] if src else None,
                 "source_indexed": bool(src),
                 "references": references,
-                "reference_type": "PMID citati nel dossier. Il sostegno a un risultato richiede una verifica nel testo originale.",
+                "reference_type": "PMIDs cited in the dossier. Check the original study to verify whether it supports a finding.",
                 "catalogue": "catalogo.html?q=" + quote(path, safe=""),
             },
         )
@@ -238,7 +238,7 @@ def dossier_records(out, db, graph):
 
 def dashboard(out, state, graph, dossier_index, bibliography, history):
     e = html.escape
-    goals = {"crisi": "Epilessia post-spasmi", "sviluppo": "Sviluppo"}
+    goals = {"crisi": "Post-spasm epilepsy", "sviluppo": "Development"}
     grouped = defaultdict(dict)
     variants = defaultdict(lambda: defaultdict(dict))
     scenario_rankings = defaultdict(lambda: defaultdict(list))
@@ -303,7 +303,8 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
     card_urls = {}
     for compound, items in sorted(grouped.items()):
         name = hashlib.sha256(compound.encode()).hexdigest()[:16] + ".json"
-        names.append({"compound": compound, "record": "composti/" + name})
+        label = science.ranking_compound_label(compound)
+        names.append({"compound": compound, "label": label, "record": "composti/" + name})
         card_urls[compound] = "composti/" + name.replace(".json", ".html")
         rows = {}
         for goal, node in items.items():
@@ -313,6 +314,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             out / "composti" / name,
             {
                 "compound": compound,
+                "label": label,
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
                 "goals": rows,
@@ -323,6 +325,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             out / "sintesi" / name,
             {
                 "compound": compound,
+                "label": label,
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
                 "goals": {
@@ -345,6 +348,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             out / "scenari" / name,
             {
                 "compound": compound,
+                "label": label,
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
                 "scenarios": variants[compound],
@@ -352,7 +356,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         )
         (out / card_urls[compound]).write_text(
             compound_page(
-                compound,
+                label,
                 rows,
                 dossier_links.get("working-compound:" + compound, []),
                 bibliography,
@@ -369,7 +373,8 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         )
         groups[key] = [
             {
-                "compound": n["label"],
+                "compound": n["details"]["compound"],
+                "label": n["label"],
                 "rank": n["details"]["rank"],
                 "score": n["details"]["score"],
                 "qualified": n["details"]["qualified"],
@@ -378,23 +383,23 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             for n in nodes
         ]
         rows = "".join(
-            "<tr><td>"
+            '<tr data-compound="' + e(row["compound"]) + '"><td>'
             + e(str(row["rank"]))
             + '</td><th scope="row"><a href="'
             + row["record"]
             + '">'
-            + e(row["compound"])
+            + e(row["label"])
             + "</a></th><td>"
             + e(str(row["score"]))
             + '</td><td><a href="'
             + card_urls[row["compound"]]
-            + '">Scheda</a></td></tr>'
+            + '">Record</a></td></tr>'
             for row in groups[key]
         )
         tables.append(
             "<section><h2>"
             + title
-            + "</h2><table><thead><tr><th>Pos.</th><th>Composto</th><th>Score / 100</th><th>Confronto</th></tr></thead><tbody>"
+            + "</h2><table><thead><tr><th>Rank</th><th>Compound</th><th>Score / 100</th><th>Comparison</th></tr></thead><tbody>"
             + rows
             + "</tbody></table></section>"
         )
@@ -499,14 +504,14 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         '<a href="catalogo.html?q='
         + quote(n["compound"], safe="")
         + '">'
-        + e(n["compound"])
+        + e(n["label"])
         + "</a>"
         for n in unlinked
     )
     gap_html = (
-        "<details><summary>Associazioni a dossier da verificare ("
+        "<details><summary>Dossier links to verify ("
         + str(len(unlinked))
-        + ")</summary><p>Nel catalogo del giro manca un collegamento esplicito per questi composti. Il nome apre la ricerca nelle fonti.</p><p>"
+        + ")</summary><p>Explicit dossier links for these compounds are pending. Open a name to search the catalog.</p><p>"
         + gaps
         + "</p></details>"
         if gaps
@@ -514,11 +519,11 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
     )
     write_json(out / "orientamento.json", orientation)
     titles = {
-        "modello": "Modello WWOX",
-        "filoni": "Filoni di ricerca",
-        "prove": "Catene delle prove",
-        "domande": "Domande aperte",
-        "negativi": "Ipotesi riesaminate",
+        "modello": "WWOX model",
+        "filoni": "Research strands",
+        "prove": "Evidence chains",
+        "domande": "Open questions",
+        "negativi": "Reconsidered hypotheses",
     }
     panels = []
     for key, route in routes.items():
@@ -536,14 +541,14 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             + "</ul></details>"
         )
     qualifications = " · ".join(
-        goals[k] + ": " + str(v["qualified"]) + " qualificati su " + str(v["ranked"])
+        goals[k] + ": " + str(v["qualified"]) + " qualified out of " + str(v["ranked"])
         for k, v in orientation["counts"].items()
     )
     scope_names = {
-        "integrato": "Documenti e registri del repository",
-        "SCI_CODEX": "Decisioni SCI_CODEX",
-        "ADV": "Report e note ADV",
-        "bibliografia": "Riferimenti ad allegati bibliografici",
+        "integrato": "Repository documents and registers",
+        "SCI_CODEX": "SCI_CODEX decisions",
+        "ADV": "ADV reports and notes",
+        "bibliografia": "Bibliographic attachment references",
     }
     scope_links = "".join(
         '<li><a href="catalogo.html?scope='
@@ -596,7 +601,7 @@ def build(root, out):
         )
         if PARENT_ORIGIN.search(node["label"]) or case_description:
             node["label"] = (
-                "Rimando allo studio originale · "
+                "Original study reference · "
                 + node["path"].rsplit("/", 1)[-1]
                 + " · "
                 + node["anchor"]
@@ -608,7 +613,7 @@ def build(root, out):
         }
     map_html = science.map_bytes(graph).replace(
         b"</header>",
-        b'<a style="color:white" href="./">Atlante LEGEND</a><a style="color:white" href="catalogo.html">Catalogo delle fonti</a></header>',
+        b'<a style="color:white" href="./">LEGEND Atlas</a><a style="color:white" href="catalogo.html">Source catalog</a></header>',
         1,
     )
     (out / "atlante-wwox.html").write_bytes(map_html)
