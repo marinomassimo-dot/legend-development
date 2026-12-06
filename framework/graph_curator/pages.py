@@ -20,6 +20,7 @@ from catalog import Blobs, classify, keys, tree
 from portal import publish
 from published_inputs import DATA
 from shared_annotations import project
+from map_assets import publish as publish_map
 from evaluation_log import render as render_evaluations
 from evaluate_public import evaluate
 from records import declared_relations
@@ -611,6 +612,7 @@ def build(root, out):
         1,
     )
     (out / "atlante-wwox.html").write_bytes(map_html)
+    publish_map(out, graph, write_json)
     with sqlite3.connect(":memory:") as db:
         notes = index_sources(db, root, files, laboratory)
         state = {
