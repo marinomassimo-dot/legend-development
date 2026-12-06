@@ -197,5 +197,51 @@
     "examined": 5,
     "supported_links": 5,
     "complete": true
+  },
+  {
+    "hour": 6,
+    "started": "2026-12-06T04:41:01.393898+00:00",
+    "finished": "2026-12-06T04:41:37.501126+00:00",
+    "compound": "Amlexanox",
+    "question": "I rimandi distinguono readthrough, proteina intera e funzione?",
+    "checked_score": true,
+    "checked_absence": false,
+    "answer_bytes": 3500,
+    "reading_comparison": {
+      "revision": "0510d4a4a226b9715ddf9fec1259b385290ac6bf",
+      "results": {
+        "registro": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 6.66,
+          "bytes": 1039,
+          "input_tokens": 16633,
+          "cached_input_tokens": 15232,
+          "output_tokens": 138
+        },
+        "atlante": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 6.7,
+          "bytes": 3500,
+          "input_tokens": 17510,
+          "cached_input_tokens": 15232,
+          "output_tokens": 138
+        },
+        "sintesi": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 7.71,
+          "bytes": 723,
+          "input_tokens": 16522,
+          "cached_input_tokens": 15232,
+          "output_tokens": 138
+        }
+      }
+    },
+    "revision": "0510d4a4a226b9715ddf9fec1259b385290ac6bf",
+    "examined": 5,
+    "supported_links": 4,
+    "complete": true
   }
 ]
