@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 import unittest
 
-from annotations import checked, apply_annotations
+from annotations import checked, checked_labels, review_inputs, apply_annotations
 from catalog import SCHEMA, update
 from curator import search, matching_sources
 from portal import publish
@@ -123,6 +123,14 @@ class CuratorTest(unittest.TestCase):
         )
         response = dict(verbale="Verifica", esaminati=["sample"], relazioni=[edge])
         audit = checked(response, [source])
+        labelled = review_inputs([source])
+        self.assertEqual(labelled[0]["key"], "S1")
+        proposal = dict(response, esaminati=["S1"], relazioni=[dict(edge, key="S1")])
+        self.assertEqual(checked_labels(proposal, [source]), audit)
+        proposal["relazioni"][0]["key"] = "S9"
+        with self.assertRaises(ValueError):
+            checked_labels(proposal, [source])
+
         report = self.files / "reviews"
         report.mkdir()
         (report / "one.json").write_text(json.dumps(audit))
