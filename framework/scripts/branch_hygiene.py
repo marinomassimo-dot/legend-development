@@ -149,8 +149,13 @@ def resolve_base(root: Path, requested: Optional[str] = None) -> Dict[str, str]:
     report called 25 branches LAND_OVERDUE and 7 DELETE_READY where the truth was 0 and 37.
     Unless a base is named, the base is the furthest-ahead of local `main` and the
     remote-tracking `development/main` / `origin/main` along one line of history; a remote
-    ref that is not a descendant of the base (a diverged or unpushed local `main`) is ignored,
-    and with no remote ref at all the base is local `main`, exactly as before."""
+    ref that is not a descendant of the base is ignored only while local `main` has at least
+    as many commits of its own as the remote has beyond it (an unpushed local `main`); when
+    the two have diverged and the remote is further ahead, the remote is the base and the note
+    names the local-only commits, which stay unlanded and are never hidden (2026-12-06: a
+    local `main` holding 2 unpushed commits and 2,543 behind made every worktree read 'HEAD not
+    on main' and 108 branches LAND_OVERDUE, 47 against the remote). With no remote ref at all
+    the base is local `main`, exactly as before."""
     if requested:
         return {"ref": requested, "note": f"base `{requested}` (named with --main)"}
     best = "main" if _ref_exists(root, "main") else ""
@@ -159,6 +164,26 @@ def resolve_base(root: Path, requested: Optional[str] = None) -> Dict[str, str]:
             continue
         if not best or _is_ancestor(root, best, f"refs/remotes/{cand}"):
             best = cand
+    if best == "main":
+        # No remote descends from local main. A diverged remote that is clearly further ahead
+        # is still where the other actors landed; pick the furthest of them.
+        diverged = ""
+        beyond = 0
+        for cand in REMOTE_BASES:
+            ref = f"refs/remotes/{cand}"
+            if not _ref_exists(root, ref):
+                continue
+            ahead = int(git(["rev-list", "--count", f"main..{ref}"], root).strip())
+            if ahead > beyond:
+                diverged, beyond = cand, ahead
+        if diverged:
+            own = int(git(["rev-list", "--count", f"{diverged}..main"], root).strip())
+            if beyond > own:
+                return {"ref": diverged,
+                        "note": (f"base `{diverged}` (local `main` has diverged: {own} commit(s) "
+                                 f"of its own are not on it, {beyond} landed there that `main` "
+                                 f"lacks; those {own} are unlanded: see "
+                                 f"`git log {diverged}..main`)")}
     if not best:
         return {"ref": "main", "note": "base `main` (no local or remote-tracking main found)"}
     if best == "main":
