@@ -28,7 +28,7 @@ Screenshots at 360 px read (selection, hypotheses top, predictive and contexts t
   The context comparison table breaks its row names ("Trascri/tti", "OXPH/OS") and the verdict chips ("disc/ord/ant/e", "non/risol/to"), one letter group per line.
   Fix: below about 480 px render these two tables as stacked cards or give the table container horizontal scroll with a fixed first column.
 * Tap targets (low): measured on the section routes, the "details" summaries are 21 to 23 px high, below the 24 px WCAG 2.2 minimum and well below 44 px; in the full view in-text links are 15 to 22 px high.
-  The two top buttons ("Torna alla vista", "Stampa o salva come PDF") are fine.
+  The two top buttons ("Back to overview", "Print or save as PDF") are fine.
 
 ## 2. Numbers recomputed from the census files and the catalogue
 
@@ -72,21 +72,21 @@ Thirteen of fourteen are defensible; none is plainly wrong. The problem is inter
 
 Confirmed: priority, model position and observed evidence are separate blocks in every card. Priority shows the F/C/P position and the work-order reason and says it is not a statement about efficacy.
 No score, no ordering, no calibrated probability, no percentile (the page states that the percentile is not shown at all). No recommendation. A grep of the section for dose, mg, rank, score and "recommend" found none used as a claim.
-The model line is "nessun vantaggio dimostrato, esplorativo" only for CMP-04 and CMP-05; the other seven say "il modello non si applica a questa ipotesi (non valutata)". The sentence that a share of linked pathways is not a share of disease treated is present in the selection section.
+The model line is "no demonstrated advantage (exploratory)" only for CMP-04 and CMP-05; the other seven say "the model does not apply to this hypothesis (not evaluated)". The sentence that a share of linked pathways is not a share of disease treated is present in the selection section.
 
 Logic of "does not apply", checked against the P5 record text:
 * CMP-01 and CMP-02: justified (not in the P3 universe, card-linked firewalled out, protein fate rather than a transcript module).
 * CMP-03 (gene addition), CMP-06 (diet), CMP-08 (an ion, no signed target row): justified.
 * CMP-09 (glia, not the glycolysis module): justified.
-* CMP-07 (NMDAR): the record says memantine and perampanel are usable by the network method but firewalled out of P3. "Does not apply" is true for the question (receptor physiology, not a transcript module) but "non valutata" hides that these compounds are in the usable census.
-* CMP-05 (PDK inhibition): DEFECT. The P5 source says "DCA is card-linked and firewalled out of P3 ... No model position for this compound." The page nevertheless puts the P3 negative on this card ("nessun vantaggio dimostrato"). It is a statement about the comparison of methods on the glycolysis module, not about the compound; for CMP-05 the source gives no model position for the compound.
-* The card-linked firewall is NOT explained on the page. In the source, the reason (card-linked families were firewalled out of every method) sits in the model line; the page keeps only "il modello non si applica ... (non valutata)" with no reason, and strips the firewall token from the visible text. A physician cannot tell "outside the question" from "excluded by rule". Add one reason line per card, and one sentence in the intro explaining the firewall (a compound with a card was kept out of the method comparison on purpose, so the comparison could not be tuned on the compounds the cards already discuss).
-* The model block has no definition of what "posizione del modello" is; "nessun vantaggio dimostrato" can be read as "the drug has no advantage". Suggested: "il confronto dei metodi (P3) non ha mostrato un vantaggio nell'ordinare i composti; esplorativo; non è un giudizio sul composto".
+* CMP-07 (NMDAR): the record says memantine and perampanel are usable by the network method but firewalled out of P3. "Does not apply" is true for the question (receptor physiology, not a transcript module) but "not evaluated" hides that these compounds are in the usable census.
+* CMP-05 (PDK inhibition): DEFECT. The P5 source says "DCA is card-linked and firewalled out of P3 ... No model position for this compound." The page nevertheless puts the P3 negative on this card ("no demonstrated advantage"). It is a statement about the comparison of methods on the glycolysis module, not about the compound; for CMP-05 the source gives no model position for the compound.
+* The card-linked firewall is NOT explained on the page. In the source, the reason (card-linked families were firewalled out of every method) sits in the model line; the page keeps only "the model does not apply ... (not evaluated)" with no reason, and strips the firewall token from the visible text. A physician cannot tell "outside the question" from "excluded by rule". Add one reason line per card, and one sentence in the intro explaining the firewall (a compound with a card was kept out of the method comparison on purpose, so the comparison could not be tuned on the compounds the cards already discuss).
+* The model block has no definition of what "model position" is; "no demonstrated advantage" can be read as "the drug has no advantage". Suggested: "the exploratory P3 method comparison showed no advantage in ordering compounds and provides no finding for this individual compound".
 
 Other content findings:
-* The section says "potenza ed esposizione non sono riportate in questa versione", but the English card text carries concentrations and efficacy-like numbers from external precedents: "toxicity ceiling near 4 mM", "from tens of uM", "1.3 mM Mg2+", "effective at more than 80 percent of the 27 tested ... variants", "up to 73 percent within two weeks in 75 pooled patients", "urinary oxalate +22 percent", "dose-limiting". They are labelled external or abstract-level, but they contradict the sentence and the 73 percent and 80 percent items read as efficacy figures. Either remove or move them to the details with an explicit "not WWOX evidence, not a dose".
+* The section says "this version omits potency and exposure", but the English card text carries concentrations and efficacy-like numbers from external precedents: "toxicity ceiling near 4 mM", "from tens of uM", "1.3 mM Mg2+", "effective at more than 80 percent of the 27 tested ... variants", "up to 73 percent within two weeks in 75 pooled patients", "urinary oxalate +22 percent", "dose-limiting". They are labelled external or abstract-level, but they contradict the sentence and the 73 percent and 80 percent items read as efficacy figures. Either remove or move them to the details with an explicit "not WWOX evidence, not a dose".
 * The F3 / C / P chips are positions, but "F3" on a phone (no tooltip) can read as a rank. Add the one-line key (F = favourable hypothesis, 3 = from the target, not tested in WWOX) in the intro.
-* Context legend defines "Concordante" as the same resolved sign in at least two models, yet Q04 and Q06 are shown as "concordante: nessun segnale" (no resolved sign anywhere). Use a separate label, "nessun segnale in nessun sistema misurato", and note that small arms give low power.
+* Context legend defines "Concordant" as the same resolved sign in at least two models, yet Q04 and Q06 are shown as "concordant, no signal" (no resolved sign anywhere). Use a separate label, "no signal in any measured system", and note that small arms give low power.
 
 ## 4. Deployment package and proposal
 
@@ -112,10 +112,10 @@ framework/scripts/test_repurposing_view.py with the catalogue cache set: Ran 145
 ## Severity-ranked defect list
 
 1. MEDIUM - CMP-05 card carries the P3 negative as its model position although the source says there is no model position for the compound (firewalled out). Fix text or label.
-2. MEDIUM - The card-linked firewall and the reason for each "il modello non si applica" are not shown or explained; "non si applica" and "non valutata" are conflated (CMP-07). Add a reason line per card and an intro sentence.
-3. MEDIUM - Context legend vs verdicts: "Concordante" requires a resolved sign in two models, but Q04 and Q06 are labelled concordant with no sign; Q05 (higher in two models, none opposed) is "non risolto"; Q07, Q10, Q11 have opposed resolved signs yet are not "discordante"; Q03 (one model) is "nessun dato" while Q12 (one model) is "un solo sistema". State that verdicts are an authored reading and give the reason per quantity, or align labels with the legend.
+2. MEDIUM - The card-linked firewall and the reason for each "the model does not apply" are not shown or explained; "non si applica" and "not evaluated" are conflated (CMP-07). Add a reason line per card and an intro sentence.
+3. MEDIUM - Context legend vs verdicts: "Concordant" requires a resolved sign in two models, but Q04 and Q06 are labelled concordant with no sign; Q05 (higher in two models, none opposed) is "unresolved"; Q07, Q10, Q11 have opposed resolved signs yet are not "discordant"; Q03 (one model) is "no data" while Q12 (one model) is "one system". State that verdicts are an authored reading and give the reason per quantity, or align labels with the legend.
 4. MEDIUM - At 360 and 390 px the method-overlap table and the context table break words mid-word and are hard to read, although nothing overflows.
-5. LOW-MEDIUM - "Potenza ed esposizione non sono riportate" is contradicted by concentrations and percentage figures in the English external-precedent text (4 mM, tens of uM, 73 percent, 80 percent, +22 percent).
+5. LOW-MEDIUM - "Potency and exposure are omitted" is contradicted by concentrations and percentage figures in the English external-precedent text (4 mM, tens of uM, 73 percent, 80 percent, +22 percent).
 6. LOW - Page is a mix of Italian and raw English tokens: the context matrix cells show no_resolvable_sign, UNKNOWN, set_dependent, lower_non_specific; quantity names and all card prose are in English; a placeholder "un registro del repositorio" appears inside an English sentence. Disclosed at section level, but the matrix tokens should be translated.
 7. LOW - Workflow: top-level pages/id-token write permissions for the verify job; wrong section reference (8 instead of 6 and 9); tags not pinned to SHAs (stated); default-branch environment rule not mentioned; no noindex decision.
 8. LOW - Tap targets of 21 to 23 px (summaries) and 15 to 22 px (in-text links).
@@ -123,14 +123,16 @@ framework/scripts/test_repurposing_view.py with the catalogue cache set: Ran 145
 
 ## Italian corrections (concrete)
 
-* "Iperecitabilità di rete" -> "Ipereccitabilità di rete" (double c).
-* "deposito murino P17" -> "dataset murino (P17)" or "serie di dati murina (P17)" ("deposito" is a calque of "deposit").
-* "mosca" -> "Drosophila (mosca)"; "ratto" ok.
-* "95° percentile del nullo appaiato" -> "95° percentile della distribuzione nulla appaiata" ("nullo" is not a noun).
-* "furono registrati" -> "sono stati registrati"; "ha ricongelato gli input" -> "ha congelato di nuovo gli input".
-* "Pronti per un test con nome non significa consigliate" -> "«Pronta per un test con nome» non significa «consigliata»" (agreement with "schede").
-* "Presenti nel catalogo non significa valutati" is acceptable as a heading; in the body use "Essere presenti nel catalogo non significa essere valutati".
-* "Effetto osservato (L3)" and "Recupero osservato (L4)": the L3 and L4 codes are unexplained to a physician; add the plain meaning or drop the codes.
-* "IC90" -> write once as "intervallo di confidenza al 90%" before using the abbreviation.
-* "Concordante: nessun segnale" -> "Nessun segnale in tutti i sistemi misurati".
-* "Quantità più alto più basso nessun segno sconosciuto" column header row is clear in the table but reads as a sentence to a screen reader; add "n. contesti" to the headers.
+The original labels and spelling are preserved at Git commit `5e938f97d`.
+
+* Correct the spelling of “Network hyperexcitability.”
+* Use “mouse dataset (P17)” rather than a literal translation of “deposit.”
+* Identify the fly as Drosophila. The rat label was clear.
+* Write “95th percentile of the matched null distribution.”
+* Prefer natural past-tense phrasing for recorded results and input versions locked again.
+* Make the named-test label grammatically consistent and state that a named test is separate from endorsement.
+* “Listed in the catalog” describes coverage. State whether a separate evaluation was performed.
+* Explain “Observed effect (L3)” and “Observed recovery (L4)” or omit the codes in the clinician view.
+* Expand the IC90 abbreviation as “90% confidence interval” at first use.
+* Use “No signal in any measured system” for concordant no-signal results.
+* Add “number of contexts” to the column headers so the screen reader separates counts for higher, lower, no direction and unknown.
