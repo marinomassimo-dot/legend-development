@@ -156,7 +156,7 @@ and it is recorded so a later reader is not left with two numbers and no explana
 | Control-plane validators | *"0 of 831 python files"* for nine control-plane tokens | **1 of 831** — `governance/scripts/governance_fingerprint.py` reads `APPLICABLE_GOVERNANCE_FINGERPRINT`. The other eight tokens measure **0**. Control: `framework/state` → **14** | The fingerprint is the one control-plane object with an executable |
 
 **Closure ratio, restated with the corrected predicate: 7 author responses against 40 reviews.**
-C.2: *"AUTHOR_RESPONSE obbligatoria; il silenzio non è accettazione."*
+C.2: *"AUTHOR_RESPONSE required. Silence does not constitute acceptance."*
 
 ### 2.5 · What this record adds, stated before it is claimed
 
@@ -218,7 +218,7 @@ constitution has already put a wall between them.
 
 | # | Component | H.1 row that allocates it | Is it a judgement about evidence? |
 |---|---|---|---|
-| 1 | **Task queue** — what work exists | *Task / priorità / riassegnazione / generation* → Orchestrator | no |
+| 1 | **Task queue** — what work exists | *Task / priority / reassignment / generation* → Orchestrator | no |
 | 2 | **Dependency checking** — what is ready | not allocated by any H.1 row 🔴 | no |
 | 3 | **Role resolution** — who does it | *Task…* + *Livello Ladder (≥ floor) e reviewer* → Orchestrator | no |
 | 4 | **Handoff** — transferring it | not allocated by any H.1 row 🔴 | no |
@@ -247,13 +247,10 @@ ASSIGNED → ACKED → CLAIMED → IN_PROGRESS → (BLOCKED | AWAITING_APPROVAL)
 **An open task is one whose opening record has no closing record.** That phrasing is forced, not
 chosen: J.1 forbids the alternative in terms.
 
-> **Append-only rigoroso:** un evento già scritto NON viene MAI aggiornato — nemmeno per
-> collegarlo alla sua chiusura. … Un campo `closed_by` può esistere SOLTANTO nella **vista
-> derivata/replayed** costruita da Plan, mai nel ledger sorgente.
+> **Strictly append-only.** Once written, an event cannot be updated, even to link to its closure. … A `closed_by` field may exist only in the **derived view rebuilt by replay** that Plan constructs. The source ledger excludes that field.
 
 So "open" is a **derivation over an append-only stream**, never a field anyone maintains. And
-J.1's sovereignty clause adds the second constraint: *"lo stato repo resta sovrano — in conflitto
-vince il repo; il ledger è audit e analisi, mai seconda fonte di verità."* The queue reports; the
+J.1's sovereignty clause adds the second constraint: *"repository state remains authoritative. It resolves conflicts, while the ledger supports audit and analysis."* The queue reports; the
 repository decides.
 
 ### 4.2 · How it is represented today — measured
@@ -339,7 +336,7 @@ independently.
 | `PRIORITY` field on the Task Contract | A.1 | field declared; **no vocabulary, no ordering, no comparator defined anywhere** |
 | Ladder floor as an implicit priority | C.1 | ✅ fully specified and ordinal — R0 < R1 < R2 < R3 < R4 < R5 |
 | Scientific priority | body § 41 (*first batch PICCOLO, 1–2 PMID each*) | ✅ specified for the first cycle only |
-| Strategic priority | H.1 *Strategia complessiva → Operatore* | 🔴 **human by allocation, and correctly so** |
+| Strategic priority | H.1 *Overall strategy → Operatore* | 🔴 **human by allocation, and correctly so** |
 
 🔴 **`PRIORITY` is the one A.1 field with no defined range.** Every other field in A.1 either
 names its vocabulary (`INTERACTION_MODE: AUTONOMOUS_COMPLETE | QUESTIONS_ALLOWED | SINGLE_TURN`),
@@ -492,7 +489,7 @@ resolution is already written down.**
 one exists.** Its problems are staleness (§ 5.5) and reachability (it is on one ref), not absence.
 
 **(c) Is the capability verified?** — I.4 is explicit and fail-closed: a declared capability is
-`UNVERIFIED` until L2 smoke-tests it, *"CONFIGURED != PROVEN applicato alle capacità"*, and
+`UNVERIFIED` until L2 smoke-tests it, *"CONFIGURED != PROVEN applies to capabilities"*, and
 *"una capability con fallimenti ripetuti torna UNVERIFIED"*. The rule is sound. Its input is the
 contradiction in § 5.5.
 
@@ -511,7 +508,7 @@ contradiction in § 5.5.
 Steps (a) and the *rules* of (d) are deterministic functions over frozen text. Step (b) has a
 registry. Step (c) has a rule with a contradictory input. **Step (d)'s last row is the one that
 has no answer at all**: the governance distinguishes stable identity (`ACTOR_ID`) from ephemeral
-routing (`SESSION_REF`) correctly — body § 21, *"Il `from` è routing; l'identità è l'ACTOR_ID"* —
+routing (`SESSION_REF`) correctly — body § 21, *"The `from` field is for routing. ACTOR_ID defines identity"* —
 and then provides no mechanism by which an actor learns its own `SESSION_REF` or by which a
 Director resolves an `ACTOR_ID` to one.
 
@@ -585,7 +582,7 @@ J.0   Exactly-once / delivery garantita  →  ACK + dedup MESSAGE_ID + reinvio +
 
 **The compensator is specified and has never engaged.** Without a receiver record, *"handed off"*
 and *"received"* are the same durable state, and body § 18's rule decides the question from the
-other side: *"Ciò che non è nello stato durevole non è accaduto."*
+other side: *"An event counts as having occurred only when it is in durable state."*
 
 Reproduces `AUTONOMOUS-DISPATCH-LOOP-MODEL-001` D-4.1. The count differs (14 here, 15 there) and
 the difference is the predicate: this sweep counts distinct paths whose basename or directory
@@ -651,7 +648,7 @@ does not try to shrink it.**
 | **A-1** | **Any external spend** | `DEFAULT_EXTERNAL_SPEND = 0`; spend requires an approved `BUDGET_ENVELOPE`; § 48 makes cost without approval a stop condition | J.4; § 4; § 48 |
 | **A-2** | **MAJOR approval** | GATE 3: `Plan candidate → Mirror hostile review → MIRROR PASS → HUMAN_APPROVAL → commit`. And `APPROVAL ≠ AUTHORIZATION` (E4) — approval authorizes the intent, never execution outside the gates | § 12; D.4; J.3 |
 | **A-3** | **Governance / authority-model change** | H.1 is itself marked `[MAJOR]`; changing it needs the full gate 3 | H.1; § 12 |
-| **A-4** | **Overall strategy and scientific scope** | *Strategia complessiva → Operatore.* Orchestrator orders work **within** a scope; it does not set the scope | H.1 |
+| **A-4** | **Overall strategy and scientific scope** | *Overall strategy → Operatore.* Orchestrator orders work **within** a scope; it does not set the scope | H.1 |
 | **A-5** | **Significant destructive or irreversible operations** | § 4; and § 48 forbids proceeding past any point that could lose dirty work, overwrite state, delete an uncensused worktree or compromise provenance | § 4; § 48 |
 | **A-6** | **Strategic conflict the rules cannot resolve** | § 4 — and note the design: *independent work continues* while it waits | § 4 |
 | **A-7** | **Persistent scientific disagreement** | Floor `R3 TRIADIC`, derogable only upward. And `DISAGREEMENT_UNRESOLVED` with explanation is a **legitimate outcome** — forced synthesis is an error | C.1; § 27 |
@@ -727,11 +724,11 @@ on, and the authority to build any of them is allocated to nobody today.
 ```
 AUTONOMY LEDGER (G.3, body § 3)
     HUMAN_REQUIRED  PREVENTABLE vs UNAVOIDABLE
-    ore bloccate · lavoro proseguito durante HITL · false escalation
+    blocked hours · work continuing during HITL · false escalations
     voluntary supervision EXCLUDED — it does not count as HITL
 GOAL     § 3 — reduce PREVENTABLE.  Weekly synthesis in the DAILY_BRIEF.
 OWNER    Mirror (G.3), whose designated primary analysis surface is the
-         consolidated EVENT LEDGER (J.1) — "non leggendo le chat"
+         consolidated EVENT LEDGER (J.1) — "without reading chats"
 ```
 
 Measured across 49 refs, each with a positive control:
@@ -806,7 +803,7 @@ reconciliation, not by an absence. That is a C-class blocker (§ 8.4, C-2), not 
 
 ### 10.1 · The literal question asks for something § 34 forbids
 
-> *"Niente job invisibili: **autonomia ≠ invisibilità**."* — body § 34, with
+> *"All jobs must be visible. **Autonomy ≠ invisibility**."* — body § 34, with
 > `INTERACTION_PROFILE: VISIBLE_VSCODE` and *"persistent, visible, inspectable, interactive
 > actors"* named as a **core property**.
 
@@ -873,7 +870,7 @@ framework/state/…manifest         last_batch_commit_date:   2026-08-15   (BATC
 ```
 
 **The last scientific batch predates this governance by one day. Zero of the three have occurred.**
-E.3 is explicit — *"Mai provisional per sempre"* — and the two parameters that govern LEGEND's
+E.3 is explicit — *"Provisional status must end"* — and the two parameters that govern LEGEND's
 only two time-based failure detectors are provisional against a counter that has never advanced.
 Neither can be promoted, rejected or extended, because the condition that would trigger the review
 has not happened once.
@@ -882,7 +879,7 @@ has not happened once.
 
 ```
 CONTINUES ─ each actor finishes the task it holds under a valid contract, then parks     § 9.4
-          ─ WORK_COMMIT on the actor's own branch                          H.1, "ogni attore"
+          ─ WORK_COMMIT on the actor's own branch                          H.1, "each actor"
           ─ Plan continues preparation                                                   § 9.4
           ─ Mirror continues reviews already open                                        § 9.4
           ─ every mechanical validator and gate, ON DEMAND inside a turn             measured
@@ -951,7 +948,7 @@ Plan                                           3   integration/candidate · INTE
                                                    fingerprint composition
 Mirror                                         2   epistemic/method review · doubtful MAJOR
 Scientist responsabile                         1   scientific conclusion
-ogni attore                                    1   WORK_COMMIT
+each actor                                    1   WORK_COMMIT
 split / procedural (no single holder)          3   learning lifecycle (authority column is "—") ·
                                                    Mirror method change ("mai Mirror da solo") ·
                                                    BOOTSTRAP→Orchestrator promotion (Annex I)

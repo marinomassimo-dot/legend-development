@@ -1537,5 +1537,23 @@ class PerimeterOfThePredictiveResultIT8(unittest.TestCase):
         self.assertIn("a positive difference from the simple reference -0.085 that does not meet the signal and specificity criteria", readme)
 
 
+class ItalianAndEnglishFieldKeys(unittest.TestCase):
+    """2026-12-06: the discovery ledger is being translated; a lead gives the same query under the Italian key and the English one."""
+
+    def terms(self, key: str) -> list[str]:
+        with tempfile.TemporaryDirectory() as temporary:
+            ledger = Path(temporary) / "disease-models" / "wwox" / "research" / "discovery_ledger_current.md"
+            ledger.parent.mkdir(parents=True)
+            ledger.write_text(f"# L\n\n## MECH\n\n### DL-MECH-001 — a lead\n- **{key}**: GSK3B acts on MAPT\n", encoding="utf-8")
+            return rj.lead_queries(Path(temporary))[0]["terms"]
+
+    def test_the_causal_text_is_read_under_the_italian_and_the_english_key(self) -> None:
+        italian = self.terms("Catena di ragionamento")
+        self.assertIn("GSK3B", italian)
+        self.assertEqual(italian, self.terms("Reasoning chain"))
+        self.assertEqual(italian, self.terms("Causal statement"))
+        self.assertNotIn("GSK3B", self.terms("Another field"))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
