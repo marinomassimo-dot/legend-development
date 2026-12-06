@@ -682,6 +682,7 @@ class MatchingV3Fixtures(unittest.TestCase):
         self.assertEqual(changed["evidence_of_this_member"], out["evidence_of_this_member"])
 
     def test_pilot_reaches_existing_export_and_full_view(self):
+        from unittest.mock import patch
         import repurposing_view as v
         exported = json.loads(rk.build_all()["ranking.json"])["matching_pilot"]
         self.assertEqual(len(exported), 7)  # four contrasting cases (NMDA has two actual members) plus the IT10 cases NRF2-omaveloxolone and ACK1-dasatinib
@@ -689,16 +690,18 @@ class MatchingV3Fixtures(unittest.TestCase):
         cur = state()["ctx"]["cur"]
         full = v.build_ranking(rk.DR, cur, "full")
         self.assertEqual(full["matching_pilot"], exported)
-        html = v.render_matching_pilot(full["matching_pilot"])
+        v.load_translations(rk.DR)
+        with patch.dict(v.CUR, lang="en"):
+            html = v.render_matching_pilot(full["matching_pilot"])
         self.assertIn('id="matching-v3"', html)
         self.assertIn("PX-478", html)
-        self.assertIn("sconosciuto", html)
-        self.assertIn("nessun risultato WWOX attribuito", html)
-        for label in ("Perché è emerso", "Evidenza a sostegno", "Che cosa potrebbe confutarlo", "Perché merita ricerca nonostante i requisiti irrisolti"):
+        self.assertIn("unknown", html)
+        self.assertIn("no WWOX result attributed to this molecule", html)
+        for label in ("Why it emerged", "Supporting evidence", "What could refute it", "Why it deserves research despite the unresolved requirements"):
             self.assertEqual(html.count(label), 7, label)          # the five questions of the mandate are shown for every pilot case
         self.assertIn("NFE2L2 -T(-)-&gt; IL1B", html)
         self.assertIn("ACK1-dasatinib".split("-")[0], html)
-        self.assertIn("Percorso non da grafo", html)
+        self.assertIn("Q1 has no graph path", html)
         self.assertEqual(v.build_ranking(rk.DR, cur, "shareable")["matching_pilot"], [])
         self.assertEqual(v.render_matching_pilot([]), "")
 
@@ -829,7 +832,7 @@ class It10Integration(unittest.TestCase):
         self.assertNotIn(f["question"], out["development_status"]["unfavorable"])
         self.assertIn(f["research_question_contains"], out["research_question"])
         self.assertEqual(out["evidence_of_this_member"], {"tested_in_wwox_system": "no", "assertion_ids": [], "signs": {}, "source_pmids": [], "depth": "", "outside_wwox_assertions": 0})
-        self.assertIn("Non si applica a Q230P".lower(), out["context"].lower())
+        self.assertIn("For Q230P, the only result is non-detection.".lower(), out["context"].lower())
         alt = copy.deepcopy(inputs)
         c = next(c for c in alt if c["case_id"] == f["case_id"])
         next(r for r in c["development_requirements"] if r["question"] == f["question"])["state"] = f["alternative_state"]

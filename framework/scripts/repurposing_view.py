@@ -1054,7 +1054,7 @@ UI_IT = {
     "wo_h": "Piano di verifiche per bisogno",
     "wo_note": "Un elenco per bisogno, nell'ordine del registro dei bisogni: non è una sequenza di lavoro, non è una graduatoria di bisogni né di trattamenti e non ha punteggio. Per ogni bisogno: il motivo del prossimo studio (verificare un'ipotesi, chiarire una controevidenza o risolvere una premessa, coerente con le posizioni F, C, P del bisogno), una riga in italiano, la domanda, i dati che potrebbero risolverla, che cosa cambierebbe e la fattibilità realmente nota («non nota» quando non lo è).",
     "wo_update": "Aggiornamento della ricerca", "wo_catalogue": "Catalogo costruito il", "wo_dates_note": "due date diverse: la prima è l'ultimo aggiornamento di questo ordine di lavoro, la seconda la costruzione del catalogo dei composti",
-    "wo_kind": "Motivo del prossimo studio", "wo_kind_v": "verificare un'ipotesi", "wo_kind_c": "chiarire una controevidenza", "wo_kind_p": "risolvere una premessa", "sec_funnel": "Imbuto dal catalogo ai valutati: che cosa è contato, in quale unità", "sec_access": "Distribuzione per categoria di accesso", "sec_filters": "Filtri per la matrice completa", "sec_filters_note": "sezioni seguenti", "sec_needs": "Bisogni: direzione, Track, obiettivo, prove, livelli, lacune", "sec_matrix": "Matrice: interventi e famiglie di composti x bisogni", "sec_prio": "Disposizioni: una per coppia, con motivi per criterio", "sec_leads": "Piste derivate dal catalogo e loro disposizioni", "sec_limits": "Limiti dichiarati", "sec_tech": "Versioni, fonti, impronte digitali e rigenerazione", "sec_footer": "Fonti e licenze", "dc_sum": "Casi approfonditi a confronto", "dc_sum_short": "Casi approfonditi", "dc_n_note": "casi approfonditi sono consultabili nell'edizione completa locale; questa edizione non riporta i nomi dei composti.", "dc_intro": "Ogni caso risponde alle stesse domande. Il livello dice che tipo di sostegno esiste, non quanto il composto sia promettente: nessun livello è un punteggio di efficacia e la copertura di un percorso descrive collegamenti, non una quota di malattia trattata. Una misura funzionale può essere non specifica (per esempio ridurre le crisi anche nel tipo selvatico). Sconosciuto non significa negativo.", "dc_note_short": "In questa edizione i casi riportano la classe di composti e non i singoli nomi. Il precedente esterno e le misure farmacologiche (valori e testi derivati da ChEMBL, CC BY-SA 3.0, e da lavori di terzi) restano nell'edizione completa locale: nessun valore di potenza è riportato qui.", "dc_h_q": "Domanda biologica e livello", "dc_h_cls": "Classe di composti e azione", "dc_h_cmp": "Composto e azione", "dc_h_ev": "Evidenza WWOX", "dc_h_pharm": "Misura farmacologica e suoi limiti", "dc_limits": "Limiti:", "pl_sum": "Matching v3: composto, azione, contesto e beneficio — pilota", "sec_en_src": "Il testo di questa sezione è scritto in inglese, la lingua originale in cui è stato redatto dal gruppo: non è tradotto.", "sec_en_part": "Alcuni brani di questa sezione sono in inglese, la lingua originale in cui li ha redatti il gruppo: non sono tradotti.", "pl_working_note": "Nota di lavoro, solo in italiano: i campi dei sette casi pilota non vengono tradotti e restano nella lingua in cui sono stati scritti.", "pl_intro": "Interpretazioni delle schede esistenti. Priorità di ricerca e requisiti di sviluppo restano separati. Sconosciuto non significa negativo; un risultato di classe non è una prova sulla singola molecola. Nessun punteggio di efficacia.", "pl_h_ctx": "Contesto e beneficio", "pl_h_next": "Prossima ricerca", "pl_h_req": "Requisiti per lo sviluppo", "pl_benefit": "Beneficio ipotizzato:", "pl_why": "Perché è emerso", "pl_support": "Evidenza a sostegno", "pl_refute": "Che cosa potrebbe confutarlo", "pl_sources": "Fonti e logica", "pl_despite": "Perché merita ricerca nonostante i requisiti irrisolti:", "pl_none": "nessun risultato WWOX attribuito a questa molecola", "wo_q": "Domanda", "wo_data": "Dati che potrebbero risolverla", "wo_change": "Che cosa cambierebbe", "wo_feas": "Fattibilità (solo ciò che è noto)",
+    "wo_kind": "Motivo del prossimo studio", "wo_kind_v": "verificare un'ipotesi", "wo_kind_c": "chiarire una controevidenza", "wo_kind_p": "risolvere una premessa", "sec_funnel": "Imbuto dal catalogo ai valutati: che cosa è contato, in quale unità", "sec_access": "Distribuzione per categoria di accesso", "sec_filters": "Filtri per la matrice completa", "sec_filters_note": "sezioni seguenti", "sec_needs": "Bisogni: direzione, Track, obiettivo, prove, livelli, lacune", "sec_matrix": "Matrice: interventi e famiglie di composti x bisogni", "sec_prio": "Disposizioni: una per coppia, con motivi per criterio", "sec_leads": "Piste derivate dal catalogo e loro disposizioni", "sec_limits": "Limiti dichiarati", "sec_tech": "Versioni, fonti, impronte digitali e rigenerazione", "sec_footer": "Fonti e licenze", "dc_sum": "Casi approfonditi a confronto", "dc_sum_short": "Casi approfonditi", "dc_n_note": "casi approfonditi sono consultabili nell'edizione completa locale; questa edizione non riporta i nomi dei composti.", "dc_intro": "Ogni caso risponde alle stesse domande. Il livello dice che tipo di sostegno esiste, non quanto il composto sia promettente: nessun livello è un punteggio di efficacia e la copertura di un percorso descrive collegamenti, non una quota di malattia trattata. Una misura funzionale può essere non specifica (per esempio ridurre le crisi anche nel tipo selvatico). Sconosciuto non significa negativo.", "dc_note_short": "In questa edizione i casi riportano la classe di composti e non i singoli nomi. Il precedente esterno e le misure farmacologiche (valori e testi derivati da ChEMBL, CC BY-SA 3.0, e da lavori di terzi) restano nell'edizione completa locale: nessun valore di potenza è riportato qui.", "dc_h_q": "Domanda biologica e livello", "dc_h_cls": "Classe di composti e azione", "dc_h_cmp": "Composto e azione", "dc_h_ev": "Evidenza WWOX", "dc_h_pharm": "Misura farmacologica e suoi limiti", "dc_limits": "Limiti:", "pl_sum": "Matching v3: composto, azione, contesto e beneficio — pilota", "sec_en_src": "Il testo di questa sezione è scritto in inglese, la lingua originale in cui è stato redatto dal gruppo: non è tradotto.", "sec_en_part": "Alcuni brani di questa sezione sono in inglese, la lingua originale in cui li ha redatti il gruppo: non sono tradotti.", "pl_intro": "Interpretazioni delle schede esistenti. Priorità di ricerca e requisiti di sviluppo restano separati. Sconosciuto non significa negativo; un risultato di classe non è una prova sulla singola molecola. Nessun punteggio di efficacia.", "pl_h_ctx": "Contesto e beneficio", "pl_h_next": "Prossima ricerca", "pl_h_req": "Requisiti per lo sviluppo", "pl_benefit": "Beneficio ipotizzato:", "pl_why": "Perché è emerso", "pl_support": "Evidenza a sostegno", "pl_refute": "Che cosa potrebbe confutarlo", "pl_sources": "Fonti e logica", "pl_despite": "Perché merita ricerca nonostante i requisiti irrisolti:", "pl_none": "nessun risultato WWOX attribuito a questa molecola", "wo_q": "Domanda", "wo_data": "Dati che potrebbero risolverla", "wo_change": "Che cosa cambierebbe", "wo_feas": "Fattibilità (solo ciò che è noto)",
     "wo_date": "Data", "wo_upd": "Aggiornato da", "wo_cards": "Schede coinvolte", "wo_pos": "Posizioni del bisogno", "wo_no_pos": "nessuna scheda collegata",
     "ws_prevented_early_window": "prevenzione (finestra precoce)", "ws_recovered_post_onset_model": "recupero dopo l'esordio (solo in un modello)",
     "ws_symptom_suppression_reversible": "soppressione sintomatica reversibile", "ws_unmeasured": "non misurato",
@@ -2148,7 +2148,7 @@ def validate_contexts(cv: dict, rows: list[dict], stats: dict) -> list[str]:
             errs.append(f"context {c} has no model")
     for m in set(cv.get("models", {}).values()):
         if m not in cv.get("model_labels_it", {}):
-            errs.append(f"model {m} has no Italian label")
+            errs.append(f"model {m} has no display label")
     if set(cv.get("verdicts", {})) != set(qs):
         errs.append("a name and a note are required for every quantity and for no other")
     for q, v in (cv.get("verdicts") or {}).items():
@@ -3843,31 +3843,31 @@ def render_predictive(P: dict) -> str:
     pr, cx = cur["predictive"], cur["contexts"]
     vrows = []
     for vi, v in enumerate(pr["verdicts"]):
-        nums = "; ".join(f'{lxi(n["id"])} <b data-k="pred.v{vi}.{ni}" data-v="{n["value"]}">{E(dec_it(n["value"], n["digits"]))}</b>' for ni, n in enumerate(v["numbers"]))
-        vrows.append(f'<tr data-verdict="{E(v["verdict"])}"><td data-label="{E(U["pred_c_cmp"])}">{lxi(v["comparison_it"])}</td><td data-label="{E(U["pred_c_verdict"])}"><span class="chip vd vd-{E(v["verdict"])}">{E(U["pred_v_" + v["verdict"]])}</span></td><td data-label="{E(U["pred_c_num"])}">{nums}</td><td class="mini" data-label="{E(U["pred_c_reopen"])}">{E(v["reopen_it"])}</td></tr>')
-    meths = "".join(f'<li><b>{E(m["id"])}</b> {lxi(m["it"])}</li>' for m in pr["methods"])
+        nums = "; ".join(f'{lx(n["id"])} <b data-k="pred.v{vi}.{ni}" data-v="{n["value"]}">{E(dec_it(n["value"], n["digits"]))}</b>' for ni, n in enumerate(v["numbers"]))
+        vrows.append(f'<tr data-verdict="{E(v["verdict"])}"><td data-label="{E(U["pred_c_cmp"])}">{lx(v["comparison_it"])}</td><td data-label="{E(U["pred_c_verdict"])}"><span class="chip vd vd-{E(v["verdict"])}">{E(U["pred_v_" + v["verdict"]])}</span></td><td data-label="{E(U["pred_c_num"])}">{nums}</td><td class="mini" data-label="{E(U["pred_c_reopen"])}">{lx(v["reopen_it"])}</td></tr>')
+    meths = "".join(f'<li><b>{E(m["id"])}</b> {lx(m["it"])}</li>' for m in pr["methods"])
     uni = pr["universe"]
     uni_txt = (f'<b data-k="pred.universe" data-v="{uni["families"]}">{E(fmt_it(uni["families"]))}</b> ' + E(U["pred_universe_txt"].format(s=fmt_it(uni["signatures"]), p=fmt_it(uni["pilot_families"]), c=fmt_it(uni["catalogue_families"]))))
     thr = E(U["pred_threshold_txt"].format(t=dec_it(pr["threshold"], 2), n=uni["families"], m=dec_it(pr["minimum_detectable_effect"], 3)))
     crow = []
     for r in cx["rows"]:
         lab = lambda k: E(U[k])
-        crow.append(f'<tr data-q="{E(r["id"])}" data-verdict="{E(r["verdict"])}"><th scope="row">{lxi(r["quantity_it"])}<div class="mini mut">{E(r["id"])} · {lxi(r["note_it"])}</div></th>'
+        crow.append(f'<tr data-q="{E(r["id"])}" data-verdict="{E(r["verdict"])}"><th scope="row">{lx(r["quantity_it"])}<div class="mini mut">{E(r["id"])} · {lx(r["note_it"])}</div></th>'
                     f'<td data-label="{lab("ctx_c_hi")}">{numit("ctx." + r["id"] + ".higher", r["higher"])}</td><td data-label="{lab("ctx_c_lo")}">{numit("ctx." + r["id"] + ".lower", r["lower"])}</td>'
                     f'<td data-label="{lab("ctx_c_ns")}">{numit("ctx." + r["id"] + ".other", r["other"])}</td><td data-label="{lab("ctx_c_unk")}">{numit("ctx." + r["id"] + ".unknown", r["unknown"])}</td>'
                     f'<td data-label="{lab("ctx_c_models")}">{numit("ctx." + r["id"] + ".models", r["models_resolved"])} / {numit("ctx." + r["id"] + ".measured", r["models_measured"])}</td>'
                     f'<td data-label="{lab("ctx_c_verdict")}"><span class="chip vd vd-{E(r["verdict"])}">{E(U["ctx_v_" + r["verdict"]])}</span></td></tr>')
     heads = "".join(f"<th>{E(c)}</th>" for c in cx["context_ids"])
-    wide = "".join(f'<tr><th scope="row">{lxi(r["quantity_it"])}<div class="mini mut">{E(r["id"])}</div></th>' + "".join(f"<td>{E(U['ctx_d_' + d])}</td>" for d in r["directions"]) + "</tr>" for r in cx["rows"])
-    mod = "; ".join(f'{E(c)}: {lxi(cx["model_labels_it"][cx["models_of"][c]])}' for c in cx["context_ids"])
+    wide = "".join(f'<tr><th scope="row">{lx(r["quantity_it"])}<div class="mini mut">{E(r["id"])}</div></th>' + "".join(f"<td>{E(U['ctx_d_' + d])}</td>" for d in r["directions"]) + "</tr>" for r in cx["rows"])
+    mod = "; ".join(f'{E(c)}: {lx(cx["model_labels_it"][cx["models_of"][c]])}' for c in cx["context_ids"])
     facts = U["ctx_facts"].format(cells=f'<b data-k="ctx.cells" data-v="{cx["cells"]}">{fmt_it(cx["cells"])}</b>', contexts=f'<b data-k="ctx.contexts" data-v="{cx["contexts"]}">{cx["contexts"]}</b>',
                                   quantities=f'<b data-k="ctx.quantities" data-v="{cx["quantities"]}">{cx["quantities"]}</b>', measured=f'<b data-k="ctx.measured" data-v="{cx["measured"]}">{cx["measured"]}</b>',
                                   unknown=f'<b data-k="ctx.unknown" data-v="{cx["unknown"]}">{cx["unknown"]}</b>', models=f'<b data-k="ctx.models" data-v="{cx["models"]}">{cx["models"]}</b>')
     return (f'<section id="predictive" aria-labelledby="h-pred"><h2 id="h-pred">{E(U["pred_h"])}</h2><p class="note"><b>{E(U["pred_label"])}</b></p>'
-            f'<dl class="pred-dl"><dt>{E(U["pred_q"])}</dt><dd>{E(pr["question_it"])}</dd><dt>{E(U["pred_methods"])}</dt><dd><ul class="mini">{meths}</ul></dd>'
+            f'<dl class="pred-dl"><dt>{E(U["pred_q"])}</dt><dd>{lx(pr["question_it"])}</dd><dt>{E(U["pred_methods"])}</dt><dd><ul class="mini">{meths}</ul></dd>'
             f'<dt>{E(U["pred_prereg"])}</dt><dd>{E(U["pred_prereg_txt"])}</dd><dt>{E(U["pred_universe"])}</dt><dd>{uni_txt}</dd><dt>{E(U["pred_threshold"])}</dt><dd>{thr}</dd></dl>'
             f'<h3>{E(U["pred_verdict_h"])}</h3><div class="scrollx"><table class="tbl pred-t stk"><thead><tr><th>{E(U["pred_c_cmp"])}</th><th>{E(U["pred_c_verdict"])}</th><th>{E(U["pred_c_num"])}</th><th>{E(U["pred_c_reopen"])}</th></tr></thead><tbody>{"".join(vrows)}</tbody></table></div>'
-            f'<h3>{E(U["pred_limits_h"])}</h3><ul class="mini">{"".join("<li>" + lxi(x) + "</li>" for x in pr["limits_it"])}</ul><p class="mini"><b>{E(U["sel_warn_prob"])}</b></p>'
+            f'<h3>{E(U["pred_limits_h"])}</h3><ul class="mini">{"".join("<li>" + lx(x) + "</li>" for x in pr["limits_it"])}</ul><p class="mini"><b>{E(U["sel_warn_prob"])}</b></p>'
             f'<h2 id="contexts">{E(U["ctx_h"])}</h2><p class="lead">{E(U["ctx_lead"])}</p><p>{facts}</p><div class="note"><b>{E(U["ctx_no_subgroup"])}</b></div><p class="mini mut">{E(U["ctx_def"])}</p>'
             f'<div class="scrollx"><table class="tbl ctx-t stk"><thead><tr><th>{E(U["ctx_c_q"])}</th><th>{E(U["ctx_c_hi"])}</th><th>{E(U["ctx_c_lo"])}</th><th>{E(U["ctx_c_ns"])}</th><th>{E(U["ctx_c_unk"])}</th><th>{E(U["ctx_c_models"])}</th><th>{E(U["ctx_c_verdict"])}</th></tr></thead><tbody>{"".join(crow)}</tbody></table></div>'
             f'<details class="inl"><summary>{E(U["ctx_full"])}</summary><p class="mini mut">{E(U["ctx_models_h"])}: {mod}</p><div class="scrollx"><table class="tbl"><thead><tr><th></th>{heads}</tr></thead><tbody>{wide}</tbody></table></div></details>'
@@ -5564,9 +5564,7 @@ def rk_unit_detail(R: dict, u: dict, full: bool) -> str:
 OBJ_IT = {"broad": "Recupero ampio e duraturo", "partial": "Beneficio parziale o ponte"}
 
 
-# ADV-130 (2026-11-21): a compound name written in the data file as an Italian/English pair ("4-PBA / acido fenilbutirrico") was printed as it stands on every page; the data file is authored and
-# is not edited here, the generator shows the name in the page language. A name not listed is printed as it is.
-PILOT_COMPOUND_L10N = {"4-PBA / acido fenilbutirrico": {"en": "4-PBA / phenylbutyric acid", "fr": "4-PBA / acide phénylbutyrique", "de": "4-PBA / Phenylbuttersäure", "es": "4-PBA / ácido fenilbutírico"}}
+PILOT_COMPOUND_L10N = {"4-PBA / phenylbutyric acid": {"fr": "4-PBA / acide phénylbutyrique", "de": "4-PBA / Phenylbuttersäure", "es": "4-PBA / ácido fenilbutírico"}}
 
 
 def render_matching_pilot(cases: list[dict]) -> str:
@@ -5578,22 +5576,22 @@ def render_matching_pilot(cases: list[dict]) -> str:
     for c in cases:
         ev = c["evidence_of_this_member"]
         direct = ", ".join(ev["assertion_ids"]) or U["pl_none"]
-        requirements = "".join(f'<li><b>{E(states[r["state"]])}</b>: {lxi(r["question"])} — {lxi(r["reason"])}</li>' for r in c["development_requirements"])
+        requirements = "".join(f'<li><b>{E(states[r["state"]])}</b>: {lx(r["question"])} — {lx(r["reason"])}</li>' for r in c["development_requirements"])
         sources = "; ".join(c["source_pointers"])
-        rows.append(f'<tr><th scope="row">{E(PILOT_COMPOUND_L10N.get(c["compound"], {}).get(CUR["lang"], c["compound"]))}<br><span class="mini">{lxi(c["action"])}</span></th>'
-                    f'<td>{lxi(c["context"])}<br><b>{E(U["pl_benefit"])}</b> {lxi(c["benefit_hypothesis"])}'
-                    f'<br><span class="mini">{E(direct)}. {lxi(c["evidence_limit"])}</span>'
-                    f'<dl class="mini pilot-why"><dt>{E(U["pl_why"])}</dt><dd>{lxi(c["generating_path"])}</dd>'
-                    f'<dt>{E(U["pl_support"])}</dt><dd>{lxi(c["supporting_evidence"])}</dd>'
-                    f'<dt>{E(U["pl_refute"])}</dt><dd>{lxi(c["refutation"])}</dd></dl>'
+        rows.append(f'<tr><th scope="row">{E(PILOT_COMPOUND_L10N.get(c["compound"], {}).get(CUR["lang"], c["compound"]))}<br><span class="mini">{lx(c["action"])}</span></th>'
+                    f'<td>{lx(c["context"])}<br><b>{E(U["pl_benefit"])}</b> {lx(c["benefit_hypothesis"])}'
+                    f'<br><span class="mini">{E(direct)}. {lx(c["evidence_limit"])}</span>'
+                    f'<dl class="mini pilot-why"><dt>{E(U["pl_why"])}</dt><dd>{lx(c["generating_path"])}</dd>'
+                    f'<dt>{E(U["pl_support"])}</dt><dd>{lx(c["supporting_evidence"])}</dd>'
+                    f'<dt>{E(U["pl_refute"])}</dt><dd>{lx(c["refutation"])}</dd></dl>'
                     f'<details><summary>{E(U["pl_sources"])}</summary><p class="mini">{E(sources)}</p>'
                     f'<p class="mini">{E(", ".join(c["discovery_logic"]))}</p></details></td>'
-                    f'<td>{lxi(c["research_priority"])}<br>{lxi(c["research_question"])}</td>'
-                    f'<td>{lxi(c["development_scope"])}<ul class="mini">{requirements}</ul>'
-                    f'<p class="mini"><b>{E(U["pl_despite"])}</b> {lxi(c["research_despite_requirements"])}</p></td></tr>')
+                    f'<td>{lx(c["research_priority"])}<br>{lx(c["research_question"])}</td>'
+                    f'<td>{lx(c["development_scope"])}<ul class="mini">{requirements}</ul>'
+                    f'<p class="mini"><b>{E(U["pl_despite"])}</b> {lx(c["research_despite_requirements"])}</p></td></tr>')
     return ('<details class="inl" id="matching-v3"><summary>' + E(U["pl_sum"]) + '</summary>'
             '<p class="mini">' + E(U["pl_intro"]) + '</p>'
-            + ('' if CUR["lang"] == "it" else '<p class="mini mut pilot-note">' + E(U["pl_working_note"]) + '</p>') +
+            + ('' if CUR["lang"] == "en" else '<p class="mini mut pilot-note">' + E(U["sec_en_src"]) + '</p>') +
             '<table class="tbl"><thead><tr><th>' + E(U["dc_h_cmp"]) + '</th><th>' + E(U["pl_h_ctx"]) + '</th>'
             '<th>' + E(U["pl_h_next"]) + '</th><th>' + E(U["pl_h_req"]) + '</th></tr></thead><tbody>' + "".join(rows) + '</tbody></table></details>')
 
@@ -5833,7 +5831,18 @@ IT_DATA_FIELDS = ("summary_it", "feasibility_it")   # Italian-authored work-orde
 
 def localise_it_fields(obj):
     if isinstance(obj, dict):
-        return {k: (lxt(v) if k in IT_DATA_FIELDS and isinstance(v, str) else localise_it_fields(v)) for k, v in obj.items()}
+        result = {}
+        for key, value in obj.items():
+            if key in IT_DATA_FIELDS and isinstance(value, str):
+                result[key] = lxt(value)
+            elif key in ("predictive", "contexts"):
+                catalogue = TRANS.get(CUR["lang"], {}).get("content", {})
+                result[key] = _map_strings(
+                    value, lambda text: catalogue.get(text_hash(text), text)
+                )
+            else:
+                result[key] = localise_it_fields(value)
+        return result
     if isinstance(obj, list):
         return [localise_it_fields(x) for x in obj]
     return obj

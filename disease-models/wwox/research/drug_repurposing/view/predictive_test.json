@@ -3,23 +3,23 @@
  "authoring": "Hand-authored from the verified README of the IT7 P3 comparison. The printed numbers are read at build time from network_comparison_it7_p3_20261029/results/*.json; every 'expect' value must equal the data rounded as stated, or the build fails. Verdict words are the pre-registered ones (with the verifier's reading for the signature route). Exploratory: a computational result is not therapeutic efficacy. No percentile of the model and no probability is carried. The second draw of the P47T matched null (0.396, verifier) is checked at build against the verifier's report.",
  "exploratory": true,
  "question": "Among pilot compound families, does a signed external network, or a transcriptional-signature route, rank compounds by their observed opposition of a six-gene glycolysis/lactate module in held-out neuron-like LINCS contexts better than an unsigned frequency-corrected overlap reference?",
- "question_it": "Tra le famiglie di composti del sottoinsieme pilota, una rete esterna con segno (o la via della firma trascrizionale) ordina i composti per l'opposizione osservata a un modulo di sei geni glicolisi/lattato, in contesti neurali LINCS tenuti fuori dal calcolo, meglio di un riferimento di sovrapposizione senza segno?",
+ "question_it": "Among the compound families of the pilot subset, does a signed external network (or the transcriptional signature pathway) rank the compounds by the observed opposition to a six-gene glycolysis/lactate module, in LINCS neural contexts held out of the computation, better than an unsigned overlap reference?",
  "methods": [
   {
    "id": "REF-1",
-   "it": "riferimento senza segno: sovrapposizione dei bersagli del composto con i regolatori di primo ordine dei geni, corretta per frequenza"
+   "it": "unsigned reference: overlap of the compound targets with the first-order regulators of the genes, corrected for frequency"
   },
   {
    "id": "NET-EXT",
-   "it": "rete con segno costruita solo da risorse esterne (propagazione, nessun dato WWOX dentro)"
+   "it": "signed network built only from external resources (propagation, no WWOX data inside)"
   },
   {
    "id": "NET-WWOX",
-   "it": "la stessa rete con quattro archi HIF1A duplicati (già presenti nella rete esterna; non rappresenta il patrimonio WWOX)"
+   "it": "the same network with four duplicated HIF1A edges (already present in the external network; does not represent the WWOX knowledge base)"
   },
   {
    "id": "SIG",
-   "it": "via della firma trascrizionale: opposizione del modulo in cellule simili ai progenitori, valutata in cellule simili ai neuroni"
+   "it": "transcriptional signature pathway: opposition of the module in progenitor-like cells, evaluated in neuron-like cells"
   }
  ],
  "preregistration": {
@@ -36,7 +36,7 @@
  "verdicts": [
   {
    "id": "primary",
-   "comparison_it": "Rete con segno (solo risorse esterne) contro riferimento senza segno",
+   "comparison_it": "Signed network (external resources only) versus unsigned reference",
    "verdict": "no_added_value",
    "numbers": [
     {
@@ -52,11 +52,11 @@
      "digits": 3
     }
    ],
-   "reopen_it": "una misura di risposta del composto in un sistema neurale umano privo di WWOX, con replica; potenza dal dato ChEMBL di attività; fase II delle firme; un modulo più grande e replicato"
+   "reopen_it": "a measurement of compound response in a human neural system lacking WWOX, with replication; potency from the ChEMBL activity data; phase II of the signatures; a larger, replicated module"
   },
   {
    "id": "S2",
-   "comparison_it": "Via della firma trascrizionale contro riferimento senza segno",
+   "comparison_it": "Transcriptional signature pathway versus unsigned reference",
    "verdict": "not_detected_not_excluded",
    "numbers": [
     {
@@ -66,64 +66,64 @@
      "digits": 3
     },
     {
-     "id": "intervallo di confidenza al 90% di SIG, estremo inferiore",
+     "id": "90% confidence interval of SIG, lower bound",
      "path": "bootstrap90.SIG.0",
      "expect": 0.039,
      "digits": 3
     },
     {
-     "id": "intervallo di confidenza al 90% di SIG, estremo superiore",
+     "id": "90% confidence interval of SIG, upper bound",
      "path": "bootstrap90.SIG.1",
      "expect": 0.243,
      "digits": 3
     }
    ],
-   "reopen_it": "le stesse condizioni, più una firma più grande di sei geni"
+   "reopen_it": "the same conditions, plus a larger signature of six genes"
   },
   {
    "id": "S3",
-   "comparison_it": "Rete con quattro archi HIF1A duplicati (già presenti nella rete esterna) contro rete solo esterna (non verifica la conoscenza WWOX; nessun valore aggiunto misurabile)",
+   "comparison_it": "Network with four duplicated HIF1A edges (already present in the external network) versus external-only network (does not test WWOX knowledge; no measurable added value)",
    "verdict": "no_added_value",
    "numbers": [
     {
-     "id": "rho NET-WWOX meno rho NET-EXT",
+     "id": "rho NET-WWOX minus rho NET-EXT",
      "path": "rho.NET-WWOX",
      "minus": "rho.NET-EXT",
      "expect": -0.0015,
      "digits": 4
     }
    ],
-   "reopen_it": "solo se esistono archi WWOX curati che raggiungono i bersagli dei composti"
+   "reopen_it": "only if curated WWOX edges exist that reach the targets of the compounds"
   },
   {
    "id": "E1",
-   "comparison_it": "Il modulo si trasferisce a un contrasto indipendente di perdita di WWOX (topo P47T, ippocampo)",
+   "comparison_it": "The module transfers to an independent contrast of WWOX loss (P47T mouse, hippocampus)",
    "verdict": "inconclusive",
    "source": "e1",
    "numbers": [
     {
-     "id": "contrasto D del modulo",
+     "id": "contrast D of the module",
      "path": "regions.HPC.D",
      "expect": 0.329,
      "digits": 3
     },
     {
-     "id": "95° percentile della distribuzione nulla appaiata, circa 0,39 (estrazione del produttore)",
+     "id": "95th percentile of the paired null distribution, about 0.39 (producer's extraction)",
      "path": "regions.HPC.null_p95",
      "expect": 0.389,
      "digits": 3
     },
     {
-     "id": "p esatto a una coda",
+     "id": "exact one-tailed p",
      "path": "regions.HPC.exact_p_one_sided",
      "expect": 0.06,
      "digits": 3
     }
    ],
-   "reopen_it": "un contrasto umano neurale privo di WWOX, replicato, con lettura proteica o di attività appaiata; una coorte P47T più grande",
+   "reopen_it": "a replicated human neural contrast lacking WWOX, with a paired protein or activity readout; a larger P47T cohort",
    "external_values": [
     {
-     "id": "stesso percentile, estrazione del verificatore",
+     "id": "same percentile, verifier's extraction",
      "value": 0.396,
      "digits": 3,
      "check_file": "locator_audits/2026-10-29_it7_p3_verifier.md",
@@ -133,10 +133,10 @@
   }
  ],
  "limits_it": [
-  "Esplorativo: un risultato computazionale non è efficacia terapeutica.",
-  "Cellule neurali selvatiche, non cellule prive di WWOX; livello del trascritto, non dell'attività.",
-  "Le famiglie sono scelte per disponibilità di dati, non per un'analisi del catalogo; una sola concentrazione e poche misure nel tempo.",
-  "Nessuna potenza né esposizione tissutale entra in alcun metodo; la soglia registrata è rho 0,15 e il minimo effetto rilevabile è circa 0,157: effetti più piccoli non sono esclusi.",
-  "Il modulo non è dimostrato come tratto riproducibile della perdita di WWOX: i risultati sui composti non hanno rilevanza WWOX dimostrata."
+  "Exploratory: a computational result is not therapeutic efficacy.",
+  "Wild-type neural cells, not cells lacking WWOX; transcript level, not activity.",
+  "The families are chosen for data availability, not from an analysis of the catalogue; a single concentration and few time points.",
+  "No potency or tissue exposure enters any method; the registered threshold is rho 0.15 and the minimum detectable effect is about 0.157: smaller effects are not excluded.",
+  "The module is not demonstrated as a reproducible trait of WWOX loss: the results on the compounds have no demonstrated WWOX relevance."
  ]
 }
