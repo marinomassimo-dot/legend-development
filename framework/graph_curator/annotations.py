@@ -62,6 +62,26 @@ def sample(db, folder, per_group=3):
     return picked
 
 
+def review_inputs(sources):
+    """Use short per-review labels while keeping the durable identities outside the prompt."""
+    return [dict(source, key="S" + str(i)) for i, source in enumerate(sources, 1)]
+
+
+def checked_labels(proposal, sources):
+    identifiers = {"S" + str(i): source["key"] for i, source in enumerate(sources, 1)}
+    if not isinstance(proposal, dict):
+        raise ValueError("Verbale non valido")
+    result = dict(proposal)
+    result["esaminati"] = [
+        identifiers.get(label) for label in proposal.get("esaminati", [])
+    ]
+    result["relazioni"] = [
+        dict(edge, key=identifiers.get(edge.get("key")))
+        for edge in proposal.get("relazioni", [])
+    ]
+    return checked(result, sources)
+
+
 def checked(result, sources):
     by_key = {source["key"]: source for source in sources}
     if (
