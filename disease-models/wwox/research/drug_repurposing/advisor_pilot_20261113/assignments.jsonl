@@ -1115,3 +1115,7 @@
 {"assessment": "HOST", "id": "ADV-577", "key": "english-translation-slice-b-roadmap-v4-scout-log-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T21:56:47Z"}
 {"assessment": "HOST", "id": "ADV-578", "key": "english-translation-slice-c-governance-learning-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T21:56:47Z"}
 {"assessment": "HOST", "id": "ADV-579", "key": "english-translation-slice-d-dossiers-reviews-notes-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T21:56:47Z"}
+{"assessment": "HOST", "id": "ADV-580", "key": "english-state-file-chunks-paper-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T22:17:34Z"}
+{"assessment": "HOST", "id": "ADV-581", "key": "english-state-file-chunks-therapeutic-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T22:17:34Z"}
+{"assessment": "HOST", "id": "ADV-582", "key": "english-state-file-chunks-discovery-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T22:17:34Z"}
+{"assessment": "HOST", "id": "ADV-583", "key": "english-state-file-chunks-queue-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T22:17:34Z"}

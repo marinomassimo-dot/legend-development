@@ -74,7 +74,7 @@
   },
   {
    "chembl_ids": "",
-   "decisive_uncertainty": "Branch A, compensatory Ih: blocking it worsens or leaves bursts; weakened if bursts fall. Branch B, pro-excitatory Ih through the depolarised resting potential: blocking it lowers bursts at matched membrane potential; weakened if bursts do not fall. Branch C, bystander: no effect on bursts although sag falls; weakened by any burst change. The sag itself must first be shown to be Ih (sensitive to the blocker), and a blocker that shifts the resting potential acts on the premises of A and B at once. Branch D, added from an unguided expansion (IT35): the higher input resistance of the knockout and the heterozygote is the opposite of what a larger Ih alone would give (in a rat cortical dysplasia model reduced Ih came with a higher input resistance, reversed by an Ih blocker, PMID 21795624; there the resting potential is hyperpolarised, so it is not a mirror image), so a second or alternative change, such as loss of a resting potassium conductance (Kir, K2P or Kv7 channels), is a rival explanation; weakened if blocker-sensitive potassium currents do not differ. [IT40] A3 Whether the excess sag and rebound persist at matched potential and matched deflection, whether capacitance differs, and whether the recordings were under synaptic blockade; only then whether a blocker-sensitive current differs. A blocker response shows that the current contributes, not that it is defective in Wwox cells. [SCI43] Measured shares in wild-type neurons of other preparations: a Ba2+-sensitive resting conductance about 23 percent (adult mouse L2/3 auditory cortex, one preprint, verifier could not open it), a KCNQ2-dependent share about 20 percent when the cell rests near −67 mV (P15–P20), Ih about 6 percent (same preprint), Kv7 expected small at the Wwox rest (activation near −70 mV; XE-991 weak at hyperpolarised potentials). The Wwox pair implies a net loss of about 28 percent of the resting conductance (2.7 nS). A blocker effect shows contribution, not alteration. [IT44] Which family carries a lost resting conductance decides whether any opener is relevant: the TREK and TRAAK channels are blocked only at millimolar Ba2+ (a source reports no effect at a sub-millimolar concentration), so a current lost at the working Ba2+ concentrations (well below the millimolar range) points to Kir-type channels (or TWIK-1), whereas the openers found in the catalogue act on the Ba2+-weak K2P subfamily; the only Kir2 opener reached is Kir2.1-only with no neuronal data; TASK-1, TASK-3 and THIK-1 were not reached. [IT45 from SCI45] A pH-closed TREK-1 pool is weakly Ba2+-sensitive (IC50 about nine times the working concentration), so it would not appear in the working-concentration Ba2+ difference current; the TASK-3 element is refuted as quantitatively sufficient (pH50 6.3-6.5); 'lactate lowers tissue pH' is demoted. No K2P tool has been tested at two pH. A pH effect only in perforated patch points to the KATP route (PH4). Source: ph_k2p_sci45_20261111/consumer_delta.md rows 1,5,6,11. [IT45 from SCI45-N1] The K2P route (partial at best) and the NMDAR proton route have opposite signs on excitability; the net sign across K2P, NMDAR and ASIC is not defined (different axes). ASIC1a does not open for 7.4 to 7.2. [IT47 SCI47] Unit-of-analysis note for the Wwox slice paper: the change in inhibitory-current frequency is shown only by a distribution test on pooled events (no per-cell or per-animal test); the pipette of the excitatory-current recordings holds chloride at a stated level (E_Cl about -63 mV), so their isolation at -70 mV is not chloride-free; burst frequency differs between the Results (median interval 26.2 s) and the supplementary table (0.84 per minute); animal counts do not sum (4+4 against 7). Source: inhibitory_defect_sci47_20261112/output/source_table.tsv.",
+   "decisive_uncertainty": "Branch A, compensatory Ih: blocking it worsens or leaves bursts; weakened if bursts fall. Branch B, pro-excitatory Ih through the depolarised resting potential: blocking it lowers bursts at matched membrane potential; weakened if bursts do not fall. Branch C, bystander: no effect on bursts although sag falls; weakened by any burst change. The sag itself must first be shown to be Ih (sensitive to the blocker), and a blocker that shifts the resting potential acts on the premises of A and B at once. Branch D, added from an unguided expansion (IT35): the higher input resistance of the knockout and the heterozygote is the opposite of what a larger Ih alone would give (in a rat cortical dysplasia model reduced Ih came with a higher input resistance, reversed by an Ih blocker, PMID 21795624; there the resting potential is hyperpolarised, so it is not a mirror image), so a second or alternative change, such as loss of a resting potassium conductance (Kir, K2P or Kv7 channels), is a rival explanation; weakened if blocker-sensitive potassium currents do not differ. [IT40] A3 Whether the excess sag and rebound persist at matched potential and matched deflection, whether capacitance differs, and whether the recordings were under synaptic blockade; only then whether a blocker-sensitive current differs. A blocker response shows that the current contributes, not that it is defective in Wwox cells. [SCI43] Measured shares in wild-type neurons of other preparations: a Ba2+-sensitive resting conductance about 23 percent (adult mouse L2/3 auditory cortex, one preprint, verifier could not open it), a KCNQ2-dependent share about 20 percent when the cell rests near −67 mV (P15–P20), Ih about 6 percent (same preprint), Kv7 expected small at the Wwox rest (activation near −70 mV; XE-991 weak at hyperpolarised potentials). The Wwox pair implies a net loss of about 28 percent of the resting conductance (2.7 nS). A blocker effect shows contribution, not alteration. [IT44] Which family carries a lost resting conductance decides whether any opener is relevant: the TREK and TRAAK channels are blocked only at millimolar Ba2+ (a source reports no effect at a sub-millimolar concentration), so a current lost at a sub-millimolar Ba2+ concentration points to Kir-type channels (or TWIK-1), whereas the openers found in the catalogue act on the Ba2+-weak K2P subfamily; the only Kir2 opener reached is Kir2.1-only with no neuronal data; TASK-1, TASK-3 and THIK-1 were not reached. [IT45 from SCI45] A pH-closed TREK-1 pool is weakly Ba2+-sensitive (IC50 far above the working concentration), so it would not appear in the working-concentration Ba2+ difference current; the TASK-3 element is refuted as quantitatively sufficient (pH50 6.3-6.5); 'lactate lowers tissue pH' is demoted. No K2P tool has been tested at two pH. A pH effect only in perforated patch points to the KATP route (PH4). Source: ph_k2p_sci45_20261111/consumer_delta.md rows 1,5,6,11. [IT45 from SCI45-N1] The K2P route (partial at best) and the NMDAR proton route have opposite signs on excitability; the net sign across K2P, NMDAR and ASIC is not defined (different axes). ASIC1a does not open for 7.4 to 7.2. [IT47 SCI47] Unit-of-analysis note for the Wwox slice paper: the change in inhibitory-current frequency is shown only by a distribution test on pooled events (no per-cell or per-animal test); the pipette of the excitatory-current recordings holds chloride at a stated level (E_Cl about -63 mV), so their isolation at -70 mV is not chloride-free; burst frequency differs between the Results (median interval 26.2 s) and the supplementary table (0.84 per minute); animal counts do not sum (4+4 against 7). Source: inhibitory_defect_sci47_20261112/output/source_table.tsv.",
    "direction_state": "unresolved",
    "evidence_available": "WWOX-system, one preparation read in full and re-extracted (PMID 34634460, Table 1 and Figure 6): resting potential -79.25, -75.51, -73.62 mV and sag at a fixed -200 pA step 1.18, 2.04, 2.57 mV grade with gene dose, input resistance saturates at one allele, rebound is marked larger only in the knockout (the printed p cannot be reproduced from the Table 1 means and dispersion under stated assumptions), and bursts occur in 36 of 42 knockout, 4 of 23 heterozygote and 0 of 11 wild-type slices; the authors name control of the resting membrane potential as a factor underlying the hyperexcitability (the frequency-current slope does not differ once the curves are shifted to one step below rheobase; supplement not read) and cite discordant Ih-blocker precedents, including worsening of 4-AP events. Compound side: Ih-acting tools exist in the catalogue (a clinically used HCN blocker and several research blockers, identities resolved), found by the need search without naming any; their cellular potency in a cortical pyramidal neuron and their selectivity among HCN isoforms were not assessed here. No Ih-blocker experiment in a Wwox-deficient preparation is recorded in the entries read. [IT39] Ivabradine blocks sag and hyperpolarises cortical L5 and L6 neurons in normal rat slices, and injection into somatosensory cortex cut absence-seizure time by 96 percent against 40 percent in thalamic VB (abstract); the GAERS authors read Ih as not an adaptive response to spike-wave discharges (input resistance fell, resting potential and sag unchanged), which sits beside the discordant precedents. [IT40] A7 Tool notes: the research Ih blocker used in thalamic neurons (at its working concentration: about 17 mV hyperpolarisation, sag 0.4-2.1 mV left) is reported to block sodium and T-type current (abstract level for those papers); the Kv7 openers (a withdrawn antiseizure drug and a research compound) were read at abstract level only; K2P and Kir tool papers exist but none is shown to work in layer II/III pyramidal neurons.",
    "evidence_depth": "Conditional hypothesis: the observations are verified, the sign of the intervention is open in all three branches, and no Ih-blocker experiment exists in the system. (no ranked unit, so no evaluation depth applies: this is not a depth of zero)",
@@ -5253,7 +5253,7 @@
    ],
    "group": "G2b",
    "intervention": "Ethosuximide",
-   "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is only a screening bound far above the labelled plasma range, or a value with target unspecified that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized: T-type mediation of the observed effect is not measured",
+   "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured",
    "main_reason": "Favourable but thin, specificity uncertain or untested: lead position F2 on 'Ethosuximide sensitivity of provoked seizure in Wwox loss' (NEED-T-TYPE-CALCIUM). On that need: 1 benefit; outside WWOX 0 favourable and 1 null or harm row(s) (some may be class-level rows from other compounds, see the limits). Mechanism: 1 catalogue family(ies); L2 over 2 (family, need) cell(s): 1 coherent, 1 direction_unresolved. ",
    "next_experiment_or_control": "Does the ethosuximide sensitivity reflect T-type involvement, given that no T-type measurement exists and a class-level progenitor-viability harm signal is recorded?",
    "next_experiment_priority": "NX1: decisive: the discriminating next experiment would change a decision (lift or stop)",
@@ -5569,7 +5569,7 @@
    ],
    "group": "G4a",
    "intervention": "Apinocaltamide (T-type calcium channel blocker, clinical-stage)",
-   "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound far above the labelled plasma range, or a value with no target that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
+   "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
    "main_reason": "Target-based hypothesis, direction-consistent action documented: lead position F3 on 'Ethosuximide sensitivity of provoked seizure in Wwox loss' (NEED-T-TYPE-CALCIUM). On that need: no signed WWOX-system assertion; outside WWOX 2 favourable and 2 null or harm row(s) (some may be class-level rows from other compounds, see the limits). Mechanism: 1 catalogue family(ies); L2 over 2 (family, need) cell(s): 1 coherent, 1 direction_unresolved. Reading depth of the evidence row: queried or abstract only, not a full read. ",
    "next_experiment_or_control": "Does the ethosuximide sensitivity reflect T-type involvement, given that no T-type measurement exists and a class-level progenitor-viability harm signal is recorded?",
    "next_experiment_priority": "NX1: decisive: the discriminating next experiment would change a decision (lift or stop)",
@@ -5659,7 +5659,7 @@
    ],
    "group": "G2b",
    "intervention": "Ethosuximide",
-   "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is only a screening bound far above the labelled plasma range, or a value with target unspecified that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized: T-type mediation of the observed effect is not measured",
+   "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured",
    "main_reason": "Favourable but thin, specificity uncertain or untested: lead position F2 on 'Ethosuximide sensitivity of provoked seizure in Wwox loss' (NEED-T-TYPE-CALCIUM). On that need: 1 benefit; outside WWOX 0 favourable and 1 null or harm row(s) (some may be class-level rows from other compounds, see the limits). Mechanism: 1 catalogue family(ies); L2 over 2 (family, need) cell(s): 1 coherent, 1 direction_unresolved. ",
    "next_experiment_or_control": "Does the ethosuximide sensitivity reflect T-type involvement, given that no T-type measurement exists and a class-level progenitor-viability harm signal is recorded?",
    "next_experiment_priority": "NX1: decisive: the discriminating next experiment would change a decision (lift or stop)",
@@ -6024,7 +6024,7 @@
    ],
    "group": "G4a",
    "intervention": "Apinocaltamide (T-type calcium channel blocker, clinical-stage)",
-   "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound far above the labelled plasma range, or a value with no target that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
+   "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
    "main_reason": "Target-based hypothesis, direction-consistent action documented: lead position F3 on 'Ethosuximide sensitivity of provoked seizure in Wwox loss' (NEED-T-TYPE-CALCIUM). On that need: no signed WWOX-system assertion; outside WWOX 2 favourable and 2 null or harm row(s) (some may be class-level rows from other compounds, see the limits). Mechanism: 1 catalogue family(ies); L2 over 2 (family, need) cell(s): 1 coherent, 1 direction_unresolved. Reading depth of the evidence row: queried or abstract only, not a full read. ",
    "next_experiment_or_control": "Does the ethosuximide sensitivity reflect T-type involvement, given that no T-type measurement exists and a class-level progenitor-viability harm signal is recorded?",
    "next_experiment_priority": "NX1: decisive: the discriminating next experiment would change a decision (lift or stop)",
@@ -6093,7 +6093,7 @@
    "coverage_generated_from": {
     "assertion_pertinence.tsv": "c9a9c8fa92207fb3",
     "card_links.json": "2aac19ca3b0b7686",
-    "cards_and_packets": "e9f023ff90d9fb29",
+    "cards_and_packets": "b74ed608ad83e04a",
     "catalog.jsonl.gz": "75652786013b931d",
     "catalog_stats.json": "87ac308ce3ab9b3f",
     "measure_next.json": "dbe861c221e4d76d",
@@ -7108,7 +7108,7 @@
    ],
    "exploratory_it7": "None. Not in the P3 universe (card-linked families were firewalled out of every method) and P3 tested a transcript module, not protein fate. P2: a class with a catalogued target row only for HDAC at enzyme level; no chaperone target row in ChEMBL, GtoPdb or DGIdb.",
    "inputs": {
-    "T1_cards": "263ee4cd881393cd",
+    "T1_cards": "f0c61cbabd04f0a2",
     "T2_pertinence": "91e62b924fe30a2a",
     "T3_receipts": "a9c1bfdbae9b3483",
     "T4_needs": "9ae567485b16c45c",
@@ -7408,7 +7408,7 @@
    ],
    "exploratory_it7": "None; outside the P3 universe and not a transcript question.",
    "inputs": {
-    "T1_cards": "6f736a95d4e4229b",
+    "T1_cards": "29b109bbcdb313d8",
     "T2_pertinence": "a99cbab9e0538513",
     "T3_receipts": "49fbbcfad053678c",
     "T4_needs": "9ae567485b16c45c",
@@ -7661,7 +7661,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "20c4b582171446ed",
+    "T1_cards": "26b7c035fd19335b",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "7f52a116621e2516",
     "T4_needs": "9ae567485b16c45c",
@@ -7892,7 +7892,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "e2370b6a681ade61",
+    "T1_cards": "be1fa6e6c10de191",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a21e0e1f6bb3f8b0",
     "T4_needs": "9ae567485b16c45c",
@@ -8122,7 +8122,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "f8b340bd1624eced",
+    "T1_cards": "adabd06529b3ba69",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a21e0e1f6bb3f8b0",
     "T4_needs": "9ae567485b16c45c",
@@ -8388,7 +8388,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "6b3b741f8caf5b49",
+    "T1_cards": "e77c023229b4fd58",
     "T2_pertinence": "e8ab801c472fdfe7",
     "T3_receipts": "f80b69650bd2dc15",
     "T4_needs": "aa528d3f09f497b0",
@@ -8744,7 +8744,7 @@
    ],
    "exploratory_it7": "None. Gene addition is not a compound question; P2 counts it as direction-evaluable by target only (zero signed records on the need target) and P3 did not touch it.",
    "inputs": {
-    "T1_cards": "44996efed9f0ec6c",
+    "T1_cards": "c008f0654f148c77",
     "T2_pertinence": "59d15d3c06233d6c",
     "T3_receipts": "7331554d95d510be",
     "T4_needs": "87e24b6b4eb37de3",
@@ -9139,7 +9139,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "23820f5f75c1931d",
+    "T1_cards": "febfe06880775955",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "4c5d7ee4b7cf4a15",
     "T4_needs": "66cebf15a40b040e",
@@ -9370,7 +9370,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "7a2cad3ca63996ba",
+    "T1_cards": "e61d36ece5844649",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "23702ccfad676580",
     "T4_needs": "10a1be2af4314710",
@@ -9614,7 +9614,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "e336215b6ea5d1be",
+    "T1_cards": "c8ac7de5e0a15637",
     "T2_pertinence": "8e52657c67b7cf9d",
     "T3_receipts": "5153c7b40ba5d4bf",
     "T4_needs": "a7a80e55c71b1e22",
@@ -9901,7 +9901,7 @@
     "P_pharmacology": {
      "brain_penetration": "UNKNOWN",
      "human_exposure": "UNKNOWN",
-     "potency_with_assay_context": "NOT WWOX EVIDENCE, class level (HE ADV-098 batch 9, public databases, 2026-11-20): five non-lithium GSK-3 inhibitors were queried, with beta potencies in vitro from sub-nanomolar to micromolar depending on the document and assay (tideglusib also has bound-only rows above ten and above thirty microm…",
+     "potency_with_assay_context": "NOT WWOX EVIDENCE, class level (HE ADV-098 batch 9, public databases, 2026-11-20): five non-lithium GSK-3 inhibitors were queried, with beta potencies in vitro from sub-nanomolar to micromolar depending on the document and assay (tideglusib also has bound-only rows, greater-than values in the tens…",
      "record": "",
      "state": "not in the pharmacological comparison table; card text only (potency, exposure and nervous-system data UNKNOWN unless the card says otherwise)"
     },
@@ -9967,7 +9967,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "5a511ac7989afa72",
+    "T1_cards": "f0821d86712db0d3",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a9f84825678448d4",
     "T4_needs": "55ff62f47762bab4",
@@ -10253,7 +10253,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "5b2aabd66aecef35",
+    "T1_cards": "12c1c379d5096f2f",
     "T2_pertinence": "079230f81c69cb2e",
     "T3_receipts": "32f442fe385d762b",
     "T4_needs": "ac27518af19cc333",
@@ -10545,7 +10545,7 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, minimum detectable effect about rho 0.15, independently verified): NO ADDED VALUE of a signed external network (rho 0.047) or a WWOX-enriched network (difference -0.0015) for ranking compounds by opposition of the six-gene module; the signature route is effect not detected, not excluded (rho 0.143, 0.007 under the 0.15 threshold, 90 pe…",
    "inputs": {
-    "T1_cards": "169806c6cb1ed373",
+    "T1_cards": "669d1bd28472f478",
     "T2_pertinence": "1959a04e90dbf178",
     "T3_receipts": "b42b2dd1532d7c77",
     "T4_needs": "a3face7aa0d2e275",
@@ -10943,7 +10943,7 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, independently verified): the same result as CMP-04 - network routes NO ADDED VALUE, signature route not detected and not excluded (weak positive counter-evidence: lower bound 0.039, top-decile hit rate 15 percent); module transfer inconclusive (null 95th percentile 0.389 and p 0.060 on the producer's draw, 0.396 and 0.0595 on the verif…",
    "inputs": {
-    "T1_cards": "ca1d3a5742d1e671",
+    "T1_cards": "b940d98cf4191aa2",
     "T2_pertinence": "4f588d870d868008",
     "T3_receipts": "667792ea7ea6b16c",
     "T4_needs": "364bca1d317075b9",
@@ -11359,7 +11359,7 @@
    ],
    "exploratory_it7": "None. A diet has no compound target row, so neither P2 method applies, and the P3 negative says nothing about it.",
    "inputs": {
-    "T1_cards": "ee6ec03b4e780ff5",
+    "T1_cards": "e01c3b40d8e92e0c",
     "T2_pertinence": "d95f7e8dcd00a63d",
     "T3_receipts": "cbd235b7004b281a",
     "T4_needs": "744c0fd8813698d6",
@@ -11682,7 +11682,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "42a6077bfd85e84e",
+    "T1_cards": "0a2b2ff124b7a885",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "e8b228bc2fe176d4",
     "T4_needs": "c2293d59cfe3febe",
@@ -11872,7 +11872,7 @@
     ],
     "limit": [
      "same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide",
-     "ethosuximide T-type potency in ChEMBL is only a screening bound far above the labelled plasma range, or a value with target unspecified that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized: T-type mediation of the observed effect is not measured"
+     "ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured"
     ],
     "note": [
      "the one outside-WWOX harm row is class-level (other T-type blockers lowered progenitor viability; ethosuximide was not tested), not ethosuximide data",
@@ -11988,7 +11988,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "f2728662ae88f91e",
+    "T1_cards": "c49b507565a1e100",
     "T2_pertinence": "8b0a047e9ce40434",
     "T3_receipts": "1549a3586fb30425",
     "T4_needs": "503be10cec75e346",
@@ -12160,7 +12160,7 @@
     "partial": {
      "caveat_limits": [
       "same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide",
-      "ethosuximide T-type potency in ChEMBL is only a screening bound far above the labelled plasma range, or a value with target unspecified that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized: T-type mediation of the observed effect is not measured"
+      "ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured"
      ],
      "contested": false,
      "counter_needs": [],
@@ -12210,7 +12210,7 @@
        "benefit": 1
       }
      },
-     "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is only a screening bound far above the labelled plasma range, or a value with target unspecified that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized: T-type mediation of the observed effect is not measured",
+     "main_limit": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is only a screening bound or a value with target unspecified, so it is not set against the labelled plasma range: T-type mediation of the observed effect is not measured",
      "member": true,
      "next": {
       "date": "2026-10-29",
@@ -12340,7 +12340,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "a5abebaf8e17b6c5",
+    "T1_cards": "268e0c72f60418bc",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -12588,7 +12588,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "3db6b7089a806373",
+    "T1_cards": "bde705568f2c93fc",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c6f1eac92273394f",
     "T4_needs": "e47c99263fff82cc",
@@ -12914,7 +12914,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "3a64fc9331147e20",
+    "T1_cards": "aa334d9a2d00a27d",
     "T2_pertinence": "40d3f822d9a26184",
     "T3_receipts": "02f2f8c92de9c960",
     "T4_needs": "614b4e0a41c6a227",
@@ -13480,7 +13480,7 @@
    ],
    "exploratory_it7": "None from P3 (a receptor-physiology question, not a transcript module; memantine and perampanel are card-linked and firewalled). P2: memantine and perampanel are usable by the network method (signed antagonist actions on GRIN and GRIA targets) and have no neural LINCS signature, so the signature method does not apply; the need has 179 linked records by targ…",
    "inputs": {
-    "T1_cards": "14375448dc0ec57d",
+    "T1_cards": "2e67fb0107914ebd",
     "T2_pertinence": "4744af9e5e721d31",
     "T3_receipts": "9d4ddf41eadd93b2",
     "T4_needs": "a9f2ecba72fedb1c",
@@ -13935,7 +13935,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "4576c74da2529a3b",
+    "T1_cards": "1e2cf88cbda1d834",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "fbaa23d16ae15f96",
     "T4_needs": "c3cb663b4a8f81ca",
@@ -14188,7 +14188,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "06254d83e7c4f398",
+    "T1_cards": "be54ccb2becad334",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "b94f264e72a12065",
     "T4_needs": "6cb13a89d47f10ac",
@@ -14521,7 +14521,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "bbd146e03d28deb2",
+    "T1_cards": "be5d66d06132cda2",
     "T2_pertinence": "db0343ccb25dda32",
     "T3_receipts": "dfcdffb68d24aab3",
     "T4_needs": "f8af163a656e7af1",
@@ -14764,7 +14764,7 @@
      "IT12 P2.2 (dated 2026-10-31): the only WWOX link of apinocaltamide is the ethosuximide result, and that result should not be carried to apinocaltamide as T-type evidence: ethosuximide has a measured non-T-type target (GIRK) inside or below the labelled plasma range in oocytes (PMID 37275776 Fig 7B), and T-type mediation is not measured in any Wwox system. Group G4a is unchanged."
     ],
     "limit": [
-     "the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound far above the labelled plasma range, or a value with no target that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration"
+     "the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration"
     ],
     "note": [
      "IT28 (compare_it28_p9_20261105): the proposed pair is a convergence and selectivity contrast, not an efficacy comparison; isoform potency, CNS exposure and hERG/QT values are missing for the pair, and Cav3 deletions diverge across models (protective, aggravating, no rescue), so the isoforms are not interchangeable."
@@ -14876,7 +14876,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "553eb91e0330239f",
+    "T1_cards": "8cff149946a407b4",
     "T2_pertinence": "904f40dca9a2c7f5",
     "T3_receipts": "e459b4b2b485416e",
     "T4_needs": "503be10cec75e346",
@@ -15038,7 +15038,7 @@
     },
     "partial": {
      "caveat_limits": [
-      "the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound far above the labelled plasma range, or a value with no target that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration"
+      "the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration"
      ],
      "contested": false,
      "counter_needs": [],
@@ -15082,7 +15082,7 @@
       "wwox_null_harm_mixed": 0,
       "wwox_signs": {}
      },
-     "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound far above the labelled plasma range, or a value with no target that the labelled plasma range brackets, so T-type occupancy at that range is at most partial and cannot be sized; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
+     "main_limit": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is only a screening bound or a value with no target, so it is not set against the labelled plasma range; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
      "member": true,
      "next": {
       "date": "2026-10-29",
@@ -15213,7 +15213,7 @@
    ],
    "exploratory_it7": "None from P3 (not the glycolysis module). P2: the need is exploration-only (direction uncertain) with 521 linked records by target association, 331 usable by the network method and 4 neural-signature records among them; association only, no direction toward a need, nothing evaluated.",
    "inputs": {
-    "T1_cards": "af5e1012387306a5",
+    "T1_cards": "2fb80bdff9859758",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5179a9b366884ed6",
     "T4_needs": "34001ad580d89a15",
@@ -15510,7 +15510,7 @@
    ],
    "exploratory_it7": "None. An ion has no signed target row for the network method and no neural LINCS perturbation; the P3 negative does not apply.",
    "inputs": {
-    "T1_cards": "9068d27b5f791014",
+    "T1_cards": "06e74ea85e38721f",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "034a0fad77cc0480",
     "T4_needs": "a9f2ecba72fedb1c",
@@ -15839,7 +15839,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "7dd1411610d17e6a",
+    "T1_cards": "f0c45a33c0f4e33a",
     "T2_pertinence": "419afd58578b735f",
     "T3_receipts": "86c25bf178bed40c",
     "T4_needs": "bbaa10de8747dfa1",
@@ -16169,7 +16169,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "c512bc61315e2463",
+    "T1_cards": "401ec19ec4f58a3c",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -16331,7 +16331,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "62f5cd13ee2ca606",
+    "T1_cards": "6d55bb7f934d4c4e",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "fa46a8a1dbda3eda",
     "T4_needs": "e8f542e80e326fc9",
@@ -16491,7 +16491,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "285ddeb4653129e3",
+    "T1_cards": "4c8ab1674c204ecc",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c124efeb8d5edb82",
     "T4_needs": "97e5657152aa720b",
@@ -16684,7 +16684,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "ae61bcc1fc36ca0a",
+    "T1_cards": "bc47e3ee4447eb47",
     "T2_pertinence": "1d8e37b50e10f4e0",
     "T3_receipts": "aadbc8917409b621",
     "T4_needs": "04b598094105956f",
@@ -17140,7 +17140,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "bdea551499dc3a9b",
+    "T1_cards": "0b73fb8b291b401f",
     "T2_pertinence": "403956ddfaf8ef49",
     "T3_receipts": "4639fb639b23f0c7",
     "T4_needs": "492f1e05d520cfd1",
