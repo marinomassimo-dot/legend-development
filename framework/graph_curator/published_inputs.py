@@ -16,6 +16,7 @@ from pathlib import Path
 
 from portal import atomic
 from evaluation_log import public_runs
+from rank_history import collect as collect_history
 
 DATA = Path("disease-models/wwox/research/scientific_atlas")
 LOOP = Path("files/coordination/adv-codex-loop")
@@ -134,6 +135,13 @@ def export(root, output):
     output.mkdir(parents=True, exist_ok=True)
     for name, raw in ((ranking.name, scores), (catalogue.name, associations)):
         atomic(output / name, raw)
+    history = collect_history(bundle, rounds)
+    atomic(
+        output / "rank_history.json",
+        (
+            json.dumps(history, ensure_ascii=False, separators=(",", ":")) + "\n"
+        ).encode(),
+    )
     atomic(
         output / "laboratory.jsonl",
         "".join(

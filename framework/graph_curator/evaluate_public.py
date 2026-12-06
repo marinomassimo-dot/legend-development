@@ -99,6 +99,26 @@ def evaluate(out, data, iteration):
             seen.add(k)
     if seen != set(k for k in reference if k[0] == "base"):
         raise ValueError("Incomplete compound-goal answers")
+    history = json.loads((out / "storia/fonti.json").read_bytes())["rounds"]
+    expected_observations = sum(source["base_rows"] for source in history.values())
+    observed = 0
+    for record in json.loads((out / "storia/indice.json").read_bytes())[
+        "compounds"
+    ].values():
+        card = json.loads((out / record).read_bytes())
+        for periods in card["goals"].values():
+            last = 0
+            for start, end, *_ in periods:
+                if (
+                    not (last < start <= end)
+                    or str(start) not in history
+                    or str(end) not in history
+                ):
+                    raise ValueError("Overlapping or out-of-bounds ranking history")
+                observed += end - start + 1
+                last = end
+    if observed != expected_observations:
+        raise ValueError("Historical answer coverage differs from the archived rounds")
     return dict(
         revision=graph["commit"],
         round=iteration,
@@ -107,6 +127,8 @@ def evaluate(out, data, iteration):
         verified_base_answers=len(seen),
         compounds=len(sizes),
         with_catalogued_dossier=with_dossier,
+        archived_rounds=len(history),
+        historical_base_rows=observed,
         linked_dossiers=len(checked_dossiers),
         indexed_linked_dossiers=sum(checked_dossiers.values()),
         distinct_cited_pmids=len(cited_pmids),

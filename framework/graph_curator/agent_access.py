@@ -17,7 +17,7 @@ class Atlas:
 
     def read(self, name):
         if not re.fullmatch(
-            r"(?:indice|orientamento|(?:composti|dossiers|sintesi)/[0-9a-f]{16}|fonti/PMID[0-9]{6,9})\.json",
+            r"(?:indice|orientamento|(?:composti|dossiers|sintesi|storia)/[0-9a-f]{16}|storia/(?:indice|fonti)|fonti/PMID[0-9]{6,9})\.json",
             name,
         ):
             raise ValueError("Unknown atlas resource")
@@ -107,6 +107,26 @@ def main():
     def legend_compound(name: str, brief: bool = False) -> dict:
         """Read both goals and barriers. Set brief=true for the compact decision card, or keep the default for associated dossiers."""
         return atlas.compound(name, brief)
+
+    @server.tool()
+    def legend_history(name: str) -> dict:
+        """Read the observed changes in base rank, score and qualification across archived rounds for both research goals."""
+        for _ in range(2):
+            index = atlas.read("storia/indice.json")
+            record = next(
+                (
+                    path
+                    for compound, path in index["compounds"].items()
+                    if compound.casefold() == name.strip().casefold()
+                ),
+                None,
+            )
+            if not record:
+                return {"found": False, "revision": index["revision"]}
+            history = atlas.read(record)
+            if history["revision"] == index["revision"]:
+                return {**history, "found": True, "base_url": PUBLIC}
+        raise ValueError("Atlas release changed while reading. Retry the request.")
 
     @server.tool()
     def legend_dossier(dossier_id: str) -> dict:

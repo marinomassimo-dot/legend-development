@@ -8,6 +8,7 @@ from types import SimpleNamespace
 
 from agent_access import Atlas
 from compound_page import compound_page
+from rank_history import collect
 from shared_annotations import project
 
 
@@ -101,6 +102,21 @@ class PublicAtlasTest(unittest.TestCase):
             }
             (root / "sintesi" / record).write_text(json.dumps(brief))
             self.assertEqual(Atlas(root).compound("A", True)["goals"], brief["goals"])
+
+    def test_historical_rank_groups_only_consecutive_observed_rounds(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for iteration, score in ((1, 35), (2, 35), (4, 35), (5, 36)):
+                (root / f"snapshot_{iteration}.tsv").write_text(
+                    "scenario\tgoal\trank\tcompound\tscore\tqualified\n"
+                    + f"base\tcrisi\t2\tA\t{score}\tno\n"
+                )
+            history = collect(root, [1, 2, 4, 5])
+            self.assertEqual(
+                history["compounds"]["A"]["crisi"],
+                [[1, 2, 2, 35, "no"], [4, 4, 2, 35, "no"], [5, 5, 2, 36, "no"]],
+            )
+            self.assertEqual(len(history["sources"]), 4)
 
     def test_source_revision_retracts_annotation(self):
         with tempfile.TemporaryDirectory() as temp:

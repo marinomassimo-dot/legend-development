@@ -13,6 +13,7 @@ import sys
 from urllib.parse import quote
 
 from compound_page import compound_page
+from rank_history import check_current, publish as publish_history
 from catalog import Blobs, classify, keys, tree
 from portal import publish
 from published_inputs import DATA
@@ -215,7 +216,7 @@ def dossier_records(out, db, graph):
     return records, bibliography
 
 
-def dashboard(out, state, graph, dossier_index, bibliography):
+def dashboard(out, state, graph, dossier_index, bibliography, history):
     e = html.escape
     goals = {"crisi": "Epilessia post-spasmi", "sviluppo": "Sviluppo"}
     grouped = defaultdict(dict)
@@ -245,6 +246,7 @@ def dashboard(out, state, graph, dossier_index, bibliography):
         rows = {}
         for goal, node in items.items():
             rows[goal] = {**node["details"], "record": source_url(node)}
+        check_current(history, graph["working"]["iteration"], compound, rows)
         write_json(
             out / "composti" / name,
             {
@@ -284,6 +286,7 @@ def dashboard(out, state, graph, dossier_index, bibliography):
                 dossier_links.get("working-compound:" + compound, []),
                 bibliography,
                 graph["working"]["iteration"],
+                history["compounds"][compound],
             )
         )
     tables = []
@@ -515,7 +518,9 @@ def build(root, out):
         )
         dossier_index, bibliography = dossier_records(out, db, graph)
     evidence_files(out, graph)
-    dashboard(out, state, graph, dossier_index, bibliography)
+    history = json.loads((data / "rank_history.json").read_bytes())
+    publish_history(out, state["revision"], history, write_json)
+    dashboard(out, state, graph, dossier_index, bibliography, history)
     benchmark = evaluate(out, data, graph["working"]["iteration"])
     write_json(out / "benchmark.json", benchmark)
     evaluations = json.loads((data / "evaluations.json").read_text())
