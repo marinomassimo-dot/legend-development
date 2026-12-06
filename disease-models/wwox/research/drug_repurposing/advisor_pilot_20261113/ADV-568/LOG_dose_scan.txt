@@ -1,0 +1,10 @@
+== base
+reports/fenofibrate.pdf: cards=0 unreviewed_hits=0 reviewed_nondosing=1
+TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42
+TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42
+TOTAL unreviewed mass-unit hits: 0 | reviewed: 2
+== new
+reports/fenofibrate.pdf: cards=0 unreviewed_hits=0 reviewed_nondosing=1
+TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42
+TOTAL unreviewed dosing hits: 0 | reviewed non-dosing hits: 5 | files scanned: 42
+TOTAL unreviewed mass-unit hits: 0 | reviewed: 2
