@@ -1374,5 +1374,11 @@
    "reopened_block": false,
    "authorised_by": null
   }
- ]
+ ],
+ "SESSION_BINDING": {
+  "session_id": "0dc581ca-9084-4331-814b-90cfef75c76d",
+  "name_at_binding": "it_47_20261206",
+  "bound_at": "2026-12-06T19:02:15Z",
+  "authorised_by": "operator chat message to ADV 2026-12-06 evening: nothing is reserved to the operator, ADV is authorised to do everything; old IT window c59505c5 is done and offline"
+ }
 }
