@@ -6093,7 +6093,7 @@
    "coverage_generated_from": {
     "assertion_pertinence.tsv": "c9a9c8fa92207fb3",
     "card_links.json": "2aac19ca3b0b7686",
-    "cards_and_packets": "1cbe9da1c489c123",
+    "cards_and_packets": "e9f023ff90d9fb29",
     "catalog.jsonl.gz": "75652786013b931d",
     "catalog_stats.json": "87ac308ce3ab9b3f",
     "measure_next.json": "dbe861c221e4d76d",
@@ -7108,7 +7108,7 @@
    ],
    "exploratory_it7": "None. Not in the P3 universe (card-linked families were firewalled out of every method) and P3 tested a transcript module, not protein fate. P2: a class with a catalogued target row only for HDAC at enzyme level; no chaperone target row in ChEMBL, GtoPdb or DGIdb.",
    "inputs": {
-    "T1_cards": "fae5efcd3580f154",
+    "T1_cards": "263ee4cd881393cd",
     "T2_pertinence": "91e62b924fe30a2a",
     "T3_receipts": "a9c1bfdbae9b3483",
     "T4_needs": "9ae567485b16c45c",
@@ -7408,7 +7408,7 @@
    ],
    "exploratory_it7": "None; outside the P3 universe and not a transcript question.",
    "inputs": {
-    "T1_cards": "07c39c1695e3dd4d",
+    "T1_cards": "6f736a95d4e4229b",
     "T2_pertinence": "a99cbab9e0538513",
     "T3_receipts": "49fbbcfad053678c",
     "T4_needs": "9ae567485b16c45c",
@@ -7661,7 +7661,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "70c7874d283dd58c",
+    "T1_cards": "20c4b582171446ed",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "7f52a116621e2516",
     "T4_needs": "9ae567485b16c45c",
@@ -7892,7 +7892,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "ff76af230e58f183",
+    "T1_cards": "e2370b6a681ade61",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a21e0e1f6bb3f8b0",
     "T4_needs": "9ae567485b16c45c",
@@ -8122,7 +8122,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "0ff6ce6891ccabe5",
+    "T1_cards": "f8b340bd1624eced",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a21e0e1f6bb3f8b0",
     "T4_needs": "9ae567485b16c45c",
@@ -8388,7 +8388,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "ddb6acac56a0df5e",
+    "T1_cards": "6b3b741f8caf5b49",
     "T2_pertinence": "e8ab801c472fdfe7",
     "T3_receipts": "f80b69650bd2dc15",
     "T4_needs": "aa528d3f09f497b0",
@@ -8744,7 +8744,7 @@
    ],
    "exploratory_it7": "None. Gene addition is not a compound question; P2 counts it as direction-evaluable by target only (zero signed records on the need target) and P3 did not touch it.",
    "inputs": {
-    "T1_cards": "9053e8d035ba23c9",
+    "T1_cards": "44996efed9f0ec6c",
     "T2_pertinence": "59d15d3c06233d6c",
     "T3_receipts": "7331554d95d510be",
     "T4_needs": "87e24b6b4eb37de3",
@@ -9139,7 +9139,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "a40187c1b71b4557",
+    "T1_cards": "23820f5f75c1931d",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "4c5d7ee4b7cf4a15",
     "T4_needs": "66cebf15a40b040e",
@@ -9370,7 +9370,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "25c56da58446fb1d",
+    "T1_cards": "7a2cad3ca63996ba",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "23702ccfad676580",
     "T4_needs": "10a1be2af4314710",
@@ -9614,7 +9614,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "9bfd2b5df638c228",
+    "T1_cards": "e336215b6ea5d1be",
     "T2_pertinence": "8e52657c67b7cf9d",
     "T3_receipts": "5153c7b40ba5d4bf",
     "T4_needs": "a7a80e55c71b1e22",
@@ -9967,7 +9967,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "6cec7e46f2d75c9a",
+    "T1_cards": "5a511ac7989afa72",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a9f84825678448d4",
     "T4_needs": "55ff62f47762bab4",
@@ -10253,7 +10253,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "7b974090d1472651",
+    "T1_cards": "5b2aabd66aecef35",
     "T2_pertinence": "079230f81c69cb2e",
     "T3_receipts": "32f442fe385d762b",
     "T4_needs": "ac27518af19cc333",
@@ -10545,7 +10545,7 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, minimum detectable effect about rho 0.15, independently verified): NO ADDED VALUE of a signed external network (rho 0.047) or a WWOX-enriched network (difference -0.0015) for ranking compounds by opposition of the six-gene module; the signature route is effect not detected, not excluded (rho 0.143, 0.007 under the 0.15 threshold, 90 pe…",
    "inputs": {
-    "T1_cards": "af7630363149f572",
+    "T1_cards": "169806c6cb1ed373",
     "T2_pertinence": "1959a04e90dbf178",
     "T3_receipts": "b42b2dd1532d7c77",
     "T4_needs": "a3face7aa0d2e275",
@@ -10943,7 +10943,7 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, independently verified): the same result as CMP-04 - network routes NO ADDED VALUE, signature route not detected and not excluded (weak positive counter-evidence: lower bound 0.039, top-decile hit rate 15 percent); module transfer inconclusive (null 95th percentile 0.389 and p 0.060 on the producer's draw, 0.396 and 0.0595 on the verif…",
    "inputs": {
-    "T1_cards": "43c5fea0e713f314",
+    "T1_cards": "ca1d3a5742d1e671",
     "T2_pertinence": "4f588d870d868008",
     "T3_receipts": "667792ea7ea6b16c",
     "T4_needs": "364bca1d317075b9",
@@ -11359,7 +11359,7 @@
    ],
    "exploratory_it7": "None. A diet has no compound target row, so neither P2 method applies, and the P3 negative says nothing about it.",
    "inputs": {
-    "T1_cards": "4cc4fdf745ef03c8",
+    "T1_cards": "ee6ec03b4e780ff5",
     "T2_pertinence": "d95f7e8dcd00a63d",
     "T3_receipts": "cbd235b7004b281a",
     "T4_needs": "744c0fd8813698d6",
@@ -11682,9 +11682,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "f3c5f678107f47cc",
+    "T1_cards": "42a6077bfd85e84e",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "5814cc40fa21030d",
+    "T3_receipts": "e8b228bc2fe176d4",
     "T4_needs": "c2293d59cfe3febe",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "c9cae65ddbc78cd7"
@@ -11766,9 +11766,11 @@
    ],
    "pmids": [
     "30361190",
-    "36537114"
+    "34268881",
+    "36537114",
+    "37566028"
    ],
-   "receipts_on_cited_pmids": 12,
+   "receipts_on_cited_pmids": 35,
    "research_objective": "",
    "tracks": [
     "A"
@@ -11816,7 +11818,7 @@
       "feasibility": "not stated",
       "kind": "",
       "need": "",
-      "question": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it.",
+      "question": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it. 2026-12-06 (ADV-572): answered for the held corpus as a negative (Steinberg 2021 and the 682 held WWOX full texts hold no cannabidiol test); the 2026-10-21 PubMed and Europe PMC queries were not repeated, so never tested is not claimed.",
       "would_change": ""
      },
      "next_priority": {
@@ -11986,7 +11988,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "bf33274615941f17",
+    "T1_cards": "f2728662ae88f91e",
     "T2_pertinence": "8b0a047e9ce40434",
     "T3_receipts": "1549a3586fb30425",
     "T4_needs": "503be10cec75e346",
@@ -12338,7 +12340,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "2b2350b3fb9e810e",
+    "T1_cards": "a5abebaf8e17b6c5",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -12586,7 +12588,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "aa29a1bc804455ab",
+    "T1_cards": "3db6b7089a806373",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c6f1eac92273394f",
     "T4_needs": "e47c99263fff82cc",
@@ -12912,7 +12914,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "767ffee959c2ce87",
+    "T1_cards": "3a64fc9331147e20",
     "T2_pertinence": "40d3f822d9a26184",
     "T3_receipts": "02f2f8c92de9c960",
     "T4_needs": "614b4e0a41c6a227",
@@ -13478,7 +13480,7 @@
    ],
    "exploratory_it7": "None from P3 (a receptor-physiology question, not a transcript module; memantine and perampanel are card-linked and firewalled). P2: memantine and perampanel are usable by the network method (signed antagonist actions on GRIN and GRIA targets) and have no neural LINCS signature, so the signature method does not apply; the need has 179 linked records by targ…",
    "inputs": {
-    "T1_cards": "dd745f2c989babd3",
+    "T1_cards": "14375448dc0ec57d",
     "T2_pertinence": "4744af9e5e721d31",
     "T3_receipts": "9d4ddf41eadd93b2",
     "T4_needs": "a9f2ecba72fedb1c",
@@ -13933,7 +13935,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "3ac6dc85444637b6",
+    "T1_cards": "4576c74da2529a3b",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "fbaa23d16ae15f96",
     "T4_needs": "c3cb663b4a8f81ca",
@@ -14186,7 +14188,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "2b1fb855f7c000a9",
+    "T1_cards": "06254d83e7c4f398",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "b94f264e72a12065",
     "T4_needs": "6cb13a89d47f10ac",
@@ -14519,7 +14521,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "30f236a55ad300c8",
+    "T1_cards": "bbd146e03d28deb2",
     "T2_pertinence": "db0343ccb25dda32",
     "T3_receipts": "dfcdffb68d24aab3",
     "T4_needs": "f8af163a656e7af1",
@@ -14874,7 +14876,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "9ff7edf2c4f1c0ca",
+    "T1_cards": "553eb91e0330239f",
     "T2_pertinence": "904f40dca9a2c7f5",
     "T3_receipts": "e459b4b2b485416e",
     "T4_needs": "503be10cec75e346",
@@ -15211,7 +15213,7 @@
    ],
    "exploratory_it7": "None from P3 (not the glycolysis module). P2: the need is exploration-only (direction uncertain) with 521 linked records by target association, 331 usable by the network method and 4 neural-signature records among them; association only, no direction toward a need, nothing evaluated.",
    "inputs": {
-    "T1_cards": "5a164a507cecc096",
+    "T1_cards": "af5e1012387306a5",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5179a9b366884ed6",
     "T4_needs": "34001ad580d89a15",
@@ -15508,7 +15510,7 @@
    ],
    "exploratory_it7": "None. An ion has no signed target row for the network method and no neural LINCS perturbation; the P3 negative does not apply.",
    "inputs": {
-    "T1_cards": "e276603817eb7f51",
+    "T1_cards": "9068d27b5f791014",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "034a0fad77cc0480",
     "T4_needs": "a9f2ecba72fedb1c",
@@ -15837,7 +15839,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "088f0b12e4c9e205",
+    "T1_cards": "7dd1411610d17e6a",
     "T2_pertinence": "419afd58578b735f",
     "T3_receipts": "86c25bf178bed40c",
     "T4_needs": "bbaa10de8747dfa1",
@@ -16167,7 +16169,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "ca4c49317f1ba955",
+    "T1_cards": "c512bc61315e2463",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -16329,7 +16331,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "791c5346e6ad3617",
+    "T1_cards": "62f5cd13ee2ca606",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "fa46a8a1dbda3eda",
     "T4_needs": "e8f542e80e326fc9",
@@ -16489,7 +16491,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "544bfc19a06604e3",
+    "T1_cards": "285ddeb4653129e3",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c124efeb8d5edb82",
     "T4_needs": "97e5657152aa720b",
@@ -16682,7 +16684,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "d31d0237f65e4f4e",
+    "T1_cards": "ae61bcc1fc36ca0a",
     "T2_pertinence": "1d8e37b50e10f4e0",
     "T3_receipts": "aadbc8917409b621",
     "T4_needs": "04b598094105956f",
@@ -17138,7 +17140,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "8e442ea4cf71af11",
+    "T1_cards": "bdea551499dc3a9b",
     "T2_pertinence": "403956ddfaf8ef49",
     "T3_receipts": "4639fb639b23f0c7",
     "T4_needs": "492f1e05d520cfd1",

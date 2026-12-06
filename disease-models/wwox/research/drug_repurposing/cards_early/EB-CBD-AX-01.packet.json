@@ -29,7 +29,7 @@
   "p4_fields": {
     "endpoint_pursued": "clinician-reported seizure control, if a response is first defined",
     "functional_evidence_available": "none: continuation in 4 of 4 patients who started it in one cohort is a continuation pattern, not an efficacy measure; ineffective in one severe case",
-    "temporal_or_model_limit": "a review sentence attributing a cannabidiol effect to WWOX-deficient organoids is not supported by its own citation as far as the cited record shows (R2 note section 13); whether any WWOX organoid paper tested cannabidiol was not checked",
+    "temporal_or_model_limit": "a review sentence attributing a cannabidiol effect to WWOX-deficient organoids is not supported by its own citation as far as the cited record shows (R2 note section 13); whether any WWOX organoid paper tested cannabidiol was not checked. 2026-12-06 (ADV-572, ADV-573): the review sentence is unsupported by its cited primary at body level: Santos 2023 (PMID 37566028) was read in full (wild-type organoids; no WWOX; no cannabidiol-treated transcript comparison for NKCC1 or KCC2) and Steinberg 2021 (PMID 34268881) has no cannabidiol string. Not found after: strings cannabidiol, CBD, Epidiolex, Epidyolex within 500 characters of a WWOX or WOREE string, held full-text folder, 2026-12-06, 4092 files, 682 with a WWOX string, one file with a window (the review itself); a held-corpus negative, not never tested",
     "cellular_context": {
       "target_expression": "UNKNOWN",
       "cells_tissue_stage": "UNKNOWN",
@@ -40,12 +40,12 @@
   "p4_roadmap_fields": {
     "identity": "Cannabidiol, class level; no formulation, product, dose or route.",
     "indication_and_transfer": "Human WOREE and WWOX-DEE cohort observations; the organoid statement is unsupported.",
-    "novelty_for_woree": "Already used in cohorts; effect in a WWOX system not found. The check of a WWOX organoid paper (Steinberg 2021) for cannabidiol was not run: a registry query is owed, not a finding.",
+    "novelty_for_woree": "Already used in cohorts; effect in a WWOX system not found. The check of a WWOX organoid paper (Steinberg 2021) for cannabidiol was not run: a registry query is owed, not a finding. 2026-12-06 (ADV-573): that check is now run, no cannabidiol string in Steinberg 2021; a held-corpus negative, see temporal_or_model_limit.",
     "known_roads_state": "Inconclusive (known-roads note 2.7).",
     "path_and_objective": "BENEFICIO_PRECOCE.",
     "expected_contribution": "Symptom, if shown.",
     "mechanism": "UNKNOWN in WOREE.",
-    "sources": "Known-roads note 2.7; R2 note section 13 (NOT WWOX EVIDENCE for the review; the cited paper's body was not read).",
+    "sources": "Known-roads note 2.7; R2 note section 13 (NOT WWOX EVIDENCE for the review; the cited paper's body was not read). 2026-12-06 (ADV-571, ADV-572): the cited paper (Santos 2023) has since been read in full; see temporal_or_model_limit.",
     "evidence_pro_contra": "Continuation pattern against a severe case with no effect.",
     "time_to_access": "UNKNOWN. Clinical census 2026-10-20 (drug_repurposing/clinical_census_20261020.md): seven unfiltered queries on ClinicalTrials.gov API v2 returned no registered WOREE interventional study; the one WOREE record is an observational registry and natural-history study. Its own caution binds this card: «A missing hit does not prove that no study exists.» An NCT number proves neither recruitment nor first dosing. ",
     "time_to_benefit": "UNKNOWN.",
@@ -54,7 +54,7 @@
     "verification_scope": "This card: audit OWED.",
     "question_history": "Known-roads note 2.7; R2 note.",
     "predictions": "None.",
-    "next_measure": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it.",
+    "next_measure": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it. 2026-12-06 (ADV-572): answered for the held corpus as a negative (Steinberg 2021 and the 682 held WWOX full texts hold no cannabidiol test); the 2026-10-21 PubMed and Europe PMC queries were not repeated, so never tested is not claimed.",
     "status": "ASTENSIONE. Missing datum: any WWOX-system test of cannabidiol and a defined response.",
     "value_added": "Records a citation trap so that an unsupported sentence is not carried as WWOX evidence."
   },
