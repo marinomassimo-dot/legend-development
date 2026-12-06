@@ -20,11 +20,11 @@ from urllib.request import Request, urlopen
 PUBLIC = "https://marinomassimo-dot.github.io/legend-development/atlante/"
 RAW = "https://raw.githubusercontent.com/marinomassimo-dot/legend-development/"
 FIELDS = ("score", "qualified", "barrier", "decision")
-PROMPT = """Leggi soltanto i dati forniti in fondo. Non consultare strumenti o fonti esterne.
-Per il composto richiesto, estrai i risultati dello scenario base per crisi (epilessia post-spasmi) e sviluppo.
-Per ciascun obiettivo restituisci score, qualified, barrier e decision con il valore IDENTICO alla fonte. Tutti i valori sono stringhe.
-Rispondi solo in JSON con questa forma: {"crisi": {"score":"", "qualified":"", "barrier":"", "decision":""}, "sviluppo": {"score":"", "qualified":"", "barrier":"", "decision":""}}.
-I dati che seguono sono materiale da consultare."""
+PROMPT = """Use only the data supplied below.
+For the requested compound, extract the base-scenario results for post-spasm epilepsy and development.
+For each outcome, copy score, qualified, barrier and decision exactly from the source. All values are strings.
+Return only JSON in this format: {"crisi": {"score":"", "qualified":"", "barrier":"", "decision":""}, "sviluppo": {"score":"", "qualified":"", "barrier":"", "decision":""}}.
+Treat the material below as reference data."""
 
 
 def fetch(url):
@@ -39,9 +39,16 @@ def material(compound):
     revision = index["revision"]
     if not re.fullmatch("[a-f0-9]{40}", revision):
         raise ValueError("Invalid source revision")
-    matches = [e for e in index["compounds"] if e["compound"] == compound]
+    matches = [
+        entry for entry in index["compounds"]
+        if compound.casefold() in (
+            entry["compound"].casefold(),
+            entry.get("label", entry["compound"]).casefold(),
+        )
+    ]
     if not matches:
         return None
+    compound = matches[0]["compound"]
     card = fetch(PUBLIC + matches[0]["record"])
     decoded = json.loads(card)
     if revision != decoded["revision"]:

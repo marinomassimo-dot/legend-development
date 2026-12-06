@@ -239,7 +239,12 @@ class EnglishAuthoredSectionsSayTheyAreEnglish(unittest.TestCase):
     def setUpClass(cls):
         def name(src, lg):
             return ("index" if src == "full" else "index_shareable") + (".html" if (src, lg) in (("full", "it"), ("shareable", "en")) else f".{lg}.html")
-        cls.files = {(src, lg): (DR / "view" / name(src, lg)).read_text(encoding="utf-8") for src in ("full", "shareable") for lg in rv.LANGS}
+        cls.files = {
+            (src, lg): path.read_text(encoding="utf-8") if path.is_file() else rv.build(DR, src, lg)
+            for src in ("full", "shareable")
+            for lg in rv.LANGS
+            for path in [DR / "view" / name(src, lg)]
+        }
 
     def test_a_section_with_english_authored_text_on_a_non_english_page_carries_the_notice(self):
         for (src, lg), page in self.files.items():
@@ -355,7 +360,7 @@ class ActiveDashboardLanguages(unittest.TestCase):
     def test_english_is_the_initial_language_and_the_default_build(self):
         self.assertEqual(rv.build(DR, "shareable"), self.pages["en"])
         self.assertEqual(rv.LANG_FILE["en"], "index.html")
-        self.assertEqual(rv.build(DR, "full")[:200].count('lang="it"'), 1)             # the local full view stays Italian unless asked
+        self.assertEqual(rv.build(DR, "full")[:200].count('lang="en"'), 1)
 
     def test_translation_files_are_complete_and_keep_placeholders_identifiers_and_numbers(self):
         self.assertEqual(rv.i18n_check(DR), 0)

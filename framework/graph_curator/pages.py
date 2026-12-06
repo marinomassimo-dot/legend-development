@@ -229,7 +229,7 @@ def dossier_records(out, db, graph):
                 "scope": src[1] if src else None,
                 "source_indexed": bool(src),
                 "references": references,
-                "reference_type": "PMID citati nel dossier. Il sostegno a un risultato richiede una verifica nel testo originale.",
+                "reference_type": "PMIDs cited in the dossier. Check the original study to verify whether it supports a finding.",
                 "catalogue": "catalogo.html?q=" + quote(path, safe=""),
             },
         )
@@ -303,7 +303,8 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
     card_urls = {}
     for compound, items in sorted(grouped.items()):
         name = hashlib.sha256(compound.encode()).hexdigest()[:16] + ".json"
-        names.append({"compound": compound, "record": "composti/" + name})
+        label = science.ranking_compound_label(compound)
+        names.append({"compound": compound, "label": label, "record": "composti/" + name})
         card_urls[compound] = "composti/" + name.replace(".json", ".html")
         rows = {}
         for goal, node in items.items():
@@ -313,6 +314,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             out / "composti" / name,
             {
                 "compound": compound,
+                "label": label,
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
                 "goals": rows,
@@ -323,6 +325,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             out / "sintesi" / name,
             {
                 "compound": compound,
+                "label": label,
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
                 "goals": {
@@ -345,6 +348,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             out / "scenari" / name,
             {
                 "compound": compound,
+                "label": label,
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
                 "scenarios": variants[compound],
@@ -352,7 +356,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         )
         (out / card_urls[compound]).write_text(
             compound_page(
-                compound,
+                label,
                 rows,
                 dossier_links.get("working-compound:" + compound, []),
                 bibliography,
@@ -369,7 +373,8 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         )
         groups[key] = [
             {
-                "compound": n["label"],
+                "compound": n["details"]["compound"],
+                "label": n["label"],
                 "rank": n["details"]["rank"],
                 "score": n["details"]["score"],
                 "qualified": n["details"]["qualified"],
@@ -378,12 +383,12 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             for n in nodes
         ]
         rows = "".join(
-            "<tr><td>"
+            '<tr data-compound="' + e(row["compound"]) + '"><td>'
             + e(str(row["rank"]))
             + '</td><th scope="row"><a href="'
             + row["record"]
             + '">'
-            + e(row["compound"])
+            + e(row["label"])
             + "</a></th><td>"
             + e(str(row["score"]))
             + '</td><td><a href="'
@@ -499,7 +504,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         '<a href="catalogo.html?q='
         + quote(n["compound"], safe="")
         + '">'
-        + e(n["compound"])
+        + e(n["label"])
         + "</a>"
         for n in unlinked
     )

@@ -69,12 +69,12 @@ def install(root, thread, publish_atlas=False):
     ]
     jobs = {
         "legend-graph-curator": (
-            "Aggiornamento del grafo LEGEND",
+            "Update the LEGEND graph",
             "oneshot",
             launcher + ["refresh", "--fetch", "--attachment-seconds", "45"],
         ),
         "legend-graph-view": (
-            "Consultazione privata del grafo LEGEND",
+            "Private LEGEND graph",
             "simple",
             launcher + ["serve"],
         ),
@@ -86,7 +86,7 @@ def install(root, thread, publish_atlas=False):
             atomic(public_bin / name, (here / name).read_bytes())
         sync_script = public_bin / "sync_pages.py"
         jobs["legend-atlas-public-sync"] = (
-            "Aggiornamento delle fonti e delle annotazioni pubblicabili di LEGEND",
+            "Update the public LEGEND sources and annotations",
             "oneshot",
             [sys.executable, sync_script, root],
         )
@@ -94,9 +94,9 @@ def install(root, thread, publish_atlas=False):
     if thread:
         codex = shutil.which("codex")
         if not codex:
-            raise RuntimeError("Codex non disponibile per la revisione scientifica")
+            raise RuntimeError("Codex is unavailable for scientific review")
         jobs["legend-graph-review"] = (
-            "Verifica privata del Curatore LEGEND",
+            "Private LEGEND curator review",
             "oneshot",
             [
                 sys.executable,
@@ -149,7 +149,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--publish-atlas",
         action="store_true",
-        help="Abilita la sincronizzazione del sito da questo laboratorio",
+        help="Enable website synchronization from this laboratory",
     )
     args = parser.parse_args()
     os.umask(0o077)

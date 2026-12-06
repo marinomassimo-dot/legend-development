@@ -22,7 +22,7 @@ const navigatorMap = (() => {
     ],
     [
       'Claims',
-      ['drug assertions', 'disease assertions', 'claim_registry', 'relation candidate', 'annotazione del curatore'],
+      ['drug assertions', 'disease assertions', 'claim_registry', 'relation candidate', 'curator annotation'],
     ],
     [
       'Studies and passages',

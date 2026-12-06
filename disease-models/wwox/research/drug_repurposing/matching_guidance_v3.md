@@ -1,199 +1,196 @@
-# LEGEND Drug Repurposing — Logiche di candidatura e matching
-## Versione 3 definitiva · 30 ottobre 2026
+# LEGEND Drug Repurposing — Candidate selection and matching
+## Final version 3 · 30 October 2026
 
-### 1. Il principio di candidatura
+### 1. Candidate selection principle
 
-Un composto merita di entrare nella ricerca quando esiste almeno una ragione verificabile per attendersi un beneficio definito nel contesto WWOX: un effetto funzionale osservato oppure un’ipotesi biologica concreta da mettere alla prova.
+A compound warrants investigation when there is at least one testable reason to expect a defined benefit in the WWOX context. This can be an observed functional effect or a concrete biological hypothesis.
 
-La candidatura è un’ipotesi di lavoro. Non è una raccomandazione terapeutica e non implica efficacia, sicurezza o utilizzabilità clinica.
+A candidate is a working hypothesis. Candidate status carries no therapeutic recommendation or claim of efficacy, safety or clinical suitability.
 
-La priorità cresce con la qualità delle prove, la pertinenza del modello e le conferme realmente aggiuntive. Diminuisce con contraddizioni pertinenti e ostacoli rispetto all’obiettivo previsto. Non serve obbligatoriamente la concordanza fra più algoritmi: un recupero funzionale ben controllato può essere più informativo di molti predittori basati sulle stesse fonti.
+Priority increases with the quality of the evidence, the relevance of the model and genuinely additional corroboration. It falls when relevant findings conflict or barriers impede the intended outcome. A well-controlled functional rescue experiment can be more informative than several predictors using the same sources. Agreement among algorithms is optional.
 
-Il criterio centrale è:
+**Which function would we improve, in what context, and what observation could establish or rule out that improvement?**
 
-**Quale funzione vorremmo migliorare, in quale contesto, e quale osservazione permetterebbe di riconoscere o smentire il miglioramento?**
+### 2. Three objectives to keep open
 
-### 2. Tre obiettivi da mantenere aperti
-
-| Obiettivo | Domanda operativa | Distinzione necessaria |
+| Objective | Practical question | Distinction to preserve |
 | --- | --- | --- |
-| Recuperare una funzione di WWOX | Possiamo migliorare la quantità, maturazione, localizzazione o funzione di un prodotto residuo? | La possibilità dipende dall’allele e dal prodotto realmente presente; più proteina non significa più funzione. |
-| Compensare la perdita | Un altro componente può sostenere una funzione compromessa anche senza recuperare WWOX? | La compensazione richiede un risultato funzionale pertinente. |
-| Ottenere un beneficio parziale | Possiamo migliorare una conseguenza importante, anche senza correggere il difetto iniziale? | Un beneficio circoscritto non dimostra recupero globale. |
+| Recover a WWOX function | Can we improve the quantity, maturation, localization or function of a residual product? | Feasibility depends on the allele and the product actually present. Protein abundance and function require separate measurements. |
+| Compensate for the loss | Can another component support the impaired function while WWOX remains deficient? | Compensation requires a relevant functional result. |
+| Achieve partial benefit | Can we improve an important outcome while the originating defect persists? | A benefit within one outcome leaves overall recovery unestablished. |
 
-Gli obiettivi possono sovrapporsi. Un composto può contribuire a più di uno, ma deve dichiarare quale beneficio è sostenuto dai dati e quale resta ipotetico.
+The objectives can overlap. A compound can serve several objectives. State which benefits have data behind them and which remain hypotheses.
 
-Non restringere preventivamente il repurposing al ruolo di ponte o adiuvante di una terapia genica. Questi sono impieghi possibili; restano aperti anche percorsi autonomi di compensazione e beneficio parziale. Le eventuali combinazioni richiedono una valutazione dedicata.
+Repurposing may provide a bridge or adjunct to gene therapy. Keep standalone paths to compensation and partial benefit open as well. Assess combinations separately when they arise.
 
-### 3. Separare dati, interpretazioni e metodi
+### 3. Distinguish data, interpretation and methods
 
-| Categoria | Esempi | Cosa consente |
+| Category | Examples | What it enables |
 | --- | --- | --- |
-| Dati | RNA, proteine, metaboliti, immagini, attività elettrica, risposte a perturbazioni | Descrivere ciò che è stato misurato in un sistema. |
-| Organizzazione e interpretazione | Pathway, moduli di rete, ontologie fenotipiche come HPO | Collegare e interpretare osservazioni. |
-| Metodi | Inferenza causale, predizione su grafo, inversione delle firme, simulazione metabolica | Produrre confronti e previsioni da dati e assunzioni. |
+| Data | RNA, proteins, metabolites, images, electrical activity, responses to perturbations | Describe what a study measured in a particular system. |
+| Organization and interpretation | Pathways, network modules, phenotype ontologies such as HPO | Connect and interpret observations. |
+| Methods | Causal inference, graph prediction, signature reversal, metabolic simulation | Use data and assumptions to generate comparisons and predictions. |
 
-RNA, pathway e simulazione non sono tre prove indipendenti. Una stessa misura può essere interpretata attraverso un pathway e poi utilizzata da una simulazione.
+An RNA measurement can inform both pathway interpretation and a simulation. Each use retains the same evidentiary origin.
 
-Senza RNA del paziente si può lavorare con dati pubblici, modelli WWOX-deficienti, perturbazioni pertinenti e letteratura. Le previsioni riguardano però il sistema rappresentato, non ricostruiscono automaticamente il singolo paziente.
+Research can use public data, WWOX-deficient models, relevant perturbations and the literature when patient RNA is unavailable. Predictions apply to the system represented by those inputs. Reconstructing an individual patient would require separate evidence.
 
-Mantieni distinguibili knockout completo, varianti missenso, difetti di splicing, modelli murini e cellule umane. WOREE e SCAR12 sono contesti da qualificare separatamente, non etichette intercambiabili.
+Keep complete knockout, missense variants, splicing defects, mouse models and human cells distinguishable. Qualify WOREE and SCAR12 separately.
 
-### 4. Quindici logiche per generare candidati
+### 4. Fifteen ways to generate candidates
 
-Le logiche sono percorsi disponibili, non quindici requisiti. Selezionale in funzione della domanda e dei dati utilizzabili.
+Choose among these approaches according to the question and the available data.
 
-| # | Logica | Come genera il matching | Domanda e limite decisivo per WWOX |
+| # | Approach | How it generates a match | Decisive question or limitation for WWOX |
 | --- | --- | --- | --- |
-| 1 | Nodo causale a monte | Cerca un regolatore modificabile che influenzi più conseguenze della perdita di funzione. | Le relazioni causali, la direzione e il contesto sono documentati oppure assunti? Un nodo molto connesso non è automaticamente un buon bersaglio. |
-| 2 | Pathway e nodi con direzione qualificata | Collega alterazioni biologiche a farmaci capaci di modificarne componenti specifici. | L’intervento correggerebbe un danno o spegnerebbe una compensazione? |
-| 3 | Inversione di firme molecolari | Cerca perturbazioni farmacologiche opposte a una firma della malattia o di un modello. | La firma è pertinente e riproducibile? Invertire RNA non equivale a recuperare una funzione. |
-| 4 | Grafo di conoscenza e predizione zero-shot | Predice associazioni farmaco–malattia anche con pochi esempi terapeutici per quella malattia. | Quale informazione WWOX viene realmente utilizzata? Un percorso esplicativo non dimostra causalità. |
-| 5 | Prossimità nell’interattoma | Cerca bersagli farmacologici vicini alle proteine coinvolte nel modulo di malattia. | La vicinanza è pertinente al tipo cellulare e specifica una direzione favorevole? |
-| 6 | Matching fenotipico e HPO | Confronta fenotipi, indicazioni, controindicazioni ed effetti avversi descritti con termini condivisi. | Migliorare un fenotipo e provocarlo sono relazioni diverse. Somiglianze generiche come “epilessia” non bastano. |
-| 7 | Soppressore genetico e synthetic rescue | Cerca una seconda perturbazione genetica che attenui un difetto WWOX, poi interventi farmacologici che possano riprodurla. | La seconda perturbazione recupera una funzione pertinente? Associazioni di fitness in cellule tumorali generano ipotesi, non dimostrano recupero neurologico. |
-| 8 | Recupero fenotipico diretto | Seleziona composti che migliorano un difetto funzionale osservato, anche prima di conoscere il meccanismo. | Il miglioramento persiste distinguendolo da sedazione, tossicità e selezione delle cellule sopravvissute? |
-| 9 | Recupero della proteina residua | Esplora espressione, maturazione, ripiegamento, stabilità, localizzazione e funzione del prodotto presente. | Quale prodotto esiste e quale difetto è recuperabile? La categoria di variante, da sola, non risponde. |
-| 10 | Bypass e compensazione | Cerca una via alternativa per sostenere una funzione compromessa lasciando invariato il difetto WWOX. | Quale funzione viene restituita e quali altre conseguenze restano aperte? |
-| 11 | Flussi e vincoli metabolici | Individua colli di bottiglia e alternative in un modello metabolico con assunzioni esplicite. | Quali vincoli sono misurati e quali assunti? Non attribuire a WWOX reazioni enzimatiche non dimostrate. |
-| 12 | Stato cellulare e morfologia | Confronta firme di immagini cellulari per cercare composti che attenuino un fenotipo riproducibile. | La somiglianza o normalizzazione visiva corrisponde a un beneficio funzionale? |
-| 13 | Analogia meccanicistica fra malattie | Trasferisce un’ipotesi da una condizione che condivide un difetto biologico qualificato. | Sono condivisi meccanismo, direzione e contesto, oppure soltanto sintomi? |
-| 14 | Evidenze umane osservazionali | Usa casi, serie cliniche, risposte inattese e dati di pratica clinica per generare o rafforzare ipotesi. | Prescrizione, associazione e beneficio causale restano distinti; registra anche mancata risposta e peggioramento. |
-| 15 | Combinazioni complementari | Abbina interventi su problemi distinti o su passaggi diversi dello stesso problema. | Il secondo intervento aggiunge beneficio rispetto ai singoli? Complementarità, sinergia misurata e tollerabilità sono dimensioni diverse. |
+| 1 | Upstream causal node | Find a modifiable regulator that affects several consequences of loss of function. | Which causal relationships, directions and contexts are documented, and which are assumed? Target suitability requires more than network connectivity. |
+| 2 | Pathways and nodes with a qualified direction | Connect biological changes to drugs that modify specific components. | Would intervention correct damage or suppress compensation? |
+| 3 | Molecular signature reversal | Look for drug perturbations that oppose a disease or model signature. | Is the signature relevant and reproducible? Reversal of an RNA signature leaves functional recovery untested. |
+| 4 | Knowledge graph and zero-shot prediction | Predict drug–disease associations even for diseases with few therapeutic examples. | What WWOX information does the method actually use? An explanatory path leaves causality unestablished. |
+| 5 | Interactome proximity | Find drug targets close to proteins in the disease module. | Does proximity apply to the cell type, and does it establish a favorable direction? |
+| 6 | Phenotype and HPO matching | Use shared terms to compare phenotypes, indications, contraindications and adverse events. | Improving and inducing a phenotype are distinct relations. Broad labels such as “epilepsy” need more context. |
+| 7 | Genetic suppressors and synthetic rescue | Find a second genetic perturbation that attenuates a WWOX defect, then find interventions that could replicate it. | Does the second perturbation restore a relevant function? Fitness associations in cancer cells can generate hypotheses about neurological recovery. |
+| 8 | Direct phenotypic rescue | Select compounds that improve an observed functional deficit before its mechanism is necessarily known. | Does improvement persist after accounting for sedation, toxicity and selection of surviving cells? |
+| 9 | Recovery of residual protein | Examine expression, maturation, folding, stability, localization and function of the product present. | Which product exists and which defect can be recovered? Variant class is one input to that assessment. |
+| 10 | Bypass and compensation | Find an alternative way to support an impaired function while the WWOX defect persists. | Which function improves, and which other consequences still need attention? |
+| 11 | Metabolic fluxes and constraints | Identify bottlenecks and alternatives in a metabolic model with explicit assumptions. | Which constraints are measured and which are assumed? Attribute enzymatic reactions to WWOX only when demonstrated. |
+| 12 | Cell state and morphology | Compare cellular imaging signatures to find compounds that attenuate a reproducible phenotype. | Does visual similarity or normalization correspond to functional benefit? |
+| 13 | Mechanistic analogy across diseases | Transfer a hypothesis from a condition that shares a defined biological defect. | Do the conditions share mechanism, direction and context, or only symptoms? |
+| 14 | Human observational evidence | Use cases, clinical series, unexpected responses and practice data to generate or strengthen hypotheses. | Keep prescribing, association and causal benefit separate. Record nonresponse and worsening as well. |
+| 15 | Complementary combinations | Pair interventions that address distinct problems or different steps in the same problem. | Does the combination add benefit over each intervention alone? Evaluate complementarity, measured synergy and tolerability separately. |
 
-Per la proteina residua, separa aumento della trascrizione, modulazione dello splicing, stabilizzazione del prodotto e recupero della funzione: richiedono presupposti e prove differenti. Non assumere per Q230P degradazione, insolubilità o recuperabilità già dimostrate. Un intervento che richiede proteina presente non si trasferisce a un sistema in cui quel prodotto è assente.
+For residual protein, distinguish increased transcription, modulation of splicing, stabilization of the product and functional recovery. Each has different prerequisites and evidence requirements. Treat degradation, insolubility and recoverability of Q230P as unestablished. Interventions that require the protein apply only in systems where the relevant product is present.
 
-La progettazione di nuove molecole resta un ramo distinto: un bersaglio convincente senza un composto adeguato può motivare drug development. Affinità predetta, legame sperimentale e recupero funzionale non sono equivalenti.
+Designing new molecules is a separate path. A convincing target without a suitable compound can motivate drug development. Evaluate predicted affinity, experimental binding and functional recovery as distinct results.
 
-### 5. Come usare i pathway senza premiare la copertura apparente
+### 5. Evaluating pathway coverage
 
-Per ciascuna alterazione separa due domande:
+For each change, keep these two questions separate.
 
-| Campo | Valori possibili |
+| Field | Possible values |
 | --- | --- |
-| Direzione osservata | Aumento, diminuzione, effetto misto, dipendente dal contesto, sconosciuto. |
-| Ruolo interpretato | Causa, conseguenza dannosa, compensazione protettiva, effetto della composizione cellulare, misto o sconosciuto. |
+| Observed direction | Increase, decrease, mixed, context-dependent, unknown. |
+| Interpreted role | Cause, harmful consequence, protective compensation, cell-composition effect, mixed, unknown. |
 
-Il ruolo causale deve avere una fonte o essere dichiarato come ipotesi. Può cambiare con tipo cellulare, intensità e fase di sviluppo.
+Cite a source for the causal role or label it as a hypothesis. The role may vary by cell type, intensity and developmental stage.
 
-Un effetto della composizione cellulare può rappresentare perdita o maturazione alterata di una popolazione: non è necessariamente un artefatto irrilevante. Riportare un segnale verso il controllo non è di per sé prova di beneficio.
+A composition effect can reflect loss or altered maturation of a population and may be relevant. A shift toward the control signal alone leaves benefit unestablished.
 
-Quando il ruolo è sconosciuto, conserva il processo come domanda esplorativa; non presentarlo come bersaglio qualificato e non espellerlo automaticamente dalla ricerca.
+Keep a process with an unknown role as an exploratory question and qualify its target status accordingly.
 
-Non classificare i composti contando i pathway “coperti”. Controlla geni e relazioni condivisi, direzione e conseguenze funzionali. Pathway sovrapposti non sono conferme indipendenti, ma neppure vanno compressi con una regola universale “dieci uguale uno”.
+Assess shared genes and relationships, direction and functional consequences when evaluating coverage. Overlapping pathways share evidence, and the degree of overlap depends on the case.
 
-La promiscuità farmacologica non riceve un bonus né una penalità automatica. Valuta quali bersagli sono modificati alle esposizioni pertinenti e se gli effetti sono complementari, antagonisti o ancora sconosciuti.
+Evaluate polypharmacology at relevant exposures. Determine which targets are affected and whether their effects are complementary, antagonistic or unknown. Avoid an automatic bonus or penalty for the number of targets.
 
-### 6. La scheda progressiva del candidato
+### 6. The candidate record
 
-L’unità di lavoro è una relazione **composto–azione–contesto–beneficio**, non soltanto il nome della sostanza. Lo stesso composto può avere candidature diverse per obiettivi o condizioni differenti.
+The working unit is a **compound–action–context–benefit** relationship. A compound can have several candidacies for different goals or conditions.
 
-Riusa i registri e i campi già presenti in LEGEND. La scheda deve contenere:
+Reuse existing LEGEND registers and fields. Each record should contain the following.
 
-1. **Composto e intervento.** Identità, forma rilevante, bersaglio e direzione, quando conosciuti. Se il meccanismo è ignoto, descrivi l’effetto osservato.
-2. **Contesto e beneficio.** Modello, variante quando pertinente, tipo cellulare, fase di sviluppo, funzione attesa e misura del risultato.
-3. **Fondamento della candidatura.** Recupero osservato o ipotesi predittiva; fonti, condizioni e relazioni che sostengono il collegamento.
-4. **Limiti e contraddizioni.** Risultati contrari, spiegazioni alternative, dipendenze fra fonti e dati mancanti.
-5. **Prossima prova e decisione.** Il confronto più semplice che può cambiare la valutazione, con criterio per mantenere, scartare o lasciare inconclusa quella specifica ipotesi.
+1. **Compound and intervention.** Identity, relevant form, target and direction when known. Describe the observed effect if the mechanism is unknown.
+2. **Context and benefit.** Model, variant where relevant, cell type, developmental stage, expected function and outcome measure.
+3. **Basis for candidacy.** Observed recovery or predictive hypothesis, with the sources, conditions and relationships supporting the link.
+4. **Limits and contradictions.** Conflicting results, alternative explanations, dependencies among sources and missing data.
+5. **Next test and decision.** The simplest comparison that could change the assessment, with criteria for retaining or rejecting that hypothesis or leaving it unresolved.
 
-I campi sconosciuti restano visibili. Non richiedere un meccanismo completo a un candidato emerso da un recupero fenotipico. Quando non è ancora formulabile una prova discriminante, la prossima attività è chiarire la domanda; il candidato non è pronto per una valutazione sperimentale risolutiva.
+Keep unknown fields visible. Phenotypic rescue can support candidacy while the mechanism is still being worked out. If a discriminating test is still unclear, refine the question before moving to decisive experimental evaluation.
 
-### 7. Come valutare prove e convergenza
+### 7. Assessing evidence and convergence
 
-Non contare algoritmi, siti o famiglie di dati come voti indipendenti. Valuta l’origine dell’informazione.
+Trace evidence to its origin when judging independent support across algorithms, websites or data families.
 
-| Situazione | Interpretazione |
+| Situation | Interpretation |
 | --- | --- |
-| Due predittori usano lo stesso grafo | Concordanza fra metodi con evidenza condivisa. |
-| Due strumenti interrogano le stesse firme | Analisi o accessi diversi allo stesso materiale sperimentale. |
-| RNA e immagini provengono dallo stesso esperimento | Misure complementari che possono condividere fattori confondenti. |
-| Due esperimenti dello stesso tipo sono svolti indipendentemente | Possono aggiungere conferma, se controlli e contesti sono adeguati. |
-| Una previsione è seguita da recupero funzionale controllato | Evidenza di natura diversa, da pesare secondo qualità e pertinenza. |
-| Molti segnali favorevoli e un risultato contrario pertinente | La contraddizione richiede una spiegazione; la maggioranza non la annulla. |
+| Two predictors use the same graph | Agreement between methods using shared evidence. |
+| Two tools query the same signatures | Different analyses of, or access routes to, the same experimental material. |
+| RNA and images come from the same experiment | Complementary measurements that may share confounders. |
+| Two experiments of the same kind are performed independently | They can add corroboration if the controls and contexts are adequate. |
+| A prediction is followed by controlled functional rescue | The evidence types differ. Weigh each by quality and relevance. |
+| Many favorable signals coexist with a relevant conflicting result | The conflicting result still requires an explanation. |
 
-La convergenza deve riguardare una proposizione compatibile: stesso beneficio, direzione coerente e contesto trasferibile. Due interventi complementari possono agire in direzioni molecolari diverse; esplicita come dovrebbero produrre il beneficio comune.
+Convergence must concern compatible propositions, with the same benefit, consistent direction and transferable context. Complementary interventions can act in different molecular directions. Explain how each would contribute to the shared benefit.
 
-Il peso delle controevidenze dipende dalla qualità e dalla pertinenza. Non esiste una simmetria automatica fra un risultato favorevole e uno contrario.
+Weigh counterevidence by quality and relevance. Supporting and opposing results can carry different weight.
 
-Distingui sempre: dichiarato nella fonte; implementato nel codice; testato dagli autori; riprodotto indipendentemente; verificato da LEGEND; trasferibilità WOREE. Pagina consultata e repository esistente non significano implementazione o validazione biologica.
+Distinguish what the source reports, what the code implements, what the authors tested, what was independently reproduced, what LEGEND verified, and what transfers to WOREE. Accessing a page or repository confirms its existence. Implementation and biological validation require separate evidence.
 
-### 8. Due priorità separate
+### 8. Two separate priorities
 
-| Priorità | Domanda | Criteri principali |
+| Priority | Question | Main criteria |
 | --- | --- | --- |
-| Ricerca | Quale candidato chiarisce meglio una domanda importante con una prova interpretabile? | Qualità del razionale, informatività, controlli, modello disponibile, costo e tempo. |
-| Sviluppo | Quale candidato ha una strada credibile verso un beneficio nell’impiego previsto? | Evidenze pertinenti, esposizione al bersaglio, sicurezza, formulazione, disponibilità, interazioni e accesso. |
+| Research | Which candidate best clarifies an important question through an interpretable test? | Quality of rationale, informativeness, controls, available model, cost and time. |
+| Development | Which candidate has a credible path to benefit in its intended use? | Relevant evidence, target exposure, safety, formulation, availability, interactions and access. |
 
-Le valutazioni farmacologiche iniziano presto, ma ogni limite vale rispetto alla decisione in esame. Una sonda senza dati pediatrici può restare utile in laboratorio. Un problema di esposizione può bloccare uno specifico impiego senza annullare il valore del meccanismo.
+Begin pharmacological assessment early and interpret each limitation against the decision at hand. A probe without pediatric data may still be useful in the laboratory. Insufficient exposure may prevent one use while leaving the mechanism relevant.
 
-Per effetti cerebrali conta l’esposizione nel tessuto bersaglio; per un meccanismo periferico, esplicita la catena verso il beneficio neurologico. Non rendere l’attraversamento della barriera ematoencefalica un requisito universale per qualsiasi candidatura.
+For cerebral effects, assess exposure in the target tissue. For a peripheral mechanism, explain the chain leading to neurological benefit. Consider blood–brain barrier penetration where the mechanism requires it.
 
-Non confrontare direttamente concentrazione nominale in vitro e dose umana: occorre qualificare esposizione, durata, quota libera quando disponibile e contesto dell’esperimento.
+To compare in vitro concentration with human dosing, establish exposure, duration, the unbound fraction where available, and experimental context.
 
-Usa tre esiti, accompagnati dal motivo:
+Record one of three outcomes and its reason.
 
-- **Favorevole:** il dato sostiene quel requisito entro un ambito definito.
-- **Sfavorevole:** esiste un ostacolo documentato rispetto a quell’impiego.
-- **Sconosciuto:** il dato manca o non è trasferibile; diventa una domanda e sospende soltanto le decisioni che ne dipendono.
+- **Favorable.** The evidence supports the requirement within a defined scope.
+- **Unfavorable.** A documented barrier applies to the intended use.
+- **Unknown.** Evidence is missing or cannot be transferred. Clarify the question and defer decisions that depend on the result.
 
-Integratore, OTC e Rx non stabiliscono la candidatura biologica. Identità, qualità, formulazione e disponibilità entrano quando influenzano l’esperimento o lo sviluppo; la facilità di acquisto non dimostra idoneità pediatrica.
+Supplement, OTC and prescription status do not determine biological candidacy. Consider identity, quality, formulation and availability where they affect the experiment or development. Easy purchase leaves pediatric suitability unestablished.
 
-Evita formule moltiplicative e pesi numerici non calibrati. Sono ammissibili confronti motivati, parità e candidati non sufficientemente valutati. Un punteggio predittivo non diventa una probabilità clinica di successo.
+Avoid multiplicative formulas and uncalibrated numerical weights. Allow reasoned comparisons, ties and candidates with insufficient assessment. A predictive score does not estimate the probability of clinical success.
 
-### 9. Come scegliere risorse esterne
+### 9. Choosing external resources
 
-Seleziona uno strumento quando risponde a una lacuna concreta, confrontandolo con l’alternativa più semplice e con ciò che LEGEND possiede già.
+Choose a tool to address a specific gap. Compare it with the simplest alternative and resources LEGEND already uses.
 
-| Risorse esemplificative | Domanda che possono servire |
+| Example resources | Question they can help answer |
 | --- | --- |
-| MATRIX, TxGNN | Quali associazioni vale la pena approfondire? |
-| INDRA, DisMech, NetworkCommons/CARNIVAL | Quali relazioni e direzioni possono sostenere un’ipotesi meccanicistica? |
-| LINCS, SigCom, L2S2, drugfindR | Quali perturbazioni producono firme simili o opposte? |
-| JUMP/Cell Painting | Quali perturbazioni modificano uno stato cellulare osservabile? |
-| DepMap e screening di soppressori | Quali interazioni genetiche suggeriscono esperimenti di compensazione? |
-| COBRApy | Quali interventi sono compatibili con un modello metabolico esplicito? |
-| HPO e SIDEKICK | Come collegare fenotipi, indicazioni ed effetti avversi mantenendo distinte le relazioni? |
-| SynergyFinderR | Come analizzare risposte sperimentali a combinazioni? |
+| MATRIX, TxGNN | Which associations warrant further investigation? |
+| INDRA, DisMech, NetworkCommons/CARNIVAL | Which relations and directions can support a mechanistic hypothesis? |
+| LINCS, SigCom, L2S2, drugfindR | Which perturbations produce similar or opposing signatures? |
+| JUMP/Cell Painting | Which perturbations alter an observable cell state? |
+| DepMap and suppressor screens | Which genetic interactions suggest compensation experiments? |
+| COBRApy | Which interventions are compatible with an explicit metabolic model? |
+| HPO and SIDEKICK | How can we connect phenotypes, indications and adverse events while distinguishing their relations? |
+| SynergyFinderR | How can we analyze experimental responses to combinations? |
 
-Questa è una mappa d’uso, non una lista di installazioni o strumenti validati per WOREE. Per un impiego concreto verifica input reali, copertura pertinente, licenze di codice/dati/pesi, manutenzione e output conservabili.
+The table maps possible uses. Before applying a tool, verify its actual inputs, relevant coverage, code, data and model-weight licenses, maintenance and whether outputs can be retained. Verify WOREE applicability separately.
 
-GitHub, Hugging Face e paper dello stesso progetto non sono tre conferme. Gli agenti LLM possono cercare, estrarre, confrontare e usare strumenti; la loro concordanza non crea evidenza biologica indipendente.
+A project's GitHub repository, Hugging Face page and paper share an origin. LLM agents can search, extract, compare and use tools. Agreement between their outputs leaves independent biological validation outstanding.
 
-Preferisci componenti pronti, raccordi piccoli, ambienti isolati e sostituibilità. LEGEND conserva provenienza, contraddizioni, input/output e riproducibilità, senza dover possedere ogni implementazione.
+Prefer existing components, small integrations, isolated environments and replaceable implementations. LEGEND preserves provenance, contradictions, inputs, outputs and reproducibility even when it uses an external implementation.
 
-### 10. Usare i test LEGEND per migliorare le decisioni
+### 10. Using LEGEND tests to improve decisions
 
-Le lezioni emerse dalla diagnosi fornita restano distinte:
+Keep the lessons from the supplied diagnosis distinct.
 
-- Una lacuna di collegamento non è assenza di letteratura.
-- Un identificatore corretto non dimostra che la fonte sostenga la proposizione.
-- Una firma invertita non dimostra recupero funzionale.
-- Un test informatico superato non dimostra validità biologica.
+- A missing link leaves literature coverage unresolved.
+- A correct identifier locates a source. Verify separately that the source supports the proposition.
+- Signature reversal leaves functional recovery unestablished.
+- A passing software test establishes the tested technical behavior. Biological validity requires corresponding evidence.
 
-Ogni esito va collegato a dati, versione, metodo, contesto ed endpoint realmente provati. Un risultato negativo di una configurazione non squalifica automaticamente un’intera famiglia di metodi. Una ripetizione è utile quando cambia un elemento capace di cambiare la risposta.
+Connect each result to the actual data, version, method, context and endpoint. A negative result for one configuration applies to that configuration. Repeat a test when a change could affect the answer.
 
-Per i risultati negativi conserva la distinzione fra assenza di segnale, copertura insufficiente, errore di interrogazione, collegamento mancante e modello non informativo.
+For negative results, distinguish absent signal, insufficient coverage, query errors, missing links and uninformative models.
 
-### 11. Applicazione iniziale al modulo
+### 11. Initial application to the module
 
-Il primo passo è una prova su un piccolo insieme di candidati già lavorati, scelto per includere casi favorevoli, controversi e incompleti.
+Start with a small group of previously assessed candidates, including favorable, contested and incomplete cases.
 
-Usa le evidenze esistenti, compila la scheda progressiva e confronta le due priorità con il ranking attuale. Misura se:
+Use existing evidence to complete each candidate record and compare the two priorities with the current ranking. Measure whether:
 
-1. cambiano selezione o ordine, e quale evidenza giustifica il cambiamento;
-2. diventano più precise le domande e le prossime prove;
-3. emergono duplicazioni, dipendenze o contraddizioni prima invisibili;
-4. si evitano verifiche inutili senza perdere candidati informativi.
+1. selection or ordering changes and what evidence accounts for the change;
+2. questions and next tests become more precise;
+3. previously hidden duplication, dependencies or contradictions emerge;
+4. unnecessary checks can be avoided while retaining informative candidates.
 
-L’esito può essere mantenere lo schema, semplificarlo o dichiarare il confronto inconcluso. Stabilizza soltanto i campi che aiutano le decisioni; evita nuovi registri paralleli e procedure obbligatorie prima di averne dimostrato l’utilità.
+The outcome may be to retain the schema, simplify it or leave the comparison unresolved. Stabilize fields that help decisions. Introduce parallel registers or mandatory procedures only once their usefulness has been demonstrated.
 
-La revisione critica accompagna il lavoro in misura proporzionata. Gli audit approfonditi si concentrano sui collegamenti da cui dipende una decisione; non sono un adempimento da rinviare interamente alla fine.
+Apply critical review in proportion to the decision throughout the work. Focus deep audits on the links that affect the decision.
 
-### 12. Regola operativa finale
+### 12. Operating rule
 
-**Per ogni candidato, rendi leggibile il passaggio fra ciò che osservi, ciò che prevedi, il beneficio che cerchi e la prova che può cambiare la decisione.**
+**For each candidate, show how the observation, prediction, intended benefit and decision-changing test connect.**
 
-Mantieni aperti recupero, compensazione e beneficio parziale. Lascia visibili le incertezze. Fai crescere i requisiti con la decisione: esplorare un’ipotesi, impegnare un esperimento e proporre uno sviluppo richiedono evidenze diverse.
+Keep recovery, compensation and partial benefit open. Keep uncertainty visible. Increase evidence requirements as decisions progress from exploring a hypothesis to committing to an experiment or proposing development.
 
-Documento metodologico definitivo di sintesi del confronto. La sua redazione non attesta nuove installazioni, validazioni biologiche, modifiche al repository o aggiornamenti della roadmap canonica.
-
+This document is the final methodological synthesis of the comparison. It records no new installations, biological validations, repository changes or updates to the canonical roadmap.
