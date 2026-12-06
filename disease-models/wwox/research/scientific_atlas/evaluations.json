@@ -243,5 +243,51 @@
     "examined": 5,
     "supported_links": 4,
     "complete": true
+  },
+  {
+    "hour": 7,
+    "started": "2026-12-06T05:41:01.343803+00:00",
+    "finished": "2026-12-06T05:41:33.888083+00:00",
+    "compound": "Topiramato",
+    "question": "È possibile seguire fonti a favore, qualificanti e contrarie?",
+    "checked_score": true,
+    "checked_absence": false,
+    "answer_bytes": 2483,
+    "reading_comparison": {
+      "revision": "4e1de1e88027c7eebd497e2005380cb619d25646",
+      "results": {
+        "registro": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 6.74,
+          "bytes": 986,
+          "input_tokens": 16623,
+          "cached_input_tokens": 12288,
+          "output_tokens": 147
+        },
+        "atlante": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 8.29,
+          "bytes": 2483,
+          "input_tokens": 17125,
+          "cached_input_tokens": 15232,
+          "output_tokens": 147
+        },
+        "sintesi": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 7.22,
+          "bytes": 723,
+          "input_tokens": 16527,
+          "cached_input_tokens": 12288,
+          "output_tokens": 147
+        }
+      }
+    },
+    "revision": "4e1de1e88027c7eebd497e2005380cb619d25646",
+    "examined": 2,
+    "supported_links": 4,
+    "complete": true
   }
 ]
