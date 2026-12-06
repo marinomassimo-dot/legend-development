@@ -3269,7 +3269,8 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** Transl Neurosci
 **Identifier:** PMID 30746283 / PMC6368664 / DOI 10.1515/tnsci-2018-0029
 **Tier (FASE 1):** B
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261002-30746283-01`, record [[paper_registry_current#PAPER 119]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
+**Promoted to:** [[paper_registry_current#PAPER 119]] (placeholder kept as history; link added 2026-12-06)
 **LIT link:** LIT-0253
 **Primary pathway:** clinical spectrum / WWOX-DEE
 **Model/species:** human
@@ -3594,7 +3595,7 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** PLoS One
 **Identifier:** PMID 26302329 / PMC4547717 / DOI 10.1371/journal.pone.0136356
 **Tier (FASE 1):** C
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261019-26302329-02`, record [[paper_registry_current#PAPER 426]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
 **LIT link:** LIT-0270
 **Primary pathway:** P5 — metabolism / mitochondria / redox
 **Model/species:** human
@@ -3960,7 +3961,7 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** BMC Med Genet
 **Identifier:** PMID 20942981 / PMC2967537 / DOI 10.1186/1471-2350-11-148
 **Tier (FASE 1):** C
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261019-20942981-01`, record [[paper_registry_current#PAPER 247]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
 **LIT link:** LIT-0288
 **Primary pathway:** P5 — metabolism / mitochondria / redox
 **Model/species:** not assessed in triage
@@ -4103,7 +4104,8 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** PLoS One
 **Identifier:** PMID 19936220 / PMC2777388 / DOI 10.1371/journal.pone.0007775
 **Tier (FASE 1):** B
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20260806-19936220-02`, record [[paper_registry_current#PAPER 057]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
+**Promoted to:** [[paper_registry_current#PAPER 057]] (placeholder kept as history; link added 2026-12-06)
 **LIT link:** LIT-0295
 **Primary pathway:** P5 — metabolism / mitochondria / redox
 **Model/species:** mouse
@@ -4811,7 +4813,7 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** PLoS One
 **Identifier:** PMID 19484134 / PMC2685983 / DOI 10.1371/journal.pone.0005755
 **Tier (FASE 1):** C
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261019-19484134-01`, record [[paper_registry_current#PAPER 387]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
 **Promoted to:** [[paper_registry_current#PAPER 387]] by `BATCH_20261019_005` (`CC-20261019-SCIENTIST-A-PLASMA-02`); this placeholder is kept as history. The placeholder was stale: the ledger held a partial text-only receipt of 2026-09-21, now resumed at complete depth with all figures.
 **LIT link:** LIT-0330
 **Primary pathway:** oncology / tumor suppressor biology
@@ -5035,7 +5037,7 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** Oncotarget
 **Identifier:** PMID 27655721 / PMC5342485 / DOI 10.18632/oncotarget.12082
 **Tier (FASE 1):** C
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261019-27655721-01`, record [[paper_registry_current#PAPER 368]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
 **LIT link:** LIT-0341
 **Primary pathway:** oncology / tumor suppressor biology
 **Model/species:** human
@@ -5277,7 +5279,7 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** PLoS One
 **Identifier:** PMID 28426730 / PMC5398630 / DOI 10.1371/journal.pone.0176141
 **Tier (FASE 1):** C
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261019-28426730-01`, record [[paper_registry_current#PAPER 360]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
 **LIT link:** LIT-0353
 **Primary pathway:** oncology / tumor suppressor biology
 **Model/species:** human
@@ -5480,7 +5482,8 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** Genes Brain Behav
 **Identifier:** PMID 19500159 / DOI 10.1111/j.1601-183X.2009.00502.x
 **Tier (FASE 1):** B
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20260806-19500159-01`, record [[paper_registry_current#PAPER 058]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
+**Promoted to:** [[paper_registry_current#PAPER 058]] (placeholder kept as history; link added 2026-12-06)
 **LIT link:** LIT-0363
 **Primary pathway:** P5 — metabolism / mitochondria / redox
 **Model/species:** rat
@@ -5624,7 +5627,8 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** Cancer Res
 **Identifier:** PMID 16288044 / DOI 10.1158/0008-5472.CAN-05-1127
 **Tier (FASE 1):** C
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261031-16288044-01`, record [[paper_registry_current#PAPER 569]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
+**Promoted to:** [[paper_registry_current#PAPER 569]] (placeholder kept as history; link added 2026-12-06)
 **LIT link:** LIT-0370
 **Primary pathway:** P6 — DDR / genome stability
 **Model/species:** mouse
@@ -6131,7 +6135,7 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Journal/source:** Cell Death Dis
 **Identifier:** PMID 26355344 / PMC4650446 / DOI 10.1038/cddis.2015.251
 **Tier (FASE 1):** B
-**Status:** screened — corpus placeholder
+**Status:** read — corpus placeholder resolved: complete read `FTR-20261019-26355344-02`, record [[paper_registry_current#PAPER 310]]; kept as history (dated 2026-12-06, IT, ADV-566 follow-up; the FASE 1 note below is the triage-time state)
 **LIT link:** LIT-0395
 **Primary pathway:** P5 — metabolism / mitochondria / redox
 **Model/species:** not assessed in triage
