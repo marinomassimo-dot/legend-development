@@ -289,5 +289,20 @@
     "examined": 2,
     "supported_links": 4,
     "complete": true
+  },
+  {
+    "hour": 8,
+    "started": "2026-12-06T06:41:01.387202+00:00",
+    "finished": "2026-12-06T06:41:28.269333+00:00",
+    "compound": "Brivaracetam",
+    "question": "La lettura di una scheda permette di ricostruire entrambe le priorità?",
+    "checked_score": true,
+    "checked_absence": false,
+    "answer_bytes": 2766,
+    "reading_comparison": {},
+    "revision": "5c088375b75f5234b45b392c8da0c1ca8d1c4f0c",
+    "examined": 0,
+    "supported_links": 0,
+    "complete": false
   }
 ]
