@@ -38,13 +38,20 @@ def main():
             text = text2; final.append(o); continue
         except rse.Refusal as r:
             msg = str(r.args[0])
-            if msg.startswith('CROSS_LINE_MOVE') and '\n' not in o['old'] and '\n' not in o['new']:
-                o2 = dict(o); o2['reflow'] = True
-                try:
-                    text2, _ = rse.apply_one(text, rse.Op.from_dict(o2), levels)
-                    text = text2; final.append(o2); reflowed += 1; continue
-                except rse.Refusal as r2:
-                    msg = 'after reflow: ' + str(r2.args[0])
+            if '\n' not in o['old'] and '\n' not in o['new'] and msg.split(':')[0] in ('CROSS_LINE_MOVE', 'UNBOUNDED_SPAN'):
+                # CROSS_LINE_MOVE: single-line replacement, so it cannot split or join a statement: reflow.
+                # UNBOUNDED_SPAN: the addressed section is the last block of the file (the tool says the end is EOF by
+                # assumption): the caller asserts it with to_eof. Both flags are tried, each only when needed.
+                done = False
+                for flags in ({'reflow': True}, {'to_eof': True}, {'reflow': True, 'to_eof': True}):
+                    o2 = dict(o); o2.update(flags)
+                    try:
+                        text2, _ = rse.apply_one(text, rse.Op.from_dict(o2), levels)
+                        text = text2; final.append(o2); reflowed += 1; done = True; break
+                    except rse.Refusal as r2:
+                        msg = 'after %s: %s' % (','.join(flags), str(r2.args[0]))
+                if done:
+                    continue
             held.append({'op_index': i, 'reason': msg[:300], 'op': o})
     json.dump(final, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(held, open(a.held, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
