@@ -93,7 +93,7 @@
         "cell_type": "whole animal, behavioural seizure scoring after a provoking injection (Racine stage, scored each minute for 60 minutes)",
         "developmental_stage": "preweaning pups"
       },
-      "measured_result_note": "Wild-type panel: PTZ-alone N = 12 against PTZ plus lithium N = 8, four-star bracket. The separation is confined to roughly the first 5 to 10 minutes of a floor-limited wild-type response (entry 28). The experiment therefore failed its specificity test: lithium is an anticonvulsant in an animal that has seizures; it does not show a Wwox-specific rescue (entry 22). The genotype context differs from the disease row, so the bridge reports this cell as not comparable; the wild-type result is the point.",
+      "measured_result_note": "Wild-type panel: PTZ-alone N = 12 against PTZ plus lithium N = 8, four-star bracket. The separation is confined to roughly the first 5 to 10 minutes of a floor-limited wild-type response (entry 28). The experiment therefore did not show a knockout-specific effect and cannot decide whether the effect is larger in the knockout: lithium is an anticonvulsant in an animal that has seizures; it does not show a Wwox-specific rescue (entry 22). The genotype context differs from the disease row, so the bridge reports this cell as not comparable; the wild-type result is the point.",
       "receipt": "FTR-20260804-32000863-01",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM"
     },
@@ -180,8 +180,8 @@
     "predictions": "None; no engine, no score.",
     "next_measurement": "A provoked-seizure arm with an explicit, tested null versus wild-type contrast and the interaction reported, or a different GSK3beta inhibitor under the same design; and a kinase-activity or substrate-phosphorylation readout in a Wwox-null system. Until then no genotype-specific claim is available. The substrate-phosphorylation readout is now DESIGNED, not measured: tau phospho-sites over total tau, Ser9 over TOTAL GSK3beta (not over actin) and beta-catenin, in the cortex of the neuronal-deletion line at postnatal day 17, with a decision per outcome fixed before data (SCI design v2.2 and v3.1, hypothesis level, no data) [IT59 2026-11-20 packet change].",
     "status": "controversial",
-    "status_reason": "The one experiment failed its specificity test and the Wnt-axis direction may be adverse.",
-    "value_added": "Keeps the lithium result as what it is (non-specific symptomatic suppression, specificity failed) so it is not read as a WWOX-specific signal, and names the contrast that would change that.",
+    "status_reason": "The one experiment did not show a knockout-specific effect (lithium also acted in wild type) and cannot decide whether the effect is larger in the knockout (floor-limited wild-type panel, no interaction test); the Wnt-axis direction may be adverse.",
+    "value_added": "Keeps the lithium result as what it is (symptomatic suppression that also acted in wild type; knockout specificity not shown and not decidable from that design) so it is not read as a WWOX-specific signal, and names the contrast that would change that.",
     "clinical_census": "Clinical census, ClinicalTrials.gov API v2, 2026-10-20 (disease-models/wwox/research/drug_repurposing/clinical_census_20261020.md): seven separate queries returned no registered WOREE interventional study; it answers seven queries against one registry on one date and a missing hit does not prove that no study exists. Not re-run for this card."
   },
   "not_known": [
