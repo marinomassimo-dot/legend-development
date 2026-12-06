@@ -10,10 +10,10 @@
     "experiment": "Pair AMPA and release tests."
   },
   "evidence": [
-    "At 10 µM, rat CA1 events fell from 80 to 18 excitatory potentials per 20 seconds. Evoked pyramidal spikes rose in a different experiment at higher concentrations."
+    "At a nominal bath concentration, rat CA1 events fell from 80 to 18 excitatory potentials per 20 seconds. Evoked pyramidal spikes rose in a different experiment at higher concentrations."
   ],
   "inference": [
-    "Peripheral CaV2.2-enriched currents gave an IC50 of 3.4 µM. Isolated AMPA receptor domains also bind piracetam. Both routes require testing in juvenile cortex."
+    "Peripheral CaV2.2-enriched currents gave an IC50 in the micromolar range. Isolated AMPA receptor domains also bind piracetam. Both routes require testing in juvenile cortex."
   ],
   "hypothesis": [
     "An increase in interneuron excitation could strengthen early inhibition. Block of calcium-dependent GABA release could cancel this gain."

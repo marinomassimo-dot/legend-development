@@ -10,7 +10,7 @@
     "experiment": "Match inflammatory engagement and test new sheaths and conduction."
   },
   "evidence": [
-    "In Aicardi–Goutières syndrome, the median total CSF concentration was 19.55 nM across 11 samples from five people. In healthy whole-blood monocytes, IL-6/pSTAT1 and IL-6/pSTAT3 IC50 values were 39 and 161 nM."
+    "In Aicardi–Goutières syndrome, the median total CSF concentration was measured across 11 samples from five people. In healthy whole-blood monocytes, the IL-6/pSTAT3 IC50 was about fourfold the IL-6/pSTAT1 IC50."
   ],
   "inference": [
     "In cultured human sensory neurons, one nominal baricitinib concentration inhibited responses to both IL-6 and LIF. Separate mouse models give different developmental results after Stat3 loss."
