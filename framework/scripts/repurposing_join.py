@@ -171,6 +171,10 @@ def paper_pmids(root: Path) -> dict[str, list[str]]:
     return out
 
 
+# The lead's causal text, in order of preference. The ledger is being translated (2026-12-06): the Italian key and its English form are both read.
+CAUSAL_FIELDS = ("Causal statement", "Catena di ragionamento", "Reasoning chain")
+
+
 def lead_queries(root: Path) -> list[dict]:
     out = []
     for record in rr.parse_records(root, DISEASE, "discovery_ledger_current"):
@@ -179,7 +183,7 @@ def lead_queries(root: Path) -> list[dict]:
         if record.kind != "record" or not rr.identity_token(record.record_id).startswith("DL-"):
             continue
         fields = record_fields(record.text)
-        causal = fields.get("Causal statement", "") or fields.get("Catena di ragionamento", "")
+        causal = next((fields[name] for name in CAUSAL_FIELDS if fields.get(name)), "")
         out.append({"query_id": f"Q-{rr.identity_token(record.record_id)}",
                     "kind": "lead", "origin_id": rr.identity_token(record.record_id),
                     "origin_file": record.path, "origin_line": record.line,

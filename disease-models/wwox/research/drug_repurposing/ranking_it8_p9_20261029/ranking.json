@@ -16954,7 +16954,7 @@
      "member": true,
      "next": {
       "date": "2026-10-31",
-      "feasibility": "Wet-lab with isogenic human neural cells and a microglia source; two commercial research compounds (availability UNVERIFIED); step 0 is a one-to-two-week assay set; whether a laboratory with the isogenic lines will run it: not known. (Kind…",
+      "feasibility": "Wet-lab with isogenic human neural cells and a microglia source; two commercial research compounds (availability UNVERIFIED); step 0 is a one-to-two-week assay set; whether a laboratory with the isogenic lines will run it: not known. (The…",
       "kind": "verificare un'ipotesi",
       "need": "NEED-REDOX-NRF2",
       "question": "In WWOX-deficient versus isogenic corrected human neural cells that include microglia or CNS-macrophage-like cells, are NRF2 target activity, ROS and IL-6/IL-1beta protein different, and does NFE2L2-dependent activation (KEAP1 knockdown, omaveloxolone, dimethyl fumarate, with monomethyl fumarate as a separate comparator, each against NFE2L2 loss) change via…",
