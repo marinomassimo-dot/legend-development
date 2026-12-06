@@ -1,0 +1,12 @@
+## visible text: 48 unit-bearing figures
+    17  potency/affinity term (IC50, EC50, Kd, Ki, half-maximal)
+     9  assay medium or pipette ion (Mg, Ca, Cl, K, glucose, bath)
+     4  measured level in a subject or sample (plasma, serum, CSF, brain, tissue)
+     3  nominal concentration of a compound in a culture, slice or cell assay
+    15  other
+## embedded script data: 59 unit-bearing figures
+    14  potency/affinity term (IC50, EC50, Kd, Ki, half-maximal)
+    13  assay medium or pipette ion (Mg, Ca, Cl, K, glucose, bath)
+     2  measured level in a subject or sample (plasma, serum, CSF, brain, tissue)
+     7  nominal concentration of a compound in a culture, slice or cell assay
+    23  other

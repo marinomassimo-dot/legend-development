@@ -2153,11 +2153,13 @@ class It6P13Data(unittest.TestCase):
             self.assertIn(html_escape(e["kind"]), sec)
             self.assertIn(html_escape(e["feasibility"]), sec)
         self.assertNotIn("Ordine di lavoro", sec)      # the heading is 'Piano di verifiche': no implied sequence
-        self.assertEqual(sec.count("non nota"), sum(e["feasibility_it"].count("non nota") for e in wo["entries"]) + sec.count("«non nota»"))
-        for e in wo["entries"]:      # an Italian one-line summary and the Italian feasibility line stand above the English scientific text
+        for e in wo["entries"]:
             self.assertIn(html_escape(e["summary_it"]), sec)
             self.assertIn(html_escape(e["feasibility_it"]), sec)
             self.assertNotIn("non nota", e["feasibility"])
+            self.assertNotIn("non nota", e["feasibility_it"])
+            if "not known" in e["feasibility"].casefold():
+                self.assertRegex(e["feasibility_it"].casefold(), r"\b(?:unknown|not known|not available)\b")
         self.assertNotRegex(sec, r"<ol\b")                      # an ordered list would read as a ranking
         for bad in ("score", "punteggio:", "probabilit"):
             self.assertNotIn(bad, re.sub(r"non ha punteggio", "", sec))

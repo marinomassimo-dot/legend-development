@@ -1,0 +1,65 @@
+cards 242
+
+## UNIT-BEARING FIGURE: 32 cards
+acadesine | The # mM neural bath is #.##-fold the adult cohort median total plasma parent.
+acetoacetate |  Targeted comparison Acetoacetate Seizure circuits and substrate use Conditional comparator for VGLUT loading and ketolysis Why it matters The fitted uptake at #.# mM AcAc is about ##% or ##% of untreated normalized uptake at ## or ## mM assay chloride.
+acipimox | C#C## NAD rose at nominal ## mM, around ### times the adult mean total plasma peak.
+alpha_tocotrienol |  Targeted comparison Alpha-tocotrienol Lipid redox and first myelination Conditional comparator for early Src, conversion and membrane lipid protection Why it matters Parent rescue EC## was #.### µM in Q# cells against #.### µM for each product.
+amantadine | At # mM Mg²⁺, the human recombinant GluN#/GluN#A IC₅₀ was ## times the same-assay memantine value.
+baclofen | What the analysis found A racemic wrapping bath contained about ## µM R-baclofen, ### times the highest oral clinical CSF R-baclofen sample.
+calcitriol | In cultures of oligodendrocyte-lineage precursors from neonatal rat mixed glia grown with charcoal-stripped serum (steroids removed), calcitriol raised the share of cells carrying myelin basic protein (MBP, a marker of mature oligodendrocytes) among Olig#-positive oligodendrocyte-lineage cells, at n
+calcitriol | The earliest significant culture comparison was at nominal ## nM after stripped-serum pre-exposure (read from the figure).
+cannabidiol | What the analysis found At nominal ## µM, CBD reduced the stimulated purine peak in epileptic rat slices.
+carbamazepine | At ## µM an independent cell system showed a higher LC#B-II/I ratio without demonstrated completed disposal.
+carbamazepine | Nominal ## µM improved loss of a transgenic cargo in PC## cells, above the measured pediatric parent free-plasma means in the paired epoxide study.
+edaravone | At #.# µM nominal, PC## apoptosis fell from ##% to ##% after experimental ischemia, while a primary mouse cortex study found no protection in its OGD assay.
+idebenone | What the analysis found The ## µM acute neuronal comparison and the delayed ## nM ATP response in an identity-contested cell line address different mechanisms.
+losigamone |  Targeted comparison Losigamone Seizure circuits and near-threshold recruitment Conditional ex vivo sodium and release comparator Why it matters Persistent current fell ##% at ### µM in rat stellate cells, but rheobase rose ##%.
+meclizine | Neuronal OCR responds at # µM nominal, while the unadjusted pediatric day-## mean total plasma values are lower.
+mefloquine | In juvenile rat slices, ## µM mefloquine reduced interneuron coupling and increased spontaneous synaptic events.
+miglustat | The # µM nominal juvenile neurite response lies #.##–#.## times above the four unrelated human GD# predose CSF samples.
+mitapivat |  Targeted comparison Mitapivat Energy metabolism Conditional comparator for PKM#-dependent glycolytic ATP Why it matters Purified PKM# responds at ## nM.
+n_acetyl_d_mannosamine | The cell ratio gains largely disappear against treated wild type, and the nominal # mM bath is about ### times the highest reported GNE phase # oral group geometric peak.
+nalfurafine |  Targeted comparison Nalfurafine Oligodendroglial KOR and first-sheath formation Exposure-conditional ex vivo KOR probe Why it matters Mixed glia formed more long segments on artificial fibers at ## nM.
+nalfurafine | Acute dopamine release was inhibited at a nominal half-effect of #.## nM.
+nicotinamide | Human neurite protection was tested from a nominal #.# mM.
+nicotinamide | The released adult data give a mean CSF level in ## NAM-labeled follow-ups, and a SARM# base-exchange probe registers a signal at ##.## µM.
+phenytoin | At nominal # µM, a juvenile rat cortical effect depended on prior depolarization.
+piracetam |  Targeted comparison Piracetam Seizure circuits Conditional comparator for AMPA signaling and calcium-dependent release Why it matters Counts of excitatory events fell at ## µM in rat CA#.
+piracetam | Earlier evoked population responses increased at ###–#,### µM in a different preparation.
+propionate | At ### µM, the human neurite-recovery interval crosses zero after accounting for donor clusters.
+pyridoxamine |  Targeted comparison Pyridoxamine Carbonyl handling, GABA-A and vitamin B# salvage Exposure-conditional carbonyl and cofactor comparator Why it matters Eight-week adult plasma methylglyoxal fell by ## nM, while the single-pulse trapping scenario gave #.###% at the adult total parent peak held for ##
+pyridoxamine | Spinal methylglyoxal in a separate mouse study differed by # nM.
+radiprodil | At an illustrative bath concentration of ### nM, reconstructed rat #B/#B and #A/#B (GluN# subunit combinations) current inhibition is ##% and ##%, respectively (model point estimates from curve parameters copied from the Banke #### table, whose full text could not be opened, so these two values are 
+remacemide |  Targeted comparison Remacemide Seizure circuits Conditional comparator for metabolite NMDA block versus sodium availability and release Why it matters At ### µM nominal, parent and metabolite left about ##% and ##% of evoked sodium influx but ###% and ##% of burst frequency in a separate zero-magne
+remacemide | At ### µM nominal parent and metabolite leave similar cortical synaptosome sodium influx but very different zero-Mg hippocampal burst frequency.
+salbutamol | Pediatric dry-powder mean total plasma peak was below a ## nM positive sampled salbutamol condition in an unrelated rat culture.
+salbutamol | Pediatric dry-powder total plasma peak was below the ## nM at which a distinct rat culture salbutamol response was sampled.
+sodium_phenylbutyrate | The older group's mean sampled parent peak in total plasma was below an apparent recombinant PDK# Ki of ### µM.
+spermidine | The published source-data replay found ##.##→##.## excitatory marker pairs per image at nominal ## nM, with a positive contrast in each of three preparation omissions.
+terazosin | At ## µM nominal, net ATP-sensor recovery after stimulation is less certain than preservation during stimulation.
+trehalose | What the analysis found Oral macaque CSF mean is below the lowest identified neural preconditioning bath of ### µM.
+two_deoxy_d_glucose | Adult epilepsy mean peak blood levels were below the nominal #–## mM slice exposures.
+valnoctamide |  Targeted comparison Valnoctamide Seizure circuits and membrane lipid turnover Conditional ex vivo phasic-current comparator Why it matters Rat CA# weighted decay increased from #.# to ##.# ms at # mM and recovered on washout.
+
+## SPELLED-OUT OR p-NOTATION: 2 cards
+cannabidivarin | Two recombinant Gi-linked CB# readouts gave low-nanomolar benchmarks, while the direct TRPV# and slice effects require a larger exposure bridge.
+proglumide | Rat synaptic membrane peptide cleavage was reduced at millimolar parent.
+
+## POTENCY TERM + NUMBER: 5 cards
+alpha_tocotrienol |  Targeted comparison Alpha-tocotrienol Lipid redox and first myelination Conditional comparator for early Src, conversion and membrane lipid protection Why it matters Parent rescue EC## was #.### µM in Q# cells against #.### µM for each product.
+amantadine | At # mM Mg²⁺, the human recombinant GluN#/GluN#A IC₅₀ was ## times the same-assay memantine value.
+dichlorphenamide |  Targeted comparison Dichlorphenamide Extracellular CA and NMDA afterdepolarization Exposure-conditional CA perturbation Why it matters CA##/CA# is #.## by historical catalytic Ki and #.#### by modern thermal-shift Kd.
+l_theanine | Rat glutamine-uptake IC₅₀ was #.## times the higher adult mean serum peak found.
+sodium_phenylbutyrate | The older group's mean sampled parent peak in total plasma was below an apparent recombinant PDK# Ki of ### µM.
+
+## RATIO WORD + IN-VIVO + IN-VITRO WORD: 8 cards
+acadesine | The # mM neural bath is #.##-fold the adult cohort median total plasma parent.
+acipimox | C#C## NAD rose at nominal ## mM, around ### times the adult mean total plasma peak.
+amiloride | The mean total plasma peak in adolescents with cystic fibrosis is about ###-fold below the nominal mouse cortical ASIC IC##.
+baclofen | What the analysis found A racemic wrapping bath contained about ## µM R-baclofen, ### times the highest oral clinical CSF R-baclofen sample.
+l_theanine | Rat glutamine-uptake IC₅₀ was #.## times the higher adult mean serum peak found.
+miglustat | The # µM nominal juvenile neurite response lies #.##–#.## times above the four unrelated human GD# predose CSF samples.
+n_acetyl_d_mannosamine | The cell ratio gains largely disappear against treated wild type, and the nominal # mM bath is about ### times the highest reported GNE phase # oral group geometric peak.
+relutrigine | In human NaV#.# channels expressed in HEK-### cells (wild-type channel, persistent (late) current induced by a sea-anemone toxin), the potency preference for blocking that persistent current over the peak current falls from about ##-fold for block at rest to about two-fold for block with repeated st
+relutrigine | Two pieces of arithmetic, neither a measurement: first, at fixed absolute late current an illustrative ##% lower peak raises the persistent-to-peak ratio #.##-fold, so a ratio-only positive can be a lost denominator and the first measurement must be the absolute persistent-current charge; second, th

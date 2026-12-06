@@ -1,0 +1,63 @@
+item	class	link	note
+Q1	TEXT_REPAIR	R	stepwise crossing scheme added (Section 6, steps 0 to 5); laboratory may build lines differently
+Q2	TEXT_REPAIR	R	marker named (Sb), TM3/TM3 lethality stated as an unconfirmed assumption
+Q3	DESIGN_GAP	G1	hairpin load differed (1 against 2): arms redesigned so that every arm carries two hairpins (Section 4.2); rule change
+Q4	TEXT_REPAIR	R	UAS count of the source's control stated per panel (0 in the Ldh panel, 1 in the amyloid-free panel)
+Q5	TEXT_REPAIR	R	LacZ removed from the primary design; the use notice matters only for optional arm S
+Q6	TEXT_REPAIR	R	Block B selection against curly wings and Sb stated (Section 6 step 4)
+Q7	TEXT_REPAIR	R	F and M columns added to the arm table
+Q8	TEXT_REPAIR	R	same vials followed from day 7 to 28; cohorts and counts by assay added (Section 6)
+Q9	TEXT_REPAIR	R	separate cohorts stated; numbers per assay added
+Q10	LAB_ONLY		lactate method and unit: the laboratory's choice, stated in Section 7.3
+Q11	TEXT_REPAIR	R	code holder is a person who does not film or score; applied to climbing (Section 7.2)
+Q12	TEXT_REPAIR	R	censoring paragraph added to Section 9 (item 0)
+Q13	TEXT_REPAIR	R	target row of the Section 9 table declared before the pilot is read; default three quarters
+Q14	DESIGN_GAP	G3	'no effect' has no equivalence margin: left open (Section 15 question 2)
+Q15	TEXT_REPAIR	R	0.64 cm is a planning value; the laboratory uses its own pilot SD
+Q16	TEXT_REPAIR	R	males removed after the 48 h mating window (Section 6 step 5)
+Q17	LAB_ONLY		bottle number and density: laboratory
+Q18	LAB_ONLY		reference genes and primers: laboratory
+Q19	LAB_ONLY		preferred option is the same crossing scheme for all arms; the choice stays the laboratory's
+Q20	DESIGN_GAP	G4	second Wwox hairpin 44546 and Abeta42 share chromosome 2: Block A only, Block B needs a recombinant: left open (Section 15 question 3)
+Q21	TEXT_REPAIR	R	mutant alleles carry GAL4 under the Wwox promoter: confound and an extra arm named (Section 7.4a)
+Q22	TEXT_REPAIR	R	planned effect size for O4 = the declared row of the Section 9 table
+Q23	LAB_ONLY		per-vial summary software; Kaplan-Meier median stated as the default
+Q24	TEXT_REPAIR	R	NOT CHECKED overrides any outcome category (Section 10 rule iii)
+T1	TEXT_REPAIR	R	Wwox-intact defined (arms 1 and 3)
+T2	TEXT_REPAIR	R	X and Y placeholders replaced by F and M
+T3	TEXT_REPAIR	R	w defined
+T4	TEXT_REPAIR	R	design effect and n_eff defined in Section 2
+T5	TEXT_REPAIR	R	A4 now in Section 6, referred to there
+T6	TEXT_REPAIR	R	break-even standardised difference defined
+T7	TEXT_REPAIR	R	baseline gate defined in Section 2
+T8	TEXT_REPAIR	R	phrase replaced by a plain one
+T9	TEXT_REPAIR	R	RING defined once: five drops, distance at the 4 s frame
+T10	TEXT_REPAIR	R	Weibull shape defined
+T11	TEXT_REPAIR	R	PARTIAL BODY defined
+T12	TEXT_REPAIR	R	NOT CHECKED defined in Section 2
+T13	TEXT_REPAIR	R	Holm correction defined
+C1	TEXT_REPAIR	R	12 vials covers full removal at every rho and three quarters only at rho 0; sentence corrected (found independently by the author after dispatch and by the reader)
+C2	TEXT_REPAIR	R	source UAS counts stated per panel
+C3	DESIGN_GAP	G1	same cluster as Q3
+C4	TEXT_REPAIR	R	Block B yield 1 in 12 (140 females need about 1680 eclosed flies)
+C5	TEXT_REPAIR	R	Monte Carlo method written as the 4-cell interaction contrast on 4(n-1) degrees of freedom
+C6	TEXT_REPAIR	R	author error: the source's glial knockdown also shortened lifespan, only less (74 to 70 against 57 to 42 days); sentence corrected
+C7	TEXT_REPAIR	R	figure labels added (Fig. 1B and 1D, 5C, 5E)
+C8	NOT_A_DEFECT		the difference between arm 1 and the source's control is stated on purpose in Section 4.2
+C9	TEXT_REPAIR	R	arm D (driver alone) added; arm S no longer called driver-alone
+C10	TEXT_REPAIR	R	'two generations' now stated as an estimate for the scheme of Section 6
+C11	TEXT_REPAIR	R	pilot is not read for the interaction; it covers the baseline gate and estimates SD and rho
+N1	TEXT_REPAIR	R	see Q1
+N2	TEXT_REPAIR	R	see Q5
+N3	TEXT_REPAIR	R	source genotypes are summarised in Sections 4.1 and 4.2; the laboratory compares with the source paper's supplementary table (a public document)
+N4	LAB_ONLY		primers and reference genes
+N5	LAB_ONLY		instrument or kit
+N6	TEXT_REPAIR	R	formulas are in the text; the script is optional
+N7	LAB_ONLY		apparatus details (the source's height, drops, frame given in Section 2)
+N8	LAB_ONLY		analysis code
+N9	LAB_ONLY		food recipe
+N10	LAB_ONLY		CyO stock identity
+N11	NOT_A_DEFECT		optional arm; alleles listed in Section 4.1
+N12	DESIGN_GAP	G2	no rule for the floor of 'the knockdown worked': left open (Section 15 question 1)
+N13	LAB_ONLY		equipment for the optional sleep arm
+N14	NOT_A_DEFECT		the marker chromosome is absent from every analysed fly

@@ -177,20 +177,6 @@ def lx(text, tag="span") -> str:
     return f'<{tag} lang="en" class="orig" title="{E(UI_IT["orig_only_title"])}">{E(text)}</{tag}>'
 
 
-def lxi(text, tag="span") -> str:
-    """Italian-authored passage (a data file's own wording) in the page language: the Italian page keeps it, another page shows the translation looked up by hash, or the
-    Italian original with the `orig` marker. Used where the passage sits inside a sentence the node pass cannot see whole."""
-    text = str(text)
-    if CUR["collect"] is not None:
-        CUR["collect"][text_hash(text)] = {"text": text, "src": "it"}
-    lang = CUR["lang"]
-    if lang == "it":
-        return E(text)
-    found = TRANS.get(lang, {}).get("content", {}).get(text_hash(text)) or TRANS.get(lang, {}).get("content", {}).get(text_hash(source_identity(text)))
-    if found:
-        return E(localise_formulas(found))
-    return f'<{tag} lang="it" class="orig" title="{E(UI_IT["orig_only_title"])}">{E(text)}</{tag}>'
-
 
 IT_WORDS = re.compile(r"\b(di|che|il|la|le|sono|una|del|della|dei|nel|nella|è|può|più|gli|dal|alla|nei|anche|ogni|questo|questa|degli|delle|dello|nelle|nello|tra|fra)\b")
 EN_WORDS = re.compile(r"\b(the|of|and|with|is|are|to|for|that|which|from|not|no)\b")
@@ -672,7 +658,7 @@ def apply_prose_policy(P: dict, allow: dict) -> dict:
         if d.get("card"):
             d["card"] = UI_IT["card_word"] + " " + Path(d["card"]).name.split(".")[0]
         if d.get("record"):
-            d["record"] = "registro di ricerca del repository (non incluso in questo pacchetto)"
+            d["record"] = "research log of the repository (not included in this package)"
     P["leads"] = leads
     t = P["tech"]
     t["regeneration"] = pol.get("regeneration_text") or "see the package README"
@@ -1166,7 +1152,7 @@ UI_IT7 = {
     # contexts
     "ctx_h": "Confronto tra contesti: concordanze e discordanze tra i sistemi con perdita di WWOX",
     "ctx_lead": "Per ogni quantità, che cosa mostrano i sistemi in cui WWOX è perso. Livello del trascritto salvo dove indicato; i contesti sono più numerosi dei modelli indipendenti.",
-    "ctx_facts": "{cells} celle ({contexts} contesti × {quantities} quantità): {measured} con una misura o un dato riportato e {unknown} sconosciute. Le sconosciute sono lacune, non zeri. Contando i modelli e non le colonne, i sistemi indipendenti sono circa {models}.",
+    "ctx_facts": "{cells} cells ({contexts} contexts × {quantities} quantities): {measured} with a measurement or a reported datum and {unknown} unknown. The unknowns are gaps, not zeros. Counting models and not columns, the independent systems number about {models}.",
     "ctx_no_subgroup": "Nessun sottogruppo di pazienti è sostenuto da questi dati: nessuna etichetta di risposta, nessun gruppo computazionale offerto come biomarcatore. I contesti sono sistemi modello, non pazienti.",
     "ctx_models_h": "Modelli", "ctx_c_q": "Quantità", "ctx_c_hi": "più alto (n. contesti)", "ctx_c_lo": "più basso (n. contesti)", "ctx_c_ns": "nessun segno (n. contesti)", "ctx_c_unk": "sconosciuto (n. contesti)", "ctx_c_models": "modelli con segno risolto", "ctx_c_verdict": "Lettura",
     "ctx_v_concordant": "concordante", "ctx_v_discordant": "discordante", "ctx_v_single_system": "un solo sistema", "ctx_v_no_data": "nessun dato",
@@ -1767,11 +1753,13 @@ def validate_work_order(doc: dict, need_ids: list, groups_by_need: dict, card_id
             errs.append(f"{w}: unknown field {k!r} (no score, rank or probability field exists)")
         for k in ("question", "data", "would_change", "feasibility", "summary_it", "feasibility_it"):
             if not str(e.get(k) or "").strip():
-                errs.append(f"{w}: {k} is empty (write 'non nota' in feasibility_it when feasibility is not known)")
-        if "not known" in str(e.get("feasibility")) and "non nota" not in str(e.get("feasibility_it")):
-            errs.append(f"{w}: the English feasibility says 'not known' but feasibility_it does not say 'non nota'")
-        if re.search(r"\bnon nota\b", str(e.get("feasibility"))):
-            errs.append(f"{w}: Italian words inside the English feasibility text; put them in feasibility_it")
+                errs.append(f"{w}: {k} is empty")
+        if "not known" in str(e.get("feasibility")).casefold() and not re.search(
+            r"\b(?:unknown|not known|not available)\b", str(e.get("feasibility_it")), flags=re.I
+        ):
+            errs.append(f"{w}: the short feasibility statement must preserve the unknown status")
+        if any(re.search(r"\bnon nota\b", str(e.get(field)), flags=re.I) for field in ("feasibility", "feasibility_it")):
+            errs.append(f"{w}: use English in both feasibility fields")
         if not ISO_DATE_RE.match(str(e.get("date") or "")):
             errs.append(f"{w}: date must be an ISO date")
         if e.get("kind") not in WO_KINDS:
@@ -3725,9 +3713,9 @@ def render_work_order(P: dict) -> str:
         items.append(
             f'<article class="wo-item" id="wo-{E(e["need"])}" data-need="{E(e["need"])}" data-kind="{E(e["kind"])}"><h4>{E(NEED_IT.get(e["need"], n["short"]))} <span class="mut">{E(e["need"])}</span></h4>'
             f'<div class="wo-meta"><span class="chip wo-k wo-k-{kcls[e["kind"]]}" title="{E(U["wo_kind"])}">{E(U["wo_kind"])}: <b>{E(U[KIND_KEY[e["kind"]]])}</b></span> <span class="mini mut">{E(U["wo_pos"])}:</span> {pos}</div>'
-            f'<p class="wo-sum"><b>{E(U["wo_brief"])}.</b> {lxi(e["summary_it"])}</p><p class="wo-q"><b>{E(U["wo_q"])}.</b> {E(e["question"])}</p>{fig}{win}'
+            f'<p class="wo-sum"><b>{E(U["wo_brief"])}.</b> {lx(e["summary_it"])}</p><p class="wo-q"><b>{E(U["wo_q"])}.</b> {E(e["question"])}</p>{fig}{win}'
             f'<details class="inl"><summary>{E(U["wo_more"])}</summary><dl class="wo-dl"><dt>{E(U["wo_data"])}</dt><dd>{E(e["data"])}</dd><dt>{E(U["wo_change"])}</dt><dd>{E(e["would_change"])}</dd>'
-            f'<dt>{E(U["wo_feas"])}</dt><dd class="wo-feas"><b>{lxi(e["feasibility_it"])}</b><br>{E(e["feasibility"])}</dd><dt>{E(U["wo_date"])}</dt><dd>{E(e["date"])}</dd>{upd}<dt>{E(U["wo_cards"])}</dt><dd>{cards}</dd></dl>'
+            f'<dt>{E(U["wo_feas"])}</dt><dd class="wo-feas"><b>{lx(e["feasibility_it"])}</b><br>{E(e["feasibility"])}</dd><dt>{E(U["wo_date"])}</dt><dd>{E(e["date"])}</dd>{upd}<dt>{E(U["wo_cards"])}</dt><dd>{cards}</dd></dl>'
             f'<p class="mini mut">{E(U["wo_text_en"])}</p></details></article>')
     return (f'<div id="work-order" class="wo-wrap"><h3>{E(U["wo_h"])}</h3><p class="note">{E(U["wo_note"])}</p>'
             f'<p class="meta-line"><b>{E(U["wo_update"])}:</b> <span data-k="cur.work_order_date" data-v="{E(wo["research_update"])}">{E(wo["research_update"])}</span> · <b>{E(U["wo_catalogue"])}:</b> <span data-k="cur.catalogue_generated" data-v="{E(cat)}">{E(cat)}</span> <span class="mini mut">({E(U["wo_dates_note"])})</span></p>'
@@ -4281,7 +4269,7 @@ UI_IT8 = {
     "rk_groups_h": "Gruppi di priorità",
     "rk_i_cstat": "Controevidenza (affermazioni dal record dei bisogni)", "rk_i_notes": "Note",
     "rk_cov_note": "Questa vista elenca un solo intervento per un limite di copertura dei test, non del campo: solo l'aggiunta genica è stata provata in un sistema WWOX.",
-    "rk_g_G1": "G1 · Caso più forte oggi, specifico per WWOX (nel topo nullo)", "rk_g_G2a": "G2a · Favorevole ma sottile, esito WWOX con limiti di lettura o disegno",
+    "rk_g_G1": "G1 · Strongest case today, specific to WWOX (in the knockout mouse)", "rk_g_G2a": "G2a · Favorevole ma sottile, esito WWOX con limiti di lettura o disegno",
     "rk_g_G2b": "G2b · Favorevole ma sottile, specificità incerta o non testata", "rk_g_G3": "G3 · Provato in un sistema WWOX: risultati misti, nulli o a livello di caso",
     "rk_g_G4a": "G4a · Ipotesi dal bersaglio, azione coerente documentata", "rk_g_G4b": "G4b · Ipotesi dal bersaglio, direzione non stabilita",
     "rk_g_G5": "G5 · Pertinenza debole o controevidenza fuori da WWOX", "rk_g_GU": "GU · Non ancora ordinabile: premessa mancante",
@@ -5813,38 +5801,25 @@ def fill_tokens(text: str) -> str:
     return TOKEN_RE.sub(one, text)
 
 
-def lxt(text) -> str:
-    """Plain-text analogue of lxi() for strings that a script prints (the embedded data object): the translation looked up by hash, else the Italian original unchanged. Registers the passage
-    in the inventory like lxi()."""
-    text = str(text)
-    if CUR["collect"] is not None:
-        CUR["collect"][text_hash(text)] = {"text": text, "src": "it"}
-    lang = CUR["lang"]
-    if lang == "it":
-        return text
-    tr = TRANS.get(lang, {}).get("content", {})
-    return tr.get(text_hash(text)) or tr.get(text_hash(source_identity(text))) or text
+WORK_ORDER_TEXT_FIELDS = ("summary_it", "feasibility_it")  # Stable fields used by the dashboard script.
 
 
-IT_DATA_FIELDS = ("summary_it", "feasibility_it")   # Italian-authored work-order fields that curated.js prints as they are: ADV-129 (a plain E() or a script bypasses the content catalogue)
-
-
-def localise_it_fields(obj):
+def localise_embedded_text(obj):
     if isinstance(obj, dict):
         result = {}
+        catalogue = TRANS.get(CUR["lang"], {}).get("content", {})
         for key, value in obj.items():
-            if key in IT_DATA_FIELDS and isinstance(value, str):
-                result[key] = lxt(value)
+            if key in WORK_ORDER_TEXT_FIELDS and isinstance(value, str):
+                result[key] = catalogue.get(text_hash(value), value)
             elif key in ("predictive", "contexts"):
-                catalogue = TRANS.get(CUR["lang"], {}).get("content", {})
                 result[key] = _map_strings(
                     value, lambda text: catalogue.get(text_hash(text), text)
                 )
             else:
-                result[key] = localise_it_fields(value)
+                result[key] = localise_embedded_text(value)
         return result
     if isinstance(obj, list):
-        return [localise_it_fields(x) for x in obj]
+        return [localise_embedded_text(x) for x in obj]
     return obj
 
 
@@ -5854,7 +5829,7 @@ def render(P: dict, dr: Path = DEFAULT_DR, *, compound_analyses: bool = False) -
     if P["source"] == "shareable":
         _allow = load_allowlist(dr)
         P["ui"] = _map_strings(P["ui"], lambda x: scrub_file_tokens(x, _allow))
-    data = json.dumps(P if CUR["lang"] == "it" else localise_it_fields(P), ensure_ascii=False, sort_keys=True, separators=(",", ":")).replace("</", "<\\/").replace("<!--", "<\\!--")
+    data = json.dumps(P if CUR["lang"] == "it" else localise_embedded_text(P), ensure_ascii=False, sort_keys=True, separators=(",", ":")).replace("</", "<\\/").replace("<!--", "<\\!--")
     public = P["source"] == "shareable"
     analyses = ""
     if public:
@@ -6474,7 +6449,7 @@ def i18n_collect(dr: Path) -> tuple[dict, dict]:
     body = re.sub(r"<(span|b|dd)\b[^>]*\blang=\"en\"[^>]*>.*?</\1>", "", body, flags=re.S)
     for raw in TEXT_NODE.findall(body):
         t = html.unescape(raw).strip()
-        low = t.lower()
+        low = re.sub(r"\bil-\d+[a-z0-9-]*\b", " ", t.lower())
         if text_hash(t) in EN_SCOPE:                  # ADV-131: a listed English-authored raw node is inventoried as English source
             content.setdefault(text_hash(t), {"text": t, "src": "en"})
             continue

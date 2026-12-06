@@ -66,3 +66,5 @@ Why not a Pvalb-driven reporter: it depends on the onset it is meant to test. It
 Delegate output 40.5k tokens, cache read 3.88 million, peak context 184k; coordinator turns few. Consumers (for IT, theirs to map): one dated line for the interneuron-loss against maturation-delay row (the NPY three-way map; the organoid GAD direction) and for CLAIM 005 correction candidate G5; the pilot's PV measurement design (section 4). Nothing was applied.
 
 **Not medical advice.** Hypothesis level; no dose, no recommendation, no therapeutic target.
+
+**Update 2026-12-06 (ADV, from ADV-564 section 6 item 3).** The line "Not read by anyone: ... the Breton supplement" is corrected: the supplement was read (S1, S3 and Table S1 on 2026-10-19; S2 and S4 on 2026-11-26, ADV-291). The open item is the interneuron selection rule, which the paper does not state: interneurons of unstated class, not PV-identified. Pointer: `adv564_breton_supplement_second_reading_sci_20261206/RESULT_ADV564_SCI_20261206.md`.

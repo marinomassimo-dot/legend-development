@@ -1,0 +1,17 @@
+cards 242
+
+## UNIT-BEARING FIGURE: 1 cards
+pyridoxamine |  Targeted comparison Pyridoxamine Carbonyl handling, GABA-A and vitamin B# salvage Exposure-conditional carbonyl and cofactor comparator Why it matters Eight-week adult plasma methylglyoxal fell by ## nM, while the single-pulse trapping scenario gave #.###% at the adult total parent peak held for ##
+pyridoxamine | Spinal methylglyoxal in a separate mouse study differed by # nM.
+
+## SPELLED-OUT OR p-NOTATION: 2 cards
+cannabidivarin | Two recombinant Gi-linked CB# readouts gave low-nanomolar benchmarks, while the direct TRPV# and slice effects require a larger exposure bridge.
+proglumide | Rat synaptic membrane peptide cleavage was reduced at millimolar parent.
+
+## POTENCY TERM + NUMBER: 2 cards
+amantadine | At the assay's stated Mg²⁺ level, the human recombinant GluN#/GluN#A IC₅₀ was ## times the same-assay memantine value.
+dichlorphenamide |  Targeted comparison Dichlorphenamide Extracellular CA and NMDA afterdepolarization Exposure-conditional CA perturbation Why it matters CA##/CA# is #.## by historical catalytic Ki and #.#### by modern thermal-shift Kd.
+
+## RATIO WORD + IN-VIVO + IN-VITRO WORD: 1 cards
+relutrigine | In human NaV#.# channels expressed in HEK-### cells (wild-type channel, persistent (late) current induced by a sea-anemone toxin), the potency preference for blocking that persistent current over the peak current falls from about ##-fold for block at rest to about two-fold for block with repeated st
+relutrigine | Two pieces of arithmetic, neither a measurement: first, at fixed absolute late current an illustrative ##% lower peak raises the persistent-to-peak ratio #.##-fold, so a ratio-only positive can be a lost denominator and the first measurement must be the absolute persistent-current charge; second, th

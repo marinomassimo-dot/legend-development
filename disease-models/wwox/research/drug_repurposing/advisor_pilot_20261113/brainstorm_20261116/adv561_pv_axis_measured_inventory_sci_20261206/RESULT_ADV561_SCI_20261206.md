@@ -71,3 +71,5 @@ Steps that generated it: Table 1 IN columns (5/4 against 6/5, one marked propert
 Measured by `session_model_census.py --json --dir <own project folder>` at the end of the window; the figures are in the message to ADV and are not repeated here (see the commit message of the landing).
 
 Not medical advice. Hypothesis level; no dose, no recommendation, no therapeutic target.
+
+**Update 2026-12-06 (ADV, from ADV-564 section 6 item 4).** The statement that the Breton supplement is "recorded both as read and as unread" is superseded: ADV-564 shows the supplement is held and read (S1, S3, Table S1 on 2026-10-19; S2 and S4 on 2026-11-26, ADV-291), and row M5 should read "interneurons of unstated class, not PV-identified; spike-number curves S4 b1 and b2 show no difference detected (5 versus 6 cells); not equivalence". The RP-019 trigger status is unchanged. Pointer: `adv564_breton_supplement_second_reading_sci_20261206/RESULT_ADV564_SCI_20261206.md`. The dossier addendum of 2026-10-19 (item 2) sits in a current register and changes only through BATCH_COMMIT; it is carried to IT as a dated-note request.

@@ -96,7 +96,7 @@ def wo(d):
             e["question"] = ("Is the ISR kinase arm active at all in WWOX-deficient neural cells, and is it compensatory or harmful? After the mouse P17 transcripts the sign is unresolved, and two mitochondrial-lesion precedents have opposite signs (protective in one, harmful in the other); neuronal activity alone also raises ATF4 protein without an mRNA change.")
             e["data"] = ("Protein and phosphorylation readouts (phospho-eIF2alpha against total, ATF4 protein, targets, translation) in isogenic WWOX-null against corrected neural lines at matched maturity, with and without activity silencing, sampled before, at and after the first hyperexcitability, with challenge arms and kinase attribution by genetics; the decision table is fixed before the run.")
             e["docs"].append("IT8-P5"); e["updated_by"].append("IT8-P5")
-            e["summary_it"] = "Capire se la risposta integrata allo stress è attiva nelle cellule neurali prive di WWOX, se compensa o danneggia e quanto dipende dall'attività di rete: oggi il segno è discordante."
+            e["summary_it"] = "To understand whether the integrated stress response is active in neural cells lacking WWOX, whether it compensates or causes damage, and how much it depends on network activity: today the sign is discordant."
         if e["need"] == "NEED-WWOX-GENE-ADDITION":
             e["data"] += " Added in IT8: a post-onset arm in organoids with a same-organoid baseline and an AAV9 vector control, severe and milder variant classes side by side."
             e["docs"].append("IT8-P5"); e["updated_by"].append("IT8-P5")

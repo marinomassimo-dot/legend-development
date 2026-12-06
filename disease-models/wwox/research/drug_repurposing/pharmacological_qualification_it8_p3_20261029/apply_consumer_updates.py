@@ -148,7 +148,7 @@ for e in w["entries"]:
                      "the 42 to 500 micromolar figure is a secondary range.")
         e["would_change"] = ("If lactate is not raised, the need loses its WWOX observation and E02 moves to P3 by rule; if raised, the node is tested with a nanomolar human-LDHA inhibitor, not with stiripentol (IT8 P3), "
                              "and a stiripentol effect would be read as complex I or GABA-A pharmacology. " + O_TAIL)
-        e["summary_it"] = "Capire se lattato o attività LDH sono aumentati nelle cellule neurali prive di WWOX; per lo stiripentolo non c'è sostegno a livello enzimatico da dati primari, e il test del nodo usa un inibitore nanomolare di LDHA umana la cui selettività su LDHB è da stabilire."
+        e["summary_it"] = "To understand whether lactate or LDH activity are increased in neural cells lacking WWOX; for stiripentol there is no enzyme-level support from primary data, and the node test uses a nanomolar inhibitor of human LDHA whose selectivity over LDHB remains to be established."
     if e["need"] == "NEED-PDH-PYRUVATE-AXIS":
         marker = " IT8 P3 2026-10-29: the probe of the genotype-by-inhibitor arm"
         if marker in e["data"]:

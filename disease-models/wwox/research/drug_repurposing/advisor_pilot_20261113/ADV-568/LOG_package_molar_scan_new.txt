@@ -1,0 +1,65 @@
+NOTICE.md: 1 unit-bearing figure(s)
+     g names, no name text); ## are card names written in this repository (## molecule families, ## interventions or class
+class_b/chembl_cc-by-sa-3.0/CREDIT.txt: 1 unit-bearing figure(s)
+      chembl_cc-by-sa-#.#.jsonl is an adaptation of ChEMBL: a selection of ## molecule records (the compounds the cards of
+index.html: 147 unit-bearing figure(s)
+     , not reconciled). The three-isoform agent's values (Kd ###, #### and ### nM on Cav#.#, #.# and #.#) come from rat c
+      from rat channels in HEK cells; the Cav#.#-only agent's values (IC## #.# uM racemate on Cav#.#) from human Cav#.#a 
+     ; its slice precedent is CA# at P##-P## with bath magnesium stated as #.# mM in the Methods and #.# mM in the legend
+     A# at P##-P## with bath magnesium stated as #.# mM in the Methods and #.# mM in the legends. TCN-### acts on recombi
+     n; a later paper in culture found little extrasynaptic selectivity at # uM; preference is not exclusion and the mi
+     -cell or per-animal test), the excitatory-current pipette holds about ## mM chloride so isolation at -## mV is not 
+manifest.json: 1 unit-bearing figure(s)
+     g names, no name text); ## are card names written in this repository (## molecule families, ## interventions or class
+reports/acetoacetate.pdf: 7 unit-bearing figure(s)
+     . Data / Evidence Puriﬁed VGLUT# showed a reported functional IC## of #.# mM acetoacetate at ## mM external assay ch
+     ed VGLUT# showed a reported functional IC## of #.# mM acetoacetate at ## mM external assay chloride. The digitized 
+     edict about ##% versus ##% of normalized baseline uptake at ## versus ## mM chloride with acetoacetate held ﬁxed. C
+     nal lithium acetoacetate comparison. The matched lithium control adds ## mM extracellular chloride; intracellular c
+     ured. Adult dietary ketosis increased plasma acetoacetate from #.# to #.# mM and PET brain metabolic rate from #.# t
+     toacetate from #.# to #.# mM and PET brain metabolic rate from #.# to #.# micromoles per ### grams per minute. Plasma and PE
+reports/agmatine.pdf: 1 unit-bearing figure(s)
+     t PSD##-nNOS signaling in the tested conditions. Rat IV exposure gave ##.## micromoles per kilogram in total brain. Repeated oral dosing in
+reports/amiloride.pdf: 1 unit-bearing figure(s)
+      nine adolescents with cystic ﬁbrosis, the mean total plasma peak was #.#### µM, about ###-fold below the nominal IC## 
+reports/aminolevulinic-acid.pdf: 2 unit-bearing figure(s)
+     ations to a proposed test. Data / Evidence The FLVCR# experiment used #,### µM in culture. The highest measured parent
+     ighest measured parent plasma peak in the exploratory Leigh study was ##.# µM. Inference The Leigh withdrawal trial t
+reports/baricitinib.pdf: 2 unit-bearing figure(s)
+     In Aicardi–Goutières syndrome, the median total CSF concentration was ##.## nM across ## samples from ﬁve people. In h
+     -blood monocytes, IL-#/pSTAT# and IL-#/pSTAT# IC## values were ## and ### nM. Inference In cultured human sensory ne
+reports/chlorzoxazone.pdf: 3 unit-bearing figure(s)
+     nference Chlorzoxazone reduced Purkinje spike-interval variability at ## µM and rat accumbens ﬁring at ### µM in an
+     rkinje spike-interval variability at ## µM and rat accumbens ﬁring at ### µM in an apamin-sensitive comparison. Tran
+     re. Limits for WOREE Adolescent mean total plasma peaks were ##.# and ##.# µM. Unbound brain exposure is unresolved. 
+reports/cilostazol.pdf: 3 unit-bearing figure(s)
+     nse appeared under chemical stress. The representative condition used # micromolar nominal parent. The unstressed ## micro
+     esentative condition used # micromolar nominal parent. The unstressed ## micromolar blot did not show an evident marker gai
+     tors are required. An adult plasma-binding calculation gives #.### to #.### micromolar illustrative free parent. This is disti
+reports/ethosuximide.pdf: 4 unit-bearing figure(s)
+     ute Total brain concentration scenario Interpretation Bottom-up bound #.##–#.# mM Straddles the lower T-current benchmark
+     rk and remains below the higher reading. Adult anchor, per wet tissue #.##–#.# mM Above the lower benchmark in this scena
+     r above a simple mass-balance ceiling. Alternative homogenate reading #.#–##.# mM Disfavoured unit interpretation. It dom
+      preparation. The reported Tcurrent potency benchmarks around #.# and # mM diﬀer by about eightfold and come from 
+reports/etifoxine.pdf: 2 unit-bearing figure(s)
+     wledge graph Data / Evidence Human free plasma parent is estimated at #.## nM. The rat fastcurrent assay showed a sig
+     ed at #.## nM. The rat fastcurrent assay showed a signal from nominal #.# µM. Inference → Juvenile neural exposure a
+reports/felodipine.pdf: 1 unit-bearing figure(s)
+     nsport. Limits for WOREE The retained mouse phenotype cohort averaged ##.## nM total plasma. Pediatric free brain expo
+reports/fenofibrate.pdf: 1 unit-bearing figure(s)
+      diﬀerent evidential value. Adult mouse total brain acid was #.## and #.## nmol/g at two sampling points. Hypothesis A 
+reports/ketamine.pdf: 4 unit-bearing figure(s)
+     al slices without magnesium. The reported bath observation started at ### µM. Diﬀerent preparation. About ##× the hi
+     #× the highest total human plasma peak in the sources reached, around #.# µM. Inference The pharmacokinetic audit di
+      unconstrained. Native preparation Observation Limit Adult mouse CA#, # µM ketamine mIPSC frequency ratio #.## in 
+     exposure. No animal-level interaction estimate. Older mouse layer IV, # µM S-ketamine NMDA EPSP area ratio of medi
+reports/montelukast.pdf: 1 unit-bearing figure(s)
+     on was unmeasured. Inference Adult ﬁlm CSF measurements average about # nM at seven hours. GPR## pharmacology vari
+reports/piracetam.pdf: 2 unit-bearing figure(s)
+     he reasoning from observations to a proposed test. Data / Evidence At ## µM, rat CA# events fell from ## to ## exci
+     ations. Inference Peripheral CaV#.#-enriched currents gave an IC## of #.# µM. Isolated AMPA receptor domains also bi
+reports/pyruvate-kinase-response.pdf: 3 unit-bearing figure(s)
+     tions to a proposed test. Data / Evidence Half-maximal activation was ## nM for WT erythrocyte PKR and ## nM for PK
+     Evidence Half-maximal activation was ## nM for WT erythrocyte PKR and ## nM for PKM# in one assay panel. PKM# was u
+     #% free brain parent at the modeled peak and ##% at the mean to reach ## nM. These are conditional values. H# activ
+TOTAL figures outside the section: 187
