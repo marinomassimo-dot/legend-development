@@ -6,7 +6,7 @@
 **Later deepening, directive 2:** [independent audit of the panel](SLR-plan-20260911-quota-panel-audit.md).
 The interactive restriction detected here concerns the native CLI path and, on its own,
 does not demonstrate the behaviour of the panel. The second report verifies the panel's commands,
-URIs, transport and events, and circumscribes the limit of the integration.
+URIs, transport and events, and circumscribes the limitation of the integration.
 
 Date: 2026-09-11 UTC. ACTOR_ID: `plan`, role assigned by the operator:
 HARNESS ENGINEERING; Codex runtime; SESSION_PROFILE HARNESS.
@@ -39,9 +39,9 @@ Local snapshot of 2026-09-11, not a permanent inventory:
 | Surface | Evidence | Coverage of automatic resumption |
 |---|---|---|
 | Claude process 291356 | executable in the 2.1.267 extension, parent 279105 (VS Code); session `d9ba7473…`; transcript with assignments addressed to the Orchestrator | excluded by the interactive condition |
-| Claude process 291537 | same executable and parent; session metadata `b1601d03…`; role identity not ascertained | same limit; not counted as an independent Scientist |
+| Claude process 291537 | same executable and parent; session metadata `b1601d03…`; role identity not ascertained | same limitation; not counted as an independent Scientist |
 | Observed Scientists | `Agent` tool, `subagent_type: claude`, `run_in_background: true`; child transcripts under `subagents/` of the coordinating conversation | no autonomous waiting demonstrated; resumption of the parent does not prove resumption of the child |
-| Installed 2.1.268 extension | schema present; binary keeps the interactive requirement | an update to 2.1.268 does not solve the limit found |
+| Installed 2.1.268 extension | schema present; binary keeps the interactive requirement | an update to 2.1.268 does not solve the limitation found |
 | Possible interactive terminals of the same user | they inherit the user file unless prevailing admitted settings apply; none observed in the census | pertinent configuration, real behaviour still to be verified |
 
 Both active processes have `CLAUDE_CODE_ENTRYPOINT=claude-vscode`, HOME
@@ -185,7 +185,7 @@ user interaction, not that automation contract.
 It is not inferred from this that no future API can exist. The evidence today is
 insufficient for the requirement imposed by the operator: no daemon was built,
 no automatic clicks or internal protocols were used and
-`claude --resume` was not launched against a live chat. The residual limit requires native
+`claude --resume` was not launched against a live chat. The residual limitation requires native
 support of the panel or a supported interface with identity and deduplication;
 a timer alone does not solve it. Migrating to the terminal would change the required
 interface and was not done.
@@ -200,7 +200,7 @@ interface and was not done.
   of the GUI documented. No promise of retroactive re-arming.
 - STOP_LOG class 3: premature question about identity, withdrawn after reading the
   explicit mapping HARNESS ENGINEERING → plan. No waiting blocked the work.
-- Final technical limit: the supported capability of resuming the panel is missing;
+- Final technical limitation: the supported capability of resuming the panel is missing;
   it is not a wait for approval to build a system forbidden by the perimeter.
 - Weekly scout W37 missing at startup: recorded, not taken on as a new task.
 

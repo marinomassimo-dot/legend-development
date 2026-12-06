@@ -98,7 +98,7 @@ IF a valid ACTIVE lease exists:
 
 ## 0.4 · Bootstrap Controller — perimeter and promotion
 
-The Controller: reads governance and version; verifies repo identity, root state, absence of concurrent root writers; creates/verifies the worktrees; prepares the actor registry; presents to the operator the exact list of chats to open (~2 minutes of mechanical human action, not permanent operational HITL); receives the registrations; conducts L1/L2; and ONLY when the conditions are passed acquires the lease and becomes ACTIVE_ORCHESTRATOR.
+The Controller: reads governance and version; verifies repo identity, root state, absence of concurrent root writers; creates/verifies the worktrees; prepares the actor registry; presents to the operator the exact list of chats to open (~2 minutes of mechanical human action, not permanent operational HITL); receives the registrations; conducts L1/L2; and ONLY once the conditions are met acquires the lease and becomes ACTIVE_ORCHESTRATOR.
 
 Pre-promotion write perimeter: ONLY bootstrap artifacts. Distinct paths: *migration path* (existing deployment: Plan materializes → review → commit → bootstrap) vs *fresh-install* (the governance is ALREADY in the repo: it is read, not rematerialized). Details, lease and deployment profile: **Annex I**.
 

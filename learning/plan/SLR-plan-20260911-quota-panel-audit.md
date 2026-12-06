@@ -27,7 +27,7 @@ of the impossibility of the whole objective, nor a deduction from the TTY requir
   the identification of the JS bundle is corroborated by the launch, not by a dump of the
   panel's memory. The version of the live binary is observed directly.
 - **2.1.268** is installed, not substituted for the active processes. Its
-  open and pre-fill handlers also keep the limits described below.
+  open and pre-fill handlers also keep the limitations described below.
 
 The [evidence inventory](SLR-plan-20260911-quota-panel-evidence.json) contains
 SHA-256 of the bundles, commands and reproducible locators. The offsets are indices of
@@ -137,7 +137,7 @@ to the real children or to the coordinator. The future test must observe the sam
 of the child, new running state, continuation of the transcript and skip of the
 milestones already concluded; a single new turn of the parent does not pass the test.
 
-## Testing, state and exact limit
+## Testing, state and exact limitation
 
 No test session was started: no candidate emerged that supports
 the required send. The URI route is excluded already by its documented contract and by the
@@ -147,7 +147,7 @@ as proof of real continuation. **No timer introduced.**
 | Verification | State |
 |---|---|
 | true configuration and backup of the first intervention | unchanged |
-| Identification of the live binary and audit of the pertinent bundle | performed, limit of JS observation declared |
+| Identification of the live binary and audit of the pertinent bundle | performed, limitation of JS observation declared |
 | Commands, URI, export, quota event path and send | inspected |
 | Supported method to submit to the same live chat | NOT FOUND in the verified surfaces |
 | Real test on a test chat, without duplicates | NOT PERFORMED: that method is missing |
@@ -155,7 +155,7 @@ as proof of real continuation. **No timer introduced.**
 | Local timer / extension modification / migration to the terminal | NOT IMPLEMENTED |
 
 The natural test of the previous report remains available, but it is not presumed
-that it saves a function absent from the verified path. To proceed, what is needed is a
+that it can rescue a function absent from the verified path. To proceed, what is needed is a
 command/API that accepts the identity of the live chat and really sends a turn,
 or a documented and observable native waiting of the panel. Only after the identity
 test would a single pending restart per session be added, admitted
@@ -167,12 +167,12 @@ cancellation or pending approval. No change to model or spending.
 The earlier formula «GUI not covered» was broader than its main proof:
 the interactive requirement excluded the native CLI path, it did not by itself demonstrate
 the behaviour of the panel. This deepening adds the autonomous audit
-of the panel and the concrete limit of its public URI. The register keeps the
+of the panel and the concrete limitation of its public URI. The register keeps the
 first evidence and distinguishes the new one, without turning them into an absolute impossibility.
 
 DEFAULTS_TAKEN: all sessions and the configuration maintained; no timer
 without a demonstrated actuator. STOP_LOG: no request for approval; circumscribed
-technical limit, documented according to directive 2. DECISIONS_TAKEN: no
+technical limitation, documented according to directive 2. DECISIONS_TAKEN: no
 alternative infrastructure, no reopening of real agents, no change
 to others' harness tasks.
 
