@@ -38,3 +38,16 @@ Conclusion: the executable queue at abstract or open-access depth is nearly exha
 1. One BATCH_COMMIT candidate to close the 37 stale placeholder rows by record-scoped edit, citing each receipt.
 2. The five paywalled case reports at abstract depth, labelled abstract level, as a variant-by-phenotype table (a documentary, no new reading depth claimed).
 3. Re-screen the 14 access-limited rows only if a lawful route appears (revival triggers are already in the rows).
+
+## 4. Addendum, same day: the other literature_executable rows opened by content (regex screen then field read)
+
+Opened: IT30-CQ1, IT30-CQ3, IT41-Q04, IT44-Q05, IT48-Q04, IT50-Q07, IT45-Q04, IT45-Q08, IT49-Q06, WO-25, IT56-Q02, WO-23, IT47-Q01, IT47-Q02, IT48-Q01, IT59-Q05, IT49-Q04, IT30-CQ6, ADV-MDT11-NQ1 (19 rows; with the 8 of section 2 that makes 27 of the 36 read by their last evidence and blocking text; 9 not opened, unknown).
+
+| What the last text says | Rows | Count |
+|---|---|---|
+| Narrowed or access-limited, revival condition stated (no free route, source not held, abstention after stated queries) | IT45-Q04, IT45-Q08, IT49-Q06, IT47-Q02 (one more attempt allowed by SCI's pre-registration), IT48-Q04, IT44-Q05, IT59-Q05 (supply list: Song and Moyer 2018, Routh 2022, Wang 2016, Huggenberger 2009 unreached), IT49-Q04, ADV-MDT11-NQ1 | 9 |
+| Needs a new measurement or source data, not a reading | IT41-Q04, IT47-Q01, IT50-Q07 (partly executed), IT56-Q02 (watch only), WO-23 (partly answered, not re-searched since 2026-11-01), WO-25 | 6 |
+| Conditional questions queued by IT30, published only on the IT30 task branch; neither qualify nor rank | IT30-CQ1, IT30-CQ3, IT30-CQ6 | 3 |
+| Row text stale | IT48-Q01: the blocking_reason says "route not run" but the evidence says two string sets ran and the juvenile Ba2+-sensitive share was not found (not an absence claim) | 1 |
+
+Result: none of the 19 is a clean, open, executable literature row today. Suggested follow-ups (for ADV, none done): fix the IT48-Q01 blocking_reason text; for WO-23 a re-search is the one row not touched since 2026-11-01; for IT59-Q05 an open-access check of the four unreached supply-list papers (Europe PMC `isOpenAccess` by PMID) is cheap.
