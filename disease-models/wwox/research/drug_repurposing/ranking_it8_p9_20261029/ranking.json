@@ -11684,7 +11684,7 @@
    "inputs": {
     "T1_cards": "e5ebee0a4d005e0d",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "5814cc40fa21030d",
+    "T3_receipts": "e8b228bc2fe176d4",
     "T4_needs": "c2293d59cfe3febe",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "c9cae65ddbc78cd7"
@@ -11766,9 +11766,11 @@
    ],
    "pmids": [
     "30361190",
-    "36537114"
+    "34268881",
+    "36537114",
+    "37566028"
    ],
-   "receipts_on_cited_pmids": 12,
+   "receipts_on_cited_pmids": 35,
    "research_objective": "",
    "tracks": [
     "A"
@@ -11816,7 +11818,7 @@
       "feasibility": "not stated",
       "kind": "",
       "need": "",
-      "question": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it.",
+      "question": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it. 2026-12-06 (ADV-572): answered for the held corpus as a negative (Steinberg 2021 and the 682 held WWOX full texts hold no cannabidiol test); the 2026-10-21 PubMed and Europe PMC queries were not repeated, so never tested is not claimed.",
       "would_change": ""
      },
      "next_priority": {
