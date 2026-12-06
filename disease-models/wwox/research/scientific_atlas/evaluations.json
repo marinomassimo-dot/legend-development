@@ -44,5 +44,20 @@
     "examined": 5,
     "supported_links": 3,
     "complete": true
+  },
+  {
+    "hour": 2,
+    "started": "2026-12-06T00:41:01.393094+00:00",
+    "finished": "2026-12-06T00:41:41.094083+00:00",
+    "compound": "Perampanel",
+    "question": "Il contesto della fonte distingue il recettore dal risultato nel WWOX?",
+    "checked_score": true,
+    "checked_absence": false,
+    "answer_bytes": 4796,
+    "reading_comparison": {},
+    "revision": "b02f283e736211d801cab199ebab801dbb71bece",
+    "examined": 5,
+    "supported_links": 5,
+    "complete": true
   }
 ]
