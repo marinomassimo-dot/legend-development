@@ -470,7 +470,7 @@ Mapped against the definition under test:
                   MEASURED: 0 coordination-review artefacts across 38 refs; the cadence governing
                   it ("ogni N batch", Annex G.3) has N unassigned (ANNEX_INDEX.md:65), and Annex
                   G.2 bars Mirror from setting it alone.
-                  Annex E.3 states: "Mai provisional per sempre." Two practices are held
+                  Annex E.3 states: "Provisional status must end." Two practices are held
                   indefinitely provisional by an expiry condition anchored to an event that has
                   never occurred and that no single actor is permitted to schedule
 ```
@@ -492,13 +492,13 @@ MECHANICAL — fires at a write, a gate, or a timeout. AVAILABLE (3 of 8)
   annex_i:56   double record on the same succession → at write; GATE 0 blocks batches
 
 ROUTED TO A MIRROR INSTRUMENT (5 of 8)
-  annex_a:88   "Mirror monitora il tasso di invalidazioni"   → requires event ledger  🔴 absent
-  annex_a:104  "Mirror osserva il rapporto rifatto/totale"   → requires event ledger  🔴 absent
-  annex_e:52   "errori ripetuti su pattern già appresi (Mirror retrospettive)"
+  annex_a:88   "Mirror monitors the invalidation rate"   → requires event ledger  🔴 absent
+  annex_a:104  "Mirror tracks the fraction of work that was repeated"   → requires event ledger  🔴 absent
+  annex_e:52   "repeated errors on patterns already learned (Mirror retrospectives)"
                                                              → cadence N unassigned   🔴
-  annex_j:58   "aperture senza chiusura oltre soglia → Mirror retrospettive"
+  annex_j:58   "open events that exceed the closing threshold → Mirror retrospectives"
                                                              → ledger + cadence       🔴
-  annex_i:73   "fallimenti ripetuti sullo stesso tipo di task → Mirror coordination review"
+  annex_i:73   "repeated failures on the same task type → Mirror coordination review"
                                                              → 0 artefacts, 38 refs   🔴
 ```
 
@@ -658,8 +658,7 @@ NOT RESOLVED HERE, by instruction and by Annex G.2
   Mirror requires: proposal → Plan candidate → independent reviewer chosen by Orchestrator →
   validation; and, if it touches governance, the operator
 — 🔴 the expiry deadlock (§ 5.3.3). Any new provisional practice adopting the existing E.3
-  template would inherit the same unreachable expiry, and Annex E.3's "Mai provisional per
-  sempre" would be defeated on arrival rather than over time
+  template would inherit the same unreachable expiry, and Annex E.3's "Provisional status must end" would be defeated on arrival rather than over time
 — 🔴 the register (§ 4.3, FC-3). A mechanism that read ANNEX_INDEX to learn what is missing would,
   at this ref, be told that four existing artefacts do not exist
 — body §18 vs storage location. A learning record's durable home may be a candidate; correction
