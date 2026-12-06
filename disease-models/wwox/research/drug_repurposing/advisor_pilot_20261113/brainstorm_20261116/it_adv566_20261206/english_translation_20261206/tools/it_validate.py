@@ -37,7 +37,9 @@ ITALIAN_CAPS = set("""CONCORRENTI ASSENTE ASSENTI NESSUNO NESSUNA SOLO MAI ATTEN
 CONTRO SONO REGIONE RITIRATA RITIRATO RICONFERMATA RICONFERMATO INCOERENZA MEDIO ALTO ALTA BASSA BASSO MASSIMA MASSIMO DIMOSTRATA DIMOSTRATO
 BLOCCABILE PREDETTO DECADIMENTO CORTO IPER INIBIZIONE CORRETTO RISOLTA RISOLTO RETTIFICA METADATI AGGIUDICATI DERIVATA CHIUSA CHIUSO
 ESTERNO NEURONI SUPERATO LETTO LETTURA COMPLETA ESISTE MISURATO CONTRAPPESO ONESTO RICALIBRAZIONE TRASCRITTO NEURALE UMANO ALLORA
-RIORIENTAMENTO INDEBOLITA RIAPERTO SUPERFICIE TESTUALE QUESTA RIFIUTATA""".split())
+RIORIENTAMENTO INDEBOLITA RIAPERTO SUPERFICIE TESTUALE QUESTA RIFIUTATA
+NESSUN NUOVI CAMBIA SEGNO NELLA DIREZIONE OPPOSTA NULLO PRESENTI DOPO STATO COLMATO QUATTRO HANNO FALLITO TUTTE NELLO PAZIENTE GIORNO VITA
+DATI TEMPO GENOTIPI IPOMORFO FORTE RIDISTRIBUZIONE RISTRETTA FALSO APPENDICE DENTRO VOCE ANNOTATO ANTAGONISTA""".split())
 IT_SUFFIX = re.compile(r'.{3,}(?:ATO|ATA|ATI|ATE|ITO|ITA|UTO|UTA|ZIONE|ZIONI|MENTE|IBILE|ENTE|ANTE|OSO|OSA|ISTA)$')
 
 
@@ -115,9 +117,22 @@ def key_of(s):
     return ''
 
 
+LABEL = re.compile(r'\*\*([^*\n]{1,60}?)(?::\*\*|\*\*\s*:)')
+
+
+def labels_of(s):
+    """Bold labels (`**Key:**` or `**Key**:`) anywhere in the line whose name is a protected field key."""
+    return collections.Counter(m.group(1).strip('` ') for m in LABEL.finditer(s) if m.group(1).strip('` ') in PROTECTED_KEYS)
+
+
 def check_line(o, n):
     """Return the list of reasons the translation n of the line o is refused (empty: it passes)."""
     why = []
+    lo, ln = labels_of(o), labels_of(n)
+    if lo - ln:
+        # a protected label may not disappear; adding one is allowed (a translated key that a script reads, such as
+        # `Causal statement`, only helps)
+        why.append('LABELS protected field key lost: %s' % dict(lo - ln))
     to, tn = tokens(o), tokens(n)
     if to != tn:
         why.append('TOKENS lost %s added %s' % (dict(to - tn), dict(tn - to)))

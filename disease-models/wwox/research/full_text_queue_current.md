@@ -20,7 +20,7 @@ Queue of priority full texts to retrieve or deep-dive to consolidate the operati
 **Surface:** PMID 32000863 · `structured` · sentinel `clean` · PMID32000863_Cheng2020_PMC.xml, PMID32000863_Cheng2020_supplementary.pdf
 **Priority:** HIGH
 **Why:** structural substrate + GSK3β + PNS + cerebellar involvement
-**Current status:** ✅ **RISOLTA — letta integralmente il 2026-08-04**, receipt `FTR-20260804-32000863-01`, `complete_fulltext_read`. 🔴 La voce è rimasta ferma a *«cited in meta, not yet deeply extracted»* per sei giorni **dopo** la lettura: il receipt esisteva, la coda non lo sapeva. Non è un caso isolato — vedi `FT-004` e `FT-010`.
+**Current status:** ✅ **RESOLVED — read in full on 2026-08-04**, receipt `FTR-20260804-32000863-01`, `complete_fulltext_read`. 🔴 The entry stayed stuck at *«cited in meta, not yet deeply extracted»* for six days **after** the read: the receipt existed, the queue did not know it. It is not an isolated case — see `FT-004` and `FT-010`.
 **Next action:** nessuna. Voce chiusa con la sua ragione, conservata per tracciabilità.
 
 ---
@@ -35,26 +35,26 @@ Queue of priority full texts to retrieve or deep-dive to consolidate the operati
 **Current status:** ✅ **LETTO INTEGRALMENTE il 2026-08-10** — receipt `FTR-20260810-32581702-01`,
 `complete_fulltext_read`; manifest `PMID32581702.json`, 21 locator, `MANIFEST STRICT PASS` sotto
 **entrambi** i validatori (`80e6f03` e `2e6fd6a`). Copertura pannelli **22/22**, budget dichiarato
-*prima* della lettura. La voce diceva *«cited in meta, not yet deeply extracted»*: era esatta, ed
-è la classe `UNREAD_PREMISE` — una fonte su cui il modello si appoggiava senza averla letta.
+*before* the read. The entry said *«cited in meta, not yet deeply extracted»*: it was exact, and it
+is the `UNREAD_PREMISE` class — a source the model leaned on without having read it.
 
-**Cosa ha prodotto la lettura** (dettaglio completo nel manifest e nel receipt):
+**What the read produced** (full detail in the manifest and in the receipt):
 
 | reperto | dove vive |
 |---|---|
-| 🔴 il paper si contraddice sull'`n` dei controlli del suo unico esperimento umano — Methods *un* feto, Results *tre*, e la figura mostra **una** colonna Ctrl per colorazione | entries[0], [1], [14] |
-| 🔴 l'effetto più grande del paper (BrdU, **8 zone su 10** significative, ~11× alla zona 2) è riassunto nel testo come *«altered distribution»*, senza un numero | entries[2], [3] |
-| 🔴 `p.R264Ter` tronca **subito dopo l'MTS e prima del sito catalitico**: se il trascritto sfugge all'NMD il prodotto conserva WW1, WW2, NLS e l'intera sequenza di targeting mitocondriale | entries[6], [7] |
+| 🔴 the paper contradicts itself on the `n` of the controls of its only human experiment — Methods *one* fetus, Results *three*, and the figure shows **one** Ctrl column per stain | entries[0], [1], [14] |
+| 🔴 the largest effect of the paper (BrdU, **8 zones out of 10** significant, ~11× at zone 2) is summarised in the text as *«altered distribution»*, without a number | entries[2], [3] |
+| 🔴 `p.R264Ter` truncates **immediately after the MTS and before the catalytic site**: if the transcript escapes NMD the product retains WW1, WW2, NLS and the entire mitochondrial targeting sequence | entries[6], [7] |
 | 🔴 l'asse di significatività dell'unica figura molecolare **non è ricostruibile** — né p-value né probabilità NOISeq | entries[10], [20] |
 | 🔴 l'abstract attribuisce ai **progenitori** ciò che il pannello mostra nei **neuroni** | entries[11] |
-| 🔴 il test proteico della claim centrale è stato fatto, è risultato **non significativo**, e la Discussione non lo ripete | entries[13] |
+| 🔴 the protein test of the central claim was done, came out **not significant**, and the Discussion does not repeat it | entries[13] |
 | `p.P47R` (WOREE, pannello 1G) contro `p.Pro47Thr` (SCAR12, Discussione) — conferma indipendente del reperto di Oliver 2023 | entries[7], [8] |
 
 **Supplementari:** `unavailable` — cinque rotte esaurite e nominate nel manifest. Pesa: la
-`Supplementary Figure S3` **è** l'immunoistochimica di TUBA1A, cioè il negativo proteico, e non è
+`Supplementary Figure S3` **is** the TUBA1A immunohistochemistry, that is the protein negative, and it has not
 stata ispezionata. Chi la ottiene riapra `entries[13]` per primo.
 
-**Next action:** nessuna sul paper. Il debito residuo è `FT-057`, che questa lettura ha generato.
+**Next action:** none on the paper. The residual debt is `FT-057`, which this read generated.
 
 ---
 
@@ -75,8 +75,8 @@ stata ispezionata. Chi la ottiene riapra `entries[13]` per primo.
 **Surface:** PMID 36779245 · `structured` · sentinel `clean` · PMID36779245_Oliver2023_PMC.xml
 **Priority:** HIGH
 **Why:** key survival/natural history cohort; directly relevant to N/M vs N/N interpretation
-**Current status:** ✅ **RISOLTA — duplicata di [[full_text_queue_current#FT-029]]**, che è la voce viva per questo paper. Letta integralmente il 2026-08-04, receipt `FTR-20260804-36779245-02`, `complete_fulltext_read` (preceduto da `-01`, `partial_fulltext_read`). 🔴 Due voci per lo stesso PMID sono esistite in parallelo perché questa lo nominava come *«30 / PAPER 018»* e quella per PMID: **un identificatore non risolvibile non è solo debito, è un duplicato che nessun dedup può vedere.**
-**Next action:** nessuna. Conservata: cancellarla toglierebbe la traccia del duplicato invece della sua causa.
+**Current status:** ✅ **RESOLVED — duplicate of [[full_text_queue_current#FT-029]]**, which is the live entry for this paper. Read in full on 2026-08-04, receipt `FTR-20260804-36779245-02`, `complete_fulltext_read` (preceded by `-01`, `partial_fulltext_read`). 🔴 Two entries for the same PMID existed in parallel because this one named it as *«30 / PAPER 018»* and that one by PMID: **an unresolvable identifier is not only debt, it is a duplicate that no dedup can see.**
+**Next action:** none. Kept: deleting it would remove the trace of the duplicate instead of its cause.
 
 ---
 
@@ -105,7 +105,7 @@ stata ispezionata. Chi la ottiene riapra `entries[13]` per primo.
 ## FT-007
 **Paper:** DOI 10.1101/2025.11.22.689900 — bioRxiv preprint, 2025-11-22 (Aqeilan lab; emerso dalla review Obeid 2026, [[paper_registry_current#PAPER 029]])
 **Title:** WWOX deficiency uncovers a cell-autonomous mechanism impairing myelin repair
-🔴 **Titolo corretto il 2026-08-10.** La voce portava *«WWOX as a cell-autonomous regulator of oligodendrocyte differentiation and remyelination (cuprizone; SOX10)»*, che è una **parafrasi del meccanismo, non il titolo del lavoro**. Stessa classe di difetto del titolo inventato di `PAPER 021`. La parafrasi resta utile e sopravvive qui sotto in `Why`; smette di fingersi un titolo.
+🔴 **Title corrected on 2026-08-10.** The entry carried *«WWOX as a cell-autonomous regulator of oligodendrocyte differentiation and remyelination (cuprizone; SOX10)»*, which is a **paraphrase of the mechanism, not the title of the work**. Same class of defect as the invented title of `PAPER 021`. The paraphrase remains useful and survives below in `Why`; it stops posing as a title.
 **Surface:** `unjoined` — This entry supplies a DOI only. The local corpus uses PMIDs and cannot join this record.
 **Priority:** HIGH
 **Why:** adds a SECOND myelin mechanism (cell-autonomous oligodendroglial, via SOX10, stress/remyelination-dependent) alongside the known non-cell-autonomous neuronal one → P4/P6
@@ -134,7 +134,7 @@ through an authorised `BATCH_COMMIT`.
 ## FT-009
 **Paper:** DOI 10.1101/2025.05.01.651195 — Lucas-Clarke HJ et al., bioRxiv preprint, 2025-05-01
 **Title:** Alzheimer's disease risk gene *Wwox* protects against amyloid pathology through metabolic reprogramming
-🔴 **Titolo corretto il 2026-08-10** — anche qui la voce portava una parafrasi (*«WWOX, Aβ42 neurotoxicity and metabolic reprogramming in Drosophila (ATF4/UPR; methionine; HIF1α-independent)»*) al posto del titolo. Due su due fra le voci senza identificatore: **una voce che non dichiara un ID tende a non dichiarare nemmeno un titolo verificabile.**
+🔴 **Title corrected on 2026-08-10** — here too the entry carried a paraphrase (*«WWOX, Aβ42 neurotoxicity and metabolic reprogramming in Drosophila (ATF4/UPR; methionine; HIF1α-independent)»*) in place of the title. Two out of two among the entries without an identifier: **an entry that does not declare an ID tends not to declare a verifiable title either.**
 **Surface:** `unjoined` — This entry supplies a DOI only. The local corpus uses PMIDs and cannot join this record.
 **Priority:** MED-HIGH
 **Why:** P5 metabolism — introduces a HIF1α-INDEPENDENT axis → tension with CLAIM 025 (WWOX/HIF1A ratio); protection via methionine suppression, not lactate
@@ -149,26 +149,26 @@ through an authorised `BATCH_COMMIT`.
 **Surface:** PMID 42397075 · `pdf_only` · sentinel `clean` · PMID42397075_Aqeilan2026.pdf
 **Priority:** MED
 **Why:** mechanistic depth (MYC↔WWOX, progenitor dynamics) for CLAIM 002 / human spectrum
-**Come è stato risolto:** `PAPER 001` dichiara `Identifier: preprint` e nessun PMID; il ponte al pubblicato è nel tracking log, `CC-2026-07-05-008 — upgrade di PAPER 001 (Aqeilan/Davila, *Brain* awag239)`. **L'identità c'era, in un altro file, in una riga di changelog.**
-**Current status:** ✅ **CHIUSA — letta integralmente il 2026-08-10**, receipt `FTR-20260810-42397075-04`, `complete_fulltext_read`, preceduta da `-01`, `-02` e `-03` `partial_fulltext_read`. 🔴 La voce ha dichiarato *«letto parzialmente il 2026-08-09»* per **35 giorni** dopo che la lettura completa era a terra: stessa forma di `FT-038` e di `FT-029`, corretta il 2026-09-14 sotto `SCIENCE-EXEC-20260914`. Artefatti: 22 su 22 **assenti** in questo checkout, quindi una rilettura qui non è possibile senza ri-acquisirli. La voce diceva *«cited; full mechanistic detail not extracted»*: vero prima del 9 agosto, non aggiornato dopo. Debito residuo reale, ma minore di quanto la voce dichiarasse.
-**Next action:** chiudere il parziale → `complete_fulltext_read`. Superficie: PDF, `clean` al sentinella ma pur sempre PDF — cercare prima XML/HTML PMC.
+**How it was resolved:** `PAPER 001` declares `Identifier: preprint` and no PMID; the bridge to the published version is in the tracking log, `CC-2026-07-05-008 — upgrade di PAPER 001 (Aqeilan/Davila, *Brain* awag239)`. **The identity was there, in another file, in a changelog line.**
+**Current status:** ✅ **CLOSED — read in full on 2026-08-10**, receipt `FTR-20260810-42397075-04`, `complete_fulltext_read`, preceded by `-01`, `-02` and `-03` `partial_fulltext_read`. 🔴 The entry declared *«partially read on 2026-08-09»* for **35 days** after the complete read had landed: same form as `FT-038` and `FT-029`, corrected on 2026-09-14 under `SCIENCE-EXEC-20260914`. Artefacts: 22 out of 22 **absent** in this checkout, so a re-read here is not possible without re-acquiring them. The entry said *«cited; full mechanistic detail not extracted»*: true before 9 August, not updated afterwards. Residual debt real, but smaller than the entry declared.
+**Next action:** close the partial → `complete_fulltext_read`. Surface: PDF, `clean` on the sentinel but still a PDF — look first for PMC XML/HTML.
 
 ---
 
 ## FT-011
 **Paper:** PMID 38182577 / DOI 10.1038/s41419-023-06378-8 — Akkawi R, Hidmi O, Haj-Yahia A, Monin J, Diment J, Drier Y, Stein GS, Aqeilan RI 2024, *Cell Death Dis*
 **Title:** WWOX promotes osteosarcoma development via upregulation of Myc
-🔴 **Titolo corretto il 2026-08-10, e questa correzione cambia il segno.** La voce dichiarava *«MYC is negatively regulated by WWOX»* — che è il **verso opposto** del titolo del lavoro. Il paper mostra entrambe le cose (il ripristino di WWOX riduce Myc nelle cellule doppio-KO), ma la voce presentava la conclusione che serviva al nodo MYC come se fosse il titolo. **Una parafrasi orientata è peggio di un titolo mancante: sopravvive alla lettura di chi si fida della coda.**
+🔴 **Title corrected on 2026-08-10, and this correction changes the sign.** The entry declared *«MYC is negatively regulated by WWOX»* — which is the **opposite direction** to the title of the work. The paper shows both things (restoring WWOX reduces Myc in the double-KO cells), but the entry presented the conclusion that the MYC node needed as if it were the title. **A slanted paraphrase is worse than a missing title: it survives the reading of whoever trusts the queue.**
 **Surface:** PMID 38182577 · `pdf_only` · sentinel `clean` · PMID38182577_Akkawi2024.pdf
 **Priority:** MED
-**Why:** mechanistic anchor for the MYC node seen in WWOX-KO radial glia — da leggere sapendo che il contesto è osteosarcoma e che la direzione dichiarata nel titolo è positiva
+**Why:** mechanistic anchor for the MYC node seen in WWOX-KO radial glia — to be read knowing that the context is osteosarcoma and that the direction declared in the title is positive
 **Current status:** non nel paper registry; presente nel corpus locale come PDF, con l'erratum `PMID 38355659` (*Correction: WWOX promotes osteosarcoma development via upregulation of Myc*) anch'esso locale.
-**Next action:** recuperare; leggere insieme all'erratum; ricollegare a `FT-010` / CLAIM 002 **dopo** aver stabilito in che condizioni il segno si inverte.
+**Next action:** retrieve; read together with the erratum; reconnect to `FT-010` / CLAIM 002 **after** having established under which conditions the sign inverts.
 
 ---
 
 ## FT-012 — STRATEGIC WATCH (not a standard FT item)
-**Paper:** NOT_AN_ARTICLE — comunicato stampa istituzionale, nessun PMID e nessun DOI **per costruzione**, non per debito. L'identificatore comparirà con il report peer-reviewed, ed è quello che questa voce sorveglia.
+**Paper:** NOT_AN_ARTICLE — institutional press release, no PMID and no DOI **by construction**, not by debt. The identifier will appear with the peer-reviewed report, and that is what this entry watches for.
 **Source:** PRESS / institutional release, NOT peer-reviewed — EurekAlert 1131219, Times of Israel, Jerusalem Post, AFHU (2026-06-15)
 **Event:** **FIRST-IN-HUMAN WWOX gene-replacement therapy** (Aqeilan lab) reported 2026 in an infant with WWOX-related genetic epilepsy, delivered directly into the brain (ICV). *(News-level; individual case specifics are not reproduced here.)*
 **Surface:** `n/a` — This entry has no article to catalogue.
@@ -239,12 +239,12 @@ through an authorised `BATCH_COMMIT`.
 **Title:** The non-inflammatory role of C1q during Her2/neu-driven mammary carcinogenesis
 **Surface:** PMID 28123895 · `absent`
 **Priority:** HIGH
-**Why:** l'abstract riporta **attivazione di WWOX ridotta** in tumori C1q-deficienti → C1q come regolatore a monte dello **stato di attivazione** di WWOX (non del livello). C1q è centrale nel pruning sinaptico microgliale ed è druggabile (anticorpi anti-C1q già in trial umani). Asse neuroinfiammazione + stato di attivazione.
-**Current status:** 🔴 **RETTIFICA 2026-09-21 — `PMC5214935` NON è open access.** La voce diceva "(open)" e la tabella di acquisizione **nello stesso file** portava già il flag corretto `idIsNotOpenAccess` / `pdf_only`: la voce contraddiceva se stessa. Misurato oggi: `get_full_text_article` restituisce `"full_text": ""` su `PMC5214935` e su `5214935`; `get_copyright_status` dà `is_open_access: false`, `license.type: null`, © Taylor & Francis, deposito **`pdf_only`**. **Muro di licenza permanente — non ri-accodare su questa rotta.** Abstract letto, full text mai ottenuto e non ottenibile qui.
-**Priority:** ⬇️ **da HIGH a BASSA**, e la ragione non è solo l'acquisizione: WWOX è **assente dal titolo e dalle keyword** e occupa **1 frase su 10** dell'abstract, condivisa con il risultato sui vasi. È un reperto incidentale in un lavoro di immunologia tumorale mammaria. L'abstract non dichiara **quale** grandezza sia "activation": nessun residuo, nessun saggio, nessuna n, nessuna statistica.
-**Dove è andata la domanda:** vedi `FT-108` — il paper *meccanicistico* su questo asse è quello del 2009, è open access, e non era mai stato letto.
+**Why:** the abstract reports **reduced WWOX activation** in C1q-deficient tumours → C1q as an upstream regulator of the **activation state** of WWOX (not of the level). C1q is central to microglial synaptic pruning and is druggable (anti-C1q antibodies already in human trials). Neuroinflammation + activation-state axis.
+**Current status:** 🔴 **RECTIFICATION 2026-09-21 — `PMC5214935` is NOT open access.** The entry said "(open)" and the acquisition table **in the same file** already carried the correct flag `idIsNotOpenAccess` / `pdf_only`: the entry contradicted itself. Measured today: `get_full_text_article` returns `"full_text": ""` on `PMC5214935` and on `5214935`; `get_copyright_status` gives `is_open_access: false`, `license.type: null`, © Taylor & Francis, deposit **`pdf_only`**. **Permanent licence wall — do not re-queue on this route.** Abstract read, full text never obtained and not obtainable here.
+**Priority:** ⬇️ **from HIGH to LOW**, and the reason is not only the acquisition: WWOX is **absent from the title and the keywords** and occupies **1 sentence out of 10** of the abstract, shared with the result on the vessels. It is an incidental finding in a work on breast tumour immunology. The abstract does not declare **which** quantity "activation" is: no residue, no assay, no n, no statistics.
+**Where the question went:** see `FT-108` — the *mechanistic* paper on this axis is the 2009 one, it is open access, and it had never been read.
 **Next action:** full text deep extraction
-**⚠️ Nota di calibrazione:** la matrice di priorità l'ha collocato **P3_LOW** scorando sull'asse `BLOCK-1/safety`, mentre il contenuto reale è neuroinfiammazione + repurposing. Accodato HIGH **a dispetto del tier**, per la regola «il ranking ordina la lettura, non la sostituisce».
+**⚠️ Calibration note:** the priority matrix placed it at **P3_LOW** by scoring on the `BLOCK-1/safety` axis, whereas the real content is neuroinflammation + repurposing. Queued HIGH **despite the tier**, under the rule «the ranking orders the reading, it does not replace it».
 
 ---
 
@@ -253,33 +253,33 @@ through an authorised `BATCH_COMMIT`.
 **Title:** The mouse QTL map helps interpret human genome-wide association studies for HDL cholesterol
 **Surface:** PMID 21444760 · `absent`
 **Priority:** MEDIUM
-**Why:** `Wwox` emerge come gene candidato per HDL per convergenza QTL murino × GWAS umano. Rilevante per la meta metabolica e, via colesterolo cerebrale, per l'asse mielina.
+**Why:** `Wwox` emerges as a candidate gene for HDL by convergence of mouse QTL × human GWAS. Relevant for the metabolic meta and, via brain cholesterol, for the myelin axis.
 **Current status:** `NEW` all'intake 2026-07-26; abstract letto, **full text NON letto**. PMCID PMC3090235 (open).
 **Next action:** CLOSED 2026-10-19 (was: «full text deep extraction») — read in full (`FTR-20261019-21444760-01`, complete), landing [[paper_registry_current#PAPER 248]] (`CC-20261019-SCIENTIST-A-LIPID-01`, `BATCH_20261019_001`).
 
 ---
 
 ## FT-020
-**Papers:** PMID 21075834 *(rif. 39, confermato)* · PMID 15664696 *(rif. 38, **candidato**)* · PMID 21115974 *(rif. 87, **candidato**)* — i tre riferimenti WWOX-diretti di PMID 34214506 rimasti non risolti alla creazione della voce
-**Title:** (39) **confermato** — *Drosophila orthologue of WWOX, the chromosomal fragile site FRA16D tumour suppressor gene, functions in aerobic metabolism and regulates reactive oxygen species* (O'Keefe 2011, *Hum Mol Genet*): titolo e descrizione coincidono. · (38) **candidato** — *Light-induced retinal damage involves tyrosine 33 phosphorylation, mitochondrial and nuclear translocation of WW domain-containing oxidoreductase in vivo* (2005, *Neuroscience*): copre il danno luminoso, **non** i topi `rd` che la descrizione nomina. · (87) **candidato** — *The tumor suppressor gene WWOX links the canonical and noncanonical NF-κB pathways in HTLV-I Tax-mediated tumorigenesis* (Fu 2011, *Blood*): modula NF-κB, ma il legame diretto a IκBα non compare nel titolo.
-🔴 **I due candidati non sono risolti, sono ristretti.** Vanno confermati contro la reference list di PMID 34214506, non contro la loro plausibilità. Restano marcati finché quella verifica non avviene: **un candidato promosso a identità è come si perde il paper giusto senza accorgersene.**
+**Papers:** PMID 21075834 *(ref. 39, confirmed)* · PMID 15664696 *(ref. 38, **candidate**)* · PMID 21115974 *(ref. 87, **candidate**)* — the three WWOX-direct references of PMID 34214506 left unresolved at the creation of the entry
+**Title:** (39) **confirmed** — *Drosophila orthologue of WWOX, the chromosomal fragile site FRA16D tumour suppressor gene, functions in aerobic metabolism and regulates reactive oxygen species* (O'Keefe 2011, *Hum Mol Genet*): title and description match. · (38) **candidate** — *Light-induced retinal damage involves tyrosine 33 phosphorylation, mitochondrial and nuclear translocation of WW domain-containing oxidoreductase in vivo* (2005, *Neuroscience*): covers the light damage, **not** the `rd` mice that the description names. · (87) **candidate** — *The tumor suppressor gene WWOX links the canonical and noncanonical NF-κB pathways in HTLV-I Tax-mediated tumorigenesis* (Fu 2011, *Blood*): modulates NF-κB, but the direct binding to IκBα does not appear in the title.
+🔴 **The two candidates are not resolved, they are narrowed.** They must be confirmed against the reference list of PMID 34214506, not against their plausibility. They stay marked until that verification happens: **a candidate promoted to identity is how the right paper gets lost without anyone noticing.**
 **Surface:** PMID 21075834 · `absent`  ·  PMID 15664696 · `absent`  ·  PMID 21115974 · `pdf_only` · sentinel `SUSPECT` · PMID21115974_Fu2011.pdf  ·  PMID 34214506 · `pdf_only` · sentinel `SUSPECT` · PMID34214506_Saadane2021.pdf
 **Priority:** HIGH
-**Why:** tutti e tre **WWOX-diretti** e citati dentro una fonte già letta integralmente. Il rif. 87 è la base della via trascrizionale alternativa che regge [[dismissal_ledger_current#DIS-008 — «La calpaina è una via di degradazione/turnover per WWOX» → ⏸️ **NON STABILITA (rigettata come affermazione, non come possibilità)**]]: finché non è letto, quella via resta plausibile ma non verificata alla fonte.
-**Current status:** debito di espansione multi-hop **non svolto** nella sessione 2026-07-26.
+**Why:** all three **WWOX-direct** and cited inside a source already read in full. Ref. 87 is the basis of the alternative transcriptional pathway that supports [[dismissal_ledger_current#DIS-008 — «La calpaina è una via di degradazione/turnover per WWOX» → ⏸️ **NON STABILITA (rigettata come affermazione, non come possibilità)**]]: until it is read, that pathway remains plausible but not verified at the source.
+**Current status:** multi-hop expansion debt **not carried out** in the 2026-07-26 session.
 **Next action originale:** risolvere i tre riferimenti a PMID, dedup contro il registry, poi full text
 
 ---
 
 ### 🟢 `21075834` — superficie ARRIVATA il 2026-08-11, preflight fatto, **lettura non aperta**
 
-🔴 **Correzione di instradamento, da leggere per prima.** Questo paper mi è stato assegnato come
+🔴 **Routing correction, to be read first.** This paper was assigned to me as
 `FT-021`. **`FT-021` è un altro lavoro** — `PMID 24308844`, Schuchardt 2013, su WWOX–ErbB4.
 O'Keefe sta **qui, in `FT-020`**, dove è dal 2026-07-26. Scrivere la consegna sotto l'etichetta
-sbagliata avrebbe sovrascritto una voce esistente e distinta: **l'ID di coda non è un nome, è un
-indirizzo**, e va verificato prima di scriverci dentro come si verifica un percorso di file.
+wrong label would have overwritten an existing and distinct entry: **the queue ID is not a name, it is an
+address**, and it must be verified before writing into it, just as one verifies a file path.
 
-**E la riga `Surface: PMID 21075834 · absent` qui sopra è ora stale.** Non la riscrivo dentro il
+**And the line `Surface: PMID 21075834 · absent` above is now stale.** I am not rewriting it inside the
 blocco originale — resta com'era al 2026-07-26 — ma **è superata da quanto segue.**
 
 #### ① Cosa è sul disco adesso, e non va ri-derivato
@@ -295,7 +295,7 @@ blocco originale — resta com'era al 2026-07-26 — ma **è superata da quanto 
 
 **Rotta usata:** `https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3016910/supplementaryFiles`
 → `200`, ZIP da 1 100 720 byte, **cinque JPEG più il PDF supplementare in una sola chiamata**.
-È la rotta che a `30356099` è mancata e che gli ha fatto rendere **zero pannelli**. Qui è già
+It is the route that `30356099` lacked and that made it yield **zero panels**. Here it is already
 spesa.
 
 **Licenza: `CC BY-NC`** (Creative Commons Attribution Non-Commercial), letta dal blocco `<license>`
@@ -308,42 +308,42 @@ pannello.
 | figura | pannelli | cosa è |
 |---|---|---|
 | Fig 1 | **1** | 2D-DIGE, spot proteici alterati nei due mutanti `Wwox` e in sovraespressione |
-| Fig 2 | **1** | diagramma delle vie metaboliche (TCA, glucosio, etanolo, lipidi, ossidoriduzione) |
+| Fig 2 | **1** | diagram of the metabolic pathways (TCA, glucose, ethanol, lipids, oxidoreduction) |
 | Fig 3 | **3** (A,B,C) | interazione genetica `Wwox`–`CG6439/Idh`; C è la correlazione `WWOX`/`IDH1` in 15 linee tumorali umane |
 | Fig 4 | **4** (A,B,C,D) | `Wwox`–`Sod`: vitalità, curve di sopravvivenza, qPCR in larve, qPCR in HEK293 |
-| Fig 5 | **2** (A,B) | ROS in larve per FACS, con soglia arbitraria di fluorescenza |
+| Fig 5 | **2** (A,B) | ROS in larvae by FACS, with an arbitrary fluorescence threshold |
 | | **11** | **denominatore** |
 
-🔴 **Non fidarti del matcher automatico su questo deposito.** Il regex sulle lettere restituisce
+🔴 **Do not trust the automatic matcher on this deposit.** The regex on the letters returns
 `a` e `h` da parole comuni dentro le didascalie di Fig 2, 4 e 5 — cioè **lettere spurie**, non
-pannelli. Undici è contato a mano. Il numero del parser qui è rumore, non un limite inferiore.
+panels. Eleven is counted by hand. The parser number here is noise, not a lower bound.
 
 #### ③ La superficie, verificata e non assunta
 
     ref-list DENTRO il <body>: SÌ, 12 699 caratteri
     <ref> 54 · <article-title> >45 caratteri: 0   ← 🔴 la sonda affidabile NON PUÒ GIRARE
 
-Come Piard, Kosla e Kim; a differenza di Denkboy. **Non produrre un numero dalla sonda a fette
+Like Piard, Kosla and Kim; unlike Denkboy. **Do not produce a number from the short-slice
 corte** — è stata mostrata inaffidabile l'11 agosto (dà `1/5`, `5/5` e un falso positivo). Ciò
-che è certo per contenimento è che la bibliografia sta dentro l'elemento `<body>` e quindi dentro
+that is certain by containment is that the bibliography sits inside the `<body>` element and therefore inside
 qualunque superficie derivata: **nessun locator vada preso da lì.**
 
     in-tree surface 61 856 · <body> solo 59 789 · abstract 1 305
 
 Sezioni: `INTRODUCTION 5 686` · `RESULTS 24 148` · `DISCUSSION 6 195` · `MATERIALS AND METHODS
-9 897`, più apparato. **I Results sono il 40% del corpo**: è un paper a molti esperimenti, non a
+9 897`, plus apparatus. **The Results are 40% of the body**: it is a paper of many experiments, not of
 molte parole di discussione.
 
 #### ④ Perché questo paper, e cosa aspettarsi
 
-È l'**ortologo Drosophila di WWOX nel metabolismo aerobico e nei ROS** — cioè la fonte primaria
-dietro due cose che il corpus già porta: l'interazione con l'**isocitrato deidrogenasi** citata da
+It is the **Drosophila orthologue of WWOX in aerobic metabolism and ROS** — that is, the primary source
+behind two things the corpus already carries: the interaction with **isocitrate dehydrogenase** cited by
 `39952983` letto oggi, e l'asse ROS che quello stesso paper usa per spiegare il sonno notturno.
 Fig 4D è particolarmente notevole: **`SOD1` sovraespressa alza `WWOX` endogeno in HEK293, e il
 mutante `G37R` no** — una relazione a senso inverso rispetto a quella attesa, in cellule umane.
 
-**Next action:** aprire da sessione fredda. Superficie e immagini ci sono, il denominatore è 11,
-la `ref-list` è dentro il corpo. Il supplementare è un **PDF**, quindi `article_binary`: può
+**Next action:** open from a cold session. Surface and images are there, the denominator is 11,
+the `ref-list` is inside the body. The supplement is a **PDF**, hence `article_binary`: it can
 essere ispezionato come figure ma **non può portare locator testuali** (regola 5c).
 
 ---
@@ -354,21 +354,21 @@ essere ispezionato come figure ma **non può portare locator testuali** (regola 
 **Surface:** ~~PMID 24308844 · `absent`~~ → `structured` · `PMID24308844_Schuchardt2013_PMC.xml`
 (JATS `efetch`, sha256 `00da56df…`) — vedi `FT-055`
 **Priority:** HIGH
-**Why:** fonte primaria WWOX–ErbB4 direttamente a monte di PMID 35716775; serve a verificare quali determinanti di sequenza/affinità precedenti sopravvivono oltre il nuovo modello topology-dependent e a evitare che peptidi ingegnerizzati vengano generalizzati ai partner naturali.
+**Why:** primary WWOX–ErbB4 source directly upstream of PMID 35716775; it serves to verify which earlier sequence/affinity determinants survive beyond the new topology-dependent model and to prevent engineered peptides from being generalised to the natural partners.
 **Current status:** ✅ **CORPO LETTO il 2026-08-10** — ricevuta `FTR-20260810-24308844-01`,
-`partial_fulltext_read`. **La voce viva per questo paper è
+`partial_fulltext_read`. **The live entry for this paper is
 [[full_text_queue_current#FT-055 — Le sette figure di PMID 24308844, e l'esperimento che **non** è stato eseguito|FT-055]]**,
 che porta il debito residuo: le sette figure, mai ispezionate. Il testo sotto **resta com'era
 al 2026-07-26** ed è superato da qui in avanti.
 
 > 🔴 **Due voci per un paper hanno detto cose incompatibili per un giorno, e la più vecchia
-> diceva `absent`.** Non è un duplicato di identificatore — `FT-021` e `FT-055` sono numeri
-> distinti su lo stesso PMID — quindi nessun controllo di unicità poteva vederlo, e la coda
+> said `absent`.** It is not a duplicate of identifier — `FT-021` and `FT-055` are distinct
+> numbers on the same PMID — so no uniqueness check could see it, and the queue
 > presentava contemporaneamente *«nessuna receipt trovata»* e una superficie strutturata con
-> il corpo letto. **La forma è quella già registrata a `FT-029`/`FT-030`, dal lato peggiore:
-> lì il duplicato era invisibile perché un identificatore non si risolveva; qui è invisibile
-> perché entrambi si risolvono, a voci diverse.** Chi avesse letto solo `FT-021` avrebbe
-> ri-scaricato un articolo già a disco e riaperto un debito già pagato per metà.
+> the body read. **The form is the one already recorded at `FT-029`/`FT-030`, from the worse side:
+> there the duplicate was invisible because an identifier did not resolve; here it is invisible
+> because both resolve, to different entries.** Whoever had read only `FT-021` would have
+> re-downloaded an article already on disk and reopened a debt already half paid.
 > Riconciliato il 2026-08-11 in fase di integrazione, senza toccare `FT-055`.
 
 **Next action:** ~~receipt preflight → full text~~ — **fatto.** Le domande sotto restano aperte e
@@ -378,7 +378,7 @@ qualsiasi tensione con il pose parallelo di PMID 35716775.
 ---
 
 > **Espansione multi-hop del deep dive PMID 22193544** (2026-07-26). Le quattro voci sotto
-> vengono dalla **reference list** di quel lavoro, che nella prima passata non era stata
+> come from the **reference list** of that work, which in the first pass had not been
 > elencata: il debito era stato *dichiarato* e non *svolto*. Risolte a PMID e deduplicate
 > contro registry, tracking log e batch queue. **Tre su quattro erano ignote al modello.**
 
@@ -387,20 +387,20 @@ qualsiasi tensione con il pose parallelo di PMID 35716775.
 **Title:** The neuron-specific isoform of glycogen synthase kinase-3β is required for axon growth
 **Surface:** PMID 20067585 · `absent`  ·  PMID 22193544 · `structured` · sentinel `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
 **Priority:** **HIGH**
-**Why:** candidata risoluzione della contraddizione che Wang 2012 **ammette e non risolve** (GSK3β blocca o favorisce la crescita neuritica?). Se l'arco WWOX-rilevante e la crescita assonale passano per **isoforme diverse**, un inibitore globale come il litio le colpisce entrambe → rischio su [[therapeutic_strategies_current#TX-005 — Repurposing: lithium / GSK3β (and other nodes)|TX-005]] **oggi assente dal punteggio**. È anche il `REVIVAL_TRIGGER` (c) di `DIS-009`. Regge `DL-MECH-066`.
+**Why:** candidate resolution of the contradiction that Wang 2012 **admits and does not resolve** (does GSK3β block or favour neurite growth?). If the WWOX-relevant arc and axonal growth go through **different isoforms**, a global inhibitor such as lithium hits both → risk on [[therapeutic_strategies_current#TX-005 — Repurposing: lithium / GSK3β (and other nodes)|TX-005]] **today absent from the score**. It is also the `REVIVAL_TRIGGER` (c) of `DIS-009`. Supports `DL-MECH-066`.
 **Current status:** 🔴 **PAYWALLED — resta APERTO, e vale ancora la priorità HIGH.** Cascata di
 acquisizione esaurita e documentata il 2026-07-26: PMC (non depositato) · Unpaywall (`oa_status:
 closed`) · OpenAlex (`any_repository_has_fulltext: false`) · Semantic Scholar (`CLOSED`) · Wiley
 (HTTP 403). Quattro fonti indipendenti concordano. Ricevuta `FTR-20260726-20067585-01` a
 profondità **`abstract_only`**, copertura `unavailable` (non saltata: non ottenibile lecitamente).
-**L'abstract da solo è già stato decisivo** → ha sostanziato `DL-MECH-066`, generato
+**The abstract alone has already been decisive** → it substantiated `DL-MECH-066`, generated
 `DL-MECH-067` e `DL-BIO-013`, e fatto scattare il `REVIVAL_TRIGGER (c)` di `DIS-009`.
 **Next action:** vie residue per il full text, in ordine di costo: (1) **e-mail agli autori** —
-R. M. Kypta e P. R. Gordon-Weeks, richiesta di estratto per ricerca accademica su malattia rara;
-(2) **canale della fondazione** (WWOX Foundation) per accesso istituzionale; (3) **prestito
-interbibliotecario / ILL**. Domande da porre al testo quando disponibile, **nessuna risolta
+R. M. Kypta and P. R. Gordon-Weeks, request for an excerpt for academic research on a rare disease;
+(2) **foundation channel** (WWOX Foundation) for institutional access; (3) **interlibrary
+loan / ILL**. Questions to put to the text when available, **none resolved
 dall'abstract**: quali siti esatti di tau per ciascuna isoforma (S404 in particolare — di S396
-sappiamo già che è di *entrambe*); come è stata misurata l'affinità differenziale di Axin per β1
+we already know that it belongs to *both*); how the differential affinity of Axin for β1 was measured
 vs β2 e quanto è grande; se il litio o inibitori ATP-competitivi discriminano le isoforme.
 
 ---
@@ -410,10 +410,10 @@ vs β2 e quanto è grande; se il litio o inibitori ATP-competitivi discriminano 
 **Title:** Glycogen synthase kinase-3β2 has lower phosphorylation activity to tau than glycogen synthase kinase-3β1
 **Surface:** PMID 21212533 · `pdf_only` · sentinel `SUSPECT` · PMID21212533_Saeki2011.pdf
 **Priority:** **HIGH**
-**Why:** **fonte primaria** del fatto oggi più carico di conseguenze sull'asse GSK3β: che le due
+**Why:** **primary source** of the fact that today carries the most consequences on the GSK3β axis: that the two
 isoforme fosforilino tau con cinetica e siti diversi. Oggi lo conosciamo solo attraverso una
 **review** (PMC3139124, ricevuta `queried_not_full_read`) — cioè una fonte secondaria letta per
-estrazione mirata, non un dato verificato alla fonte. Regge `DL-MECH-066` e, indirettamente, il
+targeted extraction, not a datum verified at the source. Supports `DL-MECH-066` and, indirectly, the
 razionale di sicurezza di `DL-MECH-067`.
 **Current status:** ✅ **LETTO INTEGRALMENTE il 2026-07-26** — ricevuta
 `FTR-20260726-21212533-01`, `complete_fulltext_read`, PDF gratuito J-STAGE, fingerprint
@@ -422,26 +422,26 @@ razionale di sicurezza di `DL-MECH-067`.
 `DL-MECH-066`, rafforzamento di `DL-MECH-067`, `FT-027` e `FT-028` accodati.
 **Esito, e una correzione a nostro carico:** stabilisce che **tau è un substrato *sfavorito* per
 β2** — non che β2 sia una chinasi debole (APP-Thr668 e pGS-2 equivalenti). 🔴 **Ma NON dice quello
-che gli avevamo attribuito**: misura **un solo sito, Ser396**, e non affronta la selettività di
+what we had attributed to it**: it measures **a single site, Ser396**, and does not address the site
 sito. Il claim sui *«residui diversi»* è di **Mukai 2002** → `FT-027`. **`Ser404` resta non testato
 per isoforma da chiunque.**
-**Debito di locator — ✅ CHIUSO il 2026-08-10 (`BATCH_20260810_005`).** La lettura del 2026-07-26
-precedeva l'obbligo di locator e il manifest portava una rinuncia dichiarata. Colmarla ha
-richiesto la strada lunga: **il text layer di questo PDF è `SUSPECT` e non esiste alcuna
-superficie XML/HTML** per l'articolo, quindi i **14 locator sono ancorati alla pagina stampata**
+**Locator debt — ✅ CLOSED on 2026-08-10 (`BATCH_20260810_005`).** The 2026-07-26 read
+predated the locator obligation and the manifest carried a declared waiver. Filling it
+required the long road: **the text layer of this PDF is `SUSPECT` and there is no
+XML/HTML surface** for the article, so the **14 locators are anchored to the printed page**
 via [`page_adjudications/PMID21212533/adjudications.json`](page_adjudications/PMID21212533/adjudications.json)
 — 11 ritagli, ognuno rigenerabile al proprio digest dal PDF sorgente, otto risolti da un needle
 unico sulla pagina. `regenerate_adjudications.py verify` PASS; manifest schema-2, validatore
-strict PASS, 0 gap. **Perché la superficie è rifiutata invece che riparata:** *«10 μl di tampone
+strict PASS, 0 gaps. **Why the surface is rejected rather than repaired:** *«10 μl di tampone
 2×»* si estrae come *«10 ml of 2\x02»* — il segno di moltiplicazione diventa un controllo C0, che
-un sentinella vede, e il micro **sparisce**, che nessun sentinella vede. Un volume sbagliato di
+a sentinel sees, and the micro **disappears**, which no sentinel sees. A volume wrong by a
 mille volte in una frase che resta inglese corretto.
 **Cosa ha cambiato aprire le figure** (dettaglio in `discovery_ledger_current#DL-MECH-068`):
-il fattore *«~3–10×»* di Figura 3 **non è una misura** — le due titolazioni non sono appaiate
-(β1 0–3 µg/mL, β2 0–10, nessun massimo comune) e non c'è densitometria: il pannello sostiene
+the *«~3–10×»* factor of Figure 3 **is not a measurement** — the two titrations are not matched
+(β1 0–3 µg/mL, β2 0–10, no common maximum) and there is no densitometry: the panel supports
 **≥10× a ispezione**, non un rapporto; Figura 4 marca l'inserto fra **V303 e K304**, contro il
-`K303` di UniProt che questa voce citava (un residuo di differenza, argomento invariato); e
-Figura 5 dice **più** di quanto dicesse il testo — β1ΔCT fosforila tau quanto il WT **con meno
+UniProt `K303` that this entry cited (a difference of one residue, argument unchanged); and
+Figure 5 says **more** than the text said — β1ΔCT phosphorylates tau as much as the WT **with less
 enzima**, β2ΔCT crolla al livello mock **con banda forte**.
 
 ---
@@ -451,14 +451,14 @@ enzima**, β2ΔCT crolla al livello mock **con banda forte**.
 **Title:** Alternative splicing isoform of tau protein kinase I / glycogen synthase kinase 3beta
 **Surface:** PMID 12065620 · `absent`
 **Priority:** **HIGH**
-**Why:** è la **vera fonte primaria** del claim che le due isoforme fosforilino tau su **residui in
-parte diversi** (`Ser199` β1-specifico) — claim che questa sessione aveva erroneamente attribuito a
-Saeki 2011 leggendolo attraverso una review. Vedi la correzione dentro `DL-MECH-066`. È anche il
+**Why:** it is the **true primary source** of the claim that the two isoforms phosphorylate tau on **partly
+different residues** (`Ser199` β1-specific) — a claim that this session had wrongly attributed to
+Saeki 2011 by reading it through a review. See the correction inside `DL-MECH-066`. It is also
 rif. 4 di Saeki per la distribuzione CNS di β2.
 **Current status:** **ignoto al modello**; retraction check già eseguito (OK) il 2026-07-26.
-**Next action:** acquisire. **Domanda che nessun altro lavoro ha risolto: `Ser404` — il secondo sito
-chiave di Wang 2012 — è fosforilato da entrambe le isoforme o solo da β1?** Da questo dipende quanta
-parte dell'asse WWOX→tau sia realmente β1-selettiva, e quindi quanto valga il vantaggio di sicurezza
+**Next action:** acquire. **Question that no other work has resolved: `Ser404` — the second key
+site of Wang 2012 — is it phosphorylated by both isoforms or only by β1?** On this depends how much
+of the WWOX→tau axis is really β1-selective, and therefore the worth of the safety advantage
 ipotizzato in `DL-MECH-067`/`DL-MECH-068`.
 
 ## FT-028
@@ -466,12 +466,12 @@ ipotizzato in `DL-MECH-067`/`DL-MECH-068`.
 **Title:** An alternatively spliced form of glycogen synthase kinase-3beta is targeted to growing neurites and growth cones
 **Surface:** PMID 19607922 · `absent`
 **Priority:** **HIGH**
-**Why:** fonte primaria della localizzazione di β2 in **neuriti e coni di crescita**, che è il perno
-dell'argomento di sicurezza sulla finestra evolutiva in `DL-MECH-068`(a). Oggi la conosciamo solo
+**Why:** primary source of the localisation of β2 in **neurites and growth cones**, which is the pivot
+of the safety argument on the developmental window in `DL-MECH-068`(a). Today we know it only
 via review (`queried_not_full_read`). **Stesso laboratorio di `FT-022`** (Gordon-Weeks PR): leggere
-i due insieme dà la visione completa del gruppo che ha definito la biologia di β2.
+the two together gives the complete view of the group that defined the biology of β2.
 **Current status:** **ignoto al modello**; retraction check già eseguito (OK) il 2026-07-26.
-**Next action:** acquisire; estrarre la **finestra temporale** di espressione di β2 e la sua
+**Next action:** acquire; extract the **time window** of β2 expression and its
 localizzazione subcellulare quantitativa, poi confrontarla con la finestra mielinica e con
 [[meta_prenatal_structure_current]].
 
@@ -480,64 +480,64 @@ localizzazione subcellulare quantitativa, poi confrontarla con la finestra mieli
 **Title:** Expression of WW domain-containing oxidoreductase WOX1 in the developing murine nervous system
 **Surface:** PMID 15026124 · `absent`  ·  PMID 22193544 · `structured` · sentinel `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
 **Priority:** **HIGH**
-**Why:** è la **motivazione dichiarata** dell'intero lavoro di Wang 2012 e, più in generale, la fonte originaria della tesi che WWOX abbia un ruolo nel differenziamento e nella maturazione neuronale — cioè una premessa del modello di malattia. Ed è **ignota al modello**: la tesi neuroevolutiva è in uso senza che la sua fonte primaria sia mai stata letta. Stessa classe di difetto di `UNREAD_PREMISE`.
+**Why:** it is the **declared motivation** of the whole work of Wang 2012 and, more generally, the original source of the thesis that WWOX has a role in neuronal differentiation and maturation — that is, a premise of the disease model. And it is **unknown to the model**: the neurodevelopmental thesis is in use without its primary source ever having been read. Same class of defect as `UNREAD_PREMISE`.
 **Current status:** **ignoto al modello** — assente da paper registry, tracking log e batch queue al 2026-07-26.
-**Next action:** full text; estrarre la finestra temporale precisa di espressione (bassa nell'embrionale precoce, media-alta nel fetale medio-tardivo secondo la citazione di seconda mano) e confrontarla con la finestra mielinica e con [[meta_prenatal_structure_current]].
+**Next action:** full text; extract the precise time window of expression (low in the early embryonic, medium-high in the mid-late fetal according to the second-hand citation) and compare it with the myelin window and with [[meta_prenatal_structure_current]].
 
 ## FT-024
 **Paper:** PMID 15126504 — Sze CI et al. 2004, *J Biol Chem* (rif. 2 di PMID 22193544)
 **Title:** Down-regulation of WW domain-containing oxidoreductase induces Tau phosphorylation in vitro. A potential role in Alzheimer's disease
 **Surface:** PMID 15126504 · `absent`  ·  PMID 22193544 · `structured` · sentinel `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
 **Priority:** **HIGH**
-**Why:** **controparte diretta** di `DIS-010` e dell'arco *tau* di `DL-MECH-019`. Sarebbe anche il **terzo studio** che consentirebbe di riesaminare lo status di [[claim_registry_current#CLAIM 016]] (oggi due sole fonti, e `WWOX AND GSK3` restituisce 5 record in tutto PubMed).
-**Current status:** 🔴 **citato come premessa da `analysis/therapy_levers.md` (lever B1) senza essere mai stato letto** — è l'istanza che ha motivato il check `UNREAD_PREMISE`. In batch queue, segnalato senza full text libero; JBC 2004 è plausibilmente disponibile su PMC post-embargo.
-**Next action:** acquisire; verificare se il legame WWOX–Tau è diretto o mediato, e con quale metodo (l'affermazione originale nasce da yeast two-hybrid, che ha falsi positivi noti).
+**Why:** **direct counterpart** of `DIS-010` and of the *tau* arc of `DL-MECH-019`. It would also be the **third study** that would allow the status of [[claim_registry_current#CLAIM 016]] to be re-examined (today only two sources, and `WWOX AND GSK3` returns 5 records in all of PubMed).
+**Current status:** 🔴 **cited as a premise by `analysis/therapy_levers.md` (lever B1) without ever having been read** — it is the instance that motivated the `UNREAD_PREMISE` check. In batch queue, flagged as without free full text; JBC 2004 is plausibly available on PMC post-embargo.
+**Next action:** acquire; verify whether the WWOX–Tau binding is direct or mediated, and by which method (the original assertion comes from yeast two-hybrid, which has known false positives).
 
 ## FT-025
 **Paper:** PMID 17178850 — Gaudio E et al. 2006, *Cancer Res* (rif. 17 di PMID 22193544)
 **Title:** Physical association with WWOX suppresses c-Jun transcriptional activity
 **Surface:** PMID 17178850 · `pdf_only` · sentinel `clean` · PMID17178850_Aqeilan2006.pdf  ·  PMID 22193544 · `structured` · sentinel `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
 **Priority:** MEDIUM
-**Why:** regge l'**unico controllo di folding** offerto per il mutante `L404A` (co-IP di c-jun conservato). Un controllo a partner singolo è debole per escludere un difetto conformazionale locale proprio nella regione in esame: serve sapere quanto è robusta e quanto è sensibile al fold quella interazione.
+**Why:** it supports the **only folding control** offered for the `L404A` mutant (co-IP of c-jun preserved). A single-partner control is weak for excluding a local conformational defect precisely in the region under examination: one needs to know how robust that interaction is and how sensitive it is to the fold.
 **Current status:** **ignoto al modello** — assente da paper registry, tracking log e batch queue al 2026-07-26.
-**Next action:** acquisire opportunisticamente; stabilire quale dominio media il legame a c-Jun (se WW e non SDR, il controllo di Wang è ancora più debole di quanto sembri).
+**Next action:** acquire opportunistically; establish which domain mediates the binding to c-Jun (if WW and not SDR, Wang's control is even weaker than it seems).
 
 ---
 
 ## FT-029
 **Paper:** PMID 36779245 — Oliver KL et al. 2023, *Epilepsia* 64:1351–1367 ([[paper_registry_current#PAPER 018]])
-> **ID corretto il 2026-08-04.** Questa voce era stata creata come `FT-026`, ID già occupato da
+> **ID corrected on 2026-08-04.** This entry had been created as `FT-026`, an ID already occupied by
 > Saeki 2011. Rinumerata a `FT-029`; il wikilink `[[full_text_queue_current#FT-026]]` nel
-> discovery ledger punta correttamente alla voce Saeki e non va toccato.
+> discovery ledger points correctly to the Saeki entry and must not be touched.
 **Title:** WWOX developmental and epileptic encephalopathy: Understanding the epileptology and the mortality risk
 **Surface:** PMID 36779245 · `structured` · sentinel `clean` · PMID36779245_Oliver2023_PMC.xml
 **Priority:** **HIGH**
-**Why:** è la fonte di [[claim_registry_current#CLAIM 017]] (spettro WOREE↔SCAR12) e del `p = .0085` citato da [[claim_registry_current#CLAIM 033]]. Una lettura **completa** renderebbe lo spettro esportabile verso DisMech e darebbe al modulo condiviso l'evidenza che gli manca — oggi il routing verso entrambe le entry poggia su una claim che non può essere esportata.
-**Current status:** 🟡 **letto parzialmente** il 2026-08-04, receipt `FTR-20260804-36779245-01`, `evidence_depth: partial_fulltext_read`. Testo JATS letto per intero (abstract, introduzione, metodi, risultati, discussione, Tabelle 1 e 3); **le quattro figure sono disponibili solo come didascalie** e due supplementary non sono stati recuperati. Figura 4 *è* l'analisi di sopravvivenza e Figura 3 la mappa delle varianti: giudicarle dalla didascalia è il fallimento per cui esiste il valore `captions_only`. Tentativi falliti: pacchetto OA PMC (404), OA PDF (404), URL immagine `/bin/` (301 non risolto), endpoint PDF Europe PMC (404).
-**Aggiornamento 2026-08-04 — le figure sono state recuperate e ispezionate.** Il blocco non era
-l'accesso, era la rotta. Tutte e quattro le immagini si ottengono da
+**Why:** it is the source of [[claim_registry_current#CLAIM 017]] (WOREE↔SCAR12 spectrum) and of the `p = .0085` cited by [[claim_registry_current#CLAIM 033]]. A **complete** read would make the spectrum exportable to DisMech and would give the shared module the evidence it lacks — today the routing to both entries rests on a claim that cannot be exported.
+**Current status:** 🟡 **partially read** on 2026-08-04, receipt `FTR-20260804-36779245-01`, `evidence_depth: partial_fulltext_read`. JATS text read in full (abstract, introduction, methods, results, discussion, Tables 1 and 3); **the four figures are available only as captions** and two supplementary files were not retrieved. Figure 4 *is* the survival analysis and Figure 3 the variant map: judging them from the caption is the failure for which the value `captions_only` exists. Failed attempts: PMC OA package (404), OA PDF (404), image URL `/bin/` (301 not resolved), Europe PMC PDF endpoint (404).
+**Update 2026-08-04 — the figures have been retrieved and inspected.** The block was not
+access, it was the route. All four images are obtained from
 `https://pmc.ncbi.nlm.nih.gov/articles/instance/<PMCID-senza-PMC>/bin/<file>.jpg`, con il PMCID
 risolto via `elink.fcgi?dbfrom=pubmed&db=pmc&id=<PMID>` — non dal nome host provato in
-precedenza, che restituiva 301. La rotta è stata trovata usandola su un altro paper
-(PMID 39507621) e poi riprovata qui: **la lezione riutilizzabile è che un 301/404 su una rotta
+before, which returned 301. The route was found by using it on another paper
+(PMID 39507621) and then retried here: **the reusable lesson is that a 301/404 on an image
 immagine non è un verdetto di indisponibilità, ed era stato registrato come tale.**
 Contenuto letto dalle immagini, non dalle didascalie: **Fig. 4A** ordina la sopravvivenza
 null/missenso > missenso/missenso > null/null, con bande di confidenza ampiamente sovrapposte
-fra i primi due — e il `p = .0085` è un log-rank **a tre gruppi**, non un confronto a coppie;
-**Fig. 4B** dà `p = .65` sull'esordio delle crisi, cioè il gruppo genotipico **non** predice
+between the first two — and the `p = .0085` is a **three-group** log-rank, not a pairwise comparison;
+**Fig. 4B** gives `p = .65` on seizure onset, that is, the genotype group does **not** predict
 l'età d'esordio; **Fig. 3** colloca le due missenso associate a SCAR12 (p.Pro47Thr esone 2,
-p.Gly372Arg esone 9) alle estremità opposte della proteina; **Fig. 1C** documenta una semiologia
+p.Gly372Arg exon 9) at the opposite ends of the protein; **Fig. 1C** documents a lateralising
 focale lateralizzante; **Fig. 2** mostra atrofia fronto-temporale e ippocampale, atrofia del
-nervo ottico, anomalie della sostanza bianca e corpo calloso sottile.
+optic nerve atrophy, white-matter abnormalities and thin corpus callosum.
 **Supplementary: confermati non disponibili.** `s001.docx` e `s002.xlsx` rispondono 200 ma
 servono HTML, non i documenti. `unavailable` non impedisce un receipt completo.
 **✅ CHIUSA il 2026-08-04.** Receipt `FTR-20260804-36779245-02`,
 `evidence_depth: complete_fulltext_read`, 20 `verbatim_locators`, manifest
 [`PMID36779245.json`](deepdive_manifests/PMID36779245.json). Copertura: testo, Tabelle 1–3 e
-tutte e 4 le figure `read`; supplementary `unavailable` (verificato: HTTP 200 che serve HTML).
-**Correzione editoriale del 24 marzo 2023** presa in conto — riguarda la colonna 9 di Tabella 1,
+all 4 figures `read`; supplementary `unavailable` (verified: HTTP 200 that serves HTML).
+**Editorial correction of 24 March 2023** taken into account — it concerns column 9 of Table 1,
 cioè il Paziente 9: qualunque lettura di quella tabella deve usare i valori corretti.
-**Il risultato che cambia il modello:** il paper afferma esplicitamente che **non esiste
+**The result that changes the model:** the paper states explicitly that **there is no
 evidenza di un fenotipo "intermedio"** — vedi le tre commit candidate su
 [[claim_registry_current#CLAIM 017]] e [[claim_registry_current#CLAIM 033]] in
 [`locator_contract_live_test.md`](../analysis/locator_contract_live_test.md).
@@ -549,14 +549,14 @@ evidenza di un fenotipo "intermedio"** — vedi le tre commit candidate su
 **Title:** WWOX and severe autosomal recessive epileptic encephalopathy: first case in the prenatal period
 **Surface:** PMID 25716914 · `absent`
 **Priority:** **MEDIA-ALTA**
-**Why:** Teplyshova 2024 registra **assenza di attività motoria fetale nell'ultimo mese di
-gravidanza** e attribuisce alla letteratura l'idea che le varianti WWOX disturbino lo sviluppo
-del sistema nervoso già in fase embrionale. Questo è il caso a presentazione prenatale, cioè il
+**Why:** Teplyshova 2024 records **absence of fetal motor activity in the last month of
+pregnancy** and attributes to the literature the idea that WWOX variants disturb the development
+of the nervous system already at the embryonic stage. This is the case with prenatal presentation, that is the
 test diretto di quell'attribuzione: o la sostiene con un dato indipendente, o mostra che poggia
-su un singolo caso. Rilevante per la finestra temporale d'insorgenza, che vincola qualsiasi
+on a single case. Relevant to the time window of onset, which constrains any
 ipotesi di intervento precoce.
 **Come è emerso:** enumerando la lista dei riferimenti di PMID 39507621. Assente da
-`paper_registry_current`, dalla coda full-text e dal tracking log — LEGEND non l'aveva mai visto.
+`paper_registry_current`, from the full-text queue and from the tracking log — LEGEND had never seen it.
 **Current status:** ⬜ non recuperato, non letto.
 
 ---
@@ -567,11 +567,11 @@ ipotesi di intervento precoce.
 **Surface:** PMID 32051108 · `absent`
 **Priority:** **MEDIA**
 **Why:** caso a eterozigosi composta, cioè la classe genotipica intermedia (null/missenso) che
-in Oliver 2023 Fig. 4A mostra la sopravvivenza **migliore** delle tre. Ogni caso indipendente in
-quella classe conta, perché è quella su cui le bande di confidenza sono più larghe e la
+in Oliver 2023 Fig. 4A shows the **best** survival of the three. Every independent case in
+that class counts, because it is the one on which the confidence bands are widest and the
 lettura del gradiente è meno solida.
 **Come è emerso:** stessa enumerazione di FT-030. Mai visto da LEGEND.
-**Priorità alzata il 2026-08-04:** compare **anche** nella lista riferimenti di Oliver 2023
+**Priority raised on 2026-08-04:** it **also** appears in the reference list of Oliver 2023
 ([[paper_registry_current#PAPER 018]]). Due paper indipendenti lo citano e LEGEND non l'aveva
 mai visto — la doppia citazione non duplica la voce, ne alza la priorità. Lo stesso vale per
 FT-030.
@@ -582,75 +582,75 @@ FT-030.
 ## FT-032
 **Papers:** PMID 30094525 · PMID 35573960 · PMID 26345274 · PMID 17360458 · PMID 11719429 — i 5
 riferimenti gene-diretti di [[paper_registry_current#PAPER 018]] (Oliver 2023) assenti da
-registry, coda e tracking log. *(Gli ID erano già nella tabella qui sotto; qui salgono sulla
+registry, queue and tracking log. *(The IDs were already in the table below; here they move up to the
 riga di identità, dove un dedup li può leggere.)*
 **Surface:** PMID 30094525 · `absent`  ·  PMID 35573960 · `absent`  ·  PMID 26345274 · `absent`  ·  PMID 17360458 · `pdf_only` · sentinel `SUSPECT` · PMID17360458_Aqeilan2007.pdf  ·  PMID 11719429 · `absent`
 **Priority:** **MEDIA-ALTA** — sui primi due, **ALTA**.
 
-| PMID | Anno | Sede | Titolo | Perché |
+| PMID | Year | Venue | Title | Why |
 |---|---|---|---|---|
-| 30094525 | 2018 | *Neurol Sci* | WWOX-associated encephalopathies: identification of the phenotypic spectrum and the resulting genotype-phenotype correlation | è **la** correlazione genotipo-fenotipo pre-Oliver: serve per sapere se il "range intermedio" che Teplyshova 2024 attribuisce alla letteratura nasce qui, e se Oliver lo stia contraddicendo o correggendo |
-| 35573960 | 2022 | *Front Pediatr* | A phenotypic-driven approach for the diagnosis of WOREE syndrome | approccio diagnostico fenotipo-guidato; tocca direttamente la questione se il fenotipo predica la classe genotipica — che Oliver Fig. 4B nega sull'asse dell'esordio |
-| 26345274 | 2015 | *Am J Med Genet A* | Severe CNS involvement in WWOX mutations: description of five new cases | cinque casi nella serie storica su cui poggia la statistica di mortalità |
+| 30094525 | 2018 | *Neurol Sci* | WWOX-associated encephalopathies: identification of the phenotypic spectrum and the resulting genotype-phenotype correlation | it is **the** pre-Oliver genotype-phenotype correlation: needed to know whether the "intermediate range" that Teplyshova 2024 attributes to the literature originates here, and whether Oliver is contradicting or correcting it |
+| 35573960 | 2022 | *Front Pediatr* | A phenotypic-driven approach for the diagnosis of WOREE syndrome | phenotype-guided diagnostic approach; it touches directly the question of whether the phenotype predicts the genotype class — which Oliver Fig. 4B denies on the onset axis |
+| 26345274 | 2015 | *Am J Med Genet A* | Severe CNS involvement in WWOX mutations: description of five new cases | five cases in the historical series on which the mortality statistics rest |
 | 17360458 | 2007 | *PNAS* | Targeted deletion of Wwox reveals a tumor suppressor function | il knockout murino originale — fonte primaria per il modello animale |
-| 11719429 | 2001 | *Cancer Res* | WWOX, the FRA16D gene, behaves as a suppressor of tumor growth | il paper fondativo del gene. Parità delle fonti: è oncologia, ed è la biologia molecolare di WWOX alla sorgente |
+| 11719429 | 2001 | *Cancer Res* | WWOX, the FRA16D gene, behaves as a suppressor of tumor growth | the founding paper of the gene. Parity of sources: it is oncology, and it is the molecular biology of WWOX at the source |
 
-**Come sono emersi:** enumerando i 50 riferimenti di Oliver 2023 — 26 gene-diretti con PMID, 19
-già nel registry, **7 no**. Un tasso di mancanza del 27% sulla bibliografia di un paper già in
+**How they emerged:** by enumerating the 50 references of Oliver 2023 — 26 gene-direct with a PMID, 19
+already in the registry, **7 not**. A miss rate of 27% on the bibliography of a paper already in the
 registry come fonte di tre claim.
 
-**🔴 AGGIORNAMENTO DI PRIORITÀ — 2026-09-21: `26345274` sale a PRIORITÀ MASSIMA di questa voce, e va
-per acquisizione umana, non per rotta automatica.** Nessun PMCID (metadati PubMed verificati:
+**🔴 UPDATE of priority — 2026-09-21: `26345274` rises to HIGHEST priority of this entry, and goes
+for human acquisition, not by an automatic route.** No PMCID (PubMed metadata verified:
 `{pmid: 26345274, doi: 10.1002/ajmg.a.37363}`, nessun campo `pmc`). Registrato come **`A8`** in
 [`acquisition_packet_20260920.md`](acquisition_packet_20260920.md).
 
-⚠️ **Quanto segue viene dai METADATI PubMed, non da una lettura. Nessuna ricevuta è stata scritta.**
+⚠️ **What follows comes from the PubMed METADATA, not from a read. No receipt has been written.**
 
-**La ragione è una convergenza che questo repository non possiede ancora.**
+**The reason is a convergence that this repository does not yet possess.**
 [[claim_registry_current#CLAIM 039]] registra, nel ratto `lde/lde`, un'andatura atassica **penetrante
 al 95%** con **cervelletto istologicamente indenne** — e la sua domanda aperta è esplicitamente
-anatomica: l'atassia *"non ha spiegazione strutturale"*. L'abstract di questo case series riporta,
+anatomical: the ataxia *"has no structural explanation"*. The abstract of this case series reports,
 **nell'uomo**, *"a characteristic pattern of neurodegeneration in which the **cerebellum is
-spared**"*, accanto a perdita di volume della sostanza bianca periventricolare e atrofia del corpo
+spared**"*, alongside volume loss of the periventricular white matter and atrophy of the corpus
 calloso, con degenerazione selettiva del **nucleo mediodorsale del talamo** in un paziente. **Due
 specie, due modalità, un enunciato sul cervelletto che il repository non ha mai letto.**
 
-🔴 **RETTIFICA, stesso giorno, prima che questa voce potesse propagarsi.** Una prima stesura diceva
-«**lo stesso negativo sul cervelletto**». **È ritirata.** Più tardi nella stessa sessione,
+🔴 **RECTIFICATION, same day, before this entry could propagate.** A first draft said
+«**the same negative on the cerebellum**». **It is withdrawn.** Later in the same session,
 `PMID 35573960` (Riva *et al.*, *Front Pediatr* 2022, **letto integralmente**, ricevuta
-`FTR-20260921-35573960-01`) riporta, **in prosa e quindi aggiudicabile**, che il suo paziente WOREE
-biallelico-null aveva **un verme inferiore piccolo già a 7 giorni**, *"inferior cerebellar vermis
+`FTR-20260921-35573960-01`) reports, **in prose and therefore adjudicable**, that its WOREE patient,
+biallelic-null, had **a small inferior vermis already at 7 days**, *"inferior cerebellar vermis
 hypoplasia"* a 2 anni e 4 mesi, e *"mild signal alterations … at the level of the pons and dentate
 nuclei"*; e, a livello di letteratura, che *"corpus callosum hypoplasia, progressive cerebral
 atrophy, **cerebellar vermis hypoplasia**, and white matter hyperintensity … **have been described
 in most cases**."*
 
-**Quindi «il cervelletto è risparmiato nella WWOX-DEE» non è sostenibile come enunciato generale e
-non va portato come tale.** ⚠️ **Ma i due enunciati non sono lo stesso enunciato e non vanno messi a
-punteggio l'uno contro l'altro:** un'**ipoplasia vermiana mediana alla RM** in un lattante umano è
-un'affermazione di volume sulla linea mediana; `CLAIM 039` afferma che nel ratto `lde/lde` il
+**Therefore «the cerebellum is spared in WWOX-DEE» is not tenable as a general statement and
+must not be carried as such.** ⚠️ **But the two statements are not the same statement and must not be
+scored against each other:** a **midline vermian hypoplasia on MRI** in a human infant is
+a statement of volume on the midline; `CLAIM 039` states that in the `lde/lde` rat the
 **cervelletto non mostra alterazioni patologiche marcate all'istologia** mentre l'atassia è
 penetrante al 95%. Un verme ipoplasico e una corteccia cerebellare indenne al microscopio ottico
-**possono essere entrambi veri**. La domanda aperta di `CLAIM 039` resta aperta, e `26345274` va
-acquisito proprio per sapere **quale** delle due affermazioni i suoi autori stessero facendo.
+**can both be true**. The open question of `CLAIM 039` stays open, and `26345274` must be
+acquired precisely to know **which** of the two statements its authors were making.
 
-⚠️ **E il modo della frase va letto prima di importarla.** Gli autori scrivono *"**We suggest** that
+⚠️ **And the mood of the sentence must be read before importing it.** The authors write *"**We suggest** that
 neuroimaging in these patients reveals a characteristic pattern … that **could** help with early
-diagnosis"*. È una **proposta**, non un reperto. Per il modo di fallimento registrato lo stesso
+diagnosis"*. It is a **proposal**, not a finding. Because of the failure mode recorded the same
 giorno (re-voicing interrogativo→dichiarativo, ricevuta `FTR-20260921-25238782-01`), **va portato
-come suggerimento**: *«il cervelletto è risparmiato nella WWOX-DEE»* non è ciò che la fonte dice.
-🔴 **Nessuna modifica a `CLAIM 039` è stata fatta, e nessuna va fatta su questa base**: un abstract
+as a suggestion**: *«the cerebellum is spared in WWOX-DEE»* is not what the source says.
+🔴 **No change to `CLAIM 039` has been made, and none is to be made on this basis**: an abstract
 non è una lettura.
 
-**Seconda ragione, indipendente dalla prima:** i cinque pazienti sono omozigoti per **lo stesso
+**Second reason, independent of the first:** the five patients are homozygous for **the same
 allele canonico di sito accettore, `NM_016373.3:c.606-1G>A`** — la **stessa classe** dell'allele di
 sito accettore del genotipo di riferimento — da due famiglie consanguinee risultate imparentate
-all'aplotipo, e **tutti e cinque sono morti prima del terzo compleanno**. Fenotipo: microcefalia
+on the haplotype, and **all five died before their third birthday**. Phenotype: progressive
 progressiva, spasticità **nei primi 3 mesi**, epilessia intrattabile, grave scarsa crescita,
 ritardo profondo, retinopatia in 2 su 5.
 
-**Terza ragione, a costo zero:** gli autori sono **lo stesso gruppo di Riyadh** di `A7`
-(`PMID 25416187`, Tabarki / Al Hashem). La review di `A7` con ogni probabilità cita questa serie:
+**Third reason, at zero cost:** the authors are **the same Riyadh group** as `A7`
+(`PMID 25416187`, Tabarki / Al Hashem). The review of `A7` in all probability cites this series:
 **due voci del pacchetto, una sola richiesta.**
 **Current status:** ⬜ nessuno recuperato, nessuno letto.
 
@@ -658,15 +658,15 @@ ritardo profondo, retinopatia in 2 su 5.
 
 ## FT-033
 **Paper:** DOI 10.1093/brain/awm078 — Gribaa M et al. 2007, *Brain* 130(7):1921–1928
-(riferimento 4 di [[paper_registry_current#PAPER 014]]). *Nessun PMID nelle fonti locali: la voce
-è pre-WWOX e assente dal seed PubMed WWOX, quindi il DOI è l'identificatore, non un ripiego.*
+(reference 4 of [[paper_registry_current#PAPER 014]]). *No PMID in the local sources: the entry
+is pre-WWOX and absent from the PubMed WWOX seed, so the DOI is the identifier, not a fallback.*
 **Title:** A new form of childhood onset, autosomal recessive spinocerebellar ataxia and epilepsy is localized at 16q21-q23
 **Surface:** `unjoined` — This entry supplies a DOI only. The local corpus uses PMIDs and cannot join this record.
 **Priority:** **ALTA**
-**Why:** è **l'origine di SCAR12** — lo studio di linkage che definisce l'entità prima ancora
-che WWOX fosse identificato come il gene (Mallaret 2014). Tutto il polo mite dello spettro
-poggia su questa descrizione, e LEGEND non l'ha mai letta: sta usando SCAR12 come categoria
-senza aver visto il documento che la costituisce. Rilevante per
+**Why:** it is **the origin of SCAR12** — the linkage study that defines the entity even before
+WWOX was identified as the gene (Mallaret 2014). The whole mild pole of the spectrum
+rests on this description, and LEGEND has never read it: it is using SCAR12 as a category
+without having seen the document that constitutes it. Relevant to
 [[claim_registry_current#CLAIM 017]] e [[claim_registry_current#CLAIM 008]].
 **Come è emerso:** enumerazione dei 47 riferimenti di Gao 2025.
 **Current status:** ⬜ non recuperato, non letto.
@@ -678,24 +678,24 @@ senza aver visto il documento che la costituisce. Rilevante per
 **Surface:** `unjoined` — This entry supplies a DOI only. The local corpus uses PMIDs and cannot join this record.
 DOI 10.1684/epd.2017.0924 · DOI 10.1007/s12035-023-03346-3 · DOI 10.21203/rs.3.rs-1682290/v1 —
 i restanti 6 riferimenti gene-diretti di [[paper_registry_current#PAPER 014]] ignoti a LEGEND.
-*(Come per `FT-032`: gli ID erano nella tabella, non sulla riga di identità. La nota sul metodo
-qui sotto — «un audit con una sola chiave sovrastima i propri risultati» — vale anche qui: una
-voce che tiene gli ID solo in tabella è invisibile a un dedup che legge la riga `Paper:`.)*
+*(As for `FT-032`: the IDs were in the table, not on the identity line. The note on method
+below — «an audit with a single key overestimates its own results» — applies here too: an
+entry that keeps the IDs only in a table is invisible to a dedup that reads the `Paper:` line.)*
 
-| Rif. | Anno | DOI | Titolo | Perché |
+| Ref. | Year | DOI | Title | Why |
 |---|---|---|---|---|
-| 46 | 2021 | 10.1165/rcmb.2020-0145OC | Cigarette smoke and e-cigarette vapor downregulate lung WWOX expression, associated with increased severity of murine ARDS | **il seed di repurposing.** Gao propone antinfiammatori per le complicanze respiratorie WWOX-null appoggiandosi a questo e ai rif. 45/47. Il 45 (Singla 2017) LEGEND ce l'ha; questo no |
-| 9 | 2023 | 10.7759/cureus.46216 | Respiratory dysfunction in epileptic encephalopathies: insights and challenges | l'altro pilastro dell'asse respiratorio, che in Gao è una delle tre sole associazioni significative |
-| 26 | 2019 | 10.1002/ana.25619 | The genetic landscape of epilepsy of infancy with migrating focal seizures | EIMFS è una delle sindromi in cui Oliver classifica WWOX-DEE; qui c'è il panorama genetico completo |
+| 46 | 2021 | 10.1165/rcmb.2020-0145OC | Cigarette smoke and e-cigarette vapor downregulate lung WWOX expression, associated with increased severity of murine ARDS | **the repurposing seed.** Gao proposes anti-inflammatories for the WWOX-null respiratory complications, leaning on this one and on refs. 45/47. 45 (Singla 2017) LEGEND has; this one it does not |
+| 9 | 2023 | 10.7759/cureus.46216 | Respiratory dysfunction in epileptic encephalopathies: insights and challenges | the other pillar of the respiratory axis, which in Gao is one of only three significant associations |
+| 26 | 2019 | 10.1002/ana.25619 | The genetic landscape of epilepsy of infancy with migrating focal seizures | EIMFS is one of the syndromes in which Oliver classifies WWOX-DEE; here is the complete genetic landscape |
 | 41 | 2017 | 10.1684/epd.2017.0924 | Practical clues for diagnosing WWOX encephalopathy | indizi diagnostici pratici — utile alla domanda "il fenotipo predice la classe genotipica?" |
-| 24 | 2023 | 10.1007/s12035-023-03346-3 | Whole-genome sequencing among Kazakhstani children with early-onset epilepsy | coorte non occidentale: contrasta il bias di ascertainment che Gao dichiara su di sé |
+| 24 | 2023 | 10.1007/s12035-023-03346-3 | Whole-genome sequencing among Kazakhstani children with early-onset epilepsy | non-Western cohort: it counters the ascertainment bias that Gao declares about itself |
 | 29 | 2022 | 10.21203/rs.3.rs-1682290/v1 | Compound heterozygous deletions of WWOX caused a WOREE syndrome (**preprint**) | preprint: solo osservazione, non può superare `in observation` |
 
-**Nota sul metodo, da registrare.** Il primo controllo su questa bibliografia era **su DOI** e
-dava 12 ignoti. Cinque erano stati accodati poche ore prima da Oliver e Teplyshova e registrati
+**Note on method, to be recorded.** The first check on this bibliography was **on DOI** and
+gave 12 unknown. Five had been queued a few hours earlier from Oliver and Teplyshova and recorded
 **per PMID**: la chiave singola non li vedeva. Rifatto su entrambe le chiavi → 7.
 **Un audit di bibliografia con una sola chiave sovrastima i propri risultati, e li sovrastima
-nella direzione che lo lusinga.**
+in the direction that flatters it.**
 **Current status:** ⬜ nessuno recuperato, nessuno letto.
 
 ---
@@ -707,14 +707,14 @@ nella direzione che lo lusinga.**
 **Priority:** **MEDIA-ALTA**
 **Why:** il receipt `FTR-20260804-40875931-02` è `partial_fulltext_read` per una ragione
 precisa, non generica: **eTable 1** contiene i dati grezzi per caso (le 18 risposte binarie e
-le classificazioni di variante) e **Figura 2B** è la griglia 44 × 18 da cui Tabella 2 è
-calcolata. Senza, due cose non si possono verificare: (a) l'identità del **quinto individuo
-senza crisi** — il testo ne nomina quattro ma riporta crisi in 45/50, quindi ce n'è uno non
+the variant classifications) and **Figure 2B** is the 44 × 18 grid from which Table 2 is
+computed. Without them, two things cannot be verified: (a) the identity of the **fifth individual
+without seizures** — the text names four but reports seizures in 45/50, so there is one not
 nominato, e con M/M a n=6 un singolo individuo sposta la proporzione di 17 punti sul `p=0.016`;
 (b) se le tre associazioni significative reggano a una riclassificazione **funzionale** invece
-che sintattica delle varianti.
+rather than a syntactic one of the variants.
 **Next action:** eTable 1 è supplementary di *Neurology*; serve accesso istituzionale o
-richiesta agli autori (i dati grezzi sono dichiarati disponibili su richiesta al
+request to the authors (the raw data are declared available on request from the
 corresponding author).
 **Current status:** ⬜ non recuperato.
 
@@ -726,13 +726,13 @@ corresponding author).
 **Title:** Common chromosomal fragile site FRA16D sequence: identification of the FOR gene spanning FRA16D
 **Surface:** PMID 10861292 · `absent`
 **Priority:** **MEDIA**
-**Why:** è la caratterizzazione di sequenza del sito fragile che **contiene** WWOX. Parità delle
-fonti: è un lavoro di genomica del cancro del 2000, e per LEGEND è il documento che descrive
-*perché* questo locus si rompe. Rilevante per l'interpretazione delle CNV, che in
-[[paper_registry_current#PAPER 014]] sono il 31% delle varianti e si concentrano sull'esone 6.
+**Why:** it is the sequence characterisation of the fragile site that **contains** WWOX. Parity of
+sources: it is a cancer genomics work from 2000, and for LEGEND it is the document that describes
+*why* this locus breaks. Relevant to the interpretation of the CNVs, which in
+[[paper_registry_current#PAPER 014]] are 31% of the variants and concentrate on exon 6.
 **Come è emerso:** enumerazione dei 66 riferimenti di Cheng 2020 — 27 gene-diretti con PMID, **26
-già nel corpus**. Il tasso di copertura del 96% su quest'asse contrasta con le tre letture
-cliniche precedenti, che avevano trovato 7 o più lacune ciascuna: **la densità del corpus non è
+already in the corpus**. The coverage rate of 96% on this axis contrasts with the three earlier
+clinical reads, which had found 7 or more gaps each: **the density of the corpus is not
 uniforme, è alta sul meccanismo murino e bassa sulle coorti cliniche.**
 **Current status:** ⬜ non recuperato, non letto.
 
@@ -743,13 +743,13 @@ uniforme, è alta sul meccanismo murino e bassa sulle coorti cliniche.**
 **Title:** miR-221-5p and miR-186-5p are the critical bladder cancer derived exosomal miRNAs in natural killer cell dysfunction
 **Surface:** PMID 36499501 · `absent`
 **Priority:** **MEDIA-ALTA**
-**Why:** è il riferimento **più vicino all'asse** del paper che lo cita e l'unico dei 29
+**Why:** it is the reference **closest to the axis** of the paper that cites it and the only one of the 29
 riferimenti gene-/asse-diretti di PMID 37519886 **assente da ogni file LEGEND** — registro
 paper, tracking log, batch queue, coda full-text e discovery ledger. Dà a miR-186-5p una
-biologia misurata (miRNA esosomiale che induce disfunzione delle cellule NK in BLCA) là dove
+measured biology (exosomal miRNA that induces NK cell dysfunction in BLCA) where
 Kołat 2023 gli dà solo un ruolo predetto in una rete ceRNA. Se WWOX-loss alza miR-186-5p, il
 percorso verso l'evasione immunitaria è meglio sostenuto dell'asse ceRNA del titolo; e la
-direzione conta anche per capire *quale* metà dell'asse valga la pena inseguire.
+direction also matters for understanding *which* half of the axis is worth pursuing.
 **Come è emerso:** enumerazione dei 80 riferimenti di Kołat 2023 durante la lettura completa del
 2026-08-05 (receipt `FTR-20260805-37519886-01`), poi cross-query meccanica dei 29 PMID
 gene-/asse-diretti contro le registry: 19 nel registro paper, 9 solo in `batch_queue.md`,
@@ -765,16 +765,16 @@ adulta. Va letto come `DISCOVERY_ONLY`, non come candidato canonico.
 **Title:** Delineating WWOX protein interactome by tandem affinity purification-mass spectrometry: identification of top interactors and key metabolic pathways involved
 **Surface:** PMID 30619736 · letto integralmente il 2026-09-13
 **Priority:** **ALTA**
-**Why:** è la **sorgente dell'arco WWOX·UPF1** su cui poggia [[discovery_ledger_current#DL-MECH-069 — 🔑 L'efficienza dell'NMD potrebbe essere **WWOX-dipendente**, e questo tocca sia l'allele di sito accettore sia l'esperimento disegnato per caratterizzarlo|DL-MECH-069]]:
-l'interazione WW1 ↔ ¹⁰⁰⁵PPGY¹⁰⁰⁸ di UPF1, cioè il ponte fra WWOX e il macchinario NMD che
-decide il destino del trascritto PTC dell'allele di sito accettore. Il record è già nel registro
-paper e **è citato come premessa** nel discovery ledger, ma **non ha alcuna ricevuta di
-lettura**: è esattamente la forma di debito che il ratchet `unread_premise` esiste per rendere
-visibile. Da leggere prima che `DL-MECH-069` possa salire di stato — servono la stechiometria
+**Why:** it is the **origin of the WWOX·UPF1 arc** on which rests [[discovery_ledger_current#DL-MECH-069 — 🔑 L'efficienza dell'NMD potrebbe essere **WWOX-dipendente**, e questo tocca sia l'allele di sito accettore sia l'esperimento disegnato per caratterizzarlo|DL-MECH-069]]:
+the WW1 ↔ ¹⁰⁰⁵PPGY¹⁰⁰⁸ interaction of UPF1, that is the bridge between WWOX and the NMD machinery that
+decides the fate of the PTC transcript of the acceptor-site allele. The record is already in the paper
+registry and **is cited as a premise** in the discovery ledger, but **has no read
+receipt**: it is exactly the form of debt that the `unread_premise` ratchet exists to make
+visible. To be read before `DL-MECH-069` can move up in status — what is needed is the stoichiometry
 dell'interazione, i controlli di specificità, e se UPF1 compaia con altri componenti del
 complesso EJC/NMD.
 **Come è emerso:** durante la lettura di PMID 37519886, che importa l'arco senza misurarlo.
-**Current status:** ✅ **CHIUSA — letta integralmente il 2026-09-13**, receipt `FTR-20260913-30619736-01`, `complete_fulltext_read`, nessuna sezione `not_read`. Le tre domande che la tenevano aperta hanno risposta: specificità (score 0,243, CRAPome 0,08, rango 23 di 216), ingaggio di WW1 (**non misurato** — solo hit di pattern), stechiometria (**nessuna**), altri componenti EJC/NMD (**nessuno**). `DL-MECH-069` corretto di conseguenza il 2026-09-14.
+**Current status:** ✅ **CLOSED — read in full on 2026-09-13**, receipt `FTR-20260913-30619736-01`, `complete_fulltext_read`, no section `not_read`. The three questions that kept it open have an answer: specificity (score 0.243, CRAPome 0.08, rank 23 of 216), engagement of WW1 (**not measured** — only pattern hits), stoichiometry (**none**), other EJC/NMD components (**none**). `DL-MECH-069` corrected accordingly on 2026-09-14.
 
 ---
 
@@ -784,9 +784,9 @@ complesso EJC/NMD.
 in a Rat Model of Lethal Dwarfism with Epilepsy
 **Surface:** PMID 31340538 · `structured` · sentinel `clean` · PMID31340538_Tochigi2019.xml
 **Priority:** **ALTA**
-**Why:** è il primario animale direttamente citato dalla review per sviluppo corticale e
-ipomielinizzazione. Il grafo lo usa già come ancora strutturale, ma non esiste ancora un
-receipt completo; deve essere letto prima di estrarre tempistica, autonomia cellulare o
+**Why:** it is the animal primary directly cited by the review for cortical development and
+hypomyelination. The graph already uses it as a structural anchor, but there is not yet a
+complete receipt; it must be read before extracting timing, cell autonomy or
 mediazione lipidico/traffico.
 **Come è emerso:** multi-hop e horizontal pass di PMID 33255508, receipt
 `FTR-20260806-33255508-01`, `DL-MECH-070`.
@@ -801,17 +801,17 @@ receipt `FTR-20260806-31340538-01`; dossier `fulltext_dossiers/PMID31340538.md`.
 and epilepsy
 **Surface:** PMID 17803050 · `pdf_only` · sentinel `SUSPECT` · PMID17803050_Suzuki2007.html, PMID17803050_Suzuki2007.pdf
 **Priority:** **ALTA**
-**Why:** è il primo primario fenotipico del ratto `lde` e l'unico dei 30 riferimenti
+**Why:** it is the first phenotypic primary of the `lde` rat and the only one of the 30
 WWOX/modello/malattia-diretti di PMID 31340538 assente da paper registry, tracking log, batch
 queue, coda full-text e discovery ledger. Deve portare mortalità, crescita, atassia e
-fenotipo epilettico antecedenti alla mappatura Wwox; il paper 2019 li importa soltanto.
+epileptic phenotype predating the Wwox mapping; the 2019 paper only imports them.
 **Come è emerso:** enumerazione delle 56 referenze durante la lettura completa di PMID
 31340538 (`FTR-20260806-31340538-01`), seguita da cross-query meccanica del corpus.
 **Priorità rivista 2026-08-06:** compare anche come referenza 27 di PMID 19936220, accanto a
-`FT-042`, nella stessa frase di Discussione da cui l'intera premessa "epilettogenesi" del KO
-murino deriva. Va letto insieme a `FT-042`, non dopo. Vedi `DL-MECH-073`.
-**Priorità rivista 2026-08-06 (seconda volta) — MASSIMA.** Dopo la lettura completa di
-`FT-042`, questo non è più un primario di contorno: è la fonte su cui poggia
+`FT-042`, in the same Discussion sentence from which the whole "epileptogenesis" premise of the mouse
+KO derives. It must be read together with `FT-042`, not after. See `DL-MECH-073`.
+**Priority revised 2026-08-06 (second time) — HIGHEST.** After the complete read of
+`FT-042`, this is no longer a side primary: it is the source on which rests
 **interamente** l'affermazione più forte che `FT-042` fa sul meccanismo — *"Normal levels of
 serum constituents **clearly excluded** the possibility that these abnormal excitabilities are
 resulted from a systemic metabolic disorder"* — oltre al 33% di crisi spontanee e al GH
@@ -819,75 +819,75 @@ ipofisario basso. Vedi `DL-MECH-076`.
 **Current status:** ✅ **LETTO INTEGRALMENTE 2026-08-06** — receipt
 `FTR-20260806-17803050-01`; manifest schema-v2 con **32 locator** verificati strict (25 corpo,
 4 tabella, 3 figura), zero gap, zero waiver di sezione; dossier in
-`fulltext_dossiers/PMID17803050.md`. Dieci pagine, sei figure e tre tabelle ispezionate sulle
+`fulltext_dossiers/PMID17803050.md`. Ten pages, six figures and three tables inspected on the
 pagine renderizzate, 35 referenze enumerate. Nessun materiale supplementare esiste.
 **Provenienza:** irrecuperabile da ogni aggregatore — **senza DOI** Unpaywall, OpenAlex e
-Semantic Scholar non sono indirizzabili e non c'è deposito PMC. Full text fornito
+Semantic Scholar cannot be addressed and there is no PMC deposit. Full text supplied
 dall'operatore; layer testuale trascritto verbatim in artefatto HTML locale con separazione
-abstract/corpo dimostrata prima dell'uso — **separazione qui load-bearing**, perché
-l'errore centrale che questa lettura scopre vive in una frase presente **solo nell'abstract**.
+abstract/body demonstrated before use — **separation here load-bearing**, because
+the central error that this read uncovers lives in a sentence present **only in the abstract**.
 🔴 **Esito — verdetto diviso su `FT-042`, e la seconda metà cade.** (1) Il contrasto specifico
 col topo è **confermato**: glucosio, calcio ed elettroliti normali nel ratto. Ma *"clearly
 excluded"* è **sovradimensionato** — BUN ~3.2–3.5× e creatinina significativamente aumentati:
-il ratto è **uremico senza essere ipoglicemico**. Gli autori offrono inoltre una spiegazione
+the rat is **uraemic without being hypoglycaemic**. The authors also offer a competing
 concorrente mai testata (ipercatabolismo e disgregazione muscolare da crisi ripetute, con
 precedente nel ceppo SER) che **compete direttamente con l'ipotesi di acidosi tubulare renale
 costruita per il topo**. Vedi `DL-MECH-077`. (2) 🔴 L'attribuzione del nanismo al GH ipofisario
-basso è **refutata dalla fonte stessa**: la differenza **non è significativa** e il paper
+low is **refuted by the source itself**: the difference **is not significant** and the paper
 conclude che il nanismo *"cannot be explained solely by low levels of plasma GH"*. La frase
-non qualificata esiste **solo nell'abstract** di questo paper. Vedi `DL-MECH-078`.
-**Nota di metodo:** il 2026-08-06 l'operatore aveva fornito prima il solo abstract, registrato
+unqualified exists **only in the abstract** of this paper. See `DL-MECH-078`.
+**Method note:** on 2026-08-06 the operator had first supplied only the abstract, recorded
 come `abstract_only` **senza receipt**. Se fosse stato accettato come lettura, "GH ridotto"
 sarebbe entrato nel modello come dato — e non lo è. Correzioni isolate in
 `staging/commit_candidate_20260806_17803050.md`.
 
-**🔴 RIAPERTO 2026-08-09 — LA SUPERFICIE TESTUALE DI QUESTA LETTURA È RIFIUTATA.**
-**Questa lettura è ora nello stesso stato di `FT-044` (PMID 33914858).**
+**🔴 REOPENED 2026-08-09 — THE TEXT SURFACE OF THIS READ IS REJECTED.**
+**This read is now in the same state as `FT-044` (PMID 33914858).**
 
 L'artefatto `files/fulltext/PMID17803050_Suzuki2007.html` è una trascrizione del text layer
 del PDF, e quel text layer è difettoso: contiene **34 corruzioni note** in cui un carattere di
-confronto è stato sostituito dal separatore C0 `U+001D`. Il paper stampa `(P < 0.023)`;
+comparison has been replaced by the C0 separator `U+001D`. The paper prints `(P < 0.023)`;
 l'artefatto dice `(P \x1d 0.023)`; il locator persistito dice `(P  0.05)`.
 
-**Perché nessun controllo l'aveva vista.** `_normalise_text` usava `str.split()`, e in Python
+**Why no check had seen it.** `_normalise_text` used `str.split()`, and in Python
 `'\x1d'.isspace()` è `True`: il separatore veniva collassato a spazio su *entrambi* i lati,
-artefatto e citazione normalizzavano alla stessa stringa, e il match usciva timbrato
+artefact and quotation normalised to the same string, and the match came out stamped
 **`strict`** — il livello che significa "sequenza di caratteri dell'autore trovata intatta".
 Il normalizzatore lavava via il difetto che avrebbe dovuto esporre.
 
-**Conseguenza sui 29 locator testuali di questa lettura:** non sono verificabili. Il
+**Consequence on the 29 textual locators of this read:** they are not verifiable. The
 validatore ora rifiuta l'intera superficie (`SUSPECT text surface`) invece di normalizzarla,
-perché ripulire i controlli spalmerebbe il difetto su ogni citazione tratta da lì e le
-citazioni tornerebbero a verificare — contro un documento che non è più il paper.
+because cleaning up the controls would spread the defect over every quotation drawn from there and the
+quotations would verify again — against a document that is no longer the paper.
 
-**🔴 AGGIORNAMENTO 2026-08-09 — i cinque locator corrotti sono AGGIUDICATI sulla pagina.**
+**🔴 UPDATE 2026-08-09 — the five corrupted locators are ADJUDICATED on the page.**
 Verbale e immagini fingerprintate in
 [`page_adjudications/PMID17803050/`](page_adjudications/PMID17803050/README.md). Misura invece
 di stima: i 29 locator stanno su **5 pagine**, 0 non localizzati, e solo **5** hanno
-corruzione *dentro* la citazione; gli altri 24 sono puliti nel proprio span e vanno solo
-ri-ancorati. Cinque rendering, non ventinove, perché `entries[0]` e `entries[1]` sono frasi
+corruption *inside* the quotation; the other 24 are clean within their own span and only need
+re-anchoring. Five renderings, not twenty-nine, because `entries[0]` and `entries[1]` are adjacent
 adiacenti e un solo ritaglio le aggiudica entrambe. Mappature confermate sulla pagina:
 `U+001D`→`<`, `U+000C`→`⁺` in apice, `–`→`⁻` in apice, `q`→`±`.
-**Nessuna delle cinque cambia un valore, una direzione o un verdetto di significatività:**
+**None of the five changes a value, a direction or a significance verdict:**
 `CLAIM 038` e `CLAIM 039` reggono esattamente come scritte. Mancava la capacità di
 *dimostrarle*, non i fatti. Restano da ri-ancorare i 24 puliti e da sostituire la superficie
-dichiarata nel manifest — scrittura canonica, quindi dietro `BATCH_COMMIT`.
+declared in the manifest — a canonical write, therefore behind `BATCH_COMMIT`.
 
 **Nota di metodo, pagata sul campo:** il primo rendering ha usato come ago `significantly (P`
-ed è finito su **un'altra frase** di pagina 2 che porta la stessa corruzione. Avrebbe
-aggiudicato il carattere giusto per il locator sbagliato. È il rischio della prima occorrenza
-documentato in `_quote_matches`, incontrato pochi minuti dopo averlo scritto: **si aggiudica
+and landed on **another sentence** of page 2 that carries the same corruption. It would have
+adjudicated the right character for the wrong locator. It is the first-occurrence risk
+documented in `_quote_matches`, met a few minutes after having written it: **one adjudicates
 su un ago univoco per quel locator**, non sul frammento che contiene il carattere corrotto.
 
-**Debito latente registrato (non lavoro):** tre `.xlsx` sono dichiarati con `kind` testuale in
-due manifest e il validatore non sa leggerli. Nessun locator li nomina, quindi il difetto è
-inerte e fallisce nella direzione sicura — chi ci appoggiasse un locator lo vedrebbe rifiutato
+**Latent debt recorded (not work):** three `.xlsx` are declared with a textual `kind` in
+two manifests and the validator cannot read them. No locator names them, so the defect is
+inert and fails in the safe direction — whoever rested a locator on them would see it rejected
 in scrittura.
 
-**La superficie va RI-DERIVATA dalla fonte, non corretta a mano.** Una correzione manuale su
-34 punti è indistinguibile da una riscrittura e non è verificabile da nulla. Finché non è
+**The surface must be RE-DERIVED from the source, not corrected by hand.** A manual correction on
+34 points is indistinguishable from a rewrite and is not verifiable by anything. Until it is
 ri-derivata, `CLAIM 038` e `CLAIM 039` poggiano su locator non verificabili: le *conclusioni*
-non sono in discussione — restano lette da un umano sul documento — ma la loro **catena di
+are not in question — they remain read by a human on the document — but their **chain of
 prova** sì.
 
 ## FT-042
@@ -896,40 +896,40 @@ prova** sì.
 lethal dwarfism and epilepsy
 **Surface:** PMID 19500159 · `pdf_only` · sentinel `clean` · PMID19500159_Suzuki2009.html, PMID19500159_Suzuki2009.pdf
 **Priority:** **ALTA**
-**Why:** è il primario load-bearing per mappatura della delezione esone 9, mRNA/proteina e
-crisi audiogeniche del modello `lde`. `DL-MECH-026` usa già questi risultati ma il full text
-non ha receipt; Tochigi 2019 li cita, non li rimisura tutti. Va letto prima di usare il 95% di
-penetranza o la causalità genetica come dato di prima mano.
+**Why:** it is the load-bearing primary for mapping of the exon 9 deletion, mRNA/protein and
+audiogenic seizures of the `lde` model. `DL-MECH-026` already uses these results but the full text
+has no receipt; Tochigi 2019 cites them, does not re-measure all of them. It must be read before using the 95%
+penetrance or the genetic causality as first-hand data.
 **Come è emerso:** multi-hop di PMID 31340538 e audit del preesistente `DL-MECH-026`.
-**Priorità rivista 2026-08-06 — ALTA/1:** la lettura completa di `FT-043` ha stabilito che
+**Priority revised 2026-08-06 — HIGH/1:** the complete read of `FT-043` established that
 l'epilettogenesi attribuita al KO murino **non è misurata** in PMID 19936220 e vi entra solo
-come citazione di questo paper (referenza 26). PMID 19500159 non è più "il primario del
-modello ratto": è il **terminale effettivo** di una premessa oggi attribuita a un paper
+as a citation of this paper (reference 26). PMID 19500159 is no longer "the primary of the
+rat model": it is the **actual terminus** of a premise today attributed to a mouse
 murino, su specie e classe allelica diverse (delezione 13 bp esone 9 → frameshift
 C-terminale, non un null; crisi audiogene). Finché non è letto, nessuna formulazione
 canonica può dire che un modello murino Wwox-null "mostra epilettogenesi". Vedi `DL-MECH-073`.
 **Current status:** ✅ **LETTO INTEGRALMENTE 2026-08-06** — receipt
 `FTR-20260806-19500159-01`; manifest schema-v2 con **30 locator** verificati strict (24 corpo,
 2 tabella, 4 figura), zero gap, zero waiver di sezione; dossier in
-`fulltext_dossiers/PMID19500159.md`. Undici pagine, otto figure e due tabelle ispezionate sulle
+`fulltext_dossiers/PMID19500159.md`. Eleven pages, eight figures and two tables inspected on the
 pagine renderizzate, referenze enumerate.
 **Provenienza:** otto tier automatici rifiutati (bronze OA, Cloudflare); full text ottenuto
-dall'operatore per accesso istituzionale. Poiché il paper non esiste in alcuna forma
-strutturata leggibile, il layer testuale del PDF è stato trascritto verbatim in un artefatto
+by the operator through institutional access. Since the paper does not exist in any readable
+structured form, the text layer of the PDF was transcribed verbatim into a local
 HTML locale **con l'abstract racchiuso in un contenitore riconosciuto**, così la separazione
-abstract/corpo di schema-v2 è preservata anziché aggirata — e la separazione è stata dimostrata
-prima dell'uso.
+abstract/body of schema-v2 is preserved rather than circumvented — and the separation was demonstrated
+before use.
 ⚠️ **Supplementari dichiarati `unavailable`, non saltati:** Figure S1/S2, Video S1 e Tabelle
-S1/S2 esistono e sono citati cinque volte. Il recupero ha restituito **HTTP 403** sia
+S1/S2 exist and are cited five times. The retrieval returned **HTTP 403** both
 sull'endpoint supplementi Wiley sia sull'ancora supporting-information, e il PDF non contiene
-allegati. Curve di crescita, sopravvivenza, pesi d'organo e statistica di segregazione sono
-quindi letti solo come i Results li descrivono.
-🔴 **Esito — la premessa non è solo priva di sostegno: il terminale afferma il contrario.**
-Questo paper dichiara in tre punti e in Table 2 che i **topi Wwox-null non hanno epilessia**;
-la riga *Epilepsy* della tabella è compilata solo per `lde/lde`. Il fenotipo del **ratto** è
+attachments. Growth curves, survival, organ weights and segregation statistics are
+therefore read only as the Results describe them.
+🔴 **Outcome — the premise is not only without support: the terminus states the opposite.**
+This paper declares in three places and in Table 2 that the **Wwox-null mice do not have epilepsy**;
+the *Epilepsy* row of the table is filled in only for `lde/lde`. The **rat** phenotype is
 invece solido (95% crisi audiogene, 60% spontanee, 0/14 controlli, spike interictali in tutti i
 mutanti, vacuoli ippocampali 9/9 vs 0/10). Vedi `DL-MECH-075`.
-⚠️ **Aperto:** l'esclusione della causa metabolica sistemica nel ratto (*"clearly excluded"*)
+⚠️ **Open:** the exclusion of the systemic metabolic cause in the rat (*"clearly excluded"*)
 poggia interamente su `FT-041`, non letto, il cui abstract riporta urea, creatinina e fosfato
 **aumentati**. Vedi `DL-MECH-076`. Correzioni isolate in
 `staging/commit_candidate_20260806_19500159.md`.
@@ -943,10 +943,10 @@ poggia interamente su `FT-041`, non letto, il cui abstract riporta urea, creatin
 **Priority:** **ALTA**
 **Why:** è il primario load-bearing per generazione, ricombinazione e fenotipo basale del
 modello knockout usato da PMID 30290271. Hussain 2019 importa quel protocollo e non rimisura
-tutti i passaggi di costruzione/validazione del modello. Il record è già nel corpus ma non ha
-una ricevuta completa; va letto prima di promuovere causalità genetica, specificità del
-controllo o dettagli di generazione come dati di prima mano.
-**Come è emerso:** enumerazione delle 90 referenze durante la lettura completa di PMID
+all the model construction/validation steps. The record is already in the corpus but does not have
+a complete receipt; it must be read before promoting genetic causality, specificity of the
+control or generation details as first-hand data.
+**Come è emerso:** enumeration of the 90 references during the complete read of PMID
 30290271 (`FTR-20260806-30290271-01`) e cross-query dei 20 riferimenti WWOX-/modello-/malattia-diretti.
 **Current status:** ✅ **LETTO INTEGRALMENTE 2026-08-06** — receipt `FTR-20260806-19936220-01`;
 manifest schema-v2 con 23 locator verbatim verificati strict e zero gap; dossier in
@@ -954,8 +954,8 @@ manifest schema-v2 con 23 locator verbatim verificati strict e zero gap; dossier
 immagini + tre tabelle + 28 referenze (28/28 PMID risolti). Nessun materiale supplementare
 esiste; nessuna sezione limitations.
 **Esito:** la premessa importata si spezza. **Morte precoce = confermata di prima mano**
-(43% a 72 h, 77% al giorno 17, 100% prima dello svezzamento; arresto della crescita dal
-giorno 10). 🔴 **Epilettogenesi = non misurata qui in nessuna forma** — nessun EEG, crisi,
+(43% at 72 h, 77% at day 17, 100% before weaning; growth arrest from
+day 10). 🔴 **Epileptogenesis = not measured here in any form** — no EEG, seizures,
 comportamento o istologia cerebrale; l'unica misura cerebrale del paper è il peso in Table 2.
 La catena prosegue verso il ratto *lde* (`FT-042`/`FT-041`). Vedi `DL-MECH-073` e
 `DL-MECH-074`. Correzioni isolate in `staging/commit_candidate_20260806_19936220.md`.
@@ -966,50 +966,50 @@ La catena prosegue verso il ratto *lde* (`FT-042`/`FT-041`). Vedi `DL-MECH-073` 
 **Surface:** PMID 33914858 · `pdf_only` · sentinel `SUSPECT` · PMID33914858_Aqeilan2021.pdf
 **Priority:** **ALTA**
 **Why:** è la fonte primaria di `CLAIM 003` (*consolidated baseline*) — ipomielinizzazione
-non-cell-autonoma da delezione neuronale di Wwox — e il sistema non ne ha mai avuto il testo
-fino al 2026-08-07. Nessuna receipt esiste per questo PMID.
-**Come è emerso:** corpus Aqeilan RI, gruppo 1 della sessione di lettura 2026-08-09.
-**Current status (2026-10-03):** ✅ **LETTO** sull'articolo tipografico e sul supplemento completi forniti dall'operatore — ricevuta `FTR-20261003-33914858-03`, `partial_fulltext_read` (partial full text; video supplementari campionati a fotogrammi, non visionati), manifest `deepdive_manifests/PMID33914858.json` con validatore `MANIFEST STRICT PASS` e 0 lacune, dossier `fulltext_dossiers/PMID33914858.md` parte 2. La sospensione del 2026-08-09 riguardava una superficie testuale non valida: quella diagnosi **regge** anche sul nuovo PDF (il suo layer di testo è rifiutato dallo stesso screen), e la lettura è stata fatta **sulle pagine rese**, non riparando il testo. Lo storico qui sotto è conservato invariato.
+non-cell-autonomous from neuronal deletion of Wwox — and the system never had its text
+until 2026-08-07. No receipt exists for this PMID.
+**Come è emerso:** Aqeilan RI corpus, group 1 of the 2026-08-09 reading session.
+**Current status (2026-10-03):** ✅ **READ** on the complete typeset article and the complete supplement supplied by the operator — receipt `FTR-20261003-33914858-03`, `partial_fulltext_read` (partial full text; supplementary videos sampled by frames, not viewed), manifest `deepdive_manifests/PMID33914858.json` with validator `MANIFEST STRICT PASS` and 0 gaps, dossier `fulltext_dossiers/PMID33914858.md` part 2. The 2026-08-09 suspension concerned an invalid text surface: that diagnosis **holds** on the new PDF too (its text layer is rejected by the same screen), and the read was done **on the rendered pages**, not by repairing the text. The history below is kept unchanged.
 **Current status storico:** 🔴 **LETTURA SOSPESA 2026-08-09 — NESSUNA RECEIPT EMESSA.** La sospensione
 **non** è per budget né per copertura incompleta: è per invalidità della superficie testuale.
 L'estrazione deterministica (PyMuPDF `get_text()`) restituisce dai Methods
 `Results were considered significant when P 5 0.05`, mentre la pagina **stampa** `P < 0.05`
-— dimostrato renderizzando a 600 dpi p. 5 dello stesso PDF. In tutto il documento: **zero
-occorrenze di `<`, `>`, `≤`, `≥`** contro 14 di `P 5 0.0…`; anche `fold change 41.5`
+— demonstrated by rendering p. 5 of the same PDF at 600 dpi. In the whole document: **zero
+occurrences of `<`, `>`, `≤`, `≥`** against 14 of `P 5 0.0…`; also `fold change 41.5`
 (`> 1.5`) e `delta (55 Hz)` (`<5 Hz`, una banda di frequenza). `fitz`, `pdfplumber` e `pypdf`
-concordano tutti e tre sul carattere sbagliato, quindi **incrociare due estrattori non
+all three agree on the wrong character, hence **crossing two extractors does not
 rileva il difetto**.
-**Perché non è stato riparato:** riparare il testo richiede un gate che non esiste ancora, e
-una riparazione non verificata da un gate è indistinguibile da una riscrittura. 🔴 **Il
-meccanismo del difetto NON è stabilito** — l'ipotesi `ToUnicode` è stata testata e falsificata
+**Why it was not repaired:** repairing the text requires a gate that does not exist yet, and
+a repair not verified by a gate is indistinguishable from a rewrite. 🔴 **The
+mechanism of the defect is NOT established** — the `ToUnicode` hypothesis was tested and falsified
 (15 font su 16 non dichiarano alcun `ToUnicode`, e la copertura non discrimina: PMID 42397075
-ha 7/18 ed estrae pulito, PMID 17803050 ha 5/6 ed estrae corrotto). L'unico `DATO` è la
+has 7/18 and extracts clean, PMID 17803050 has 5/6 and extracts corrupted). The only `DATO` is the
 **discrepanza fra pagina renderizzata e testo estratto**. Un guard non può poggiare sulla
-causa finché la causa è ignota: dovrà essere sintomatico e la pagina renderizzata dovrà
+cause as long as the cause is unknown: it will have to be symptomatic and the rendered page will have to
 dirimere. Dettaglio completo e riproduzione in
 [`framework/eval/finding_20260809_text_surface_fidelity.md`](../../../framework/eval/finding_20260809_text_surface_fidelity.md).
 
-**🔴 CORREZIONE APPEND-ONLY 2026-08-09 (seconda passata) — due affermazioni di questa voce
+**🔴 APPEND-ONLY CORRECTION 2026-08-09 (second pass) — two statements of this entry
 erano sbagliate, ed entrambe erano rassicuranti.**
 
 **(a) «Il difetto non ha raggiunto lo stato canonico» era FALSO.** L'ho scritto sulla base di
 un audit che cercava le firme sbagliate: `\x1d` e `P\s*[45]\s*0?\.\d+`. La firma reale che
-domina in questo corpus è il **comparatore assente del tutto** — non sostituito da un altro
+dominates in this corpus is the **comparator absent altogether** — not replaced by another
 carattere, semplicemente sparito. `deepdive_manifests/PMID17803050.json` entries[0] cita
 `«significantly (P  0.05) higher»`, dove il paper stampa `(P < 0.05)`. Il difetto **è dentro
 un manifest persistito**, in una fonte canonica (`PAPER 059`, base di `CLAIM 038`/`CLAIM 039`).
 Il mio «242 stringhe, zero contaminate» era un falso negativo prodotto da una query, non una
-verifica. *Un audit che non trova nulla va sospettato prima di essere creduto: la prima cosa
+verification. *An audit that finds nothing must be suspected before being believed: the first thing
 da verificare è che stesse cercando la cosa giusta.*
 
-**(b) Il sentinella dichiarato non intercetta quella firma**, e non per una svista nelle
-soglie: perché **la normalizzazione precede il controllo**. Il criterio veniva applicato dopo
-un passaggio che già scartava la punteggiatura, quindi guardava una stringa da cui il
+**(b) The declared sentinel does not intercept that signature**, and not because of an oversight in the
+thresholds: because **normalisation precedes the check**. The criterion was applied after
+a step that already discarded punctuation, so it was looking at a string from which the
 comparatore era stato tolto — cercava un carattere sbagliato in un testo da cui ogni
-carattere di quel tipo era già stato rimosso.
+character of that type had already been removed.
 
 **Firma aggiunta al sentinella:** `\([Pp]\s+\d` — «parentesi, P, spazio, cifra», cioè una
-soglia statistica senza comparatore. Va valutata **sul testo grezzo**, prima di qualunque
+statistical threshold without a comparator. It must be evaluated **on the raw text**, before any
 normalizzazione.
 
 **Difetto correlato, riparato oggi nel verificatore** (`deepdive_manifest._match_key`):
@@ -1022,39 +1022,39 @@ Costo misurato sui 118 locator persistiti: **96 strict · 13 folded · 9 refused
 ricatturati dal documento. Mutation-test 4/4, zero fughe, in entrambe le direzioni.
 
 **🔴 SECONDA RITRATTAZIONE APPEND-ONLY 2026-08-09 — la ritrattazione precedente era a sua
-volta parziale, ed è il tipo di errore peggiore: una correzione che sembra chiudere il caso.**
+time partial, and it is the worst kind of error: a correction that seems to close the case.**
 
 La riparazione descritta sopra copriva la **sostituzione** e non la **cancellazione**.
 Chiedeva *«lo snippet sembra rischioso?»*, ispezionandolo per comparatori. Ma uno snippet che
 ha **perso** il comparatore non ne contiene alcuno: `(P 0.05)` non ha nulla da segnalare, e
-si ripiega esattamente sulla stessa chiave del `(P < 0.05)` che la fonte afferma. La
-direzione pericolosa era quella scoperta.
+folds exactly onto the same key as the `(P < 0.05)` that the source states. The
+dangerous direction was the uncovered one.
 
 E il locator citato qui sopra — `(P  0.05)` in `PMID17803050.json` — **non era `folded`: era
 `strict`**, per la ragione descritta in `FT-041`. Dire «il matcher ora lo copre» era falso.
 
 **La domanda giusta non è «lo snippet sembra rischioso?» ma «normalizzare cambia la
-risposta?»** La seconda riparazione la implementa: il fold costruisce la chiave alfanumerica
+answer?»** The second repair implements it: the fold builds the alphanumeric key
 **conservando gli offset originali**, localizza il match, ritaglia dallo *artifact* lo span
 corrispondente e confronta la sequenza di caratteri decisivi dei due lati. Cancellazione,
-sostituzione e segno inserito cambiano tutti quella sequenza, quindi sono tutti intercettati —
+substitution and inserted sign all change that sequence, so they are all intercepted —
 esatto in entrambe le direzioni, e indipendente da quanto lo snippet «sembri» innocuo.
 
-In più: `_normalise_text` non usa più `str.split()` ma una **classe di whitespace esplicita**
+In addition: `_normalise_text` no longer uses `str.split()` but an **explicit whitespace class**
 (`[ \t\n\r\f\v   ]`), e un `article_text` che contiene controlli C0 è una
-superficie `SUSPECT` **rifiutata alla validazione**, mai normalizzata.
+`SUSPECT` surface **rejected at validation**, never normalised.
 
-**Nuova misura sui 118:** **79 strict · 10 folded · 29 non verificabili** — i 29 sono l'intera
-superficie di `PMID17803050`, ora rifiutata in blocco. Mutation-test 6/6, zero fughe. La prima
+**New measure on the 118:** **79 strict · 10 folded · 29 not verifiable** — the 29 are the entire
+surface of `PMID17803050`, now rejected as a block. Mutation test 6/6, zero escapes. The first
 passata ne aveva 4/6 con una fuga scoperta solo aggiungendo un test unitario sul
 normalizzatore: le due difese si sovrapponevano, e una difesa che esiste solo come effetto
 collaterale di un'altra smette di valere il giorno in cui l'altra viene ristretta.
-**Debito:** aperto e **non** parzialmente saldato. Non esiste lettura parziale di questo
-paper da cui ripartire: nessun locator è stato estratto dalla superficie sospetta, per
-scelta. Riaprire **solo dopo** il gate sulla superficie testuale.
-**Nota di sicurezza già chiusa:** audit di tutti i locator persistiti — 242 stringhe citate su
+**Debt:** open and **not** partially paid off. There is no partial read of this
+paper from which to restart: no locator was extracted from the suspect surface, by
+choice. Reopen **only after** the gate on the text surface.
+**Safety note already closed:** audit of all persisted locators — 242 quoted strings on
 15 manifest, **zero contaminate**. Le claim canoniche 038/039, che poggiano sull'altro PDF
-affetto (PMID 17803050), non citano soglie e sono intatte. Il difetto esiste nella pipeline e
+affected (PMID 17803050), they cite no thresholds and are intact. The defect exists in the pipeline and
 **non ha raggiunto lo stato canonico**.
 
 ## FT-045 — ✅ CHIUSA il 2026-08-10
@@ -1070,7 +1070,7 @@ restituisce solo `pubmed`/`doi`/`pii`, `elink` a `pmc` nessun linkset) · sentin
 PASS`, 0 gap, ricontrollato in modo indipendente da `locator_audit.py` a 20/20 testo, 3
 immagine, zero citazioni non trovate. Dossier:
 [`PMID42128308_partial_locators.md`](fulltext_dossiers/PMID42128308_partial_locators.md).
-Copertura: tutte e dodici le sezioni, entrambe le tabelle, tutte e quattro le figure `read`;
+Coverage: all twelve sections, both tables, all four figures `read`;
 `methods`/`results`/`supplementary` **`not_present`** — è una review narrativa senza dati
 primari.
 
@@ -1084,52 +1084,52 @@ La sezione 1 elenca **sei** categorie di gene neuroevolutivo ai siti fragili, fr
 *glutamate receptor signaling pathways (GRID1, GRM5)*. **La Figura 2 ne mostra cinque:** la
 categoria sparisce, **GRID1 non compare da nessuna parte** e **GRM5 è spostato sotto
 *neuron projection development***. Anche la didascalia ne elenca cinque — didascalia e pannello
-concordano fra loro e **divergono entrambi dal corpo del testo**. L'ultima frase della
+agree with each other and **both diverge from the body of the text**. The last sentence of the
 didascalia è: *«This figure was prepared using Gemini.»*
 
-La 5c privilegia il pannello sulla prosa, e se l'è guadagnato — il 2026-08-04 un pannello
-rovesciò una conclusione che il testo non conteneva. **Ma quella regola è scritta per i
+5c privileges the panel over the prose, and it earned that — on 2026-08-04 a panel
+overturned a conclusion that the text did not contain. **But that rule is written for
 pannelli di DATI**, dove il pannello è l'osservazione. Questo pannello è un *rendering a valle
-della prosa*, e la sua didascalia lo dichiara. Chi applicasse qui il default della 5c
-porterebbe via che GRM5 è un gene di *neuron projection development* e che GRID1 non è affatto
+of the prose*, and its caption declares it. Whoever applied the default of 5c here
+would take away that GRM5 is a *neuron projection development* gene and that GRID1 is not at all
 un gene neuroevolutivo ai CFS. **Sbagliato due volte, e il testo aveva ragione.**
 
-🔴 `PREMISE_TAG` — la premessa portante della 5c è *una figura è un'osservazione*.
-`PREMISE: DEFAULT_FROM_TEXTBOOK`, falsa per questa classe. **Il discriminante è già nel
+🔴 `PREMISE_TAG` — the load-bearing premise of 5c is *a figure is an observation*.
+`PREMISE: DEFAULT_FROM_TEXTBOOK`, false for this class. **The discriminant is already in the
 documento e costa zero: la didascalia dichiara il generatore** — FigureLabs (Fig. 1), Gemini
 (Fig. 2), Biorender (Fig. 3), Biorender + Figure Labs (Fig. 4).
 
 ### Tre difetti di infrastruttura, annotati e non riparati qui
 
-1. **`contradicts` è un puntatore intra-manifest** (`entries[N]`). Due dei reperti più forti di
-   questa lettura legano un locator di questo manifest a un locator di un *altro*
+1. **`contradicts` is an intra-manifest pointer** (`entries[N]`). Two of the strongest findings of
+   this read link a locator of this manifest to a locator of *another*
    (`PMID 42397075 entries[22]`, `PMID 42422765 entries[15]`). La grammatica non ha una casella
-   per il legame cross-paper: vive solo nella prosa e **nessuno strumento lo vede**.
+   for the cross-paper link: it lives only in the prose and **no tool sees it**.
 2. **`text_contradicted_by_panel` presuppone che il pannello sia un dato.** Entrambe le voci
-   `figure` di questa lettura puntano a **schemi**. La relazione è reale come discrepanza e
-   priva di senso come evidenza, e il valore non ha modo di dire quale delle due.
-3. **I dossier in prosa portano citazioni che nessun validatore vede.** La citazione della
-   sezione 11 scritta stamattina in questo stesso dossier era **unita attraverso un a capo** e
-   **non verifica** contro la superficie; gli snippet di manifest sono confrontati carattere per
+   `figure` of this read point to **schemes**. The relation is real as a discrepancy and
+   meaningless as evidence, and the value has no way of saying which of the two.
+3. **The prose dossiers carry quotations that no validator sees.** The quotation of
+   section 11 written this morning in this very dossier was **joined across a line break** and
+   **does not verify** against the surface; the manifest snippets are compared character by
    carattere, quelli dei dossier no. Ri-ancorata nel manifest.
 
 ### Cosa cambia una decisione
 
-- 🔴 **La review dice «restored» dove il suo stesso primario mostra dieci volte il wild type**
+- 🔴 **The review says «restored» where its own primary shows ten times the wild type**
   (§10.4 su Steinberg 2024 = `PMID 42397075`, chiuso lo stesso giorno; SATB2 ≈ 10×, CTIP2 ≈ 3×).
-  La parola sopravvive perché **la parentesi WT-vs-trattato non è disegnata**.
+  The word survives because **the WT-vs-treated bracket is not drawn**.
 - 🔴 **L'anello WPRE si chiude dentro un solo documento e nessuno dei due capi cita l'altro:**
-  §10.4 presenta la rimozione come scelta di sicurezza, `PMID 42422765` mostra che è costata
+  §10.4 presents the removal as a safety choice, `PMID 42422765` shows that it cost
   **sei volte la dose**, §11 nomina l'alta dose come la principale preoccupazione regolatoria
   pediatrica.
-- 🔴 **L'abbondanza di proteina WWOX non è una lettura della funzione di WWOX**, dimostrato dai
+- 🔴 **WWOX protein abundance is not a readout of WWOX function**, demonstrated by
   due lati: il **topo** knock-in P47T ha proteina **presente ma non quantificata** e fenotipo
-  severo — i **pazienti** P47T sono invece SCAR12 **lievi**, e i due non vanno confusi; gli
+  severe — the P47T **patients** are instead **mild** SCAR12, and the two must not be confused; the
   organoidi SCAR12 hanno proteina minima e fenotipo quasi normale.
-- 🔴 **Il framework genotipo-fenotipo a tre classi è pubblicato e falsificato nella stessa
+- 🔴 **The three-class genotype-phenotype framework is published and falsified in the same
   sezione** — e il controesempio decisivo è un **missenso omozigote (p.Ser304Tyr) che uccide
-  nella prima infanzia**. «Missenso ⇒ funzione residua ⇒ più lieve» è la premessa sotto buona
-  parte del ragionamento su ipomorfi e ASO in questo repository.
+  in early childhood**. «Missense ⇒ residual function ⇒ milder» is the premise under a good
+  part of the reasoning on hypomorphs and ASO in this repository.
 - **Un requisito che solo una sfida rivela:** `Olig2-Cre; O-KO` è *«No major defects»* al
   basale e difettoso sotto cuprizone. **Un readout oligodendrogliale non sfidato è un falso
   negativo per costruzione.**
@@ -1139,22 +1139,22 @@ documento e costa zero: la didascalia dichiara il generatore** — FigureLabs (F
 
 ### ✅ Debito multi-hop chiuso lo stesso giorno — 103 riferimenti, 35 WWOX-diretti, 4 preprint
 
-**Il verdetto sul delimitatore è calcolato, non affermato:** 100% delle voci accettate inizia
-con il cognome del primo autore, 87,4% porta un DOI, e il controllo stampa un rigetto se una
-delle due scende sotto soglia. 🔴 **Due tentativi precedenti hanno fallito e sono il punto.**
-Spezzare su `Cognome, X.,` dava **237** — sovrastima, perché il pattern cattura anche autori a
-metà lista. Filtrare per ordine alfabetico dava **4** — sottostima catastrofica, perché il primo
-candidato era un autore di metà lista che ordina a `v` e ha avvelenato la catena. E quel
-tentativo **stampava «piccolo, quindi l'assunzione regge» accanto a un tasso di rigetto del
-98%**, perché la frase era hardcoded invece che calcolata. **Un verdetto che non può fallire non
+**The verdict on the delimiter is computed, not asserted:** 100% of the accepted entries begins
+with the first author's surname, 87.4% carries a DOI, and the check prints a rejection if one
+of the two drops below threshold. 🔴 **Two earlier attempts failed and they are the point.**
+Splitting on `Cognome, X.,` gave **237** — overestimate, because the pattern also captures authors in
+mid-list. Filtering by alphabetical order gave **4** — catastrophic underestimate, because the first
+candidate was a mid-list author who sorts at `v` and poisoned the chain. And that
+attempt **printed «small, so the assumption holds» next to a rejection rate of
+98%**, because the sentence was hardcoded instead of computed. **A verdict that cannot fail is not
 è un verdetto.**
 
 ### 🔴 La claim di autonomia cellulare della mielina poggia su un preprint mai dichiarato tale
 
 `Abudiab et al. 2025` è **bioRxiv `10.1101/2025.11.22.689900`**. È citato **sette volte in
 modo sostanziale** — due in sezione 6 (WWOX fra i geni oligodendrogliali più disregolati; il
-risultato cuprizone e SOX10) e in **quattro righe distinte della Tabella 1**: Olig2-Cre O-KO,
-la sfida cuprizone su quella linea, la coltura OPC ex vivo, e lo snRNA-seq delle lesioni MS.
+cuprizone and SOX10 result) and in **four distinct rows of Table 1**: Olig2-Cre O-KO,
+the cuprizone challenge on that line, the ex vivo OPC culture, and the snRNA-seq of MS lesions.
 La Tabella 2 chiama il concetto cell-autonomo *«a particularly important emerging concept»* e i
 meccanismi SOX10 *«a major new direction»*.
 
@@ -1162,32 +1162,32 @@ meccanismi SOX10 *«a major new direction»*.
 preprint by (Lucas-Clarke et al., 2025)»* dell'altra fonte non referata che usa. **L'asimmetria
 di dichiarazione è dentro lo stesso documento.**
 
-🔴 **Correzione a una mia affermazione di due ore prima.** Avevo registrato il contrasto
+🔴 **Correction to a statement of mine from two hours earlier.** I had recorded the contrast
 basale-contro-cuprizone come *requisito condizionale* e chiamato un readout oligodendrogliale
 non sfidato *un falso negativo per costruzione*. Resta **IPOTESI e non DATO**: la sua unica
-fonte non è referata. La forma del reperto non cambia, il suo supporto sì — **e non avevo
+source is not peer-reviewed. The shape of the finding does not change, its support does — **and I had not
 controllato quale**.
 
 ### Due dei quattro preprint sono citazioni scadute, e una tocca lavoro già qui dentro
 
 La review cita `Steinberg et al. 2024` a `10.1101/2024.12.22.630016` e `Obeid et al. 2026` a
-`10.64898/2026.03.11.710995` — entrambi DOI di preprint. **Entrambi sono pubblicati**: come
-`PMID 42397075` (*Brain*) e `PMID 42422765` (*Mol Ther Nucleic Acids*), letti oggi nella loro
+`10.64898/2026.03.11.710995` — both preprint DOIs. **Both are published**: as
+`PMID 42397075` (*Brain*) and `PMID 42422765` (*Mol Ther Nucleic Acids*), read today in their
 forma pubblicata.
 
-🔴 **La conseguenza non è cosmetica:** il preprint di `42397075` può differire dal manoscritto
+🔴 **The consequence is not cosmetic:** the preprint of `42397075` may differ from the manuscript
 accettato che ho aggiudicato, **inclusi i pannelli supplementari letti a 258 ppi**. Ogni
-affermazione di questa review attribuita a *«Steinberg et al. 2024»* riguarda una versione che
-non ho controllato — quindi la contraddizione sul *«restored»* è fra **la lettura che la review
-fa del preprint** e **la mia lettura del manoscritto accettato**. Non la dissolve, perché la
-versione accettata è quella che il campo citerà: ma nomina un passaggio che avevo dato per
+statement of this review attributed to *«Steinberg et al. 2024»* concerns a version that
+I have not checked — so the contradiction on *«restored»* is between **the review's reading
+of the preprint** and **my reading of the accepted manuscript**. It does not dissolve it, because the
+accepted version is the one the field will cite: but it names a step that I had taken for
 scontato.
 
-**Debito residuo:** i 31 riferimenti WWOX-diretti che non sono né preprint né già in registro
-**non sono triageati in coda**. È lavoro di coda e questa era una sessione di lettura;
-l'enumerazione esiste perché il triage si possa fare **senza riaprire il paper**. La lista è
-DOI-keyed con **un solo PMID su 103**, quindi il dedup contro un registro PMID-keyed richiede
-prima la risoluzione dei DOI.
+**Remaining debt:** the 31 WWOX-directed references that are neither preprints nor already in the registry
+**are not triaged into the queue**. It is queue work and this was a reading session;
+the enumeration exists so that the triage can be done **without reopening the paper**. The list is
+DOI-keyed with **only one PMID out of 103**, so the dedup against a PMID-keyed registry requires
+the DOIs to be resolved first.
 
 ---
 
@@ -1195,24 +1195,24 @@ prima la risoluzione dei DOI.
 
 **Stato:** ✅ **CHIUSA il 2026-08-10.** Il marcatore vive qui e non nell'intestazione: tre
 wikilink puntano a `full_text_queue_current#FT-039` e un frammento Obsidian richiede il testo
-completo dell'intestazione, quindi decorarla la spezza. Trovato eseguendo
+complete heading, so decorating it breaks it. Found by running
 [`test_link_targets.py`](../../../scripts/test_link_targets.py), non ragionandoci sopra.
 
-> **Perché era in coda** — testo integrale della voce aperta, che fino al 2026-08-10 viveva
-> come un **secondo blocco `## FT-039`** più in alto in questo stesso file. Due intestazioni
-> con lo stesso identificatore sono un identificatore che non identifica: la voce aperta e la
-> sua chiusura si contraddicevano a 320 righe di distanza e nessuna delle due sapeva
+> **Why it was in the queue** — full text of the open entry, which until 2026-08-10 lived
+> as a **second `## FT-039` block** higher up in this same file. Two headings
+> with the same identifier are an identifier that does not identify: the open entry and
+> its closure contradicted each other 320 lines apart and neither of the two knew
 > dell'altra. Rimossa la duplicazione, conservato il contenuto — la coda perde un'ambiguità,
 > non una riga.
 >
 > **Title:** The WWOX gene modulates high-density lipoprotein and lipid metabolism
 > **Priority:** **ALTA**
-> **Why:** è il primario citato da PMID 33255508 per il primo dei due passaggi del ponte
+> **Why:** it is the primary cited by PMID 33255508 for the first of the two steps of the bridge
 > `WWOX -> lipid homeostasis -> myelin`. La review lo descrive come “strong evidence”, ma la
 > lettura corrente non trasferisce quell'etichetta: servono modello, perturbazione, endpoint e
-> dimensioni d'effetto del primario prima che il nodo lipidico possa sostenere un'inferenza
+> effect sizes of the primary before the lipid node can support an inference
 > neurale o un biomarcatore.
-> **Come è emerso:** multi-hop della lettura completa di PMID 33255508, receipt
+> **Come è emerso:** multi-hop of the complete read of PMID 33255508, receipt
 > `FTR-20260806-33255508-01`, `DL-MECH-070`.
 
 **Paper:** PMID 24871327 — Iatan et al. 2014, *Circ Cardiovasc Genet* 7:491–504
@@ -1220,24 +1220,24 @@ completo dell'intestazione, quindi decorarla la spezza. Trovato eseguendo
 **Lettura completa**, receipt `FTR-20260810-24871327-01`, manifest
 [`PMID24871327.json`](deepdive_manifests/PMID24871327.json), 22 locator verbatim in
 [`PMID24871327_locators.md`](fulltext_dossiers/PMID24871327_locators.md). Superficie: PMC
-HTML (nessun PDF usato). Copertura: testo, Tabelle 1–2 e tutte e 6 le immagini di figura
+HTML (no PDF used). Coverage: text, Tables 1–2 and all 6 figure images
 `read`; **supplementary `unavailable`** — author manuscript fuori dal subset open access,
 cascata di cinque rotte documentata nel file dei locator.
 
 **La domanda che FT-039 poneva era se "strong evidence" si trasferisse al nodo lipidico. La
-risposta è no, e la ragione è il paper stesso:** il knockout epatico **non** abbassa l'HDL-C
-circolante in nessuno dei due sessi. L'unico modello che mostra il fenotipo HDL è il null
-totale, misurato in cuccioli di due giorni di una linea che muore entro quattro settimane.
-Il passo che il primario autorizza davvero è `WWOX → ApoA-I/ABCA1 → biogenesi HDL`, **non
+answer is no, and the reason is the paper itself:** the liver knockout does **not** lower circulating
+HDL-C in either of the two sexes. The only model that shows the HDL phenotype is the total
+null, measured in two-day-old pups of a line that dies within four weeks.
+The step that the primary really authorises is `WWOX → ApoA-I/ABCA1 → biogenesi HDL`, **not
 epatocita-autonomo**; la seconda gamba del ponte, `omeostasi lipidica → mielina`, **non
 riceve nulla da qui — il paper non misura alcun endpoint neurale.**
 
 **Tre reperti leggibili solo dai pannelli**, non dal testo né dalle didascalie:
 - **Fig. 4F** stampa `*P = 0.0229` (maschi) e `P = 0.0877` (femmine): l'aumento di ANGPTL4 è
   significativo nei **maschi**, e la discussione costruisce il meccanismo TG **femmina**-specifico
-  proprio su ANGPTL4 nelle femmine. I due P non compaiono altrove nel documento.
+  precisely on ANGPTL4 in females. The two P do not appear elsewhere in the document.
 - **Fig. 5E**: la parentesi `***P<0.00058` copre **solo Abca1**; ApoAI non ha marcatore, mentre
-  il testo afferma che *entrambi* gli mRNA sono diminuiti. È di nuovo la distinzione di
+  the text states that *both* mRNAs are decreased. It is again the distinction of
   [[claim_registry_current#CLAIM 005]].
 - **Fig. 5H/J** arbitrano due P discordanti fra testo e didascalia, **uno per parte**
   (`0.0015` corretto in didascalia, `0.0007` corretto nel testo).
@@ -1249,42 +1249,42 @@ riceve nulla da qui — il paper non misura alcun endpoint neurale.**
 ## FT-046
 **Papers:** PMID 18974271 · PMID 15070730 — i riferimenti gene-diretti di PMID 24871327 ignoti
 a LEGEND, più due premesse esterne portanti non risolte a PMID (rif. 44 Lichtenstein, rif. 53
-Timmins), elencate nella tabella qui sotto.
+Timmins), listed in the table below.
 *(Riga di identità riaperta il 2026-08-10: apriva con «i riferimenti gene-diretti di PMID
-24871327», e quel PMID è il paper **citante**, non un paper di questa voce.)*
+24871327», and that PMID is the **citing** paper, not a paper of this entry.)*
 **Surface:** PMID 18974271 · `pdf_only` · sentinel `SUSPECT` · PMID18974271_Aqeilan2009.pdf  ·  PMID 15070730 · ~~`pdf_only` · sentinel `SUSPECT` · PMID15070730_Aqeilan2004.pdf~~ → `structured` · sentinel `clean` · **PMID15070730_Aqeilan2004_PMC.html** (il PDF resta a disco come `article_binary`, non usato come superficie di testo)  ·  PMID 24871327 · `structured` · sentinel `clean` · PMID24871327_Iatan2014_PMC.html
 **Priority:** **MEDIA-ALTA** sui primi due; **ALTA** su `18974271`.
 
-> 🔴 **Il record di superficie di `15070730` era stantio, e nella direzione che costa.** Diceva
-> `pdf_only` / `SUSPECT` mentre l'HTML PMC era già a disco e la sentinella lo dà `clean` —
+> 🔴 **The surface record of `15070730` was stale, and in the direction that costs.** It said
+> `pdf_only` / `SUSPECT` while the PMC HTML was already on disk and the sentinel gives it `clean` —
 > zero controlli C0, glifi corretti. `surface_census.md` lo registrava correttamente come
-> `structured`/`clean` **su questa stessa voce**; la riga `Surface:` non era mai stata
-> riallineata. Una superficie dichiarata `SUSPECT` è una superficie che nessuno apre: il
-> record stantio è di per sé un motivo per cui il paper è rimasto chiuso due anni di corpus.
-> Stessa forma dei doppioni `FT-021`/`FT-055` e `FT-029`/`FT-030` — **due registrazioni dello
+> `structured`/`clean` **on this very entry**; the `Surface:` line had never been
+> realigned. A surface declared `SUSPECT` is a surface that nobody opens: the
+> stale record is in itself a reason why the paper stayed closed for two years of corpus.
+> Same form as the duplicates `FT-021`/`FT-055` and `FT-029`/`FT-030` — **two registrations of the
 > stesso fatto che divergono, e quella sbagliata è quella che si legge.**
 
-| PMID / rif. | Anno | Titolo | Perché |
+| PMID / ref. | Year | Title | Why |
 |---|---|---|---|
-| 18974271 (rif. 20) | 2008 | Aqeilan et al. — Targeted ablation of *Wwox* … | 🔴 **ignoto a LEGEND.** È la fonte primaria citata in introduzione per "Wwox KO mice exhibit marked reductions in serum lipid levels and display impaired gene expression of key steroidogenic enzymes": cioè la premessa su cui poggia l'intero fenotipo lipidico del null totale, che 24871327 estende ma non stabilisce |
-| 15070730 (rif. 17) | 2004 | Aqeilan et al. — Functional association … | ✅ **LETTO il 2026-08-14** — receipt `FTR-20260814-15070730-01`, manifest `PMID15070730.json`, `MANIFEST STRICT PASS` sotto il validatore del worktree **e** quello di `main` a `d06a4a1`. Profondità `partial`: 40/40 pannelli del corpo, tre figure supplementari irraggiungibili. ~~🔴 ignoto a LEGEND. Partner/funzione, serie fondativa del gruppo primario del gene~~ |
-| rif. 44 — Lichtenstein et al. | — | ANGPTL4 inattiva LPL convertendo il dimero in monomero | premessa **esterna portante** del meccanismo TG proposto. Non gene-diretta, quindi invisibile a un audit di bibliografia che filtri per WWOX — e proprio per questo va accodata a mano |
-| rif. 53 — Timmins et al. | — | Il KO epatico di *Abca1* abbassa HDL plasmatico di ~80% | è il comparatore che gli autori invocano **contro** il proprio risultato negativo. Serve per sapere se il null epatico di Wwox differisce da quello di Abca1 per grado o per natura |
+| 18974271 (ref. 20) | 2008 | Aqeilan et al. — Targeted ablation of *Wwox* … | 🔴 **unknown to LEGEND.** It is the primary source cited in the introduction for "Wwox KO mice exhibit marked reductions in serum lipid levels and display impaired gene expression of key steroidogenic enzymes": that is, the premise on which the entire lipid phenotype of the total null rests, which 24871327 extends but does not establish |
+| 15070730 (ref. 17) | 2004 | Aqeilan et al. — Functional association … | ✅ **READ on 2026-08-14** — receipt `FTR-20260814-15070730-01`, manifest `PMID15070730.json`, `MANIFEST STRICT PASS` under the worktree's validator **and** that of `main` at `d06a4a1`. Depth `partial`: 40/40 body panels, three supplementary figures unreachable. ~~🔴 unknown to LEGEND. Partner/function, founding series of the primary group of the gene~~ |
+| ref. 44 — Lichtenstein et al. | — | ANGPTL4 inactivates LPL by converting the dimer into monomer | **load-bearing external** premise of the proposed TG mechanism. Not gene-directed, hence invisible to a bibliography audit that filters by WWOX — and precisely for this it must be queued by hand |
+| ref. 53 — Timmins et al. | — | The liver KO of *Abca1* lowers plasma HDL by ~80% | it is the comparator that the authors invoke **against** their own negative result. Needed to know whether the Wwox liver null differs from that of Abca1 in degree or in kind |
 
-**Come sono emersi:** enumerazione dei **53** riferimenti di PMID 24871327 — 14 gene-diretti,
-di cui **12 già noti** (uno letto integralmente, `19936220`) e **2 no**. I due non gene-diretti
-sono stati aggiunti a mano perché portano premesse su cui il paper appoggia conclusioni.
+**How they emerged:** enumeration of the **53** references of PMID 24871327 — 14 gene-directed,
+of which **12 already known** (one read in full, `19936220`) and **2 not**. The two non-gene-directed ones
+were added by hand because they carry premises on which the paper rests conclusions.
 **Current status:** 🟨 uno letto (`15070730`, 2026-08-14); `18974271` e le due premesse esterne restano aperte.
 
 > ### Debiti aperti da questa lettura — 2026-08-14
 >
-> 1. 🔴 **Le tre figure supplementari di `15070730` (Fig 5, 6, 7) NON sono state lette, e sono
->    portanti.** Fig 5 è la **dose-dipendenza** della rilocalizzazione di p73 — la cosa più
->    vicina a una titolazione causale del paper, e la forma più forte dell'evidenza di routing.
->    Fig 6 è il controllo di **comparabilità di espressione** Wwox vs WWY33R, cioè ciò che
+> 1. 🔴 **The three supplementary figures of `15070730` (Fig 5, 6, 7) have NOT been read, and they are
+>    load-bearing.** Fig 5 is the **dose dependence** of p73 relocalisation — the thing
+>    closest to a causal titration in the paper, and the strongest form of the routing evidence.
+>    Fig 6 is the control of **expression comparability** Wwox vs WWY33R, that is, what
 >    separa un risultato funzionale da un artefatto di espressione in Fig 3B. Fig 7 sostiene la
->    quantificazione di apoptosi di Fig 3C. Sono dietro il proof-of-work del cloud-viewer PMC;
->    Europe PMC declina l'articolo come `not open access`. **È per questo che la receipt è
+>    apoptosis quantification of Fig 3C. They are behind the proof-of-work of the PMC cloud viewer;
+>    Europe PMC declines the article as `not open access`. **This is why the receipt is
 >    `partial` e non `complete`.**
 > 2. 🔴 **`pmc_pow_fetch.py` risolve esattamente quell'interstiziale ma è PDF-only** — `%PDF` è
 >    cablato due volte, nel ritorno anticipato e nell'asserzione post-POW. Un supplementare
@@ -1292,52 +1292,52 @@ sono stati aggiunti a mano perché portano premesse su cui il paper appoggia con
 >    per l'operatore e **non aggirato**: rifare il protocollo a mano duplicherebbe l'unico
 >    client onesto che il repository possiede.
 > 3. 🔴 **`PMID 12514174` (Chang 2003, J Biol Chem 278:9195-9202) è la premessa sotto tutta la
->    storia di Y33** — è da lì che viene la scelta di studiare Y33 e l'affermazione che
->    alterarlo riduce l'attività proapoptotica di Wwox. **Non è a disco e non è mai stato
->    letto.** `PREMISE: DATO` nella fonte, ma un DATO che non abbiamo mai verificato.
+>    history of Y33** — it is from there that the choice of studying Y33 and the statement that
+>    altering it reduces the proapoptotic activity of Wwox come. **It is not on disk and has never been
+>    read.** `PREMISE: DATO` in the source, but a DATO that we have never verified.
 > 4. **`CLAIM 023` va riportato all'operatore, non modificato da me.** È `consolidated
 >    baseline` / `DATO` con `Source: paper 206`, e `CORPUS P206` porta `Identifier: PENDING`
 >    più la nota `likely overlaps PAPER 026 (PMID 32185845); verify before merge`. PAPER 026 è
->    **abstract only** e dà la **direzione opposta** per l'effetto Tyr33. Il contenuto della
->    claim è fedele a questo paper; la catena di custodia non esiste. La riconciliazione è una
+>    **abstract only** and gives the **opposite direction** for the Tyr33 effect. The content of the
+>    claim is faithful to this paper; the chain of custody does not exist. The reconciliation is a
 >    scrittura canonica e non è mia.
 
 ---
 
 ## FT-047 — un difetto della coda, non di un paper
 **Papers:** PMID 17575124 · PMID 20530675 · PMID 21318118 · PMID 22634283 · PMID 23254685 · PMID 26256646 · PMID 27308416 · PMID 27308504 · PMID 27550453 · PMID 27551470 · PMID 29724996 · PMID 30082886 · PMID 30370248 · PMID 30755385 · PMID 31428585 · PMID 32300104 · PMID 34634460 · PMID 34831305 · PMID 42395553 · PMID 42422765
-*(Riga di identità aggiunta il 2026-08-10. La voce non ne aveva alcuna, e il `LINT` l'ha
-segnalata al primo passaggio. Gli ID erano già nel corpo — qui salgono dove un dedup, e
-l'annotazione `**Surface:**`, possono leggerli. **La voce denuncia che questi paper non sono
+*(Identity line added on 2026-08-10. The entry had none, and the `LINT`
+flagged it on the first pass. The IDs were already in the body — here they move up to where a dedup, and
+the `**Surface:**` annotation, can read them. **The entry denounces that these papers are not
 classificati: darle una riga di identità non li classifica, ma smette di renderli invisibili
-anche alla propria denuncia.**)*
+also to its own denunciation.**)*
 **Surface:** PMID 17575124 · `structured` · sentinel `clean` · PMID17575124_Aqeilan2007_PMC.html  ·  PMID 20530675 · `structured` · sentinel `clean` · PMID20530675_Kurek2010_PMC.html  ·  PMID 21318118 · `structured` · sentinel `clean` · PMID21318118_Drusco2011_PMC.xml  ·  PMID 22634283 · `structured` · sentinel `clean` · PMID22634283_McDonald2012_PMC.html  ·  PMID 23254685 · `structured` · sentinel `clean` · PMID23254685_Abdeen2013_PMC.html  ·  PMID 26256646 · `structured` · sentinel `clean` · PMID26256646_DelMare2015_PMC.xml  ·  PMID 27308416 · `structured` · sentinel `clean` · PMID27308416_AbuRemaileh2015_PMC.xml  ·  PMID 27308504 · `structured` · sentinel `clean` · PMID27308504_Hazan2015_PMC.xml  ·  PMID 27550453 · `structured` · sentinel `clean` · PMID27550453_DelMare2016_PMC.html  ·  PMID 27551470 · `structured` · sentinel `clean` · PMID27551470_Hazan2015_PMC.xml  ·  PMID 29724996 · `structured` · sentinel `clean` · PMID29724996_AbuRemaileh2018_PMC.xml  ·  PMID 30082886 · `structured` · sentinel `clean` · PMID30082886_Abdeen2018_PMC.xml  ·  PMID 30370248 · `structured` · sentinel `clean` · PMID30370248_Tanna2018_PMC.xml  ·  PMID 30755385 · `structured` · sentinel `clean` · PMID30755385_AbuRemaileh2019.pdf, PMID30755385_AbuRemaileh2019_PMC.xml  ·  PMID 31428585 · `structured` · sentinel `clean` · PMID31428585_Chang2019_PMC.xml  ·  PMID 32300104 · `structured` · sentinel `clean` · PMID32300104_Khawaled2020_PMC.xml  ·  PMID 34634460 · `structured` · sentinel `clean` · PMID34634460_Breton2021_PMC.xml  ·  PMID 34831305 · `structured` · sentinel `clean` · PMID34831305_Steinberg2021_PMC.xml  ·  PMID 42395553 · `structured` · sentinel `clean` · PMID42395553_PMC.xml  ·  PMID 42422765 · `structured` · sentinel `clean` · PMID42422765_Obeid2026_PMC.html
 **Priority:** **ALTA** (è una perdita sistematica, non un singolo studio)
 
 **Ventidue full text locali con superficie strutturata XML/HTML non hanno una lettura
-completa, e ventuno di essi non compaiono affatto in questa coda.** Non sono stati
-deprioritizzati: non sono mai stati classificati. Fra questi c'è l'intera serie Aqeilan
+complete, and twenty-one of them do not appear at all in this queue.** They were not
+deprioritised: they were never classified. Among them is the entire Aqeilan series
 locale — `27308416`, `27308504`, `27551470`, `29724996`, `30082886`, `30755385`, `32300104`,
 `34831305`, `26256646`, `27550453` — più `21318118`, `22634283`, `23254685`, `31428585`,
 `34634460`, `17575124`, `20530675`, `42395553`, `42422765`, `30370248` *(aggiunto il
-2026-08-10: mancava da questa lista, vedi la riconciliazione sotto)*.
+2026-08-10: it was missing from this list, see the reconciliation below)*.
 
-**Perché conta più dei singoli titoli:** la coda ordina ciò che qualcuno ha pensato di
-accodare, non ciò che è in casa. Un paper può stare sul disco in una superficie pulita e
-strutturata — cioè nella condizione *migliore* per essere letto, senza sentinella e senza
-aggiudicazione — ed essere invisibile alla lista che decide cosa si legge. Oggi
-l'intersezione fra "ha una priorità dichiarata" e "ha una superficie strutturata locale"
-conteneva **un solo elemento**, ed è il motivo per cui è stato letto 24871327.
+**Why it matters more than the individual titles:** the queue orders what someone thought to
+queue, not what is in house. A paper can sit on disk in a clean and
+structured surface — that is, in the *best* condition to be read, without sentinel and without
+adjudication — and be invisible to the list that decides what gets read. Today
+the intersection between "has a declared priority" and "has a local structured surface"
+contained **only one element**, and it is the reason why 24871327 was read.
 
-**Come è emerso:** cross-query del corpus durante la lettura di FT-039.
+**Come è emerso:** cross-query of the corpus during the read of FT-039.
 **Next action:** classificare i 21, non leggerli — è lavoro di triage, non di lettura.
 **Current status:** ⬜ aperto.
 
 ### 🔴 Come ho contato — e perché il numero va letto con la definizione accanto (2026-08-10)
 
-Riconciliazione richiesta dopo che due conteggi diversi sullo stesso corpus hanno dato 21 e
+Reconciliation requested after two different counts on the same corpus gave 21 and
 19. Non erano in disaccordo sui fatti: erano due domande diverse, e una terza risposta era
-sbagliata. Tutte e tre servono a chi legge questa voce dopo.
+wrong. All three are needed by whoever reads this entry afterwards.
 
 **Il criterio usato qui è: il PMID compare letteralmente in un blocco `## FT-`.** Stretto,
 verificabile con un comando, e insensibile a come un record nomina il suo paper.
@@ -1345,94 +1345,94 @@ verificabile con un comando, e insensibile a come un record nomina il suo paper.
 | criterio | classificati | non classificati |
 |---|---|---|
 | PMID letterale in un blocco FT | 19 / 21 | 2 |
-| PMID **oppure** cognome+anno del nome file | 20 / 21 | 1 |
+| PMID **or** surname+year of the file name | 20 / 21 | 1 |
 
-**Il 19 è un artefatto di questa voce, e va detto.** Quei 19 PMID hanno un record `FT-`
-**perché FT-047 li elenca** — cioè perché li ha elencati la voce che denuncia che non erano
-classificati. Prima che FT-047 esistesse il conteggio era **zero su 21**. Un conteggio che si
+**The 19 is an artefact of this entry, and it must be said.** Those 19 PMID have an `FT-` record
+**because FT-047 lists them** — that is, because they were listed by the entry that denounces that they were not
+classified. Before FT-047 existed the count was **zero out of 21**. A count that
 soddisfa da sé non misura nulla: se qualcuno rilancia la query domani troverà 19 "in coda" e
-concluderà che il problema è quasi risolto. Non lo è — sono 19 righe in una tabella di
+will conclude that the problem is almost solved. It is not — they are 19 rows in a table of
 reclamo, non 19 triage.
 
-**Il criterio largo è peggiore, non migliore: entrambi i suoi due match in più sono falsi.**
+**The broad criterion is worse, not better: both of its two extra matches are false.**
 - `34747138` → `FT-044`: FT-044 è **PMID 33914858**, Repudi et al. 2021 su *Brain*. `34747138`
   è Repudi et al. 2021 su *EMBO Mol Med*. **Stesso primo autore, stesso anno, due paper
-  diversi** — e il secondo ha un record proprio altrove. Cognome+anno non è una chiave.
+  different** — and the second has its own record elsewhere. Surname+year is not a key.
 - `42422765` → `FT-007`: FT-007 è Abudiab et al. 2025, e nomina "Obeid 2026" solo come la
-  review che l'ha fatto emergere. Il match cade sulla **citazione della fonte**, non sul paper.
+  review that brought it up. The match falls on the **citation of the source**, not on the paper.
 
-Questo replica esattamente la lezione già scritta in FT-034 — *"un audit di bibliografia con
-una sola chiave sovrastima i propri risultati, e li sovrastima nella direzione che lo
+This replicates exactly the lesson already written in FT-034 — *"a bibliography audit with
+a single key overestimates its own results, and overestimates them in the direction that
 lusinga"* — con l'aggravante che qui la seconda chiave non aggiunge copertura: **aggiunge due
-falsi positivi**, e li aggiunge nella direzione che fa sembrare la coda più completa.
+false positives**, and adds them in the direction that makes the queue look more complete.
 
 **E la lista sopra ne aveva persa una.** `PMID 30370248` (Tanna 2018, XML PMC locale) non
-compariva né in FT-047 né altrove: l'omissione è stata commessa **dentro la voce che denuncia
-le omissioni**, il che è la prova più diretta possibile che l'enumerazione a mano non è
-affidabile a questa scala. È aggiunta qui: `30370248`.
+appeared neither in FT-047 nor elsewhere: the omission was committed **inside the entry that denounces
+the omissions**, which is the most direct proof possible that hand enumeration is not
+reliable at this scale. It is added here: `30370248`.
 
 **Il conteggio corretto, con la definizione attaccata:** 21 superfici strutturate senza
-lettura completa. **Zero hanno una voce `FT-` dedicata al paper**: i 19 compaiono soltanto
-nell'elenco di reclamo di questa voce, `30370248` non compariva da nessuna parte fino a oggi,
-e `34747138` — l'unico con debito già *misurato*, tre receipt `partial_fulltext_read` — non
-ha una voce di coda affatto. Il triage resta interamente da fare, e il numero da citare
-quando si dice "quanti sono classificati" è **0 su 21**, non 19.
+complete read. **Zero have an `FT-` entry dedicated to the paper**: the 19 appear only
+in the complaint list of this entry, `30370248` did not appear anywhere until today,
+and `34747138` — the only one with debt already *measured*, three `partial_fulltext_read` receipts — does not
+have a queue entry at all. The triage remains entirely to be done, and the number to cite
+when one says "how many are classified" is **0 out of 21**, not 19.
 
 ---
 
 ## FT-048
-*Discrepanza interna in PMID 30755385, da risolvere alla fonte.*
+*Internal discrepancy in PMID 30755385, to be resolved at the source.*
 **Paper:** PMID 30755385 / DOI 10.1016/j.molmet.2019.01.010 — AbuRemaileh et al. 2019, *Mol Metab*
 **Title:** Loss of Wwox in skeletal muscle — ITT age discrepancy between Figure 2 caption and Methods
 **Surface:** PMID 30755385 · `structured` · sentinel `clean` · PMID30755385_AbuRemaileh2019.pdf, PMID30755385_AbuRemaileh2019_PMC.xml
 **Priority:** **MEDIA**
-**Why:** la didascalia della Figura 2 data l'ITT a **10 mesi**, la sezione Methods 4.4 a **6
-mesi**. Non è una svista tipografica indifferente: l'insulin tolerance test è la misura da cui
-dipende l'interpretazione metabolica sistemica, e quattro mesi in un modello murino sono una
-finestra di malattia diversa. Finché non è risolta, qualunque uso quantitativo di quella
+**Why:** the caption of Figure 2 dates the ITT at **10 months**, Methods section 4.4 at **6
+months**. It is not an indifferent typographical slip: the insulin tolerance test is the measure on which
+the systemic metabolic interpretation depends, and four months in a mouse model are a
+different disease window. Until it is resolved, any quantitative use of that
 figura porta con sé un'incertezza di età che nessuna citazione a valle riporterebbe.
-**Come è emerso:** dal **rapporto di lettura** di una seconda sessione su PMID 30755385, non
-dalla lettura stessa — cioè da qualcuno che ha confrontato didascalia e Methods invece di
+**Come è emerso:** from the **reading report** of a second session on PMID 30755385, not
+from the read itself — that is, from someone who compared caption and Methods instead of
 leggerli in sequenza. Vale la pena registrarlo come metodo: le discrepanze interne non si
 vedono leggendo, si vedono confrontando.
-**Next action:** risolvere alla fonte — corrispondenza con gli autori o erratum — prima che la
+**Next action:** resolve at the source — correspondence with the authors or erratum — before the
 figura sostenga un'affermazione quantitativa. Nel frattempo, chi la cita dichiara entrambe le
 età.
-**Current status:** ⬜ aperta. Il paper è letto (`FTR-20260810-30755385-01`); è la discrepanza
+**Current status:** ⬜ open. The paper is read (`FTR-20260810-30755385-01`); it is the discrepancy
 a non essere risolta, non la lettura.
 
 ---
 
 ## FT-049
-*🔴 `INFERENZA`: il tessuto di misura non è il tessuto di necessità.*
+*🔴 `INFERENZA`: the tissue of measurement is not the tissue of necessity.*
 **Papers:** PMID 24871327 · PMID 34747138 · PMID 30755385 — le tre fonti che la sostengono
 **Title:** Un fenotipo misurato nel sangue o a livello sistemico non identifica il tessuto in cui la lesione causale risiede
 **Surface:** PMID 24871327 · `structured` · sentinel `clean` · PMID24871327_Iatan2014_PMC.html  ·  PMID 34747138 · `structured` · sentinel `clean` · PMID34747138_Repudi2021_PMC.xml  ·  PMID 30755385 · `structured` · sentinel `clean` · PMID30755385_AbuRemaileh2019.pdf, PMID30755385_AbuRemaileh2019_PMC.xml
 **Priority:** **ALTA** (è una regola di lettura, non un singolo studio)
 **Epistemic status:** **`INFERENZA`** — convergenza di tre osservazioni indipendenti, mai
 dimostrata come principio nel contesto WWOX. Non è `DATO` e non va citata come tale.
-`PREMISE: DATO` per ciascuna delle tre osservazioni; `PREMISE: INFERENZA` per la
+`PREMISE: DATO` for each of the three observations; `PREMISE: INFERENZA` for the
 generalizzazione.
-**Why:** le tre fonti si dispongono in una figura che nessuna di loro afferma da sola.
+**Why:** the three sources arrange themselves into a picture that none of them states on its own.
 
-| Fonte | Osservazione | Direzione |
+| Source | Observation | Direction |
 |---|---|---|
-| Iatan 2014 (PMID 24871327) | il KO **epatico** di *Wwox* **non** abbassa l'HDL plasmatico | il tessuto ovvio non è quello necessario |
-| Repudi 2021 (PMID 34747138) | il restauro **neuronale-only** (AAV9-hSynI) recupera fenotipi **periferici**, ipoglicemia inclusa | il tessuto di necessità può stare a monte del compartimento misurato |
+| Iatan 2014 (PMID 24871327) | the **liver** KO of *Wwox* does **not** lower plasma HDL | the obvious tissue is not the necessary one |
+| Repudi 2021 (PMID 34747138) | **neuronal-only** restoration (AAV9-hSynI) recovers **peripheral** phenotypes, hypoglycaemia included | the tissue of necessity can lie upstream of the measured compartment |
 | AbuRemaileh 2019 (PMID 30755385) | il KO **muscolare** produce un fenotipo **sistemico** | un compartimento non ovvio basta a generare la misura sistemica |
 
-**Perché conta qui e non altrove:** il modello di malattia ragiona su marcatori periferici —
+**Why it matters here and not elsewhere:** the disease model reasons on peripheral markers —
 lipidi, glucosio, BUN/creatinina — come se il compartimento in cui si misurano indicasse dove
-agire. Queste tre letture dicono che non lo indica. Vincola direttamente la scelta dei
+act. These three reads say that it does not indicate it. It directly constrains the choice of
 biomarcatori Tier 1/2 (un marcatore ematico può essere valido come *readout* ed essere muto
 sul *bersaglio*) e la logica di targeting terapeutico.
-**Come è emersa:** dal rapporto di una seconda sessione su PMID 30755385, che ha messo in fila
+**Come è emersa:** from the report of a second session on PMID 30755385, which lined up
 tre letture separate. 🔴 **Non esisteva in alcun file canonico** — né claim registry, né
-working model, né meta — pur essendo sostenuta da tre paper già letti. È il tipo di perdita
-che il sistema è costruito per non subire: tre `DATO` in casa e l'inferenza che li unisce in
-nessun posto interrogabile.
+working model, nor meta — despite being supported by three papers already read. It is the kind of loss
+that the system is built not to suffer: three `DATO` in house and the inference that joins them in
+no queryable place.
 **Next action:** promuoverla via commit candidate → `BATCH_COMMIT`, come `INFERENZA` esplicita
-nel claim registry o in [[meta_metabolism_current]], con le tre fonti wikilinkate. **Non può
+in the claim registry or in [[meta_metabolism_current]], with the three sources wikilinked. **It cannot
 salire a `DATO`** senza un esperimento che testi la dissociazione compartimento/necessità in
 modo diretto.
 **Current status:** ⬜ registrata qui perché interrogabile subito; canonicamente **non**
@@ -1442,9 +1442,9 @@ promossa — `batch_commit_gate` è chiuso.
 
 ## FT-050 — Supplementary di PMID 38182577: il debito che tiene la lettura a `partial`
 *(🔴 **Rinumerata da FT-046 il 2026-08-10.** Aperta su `lettore-b` con un ID che `main` aveva
-già assegnato a un'altra voce: due rami hanno preso lo stesso numero libero perché entrambi
-avevano contato, non letto, la coda. Il receipt `FTR-20260810-38182577-02`, già nel ledger a
-catena hash, cita questa voce come **FT-046**: il ledger non si riscrive, quindi il collegamento
+already assigned to another entry: two branches took the same free number because both
+had counted, not read, the queue. The receipt `FTR-20260810-38182577-02`, already in the
+hash-chained ledger, cites this entry as **FT-046**: the ledger is not rewritten, so the link
 è dichiarato qui.)*
 **Paper:** PMID 38182577 / DOI 10.1038/s41419-023-06378-8 — Akkawi 2024 — *WWOX promotes
 osteosarcoma development via upregulation of Myc*
@@ -1453,13 +1453,13 @@ osteosarcoma development via upregulation of Myc*
 **Artefatto:** già in locale e fingerprintato —
 `files/fulltext/PMID38182577_Akkawi2024_assets/41419_2023_6378_MOESM1_ESM.pdf`
 (SHA-256 `bf64e0e7133a…`), più `MOESM2_ESM.pptx` non aperto.
-**Perché è debito e non rifinitura:** il corpo e le sette figure principali sono letti
-(`FTR-20260810-38182577-01`), ma i pannelli **S1–S5 non sono stati adjudicati**, e uno di essi
-è portante: la claim *"Trp53 SKO yBM is not tumorigenic"* — cioè il contrasto che regge
+**Why it is debt and not polishing:** the body and the seven main figures are read
+(`FTR-20260810-38182577-01`), but panels **S1–S5 have not been adjudicated**, and one of them
+is load-bearing: the claim *"Trp53 SKO yBM is not tumorigenic"* — that is, the contrast that holds up
 l'intero modello a due colpi — poggia su **Fig S5A,B**. Finché quel pannello non è letto, il
-contrasto DKO-vs-SKO è sostenuto dal testo e non dalla figura.
-**Perché la lettura è `partial_fulltext_read`:** lo scrittore del receipt ha **rifiutato**
-`complete_fulltext_read` con `coverage.supplementary: not_read`, e ha fatto bene. Una prima
+DKO-vs-SKO contrast is supported by the text and not by the figure.
+**Why the read is `partial_fulltext_read`:** the receipt writer **refused**
+`complete_fulltext_read` with `coverage.supplementary: not_read`, and was right to. A first
 stesura del manifest dichiarava "Coverage: complete"; è stata corretta.
 **Next action:** ~~adjudicare S1–S5 come immagini a risoluzione originale, poi ri-registrare a
 profondità completa con `reread_reason: inadequate_prior_coverage`.~~ **Fatto.**
@@ -1475,63 +1475,63 @@ the relationship between WWOX and BRCA1…*
 (⚠️ tre didascalie su sei invertite rispetto ai propri pannelli — vedi `DL-METH-081`).
 **Priority:** MEDIUM
 **Da recuperare:** `MOESM1-4` (tre `.pptx`, un `.docx`) — **non ancora scaricati**.
-**Perché è debito dichiarato e non una svista:** `Supplementary Fig. 1` è citata nel corpo per
-il confronto foci tumore-contro-normale, e non è stata adjudicata. La lettura è quindi
+**Why it is declared debt and not an oversight:** `Supplementary Fig. 1` is cited in the body for
+the tumour-versus-normal foci comparison, and it has not been adjudicated. The read is therefore
 `partial_fulltext_read` (`FTR-20260810-38499540-01`) **per dichiarazione, non per omissione** —
-la stessa forma che oggi, su `FT-050`, ha corretto due mie coppie di contraddizione. Registrarlo
-subito costa una riga; scoprirlo dopo costa la lettura due volte.
+the same form that today, on `FT-050`, corrected two of my contradiction pairs. Recording it
+immediately costs one line; discovering it later costs the read twice.
 **Next action:** recuperare i quattro supplementari, adjudicare S1, ri-registrare a profondità
 completa con `reread_reason: inadequate_prior_coverage`.
 
 **Aggiornamento 2026-09-09 (`scientist-b`, wave 3 di `AQEILAN-FT-B-001`) — il debito è PAGATO come
-lettura, NON ancora come receipt.** I quattro supplementari sono stati recuperati (Europe PMC
-`supplementaryFiles`), aperti e letti tutti: `MOESM1` (Sup Fig 1 A–D, quattro immagini ispezionate),
+read, NOT yet as a receipt.** The four supplementaries were retrieved (Europe PMC
+`supplementaryFiles`), opened and all read: `MOESM1` (Sup Fig 1 A–D, four images inspected),
 `MOESM2` (Sup Fig 2, micrografie più il grafico EMF letto a livello di record), `MOESM3` (le legende,
 `.docx`), `MOESM4` (il western blot grezzo, ispezionato e misurato). Sup Fig 1 è adjudicata. La
-lettura è **completa in copertura** — nessuna sezione resta `not_read` — ma la sessione è stata
-terminata da un rate limit **prima** che esistesse il manifest schema-v2, quindi **nessun receipt è
-stato appeso**: lo stato è `ANALYSIS_DONE_RECEIPT_NOT_PERSISTED` e il paper resta
+read is **complete in coverage** — no section remains `not_read` — but the session was
+terminated by a rate limit **before** the schema-v2 manifest existed, so **no receipt has
+been appended**: the status is `ANALYSIS_DONE_RECEIPT_NOT_PERSISTED` and the paper remains
 `partial_fulltext_read` nel ledger. Non è marcato completo in silenzio.
 
 Tutto ciò che serve per chiudere senza rileggere è in
-[[fulltext_dossiers/PMID38499540]] — tabella degli artefatti con i digest, i locator con le loro
-ancore, e § 8 come ricetta meccanica. I 9 locator body preesistenti sono stati ri-verificati
-carattere per carattere contro il nuovo deposito (9 esatti, 0 miss) e le 6 figure sono tornate
-byte-identiche ai digest del manifest precedente, quindi **nessun locator preesistente va rifatto**.
+[[fulltext_dossiers/PMID38499540]] — table of the artefacts with the digests, the locators with their
+anchors, and § 8 as a mechanical recipe. The 9 pre-existing body locators were re-verified
+character by character against the new deposit (9 exact, 0 miss) and the 6 figures came back
+byte-identical to the digests of the previous manifest, so **no pre-existing locator needs to be redone**.
 `references_enumerated` va corretto da 55 a **73**, contato sul deposito.
 
-🔴 **Un blocco non di budget resta, ed è registrato con la sua misura in § 7 del dossier:**
-`deepdive_manifest.py::_artifact_text` non ha un ramo `.pptx`, quindi la frase più consequenziale di
-tutta la lettura — la nota degli autori che dichiara che i t-test sono stati fatti sui *campi* e non
-sui *topi*, depositata nel riquadro note della slide di Sup Fig 2 — **non è oggi trasportabile come
-locator di testo verificabile dalla macchina**. Dichiararla `supplement` fallisce il validatore;
-dichiararla `figure` sarebbe falso, perché è testo. 3 dei 4 supplementari di questo articolo sono
-`.pptx`. La correzione è piccola e specifica ed è scritta lì; non è stata costruita perché una
+🔴 **One non-budget block remains, and it is recorded with its measure in § 7 of the dossier:**
+`deepdive_manifest.py::_artifact_text` does not have a `.pptx` branch, so the most consequential sentence of
+the whole read — the authors' note declaring that the t-tests were done on the *fields* and not
+on the *mice*, deposited in the notes pane of the Sup Fig 2 slide — **is not today transportable as a
+machine-verifiable text locator**. Declaring it `supplement` fails the validator;
+declaring it `figure` would be false, because it is text. 3 of the 4 supplementaries of this article are
+`.pptx`. The correction is small and specific and is written there; it was not built because a
 modifica al validatore scritta sotto rate limit si scrive i test addosso.
 
 **Aggiornamento 2026-09-09 (`scientist-b`, wave 4) — CHIUSO.** Manifest schema-v2 a **STRICT PASS,
 0 gap**, 34 locator su 14 artefatti fingerprintati; receipt **`FTR-20260909-38499540-02`,
 `complete_fulltext_read`**, appeso attraverso il writer validato, ledger a 141 receipt concatenati
-con la coda ri-ancorata. La ricetta del § 8 del dossier è stata trattata **come comodità e non come
+with the tail re-anchored. The recipe of § 8 of the dossier was treated **as a convenience and not as
 licenza**: tutti i 18 artefatti ri-fingerprintati (18/18 identici), i 9 locator body ri-verificati
-carattere per carattere contro l'XML corrente (**9 esatti, 0 miss, 0 nell'abstract**), tutte e sei
-le figure principali e tutte e sei le immagini del supplemento **ri-ispezionate in questa wave**, e
-la contraddizione di Fig 3D **ri-misurata da capo** dai centroidi dei marker rilevati
+character by character against the current XML (**9 exact, 0 miss, 0 in the abstract**), all six
+main figures and all six images of the supplement **re-inspected in this wave**, and
+the Fig 3D contradiction **re-measured from scratch** from the centroids of the detected markers
 programmaticamente contro un asse calibrato sui tick stampati dal pannello stesso — la calibrazione
-si auto-ancora, perché i marker rilevati riproducono i valori di gate stampati in Fig 3C (4.28 % e
+self-anchors, because the detected markers reproduce the gate values printed in Fig 3C (4.28 % and
 10.43 %). `references_enumerated` corretto **55 → 73** per conteggio di elementi; `table-wrap` = 0,
-quindi `tables: not_present` per conteggio e non per impressione.
+hence `tables: not_present` by count and not by impression.
 
-🔴 **Il blocco `.pptx` resta, e ha una seconda faccia scoperta in questa wave:** oltre all'assenza
+🔴 **The `.pptx` block remains, and has a second face discovered in this wave:** besides the absence
 del ramo `.pptx` in `_artifact_text`, `ARTIFACT_KINDS` **non ha un kind binario per i supplementari**
 (`{article_binary, article_text, supplement_text, figure, table}`), quindi un `.pptx` è dichiarabile
 solo come `supplement_text` — che poi la verifica del testo rifiuta. I tre contenitori `.pptx` non
-sono perciò dichiarati affatto in `source_artifacts`; **ciò che è stato ispezionato — le immagini
-estratte — è dichiarato e fingerprintato.** La nota degli autori sui *campi* invece dei *topi* resta
-quindi **solo nel dossier**, dichiarata come debito, e **non è stata mascherata da `figure`**.
+are therefore not declared at all in `source_artifacts`; **what was inspected — the extracted
+images — is declared and fingerprinted.** The authors' note on the *fields* instead of the *mice* therefore remains
+**only in the dossier**, declared as debt, and **has not been disguised as `figure`**.
 
 **Current status:** ✅ **CHIUSO** — `FTR-20260909-38499540-02`, `complete_fulltext_read`.
-Resta registrato, e non come parte di questa voce, il solo item harness: il ramo `.pptx` di
+Only the harness item remains recorded, and not as part of this entry: the `.pptx` branch of
 `_artifact_text` più un kind binario per i supplementari.
 
 ---
@@ -1541,38 +1541,38 @@ Resta registrato, e non come parte di questa voce, il solo item harness: il ramo
 **Paper:** PMID 25331887 / DOI 10.1073/pnas.1409252111 — Abu-Odeh 2014 *PNAS* — *WWOX, the
 common fragile site FRA16D gene product, regulates ATM activation and the DNA damage response*
 **Priority:** HIGH
-**Perché — versione originale, conservata perché è l'errore:** *«38499540 conclude che i suoi
+**Why — original version, kept because it is the error:** *«38499540 concludes that its
 risultati in vivo "correspond with previous in vitro findings" citando questo lavoro. La
-direzione WWOX→NHEJ nel modello murino è quindi ancorata a una fonte non letta.»*
+WWOX→NHEJ direction in the mouse model is therefore anchored to an unread source.»*
 🔴 **Falso, e la lettura lo ha dimostrato.** La frase *«correspond with previous in vitro
-findings»* cita **[17], [38], [39]** — nessuno dei quali è questo paper. `25331887` è il
-riferimento **[36]**, citato per l'asse ATM insieme a [35], e nella Discussione è nominato
+findings»* cites **[17], [38], [39]** — none of which is this paper. `25331887` is the
+reference **[36]**, cited for the ATM axis together with [35], and in the Discussion it is named
 **come conflitto**: *«In contrast, a previous paper by Abu-Odeh and colleagues, has shown that
 WWOX enhances HDR in U2OS cells [36]»*. Il DOI che avevo scritto era inventato
-(`1409753111`); quello vero è `1409252111`. Il `multihop` del manifest di 38499540 mappava
-questo PMID ai rif. 17 e 34: entrambi corretti nello stesso commit.
-**La forma dell'errore è quella di tutta la giornata, un piano più su:** avevo attribuito una
-citazione a una frase senza leggere il numero che la frase porta. È lo stesso difetto che
+(`1409753111`); the true one is `1409252111`. The `multihop` of the 38499540 manifest mapped
+this PMID to refs. 17 and 34: both corrected in the same commit.
+**The shape of the error is that of the whole day, one floor higher:** I had attributed a
+citation to a sentence without reading the number that the sentence carries. It is the same defect that
 l'audit `cited_panel_check` cerca fra testo e pannello, qui fra testo e bibliografia.
-**Perché valeva leggerlo lo stesso, e di più:** il conflitto è reale, è **dichiarato dagli
-autori**, e i due lavori hanno lo stesso autore senior. E il pannello aggiunge ciò che la
+**Why it was worth reading all the same, and more:** the conflict is real, it is **declared by the
+authors**, and the two works have the same senior author. And the panel adds what the
 spiegazione pubblicata non dice — vedi `DL-METH-084`.
-**Artefatto:** superficie strutturata acquisita dalla sweep del 2026-08-10
+**Artefact:** structured surface acquired by the 2026-08-10 sweep
 (`PMID25331887_AbuOdeh2014_PMC.html`), più il PDF locale usato **solo** come contenitore di
-immagini per estrarre le sette figure alla risoluzione depositata.
+images to extract the seven figures at the deposited resolution.
 **Current status:** ✅ **CHIUSO** — `FTR-20260810-25331887-01`, `partial_fulltext_read`
 (supplementary irrecuperabile, vedi `FT-053`). Manifest strict PASS, 29 locator.
 S1–S5 resi dal PDF sorgente a 220 dpi e ispezionati come immagini; la ricetta di rendering
 (digest sorgente · pagina · dpi · digest immagine) è nel manifest sotto
 `supplement_page_renders`, così un lettore con la propria copia rigenera byte identici senza
 che il repository ridistribuisca le figure dell'editore.
-🔴 **Il debito non era formale, e vale registrarlo perché la prossima volta si creda al gate:**
-il supplementary ha **corretto due coppie di contraddizione di questo stesso manifest**, in
-entrambi i casi perché avevo confrontato una frase con una figura principale che la frase
+🔴 **The debt was not formal, and it is worth recording so that next time the gate is believed:**
+the supplementary **corrected two contradiction pairs of this very manifest**, in
+both cases because I had compared a sentence with a main figure that the sentence
 **non cita** — `Fig 4D` invece di `S5B`, `Fig 4A` invece di `S4D`. E ha prodotto quattro
 reperti che esistono solo lì, fra cui **due conteggi di tumorigenicità incompatibili per lo
-stesso genotipo** (12/28 in Fig 4D contro 11/21 in S5B) e **MCM7 che non è più alto** nel
-pannello che il testo cita per dirlo. Lo scrittore della receipt aveva ragione a rifiutare
+same genotype** (12/28 in Fig 4D against 11/21 in S5B) and **MCM7 which is no longer higher** in the
+panel that the text cites to say so. The receipt writer was right to refuse
 `complete` al primo passaggio.
 
 ---
@@ -1580,33 +1580,33 @@ pannello che il testo cita per dirlo. Lo scrittore della receipt aveva ragione a
 ## FT-053 — Il supplementary di PMID 25331887 non è irrecuperato: è **irrecuperabile** dalle vie sancite
 **Paper:** PMID 25331887 / DOI 10.1073/pnas.1409252111 — Abu-Odeh 2014 *PNAS*
 **Priority:** ~~MEDIA-ALTA~~ → **ALTA**, elevata il 2026-08-10 a fine sessione.
-🔴 **Perché è salita, e non per rifinitura:** dopo il ri-audit in coda a `DL-MECH-083`, la
-**stabilizzazione** di WWOX da parte della catena K63 è ritaggata `PREMISE: NON RISOLTA` — e la
-sua unica evidenza è **`Fig S7B`**, che sta esattamente in questo supplementary. È la premessa
-più consequenziale della catena K63/ITCH/K274, quella che decide se `DL-MECH-083` sia un `DATO`
+🔴 **Why it moved up, and not for polishing:** after the re-audit at the end of `DL-MECH-083`, the
+**stabilisation** of WWOX by the K63 chain is retagged `PREMISE: NON RISOLTA` — and
+its only evidence is **`Fig S7B`**, which is exactly in this supplementary. It is the most
+consequential premise of the K63/ITCH/K274 chain, the one that decides whether `DL-MECH-083` is a `DATO`
 o un'inferenza, e il repository **non può raggiungerla** per le quattro vie documentate sotto.
-Non è un fallimento: è un debito localizzato al pannello, che è il massimo ottenibile quando
+It is not a failure: it is a debt localised to the panel, which is the most that can be obtained when
 manca l'accesso. Ma vale ora quanto una lettura mancante, non quanto una figura non adjudicata.
 **Che cosa manca:** `pnas.201409252SI.pdf`, figure **S1–S7**. Non è rifinitura: **S2B** porta
 l'unico confronto `WWOX+/+ / +/− / −/−` in MEF — cioè il solo dato genetico a dosaggio del
-paper — **S6C** è la discriminazione K63-contro-K48 su cui poggia l'intera lettura della catena
-ubiquitinica, e **S7B** è la misura di emivita citata nel corpo per dire che K274R è meno
-stabile. Tre affermazioni portanti del manifest hanno la loro evidenza lì dentro.
-**🔴 Le vie tentate, con la risposta letterale — questa voce esiste per non farle ritentare a
+paper — **S6C** is the K63-versus-K48 discrimination on which the entire reading of the ubiquitin
+chain rests, and **S7B** is the half-life measurement cited in the body to say that K274R is less
+stable. Three load-bearing statements of the manifest have their evidence in there.
+**🔴 The routes attempted, with the literal response — this entry exists so that they are not retried by
 qualcun altro fra un mese:**
 
 | Via | Risposta |
 |---|---|
 | OA package service (`oa.fcgi?id=PMC4226089`) | `error code="idIsNotOpenAccess"` |
 | Europe PMC `supplementaryFiles` per `PMC4226089` | `errCode 0` — *«Article with id PMC4226089 is not open access one»* |
-| CDN dell'editore, `pnas.org/lookup/suppl/doi:.../DCSupplemental/` | serve una **pagina HTML**, non il PDF (5 701 byte, `HTML document text`) — la stessa trappola già documentata nel manuale deep-dive |
+| Publisher CDN, `pnas.org/lookup/suppl/doi:.../DCSupplemental/` | serves an **HTML page**, not the PDF (5 701 byte, `HTML document text`) — the same trap already documented in the deep-dive manual |
 | PDF locale (`PMID25331887_AbuOdeh2014.pdf`) | dieci pagine, **solo l'articolo principale**; il SI non è allegato |
 
-**La distinzione che conta:** il paper ha un full text libero su PMC ma **non è open access**,
+**The distinction that matters:** the paper has a free full text on PMC but **is not open access**,
 e le due cose non coincidono. Il corpo si legge, il supplementary no. Un lettore che assume
-«è su PMC quindi il pacchetto OA esiste» tenta le tre vie e conclude che ha sbagliato comando.
+«it is on PMC so the OA package exists» tries the three routes and concludes that they used the wrong command.
 **Next action:** richiesta agli autori, oppure copia via biblioteca istituzionale. È materiale
-per la Fondazione allo stesso titolo dei dodici senza link libero del 2026-08-07.
+for the Foundation on the same footing as the twelve without a free link of 2026-08-07.
 **Current status:** ⬜ aperto — **bloccato su accesso, non su tempo.**
 
 ---
@@ -1620,28 +1620,28 @@ Association with Multiprotein Networks*
 abstract 2 186 separato dal validator) · più `PMID24550385_AbuOdeh2014.pdf` locale
 **Identità verificata dall'artefatto, non assunta:** l'intestazione PMC stampa
 `J Biol Chem . 2014 Feb 18;289(13):8865–8880. doi: 10.1074/jbc.M113.506790`, che coincide
-carattere per carattere con la citazione del **rif. 3** di `25331887`. Verificata prima di
-spendere, perché due volte oggi ho attribuito una citazione senza controllare il numero che la
+character by character with the citation of **ref. 3** of `25331887`. Verified before
+spending, because twice today I attributed a citation without checking the number that the
 frase porta.
-**Perché è il prossimo:** `25331887` scrive *«Our recent data revealed that ITCH mediates WWOX
+**Why it is next:** `25331887` writes *«Our recent data revealed that ITCH mediates WWOX
 ubiquitination at K274 (3)»* e *«ITCH … mediates K63-linked polyubiquitination of WWOX, leading
 to its stabilization and nuclear translocation (3)»*. **L'identificazione del residuo e della
-ligasi non è un risultato di `25331887`**: arriva già fatta da qui, e tutto ciò che ne discende
+ligase is not a result of `25331887`**: it arrives ready-made from here, and everything that descends from it
 — il mutante `K274R`, l'import nucleare ubiquitina-dipendente, il modello di Fig 7D, e
-`DL-MECH-083` — vi poggia sopra. È `IMPORTED_PREMISE_ATTRIBUTION_GATE` nella forma più pura
-che questo corpus abbia prodotto finora.
+`DL-MECH-083` — rests on it. It is `IMPORTED_PREMISE_ATTRIBUTION_GATE` in the purest form
+that this corpus has produced so far.
 **🔴 Le due domande che la lettura deve chiudere** — *poste come domande, non come reperti*: il
 solo materiale ispezionato finora è **l'abstract**, che è `NOT_EVIDENCE` e non chiude nulla.
-Sono scritte qui perché il prossimo giro parta già puntato, non perché siano una risposta.
+They are written here so that the next round starts already aimed, not because they are an answer.
 1. ~~**Questo paper nomina `K274`?**~~ → **RISTRETTA il 2026-08-10, non chiusa.** Ricerca
    d'esistenza a pattern dichiarato (`K\s*-?\s*274|Lys\s*-?\s*274|lysine\s+274`, case-insensitive)
-   sul corpo estratto: **10 occorrenze**, nelle forme `K274`, `K 274`, `Lys-274`. Il residuo
+   on the extracted body: **10 occurrences**, in the forms `K274`, `K 274`, `Lys-274`. The residue
    **è nominato nel corpo** — l'abstract non lo diceva, e il mio sospetto nasceva dall'unica
-   superficie che avevo guardato, che è `NOT_EVIDENCE` per costruzione. Cade quindi l'ipotesi
-   peggiore, cioè che `25331887` attribuisca il residuo a una fonte che non lo contiene.
+   surface that I had looked at, which is `NOT_EVIDENCE` by construction. So the worst
+   hypothesis falls, namely that `25331887` attributes the residue to a source that does not contain it.
    ⚠️ Il conteggio non stabiliva che il residuo fosse **identificato per esperimento qui**,
    invece che citato, elencato fra i mutanti dei Metodi o importato a sua volta. Dieci
-   occorrenze sono un fatto d'esistenza; *«è identificato in questa fonte»* è un fatto di
+   occurrences are a fact of existence; *«it is identified in this source»* is a fact of
    contenuto. **Risolta ispezionando i dieci contesti** — non il conteggio — e l'esperimento
    c'è: spettrometria di massa che identifica il peptide ubiquitinato `FTDINDSLGK274LDFSR`
    (Xcorr 2,11) accanto a `LAFTVDDNPTK100PTTR` (Xcorr 1,54), poi mutagenesi sito-diretta con
@@ -1650,60 +1650,60 @@ Sono scritte qui perché il prossimo giro parta già puntato, non perché siano 
    l'attribuzione di `25331887` regge.**
    *(Osservazione di triage, non un locator: le citazioni qui sopra vanno riverificate contro
    l'artefatto in sede di lettura completa, e non sostituiscono la lettura del corpo.)*
-2. **Questo paper riporta una `stabilizzazione`?** L'abstract dice che la ubiquitinazione K63
+2. **Does this paper report a `stabilizzazione`?** The abstract says that K63 ubiquitination
    porta a *«nuclear localization and increased cell death»*. `25331887` cita la stessa fonte
-   per *«stabilization and nuclear translocation»*. **Localizzazione e stabilizzazione non sono
-   la stessa affermazione**, e `DL-MECH-083` — la voce che rovescia il default *polyUb →
+   for *«stabilization and nuclear translocation»*. **Localisation and stabilisation are not
+   the same statement**, and `DL-MECH-083` — the entry that overturns the default *polyUb →
    proteasoma* — poggia sulla seconda.
-   ⚠️ **I conteggi non chiudono questa domanda e non vanno usati come se lo facessero.** Sul
+   ⚠️ **The counts do not close this question and must not be used as if they did.** On the
    corpo ricorrono `stabil` 12 volte, `degrad` 14, `half-life` 7, `proteasom` 2. Dicono che il
-   paper **discute** la stabilità; non dicono che riporti che la catena K63 **stabilizzi** WWOX.
+   paper **discusses** stability; they do not say that it reports that the K63 chain **stabilises** WWOX.
    🔴 **Il termine ricorre: se la lettura riporta la stabilizzazione, deve venire da un
-   esperimento nominato, non dalla frequenza della parola.** Una ricerca tecnica risponde a una
-   domanda d'esistenza, mai a una domanda di contenuto — è la regola 4 applicata al proprio
+   named experiment, not from the frequency of the word.** A technical search answers a
+   question of existence, never a question of content — it is rule 4 applied to one's own
    strumento di triage.
-   ⚠️ **Una frase della Discussione sembrava chiuderla e NON la chiude — correzione registrata
-   perché il quasi-reperto era persuasivo.** Avevo isolato *«Whether Lys-274 is the same lysine
+   ⚠️ **A sentence of the Discussion seemed to close it and does NOT close it — correction recorded
+   because the near-finding was persuasive.** I had isolated *«Whether Lys-274 is the same lysine
    in the WWOX C terminus that also targets WWOX for degradation is not known»* e ne avevo
-   tratto che la fonte non afferma la stabilizzazione. **Non segue.** Letto il paragrafo intero
-   e verificato verbatim contro l'artefatto, quel *«non è noto»* riguarda **se K274 sia anche
-   il sito di degradazione**, non se la catena K63 stabilizzi: sono domande imparentate e
+   drawn that the source does not state the stabilisation. **It does not follow.** Having read the whole paragraph
+   and verified verbatim against the artefact, that *«it is not known»* concerns **whether K274 is also
+   the degradation site**, not whether the K63 chain stabilises: they are related questions and
    distinte. Se avessi pesato la frase fuori dal suo paragrafo avrei avuto un reperto forte e
    sbagliato. **La domanda 2 resta aperta esattamente dov'era.**
-   🔴 **Il paragrafo però serve alla lettura vera, per un'altra ragione:** introduce
+   🔴 **The paragraph is however useful to the real read, for another reason:** it introduces
    **Mahajan et al. (rif. 62)** — *«full-length WWOX but not a truncated form of WWOX that
    lacks the C terminus, WWOXΔ5–8, is polyubiquitinated **and degraded**»* — cioè una
    **seconda via di ubiquitinazione su WWOX, con esito degradativo**, accanto a quella
    ITCH/K63/K274. Il rif. 62 è **PMID 16288044**, Mahajan 2005 *Cancer Res* 65:10514–10523,
    *«Role of Ack1 in polyubiquitination of tumor suppressor Wwox»*, **già presente in LEGEND
-   come `corpus placeholder`** e già trattato in `DL-MECH-048` e `DIS-001`. La lettura deve
-   quindi pesare la stabilizzazione **sapendo che la via alternativa è documentata**, non come
+   as `corpus placeholder`** and already treated in `DL-MECH-048` and `DIS-001`. The read must
+   therefore weigh stabilisation **knowing that the alternative route is documented**, not as
    se il default fosse semplicemente invertito. Vedi la calibrazione in coda a `DL-MECH-083`.
-**Come è emersa:** dalla lettura di `25331887` (`FTR-20260810-25331887-01`), enumerando le
+**Come è emersa:** from the read of `25331887` (`FTR-20260810-25331887-01`), enumerating the
 premesse importate invece dei risultati.
 **Current status:** ⬜ aperto, artefatto in casa, **identità verificata**. Non iniziato:
-interrotto prima di aprire il corpo per contesto residuo insufficiente a chiuderlo bene, che è
+interrupted before opening the body because of residual context insufficient to close it well, which is
 una condizione d'interruzione dichiarata e non un rinvio.
 
 ---
 
 > 🔴 **Nota di merge, 2026-08-10.** Le voci che seguono arrivano da un secondo ramo. Tenute
-> entrambe, e questa volta **senza collisione**: `048`–`054` da un lato, `055`–`056`
+> both, and this time **without collision**: `048`–`054` on one side, `055`–`056`
 > dall'altro. L'attore del secondo ramo aveva lasciato `053`–`054` liberi *come stacco*,
-> esattamente per non ripetere i quattro duplicati `FT-` trovati poche ore prima — e i numeri
-> che aveva evitato sono precisamente quelli che l'altro ramo ha poi usato. **Una spaziatura
+> exactly so as not to repeat the four `FT-` duplicates found a few hours earlier — and the numbers
+> that it had avoided are precisely those that the other branch then used. **A spacing
 > dichiarata ha fatto il lavoro che un identificatore condiviso non poteva fare.**
 
 ## FT-065 — ✅ APERTA E CHIUSA il 2026-08-10
 
-> **Rinumerata due volte il 2026-08-11**, `055 → 059 → 065`, alla fusione di due rami nella
+> **Renumbered twice on 2026-08-11**, `055 → 059 → 065`, at the merge of two branches into the
 > stessa ora. Nessuna ricevuta incatenata l'ha mai nominata, mentre entrambi i numeri che
 > lasciava erano rivendicati da una ricevuta che lo era: `FTR-20260810-24308844-01` per `055`,
 > `FTR-20260810-34268881-02` per `059`. Fra voci in collisione si muove sempre quella i cui
-> riferimenti si possono ancora ri-puntare — e questa, non avendone di incatenati, si è mossa
-> due volte. **Due spostamenti di una voce costano meno di un puntatore immutabile che mente.**
+> references can still be re-pointed — and this one, having no chained ones, moved
+> twice. **Two moves of an entry cost less than an immutable pointer that lies.**
 
-> **Numerazione:** `048`–`052` sono in uso o in rinumerazione da altri attori, `053`–`054`
+> **Numbering:** `048`–`052` are in use or being renumbered by other actors, `053`–`054`
 > lasciati liberi come stacco. Stessa disciplina dichiarata per `DL-*-085`: l'allocazione qui è
 > concorrente e non guardata, uno stacco costa nulla e una collisione costa un
 > `BLOCK_BATCH_COMMIT` a chi mergia per secondo.
@@ -1711,15 +1711,15 @@ una condizione d'interruzione dichiarata e non un rinvio.
 **Paper:** PMID 39416860 / DOI 10.3389/fped.2024.1453778 — Feng et al. 2024, *Front Pediatr* 12:1453778
 **Title:** WWOX-related epileptic encephalopathy caused by a novel mutation in the WWOX gene: a case report
 **Surface:** PMID 39416860 · `structured` · PMC11479972, JATS XML, CC BY 4.0 · più il PDF
-dell'editore come contenitore della figura.
+of the publisher as container of the figure.
 **Priority:** **ALTA** — non per il paper, per **la premessa che si diceva falsificasse**.
 
-**Perché è stata aperta:** `PMID 42128308` §9 la offre come uno dei tre controesempi che
+**Why it was opened:** `PMID 42128308` §9 offers it as one of the three counterexamples that
 falsificano il framework genotipo-fenotipo a tre classi — *«a homozygous missense WWOX mutation
 (p.Ser304Tyr), in which the patient exhibited rapid clinical deterioration and died in early
 infancy, despite the mutation type typically being associated with milder phenotypes»*.
-**«Missenso ⇒ funzione residua ⇒ più lieve» è la premessa sotto il ragionamento su ipomorfi e
-ASO in questo repository**, quindi un controesempio pubblicato che la uccide vale più di
+**«Missense ⇒ residual function ⇒ milder» is the premise under the reasoning on hypomorphs and
+ASO in this repository**, so a published counterexample that kills it is worth more than
 qualunque paper nuovo.
 
 **Lettura completa**, receipt `FTR-20260810-39416860-01`, manifest
@@ -1729,23 +1729,23 @@ CARE; PMC 404 sul percorso `bin`, pacchetto OA offerto solo su `ftp://`).
 
 ### 🔴 Il verdetto: la premessa NON è falsificata, e la review l'ha presentata come se lo fosse
 
-La zigosità che la review riporta è **accurata**. Quattro cose che la review non porta:
+The zygosity that the review reports is **accurate**. Four things that the review does not carry:
 
 | | |
 |---|---|
-| **ACMG** | la variante è **«Unclear clinical significance»**, dichiarato **due volte** — prima frase dell'analisi genetica e Tabella 1 |
+| **ACMG** | the variant is **«Unclear clinical significance»**, declared **twice** — first sentence of the genetic analysis and Table 1 |
 | **gli autori stessi** | ultima frase: la patogenicità *«require[s] validation through animal experiments and additional cases»* |
 | **secondo gene** | `CACNA1A c.4646A>G` p.Gln1549Arg, paterna, eterozigote, contro **DEE-42 autosomica dominante**, anch'essa VUS |
 | **coerenza interna** | il paper scrive **c.991C>A** nel testo e in conclusione, **c.911C>A** in Tabella 1 e in discussione |
 
 Sull'ultima, **l'aritmetica decide contro il testo corrente**: il codone 304 copre i nucleotidi
-910–912, quindi `c.911` cade nel codone 304 e `c.991` nel codone **331**. Solo `c.911C>A` è
-compatibile con `p.Ser304Tyr`. **E la stessa frase sbaglia anche l'amminoacido** — dice *«from
-glycine to serine»* stampando `p.Ser304Tyr`, serina→tirosina, nella propria parentesi. Due
-errori in una frase, e la metà che propaga a valle è la notazione proteica, cioè quella giusta.
+910–912, so `c.911` falls in codon 304 and `c.991` in codon **331**. Only `c.911C>A` is
+compatible with `p.Ser304Tyr`. **And the same sentence also gets the amino acid wrong** — it says *«from
+glycine to serine»* while printing `p.Ser304Tyr`, serine→tyrosine, in its own parenthesis. Two
+errors in one sentence, and the half that propagates downstream is the protein notation, that is, the right one.
 
-Gli autori argomentano contro il contributo di CACNA1A — il fenotipo DEE-42 non corrisponde
-bene, il padre lo porta senza fenotipo — e **l'argomento è ragionevole**. Ma è un argomento, non
+The authors argue against the contribution of CACNA1A — the DEE-42 phenotype does not match
+well, the father carries it without phenotype — and **the argument is reasonable**. But it is an argument, not
 una dimostrazione, e un controesempio usato per rovesciare una regola genotipo-fenotipo non può
 lasciar cadere in silenzio un candidato concorrente in un gene epilettico dominante.
 
@@ -1753,40 +1753,40 @@ lasciar cadere in silenzio un candidato concorrente in un gene epilettico domina
 consanguinei (cugini) entrambi portatori eterozigoti, esordio a un mese, nessun inseguimento
 oculare, nessun controllo del capo, ipoacusia bilaterale, corpo calloso sottile, EEG
 epilettiforme con asincronia interemisferica, **morto a sei mesi**. Come **osservazione
-fenotipica** regge qualunque sia la classificazione formale della variante. Ciò che il paper non
-può stabilire è che il missenso l'abbia **causata** — ed è il passo che la review compie.
+phenotypic** holds whatever the formal classification of the variant. What the paper cannot
+establish is that the missense **caused** it — and that is the step that the review takes.
 
 ### 🔴 Terza istanza in una sola review della stessa compressione, ora sul lato clinico
 
 `PMID 42128308` dice *«restored»* dove il suo stesso primario mostra dieci volte il wild type;
-presenta la rimozione di WPRE come scelta di sicurezza dove il primario mostra un costo di sei
+presents the removal of WPRE as a safety choice where the primary shows a cost of six
 volte la dose; e qui comprime **una VUS con un candidato concorrente** in *«despite the mutation
 type typically being associated with milder phenotypes»*. **Tre volte la review enuncia la metà
-semplice.** È una proprietà della review, visibile solo leggendo ciò che cita.
+simple.** It is a property of the review, visible only by reading what it cites.
 
 ### Cosa la figura ha risolto e cosa ha rifiutato di risolvere
 
-Il **trio è interamente nel pannello e solo asserito nel testo**: probando omozigote su lettura
+The **trio is entirely in the panel and only asserted in the text**: proband homozygous on a read
 **forward e reverse**, entrambi i genitori eterozigoti per WWOX, **madre wild-type** per
 CACNA1A — che è ciò che rende quell'allele esclusivamente paterno.
 
-🔴 **L'aggiudicazione per cui avevo aperto il pannello è fallita, e registrarlo è il risultato.**
+🔴 **The adjudication for which I had opened the panel failed, and recording that is the result.**
 Le tracce mostrano che la sostituzione è **C→A**, compatibile con **entrambe** le posizioni
-candidate perché entrambe sono C>A: **un cromatogramma non porta una coordinata**. Ho anche
+candidates because both are C>A: **a chromatogram does not carry a coordinate**. I also
 **rifiutato di aggiudicare l'EEG** — una singola epoca rappresentativa non stabilisce la
 distribuzione regionale che la didascalia rivendica.
 
-**La rotta della figura è essa stessa un reperto:** PMC dà 404 sul percorso `bin`, il pacchetto
+**The route of the figure is itself a finding:** PMC gives 404 on the `bin` path, the package
 OA è offerto solo su `ftp://`, l'HTML di Frontiers serve `image_m` a **1056×604**. Il PDF
 dell'editore porta la stessa figura a **1955×1118, 300 ppi effettivi, `smask = 0`** — 1,85× più
-pixel per dimensione. Misurato prima di estrarre, secondo la regola corretta stasera. Leggere
-una base Sanger dalla copia servita avrebbe significato leggerla con un terzo dei pixel che
+pixels per dimension. Measured before extracting, according to the rule corrected this evening. Reading
+a Sanger base from the served copy would have meant reading it with a third of the pixels that
 l'editore ha spedito.
 
 **Debito residuo, ed è dove va guardato adesso:** i due controesempi che deciderebbero davvero
 la questione — **la delezione dell'introne 4 di Oliver 2023** (categoria 2 per genotipo,
 categoria 1 per gravità) e i **sei pazienti prevalentemente missenso di Havali 2021** — restano
-non letti. Dopo questa lettura sono loro, e non questo paper, gli elementi di coda di maggior
+not read. After this read it is they, and not this paper, the queue elements of greatest
 valore per la premessa ipomorfi/ASO. **Entrambi triageati la sera stessa: vedi `FT-056`.**
 
 ---
@@ -1795,26 +1795,26 @@ valore per la premessa ipomorfi/ASO. **Entrambi triageati la sera stessa: vedi `
 
 **Papers:** PMID 34034642 / DOI 10.1080/01616412.2021.1932173 — Havali et al. 2021, *Neurol Res*
 · PMID 36779245 / DOI 10.1111/epi.17542 — Oliver et al. 2023, *Epilepsia*
-**Priority:** **ALTA** — sono i due che decidono *«missenso ⇒ funzione residua ⇒ più lieve»*,
-dopo che `FT-065` ha stabilito che il terzo controesempio non la falsifica.
+**Priority:** **HIGH** — they are the two that decide *«missense ⇒ residual function ⇒ milder»*,
+after `FT-065` established that the third counterexample does not falsify it.
 
 ### 🔴 Havali 2021 — closed access, e lo dichiaro come rotta, non come proprietà
 
 | rotta | risposta letterale |
 |---|---|
-| `elink pubmed→pmc` | **nessun linkset `pubmed_pmc`** — solo `pubmed_pmc_refs`, che sono articoli *che citano* questo |
+| `elink pubmed→pmc` | **no `pubmed_pmc` linkset** — only `pubmed_pmc_refs`, which are articles *that cite* this one |
 | `esummary articleids` | solo `pubmed` e `doi`; **nessun `pmc`** |
 | Europe PMC | `isOpenAccess: N` · `inPMC: N` · `hasPDF: N` · *«Subscription required»* |
 | Unpaywall | `is_oa: false` · `oa_status: closed` · nessuna `oa_location` |
 
 🔴 **Formulazione deliberata:** *non l'ho potuto recuperare per queste rotte*, **non** *«è
-irrecuperabile»*. La lezione del 2026-08-10 mattina è che ho già testato una volta la mia
+unretrievable»*. The lesson of the morning of 2026-08-10 is that I have already once tested my
 capacità di recuperare un artefatto e registrato la risposta come proprietà dell'artefatto —
 due ritrattazioni poggiavano su quella premessa falsa. Chi ha accesso istituzionale lo prenda.
 
-🔴 **E una trappola nella rotta stessa, che vale oltre questo paper:** `elink` ha restituito tre
+🔴 **And a trap in the route itself, which holds beyond this paper:** `elink` returned three
 `<Id>` e leggerli senza il `LinkName` avrebbe fatto concludere che un deposito PMC esisteva.
-Erano `pubmed_pmc_refs`. **Un `<Id>` nella risposta non è un `<Id>` alla domanda che hai fatto.**
+They were `pubmed_pmc_refs`. **An `<Id>` in the response is not an `<Id>` to the question you asked.**
 
 ### 🔴 Oliver 2023 — già letto il 2026-08-04, e i suoi locator non sono verificabili
 
@@ -1823,58 +1823,58 @@ Erano `pubmed_pmc_refs`. **Un `<Id>` nella risposta non è un `<Id>` alla domand
 (`PMID36779245_Oliver2023_PMC.xml`, 183 753 byte, CC BY-NC-ND). Nessuna rilettura: la regola 7
 la ammette solo con `reread_reason`, e qui non serve una rilettura — serve una misura.
 
-**Misurata. E la causa non sono le letture: è la normalizzazione del validatore.**
+**Measured. And the cause is not the reads: it is the validator's normalisation.**
 
 | variante | verificati |
 |---|---|
 | il validatore com'è oggi | **7 / 20** |
 | + punteggiatura Unicode ripiegata | 9 / 20 |
 | elementi inline uniti **senza** spazio | 7 / 20 |
-| **entrambe insieme** | **16 / 20** |
+| **both together** | **16 / 20** |
 
 Il meccanismo, misurato e non supposto: l'XML contiene `<italic>WWOX</italic>‐DEE` **30 volte**,
-e `_xml_surfaces` unisce **ogni** nodo di testo con uno spazio. La superficie estratta legge
-quindi `WWOX ‐DEE` (27 occorrenze) e `WWOX‐ DEE` (8) — **uno spazio che l'autore non ha mai
+and `_xml_surfaces` joins **every** text node with a space. The extracted surface therefore reads
+`WWOX ‐DEE` (27 occurrences) and `WWOX‐ DEE` (8) — **a space that the author never
 scritto**, fabbricato al confine del markup. Unendo gli elementi inline senza separatore,
 `WWOX ‐DEE` passa da 27 a **0** e `WWOX‐DEE` da 0 a **35**.
 
-**Nessuna delle due correzioni basta da sola** — 7 e 7 — e insieme fanno 16. I **4 residui**
-falliscono tutti in posizione tarda e su un marcatore di citazione: è una **terza causa
-distinta**, probabilmente il contenuto di `<xref>` che la citazione omette e l'estrattore
+**Neither of the two corrections is enough alone** — 7 and 7 — and together they make 16. The **4 residuals**
+all fail in a late position and on a citation marker: it is a **third distinct
+cause**, probably the content of `<xref>` that the quotation omits and the extractor
 conserva.
 
-🔴 **Una prima ipotesi era sbagliata e la misura l'ha colta:** avevo attribuito tutto alla
-punteggiatura Unicode, che da sola ne recupera **2 su 13**. Registrato perché è il motivo per
-cui la seconda ipotesi è stata *testata* invece che asserita.
+🔴 **A first hypothesis was wrong and the measurement caught it:** I had attributed everything to
+Unicode punctuation, which alone recovers **2 of 13**. Recorded because it is the reason
+why the second hypothesis was *tested* instead of asserted.
 
-**Perché conta oltre questo paper:** il nome del gene è in corsivo in ogni rivista, quindi
-**ogni citazione che contiene `WWOX-DEE` fallisce, in tutto il corpus** — e il gene attorno a
-cui ruota questo repository è il token che più probabilmente rompe un locator. I conteggi
-*«not found»* di chi misura la salute del corpus vanno riletti alla luce di questo: **le letture
-sono in larga parte sane e il difetto è nel normalizzatore.**
+**Why it matters beyond this paper:** the gene name is in italics in every journal, so
+**every quotation containing `WWOX-DEE` fails, across the whole corpus** — and the gene around
+which this repository revolves is the token most likely to break a locator. The *«not found»*
+counts of whoever measures the health of the corpus must be reread in the light of this: **the reads
+are largely sound and the defect is in the normaliser.**
 
 **Controllo sui miei:** 90 locator testuali su sei manifest, **0 portano uno spazio fabbricato**.
-Non per merito — le mie catture verificavano contro l'estrattore stesso, quindi uno spazio
+Not by merit — my captures verified against the extractor itself, so a space
 fabbricato sarebbe entrato nello snippet e avrebbe *superato* il controllo. Non è successo, ma
 la protezione era accidentale.
 
 **Non riparato qui:** è infrastruttura e oggi si legge. La correzione tocca `_xml_surfaces` e
-va con la sua batteria di mutazione, perché una normalizzazione troppo aggressiva
-nasconderebbe esattamente le sostituzioni stampabili che il sentinella della regola 5d esiste
+goes with its mutation battery, because too aggressive a normalisation
+would hide exactly the printable substitutions that the sentinel of rule 5d exists
 per trovare.
 
 **Cosa resta da leggere davvero:** il caso dell'introne 4 di Oliver 2023 — categoria 2 per
-genotipo, categoria 1 per gravità — **non è fra i 20 locator esistenti**, verificato. Quindi il
-paper è letto ma il reperto che serve alla premessa non è catturato. **Fatta la sera stessa:
+genotype, category 1 by severity — **is not among the 20 existing locators**, verified. So the
+paper is read but the finding that serves the premise is not captured. **Done the same evening:
 vedi sotto.**
 
 ### ✅ Lettura mirata di Oliver 2023 — `FTR-20260810-36779245-03`, `partial_fulltext_read`
 
 `reread_reason: inadequate_prior_coverage`. Lette: metodi 2.4, risultati 3.6 e 3.7, Tabella 3 e
-la discussione corrispondente. **Le sezioni non toccate sono dichiarate `not_read`**, non
+the corresponding discussion. **The sections not touched are declared `not_read`**, not
 ereditate dal receipt precedente. Nove citazioni verificate uniche contro il corpo estratto, e
-**sette di nove anche nel markup grezzo** — scelte deliberatamente per non attraversare un
-confine di corsivo, così sono verbatim in entrambi i sensi e non solo rispetto all'artefatto
+**seven of nine also in the raw markup** — chosen deliberately so as not to cross an
+italics boundary, so they are verbatim in both senses and not only with respect to the artefact
 dell'estrattore.
 
 #### 🔴 La risposta è più grande della domanda: la classe centrale del framework non esiste nei dati della fonte che l'ha costruita
@@ -1888,7 +1888,7 @@ Oliver è:
 
 La review `PMID 42128308` presenta la classe 2 come *«associated with intermediate phenotypes»*
 e poi offre controesempi a un framework **la cui stessa fonte nega quella classe**. Non è un
-controesempio dentro il framework: è **la fonte del framework che ne smentisce un terzo**.
+counterexample inside the framework: it is **the source of the framework that disproves a third of it**.
 
 #### Ciò che i dati sostengono è binario, non ternario, e su un asse solo
 
@@ -1907,7 +1907,7 @@ genetic groups»*: **una divisione binaria, scritta come tale.**
 Paziente 6 è tabulato `c.49G > A, p.Glu17Lys (mat)/intron 4 deletion (pat)` con combinazione
 genetica **`Missense/null`**: Oliver classifica la delezione dell'introne 4 **come null**,
 perché *«the intron 3 deletion was a benign variant, whereas the intron 4 variant resulted in
-exon 5 skipping»*. È dunque **un ordinario caso di classe 2 secondo la codifica di Oliver**, non
+exon 5 skipping»*. It is thus **an ordinary class 2 case according to Oliver's coding**, not
 un'anomalia. La review lo descrive come un caso che *«technically falls under category 2 … with
 one allele lacking a canonical deletion mutation»* la cui gravità eguagliava la categoria 1 —
 ma in uno schema dove la classe 2 **non mostra alcun fenotipo intermedio**, un paziente di
@@ -1920,22 +1920,22 @@ classe 2 grave quanto la classe 1 è **il risultato atteso, non un controesempio
 
 **Lo stesso residuo, due sostituzioni, due malattie.** E *«no region of the gene emerged as
 specific»* per DEE contro SCAR12: le due varianti missenso SCAR12 stanno **vicine** a varianti
-DEE. La gravità è **specifica della sostituzione**, non del residuo e non della regione: quindi
-*«missenso ⇒ funzione residua ⇒ più lieve»* fallisce **al livello della propria categoria**.
+DEE. Severity is **specific to the substitution**, not to the residue and not to the region: so
+*«missense ⇒ residual function ⇒ milder»* fails **at the level of its own category**.
 
-Chiude un anello con `FT-045`: **P47T** è l'allele del modello murino SCAR12 che tiene la
-proteina WWOX **a livello wild type** disattivando il motivo PPXY della WW1.
+It closes a loop with `FT-045`: **P47T** is the allele of the SCAR12 mouse model that keeps the
+WWOX protein **at wild type level** while disabling the PPXY motif of WW1.
 
 #### Due dati che atterrano qui dentro
 
-- **`p.Gln230Pro` è l'allele missenso WWOX-DEE più ricorrente della letteratura**: tre dei dodici
-  pazienti non imparentati di Oliver — omozigote in due, eterozigote composto in uno — più **sei
-  famiglie già riportate** da Iran, Afghanistan, Francia e Marocco. È l'allele attorno a cui è
-  costruito il lavoro di proteostasi di questo repository.
-- **Ascertainment, dichiarato dal paper:** la loro coorte è più anziana (media 8a 2m contro 3a
-  4m) e meno letale (23% contro 38%) della letteratura con cui è messa in pool, con null/null al
-  50% contro 60%. È una ragione per leggere la curva di sopravvivenza **come confronto fra
-  gruppi**, non come prognosi assoluta.
+- **`p.Gln230Pro` is the most recurrent WWOX-DEE missense allele in the literature**: three of the twelve
+  unrelated patients of Oliver — homozygous in two, compound heterozygous in one — plus **six
+  families already reported** from Iran, Afghanistan, France and Morocco. It is the allele around which
+  the proteostasis work of this repository is built.
+- **Ascertainment, declared by the paper:** their cohort is older (mean 8a 2m against 3a
+  4m) and less lethal (23% against 38%) than the literature with which it is pooled, with null/null at
+  50% against 60%. It is a reason to read the survival curve **as a comparison between
+  groups**, not as an absolute prognosis.
 
 #### 🔴 Perché queste nove citazioni non sono nel manifest
 
@@ -1947,29 +1947,29 @@ riparato**, che è di Plan.
 
 ---
 
-> 🔴 **Nota di merge, 2026-08-11.** Le voci che seguono arrivano da un terzo ramo, e questa
+> 🔴 **Merge note, 2026-08-11.** The entries that follow arrive from a third branch, and this
 > volta la spaziatura dichiarata non è bastata: entrambi i lati hanno allocato **055** e
 > **056**.
 >
-> 🔴 **A decidere chi si muove non è chi è arrivato dopo: è quale riferimento sta dentro la
-> catena hash e quindi non si riscrive.** Ce n'è esattamente uno per lato, e cadono in versi
+> 🔴 **What decides who moves is not who arrived later: it is which reference sits inside the
+> hash chain and therefore is not rewritten.** There is exactly one per side, and they fall in opposite
 > opposti:
 >
-> - `FTR-20260810-24308844-01` nomina `FT-055` nel proprio testo → la voce **di questo blocco**
+> - `FTR-20260810-24308844-01` names `FT-055` in its own text → the entry **of this block**
 >   tiene `055`, e si sposta invece quella dell'altro lato (Feng 2024): **`055 → 059`**, poi
->   `059 → 065` alla fusione successiva, un'ora dopo;
+>   `059 → 065` at the following merge, an hour later;
 > - `FTR-20260810-36779245-03` ha `outputs: […#FT-056]` → la voce **dell'altro lato** tiene
->   `056`, e si sposta questa (Santini 2014): **`056 → 060`**, poi `060 → 066`.
+>   `056`, and this one moves (Santini 2014): **`056 → 060`**, then `060 → 066`.
 >
-> *(I secondi spostamenti sono aggiunti qui il 2026-08-11 dalla fusione del ramo successivo:
-> una nota di merge che non viene aggiornata dalla fusione dopo diventa essa stessa un
-> puntatore stantio, cioè il difetto che questa nota descrive.)*
+> *(The second moves are added here on 2026-08-11 by the merge of the following branch:
+> a merge note that is not updated by the next merge itself becomes a
+> stale pointer, that is, the defect that this note describes.)*
 >
 > Rinumerare per anzianità avrebbe lasciato una ricevuta immutabile a nominare `FT-055` mentre
 > `FT-055` era diventata la voce di un altro paper — un puntatore che non si rompe e cambia
-> significato, che è la classe di difetto misurata stamattina sul ledger delle ricevute. Tutti
-> i riferimenti mobili sono ri-puntati in questo stesso passaggio. `057` e `058` non
-> collidevano **con questo ramo** e non si sono mossi qui; si sono mossi alla fusione dopo.
+> meaning, which is the class of defect measured this morning on the receipt ledger. All
+> the movable references are re-pointed in this same pass. `057` and `058` did not
+> collide **with this branch** and did not move here; they moved at the following merge.
 
 ## FT-055 — Le sette figure di PMID 24308844, e l'esperimento che **non** è stato eseguito
 **Paper:** PMID 24308844 / DOI 10.1021/bi400987k — Schuchardt 2013, *Biochemistry* 52(51) —
@@ -1977,65 +1977,65 @@ riparato**, che è di Plan.
 **Priority:** **ALTA**
 **Surface:** `structured` · `PMID24308844_Schuchardt2013_PMC.xml` (JATS da `efetch`,
 sha256 `00da56df…`) · corpo letto integralmente, `FTR-20260810-24308844-01`
-*(Voce creata il 2026-08-10 **dopo** che tre riferimenti la citavano già — manifest, ricevuta e
-rapporto — senza che esistesse. Uno dei tre è dentro la catena hash e non si riscrive. Un debito
-citato e mai aperto è un debito che evapora: è la stessa forma delle collisioni di ID, vista dal
+*(Entry created on 2026-08-10 **after** three references already cited it — manifest, receipt and
+report — without it existing. One of the three is inside the hash chain and is not rewritten. A debt
+cited and never opened is a debt that evaporates: it is the same shape as the ID collisions, seen from the
 lato opposto — non due voci con un nome, ma un nome senza voce.)*
 
 ### 🔴 Il punto non è la copertura: è che l'esperimento non è stato eseguito
-Questo paper era stato assegnato come **controllo** su una domanda precisa: il mio tasso di
-contraddizione del **29,3%** contro il 12–18% degli altri lettori è il metodo o il campione? Quel
+This paper had been assigned as a **control** on a precise question: is my contradiction
+rate of **29.3%** against the other readers' 12–18% the method or the sample? That
 tasso è definito come **contraddizioni per locator su figura ispezionato**.
 
-**Ho ispezionato zero figure.** Quindi lo «zero contraddizioni» che la lettura ha prodotto è
+**I inspected zero figures.** So the «zero contradictions» that the reading produced is
 testo-contro-tabelle — **una quantità diversa, su un altro asse**, con numeratore e denominatore
 entrambi assenti. Non falsifica nulla e non conferma nulla. **L'esperimento resta aperto, non
 fallito**, e si esegue qui.
 
-⚠️ **E la lezione di metodo va con la voce, perché è la stessa che il paper insegna:** il titolo
+⚠️ **And the method lesson goes with the entry, because it is the same one the paper teaches:** the title
 del mio rapporto diceva *«zero contraddizioni»* mentre l'ultimo paragrafo diceva che non è sullo
-stesso asse. **A viaggiare è il titolo.** È letteralmente la forma trovata nell'abstract di
-questo stesso articolo — *«akin to the binding of WW1»* smentito dalla sua Tabella 3 — applicata
+same axis. **What travels is the title.** It is literally the shape found in the abstract of
+this very article — *«akin to the binding of WW1»* refuted by its own Table 3 — applied
 al mio rapporto su di esso.
 
 ### Che cosa manca, con il costo di ciascuna
-| figura | che cosa porta | perché pesa |
+| figure | what it carries | why it weighs |
 |---|---|---|
-| **2** e **4** | isoterme ITC | **ogni Kd citato** (144 · 383 · 362 · 68 µM) esce da questi fit, mai ispezionati |
-| **3** | modello strutturale WW1/WW2–ErbB4_PY3 | è l'evidenza dell'argomento **W44/Y85**, il reperto di raggio maggiore della lettura |
-| **5** | light scattering, profili di eluizione | la spalla di omodimerizzazione che gli autori dichiarano irrilevante |
+| **2** and **4** | ITC isotherms | **every cited Kd** (144 · 383 · 362 · 68 µM) comes out of these fits, never inspected |
+| **3** | WW1/WW2–ErbB4_PY3 structural model | it is the evidence for the **W44/Y85** argument, the widest-reaching finding of the reading |
+| **5** | light scattering, elution profiles | the homodimerization shoulder that the authors declare irrelevant |
 | **6** e **7** | RMSD/RMSF/Rg e istantanee MD | il modello «chaperone», che gli autori stessi dichiarano non dimostrato |
 | **1** | architettura ErbB4 e sequenze dei peptidi | la nomenclatura P0/P+1/Y+3 su cui poggia tutto il resto |
 
-**Next action:** recuperare le sette figure — `smask` misurato prima di scegliere fra estrazione
+**Next action:** retrieve the seven figures — `smask` measured before choosing between extraction
 e render, e **registrare la risoluzione oltre alla superficie** — un locator per figura o
 rinuncia nominata, poi ri-registrare a profondità completa con
-`reread_reason: inadequate_prior_coverage`. Solo allora il tasso è calcolabile su questo paper.
-**Current status:** ⬜ aperto. Debito **di sessione, non del paper**: la rinuncia è nominata nel
+`reread_reason: inadequate_prior_coverage`. Only then is the rate computable on this paper.
+**Current status:** ⬜ open. A debt **of the session, not of the paper**: the waiver is named in the
 manifest sotto `figure_coverage.waiver`, con il costo di ciascuna figura scritto.
 
 🔴 **AGGIUNTA 2026-08-10, e cambia la natura del debito.** Sopra ho attribuito la rinuncia al
 budget. C'era una **seconda ragione, che non conoscevo mentre scrivevo**: `PMID24308844_Schuchardt2013_PMC.xml`
 colloca **0 dei suoi 7 elementi `<fig>` dentro `<body>`**, e l'ho letto con un estrattore delimitato
-al corpo. **Non ho mai visto una sola didascalia di questo paper.** Si vede nel manifest: le sette
-voci figura sono tutte attestazioni da pixel e **non esiste un solo locator su didascalia**, mentre
-su `25331887` — HTML, didascalie nella pagina — ne ho due, ed entrambe portano peso. L'assenza
+to the body. **I never saw a single caption of this paper.** It shows in the manifest: the seven
+figure entries are all attestations from pixels and **not a single caption locator exists**, whereas
+on `25331887` — HTML, captions in the page — I have two, and both carry weight. The absence
 sembrava una scelta; era una superficie invisibile. Censimento e regola in `DL-METH-097`.
-**Al prossimo run le didascalie si leggono per prime**, prima delle figure: costano nulla e sono
-il posto dove questo corpus ha già trovato tre reperti.
+**On the next run the captions are read first**, before the figures: they cost nothing and are
+the place where this corpus has already found three findings.
 
 ---
 
 ## FT-066 — Santini et al., *Oncogene* 2014: la freccia ATM→ITCH non è di questo laboratorio, e dal commentary non è raggiungibile
 
-> **Rinumerata `056 → 060 → 066` il 2026-08-11**, per la stessa ragione e nella stessa ora:
+> **Renumbered `056 → 060 → 066` on 2026-08-11**, for the same reason and within the same hour:
 > `FTR-20260810-36779245-03` rivendica `056` in `outputs`, `FTR-20260810-24550385-01/-02`
-> rivendicano `060`. Nessuna ricevuta nomina questa voce.
+> claim `060`. No receipt names this entry.
 
 **Paper:** DOI 10.1038/onc.2013.52 — Santini S *et al.*, *Oncogene* 2014;33(9):1113–1123 —
 *ATM kinase activity modulates ITCH E3-ubiquitin ligase activity*
-**PMID 23435430** · **PMCID PMC3938399** — risolti nella stessa sessione via `esearch` sul DOI,
-subito dopo aver scritto questa voce. La citazione originaria era stata letta dalla reference list
+**PMID 23435430** · **PMCID PMC3938399** — resolved in the same session via `esearch` on the DOI,
+right after writing this entry. The original citation had been read from the reference list
 di `PMID 25331887` (voce 42), verificata carattere-per-carattere contro
 `files/fulltext/PMID25331887_AbuOdeh2014_PMC.html` (`sha256 8c629a54…`).
 
@@ -2045,30 +2045,30 @@ di `PMID 25331887` (voce 42), verificata carattere-per-carattere contro
 Otto figure `F1`–`F8`, 38 referenze, nessuna tabella. **È raggiungibile.**
 
 🔴 **E le due vie non concordano su che cosa sta dentro `<body>`.** Corpo `efetch` 29 341
-caratteri contro **46 114** di Europe PMC. La differenza non è coda: `efetch` colloca **tutti e
-otto** gli elementi `<fig>` **fuori** dal `<body>`, Europe PMC tutti e otto **dentro**. Otto
+characters against **46 114** from Europe PMC. The difference is not a tail: `efetch` places **all
+eight** `<fig>` elements **outside** the `<body>`, Europe PMC all eight **inside**. Eight
 didascalie — otto frasi dichiarative, una per figura — che un estrattore delimitato al `<body>`
 non mostra affatto. **Dichiarare Europe PMC come `article_text`**, e comunque contare le figure
-dentro il corpo prima di leggere (vedi `DL-METH-097`).
+inside the body before reading (see `DL-METH-097`).
 
-**Perché è in coda, e non è una questione bibliografica.** `PMID 25331887` scrive nella Discussion
+**Why it is in the queue, and it is not a bibliographic matter.** `PMID 25331887` writes in the Discussion
 *«After DNA damage, ATM positively regulates the ligase activity of ITCH (42)»* — con il numero.
-Il suo Author's View `PMID 27308504` scrive nella didascalia della propria unica figura *«Activated
+Its Author's View `PMID 27308504` writes in the caption of its own single figure *«Activated
 ATM phosphorylates and positively regulates the ligase activity of ITCH»* — **senza numero**, dentro
 un modello presentato come proprio, e **il riferimento 42 non compare fra le dieci voci del
 commentary**. Un lettore che partisse dall'Author's View per risalire a quella freccia non
 troverebbe alcun percorso.
 
-🔴 **È la freccia che chiude l'anello.** Senza ATM→ITCH il *feed-forward loop* del modello è aperto:
-resta ITCH→WWOX→ATM, una catena lineare. L'anello — la proprietà che rende il modello
-interessante — poggia interamente su un lavoro di terzi che questo corpus non ha letto.
+🔴 **It is the arrow that closes the loop.** Without ATM→ITCH the model's *feed-forward loop* is open:
+what remains is ITCH→WWOX→ATM, a linear chain. The loop — the property that makes the model
+interesting — rests entirely on third-party work that this corpus has not read.
 `IMPORTED_PREMISE_ATTRIBUTION_GATE`, su una premessa che porta peso.
 
 **Next action (sessione fredda):** risolvere `10.1038/onc.2013.52` → PMID/PMCID via `idconv` o
 `esearch`; preflight a tre vie; se `Oncogene` 2014 non è open access, dichiararlo e accodare come
 `PREMISE: NON RISOLTA` invece di assumere il segno. **La domanda precisa da porre al paper:** ATM
 fosforila ITCH *direttamente*, e l'effetto sull'attività ligasica è misurato o inferito? La
-direzione conta: se ATM *attiva* ITCH e ITCH *stabilizza* WWOX, l'anello è positivo; se in quel
+direction matters: if ATM *activates* ITCH and ITCH *stabilizes* WWOX, the loop is positive; if in that
 paper l'effetto fosse inibitorio, il modello di `27308504` si rovescia.
 **Current status:** ✅ **CHIUSA il 2026-08-11.** `FTR-20260811-23435430-01`, manifest
 `PMID23435430.json`, `MANIFEST STRICT PASS 0 gaps` al primo tentativo. Lettura **parziale**:
@@ -2077,7 +2077,7 @@ non recuperate**.
 
 ### La risposta, e la direzione regge mentre la fermezza no
 
-**Il segno è positivo**, quindi il modello di `27308504` non si rovescia. Ma la catena
+**The sign is positive**, so the model of `27308504` is not overturned. But the chain
 dell'affermazione, tre paper e tre artefatti impronta-verificati, si legge così:
 
 | paper | come lo dice |
@@ -2086,14 +2086,14 @@ dell'affermazione, tre paper e tre artefatti impronta-verificati, si legge così
 | Abu-Odeh 2014 (`25331887`) | «ATM positively **regulates** the ligase activity of ITCH **(42)**» — verbo neutro, attenuazione caduta, **citazione tenuta** |
 | Hazan 2015 (`27308504`) | «Activated ATM **phosphorylates** and positively regulates…» — verbo molecolare specifico, **citazione sparita** |
 
-🔴 **L'affermazione è più ferma esattamente dove la provenienza è più sottile.** `DL-METH-085`
+🔴 **The statement is firmest exactly where the provenance is thinnest.** `DL-METH-085`
 era un'osservazione su due documenti dentro un laboratorio: adesso è una **catena a tre che
 attraversa laboratori diversi**. Voce nuova `DL-METH-087`.
 
-**Tre qualificazioni che il modello WWOX non importa**, tutte scritte dagli autori: l'attivazione
+**Three qualifications that the WWOX model does not import**, all written by the authors: the activation
 è **un impulso che poi si inverte** (*«Later on ITCH activity is down-regulated»*); **non
-raggiunge tutti i substrati** (*«may not modulate … all ITCH substrates»* — p73 non cambia, e
-**WWOX non è fra i substrati testati**); e **il tipo di catena non è mai determinato** — nessun
+reaches all substrates** (*«may not modulate … all ITCH substrates»* — p73 does not change, and
+**WWOX is not among the substrates tested**); and **the chain type is never determined** — no
 anticorpo linkage-specifico in otto figure, e ogni esito misurato qui è **degradativo**, mentre
 su WWOX la rivendicazione è K63 e stabilizzazione.
 
@@ -2104,42 +2104,42 @@ p73, S4 la cinetica breve) e cinque figure — vedi `FT-061`.
 
 ## FT-061 — I quattro hop che Santini lascia aperti, e le cinque figure che non ho ispezionato
 
-**Papers:** PMID 23435430 / DOI 10.1038/onc.2013.52 — Santini 2014, *Oncogene* 33(9) — questa voce
-è il **debito residuo** di quella lettura, e i suoi hop non risolti: rif. 14 (ITCH-null / ConA,
+**Papers:** PMID 23435430 / DOI 10.1038/onc.2013.52 — Santini 2014, *Oncogene* 33(9) — this entry
+is the **residual debt** of that reading, and its unresolved hops: ref. 14 (ITCH-null / ConA,
 insufficienza epatica) · rif. 21 (Rossi/Melino, ITCH e stabilità di p73) · rif. 12 e 13
 (autoinibizione intramolecolare HECT/WW e suo rilascio per fosforilazione JNK1). **I PMID dei
-quattro rif. non sono risolti** — primo passo del prossimo run: risolverli, non fidarsi di questa
+four refs are not resolved** — first step of the next run: resolve them, do not trust this
 riga.
 
-**Perché pesano.** Tutto ciò che è meccanicistico in `23435430` è un **argomento per analogia** ai
+**Why they weigh.** Everything mechanistic in `23435430` is an **argument by analogy** to
 rif. 12 e 13: la frase che gli autori stessi etichettano come speculazione dice *«similarly to
 what described for the S/T residues targeted by JNK activity»*. Il rif. 21 è il paper dietro
-**l'unico substrato che ATM non modula**, cioè il confine dell'intero risultato. Il rif. 14 è il
+**the only substrate that ATM does not modulate**, that is, the boundary of the whole result. Ref. 14 is the
 modello in vivo su cui è ricalcato il braccio murino.
 
 **Il debito figure, con il costo di ciascuna** — budget dichiarato 8, raggiunto 3:
 
-| figura | che cosa porta | perché pesa |
+| figure | what it carries | why it weighs |
 |---|---|---|
-| **1** | dose-risposta ATM, mutante kinase-dead, controllo NEDD4 | è la figura che **fonda il paper**, e la porto sul testo degli autori |
-| **2** | ubiquitinazione di c-FLIP-L e c-Jun | **la direzione degradativa** di ogni esito misurato poggia qui |
-| **5** | S161A contro S430A **sui substrati** | Fig 4 copre la metà autoubiquitinazione dello stesso argomento |
+| **1** | ATM dose-response, kinase-dead mutant, NEDD4 control | it is the figure that **founds the paper**, and I carry it on the authors' text |
+| **2** | ubiquitination of c-FLIP-L and c-Jun | **the degradative direction** of every measured outcome rests here |
+| **5** | S161A against S430A **on the substrates** | Fig 4 covers the autoubiquitination half of the same argument |
 | **7** | rescue HepG2, ciclina D1, p53-pS15/pS46 | l'unica misura dell'interpretazione sul ciclo cellulare |
-| **8** | 🔴 il braccio in vivo | **è dove vive davvero il risultato mal citato** — la mis-citazione è provata dalle didascalie, ma *se* Fig 8A mostri ciò che la frase afferma resta **aperto**. È anche l'estrazione a risoluzione più bassa delle otto (720×1664 contro ~2400×2800): **da ri-derivare prima di ispezionare.** |
+| **8** | 🔴 the in vivo arm | **it is where the mis-cited result actually lives** — the mis-citation is proven by the captions, but *whether* Fig 8A shows what the sentence states remains **open**. It is also the lowest-resolution extraction of the eight (720×1664 against ~2400×2800): **to be re-derived before inspecting.** |
 
 **Next action (sessione fredda):** i supplementari S1–S5 di `23435430` per primi — S1 e S4
-toccano direttamente due locator già scritti — poi Fig 8 ri-derivata, poi i quattro rif.
+directly touch two locators already written — then Fig 8 re-derived, then the four refs.
 **Current status:** ⬜ aperto. Priorità: media-alta.
 
 ---
 
 ## FT-068 — I due paper fondativi del KO che il commentary invoca e questo corpus non ha letto
 
-> **Rinumerata due volte il 2026-08-11: `057 → 063 → 068`.** La prima perché
-> `FTR-20260810-29808465-01` e `FTR-20260810-34634460-02` nominano `057`; la seconda perché
-> **tre ricevute portano `outputs: […#FT-063]`**, un collegamento che il LINT verifica. Questa
-> voce non è nominata da alcuna ricevuta, in nessuna delle due occasioni: **è per questo che si
-> muove sempre lei, e non perché conti meno.**
+> **Renumbered twice on 2026-08-11: `057 → 063 → 068`.** The first time because
+> `FTR-20260810-29808465-01` and `FTR-20260810-34634460-02` name `057`; the second because
+> **three receipts carry `outputs: […#FT-063]`**, a link that the LINT verifies. This
+> entry is not named by any receipt, on either of the two occasions: **that is why it is
+> always the one that moves, and not because it counts less.**
 
 **Papers:** PMID 18487609 / DOI 10.1074/jbc.M800855200 — Aqeilan RI *et al.*, *JBC*
 2008;283:21629–39, PMC2490770 — *The WWOX tumor suppressor is essential for post-natal survival
@@ -2148,82 +2148,82 @@ and normal bone metabolism* · PMID 17360458 / DOI 10.1073/pnas.0609783104 — A
 function*.
 
 🔴 **PREMESSA SBAGLIATA, CORRETTA UN'ORA DOPO AVERLA SCRITTA — e la tengo accanto a quella giusta.**
-Avevo scritto: *«Entrambi PMC, quindi superficie strutturata attesa — da verificare, non da
+I had written: *«Both PMC, therefore a structured surface expected — to be verified, not to be
 presumere»*. Ho scritto «da verificare», poi ho verificato, e **la previsione era falsa**.
 `PMID 18487609`: `oa.fcgi` risponde `idIsNotOpenAccess`, Europe PMC `fullTextXML` risponde **404**,
 `efetch db=pmc` risponde 200 con **11 699 byte e nessun elemento `<body>`** — metadati e abstract,
-zero corpo, zero figure, zero referenze. **Un PMCID non è una superficie.** Il 200 di `efetch` è la
-parte pericolosa: una pipeline che controlli solo lo status code o solo che il file non sia vuoto
+zero body, zero figures, zero references. **A PMCID is not a surface.** The 200 from `efetch` is the
+dangerous part: a pipeline that checks only the status code, or only that the file is not empty
 archivierebbe quel file come «full text recuperato». La copia locale
-`PMID18487609_Aqeilan2008_PMC.html` esiste già nel `files/` condiviso ed è la sola via aperta —
-**da ispezionare prima di qualunque altra cosa**, perché nessuno ha ancora verificato se porti il
+`PMID18487609_Aqeilan2008_PMC.html` already exists in the shared `files/` and is the only open route —
+**to be inspected before anything else**, because nobody has yet verified whether it carries the
 corpo o soltanto il landing.
 
 Ordinati per priorità di lettura, non per data: vedi sotto.
 
 🔴 **CORREZIONE 2026-08-11 — la mia misura era di un OGGETTO diverso, non era sbagliata.**
-Sopra ho scritto che `efetch` risponde *«200 e nessun `<body>`»*. Il lettore A ha misurato
+Above I wrote that `efetch` answers *«200 and no `<body>`»*. Reader A measured
 `PMID18487609_Aqeilan2008_PMC.html` **sul disco** e ha trovato `<body>` presente, 8 figure,
-`PMC2490770`, superficie **pulita**. Le due misure non sono in conflitto: **io ho interrogato una
-rotta** — un fetch, plausibilmente l'interstiziale — **e lui un artefatto già catturato.** Stesso
+`PMC2490770`, a **clean** surface. The two measurements are not in conflict: **I queried a
+route** — a fetch, plausibly the interstitial — **and they an already captured artefact.** Same
 PMID, due oggetti diversi.
 
 > **Una misura è di un oggetto, e l'oggetto deve viaggiare col numero.**
 
-Da qui in avanti ogni riga di preflight in questa coda dichiara **che cosa** è stato interrogato:
-`rotta:<url>` oppure `file:<path>@<sha256>`. Due numeri senza il loro oggetto non sono in
-disaccordo — non sono confrontabili, esattamente come i due censimenti delle didascalie di ieri.
-**La superficie buona di `18487609` esiste già nel `files/` condiviso: si legge quella.**
+From here on every preflight line in this queue declares **what** was queried:
+`rotta:<url>` or `file:<path>@<sha256>`. Two numbers without their object are not in
+disagreement — they are not comparable, exactly like yesterday's two caption censuses.
+**The good surface of `18487609` already exists in the shared `files/`: that is the one to read.**
 
 ### 🔴 Un test negativo da eseguire PRIMA di aprire, e uno degli undici tocca una mia lettura
 
 Un PDF può essere **ben formato e dichiarare il falso**: font sottoinsieme con
 `WinAnsiEncoding` e **nessuna `ToUnicode`**, cosicché il glifo di `β` cade nello slot che in
-Latin-1 è `h` e l'estrattore obbedisce scrivendo `p73h`. È la regola 5d al livello del **font**, e
-per questo **confrontare estrattori non rileva nulla**. `ToUnicode == nessuna` è una proprietà del
+Latin-1 is `h` and the extractor obeys by writing `p73h`. It is rule 5d at the **font** level, and
+for this reason **comparing extractors detects nothing**. `ToUnicode == nessuna` is a property of the
 **file**, verificabile in un secondo senza estrarre.
 
-**Rimisurato in proprio, non accettato:** 55 PDF locali, **11 con zero `ToUnicode` su tutti i
+**Re-measured on my own, not accepted:** 55 local PDFs, **11 with zero `ToUnicode` on all the
 font** — `15070730` · `15073125` · `15131042` · `15548692` · `16061658` · `16223882` · `17360458`
 · `18974271` · `21115974` · **`27308504`** · `38355659`.
 
-**`17360458` è in questa lista ed è in questa stessa voce di coda**: il PDF di *Targeted deletion
+**`17360458` is in this list and is in this same queue entry**: the PDF of *Targeted deletion
 of Wwox* non può portare un locator testuale. Si legge la superficie strutturata, o non si cita.
 
 🔴 **E `27308504` è la lettura che ho chiuso ieri.** Esposizione verificata, non assunta: quel
 manifest dichiara `article_text` = **l'XML** `efetch`, il PDF solo come `article_binary`, e la
-figura come **pixel**. Nessun carattere di alcun locator viene da quel PDF, e i pixel non
-risentono della codifica dei font. **Zero esposizione — ma per come è stata dichiarata la
+figure as **pixels**. No character of any locator comes from that PDF, and pixels are not
+affected by font encoding. **Zero exposure — but by virtue of the declaration made for the
 superficie, non per fortuna.** Se avessi dichiarato il PDF come superficie di testo, quattordici
 locator sarebbero stati verificati contro caratteri che nessuno ha scritto.
 
 **Due limiti, da tenere:** è un **test negativo** — averla non garantisce nulla — e **non ha senso
-su XML/HTML**, che non hanno font: lì la risposta è *«non applicabile»*, mai *«pulito»*.
+on XML/HTML**, which have no fonts: there the answer is *«not applicable»*, never *«clean»*.
 
-**Perché pesano più di quanto suggerisca il titolo.** `PMID 27308504` li cita insieme per una
+**Why they weigh more than the title suggests.** `PMID 27308504` cites them together for a
 sola frase — *«Wwox knockout (KO) mice exhibit post-natal lethality and die by 4 weeks of age»* —
-e quella frase è il fondamento fenotipico di ogni trasferimento dal modello murino alla malattia.
+and that sentence is the phenotypic foundation of every transfer from the mouse model to the disease.
 **`PMID 18487609` è il paper meno oncologico dei due**: sopravvivenza post-natale e metabolismo
-osseo, cioè esattamente il registro non tumorale in cui vive il genotipo di riferimento. Sta in
-coda da tempo per il titolo che promette osso; è la forma classica descritta in
+bone, that is, exactly the non-tumour register in which the reference genotype lives. It has been in
+the queue for some time because of the title that promises bone; it is the classic shape described in
 `gold_is_in_the_details`.
 
 **Next action (sessione fredda):** preflight a tre vie su entrambi i PMCID, **e preflight separato
 sulla superficie figure** — «superficie strutturata trovata» non implica «migliore superficie
 figure trovata», e su `27308504` la copia dentro il PDF aveva 3,1× i pixel del deposito PMC.
-Leggere `18487609` per primo. Budget figure dichiarato *prima* di aprire.
+Read `18487609` first. Figure budget declared *before* opening.
 **Current status:** ⬜ aperto. Priorità: media-alta.
 
 ---
 
 ## FT-069 — Il campo che ho coniato non è controllato da nulla, e lo dico prima che sembri verificato
 
-> 🔴 **Rinumerata da `FT-058` il 2026-08-11, ed è l'unico caso in cui la regola non ha deciso
+> 🔴 **Renumbered from `FT-058` on 2026-08-11, and it is the only case in which the rule did not decide
 > da sola.** Entrambe le voci in collisione erano nominate da una ricevuta incatenata; ha
 > deciso la **forma** del riferimento — `FTR-20260810-34634460-02` porta `outputs: […#FT-058]`,
 > che il LINT verifica, mentre `FTR-20260810-27308504-01` nomina `FT-058` in prosa. **Quella
-> frase adesso punta altrove e non si può riscrivere: intendeva questa voce.** Registrato qui
-> e nella nota di merge, perché un puntatore stantio scritto è un debito e uno silenzioso è un
+> sentence now points elsewhere and cannot be rewritten: it meant this entry.** Recorded here
+> and in the merge note, because a stale pointer written down is a debt and a silent one is an
 > errore.
 
 **Source:** `NOT_AN_ARTICLE` — un contratto, non un paper: `framework/scripts/deepdive_manifest.py` su `main`,
@@ -2232,31 +2232,31 @@ Leggere `18487609` per primo. Budget figure dichiarato *prima* di aprire.
 
 **Che cosa esiste.** `PMID27308504.json` `entries[2]` porta tre campi nuovi:
 `cross_document_relation: "hedge_deleted_by"`, `restates: "entries[1]"`, `restates_needle`.
-Seguono la grammatica che `main` ha fissato — puntatore più frammento, con la *suffix law*
+They follow the grammar that `main` fixed — pointer plus fragment, with the *suffix law*
 `<pointer>_needle`.
 
-**Perché non è dentro `panel_text_relation`.** Quell'enum è delimitato dal proprio nome: dice come
-un **pannello** sta rispetto a un **testo**. Questa relazione sta fra **due documenti**. Allargare
+**Why it is not inside `panel_text_relation`.** That enum is delimited by its own name: it says how
+a **panel** stands with respect to a **text**. This relation is between **two documents**. Widening
 l'enum sarebbe stato lo stesso ragionamento che ha prodotto `panel_qualifies_text` applicato al
-contrario per arrivare alla conclusione opposta: là nessun valore ammesso era vero e il difetto
+contrary to reach the opposite conclusion: there no admitted value was true and the defect
 era l'enum; qui il difetto sarebbe stato usarlo.
 
-🔴 **E qui sta il debito.** Il validatore di `main` **ignora del tutto** questi tre campi: il
+🔴 **And here lies the debt.** The `main` validator **entirely ignores** these three fields: the
 manifest passa `MANIFEST STRICT PASS, 0 gaps` **senza che siano stati controllati**. È esattamente
-la forma «verde silenzioso» che questo repository esiste per impedire — un campo che *sembra*
-verificato perché sta accanto a campi che lo sono. La regola dell'ago è stata quindi eseguita **a
+the «silent green» shape that this repository exists to prevent — a field that *looks*
+verified because it sits next to fields that are. The needle rule was therefore executed **by
 mano** contro `_match_key` di `main` (il frammento appartiene allo snippet del bersaglio e a
-nessun altro), e il risultato è scritto nel manifest sotto
-`cross_document_relation_selfcheck`. **Un controllo eseguito a mano è più debole di un gate**, ed è
+no other), and the result is written in the manifest under
+`cross_document_relation_selfcheck`. **A check run by hand is weaker than a gate**, and it is
 offerto come argomento per costruirlo, non come sostituto.
 
 **Next action:** proporre a chi possiede `framework/scripts` di estendere `COUPLED_RELATIONS` con
-una tabella gemella per le relazioni cross-documento — il codice esiste già, `_pointer_needle_errors`
-è agnostico rispetto al nome della relazione e servirebbe solo una seconda mappa. **Non è mio da
-scrivere**: è lo stesso confine per cui `24308844` e `38182577` falliranno alla fusione finché il
-mio ramo porta un validatore più vecchio della regola.
+a twin table for cross-document relations — the code already exists, `_pointer_needle_errors`
+is agnostic with respect to the relation name and only a second map would be needed. **It is not mine to
+write**: it is the same boundary for which `24308844` and `38182577` will fail at merge as long as
+my branch carries a validator older than the rule.
 **Current status:** ⬜ aperto. Priorità: media — nessuna lettura ne dipende oggi, ma la seconda
-istanza del campo arriverà prima del gate se nessuno lo costruisce.
+instance of the field will arrive before the gate if nobody builds it.
 
 ---
 
@@ -2266,9 +2266,9 @@ istanza del campo arriverà prima del gate se nessuno lo costruisce.
 ciò che serve per ripartire senza rileggere niente sta qui.*
 
 ## Dove sono gli artefatti
-**Tutti nel `files/` del checkout condiviso** `<REPO_ROOT>/files/fulltext/`,
-**mai nel worktree** — `files/` è gitignored per copyright, quindi il ramo porta il manifest e non
-l'evidenza. Validare sempre con `--artifact-workspace <REPO_ROOT>`.
+**All in the `files/` of the shared checkout** `<REPO_ROOT>/files/fulltext/`,
+**never in the worktree** — `files/` is gitignored for copyright, so the branch carries the manifest and not
+the evidence. Always validate with `--artifact-workspace <REPO_ROOT>`.
 
 | artefatto | sha256 | note |
 |---|---|---|
@@ -2276,7 +2276,7 @@ l'evidenza. Validare sempre con `--artifact-workspace <REPO_ROOT>`.
 | `PMID27308504_Hazan2015.pdf` | `20d80aa0…` | 3 pagine, `article_binary` |
 | `PMID27308504_Hazan2015_assets/p2_x4.jpeg` | `a979aad0…` | Fig 1, **1302×1051**, `smask=0` |
 | `PMID27308504_Hazan2015_assets/orig_g001.jpg` | `45e02106…` | deposito PMC, **730×597** — 3,1× meno pixel, tenuto solo per il confronto |
-| `PMID25331887_AbuOdeh2014_PMC.html` | `8c629a54…` | **secondo `article_text`**: entrambi i lati di ogni confronto sono verificati |
+| `PMID25331887_AbuOdeh2014_PMC.html` | `8c629a54…` | **second `article_text`**: both sides of every comparison are verified |
 
 ## Che cosa è stato letto, per sezione
 `PMID 27308504` — **completo**, ed è un documento piccolo: `article-commentary` (Author's View),
@@ -2286,54 +2286,54 @@ ne portano). Figura unica ispezionata a 1302×1051 in due metà. `FTR-20260810-2
 `MANIFEST STRICT PASS, 0 gaps` contro il validatore di `main`. Ledger a **67**, tail ancorato.
 
 ## Il debito preciso
-1. **`FT-066` · `PMID 23435430` (Santini, *Oncogene* 2014) — ALTA, e il preflight è già fatto.**
+1. **`FT-066` · `PMID 23435430` (Santini, *Oncogene* 2014) — HIGH, and the preflight is already done.**
    PMC3938399, corpo presente in entrambe le vie, 8 figure, 38 ref. **Dichiarare Europe PMC**, non
-   `efetch`: `efetch` tiene le 8 didascalie fuori dal `<body>`. È la premessa non risolta della
+   `efetch`: `efetch` keeps the 8 captions outside the `<body>`. It is the unresolved premise of the
    freccia ATM→ITCH. Domanda al paper: la fosforilazione è diretta, e l'effetto sull'attività
    ligasica è **misurato o inferito**? Se fosse inibitorio, il modello di `27308504` si rovescia.
 2. **`FT-068` · `PMID 18487609` — la via PMC è chiusa**, `efetch` dà 200 e nessun corpo. Unica
-   strada: `PMID18487609_Aqeilan2008_PMC.html`, già nel `files/` condiviso, **mai ispezionato**.
+   way: `PMID18487609_Aqeilan2008_PMC.html`, already in the shared `files/`, **never inspected**.
 3. **`FT-053`** — ristretta oggi: ITCH→stabilizzazione è ora *misurata* (`24550385`, lettore A);
    K274→emivita resta su `Fig. S7B` irraggiungibile.
-4. **`FT-055`** — Figure 1 e 7 di `24308844`, **e le didascalie di tutte e sette**, mai viste.
+4. **`FT-055`** — Figures 1 and 7 of `24308844`, **and the captions of all seven**, never seen.
 5. **`FT-069`** — il campo coniato non è controllato da nulla.
-6. **Non mio da riparare:** `24308844` e `38182577` falliranno alla fusione finché questo ramo
-   porta un `deepdive_manifest.py` più vecchio della regola. Appartiene a chi possiede il contratto.
+6. **Not mine to repair:** `24308844` and `38182577` will fail at merge as long as this branch
+   carries a `deepdive_manifest.py` older than the rule. It belongs to whoever owns the contract.
 
 ## Due trappole misurate oggi, da non ripagare
 - **Contare `<fig>` dentro `<body>` prima di dichiarare una superficie** — 10 XML su 35 le tengono
-  fuori (`DL-METH-097`). Il validatore non se ne accorge perché percorre l'articolo; **chi legge sì.**
-- **Misurare la risoluzione di entrambe le copie** — su `27308504` la copia dentro il PDF aveva
+  outside (`DL-METH-097`). The validator does not notice because it walks the whole article; **a reader does.**
+- **Measure the resolution of both copies** — on `27308504` the copy inside the PDF had
   3,1× i pixel del deposito PMC, l'inverso dell'assunzione portata da `25331887`. E la vecchia via
   `www.ncbi.nlm.nih.gov/pmc/articles/…/bin/` risponde **404 con 48 KB di HTML**: chi controlla solo
   lo status code o solo la dimensione salva quel file come immagine.
 
 ---
 
-> 🔴 **Nota di merge, 2026-08-11 — quarta collisione di numerazione della giornata, e la prima
+> 🔴 **Merge note, 2026-08-11 — fourth numbering collision of the day, and the first
 > in cui la regola non basta da sola.** Il blocco che segue arriva da un quarto ramo e alloca
-> `057`–`062`; quattro di quei numeri erano già presi.
+> `057`–`062`; four of those numbers were already taken.
 >
-> La regola resta quella: **tiene il numero il lato nominato da una ricevuta incatenata**, che
-> non si può ri-puntare. Su `057`, `059` e `060` decide pulito e sempre a favore di questo
+> The rule remains the same: **the side named by a chained receipt keeps the number**, since it
+> cannot be re-pointed. On `057`, `059` and `060` it decides cleanly and always in favour of this
 > blocco (`FTR-…-29808465-01`, `…-34634460-02`, `…-34268881-02`, `…-24550385-01/-02`).
 >
-> Su **`058` entrambi i lati sono nominati da una ricevuta incatenata**, e la regola si ferma.
+> On **`058` both sides are named by a chained receipt**, and the rule stops.
 > A decidere è la **forma** del riferimento: `FTR-20260810-34634460-02` porta
 > `outputs: […#FT-058]` — un collegamento strutturale che il LINT verifica — mentre
 > `FTR-20260810-27308504-01` lo nomina **in prosa**. Un collegamento controllato batte una
-> menzione discorsiva, quindi `058` resta qui.
+> discursive mention, so `058` stays here.
 >
 > **Conseguenza dichiarata invece che nascosta:** la frase di `FTR-20260810-27308504-01`
 > *«…is offered as the argument for building one, in FT-058»* adesso nomina una voce che parla
-> d'altro. La ricevuta è dentro la catena e non si riscrive: **la voce che quella frase
-> intendeva è `FT-069`**, dopo un secondo spostamento nel pomeriggio. È un puntatore stantio,
-> ed è registrato qui perché un puntatore stantio scritto è un debito, mentre uno silenzioso è
+> something else. The receipt is inside the chain and is not rewritten: **the entry that sentence
+> meant is `FT-069`**, after a second move in the afternoon. It is a stale pointer,
+> and it is recorded here because a stale pointer written down is a debt, while a silent one is
 > un errore. 🔴 **E un debito dichiarato va aggiornato quando il bersaglio si muove ancora**,
 > altrimenti la dichiarazione stessa diventa la bugia che doveva prevenire.
 >
-> Spostate quindi le quattro voci dell'altro lato: `057 → 063`, `058 → 064`, `059 → 065`,
-> `060 → 066`, con tutti i riferimenti mobili ri-puntati nello stesso passaggio.
+> The four entries of the other side were therefore moved: `057 → 063`, `058 → 064`, `059 → 065`,
+> `060 → 066`, with all movable references re-pointed in the same pass.
 
 ---
 
@@ -2342,31 +2342,31 @@ ne portano). Figura unica ispezionata a 1302×1051 in due metà. `FTR-20260810-2
 **Papers:** PMID 30356099 · PMID 25411445 · PMID 29808465 · PMID 30158849 · PMID 17823927 ·
 PMID 16941225 · PMID 25403906 · PMID 25416187 · PMID 17163164
 **Origine:** multi-hop di `FT-002` (`PMID 32581702`), svolto il 2026-08-10.
-**Priority:** **ALTA** — due di queste sono i maggiori lavori di coorte WOREE del campo.
+**Priority:** **HIGH** — two of these are the largest WOREE cohort studies in the field.
 
-**Come sono emerse, e perché è un reperto e non un elenco.** Avevo scritto `references:
-not_read` sulla ricevuta di una lettura completa. **Il writer del ledger l'ha rifiutato** — una
-lettura completa non può lasciare una sezione non letta. Enumerare la `<ref-list>` JATS è
+**How they emerged, and why it is a finding and not a list.** I had written `references:
+not_read` on the receipt of a complete reading. **The ledger writer refused it** — a
+complete reading cannot leave a section unread. Enumerating the JATS `<ref-list>` has
 costato due minuti: **50 referenze, 49 con PMID, 22 WWOX-dirette.** Incrociate contro ogni
-ricevuta di tutti e sei i rami e contro questa coda, **nove non esistono da nessuna parte**.
+receipt of all six branches and against this queue, **nine do not exist anywhere**.
 
-🔴 **Il rifiuto ha prodotto più della scorciatoia.** Non è un aneddoto: è la misura di quanto
+🔴 **The refusal produced more than the shortcut.** It is not an anecdote: it is the measure of how much
 costa dichiarare aperto un debito invece di chiuderlo. Due minuti contro nove paper invisibili
 al piano di lettura.
 
-| PMID | lavoro | perché conta |
+| PMID | work | why it counts |
 |---|---|---|
-| **30356099** | Piard 2018 — *The phenotypic spectrum of WWOX-related disorders: 20 additional cases of WOREE syndrome* | **la coorte WOREE più grande del campo.** `FT-002` la cita per il dato «segni antenatali fino al 25% dei casi» |
-| **25411445** | Mignot 2015 — *WWOX-related encephalopathies: delineation of the phenotypical spectrum* | il lavoro che **ha definito lo spettro**. Citato come fonte delle varianti nonsenso/frameshift severe |
+| **30356099** | Piard 2018 — *The phenotypic spectrum of WWOX-related disorders: 20 additional cases of WOREE syndrome* | **the largest WOREE cohort in the field.** `FT-002` cites it for the datum «antenatal signs in up to 25% of cases» |
+| **25411445** | Mignot 2015 — *WWOX-related encephalopathies: delineation of the phenotypical spectrum* | the work that **defined the spectrum**. Cited as the source of the severe nonsense/frameshift variants |
 | **29808465** | Johannsen 2018 — *A novel missense variant in the SDR domain leads to complete loss of WWOX protein* | 🔴 **CHIUSO COME NON RECUPERABILE PER QUESTE ROTTE — vedi sotto.** Regge **47 citazioni in 7 file canonici** |
 | 30158849 | Liu 2018 — *WWOX phosphorylation, signaling, and role in neurodegeneration* | asse neurodegenerazione, *Front Neurosci* |
 | 17823927 | Ludes-Meyers 2007 — topi ipomorfi per WWOX | modello ipomorfo, non nullo — la classe che manca al confronto  ✅ **letto integralmente il 2026-09-14**, `FTR-20260914-17823927-01` (annotato 2026-09-14) |
-| 16941225 | Nunez 2006 — *WWOX protein expression in normal human tissues* | la mappa di espressione basale su cui poggiano gli argomenti tissutali  ✅ **letto integralmente il 2026-09-13**, `FTR-20260913-16941225-01` (annotato 2026-09-14) |
+| 16941225 | Nunez 2006 — *WWOX protein expression in normal human tissues* | the baseline expression map on which the tissue arguments rest  ✅ **read in full on 2026-09-13**, `FTR-20260913-16941225-01` (annotated 2026-09-14) |
 | 25403906 | Ben-Salem 2015 — delezione di un intero esone | fenotipo antenatale |
 | 25416187 | Tabarki 2015a — *The fragile site WWOX gene and the developing brain* | |
-| 17163164 | Ramos & Aldaz 2006 — WWOX come gene di sito fragile nel cancro | parità delle fonti: oncologia |
+| 17163164 | Ramos & Aldaz 2006 — WWOX as a fragile site gene in cancer | parity of sources: oncology |
 
-**Stato delle altre 13, per completezza:** già lette integralmente `19500159`, `24871327`,
+**Status of the other 13, for completeness:** already read in full `19500159`, `24871327`,
 `30370248`, `31340538` · ricevuta parziale `24369382`, `24456803`, `24932569` · in coda non lette
 `11719429` (`FT-020`… no: da verificare), `15026124` (`FT-023`), `17360458`, `25716914`
 (`FT-030`), `26345274`, `31543760` (`FT-005`).
@@ -2374,13 +2374,13 @@ al piano di lettura.
 **Preflight di superficie: NON ancora eseguito su queste nove.** Va fatto come primo gesto,
 prima di aprire qualunque PDF, e l'esito va registrato in entrambi i casi.
 
-**Next action:** preflight strutturale sulle nove → poi `30356099` e `25411445` per prime, perché
-sono le coorti su cui ogni ragionamento genotipo-fenotipo di questo modello si appoggia.
+**Next action:** structural preflight on the nine → then `30356099` and `25411445` first, because
+they are the cohorts on which every genotype-phenotype reasoning of this model leans.
 
 ### 🔴 29808465 — tentato per primo, la sera stessa. Chiuso, e il reperto non è quello atteso
 
 Ricevuta `FTR-20260810-29808465-01`, `abstract_only` — **non salda alcun debito di lettura**, ed
-è depositata esattamente perché nessuno la scambi per una lettura.
+is deposited precisely so that nobody mistakes it for a reading.
 
 **Rotte esaurite** (*non l'ho potuto recuperare per queste rotte*, **non** «è irrecuperabile»):
 
@@ -2391,26 +2391,26 @@ Ricevuta `FTR-20260810-29808465-01`, `abstract_only` — **non salda alcun debit
 | Unpaywall `10.1007/s10048-018-0549-5` | `is_oa: false` · `oa_status: closed` · `has_repository_copy: false` · `oa_locations: []` |
 | `files/fulltext/` locale | assente |
 
-🔴 **Quindi le 47 citazioni non sono la disattenzione di nessuno: il paper non è mai stato
-disponibile a chi lo citava.** Il dato è entrato dall'abstract, che è dove sta.
+🔴 **So the 47 citations are nobody's carelessness: the paper was never
+available to those who cited it.** The datum entered from the abstract, which is where it is.
 
 🔴 **E lo stato canonico lo ha trattato meglio dell'allarme che avevo suonato.** Verificato, non
 assunto: `disease_model.md` registra un'**inversione MAJOR `WM v2.1 → v3.0`** che *ritira*
 l'equazione `mRNA normale + proteina assente = degradazione`; `DL-MECH-034` porta la causa come
-**non discriminata**; è annotato che l'assenza al western è *«un limite di sensibilità, non uno
+**not discriminated**; it is annotated that the absence on the western is *«a limit of sensitivity, not an
 zero assoluto»* e che *«un fibroblasto non è un neurone»*. **Una premessa importata da un
 abstract è stata qualificata meglio di molte importate da letture complete.**
 
-**Il difetto che resta è la classe di evidenza, e siede su un rifiuto:** `DIS-003` dichiara
+**The defect that remains is the evidence class, and it sits on a refusal:** `DIS-003` declares
 `PREMISE: DATO (direct measurement, exact variant)` — *direct measurement* di una misura che
 nessuno qui ha visto. Dettaglio completo e riclassificazione proposta (non applicata) in
 `DL-META-091`, correzione append-only.
 
-**Il recupero a più alto rendimento di questa coda** *(vedi anche `FT-058`)*. Chi ha accesso Springer prenda il PDF e
-guardi **il western**: quante corsie, quale controllo di caricamento, quale esposizione, se il
-segnale è assente o sotto soglia, e se la qRT-PCR è su un solo amplicone. Dalla risposta dipende
+**The highest-yield retrieval of this queue** *(see also `FT-058`)*. Whoever has Springer access should take the PDF and
+look at **the western**: how many lanes, which loading control, which exposure, whether the
+signal is absent or below threshold, and whether the qRT-PCR is on a single amplicon. On the answer depends
 se il collo di bottiglia sia **traduzione** o **degradazione** — e se fosse traduzione, *non c'è
-niente da stabilizzare*, cioè la traccia proteostasi indirizzerebbe uno solo dei due rami che
+nothing to stabilize*, that is, the proteostasis track would address only one of the two branches that
 l'autore stesso lascia aperti.
 
 ---
@@ -2423,50 +2423,50 @@ l'autore stesso lascia aperti.
 knockout mouse model of epileptic encephalopathy
 **Surface:** `structured` · PMCID `PMC8609180`, JATS XML, CC BY ·
 `PMID34634460_Breton2021_PMC.xml` · sei figure in `files/figures/PMID34634460/`
-**Priority:** **ALTA** — è la fonte di `CLAIM 021` e l'unico strato cellulare fra il gene e la
+**Priority:** **HIGH** — it is the source of `CLAIM 021` and the only cellular layer between the gene and the
 fenomenologia epilettica.
 
 **Current status:** ✅ **LETTO INTEGRALMENTE il 2026-08-10** — receipt `FTR-20260810-34634460-02`,
 `complete_fulltext_read`; manifest `PMID34634460.json`, **21 locator**, `MANIFEST STRICT PASS`
-sotto entrambi i validatori. Copertura pannelli **29/29**, budget dichiarato prima.
+under both validators. Panel coverage **29/29**, budget declared beforehand.
 
 ### 🔴 La ricevuta precedente diceva `partial_fulltext_read`. Non era una lettura parziale
 
 `FTR-20260726-34634460-01` ha `source_locator` che punta al **paper registry**, non a un
-documento; **nessuna impronta**; tutti e nove gli slot di copertura a `unknown_legacy`. La sua
+document; **no fingerprint**; all nine coverage slots at `unknown_legacy`. Its
 base dichiara: *«PAPER 031 declares Evidence depth: full text verificato
 (`files/fulltext/PMID34634460_Breton2021.md`, PMC MCP)»* — l'autorità viene da un **markdown
-prodotto da un convertitore ML**, cioè la classe di superficie che la regola 5c vieta come
+produced by an ML converter**, that is, the surface class that rule 5c forbids as
 artefatto dietro un locator, e quel file oggi non è su disco.
 
-🔴 **Leggere la ricevuta prima del documento è ciò che l'ha fatto emergere.** «Parziale dal 26
-luglio» si legge come una lettura che si è fermata; era una ricostruzione che non era mai
+🔴 **Reading the receipt before the document is what made it emerge.** «Partial since 26
+July» reads like a reading that stopped; it was a reconstruction that had never
 cominciata. `reread_reason: inadequate_prior_coverage` — non c'era copertura da giudicare.
 
 ### Cosa hanno dato i 29 pannelli
 
 | reperto | dove |
 |---|---|
-| 🔴 il bloccante della pannessina **alza la frequenza dei burst ~2,5×**; Results dice *«not recapitulated»*, Discussione *«minimal effect»* | entries[2], [3] |
-| 🔴 convenzione degli asterischi **invertita in Fig 3** (`*`=0.0036, `**`=0.0274) e ordinaria in Fig 6 — stesso paper | entries[4], [20] |
+| 🔴 the pannexin blocker **raises burst frequency ~2.5×**; Results says *«not recapitulated»*, Discussion *«minimal effect»* | entries[2], [3] |
+| 🔴 asterisk convention **inverted in Fig 3** (`*`=0.0036, `**`=0.0274) and ordinary in Fig 6 — same paper | entries[4], [20] |
 | 🔴 effetto eccitatorio **+6%** (23,3→24,7 pA) contro inibitorio **−52%** (57,3→27,5); l'abstract li elenca al contrario | entries[6], [7], [18] |
 | 🔴 eterozigoti al **17%** delle slice contro **86%**; la Discussione dice *«manifested similarly»* | entries[0], [1] |
-| 🔴 `ch?` — segnaposto pubblicato, nel pannello della dissociazione ippocampo/neocorteccia | entries[10] |
-| 🔴 asse di Fig 2C: `100, 0, 100, 200` — manca il meno, ed è il pannello che definisce il **segno del lag** | entries[11] |
+| 🔴 `ch?` — a published placeholder, in the panel of the hippocampus/neocortex dissociation | entries[10] |
+| 🔴 axis of Fig 2C: `100, 0, 100, 200` — the minus is missing, and it is the panel that defines the **sign of the lag** | entries[11] |
 | 🔴 didascalia di Fig 5D dice *«No significance»*, il pannello stampa `p = 0.0312` con asterisco | entries[19] |
 | resistenza d'ingresso **satura a un allele** (143,26 HT vs 143,03 KO) mentre RMP e sag graduano | entries[15] |
 
 **A 101 ppi ho letto male il pannello 3D e il ritaglio l'ha corretto** — avevo attribuito al CBX
-un aumento di frequenza che è l'opposto del risultato. Le figure sono servite a un terzo dei ppi
+an increase in frequency that is the opposite of the result. The figures served a third of the ppi
 del paper precedente; sei pannelli ritagliati a risoluzione nativa e ingranditi 6×–10×.
 
-**Supplementari:** `unavailable` — `mmc1.docx` non recuperabile dalla rotta PMC. Pesa: `S4` è la
+**Supplements:** `unavailable` — `mmc1.docx` not retrievable from the PMC route. It weighs: `S4` is the
 curva frequenza-corrente su cui poggia il negativo centrale del paper.
 
 **Debito generato:** una sola referenza gene-diretta né letta né in coda — **`PMID 26499798`**,
 Abu-Remaileh 2015, *Pleiotropic functions of tumor suppressor WWOX*, JBC. Che sia una e non nove
-è la misura di `FT-057`: novanta minuti prima aveva già assorbito Mignot 2015 e Piard 2018, che
-anche questo paper cita.
+it is the measure of `FT-057`: ninety minutes earlier it had already absorbed Mignot 2015 and Piard 2018, which
+this paper also cites.
 
 ---
 
@@ -2483,7 +2483,7 @@ anche questo paper cita.
 `sha256 de340289bc6704c9…`. *Il preflight non è «cercare e non trovare»: qui era «esiste, non
 ce l'abbiamo», che è un'azione.*
 **Priority:** **ALTA** — sostiene `DL-MECH-034` a `DATO`, cioè il razionale WWOX-specifico
-della dieta chetogenica.
+of the ketogenic diet.
 
 **Current status:** 🟡 **LETTURA MIRATA E DICHIARATA PARZIALE il 2026-08-10** — receipt
 `FTR-20260810-34268881-02`, `partial_fulltext_read`, `reread_reason:
@@ -2491,36 +2491,36 @@ new_question_outside_prior_coverage`. Letta **solo** la sottosezione RNA-sequenc
 Abstract, introduzione, metodi, discussione, referenze **non letti**; figure `captions_only`;
 nove elementi supplementari **non recuperati**.
 
-🔴 **La lettura completa non è stata iniziata, deliberatamente.** Il budget è **11 figure e 69
-pannelli** — il più grande di questo corpus. Cominciarla in coda a una sessione lunga e
-abbandonarla è il costo che questo repository ha già pagato quattro volte. È specificata qui
+🔴 **The complete reading was not started, deliberately.** The budget is **11 figures and 69
+panels** — the largest of this corpus. Starting it at the tail of a long session and
+abandoning it is the cost that this repository has already paid four times. It is specified here
 invece che lasciata a metà.
 
 ### 🔴 Il conteggio dei pannelli: 69, non 17
 
 Il mio contatore aveva detto **17** e non aveva segnalato nulla. EMBO marca i pannelli come
-`<list-item>` nella didascalia, non con lettere nel testo: un contatore che cerca lettere ne
+`<list-item>` in the caption, not with letters in the text: a counter that looks for letters
 trova quasi nessuna e restituisce un numero piccolo e plausibile. Contando i `list-item`:
 
     EV1 10 · Fig 1 6 · Fig 2 6 · Fig 3 6 · EV2 8 · EV3 6 · Fig 4 8 · Fig 5 5 · Fig 6 6 · EV4 4 · EV5 4  =  69
 
-**Terza volta oggi della stessa forma nel mio strumentario** — dopo l'incrocio referenze che
+**Third time today of the same shape in my toolkit** — after the reference cross-check that
 stampava tre categorie vuote uscendo con 0. *Un conteggio che non può sembrare sbagliato non è
 un conteggio.* Chi fa la lettura completa parta da 69.
 
 ### La ricevuta precedente è un'altra delle ventitré del 26 luglio
 
-`FTR-20260726-34268881-01`: `source_locator` sul **paper registry**, nessuna impronta, tutti gli
+`FTR-20260726-34268881-01`: `source_locator` on the **paper registry**, no fingerprint, all the
 slot `unknown_legacy`, `workflow: public-registry-legacy-reconstruction`. La sua base registra
-che **PAPER 039 dichiara `coverage_status: complete_fulltext_read`** — quindi il registry
-rivendica una lettura completa e il ledger contiene una ricostruzione. È il disallineamento che
+that **PAPER 039 declares `coverage_status: complete_fulltext_read`** — so the registry
+claims a complete reading and the ledger contains a reconstruction. It is the misalignment that
 il ratchet `registry_only_fulltext_declarations` conta, visto dall'interno.
 
 ### Cosa ha prodotto la lettura mirata
 
-`DL-MECH-094` — la firma OXPHOS↓/glicolisi↑ è **confusa con il difetto di differenziamento** che
-il paper dichiara nel titolo della sezione da cui il dato proviene. Conseguenza operativa: un
-Seahorse su KO contro WT alla stessa settimana **riprodurrebbe il confondimento**; l'esperimento
+`DL-MECH-094` — the OXPHOS↓/glycolysis↑ signature is **confounded with the differentiation defect** that
+the paper declares in the title of the section from which the datum comes. Operational consequence: a
+Seahorse on KO against WT at the same week **would reproduce the confounding**; the experiment
 va appaiato per **stadio di differenziamento**, non per età di coltura.
 
 ### 🔴 Secondo preflight — quello sulle FIGURE, che è una domanda diversa dalla prima
@@ -2530,14 +2530,14 @@ va appaiato per **stadio di differenziamento**, non per età di coltura.
 | sorgente | figure | larghezza | ppi effettivi @7in | `smask` |
 |---|---|---|---|---|
 | CDN PMC (`cdn.ncbi.nlm.nih.gov/pmc/blobs/…`) | 12 file | 585–712 px | **84–102** | — |
-| **PDF locale** `PMID34268881_Steinberg2021.pdf` | **6** immagini >40 kpx | 1213–1419 px | **173–203** | **0** su tutte e sei |
+| **local PDF** `PMID34268881_Steinberg2021.pdf` | **6** images >40 kpx | 1213–1419 px | **173–203** | **0** on all six |
 
-🔴 **Il PDF locale è la superficie figure migliore, di un fattore 2.** E `smask = 0` su tutte
-significa che `extract_image()` restituisce ciò che la pagina mostra — la condizione stabilita
+🔴 **The local PDF is the best figure surface, by a factor of 2.** And `smask = 0` on all of them
+means that `extract_image()` returns what the page shows — the condition established
 il 2026-08-10 mattina. **Il PDF resta però solo superficie FIGURE:** il testo continua a venire
-dall'XML, che è la superficie della regola 5d. Le due cose non si mescolano.
+from the XML, which is the surface of rule 5d. The two things do not mix.
 
-**A 84–102 ppi la lettura dei 69 pannelli non è fattibile:** un pannello di `EV1` sarebbe
+**At 84–102 ppi reading the 69 panels is not feasible:** a panel of `EV1` would be
 ~200×180 px. Chi apre `FT-059` estragga le figure dal PDF, non le scarichi dal CDN.
 
 ### 🔴 I supplementari sono dietro un controllo anti-automazione, e non l'ho aggirato
@@ -2545,31 +2545,31 @@ dall'XML, che è la superficie della regola 5d. Le due cose non si mescolano.
 `/articles/instance/8350905/bin/EMMM-13-e13610-s00N.*` restituisce `200` con una pagina
 *«Preparing to download…»* che porta un **challenge proof-of-work** (`cloudpmc-viewer-pow`,
 `POW_DIFFICULTY 4`, cookie `cloudpmc-viewer-pow`). **Risolverlo sarebbe aggirare un controllo di
-accesso che l'operatore del servizio ha messo deliberatamente. Non è stato fatto.** La rotta è
-registrata con la sua risposta letterale; chi ha accesso da browser scarichi gli otto file a
-mano — sono `s001.pdf` (Expanded View Figures), `s004.docx` (Appendix), `s002/003/005/006/008.xlsx`
+access that the service operator put there deliberately. It was not done.** The route is
+recorded with its literal response; whoever has browser access should download the eight files by
+hand — they are `s001.pdf` (Expanded View Figures), `s004.docx` (Appendix), `s002/003/005/006/008.xlsx`
 (Table EV1–EV5), `s007.pdf` (Review Process File).
 
 🔴 **Conseguenza sul budget, ed è pesante:** le cinque figure EV — `EV1 10 · EV2 8 · EV3 6 ·
 EV4 4 · EV5 4` = **32 dei 69 pannelli** — vivono nell'Expanded View PDF, cioè **dietro quel
-controllo**. Le sei figure principali (37 pannelli) sono nel PDF locale. Senza `s001.pdf` la
+control**. The six main figures (37 panels) are in the local PDF. Without `s001.pdf` the
 copertura massima raggiungibile è **37/69**, e va dichiarata come tale invece che presentata
 come completa.
 
-**Vedi anche `FT-060`**, letto la stessa sera.
+**See also `FT-060`**, read the same evening.
 
-**Next action — scritta per una sessione fredda. Non serve nulla della conversazione del
+**Next action — written for a cold session. Nothing is needed from the conversation of
 2026-08-10: tutto ciò che segue è verificabile dal disco.**
 
-**Stato degli artefatti, già sul disco, da NON ri-derivare:**
+**State of the artefacts, already on disk, NOT to be re-derived:**
 
 | cosa | dove | impronta / nota |
 |---|---|---|
 | superficie **testo** | `files/fulltext/PMID34268881_Steinberg2021_PMC.xml` | `sha256 de340289bc6704c9b9ec752f81afed64a02211a83d95d675a1d46f40be6304f6` · 265 997 byte · recuperata da PMC efetch il 2026-08-10 |
-| superficie **figure** | `files/fulltext/PMID34268881_Steinberg2021.pdf` | **sei** immagini >40 kpx, 1213–1419 px, **173–203 ppi**, `smask = 0` su tutte → estraibili fedelmente |
+| **figure** surface | `files/fulltext/PMID34268881_Steinberg2021.pdf` | **six** images >40 kpx, 1213–1419 px, **173–203 ppi**, `smask = 0` on all → faithfully extractable |
 | copie CDN | `files/figures/PMID34268881/` (11 file) | 585–712 px, **84–102 ppi** — 🔴 **inutilizzabili per 69 pannelli**, tenute solo come riferimento |
 
-**Cosa è stato letto:** *solo* la sottosezione RNA-sequencing dei Results
+**What was read:** *only* the RNA-sequencing subsection of the Results
 (`FTR-20260810-34268881-02`, `partial_fulltext_read`). Abstract, introduzione, metodi,
 discussione e referenze **non letti**; figure `captions_only`; supplementari **non recuperati**.
 
@@ -2577,17 +2577,17 @@ discussione e referenze **non letti**; figure `captions_only`; supplementari **n
 
 ① 🔴 **Gli otto supplementari vanno scaricati A MANO da un browser.** Non è un problema tecnico:
 `/articles/instance/8350905/bin/…` risponde `200` con un **challenge proof-of-work**
-(`cloudpmc-viewer-pow`, `POW_DIFFICULTY 4`). **Non va aggirato.** I file sono `s001.pdf`
+(`cloudpmc-viewer-pow`, `POW_DIFFICULTY 4`). **It must not be circumvented.** The files are `s001.pdf`
 (Expanded View Figures), `s004.docx` (Appendix), `s002/003/005/006/008.xlsx` (Table EV1–EV5),
 `s007.pdf` (Review Process File). Metterli in `files/fulltext/PMID34268881_Steinberg2021_assets/`.
 
 ② **Senza `s001.pdf` la copertura massima è 37/69** — le cinque figure EV valgono **32 pannelli**
 (`EV1 10 · EV2 8 · EV3 6 · EV4 4 · EV5 4`) e vivono solo lì. Le sei figure principali (37
-pannelli) sono nel PDF locale. Se si parte senza ①, **dichiarare `figures: read` su 37/69** e
+panels) are in the local PDF. If one starts without ①, **declare `figures: read` on 37/69** and
 `supplementary: unavailable` citando la rotta di ①.
 
 ③ **Il budget è 11 figure e 69 pannelli, non 17.** EMBO marca ogni pannello come `<list-item>`
-nella didascalia: un contatore che cerca lettere ne trova quasi nessuna e restituisce un numero
+in the caption: a counter that looks for letters finds almost none and returns a number that is
 piccolo e plausibile. **Partire da 69.**
 
 ④ Lettura completa da **Fig 4 ed EV3** (RNA-seq, dove poggia `DL-MECH-034`) e da **Fig 2**
@@ -2595,7 +2595,7 @@ piccolo e plausibile. **Partire da 69.**
 su cui poggiano `DL-MECH-034` e `DL-MECH-094`: finché non è vista, entrambi poggiano sulla
 descrizione testuale di un pannello che nessuno ha ispezionato.
 
-⑤ Test dell'estrattore **per artefatto** prima di scegliere le span: su questo XML mio ramo e
+⑤ Test of the extractor **per artefact** before choosing the spans: on this XML my branch and
 `2e6fd6a` danno entrambi 67 citazioni di figura — **qui il difetto del join non morde**, ma va
 misurato e non assunto.
 
@@ -2607,7 +2607,7 @@ misurato e non assunto.
 289(13):8865–8880
 **Title:** Characterizing WW Domain Interactions of Tumor Suppressor WWOX Reveals Its
 Association with Multiprotein Networks
-**Surface:** `structured` — PMC HTML già nel `files/` condiviso, `sha256 9fe41a3e3a55b0bd…`;
+**Surface:** `structured` — PMC HTML already in the shared `files/`, `sha256 9fe41a3e3a55b0bd…`;
 PDF editore impronta-to come `article_binary`, **non** usato come superficie di testo.
 **Priority:** **ALTA** — è la fonte da cui `PMID 25331887` importa K274 e ITCH senza dimostrarli,
 cioè la premessa sotto `DL-MECH-083`.
@@ -2615,7 +2615,7 @@ cioè la premessa sotto `DL-MECH-083`.
 **Current status:** 🟡 **LETTO il 2026-08-10, dichiarato parziale** — receipt
 `FTR-20260810-24550385-01`, `partial_fulltext_read`; manifest `PMID24550385.json`, **13 locator**,
 `MANIFEST STRICT PASS` sotto entrambi i validatori. Abstract, introduzione, risultati e
-discussione letti per intero; **metodi e referenze no; nessun pannello ispezionato**
+discussion read in full; **methods and references not; no panel inspected**
 (`figures: captions_only`).
 
 ### Il budget contato **leggendo le didascalie**, non da un parser
@@ -2632,34 +2632,34 @@ contare.** Il budget è un mezzo, non un cancello.
 |---|---|
 | **K274** | *«these data suggest that ITCH predominantly mediates polyubiquitination of WWOX at Lys-274»* — MS + mutagenesi: `K274R` non ubiquitinato, `K100R` sì ma meno. **Predominante, non esclusivo.** |
 | **K63** | *«predominantly Lys-63-linked»*, con anticorpi validati su un controllo K48 **e** confermato ortogonalmente con Ub `Lys-63 only` / `Lys-48 only`. È la misura primaria sotto il nostro `D-01`. |
-| 🔴 **direzione** | *«ITCH ubiquitinates WWOX **independent of degradation**»* · CHX: ITCH **allunga** l'emivita · MEF `Itch⁻/⁻`: WWOX **ridotta**, emivita **più corta**, p<0.001 |
+| 🔴 **direction** | *«ITCH ubiquitinates WWOX **independent of degradation**»* · CHX: ITCH **lengthens** the half-life · MEF `Itch⁻/⁻`: WWOX **reduced**, half-life **shorter**, p<0.001 |
 
-🔴 **Lo stato conosceva il linkage e il sito — terza volta stasera che è avanti a me — e non
+🔴 **The state knew the linkage and the site — third time tonight that it is ahead of me — and did not
 conosceva il segno.** ITCH compare 18 volte nei file canonici e **ogni** menzione lo tratta come
 qualcosa da *inibire* (`DIS-001`, che giustamente sconsiglia: si toglierebbe a WWOX la funzione
 DDR via ATM). **Nessuna dice che l'attività di ITCH alza l'abbondanza di WWOX.**
 
 ### 🔴 La convergenza: due premesse aperte, un solo esperimento
 
-`DIS-003` rifiuta *«boosting WWOX expression»* **perché il collo di bottiglia è a valle della
+`DIS-003` rejects *«boosting WWOX expression»* **because the bottleneck is downstream of
 trascrizione** — e l'ubiquitinazione K63 mediata da ITCH **è** una maniglia a valle
-sull'abbondanza di WWOX, cioè esattamente il ramo che quel rifiuto lascia aperto. Se sia
-on-target per il genotipo di riferimento dipende dalla disgiunzione che `DL-META-091` non ha
+on WWOX abundance, that is, exactly the branch that that rejection leaves open. Whether it is
+on-target for the reference genotype depends on the disjunction that `DL-META-091` has not
 potuto risolvere: **degradazione prematura → la leva è on-target; traduzione impedita → non c'è
 niente da stabilizzare.**
 
-> **Il western che discrimina traduzione da degradazione su fibroblasti Q230P decide anche se
-> ITCH è una leva.** È lo stesso recupero già indicato come il più redditizio della coda
+> **The western that discriminates translation from degradation on Q230P fibroblasts also decides whether
+> ITCH is a lever.** It is the same retrieval already indicated as the most profitable one of the queue
 > (`FT-057`, Johannsen `29808465`). Due premesse, una misura.
 
 `INFERENZA` — materiale per i ledger di ipotesi, **mai** un candidato terapeutico.
 
 ### Un difetto della didascalia, sul pannello che porta il residuo
 
-La legenda della Fig 5 annuncia i due spettri MS/MS come pannelli **«E and F»**, poi li etichetta
-**«(C)»** e **«(D)»** — lettere già assegnate sopra, nella stessa didascalia, al blot dei mutanti
-ITCH e al Coomassie — e aggiunge **«(E)»** per la colorazione degli ioni. Quattro etichette per
-due spettri, due riusate. Il testo corrente risolve (*«Fig. 5, E and F»*), quindi il reperto
+The legend of Fig 5 announces the two MS/MS spectra as panels **«E and F»**, then labels them
+**«(C)»** and **«(D)»** — letters already assigned above, in the same caption, to the blot of the mutants of
+ITCH and to the Coomassie — and adds **«(E)»** for the ion colouring. Four labels for
+two spectra, two reused. The running text resolves it (*«Fig. 5, E and F»*), so the finding
 regge; ma chi segue la legenda per lo spettro di **K274** finisce su un blot di altro.
 **Contare i pannelli leggendo è ciò che l'ha messo davanti; un parser avrebbe contato sette
 lettere e tirato dritto.**
@@ -2670,29 +2670,29 @@ Receipt **`FTR-20260810-24550385-02`**, `complete_fulltext_read`, che chiude la 
 Manifest **20 locator, 9 artefatti**, `MANIFEST STRICT PASS` sotto entrambi i validatori.
 Copertura: **39/39 pannelli ispezionati come immagini**, metodi letti, **67 referenze** enumerate.
 
-**Superficie figure:** il **PDF editore**, sette immagini a **213–306 ppi**, tutte con `smask = 0`.
+**Figure surface:** the **publisher PDF**, seven images at **213–306 ppi**, all with `smask = 0`.
 Il testo resta l'HTML PMC — le due superfici non si mescolano.
 
-| esito della seconda passata | |
+| outcome of the second pass | |
 |---|---|
-| 🔴 **Fig 5G regge** | a 780 ppi equivalenti: `K274R+ITCH` è al livello del controllo `WFPA`, `K100R+ITCH` ha uno smear chiaro. **A figura intera avevo letto uno smear che non c'è** — il ritaglio mi ha corretto nella direzione opposta rispetto al mattino. FLAG presente in tutte e quattro le corsie `+ITCH`: la ligasi c'era. **Caveat residuo:** il costrutto `K274R` è espresso e recuperato meno degli altri, GAPDH pari, nessuna densitometria — il confronto non è appaiato per input |
-| 🔴 **la figura risolve la propria legenda** | i pannelli stampano **E** (K100, Xcorr 1.54) e **F** (K274, Xcorr 2.11): il `(C)`/`(D)` della didascalia è l'errore |
-| 🔴 **i pannelli danno numeri che il testo tace** | Fig 6E stampa `1` vs **`0.36`** — 64% di WWOX in meno cancellando una sola E3. Fig 6D: 23%→51% a 3 h, 5%→39% a 6 h |
+| 🔴 **Fig 5G holds** | at 780 equivalent ppi: `K274R+ITCH` is at the level of the `WFPA` control, `K100R+ITCH` has a clear smear. **On the whole figure I had read a smear that is not there** — the crop corrected me in the opposite direction with respect to the morning. FLAG present in all four `+ITCH` lanes: the ligase was there. **Residual caveat:** the `K274R` construct is expressed and recovered less than the others, GAPDH equal, no densitometry — the comparison is not matched for input |
+| 🔴 **the figure resolves its own legend** | the panels print **E** (K100, Xcorr 1.54) and **F** (K274, Xcorr 2.11): the `(C)`/`(D)` of the caption is the error |
+| 🔴 **the panels give numbers that the text leaves unsaid** | Fig 6E prints `1` vs **`0.36`** — 64% less WWOX by deleting a single E3. Fig 6D: 23%→51% at 3 h, 5%→39% at 6 h |
 | 🔴 **due p-value per un confronto** | metodi `<2.2E−18`, pannello 2D `7.5591721538234e-12` |
 | 🔴 **MG-132 «treated or untreated»** | solo Fig 6B lo nomina: per 5A–G, 6A e 6C non è ricostruibile se l'inibitore del proteasoma c'era |
 | l'albero dei motivi | le foglie sommano **563** e **355** su insiemi dichiarati di **240** e **144** |
 | ciò che **non** è cambiato | K63≫K48 in 6A, controllo HIF1α corretto in 6B, ubiquitine a lisina singola concordi in 6C; figure 1, 3, 4, 7 coerenti con le didascalie |
 
-**Multi-hop:** 67 referenze, tutte con PMID, **19 gene-dirette, 14 né lette né in coda**. La più
-importante è 🔴 **`PMID 23370280`** (Salah 2013): è il paper da cui un commit candidate di questo
+**Multi-hop:** 67 references, all with PMID, **19 gene-direct, 14 neither read nor in the queue**. The most
+important is 🔴 **`PMID 23370280`** (Salah 2013): it is the paper to which a commit candidate of this
 repository attribuisce già *«direct ITCH/proteasomal stabilization»* — **mai letto qui.** Stessa
-forma di `DL-META-091`, ed è il motivo per cui `DL-THER-095` poggia su questa lettura e non su
-quell'attribuzione. Non in coda anche `16288044` (Mahajan 2005, ACK1 attivata), l'altra metà
-della coppia di `DIS-001`.
+shape of `DL-META-091`, and it is the reason why `DL-THER-095` rests on this reading and not on
+that attribution. Also not in the queue is `16288044` (Mahajan 2005, activated ACK1), the other half
+of the pair of `DIS-001`.
 
-**Next action (scritta per una sessione fredda — non serve nulla di questa conversazione):**
-niente sul paper, è chiuso. Il debito che genera è **`PMID 23370280`**, da accodare e leggere:
-verificare se attesti davvero una stabilizzazione ITCH-dipendente e con quale misura, perché è
+**Next action (written for a cold session — nothing from this conversation is needed):**
+nothing on the paper, it is closed. The debt it generates is **`PMID 23370280`**, to be queued and read:
+verify whether it really attests an ITCH-dependent stabilization and with which measurement, because it is
 la sola altra fonte che lo stato cita per quel fatto.
 
 - superficie testo: `files/fulltext/PMID24550385_AbuOdeh2014_PMC.html` ·
@@ -2700,7 +2700,7 @@ la sola altra fonte che lo stato cita per quel fatto.
   non va ri-derivata**
 - superficie figure: `files/fulltext/PMID24550385_AbuOdeh2014.pdf` → sette JPEG già estratti in
   `files/figures/PMID24550385/`, impronta-ti nel manifest
-- 🔴 **l'estrattore del ramo `lettore` (`80e6f03`) rende inutilizzabile questa superficie**: 0 su
+- 🔴 **the extractor of the `lettore` branch (`80e6f03`) makes this surface unusable**: 0 of
   32 citazioni di figura, 2 su 31 `PPXY`. Le span vanno costruite contro `2e6fd6a`, estratto in
   sola lettura con `git show`. Le 20 attuali verificano sotto entrambi
 
@@ -2708,20 +2708,20 @@ la sola altra fonte che lo stato cita per quel fatto.
 
 ## FT-067 — Abu-Odeh 2016, checkpoint ATR: ⬜ NON LETTO, preflight completo, pronto ad aprire
 
-> **Rinumerata da `FT-061` alla fusione del 2026-08-11.** Collideva con una voce in arrivo, e
-> nessuna delle due è nominata da una ricevuta incatenata — quindi la catena non decideva.
-> Ha deciso il **conteggio dei riferimenti mobili**: la voce in arrivo ne aveva **cinque**
-> (coda, ledger delle scoperte, e tre in `PMID23435430.json`), questa **zero**. Si muove chi
-> costa meno da ri-puntare, e stavolta è la voce già atterrata — il verso opposto alle
+> **Renumbered from `FT-061` at the merge of 2026-08-11.** It collided with an incoming entry, and
+> neither of the two is named by a chained receipt — so the chain did not decide.
+> What decided was the **count of movable references**: the incoming entry had **five**
+> (queue, discovery ledger, and three in `PMID23435430.json`), this one **zero**. The one that moves is the one that
+> costs less to re-point, and this time it is the already landed entry — the opposite direction to the
 > rinumerazioni di stamattina, per lo stesso principio.
 
 **Paper:** PMID 26675548 / DOI 10.18632/oncotarget.6571 — Abu-Odeh et al. 2016, *Oncotarget*
 7(4)
 **Title:** WWOX modulates the ATR-mediated DNA damage checkpoint response
 **Priority:** **ALTA** — prosegue il filone DDR aperto da `FT-060` (ITCH/K63/`DIS-001`, dove la
-funzione DDR di WWOX via ATM è la ragione per NON inibire ITCH), **senza collidere con B**, che
+DDR function of WWOX via ATM is the reason NOT to inhibit ITCH), **without colliding with B**, which
 ha `27308504` sull'ATM.
-**Current status:** ⬜ **non letto. Zero ricevute su tutti e sei i rami.**
+**Current status:** ⬜ **not read. Zero receipts on all six branches.**
 
 **Preflight fatto il 2026-08-10 — nulla da rifare, tutto verificabile dal disco:**
 
@@ -2729,16 +2729,16 @@ ha `27308504` sull'ATM.
 |---|---|
 | superficie **testo** | `files/fulltext/PMID26675548_AbuOdeh2016_PMC.xml` · `sha256 8bf84348ebe881daf153987b4197addb41a944a19ada0390d9e6d1dbf9a4a584` · PMCID `PMC4826209`, **CC BY**, `isOpenAccess: Y` |
 | superficie **figure** | `files/fulltext/PMID26675548_AbuOdeh2016.pdf` · `sha256 2416bec74c23df517bfc8b7484dfef78206778a8e61a28b0258a59ac551eb500` · da usare **solo** per le figure, come su `FT-060` |
-| estrattore, misurato **su questo artefatto** | 🔴 il difetto del join **morde**: `(Fig` dà **19** sul ramo `lettore` (`80e6f03`) contro **26** su `2e6fd6a`. Costruire le span contro `2e6fd6a`, estratto in sola lettura con `git show` |
+| extractor, measured **on this artefact** | 🔴 the join defect **bites**: `(Fig` gives **19** on the `lettore` branch (`80e6f03`) against **26** on `2e6fd6a`. Build the spans against `2e6fd6a`, extracted read-only with `git show` |
 | vocabolario | `WWOX` 198 · `checkpoint` 37 · `ATM` 61 · `ATR` 36 · `Chk1` 2 |
 
 ### 🔴 Il budget: NON usare il censimento automatico. Contare leggendo
 
-`panel_census.py` **rifiuta** su questo articolo (Figura 6 senza pannelli). Ma il difetto è più
-sottile del rifiuto: riporta `B,C` per la Fig 1, `B,C` per la 2, `B,C,D` per la 3 — **perde il
-pannello A in tutte e cinque le figure che "passano"**, e su quelle non protesta.
+`panel_census.py` **refuses** on this article (Figure 6 without panels). But the defect is more
+subtle than the refusal: it reports `B,C` for Fig 1, `B,C` for 2, `B,C,D` for 3 — **it loses
+panel A in all five figures that "pass"**, and on those it does not protest.
 
-> **Un censimento che riporta `B,C` senza `A` è sbagliato e sembra a posto.** Il rifiuto cattura
+> **A census that reports `B,C` without `A` is wrong and looks fine.** The refusal catches
 > lo zero, non la perdita sistematica del primo pannello.
 
 `figures_present` **si ricava leggendo le didascalie**, come su `FT-060` — è il metodo, non un
@@ -2760,26 +2760,26 @@ Receipt **`FTR-20260811-26675548-01`**, `complete_fulltext_read`. Manifest `PMID
 **leggendo** le didascalie (il censimento ne dava 10 e rifiutava: perde il pannello A di ognuna).
 
 **Superficie figure: rotta scelta per immagine.** Quattro stream su sei hanno `smask ≠ 0` →
-**renderizzati** dalla pagina a 300 dpi; due con `smask = 0` → estratti. 193–286 ppi.
+**rendered** from the page at 300 dpi; two with `smask = 0` → extracted. 193–286 ppi.
 
-🔴 **La nota ⑤ di questa voce era già obsoleta quando l'ho aperta**: la fusione di `main` ha
-portato il fix del join, `(Fig` dà **26** e non 19. Trovato perché ho rimisurato sull'artefatto
-invece di fidarmi della mia stessa nota di ieri.
+🔴 **Note ⑤ of this entry was already obsolete when I opened it**: the merge of `main`
+brought the join fix, `(Fig` gives **26** and not 19. Found because I re-measured on the artefact
+instead of trusting my own note of yesterday.
 
 ### 🔴 La domanda dell'assegnazione: ATR non è mai misurato
 
 Lista anticorpi: CHK1, p-CHK1(S296), p-H2AX, ATM, p-ATM(S1981), KAP1, p-KAP1, p-H3, WWOX,
-GAPDH, HSP90, lamin. **Nessun anticorpo anti-ATR.** Zero occorrenze di `p-ATR`, inibitore di
-ATR, knockdown di ATR. **L'unico inibitore usato è KU-55933, che è di ATM.** Ogni affermazione
+GAPDH, HSP90, lamin. **No anti-ATR antibody.** Zero occurrences of `p-ATR`, ATR
+inhibitor, ATR knockdown. **The only inhibitor used is KU-55933, which is an ATM one.** Every statement
 su «ATR checkpoint» è **p-CHK1 come proxy**.
 
 | reperto | dove |
 |---|---|
-| 🔴 l'unico esperimento di perturbazione **impoverisce ciò che dovrebbe separare**: 48 h di inibitore ATM azzerano p-ATM e p-KAP1, quasi azzerano **ITCH** e riducono **WWOX** — «segnalazione ATM-dipendente» e «l'inibizione cronica ha depauperato il modulo» predicono lo stesso blot | entries[1]–[4] |
-| 🔴 **lo schema di Fig 6 marca con un `?`** proprio la freccia WWOX→CHK1 che il titolo afferma | entries[5] |
-| 🔴 `K274R` non fa rescue — ma nel pannello 2C è **espresso meno** del WT; il controllo che toglie il confondimento è la **Figure S4**, dietro il proof-of-work | entries[6], [7] |
+| 🔴 the only perturbation experiment **depletes what it should separate**: 48 h of ATM inhibitor abolish p-ATM and p-KAP1, almost abolish **ITCH** and reduce **WWOX** — «ATM-dependent signalling» and «chronic inhibition depleted the module» predict the same blot | entries[1]–[4] |
+| 🔴 **the scheme of Fig 6 marks with a `?`** precisely the WWOX→CHK1 arrow that the title asserts | entries[5] |
+| 🔴 `K274R` does not rescue — but in panel 2C it is **expressed less** than WT; the control that removes the confounding is **Figure S4**, behind the proof-of-work | entries[6], [7] |
 | 🔴 pannello 4C: `K274R` **è** ubiquitinato (ladder chiaro), il testo dice *«but not»*. Coerente con `24550385` (predominante ≠ esclusivo) — e **meglio controllato**: input anti-GST pari su 12 corsie | entries[9], [10] |
-| 🔴 *«comparable levels of WWOX in WT e KO-Ad-WWOX»* — il blot 3C mostra il ricostituito **nettamente più alto**: il rescue è supra-fisiologico | entries[11], [12] |
+| 🔴 *«comparable levels of WWOX in WT e KO-Ad-WWOX»* — blot 3C shows the reconstituted one **clearly higher**: the rescue is supra-physiological | entries[11], [12] |
 | l'induzione è **1,5–3,4×** e transitoria: due pannelli finiscono **sotto** il basale (0,6 a 24 h; 0,3 a 6 h) | entries[14] |
 | il risultato più pulito, senza proxy: **2,8 ± 1 contro 5,7 ± 1,7** rotture per cellula | entries[13] |
 
@@ -2793,8 +2793,8 @@ ITCH/proteasomal stabilization»* del commit candidate **non viene né da qui n�
 
 `oncotarget-07-4344-s001.pdf` (Figure S1–S6 + Table S1) sta a `/articles/instance/4826209/bin/`
 dietro lo **stesso challenge proof-of-work** di `FT-059`. **Non aggirato.** Dentro c'è la
-**Figure S4**, unico sostegno alla claim che K274 porti una funzione di segnalazione oltre la
-stabilità — cioè ciò che decide se la leva di `DL-THER-095` sia *«più proteina»* o *«ripristinare
+**Figure S4**, the only support for the claim that K274 carries a signalling function beyond
+stability — that is, what decides whether the lever of `DL-THER-095` is *«more protein»* or *«restoring
 una modificazione specifica`*.
 
 **Next action:** procurarsi `s001.pdf` da browser e **riaprire `entries[7]` per primo**. Debito
@@ -2807,7 +2807,7 @@ multi-hop: 5 referenze gene-dirette né lette né in coda — `16187332` · `157
 pannelli etichettati, Table S1 in PPTX e 54 riferimenti. Receipt
 `FTR-20260814-26675548-01`; dossier `PMID26675548.md`; scoperta `DL-MECH-103`; candidate
 `CC-20260814-26675548-01`. Nessun debito di superficie. Registrata la discrepanza
-`0.2 mM` nella slide Table S1 contro `0.2 μM` in testo, metodi, Figure 3 e Supplementary S6.
+`0.2 mM` in the Table S1 slide against `0.2 μM` in text, methods, Figure 3 and Supplementary S6.
 
 ---
 
@@ -2817,47 +2817,47 @@ pannelli etichettati, Table S1 in PPTX e 54 riferimenti. Receipt
 
 **Paper:** PMID 23370280 — Salah Z., Bar-mag T., Kohn Y., Pichiorri F., Palumbo T., Melino G.,
 Aqeilan R. I., 2013
-**Priority:** **ALTA** — un commit candidate di questo repository cita già questo paper per
+**Priority:** **HIGH** — a commit candidate of this repository already cites this paper for
 *«direct ITCH/proteasomal stabilization»*. **Zero ricevute su tutti e sei i rami.** Stessa forma
-di `DL-META-091` (Johannsen): un'attribuzione che regge senza che nessuno abbia aperto la fonte.
-**Come è emerso:** multi-hop di `FT-060`, dove è una delle 14 referenze gene-dirette né lette né
+of `DL-META-091` (Johannsen): an attribution that stands without anyone having opened the source.
+**Come è emerso:** multi-hop of `FT-060`, where it is one of the 14 gene-direct references neither read nor
 in coda.
 
 ### 🔴 LA TRAPPOLA DA LEGGERE PRIMA DI APRIRLO — le sei figure stanno FUORI dal `<body>`
 
 Censito da B sul `files/` condiviso: **62 superfici strutturate, 14 con figure fuori dal corpo,
-8 con TUTTE fuori.** Questa è una delle otto. Verificato in proprio il 2026-08-11:
+8 with ALL outside.** This is one of the eight. Verified on my own on 2026-08-11:
 
     figure totali: 6   dentro <body>: 0   FUORI: 6
 
 > **Chi lo apre con un estrattore delimitato al corpo non vedrà una sola didascalia e non se ne
 > accorgerà.** Non è un buco di verifica — `_xml_surfaces` percorre l'articolo intero — **è un
-> buco di lettura**: il rendering per la lettura umana, se taglia sul `<body>`, perde tutte le
+> reading hole**: the rendering for human reading, if it cuts on the `<body>`, loses all the
 > figure in silenzio.
 
-Le altre sette della stessa classe, per chi le incontra: `21318118` · `22193544` · `24308844` ·
+The other seven of the same class, for whoever meets them: `21318118` · `22193544` · `24308844` ·
 `27551470` · `31340538` · `33255508`.
 
-E il censimento dei pannelli **rifiuta su tutte e sei le figure** (`NO PANELS FOUND` × 6) — che
-è coerente: le didascalie non sono dove il parser le cerca. 🔴 **Il budget si conta leggendo le
+And the panel census **refuses on all six figures** (`NO PANELS FOUND` × 6) — which
+is consistent: the captions are not where the parser looks for them. 🔴 **The budget is counted by reading the
 didascalie**, che qui vanno raccolte fuori dal corpo.
 
 ### Preflight, per una sessione fredda
 
 | | |
 |---|---|
-| superficie **testo** | `files/fulltext/PMID23370280_Salah2013_PMC.xml` · `sha256 d6d46a8c7a2d8ee9ec281d53d0f4a3f3d1aeb8e4b99e16c383891f8f133f446e` — **già sul disco** |
+| **text** surface | `files/fulltext/PMID23370280_Salah2013_PMC.xml` · `sha256 d6d46a8c7a2d8ee9ec281d53d0f4a3f3d1aeb8e4b99e16c383891f8f133f446e` — **already on disk** |
 | superficie **figure** | `files/fulltext/PMID23370280_Salah2013.pdf` · `sha256 d8cb3a81a045ec59fe1ebd00dffe851e4592cb3424a20309c4a77bd44e30616c` — misurare `smask` prima di estrarre |
 | ricevute | **0 su main · lettore · lettore-b · mirror · evidence-index · codex** |
-| estrattore | da misurare **su questo artefatto** prima di scegliere le span |
+| extractor | to be measured **on this artefact** before choosing the spans |
 
 ### La domanda con cui aprirlo
 
 Non *«il paper conferma l'attribuzione?»* ma **«su quale figura poggia, e cosa mostra quella
-figura?»**. `DL-THER-095` afferma che ITCH **alza** l'abbondanza di WWOX sulla base di
-`PMID 24550385` (CHX chase, MEF `Itch⁻/⁻`, `0.36` contro `1`). Se anche questo paper lo mostra,
-la voce guadagna una fonte indipendente; se mostra qualcosa di diverso — «proteasomal» nel testo
-del commit candidate non è la stessa parola di «K63, degradation-independent» — allora
+figure?»**. `DL-THER-095` states that ITCH **raises** WWOX abundance on the basis of
+`PMID 24550385` (CHX chase, MEF `Itch⁻/⁻`, `0.36` against `1`). If this paper too shows it,
+the entry gains an independent source; if it shows something different — «proteasomal» in the text
+of the commit candidate is not the same word as «K63, degradation-independent» — then
 l'attribuzione va corretta e `DL-THER-095` con essa.
 
 **Next action:** aprire il documento **raccogliendo le didascalie da fuori il `<body>`**.
@@ -2868,29 +2868,29 @@ l'attribuzione va corretta e `DL-THER-095` con essa.
 > con nulla**: non alloca voci `FT-`, è una sezione nuova appesa nello stesso punto del file.
 > Tenuta intatta.
 >
-> La sua premessa merita di sopravvivere alla fusione: l'autore si è rifiutato di fondere
-> `main` nel proprio ramo perché il merge avrebbe toccato `fulltext_read_receipts.jsonl`, a
-> catena di hash, e la riconciliazione di due ledger divergenti è un `rechain --onto` che
+> Its premise deserves to survive the merge: the author refused to merge
+> `main` into their own branch because the merge would have touched `fulltext_read_receipts.jsonl`, which is
+> hash-chained, and the reconciliation of two divergent ledgers is a `rechain --onto` that
 > appartiene all'integratore. **Fondere per comodità avrebbe eseguito implicitamente proprio
-> l'operazione che gli era stato detto di non fare** — ed è la ragione per cui quel `rechain`
+> the operation they had been told not to do** — and it is the reason why that `rechain`
 > l'ho eseguito io qui, da 93 a 94.
 
 ---
 
 # 📎 APPENDICE — Preflight di superficie sulle nove, eseguito 2026-08-11
 
-🔴 **PERCHÉ È UN'APPENDICE E NON STA DENTRO LA SUA VOCE.** Il compito indicava la voce delle nove
-a `full_text_queue_current.md:2034`. **Quella riga non esiste in questo ramo:** qui il file ha
-2022 righe, su `main` ne ha 2459, e la voce vive su un `main` più recente del punto in cui
-`lettore-b` è stato allineato. È la regola di ieri applicata a un numero di riga: *una misura è di
-un oggetto*, e un numero di riga è una misura del file di chi lo cita. **Non ho fuso `main`**:
-il merge toccherebbe `fulltext_read_receipts.jsonl`, che è a catena di hash e append-only, e la
+🔴 **WHY IT IS AN APPENDIX AND DOES NOT SIT INSIDE ITS ENTRY.** The task pointed to the entry of the nine
+at `full_text_queue_current.md:2034`. **That line does not exist in this branch:** here the file has
+2022 lines, on `main` it has 2459, and the entry lives on a `main` more recent than the point at which
+`lettore-b` was aligned. It is yesterday's rule applied to a line number: *a measurement is of
+an object*, and a line number is a measurement of the file of whoever cites it. **I did not merge `main`**:
+the merge would touch `fulltext_read_receipts.jsonl`, which is hash-chained and append-only, and the
 riconciliazione dei ledger divergenti (`88` qui contro `93` su `main`) è un `rechain --onto` che
 appartiene a Plan e all'operatore. Fondere per comodità avrebbe eseguito implicitamente proprio
-l'operazione che mi è stato detto di non fare.
+the operation I was told not to do.
 
-**Nessun numero `FT-` nuovo**, deliberatamente: due collisioni di numerazione in due giorni sono
-bastate. Questo blocco va **ripiegato dentro la voce delle nove** da chi integra.
+**No new `FT-` number**, deliberately: two numbering collisions in two days were
+enough. This block must be **folded back inside the entry of the nine** by whoever integrates.
 
 ## Esito, registrato in entrambi i casi
 
@@ -2908,7 +2908,7 @@ bastate. Questo blocco va **ripiegato dentro la voce delle nove** da chi integra
 
 **Rotte interrogate, con la risposta letterale.** `route:esummary` per identità · `route:oa.fcgi`
 per licenza · `route:europepmc` `…/{PMCID}/fullTextXML` · `route:efetch` `db=pmc&retmode=xml`.
-Per i quattro senza PMCID **nessuna rotta strutturata è indirizzabile**: non è un fallimento di
+For the four without a PMCID **no structured route is addressable**: it is not a failure of
 recupero, è che l'indirizzo non esiste. **`unrecoverable_by_these_routes`, mai «irrecuperabile»** —
 restano aperte la via editore, l'ILL e il deposito d'autore.
 
@@ -2917,15 +2917,15 @@ restano aperte la via editore, l'ILL e il deposito d'autore.
     file:files/fulltext/PMID30356099_Piard2019_EPMC.xml @ 885c00f9…
     file:files/fulltext/PMID30158849_Liu2018_EPMC.xml    @ 2602bc80…
 
-**`caption_census.py` rieseguito dopo la cattura:** entrambe cadono nella classe sana — 3/3 e 5/5
+**`caption_census.py` re-run after the capture:** both fall in the healthy class — 3/3 and 5/5
 `<fig>` dentro `<body>`. Il corpus passa da 23 a **25 superfici con le didascalie nel corpo** su
 37 analizzabili; le sette pure restano sette.
 
-🔴 **Disaccordo fra rotte su `30356099`, da registrare prima che qualcuno lo scopra leggendo:**
+🔴 **Disagreement between routes on `30356099`, to be recorded before someone discovers it by reading:**
 corpo Europe PMC **45 559** caratteri contro **35 239** di `efetch`. Le figure stanno dentro il
-corpo in **entrambe** (3/3), quindi stavolta non sono le didascalie: sono ~10 000 caratteri di
-altro. **Dichiarata Europe PMC** perché è la più capiente, ma *quali* siano quei caratteri non è
-stato adjudicato — **domanda aperta, non risolta**, e il primo gesto di chi la leggerà.
+body in **both** (3/3), so this time it is not the captions: it is ~10 000 characters of
+something else. **Europe PMC declared** because it is the more capacious, but *which* those characters are has not
+been adjudicated — **open question, not resolved**, and the first move of whoever reads it.
 
 ## La classe `pdf_only`, e la trappola che ha già morso
 
@@ -2935,9 +2935,9 @@ Le tre `pdf_only` hanno un PMCID **e** rispondono `200` a `efetch` — con **8 7
 il file non sia vuoto, li archivia come «full text recuperato». **Un PMCID non è una superficie, e
 un `200` non è un corpo.**
 
-**Next action:** per le due strutturate si può leggere subito — `30356099` è la coorte WOREE più
-grande del campo e nulla la blocca più. Per le tre `pdf_only`, **prima lo screen `ToUnicode`**, poi
-la via editore. Per le quattro senza PMCID, risolvere il DOI presso l'editore prima di dichiarare
+**Next action:** the two structured ones can be read right away — `30356099` is the largest WOREE cohort
+in the field and nothing blocks it any more. For the three `pdf_only`, **first the `ToUnicode` screen**, then
+the publisher route. For the four without a PMCID, resolve the DOI at the publisher before declaring
 qualunque cosa.
 
 ---
@@ -2978,39 +2978,39 @@ indirizzi di contenuto, invece dei PMID.
     file:files/fulltext/PMID39952983_Kim2025_EPMC.xml      @ 752c9661…
     file:files/fulltext/PMID21075834_OKeefe2011_EPMC.xml   @ d8ff045d…
 
-`caption_census.py` rieseguito dopo la cattura: **tutte e quattro nella classe sana.** Il corpus
+`caption_census.py` re-run after the capture: **all four in the healthy class.** The corpus
 passa da 25 a **29 superfici con le didascalie nel corpo** su 41 analizzabili; **le sette pure
-restano sette** — nessuna delle nuove le ingrossa.
+remain seven** — none of the new ones swells them.
 
-**Primi autori risolti via `esummary` prima di nominare i file**, non dedotti dal titolo: ieri ho
-inventato un cognome e l'ho corretto prima che viaggiasse. Ora è un passo del protocollo.
+**First authors resolved via `esummary` before naming the files**, not deduced from the title: yesterday I
+invented a surname and corrected it before it travelled. Now it is a step of the protocol.
 
 🔴 **Disaccordo fra rotte, due volte, e in entrambe le figure stanno dentro il corpo in ENTRAMBE
-le vie** — quindi, come su `30356099`, **non sono le didascalie**: `31543760` corpo Europe PMC
+the routes** — so, as on `30356099`, **it is not the captions**: `31543760` Europe PMC body
 **56 746** contro **40 700** di `efetch`; `39952983` **40 456** contro **26 299**, e qui `efetch`
 restituisce *più byte* totali (137 703 contro 116 460) con *meno* corpo. **Dichiarata Europe PMC
-in entrambi i casi perché più capiente; che cosa contengano quei caratteri non è aggiudicato.**
+in both cases because it is more capacious; what those characters contain is not adjudicated.**
 Tre casi su cinque strutturate mostrano lo stesso scarto: **non è un'anomalia di un articolo, è
-una proprietà delle due rotte, e merita di essere misurata una volta per tutte invece che
+a property of the two routes, and it deserves to be measured once and for all instead of
 riscoperta a ogni preflight.**
 
-**Next action:** `31543760` (11 figure, `CC BY`) e `21075834` sono pronte alla lettura. Per
+**Next action:** `31543760` (11 figures, `CC BY`) and `21075834` are ready for reading. For
 `FT-007` e `FT-009` serve la rotta bioRxiv, che **non ho eseguito**. Per le due `pdf_only`, screen
-`ToUnicode` prima di qualunque locator. Per le sei senza PMCID, via editore.
+`ToUnicode` before any locator. For the six without a PMCID, publisher route.
 
 ---
 
 > 🔴 **Nota di merge, 2026-08-11 — quinta collisione di numerazione, e la regola decide netta
-> in un verso solo.** Il blocco che segue alloca `FT-063` e `FT-064`, entrambi già usati da
+> in one direction only.** The block that follows allocates `FT-063` and `FT-064`, both already used by
 > voci che io stesso avevo rinumerato stamattina.
 >
 > **Tre ricevute incatenate portano `outputs: […#FT-063]`** — collegamento strutturale che il
-> LINT verifica — e due nominano `FT-064` in prosa. Sono tutte del blocco che segue. Le mie
-> due voci non sono nominate da nessuna ricevuta.
+> LINT verifies — and two name `FT-064` in prose. They all belong to the block that follows. My
+> two entries are not named by any receipt.
 >
-> Quindi **si muovono le mie**: `063 → 068` e `064 → 069`, con i loro cinque e tre riferimenti
-> mobili ri-puntati nello stesso passaggio. È il verso opposto alla collisione `FT-061` di
-> poche ore fa, dove a decidere fu il conteggio dei riferimenti perché la catena taceva: qui
+> So **mine move**: `063 → 068` and `064 → 069`, with their five and three movable
+> references re-pointed in the same pass. It is the opposite direction to the `FT-061` collision of
+> a few hours ago, where the reference count decided because the chain was silent: here
 > la catena parla, e batte il conteggio.
 
 ---
@@ -3021,7 +3021,7 @@ Receipt `FTR-20260811-23370280-01`. Manifest `PMID23370280.json`, **12 locator**
 STRICT PASS`. Copertura: abstract, introduzione, metodi, risultati, discussione, **23/23
 pannelli**, 66 referenze enumerate.
 
-**In questo paper WWOX non è il substrato di ITCH: ne è l'ANTAGONISTA**, e la proteina
+**In this paper WWOX is not the substrate of ITCH: it is its ANTAGONIST**, and the protein
 stabilizzata è **ΔNp63α**.
 
 > *«Altogether, these results suggest that **WWOX antagonizes ITCH** effect on ΔNp63α and
@@ -3030,72 +3030,72 @@ stabilizzata è **ΔNp63α**.
 > *«we show that **WWOX competes with ITCH** on binding to ΔNp63α and inhibits ΔNp63α
 > ubiquitination mediated by ITCH»*
 
-Il commit candidate che cita questo paper per *«direct ITCH/proteasomal stabilization»* legge un
+The commit candidate that cites this paper for *«direct ITCH/proteasomal stabilization»* reads a
 risultato su **WWOX che impedisce a ITCH di degradare una terza proteina** come se fosse su ITCH
-che stabilizza WWOX. **Substrato, stabilizzatore e direzione: tutti e tre invertiti.**
+that stabilizes WWOX. **Substrate, stabilizer and direction: all three inverted.**
 
 **Le assenze misurate lo rendono certo, non probabile:** `K63` **zero** occorrenze · `Lys-63`
 **zero** · nessuna frase descrive WWOX come ubiquitinato. Ciò che c'è: `ITCH` 26, `stabilization`
-8, `proteasome` 6 — **e tutte riguardano ΔNp63α**.
+8, `proteasome` 6 — **and all concern ΔNp63α**.
 
 ### La domanda di questa voce, risposta: le due parole non sono lo stesso meccanismo
 
 | | substrato | catena | esito |
 |---|---|---|---|
-| `24550385` · `26675548` | **WWOX** | **K63** | stabilizzazione, **indipendente dalla degradazione** |
-| **`23370280`** (questo) | **ΔNp63α** | proteasoma | degradazione, **bloccata da WWOX** |
+| `24550385` · `26675548` | **WWOX** | **K63** | stabilization, **degradation-independent** |
+| **`23370280`** (this one) | **ΔNp63α** | proteasome | degradation, **blocked by WWOX** |
 
 **`DL-THER-095` non si muove**: poggia su `24550385` (CHX chase, MEF `Itch⁻/⁻`, `0.36`), non su
-questo paper. A muoversi è l'attribuzione nel commit candidate — di un altro attore.
+this paper. What moves is the attribution in the commit candidate — another actor's.
 
 ### 🔴 E il frame che riconcilia i due, che è degli autori
 
 > *«WWOX can **compete** with other WW domain-containing proteins, like YAP and ITCH, for binding
 > common target proteins, such as ErbB4 and p73»*
 
-WWOX è **insieme** substrato di ITCH (K63, stabilizzante) **e** competitore di ITCH per i suoi
-altri substrati. Entrambi passano da WW1/PY, quindi entrambi possono valere.
+WWOX is **at once** a substrate of ITCH (K63, stabilizing) **and** a competitor of ITCH for its
+other substrates. Both pass through WW1/PY, so both can hold.
 
 🔴 **`INFERENZA` con conseguenza terapeutica, che nessuno dei due paper dà da solo:** alzare
-l'attività di ITCH per stabilizzare WWOX **aumenterebbe insieme** la degradazione ITCH-mediata
-dei suoi altri bersagli — ΔNp63α qui, p73 nella Fig 7 di `24550385`. **Una leva su ITCH non è
+ITCH activity to stabilize WWOX **would at the same time increase** the ITCH-mediated degradation
+of its other targets — ΔNp63α here, p73 in Fig 7 of `24550385`. **A lever on ITCH is not
 selettiva per WWOX.**
 
 ### Altri reperti
 
-- 🔴 **zero statistica in tutto il paper**: nessuna sezione, nessun p-value, nessun test, nessun
+- 🔴 **zero statistics in the whole paper**: no section, no p-value, no test, no
   `n`. Barre con `STDV`, il pannello 6d senza barre — e il testo usa *«significantly»* quattro
   volte per confronti mai testati;
-- *«**exclusive** presence of GAPDH and lamin»*: nel pannello 4a **GAPDH è in tutte e tre le
+- *«**exclusive** presence of GAPDH and lamin»*: in panel 4a **GAPDH is in all three
   corsie nucleari**;
-- la trappola annunciata da questa voce ha retto: **6 figure, 0 dentro il `<body>`**;
-- 🔴 il censimento rifiutava su tutte e sei perché **questo deposito usa lettere minuscole** e il
-  matcher cerca `[A-J]`. Quinta istanza della stessa classe;
+- the trap announced by this entry held: **6 figures, 0 inside the `<body>`**;
+- 🔴 the census was refusing on all six because **this deposit uses lowercase letters** and the
+  matcher looks for `[A-J]`. Fifth instance of the same class;
 - **superficie figure: la pagina, non lo stream.** Il PDF ha **dieci frammenti** a 82–252 ppi:
-  estrarli darebbe pezzi senza etichette. Sei pagine renderizzate a 300 dpi. Tutti i frammenti
-  hanno `smask = 0`, quindi l'estrazione sarebbe stata *fedele* — sarebbe stata l'**unità
+  extracting them would give pieces without labels. Six pages rendered at 300 dpi. All the fragments
+  have `smask = 0`, so the extraction would have been *faithful* — it would have been the **unit
   sbagliata**. Fedeltà e oggetto giusto qui divergono.
 
-**Perché la ricevuta dice `partial` mentre ogni sezione dice `read`:** il ledger ha rifiutato
-`complete` per `multihop: references queued but not resolved` — **nessuna** delle sei referenze
-gene-dirette ha una ricevuta su alcun ramo. Il gate ha ragione e non l'ho aggirato: un paper il
+**Why the receipt says `partial` while every section says `read`:** the ledger refused
+`complete` for `multihop: references queued but not resolved` — **none** of the six gene-direct
+references has a receipt on any branch. The gate is right and I did not circumvent it: a paper
 cui intero vicinato gene-diretto è non letto ha un buco reale nel multi-hop. Si chiude leggendone
-una, non rietichettando questa.
+one, not by relabelling this one.
 
-**Next action — RISOLTA il 2026-08-11.** Il gate si è chiuso leggendone una, esattamente come
-diceva questa voce. `18487609` è stato letto **completamente** (32/32 pannelli) ed è una delle sei
+**Next action — RESOLVED on 2026-08-11.** The gate closed by reading one of them, exactly as
+this entry said. `18487609` was read **completely** (32/32 panels) and is one of the six
 gene-dirette; `16061658` è passato da superficie rifiutata ad aggiudicazione di pagina. Receipt
 `FTR-20260811-23370280-02`, **`complete_fulltext_read`**. Manifest `PASS` con **0 lacune** sotto
 due validatori indipendenti.
 
 ### ✅ `23370280` — da `partial` a `complete`, **senza rileggere**
 
-🔴 **Il documento era già stato letto per intero** all'evento `-01`: ogni sezione, 23/23 pannelli,
+🔴 **The document had already been read in full** at event `-01`: every section, 23/23 panels,
 66 referenze. `partial` non era mai stato un giudizio sulla lettura — era il gate multi-hop. Per
-questo la receipt `-02` porta l'`analysis_at` **della lettura originale** (07:35Z) e non di adesso:
-attesta quell'analisi, non una seconda passata.
+this, receipt `-02` carries the `analysis_at` **of the original reading** (07:35Z) and not of now:
+it attests that analysis, not a second pass.
 
-**E il ledger non ha un vocabolario per questo evento**, cosa che vale la pena dire invece di
+**And the ledger has no vocabulary for this event**, which is worth saying instead of
 mascherarla: `record_kind` offre `contemporaneous_receipt`, `legacy_reconstruction`,
 `receipt_invalidation`; nessuno significa *«la lettura regge, un gate esterno che era aperto si è
 chiuso»*. Segnalato a Plan come osservazione di schema.
@@ -3109,41 +3109,41 @@ chiuso»*. Segnalato a Plan come osservazione di schema.
 
 **I registri canonici avevano ragione dall'inizio** — `paper_registry_current` e
 `literature_tracking_log_current` portano entrambi `PMC3564006 / 10.1038/cddis.2013.6`. Ho
-introdotto errori in un artefatto derivato che lo stato canonico registrava già correttamente,
+introduced errors into a derived artefact that the canonical state already recorded correctly,
 senza confrontarli.
 
-**Come è emerso, che è l'unico motivo per cui sarebbe mai emerso.** Non da una rilettura: dal
+**How it emerged, which is the only reason it would ever have emerged.** Not from a re-reading: from the
 fatto che scrivere una **seconda** receipt sullo stesso studio fa confrontare gli identificatori
-fra record. E il valore che il ledger ha rifiutato era **il mio nuovo**, anch'esso sbagliato —
+between records. And the value that the ledger refused was **my new one**, also wrong —
 avevo scritto `10.1038/cddis.2012.192` a memoria invece di leggerlo dall'artefatto. **Una sola
-scrittura ha fatto emergere due errori indipendenti**, uno di otto ore e uno di pochi secondi.
+write made two independent errors emerge**, one eight hours old and one a few seconds old.
 
 > **Un identificatore è l'unico campo che nulla a valle ri-deriva**: nessun locator vi dipende,
-> nessun digest lo copre. È esattamente per questo che un controllo di uguaglianza fra record
+> no digest covers it. That is exactly why an equality check between records
 > rende qui più che altrove.
 
-**E la verifica di ritrattazione andava rieseguita, non riscritta.** La sua rotta diceva *«PMC
+**And the retraction check had to be re-run, not rewritten.** Its route said *«PMC
 record for PMC3564003»*, un PMCID che **non compare nei 706 record del corpus**: nominava un
-oggetto che non posso dimostrare di aver visitato, mentre il risultato che riportava era giusto.
-Una verifica la cui rotta non è rieseguibile è un'asserzione travestita da verifica. Rieseguita
+object that I cannot demonstrate I visited, while the result it reported was right.
+A check whose route cannot be re-run is an assertion disguised as a check. Re-run
 offline sul record PubMed locale: `corrections` vuoto.
 
 ### La correzione del DOI nel ledger **non** l'ho fatta — e il motivo è il ledger stesso
 
-Tre vie tentate, tutte e tre rifiutate **correttamente**:
+Three routes attempted, all three refused **correctly**:
 
 1. depositare il DOI giusto accanto a quello sbagliato → *«conflicting identifiers for the same
    study»*. Un registro append-only non lascia che due record dissentano su **quale** paper
    descrivono.
 2. `reread_reason: receipt_correction` → *«changed substantive fields: study_id, evidence_depth»*.
-   Una correzione non può ridichiarare in silenzio né l'identità di uno studio né la profondità di
-   una lettura. **Sono esattamente le due cose giuste da proteggere.**
+   A correction cannot silently redeclare either the identity of a study or the depth of
+   a reading. **These are exactly the two right things to protect.**
 3. `record_kind: receipt_invalidation`, l'unico meccanismo che *può* cambiare l'identità → ma
-   **ritira la lettura**, e il suo stesso commento nel codice dice che ritirare una lettura
+   **withdraws the reading**, and its own comment in the code says that withdrawing a
    completa deve costare quanto ammettere di non averla fatta. Invalidare una lettura sana per un
-   refuso è sproporzionato, e non è una decisione che una sessione prende da sola.
+   typo is disproportionate, and it is not a decision that a session takes on its own.
 
-Quindi la receipt `-02` porta **solo il `pmid`** — corretto, ed è l'identificatore con cui tutto
+So receipt `-02` carries **only the `pmid`** — correct, and it is the identifier with which everything
 qui si risolve — e **non asserisce alcun DOI**, invece di ripetere un valore che sa sbagliato.
 **Gli identificatori corretti stanno dove stanno le correzioni**: nel manifest e nei canonici.
 La questione del ledger è dell'operatore.
