@@ -96,6 +96,11 @@ itself in its first line; the working copy carried the last-reviewed repository 
 (`…_TOOLUNIVERSE`), and that suffix is deliberately not archived — the ledger is cumulative and its
 name must not move with every review.
 
+**2026-12-06 (ADV-576, operator order: repository text in English).** The ledger's Italian prose was
+translated into English in place, sentence for sentence, and a dated translation note was added under
+its title. The hash, size and "no added header" statements above describe the Italian original, which
+stays in git history at commit `ece82d93d`; they no longer describe the current file.
+
 ### What it is
 
 A cumulative ledger of **eighteen Tier-1 repository reviews** — Robin, AutoScientists, DisMech,
