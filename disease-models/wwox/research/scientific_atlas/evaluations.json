@@ -182,5 +182,20 @@
     "examined": 5,
     "supported_links": 4,
     "complete": true
+  },
+  {
+    "hour": 5,
+    "started": "2026-12-06T03:41:01.373079+00:00",
+    "finished": "2026-12-06T03:41:40.946542+00:00",
+    "compound": "Tiratricol",
+    "question": "Il grafo distingue le ipotesi trasferite dalle misure native?",
+    "checked_score": false,
+    "checked_absence": true,
+    "answer_bytes": null,
+    "reading_comparison": {},
+    "revision": "128f39f4161deba38aa4ab9f6b5628e7ff2a3490",
+    "examined": 5,
+    "supported_links": 5,
+    "complete": true
   }
 ]
