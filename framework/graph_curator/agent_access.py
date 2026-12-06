@@ -17,6 +17,14 @@ from map_assets import bucket, record as map_record, source_for
 PUBLIC = "https://marinomassimo-dot.github.io/legend-development/atlante/"
 
 
+RANK_GOALS = {"crisi": "post-spasm epilepsy", "sviluppo": "development"}
+RANK_SCENARIOS = {
+    "base": "base",
+    "meccanismo_preclinico": "preclinical mechanism",
+    "accesso_e_fattibilita": "access and feasibility",
+}
+
+
 class Atlas:
     def __init__(self, folder=None):
         self.folder = folder
@@ -311,23 +319,26 @@ class Atlas:
         }
 
     def ranks(self, goal, limit, scenario="base"):
-        if goal not in ("crisi", "sviluppo"):
-            raise ValueError("Use crisi or sviluppo")
+        goal_keys = {label: key for key, label in RANK_GOALS.items()}
+        scenario_keys = {label: key for key, label in RANK_SCENARIOS.items()}
+        goal = goal_keys.get(goal.strip().casefold().replace("_", " "), goal)
+        scenario = scenario_keys.get(scenario.strip().casefold().replace("_", " "), scenario)
+        if goal not in RANK_GOALS:
+            raise ValueError("Use post-spasm epilepsy or development")
+        if scenario not in RANK_SCENARIOS:
+            raise ValueError("Use base, preclinical mechanism, or access and feasibility")
         data = self.read("indice.json" if scenario == "base" else "scenari/indice.json")
-        if scenario == "base":
-            ranks = data["ranking"][goal]
-        else:
-            if scenario not in data["ranking"]:
-                raise ValueError("Unknown ranking scenario")
-            ranks = data["ranking"][scenario][goal]
+        ranking = data["ranking"] if scenario == "base" else data["ranking"][scenario]
         return {
             "revision": data["revision"],
             "round": data["iteration"],
             "goal": goal,
+            "goal_label": RANK_GOALS[goal],
             "scenario": scenario,
+            "scenario_label": RANK_SCENARIOS[scenario],
             "ranking": [
                 {**row, "record": urljoin(PUBLIC, row["record"])}
-                for row in ranks[: max(1, min(25, limit))]
+                for row in ranking[goal][: max(1, min(25, limit))]
             ],
         }
 
@@ -455,7 +466,7 @@ def main():
 
     @server.tool()
     def legend_rankings(goal: str, limit: int = 5, scenario: str = "base") -> dict:
-        """Read the separate research priorities for crisi (post-spasm epilepsy) or sviluppo (development)."""
+        """Read the research priorities for post-spasm epilepsy or development. Scenarios are base, preclinical mechanism, and access and feasibility."""
         return atlas.ranks(goal, limit, scenario)
 
     @server.tool()
