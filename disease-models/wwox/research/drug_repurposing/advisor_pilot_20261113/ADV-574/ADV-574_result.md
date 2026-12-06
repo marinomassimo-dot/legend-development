@@ -84,6 +84,15 @@ public page, which is what the rule exists to prevent. Cost of (1): a redaction 
 level, so it either hides both or needs a per-record rule. Fallback while undecided: the dashboard result above stands and the
 atlas is reported as open; nothing else waits.
 
+## Checks and what was not run
+
+Merged with main af91fe598 (ADV-573 card lines) and regenerated: the widened scan gives the same 12 matches; view, package and
+join checks current; `check_cards.py` 0 problems. `test_repurposing_compound_analyses` (14) and `test_repurposing_view_i18n` (31)
+passed on the pre-merge tree. **Not completed:** the full `test_repurposing_view` run and the join, coverage, self-eval, ranking,
+investigations and IT39 question suites were stopped by the harness for low system memory and were not started again by hand;
+the partial view run had shown two failures, not identified (ADV-568 records failures of that suite that reproduce on its base).
+Landing relies on the suites `safe_push` selects and on CI.
+
 ## Limits of the search
 
 A figure with no unit and no dose or potency word beside it cannot be listed by pattern; the one found here was caught by a wider

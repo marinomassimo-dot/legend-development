@@ -79,9 +79,9 @@
      "cut": false
     },
     "evidence_functional": {
-     "value": "None for WWOX. CBS (cytosolic enzyme): activity and plasma homocysteine restored in mice for some alleles, none for others; ASPA C152W: insoluble protein, no activity detectable; HIKESHI: partial protein return with function-adjacent readouts.",
+     "value": "None for WWOX. CBS (cytosolic enzyme): activity and plasma homocysteine restored in mice for some alleles, none for others; ASPA C152W: insoluble protein whose activity was not measured;",
      "card_field": "input.p4_fields.functional_evidence_available",
-     "cut": false
+     "cut": true
     },
     "risk": {
      "value": "UNKNOWN for WWOX; toxicity-bounded exposure window in the closest precedent (values not reproduced).",
@@ -226,9 +226,9 @@
    "bridge_directional_summary": "UNRESOLVED",
    "dims": {
     "benefit_endpoint": {
-     "value": "Restoration of cortical neurogenesis in a WWOX-deficient neural model; progenitor identity is restored, layer-neuron production is not.",
+     "value": "Restoration of cortical neurogenesis in a WWOX-deficient neural model;",
      "card_field": "input.p4_fields.endpoint_pursued",
-     "cut": false
+     "cut": true
     },
     "benefit_type": {
      "value": "Compensation of a downstream signal; not recovery of WWOX function.",
@@ -448,7 +448,7 @@
      "cut": false
     },
     "missing_datum": {
-     "value": "The direction of effect of HSP70-axis modulation on Q230P: amplifying the axis may accelerate delivery of the mutant to degradation (HSC70 delivers it to the lysosome in the P252A bridge hypothesis), and blocking it stabilised an insoluble protein, with no",
+     "value": "The direction of effect of HSP70-axis modulation on Q230P: amplifying the axis may accelerate delivery of the mutant to degradation (HSC70 delivers it to the lysosome in the P252A bridge hypothesis), and blocking it stabilised an insoluble protein, whose",
      "card_field": "input.abstention_card.missing_datum",
      "cut": true
     }
@@ -659,9 +659,9 @@
      "cut": false
     },
     "risk": {
-     "value": "UNKNOWN",
+     "value": "NOT WWOX EVIDENCE, class level (HE ADV-098 batch 9, public databases, 2026-11-20): five non-lithium GSK-3 inhibitors were queried, with beta potencies in vitro from sub-nanomolar to micromolar depending on the document and assay (tideglusib also has",
      "card_field": "input.p4_card.pharmacology",
-     "cut": false
+     "cut": true
     },
     "block1": {
      "value": "UNKNOWN",
@@ -679,9 +679,9 @@
      "cut": false
     },
     "feasibility": {
-     "value": "Activation-step measurement (reporter, nuclear beta-catenin) in a WWOX-deficient neural system, then the dose-by-timing series.",
+     "value": "A GSK-3 substrate-phosphorylation panel in the cortex of the Wwox neuronal-deletion line at postnatal day 17 (tau phospho-sites over total tau, Ser9 over total GSK3beta, beta-catenin), designed with a decision per outcome and no data yet (SCI v2.2 and v3.1;",
      "card_field": "input.p4_card.next_measurement",
-     "cut": false
+     "cut": true
     },
     "missing_datum": {
      "value": "A dose-by-timing series of Wnt/GSK3/CK1 modulation in a developing cortex with progenitor, layer-neuron and electrographic endpoints, in any WWOX system; and a measured activation step (reporter or nuclear/cytosolic beta-catenin).",
@@ -848,7 +848,7 @@
      "cut": false
     },
     "feasibility": {
-     "value": "Is the late-phase ethosuximide effect in the null reproduced, with a drug-by-genotype interaction test, a concurrent same-day PTZ-alone control in every cell and a per-genotype baseline stated? The R2 design sketch says power depends mainly on which control",
+     "value": "Is the late-phase ethosuximide effect in the null reproduced, with a drug-by-genotype interaction test, a concurrent same-day PTZ-alone control in every cell and a per-genotype baseline stated? Read it on the proportional scale or as a wild-type simple",
      "card_field": "input.p4_roadmap_fields.next_measure",
      "cut": true
     }
@@ -1138,9 +1138,9 @@
      "cut": false
     },
     "feasibility": {
-     "value": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it.",
+     "value": "Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it. 2026-12-06 (ADV-572): answered for the held corpus as a negative (Steinberg 2021 and the 682 held WWOX full texts hold no cannabidiol test);",
      "card_field": "input.p4_roadmap_fields.next_measure",
-     "cut": false
+     "cut": true
     },
     "status_missing_datum": {
      "value": "ASTENSIONE. Missing datum: any WWOX-system test of cannabidiol and a defined response.",
@@ -1172,7 +1172,7 @@
      "cut": false
     },
     "evidence_functional": {
-     "value": "none in a WWOX system; the class evidence comes from genetic mTOR-pathway reduction in a Tsc1 model (NOT WWOX EVIDENCE)",
+     "value": "none in a WWOX-deficient neural system (non-neural carcinoma cells have protein-level readouts, PMID 24008736); the class evidence comes from genetic mTOR-pathway reduction in a Tsc1 model (NOT WWOX EVIDENCE)",
      "card_field": "input.p4_fields.functional_evidence_available",
      "cut": false
     },
@@ -1197,12 +1197,12 @@
      "cut": false
     },
     "feasibility": {
-     "value": "Does the blocked WWOX/mTOR paper (full text unread) report a direction of mTOR activity in a WWOX-deficient system?",
+     "value": "Does the blocked WWOX/mTOR paper (full text unread) report a direction of mTOR activity in a WWOX-deficient neural system?",
      "card_field": "input.p4_roadmap_fields.next_measure",
      "cut": false
     },
     "status_missing_datum": {
-     "value": "ASTENSIONE. Missing datum: a direction of mTOR activity in a WWOX system and any WOREE endpoint.",
+     "value": "ASTENSIONE. Missing datum: a direction of mTOR activity in a WWOX-deficient neural system and any WOREE endpoint.",
      "card_field": "input.p4_roadmap_fields.status",
      "cut": false
     }

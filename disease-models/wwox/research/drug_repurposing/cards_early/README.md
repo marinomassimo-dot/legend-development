@@ -39,7 +39,7 @@ proof that none exists.
 | `EB-DEV-AX-01` development / disease modification | abstention | a within-patient developmental measure against a repeated baseline | ASTENSIONE | any developmental instrument ever applied in a WWOX cohort; untreated scatter |
 | `EB-PDANCHOR-AX-01` pharmacodynamic anchor | abstention | none can be named | ASTENSIONE | a calibrated WWOX read-out with a limit of detection in a living-patient matrix (CLAIM 046) |
 | `EB-HORM-AX-01` ACTH, corticosteroids, phenobarbital regimens | abstention | spasm cessation, if a comparator exists | ASTENSIONE | a defined response and a matched West-syndrome base rate |
-| `EB-CBD-AX-01` cannabidiol | abstention | seizure control, if a response is first defined | ASTENSIONE | any WWOX-system test of cannabidiol; a review sentence attributes an organoid effect to WWOX-deficient organoids and its own citation does not support it |
+| `EB-CBD-AX-01` cannabidiol | abstention | seizure control, if a response is first defined | ASTENSIONE | any WWOX-system test of cannabidiol; a review sentence attributes an organoid effect to WWOX-deficient organoids and its own citation does not support it (2026-12-06, ADV-572 and ADV-573: the cited paper, read in full, has no WWOX; Steinberg 2021 and the held WWOX corpus hold no cannabidiol test, a held-corpus negative and not never tested) |
 | `EB-MTOR-AX-01` mTOR-inhibitor class | abstention | none supported | ASTENSIONE | direction of mTOR activity in a WWOX system; the infant safety record is in tuberous sclerosis and does not transfer |
 
 **The T-type card and the R2 note.** The R2 note has landed on `main` (integration commit `190b389e`; closure
