@@ -30,7 +30,7 @@ def command(args):
     return " ".join(quoted(arg) for arg in args)
 
 
-def install(root, thread):
+def install(root, thread, publish_atlas=False):
     here = Path(__file__).resolve().parent
     private = root / "files/graph-curation/bin/framework"
     for name in (
@@ -78,6 +78,15 @@ def install(root, thread):
         ),
     }
     calendars = {"legend-graph-curator": "*-*-* *:00/10:00"}
+    if publish_atlas:
+        sync_script = root / "files/graph-curation/bin/public-atlas/sync_pages.py"
+        atomic(sync_script, (here / "sync_pages.py").read_bytes())
+        jobs["legend-atlas-public-sync"] = (
+            "Aggiornamento delle fonti e delle annotazioni pubblicabili di LEGEND",
+            "oneshot",
+            [sys.executable, sync_script, root],
+        )
+        calendars["legend-atlas-public-sync"] = "*-*-* *:24:00 UTC"
     if thread:
         codex = shutil.which("codex")
         if not codex:
@@ -133,6 +142,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, required=True)
     parser.add_argument("--review-thread")
+    parser.add_argument(
+        "--publish-atlas",
+        action="store_true",
+        help="Abilita la sincronizzazione del sito da questo laboratorio",
+    )
     args = parser.parse_args()
     os.umask(0o077)
-    install(args.root.resolve(), args.review_thread)
+    install(args.root.resolve(), args.review_thread, args.publish_atlas)
