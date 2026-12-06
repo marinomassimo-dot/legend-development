@@ -23,6 +23,8 @@ return from open questions to research active.
 4. Assess Harness micro-upgrades when they unblock a scientific capability, remove useless work or improve the use of the tools already available.
 5. Keep the dashboard as the map of research opportunities, correct and readable.
 
+**[EEG Review Project](../../biomarker_endpoint/eeg_review_project.md) · waiting for a paired recording and clinical report.** Test whether the trace adds a reproducible detail that changes a WWOX research question. Reopen when the pair and its recording context are available within an agreed data perimeter.
+
 **Exploration allowed.** Anything inside the mission that uses material already in the repository or public, free sources: reading, extraction, comparison, conditional hypotheses, experiment designs, tool and identity work.
 
 **Exclusions.** Clinical recommendations, doses, gene-therapy development, individual or private data, external contacts, new paid services, infrastructure growth without a concrete need.
