@@ -83,3 +83,13 @@ The command-line half of the proof (the whole base suite with the cache switched
 ## Update 2026-12-06 (HE): the uncached privacy scan is split over processes; the cache is still off and unchanged
 
 The base suite of the gate grew from 87 to 89 tests (two for the split), so the count in `test_public_release_gate_cache.py` moved with it; the two add no cache fixture. A full gate run without the cache now scans the privacy file list in up to three processes (`scan_privacy_split`), failing closed like the side scans; the scan's body, its search guards and the cache path are unchanged, and `LEGEND_GATE_SERIAL=1` restores one process. The approval asked above is still open: nothing here enables `LEGEND_GATE_CACHE`.
+
+## Update 2026-12-06 (HE, asked by ADV): soundness re-checked and timed against the split gate; recommendation: keep it off
+
+**What a stored result depends on.** The scan judges a file from its bytes, its path, the gate script and the interpreter version, and all four are in the key. The git and file-system calls it reaches only choose which files are read, and run again on every gate. Four tests in `test_public_release_gate_cache.py` (class `WhatAStoredResultDependsOn`) hold this: the scan reaches no rule file, environment variable or import (it fails on a copy of the gate that adds either); the key moves with each of the four; one added byte of the script answers nothing from the cache; a violating file stays blocked cold, warm and after a move.
+
+**One thing the claim "a violating file can never pass from the cache" does not cover** (limit 1 above, unchanged): an entry hand-edited and resealed hides the finding until `--cache-verify`. The cache sits in the git common directory, which every linked worktree of this repository shares.
+
+**Timed on 2026-12-06** (about 20,970 files, load 5 to 8 on 4 cores; stdout and exit status identical to the uncached gate in every run, a tree with planted violations and 60 BLOCK lines included): uncached (privacy split over three processes) 53 to 63 s; cold cache 79 s (the cached path is one process); warm 32 to 35 s; cache of the previous commit (3 misses) 37 s; planted violations on a warm cache 40 s; `--cache-verify` 93 s.
+
+**Recommendation.** Keep it off. The gate gains 16 to 31 s warm, but it is no longer the critical path of a landing: the suites took 80 and 86 s in the two landings of the day against a gate of 90 and 72 s, so the lock would have been 0 to 10 s shorter. Against that: a slower gate after every change of the script, a forgeable file shared by every session, and a daily 93 s audit somebody has to run. Look again if the landing suites fall well below the gate.

@@ -508,6 +508,7 @@ class RotationReconcileDream(unittest.TestCase):
         sa.attest_reconciliation(self.campaign, "NO_CHANGE", [], [], now=self.NOW)
         import importlib
         fresh = importlib.reload(sa)                                                                                # nothing is kept in memory: reload and read again
+        fresh._agents = lambda: None                                                                                # the reload put the real one back for every later test (HE 2026-12-06)
         with patch.object(fresh, "ROOT", self.root):
             self.assertEqual(fresh.rotation_status(self.campaign)["state"], "DEFERRED")
             self.assertFalse(fresh.reconcile_state(self.campaign, self.NOW)["due"])

@@ -44,7 +44,7 @@ Candidates first (3), then abstentions (6).
 | BLOCK-1 status | **UNKNOWN** (no BLOCK-1 field or statement on this card; UNKNOWN is not a pass) | `(none)` |
 | Time to ACCESS | UNKNOWN. Not assessed in any record read. Clinical census 2026-10-20 (drug_repurposing/clinical_census_20261020.md): seven unfiltered queries on ClinicalTrials.gov API v2 returned no registered WOREE interventional study; [cut: the card's field continues] | `input.p4_roadmap_fields.time_to_access` |
 | Time to BENEFIT | UNKNOWN. No human age-at-treatment datum of any kind exists; no experiment in any WWOX model varies age at treatment beyond mouse P5 (early-benefit note, section 4). | `input.p4_roadmap_fields.time_to_benefit` |
-| Feasibility: what must exist to test it | Is the late-phase ethosuximide effect in the null reproduced, with a drug-by-genotype interaction test, a concurrent same-day PTZ-alone control in every cell and a per-genotype baseline stated? The R2 design sketch says power depends mainly on which control [cut: the card's field continues] | `input.p4_roadmap_fields.next_measure` |
+| Feasibility: what must exist to test it | Is the late-phase ethosuximide effect in the null reproduced, with a drug-by-genotype interaction test, a concurrent same-day PTZ-alone control in every cell and a per-genotype baseline stated? Read it on the proportional scale or as a wild-type simple [cut: the card's field continues] | `input.p4_roadmap_fields.next_measure` |
 
 ### EB-GROWTH-AX-01 · growth (endpoint axis, not an intervention) · ABSTENTION · bridge `directional_summary` = UNRESOLVED
 
@@ -118,7 +118,7 @@ Candidates first (3), then abstentions (6).
 | BLOCK-1 status | **UNKNOWN** (no BLOCK-1 field or statement on this card; UNKNOWN is not a pass) | `(none)` |
 | Time to ACCESS | UNKNOWN. Clinical census 2026-10-20 (drug_repurposing/clinical_census_20261020.md): seven unfiltered queries on ClinicalTrials.gov API v2 returned no registered WOREE interventional study; [cut: the card's field continues] | `input.p4_roadmap_fields.time_to_access` |
 | Time to BENEFIT | UNKNOWN. | `input.p4_roadmap_fields.time_to_benefit` |
-| Feasibility: what must exist to test it | Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it. | `input.p4_roadmap_fields.next_measure` |
+| Feasibility: what must exist to test it | Did any WWOX organoid or animal paper test cannabidiol? One registry query answers it. 2026-12-06 (ADV-572): answered for the held corpus as a negative (Steinberg 2021 and the 682 held WWOX full texts hold no cannabidiol test); [cut: the card's field continues] | `input.p4_roadmap_fields.next_measure` |
 | ABSTENTION: the missing datum | ASTENSIONE. Missing datum: any WWOX-system test of cannabidiol and a defined response. | `input.p4_roadmap_fields.status` |
 
 ### EB-MTOR-AX-01 · mTOR-inhibitor class · ABSTENTION · bridge `directional_summary` = UNRESOLVED
@@ -128,11 +128,11 @@ Candidates first (3), then abstentions (6).
 | Benefit: the ONE endpoint | UNKNOWN: no WOREE-relevant endpoint is supported for this class | `input.p4_fields.endpoint_pursued` |
 | Benefit: symptomatic or modifying (card's expected contribution) | None claimed. | `input.p4_roadmap_fields.expected_contribution` |
 | Evidence: state | UNKNOWN. | `input.p4_roadmap_fields.known_roads_state` |
-| Evidence: functional evidence available | none in a WWOX system; the class evidence comes from genetic mTOR-pathway reduction in a Tsc1 model (NOT WWOX EVIDENCE) | `input.p4_fields.functional_evidence_available` |
+| Evidence: functional evidence available | none in a WWOX-deficient neural system (non-neural carcinoma cells have protein-level readouts, PMID 24008736); the class evidence comes from genetic mTOR-pathway reduction in a Tsc1 model (NOT WWOX EVIDENCE) | `input.p4_fields.functional_evidence_available` |
 | Risk (class-level, as the card carries it) | A paediatric record exists for this class in another disease; it is not an authorisation for this one and not a suitability statement. Interactions: UNKNOWN. | `input.p4_roadmap_fields.paediatrics_and_interactions` |
 | BLOCK-1 status | **UNKNOWN** (no BLOCK-1 field or statement on this card; UNKNOWN is not a pass) | `(none)` |
 | Time to ACCESS | UNKNOWN. Clinical census 2026-10-20 (drug_repurposing/clinical_census_20261020.md): seven unfiltered queries on ClinicalTrials.gov API v2 returned no registered WOREE interventional study; [cut: the card's field continues] | `input.p4_roadmap_fields.time_to_access` |
 | Time to BENEFIT | UNKNOWN. | `input.p4_roadmap_fields.time_to_benefit` |
-| Feasibility: what must exist to test it | Does the blocked WWOX/mTOR paper (full text unread) report a direction of mTOR activity in a WWOX-deficient system? | `input.p4_roadmap_fields.next_measure` |
-| ABSTENTION: the missing datum | ASTENSIONE. Missing datum: a direction of mTOR activity in a WWOX system and any WOREE endpoint. | `input.p4_roadmap_fields.status` |
+| Feasibility: what must exist to test it | Does the blocked WWOX/mTOR paper (full text unread) report a direction of mTOR activity in a WWOX-deficient neural system? | `input.p4_roadmap_fields.next_measure` |
+| ABSTENTION: the missing datum | ASTENSIONE. Missing datum: a direction of mTOR activity in a WWOX-deficient neural system and any WOREE endpoint. | `input.p4_roadmap_fields.status` |
 

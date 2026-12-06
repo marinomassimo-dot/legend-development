@@ -124,8 +124,8 @@
           ],
           [
             "Ex vivo transfer",
-            "S-ketamine suppressed induced events in adult hippocampal slices without magnesium. The reported bath observation started at 100 µM.",
-            "Different preparation. About 11× the highest total human plasma peak in the sources reached, around 8.9 µM."
+            "S-ketamine suppressed induced events in adult hippocampal slices without magnesium. The reported bath observation started at a high nominal bath concentration.",
+            "Different preparation. Above the highest total human plasma peak in the sources reached."
           ]
         ]
       },
@@ -623,12 +623,12 @@
         ],
         "rows": [
           [
-            "Adult mouse CA1, 1 µM ketamine",
+            "Adult mouse CA1, ketamine at a nominal bath concentration",
             "mIPSC frequency ratio 0.60 in WT (10 cells) and 0.94 in PV-GluN2D deletion (9)",
             "Cell-level means and nominal bath exposure. No animal-level interaction estimate."
           ],
           [
-            "Older mouse layer IV, 5 µM S-ketamine",
+            "Older mouse layer IV, S-ketamine at a nominal bath concentration",
             "NMDA EPSP area ratio of medians 0.467; isolated AMPA EPSP area ratio 1.605",
             "Separate n=6 assays, female mice, different stereochemistry and age."
           ]

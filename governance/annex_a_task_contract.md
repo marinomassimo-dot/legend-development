@@ -11,6 +11,10 @@ plan_defined_parameters: RETRY_POLICY on_exhaust default (A.1); APPLICABLE_GOVER
   composition (A.6) — see plan_defined_parameters.md
 ---
 
+> **Translation note (2026-12-06, operator order).** This file was translated into English in place.
+> The Italian original, including the text "exactly as supplied" that the note below refers to,
+> stays in git history at commit `28613dd37`.
+
 > **Materialization note (Plan).** The text below is the annex exactly as supplied. Nothing was
 > added, summarized or reordered. Where the annex delegates a value to Plan, that value is
 > defined in [`plan_defined_parameters.md`](plan_defined_parameters.md) and never inline here.
@@ -22,74 +26,74 @@ plan_defined_parameters: RETRY_POLICY on_exhaust default (A.1); APPLICABLE_GOVER
 ### A.1 · TASK_ASSIGNMENT **[v3.1.1: +INTERACTION_MODE, +RETRY_POLICY, +MILESTONE_PLAN]**
 
 ```
-TASK_ID / DIRECTIVE_VERSION (incrementa a ogni modifica, incl. OPERATOR_OVERRIDE con origin: OPERATOR)
-GENERATION (incrementa a ogni riassegnazione) / OWNER (ACTOR_ID) / PRIORITY
-OBJECTIVE / SCOPE / ACCEPTANCE_CRITERIA (verificabili) / DEPENDENCIES
+TASK_ID / DIRECTIVE_VERSION (increments on every change, incl. OPERATOR_OVERRIDE with origin: OPERATOR)
+GENERATION (increments on every reassignment) / OWNER (ACTOR_ID) / PRIORITY
+OBJECTIVE / SCOPE / ACCEPTANCE_CRITERIA (verifiable) / DEPENDENCIES
 CONTEXT_POLICY: SOURCE_FIRST | QUESTION_DRIVEN | SYNTHESIS | EXPLICIT_OPERATOR_REQUEST   [2026-09-26]
-REVIEW_REQUIREMENT (floor Ladder, Annex C)
+REVIEW_REQUIREMENT (Ladder floor, Annex C)
 INTERACTION_MODE: AUTONOMOUS_COMPLETE | QUESTIONS_ALLOWED | SINGLE_TURN        [E6]
-RETRY_POLICY: max_attempts / classi di errore ritentabili /
-              on_exhaust: REASSIGN | PARK | ESCALATE (default definito da Plan) [E7]
-MILESTONE_PLAN: le milestone durevoli attese del task — ciascuna con l'evidenza
-                durevole verificabile che deve lasciare (receipt, output, registry,
-                checkpoint). Definisce la granularità di WORK_COMMIT e idempotenza [E2]
-DELIVERABLE (artefatto + worktree/branch) / CURRENT_STATE (durable pointer)
-INTERNAL_EDGES: le relazioni fra i membri del lotto, risolte PRIMA dell'assegnazione   [2026-09-10]
+RETRY_POLICY: max_attempts / retryable error classes /
+              on_exhaust: REASSIGN | PARK | ESCALATE (default defined by Plan) [E7]
+MILESTONE_PLAN: the expected durable milestones of the task — each with the verifiable
+                durable evidence it must leave (receipt, output, registry,
+                checkpoint). Defines the granularity of WORK_COMMIT and idempotence [E2]
+DELIVERABLE (artifact + worktree/branch) / CURRENT_STATE (durable pointer)
+INTERNAL_EDGES: the relations among the members of the lot, resolved BEFORE the assignment   [2026-09-10]
 ```
 
-**`INTERNAL_EDGES`** — un lotto i cui membri si citano, condividono un contenitore, un autore o
-un reagente va letto come un insieme e **dichiarato tale a M0, non scoperto a M5**. Il
-`compression` finding più netto dello sweep 2026-09-09 esiste solo perché due paper sono
-capitati nella stessa wave, e il lettore *"stava per scrivere il primo dossier come se stesse in
-piedi da solo"*. Baseline: **0 contratti su 3** portavano il blocco, mentre almeno **4 edge reali**
-esistevano. Si genera con una sola interrogazione su dati che il dispatch ha già:
+**`INTERNAL_EDGES`** — a lot whose members cite one another, or share a container, an author or
+a reagent, is to be read as one set and **declared as such at M0, not discovered at M5**. The
+sharpest `compression` finding of the 2026-09-09 sweep exists only because two papers
+happened to fall in the same wave, and the reader *"stava per scrivere il primo dossier come se stesse in
+piedi da solo"* [was about to write the first dossier as if it stood on its own]. Baseline: **0 contracts out of 3** carried the block, while at least **4 real edges**
+existed. It is generated with a single query over data the dispatch already has:
 
 ```bash
 python3 framework/scripts/lot_internal_edges.py --from-contract <contratto> --json
 ```
 
-Il blocco nomina anche i membri **non screenabili**: un paper la cui lista di riferimenti non è
-depositata non "non cita nulla", e collassare i due stati è la classe di errore peggiore che
-questo repository abbia misurato. Una edge `SAME_CONTAINER` non è decorazione — l'introduzione di
-un curatore **non cita** il capitolo che introduce, e un rilevatore basato sulle sole citazioni
-riporterebbe 3 edge su 4 sembrando completo.
+The block also names the members that are **not screenable**: a paper whose reference list is not
+deposited does not "cite nothing", and collapsing the two states is the worst error class that
+this repository has measured. A `SAME_CONTAINER` edge is not decoration — the introduction by
+an editor **does not cite** the chapter it introduces, and a detector based on citations alone
+would report 3 edges out of 4 while looking complete.
 
-**`CONTEXT_POLICY`** — obbligatorio quando il task manda un lettore a un full text: dice che cosa
-il lettore tiene della conoscenza pregressa di LEGEND mentre legge. Valori e semantica sono quelli
-di [`fulltext_read_receipt.md` § *Before reading: context policy*](../framework/protocols/fulltext_read_receipt.md#before-reading-context-policy),
-qui solo richiamati. Un contratto che enuncia la risposta corrente di LEGEND è `QUESTION_DRIVEN`,
-mai `SOURCE_FIRST`. Lo slot esiste perché l'audit M1 (2026-09-26,
-[`m1_adoption_audit_20260926.md`](design_records/m1_adoption_audit_20260926.md)) ha trovato la
-dichiarazione in **0/42** sessioni: la regola diceva *"nello `SCOPE` del contratto"*, ma il
-contratto non aveva un posto dove scriverla.
+**`CONTEXT_POLICY`** — mandatory when the task sends a reader to a full text: it states what
+the reader keeps of LEGEND's prior knowledge while reading. Values and semantics are those
+of [`fulltext_read_receipt.md` § *Before reading: context policy*](../framework/protocols/fulltext_read_receipt.md#before-reading-context-policy),
+only recalled here. A contract that states LEGEND's current answer is `QUESTION_DRIVEN`,
+never `SOURCE_FIRST`. The slot exists because the M1 audit (2026-09-26,
+[`m1_adoption_audit_20260926.md`](design_records/m1_adoption_audit_20260926.md)) found the
+declaration in **0/42** sessions: the rule said *"nello `SCOPE` del contratto"* [in the `SCOPE` of the contract], but the
+contract had no place to write it.
 
-### A.1b · WAVE_n_RESULT — e le due chiavi che §21c produce **[aggiunto 2026-09-10]**
+### A.1b · WAVE_n_RESULT — and the two keys that §21c produces **[added 2026-09-10]**
 
-Un task che si svolge in più wave scrive lo stato di ciascuna nel proprio contratto. Ogni
-`WAVE_n_RESULT` porta, obbligatoriamente, anche quando sono vuote:
+A task that unfolds over several waves writes the state of each one in its own contract. Every
+`WAVE_n_RESULT` mandatorily carries, even when they are empty:
 
 ```
 WAVE_n_RESULT:
-  ...                        (esito, sorgenti chiuse, artefatti, commit)
+  ...                        (outcome, sources closed, artifacts, commits)
   DEFAULTS_TAKEN: [ { condition, default_taken, why_safe, what_would_have_differed }, ... ]
   STOP_LOG:       [ { reason_class: 1|2|3, asked, waited, outcome, question? }, ... ]
 ```
 
-**Questa riga non modifica §21c**, che è riservata all'operatore e resta intatta: la STOP POLICY
-già obbliga a registrare entrambe. Cambia solo *dove* atterrano. Il 2026-09-09 il meccanismo dei
-safe default ha retto dieci ore non presidiate su undici wave, e il giorno dopo un grep
-sull'intero repository trovava `DEFAULTS_TAKEN` in **due** file: il brief che lo impone e un
-commit candidate. Tutto il resto viveva nei messaggi finali al coordinatore, cioè in trascritti.
-Il contratto di task è invece la superficie che l'attore già scrive a ogni wave e che sopravvive
-alla morte della sessione — tre wave su undici sono state terminate da rate limit e i loro
-contratti sono rimasti leggibili.
+**This line does not modify §21c**, which is reserved to the operator and stays intact: the STOP POLICY
+already requires both to be recorded. Only *where* they land changes. On 2026-09-09 the safe
+default mechanism held for ten unattended hours across eleven waves, and the next day a grep
+over the whole repository found `DEFAULTS_TAKEN` in **two** files: the brief that imposes it and a
+commit candidate. All the rest lived in the final messages to the coordinator, that is, in transcripts.
+The task contract is instead the surface that the actor already writes at every wave and that survives
+the death of the session — three waves out of eleven were terminated by rate limits and their
+contracts remained readable.
 
-Effetto secondario voluto: il numero di default presi per wave diventa misurabile, e **un attore
-che dichiara zero default dopo dieci ore non presidiate diventa visibile come l'anomalia che
-probabilmente è.**
+Intended side effect: the number of defaults taken per wave becomes measurable, and **an actor
+that declares zero defaults after ten unattended hours becomes visible as the anomaly it
+probably is.**
 
-Misura: `python3 framework/scripts/attribution_census.py --queue`. Baseline al 2026-09-10:
-**0 wave su 11** portano le due chiavi.
+Measure: `python3 framework/scripts/attribution_census.py --queue`. Baseline as of 2026-09-10:
+**0 waves out of 11** carry the two keys.
 
 ### A.1c · AUTHORISED_QUEUE — the mandate as a schema, not prose **[added 2026-09-30]**
 
@@ -125,70 +129,70 @@ their tests live in `framework/scripts/mandate_continuity.py` and its suite.
 
 ### A.2 · TASK_ACK
 
-`TASK_ID / DIRECTIVE_VERSION / GENERATION / ACCEPTED | REJECTED(motivo → CHALLENGE, Annex F)`. Nessun lavoro senza ACK; ACK assente entro timeout → reinvio (Annex B).
+`TASK_ID / DIRECTIVE_VERSION / GENERATION / ACCEPTED | REJECTED(reason → CHALLENGE, Annex F)`. No work without an ACK; ACK missing within the timeout → resend (Annex B).
 
 ### A.3 · TASK_CLAIM
 
-Assigned ≠ claimed. Dopo l'ACK, claim durevole prima di iniziare: `TASK_ID / GENERATION / ACTOR_ID / timestamp / durable pointer`. **Al più UN claim valido per TASK_ID + GENERATION.**
+Assigned ≠ claimed. After the ACK, a durable claim before starting: `TASK_ID / GENERATION / ACTOR_ID / timestamp / durable pointer`. **At most ONE valid claim per TASK_ID + GENERATION.**
 
 ```
-GUARANTEE:  unicità per costruzione organizzativa — single-assigner (Orchestrator) + claim record durevole
-FAILURE:    doppio claim su riassegnazione concorrente o rehydration stale (nessun lock di filesystem)
-DETECTION:  secondo claim su stessa TASK_ID+GENERATION → CLAIM_CONFLICT alla scrittura o alla riconciliazione di Plan
-RECOVERY:   Orchestrator aggiudica; l'altro attore riceve TASK_CANCEL o nuova generation; duplicati censiti, mai persi in silenzio
+GUARANTEE:  uniqueness by organisational construction — single-assigner (Orchestrator) + durable claim record
+FAILURE:    double claim on concurrent reassignment or stale rehydration (no filesystem lock)
+DETECTION:  second claim on the same TASK_ID+GENERATION → CLAIM_CONFLICT at write time or at Plan's reconciliation
+RECOVERY:   Orchestrator adjudicates; the other actor receives TASK_CANCEL or a new generation; duplicates are inventoried, never silently lost
 ```
 
 ### A.4 · TASK_GENERATION — anti-zombie
 
-> Ownership versionata. Un attore reidratato MUST verificare generation, directive version **e compatibilità del checkpoint (A.6)** prima di riprendere. Stale → NON continuare, chiedere stato.
+> Versioned ownership. A rehydrated actor MUST verify generation, directive version **and checkpoint compatibility (A.6)** before resuming. Stale → do NOT continue, ask for the state.
 
-### A.5 · Stati del task **[v3.1.1: +AWAITING_APPROVAL]**
+### A.5 · Task states **[v3.1.1: +AWAITING_APPROVAL]**
 
 ```
 ASSIGNED → ACKED → CLAIMED → IN_PROGRESS → (BLOCKED | AWAITING_APPROVAL) → IN_PROGRESS
         → COMPLETE | CANCELLED | REASSIGNED(gen+1) | PARKED
 ```
 
-`AWAITING_APPROVAL` (E3, ≈ A2A input-required): il task si parcheggia al punto esatto con checkpoint (A.6) e riprende senza rifare lavoro (A.7). Ogni transizione è stato durevole + evento (Annex J).
+`AWAITING_APPROVAL` (E3, ≈ A2A input-required): the task parks at the exact point with a checkpoint (A.6) and resumes without redoing work (A.7). Every transition is durable state + event (Annex J).
 
-### A.6 · CHECKPOINT — oggetto formale **[v3.1.1, E1 con correzione fingerprint]**
+### A.6 · CHECKPOINT — formal object **[v3.1.1, E1 with fingerprint correction]**
 
 ```
 CHECKPOINT_ID / ACTOR_ID / TASK_ID + DIRECTIVE_VERSION + GENERATION
-APPLICABLE_GOVERNANCE_FINGERPRINT: hash degli artefatti di governance PERTINENTI
-    all'attore/classe di task — ROLE_CONTRACT_HASH + annessi/sezioni applicabili,
-    secondo la COMPOSIZIONE DEFINITA DA PLAN per ruolo/classe di task
-GOVERNANCE_VERSION: (solo audit — NON decide la compatibilità)
-MILESTONES_REACHED: riferimenti al MILESTONE_PLAN con evidenza durevole per ciascuna
+APPLICABLE_GOVERNANCE_FINGERPRINT: hash of the governance artifacts PERTINENT
+    to the actor/task class — ROLE_CONTRACT_HASH + applicable annexes/sections,
+    according to the COMPOSITION DEFINED BY PLAN per role/task class
+GOVERNANCE_VERSION: (audit only — does NOT decide compatibility)
+MILESTONES_REACHED: references to the MILESTONE_PLAN with durable evidence for each
 DURABLE_POINTERS / TIMESTAMP
 ```
 
-Trigger di scrittura: a ogni milestone durevole raggiunta; prima di rotazione (§36.4 corpo); al passaggio in AWAITING_APPROVAL o PARKED.
+Write triggers: at every durable milestone reached; before rotation (§36.4 of the body); on entering AWAITING_APPROVAL or PARKED.
 
-**Regola del rifiuto (pattern MAF):** la rehydration che trova directive_version, generation o **fingerprint** incompatibili NON riprende — segnala e chiede stato a Orchestrator. Una modifica di governance NON pertinente (fingerprint invariato) non invalida il checkpoint anche se GOVERNANCE_VERSION è cambiata: la versione globale è audit, il fingerprint è compatibilità.
-
-```
-GUARANTEE:  nessuna ripresa silenziosa sotto contratto o regole pertinenti superate;
-            nessuna invalidazione inutile per modifiche non pertinenti
-FAILURE:    (a) checkpoint non scritto prima del crash → si riparte dall'ultimo valido (perdita accettata);
-            (b) composizione del fingerprint mal calibrata: troppo larga → invalidazioni inutili,
-                troppo stretta → ripresa sotto regole cambiate
-DETECTION:  (a) checkpoint assente/vecchio alla rehydration; (b) Mirror monitora il tasso di
-            invalidazioni e i casi di ripresa poi contestati
-RECOVERY:   (a) richiesta stato a Orchestrator → conferma o nuovo contratto;
-            (b) Plan ricalibra la composizione del fingerprint (modifica governata)
-```
-
-### A.7 · RESUME IDEMPOTENTE **[v3.1.1, E2 con correzione milestone]**
-
-> *Completed work is not repeated.* Prima di rieseguire un passo dopo resume/retry, l'attore verifica nello stato durevole se l'evidenza della milestone esiste già; se esiste, salta e registra `RESUMED_FROM_MILESTONE`.
-
-**Il confine di idempotenza è la MILESTONE DUREVOLE SIGNIFICATIVA** (definita nel MILESTONE_PLAN), NON ogni operazione mutante. Un passo significativo deve lasciare stato durevole verificabile; il WORK_COMMIT raggruppa milestone coerenti alla granularità del piano — vietato il commit noise quanto il lavoro volatile. Il pattern receipt-ledger ("il ledger decide se un paper è letto") è il caso fondativo.
+**Rejection rule (MAF pattern):** a rehydration that finds incompatible directive_version, generation or **fingerprint** does NOT resume — it reports and asks Orchestrator for the state. A governance change that is NOT pertinent (fingerprint unchanged) does not invalidate the checkpoint even if GOVERNANCE_VERSION has changed: the global version is audit, the fingerprint is compatibility.
 
 ```
-GUARANTEE:  niente doppio lavoro sulle milestone già durevoli
-FAILURE:    lavoro completato ma non ancora durevole al crash → verrà rifatto (caso base accettato);
-            milestone troppo grosse → più lavoro rifatto; troppo fini → commit noise
-DETECTION:  esistenza dell'evidenza nello stato durevole; Mirror osserva il rapporto rifatto/totale
-RECOVERY:   skip + RESUMED_FROM_MILESTONE; Plan/Orchestrator ricalibrano il MILESTONE_PLAN nei contratti successivi
+GUARANTEE:  no silent resumption under a superseded contract or superseded pertinent rules;
+            no needless invalidation for non-pertinent changes
+FAILURE:    (a) checkpoint not written before the crash → restart from the last valid one (accepted loss);
+            (b) fingerprint composition badly calibrated: too broad → needless invalidations,
+                too narrow → resumption under changed rules
+DETECTION:  (a) checkpoint absent/old at rehydration; (b) Mirror monitors the rate of
+            invalidations and the cases of resumption later contested
+RECOVERY:   (a) request the state from Orchestrator → confirmation or new contract;
+            (b) Plan recalibrates the fingerprint composition (governed change)
+```
+
+### A.7 · IDEMPOTENT RESUME **[v3.1.1, E2 with milestone correction]**
+
+> *Completed work is not repeated.* Before re-executing a step after resume/retry, the actor checks in durable state whether the milestone evidence already exists; if it exists, it skips and records `RESUMED_FROM_MILESTONE`.
+
+**The idempotence boundary is the SIGNIFICANT DURABLE MILESTONE** (defined in the MILESTONE_PLAN), NOT every mutating operation. A significant step must leave verifiable durable state; the WORK_COMMIT groups coherent milestones at the granularity of the plan — commit noise is forbidden as much as volatile work. The receipt-ledger pattern ("the ledger decides whether a paper has been read") is the founding case.
+
+```
+GUARANTEE:  no double work on milestones that are already durable
+FAILURE:    work completed but not yet durable at the crash → it will be redone (accepted base case);
+            milestones too large → more work redone; too fine → commit noise
+DETECTION:  existence of the evidence in durable state; Mirror observes the redone/total ratio
+RECOVERY:   skip + RESUMED_FROM_MILESTONE; Plan/Orchestrator recalibrate the MILESTONE_PLAN in subsequent contracts
 ```

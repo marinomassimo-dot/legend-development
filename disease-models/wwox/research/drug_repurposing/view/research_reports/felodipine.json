@@ -22,7 +22,7 @@
     "Compare with an independent intervention matched on early L-type current. Measure decay of old Tau across cells and medium, phosphosite occupancy, lysosomal dependence and axonal transport."
   ],
   "limits": [
-    "The retained mouse phenotype cohort averaged 46.84 nM total plasma. Pediatric free brain exposure remains unknown. Keep felodipine as a conditional laboratory comparator."
+    "The retained mouse phenotype cohort had measured total plasma parent. Pediatric free brain exposure remains unknown. Keep felodipine as a conditional laboratory comparator."
   ],
   "sources": [
     {"label": "Siddiqi et al. Figs. 4 and 5 and source data.", "url": "https://doi.org/10.1038/s41467-019-09494-2"},

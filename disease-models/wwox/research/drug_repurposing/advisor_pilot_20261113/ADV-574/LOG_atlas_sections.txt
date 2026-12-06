@@ -1,0 +1,7 @@
+mappa	files_with_hits=239	occurrences=2660	distinct_windows=642
+fonti	files_with_hits=428	occurrences=1378	distinct_windows=798
+(top-level files)	files_with_hits=3	occurrences=992	distinct_windows=834
+nav	files_with_hits=14	occurrences=784	distinct_windows=656
+composti	files_with_hits=2	occurrences=2	distinct_windows=2
+sintesi	files_with_hits=1	occurrences=1	distinct_windows=1
+ALL	occurrences=5817	distinct_windows=1680

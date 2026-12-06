@@ -39,6 +39,15 @@ outside the allowlist) and says so; see it in the full local build.
 
 Regenerate with the commands in `../README.md`, then capture again.
 
+## Historical A4 print previews
+
+The five A4 PDFs are English renderings of their original data snapshots.
+The export card uses 935764cb6, the one-page brief uses a77567585, and the
+selection, hypotheses and predictive-test sections use ef7e38c50. The
+English export, brief and selection have 4, 1 and 4 pages respectively.
+The English hypotheses and predictive-test sections have 9 and 8 pages
+respectively. The measurements below describe the initial captures.
+
 ## IT6 P13 additions (one-page synthesis, evidence graph, work order)
 
 Measured with `python3 -B framework/scripts/repurposing_view.py viewports --shots DIR` on the shareable build; scenarios `brief`, `evidence_graph` and `work_order` were added to the five earlier ones and run at every viewport.

@@ -14,6 +14,7 @@ import subprocess
 import sys
 import unittest
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from unittest.mock import patch
 from pathlib import Path
 
@@ -168,6 +169,70 @@ def documented_cli_invocations() -> list[tuple[Path, int, Path, str]]:
     return invocations
 
 
+# 2026-12-06 (HE): this suite is selected on 86% of landings and four fifths of its time was 239 `--help` processes started one after another (21.8 s, none over 0.5 s). Each answers
+# without the others, so they are asked several at a time; the judgement below still walks the documents in order, so the problems and their order are what they were.
+HELP_JOBS = min(4, os.cpu_count() or 1)
+
+
+def stale_cli_contracts(jobs: int = HELP_JOBS) -> list[str]:
+    environment = os.environ.copy()
+    environment["PYTHONDONTWRITEBYTECODE"] = "1"
+
+    # Sub-command aware. Top-level `--help` never lists a sub-command's own flags, so
+    # a checker that only asks for it silently stops protecting every tool built with
+    # `add_subparsers` — `fulltext_receipts.py record --receipt` and
+    # `growth_anchors.py record --batch` among them. Found on 2026-08-07 when the
+    # second of those was documented and reported as three missing flags that all
+    # exist. The key is (target, sub-command) so each sub-command is asked once.
+    def key_of(target: Path, arguments: str) -> tuple[Path, str | None]:
+        words = arguments.split()
+        return target, words[0] if words and not words[0].startswith("-") else None
+
+    def ask(key: tuple[Path, str | None]) -> subprocess.CompletedProcess:
+        target, subcommand = key
+        command = [sys.executable, str(target)]
+        if subcommand:
+            command.append(subcommand)
+        command.append("--help")
+        return subprocess.run(
+            command,
+            cwd=ROOT,
+            env=environment,
+            check=False,
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+
+    invocations = documented_cli_invocations()
+    wanted = list(dict.fromkeys(key_of(target, arguments) for _, _, target, arguments in invocations))
+    with ThreadPoolExecutor(max_workers=jobs) as pool:
+        answers = dict(zip(wanted, pool.map(ask, wanted)))
+    help_by_target = {}
+    problems = []
+    for document, line_number, target, arguments in invocations:
+        key = key_of(target, arguments)
+        if key not in help_by_target:
+            completed = answers[key]
+            help_by_target[key] = completed.stdout + completed.stderr
+            if completed.returncode:
+                subcommand = key[1]
+                problems.append(
+                    f"{target.relative_to(ROOT)}"
+                    f"{' ' + subcommand if subcommand else ''}: --help exited "
+                    f"{completed.returncode}"
+                )
+        for flag in re.findall(
+            r"(?<![\w-])--[A-Za-z][A-Za-z0-9-]*", arguments
+        ):
+            if flag not in help_by_target[key]:
+                problems.append(
+                    f"{document.relative_to(ROOT)}:{line_number}: "
+                    f"{target.relative_to(ROOT)} does not expose {flag}"
+                )
+    return problems
+
+
 class DocumentedCommandIntegrityTests(unittest.TestCase):
     def test_markdown_scan_prunes_peer_worktrees_but_keeps_local_documents(self) -> None:
         # The population is index-derived, so the fixture must be a real repository: a bare
@@ -226,53 +291,27 @@ class DocumentedCommandIntegrityTests(unittest.TestCase):
         )
 
     def test_documented_cli_flags_exist(self) -> None:
-        environment = os.environ.copy()
-        environment["PYTHONDONTWRITEBYTECODE"] = "1"
-        help_by_target = {}
-        problems = []
-        for document, line_number, target, arguments in documented_cli_invocations():
-            # Sub-command aware. Top-level `--help` never lists a sub-command's own flags, so
-            # a checker that only asks for it silently stops protecting every tool built with
-            # `add_subparsers` — `fulltext_receipts.py record --receipt` and
-            # `growth_anchors.py record --batch` among them. Found on 2026-08-07 when the
-            # second of those was documented and reported as three missing flags that all
-            # exist. The key is (target, sub-command) so each sub-command is asked once.
-            words = arguments.split()
-            subcommand = words[0] if words and not words[0].startswith("-") else None
-            key = (target, subcommand)
-            if key not in help_by_target:
-                command = [sys.executable, str(target)]
-                if subcommand:
-                    command.append(subcommand)
-                command.append("--help")
-                completed = subprocess.run(
-                    command,
-                    cwd=ROOT,
-                    env=environment,
-                    check=False,
-                    capture_output=True,
-                    text=True,
-                    timeout=15,
-                )
-                help_by_target[key] = completed.stdout + completed.stderr
-                if completed.returncode:
-                    problems.append(
-                        f"{target.relative_to(ROOT)}"
-                        f"{' ' + subcommand if subcommand else ''}: --help exited "
-                        f"{completed.returncode}"
-                    )
-            for flag in re.findall(
-                r"(?<![\w-])--[A-Za-z][A-Za-z0-9-]*", arguments
-            ):
-                if flag not in help_by_target[key]:
-                    problems.append(
-                        f"{document.relative_to(ROOT)}:{line_number}: "
-                        f"{target.relative_to(ROOT)} does not expose {flag}"
-                    )
+        problems = stale_cli_contracts()
         self.assertFalse(
             problems,
             "Documented CLI contracts are stale:\n" + "\n".join(problems),
         )
+
+    def test_a_stale_flag_and_a_broken_help_are_reported_the_same_one_at_a_time_and_several_at_a_time(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary).resolve()
+            git = ["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid"]
+            subprocess.run(git + ["init", "-q", str(root)], check=True)
+            (root / "scripts").mkdir()
+            (root / "scripts" / "good.py").write_text("print('usage: good.py [--kept]')\n")
+            (root / "scripts" / "broken.py").write_text("raise SystemExit(7)\n")
+            (root / "NOTES.md").write_text("python3 scripts/good.py --kept\npython3 scripts/broken.py\npython3 scripts/good.py --gone\n")
+            subprocess.run(git + ["-C", str(root), "add", "."], check=True)
+            subprocess.run(git + ["-C", str(root), "commit", "-q", "-m", "fixture"], check=True)
+            with patch.dict(markdown_files.__globals__, ROOT=root):
+                one, several = stale_cli_contracts(jobs=1), stale_cli_contracts()
+        self.assertEqual(["scripts/broken.py: --help exited 7", "NOTES.md:3: scripts/good.py does not expose --gone"], one)
+        self.assertEqual(one, several)
 
 
 if __name__ == "__main__":

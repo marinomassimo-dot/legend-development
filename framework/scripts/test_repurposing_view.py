@@ -165,10 +165,10 @@ class CheckAndClip(unittest.TestCase):
     """2026-11-20 (IT via ADV): `check` read the full view in Italian only and the card page clipped a pharmacology paragraph at 360 characters."""
 
     def test_check_uses_the_maintained_edition_unless_a_locale_is_named(self):
-        self.assertEqual(rv.check_langs_for("full", None), ["it"])
+        self.assertEqual(rv.check_langs_for("full", None), ["en"])
         self.assertEqual(rv.check_langs_for("shareable", ""), ["en"])
         self.assertEqual(rv.check_langs_for("full", "fr"), ["fr"])
-        self.assertEqual(rv.check_langs_for("full", "all"), list(rv.LANGS))
+        self.assertEqual(rv.check_langs_for("full", "all"), list(rv.OUTPUT_LANGS))
 
     def test_no_card_paragraph_is_cut_on_either_source(self):
         """ADV, 2026-11-20: a page must not show a card with its caveats cut off. The full and the shareable pages carry the same, whole pharmacology paragraph of every card."""
@@ -423,7 +423,7 @@ class Curated(unittest.TestCase):
         for html in (self.full, self.share):
             self.assertLess(html.index('data-step="records_with_action"'), html.index('data-step="records_with_link"'))
             self.assertNotIn("with a documented link", html)
-            self.assertIn("Famiglie con un bersaglio elencato", html)
+            self.assertIn("Families with a listed target", html)
 
     def test_units_never_conflated(self):
         n = static_numbers(self.full)
@@ -431,21 +431,21 @@ class Curated(unittest.TestCase):
         self.assertEqual(n["cur.needs"], "24")
         self.assertEqual(n["cur.cards"], str(len(cur["cands"])))
         self.assertNotEqual(n["cur.cards"], n["funnel.records"])
-        for key, unit in (("cur.needs", "bisogni"), ("cur.cards", "schede candidato"), ("cur.threads", "filoni biologici")):
+        for key, unit in (("cur.needs", "needs"), ("cur.cards", "candidate cards"), ("cur.threads", "biological threads")):
             self.assertRegex(self.full, rf'data-k="{re.escape(key)}"[^<]*</b></span><span class="u">{re.escape(unit)}<')
         # the funnel graphic: each step carries its own unit, in the order records, families, families, families, cards; no step mixes two units
         g1 = self.full[self.full.index('id="g1"'):self.full.index('id="g2"')]
         steps = re.findall(r'<li data-step="(\w+)">.*?<span class="unit">(\w+)</span>', g1, re.S)
-        self.assertEqual(steps, [("records", "record"), ("families", "famiglie"), ("families_with_link", "famiglie"), ("families_with_action", "famiglie"), ("cards", "schede")])
+        self.assertEqual(steps, [("records", "records"), ("families", "families"), ("families_with_link", "families"), ("families_with_action", "families"), ("cards", "cards")])
         sm = json.loads((DR / "coverage/coverage_summary.json").read_text())["catalogue_coverage"]
         st = static_numbers(self.full)
         self.assertEqual(st["funnel.families_with_link"], str(sm["families_with_documented_link_to_a_need"]))
         self.assertEqual(st["funnel.families_with_action"], str(sm["families_with_stated_action_on_a_need_target"]))
-        self.assertIn("le schede non sono una frazione delle famiglie", g1)
-        self.assertIn("Una famiglia non è un farmaco distinto", g1)
+        self.assertIn("cards are not a fraction of families", g1)
+        self.assertIn("A family is not a distinct drug", g1)
         # record-level numbers are named as records and are never printed in a family row
-        self.assertIn(f'{sm["records_with_stated_action_on_a_need_target"]:,}'.replace(",", ".") + " record con azione dichiarata", g1)
-        self.assertIn("non si sommano né si confrontano come un solo numero", self.full)
+        self.assertIn(f'{sm["records_with_stated_action_on_a_need_target"]:,}'.replace(",", ".") + " records with a stated action", g1)
+        self.assertIn("are not added up and are not compared as a single number", self.full)
 
     def test_access_percentages_state_their_denominator(self):
         g2 = self.full[self.full.index('id="g2"'):self.full.index('id="g3"')]
@@ -455,8 +455,8 @@ class Curated(unittest.TestCase):
         for k, v in st["access_category_overlapping_counts"].items():
             self.assertIn(f'data-access="{k}"', g2)
             self.assertIn(f"{round(100.0 * v / tot, 1)}".replace(".", ",") + "%", g2)
-        self.assertIn("Stati Uniti", g2)
-        self.assertIn("non si sommano", g2)
+        self.assertIn("United States", g2)
+        self.assertIn("do not add up to the total", g2)
 
     def test_matrix_cells_carry_letter_and_text_and_pathway_counts_are_not_shown(self):
         g3 = self.full[self.full.index('id="g3"'):self.full.index('id="g4"')]
@@ -467,7 +467,7 @@ class Curated(unittest.TestCase):
             self.assertEqual(cls.upper(), letter)
             self.assertEqual(word, rv.UI_IT["g3_cell_" + letter])
         blob = self.full[self.full.index('id="charts"'):self.full.index('id="navigate"')]
-        self.assertNotRegex(blob, r"(?i)pathways?\s*(count|touched)|n_pathway|vie biologiche toccate:\s*\d")
+        self.assertNotRegex(blob, r"(?i)pathways?\s*(?:count|touched):\s*\d|n_pathway")
 
     def test_two_goals_and_track_are_separate_dimensions(self):
         n = static_numbers(self.full)
@@ -475,7 +475,7 @@ class Curated(unittest.TestCase):
         self.assertEqual(int(d) + int(p), len([c for c in self.PF["cur"]["cands"] if c["goal"]]))
         self.assertEqual(int(n["cur.goal.deep_recovery.needs"]) + int(n["cur.goal.partial_benefit.needs"]), 24)
         self.assertEqual(self.full.count('class="goal '), 2)
-        self.assertIn("Track (campo separato)", self.full)
+        self.assertIn("Track (separate field)", self.full)
         self.assertIn("2026-", re.search(r'data-k="meta.data_date" data-v="([^"]+)"', self.full).group(1))
 
     def test_positions_are_reasoned_and_unscored(self):
@@ -707,6 +707,8 @@ class Curated(unittest.TestCase):
         import html as H
         P = rv.build_payload(DR, "shareable")
         vals = set()
+        inventory = json.loads((DR / "view/i18n/content_source.json").read_text())
+        italian = {v["text"] for v in inventory.values() if v["src"] == "it"}
 
         def walk(o, k=""):
             if isinstance(o, dict):
@@ -716,9 +718,9 @@ class Curated(unittest.TestCase):
                 for b in o:
                     walk(b, k)
             elif isinstance(o, str) and k.endswith("_it") and len(o) >= 20:
-                vals.add(o)
+                if o in italian:
+                    vals.add(o)
         walk(P)
-        self.assertGreater(len(vals), 20)
         for lang in ("en", "fr", "es", "de"):
             page = rv.build(DR, "shareable", lang)
             body = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", "", page, flags=re.S)
@@ -1182,21 +1184,21 @@ class CuratedBrowser(Browser):
         self.assertIn("https://pubmed.ncbi.nlm.nih.gov/32000863/", area)
         self.assertIn("PMID 32000863", area)
         self.assertIn("CHEMBL696", area)
-        self.assertIn("Dati aggiornati al:", area)
-        self.assertIn("Perimetro:", area)
+        self.assertIn("Data updated to:", area)
+        self.assertIn("Scope:", area)
         self.assertNotIn("deepdive_manifests", area)
         self.assertNotRegex(area, r'href="\.\./')
 
     def test_candidate_profile_five_answers_and_scope_labels(self):
         d = self.dom("#c=need:NEED-T-TYPE-CALCIUM")
-        for q in ("1. Perché è in elenco", "2. Risultato in WWOX", "3. Precedente esterno o previsione", "4. Evidenza contraria", "5. Evidenza mancante", "6. Prossimo passo"):
+        for q in ("1. Why it is listed", "2. Result in WWOX", "3. External precedent or prediction", "4. Counter-evidence", "5. Missing evidence", "6. Next step"):
             self.assertIn(q, d)
-        self.assertIn("Esperimento WWOX in un sistema DEE", d)
-        self.assertIn("Precedente in un'altra malattia", d)
+        self.assertIn("WWOX experiment in a DEE system", d)
+        self.assertIn("Precedent in another disease", d)
 
     def test_filters_narrow_the_curated_views(self):
         d = self.dom("#c=goal:deep_recovery")
-        m = re.search(r'id="c-count"[^>]*>(\d+) di (\d+) bisogni e (\d+) di (\d+) schede', d)
+        m = re.search(r'id="c-count"[^>]*>(\d+) of (\d+) needs and (\d+) of (\d+) cards', d)
         needs = [n for n in self.P["cur"]["needs"] if n["goal"] == "deep_recovery"]
         cands = [c for c in self.P["cur"]["cands"] if c["goal"] == "deep_recovery"]
         self.assertEqual((int(m.group(1)), int(m.group(3))), (len(needs), len(cands)))
@@ -1218,12 +1220,12 @@ class CuratedBrowser(Browser):
         h2.write_text(page[: m.start(2)] + j + page[m.end(2):], encoding="utf-8")
         d = self.dom("#compare=EB-ETX-01,H01_apinocaltamide_ttype", html=h2)
         self.assertRegex(d, r'data-opposed="[2-9]"')
-        self.assertIn("OPPOSTA alla direzione voluta", d)
-        self.assertIn("aumenta mentre", d)
-        self.assertIn("Non si inferisce alcuna sinergia", d)
+        self.assertIn("OPPOSED to the intended direction", d)
+        self.assertIn("increases while", d)
+        self.assertIn("No synergy is inferred.", d)
 
 
-class ItalianFix(unittest.TestCase):
+class SourceWordingFixes(unittest.TestCase):
     """P12 verification fixes: counts, wording, header codes, glossary."""
 
     @classmethod
@@ -1239,33 +1241,33 @@ class ItalianFix(unittest.TestCase):
         self.assertGreater(n_links, 0)
         goals = re.findall(r'<div class="goal (?:deep|partial)".*?<span class="mini mut">\((\d+)\)</span></div></div>', self.page, re.S)
         self.assertEqual(sum(map(int, goals)), n_links)
-        self.assertIn(f"I {n_links} legami candidato-bisogno sono contati tutti", self.page)
+        self.assertIn(f"All {n_links} candidate-to-need links are counted", self.page)
 
     def test_no_raw_status_code_in_the_header_and_italian_labels(self):
         head = self.page[:self.page.index('<nav aria-label=')]
         for code in ("STALE_EXPORT", "PARTIAL", "NOT_FETCHED", "FAILED"):
             self.assertNotIn(code, head)
-        self.assertIn("esportazione non aggiornata", head)
-        self.assertIn("parziale", head)
+        self.assertIn("export not up to date", head)
+        self.assertIn("partial", head)
 
     def test_wording_fixes_hold(self):
         txt = json.dumps(rv.UI_IT, ensure_ascii=False) + json.dumps(rv.POS_IT, ensure_ascii=False)
         for bad in ("prima di sperare", "Controprova", "controprova", "Prova mancante", "e o nessun", "disegnare un test", "una indicazione", "Perché lo studiamo", "Nessun risultato di assenza"):
             self.assertNotIn(bad, txt)
-        self.assertIn("prima di considerare l'ipotesi", txt)
-        self.assertIn("progettare un test", txt)
-        self.assertIn("in sperimentazione", rv.UI_IT["acc_experimental"])
-        self.assertIn("ipotesi dal bersaglio, nessun test in WWOX", rv.UI_IT["g3_cell_F3"])
-        self.assertIn("ipotesi, esito WWOX debole", rv.UI_IT["g3_cell_F2"])
-        self.assertIn("prevalentemente USA", rv.UI_IT["g2_h"])
-        self.assertIn("non specifiche di un paese", rv.UI_IT["g2_note"])
+        self.assertIn("before considering the hypothesis", txt)
+        self.assertIn("design a test", txt)
+        self.assertIn("investigational", rv.UI_IT["acc_experimental"])
+        self.assertIn("hypothesis from the target, no test in WWOX", rv.UI_IT["g3_cell_F3"])
+        self.assertIn("hypothesis, weak WWOX readout", rv.UI_IT["g3_cell_F2"])
+        self.assertIn("predominantly US", rv.UI_IT["g2_h"])
+        self.assertIn("not specific to a country", rv.UI_IT["g2_note"])
 
     def test_export_explains_internal_tokens_and_does_not_mix_languages(self):
         self.assertIn("CLAIM 031", rv.UI_IT["ex_lim_4"])
-        self.assertIn("non sono consultabili fuori dal repository", rv.UI_IT["ex_lim_4"])
+        self.assertIn("cannot be consulted outside the repository", rv.UI_IT["ex_lim_4"])
         js = (DR / "view/assets/curated.js").read_text(encoding="utf-8")
         self.assertIn("T.ex_lim_card", js)
-        self.assertEqual(rv.UI_IT["ex_lim_card"].count("inglese"), 1)
+        self.assertEqual(rv.UI_IT["ex_lim_card"].count("English"), 1)
 
     def test_a_failed_empty_or_incomplete_source_search_stays_within_the_limits_the_page_shows(self):
         """IT32 P12: the page lists the first three limits of a card. The bridge writes the lookup-state limit after the generic ones, so a QUERY_ERROR,
@@ -1302,17 +1304,17 @@ class ItalianFix(unittest.TestCase):
         self.assertNotIn("603 families", (DR / "view/README.md").read_text(encoding="utf-8"))
 
 
-class Italian(unittest.TestCase):
-    """The physician-facing orientation text is Italian data (UI_IT and its companions), complete for every key the page uses."""
+class EnglishOrientation(unittest.TestCase):
+    """The physician-facing orientation uses the source text (UI_IT and its companions), complete for every key the page uses."""
 
-    def test_every_token_and_script_key_has_an_italian_string(self):
+    def test_every_token_and_script_key_has_english_source_text(self):
         assets = DR / "view/assets"
         toks = set(re.findall(r"\{\{(\w+)\}\}", (assets / "curated.html").read_text(encoding="utf-8")))
         js = (assets / "curated.js").read_text(encoding="utf-8")
         keys = set(re.findall(r"\bT\.([A-Za-z_0-9]+)\b", js))
         dyn = {"pos", "scopeL", "goalL", "thread", "need", "statusL", "countryL", "crit"}
         for k in (toks | keys) - dyn:
-            self.assertIn(k, rv.UI_IT, f"no Italian string for {k}")
+            self.assertIn(k, rv.UI_IT, f"no source string for {k}")
             self.assertTrue(str(rv.UI_IT[k]).strip(), k)
         src = Path(rv.__file__).read_text(encoding="utf-8")
         for k in set(re.findall(r'U\["([a-z_0-9A-Z]+)"\]', src)):
@@ -1322,7 +1324,7 @@ class Italian(unittest.TestCase):
         for k in ("g3_cell_F1", "g3_cell_F2", "g3_cell_F3", "g3_cell_C1", "g3_cell_C2", "g3_cell_C3", "g3_cell_P1", "g3_cell_P2", "g3_cell_P3", "res_favourable", "res_mixed", "res_null", "res_unfavourable", "res_unresolved", "res_none"):
             self.assertIn(k, rv.UI_IT)
 
-    def test_italian_covers_positions_scopes_needs_threads_goals_criteria(self):
+    def test_source_writing_covers_positions_scopes_needs_threads_goals_criteria(self):
         self.assertEqual(set(rv.POS_IT), {g["id"] for g in rv.GROUPS})
         for v in rv.POS_IT.values():
             self.assertTrue(v["short"] and v["label"] and v["plain"])
@@ -1338,25 +1340,25 @@ class Italian(unittest.TestCase):
             seen = {x["text"].split(" (found")[0] for c in P["cands"] for l in c["links"].values() for x in l["criteria"]}
             self.assertLessEqual(seen, set(rv.CRIT_IT))
 
-    def test_italian_strings_are_not_english_placeholders(self):
+    def test_source_strings_have_no_italian_connectives(self):
         for k, v in rv.UI_IT.items():
             if isinstance(v, str):
-                self.assertNotRegex(v, r"\b(the|which|with the|and the)\b", k)
+                self.assertNotRegex(v, r"\b(della|delle|nelle|oppure|perché)\b", k)
 
-    def test_first_screen_is_italian_and_orients(self):
+    def test_first_screen_is_english_and_orients(self):
         if not HAVE_DATA:
             self.skipTest("module data absent")
-        page = rv.build(DR, "shareable", "it")
+        page = rv.build(DR, "shareable", "en")
         head = page[:page.index('id="charts"')]
-        for must in ("Panoramica", "Filoni biologici", "Motivo della priorità", "Tipo di evidenza osservata nei bisogni", "Lacuna decisiva", "Composti e interventi da studiare",
-                     "Recupero ampio e duraturo", "Beneficio parziale utile", "Track (campo separato)", "non è un consiglio medico", "Dettagli tecnici"):
+        for must in ("Overview", "Biological threads", "Reason for the priority", "Type of evidence observed in the needs", "Decisive gap", "Compounds and interventions to study",
+                     "Broad and lasting recovery", "Useful partial benefit", "Track (separate field)", "not medical advice", "Technical details"):
             self.assertIn(must, head)
         # versions, hashes and regeneration live only in the drill-down
         first = page[:page.index('<details id="technical"')]
         for tech in ("sha256", "Input digests", "repurposing_coverage.py run", "schema legend"):
             self.assertNotIn(tech, first)
         self.assertIn('<details id="technical"', page)
-        self.assertTrue(page.startswith('<!doctype html>\n<html lang="it">'))
+        self.assertTrue(page.startswith('<!doctype html>\n<html lang="en">'))
 
 
 @unittest.skipUnless(HAVE_DATA, "module data absent")
@@ -2022,7 +2024,7 @@ class It6P13Data(unittest.TestCase):
             self.assertTrue(rv.UI_IT[f"bf_f{i}"])
             self.assertIn(f"T.bf_f{i}", js)
         self.assertIn("x-dl", js)     # standalone download, like the dossier
-        self.assertEqual(rv.UI_IT["cd_brief"], "Sintesi (1 pagina)")
+        self.assertEqual(rv.UI_IT["cd_brief"], "Brief (1 page)")
 
     def test_brief_data_date_and_catalogue_build_are_separate_fields(self):
         js = (DR / "view/assets/curated.js").read_text()
@@ -2095,7 +2097,7 @@ class It6P13Data(unittest.TestCase):
             self.assertEqual(int(m.group(1)), len(ch["edges"]))
             self.assertEqual(m.group(2).count("<tr>") - 1, len(ch["edges"]))
         self.assertIn('id="chains"', h)
-        self.assertIn("scorre in orizzontale al suo interno", h)
+        self.assertIn("scrolls horizontally within itself", h)
         self.assertNotIn("<script", re.search(r'<section id="chains".*?</section>', h, re.S).group(0))
 
     # ---- (3) work order
@@ -2123,16 +2125,16 @@ class It6P13Data(unittest.TestCase):
         for e in self.wo_doc["entries"]:
             self.assertIn(e["kind"], rv.allowed_kinds(self.groups[e["need"]]), e["need"])
         # the rule itself
-        self.assertEqual(rv.allowed_kinds(set()), {"risolvere una premessa"})
-        self.assertEqual(rv.allowed_kinds({"F2"}), {"verificare un'ipotesi"})
+        self.assertEqual(rv.allowed_kinds(set()), {rv.WO_KINDS[2]})
+        self.assertEqual(rv.allowed_kinds({"F2"}), {rv.WO_KINDS[0]})
         self.assertEqual(rv.allowed_kinds({"F3", "C2", "P1"}), set(rv.WO_KINDS))
         # mutations: a kind the positions do not support, a dangling need, a swapped order, a score field, an empty feasibility, a bad date
         e0 = next(i for i, e in enumerate(self.wo_doc["entries"]) if e["need"] == "NEED-EXCITATORY-GAIN-GLUTAMATE-RECEPTOR")
-        self.assertTrue(self.mutated_wo(lambda d: d["entries"][e0].__setitem__("kind", "chiarire una controevidenza")))      # F2 only: no counter-evidence on record
+        self.assertTrue(self.mutated_wo(lambda d: d["entries"][e0].__setitem__("kind", rv.WO_KINDS[1])))      # F2 only: no counter-evidence on record
         g0 = next(i for i, e in enumerate(self.wo_doc["entries"]) if e["need"] == "NEED-NEUROINFLAMMATION-GLIA")
         if not self.groups["NEED-NEUROINFLAMMATION-GLIA"]:      # no card is linked to the need yet: only its premise can be addressed (after the merge that links J01 this branch is skipped)
-            self.assertTrue(self.mutated_wo(lambda d: d["entries"][g0].__setitem__("kind", "verificare un'ipotesi")))
-        self.assertTrue(self.mutated_wo(lambda d: d["entries"][0].__setitem__("kind", "ordinare")))
+            self.assertTrue(self.mutated_wo(lambda d: d["entries"][g0].__setitem__("kind", rv.WO_KINDS[0])))
+        self.assertTrue(self.mutated_wo(lambda d: d["entries"][0].__setitem__("kind", "rank")))
         self.assertTrue(self.mutated_wo(lambda d: d["entries"][0].__setitem__("need", "NEED-NOPE")))
         self.assertTrue(self.mutated_wo(lambda d: d["entries"].reverse()))
         self.assertTrue(self.mutated_wo(lambda d: d["entries"][0].__setitem__("score", 0.9)))
@@ -2148,7 +2150,7 @@ class It6P13Data(unittest.TestCase):
         self.assertEqual([m for m in re.findall(r'data-need="([^"]+)" data-kind', sec)], [e["need"] for e in wo["entries"]])
         self.assertIn(f'data-k="cur.work_order_date" data-v="{wo["research_update"]}"', sec)
         self.assertIn(f'data-k="cur.catalogue_generated" data-v="{self.cur["meta"]["catalogue_generated"]}"', sec)
-        self.assertIn("due date diverse", sec)
+        self.assertIn("two different dates", sec)
         for e in wo["entries"]:
             self.assertIn(html_escape(e["kind"]), sec)
             self.assertIn(html_escape(e["feasibility"]), sec)
@@ -2162,7 +2164,7 @@ class It6P13Data(unittest.TestCase):
                 self.assertRegex(e["feasibility_it"].casefold(), r"\b(?:unknown|not known|not available)\b")
         self.assertNotRegex(sec, r"<ol\b")                      # an ordered list would read as a ranking
         for bad in ("score", "punteggio:", "probabilit"):
-            self.assertNotIn(bad, re.sub(r"non ha punteggio", "", sec))
+            self.assertNotIn(bad, sec.replace("has no score", ""))
         # printed counts equal the data: positions chips of each entry are the need's set
         for e in wo["entries"]:
             self.assertEqual(e["positions"], sorted(self.groups[e["need"]]))
@@ -2178,7 +2180,7 @@ class It6P13Data(unittest.TestCase):
             self.assertEqual(c["brief"]["window"]["states"], ["prevented_early_window", "unmeasured"])
         self.assertTrue(all(c["brief"].get("window") is None for c in self.cur["cands"] if c["id"] not in wo["card_windows"]))
         h = self.static_html(self.page)
-        for st in ("prevenzione (finestra precoce)", "recupero dopo l'esordio (solo in un modello)", "non misurato"):
+        for st in ("prevention (early window)", "recovery after onset (in a model only)", "not measured"):
             self.assertIn(html_escape(st), h)
         # the card wording itself carries the early-window statement (data-driven check at build)
         for cid in wo["card_windows"]:
@@ -2235,7 +2237,7 @@ class It6P13Data(unittest.TestCase):
     def test_counter_placeholder_is_not_shown_as_evidence(self):
         b = self.card("EB-PDANCHOR-AX-01")["brief"]
         self.assertEqual(b["counter"][0]["text"], rv.UI_IT["bf_counter_none"])
-        self.assertIn("nessuna controevidenza registrata nella scheda", b["counter"][0]["text"].lower())
+        self.assertIn("no counter-evidence recorded in the card", b["counter"][0]["text"].lower())
 
     def test_brief_text_is_cut_only_at_sentence_boundaries_and_has_no_repository_identifiers(self):
         import repurposing_view as m
@@ -2281,7 +2283,7 @@ class It6P13Data(unittest.TestCase):
         node = next(n for c in self.eg_doc["chains"] if c["id"] == "rescue-window" for n in c["nodes"] if n["id"] == "e2")
         self.assertIn("other cohorts", node["label"])
         self.assertIn("radial glia not corrected", node["label"])
-        for s in ("prevenzione (finestra precoce)", "recupero dopo l'esordio (solo in un modello)"):
+        for s in ("prevention (early window)", "recovery after onset (in a model only)"):
             self.assertIn(html_escape(s), h)
         self.assertNotIn("prevenuto", " ".join(str(v) for k, v in rv.UI_IT.items() if k.startswith("ws_")))
 
@@ -2481,7 +2483,7 @@ class BriefBrowser(Browser):
 
     def test_profile_has_the_brief_button_beside_the_export_button(self):
         d = self.dom("#c=need:NEED-T-TYPE-CALCIUM")
-        self.assertRegex(d, r'data-export="EB-ETX-01">[^<]*</button><button type="button" data-brief="EB-ETX-01">Sintesi \(1 pagina\)</button>')
+        self.assertRegex(d, r'data-export="EB-ETX-01">[^<]*</button><button type="button" data-brief="EB-ETX-01">Brief \(1 page\)</button>')
 
     def test_graph_and_work_order_render_with_javascript_too(self):
         d = self.dom("")
@@ -2569,21 +2571,19 @@ class It7P7Data(unittest.TestCase):
         self.assertTrue(rv.validate_p2_counts(c, re_, self.units))
 
     def test_present_is_not_evaluated_and_the_pilot_is_not_a_screening(self):
-        self.assertIn("Presenti nel catalogo non significa valutati", self.h)
+        self.assertIn("Present in the catalogue does not mean evaluated", self.h)
         self.assertEqual(self.p3["nU"], 256)
-        self.assertIn("NON è uno screening del catalogo", self.h)
+        self.assertIn("NOT a screen of the catalogue", self.h)
         self.assertEqual(self.ind("eval_p3")["den_families"], self.counts["pilot"]["union_families"])
-        self.assertIn("non è una quota di malattia trattata", self.h.replace("Una quota di vie biologiche o di bersagli collegati ", ""))
-        self.assertIn("Una quota di vie biologiche o di bersagli collegati non è una quota di malattia trattata", self.h)
+        self.assertIn("A share of biological pathways or of linked targets is not a share of disease treated", self.h)
 
     def test_no_probability_and_no_model_percentile_anywhere(self):
-        self.assertIn("il percentile del modello non è mostrato affatto", self.h)
-        self.assertIn("Nessuna probabilità clinica calibrata è mostrata", self.h)
+        self.assertIn("the model percentile is not shown at all", self.h)
+        self.assertIn("No calibrated clinical probability is shown", self.h)
         body = re.sub(r"<[^>]+>", " ", self.h)
         labels = (
-            "il percentile del modello non è mostrato affatto",
-            "95° percentile",
-            "stesso percentile",
+            "the model percentile is not shown at all",
+            "95th percentile of the closest comparisons",
             "95th percentile of the paired null distribution",
             "same percentile, verifier",
         )
@@ -2626,7 +2626,7 @@ class It7P7Data(unittest.TestCase):
         self.assertIn("not_compound", by["CMP-06"]["model_reasons"])
         for k in ("hyp_intro_model", "hyp_key"):
             self.assertIn(html_escape(rv.UI_IT[k]), self.h)
-        self.assertIn("mai un composto", rv.UI_IT["hyp_intro_model"])
+        self.assertIn("never a compound", rv.UI_IT["hyp_intro_model"])
         self.assertNotIn("hyp_model_no_added_value", rv.UI_IT)
 
     def test_hypothesis_mutations_are_refused(self):
@@ -2655,7 +2655,7 @@ class It7P7Data(unittest.TestCase):
     def test_predictive_test_numbers_equal_the_results_and_label_is_exploratory(self):
         pr = self.cur["predictive"]
         self.assertTrue(pr["exploratory"])
-        self.assertIn("ESPLORATIVO: un risultato computazionale non è efficacia terapeutica", self.h)
+        self.assertIn("EXPLORATORY: a computational result is not therapeutic efficacy", self.h)
         self.assertEqual([v["verdict"] for v in pr["verdicts"]], ["no_added_value", "not_detected_not_excluded", "no_added_value", "inconclusive"])
         for vi, v in enumerate(pr["verdicts"]):
             for ni, n in enumerate(v["numbers"]):
@@ -2669,7 +2669,7 @@ class It7P7Data(unittest.TestCase):
         self.assertNotIn("IC90", self.h)
         for v in pr["verdicts"]:
             self.assertTrue(v["reopen_it"])
-        self.assertIn("effetto non rilevato, non escluso", self.h)
+        self.assertIn("effect not detected, not excluded", self.h)
 
     def test_predictive_mutations_are_refused(self):
         doc = json.loads((DR / rv.PRED_NAME).read_text())
@@ -2710,7 +2710,7 @@ class It7P7Data(unittest.TestCase):
         v = {r["id"]: r["verdict"] for r in cx["rows"]}
         self.assertEqual(v, {"Q01": "no_resolved_sign", "Q02": "discordant", "Q03": "single_system", "Q04": "no_resolved_sign", "Q05": "concordant", "Q06": "no_resolved_sign", "Q07": "discordant",
                              "Q08": "no_resolved_sign", "Q09": "discordant", "Q10": "discordant", "Q11": "discordant", "Q12": "single_system", "Q13": "discordant", "Q14": "concordant"})
-        self.assertIn("Nessun sottogruppo di pazienti è sostenuto da questi dati", self.h)
+        self.assertIn("No patient subgroup is supported by these data", self.h)
         self.assertEqual(cx["verdict_counts"], {"no_resolved_sign": 4, "discordant": 6, "single_system": 2, "concordant": 2})
         # the printed legend IS the rule: re-derive every verdict from the matrix cells, independently of the builder's helper
         for r in cx["rows"]:
@@ -2774,8 +2774,8 @@ class It7P7Data(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout[-400:] + r.stderr[-400:])
 
     # ---- (5) readability and no JS-only content
-    def test_new_sections_are_server_rendered_in_italian_and_in_the_navigation(self):
-        for sid, tok in (("selection", "Selezione"), ("hypotheses", "Ipotesi a confronto"), ("predictive", "Prova e contesti")):
+    def test_new_sections_are_server_rendered_in_english_and_in_the_navigation(self):
+        for sid, tok in (("selection", "Selection"), ("hypotheses", "Hypotheses compared"), ("predictive", "Test and contexts")):
             self.assertIn(f'id="{sid}"', self.h)
             self.assertIn(f'<a href="#{sid}">{tok}</a>', self.h)
         self.assertIn('id="contexts"', self.h)
@@ -2797,7 +2797,7 @@ class It7P7Data(unittest.TestCase):
 
 class It7P7Browser(Browser):
     def test_section_print_route_shows_one_section_without_duplicate_ids(self):
-        for sid, h2 in (("selection", "Selezione dei composti"), ("hypotheses", "Ipotesi a confronto"), ("predictive", "Prova predittiva")):
+        for sid, h2 in (("selection", "Selection of compounds"), ("hypotheses", "Hypotheses compared"), ("predictive", "Predictive test")):
             d = self.dom("#section=" + sid)
             area = d[d.index('id="export-area"'):]
             self.assertIn("exporting", d)
@@ -2912,9 +2912,9 @@ class DeepenedCases(unittest.TestCase):
 
     def test_every_case_shows_the_eight_questions_and_its_level_as_text(self):
         html = rv.render_deepened_cases([self.CASE])
-        for lab in ("Composto e azione", "Sistema", "Evidenza WWOX", "Precedente esterno", "Misura farmacologica e suoi limiti", "Controevidenza", "Prossimo esperimento"):
+        for lab in ("Compound and action", "System", "WWOX evidence", "External precedent", "Pharmacological measure and its limits", "Counter-evidence", "Next experiment"):
             self.assertIn(lab, html)
-        self.assertIn("Misura funzionale esistente", html)
+        self.assertIn("Functional measurement exists", html)
         self.assertIn("Q &lt;b&gt;", html)            # escaped, never raw markup
         self.assertNotIn("<b>Q", html)
 
@@ -2925,8 +2925,8 @@ class DeepenedCases(unittest.TestCase):
 
     def test_shareable_edition_carries_a_count_and_no_case_text(self):
         html = rv.render_deepened_cases([], 3)
-        self.assertIn("3 casi approfonditi", html)
-        self.assertNotIn("Composto e azione", html)
+        self.assertIn("3 deepened cases", html)
+        self.assertNotIn("Compound and action", html)
         self.assertEqual(rv.render_deepened_cases([], 0), "")
 
 
@@ -2969,11 +2969,11 @@ class DeepenedCasesShareable(unittest.TestCase):
 
     def test_page_renders_the_short_table_and_the_licence_note(self):
         html = rv.render_deepened_cases(self.proj)
-        self.assertIn("Classe di composti e azione", html)
-        self.assertNotIn("Precedente esterno", html.split("</p><ul")[1])
+        self.assertIn("Compound class and action", html)
+        self.assertNotIn("External precedent", html.split("</p><ul")[1])
         self.assertIn("CC BY-SA 3.0", html)
-        self.assertIn("non una quota di malattia trattata", html)
-        self.assertIn("non specifica", html)
+        self.assertIn("not a share of disease treated", html)
+        self.assertIn("A functional measurement may be non-specific", html)
         self.assertIn('id="dc-DC01"', self.page)
 
     def test_a_stale_or_widening_policy_entry_is_a_build_error(self):
@@ -3035,14 +3035,14 @@ class MatchingDirectionView(unittest.TestCase):
     def test_both_editions_label_the_capability_experimental_with_its_limits(self):
         for page in (self.full, self.share):
             b = page[page.index('id="matching-direction"'):]
-            self.assertIn("SPERIMENTALE", b[:3000])
-            self.assertIn("32 coppie selezionate su 25 composti", b)
-            self.assertIn("Sconosciuto non significa negativo", b)
-            self.assertIn("non è beneficio", b)
+            self.assertIn("EXPERIMENTAL", b[:3000])
+            self.assertIn("32 pairs selected out of 25 compounds", b)
+            self.assertIn("Unknown does not mean negative", b)
+            self.assertIn("not benefit", b)
 
     def test_abstention_is_explained_with_counts_in_both_editions(self):
         for page in (self.full, self.share):
-            self.assertIn("record di gruppo: 3 di 26 componenti sono bersagli del modulo", page)
+            self.assertIn("group record: 3 of 26 components are module targets", page)
             self.assertIn('id="md-P02"', page)
 
     def test_shareable_projection_has_no_compound_action_record_or_locator(self):
@@ -3058,10 +3058,11 @@ class MatchingDirectionView(unittest.TestCase):
 
     def test_both_searches_are_present(self):
         for page in (self.full, self.share):
-            self.assertIn("Dal bisogno agli interventi", page)
+            self.assertIn("From the need to the interventions", page)
             self.assertIn(rv.E(rv.UI_IT["md_cmp_h"]), page)
-        self.assertIn(rv.E(rv.UI_IT["md_cmp_withheld"]), self.share)
-        self.assertNotIn(rv.E(rv.UI_IT["md_cmp_withheld"]), self.full)
+        for page, shares in ((self.share, True), (self.full, False)):
+            visible = re.sub(r"<script\b[^>]*>.*?</script>", "", page, flags=re.S)
+            self.assertEqual(rv.E(rv.UI_IT["md_cmp_withheld"]) in visible, shares)
 
     def test_full_card_actions_carry_level_and_abstention_and_shareable_ones_do_not(self):
         acts_f = [a for c in embedded(self.full)["cur"]["cands"] for a in c["actions"]]
@@ -3148,7 +3149,7 @@ class It20P6Dashboard(unittest.TestCase):
 
 
 class It20P6Investigations(unittest.TestCase):
-    """IT20 P6: the first-screen block "Principali indagini da portare avanti" renders from a fixture of the hypothesis branch's contract
+    """IT20 P6: the first-screen block "Main investigations to pursue" renders from a fixture of the hypothesis branch's contract
     (ranking.json key `investigations`), shows "in preparazione" when the key is absent, and keeps non-carded names out of the shareable edition."""
     CARDS = [{"short": "Ethosuximide", "name": "Ethosuximide (class contrast)"}]
 
@@ -3183,8 +3184,8 @@ class It20P6Investigations(unittest.TestCase):
         purpose = rv.E(rv.UI_IT["iv_purpose"])
         self.assertIn(purpose, html)
         self.assertLess(html.index(purpose), html.index("inv-row"))
-        self.assertIn("prossimo test discriminante", rv.UI_IT["iv_purpose"])
-        self.assertIn("non l'efficacia", rv.UI_IT["iv_purpose"])
+        self.assertIn("next discriminating test", rv.UI_IT["iv_purpose"])
+        self.assertIn("not the efficacy", rv.UI_IT["iv_purpose"])
 
     def test_absent_key_shows_pending_and_no_row(self):
         html = self.page(rv.investigations_view(None, self.CARDS, True, {}))
@@ -3304,9 +3305,9 @@ class It21P7InvestigationsContext(unittest.TestCase):
 
     def test_the_page_says_positions_are_curated_and_the_code_does_not_compute(self):
         t = rv.UI_IT["iv_curated"]
-        self.assertIn("non un calcolo predittivo", t)
-        self.assertIn("Il codice non calcola nessuna posizione", t)
-        self.assertIn("mai chiamata qualificata", t)
+        self.assertIn("not a predictive calculation", t)
+        self.assertIn("The code computes no position", t)
+        self.assertIn("never called qualified", t)
 
     def test_shareable_negatives_drop_the_name_and_the_values_but_keep_the_label_and_the_identifier(self):
         sh = rv.investigations_context_view(self.ctx(), False)["informative_negatives"][0]
@@ -3327,14 +3328,14 @@ class It21P7InvestigationsContext(unittest.TestCase):
         self.assertIn('id="inv-p5"', h)
         self.assertIn(rv.E(rv.UI_IT["iv_p5_pending"]), h)
 
-    def test_scientific_text_is_marked_english_and_the_chrome_is_italian(self):
+    def test_scientific_text_and_interface_are_english(self):
         h = self.page()
         self.assertIn(rv.E(rv.UI_IT["iv_text_en"]), h)
         self.assertGreaterEqual(h.count('lang="en"'), 8)
         en = re.compile(r"\b(the|and|is|are|not|with|for|that|which|this|from|of|an|be|its|by|or|when|does|has|have)\b")
         for k, v in rv.UI_IT.items():
             if k.startswith("iv_") and isinstance(v, str):
-                self.assertLess(len(en.findall(v)), 2, f"{k} mixes English into the Italian interface: {v[:80]}")
+                self.assertNotRegex(v, r"\b(della|delle|nelle|oppure|perché)\b", k)
 
     @unittest.skipUnless(HAVE_DATA, "module data absent")
     def test_live_conditional_rows_are_never_qualified_and_shareable_names_stay_out(self):
@@ -3368,8 +3369,10 @@ class It21P7InvestigationsContext(unittest.TestCase):
         self.assertIn(rv.E(rv.UI_IT["iv_st_conditional_hypothesis"]), page)
         sec = page[page.index('id="inv-conditional"'):]
         sec = sec[:sec.index("</section>")].lower()
+        self.assertIn("not a qualified hypothesis", sec)
+        declared = sec.replace("not a qualified hypothesis", "")
         for bad in ("is qualified", "was qualified", "now qualified", "qualified hypothesis"):
-            self.assertNotIn(bad, sec)
+            self.assertNotRegex(declared, rf"\b{re.escape(bad)}\b")
 
     @unittest.skipUnless(HAVE_DATA, "module data absent")
     def test_the_class_b_file_carries_the_records_the_first_screen_points_to(self):

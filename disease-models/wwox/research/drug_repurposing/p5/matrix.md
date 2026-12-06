@@ -17,7 +17,7 @@ V says only that the card's cell holds content. V is NOT favourable and U is NOT
 | P4-B-02 | abstention | U | U | V | U | U | U | U | U | V |
 | P4-C-02 | abstention | U | U | V | U | U | U | U | U | V |
 | P4-C-03 | abstention | U | U | V | U | U | U | U | U | V |
-| P4-D-02 | abstention | U | U | V | U | U | U | U | U | V |
+| P4-D-02 | abstention | U | U | V | U | V | U | U | U | V |
 
 ## BENEFICIO_PRECOCE
 
