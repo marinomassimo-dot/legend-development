@@ -6,9 +6,23 @@ Language and formatting only. No scientific content decision, no mandate bound, 
 
 | Part | State |
 |---|---|
-| (a) `view/peri_intubation_public_evidence_20261126.md` | English. Drug infusion and sedation durations and half-lives are qualitative (11 figures withheld, on original lines 14, 17, 19, 25); counts, percentages and trial outcomes are exact. Dated header line; Italian original in git history at `d7cf0acf7` |
+| (a) `view/peri_intubation_public_evidence_20261126.md` | English on `main` through **another actor's concurrent translation** (`507fe3101`, branch `codex/english-peri-intubation-20261206`). My translation was dropped at the merge and the file is unchanged by this assignment |
 | (b) `2026-09-09_audit_31_excluded.md`, `2026-09-09_actor_retrospective.md`, `md_q230p_protocol.md` | English, after a vocabulary scan of each whole file |
 | (c) Number format | 60 tokens converted in 8 files; **1 token left for a decision** |
+
+## (a): what the version on `main` does, and four points for its owner
+
+Checked on 2026-12-06 against the Italian original (`d63faf0dd`, byte-identical to the file this assignment
+started from): no number was added, no drug duration or half-life figure was detected, links and outcome values
+are present. Not edited here, because that file is now another actor's work. Compared with the original:
+
+1. the header names the commit but carries no date, which ADV-584 asked for;
+2. Curley row: "Multi-day intensive care sedation strategies" loses "median" (the same slip a blind reader found
+   in my own draft);
+3. Maddux row: the explicit limit "the 52 days are neither a median for all 144 children nor a time from
+   intubation" became "refer to those who recovered, starting at extubation", which drops the negation and the 144;
+4. "Transferability to WWOX": `riassetto dello sviluppo` (developmental reorganisation) reads "developmental
+   recovery".
 
 ## Decision for ADV: one token
 
@@ -49,8 +63,9 @@ class labels such as `INFERENZA` are kept.
 ## Blind back-check
 
 One `legend-delegate`, sonnet, effort medium (read back from its transcript), source first, with the drug figures
-redacted from its Italian copy: 33 units, 1 changed meaning (a lost "median"), 4 minor. All five repaired, plus
-one unsupported qualifier it flagged. It found no drug figure left. Its report file was refused by the Write tool;
+redacted from its Italian copy: 33 units, 1 changed meaning, 4 minor. By its own count 26 units were my (a)
+draft, later dropped, and 7 were the (b) pairs: no meaning change in (b); its one (b) remark (a translated code
+span without a marker) is repaired. Its report file was refused by the Write tool;
 it did not work around that and returned the findings in its reply. Limits: reader and translator are the same
 model; no error was planted.
 
@@ -58,13 +73,14 @@ model; no error was planted.
 
 `legend_lint.py` WARN (standing registry-linkage warnings); `test_section_references.py`, `test_link_targets.py`,
 `test_structured_data_integrity.py` OK; `fulltext_receipts.py verify` OK (4197); `repurposing_view.py check` current.
+These ran before `main` was merged; the push gate re-checks the merged tree.
 
 ## Seen, not touched
 
 - `fulltext_dossiers/PMID34268881.md` is still partly Italian (76 of 289 non-empty lines hit the Italian
   vocabulary, 2026-12-06) and has no row in the English inventory TSV, so the inventory is not a complete list.
 - The registry and ledger strings quoted above remain Italian in the state files (IT, BATCH_COMMIT).
-- The two adv302 frozen files and all Atlas, view-builder and i18n files were not opened or edited.
+- The two adv302 frozen files were not opened. No Atlas, view-builder or i18n file was edited.
 
 ## Cost (`session_model_census.py`, read before landing)
 
