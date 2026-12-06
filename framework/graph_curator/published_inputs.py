@@ -72,7 +72,21 @@ def english_ranking(raw, directory):
     return output.getvalue().encode()
 
 
+def english_laboratory_note(note, translations):
+    """Use reviewed English text for the exact published source passage."""
+    title, separator, body = note.partition("\n")
+    title = translations.get(hashlib.sha256(title.encode()).hexdigest(), title)
+    body = translations.get(hashlib.sha256(body.encode()).hexdigest(), body)
+    return title + separator + body
+
+
 def export(root, output):
+    translations_file = output / "laboratory_notes_en.json"
+    laboratory_translations = (
+        json.loads(translations_file.read_text(encoding="utf-8"))
+        if translations_file.is_file()
+        else {}
+    )
     bundles = sorted((root / LOOP).glob("wooree_sab_ranking_dinamico_*"), reverse=True)
     for bundle in bundles:
         rounds = [
@@ -149,6 +163,7 @@ def export(root, output):
                         "**", ""
                     )
                     note = note[:1300].strip()
+            note = english_laboratory_note(note, laboratory_translations)
             records.append([group, label, mode, refs, note, version])
         from shared_annotations import exportable
 

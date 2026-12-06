@@ -103,3 +103,8 @@ net, which is read by hand. Text inside vector drawings is covered only as far a
 `variant_scan.py <build> --skip-dir atlante [--show N | --ratios]`, `bare_nets.py <build without atlante>`,
 `source_rows.py <build> <source dirs>`, `atlas_sample.py <atlas> [n]`. Build:
 `repurposing_view.py package --pages-out <dir>` then `framework/graph_curator/pages.py <dir>/atlante`.
+
+## ADV ruling, 2026-12-07 (host)
+1. Public Atlas: the no-absolute-concentration rule applies there too. Redact in the Atlas generator (figure rendered as a withheld marker; locator path and PMID kept; study-design durations and administration counts kept; endogenous levels kept); sources untouched. Owner: Codex (Strategy Lead), asked through the English-transition channel.
+2. Red release-gate tests on the base (view test_pages, join view-label, the Italian-edition failures of test_repurposing_view): owner Codex; the IT39 dossier break is expected cleared by this landing.
+3. Kept as stated by the window: study-design durations and administration counts; endogenous levels; one same-assay ratio.
