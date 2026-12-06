@@ -977,6 +977,28 @@ class SafePushParallelChecks(unittest.TestCase):
             r = self.publish(root, "--serialize")
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
+    def test_independent_suites_run_at_the_same_time_in_the_clone(self) -> None:
+        """2026-12-06: serial 163 s against 85 s together on the same nine suites. Each fixture suite passes only if the other is running while it waits."""
+        peer = ("import os, sys, time\nfrom pathlib import Path\nfolder = Path(os.environ['LEGEND_TEST_LOG']).parent\n(folder / '{me}.up').write_text('x')\n"
+                "for _ in range(600):\n    if (folder / '{other}.up').exists():\n        sys.exit(0)\n    time.sleep(0.05)\nsys.exit(1)\n")
+        with TemporaryDirectory() as td:
+            root, bare = self.with_suites(td, {"a_peer.py": peer.format(me="a", other="b"), "b_peer.py": peer.format(me="b", other="a")})
+            r = self.publish(root, "--serialize")
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertIn("LANDING SUITES: 2 run, 0 not passing", r.stdout)
+
+    def test_a_red_among_several_suites_refuses_and_every_verdict_is_printed_in_selection_order(self) -> None:
+        with TemporaryDirectory() as td:
+            root, bare = self.with_suites(td, {"a_ok.py": "print('ok')\n", "b_red.py": self.RED, "c_ok.py": "print('ok')\n"})
+            before = self._remote_main(bare)
+            r = self.publish(root, "--serialize")
+            self.assertEqual(r.returncode, 1, r.stdout)
+            lines = [l.split(" (")[0] for l in r.stdout.splitlines() if l.startswith("LANDING-SUITE ")]
+            self.assertEqual(["LANDING-SUITE PASS suites/a_ok.py", "LANDING-SUITE RED suites/b_red.py", "LANDING-SUITE PASS suites/c_ok.py"], lines[:3])
+            self.assertIn("turns a suite red", r.stderr)
+            self.assertEqual(self._remote_main(bare), before)
+            self.assertEqual(self.left_behind(root), [])
+
     def test_a_red_suite_refuses_stops_the_gate_and_removes_the_clone(self) -> None:
         with TemporaryDirectory() as td:
             root, bare = self.with_suites(td, {"b_red.py": self.RED})
