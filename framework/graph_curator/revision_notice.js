@@ -20,13 +20,13 @@
       notified = true;
       const note = document.createElement("aside");
       note.setAttribute("role", "status");
-      note.setAttribute("aria-label", "Aggiornamento dell’atlante");
+      note.setAttribute("aria-label", "Atlas update");
       note.style.cssText = "padding:.7rem 5%;background:#e3f0e4;color:#163d33;font:16px/1.5 system-ui";
       const refresh = document.createElement("button");
-      refresh.textContent = "Apri la nuova revisione";
+      refresh.textContent = "Open the new revision";
       refresh.style.cssText = "margin:.2rem .6rem;padding:.35rem .7rem;border:1px solid #195843;background:white;color:#195843;border-radius:4px;cursor:pointer";
       refresh.addEventListener("click", () => location.reload());
-      note.append("È disponibile un aggiornamento dell’Atlante LEGEND. ", refresh);
+      note.append("A new LEGEND Atlas revision is available. ", refresh);
       document.body.prepend(note);
     } catch {
       // A saved copy remains readable while the public site is unreachable.

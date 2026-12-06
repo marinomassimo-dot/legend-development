@@ -27,9 +27,10 @@ def sessions(old_name="HE - CURRENT 11111111", new_name="he_o_20260101"):
 class FakeView:
     """The agents view as the rename sees it: a pointer that wraps, a rename mode, a name column that cuts long names."""
 
-    def __init__(self, listing, hint=True, mangle=False, summaries=None, resort=False, saves_elsewhere=None):
+    def __init__(self, listing, hint=True, mangle=False, summaries=None, resort=False, saves_elsewhere=None, collapsed=None):
         self.listing, self.at, self.editing, self.buffer = listing, 0, False, ""
         self.hint, self.mangle, self.keys = hint, mangle, []
+        self.collapsed, self.opened = collapsed, []     # collapsed=N: only N rows and a '… K more' row until it is expanded
         self.summaries, self.resort, self.saves_elsewhere = summaries or {}, resort, saves_elsewhere
 
     def __call__(self, root):
@@ -43,18 +44,34 @@ class FakeView:
 
     def screen(self):
         lines = ["  Completed"]
-        for n, s in enumerate(self.listing):
+        for n, s in enumerate(self.listing[:self.collapsed]):
             name = self.buffer if self.editing and n == self.at else s["name"]
             shown = name if len(name) <= 24 else "…" + name[-23:]
             lines.append(f"{wh.POINTER if n == self.at else ' '} ✻ {shown}   {self.summaries.get(s['sessionId'], 'some summary')}")
+        if self.collapsed is not None and self.collapsed < len(self.listing):
+            n = self.collapsed
+            lines.append(f"{wh.POINTER if self.at == n else ' '}   … {len(self.listing) - n} more")
         if self.editing and self.hint:
             lines.append("  enter to save · esc to cancel")
         return "\n".join(lines)
 
+    def rows(self):
+        shown = len(self.listing) if self.collapsed is None else min(self.collapsed, len(self.listing))
+        return shown + (1 if shown < len(self.listing) else 0)
+
     def key(self, key):
         self.keys.append(key)
         if key == "Down":
-            self.at = (self.at + 1) % len(self.listing)
+            self.at = (self.at + 1) % self.rows()
+        elif key == "End":
+            self.at = self.rows() - 1
+        elif key == "Home":
+            self.at = 0
+        elif key == "Enter" and not self.editing:
+            if self.collapsed is not None and self.at == self.collapsed < len(self.listing):
+                self.collapsed = None                      # the 'N more' row: one Enter expands everything
+            else:
+                self.opened.append(self.listing[self.at]["name"])   # any other row OPENS that session
         elif key == "C-r":
             self.editing, self.buffer = True, self.listing[self.at]["name"]
         elif key == "C-k":
@@ -171,6 +188,61 @@ class Rename(unittest.TestCase):
         self.assertEqual(sum(line.startswith("plan") for line in said), 2)
         done = sessions(old_name="HE - PREVIOUS 11111111", new_name="HE - CURRENT 22222222")
         self.assertTrue(any("nothing to rename" in line for line in do_rename(done, FakeView(done))))
+
+
+def long_listing(total=340, old_at=234):
+    """2026-12-06: 346 sessions, the old window's row 234 down the list; the view shows 31 rows and '... 306 more'."""
+    rows = [{"sessionId": f"{n:08d}-0000", "name": f"SCI - PREVIOUS {n:08d}", "state": "done"} for n in range(total)]
+    rows[old_at] = {"sessionId": OLD, "name": "HE - CURRENT 11111111", "state": "done"}
+    rows.insert(0, {"sessionId": NEW, "name": "he_o_20260101", "state": "busy"})
+    return rows
+
+
+class ARenameBelowTheCollapsedRows(unittest.TestCase):
+    def test_the_list_is_expanded_once_and_the_row_far_below_is_reached(self):
+        listing = long_listing()
+        view = FakeView(listing, collapsed=31)
+        said = do_rename(listing, view)
+        names = {s["sessionId"]: s["name"] for s in listing}
+        self.assertEqual("HE - PREVIOUS 11111111", names[OLD])
+        self.assertEqual("HE - CURRENT 22222222", names[NEW])
+        self.assertEqual([], view.opened, "Enter on a row other than 'N more' would have OPENED a session")
+        self.assertTrue(any(line.startswith("proof demote") and line.endswith("OK") for line in said), said)
+
+    def test_enter_is_pressed_on_the_more_row_only(self):
+        listing = long_listing()
+        view = FakeView(listing, collapsed=31)
+        wh.expand_list(view)
+        self.assertEqual(["End", "Enter", "Home"], view.keys)
+        self.assertIsNone(view.collapsed)
+        self.assertEqual(0, view.at)
+        self.assertEqual([], view.opened)
+
+    def test_a_short_list_has_no_more_row_and_gets_no_enter(self):
+        listing = sessions()
+        view = FakeView(listing)
+        self.assertFalse(wh.expand_list(view))
+        self.assertEqual(["End", "Home"], view.keys, "Enter on the last ordinary row would open that session")
+        self.assertEqual([], view.opened)
+
+    def test_without_the_expansion_the_old_walk_cannot_reach_the_row(self):
+        listing = long_listing()
+        view = FakeView(listing, collapsed=31)
+        with self.assertRaises(wh.Refused) as raised:
+            wh.reach_row(view, "HE - CURRENT 11111111")
+        self.assertIn("went round", str(raised.exception))
+
+    def test_a_row_that_is_not_there_stops_when_the_pointer_wraps_not_after_the_step_limit(self):
+        listing = long_listing()
+        view = FakeView(listing, collapsed=None)
+        with self.assertRaises(wh.Refused) as raised:
+            wh.reach_row(view, "HE - CURRENT 77777777")
+        self.assertIn("went round", str(raised.exception))
+        self.assertLessEqual(len(view.keys), len(listing) + 1)
+        self.assertEqual([], view.opened)
+
+    def test_the_step_limit_is_above_the_rows_of_the_real_list(self):
+        self.assertGreater(wh.ROW_STEPS, 346)
 
 
 class Prepare(unittest.TestCase):

@@ -33,6 +33,16 @@ class Selection(unittest.TestCase):
             self.assertIn(guard, names([("M", f"{scope}/test_something.py")]), scope)
         self.assertNotIn(guard, names([("M", "framework/scripts/something.py")]))
 
+    def test_a_test_file_added_or_edited_anywhere_selects_the_skip_reason_check_and_a_deleted_one_does_not(self) -> None:
+        """2026-12-05: framework/graph_curator/test_curator.py called unittest.main() bare; only CI ran the check that names it."""
+        check = "scripts/test_release_runner_verdict.py EverySuiteCanBeAskedWhyItSkipped"
+        for path in ("framework/graph_curator/test_curator.py", "scripts/test_new.py", "disease-models/wwox/analysis/scripts/test_x.py"):
+            for status in ("A", "M"):
+                self.assertIn(check, ls.select([(status, path)], REPO), (status, path))
+        self.assertNotIn(check, ls.select([("D", "framework/graph_curator/test_curator.py")], REPO))
+        self.assertNotIn(check, ls.select([("M", "framework/graph_curator/curator.py")], REPO))
+        self.assertNotIn("scripts/test_release_runner_verdict.py", ls.select([("M", "framework/graph_curator/test_curator.py")], REPO), "only the one class, never the whole suite")
+
     def test_a_registry_change_selects_the_queue_and_the_pathograph(self) -> None:
         got = names([("M", "disease-models/wwox/registries/paper_registry_current.md")])
         self.assertLessEqual({"test_batch_queue.py", "test_pathograph.py", "test_documented_commands.py", "test_link_targets.py"}, got)

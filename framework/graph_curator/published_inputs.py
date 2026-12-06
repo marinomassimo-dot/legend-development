@@ -51,6 +51,27 @@ def checked_tsv(path, fields):
     return raw
 
 
+RANK_TEXT_FIELDS = ("category", "fit", "barrier", "advancement", "decision", "qualification_basis")
+RANK_ENGLISH = "rank_notes_en.json"
+
+
+def english_ranking(raw, directory):
+    """Project reviewed English wording onto an immutable source snapshot."""
+    path = directory / RANK_ENGLISH
+    if not path.is_file():
+        return raw
+    translations = json.loads(path.read_text(encoding="utf-8"))
+    output = io.StringIO()
+    writer = csv.DictWriter(output, RANK_FIELDS, delimiter="\t", lineterminator="\n")
+    writer.writeheader()
+    for row in csv.DictReader(io.StringIO(raw.decode()), delimiter="\t"):
+        for field in RANK_TEXT_FIELDS:
+            digest = hashlib.sha256(row[field].encode()).hexdigest()
+            row[field] = translations[field].get(digest, row[field])
+        writer.writerow(row)
+    return output.getvalue().encode()
+
+
 def export(root, output):
     bundles = sorted((root / LOOP).glob("wooree_sab_ranking_dinamico_*"), reverse=True)
     for bundle in bundles:
@@ -66,7 +87,7 @@ def export(root, output):
     n = max(rounds)
     ranking = bundle / f"snapshot_{n}.tsv"
     catalogue = bundle / f"catalogo_{n}.tsv"
-    scores = checked_tsv(ranking, RANK_FIELDS)
+    scores = english_ranking(checked_tsv(ranking, RANK_FIELDS), output)
     associations = checked_tsv(
         catalogue, ["origine", "file", "composto iniziale associato", "stato indice"]
     )

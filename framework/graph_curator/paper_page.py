@@ -5,24 +5,24 @@ from html import escape
 import re
 
 SURFACES = {
-    "body": "Testo principale",
-    "figure": "Figura",
-    "table": "Tabella",
-    "supplement": "Supplemento",
+    "body": "Main text",
+    "figure": "Figure",
+    "table": "Table",
+    "supplement": "Supplement",
     "abstract": "Abstract",
 }
 PANEL = {
-    "text_only": "Solo testo",
-    "panel_only": "Solo pannello",
-    "text_confirmed_by_panel": "Il pannello conferma il testo",
-    "panel_qualifies_text": "Il pannello precisa il testo",
-    "panel_contradicts_text": "Il pannello contraddice il testo",
+    "text_only": "Text only",
+    "panel_only": "Panel only",
+    "text_confirmed_by_panel": "The panel confirms the text",
+    "panel_qualifies_text": "The panel qualifies the text",
+    "panel_contradicts_text": "The panel contradicts the text",
 }
 STATUS = {
-    "found": "Indicato come trovato",
-    "sought": "Indicato come cercato",
-    "other": "Altra annotazione di lettura",
-    "unspecified": "Stato di lettura non indicato",
+    "found": "Marked as found",
+    "sought": "Marked as sought",
+    "other": "Other reading annotation",
+    "unspecified": "Reading status unspecified",
 }
 
 
@@ -58,10 +58,10 @@ def page(number, rows, url):
         groups.setdefault(row["surface"], []).append(row)
     parts = []
     for key, group in groups.items():
-        name = SURFACES.get(key, key or "Sezione non indicata")
+        name = SURFACES.get(key, key or "Section unspecified")
         entries = []
         for item in group:
-            anchor = item["anchor"] or "Passaggio registrato"
+            anchor = item["anchor"] or "Recorded passage"
             labels = [STATUS[item["reading_status"]]]
             if item["panel_text_relation"]:
                 labels.append(
@@ -87,7 +87,7 @@ def page(number, rows, url):
         )
     total = summarize(rows)["reading_status"]
     counts = " · ".join(e(STATUS[k]) + ": " + str(v) for k, v in total.items())
-    return f"""<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMID {e(number)} · Atlante LEGEND</title>
+    return f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMID {e(number)} · LEGEND Atlas</title>
 <style>body{{max-width:860px;margin:2rem auto;padding:0 1rem;background:#f6f7f3;color:#172e28;font:16px/1.5 system-ui}}a{{color:#135e4b}}h1,h2{{font-family:Georgia,serif;font-weight:500}}summary{{cursor:pointer;font-weight:600}}details{{padding:.75rem;background:white;border:1px solid #c3d5cb;margin:.5rem 0;border-radius:4px}}li{{padding:.5rem 0;overflow-wrap:anywhere}}li p{{margin:.25rem 0}}</style>
-<a href="../">Atlante LEGEND</a><main><h1>Studio PMID {e(number)}</h1><p><a href="{e(url)}">Apri lo studio su PubMed</a> · <a href="../atlante-wwox.html#PMID%3A{e(number)}">Apri il nodo nel grafo</a></p>
-<h2>Passaggi registrati ({len(rows)})</h2><p>{counts}</p><p>Lo stato indica come il laboratorio ha registrato il passaggio. Per stabilire il risultato sperimentale, consulta il modello, le condizioni e il pannello citati.</p>{"".join(parts)}</main></html>"""
+<a href="../">LEGEND Atlas</a><main><h1>Study PMID {e(number)}</h1><p><a href="{e(url)}">Open the study on PubMed</a> · <a href="../atlante-wwox.html#PMID%3A{e(number)}">Open the graph node</a></p>
+<h2>Recorded passages ({len(rows)})</h2><p>{counts}</p><p>The status reflects how the lab recorded the passage. Consult the cited model, conditions, and panel to establish the experimental result.</p>{"".join(parts)}</main></html>"""

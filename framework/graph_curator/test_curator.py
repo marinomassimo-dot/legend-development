@@ -121,13 +121,13 @@ class CuratorTest(unittest.TestCase):
             object="draft alpha",
             anchor="draft alpha",
         )
-        response = dict(verbale="Verifica", esaminati=["sample"], relazioni=[edge])
+        response = dict(report="Review", reviewed=["sample"], relations=[edge])
         audit = checked(response, [source])
         labelled = review_inputs([source])
         self.assertEqual(labelled[0]["key"], "S1")
-        proposal = dict(response, esaminati=["S1"], relazioni=[dict(edge, key="S1")])
+        proposal = dict(response, reviewed=["S1"], relations=[dict(edge, key="S1")])
         self.assertEqual(checked_labels(proposal, [source]), audit)
-        proposal["relazioni"][0]["key"] = "S9"
+        proposal["relations"][0]["key"] = "S9"
         with self.assertRaises(ValueError):
             checked_labels(proposal, [source])
 
@@ -157,8 +157,8 @@ class CuratorTest(unittest.TestCase):
         revised = checked(
             dict(
                 response,
-                esaminati=[priority["key"]],
-                relazioni=[dict(edge, key=priority["key"], anchor="draft alpha")],
+                reviewed=[priority["key"]],
+                relations=[dict(edge, key=priority["key"], anchor="draft alpha")],
             ),
             [priority],
         )

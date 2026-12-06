@@ -8,16 +8,16 @@
 ## Scope
 Queue of priority full texts to retrieve or deep-dive to consolidate the operational dataset.
 
-**Ogni voce dichiara un identificatore risolvibile.** `**Paper:**` / `**Papers:**` apre con un PMID o un DOI — o con `NOT_AN_ARTICLE` per l'unica voce che non è un articolo e non lo sarà mai. Il `LINT` lo verifica (`QUEUE_ENTRY_WITHOUT_IDENTIFIER`, `QUEUE_ENTRY_IDENTIFIER_NOT_LEADING`) come verifica i wikilink: **un riferimento che non si risolve non è un riferimento.** Il 2026-08-10, 21 voci su 45 nominavano il proprio paper solo con un numero interno morto, un id d'inbox o un autore-anno; `FT-004` e `FT-029` erano lo stesso paper da mesi, duplicato che nessun dedup poteva vedere.
+**Every entry declares a resolvable identifier.** Begin the `**Paper:**` or `**Papers:**` field with a PMID, DOI or `NOT_AN_ARTICLE` for the one entry without an article. LINT verifies resolution and position through `QUEUE_ENTRY_WITHOUT_IDENTIFIER` and `QUEUE_ENTRY_IDENTIFIER_NOT_LEADING`, just as it verifies wiki links. On 2026-08-10, 21 of 45 entries identified their papers only by a defunct internal number, an inbox ID or an author–year reference. `FT-004` and `FT-029` had referred to the same paper for months without the deduplication check finding it.
 
-**La riga `**Surface:**` è derivata — non modificarla a mano.** La rigenera `python3 framework/scripts/surface_census.py --annotate`, e nomina solo i PMID che la voce già dichiara. Il quadro d'insieme, con i paper del corpus che nessuna voce ha in coda, sta in [[surface_census]]: pagina generata, tenuta **fuori** da questo file perché un PMID qui è una dichiarazione di debito di lettura, e una tabella derivata dell'intero corpus non lo è.
+**The generated `**Surface:**` field is maintained by `python3 framework/scripts/surface_census.py --annotate`.** It names only PMIDs already declared by the entry. The generated [[surface_census]] includes corpus papers that are absent from this queue. A PMID in this queue declares reading debt. The corpus-wide census inventories available material.
 
 ---
 
 ## FT-001
 **Paper:** PMID 32000863 / DOI 10.1186/s40478-020-0883-3 — Cheng et al. 2020, *Acta Neuropathol Commun* ([[paper_registry_current#PAPER 019]])
 **Title:** Wwox deficiency leads to neurodevelopmental and degenerative neuropathies and GSK3β-mediated epileptic seizure activity in mice
-**Surface:** PMID 32000863 · `structured` · sentinella `clean` · PMID32000863_Cheng2020_PMC.xml, PMID32000863_Cheng2020_supplementary.pdf
+**Surface:** PMID 32000863 · `structured` · sentinel `clean` · PMID32000863_Cheng2020_PMC.xml, PMID32000863_Cheng2020_supplementary.pdf
 **Priority:** HIGH
 **Why:** structural substrate + GSK3β + PNS + cerebellar involvement
 **Current status:** ✅ **RISOLTA — letta integralmente il 2026-08-04**, receipt `FTR-20260804-32000863-01`, `complete_fulltext_read`. 🔴 La voce è rimasta ferma a *«cited in meta, not yet deeply extracted»* per sei giorni **dopo** la lettura: il receipt esisteva, la coda non lo sapeva. Non è un caso isolato — vedi `FT-004` e `FT-010`.
@@ -72,7 +72,7 @@ stata ispezionata. Chi la ottiene riapra `entries[13]` per primo.
 ## FT-004
 **Paper:** PMID 36779245 / DOI 10.1111/epi.17542 — Oliver KL et al. 2023, *Epilepsia* ([[paper_registry_current#PAPER 018]])
 **Title:** WWOX developmental and epileptic encephalopathy: Understanding the epileptology and the mortality risk
-**Surface:** PMID 36779245 · `structured` · sentinella `clean` · PMID36779245_Oliver2023_PMC.xml
+**Surface:** PMID 36779245 · `structured` · sentinel `clean` · PMID36779245_Oliver2023_PMC.xml
 **Priority:** HIGH
 **Why:** key survival/natural history cohort; directly relevant to N/M vs N/N interpretation
 **Current status:** ✅ **RISOLTA — duplicata di [[full_text_queue_current#FT-029]]**, che è la voce viva per questo paper. Letta integralmente il 2026-08-04, receipt `FTR-20260804-36779245-02`, `complete_fulltext_read` (preceduto da `-01`, `partial_fulltext_read`). 🔴 Due voci per lo stesso PMID sono esistite in parallelo perché questa lo nominava come *«30 / PAPER 018»* e quella per PMID: **un identificatore non risolvibile non è solo debito, è un duplicato che nessun dedup può vedere.**
@@ -106,7 +106,7 @@ stata ispezionata. Chi la ottiene riapra `entries[13]` per primo.
 **Paper:** DOI 10.1101/2025.11.22.689900 — bioRxiv preprint, 2025-11-22 (Aqeilan lab; emerso dalla review Obeid 2026, [[paper_registry_current#PAPER 029]])
 **Title:** WWOX deficiency uncovers a cell-autonomous mechanism impairing myelin repair
 🔴 **Titolo corretto il 2026-08-10.** La voce portava *«WWOX as a cell-autonomous regulator of oligodendrocyte differentiation and remyelination (cuprizone; SOX10)»*, che è una **parafrasi del meccanismo, non il titolo del lavoro**. Stessa classe di difetto del titolo inventato di `PAPER 021`. La parafrasi resta utile e sopravvive qui sotto in `Why`; smette di fingersi un titolo.
-**Surface:** `unjoined` — la voce dichiara solo un DOI; il corpus locale è indicizzato per PMID, quindi non c'è nulla a cui agganciarla.
+**Surface:** `unjoined` — This entry supplies a DOI only. The local corpus uses PMIDs and cannot join this record.
 **Priority:** HIGH
 **Why:** adds a SECOND myelin mechanism (cell-autonomous oligodendroglial, via SOX10, stress/remyelination-dependent) alongside the known non-cell-autonomous neuronal one → P4/P6
 **Current status:** not in registry; cited via review only
@@ -117,7 +117,7 @@ stata ispezionata. Chi la ottiene riapra `entries[13]` per primo.
 ## FT-008
 **Paper:** PMID 30290271 — Hussain et al. 2019, *Neurobiology of Disease* 121:163–176
 **Title:** Wwox deletion leads to reduced GABA-ergic inhibitory interneuron numbers and activation of microglia and astrocytes in mouse hippocampus
-**Surface:** PMID 30290271 · `structured` · sentinella `clean` · PMID30290271_Hussain2019.html, PMID30290271_Hussain2019.pdf
+**Surface:** PMID 30290271 · `structured` · sentinel `clean` · PMID30290271_Hussain2019.html, PMID30290271_Hussain2019.pdf
 **Priority:** HIGH
 **Why:** primary systemic-KO source for regional PV/NPY marker-positive counts, IBA1/GFAP
 area fractions and GAD65/67 protein. It does not directly measure GABA synthesis/abundance,
@@ -135,7 +135,7 @@ through an authorised `BATCH_COMMIT`.
 **Paper:** DOI 10.1101/2025.05.01.651195 — Lucas-Clarke HJ et al., bioRxiv preprint, 2025-05-01
 **Title:** Alzheimer's disease risk gene *Wwox* protects against amyloid pathology through metabolic reprogramming
 🔴 **Titolo corretto il 2026-08-10** — anche qui la voce portava una parafrasi (*«WWOX, Aβ42 neurotoxicity and metabolic reprogramming in Drosophila (ATF4/UPR; methionine; HIF1α-independent)»*) al posto del titolo. Due su due fra le voci senza identificatore: **una voce che non dichiara un ID tende a non dichiarare nemmeno un titolo verificabile.**
-**Surface:** `unjoined` — la voce dichiara solo un DOI; il corpus locale è indicizzato per PMID, quindi non c'è nulla a cui agganciarla.
+**Surface:** `unjoined` — This entry supplies a DOI only. The local corpus uses PMIDs and cannot join this record.
 **Priority:** MED-HIGH
 **Why:** P5 metabolism — introduces a HIF1α-INDEPENDENT axis → tension with CLAIM 025 (WWOX/HIF1A ratio); protection via methionine suppression, not lactate
 **Current status:** not in registry; preprint (observation only)
@@ -146,7 +146,7 @@ through an authorised `BATCH_COMMIT`.
 ## FT-010
 **Paper:** PMID 42397075 / DOI 10.1093/brain/awag239 — Aqeilan lab 2026, *Brain* ([[paper_registry_current#PAPER 001]], registrato come preprint «Steinberg 2024 organoids»)
 **Title:** Disrupted WWOX-MYC interplay impairs neurogenesis in human brain organoids
-**Surface:** PMID 42397075 · `pdf_only` · sentinella `clean` · PMID42397075_Aqeilan2026.pdf
+**Surface:** PMID 42397075 · `pdf_only` · sentinel `clean` · PMID42397075_Aqeilan2026.pdf
 **Priority:** MED
 **Why:** mechanistic depth (MYC↔WWOX, progenitor dynamics) for CLAIM 002 / human spectrum
 **Come è stato risolto:** `PAPER 001` dichiara `Identifier: preprint` e nessun PMID; il ponte al pubblicato è nel tracking log, `CC-2026-07-05-008 — upgrade di PAPER 001 (Aqeilan/Davila, *Brain* awag239)`. **L'identità c'era, in un altro file, in una riga di changelog.**
@@ -159,7 +159,7 @@ through an authorised `BATCH_COMMIT`.
 **Paper:** PMID 38182577 / DOI 10.1038/s41419-023-06378-8 — Akkawi R, Hidmi O, Haj-Yahia A, Monin J, Diment J, Drier Y, Stein GS, Aqeilan RI 2024, *Cell Death Dis*
 **Title:** WWOX promotes osteosarcoma development via upregulation of Myc
 🔴 **Titolo corretto il 2026-08-10, e questa correzione cambia il segno.** La voce dichiarava *«MYC is negatively regulated by WWOX»* — che è il **verso opposto** del titolo del lavoro. Il paper mostra entrambe le cose (il ripristino di WWOX riduce Myc nelle cellule doppio-KO), ma la voce presentava la conclusione che serviva al nodo MYC come se fosse il titolo. **Una parafrasi orientata è peggio di un titolo mancante: sopravvive alla lettura di chi si fida della coda.**
-**Surface:** PMID 38182577 · `pdf_only` · sentinella `clean` · PMID38182577_Akkawi2024.pdf
+**Surface:** PMID 38182577 · `pdf_only` · sentinel `clean` · PMID38182577_Akkawi2024.pdf
 **Priority:** MED
 **Why:** mechanistic anchor for the MYC node seen in WWOX-KO radial glia — da leggere sapendo che il contesto è osteosarcoma e che la direzione dichiarata nel titolo è positiva
 **Current status:** non nel paper registry; presente nel corpus locale come PDF, con l'erratum `PMID 38355659` (*Correction: WWOX promotes osteosarcoma development via upregulation of Myc*) anch'esso locale.
@@ -171,7 +171,7 @@ through an authorised `BATCH_COMMIT`.
 **Paper:** NOT_AN_ARTICLE — comunicato stampa istituzionale, nessun PMID e nessun DOI **per costruzione**, non per debito. L'identificatore comparirà con il report peer-reviewed, ed è quello che questa voce sorveglia.
 **Source:** PRESS / institutional release, NOT peer-reviewed — EurekAlert 1131219, Times of Israel, Jerusalem Post, AFHU (2026-06-15)
 **Event:** **FIRST-IN-HUMAN WWOX gene-replacement therapy** (Aqeilan lab) reported 2026 in an infant with WWOX-related genetic epilepsy, delivered directly into the brain (ICV). *(News-level; individual case specifics are not reproduced here.)*
-**Surface:** `n/a` — non è un articolo, non c'è superficie da censire.
+**Surface:** `n/a` — This entry has no article to catalogue.
 **Priority:** STRATEGIC — HIGHEST
 **Epistemic status:** background/observation only — press, no clinical data published; do NOT treat as DATO. Watch for the peer-reviewed clinical report.
 **Why:** the closest existing development to the disease context — same gene, same disorder class, pediatric, the exact therapy class. Decision-relevant for gene-therapy strategy / possible access pathways.
@@ -193,7 +193,7 @@ through an authorised `BATCH_COMMIT`.
 ## FT-014
 **Paper:** PMID 41984841 / DOI 10.1073/pnas.2534844123 — Bidany-Mizrahi / Aqeilan 2026, *PNAS* (INBOX-008)
 **Title:** WWOX maintains epidermal identity and suppresses EMT to prevent aggressive cutaneous squamous cell carcinoma
-**Surface:** PMID 41984841 · `pdf_only` · sentinella `clean` · PMID41984841_BidanyMizrahi2026.pdf
+**Surface:** PMID 41984841 · `pdf_only` · sentinel `clean` · PMID41984841_BidanyMizrahi2026.pdf
 **Priority:** HIGH
 **Why:** WWOX-direct Aqeilan-lab mechanistic paper; EMT/identity/stress-response bridge may inform broader WWOX pathway logic despite oncology domain.
 **Current status:** queued from PubMed clipboard triage 2026-07-05
@@ -263,7 +263,7 @@ through an authorised `BATCH_COMMIT`.
 **Papers:** PMID 21075834 *(rif. 39, confermato)* · PMID 15664696 *(rif. 38, **candidato**)* · PMID 21115974 *(rif. 87, **candidato**)* — i tre riferimenti WWOX-diretti di PMID 34214506 rimasti non risolti alla creazione della voce
 **Title:** (39) **confermato** — *Drosophila orthologue of WWOX, the chromosomal fragile site FRA16D tumour suppressor gene, functions in aerobic metabolism and regulates reactive oxygen species* (O'Keefe 2011, *Hum Mol Genet*): titolo e descrizione coincidono. · (38) **candidato** — *Light-induced retinal damage involves tyrosine 33 phosphorylation, mitochondrial and nuclear translocation of WW domain-containing oxidoreductase in vivo* (2005, *Neuroscience*): copre il danno luminoso, **non** i topi `rd` che la descrizione nomina. · (87) **candidato** — *The tumor suppressor gene WWOX links the canonical and noncanonical NF-κB pathways in HTLV-I Tax-mediated tumorigenesis* (Fu 2011, *Blood*): modula NF-κB, ma il legame diretto a IκBα non compare nel titolo.
 🔴 **I due candidati non sono risolti, sono ristretti.** Vanno confermati contro la reference list di PMID 34214506, non contro la loro plausibilità. Restano marcati finché quella verifica non avviene: **un candidato promosso a identità è come si perde il paper giusto senza accorgersene.**
-**Surface:** PMID 21075834 · `absent`  ·  PMID 15664696 · `absent`  ·  PMID 21115974 · `pdf_only` · sentinella `SUSPECT` · PMID21115974_Fu2011.pdf  ·  PMID 34214506 · `pdf_only` · sentinella `SUSPECT` · PMID34214506_Saadane2021.pdf
+**Surface:** PMID 21075834 · `absent`  ·  PMID 15664696 · `absent`  ·  PMID 21115974 · `pdf_only` · sentinel `SUSPECT` · PMID21115974_Fu2011.pdf  ·  PMID 34214506 · `pdf_only` · sentinel `SUSPECT` · PMID34214506_Saadane2021.pdf
 **Priority:** HIGH
 **Why:** tutti e tre **WWOX-diretti** e citati dentro una fonte già letta integralmente. Il rif. 87 è la base della via trascrizionale alternativa che regge [[dismissal_ledger_current#DIS-008 — «La calpaina è una via di degradazione/turnover per WWOX» → ⏸️ **NON STABILITA (rigettata come affermazione, non come possibilità)**]]: finché non è letto, quella via resta plausibile ma non verificata alla fonte.
 **Current status:** debito di espansione multi-hop **non svolto** nella sessione 2026-07-26.
@@ -385,7 +385,7 @@ qualsiasi tensione con il pose parallelo di PMID 35716775.
 ## FT-022
 **Paper:** PMID 20067585 — Castaño Z, Gordon-Weeks PR, Kypta RM (rif. 27 di PMID 22193544)
 **Title:** The neuron-specific isoform of glycogen synthase kinase-3β is required for axon growth
-**Surface:** PMID 20067585 · `absent`  ·  PMID 22193544 · `structured` · sentinella `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
+**Surface:** PMID 20067585 · `absent`  ·  PMID 22193544 · `structured` · sentinel `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
 **Priority:** **HIGH**
 **Why:** candidata risoluzione della contraddizione che Wang 2012 **ammette e non risolve** (GSK3β blocca o favorisce la crescita neuritica?). Se l'arco WWOX-rilevante e la crescita assonale passano per **isoforme diverse**, un inibitore globale come il litio le colpisce entrambe → rischio su [[therapeutic_strategies_current#TX-005 — Repurposing: lithium / GSK3β (and other nodes)|TX-005]] **oggi assente dal punteggio**. È anche il `REVIVAL_TRIGGER` (c) di `DIS-009`. Regge `DL-MECH-066`.
 **Current status:** 🔴 **PAYWALLED — resta APERTO, e vale ancora la priorità HIGH.** Cascata di
@@ -408,7 +408,7 @@ vs β2 e quanto è grande; se il litio o inibitori ATP-competitivi discriminano 
 ## FT-026
 **Paper:** PMID 21212533 — Saeki K, Machida M, Kinoshita Y, Takasawa R, Tanuma S 2011, *Biol Pharm Bull* 34(1):146-149
 **Title:** Glycogen synthase kinase-3β2 has lower phosphorylation activity to tau than glycogen synthase kinase-3β1
-**Surface:** PMID 21212533 · `pdf_only` · sentinella `SUSPECT` · PMID21212533_Saeki2011.pdf
+**Surface:** PMID 21212533 · `pdf_only` · sentinel `SUSPECT` · PMID21212533_Saeki2011.pdf
 **Priority:** **HIGH**
 **Why:** **fonte primaria** del fatto oggi più carico di conseguenze sull'asse GSK3β: che le due
 isoforme fosforilino tau con cinetica e siti diversi. Oggi lo conosciamo solo attraverso una
@@ -478,7 +478,7 @@ localizzazione subcellulare quantitativa, poi confrontarla con la finestra mieli
 ## FT-023
 **Paper:** PMID 15026124 — Chen ST et al. 2004, *Neuroscience* (rif. 12 di PMID 22193544)
 **Title:** Expression of WW domain-containing oxidoreductase WOX1 in the developing murine nervous system
-**Surface:** PMID 15026124 · `absent`  ·  PMID 22193544 · `structured` · sentinella `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
+**Surface:** PMID 15026124 · `absent`  ·  PMID 22193544 · `structured` · sentinel `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
 **Priority:** **HIGH**
 **Why:** è la **motivazione dichiarata** dell'intero lavoro di Wang 2012 e, più in generale, la fonte originaria della tesi che WWOX abbia un ruolo nel differenziamento e nella maturazione neuronale — cioè una premessa del modello di malattia. Ed è **ignota al modello**: la tesi neuroevolutiva è in uso senza che la sua fonte primaria sia mai stata letta. Stessa classe di difetto di `UNREAD_PREMISE`.
 **Current status:** **ignoto al modello** — assente da paper registry, tracking log e batch queue al 2026-07-26.
@@ -487,7 +487,7 @@ localizzazione subcellulare quantitativa, poi confrontarla con la finestra mieli
 ## FT-024
 **Paper:** PMID 15126504 — Sze CI et al. 2004, *J Biol Chem* (rif. 2 di PMID 22193544)
 **Title:** Down-regulation of WW domain-containing oxidoreductase induces Tau phosphorylation in vitro. A potential role in Alzheimer's disease
-**Surface:** PMID 15126504 · `absent`  ·  PMID 22193544 · `structured` · sentinella `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
+**Surface:** PMID 15126504 · `absent`  ·  PMID 22193544 · `structured` · sentinel `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
 **Priority:** **HIGH**
 **Why:** **controparte diretta** di `DIS-010` e dell'arco *tau* di `DL-MECH-019`. Sarebbe anche il **terzo studio** che consentirebbe di riesaminare lo status di [[claim_registry_current#CLAIM 016]] (oggi due sole fonti, e `WWOX AND GSK3` restituisce 5 record in tutto PubMed).
 **Current status:** 🔴 **citato come premessa da `analysis/therapy_levers.md` (lever B1) senza essere mai stato letto** — è l'istanza che ha motivato il check `UNREAD_PREMISE`. In batch queue, segnalato senza full text libero; JBC 2004 è plausibilmente disponibile su PMC post-embargo.
@@ -496,7 +496,7 @@ localizzazione subcellulare quantitativa, poi confrontarla con la finestra mieli
 ## FT-025
 **Paper:** PMID 17178850 — Gaudio E et al. 2006, *Cancer Res* (rif. 17 di PMID 22193544)
 **Title:** Physical association with WWOX suppresses c-Jun transcriptional activity
-**Surface:** PMID 17178850 · `pdf_only` · sentinella `clean` · PMID17178850_Aqeilan2006.pdf  ·  PMID 22193544 · `structured` · sentinella `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
+**Surface:** PMID 17178850 · `pdf_only` · sentinel `clean` · PMID17178850_Aqeilan2006.pdf  ·  PMID 22193544 · `structured` · sentinel `clean` · PMID22193544_Wang2012.pdf, PMID22193544_Wang2012_PMC_JATS.xml
 **Priority:** MEDIUM
 **Why:** regge l'**unico controllo di folding** offerto per il mutante `L404A` (co-IP di c-jun conservato). Un controllo a partner singolo è debole per escludere un difetto conformazionale locale proprio nella regione in esame: serve sapere quanto è robusta e quanto è sensibile al fold quella interazione.
 **Current status:** **ignoto al modello** — assente da paper registry, tracking log e batch queue al 2026-07-26.
@@ -510,7 +510,7 @@ localizzazione subcellulare quantitativa, poi confrontarla con la finestra mieli
 > Saeki 2011. Rinumerata a `FT-029`; il wikilink `[[full_text_queue_current#FT-026]]` nel
 > discovery ledger punta correttamente alla voce Saeki e non va toccato.
 **Title:** WWOX developmental and epileptic encephalopathy: Understanding the epileptology and the mortality risk
-**Surface:** PMID 36779245 · `structured` · sentinella `clean` · PMID36779245_Oliver2023_PMC.xml
+**Surface:** PMID 36779245 · `structured` · sentinel `clean` · PMID36779245_Oliver2023_PMC.xml
 **Priority:** **HIGH**
 **Why:** è la fonte di [[claim_registry_current#CLAIM 017]] (spettro WOREE↔SCAR12) e del `p = .0085` citato da [[claim_registry_current#CLAIM 033]]. Una lettura **completa** renderebbe lo spettro esportabile verso DisMech e darebbe al modulo condiviso l'evidenza che gli manca — oggi il routing verso entrambe le entry poggia su una claim che non può essere esportata.
 **Current status:** 🟡 **letto parzialmente** il 2026-08-04, receipt `FTR-20260804-36779245-01`, `evidence_depth: partial_fulltext_read`. Testo JATS letto per intero (abstract, introduzione, metodi, risultati, discussione, Tabelle 1 e 3); **le quattro figure sono disponibili solo come didascalie** e due supplementary non sono stati recuperati. Figura 4 *è* l'analisi di sopravvivenza e Figura 3 la mappa delle varianti: giudicarle dalla didascalia è il fallimento per cui esiste il valore `captions_only`. Tentativi falliti: pacchetto OA PMC (404), OA PDF (404), URL immagine `/bin/` (301 non risolto), endpoint PDF Europe PMC (404).
@@ -584,7 +584,7 @@ FT-030.
 riferimenti gene-diretti di [[paper_registry_current#PAPER 018]] (Oliver 2023) assenti da
 registry, coda e tracking log. *(Gli ID erano già nella tabella qui sotto; qui salgono sulla
 riga di identità, dove un dedup li può leggere.)*
-**Surface:** PMID 30094525 · `absent`  ·  PMID 35573960 · `absent`  ·  PMID 26345274 · `absent`  ·  PMID 17360458 · `pdf_only` · sentinella `SUSPECT` · PMID17360458_Aqeilan2007.pdf  ·  PMID 11719429 · `absent`
+**Surface:** PMID 30094525 · `absent`  ·  PMID 35573960 · `absent`  ·  PMID 26345274 · `absent`  ·  PMID 17360458 · `pdf_only` · sentinel `SUSPECT` · PMID17360458_Aqeilan2007.pdf  ·  PMID 11719429 · `absent`
 **Priority:** **MEDIA-ALTA** — sui primi due, **ALTA**.
 
 | PMID | Anno | Sede | Titolo | Perché |
@@ -661,7 +661,7 @@ ritardo profondo, retinopatia in 2 su 5.
 (riferimento 4 di [[paper_registry_current#PAPER 014]]). *Nessun PMID nelle fonti locali: la voce
 è pre-WWOX e assente dal seed PubMed WWOX, quindi il DOI è l'identificatore, non un ripiego.*
 **Title:** A new form of childhood onset, autosomal recessive spinocerebellar ataxia and epilepsy is localized at 16q21-q23
-**Surface:** `unjoined` — la voce dichiara solo un DOI; il corpus locale è indicizzato per PMID, quindi non c'è nulla a cui agganciarla.
+**Surface:** `unjoined` — This entry supplies a DOI only. The local corpus uses PMIDs and cannot join this record.
 **Priority:** **ALTA**
 **Why:** è **l'origine di SCAR12** — lo studio di linkage che definisce l'entità prima ancora
 che WWOX fosse identificato come il gene (Mallaret 2014). Tutto il polo mite dello spettro
@@ -675,7 +675,7 @@ senza aver visto il documento che la costituisce. Rilevante per
 
 ## FT-034
 **Papers:** DOI 10.1165/rcmb.2020-0145OC · DOI 10.7759/cureus.46216 · DOI 10.1002/ana.25619 ·
-**Surface:** `unjoined` — la voce dichiara solo un DOI; il corpus locale è indicizzato per PMID, quindi non c'è nulla a cui agganciarla.
+**Surface:** `unjoined` — This entry supplies a DOI only. The local corpus uses PMIDs and cannot join this record.
 DOI 10.1684/epd.2017.0924 · DOI 10.1007/s12035-023-03346-3 · DOI 10.21203/rs.3.rs-1682290/v1 —
 i restanti 6 riferimenti gene-diretti di [[paper_registry_current#PAPER 014]] ignoti a LEGEND.
 *(Come per `FT-032`: gli ID erano nella tabella, non sulla riga di identità. La nota sul metodo
@@ -782,7 +782,7 @@ complesso EJC/NMD.
 **Paper:** PMID 31340538 — Tochigi et al. 2019, *Int J Mol Sci* 20:3596
 **Title:** Loss of Wwox Causes Defective Development of Cerebral Cortex with Hypomyelination
 in a Rat Model of Lethal Dwarfism with Epilepsy
-**Surface:** PMID 31340538 · `structured` · sentinella `clean` · PMID31340538_Tochigi2019.xml
+**Surface:** PMID 31340538 · `structured` · sentinel `clean` · PMID31340538_Tochigi2019.xml
 **Priority:** **ALTA**
 **Why:** è il primario animale direttamente citato dalla review per sviluppo corticale e
 ipomielinizzazione. Il grafo lo usa già come ancora strutturale, ma non esiste ancora un
@@ -799,7 +799,7 @@ receipt `FTR-20260806-31340538-01`; dossier `fulltext_dossiers/PMID31340538.md`.
 **Paper:** PMID 17803050 — Suzuki et al. 2007, *Comparative Medicine* 57:360-369
 **Title:** Phenotypic characterization of spontaneously mutated rats showing lethal dwarfism
 and epilepsy
-**Surface:** PMID 17803050 · `pdf_only` · sentinella `SUSPECT` · PMID17803050_Suzuki2007.html, PMID17803050_Suzuki2007.pdf
+**Surface:** PMID 17803050 · `pdf_only` · sentinel `SUSPECT` · PMID17803050_Suzuki2007.html, PMID17803050_Suzuki2007.pdf
 **Priority:** **ALTA**
 **Why:** è il primo primario fenotipico del ratto `lde` e l'unico dei 30 riferimenti
 WWOX/modello/malattia-diretti di PMID 31340538 assente da paper registry, tracking log, batch
@@ -894,7 +894,7 @@ prova** sì.
 **Paper:** PMID 19500159 — Suzuki et al. 2009, *Genes Brain Behav* 8:650-660
 **Title:** A spontaneous mutation of the Wwox gene and audiogenic seizures in rats with
 lethal dwarfism and epilepsy
-**Surface:** PMID 19500159 · `pdf_only` · sentinella `clean` · PMID19500159_Suzuki2009.html, PMID19500159_Suzuki2009.pdf
+**Surface:** PMID 19500159 · `pdf_only` · sentinel `clean` · PMID19500159_Suzuki2009.html, PMID19500159_Suzuki2009.pdf
 **Priority:** **ALTA**
 **Why:** è il primario load-bearing per mappatura della delezione esone 9, mRNA/proteina e
 crisi audiogeniche del modello `lde`. `DL-MECH-026` usa già questi risultati ma il full text
@@ -939,7 +939,7 @@ poggia interamente su `FT-041`, non letto, il cui abstract riporta urea, creatin
 ## FT-043
 **Paper:** PMID 19936220 — Ludes-Meyers et al. 2009, *PLoS ONE* 4:e7775
 **Title:** Generation and characterization of mice carrying a conditional allele of the Wwox tumor suppressor gene
-**Surface:** PMID 19936220 · `structured` · sentinella `clean` · PMID19936220_Ludes-Meyers2009.pdf, PMID19936220_Ludes-Meyers2009_PMC.xml
+**Surface:** PMID 19936220 · `structured` · sentinel `clean` · PMID19936220_Ludes-Meyers2009.pdf, PMID19936220_Ludes-Meyers2009_PMC.xml
 **Priority:** **ALTA**
 **Why:** è il primario load-bearing per generazione, ricombinazione e fenotipo basale del
 modello knockout usato da PMID 30290271. Hussain 2019 importa quel protocollo e non rimisura
@@ -963,7 +963,7 @@ La catena prosegue verso il ratto *lde* (`FT-042`/`FT-041`). Vedi `DL-MECH-073` 
 ## FT-044
 **Paper:** PMID 33914858 — Repudi et al. 2021, *Brain* 144:3061–3077
 **Title:** Neuronal deletion of Wwox, associated with WOREE syndrome, causes epilepsy and myelin defects
-**Surface:** PMID 33914858 · `pdf_only` · sentinella `SUSPECT` · PMID33914858_Aqeilan2021.pdf
+**Surface:** PMID 33914858 · `pdf_only` · sentinel `SUSPECT` · PMID33914858_Aqeilan2021.pdf
 **Priority:** **ALTA**
 **Why:** è la fonte primaria di `CLAIM 003` (*consolidated baseline*) — ipomielinizzazione
 non-cell-autonoma da delezione neuronale di Wwox — e il sistema non ne ha mai avuto il testo
@@ -1216,7 +1216,7 @@ completo dell'intestazione, quindi decorarla la spezza. Trovato eseguendo
 > `FTR-20260806-33255508-01`, `DL-MECH-070`.
 
 **Paper:** PMID 24871327 — Iatan et al. 2014, *Circ Cardiovasc Genet* 7:491–504
-**Surface:** PMID 24871327 · `structured` · sentinella `clean` · PMID24871327_Iatan2014_PMC.html
+**Surface:** PMID 24871327 · `structured` · sentinel `clean` · PMID24871327_Iatan2014_PMC.html
 **Lettura completa**, receipt `FTR-20260810-24871327-01`, manifest
 [`PMID24871327.json`](deepdive_manifests/PMID24871327.json), 22 locator verbatim in
 [`PMID24871327_locators.md`](fulltext_dossiers/PMID24871327_locators.md). Superficie: PMC
@@ -1252,7 +1252,7 @@ a LEGEND, più due premesse esterne portanti non risolte a PMID (rif. 44 Lichten
 Timmins), elencate nella tabella qui sotto.
 *(Riga di identità riaperta il 2026-08-10: apriva con «i riferimenti gene-diretti di PMID
 24871327», e quel PMID è il paper **citante**, non un paper di questa voce.)*
-**Surface:** PMID 18974271 · `pdf_only` · sentinella `SUSPECT` · PMID18974271_Aqeilan2009.pdf  ·  PMID 15070730 · ~~`pdf_only` · sentinella `SUSPECT` · PMID15070730_Aqeilan2004.pdf~~ → `structured` · sentinella `clean` · **PMID15070730_Aqeilan2004_PMC.html** (il PDF resta a disco come `article_binary`, non usato come superficie di testo)  ·  PMID 24871327 · `structured` · sentinella `clean` · PMID24871327_Iatan2014_PMC.html
+**Surface:** PMID 18974271 · `pdf_only` · sentinel `SUSPECT` · PMID18974271_Aqeilan2009.pdf  ·  PMID 15070730 · ~~`pdf_only` · sentinel `SUSPECT` · PMID15070730_Aqeilan2004.pdf~~ → `structured` · sentinel `clean` · **PMID15070730_Aqeilan2004_PMC.html** (il PDF resta a disco come `article_binary`, non usato come superficie di testo)  ·  PMID 24871327 · `structured` · sentinel `clean` · PMID24871327_Iatan2014_PMC.html
 **Priority:** **MEDIA-ALTA** sui primi due; **ALTA** su `18974271`.
 
 > 🔴 **Il record di superficie di `15070730` era stantio, e nella direzione che costa.** Diceva
@@ -1311,7 +1311,7 @@ segnalata al primo passaggio. Gli ID erano già nel corpo — qui salgono dove u
 l'annotazione `**Surface:**`, possono leggerli. **La voce denuncia che questi paper non sono
 classificati: darle una riga di identità non li classifica, ma smette di renderli invisibili
 anche alla propria denuncia.**)*
-**Surface:** PMID 17575124 · `structured` · sentinella `clean` · PMID17575124_Aqeilan2007_PMC.html  ·  PMID 20530675 · `structured` · sentinella `clean` · PMID20530675_Kurek2010_PMC.html  ·  PMID 21318118 · `structured` · sentinella `clean` · PMID21318118_Drusco2011_PMC.xml  ·  PMID 22634283 · `structured` · sentinella `clean` · PMID22634283_McDonald2012_PMC.html  ·  PMID 23254685 · `structured` · sentinella `clean` · PMID23254685_Abdeen2013_PMC.html  ·  PMID 26256646 · `structured` · sentinella `clean` · PMID26256646_DelMare2015_PMC.xml  ·  PMID 27308416 · `structured` · sentinella `clean` · PMID27308416_AbuRemaileh2015_PMC.xml  ·  PMID 27308504 · `structured` · sentinella `clean` · PMID27308504_Hazan2015_PMC.xml  ·  PMID 27550453 · `structured` · sentinella `clean` · PMID27550453_DelMare2016_PMC.html  ·  PMID 27551470 · `structured` · sentinella `clean` · PMID27551470_Hazan2015_PMC.xml  ·  PMID 29724996 · `structured` · sentinella `clean` · PMID29724996_AbuRemaileh2018_PMC.xml  ·  PMID 30082886 · `structured` · sentinella `clean` · PMID30082886_Abdeen2018_PMC.xml  ·  PMID 30370248 · `structured` · sentinella `clean` · PMID30370248_Tanna2018_PMC.xml  ·  PMID 30755385 · `structured` · sentinella `clean` · PMID30755385_AbuRemaileh2019.pdf, PMID30755385_AbuRemaileh2019_PMC.xml  ·  PMID 31428585 · `structured` · sentinella `clean` · PMID31428585_Chang2019_PMC.xml  ·  PMID 32300104 · `structured` · sentinella `clean` · PMID32300104_Khawaled2020_PMC.xml  ·  PMID 34634460 · `structured` · sentinella `clean` · PMID34634460_Breton2021_PMC.xml  ·  PMID 34831305 · `structured` · sentinella `clean` · PMID34831305_Steinberg2021_PMC.xml  ·  PMID 42395553 · `structured` · sentinella `clean` · PMID42395553_PMC.xml  ·  PMID 42422765 · `structured` · sentinella `clean` · PMID42422765_Obeid2026_PMC.html
+**Surface:** PMID 17575124 · `structured` · sentinel `clean` · PMID17575124_Aqeilan2007_PMC.html  ·  PMID 20530675 · `structured` · sentinel `clean` · PMID20530675_Kurek2010_PMC.html  ·  PMID 21318118 · `structured` · sentinel `clean` · PMID21318118_Drusco2011_PMC.xml  ·  PMID 22634283 · `structured` · sentinel `clean` · PMID22634283_McDonald2012_PMC.html  ·  PMID 23254685 · `structured` · sentinel `clean` · PMID23254685_Abdeen2013_PMC.html  ·  PMID 26256646 · `structured` · sentinel `clean` · PMID26256646_DelMare2015_PMC.xml  ·  PMID 27308416 · `structured` · sentinel `clean` · PMID27308416_AbuRemaileh2015_PMC.xml  ·  PMID 27308504 · `structured` · sentinel `clean` · PMID27308504_Hazan2015_PMC.xml  ·  PMID 27550453 · `structured` · sentinel `clean` · PMID27550453_DelMare2016_PMC.html  ·  PMID 27551470 · `structured` · sentinel `clean` · PMID27551470_Hazan2015_PMC.xml  ·  PMID 29724996 · `structured` · sentinel `clean` · PMID29724996_AbuRemaileh2018_PMC.xml  ·  PMID 30082886 · `structured` · sentinel `clean` · PMID30082886_Abdeen2018_PMC.xml  ·  PMID 30370248 · `structured` · sentinel `clean` · PMID30370248_Tanna2018_PMC.xml  ·  PMID 30755385 · `structured` · sentinel `clean` · PMID30755385_AbuRemaileh2019.pdf, PMID30755385_AbuRemaileh2019_PMC.xml  ·  PMID 31428585 · `structured` · sentinel `clean` · PMID31428585_Chang2019_PMC.xml  ·  PMID 32300104 · `structured` · sentinel `clean` · PMID32300104_Khawaled2020_PMC.xml  ·  PMID 34634460 · `structured` · sentinel `clean` · PMID34634460_Breton2021_PMC.xml  ·  PMID 34831305 · `structured` · sentinel `clean` · PMID34831305_Steinberg2021_PMC.xml  ·  PMID 42395553 · `structured` · sentinel `clean` · PMID42395553_PMC.xml  ·  PMID 42422765 · `structured` · sentinel `clean` · PMID42422765_Obeid2026_PMC.html
 **Priority:** **ALTA** (è una perdita sistematica, non un singolo studio)
 
 **Ventidue full text locali con superficie strutturata XML/HTML non hanno una lettura
@@ -1384,7 +1384,7 @@ quando si dice "quanti sono classificati" è **0 su 21**, non 19.
 *Discrepanza interna in PMID 30755385, da risolvere alla fonte.*
 **Paper:** PMID 30755385 / DOI 10.1016/j.molmet.2019.01.010 — AbuRemaileh et al. 2019, *Mol Metab*
 **Title:** Loss of Wwox in skeletal muscle — ITT age discrepancy between Figure 2 caption and Methods
-**Surface:** PMID 30755385 · `structured` · sentinella `clean` · PMID30755385_AbuRemaileh2019.pdf, PMID30755385_AbuRemaileh2019_PMC.xml
+**Surface:** PMID 30755385 · `structured` · sentinel `clean` · PMID30755385_AbuRemaileh2019.pdf, PMID30755385_AbuRemaileh2019_PMC.xml
 **Priority:** **MEDIA**
 **Why:** la didascalia della Figura 2 data l'ITT a **10 mesi**, la sezione Methods 4.4 a **6
 mesi**. Non è una svista tipografica indifferente: l'insulin tolerance test è la misura da cui
@@ -1407,7 +1407,7 @@ a non essere risolta, non la lettura.
 *🔴 `INFERENZA`: il tessuto di misura non è il tessuto di necessità.*
 **Papers:** PMID 24871327 · PMID 34747138 · PMID 30755385 — le tre fonti che la sostengono
 **Title:** Un fenotipo misurato nel sangue o a livello sistemico non identifica il tessuto in cui la lesione causale risiede
-**Surface:** PMID 24871327 · `structured` · sentinella `clean` · PMID24871327_Iatan2014_PMC.html  ·  PMID 34747138 · `structured` · sentinella `clean` · PMID34747138_Repudi2021_PMC.xml  ·  PMID 30755385 · `structured` · sentinella `clean` · PMID30755385_AbuRemaileh2019.pdf, PMID30755385_AbuRemaileh2019_PMC.xml
+**Surface:** PMID 24871327 · `structured` · sentinel `clean` · PMID24871327_Iatan2014_PMC.html  ·  PMID 34747138 · `structured` · sentinel `clean` · PMID34747138_Repudi2021_PMC.xml  ·  PMID 30755385 · `structured` · sentinel `clean` · PMID30755385_AbuRemaileh2019.pdf, PMID30755385_AbuRemaileh2019_PMC.xml
 **Priority:** **ALTA** (è una regola di lettura, non un singolo studio)
 **Epistemic status:** **`INFERENZA`** — convergenza di tre osservazioni indipendenti, mai
 dimostrata come principio nel contesto WWOX. Non è `DATO` e non va citata come tale.

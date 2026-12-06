@@ -1,0 +1,24 @@
+## b1 raw current  columns: pA | CTL mean | KO mean | KO-CTL | Welch t, df, p if bars=SEM | same if bars=SD
+40 10 0 -10 | t=-1.00 df=4.0 p=0.37 | t=-2.24 df=4.0 p=0.09
+60 21 8.5 -12.5 | t=-0.63 df=5.6 p=0.55 | t=-1.44 df=5.3 p=0.21
+80 32 11 -21 | t=-0.81 df=5.2 p=0.45 | t=-1.84 df=5.0 p=0.12
+100 41 19 -22 | t=-0.72 df=5.0 p=0.51 | t=-1.62 df=4.8 p=0.17
+120 51 33 -18 | t=-0.47 df=5.0 p=0.66 | t=-1.06 df=4.9 p=0.34
+140 59 43 -16 | t=-0.36 df=5.2 p=0.73 | t=-0.82 df=5.0 p=0.45
+160 70 57 -13 | t=-0.26 df=5.4 p=0.80 | t=-0.59 df=5.1 p=0.58
+180 79 69 -10 | t=-0.18 df=5.4 p=0.87 | t=-0.40 df=5.2 p=0.70
+200 87 83 -4 | t=-0.07 df=5.4 p=0.95 | t=-0.15 df=5.2 p=0.89
+220 95 98 3 | t=0.05 df=5.4 p=0.96 | t=0.11 df=5.1 p=0.92
+240 98 114 16 | t=0.25 df=5.6 p=0.81 | t=0.57 df=5.3 p=0.59
+260 109 127 18 | t=0.25 df=5.5 p=0.81 | t=0.56 df=5.2 p=0.60
+280 118 140 22 | t=0.29 df=5.6 p=0.78 | t=0.65 df=5.3 p=0.54
+## b2 from rheobase  columns: pA | CTL mean | KO mean | KO-CTL | Welch t, df, p if bars=SEM | same if bars=SD
+20 14 18 4 | t=0.35 df=7.3 p=0.74 | t=0.80 df=6.9 p=0.45
+40 29 36 7 | t=0.40 df=5.5 p=0.70 | t=0.91 df=5.3 p=0.40
+60 41 52 11 | t=0.46 df=5.3 p=0.66 | t=1.05 df=5.1 p=0.34
+80 52 64 12 | t=0.43 df=5.4 p=0.69 | t=0.96 df=5.2 p=0.38
+100 64 76 12 | t=0.35 df=5.3 p=0.74 | t=0.79 df=5.1 p=0.47
+120 74 93 19 | t=0.47 df=5.7 p=0.66 | t=1.06 df=5.4 p=0.33
+140 82 106 24 | t=0.52 df=5.6 p=0.62 | t=1.18 df=5.4 p=0.29
+b2 140 pA, bars read as SEM : pooled SD 72 Hz; minimum detectable difference about 136 Hz (control mean 82 Hz)
+b2 140 pA, bars read as SD : pooled SD 31 Hz; minimum detectable difference about 60 Hz (control mean 82 Hz)

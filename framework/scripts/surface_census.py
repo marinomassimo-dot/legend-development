@@ -534,10 +534,10 @@ PRIORITY_FIELD = re.compile(r"^\*\*(?:Priority|Priorità):\*\*", re.M)
 def surface_note(body: str, census: Census) -> str:
     pmids, _dois, state = entry_identity(body)
     if state == "not_an_article":
-        return "**Surface:** `n/a` — non è un articolo, non c'è superficie da censire.\n"
+        return "**Surface:** `n/a` — This entry has no article to catalogue.\n"
     if not pmids:
-        return ("**Surface:** `unjoined` — la voce dichiara solo un DOI; il corpus locale è "
-                "indicizzato per PMID, quindi non c'è nulla a cui agganciarla.\n")
+        return ("**Surface:** `unjoined` — This entry supplies a DOI only. The local corpus uses PMIDs "
+                "and cannot join this record.\n")
     index = {paper.pmid: paper for paper in census.papers}
     parts = []
     for pmid in pmids:
@@ -548,7 +548,7 @@ def surface_note(body: str, census: Census) -> str:
         verdict = census.sentinel.get(pmid, ("", ""))[0]
         clause = f"PMID {pmid} · `{paper.surface}`"
         if verdict:
-            clause += f" · sentinella `{verdict}`"
+            clause += f" · sentinel `{verdict}`"
         files = ", ".join(name for name, _kind in paper.surfaces)
         parts.append(clause + (f" · {files}" if files else ""))
     return "**Surface:** " + "  ·  ".join(parts) + "\n"

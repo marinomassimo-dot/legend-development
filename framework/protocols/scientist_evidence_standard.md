@@ -350,7 +350,7 @@ Keep `proposition`, `epistemic_type`, `evidence_relation`, `source_id`, `snippet
   distinctions have already produced corrections in this corpus. They are enum values, not
   prose.
 - **R7 — Nothing in this contract is satisfied by an abstract.** Unchanged from the corpus
-  rule. *Un abstract non è una lettura.*
+  rule. *An abstract does not count as a full-text read.*
 
 ### 5.5 What this costs, and when it is paid
 
