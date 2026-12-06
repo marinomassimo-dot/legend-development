@@ -19,6 +19,7 @@
 | Reading notes | `advisor_pilot_20261113/brainstorm_20261116/it_adv566_20261206/complete_read_p318_20261206/READING_NOTES_P318.md` | `.../complete_read_p372_20261206/READING_NOTES_P372.md` |
 | Registry | **new `PAPER 572`** (no PAPER record existed; the identifier was only `CORPUS P318`) | existing **`PAPER 138`** amended (evidence depth line, Role line); `CORPUS P372` points to it |
 
+Delegate read-back (`session_model_census.py`, delegation_budget section 6): P318 producer asked sonnet/medium, read back medium x39 turns, output 40,953 tokens, cache read 3,881,742; P372 producer asked sonnet/medium, read back medium x63 turns, output 71,805 tokens, cache read 9,031,100.
 SOURCE_FIRST caveat (P318): the permitted `fulltext_receipts.py status` call printed earlier receipts' evidence text before the XML was opened; disclosed in the notes. The P372 brief forbade that call before the first pass.
 Receipt precision: `analysis_time_precision: date_only` for both. Figure values are read by eye from 750-pixel images and are approximate.
 
