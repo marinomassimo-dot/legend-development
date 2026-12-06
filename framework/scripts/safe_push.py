@@ -67,7 +67,7 @@ remote name and walk the whole push workflow (2026-09-24; nothing was published)
      `LEGEND_SAFE_PUSH_MIN_FREE_GB` overrides the threshold (tests, or an operator who knows better). Read-only; an unreadable filesystem does not refuse.
 
   13. Landing suites (THE DEFAULT under `--serialize` since 2026-11-25, ADV; `--landing-suites` asks by name, also without `--serialize`): after the merge and any regeneration, before the gate, the suites that
-     `landing_suites.py` selects for the paths this push adds to the branch are run one by one and printed (`LANDING-SUITE PASS|RED|TIMEOUT <entry>`). A suite this push turns red REFUSES the push: a red one is rerun
+     `landing_suites.py` selects for the paths this push adds to the branch are run, up to `LANDING_JOBS` (8) at once in the suite clone and one by one in the worktree or in a waiter's early check, and printed in the order of the selection (`LANDING-SUITE PASS|RED|TIMEOUT <entry>`). A suite this push turns red REFUSES the push: a red one is rerun
      in a throwaway shared clone of the remote tip, and only a failing test line that is not there refuses (a suite already red on the tip prints `PRE-EXISTING RED` with the failing tests and the push goes on, the §21d wording "turns no green
      suite red"). A selection that cannot be built is said and does not refuse. `--no-landing-suites` (with `--serialize`) skips them and adds an empty commit carrying the trailer `Landing-Suites: skipped
      (--no-landing-suites)`, so the skip is in the published history. This holds the landing lock for as long as the suites take (95 s for an 8-suite selection on 2026-11-25). A selection is not the release battery.
@@ -104,6 +104,7 @@ Usage: safe_push.py <remote> [<branch>] [--expect-sha <rev>] [--serialize [--loc
 """
 from __future__ import annotations
 import atexit, contextlib, fcntl, importlib.util, os, shutil, signal, subprocess, sys, tempfile, threading, time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -489,17 +490,31 @@ def landing_selection(base: str) -> list[str] | None:
         sys.dont_write_bytecode = wrote_bytecode
 
 
-def landing_check(base: str, picked: list[str], where: Path, yield_now=None) -> str:
-    """Run `picked` in `where`. Returns '' when nothing this push turns red, else the refusal text. With `yield_now`, give up ('', said) once it is true."""
+LANDING_JOBS = 8   # suites run together in the suite clone (2026-12-06, measured: 85 s against 163 s, 90 against 142, 217 against 462; verdicts identical on four selections, no file left behind)
+
+
+def landing_check(base: str, picked: list[str], where: Path, yield_now=None, jobs: int = 1) -> str:
+    """Run `picked` in `where`. Returns '' when nothing this push turns red, else the refusal text. With `yield_now`, give up ('', said) once it is true.
+    With `jobs` above 1 (only for the throwaway suite clone, and never together with `yield_now`) up to that many suites run at once: they are separate processes on separate files, each writes
+    to its own temporary folders, and the verdict of each is the same as run alone. The lines are printed in the order of the selection."""
     reds: dict[str, set[str]] = {}
-    for entry in picked:
-        word, failing, why, seconds = ("YIELDED", set(), "", 0.0) if yield_now and yield_now() else _run_suite(entry, where, yield_now)
-        if word == "YIELDED":
-            print(f"EARLY CHECK stopped at {entry}: the lock came free; the full selection runs under it", flush=True)
-            return ""
+
+    def said(entry: str, word: str, failing: set[str], why: str, seconds: float) -> None:
         if word != "PASS":
             reds[entry] = failing
         print(f"LANDING-SUITE {word} {entry} ({seconds:.0f}s)" + (f": {why[:200]}" if why else ""), flush=True)
+
+    if jobs > 1 and len(picked) > 1 and not yield_now:
+        with ThreadPoolExecutor(max_workers=min(jobs, len(picked))) as pool:
+            for entry, outcome in zip(picked, pool.map(lambda e: _run_suite(e, where), picked)):
+                said(entry, *outcome)
+    else:
+        for entry in picked:
+            word, failing, why, seconds = ("YIELDED", set(), "", 0.0) if yield_now and yield_now() else _run_suite(entry, where, yield_now)
+            if word == "YIELDED":
+                print(f"EARLY CHECK stopped at {entry}: the lock came free; the full selection runs under it", flush=True)
+                return ""
+            said(entry, word, failing, why, seconds)
     new: dict[str, list[str]] = {}
     if reds:
         before = _red_at_base(base, reds)
@@ -545,7 +560,7 @@ def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> s
                     views_job.get()
                     gate_job.get()
                 suites_from = time.time()
-                refusal = landing_check(base, picked, clone or ROOT)
+                refusal = landing_check(base, picked, clone or ROOT, jobs=LANDING_JOBS if clone is not None else 1)
                 suites_s = time.time() - suites_from
                 if clone is not None:
                     dirty = run("git", "-C", str(clone), "status", "--porcelain").stdout.strip()
