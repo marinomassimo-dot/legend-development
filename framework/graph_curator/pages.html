@@ -2,6 +2,7 @@
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color:#172e28;background:#f6f7f3}*{box-sizing:border-box}body{margin:0}header,main,footer{padding:1rem max(5vw,calc((100vw - 1100px)/2))}header{background:#163d33;color:white;display:flex;gap:2rem;align-items:center}header a{color:white}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.12}h1{font-size:clamp(2.4rem,6vw,4.3rem);margin:1.4rem 0 .5rem}h2{font-size:1.7rem}a{color:#135e4b;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:12px;margin:1.4rem 0}nav a,button{background:#195843;color:white;padding:.65rem 1.05rem;border:0;border-radius:4px;font:inherit;cursor:pointer}label,input{font:inherit}input{padding:.6rem;width:min(100%,24rem)}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2rem}table{width:100%;border-collapse:collapse;background:white}th,td{text-align:left;padding:.5rem .7rem;border-bottom:1px solid #d9e2d9}tbody th{font-weight:500}thead th{font-size:.83rem}footer{margin-top:2rem}.routes{display:grid;gap:.5rem}.routes details{padding:.6rem .85rem;border:1px solid #c3d5cb;background:white}.routes summary{cursor:pointer;font-weight:600}small{color:#405d52}p{max-width:78ch}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #cc7800;outline-offset:2px}
 .cols section{min-width:0}
+.cols button{margin-top:.7rem}
 .cols th{overflow-wrap:anywhere}
 @media(max-width:480px){.cols th,.cols td{padding:.45rem .28rem}}
 </style></head><body><header><b>LEGEND</b><a href="../">Dashboard</a></header><main><h1>Atlante della conoscenza</h1>
@@ -12,4 +13,41 @@
 <form action="catalogo.html" method="get"><label for="source-query">Cerca una fonte, un registro o un identificativo</label><br><input id="source-query" name="q" type="search" placeholder="PMID, MDT, composto o nome del registro" required> <button type="submit">Cerca nelle fonti</button></form><h2>Orientarsi nella ricerca</h2><div class="routes">ORIENTATION_LINKS</div><h2>Graduatorie SCI_CODEX</h2><p>Giro ROUND_NUMBER, scenario base. Ciascun composto ha una valutazione per epilessia post-spasmi e una per sviluppo. Apri il nome per leggere il motivo del punteggio, il limite principale e la prova che potrebbe cambiare la priorità. Lo score esprime una priorità di ricerca.</p>
 <p><strong>QUALIFICATIONS</strong></p><label for="term">Cerca un composto nelle graduatorie</label><br><input id="term" type="search" placeholder="Nome del composto"><span role="status" id="count"></span>
 <div class="cols">RANKING_TABLES</div></main><footer><a href="verifiche.html">Verifiche del curatore</a> · <a href="orientamento.json">Orientamento per gli agenti</a> · <a href="indice.json">Indice strutturato dei composti</a></footer>
-<script>const term=document.getElementById('term');term.oninput=()=>{const q=term.value.toLocaleLowerCase().trim();let count=0;for(const r of document.querySelectorAll('tbody tr')){r.hidden=!r.querySelector('th').textContent.toLocaleLowerCase().includes(q);if(!r.hidden)count++}document.getElementById('count').textContent=' · '+count+' valutazioni'};</script></body></html>
+<script>
+const term = document.getElementById('term');
+const previewSize = 5;
+const groups = Array.from(document.querySelectorAll('.cols section'), (section, i) => {
+  const table = section.querySelector('table');
+  const rows = Array.from(table.tBodies[0].rows);
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  table.id = 'ranking-' + i;
+  toggle.setAttribute('aria-controls', table.id);
+  section.append(toggle);
+  const group = {rows, toggle, expanded: false, title: section.querySelector('h2').textContent};
+  toggle.onclick = () => {
+    group.expanded = !group.expanded;
+    updateRankings();
+  };
+  return group;
+});
+function updateRankings() {
+  const query = term.value.toLocaleLowerCase().trim();
+  let matches = 0;
+  for (const group of groups) {
+    group.rows.forEach((row, index) => {
+      const name = row.querySelector('th').textContent.toLocaleLowerCase();
+      row.hidden = query ? !name.includes(query) : !group.expanded && index >= previewSize;
+      if (!row.hidden) matches++;
+    });
+    group.toggle.hidden = Boolean(query) || group.rows.length <= previewSize;
+    group.toggle.setAttribute('aria-expanded', String(group.expanded));
+    group.toggle.textContent = group.expanded ? 'Mostra i primi ' + previewSize : 'Mostra tutti i ' + group.rows.length + ' composti';
+    group.toggle.setAttribute('aria-label', group.toggle.textContent + ' · ' + group.title);
+  }
+  document.getElementById('count').textContent = query ? ' · ' + matches + ' valutazioni' : '';
+}
+term.addEventListener('input', updateRankings);
+window.addEventListener('pageshow', updateRankings);
+updateRankings();
+</script></body></html>
