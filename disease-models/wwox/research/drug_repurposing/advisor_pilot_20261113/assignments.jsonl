@@ -1098,3 +1098,6 @@
 {"assessment": "HOST", "id": "ADV-560", "key": "new-wwox-missense-f237l-case-report-pmid-43135548-read-and-place-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T14:17:32Z"}
 {"assessment": "HOST", "id": "ADV-561", "key": "atlante-pilota-pv-axis-source-side-what-is-measured-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T17:19:33Z"}
 {"assessment": "HOST", "id": "ADV-562", "key": "atlante-pilota-pv-axis-consumer-side-what-comparisons-assume-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T17:19:33Z"}
+{"assessment": "HOST", "id": "ADV-563", "key": "gse158684-third-inhibitory-assignment-pvalb-direction-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T18:05:53Z"}
+{"assessment": "HOST", "id": "ADV-564", "key": "breton-2021-supplement-second-reading-s4-interneuron-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T18:05:53Z"}
+{"assessment": "HOST", "id": "ADV-565", "key": "sodium-channel-use-dependence-fast-spiking-vs-pyramidal-published-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T18:05:53Z"}
