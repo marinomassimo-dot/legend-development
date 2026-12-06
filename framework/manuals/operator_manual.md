@@ -1,342 +1,261 @@
 # Operator manual — running LEGEND
 
-> **Public edition — de-identified, generic.** The day-to-day operating guide: session types, what to load, which mode to declare, when a batch commit is allowed, and the safety gates around it. It contains method only — no individual, no clinical content, no case history. Paths refer to the public three-layer structure (`framework/`, `disease-models/<disease>/`); the private N-of-1 overlay is not part of this repository. Preserved in its original language: it is the working text the system is actually run from. **Not medical advice.**
+> **Public edition — de-identified, generic.** The day-to-day operating guide: session types, what to load, which mode to declare, when a batch commit is allowed, and the safety gates around it. It contains method only — no individual, no clinical content, no case history. Paths refer to the public three-layer structure (`framework/`, `disease-models/<disease>/`); the private N-of-1 overlay is not part of this repository. **Not medical advice.**
 
 ---
 
 # OPERATOR_MANUAL.md
-# Guida operativa unica — Sistema LEGEND
+# Operating guide for LEGEND
 # Version: v1.1 — freeze-ready
 
 ---
 
-## SCOPO
+## Purpose
 
-Ridurre al minimo il carico operativo mantenendo la massima qualità del sistema.
+Keep operational effort as low as possible while maintaining system quality.
 
-> Legend pensa
-> L'operatore esegue operazioni semplici, chiare e verificabili
+> LEGEND reasons through the work. The operator performs clear, simple, verifiable steps.
 
 ---
 
-# 1. MODALITÀ DI SESSIONE
+# 1. Session profiles
 
-Scegliere e dichiarare `SESSION_PROFILE` in base al **compito**, non al ruolo o al runtime.
-I profili sono `HARNESS`, `MINIMAL`, `STANDARD`, `FULL`. Senza un compito definito usare
-`MINIMAL`; un compito misto applica anche il profilo scientifico prima del lavoro scientifico.
-Se il compito cambia, caricare il contesto del nuovo profilo prima di procedere.
+Choose and declare `SESSION_PROFILE` based on the task. The profiles are `HARNESS`, `MINIMAL`, `STANDARD` and `FULL`. Use `MINIMAL` when the task is unspecified. A mixed task applies the relevant scientific profile before starting scientific work. Load the new profile's context if the task changes.
 
-## 1.0 SESSIONE HARNESS — manutenzione tecnica
+## 1.0 HARNESS session — technical maintenance
 
-**Quando**
-- codice, test, documentazione, skill, governance o strumenti, senza analisi scientifica
+**When to use**
+- Code, tests, documentation, skills, governance or tools, with work limited to technical maintenance.
 
-**Caricare**
-- catena iniziale di `AGENTS.md` / `CLAUDE.md`: manifest di stato, istruzioni e governance,
-  contratto del ruolo assegnato, indice dei protocolli e skill di avvio/chiusura richieste
-- file di implementazione, protocolli e test pertinenti al compito
-- registri scientifici solo se necessari all'ispezione tecnica: cercare gli identificativi
-  o la struttura interessata e leggere i record/sezioni completi pertinenti; ampliare la
-  lettura se la dipendenza lo richiede, senza un tetto che nasconda il contesto necessario
+**Load**
+- The startup chain in `AGENTS.md` and `CLAUDE.md`, including the state manifest, instructions and governance, assigned role contract, protocol index and required startup and closing skills.
+- Implementation files, protocols and tests relevant to the task.
+- Scientific registries only when required for technical inspection. Find the relevant identifiers or structure and read the complete relevant records or sections. Expand the reading as far as the dependency requires.
 
-**Verificare**
-- LINT strutturale anche in questo profilo: il programma legge i file dal disco, senza
-  riversarli nel contesto del modello; non equivale ad averli letti scientificamente
-- controlli e regressioni richiesti da `LEGEND_CORE.md` §21e
+**Verify**
+- Run structural LINT. The program reads files from disk without loading their contents into the model context. Scientific reading requires a separate pass.
+- Run the checks and regressions required by `LEGEND_CORE.md` §21e.
 
-Una manutenzione del validatore o una ricerca tecnica non attesta una lettura scientifica.
-Prima di analizzare un paper, formulare conclusioni o propagare evidenze, passare al profilo
-scientifico pertinente e caricarne il contesto. Le letture full-text, i receipt, i locator e
-`BATCH_COMMIT` conservano i propri obblighi; il profilo non li sostituisce.
+Before analyzing a study, reaching scientific conclusions or propagating evidence, switch to the relevant scientific profile and load its context. Full-text reads, receipts, locators and `BATCH_COMMIT` follow their own requirements.
 
-## 1.1 SESSIONE MINIMA — veloce
+## 1.1 MINIMAL session — focused work
 
-**Quando**
-- triage paper
-- analisi singola
-- insight locale
+**When to use**
+- Study triage.
+- A single analysis.
+- A local finding.
 
-**Caricare**
-- Per orientamento, discovery e ranking WWOX il ricercatore può consultare il [grafo scientifico](scientific_graph.md) in qualsiasi momento o seguire una pista esterna.
-  Aprire il record intero per verificare contesto, prove contrarie e decisioni.
-  Caricare modello e claim registry per intero quando il confronto richiede lo stato globale.
-  Nel [benchmark storico](../eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/I3_DECISION.md)
-  il recupero per PMID lasciava fuori claim pertinenti. Una ricerca vuota o un singolo percorso
-  del grafo non attestano completezza. La prima lettura di una fonte segue l'ordine sotto.
-- `paper_registry_current.md` e `literature_tracking_log_current.md` **per record, non per
-  intero**: 402 KB + 480 KB il 2026-09-11, che crescono a ogni commit. I record pertinenti si
-  ottengono interi con
+**Load**
+- For WWOX orientation, discovery and ranking, researchers can consult the [scientific graph](scientific_graph.md) at any point or follow an external lead. Open the complete record to verify context, counterevidence and decisions. Load the working model and claim registry in full when comparing against the overall state. In the [historical benchmark](../eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/I3_DECISION.md), PMID retrieval omitted relevant claims. Empty searches and individual graph paths have limited coverage. Follow the order below for the first read of a source.
+- Retrieve `paper_registry_current.md` and `literature_tracking_log_current.md` **by record**. They were 402 KB and 480 KB on 2026-09-11 and grow with each commit. Retrieve complete records with:
 
   ```bash
   python3 framework/scripts/registry_records.py get --pmid <PMID> --hops 1
   ```
 
-  che distingue l'identità del record dalle menzioni incidentali, restituisce ogni record intero
-  con percorso, identificativo e digest, risolve i collegamenti dichiarati, nomina ambiguità,
-  link irrisolti e ciò che ha escluso, e **non dichiara mai completezza scientifica quando non
-  trova nulla**. Un risultato vuoto esce con codice diverso da zero e lo dice a parole.
-- **Quando si caricano.** Se il compito è la prima lettura di una fonte (`context_policy:
-  SOURCE_FIRST`, [`fulltext_read_receipt.md`](../protocols/fulltext_read_receipt.md#before-reading-context-policy)),
-  i file sopra non entrano nel contesto all'avvio: prima della fonte bastano
-  `paper_packet.py packet --pmid <PMID>`, la domanda o la lente dichiarata e i fatti di integrità;
-  i file sopra si caricano **dopo** il primo passaggio, al confronto. Nulla si perde: cambia il
-  momento, non il contenuto.
+  The command distinguishes record identity from incidental mentions. It returns each full record with its path, identifier and digest, resolves declared links and reports ambiguities, unresolved links and exclusions. Empty results return a nonzero exit code and an explicit message, leaving scientific completeness unestablished.
+- For a first read (`context_policy: SOURCE_FIRST`, [full-text reading receipt](../protocols/fulltext_read_receipt.md#before-reading-context-policy)), begin with `paper_packet.py packet --pmid <PMID>`, the stated question or analytical lens and the source integrity facts. Load the registries for comparison **after** the initial pass through the source.
 
-**Non fare**
-- no meta
-- no commit
-- no research layer
+**Scope**
+- Omit meta, commits and the research layer in this profile.
 
 ---
 
-## 1.2 SESSIONE STANDARD — lavoro reale
+## 1.2 STANDARD session — scientific work
 
-**Quando**
-- nuovi paper rilevanti
-- insight strutturati
+**When to use**
+- Relevant new studies.
+- Structured findings.
 
-**Caricare**
-- Per una domanda di ricerca iniziare dal grafo (§1.1). Aprire modello e claim registry per intero per un confronto globale o una modifica scientifica.
-- `paper_registry_current.md` e `literature_tracking_log_current.md` **per record** —
-  `registry_records.py get`, come in § 1.1; ampliare con `--hops 2` o con `--theme` quando il
-  confronto apre una domanda nuova, ed è un ampliamento esplicito, non un preload
-- meta_index
-- meta rilevanti (solo quelle coinvolte)
-- tutto quanto sopra, per una prima lettura, **dopo** il primo passaggio sulla fonte, come in § 1.1
+**Load**
+- For a research question, start with the graph (§1.1). Open the full working model and claim registry for a global comparison or scientific modification.
+- Retrieve `paper_registry_current.md` and `literature_tracking_log_current.md` **by record** with `registry_records.py get`, as in §1.1. Use `--hops 2` or `--theme` if comparison raises a new question. Expand the context explicitly at that point.
+- The meta index and relevant meta files.
+- For a first read, load the above material **after** the initial pass through the source as in §1.1.
 
-**Fare**
-- aggiornare claim
-- aggiornare meta
+**Do**
+- Update claims.
+- Update meta.
 
 ---
 
-## 1.3 SESSIONE FULL — commit
+## 1.3 FULL session — commit
 
-**Quando**
-- fine ciclo
-- nuova meta
-- cambio modello
+**When to use**
+- End of a cycle.
+- New meta.
+- A change to the model.
 
-**Caricare**
-- tutti i file (tutti i layer). È l'unico profilo in cui il caricamento integrale dei due
-  registri grandi è la scelta giusta: la propagazione di un `BATCH_COMMIT` tocca record che
-  nessuna query conosce in anticipo. Fuori da questo profilo, il caricamento integrale è un
-  costo senza una domanda.
+**Load**
+- Every file across all layers. FULL requires both large registries in full because propagation of a `BATCH_COMMIT` affects records that queries alone cannot identify in advance. Use selective record retrieval in other profiles.
 
-**Fare**
-- commit completo
-- propagation checklist
+**Do**
+- Complete the commit.
+- Apply the propagation checklist.
 
 ---
 
-## REGOLA
+## Profile selection
 
-> Non tutte le sessioni devono essere FULL
-
----
-
-# 2. FILE DA USARE (PRATICA)
-
-## Core scientifico (MINIMAL / STANDARD / FULL; per HARNESS vedere §1.0)
-- Modello e claim registry: ingresso dal grafo per orientamento e ricerca mirata; lettura integrale per verifica globale e FULL.
-- paper_registry_current.md — **per record** (`registry_records.py get`), intero solo in FULL
-  > Quale strumento risponde a quale domanda: [`framework/scripts/README.md`](../scripts/README.md).
-  > 🔴 I due registri grandi non si leggono mai con `grep`: un frammento perde il caveat due righe
-  > sotto, non distingue `identity` da `mention` e non nomina alcun commit.
-- literature_tracking_log_current.md — **per record**, intero solo in FULL
-
-> I due registri grandi restano integri su disco e canonici: il recupero selettivo non li
-> riassume, non li riscrive e non crea un secondo registro. Ogni risposta è ricavata dal file
-> corrente al momento della chiamata e porta il digest della fonte, così una citazione
-> invecchiata è rilevabile.
-
-## Meta (quando serve)
-- meta_index_current.md
-- meta_*.md rilevanti
-
-## Research (avanzato)
-- research_lines_current.md
-- research_candidates_current.md
-- full_text_queue_current.md
+> Reserve FULL for work that requires its scope.
 
 ---
 
-# 3. GESTIONE FILE (ANDROID)
+# 2. Files to use
 
-## Struttura consigliata
+## Scientific core (MINIMAL / STANDARD / FULL. See §1.0 for HARNESS.)
+- Working model and claim registry. Use the graph to orient and search. Read the full files for global verification or a FULL session.
+- `paper_registry_current.md`. Retrieve complete records with `registry_records.py get`. Load the entire file in FULL.
+  > See [framework/scripts/README.md](../scripts/README.md) for tool selection.
+  > 🔴 Read the two large registries through the record tool. A `grep` fragment can omit adjacent caveats, conflate `identity` with `mention` and omit the commit.
+- `literature_tracking_log_current.md`. Retrieve complete records. Load the entire file in FULL.
 
-Cartella unica:
+> Both large registries remain canonical on disk. Selective retrieval derives each response from the current file at the time of the request and reports its source digest, so a stale citation is detectable.
 
-`WWOX_LEGEND/`
+## Meta, as needed
+- `meta_index_current.md`
+- The relevant `meta_*.md` files.
 
-Dentro: tutti i .md del sistema
-
----
-
-## Se parti da file sparsi
-
-Su Android:
-
-1. Apri File Manager
-2. Crea cartella → `WWOX_LEGEND`
-3. Sposta dentro tutti i file uno a uno
-
----
-
-## Regola critica
-
-> NON usare i file dai "recenti" senza verificarli
+## Research, advanced use
+- `research_lines_current.md`
+- `research_candidates_current.md`
+- `full_text_queue_current.md`
 
 ---
 
-# 4. DOPO UN COMMIT
+# 3. File management on Android
 
-Quando Legend produce output:
+## Suggested structure
 
-## Passaggi
-
-1. Scarica file (finisce in Download)
-2. Apri file
-3. Usa "Sposta" o "Copia in"
-4. Spostalo in `WWOX_LEGEND`
-5. Sovrascrivi file esistente
+Keep all of the system's Markdown files in one folder, `WWOX_LEGEND/`.
 
 ---
 
-## Regola
+## Starting with files in separate locations
 
-> Devi sostituire il file vecchio, non tenerli entrambi
+On Android:
+
+1. Open File Manager.
+2. Create the `WWOX_LEGEND` folder.
+3. Move each file into it.
 
 ---
 
-# 5. ERRORI DA EVITARE
+## File selection
 
-## Priorità reale
+> Verify files selected from Recents before using them.
 
-### 1. Versione sbagliata (più pericoloso)
-Carichi file vecchio dai recenti → sistema corrotto
+---
 
-### 2. File duplicati
-Esempi:
+# 4. After a commit
+
+When LEGEND produces output:
+
+1. Download the file. It appears in Downloads.
+2. Open it.
+3. Choose Move or Copy to.
+4. Select `WWOX_LEGEND`.
+5. Overwrite the existing file.
+
+---
+
+## Replacement
+
+> Replace the previous file with the new version.
+
+---
+
+# 5. Errors to avoid
+
+## In priority order
+
+### 1. Wrong version
+Loading an old file from Recents can corrupt the system state.
+
+### 2. Duplicate files
+Examples:
 - file (1).md
 - file_new.md
 
-### 3. File aggiornati lasciati in Download
-Non vengono usati → sistema disallineato
+### 3. Updates left in Downloads
+The system continues reading an older copy and falls out of sync.
 
-### 4. Commit parziale applicato
-Solo alcuni file aggiornati → incoerenza
+### 4. Partial commit
+Updating only some files creates inconsistencies.
 
-### 5. Editing manuale fuori sistema
-Modifichi file ma non lo ricarichi
+### 5. Manual edits outside the system
+The system cannot use an updated file until it is reloaded.
 
 ---
 
-# 6. CHECK PRIMA DI SESSIONE FULL
+# 6. Checks before a FULL session
 
 ## CURRENT
-- tutti presenti
-- nessun duplicato
+- Confirm all files are present.
+- Check for duplicates.
 
 ## META
-- coerenti con meta_index
+- Confirm consistency with the meta index.
 
-Come verificare (Android):
-1. Apri `meta_index_current.md`
-2. Leggi i nomi delle meta attive
-3. Vai nella cartella `WWOX_LEGEND/`
-4. Verifica che ogni file meta esista davvero
+On Android:
 
-❗ Se una meta è nel file ma non nella cartella → incoerenza
+1. Open `meta_index_current.md`.
+2. Read the names of the active meta files.
+3. Go to `WWOX_LEGEND/`.
+4. Confirm each listed meta file exists.
+
+A missing file listed in the meta index indicates an inconsistency.
 
 ## FILESYSTEM
-- uso cartella corretta
-- no file da Download
+- Use the correct folder.
+- Keep working files outside Downloads.
 
 ## COMMIT
-- ultimo commit applicato
+- Confirm the most recent commit has been applied.
 
 ---
 
-## Decisione
+## Decision
 
-✔ tutto ok → FULL
-⚠ dubbio → STANDARD
-❌ problema → STOP
-
----
-
-# 7. RECOVERY
-
-Se non sei sicuro, carica `working_model_current.md`, `claim_registry_current.md` e
-`meta_index_current.md`, recupera i record pertinenti dei due registri grandi con
-`registry_records.py get`, poi scrivi:
-
-> "verifica coerenza tra i file caricati e dimmi se posso fare commit o serve riallineamento"
+- Checks pass → FULL
+- Uncertainty → STANDARD
+- A problem is confirmed → STOP
 
 ---
 
-# 8. OUTPUT LEGEND (COSA FAI TU)
+# 7. Recovery
 
-Legend ti dirà:
+If uncertain, load `working_model_current.md`, `claim_registry_current.md` and `meta_index_current.md`. Retrieve the relevant records from both large registries using `registry_records.py get`. Then ask:
 
-- FILE DA CREARE
-- FILE DA AGGIORNARE
-- FILE INVARIATI
-
-## Tu devi fare solo:
-
-- salvare
-- sostituire file
-- ricaricare
+> “Check the loaded files for consistency and tell me whether I can commit or need to reconcile them.”
 
 ---
 
-## CHANGE LOG (OBBLIGATORIO)
+# 8. LEGEND output and operator actions
 
-Legend produce anche:
+LEGEND lists the files to create, files to update and files it did not modify.
 
-- CHANGE LOG per ogni file modificato
-
-Contiene:
-- cosa è stato aggiunto
-- cosa è stato modificato
-- eventuali anomalie (es. stati claim non standard)
-
-## Cosa devi fare
-
-- leggilo rapidamente
-- NON devi interpretare o modificare
-- serve solo per capire cosa è cambiato
+Save, replace and reload the files it specifies.
 
 ---
 
-## Regola
+## Required change log
 
-> Il CHANGE LOG è parte del commit, non opzionale
+LEGEND produces a change log for every modified file. It records additions, changes and any anomalies, such as nonstandard claim statuses.
 
----
-
-## Regola generale
-
-> Zero interpretazione
-> Zero editing manuale
+Read the change log to see what changed. The operator does not need to interpret it or modify files manually. Include the change log with the commit.
 
 ---
 
-# 9. PRINCIPIO OPERATIVO
+# 9. Operating principle
 
-> Meglio una sessione STANDARD pulita
-> che una FULL su stato incerto
+> Prefer STANDARD when the state is uncertain.
 
 ---
 
-# 10. FILOSOFIA DEL SISTEMA
+# 10. System responsibilities
 
-- il rischio vero è la desincronizzazione
-- il sistema funziona solo se i file sono coerenti
-- Legend è responsabile del contenuto
-- l'operatore è responsabile dello stato dei file
+The system depends on its files staying consistent and in sync. LEGEND is responsible for file contents. The operator is responsible for the state of the files.
 
 ---
 
@@ -368,7 +287,6 @@ Rigorous commit mandatory. First-run laboratory setup follows `BOOTSTRAP.md`.
 
 ---
 
-# FRASE FINALE
+# Final principle
 
-> Meglio bloccare un commit
-> che perdere mesi di ricerca
+> Stop a commit if it puts months of research at risk.

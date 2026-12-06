@@ -42,7 +42,7 @@ Paths are relative to the repo root.
    - if they ask only for dedup/screening, activate `.claude/skills/legend-study-intake-triage/SKILL.md`.
    In any case, do not start ingest/deep-dive until dedup is done.
 5. Selects and declares `SESSION_PROFILE` from the task, using
-   [operator manual §1](../../../framework/manuals/operator_manual.md#1-modalità-di-sessione):
+   [operator manual §1](../../../framework/manuals/operator_manual.md#1-session-profiles):
    `HARNESS`, `MINIMAL`, `STANDARD` or `FULL`. Loads that profile's context; role alone does
    not choose a profile. If the task changes, applies the new profile before the new work.
    When the work is a first reading of a source (`context_policy: SOURCE_FIRST`,

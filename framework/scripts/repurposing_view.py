@@ -41,6 +41,7 @@ COUNTED_KINDS = {"intervention_target", "disease_gene_product", "pathway_member"
 # translation, or whose original changed since it was translated, is shown in the original language with a visible marker. Nothing scientific
 # (identifiers, values, sources, epistemic labels' data) is translated here: it is the same JSON in every page.
 LANGS = ("en", "it", "fr", "es", "de")
+OUTPUT_LANGS = ("en", "fr", "es", "de")  # Italian remains an internal source-inventory render.
 PUBLIC_LANGS = ("en",)  # the hosted and downloadable dashboard
 LANG_FILE = {"en": "index.html", "it": "it.html", "fr": "fr.html", "es": "es.html", "de": "de.html"}      # names inside the shareable package
 CUR = {"lang": "it", "collect": None}
@@ -382,7 +383,7 @@ def langs_for(src: str, lang):
     """The hosted build is English. Other locales can still be rendered explicitly."""
     if lang in (None, ""):
         return list(PUBLIC_LANGS)
-    return list(LANGS) if lang == "all" else [lang]
+    return list(OUTPUT_LANGS) if lang == "all" else [lang]
 
 
 LEVELS = ["L1_documented_link", "L2_mechanistic_coherence", "L3_observed_effect", "L4_observed_recovery_in_wwox_system"]
@@ -6538,7 +6539,7 @@ def main(argv=None) -> int:
     ap.add_argument("--source", choices=list(SOURCES), default=None,
                     help="run: full (default) embeds every row, written to view/index.html; shareable embeds only allowlisted rows (view/shareable_sources.json), written to view/index_shareable.html. check: both unless given")
     ap.add_argument("--out", type=Path, default=None, help="output file (default: <dr>/view/index.html or index_shareable.html); with check and no --source, only valid for one source")
-    ap.add_argument("--lang", choices=list(LANGS) + ["all"], default=None, help="run: page language (English by default); i18n: collect or check the translation files")
+    ap.add_argument("--lang", choices=list(OUTPUT_LANGS) + ["all"], default=None, help="run: page language (English by default); i18n: collect or check the translation files")
     ap.add_argument("--what", choices=["collect", "check"], default="check", help="i18n: collect writes view/i18n/ui_source.json and content_source.json; check verifies the translation files")
     ap.add_argument("--refresh", action="store_true", help="titles: fetch the missing titles (NCBI esummary, keyless, one call per 100 ids, no e-mail or tool parameter) into view/source_titles.json")
     ap.add_argument("--refetch", action="store_true", help="titles --refresh: fetch every referenced PMID again, not only the missing ones")

@@ -237,13 +237,11 @@ class EnglishAuthoredSectionsSayTheyAreEnglish(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        def name(src, lg):
-            return ("index" if src == "full" else "index_shareable") + (".html" if (src, lg) in (("full", "it"), ("shareable", "en")) else f".{lg}.html")
         cls.files = {
             (src, lg): path.read_text(encoding="utf-8") if path.is_file() else rv.build(DR, src, lg)
             for src in ("full", "shareable")
             for lg in rv.LANGS
-            for path in [DR / "view" / name(src, lg)]
+            for path in [DR / "view" / rv.out_name(src, lg)]
         }
 
     def test_a_section_with_english_authored_text_on_a_non_english_page_carries_the_notice(self):
