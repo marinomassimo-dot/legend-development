@@ -1,0 +1,122 @@
+changed cards 34 | cards only in base [] | only in new []
+== acadesine: card text chars 814 -> 821 (+7); skeleton identical True; link targets identical True; Decision block identical True
+    -The # mM neural bath is #.##-fold the adult cohort median total plasma parent.
+    +The neural bath concentration lies above the adult cohort median total plasma parent.
+== acetoacetate: card text chars 1256 -> 1288 (+32); skeleton identical True; link targets identical True; Decision block identical True
+    -Targeted comparison Acetoacetate Seizure circuits and substrate use Conditional comparator for VGLUT loading and ketolysis Why it matters The fitted uptake at #.# mM AcAc is about ##% or ##% of untreated normalized uptake at ## or ## mM assay chloride.
+    +Targeted comparison Acetoacetate Seizure circuits and substrate use Conditional comparator for VGLUT loading and ketolysis Why it matters The fitted uptake at a fixed AcAc bath concentration is about ##% or ##% of untreated normalized uptake at the lower or the higher assay chloride.
+== acipimox: card text chars 1181 -> 1188 (+7); skeleton identical True; link targets identical True; Decision block identical True
+    -C#C## NAD rose at nominal ## mM, around ### times the adult mean total plasma peak.
+    +C#C## NAD rose at a nominal bath concentration far above the adult mean total plasma peak.
+== alpha_tocotrienol: card text chars 1272 -> 1286 (+14); skeleton identical True; link targets identical True; Decision block identical True
+    -Targeted comparison Alpha-tocotrienol Lipid redox and first myelination Conditional comparator for early Src, conversion and membrane lipid protection Why it matters Parent rescue EC## was #.### µM in Q# cells against #.### µM for each product.
+    +Targeted comparison Alpha-tocotrienol Lipid redox and first myelination Conditional comparator for early Src, conversion and membrane lipid protection Why it matters In the same Q# cell rescue assay, the parent EC## was about four times that of each product.
+== amantadine: card text chars 895 -> 915 (+20); skeleton identical True; link targets identical True; Decision block identical True
+    -At # mM Mg²⁺, the human recombinant GluN#/GluN#A IC₅₀ was ## times the same-assay memantine value.
+    +At the assay's stated Mg²⁺ level, the human recombinant GluN#/GluN#A IC₅₀ was ## times the same-assay memantine value.
+== amiloride: card text chars 1223 -> 1208 (-15); skeleton identical True; link targets identical True; Decision block identical True
+    -The mean total plasma peak in adolescents with cystic fibrosis is about ###-fold below the nominal mouse cortical ASIC IC##.
+    +The mean total plasma peak in adolescents with cystic fibrosis is below the nominal mouse cortical ASIC IC##.
+== baclofen: card text chars 807 -> 794 (-13); skeleton identical True; link targets identical True; Decision block identical True
+    -What the analysis found A racemic wrapping bath contained about ## µM R-baclofen, ### times the highest oral clinical CSF R-baclofen sample.
+    +What the analysis found A racemic wrapping bath contained R-baclofen far above the highest oral clinical CSF R-baclofen sample.
+== calcitriol: card text chars 2323 -> 2352 (+29); skeleton identical True; link targets identical True; Decision block identical True
+    -In cultures of oligodendrocyte-lineage precursors from neonatal rat mixed glia grown with charcoal-stripped serum (steroids removed), calcitriol raised the share of cells carrying myelin basic protein (MBP, a marker of mature oligodendrocytes) among Olig#-positive oligodendrocyte-lineage cells, at nominal culture concentrations of ##–### nM (# cultures; de la Fuente ####, PMID ########; the text gives the rise at th
+    +In cultures of oligodendrocyte-lineage precursors from neonatal rat mixed glia grown with charcoal-stripped serum (steroids removed), calcitriol raised the share of cells carrying myelin basic protein (MBP, a marker of mature oligodendrocytes) among Olig#-positive oligodendrocyte-lineage cells, at two nominal culture concentrations (# cultures; de la Fuente ####, PMID ########; the text gives the rise at the higher 
+    -The earliest significant culture comparison was at nominal ## nM after stripped-serum pre-exposure (read from the figure).
+    +The earliest significant culture comparison was at the lower of the two nominal culture concentrations after stripped-serum pre-exposure (read from the figure).
+== cannabidiol: card text chars 701 -> 716 (+15); skeleton identical True; link targets identical True; Decision block identical True
+    -What the analysis found At nominal ## µM, CBD reduced the stimulated purine peak in epileptic rat slices.
+    +What the analysis found At a nominal bath concentration, CBD reduced the stimulated purine peak in epileptic rat slices.
+== carbamazepine: card text chars 1046 -> 1084 (+38); skeleton identical True; link targets identical True; Decision block identical True
+    -Nominal ## µM improved loss of a transgenic cargo in PC## cells, above the measured pediatric parent free-plasma means in the paired epoxide study.
+    -At ## µM an independent cell system showed a higher LC#B-II/I ratio without demonstrated completed disposal.
+    +A nominal bath concentration above the measured pediatric parent free-plasma means in the paired epoxide study improved loss of a transgenic cargo in PC## cells.
+    +At a lower nominal concentration an independent cell system showed a higher LC#B-II/I ratio without demonstrated completed disposal.
+== edaravone: card text chars 785 -> 799 (+14); skeleton identical True; link targets identical True; Decision block identical True
+    -At #.# µM nominal, PC## apoptosis fell from ##% to ##% after experimental ischemia, while a primary mouse cortex study found no protection in its OGD assay.
+    +At a nominal bath concentration, PC## apoptosis fell from ##% to ##% after experimental ischemia, while a primary mouse cortex study found no protection in its OGD assay.
+== guanfacine: card text chars 928 -> 918 (-10); skeleton identical True; link targets identical True; Decision block identical True
+    -The lowest tested cortical sodium-current exposure was over ###-fold above the estimated mean free plasma peak in the younger study group.
+    +The lowest tested cortical sodium-current exposure was far above the estimated mean free plasma peak in the younger study group.
+== idebenone: card text chars 762 -> 789 (+27); skeleton identical True; link targets identical True; Decision block identical True
+    -What the analysis found The ## µM acute neuronal comparison and the delayed ## nM ATP response in an identity-contested cell line address different mechanisms.
+    +What the analysis found The acute neuronal comparison and the delayed ATP response, at a far lower nominal concentration, in an identity-contested cell line address different mechanisms.
+== l_theanine: card text chars 956 -> 951 (-5); skeleton identical True; link targets identical True; Decision block identical True
+    -Rat glutamine-uptake IC₅₀ was #.## times the higher adult mean serum peak found.
+    +Rat glutamine-uptake IC₅₀ was above the higher adult mean serum peak found.
+== losigamone: card text chars 1205 -> 1228 (+23); skeleton identical True; link targets identical True; Decision block identical True
+    -Targeted comparison Losigamone Seizure circuits and near-threshold recruitment Conditional ex vivo sodium and release comparator Why it matters Persistent current fell ##% at ### µM in rat stellate cells, but rheobase rose ##%.
+    +Targeted comparison Losigamone Seizure circuits and near-threshold recruitment Conditional ex vivo sodium and release comparator Why it matters At a nominal bath concentration, persistent current fell ##% in rat stellate cells, but rheobase rose ##%.
+== meclizine: card text chars 1357 -> 1362 (+5); skeleton identical True; link targets identical True; Decision block identical True
+    -Neuronal OCR responds at # µM nominal, while the unadjusted pediatric day-## mean total plasma values are lower.
+    +Neuronal OCR responds at a nominal bath concentration above the unadjusted pediatric day-## mean total plasma values.
+== mefloquine: card text chars 874 -> 881 (+7); skeleton identical True; link targets identical True; Decision block identical True
+    -In juvenile rat slices, ## µM mefloquine reduced interneuron coupling and increased spontaneous synaptic events.
+    +In juvenile rat slices, bath-applied mefloquine reduced interneuron coupling and increased spontaneous synaptic events.
+== miglustat: card text chars 879 -> 884 (+5); skeleton identical True; link targets identical True; Decision block identical True
+    -The # µM nominal juvenile neurite response lies #.##–#.## times above the four unrelated human GD# predose CSF samples.
+    +The nominal bath concentration of the juvenile neurite response lies above the four unrelated human GD# predose CSF samples.
+== mitapivat: card text chars 1147 -> 1159 (+12); skeleton identical True; link targets identical True; Decision block identical True
+    -Targeted comparison Mitapivat Energy metabolism Conditional comparator for PKM#-dependent glycolytic ATP Why it matters Purified PKM# responds at ## nM.
+    +Targeted comparison Mitapivat Energy metabolism Conditional comparator for PKM#-dependent glycolytic ATP Why it matters Purified PKM# responds in a cell-free assay.
+== n_acetyl_d_mannosamine: card text chars 636 -> 639 (+3); skeleton identical True; link targets identical True; Decision block identical True
+    -The cell ratio gains largely disappear against treated wild type, and the nominal # mM bath is about ### times the highest reported GNE phase # oral group geometric peak.
+    +The cell ratio gains largely disappear against treated wild type, and the nominal bath concentration is far above the highest reported GNE phase # oral group geometric peak.
+== nalfurafine: card text chars 1252 -> 1265 (+13); skeleton identical True; link targets identical True; Decision block identical True
+    -Targeted comparison Nalfurafine Oligodendroglial KOR and first-sheath formation Exposure-conditional ex vivo KOR probe Why it matters Mixed glia formed more long segments on artificial fibers at ## nM.
+    -Acute dopamine release was inhibited at a nominal half-effect of #.## nM.
+    +Targeted comparison Nalfurafine Oligodendroglial KOR and first-sheath formation Exposure-conditional ex vivo KOR probe Why it matters Mixed glia formed more long segments on artificial fibers at a nominal bath concentration.
+    +Acute dopamine release was inhibited in a separate preparation.
+== nicotinamide: card text chars 1245 -> 1313 (+68); skeleton identical True; link targets identical True; Decision block identical True
+    -The released adult data give a mean CSF level in ## NAM-labeled follow-ups, and a SARM# base-exchange probe registers a signal at ##.## µM.
+    -Human neurite protection was tested from a nominal #.# mM.
+    +The released adult data give a mean CSF level in ## NAM-labeled follow-ups, and a SARM# base-exchange probe registers a signal at a nominal bath concentration.
+    +Human neurite protection was tested at nominal bath concentrations only.
+    -The released adult data give a mean CSF level in ## NAM-labeled follow-ups, and a SARM# base-exchange probe registers a signal at ##.## µM.
+    -Human neurite protection was tested from a nominal #.# mM.
+    +The released adult data give a mean CSF level in ## NAM-labeled follow-ups, and a SARM# base-exchange probe registers a signal at a nominal bath concentration.
+    +Human neurite protection was tested at nominal bath concentrations only.
+== phenytoin: card text chars 911 -> 927 (+16); skeleton identical True; link targets identical True; Decision block identical True
+    -At nominal # µM, a juvenile rat cortical effect depended on prior depolarization.
+    +At a nominal bath concentration, a juvenile rat cortical effect depended on prior depolarization.
+== piracetam: card text chars 1306 -> 1347 (+41); skeleton identical True; link targets identical True; Decision block identical True
+    -Targeted comparison Piracetam Seizure circuits Conditional comparator for AMPA signaling and calcium-dependent release Why it matters Counts of excitatory events fell at ## µM in rat CA#.
+    -Earlier evoked population responses increased at ###–#,### µM in a different preparation.
+    +Targeted comparison Piracetam Seizure circuits Conditional comparator for AMPA signaling and calcium-dependent release Why it matters Counts of excitatory events fell at a lower nominal concentration in rat CA#.
+    +Earlier evoked population responses increased at higher nominal concentrations in a different preparation.
+== propionate: card text chars 1309 -> 1331 (+22); skeleton identical True; link targets identical True; Decision block identical True
+    -At ### µM, the human neurite-recovery interval crosses zero after accounting for donor clusters.
+    +At a nominal bath concentration, the human neurite-recovery interval crosses zero after accounting for donor clusters.
+== radiprodil: card text chars 3723 -> 3737 (+14); skeleton identical True; link targets identical True; Decision block identical True
+    -At an illustrative bath concentration of ### nM, reconstructed rat #B/#B and #A/#B (GluN# subunit combinations) current inhibition is ##% and ##%, respectively (model point estimates from curve parameters copied from the Banke #### table, whose full text could not be opened, so these two values are NOT SETTLED against the paper; uncertainty not propagated).
+    +At an illustrative bath concentration (stated in the dossier), reconstructed rat #B/#B and #A/#B (GluN# subunit combinations) current inhibition is ##% and ##%, respectively (model point estimates from curve parameters copied from the Banke #### table, whose full text could not be opened, so these two values are NOT SETTLED against the paper; uncertainty not propagated).
+== remacemide: card text chars 1314 -> 1342 (+28); skeleton identical True; link targets identical True; Decision block identical True
+    -Targeted comparison Remacemide Seizure circuits Conditional comparator for metabolite NMDA block versus sodium availability and release Why it matters At ### µM nominal, parent and metabolite left about ##% and ##% of evoked sodium influx but ###% and ##% of burst frequency in a separate zero-magnesium assay.
+    +Targeted comparison Remacemide Seizure circuits Conditional comparator for metabolite NMDA block versus sodium availability and release Why it matters At a nominal bath concentration, parent and metabolite left about ##% and ##% of evoked sodium influx but ###% and ##% of burst frequency in a separate zero-magnesium assay.
+    -At ### µM nominal parent and metabolite leave similar cortical synaptosome sodium influx but very different zero-Mg hippocampal burst frequency.
+    +At a nominal bath concentration parent and metabolite leave similar cortical synaptosome sodium influx but very different zero-Mg hippocampal burst frequency.
+== salbutamol: card text chars 1426 -> 1446 (+20); skeleton identical True; link targets identical True; Decision block identical True
+    -Pediatric dry-powder total plasma peak was below the ## nM at which a distinct rat culture salbutamol response was sampled.
+    +Pediatric dry-powder total plasma peak was below the nominal bath concentration at which a distinct rat culture salbutamol response was sampled.
+    -Pediatric dry-powder mean total plasma peak was below a ## nM positive sampled salbutamol condition in an unrelated rat culture.
+    +Pediatric dry-powder mean total plasma peak was below a positive sampled salbutamol bath condition in an unrelated rat culture.
+== sodium_phenylbutyrate: card text chars 893 -> 883 (-10); skeleton identical True; link targets identical True; Decision block identical True
+    -The older group's mean sampled parent peak in total plasma was below an apparent recombinant PDK# Ki of ### µM.
+    +The older group's mean sampled parent peak in total plasma was below an apparent recombinant PDK# Ki.
+== spermidine: card text chars 779 -> 794 (+15); skeleton identical True; link targets identical True; Decision block identical True
+    -The published source-data replay found ##.##→##.## excitatory marker pairs per image at nominal ## nM, with a positive contrast in each of three preparation omissions.
+    +The published source-data replay found ##.##→##.## excitatory marker pairs per image at a nominal bath concentration, with a positive contrast in each of three preparation omissions.
+== terazosin: card text chars 1191 -> 1206 (+15); skeleton identical True; link targets identical True; Decision block identical True
+    -At ## µM nominal, net ATP-sensor recovery after stimulation is less certain than preservation during stimulation.
+    +At a nominal bath concentration, net ATP-sensor recovery after stimulation is less certain than preservation during stimulation.
+== trehalose: card text chars 847 -> 851 (+4); skeleton identical True; link targets identical True; Decision block identical True
+    -What the analysis found Oral macaque CSF mean is below the lowest identified neural preconditioning bath of ### µM.
+    +What the analysis found Oral macaque CSF mean is below the lowest identified neural preconditioning bath concentration.
+== two_deoxy_d_glucose: card text chars 780 -> 782 (+2); skeleton identical True; link targets identical True; Decision block identical True
+    -Adult epilepsy mean peak blood levels were below the nominal #–## mM slice exposures.
+    +Adult epilepsy mean peak blood levels were below the nominal slice bath concentrations.
+== valnoctamide: card text chars 1315 -> 1339 (+24); skeleton identical True; link targets identical True; Decision block identical True
+    -Targeted comparison Valnoctamide Seizure circuits and membrane lipid turnover Conditional ex vivo phasic-current comparator Why it matters Rat CA# weighted decay increased from #.# to ##.# ms at # mM and recovered on washout.
+    +Targeted comparison Valnoctamide Seizure circuits and membrane lipid turnover Conditional ex vivo phasic-current comparator Why it matters Rat CA# weighted decay increased from #.# to ##.# ms at a nominal bath concentration and recovered on washout.
+ALL changed cards: skeleton, link targets and Decision block identical: True
