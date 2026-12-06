@@ -89,8 +89,8 @@ const navigatorMap = (() => {
     filter = 'all',
     trail = [];
   const compareIds = (a, b) => g.nodes[a].label.localeCompare(g.nodes[b].label) || a.localeCompare(b);
-  for (const n of all) {
-    const tags = domains.map((d, i) => (d[2].test(n.label) ? i : -1)).filter((i) => i >= 0);
+  for (const { n, title } of indexed) {
+    const tags = domains.map((d, i) => (d[2].test(title) ? i : -1)).filter((i) => i >= 0);
     records.set(n.id, {
       biology: tags.length ? tags : [domains.length],
       kind: [familyIndex.get(n.kind) ?? families.length - 1],
