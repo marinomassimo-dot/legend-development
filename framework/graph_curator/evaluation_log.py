@@ -72,7 +72,7 @@ def report_totals(rows):
     completed = sum(r["complete"] for r in batch)
     examined = sum(r["examined"] for r in batch)
     anchored = sum(r["supported_links"] for r in batch)
-    text = f"<h2>Bilancio del ciclo</h2><p>{completed} verifiche completate su {len(batch)} registrate. Il curatore ha esaminato {examined} estratti e ha registrato {anchored} collegamenti con riscontro testuale.</p>"
+    text = f"<h2>Review round summary</h2><p>{completed} of {len(batch)} reviews completed. The curator reviewed {examined} excerpts and recorded {anchored} links supported by the text.</p>"
     comparable = [
         r["reading_comparison"]["results"]
         for r in batch
@@ -83,9 +83,9 @@ def report_totals(rows):
     if not comparable:
         return text
     formulas = (
-        ("registro", "Registro già filtrato"),
-        ("atlante", "Scheda integrale"),
-        ("sintesi", "Sintesi"),
+        ("registro", "Filtered register"),
+        ("atlante", "Full record"),
+        ("sintesi", "Summary"),
     )
     lines = []
     for mode, label in formulas:
@@ -95,13 +95,13 @@ def report_totals(rows):
         tokens = round(statistics.median(r["input_tokens"] for r in trials))
         secs = statistics.median(r["seconds"] for r in trials)
         lines.append(
-            f"<li>{label} · {correct}/{total} campi esatti · {tokens} token in ingresso mediani · {secs:.1f} s mediani</li>"
+            f"<li>{label} · {correct}/{total} exact fields · {tokens} median input tokens · {secs:.1f} s median</li>"
         )
     return (
         text
-        + f"<p>Confronto a parità di domanda su {len(comparable)} composti con tutti e tre i formati. "
-        "Le misure riguardano il recupero di otto campi dopo aver già trovato le fonti. "
-        "Il tempo di orientamento di uno Scientist resta da misurare.</p><ul>"
+        + f"<p>Comparison on the same questions across {len(comparable)} compounds in all three formats. "
+        "The comparison measures recovery of eight fields after the sources were found. "
+        "The scientist’s navigation time remains to be measured.</p><ul>"
         + "".join(lines)
         + "</ul>"
     )
@@ -110,11 +110,11 @@ def report_totals(rows):
 def render(rows, benchmark, links):
     e = html.escape
     measured = (
-        f"<p>Il controllo del giro {int(benchmark['round'])} ha confrontato "
-        f"{int(benchmark['verified_graph_rows'])} righe del grafo con la graduatoria sorgente, "
-        f"incluse {int(benchmark['verified_base_answers'])} valutazioni di base per {int(benchmark['compounds'])} composti. "
-        f"La scheda di un composto occupa in mediana {int(benchmark['median_answer_bytes'])} byte. "
-        '<a href="benchmark.json">Risultati riproducibili</a>.</p>'
+        f"<p>The check for round {int(benchmark['round'])} compared "
+        f"{int(benchmark['verified_graph_rows'])} graph rows with the source rankings, "
+        f"including {int(benchmark['verified_base_answers'])} base assessments for {int(benchmark['compounds'])} compounds. "
+        f"The median compound record size is {int(benchmark['median_answer_bytes'])} bytes. "
+        '<a href="benchmark.json">Reproducible results</a>.</p>'
     )
     annotated = ""
     if links:
@@ -131,7 +131,7 @@ def render(rows, benchmark, links):
                 + "</small></li>"
             )
         annotated = (
-            "<details><summary>Relazioni del curatore con fonte verificabile ("
+            "<details><summary>Curator relationships with verifiable sources ("
             + str(len(entries))
             + ")</summary><ul>"
             + "".join(entries)
@@ -140,19 +140,19 @@ def render(rows, benchmark, links):
     items = []
     for r in reversed(rows):
         outcome = (
-            "Punteggio e barriera verificati sui due obiettivi"
+            "Score and barrier verified for both goals"
             if r["checked_score"]
-            else "Assenza in graduatoria verificata"
+            else "Absence from the rankings verified"
             if r["checked_absence"]
-            else "Verifica del sito da completare"
+            else "Site verification pending"
         )
         comparison = r.get("reading_comparison", {}).get("results", {})
         test = ""
         if comparison:
             formats = {
-                "registro": "Registro già filtrato",
-                "atlante": "Scheda integrale",
-                "sintesi": "Sintesi",
+                "registro": "Filtered register",
+                "atlante": "Full record",
+                "sintesi": "Summary",
             }
             cases = []
             for mode, result in comparison.items():
@@ -162,10 +162,10 @@ def render(rows, benchmark, links):
                     f"<td>{int(result['output_tokens'])}</td><td>{float(result['seconds']):.1f} s</td></tr>"
                 )
             test = (
-                "<details><summary>Prova di lettura con lo stesso modello</summary><p>La prova comincia a documenti già individuati. "
-                "Confronta otto campi con la fonte. I token comprendono il contesto della sessione. "
-                'Il tempo include l’avvio.</p><div style="overflow:auto"><table><thead><tr><th>Formato</th><th>Campi esatti</th>'
-                "<th>Token in ingresso (in cache)</th><th>In uscita</th><th>Tempo</th></tr></thead><tbody>"
+                "<details><summary>Reading comparison with the same model</summary><p>The comparison begins with the documents already identified. "
+                "Eight fields are checked against the source. Token counts include session context. "
+                'Time includes startup.</p><div style="overflow:auto"><table><thead><tr><th>Format</th><th>Exact fields</th>'
+                "<th>Input tokens (cached)</th><th>Output tokens</th><th>Time</th></tr></thead><tbody>"
                 + "".join(cases)
                 + "</tbody></table></div></details>"
             )
@@ -180,21 +180,21 @@ def render(rows, benchmark, links):
             + e(outcome)
             + ". "
             + str(int(r["examined"]))
-            + " estratti esaminati, "
+            + " excerpts reviewed, "
             + str(int(r["supported_links"]))
-            + " relazioni con riscontro nel testo.</p>"
+            + " relationships supported by the text.</p>"
             + test
             + "</article>"
         )
     return (
-        '<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Verifiche del curatore · LEGEND</title>'
+        '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Curator reviews · LEGEND</title>'
         "<style>body{max-width:800px;margin:2rem auto;padding:0 1rem;background:#f6f7f3;color:#163d33;font:17px/1.55 system-ui}a{color:#125a46}h1,h2{font-family:Georgia,serif}article{border-top:1px solid #b9c8be;padding:.5rem 0}small{color:#506459}</style>"
-        '<a href="./">Torna all’atlante</a><h1>Verifiche del curatore</h1><p>'
+        '<a href="./">Back to the atlas</a><h1>Curator reviews</h1><p>'
         + str(len(rows))
-        + " verifiche registrate. Ogni verifica segue una domanda scientifica fino alla fonte e registra gli eventuali collegamenti sostenuti dal testo.</p>"
+        + " reviews recorded. Each review follows a scientific question to its source and documents relationships supported by the text.</p>"
         + report_totals(rows)
         + measured
         + annotated
         + "".join(items)
-        + '<p><a href="verifiche.json">Dati delle verifiche</a></p></html>'
+        + '<p><a href="verifiche.json">Review data</a></p></html>'
     )

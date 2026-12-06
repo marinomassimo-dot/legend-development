@@ -1,18 +1,18 @@
-<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlante della conoscenza · LEGEND</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knowledge Atlas · LEGEND</title>
 <style>
 :root{font:16px/1.5 system-ui,sans-serif;color:#172e28;background:#f6f7f3}*{box-sizing:border-box}body{margin:0}header,main,footer{padding:1rem max(5vw,calc((100vw - 1100px)/2))}header{background:#163d33;color:white;display:flex;gap:2rem;align-items:center}header a{color:white}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.12}h1{font-size:clamp(2.4rem,6vw,4.3rem);margin:1.4rem 0 .5rem}h2{font-size:1.7rem}a{color:#135e4b;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:12px;margin:1.4rem 0}nav a,button{background:#195843;color:white;padding:.65rem 1.05rem;border:0;border-radius:4px;font:inherit;cursor:pointer}label,input{font:inherit}input{padding:.6rem;width:min(100%,24rem)}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2rem}table{width:100%;border-collapse:collapse;background:white}th,td{text-align:left;padding:.5rem .7rem;border-bottom:1px solid #d9e2d9}tbody th{font-weight:500}thead th{font-size:.83rem}footer{margin-top:2rem}.routes{display:grid;gap:.5rem}.routes details{padding:.6rem .85rem;border:1px solid #c3d5cb;background:white}.routes summary{cursor:pointer;font-weight:600}small{color:#405d52}p{max-width:78ch}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #cc7800;outline-offset:2px}
 .cols section{min-width:0}
 .cols button{margin-top:.7rem}
 .cols th{overflow-wrap:anywhere}
 @media(max-width:480px){.cols th,.cols td{padding:.45rem .28rem}}
-</style></head><body><header><b>LEGEND</b><a href="../">Dashboard</a></header><main><h1>Atlante della conoscenza</h1>
-<p>Esplora il grafo WWOX, risali ai registri e confronta le decisioni di ricerca per composto.</p>
-<nav aria-label="Navigazione dell’atlante"><a href="atlante-wwox.html">Apri il grafo WWOX</a><a href="catalogo.html">Esplora il catalogo delle fonti</a></nav>
-<small>Revisione del UPDATE_DATE · NODE_COUNT nodi · EDGE_COUNT relazioni</small>
-<h2>Fonti del laboratorio</h2><p>Il catalogo comprende SOURCE_TOTAL voci. Apri un ambito per esplorare i documenti disponibili.</p><ul>SOURCE_SCOPES</ul>
-<form action="catalogo.html" method="get"><label for="source-query">Cerca una fonte, un registro o un identificativo</label><br><input id="source-query" name="q" type="search" placeholder="PMID, MDT, composto o nome del registro" required> <button type="submit">Cerca nelle fonti</button></form><h2>Orientarsi nella ricerca</h2><div class="routes">ORIENTATION_LINKS</div><h2>Graduatorie SCI_CODEX</h2><p>Giro ROUND_NUMBER, scenario base. Ciascun composto ha una valutazione per epilessia post-spasmi e una per sviluppo. Apri il nome per leggere il motivo del punteggio, il limite principale e la prova che potrebbe cambiare la priorità. Lo score esprime una priorità di ricerca.</p>
-<p><strong>QUALIFICATIONS</strong></p><label for="term">Cerca un composto nelle graduatorie</label><br><input id="term" type="search" placeholder="Nome del composto"><span role="status" id="count"></span>
-<div class="cols">RANKING_TABLES</div></main><footer><a href="verifiche.html">Verifiche del curatore</a> · <a href="orientamento.json">Orientamento per gli agenti</a> · <a href="indice.json">Indice strutturato dei composti</a></footer>
+</style></head><body><header><b>LEGEND</b><a href="../">Dashboard</a></header><main><h1>Knowledge Atlas</h1>
+<p>Explore the WWOX graph, open its source records, and compare research decisions by compound.</p>
+<nav aria-label="Atlas navigation"><a href="atlante-wwox.html">Open the WWOX graph</a><a href="catalogo.html">Browse the source catalog</a></nav>
+<small>Revision dated UPDATE_DATE · NODE_COUNT nodes · EDGE_COUNT relationships</small>
+<h2>Lab sources</h2><p>The catalog contains SOURCE_TOTAL entries. Choose a scope to browse its documents.</p><ul>SOURCE_SCOPES</ul>
+<form action="catalogo.html" method="get"><label for="source-query">Find a source, register, or identifier</label><br><input id="source-query" name="q" type="search" placeholder="PMID, MDT, compound, or register name" required> <button type="submit">Search sources</button></form><h2>Research overview</h2><div class="routes">ORIENTATION_LINKS</div><h2>SCI_CODEX rankings</h2><p>Round ROUND_NUMBER, base scenario. Each compound is assessed for post-spasm epilepsy and development. Open the compound to see its rationale, main limitation, and evidence that could change its priority.</p>
+<p><strong>QUALIFICATIONS</strong></p><label for="term">Search ranked compounds</label><br><input id="term" type="search" placeholder="Compound name"><span role="status" id="count"></span>
+<div class="cols">RANKING_TABLES</div></main><footer><a href="verifiche.html">Curator reviews</a> · <a href="orientamento.json">Agent overview</a> · <a href="indice.json">Structured compound index</a></footer>
 <script>
 const term = document.getElementById('term');
 const previewSize = 5;
@@ -42,10 +42,10 @@ function updateRankings() {
     });
     group.toggle.hidden = Boolean(query) || group.rows.length <= previewSize;
     group.toggle.setAttribute('aria-expanded', String(group.expanded));
-    group.toggle.textContent = group.expanded ? 'Mostra i primi ' + previewSize : 'Mostra tutti i ' + group.rows.length + ' composti';
+    group.toggle.textContent = group.expanded ? 'Show the first ' + previewSize : 'Show all ' + group.rows.length + ' compounds';
     group.toggle.setAttribute('aria-label', group.toggle.textContent + ' · ' + group.title);
   }
-  document.getElementById('count').textContent = query ? ' · ' + matches + ' valutazioni' : '';
+  document.getElementById('count').textContent = query ? ' · ' + matches + ' assessments' : '';
 }
 term.addEventListener('input', updateRankings);
 window.addEventListener('pageshow', updateRankings);

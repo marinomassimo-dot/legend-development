@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="it">
+<html lang="en">
   <meta charset="utf-8" /><meta
     name="viewport"
     content="width=device-width, initial-scale=1"
   />
-  <title>Atlante della conoscenza LEGEND</title>
+  <title>LEGEND Knowledge Atlas</title>
   <style>
     :root {
       font:
@@ -195,51 +195,48 @@
     }
   </style>
   <header>
-    <b>LEGEND</b><a href="atlante-wwox.html">Grafo scientifico WWOX ↗</a>
+    <b>LEGEND</b><a href="atlante-wwox.html">WWOX research graph ↗</a>
   </header>
   <main>
-    <h1>Atlante della conoscenza</h1>
+    <h1>Knowledge Atlas</h1>
     <p id="summary"></p>
     <a hidden id="fullsearch" href="graph-curation/output/ricerca-locale.html"
-      >Apri la ricerca privata nel testo completo</a
+      >Open private full-text search</a
     >
     <form id="form">
       <input
         id="q"
         type="search"
-        aria-label="Cerca una fonte o un identificativo"
-        placeholder="Nome, percorso, PMID, DOI o MDT…"
-      /><select id="scope" aria-label="Ambito">
-        <option value="">Tutti gli ambiti</option>
-        <option>integrato</option>
-        <option>laboratorio</option>
-        <option value="lavoro:">Copie di lavoro</option></select
-      ><button>Cerca</button>
+        aria-label="Find a source or identifier"
+        placeholder="Name, path, PMID, DOI, or MDT…"
+      /><select id="scope" aria-label="Scope">
+        <option value="">All scopes</option>
+        <option value="integrato">Repository</option>
+        <option value="laboratorio">Lab</option>
+        <option value="lavoro:">Worktrees</option></select
+      ><button>Search</button>
     </form>
     <div class="layout">
       <section class="pane">
-        <h2>Fonti</h2>
+        <h2>Sources</h2>
         <p id="total" aria-live="polite"></p>
         <div id="hits" class="hits"></div>
-        <button id="more" hidden>Mostra altre</button>
+        <button id="more" hidden>Show more</button>
       </section>
       <section class="pane" id="detail">
-        <h2>Esplora una fonte</h2>
+        <h2>Explore a source</h2>
         <p>
-          Seleziona un risultato per aprire il documento, i suoi record e i
-          collegamenti alla conoscenza scientifica.
+          Select a result to open the document, its records, and links to the research graph.
         </p>
       </section>
     </div>
     <details>
-      <summary>Copertura e aggiornamento</summary>
+      <summary>Coverage and updates</summary>
       <p id="time"></p>
       <div id="coverage"></div>
       <p class="label">
-        Gli allegati restano rintracciabili anche quando il loro contenuto
-        richiede lettura. Un riferimento condiviso collega le fonti che lo
-        citano. Il grafo scientifico conserva direzione, qualificazioni e
-        contraddizioni registrate.
+        Attachments remain findable by reference. Shared identifiers connect their sources.
+        The research graph preserves recorded direction, qualifications, and contradictions.
       </p>
     </details>
   </main>
@@ -275,7 +272,7 @@
             const s = document.createElement("script");
             window.GRAPH_CHUNK = (v) => ok(v);
             s.src = base + name;
-            s.onerror = () => fail(Error("Archivio locale non disponibile"));
+            s.onerror = () => fail(Error("Local archive unavailable"));
             s.onload = () => s.remove();
             document.head.append(s);
           }),
@@ -296,17 +293,22 @@
         return "PMID:" + q.match(/\d+/)[0];
       return q.toUpperCase().replace(/^(MDT|CLAIM|INV|META)[ :_-]+/, "$1-");
     }
+    const scopeNames = {
+      integrato: "Repository",
+      laboratorio: "Lab",
+      bibliografia: "Bibliography",
+    };
     function groupName(r) {
       return r[1].startsWith("lavoro:")
-        ? "Lavoro · " + r[1].split("/").pop()
-        : r[1];
+        ? "Worktree · " + r[1].split("/").pop()
+        : scopeNames[r[1]] || r[1];
     }
     function repoSource(r) {
       return "https://github.com/marinomassimo-dot/legend-development/blob/" + d.state.revision + "/" + r[2].split("/").map(encodeURIComponent).join("/");
     }
     function showHits() {
       get("total").textContent =
-        found.length.toLocaleString("it") + (found.length === 1 ? " risultato" : " risultati");
+        found.length.toLocaleString("en") + (found.length === 1 ? " result" : " results");
       const box = get("hits");
       box.replaceChildren();
       for (const r of found.slice(0, limit)) {
@@ -369,7 +371,7 @@
         for (const v of values.slice(n, n + 40)) items.append(make(v));
         n += 40;
         if (n < values.length) {
-          const b = btn("Altri", () => {
+          const b = btn("More", () => {
             b.remove();
             next();
           });
@@ -409,7 +411,7 @@
         if (r[1] === "integrato" && r[3] !== "collegamento") {
           box.append(
             link(
-              "Fonte alla revisione indicizzata",
+              "Source at the indexed revision",
               "https://github.com/marinomassimo-dot/legend-development/blob/" +
                 d.state.revision +
                 "/" +
@@ -417,13 +419,13 @@
             ),
           );
         }
-        if (!d.state.public) box.append(link("Apri la copia locale", localUrl));
+        if (!d.state.public) box.append(link("Open local copy", localUrl));
       } else
-        box.append(link("Leggi il testo indicizzato", "/source?id=" + r[0]));
+        box.append(link("Open indexed text", "/source?id=" + r[0]));
       if (r[1] === "integrato")
         box.append(
           link(
-            "Cronologia del documento",
+            "Document history",
             "https://github.com/marinomassimo-dot/legend-development/commits/" +
               d.state.revision +
               "/" +
@@ -433,9 +435,9 @@
       if (refs.length) {
         const network = dom("div", "");
         network.className = "refnet";
-        box.append(dom("h3", "Rete delle citazioni"), network);
+        box.append(dom("h3", "Citation network"), network);
         const control = dom("select", "");
-        control.setAttribute("aria-label", "Scegli il riferimento da seguire");
+        control.setAttribute("aria-label", "Choose a reference");
         for (const [key] of refs) {
           const opt = dom("option", key);
           opt.value = key;
@@ -456,13 +458,13 @@
             id = dom("strong", key);
           const lanes = dom("div", "");
           lanes.className = "lanes";
-          lanes.append(source, dom("span", " cita → "), id);
+          lanes.append(source, dom("span", " cites → "), id);
           path.replaceChildren(lanes);
           if (!peers.length) {
             path.append(
               dom(
                 "small",
-                "Unica fonte indicizzata con questo identificativo.",
+                "This identifier appears in one indexed source.",
               ),
             );
             return;
@@ -470,8 +472,8 @@
           path.append(
             dom(
               "small",
-              peers.length.toLocaleString("it") +
-                " altre fonti citano lo stesso identificativo",
+              peers.length.toLocaleString("en") +
+                " other sources cite this identifier",
             ),
           );
           const list = dom("div", "");
@@ -483,7 +485,7 @@
           }
           if (peers.length > 5)
             list.append(
-              btn("Tutte le fonti", () => {
+              btn("All sources", () => {
                 get("q").value = key;
                 get("scope").value = "";
                 search();
@@ -495,12 +497,12 @@
       }
       if (history.length) {
         const log = dom("details", "");
-        log.append(dom("summary", "Modifiche rilevate dal curatore"));
+        log.append(dom("summary", "Changes recorded by the curator"));
         for (const [seen, before, after] of history) {
           log.append(
             dom(
               "p",
-              seen + " UTC · " + (before ? "fonte rivista" : "prima comparsa"),
+              seen + " UTC · " + (before ? "source revised" : "first indexed"),
             ),
           );
           if (r[1] === "integrato")
@@ -519,15 +521,15 @@
       const pages = d.edge_pages[r[0]] || [];
       if (pages.length) {
         const panel = dom("section", "");
-        panel.append(dom("h3", "Relazioni dichiarate nella tabella"));
-        const next = btn("Apri relazioni", async () => {
+        panel.append(dom("h3", "Relationships declared in the table"));
+        const next = btn("Open relationships", async () => {
           next.disabled = true;
           const rows = await read(pages[pos++]);
           for (const [line, sub, pred, obj, qs] of rows) {
             const entry = dom("details", "");
             entry.append(
               dom("summary", sub + " → " + pred + " → " + obj),
-              dom("small", "Riga " + line),
+              dom("small", "Line " + line),
             );
             for (const [k, v] of Object.entries(qs))
               entry.append(dom("p", k + " · " + v));
@@ -536,34 +538,34 @@
           if (pos === pages.length) next.remove();
           else {
             next.disabled = false;
-            next.textContent = "Altre relazioni";
+            next.textContent = "More relationships";
           }
         });
         let pos = 0;
         panel.append(next);
         box.append(panel);
       }
-      chips(box, "Nodi scientifici della fonte", concepts, (n) =>
+      chips(box, "Scientific records from this source", concepts, (n) =>
         link(
           n[1] + " · " + n[2],
           "atlante-wwox.html#" + encodeURIComponent(n[0]),
         ),
       );
-      chips(box, "Identificativi collegati", refs, ([key]) =>
+      chips(box, "Linked identifiers", refs, ([key]) =>
         btn(key, () => {
           get("q").value = key;
           get("scope").value = "";
           search();
         }),
       );
-      chips(box, "Sezioni e record", sections, ([line, title]) =>
+      chips(box, "Sections and records", sections, ([line, title]) =>
         d.state.public && r[1] === "integrato"
           ? link(title, repoSource(r) + "#L" + line)
           : d.state.public || location.protocol === "file:"
-          ? dom("small", title + " · riga " + line)
+          ? dom("small", title + " · line " + line)
           : link(title, "/source?id=" + r[0] + "#L" + line),
       );
-      if (d.state.public && refs.length) chips(box, "Pubblicazioni su PubMed", refs.filter(([k]) => /^PMID:\d+$/.test(k)), ([k]) => link(k, "https://pubmed.ncbi.nlm.nih.gov/" + k.slice(5) + "/"));
+      if (d.state.public && refs.length) chips(box, "Publications on PubMed", refs.filter(([k]) => /^PMID:\d+$/.test(k)), ([k]) => link(k, "https://pubmed.ncbi.nlm.nih.gov/" + k.slice(5) + "/"));
       for (const b of document.querySelectorAll(".hit"))
         b.setAttribute(
           "aria-current",
@@ -580,40 +582,40 @@
       showHits();
     };
     get("summary").textContent =
-      d.sources.length.toLocaleString("it") +
-      " fonti nel laboratorio · " +
-      d.state.semantic_nodes.toLocaleString("it") +
-      " nodi scientifici strutturati";
+      d.sources.length.toLocaleString("en") +
+      " lab sources · " +
+      d.state.semantic_nodes.toLocaleString("en") +
+      " structured research nodes";
     get("time").textContent =
-      "Censimento del " +
-      new Date(d.state.checked).toLocaleString("it-IT", {
+      "Indexed on " +
+      new Date(d.state.checked).toLocaleString("en-GB", {
         timeZone: "Europe/Rome",
       }) +
-      " · revisione " +
+      " · revision " +
       d.state.revision.slice(0, 12);
     const tbl = dom("table", "");
     for (const [mode, num] of Object.entries(d.state.coverage)) {
       const tr = dom("tr", "");
-      tr.append(dom("td", mode), dom("td", num.toLocaleString("it")));
+      tr.append(dom("td", mode), dom("td", num.toLocaleString("en")));
       tbl.append(tr);
     }
     get("coverage").append(
       tbl,
-      dom("p", "Anomalie di scansione: " + d.state.errors.length),
+      dom("p", "Indexing issues: " + d.state.errors.length),
     );
     for (const e of d.state.errors)
       get("coverage").append(dom("small", e.join(" · ")));
     for (const key of Object.keys(d.state.scopes || {})
       .filter((k) => k.startsWith("archivio:"))
       .sort()) {
-      const option = dom("option", "Archivio · " + key.slice(9));
+      const option = dom("option", "Archive · " + key.slice(9));
       option.value = key;
       get("scope").append(option);
     }
     if (d.state.public) {
       get("fullsearch").remove();
-      get("scope").replaceChildren(new Option("Tutti gli ambiti", ""));
-      for (const name of Object.keys(d.state.scopes)) get("scope").add(new Option(name,name));
+      get("scope").replaceChildren(new Option("All scopes", ""));
+      for (const name of Object.keys(d.state.scopes)) get("scope").add(new Option(scopeNames[name] || name, name));
     } else get("fullsearch").hidden = location.protocol !== "file:";
     const searchParams = new URLSearchParams(location.search);
     if (d.state.public && Object.hasOwn(d.state.scopes, searchParams.get("scope")))
