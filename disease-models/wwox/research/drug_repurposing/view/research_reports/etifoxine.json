@@ -4,7 +4,7 @@
   "date": "28 November 2026",
   "summary": "A comparison of endogenous neurosteroid production and direct GABA-A modulation.",
   "graph": {
-    "evidence": "Human free plasma parent is estimated far below the nominal concentration at which the rat fast-current assay showed a signal.",
+    "evidence": "Human free plasma parent is estimated below the nominal concentration at which the rat fast-current assay showed a signal.",
     "inference": "Juvenile neural exposure and steroid flux remain unknown.",
     "hypothesis": "A delayed response could require new neurosteroid production.",
     "experiment": "Pair local exposure, isotope flux and fast versus delayed inhibitory function."

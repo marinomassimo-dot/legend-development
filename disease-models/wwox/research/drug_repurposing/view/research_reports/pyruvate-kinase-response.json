@@ -10,7 +10,7 @@
     "experiment": "Measure local parent, PK flux and ATP at matched activity."
   },
   "evidence": [
-    "Half-maximal activation of PKM2 was about threefold that of WT erythrocyte PKR in one assay panel. PKM1 was unmeasured. Total rat brain/plasma AUC ratios were 0.057 and 0.091."
+    "The half-maximal activation concentration for PKM2 was about threefold that for WT erythrocyte PKR in one assay panel. PKM1 was unmeasured. Total rat brain/plasma AUC ratios were 0.057 and 0.091."
   ],
   "inference": [
     "A cross-species sensitivity requires 20% free brain parent at the modeled peak and 63% at the mean to reach the PKM2 half-maximal activation. These are conditional values. H3 activity is a competing explanation."

@@ -335,10 +335,6 @@
   "src": "en",
   "text": "Up: a removable fraction at the burst clearly below the abolition threshold. Down: a plateau below the threshold, which stays unresolved rather than refuting the mechanism."
  },
- "2859d6a86ffd": {
-  "src": "en",
-  "text": "Potency is pH-dependent (declared about 6-fold; IC50 at pH 6.9 and 7.6 abstract level, same developer); for the series prototype the maximum moved little (76 to 83 percent, measured in oocytes)."
- },
  "29a1f4098294": {
   "src": "en",
   "text": "Measure its removable fraction in the isolated NMDA-receptor current first; compare with the control only up to that fraction. A second modulator of the same site controls chemotype only."
@@ -2146,6 +2142,10 @@
  "e0b2aa1be56d": {
   "src": "en",
   "text": "Other rows of the package, not classified by it as rivals, complementary or compatible: H1: Response insufficient for the stress (low NRF2 tone or reserve) || H3: Benefit mediated by astrocytes or another compartment || H4: Differences between cell types or developmental phases || H5: Compound benefit independent of NRF2 || H6: No benefit or worsening"
+ },
+ "e0c9029cfd55": {
+  "src": "en",
+  "text": "Potency is pH-dependent (declared about 6-fold; IC50 lower at pH 6.9 than at pH 7.6 abstract level, same developer); for the series prototype the maximum moved little (76 to 83 percent, measured in oocytes)."
  },
  "e1d3e0229ea0": {
   "src": "en",

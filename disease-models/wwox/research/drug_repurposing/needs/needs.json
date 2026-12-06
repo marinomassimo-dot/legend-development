@@ -3383,7 +3383,7 @@
      "readout_level": "functional",
      "direction_observed": "decreased",
      "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
-     "limits": "Pooled events, not animals; amplitude, not GABA concentration or reversal potential; the authors caution that this age group may mimic a late-stage disorder (map CHAIN B). [IT36] mIPSC not recorded; a high-KCl internal; no antagonist named for isolation; recorded interneurons (5 cells, 4 animals) not PV-identified; presynaptic, postsynaptic or cell-number change all fit. [IT36] The unit of the KS test is not declared; the size of the reported p values is compatible with events and not with one value per cell, and 10 of 18 lie below that floor; no contradiction of the paper is asserted. [SCI42] Consequences of the a high-KCl internal solution with no antagonist named: unblocked excitatory events at -70 mV, a 4 x SD threshold that makes counted frequency amplitude-dependent, an undeclared frequency metric; the higher knockout input resistance argues against a pure artefact.",
+     "limits": "Pooled events, not animals; amplitude, not GABA concentration or reversal potential; the authors caution that this age group may mimic a late-stage disorder (map CHAIN B). [IT36] mIPSC not recorded; a high-KCl internal; no antagonist named for isolation; recorded interneurons (5 cells, 4 animals) not PV-identified; presynaptic, postsynaptic or cell-number change all fit. [IT36] The unit of the KS test is not declared; the size of the reported p values is compatible with events and not with one value per cell, and 10 of 18 lie below that floor; no contradiction of the paper is asserted. [SCI42] Consequences of the high-KCl internal solution with no antagonist named: unblocked excitatory events at -70 mV, a 4 x SD threshold that makes counted frequency amplitude-dependent, an undeclared frequency metric; the higher knockout input resistance argues against a pure artefact.",
      "pmid": "34634460",
      "locators": [
       {
@@ -3709,7 +3709,7 @@
      "readout_level": "none",
      "direction_observed": "not measured",
      "evidence_scope": "UNVERIFIED_HYPOTHESIS",
-     "limits": "Placeholder observation: the absence is the datum. [SCI42] The only inhibitory recording in the WWOX neocortical slice (34634460) used a a high-KCl pipette at -70 mV, so its amplitude cannot report the native chloride gradient; a raised native postsynaptic chloride cannot lower it through the driving force; a presynaptic chloride effect is not excluded.",
+     "limits": "Placeholder observation: the absence is the datum. [SCI42] The only inhibitory recording in the WWOX neocortical slice (34634460) used a high-KCl pipette at -70 mV, so its amplitude cannot report the native chloride gradient; a raised native postsynaptic chloride cannot lower it through the driving force; a presynaptic chloride effect is not excluded.",
      "pmid": "34268881",
      "locators": [
       {
@@ -3771,7 +3771,7 @@
     "Premise unmeasured; the one functional inhibitory measurement is amplitude hypofunction, a competing account (working model, 2026-09-27).",
     "Marker-level data cut both ways (see NEED-INHIBITORY-HYPOFUNCTION).",
     "IT13 P3a (2026-10-31; transcript level only, independently recomputed): in the P17 Wwox-deletion deposits the NKCC1:KCC2 transcript ratio is not raised (Slc12a2 lower in 4 of 4 contrasts, -0.45 to -1.09 log2; Slc12a5 lower in 3 of 4 and higher in the stem-cell-targeted hippocampus contrast; log2 ratio change -0.54, -1.10, -0.23 in hippocampus and +0.20 in cortex); n of 2 to 4 animals and a control-line background that is not negligible. This gives no transcript support for the chloride-gradient premise; the chloride gradient (E_GABA) itself is unmeasured.",
-    "IT14 P3 (2026-11-01): the source's sIPSC recordings use a a high-KCl internal solution, which raises the chloride driving force, so sIPSC amplitude is uninformative about E_GABA; a physiological-chloride measurement is still needed."
+    "IT14 P3 (2026-11-01): the source's sIPSC recordings use a high-KCl internal solution, which raises the chloride driving force, so sIPSC amplitude is uninformative about E_GABA; a physiological-chloride measurement is still needed."
    ],
    "sources": {
     "cards": [

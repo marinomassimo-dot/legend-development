@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "input_sha256": "0ef429af71bd3719a0c3a524a038fa88e4c48b3ace31d1f0b7575b1ce12fd59e",
+  "input_sha256": "7ff158d704076a7450d847888f3778f73b53b1faeef2fe96858f3f899606f71c",
   "epistemic_status": "IPOTESI",
   "canonical": false,
   "assessment": "REQUIRES_QUALIFICATION",
@@ -142,7 +142,7 @@
           "cell_type": "enzyme and fibroblast",
           "developmental_stage": "UNKNOWN"
         },
-        "measured_result_note": "Curated PDK inhibitor. Among the measurements retrieved, three enzyme rows record no half-maximal inhibition (IC50 above the top concentration tested; CHEMBL1133665, CHEMBL1132309, CHEMBL1133733, which carry identical companion values and record no top concentration), other enzyme-level rows differ (EC50 in the high-micromolar range, CHEMBL5370584; EC50 in the millimolar range with partial inhibition at the top concentration tested, CHEMBL4308888; Kd above the top concentration tested, CHEMBL3813671; EC50 above the top concentration tested, CHEMBL4732185) and a fibroblast lactate-oxidation effect appears at a high nominal concentration: weak in vitro. The repository's existing safety position (peripheral neuropathy, BLOCK-1) is unchanged by this card.",
+        "measured_result_note": "Curated PDK inhibitor. Among the measurements retrieved, three enzyme rows record no half-maximal inhibition (IC50 recorded only as a high lower bound; CHEMBL1133665, CHEMBL1132309, CHEMBL1133733, which carry identical companion values and record no top concentration), other enzyme-level rows differ (EC50 in the high-micromolar range, CHEMBL5370584; EC50 in the millimolar range with 64.2 % inhibition at a higher concentration, CHEMBL4308888; Kd recorded only as a high lower bound, CHEMBL3813671; EC50 recorded only as a very high lower bound, CHEMBL4732185) and a fibroblast lactate-oxidation effect appears at a high nominal concentration: weak in vitro. The repository's existing safety position (peripheral neuropathy, BLOCK-1) is unchanged by this card.",
         "evidence_scope": "EXTERNAL_DATABASE_RECORD"
       },
       {
