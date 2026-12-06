@@ -13,6 +13,9 @@ control actually caught it**, and what a later session can measure to know wheth
 names the file it is drawn from. Where the record and a prior summary disagree, the record wins,
 and § 0.3 lists the three places where that happened.
 
+> 2026-12-06 (SCI, ADV-584): the one Italian quotation in this record is given in English translation; the
+> original stays in git history at commit `d7cf0acf7`.
+
 **Analyst scope.** Read-only toward every actor's manifests, dossiers, receipts and task contracts;
 no scientific current file, no `BATCH_COMMIT`, no receipt-schema change, no push. The proposals in
 § 9 are proposals.
@@ -767,7 +770,7 @@ a correction.
 | PMID 16223882 (`scientist-c`) | Ad-WWOX restoration in three WWOX-negative lung cancer lines; xenografts **from pre-treated cells** | *"the in vivo result is demonstrated on pre-treated cells and never inside a Wwox-expressing tumour"* |
 | PMID 18460020 (`scientist-c`) | Ad-WWOX in pancreatic carcinoma; **engraftment prevention with a dying inoculum**; the Ad-WWOX histology arm **occupies zero pixels** because no treated tumours formed to section | not tumour treatment |
 | PMID 21731849 (`scientist-c`) | a same-lab **review**; contribution is synthesis only | no measurement of its own |
-| PMID 34268881 (`scientist-a`) | AAVS1/lentiviral WWOX **rescue in isogenic cortical organoids**, ubiquitous promoter, **supraphysiological** expression, **partial** rescue, applied after organoid formation | *"il rescue prova che alcuni fenotipi sono modificabili… ma non autorizza inferenze cliniche su vettore, dose, distribuzione o sicurezza"* — the authors themselves call it proof of concept and ask for *"fine-tuning of expression levels"* |
+| PMID 34268881 (`scientist-a`) | AAVS1/lentiviral WWOX **rescue in isogenic cortical organoids**, ubiquitous promoter, **supraphysiological** expression, **partial** rescue, applied after organoid formation | *"the rescue proves that some phenotypes are modifiable… but does not license clinical inferences about vector, dose, distribution or safety"* (translated from the Italian) — the authors themselves call it proof of concept and ask for *"fine-tuning of expression levels"* |
 
 🔴 **A correction to the summary framing.** A flat statement that *"the lot contains no
 rescue-of-established-disease design"* is not accurate as written and should be scoped. It is exactly
