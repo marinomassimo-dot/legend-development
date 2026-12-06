@@ -77,8 +77,9 @@ These ran before `main` was merged; the push gate re-checks the merged tree.
 
 ## Seen, not touched
 
-- `fulltext_dossiers/PMID34268881.md` is still partly Italian (76 of 289 non-empty lines hit the Italian
-  vocabulary, 2026-12-06) and has no row in the English inventory TSV, so the inventory is not a complete list.
+- `fulltext_dossiers/PMID34268881.md` was partly Italian and had no row in the English inventory TSV when
+  scanned on 2026-12-06; another actor's translation reached `main` the same day (`e0c3d6283`, not checked here).
+  The two files of (b) with orchestration quotations also had no inventory row, so the TSV is not a complete list.
 - The registry and ledger strings quoted above remain Italian in the state files (IT, BATCH_COMMIT).
 - The two adv302 frozen files were not opened. No Atlas, view-builder or i18n file was edited.
 
@@ -86,3 +87,8 @@ These ran before `main` was merged; the push gate re-checks the merged tree.
 
 Producer: sonnet 5.5, high, 38 turns, output 44,186, cache read 3.36 M, cache creation 0.13 M, peak context
 142 k. Delegate: sonnet 5.5, medium, 4 turns, output 6,009, cache read 0.09 M, cache creation 0.04 M.
+
+## Landing state
+
+2026-12-06: the first `safe_push` was stopped by Claude Code for low system memory while the session was idle,
+before anything reached `main`. It was not restarted. This text is on `main` only if a later push landed it.
