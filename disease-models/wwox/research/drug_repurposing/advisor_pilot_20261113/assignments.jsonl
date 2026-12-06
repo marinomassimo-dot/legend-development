@@ -1096,3 +1096,5 @@
 {"assessment": "HOST", "id": "ADV-558", "key": "blind-rendered-reread-of-cards-given-added-text-or-decision-box-after-adv-554-to-556-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T12:40:53Z"}
 {"assessment": "HOST", "id": "ADV-559", "key": "felbamate-and-fenfluramine-two-string-repair-after-blind-rendered-read-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T12:53:06Z"}
 {"assessment": "HOST", "id": "ADV-560", "key": "new-wwox-missense-f237l-case-report-pmid-43135548-read-and-place-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-05T14:17:32Z"}
+{"assessment": "HOST", "id": "ADV-561", "key": "atlante-pilota-pv-axis-source-side-what-is-measured-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T17:19:33Z"}
+{"assessment": "HOST", "id": "ADV-562", "key": "atlante-pilota-pv-axis-consumer-side-what-comparisons-assume-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T17:19:33Z"}
