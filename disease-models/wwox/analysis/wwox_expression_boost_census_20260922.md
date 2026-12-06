@@ -313,7 +313,7 @@ Applying the `PAPER 050` standard from §1.3 (**wrong direction** ∨ **thousand
 |---|---|---|---|
 | Decitabine / 5-aza-dC | the **entire methylome**; A1's own control gene set (FHIT, FUS1, PTEN) moved in the same patients, and A4 measured *"Alteration of global methylation levels was not observed"* while A1 used **LINE-1 global methylation** as its surrogate | 🔴 **No — maximal shotgun** | **Fails.** And note A1 found WWOX change did **not** correlate with LINE-1 demethylation (Spearman r = **−0.04**, P = **0.87**, n = 19) — so even the *mechanism* is not demonstrated |
 | HDAC inhibitors (valproate, TSA) | thousands, plus valproate's own non-HDAC pharmacology | 🔴 **No** | **Fails on specificity.** Direction is right; selectivity is absent |
-| Sp1 modulators | *"Sp1 controls thousands of genes"* and *"nearly all … inhibit Sp1"* | 🔴 **No** | **Already failed — twice over.** This is the repo's own precedent |
+| Sp1 modulators | *"Sp1 controls thousands of genes"* and *"nearly all … inhibit it"* | 🔴 **No** | **Already failed — twice over.** This is the repo's own precedent |
 | STAT3 modulation | thousands; and the reported direction is WWOX **suppression** by leptin/STAT3 | 🔴 **No** | **Fails on both criteria** |
 | antagomiR-153 / -186-5p | miR-153 has documented targets incl. **PTEN and AKT**; the WWOX 3′UTR has **eleven** reported miRNA inputs | 🔴 **No** | **Fails.** Already 🔴 red in the ledger |
 | Toosendanin | screened out of a 19,050-gene knockout library; a triterpenoid neurotoxin | 🔴 **No**, and 🔴 **direction not even demonstrated** | **Fails on evidence class before specificity is reached** |
