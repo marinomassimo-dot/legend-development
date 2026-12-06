@@ -9,6 +9,8 @@ from types import SimpleNamespace
 
 from agent_access import Atlas
 from compound_page import compound_page
+from map_assets import bucket, publish as publish_map
+from pages import write_json
 from rank_history import collect
 from paper_page import locate, summarize
 from shared_annotations import project
@@ -63,6 +65,64 @@ class PublicAtlasTest(unittest.TestCase):
             revision_file.write_text(json.dumps({"revision": "v2"}))
             with self.assertRaises(ValueError):
                 atlas.explore(node_id="one")
+
+    def test_public_map_lookup_without_downloading_the_html(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            write_json(root / "revisione.json", {"revision": "v1"})
+            nodes = {
+                "center": {"id": "center", "kind": "compound", "label": "Probe"},
+                "near": {
+                    "id": "near",
+                    "kind": "estimate",
+                    "label": "Linked",
+                    "details": {"endpoint": "translation"},
+                },
+                "far": {
+                    "id": "far",
+                    "kind": "estimate",
+                    "label": "Independent",
+                    "path": "disease-models/wwox/report.md",
+                    "line": 8,
+                    "details": {
+                        "endpoint": "translation",
+                        "context": {"species": "mouse"},
+                    },
+                },
+            }
+            publish_map(
+                root,
+                {
+                    "nodes": nodes,
+                    "edges": [
+                        ["center", "near", "qualifies", "report.md:8", "model only"]
+                    ],
+                    "commit": "v1",
+                },
+                write_json,
+            )
+            atlas = Atlas(root)
+            near = atlas.explore(node_id="center")
+            self.assertEqual(near["relations"][0]["neighbor"]["id"], "near")
+            self.assertEqual(near["relations"][0]["qualification"], "model only")
+            self.assertEqual(
+                atlas.explore(node_id="center", direction="in")["total_relations"], 0
+            )
+            lateral = atlas.explore(
+                node_id="center", query="translation", field="endpoint"
+            )
+            self.assertEqual(lateral["relation"], "retrieval match")
+            (record,) = lateral["records"]
+            self.assertEqual(
+                (record["id"], record["matched_fields"]), ("far", ["endpoint"])
+            )
+            self.assertTrue(record["source"].endswith("/report.md#L8"))
+            self.assertEqual(atlas.explore(query="mouse", field="model")["total"], 1)
+            write_json(
+                root / ("mappa/" + bucket("center") + ".json"), {"revision": "v2"}
+            )
+            with self.assertRaisesRegex(ValueError, "release changed"):
+                Atlas(root).explore(node_id="center")
 
     def test_ranked_compound_requires_same_revision_and_both_goals_are_preserved(self):
         with tempfile.TemporaryDirectory() as temp:
