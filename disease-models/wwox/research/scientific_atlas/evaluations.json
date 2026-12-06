@@ -90,5 +90,20 @@
     "examined": 5,
     "supported_links": 5,
     "complete": true
+  },
+  {
+    "hour": 3,
+    "started": "2026-12-06T01:41:01.344644+00:00",
+    "finished": "2026-12-06T01:41:31.688424+00:00",
+    "compound": "Clemastina",
+    "question": "Le fonti distinguono maturazione, prima guaina e funzione?",
+    "checked_score": true,
+    "checked_absence": false,
+    "answer_bytes": 2080,
+    "reading_comparison": {},
+    "revision": "14ea62b201b76f58bcf880020d569d27848eb6de",
+    "examined": 3,
+    "supported_links": 3,
+    "complete": true
   }
 ]
