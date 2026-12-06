@@ -123,8 +123,7 @@ FILES ADDED      exactly one — this file
 
 `CLAUDE.md` § 0: no ACTIVE lease and no runtime inventory ⇒ `BOOTSTRAP_MODE`. This session is
 not Orchestrator, issues nothing, and creates no actor. The single act it performs — writing one
-file under `learning/plan/` on its own branch — traces to **H.1 `WORK_COMMIT`** (*"ogni attore,
-solo proprio branch, granularità milestone"*), an annex, not a role contract.
+file under `learning/plan/` on its own branch — traces to **H.1 `WORK_COMMIT`** (*"each actor, on their own branch, at milestone granularity"*), an annex, not a role contract.
 
 **The fingerprint is unchanged from the value composed in the previous record** at `9e10190`,
 which is expected: `b72af2f` added one file under `learning/`, and no input of the scientist set
@@ -233,7 +232,7 @@ STAGE 2 · CROSS-QUERY    the pinned corpus opens. The reader records what the m
 
 The freeze between the stages is the same instrument `BENCH-AB-001` already uses at the same
 moment, for the same reason, and it is what makes anchoring **detectable**: the pre-corpus record
-exists, is digested, and cannot be revised. Stage 2 is also where *"possibilità di dissentire"*
+exists, is digested, and cannot be revised. Stage 2 is also where *"room for dissent"*
 stops being an aspiration — disagreeing with the existing model is a first-class stage-2 output
 with its own destination.
 
@@ -259,7 +258,7 @@ therefore inside § 28.
 | **C-7** | **DISSENT SURFACE** — at least one existing claim the reading could corroborate, narrow or reverse | **SCORE** | structural overlap of pathway / endpoint / model / genotype against the 39 claims of `claim_registry_current.md`. Zero overlap is not disqualifying; it means stage 2 will be empty and the pilot will not exercise the half that only a real experiment has |
 | **C-8** | **COMPLEXITY BAND** — differentiating, and completable at full depth in one session | **SCORE** | the evidence-unit count from C-3, read as a band. A two-page case report leaves the two readers nothing to diverge on; a 60-panel multi-omics paper makes both declare partial and the pilot measures budget instead of method. PMID 42397075's **65 units / 109 panels** is a defensible upper anchor: the benchmark's own designers treated it as one session's work |
 
-**Why "possibilità di dissentire" is a score and not a gate.** A pilot on a paper with no bearing
+**Why "room for dissent" is a score and not a gate.** A pilot on a paper with no bearing
 on any existing claim still measures independence, traceability and reviewability — three of the
 four success criteria in § 7. It only fails to exercise the fourth kind of output (paper-vs-corpus
 contradiction). Making it a gate would let a scarce corpus veto the pilot entirely.
@@ -287,8 +286,7 @@ their surfaces directly in the shared checkout — the numbers below are mine, n
 | 25238781 | `_PMC.html` | **12 894** | — | short for a primary report; `Aqeilan 2014` |
 
 🔴 **Three of twelve fail C-2 on a measurement the census cannot make**, and the queue's own
-Appendix 3 predicted exactly this: *"la forma 2 è la più pericolosa delle tre, ed è quella che
-nessuna guardia attuale vede"* — a body that exists, is 258 characters, passes every existence
+Appendix 3 predicted exactly this: *"form 2 is the most dangerous of the three, and current guards cannot detect it"* — a body that exists, is 258 characters, passes every existence
 check, and would validate as `article_text` in a manifest until a locator tried to quote a
 sentence that is not there.
 
@@ -486,8 +484,7 @@ checkout as the current directory."* A PASS obtained inside an ephemeral worktre
 ### 5.1 · Four different functions get confused into one question
 
 The dispatch is right not to assume C is synthesis, and the repository forbids it twice over:
-§ 27 — *"la sintesi forzata è un errore"*; § 28 — Plan *"NON risolve significato scientifico
-conteso."* But "do we need a third Scientist" collapses four things that have different triggers,
+§ 27 — *"forced synthesis is an error"*; § 28 — Plan *"cannot resolve disputed scientific meaning."* But "do we need a third Scientist" collapses four things that have different triggers,
 different inputs and different authority. **Only one of them is a third reader, and only one of
 them is even a Scientist.**
 
@@ -495,7 +492,7 @@ them is even a Scientist.**
 |---|---|---|---|---|
 | **F-1** | **third reading** of the same paper | both first passes declared **partial** with non-overlapping gaps such that the union still leaves the population uncovered | the packet + a mode scoped to the gap; **not** either reading | a reader. This is a coverage remedy, not an adjudication |
 | **F-2** | **peer review of an inference** | C.1 floors: `inferenza L2 importante → R1 PEER`; `therapeutic-actionable → R2 INDEPENDENT` | the claim + its locators + the packet; **not** the other reading | C.4: `INFERENCE → peer Scientist`. Reviewer, not reader. *"reviewer senza evidenza contribuita"* |
-| **F-3** | **adjudication** of persistent disagreement | `disaccordo scientifico persistente → R3 TRIADIC`, and only after **max 2 rounds** | both statements, quoted and typed, plus both locator sets | a **turn**, never a post. C.3: `AUTHOR ≠ REVIEWER ≠ ADJUDICATOR`, rotation, *"mai coppie fisse"* |
+| **F-3** | **adjudication** of persistent disagreement | `persistent scientific disagreement → R3 TRIADIC`, and only after **max 2 rounds** | both statements, quoted and typed, plus both locator sets | a **turn**, never a post. C.3: `AUTHOR ≠ REVIEWER ≠ ADJUDICATOR`, rotation, *"mai coppie fisse"* |
 | **F-4** | **blind locator audit** | 🔴 **always** — it is not conditional | only `(proposition, quote, anchor)` triples + the source artifact. **No dossier, no conclusions, no reader identity** | **not a Scientist.** Forms no scientific conclusion and holds no authority. `legend-locator-audit` is the existing instrument |
 
 🔴 **F-4 is the one most often mistaken for "a third Scientist" and it is the least like one.**
@@ -541,7 +538,7 @@ static specialization § 32 forbids the moment it acquires a *fixed* one — and
 
 ### 6.1 · The pilot's process review has floor R4, and that is measured, not chosen
 
-C.1: `processo inferenziale methodology-changing → R4 METHOD (Mirror)`, *"derogabili solo verso
+C.1: `inference process that changes the method → R4 METHOD (Mirror)`, *"derogabili solo verso
 l'ALTO."* A first end-to-end run of a new pipeline configuration is methodology-changing on its
 face. **R4 is therefore the floor, and going below it requires a registered rationale.**
 

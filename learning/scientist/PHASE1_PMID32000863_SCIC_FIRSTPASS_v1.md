@@ -440,8 +440,8 @@ authorized batch can act.
 `disease-models/wwox/registries/claim_registry_current.md` line 300 is the *Evidence boundary* added
 by `BATCH_20260810_005`. It contains exactly **one** `Fig. 7` citation and it reads **`Fig. 7b`**:
 
-> *"…registra che **il litio ha soppresso le crisi da PTZ in TUTTI E TRE i genotipi, wild-type
-> incluso** (Fig. 7b; per l'etosuccimide il testo dichiara `n.s.` …)"*
+> *"…records that **lithium suppressed PTZ-induced seizures in ALL THREE genotypes, including
+> wild type** (Fig. 7b; for ethosuximide, the text reports `n.s.` …)"*
 
 **The lithium experiment is Figure 7d.** Figure 7b is ethosuximide. The manifest it cites says
 "Figure 7d" in both of its lithium locators; I verified from the image that lithium is panel d.
@@ -473,16 +473,15 @@ the pSer9 data support that. So this is a **misdescribed premise**, not a revers
 it should be corrected without disturbing the claim's status.
 
 🔴 **What makes this worth escalating:** line 297 (`BATCH_20260726_001`) already reframed the claim
-*"da «GSK3β è elevata» (osservazione di abbondanza) a «GSK3β è de-repressa»"*, and line 298 attached
-a `PREMISE_TAG` to *"che l'abbondanza di proteina GSK3β riporti l'attività di GSK3β"*. **That
+*"from elevated GSK3β (an abundance observation) to disinhibited GSK3β"*, and line 298 attached
+a `PREMISE_TAG` to *"that GSK3β protein abundance reports GSK3β activity"*. **That
 `PREMISE_TAG` guards a premise the primary never instantiated** — there is no abundance observation
 to question. Two batches built qualifications on top of a base sentence that misstates the
 measurement, and neither corrected the sentence.
 
 And the manifest recorded it correctly on day one: *"total GSK3-beta protein is essentially
 unchanged… GSK3-beta is dis-inhibited, not more abundant."* `BATCH_20260810_005` closed the lithium
-locator's propagation gap and wrote its own diagnosis — *"Il locator esisteva dal giorno della
-lettura e non era mai arrivato fin qui: è un difetto di propagazione, non di lettura"* — while a
+locator's propagation gap and wrote its own diagnosis — *"The locator had existed since the read and had never reached this record. The failure was in propagation"* — while a
 second instance of the identical class, sitting in the same manifest and contradicting the same
 claim's `Summary`, was left in place. **The repair fixed the instance and not the class.** The
 working-model mirror carries the residue too: line 164 reads *"not merely elevated abundance"*,
@@ -506,9 +505,9 @@ hand to each claim it constrains will keep missing claims.
 
 - **CLAIM 035** (Wang 2012, PMID 22193544): WWOX inhibits GSK-3β via the SDR 388–407/L404 docking
   motif, the inhibition is **S9-independent**, and the canonical text warns that WWOX-loss-driven
-  de-repression *"sarebbe **invisibile a un western anti-fosfo-S9**, che è il saggio standard —
-  qualunque studio WWOX-DEE che usi pS9 come readout di attività GSK3β produrrà un **falso
-  negativo**"*.
+  de-repression *"would be **invisible on an anti-phospho-S9 western blot**, the standard assay.
+  A WWOX-DEE study using pS9 as the GSK3β activity readout would yield a **false
+  negative**"*.
 - **CLAIM 016** (Cheng 2020): a phospho-S9 western in WWOX-null brain returns a **positive** result.
 
 The canonical model asserts that the assay will produce a false negative, and holds alongside it a
