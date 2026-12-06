@@ -1,0 +1,377 @@
+{
+ "features_missing": [],
+ "lineage_panel_used": [
+  "Dlx1",
+  "Dlx2",
+  "Dlx5",
+  "Dlx6",
+  "Arx",
+  "Erbb4"
+ ],
+ "E_plus_genes": [
+  "Slc17a7",
+  "Camk2a",
+  "Satb2",
+  "Slc17a6",
+  "Neurod6",
+  "Neurod2"
+ ],
+ "Pvalb": {
+  "cells": 60,
+  "evaluable": 41,
+  "counts": {
+   "KO-higher": 7,
+   "KO-lower": 33,
+   "tie": 1
+  },
+  "reading": "intermediate",
+  "by_exclusion": {
+   "X0": {
+    "cells": 12,
+    "evaluable": 12,
+    "KO-higher": 0,
+    "KO-lower": 12,
+    "tie": 0,
+    "thin": 0
+   },
+   "X1": {
+    "cells": 12,
+    "evaluable": 12,
+    "KO-higher": 0,
+    "KO-lower": 12,
+    "tie": 0,
+    "thin": 0
+   },
+   "X2": {
+    "cells": 12,
+    "evaluable": 9,
+    "KO-higher": 2,
+    "KO-lower": 7,
+    "tie": 0,
+    "thin": 3
+   },
+   "X3": {
+    "cells": 12,
+    "evaluable": 4,
+    "KO-higher": 2,
+    "KO-lower": 1,
+    "tie": 1,
+    "thin": 8
+   },
+   "X4": {
+    "cells": 12,
+    "evaluable": 4,
+    "KO-higher": 3,
+    "KO-lower": 1,
+    "tie": 0,
+    "thin": 8
+   }
+  },
+  "by_evidence": {
+   "G1": {
+    "KO-higher": 2,
+    "KO-lower": 3,
+    "tie": 0,
+    "thin": 0
+   },
+   "G1b": {
+    "KO-higher": 0,
+    "KO-lower": 2,
+    "tie": 0,
+    "thin": 3
+   },
+   "G2": {
+    "KO-higher": 0,
+    "KO-lower": 3,
+    "tie": 0,
+    "thin": 2
+   },
+   "G2b": {
+    "KO-higher": 0,
+    "KO-lower": 2,
+    "tie": 0,
+    "thin": 3
+   },
+   "V1": {
+    "KO-higher": 0,
+    "KO-lower": 3,
+    "tie": 0,
+    "thin": 2
+   },
+   "S1": {
+    "KO-higher": 0,
+    "KO-lower": 5,
+    "tie": 0,
+    "thin": 0
+   },
+   "S2": {
+    "KO-higher": 0,
+    "KO-lower": 3,
+    "tie": 0,
+    "thin": 2
+   },
+   "S3": {
+    "KO-higher": 0,
+    "KO-lower": 3,
+    "tie": 0,
+    "thin": 2
+   },
+   "S5": {
+    "KO-higher": 0,
+    "KO-lower": 2,
+    "tie": 0,
+    "thin": 3
+   },
+   "T2": {
+    "KO-higher": 0,
+    "KO-lower": 3,
+    "tie": 0,
+    "thin": 2
+   },
+   "L1": {
+    "KO-higher": 2,
+    "KO-lower": 2,
+    "tie": 1,
+    "thin": 0
+   },
+   "L2": {
+    "KO-higher": 3,
+    "KO-lower": 2,
+    "tie": 0,
+    "thin": 0
+   }
+  }
+ },
+ "Sst": {
+  "cells": 60,
+  "evaluable": 58,
+  "counts": {
+   "KO-higher": 58,
+   "KO-lower": 0,
+   "tie": 0
+  },
+  "reading": "S (stable)",
+  "by_exclusion": {
+   "X0": {
+    "cells": 12,
+    "evaluable": 12,
+    "KO-higher": 12,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "X1": {
+    "cells": 12,
+    "evaluable": 12,
+    "KO-higher": 12,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "X2": {
+    "cells": 12,
+    "evaluable": 12,
+    "KO-higher": 12,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "X3": {
+    "cells": 12,
+    "evaluable": 11,
+    "KO-higher": 11,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 1
+   },
+   "X4": {
+    "cells": 12,
+    "evaluable": 11,
+    "KO-higher": 11,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 1
+   }
+  },
+  "by_evidence": {
+   "G1": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "G1b": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "G2": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "G2b": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "V1": {
+    "KO-higher": 3,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 2
+   },
+   "S1": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "S2": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "S3": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "S5": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "T2": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "L1": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   },
+   "L2": {
+    "KO-higher": 5,
+    "KO-lower": 0,
+    "tie": 0,
+    "thin": 0
+   }
+  }
+ },
+ "overlap": {
+  "L2xX3_vs_S2xX3": {
+   "ctrl": {
+    "a": 385,
+    "b": 46,
+    "inter": 45,
+    "jaccard": 0.117
+   },
+   "ko": {
+    "a": 308,
+    "b": 58,
+    "inter": 51,
+    "jaccard": 0.162
+   }
+  },
+  "L1xX0_vs_S1xX0": {
+   "ctrl": {
+    "a": 1092,
+    "b": 658,
+    "inter": 356,
+    "jaccard": 0.255
+   },
+   "ko": {
+    "a": 1059,
+    "b": 648,
+    "inter": 360,
+    "jaccard": 0.267
+   }
+  },
+  "G1xX0_vs_G2xX0": {
+   "ctrl": {
+    "a": 500,
+    "b": 311,
+    "inter": 181,
+    "jaccard": 0.287
+   },
+   "ko": {
+    "a": 491,
+    "b": 298,
+    "inter": 176,
+    "jaccard": 0.287
+   }
+  },
+  "G1xX3_vs_G2xX3": {
+   "ctrl": {
+    "a": 114,
+    "b": 66,
+    "inter": 36,
+    "jaccard": 0.25
+   },
+   "ko": {
+    "a": 133,
+    "b": 68,
+    "inter": 35,
+    "jaccard": 0.211
+   }
+  },
+  "G1xX0_vs_S2xX3": {
+   "ctrl": {
+    "a": 500,
+    "b": 46,
+    "inter": 38,
+    "jaccard": 0.075
+   },
+   "ko": {
+    "a": 491,
+    "b": 58,
+    "inter": 51,
+    "jaccard": 0.102
+   }
+  },
+  "G2xX0_vs_S2xX3": {
+   "ctrl": {
+    "a": 311,
+    "b": 46,
+    "inter": 44,
+    "jaccard": 0.141
+   },
+   "ko": {
+    "a": 298,
+    "b": 58,
+    "inter": 42,
+    "jaccard": 0.134
+   }
+  }
+ },
+ "pvalb_nuclei_and_excitatory_umi": {
+  "ctrl": {
+   "pv_pos_all_nuclei": 53,
+   "pv_pos_with_any_gaba_UMI": 31,
+   "of_those_with_E_UMI": 27,
+   "pv_pos_without_any_gaba_UMI": 22,
+   "pv_umi_all_nuclei": 70,
+   "pv_umi_in_nuclei_with_E_UMI": 59,
+   "nuclei": 3182
+  },
+  "ko": {
+   "pv_pos_all_nuclei": 33,
+   "pv_pos_with_any_gaba_UMI": 16,
+   "of_those_with_E_UMI": 13,
+   "pv_pos_without_any_gaba_UMI": 17,
+   "pv_umi_all_nuclei": 37,
+   "pv_umi_in_nuclei_with_E_UMI": 31,
+   "nuclei": 2920
+  }
+ }
+}
