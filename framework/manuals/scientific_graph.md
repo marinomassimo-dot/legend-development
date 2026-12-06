@@ -80,12 +80,12 @@ Pages builds the map from the release revision. Add `--publish-atlas` when insta
 
 Run the reading comparison using `python3 framework/graph_curator/compare_readings.py Ganaxolone --slot 1`. Independent sessions with the same model receive the two filtered register rows, the complete record, or the compact summary. Eight fields are checked against the source. Times include session startup. Provider token counts include context and distinguish cached input. The test measures retrieval after documents have been located.
 
-Compound records and `legend_history` show the rank, score, and qualification by goal and round. Consecutive rounds with identical values are grouped. A missing round breaks the sequence. Each snapshot has a checkable SHA-256 in `storia/fonti.json`.
+Compound records and `legend_history` show the rank, score, and qualification by goal and round. Consecutive rounds with identical values are grouped. A missing round breaks the sequence. Each snapshot has a checkable SHA-256 in `storia/fonti.json`. The history records the original SCI_CODEX snapshot digest. The public snapshot applies reviewed English wording only where the source text digest matches `rank_notes_en.json`. Scores, order and qualifications come from the original ranking.
 
 Each indexed study has a public record at `fonti/PMID<id>.html` with its recorded passages. `legend_evidence` accepts `status`, `offset`, and `limit` to page through results or distinguish passages marked as found or sought. Surface type and the relationship between panel and text come from the register.
 
 `legend_sources(query, scope, limit)` searches the public source index. The page and MCP use the same checksummed records. Results identify a path match or a match to a linked identifier. If a molecule is missing from the rankings, `legend_compound` can surface ADV documents with that molecule in their paths.
 
-Open **Score breakdown** on a compound record for six criteria and their plausible ranges. The MCP `legend_compound` accepts `scenarios=true`, and `legend_rankings` accepts the scenario keys `base`, `meccanismo_preclinico`, or `accesso_e_fattibilita`. The goals retain separate rankings.
+Open **Score breakdown** on a compound record for six criteria and their plausible ranges. The MCP `legend_compound` accepts `scenarios=true`, and `legend_rankings` accepts `base`, `preclinical mechanism`, or `access and feasibility` for `post-spasm epilepsy` and `development`. The goals retain separate rankings.
 
 Public pages check `revisione.json` on opening and every ten minutes while visible. Reloading preserves the path, search, or node in the address.

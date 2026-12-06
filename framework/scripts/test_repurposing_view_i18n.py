@@ -31,6 +31,8 @@ def mask(x, key=""):
     if isinstance(x, dict):
         if key == "generated_from":
             return sorted(json.dumps(v, sort_keys=True) for v in x.values())
+        if key == "model_labels_it":
+            return dict.fromkeys(x, "")  # These values are display labels. Model identifiers are the keys.
         return {k: mask(v, k) for k, v in x.items() if k != "ui"}
     if isinstance(x, list):
         return [mask(v, key) for v in x]
@@ -58,29 +60,6 @@ def italian_ui_strings_left(page: str, lang: str) -> list:
     nodes = {re.sub(r"\s+", " ", html.unescape(t)).strip() for t in re.findall(r">([^<>]+)<", body)}      # whole text nodes: a label printed raw is a node of its own; a value quoted inside an authored sentence is not
     return sorted(v for k, v in ui.items() if k.startswith("UI_IT.") and len(v) >= 14 and tr.get(k) != v and v in nodes)
 
-
-def data_fields_in_italian(page: str, it_page: str) -> list:
-    """Values of the Italian-authored embedded-data fields (`rv.IT_DATA_FIELDS`) that a non-Italian page still carries in their Italian original. ADV-129 (2026-11-21): the client script prints
-    `summary_it` and `feasibility_it` of the work order on the 'next test' card as they are, so the English page painted Italian prose from the data object while the server-side text was translated;
-    a text scan of the rendered body cannot see it, and the script block is exactly what that scan removes. The comparison is with the same field of the Italian page, so a translation that
-    happens to be missing is found, and a field that is empty in both is not."""
-    def fields(doc):
-        blob = re.search(r'<script id="data" type="application/json">(.*?)</script>', doc, re.S).group(1)
-        out = []
-        def walk(o):
-            if isinstance(o, dict):
-                for k, v in o.items():
-                    if k in rv.IT_DATA_FIELDS and isinstance(v, str):
-                        out.append((k, v))
-                    else:
-                        walk(v)
-            elif isinstance(o, list):
-                for x in o:
-                    walk(x)
-        walk(json.loads(blob.replace("<\\/", "</").replace("<\\!--", "<!--")))
-        return out
-    original, here = fields(it_page), fields(page)
-    return [v[:60] for (k, v), (k2, v2) in zip(here, original) if k == k2 and v and v == v2] + ([] if len(here) == len(original) else ["field count differs"])
 
 
 CLEAR_EN = frozenset("the of and with that which from this these those are was were not is to for by as on or be has have been it its their than into only when where".split())
@@ -175,28 +154,37 @@ class InventoryIsCheckedWhereTheActorRunsIt(unittest.TestCase):
 
     def test_only_a_missing_english_translation_blocks_the_current_build(self):
         import contextlib
-        import copy
         import io
+        import tempfile
         from unittest import mock
-        ui = json.loads((DR / "view/i18n/ui_source.json").read_text(encoding="utf-8"))
-        content = json.loads((DR / "view/i18n/content_source.json").read_text(encoding="utf-8"))
-        saved = copy.deepcopy(rv.TRANS)
-        try:
+
+        label = "UI_IT.example"
+        ui = {label: "Interface label"}
+        h = "a" * 12
+        content = {h: {"src": "it", "text": "Source passage"}}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            directory = root / "view" / "i18n"
+            directory.mkdir(parents=True)
+            (directory / "ui_source.json").write_text(json.dumps(ui))
+            (directory / "content_source.json").write_text(json.dumps(content))
             for lang in ("en", "fr", "es", "de"):
-                h = next(k for k, v in content.items() if v["src"] != lang and k in rv.TRANS[lang]["content"])
-                trans = copy.deepcopy(saved)
-                del trans[lang]["content"][h]
-                rv.TRANS.clear()
-                rv.TRANS.update(trans)
+                translations = {
+                    lg: {"ui": {label: "Interface label"}, "content": {} if lg == lang else {h: "Translation"}}
+                    for lg in ("en", "fr", "es", "de")
+                }
                 out = io.StringIO()
-                with mock.patch.object(rv, "i18n_collect", return_value=(ui, content)), mock.patch.object(rv, "load_translations"), contextlib.redirect_stdout(out):
-                    self.assertEqual(rv.i18n_check(DR), int(lang == "en"), lang)
+                with (
+                    mock.patch.object(rv, "i18n_collect", return_value=(ui, content)),
+                    mock.patch.object(rv, "load_translations"),
+                    mock.patch.dict(rv.TRANS, translations, clear=True),
+                    contextlib.redirect_stdout(out),
+                ):
+                    self.assertEqual(rv.i18n_check(root), int(lang == "en"), lang)
                 if lang == "en":
                     self.assertIn(f"untranslated for {lang}: 1 passage(s), e.g. {h}", out.getvalue())
                 self.assertNotIn("inventory STALE", out.getvalue())
-        finally:
-            rv.TRANS.clear()
-            rv.TRANS.update(saved)
+
 
     def test_a_current_inventory_adds_nothing_to_the_check(self):
         import contextlib
@@ -358,7 +346,10 @@ class ActiveDashboardLanguages(unittest.TestCase):
     def test_english_is_the_initial_language_and_the_default_build(self):
         self.assertEqual(rv.build(DR, "shareable"), self.pages["en"])
         self.assertEqual(rv.LANG_FILE["en"], "index.html")
-        self.assertEqual(rv.build(DR, "full")[:200].count('lang="en"'), 1)
+        page = rv.build(DR, "full")
+        self.assertIn('<html lang="en">', page[:200])
+        self.assertNotIn('lang="it" class="orig"', page)
+        self.assertIn("Competitive NMDAR blockade. Experimental probe.", page)
 
     def test_translation_files_are_complete_and_keep_placeholders_identifiers_and_numbers(self):
         self.assertEqual(rv.i18n_check(DR), 0)
@@ -367,6 +358,7 @@ class ActiveDashboardLanguages(unittest.TestCase):
         ui, content = rv.i18n_collect(DR)
         self.assertEqual(json.loads((DR / "view/i18n/ui_source.json").read_text(encoding="utf-8")), ui)
         self.assertEqual(json.loads((DR / "view/i18n/content_source.json").read_text(encoding="utf-8")), content)
+        self.assertEqual({entry["src"] for entry in content.values()}, {"en"})
 
     def test_the_scientific_data_are_the_same_in_every_language(self):
         base = json.dumps(mask(data_of(self.pages["en"])), sort_keys=True)
@@ -415,16 +407,21 @@ class ActiveDashboardLanguages(unittest.TestCase):
             for lg in ("en",):
                 self.assertNotEqual(json.loads((DR / "view/i18n" / f"ui_{lg}.json").read_text(encoding="utf-8"))["UI_IT." + key], rv.UI_IT[key], (lg, key))
 
-    def test_an_italian_authored_data_field_is_never_left_in_italian_in_the_embedded_data_of_another_page(self):
-        """ADV-129: localise_it_fields() translates `summary_it` and `feasibility_it` in the data object a script prints; without it the English page painted them in Italian from the script."""
-        self.assertTrue(rv.IT_DATA_FIELDS)
-        self.assertGreater(len(data_fields_in_italian(self.pages["it"], self.pages["it"])), 0)          # the detector sees Italian when it is there (the Italian page is where it belongs)
-        for lg in ("en",):
-            self.assertEqual(data_fields_in_italian(self.pages[lg], self.pages["it"]), [], lg)
+    def test_embedded_work_order_uses_english_source(self):
+        source = json.loads((DR / "view/work_order.json").read_text(encoding="utf-8"))
+        entries = {row["need"]: row for row in source["entries"]}
+        work_order = data_of(self.pages["en"])["cur"]["work_order"]["entries"]
+        self.assertTrue(work_order)
+        for row in work_order:
+            for field in rv.WORK_ORDER_TEXT_FIELDS:
+                self.assertEqual(row[field], entries[row["need"]][field], (row["need"], field))
+                self.assertNotRegex(row[field], r"(?i)\b(?:capire se|non nota)\b")
+
 
     def test_no_italian_interface_text_is_left_outside_marked_passages(self):
         ui = json.loads((DR / "view/i18n/ui_source.json").read_text(encoding="utf-8"))
-        long_it = [t for t in ui.values() if len(t) >= 30]
+        english = json.loads((DR / "view/i18n/ui_en.json").read_text(encoding="utf-8"))
+        long_it = [text for key, text in ui.items() if len(text) >= 30 and english.get(key) != text]
         for lg in ("en",):
             body = html.unescape(re.sub(r"<script\b.*?</script>|<style\b.*?</style>", "", self.pages[lg], flags=re.S))
             body = re.sub(r"<(\w+)\b[^>]*class=\"orig\"[^>]*>.*?</\1>", "", body, flags=re.S)
