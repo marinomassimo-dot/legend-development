@@ -28,7 +28,7 @@
    },
    "^\\.cur\\.cands\\[\\]\\.(pmids\\[\\]\\.(id|role)|dois\\[\\])$": {
     "class": "BIBLIO",
-    "values": 547,
+    "values": 551,
     "why": "PMID / DOI of a cited work"
    },
    "^\\.cur\\.cands\\[\\]\\.access\\[\\]$": {
@@ -53,7 +53,7 @@
    },
    "^\\.cur\\.cands\\[\\]\\.pmids\\[\\]\\.(title|journal|year)$": {
     "class": "BIBLIO",
-    "values": 813,
+    "values": 819,
     "why": "title, journal, year of a cited work (bibliographic facts)"
    },
    "^\\.cur\\.evidence_graph\\.chains\\[\\]\\.(nodes\\[\\]\\.pmids\\[\\]|edges\\[\\]\\.src\\.id)$": {
@@ -88,7 +88,7 @@
    },
    "^\\.cur\\.ranking\\.units\\[\\]\\.(pmids\\[\\]|views\\.(broad|partial)\\.evidence\\.pmids\\[\\])$": {
     "class": "BIBLIO",
-    "values": 258,
+    "values": 260,
     "why": "PMID of a cited work (ranking)"
    },
    "^\\.excluded_detail\\[\\]\\.(id|name|src)$": {
@@ -225,7 +225,7 @@
   "reference": {
    "catalogue_records": 44211,
    "co_attested": {
-    "forbidden-name": 3666,
+    "forbidden-name": 3667,
     "forbidden-wording": 24
    },
    "co_attested_wording": [
@@ -470,7 +470,7 @@
   "view_schema": "legend.wwox.repurposing_view/2"
  },
  "embedded_field_classes": {
-  "BIBLIO": 2536,
+  "BIBLIO": 2548,
   "COUNT": 12405,
   "ID": 4861,
   "OWN": 88916,
@@ -547,7 +547,7 @@
   },
   "TEXT_PROVENANCE.json": {
    "bytes": 2286,
-   "sha256": "8319d44750f0c9f26255348526e3dc3f4a728c30cecbe3b6459341628932ca7b"
+   "sha256": "298fa9e6640c7b868e65936f9de42435400eb937260fb464c7656055bb0e9eb3"
   },
   "class_b/chembl_cc-by-sa-3.0/CREDIT.txt": {
    "bytes": 1726,
@@ -562,16 +562,16 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5130202,
-   "sha256": "af2cf5b3e1af9eec8c13535ace468248a89a4a4b586f7f2f070dc23590d810c5"
+   "bytes": 5131615,
+   "sha256": "7e1a9a6b0cb67021fd4d00b9405356a1b2344614f54c98c2438890dd35b42401"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123105,
    "sha256": "08c9c5906c6226ef0b2ff2f512f4cf293ef4bc5ead4e9b91b9a281895004b490"
   },
   "reports/agmatine.pdf": {
-   "bytes": 135087,
-   "sha256": "22317746b7c1b7d2eaf795f101c35e80c9cbfa08d63c7fc75dadc16149597b3a"
+   "bytes": 135072,
+   "sha256": "5672223eae9145d4379b429035ac675c18695a373f0740f8e048dcc96003d70b"
   },
   "reports/amiloride.pdf": {
    "bytes": 126360,
