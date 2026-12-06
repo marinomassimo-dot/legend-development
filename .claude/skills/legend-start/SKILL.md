@@ -54,12 +54,15 @@ Paths are relative to the repo root.
    commit). Their relevant records come back entire, with provenance, from
    `python3 framework/scripts/registry_records.py get --pmid <PMID> --hops 1`. The working model
    and claim registry are consulted globally when validating a global claim or propagating a change.
-   For ordinary WWOX discovery, ranking, a handoff or a resumed research question, start with
-   `python3 framework/scripts/scientific_graph.py overview` (or `search` for a known question).
+   For WWOX discovery, rankings or handoffs, the Scientist may use the
+   [Atlas](https://marinomassimo-dot.github.io/legend-development/atlante/) at any convenient
+   point. At startup check the available tools for `legend_map`. If it is absent, the same
+   public lookup is available from `python3 framework/graph_curator/agent_access.py --node RP-019`
+   or `--query` for text search. In Claude Code, `claude mcp get legend_atlas` checks the project
+   connection. Record a missing tool only if it affects the work and continue on the chosen route.
    Follow the relevant nodes to full records, contrary evidence and missing measurements.
-   A SOURCE_FIRST reading admits this view only at comparison. If unavailable, use the
-   original registries as usual. The [scientist's guide](../../../framework/manuals/scientific_graph.md)
-   covers navigation and the private working scores. The [public atlas](https://marinomassimo-dot.github.io/legend-development/atlante/) also offers the current model, source-linked SCI_CODEX rankings and a compact agent index. In a session with the LEGEND atlas MCP enabled, use `legend_overview` or `legend_compound` for the corresponding view.
+   For a SOURCE_FIRST reading, consult the Atlas at comparison. The [scientist's guide](../../../framework/manuals/scientific_graph.md)
+   covers navigation, access and the private working scores.
 6. Runs the structural LINT:
    `python3 framework/scripts/legend_lint.py .`
    LINT reads the canonical files from disk in every profile; its checks do not require
