@@ -258,20 +258,20 @@
   },
   "prose_policy": {
     "rule": "IT5 P13 fix. Own analysis stays in the shareable build: a conclusion at the level of a need, a class or a card subject, in our own words, short, attributed to a published work. Withheld: (1) a sentence that states a compound-target(-action) pair together with its database of origin when the pair is asserted only by a class-B/C catalogue source; (2) a compound named in prose whose only provenance in the repository is a class-B/C catalogue row (it appears in no cited full text and is not a card subject); (3) a per-compound status, phase, approval or access statement attributed to a class-B/C source; (4) repository file names, which cannot be used outside the repository. The replacement keeps the research conclusion and names the withheld source class with the phrase in withheld_phrase. The FULL build keeps everything. The audit enforces (1) and (2) by derivation from the catalogue, (3) and (4) by pattern, and every redaction below must match exactly once or more: a stale redaction fails the build.",
-    "withheld_phrase": "dato di una fonte non inclusa in questa versione",
+    "withheld_phrase": "data from a source not included in this version",
     "pair_status_rule": "pairs[].p.cr.pha[1] (status classes of the row) is dropped in the shareable build: a status class derives from ChEMBL max_phase, DGIdb approved flags, MATRIX and openFDA together, and the build does not re-derive a class-A-only status per row.",
-    "file_token_replacement": "un registro del repository (non incluso in questo pacchetto)",
-    "regeneration_text": "Rigenerazione: il comando documentato è nel README del pacchetto (richiede il repository).",
+    "file_token_replacement": "a repository record (not included in this package)",
+    "regeneration_text": "Regeneration: the documented command is in the package README (requires the repository).",
     "input_labels": {
-      "assertion_pertinence.tsv": "tabella di pertinenza delle asserzioni",
-      "card_links.json": "collegamenti scheda-catalogo",
-      "cards_and_packets": "schede e pacchetti delle schede",
-      "catalog.jsonl.gz": "catalogo dei composti",
-      "catalog_stats.json": "statistiche del catalogo",
-      "measure_next.json": "prossime misure",
-      "needs.json": "bisogni",
-      "source_artefacts.tsv": "artefatti di fonte",
-      "target_roles.tsv": "ruoli dei bersagli"
+      "assertion_pertinence.tsv": "assertion relevance table",
+      "card_links.json": "card-to-catalogue links",
+      "cards_and_packets": "cards and card packets",
+      "catalog.jsonl.gz": "compound catalogue",
+      "catalog_stats.json": "catalogue statistics",
+      "measure_next.json": "next measurements",
+      "needs.json": "needs",
+      "source_artefacts.tsv": "source artefacts",
+      "target_roles.tsv": "target roles"
     },
     "card_substrings": [
       {
