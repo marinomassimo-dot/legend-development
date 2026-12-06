@@ -42,6 +42,8 @@ def main():
     ap.add_argument('file'); ap.add_argument('outdir')
     ap.add_argument('--max-words', type=int, default=2200)
     ap.add_argument('--min-strong', type=int, default=2)
+    ap.add_argument('--extra-strong', type=int, default=4,
+                    help='with an audit: also lines with at least this many strong Italian words')
     ap.add_argument('--prefix', default='chunk')
     ap.add_argument('--audit', default='/tmp/legend-english-content-audit-final-20261206.jsonl')
     ap.add_argument('--root', default=os.getcwd())
@@ -57,7 +59,9 @@ def main():
     flagged = []
     for n, l in enumerate(lines, 1):
         c, w = strong_count(l)
-        if c >= a.min_strong or (n in audit and c >= 1):
+        # with an audit for this file: every audit line, plus lines with many Italian words the audit may have missed;
+        # without one: the plain detector
+        if (audit and (n in audit or c >= a.extra_strong)) or (not audit and c >= a.min_strong):
             flagged.append(n)
     # innermost block of each flagged line, and the enclosing section for `under`
     items = []

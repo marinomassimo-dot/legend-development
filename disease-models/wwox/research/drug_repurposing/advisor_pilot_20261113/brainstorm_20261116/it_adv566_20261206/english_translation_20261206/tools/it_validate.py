@@ -5,16 +5,21 @@ Usage: it_validate.py CHUNK.old.json CHUNK.new.json OPS_OUT.json [--report REPOR
 
 CHUNK.new.json is a list of {"idx": ..., "new": ...}. Every item of the old file must appear once.
 A translated line passes only when ALL of these hold; otherwise it is reported and NOT written to the ops file:
-  * the multiset of protected tokens is identical: URLs, wikilinks [[..]], backticked spans, numbers (a decimal comma
-    is read as a decimal point), ALL-CAPS tokens of 4+ letters or with an underscore (controlled labels such as DATO,
-    INFERENZA, IPOTESI, REVIVAL_TRIGGER), non-ASCII symbols/emoji, and the counts of '**', '|', '[[', '(' and ')';
-  * the line keeps its leading '**Field:**' key unchanged;
-  * residual Italian: at most 1 strong Italian function word;
-  * length ratio new/old within 0.5..1.8;
+  * protected tokens are identical (multiset): URLs, wikilinks [[..]], backticked spans, numbers (a decimal comma is
+    read as a decimal point), non-ASCII symbols/emoji, and the counts of '**', '|', '[[', '(' and ')';
+  * ALL-CAPS tokens: controlled labels (DATO, INFERENZA, IPOTESI, PREMESSA, anything with an underscore or a digit) and
+    every capitalised token that is not recognisably an Italian word (acronyms such as WWOX, GABA, English capitals
+    already in the line) must survive unchanged; a recognisably Italian capitalised word (ITALIAN_CAPS or an Italian
+    suffix) may be translated into up to two English capitalised words, or left as it is;
+  * the leading `**Field:**` key is unchanged when the field name is a repository field key (protected_keys.json);
+    a bold lead-in that is not a field key is prose and may be translated;
+  * residual Italian: at most 1 strong Italian function word outside wikilinks, backticks and URLs;
+  * length ratio new/old within 0.5..1.8, no newline inside the line;
+  * a heading line (starts with '#') is HELD, not translated here (it would break wikilink anchors);
   * a line that is unchanged is a no-op (already English) and is dropped from the ops without complaint.
 It never edits a registry; `record_scoped_edit.py apply --ops` does that, after a dry run.
 """
-import argparse, collections, json, re, sys
+import argparse, collections, json, os, re, sys
 
 CORE = set("di che il la gli una uno è del della dello dei delle degli nel nella nei nelle sono più anche questo questa questi queste "
            "suo sua suoi loro può possono già ancora senza sulla dalla dal dai alla agli alle essere stato stata hanno ha tutti tutte ogni "
@@ -25,6 +30,44 @@ BT = re.compile(r'`[^`]*`')
 NUM = re.compile(r'\d+(?:[.,]\d+)*')
 CAPS = re.compile(r'\b(?:[A-Z][A-Z0-9]{3,}|[A-Z0-9]+_[A-Z0-9_]+)\b')
 SYM = re.compile(r'[^\x00-ÿ‐-―‘-”…−]')  # emoji and symbols, not Latin-1 letters or common punctuation
+
+CONTROLLED = {'DATO', 'INFERENZA', 'IPOTESI', 'PREMESSA'}
+# plain Italian capitalised words seen in the state files (extend as found; never add a controlled label)
+ITALIAN_CAPS = set("""CONCORRENTI ASSENTE ASSENTI NESSUNO NESSUNA SOLO MAI ATTENZIONE STESSO STESSA AGGIORNAMENTO CORREZIONE NOTA RISERVA SECONDO TERZO PRIMO
+CONTRO SONO REGIONE RITIRATA RITIRATO RICONFERMATA RICONFERMATO INCOERENZA MEDIO ALTO ALTA BASSA BASSO MASSIMA MASSIMO DIMOSTRATA DIMOSTRATO
+BLOCCABILE PREDETTO DECADIMENTO CORTO IPER INIBIZIONE CORRETTO RISOLTA RISOLTO RETTIFICA METADATI AGGIUDICATI DERIVATA CHIUSA CHIUSO
+ESTERNO NEURONI SUPERATO LETTO LETTURA COMPLETA ESISTE MISURATO CONTRAPPESO ONESTO RICALIBRAZIONE TRASCRITTO NEURALE UMANO ALLORA
+RIORIENTAMENTO INDEBOLITA RIAPERTO SUPERFICIE TESTUALE QUESTA RIFIUTATA""".split())
+IT_SUFFIX = re.compile(r'.{3,}(?:ATO|ATA|ATI|ATE|ITO|ITA|UTO|UTA|ZIONE|ZIONI|MENTE|IBILE|ENTE|ANTE|OSO|OSA|ISTA)$')
+
+
+def is_italian_caps(t):
+    if t in CONTROLLED or '_' in t or any(ch.isdigit() for ch in t):
+        return False
+    return t in ITALIAN_CAPS or (len(t) >= 7 and bool(IT_SUFFIX.match(t)))
+
+
+def caps_of(s):
+    rest = BT.sub(' ', WIKI.sub(' ', URL.sub(' ', s)))
+    return collections.Counter(CAPS.findall(rest))
+
+
+def caps_problem(o, n):
+    co, cn = caps_of(o), caps_of(n)
+    lost = collections.Counter()
+    for t, c in co.items():
+        if is_italian_caps(t):
+            continue
+        if cn.get(t, 0) < c:
+            lost[t] = c - cn.get(t, 0)
+    if lost:
+        return 'CAPS lost %s' % dict(lost)
+    it_old = [t for t in co if is_italian_caps(t)]
+    budget = 2 * sum(co[t] for t in it_old)
+    extra = sum(max(0, c - co.get(t, 0)) for t, c in cn.items())
+    if extra > budget:
+        return 'CAPS added %d beyond %d allowed (Italian capitalised words in the original: %s)' % (extra, budget, sorted(it_old))
+    return ''
 
 
 def tokens(s):
@@ -38,8 +81,6 @@ def tokens(s):
     rest = BT.sub(' ', WIKI.sub(' ', URL.sub(' ', s)))
     for n in NUM.findall(rest):
         t['num:' + n.replace(',', '.').rstrip('.')] += 1
-    for c in CAPS.findall(rest):
-        t['caps:' + c] += 1
     for y in SYM.findall(s):
         t['sym:' + y] += 1
     for k in ('**', '|', '[[', '(', ')'):
@@ -48,13 +89,51 @@ def tokens(s):
 
 
 def italian(s):
+    s = BT.sub(' ', WIKI.sub(' ', URL.sub(' ', s)))
     w = re.findall(r"[A-Za-zÀ-ÿ']+", s.lower())
     return sum(1 for x in w if x in CORE)
 
 
+def _load_keys():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'protected_keys.json')
+    try:
+        return set(json.load(open(p, encoding='utf-8')))
+    except Exception:
+        return set()
+
+
+PROTECTED_KEYS = _load_keys()
+
+
 def key_of(s):
-    m = re.match(r'(\s*(?:[-*]\s+)?\*\*[^*]{1,60}?\*\*)', s)
-    return m.group(1) if m else ''
+    """The leading `**Field:**` key is protected when the field name is one of the repository's field keys
+    (protected_keys.json: keys used 8+ times in the five state files, plus keys the scripts read, some of them still
+    Italian because repurposing_join.py / repurposing_view.py parse them). A bold lead-in that is not a field key is prose."""
+    m = re.match(r'(\s*(?:[-*]\s+)?\*\*([^*]{1,60}?):\*\*)', s)
+    if m and m.group(2).strip('` ') in PROTECTED_KEYS:
+        return m.group(1)
+    return ''
+
+
+def check_line(o, n):
+    """Return the list of reasons the translation n of the line o is refused (empty: it passes)."""
+    why = []
+    to, tn = tokens(o), tokens(n)
+    if to != tn:
+        why.append('TOKENS lost %s added %s' % (dict(to - tn), dict(tn - to)))
+    cp = caps_problem(o, n)
+    if cp:
+        why.append(cp)
+    if key_of(o) != key_of(n):
+        why.append('KEY %r -> %r' % (key_of(o), key_of(n)))
+    if italian(n) > 1:
+        why.append('RESIDUAL_ITALIAN %d' % italian(n))
+    r = len(n) / max(1, len(o))
+    if not (0.5 <= r <= 1.8):
+        why.append('LENGTH_RATIO %.2f' % r)
+    if '\n' in n:
+        why.append('NEWLINE_IN_LINE')
+    return why
 
 
 def main():
@@ -63,7 +142,7 @@ def main():
     a = ap.parse_args()
     old = json.load(open(a.old, encoding='utf-8'))
     new = {x['idx']: x['new'] for x in json.load(open(a.new, encoding='utf-8'))}
-    ops, bad, same = [], [], 0
+    ops, bad, same, held = [], [], 0, []
     extra = set(new) - {o['idx'] for o in old}
     for o in old:
         n = new.get(o['idx'])
@@ -71,20 +150,9 @@ def main():
             bad.append((o['idx'], 'MISSING')); continue
         if n == o['old']:
             same += 1; continue
-        why = []
-        to, tn = tokens(o['old']), tokens(n)
-        if to != tn:
-            d1 = to - tn; d2 = tn - to
-            why.append('TOKENS lost %s added %s' % (dict(d1), dict(d2)))
-        if key_of(o['old']) != key_of(n):
-            why.append('KEY %r -> %r' % (key_of(o['old']), key_of(n)))
-        if italian(n) > 1:
-            why.append('RESIDUAL_ITALIAN %d' % italian(n))
-        r = len(n) / max(1, len(o['old']))
-        if not (0.5 <= r <= 1.8):
-            why.append('LENGTH_RATIO %.2f' % r)
-        if '\n' in n:
-            why.append('NEWLINE_IN_LINE')
+        if o['old'].lstrip().startswith('#'):
+            held.append(o['idx']); continue
+        why = check_line(o['old'], n)
         if why:
             bad.append((o['idx'], '; '.join(why)))
             continue
@@ -93,6 +161,8 @@ def main():
         ops.append(op)
     json.dump(ops, open(a.ops, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     rep = ['items %d  pass %d  unchanged %d  rejected %d  extra-ids %d' % (len(old), len(ops), same, len(bad), len(extra))]
+    for i in held:
+        rep.append('HEADING_HELD %s (a heading: translating it breaks wikilink anchors; dedicated batch later)' % i)
     for i, w in bad:
         rep.append('REJECT %s: %s' % (i, w[:700]))
     for i in sorted(extra):
