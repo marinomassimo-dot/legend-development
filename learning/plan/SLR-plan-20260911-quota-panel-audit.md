@@ -1,178 +1,181 @@
-# Quota: audit indipendente del pannello VS Code
+# Quota: independent audit of the VS Code panel
 
-2026-09-11 · HARNESS ENGINEERING / ACTOR_ID `plan` · runtime Codex · HARNESS.
-Continuazione di HARNESS-QUOTA-RESUME-001, directive_version 2, generation 1.
-Il requisito resta il pannello Claude Code esistente in VS Code.
+> **Translation note (2026-12-06, operator order).** Translated into English in place; the Italian
+> original stays in git history at commit `28613dd37`.
 
-**Esito circoscritto:** nelle superfici esaminate non è stato trovato un metodo
-supportato per inviare automaticamente una continuazione alla chat già aperta.
-Esiste invece un URI pubblico per aprire/mostrare una sessione e precompilare testo:
-non lo invia. Il percorso quota del pannello ispezionato aggiorna lo stato visivo,
-senza un collegamento individuato al percorso di invio. Non è una dimostrazione
-di impossibilità dell'intero obiettivo, né una deduzione dal requisito TTY del CLI.
+2026-09-11 · HARNESS ENGINEERING / ACTOR_ID `plan` · Codex runtime · HARNESS.
+Continuation of HARNESS-QUOTA-RESUME-001, directive_version 2, generation 1.
+The requirement remains the existing Claude Code panel in VS Code.
 
-## Identificazione della versione
+**Circumscribed outcome:** in the surfaces examined no supported method was
+found to send a continuation automatically to the already open chat.
+There is instead a public URI to open/show a session and pre-fill text:
+it does not send it. The inspected quota path of the panel updates the visual state,
+with no identified link to the send path. This is not a demonstration
+of the impossibility of the whole objective, nor a deduction from the TTY requirement of the CLI.
 
-- `/proc/291356/exe` e `/proc/291537/exe`: binario privato dell'estensione **2.1.267**.
-- Entrambi appartengono all'extension host VS Code 279105; input/output stream-json.
-- Il log Claude VSCode registra gli avvii dal percorso 2.1.267 il 2026-09-10;
-  l'ultimo percorso rilevato è delle 20:58:26.706. I riferimenti 2.1.266 nei log
-  precedenti non sono stati usati per identificare i processi attuali.
-- Nessun wrapper personalizzato rilevato nel controllo precedente. Il percorso
-  delle risorse lanciate e i log identificano 2.1.267 come bundle pertinente.
-  Non è stato interrogato l'oggetto dell'estensione dentro l'extension host vivo:
-  l'identificazione del bundle JS è corroborata dal lancio, non da un dump della
-  memoria del pannello. La versione del binario vivo è osservata direttamente.
-- **2.1.268** è installata, non sostituita ai processi attivi. Anche i suoi handler
-  di apertura e precompilazione conservano i limiti descritti sotto.
+## Identification of the version
 
-L'[inventario di evidenze](SLR-plan-20260911-quota-panel-evidence.json) contiene
-SHA-256 dei bundle, comandi e locator riproducibili. Gli offset sono indici di
-caratteri UTF-8 decodificati, non offset byte. Le sorgenti sono sotto
+- `/proc/291356/exe` and `/proc/291537/exe`: private binary of the **2.1.267** extension.
+- Both belong to the VS Code extension host 279105; stream-json input/output.
+- The Claude VSCode log records the launches from the 2.1.267 path on 2026-09-10;
+  the last path detected is at 20:58:26.706. The references to 2.1.266 in earlier
+  logs were not used to identify the current processes.
+- No custom wrapper detected in the previous check. The path
+  of the launched resources and the logs identify 2.1.267 as the pertinent bundle.
+  The extension object inside the live extension host was not queried:
+  the identification of the JS bundle is corroborated by the launch, not by a dump of the
+  panel's memory. The version of the live binary is observed directly.
+- **2.1.268** is installed, not substituted for the active processes. Its
+  open and pre-fill handlers also keep the limitations described below.
+
+The [evidence inventory](SLR-plan-20260911-quota-panel-evidence.json) contains
+SHA-256 of the bundles, commands and reproducible locators. The offsets are indices of
+decoded UTF-8 characters, not byte offsets. The sources are under
 `~/.vscode/extensions/anthropic.claude-code-<version>-linux-x64/`.
 
-## Interfacce esaminate, oltre alle impostazioni
+## Interfaces examined, beyond the settings
 
-| Superficie | Percorso effettivo | Limite per questo incarico |
+| Surface | Actual path | Limit for this assignment |
 |---|---|---|
-| URI pubblico `/open?session=ID&prompt=TESTO` | `registerUriHandler` → `claude-vscode.primaryEditor.open` → `createPanel` | apre/mostra la chat; non invia testo |
-| Sessione già nel registro dei pannelli | `sessionPanels.get(ID)` → `reveal()` e ritorno | il prompt è esplicitamente rifiutato |
-| Sessione non già aperta | caricamento sessione → `initialPrompt` → `setInputText` | solo bozza; se l'ID non viene trovato può nascere una nuova chat |
-| Comandi VS Code registrati | 27 registrazioni letterali in 2.1.267, comprese quelle non nel manifest; elenco integrale nell'inventario | nessun comando di invio o ripresa quota di una sessione identificata |
-| `newConversation` | notifica `create_new_conversation` | crea altra conversazione |
-| `reopenClosedSession` | riapre ultimo tab chiuso o fallback al comando VS Code | non invia una continuazione e non indirizza il task quota |
-| Export di estensione | modulo con `activate`/`deactivate`; `activate` inizializza il pannello senza restituire un'API sessioni | nessuna API di invio restituita al chiamante individuata |
-| Webview → host | `send` → `sendInput` → `io_message` → `transportMessage` → coda del canale | trasporto privato, non comando/API pubblica per un processo esterno |
-| Server IDE MCP | registrazioni `openDiff`, diagnostica, file/editor/selezione, salvataggio e notebook | nessun tool di invio a una chat; non è stato connesso un client di prova |
+| Public URI `/open?session=ID&prompt=TESTO` | `registerUriHandler` → `claude-vscode.primaryEditor.open` → `createPanel` | opens/shows the chat; does not send text |
+| Session already in the panel registry | `sessionPanels.get(ID)` → `reveal()` and return | the prompt is explicitly refused |
+| Session not already open | session loading → `initialPrompt` → `setInputText` | draft only; if the ID is not found a new chat may be born |
+| Registered VS Code commands | 27 literal registrations in 2.1.267, including those not in the manifest; full list in the inventory | no command to send to or quota-resume an identified session |
+| `newConversation` | `create_new_conversation` notification | creates another conversation |
+| `reopenClosedSession` | reopens the last closed tab or falls back to the VS Code command | does not send a continuation and does not address the quota task |
+| Extension export | module with `activate`/`deactivate`; `activate` initialises the panel without returning a session API | no send API returned to the caller identified |
+| Webview → host | `send` → `sendInput` → `io_message` → `transportMessage` → channel queue | private transport, not a public command/API for an external process |
+| IDE MCP server | `openDiff` registrations, diagnostics, files/editor/selection, save and notebook | no tool to send to a chat; no test client was connected |
 
-La [guida ufficiale VS Code](https://code.claude.com/docs/en/vs-code#launch-a-vs-code-tab-from-other-tools)
-documenta `session` e `prompt`: quest'ultimo precompila soltanto il campo; una
-sessione già aperta viene mostrata, mentre un ID assente può aprire una chat nuova.
-Nel bundle, il ramo della sessione già aperta espone inoltre il messaggio:
+The [official VS Code guide](https://code.claude.com/docs/en/vs-code#launch-a-vs-code-tab-from-other-tools)
+documents `session` and `prompt`: the latter only pre-fills the field; an
+already open session is shown, while an absent ID may open a new chat.
+In the bundle, the branch for the already open session also exposes the message:
 “Session is already open. Your prompt was not applied — enter it manually.”
-Questo ramo precede la creazione del webview. Non è stato aggirato.
+This branch precedes the creation of the webview. It was not circumvented.
 
-Il server IDE MCP ammette un solo client attivo e il suo handler può scollegare
-quello precedente: l'ispezione è rimasta statica per non interferire con gli agenti.
-Un metodo interno presente nel bundle non diventa per questo un'API supportata;
-non sono stati chiamati socket interni, iniettato JavaScript o modificati file
-dell'estensione. Nessuna automazione di clic o tastiera.
+The IDE MCP server admits a single active client and its handler can disconnect
+the previous one: the inspection remained static in order not to interfere with the agents.
+An internal method present in the bundle does not thereby become a supported API;
+internal sockets were not called, no JavaScript was injected and no extension
+files were modified. No click or keyboard automation.
 
-## Percorso quota del pannello, indipendente dal CLI
+## Quota path of the panel, independent of the CLI
 
-Il tracciamento è stato effettuato nel bundle 2.1.267:
+The tracing was done in the 2.1.267 bundle:
 
-1. L'host inoltra `rate_limit_event` nel canale `io_message`. Se sono presenti
-   `unifiedWindows`, chiama `onRateLimitWindows`, poi il relay delle barre quota.
-   Il relay produce `panel_usage_update`; non produce un messaggio utente.
-2. Nel webview, `readMessages` riceve l'evento, aggiorna le finestre e chiama
-   `setUsageLimitGrace`. `DN1` decide show/clear/keep-hidden; `YF0` formatta
-   l'avviso e l'ora del reset. L'eventuale notifica overage è un altro ramo visivo.
-3. `setUsageLimitGrace` gestisce finishing/stopped/covered/dismissed. L'effetto
-   reattivo trasforma finishing in stopped quando `busy` termina. Non pianifica
-   l'invio al reset.
-4. Le dipendenze `shownRateLimit`, `frameRateLimitWarning`, `rateLimitWarning` e
-   le 18 occorrenze di `resetsAt` sono state seguite: deduplica degli avvisi,
-   riconciliazione delle finestre, formattazione e barre. Non è stato trovato un
-   passaggio da quei dati a `sendInput`.
-5. Sono stati controllati anche i riferimenti di invio, retry e timer nella parte
-   applicativa. I retry individuati riguardano fra l'altro sincronizzazione lista
-   sessioni, lettura quota e altre UI; non sono stati scambiati per retry del task.
-   I timer delle librerie incluse non sono stati tutti analizzati integralmente.
-6. Il percorso che invia un turno è distinto: `session.send()` costruisce un
-   messaggio utente con UUID, riutilizza `claudeChannelId` se presente, aggiorna
-   `busy` e passa a `connection.sendInput`. I chiamanti applicativi esaminati sono
-   invio utente e azioni specifiche come una risposta approvata a una domanda
-   ripristinata o aiuto debugger/notebook. Non è esposto al processo locale come
-   continuazione quota supportata.
+1. The host forwards `rate_limit_event` into the `io_message` channel. If
+   `unifiedWindows` are present, it calls `onRateLimitWindows`, then the relay of the quota bars.
+   The relay produces `panel_usage_update`; it does not produce a user message.
+2. In the webview, `readMessages` receives the event, updates the windows and calls
+   `setUsageLimitGrace`. `DN1` decides show/clear/keep-hidden; `YF0` formats
+   the warning and the reset time. The possible overage notification is another visual branch.
+3. `setUsageLimitGrace` handles finishing/stopped/covered/dismissed. The reactive
+   effect turns finishing into stopped when `busy` ends. It does not schedule
+   a send at reset.
+4. The dependencies `shownRateLimit`, `frameRateLimitWarning`, `rateLimitWarning` and
+   the 18 occurrences of `resetsAt` were followed: deduplication of the warnings,
+   reconciliation of the windows, formatting and bars. No
+   passage from those data to `sendInput` was found.
+5. The references to send, retry and timers in the application part
+   were also checked. The retries identified concern, among other things, synchronisation of the
+   session list, quota reading and other UI; they were not mistaken for retries of the task.
+   The timers of the included libraries were not all analysed in full.
+6. The path that sends a turn is distinct: `session.send()` builds a
+   user message with a UUID, reuses `claudeChannelId` if present, updates
+   `busy` and passes to `connection.sendInput`. The application callers examined are
+   user send and specific actions such as an approved answer to a restored
+   question or debugger/notebook help. It is not exposed to the local process as a
+   supported quota continuation.
 
-Queste sono evidenze statiche del pannello. Non si dichiara un collaudo dinamico
-completo né l'assenza assoluta di ogni comportamento possibile dietro feature flag.
-L'esclusione del percorso CLI interattivo, documentata nel rapporto precedente,
-è un'evidenza **separata** e non la premessa di questa conclusione.
+These are static evidences of the panel. No complete dynamic test is declared,
+nor the absolute absence of every possible behaviour behind feature flags.
+The exclusion of the interactive CLI path, documented in the previous report,
+is a **separate** piece of evidence and not the premise of this conclusion.
 
-## Altre vie supportate considerate
+## Other supported routes considered
 
-- `claude --help` e `claude agents --help` eseguiti soltanto per leggere l'help,
-  senza prompt, sessione nuova o inferenza. La gestione/discovery degli agenti
-  non offre lì un comando deterministico di invio alla chat VS Code attiva.
+- `claude --help` and `claude agents --help` run only to read the help,
+  without prompt, new session or inference. Agent management/discovery
+  does not offer there a deterministic command to send to the active VS Code chat.
 - [Cross-session messaging](https://code.claude.com/docs/en/cross-session-messaging)
-  documenta `ListAgents` e `SendMessage` come strumenti che Claude usa. La pagina
-  non documenta un client esterno senza LLM per il socket di una sessione. Non è
-  stato implementato un protocollo ricavato dai file interni.
-- I [channels](https://code.claude.com/docs/en/channels) sono una vera API per
-  eventi esterni, non sono stati ignorati. Richiedono opt-in per sessione tramite
-  `--channels`; la presenza di un server MCP non basta. I processi vivi non hanno
-  quel flag. Non è stato trovato nel pannello un comando supportato per abilitarlo
-  sulla conversazione viva. La documentazione avverte inoltre che l'uso channels
-  non interattivo disabilita alcuni tool che chiedono input: non si è presunta
-  equivalenza alle approvazioni del pannello. Nessun plugin, launcher o server
-  alternativo è stato introdotto per forzare questa strada.
+  documents `ListAgents` and `SendMessage` as tools that Claude uses. The page
+  does not document an external client without an LLM for the socket of a session. No
+  protocol derived from the internal files was implemented.
+- [Channels](https://code.claude.com/docs/en/channels) are a real API for
+  external events; they were not ignored. They require per-session opt-in through
+  `--channels`; the presence of an MCP server is not enough. The live processes do not have
+  that flag. No supported command was found in the panel to enable it
+  on the live conversation. The documentation also warns that non-interactive
+  channels use disables some tools that ask for input: equivalence
+  to the panel's approvals was not presumed. No alternative plugin, launcher or server
+  was introduced to force this route.
 
-Non si afferma che channels o un'API futura non possano mai coprire la GUI. Manca
-oggi, nelle superfici verificate, il contratto dimostrato di invio alla stessa
-chat aperta con le autorizzazioni attuali.
+It is not claimed that channels or a future API can never cover the GUI. What is missing
+today, in the verified surfaces, is the demonstrated contract of sending to the same
+open chat with the current authorisations.
 
-## Subagent: verifica separata
+## Subagents: separate verification
 
-Nel pannello `task_started` registra l'ID del figlio e il tool-use originario;
-`task_updated` elimina dall'elenco gli stati completed/failed/killed;
-`task_notification` elimina l'ID notificato. `background_tasks_changed`
-riconcilia l'elenco. Non è stato individuato in questi handler un timer di
-recupero quota o una richiesta di resume del figlio.
+In the panel `task_started` records the child's ID and the originating tool-use;
+`task_updated` removes completed/failed/killed states from the list;
+`task_notification` removes the notified ID. `background_tasks_changed`
+reconciles the list. No quota recovery timer or request to resume the child
+was identified in these handlers.
 
-La [documentazione subagent](https://code.claude.com/docs/en/sub-agents#resume-subagents)
-descrive una capacità reale: Claude può inviare `SendMessage` all'ID/nome di un
-agente riprendibile, avviando un nuovo run sotto lo stesso ID e con la cronologia
-precedente. Un agente annullato dall'utente non riparte automaticamente; i
-messaggi non costituiscono approvazione per richieste pendenti. Non basta una
-nuova invocazione generica di `Agent`, che può creare un'altra istanza.
+The [subagent documentation](https://code.claude.com/docs/en/sub-agents#resume-subagents)
+describes a real capability: Claude can send `SendMessage` to the ID/name of a
+resumable agent, starting a new run under the same ID and with the previous
+history. An agent cancelled by the user does not restart automatically; the
+messages do not constitute approval for pending requests. A new generic
+invocation of `Agent`, which may create another instance, is not enough.
 
-**Esito:** capacità di ripresa del figlio documentata; recupero automatico quota
-dei Scientist del laboratorio NON COLLAUDATO. Non sono stati inviati messaggi
-ai figli reali o al coordinatore. Il futuro test deve osservare il medesimo ID
-del figlio, nuovo stato running, continuazione del transcript e skip delle
-milestone già concluse; un solo nuovo turno del padre non supera il test.
+**Outcome:** child resumption capability documented; automatic quota recovery
+of the laboratory's Scientists NOT TESTED. No messages were sent
+to the real children or to the coordinator. The future test must observe the same ID
+of the child, new running state, continuation of the transcript and skip of the
+milestones already concluded; a single new turn of the parent does not pass the test.
 
-## Collaudo, stato e limite esatto
+## Testing, state and exact limitation
 
-Nessuna sessione di prova è stata avviata: non è emerso un candidato che supporti
-l'invio richiesto. La via URI è esclusa già dal suo contratto documentato e dal
-ramo applicativo. Non viene presentato un test con mock o una bozza precompilata
-come prova di continuazione reale. **Nessun timer introdotto.**
+No test session was started: no candidate emerged that supports
+the required send. The URI route is excluded already by its documented contract and by the
+application branch. A test with mocks or a pre-filled draft is not presented
+as proof of real continuation. **No timer introduced.**
 
-| Verifica | Stato |
+| Verification | State |
 |---|---|
-| Configurazione true e backup del primo intervento | invariati |
-| Identificazione binario vivo e audit bundle pertinente | eseguiti, limite di osservazione JS dichiarato |
-| Comandi, URI, export, percorso evento quota e invio | ispezionati |
-| Metodo supportato per submit alla stessa chat viva | NON TROVATO nelle superfici verificate |
-| Test reale su chat di prova, senza duplicati | NON ESEGUITO: manca quel metodo |
-| Ripresa reale Scientist dopo quota | NON VERIFICATA |
-| Timer locale / modifica estensione / migrazione al terminale | NON IMPLEMENTATI |
+| true configuration and backup of the first intervention | unchanged |
+| Identification of the live binary and audit of the pertinent bundle | performed, limitation of JS observation declared |
+| Commands, URI, export, quota event path and send | inspected |
+| Supported method to submit to the same live chat | NOT FOUND in the verified surfaces |
+| Real test on a test chat, without duplicates | NOT PERFORMED: that method is missing |
+| Real resumption of Scientists after quota | NOT VERIFIED |
+| Local timer / extension modification / migration to the terminal | NOT IMPLEMENTED |
 
-Il test naturale del rapporto precedente resta disponibile, ma non si presume
-che salvi una funzione assente dal percorso verificato. Per proseguire serve un
-comando/API che accetti l'identità della chat viva e invii davvero un turno,
-oppure un'attesa nativa del pannello documentata e osservabile. Solo dopo il test
-di identità si aggiungerebbe un'unica ripartenza pendente per sessione, ammessa
-esclusivamente sullo stato esplicito quota e cancellata per attività, conclusione,
-annullamento o approvazione pendente. Nessuna modifica al modello o alla spesa.
+The natural test of the previous report remains available, but it is not presumed
+that it can rescue a function absent from the verified path. To proceed, what is needed is a
+command/API that accepts the identity of the live chat and really sends a turn,
+or a documented and observable native waiting of the panel. Only after the identity
+test would a single pending restart per session be added, admitted
+exclusively on the explicit quota state and cancelled by activity, conclusion,
+cancellation or pending approval. No change to model or spending.
 
-## Correzione del primo rapporto e session learning
+## Correction of the first report and session learning
 
-La precedente formula «GUI non coperta» era più ampia della sua prova principale:
-il requisito interattivo escludeva il percorso CLI nativo, non dimostrava da solo
-il comportamento del pannello. Questo approfondimento aggiunge l'audit autonomo
-del pannello e il limite concreto del suo URI pubblico. Il registro conserva la
-prima evidenza e distingue la nuova, senza trasformarle in un'impossibilità assoluta.
+The earlier formula «GUI not covered» was broader than its main proof:
+the interactive requirement excluded the native CLI path, it did not by itself demonstrate
+the behaviour of the panel. This deepening adds the autonomous audit
+of the panel and the concrete limitation of its public URI. The register keeps the
+first evidence and distinguishes the new one, without turning them into an absolute impossibility.
 
-DEFAULTS_TAKEN: mantenute tutte le sessioni e la configurazione; niente timer
-senza attuatore dimostrato. STOP_LOG: nessuna richiesta di approvazione; limite
-tecnico circoscritto, documentato secondo la direttiva 2. DECISIONS_TAKEN: nessuna
-infrastruttura alternativa, nessuna riapertura di agenti reali, nessuna modifica
-ai task harness altrui.
+DEFAULTS_TAKEN: all sessions and the configuration maintained; no timer
+without a demonstrated actuator. STOP_LOG: no request for approval; circumscribed
+technical limitation, documented according to directive 2. DECISIONS_TAKEN: no
+alternative infrastructure, no reopening of real agents, no change
+to others' harness tasks.
 
-Micro-upgrade di capability-scout: inventario riproducibile dei punti d'ingresso
-con separazione fra **mostrare**, **precompilare**, **inviare** e **riprendere un
-figlio**. Verifica documentale/statica, nessuna conclusione scientifica.
+capability-scout micro-upgrade: reproducible inventory of the entry points
+with separation between **showing**, **pre-filling**, **sending** and **resuming a
+child**. Documentary/static verification, no scientific conclusion.

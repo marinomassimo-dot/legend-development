@@ -1,5 +1,7 @@
 # Brief: translations of added sentences (IT36, mechanical)
 
+**Archive format, 6 December 2026.** The current JSON uses `en` for the English source, with the same task keys and the existing French, Spanish and German text. Commit `8431fd387` preserves the original output format described below.
+
 Role: translator. No web, no PubMed. Read `p1_reconcile_it36_20261108/translate_tasks.json`. For each task write Italian (it), French (fr), Spanish (es) and German (de).
 - mode ADD: `english` is a sentence block appended to an existing passage; translate only that block.
 - mode EDIT: `new_english` replaces `old_english`; translate the full `new_english`.

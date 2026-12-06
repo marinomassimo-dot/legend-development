@@ -1,151 +1,154 @@
 # LEGEND GOVERNANCE v3.1 — TARGETED HOSTILE PRIOR-ART REVIEW
-## Matrice cross-framework e proposta di emendamenti (max 10)
+## Cross-framework matrix and proposed amendments (max 10)
 
-**Mandato:** review della governance corrente contro Paperclip, Microsoft Agent Framework (MAF), Google ADK 2.0, A2A, OpenHands, Agno, Pydantic AI, Letta (solo identity/memory). Estrarre pattern, non dipendenze. No migrazioni di runtime. Ogni ADAPT con GUARANTEE / FAILURE MODE STILL POSSIBLE / DETECTION / RECOVERY.
+> **Translation note (2026-12-06, operator order).** Translated into English in place; the Italian
+> original stays in git history at commit `28613dd37`.
 
-**Nota di sequenza:** la review è eseguita sulla **v3.1** (che ha già assorbito Paperclip), non sulla v3.0: funge da validazione pre-congelamento. Esito possibile: congelare 3.1, o emettere 3.1.1 con gli emendamenti accettati.
+**Mandate:** review of the current governance against Paperclip, Microsoft Agent Framework (MAF), Google ADK 2.0, A2A, OpenHands, Agno, Pydantic AI, Letta (identity/memory only). Extract patterns, not dependencies. No runtime migrations. Every ADAPT with GUARANTEE / FAILURE MODE STILL POSSIBLE / DETECTION / RECOVERY.
 
-**Stato delle fonti (verifica primaria, ago 2026):**
-- Paperclip — repo GitHub verificato (turno precedente): checkout atomico, approval queue, budget hard-stop, org chart, export/import. ✔
-- MAF — docs Microsoft Learn: checkpoint per superstep, resume con verifica di struttura (hash: graph diverso → resume RIFIUTATO), Durable Extension "completed calls aren't repeated"; critica terza parte: nessun failure detection/lease nativo. ✔
-- ADK 2.0 — stabile 19/05/2026: Workflow Runtime (retry, state, HITL, nested), Task API con modi Chat/Task/SingleTurn. ✔
-- A2A — spec Linux Foundation: Agent Card, task lifecycle `submitted, working, input-required, completed, failed, canceled, rejected`, messageId per dedup, push notifications. ✔
-- OpenHands — event stream append-only come backbone e memoria; "state changes by appending events, never by mutating"; replay-by-construction; V1: unico oggetto mutabile = ConversationState. ✔
-- Pydantic AI — deferred tools con `requires_approval`, ApprovalRequired, DeferredToolResults per tool_call_id (APPROVED anche con argomenti modificati | DENIED con messaggio); durable execution (Temporal/Restate/DBOS/Prefect) con replay che NON riesegue i passi completati; nota di sicurezza: l'approval non sostituisce l'authorization dentro l'azione. ✔
-- Letta — memory blocks con label e **character budget**, attached/detached, blocchi condivisi, block checkpointing/versioning; Agent File (.af) per serializzazione portabile; critica terza parte: blocchi riscritti in place = provenance debole (LEGEND evita già questo con lossless+derived_from). ✔
-- **Agno — NON verificato indipendentemente** in questa review (solo descrizione secondaria: control plane, RBAC, approval, audit). Le sue righe sono marcate ⚠ e il deep dive è nel registro DEFER. Nessun emendamento poggia solo su Agno.
+**Sequence note:** the review is performed on **v3.1** (which has already absorbed Paperclip), not on v3.0: it serves as pre-freeze validation. Possible outcome: freeze 3.1, or issue 3.1.1 with the accepted amendments.
+
+**State of the sources (primary verification, Aug 2026):**
+- Paperclip — GitHub repo verified (previous turn): atomic checkout, approval queue, budget hard-stop, org chart, export/import. ✔
+- MAF — Microsoft Learn docs: checkpoint per superstep, resume with structure verification (hash: different graph → resume REFUSED), Durable Extension "completed calls aren't repeated"; third-party criticism: no native failure detection/lease. ✔
+- ADK 2.0 — stable 19/05/2026: Workflow Runtime (retry, state, HITL, nested), Task API with Chat/Task/SingleTurn modes. ✔
+- A2A — Linux Foundation spec: Agent Card, task lifecycle `submitted, working, input-required, completed, failed, canceled, rejected`, messageId for dedup, push notifications. ✔
+- OpenHands — append-only event stream as backbone and memory; "state changes by appending events, never by mutating"; replay-by-construction; V1: the only mutable object = ConversationState. ✔
+- Pydantic AI — deferred tools with `requires_approval`, ApprovalRequired, DeferredToolResults per tool_call_id (APPROVED, also with modified arguments | DENIED with a message); durable execution (Temporal/Restate/DBOS/Prefect) with replay that does NOT re-execute completed steps; security note: approval does not replace authorization inside the action. ✔
+- Letta — memory blocks with label and **character budget**, attached/detached, shared blocks, block checkpointing/versioning; Agent File (.af) for portable serialization; third-party criticism: blocks rewritten in place = weak provenance (LEGEND already avoids this with lossless+derived_from). ✔
+- **Agno — NOT independently verified** in this review (secondary description only: control plane, RBAC, approval, audit). Its rows are marked ⚠ and the deep dive is in the DEFER register. No amendment rests on Agno alone.
 
 ---
 
-## PARTE 1 — PREMESSA ONESTA: GARANZIE SERVER-BACKED CHE LEGEND NON HA
+## PART 1 — HONEST PREMISE: SERVER-BACKED GUARANTEES THAT LEGEND DOES NOT HAVE
 
-| Garanzia | Chi la possiede | LEGEND file/worktree-based |
+| Guarantee | Who has it | LEGEND file/worktree-based |
 |---|---|---|
-| Task checkout atomico (lock) | Paperclip (server) | NO — single-assigner + claim record + rilevazione conflitto (A.3) |
-| Exactly-once / delivery garantita | A2A push, broker | NO — ACK + dedup MESSAGE_ID + reinvio (B.3) |
-| Transactional workflow state + replay automatico | MAF Durable, Temporal/Restate | NO — snapshot + restore manuale documentato (D.4) + rehydration |
-| Failure detection + restart automatico | Temporal; NON MAF standard | PARZIALE — heartbeat + DOWN + operatore riapre (§36.4) |
-| RBAC enforced a runtime | Agno ⚠, Paperclip | NO per attori interattivi — authority testuale + audit (misurato: enforcement solo su alcune superfici) |
-| Singleton garantito (CAS) | server DB | NO — lease record + rilevazione doppio ACTIVE + stop condition (I.3) |
+| Atomic task checkout (lock) | Paperclip (server) | NO — single-assigner + claim record + conflict detection (A.3) |
+| Exactly-once / guaranteed delivery | A2A push, broker | NO — ACK + MESSAGE_ID dedup + resend (B.3) |
+| Transactional workflow state + automatic replay | MAF Durable, Temporal/Restate | NO — snapshot + documented manual restore (D.4) + rehydration |
+| Failure detection + automatic restart | Temporal; NOT standard MAF | PARTIAL — heartbeat + DOWN + operator reopens (§36.4) |
+| RBAC enforced at runtime | Agno ⚠, Paperclip | NO for interactive actors — textual authority + audit (measured: enforcement only on some surfaces) |
+| Guaranteed singleton (CAS) | server DB | NO — lease record + double-ACTIVE detection + stop condition (I.3) |
 
-Questa tabella diventa l'**emendamento 10**: oggi questi fatti sono sparsi nei blocchi G/F/D/R; consolidarli in un unico punto citabile.
+This table becomes **amendment 10**: today these facts are scattered across the G/F/D/R blocks; consolidate them in a single citable point.
 
 ---
 
-## PARTE 2 — MATRICE PER PRIMITIVE
+## PART 2 — MATRIX BY PRIMITIVE
 
-Colonne: design v3.1 → prior art rilevante → failure mode non coperto → verdetto → emendamento.
+Columns: v3.1 design → relevant prior art → uncovered failure mode → verdict → amendment.
 
-| # | Primitive | LEGEND v3.1 | Prior art | Failure mode non coperto | Verdetto | Em. |
+| # | Primitive | LEGEND v3.1 | Prior art | Uncovered failure mode | Verdict | Am. |
 |---|---|---|---|---|---|---|
-| 1 | First-run bootstrap | Parte 0 + Annex I: BOOTSTRAP_CONTROLLER → qualificazione → lease | Paperclip CEO-first; A2A lifecycle Creation (card pubblicata prima del servizio) | nessuno materiale; A2A conferma "identità pubblicata prima dell'operatività" | **KEEP** | — |
-| 2 | Actor identity | ACTOR_ID ≠ SESSION_REF + registry I.4 | A2A Agent Card (identità + capabilities + skills); Letta .af | il registry non dichiara le CAPABILITIES: Orchestrator assegna per ruolo presunto, non per capacità dichiarate e verificate | **ADAPT** | E5 |
-| 3 | Singleton Orchestrator | Lease con heartbeat/expiry/STALE/reacquisition (I.3, G/F/D/R) | MAF: nessun lease (lacuna loro); Paperclip: server-side | già dichiarato onestamente il race sulla reacquisition | **KEEP** | — |
-| 4 | Assignment/ACK/claim/generation | Annex A completo | Paperclip atomic checkout; ADK Task API; A2A task object | il Task Contract non dichiara se l'attore PUÒ fermarsi con domande (modo d'interazione) | **ADAPT** | E6 |
-| 5 | Task concurrency | claim + generation, G/F/D/R onesto | Paperclip execution locks | già coperto al livello onestamente possibile | **KEEP** | — |
-| 6 | Messaging | Annex B: envelope, tipi, ACK, dedup | A2A: messageId dedup (identico), input-required, push | nomenclatura stati incompatibile con lo standard di fatto → costo futuro di interop | **ADAPT** (mappa nominale, non rinomina) | E5 |
-| 7 | Heartbeat | B.3, alimenta DOWN | Paperclip heartbeats (wake-model: REJECT); MAF: assente | nessuno | **KEEP** | — |
-| 8 | Actor/Lab state | J.2 (ORPHAN come LAB_STATE) | A2A task states; Paperclip agent states | manca lo stato task AWAITING_APPROVAL (≈ A2A input-required) | **ADAPT** | E3 |
-| 9 | Interruption / recovery | §36 rotazione + rehydration + DOWN | **MAF: checkpoint con verifica di struttura — resume su graph mutato RIFIUTATO** | il checkpoint LEGEND non è un oggetto formale: nessun binding a governance/directive/generation → resume su stato incompatibile possibile e silenzioso | **ADAPT** (il reperto più importante della review) | E1 |
-| 10 | Approvals / HITL | Gate 3, HUMAN_APPROVAL_QUEUE J.3 | Pydantic: APPROVED-con-modifica / DENIED-con-messaggio; "approval ≠ authorization" | (a) esito approvazione binario; (b) non è scritto che i gate si applicano COMUNQUE dopo l'approval | **ADAPT** | E3, E4 |
-| 11 | Cost controls | COST_POLICY J.4, envelope | Paperclip budget hard-stop | nessuno per il target attuale (contabilità sofisticata = overengineering) | **KEEP** | — |
-| 12 | Event ledger | J.1 append-only, one-writer, G/F/D/R | **OpenHands: eventi come backbone; action→observation pairing; replay-by-construction** | eventi "aperti" senza linkage all'esito → il ledger dice cosa è iniziato, non sempre come è finito | **ADAPT** | E8 |
-| 13 | Commit transactionality | Gate 0–5, content hash, restore D.4 | MAF/Temporal; Zylos: "ogni operazione mutante è un confine di transazione" | il principio idempotente "completed work is not repeated" esiste solo per le letture (receipt ledger), non generalizzato al resume di ogni task | **ADAPT** | E2 |
-| 14 | Review workflows | Ladder + floor, formato unico, Annex C | ADK HITL nodes; OpenAI SDK guardrails (non verificato qui) | nessuno materiale | **KEEP** | — |
-| 15 | Durable execution | rehydration + stato durevole + WORK_COMMIT | MAF Durable, Temporal (server-backed) | coperto onestamente dalla Parte 1; runtime esterni = REJECT | **KEEP + REJECT runtime** | — |
-| 16 | Learning / memory compression | E.5 lossless + derived_from + subset per ruolo | **Letta: block con character budget**; critica ai blocchi riscritti in place | i subset ACTIVE_LESSONS non hanno budget dimensionale → ricrescita silenziosa fino a mangiare il context | **ADAPT** (+ conferma forte del design lossless) | E9 |
-| 17 | Portability | I.5 lab definition ≠ runtime instance | Letta .af; Paperclip export/import | nessuno materiale (la repo È il formato di serializzazione di LEGEND) | **KEEP** | — |
+| 1 | First-run bootstrap | Part 0 + Annex I: BOOTSTRAP_CONTROLLER → qualification → lease | Paperclip CEO-first; A2A lifecycle Creation (card published before the service) | none material; A2A confirms "identity published before operation" | **KEEP** | — |
+| 2 | Actor identity | ACTOR_ID ≠ SESSION_REF + registry I.4 | A2A Agent Card (identity + capabilities + skills); Letta .af | the registry does not declare CAPABILITIES: Orchestrator assigns by presumed role, not by declared and verified capabilities | **ADAPT** | E5 |
+| 3 | Singleton Orchestrator | Lease with heartbeat/expiry/STALE/reacquisition (I.3, G/F/D/R) | MAF: no lease (their gap); Paperclip: server-side | the race on reacquisition is already honestly declared | **KEEP** | — |
+| 4 | Assignment/ACK/claim/generation | Annex A complete | Paperclip atomic checkout; ADK Task API; A2A task object | the Task Contract does not declare whether the actor CAN stop with questions (interaction mode) | **ADAPT** | E6 |
+| 5 | Task concurrency | claim + generation, honest G/F/D/R | Paperclip execution locks | already covered at the level honestly possible | **KEEP** | — |
+| 6 | Messaging | Annex B: envelope, types, ACK, dedup | A2A: messageId dedup (identical), input-required, push | state nomenclature incompatible with the de facto standard → future interop cost | **ADAPT** (nominal map, not renaming) | E5 |
+| 7 | Heartbeat | B.3, feeds DOWN | Paperclip heartbeats (wake-model: REJECT); MAF: absent | none | **KEEP** | — |
+| 8 | Actor/Lab state | J.2 (ORPHAN as LAB_STATE) | A2A task states; Paperclip agent states | the task state AWAITING_APPROVAL is missing (≈ A2A input-required) | **ADAPT** | E3 |
+| 9 | Interruption / recovery | §36 rotation + rehydration + DOWN | **MAF: checkpoint with structure verification — resume on a mutated graph REFUSED** | the LEGEND checkpoint is not a formal object: no binding to governance/directive/generation → resume on incompatible state possible and silent | **ADAPT** (the most important finding of the review) | E1 |
+| 10 | Approvals / HITL | Gate 3, HUMAN_APPROVAL_QUEUE J.3 | Pydantic: APPROVED-with-modification / DENIED-with-message; "approval ≠ authorization" | (a) binary approval outcome; (b) it is not written that the gates apply ANYWAY after approval | **ADAPT** | E3, E4 |
+| 11 | Cost controls | COST_POLICY J.4, envelope | Paperclip budget hard-stop | none for the current target (sophisticated accounting = overengineering) | **KEEP** | — |
+| 12 | Event ledger | J.1 append-only, one-writer, G/F/D/R | **OpenHands: events as backbone; action→observation pairing; replay-by-construction** | "open" events with no linkage to the outcome → the ledger says what started, not always how it ended | **ADAPT** | E8 |
+| 13 | Commit transactionality | Gate 0–5, content hash, restore D.4 | MAF/Temporal; Zylos: "every mutating operation is a transaction boundary" | the idempotent principle "completed work is not repeated" exists only for reads (receipt ledger), not generalized to the resume of every task | **ADAPT** | E2 |
+| 14 | Review workflows | Ladder + floor, single format, Annex C | ADK HITL nodes; OpenAI SDK guardrails (not verified here) | none material | **KEEP** | — |
+| 15 | Durable execution | rehydration + durable state + WORK_COMMIT | MAF Durable, Temporal (server-backed) | honestly covered by Part 1; external runtimes = REJECT | **KEEP + REJECT runtime** | — |
+| 16 | Learning / memory compression | E.5 lossless + derived_from + per-role subset | **Letta: block with character budget**; criticism of blocks rewritten in place | the ACTIVE_LESSONS subsets have no size budget → silent regrowth until they eat the context | **ADAPT** (+ strong confirmation of the lossless design) | E9 |
+| 17 | Portability | I.5 lab definition ≠ runtime instance | Letta .af; Paperclip export/import | none material (the repo IS LEGEND's serialization format) | **KEEP** | — |
 
-**REJECT espliciti (invariati):** runtime heartbeat/wake-sleep (Paperclip, MAF hosting) — opposto al requisito attori visibili; sostituzione delle chat con job; adozione integrale A2A come protocollo di trasporto (oggi non serve: un solo control plane).
+**Explicit REJECTs (unchanged):** heartbeat/wake-sleep runtime (Paperclip, MAF hosting) — opposed to the requirement of visible actors; replacing the chats with jobs; full adoption of A2A as transport protocol (not needed today: a single control plane).
 
 ---
 
-## PARTE 3 — I 10 EMENDAMENTI PROPOSTI
+## PART 3 — THE 10 PROPOSED AMENDMENTS
 
-### E1 · CHECKPOINT come oggetto formale con STRUCTURE BINDING — da MAF ★ il più importante
-Oggi "checkpoint su stato durevole" (§36.2) è un obbligo senza schema. Formalizzare (Annex A o J):
+### E1 · CHECKPOINT as a formal object with STRUCTURE BINDING — from MAF ★ the most important
+Today "checkpoint on durable state" (§36.2) is an obligation without a schema. Formalize it (Annex A or J):
 
 ```
 CHECKPOINT: CHECKPOINT_ID / ACTOR_ID / TASK_ID + DIRECTIVE_VERSION + GENERATION /
-GOVERNANCE_VERSION / milestone raggiunte / puntatori a output durevoli / timestamp
+GOVERNANCE_VERSION / milestones reached / pointers to durable outputs / timestamp
 ```
 
-Regola (il pattern MAF del rifiuto su mismatch): **la rehydration che trova un checkpoint con directive_version, generation o governance_version diversi da quelli correnti NON riprende il lavoro — segnala e chiede stato a Orchestrator.**
+Rule (the MAF pattern of refusal on mismatch): **a rehydration that finds a checkpoint with directive_version, generation or governance_version different from the current ones does NOT resume the work — it reports and asks Orchestrator for the state.**
 
 ```
-GUARANTEE:  un attore non riprende mai silenziosamente lavoro sotto contratto o governance superati
-FAILURE:    checkpoint non scritto prima del crash → si riparte dall'ultimo valido (lavoro perso accettato, §3)
-DETECTION:  mismatch rilevato alla rehydration; checkpoint assente = ultimo valido più vecchio
-RECOVERY:   richiesta stato a Orchestrator → nuovo contratto o conferma → ripresa
+GUARANTEE:  an actor never silently resumes work under a superseded contract or governance
+FAILURE:    checkpoint not written before the crash → restart from the last valid one (lost work accepted, §3)
+DETECTION:  mismatch detected at rehydration; checkpoint absent = last valid one is older
+RECOVERY:   request the state from Orchestrator → new contract or confirmation → resumption
 ```
 
-### E2 · RESUME IDEMPOTENTE — "completed work is not repeated" generalizzato — da MAF/Temporal
-Il pattern receipt-ledger (il ledger decide se un paper è letto) diventa regola generale: **prima di rieseguire un passo dopo resume/retry, l'attore verifica nello stato durevole se l'output di quel passo esiste già; se esiste, non lo rifà.** Corollario (Zylos): ogni operazione mutante è un confine di transazione — milestone committata subito dopo l'operazione, non a fine task.
+### E2 · IDEMPOTENT RESUME — "completed work is not repeated" generalized — from MAF/Temporal
+The receipt-ledger pattern (the ledger decides whether a paper has been read) becomes a general rule: **before re-executing a step after resume/retry, the actor checks in durable state whether the output of that step already exists; if it exists, it does not redo it.** Corollary (Zylos): every mutating operation is a transaction boundary — milestone committed immediately after the operation, not at the end of the task.
 
 ```
-GUARANTEE:  niente doppio lavoro sui passi già completati e resi durevoli
-FAILURE:    passo completato ma non ancora durevole al crash → verrà rifatto (accettato, è il caso base)
-DETECTION:  esistenza dell'output nello stato durevole
-RECOVERY:   skip del passo + registrazione RESUMED_FROM_MILESTONE
+GUARANTEE:  no double work on steps already completed and made durable
+FAILURE:    step completed but not yet durable at the crash → it will be redone (accepted, it is the base case)
+DETECTION:  existence of the output in durable state
+RECOVERY:   skip the step + record RESUMED_FROM_MILESTONE
 ```
 
-### E3 · Stato task AWAITING_APPROVAL + esito approvazione ricco — da Pydantic AI / A2A
-Aggiungere ad A.5: `IN_PROGRESS → AWAITING_APPROVAL → IN_PROGRESS | CANCELLED` (≈ A2A `input-required`). Il task si parcheggia al punto esatto (checkpoint E1) e riprende senza rifare lavoro (E2). Esito dell'approval (J.3) arricchito: `APPROVED | APPROVED_WITH_MODIFICATION (argomenti/scope modificati, nuova directive_version) | DENIED (con motivazione che torna all'attore) | REVISION_REQUESTED`.
+### E3 · Task state AWAITING_APPROVAL + rich approval outcome — from Pydantic AI / A2A
+Add to A.5: `IN_PROGRESS → AWAITING_APPROVAL → IN_PROGRESS | CANCELLED` (≈ A2A `input-required`). The task parks at the exact point (checkpoint E1) and resumes without redoing work (E2). Approval outcome (J.3) enriched: `APPROVED | APPROVED_WITH_MODIFICATION (modified arguments/scope, new directive_version) | DENIED (with a reason that goes back to the actor) | REVISION_REQUESTED`.
 
 ```
-GUARANTEE:  la semantica di un'approvazione mid-task è definita; il diniego è informativo, non un buco
-FAILURE:    approvazione arrivata dopo che il contesto dell'attore è degradato/ruotato
-DETECTION:  checkpoint E1 + generation check alla ripresa
-RECOVERY:   rehydration → ripresa dal checkpoint del punto di parcheggio
+GUARANTEE:  the semantics of a mid-task approval is defined; a denial is informative, not a hole
+FAILURE:    approval arriving after the actor's context has degraded/rotated
+DETECTION:  checkpoint E1 + generation check at resumption
+RECOVERY:   rehydration → resumption from the checkpoint of the parking point
 ```
 
-### E4 · Clausola "APPROVAL ≠ AUTHORIZATION" — da Pydantic AI (nota di sicurezza)
-Una riga in J.3: **l'HUMAN_APPROVAL autorizza l'intento, non bypassa i gate: l'esecuzione approvata resta soggetta a GATE 0–5, stop conditions e authority matrix.** Un MAJOR approvato con root dirty resta NO BATCH. (Chiude un'ambiguità reale: oggi si potrebbe leggere l'approval come lasciapassare.)
+### E4 · "APPROVAL ≠ AUTHORIZATION" clause — from Pydantic AI (security note)
+One line in J.3: **HUMAN_APPROVAL authorizes the intent, it does not bypass the gates: the approved execution remains subject to GATE 0–5, stop conditions and authority matrix.** An approved MAJOR with a dirty root remains NO BATCH. (It closes a real ambiguity: today approval could be read as a free pass.)
 
-### E5 · LEGEND AGENT CARD + mappa nominale A2A — da A2A
-(a) Arricchire l'ACTOR_ID registry (I.4) con `CAPABILITIES:` dichiarate nel role contract e **verificate in L2** (una capability dichiarata ma non smoke-tested è marcata UNVERIFIED — CONFIGURED != PROVEN applicato alle capacità). Orchestrator assegna sulle capabilities verificate, non sul ruolo presunto — abilita anche il soft routing §32.
-(b) Documentare in Annex B una **mappa nominale** (non una rinomina): `ASSIGNED≈submitted · IN_PROGRESS≈working · AWAITING_APPROVAL/BLOCKED≈input-required · COMPLETE≈completed · CANCELLED≈canceled · REJECTED(ACK)≈rejected`. Costo ~zero oggi; interop non preclusa domani.
+### E5 · LEGEND AGENT CARD + A2A nominal map — from A2A
+(a) Enrich the ACTOR_ID registry (I.4) with `CAPABILITIES:` declared in the role contract and **verified in L2** (a capability declared but not smoke-tested is marked UNVERIFIED — CONFIGURED != PROVEN applied to capabilities). Orchestrator assigns on verified capabilities, not on the presumed role — this also enables the soft routing of §32.
+(b) Document in Annex B a **nominal map** (not a renaming): `ASSIGNED≈submitted · IN_PROGRESS≈working · AWAITING_APPROVAL/BLOCKED≈input-required · COMPLETE≈completed · CANCELLED≈canceled · REJECTED(ACK)≈rejected`. ~zero cost today; interop not precluded tomorrow.
 
 ```
-GUARANTEE:  assegnazioni basate su capacità verificate; vocabolario convertibile allo standard di fatto
-FAILURE:    capability degradata dopo L2 (deriva del runtime)
-DETECTION:  fallimenti ripetuti sullo stesso tipo di task → Mirror coordination review
-RECOVERY:   capability retrocessa a UNVERIFIED → nuovo smoke
+GUARANTEE:  assignments based on verified capabilities; vocabulary convertible to the de facto standard
+FAILURE:    capability degraded after L2 (runtime drift)
+DETECTION:  repeated failures on the same type of task → Mirror coordination review
+RECOVERY:   capability demoted to UNVERIFIED → new smoke
 ```
 
-### E6 · INTERACTION_MODE nel Task Contract — da ADK 2.0 (Chat/Task/SingleTurn)
-Campo in A.1: `INTERACTION_MODE: AUTONOMOUS_COMPLETE | QUESTIONS_ALLOWED | SINGLE_TURN`. Dichiara ex ante se l'attore può fermarsi con un BLOCKER/domanda o deve completare autonomamente. Elimina l'ambiguità "si è fermato legittimamente o non doveva fermarsi?" — che oggi finirebbe in DIAGNOSE senza criterio.
+### E6 · INTERACTION_MODE in the Task Contract — from ADK 2.0 (Chat/Task/SingleTurn)
+Field in A.1: `INTERACTION_MODE: AUTONOMOUS_COMPLETE | QUESTIONS_ALLOWED | SINGLE_TURN`. It declares ex ante whether the actor may stop with a BLOCKER/question or must complete autonomously. It removes the ambiguity "did it stop legitimately or should it not have stopped?" — which today would end up in DIAGNOSE with no criterion.
 
-### E7 · RETRY_POLICY per task — da ADK Workflow Runtime
-Campo in A.1: `RETRY_POLICY: max_attempts / classi di errore ritentabili / on_exhaust: REASSIGN | PARK | ESCALATE`. Oggi il retry è discrezione di Orchestrator senza contratto; con E2 il retry è anche idempotente. Default definito da Plan; Orchestrator può derogare con rationale.
+### E7 · RETRY_POLICY per task — from ADK Workflow Runtime
+Field in A.1: `RETRY_POLICY: max_attempts / retryable error classes / on_exhaust: REASSIGN | PARK | ESCALATE`. Today retry is Orchestrator's discretion with no contract; with E2 retry is also idempotent. Default defined by Plan; Orchestrator may deviate with a rationale.
 
-### E8 · EVENT ledger: linkage apertura→esito + replayability dichiarata — da OpenHands
-In J.1: (a) ogni evento "aperto" (TASK_ASSIGNED, REVIEW_OPENED, HUMAN_REQUIRED_OPENED, LEASE_ACQUIRED…) referenzia l'evento di chiusura quando esiste (`closed_by: EVENT_ID`) — il ledger risponde anche "com'è finita", non solo "cos'è iniziato"; (b) principio esplicito: **la vista di runtime è ricostruibile per replay del ledger consolidato, ma lo stato repo resta sovrano** (in conflitto vince il repo; il ledger è audit e analisi, mai seconda fonte di verità). Conferma inoltre la scelta v3.1 "mai mutare, solo appendere".
+### E8 · EVENT ledger: opening→outcome linkage + declared replayability — from OpenHands
+In J.1: (a) every "open" event (TASK_ASSIGNED, REVIEW_OPENED, HUMAN_REQUIRED_OPENED, LEASE_ACQUIRED…) references the closing event when it exists (`closed_by: EVENT_ID`) — the ledger also answers "how it ended", not only "what started"; (b) explicit principle: **the runtime view can be reconstructed by replaying the consolidated ledger, but the repo state remains sovereign** (in a conflict the repo wins; the ledger is audit and analysis, never a second source of truth). It also confirms the v3.1 choice "never mutate, only append".
 
-### E9 · Budget dimensionale per gli ACTIVE_LESSONS — da Letta (block limits)
-In E.5: ogni subset role-specific ha un **budget di dimensione** definito da Plan (caratteri/token per ruolo). Superato il budget: Mirror comprime o retrocede lezioni (mai cancellando il RAW, che resta lossless). Nota di conferma per il record: il confronto con Letta valida il design LEGEND — i blocchi Letta riscritti in place hanno provenance debole; lossless + `derived_from` è la scelta più forte, e va mantenuta.
+### E9 · Size budget for the ACTIVE_LESSONS — from Letta (block limits)
+In E.5: every role-specific subset has a **size budget** defined by Plan (characters/tokens per role). Once the budget is exceeded: Mirror compresses or demotes lessons (never deleting the RAW, which remains lossless). Confirmation note for the record: the comparison with Letta validates the LEGEND design — Letta blocks rewritten in place have weak provenance; lossless + `derived_from` is the stronger choice, and is to be kept.
 
-### E10 · Tabella unica "GARANZIE NON POSSEDUTE" in Annex J
-La tabella della Parte 1 entra in Annex J come sezione normativa, referenziata dai CLAUDE.md. Un punto solo dove ogni attore (e l'operatore) legge cosa il sistema NON garantisce, con puntatori ai G/F/D/R di dettaglio.
+### E10 · Single "GUARANTEES NOT POSSESSED" table in Annex J
+The table of Part 1 goes into Annex J as a normative section, referenced by the CLAUDE.md files. A single point where every actor (and the operator) reads what the system does NOT guarantee, with pointers to the detailed G/F/D/R.
 
 ---
 
-## PARTE 4 — REGISTRO DEFER (con trigger di riapertura)
+## PART 4 — DEFER REGISTER (with reopening triggers)
 
-| Voce | Trigger di riapertura |
+| Item | Reopening trigger |
 |---|---|
-| Adozione A2A come protocollo | attori eterogenei fuori dal control plane Claude, o deployment multi-macchina con agenti remoti |
-| Runtime durable esterno (Temporal/MAF Durable) | mai, salvo abbandono del requisito attori visibili (decisione operatore) |
-| Team coordinators (gerarchia a 2 livelli) | > 8 attori persistenti |
-| AgentScope / distribuzione multi-host | LEGEND oltre il singolo Mac |
-| Deep dive Agno ⚠ + OpenAI Agents SDK | prossimo ciclo prior-art, post primi batch reali |
+| Adoption of A2A as protocol | heterogeneous actors outside the Claude control plane, or multi-machine deployment with remote agents |
+| External durable runtime (Temporal/MAF Durable) | never, unless the visible-actors requirement is abandoned (operator decision) |
+| Team coordinators (2-level hierarchy) | > 8 persistent actors |
+| AgentScope / multi-host distribution | LEGEND beyond the single Mac |
+| Deep dive on Agno ⚠ + OpenAI Agents SDK | next prior-art cycle, after the first real batches |
 
 ---
 
-## PARTE 5 — VERDETTO
+## PART 5 — VERDICT
 
-La v3.1 regge bene il confronto: **10 KEEP su 17 primitive**, nessun REJECT di design proprio, e su learning pipeline e honest-guarantees LEGEND è più avanti del prior art esaminato (Paperclip: organizational learning ancora in roadmap; Letta: provenance dei blocchi più debole del lossless+derived_from; MAF: nessun failure detection né lease — LEGEND li ha).
+v3.1 stands up well to the comparison: **10 KEEP out of 17 primitives**, no REJECT of a design of its own, and on learning pipeline and honest guarantees LEGEND is ahead of the prior art examined (Paperclip: organizational learning still on the roadmap; Letta: block provenance weaker than lossless+derived_from; MAF: neither failure detection nor lease — LEGEND has them).
 
-I 10 emendamenti sono chirurgici: 2 sostanziali (E1 checkpoint con structure binding, E2 resume idempotente — insieme chiudono la classe "ripresa su stato incompatibile / doppio lavoro al resume" che nessuna sezione attuale copre), 4 medi (E3, E5, E7, E8), 4 clausole leggere (E4, E6, E9, E10). Nessuno tocca l'architettura; tutti entrano come patch agli annessi A, B, E, I, J + tre righe nel corpo.
+The 10 amendments are surgical: 2 substantial (E1 checkpoint with structure binding, E2 idempotent resume — together they close the class "resumption on incompatible state / double work on resume" that no current section covers), 4 medium (E3, E5, E7, E8), 4 light clauses (E4, E6, E9, E10). None touches the architecture; all of them enter as patches to annexes A, B, E, I, J + three lines in the body.
 
-**Raccomandazione: emettere v3.1.1 con i 10 emendamenti (o il sottoinsieme che l'operatore ratifica) e CONGELARE. Poi materializzazione Plan → hostile review Mirror → HUMAN_APPROVAL → canonical commit → bootstrap.** Dopo il congelamento, stop all'architettura per alcuni cicli: la v3.2 dovrà essere evidence-driven, alimentata da autonomy ledger, review yield e dissent lifecycle — non da altro brainstorming.
+**Recommendation: issue v3.1.1 with the 10 amendments (or the subset the operator ratifies) and FREEZE. Then Plan materialization → Mirror hostile review → HUMAN_APPROVAL → canonical commit → bootstrap.** After the freeze, a stop to architecture for some cycles: v3.2 will have to be evidence-driven, fed by autonomy ledger, review yield and dissent lifecycle — not by more brainstorming.
