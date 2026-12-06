@@ -10,13 +10,13 @@
     "experiment": "Track timed fate and first compact sheaths, then test matched-axon conduction."
   },
   "evidence": [
-    "In rat precursor cultures, the response appeared under chemical stress. The representative condition used 3 micromolar nominal parent. The unstressed 10 micromolar blot did not show an evident marker gain.",
+    "In rat precursor cultures, the response appeared under chemical stress. The representative condition used a nominal parent concentration. The unstressed blot at a higher nominal concentration did not show an evident marker gain.",
     "In adult rat hypoperfusion, tissue cAMP and labeled-cell survival improved. The sampled cortical blood-flow series showed no treatment difference. Separate endothelial experiments support a vascular-compartment response.",
     "In pooled WWOX hippocampal precursor nuclei, Pde3a was about 38 to 64 UMI CPM. There was one pool per genotype. Bulk RNA signals and myelin-marker directions depend on the model."
   ],
   "inference": [
     "The injured-mouse GST-pi-positive proportion among BrdU-labeled cells can increase at fixed transition number if more mature cells survive. Timed transitions and starting denominators are required.",
-    "An adult plasma-binding calculation gives 0.034 to 0.086 micromolar illustrative free parent. This is distinct from measured brain exposure."
+    "An adult plasma-binding calculation gives an illustrative free parent level. This is distinct from measured brain exposure."
   ],
   "hypothesis": [
     "Where a genuine WWOX first-sheath delay exists, a local cAMP response should precede faster precursor maturation and durable new sheaths while survival and neuronal recruitment are comparable."

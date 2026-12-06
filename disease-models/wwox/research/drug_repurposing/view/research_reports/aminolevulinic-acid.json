@@ -10,7 +10,7 @@
     "experiment": "Measure labelled heme and ATP-linked oxygen use at matched iron and exposure."
   },
   "evidence": [
-    "The FLVCR1 experiment used 5,000 µM in culture. The highest measured parent plasma peak in the exploratory Leigh study was 12.3 µM."
+    "The FLVCR1 experiment used a nominal culture concentration far above the highest measured parent plasma peak in the exploratory Leigh study."
   ],
   "inference": [
     "The Leigh withdrawal trial tested the iron combination. It recorded loss of efficacy in 2/13 versus 7/14 and did not confirm its primary result."

@@ -13,7 +13,7 @@
     "ASIC1a loss weakened the effect of acidification on discharge termination in one model. In juvenile mouse CA1, acidification lowered pyramidal-cell firing by 67% even after ASIC1a loss."
   ],
   "inference": [
-    "An onset effect and a termination effect can differ. In nine adolescents with cystic fibrosis, the mean total plasma peak was 0.0945 µM, about 146-fold below the nominal IC50 in cultured mouse cortical neurons."
+    "An onset effect and a termination effect can differ. In nine adolescents with cystic fibrosis, the mean total plasma peak was below the nominal IC50 in cultured mouse cortical neurons."
   ],
   "hypothesis": [
     "A fast acid transient may recruit an inhibitory brake during a WWOX burst. A slower pH change could independently reduce excitatory firing."
