@@ -455,9 +455,30 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         goals[k] + ": " + str(v["qualified"]) + " qualificati su " + str(v["ranked"])
         for k, v in orientation["counts"].items()
     )
+    scope_names = {
+        "integrato": "Documenti e registri del repository",
+        "SCI_CODEX": "Decisioni SCI_CODEX",
+        "ADV": "Report e note ADV",
+        "bibliografia": "Riferimenti ad allegati bibliografici",
+    }
+    scope_links = "".join(
+        '<li><a href="catalogo.html?scope='
+        + quote(key, safe="")
+        + '&amp;q=">'
+        + e(scope_names.get(key, key))
+        + "</a> · "
+        + format(state["scopes"][key], ",").replace(",", ".")
+        + "</li>"
+        for key in scope_names
+        if key in state["scopes"]
+    )
     template = (Path(__file__).parent / "pages.html").read_text()
     (out / "index.html").write_text(
         template.replace("RANKING_TABLES", "".join(tables))
+        .replace("SOURCE_SCOPES", scope_links)
+        .replace(
+            "SOURCE_TOTAL", format(sum(state["scopes"].values()), ",").replace(",", ".")
+        )
         .replace("ORIENTATION_LINKS", "".join(panels) + gap_html)
         .replace("QUALIFICATIONS", qualifications)
         .replace("UPDATE_DATE", e(state["checked"][:10]))

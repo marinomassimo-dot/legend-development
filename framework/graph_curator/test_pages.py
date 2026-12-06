@@ -1,6 +1,7 @@
 """Regression exercises for scientist/agent navigation of the published atlas."""
 
 import json
+import hashlib
 import tempfile
 import unittest
 from pathlib import Path
@@ -139,6 +140,51 @@ class PublicAtlasTest(unittest.TestCase):
             {"found": 1, "sought": 1, "unspecified": 1},
         )
         self.assertEqual(sought["panel_text_relation"], "panel_qualifies_text")
+
+    def test_source_search_requires_exact_identity_and_preserves_scope(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "nav").mkdir()
+
+            def asset(head, payload, tail):
+                data = (head + json.dumps(payload) + tail).encode()
+                name = hashlib.sha256(data).hexdigest() + ".js"
+                (root / "nav" / name).write_bytes(data)
+                return name
+
+            key = "MDT-38"
+            bucket = 0
+            for ch in key:
+                bucket = (31 * bucket + ord(ch)) % 128
+            ids = asset("window.GRAPH_CHUNK(", {key: [1, 2]}, ");")
+            meta = asset(
+                "window.LEGEND_CATALOG=",
+                {
+                    "state": {"revision": "v", "scopes": {"ADV": 1, "integrato": 1}},
+                    "identities": {str(bucket): ids},
+                    "sources": [
+                        [1, "ADV", "query-Tiratricol", "testo", 0, ""],
+                        [2, "integrato", "entry", "testo", 0, ""],
+                    ],
+                },
+                ";",
+            )
+            (root / "catalogue-index.json").write_text(
+                json.dumps({"revision": "v", "asset": meta})
+            )
+            client = Atlas(root)
+            self.assertEqual(
+                client.sources("mdt_38")["by_scope"], {"ADV": 1, "integrato": 1}
+            )
+            self.assertEqual(
+                client.sources("MDT:38", "ADV")["results"][0]["match"], "identificativo"
+            )
+            self.assertEqual(
+                client.sources("Tiratricol", "ADV")["results"][0]["match"], "percorso"
+            )
+            (root / "nav" / ids).write_text("unrelated")
+            with self.assertRaises(ValueError):
+                Atlas(root).sources("MDT-38")
 
     def test_source_revision_retracts_annotation(self):
         with tempfile.TemporaryDirectory() as temp:

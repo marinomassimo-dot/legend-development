@@ -615,11 +615,14 @@
       get("scope").replaceChildren(new Option("Tutti gli ambiti", ""));
       for (const name of Object.keys(d.state.scopes)) get("scope").add(new Option(name,name));
     } else get("fullsearch").hidden = location.protocol !== "file:";
+    const searchParams = new URLSearchParams(location.search);
+    if (d.state.public && Object.hasOwn(d.state.scopes, searchParams.get("scope")))
+      get("scope").value = searchParams.get("scope");
     if (location.hash)
       get("q").value = decodeURIComponent(location.hash.slice(1));
     else
       get("q").value =
-        new URLSearchParams(location.search).get("q") || "registries/";
+        searchParams.get("q") ?? (get("scope").value ? "" : "registries/");
     search();
   </script>
 </html>

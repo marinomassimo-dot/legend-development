@@ -145,6 +145,11 @@ def publish(db, root, folder, semantic, status, *, public_page=None, notes=None)
     }
     script = asset(assets, ("window.LEGEND_CATALOG=" + pack(meta) + ";").encode())
     used.add(script)
+    if public_page:
+        atomic(
+            folder / "catalogue-index.json",
+            pack({"revision": status["revision"], "asset": script}).encode(),
+        )
     template = (HERE / "portal.html").read_text()
     page = public_page or root / "files" / "atlante-legend.html"
     url = os.path.relpath(assets, page.parent)

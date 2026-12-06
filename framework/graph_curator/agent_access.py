@@ -2,6 +2,8 @@
 
 import argparse
 import json
+import hashlib
+from functools import lru_cache
 from pathlib import Path
 import re
 from urllib.error import HTTPError
@@ -17,7 +19,7 @@ class Atlas:
 
     def read(self, name):
         if not re.fullmatch(
-            r"(?:indice|orientamento|(?:composti|dossiers|sintesi|storia)/[0-9a-f]{16}|storia/(?:indice|fonti)|fonti/PMID[0-9]{6,9}(?:-passaggi)?)\.json",
+            r"(?:indice|orientamento|catalogue-index|(?:composti|dossiers|sintesi|storia)/[0-9a-f]{16}|storia/(?:indice|fonti)|fonti/PMID[0-9]{6,9}(?:-passaggi)?)\.json",
             name,
         ):
             raise ValueError("Unknown atlas resource")
@@ -28,6 +30,100 @@ class Atlas:
             timeout=20,
         ) as response:
             return json.load(response)
+
+    @lru_cache(maxsize=6)
+    def catalogue_asset(self, filename, header):
+        if not re.fullmatch(r"[a-f0-9]{64}\.js", filename):
+            raise ValueError("Unknown catalogue edition")
+        if self.folder:
+            raw = (self.folder / "nav" / filename).read_bytes()
+        else:
+            with urlopen(
+                Request(
+                    PUBLIC + "nav/" + filename,
+                    headers={"User-Agent": "LEGEND-Atlas-MCP/1"},
+                ),
+                timeout=30,
+            ) as response:
+                raw = response.read()
+        if hashlib.sha256(raw).hexdigest() + ".js" != filename:
+            raise ValueError("Catalogue record failed its source checksum")
+        ending = b");" if header.endswith(b"(") else b";"
+        if not (raw.startswith(header) and raw.endswith(ending)):
+            raise ValueError("Unexpected catalogue record")
+        return json.loads(raw[len(header) : -len(ending)])
+
+    def sources(self, query, scope="", limit=8):
+        term = query.strip()
+        if (not term and not scope) or not 1 <= limit <= 30:
+            raise ValueError(
+                "Supply a source name, identifier or scope and a limit of 1 to 30"
+            )
+        key = term.upper()
+        if re.fullmatch(r"(?:PMID[: #_-]*)?\d{6,9}", key):
+            key = "PMID:" + re.search(r"\d+", key)[0]
+        elif re.match(r"^(?:DOI:)?10\.", key):
+            key = "DOI:" + term.casefold().removeprefix("doi:")
+        else:
+            key = re.sub(r"^(MDT|CLAIM|INV|META)[ :_-]+", r"\1-", key)
+        pointer = self.read("catalogue-index.json")
+        meta = self.catalogue_asset(pointer["asset"], b"window.LEGEND_CATALOG=")
+        if meta["state"]["revision"] != pointer["revision"]:
+            raise ValueError("Atlas release changed while reading. Retry the request.")
+        if scope and scope not in meta["state"]["scopes"]:
+            raise ValueError("Unknown source scope")
+        bucket = 0
+        for ch in key:
+            bucket = (31 * bucket + ord(ch)) % 128
+        linked = set()
+        shard = meta["identities"].get(str(bucket))
+        if shard and re.match(
+            r"^(?:PMID[:]|PMC\d|GSE\d|DOI:|(?:MDT|CLAIM|INV|META)-|(?:MONDO|GO|HP|HGNC):)",
+            key,
+        ):
+            linked = set(
+                self.catalogue_asset(shard, b"window.GRAPH_CHUNK(").get(key, [])
+            )
+        terms = term.casefold().split()
+        rows = []
+        counts = {}
+        for source_id, group, path, mode, _, _ in meta["sources"]:
+            if scope and group != scope:
+                continue
+            by_reference = source_id in linked
+            if not by_reference and not all(t in path.casefold() for t in terms):
+                continue
+            counts[group] = counts.get(group, 0) + 1
+            if len(rows) < limit:
+                rows.append(
+                    {
+                        "scope": group,
+                        "path": path,
+                        "indexed_as": mode,
+                        "match": "identificativo"
+                        if by_reference
+                        else "percorso"
+                        if terms
+                        else "ambito",
+                        "catalogue": PUBLIC
+                        + "catalogo.html?scope="
+                        + quote_query(group)
+                        + "&q="
+                        + quote_query(path),
+                    }
+                )
+        return {
+            "revision": pointer["revision"],
+            "query": term,
+            "total": sum(counts.values()),
+            "by_scope": counts,
+            "results": rows,
+            "catalogue": PUBLIC
+            + "catalogo.html?scope="
+            + quote_query(scope)
+            + "&q="
+            + quote_query(term),
+        }
 
     def ranks(self, goal, limit):
         if goal not in ("crisi", "sviluppo"):
@@ -54,9 +150,16 @@ class Atlas:
                 (c for c in data["compounds"] if c["compound"].casefold() == name), None
             )
             if entry is None:
+                try:
+                    mentions = self.sources(term, "ADV", 3)["results"]
+                except (FileNotFoundError, HTTPError) as exc:
+                    if isinstance(exc, HTTPError) and exc.code != 404:
+                        raise
+                    mentions = []
                 return {
                     "revision": data["revision"],
                     "ranked": False,
+                    "ADV_catalogue_mentions": mentions,
                     "search_catalogue": PUBLIC + "catalogo.html?q=" + quote_query(term),
                     "matches": [
                         c["compound"]
@@ -97,6 +200,11 @@ def main():
     def legend_overview() -> dict:
         """Open the current model, evidence chains, open questions, negative results and qualification counts with source links."""
         return {**atlas.read("orientamento.json"), "base_url": PUBLIC}
+
+    @server.tool()
+    def legend_sources(query: str, scope: str = "", limit: int = 8) -> dict:
+        """Search public source paths, registries, dossiers and declared identifiers. Scope can be ADV, SCI_CODEX, bibliografia or integrato; a mention is not an efficacy finding."""
+        return atlas.sources(query, scope, limit)
 
     @server.tool()
     def legend_rankings(goal: str, limit: int = 5) -> dict:
