@@ -425,6 +425,26 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
     orientation = {
         "revision": state["revision"],
         "round": brief["iteration"],
+        "catalogue": {
+            "total": sum(state["scopes"].values()),
+            "by_scope": state["scopes"],
+            "record": "catalogo.html",
+        },
+        "graph": {
+            "nodes": brief["nodes"],
+            "relations": brief["edges"],
+            "record": "atlante-wwox.html",
+        },
+        "ranking_history": {
+            "first_round": min(map(int, history["sources"])),
+            "latest_round": max(map(int, history["sources"])),
+            "available_rounds": len(history["sources"]),
+            "sources": "storia/fonti.json",
+        },
+        "verification": {
+            "source_checks": "benchmark.json",
+            "curator_reviews": "verifiche.html",
+        },
         "curated_edges": state["curated_edges"],
         "routes": routes,
         "counts": {
