@@ -1,0 +1,31 @@
+card	class	why (sentence pointer, relative to continuous_compounds/)	cites a published FS/PV-versus-pyramidal recording under a sodium blocker?
+phenytoin	S	README.md:5 asks whether the circuit "makes fast-spiking interneurons vulnerable to use-dependent block"; README.md:7 prediction keeps "PV-cell high-frequency recruitment"; native_comparison_20261127.md:8 says the held data do not establish PV reserve	no (cites recombinant NaV1.1 splice data and the Wwox untyped-interneuron table; Kang 2020 PMID 31550457 is not cited by any card)
+rufinamide	S	README.md:5 "disproportionate loss of interneuron firing across patterns would weaken the intervention"; channels.md:5 high Scn1a in the broad inhibitory class "motivates measuring interneuron recruitment directly"	no (cites PMID 35063442, Biochem Pharmacol 2022, intermediate-inactivation study, and PMID 24635129, ACS Chem Biol 2014, Nav1.1 triazole modulation; by title and by the card's own description neither is an FS-versus-pyramidal firing comparison; abstracts not opened in this window)
+lacosamide	S	timing.md:17 reopen condition "preservation of interneuron recruitment and evoked axonal propagation"; timing.md:11 cites a cortical-culture study with both sEPSC and sIPSC incidence reduced	no (cites Errington et al., a cortical-culture study with sEPSC and sIPSC incidence both reduced, and Holtkamp 2017 PMID 27864845 on slow inactivation; neither is an identified FS-versus-pyramidal comparison as the card describes them)
+lamotrigine	S	README.md:5 "If interneurons instead lose spikes before pyramidal dendritic summation changes, any reduction in network firing could mask weaker inhibition"; integration.md:31 "Earlier loss of interneuron firing ... would defeat the proposed selective circuit benefit"	partly: cites Pothmann 2014 (PMID 25031410) for the lamotrigine arm only (pyramidal firing and feedback IPSC); circuit.md:7 states the interneuron-firing data in that paper concern carbamazepine and keeps them apart. Also Huang 2016 PMID 27455251 and Peng 2010 PMID 19776733 (interneuron side only)
+relutrigine	S	pretest_20261127.md:5 "preserving first spikes and inhibitory recruitment"; state_selectivity_and_disposition_20261127.md:52 "spike recruitment or inhibitory output falls" as a decision condition	no (states the CA1 pyramidal comparison "does not establish preservation of inhibitory recruitment")
+sultiame	S	sodium_current_checkpoint_20261126.md:17 "loss of inhibitory recruitment would weaken the case"; Scn1a expression in assigned inhibitory nuclei (one pool per genotype) is the stated motivation	no (points to rufinamide/channels.md)
+carbamazepine	G (not flagged by the regex; named in the order)	README.md:48 and pretest_20261127.md:7 "preserved inhibitory reserve" / "preserved initial recruitment" as guard wording on a cargo-turnover question; no sentence about sodium-channel block of interneurons	no (the card does not cite Pothmann 2014, the paper with carbamazepine interneuron data)
+guanfacine	E	pretest_20261126.md:7 SCN1A/2A/8A as a fixed expression panel ("competing sodium-current route"); no interneuron-block claim	no
+diranersen	Dv	README.md:16 Scn1a-mouse seizure result for a Mapt ASO; no FS premise	not applicable
+huperzine_a	Dv	README.md:13, pretest.md:3,7 Scn1a-mouse seizure comparisons; no FS premise	not applicable
+soticlestat	Dv	reviewed_delta_20261205.md:11,21,22 Scn1a+/- mouse seizure outcomes; no FS premise	not applicable
+stiripentol	Dv	model_comparison.md:5,7,11 and reviewed_delta:51 Scn1a-mouse heat-seizure data; no FS premise	not applicable
+verapamil	Dv	README.md:17 SCN1A-positive children, clinical report; no FS premise	not applicable
+acamprosate_calcium	N	regex hit on "d-APV" (contains "PV"): exposure_calcium_and_disposition_20261127.md:24	not applicable
+amantadine	N	"d-APV": exposure_and_vigilance_20261126.md:28	not applicable
+baclofen	N	chiral_window_and_disposition_20261126.md:24 evoked EPSC/IPSC onto interneurons in a rat CA3 baclofen experiment; no sodium blocker	not applicable
+cannabidivarin	N	regex hits are "TRPV1"/"TRPV2" (contain "PV") and "Nav"-free text; the card's mechanism is TRP and CB2, not sodium-channel block; README.md has no sodium-channel sentence	not applicable
+clobazam	N	exposure_and_subtypes.md:31 GABA-A card, "measure interneuron recruitment alongside principal-cell firing"; no sodium blocker	not applicable
+decanoic_acid	N	receptor_and_diet.md:5 AMPA composition onto interneurons	not applicable
+ketamine	N	README.md:9 "d-APV"	not applicable
+levetiracetam	N	zinc_and_exposure.md:12 presynaptic interneuron excitability	not applicable
+mefloquine	N	README.md:31,42 and pretest:6 interneuron coupling (Cx36)	not applicable
+minocycline	N	matrix_activity_and_disposition_20261127.md:7,42 PV-marker count (INV-15) and "PVALB markers"	not applicable
+ov329	N	pretest_20261127.md:5, recovery_and_disposition:28 GABA/chloride and interneuron recruitment; no sodium blocker	not applicable
+perampanel	N	reviewed_delta_20261204.md:13 "d-APV"	not applicable
+pregabalin	N	developmental_transfer_and_disposition_20261127.md:12, kainate_and_release.md:29 interneuron kainate/Neto1 current	not applicable
+radiprodil	N	README.md:14 "d-APV"	not applicable
+remacemide	N	README.md:30 "d-APV as the pathway reference and an independently verified sodium comparator" (an experimental control, not a premise)	not applicable
+topiramate	N	circuit.md:3 GluK1-agonist response of basolateral-amygdala interneurons	not applicable
+zinc_acetate	N	timing_and_disposition_20261127.md:40 SST/PV recruitment at native chloride; no sodium blocker	not applicable

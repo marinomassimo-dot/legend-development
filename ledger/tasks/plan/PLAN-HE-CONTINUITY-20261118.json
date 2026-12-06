@@ -1508,13 +1508,12 @@
     },
     {
      "step": "Remove the released worktrees that meet the 6 h keep-age rule (branch_hygiene --removal), one at a time, no --force",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV a5e6f2ad decision record 2026-11-25 23:46Z",
      "accepted_at": "2026-11-26T00:10:21Z",
-     "blocker": "auto mode classifier denied the removal batch 2026-11-26 about 00:09Z; waits for the operator to allow or run it; do not retry in another form",
-     "no_condition": "an operator answer has no typed condition",
-     "updated_at": "2026-11-26T00:10:21Z"
+     "updated_at": "2026-12-06T18:13:12Z",
+     "evidence": "2026-12-06: blocker (classifier denial 2026-11-26) no longer applies: LEGEND_CORE 21e item 3 and the operator rule of 2026-12-06 authorise removal of clean, landed, closed worktrees (git worktree remove, no --force; never SCI_CODEX, codex/ or held sci_adv374/sci_adv407). Re-run of branch_hygiene --removal on the corrected base (development/main, see the base fix landed the same day): 0 worktrees eligible beyond the three ADV already removed (sci_adv561, sci_adv562, adv_tmp_374); remaining ones are live windows, held, codex/ or carry ignored files that remove would delete (wwox-scientific-graph: files/). Standing rule: repeat at each weekly hygiene run."
     },
     {
      "step": "ADV-293: blind check of the eight unchecked ADV-098 sheets (batches 1-5, 10-12; 107 claims): PREREG before the first packet, one blind delegate at a time, verify every wrong, correct the sheets, comparison-changing sentences with consumers to IT, result to ADV",
