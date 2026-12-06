@@ -292,17 +292,48 @@
   },
   {
     "hour": 8,
-    "started": "2026-12-06T06:41:01.387202+00:00",
-    "finished": "2026-12-06T06:41:28.269333+00:00",
+    "started": "2026-12-06T06:43:28.547756+00:00",
+    "finished": "2026-12-06T06:44:07.459988+00:00",
     "compound": "Brivaracetam",
     "question": "La lettura di una scheda permette di ricostruire entrambe le priorità?",
     "checked_score": true,
     "checked_absence": false,
     "answer_bytes": 2766,
-    "reading_comparison": {},
+    "reading_comparison": {
+      "revision": "5c088375b75f5234b45b392c8da0c1ca8d1c4f0c",
+      "results": {
+        "registro": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 7.09,
+          "bytes": 908,
+          "input_tokens": 16602,
+          "cached_input_tokens": 12288,
+          "output_tokens": 131
+        },
+        "atlante": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 7.15,
+          "bytes": 2766,
+          "input_tokens": 17233,
+          "cached_input_tokens": 15232,
+          "output_tokens": 131
+        },
+        "sintesi": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 7.6,
+          "bytes": 665,
+          "input_tokens": 16515,
+          "cached_input_tokens": 12288,
+          "output_tokens": 131
+        }
+      }
+    },
     "revision": "5c088375b75f5234b45b392c8da0c1ca8d1c4f0c",
-    "examined": 0,
-    "supported_links": 0,
-    "complete": false
+    "examined": 5,
+    "supported_links": 4,
+    "complete": true
   }
 ]
