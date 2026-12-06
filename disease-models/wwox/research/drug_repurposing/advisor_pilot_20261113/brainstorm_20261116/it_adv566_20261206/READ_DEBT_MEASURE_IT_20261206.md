@@ -41,7 +41,7 @@ Conclusion: the executable queue at abstract or open-access depth is nearly exha
 
 ## 4. Addendum, same day: the other literature_executable rows opened by content (regex screen then field read)
 
-Opened: IT30-CQ1, IT30-CQ3, IT41-Q04, IT44-Q05, IT48-Q04, IT50-Q07, IT45-Q04, IT45-Q08, IT49-Q06, WO-25, IT56-Q02, WO-23, IT47-Q01, IT47-Q02, IT48-Q01, IT59-Q05, IT49-Q04, IT30-CQ6, ADV-MDT11-NQ1 (19 rows; with the 8 of section 2 that makes 27 of the 36 read by their last evidence and blocking text; 9 not opened, unknown).
+Opened: IT30-CQ1, IT30-CQ3, IT41-Q04, IT44-Q05, IT48-Q04, IT50-Q07, IT45-Q04, IT45-Q08, IT49-Q06, WO-25, IT56-Q02, WO-23, IT47-Q01, IT47-Q02, IT48-Q01, IT59-Q05, IT49-Q04, IT30-CQ6, ADV-MDT11-NQ1 (19 rows; with 7 of the 8 rows of section 2 that are in the 36 (WO-14 has kind data_access_blocked and is outside the 36) that makes 26 of the 36 read by their last evidence and blocking text; 10 not opened, unknown).
 
 | What the last text says | Rows | Count |
 |---|---|---|
