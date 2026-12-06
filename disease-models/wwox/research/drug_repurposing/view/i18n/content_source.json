@@ -27,10 +27,6 @@
   "src": "en",
   "text": "ISR at the protein or phosphorylation level"
  },
- "03f48d9b64a8": {
-  "src": "it",
-  "text": "Capire se l'aumento di MYC nella glia radiale e' una causa, un marcatore dello stato progenitore o una conseguenza del ciclo cellulare, e se il deficit dei marcatori di strato corretto dal gene nei neuroni indica un compartimento raggiungibile dopo la nascita."
- },
  "04155dc9b20e": {
   "src": "en",
   "text": "Measure capacitance, then the Ba2+-sensitive current per pF at a low and a high Ba2+ concentration; only a current blocked by low micromolar Ba2+ points to Kir-type channels; compare an opener with a blocker only after that."
@@ -47,10 +43,6 @@
   "src": "en",
   "text": "The NRF2 (KEAP1) axis, genetic arm before any compound"
  },
- "0576439dbdf4": {
-  "src": "it",
-  "text": "quantità):"
- },
  "0608602d5cd8": {
   "src": "en",
   "text": "Queried: this need's two observation rows; the lithium unit, its caveat rows and its counter-statements; the search layer over the four kinase-axis targets (588 associations, 526 families, none direction-coherent because the need direction is unresolved). The opposing action on the second need is recorded in this module's own need file."
@@ -66,10 +58,6 @@
  "072155990026": {
   "src": "en",
   "text": "The pH of the recorded tissue is unmeasured; ifenprodil may itself be pH-sensitive (older abstracts) and a related clinical-stage modulator is declared not to be (a 2015 table not read)."
- },
- "0754c6e712e4": {
-  "src": "it",
-  "text": "Lavoro su animali; linea con delezione neurone-specifica non disponibile (non nota); denominatori di RM solo a livello di abstract (2 su 2 esposti, in un rapporto selezionato per il reperto; frequenza, non rischio attribuibile); il denominatore di una coorte di 64 bambini è probabilmente quello che li comprende, non verificato."
  },
  "0760a5aefb92": {
   "src": "en",
@@ -155,10 +143,6 @@
   "src": "en",
   "text": "E_GABA, NKCC1 and KCC2 protein in any Wwox system; never measured."
  },
- "11260e3b1080": {
-  "src": "it",
-  "text": "Capire se la risposta integrata allo stress è attiva nelle cellule neurali prive di WWOX, se compensa o danneggia e quanto dipende dall'attività di rete: oggi il segno è discordante."
- },
  "115812396746": {
   "src": "en",
   "text": "Lower in the organoid, higher in the shRNA line; small effects."
@@ -199,10 +183,6 @@
   "src": "en",
   "text": "organoid (also patients' organoids)"
  },
- "1432bb0534ad": {
-  "src": "it",
-  "text": "Linee cellulari e stock di mosca: non nota; nessuna richiesta o contatto eseguiti da qui."
- },
  "1509c69108ad": {
   "src": "en",
   "text": "Total NMDA-receptor reduction, a GluN2A-weighted component, a general loss of drive, and a bath-state (magnesium, potassium) effect."
@@ -227,6 +207,10 @@
   "src": "en",
   "text": "In a seizure-free neuron plus oligodendrocyte-precursor co-culture, does an agonist of the receptors for thyroid hormone release the maturation block seen after neuronal WWOX loss, and does it do so only in the WWOX-deficient condition?"
  },
+ "186e9384e84e": {
+  "src": "en",
+  "text": "Cell lines and fly stocks: not known; no request or contact made from here."
+ },
  "1903592fd41e": {
   "src": "en",
   "text": "No change at step 0 (axis not engaged), or AhR-dependent harm in precursors."
@@ -246,10 +230,6 @@
  "1a95d88bc7d0": {
   "src": "en",
   "text": "induced target activity plus a functional deficit that further NRF2 raising corrects (or does not)"
- },
- "1ac2249b3bbf": {
-  "src": "it",
-  "text": "Precedente in fibroblasti umani a livello di abstract; le cellule WWOX-deficienti richiedono una richiesta di accesso solo in bozza, non inoltrata da qui."
  },
  "1b2acaee70e8": {
   "src": "en",
@@ -323,6 +303,10 @@
   "src": "en",
   "text": "Queried: this need's three observation rows; the pro-myelinating class unit and its abstention; the search layer over the six myelination targets (546 associations, 313 families, none direction-coherent). The emptiness is a vocabulary mismatch this package measured, not a claim that no pro-myelinating literature exists."
  },
+ "255219107111": {
+  "src": "en",
+  "text": "Animal work; the neuron-specific deletion line is not held here (not known); MRI denominators at abstract level only (2 of 2 exposed, in a report selected for the finding; frequency, not attributable risk); the denominator of a 64-child cohort probably includes them, unverified."
+ },
  "25891d6163d1": {
   "src": "en",
   "text": "Resolved at source: the paper's table gives GluN2B 113, GluN2C 7.0 and GluN2D 2.7 micromolar; the registry rows for GluN2B and GluN2C hold micromolar numbers entered as nanomolar (inference for the cause, data for the identity of the numbers)."
@@ -330,10 +314,6 @@
  "25b2eb3714bd": {
   "src": "en",
   "text": "INV-16"
- },
- "26427f389c28": {
-  "src": "it",
-  "text": "non nota (linea nulla o con delezione neuronale, apparato di registrazione e stabulario non disponibili qui)."
  },
  "266b8f78f05d": {
   "src": "en",
@@ -346,6 +326,10 @@
  "273daca93945": {
   "src": "en",
   "text": "Up: a low evoked IPSC with a hyperpolarising chloride gradient and a lever effect above the matched non-GABAergic control. Down: a response-side deficit, or depolarising GABA."
+ },
+ "27c52fad7f7e": {
+  "src": "en",
+  "text": "To understand whether PDH phosphorylation is higher in neural cells lacking WWOX and whether a PDK inhibitor changes it in a genotype-dependent manner, adding a nanomolar pan-isoform inhibitor alongside dichloroacetate (with reservations on selectivity and availability). In addition (IT9 P6): a conditional experiment on the HIF axis (HIF-1alpha and HIF-2alpha protein in neural cells lacking WWOX, then genetic knockdown and a PX-478-class lever against a direction control), proposed and not performed. Retained (IT10 P2.1/P5): the direction of the change in HIF is not established (conditional); genetic control first; physiological oxygen at 5% as the primary condition; arms for activity, MYC and culture state. IT12: in the adult P47T brain (transcripts only) the shift is broad and modest, driven by the glycolytic enzymes, and does not reproduce the selective profile of the organoid; three hypotheses remain separate (organoid state, activity, composition); added in vivo anchoring and a gene panel."
  },
  "27f0774d6f84": {
   "src": "en",
@@ -375,13 +359,13 @@
   "src": "en",
   "text": "Open or occlude ATP-sensitive K+ channels to test whether a lactate-closed resting conductance contributes to input resistance."
  },
+ "2a281fff3a40": {
+  "src": "en",
+  "text": "Slice electrophysiology of the neuron-specific knockout of the laboratory of origin: the line is not available here, whether it can be obtained is unknown."
+ },
  "2b748d947515": {
   "src": "en",
   "text": "That NRF2 is under-active and compartment-specific in a WWOX-deficient neural system: no NRF2 protein, nuclear NRF2 or target-gene measurement exists there. Reporter and translocation values come from different cell lines and documents and are not comparable; induction of one enzyme can occur without NRF2. [IT46 SCI46] What an adequate NRF2 loss means in a neuron is not fixed; neuronal permeability of an acid binder and brain exposure are unknown. [SCI48] An adequate loss is verified as protein and mRNA at the endpoint time, not by an allele PCR; a germline loss is not an acute loss."
- },
- "2bbdf11dd6e5": {
-  "src": "it",
-  "text": "Capire se vigabatrin o CPP-115 aggiungono danno alla mielina in un modello giovanile privo di Wwox."
  },
  "2c1676a02c93": {
   "src": "en",
@@ -406,6 +390,10 @@
  "2d13a2f2e87f": {
   "src": "en",
   "text": "Sag and rebound are larger in the knockout; no Ih-blocker arm and no voltage-clamp current exist in the records read. In normal cortex an Ih blocker reduces sag."
+ },
+ "2d5d050f98ad": {
+  "src": "en",
+  "text": "Biochemical measurements on tissue or cells from the laboratories of origin; the material is not available here."
  },
  "2d730aeb3053": {
   "src": "en",
@@ -458,10 +446,6 @@
  "31330089b4e3": {
   "src": "en",
   "text": "Whether any WWOX-deficient human neural system has raised eIF2 alpha phosphorylation or ATF4 protein, with or without a proteotoxic load."
- },
- "3168a29cd7dc": {
-  "src": "it",
-  "text": "Capire quale di tre letture spiega lo scoppio di attività nelle fette (guadagno NMDAR, dipendenza permissiva, spinta AMPAR) e se dipende dal blocco da magnesio; serve prima la corrente NMDAR isolata (E1). IT13: servono bracci WT+WWOX e WWOX mutato (morto), l'organoide come unità, cieco, e due silenziatori indipendenti con lavaggio; la scarica da sola resta sintomatica."
  },
  "32e98ceb59e0": {
   "src": "en",
@@ -579,10 +563,6 @@
   "src": "en",
   "text": "Block of AMPA and kainate receptors with a noncompetitive 2,3-benzodiazepine and, as the independent partner, the competitive NBQX; perampanel shares the benzodiazepine's pocket and serves as a same-site cross-check."
  },
- "3d05ab636d8d": {
-  "src": "it",
-  "text": "Capire se la sensibilità all'etosuccimide riflette il canale T, dato che non esiste alcuna misura del canale T. IT13: il catalogo elenca solo il canale T, ma i dati dello stesso articolo mostrano anche blocco GIRK; i trascritti P17 non decidono."
- },
  "3d3c8dccc85e": {
   "src": "en",
   "text": "Step 0: nuclear NRF2, NQO1 activity and a ROS reporter in isogenic WWOX-deficient versus corrected neural cultures at baseline and after an oxidative challenge; then probe versus NFE2L2 knockdown."
@@ -595,13 +575,17 @@
   "src": "en",
   "text": "Robust decrease in shRNA progenitors but opposite signs elsewhere; tissue composition may explain it. The P4 document reads it as unresolved."
  },
- "3f6e29d745c3": {
-  "src": "it",
-  "text": "Laboratorio con linee isogeniche di organoidi e una leva MYC inducibile; linee non disponibili (non nota); dati single-cell depositati con possibile richiesta di accesso."
- },
  "3f95b954d81e": {
   "src": "en",
   "text": "ATP-sensitive K+ channel tools: a conditional metabolic upstream of the potassium branch"
+ },
+ "3fc49ae8d10e": {
+  "src": "en",
+  "text": "Laboratory with isogenic neural lines and a source of microglia; availability unknown."
+ },
+ "3fd6e01e1bb4": {
+  "src": "en",
+  "text": "To understand whether lactate or LDH activity are increased in neural cells lacking WWOX; for stiripentol there is no enzyme-level support from primary data, and the node test uses a nanomolar inhibitor of human LDHA whose selectivity over LDHB remains to be established."
  },
  "403228a08dd1": {
   "src": "en",
@@ -639,17 +623,21 @@
   "src": "en",
   "text": "Among the compound families of the pilot subset, does a signed external network (or the transcriptional signature pathway) rank the compounds by the observed opposition to a six-gene glycolysis/lactate module, in LINCS neural contexts held out of the computation, better than an unsigned overlap reference?"
  },
+ "434ff41acffd": {
+  "src": "en",
+  "text": "Cell line with the variant not available; design complete but the functional yardstick is not yet validated."
+ },
  "443854d281b9": {
   "src": "en",
   "text": "rho REF-1"
  },
- "444e8904b150": {
-  "src": "it",
-  "text": "non nota (composto di uno sponsor, nessuna evidenza di accesso ottenuta qui)."
- },
  "445a4b2cf09a": {
   "src": "en",
   "text": "Queried: this need's eight observation rows, the two NMDAR cards and their assertions, and the search layer over the eight receptor-subunit targets (709 associations, 187 families). The module's own need file records that the clinically used agents were not found to have been given to a WWOX system in the sources read."
+ },
+ "445a6b295217": {
+  "src": "en",
+  "text": "To understand which of three readings explains the burst of activity in the slices (NMDAR gain, permissive dependence, AMPAR drive) and whether it depends on the magnesium block; the isolated NMDAR current (E1) is needed first. IT13: arms with WT+WWOX and mutated WWOX (dead) are needed, the organoid as the unit, blinded, and two independent silencers with washout; the discharge alone remains symptomatic."
  },
  "44c5b2632709": {
   "src": "en",
@@ -658,10 +646,6 @@
  "44f1841a4f7f": {
   "src": "en",
   "text": "Re-record the sIPSC under glutamate block with a fixed threshold and per-animal summary first, then E_GABA by gramicidin perforated patch in littermates, then the age series; the lever, against a GABA-A potentiator and a non-GABAergic suppression matched to the same measured effect, only after these."
- },
- "4519813edc31": {
-  "src": "it",
-  "text": "Esperimento già pubblicato da un solo laboratorio; animali e linea non disponibili (non nota). Denominatori presso gli autori delle serie; contatto fuori ambito."
  },
  "467dac6ea15e": {
   "src": "en",
@@ -683,17 +667,9 @@
   "src": "en",
   "text": "Queried: the search layer over every target of all 23 needs. Three needs returned zero associations and one carries no target. That is a measured property of this catalogue and this target list on this date, not a statement that no pharmacology exists for these processes."
  },
- "4a0535568293": {
-  "src": "it",
-  "text": "Caso più forte oggi, specifico per WWOX (nel topo nullo)."
- },
  "4a2b9abb49f6": {
   "src": "en",
   "text": "Does an Ih (HCN) contribution remain after matching potential and deflection?"
- },
- "4a6fd650fb3a": {
-  "src": "it",
-  "text": "IL-1-axis and JAK-STAT agents as a class (IL-1 receptor antagonist via IL1R1; caspase-1 inhibitor via CASP1; IL-1beta antibodies; NLRP3 inhibitor; JAK2 inhibitors)"
  },
  "4ae99e2edac2": {
   "src": "en",
@@ -770,10 +746,6 @@
  "52bdd321a7b6": {
   "src": "en",
   "text": "90% confidence interval of SIG, lower bound"
- },
- "53e618810345": {
-  "src": "it",
-  "text": "Laboratorio con linee neurali isogeniche e una fonte di microglia; disponibilità non nota."
  },
  "549b44212073": {
   "src": "en",
@@ -870,6 +842,10 @@
  "5df4b57bf708": {
   "src": "en",
   "text": "Whether the axis is engaged at all in a WWOX-deficient neural cell, and whether engaging it helps or harms. No compound in the record acts in such a cell. IT22: the AhR-target transcript is higher in the knockout while NFE2L2 is lower, so engagement of the axis is not even directionally clear. [IT45] Induction of one enzyme can occur without NRF2 (reported for compounds that do not bind KEAP1), a Kelch-domain binding assay cannot see covalent modifiers, and the one catalogued NRF2-lowering row lowers protein synthesis in general: none of these is a control for an NRF2-independent benefit. [IT46 SCI46] Where an NRF2 loss was verified (primary rat microglia) the binder's effect was lost and KEAP1 loss occluded it; in a human neuronal line a partial loss left the effect unchanged (uninterpretable); one human neuronal use on an already NRF2-high background moved ferroptosis markers in the harmful direction; the source's own siRNA arms are categorical labels in the database copy. Nothing is measured in a WWOX-deficient neural system. Source: un registro del repository (non incluso in questo pacchetto)."
+ },
+ "5e4a7645883b": {
+  "src": "en",
+  "text": "To understand whether, before the first discharge, the glial density in a brain lacking Wwox is below, equal to or above wild type: the sign is discordant across species and the J01 card abstains."
  },
  "5e6dbc965cb9": {
   "src": "en",
@@ -1047,6 +1023,10 @@
   "src": "en",
   "text": "Run as the last step in every slice (positive control and ceiling)."
  },
+ "6cc16b6e633e": {
+  "src": "en",
+  "text": "To understand whether the loss of fast GABA-A inhibition is the step that produces the discharges in the slice of the neuronal knockout, or whether an excitatory gain, a shared graded depolarisation or a secondary state explain it better; the heterozygote shares the depolarisation but discharges much less."
+ },
  "6d8c855c5e20": {
   "src": "en",
   "text": "WWOX-system: precursor cells increased and mature oligodendrocytes decreased after neuron-restricted WWOX deletion, restored by neuronal add-back (IT14), with the add-back window early; the myelin deficit is partly prevented when WWOX is restored in neurons in the neonatal window. Outside WWOX: in a mouse model of a thyroid-hormone-uptake defect, a thyromimetic normalised myelination and interneuron differentiation only when started in the first three postnatal weeks (abstract-level reading). No myelin compound has been given to a WWOX system, and another myelin compound already has a negative developmental-myelination result in this module. IT22 P6 (partial full text of the two human trials of the molecule in a hormone-entry defect; mouse rescue; OPC literature at abstract level): the human precedent has no neurodevelopmental endpoint; the mouse rescue works only in postnatal weeks 1-3 and the effective dose suppressed the thyroid axis; precursor cells express receptor-alpha rather than receptor-beta in rodents (abstract level), so a receptor-beta-leaning liver-directed agent is an isoform control, not a candidate; seizure evidence is mixed (worsening in 3 patients with prior seizures; hyperthyroid rats more seizure-prone). [IT36] The early-window result is now read at partial full text; a hormone-deprived brain also shows low parvalbumin counts; the receptor-isoform sentence of the source is contested and is not carried."
@@ -1147,13 +1127,13 @@
   "src": "en",
   "text": "Recorded support, not a new observation (it may include the package's own audit remarks): NFE2L2 and NQO1 transcripts lower in W01, NFE2L2 lower in W02; ROS higher in fly and late-passage MEF [Audit: the two ROS supports come from systems with no NRF2 measure.]"
  },
- "777f53f919ef": {
-  "src": "it",
-  "text": "Capire se, prima della prima scarica, la densità gliale in un cervello privo di Wwox è sotto, pari o sopra il selvatico: il segno è discordante tra specie e la scheda J01 si astiene."
- },
  "779ae6bd875d": {
   "src": "en",
   "text": "equal pHo (|difference| below 0.1) and equal pH-sensitive current per pF in the same cells"
+ },
+ "779b06dcff66": {
+  "src": "en",
+  "text": "To understand whether the Q230P protein is produced and then eliminated, by which route, and whether the protein that returns is functional."
  },
  "7876a323a562": {
   "src": "en",
@@ -1182,6 +1162,10 @@
  "7aa113b5a1cd": {
   "src": "en",
   "text": "That a lower affinity number means a weaker compound: for irreversible inactivators the number does not measure it."
+ },
+ "7b8a4091ff0b": {
+  "src": "en",
+  "text": "Experiment already published by a single laboratory; animals and line not available (unknown). Denominators are with the authors of the series; contact is out of scope."
  },
  "7c9072e771cd": {
   "src": "en",
@@ -1279,6 +1263,10 @@
   "src": "en",
   "text": "Reached from the T-type calcium need through the catalogue path; the proposed pair is a proposal to verify (IT20)."
  },
+ "86c82aaf226b": {
+  "src": "en",
+  "text": "To understand whether the integrated stress response is active in neural cells lacking WWOX, whether it compensates or causes damage, and how much it depends on network activity: today the sign is discordant."
+ },
  "8705174d767d": {
   "src": "en",
   "text": "None found by open routes (a patent and two clinical papers read; an analogue paper not reached); the measurement is the removable fraction in the isolated NMDA-receptor current, after the ifenprodil-site tool."
@@ -1310,6 +1298,10 @@
  "89017defe8da": {
   "src": "en",
   "text": "The selectivity statement rests on a supplementary figure that was not read; slice precedent is a different region and age."
+ },
+ "8916ead49c3f": {
+  "src": "en",
+  "text": "To understand whether the increase of MYC in radial glia is a cause, a marker of the progenitor state, or a consequence of the cell cycle, and whether the deficit of layer markers corrected by the gene in neurons indicates a compartment that can be reached after birth."
  },
  "896cd43acd21": {
   "src": "en",
@@ -1391,6 +1383,10 @@
   "src": "en",
   "text": "Positive modulation of the GABA-A receptor: spontaneous inhibition is measured as reduced in the recorded cells, its cause and its sign are not"
  },
+ "9021ecf3579f": {
+  "src": "en",
+  "text": "No suitable dataset in hand; availability of isogenic lines: unknown."
+ },
  "907cf72f9e20": {
   "src": "en",
   "text": "Generated by LEGEND: the compound-to-WWOX path found a curated inhibitor row on HSPA8 that the compound-to-need route had filed as not evaluable (IT21 P3b, proposal G01, broad-recovery path, track B)."
@@ -1407,10 +1403,6 @@
   "src": "en",
   "text": "Possible chemotype controls if V02 and V05 do not give one."
  },
- "92ea76c9db7b": {
-  "src": "it",
-  "text": "sconosciute. Le sconosciute sono lacune, non zeri. Contando i modelli e non le colonne, i sistemi indipendenti sono circa"
- },
  "93080ebc8e8b": {
   "src": "en",
   "text": "A selective inhibitor of the named kinase beside the non-selective agent in the same WWOX-system assay, with the second need's readout measured in the same experiment. IT21 addition: include an arm with the inositol precursor added back, which tests the second action in the same experiment. [IT36] selectivity is biochemical and does not carry to cells (4-6-fold in live cells); attribution needs an isogenic isoform-knockout check per compound or convergent pharmacology. [IT36] in rat organotypic CA1 the GSK3-PI4KIIalpha branch sets synaptic NMDAR current; compare GSK3-route compounds with d-APV at matched NMDAR-current reduction; double GSK3A/B depletion needed. [IT47 package] Hypotheses read by the generator from the GSK3 and eIF2B package (five rows, no direction asserted, no repurposing candidate named): before any compound arm, the baseline of eIF2B epsilon Ser535 phosphorylation (human Ser540) with total GSK3 and replicate lanes in the WWOX-deficient cells against corrected controls; the isoform (beta or alpha) by genetic knock-down; a phospho-resistant epsilon (Ser to Ala) and a catalytically dead epsilon as epistasis, with two limits found by the independent reader: Ser to Ala cannot separate GSK3 from DYRK2 acting at the priming serine, and the catalytically dead form needs its own control in tissue with intact Gsk3b; an eIF2B activator only as a discriminating probe, with an engagement control; the null (the GSK3 route is not engaged) stated before the measurement. Lithium stays a labelled non-specific comparator. Source: un registro del repository (non incluso in questo pacchetto). [IT57; ADV-051, ADV-059] In the same assay the lithium regimen (a single against a repeated pretreatment) is a design variable that can change the sign in one family of mouse provoked-seizure papers; the one experiment held shows an effect in all three genotypes, which is more consistent with a general effect than a knockout-specific one, so reading a genotype effect needs a general anticonvulsant comparator that does not act on this kinase, an age series in wild-type pups, and a second inhibitor of another class as the attribution control. [IT58; ADV-067, SCI 2026-11-19] This replaces the statement above that the lithium regimen is a design variable: one regimen (the repeated pretreatment of the one held experiment) is the main contrast and a single acute injection is an optional comparator arm only; a lithium-alone arm carries a sedation, righting-reflex and weight readout at the time of the provoked seizure, and the interval from the last injection to the seizure is recorded; the second inhibitor of another class is more necessary, because a regimen or lithium-specific artefact cannot otherwise be excluded; from the image of that experiment the proportional reduction looks similar in the three genotypes (an eye reading), which fits a general effect or a regimen artefact better than a knockout-enhanced one. Every pup sign here is a transfer from adult data."
@@ -1426,10 +1418,6 @@
  "942d686b27d0": {
   "src": "en",
   "text": "It is the role-resolving question the glia and myelin work left open (IT14): the maturation block is receptor-responsive or it is not, and one co-culture answers that before any in vivo question is asked. It enters at rank 6, below the ten-row line and behind the lithium and GABA-T rows (which carry a risk flag and human clinical reports and are not displaced by conditional probes), because the test is cell-level and inexpensive and an approved molecule exists for any later step, not because it is new: the precedent comes from a hormone-uptake defect in another disease and does not transfer by itself, and it sits below the two premise measurements (the dichloroacetate and NRF2 rows)."
- },
- "95f673af346c": {
-  "src": "it",
-  "text": "Elettrofisiologia su fette del knockout neurone-specifico dell'articolo originale: la linea non è disponibile qui, se sia ottenibile non nota; magnesio: etichette USA per nome, Italia non verificata."
  },
  "9671de4502ca": {
   "src": "en",
@@ -1454,10 +1442,6 @@
  "9734501996ae": {
   "src": "en",
   "text": "How many WWOX-DEE children have received vigabatrin and how many of them had follow-up MRI (the denominator behind the two reported cases)."
- },
- "97c9a0c40034": {
-  "src": "it",
-  "text": "Linea cellulare con la variante non disponibile; disegno completo ma il righello di funzione non è ancora validato."
  },
  "9810f4305106": {
   "src": "en",
@@ -1486,6 +1470,10 @@
  "9950cec246ec": {
   "src": "en",
   "text": "rat"
+ },
+ "995a03e95864": {
+  "src": "en",
+  "text": "To understand whether vigabatrin or CPP-115 add damage to myelin in a juvenile model lacking Wwox."
  },
  "996d51daea80": {
   "src": "en",
@@ -1539,17 +1527,13 @@
   "src": "en",
   "text": "Inhibition of the pyruvate dehydrogenase kinases, releasing the dehydrogenase step so more pyruvate is oxidised."
  },
- "9cc96d4676c8": {
-  "src": "it",
-  "text": "Capire se la perdita di inibizione GABA-A veloce è il passo che produce le scariche nella fetta del knockout neuronale, o se spiegano meglio un guadagno eccitatorio, una depolarizzazione graduata condivisa o uno stato secondario; l'eterozigote condivide la depolarizzazione ma scarica molto meno."
+ "9d2ad1b19904": {
+  "src": "en",
+  "text": "not known (null or neuron-specific deletion line, recording apparatus and animal facility not available here)."
  },
  "9dbf0f3bb2d7": {
   "src": "en",
   "text": "Queried on 2026-11-07: the MYC need record, work-order entry WO-33, map row WO-33 and the stage S12 proposal table; a search of this module, not a statement about the literature. The audited scientific package on this role (NB-1) is used: its result is in the evidence line."
- },
- "9e1c38e4e909": {
-  "src": "it",
-  "text": "Capire se l'attività di GSK3 è davvero aumentata quando WWOX manca (oggi c'è solo un blot di fosfo-Ser9) e in che direzione ogni classe di inibitore sposta la via Wnt; i composti trovati sono strumenti per questo esperimento, non candidati."
  },
  "9e23b85183ac": {
   "src": "en",
@@ -1562,10 +1546,6 @@
  "9e7db4966b88": {
   "src": "en",
   "text": "The nearest tissue precedent, evoked Up states of barrel cortex, persisted under the benzodiazepine (transfer, with limits); two compounds are registered under one GYKI label; kainate is not separated."
- },
- "9f6ea7ef32cb": {
-  "src": "it",
-  "text": "Misure biochimiche su tessuto o cellule dei laboratori d'origine; il materiale non è disponibile qui."
  },
  "a0da570946e1": {
   "src": "en",
@@ -1595,10 +1575,6 @@
   "src": "en",
   "text": "Not stated by the package (missing): a falsifiable prediction is not given. What would favour it (a measurement outcome, not a prediction): At matched starting potential and matched peak excursion the genotypes show the same sag (current clamp) and the same Ih amplitude and V1/2 (voltage clamp), while Rin and rest still differ."
  },
- "a5a33bf563ba": {
-  "src": "it",
-  "text": "Elettrofisiologia su fette del knockout neurone-specifico del laboratorio d'origine: la linea non è disponibile qui, se sia ottenibile non nota."
- },
  "a5fde891ed17": {
   "src": "en",
   "text": "Part of the contrast may reflect network state or cell selection rather than a cell-autonomous difference. This is a design control; no drug is proposed."
@@ -1610,10 +1586,6 @@
  "a68a0213a0d7": {
   "src": "en",
   "text": "a measurement of compound response in a human neural system lacking WWOX, with replication; potency from the ChEMBL activity data; phase II of the signatures; a larger, replicated module"
- },
- "a72991d26e70": {
-  "src": "it",
-  "text": "Capire se lattato o attività LDH sono aumentati nelle cellule neurali prive di WWOX; per lo stiripentolo non c'è sostegno a livello enzimatico da dati primari, e il test del nodo usa un inibitore nanomolare di LDHA umana la cui selettività su LDHB è da stabilire."
  },
  "a76d3e956e10": {
   "src": "en",
@@ -1739,6 +1711,10 @@
   "src": "en",
   "text": "In the neuron-specific knockout slices at P13 to P17 the spontaneous inhibitory currents of layer II/III pyramidal cells are reduced: the printed mean amplitude falls by about 52 percent (57.3 to 27.5 pA) and the printed mean frequency by about 18 percent (10.3 to 8.4 Hz); high-chloride pipette, no antagonist named, no evoked-current experiment. The order of the two falls does not by itself point to the receptor response or to the GABA content of each event: the frequency change is shown only by a distribution test on pooled events, detected frequency depends on amplitude, and event identity is not shown, so the receptor response, the GABA content of each event, the interneuron output and the chloride gradient all stay open. The catalogue lists over a hundred rows for this relation; their regulatory status is a separate catalogue field and is not assessed here, and each is qualified and kept visible with its next step (IPOTESI)."
  },
+ "b2f981b18334": {
+  "src": "en",
+  "text": "To understand whether GSK3 activity is truly increased when WWOX is missing (today there is only a phospho-Ser9 blot) and in which direction each inhibitor class shifts the Wnt pathway; the compounds found are tools for this experiment, not candidates."
+ },
  "b3ff983465b9": {
   "src": "en",
   "text": "Progenitor markers (radial glia)"
@@ -1779,10 +1755,6 @@
   "src": "en",
   "text": "Premise measurement: transcript only; protein and role not measured. (no ranked unit, so no evaluation depth applies: this is not a depth of zero)"
  },
- "b8355b6e40c2": {
-  "src": "it",
-  "text": "Capire se nelle cellule neurali carenti di WWOX ci sono ROS, tono di NRF2 o citochine (proteina) alterati, e se attivare NRF2 cambia vitalità o attività di rete in modo dipendente da NRF2."
- },
  "b9173f6c4de2": {
   "src": "en",
   "text": "That any WWOX preparation shows a restraint or a supply defect; the direction label of the entry block is an inference."
@@ -1810,14 +1782,6 @@
  "bbd74eff6228": {
   "src": "en",
   "text": "A topical agent acting on the AhR pathway as an in vitro probe after step 0; direct NRF2-activating drugs remain the carded probes"
- },
- "bc23d5777145": {
-  "src": "it",
-  "text": "Nessun insieme di dati adatto in mano; disponibilità di linee isogeniche: non nota."
- },
- "bc4949b309b9": {
-  "src": "it",
-  "text": "Capire se l'effetto tardivo dell'etosuccimide è riproducibile con un test farmaco per genotipo, se il litio è specifico per genotipo e se i denominatori delle serie di casi (dieta chetogenica, vigabatrin) mantengono la posizione C2."
  },
  "bc9268a2d703": {
   "src": "en",
@@ -1915,6 +1879,10 @@
   "src": "en",
   "text": "(a) pS535 not raised at baseline: the chain breaks at L1 or L2; (b) pS535 falls but exchange and translation do not move (the CHO result, E06): site not sufficient; (c) effect also in corrected cells or unchanged by S535A: off-target (E07); (d) effect disappears when phospho-eIF2 alpha is lowered: the ISR route"
  },
+ "c41a81b6191b": {
+  "src": "en",
+  "text": "Laboratory with isogenic organoid lines and an inducible MYC lever; lines not available (unknown); deposited single-cell data with a possible access request."
+ },
  "c49c9b6c64b0": {
   "src": "en",
   "text": "Were the intrinsic recordings made under conditions that bias the genotype contrast?"
@@ -1979,6 +1947,10 @@
   "src": "en",
   "text": "Two sponsor-authored clinical papers read at partial full text; the only potency is one patent calcium-flux IC50 (8.3 nM) on NR1/NR2B cells without Mg2+, with no stated Zn2+ chelator or pH."
  },
+ "cd1abe759f75": {
+  "src": "en",
+  "text": "Slice electrophysiology of the neuron-specific knockout of the original article: the line is not available here, whether it can be obtained is unknown; magnesium: US labels by name, Italy not verified."
+ },
  "cd2f4c459d6b": {
   "src": "en",
   "text": "Competitive block of the glutamate site: the control against which any negative modulator is read."
@@ -2006,6 +1978,10 @@
  "cf425bf9a52c": {
   "src": "en",
   "text": "Up: a reduced inhibitory current that a modulator restores in the knockout more than in wild type, with a hyperpolarising reversal potential. Down: depolarising GABA beyond threshold, or an effect equal to a non-specific arm. Reopens: an effect confined to one seizure type."
+ },
+ "cf6d987e7128": {
+  "src": "en",
+  "text": "To understand whether the late effect of ethosuximide can be reproduced with a drug-by-genotype test, whether lithium is genotype-specific, and whether the denominators of the case series (ketogenic diet, vigabatrin) keep the C2 position."
  },
  "d006ca709a70": {
   "src": "en",
@@ -2111,10 +2087,6 @@
   "src": "en",
   "text": "If a matched non-gap-junction control gives the same fall, the gap-junction attribution is not supported; a pannexin-1 blocker with shown engagement that lowers bursts would support pannexin-1."
  },
- "dae4a2481281": {
-  "src": "it",
-  "text": "Capire se la fosforilazione di PDH è più alta nelle cellule neurali prive di WWOX e se un inibitore di PDK la modifica in modo dipendente dal genotipo, aggiungendo un inibitore nanomolare pan-isoforma accanto al dicloroacetato (con riserve su selettività e disponibilità). In più (IT9 P6): un esperimento condizionale sull'asse HIF (proteina HIF-1alfa e HIF-2alfa nelle cellule neurali prive di WWOX, poi knockdown genetico e una leva di classe PX-478 contro un controllo di direzione), proposto e non eseguito. Restato (IT10 P2.1/P5): la direzione del cambiamento di HIF non è stabilita (condizionale); controllo genetico per primo; ossigeno fisiologico al 5% come condizione primaria; bracci per attività, MYC e stato di coltura. IT12: nel cervello P47T adulto (solo trascritti) lo spostamento e' ampio e modesto, guidato dagli enzimi glicolitici, e non riproduce il profilo selettivo dell'organoide; restano separate tre ipotesi (stato dell'organoide, attivita', composizione); aggiunti ancoraggio in vivo e pannello genico."
- },
  "daffbaf3ffa5": {
   "src": "en",
   "text": "Response already induced but functionally insufficient. Exploratory: the package states no therapeutic direction."
@@ -2142,6 +2114,10 @@
  "ddbea3abe552": {
   "src": "en",
   "text": "Up: a measured tissue pH in the range where the dependence is large, with a drug-by-pH interaction larger than for the ifenprodil-site tool and the full antagonist at the same two pH values. Down: a tissue pH near physiological, or an interaction not larger than theirs. A burst effect that follows the pH is not a specificity signature."
+ },
+ "ddf9a0040094": {
+  "src": "en",
+  "text": "unknown (sponsor's compound, no evidence of access obtained here)."
  },
  "def9e8fde8fe": {
   "src": "en",
@@ -2194,10 +2170,6 @@
  "e406a9f7a12a": {
   "src": "en",
   "text": "Pyramidal neurons: Rin +40 percent, rest +4 to +6 mV, absolute sag and KO-only rebound larger (Table 1, PMID34634460). Rin up with a depolarised rest is what fewer open K+/leak channels give; extra open HCN would lower Rin."
- },
- "e42d8e04d9a5": {
-  "src": "it",
-  "text": "Capire se la proteina Q230P viene prodotta e poi eliminata, per quale via, e se quella che torna è funzionante."
  },
  "e4621f110096": {
   "src": "en",
@@ -2259,6 +2231,14 @@
   "src": "en",
   "text": "Carded chain: Dichloroacetate (see its card) and inhibition of the pyruvate dehydrogenase kinases on the pyruvate axis."
  },
+ "ea552f2c46fd": {
+  "src": "en",
+  "text": "To understand whether, in WWOX-deficient neural cells, ROS, NRF2 tone or cytokines (protein) are altered, and whether activating NRF2 changes viability or network activity in an NRF2-dependent manner."
+ },
+ "ea684b1116a0": {
+  "src": "en",
+  "text": "To understand whether the sensitivity to ethosuximide reflects the T-type channel, given that no measurement of the T-type channel exists. IT13: the catalogue lists only the T-type channel, but the data of the same article also show GIRK block; the P17 transcripts do not decide."
+ },
  "ea75f5a688ef": {
   "src": "en",
   "text": "Whether lithium does anything in a Wwox-deficient system that it does not do in a wild-type one (the one experiment that tested it answered no)."
@@ -2303,6 +2283,10 @@
   "src": "en",
   "text": "NMDA-receptor-regenerative drive (GluN2B- or GluN2A-weighted), a general loss of excitatory drive, and a recording-state artefact. Kainate receptors are not separated from AMPA receptors by the usual tools."
  },
+ "ed940dc4777b": {
+  "src": "en",
+  "text": "Precedent in human fibroblasts at abstract level; WWOX-deficient cells require an access request that is only drafted, not forwarded from here."
+ },
  "eda07e6e6984": {
   "src": "en",
   "text": "contrast D of the module"
@@ -2346,10 +2330,6 @@
  "f2412273f69e": {
   "src": "en",
   "text": "Other rows of the package, not classified by it as rivals, complementary or compatible: H2: Response already induced but functionally insufficient || H3: Benefit mediated by astrocytes or another compartment || H4: Differences between cell types or developmental phases || H5: Compound benefit independent of NRF2 || H6: No benefit or worsening"
- },
- "f244c97f8622": {
-  "src": "it",
-  "text": "registro di ricerca del repository (non incluso in questo pacchetto)"
  },
  "f247dfb7fc72": {
   "src": "en",
