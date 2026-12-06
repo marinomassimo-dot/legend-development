@@ -294,6 +294,78 @@ class CacheBehaviour(unittest.TestCase):
         self.assertRegex(back.stderr, r"hits=0 ")
 
 
+class WhatAStoredResultDependsOn(unittest.TestCase):
+    """2026-12-06: a stored result may be reused only if the scan of a file depends on nothing but what the key holds: its bytes, its path, the script and the interpreter."""
+
+    setUp = CacheBehaviour.setUp
+
+    # Functions the scan reaches that touch git or the file system. The first group only chooses WHICH files are read, and is run again on every gate; `read_text` is the file
+    # being judged; `scan_source_digest` reads the script's own source, which the key holds. Anything new here (a rule file, an environment switch) breaks the key.
+    CHOOSES_FILES = {"walk_publishable", "tracked_paths", "unpublishable_paths", "is_nested_checkout", "iter_files", "iter_privacy_files", "scoped_files", "in_scope"}
+    READS_ITS_OWN_INPUT = {"read_text", "scan_source_digest"}
+    OUTSIDE = {"open", "read_text", "read_bytes", "environ", "getenv", "run", "Popen", "check_output", "walk", "iterdir", "glob", "rglob", "urlopen", "import_module", "__import__"}
+
+    def test_the_scan_reaches_nothing_outside_the_file_its_path_and_the_script(self) -> None:
+        import ast
+        tree = ast.parse(GATE_PATH.read_text(encoding="utf-8"))
+        functions = {n.name: n for n in tree.body if isinstance(n, ast.FunctionDef)}
+        reached, todo = set(), ["scan_privacy_and_secrets"]
+        while todo:
+            name = todo.pop()
+            if name not in reached:
+                reached.add(name)
+                todo += [s.id for s in ast.walk(functions[name]) if isinstance(s, ast.Name) and s.id in functions]
+        self.assertIn("record_blocks", reached, "the walk of the call graph is not vacuous")
+        touching = {}
+        for name in reached:
+            for node in ast.walk(functions[name]):
+                if isinstance(node, (ast.Import, ast.ImportFrom)):
+                    touching.setdefault(name, set()).add("import")
+                if isinstance(node, ast.Attribute) and node.attr in self.OUTSIDE:
+                    touching.setdefault(name, set()).add(node.attr)
+                if isinstance(node, ast.Name) and node.id in {"open", "__import__"}:
+                    touching.setdefault(name, set()).add(node.id)
+        unexpected = {n: sorted(v) for n, v in touching.items() if n not in self.CHOOSES_FILES | self.READS_ITS_OWN_INPUT}
+        self.assertEqual({}, unexpected, "the privacy scan reads something the cache key does not hold: put it in the key or keep the cache off")
+
+    def test_the_key_moves_with_the_bytes_the_path_the_script_and_the_interpreter(self) -> None:
+        gate = load(GATE_PATH, "gate_for_keys")
+        digest = gate.gate_digest()
+        base = gate.cache_key(digest, "a.md", b"text")
+        self.assertNotEqual(base, gate.cache_key(digest, "a.md", b"text "))
+        self.assertNotEqual(base, gate.cache_key(digest, "b.md", b"text"))
+        self.assertNotEqual(base, gate.cache_key("0" * 64, "a.md", b"text"))
+        real = gate.sys
+        try:
+            gate.sys = type("OtherInterpreter", (), {"version": real.version + " other"})()
+            self.assertNotEqual(digest, gate.gate_digest())
+        finally:
+            gate.sys = real
+
+    def test_one_added_byte_of_the_script_answers_nothing_from_the_cache(self) -> None:
+        make_tree(self.root)
+        run_gate(self.root, "--cache", env=self.env)
+        self.assertRegex(run_gate(self.root, "--cache", env=self.env).stderr, r"misses=0 ")
+        longer = Path(self.tmp.name) / "gate_longer.py"
+        longer.write_bytes(GATE_PATH.read_bytes() + b"#")
+        self.assertRegex(run_gate(self.root, "--cache", env=self.env, gate=longer).stderr, r"hits=0 ")
+
+    def test_a_violating_file_stays_blocked_cold_warm_and_after_a_move(self) -> None:
+        make_tree(self.root, {"bad.md": self.key + "\n"})
+        plain = run_gate(self.root, "--no-cache", env=self.env)
+        cold = run_gate(self.root, "--cache", env=self.env)
+        warm = run_gate(self.root, "--cache", env=self.env)
+        self.assertRegex(warm.stderr, r"misses=0 ")
+        self.assertIn("PRIVATE_KEY", warm.stdout)
+        self.assertEqual((plain.returncode, plain.stdout), (cold.returncode, cold.stdout))
+        self.assertEqual((plain.returncode, plain.stdout), (warm.returncode, warm.stdout))
+        (self.root / "bad.md").rename(self.root / "elsewhere.md")
+        moved = run_gate(self.root, "--cache", env=self.env)
+        self.assertRegex(moved.stderr, r"misses=1 ")
+        self.assertIn("elsewhere.md", "\n".join(privacy_lines(moved)))
+        self.assertEqual(run_gate(self.root, "--no-cache", env=self.env).stdout, moved.stdout)
+
+
 @unittest.skipUnless(os.environ.get("GATE_CACHE_FULL_TREE") == "1", "exact-tree comparison: set GATE_CACHE_FULL_TREE=1 (about ten minutes)")
 class ExactTree(unittest.TestCase):
     def test_this_repository_cold_warm_and_uncached_are_identical(self) -> None:

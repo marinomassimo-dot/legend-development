@@ -60,7 +60,7 @@
     "cell_type": "HEK293T landing-pad cells",
     "developmental_stage": "culture"
    },
-   "measured_result_note": "Flow shift of a library, not a protein recovery measure; chloroquine (20 micromolar, 16 h) gave little shift ('no substantial changes', Clausen Fig 3C; 'little effect', Gronbaek-Thygesen Fig 4F) and no readout in either paper shows that it blocked lysosomal degradation in these cells; proteasome-pathway perturbations shift part of the low-abundance population and the authors attribute most low-abundance variants, not all, to proteasomal degradation; the ASPA authors write that they cannot exclude a role for autophagy where expression persists longer. [IT 2026-11-25, ADV-281: no activity check for chloroquine; searched 2026-11-25.]",
+   "measured_result_note": "Flow shift of a library, not a protein recovery measure; chloroquine (16 h) gave little shift ('no substantial changes', Clausen Fig 3C; 'little effect', Gronbaek-Thygesen Fig 4F) and no readout in either paper shows that it blocked lysosomal degradation in these cells; proteasome-pathway perturbations shift part of the low-abundance population and the authors attribute most low-abundance variants, not all, to proteasomal degradation; the ASPA authors write that they cannot exclude a role for autophagy where expression persists longer. [IT 2026-11-25, ADV-281: no activity check for chloroquine; searched 2026-11-25.]",
    "receipt": "FTR-20261021-38378758-01; FTR-20261021-38740822-01"
   },
   {

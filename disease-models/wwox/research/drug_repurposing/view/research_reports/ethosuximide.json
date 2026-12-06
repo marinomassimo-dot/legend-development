@@ -118,17 +118,17 @@
         "rows": [
           [
             "Bottom-up bound",
-            "0.22–2.2 mM",
+            "Lowest scenario",
             "Straddles the lower T-current benchmark and remains below the higher reading."
           ],
           [
             "Adult anchor, per wet tissue",
-            "0.71–4.2 mM",
+            "Intermediate scenario",
             "Above the lower benchmark in this scenario; the adult anchor is already at or above a simple mass-balance ceiling."
           ],
           [
             "Alternative homogenate reading",
-            "2.1–12.6 mM",
+            "Highest scenario",
             "Disfavoured unit interpretation. It dominates the upper tail and should not be read as equally credible."
           ]
         ]
@@ -137,7 +137,7 @@
         {
           "label": "Data / Evidence",
           "paragraphs": [
-            "The source audit did not recover a juvenile concentration in the required preparation. The reported T-current potency benchmarks around 0.6 and 5 mM differ by about eightfold and come from different assays. Four WWOX-deficient transcript datasets did not supply convergent, direct thalamic current evidence."
+            "The source audit did not recover a juvenile concentration in the required preparation. The reported T-current potency benchmarks differ several-fold and come from different assays. Four WWOX-deficient transcript datasets did not supply convergent, direct thalamic current evidence."
           ]
         },
         {

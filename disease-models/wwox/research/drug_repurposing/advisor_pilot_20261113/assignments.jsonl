@@ -1109,3 +1109,5 @@
 {"assessment": "HOST", "id": "ADV-571", "key": "premise-2-native-chloride-driving-force-transcripts-held-wwox-data-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T20:14:05Z"}
 {"assessment": "HOST", "id": "ADV-572", "key": "review-sourced-wwox-statements-trace-to-primary-pmid-41898755-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T20:33:24Z"}
 {"assessment": "HOST", "id": "ADV-573", "key": "cbd-card-dated-line-from-review-audit-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T20:58:24Z"}
+{"assessment": "HOST", "id": "ADV-574", "key": "concentration-rule-residuals-after-adv570-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T21:33:04Z"}
+{"assessment": "HOST", "id": "ADV-575", "key": "blind-read-of-adv570-rewritten-sentences-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T21:33:04Z"}

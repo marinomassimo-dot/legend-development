@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "input_sha256": "fcc6fd28fe0af80b2aa883865611839817f29b35a22add60b14fead5571176cd",
+  "input_sha256": "f60519ee93a539e1a782c79f40e7f83c64f28b494c947d8c8cce6b04f4914f3d",
   "epistemic_status": "IPOTESI",
   "canonical": false,
   "assessment": "REQUIRES_QUALIFICATION",
@@ -256,7 +256,7 @@
           "cell_type": "heterologous cells",
           "developmental_stage": "not applicable"
         },
-        "measured_result_note": "The Breton incubation solution held 1.3 millimolar Mg2+ (the recording perfusate is not stated separately). Memantine potency from zero-Mg2+ assays does not transfer; the abstract predicts relatively stronger action on GluN2C/2D, the subunits that cortical interneurons express. Body not read.",
+        "measured_result_note": "The Breton incubation solution held Mg2+ at a stated level (the recording perfusate is not stated separately). Memantine potency from zero-Mg2+ assays does not transfer; the abstract predicts relatively stronger action on GluN2C/2D, the subunits that cortical interneurons express. Body not read.",
         "evidence_scope": "UNQUALIFIED"
       },
       {
