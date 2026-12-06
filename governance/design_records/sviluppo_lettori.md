@@ -1,60 +1,64 @@
 # sviluppo_lettori.md
 
-## Scopo
+> **Translation note, 2026-12-06 (ADV-576, operator order).** The Italian prose of this ledger was translated
+> into English sentence for sentence; code blocks and inline code are unchanged. The byte-identical archived
+> original stays in git history at commit `ece82d93d`.
 
-Registro cumulativo degli spunti utili allo sviluppo dei **Scientist / lettori di LEGEND** emersi dalle review Tier-1.
+## Purpose
 
-Questo file non sostituisce i forensic delle singole repository. Serve a registrare, in modo incrementale:
+Cumulative register of the ideas useful for developing the **Scientists / readers of LEGEND** that emerged from the Tier-1 reviews.
 
-- pattern utili per i Scientist di LEGEND;
-- elementi che diventano più forti dopo nuove review;
-- elementi che si indeboliscono o risultano non dimostrati;
-- decisioni ancora aperte;
-- design incrementale emergente;
-- separazione tra attività realmente scientifiche e attività che dovrebbero essere software deterministico.
+This file does not replace the forensic reports on the individual repositories. It serves to record, incrementally:
 
-**Regola cumulativa:** le conclusioni precedenti non vengono cancellate. Quando una review modifica la forza di un pattern, viene aggiunta una nuova nota con stato aggiornato.
+- patterns useful for LEGEND's Scientists;
+- elements that become stronger after new reviews;
+- elements that weaken or turn out to be undemonstrated;
+- decisions still open;
+- emerging incremental design;
+- separation between truly scientific activities and activities that should be deterministic software.
+
+**Cumulative rule:** earlier conclusions are not deleted. When a review changes the strength of a pattern, a new note with the updated state is added.
 
 ---
 
-# 0. Baseline iniziale LEGEND — prima delle nuove review
+# 0. Initial LEGEND baseline — before the new reviews
 
-## Scientist attuali
+## Current Scientists
 
-LEGEND utilizza tre Scientist con profilo scientifico sostanzialmente comune, mantenuti in parallelo soprattutto per aumentare la velocità di lettura e analisi.
+LEGEND uses three Scientists with a substantially common scientific profile, kept in parallel mainly to increase the speed of reading and analysis.
 
-Il valore da preservare non è l'identità permanente `Scientist A / B / C`, ma il principio:
+The value to preserve is not the permanent identity `Scientist A / B / C`, but the principle:
 
-> **più Scientist equivalenti possono lavorare in parallelo sullo stesso grande corpus per aumentare il throughput scientifico.**
+> **several equivalent Scientists can work in parallel on the same large corpus to increase scientific throughput.**
 
-Capacità comuni già considerate preziose:
+Common capabilities already considered precious:
 
-- lettura del full text;
-- attenzione a figure, tabelle e dettagli;
-- separazione tra **dato / inferenza / ipotesi**;
-- tracciamento dei full text analizzati;
+- reading the full text;
+- attention to figures, tables and details;
+- separation between **datum / inference / hypothesis**;
+- tracking of the analysed full texts;
 - data curation;
 - cross-paper inference;
-- output compatibile con criteri DisMech;
-- parafrasi scientifica;
-- supporto verbatim / fonte precisa dove richiesto;
-- ricerca di contraddizioni;
-- conservazione della provenienza;
-- lavoro scientifico parallelo coordinato dall'Orchestrator.
+- output compatible with DisMech criteria;
+- scientific paraphrase;
+- verbatim support / precise source where required;
+- search for contradictions;
+- preservation of provenance;
+- parallel scientific work coordinated by the Orchestrator.
 
-## Problema architetturale da non confondere con il valore dei Scientist
+## Architectural problem not to be confused with the value of the Scientists
 
-Le review precedenti su LEGEND hanno mostrato che il problema non è il parallelismo dei Scientist.
+The earlier reviews of LEGEND showed that the problem is not the parallelism of the Scientists.
 
-Il problema è legare:
+The problem is tying:
 
 `Scientist identity = permanent branch = permanent worktree = permanent runtime topology`
 
-Il design emergente deve quindi preservare:
+The emerging design must therefore preserve:
 
 `N Scientist equivalenti in parallelo`
 
-eliminando, se possibile:
+while eliminating, if possible:
 
 `N identità Git permanenti`.
 
@@ -62,44 +66,44 @@ eliminando, se possibile:
 
 # 1. Review 01 — Robin
 
-Repository analizzata: `Future-House/robin`
+Analysed repository: `Future-House/robin`
 
-## 1.1 Nuovi spunti utili per gli Scientist LEGEND
+## 1.1 New useful ideas for the LEGEND Scientists
 
-### A. Fan-out scientifico per domanda, non solo per documento
+### A. Scientific fan-out by question, not only by document
 
-Robin distribuisce il lavoro principalmente come:
+Robin distributes work mainly as:
 
 `scientific question → parallel research task`
 
-piuttosto che:
+rather than:
 
 `paper → fixed reader`
 
-Questo suggerisce che LEGEND non dovrebbe limitarsi a una pipeline:
+This suggests that LEGEND should not limit itself to a pipeline:
 
 `paper 1 → Scientist 1`
 
 `paper 2 → Scientist 2`
 
-ma consentire anche:
+but should also allow:
 
 `mechanistic question → bounded parallel research branches`.
 
-### Implicazione
+### Implication
 
-Il Scientist generalista dovrebbe poter ricevere sia:
+The generalist Scientist should be able to receive either:
 
-- un documento da leggere profondamente;
-- una domanda scientifica da esplorare attraverso più fonti.
+- a document to read deeply;
+- a scientific question to explore across several sources.
 
-**Stato:** EMERGING.
+**State:** EMERGING.
 
 ---
 
-### B. Specializzazione funzionale diversa dal semplice parallelismo
+### B. Functional specialisation distinct from simple parallelism
 
-Robin separa funzioni scientifiche differenti:
+Robin separates different scientific functions:
 
 - literature research;
 - deep review;
@@ -107,9 +111,9 @@ Robin separa funzioni scientifiche differenti:
 - ranking/evaluation;
 - synthesis.
 
-Questo suggerisce che LEGEND può mantenere un **General Scientist Pool** ampio e, contemporaneamente, aggiungere specialisti o modalità specialistiche.
+This suggests that LEGEND can keep a broad **General Scientist Pool** and, at the same time, add specialists or specialist modes.
 
-### Design emergente
+### Emerging design
 
 ```text
 GENERAL SCIENTIST POOL
@@ -124,104 +128,104 @@ SPECIALIST MODES / WORKERS
     Experimental Scientist
 ```
 
-Non è necessario che ogni specializzazione diventi un attore permanente.
+It is not necessary for every specialisation to become a permanent actor.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### C. Scientific judgment + deterministic aggregation
 
-Robin separa bene:
+Robin separates well:
 
 `LLM scientific comparison`
 
-da:
+from:
 
 `deterministic BTL aggregation`.
 
-Principio trasferibile:
+Transferable principle:
 
-> **l'agente giudica ciò che richiede ragionamento; il software aggrega ciò che può essere calcolato deterministicamente.**
+> **the agent judges what requires reasoning; the software aggregates what can be computed deterministically.**
 
-Possibili applicazioni LEGEND:
+Possible LEGEND applications:
 
-- ranking di ipotesi;
-- ranking di candidate terapeutiche;
-- priorità tra meccanismi;
-- aggregazione di pairwise comparisons;
+- ranking of hypotheses;
+- ranking of therapeutic candidates;
+- priority among mechanisms;
+- aggregation of pairwise comparisons;
 - consensus scoring.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### D. Bounded parallelism
 
-Robin dimostra un parallelismo forte senza ricorsione agentica illimitata.
+Robin demonstrates strong parallelism without unlimited agentic recursion.
 
-Questo indebolisce l'idea che ogni Scientist debba necessariamente poter creare una gerarchia arbitraria di subagent.
+This weakens the idea that every Scientist must necessarily be able to create an arbitrary hierarchy of subagents.
 
-### Implicazione
+### Implication
 
-Il Scientist può avere:
+The Scientist can have:
 
 `missing need → bounded branch → result → reintegration`
 
-ma:
+but:
 
-- profondità limitata;
-- budget limitato;
-- concurrency limitata;
-- nessun recursive swarm come default.
+- limited depth;
+- limited budget;
+- limited concurrency;
+- no recursive swarm as default.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### E. Hierarchical scientific compression
 
-Robin evita di mandare tutto il corpus a ogni passaggio.
+Robin avoids sending the whole corpus to every step.
 
 Pattern:
 
 `retrieval/query-specific evidence → local report → synthesis → hypothesis → deeper targeted analysis`
 
-Per migliaia di paper questo è fondamentale.
+For thousands of papers this is fundamental.
 
-### Implicazione per Scientist
+### Implication for Scientists
 
-Ogni Scientist dovrebbe lavorare con **contesto locale rilevante**, non con l'intero patrimonio scientifico LEGEND.
+Each Scientist should work with **relevant local context**, not with LEGEND's entire scientific estate.
 
-Il sistema dovrebbe recuperare solo:
+The system should retrieve only:
 
-- paper assegnato;
-- evidence packets pertinenti;
-- claims/meccanismi correlati;
-- contraddizioni rilevanti;
+- assigned paper;
+- pertinent evidence packets;
+- related claims/mechanisms;
+- relevant contradictions;
 - task objective;
-- lezioni applicabili.
+- applicable lessons.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### F. Multi-trajectory scientific analysis
 
-Robin utilizza più analisi indipendenti dello stesso dataset e poi consensus/meta-analysis.
+Robin uses several independent analyses of the same dataset and then consensus/meta-analysis.
 
-Questo suggerisce una forma di parallelismo diversa dalla semplice divisione del corpus:
+This suggests a form of parallelism different from the simple division of the corpus:
 
-> **più Scientist possono analizzare indipendentemente lo stesso problema quando l'incertezza o l'importanza scientifica lo giustifica.**
+> **several Scientists can independently analyse the same problem when the uncertainty or the scientific importance justifies it.**
 
-Possibile policy:
+Possible policy:
 
-- paper ordinario → 1 deep reader;
-- paper critico → 2 blinded readers;
-- claim meccanicistica critica → independent verification;
-- dataset importante → multiple trajectories.
+- ordinary paper → 1 deep reader;
+- critical paper → 2 blinded readers;
+- critical mechanistic claim → independent verification;
+- important dataset → multiple trajectories.
 
-**Stato:** EMERGING / BENCHMARK.
+**State:** EMERGING / BENCHMARK.
 
 ---
 
@@ -231,88 +235,88 @@ Pattern Robin:
 
 `literature → mechanism → hypothesis → experiment → result → next hypothesis`
 
-Questo amplia il ruolo futuro dello Scientist LEGEND.
+This broadens the future role of the LEGEND Scientist.
 
-Il Scientist non dovrebbe essere solo un lettore/curatore, ma poter entrare in un loop:
+The Scientist should not be only a reader/curator, but be able to enter a loop:
 
-- leggere;
-- inferire;
-- formulare ipotesi;
-- proporre test;
-- usare strumenti computazionali;
-- interpretare risultati;
-- riaprire il modello scientifico.
+- read;
+- infer;
+- formulate hypotheses;
+- propose tests;
+- use computational tools;
+- interpret results;
+- reopen the scientific model.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### H. Tre review semanticamente diverse
+### H. Three semantically different reviews
 
-Dalla forensic Robin emerge la necessità di distinguere:
+From the Robin forensic report emerges the need to distinguish:
 
 1. **Ranking review**
-   - “A è migliore di B?”
+   - “Is A better than B?”
 
 2. **Evidence verification**
-   - “La fonte sostiene davvero questa claim?”
+   - “Does the source really support this claim?”
 
 3. **Hostile scientific review**
-   - “L'interpretazione scientifica regge a falsificazione e spiegazioni alternative?”
+   - “Does the scientific interpretation hold up against falsification and alternative explanations?”
 
-Queste funzioni non devono essere fuse.
+These functions must not be merged.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### I. Full-text completeness non deve essere affidata a un secondo Scientist
+### I. Full-text completeness must not be entrusted to a second Scientist
 
-Robin mostra una lacuna importante: non può provare di aver coperto interamente un corpus chiuso.
+Robin shows an important gap: it cannot prove that it has entirely covered a closed corpus.
 
-Per LEGEND, la lezione non è aggiungere un agente che controlli meccanicamente la lettura.
+For LEGEND, the lesson is not to add an agent that mechanically checks the reading.
 
-Il controllo di:
+The check of:
 
-- documenti attesi;
-- pagine;
+- expected documents;
+- pages;
 - figure;
-- tabelle;
+- tables;
 - supplements;
 - parsing;
 - hash;
 - DOI/PMID;
 - locator;
 
-deve essere **software deterministico**.
+must be **deterministic software**.
 
-Il Reviewer deve invece controllare:
+The Reviewer must instead check:
 
-> “Il Scientist ha scientificamente compreso ciò che era disponibile?”
+> “Did the Scientist scientifically understand what was available?”
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### J. Persistent prose non basta come memoria scientifica
+### J. Persistent prose is not enough as scientific memory
 
-Robin conserva report utili ma prevalentemente narrativi.
+Robin keeps useful but mostly narrative reports.
 
-LEGEND deve mantenere una memoria scientifica più strutturata:
+LEGEND must maintain a more structured scientific memory:
 
 `paper → evidence → claim → mechanism → hypothesis → review`.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-## 1.2 Cosa Robin indebolisce
+## 1.2 What Robin weakens
 
-### Idea indebolita: molti attori permanenti = migliore scienza
+### Weakened idea: many permanent actors = better science
 
-Robin non supporta questa equivalenza.
+Robin does not support this equivalence.
 
-La sua efficacia deriva da:
+Its effectiveness derives from:
 
 - decomposition;
 - specialization;
@@ -321,65 +325,65 @@ La sua efficacia deriva da:
 - deterministic aggregation;
 - closed-loop experimentation.
 
-Non dalla quantità di identità permanenti.
+Not from the number of permanent identities.
 
-**Stato:** WEAKER.
+**State:** WEAKER.
 
 ---
 
-### Idea indebolita: ogni Scientist deve avere recursive subagents
+### Weakened idea: every Scientist must have recursive subagents
 
-Non dimostrato.
+Not demonstrated.
 
-Un fan-out bounded e predefinito può essere più stabile.
+A bounded and predefined fan-out can be more stable.
 
-**Stato:** WEAKER / UNRESOLVED.
+**State:** WEAKER / UNRESOLVED.
 
 ---
 
 # 2. Review 02 — AutoScientists
 
-Repository analizzata: `mims-harvard/AutoScientists`
+Analysed repository: `mims-harvard/AutoScientists`
 
-## 2.1 Nuovi spunti utili per gli Scientist LEGEND
+## 2.1 New useful ideas for the LEGEND Scientists
 
-### A. Horizontal parallelism è una primitive scientifica valida
+### A. Horizontal parallelism is a valid scientific primitive
 
-AutoScientists usa più worker equivalenti per ruolo:
+AutoScientists uses several equivalent workers per role:
 
 - Analyst ×3;
 - GPU workers ×6.
 
-Questo rafforza direttamente l'idea di LEGEND di mantenere più Scientist equivalenti per aumentare velocità e throughput.
+This directly reinforces LEGEND's idea of keeping several equivalent Scientists to increase speed and throughput.
 
-### Implicazione
+### Implication
 
-Il futuro design dovrebbe esplicitare:
+The future design should make explicit:
 
 ```text
 ScientistPool(size=N)
 ```
 
-dove N è un parametro di deployment e workload, non una proprietà semantica del ruolo.
+where N is a deployment and workload parameter, not a semantic property of the role.
 
-Esempi:
+Examples:
 
-- N=3 oggi;
-- N=10 con corpus maggiore;
-- N=50 se runtime, budget e synthesis layer lo consentono.
+- N=3 today;
+- N=10 with a larger corpus;
+- N=50 if runtime, budget and synthesis layer allow it.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### B. Generalist Pool + Specialist Pool
 
-AutoScientists combina:
+AutoScientists combines:
 
-- worker equivalenti;
-- ruoli funzionalmente diversi.
+- equivalent workers;
+- functionally different roles.
 
-Questo rafforza il design emerso da Robin:
+This reinforces the design that emerged from Robin:
 
 ```text
 ORCHESTRATOR
@@ -400,73 +404,73 @@ SPECIALIST MODES / WORKERS
       └─ experiment design
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### C. Team scientifici organizzati intorno a ipotesi falsificabili
+### C. Scientific teams organised around falsifiable hypotheses
 
-AutoScientists non organizza il lavoro solo per “dominio”.
+AutoScientists does not organise work only by “domain”.
 
-Forma team intorno a ipotesi e li riorganizza quando l'evidenza le indebolisce.
+It forms teams around hypotheses and reorganises them when the evidence weakens them.
 
-### Implicazione per LEGEND
+### Implication for LEGEND
 
-Dopo la lettura individuale dei paper, Scientist equivalenti potrebbero essere temporaneamente raggruppati intorno a:
+After the individual reading of the papers, equivalent Scientists could be temporarily grouped around:
 
-- meccanismo;
-- contraddizione;
-- target terapeutico;
-- fenomeno;
-- ipotesi falsificabile.
+- mechanism;
+- contradiction;
+- therapeutic target;
+- phenomenon;
+- falsifiable hypothesis.
 
-La specializzazione può quindi essere **temporanea e task-driven**, non identitaria.
+Specialisation can therefore be **temporary and task-driven**, not a matter of identity.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### D. Self-regroup senza microrouting continuo dell'Orchestrator
+### D. Self-regroup without continuous microrouting by the Orchestrator
 
-AutoScientists permette ai worker scientifici di reagire a stagnazione e risultati negativi.
+AutoScientists allows the scientific workers to react to stagnation and negative results.
 
-Questo rafforza il principio:
+This reinforces the principle:
 
-> l'Orchestrator autorizza obiettivo, budget, priorità e review floor; gli Scientist decidono localmente come esplorare scientificamente il task entro quei limiti.
+> the Orchestrator authorises objective, budget, priority and review floor; the Scientists decide locally how to explore the task scientifically within those limits.
 
-### Implicazione
+### Implication
 
-Possibili azioni locali dello Scientist:
+Possible local actions of the Scientist:
 
-- richiedere una capability;
-- aprire un bounded subtask;
-- cambiare microstrategia;
-- proporre una nuova ipotesi;
-- chiedere un secondo lettore;
-- chiedere un'analisi computazionale;
-- riformare un gruppo temporaneo.
+- request a capability;
+- open a bounded subtask;
+- change micro-strategy;
+- propose a new hypothesis;
+- ask for a second reader;
+- ask for a computational analysis;
+- re-form a temporary group.
 
-Senza cambiare:
+Without changing:
 
 - scope;
 - authority;
 - canonical state;
 - human gate;
-- budget massimo.
+- maximum budget.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### E. Dynamic work claiming
 
-AutoScientists utilizza queue e worker che prendono lavoro disponibile.
+AutoScientists uses queues and workers that take the available work.
 
-Per migliaia di paper questo è più adatto della partizione statica:
+For thousands of papers this is better suited than static partitioning:
 
 `50 paper / 5 Scientist = 10 ciascuno`.
 
-Design preferibile:
+Preferable design:
 
 ```text
 READY_PAPERS
@@ -476,31 +480,31 @@ atomic claim
 next available Scientist
 ```
 
-Vantaggi:
+Advantages:
 
-- paper di lunghezza diversa;
-- worker più veloci non restano inattivi;
-- recupero da failure;
+- papers of different length;
+- faster workers do not stay idle;
+- recovery from failure;
 - elastic scaling.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### F. Dead-end memory
 
-AutoScientists conserva:
+AutoScientists preserves:
 
-- pattern vincenti;
-- direzioni esaurite;
-- esperimenti falliti;
+- winning patterns;
+- exhausted directions;
+- failed experiments;
 - hypotheses falsificate.
 
-Questo rafforza un requisito importante per Scientist LEGEND:
+This reinforces an important requirement for LEGEND Scientists:
 
-> **non ripetere lavoro scientifico già dimostrato inutile salvo nuova evidenza che giustifichi revival.**
+> **do not repeat scientific work already shown to be useless unless new evidence justifies revival.**
 
-Possibile struttura:
+Possible structure:
 
 ```text
 LESSON / DEAD_END
@@ -511,39 +515,39 @@ conditions
 reopen_if
 ```
 
-Da combinare con il dismissal/revival già presente in LEGEND.
+To be combined with the dismissal/revival already present in LEGEND.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### G. LIST first → selective READ
 
-AutoScientists utilizza una strategia di context economy:
+AutoScientists uses a context-economy strategy:
 
-> prima inventario/search, poi leggere selettivamente ciò che serve.
+> first inventory/search, then read selectively what is needed.
 
-Questo è molto importante per migliaia di pubblicazioni.
+This is very important for thousands of publications.
 
-Non significa leggere superficialmente i paper assegnati.
+It does not mean reading the assigned papers superficially.
 
-Significa:
+It means:
 
-- non caricare tutta la memoria globale a ogni Scientist;
-- recuperare solo ciò che serve al task corrente;
-- una volta assegnato un paper, leggerlo profondamente secondo protocollo.
+- do not load all the global memory into every Scientist;
+- retrieve only what the current task needs;
+- once a paper is assigned, read it deeply according to protocol.
 
-### Principio
+### Principle
 
 > **global knowledge selective; assigned evidence exhaustive.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### H. Falsification deve essere parte del lavoro Scientist
+### H. Falsification must be part of the Scientist's work
 
-AutoScientists rende espliciti:
+AutoScientists makes explicit:
 
 - hypothesis;
 - prediction;
@@ -551,7 +555,7 @@ AutoScientists rende espliciti:
 - experimental result;
 - KEEP/DISCARD.
 
-Per LEGEND questo suggerisce che una buona ipotesi dovrebbe contenere almeno:
+For LEGEND this suggests that a good hypothesis should contain at least:
 
 ```text
 HYPOTHESIS
@@ -562,17 +566,17 @@ CONTRADICTORY EVIDENCE
 NEXT TEST
 ```
 
-Questo rende l'inferenza più scientificamente operativa.
+This makes inference more scientifically operational.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### I. Computation specialist ≠ generic Scientist
 
-Il GPU worker mostra che alcune attività possono meritare una modalità specializzata di esecuzione.
+The GPU worker shows that some activities may deserve a specialised execution mode.
 
-Per LEGEND:
+For LEGEND:
 
 - bioinformatics;
 - statistical analysis;
@@ -581,23 +585,23 @@ Per LEGEND:
 - simulation;
 - model execution;
 
-possono essere gestite da:
+can be handled by:
 
 `Scientist(mode=computational)`
 
-o da capability dedicate.
+or by dedicated capabilities.
 
-Non serve necessariamente creare attori permanenti distinti.
+It is not necessarily needed to create distinct permanent actors.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### J. Monitor/watchdog non è Scientist
+### J. Monitor/watchdog is not a Scientist
 
-AutoScientists conferma che worker health, stale claims, retry e queue status sono meccaniche operative.
+AutoScientists confirms that worker health, stale claims, retry and queue status are operational mechanics.
 
-Per LEGEND:
+For LEGEND:
 
 - stale task detection;
 - retry;
@@ -607,17 +611,17 @@ Per LEGEND:
 - restart;
 - queue accounting;
 
-devono diventare **software/runtime**, non ruolo cognitivo.
+must become **software/runtime**, not a cognitive role.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### K. Model quality può essere una variabile del ruolo
+### K. Model quality can be a variable of the role
 
-AutoScientists documenta che modelli più deboli possono non eseguire correttamente responsabilità agentiche complesse.
+AutoScientists documents that weaker models may fail to carry out complex agentic responsibilities correctly.
 
-Implica che LEGEND dovrebbe separare:
+It implies that LEGEND should separate:
 
 ```text
 ROLE
@@ -626,7 +630,7 @@ PROVIDER
 HARNESS
 ```
 
-e benchmarkare quale modello serve per:
+and benchmark which model is needed for:
 
 - deep reading;
 - hostile review;
@@ -634,53 +638,53 @@ e benchmarkare quale modello serve per:
 - evidence verification;
 - routine classification.
 
-Non tutti i task richiedono necessariamente lo stesso modello.
+Not all tasks necessarily require the same model.
 
-**Stato:** EMERGING / BENCHMARK.
+**State:** EMERGING / BENCHMARK.
 
 ---
 
-## 2.2 Cosa AutoScientists indebolisce
+## 2.2 What AutoScientists weakens
 
-### Roster fisso come scaling model
+### Fixed roster as a scaling model
 
-`3 Analyst + 6 GPU` funziona nel caso nativo ma non è una buona primitive generale.
+`3 Analyst + 6 GPU` works in the native case but is not a good general primitive.
 
-Per LEGEND:
+For LEGEND:
 
-`ScientistPool(size=N)` è preferibile.
+`ScientistPool(size=N)` is preferable.
 
-**Stato:** REJECT fixed roster.
+**State:** REJECT fixed roster.
 
 ---
 
 ### Permanent named Scientist identities
 
-AutoScientists mostra che worker dello stesso ruolo sono ampiamente fungibili.
+AutoScientists shows that workers of the same role are broadly fungible.
 
-Questo indebolisce ulteriormente l'idea che `Scientist A/B/C` debbano essere primitive architetturali permanenti.
+This further weakens the idea that `Scientist A/B/C` should be permanent architectural primitives.
 
-Il valore è nel **contratto comune + instance identity**, non nel nome.
+The value is in the **common contract + instance identity**, not in the name.
 
-**Stato:** WEAKER.
+**State:** WEAKER.
 
 ---
 
-### Shared context come prova di independent review
+### Shared context as proof of independent review
 
-AutoScientists possiede falsification e peer discussion, ma non una vera hostile review indipendente.
+AutoScientists has falsification and peer discussion, but not a true independent hostile review.
 
-Quindi:
+Therefore:
 
 > peer criticism ≠ independent hostile review.
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
-# 3. Disegno incrementale emergente dopo Robin + AutoScientists
+# 3. Emerging incremental design after Robin + AutoScientists
 
-## 3.1 Topologia scientifica provvisoria
+## 3.1 Provisional scientific topology
 
 ```text
                               ORCHESTRATOR
@@ -717,9 +721,9 @@ Quindi:
 
 ---
 
-# 4. General Scientist — contratto emergente
+# 4. General Scientist — emerging contract
 
-Ogni General Scientist dovrebbe condividere un core comune.
+Every General Scientist should share a common core.
 
 ## Common scientific capabilities
 
@@ -744,7 +748,7 @@ Ogni General Scientist dovrebbe condividere un core comune.
 - tool use;
 - request bounded specialist assistance.
 
-## Non deve gestire
+## Must not manage
 
 - process lifecycle;
 - retry;
@@ -758,13 +762,13 @@ Ogni General Scientist dovrebbe condividere un core comune.
 
 ---
 
-# 5. Scientist pool — design emergente
+# 5. Scientist pool — emerging design
 
-## Principio
+## Principle
 
-> **stesso contratto, molte istanze.**
+> **same contract, many instances.**
 
-Non:
+Not:
 
 ```text
 Scientist A
@@ -772,9 +776,9 @@ Scientist B
 Scientist C
 ```
 
-come ruoli semantici differenti.
+as different semantic roles.
 
-Ma:
+But:
 
 ```text
 ScientistContract
@@ -785,7 +789,7 @@ Instance 003
 ...
 ```
 
-Possibili campi:
+Possible fields:
 
 ```text
 ACTOR_ID
@@ -802,13 +806,13 @@ BUDGET
 REVIEW_REQUIREMENT
 ```
 
-## N è parametrico
+## N is parametric
 
 ```text
 ScientistPool(size=N)
 ```
 
-N dipende da:
+N depends on:
 
 - corpus;
 - budget;
@@ -820,55 +824,55 @@ N dipende da:
 
 ---
 
-# 6. Specialist layer — design emergente
+# 6. Specialist layer — emerging design
 
-## Possibili specialisti
+## Possible specialists
 
 ### Hostile Reviewer
 
-Funzione:
+Function:
 
-- cercare alternative explanations;
+- search for alternative explanations;
 - causal overreach;
 - contradictions;
 - unsupported claims;
 - confounders;
 - missing controls.
 
-Preferibilmente:
+Preferably:
 
 - fresh context;
-- independence group diverso;
-- eventualmente modello differente.
+- different independence group;
+- possibly a different model.
 
-Non necessariamente permanente.
+Not necessarily permanent.
 
 ---
 
 ### Evidence Verifier
 
-Funzione:
+Function:
 
-- riaprire la fonte;
-- controllare che il passaggio sostenga davvero la claim;
-- verificare figure/tabelle rilevanti;
-- produrre SUPPORT / PARTIAL / DOES_NOT_SUPPORT.
+- reopen the source;
+- check that the passage really supports the claim;
+- verify relevant figures/tables;
+- produce SUPPORT / PARTIAL / DOES_NOT_SUPPORT.
 
-Ephemeral e selettivo.
+Ephemeral and selective.
 
 ---
 
 ### Curator
 
-Funzione:
+Function:
 
-- normalizzazione;
+- normalisation;
 - schema;
 - ontology mapping;
 - entity resolution;
 - claim normalization.
 
-Gran parte del lavoro deve essere ibrido:
+Much of the work must be hybrid:
 
 `software/schema + scientific judgment`.
 
@@ -876,7 +880,7 @@ Gran parte del lavoro deve essere ibrido:
 
 ### Computational Scientist
 
-Funzione:
+Function:
 
 - code execution;
 - statistics;
@@ -885,35 +889,35 @@ Funzione:
 - structural analysis;
 - quantitative validation.
 
-Può essere:
+It can be:
 
 `Scientist(mode=compute)`
 
-più capability specialistiche.
+plus specialist capabilities.
 
 ---
 
 ### Mechanism / Synthesis Scientist
 
-Funzione:
+Function:
 
-- integrare molte letture;
-- costruire meccanismi;
-- conservare minority evidence;
-- identificare contraddizioni;
-- produrre cross-paper inference.
+- integrate many readings;
+- build mechanisms;
+- preserve minority evidence;
+- identify contradictions;
+- produce cross-paper inference.
 
-Potrebbe diventare il principale bottleneck su corpus grandi.
+It could become the main bottleneck on large corpora.
 
-Richiede benchmark.
+Requires benchmark.
 
 ---
 
-# 7. Full-text completeness — design emergente
+# 7. Full-text completeness — emerging design
 
 ## Deterministic gate
 
-Ogni documento dovrebbe avere un manifest simile a:
+Every document should have a manifest similar to:
 
 ```text
 paper_id
@@ -933,21 +937,21 @@ reader_task
 reader_status
 ```
 
-Software deve poter dire:
+Software must be able to say:
 
-> tutti gli artefatti previsti sono stati resi disponibili al Scientist?
+> were all the expected artifacts made available to the Scientist?
 
-Non deve pretendere di dire:
+It must not claim to say:
 
-> il Scientist li ha capiti scientificamente?
+> did the Scientist understand them scientifically?
 
-Questa seconda domanda resta agentica.
+This second question remains agentic.
 
 ---
 
-# 8. Evidence package — design emergente
+# 8. Evidence package — emerging design
 
-Per claim scientificamente importante:
+For a scientifically important claim:
 
 ```text
 claim_id
@@ -964,7 +968,7 @@ contradictions
 review_status
 ```
 
-Possibili epistemic types:
+Possible epistemic types:
 
 ```text
 OBSERVATION
@@ -977,27 +981,27 @@ CONTRADICTION
 
 ---
 
-# 9. Review architecture — design emergente
+# 9. Review architecture — emerging design
 
-Tre funzioni separate.
+Three separate functions.
 
 ## Ranking
 
-Agentic judgment + deterministic aggregation quando possibile.
+Agentic judgment + deterministic aggregation when possible.
 
 ## Evidence verification
 
-Fresh independent verification su claims selezionate.
+Fresh independent verification on selected claims.
 
 ## Hostile review
 
-Fresh independent scientific falsification delle interpretazioni importanti.
+Fresh independent scientific falsification of the important interpretations.
 
 ### Risk-based review
 
-Non tutto deve ricevere doppio costo.
+Not everything must receive double cost.
 
-Possibile policy:
+Possible policy:
 
 ```text
 ordinary paper
@@ -1019,35 +1023,35 @@ high-risk therapeutic conclusion
 
 ---
 
-# 10. Parallelism — design emergente
+# 10. Parallelism — emerging design
 
-Tre tipi distinti.
+Three distinct types.
 
 ## 10.1 Throughput parallelism
 
-Molti Scientist equivalenti analizzano paper/task diversi.
+Many equivalent Scientists analyse different papers/tasks.
 
-Serve alla velocità.
+It serves speed.
 
 ## 10.2 Hypothesis diversity
 
-Team/Scientist diversi esplorano spiegazioni concorrenti.
+Different teams/Scientists explore competing explanations.
 
-Serve ad evitare local scientific minima.
+It serves to avoid local scientific minima.
 
 ## 10.3 Replication / verification
 
-Due o più Scientist esaminano indipendentemente lo stesso oggetto.
+Two or more Scientists independently examine the same object.
 
-Serve alla robustezza.
+It serves robustness.
 
-Questi tre tipi non devono essere confusi.
+These three types must not be confused.
 
 ---
 
-# 11. Task claiming — design emergente
+# 11. Task claiming — emerging design
 
-Preferenza corrente:
+Current preference:
 
 ```text
 READY_TASK
@@ -1057,9 +1061,9 @@ atomic claim
 next eligible Scientist
 ```
 
-piuttosto che partizioni permanenti.
+rather than permanent partitions.
 
-Il task può essere:
+The task can be:
 
 - paper;
 - evidence verification;
@@ -1071,38 +1075,38 @@ Il task può essere:
 
 ---
 
-# 12. Context architecture — design emergente
+# 12. Context architecture — emerging design
 
-Principio:
+Principle:
 
 > **global knowledge selective; assigned evidence exhaustive.**
 
-Scientist non deve ricevere:
+The Scientist must not receive:
 
-- intero repository;
-- intero history;
-- migliaia di paper;
-- tutta la governance.
+- whole repository;
+- whole history;
+- thousands of papers;
+- the whole governance.
 
-Deve ricevere:
+It must receive:
 
 - Task Contract;
-- paper/evidence assegnato;
-- strumenti;
+- assigned paper/evidence;
+- tools;
 - claims correlate;
 - prior contradictions;
 - relevant lessons;
 - relevant mechanism state.
 
-Per il paper assegnato deve però poter fare deep reading completo.
+For the assigned paper, however, it must be able to do complete deep reading.
 
 ---
 
-# 13. Experience / dead-end memory — design emergente
+# 13. Experience / dead-end memory — emerging design
 
-Gli errori e fallimenti non devono accumularsi automaticamente nel prompt Scientist.
+Errors and failures must not accumulate automatically in the Scientist prompt.
 
-Classificazione preferita:
+Preferred classification:
 
 ```text
 failure / lesson
@@ -1114,7 +1118,7 @@ CONTEXTUAL LESSON → retrievable lesson
 NOISE → log only
 ```
 
-Per la scienza:
+For science:
 
 ```text
 dead_end
@@ -1126,23 +1130,23 @@ reopen_if
 
 ---
 
-# 14. Open questions dopo due review
+# 14. Open questions after two reviews
 
 ## UNRESOLVED — Elastic Scientist Pool
 
-Robin non lo dimostra pienamente.
+Robin does not fully demonstrate it.
 
-AutoScientists supporta worker equivalenti ma roster fisso.
+AutoScientists supports equivalent workers but a fixed roster.
 
-Serve ulteriore convergenza.
+Further convergence is needed.
 
 ---
 
 ## UNRESOLVED — Permanent specialist vs Scientist mode
 
-Non è ancora dimostrato quali specialisti meritino un contratto permanente.
+It is not yet demonstrated which specialists deserve a permanent contract.
 
-Tendenza attuale:
+Current tendency:
 
 - General Scientist → permanent contract;
 - Hostile Reviewer → ephemeral mode;
@@ -1155,7 +1159,7 @@ Tendenza attuale:
 
 ## UNRESOLVED — Same model vs different model reviewer
 
-Da benchmarkare:
+To be benchmarked:
 
 - same model + fresh context;
 - different model + fresh context.
@@ -1166,7 +1170,7 @@ Independence of context appears more fundamental than mere model diversity, but 
 
 ## UNRESOLVED — One paper per Scientist vs question-driven exploration
 
-Probabile combinazione:
+Probable combination:
 
 ### corpus coverage layer
 
@@ -1176,15 +1180,15 @@ Probabile combinazione:
 
 `mechanistic question → parallel research branch`.
 
-I due pattern sembrano complementari.
+The two patterns seem complementary.
 
 ---
 
 ## UNRESOLVED — Hierarchical synthesis topology
 
-Per 5,000 paper non può esistere una sola final synthesis call.
+For 5,000 papers there cannot be a single final synthesis call.
 
-Serve probabilmente:
+What is probably needed:
 
 ```text
 paper
@@ -1195,13 +1199,13 @@ paper
 → disease model
 ```
 
-Ma la migliore topologia deve ancora emergere dalle prossime review.
+But the best topology still has to emerge from the next reviews.
 
 ---
 
 # 15. Cumulative pattern ledger
 
-| Pattern | Stato dopo Robin | Stato dopo AutoScientists | Stato cumulativo | Evidenza |
+| Pattern | State after Robin | State after AutoScientists | Cumulative state | Evidence |
 |---|---|---|---|---|
 | Multiple equivalent Scientists | EMERGING | STRONGER | **STRONGER** | AutoScientists |
 | Elastic `ScientistPool(N)` | EMERGING | PARTIAL | **UNRESOLVED but favored** | AutoScientists fixed roster |
@@ -1353,15 +1357,15 @@ Do not silently overwrite history.
 
 # 19. Review 03 — DisMech
 
-Repository analizzata: `monarch-initiative/dismech`
+Analysed repository: `monarch-initiative/dismech`
 
-## 19.1 Nuovi spunti utili per gli Scientist LEGEND
+## 19.1 New useful ideas for the LEGEND Scientists
 
-### A. Structured scientific memory è una primitive centrale, non un semplice output finale
+### A. Structured scientific memory is a central primitive, not a mere final output
 
-DisMech rafforza molto un punto che Robin e AutoScientists lasciavano debole: il lavoro dello Scientist non dovrebbe terminare principalmente in prose/report, ma in **scientific state machine-readable e riusabile**.
+DisMech strongly reinforces a point that Robin and AutoScientists left weak: the Scientist's work should not end mainly in prose/reports, but in **machine-readable and reusable scientific state**.
 
-Pattern nativo:
+Native pattern:
 
 ```text
 research artifact
@@ -1374,24 +1378,24 @@ research artifact
 → canonical KB
 ```
 
-Per LEGEND questo implica che ogni deep-reading task dovrebbe produrre qualcosa che possa essere integrato incrementalmente in una memoria strutturata, non solo una sintesi narrativa.
+For LEGEND this implies that every deep-reading task should produce something that can be integrated incrementally into a structured memory, not only a narrative synthesis.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### B. Exact snippet + provenance deve diventare standard per le claims importanti
+### B. Exact snippet + provenance must become standard for the important claims
 
-DisMech usa EvidenceItem con:
+DisMech uses EvidenceItem with:
 
-- riferimento;
+- reference;
 - exact snippet;
 - SUPPORT / REFUTE / NO_EVIDENCE;
 - evidence source;
 - explanation;
-- immagini opzionali.
+- optional images.
 
-Questo rafforza fortemente il requisito di LEGEND di mantenere:
+This strongly reinforces LEGEND's requirement to keep:
 
 ```text
 paraphrased scientific claim
@@ -1403,19 +1407,19 @@ source identity
 locator/provenance
 ```
 
-La forensic mostra però che DisMech non garantisce sempre locator forense completo come pagina/panel/supplemento.
+The forensic report shows, however, that DisMech does not always guarantee a complete forensic locator such as page/panel/supplement.
 
-Quindi il design LEGEND dovrebbe **mantenere il punto forte DisMech e irrigidirlo sui locator full-text**.
+So the LEGEND design should **keep DisMech's strong point and tighten it on full-text locators**.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### C. SUPPORT / REFUTE come polarity nativa
+### C. SUPPORT / REFUTE as native polarity
 
-DisMech non conserva solo evidenze a favore.
+DisMech does not keep only evidence in favour.
 
-Può rappresentare:
+It can represent:
 
 ```text
 SUPPORT
@@ -1423,11 +1427,11 @@ REFUTE
 NO_EVIDENCE
 ```
 
-Questo è molto utile per LEGEND.
+This is very useful for LEGEND.
 
-Implica che lo Scientist non dovrebbe produrre solo “findings”, ma anche evidenza negativa strutturata.
+It implies that the Scientist should not produce only “findings”, but also structured negative evidence.
 
-### Design emergente per evidence packet
+### Emerging design for evidence packet
 
 ```text
 claim_id
@@ -1443,13 +1447,13 @@ locator
 explanation
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### D. Evidence-source typing
 
-DisMech distingue almeno:
+DisMech distinguishes at least:
 
 - HUMAN_CLINICAL;
 - MODEL_ORGANISM;
@@ -1457,71 +1461,71 @@ DisMech distingue almeno:
 - COMPUTATIONAL;
 - OTHER.
 
-Questo rafforza un punto importante per i lettori LEGEND: non tutte le evidenze devono entrare nel meccanismo con lo stesso peso epistemico.
+This reinforces an important point for the LEGEND readers: not all evidence must enter the mechanism with the same epistemic weight.
 
-Per il futuro Scientist contract conviene includere almeno:
+For the future Scientist contract it is worth including at least:
 
 ```text
 EVIDENCE_SOURCE
 ```
 
-separato da:
+separate from:
 
 ```text
 EPISTEMIC_TYPE
 ```
 
-Esempio:
+Example:
 
 ```text
 epistemic_type = OBSERVATION
 evidence_source = MODEL_ORGANISM
 ```
 
-sono due assi differenti.
+are two different axes.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### E. Edge-specific evidence
 
-Una delle lezioni scientifiche più forti di DisMech:
+One of the strongest scientific lessons of DisMech:
 
-> due nodi ben supportati non dimostrano automaticamente il nesso causale tra loro.
+> two well-supported nodes do not automatically demonstrate the causal link between them.
 
-Quindi:
+Therefore:
 
 ```text
 Node A supported
 Node B supported
 ```
 
-non implica:
+does not imply:
 
 ```text
 A → B supported
 ```
 
-Per LEGEND questo suggerisce di rendere il **causal edge** un oggetto scientifico con evidenza propria.
+For LEGEND this suggests making the **causal edge** a scientific object with its own evidence.
 
-### Implicazione
+### Implication
 
-Il Mechanism/Synthesis Scientist deve distinguere:
+The Mechanism/Synthesis Scientist must distinguish:
 
 - evidence for entity/state A;
 - evidence for entity/state B;
 - evidence for relation A→B.
 
-**Stato:** ADOPT CANDIDATE / STRONGER.
+**State:** ADOPT CANDIDATE / STRONGER.
 
 ---
 
 ### F. Atomic mechanistic decomposition
 
-DisMech tende a separare eventi biologici in nodi atomici invece di condensare molte trasformazioni in una frase unica.
+DisMech tends to separate biological events into atomic nodes instead of condensing many transformations into a single sentence.
 
-Questo è molto utile per LEGEND perché facilita:
+This is very useful for LEGEND because it facilitates:
 
 - contradiction detection;
 - edge review;
@@ -1530,17 +1534,17 @@ Questo è molto utile per LEGEND perché facilita:
 - machine-readable pathograph;
 - hypothesis reopening.
 
-### Regola emergente
+### Emerging rule
 
-> **Una claim meccanicistica complessa deve essere decomponibile in atomic events + explicit relations.**
+> **A complex mechanistic claim must be decomposable into atomic events + explicit relations.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### G. Mechanistic hypotheses come oggetti persistenti
+### G. Mechanistic hypotheses as persistent objects
 
-DisMech mantiene ipotesi con:
+DisMech keeps hypotheses with:
 
 - stable ID;
 - status;
@@ -1549,9 +1553,9 @@ DisMech mantiene ipotesi con:
 - subtype applicability;
 - notes.
 
-Questo rafforza il requisito di non lasciare le ipotesi disperse nelle prose.
+This reinforces the requirement not to leave hypotheses scattered in prose.
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 HYPOTHESIS_ID
@@ -1564,15 +1568,15 @@ NEXT_TEST
 REOPEN_CONDITION
 ```
 
-dovrebbe diventare un oggetto riusabile.
+should become a reusable object.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### H. Proposed experiment come oggetto scientifico strutturato
+### H. Proposed experiment as a structured scientific object
 
-DisMech rappresenta un esperimento con:
+DisMech represents an experiment with:
 
 - model system;
 - perturbation;
@@ -1583,13 +1587,13 @@ DisMech rappresenta un esperimento con:
 - would_support;
 - would_refute.
 
-Questo amplia la lezione Robin/AutoScientists sul falsification loop.
+This broadens the Robin/AutoScientists lesson on the falsification loop.
 
-Il future Scientist non dovrebbe limitarsi a:
+The future Scientist should not limit itself to:
 
-> “servirebbe verificare X”.
+> “X would need to be verified”.
 
-Dovrebbe poter produrre:
+It should be able to produce:
 
 ```text
 EXPERIMENT
@@ -1602,13 +1606,13 @@ would_support
 would_refute
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### I. Fresh hostile review dopo deterministic validation
+### I. Fresh hostile review after deterministic validation
 
-Questo è forse il contributo più forte di DisMech al design dei reviewer LEGEND.
+This is perhaps DisMech's strongest contribution to the design of LEGEND reviewers.
 
 Pattern:
 
@@ -1620,11 +1624,11 @@ candidate scientific model
 → independent PR review
 ```
 
-Principio:
+Principle:
 
-> **Il Reviewer non deve spendere token a rifare i controlli che il software sa già fare.**
+> **The Reviewer must not spend tokens redoing the checks that software already knows how to do.**
 
-Deve concentrarsi su:
+It must concentrate on:
 
 - biological plausibility;
 - causal overreach;
@@ -1634,15 +1638,15 @@ Deve concentrarsi su:
 - under-consumption;
 - model completeness.
 
-**Stato:** ADOPT CANDIDATE / VERY STRONG.
+**State:** ADOPT CANDIDATE / VERY STRONG.
 
 ---
 
-### J. Producer ≠ validator diventa molto più forte
+### J. Producer ≠ validator becomes much stronger
 
-Robin aveva ranking separation.
-AutoScientists aveva metric/execution separation.
-DisMech dimostra una forma più adatta a LEGEND:
+Robin had ranking separation.
+AutoScientists had metric/execution separation.
+DisMech demonstrates a form better suited to LEGEND:
 
 ```text
 Curator/Scientist
@@ -1651,17 +1655,17 @@ Curator/Scientist
 → canonical decision
 ```
 
-Questo rafforza:
+This reinforces:
 
 > **canonical scientific synthesis should not be self-certified by its producer.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### K. Research-first curation
 
-DisMech impone una sequenza:
+DisMech imposes a sequence:
 
 ```text
 research first
@@ -1670,9 +1674,9 @@ research first
 → curate structured model
 ```
 
-Questo è utile perché impedisce allo Scientist di costruire direttamente il modello da memoria del modello.
+This is useful because it prevents the Scientist from building the model directly from the model's memory.
 
-Per LEGEND può diventare:
+For LEGEND it can become:
 
 ```text
 SOURCE SURFACES
@@ -1680,20 +1684,20 @@ SOURCE SURFACES
 → SYNTHESIS
 ```
 
-non:
+not:
 
 ```text
 prompt
 → disease model
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### L. Persist research artifacts prima della synthesis canonica
+### L. Persist research artifacts before canonical synthesis
 
-DisMech conserva:
+DisMech keeps:
 
 - research reports;
 - citation sidecars;
@@ -1702,7 +1706,7 @@ DisMech conserva:
 - history;
 - hypotheses.
 
-Questo rafforza una separazione importante:
+This reinforces an important separation:
 
 ```text
 RAW / RESEARCH ARTIFACT
@@ -1710,20 +1714,20 @@ RAW / RESEARCH ARTIFACT
 CANONICAL SCIENTIFIC MODEL
 ```
 
-Per LEGEND:
+For LEGEND:
 
-- input scientifici e derived evidence devono rimanere ispezionabili;
-- la synthesis non deve cancellare il livello precedente.
+- scientific inputs and derived evidence must remain inspectable;
+- the synthesis must not erase the previous level.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### M. Provider abstraction
 
-DisMech può cambiare deep-research provider mantenendo una superficie downstream relativamente stabile.
+DisMech can change deep-research provider while keeping a relatively stable downstream surface.
 
-Questo suggerisce che lo Scientist LEGEND non dovrebbe essere legato a un provider specifico.
+This suggests that the LEGEND Scientist should not be tied to a specific provider.
 
 Design:
 
@@ -1734,27 +1738,27 @@ SCIENTIFIC ROLE
 ≠ RETRIEVAL ENGINE
 ```
 
-Il provider diventa capability parametrica.
+The provider becomes a parametric capability.
 
-**Stato:** STRONGER.
-
----
-
-### N. Ephemeral equivalent workers sono compatibili con curation rigorosa
-
-DisMech usa general-purpose curators equivalenti e task-scoped.
-
-Questo rafforza quanto già emerso da AutoScientists:
-
-> il valore è nel contratto comune e nello scientific task, non nel nome permanente del worker.
-
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### O. Hierarchical synthesis con provenance preservata
+### N. Ephemeral equivalent workers are compatible with rigorous curation
 
-DisMech comprime:
+DisMech uses equivalent, task-scoped general-purpose curators.
+
+This reinforces what had already emerged from AutoScientists:
+
+> the value is in the common contract and in the scientific task, not in the permanent name of the worker.
+
+**State:** STRONGER.
+
+---
+
+### O. Hierarchical synthesis with preserved provenance
+
+DisMech compresses:
 
 ```text
 research output
@@ -1764,23 +1768,23 @@ research output
 → hypotheses
 ```
 
-senza affidarsi solo a summary prose.
+without relying only on summary prose.
 
-Questo è molto utile per corpus grandi.
+This is very useful for large corpora.
 
-Il fan-in futuro di LEGEND dovrebbe quindi sintetizzare **evidence packets strutturati**, non migliaia di raw PDFs o narrative summaries.
+LEGEND's future fan-in should therefore synthesise **structured evidence packets**, not thousands of raw PDFs or narrative summaries.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### P. Structured curation può essere il punto di fan-in tra molti lettori
+### P. Structured curation can be the fan-in point among many readers
 
-Dopo Robin e AutoScientists restava aperto il problema:
+After Robin and AutoScientists the problem remained open:
 
-> cosa fanno 50 deep readers dopo aver letto 50 paper?
+> what do 50 deep readers do after reading 50 papers?
 
-DisMech offre una risposta promettente:
+DisMech offers a promising answer:
 
 ```text
 N reader outputs
@@ -1788,31 +1792,31 @@ N reader outputs
 → atomic mechanism graph
 ```
 
-Quindi la memoria strutturata può diventare l'interfaccia tra:
+So structured memory can become the interface between:
 
 - horizontal reading;
 - cross-paper synthesis;
 - review;
 - incremental updates.
 
-**Stato:** EMERGING / STRONGER.
+**State:** EMERGING / STRONGER.
 
 ---
 
 ### Q. Continuous research: scientific object persists, worker does not
 
-DisMech conserva:
+DisMech keeps:
 
 - disease YAML;
 - hypotheses;
 - research artifacts;
 - Git history.
 
-Questo rafforza:
+This reinforces:
 
 > **persist the scientific object, not the conversational worker.**
 
-Per LEGEND, il Scientist può morire dopo il task se:
+For LEGEND, the Scientist can die after the task if:
 
 - evidence packet;
 - claims;
@@ -1821,56 +1825,56 @@ Per LEGEND, il Scientist può morire dopo il task se:
 - provenance;
 - status;
 
-sono persistiti.
+are persisted.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-## 19.2 Cosa DisMech indebolisce o mantiene non dimostrato
+## 19.2 What DisMech weakens or leaves undemonstrated
 
-### Bounded-corpus completeness resta irrisolto
+### Bounded-corpus completeness remains unresolved
 
-DisMech è molto forte downstream, ma non dimostra:
+DisMech is very strong downstream, but does not demonstrate:
 
 ```text
 50 supplied PDFs
 → 50/50 fully read
 ```
 
-Quindi tre review su tre non risolvono questo punto.
+So three reviews out of three do not resolve this point.
 
-La necessità di una nostra deterministic corpus layer diventa ancora più forte.
+The need for a deterministic corpus layer of our own becomes even stronger.
 
-**Stato:** STRONGER REQUIREMENT.
+**State:** STRONGER REQUIREMENT.
 
 ---
 
 ### Deep-research report ≠ exhaustive corpus reading
 
-Un provider può produrre un eccellente report e tuttavia non aver incluso un paper critico.
+A provider can produce an excellent report and still not have included a critical paper.
 
-Quindi:
+Therefore:
 
 > **retrieval quality ≠ bounded-corpus completeness.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
-### Horizontal pool per paper ancora non dimostrato end-to-end
+### Horizontal pool per paper still not demonstrated end-to-end
 
-DisMech dimostra worker equivalenti fino a 8 per disease tasks, ma non un elastic paper-reader pool.
+DisMech demonstrates up to 8 equivalent workers for disease tasks, but not an elastic paper-reader pool.
 
-Quindi `ScientistPool(N)` resta un design fortemente favorito, ma non ancora pienamente validato da una repo.
+So `ScientistPool(N)` remains a strongly favoured design, but not yet fully validated by a repo.
 
-**Stato:** UNRESOLVED but increasingly supported.
+**State:** UNRESOLVED but increasingly supported.
 
 ---
 
-### Permanent specialist hierarchy ulteriormente indebolita
+### Permanent specialist hierarchy further weakened
 
-DisMech fa molto con:
+DisMech does a great deal with:
 
 - generalist curator;
 - skills;
@@ -1878,15 +1882,15 @@ DisMech fa molto con:
 - validators;
 - fresh reviewer.
 
-Questo indebolisce ulteriormente la necessità di creare molti specialisti permanenti.
+This further weakens the need to create many permanent specialists.
 
-**Stato:** WEAKER.
+**State:** WEAKER.
 
 ---
 
-# 20. Aggiornamento del disegno incrementale dopo Robin + AutoScientists + DisMech
+# 20. Update of the incremental design after Robin + AutoScientists + DisMech
 
-## 20.1 Topologia scientifica provvisoria aggiornata
+## 20.1 Updated provisional scientific topology
 
 ```text
                                   ORCHESTRATOR
@@ -1943,11 +1947,11 @@ Questo indebolisce ulteriormente la necessità di creare molti specialisti perma
 
 ---
 
-# 21. General Scientist contract — aggiornamento dopo DisMech
+# 21. General Scientist contract — update after DisMech
 
-## Capacità comuni ora più chiaramente supportate
+## Common capabilities now more clearly supported
 
-Ogni General Scientist dovrebbe poter:
+Every General Scientist should be able to:
 
 1. deep-read assigned full-text evidence;
 2. inspect Methods, Results, figures, tables, supplements when available;
@@ -1984,9 +1988,9 @@ Ogni General Scientist dovrebbe poter:
 
 ---
 
-# 22. Evidence packet — aggiornamento dopo DisMech
+# 22. Evidence packet — update after DisMech
 
-Schema concettuale cumulativo:
+Cumulative conceptual schema:
 
 ```text
 EVIDENCE_PACKET
@@ -2038,25 +2042,25 @@ EVIDENCE_PACKET
     review_status
 ```
 
-**Nota:** DisMech rafforza in modo sostanziale polarity, evidence source, exact snippet e claim→evidence linkage. LEGEND dovrebbe aggiungere locator/surface completeness più rigorosi.
+**Note:** DisMech substantially reinforces polarity, evidence source, exact snippet and claim→evidence linkage. LEGEND should add stricter locator/surface completeness.
 
 ---
 
-# 23. Mechanism representation — nuovo disegno emergente
+# 23. Mechanism representation — new emerging design
 
-DisMech rafforza la necessità di separare:
+DisMech reinforces the need to separate:
 
 ```text
 NODE EVIDENCE
 ```
 
-da:
+from:
 
 ```text
 EDGE EVIDENCE
 ```
 
-Possibile struttura:
+Possible structure:
 
 ```text
 MECHANISM_NODE
@@ -2074,19 +2078,19 @@ MECHANISM_EDGE
     contradictions[]
 ```
 
-### Nuova regola emergente
+### New emerging rule
 
 > **No causal edge may inherit support merely because its endpoint nodes are separately supported.**
 
-**Stato:** ADOPT CANDIDATE.
+**State:** ADOPT CANDIDATE.
 
 ---
 
-# 24. Review architecture — aggiornamento dopo DisMech
+# 24. Review architecture — update after DisMech
 
 ## Stage 1 — deterministic verification
 
-Software verifica:
+Software verifies:
 
 - schema;
 - identifiers;
@@ -2099,7 +2103,7 @@ Software verifica:
 
 ## Stage 2 — fresh scientific review
 
-Reviewer verifica:
+Reviewer verifies:
 
 - semantic source support;
 - biological plausibility;
@@ -2113,21 +2117,21 @@ Reviewer verifica:
 
 ## Stage 3 — risk-based additional review
 
-Solo per output critici:
+Only for critical outputs:
 
 - blinded second read;
 - different-model reviewer;
 - human adjudication.
 
-### Principio rafforzato
+### Reinforced principle
 
 > **Do not spend reviewer tokens rechecking deterministic facts.**
 
 ---
 
-# 25. Synthesis architecture — aggiornamento dopo DisMech
+# 25. Synthesis architecture — update after DisMech
 
-Design ora più concreto:
+Design now more concrete:
 
 ```text
 PAPER
@@ -2145,9 +2149,9 @@ MECHANISTIC HYPOTHESIS
 EXPERIMENT
 ```
 
-### Vantaggio
+### Advantage
 
-Consente:
+It allows:
 
 - thousands-paper scaling;
 - local updates;
@@ -2159,9 +2163,9 @@ Consente:
 
 ---
 
-# 26. Continuous research — aggiornamento dopo DisMech
+# 26. Continuous research — update after DisMech
 
-La memoria persistente dovrebbe essere organizzata intorno a oggetti scientifici:
+Persistent memory should be organised around scientific objects:
 
 ```text
 SOURCE
@@ -2174,9 +2178,9 @@ EXPERIMENT
 REVIEW
 ```
 
-non attorno a sessioni.
+not around sessions.
 
-Quando arrivano nuovi paper:
+When new papers arrive:
 
 ```text
 NEW SOURCE
@@ -2185,15 +2189,15 @@ NEW SOURCE
 → reopen only relevant synthesis
 ```
 
-Il dependency mapping dovrebbe essere software; il significato scientifico resta agentico.
+Dependency mapping should be software; the scientific meaning remains agentic.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-# 27. Cumulative pattern ledger — aggiornamento dopo DisMech
+# 27. Cumulative pattern ledger — update after DisMech
 
-| Pattern | Robin | AutoScientists | DisMech | Stato cumulativo |
+| Pattern | Robin | AutoScientists | DisMech | Cumulative state |
 |---|---|---|---|---|
 | Multiple equivalent Scientists | partial | strong | equivalent curators 1–8 | **STRONGER** |
 | Elastic ScientistPool(N) | absent | fixed roles | bounded 1–8, not paper pool | **UNRESOLVED but strongly favored** |
@@ -2474,13 +2478,13 @@ should be software.
 
 # 32. Review 04 — Gemma Curation Agents
 
-Repository analizzata: `PavlidisLab/gemma-curation-agents-v1.1`
+Analysed repository: `PavlidisLab/gemma-curation-agents-v1.1`
 
-## 32.1 Nuovi spunti utili per gli Scientist LEGEND
+## 32.1 New useful ideas for the LEGEND Scientists
 
 ### A. Deterministic-first + selective semantic escalation
 
-Questa review rafforza molto un principio che era già emerso, ma qui è implementato in modo particolarmente pulito:
+This review strongly reinforces a principle that had already emerged, but is implemented here in a particularly clean way:
 
 ```text
 deterministic scan / resolver / validator
@@ -2489,11 +2493,11 @@ deterministic scan / resolver / validator
 → review only if disputed
 ```
 
-Il punto più trasferibile per LEGEND è:
+The most transferable point for LEGEND is:
 
-> **non usare un Scientist per risolvere ciò che il software può risolvere prima; usa l'agente sul residuo semanticamente ambiguo.**
+> **do not use a Scientist to solve what software can solve first; use the agent on the semantically ambiguous residue.**
 
-Esempi:
+Examples:
 
 - sample structure;
 - ontology exact match;
@@ -2505,13 +2509,13 @@ Esempi:
 - watchdog;
 - retry/resume.
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ### B. Per-item explicit state
 
-Gemma mantiene uno stato esplicito per ogni unità di lavoro (`GseState`).
+Gemma keeps an explicit state for every unit of work (`GseState`).
 
-Per LEGEND, il corrispettivo naturale è:
+For LEGEND, the natural counterpart is:
 
 ```text
 PaperTaskState
@@ -2520,26 +2524,26 @@ EvidenceTaskState
 ReviewTaskState
 ```
 
-Questo è utile per parallelismo, resume, drop-out degli item completati, failure isolation, selective reprocessing e incremental update.
+This is useful for parallelism, resume, drop-out of completed items, failure isolation, selective reprocessing and incremental update.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ### C. Cross-item batching
 
-Gemma dimostra che si può ottenere throughput elevato senza creare necessariamente N Scientist permanenti:
+Gemma demonstrates that high throughput can be obtained without necessarily creating N permanent Scientists:
 
 ```text
 many independent work items
 → one batched model request
 ```
 
-Per LEGEND questo suggerisce di distinguere `SCIENTIST IDENTITY` da `MODEL EXECUTION BATCHING`.
+For LEGEND this suggests distinguishing `SCIENTIST IDENTITY` from `MODEL EXECUTION BATCHING`.
 
-**Stato:** EMERGING / BENCHMARK.
+**State:** EMERGING / BENCHMARK.
 
 ### D. Converged-item dropout
 
-Gemma smette di spendere risorse sugli item settled/converged.
+Gemma stops spending resources on settled/converged items.
 
 ```text
 OPEN
@@ -2547,15 +2551,15 @@ OPEN
 → removed from later expensive rounds
 ```
 
-Per LEGEND, claims non controverse, paper validati, evidence packet stabili e ontology mappings certi non dovrebbero continuare a ricevere review aggiuntiva.
+For LEGEND, uncontroversial claims, validated papers, stable evidence packets and certain ontology mappings should not keep receiving additional review.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ### E. Bounded specialist fan-out
 
-Quando la specializzazione ha confini semantici chiari, può essere un modulo bounded e non una gerarchia ricorsiva.
+When the specialisation has clear semantic boundaries, it can be a bounded module and not a recursive hierarchy.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ### F. Challenger → Responder → Arbiter
 
@@ -2568,13 +2572,13 @@ candidate
 → arbiter only if disagreement remains
 ```
 
-Interessante perché il costo cresce solo con l'incertezza. Da benchmarkare contro un semplice fresh hostile reviewer.
+Interesting because the cost grows only with uncertainty. To be benchmarked against a simple fresh hostile reviewer.
 
-**Stato:** EMERGING / BENCHMARK.
+**State:** EMERGING / BENCHMARK.
 
 ### G. Strong model only on disagreement
 
-Gemma usa escalation selettiva:
+Gemma uses selective escalation:
 
 ```text
 LOW-UNCERTAINTY
@@ -2584,26 +2588,26 @@ HIGH-UNCERTAINTY
 → stronger model / independent review
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ### H. Gold-blind comparison
 
-La clean-slate comparison proposal riduce anchoring e contamination.
+The clean-slate comparison proposal reduces anchoring and contamination.
 
-Possibili usi LEGEND:
+Possible LEGEND uses:
 
 - critical paper double read;
 - major mechanism synthesis;
 - blind benchmark;
 - reviewer calibration.
 
-**Stato:** EMERGING / BENCHMARK.
+**State:** EMERGING / BENCHMARK.
 
-### I. Source accounting come stato esplicito
+### I. Source accounting as explicit state
 
-Gemma conserva `paper_is_fulltext` e `paper_status.jsonl`.
+Gemma keeps `paper_is_fulltext` and `paper_status.jsonl`.
 
-Per LEGEND il requisito deve essere più forte:
+For LEGEND the requirement must be stronger:
 
 ```text
 expected
@@ -2616,41 +2620,41 @@ supplements
 failures
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
-### J. Human full-text fill come HUMAN_REQUIRED esplicito
+### J. Human full-text fill as explicit HUMAN_REQUIRED
 
-Il pattern `--pause-for-papers` è particolarmente utile:
+The `--pause-for-papers` pattern is particularly useful:
 
 > **missing inaccessible source = explicit HUMAN_REQUIRED retrieval boundary, not silent degradation.**
 
-**Stato:** ADOPT CANDIDATE.
+**State:** ADOPT CANDIDATE.
 
-### K. Selective section retrieval è task-dependent
+### K. Selective section retrieval is task-dependent
 
-Gemma privilegia Methods/Materials/Results per il proprio task.
+Gemma favours Methods/Materials/Results for its own task.
 
-Per LEGEND non va copiato come regola universale: il deep mechanistic reader deve mantenere accesso al paper completo.
+For LEGEND it must not be copied as a universal rule: the deep mechanistic reader must keep access to the complete paper.
 
 > **section filtering is a capability, not a universal Reader rule.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ### L. Supplement token hygiene
 
-Gli allegati vanno inventariati tutti, ma prose, numeric tables, images e raw datasets possono richiedere pipeline diverse.
+The attachments must all be inventoried, but prose, numeric tables, images and raw datasets may require different pipelines.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ### M. Exact evidence schema
 
-`FindingEvidence` rafforza la convergenza verso evidence object strutturati con quote, source, location, context, URL e highlight spans.
+`FindingEvidence` reinforces the convergence towards structured evidence objects with quote, source, location, context, URL and highlight spans.
 
 > **exact evidence should be a structured object, not a citation string.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
-### N. Ontology resolver chain con escalation
+### N. Ontology resolver chain with escalation
 
 Pattern:
 
@@ -2660,7 +2664,7 @@ exact deterministic match
 → agentic fallback only if needed
 ```
 
-**Stato:** ADOPT CANDIDATE.
+**State:** ADOPT CANDIDATE.
 
 ### O. Central common validation chain for all emitters
 
@@ -2671,42 +2675,42 @@ many emitters
 → one invariant layer
 ```
 
-Evita bypass e regole divergenti tra Scientist e skill.
+It avoids bypasses and diverging rules between Scientist and skill.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### P. Content-idempotent writes
 
-Fingerprint/content identity evitano duplicati logici su retry.
+Fingerprint/content identity avoid logical duplicates on retry.
 
-Applicabile a evidence packets, claims e review records.
+Applicable to evidence packets, claims and review records.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
-### Q. Watchdog liveness come software
+### Q. Watchdog liveness as software
 
 > **worker liveness must be runtime software.**
 
-**Stato:** STRONGER / REJECT agent role.
+**State:** STRONGER / REJECT agent role.
 
 ### R. Resume fail-closed
 
-Gemma mostra anche un anti-pattern: stato malformed che può essere trattato permissivamente.
+Gemma also shows an anti-pattern: malformed state that can be treated permissively.
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 CORRUPT_STATE
 → explicit block/recovery
 ```
 
-mai silent fresh/drop.
+never silent fresh/drop.
 
-**Stato:** REJECT pattern / new guarantee.
+**State:** REJECT pattern / new guarantee.
 
-### S. Extra review concentrata sull'incertezza
+### S. Extra review concentrated on uncertainty
 
-Possibile policy:
+Possible policy:
 
 ```text
 high confidence + deterministic validation
@@ -2719,31 +2723,31 @@ still unresolved
 → arbiter / human
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
-## 32.2 Cosa Gemma indebolisce o mantiene non dimostrato
+## 32.2 What Gemma weakens or leaves undemonstrated
 
-### General Scientist Pool non è dimostrato dalla repo
+### General Scientist Pool is not demonstrated by the repo
 
-Gemma ottiene throughput con stage concurrency, batch API e specialist modules. Il pool generalista resta utile per LEGEND, ma non è l'unica tecnica di scaling.
+Gemma obtains throughput with stage concurrency, batch API and specialist modules. The generalist pool remains useful for LEGEND, but it is not the only scaling technique.
 
-**Stato:** UNRESOLVED implementation choice.
+**State:** UNRESOLVED implementation choice.
 
-### Multi-agent debate universale è indebolito
+### Universal multi-agent debate is weakened
 
-Il debate sembra utile soprattutto sul residuo contestato.
+Debate seems useful above all on the contested residue.
 
-**Stato:** WEAKER universal debate.
+**State:** WEAKER universal debate.
 
-### Selective Methods/Results reading non è una best practice generale
+### Selective Methods/Results reading is not a general best practice
 
-**Stato:** REJECT as universal Reader policy.
+**State:** REJECT as universal Reader policy.
 
-### Fail-soft corruption handling non è accettabile per canonical science
+### Fail-soft corruption handling is not acceptable for canonical science
 
-**Stato:** REJECT.
+**State:** REJECT.
 
-# 33. Aggiornamento del disegno incrementale dopo quattro review
+# 33. Update of the incremental design after four reviews
 
 ```text
 SCIENTIFIC TASK POOL
@@ -2787,7 +2791,7 @@ UNCERTAINTY ROUTER
         arbiter / human only if unresolved
 ```
 
-# 34. Review architecture — aggiornamento dopo Gemma
+# 34. Review architecture — update after Gemma
 
 ```text
 Stage 0 — deterministic validation
@@ -2800,7 +2804,7 @@ Stage 5 — arbiter / human only if still unresolved
 
 > **Review depth should scale with uncertainty and consequence, not be fixed for every scientific object.**
 
-# 35. Context/token architecture — aggiornamento dopo Gemma
+# 35. Context/token architecture — update after Gemma
 
 ```text
 GLOBAL STATE
@@ -2819,7 +2823,7 @@ ARBITER
 → only disputed packet
 ```
 
-Aggiunte:
+Additions:
 
 - batch equivalent calls;
 - drop settled items;
@@ -2827,13 +2831,13 @@ Aggiunte:
 - supplement size gating;
 - no whole-corpus context.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
-# 36. Failure semantics — aggiornamento dopo Gemma
+# 36. Failure semantics — update after Gemma
 
-Silent degradation può essere tollerata solo per metadata opzionali non load-bearing.
+Silent degradation can be tolerated only for optional, non-load-bearing metadata.
 
-Deve essere vietata per:
+It must be forbidden for:
 
 - source missing;
 - evidence missing;
@@ -2841,7 +2845,7 @@ Deve essere vietata per:
 - claim dropped;
 - unparsed critical paper.
 
-Failure states espliciti:
+Explicit failure states:
 
 ```text
 FAILED_RETRIEVAL
@@ -2852,9 +2856,9 @@ REVIEW_UNRESOLVED
 HUMAN_REQUIRED
 ```
 
-# 37. Cumulative pattern ledger — aggiornamento dopo Gemma
+# 37. Cumulative pattern ledger — update after Gemma
 
-| Pattern | Robin | AutoScientists | DisMech | Gemma | Stato cumulativo |
+| Pattern | Robin | AutoScientists | DisMech | Gemma | Cumulative state |
 |---|---|---|---|---|---|
 | Multiple equivalent Scientists | partial | strong | equivalent curators | not native | **STRONGER but not sole scaling pattern** |
 | Elastic ScientistPool(N) | absent | fixed | bounded | absent | **UNRESOLVED / favored for large corpus** |
@@ -2904,15 +2908,15 @@ vs
 batched equivalent task calls
 ```
 
-su deep-reading quality, context isolation, latency e costo.
+on deep-reading quality, context isolation, latency and cost.
 
 ## UNRESOLVED — Challenger/responder/arbiter vs simple hostile reviewer
 
-Confrontare qualità, token cost, anchoring e false-positive review rate.
+Compare quality, token cost, anchoring and false-positive review rate.
 
 ## UNRESOLVED — Uncertainty routing
 
-Definire regole misurabili per:
+Define measurable rules for:
 
 ```text
 SETTLED
@@ -2923,7 +2927,7 @@ NEEDS_REVIEW
 
 ## UNRESOLVED — Selective section retrieval vs full deep read
 
-Da testare con ablation sul workload LEGEND.
+To be tested with ablation on the LEGEND workload.
 
 # 39. Current top Scientist takeaways after four Tier-1 reviews
 
@@ -2956,32 +2960,32 @@ Da testare con ablation sul workload LEGEND.
 
 # 40. Review 05 — CORAL
 
-Repository analizzata: `Human-Agent-Society/CORAL`
+Analysed repository: `Human-Agent-Society/CORAL`
 
-## 40.1 Nuovi spunti utili per gli Scientist LEGEND
+## 40.1 New useful ideas for the LEGEND Scientists
 
-### A. Fungible General Scientist Pool + specializzazione temporanea
+### A. Fungible General Scientist Pool + temporary specialisation
 
-CORAL rafforza molto il pattern:
+CORAL strongly reinforces the pattern:
 
-> **worker equivalenti per throughput + specializzazione temporanea quando serve.**
+> **equivalent workers for throughput + temporary specialisation when needed.**
 
-La configurazione consente:
+The configuration allows:
 
 ```text
 agents.count = N
 ```
 
-oppure assignments eterogenei con model/runtime/role diversi.
+or heterogeneous assignments with different model/runtime/role.
 
-Il punto utile per LEGEND è:
+The useful point for LEGEND is:
 
 ```text
 GENERAL SCIENTIST POOL
 N fungible workers
 ```
 
-con specializzazioni espresse come:
+with specialisations expressed as:
 
 - role;
 - posture;
@@ -2989,22 +2993,22 @@ con specializzazioni espresse come:
 - ephemeral subagent;
 - tool/capability.
 
-Non come identità permanenti.
+Not as permanent identities.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### B. Lane ≠ posture
 
-CORAL distingue:
+CORAL distinguishes:
 
-- **lane** = su quale problema/tecnica si lavora;
-- **posture** = che tipo di contributo si sta producendo.
+- **lane** = which problem/technique one is working on;
+- **posture** = what kind of contribution one is producing.
 
-Questa distinzione è utile per LEGEND perché evita di trasformare ogni funzione temporanea in un ruolo permanente.
+This distinction is useful for LEGEND because it avoids turning every temporary function into a permanent role.
 
-Esempio:
+Example:
 
 ```text
 Scientist instance
@@ -3012,7 +3016,7 @@ lane = WWOX mitochondrial mechanism
 posture = Researcher
 ```
 
-poi:
+then:
 
 ```text
 same Scientist contract
@@ -3020,15 +3024,15 @@ lane = same mechanism
 posture = Reviewer
 ```
 
-o un'altra istanza fresca.
+or another fresh instance.
 
-**Stato:** EMERGING / ADOPT CANDIDATE.
+**State:** EMERGING / ADOPT CANDIDATE.
 
 ---
 
-### C. Deep Researcher come ephemeral specialist
+### C. Deep Researcher as ephemeral specialist
 
-CORAL implementa un `deep-researcher` specializzato che può essere invocato quando emerge un knowledge gap.
+CORAL implements a specialised `deep-researcher` that can be invoked when a knowledge gap emerges.
 
 Pattern:
 
@@ -3041,21 +3045,21 @@ parent Scientist
 → reintegration
 ```
 
-Per LEGEND questo rafforza il design:
+For LEGEND this reinforces the design:
 
-> specialisti di ricerca possono essere **modalità effimere**, non attori permanenti.
+> research specialists can be **ephemeral modes**, not permanent actors.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### D. Librarian: separare housekeeping da semantic curation
+### D. Librarian: separate housekeeping from semantic curation
 
-CORAL introduce anche un `librarian`.
+CORAL also introduces a `librarian`.
 
-La lezione utile non è “creare un Librarian agent permanente”.
+The useful lesson is not “create a permanent Librarian agent”.
 
-È:
+It is:
 
 - indexing;
 - dedup candidates;
@@ -3065,20 +3069,20 @@ La lezione utile non è “creare un Librarian agent permanente”.
 
 → software.
 
-Solo:
+Only:
 
 - ambiguous semantic merge;
 - conflicting scientific note interpretation;
 
 → curator/Scientist.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### E. Immutable raw-source persistence
 
-Uno dei pattern più forti di CORAL:
+One of CORAL's strongest patterns:
 
 ```text
 source
@@ -3087,9 +3091,9 @@ source
 → review
 ```
 
-Il raw source non dovrebbe essere perso o sovrascritto dalla sintesi.
+The raw source should not be lost or overwritten by the synthesis.
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 RAW SOURCE
@@ -3098,15 +3102,15 @@ RAW SOURCE
 ≠ SYNTHESIS
 ```
 
-e tutti i livelli load-bearing devono essere recuperabili.
+and all load-bearing levels must be recoverable.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
-### F. Grounding checker deterministico
+### F. Deterministic grounding checker
 
-CORAL aggiunge `check_grounding.py` per controlli come:
+CORAL adds `check_grounding.py` for checks such as:
 
 - orphan findings;
 - broken source links;
@@ -3114,24 +3118,24 @@ CORAL aggiunge `check_grounding.py` per controlli come:
 - missing raw-source metadata;
 - high-confidence note without review.
 
-Questo rafforza:
+This reinforces:
 
 > **grounding structure should be linted deterministically.**
 
-Il Reviewer non deve controllare:
+The Reviewer must not check:
 
-- link esistente;
-- raw source presente;
-- metadata obbligatori;
-- review artifact presente.
+- existing link;
+- raw source present;
+- mandatory metadata;
+- review artifact present.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### G. Independent per-claim grounding review
 
-Il Synthesis Reviewer verifica ogni substantive claim contro i raw sources e assegna:
+The Synthesis Reviewer verifies every substantive claim against the raw sources and assigns:
 
 ```text
 grounded
@@ -3141,9 +3145,9 @@ contradicted
 unverifiable
 ```
 
-Questo è molto interessante per LEGEND perché aggiunge una review più granulare del semplice “report approvato”.
+This is very interesting for LEGEND because it adds a review more granular than a simple “report approved”.
 
-Possibile mapping:
+Possible mapping:
 
 ```text
 CLAIM
@@ -3151,39 +3155,39 @@ CLAIM
 → SUPPORT STATUS
 ```
 
-con quote di supporto.
+with supporting quotes.
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ---
 
 ### H. High-confidence claim should require review artifact
 
-CORAL introduce una regola particolarmente interessante:
+CORAL introduces a particularly interesting rule:
 
-> un output ad alta confidenza dovrebbe avere evidence/review separata.
+> a high-confidence output should have separate evidence/review.
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 confidence = HIGH
 ```
 
-potrebbe richiedere:
+could require:
 
 ```text
 review_status = VERIFIED
 ```
 
-oppure un diverso evidence threshold.
+or a different evidence threshold.
 
-**Stato:** EMERGING / BENCHMARK.
+**State:** EMERGING / BENCHMARK.
 
 ---
 
 ### I. Structured note graph
 
-CORAL conserva frontmatter strutturato con elementi come:
+CORAL keeps structured frontmatter with elements such as:
 
 - claim;
 - status;
@@ -3194,11 +3198,11 @@ CORAL conserva frontmatter strutturato con elementi come:
 - refutes;
 - next.
 
-Questo rafforza molto la direzione già emersa con DisMech:
+This strongly reinforces the direction that already emerged with DisMech:
 
 > **scientific memory should be graph-like and lineage-aware.**
 
-Particolarmente utili:
+Particularly useful:
 
 ```text
 supersedes
@@ -3206,15 +3210,15 @@ refutes
 based_on
 ```
 
-per non perdere evoluzione e contraddizioni.
+so as not to lose evolution and contradictions.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### J. Supersede / refute invece di overwrite
+### J. Supersede / refute instead of overwrite
 
-CORAL evita che una nuova sintesi cancelli il passato.
+CORAL prevents a new synthesis from erasing the past.
 
 Pattern:
 
@@ -3223,7 +3227,7 @@ old claim
 → superseded_by new claim
 ```
 
-oppure:
+or:
 
 ```text
 claim A
@@ -3231,19 +3235,19 @@ claim A
 claim B
 ```
 
-Questo è molto importante per LEGEND:
+This is very important for LEGEND:
 
 > **scientific state should evolve non-destructively.**
 
-**Stato:** ADOPT CANDIDATE.
+**State:** ADOPT CANDIDATE.
 
 ---
 
 ### K. Consolidation heartbeat
 
-CORAL usa un heartbeat di knowledge consolidation.
+CORAL uses a knowledge-consolidation heartbeat.
 
-Quando esistono diverse note correlate:
+When several related notes exist:
 
 ```text
 3+ related notes
@@ -3252,28 +3256,28 @@ Quando esistono diverse note correlate:
 → open questions
 ```
 
-Per LEGEND questo suggerisce una possibile **synthesis trigger policy**:
+For LEGEND this suggests a possible **synthesis trigger policy**:
 
-- non sintetizzare dopo ogni singolo paper;
-- sintetizzare quando:
+- do not synthesise after every single paper;
+- synthesise when:
   - cluster reaches threshold;
   - contradictions appear;
   - new high-impact evidence arrives;
   - mechanism neighborhood changes materially.
 
-**Stato:** EMERGING / BENCHMARK.
+**State:** EMERGING / BENCHMARK.
 
 ---
 
 ### L. Persistent open questions
 
-CORAL mantiene `_open-questions.md`.
+CORAL maintains `_open-questions.md`.
 
-Questo è un pattern molto forte:
+This is a very strong pattern:
 
-> **incertezza scientifica deve essere un artefatto persistente, non solo testo dentro una conclusion.**
+> **scientific uncertainty must be a persistent artifact, not only text inside a conclusion.**
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 OPEN_QUESTION
@@ -3283,30 +3287,30 @@ blocking uncertainty
 next evidence needed
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### M. Contradiction preservation
 
-CORAL rafforza la convergenza già vista in DisMech:
+CORAL reinforces the convergence already seen in DisMech:
 
 - `refutes`;
 - contradicted;
 - open questions;
 - do-not-merge contradictions.
 
-Quindi:
+Therefore:
 
 > **contradictions should remain first-class unresolved scientific state.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### N. Exact-commit grader separation
 
-CORAL ha un pattern molto forte per computational science:
+CORAL has a very strong pattern for computational science:
 
 ```text
 candidate
@@ -3315,9 +3319,9 @@ candidate
 → score/feedback
 ```
 
-Il producer non può modificare retroattivamente ciò che viene valutato.
+The producer cannot retroactively modify what is being evaluated.
 
-Per LEGEND questo è molto utile quando lo Scientist produce:
+For LEGEND this is very useful when the Scientist produces:
 
 - code;
 - analysis;
@@ -3325,37 +3329,37 @@ Per LEGEND questo è molto utile quando lo Scientist produce:
 - statistical output;
 - model.
 
-**Stato:** STRONGER / ADOPT CANDIDATE for computational work.
+**State:** STRONGER / ADOPT CANDIDATE for computational work.
 
 ---
 
 ### O. Grader error ≠ candidate failure
 
-CORAL separa:
+CORAL separates:
 
 ```text
 EVALUATOR FAILURE
 ```
 
-da:
+from:
 
 ```text
 SCIENTIFIC CANDIDATE FAILURE
 ```
 
-Questa distinzione è essenziale.
+This distinction is essential.
 
-Un errore del reviewer/tool/runtime non deve diventare automaticamente:
+An error of the reviewer/tool/runtime must not automatically become:
 
 > “hypothesis false”.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### P. Computational hypothesis loop
 
-CORAL offre un loop molto forte:
+CORAL offers a very strong loop:
 
 ```text
 hypothesis
@@ -3367,25 +3371,25 @@ hypothesis
 → next hypothesis
 ```
 
-Questo rafforza Robin e AutoScientists sul punto:
+This reinforces Robin and AutoScientists on the point:
 
 > Scientist should be able to progress from literature inference to executable computational falsification.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### Q. Reflect / consolidate / pivot triggers
 
-CORAL usa trigger espliciti per:
+CORAL uses explicit triggers for:
 
 - reflect;
 - consolidate;
 - pivot on plateau.
 
-Per LEGEND questo suggerisce che non tutte le iterazioni devono essere libere.
+For LEGEND this suggests that not all iterations must be free.
 
-Il runtime può attivare un scientific prompt specifico quando:
+The runtime can activate a specific scientific prompt when:
 
 ```text
 plateau detected
@@ -3394,17 +3398,17 @@ queue stalls
 enough evidence accumulated
 ```
 
-**Stato:** EMERGING / BENCHMARK.
+**State:** EMERGING / BENCHMARK.
 
 ---
 
 ### R. Raw sources + notes reduce conversational memory dependence
 
-CORAL dimostra bene:
+CORAL demonstrates well:
 
 > **knowledge should live outside the model context.**
 
-Gli agenti possono restart/resume e recuperare:
+Agents can restart/resume and recover:
 
 - raw sources;
 - research notes;
@@ -3412,26 +3416,26 @@ Gli agenti possono restart/resume e recuperare:
 - experiments;
 - attempts.
 
-Questo rafforza:
+This reinforces:
 
 ```text
 worker ephemeral
 scientific memory durable
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### S. Equivalent worker count is deployment policy
 
-CORAL supporta realmente `count=N`.
+CORAL really supports `count=N`.
 
-Questa è una delle conferme più chiare del nostro design:
+This is one of the clearest confirmations of our design:
 
-> **N non deve essere una proprietà semantica del ruolo Scientist.**
+> **N must not be a semantic property of the Scientist role.**
 
-Può essere:
+It can be:
 
 ```text
 N=3
@@ -3439,7 +3443,7 @@ N=10
 N=50
 ```
 
-in funzione di:
+as a function of:
 
 - workload;
 - provider capacity;
@@ -3447,19 +3451,19 @@ in funzione di:
 - review capacity;
 - budget.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### T. Mixed model/runtime pool
 
-CORAL permette worker eterogenei:
+CORAL allows heterogeneous workers:
 
 - stronger model for research/synthesis;
 - cheaper model for implementation/execution;
 - runtime diversification.
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 ROLE
@@ -3467,15 +3471,15 @@ ROLE
 ≠ RUNTIME
 ```
 
-e la selezione può essere task-dependent.
+and the selection can be task-dependent.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### U. Process runtime stronger than scientific task allocation
 
-CORAL dimostra un punto importante:
+CORAL demonstrates an important point:
 
 - process spawning;
 - worktrees;
@@ -3483,25 +3487,25 @@ CORAL dimostra un punto importante:
 - heartbeat;
 - grader;
 
-sono maturi.
+are mature.
 
-Ma la paper allocation resta soft/advisory.
+But paper allocation remains soft/advisory.
 
-Questo rafforza:
+This reinforces:
 
 > **runtime scalability and scientific workload scalability are separate problems.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### V. Advisory claims are insufficient at corpus scale
 
-CORAL usa soft/advisory claims.
+CORAL uses soft/advisory claims.
 
-Per 50 o 5,000 paper non basta.
+For 50 or 5,000 papers this is not enough.
 
-Serve:
+What is needed:
 
 ```text
 READY
@@ -3510,19 +3514,19 @@ READY
 → DONE / FAILED / STALE
 ```
 
-**Stato:** STRONGER BUILD requirement.
+**State:** STRONGER BUILD requirement.
 
 ---
 
 ### W. Figure-loss visibility is useful even before figure understanding exists
 
-CORAL esplicita che figure/equations can be lost and usa placeholder.
+CORAL states explicitly that figures/equations can be lost and uses placeholders.
 
-Questo è un pattern importante:
+This is an important pattern:
 
 > **known missing surface must remain visible.**
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 FIGURE_PRESENT
@@ -3530,77 +3534,77 @@ FIGURE_NOT_PARSED
 FIGURE_NOT_INSPECTED
 ```
 
-è meglio di fingere che il paper sia stato letto interamente.
+is better than pretending the paper has been read in full.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-## 40.2 Cosa CORAL indebolisce o mantiene non dimostrato
+## 40.2 What CORAL weakens or leaves undemonstrated
 
 ### Search-driven coverage ≠ corpus completeness
 
-CORAL `_coverage.md` misura research dimensions, non papers.
+CORAL `_coverage.md` measures research dimensions, not papers.
 
-Questo rafforza ulteriormente:
+This further reinforces:
 
 > **conceptual coverage ≠ document coverage.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
-### Warm-start all-agent research può duplicare token
+### Warm-start all-agent research can duplicate tokens
 
-Molti agenti che fanno research warm start possono cercare le stesse fonti.
+Many agents doing a research warm start can search the same sources.
 
-Quindi il parallelismo iniziale deve essere benchmarkato rispetto a:
+So the initial parallelism must be benchmarked against:
 
 - overlap;
 - duplicate retrieval;
 - marginal coverage.
 
-**Stato:** BENCHMARK.
+**State:** BENCHMARK.
 
 ---
 
-### Synthesis Reviewer non è ancora universal hostile review
+### Synthesis Reviewer is not yet a universal hostile review
 
-È forte per grounding, ma non equivale a:
+It is strong for grounding, but is not equivalent to:
 
 - alternative mechanism attack;
 - causal falsification;
 - missing biology search.
 
-Quindi le tre review functions restano distinte.
+So the three review functions remain distinct.
 
-**Stato:** STRONGER distinction.
-
----
-
-### Soft claim coordination non scala
-
-Per piccolo team può funzionare.
-
-Per 50/500/5000 paper no.
-
-**Stato:** REJECT at scale.
+**State:** STRONGER distinction.
 
 ---
 
-### Generic web search non sostituisce biomedical retrieval substrate
+### Soft claim coordination does not scale
 
-CORAL ha WebSearch/WebFetch ma non integra nativamente PubMed/PMC/HPO/Monarch ecc.
+For a small team it can work.
 
-Questo rafforza:
+For 50/500/5000 papers, no.
+
+**State:** REJECT at scale.
+
+---
+
+### Generic web search does not replace a biomedical retrieval substrate
+
+CORAL has WebSearch/WebFetch but does not natively integrate PubMed/PMC/HPO/Monarch etc.
+
+This reinforces:
 
 > **runtime tool flexibility ≠ scientific substrate quality.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
-# 41. Aggiornamento del disegno incrementale dopo cinque review
+# 41. Update of the incremental design after five reviews
 
 ```text
                          ORCHESTRATOR
@@ -3675,9 +3679,9 @@ Questo rafforza:
 
 ---
 
-# 42. Review architecture — aggiornamento dopo CORAL
+# 42. Review architecture — update after CORAL
 
-Ora abbiamo quattro review semantics distinte:
+We now have four distinct review semantics:
 
 ## 42.1 Grounding verification
 
@@ -3685,7 +3689,7 @@ Ora abbiamo quattro review semantics distinte:
 Does the source support the claim?
 ```
 
-CORAL Synthesis Reviewer rafforza questa funzione.
+The CORAL Synthesis Reviewer reinforces this function.
 
 ## 42.2 Hostile scientific review
 
@@ -3693,7 +3697,7 @@ CORAL Synthesis Reviewer rafforza questa funzione.
 Is the interpretation scientifically defensible?
 ```
 
-DisMech resta il riferimento più forte.
+DisMech remains the strongest reference.
 
 ## 42.3 Ranking / evaluator
 
@@ -3701,7 +3705,7 @@ DisMech resta il riferimento più forte.
 Which candidate performs better?
 ```
 
-Robin/CORAL supportano bene questa funzione.
+Robin/CORAL support this function well.
 
 ## 42.4 Computational falsification
 
@@ -3709,15 +3713,15 @@ Robin/CORAL supportano bene questa funzione.
 Does the hypothesis survive an executable test?
 ```
 
-CORAL/AutoScientists/Robin rafforzano questa funzione.
+CORAL/AutoScientists/Robin reinforce this function.
 
-Queste quattro funzioni non vanno fuse in un singolo “Reviewer”.
+These four functions must not be merged into a single “Reviewer”.
 
 ---
 
-# 43. Knowledge architecture — aggiornamento dopo CORAL
+# 43. Knowledge architecture — update after CORAL
 
-Nuovo design cumulativo:
+New cumulative design:
 
 ```text
 RAW SOURCE
@@ -3735,13 +3739,13 @@ RAW SOURCE
 → REVIEW
 ```
 
-Open questions e contradictions restano first-class.
+Open questions and contradictions remain first-class.
 
 ---
 
-# 44. Scaling architecture — aggiornamento dopo CORAL
+# 44. Scaling architecture — update after CORAL
 
-Convergenza:
+Convergence:
 
 ## 50 papers
 
@@ -3767,15 +3771,15 @@ Convergenza:
 - structured memory;
 - incremental delta engine.
 
-### Nuovo principio
+### New principle
 
 > **process parallelism is easy; scientific state fan-in is the real scaling problem.**
 
 ---
 
-# 45. Cumulative pattern ledger — aggiornamento dopo CORAL
+# 45. Cumulative pattern ledger — update after CORAL
 
-| Pattern | Robin | AutoScientists | DisMech | Gemma | CORAL | Stato cumulativo |
+| Pattern | Robin | AutoScientists | DisMech | Gemma | CORAL | Cumulative state |
 |---|---|---|---|---|---|---|
 | Multiple equivalent Scientists | partial | strong | equivalent curators | not native | **strong configurable pool** | **STRONGER** |
 | Elastic ScientistPool(N) | absent | fixed | bounded | absent | **configurable count** | **STRONGER but scientific queue still missing** |
@@ -3870,7 +3874,7 @@ Potentially useful for:
 
 But likely too complex for default LEGEND Reader.
 
-**Stato:** WATCH only.
+**State:** WATCH only.
 
 ---
 
@@ -3905,13 +3909,13 @@ But likely too complex for default LEGEND Reader.
 
 # 48. Review 06 — Paperclip
 
-Repository analizzata: `paperclipai/paperclip`
+Analysed repository: `paperclipai/paperclip`
 
-## 48.1 Nuovi spunti utili per gli Scientist LEGEND
+## 48.1 New useful ideas for the LEGEND Scientists
 
-### A. Durable task ownership deve restare fuori dal Scientist
+### A. Durable task ownership must stay outside the Scientist
 
-Paperclip rafforza in modo molto forte:
+Paperclip very strongly reinforces:
 
 ```text
 task identity
@@ -3923,23 +3927,23 @@ blockers
 idempotency
 ```
 
-come responsabilità del control plane, non del reasoning agent.
+as a responsibility of the control plane, not of the reasoning agent.
 
-Per LEGEND questo significa che il Scientist dovrebbe ricevere un task già definito e posseduto deterministicamente, senza dover ragionare su:
+For LEGEND this means that the Scientist should receive a task already defined and deterministically owned, without having to reason about:
 
-- chi lo possiede;
-- se è duplicato;
-- se può essere ritentato;
-- se il worker precedente è morto;
-- quale run è authoritative.
+- who owns it;
+- whether it is a duplicate;
+- whether it can be retried;
+- whether the previous worker is dead;
+- which run is authoritative.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### B. Immutable/hash-backed raw source
 
-Il pattern LLM Wiki:
+The LLM Wiki pattern:
 
 ```text
 captured source
@@ -3948,9 +3952,9 @@ captured source
 → source metadata
 ```
 
-rafforza ulteriormente CORAL e DisMech.
+further reinforces CORAL and DisMech.
 
-Per LEGEND ogni fonte dovrebbe avere:
+For LEGEND every source should have:
 
 ```text
 SOURCE_ID
@@ -3959,32 +3963,32 @@ RAW_ARTIFACT
 SOURCE_METADATA
 ```
 
-indipendentemente dal modello che la leggerà.
+independently of the model that will read it.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
-### C. Source identity deve essere indipendente dal Scientist
+### C. Source identity must be independent of the Scientist
 
-Paperclip mostra bene che:
+Paperclip shows well that:
 
-> il worker può cambiare, ma la source identity non cambia.
+> the worker can change, but the source identity does not change.
 
-Questo è un principio molto utile:
+This is a very useful principle:
 
 ```text
 Scientist instance is replaceable
 Source identity is durable
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### D. Incremental source-driven knowledge maintenance
 
-Il Wiki segue:
+The Wiki follows:
 
 ```text
 new source
@@ -3994,44 +3998,44 @@ new source
 → revision metadata
 ```
 
-Questo è utile per LEGEND perché conferma che la memoria scientifica deve poter essere aggiornata incrementalmente, non ricostruita da zero.
+This is useful for LEGEND because it confirms that scientific memory must be updatable incrementally, not rebuilt from scratch.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### E. Revisioned scientific state
 
-Paperclip mantiene revision metadata e atomic page writes.
+Paperclip maintains revision metadata and atomic page writes.
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 CLAIM / SYNTHESIS
 → revision history
 ```
 
-deve essere preferibile a overwrite distruttivo.
+must be preferable to destructive overwrite.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### F. Contradiction-preserving updates
 
-Paperclip esplicitamente evita silent overwrite delle contraddizioni.
+Paperclip explicitly avoids silent overwrite of contradictions.
 
-Questo rafforza il pattern già forte da DisMech/CORAL:
+This reinforces the already strong pattern from DisMech/CORAL:
 
 > **new evidence may refute or complicate old knowledge without deleting it.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### G. Source→entity→concept→synthesis hierarchy
 
-La topologia Wiki:
+The Wiki topology:
 
 ```text
 raw source
@@ -4040,9 +4044,9 @@ raw source
 → synthesis
 ```
 
-rafforza il principio di hierarchical fan-in.
+reinforces the principle of hierarchical fan-in.
 
-Per LEGEND il corrispettivo scientifico potrebbe essere:
+For LEGEND the scientific counterpart could be:
 
 ```text
 source
@@ -4052,107 +4056,107 @@ source
 → synthesis
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### H. Single knowledge-maintainer is an anti-pattern at scale
 
-Paperclip ha un solo Wiki Maintainer che:
+Paperclip has a single Wiki Maintainer that:
 
 - reads;
 - integrates;
 - synthesizes;
 - lints.
 
-Per high-rigor science questo crea:
+For high-rigor science this creates:
 
 - correlated error;
 - throughput bottleneck;
 - producer=validator;
 - synthesis bottleneck.
 
-Quindi:
+Therefore:
 
 > **single long-lived producer+integrator+linter should not be copied.**
 
-**Stato:** REJECT.
+**State:** REJECT.
 
 ---
 
 ### I. Scientific independence is weaker than operational independence
 
-Paperclip è fortissimo su:
+Paperclip is extremely strong on:
 
 ```text
 producer task
 ≠ control-plane validator
 ```
 
-ma debole su:
+but weak on:
 
 ```text
 producer scientific interpretation
 ≠ independent scientific validator
 ```
 
-Questo rafforza una distinzione già emersa:
+This reinforces a distinction that had already emerged:
 
 > **operational correctness ≠ scientific validity.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### J. Generic lint ≠ evidence verification ≠ hostile review
 
-`wiki-lint` controlla:
+`wiki-lint` checks:
 
 - contradictions;
 - provenance;
 - stale claims;
 - weak links.
 
-Ma non sostituisce:
+But it does not replace:
 
 - evidence verifier;
 - hostile scientific reviewer.
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### K. End-to-end read instruction is not proof of completeness
 
-Il Wiki skill dice “read end to end; do not skim”.
+The Wiki skill says “read end to end; do not skim”.
 
-Ma questo resta prompt-level.
+But this remains prompt-level.
 
-Per LEGEND:
+For LEGEND:
 
 > **declared deep-reading instruction ≠ deterministic reading receipt.**
 
-**Stato:** STRONGER requirement.
+**State:** STRONGER requirement.
 
 ---
 
 ### L. External preprocessing can dominate scientific quality
 
-Paperclip riceve `contents: string`.
+Paperclip receives `contents: string`.
 
-Quindi per PDFs:
+So for PDFs:
 
 ```text
 quality of parser / extraction
 ```
 
-può contare più del wrapper agentico.
+can matter more than the agentic wrapper.
 
-Questo rafforza:
+This reinforces:
 
 > **document substrate quality is a first-order scientific variable.**
 
-Per LEGEND vanno benchmarkati:
+For LEGEND the following must be benchmarked:
 
 - PDF parser;
 - JATS/XML;
@@ -4160,22 +4164,22 @@ Per LEGEND vanno benchmarkati:
 - tables;
 - supplements.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
-### M. Plugin/tool boundary è utile
+### M. Plugin/tool boundary is useful
 
-Paperclip ha un buon capability boundary.
+Paperclip has a good capability boundary.
 
-Questo rafforza il principio:
+This reinforces the principle:
 
 ```text
 Scientist role
 ≠ capability implementation
 ```
 
-Per LEGEND:
+For LEGEND:
 
 - PubMed;
 - PMC;
@@ -4185,138 +4189,138 @@ Per LEGEND:
 - figure parser;
 - bioinformatics;
 
-dovrebbero essere modular capabilities.
+should be modular capabilities.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### N. Generic task decomposition is reusable, scientific decomposition no
 
-Paperclip può creare child tasks, blockers e fan-in.
+Paperclip can create child tasks, blockers and fan-in.
 
-Questo è utile, ma non definisce:
+This is useful, but does not define:
 
 - scientific child types;
 - evidence semantics;
 - bounded research recursion.
 
-Quindi:
+Therefore:
 
 > **reuse decomposition mechanics, not generic task semantics as scientific protocol.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### O. Blockers separate from hierarchy
 
-Paperclip distingue child hierarchy e blockers.
+Paperclip distinguishes child hierarchy and blockers.
 
-Questo è utile per LEGEND:
+This is useful for LEGEND:
 
 ```text
 task A depends on B
 ```
 
-non deve implicare che B sia “subordinate Scientist”.
+must not imply that B is a “subordinate Scientist”.
 
-Scientific dependency e organizational hierarchy sono cose diverse.
+Scientific dependency and organisational hierarchy are different things.
 
-**Stato:** EMERGING / ADOPT CANDIDATE.
+**State:** EMERGING / ADOPT CANDIDATE.
 
 ---
 
 ### P. Compact heartbeat/context deltas
 
-Paperclip usa compact context/inbox-lite/cursor windows.
+Paperclip uses compact context/inbox-lite/cursor windows.
 
-Questo rafforza:
+This reinforces:
 
 > **worker should receive delta/context slice, not whole history.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### Q. Persistent application state ≠ portable scientific state
 
-Paperclip Wiki state vive in folder + DB.
+Paperclip Wiki state lives in folder + DB.
 
-Se si clona solo il repo, la knowledge state non segue automaticamente.
+If only the repo is cloned, the knowledge state does not follow automatically.
 
-Per LEGEND:
+For LEGEND:
 
 > **scientific state must be explicitly exportable/portable, not merely durable on one deployment.**
 
-**Stato:** STRONGER requirement.
+**State:** STRONGER requirement.
 
 ---
 
 ### R. Scientific omission can hide behind runtime success
 
-Paperclip conferma ancora:
+Paperclip confirms again:
 
 ```text
 run = success
 ```
 
-non significa:
+does not mean:
 
 ```text
 all scientific evidence = processed
 ```
 
-Il rischio dominante resta:
+The dominant risk remains:
 
 > **scientific omission without runtime failure.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### S. Dynamic pool needs shared compatible-task claim semantics
 
-Paperclip ha forte ownership, ma non un vero:
+Paperclip has strong ownership, but not a true:
 
 ```text
 READY_SCIENCE_TASKS
 → next compatible Scientist claims
 ```
 
-Quindi la nostra idea di pool continua a richiedere:
+So our idea of a pool still requires:
 
 - capability compatibility;
 - dynamic claiming;
 - explicit task state.
 
-**Stato:** STRONGER BUILD requirement.
+**State:** STRONGER BUILD requirement.
 
 ---
 
 ### T. Manual agent cloning ≠ elastic Scientist Pool
 
-Paperclip può duplicare agent config.
+Paperclip can duplicate agent config.
 
-Questo non equivale a:
+This is not equivalent to:
 
 ```text
 ScientistPool(size=N)
 ```
 
-con auto-scaling/load balancing.
+with auto-scaling/load balancing.
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
-## 48.2 Cosa Paperclip indebolisce o lascia unresolved
+## 48.2 What Paperclip weakens or leaves unresolved
 
-### Markdown-only knowledge store non scala come canonical science
+### Markdown-only knowledge store does not scale as canonical science
 
-Markdown è leggibile e ottimo come human surface.
+Markdown is readable and excellent as a human surface.
 
-Ma a 500/5000 papers:
+But at 500/5000 papers:
 
 - claim identity;
 - dedup;
@@ -4324,35 +4328,35 @@ Ma a 500/5000 papers:
 - ontology;
 - evidence links;
 
-richiedono struttura più forte.
+require a stronger structure.
 
-**Stato:** REJECT as sole canonical store.
-
----
-
-### Single-maintainer semantic integration non scala
-
-**Stato:** REJECT.
+**State:** REJECT as sole canonical store.
 
 ---
 
-### Generic plugin flexibility non prova scientific quality
+### Single-maintainer semantic integration does not scale
 
-Plugin modularity è utile, ma:
-
-> più tools disponibili ≠ migliore scienza.
-
-**Stato:** STRONGER benchmark requirement.
+**State:** REJECT.
 
 ---
 
-### Provider-neutral runtime non implica provider-neutral scientific quality
+### Generic plugin flexibility does not prove scientific quality
 
-**Stato:** UNRESOLVED / BENCHMARK.
+Plugin modularity is useful, but:
+
+> more available tools ≠ better science.
+
+**State:** STRONGER benchmark requirement.
 
 ---
 
-# 49. Aggiornamento del disegno incrementale dopo sei review
+### Provider-neutral runtime does not imply provider-neutral scientific quality
+
+**State:** UNRESOLVED / BENCHMARK.
+
+---
+
+# 49. Update of the incremental design after six reviews
 
 ```text
 SCIENTIFIC SOURCE LAYER
@@ -4409,9 +4413,9 @@ PORTABLE SCIENTIFIC STATE
 
 ---
 
-# 50. Cumulative pattern ledger — aggiornamento dopo Paperclip
+# 50. Cumulative pattern ledger — update after Paperclip
 
-| Pattern | Robin | AutoScientists | DisMech | Gemma | CORAL | Paperclip | Stato cumulativo |
+| Pattern | Robin | AutoScientists | DisMech | Gemma | CORAL | Paperclip | Cumulative state |
 |---|---|---|---|---|---|---|---|
 | Fungible generalists | partial | strong | curators | not native | strong | configurable generic agents | **STRONGER** |
 | Elastic ScientistPool(N) | absent | partial | bounded | absent | partial | manual clone only | **UNRESOLVED but favored** |
@@ -4521,30 +4525,30 @@ Need deterministic capability matcher.
 
 # 53. Review 07 — ATHENA
 
-Repository analizzata: `mims-harvard/ATHENA`
+Analysed repository: `mims-harvard/ATHENA`
 
-## Nuovi pattern cumulativi
+## New cumulative patterns
 
-- **General Scientist forte + capability discovery dinamico:** `scientific need → discover capability → invoke tool → reintegrate result`. **VERY STRONG / ADOPT CANDIDATE**.
-- **Progressive disclosure delle capability:** molte capability disponibili, poche residenti nel contesto. **VERY STRONG**.
-- **Database-specific Scientist roles:** da evitare; EuropePMC, Semantic Scholar, PubTator, OpenTargets, Monarch, ChEMBL, EFO sono tool/capability. **REJECT permanent tool-specific roles**.
+- **Strong General Scientist + dynamic capability discovery:** `scientific need → discover capability → invoke tool → reintegrate result`. **VERY STRONG / ADOPT CANDIDATE**.
+- **Progressive disclosure of capabilities:** many capabilities available, few resident in context. **VERY STRONG**.
+- **Database-specific Scientist roles:** to be avoided; EuropePMC, Semantic Scholar, PubTator, OpenTargets, Monarch, ChEMBL, EFO are tools/capabilities. **REJECT permanent tool-specific roles**.
 - **Shallow intra-task branching:** `parent → CallAgent(subquestion) → child → structured result → parent reintegration`. **STRONGER**.
-- **Task-conditioned specialization:** i child sono mini-Scientist equivalenti; la specializzazione deriva da subquestion/plan/tools/backend. **STRONGER**.
-- **Parent-owned reintegration:** il child non promuove direttamente knowledge canonica; il parent resta responsabile della transizione scientifica. **ADOPT CANDIDATE**.
-- **Deep recursive trees:** ATHENA documenta depth=2 con ~25 agenti e >10 minuti su una sola domanda. **REJECT come scaling architecture**.
-- **Due parallelismi distinti:** `ScientistPool(N)` per il corpus; bounded sibling branches per la complessità locale. **VERY STRONG distinction**.
-- **Free-form child answer:** debole come fan-in a scala; preferire structured result/evidence/uncertainty/contradictions. **ADOPT CANDIDATE**.
-- **Context compaction:** utile operativamente ma pericolosa scientificamente; comprimere active context senza distruggere durable evidence. **VERY STRONG**.
-- **Citation allowlist:** il modello può citare solo fonti registrate nel trace; da estendere a source ID + valid locator + evidence packet. **ADOPT CANDIDATE**.
-- **Citation validity ≠ evidence validity:** fonte valida non implica supporto semantico della claim. **VERY STRONG distinction**.
-- **Substrate attribution:** ToolUniverse fornisce gran parte della potenza biomedicale; ATHENA aggiunge adaptive sequencing, capability choice, delegation e reintegration. **STRONGER**.
-- **Capability health first-class:** la race di Tool_RAG dimostra che il sistema può continuare mentre ha perso una capability critica. `CAPABILITY_REQUIRED + unavailable → DEGRADED/BLOCKED`, mai silent fallback. **VERY STRONG / ADOPT CANDIDATE**.
-- **Silent capability degradation:** nuova classe di failure scientifico. **REJECT**.
-- **Shared lazy-init safety:** capability registry/retrieval deve essere inizializzato e health-checked deterministicamente prima del parallelismo. **ADOPT runtime invariant**.
-- **Strong harness, light Scientist prompt:** capability estese sotto il cofano, minima superficie attiva nel contesto. **VERY STRONG**.
-- **Permanent Planner:** ulteriormente indebolito; planning locale può restare nel General Scientist. **WEAKER / likely reject**.
+- **Task-conditioned specialization:** the children are equivalent mini-Scientists; specialisation derives from subquestion/plan/tools/backend. **STRONGER**.
+- **Parent-owned reintegration:** the child does not directly promote canonical knowledge; the parent remains responsible for the scientific transition. **ADOPT CANDIDATE**.
+- **Deep recursive trees:** ATHENA documents depth=2 with ~25 agents and >10 minutes on a single question. **REJECT as scaling architecture**.
+- **Two distinct parallelisms:** `ScientistPool(N)` for the corpus; bounded sibling branches for local complexity. **VERY STRONG distinction**.
+- **Free-form child answer:** weak as fan-in at scale; prefer structured result/evidence/uncertainty/contradictions. **ADOPT CANDIDATE**.
+- **Context compaction:** operationally useful but scientifically dangerous; compress active context without destroying durable evidence. **VERY STRONG**.
+- **Citation allowlist:** the model can cite only sources registered in the trace; to be extended to source ID + valid locator + evidence packet. **ADOPT CANDIDATE**.
+- **Citation validity ≠ evidence validity:** a valid source does not imply semantic support for the claim. **VERY STRONG distinction**.
+- **Substrate attribution:** ToolUniverse provides much of the biomedical power; ATHENA adds adaptive sequencing, capability choice, delegation and reintegration. **STRONGER**.
+- **Capability health first-class:** the Tool_RAG race shows that the system can continue after having lost a critical capability. `CAPABILITY_REQUIRED + unavailable → DEGRADED/BLOCKED`, never silent fallback. **VERY STRONG / ADOPT CANDIDATE**.
+- **Silent capability degradation:** new class of scientific failure. **REJECT**.
+- **Shared lazy-init safety:** capability registry/retrieval must be initialised and health-checked deterministically before parallelism. **ADOPT runtime invariant**.
+- **Strong harness, light Scientist prompt:** extensive capabilities under the hood, minimal active surface in context. **VERY STRONG**.
+- **Permanent Planner:** further weakened; local planning can remain in the General Scientist. **WEAKER / likely reject**.
 
-## Disegno incrementale dopo sette review
+## Incremental design after seven reviews
 
 ```text
 SCIENTIFIC TASK
@@ -4561,9 +4565,9 @@ GENERAL SCIENTIST
                   evidence / claim store
 ```
 
-Parallelismo:
-- `ScientistPool(N)` = scala corpus;
-- bounded sibling CallAgents = complessità locale.
+Parallelism:
+- `ScientistPool(N)` = corpus scale;
+- bounded sibling CallAgents = local complexity.
 
 ## Capability architecture
 
@@ -4595,7 +4599,7 @@ small active context
 Scientist
 ```
 
-## Nuovi failure states
+## New failure states
 
 - `CAPABILITY_REQUIRED_BUT_UNAVAILABLE`
 - `CAPABILITY_DEGRADED`
@@ -4608,7 +4612,7 @@ Scientist
 
 ## Ledger delta ATHENA
 
-| Pattern | Stato cumulativo |
+| Pattern | Cumulative state |
 |---|---|
 | Strong broad General Scientist | **STRONGER** |
 | Dynamic capability discovery | **VERY STRONG** |
@@ -4632,12 +4636,12 @@ Scientist
 | Independent evidence review | **SELECTIVE REQUIRED layer** |
 | Hostile review | **SELECTIVE REQUIRED layer** |
 
-## Open questions dopo ATHENA
+## Open questions after ATHENA
 
-1. Quanto autonomy dare alla capability selection: broad read-only access vs task allowlist?
-2. Qual è il minimo structured child-return schema utile senza irrigidire il ragionamento?
-3. Qual è la branch width ottimale: 1/2/4/8?
-4. Quanto context compaction possiamo tollerare senza ridurre scientific recall?
+1. How much autonomy to give to capability selection: broad read-only access vs task allowlist?
+2. What is the minimal structured child-return schema that is useful without stiffening the reasoning?
+3. What is the optimal branch width: 1/2/4/8?
+4. How much context compaction can we tolerate without reducing scientific recall?
 
 ## Current top Scientist takeaways after seven Tier-1 reviews
 
@@ -4670,13 +4674,13 @@ Scientist
 
 # 61. Review 08 — ARIS
 
-Repository analizzata: `wanshuiyin/Auto-claude-code-research-in-sleep` (`ARIS`)
+Analysed repository: `wanshuiyin/Auto-claude-code-research-in-sleep` (`ARIS`)
 
-## 61.1 Nuovi spunti utili per gli Scientist LEGEND
+## 61.1 New useful ideas for the LEGEND Scientists
 
 ### A. Execution / generation ≠ acceptance
 
-ARIS rende particolarmente esplicita una distinzione già emersa in altre review:
+ARIS makes particularly explicit a distinction that had already emerged in other reviews:
 
 ```text
 generated / executed
@@ -4684,34 +4688,34 @@ generated / executed
 accepted
 ```
 
-Un task può essere `done` senza essere `accepted`.
+A task can be `done` without being `accepted`.
 
-Per LEGEND questo è molto importante perché il Reader/Scientist può:
+For LEGEND this is very important because the Reader/Scientist can:
 
-- leggere;
-- estrarre;
-- proporre;
-- eseguire;
-- sintetizzare;
+- read;
+- extract;
+- propose;
+- execute;
+- synthesise;
 
-senza che ciò significhi automaticamente:
+without this automatically meaning:
 
-> “scientificamente valido / promosso”.
+> “scientifically valid / promoted”.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### B. Type-A vs Type-B judgments
 
-ARIS distingue concettualmente:
+ARIS distinguishes conceptually:
 
-- **Type-A** = fatti/meccaniche verificabili deterministicamente;
-- **Type-B** = giudizi scientifici o di merito che richiedono una vera valutazione indipendente.
+- **Type-A** = facts/mechanics verifiable deterministically;
+- **Type-B** = scientific or merit judgments that require a real independent evaluation.
 
-Questo è un pattern potenzialmente molto utile per LEGEND.
+This is a potentially very useful pattern for LEGEND.
 
-Esempi:
+Examples:
 
 ```text
 Type-A
@@ -4729,27 +4733,27 @@ Type-B
 - interpretation is not overclaimed
 ```
 
-### Principio
+### Principle
 
 > **Type-A may be accepted by software; Type-B must not self-acquit.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### C. Fan-out ≠ jury
 
-ARIS è una delle repo più chiare su questo punto.
+ARIS is one of the clearest repos on this point.
 
-Same-family shards possono aumentare:
+Same-family shards can increase:
 
 - breadth;
 - throughput;
 - candidate generation.
 
-Ma non devono essere trattati come indipendent jury.
+But they must not be treated as an independent jury.
 
-Quindi:
+Therefore:
 
 ```text
 N same-family Scientists
@@ -4760,19 +4764,19 @@ N same-family Scientists
 independent validation
 ```
 
-Per LEGEND questo rafforza:
+For LEGEND this reinforces:
 
 > **parallelism and validation are separate dimensions.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### D. Cross-family / fresh-context reviewer
 
-ARIS usa reviewers esterni/fresh-context per Type-B judgments.
+ARIS uses external/fresh-context reviewers for Type-B judgments.
 
-Questo rafforza fortemente il design:
+This strongly reinforces the design:
 
 ```text
 producer
@@ -4780,42 +4784,42 @@ producer
 → fresh independent reviewer
 ```
 
-e, quando utile:
+and, when useful:
 
 ```text
 different model family
 ```
 
-La model-family diversity non è automaticamente migliore, ma ARIS dimostra una vera implementazione di heterogeneous review.
+Model-family diversity is not automatically better, but ARIS demonstrates a real implementation of heterogeneous review.
 
-**Stato:** STRONGER / BENCHMARK.
+**State:** STRONGER / BENCHMARK.
 
 ---
 
 ### E. Raw-artifact-first review
 
-`paper-claim-audit` è particolarmente interessante perché il reviewer riceve:
+`paper-claim-audit` is particularly interesting because the reviewer receives:
 
 - paper;
 - raw results;
 
-e non executor summaries.
+and not executor summaries.
 
-Questo riduce anchoring e narrative contamination.
+This reduces anchoring and narrative contamination.
 
-Per LEGEND:
+For LEGEND:
 
 > **high-impact review should preferentially reopen raw evidence, not merely review the producer's prose.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### F. Zero-context verification
 
-ARIS usa fresh/zero-context audit per alcune verifiche.
+ARIS uses fresh/zero-context audit for some verifications.
 
-Questo rafforza una delle questioni già aperte:
+This reinforces one of the questions already open:
 
 ```text
 same model + fresh context
@@ -4823,17 +4827,17 @@ vs
 different model + fresh context
 ```
 
-ARIS supporta fortemente almeno la componente:
+ARIS strongly supports at least the component:
 
 > **fresh context matters.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### G. Hostile attack + independent adjudication
 
-`kill-argument` implementa:
+`kill-argument` implements:
 
 ```text
 fresh attacker
@@ -4842,46 +4846,46 @@ fresh attacker
 → classify whether attack stands
 ```
 
-Questo è un pattern di hostile review più sofisticato del semplice “critic”.
+This is a hostile-review pattern more sophisticated than a simple “critic”.
 
-Potrebbe essere utile per:
+It could be useful for:
 
 - major mechanistic synthesis;
 - therapeutic implication;
 - causal claim;
 - experiment-driving hypothesis.
 
-Non va applicato a ogni microfinding.
+It must not be applied to every microfinding.
 
-**Stato:** STRONGER / BENCHMARK.
+**State:** STRONGER / BENCHMARK.
 
 ---
 
 ### H. Review should be selective, not universal
 
-ARIS spende cross-model/jury budget soprattutto sui Type-B judgments che contano.
+ARIS spends cross-model/jury budget mainly on the Type-B judgments that matter.
 
-Questo converge con Gemma:
+This converges with Gemma:
 
 > **review depth and independence should scale with consequence/uncertainty.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### I. Structured shard outputs
 
-ARIS fan-out richiede output strutturati con:
+ARIS fan-out requires structured outputs with:
 
 - `shard_id`;
 - entries/candidates;
 - `dedup_key`.
 
-Per LEGEND questo rafforza il requisito:
+For LEGEND this reinforces the requirement:
 
 > **parallel workers should return mergeable structured packets, not free-form prose.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
@@ -4896,41 +4900,41 @@ fan-out
 → expensive independent review
 ```
 
-Questo è un ottimo pattern di efficienza.
+This is an excellent efficiency pattern.
 
-Per LEGEND:
+For LEGEND:
 
 - dedup findings;
 - dedup claims;
 - dedup candidate hypotheses;
 
-prima di mandare tutto a Reviewer.
+before sending everything to the Reviewer.
 
-**Stato:** ADOPT CANDIDATE.
+**State:** ADOPT CANDIDATE.
 
 ---
 
 ### K. Three-tier fan-out fallback
 
-ARIS implementa un pattern runtime-portable:
+ARIS implements a runtime-portable pattern:
 
 1. true parallel Workflow;
 2. Agent fan-out;
 3. sequential fresh-context fallback.
 
-La semantica scientifica resta simile anche se cambia il livello di parallelismo.
+The scientific semantics stay similar even if the level of parallelism changes.
 
-Questo suggerisce:
+This suggests:
 
 > **scientific contract should not depend on one specific concurrency backend.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### L. Skill-first specialization
 
-ARIS usa molte specializzazioni come skills/modes:
+ARIS uses many specialisations as skills/modes:
 
 - citation audit;
 - paper claim audit;
@@ -4940,31 +4944,31 @@ ARIS usa molte specializzazioni come skills/modes:
 - proof checker;
 - research wiki.
 
-Questo rafforza molto:
+This strongly reinforces:
 
 > **specialization should usually be a mode/skill, not a permanent actor.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### M. But too many always-on skills would be a mistake
 
-ARIS ha molti skill disponibili, ma il valore viene dal fatto che sono invocati quando servono.
+ARIS has many skills available, but the value comes from the fact that they are invoked when needed.
 
-Per LEGEND:
+For LEGEND:
 
 > **large skill library is acceptable only with selective loading / invocation.**
 
-Questo è coerente con ATHENA e con il nostro obiettivo di strong harness + light prompt.
+This is consistent with ATHENA and with our goal of strong harness + light prompt.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### N. Progressive reading as optional discovery optimization
 
-DeepXiv usa:
+DeepXiv uses:
 
 ```text
 search
@@ -4974,26 +4978,26 @@ search
 → full if needed
 ```
 
-Questo è molto efficiente per **open discovery**.
+This is very efficient for **open discovery**.
 
-Ma `/research-lit` ha:
+But `/research-lit` has:
 
 - max 20 local PDFs;
 - first 3 pages.
 
-Quindi ARIS fornisce anche un chiaro anti-pattern per il nostro bounded corpus.
+So ARIS also provides a clear anti-pattern for our bounded corpus.
 
-### Regola LEGEND
+### LEGEND rule
 
 > **progressive reading is useful in discovery mode, not as proof of exhaustive assigned-paper reading.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### O. Discovery mode and corpus mode should be separate
 
-ARIS rende molto evidente che un buon sistema scientifico può avere almeno due modalità:
+ARIS makes it very evident that a good scientific system can have at least two modes:
 
 ```text
 DISCOVERY MODE
@@ -5003,15 +5007,15 @@ CORPUS MODE
 declared sources/exhaustive processing/completeness
 ```
 
-Non va costretto un solo protocollo a fare entrambe le cose.
+A single protocol must not be forced to do both things.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### P. Research Wiki as project memory, not evidence kernel
 
-ARIS Wiki conserva:
+ARIS Wiki keeps:
 
 - papers;
 - ideas;
@@ -5026,29 +5030,29 @@ ARIS Wiki conserva:
   - inspired_by
   - tested_by
 
-È molto utile come project memory.
+It is very useful as project memory.
 
-Ma non garantisce:
+But it does not guarantee:
 
 - exact literature locator;
 - experiment/panel-level evidence;
 - biomedical ontology.
 
-Quindi:
+Therefore:
 
 > **project knowledge graph ≠ canonical evidence store.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### Q. Failed-idea retention
 
-ARIS mantiene failed ideas nella memoria/query pack.
+ARIS keeps failed ideas in the memory/query pack.
 
-Questo converge con AutoScientists dead-end memory.
+This converges with the AutoScientists dead-end memory.
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 FAILED_HYPOTHESIS
@@ -5056,19 +5060,19 @@ FAILED_DIRECTION
 REOPEN_IF
 ```
 
-dovrebbe essere persistente.
+should be persistent.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### R. Compact query pack
 
-ARIS usa un `query_pack.md` con budget ~8k chars.
+ARIS uses a `query_pack.md` with a budget of ~8k chars.
 
-Questo è un esempio concreto di **compressed working memory** separata dal knowledge store completo.
+This is a concrete example of **compressed working memory** separated from the complete knowledge store.
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 full durable state
@@ -5076,19 +5080,19 @@ full durable state
 → Scientist context
 ```
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### S. Result existence pre-check before semantic review
 
-`result-to-claim` prima verifica deterministicamente che l'evidenza esista.
+`result-to-claim` first verifies deterministically that the evidence exists.
 
-Solo dopo chiede:
+Only afterwards does it ask:
 
-> cosa significa scientificamente?
+> what does it mean scientifically?
 
-Questo è uno dei pattern più puliti del corpus.
+This is one of the cleanest patterns in the corpus.
 
 ```text
 raw evidence exists?
@@ -5098,13 +5102,13 @@ does it support the claim?
 → independent scientific judgment
 ```
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### T. Raw computation ≠ interpretation
 
-ARIS separa molto bene:
+ARIS separates very well:
 
 ```text
 raw result
@@ -5113,112 +5117,112 @@ raw result
 → scientific claim
 ```
 
-Questo rafforza Robin/CORAL.
+This reinforces Robin/CORAL.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### U. Citation audit must check context, not only existence
 
-ARIS `citation-audit` distingue:
+ARIS `citation-audit` distinguishes:
 
 1. source exists;
 2. metadata correct;
 3. source actually supports the local sentence.
 
-Questo è un pattern molto importante.
+This is a very important pattern.
 
 > **real citation ≠ correct citation.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### V. Scheduler/task manager belongs to software
 
-Experiment queue mostra ancora una volta:
+Experiment queue shows once again:
 
 - retry;
 - OOM handling;
 - stuck state;
 - queue state;
 
-come software.
+as software.
 
-Per LEGEND corpus Reader:
+For the LEGEND corpus Reader:
 
 - task claiming;
 - stale recovery;
 - retry;
 - worker liveness;
 
-devono essere runtime.
+must be runtime.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### W. Graceful degradation only for non-load-bearing optional sources
 
-ARIS consente warn/skip per provider opzionali.
+ARIS allows warn/skip for optional providers.
 
-Questo è sensato in discovery mode.
+This is sensible in discovery mode.
 
-Ma:
+But:
 
 > **load-bearing completeness/review capability must fail closed.**
 
-Questa distinzione converge con ATHENA capability-health semantics.
+This distinction converges with ATHENA capability-health semantics.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
-## 61.2 Cosa ARIS indebolisce o lascia unresolved
+## 61.2 What ARIS weakens or leaves unresolved
 
 ### Search-driven literature workflow as corpus reader
 
-Fortemente indebolito dalla stessa implementazione ARIS:
+Strongly weakened by the ARIS implementation itself:
 
 - max 20 local PDFs;
 - first 3 pages.
 
-**Stato:** REJECT for corpus mode.
+**State:** REJECT for corpus mode.
 
 ---
 
 ### Same-family multi-agent voting as independence
 
-ARIS lo rifiuta esplicitamente.
+ARIS rejects it explicitly.
 
-**Stato:** REJECT.
+**State:** REJECT.
 
 ---
 
 ### Permanent specialist actors
 
-Ulteriormente indeboliti.
+Further weakened.
 
-**Stato:** WEAKER / likely reject.
+**State:** WEAKER / likely reject.
 
 ---
 
 ### Universal heavy review
 
-ARIS suggerisce review selettiva per Type-B.
+ARIS suggests selective review for Type-B.
 
-**Stato:** WEAKER universal review.
+**State:** WEAKER universal review.
 
 ---
 
 ### Wiki summary as evidence kernel
 
-**Stato:** REJECT as sole evidence store.
+**State:** REJECT as sole evidence store.
 
 ---
 
-# 62. Aggiornamento del disegno incrementale dopo otto review
+# 62. Update of the incremental design after eight reviews
 
 ```text
                  SCIENTIFIC WORK
@@ -5295,9 +5299,9 @@ Optimization target:
 
 ---
 
-# 64. Review architecture — aggiornamento dopo ARIS
+# 64. Review architecture — update after ARIS
 
-Review spectrum cumulativo:
+Cumulative review spectrum:
 
 ```text
 Type-A deterministic gate
@@ -5327,7 +5331,7 @@ load-bearing controversial conclusion
 
 ---
 
-# 65. Context architecture — aggiornamento dopo ARIS
+# 65. Context architecture — update after ARIS
 
 ```text
 FULL SCIENTIFIC STATE
@@ -5349,9 +5353,9 @@ The compact pack is a retrieval/view layer, never the authoritative store.
 
 ---
 
-# 66. Cumulative pattern ledger — aggiornamento dopo ARIS
+# 66. Cumulative pattern ledger — update after ARIS
 
-| Pattern | Stato cumulativo dopo ARIS |
+| Pattern | Cumulative state after ARIS |
 |---|---|
 | Execution ≠ acceptance | **VERY STRONG / ADOPT CANDIDATE** |
 | Type-A vs Type-B | **VERY STRONG / ADOPT CANDIDATE** |
@@ -5469,24 +5473,24 @@ without burdening Scientist prompt.
 
 # 69. Review 09 — Medea
 
-Repository analizzata: `mims-harvard/Medea`
+Analysed repository: `mims-harvard/Medea`
 
-## 69.1 Nuovi spunti utili per gli Scientist LEGEND
+## 69.1 New useful ideas for the LEGEND Scientists
 
 ### A. Structured capability registry
-Medea usa `tool_info.json` come registro esplicito di capability scientifiche con descrizioni, import path, parametri e output.
+Medea uses `tool_info.json` as an explicit registry of scientific capabilities with descriptions, import path, parameters and output.
 
-Per LEGEND questo rafforza:
+For LEGEND this reinforces:
 > **scientific capabilities should be explicit, inspectable and selectively loadable.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### B. Capability registry + context checker registry
-`tool_id_checker.json` separa:
-- capability disponibile;
-- compatibilità biologica/contestuale.
+`tool_id_checker.json` separates:
+- available capability;
+- biological/contextual compatibility.
 
-Questo è un pattern molto forte:
+This is a very strong pattern:
 
 ```text
 Scientist chooses capability
@@ -5494,235 +5498,235 @@ Scientist chooses capability
 → execute only if compatible
 ```
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### C. LLM proposes required checks, software executes them
-Medea usa un pattern ibrido:
-- modello identifica quali controlli servono;
-- software esegue checker deterministici.
+Medea uses a hybrid pattern:
+- the model identifies which checks are needed;
+- software runs deterministic checkers.
 
-Questo è utile, ma solo se l'assenza di un required check non viene interpretata come PASS.
+This is useful, but only if the absence of a required check is not interpreted as PASS.
 
-**Stato:** STRONGER / HARDEN.
+**State:** STRONGER / HARDEN.
 
-### D. Fail-open scientific validation è un anti-pattern
-Medea auto-approva in alcune condizioni:
+### D. Fail-open scientific validation is an anti-pattern
+Medea auto-approves under some conditions:
 - integrity verifier exhausted;
 - malformed quality-review output;
 - iteration ceiling.
 
-Per LEGEND:
+For LEGEND:
 > **validator failure must never become scientific approval.**
 
-Stati corretti:
+Correct states:
 `UNKNOWN / UNVERIFIED / BLOCKED`.
 
-**Stato:** REJECT.
+**State:** REJECT.
 
-### E. Real computational execution sotto planning scientifico
-Medea implementa:
+### E. Real computational execution under scientific planning
+Medea implements:
 `objective → plan → code → subprocess → output → debug → quality check`.
 
-Questo rafforza molto:
+This strongly reinforces:
 > **scientific reasoning should be able to produce executable evidence, not only prose.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### F. Raw computation and interpretation are separable
-Medea conserva code/output separati dalla successiva interpretazione scientifica.
+Medea keeps code/output separate from the subsequent scientific interpretation.
 
-Per LEGEND:
+For LEGEND:
 ```text
 raw computation
 ≠
 scientific interpretation
 ```
 
-Serve aggiungere execution receipt/hashes, ma la separazione concettuale è valida.
+An execution receipt/hashes need to be added, but the conceptual separation is valid.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### G. Bounded nested scientific reasoning
-`scientific_reasoning_agent` consente a un computation task di richiedere letteratura supplementare con:
+`scientific_reasoning_agent` allows a computation task to request supplementary literature with:
 - call budget;
 - cache;
 - bounded invocation.
 
-Questo è un ottimo esempio di local scientific autonomy controllata.
+This is an excellent example of controlled local scientific autonomy.
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ### H. Specialist nested tool, not recursive swarm
-Il child è uno specialista letteratura, non un general-purpose recursive tree.
+The child is a literature specialist, not a general-purpose recursive tree.
 
-Questo rafforza:
+This reinforces:
 > **bounded specialist invocation can be useful without recursive multi-agent topology.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ### I. Query cache as optimization, not scientific memory
-Il cache MD5 riduce lavoro ripetuto dentro la run, ma è temporaneo.
+The MD5 cache reduces repeated work inside the run, but is temporary.
 
-Lezione:
+Lesson:
 > **retrieval cache ≠ durable scientific memory.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ### J. Partial-result survival
-Medea salva il research plan prima che computation/literature branch possano fallire.
+Medea saves the research plan before the computation/literature branch can fail.
 
-Questo è un pattern utile:
+This is a useful pattern:
 > **valid upstream scientific work should survive downstream failure.**
 
-**Stato:** ADOPT CANDIDATE.
+**State:** ADOPT CANDIDATE.
 
 ### K. Coarse modality fan-out
-Medea separa:
+Medea separates:
 - computational branch;
 - literature branch;
-poi fa fan-in.
+then does fan-in.
 
-Questo suggerisce un parallelismo complementare a quello per-paper:
+This suggests a parallelism complementary to the per-paper one:
 > **different evidence modalities can progress independently and converge later.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ### L. Modality-level redundancy ≠ independent paper replication
-Computation/literature/backbone sono traiettorie diverse, ma non equivalgono a due blinded readers dello stesso paper.
+Computation/literature/backbone are different trajectories, but are not equivalent to two blinded readers of the same paper.
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ### M. Negative evidence ≠ technical failure
-Medea prova a distinguere:
+Medea tries to distinguish:
 - no supporting literature;
 - retrieval failure.
 
-Questo è scientificamente essenziale.
+This is scientifically essential.
 
-Ma la forensic mostra che retrieval errors possono degradare in "no papers found".
+But the forensic report shows that retrieval errors can degrade into "no papers found".
 
-Per LEGEND:
+For LEGEND:
 ```text
 NEGATIVE_EVIDENCE
 ≠
 FAILED_RETRIEVAL
 ```
-deve essere tipizzato deterministicamente.
+must be typed deterministically.
 
-**Stato:** VERY STRONG / HARDEN.
+**State:** VERY STRONG / HARDEN.
 
-### N. Retrieval failure masquerading as no evidence è un failure critico
-Se una branch fallisce e downstream la interpreta come assenza di letteratura, si crea una falsa conclusione scientifica negativa.
+### N. Retrieval failure masquerading as no evidence is a critical failure
+If a branch fails and downstream interprets it as an absence of literature, a false negative scientific conclusion is created.
 
-Nuovo invariant:
+New invariant:
 > **technical absence must never be promoted to scientific absence.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### O. Per-paper judge failure can silently reduce corpus
-PaperJudge failures sono loggati ma il paper può essere escluso e il sistema continua.
+PaperJudge failures are logged but the paper can be excluded and the system continues.
 
-Per LEGEND corpus mode:
+For LEGEND corpus mode:
 > **failed paper assessment must remain an explicit incomplete task, not disappear from denominator.**
 
-**Stato:** STRONGER requirement.
+**State:** STRONGER requirement.
 
 ### P. Stateful validator leakage across samples
-`ContextVerification._call_count` può accumulare tra samples e indebolire controlli successivi.
+`ContextVerification._call_count` can accumulate across samples and weaken subsequent checks.
 
-Per LEGEND:
+For LEGEND:
 > **task-local scientific validation state must be isolated per task/run.**
 
-**Stato:** VERY STRONG / ADOPT invariant.
+**State:** VERY STRONG / ADOPT invariant.
 
 ### Q. Specialist classes do not require permanent identities
-Medea ha planning, literature, computation, auditing come moduli, non come attori permanenti con identità lunga.
+Medea has planning, literature, computation, auditing as modules, not as permanent actors with a long-lived identity.
 
-Questo rafforza:
+This reinforces:
 > **specialization ≠ permanent actor identity.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### R. Tool selection should be dynamic, tool registry static
 Pattern:
-- capability universe dichiarato;
-- selection dinamica per task.
+- declared capability universe;
+- dynamic selection per task.
 
-Converge con ATHENA.
+Converges with ATHENA.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### S. Lazy loading of tools/models
-Medea usa lazy import/load per ridurre overhead.
+Medea uses lazy import/load to reduce overhead.
 
-Questo è coerente con light harness.
+This is consistent with a light harness.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ### T. Code debugger context packing
-`CodeDebug` preserva:
+`CodeDebug` preserves:
 - full code;
 - traceback tail;
 - compact tool metadata;
 - compressed context.
 
-Questo è un buon esempio di **task-specific context packing**.
+This is a good example of **task-specific context packing**.
 
-**Stato:** ADOPT CANDIDATE.
+**State:** ADOPT CANDIDATE.
 
 ### U. Rerank/top-N is excellent for discovery, dangerous for corpus mode
-Medea fa early narrowing molto aggressivo.
+Medea does very aggressive early narrowing.
 
-Per open QA è efficiente.
-Per exhaustive corpus:
+For open QA it is efficient.
+For exhaustive corpus:
 > **rerank/top-N must not decide whether a declared paper "counts as read".**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ### V. Consensus panel ≠ evidence verification
-Medea ha auditor + panel + vote, ma nessuno riapre la fonte primaria.
+Medea has auditor + panel + vote, but none of them reopens the primary source.
 
-Quindi:
+Therefore:
 > **multi-model consensus does not substitute source-grounded verification.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### W. Hidden vote counts can reduce conformity
-Panelists vedono viewpoints senza popularity counts nelle round successive.
+Panelists see viewpoints without popularity counts in the subsequent rounds.
 
-Questo può ridurre bandwagon effects.
+This can reduce bandwagon effects.
 
-**Stato:** EMERGING / BENCHMARK.
+**State:** EMERGING / BENCHMARK.
 
 ### X. Confidence-weighted voting is not calibrated evidence strength
-Medea pesa voti per confidence.
+Medea weighs votes by confidence.
 
-Questo può essere utile come helper, ma:
+This can be useful as a helper, but:
 > model confidence ≠ scientific evidence strength.
 
-**Stato:** WATCH / BENCHMARK.
+**State:** WATCH / BENCHMARK.
 
 ### Y. Deterministic grounding warnings
-Quando branch falliscono, Medea appende grounding warnings deterministici.
+When branches fail, Medea appends deterministic grounding warnings.
 
-Questo è un pattern piccolo e forte:
+This is a small and strong pattern:
 > **known degradation should be impossible for the final LLM to erase.**
 
-**Stato:** ADOPT CANDIDATE.
+**State:** ADOPT CANDIDATE.
 
 ### Z. Computational execution receipts are the missing minimum
-Medea ha real execution ma manca:
+Medea has real execution but lacks:
 - code hash;
 - environment;
 - input hash;
 - output hash.
 
-Per LEGEND:
+For LEGEND:
 > **real execution should emit a deterministic receipt automatically.**
 
-**Stato:** STRONGER requirement.
+**State:** STRONGER requirement.
 
-## 69.2 Cosa Medea indebolisce o lascia unresolved
+## 69.2 What Medea weakens or leaves unresolved
 
 - Specialist pipeline only: **WEAKER as corpus architecture**.
 - General Scientist Pool: **still required for exhaustive corpus throughput**.
@@ -5732,7 +5736,7 @@ Per LEGEND:
 - Temporary cache/CSV as scientific memory: **REJECT**.
 - Rerank/top-N as completeness mechanism: **REJECT**.
 
-# 70. Aggiornamento del disegno incrementale dopo nove review
+# 70. Update of the incremental design after nine reviews
 
 ```text
 GENERAL SCIENTIST
@@ -5765,7 +5769,7 @@ scientific plan
 → scientific interpretation
 ```
 
-# 71. Capability/preflight architecture — aggiornamento dopo Medea
+# 71. Capability/preflight architecture — update after Medea
 
 ```text
 CAPABILITY REGISTRY
@@ -5790,12 +5794,12 @@ DETERMINISTIC PREFLIGHT
     PASS / FAIL / UNKNOWN
 ```
 
-Regola:
+Rule:
 > **UNKNOWN must never be silently coerced to PASS.**
 
-# 72. Failure semantics — aggiornamento dopo Medea
+# 72. Failure semantics — update after Medea
 
-Nuovi stati/invariant:
+New states/invariants:
 
 - `FAILED_RETRIEVAL`
 - `NO_EVIDENCE_FOUND`
@@ -5805,15 +5809,15 @@ Nuovi stati/invariant:
 - `VALIDATION_STATE_LEAK`
 - `CAPABILITY_CONTEXT_UNVERIFIED`
 
-Regole:
+Rules:
 1. technical failure ≠ negative evidence;
 2. validator failure ≠ approval;
 3. task-local validator state must reset;
 4. dropped item remains incomplete in corpus denominator.
 
-# 73. Cumulative pattern ledger — aggiornamento dopo Medea
+# 73. Cumulative pattern ledger — update after Medea
 
-| Pattern | Stato cumulativo dopo Medea |
+| Pattern | Cumulative state after Medea |
 |---|---|
 | Structured capability registry | **VERY STRONG / ADOPT CANDIDATE** |
 | Context compatibility registry | **VERY STRONG / ADOPT CANDIDATE** |
@@ -5846,12 +5850,12 @@ Regole:
 
 # 74. New open questions after Medea
 
-1. Quanto planning scientifico deve restare nel General Scientist vs essere un separate mode?
-2. Quali biological/context preflight checkers sono davvero ad alto rendimento per WWOX?
-3. Quando il multi-modal fan-out `literature + computation` migliora davvero il risultato rispetto a un solo Scientist con tools?
-4. Hidden-vote debate migliora scientific accuracy o solo diversity?
-5. Quanto vale un panel di 3 modelli rispetto a un solo fresh hostile reviewer?
-6. Qual è il minimum execution receipt utile senza aggiungere overhead?
+1. How much scientific planning must remain in the General Scientist vs being a separate mode?
+2. Which biological/context preflight checkers are really high-yield for WWOX?
+3. When does the multi-modal fan-out `literature + computation` really improve the result compared with a single Scientist with tools?
+4. Does hidden-vote debate improve scientific accuracy or only diversity?
+5. How much is a panel of 3 models worth compared with a single fresh hostile reviewer?
+6. What is the minimum useful execution receipt without adding overhead?
 
 # 75. Current top Scientist takeaways after nine Tier-1 reviews
 
@@ -5884,67 +5888,67 @@ Regole:
 
 # 76. Review 10 — ARA
 
-Repository analizzata: `ARA-Labs/Agent-Native-Research-Artifact`
+Analysed repository: `ARA-Labs/Agent-Native-Research-Artifact`
 
-## 76.1 Nuovi spunti utili per gli Scientist LEGEND
+## 76.1 New useful ideas for the LEGEND Scientists
 
 ### A. Universal deep-reader contract per bounded source unit
-ARA è la repo che più chiaramente dimostra un **General Scientist/Compiler** capace di:
-- leggere l'intero input assegnato;
-- ispezionare appendici;
-- estrarre evidenza;
-- sintetizzare meccanismi;
-- preservare negative evidence;
-- produrre artifact persistente.
+ARA is the repo that most clearly demonstrates a **General Scientist/Compiler** capable of:
+- reading the whole assigned input;
+- inspecting appendices;
+- extracting evidence;
+- synthesising mechanisms;
+- preserving negative evidence;
+- producing a persistent artifact.
 
-Questo rafforza il nostro design:
+This reinforces our design:
 > **one bounded source packet → one interchangeable General Scientist → one standard scientific artifact.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
-### B. Read every page + appendices come scientific protocol
-Il Compiler impone full-page reading e appendici, con fino a tre coverage reread.
+### B. Read every page + appendices as scientific protocol
+The Compiler imposes full-page reading and appendices, with up to three coverage rereads.
 
-Questo è più vicino all'obiettivo LEGEND rispetto ai workflow search-driven.
+This is closer to LEGEND's goal than the search-driven workflows.
 
-Ma resta prompt/protocol-level, non prova deterministica di attenzione.
+But it remains prompt/protocol-level, not deterministic proof of attention.
 
-Lezione:
+Lesson:
 > **keep the deep-reading obligation; externalize proof of document completeness to software.**
 
-**Stato:** VERY STRONG / HARDEN.
+**State:** VERY STRONG / HARDEN.
 
 ---
 
 ### C. Figure/table exhaustive pass
-ARA impone una evidence ledger per ogni numbered figure/table, screenshot + Markdown, direct visual inspection, exact-vs-approximate distinction, confidence, axis/unit/log-scale awareness.
+ARA imposes an evidence ledger for every numbered figure/table, screenshot + Markdown, direct visual inspection, exact-vs-approximate distinction, confidence, axis/unit/log-scale awareness.
 
-Questo è uno dei pattern più direttamente utili al Reader LEGEND.
+This is one of the patterns most directly useful to the LEGEND Reader.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### D. Exact vs approximate visual extraction
-ARA impone di non fabbricare numeri quando una figura è qualitativa o il valore non è leggibile.
+ARA imposes not fabricating numbers when a figure is qualitative or the value is not readable.
 
-Possibile output:
+Possible output:
 ```text
 EXACT
 APPROXIMATE
 UNREADABLE
 ```
 
-con confidence.
+with confidence.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### E. Mechanism-oriented claim schema
-ARA usa claims con:
+ARA uses claims with:
 - statement;
 - Conditions;
 - falsification criteria;
@@ -5952,84 +5956,84 @@ ARA usa claims con:
 - dependencies;
 - status.
 
-Questo rafforza l'idea di non fermarsi a “paper summary”.
+This reinforces the idea of not stopping at a “paper summary”.
 
-Per LEGEND:
+For LEGEND:
 > **reader output should include reusable mechanistic claims, not only observations.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
-### F. Conditions + falsifier come default per hypothesis/causal claim
-ARA rende espliciti scope e falsificabilità.
+### F. Conditions + falsifier as default for hypothesis/causal claim
+ARA makes scope and falsifiability explicit.
 
-Questo converge con AutoScientists/DisMech/ARIS.
+This converges with AutoScientists/DisMech/ARIS.
 
-Per LEGEND:
+For LEGEND:
 ```text
 CLAIM
 CONDITIONS
 FALSIFICATION
 ```
 
-può essere un minimo ad alto rendimento.
+can be a high-yield minimum.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### G. Load-bearing number grounding
-ARA richiede riapertura della fonte e verbatim matched line per numeri load-bearing.
+ARA requires reopening the source and a verbatim matched line for load-bearing numbers.
 
-Questo è un pattern molto pragmatico:
+This is a very pragmatic pattern:
 > **not every sentence needs maximal forensic overhead, but load-bearing quantitative claims do.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### H. Evidence strictness can be risk-weighted
-ARA suggerisce implicitamente un buon compromesso con il nostro obiettivo “minimum harness”:
+ARA implicitly suggests a good compromise with our “minimum harness” goal:
 - stronger grounding for load-bearing numbers;
 - lighter structure for less critical statements.
 
-Questo supporta:
+This supports:
 > **evidence rigor should be concentrated where scientific consequence is high.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### I. Negative/dead-end preservation
-ARA conserva:
+ARA keeps:
 - dead ends;
 - refuted/weakened claims;
 - unresolved conflicts;
 - negative channel in Foresight.
 
-Questa convergenza è ormai fortissima.
+This convergence is by now extremely strong.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### J. Current understanding vs journey/history
-Research Manager distingue:
+Research Manager distinguishes:
 ```text
 logic/ = current best understanding
 trace/ = research journey/history
 ```
 
-Questo è un pattern molto utile:
+This is a very useful pattern:
 > **current model can stay clean without deleting how we got there.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### K. Progressive crystallization
-Tentative knowledge resta staging/history finché non matura.
+Tentative knowledge remains staging/history until it matures.
 
 Pattern:
 ```text
@@ -6039,42 +6043,42 @@ observation
 → crystallize into current logic
 ```
 
-Per LEGEND questo può evitare premature canonization.
+For LEGEND this can avoid premature canonization.
 
-**Stato:** STRONGER / BENCHMARK.
+**State:** STRONGER / BENCHMARK.
 
 ---
 
 ### L. Contradictions are preserved, not collapsed
-ARA mantiene conflict markers, unresolved decisions e contradiction reports.
+ARA maintains conflict markers, unresolved decisions and contradiction reports.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### M. Grounded inference vs speculative leap
-Foresight distingue esplicitamente:
+Foresight explicitly distinguishes:
 - grounded inference;
 - speculative leap.
 
-Questo è perfettamente coerente con l'epistemic discipline di LEGEND.
+This is perfectly consistent with LEGEND's epistemic discipline.
 
-**Stato:** VERY STRONG / KEEP.
+**State:** VERY STRONG / KEEP.
 
 ---
 
 ### N. Negative-aware retrieval
-Foresight include anche negatives/dead ends nel retrieval.
+Foresight also includes negatives/dead ends in retrieval.
 
-Questo è importante:
+This is important:
 > **future reasoning should retrieve not only what worked, but also what failed/refuted a direction.**
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ---
 
 ### O. Artifact-local hostile review
-Rigor Reviewer controlla:
+Rigor Reviewer checks:
 - causal overclaim;
 - missing ablations/baselines;
 - generalization;
@@ -6083,62 +6087,62 @@ Rigor Reviewer controlla:
 - reproducibility;
 - argument coherence.
 
-È uno dei migliori hostile-review rubrics del corpus.
+It is one of the best hostile-review rubrics in the corpus.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### P. Hostile review still needs original-source reopening for evidence verification
-Rigor Reviewer spot-checks artifact-local evidence, non universalmente original paper bytes.
+Rigor Reviewer spot-checks artifact-local evidence, not universally original paper bytes.
 
-Quindi:
+Therefore:
 > **artifact hostile review ≠ original-source evidence verification.**
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### Q. Kill-shot investigation gate
-Research Fuzzer richiede una “kill shot”: l'azione più probabile per rompere la claim prima della conclusione.
+Research Fuzzer requires a “kill shot”: the action most likely to break the claim before the conclusion.
 
-Questo è un pattern elegante e leggero da benchmarkare.
+This is an elegant and light pattern to benchmark.
 
-Potrebbe diventare una singola domanda obbligatoria per claim ad alto impatto:
+It could become a single mandatory question for high-impact claims:
 > “What observation/experiment would most efficiently falsify this?”
 
-**Stato:** EMERGING / ADOPT CANDIDATE.
+**State:** EMERGING / ADOPT CANDIDATE.
 
 ---
 
 ### R. Persistent scientific artifact is a major Reader output
-ARA non produce solo report: produce durable structured files con logic/evidence/trace.
+ARA does not produce only reports: it produces durable structured files with logic/evidence/trace.
 
-Questo rafforza:
+This reinforces:
 > **the Reader should leave reusable scientific state, not transient prose.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### S. Machine graph projection from human-readable artifact
-`build_manifest.py` deriva `manifest.json` da Markdown/YAML.
+`build_manifest.py` derives `manifest.json` from Markdown/YAML.
 
-Questo suggerisce un pattern interessante:
+This suggests an interesting pattern:
 > **human-readable scientific state can coexist with deterministic machine projection.**
 
-Non necessariamente serve DB-first.
+DB-first is not necessarily needed.
 
-**Stato:** STRONGER / BENCHMARK.
+**State:** STRONGER / BENCHMARK.
 
 ---
 
 ### T. Per-unit artifact + later corpus fan-in
-ARA mostra che il singolo paper può essere trasformato in un artifact ricco.
+ARA shows that the single paper can be turned into a rich artifact.
 
-Ma non implementa cross-ARA corpus synthesis.
+But it does not implement cross-ARA corpus synthesis.
 
-Questo rende più concreto il nostro likely map/fan-in:
+This makes our likely map/fan-in more concrete:
 ```text
 paper
 → per-paper structured artifact
@@ -6146,33 +6150,33 @@ paper
 → corpus synthesis
 ```
 
-**Stato:** VERY STRONG direction.
+**State:** VERY STRONG direction.
 
 ---
 
 ### U. Equivalent ephemeral workers fit naturally
-Il Compiler non dipende da identità permanenti.
+The Compiler does not depend on permanent identities.
 
-RE-Bench mostra one equivalent child per bounded run.
+RE-Bench shows one equivalent child per bounded run.
 
-Questo rafforza:
+This reinforces:
 > **Compiler-like Reader instances can be fungible and ephemeral.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### V. Depth-one fan-out is enough for many bounded extraction tasks
-RE-Bench usa one child per run, central collect/dedup/merge/scrub.
+RE-Bench uses one child per run, central collect/dedup/merge/scrub.
 
-Questo è una prova ulteriore contro recursive swarms.
+This is further evidence against recursive swarms.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### W. Paginated no-truncation reading
-RE-Bench documenta un failure reale: preview/truncation causava perdita silenziosa di tail data.
+RE-Bench documents a real failure: preview/truncation caused silent loss of tail data.
 
 Pattern hardened:
 ```text
@@ -6181,26 +6185,26 @@ dump chunk to file
 → never skip chunk
 ```
 
-Per LEGEND PDF/full-text ingestion:
+For LEGEND PDF/full-text ingestion:
 > **never rely on truncated previews for declared exhaustive reading.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### X. Progressive disclosure over durable artifact
-ARA usa:
+ARA uses:
 ```text
 PAPER.md
 → logic layers
 → details/evidence/code
 ```
 
-Foresight recupera solo ciò che serve.
+Foresight retrieves only what is needed.
 
-Questo è fortemente coerente con “strong harness, light prompt”.
+This is strongly consistent with “strong harness, light prompt”.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
@@ -6211,15 +6215,15 @@ ARA's own progressive-disclosure design suggests that one monolithic Compiler ov
 - forgotten early evidence;
 - source provenance complexity.
 
-Quindi per LEGEND:
+So for LEGEND:
 > **bounded per-paper or per-source tasks + later hierarchical fan-in** is stronger than one giant reading session.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### Z. Corpus fan-in is the real scaling bottleneck
-ARA conferma una convergenza sempre più forte:
+ARA confirms an ever stronger convergence:
 > **replicating readers is easier than merging their science without losing provenance/minority evidence.**
 
 At 500/5000 papers, bottleneck:
@@ -6228,17 +6232,17 @@ At 500/5000 papers, bottleneck:
 - review routing;
 - synthesis.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
-## 76.2 Cosa ARA indebolisce o lascia unresolved
+## 76.2 What ARA weakens or leaves unresolved
 
 ### One Compiler over all 50 papers
 **WEAKER / likely reject** as default exhaustive architecture.
 
 ### Prompt-only single-writer semantics
-Research Manager's single-writer/append-only discipline non va trattata come hard concurrency guarantee.
+Research Manager's single-writer/append-only discipline must not be treated as a hard concurrency guarantee.
 
 **REJECT as authority primitive.**
 
@@ -6246,16 +6250,16 @@ Research Manager's single-writer/append-only discipline non va trattata come har
 **REJECT equivalence.**
 
 ### Per-paper ARA as sufficient corpus architecture
-Per-paper artifacts without cross-corpus normalized fan-in become an artifact library, non a disease model.
+Per-paper artifacts without cross-corpus normalized fan-in become an artifact library, not a disease model.
 
 **REJECT as complete solution.**
 
 ### Permanent specialist identities
-Nuovamente non supportate.
+Again not supported.
 
 **WEAKER / likely reject.**
 
-# 77. Aggiornamento del disegno incrementale dopo dieci review
+# 77. Update of the incremental design after ten reviews
 
 ```text
 CORPUS MANIFEST
@@ -6286,7 +6290,7 @@ SELECTIVE HOSTILE REVIEWER
 CORPUS SYNTHESIS
 ```
 
-# 78. Reader output architecture — aggiornamento dopo ARA
+# 78. Reader output architecture — update after ARA
 
 Minimum high-value output candidate:
 
@@ -6317,9 +6321,9 @@ DEAD ENDS
 OPEN QUESTIONS
 ```
 
-Questo è molto più vicino a un Reader artifact che a un summary.
+This is much closer to a Reader artifact than to a summary.
 
-# 79. Visual evidence architecture — aggiornamento dopo ARA
+# 79. Visual evidence architecture — update after ARA
 
 ```text
 deterministic figure/table inventory
@@ -6336,7 +6340,7 @@ structured evidence
 Rule:
 > **Unreadable is an admissible scientific state; invented precision is not.**
 
-# 80. Scientific memory architecture — aggiornamento dopo ARA
+# 80. Scientific memory architecture — update after ARA
 
 ```text
 CURRENT BEST MODEL
@@ -6359,9 +6363,9 @@ STAGING
 
 Potentially useful, but must be simplified to avoid recreating heavy governance.
 
-# 81. Cumulative pattern ledger — aggiornamento dopo ARA
+# 81. Cumulative pattern ledger — update after ARA
 
-| Pattern | Stato cumulativo dopo ARA |
+| Pattern | Cumulative state after ARA |
 |---|---|
 | Bounded-source universal General Scientist | **VERY STRONG / ADOPT CANDIDATE** |
 | Full-page + appendix reading obligation | **VERY STRONG / HARDEN deterministically** |
@@ -6391,14 +6395,14 @@ Potentially useful, but must be simplified to avoid recreating heavy governance.
 
 # 82. New open questions after ARA
 
-1. Quanto del Compiler contract migliora davvero scientific recall rispetto a un simpler deep-reader prompt?
-2. La mandatory figure/table ledger aumenta qualità abbastanza da giustificare il costo su ogni paper?
-3. Conditions + falsifier devono essere obbligatori per ogni claim o solo per mechanistic/high-impact claims?
-4. Il pattern current-model/history/staging può essere ridotto a 2 livelli senza perdere valore?
-5. Quanto costa un per-paper ARA-like artifact rispetto a un più piccolo EvidencePacket?
-6. Qual è la minimum source-grounding rule: tutti i claims o solo load-bearing claims?
-7. Kill-shot before acceptance migliora realmente falsification quality?
-8. Markdown/YAML + derived manifest è sufficiente a 500/5000 papers o serve DB/hybrid?
+1. How much of the Compiler contract really improves scientific recall compared with a simpler deep-reader prompt?
+2. Does the mandatory figure/table ledger increase quality enough to justify the cost on every paper?
+3. Must conditions + falsifier be mandatory for every claim or only for mechanistic/high-impact claims?
+4. Can the current-model/history/staging pattern be reduced to 2 levels without losing value?
+5. How much does a per-paper ARA-like artifact cost compared with a smaller EvidencePacket?
+6. What is the minimum source-grounding rule: all claims or only load-bearing claims?
+7. Does kill-shot before acceptance really improve falsification quality?
+8. Is Markdown/YAML + derived manifest sufficient at 500/5000 papers or is DB/hybrid needed?
 
 # 83. Current top Scientist takeaways after ten Tier-1 reviews
 
@@ -6431,33 +6435,33 @@ Potentially useful, but must be simplified to avoid recreating heavy governance.
 
 # 84. Review 11 — Scholar Loop
 
-Repository analizzata: `renee-jia/scholar-loop`
+Analysed repository: `renee-jia/scholar-loop`
 
-## 84.1 Nuovi spunti utili per gli Scientist LEGEND
+## 84.1 New useful ideas for the LEGEND Scientists
 
 ### A. Stateless scientific workers
-Scholar Loop usa agenti sostanzialmente stateless mentre lo stato durevole vive in ledger/registry/skills.
+Scholar Loop uses substantially stateless agents while durable state lives in ledger/registry/skills.
 
-Per LEGEND:
+For LEGEND:
 > **worker context should be disposable; scientific state should survive externally.**
 
-Questo rafforza fortemente quanto già emerso da CORAL, Paperclip, ATHENA e ARA.
+This strongly reinforces what had already emerged from CORAL, Paperclip, ATHENA and ARA.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### B. Strict structured I/O for agent outputs
-`Agent` usa JSON schema + retry/postcheck.
+`Agent` uses JSON schema + retry/postcheck.
 
-Per LEGEND questo suggerisce che i passaggi tra Scientist, Reviewer e runtime dovrebbero avere output minimi e machine-checkable.
+For LEGEND this suggests that the handoffs between Scientist, Reviewer and runtime should have minimal, machine-checkable outputs.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### C. Truth-producing boundary: producer cannot self-certify
-Il pattern più forte della repo è:
+The strongest pattern of the repo is:
 
 ```text
 editable producer
@@ -6466,62 +6470,62 @@ editable producer
 → trusted measurement
 ```
 
-Per LEGEND:
+For LEGEND:
 > **a scientific producer should not be authoritative for the truth value of its own artifact/result.**
 
-Questo converge fortemente con ARIS, CORAL, DisMech.
+This converges strongly with ARIS, CORAL, DisMech.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### D. Validate the artifact, not the producer's report
-Scholar Loop ignora il training stdout per il metric e valuta il vero model artifact con frozen scorer.
+Scholar Loop ignores the training stdout for the metric and evaluates the real model artifact with a frozen scorer.
 
-Lezione trasferibile:
+Transferable lesson:
 > **review the underlying artifact/source/result, not merely the narrative summary produced by the Scientist.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### E. Experimental truth boundary is much stronger than literature grounding
-Questa repo rende molto chiara una distinzione:
+This repo makes a distinction very clear:
 - computational result verification: strong;
 - literature source support: weak.
 
-Per LEGEND:
+For LEGEND:
 > **truth boundary must be designed separately for each evidence modality.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### F. Cheap-before-expensive evaluation
-Scholar Loop usa smoke → verify → full.
+Scholar Loop uses smoke → verify → full.
 
-Per LEGEND può tradursi in:
+For LEGEND it can translate into:
 ```text
 cheap deterministic checks
 → selective semantic review
 → expensive hostile review only if needed
 ```
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### G. Multi-fidelity scientific evaluation
-Non ogni candidate merita il massimo costo.
+Not every candidate deserves the maximum cost.
 
-Questo converge con Gemma risk-based review.
+This converges with Gemma risk-based review.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### H. Persistent experiment ledger
-`experiments.jsonl` conserva:
+`experiments.jsonl` keeps:
 - hypothesis;
 - config;
 - result;
@@ -6531,185 +6535,185 @@ Questo converge con Gemma risk-based review.
 - parent;
 - reasoning.
 
-Per LEGEND:
+For LEGEND:
 > **scientific attempts should form an appendable durable ledger, especially for computation/experiments.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### I. Verified numeric registry
-Scholar Loop conserva misure trusted separatamente dal prose writer.
+Scholar Loop keeps trusted measurements separate from the prose writer.
 
-Questo è un pattern molto utile:
+This is a very useful pattern:
 ```text
 measured fact store
 ≠
 narrative scientific interpretation
 ```
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE for computational evidence.
+**State:** VERY STRONG / ADOPT CANDIDATE for computational evidence.
 
 ---
 
 ### J. Numeric grounding audit before publication
-Writer non dovrebbe poter introdurre numeri che non esistono nel registry.
+The Writer should not be able to introduce numbers that do not exist in the registry.
 
-Per LEGEND:
+For LEGEND:
 > **all quantitative claims derived from computation should resolve to verified measured values.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### K. Debate panel is selection review, not truth verification
-Critics decidono se un esperimento vale la pena di essere eseguito.
+Critics decide whether an experiment is worth running.
 
-Questo rafforza la separazione:
+This reinforces the separation:
 - candidate triage;
 - evidence verification;
 - hostile review;
 - evaluator.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### L. Persona debate should be selective
-Innovator/Pragmatist/Contrarian possono migliorare proposal diversity, ma non vanno usati come proof.
+Innovator/Pragmatist/Contrarian can improve proposal diversity, but must not be used as proof.
 
-**Stato:** BENCHMARK / selective only.
+**State:** BENCHMARK / selective only.
 
 ---
 
 ### M. Stateless specialist modes
-Director, LitScout, Reasoner, Critic, Reflector, Advisor, Writer, Reviewer sono task-scoped.
+Director, LitScout, Reasoner, Critic, Reflector, Advisor, Writer, Reviewer are task-scoped.
 
-Questo rafforza:
+This reinforces:
 > **specialization can be ephemeral and context-specific.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### N. Narrow role-specific context
-Ogni ruolo riceve solo il contesto necessario.
+Each role receives only the necessary context.
 
-Per LEGEND:
+For LEGEND:
 > **do not expose all durable state to every role.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### O. Reflection → skill memory
-Reflector produce lessons persistibili.
+Reflector produces persistable lessons.
 
-Questo può essere utile per Metacognition/Scientist learning, ma solo se:
+This can be useful for Metacognition/Scientist learning, but only if:
 - provenance exists;
 - stale lessons decay;
 - relevance is ranked.
 
-**Stato:** STRONGER / BENCHMARK.
+**State:** STRONGER / BENCHMARK.
 
 ---
 
 ### P. Deterministic skill relevance/decay
-Scholar Loop non carica tutto il history: seleziona lessons rilevanti.
+Scholar Loop does not load the whole history: it selects relevant lessons.
 
-Questo è molto coerente con ATHENA progressive disclosure.
+This is very consistent with ATHENA progressive disclosure.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### Q. Skills are memory, not executable plugins
-Importante distinzione:
+Important distinction:
 - `SkillLibrary` = lessons/prompt memory;
 - capability/plugin = executable tool.
 
-Per LEGEND:
+For LEGEND:
 > **do not conflate procedural memory with capabilities.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### R. Governor as deterministic bounded-autonomy primitive
-Cost/round/convergence stop conditions sono software.
+Cost/round/convergence stop conditions are software.
 
-Questo rafforza:
+This reinforces:
 > **budget and stopping criteria should not live only in agent judgment.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### S. Convergence/plateau as runtime signal
-Advisor può decidere pivot/refine, ma governor misura limiti/round.
+The Advisor can decide pivot/refine, but the governor measures limits/rounds.
 
-Per LEGEND:
+For LEGEND:
 > software may detect plateau; Scientist decides what it means scientifically.
 
-**Stato:** STRONGER hybrid boundary.
+**State:** STRONGER hybrid boundary.
 
 ---
 
 ### T. Parallelism should be applied to independent expensive work units
-Scholar Loop parallelizza smoke experiments, non ogni cognitive step.
+Scholar Loop parallelises smoke experiments, not every cognitive step.
 
-Questo è un pattern di efficienza:
+This is an efficiency pattern:
 > **parallelize where work units are naturally independent and mergeable.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### U. Same stateless-worker lifecycle can support future General Scientist Pool
-La repo non ha deep readers, ma il suo lifecycle è compatibile con:
+The repo has no deep readers, but its lifecycle is compatible with:
 ```text
 Scientist(task) → structured output → durable state
 ```
 
-Questo rafforza il nostro pool design.
+This reinforces our pool design.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### V. Literature provider failure can silently degrade grounding
-Se arXiv/OpenAlex/S2 falliscono, il workflow può continuare con meno evidence.
+If arXiv/OpenAlex/S2 fail, the workflow can continue with less evidence.
 
-Per LEGEND:
+For LEGEND:
 > **retrieval degradation must become explicit scientific state.**
 
-Converge con Medea e ATHENA.
+Converges with Medea and ATHENA.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### W. Source string is not evidence
-Scholar Loop può persistere una `source` string senza exact source text/locator/support verification.
+Scholar Loop can persist a `source` string without exact source text/locator/support verification.
 
-Questo è un anti-pattern netto per biomedical science.
+This is a clear anti-pattern for biomedical science.
 
-**Stato:** REJECT.
+**State:** REJECT.
 
 ---
 
 ### X. Abstract/summary compression belongs only in discovery mode
-`summary[:600]` è efficiente per topic scouting, ma scientificamente insufficiente per bounded deep reading.
+`summary[:600]` is efficient for topic scouting, but scientifically insufficient for bounded deep reading.
 
-**Stato:** REJECT for corpus mode / KEEP discovery only.
+**State:** REJECT for corpus mode / KEEP discovery only.
 
 ---
 
 ### Y. Experiment ledger memory is stronger than literature memory
-Questa asimmetria è istruttiva:
+This asymmetry is instructive:
 > **durable state quality should be equally strong for literature evidence and computational evidence.**
 
-**Stato:** STRONGER requirement.
+**State:** STRONGER requirement.
 
 ---
 
@@ -6721,16 +6725,16 @@ Experiment failures are explicit:
 - modified scorer;
 - killed run.
 
-Questo è un modello migliore rispetto a literature omissions che spariscono.
+This is a better model than literature omissions that disappear.
 
-Per LEGEND:
+For LEGEND:
 > **scientific failure should stay typed and durable.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
-## 84.2 Cosa Scholar Loop indebolisce o lascia unresolved
+## 84.2 What Scholar Loop weakens or leaves unresolved
 
 ### Specialist-only pipeline for literature science
 **WEAKER / not suitable** for exhaustive corpus work.
@@ -6745,11 +6749,11 @@ Per LEGEND:
 **BENCHMARK / harden**.
 
 ### Persistent Scientist persona
-Nuovamente non supportata.
+Again not supported.
 
 **WEAKER / reject direction.**
 
-# 85. Aggiornamento del disegno incrementale dopo undici review
+# 85. Update of the incremental design after eleven reviews
 
 ```text
 SCIENTIST / PRODUCER
@@ -6788,7 +6792,7 @@ paper
 → claim
 ```
 
-# 86. Truth-boundary architecture — aggiornamento dopo Scholar Loop
+# 86. Truth-boundary architecture — update after Scholar Loop
 
 Different evidence modalities need distinct validators:
 
@@ -6804,7 +6808,7 @@ Different evidence modalities need distinct validators:
 ### Principle
 > **There is no single universal Reviewer; each truth-producing transition needs the cheapest validator capable of establishing its guarantee.**
 
-# 87. Memory architecture — aggiornamento dopo Scholar Loop
+# 87. Memory architecture — update after Scholar Loop
 
 ```text
 DURABLE STATE
@@ -6820,9 +6824,9 @@ RELEVANCE / DECAY / RETRIEVAL
 small task-specific context
 ```
 
-# 88. Cumulative pattern ledger — aggiornamento dopo Scholar Loop
+# 88. Cumulative pattern ledger — update after Scholar Loop
 
-| Pattern | Stato cumulativo dopo Scholar Loop |
+| Pattern | Cumulative state after Scholar Loop |
 |---|---|
 | Stateless ephemeral workers | **VERY STRONG / ADOPT CANDIDATE** |
 | Structured agent I/O | **VERY STRONG** |
@@ -6888,13 +6892,13 @@ small task-specific context
 
 # 91. Review 12 — ResearchOS
 
-Repository analizzata: `arnavbathla/ai-scientist` (`ResearchOS`)
+Analysed repository: `arnavbathla/ai-scientist` (`ResearchOS`)
 
-## 91.1 Nuovi spunti utili per gli Scientist LEGEND
+## 91.1 New useful ideas for the LEGEND Scientists
 
 ### A. Deterministic Supervisor over durable scientific state
 
-ResearchOS usa un Supervisor deterministico che sceglie il prossimo stage in base allo stato persistito.
+ResearchOS uses a deterministic Supervisor that chooses the next stage based on the persisted state.
 
 Pattern:
 
@@ -6907,18 +6911,18 @@ durable state
 → repeat
 ```
 
-Questo è molto forte per LEGEND perché separa:
+This is very strong for LEGEND because it separates:
 
 - scientific reasoning;
 - lifecycle/orchestration.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### B. Durable run/task/event/checkpoint model
 
-PostgreSQL conserva:
+PostgreSQL keeps:
 
 - run;
 - session;
@@ -6933,17 +6937,17 @@ PostgreSQL conserva:
 - rankings;
 - final report.
 
-Questo rafforza:
+This reinforces:
 
 > **scientific state should survive worker death and not depend on conversation context.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### C. Redis lock + heartbeat + stale recovery
 
-ResearchOS implementa:
+ResearchOS implements:
 
 ```text
 one run owner
@@ -6952,27 +6956,27 @@ stale detection
 requeue
 ```
 
-Per LEGEND:
+For LEGEND:
 
 - worker liveness;
 - duplicate execution;
 - stale recovery;
 
-devono essere software.
+must be software.
 
-**Stato:** VERY STRONG / ADOPT runtime pattern.
+**State:** VERY STRONG / ADOPT runtime pattern.
 
 ---
 
 ### D. Run-level scaling ≠ corpus-level Scientist scaling
 
-BullMQ può scalare run indipendenti, ma non crea un ScientistPool dentro una singola run.
+BullMQ can scale independent runs, but does not create a ScientistPool inside a single run.
 
-Questa distinzione è molto utile:
+This distinction is very useful:
 
 > **runtime worker concurrency does not imply scientific work-unit parallelism.**
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
@@ -6980,7 +6984,7 @@ Questa distinzione è molto utile:
 
 `AgentTask` ha status, priority, parent relation.
 
-La repo non implementa paper claiming, ma dimostra una base che potrebbe essere adattata a:
+The repo does not implement paper claiming, but demonstrates a base that could be adapted to:
 
 ```text
 READY
@@ -6991,13 +6995,13 @@ FAILED
 STALE
 ```
 
-**Stato:** STRONGER / BUILD candidate.
+**State:** STRONGER / BUILD candidate.
 
 ---
 
 ### F. Hypothesis as first-class structured object
 
-ResearchOS ha una delle rappresentazioni più ricche di hypothesis nel corpus:
+ResearchOS has one of the richest representations of hypothesis in the corpus:
 
 - title;
 - summary;
@@ -7010,19 +7014,19 @@ ResearchOS ha una delle rappresentazioni più ricche di hypothesis nel corpus:
 - parentHypothesisIds;
 - status.
 
-Questo rafforza:
+This reinforces:
 
 > **hypotheses should be durable objects with lineage, not only prose.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### G. Hypothesis lineage
 
-`parentHypothesisIds` rende esplicita evoluzione/combinazione.
+`parentHypothesisIds` makes evolution/combination explicit.
 
-Per LEGEND:
+For LEGEND:
 
 ```text
 HYPOTHESIS
@@ -7031,15 +7035,15 @@ HYPOTHESIS
 → supersedes
 ```
 
-può essere molto utile.
+can be very useful.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### H. SupportType is useful but insufficient alone
 
-ResearchOS usa:
+ResearchOS uses:
 
 - supports;
 - contradicts;
@@ -7047,15 +7051,15 @@ ResearchOS usa:
 - background;
 - unsupported.
 
-Questo rafforza il polarity model già visto in DisMech.
+This reinforces the polarity model already seen in DisMech.
 
-Ma manca l'epistemic type del contenuto.
+But the epistemic type of the content is missing.
 
-Quindi:
+Therefore:
 
 > **support relation and epistemic type are orthogonal.**
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
@@ -7068,94 +7072,94 @@ pairwise model judgment
 → deterministic Elo aggregation
 ```
 
-Questo può essere utile per prioritizzazione di hypotheses.
+This can be useful for prioritisation of hypotheses.
 
-Non è evidence verification.
+It is not evidence verification.
 
-**Stato:** STRONGER / BENCHMARK.
+**State:** STRONGER / BENCHMARK.
 
 ---
 
 ### J. Ranking should remain downstream of evidence quality
 
-ResearchOS ranka hypotheses su summaries/mechanisms, non su full raw evidence.
+ResearchOS ranks hypotheses on summaries/mechanisms, not on full raw evidence.
 
-Per LEGEND:
+For LEGEND:
 
 > **do not rank weakly grounded objects with high confidence merely because ranking is structured.**
 
-**Stato:** STRONGER requirement.
+**State:** STRONGER requirement.
 
 ---
 
 ### K. Reflection / Proximity / Evolution are task profiles, not permanent actors
 
-Questa repo conferma ancora:
+This repo confirms again:
 
 - critique;
 - clustering;
 - evolution;
 - synthesis;
 
-possono essere ephemeral task modes.
+can be ephemeral task modes.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### L. DomainRetrievalAgent is really a tool service
 
-ChEMBL, UniProt, AlphaFold retrieval non richiedono un Scientist identity.
+ChEMBL, UniProt, AlphaFold retrieval do not require a Scientist identity.
 
-Questo è un esempio molto chiaro di over-agentization evitabile.
+This is a very clear example of avoidable over-agentization.
 
-**Stato:** REJECT permanent retrieval agent.
+**State:** REJECT permanent retrieval agent.
 
 ---
 
 ### M. Structured DB state + Markdown/JSON projection
 
-FinalReport conserva JSON + Markdown.
+FinalReport keeps JSON + Markdown.
 
-Questo rafforza un pattern utile:
+This reinforces a useful pattern:
 
 > **canonical machine-readable state + human-readable projection.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### N. DB durability ≠ portable scientific state
 
-Se cloni il repo senza DB perdi tutta la scienza prodotta.
+If you clone the repo without the DB you lose all the science produced.
 
-Quindi:
+Therefore:
 
 > **durability and portability are separate guarantees.**
 
-Per LEGEND serve export/snapshot/versioning.
+For LEGEND export/snapshot/versioning is needed.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### O. Same-run continuation is real
 
-`appendRunMessage()` può riaprire un run terminale mantenendo tutto lo stato.
+`appendRunMessage()` can reopen a terminal run while keeping all the state.
 
-Questo è un buon pattern per:
+This is a good pattern for:
 
 - follow-up;
 - new constraints;
 - targeted continuation.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### P. Continuation ≠ incremental scientific dependency update
 
-Non esiste:
+There is no:
 
 ```text
 new paper
@@ -7163,51 +7167,51 @@ new paper
 → reopen mechanisms
 ```
 
-Quindi continuation manuale e delta-aware science restano distinti.
+So manual continuation and delta-aware science remain distinct.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### Q. Memory compaction with preserved identifiers
 
-Dopo molti events, ResearchOS comprime older state mantenendo IDs essenziali.
+After many events, ResearchOS compresses older state while keeping essential IDs.
 
-Questo è utile:
+This is useful:
 
 > **compress narrative/event history while preserving addressable scientific objects.**
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ---
 
 ### R. Bounded active context over large durable state
 
-`buildContextBlock` usa importance/recentness con char budget.
+`buildContextBlock` uses importance/recentness with a char budget.
 
-Questo converge fortemente con ATHENA/ARA/Scholar Loop.
+This converges strongly with ATHENA/ARA/Scholar Loop.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### S. Skills injected globally can create prompt bloat
 
-Skills DB-backed vengono iniettate nei model-agent prompts.
+DB-backed Skills are injected into the model-agent prompts.
 
-Questo evidenzia un anti-pattern potenziale:
+This highlights a potential anti-pattern:
 
 > **capability/procedure library should not be globally injected by default.**
 
-Meglio lazy/selective retrieval.
+Better lazy/selective retrieval.
 
-**Stato:** WEAKER global Skill injection.
+**State:** WEAKER global Skill injection.
 
 ---
 
 ### T. Operational failure visibility is strong
 
-ResearchOS persiste:
+ResearchOS persists:
 
 - model-agent failure;
 - worker crash;
@@ -7215,15 +7219,15 @@ ResearchOS persiste:
 - ranking failure;
 - budget exhaustion.
 
-Questo è un buon pattern.
+This is a good pattern.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### U. Scientific omission can still look successful
 
-Nonostante il runtime forte, manca:
+Despite the strong runtime, what is missing is:
 
 - bounded corpus;
 - full text;
@@ -7231,33 +7235,33 @@ Nonostante il runtime forte, manca:
 - exact quote;
 - completeness.
 
-Quindi:
+Therefore:
 
 > **runtime success can still conceal scientific incompleteness.**
 
-Convergenza ormai assoluta.
+Convergence by now absolute.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### V. “Exact-ish quote” is an anti-pattern
 
-VerificationAgent produce quote model-generated senza exact-match.
+VerificationAgent produces model-generated quotes without exact-match.
 
-Per LEGEND:
+For LEGEND:
 
 > **never call a quote exact unless software reopens and matches it.**
 
-**Stato:** REJECT.
+**State:** REJECT.
 
 ---
 
 ### W. Structural verifier ≠ scientific verifier
 
-Task verifier controlla presenza di Evidence rows, non correttezza semantica.
+The task verifier checks for the presence of Evidence rows, not semantic correctness.
 
-Questo è un esempio molto chiaro di:
+This is a very clear example of:
 
 ```text
 output exists
@@ -7265,45 +7269,45 @@ output exists
 output is scientifically valid
 ```
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### X. Completion floors are useful but must measure the right denominator
 
-ResearchOS usa min floors:
+ResearchOS uses min floors:
 - ≥3 hypotheses;
 - evidence exists;
 - ranking exists;
 - evolution exists.
 
-Ma nessuno di questi prova corpus coverage.
+But none of these proves corpus coverage.
 
-Per LEGEND:
+For LEGEND:
 
 > **completion gates must be tied to declared scientific denominator, not only stage outputs.**
 
-**Stato:** VERY STRONG / ADOPT principle.
+**State:** VERY STRONG / ADOPT principle.
 
 ---
 
 ### Y. Context efficiency should happen after extraction, not before inspection
 
-ResearchOS risparmia token selezionando/troncando sources prima che il modello le legga.
+ResearchOS saves tokens by selecting/truncating sources before the model reads them.
 
-Per corpus mode questo è scientificamente pericoloso.
+For corpus mode this is scientifically dangerous.
 
-Principio:
+Principle:
 
 > **compress after per-paper evidence extraction, not before full assigned-paper inspection.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### Z. Durable hypothesis loop can sit downstream of deep readers
 
-Il loop nativo:
+The native loop:
 
 ```text
 Generation
@@ -7315,20 +7319,20 @@ Generation
 → MetaReview
 ```
 
-potrebbe essere riusato **dopo**:
+could be reused **after**:
 
 ```text
 full paper
 → EvidencePacket
 ```
 
-Questa è una delle migliori implicazioni architetturali della review.
+This is one of the best architectural implications of the review.
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ---
 
-## 91.2 Cosa ResearchOS indebolisce o lascia unresolved
+## 91.2 What ResearchOS weakens or leaves unresolved
 
 ### Specialist pipeline as corpus architecture
 **WEAKER / reject as exhaustive Reader topology.**
@@ -7348,7 +7352,7 @@ Questa è una delle migliori implicazioni architetturali della review.
 ### Database-only persistence as portability
 **INSUFFICIENT.**
 
-# 92. Aggiornamento del disegno incrementale dopo dodici review
+# 92. Update of the incremental design after twelve reviews
 
 ```text
 CORPUS / SCIENTIFIC STATE STORE
@@ -7383,7 +7387,7 @@ SELECTIVE SEMANTIC REVIEW
 PERSIST + CHECKPOINT
 ```
 
-# 93. Completion architecture — aggiornamento dopo ResearchOS
+# 93. Completion architecture — update after ResearchOS
 
 Completion must separate:
 
@@ -7408,9 +7412,9 @@ enough evidence to support current conclusion
 
 These are distinct states.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
-# 94. Scientific state portability — aggiornamento
+# 94. Scientific state portability — update
 
 ResearchOS demonstrates that:
 
@@ -7434,9 +7438,9 @@ events needed for reproducibility
 
 without requiring the original runtime DB instance.
 
-# 95. Cumulative pattern ledger — aggiornamento dopo ResearchOS
+# 95. Cumulative pattern ledger — update after ResearchOS
 
-| Pattern | Stato cumulativo dopo ResearchOS |
+| Pattern | Cumulative state after ResearchOS |
 |---|---|
 | Deterministic Supervisor | **VERY STRONG / ADOPT CANDIDATE** |
 | Durable task/event/checkpoint model | **VERY STRONG** |
@@ -7468,12 +7472,12 @@ without requiring the original runtime DB instance.
 
 # 96. New open questions after ResearchOS
 
-1. Quanto del Supervisor/state model vale la pena riusare versus un kernel ancora più piccolo?
-2. Quale subset minimo di task/event/checkpoint tables serve davvero a LEGEND?
-3. Hypothesis lineage aumenta scientific utility o solo auditability?
-4. Pairwise Elo ranking migliora davvero la selezione di hypotheses rispetto a direct scoring?
-5. Quale state export formato rende la scienza portable senza duplicare il DB?
-6. Quali Skills devono essere lazy-loaded e quali zero-shot nel General Scientist?
+1. How much of the Supervisor/state model is worth reusing versus an even smaller kernel?
+2. Which minimal subset of task/event/checkpoint tables does LEGEND really need?
+3. Does hypothesis lineage increase scientific utility or only auditability?
+4. Does pairwise Elo ranking really improve the selection of hypotheses compared with direct scoring?
+5. Which state export format makes the science portable without duplicating the DB?
+6. Which Skills must be lazy-loaded and which zero-shot in the General Scientist?
 7. Completion should stop on corpus coverage, scientific sufficiency, budget, or a combination?
 
 # 97. Current top Scientist takeaways after twelve Tier-1 reviews
@@ -7507,13 +7511,13 @@ without requiring the original runtime DB instance.
 
 # 98. Review 13 — llm4xray
 
-Repository analizzata: `zhantaochen/llm4xray`
+Analysed repository: `zhantaochen/llm4xray`
 
-## 98.1 Nuovi spunti utili per gli Scientist LEGEND
+## 98.1 New useful ideas for the LEGEND Scientists
 
 ### A. One strong Scientist owns a bounded local scientific loop
 
-Il pattern più forte di `llm4xray` è estremamente semplice:
+The strongest pattern of `llm4xray` is extremely simple:
 
 ```text
 bounded scientific objective
@@ -7525,37 +7529,37 @@ bounded scientific objective
 → repeat
 ```
 
-Non c'è un manager che microrouta ogni passaggio.
+There is no manager that microroutes every step.
 
-Per LEGEND:
-> **un General Scientist dovrebbe poter possedere localmente un bounded task end-to-end, entro guardrail e capability autorizzate.**
+For LEGEND:
+> **a General Scientist should be able to locally own a bounded task end-to-end, within guardrails and authorised capabilities.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### B. Tool-first specialization
 
-`llm4xray` non crea:
+`llm4xray` does not create:
 
 - Fitting Scientist;
 - Crystallography Scientist;
 - Motor Scientist;
 - Image Scientist.
 
-Usa tools deterministici.
+It uses deterministic tools.
 
-Questa è una delle conferme più nette del principio:
+This is one of the clearest confirmations of the principle:
 
 > **if a specialized need can be solved by deterministic capability, call the tool instead of spawning another Scientist.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### C. Specialist identity encoded by prompt + capability bundle + environment
 
-L'“AI X-ray Scientist” è specializzato attraverso:
+The “AI X-ray Scientist” is specialised through:
 
 - domain prompt;
 - tool vocabulary;
@@ -7563,20 +7567,20 @@ L'“AI X-ray Scientist” è specializzato attraverso:
 - multimodal observations;
 - simulator/live backend.
 
-Non tramite identità permanente.
+Not through a permanent identity.
 
-Per LEGEND questo rafforza:
+For LEGEND this reinforces:
 > **specialization can be task/profile/tool-driven rather than actor-driven.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### D. External scientific state queried on demand
 
-Il modello non riceve tutto il mondo serializzato nel prompt.
+The model does not receive the whole world serialised in the prompt.
 
-Chiede:
+It asks:
 
 - scan;
 - detector image;
@@ -7584,41 +7588,41 @@ Chiede:
 - log;
 - recent file;
 
-quando gli serve.
+when it needs it.
 
-Per LEGEND:
+For LEGEND:
 > **scientific state should live externally and be progressively disclosed to the Scientist.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### E. Progressive disclosure of world state
 
-`llm4xray` è un ottimo esempio di active context piccolo:
+`llm4xray` is an excellent example of a small active context:
 
 ```text
 current task
 + only requested scientific observation
 ```
 
-invece di:
+instead of:
 
 ```text
 all possible state
 ```
 
-Questo converge con ATHENA, ARA, Scholar Loop e ResearchOS.
+This converges with ATHENA, ARA, Scholar Loop and ResearchOS.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### F. Virtual-first scientific development
 
-La repo usa virtual beamline/simulator prima del real deployment.
+The repo uses a virtual beamline/simulator before real deployment.
 
-Pattern generalizzabile quando esiste un model/simulator:
+Generalisable pattern when a model/simulator exists:
 
 ```text
 safe/cheap virtual environment
@@ -7626,20 +7630,20 @@ safe/cheap virtual environment
 → live backend
 ```
 
-Per LEGEND:
+For LEGEND:
 - computational simulations;
 - synthetic benchmark corpora;
 - controlled scientific test harnesses;
 
-possono essere usati prima di real high-cost operations.
+can be used before real high-cost operations.
 
-**Stato:** STRONGER / ADOPT CANDIDATE where applicable.
+**State:** STRONGER / ADOPT CANDIDATE where applicable.
 
 ---
 
 ### G. Stable scientific interface across simulator/live backend
 
-Lo stesso reasoning loop può passare:
+The same reasoning loop can move:
 
 ```text
 virtual backend
@@ -7647,38 +7651,38 @@ virtual backend
 real beamline backend
 ```
 
-dietro capability simili.
+behind similar capabilities.
 
-Questo rafforza:
+This reinforces:
 > **scientific reasoning contract should be backend-portable where possible.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### H. Hidden truth evaluator
 
-Nel simulator esiste ground truth separato dal model belief.
+In the simulator there is ground truth separate from the model belief.
 
-Il sistema può misurare:
+The system can measure:
 
 - alignment error;
 - lattice error.
 
-Questo è importantissimo per benchmarkare agent scientifici.
+This is extremely important for benchmarking scientific agents.
 
-Per LEGEND:
+For LEGEND:
 > **when synthetic/known-truth tasks exist, evaluator truth must remain independent from producer reasoning.**
 
-**Stato:** VERY STRONG / ADOPT BENCHMARK PATTERN.
+**State:** VERY STRONG / ADOPT BENCHMARK PATTERN.
 
 ---
 
 ### I. Repeated independent trajectories
 
-La pubblicazione valuta run indipendenti sotto perturbazioni.
+The publication evaluates independent runs under perturbations.
 
-Questo rafforza un principio che può diventare centrale nei benchmark Reader:
+This reinforces a principle that can become central in the Reader benchmarks:
 
 ```text
 same scientific task
@@ -7686,94 +7690,94 @@ same scientific task
 → variance / success / failure distribution
 ```
 
-Non basta un singolo run buono.
+A single good run is not enough.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### J. Perturbation testing
 
-I benchmark introducono:
+The benchmarks introduce:
 
 - random offsets;
 - wrong nominal parameters;
 - harder multi-grain conditions;
 - reduced reasoning budget.
 
-Questo è un pattern eccellente per LEGEND benchmarks:
+This is an excellent pattern for LEGEND benchmarks:
 
 > **test robustness by changing the scientific conditions, not only by repeating the same clean task.**
 
-**Stato:** VERY STRONG / ADOPT BENCHMARK PATTERN.
+**State:** VERY STRONG / ADOPT BENCHMARK PATTERN.
 
 ---
 
 ### K. Multimodal scientific observation
 
-Il Scientist lavora con:
+The Scientist works with:
 
 - detector images;
 - scan plots;
 - state/logs.
 
-Questo rafforza:
+This reinforces:
 > **scientific evidence is not text-only; Reader architecture must treat images/figures/tables as first-class evidence.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### L. Prompt SOP is useful but insufficient for critical invariants
 
-Il long prompt codifica procedure importanti:
+The long prompt encodes important procedures:
 
 - inspect image;
 - capture full peak;
 - account for offsets;
 - avoid implausible lattice changes.
 
-Ma molte non sono machine-enforced.
+But many are not machine-enforced.
 
-Per LEGEND:
+For LEGEND:
 > **expert procedure may live in prompt, but load-bearing invariants should move into software when checkable.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### M. One-agent simplicity avoids orchestration overhead
 
-La repo non ha:
+The repo does not have:
 - planner chain;
 - recursive agents;
 - reviewers;
 - role explosion.
 
-Il vantaggio è:
+The advantage is:
 > **very low coordination overhead.**
 
-Per LEGEND questo è un reminder importante:
+For LEGEND this is an important reminder:
 > **do not add an agent boundary unless it creates an independent scientific guarantee.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### N. No subagent delegation can be a strength
 
-Quando serve calcolo:
+When computation is needed:
 → tool.
 
-Quando serve observation:
+When observation is needed:
 → tool.
 
-Quindi il sistema evita recursive branch explosion.
+So the system avoids recursive branch explosion.
 
-Per LEGEND:
+For LEGEND:
 > **agent→agent delegation should be reserved for genuinely independent scientific judgment, not computational subroutines.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
@@ -7790,9 +7794,9 @@ goal
 → next action
 ```
 
-Questo è uno dei loop scientifici più genuini del corpus.
+This is one of the most genuine scientific loops in the corpus.
 
-Per LEGEND può essere usato downstream della letteratura:
+For LEGEND it can be used downstream of the literature:
 
 ```text
 literature-derived hypothesis
@@ -7802,71 +7806,71 @@ literature-derived hypothesis
 → hypothesis update
 ```
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### P. Raw deterministic computation vs interpretation
 
-La repo separa:
+The repo separates:
 - simulation;
 - fitting;
 - motor state;
 - lattice calculation;
 
-da:
+from:
 - scientific interpretation.
 
-Questo converge fortemente con Medea, Robin, CORAL, Scholar Loop.
+This converges strongly with Medea, Robin, CORAL, Scholar Loop.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### Q. Producer vs outcome evaluator separation
 
-L'LLM produce lo stato sperimentale; metriche deterministiche misurano il risultato.
+The LLM produces the experimental state; deterministic metrics measure the result.
 
-Questa è una forma forte di:
+This is a strong form of:
 > **producer ≠ evaluator**
 
-ma solo outcome-level.
+but only outcome-level.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### R. Evaluator capability isolation is weak
 
-`reveal_true_offsets()` e evaluator methods sono nello stesso experiment object, richiamabile via generic method dispatch.
+`reveal_true_offsets()` and the evaluator methods are in the same experiment object, callable via generic method dispatch.
 
-Quindi il benchmark blindness non è hard-enforced.
+So benchmark blindness is not hard-enforced.
 
-Per LEGEND benchmark harness:
+For the LEGEND benchmark harness:
 > **ground truth/evaluator capabilities must not be reachable by the producer.**
 
-**Stato:** VERY STRONG / HARDEN.
+**State:** VERY STRONG / HARDEN.
 
 ---
 
 ### S. Generic `execute_code()` as normal bus is dangerous
 
-Grande flessibilità, ma pessimo authority boundary.
+Great flexibility, but a very bad authority boundary.
 
-Per LEGEND:
+For LEGEND:
 > **use restricted typed scientific capabilities, not unrestricted generic code execution as the default interface.**
 
-**Stato:** REJECT as default scientific bus.
+**State:** REJECT as default scientific bus.
 
 ---
 
 ### T. Generic `call_method()` should be narrowed
 
-Stesso problema:
+Same problem:
 - dynamic convenience;
 - weak capability isolation.
 
-Meglio:
+Better:
 ```text
 typed capability
 declared input/output
@@ -7874,54 +7878,54 @@ permissions
 health
 ```
 
-**Stato:** STRONGER / HARDEN.
+**State:** STRONGER / HARDEN.
 
 ---
 
 ### U. Process-local session state is an anti-pattern for durable science
 
-`sessions = {}` significa che process death cancella il working world state.
+`sessions = {}` means that process death erases the working world state.
 
-Per LEGEND:
+For LEGEND:
 > **scientific state must survive runtime death.**
 
-**Stato:** REJECT process-local canonical state.
+**State:** REJECT process-local canonical state.
 
 ---
 
 ### V. Local scientific autonomy can coexist with deterministic infrastructure
 
-`llm4xray` dimostra che si può mantenere il Scientist autonomo senza fargli gestire:
+`llm4xray` demonstrates that the Scientist can be kept autonomous without making it manage:
 
 - simulator physics;
 - fitting math;
 - environment mechanics.
 
-Questo supporta direttamente il nostro obiettivo:
+This directly supports our goal:
 > **scientifically free Scientist, mechanically strong harness.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### W. Sequential dependence should not be parallelized blindly
 
-Nel beamline loop ogni action dipende dalla precedente observation.
+In the beamline loop every action depends on the previous observation.
 
-Questo ricorda che:
+This is a reminder that:
 > **not all science should be parallelized just because parallelism is available.**
 
-Per LEGEND:
+For LEGEND:
 - paper reads can fan out;
 - path-dependent local experiment loops often cannot.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### X. Scientific unit type determines parallelism strategy
 
-`llm4xray` chiarisce tre casi:
+`llm4xray` clarifies three cases:
 
 ```text
 independent papers
@@ -7934,57 +7938,57 @@ independent benchmark trajectories
 → replicated parallel runs
 ```
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### Y. On-demand evidence access is more important than global context
 
-Per un futuro Reader:
+For a future Reader:
 ```text
 Scientist receives bounded task
 → asks for exact source surfaces when needed
 ```
 
-anziché caricare l'intero corpus.
+instead of loading the entire corpus.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### Z. Architecture value may come more from scientific substrate than agent wrapper
 
-La pubblicazione stessa non introduce un nuovo agent algorithm.
+The publication itself does not introduce a new agent algorithm.
 
-Il valore deriva molto da:
+The value derives largely from:
 - simulator;
 - scientific tools;
 - multimodal observations;
 - evaluator.
 
-Per LEGEND:
+For LEGEND:
 > **benchmark the harness/substrate, not only the prompt/persona architecture.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
-## 98.2 Cosa llm4xray indebolisce o lascia unresolved
+## 98.2 What llm4xray weakens or leaves unresolved
 
 ### Multi-agent hierarchy
-Non necessaria per il suo scientific success.
+Not necessary for its scientific success.
 
-**Stato:** WEAKER / likely reject as default.
+**State:** WEAKER / likely reject as default.
 
 ### Permanent specialists
-Non supportati.
+Not supported.
 
-**Stato:** WEAKER.
+**State:** WEAKER.
 
 ### Agent delegation for calculations
-Fortemente indebolita.
+Strongly weakened.
 
-**Stato:** REJECT.
+**State:** REJECT.
 
 ### Process-local scientific memory
 **REJECT.**
@@ -7996,14 +8000,14 @@ Fortemente indebolita.
 **REJECT as production default.**
 
 ### Literature/corpus capabilities
-Praticamente assenti; la repo non informa direttamente:
+Practically absent; the repo does not directly inform:
 - evidence packet;
 - corpus completeness;
 - literature review.
 
-**Stato:** NO SUPPORT / do not infer.
+**State:** NO SUPPORT / do not infer.
 
-# 99. Aggiornamento del disegno incrementale dopo tredici review
+# 99. Update of the incremental design after thirteen reviews
 
 ```text
 GLOBAL SCIENTIFIC RUNTIME
@@ -8044,7 +8048,7 @@ STRUCTURED RESULT
 INDEPENDENT EVALUATOR / REVIEW
 ```
 
-# 100. Parallelism architecture — aggiornamento dopo llm4xray
+# 100. Parallelism architecture — update after llm4xray
 
 ```text
 INDEPENDENT CORPUS UNITS
@@ -8059,7 +8063,7 @@ RELIABILITY BENCHMARK
 
 This three-way distinction should remain explicit.
 
-# 101. Benchmark architecture — aggiornamento dopo llm4xray
+# 101. Benchmark architecture — update after llm4xray
 
 Potential LEGEND Reader benchmark:
 
@@ -8087,7 +8091,7 @@ Important metrics:
 - tool-call cost;
 - context sensitivity.
 
-# 102. Capability architecture — aggiornamento dopo llm4xray
+# 102. Capability architecture — update after llm4xray
 
 Target:
 
@@ -8111,9 +8115,9 @@ unrestricted execute_code/call_method
 
 except sandboxed experimental contexts.
 
-# 103. Cumulative pattern ledger — aggiornamento dopo llm4xray
+# 103. Cumulative pattern ledger — update after llm4xray
 
-| Pattern | Stato cumulativo dopo llm4xray |
+| Pattern | Cumulative state after llm4xray |
 |---|---|
 | One strong Scientist owns bounded local loop | **VERY STRONG / ADOPT CANDIDATE** |
 | Tool-first specialization | **VERY STRONG** |
@@ -8183,13 +8187,13 @@ except sandboxed experimental contexts.
 
 # 106. Review 14 — AI-Scientist-v2
 
-Repository analizzata: `SakanaAI/AI-Scientist-v2`
+Analysed repository: `SakanaAI/AI-Scientist-v2`
 
-## 106.1 Nuovi spunti utili per gli Scientist LEGEND
+## 106.1 New useful ideas for the LEGEND Scientists
 
 ### A. Ephemeral equivalent workers around durable scientific objects
 
-Il pattern più forte di AI-Scientist-v2 è:
+The strongest pattern of AI-Scientist-v2 is:
 
 ```text
 persistent task/result lineage
@@ -8199,53 +8203,53 @@ persistent task/result lineage
 → deterministic fan-in
 ```
 
-Il worker non è l'unità scientifica durevole. Lo sono:
+The worker is not the durable scientific unit. These are:
 
 - Node;
 - Journal;
 - stage;
 - parent-child lineage.
 
-Per LEGEND:
+For LEGEND:
 > **Scientist identity should be disposable; scientific task/result identity should be durable.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### B. Horizontal parallelism with bounded equivalent workers
 
-`ParallelAgent` usa `ProcessPoolExecutor(max_workers=N)` e workers equivalenti.
+`ParallelAgent` uses `ProcessPoolExecutor(max_workers=N)` and equivalent workers.
 
-Questo è una delle implementazioni più concrete del pattern:
+This is one of the most concrete implementations of the pattern:
 
 ```text
 ScientistPool(size=N)
 ```
 
-anche se il task nativo è experiment-tree node e non paper.
+even though the native task is an experiment-tree node and not a paper.
 
-Per LEGEND:
+For LEGEND:
 > **the mechanical pool pattern is reusable even if the scientific work unit changes from experiment node to paper/evidence task.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### C. N is deployment policy, not role semantics
 
-`num_workers` è configurabile e limitato dalle GPU disponibili.
+`num_workers` is configurable and limited by the available GPUs.
 
-Questo rafforza:
+This reinforces:
 > **N should be runtime/deployment policy, not a semantic property of Scientist role.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### D. Bounded tree search
 
-AI-Scientist-v2 evita branch explosion con:
+AI-Scientist-v2 avoids branch explosion with:
 
 - `num_workers`;
 - `num_drafts`;
@@ -8254,20 +8258,20 @@ AI-Scientist-v2 evita branch explosion con:
 - execution timeouts;
 - `num_seeds`.
 
-Questo è molto importante.
+This is very important.
 
-Per LEGEND:
+For LEGEND:
 > **scientific branching may exist, but breadth/depth/budget must be explicit and bounded.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### E. Independent draft roots for diversity
 
-Multiple draft roots permettono exploration diversity senza creare permanent teams.
+Multiple draft roots allow exploration diversity without creating permanent teams.
 
-Per LEGEND questo può ispirare:
+For LEGEND this can inspire:
 
 ```text
 high-value hypothesis task
@@ -8275,15 +8279,15 @@ high-value hypothesis task
 → compare / retain diverse survivors
 ```
 
-Non per ogni paper.
+Not for every paper.
 
-**Stato:** STRONGER / BENCHMARK.
+**State:** STRONGER / BENCHMARK.
 
 ---
 
 ### F. Selective replication after candidate importance is established
 
-Il best node viene poi sottoposto a multi-seed evaluation.
+The best node is then subjected to multi-seed evaluation.
 
 Pattern:
 
@@ -8293,23 +8297,23 @@ many cheap candidates
 → replicate important candidate
 ```
 
-Per LEGEND:
+For LEGEND:
 > **redundancy should often be selective and importance-triggered, not universal.**
 
-Applicazioni:
+Applications:
 - high-impact paper double read;
 - major mechanistic claim;
 - computational hypothesis.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### G. Real execution validates computational proposals
 
-Generated Python viene realmente eseguito.
+Generated Python is actually executed.
 
-Questo rafforza fortemente:
+This strongly reinforces:
 
 ```text
 proposed computation
@@ -8317,16 +8321,16 @@ proposed computation
 executed computation
 ```
 
-Per LEGEND:
+For LEGEND:
 > **computational claims should derive from actual execution artifacts, not LLM-described results.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### H. Raw result vs interpretation separated in persistent state
 
-Il sistema conserva:
+The system keeps:
 
 - code;
 - terminal output;
@@ -8334,47 +8338,47 @@ Il sistema conserva:
 - metric;
 - plot;
 
-separatamente da:
+separately from:
 
 - `analysis`;
 - VLM interpretation;
 - summaries.
 
-Questo è un pattern scientifico molto forte.
+This is a very strong scientific pattern.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### I. Node/Journal lineage
 
-Parent-child lineage rende esplicito come un candidate scientifico evolve.
+Parent-child lineage makes explicit how a scientific candidate evolves.
 
-Per LEGEND:
+For LEGEND:
 - hypothesis refinement;
 - computation variants;
 - alternative mechanism trajectories;
 
-possono usare una lineage simile.
+can use a similar lineage.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### J. Centralized anti-duplication before parallel execution
 
-Hyperparameter/ablation ideas vengono tracciate centralmente per evitare duplicazioni.
+Hyperparameter/ablation ideas are tracked centrally to avoid duplication.
 
-Per LEGEND:
+For LEGEND:
 > **dedup scientific work units before dispatching expensive workers.**
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ---
 
 ### K. Stage-local context
 
-Workers ricevono:
+Workers receive:
 
 - current task;
 - stage;
@@ -8382,46 +8386,46 @@ Workers ricevono:
 - memory summary;
 - relevant metric.
 
-Non tutto il global history.
+Not the whole global history.
 
-Questo converge fortemente con ATHENA, ARA, ResearchOS, Scholar Loop.
+This converges strongly with ATHENA, ARA, ResearchOS, Scholar Loop.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### L. Hierarchical summaries reduce context burden
 
-Journal summary + stage summaries + filtered writeup context sono una forma di fan-in gerarchico.
+Journal summary + stage summaries + filtered writeup context are a form of hierarchical fan-in.
 
-Per LEGEND:
+For LEGEND:
 > **large corpus synthesis should operate on structured intermediate summaries/evidence packets, not raw whole-corpus context.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### M. VLM feedback on scientific plots
 
-La repo usa VLM per interpretare experiment plots.
+The repo uses a VLM to interpret experiment plots.
 
-Questo rafforza:
+This reinforces:
 > **visual scientific evidence should be independently inspectable by a vision-capable reasoning step.**
 
-Per il Reader:
+For the Reader:
 - figures;
 - panels;
 - plots;
 
-devono essere first-class.
+must be first-class.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### N. PDF figure/caption review already exists—but only for generated manuscript
 
-La repo mostra un pattern che può essere rewired:
+The repo shows a pattern that can be rewired:
 
 ```text
 PDF
@@ -8430,38 +8434,38 @@ PDF
 → caption/reference review
 ```
 
-Per LEGEND può diventare:
+For LEGEND it can become:
 ```text
 source paper PDF
 → figure extraction
 → Scientist/VLM scientific interpretation
 ```
 
-**Stato:** STRONGER / REUSE PATTERN, not native source evidence.
+**State:** STRONGER / REUSE PATTERN, not native source evidence.
 
 ---
 
 ### O. Fresh manuscript reviewer
 
-Final writer e reviewer sono separati.
+Final writer and reviewer are separate.
 
-Questo rafforza:
+This reinforces:
 > **fresh final review after synthesis is useful, but must reopen source evidence if the guarantee is evidence validity.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### P. Reviewer of prose ≠ evidence verifier
 
-La repo rende molto chiara questa distinzione:
+The repo makes this distinction very clear:
 
 ```text
 generated manuscript
 → critic
 ```
 
-non equivale a:
+is not equivalent to:
 
 ```text
 claim
@@ -8469,7 +8473,7 @@ claim
 → verify support
 ```
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
@@ -8483,92 +8487,92 @@ Feedback/VLM:
 
 This is much stronger than literature-side validation.
 
-Per LEGEND:
+For LEGEND:
 > **extend execution-backed truth boundaries to every modality where deterministic validation is possible.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### R. Fixed staged specialization does not imply permanent actor identity
 
-Ideation, feedback, VLM, citations, writeup, review sono task-scoped functions.
+Ideation, feedback, VLM, citations, writeup, review are task-scoped functions.
 
-Per LEGEND:
+For LEGEND:
 > **specialization should remain ephemeral unless persistent identity adds measurable scientific value.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### S. Parallel workers do not claim tasks from a durable queue
 
-Il manager centralmente seleziona e `submit()`.
+The manager centrally selects and `submit()`.
 
-Questo è utile ma non sufficiente per corpus scale.
+This is useful but not sufficient for corpus scale.
 
-Per LEGEND:
+For LEGEND:
 > **paper Scientist pool still needs atomic READY→CLAIMED semantics.**
 
-**Stato:** STRONGER BUILD requirement.
+**State:** STRONGER BUILD requirement.
 
 ---
 
 ### T. Central manager assignment may become fan-in bottleneck
 
-Il sistema ha central Journal/manager selection.
+The system has central Journal/manager selection.
 
 A 500/5000 papers:
 > **central selection/fan-in can saturate before worker pool.**
 
-Questo converge con il nostro bottleneck hypothesis.
+This converges with our bottleneck hypothesis.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### U. Selective branch survival can erase minority science
 
-Branches non best possono essere:
+Non-best branches can be:
 - deprioritized;
 - compressed;
 - omitted from writeup.
 
-Per LEGEND:
+For LEGEND:
 > **negative/minority evidence must survive even if its producing trajectory loses ranking.**
 
-**Stato:** VERY STRONG requirement.
+**State:** VERY STRONG requirement.
 
 ---
 
 ### V. Citation search/abstract layer is discovery-only
 
-Semantic Scholar fornisce abstract-level support.
+Semantic Scholar provides abstract-level support.
 
-Per LEGEND:
+For LEGEND:
 > **abstract-level retrieval is excellent for discovery and novelty search, not for bounded corpus evidence.**
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### W. Citation existence ≠ claim support
 
-La repo può produrre polished manuscript + BibTeX, ma senza source-grounded verification.
+The repo can produce a polished manuscript + BibTeX, but without source-grounded verification.
 
-Questo rafforza una convergenza ormai assoluta.
+This reinforces a convergence by now absolute.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### X. Checkpoint writing is useful but restore semantics must be proven
 
-`checkpoint.pkl` e `manager.pkl` vengono scritti.
+`checkpoint.pkl` and `manager.pkl` are written.
 
-Ma full fresh-process resume non è dimostrato nel trace.
+But full fresh-process resume is not demonstrated in the trace.
 
-Per LEGEND:
+For LEGEND:
 > **checkpoint existence ≠ recovery guarantee.**
 
 Need:
@@ -8579,33 +8583,33 @@ kill process
 → same semantic state
 ```
 
-**Stato:** VERY STRONG / BENCHMARK.
+**State:** VERY STRONG / BENCHMARK.
 
 ---
 
 ### Y. Run-directory persistence is durable but not canonical portability
 
-Experiment artifacts sopravvivono su disk, ma non diventano automaticamente portable scientific state.
+Experiment artifacts survive on disk, but do not automatically become portable scientific state.
 
-Per LEGEND:
+For LEGEND:
 > **durable run folder should be exportable/replayable independently of local runtime.**
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### Z. Bounded delegation is preferable to recursive free-form agent trees
 
-AI-Scientist-v2 ha una delegated tree, ma hard-bounded.
+AI-Scientist-v2 has a delegated tree, but hard-bounded.
 
-Questo è un buon compromesso:
+This is a good compromise:
 > **allow bounded branch exploration only where the scientific search space benefits.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
-## 106.2 Cosa AI-Scientist-v2 indebolisce o lascia unresolved
+## 106.2 What AI-Scientist-v2 weakens or leaves unresolved
 
 ### Fixed worker count as scientific design
 **REJECT.** N should remain parametric/deployment-controlled.
@@ -8625,7 +8629,7 @@ Questo è un buon compromesso:
 ### Best-path-only memory
 **WEAKER; minority/negative trajectories must persist.**
 
-# 107. Aggiornamento del disegno incrementale dopo quattordici review
+# 107. Update of the incremental design after fourteen reviews
 
 ```text
 DURABLE SCIENTIFIC TASK STORE
@@ -8666,7 +8670,7 @@ SELECTIVE REPLICATION / REVIEW
 HIERARCHICAL SYNTHESIS
 ```
 
-# 108. Replication architecture — aggiornamento dopo AI-Scientist-v2
+# 108. Replication architecture — update after AI-Scientist-v2
 
 Three distinct redundancy regimes:
 
@@ -8683,7 +8687,7 @@ C. independent scientific validation
 
 These must not be conflated.
 
-# 109. Worker architecture — aggiornamento
+# 109. Worker architecture — update
 
 Target Scientist worker:
 
@@ -8699,9 +8703,9 @@ optional parent lineage
 
 No permanent Scientist name is scientifically required.
 
-# 110. Cumulative pattern ledger — aggiornamento dopo AI-Scientist-v2
+# 110. Cumulative pattern ledger — update after AI-Scientist-v2
 
-| Pattern | Stato cumulativo dopo AI-Scientist-v2 |
+| Pattern | Cumulative state after AI-Scientist-v2 |
 |---|---|
 | Ephemeral equivalent worker pool | **VERY STRONG / ADOPT CANDIDATE** |
 | Durable work identity in task/result object | **VERY STRONG** |
@@ -8774,134 +8778,134 @@ No permanent Scientist name is scientifically required.
 
 # 113. Review 15 — OpenScientist
 
-Repository analizzata: `openscientist-io/openscientist`
+Analysed repository: `openscientist-io/openscientist`
 
 ## New Scientist patterns
 
 ### 1. One strong interchangeable General Scientist
 Canonical OpenScientist runs one scientific producer per job, with tools, skills, persistent state and iterative hypothesis-driven work.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### 2. Skills-before-actors
 Genomics, metabolomics, data science, structural biology, hypothesis generation, prioritization, result interpretation and stopping criteria are skills/tools around the same generalist rather than permanent scientific identities.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### 3. Provider ≠ harness
 `AbstractAgent`/factory separate scientific role from model/provider/runtime harness (Claude Code, Codex, OMP).
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### 4. Persistent KnowledgeState
 Hypotheses, findings, literature, analysis logs, iteration summaries, feedback and consensus survive outside conversation.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### 5. Structured hypotheses and negative outcomes
 Hypotheses have durable status such as pending/testing/supported/rejected.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### 6. Evidence ≠ biological interpretation
 Findings distinguish at least `evidence` from `biological_interpretation`.
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ### 7. Corpus transport ≠ corpus execution
 OpenScientist can accept/copy all 50 files and persist metadata, but this does not create paper tasks, read receipts, or a completion denominator.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### 8. Document access ≠ deep-reading proof
 PyMuPDF reading exists, but invocation is optional and there is no per-page/per-surface completion record.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### 9. 100k-character truncation is incompatible with exhaustive corpus mode
 Truncation is disclosed but not automatically repaired/chunked.
 
-**Stato:** REJECT for corpus completeness.
+**State:** REJECT for corpus completeness.
 
 ### 10. Parser quality must be explicit
 No native OCR fallback means scanned/image PDFs can degrade while the job continues.
 
-**Stato:** VERY STRONG requirement.
+**State:** VERY STRONG requirement.
 
 ### 11. Figure/table/supplement access ≠ completeness
 Selected surfaces can be inspected through tools/code, but there is no deterministic all-surface inventory/gate.
 
-**Stato:** CRITICAL BUILD requirement.
+**State:** CRITICAL BUILD requirement.
 
 ### 12. Warning-only citation mismatch is unsafe
 Abstract citation matching can return mismatch/unchecked while the finding remains admitted.
 
-**Stato:** REJECT.
+**State:** REJECT.
 
 ### 13. Literal citation matching remains useful as a cheap pre-gate
 Exact/normalized abstract substring validation is a low-cost deterministic check, but not semantic evidence verification.
 
-**Stato:** KEEP as mechanical pre-gate.
+**State:** KEEP as mechanical pre-gate.
 
 ### 14. Same-agent synthesis is efficient but correlated
 The same Discovery Agent reads, hypothesizes, interprets, records and synthesizes.
 
-**Stato:** KEEP for low-risk/exploratory mode; not universal high-rigor validation.
+**State:** KEEP for low-risk/exploratory mode; not universal high-rigor validation.
 
 ### 15. Real computational loop
 `hypothesis → code → isolated executor → raw output → interpretation → hypothesis update`.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### 16. Raw computation ≠ interpretation
 Code/output/plots/logs are separable from biological interpretation.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### 17. Dynamic skill lifecycle
 `SkillSyncScheduler` supports startup/periodic sync, SHA cache, rate limits, persisted error state and forced sync.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### 18. Context reset with durable-state reconstruction
 Scientific continuity can survive runtime/session reset because persisted state is re-injected.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### 19. On-demand evidence access
 Documents and PubMed are queried as needed rather than loading the whole corpus into context.
 
-**Stato:** VERY STRONG, but Discovery-mode strength only unless paired with deterministic corpus tasks.
+**State:** VERY STRONG, but Discovery-mode strength only unless paired with deterministic corpus tasks.
 
 ### 20. Whole-job concurrency ≠ ScientistPool
 `max_concurrent` runs independent jobs, not multiple Scientists over one shared scientific task graph.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### 21. Honest restart cancellation
 Stale running jobs are cancelled after service restart instead of being falsely called resumable.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### 22. Persistence ≠ resumability
 DB/files can survive while the active scientific process cannot resume.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### 23. Artifact freshness check
 Report generation verifies a fresh artifact was actually written and retries boundedly.
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ### 24. Transcript normalization
 Cross-harness runtime traces are normalized, useful for audit, Metacognition and benchmarking.
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ### 25. Report regeneration ≠ incremental scientific update
 A completed job can regenerate a report from prior state, but there is no native `+5 papers → affected claims → selective reopen` loop.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ## Patterns strengthened
 
@@ -9034,7 +9038,7 @@ FILE PRESENT
 
 # 114. Cumulative Pattern Ledger — delta after OpenScientist
 
-| Pattern | Stato cumulativo |
+| Pattern | Cumulative state |
 |---|---|
 | One strong interchangeable General Scientist | **VERY STRONG / ADOPT CANDIDATE** |
 | Skills-before-actors | **VERY STRONG** |
@@ -9100,29 +9104,29 @@ FILE PRESENT
 
 # 121. Review 16 — BioDSA / DeepEvidence
 
-Repository analizzata: `RyanWangZf/BioDSA` — componente `DeepEvidence`
+Analysed repository: `RyanWangZf/BioDSA` — `DeepEvidence` component
 
-## 121.1 Nuovi spunti utili per gli Scientist LEGEND
+## 121.1 New useful ideas for the LEGEND Scientists
 
 ### A. Breadth-vs-depth specialization
-DeepEvidence implementa due modalità scientifiche distinte:
+DeepEvidence implements two distinct scientific modes:
 
 ```text
 BFRS/BFS = broad search
 DFRS/DFS = deep search
 ```
 
-Questa è una specializzazione utile perché cambia davvero la strategia di ricerca, non solo il nome del ruolo.
+This is a useful specialisation because it really changes the search strategy, not only the name of the role.
 
-Per LEGEND:
+For LEGEND:
 > **breadth/depth can be explicit task modes of an otherwise common Scientist contract.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### B. Focused delegation contract
-L'Orchestrator delega tramite:
+The Orchestrator delegates through:
 
 ```text
 search_target
@@ -9130,46 +9134,46 @@ search_target
 + search/action budget
 ```
 
-Questo produce child context stretto e task-local.
+This produces a narrow, task-local child context.
 
-Per LEGEND:
+For LEGEND:
 > **subanalysis delegation should pass a narrow scientific objective and capability allowlist, not the whole global context.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### C. Bounded delegation
-BFRS/DFRS sono limitati da round/action budgets.
+BFRS/DFRS are limited by round/action budgets.
 
-Questo rafforza:
+This reinforces:
 > **scientific delegation can remain useful without becoming recursive or unbounded.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### D. Ephemeral specialist modes, not permanent identities
-BFRS/DFRS sono invocazioni temporanee e non attori scientifici persistenti.
+BFRS/DFRS are temporary invocations and not persistent scientific actors.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### E. Retrieval/tool substrate contributes much of the scientific power
-PubMed/PMC/PubTator e i database gene/disease/drug/target/pathway/compound/variant/trials rappresentano una parte enorme del valore scientifico.
+PubMed/PMC/PubTator and the gene/disease/drug/target/pathway/compound/variant/trials databases represent a huge part of the scientific value.
 
-Per LEGEND:
+For LEGEND:
 > **benchmark retrieval/tool substrate separately from orchestration/persona quality.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### F. Tool-level parallelism ≠ Scientist-level parallelism
-Alcuni tool usano batching/threading, ma DeepEvidence stesso resta sostanzialmente sequenziale.
+Some tools use batching/threading, but DeepEvidence itself remains substantially sequential.
 
-Questa distinzione è fondamentale:
+This distinction is fundamental:
 
 ```text
 parallel API retrieval
@@ -9177,12 +9181,12 @@ parallel API retrieval
 parallel scientific reasoning workers
 ```
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### G. Single sequential Orchestrator is a scientific throughput bottleneck
-Il path nativo è:
+The native path is:
 
 ```text
 Orchestrator
@@ -9191,56 +9195,56 @@ Orchestrator
 → Orchestrator
 ```
 
-e `parallel_tool_calls=False`.
+and `parallel_tool_calls=False`.
 
-Per 500/5000 papers:
+For 500/5000 papers:
 > **the reasoning control path saturates before the retrieval substrate.**
 
-**Stato:** VERY STRONG scaling concern.
+**State:** VERY STRONG scaling concern.
 
 ---
 
 ### H. Search-driven deep research ≠ bounded corpus execution
-DeepEvidence parte da una scientific question e cerca ciò che ritiene rilevante.
+DeepEvidence starts from a scientific question and searches for what it considers relevant.
 
-Non crea:
+It does not create:
 - one task per supplied paper;
 - 50/50 denominator;
 - paper ownership/completion.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### I. Generic framework capability must not be credited to native workflow
-BioDSA possiede `ReadPdfTool`/`ReadImageTool`, ma DeepEvidence non li espone nel tool mapping ispezionato.
+BioDSA has `ReadPdfTool`/`ReadImageTool`, but DeepEvidence does not expose them in the inspected tool mapping.
 
-Questa è un'importante regola metodologica:
+This is an important methodological rule:
 > **framework-level capability ≠ component-native capability unless wired into the actual execution trace.**
 
-**Stato:** VERY STRONG benchmark discipline.
+**State:** VERY STRONG benchmark discipline.
 
 ---
 
 ### J. Filtered passage retrieval is not full-paper reading
-`FetchPaperContentTool` filtra contenuto in base a keywords/regex e restituisce contesto locale.
+`FetchPaperContentTool` filters content on the basis of keywords/regex and returns local context.
 
-È efficiente per search mode, ma:
+It is efficient for search mode, but:
 > **selected passages are not equivalent to exhaustive inspection.**
 
-**Stato:** REJECT equivalence in corpus mode.
+**State:** REJECT equivalence in corpus mode.
 
 ---
 
 ### K. Evidence graph is useful as derived research memory
-Il graph JSONL/BM25 permette:
+The JSONL/BM25 graph allows:
 - entity/relation memory;
 - retrieval;
 - within-run association.
 
-Questo è utile come derived memory.
+This is useful as derived memory.
 
-**Stato:** STRONGER / KEEP as derived layer.
+**State:** STRONGER / KEEP as derived layer.
 
 ---
 
@@ -9252,7 +9256,7 @@ Entity(name, entity_type, observations)
 Relation(from_entity, to_entity, relation_type)
 ```
 
-manca:
+missing:
 - mandatory provenance;
 - exact locators;
 - epistemic type;
@@ -9260,170 +9264,170 @@ manca:
 - claim object;
 - contradiction object.
 
-Per LEGEND:
+For LEGEND:
 > **a convenient research graph should not become canonical evidence state unless these guarantees are structural.**
 
-**Stato:** REJECT as canonical truth.
+**State:** REJECT as canonical truth.
 
 ---
 
 ### M. Prompt-only provenance is insufficient
-Il prompt chiede provenance, ma schema non la rende obbligatoria.
+The prompt asks for provenance, but the schema does not make it mandatory.
 
-**Stato:** REJECT as guarantee.
+**State:** REJECT as guarantee.
 
 ---
 
 ### N. Default graph reset is good for isolated benchmarks, bad for continuous science
-`go()` default clearisce la graph cache.
+`go()` clears the graph cache by default.
 
-Questo è utile per clean-run evaluation, ma distruttivo per continuous knowledge accumulation.
+This is useful for clean-run evaluation, but destructive for continuous knowledge accumulation.
 
-Per LEGEND:
+For LEGEND:
 > **fresh benchmark mode and persistent scientific-memory mode should be separate explicit policies.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### O. Graph reuse ≠ incremental scientific update
-Impostare `clear_evidence_graph_cache=False` conserva memory, ma non produce:
+Setting `clear_evidence_graph_cache=False` preserves memory, but does not produce:
 - new-paper delta;
 - impacted-claim analysis;
 - structured reopen logic.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### P. Cross-study reasoning is strong, but provenance-bearing inference is weak
-L'Orchestrator può creare collegamenti scientifici sofisticati tra fonti.
+The Orchestrator can create sophisticated scientific links between sources.
 
-Ma l'inferenza non diventa un object con mandatory support edges.
+But the inference does not become an object with mandatory support edges.
 
-Per LEGEND:
+For LEGEND:
 > **model-level cross-paper reasoning is valuable only if the resulting inference remains addressable to its evidence.**
 
-**Stato:** VERY STRONG requirement.
+**State:** VERY STRONG requirement.
 
 ---
 
 ### Q. SUPPORTS/REFUTES/INCONCLUSIVE relations are useful but not enough
-Il prompt incoraggia relazioni di evidence polarity.
+The prompt encourages evidence-polarity relations.
 
-Questo è utile e converge con DisMech/ResearchOS.
+This is useful and converges with DisMech/ResearchOS.
 
-Ma polarity alone non sostituisce:
+But polarity alone does not replace:
 - evidence packet;
 - epistemic type;
 - source locator.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ---
 
 ### R. Static KB→tool mapping is simple and robust
-DeepEvidence usa una map esplicita tra knowledge-base types e tool wrappers.
+DeepEvidence uses an explicit map between knowledge-base types and tool wrappers.
 
-Questo è meno flessibile di ATHENA Tool_RAG ma anche più deterministicamente ispezionabile.
+This is less flexible than ATHENA Tool_RAG but also more deterministically inspectable.
 
-Per LEGEND:
+For LEGEND:
 > **static registry + dynamic selection may be preferable to unconstrained semantic tool discovery for core biomedical capabilities.**
 
-**Stato:** BENCHMARK / design option.
+**State:** BENCHMARK / design option.
 
 ---
 
 ### S. Capability allowlist per task is useful
-L'Orchestrator/subagent riceve selected knowledge bases.
+The Orchestrator/subagent receives selected knowledge bases.
 
-Questo è un buon compromise tra:
+This is a good compromise between:
 - flexibility;
 - reproducibility;
 - capability sprawl.
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ---
 
 ### T. Code execution belongs to capability layer
-Python/R sandbox è tool substrate, non Computational Scientist identity.
+The Python/R sandbox is tool substrate, not a Computational Scientist identity.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### U. Token telemetry is first-class
-DeepEvidence accumula provider-reported input/output token usage anche attraverso subgraphs.
+DeepEvidence accumulates provider-reported input/output token usage also across subgraphs.
 
-Questo è essenziale per il nostro futuro ablation benchmark.
+This is essential for our future ablation benchmark.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### V. Real token cost can be very high even for bounded deep research
-Il tutorial riportato nel dossier mostra ~150k tokens per un singolo example run.
+The tutorial reported in the dossier shows ~150k tokens for a single example run.
 
-Lezione:
+Lesson:
 > **scientific depth must be benchmarked against token-normalized yield, not only qualitative output quality.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### W. Concise child returns reduce context, but can lose provenance
-BFRS/DFRS restituiscono branch summaries compatti.
+BFRS/DFRS return compact branch summaries.
 
-Questo è buono per parent context, ma:
+This is good for the parent context, but:
 > **fan-in should ideally be structured evidence/results + concise synthesis, not only prose compression.**
 
-**Stato:** VERY STRONG requirement.
+**State:** VERY STRONG requirement.
 
 ---
 
 ### X. No independent evidence verifier
-Nessun actor riapre la source per validare claim→support.
+No actor reopens the source to validate claim→support.
 
-**Stato:** ABSENT / selective layer still required.
+**State:** ABSENT / selective layer still required.
 
 ---
 
 ### Y. No hostile reviewer
-Nessun fresh critic cerca overclaim, alternatives, missing controls, contradictions.
+No fresh critic looks for overclaim, alternatives, missing controls, contradictions.
 
-**Stato:** ABSENT / selective layer still required.
+**State:** ABSENT / selective layer still required.
 
 ---
 
 ### Z. Sandbox degradation must not silently change guarantees
-Se sandbox manca/dies, code execution può fallback local Python.
+If the sandbox is missing/dies, code execution can fall back to local Python.
 
-Questo migliora resilience ma cambia isolation guarantee.
+This improves resilience but changes the isolation guarantee.
 
-Per LEGEND:
+For LEGEND:
 > **capability degradation that changes safety/reproducibility must be explicit policy state.**
 
-**Stato:** VERY STRONG / HARDEN.
+**State:** VERY STRONG / HARDEN.
 
 ---
 
 ### AA. Corrupted graph-line skip is a dangerous silent degradation
-Invalid JSONL lines possono essere ignorate dal loader.
+Invalid JSONL lines can be ignored by the loader.
 
-Per scientific state:
+For scientific state:
 > **corrupt durable state must not silently disappear.**
 
-**Stato:** REJECT.
+**State:** REJECT.
 
 ---
 
 ### AB. Auto-created placeholder entity can mask data inconsistency
 Relation targeting missing entity may create placeholder entity.
 
-Questo è convenient, ma canonical science should prefer explicit unresolved/inconsistent state.
+This is convenient, but canonical science should prefer explicit unresolved/inconsistent state.
 
-**Stato:** HARDEN / BENCHMARK.
+**State:** HARDEN / BENCHMARK.
 
 ---
 
@@ -9559,7 +9563,7 @@ Important:
 
 # 122. Cumulative Pattern Ledger — delta after BioDSA/DeepEvidence
 
-| Pattern | Stato cumulativo |
+| Pattern | Cumulative state |
 |---|---|
 | Breadth/depth Scientist modes | **VERY STRONG / ADOPT CANDIDATE** |
 | Focused delegation contract | **VERY STRONG** |
@@ -9622,13 +9626,13 @@ Important:
 
 # 124. Review 17 — Autoresearch
 
-Repository analizzata: `hugoferreira/autoresearch`
+Analysed repository: `hugoferreira/autoresearch`
 
-## 124.1 Nuovi spunti utili per gli Scientist LEGEND
+## 124.1 New useful ideas for the LEGEND Scientists
 
 ### A. Evidence-producing kernel instead of narrative evidence
 
-Autoresearch impone una distinzione estremamente forte:
+Autoresearch imposes an extremely strong distinction:
 
 ```text
 Hypothesis
@@ -9638,43 +9642,43 @@ Hypothesis
 → Conclusion
 ```
 
-L'`Observation` non è prose inventata dall'agent: è prodotta da un instrument.
+The `Observation` is not prose invented by the agent: it is produced by an instrument.
 
-Per LEGEND Reader il trasferimento più importante è:
+For the LEGEND Reader the most important transfer is:
 
 > **EvidencePacket should be to literature what Observation is to computational experiments: a constrained, source-bound evidence object that cannot be hand-waved into existence by prose.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### B. Content-addressed raw artifacts
 
-Autoresearch conserva evidence artifacts con SHA/path/bytes/MIME.
+Autoresearch keeps evidence artifacts with SHA/path/bytes/MIME.
 
-Per LEGEND:
+For LEGEND:
 - source PDF/full text;
 - rendered figure/panel;
 - extracted table;
 - computational outputs;
 
-dovrebbero essere content-addressed quando load-bearing.
+should be content-addressed when load-bearing.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### C. Candidate/baseline provenance is exact
 
-La repo lega observation a:
+The repo ties the observation to:
 - candidate ref/SHA;
 - baseline SHA;
 - worktree;
 - instrument.
 
-Questo è un modello forte di provenance.
+This is a strong provenance model.
 
-Per letteratura l'analogo è:
+For literature the analogue is:
 ```text
 claim
 → exact source artifact/hash
@@ -9682,28 +9686,28 @@ claim
 → exact extracted evidence
 ```
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### D. Strict supported→inconclusive firewall
 
-Se evidence quantitativa non raggiunge i criteri, il sistema forza `inconclusive`.
+If quantitative evidence does not meet the criteria, the system forces `inconclusive`.
 
-Questo è uno dei pattern epistemici più forti del corpus.
+This is one of the strongest epistemic patterns in the corpus.
 
-Per LEGEND:
+For LEGEND:
 > **when minimum proof conditions are not met, the system should downgrade to UNVERIFIED / INCONCLUSIVE rather than let prose upgrade the claim.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### E. First-class INCONCLUSIVE
 
-Autoresearch non forza binary support/refute.
+Autoresearch does not force binary support/refute.
 
-Per letteratura questo suggerisce:
+For literature this suggests:
 ```text
 SUPPORTED
 REFUTED
@@ -9711,40 +9715,40 @@ INCONCLUSIVE
 UNVERIFIED
 ```
 
-come stati distinti.
+as distinct states.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### F. Fresh independent gate reviewer
 
-Il reviewer:
-- parte fresh;
-- non riceve producer reasoning;
-- riapre raw evidence;
-- può downgrade/reject.
+The reviewer:
+- starts fresh;
+- does not receive producer reasoning;
+- reopens raw evidence;
+- can downgrade/reject.
 
-Questo è probabilmente uno dei migliori reviewer patterns del corpus.
+This is probably one of the best reviewer patterns in the corpus.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### G. Reviewer cannot upgrade without new evidence
 
-Asimmetria importante:
+Important asymmetry:
 > **review may reject/downgrade, but must not create a stronger scientific claim from the same evidence.**
 
-Questo riduce false-positive escalation.
+This reduces false-positive escalation.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### H. Anti-Goodharting scientific review
 
-Il reviewer cerca:
+The reviewer looks for:
 - gaming;
 - mechanism mismatch;
 - side effects;
@@ -9752,20 +9756,20 @@ Il reviewer cerca:
 - baseline drift;
 - environment divergence.
 
-Per LEGEND biomedicale l'analogo è:
+For biomedical LEGEND the analogue is:
 - surrogate evidence mistaken for mechanism;
 - model-system artifacts;
 - assay confounds;
 - causal overreach;
 - translational overclaim.
 
-**Stato:** VERY STRONG / ADAPT.
+**State:** VERY STRONG / ADAPT.
 
 ---
 
 ### I. Frozen task-specific child context
 
-`.autoresearch-brief.json` contiene solo:
+`.autoresearch-brief.json` contains only:
 - Goal;
 - Hypothesis;
 - Experiment;
@@ -9773,95 +9777,95 @@ Per LEGEND biomedicale l'analogo è:
 - instrument contracts;
 - forbidden changes.
 
-Questo è un eccellente handoff primitive.
+This is an excellent handoff primitive.
 
-Per LEGEND:
+For LEGEND:
 > **child Scientist / specialist should receive a frozen authoritative task packet, not mutable global conversation history.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### J. Fresh non-recursive one-cycle producer
 
-L'orchestrator esegue esattamente un cycle e yielda.
+The orchestrator runs exactly one cycle and yields.
 
-Questo limita:
+This limits:
 - context drift;
 - runaway autonomy;
 - recursion;
 - hidden accumulated state.
 
-Per LEGEND:
+For LEGEND:
 > **fresh bounded Scientist instances are a strong default for atomic scientific work.**
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### K. Coder isolated from scientific authority
 
-Il coder modifica candidate code in worktree ma non controlla research-store truth.
+The coder modifies candidate code in a worktree but does not control research-store truth.
 
 Pattern:
 > **execution helper should not own scientific acceptance.**
 
-Per LEGEND computation:
+For LEGEND computation:
 - tool/coder can produce candidate computation;
 - Scientist interprets;
 - reviewer/gates admit.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### L. Authoritative read packets instead of transcript replay
 
-`cycle-context` e `review-packet` ricostruiscono solo ciò che serve.
+`cycle-context` and `review-packet` reconstruct only what is needed.
 
-Questo converge fortemente con task-scoped context architecture.
+This converges strongly with task-scoped context architecture.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### M. Derived Frontier is not a second truth store
 
-Frontier è un read model derivato da authoritative state.
+Frontier is a read model derived from authoritative state.
 
-Per LEGEND:
+For LEGEND:
 > **mechanism dashboards/summaries should be projections over canonical evidence/claims, not mutable competing truth stores.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### N. Lessons linked to reviewed evidence
 
-Lessons derivano da conclusions e possono essere invalidated/superseded.
+Lessons derive from conclusions and can be invalidated/superseded.
 
-Questo è un buon pattern per scientific memory.
+This is a good pattern for scientific memory.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### O. Observation idempotence
 
-Repeated measurement può top-up senza duplicare semanticamente lo stesso observation unless explicitly append.
+Repeated measurement can top up without semantically duplicating the same observation unless explicitly appended.
 
-Per LEGEND:
+For LEGEND:
 > **reprocessing the same immutable source/task should be content-idempotent unless a deliberate new version/review is requested.**
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ---
 
 ### P. Deterministic statistics should stay software
 
-Sample sufficiency, CI, effect calculation e ranking aggregation non richiedono Statistical Scientist.
+Sample sufficiency, CI, effect calculation and ranking aggregation do not require a Statistical Scientist.
 
-**Stato:** VERY STRONG / REJECT permanent Statistical Scientist.
+**State:** VERY STRONG / REJECT permanent Statistical Scientist.
 
 ---
 
@@ -9878,18 +9882,18 @@ Hypothesis
 → next Hypothesis
 ```
 
-Questo è altamente trasferibile downstream dei Reader.
+This is highly transferable downstream of the Readers.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ---
 
 ### R. Evidence admission must be constrained before reuse
 
-Il pattern centrale:
+The central pattern:
 > **a result should not enter reusable scientific memory merely because an agent wrote a convincing interpretation.**
 
-Per LEGEND:
+For LEGEND:
 ```text
 candidate finding
 → deterministic source/provenance checks
@@ -9897,100 +9901,100 @@ candidate finding
 → admitted claim
 ```
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ---
 
 ### S. Strong computational epistemics do not imply literature capability
 
-Autoresearch non ha:
+Autoresearch does not have:
 - PDF;
 - PubMed;
 - corpus;
 - figure pipeline;
 - biomedical schema.
 
-Questo è una categoria diversa.
+This is a different category.
 
-**Stato:** VERY STRONG benchmark discipline.
+**State:** VERY STRONG benchmark discipline.
 
 ---
 
 ### T. Single-writer state is explicitly not a pool foundation
 
-`state.go` dichiara il single-writer assumption.
+`state.go` declares the single-writer assumption.
 
-Per LEGEND:
+For LEGEND:
 > **do not copy local single-writer storage as the basis of ScientistPool(N).**
 
-**Stato:** REJECT as scaling foundation.
+**State:** REJECT as scaling foundation.
 
 ---
 
 ### U. Worktree isolation ≠ multi-writer scientific state safety
 
-Multiple candidate worktrees non equivalgono a safe concurrent research-state mutation.
+Multiple candidate worktrees are not equivalent to safe concurrent research-state mutation.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
 ### V. No task claiming
 
-Manca:
+Missing:
 - READY queue;
 - atomic claim;
 - lease;
 - reassignment.
 
-Quindi horizontal Scientist scaling non è implementato.
+So horizontal Scientist scaling is not implemented.
 
-**Stato:** CRITICAL BUILD remains.
+**State:** CRITICAL BUILD remains.
 
 ---
 
 ### W. Durable local state ≠ portable scientific state
 
-`.research/` è durable locally ma gitignored by default.
+`.research/` is durable locally but gitignored by default.
 
-Per LEGEND:
+For LEGEND:
 > **scientific state must have explicit export/version/transport semantics.**
 
-**Stato:** VERY STRONG requirement.
+**State:** VERY STRONG requirement.
 
 ---
 
 ### X. JSONL events ≠ cryptographic provenance
 
-Append-oriented `events.jsonl` è utile ma:
+Append-oriented `events.jsonl` is useful but:
 - no hash chain;
 - malformed lines can be skipped.
 
-Per authoritative scientific audit:
+For authoritative scientific audit:
 > **event convenience must not be overstated as tamper-proof provenance.**
 
-**Stato:** STRONGER distinction.
+**State:** STRONGER distinction.
 
 ---
 
 ### Y. Malformed event skip is acceptable operationally but not as evidence integrity
 
-Se events diventano load-bearing scientific provenance, silent skip è insufficiente.
+If events become load-bearing scientific provenance, silent skip is insufficient.
 
-**Stato:** HARDEN / BENCHMARK.
+**State:** HARDEN / BENCHMARK.
 
 ---
 
 ### Z. Scalar-first scientific ontology is domain-specific
 
-Autoresearch è eccellente quando goal è misurabile.
+Autoresearch is excellent when the goal is measurable.
 
-Non va generalizzato a tutta la biologia.
+It must not be generalised to all of biology.
 
-Per LEGEND:
+For LEGEND:
 > **use scalar/instrument kernel for executable hypotheses, not as universal literature ontology.**
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ---
 
@@ -10120,7 +10124,7 @@ STRICT ADMISSION GATE
 
 # 125. Cumulative Pattern Ledger — delta after Autoresearch
 
-| Pattern | Stato cumulativo |
+| Pattern | Cumulative state |
 |---|---|
 | Machine-produced/constrained evidence path | **VERY STRONG / ADOPT CANDIDATE** |
 | EvidencePacket as literature Observation analogue | **VERY STRONG direction** |
@@ -10181,7 +10185,7 @@ STRICT ADMISSION GATE
 
 # 127. Review 18 — ToolUniverse
 
-Repository analizzata: `mims-harvard/ToolUniverse`
+Analysed repository: `mims-harvard/ToolUniverse`
 Benchmark snapshot: `main @ 7fe234c093856b5603d337147bfdecebdba82205`
 
 ## 127.1 New Scientist patterns
@@ -10201,27 +10205,27 @@ discover
 For LEGEND:
 > **keep the Scientist contract thin and let capabilities scale independently underneath it.**
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### B. Progressive capability disclosure
 The model need not receive every tool schema up front. It can discover a relevant capability, inspect only the necessary contract, then execute it.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### C. Lazy capability loading
 Capabilities can remain unloaded/unexpanded until actually needed.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### D. Capability identity ≠ Scientist identity
 Tools, external APIs, AgenticTools and runtime profiles can vary without creating new permanent scientific roles.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### E. ROLE ≠ TOOL ≠ SKILL ≠ MODEL ≠ PROVIDER ≠ TRANSPORT
 ToolUniverse reinforces a clean separation among scientific role, executable capability, scientific procedure, model, provider and local/remote transport.
 
-**Stato:** VERY STRONG / architecture invariant candidate.
+**State:** VERY STRONG / architecture invariant candidate.
 
 ### F. AgenticTool as bounded ephemeral reasoning capability
 `AgenticTool` demonstrates a lightweight specialist pattern:
@@ -10234,147 +10238,147 @@ parent Scientist
 → parent reintegration
 ```
 
-**Stato:** STRONGER / ADOPT CANDIDATE.
+**State:** STRONGER / ADOPT CANDIDATE.
 
 ### G. Capability delegation, not agent-society delegation
 Delegate capabilities first; spawn another Scientist only when independent scientific judgment is required.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### H. Tool-level parallelism ≠ Scientist-level parallelism
 Concurrent tool execution is real; an elastic scientific-worker pool is not native.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### I. ScientistPool is a natural extension, not a native feature
 ToolUniverse fits cleanly underneath `GeneralScientist × N`, but queue/claim/recovery/fan-in must be supplied deterministically elsewhere.
 
-**Stato:** VERY STRONG direction.
+**State:** VERY STRONG direction.
 
 ### J. Worker identity should not become scientific ontology
 Durable identity belongs to task/evidence/output/execution/model-runtime provenance, not permanent `Scientist_A/B/C`.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### K. Scientific task claiming remains deterministic infrastructure
 `TaskManager` handles runtime tool jobs, not scientific paper ownership.
 
-**Stato:** CRITICAL BUILD.
+**State:** CRITICAL BUILD.
 
 ### L. Capability-context efficiency ≠ evidence-context efficiency
 ToolUniverse solves which capability to expose; it does not solve which scientific evidence from thousands of papers belongs in the current reasoning context.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### M. Explicit scientific memory must replace repeated evidence ingestion
 Result caches do not replace canonical evidence packets and claims.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### N. Review duplication can be scientifically justified
 A fresh verifier reopening source evidence is justified duplication when independence is the guarantee.
 
-**Stato:** STRONGER.
+**State:** STRONGER.
 
 ### O. Runtime failure visibility ≠ scientific omission visibility
 Tool failures can be explicit while skipped papers, missing supplements or uninspected figures remain invisible.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### P. Source-rich retrieval ≠ source-faithful claim provenance
 ToolUniverse does not universally bind claim → exact evidence → precise locator → source fingerprint.
 
-**Stato:** VERY STRONG requirement.
+**State:** VERY STRONG requirement.
 
 ### Q. Execution provenance ≠ scientific evidence provenance
 Operational metadata about model/provider/tool invocation does not identify the exact experiment or passage supporting a biological claim.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### R. Tool schema validation ≠ scientific-state validation
 The runtime validates calls; it does not enforce epistemic correctness of scientific knowledge.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### S. Optional validation bypass must not cross governed boundaries
 `validate=False` may be acceptable for low-level development but not for canonical scientific mutation.
 
-**Stato:** HARDEN / DO NOT COPY as default.
+**State:** HARDEN / DO NOT COPY as default.
 
 ### T. Ranking ≠ evidence verification ≠ hostile review
 These are three distinct scientific functions and must remain separate.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### U. Independent review should be selective and ephemeral
 Evidence Verifier, Hostile Reviewer and high-level Mechanism/Synthesis reviewer are strongest as fresh task-scoped instances.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### V. Statistical Analyst should usually be software, not actor
 Numerical computation belongs in deterministic software; biological meaning belongs to the Scientist.
 
-**Stato:** VERY STRONG / REJECT permanent Statistical Scientist.
+**State:** VERY STRONG / REJECT permanent Statistical Scientist.
 
 ### W. PDF/Citation/Ontology/Scheduler specialists should mostly be tools/software
 Do not anthropomorphize deterministic capabilities.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### X. Scientific inference needs typed durable state
 Model reasoning should be materialized as observation / author interpretation / agent inference / hypothesis / contradiction / uncertainty objects when load-bearing.
 
-**Stato:** VERY STRONG requirement.
+**State:** VERY STRONG requirement.
 
 ### Y. Epistemic expressivity ≠ epistemic kernel
 A model can express distinctions in prose without the system enforcing them.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### Z. Tool fan-out / model fan-in is useful but insufficient at corpus scale
 At large scale, provenance-preserving hierarchical fan-in is required.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### AA. Amdahl-like scientific limit
 Evidence acquisition can parallelize aggressively, but integrative reasoning, contradiction adjudication, shared state and review become the serial bottleneck.
 
-**Stato:** VERY STRONG scaling principle.
+**State:** VERY STRONG scaling principle.
 
 ### AB. Scientific state + synthesis saturate before capability execution
 For exhaustive large-corpus research, adding more agents is not the primary fix.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ### AC. External API/model quotas are architectural constraints
 Requests/minute, tokens/minute, cost, service quotas and reliability must feed scheduling.
 
-**Stato:** STRONGER / benchmark requirement.
+**State:** STRONGER / benchmark requirement.
 
 ### AD. Dynamic claiming should beat static partitioning for heterogeneous papers
 `READY papers → next free Scientist` is the preferred counterfactual pattern.
 
-**Stato:** STRONGER / BUILD candidate.
+**State:** STRONGER / BUILD candidate.
 
 ### AE. Result cache ≠ scientific memory
 Reuse cache for deterministic/retrieval performance, never as canonical truth.
 
-**Stato:** VERY STRONG / REJECT equivalence.
+**State:** VERY STRONG / REJECT equivalence.
 
 ### AF. TaskManager ≠ campaign state
 In-memory runtime task tracking is not durable scientific orchestration.
 
-**Stato:** REJECT as durable scheduler.
+**State:** REJECT as durable scheduler.
 
 ### AG. Repository reproducibility ≠ research-state reproducibility
 A clean clone restores software, not scientific progress.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### AH. Incremental retrieval ≠ incremental scientific updating
 Finding new papers is easy; determining impacted old claims/mechanisms requires dependency-aware state.
 
-**Stato:** VERY STRONG distinction.
+**State:** VERY STRONG distinction.
 
 ### AI. Scientific dependency graph is the missing primitive for continuous update
 At scale:
@@ -10389,12 +10393,12 @@ source
 
 should support targeted impact analysis.
 
-**Stato:** VERY STRONG / ADOPT CANDIDATE.
+**State:** VERY STRONG / ADOPT CANDIDATE.
 
 ### AJ. Preserve ToolUniverse thinness under scale
 Add deterministic corpus/work/provenance state around the capability plane, not more permanent roles or handoffs.
 
-**Stato:** VERY STRONG.
+**State:** VERY STRONG.
 
 ## 127.2 Patterns strengthened
 
@@ -10543,7 +10547,7 @@ VERSIONED MECHANISM STATE
 
 # 128. Cumulative Pattern Ledger — delta after ToolUniverse
 
-| Pattern | Stato cumulativo |
+| Pattern | Cumulative state |
 |---|---|
 | Thin interchangeable General Scientist | **VERY STRONG / ADOPT CANDIDATE** |
 | Dynamic capability plane | **VERY STRONG / ADOPT CANDIDATE** |
