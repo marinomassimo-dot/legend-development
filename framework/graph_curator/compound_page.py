@@ -58,7 +58,9 @@ def compound_page(compound, goals, dossiers, bibliography, iteration, history=No
             if "source" in reference:
                 link += f' · <a href="{e(reference["source"])}">citazione alla riga {int(reference["line"])}</a>'
             if "evidence" in reference:
-                link += f' · <a href="../atlante-wwox.html#PMID%3A{number}">riscontri nel grafo</a>'
+                link += (
+                    f' · <a href="../fonti/PMID{number}.html">riscontri nel grafo</a>'
+                )
             links.append("<li>" + link + "</li>")
         label = path.rsplit("/", 2)
         title = label[-2] if label[-1].lower() == "readme.md" else label[-1]

@@ -119,6 +119,29 @@ def evaluate(out, data, iteration):
                 last = end
     if observed != expected_observations:
         raise ValueError("Historical answer coverage differs from the archived rounds")
+    paper_count = 0
+    locator_total = 0
+    for paper in (
+        n
+        for n in graph["nodes"].values()
+        if n["kind"] == "paper evidence" and re.fullmatch(r"PMID:\d{6,9}", n["id"])
+    ):
+        document = json.loads(
+            (out / "fonti" / (paper["id"].replace(":", "") + ".json")).read_bytes()
+        )
+        full = json.loads((out / document["all_locators"]).read_bytes())
+        if (
+            full["revision"] != graph["commit"]
+            or not (out / document["page"]).is_file()
+        ):
+            raise ValueError("Paper view from a different edition")
+        counts = document["locator_counts"]["reading_status"]
+        if len(full["locators"]) != document["locators_total"] or sum(
+            counts.values()
+        ) != len(full["locators"]):
+            raise ValueError("Missing or duplicated locator in the paper view")
+        paper_count += 1
+        locator_total += len(full["locators"])
     return dict(
         revision=graph["commit"],
         round=iteration,
@@ -127,6 +150,8 @@ def evaluate(out, data, iteration):
         verified_base_answers=len(seen),
         compounds=len(sizes),
         with_catalogued_dossier=with_dossier,
+        indexed_paper_cards=paper_count,
+        published_paper_locators=locator_total,
         archived_rounds=len(history),
         historical_base_rows=observed,
         linked_dossiers=len(checked_dossiers),

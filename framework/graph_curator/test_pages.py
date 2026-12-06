@@ -9,6 +9,7 @@ from types import SimpleNamespace
 from agent_access import Atlas
 from compound_page import compound_page
 from rank_history import collect
+from paper_page import locate, summarize
 from shared_annotations import project
 
 
@@ -117,6 +118,27 @@ class PublicAtlasTest(unittest.TestCase):
                 [[1, 2, 2, 35, "no"], [4, 4, 2, 35, "no"], [5, 5, 2, 36, "no"]],
             )
             self.assertEqual(len(history["sources"]), 4)
+
+    def test_locator_distinguishes_a_sought_measure_from_an_observation(self):
+        node = {
+            "anchor": "Fig. 5",
+            "label": "Outcome",
+            "details": {
+                "surface": "figure",
+                "found_or_sought": "sought — lookup",
+                "panel_text_relation": "panel_qualifies_text",
+            },
+        }
+        sought = locate(node, "paper#1")
+        node["details"]["found_or_sought"] = "found"
+        found = locate(node, "paper#2")
+        del node["details"]["found_or_sought"]
+        unspecified = locate(node, "paper#3")
+        self.assertEqual(
+            summarize([sought, found, unspecified])["reading_status"],
+            {"found": 1, "sought": 1, "unspecified": 1},
+        )
+        self.assertEqual(sought["panel_text_relation"], "panel_qualifies_text")
 
     def test_source_revision_retracts_annotation(self):
         with tempfile.TemporaryDirectory() as temp:

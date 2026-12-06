@@ -13,6 +13,7 @@ import sys
 from urllib.parse import quote
 
 from compound_page import compound_page
+from paper_page import locate, summarize as locator_counts, page as paper_page
 from rank_history import check_current, publish as publish_history
 from catalog import Blobs, classify, keys, tree
 from portal import publish
@@ -125,7 +126,18 @@ def evidence_files(out, graph):
         ):
             continue
         number = paper["id"].split(":")[1]
-        locators = by_paper[paper["id"]]
+        locators = [
+            locate(graph["nodes"][node], source_url(graph["nodes"][node]))
+            for node in dict.fromkeys(by_paper[paper["id"]])
+        ]
+        details = "fonti/PMID" + number + "-passaggi.json"
+        html_page = "fonti/PMID" + number + ".html"
+        pubmed = "https://pubmed.ncbi.nlm.nih.gov/" + number + "/"
+        write_json(
+            out / details,
+            {"pmid": number, "revision": graph["commit"], "locators": locators},
+        )
+        (out / html_page).write_text(paper_page(number, locators, pubmed))
         relations = list(
             {
                 (r["from"], r["to"], r["relation"]): r for r in contrasts[paper["id"]]
@@ -142,14 +154,10 @@ def evidence_files(out, graph):
                 "pubmed": "https://pubmed.ncbi.nlm.nih.gov/" + number + "/",
                 "record": source_url(paper),
                 "locators_total": len(locators),
-                "locators": [
-                    {
-                        "finding": graph["nodes"][n]["label"],
-                        "anchor": graph["nodes"][n]["anchor"],
-                        "record": source_url(graph["nodes"][n]),
-                    }
-                    for n in locators[:5]
-                ],
+                "locators": locators[:5],
+                "locator_counts": locator_counts(locators),
+                "all_locators": details,
+                "page": html_page,
                 "qualified_or_contrary_edges_total": len(relations),
                 "examples": examples,
             },

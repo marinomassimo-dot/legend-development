@@ -17,7 +17,7 @@ class Atlas:
 
     def read(self, name):
         if not re.fullmatch(
-            r"(?:indice|orientamento|(?:composti|dossiers|sintesi|storia)/[0-9a-f]{16}|storia/(?:indice|fonti)|fonti/PMID[0-9]{6,9})\.json",
+            r"(?:indice|orientamento|(?:composti|dossiers|sintesi|storia)/[0-9a-f]{16}|storia/(?:indice|fonti)|fonti/PMID[0-9]{6,9}(?:-passaggi)?)\.json",
             name,
         ):
             raise ValueError("Unknown atlas resource")
@@ -136,16 +136,15 @@ def main():
         return {**atlas.read("dossiers/" + dossier_id + ".json"), "base_url": PUBLIC}
 
     @server.tool()
-    def legend_evidence(pmid: str) -> dict:
-        """Read a paper's curated locators and examples of qualified or contradictory links with original provenance."""
+    def legend_evidence(
+        pmid: str, status: str = "", offset: int = 0, limit: int = 5
+    ) -> dict:
+        """Read a paper’s locators with their recorded surface and status. Page with offset/limit; status can be found, sought, other or unspecified."""
         number = re.fullmatch(r"(?:PMID[: ]*)?(\d{6,9})", pmid.strip(), re.I)
         if not number:
             raise ValueError("Enter a PubMed identifier")
         try:
-            return {
-                **atlas.read("fonti/PMID" + number[1] + ".json"),
-                "base_url": PUBLIC,
-            }
+            card = atlas.read("fonti/PMID" + number[1] + ".json")
         except (FileNotFoundError, HTTPError) as exc:
             if isinstance(exc, FileNotFoundError) or exc.code == 404:
                 return {
@@ -153,6 +152,31 @@ def main():
                     "catalogue": PUBLIC + "catalogo.html?q=PMID%3A" + number[1],
                 }
             raise
+        if status or offset or limit != 5:
+            if (
+                status not in ("", "found", "sought", "other", "unspecified")
+                or offset < 0
+                or not 1 <= limit <= 30
+            ):
+                raise ValueError(
+                    "Use a known status, offset >= 0 and a limit of 1 to 30"
+                )
+            records = atlas.read(card["all_locators"])
+            if records["revision"] != card["revision"]:
+                raise ValueError(
+                    "Atlas release changed while reading. Retry the request."
+                )
+            rows = [
+                row
+                for row in records["locators"]
+                if not status or row["reading_status"] == status
+            ]
+            card.update(
+                locators=rows[offset : offset + limit],
+                offset=offset,
+                matching_locators=len(rows),
+            )
+        return {**card, "base_url": PUBLIC}
 
     server.run(transport="stdio")
 
