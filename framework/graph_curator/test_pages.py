@@ -186,14 +186,14 @@ class PublicAtlasTest(unittest.TestCase):
         )
         for value in (
             "A &amp; B",
-            "Epilessia post-spasmi",
-            "Sviluppo",
-            "citazione alla riga 9",
-            "riscontri nel grafo",
+            "Post-spasm epilepsy",
+            "Development",
+            "citation at line 9",
+            "graph evidence",
         ):
             self.assertIn(value, html)
         self.assertIn(
-            "manca un collegamento esplicito", compound_page("A", {}, [], {}, 2)
+            "An explicit SCI_CODEX catalog link is pending", compound_page("A", {}, [], {}, 2)
         )
 
     def test_compact_mode_reads_the_same_edition_and_goal_values(self):
