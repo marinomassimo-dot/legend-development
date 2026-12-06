@@ -5,6 +5,7 @@ from collections import defaultdict
 import hashlib
 import html
 import json
+import os
 from pathlib import Path
 import re
 import sqlite3
@@ -37,6 +38,16 @@ def write_json(path, value):
         json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n",
         encoding="utf-8",
     )
+
+
+def add_revision_notice(path, out, revision):
+    script = os.path.relpath(out / "aggiornamenti.js", path.parent)
+    tag = f'<script defer src="{html.escape(script)}" data-revision="{revision}"></script>'
+    content = path.read_text()
+    end = content.rfind("</html>")
+    if end == -1:
+        raise ValueError("Missing end of HTML document in " + path.name)
+    path.write_text(content[:end] + tag + content[end:])
 
 
 def index_sources(db, root, files, laboratory):
@@ -622,6 +633,20 @@ def build(root, out):
     history = json.loads((data / "rank_history.json").read_bytes())
     publish_history(out, state["revision"], history, write_json)
     dashboard(out, state, graph, dossier_index, bibliography, history)
+    (out / "aggiornamenti.js").write_bytes(
+        (Path(__file__).parent / "revision_notice.js").read_bytes()
+    )
+    write_json(
+        out / "revisione.json",
+        {
+            "revision": state["revision"],
+            "date": state["checked"],
+            "round": graph["working"]["iteration"],
+        },
+    )
+    for page in out.rglob("*.html"):
+        if page.name != "verifiche.html":
+            add_revision_notice(page, out, state["revision"])
     benchmark = evaluate(out, data, graph["working"]["iteration"])
     write_json(out / "benchmark.json", benchmark)
     evaluations = json.loads((data / "evaluations.json").read_text())
@@ -630,6 +655,7 @@ def build(root, out):
     (out / "verifiche.html").write_text(
         render_evaluations(evaluations, benchmark, curator["links"])
     )
+    add_revision_notice(out / "verifiche.html", out, state["revision"])
     findings = []
     scan_privacy_and_secrets(out, findings)
     blocks = [(f.code, f.path) for f in findings if f.severity == "BLOCK"]

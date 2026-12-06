@@ -75,3 +75,5 @@ Ogni studio indicizzato ha una scheda pubblica in `fonti/PMID<numero>.html` con 
 Per cercare nelle fonti pubbliche usare `legend_sources(query, scope, limit)`. La pagina e il server MCP interrogano gli stessi dati con impronta di integrità. Ogni risultato specifica se deriva dal percorso o da un identificativo associato. Per una molecola assente dalla graduatoria, la risposta di `legend_compound` può includere i documenti ADV che la nominano nel percorso.
 
 Per confrontare i contributi dei sei criteri e gli estremi plausibili riportati nella rubrica, aprire «Da cosa dipende il punteggio» nella scheda del composto. Nel server MCP, `legend_compound` accetta `scenarios=true` e `legend_rankings` accetta lo scenario `base`, `meccanismo_preclinico` o `accesso_e_fattibilita`. Entrambi gli obiettivi mantengono una graduatoria distinta.
+
+Le pagine pubbliche confrontano la propria revisione con `revisione.json` all’apertura e ogni dieci minuti mentre la scheda è visibile. L’avviso permette di ricaricare conservando il percorso, la ricerca o il nodo indicati nell’indirizzo.
