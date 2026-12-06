@@ -34,6 +34,14 @@ Not edited, by the order: the two 2026-10-21 notes (`research/repurposing_10h_sc
 
 **Not regenerated, on purpose:** `join/` and `coverage/` are already out of date on main before any change of mine (`repurposing_join.py check` reports DRIFT on a clean checkout of 38b8822e4; the last committed join state is from 2026-11-29 and the receipts ledger has moved since). Regenerating them here would put about 2,000 lines of unrelated churn from other windows into this landing, so they are left for the owner of the next join refresh. `coverage_matrix.json` also drifts for the same reason.
 
+## 3b. View suite, honestly
+
+`test_repurposing_view.py` (full, 241 tests, 1,519 s, run before the merge with ADV-570): **3 failures, none about this card**: `CheckAndClip.test_check_uses_the_maintained_edition_unless_a_locale_is_named` (expects the maintained edition to be `it`, the code returns `en`), `Curated.test_no_italian_authored_value_is_visible_on_a_page_of_another_language` (66 Italian-authored values found on the `en` page) and `Italian.test_italian_strings_are_not_english_placeholders` (an English placeholder in the `ctx_facts` string). All three concern the Italian edition, which main had already dropped (`index_shareable.it.html` deleted in the merge I took at the start); I did not run the suite on a clean checkout of 38b8822e4 to prove they fail there too, so "not mine" rests on the failure text, not on a baseline run. `test_repurposing_view_i18n.py` passed. The landing gate ran its own subset (9 suites, 0 not passing) and PASSED. Owner of the Italian edition decision: whoever dropped it.
+
+## 3c. Landing
+
+Landed on `development/main` as `78aa41bd2` (gate PASS, `ls-remote` verified; after two merges of main, ADV-570 and an HE suite change; the views were regenerated after the second merge because a digest the page embeds moved by a few characters). Cost of this window (`session_model_census.py`, own project folder): 125 turns, claude-sonnet-5-5, peak context 161,971, cache read 15.09 M, output 40,934. CI at landing: the manual publish run (#476) completed success; the release-gate run (#3638) was still in progress when I wrote this.
+
 ## 4. Limits
 
 - The re-run of the corpus negative reproduces ADV-572; it inherits its limit (held full texts only; no PubMed or Europe PMC query repeated; Steinberg 2021 Methods and Expanded View tables unread in ADV-572, though the string search covered the whole XML of both held copies).
