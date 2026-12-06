@@ -229,7 +229,9 @@ class TheBaseIsWhereOtherActorsLanded(unittest.TestCase):
     """2026-11-24: the root checkout's local `main` lagged `development/main` by 449 commits, so
     the report called 25 branches LAND_OVERDUE and 7 DELETE_READY where the truth was 0 and 37.
     The base is the furthest-ahead of local main and the remote-tracking main, says which it
-    used, and falls back to local main when there is no remote ref or it is not a descendant."""
+    used, and falls back to local main when there is no remote ref or when a diverged local
+    main has at least as many commits of its own as the remote has beyond it (2026-12-06: a
+    diverged local main far behind the remote is not the base, and its own commits are named)."""
 
     def make(self):
         tmp = tempfile.TemporaryDirectory()
@@ -281,6 +283,24 @@ class TheBaseIsWhereOtherActorsLanded(unittest.TestCase):
         commit(repo, "local-only.txt", "local main moved on")  # main now diverges from the remote
         report = bh.build_report(repo, None, 1, None, None)
         self.assertEqual("main", report["main"])
+
+    def test_a_diverged_local_main_far_behind_the_remote_does_not_become_the_base(self) -> None:
+        """2026-12-06: local main held 2 unpushed commits and lacked 2,543 landed ones; the old
+        rule ignored the remote and every worktree read 'HEAD not on main'."""
+        repo = self.make()
+        run(["checkout", "-q", "-b", "landed"], repo)
+        for n in range(3):
+            commit(repo, f"landed{n}.txt", f"landed {n}")
+        tip = run(["rev-parse", "HEAD"], repo).strip()
+        run(["checkout", "-q", "main"], repo)
+        commit(repo, "local-only.txt", "local main moved on")
+        run(["update-ref", "refs/remotes/origin/main", tip], repo)
+        report = bh.build_report(repo, None, 1, None, None)
+        self.assertEqual("origin/main", report["main"])
+        self.assertIn("local `main` has diverged: 1 commit(s) of its own are not on it, "
+                      "3 landed there that `main` lacks", report["totals"])
+        by = {r["branch"]: r for r in report["branches"]}
+        self.assertEqual("DELETE_READY", by["landed"]["class"])
 
     def test_the_furthest_ahead_remote_wins_and_origin_is_a_fallback(self) -> None:
         repo = self.make()
