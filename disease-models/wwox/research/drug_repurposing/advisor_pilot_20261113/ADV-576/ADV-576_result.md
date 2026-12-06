@@ -19,8 +19,9 @@ The Italian original stays in git history at commit `ece82d93d` (sha256
 
 ## Italian left on purpose
 Three inline code spans, kept byte-identical under the protocol: lines 59, 63 and 471 of the current file.
-The file name `sviluppo_lettori.md` and its title line are unchanged (two files link to the name, and the
-README and a harness-principles note cite it).
+The file name `sviluppo_lettori.md` and its title line are unchanged (four files link to it:
+`roles/plan.md`, `framework/master/harness_development_principles.md`, the W40 harness scout and the
+design-records README).
 
 ## Blind back-check
 - Sample: 228 of 1,372 rendered distinct lines (16.6 percent): a seeded random 10 percent (138) plus 90
@@ -33,9 +34,10 @@ README and a harness-principles note cite it).
   measured; unsampled lines were checked only by the script invariants above.
 
 ## Method note for the other slices
-A first function-word filter missed about 120 short Italian lines (for example `poi fa fan-in.`). They were
-found by listing the words of the output that are absent from the Python standard library's vocabulary.
-Run such a screen before declaring a file English.
+After the first translation round, two further screens found 88 more distinct short Italian lines (182 line
+occurrences, for example `poi fa fan-in.`): a vocabulary listing of the untouched lines, then a list of the
+output's words absent from the Python standard library's vocabulary plus a function-word grep. A first
+function-word filter alone is not enough: screen the output before declaring a file English.
 
 ## Checks (2026-12-06)
 `legend_lint.py` VERDICT WARN (registry linkage warnings; no registry file was changed);
