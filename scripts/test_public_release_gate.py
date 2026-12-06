@@ -1205,6 +1205,12 @@ elif mode == "bad_wait_status": g.os = Shim(os, _exit=lambda s: os._exit(5))
 elif mode == "parent_raises": g.scan_links, g.scan_privacy_and_secrets = slow, parent_boom
 elif mode == "parent_sigkill": g.scan_links, g.scan_privacy_and_secrets = slow, parent_dies
 elif mode == "no_fork": g.os = Shim(os, fork=no_fork)
+if mode.startswith("shares"):      # the privacy scan split over three processes, whatever this machine has
+    g.privacy_processes = lambda: 3
+    real_privacy = g.scan_privacy_and_secrets
+    in_a_share = {"shares_raises": boom, "shares_sigkill": killed, "shares_silent": silent}.get(mode)
+    if in_a_share:
+        g.scan_privacy_and_secrets = lambda *a: in_a_share() if os.getpid() != me else real_privacy(*a)
 sys.argv = ["gate", "--root", root]
 code = g.main()
 if mode == "parent_raises":     # main() has returned and this process is still alive: it must already have killed and reaped
@@ -1307,6 +1313,17 @@ class SideScanTests(unittest.TestCase):
 
     def test_a_complete_result_with_a_bad_wait_status_fails_the_gate(self) -> None:
         self.assert_failed_closed("bad_wait_status")
+
+    def test_the_privacy_scan_split_over_processes_prints_the_serial_report(self) -> None:
+        done, _ = self.injected("shares")
+        self.assertEqual((done.returncode, done.stdout), (self.serial.returncode, self.serial.stdout))
+        self.assertIn("AWS_KEY", done.stdout)
+        self.assertEqual(2, done.stderr.count("GATE_PRIVACY_SHARES: process "), done.stderr)
+
+    def test_a_privacy_share_that_raises_is_killed_or_says_nothing_fails_the_gate(self) -> None:
+        for mode in ("shares_raises", "shares_sigkill", "shares_silent"):
+            with self.subTest(mode=mode):
+                self.assert_failed_closed(mode)
 
     def test_a_failing_privacy_scan_fails_the_gate_and_leaves_no_second_process(self) -> None:
         done, pidfile = self.injected("parent_raises")

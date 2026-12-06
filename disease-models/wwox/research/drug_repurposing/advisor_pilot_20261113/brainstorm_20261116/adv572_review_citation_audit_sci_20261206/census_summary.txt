@@ -1,0 +1,4 @@
+A_assertion_registries	lines_with_PMID=552	all_PMIDs_typed=552	review_only=30 (5.4%)	any_review=59 (10.7%)
+B_compound_cards	lines_with_PMID=340	all_PMIDs_typed=340	review_only=1 (0.3%)	any_review=2 (0.6%)
+C_open_questions	lines_with_PMID=30	all_PMIDs_typed=30	review_only=0 (0.0%)	any_review=0 (0.0%)
+unique PMIDs=573 | review-typed=34 | not returned by efetch=0
