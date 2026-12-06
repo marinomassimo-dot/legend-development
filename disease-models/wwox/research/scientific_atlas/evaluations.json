@@ -9,24 +9,33 @@
     "checked_absence": false,
     "answer_bytes": 6119,
     "reading_comparison": {
-      "revision": "aa109b06c99ca845ed26206a1c03f0da01a1486d",
+      "revision": "64bbf089a2f9f8cdc91370a584ca10819d27ffcd",
       "results": {
         "registro": {
           "correct": 8,
           "possible": 8,
-          "seconds": 7.37,
+          "seconds": 8.41,
           "bytes": 1032,
-          "input_tokens": 15323,
+          "input_tokens": 16641,
           "cached_input_tokens": 12288,
           "output_tokens": 168
         },
         "atlante": {
           "correct": 8,
           "possible": 8,
-          "seconds": 7.15,
-          "bytes": 6119,
-          "input_tokens": 18378,
-          "cached_input_tokens": 15232,
+          "seconds": 8.3,
+          "bytes": 7175,
+          "input_tokens": 18826,
+          "cached_input_tokens": 12288,
+          "output_tokens": 168
+        },
+        "sintesi": {
+          "correct": 8,
+          "possible": 8,
+          "seconds": 7.25,
+          "bytes": 796,
+          "input_tokens": 16544,
+          "cached_input_tokens": 12288,
           "output_tokens": 168
         }
       }
