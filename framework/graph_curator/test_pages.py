@@ -1,5 +1,8 @@
 """Regression exercises for scientist/agent navigation of the published atlas."""
 
+import csv
+import hashlib
+import io
 import json
 import hashlib
 import tempfile
@@ -13,10 +16,31 @@ from map_assets import bucket, publish as publish_map
 from pages import write_json
 from rank_history import collect
 from paper_page import locate, summarize
+from published_inputs import RANK_ENGLISH, RANK_FIELDS, RANK_TEXT_FIELDS, english_ranking
 from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def test_rank_translation_matches_source_text_and_preserves_scores(self):
+        def read_row(raw):
+            return next(csv.DictReader(io.StringIO(raw.decode()), delimiter="\t"))
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            translations = {field: {} for field in RANK_TEXT_FIELDS}
+            digest = hashlib.sha256(b"Original wording").hexdigest()
+            translations["barrier"][digest] = "Reviewed wording"
+            (root / RANK_ENGLISH).write_text(json.dumps(translations))
+            source = dict.fromkeys(RANK_FIELDS, "")
+            source.update(score="51", rank="3", barrier="Original wording", decision="New wording")
+            out = io.StringIO()
+            writer = csv.DictWriter(out, RANK_FIELDS, delimiter="\t", lineterminator="\n")
+            writer.writeheader()
+            writer.writerow(source)
+            projected = english_ranking(out.getvalue().encode(), root)
+            self.assertEqual(read_row(projected), {**source, "barrier": "Reviewed wording"})
+            self.assertEqual(english_ranking(projected, root), projected)
+
     def test_map_navigation_retains_direction_scope_and_each_edge_source(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
