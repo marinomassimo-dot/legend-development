@@ -31,6 +31,8 @@ def mask(x, key=""):
     if isinstance(x, dict):
         if key == "generated_from":
             return sorted(json.dumps(v, sort_keys=True) for v in x.values())
+        if key == "model_labels_it":
+            return dict.fromkeys(x, "")  # These values are display labels. Model identifiers are the keys.
         return {k: mask(v, k) for k, v in x.items() if k != "ui"}
     if isinstance(x, list):
         return [mask(v, key) for v in x]
@@ -358,7 +360,10 @@ class ActiveDashboardLanguages(unittest.TestCase):
     def test_english_is_the_initial_language_and_the_default_build(self):
         self.assertEqual(rv.build(DR, "shareable"), self.pages["en"])
         self.assertEqual(rv.LANG_FILE["en"], "index.html")
-        self.assertEqual(rv.build(DR, "full")[:200].count('lang="en"'), 1)
+        page = rv.build(DR, "full")
+        self.assertIn('<html lang="en">', page[:200])
+        self.assertNotIn('lang="it" class="orig"', page)
+        self.assertIn("Competitive NMDAR blockade. Experimental probe.", page)
 
     def test_translation_files_are_complete_and_keep_placeholders_identifiers_and_numbers(self):
         self.assertEqual(rv.i18n_check(DR), 0)

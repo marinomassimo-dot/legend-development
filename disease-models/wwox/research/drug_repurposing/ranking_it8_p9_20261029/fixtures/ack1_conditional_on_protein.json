@@ -1,7 +1,7 @@
 {
   "case_id": "ACK1-dasatinib",
   "item_id": "N12",
-  "question": "Proteina WWOX presente nel sistema di interesse",
+  "question": "WWOX protein present in the system of interest",
   "state": "unknown",
   "research_question_contains": "Tyr287Phe",
   "alternative_state": "unfavorable"

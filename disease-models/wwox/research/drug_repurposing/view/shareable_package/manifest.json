@@ -193,7 +193,7 @@
    },
    "^\\.ui\\.": {
     "class": "UI",
-    "values": 1527,
+    "values": 1526,
     "why": "Italian orientation text (builder data UI_IT and siblings)"
    }
   },
@@ -225,7 +225,7 @@
   "reference": {
    "catalogue_records": 44211,
    "co_attested": {
-    "forbidden-name": 3659,
+    "forbidden-name": 3666,
     "forbidden-wording": 24
    },
    "co_attested_wording": [
@@ -477,7 +477,7 @@
   "ROWNAME": 2408,
   "SRC_A": 186,
   "SRC_META": 261,
-  "UI": 1527
+  "UI": 1526
  },
  "embedded_sources": [
   {
@@ -562,8 +562,8 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5127431,
-   "sha256": "c8038cf51267f7baee57d50cb0e95aad9be89ded904f8c7fa3626f724a32c184"
+   "bytes": 5126995,
+   "sha256": "a478d473902f0142879f4568363dccbbeca796a48e3ed4d922e07a88a6a5aa12"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123029,
