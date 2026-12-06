@@ -1104,3 +1104,6 @@
 {"assessment": "HOST", "id": "ADV-566", "key": "it-seat-held-mdt-items-and-pv-premise-open-questions", "origin": "host", "recipient": "Orchestrator", "state": "DRAFTED", "utc": "2026-12-06T18:14:45Z"}
 {"assessment": "HOST", "id": "ADV-567", "key": "cards-pvalb-umi-sentence-and-sodium-blocker-premise-labels-repair-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T18:43:15Z"}
 {"assessment": "HOST", "id": "ADV-568", "key": "class-2-in-vitro-concentration-figures-and-unitless-fold-ratios-rule-applied-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T18:43:15Z"}
+{"assessment": "HOST", "id": "ADV-569", "key": "land-or-close-held-adv374-and-adv407-worktrees-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T19:31:04Z"}
+{"assessment": "HOST", "id": "ADV-570", "key": "no-concentration-rule-second-increment-outside-section-and-reports-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T19:49:15Z"}
+{"assessment": "HOST", "id": "ADV-571", "key": "premise-2-native-chloride-driving-force-transcripts-held-wwox-data-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T20:14:05Z"}
