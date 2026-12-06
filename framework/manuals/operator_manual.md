@@ -57,7 +57,7 @@ scientifico pertinente e caricarne il contesto. Le letture full-text, i receipt,
 - insight locale
 
 **Caricare**
-- Per orientamento, discovery e ranking WWOX partire dal [grafo scientifico](scientific_graph.md).
+- Per orientamento, discovery e ranking WWOX il ricercatore può consultare il [grafo scientifico](scientific_graph.md) in qualsiasi momento o seguire una pista esterna.
   Aprire il record intero per verificare contesto, prove contrarie e decisioni.
   Caricare modello e claim registry per intero quando il confronto richiede lo stato globale.
   Nel [benchmark storico](../eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/I3_DECISION.md)

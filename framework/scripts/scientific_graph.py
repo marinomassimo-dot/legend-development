@@ -251,6 +251,8 @@ def working_layer(graph, root, directory):
 
 def map_bytes(g):
     template = (HERE / "scientific_graph_view.html").read_text()
+    for slot, ext in (("NAVIGATOR_STYLE_SLOT", "css"), ("NAVIGATOR_SCRIPT_SLOT", "js")):
+        template = template.replace(slot, (HERE / f"scientific_graph_navigator.{ext}").read_text())
     # Source prose remains data even for strings containing a closing script tag.
     data = json.dumps(g, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return template.replace("GRAPH_DATA_SLOT", data).encode()

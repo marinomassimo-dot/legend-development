@@ -48,6 +48,8 @@ def install(root, thread, publish_atlas=False):
         "scientific_graph.py",
         "scientific_graph_sources.py",
         "scientific_graph_view.html",
+        "scientific_graph_navigator.js",
+        "scientific_graph_navigator.css",
         "derived_inputs.py",
         "registry_records.py",
         "repurposing_compound_analyses.py",

@@ -1,6 +1,7 @@
 """Read-only MCP access to the same published evidence as the LEGEND website (MCP Python SDK v2)."""
 
 import argparse
+from collections import defaultdict
 import json
 import hashlib
 from functools import lru_cache
@@ -19,7 +20,7 @@ class Atlas:
 
     def read(self, name):
         if not re.fullmatch(
-            r"(?:indice|orientamento|catalogue-index|(?:composti|dossiers|sintesi|storia|scenari)/[0-9a-f]{16}|storia/(?:indice|fonti)|scenari/indice|fonti/PMID[0-9]{6,9}(?:-passaggi)?)\.json",
+            r"(?:revisione|indice|orientamento|catalogue-index|(?:composti|dossiers|sintesi|storia|scenari)/[0-9a-f]{16}|storia/(?:indice|fonti)|scenari/indice|fonti/PMID[0-9]{6,9}(?:-passaggi)?)\.json",
             name,
         ):
             raise ValueError("Unknown atlas resource")
@@ -30,6 +31,115 @@ class Atlas:
             timeout=20,
         ) as response:
             return json.load(response)
+
+    @lru_cache(maxsize=1)
+    def map_graph(self, revision):
+        filename = "atlante-wwox.html"
+        if self.folder:
+            html = (self.folder / filename).read_bytes()
+        else:
+            request = Request(
+                PUBLIC + filename, headers={"User-Agent": "LEGEND-Atlas-MCP/1"}
+            )
+            with urlopen(request, timeout=45) as response:
+                html = response.read()
+        match = re.search(
+            rb'<script id="graph-data" type="application/json">(.*?)</script>',
+            html,
+            re.S,
+        )
+        if not match:
+            raise ValueError("Missing embedded graph")
+        graph = json.loads(match[1])
+        if graph["commit"] != revision:
+            raise ValueError("Atlas release changed while reading. Retry the request.")
+        adjacent = defaultdict(list)
+        for edge in graph["edges"]:
+            a, b = edge[:2]
+            if a in graph["nodes"] and b in graph["nodes"]:
+                adjacent[a].append(edge)
+                if a != b:
+                    adjacent[b].append(edge)
+        return graph["nodes"], adjacent
+
+    def explore(self, query="", node_id="", direction="both", offset=0, limit=8):
+        if direction not in ("both", "in", "out") or offset < 0 or not 1 <= limit <= 30:
+            raise ValueError("Use both, in or out, offset >= 0 and limit 1 to 30")
+        if bool(query.strip()) == bool(node_id):
+            raise ValueError("Supply a search query or one exact node id")
+        revision = self.read("revisione.json")["revision"]
+        nodes, adjacent = self.map_graph(revision)
+
+        def record(node):
+            details = node.get("details") or {}
+            return {
+                "id": node["id"],
+                "label": node["label"],
+                "kind": node["kind"],
+                "status": node.get("status", ""),
+                "path": node.get("path", ""),
+                "line": node.get("line"),
+                "map": PUBLIC + "atlante-wwox.html#" + quote_query(node["id"]),
+                **{
+                    k: details[k]
+                    for k in (
+                        "direction",
+                        "endpoint",
+                        "epistemic_status",
+                        "evidence_scope",
+                    )
+                    if k in details
+                },
+            }
+
+        if query.strip():
+            term = query.casefold().strip()
+            tokens = term.split()
+            matches = [
+                n
+                for n in nodes.values()
+                if all(t in (n["label"] + " " + n["id"]).casefold() for t in tokens)
+            ]
+            matches.sort(
+                key=lambda n: (
+                    term not in (n["label"].casefold(), n["id"].casefold()),
+                    n["label"].casefold(),
+                    n["id"],
+                )
+            )
+            return {
+                "revision": revision,
+                "total": len(matches),
+                "offset": offset,
+                "records": [record(n) for n in matches[offset : offset + limit]],
+            }
+        if node_id not in nodes:
+            return {"revision": revision, "found": False}
+        edges = [
+            e
+            for e in adjacent.get(node_id, ())
+            if direction == "both"
+            or (e[0] == node_id if direction == "out" else e[1] == node_id)
+        ]
+        relations = [
+            {
+                "from": a,
+                "to": b,
+                "relation": r,
+                "basis": basis,
+                "qualification": note,
+                "neighbor": record(nodes[b if a == node_id else a]),
+            }
+            for a, b, r, basis, note in edges[offset : offset + limit]
+        ]
+        return {
+            "revision": revision,
+            "found": True,
+            "center": record(nodes[node_id]),
+            "total_relations": len(edges),
+            "offset": offset,
+            "relations": relations,
+        }
 
     @lru_cache(maxsize=6)
     def catalogue_asset(self, filename, header):
@@ -224,6 +334,17 @@ def main():
     def legend_overview() -> dict:
         """Open the current model, evidence chains, open questions, negative results and qualification counts with source links."""
         return {**atlas.read("orientamento.json"), "base_url": PUBLIC}
+
+    @server.tool()
+    def legend_map(
+        query: str = "",
+        node_id: str = "",
+        direction: str = "both",
+        offset: int = 0,
+        limit: int = 8,
+    ) -> dict:
+        """Find a map node by name or ID, or inspect the recorded neighborhood of an exact node. Each link keeps its own direction, source and qualification. Choose any neighbor to explore further."""
+        return atlas.explore(query, node_id, direction, offset, limit)
 
     @server.tool()
     def legend_sources(query: str, scope: str = "", limit: int = 8) -> dict:

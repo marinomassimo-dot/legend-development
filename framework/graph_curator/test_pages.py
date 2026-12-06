@@ -15,6 +15,55 @@ from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def test_map_navigation_retains_direction_scope_and_each_edge_source(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            revision_file = root / "revisione.json"
+            revision_file.write_text(json.dumps({"revision": "v1"}))
+            one = {"id": "one", "kind": "study", "label": "First record"}
+            two = {
+                "id": "two",
+                "kind": "observation",
+                "label": "Other record",
+                "details": {"endpoint": "current", "direction": "DECREASE"},
+            }
+            graph = {
+                "commit": "v1",
+                "nodes": {"one": one, "two": two},
+                "edges": [
+                    ["one", "two", "qualifies", "study:7", "model only"],
+                    ["two", "one", "associazione", "study:9", ""],
+                    ["one", "one", "document reference", "study:2", ""],
+                ],
+            }
+            (root / "atlante-wwox.html").write_text(
+                '<script id="graph-data" type="application/json">'
+                + json.dumps(graph)
+                + "</script>"
+            )
+            atlas = Atlas(root)
+            self.assertEqual(atlas.explore(query="record")["total"], 2)
+            self.assertEqual(atlas.explore(query="two")["records"][0]["id"], "two")
+            self.assertEqual(atlas.explore(node_id="one")["total_relations"], 3)
+            result = atlas.explore(node_id="one", direction="out", limit=1)
+            self.assertEqual(result["total_relations"], 2)
+            edge = result["relations"][0]
+            self.assertEqual(
+                (edge["relation"], edge["basis"], edge["qualification"]),
+                ("qualifies", "study:7", "model only"),
+            )
+            self.assertEqual(edge["neighbor"]["direction"], "DECREASE")
+            self.assertEqual(
+                atlas.explore(node_id="one", direction="out", offset=1)["relations"][0][
+                    "to"
+                ],
+                "one",
+            )
+            self.assertFalse(atlas.explore(node_id="missing")["found"])
+            revision_file.write_text(json.dumps({"revision": "v2"}))
+            with self.assertRaises(ValueError):
+                atlas.explore(node_id="one")
+
     def test_ranked_compound_requires_same_revision_and_both_goals_are_preserved(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
