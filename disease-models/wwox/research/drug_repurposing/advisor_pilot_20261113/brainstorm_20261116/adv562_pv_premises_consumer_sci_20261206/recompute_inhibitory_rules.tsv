@@ -1,0 +1,11 @@
+arm	rule	universe	inhibitory_nuclei	Pvalb_positive	Pvalb_UMI	inh_with_excit_UMI
+ctrl	STRICT	all_barcodes	46	1	1	0
+ctrl	STRICT	library>=500	46	1	1	0
+ctrl	A2	library>=500	246	18	30	178
+ctrl	universe	all_barcodes	3182			
+ctrl	universe	library>=500	3182			
+ko	STRICT	all_barcodes	58	2	2	0
+ko	STRICT	library>=500	58	2	2	0
+ko	A2	library>=500	293	9	10	205
+ko	universe	all_barcodes	2920			
+ko	universe	library>=500	2920			
