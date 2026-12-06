@@ -2148,7 +2148,7 @@ def validate_contexts(cv: dict, rows: list[dict], stats: dict) -> list[str]:
             errs.append(f"context {c} has no model")
     for m in set(cv.get("models", {}).values()):
         if m not in cv.get("model_labels_it", {}):
-            errs.append(f"model {m} has no Italian label")
+            errs.append(f"model {m} has no display label")
     if set(cv.get("verdicts", {})) != set(qs):
         errs.append("a name and a note are required for every quantity and for no other")
     for q, v in (cv.get("verdicts") or {}).items():
@@ -3843,31 +3843,31 @@ def render_predictive(P: dict) -> str:
     pr, cx = cur["predictive"], cur["contexts"]
     vrows = []
     for vi, v in enumerate(pr["verdicts"]):
-        nums = "; ".join(f'{lxi(n["id"])} <b data-k="pred.v{vi}.{ni}" data-v="{n["value"]}">{E(dec_it(n["value"], n["digits"]))}</b>' for ni, n in enumerate(v["numbers"]))
-        vrows.append(f'<tr data-verdict="{E(v["verdict"])}"><td data-label="{E(U["pred_c_cmp"])}">{lxi(v["comparison_it"])}</td><td data-label="{E(U["pred_c_verdict"])}"><span class="chip vd vd-{E(v["verdict"])}">{E(U["pred_v_" + v["verdict"]])}</span></td><td data-label="{E(U["pred_c_num"])}">{nums}</td><td class="mini" data-label="{E(U["pred_c_reopen"])}">{E(v["reopen_it"])}</td></tr>')
-    meths = "".join(f'<li><b>{E(m["id"])}</b> {lxi(m["it"])}</li>' for m in pr["methods"])
+        nums = "; ".join(f'{lx(n["id"])} <b data-k="pred.v{vi}.{ni}" data-v="{n["value"]}">{E(dec_it(n["value"], n["digits"]))}</b>' for ni, n in enumerate(v["numbers"]))
+        vrows.append(f'<tr data-verdict="{E(v["verdict"])}"><td data-label="{E(U["pred_c_cmp"])}">{lx(v["comparison_it"])}</td><td data-label="{E(U["pred_c_verdict"])}"><span class="chip vd vd-{E(v["verdict"])}">{E(U["pred_v_" + v["verdict"]])}</span></td><td data-label="{E(U["pred_c_num"])}">{nums}</td><td class="mini" data-label="{E(U["pred_c_reopen"])}">{lx(v["reopen_it"])}</td></tr>')
+    meths = "".join(f'<li><b>{E(m["id"])}</b> {lx(m["it"])}</li>' for m in pr["methods"])
     uni = pr["universe"]
     uni_txt = (f'<b data-k="pred.universe" data-v="{uni["families"]}">{E(fmt_it(uni["families"]))}</b> ' + E(U["pred_universe_txt"].format(s=fmt_it(uni["signatures"]), p=fmt_it(uni["pilot_families"]), c=fmt_it(uni["catalogue_families"]))))
     thr = E(U["pred_threshold_txt"].format(t=dec_it(pr["threshold"], 2), n=uni["families"], m=dec_it(pr["minimum_detectable_effect"], 3)))
     crow = []
     for r in cx["rows"]:
         lab = lambda k: E(U[k])
-        crow.append(f'<tr data-q="{E(r["id"])}" data-verdict="{E(r["verdict"])}"><th scope="row">{lxi(r["quantity_it"])}<div class="mini mut">{E(r["id"])} · {lxi(r["note_it"])}</div></th>'
+        crow.append(f'<tr data-q="{E(r["id"])}" data-verdict="{E(r["verdict"])}"><th scope="row">{lx(r["quantity_it"])}<div class="mini mut">{E(r["id"])} · {lx(r["note_it"])}</div></th>'
                     f'<td data-label="{lab("ctx_c_hi")}">{numit("ctx." + r["id"] + ".higher", r["higher"])}</td><td data-label="{lab("ctx_c_lo")}">{numit("ctx." + r["id"] + ".lower", r["lower"])}</td>'
                     f'<td data-label="{lab("ctx_c_ns")}">{numit("ctx." + r["id"] + ".other", r["other"])}</td><td data-label="{lab("ctx_c_unk")}">{numit("ctx." + r["id"] + ".unknown", r["unknown"])}</td>'
                     f'<td data-label="{lab("ctx_c_models")}">{numit("ctx." + r["id"] + ".models", r["models_resolved"])} / {numit("ctx." + r["id"] + ".measured", r["models_measured"])}</td>'
                     f'<td data-label="{lab("ctx_c_verdict")}"><span class="chip vd vd-{E(r["verdict"])}">{E(U["ctx_v_" + r["verdict"]])}</span></td></tr>')
     heads = "".join(f"<th>{E(c)}</th>" for c in cx["context_ids"])
-    wide = "".join(f'<tr><th scope="row">{lxi(r["quantity_it"])}<div class="mini mut">{E(r["id"])}</div></th>' + "".join(f"<td>{E(U['ctx_d_' + d])}</td>" for d in r["directions"]) + "</tr>" for r in cx["rows"])
-    mod = "; ".join(f'{E(c)}: {lxi(cx["model_labels_it"][cx["models_of"][c]])}' for c in cx["context_ids"])
+    wide = "".join(f'<tr><th scope="row">{lx(r["quantity_it"])}<div class="mini mut">{E(r["id"])}</div></th>' + "".join(f"<td>{E(U['ctx_d_' + d])}</td>" for d in r["directions"]) + "</tr>" for r in cx["rows"])
+    mod = "; ".join(f'{E(c)}: {lx(cx["model_labels_it"][cx["models_of"][c]])}' for c in cx["context_ids"])
     facts = U["ctx_facts"].format(cells=f'<b data-k="ctx.cells" data-v="{cx["cells"]}">{fmt_it(cx["cells"])}</b>', contexts=f'<b data-k="ctx.contexts" data-v="{cx["contexts"]}">{cx["contexts"]}</b>',
                                   quantities=f'<b data-k="ctx.quantities" data-v="{cx["quantities"]}">{cx["quantities"]}</b>', measured=f'<b data-k="ctx.measured" data-v="{cx["measured"]}">{cx["measured"]}</b>',
                                   unknown=f'<b data-k="ctx.unknown" data-v="{cx["unknown"]}">{cx["unknown"]}</b>', models=f'<b data-k="ctx.models" data-v="{cx["models"]}">{cx["models"]}</b>')
     return (f'<section id="predictive" aria-labelledby="h-pred"><h2 id="h-pred">{E(U["pred_h"])}</h2><p class="note"><b>{E(U["pred_label"])}</b></p>'
-            f'<dl class="pred-dl"><dt>{E(U["pred_q"])}</dt><dd>{E(pr["question_it"])}</dd><dt>{E(U["pred_methods"])}</dt><dd><ul class="mini">{meths}</ul></dd>'
+            f'<dl class="pred-dl"><dt>{E(U["pred_q"])}</dt><dd>{lx(pr["question_it"])}</dd><dt>{E(U["pred_methods"])}</dt><dd><ul class="mini">{meths}</ul></dd>'
             f'<dt>{E(U["pred_prereg"])}</dt><dd>{E(U["pred_prereg_txt"])}</dd><dt>{E(U["pred_universe"])}</dt><dd>{uni_txt}</dd><dt>{E(U["pred_threshold"])}</dt><dd>{thr}</dd></dl>'
             f'<h3>{E(U["pred_verdict_h"])}</h3><div class="scrollx"><table class="tbl pred-t stk"><thead><tr><th>{E(U["pred_c_cmp"])}</th><th>{E(U["pred_c_verdict"])}</th><th>{E(U["pred_c_num"])}</th><th>{E(U["pred_c_reopen"])}</th></tr></thead><tbody>{"".join(vrows)}</tbody></table></div>'
-            f'<h3>{E(U["pred_limits_h"])}</h3><ul class="mini">{"".join("<li>" + lxi(x) + "</li>" for x in pr["limits_it"])}</ul><p class="mini"><b>{E(U["sel_warn_prob"])}</b></p>'
+            f'<h3>{E(U["pred_limits_h"])}</h3><ul class="mini">{"".join("<li>" + lx(x) + "</li>" for x in pr["limits_it"])}</ul><p class="mini"><b>{E(U["sel_warn_prob"])}</b></p>'
             f'<h2 id="contexts">{E(U["ctx_h"])}</h2><p class="lead">{E(U["ctx_lead"])}</p><p>{facts}</p><div class="note"><b>{E(U["ctx_no_subgroup"])}</b></div><p class="mini mut">{E(U["ctx_def"])}</p>'
             f'<div class="scrollx"><table class="tbl ctx-t stk"><thead><tr><th>{E(U["ctx_c_q"])}</th><th>{E(U["ctx_c_hi"])}</th><th>{E(U["ctx_c_lo"])}</th><th>{E(U["ctx_c_ns"])}</th><th>{E(U["ctx_c_unk"])}</th><th>{E(U["ctx_c_models"])}</th><th>{E(U["ctx_c_verdict"])}</th></tr></thead><tbody>{"".join(crow)}</tbody></table></div>'
             f'<details class="inl"><summary>{E(U["ctx_full"])}</summary><p class="mini mut">{E(U["ctx_models_h"])}: {mod}</p><div class="scrollx"><table class="tbl"><thead><tr><th></th>{heads}</tr></thead><tbody>{wide}</tbody></table></div></details>'
@@ -5836,8 +5836,9 @@ def localise_it_fields(obj):
             if key in IT_DATA_FIELDS and isinstance(value, str):
                 result[key] = lxt(value)
             elif key in ("predictive", "contexts"):
+                catalogue = TRANS.get(CUR["lang"], {}).get("content", {})
                 result[key] = _map_strings(
-                    value, lambda text: lxt(text) if AUTH_IT.get(text_hash(text)) == text else text
+                    value, lambda text: catalogue.get(text_hash(text), text)
                 )
             else:
                 result[key] = localise_it_fields(value)

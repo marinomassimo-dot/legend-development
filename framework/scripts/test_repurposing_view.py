@@ -38,7 +38,7 @@ def embedded(page: str) -> dict:
 class RealData(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.page = rv.build(DR)
+        cls.page = rv.build(DR, lang="it")
         cls.nums = static_numbers(cls.page)
         cls.P = embedded(cls.page)
         cls.sm = json.loads((DR / "coverage/coverage_summary.json").read_text())
@@ -148,7 +148,7 @@ class RealData(unittest.TestCase):
         self.assertIn('href="https://www.wwox.org/current-research"', self.page)
 
     def test_determinism(self):
-        self.assertEqual(rv.build(DR), self.page)
+        self.assertEqual(rv.build(DR, lang="it"), self.page)
         self.assertEqual(rv.build(DR, "shareable"), rv.build(DR, "shareable"))
 
     def test_committed_views_are_current(self):
@@ -287,7 +287,7 @@ class Browser(unittest.TestCase):
         cls.tmp = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         cls.addClassCleanup(browser_scratch.remove_tree, cls.tmp.name)   # also when setUpClass or a test fails; ADV-299
         cls.html = Path(cls.tmp.name) / "v.html"
-        cls.html.write_text(rv.build(DR), encoding="utf-8")
+        cls.html.write_text(rv.build(DR, lang="it"), encoding="utf-8")
         cls.P = embedded(cls.html.read_text())
 
     @classmethod
@@ -411,7 +411,7 @@ class Browser(unittest.TestCase):
 class Curated(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.full = rv.build(DR, "full")
+        cls.full = rv.build(DR, "full", "it")
         cls.share = rv.build(DR, "shareable", "it")
         cls.PF, cls.PS = embedded(cls.full), embedded(cls.share)
         cls.allow = json.loads((DR / "view/shareable_sources.json").read_text())
@@ -853,7 +853,7 @@ class ShareableAudit(unittest.TestCase):
                 self.assertEqual(self.audit(f.read_text(encoding="utf-8")).violations, [], str(f))
 
     def test_full_build_fails_the_audit(self):
-        k = self.kinds(rv.build(DR, "full"))
+        k = self.kinds(rv.build(DR, "full", "it"))
         self.assertIn("not-a-shareable-build", k)
         self.assertTrue(k & {"forbidden-name", "pair-link-source-not-class-A", "field-must-be-empty"}, k)
 
@@ -993,7 +993,7 @@ class ShareableAudit(unittest.TestCase):
                     self.assertNotRegex(d[k], r"\.(md|json)|/")
         self.assertEqual([m.group(0) for m in rv.FILE_TOKEN_RE.finditer(page) if m.group(0) not in rv.PACKAGE_FILE_NAMES and not m.group(0).startswith("class_b/")], [])
         # the full build keeps everything
-        full = rv.build(DR, "full")
+        full = rv.build(DR, "full", "it")
         for w in ("Hesperadin", "AZD7545", "claim source DTC"):
             self.assertIn(w, full)
 
@@ -1991,7 +1991,7 @@ class It6P13Data(unittest.TestCase):
     def setUpClass(cls):
         cls.P = rv.build_payload(DR)
         cls.cur = cls.P["cur"]
-        cls.page = rv.build(DR)
+        cls.page = rv.build(DR, lang="it")
         cls.titles = rv.load_titles(DR)
         cls.eg_doc = json.loads((DR / rv.GRAPH_NAME).read_text())
         cls.wo_doc = json.loads((DR / rv.WORK_ORDER_NAME).read_text())
@@ -2358,7 +2358,7 @@ class WorkOrderFigure(unittest.TestCase):
         cls.doc = json.loads((DR / "view/work_order.json").read_text())
         cls.entry = next(e for e in cls.doc["entries"] if e["need"] == cls.NEED)
         cls.figs = cls.entry["figure"]
-        cls.full = rv.build(DR, "full")
+        cls.full = rv.build(DR, "full", "it")
         cls.share = rv.build(DR, "shareable", "it")
         cls.P = rv.build_payload(DR)
 
@@ -2494,7 +2494,7 @@ class It7P7Data(unittest.TestCase):
     def setUpClass(cls):
         cls.P = rv.build_payload(DR)
         cls.cur = cls.P["cur"]
-        cls.page = rv.build(DR)
+        cls.page = rv.build(DR, lang="it")
         cls.h = re.sub(r"<script\b.*?</script>", "", cls.page, flags=re.S)
         cls.counts = json.loads((DR / rv.P2_DIR / "counts.json").read_text())
         cls.p3 = json.loads((DR / rv.P3_DIR / "results/results_summary.json").read_text())
@@ -2578,7 +2578,14 @@ class It7P7Data(unittest.TestCase):
         self.assertIn("il percentile del modello non è mostrato affatto", self.h)
         self.assertIn("Nessuna probabilità clinica calibrata è mostrata", self.h)
         body = re.sub(r"<[^>]+>", " ", self.h)
-        self.assertEqual(len(re.findall(r"percentil", body, re.I)), body.count("il percentile del modello non è mostrato affatto") + len(re.findall(r"95° percentile", body)) + len(re.findall(r"stesso percentile", body)))
+        labels = (
+            "il percentile del modello non è mostrato affatto",
+            "95° percentile",
+            "stesso percentile",
+            "95th percentile of the paired null distribution",
+            "same percentile, verifier",
+        )
+        self.assertEqual(len(re.findall(r"percentil", body, re.I)), sum(body.count(label) for label in labels))
         for e in self.cur["hypotheses"]:
             self.assertNotIn("pct_OE", json.dumps(e))
         self.assertNotIn("pct_OE", json.dumps(self.cur["predictive"]))
@@ -2655,8 +2662,8 @@ class It7P7Data(unittest.TestCase):
         self.assertEqual(pr["verdicts"][3]["numbers"][2]["value"], round(self.e1["regions"]["HPC"]["exact_p_one_sided"], 3))
         self.assertEqual(self.nums["pred.universe"], "256")
         self.assertEqual([n["value"] for n in pr["verdicts"][3]["numbers"]], [0.329, 0.389, 0.06, 0.396])      # both draws of the matched null are on the page
-        self.assertIn("circa 0,39", self.h)
-        self.assertIn("intervallo di confidenza al 90%", self.h)
+        self.assertIn("about 0.39", self.h)
+        self.assertIn("90% confidence interval", self.h)
         self.assertNotIn("IC90", self.h)
         for v in pr["verdicts"]:
             self.assertTrue(v["reopen_it"])
@@ -2714,15 +2721,15 @@ class It7P7Data(unittest.TestCase):
             want = ("no_data" if not cells else "discordant" if len(signs) == 2 else ("concordant" if len(next(iter(models.values()))) >= 2 else "single_system") if signs else "no_resolved_sign")
             self.assertEqual(r["verdict"], want, r["id"])
             self.assertTrue(r["note_it"])
-        for r in cx["rows"]:      # the matrix shows Italian words, not raw tokens, and the full matrix is labelled with the Italian quantity names
+        for r in cx["rows"]:      # the matrix uses localized display labels and retains the underlying verdict codes
             for d in r["directions"]:
                 self.assertIn("ctx_d_" + d, rv.UI_IT)
         for tok in ("no_resolvable_sign", "lower_non_specific", "set_dependent", ">UNKNOWN<"):
             self.assertNotIn(tok, re.sub(r'data-[a-z]+="[^"]*"', "", self.h.split('id="contexts"')[1]))
-        self.assertIn("Ipereccitabilità", self.h)
+        self.assertIn("Network hyperexcitability or seizures", self.h)
         for bad in ("Iperecitabilità", "deposito murino", "nullo appaiato", "furono registrati", "ricongelato", "consigliate"):
             self.assertNotIn(bad, self.h, bad)
-        self.assertIn("Drosophila (mosca)", self.h)
+        self.assertIn("Drosophila (fly)", self.h)
 
     def test_context_mutations_are_refused(self):
         cv = json.loads((DR / rv.CTX_NAME).read_text())
@@ -2738,7 +2745,7 @@ class It7P7Data(unittest.TestCase):
         c = json.loads(json.dumps(cv)); c["expect"]["unknown"] = 90
         self.assertTrue(rv.validate_contexts(c, self.rows4, st))
         c = json.loads(json.dumps(cv)); c["model_labels_it"].pop("rat")
-        self.assertTrue(any("Italian label" in e for e in rv.validate_contexts(c, self.rows4, st)))
+        self.assertTrue(any("display label" in e for e in rv.validate_contexts(c, self.rows4, st)))
         c = json.loads(json.dumps(cv)); del c["verdicts"]["Q05"]
         self.assertTrue(rv.validate_contexts(c, self.rows4, st))
         rows = [dict(r) for r in self.rows4[:-1]]
@@ -3018,7 +3025,7 @@ class MatchingDirectionView(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.full = rv.build(DR, "full")
+        cls.full = rv.build(DR, "full", "it")
         cls.share = rv.build(DR, "shareable", "it")
         cls.md_full = embedded(cls.full)["cur"]["ranking"]["matching_direction"]
         cls.md_share = embedded(cls.share)["cur"]["ranking"]["matching_direction"]
@@ -3076,7 +3083,7 @@ class It20P6Dashboard(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.full = rv.build(DR, "full")
+        cls.full = rv.build(DR, "full", "it")
         cls.share = rv.build(DR, "shareable", "it")
         cls.PS = embedded(cls.share)
 
