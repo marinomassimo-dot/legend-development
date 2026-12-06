@@ -37,7 +37,8 @@ function updateRankings() {
   for (const group of groups) {
     group.rows.forEach((row, index) => {
       const name = row.querySelector('th').textContent.toLocaleLowerCase();
-      row.hidden = query ? !name.includes(query) : !group.expanded && index >= previewSize;
+      const sourceName = row.dataset.compound.toLocaleLowerCase();
+      row.hidden = query ? !name.includes(query) && !sourceName.includes(query) : !group.expanded && index >= previewSize;
       if (!row.hidden) matches++;
     });
     group.toggle.hidden = Boolean(query) || group.rows.length <= previewSize;

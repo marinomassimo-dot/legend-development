@@ -331,6 +331,16 @@ class Atlas:
             ],
         }
 
+    @staticmethod
+    def compound_entry(data, name):
+        return next((
+            entry for entry in data["compounds"]
+            if name in (
+                entry["compound"].casefold(),
+                entry.get("label", entry["compound"]).casefold(),
+            )
+        ), None)
+
     def compound(self, term, brief=False, scenarios=False):
         if brief and scenarios:
             raise ValueError(
@@ -341,9 +351,7 @@ class Atlas:
             raise ValueError("Enter a compound name")
         for _ in range(2):
             data = self.read("indice.json")
-            entry = next(
-                (c for c in data["compounds"] if c["compound"].casefold() == name), None
-            )
+            entry = self.compound_entry(data, name)
             if entry is None:
                 try:
                     mentions = self.sources(term, "ADV", 3)["results"]
@@ -357,9 +365,10 @@ class Atlas:
                     "ADV_catalogue_mentions": mentions,
                     "search_catalogue": PUBLIC + "catalogo.html?q=" + quote_query(term),
                     "matches": [
-                        c["compound"]
+                        c.get("label", c["compound"])
                         for c in data["compounds"]
-                        if name in c["compound"].casefold()
+                        if name in c.get("label", c["compound"]).casefold()
+                        or name in c["compound"].casefold()
                     ][:15],
                 }
             record = (
@@ -460,15 +469,12 @@ def main():
     def legend_history(name: str) -> dict:
         """Read the observed changes in base rank, score and qualification across archived rounds for both research goals."""
         for _ in range(2):
+            current = atlas.read("indice.json")
             index = atlas.read("storia/indice.json")
-            record = next(
-                (
-                    path
-                    for compound, path in index["compounds"].items()
-                    if compound.casefold() == name.strip().casefold()
-                ),
-                None,
-            )
+            if current["revision"] != index["revision"]:
+                continue
+            entry = atlas.compound_entry(current, name.strip().casefold())
+            record = index["compounds"].get(entry["compound"]) if entry else None
             if not record:
                 return {"found": False, "revision": index["revision"]}
             history = atlas.read(record)

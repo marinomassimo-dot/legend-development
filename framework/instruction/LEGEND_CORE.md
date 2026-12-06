@@ -59,6 +59,10 @@ Severity/prognosis classification **is not an autonomous goal**. It rises in pri
 
 No information may be lost, partially reconstructed, or destructively compressed. If preservation is not guaranteed → COMMIT BLOCKED.
 
+Write first-party repository content in English, including registry entries, knowledge-base records,
+Atlas text, reviews and generated descriptions. Preserve source identifiers and locators. Label
+translations of source passages and keep each translation traceable to its original.
+
 ---
 
 ## 3. EPISTEMIC DISCIPLINE

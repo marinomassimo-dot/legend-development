@@ -78,7 +78,7 @@ def sample(db, folder, per_group=3):
                 stamp=stamp,
                 line=line,
                 excerpt=excerpt[0],
-                review_reason="La fonte di un collegamento precedente ha cambiato versione",
+                review_reason="A source for a previous link has changed",
             )
         )
         paths.add((scope, path))
@@ -136,14 +136,14 @@ def review_inputs(sources):
 def checked_labels(proposal, sources):
     identifiers = {"S" + str(i): source["key"] for i, source in enumerate(sources, 1)}
     if not isinstance(proposal, dict):
-        raise ValueError("Verbale non valido")
+        raise ValueError("Invalid review report")
     result = dict(proposal)
-    result["esaminati"] = [
-        identifiers.get(label) for label in proposal.get("esaminati", [])
+    result["reviewed"] = [
+        identifiers.get(label) for label in proposal.get("reviewed", [])
     ]
-    result["relazioni"] = [
+    result["relations"] = [
         dict(edge, key=identifiers.get(edge.get("key")))
-        for edge in proposal.get("relazioni", [])
+        for edge in proposal.get("relations", [])
     ]
     return checked(result, sources)
 
@@ -152,17 +152,17 @@ def checked(result, sources):
     by_key = {source["key"]: source for source in sources}
     if (
         not isinstance(result, dict)
-        or not isinstance(result.get("verbale"), str)
-        or not result["verbale"].strip()
+        or not isinstance(result.get("report"), str)
+        or not result["report"].strip()
     ):
-        raise ValueError("Manca il verbale del curatore")
-    reviewed = result.get("esaminati", [])
+        raise ValueError("Missing curator report")
+    reviewed = result.get("reviewed", [])
     if not isinstance(reviewed, list) or not all(
         isinstance(k, str) and k in by_key for k in reviewed
     ):
-        raise ValueError("Estratto sconosciuto nel verbale")
+        raise ValueError("Unknown excerpt in the report")
     edges = []
-    for edge in result.get("relazioni", []):
+    for edge in result.get("relations", []):
         source = by_key.get(edge.get("key"))
         words = [edge.get(k) for k in ("subject", "relation", "object", "anchor")]
         if (
@@ -170,10 +170,10 @@ def checked(result, sources):
             or source["key"] not in reviewed
             or not all(isinstance(v, str) and 0 < len(v.strip()) <= 260 for v in words)
         ):
-            raise ValueError("Proposta priva di fonte o relazione")
+            raise ValueError("Proposal is missing a source or relation")
         subject, relation, obj, anchor = words
         if anchor not in source["excerpt"]:
-            raise ValueError("La citazione non corrisponde all'estratto")
+            raise ValueError("The quote does not match the excerpt")
         locator = source["line"] + source["excerpt"].split(anchor, 1)[0].count("\n")
         edges.append(
             dict(
@@ -187,7 +187,7 @@ def checked(result, sources):
                 anchor=anchor,
             )
         )
-    return {"reviewed": reviewed, "edges": edges, "verbale": result["verbale"]}
+    return {"reviewed": reviewed, "edges": edges, "report": result["report"]}
 
 
 def apply_annotations(graph, db, folder):
@@ -205,9 +205,9 @@ def apply_annotations(graph, db, folder):
                 label=name,
                 path=path,
                 line=edge["line"],
-                anchor="riga " + str(edge["line"]),
-                status="annotazione del curatore",
-                details={"citazione": edge["anchor"], "ambito": scope},
+                anchor="line " + str(edge["line"]),
+                status="curator annotation",
+                details={"source quote": edge["anchor"], "scope": scope},
             )
             ids.append(nid)
         graph["edges"].append(
@@ -215,7 +215,7 @@ def apply_annotations(graph, db, folder):
                 *ids,
                 edge["relation"],
                 f"{path}:{edge['line']}",
-                "Annotazione del curatore · verificare la fonte",
+                "Curator annotation · verify at source",
             )
         )
     return graph, {"visibili": len(active), "da_rivedere": len(pending)}

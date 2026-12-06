@@ -366,9 +366,9 @@ OUT_NAME = {"full": "index.html", "shareable": "index_shareable.html"}
 
 
 def out_name(src: str, lang: str) -> str:
-    """File name of one rendering in view/: the shareable English page keeps the historical name, the other languages sit beside it; the full view is one language (default Italian)."""
+    """The English render of each edition keeps the established default filename."""
     base = OUT_NAME[src]
-    if (src == "shareable" and lang == "en") or (src == "full" and lang == "it"):
+    if lang == "en":
         return base
     return base.replace(".html", f".{lang}.html")
 
@@ -381,7 +381,7 @@ def check_langs_for(src: str, lang):
 def langs_for(src: str, lang):
     """The hosted build is English. Other locales can still be rendered explicitly."""
     if lang in (None, ""):
-        return list(PUBLIC_LANGS) if src == "shareable" else ["it"]
+        return list(PUBLIC_LANGS)
     return list(LANGS) if lang == "all" else [lang]
 
 
@@ -5917,7 +5917,7 @@ def render(P: dict, dr: Path = DEFAULT_DR, *, compound_analyses: bool = False) -
 
 
 def build(dr: Path = DEFAULT_DR, source: str = "full", lang: str | None = None, *, compound_analyses: bool = False) -> str:
-    lang = lang or ("en" if source == "shareable" else "it")          # the shareable edition opens in English; the local full view stays Italian unless asked
+    lang = lang or "en"
     if lang not in LANGS:
         raise SystemExit(f"unknown language {lang!r}: one of {', '.join(LANGS)}")
     load_translations(dr)
@@ -6538,7 +6538,7 @@ def main(argv=None) -> int:
     ap.add_argument("--source", choices=list(SOURCES), default=None,
                     help="run: full (default) embeds every row, written to view/index.html; shareable embeds only allowlisted rows (view/shareable_sources.json), written to view/index_shareable.html. check: both unless given")
     ap.add_argument("--out", type=Path, default=None, help="output file (default: <dr>/view/index.html or index_shareable.html); with check and no --source, only valid for one source")
-    ap.add_argument("--lang", choices=list(LANGS) + ["all"], default=None, help="run: page language (shareable: English; full: Italian for local analysis); i18n: collect or check the translation files")
+    ap.add_argument("--lang", choices=list(LANGS) + ["all"], default=None, help="run: page language (English by default); i18n: collect or check the translation files")
     ap.add_argument("--what", choices=["collect", "check"], default="check", help="i18n: collect writes view/i18n/ui_source.json and content_source.json; check verifies the translation files")
     ap.add_argument("--refresh", action="store_true", help="titles: fetch the missing titles (NCBI esummary, keyless, one call per 100 ids, no e-mail or tool parameter) into view/source_titles.json")
     ap.add_argument("--refetch", action="store_true", help="titles --refresh: fetch every referenced PMID again, not only the missing ones")
@@ -6609,6 +6609,8 @@ def main(argv=None) -> int:
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(text, encoding="utf-8")
             print(f"wrote {out} ({len(text.encode('utf-8')):,} bytes, source {src}, language {lg})")
+            if src == "full" and lg == "en" and not a.out:
+                (out.parent / "index.en.html").write_text(text, encoding="utf-8")
         return 0
     rc = 0
     for src in ([a.source] if a.source else list(SOURCES)):

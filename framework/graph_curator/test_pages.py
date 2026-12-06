@@ -201,18 +201,19 @@ class PublicAtlasTest(unittest.TestCase):
             root = Path(temp)
             (root / "sintesi").mkdir()
             record = "0123456789abcdef.json"
-            entry = {"compound": "A", "record": "composti/" + record}
+            entry = {"compound": "L-serina", "label": "L-serine", "record": "composti/" + record}
             (root / "indice.json").write_text(
                 json.dumps({"revision": "v1", "iteration": 7, "compounds": [entry]})
             )
             brief = {
-                "compound": "A",
+                "compound": "L-serina",
                 "revision": "v1",
                 "iteration": 7,
                 "goals": {"crisi": {"score": "1"}, "sviluppo": {"score": "2"}},
             }
             (root / "sintesi" / record).write_text(json.dumps(brief))
-            self.assertEqual(Atlas(root).compound("A", True)["goals"], brief["goals"])
+            self.assertEqual(Atlas(root).compound("L-serina", True)["goals"], brief["goals"])
+            self.assertEqual(Atlas(root).compound("L-serine", True)["goals"], brief["goals"])
 
     def test_historical_rank_groups_only_consecutive_observed_rounds(self):
         with tempfile.TemporaryDirectory() as temp:
