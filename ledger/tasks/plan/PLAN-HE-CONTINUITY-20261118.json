@@ -1968,17 +1968,28 @@
     },
     {
      "step": "2026-12-07 privacy forms: add the approved new word forms (parental including the colloquial two), new-word-only hits REVIEW when a study is named and no reference allele is near, else BLOCK; before/after counts; failing-then-passing tests; spec in checkpoint AQ",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV decision 2026-12-07 on the rule audit",
-     "accepted_at": "2026-12-07T12:45:44Z"
+     "accepted_at": "2026-12-07T12:45:44Z",
+     "updated_at": "2026-12-07T14:08:31Z",
+     "evidence": "commit 64404b4b7: one tree BLOCK 0->0, REVIEW 49->56, lost 0; a planted test per added form; gate, cache proof, atlas and pages builds pass"
     },
     {
      "step": "2026-12-07 no-concentration check: fix the missed synthetic cases of the ADV-568 scans with tests, then add the check to the gate as REVIEW-only with the count on main; spec in checkpoint AQ",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV decision 2026-12-07 on the rule audit, point 2",
-     "accepted_at": "2026-12-07T12:45:54Z"
+     "accepted_at": "2026-12-07T12:45:54Z",
+     "evidence": "commit 64404b4b7: 4 missed probes now found by both ADV-568 scans, tests added; gate lists 10 figures (4 REVIEW lines) on main 2026-12-07, never BLOCK",
+     "updated_at": "2026-12-07T14:08:36Z"
+    },
+    {
+     "step": "2026-12-07 concentration counts: note the gate's CONCENTRATION_FIGURE count on main at each HE recall day and give ADV the week's counts on or after 2026-12-14 for the BLOCK decision (start: 10 figures, 4 lines)",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV approval recorded in CHECKPOINT_HE_20261207_AQ.md section 3",
+     "accepted_at": "2026-12-07T14:08:43Z"
     }
    ]
   }
@@ -3514,6 +3525,13 @@
    "at": "2026-12-07T12:45:54Z",
    "source": "ADV decision 2026-12-07 on the rule audit, point 2",
    "step_sha256": "1f1ced96b23b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T14:08:43Z",
+   "source": "ADV approval recorded in CHECKPOINT_HE_20261207_AQ.md section 3",
+   "step_sha256": "f68f546848a3",
    "reopened_block": false,
    "authorised_by": null
   }
