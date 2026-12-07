@@ -324,8 +324,8 @@ a depth the ledger does not carry. Not repaired here — flagged with both locat
 
 ### 5.2 · 🎯 `PMID 38407561` (Nishino 2024) — an RNA measurement on a canonical splice allele, from **blood**
 
-`FT-110` is built on a measured absence: *"nella letteratura WWOX i **trascritti** degli alleli di
-splicing sono quasi mai stati guardati: tre misure in tutto, una sola raggiungibile da qui"*, and it
+`FT-110` is built on a measured absence: *"the WWOX literature has rarely measured **transcripts** from splice alleles:
+three measurements in total, only one accessible here"*, and it
 proposes fibroblast RT-PCR ± cycloheximide as the experiment that would convert `DL-BIO-002` from
 in-silico to measured and give `TX-001` its denominator.
 
@@ -731,3 +731,5 @@ genotype-class-level literature content from public sources. Every allele named 
 individual or family reported in its own source; alleles are never pooled across individuals,
 populations or species, and same class is never same allele. No individual-level record is
 reintroduced.*
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/route_recovery_wave2_20260923.md).*

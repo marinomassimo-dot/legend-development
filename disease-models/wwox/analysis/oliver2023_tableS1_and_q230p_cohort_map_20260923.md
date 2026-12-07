@@ -101,7 +101,7 @@ is proposed here.** What changes is that reservation (1) now has a number behind
 ### 2.2 · 🔴 `c.1057-2A>G` is ABSENT from the whole compilation — reservation (3) moves from possible to verified
 
 `CLAIM 033` reservation (3) warned that a canonical acceptor allele of the reference genotype class
-*"potrebbe non appartenere alla popolazione studiata"* because Oliver enrolled only
+*"might fall outside the study population"* because Oliver enrolled only
 pathogenic/likely-pathogenic variants.
 
 **Search of all 90 allele-observations: `1057` = 0 hits.**
@@ -295,3 +295,5 @@ It is offered to the `ataxia_without_cerebellar_lesion` node as a **lead**, not 
 
 🔴 **No canonical file, registry, queue, ledger or state manifest was modified by this reading.**
 `CLAIM 033` is **untouched**; the six Operator-gated candidates were **not** touched.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/oliver2023_tableS1_and_q230p_cohort_map_20260923.md).*

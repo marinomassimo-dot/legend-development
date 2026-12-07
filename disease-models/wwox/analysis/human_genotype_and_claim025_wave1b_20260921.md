@@ -62,7 +62,7 @@ heading is not the bare ID but `### DL-MECH-020 — WWOX-loss induce un fenotipo
 HIF1α: razionale meccanicistico WWOX-specifico per la dieta chetogenica`. It is at
 `discovery_ledger_current.md:457`, and it states the corroboration weight in its own words:
 
-> *"⚠️ **E non sono due voci che si corroborano:** sono **un primario di un laboratorio più la review dello stesso laboratorio su quel primario**, appoggiati ai topi di Aqeilan e a una linea MCF7. **Peso di corroborazione: uno.**"*
+> *"⚠️ **The two entries provide one corroborating source:** **a primary study and the same laboratory's review of it**, drawing on Aqeilan's mice and an MCF7 cell line. **Corroboration weight: one.**"*
 
 **§ 7's corroboration answer now rests on the record itself, not on a substitute.**
 
@@ -71,16 +71,16 @@ This is the more consequential of the two, and it changes what this reading is w
 `discovery_ledger_current.md:1340` carries:
 
 > ### `DL-MECH-053` — *Una chiamata exon-level corretta puo' nascondere un'architettura WWOX allelica diversa*
-> - **Status:** `promoted-to-CC` · **Tag:** DATO (PMID 37974179) + INFERENZA multi-paper (con PMID 35573960)
-> - **Fonte:** Dong et al. 2023, PMID 37974179 / PMCID PMC10652538; main text, figure e due supplementari letti integralmente. Dossier: `staging/deepdive_PMID37974179_Dong2023.md`.
+> - **Status:** `promoted-to-CC` · **Tag:** DATA (PMID 37974179) + cross-paper INFERENCE (with PMID 35573960)
+> - **Source:** Dong et al. 2023, PMID 37974179 / PMCID PMC10652538. The main text, figures, and two supplements were read in full. Dossier: `staging/deepdive_PMID37974179_Dong2023.md`.
 
 🔴 **The headline finding I was dispatched to establish is already held, in a lead whose title says
 it in one line.** `DL-MECH-053` already records the WES/qPCR-vs-WGS inversion, already records
-*"nessun RNA, proteina o funzione"*, already records that residual function of the `del ex6-8`
-allele is *"soltanto predetta"*, and — remarkably — **already records the very size-swap defect I
-found independently at L05**: *"le dimensioni delle due delezioni paterne sono scambiate in una
-frase narrativa"*. Its framing is also better than mine and I adopt it: *"La diagnosi WWOX
-biallelica non era falsa, ma la rappresentazione era incompleta."*
+*"no RNA, protein, or functional measurements"*, already records that residual function of the `del ex6-8`
+allele is *"only predicted"*, and — remarkably — **already records the very size-swap defect I
+found independently at L05**: *"the sizes of the two paternal deletions are transposed in one
+sentence of narrative text"*. Its framing is also better than mine and I adopt it: *"The biallelic WWOX diagnosis was
+correct, but its representation was incomplete."*
 
 **So the paper-registry stub is stale, not the laboratory's knowledge.** `CORPUS-STUB-096` says
 `not_processed` and `LIT-0118` says `discovered` while a `promoted-to-CC` lead cites the paper's
@@ -939,7 +939,7 @@ fingerprinted artefact exactly, so this is not a transcription question about th
 | Reading | What it would mean | What supports it |
 |---|---|---|
 | **(a) Scientific error** | The lead assigns this proband to two genotype classes the source does not support, and the assignment should be corrected at the ledger. | The descriptors are flatly contradicted by the paper's own text, and the lead is `promoted-to-CC` — i.e. already load-bearing. |
-| **(b) De-identification substitution artefact** | *"allele di sito accettore"* and *"allele missense"* are precisely the two class names the **public edition** uses for the reference genotype; the substitution would have been introduced when the private record was rewritten for this edition, leaving the private text correct. | The public edition demonstrably substitutes reference-genotype class names elsewhere, and the rest of `DL-MECH-053` — the WES/qPCR-vs-WGS inversion, *"nessun RNA, proteina o funzione"*, residual function *"soltanto predetta"*, even the published size-swap defect — is **confirmed character-for-character** by this reading. A lead that accurate elsewhere is unlikely to have simply invented two allele classes. |
+| **(b) De-identification substitution artefact** | *"allele di sito accettore"* and *"allele missense"* are precisely the two class names the **public edition** uses for the reference genotype; the substitution would have been introduced when the private record was rewritten for this edition, leaving the private text correct. | The public edition demonstrably substitutes reference-genotype class names elsewhere, and the rest of `DL-MECH-053` — the WES/qPCR-vs-WGS inversion, *"no RNA, protein, or functional measurements"*, residual function *"only predicted"*, even the published size-swap defect — is **confirmed character-for-character** by this reading. A lead that accurate elsewhere is unlikely to have simply invented two allele classes. |
 
 🔴 **I do not choose between them, and no ledger was edited.** The two readings imply opposite
 repairs — (a) corrects the ledger, (b) corrects the de-identification mapping and leaves the science
@@ -950,3 +950,5 @@ question is visible on a surface a reader of this reading will reach.
 
 *Non-canonical analysis file. Read-only toward every canonical registry, ledger, claim and current
 file. No commit candidate. Not medical advice.*
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/human_genotype_and_claim025_wave1b_20260921.md).*

@@ -39,7 +39,7 @@ well be SDR-dependent. LEGEND has no evidence that can say so.
 
 | Step | What it is | Depth in LEGEND | Receipt |
 |---|---|---|---|
-| **LEGEND's statement** | `discovery_ledger_current.md` → **`DL-MECH-036`**: *"i residui catalitici S281A/Y293F/K297A sono necessari **sia** per l'attività enzimatica **sia** per la localizzazione perinucleare"* | non-canonical research ledger; **the ledger itself tags it `DATO (citato in review, primari da recuperare)`** | — |
+| **LEGEND's statement** | `discovery_ledger_current.md` → **`DL-MECH-036`**: *"the catalytic residues S281A/Y293F/K297A are required **both** for enzymatic activity **and** for perinuclear localization"* | non-canonical research ledger; **the ledger itself tags it `DATA (cited in a review, primary sources pending)`** | — |
 | **Hop 1 — the document LEGEND read** | **`PMID 24932569`** · Aldaz CM, Ferguson BW, Abba MC (2014) *WWOX at the crossroads of cancer, metabolic syndrome related traits and CNS pathologies*, *BBA Rev Cancer* 1846(1):188–200 · PMC4151823 · [DOI](https://doi.org/10.1016/j.bbcan.2014.06.001) — **a REVIEW, not a primary** | 🟢 **read first-hand**, twice | `FTR-20260726-24932569-01` (`legacy_reconstruction`, `partial_fulltext_read`) and `FTR-20260920-24932569-01` (`partial_fulltext_read`, fresh read, fingerprint `0d7a6670…`) |
 | **Hop 2 — the experiment** | *"(Aldaz laboratory unpublished observations)"* | 🔴 **DOES NOT EXIST AS A DOCUMENT.** No primary, no figure, no data shown, no methods, no n | ❌ none possible |
 
@@ -138,7 +138,7 @@ localisation:** this paper measures localisation (myc-WWOX IF) and a downstream 
 
 LEGEND records the dispute in `DL-MECH-036`, verbatim:
 
-> *"Aldaz colloca WWOX in sede **perinucleare/Golgi** … il lab Chang lo colloca in **mitocondri e nucleo** … La localizzazione è proprio ciò che il SDR determina → **la disputa tocca direttamente Q230P** e va tenuta aperta, non risolta per preferenza."*
+> *"Aldaz places WWOX in the **perinuclear region/Golgi** … il lab Chang lo colloca in **mitocondri e nucleo** … La localizzazione è proprio ciò che il SDR determina → **la disputa tocca direttamente Q230P** e va tenuta aperta, non risolta per preferenza."*
 
 **The lectin assay is a Golgi-function readout.** Its validity as a WWOX readout therefore depends
 on where WWOX is. Both positions, stated without resolution:
@@ -290,9 +290,9 @@ represented as anything else.
 | ID | Source file | Quote (head) | Re-match |
 |---|---|---|---|
 | `L8` | `analysis/sdr_missense_readout_assessment_20260920.md` § 5 (quoting `PMID 24932569`) | *"K297A) destroying WWOX's catalytic activity. Remarkably, we observed that the amino acids predicted …"* | **1 ✅** (second-order) |
-| `L9` | `research/discovery_ledger_current.md` `DL-MECH-036` | *"i residui catalitici S281A/Y293F/K297A sono necessari **sia** per l'attività enzimatica **sia** per la localizzazione perinucleare"* | **1 ✅** |
-| `L10` | `research/discovery_ledger_current.md` `DL-MECH-036` | *"Aldaz colloca WWOX in sede **perinucleare/Golgi**"* | **1 ✅** |
-| `L11` | `research/discovery_ledger_current.md` `DL-MECH-036` | *"**Tag**: DATO (citato in review, primari da recuperare)"* | **1 ✅** — LEGEND's own self-classification of the entry as cited |
+| `L9` | `research/discovery_ledger_current.md` `DL-MECH-036` | *"the catalytic residues S281A/Y293F/K297A are required **both** for enzymatic activity **and** for perinuclear localization"* | **1 ✅** |
+| `L10` | `research/discovery_ledger_current.md` `DL-MECH-036` | *"Aldaz places WWOX in the **perinuclear region/Golgi**"* | **1 ✅** |
+| `L11` | `research/discovery_ledger_current.md` `DL-MECH-036` | *"**Tag**: DATA (cited in a review, primary sources pending)"* | **1 ✅** — LEGEND's own self-classification of the entry as cited |
 
 **Total: 11 / 11 locators re-matched, 7 first-order against the fingerprinted preprint, 4 second-order
 against LEGEND files with the reason stated.**
@@ -426,3 +426,5 @@ Not medical advice.*
 [Update 2026-11-17, CC-20261117-ORCHESTRATOR-P47T-ABUNDANCE-WORDING-01 (IT; wording from the closure note IT56-Q05 of SCI, held files only): where this file says P47T protein is normal or at wild-type amount (lines 333,390), read "present, similar by the authors' wording, not quantified; folded state and stability untested". P47T as discriminator needs an abundance control; "normal abundance" is not shown, so the abundance control is not optional. The original sentences above are not edited. Nothing else in this file changes.]
 
 [Update 2026-11-23, ADV-205 (SCI): PAPER 542 (see the ADV-205 result folder, brainstorm_20261116/adv205_paper542_golgi_wwox_scope_sci_20261123) is a disposition-(b) instance of this candidate: the loss half only (one siRNA, no rescue); revival condition as in the ADV-205 result. No new batch, no ranking, no compound, no claim that C1 is met. The original sentences above are not edited. Nothing else in this file changes.]
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/lectin_readout_domain_dependence_20260921.md).*
