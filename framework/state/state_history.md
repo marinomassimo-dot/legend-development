@@ -24,6 +24,8 @@ the repeated `prev_batch_commit_id` and the `target_wm_version` / `last_wm_updat
 `BATCH_20260909_001` — and none of them is a current value.
 
 ```yaml
+batch_20261206_023_scope: "No version bump, WM_v7.29 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59 (IT successor 48, English translation). Derived view files rebuilt by repurposing_view.py after the translation (full and shareable pages in four languages, shareable package with its DEPLOY.md table) and the frozen card copy in cards_early_it13_p22_20261031/regenerated refreshed. No registry text changed. MINOR, no status or grade changed; no PAPER record added."
+batch_20261206_023_candidates: "CC-20261207-ORCHESTRATOR-EN-TRANSLATION-VIEW-01 (propagated)"
 batch_20261206_022_scope: "No version bump, WM_v7.29 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59 (IT successor 48, English translation). Card EB-VGB-01: two quotations of the claim registry (CLAIM 003 sentence on Chong 2023) now carry the English wording the registry has; card rebuilt from its packet by the bridge. MINOR, no status or grade changed; no PAPER record added."
 batch_20261206_022_candidates: "CC-20261207-ORCHESTRATOR-EN-TRANSLATION-CARD-QUOTES-01 (propagated)"
 batch_20261206_021_scope: "No version bump, WM_v7.29 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59 (IT successor 48, English translation). Derived files regenerated after the translation: the dismech sidecar (two fields differ, the verbatim span and the source field label), the pathograph inventory and export; three Italian anchor labels aliased in derive_dismech_sidecar.py. No registry text changed. MINOR, no status or grade changed; no PAPER record added."
