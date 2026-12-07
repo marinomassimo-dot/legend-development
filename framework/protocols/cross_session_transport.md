@@ -808,6 +808,7 @@ name (a revival or an operator rename changes it). Two live sessions may answer 
 It is refused while another live session still carries the marker (stop it, or have it write `MANDATE_RELEASED: <ID>`), when the target is not exactly one live session, or when the mandate is paused or
 cancelled. The new host then writes its `MANDATE_BOUND` line, calls CronList, and arms the recall only if none carries the mark; `route --to ADV` must show exactly one host first. Two live bound sessions
 are reported as `DUPLICATE_HOST`: nothing is resumed and nothing is chosen. A revival or a rename never transfers a mandate by itself.
+A predecessor that is stopped and whose mandate was rebound after its last bind line reads as released to `released` and `handoff`: do not resume it only to write the release line (2026-12-07: that one line cost 349k tokens of context). A stop or a crash without a rebind releases nothing.
 
 **Limits, exact.** A session cron is session-only, fires only while the session is idle and expires after 7 days (restoration on resume was observed on Claude Code 2.1.327; whether a resume restarts the
 7-day clock was not measured). No supported external command sends a prompt to a **live** session: a live interactive session that has lost its recall cannot be woken from outside; a live *background*
