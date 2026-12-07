@@ -1867,6 +1867,15 @@
      "accepted_at": "2026-12-07T05:13:05Z",
      "evidence": "commit 2720a6c99: test_ci_runs 30 OK, test_release_runner_verdict 28 OK; visible on CI only from the next red run that contains it",
      "updated_at": "2026-12-07T05:22:47Z"
+    },
+    {
+     "step": "2026-12-07 AN: one restored checkout for test_repository_surface_determinism, fail closed, measured before and after",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "CHECKPOINT_HE_20261207_AM section 4.2; proposal sent to ADV 2026-12-07 (msg d760ff5a)",
+     "accepted_at": "2026-12-07T05:33:38Z",
+     "evidence": "commit 32e21a168: ABBA old 1468/904 s, new 1112/1045 s (modest, load-bound); documented-commands guard fixed in the same commit with identical answers on 7309 documents",
+     "updated_at": "2026-12-07T07:06:11Z"
     }
    ]
   }
@@ -3311,6 +3320,13 @@
    "at": "2026-12-07T05:13:05Z",
    "source": "CHECKPOINT_HE_20261207_AM section 4.1; ADV launch brief 2026-12-07",
    "step_sha256": "f123bd50a866",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T05:33:38Z",
+   "source": "CHECKPOINT_HE_20261207_AM section 4.2; proposal sent to ADV 2026-12-07 (msg d760ff5a)",
+   "step_sha256": "ea496297a573",
    "reopened_block": false,
    "authorised_by": null
   }

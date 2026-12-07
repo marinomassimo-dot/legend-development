@@ -48,6 +48,9 @@ from public_release_gate import tracked_documents, walk_publishable  # noqa: E40
 sys.path.insert(0, str(ROOT / "framework" / "scripts"))
 import owned_scratch  # noqa: E402
 
+# One checkout serves the whole run and is restored before every test. Until 2026-12-07 each test made its own (about 20 checkouts
+# of a 500 MB tree; 445 s of the 3026 s of suites in CI run 3680, which runs them serially).
+#
 # The disposable checkouts below are REAL registered worktrees of this repository. Until
 # 2026-09-26 they lived in anonymous `mkdtemp()` boxes: a run killed mid-test (a shell timeout
 # around the battery) skipped `addCleanup`, and two of them — each holding a test's planted
@@ -79,22 +82,82 @@ def run_guard(cwd: Path) -> int:
                           capture_output=True, text=True, cwd=str(cwd)).returncode
 
 
+_SHARED: dict[str, Path] = {}
+
+
+def shared_checkout() -> tuple[Path, Path]:
+    """(box, tree): made on first use, removed when the module ends."""
+    if not _SHARED:
+        owned_scratch.reap(BOX_PREFIX, ROOT)
+        box = owned_scratch.make(BOX_PREFIX)
+        unittest.addModuleCleanup(_release, box)
+        subprocess.run(["git", "-C", str(ROOT), "worktree", "add", "-q", "--detach",
+                        str(box / "tree"), "HEAD"], check=True, capture_output=True)
+        _SHARED.update(box=box, tree=box / "tree")
+    return _SHARED["box"], _SHARED["tree"]
+
+
+def _release(box: Path) -> None:
+    _SHARED.clear()
+    owned_scratch.release(box, ROOT)
+
+
+def restore(tree: Path) -> str:
+    """Undo whatever a test planted, and return what is still different from HEAD ("" = nothing).
+
+    The planted `.git` markers go first: git neither reports nor cleans a path of that name, and a directory holding one can be
+    taken for another repository.
+    """
+    for directory, folders, files in os.walk(tree):
+        for name in [n for n in (*folders, *files) if n.lower() == ".git"]:
+            marker = Path(directory) / name
+            if directory == str(tree):
+                continue                                # the checkout's own link to the repository
+            if marker.is_dir() and not marker.is_symlink():
+                shutil.rmtree(marker)
+            else:
+                marker.unlink()
+            if name in folders:
+                folders.remove(name)
+    git = ["git", "-C", str(tree)]
+    for command in (["reset", "-q", "--hard", "HEAD"], ["clean", "-q", "-ffdx"]):
+        subprocess.run(git + command, check=True, capture_output=True)
+    return subprocess.run(git + ["status", "--porcelain", "--ignored", "--untracked-files=all"],
+                          check=True, capture_output=True, text=True).stdout
+
+
 class TheCheckoutUnderTest(unittest.TestCase):
     """A disposable checkout of the current tree, so the real one is never mutated."""
 
-    @classmethod
-    def setUpClass(cls):
-        owned_scratch.reap(BOX_PREFIX, ROOT)
-
     def setUp(self):
-        self.box = owned_scratch.make(BOX_PREFIX)
-        self.addCleanup(self._cleanup)
-        self.tree = self.box / "tree"
-        subprocess.run(["git", "-C", str(ROOT), "worktree", "add", "-q", "--detach",
-                        str(self.tree), "HEAD"], check=True, capture_output=True)
+        self.box, self.tree = shared_checkout()
+        left = restore(self.tree)
+        self.assertEqual(left, "", "the shared checkout still carries a previous test's change")
+        (self.box / "gate_cache.json").unlink(missing_ok=True)
 
-    def _cleanup(self):
-        owned_scratch.release(self.box, ROOT)
+
+class TheSharedCheckoutIsRestored(TheCheckoutUnderTest):
+    """Sharing is only safe if nothing a test plants can reach the next one."""
+
+    def test_every_kind_of_planted_change_is_undone(self):
+        governance = self.tree / "governance"
+        original = (self.tree / "README.md").read_bytes()
+        (self.tree / "README.md").write_text("changed\n")
+        (governance / "ANNEX_INDEX.md").unlink()
+        (governance / ".git").write_text("gitdir: /nowhere\n")
+        (self.tree / "docs" / ".git").mkdir()
+        (self.tree / "files" / "fulltext").mkdir(parents=True, exist_ok=True)
+        (self.tree / "files" / "fulltext" / "notes.md").write_text("ignored\n")
+        (self.tree / "staging").mkdir(exist_ok=True)
+        (self.tree / "staging" / "forced.md").write_text("forced\n")
+        subprocess.run(["git", "-C", str(self.tree), "add", "-f", "staging/forced.md"], check=True, capture_output=True)
+        subprocess.run(["git", "init", "-q"], cwd=str(self.tree / "scripts"), check=True, capture_output=True)
+        self.assertEqual(restore(self.tree), "")
+        self.assertEqual((self.tree / "README.md").read_bytes(), original)
+        self.assertTrue((governance / "ANNEX_INDEX.md").is_file())
+        for gone in ("governance/.git", "docs/.git", "scripts/.git", "files/fulltext/notes.md", "staging/forced.md"):
+            self.assertFalse(os.path.lexists(self.tree / gone), gone)
+        self.assertTrue((self.tree / ".git").is_file(), "the checkout's own link must survive")
 
 
 class ThePopulationIgnoresIncidentalLocalState(TheCheckoutUnderTest):
