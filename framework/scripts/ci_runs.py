@@ -70,18 +70,27 @@ def fetch_json(url: str):
         return json.load(r)
 
 
+ANNOTATION_CAP = 10    # measured 2026-12-07 on runs 3650, 3660 and 3669: exactly ten failure annotations each
+
+
 def failing_tests(run_id: int, repo: str, fetch=fetch_json) -> list[str]:
     """2026-11-21 (HE): the names of the failing suites and tests of one red run, WITHOUT a login. The log needs one (403) and the artifact needs one, but the Regression-tests step of the workflow repeats its failing
     suites and assertion lines as annotations titled `release regression`, and the check-runs API serves annotations to anyone (IT30). Two requests, read-only: the jobs of the run, then the annotations of each failed job.
-    Each line is cut at 170 characters (an assertion line can carry a whole page). The workflow caps the list at 40 lines, so a list that long may be incomplete."""
+    Each line is cut at 170 characters (an assertion line can carry a whole page). GitHub keeps ANNOTATION_CAP error annotations per step, so a list that long may be incomplete: the complete list of failed
+    suites is the runner's `failed suites` notice (from 2026-12-07), printed first; without it a full list says it is cut."""
     out: list[str] = []
+    complete: list[str] = []
     for job in fetch(f"https://api.github.com/repos/{repo}/actions/runs/{run_id}/jobs").get("jobs", []):
         if job.get("conclusion") != "failure":
             continue
         for note in fetch(f"https://api.github.com/repos/{repo}/check-runs/{job['id']}/annotations?per_page=100"):
             if note.get("title") == "release regression":
                 out.append(" ".join(str(note.get("message", "")).split())[:170])
-    return out
+            elif note.get("title") == "failed suites":
+                complete += [f"failed suite: {name}" for name in str(note.get("message", "")).split("; ")[1:]]
+    if not complete and len(out) >= ANNOTATION_CAP:
+        out.append(f"INCOMPLETE: GitHub keeps {ANNOTATION_CAP} error lines per step; more suites may have failed than are named here")
+    return complete + out
 
 
 def suite_times(runs: list[dict], repo: str, fetch=fetch_json) -> list[str]:
