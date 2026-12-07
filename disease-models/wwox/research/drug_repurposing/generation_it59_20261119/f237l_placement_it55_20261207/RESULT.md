@@ -4,7 +4,7 @@
 
 **Verdict: UNRESOLVED.** F237L can be placed, but not as a milder class and not as an outlier. No class is claimed.
 
-Files here: `PREDICTION.md` (hash `f4eb5646…076c`, committed as `6b6e61f12` before any source was read), `CASE_TABLE_PRODUCER.tsv` (25 rows, sonnet/medium), `CASE_TABLE_INDEPENDENT_CHECK.tsv` (every one of six cells per row opened against its cited file, sonnet/medium, given sources and no verdict: 150 cells, 19 not MATCH, 11 rows), `CASE_TABLE_PRODUCER_NOTES.txt`.
+Files here: `PREDICTION.md` (hash `f4eb5646…076c`, committed as `6b6e61f12` before any source was read). The case-level table (25 rows, producer sonnet/medium) and its independent cell check (every one of six cells per row opened against its cited file, sonnet/medium, given sources and no verdict: 150 cells, 19 not MATCH, 11 rows) are **kept outside git** in `/home/desktop/legend_it55_f237l/` (mode 700) because the rows pair family relationships with exact alleles, which the public edition does not hold. sha256: producer table `5a5b4d23…56e1`, check `9a58bc16…bb83`, producer notes `036612a1…56ef`. This file carries the class-level reading only.
 
 ## What the table shows (cells already corrected by the independent check)
 
@@ -18,7 +18,7 @@ Held human homozygous missense cases reported past childhood:
 | T12M, one patient | N-terminal | 40 years | seizures from 4 months, refractory to seven drugs, ventilatory support; homozygosity not confirmed (no parental genotypes) | MATCH |
 | P252A with P282A, one patient | SDR | 35 years | no WWOX-related nervous system disease; died of cancer two years after diagnosis | course corrected by the check |
 
-Reported only in childhood: Q230P (several rows, death at 3 to 8 years in the held rows), G372R (5 and 10 years; same family as another cohort's row), L239R (0 to 2 years), I136V (21 months; not a DEE case, splice effect untested), S304Y (died at 6 months), A141T (father of a proband, no neurological disease, age not stated).
+Reported only in childhood: Q230P (several rows, death at 3 to 8 years in the held rows), G372R (5 and 10 years; same family as another cohort's row), L239R (0 to 2 years), I136V (21 months; not a DEE case, splice effect untested), S304Y (died at 6 months), A141T (an adult without neurological disease, age not stated).
 
 ## Against the fixed prediction and rule
 
@@ -35,7 +35,7 @@ Reported only in childhood: Q230P (several rows, death at 3 to 8 years in the he
 ## Limits
 
 * Figures and supplement of the paper are unopened; the F237L row rests on ADV-560's body-text extraction. The conservation claim is FIGURE-ONLY and is not used.
-* Several rows overlap or hold more than one person (P47T row = four persons; Johannsen pair; Q230P rows from three sources may overlap; one L239R child may be counted twice). Do not sum rows.
+* Several rows overlap or hold more than one person (the P47T row covers four affected people; the Johannsen row a pair; Q230P rows from three sources may overlap; one L239R case may be counted twice). Do not sum rows.
 * 13 of 15 missense/missense patients of one large cohort are not tabulated because their alleles are not in any held passage; cases from sources not held are absent. The table is a placement aid, not a count.
 * Grades of intellectual disability are mostly not stated, so severity is compared only where the source gives words.
 
