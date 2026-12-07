@@ -1158,6 +1158,33 @@ class SafePushParallelChecks(unittest.TestCase):
             self.assertEqual(self.left_behind(root), [])
 
 
+class SafePushReviewOnAddedLines(unittest.TestCase):
+    """2026-12-07: a REVIEW does not stop a push, so one that names a line the push adds is shown at the landing."""
+
+    DIFF = ("diff --git a/a.md b/a.md\n--- a/a.md\n+++ b/a.md\n@@ -2,0 +3,2 @@\n+x\n+y\n@@ -9 +11 @@\n-o\n+n\n"
+            "diff --git a/gone.md b/gone.md\n--- a/gone.md\n+++ /dev/null\n@@ -1,2 +0,0 @@\n-x\n-y\n"
+            "diff --git a/b c.md b/b c.md\n--- a/b c.md\t\n+++ b/b c.md\t\n@@ -0,0 +1 @@\n+z\n")
+    GATE_OUT = ("VERDICT: PASS\n"
+                "[REVIEW] CODE_ONE a.md:3 — SECRET WORDS of the message.\n"
+                "[REVIEW] CODE_TWO a.md:1 — Text. Also line(s) 4, 40.\n"
+                "[REVIEW] CODE_THREE a.md:20 — Text. Also line(s) 30.\n"
+                "[REVIEW] CODE_FOUR other.md:3 — Text.\n"
+                "[REVIEW] CODE_FIVE b c.md:1 — Text.\n"
+                "[REVIEW] CODE_SIX a.md:0 — A figure of the whole file.\n"
+                "[REVIEW] CODE_SEVEN other.md:0 — A figure of a file not touched.\n")
+
+    def test_only_reviews_that_name_an_added_line_are_shown_without_their_text(self):
+        sp = _load_tool()
+        shown = sp.review_on_added(self.GATE_OUT, self.DIFF)
+        self.assertEqual(shown, ["REVIEW ON ADDED LINES: 4 (of 7 REVIEW lines on the tree); read these before the next push",
+                                 "  CODE_ONE a.md:3", "  CODE_TWO a.md:4", "  CODE_FIVE b c.md:1", "  CODE_SIX a.md (whole file)"])
+        self.assertNotIn("SECRET", "".join(shown))
+
+    def test_nothing_added_says_so_in_one_line(self):
+        sp = _load_tool()
+        self.assertEqual(sp.review_on_added(self.GATE_OUT, ""), ["REVIEW ON ADDED LINES: 0 (of 7 REVIEW lines on the tree)"])
+
+
 class SafePushViewCurrency(unittest.TestCase):
     """2026-11-24 (ADV): a committed derived view that is behind its sources turned CI red for hours because nothing before the landing checked it. `check` and the i18n inventory check
     (about 12 s together) now run before the gate; a stale answer refuses and names the regeneration commands."""

@@ -1211,7 +1211,8 @@ DESCRIBED_REACH = 350
 
 
 def described_individuals(text: str, rel: str, line_of) -> list[Finding]:
-    """One REVIEW per file and code, at its first line: with or without a published study named within 700 characters."""
+    """One REVIEW per file and code, at its first allele line: with or without a published study named within 700 characters.
+    The message names every other line that holds the allele or the word, so that a landing can tell what is new."""
     lines: dict[str, dict[int, None]] = {}
     one_line_records = Path(rel).suffix.lower() in (".jsonl", ".tsv", ".csv")
     for match in sorted((m for allele in (VARIANT_A, VARIANT_B) for m in allele.finditer(text)), key=re.Match.start):
@@ -1220,16 +1221,18 @@ def described_individuals(text: str, rel: str, line_of) -> list[Finding]:
             low = max(low, text.rfind("\n", 0, match.start()) + 1)
             stop = text.find("\n", match.end())
             high = min(high, len(text) if stop < 0 else stop)
-        if not DESCRIBED_INDIVIDUAL.search(text, low, high):
+        words = list(DESCRIBED_INDIVIDUAL.finditer(text, low, high))
+        if not words:
             continue
         attributed = STUDY_IDENTIFIER.search(text, max(0, match.start() - 700), match.end() + 700)
         code = "DESCRIBED_INDIVIDUAL_ATTRIBUTED" if attributed else "DESCRIBED_INDIVIDUAL_NEAR_ALLELE"
-        lines.setdefault(code, {})[line_of(match.start())] = None
+        named = lines.setdefault(code, {})
+        named[line_of(match.start())] = None
+        named.update(dict.fromkeys(line_of(word.start()) for word in words))
     found = []
     for code, numbers in lines.items():
         first, *others = numbers
-        more = (f" Also line(s) {', '.join(map(str, others[:8]))}" + (f" and {len(others) - 8} more." if len(others) > 8 else ".")
-                if others else "")
+        more = f" Also line(s) {', '.join(map(str, others))}." if others else ""
         found.append(Finding("REVIEW", code, rel, first,
                              "A described individual stands beside a reference allele. Not blocked; read it before publishing." + more))
     return found
@@ -1475,7 +1478,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "ae559aa60beb70a973577a76b04c13bd847f7686df05f7cae874e9733363efda"
+GUARDS_WRITTEN_FOR = "8170ae1153a16b78be71adac8ce42c7a9aaca9c0484ad47ebac0bf9fca394155"
 
 
 def scan_source_digest() -> str:
