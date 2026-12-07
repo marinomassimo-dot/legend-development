@@ -9,6 +9,7 @@ import time
 import os
 import shutil
 import subprocess
+import re
 import sys
 import tempfile
 import unittest
@@ -247,6 +248,53 @@ OTHER_LANGUAGE_FORMS = (
     ('linkage', 'porteur des deux'),
     ('linkage', 'porteuse des deux'),
 )
+
+
+def accepted_strings(pattern: str) -> set:
+    """The strings a word pattern accepts: every branch and option; a repeat is taken at its least and once more."""
+    try:
+        parser = re._parser                                  # Python 3.11+
+    except AttributeError:
+        import sre_parse as parser
+
+    def expand(items) -> set:
+        out = {""}
+        for op, value in items:
+            name = str(op)
+            if name == "LITERAL":
+                part = {chr(value)}
+            elif name == "IN":
+                part = set()
+                for kind, item in value:
+                    if str(kind) == "LITERAL":
+                        part.add(chr(item))
+                    elif str(kind) == "RANGE":
+                        part.add(chr(item[0]))
+                    else:
+                        part.add("x")
+            elif name == "BRANCH":
+                part = set().union(*(expand(branch) for branch in value[1]))
+            elif name == "SUBPATTERN":
+                part = expand(value[-1])
+            elif name in ("MAX_REPEAT", "MIN_REPEAT"):
+                low, high, inner = value
+                once = expand(inner)
+                part = set()
+                for count in {low, min(low + 1, high)}:
+                    grown = {""}
+                    for _ in range(count):
+                        grown = {head + tail for head in grown for tail in once}
+                    part |= grown
+            elif name == "CATEGORY":
+                part = {"x"}
+            elif name == "AT":
+                part = {""}
+            else:
+                raise AssertionError(f"pattern part not expanded: {name}")
+            out = {head + tail for head in out for tail in part}
+        return out
+
+    return expand(parser.parse(pattern))
 
 
 class GateTests(unittest.TestCase):
@@ -520,6 +568,47 @@ class GateTests(unittest.TestCase):
         for phrase in ("genotipo de referencia", "Referenzgenotyp", "génotype de référence"):
             with self.subTest(phrase=phrase):
                 self.assertIn(("BLOCK", "PARENT_OF_ORIGIN_REFERENCE_GENOTYPE"), self.found("The maternal side of the " + phrase + "."))
+
+    def listed(self, text: str, name: str = "note.md") -> set:
+        return {(severity, code) for severity, code, _ in self.rows(text, name) if code.startswith("DESCRIBED_INDIVIDUAL")}
+
+    def test_a_described_individual_beside_a_reference_allele_is_listed(self) -> None:
+        review = {("REVIEW", "DESCRIBED_INDIVIDUAL_NEAR_ALLELE")}
+        words = ("son", "daughter", "sister", "siblings", "twins", "boy", "girl", "baby", "toddler", "newborn", "child",
+                 "figlia", "fratello", "bambina", "hija", "hermano", "niño", "Tochter", "Bruder", "Kind", "KIND", "fille", "frère",
+                 "enfant", "she", "his", "Her", "3-year-old", "two-year-old", "18 months old", "aged 4", "di 3 anni", "de 5 años")
+        for word in words:
+            with self.subTest(word=word):
+                self.assertEqual(review, self.listed(f"Then {word} and Q230P."))
+                self.assertEqual(review, self.listed(f"Then {word} and c.1057-2A&gt;G.", "page.html"))
+
+    def test_the_described_individual_list_stays_quiet_on_models_groups_and_distance(self) -> None:
+        for text in ("Q230P in 8-week-old mice.", "A kind of Q230P assay.", "Children in published cohorts and Q230P.",
+                     "The His residue near Q230P.", "HE reviewed the Q230P record.", "A girl, with no variant named.",
+                     "A girl." + " x" * 200 + " Q230P."):
+            with self.subTest(text=text[:40]):
+                self.assertEqual(set(), self.listed(text))
+        self.assertEqual(set(), self.listed('{"t": "A girl."}\n{"t": "Q230P."}\n', "ledger.jsonl"))
+
+    def test_the_described_individual_list_is_one_line_per_file_and_never_blocks(self) -> None:
+        text = "## PMID 12345678\n\nA girl with Q230P.\n\nHer brother, Q230P.\n"
+        self.assertEqual([("REVIEW", "DESCRIBED_INDIVIDUAL_ATTRIBUTED", 3)],
+                         [row for row in self.rows(text) if row[1].startswith("DESCRIBED")])
+        mixed = "A girl with Q230P." + "\n\n" + "x " * 600 + "\n\nPMID 12345678: a boy with Q230P.\n"
+        self.assertEqual({("REVIEW", "DESCRIBED_INDIVIDUAL_NEAR_ALLELE"), ("REVIEW", "DESCRIBED_INDIVIDUAL_ATTRIBUTED")},
+                         self.listed(mixed))
+
+    def test_every_string_an_added_pattern_accepts_holds_a_guard_string(self) -> None:
+        """A guard string missing for one inflection silences it without a sound (2026-12-07: a German form was lost so)."""
+        missing = []
+        for group, literals, pattern in GATE.OTHER_LANGUAGES:
+            wanted = literals.split("|")
+            missing += [(group, word) for word in accepted_strings(pattern) if not any(item in word.lower() for item in wanted)]
+        for name in ("NEW_PERSON_FORMS", "NEW_CLINICAL_FORMS", "NEW_GEOGRAPHY_FORMS", "NEW_MATERNAL_FORMS",
+                     "NEW_PATERNAL_FORMS", "NEW_LINKAGE_FORMS"):
+            missing += [(name, word) for word in accepted_strings(getattr(GATE, name))
+                        if not any(item in word.lower() for item in GATE.NEW_FORM_LITERALS)]
+        self.assertEqual([], sorted(missing))
 
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).

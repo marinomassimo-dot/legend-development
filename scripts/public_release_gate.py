@@ -886,14 +886,14 @@ OTHER_LANGUAGES = (
     ('geography', 'italien', r"italien(?:ne)?s?|italienisch\w*|italiener(?:in|n|innen)?"),
     ('geography', 'italie', r"italie"),
     ('linkage', 'heterocig', r"heterocigot[oa]s? compuest[oa]s?|heterocigosis compuesta|doble heterocig\w+"),
-    ('linkage', 'lélic', r"bial[ée]lic[oa]s?"),
+    ('linkage', 'lélic|bialelic', r"bial[ée]lic[oa]s?"),
     ('linkage', 'en trans', r"en trans"),
     ('linkage', 'alélica', r"combinación alélica"),
     ('linkage', 'genotipo compuesto', r"genotipo compuesto"),
     ('linkage', 'mismo |misma |mismos |mismas ', r"mism[oa]s? (?:caso|individuo|paciente|persona|sujeto|niñ[oa])s?"),
     ('linkage', 'ambas', r"ambas variantes|(?:porta|portan|portador(?:a)? de) ambas"),
     ('linkage', 'coexisten', r"coexist(?:en|encia)"),
-    ('linkage', 'kombiniert|doppelt|heterozygoten|heterozygotem|heterozygoter', r"(?:kombiniert|doppelt)[- ]heterozygot\w*|compound[- ]heterozygot(?:e[mnrs]?)?"),
+    ('linkage', 'kombiniert|doppelt|heterozygoten|heterozygotem|heterozygoter|compound heterozygot|compound-heterozygot', r"(?:kombiniert|doppelt)[- ]heterozygot\w*|compound[- ]heterozygot(?:e[mnrs]?)?"),
     ('linkage', 'biallelisch', r"biallelisch\w*"),
     ('linkage', 'beide', r"beiden? varianten|trägt beide"),
     ('linkage', 'selbe', r"(?:der|die|das)selben? (?:patient\w*|person|fall|individuum|kind)"),
@@ -1131,6 +1131,50 @@ def both_vocabularies(text: str, rel: str, may, has, search_all: bool, line_of) 
         found.extend((key[1], new_form_finding(text, rel, key[1], finding))
                      for key, finding in linkage_findings(text, rel, WIDENED, may, has, search_all, line_of)
                      if key not in seen)
+    return found
+
+
+# Privacy stage 4.3 (2026-12-07, ADV go from ADV-594). A described individual beside a reference allele is listed for a
+# human to read. It NEVER blocks: published case readings must pass. The words are those that point at one person or at
+# named relatives (a child or sibling word, an age, a personal pronoun). BY DESIGN it says nothing about: a person far
+# from any reference allele, one more than 350 characters from it (the distance the parental rule uses), groups
+# ("children", "patients"), sex or family words alone, and animal ages.
+_AGE_NUMBER = r"(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)"
+DESCRIBED_INDIVIDUAL = re.compile(
+    r"(?i)\b(?:son|daughter|brothers?|sisters?|siblings?|twins?|boy|girl|baby|toddler|infant|newborn|child|kid|"
+    r"figli[oa]|fratell[oi]|sorell[ae]|gemell[oiae]|bambin[oa]|neonat[oa]|hij[oa]|herman[oa]s?|niñ[oa]|bebé|"
+    r"(?-i:Sohn|SOHN|Tochter|TOCHTER|Bruder|BRUDER|Brüder|Schwester[n]?|SCHWESTER|Geschwister|GESCHWISTER|Zwilling[e]?|Kind|KIND|"
+    r"Säugling|Mädchen|MÄDCHEN|Junge)|fils|fille|fillette|frères?|sœurs?|soeurs?|jumeaux|jumelles|enfant|nourrisson|garçon|bébé|"
+    r"(?-i:[Hh]e|[Ss]he|him|his|hers|[Hh]er|SHE|HIS|HER)|"
+    rf"(?:{_AGE_NUMBER}[- ](?:year|month|week|day)s?[- ]old|(?:years?|months?|weeks?) old|aged \d+)"
+    r"(?![- ](?:mice|mouse|rats?|animals?|larvae|zebrafish|flies|cultures?|cells?|organoids?))|"
+    r"di \d+ (?:anni|mesi)|(?:anni|mesi) di (?:età|vita)|de \d+ (?:años|meses)|\d+[- ]?(?:jährig|monatig)\w*|âgée? de \d+)\b"
+)
+DESCRIBED_REACH = 350
+
+
+def described_individuals(text: str, rel: str, line_of) -> list[Finding]:
+    """One REVIEW per file and code, at its first line: with or without a published study named within 700 characters."""
+    lines: dict[str, dict[int, None]] = {}
+    one_line_records = Path(rel).suffix.lower() in (".jsonl", ".tsv", ".csv")
+    for match in sorted((m for allele in (VARIANT_A, VARIANT_B) for m in allele.finditer(text)), key=re.Match.start):
+        low, high = max(0, match.start() - DESCRIBED_REACH), match.end() + DESCRIBED_REACH
+        if one_line_records:
+            low = max(low, text.rfind("\n", 0, match.start()) + 1)
+            stop = text.find("\n", match.end())
+            high = min(high, len(text) if stop < 0 else stop)
+        if not DESCRIBED_INDIVIDUAL.search(text, low, high):
+            continue
+        attributed = STUDY_IDENTIFIER.search(text, max(0, match.start() - 700), match.end() + 700)
+        code = "DESCRIBED_INDIVIDUAL_ATTRIBUTED" if attributed else "DESCRIBED_INDIVIDUAL_NEAR_ALLELE"
+        lines.setdefault(code, {})[line_of(match.start())] = None
+    found = []
+    for code, numbers in lines.items():
+        first, *others = numbers
+        more = (f" Also line(s) {', '.join(map(str, others[:8]))}" + (f" and {len(others) - 8} more." if len(others) > 8 else ".")
+                if others else "")
+        found.append(Finding("REVIEW", code, rel, first,
+                             "A described individual stands beside a reference allele. Not blocked; read it before publishing." + more))
     return found
 
 
@@ -1374,7 +1418,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "f2fb89a3bacab065d4d8ac4e1cbdfd46421c19bdb57762e6231b67f52f877549"
+GUARDS_WRITTEN_FOR = "6e6906403fa06b8f2a795d313e5724768387dfcab464390355330bdc9791df46"
 
 
 def scan_source_digest() -> str:
@@ -1384,7 +1428,7 @@ def scan_source_digest() -> str:
     except (OSError, TypeError):
         return ""
     parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
-    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS))]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH)]
     parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
 
@@ -1667,6 +1711,11 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                 if item.severity == "BLOCK":
                     item = new_form_finding(plain, rel, offset, item, "with the encodings undone")
                 findings.append(item)
+        if has("230", "1057"):
+            if plain == text:
+                findings.extend(described_individuals(text, rel, functools.partial(line_number, text)))
+            else:
+                findings.extend(described_individuals(plain, rel, line_in_file))
         if has("PRIVATE KEY-----"):
             add_matches(
                 findings, root, path, text, "PRIVATE_KEY",
@@ -1703,7 +1752,7 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
 
 # bound here, not by name at call time: a test that wraps the scan must not read as a changed scan
 SCAN_PARTS = (scan_privacy_and_secrets, linkage_findings, new_form_finding, holds_a_new_form, record_blocks, semantic_blocks,
-              both_vocabularies, plain_copy)
+              both_vocabularies, plain_copy, described_individuals)
 
 
 def scan_links(root: Path, findings: list[Finding]) -> None:

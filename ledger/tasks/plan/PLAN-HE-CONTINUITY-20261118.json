@@ -2029,10 +2029,12 @@
     },
     {
      "step": "2026-12-07 privacy stage 4.2: es/de/fr forms for the existing rules",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07, ADV-594 item 2",
-     "accepted_at": "2026-12-07T15:34:11Z"
+     "accepted_at": "2026-12-07T15:34:11Z",
+     "evidence": "fa7eaee19 on main, gate PASS: tree BLOCK 0, REVIEW 56 unchanged, lost 0; atlas and shareable pages nothing new; blind sentences with allele 5 -> 10 of 35, 2 of 7 in each language, 0 of 30 not-linked; gate 137 s in landing",
+     "updated_at": "2026-12-07T16:51:17Z"
     },
     {
      "step": "2026-12-07 privacy stage 4.3: described-individual words (sibling and child included) beside a reference allele as REVIEW",
