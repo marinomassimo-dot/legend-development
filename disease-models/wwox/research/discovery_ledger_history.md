@@ -28,21 +28,21 @@
 ---
 
 ## Change-log
-| Data | Azione | Voce | Note |
+| Date | Action | Entry | Notes |
 |------|--------|------|------|
-| 2026-06-28 | created | ledger | Bootstrap dal template; primo paper = Riccardi 2026 (PMID 42190144) |
-| 2026-06-28 | created | DL-MECH-001..004, DL-MOL-001/002, DL-REPO-001 | da Riccardi 2026 (abstract) × CLAIM Breton 2021 |
-| 2026-06-28 | created | H-001, H-002 | euristiche distillate |
+| 2026-06-28 | created | ledger | Bootstrapped from the template. First paper = Riccardi 2026 (PMID 42190144) |
+| 2026-06-28 | created | DL-MECH-001..004, DL-MOL-001/002, DL-REPO-001 | from Riccardi 2026 (abstract) × CLAIM Breton 2021 |
+| 2026-06-28 | created | H-001, H-002 | distilled heuristics |
 | 2026-06-28 | created | NS-001..006 | next-search agenda |
-| 2026-06-28 | created | DL-BIO-001/002, DL-MECH-005/006 | da referto genetico il record pubblico di variante (genotipo di riferimento) × pipeline strutturale AlphaFold3/AlphaMissense/SpliceAI — modelli da eseguire |
-| 2026-06-28 | created | H-003, H-004 | euristiche: strumento-per-tipo-variante; mappare varianti sui dominî |
-| 2026-06-28 | created | NS-007..010 | next-search: esecuzione modelli strutturali + correlazione dominio-fenotipo |
-| 2026-06-28 | hop NS-002 | DL-MOL-003, DL-MECH-007, NS-011/012 | da Repudi & Aqeilan EMBO Mol Med 2021 (PMID 34268881): organoidi WOREE, asse Wnt, rescue WWOX ectopico |
-| 2026-06-28 | assembly | DL-MOL-001 | belief medio→medio-alto, status open→maturing: convergenza Breton+GRIN2A+organoidi (3 fonti indipendenti) |
-| 2026-06-28 | hop Wnt/catalisi | DL-MOL-003 (ribaltato), DL-MOL-004, DL-MECH-008, H-005/006/007, NS-013/014/015 | direzione Wnt risolta (Bouteille/Li/Celebi); sito catalitico SDR mappato (PMC4374002); litio→contro-indicato; +lead CRISPRa; conflitto contesto cancro-vs-neurone flaggato |
-| 2026-07-03 | paper Obeid/Aqeilan 2026 OMTA gene therapy (supplemental S1–S8) + proof-of-concept 2021 (PMID 34747138) | DL-MOL-005, DL-MECH-009/010/011, H-008/009, NS-016/017/018/019 | gene replacement genotype-agnostic (maturing, belief alto mouse / medio il genotipo di riferimento); WPRE booster 3–16.7× + contraddizione review; neuron-specific driver non-cell-autonomous; gap-timing = domanda-cardine per il genotipo di riferimento. Assembly: belief MECH-007 confermato alto (3 livelli convergenti). Paper già canonico (PAPER Obeid 2026 + CLAIM 011) → nessun CC duplicato; segnalato solo upgrade preprint→published |
-| 2026-07-03 | hop "compound Aldaz/Zhang" (richiesta dell'operatore) — ricerca PubMed + web | DL-REPO-002, DL-MECH-012, NS-020/021/022 | asse **neuroinfiammazione** WWOX (Aldaz, multi-tessuto) = ancora meccanicistica; lead REPO anti-infiammatorio riposizionato (direzione risolta: inibire); farmaco specifico + trial "Zhang/Baylor" **NON nel record pubblico** (probabile preclinico/foundation non pubblicato); ponte Baylor reale = Noebels/Seo (Neurology). Recovery via contatto diretto Aldaz (NS-020) |
-| 2026-07-05 | deepdive PMID 30619736 | DL-MECH-018, NS-023/024 | WWOX full-length interactome normalizzato come probabile fonte primaria CLAIM 026/CORPUS P182; DVL2 + endomembrane trafficking + Acetyl-CoA diventano pannello sperimentale, non farmaco pronto |
+| 2026-06-28 | created | DL-BIO-001/002, DL-MECH-005/006 | from the public variant record for the reference genotype × the AlphaFold3/AlphaMissense/SpliceAI structural workflow. Models were pending |
+| 2026-06-28 | created | H-003, H-004 | heuristics for choosing a tool by variant type and mapping variants to domains |
+| 2026-06-28 | created | NS-007..010 | next searches: run structural models and test domain–phenotype correlation |
+| 2026-06-28 | hop NS-002 | DL-MOL-003, DL-MECH-007, NS-011/012 | from Repudi & Aqeilan EMBO Mol Med 2021 (PMID 34268881): WOREE organoids, Wnt signaling, rescue by ectopic WWOX |
+| 2026-06-28 | assembly | DL-MOL-001 | confidence medium → medium-high, status open → maturing: convergence of Breton, GRIN2A, and organoids (3 independent sources) |
+| 2026-06-28 | Wnt/catalysis search | DL-MOL-003 (reversed), DL-MOL-004, DL-MECH-008, H-005/006/007, NS-013/014/015 | Wnt direction resolved (Bouteille/Li/Celebi), SDR catalytic site mapped (PMC4374002), lithium flagged as contraindicated by the mechanism, CRISPRa lead added, cancer-versus-neuronal context conflict flagged |
+| 2026-07-03 | paper Obeid/Aqeilan 2026 OMTA gene therapy (supplemental S1–S8) + proof-of-concept 2021 (PMID 34747138) | DL-MOL-005, DL-MECH-009/010/011, H-008/009, NS-016/017/018/019 | genotype-agnostic gene replacement (maturing, high confidence in mice and medium for the reference genotype), WPRE booster 3–16.7× and a contradiction in the review, non-cell-autonomous effects with a neuron-specific driver, and timing as the central question for the reference genotype. Assembly: high confidence confirmed for MECH-007 (3 converging levels). The paper was already canonical (PAPER Obeid 2026 + CLAIM 011). The sole recorded change was from preprint to published, without a duplicate CC |
+| 2026-07-03 | "Aldaz/Zhang compound" search (operator request) in PubMed and on the web | DL-REPO-002, DL-MECH-012, NS-020/021/022 | WWOX **neuroinflammation** (Aldaz, multiple tissues) as a mechanistic anchor. The anti-inflammatory repurposing lead was repositioned toward inhibition. The specific drug and "Zhang/Baylor" trial are **absent from public records** (likely unpublished preclinical or foundation work). The documented Baylor link is Noebels/Seo (Neurology). Follow up directly with Aldaz (NS-020) |
+| 2026-07-05 | deepdive PMID 30619736 | DL-MECH-018, NS-023/024 | the full-length WWOX interactome was normalized as the probable primary source for CLAIM 026/CORPUS P182. DVL2, endomembrane trafficking, and acetyl-CoA form an experimental panel without a ready drug candidate |
 | 2026-10-24 | append (`BATCH_20261019_016`, from `CC-20261021-SCIENTIST-C-R3-A51-ATTRIBUTION-01`) | `DL-THER-089` | Attribution and BLOCK-1 notes only, MINOR additive, record-scoped (14 insertions, 0 deletions). The candidate had been HELD since 2026-10-22 until the repaired manifests were audited by someone other than the producer; both audit files were verified first-hand (`locator_audit_R3_repairs_R3b_20261022.md`; `locator_audit_block1_sources_20261024.md`, 43 of 43 SUPPORTED, 0 adverse). Caveats carried with the claims (n = 3 under a one-sided Mann-Whitney with a P = 0.05 floor; no EEG in either arm). No claim created, reversed or narrowed; no dose, administration or suitability statement; every source NOT WWOX EVIDENCE; the Wnt-versus-MYC-versus-CDK attribution stays unresolved. ⚠️ This table carried no row between 2026-07-05 and this one, although the ledger grew throughout: the gap is pre-existing and is not repaired here. |
 
 ---

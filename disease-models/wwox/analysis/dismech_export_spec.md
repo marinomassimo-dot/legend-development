@@ -718,7 +718,7 @@ Two LEGEND findings may point in opposite directions without being a contradicti
 (deficiency → oxidative/bioenergetic stress, `INFERENZA`) and CLAIM 034 (acute knockdown in a
 stressed WWOX-wild-type photoreceptor system reduces superoxide, `DATO + ESPANSIONE`) are the
 worked case. The registry states that CLAIM 009 does **not** rise to `conflicting evidence`
-because *"il protocollo riserva quello stato a studi comparabili, e questi non lo sono"*, and the
+because *"the protocol reserves that status for comparable studies, and these are incommensurable"*, and the
 paper registry encodes the same judgement as the link role `009 (tensions)`.
 
 **Rule C1.** Two assertions may be placed as `SUPPORT` and `REFUTE` on the same node only if all
@@ -1007,3 +1007,5 @@ The exporter is not authorised by this document. When it is written, it must sat
   with an unsolved benchmark-circularity problem: HPO annotations are the input and therefore
   cannot be the ground truth.
 - Any change to the four current files. Nothing in this document is a commit candidate.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/dismech_export_spec.md).*

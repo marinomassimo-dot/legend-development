@@ -617,8 +617,8 @@ Each reads: *"No X was identified within [document classes], [languages], [file/
    dossiers, analyses, ledgers, commit candidates, queues, manifests, governance and scripts, in **EN and
    IT**, **unscoped by file type** across `disease-models/`, `framework/`, `governance/`, `roles/`,
    `scripts/` — **excluding `paper_registry_current.md` and `literature_tracking_log_current.md`, which are
-   read by record and were not grepped, by rule** — using `detection floor|limit of detection|\bLOD\b|floor
-   di rilevazione|soglia di rilevazione` (72 lines / 24 files, all inspected; none reports a numeric WWOX
+   read by record and were not grepped, by rule** — using `detection floor|limit of detection|\bLOD\b` and two source-language synonyms preserved in the original snapshot
+   (72 lines / 24 files, all inspected; none reports a numeric WWOX
    floor). ⇒ `P7` **CONFIRMED**.
 2. **No Puro-PLA, FUNCAT-PLA, ribopuromycylation, PUNCH-P or SunRiSE reference was identified** within the
    same document classes, languages and scope, using those literal terms plus `proximity ligation`. Counts:
@@ -777,3 +777,5 @@ Records cited as other actors' attestations, at the depth those actors declared,
 PMID 18216017, PMID 22113611, PMID 16563356, PMID 19305406, PMID 19054067 and PMID 34140629.
 No PMID or DOI in this file was reconstructed from memory; every one was returned by a tool call in this
 session or carried from a named repository file. No living researcher's contact details appear in this file.*
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/disease-models/wwox/research/vps_recovery_20260925/residue_q230p_20260922/q230p_nascent_synthesis_discriminator_20260922.md).*

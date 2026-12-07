@@ -426,9 +426,9 @@ where that blind spot is.
 
 ### What LEGEND already held, before any search
 
-`CLAIM 011` names **ECoG/SWD** among the rescued domains and is flagged for a separate reason (*"«dose-dependent»
-descrive un continuo dove il pannello mostra una soglia"*). The discovery ledger's promoter-comparison entry
-records **"SWD ridotti p<0.0001"**. Both trace to **one** paper, `PMID 42422765`. LEGEND's own manifest for it
+`CLAIM 011` names **ECoG/SWD** among the rescued domains and is flagged for a separate reason (*"the term ‘dose-dependent’
+describes a continuum where the panel shows a threshold"*). The discovery ledger's promoter-comparison entry
+records **"SWD reduced, p<0.0001"**. Both trace to **one** paper, `PMID 42422765`. LEGEND's own manifest for it
 already carries the panel bounds: **panel 7E — `****` WT-vs-KO, `****` KO-vs-HD, `ns` WT-vs-HD**, and, separately,
 **panel 7C prints `0.2000` above the WT-vs-KO bracket for average spikes/day at `n = 5` per group while the running
 text calls that same comparison "a significant elevation"** — a text-versus-panel contradiction already recorded.
@@ -745,3 +745,5 @@ Retrieved from **PubMed / PubMed Central**.
 ---
 
 **Dated annotation, 2026-11-29 (ADV; the census above is unchanged).** Row 6 (ethosuximide, 32000863) calls the effect "only in the null". Portfolio row RP-026 later qualified this: the null/wild-type difference is not separable from a young-age effect plus a floor effect (an inference from rat data), and no genotype-by-drug test exists. The MDT phase 1 proposal (mdt_phase1_he_20261129/PROPOSAL.md, section 0.1) restates the experiment (PTZ 30, ethosuximide pretreatment, Fig 7b) and keeps apart what it does not show: a causal role of Cav3, efficacy on spontaneous seizures, selectivity for the knockout. Read row 6 with those two notes.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/downstream_wwox_independent_rescue_census_20260921.md).*

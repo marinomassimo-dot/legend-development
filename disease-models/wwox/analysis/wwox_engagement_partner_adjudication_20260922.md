@@ -458,8 +458,8 @@ sensor.** ✅ The `HUMAN_REQUIRED` parking of all four external actions.
    this protein; `T-1` shows tag topology can flip the answer and `T-5` shows a tag can silently
    change one protein's biology and not its relatives'. Not assessable without the pilot.
 10. ⚠️ **Whether an independent laboratory has ever replicated the TRAPPC6AΔ–WWOX SDR binding.** The
-    repository records the biology as *"quasi esclusiva di questo gruppo, non replicata
-    indipendentemente"*; I did not run a fresh census to test whether that is still true.
+    repository records the biology as *"reported almost exclusively by this group, with no independent
+    replication"*; I did not run a fresh census to test whether that is still true.
 11. ⚠️ **`FT-024` (`PMID 15126504`, Sze 2004)** — the one body that could settle the `tau` question
     and the pY216-vs-pS9 ambiguity in `CLAIM 035`. **No PMCID; unobtainable from this checkout by any
     route** (independently established in `chang_ncku_wave2_node_independence_20260920.md`). Parked
@@ -574,3 +574,5 @@ documents · Last corpus update: September 2026 ·
 ---
 
 **END OF FILE — complete run.** Nine sections, all written. Non-canonical research-layer file.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/wwox_engagement_partner_adjudication_20260922.md).*

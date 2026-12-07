@@ -45,13 +45,13 @@ files in the same folder.
 | `scout_log_r20_20261020.md` | The operator's scout register (uploaded as `LEGEND_Drug_Repurposing_Scout_Test_2026-10-08.md`; revision 20, checkpoints 2026-10-08 to 2026-10-20): evaluated tools, sources, limits, history of decisions | WHICH TOOL and WHY. Documentary scouting: READMEs, diffs, abstracts, editorial scores; nothing in it was installed or run here. Use it to choose and to avoid re-evaluating, never as proof that a tool works |
 | `reconciliation_20261020.md` and `README.md` | The first reconciliation of the plan against code, installs and data, with commands and outputs; the stage table | The baseline for a DELTA. Stale in places (§ 3). Re-measure what changed since 2026-10-20; do not redo what still holds |
 
-The operator's standing instruction for these documents, verbatim:
+The operator's standing instruction for these documents, in translation:
 
-> Leggi entrambi i documenti e le istruzioni correnti di legend-development. Riconcilia il piano con
-> codice, installazioni e dati realmente presenti, quindi implementa gli incrementi fattibili secondo
-> le priorità della roadmap. Preserva limiti scientifici e provenienza; distingui adozione nel piano
-> da implementazione verificata. Registra prove, risultati e blocchi e prosegui sui percorsi
-> disponibili.
+> Read both documents and the current legend-development instructions. Reconcile the plan against
+> the code, installations, and data actually available, then implement the feasible increments in
+> roadmap priority order. Preserve scientific limitations and provenance. Distinguish planned adoption
+> from verified implementation. Record checks, results, and blockers, then continue through the
+> available paths.
 
 Rules of use:
 
@@ -214,3 +214,5 @@ After each stage, at most fifteen lines in the operator's language in chat and i
 record: what landed (SHA), what was measured, what failed, what was removed or merged to stay lean,
 blocks for the operator. The final report adds the self-evaluation per
 `framework/protocols/session_self_evaluation.md`, a capability-scout entry and takeaways.
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/disease-models/wwox/research/drug_repurposing/harness_mandate_20261022.md).*

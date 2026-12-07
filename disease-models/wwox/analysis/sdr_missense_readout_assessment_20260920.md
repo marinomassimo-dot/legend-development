@@ -222,7 +222,7 @@ it is not a technical inconvenience: it is the reason the question was asked.
 The incumbent `CLAIM 035` assay is the **only** candidate with a route around it, and only in one
 specific format — **purified recombinant protein with soluble yield measured and activity normalised
 to folded monomer**. Nobody has run it that way on any WWOX-DEE allele. `CLAIM 035` records the gap
-itself: *"Solo WWOX wild-type e mutanti ingegnerizzati — **nessun allele WWOX-DEE è stato testato**."*
+itself: *"Only wild-type WWOX and engineered mutants were tested. **The study tested zero WWOX-DEE alleles.**"*
 
 ---
 
@@ -380,3 +380,5 @@ the one this repository keeps re-learning in a new costume:** three routes agree
 **PubMed-family** — agreement among siblings is not independence. No paid access was attempted.
 
 [Update 2026-11-17, CC-20261117-ORCHESTRATOR-P47T-ABUNDANCE-WORDING-01 (IT; wording from the closure note IT56-Q05 of SCI, held files only): where this file says P47T protein is normal or at wild-type amount (lines 212), read "present, similar by the authors' wording, not quantified; folded state and stability untested". Descriptive mention only; no argument in this file depends on equal abundance. The original sentences above are not edited. Nothing else in this file changes.]
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/sdr_missense_readout_assessment_20260920.md).*
