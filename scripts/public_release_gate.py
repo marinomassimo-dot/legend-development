@@ -775,7 +775,8 @@ def scan_privacy_cached(root: Path, findings: list[Finding], verify: bool = Fals
 # 2026-12-07, accepted by ADV: for an added form, the phrase "reference genotype" disqualifies the REVIEW only when it is
 # near the sentence (a reference allele still counts over the whole record), and on a generated page or script both the
 # study and the allele are asked of the local window. Reason: nothing that blocked before is weaker, and the public
-# atlas build needs it. 'mom' added the same day by the same authority.
+# atlas build needs it. 'mom' added the same day by the same authority. `WIDENED.parent` is also what the atlas pages
+# use to drop a note, a label or a detail.
 PERSON_WORDS = (
     r"the\s+proband|proband|index patient|patient-specific|"
     r"patient-derived|individual patient|"

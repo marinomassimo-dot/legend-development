@@ -31,7 +31,9 @@ sys.path.insert(0, str(ROOT / "framework/scripts"))
 import scientific_graph as science
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from public_release_gate import PARENT_ORIGIN, scan_privacy_and_secrets
+from public_release_gate import WIDENED, scan_privacy_and_secrets
+
+PARENTAL = WIDENED.parent      # a note, label or detail that names a parent is not published
 
 
 def write_json(path, value):
@@ -105,7 +107,7 @@ def index_sources(db, root, files, laboratory):
             "insert into src values(null,?,?,?,?,?)", (scope, path, mode, 0, "")
         ).lastrowid
         db.executemany("insert into ref values(?,?,?)", ((idx, key, 1) for key in refs))
-        if note and not PARENT_ORIGIN.search(note):
+        if note and not PARENTAL.search(note):
             notes[idx] = note
     db.execute("create index src_path on src(path)")
     db.execute("create index ref_source on ref(src)")
@@ -600,7 +602,7 @@ def build(root, out):
             node["label"],
             re.I,
         )
-        if PARENT_ORIGIN.search(node["label"]) or case_description:
+        if PARENTAL.search(node["label"]) or case_description:
             node["label"] = (
                 "Original study reference · "
                 + node["path"].rsplit("/", 1)[-1]
@@ -610,7 +612,7 @@ def build(root, out):
         node["details"] = {
             k: v
             for k, v in node["details"].items()
-            if not PARENT_ORIGIN.search(json.dumps([k, v], ensure_ascii=False))
+            if not PARENTAL.search(json.dumps([k, v], ensure_ascii=False))
         }
     map_html = science.map_bytes(graph).replace(
         b"</header>",

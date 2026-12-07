@@ -1993,16 +1993,12 @@
     },
     {
      "step": "2026-12-07 privacy follow-up: dated note on the two accepted choices; add 'mom'; pages.py drops notes with the widened parental list; tests failing before and passing after; before/after counts",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after fe313b867, decisions 1 and 2",
      "accepted_at": "2026-12-07T14:19:42Z",
-     "blocker": "ADV chose A: IT_52 checks the source, picks the faithful wording at discovery_ledger_current.md:1480, lands it and sends the SHA; then HE lands the held widening (job 5b9f130f tmp, held_pages_widening.patch)",
-     "unblock_when": {
-      "path": "disease-models/wwox/research/drug_repurposing/checkpoint_he_20261120/ADV_CHOICE_ATLAS_WINDOW_20261207.md",
-      "contains": "CHOICE:"
-     },
-     "updated_at": "2026-12-07T14:39:17Z"
+     "updated_at": "2026-12-07T14:48:21Z",
+     "evidence": "note and 'mom' at 1dea7004d; widening landed after IT_52's rewording 5cd5bfee5: atlas drops 30 -> 31 texts, risky stretches 1 -> 0, tree BLOCK 0, tests failing before and passing after"
     },
     {
      "step": "2026-12-07 atlas build as a landing check only when the gate or graph_curator changes; report the measured extra time of the first landing that runs it",
