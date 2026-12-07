@@ -148,7 +148,7 @@ def check_line(o, n):
     cp = caps_problem(o, n)
     if cp:
         why.append(cp)
-    if key_of(o) != key_of(n):
+    if key_of(o) and key_of(o) != key_of(n):  # a protected key may not change; an unprotected lead-in may become one
         why.append('KEY %r -> %r' % (key_of(o), key_of(n)))
     if italian(n) > 1:
         why.append('RESIDUAL_ITALIAN %d' % italian(n))

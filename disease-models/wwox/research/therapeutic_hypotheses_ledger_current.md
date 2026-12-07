@@ -4,12 +4,12 @@
 >
 > All individual-linking material has been removed: no identified person, no treatment schedule, no family-relationship data, no institution. Hypotheses are framed against **the reference genotype** — a disease-level WWOX-DEE genotype class — not against a person. Body text is preserved in its original language where it was written that way.
 >
-> **Layer non canonico, READ-ONLY verso i 4 current e verso Layer 9.** Spazio-strategia: qui vivono IPOTESI ed ESPANSIONE, mai DATI. Nulla entra nei current se non via `INGEST → DEEP_DIVE → COMMIT CANDIDATE → BATCH_COMMIT`.
+> **Non-canonical layer, READ-ONLY towards the 4 current files and towards Layer 9.** Strategy space: IPOTESI and EXPANSION live here, never DATA. Nothing enters the current files except via `INGEST → DEEP_DIVE → COMMIT CANDIDATE → BATCH_COMMIT`.
 >
-> **Non è parere medico.** È supporto al confronto col team curante.
+> **This is not medical advice.** It is support for discussion with the treating team.
 
 - **Generato da:** skill `legend-hypothesis-forge`
-- **WM di riferimento:** WM_v3.0_2026-07-14
+- **Reference WM:** WM_v3.0_2026-07-14
 - **Ultimo aggiornamento:** 2026-07-14 — repair causale Q230P
 
 ## Legenda
@@ -24,14 +24,14 @@
 ### HYP-20260705-01 — Sleep/network-state come endpoint distale WWOX-linked
 - **Leva:** 4 + 5
 - **Tag:** `IPOTESI`
-- **Enunciato falsificabile:** Se WWOX regola stabilità sonno/network-state, allora actigraphy + EEG sleep architecture dovrebbero mostrare pattern alterati in WWOX-DEE e migliorare parzialmente quando la rete è stabilizzata.
-- **Meccanismo:** WWOX variants associate a sleep duration in human GWAS **only suggestively** (below genome-wide significance by the authors' own statement, no WWOX expression measured, effect on self-reported duration and time in bed only — see `DL-MECH-013`); Wwox-LoF in fly altera durata/qualità del sonno senza abolire il ritmo circadiano.
+- **Enunciato falsificabile:** If WWOX regulates sleep/network-state stability, then actigraphy + EEG sleep architecture should show altered patterns in WWOX-DEE and improve partially when the network is stabilised.
+- **Meccanismo:** WWOX variants associate a sleep duration in human GWAS **only suggestively** (below genome-wide significance by the authors' own statement, no WWOX expression measured, effect on self-reported duration and time in bed only — see `DL-MECH-013`); Wwox-LoF in fly alters sleep duration/quality without abolishing the circadian rhythm.
 - **Evidenza PRO:** [[discovery_ledger_current#DL-MECH-013 — WWOX come regolatore di sleep/network-state: Drosophila funzionale, braccio umano SOLO SUGGESTIVO ⚠️|DL-MECH-013]]; convergence with network-state/hyperexcitability already in the ledger.
 - **Evidenza CONTRO / incertezze:** distal endpoint, confounded by drugs, seizures, feeding, infections; not a WWOX Tier 1/2 biomarker.
 - **Sicurezza (BLOCCO 1):** green as a measurement; no intervention.
-- **Traslabilità al modello di malattia:** alta come monitoring passivo, bassa come biomarker causale.
+- **Traslabilità al modello di malattia:** high as passive monitoring, low as a causal biomarker.
 - **Tempo-sensibilità:** high: sleep/seizures/network are dynamic windows.
-- **Esperimento minimo di falsificazione:** actigraphy+EEG longitudinali; se nessuna relazione con crisi/rete/interventi, resta solo background.
+- **Esperimento minimo di falsificazione:** longitudinal actigraphy+EEG; if no relationship with seizures/network/interventions, it remains only background.
 - **Ranking:** actionability 3/3 · evidence 2/3 · safety 3/3 · time-to-benefit 3/3 · partial value 3/3 → **14/15**
 - **Status:** `ranked`
 - **Note L9:** candidate for endpoint/window protection, not for therapy.
@@ -43,10 +43,10 @@
 - **Meccanismo:** paper RNF138/NPC: WWOX mRNA destabilizzato → JAK2/STAT3 attivo → PD-L1/immune evasion.
 - **Evidenza PRO:** [[discovery_ledger_current#DL-MECH-014 — Asse RNF138→hnRNPA0→WWOX mRNA→JAK2/STAT3/PD-L1: WWOX come freno di segnale immuno-oncologico|DL-MECH-014]], directional convergence with WWOX neuroinflammation [[discovery_ledger_current#DL-MECH-012 — WWOX è un *freno* del segnale infiammatorio: la sua perdita de-reprime microgliosi/astrogliosi e cascata citochinica (asse Aldaz, multi-tessuto)|DL-MECH-012]].
 - **Evidenza CONTRO / incertezze:** oncology, abstract-only, no CNS/WOREE data; JAK inhibitors are immunosuppressive.
-- **Sicurezza (BLOCCO 1):** **giallo-rosso**. JAK inhibition sistemica in bambina DEE = rischio infezioni/emato; non sale senza dati neuro-WWOX specifici.
-- **Traslabilità al modello di malattia:** solo come esperimento in vitro/glia, non come proposta clinica.
-- **Tempo-sensibilità:** media, se neuroinfiammazione è driver progressivo.
-- **Esperimento minimo di falsificazione:** misurare pSTAT3/pJAK2 in iPSC/glia WWOX-LoF ± rescue WWOX; se assente, parcheggiare.
+- **Sicurezza (BLOCCO 1):** **yellow-red**. Systemic JAK inhibition in a girl with DEE = infection/haematological risk; it does not go up without specific neuro-WWOX data.
+- **Traslabilità al modello di malattia:** only as an in vitro/glia experiment, not as a clinical proposal.
+- **Tempo-sensibilità:** medium, if neuroinflammation is a progressive driver.
+- **Esperimento minimo di falsificazione:** measure pSTAT3/pJAK2 in WWOX-LoF iPSC/glia ± WWOX rescue; if absent, park it.
 - **Ranking:** actionability 1/3 · evidence 1/3 · safety 0/3 · time-to-benefit 1/3 · partial value 2/3 → **5/15**
 - **Status:** `flagged`
 - **Note L9:** non proporre a Layer 9; solo next-search/meccanismo.
@@ -60,24 +60,24 @@
 - **Evidenza PRO:** [[discovery_ledger_current#DL-MECH-015 — WWOX/NME2/KAT1/SCD5/oleic-acid axis: ponte immunometabolico verso macrofagi M2|DL-MECH-015]], coherence with WWOX neuroinflammation [[discovery_ledger_current#DL-MECH-012 — WWOX è un *freno* del segnale infiammatorio: la sua perdita de-reprime microgliosi/astrogliosi e cascata citochinica (asse Aldaz, multi-tessuto)|DL-MECH-012]].
 - **Evidenza CONTRO / incertezze:** tumour/liver, not microglia; SCD5 inhibitors are not a ready paediatric route.
 - **Sicurezza (BLOCCO 1):** giallo. Qualunque modulazione lipidica sistemica richiede cautela; ok come readout in vitro.
-- **Traslabilità al modello di malattia:** media come biomarker/metabolomics hypothesis, bassa come farmaco.
+- **Traslabilità al modello di malattia:** medium as a biomarker/metabolomics hypothesis, low as a drug.
 - **Tempo-sensibilità:** media.
-- **Esperimento minimo di falsificazione:** lipidomics in cellule WWOX-LoF/rescue; misurare OA/SCD5 e marker microgliali.
+- **Esperimento minimo di falsificazione:** lipidomics in WWOX-LoF/rescue cells; measure OA/SCD5 and microglial markers.
 - **Ranking:** actionability 1/3 · evidence 2/3 · safety 1/3 · time-to-benefit 1/3 · partial value 2/3 → **7/15**
 - **Status:** `ranked`
-- **Note L9:** non ancora; può alimentare meta-neuroinfiammazione/metabolismo.
+- **Note L9:** not yet; it may feed meta-neuroinflammation/metabolism.
 
 ### HYP-20260705-04 — Bcl-XL/Mcl-1 lysosomal turnover come safety-readout per strategie pro-WWOX/proteostasi
 - **Leva:** 5
 - **Tag:** `IPOTESI`
-- **Enunciato falsificabile:** Se aumentare/stabilizzare WWOX modifica Bcl-XL/Mcl-1, allora nei saggi di rescue Q230P va controllato che non si induca stress apoptotico eccessivo.
-- **Meccanismo:** WWOX induction promuove degradazione lisosomiale di Bcl-XL/Mcl-1 sotto stress.
+- **Enunciato falsificabile:** If increasing/stabilising WWOX modifies Bcl-XL/Mcl-1, then in Q230P rescue assays one must check that excessive apoptotic stress is not induced.
+- **Meccanismo:** WWOX induction promotes lysosomal degradation of Bcl-XL/Mcl-1 under stress.
 - **Evidenza PRO:** [[discovery_ledger_current#DL-MECH-016 — WWOX induction degrada Bcl-XL/Mcl-1 via lisosoma: stress-response e proteostasi anti-apoptotica|DL-MECH-016]], collegamento a TX-003.
-- **Evidenza CONTRO / incertezze:** cell model/stress context; non è dimostrato in neuroni WWOX-DEE.
+- **Evidenza CONTRO / incertezze:** cell model/stress context; it is not demonstrated in WWOX-DEE neurons.
 - **Sicurezza (BLOCCO 1):** verde come readout; rosso per farmaci anti-Bcl/Mcl come terapia pediatrica.
-- **Traslabilità al modello di malattia:** utile nei test in vitro di chaperone/proteostasis.
+- **Traslabilità al modello di malattia:** useful in in vitro chaperone/proteostasis tests.
 - **Tempo-sensibilità:** bassa-media.
-- **Esperimento minimo di falsificazione:** in cellule donor-derived-derived, dopo stabilizzatore/proteostasis rescue, misurare WWOX, Bcl-XL, Mcl-1, caspase/viability.
+- **Esperimento minimo di falsificazione:** in donor-derived-derived cells, after stabiliser/proteostasis rescue, measure WWOX, Bcl-XL, Mcl-1, caspase/viability.
 - **Ranking:** actionability 2/3 · evidence 2/3 · safety 3/3 · time-to-benefit 2/3 · partial value 2/3 → **11/15**
 - **Status:** `ranked`
 - **Note L9:** come safety-readout associato a TX-003, non nuova terapia.
@@ -85,14 +85,14 @@
 ### HYP-20260705-05 — Zfra peptide: monitorare ma non promuovere
 - **Leva:** 3
 - **Tag:** `ESPANSIONE`
-- **Enunciato falsificabile:** Se Zfra sopprime neurodegenerazione via rete WWOX-independent o context-specific, allora modelli WWOX-LoF dovrebbero mostrare beneficio senza ulteriore riduzione dannosa di WWOX.
-- **Meccanismo:** Zfra interagisce con WWOX e viene riportato come soppressore di neurodegenerazione, ma può accelerare degradazione WWOX.
+- **Enunciato falsificabile:** If Zfra suppresses neurodegeneration via a WWOX-independent or context-specific network, then WWOX-LoF models should show benefit without further harmful reduction of WWOX.
+- **Meccanismo:** Zfra interacts with WWOX and is reported as a suppressor of neurodegeneration, but may accelerate WWOX degradation.
 - **Evidenza PRO:** [[discovery_ledger_current#DL-MOL-006 — Zfra peptide come asse neurodegeneration-suppression WWOX-related|DL-MOL-006]].
 - **Evidenza CONTRO / incertezze:** strong theoretical risk in WWOX-LoF: degrading WWOX is the wrong direction if useful residual protein remains. Full text Lee 2017 (PMID 29067327): inconsistent numbers/attrition, peptide not detected in the brain, non-selective protein cross-linking/degradation, benefit hypothesised via the spleen and failure with later treatment.
 - **Sicurezza (BLOCCO 1):** rosso. Peptide sperimentale, nessun profilo pediatrico/CNS.
-- **Traslabilità al modello di malattia:** molto bassa.
+- **Traslabilità al modello di malattia:** very low.
 - **Tempo-sensibilità:** bassa.
-- **Esperimento minimo di falsificazione:** test in vitro su neuroni WWOX-LoF/rescue; se riduce WWOX residuo o peggiora viability/network, refuted.
+- **Esperimento minimo di falsificazione:** in vitro test on WWOX-LoF/rescue neurons; if it reduces residual WWOX or worsens viability/network, refuted.
 - **Ranking:** actionability 0/3 · evidence 1/3 · safety 0/3 · time-to-benefit 0/3 · partial value 1/3 → **2/15**
 - **Status:** `flagged` — confermato 2026-07-09; belief terapeutico declassato
 - **Note L9:** non sale; resta monitor.
@@ -117,10 +117,10 @@
 - **Meccanismo:** hydrogel lentivirale intravescicale WWOX in bladder cancer mostra local delivery WWOX con immuno/ROS effects.
 - **Evidenza PRO:** PMID 40006511 / PMCID PMC11858974; consistent with AAV WWOX already in TX-005.
 - **Evidenza CONTRO / incertezze:** entirely non-CNS, oncology, intravesical lentiviral/hydrogel not transferable to the brain.
-- **Sicurezza (BLOCCO 1):** non applicabile al genotipo di riferimento; no proposta clinica.
-- **Traslabilità al modello di malattia:** bassa biologicamente, media solo come "delivery principle".
+- **Sicurezza (BLOCCO 1):** not applicable to the reference genotype; no clinical proposal.
+- **Traslabilità al modello di malattia:** low biologically, medium only as a "delivery principle".
 - **Tempo-sensibilità:** bassa.
-- **Esperimento minimo di falsificazione:** nessuno per il genotipo di riferimento; usare solo come tecnologia comparativa.
+- **Esperimento minimo di falsificazione:** none for the reference genotype; use only as a comparative technology.
 - **Ranking:** actionability 0/3 · evidence 1/3 · safety 1/3 · time-to-benefit 0/3 · partial value 1/3 → **3/15**
 - **Status:** `parked`
 - **Note L9:** non sale.
@@ -128,14 +128,14 @@
 ### HYP-20260705-07 — Folate/neural-tube bridge resta background, non repurposing
 - **Leva:** 4
 - **Tag:** `ESPANSIONE`
-- **Enunciato falsificabile:** Se folate-pathway modifies early neural development risk, allora potrebbe informare solo contesto prenatale/metabolico, non una nuova leva WWOX postnatale.
+- **Enunciato falsificabile:** If folate-pathway modifies early neural development risk, then it could inform only the prenatal/metabolic context, not a new postnatal WWOX lever.
 - **Meccanismo:** folate×genetic risk in neural tube defects, non WWOX-specific.
 - **Evidenza PRO:** PMID 41378749 in the batch.
 - **Evidenza CONTRO / incertezze:** no direct WWOX, no new therapeutic hypothesis for the reference genotype; folinate already in BLOCCO 1 as a separate context.
 - **Sicurezza (BLOCCO 1):** verde solo come non-modifica; non usare per cambiare terapia.
-- **Traslabilità al modello di malattia:** bassa.
+- **Traslabilità al modello di malattia:** low.
 - **Tempo-sensibilità:** historically prenatal, hence not actionable now.
-- **Esperimento minimo di falsificazione:** non prioritario.
+- **Esperimento minimo di falsificazione:** not a priority.
 - **Ranking:** actionability 0/3 · evidence 1/3 · safety 2/3 · time-to-benefit 0/3 · partial value 0/3 → **3/15**
 - **Status:** `parked`
 - **Note L9:** non sale.
@@ -143,17 +143,17 @@
 ### HYP-20260705-08 — Corrigendum WWOX/p73/HIF1A come evidence-safety gate
 - **Leva:** 5
 - **Tag:** `IPOTESI`
-- **Enunciato falsificabile:** Se il corrigendum al paper WWOX/p73/HIF1A modifica figure/dati chiave, allora ogni ipotesi metabolica basata su quel paper deve essere declassata o corretta.
+- **Enunciato falsificabile:** If the corrigendum to the WWOX/p73/HIF1A paper modifies key figures/data, then every metabolic hypothesis based on that paper must be downgraded or corrected.
 - **Meccanismo:** not a therapy; it is a quality gate for the HIF1A/glycolysis branch.
 - **Evidenza PRO:** INBOX-009 / FT-015, PMID 40263068.
 - **Evidenza CONTRO / incertezze:** text of the corrigendum not yet analysed; it could be a merely formal correction.
 - **Sicurezza (BLOCCO 1):** verde come audit; impedisce overclaim.
-- **Traslabilità al modello di malattia:** alta come igiene epistemica.
+- **Traslabilità al modello di malattia:** high as epistemic hygiene.
 - **Tempo-sensibilità:** media: evita costruire su base difettosa.
-- **Esperimento minimo di falsificazione:** recuperare corrigendum e confrontare con paper originale.
+- **Esperimento minimo di falsificazione:** retrieve the corrigendum and compare with the original paper.
 - **Ranking:** actionability 3/3 · evidence 1/3 · safety 3/3 · time-to-benefit 3/3 · partial value 2/3 → **12/15**
 - **Status:** `ranked`
-- **Note L9:** non terapia; priorità di full-text check.
+- **Note L9:** not a therapy; full-text check priority.
 
 ---
 
@@ -161,7 +161,7 @@
 | Rank | ID | Ipotesi | Verdetto |
 |---:|---|---|---|
 | 1 | HYP-20260705-01 | Sleep/network-state endpoint | usare come monitoring candidate, non biomarker WWOX |
-| 2 | HYP-20260705-08 | Corrigendum HIF1A/p73 gate | verificare prima di rafforzare metabolismo |
+| 2 | HYP-20260705-08 | Corrigendum HIF1A/p73 gate | verify before strengthening metabolism |
 | 3 | HYP-20260705-04 | Bcl-XL/Mcl-1 safety-readout | aggiungere ai test proteostasi Q230P |
 | 4 | HYP-20260705-03 | SCD5/OA immunometabolic bridge | next-search microglia/metabolomics |
 | 5 | HYP-20260705-02 | JAK2/STAT3 bridge | flagged: solo in vitro/ricerca |
@@ -192,10 +192,10 @@
 The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression **does not demonstrate** an altered flux (Seahorse/fluxomics is needed). Low N (WT n=2, KO n=4). The HIF1α/WWOX branch has also been worked by the Desiderio group, today on a watchlist for retractions → **it does not count as independent corroboration**.
 - **[HISTORICAL 2026-07-09b; qualified at the end of this bullet and by the 09-21 bullet] 🔺 UPGRADE 2026-07-09b (primary data acquired, PMID 25012504 / PMC4211377):** the missing link has been measured. In the Wwox-KO **PDK1 is directly upregulated** (qRT-PCR), together with **GLUT1, HK2, PKM2**, PFK-1, aldolase, TPI. In vivo: **serum lactate ↑, hypoglycaemia, death within 4 weeks**. WWOX binds HIF1α **via WW1** (GST-pulldown; the W44F/P47A mutant does not bind). Pharmacological inhibition of HIF1α (**digoxin**) reverts the phenotype in the KOs. [Qualifier 2026-10-27, DL-MECH-095: the in-vivo readout is acute blood glucose 40 minutes after one injection, the transcript panel has n=2 and shows GLUT1 and PHD3 (not PDK1), and the dose is reported ambiguously; digoxin is target validation, not a candidate.] → The chain `WWOX↓ → HIF1α↑ → PDK1↑ → ⊣PDH` **is no longer a two-hop inference: the key enzyme is measured as overexpressed.** [Qualifier 2026-10-27, dossier of PMID 25012504 and DL-MECH-095: PDK1 is measured as a TRANSCRIPT in mouse MEFs and tissues; PDH phosphorylation, PDK activity and carbon flux through PDH were not measured, so the last link ⊣PDH remains inferred. The 09-21 bullet below is the current reading of this step.] See [[discovery_ledger_current#DL-BIO-007 — Lattato sierico, glicemia e insulina come biomarcatori metabolici in vivo del deficit di WWOX|DL-BIO-007]], [[discovery_ledger_current#DL-MECH-028 — WWOX lega HIF1α via **WW1**, non via SDR: l'asse metabolico potrebbe essere parzialmente preservato in Q230P|DL-MECH-028]].
 - **Sicurezza (BLOCCO 1):** 🟢 **green.** Dietary intervention already in paediatric use in EEs, with known monitoring (acidosis, lithiasis, growth, dyslipidaemia). No new molecule, no BBB problem. The risk is managed by an existing protocol, not by us. [Qualifier 2026-10-27: 'verde' describes the generic, monitored paediatric protocol in epilepsy. It is not an assessment of suitability for WWOX-DEE or for any individual (no WWOX-specific safety datum exists), and the existence of a paediatric protocol is not evidence of benefit.]
-- **Traslabilità al modello di malattia:** alta. [Qualifier 2026-10-27: translatability of the protocol, not of the WWOX-specific rationale (evidence 1/3).]
+- **Traslabilità al modello di malattia:** high. [Qualifier 2026-10-27: translatability of the protocol, not of the WWOX-specific rationale (evidence 1/3).]
 - **⚖️ HONEST COUNTERWEIGHT (2026-07-09c):** I had written that "the literature on the null has never tested this lever". **This is false.** Oliver 2023 ([[discovery_ledger_current#DL-MECH-030 — Genotipo e mortalità in WWOX-DEE: il dato prognostico più diretto che esista per il genotipo di riferimento (e i suoi limiti)|DL-MECH-030]]) reports that in his WWOX-DEE cohort the **ketogenic diet was attempted in 3 patients and continued in only 1** (2 stopped for poor tolerance or benefit). It is not a measure of efficacy — it is a continuation pattern — but it is a real-world signal that **goes in the opposite direction** to the mechanistic rationale. The rationale remains valid; the expectation of benefit must be calibrated downward. By contrast, **cannabidiol was continued in 4/4** patients who started it.
 - **Tempo-sensibilità:** high (myelination and seizure burden degrade early — see [[discovery_ledger_current#DL-MECH-022 — Posizionamento genotipo-fenotipo: il genotipo di riferimento sta tra il null puro (WOREE) e l'ipomorfo (SCAR12)|DL-MECH-022]]).
-- **Esperimento minimo di falsificazione:** **Seahorse OCR/ECAR on fibroblasts or LCLs of the reference genotype** vs control — now the only valid endpoint, given that lactate is ambiguous. [Qualifier 2026-10-27: 'unico' is withdrawn. Seahorse OCR/ECAR reads respiration and acidification in general, not PDH; the discriminating readouts are PDH-specific (see CURRENT READING). Cells from skin or blood are non-neural.] If the general bioenergetic profile is normal in non-neural cells, this is non-significance and not equivalence: it lowers the WWOX-specific rationale but does not exclude it, and does not exclude a neuronal PDH block (verification 2026-10-27). Second test, at almost zero cost: **Seahorse on the WWOX-KO organoids** already existing in the Aqeilan lab (it would close the transcriptome→flux jump).
+- **Esperimento minimo di falsificazione:** **Seahorse OCR/ECAR on fibroblasts or LCLs of the reference genotype** vs control — now the only valid endpoint, given that lactate is ambiguous. [Qualifier 2026-10-27: 'only' is withdrawn. Seahorse OCR/ECAR reads respiration and acidification in general, not PDH; the discriminating readouts are PDH-specific (see CURRENT READING). Cells from skin or blood are non-neural.] If the general bioenergetic profile is normal in non-neural cells, this is non-significance and not equivalence: it lowers the WWOX-specific rationale but does not exclude it, and does not exclude a neuronal PDH block (verification 2026-10-27). Second test, at almost zero cost: **Seahorse on the WWOX-KO organoids** already existing in the Aqeilan lab (it would close the transcriptome→flux jump).
 - **🔻 RECALIBRATION 2026-07-10c ([[discovery_ledger_current#DL-BIO-009 — Il metabolismo umano nel deficit di WWOX è, per quanto misurato, **normale**. Il modello murino non si trasferisce.|DL-BIO-009]]):** human metabolism in WWOX deficiency is, as far as measured, **normal**. [Count resolved 2026-10-27 by independent verification, `research/locator_audits/2026-10-27_hypcurrent_independent_verification.md`: not «four independent sources» and not «one». Two primary human sources (3 patients) report normal blood and urine metabolic screens; one secondary report gives a normal MRS (one patient, primary unread); one primary MRS case runs the opposite way. None is a mitochondrial or muscle study.] Sources: Shaukat 2018 (two patients — lactate, ammonium, acylcarnitines, amino acids, organic acids, transferrin: all normal), Abdel-Salam 2014 (one genotyped child; metabolic screen on blood and urine normal; no muscle biopsy and no mitochondrial study in the paper), Battaglia 2023 (narrative review: MRS normal, secondary report of a patient of Johannsen, not independent). The only outlier (very low brain lactate, Davids 2019) has a second confounding variant in HSPG2.
   → The Warburg phenotype is **robust in the mouse and in organoids, but does not manifest as a measurable biochemical anomaly in the patient**. It is not a logical contradiction (a neuronal bioenergetic defect may not alter systemic metabolism), but it means that **today there is no usable metabolic biomarker in the reference genotype**, neither peripheral nor MRS. **Do not look for confirmations in the blood: they have already been looked for in three patients from two primary sources, and the reported results are normal.**
   The only test that can falsify the hypothesis remains the **Seahorse OCR/ECAR on donor-derived cells**. If that too turned out normal, the hypothesis falls. [Qualifier 2026-10-27: not 'the only test' and 'falls' is too strong. A normal general bioenergetic profile in non-neural donor cells is non-significance, not equivalence, and does not exclude a neural PDH block; it would lower the rationale further.]
@@ -237,11 +237,11 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
 - **Tag:** `ESPANSIONE`
 - **Enunciato falsificabile:** If miR-153 represses WWOX also in neural tissue, then an antagomiR-153 would increase the residual WWOX protein.
 - **Meccanismo:** in HCC, miR-153 binds the 3'UTR of WWOX; antisense/antagomir → **marked ↑ of WWOX protein** in vitro and **in vivo** (systemic antagomir, DEN model); seed mutagenesis abolishes the effect (specificity confirmed).
-- **Evidenza PRO:** è l'unico esperimento del batch in cui **inibire un repressore aumenta davvero la proteina WWOX in un animale**.
+- **Evidenza PRO:** it is the only experiment of the batch in which **inhibiting a repressor truly increases WWOX protein in an animal**.
 - **Evidenza CONTRO / incertezze:** ⚠️ (a) the paper **does not say whether miR-153 is expressed in the brain** — it studies only liver; (b) the sequence/position of the 3'UTR site is **only in a figure**, not in the text; (c) the paper (Oncotarget 2015) has substantial typos ("miR-163", "miR-300 mimics" where miR-153 is meant) → **trust-but-critical**; (d) miR-153 has many other documented targets (PTEN, AKT) → an antagomiR is **pleiotropic**.
 - **Sicurezza (BLOCCO 1):** 🔴 **red.** It is not WWOX-specific. Off-target effects of an antagomiR in the paediatric CNS (incl. de-repression of oncogenes via PTEN/AKT) are an uncharacterised risk. In addition it inherits in full the problem of HYP-02: it would amplify the misfolded Q230P allele.
 - **Status:** `stress-tested` → **`flagged`** — not promotable. Kept because it *demonstrates the principle* (de-repressing endogenous WWOX is possible in vivo), not because it is the molecule.
-- **Prossimo passo a costo zero:** verificare da fonte dedicata l'espressione cerebrale di miR-153 e recuperare da TargetScan il sito esatto sul 3'UTR di WWOX.
+- **Prossimo passo a costo zero:** verify from a dedicated source the brain expression of miR-153 and retrieve from TargetScan the exact site on the WWOX 3'UTR.
 
 ### HYP-20260709-04 — Peptide pTyr33-WWOX come rescue funzionale a valle della variante
 - **Leva:** 2 + 3
@@ -259,9 +259,9 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
 - **CURRENT READING (2026-10-27, `CC-20261027-SCIENTIST-B-HYPCURRENT-01`; EXPLORATORY; a pointer, not a ranking).** Status `parked`; no ranking line exists and none is added. The premise is the HIF1A-PDK-PDH chain of HYP-20260709-01 (PDK1 transcript only; PDH step unmeasured in any human system; see that CURRENT READING), and no paper measures dichloroacetate in any WWOX system. Safety: the supportable statement is the map N-08 wording (an electrophysiological nerve-conduction signal, asymptomatic in the one long-term cohort of 8 patients with mitochondrial disease, symptomatic in a separate adult trial; exposure rises with age and GSTZ1 genotype; nothing measured in WWOX), not 'dose-dependent neurotoxicity in a child' below. Proposed test: the PDH-specific readout named in HYP-20260709-01; dichloroacetate itself waits on `legend-safety-triage` and on that readout.
 - **Leva:** 3 (repurposing)
 - **Tag:** `IPOTESI` / `ESPANSIONE`
-- **Enunciato falsificabile:** Se in WWOX-deficiency HIF1α↑ induce PDK che inibisce PDH, allora un inibitore di PDK (DCA) dovrebbe riattivare PDH e ripristinare il flusso piruvato→TCA.
+- **Enunciato falsificabile:** If in WWOX-deficiency HIF1α↑ induces PDK which inhibits PDH, then a PDK inhibitor (DCA) should reactivate PDH and restore pyruvate→TCA flux.
 - **Meccanismo:** DCA is a PDK inhibitor with documented use in mitochondrial disorders. The paper **does not name DCA**: the target is implied by the pathway (HIF1α→PDK→⊣PDH), not tested.
-- **Evidenza PRO:** l'asse HIF1α→PDK→PDH è esattamente il punto in cui DCA agisce; coerente con [[discovery_ledger_current#DL-MECH-020 — WWOX-loss induce un fenotipo Warburg-like via HIF1α: razionale meccanicistico WWOX-specifico per la dieta chetogenica|DL-MECH-020]].
+- **Evidenza PRO:** the HIF1α→PDK→PDH axis is exactly the point where DCA acts; consistent with [[discovery_ledger_current#DL-MECH-020 — WWOX-loss induce un fenotipo Warburg-like via HIF1α: razionale meccanicistico WWOX-specifico per la dieta chetogenica|DL-MECH-020]].
 - **Evidenza CONTRO / incertezze:** two-hop inference (WWOX→HIF1α is DATO; HIF1α→PDK→PDH is known biology but **not measured in these papers**). No data in WWOX-deficient neural tissue.
 - **Sicurezza (BLOCCO 1):** 🟡→🔴 **dose-dependent peripheral neurotoxicity known for DCA** (neuropathy). In a child with encephalopathy, the risk/benefit ratio is unfavourable without proof of the mechanism. [HISTORICAL wording, narrowed 2026-10-24 in map N-08 (first-hand partial reading of the long-term paediatric-to-adult safety study; the earlier phrase had no registry source): see CURRENT READING above.]
 - **Status:** `generated` → **`parked`.** **It requires `legend-safety-triage` (ADMET/BBB/alert) before any consideration**, and in any case downstream of the falsification of HYP-01 (if the bioenergetic profile of the reference genotype is normal, DCA has no rationale). **The ketogenic diet obtains the same metabolic bypass with an incomparably better safety profile** → HYP-01 dominates HYP-05 [qualifier 2026-10-27: 'domina' is a portfolio judgement on the shared PDK axis, not a head-to-head comparison, and is untested (map N-08)].
@@ -279,8 +279,8 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
 - **Evidenza PRO:** [[discovery_ledger_current#DL-BIO-003 — Assay qPCR region-specifico esone 8–9 vs core (esoni 4–6): misura diretta dell'effetto dell'allele di sito accettore|DL-BIO-003]] (DATO: published assay, n=89 LCL, r=0.68 intra-line).
 - 🔵 **Append-only correction, 2026-11-25 (IT, ADV-249; receipt `FTR-20261125-26857392-01`, partial).** The Schirmer 2016 assay is a junction-versus-core RT-qPCR used in lymphoblastoid lines; it is **not validated for detecting exon 9 loss** and was never tried on a splice-altering variant (ratio measured in 88 of 89 lines). «Costruito e validato» above overstates for this use: the hypothesis needs its own validation of the assay before the junction fraction can serve as an endpoint. Status and ranking unchanged.
 - **Evidenza CONTRO / incertezze:** they measured *expression*, not *aberrant splicing*. Primers spanning the junction and an NMD control (cycloheximide/SMG1i) are needed to unmask the degraded transcript. To be paired with RNA-seq to identify the real event (exon skipping vs intron retention vs cryptic site +8, already predicted by SpliceAI DS_AG 0.64).
-- **Sicurezza (BLOCCO 1):** 🟢 **verde** — è una misura su cellule, nessun intervento sull'individuo oltre a un prelievo/biopsia standard del percorso diagnostico.
-- **Traslabilità al modello di malattia:** alta e immediata.
+- **Sicurezza (BLOCCO 1):** 🟢 **green** — it is a measurement on cells, no intervention on the individual beyond a standard sampling/biopsy of the diagnostic pathway.
+- **Traslabilità al modello di malattia:** high and immediate.
 - **Ranking:** actionability 3/3 · evidence 2/3 · safety 3/3 · time-to-benefit 2/3 · partial value 3/3 → **13/15**
 - **Status:** `ranked` → **`proposed-to-L9`**
 - **Note L9:** **enables [[therapeutic_strategies_current#TX-001 — Correcting a canonical splice-acceptor allele: RNA assay → ASO/editing choice|TX-001]] (splice-correcting ASO).** Without a measurable molecular endpoint, an ASO is not testable: this assay is the missing piece. It is the most concrete contribution of the batch to lever 1.
@@ -293,7 +293,7 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
 - **Evidenza PRO:** [[discovery_ledger_current#DL-MECH-027 — Nel *lde*: ipomielinizzazione con oligodendrociti maturi ridotti (PND 15-21) e **numero di neuroni invariato ma crescita dei neuriti ridotta (MAP2)**. Il substrato è salvabile (ipotesi; nessun rescue testato; PND 5-21)|DL-MECH-027]] (DATO, full text); [[discovery_ledger_current#DL-MECH-022 — Posizionamento genotipo-fenotipo: il genotipo di riferimento sta tra il null puro (WOREE) e l'ipomorfo (SCAR12)|DL-MECH-022]] (myelin lost at 9 weeks in the human null); the damage is of **maturation/connectivity, not of neuronal survival** → there is substrate to rescue. Pro-myelinating agents already exist in humans: **clemastine** (approved antihistamine, passed a phase II trial in multiple sclerosis with a VEP-latency endpoint), benztropine, miconazole, **T3/thyroid hormone**, quetiapine.
 - **⚠️ Evidenza CONTRO / the constraint that decides everything:** **Tochigi 2019 does not count the precursors** (no NG2, PDGFRα, Olig2). It measures only the mature ones. So **we do not know whether the OPCs are there and do not mature, or whether they are missing.** If they are missing, there is nothing to unblock and the whole hypothesis falls. The internal hints lean towards maturation arrest, but **do not demonstrate it**. In addition: rat ≠ human; the *lde* models the **splice-null** side of the reference genotype, not Q230P; and the sign of the glial phenotype is **region- and model-dependent** (Hussain 2019 finds hippocampal gliosis, Tochigi cortical reduction).
 - **Sicurezza (BLOCCO 1):** 🟡 **yellow, pending.** Clemastine is approved, penetrates the BBB, has a known paediatric profile as an antihistamine — but sedation and anticholinergic effects in a child with epileptic encephalopathy are not trivial, and in MS the effect on remyelination was **modest**. **No molecule goes up to L9 without `legend-safety-triage`.**
-- **Traslabilità al modello di malattia:** potenzialmente alta, **ma il prerequisito non è soddisfatto.**
+- **Traslabilità al modello di malattia:** potentially high, **but the prerequisite is not met.**
 - **Tempo-sensibilità:** maximal. The myelin window closes early (PND5-21 in the rat; 9 weeks in human W44X).
 - **Esperimento minimo che decide:** count OPCs (NG2/PDGFRα/Olig2) in the *lde/lde* cortex, and in-vitro differentiation of *lde/lde* OPCs ± pro-myelinating agent. **It is the single highest-yield experiment that emerged from the whole batch**: it opens or closes an entire therapeutic lever.
 - **🔄 REORIENTATION (2026-07-09c) — the prerequisite I had set was the wrong question.** I performed the "next zero-cost step": **nobody has ever counted OPCs in a WWOX-deficient model** (PubMed query `WWOX AND (Olig2 OR NG2 OR PDGFRA OR oligodendrocyte precursor)` → **0 results**). But the answer came from another direction, and is more informative: **Repudi 2021 (via Obeid 2026, [[discovery_ledger_current#DL-MECH-031 — L'ipomielinizzazione WWOX è **secondaria al neurone**, non un difetto autonomo dell'oligodendrocita. E la finestra della terapia genica è neonatale|DL-MECH-031]]) shows that deletion of Wwox in oligodendrocytes (Olig2-Cre) and in astrocytes (GFAP-Cre) does NOT produce evident abnormalities, whereas deletion in neurons (Synapsin-Cre) recapitulates the whole phenotype, myelin defects included.** And **neuron-restricted** gene therapy (hSynI) rescues myelin, whereas that directed at oligodendrocytes does nothing (with the caveat, declared by the authors, that AAV9 has poor oligodendrocyte tropism via neonatal ICV route → that arm is technically confounded).
@@ -304,18 +304,18 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
 - **🔻 BUT WEAKENED ON 2026-07-10c, and this must be said.** Shaukat 2018 ([[discovery_ledger_current#🔴 DL-MECH-039 — È una **DEE, non una EE**: controllare le crisi non salva lo sviluppo. E questo tocca la logica stessa di "guadagnare tempo".|DL-MECH-039]]) documents that in WWOX **the cognitive deficit precedes the seizures and does not improve when the seizures are controlled**: in their case 1 vigabatrin **resolved the spasms** and at two years the child was nonetheless profoundly delayed. It is a **DEE**, not an EE. It converges with Oliver 2023 (the only non-drug-resistant patient died at 8 years).
   → The final link of the chain "fewer seizures → more myelin → better development" **is not supported**. Seizure control remains important for quality of life, prevention of status epilepticus and of SUDEP — **but must not be counted as protection of development.**
 - **Ranking (rivisto 2026-07-10c):** actionability 1/3 · evidence 1/3 · safety 2/3 · time-to-benefit 2/3 · partial value 1/3 → **7/15**. It remains `parked`.
-- **Corollario che rafforza il resto del portafoglio:** se l'esito di sviluppo non risponde al controllo dei sintomi, **solo le leve causali possono modificarlo** — terapia genica e rescue proteostatico dell'allele Q230P. Coerente con Obeid 2026, dove il rescue *neuronale* recupera comportamento, mielina e sopravvivenza, mentre nessun antiepilettico lo fa.
+- **Corollary that strengthens the rest of the portfolio:** if the developmental outcome does not respond to symptom control, **only causal levers can modify it** — gene therapy and proteostatic rescue of the Q230P allele. Consistent with Obeid 2026, where *neuronal* rescue recovers behaviour, myelin and survival, whereas no antiepileptic does.
 
 ### HYP-20260709-08 — Allele missense SDR: distinguere difetto di sintesi, insolubilità e turnover prima del rescue proteostatico
 - **Leva:** 1 (correzione-difetto, sull'allele missense)
-- **Tag:** `IPOTESI` condizionata su un `DATO` umano di endpoint, non di meccanismo
+- **Tag:** `IPOTESI` conditional on a human `DATO` of endpoint, not of mechanism
 - **Enunciato falsificabile:** if Q230P is synthesised at normal rate and degraded prematurely, an intervention on turnover must increase **soluble and functional** protein; if synthesis is reduced, degradative rescue alone must not work. The comparison between these outcomes decides which branch to pursue.
-- **Meccanismo — questo è il punto:** Johannsen 2018 ([[discovery_ledger_current#🔴 DL-MECH-029 — Q230P: trascritto normale, **proteina non rilevata**; causa traduttiva versus degradativa non risolta|DL-MECH-029]]) misura, in **fibroblasti di due sorelle omozigoti per la variante su Gln230**: **trascritto WWOX a livelli normali, proteina WWOX assente** (qRT-PCR + Western blot). Gli autori concludono per *"impaired translation or premature degradation"*. Dunque, sull'allele missense del genotipo di riferimento:
-  - ✅ la **trascrizione funziona** (l'mRNA c'è, in quantità normale);
-  - ✅ **non c'è NMD** (è un missense, non un codone di stop prematuro);
+- **Mechanism — this is the point:** Johannsen 2018 ([[discovery_ledger_current#🔴 DL-MECH-029 — Q230P: trascritto normale, **proteina non rilevata**; causa traduttiva versus degradativa non risolta|DL-MECH-029]]) measures, in **fibroblasts of two sisters homozygous for the variant at Gln230**: **WWOX transcript at normal levels, WWOX protein absent** (qRT-PCR + Western blot). The authors conclude for *"impaired translation or premature degradation"*. Hence, on the missense allele of the reference genotype:
+  - ✅ **transcription works** (the mRNA is there, in normal amount);
+  - ✅ **there is no NMD** (it is a missense, not a premature stop codon);
   - ✅ **an ASO is not needed** (it is not a splicing defect — that is the *splice-acceptor* allele);
   - ⚠️ **the bottleneck is not identified:** Johannsen proposes impaired translation **or** premature degradation and does not measure synthesis or turnover.
-  Il primo obiettivo è distinguere i rami, non scegliere in anticipo la terapia.
+  The first aim is to distinguish the branches, not to choose the therapy in advance.
 - **Evidenza PRO:** [[discovery_ledger_current#🔴 DL-MECH-029 — Q230P: trascritto normale, **proteina non rilevata**; causa traduttiva versus degradativa non risolta|DL-MECH-029]] demonstrates the endpoint on the exact variant. AlphaFold/ESM-2/ThermoMPNN (+1.514 kcal/mol) make a core perturbation plausible, but do not discriminate synthesis, insolubility or degradation and do not demonstrate recoverability.
 - **Evidenza CONTRO / the three uncertainties that matter:**
   1. ⚠️ **The central assumption is tested by no one: that Q230P, once re-stabilised, is functional.** It could be stable-but-inert. Johannsen does not verify it (there was no protein to test).
@@ -330,10 +330,10 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
   2. **WWOX qRT-PCR** on the same → is the transcript normal? (replication of Johannsen on the genotype of the reference genotype, which is compound-het, not homozygous).
   3. **Sintesi nascent + pulse-chase**, con frazionamento solubile/insolubile, per separare produzione e scomparsa.
   4. **Orthogonal turnover probes**: proteasomal and lysosomal arms with viability; HSC70/LAMP1 are associative readouts, not proof of CMA. Avoid assuming efficacy of 4-PBA/TUDCA.
-  5. Se aumenta la proteina: funzione, localizzazione e partner binding obbligatori.
+  5. If the protein increases: function, localisation and partner binding mandatory.
 - **Ranking:** actionability 3/3 · evidence 2/3 · safety 2/3 · time-to-benefit 2/3 · partial value 3/3 → **12/15**
-- **Status:** `stress-tested` — ritirato `proposed-to-L9` finché il ramo causale non è discriminato
-- **Note L9:** non promuovere una molecola. Alimenta [[therapeutic_strategies_current#TX-003 — Pharmacological chaperone / proteostasis modulators (Q230P example)|TX-003]] solo come programma di discriminazione causale e rescue funzionale condizionato.
+- **Status:** `stress-tested` — withdrawn `proposed-to-L9` until the causal branch is discriminated
+- **Note L9:** do not promote a molecule. It feeds [[therapeutic_strategies_current#TX-003 — Pharmacological chaperone / proteostasis modulators (Q230P example)|TX-003]] only as a programme of causal discrimination and conditional functional rescue.
 
 - 🟢 **UPDATE — 2026-09-21: the degradative branch of this hypothesis now has a DEMONSTRATED precedent on a missense substitution of WWOX, and the precedent also carries uncertainty no. 1 intact.** Source: `PMID 41124647` (Zhang X *et al.*, senior Hong B / Wang H, *Adv Sci* 2025;13(1):e07602, **Chinese Academy of Sciences, Hefei — independent of Chang/NCKU**), read in full; receipt `FTR-20260921-41124647-01`; audit [`wwox_missense_cma_degradation_audit_20260921.md`](../analysis/wwox_missense_cma_degradation_audit_20260921.md). Quotations verified personally.
   - ✅ **The «premature degradation» branch is no longer just a logical alternative: for `p.P252A` it is measured.** mRNA not reduced, protein reduced ⇒ **post-transcriptional** loss; and the pathway is **lysosomal, not proteasomal, not macroautophagic** — *"the proteasome inhibitor, MG-132 treatment, **did not induce** the accumulation"*, 3-MA negative, chloroquine and NH₄Cl positive.
@@ -358,13 +358,13 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
 
 **What happened.** I had formulated HYP-08 as: *"if Q230P is synthesised but degraded, preventing its degradation will make protein re-emerge."* The missing piece was **Mallaret 2014** (P47T), read today. Together with Steinberg 2021 and Abdel-Salam 2014, it closes the series ([[discovery_ledger_current#⭐ DL-MECH-037 — Q230P è **l'unica delle tre varianti a essere una lesione di ripiegamento del core**. Il ΔΔG non lo diceva; la sepoltura sì.|DL-MECH-037]]):
 
-- **P47T** (WW1): proteina **a livelli normali**, **binding PPxY abolito** → **fenotipo lieve** (pazienti vivi a 17-26 anni). Gli autori: *"the dehydrogenase/reductase domain of the mutant protein is presumably still functional."*
+- **P47T** (WW1): protein **at normal levels**, **PPxY binding abolished** → **mild phenotype** (patients alive at 17-26 years). The authors: *"the dehydrogenase/reductase domain of the mutant protein is presumably still functional."*
   - 🔵 **Append-only, 2026-09-26 (`BATCH_20260926_MALLARET`) — the P47T row is stronger than its source.** In Mallaret 2014 (PMID 24369382) the abundance of the P47T protein is judged *"based on visual inspection"* in the fibroblasts of a single patient, without densitometry: it is **present and similar to controls by eye, not quantified** — not "at normal levels" as a measurement. The lost binding is **in vitro, towards a single PPPY peptide** (WBP1); the generalisation to PPxY motifs is the authors' figure caption. The conclusion of this entry does not depend on that word; the note also applies to the other occurrences of *normal protein* in this update. See [[claim_registry_current#CLAIM 030]]. **No other content is modified.**
 - **G372R** (SDR): proteina **quasi non rilevabile**, organoidi **quasi normali** → **fenotipo lieve**.
 - **Q230P** (SDR): proteina **assente** → **fenotipo severo**.
 - **p.Arg54\*** (null): proteina zero → **letale a 16 mesi**.
 
-**Le due conseguenze, una buona e una scomoda.**
+**The two consequences, one good and one uncomfortable.**
 
 🟢 **Good:** the fact that P47T has normal protein and a completely abolished function (WW1-binding), and is nonetheless **mild**, says that **WW1/PPxY function is not what determines severity. The SDR is.** Q230P is in the SDR. This puts our target in the right place. And the hypomorphic mouse (low but present protein) is **viable**, while the null dies: **a residual share of functional protein changes the outcome.**
 ⚠️ *Append-only rectification 2026-09-28 (`BATCH_20260928_007`, census decision-A1 `L2` site 6, `CC-20260928-A1-RESIDUE-01` §4; the text of the entry above is not modified):* where this entry says *«normal protein and a completely abolished function (WW1-binding)»* read *«protein **present, not quantified**, and PPPY binding **abolished or nearly abolished in vitro**»*; the conclusion (WW1/PPxY function does not determine severity) does not depend on the word — the canon ([[claim_registry_current#CLAIM 007]], [[discovery_ledger_current#⭐ DL-MECH-033 — La serie allelica di WWOX: **la quantità di proteina non predice la severità. Conta la funzione residua.**|DL-MECH-033]]) already states the narrower version: abundance judged *«based on visual inspection»* in a single patient, without densitometry; binding measured **in vitro against a single PPPY peptide**.
@@ -384,14 +384,14 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
    - **⚠️ Internal correction**: the heuristic "recoverable window ΔΔG 0.8–3.5" classifies **all three** variants as recoverable → **it has no predictive value** and must be downgraded in CLAIM 019 ([[discovery_ledger_current#^fm-016|FM-016]]).
    - **Conclusion**: **Q230P is, of the three, the only core folding lesion** — the only one for which a chaperone has a direct mechanistic rationale.
    - 🔴 **The residual doubt, now precise**: a proline buried in an α-helix imposes a backbone constraint that **a chaperone cannot remove**. A chaperone helps to reach a folded state; it does not change the chemistry of the backbone. **Does a reachable folded *and* active state exist for Q230P?** In favour: Q230 is 8.2 Å from the triad (proximity, not contact). Against: dense core (22 contacts). **In silico it cannot be settled.**
-   - 🧪 **Il risultato genera il controllo negativo che mancava** (vedi punto 3).
-2. **🧫 Wet, su cellule donor-derived.** Western blot WWOX su fibroblasti (quanta proteina c'è?) + qRT-PCR (il trascritto è normale, come in Johannsen?) + pulse-chase (emivita) + rescue in vitro con **4-PBA / TUDCA** (chaperoni chimici clinicamente rilevanti) e MG132 **solo come sonda meccanicistica**.
+   - 🧪 **The result generates the negative control that was missing** (see point 3).
+2. **🧫 Wet, on donor-derived cells.** WWOX Western blot on fibroblasts (how much protein is there?) + qRT-PCR (is the transcript normal, as in Johannsen?) + pulse-chase (half-life) + in vitro rescue with **4-PBA / TUDCA** (clinically relevant chemical chaperones) and MG132 **only as a mechanistic probe**.
    **The readout cannot be abundance** (DL-MECH-033 shows that it misleads): it must be **functional** — oxidoreductase activity, binding to tau/GSK3β/TPC6AΔ ([[discovery_ledger_current#DL-MECH-019 — Q230 cade nel dominio SDR che media il binding a tau/GSK3β/TPC6AΔ: catalisi intatta ≠ funzione conservata|DL-MECH-019]]), suppression of HIF1α ([[discovery_ledger_current#DL-MECH-028 — WWOX lega HIF1α via **WW1**, non via SDR: l'asse metabolico potrebbe essere parzialmente preservato in Q230P|DL-MECH-028]]), **and subcellular localisation** ([[discovery_ledger_current#DL-MECH-036 — Vie di degradazione di WWOX già note e druggabili (ma probabilmente non quelle giuste)|DL-MECH-036]]: the SDR governs that too).
 3. **🧠 The experiment that decides — and it now has a negative control.** The **Aqeilan** lab owns iPSCs from a **SCAR12 patient with an SDR missense (G372R)**, iPSCs from a **WOREE** patient, KO lines, W-AAV/lentiviral rescue, organoids, electrophysiology, RNA-seq ([[discovery_ledger_current#DL-MOL-010 — Il banco per testare HYP-08 esiste già. Manca un solo reagente, e il genotipo di riferimento lo possiede.|DL-MOL-010]]). **Only a Q230P line is missing — and the reference genotype can supply it.**
-   **Il disegno, reso interpretabile dal risultato in-silico:** trattare in parallelo cellule **Q230P** e **G372R** con 4-PBA/TUDCA.
+   **The design, made interpretable by the in-silico result:** treat **Q230P** and **G372R** cells in parallel with 4-PBA/TUDCA.
    - Prediction: **Q230P** (core folding lesion) → the protein **re-emerges**. **G372R** (surface lesion) → **does not re-emerge**, or only a little.
    - **If G372R responded identically to Q230P, the structural model is false** and the rescue would be a non-specific chaperone artefact. Without this control, a positive result on Q230P **would not be interpretable**.
-   Endpoint **funzionali** obbligatori (non abbondanza): attività SDR, binding a tau/GSK3β, soppressione di HIF1α, localizzazione subcellulare.
+   **Functional** endpoints mandatory (not abundance): SDR activity, binding to tau/GSK3β, suppression of HIF1α, subcellular localisation.
 
 ### Sicurezza (BLOCCO 1) — aggiornata, e più severa
 🟡→⚠️ Beyond what has already been written: Steinberg shows that **loss of WWOX causes proliferation of progenitors with DNA damage and loss of the apoptotic checkpoint**, and that its **supra-physiological** rescue gave only a **partial** recovery, with an explicit reference to the *"fine-tuning of expression levels"*. WWOX is a pro-apoptotic oncosuppressor in some contexts. → **The goal is the physiological level, not the maximum.** This holds for the chaperone as much as for gene therapy ([[discovery_ledger_current#^fm-013|FM-013]]).
@@ -409,12 +409,12 @@ Reassuring and real note: **human** nulls (Abdel-Salam) and the *lde* rat **do n
 **Historical premise now withdrawn.** HYP-08 had interpreted Johannsen as proof of Q230P degradation. The paper instead leaves open either impaired translation or premature degradation; the text that follows documents the trajectory of the hypothesis, not the active status.
 
 **What we know now.** In the closest available analogue — **WWOX-P252A**, a missense **in the same SDR domain**, with the **same signature** (normal mRNA, low protein):
-- **MG-132 non produce alcun accumulo.** Il proteasoma **non è la via**.
-- **Clorochina e NH₄Cl ripristinano la proteina.** La via è **lisosomiale**.
-- **3-MA non fa nulla** → non è macroautofagia.
-- Il mutante **lega HSC70** (il WT no) e **co-localizza con LAMP1**.
+- **MG-132 produces no accumulation at all.** The proteasome **is not the route**.
+- **Chloroquine and NH₄Cl restore the protein.** The route is **lysosomal**.
+- **3-MA does nothing** → it is not macroautophagy.
+- The mutant **binds HSC70** (the WT does not) and **co-localises with LAMP1**.
 - WWOX carries a **KFERQ-like motif (LRSVQ, aa 187-191)**; the missense **increases conformational flexibility** and — the authors' model — **exposes the motif** to HSC70.
-→ **Autofagia mediata da chaperone (CMA), nel lisosoma.**
+→ **Chaperone-mediated autophagy (CMA), in the lysosome.**
 
 ### 🔴 Le tre conseguenze
 
@@ -425,7 +425,7 @@ Point 4 of the plan foresees MG-132 as a probe. In the analogue, MG-132 is mute.
 **2. The two chaperones in the ledger are of the wrong class.**
 **4-PBA and TUDCA** act on **endoplasmic reticulum** stress. WWOX is **cytosolic/mitochondrial**, and the pathway is **CMA/lysosome**. The compartment does not fit. *(The authors themselves contrast it with NPC1-I1061T, which misfolds in the ER and is degraded by proteasome + ER-autophagy: **WWOX does not follow that pathway**.)*
 
-**3. ⚠️ I co-induttori di HSP70 potrebbero peggiorare le cose — e includo un candidato che io stesso avevo proposto.**
+**3. ⚠️ HSP70 co-inducers could make things worse — and I include a candidate that I myself had proposed.**
 **Arimoclomol** has a paediatric profile that seemed ideal (NPC, 2-18 years, FDA-approved, 48-month OLE). But **HSC70 is the chaperone that delivers the mutant to the lysosome**. Amplifying the HSP70 axis risks **accelerating** the degradation of Q230P. **I withdraw the candidate**: the direction of the effect is not known and could be reversed. It stands as a general warning: *"it is a chaperone" does not give the sign of the effect — it depends on which chaperone and which pathway.*
 
 ### 🟢 Cosa la CMA apre, invece
@@ -455,20 +455,20 @@ HYP-20260709-08 remains **`proposed-to-L9`** and **⭐ the best-scored of the po
 
 The historical updates above are preserved, but their causal conclusions are **superseded** by `CC-2026-07-14-001`:
 
-- Johannsen **non** dimostra che Q230P sia sintetizzata normalmente né che venga degradata;
-- Zhang dimostra per **P252A** degradazione lisosomiale HSC70-associata, ma HSC70 + clorochina + LAMP1 non distinguono da soli CMA da altre forme di microautofagia/endosomal microautophagy; manca LAMP2A-dipendenza;
+- Johannsen does **not** demonstrate that Q230P is synthesised normally nor that it is degraded;
+- Zhang demonstrates for **P252A** HSC70-associated lysosomal degradation, but HSC70 + chloroquine + LAMP1 do not on their own distinguish CMA from other forms of microautophagy/endosomal microautophagy; LAMP2A-dependence is missing;
 - `LRSVQ` is phosphorylation-generated only if S189 is phosphorylated; `ERLIQ 402-406` is the canonical candidate. Neither degron has been tested for epistasis in Q230P;
 - P252A/P282A are not validated controls of helix disruption and C299R is not a clean off-lid/catalytic control;
-- lo stabilizzatore SDR resta `conditional / not design-ready`; abbondanza senza funzione non è un successo.
+- the SDR stabiliser remains `conditional / not design-ready`; abundance without function is not a success.
 
 **Active status:** HYP-08 = `stress-tested`, 12/15. Sequence: nascent synthesis → solubility → turnover → route mapping → functional rescue. No clinical action.
 
 ---
 
 ### HYP-20261025-09 — Modulare l'asse Wnt in WWOX loss-of-function: la **direzione** del readout è stabilita, il **bersaglio** no
-- **Traccia:** A (beneficio ampio, non specifico di variante — il readout è misurato in knockout e in due linee paziente)
-- **Leva:** 3 (repurposing) + 2 (correzione di via)
-- **Tag:** `IPOTESI` — indebolita il 2026-10-25, vedi sotto.
+- **Traccia:** A (broad benefit, not variant-specific — the readout is measured in knockout and in two patient lines)
+- **Leva:** 3 (repurposing) + 2 (pathway correction)
+- **Tag:** `IPOTESI` — weakened on 2026-10-25, see below.
 - **Enunciato falsificabile:** if the elevation of canonical Wnt transcriptional targets in WWOX-deficient organoids reflects WWOX-dependent pathway activity, then correcting that direction will improve a functional endpoint; if it reflects the cellular composition and the maturation stage of the tissue, it will not, and neither of the two pharmacological families has a basis here.
 - **Expected benefit (endpoint + direction):** neuronal network stability and cortical maturation — reduction of pathological excitability (HPO `HP:0001250` seizures; HPO `HP:0001263` global developmental delay) through pathway modulation (MAXO `MAXO:0000004`, pharmacological treatment). **No functional endpoint has been measured under Wnt modulation in a WWOX system: the endpoint here is hypothetical.**
 - **Evidenza PRO:** the direction is fixed in **a single RNA-seq dataset and one western, from a single group** (corrected on 2026-10-25: the first draft counted «three sources», and two of them are the same data read twice; the 2026 work is from the same laboratory as the 2021 one — the article cites Steinberg, Repudi, Saleem as its own — with the same family of models). (1) Tables deposited with the 2021 work ([[deepdive_manifests/PMID34268881.json]] entry 31, Table EV1): NKD1 +1.23, AXIN2 +0.79, LEF1 +1.00, TCF7L2 +1.04, CTNNB1 +0.56, WNT8B +3.17, all `padj` ≤ 1.6e-2; only FZD2 and WNT5B down, neither of them a beta-catenin target (entry 32). (2) The permutation test on the **same deposit** (GSE156243 is the deposit of the 2021 work, not a replication) is a reanalysis that measures how coherent that set of genes is, not a second observation: 4 readouts out of 4 up, p = 0.0001 against random sets of the same size (`drug_repurposing/gse156243/prediction_wnt_sign_20261025.md`). (3) The 2026 work, from the same group, adds a western of induced TCF4/TCF7L2 ([[deepdive_manifests/PMID42397075.json]] entry 45), single-lane and without a declared n in the panel that I read. **Biologically independent observations: none.**
