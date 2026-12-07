@@ -56,7 +56,7 @@ durable record, never a self-assumption.
 
 **Which chat is promoted — and therefore where the Orchestrator's session lives — is settled, and
 this file answers it.** The root chat is promoted **in place**. FROZEN body § 8 states the
-architecture directly — *"Orchestrator vive nella chat grafica associata a `<REPO_ROOT>`"* — and
+architecture directly — *"The Orchestrator’s session is the graphical chat associated with `<REPO_ROOT>`"* — and
 FROZEN body § 0.2 states the mechanism — *"La stessa chat viene promossa; non servono due chat
 root."* Neither sentence is amended by anything in this file.
 
@@ -156,7 +156,7 @@ different questions**, and this file was reading them as one:
 |---|---|---|
 | Answers | which worktrees must exist so the chats of step 6 have homes | where the Orchestrator's `WORK_COMMIT` lands |
 | Rank | **1** — FROZEN, `normative: yes` | canonical content, amendable under Annex D |
-| Count | **five, and it is derived** — step 6 hands the operator *"la LISTA ESATTA delle 5 chat da aprire (path per ACTOR_ID)"*, one path per chat | **one, and it is derived** — body § 11, *"ogni attore, PROPRIO worktree/branch"* |
+| Count | **five, and it is derived** — step 6 hands the operator *"the EXACT LIST of 5 chats to open (path per ACTOR_ID)"*, one path per chat | **one, and it is derived** — body § 11, *"each actor, on their own worktree or branch"* |
 | Clock | bootstrap, **pre**-promotion | runtime, **post**-promotion |
 | Established by | the governance body and Annex I | `CAND-20260817-ORCHWT`, whose scope field reads *"deployment/deployment_profile.md ONLY"* |
 
@@ -225,7 +225,7 @@ this one needs two.
 
 What the root checkout *is*, on the other hand, is settled and unchanged by any of this:
 `Annex D.1` makes it the `CANONICAL_BATCH_COMMIT` surface, `GATE 0` requires it clean, and
-`ONE_WRITER` calls it *"critico nella root"*. A session lives there; no work is written there
+`ONE_WRITER` calls it *"critical in the root"*. A session lives there; no work is written there
 outside a batch window.
 
 **A working directory never establishes who an actor is, in either direction** — neither presence

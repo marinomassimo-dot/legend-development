@@ -76,8 +76,7 @@ measured_at: >
 
 > **Mirror asks whether the process that produced a result was reliable. It does not ask whether
 > the result is true.** The dispatch states it as a separation to enforce; Annex C.2 states it as a
-> definition — `CONFIRMED` is *"nessun difetto rilevato dato l'evidence bundle disponibile"*, **non
-> "vero"**. The boundary is not an exemption granted to Mirror. It is the review protocol read
+> definition — `CONFIRMED` is *"no defect found in the available evidence bundle"*, **does not mean "true"**. The boundary is not an exemption granted to Mirror. It is the review protocol read
 > literally, and it binds every reviewer at every rung.
 
 ---
@@ -430,7 +429,7 @@ protocol at `main`:
 
 | # | The freeze | What it pins | Where |
 |---|---|---|---|
-| 1 | **the governance design** | v3.1.1 itself: *"Design FROZEN: la v3.2 nascerà dai dati del laboratorio, o non nascerà"* | body §§1, 50; `annex_g_mirror.md` G.3 *"(freeze)"*; `roles/mirror.md` |
+| 1 | **the governance design** | v3.1.1 itself: *"Design FROZEN: v3.2 depends on laboratory data and cannot proceed without them"* | body §§1, 50; `annex_g_mirror.md` G.3 *"(freeze)"*; `roles/mirror.md` |
 | 2 | **each annex's text** | `status: FROZEN` in the front matter of all 11 governance files (measured: 11) | `governance/*.md` |
 | 3 | **the benchmark input manifest** | `FROZEN_SHA256` over every field except `HANDOVER` | protocol §3 |
 | 4 | **the evaluation population** | 65 units, digest in the manifest, *"cannot be redefined after the readings exist"* | protocol §8.1 |
@@ -491,8 +490,7 @@ present in either surface outside `ALLOWED_PATHS`"*, and the surfaces are built 
 allowlist into an empty directory. A prior-output path created after `BASE_HEAD` cannot be in a
 surface, whether or not it is in the forbidden list. 🔴 **So the correct Mirror finding is not that
 the list is stale. It is that the list is not the guarantee** — and J.0's closing rule bites on any
-report that credits it as one: *"Vietato a qualsiasi documento o attore descrivere questi meccanismi
-con vocabolario più forte del protocollo compensativo."*
+report that credits it as one: *"No document or actor may describe these mechanisms in terms stronger than the compensating protocol."*
 
 #### F-4 · 🆕 The freeze is mechanised; the step that hands the frozen bytes to Mirror is not
 
@@ -862,7 +860,7 @@ supply a blind one's output.
 ### N-4 · 🆕 There is no route for Mirror disagreeing with a blind audit verdict, and its author is ephemeral by construction
 
 Suppose the boundary holds and Mirror still finds an audit verdict wrong. C.2's format makes the
-next move mandatory: `AUTHOR_RESPONSE (obbligatoria; il silenzio non è accettazione)`.
+next move mandatory: `AUTHOR_RESPONSE (required. Silence does not constitute acceptance)`.
 
 ```
 the object      audit/locator_audit-<ACTOR_ID>.md
@@ -881,7 +879,7 @@ ephemeral**, and the seat that could answer for the object instead (Plan, who sp
 it) did not write it and is barred by §28 from deciding what it means.
 
 The two available moves both stay inside existing objects and neither is adopted here: record the
-disagreement as `DISAGREEMENT_UNRESOLVED con spiegazione`, which C.3 makes a legitimate outcome; or
+disagreement as `DISAGREEMENT_UNRESOLVED with an explanation`, which C.3 makes a legitimate outcome; or
 re-run the audit, which is Plan's step-7 act and Orchestrator's to order. **Naming which is a rule.**
 
 ---
@@ -939,7 +937,7 @@ violation becomes visible*. A four-field report cannot carry it, and its absence
 report simply has no empty box where the route would go.
 
 **Two further absences, INHERITED from § PO-2 and re-derived for a four-field form rather than a
-five-question one:** `STEELMAN` — mandatory, *"prima delle obiezioni"* — and
+five-question one:** `STEELMAN` — mandatory, *"before objections"* — and
 `WHAT_WOULD_CHANGE_MY_MIND` — the declared falsifier, mandatory, and the only instrument this
 repository has against premature closure (§ PA-3). Neither maps onto Observation, Finding, Impact or
 Recovery. The full mapping, for the record:
@@ -987,14 +985,14 @@ matters more than where it goes.
 Every `RECOVERY:` line in the governance annexes on `mirror`, read this session:
 
 ```
-A.3   "Orchestrator aggiudica; l'altro attore riceve TASK_CANCEL o nuova generation…"
-A.6   "(a) richiesta stato a Orchestrator → conferma o nuovo contratto; (b) Plan ricalibra…"
+A.3   "The Orchestrator adjudicates. The other actor receives TASK_CANCEL or a new generation…"
+A.6   "(a) request status from the Orchestrator → confirmation or new contract. (b) Plan recalibrates…"
 A.7   "skip + RESUMED_FROM_MILESTONE; Plan/Orchestrator ricalibrano il MILESTONE_PLAN…"
-B     "DIAGNOSE (Annex F.4) — mai classificare come rifiuto un guasto di runtime"
-E.5   "ricalibrazione budget (Plan) o ricomposizione subset (Mirror, VIA G.2 SE MATERIALE)"
+B     "DIAGNOSE (Annex F.4) — never classify a runtime failure as a refusal"
+E.5   "budget recalibration (Plan) or subset recomposition (Mirror, through G.2 if material)"
 I     "entrambe si fermano (stop condition); l'operatore designa; successione registrata"
-I     "retrocessione a UNVERIFIED → nuovo smoke → riabilitazione"
-J.1   "Plan ricostruisce dallo stato durevole marcando RECONSTRUCTED…"
+I     "revert to UNVERIFIED → new smoke test → restore status"
+J.1   "Plan reconstructs from durable state and marks the result RECONSTRUCTED…"
 and at main, protocol §7:
       "the benchmark is void for the second reader; the outcome says so"
 ```
@@ -1071,8 +1069,7 @@ currently instantiated."*
 Annex E.2, the threshold, verbatim:
 
 > `CONFIRMATION_CLASSES: {actor, session, class}` with class ∈ `ORIGINAL_OBSERVATION | REPLICATION |
-> EXPOSURE_AFTER_BROADCAST`. *"Contano pienamente solo ORIGINAL_OBSERVATION e REPLICATION. Soglia
-> BEST_PRACTICE_CANDIDATE: **≥2 conferme delle prime due classi**, o 1 + validazione Mirror."*
+> EXPOSURE_AFTER_BROADCAST`. *"Only ORIGINAL_OBSERVATION and REPLICATION count in full. BEST_PRACTICE_CANDIDATE threshold: **≥2 confirmations in the first two classes**, or 1 plus Mirror validation."*
 
 The class key is `{actor, session, class}`. **The pilot produces two actors and two sessions.** So a
 process defect visible in both readings counts, by the key, as two confirmations and crosses the
@@ -1113,7 +1110,7 @@ things G.2 bars Mirror from changing for itself.
 Body §46, the whole section:
 
 > **Mirror chiede WHY?, non WHO WON?.** `noise vs individual strength vs reusable strategy vs
-> systemic weakness` — si distingue, poi si promuove.
+> systemic weakness` — classify first, then promote.
 
 🔴 **Four classes, and the ordering is the instruction: distinguish first, promote second.** Applied
 to a pilot finding, with the n=1 boundary INHERITED from v2 § L-2 (*one instance licenses an
@@ -1123,7 +1120,7 @@ existence claim and no comparative or frequency claim*):
 |---|---|---|
 | `noise` | nothing | recorded, not promoted — and § FQ-3 is why this bin is the largest |
 | `individual strength` | an existence claim about one reader in one session | recorded; it is not a system property |
-| `reusable strategy` | a `LOCAL` at best; `PROVISIONAL` needs E.3's field set — `SUCCESS_CRITERION`, `FAILURE_CRITERION`, `EXPIRY`, `ROLLBACK` | E.1's ladder — and *"Mai provisional per sempre"* |
+| `reusable strategy` | a `LOCAL` at best; `PROVISIONAL` needs E.3's field set — `SUCCESS_CRITERION`, `FAILURE_CRITERION`, `EXPIRY`, `ROLLBACK` | E.1's ladder — and *"Provisional status must end"* |
 | `systemic weakness` | the only class that can become a rule change | G.2's `MIRROR_UPGRADE_PROPOSAL` → Plan candidate → independent reviewer → validation; operator if governance |
 
 **And the route's third step has no occupant** (0 ACTIVE leases, derived). So the honest statement of
@@ -1224,7 +1221,7 @@ is said rather than assumed.
 
 5  THE UNVERIFIED-CAPABILITY TEST — available, and it is the laboratory's own assignment rule
    Body §38: CONFIGURED != PROVEN, applied to capabilities; I.4 and body §8: "Orchestrator assegna
-   sulle capabilities VERIFICATE, non sul ruolo presunto." Every declared Scientist capability
+   on VERIFIED capabilities, irrespective of presumed role." Every declared Scientist capability
    reads UNVERIFIED. A failure of a capability that was assigned without verification is a failure
    of the assignment rule, which is LEGEND's.
    EVIDENCE: runtime/agent_card_registry.md; roles/scientist.md's capability table
@@ -1245,7 +1242,7 @@ F.4's elimination, verbatim, with its own closing capitals:
 1. delivery/runtime failure?   2. context failure?   3. task contract ambiguity?   4. actual refusal?
         ↓
 solo (4), RIPETUTO DOPO CHIARIMENTO → NON_COMPLIANT → HUMAN_REQUIRED
-(1)-(3) → recovery tecnico / chiarimento contratto, MAI insubordinazione
+(1)-(3) → technical recovery or contract clarification, never insubordination
 ```
 
 🔴 **The terminal branch requires a clarification round, and the pilot's interaction mode removes
@@ -1377,7 +1374,7 @@ Q-4  Does E.2's `{actor, session, class}` key count two arms of a byte-identical
      a clustering-methodology change, which G.2 reserves
 
 Q-5  Which of the four §46 classes does a pilot finding enter, and who classifies it (§ L-3)? The
-     ordering "si distingue, poi si promuove" makes classification prior to promotion, and the
+     ordering "classify first, then promote" makes classification prior to promotion, and the
      promotion route's third step has no occupant
 
 Q-6  Should Mirror's report reuse the labels `Observation` and `Finding`, which the audited objects

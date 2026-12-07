@@ -351,9 +351,9 @@ reported as a count in running prose, not as a claim about the bibliography.
 
 **Wave 1 said there is no WWOX crystal structure and that the field's structural group has only purified WW
 fragments. That stands — and LEGEND already knew it better than I did.** The discovery ledger states at line 1239:
-*"Nessuna struttura di WW1. Nessuna del modulo tandem (ecco perché Farooq/Sudol hanno dovuto modellare per omologia
-da FBP21). **Nessuna, in oltre vent'anni, del dominio SDR** — quello che contiene Q230P, che determina la gravità,
-e che è il nostro bersaglio terapeutico."* **This is prior art, not a Wave 2 finding**, and Wave 1 should have
+*"There is no structure for WW1 or for the tandem module (hence the Farooq/Sudol homology model
+based on FBP21). **There has been no structure of the SDR domain in more than twenty years**. It contains Q230P,
+determines severity, and is our therapeutic target."* **This is prior art, not a Wave 2 finding**, and Wave 1 should have
 cited it rather than re-deriving it from PubMed queries.
 
 **What 25662954 adds is not structural. It is a second, competing substrate assignment**, and LEGEND holds nothing
@@ -664,3 +664,5 @@ Gateway.*
 **PMID 21476439 carries no DOI in its PubMed record** and none is constructed here.
 
 [Update 2026-11-17, CC-20261117-ORCHESTRATOR-P47T-ABUNDANCE-WORDING-01 (IT; wording from the closure note IT56-Q05 of SCI, held files only): where this file says P47T protein is normal or at wild-type amount (lines 178), read "present, similar by the authors' wording, not quantified; folded state and stability untested". Descriptive mention only; no argument in this file depends on equal abundance. The original sentences above are not edited. Nothing else in this file changes.]
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/wwox_sdr_function_per_molecule_census_20260921.md).*

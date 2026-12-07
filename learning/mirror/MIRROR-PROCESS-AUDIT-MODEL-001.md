@@ -51,8 +51,7 @@ measured_at: >
 
 > **Mirror asks whether the process that produced a result was reliable. It does not ask whether
 > the result is true.** The dispatch states this as a premise. Annex C already states it as a
-> definition — C.2 fixes `CONFIRMED` as *"nessun difetto rilevato dato l'evidence bundle
-> disponibile", **non "vero"***. The premise is therefore not an exemption Mirror is granted; it
+> definition — C.2 fixes `CONFIRMED` as *"no defect found in the available evidence bundle", **does not mean "true"***. The premise is therefore not an exemption Mirror is granted; it
 > is the review protocol read literally, and it binds every reviewer, not only Mirror.
 
 ---
@@ -177,7 +176,7 @@ MIRROR DOES NOT    "Is the result true?"
 
 C.2 defines the strongest verdict available to **any** reviewer at **any** rung:
 
-> `CONFIRMED` = *"nessun difetto rilevato dato l'evidence bundle disponibile"*, **non "vero"**.
+> `CONFIRMED` = *"no defect found in the available evidence bundle"*, **does not mean "true"**.
 
 Read carefully, that sentence does three things at once. It makes every verdict **relative to a
 bundle** rather than to the world; it makes the reviewable defect a defect **in the review's own
@@ -200,8 +199,7 @@ Restated here against C.2 rather than against the framework protocols that recor
 process question decomposes into exactly the fields C.2 already makes mandatory —
 *was an alternative considered* (`ALTERNATIVES_CONSIDERED`), *was contrary evidence sought*
 (`EVIDENCE_AGAINST`), *was a falsifier stated* (`WHAT_WOULD_CHANGE_MY_MIND`), *was the residual
-declared* (`RESIDUAL_UNCERTAINTY`), *did the author answer* (`AUTHOR_RESPONSE`, and *"il silenzio
-non è accettazione"*).
+declared* (`RESIDUAL_UNCERTAINTY`), *did the author answer* (`AUTHOR_RESPONSE`, and *"silence does not constitute acceptance"*).
 
 ### Q-4 · 🆕 The retraction test — how to check that a finding stayed on the process side
 
@@ -297,7 +295,7 @@ CONTROL    the same sweep resolves OVERCLAIM, REVIVAL_TRIGGER and PREMISE_TAG. I
 ```
 
 And yet **C.2 already makes its antidote mandatory**: `WHAT_WOULD_CHANGE_MY_MIND (falsificatore
-dichiarato, obbligatorio)`. Premature closure is, precisely, the state of having no answer to
+dichiarato, mandatory)`. Premature closure is, precisely, the state of having no answer to
 that field while the question is still open. **Annex C is ahead of the framework on this class**:
 the protocol requires the falsifier of every reviewer, and the class of failure it prevents has
 no name in the taxonomies that would teach a reader to look for it.
@@ -397,7 +395,7 @@ defect anyone introduced.
 
 ### E-3 · What the ladder floor gives, and what it does not
 
-C.1 closes with: *"Derogabili solo verso l'ALTO; sotto il floor solo con rationale registrato."*
+C.1 closes with: *"Only upward deviations are allowed. Going below the floor requires a recorded rationale."*
 A floor is a **minimum**, so the R4 floor tells us that a methodology-changing inferential process
 must reach Mirror; it does not tell us that anything below it must not. `MIRROR_SAMPLED` is
 precisely the provision for the below-floor case, which is why its missing parameter is not a
@@ -433,7 +431,7 @@ depends on the loop, and the loop is § LEARNING_LOOP's subject.**
 > **G.2** — `OBSERVED_FAILURE / CURRENT_RULE / PROPOSED_RULE / EXPECTED_BENEFIT / POTENTIAL_HARM
 > / PREDICTION / FALSIFIER / VALIDATION_SAMPLE / ROLLBACK / SCOPE`.
 > Flusso: **proposal → Plan candidate → reviewer indipendente scelto da Orchestrator →
-> validazione; se governance → operatore.**
+> validation. Governance issues → Operator.**
 
 That is the whole loop as Annex G specifies it: a **ten-field record**, then a **four-step
 route**. Both halves are measurable.
@@ -482,7 +480,7 @@ annex is outside G and C and is **not invoked here as authority**.
 ### LL-3 · G.3's metrics — the loop's own quality measure, and its state
 
 G.3 assigns Mirror two metric families and makes them consequential: *"Queste metriche sono la
-fonte esclusiva della futura v3.2."*
+exclusive source for the future v3.2."*
 
 | G.3 metric | Purpose in G.3 | State, measured over 53 refs |
 |---|---|---|
@@ -562,7 +560,7 @@ READING 1  the rate is an ACTIVE-LEARNING SELECTION parameter — it decides whi
            examined. G.2 bars Mirror by name: "Mirror NON auto-approva modifiche materiali a:
            […] active-learning selection (incl. budget E.5)"
               → route: proposal → Plan candidate → independent reviewer chosen by Orchestrator
-                → validazione; se governance → operatore
+                → validation. Governance issues → Operator
 
 READING 2  the rate is NOT an active-learning parameter — it is a term of G.1, which is
            governance text. Setting it amends an annex.

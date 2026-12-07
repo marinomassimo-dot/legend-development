@@ -12,8 +12,8 @@ created_on: 2026-08-16
 Governance v3.1.1 requires Plan to archive here the material that explains **why the governance
 is shaped the way it is**, and states its status without ambiguity:
 
-> *"sono provenance architetturale, NON normativa runtime: non vincolano gli attori, spiegano
-> perché la governance è fatta così."*
+> *"they record the architectural provenance. They explain the design of the governance
+> and carry no authority over actors at runtime."*
 
 Nothing in this directory binds an actor. An actor that finds a rule here and not in
 [`../GOVERNANCE_v3.1.1.md`](../GOVERNANCE_v3.1.1.md) or in a canonical annex is looking at
@@ -156,3 +156,5 @@ byte-faithful history of what was already concluded.
 - [`cohort_ancestry_descriptors_20261015.md`](cohort_ancestry_descriptors_20261015.md) — why published-cohort
   ancestry descriptors stay in the public edition: the individual-linkage rule already decides it,
   measured on `CLAIM 032`; no new gate, no rewrite pass.
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/governance/design_records/README.md).*

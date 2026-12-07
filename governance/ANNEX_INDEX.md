@@ -10,22 +10,24 @@ last_updated: 2026-08-16 (MAT-002)
 
 # ANNEX REGISTER — Governance v3.1.1
 
-Governance v3.1.1 is a two-level structure: **CORPO** ([`GOVERNANCE_v3.1.1.md`](GOVERNANCE_v3.1.1.md))
-**+ ANNESSI CANONICI A–J**, each materialized as a separate file. All ten were transmitted on
-2026-08-16 and are materialized verbatim.
+Governance v3.1.1 consists of the [body](GOVERNANCE_v3.1.1.md) and **canonical annexes A–J**,
+each in its own file. All ten annexes were transmitted on 2026-08-16 and first transcribed verbatim.
+The English edition retains the same section identifiers and provenance.
 
-## Transmitted preamble (verbatim)
+## Transmitted preamble (English translation)
 
-> Materializzati da Plan come file separati (es. `governance/annex_a_task_contract.md`). Le parti
-> **[MAJOR]** richiedono il gate 3 completo. Campi minimi: estendibili, mai rimovibili. Modifiche
-> rispetto alla v3.1 marcate **[v3.1.1]**.
+The original preamble is available at Git commit `f6aff4413`.
+
+> Plan materializes the annexes as separate files, for example `governance/annex_a_task_contract.md`.
+> **[MAJOR]** sections require the full gate 3. The listed fields are the minimum. Additional
+> fields are allowed and the minimum fields are mandatory. Changes since v3.1 carry **[v3.1.1]**.
 >
-> Regola trasversale: ogni meccanismo di coordinamento dichiara
-> `GUARANTEE_PROVIDED / FAILURE_MODE_STILL_POSSIBLE / DETECTION / RECOVERY`. Sintesi consolidata:
-> **Annex J.0**.
+> Every coordination mechanism states
+> `GUARANTEE_PROVIDED / FAILURE_MODE_STILL_POSSIBLE / DETECTION / RECOVERY`.
+> The consolidated summary is **Annex J.0**.
 >
-> Provenance: la prior-art matrix e il registro DEFER vivono in `design_records/` — spiegano il
-> perché, non vincolano il runtime.
+> The prior-art matrix and DEFER register in `design_records/` explain the design. Runtime
+> requirements are in the normative governance.
 
 ## The ten annexes
 

@@ -96,8 +96,8 @@ withdrawn above.** No FROZEN document required amendment, none was amended, and 
 `governance/GOVERNANCE_v3.1.1.md` § 0.2, § 0.4 and § 47 steps 10 & 14, and
 `governance/annex_i_bootstrap_deployment.md` § I.2 steps 1, 4, 6 and 9–10, all describe the root
 chat being promoted **in place** — and body § 8 states the same architecture most directly of all:
-*"Orchestrator vive nella chat grafica associata a `<REPO_ROOT>`"*, immediately followed by *"La
-posizione nella root NON conferisce autorità."* **Three revisions and one hostile review cited § 8
+*"The Orchestrator operates in the graphical chat associated with `<REPO_ROOT>`"*, immediately followed by *"Being
+at the root confers no authority."* **Three revisions and one hostile review cited § 8
 only for that second clause and never for the first.** All of it is correct as written and remains
 untouched.
 
@@ -319,3 +319,5 @@ machine's filesystem. **Those are local surfaces or runtime state, they change w
 changing, and a reader cannot verify them from the repository.** The rule that produced the
 previous version's failure was not any single wrong sentence: it was a status section asserting
 facts whose staleness nothing could detect.
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/deployment/deployment_profile.md).*

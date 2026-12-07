@@ -1527,14 +1527,39 @@ class PerimeterOfThePredictiveResultIT8(unittest.TestCase):
 
     def test_the_view_labels_say_what_the_condition_is(self):
         pt = self.read(self.D + "view/predictive_test.json")
-        self.assertIn("quattro archi HIF1A duplicati (già presenti nella rete esterna) contro rete solo esterna", pt)
-        self.assertIn("non verifica la conoscenza WWOX", pt)
+        self.assertIn(
+            "four duplicated HIF1A edges (already present in the external network) "
+            "versus external-only network",
+            pt,
+        )
+        self.assertIn("does not test WWOX knowledge", pt)
         src = self.read("framework/scripts/repurposing_view.py")
-        self.assertIn('"pred_v_no_added_value": "nessun vantaggio dimostrato secondo i criteri preregistrati"', src)
+        self.assertIn(
+            '"pred_v_no_added_value": "no advantage demonstrated according to the preregistered criteria"',
+            src,
+        )
 
     def test_the_summary_keeps_the_signature_route_apart(self):
         readme = self.read(self.D + "README.md")
         self.assertIn("a positive difference from the simple reference -0.085 that does not meet the signal and specificity criteria", readme)
+
+
+class ItalianAndEnglishFieldKeys(unittest.TestCase):
+    """2026-12-06: the discovery ledger is being translated; a lead gives the same query under the Italian key and the English one."""
+
+    def terms(self, key: str) -> list[str]:
+        with tempfile.TemporaryDirectory() as temporary:
+            ledger = Path(temporary) / "disease-models" / "wwox" / "research" / "discovery_ledger_current.md"
+            ledger.parent.mkdir(parents=True)
+            ledger.write_text(f"# L\n\n## MECH\n\n### DL-MECH-001 — a lead\n- **{key}**: GSK3B acts on MAPT\n", encoding="utf-8")
+            return rj.lead_queries(Path(temporary))[0]["terms"]
+
+    def test_the_causal_text_is_read_under_the_italian_and_the_english_key(self) -> None:
+        italian = self.terms("Catena di ragionamento")
+        self.assertIn("GSK3B", italian)
+        self.assertEqual(italian, self.terms("Reasoning chain"))
+        self.assertEqual(italian, self.terms("Causal statement"))
+        self.assertNotIn("GSK3B", self.terms("Another field"))
 
 
 if __name__ == "__main__":

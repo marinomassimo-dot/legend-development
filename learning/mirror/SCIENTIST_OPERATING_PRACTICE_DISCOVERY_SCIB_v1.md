@@ -152,10 +152,9 @@ records), `literature_tracking_log_current.md` (390), the receipt ledger (128 re
 and `full_text_queue_current.md` (72 entries).
 
 Duplication control is **identifier-first**, and it became so by failure. The queue header records
-it: on 2026-08-10, *"21 voci su 45 nominavano il proprio paper solo con un numero interno morto, un
-id d'inbox o un autore-anno; `FT-004` e `FT-029` erano lo stesso paper da mesi, duplicato che nessun
-dedup poteva vedere."* `FT-004` is preserved rather than deleted — *"cancellarla toglierebbe la
-traccia del duplicato invece della sua causa."*
+it: on 2026-08-10, *"21 of 45 entries identified their papers only by a defunct internal number, an
+inbox ID or author and year. `FT-004` and `FT-029` had represented the same paper for months,
+beyond the reach of deduplication."* `FT-004` is preserved rather than deleted — *"deleting it would remove the record of the duplicate and leave its cause unresolved."*
 
 ### Stage 2 · Decide whether an already-read paper needs a *new* reading
 
@@ -199,8 +198,7 @@ descriptive — *"Consistency ≠ usefulness."*
 mode FM-011: a paper correctly triaged `Tier A / HIGH` and never read, while LEGEND *"reconstructed
 the same conclusion in-silico from scratch while the experimental proof was already in the
 corpus."* `growth_anchors.py check` currently reports `unread_premises=4` as a ratchet. The queue
-uses the class name directly — FT-002: *"era esatta, ed è la classe `UNREAD_PREMISE` — una fonte su
-cui il modello si appoggiava senza averla letta."*
+uses the class name directly — FT-002: *"it was correct and illustrates `UNREAD_PREMISE`, a source the model relied on before reading it."*
 
 ### Stage 4 · Group, field density, and retraction — measured, not assumed
 
@@ -321,8 +319,8 @@ last, which is where "gold in the details" repeatedly lands:
 
 - PMID 16061658: *"AND THE CONCLUSION IS HEDGED IN THE ORIGINAL. The authors write 'may compete'.
   Every downstream restatement…"*
-- PMID 32581702: *"il test proteico della claim centrale è stato fatto, è risultato **non
-  significativo**, e la Discussione non lo ripete."*
+- PMID 32581702: *"the protein assay for the central claim was performed and showed **no significant
+  effect**. The Discussion omits this result."*
 - PMID 20530675: the paper prints its own refutation of a figure title — *"this was not evident when
   paired comparisons were performed on the 56 available cases"* — and a tenth blot lane (`ROS`) that
   the caption and the Results between them never mention, *"and it carries the darkest RUNX2 band in
@@ -385,7 +383,7 @@ was measured, not assumed from the fact that it looks like a diagram."*
 
 And there is a guard against over-calling a contradiction: **`cited_panel_check`** (22 entries) asks
 whether the panel that falsifies is the panel the sentence actually *names*. `DL-METH-082` states it:
-*"Una coppia è una contraddizione solo se il pannello che falsifica è quello che la frase cita."* Two
+*"The pair contradicts only when the cited panel is the one that falsifies the statement."* Two
 pairs on PMID 38182577 were **downgraded** from contradiction to qualification by this check.
 
 ### Stage 10 · Tables and supplementary material — and declaring the gap
@@ -399,8 +397,8 @@ The gap is recorded as a *limitation with a route*, not as silence:
 - PMID 20530675: *"THE SUPPLEMENT HOLDS THE REFUTATION AND WAS NOT RETRIEVED… SUPPLEMENTAL TABLE 8 is
   where the paired WWOX/RUNX2 comparison fails… A supplement that holds the refutation of a main-figure
   title is not an appendix, and it is why this reading is partial."*
-- PMID 32581702: *"`Supplementary Figure S3` **è** l'immunoistochimica di TUBA1A, cioè il negativo
-  proteico, e non è stata ispezionata. Chi la ottiene riapra `entries[13]` per primo."*
+- PMID 32581702: *"`Supplementary Figure S3` **shows** TUBA1A immunohistochemistry, the negative
+  protein finding. It has not been inspected. Whoever obtains it should reopen `entries[13]` first."*
 - PMID 39952983: the `.docx` supplement *"holds Supplementary Tables 1-2 and Supplementary Figures 1-2,
   which are where the Bonferroni-corrected p-values, the QQ plot and the genomic inflation figure live
   — i.e. the statistical support for the paper's central claim. Fingerprinted and declared
@@ -533,7 +531,7 @@ receipts first"*).
 **RULE-03 · A queue or registry entry must name a resolvable identifier, leading.**
 *Evidence:* LINT codes `QUEUE_ENTRY_WITHOUT_IDENTIFIER`, `QUEUE_ENTRY_IDENTIFIER_NOT_LEADING`; the
 2026-08-10 measurement of 21/45 unresolvable entries; `FT-004`/`FT-029` duplicated for months.
-*Why:* *"Un riferimento che non si risolve non è un riferimento"* — and a duplicate no dedup can see.
+*Why:* *"A usable reference must resolve"* — and a duplicate no dedup can see.
 *Standing:* **EXECUTABLY_ENFORCED**
 *Mechanizability:* **MECHANIZABLE**
 

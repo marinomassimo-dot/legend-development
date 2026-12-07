@@ -35,7 +35,7 @@ The metabolic role of WWOX, glycolytic shift, HIF1A/AMPK regulation, energetic v
 - WWOX sequesters HIF1α in the cytoplasm via the WW domain; WWOX loss → free HIF1α → upregulation of glycolytic genes
 - WWOX loss → shift toward aerobic glycolysis (Warburg-like effect) in cell and animal models
 - WWOX physically interacts with AMPK; WWOX loss → impaired AMPK activation
-- In WWOX-specific muscle mouse models ([[paper_registry_current#PAPER 061]], PMID 30755385, letto integralmente 2026-08-10): **misurato** — ridotta fibra slow-twitch, ridotto contenuto mitocondriale (mtDNA), ridotta captazione muscolare di FDG, trascritti, p-AMPK/p-ACC, lattato sierico. 🔴 **NON misurato: l'ossidazione mitocondriale del glucosio.** Nessuna respirometria muscolare e nessun saggio di flusso sono stati eseguiti. Fino al 2026-08-10 questa riga diceva *«reduced glucose oxidation»* sotto `Core Findings (DATO)`: era un'**inferenza dai marcatori a monte**, elencata fra i dati. Corretto in `BATCH_20260810_003` (`CC-20260810-30755385`). La direzione resta plausibile e ora è etichettata: vedi il modello integrato qui sotto. **Condizione per promuoverla a DATO:** flusso ex-vivo su fibre primarie, oppure rescue muscolo-specifico.
+- In WWOX-specific muscle mouse models ([[paper_registry_current#PAPER 061]], PMID 30755385, fully read on 2026-08-10), **Measured findings** included fewer slow-twitch fibers, lower mitochondrial content (mtDNA) and lower muscle FDG uptake. The study also measured transcripts, p-AMPK/p-ACC and serum lactate. 🔴 **Mitochondrial glucose oxidation was unmeasured.** The study used neither muscle respirometry nor a flux assay. Before 2026-08-10 the line stated *“reduced glucose oxidation”* under `Core Findings (DATO)`, an **inference from upstream markers** listed among observations. Corrected in `BATCH_20260810_003` (`CC-20260810-30755385`). The integrated model below retains the direction as plausible and labels its evidence status. **Promotion to DATO requires** ex vivo flux measurements in primary fibers or muscle-specific rescue.
 - In cell models: WWOX loss → increased glucose uptake + reduced mitochondrial respiration
 - WWOX-specific human metabolic signal: mildly elevated lactate in a null/null WOREE patient (Chong 2023) — a very small but human datum
 - In Drosophila: WWOX modulates the mitochondrial respiratory complex; WWOX alteration → reduced response to mitochondrial metabolic stress
@@ -57,23 +57,21 @@ WWOX loss
 + possible lactate accumulation in severe scenarios
 ```
 
-🔴 **Il compartimento in cui un fenotipo si misura non identifica il tessuto in cui risiede la
-lesione causale** — `INFERENZA`, non `DATO`, registrata qui il 2026-08-10 perché vincola
-direttamente questo modello e la scelta dei biomarcatori. Tre letture indipendenti la
-sostengono e nessuna la afferma da sola: il KO **epatico** di *Wwox* **non** abbassa l'HDL
-plasmatico ([[paper_registry_current#PAPER 062]], PMID 24871327); il restauro **neuronale-only**
-recupera fenotipi **periferici**, ipoglicemia inclusa ([[claim_registry_current#CLAIM 004]],
-PMID 34747138); il KO **muscolare** produce un fenotipo **sistemico**
-([[paper_registry_current#PAPER 061]], PMID 30755385). Conseguenza operativa: un marcatore
-ematico può essere un `readout` valido ed essere **muto sul bersaglio**. `PREMISE: INFERENZA`
-per la generalizzazione, `PREMISE: DATO` per ciascuna delle tre osservazioni. Non promuovibile
-a `DATO` senza un esperimento che testi direttamente la dissociazione compartimento/necessità.
-Traccia interrogabile: [[full_text_queue_current#FT-049]].
+🔴 **The tissue where a phenotype is measured leaves the site of the causal lesion unresolved.**
+This `INFERENZA`, recorded on 2026-08-10, directly limits the model and the choice of biomarkers.
+Three independent readings support it together. **Liver-specific** *Wwox* KO leaves plasma HDL
+undiminished ([[paper_registry_current#PAPER 062]], PMID 24871327). **Neuron-only** restoration
+rescues **peripheral** phenotypes, including hypoglycemia ([[claim_registry_current#CLAIM 004]],
+PMID 34747138). **Muscle-specific** knockout produces a **systemic** phenotype
+([[paper_registry_current#PAPER 061]], PMID 30755385). A blood marker can be a valid `readout`
+and leave the target tissue unknown. The generalization is `PREMISE: INFERENZA`. Each
+observation is `PREMISE: DATO`. Promotion to `DATO` requires a direct test of the distinction
+between the compartment measured and the tissue required. Record: [[full_text_queue_current#FT-049]].
 
-🔴 **Confine causale di `PAPER 061`, da non superare.** Delezione tessuto-specifica + FDG
-locale + knock-down acuto in C2C12 sostengono una componente **muscolo-intrinseca**; non
-provano che l'intero fenotipo in vivo sia autonomo di tessuto. La promozione richiede flusso
-ex-vivo su fibre primarie o rescue muscolo-specifico.
+🔴 **Causal boundary of `PAPER 061`.** Tissue-specific deletion, local FDG uptake and acute
+knockdown in C2C12 support a **muscle-intrinsic** contribution. Whether the entire in vivo
+phenotype is tissue-autonomous remains open. Promotion requires ex vivo flux measurements
+in primary fibers or muscle-specific rescue.
 
 ---
 

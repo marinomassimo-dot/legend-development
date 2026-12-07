@@ -148,7 +148,7 @@
   {
    "what": "label_lookup carries the query outcome and the coverage on two independent axes rather than one five-valued enum",
    "alternatives_rejected": "a single enum including COVERAGE_INCOMPLETE as a sibling of NO_MATCH_FOUND",
-   "who_consulted": "the roadmap's own text ('Un risultato può essere NO_MATCH_FOUND con copertura incompleta: tenere separati esito della query e copertura')",
+   "who_consulted": "the roadmap's own text, translated ('A query can return NO_MATCH_FOUND with incomplete coverage. Track the query outcome and coverage separately.')",
    "reversibility": "full",
    "how_to_revert": "revert the bridge commit; no stored data depends on the shape"
   },

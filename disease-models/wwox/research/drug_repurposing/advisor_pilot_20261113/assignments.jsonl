@@ -1120,3 +1120,6 @@
 {"assessment": "HOST", "id": "ADV-582", "key": "english-state-file-chunks-discovery-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T22:17:34Z"}
 {"assessment": "HOST", "id": "ADV-583", "key": "english-state-file-chunks-queue-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T22:17:34Z"}
 {"assessment": "HOST", "id": "ADV-584", "key": "english-residual-prose-and-number-format-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T22:51:06Z"}
+{"assessment": "HOST", "id": "ADV-585", "key": "atlas-eval-arm-a-with-atlas-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T23:10:18Z"}
+{"assessment": "HOST", "id": "ADV-586", "key": "atlas-eval-arm-b-without-atlas-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T23:10:18Z"}
+{"assessment": "HOST", "id": "ADV-587", "key": "external-graph-rag-design-card-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T23:10:18Z"}

@@ -176,8 +176,8 @@ is labelled as mine.
 |---|---|---|
 | `ACTOR_ID` established for this session | body § 19 (`ACTOR_ID` persistent, distinct from `SESSION_REF`) | **absent** — no registration record for this session exists |
 | `TASK_ASSIGNMENT` | A.1 | **absent** |
-| `TASK_ACK` — *"Nessun lavoro senza ACK"* | A.2 | **absent** |
-| `TASK_CLAIM` — *"Assigned ≠ claimed … claim durevole prima di iniziare"* | A.3 | **absent** |
+| `TASK_ACK` — *"Work requires an ACK"* | A.2 | **absent** |
+| `TASK_CLAIM` — *"Assigned ≠ claimed … record a durable claim before starting"* | A.3 | **absent** |
 
 `ledger/tasks/mirror*` → **0 distinct paths across the 55 content refs**. Control, same sweep,
 same population: `ledger/tasks/plan*` → **5 distinct paths**
@@ -210,7 +210,7 @@ which ref governs is itself D-3, undecided.
 - **C.3**: *"Apertura solo via Orchestrator."* No opening artefact exists for this dispatch, on
   any ref. The dispatcher is the operator.
 - **C.1**: the floor for *processo inferenziale methodology-changing* is **R4 METHOD (Mirror)**,
-  and floors are *"derogabili solo verso l'ALTO; sotto il floor solo con rationale registrato."*
+  and floors are *"only upward deviations are allowed. Going below the floor requires a recorded rationale."*
 - **G.1**: `MIRROR_REQUIRED` is triggered by *protocolli/governance* and by *R4* — the class this
   object falls in.
 - The dispatch forbids an R4 verdict.
@@ -329,18 +329,17 @@ explicable. The first is not.
 | Guarantee absent | Compensating protocol |
 |---|---|
 | `RBAC enforced a runtime (attori interattivi)` | `authority matrix testuale + audit + event ledger (H.1, J.1)` |
-| `Singleton garantito (compare-and-swap)` | `lease record + rilevazione doppio ACTIVE + stop condition (I.3)` |
+| `Guaranteed singleton (compare-and-swap)` | `lease record + detection of two ACTIVE leases + stop condition (I.3)` |
 | `Task checkout atomico (lock)` | `single-assigner + claim record + rilevazione conflitto (A.3)` |
 
 And the closing rule of J.0, verbatim:
 
-> *Vietato a qualsiasi documento o attore descrivere questi meccanismi con vocabolario più forte
-> del protocollo compensativo.*
+> *No document or actor may describe these mechanisms in terms stronger than the compensating protocol.*
 
 ### O-D · The metrics named as the exclusive source of the next governance version do not exist as objects
 
 G.3 names `AUTONOMY LEDGER`, `REVIEW YIELD` and `AUTO-METRICHE`, and closes:
-*"Queste metriche sono la fonte esclusiva della futura v3.2 (freeze)."*
+*"These metrics are the exclusive source for the future v3.2 (freeze)."*
 
 Distinct paths matching `autonomy`, over the enumerated trees of all **55 content refs**: **0**.
 Control, same enumeration, same population: paths matching `checkpoint` → **28**. `review yield`
@@ -390,16 +389,16 @@ Two occurrences, both in `disease-models/wwox/analysis/`:
 
 Repository sense: **retained, but void as evidence.** The dispatch's sense — a rehearsal later
 read as governed execution — has no term. The nearest instrument is § 38 L2:
-*"Orchestrator → dry-run batch (snapshot + lint, senza commit; collauda GATE 0/2/4 e restore)"* —
+*"Orchestrator → dry-run batch (snapshot + lint, no commit, tests GATE 0/2/4 and restore)"* —
 and L2 is **SUSPENDED** by operator hold dated 2026-08-17, with all six declared capabilities
 `UNVERIFIED`.
 
 ### O-I · The mark that distinguishes a rehearsal from an execution is currently self-written
 
-- **A.3**: *"Assigned ≠ claimed. Dopo l'ACK, claim durevole prima di iniziare."*
+- **A.3**: *"Assigned ≠ claimed. After the ACK, record a durable claim before starting."*
 - `lease_state.py`, quoted in the prep record § 8.2: *"Nothing compels the Orchestrator to record
   an acquisition, and nothing runs between turns."*
-- **A.3 detection**: `CLAIM_CONFLICT` *"alla scrittura o alla riconciliazione di Plan"* — post hoc.
+- **A.3 detection**: `CLAIM_CONFLICT` *"on write or during reconciliation by Plan"* — post hoc.
 - The one existing mitigation is an actor's own note about itself. `CHK-mirror-0008`, verbatim:
   *"Operator-directed review (body §10.2 OBSERVE/ASK/STEER), not a Task Contract issued under
   H.1 — no ACTIVE lease was consulted and none is needed for a review. Recorded for provenance,
@@ -409,22 +408,21 @@ and L2 is **SUSPENDED** by operator hold dated 2026-08-17, with all six declared
 
 § 47 `BOOTSTRAP SEQUENCE (migration path corrente)` — 17 numbered steps. Step 13 is
 *"L2 capability smoke (incl. verifica capabilities + dry-run batch + prova restore)"*; step 14 is
-*"promozione: BOOTSTRAP_CONTROLLER → ACTIVE_ORCHESTRATOR (lease ACTIVE)"*; step 17 is
-*"primo batch scientifico A/B/C — piccolo (§41)"*.
+*"promotion of BOOTSTRAP_CONTROLLER → ACTIVE_ORCHESTRATOR (lease ACTIVE)"*; step 17 is
+*"small first scientific batch A/B/C (§41)"*.
 
 ### O-K · The anti-overload instruments exist and are named
 
-- § 48, closing sentence: *"Non bloccare su decisioni routinarie."*
+- § 48, closing sentence: *"Continue through routine decisions."*
 - G.1: `NO_MIRROR (routine coperta da validator)`.
 - G.3: *"yield nullo persistente → rituale → declassare."*
-- § 10.2: OBSERVE/ASK *"sempre lecito, non cambia il task."*
+- § 10.2: OBSERVE/ASK *"always allowed and does not change the task."*
 - prep record § 8.2 enumerates eight checks that are *"mechanical, and should stay that way."*
-- **Asymmetry, C.1 verbatim:** *"Derogabili solo verso l'ALTO; sotto il floor solo con rationale
-  registrato."*
+- **Asymmetry, C.1 verbatim:** *"Only upward deviations are allowed. Going below the floor requires a recorded rationale."*
 
 ### O-L · APPROVAL ≠ AUTHORIZATION is already frozen doctrine
 
-GATE 3, `[v3.1.1] E4`: *"l'HUMAN_APPROVAL autorizza l'intento, non bypassa i gate — l'esecuzione
+GATE 3, `[v3.1.1] E4`: *"HUMAN_APPROVAL authorises the intent while the gates still apply — execution
 approvata resta soggetta a GATE 0–5, stop conditions e authority matrix. Un MAJOR approvato con
 root dirty resta NO BATCH."*
 
@@ -447,7 +445,7 @@ they are subsumed** (O-B). A set in which half the members might be consequences
 member has not been shown minimal; whether it collapses is one of the questions in it.
 
 Asserting minimality is a scope decision. It says *this is all of it*. Under H.1
-(*Strategia complessiva → Operatore*), the scope of what must be decided is not a reviewer's to
+(*Overall strategy → Operatore*), the scope of what must be decided is not a reviewer's to
 fix. The report does not claim the authority — but the word "minimum" in a header does work that
 the body never justifies, and a reader building a path from that header inherits the claim.
 
@@ -570,8 +568,7 @@ argument it is refusing.
 
 O-C is decisive here. `RBAC enforced a runtime` is a guarantee LEGEND **does not possess**. The
 compensating protocol is *authority matrix textual + audit + event ledger*. And J.0 closes:
-*"Vietato a qualsiasi documento o attore descrivere questi meccanismi con vocabolario più forte
-del protocollo compensativo."*
+*"No document or actor may describe these mechanisms in terms stronger than the compensating protocol."*
 
 Therefore:
 
@@ -650,7 +647,7 @@ rehearsal only by its author is marked by the party with the motive.
 
 ### I-14 · 🔴 This session is a live instance, and I cannot exempt myself from the finding
 
-No `TASK_ASSIGNMENT`, no `TASK_ACK`, no `TASK_CLAIM` (L-3). By A.2 — *"Nessun lavoro senza ACK"* —
+No `TASK_ASSIGNMENT`, no `TASK_ACK`, no `TASK_CLAIM` (L-3). By A.2 — *"Work requires an ACK"* —
 the work in this file is unclaimed. If this artefact is later cited as a Mirror review of the
 decision path, that transition will have occurred with **no durable object marking it**, and the
 only text standing against it will be this file's own frontmatter — which is the self-attestation
@@ -691,7 +688,7 @@ Its input is review yield per Ladder level, drawn from the autonomy ledger and t
 paths over the same population).
 So the escalation direction is frictionless and the de-escalation direction has no data. Over
 time that is not neutral; it is a ratchet. And by G.3's own closing sentence, those same absent
-metrics are *"la fonte esclusiva della futura v3.2"* — meaning the mechanism by which this
+metrics are *"la exclusive source for the future v3.2"* — meaning the mechanism by which this
 governance is supposed to evolve is currently unfed.
 
 ### I-18 · The concrete overload exposure
@@ -761,7 +758,7 @@ dispatcher: only they know what was meant.*
 **OQ-2 — Are HT-1…HT-10, O-1…O-8 and D-1…D-8 one enumeration or three?**
 No artefact reconciles them (O-A, I-4). Until this is answered, every "minimum" claim over any one
 of them is a claim about a set whose boundary is undecided. *Belongs to the operator under H.1
-(Strategia complessiva); a reviewer choosing which list is the path would be choosing the scope.*
+(Overall strategy); a reviewer choosing which list is the path would be choosing the scope.*
 
 **OQ-3 — In what order, and is the order a decision or a property?**
 Eight `WHY IT CANNOT BE DEFERRED` blocks have already answered this rhetorically (I-2). Whether

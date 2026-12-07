@@ -45,8 +45,8 @@ autonomy ledger.
 **Mode:** `READ_ONLY_MEASUREMENT → CREATE_ANALYSIS_RECORD_ONLY`. One file written, on a branch
 of its own. `main` is untouched and unchanged at `788c357`.
 
-**What the dispatch itself constrains.** It says *"Non creare una queue. Descrivere il modello"*
-and *"NON progettare un Orchestrator più intelligente. Progettare un sistema di coordinamento."*
+**What the dispatch itself constrains.** It says *"Describe the model without creating a queue"*
+and *"Design the coordination system. The Orchestrator's intelligence is outside the task."*
 Both are followed literally: nothing is constructed, and no capability is proposed for the
 Orchestrator that the governance does not already allocate to it.
 
@@ -299,7 +299,7 @@ operator
    ▼
 session (some checkout)  ── establishes identity from the repository, not from the dispatch
    │  works inside one worktree
-   │  WORK_COMMIT on its own branch                    (H.1 — "ogni attore, solo proprio branch")
+   │  WORK_COMMIT on its own branch                    (H.1 — "each actor, solo proprio branch")
    ▼
 durable artifact on branch B
    │
@@ -376,7 +376,7 @@ Three frozen constraints decide the shape before any design choice is available:
 |---|---|---|
 | *"Niente job invisibili: autonomia ≠ invisibilità."* Actors are `persistent, visible, inspectable, interactive`; `INTERACTION_PROFILE: VISIBLE_VSCODE` | body § 34 | **the loop may not be a background process.** Unattended execution is not merely unbuilt here — it is not the thing this governance is trying to build |
 | *"State changes by appending events, never by mutating."* `closed_by` may exist **only** in the derived view, never in the source ledger | J.1 | **the loop's state may not be a mutable status field.** It is rebuilt by replay |
-| *"lo stato repo resta sovrano — in conflitto vince il repo; il ledger è audit e analisi, mai seconda fonte di verità"* | J.1 | **the loop is never authoritative.** It reports; the repository decides |
+| *"repository state remains authoritative. It resolves conflicts, while the ledger supports audit and analysis"* | J.1 | **the loop is never authoritative.** It reports; the repository decides |
 
 ```
 DISPATCH LOOP  =  a QUERY over per-actor append-only durable state,
@@ -450,14 +450,14 @@ would carry it. Authority is cited from H.1 and the annexes.
 
 | # | Event | J.1 type | Exists? | Writer (authority) | Reader | Auto / human |
 |---|---|---|---|---|---|---|
-| **1** | **task creation** | `TASK_ASSIGNED` | ⚠️ **schema yes, instances degenerate.** A.1 fully specifies 15 fields. **5 records repository-wide, all `ledger/tasks/plan/`, all written by `plan` about `plan`.** `XPORT-ROUTING-001`'s own `_note`: *"No `TASK_ASSIGNMENT` message was received."* **0 events emitted** | **Orchestrator** — H.1 row 1 (*Task / priorità / riassegnazione / generation*); **not** conditioned on a lease | the assignee, via A.2 `TASK_ACK`; Plan at reconciliation | **HUMAN.** Hand-authored JSON; **no validator for A.1 exists** (0 of 831 py files) |
+| **1** | **task creation** | `TASK_ASSIGNED` | ⚠️ **schema yes, instances degenerate.** A.1 fully specifies 15 fields. **5 records repository-wide, all `ledger/tasks/plan/`, all written by `plan` about `plan`.** `XPORT-ROUTING-001`'s own `_note`: *"No `TASK_ASSIGNMENT` message was received."* **0 events emitted** | **Orchestrator** — H.1 row 1 (*Task / priority / reassignment / generation*); **not** conditioned on a lease | the assignee, via A.2 `TASK_ACK`; Plan at reconciliation | **HUMAN.** Hand-authored JSON; **no validator for A.1 exists** (0 of 831 py files) |
 | **2** | **assignment** | `TASK_ACKED`, `TASK_CLAIMED` | 🔴 **no counterparty ACK exists for any task.** 3 of 5 records carry a `TASK_ACK` block — **all self-written**. 5 of 5 carry a `TASK_CLAIM` — all with `claimed_by == OWNER == plan` | ACK: the assignee (A.2). CLAIM: the claimant (A.3) | Orchestrator, for A.3 uniqueness; Plan, for `CLAIM_CONFLICT` at reconciliation | **HUMAN** |
 | **3** | **reading start** | 🔴 **none of the 23** | 🔴 **no object of any kind.** The receipt ledger's 19 distinct keys were enumerated this session: `event_at`, `analysis_at`, `analysis_time_precision`, … — **no start field**. A receipt records a *completed* read | — | — | — |
 | **4** | **reading freeze** | 🔴 **none of the 23** | ✅ **specified and mechanized, never exercised.** `benchmark_input_surface.py` has `freeze` and `verify-freeze` subcommands; protocol § 7 step 5. **0 `frozen/RECEIPT-*` on 49 refs** | 🔴 **Plan** — *"FREEZE each reading the moment its completion is declared — **before reading its content**"* (`controlled_benchmark_ab.md` step 5) | **any actor** — tree digest + per-file digests + commit sha, verifiable from the receipt alone | ✅ **AUTOMATIC once invoked** |
 | **5** | **analysis complete** | 🔴 **none of the 23** | ⚠️ **partial.** `scientist_reading_modes.md` §§ 3.6/3.8 specify a five-step acceptance test; 66 deep-dive manifests exist; `deepdive_manifest.py --verify-artifacts` and `locator_audit.py` run | the owning actor declares | the validators (steps 1–4) | ⚠️ **MIXED.** Steps 1–4 mechanical. 🔴 **Step 5 — the blind locator audit — is agent-conducted and has no scripted form.** `locator_audit.py` answers *does the quote occur in its artifact*, not *does the quote support the proposition* |
 | **6** | **handoff** | 🔴 **none of the 23** | 🔴 **named and unspecified.** B.2 lists `HANDOFF` in an enumeration and says nothing further: no envelope beyond B.1, no required field, no state effect, no closure. **15 paths, 6 namespaces, no two alike** | 🔴 **unallocated** — anyone, in practice | 🔴 **nobody.** No receiver-side record exists in any of the 15 | **HUMAN** — the operator is the transport |
 | **7** | **review request** | `REVIEW_OPENED` | ⚠️ **rule is the strongest in the set; instances bypass it.** C.3 and body § 25: *"Apertura solo via Orchestrator"* — no other actor may open a review, Mirror included. **0 events.** In practice reviews are opened by `HANDOFF-*` artifacts written by the reviewed party | **Orchestrator, exclusively** (C.3; H.1 *Livello Ladder e reviewer*) | the reviewer | **HUMAN** |
-| **8** | **review complete** | `REVIEW_CLOSED` | 🔴 **closure is allocated — to the author, not the reviewer.** C.2: *"AUTHOR_RESPONSE obbligatoria; il silenzio non è accettazione."* Measured over 49 refs: **54 `REV-*` artifacts, 8 `AUTHOR-RESPONSE-*`** | 🔴 **the AUTHOR of the reviewed object** — the only closure H.1 or an annex allocates to anyone | Orchestrator (adjudication); Mirror (review yield, G.3) | **HUMAN** |
+| **8** | **review complete** | `REVIEW_CLOSED` | 🔴 **closure is allocated — to the author, not the reviewer.** C.2: *"AUTHOR_RESPONSE required. Silence does not constitute acceptance."* Measured over 49 refs: **54 `REV-*` artifacts, 8 `AUTHOR-RESPONSE-*`** | 🔴 **the AUTHOR of the reviewed object** — the only closure H.1 or an annex allocates to anyone | Orchestrator (adjudication); Mirror (review yield, G.3) | **HUMAN** |
 | **9** | **adjudication** | `CHALLENGE_ADJUDICATED` — ⚠️ **challenges only.** C.1's `R3 TRIADIC` floor for persistent scientific disagreement has **no event type** | 🔴 **zero records of either kind.** 14 paths match `/adjud/i` over 49 refs and **every one is the scientific page-adjudication instrument** (`page_adjudications/…/adjudications.json` + `regenerate_adjudications.py`) — a different object that shares the word | **Orchestrator, with recorded rationale** (H.1); verdicts `ACCEPT \| MODIFY \| OVERRIDE_WITH_RATIONALE \| ESCALATE` (F.2). 🔴 Escalates to the operator when `AUTHOR == ADJUDICATOR` (C.3) | Mirror, **ex post and pattern-based only** (F.3: *"mai veto ex ante"*) | **HUMAN** |
 | **10** | **learning creation** | `LEARNING_PROMOTED` — ⚠️ **promotion only.** E.1's `OBSERVED → LOCAL → PROVISIONAL → VALIDATING` transitions have no type, and **retrieval has none** | ⚠️ **records yes, loop no.** E.6's 12-field record is instantiated widely. `LEARNING_INDEX` **0 of 49**; `active_lessons/` **0 of 49** — while body § 15 makes consulting the index **mandatory** before filing | any actor writes the record. Index: **durability → Plan, epistemic curation → Mirror** — H.1's **only row whose authority column is `—`** | 🔴 **nobody.** 0 executables read `learning/` or `reviews/`; `CLAUDE.md`'s single pointer targets `active_lessons/`, which exists on 0 refs | **HUMAN** |
 
@@ -490,8 +490,7 @@ as sovereign durable state queried rather than mirrored, is the sibling record's
 **2 · Writers outnumber readers, and a dispatch loop is a reader.** Eight of ten events have a
 writer the governance names. Three have an observer who is not the writer. **For five of the ten,
 the only party who can tell that the event happened is the party who caused it** — and body § 18
-supplies the consequence from the other side: *"Ciò che non è nello stato durevole non è
-accaduto."* An event that only its author can see is, for coordination purposes, an event that
+supplies the consequence from the other side: *"An event counts as having occurred only when it is in durable state."* An event that only its author can see is, for coordination purposes, an event that
 did not happen.
 
 **3 · Event 4 is the counter-example, and it is worth more than its instance count.**
@@ -528,9 +527,7 @@ operator under H.1, and **this record measures it without ruling on it.**
 Every row above resolves to **"does a closing record exist for this task?"** — and J.1 states, in
 terms, how that question may *not* be answered:
 
-> **Append-only rigoroso:** un evento già scritto NON viene MAI aggiornato — nemmeno per
-> collegarlo alla sua chiusura. … Un campo `closed_by` può esistere SOLTANTO nella **vista
-> derivata/replayed**, mai nel ledger sorgente.
+> **Strictly append-only.** Once written, an event cannot be updated, even to link to its closure. … A `closed_by` field may exist only in the **derived view rebuilt by replay**. The source ledger excludes that field.
 
 **So the queue cannot be retrofitted by adding or maintaining a `status:` field on the five task
 records.** That is precisely the mutation J.1 bans, and it is the cheapest-looking fix. The five
@@ -664,7 +661,7 @@ The dispatch proposes: **automatic** = routing, verification, handoff, validatio
 | Proposed human | Verdict |
 |---|---|
 | **governance** | ✅ H.1 *Spese / MAJOR approval / governance → Operatore*; GATE 3; H.2 |
-| **scientific priority** | ✅ H.1 *Strategia complessiva → Operatore*; body § 4 |
+| **scientific priority** | ✅ H.1 *Overall strategy → Operatore*; body § 4 |
 | **architectural change** | ✅ H.1 is `[MAJOR]` and FROZEN; body § 12's strict MAJOR definition |
 | **strategic conflict** | ✅ body § 4 — *"Conflitto strategico non risolvibile dalle regole"* → human, while independent work continues |
 
@@ -684,7 +681,7 @@ a turn.
 
 **Layer 2 — normative. The literal question asks for something § 34 forbids.**
 
-> *"Niente job invisibili: **autonomia ≠ invisibilità**."* — body § 34, with
+> *"All jobs must be visible. **Autonomy ≠ invisibility**."* — body § 34, with
 > `INTERACTION_PROFILE: VISIBLE_VSCODE` and *"persistent, visible, inspectable, interactive
 > actors"* as a **core property**.
 
@@ -697,7 +694,7 @@ not pedantry — a model built to answer the literal question would be designing
 
 ```
 CONTINUES  ── each actor finishes the task it holds under a valid contract, then parks   §9.4
-           ── WORK_COMMIT on the actor's own branch                     H.1 "ogni attore"
+           ── WORK_COMMIT on the actor's own branch                     H.1 "each actor"
            ── Plan continues preparation                                            §9.4
            ── Mirror continues reviews already open                                 §9.4
            ── every mechanical validator and gate, on demand                    measured
@@ -743,11 +740,11 @@ Annex G.3 and body § 3 define it:
 
 ```
 AUTONOMY LEDGER   HUMAN_REQUIRED  PREVENTABLE vs UNAVOIDABLE
-                  ore bloccate · lavoro proseguito durante HITL · false escalation
-                  supervisione volontaria ESCLUSA — non conta come HITL
+                  blocked hours · work continuing during HITL · false escalations
+                  voluntary supervision is excluded from HITL metrics
 GOAL              §3 — reduce PREVENTABLE. Weekly synthesis in the DAILY_BRIEF.
 OWNER             Mirror (G.3), whose designated primary analysis surface is the
-                  consolidated EVENT LEDGER (J.1) — "non leggendo le chat"
+                  consolidated EVENT LEDGER (J.1) — "without reading chats"
 ```
 
 Measured over 49 refs:

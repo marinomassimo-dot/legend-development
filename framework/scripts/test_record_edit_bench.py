@@ -143,5 +143,14 @@ class CommittedResults(unittest.TestCase):
                          | j5_supported)
 
 
+class ItalianAndEnglishFieldKeys(unittest.TestCase):
+    """2026-12-06: the state files are being translated; the version line is recognised under both keys."""
+
+    def test_the_update_line_is_a_version_line_in_italian_and_in_english(self) -> None:
+        for line in ("**Ultimo aggiornamento:** 2026-12-06", "**Last update:** 2026-12-06", "- **Last updated:** 2026-12-06", "**Versione:** 3", "**Version:** 3"):
+            self.assertRegex(line, bench.VERSION_LINE)
+        self.assertNotRegex("**Meccanismo:** x", bench.VERSION_LINE)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
