@@ -2098,6 +2098,15 @@
      "accepted_at": "2026-12-07T17:53:04Z",
      "evidence": "1a0def8bf on main, gate PASS: tree and built pages unchanged, 0 BLOCK of 35 not-linked, linked BLOCK 10 -> 15 of 70",
      "updated_at": "2026-12-07T18:49:02Z"
+    },
+    {
+     "step": "2026-12-07 after stage 5: count French son, answer on the REVIEW line, fix the 5.4 false-block defect",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 consuming stage 5",
+     "accepted_at": "2026-12-07T19:01:11Z",
+     "evidence": "6fddaac71 on main, gate PASS; son: 0 findings; 1 of 2 publishers saw the block, PUBLISHED line now carries the count",
+     "updated_at": "2026-12-07T19:01:12Z"
     }
    ]
   }
@@ -3724,6 +3733,13 @@
    "at": "2026-12-07T17:53:04Z",
    "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 4",
    "step_sha256": "c58a89a3d691",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:01:11Z",
+   "source": "ADV message 2026-12-07 consuming stage 5",
+   "step_sha256": "543b2a7f4ed3",
    "reopened_block": false,
    "authorised_by": null
   }
