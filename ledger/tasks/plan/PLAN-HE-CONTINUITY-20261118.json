@@ -1990,6 +1990,26 @@
      "owner": "plan",
      "source": "ADV approval recorded in CHECKPOINT_HE_20261207_AQ.md section 3",
      "accepted_at": "2026-12-07T14:08:43Z"
+    },
+    {
+     "step": "2026-12-07 privacy follow-up: dated note on the two accepted choices; add 'mom'; pages.py drops notes with the widened parental list; tests failing before and passing after; before/after counts",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after fe313b867, decisions 1 and 2",
+     "accepted_at": "2026-12-07T14:19:42Z",
+     "blocker": "note and 'mom' landed; the atlas-page widening is held: it moves the page offsets and the fixed windows then catch a linkage word and both alleles of two unrelated records. ADV chooses: reword one word at discovery_ledger_current.md:1480, or change the windows of generated pages",
+     "unblock_when": {
+      "path": "disease-models/wwox/research/drug_repurposing/checkpoint_he_20261120/ADV_CHOICE_ATLAS_WINDOW_20261207.md",
+      "contains": "CHOICE:"
+     },
+     "updated_at": "2026-12-07T14:33:59Z"
+    },
+    {
+     "step": "2026-12-07 atlas build as a landing check only when the gate or graph_curator changes; report the measured extra time of the first landing that runs it",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after fe313b867, decision 3",
+     "accepted_at": "2026-12-07T14:19:42Z"
     }
    ]
   }
@@ -3532,6 +3552,20 @@
    "at": "2026-12-07T14:08:43Z",
    "source": "ADV approval recorded in CHECKPOINT_HE_20261207_AQ.md section 3",
    "step_sha256": "f68f546848a3",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T14:19:42Z",
+   "source": "ADV message 2026-12-07 after fe313b867, decisions 1 and 2",
+   "step_sha256": "46e5cf9070bf",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T14:19:42Z",
+   "source": "ADV message 2026-12-07 after fe313b867, decision 3",
+   "step_sha256": "1fc1ba7e2abf",
    "reopened_block": false,
    "authorised_by": null
   }
