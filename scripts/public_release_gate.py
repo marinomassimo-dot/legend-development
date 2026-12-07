@@ -724,7 +724,7 @@ def scan_privacy_cached(root: Path, findings: list[Finding], verify: bool = Fals
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "ee82d29fdc19cc086eea4d486ced24f745b5911b1ac2303e9e1d6191e8856244"
+GUARDS_WRITTEN_FOR = "3f004a6bad301f618ab144d001e8217174cb0ffa74c0fcb95095790385ac7634"
 
 
 def scan_source_digest() -> str:
@@ -863,7 +863,8 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
         r"(?i)\b(?:the\s+proband|proband|index patient|patient-specific|"
         r"patient-derived|individual patient|"
         r"index case|case subject|affected child|affected individual|"
-        r"study participant)\b"
+        r"study participant|probando|(?:paziente|caso|soggetto) indice|bambin[oa] affett[oa]|(?:individuo|soggetto|paziente) affett[oa]|"
+        r"(?:specifico|specifica) del paziente|derivat[oaie] da(?:l)? paziente|singolo paziente|partecipante allo studio)\b"
     )
     # The gap recorded here on 2026-08-10 — `mother'?s` matched *mother's* but not bare
     # *mother* — is closed at the module-level vocabulary, with the measurement that the
@@ -878,14 +879,19 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
         r"genotipo biallelico|biallelic[oa]|"
         r"in trans|paired alleles?|allelic combination|compound genotype|"
         r"same (?:case|individual|patient|person)|co[- ]?occurr(?:ing|ed|ence)|"
-        r"carr(?:y|ies|ied) both|two[- ]variant genotype)\b"
+        r"carr(?:y|ies|ied) both|two[- ]variant genotype|"
+        r"(?:stess[oa]|medesim[oa]) (?:caso|individuo|paziente|persona|soggetto|bambin[oa])|eterozigot[eiao] compost[oaie]|"
+        r"biallelic(?:i|he)|(?:porta|portano|portatore di|portatrice di) entramb[ei]|combinazione allelica|genotipo composto|"
+        r"alleli (?:appaiati|accoppiati)|genotipo a due varianti|co[- ]?occorr(?:ono|enza|enti?))\b"
     )
     cross_paragraph_pairing = re.compile(
         r"(?is)\b(?:"
         r"(?:these|the)\s+two\s+(?:variants?|alleles?)|"
         r"together.{0,120}(?:variants?|alleles?)|"
         r"(?:variants?|alleles?).{0,120}together|"
-        r"combin(?:e|es|ed|ing).{0,120}(?:variants?|alleles?)"
+        r"combin(?:e|es|ed|ing).{0,120}(?:variants?|alleles?)|"
+        r"(?:queste|le)\s+due\s+(?:varianti|alleli)|insieme.{0,120}(?:varianti|alleli)|(?:varianti|alleli).{0,120}insieme|"
+        r"combin(?:a|ano|ando|ate|ati).{0,120}(?:varianti|alleli)"
         r")\b"
     )
     clinical_context = re.compile(
@@ -1244,7 +1250,8 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
 
         # Semantic/case-linkage checks use local windows, not isolated keywords.
         # a person noun is a finding only beside: both variants; a parental word and one variant; a clinical term; a country
-        person_possible = may("proband", "patient", "index case", "case subject", "affected ", "study participant") and (
+        person_possible = may("proband", "patient", "index case", "case subject", "affected ", "study participant",
+                              "indice", "affett", "paziente", "partecipante") and (
             (has_230 and has_1057) or (has_parent and (has_230 or has_1057))
             or may("folinat", "lamotrigine", "levetiracetam", "mg/kg", "ketogenic", "titration", "clinical r",
                    "patient cell", "cellule", "italy", "italia"))
