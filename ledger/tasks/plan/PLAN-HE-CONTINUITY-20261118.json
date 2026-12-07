@@ -1653,13 +1653,12 @@
     },
     {
      "step": "2026-11-29: recheck and delete files/adv174_negraes_custodian_he/ in the root checkout (sealed, outside git)",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "checkpoint HE-AD section 3 item 2",
      "accepted_at": "2026-11-28T09:52:52Z",
-     "blocker": "Recheck done 2026-11-29T00:03Z (no consumer, digests match); deletion held: ADV said KEEP because the classifier refused the message that would authorise it; folder untouched, operator decides",
-     "no_condition": "waiting on the operator's decision to delete or keep files/adv174_negraes_custodian_he/; then HE deletes only that folder after re-checking the three digests",
-     "updated_at": "2026-11-29T00:04:17Z"
+     "updated_at": "2026-12-07T08:21:50Z",
+     "evidence": "2026-12-07 ADV decision (cross-session message): KEEP the folder, NO deletion made (144 KB, sealed, outside git; the classifier once refused the authorising message and it is not routed around). Step closed without its deletion; reopen only if the operator asks"
     },
     {
      "step": "ADV-315: blind extraction of Mu 2019, Crawford 2010, Palma 2022 calibration rows, then cell-by-cell comparison with the ADV-313 table",
@@ -1876,6 +1875,15 @@
      "accepted_at": "2026-12-07T05:33:38Z",
      "evidence": "commit 32e21a168: ABBA old 1468/904 s, new 1112/1045 s (modest, load-bound); documented-commands guard fixed in the same commit with identical answers on 7309 documents",
      "updated_at": "2026-12-07T07:06:11Z"
+    },
+    {
+     "step": "2026-12-07 AN: release gate README check reads one text at a time and tries the marker pattern only where it can start (same verdict)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV request 2026-12-07 for the release-gate step timings; HE recall: need-driven micro-upgrade with measured benefit",
+     "accepted_at": "2026-12-07T08:21:58Z",
+     "evidence": "commit 8c6c01624: 92 gate tests OK; README check 151 to 26 s; whole gate on a saturated machine unchanged near 220 s",
+     "updated_at": "2026-12-07T08:22:53Z"
     }
    ]
   }
@@ -3327,6 +3335,13 @@
    "at": "2026-12-07T05:33:38Z",
    "source": "CHECKPOINT_HE_20261207_AM section 4.2; proposal sent to ADV 2026-12-07 (msg d760ff5a)",
    "step_sha256": "ea496297a573",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T08:21:58Z",
+   "source": "ADV request 2026-12-07 for the release-gate step timings; HE recall: need-driven micro-upgrade with measured benefit",
+   "step_sha256": "942e45457c36",
    "reopened_block": false,
    "authorised_by": null
   }
