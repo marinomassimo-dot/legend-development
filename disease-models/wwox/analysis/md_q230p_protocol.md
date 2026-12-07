@@ -12,7 +12,7 @@
 
 ## 🔴 The error to avoid: measuring the slow consequence instead of the fast cause
 
-The chain of the model ([[discovery_ledger_current#DL-MECH-052 — **WEAKENED:** ipotesi di packing elica/degron, non catena meccanicistica Q230P|DL-MECH-052]]):
+The chain of the model ([[discovery_ledger_current#DL-MECH-052 — **WEAKENED:** helix packing/degron hypothesis, not a Q230P mechanistic chain|DL-MECH-052]]):
 
 ```
 Q230P → perturbs the 227-249 segment? → changes candidate degron packing? → HSC70/endolysosomal route?

@@ -1,0 +1,2186 @@
+[
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 1,
+  "old": "# Therapeutic Hypotheses Ledger — LEGEND (NON canonico)",
+  "new": "# Therapeutic Hypotheses Ledger — LEGEND (NOT canonical)"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 24,
+  "old": "### HYP-20260705-01 — Sleep/network-state come endpoint distale WWOX-linked",
+  "new": "### HYP-20260705-01 — Sleep/network-state as a WWOX-linked distal endpoint"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 39,
+  "old": "### HYP-20260705-02 — Asse JAK2/STAT3 come ponte WWOX-low → neuroinfiammazione",
+  "new": "### HYP-20260705-02 — JAK2/STAT3 axis as a bridge from WWOX-low to neuroinflammation"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 55,
+  "old": "### HYP-20260705-03 — SCD5/oleic-acid/macrophage axis come ponte immunometabolico WWOX",
+  "new": "### HYP-20260705-03 — SCD5/oleic-acid/macrophage axis as a WWOX immunometabolic bridge"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 70,
+  "old": "### HYP-20260705-04 — Bcl-XL/Mcl-1 lysosomal turnover come safety-readout per strategie pro-WWOX/proteostasi",
+  "new": "### HYP-20260705-04 — Bcl-XL/Mcl-1 lysosomal turnover as a safety readout for pro-WWOX/proteostasis strategies"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 85,
+  "old": "### HYP-20260705-05 — Zfra peptide: monitorare ma non promuovere",
+  "new": "### HYP-20260705-05 — Zfra peptide: monitor but do not promote"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 113,
+  "old": "### HYP-20260705-06 — WWOX gene-delivery non-CNS come prova di principio, non strategia di riferimento",
+  "new": "### HYP-20260705-06 — Non-CNS WWOX gene-delivery as a proof of principle, not a reference strategy"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 128,
+  "old": "### HYP-20260705-07 — Folate/neural-tube bridge resta background, non repurposing",
+  "new": "### HYP-20260705-07 — Folate/neural-tube bridge remains background, not repurposing"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 143,
+  "old": "### HYP-20260705-08 — Corrigendum WWOX/p73/HIF1A come evidence-safety gate",
+  "new": "### HYP-20260705-08 — WWOX/p73/HIF1A corrigendum as an evidence-safety gate"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 178,
+  "old": "## Run 2026-07-09 — ipotesi dal batch 50-studi WWOX 2015–2016",
+  "new": "## Run 2026-07-09 — hypotheses from the 50-study WWOX 2015–2016 batch"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 182,
+  "old": "### HYP-20260709-01 — Dieta chetogenica con razionale WWOX-specifico (non solo antiepilettico empirico)",
+  "new": "### HYP-20260709-01 — Ketogenic diet with a WWOX-specific rationale (not merely an empirical antiseizure measure)"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 221,
+  "old": "### HYP-20260709-02 — Boost dell'espressione di WWOX da solo ha verso incerto: va accoppiato a stabilizzazione di Q230P",
+  "new": "### HYP-20260709-02 — Boosting WWOX expression alone has an uncertain sign: it must be paired with stabilization of Q230P"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 235,
+  "old": "### HYP-20260709-03 — Anti-miR-153 per de-reprimere WWOX endogeno",
+  "new": "### HYP-20260709-03 — Anti-miR-153 to de-repress endogenous WWOX"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 246,
+  "old": "### HYP-20260709-04 — Peptide pTyr33-WWOX come rescue funzionale a valle della variante",
+  "new": "### HYP-20260709-04 — pTyr33-WWOX peptide as a functional rescue downstream of the variant"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 258,
+  "old": "### HYP-20260709-05 — Dicloroacetato (DCA) per riattivare PDH a valle del blocco HIF1α→PDK",
+  "new": "### HYP-20260709-05 — Dichloroacetate (DCA) to reactivate PDH downstream of the HIF1α→PDK block"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 274,
+  "old": "### HYP-20260709-06 — Assay di inclusione dell'esone 9 come biomarcatore abilitante e endpoint dell'ASO",
+  "new": "### HYP-20260709-06 — Exon 9 inclusion assay as an enabling biomarker and as the ASO endpoint"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 288,
+  "old": "### HYP-20260709-07 — Pro-mielinizzanti per la finestra mielinica, **condizionata a un esperimento che nessuno ha ancora fatto**",
+  "new": "### HYP-20260709-07 — Pro-myelinating agents for the myelin window, **conditional on an experiment that nobody has yet done**"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 309,
+  "old": "### HYP-20260709-08 — Allele missense SDR: distinguere difetto di sintesi, insolubilità e turnover prima del rescue proteostatico",
+  "new": "### HYP-20260709-08 — SDR missense allele: distinguish synthesis defect, insolubility and turnover before proteostatic rescue"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 378,
+  "old": "### Piano rivisto, in ordine di costo crescente",
+  "new": "### Revised plan, in order of increasing cost"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 396,
+  "old": "### Sicurezza (BLOCCO 1) — aggiornata, e più severa",
+  "new": "### Safety (BLOCK 1) — updated, and stricter"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 405,
+  "old": "## Aggiornamento storico 2026-07-12 a HYP-20260709-08 — **SUPERSEDED dal repair 2026-07-14**",
+  "new": "## Historical update 2026-07-12 to HYP-20260709-08 — **SUPERSEDED by the 2026-07-14 repair**"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 438,
+  "old": "### ⚠️ La notizia scomoda: \"stabile ma inerte\" non è più un timore, è un fenotipo dimostrato",
+  "new": "### ⚠️ The uncomfortable news: \"stable but inert\" is no longer a fear, it is a demonstrated phenotype"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 454,
+  "old": "## Repair 2026-07-14 — supersede degli aggiornamenti 2026-07-10/12 su HYP-08",
+  "new": "## Repair 2026-07-14 — supersedes the 2026-07-10/12 updates on HYP-08"
+ },
+ {
+  "file": "research/therapeutic_hypotheses_ledger_current.md",
+  "line_at_extraction": 468,
+  "old": "### HYP-20261025-09 — Modulare l'asse Wnt in WWOX loss-of-function: la **direzione** del readout è stabilita, il **bersaglio** no",
+  "new": "### HYP-20261025-09 — Modulating the Wnt axis in WWOX loss-of-function: the **direction** of the readout is established, the **target** is not"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1,
+  "old": "# Discovery Ledger — capitale di scoperta cumulativo (WWOX → biomarcatori / molecole / repurposing)",
+  "new": "# Discovery Ledger — cumulative discovery capital (WWOX → biomarkers / molecules / repurposing)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 16,
+  "old": "## Indice per pathway",
+  "new": "## Index by pathway"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 24,
+  "old": "### DL-BIO-001 — Livello + attività ossidoreduttasica di WWOX in fibroblasti donor-derived, nominati dalla destabilizzazione predetta dell'allele missense SDR (AlphaFold3/AlphaMissense)",
+  "new": "### DL-BIO-001 — WWOX level + oxidoreductase activity in donor-derived fibroblasts, nominated by the predicted destabilization of the SDR missense allele (AlphaFold3/AlphaMissense)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 46,
+  "old": "### DL-BIO-002 — Trascritto/proteina dell'allele di sito accettore, nominati dalla predizione di skipping esone 9 (SpliceAI/Pangolin)",
+  "new": "### DL-BIO-002 — Transcript/protein of the acceptor-site allele, nominated by the exon 9 skipping prediction (SpliceAI/Pangolin)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 59,
+  "old": "### DL-BIO-010 — ERG scotopico (ampiezza onda-b + implicit time) come endpoint funzionale traslabile — con un caveat che ne cambia l'interpretazione",
+  "new": "### DL-BIO-010 — Scotopic ERG (b-wave amplitude + implicit time) as a translatable functional endpoint — with a caveat that changes its interpretation"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 74,
+  "old": "### DL-MOL-001 — Antagonismo NMDAR come leva di rescue del bursting da WWOX-loss",
+  "new": "### DL-MOL-001 — NMDAR antagonism as a rescue lever for WWOX-loss bursting"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 85,
+  "old": "### DL-MOL-002 — Modulazione gap-junction (connexine) come co-leva del bursting",
+  "new": "### DL-MOL-002 — Gap-junction (connexin) modulation as a co-lever for bursting"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 95,
+  "old": "### DL-MOL-003 — Asse Wnt: direzione RISOLTA (WWOX-loss → IPER-attivazione) → leva = INIBIZIONE Wnt; ⚠️ litio CONTRO-indicato dal meccanismo",
+  "new": "### DL-MOL-003 — Wnt axis: direction RESOLVED (WWOX-loss → HYPER-activation) → lever = Wnt INHIBITION; ⚠️ lithium CONTRAINDICATED by the mechanism"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 108,
+  "old": "### DL-MOL-004 — Upregolazione del WWOX endogeno residuo (dCas9-CRISPRa / piccola-molecola agonista) per lo stato ipomorfo Q230P",
+  "new": "### DL-MOL-004 — Upregulation of residual endogenous WWOX (dCas9-CRISPRa / small-molecule agonist) for the hypomorphic Q230P state"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 118,
+  "old": "### DL-MOL-005 — Gene REPLACEMENT AAV9-hSynI-hWWOX-WPRE (ICV, neuron-specific): rescue dose-dipendente e durevole (P300) — genotype-agnostic → NON dipende dagli alleli SDR del genotipo di riferimento",
+  "new": "### DL-MOL-005 — AAV9-hSynI-hWWOX-WPRE gene REPLACEMENT (ICV, neuron-specific): dose-dependent and durable rescue (P300) — genotype-agnostic → does NOT depend on the SDR alleles of the reference genotype"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 132,
+  "old": "### DL-REPO-001 — Na-channel blockers: leva per le channelopatie BS, NON per WWOX (differenziale terapeutico)",
+  "new": "### DL-REPO-001 — Na-channel blockers: a lever for BS channelopathies, NOT for WWOX (therapeutic differential)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 142,
+  "old": "### DL-REPO-002 — Farmaco anti-neuroinfiammatorio riposizionato come leva per la LoF di WWOX (asse Aldaz): direzione RISOLTA (WWOX-loss → infiammazione ↑ → serve INIBIRE)",
+  "new": "### DL-REPO-002 — Repurposed anti-neuroinflammatory drug as a lever for WWOX LoF (Aldaz axis): direction RESOLVED (WWOX-loss → inflammation ↑ → INHIBITION needed)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 157,
+  "old": "## MECH — indizi meccanicistici (aghi nel pagliaio)",
+  "new": "## MECH — mechanistic clues (needles in the haystack)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 159,
+  "old": "### DL-MECH-001 — WWOX confermato tra le cause di EIDEE con burst-suppression (cohort grande)",
+  "new": "### DL-MECH-001 — WWOX confirmed among the causes of EIDEE with burst-suppression (large cohort)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 166,
+  "old": "### DL-MECH-002 — GRIN2A nel cohort BS: corroborazione human-genetics del nodo NMDAR",
+  "new": "### DL-MECH-002 — GRIN2A in the BS cohort: human-genetics corroboration of the NMDAR node"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 174,
+  "old": "### DL-MECH-003 — Firma qEEG burst-suppression WWOX-specifica come endpoint clinico monitorabile (Tier 3)",
+  "new": "### DL-MECH-003 — WWOX-specific burst-suppression qEEG signature as a monitorable clinical endpoint (Tier 3)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 180,
+  "old": "### DL-MECH-004 — Convergenza \"macchinario di rilascio sinaptico\" (STXBP1/SNAP25/SYT1) verso BS",
+  "new": "### DL-MECH-004 — Convergence of the \"synaptic release machinery\" (STXBP1/SNAP25/SYT1) on BS"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 186,
+  "old": "### DL-MECH-005 — Convergenza biallelica sul dominio SDR/ossidoreduttasi: l'asse metabolico (P5) è meccanicisticamente centrale per il genotipo di riferimento *in particolare*",
+  "new": "### DL-MECH-005 — Biallelic convergence on the SDR/oxidoreductase domain: the metabolic axis (P5) is mechanistically central for the reference genotype *in particular*"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 193,
+  "old": "### DL-MECH-006 — Dissociazione enzima-vs-scaffold via modellazione complessi AF3 (WWOX–ATM, WWOX–p53/ERBB4): quali funzioni WWOX restano?",
+  "new": "### DL-MECH-006 — Enzyme-vs-scaffold dissociation via AF3 complex modelling (WWOX–ATM, WWOX–p53/ERBB4): which WWOX functions remain?"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 200,
+  "old": "### DL-MECH-007 — Piattaforma organoidi WOREE da iPSC paziente + rescue con WWOX ectopico (abilita gli esperimenti del ledger)",
+  "new": "### DL-MECH-007 — WOREE organoid platform from patient iPSCs + rescue with ectopic WWOX (enables the ledger's experiments)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 209,
+  "old": "### DL-MECH-008 — La funzione anti-Wnt di WWOX è WW-scaffold (sequestro DVL2), non enzimatica → potenzialmente *risparmiata* dalla variante SDR del genotipo di riferimento",
+  "new": "### DL-MECH-008 — The anti-Wnt function of WWOX is WW-scaffold (DVL2 sequestration), not enzymatic → potentially *spared* by the SDR variant of the reference genotype"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 217,
+  "old": "### DL-MECH-009 — L'elemento WPRE è un *booster di espressione dose-sparing* (3–16.7× per regione), non un \"elemento da rimuovere\": tensione di design vs rischio overexpression",
+  "new": "### DL-MECH-009 — The WPRE element is a *dose-sparing expression booster* (3–16.7× per region), not an \"element to be removed\": design tension versus overexpression risk"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 224,
+  "old": "### DL-MECH-010 — WWOX *neuronale* (SynI) è SUFFICIENTE a riscattare fenotipi non-cell-autonomous (mielina, gliosi) e sistemici (glucosio) → il compartimento neuronale è il driver a monte; il promotore oligodendrocitario (MBP) è meno efficace",
+  "new": "### DL-MECH-010 — *Neuronal* WWOX (SynI) is SUFFICIENT to rescue non-cell-autonomous (myelin, gliosis) and systemic (glucose) phenotypes → the neuronal compartment is the upstream driver; the oligodendrocytic promoter (MBP) is less effective"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 231,
+  "old": "### DL-MECH-011 — Finestra terapeutica P1–P5 nel topo: efficace se precoce → il gap traslazionale critico per il genotipo di riferimento è l'efficacia del trattamento *post-onset / età più avanzata*",
+  "new": "### DL-MECH-011 — P1–P5 therapeutic window in the mouse: effective if early → the critical translational gap for the reference genotype is the efficacy of *post-onset / older-age* treatment"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 242,
+  "old": "### DL-MECH-012 — WWOX è un *freno* del segnale infiammatorio: la sua perdita de-reprime microgliosi/astrogliosi e cascata citochinica (asse Aldaz, multi-tessuto)",
+  "new": "### DL-MECH-012 — WWOX is a *brake* on inflammatory signalling: its loss de-represses microgliosis/astrogliosis and the cytokine cascade (Aldaz axis, multi-tissue)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 255,
+  "old": "### DL-MECH-013 — WWOX come regolatore di sleep/network-state: Drosophila funzionale, braccio umano SOLO SUGGESTIVO ⚠️",
+  "new": "### DL-MECH-013 — WWOX as a regulator of sleep/network state: functional in Drosophila, human arm ONLY SUGGESTIVE ⚠️"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 265,
+  "old": "### DL-MECH-014 — Asse RNF138→hnRNPA0→WWOX mRNA→JAK2/STAT3/PD-L1: WWOX come freno di segnale immuno-oncologico",
+  "new": "### DL-MECH-014 — RNF138→hnRNPA0→WWOX mRNA→JAK2/STAT3/PD-L1 axis: WWOX as a brake on immuno-oncological signalling"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 294,
+  "old": "### DL-MOL-006 — Zfra peptide come asse neurodegeneration-suppression WWOX-related",
+  "new": "### DL-MOL-006 — Zfra peptide as a WWOX-related neurodegeneration-suppression axis"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 302,
+  "old": "### DL-MECH-018 — Interactome WWOX full-length: DVL2/Wnt + traffico endomembrana + metabolismo Acetyl-CoA come hub sperimentale",
+  "new": "### DL-MECH-018 — Full-length WWOX interactome: DVL2/Wnt + endomembrane trafficking + Acetyl-CoA metabolism as an experimental hub"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 313,
+  "old": "## Euristiche apprese (compounding del metodo)",
+  "new": "## Learned heuristics (compounding of the method)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 326,
+  "old": "## Next-search agenda (curriculum — ordinata per guadagno atteso)",
+  "new": "## Next-search agenda (curriculum — ordered by expected gain)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 354,
+  "old": "## Riflessioni di processo (cosa funziona, vicoli ciechi)",
+  "new": "## Process reflections (what works, dead ends)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 362,
+  "old": "## Lead scartati (per non rivalutarli)",
+  "new": "## Discarded leads (so they are not re-evaluated)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 375,
+  "old": "## Run 2026-07-05 — lead dalla lista 50-studi (autopilota)",
+  "new": "## Run 2026-07-05 — leads from the 50-study list (autopilot)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 379,
+  "old": "### DL-MECH-017 — WW2 come chaperone intramolecolare che stabilizza WW1 (rinforza il razionale stabilizzatori/proteostasi)",
+  "new": "### DL-MECH-017 — WW2 as an intramolecular chaperone that stabilizes WW1 (reinforces the stabilizer/proteostasis rationale)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 388,
+  "old": "### DL-MOL-007 — Fallimento sistematico degli ASM sintomatici in WOREE severo → priorità alle leve disease-modifying",
+  "new": "### DL-MOL-007 — Systematic failure of symptomatic ASMs in severe WOREE → priority to disease-modifying levers"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 400,
+  "old": "### DL-MECH-032 — WWOX è una GSK-3β-binding protein via motivo GID (ago d'oro da un paper \"rumore\" su SARS-CoV-2)",
+  "new": "### DL-MECH-032 — WWOX is a GSK-3β-binding protein via a GID motif (golden needle from a \"noise\" paper on SARS-CoV-2)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 421,
+  "old": "### DL-BIO-006 — circRNA KIRKOS + WWOX mRNA esosomale come readout liquido del locus",
+  "new": "### DL-BIO-006 — circRNA KIRKOS + exosomal WWOX mRNA as a liquid readout of the locus"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 428,
+  "old": "### DL-MECH-023 — WWOX orienta UPR adattativa-vs-terminale sotto stress ER ⚠️ (qualificato 2026-10-03, CC-20261003-C-APOPTOSIS-DIRECTION-01: le Figure 5c-5e di Janczar 2017, che portano la tesi su IRE-1, non recano alcun marcatore di significativita', e l'incremento assoluto di vitalita' prodotto da KIRA6 e' lo stesso nel clone WWOX-positivo e in quello WWOX-null — circa 0,19 contro circa 0,18 — quindi l'attenuazione dichiarata e' un artefatto di fold-change; il paper afferma inoltre esplicitamente che l'attivazione di PERK non cambia con lo stato di WWOX)",
+  "new": "### DL-MECH-023 — WWOX steers adaptive-vs-terminal UPR under ER stress ⚠️ (qualified 2026-10-03, CC-20261003-C-APOPTOSIS-DIRECTION-01: Figures 5c-5e of Janczar 2017, which carry the IRE-1 thesis, bear no significance marker, and the absolute viability increase produced by KIRA6 is the same in the WWOX-positive and WWOX-null clone — about 0.19 versus about 0.18 — so the stated attenuation is a fold-change artefact; the paper also explicitly states that PERK activation does not change with WWOX status)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 437,
+  "old": "### DL-MECH-024 — WWOX–BRCA1/WW1 regola end-resection e scelta della riparazione DSB",
+  "new": "### DL-MECH-024 — WWOX–BRCA1/WW1 regulates end-resection and DSB repair pathway choice"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 445,
+  "old": "### DL-MECH-025 — Retraction-dependency cluster WWOX/HIF/Met nelle metastasi ossee",
+  "new": "### DL-MECH-025 — Retraction-dependency cluster WWOX/HIF/Met in bone metastases"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 470,
+  "old": "## Run 2026-07-09 — lead dal batch 50-studi WWOX 2015–2016 (autopilota, \"l'oro è nei dettagli\")",
+  "new": "## Run 2026-07-09 — leads from the 50-study WWOX 2015–2016 batch (autopilot, \"gold is in the details\")"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 474,
+  "old": "### DL-MECH-019 — Q230 cade nel dominio SDR che media il binding a tau/GSK3β/TPC6AΔ: catalisi intatta ≠ funzione conservata",
+  "new": "### DL-MECH-019 — Q230 falls in the SDR domain that mediates binding to tau/GSK3β/TPC6AΔ: intact catalysis ≠ preserved function"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 492,
+  "old": "### DL-MECH-020 — WWOX-loss induce un fenotipo Warburg-like via HIF1α: razionale meccanicistico WWOX-specifico per la dieta chetogenica",
+  "new": "### DL-MECH-020 — WWOX loss induces a Warburg-like phenotype via HIF1α: a WWOX-specific mechanistic rationale for the ketogenic diet"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 529,
+  "old": "### DL-BIO-003 — Assay qPCR region-specifico esone 8–9 vs core (esoni 4–6): misura diretta dell'effetto dell'allele di sito accettore",
+  "new": "### DL-BIO-003 — Region-specific qPCR assay exon 8–9 vs core (exons 4–6): direct measurement of the effect of the acceptor-site allele"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 538,
+  "old": "### DL-BIO-004 — pTyr33-WWOX come readout dello stato funzionale, con batteria a valle di aggregati",
+  "new": "### DL-BIO-004 — pTyr33-WWOX as a readout of functional state, with a downstream aggregate battery"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 559,
+  "old": "### DL-MECH-021 — Perdita di wwox altera in vivo le dinamiche del Ca²⁺; il rescue riesce col solo dominio SDR/ADH",
+  "new": "### DL-MECH-021 — Loss of wwox alters Ca²⁺ dynamics in vivo; rescue succeeds with the SDR/ADH domain alone"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 582,
+  "old": "### DL-MECH-022 — Posizionamento genotipo-fenotipo: il genotipo di riferimento sta tra il null puro (WOREE) e l'ipomorfo (SCAR12)",
+  "new": "### DL-MECH-022 — Genotype-phenotype positioning: the reference genotype lies between the pure null (WOREE) and the hypomorph (SCAR12)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 606,
+  "old": "### DL-MOL-008 — Peptide pTyr33-WWOX: un candidato di \"restoration\" già testato in vivo su un modello neurologico",
+  "new": "### DL-MOL-008 — pTyr33-WWOX peptide: a \"restoration\" candidate already tested in vivo in a neurological model"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 632,
+  "old": "## Run 2026-07-09b — chiusura dei 3 gap (FT-018/019/020) + una correzione a un lead di questo stesso run",
+  "new": "## Run 2026-07-09b — closure of the 3 gaps (FT-018/019/020) + a correction to a lead from this same run"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 636,
+  "old": "### Update DL-MOL-008 — CORREZIONE: il peptide pTyr33-WWOX **non** è una \"restoration\", è un inibitore",
+  "new": "### Update DL-MOL-008 — CORRECTION: the pTyr33-WWOX peptide is **not** a \"restoration\", it is an inhibitor"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 644,
+  "old": "### DL-MECH-026 — Il ratto *lde* è il proxy animale dell'allele di sito accettore del genotipo di riferimento: lesione dell'esone 9 → proteina assente + epilessia audiogenica nel 95%",
+  "new": "### DL-MECH-026 — The *lde* rat is the animal proxy of the acceptor-site allele of the reference genotype: exon 9 lesion → absent protein + audiogenic epilepsy in 95%"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 655,
+  "old": "### DL-MECH-027 — Nel *lde*: ipomielinizzazione con oligodendrociti maturi ridotti (PND 15-21) e **numero di neuroni invariato ma crescita dei neuriti ridotta (MAP2)**. Il substrato è salvabile (ipotesi; nessun rescue testato; PND 5-21)",
+  "new": "### DL-MECH-027 — In *lde*: hypomyelination with reduced mature oligodendrocytes (PND 15-21) and **unchanged neuron number but reduced neurite outgrowth (MAP2)**. The substrate is rescuable (hypothesis; no rescue tested; PND 5-21)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 673,
+  "old": "### DL-MECH-028 — WWOX lega HIF1α via **WW1**, non via SDR: l'asse metabolico potrebbe essere parzialmente preservato in Q230P",
+  "new": "### DL-MECH-028 — WWOX binds HIF1α via **WW1**, not via SDR: the metabolic axis may be partially preserved in Q230P"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 682,
+  "old": "### DL-BIO-007 — Lattato sierico, glicemia e insulina come biomarcatori metabolici in vivo del deficit di WWOX",
+  "new": "### DL-BIO-007 — Serum lactate, glycaemia and insulin as in vivo metabolic biomarkers of WWOX deficiency"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 693,
+  "old": "### DL-MOL-009 — Digossina reverte in vivo il fenotipo metabolico Wwox-dipendente. Farmaco approvato — e proprio per questo pericoloso",
+  "new": "### DL-MOL-009 — Digoxin reverses the Wwox-dependent metabolic phenotype in vivo. An approved drug — and for exactly that reason dangerous"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 711,
+  "old": "## Run 2026-07-09c — Il paper decisivo era in corpus da sempre, marcato Tier A / priority-HIGH, mai letto",
+  "new": "## Run 2026-07-09c — The decisive paper had been in the corpus all along, marked Tier A / priority-HIGH, never read"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 715,
+  "old": "### 🔴 DL-MECH-029 — Q230P: trascritto normale, **proteina non rilevata**; causa traduttiva versus degradativa non risolta",
+  "new": "### 🔴 DL-MECH-029 — Q230P: normal transcript, **protein not detected**; translational versus degradative cause unresolved"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 741,
+  "old": "### DL-MECH-030 — Genotipo e mortalità in WWOX-DEE: il dato prognostico più diretto che esista per il genotipo di riferimento (e i suoi limiti)",
+  "new": "### DL-MECH-030 — Genotype and mortality in WWOX-DEE: the most direct prognostic data that exist for the reference genotype (and its limits)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 759,
+  "old": "### DL-MECH-031 — L'ipomielinizzazione WWOX è **secondaria al neurone**, non un difetto autonomo dell'oligodendrocita. E la finestra della terapia genica è neonatale",
+  "new": "### DL-MECH-031 — WWOX hypomyelination is **secondary to the neuron**, not a cell-autonomous oligodendrocyte defect. And the gene therapy window is neonatal"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 783,
+  "old": "## Run 2026-07-10 — L'oro non letto, aperto. La serie allelica di WWOX si chiude, e sposta la domanda.",
+  "new": "## Run 2026-07-10 — The unread gold, opened. The WWOX allelic series closes, and shifts the question."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 787,
+  "old": "### ⭐ DL-MECH-033 — La serie allelica di WWOX: **la quantità di proteina non predice la severità. Conta la funzione residua.**",
+  "new": "### ⭐ DL-MECH-033 — The WWOX allelic series: **protein quantity does not predict severity. Residual function matters.**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 816,
+  "old": "### 🎯 DL-MECH-034 — Il fenotipo Warburg è confermato **in tessuto neurale umano**: chiude il gap che indeboliva l'ipotesi chetogenica",
+  "new": "### 🎯 DL-MECH-034 — The Warburg phenotype is confirmed **in human neural tissue**: it closes the gap that weakened the ketogenic hypothesis"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 828,
+  "old": "### ⚠️ DL-BIO-008 — Contraddizione sul lattato: alto nel siero del topo, **\"extremely low\" nell'MRS cerebrale umana**",
+  "new": "### ⚠️ DL-BIO-008 — Lactate contradiction: high in mouse serum, **\"extremely low\" in human brain MRS**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 840,
+  "old": "### DL-MECH-035 — GABA depolarizzante negli organoidi WWOX-KO: perché gli antiepilettici standard sottoperformano",
+  "new": "### DL-MECH-035 — Depolarizing GABA in WWOX-KO organoids: why standard antiseizure drugs underperform"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 849,
+  "old": "### DL-MOL-010 — Il banco per testare HYP-08 esiste già. Manca un solo reagente, e il genotipo di riferimento lo possiede.",
+  "new": "### DL-MOL-010 — The bench to test HYP-08 already exists. Only one reagent is missing, and the reference genotype has it."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 858,
+  "old": "### DL-MECH-036 — Vie di degradazione di WWOX già note e druggabili (ma probabilmente non quelle giuste)",
+  "new": "### DL-MECH-036 — Known and druggable WWOX degradation pathways (but probably not the right ones)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 877,
+  "old": "## Run 2026-07-10b — Il gate in-silico di HYP-08, eseguito. Lo scenario favorevole regge, ma la metrica era sbagliata.",
+  "new": "## Run 2026-07-10b — The in-silico gate of HYP-08, executed. The favourable scenario holds, but the metric was wrong."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 879,
+  "old": "### ⭐ DL-MECH-037 — Q230P è **l'unica delle tre varianti a essere una lesione di ripiegamento del core**. Il ΔΔG non lo diceva; la sepoltura sì.",
+  "new": "### ⭐ DL-MECH-037 — Q230P is **the only one of the three variants to be a core-folding lesion**. ΔΔG did not say so; burial did."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 922,
+  "old": "## Run 2026-07-10c — Chiuso il gate: 5/5 paper letti. Gli ultimi due correggono due cose che avevo appena scritto.",
+  "new": "## Run 2026-07-10c — Gate closed: 5/5 papers read. The last two correct two things I had just written."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 926,
+  "old": "### 🔴 DL-MECH-038 — Il vigabatrin **ha funzionato** in due bambini WWOX-null. Il razionale GABA-depolarizzante non predice la risposta clinica.",
+  "new": "### 🔴 DL-MECH-038 — Vigabatrin **worked** in two WWOX-null children. The depolarizing-GABA rationale does not predict clinical response."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 939,
+  "old": "### 🔴 DL-MECH-039 — È una **DEE, non una EE**: controllare le crisi non salva lo sviluppo. E questo tocca la logica stessa di \"guadagnare tempo\".",
+  "new": "### 🔴 DL-MECH-039 — It is a **DEE, not an EE**: controlling seizures does not rescue development. And this touches the very logic of \"buying time\"."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 950,
+  "old": "### 🟢 DL-MECH-040 — Un **fenotipo intermedio** esiste, ed è documentato proprio nella classe genotipica del genotipo di riferimento (null + missense)",
+  "new": "### 🟢 DL-MECH-040 — An **intermediate phenotype** exists, and is documented precisely in the genotypic class of the reference genotype (null + missense)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 959,
+  "old": "### DL-MECH-041 — Polimicrogiria: WWOX tocca anche la **migrazione neuronale** (e una review recente lo nega)",
+  "new": "### DL-MECH-041 — Polymicrogyria: WWOX also touches **neuronal migration** (and a recent review denies it)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 966,
+  "old": "### DL-MECH-042 — Il quadro di neuroimaging del WOREE: cosa è costante, cosa progredisce, cosa non sappiamo misurare",
+  "new": "### DL-MECH-042 — The WOREE neuroimaging picture: what is constant, what progresses, what we cannot measure"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 978,
+  "old": "### DL-BIO-009 — Il metabolismo umano nel deficit di WWOX è, per quanto misurato, **normale**. Il modello murino non si trasferisce.",
+  "new": "### DL-BIO-009 — Human metabolism in WWOX deficiency is, as far as measured, **normal**. The mouse model does not transfer."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 999,
+  "old": "## Nota di processo 2026-07-10d — Audit dei rilievi di Codex sulla coda CC",
+  "new": "## Process note 2026-07-10d — Audit of Codex's findings on the CC queue"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1001,
+  "old": "### FM-021 — Ho ri-derivato fatti che erano già canonici, perché non avevo caricato i 4 current",
+  "new": "### FM-021 — I re-derived facts that were already canonical, because I had not loaded the 4 current files"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1008,
+  "old": "### FM-022 — Tre errori strutturali nei miei CC, rilevati da Codex e confermati",
+  "new": "### FM-022 — Three structural errors in my CCs, detected by Codex and confirmed"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1016,
+  "old": "## Nota metodologica 2026-07-10e — Perché la classificazione null/missense è un **proxy rumoroso**, e cosa implica per il genotipo di riferimento",
+  "new": "## Methodological note 2026-07-10e — Why the null/missense classification is a **noisy proxy**, and what it implies for the reference genotype"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1020,
+  "old": "### DL-MECH-043 — `null` vs `missense` classifica la **sintassi della variante**, non la **funzione residua della proteina**",
+  "new": "### DL-MECH-043 — `null` vs `missense` classifies the **variant syntax**, not the **residual function of the protein**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1033,
+  "old": "### DL-MECH-044 — Il caso del genotipo di riferimento è **doppiamente fuori scala** rispetto alla classificazione",
+  "new": "### DL-MECH-044 — The case of the reference genotype is **doubly off-scale** with respect to the classification"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1045,
+  "old": "### FM-023 — Avevo scritto la riserva nel posto sbagliato",
+  "new": "### FM-023 — I had written the reservation in the wrong place"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1050,
+  "old": "## Run 2026-07-10f — \"Conoscere per gestire\". Applicando il criterio, due leve cambiano forma.",
+  "new": "## Run 2026-07-10f — \"Knowing in order to manage\". Applying the criterion, two levers change shape."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1054,
+  "old": "### 🔴 DL-MECH-045 — L'esone 9 è **l'ultimo esone**: l'allele di sito accettore del genotipo di riferimento non è un \"null silente\", ma probabilmente produce una **proteina tronca instabile**",
+  "new": "### 🔴 DL-MECH-045 — Exon 9 is **the last exon**: the acceptor-site allele of the reference genotype is not a \"silent null\", but probably produces an **unstable truncated protein**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1069,
+  "old": "### 🔴 DL-MOL-011 — Un ASO **non può ripristinare un sito accettore canonico distrutto**. `TX-001` va riclassificato; la leva corretta è l'editing.",
+  "new": "### 🔴 DL-MOL-011 — An ASO **cannot restore a destroyed canonical acceptor site**. `TX-001` must be reclassified; the correct lever is editing."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1084,
+  "old": "### 🟢 DL-MOL-012 — **Q230P è un hotspot ricorrente (8 casi)**: una soluzione \"per il genotipo di riferimento\" è una soluzione per una sotto-popolazione",
+  "new": "### 🟢 DL-MOL-012 — **Q230P is a recurrent hotspot (8 cases)**: a solution \"for the reference genotype\" is a solution for a sub-population"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1092,
+  "old": "### FM-024 — Il filtro mancante: \"questa conoscenza cambia una decisione?\"",
+  "new": "### FM-024 — The missing filter: \"does this knowledge change a decision?\""
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1100,
+  "old": "## Run 2026-07-10g — Verifica ASO. La tesi regge. E per verificarla ho trovato la soglia terapeutica.",
+  "new": "## Run 2026-07-10g — ASO verification. The thesis holds. And to verify it I found the therapeutic threshold."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1102,
+  "old": "### 🥇 DL-MECH-046 — **L'aploinsufficienza di WWOX non è deleteria.** Il bersaglio non è il 100%: è molto meno.",
+  "new": "### 🥇 DL-MECH-046 — **WWOX haploinsufficiency is not deleterious.** The target is not 100%: it is much less."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1120,
+  "old": "### DL-MOL-013 — VERDETTO sulla tesi ASO: **regge**, con una via RNA che non avevo considerato",
+  "new": "### DL-MOL-013 — VERDICT on the ASO thesis: **it holds**, with an RNA route I had not considered"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1143,
+  "old": "### DL-MECH-047 — P252A mostra degradazione lisosomiale HSC70-associata; **CMA e trasferimento a Q230P non dimostrati**",
+  "new": "### DL-MECH-047 — P252A shows HSC70-associated lysosomal degradation; **CMA and transfer to Q230P not demonstrated**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1178,
+  "old": "### DL-MECH-048 — **SUPERSEDED:** possibile convergenza ACK1/ITCH/HSC70, non cascata assegnata a Q230P",
+  "new": "### DL-MECH-048 — **SUPERSEDED:** possible ACK1/ITCH/HSC70 convergence, not a cascade assigned to Q230P"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1222,
+  "old": "### DL-MECH-049 — In WWOX **stabilità e funzione sono forse in TENSIONE STRUTTURALE**: WW2 stabilizza WW1 (lavori precedenti) e nella MD senza ligando ne copre in parte il solco (Fig 9, simulazione non verificata sperimentalmente); l'affinità misurata per otto peptidi PPXY è maggiore con WW2 presente. Vincolo di progetto ipotetico per uno stabilizzatore di Q230P.",
+  "new": "### DL-MECH-049 — In WWOX **stability and function may be in STRUCTURAL TENSION**: WW2 stabilizes WW1 (earlier work) and in the ligand-free MD partly covers its groove (Fig 9, simulation not experimentally verified); the measured affinity for eight PPXY peptides is higher with WW2 present. Hypothetical design constraint for a Q230P stabilizer."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1268,
+  "old": "### DL-MECH-050 — Il motivo KFERQ-like di WWOX è **CRIPTICO**, e **Q230 ci impacchetta direttamente contro (3,9 Å)**. La vicinanza prioritizza il test dinamico, ma non ne predice l'esito.",
+  "new": "### DL-MECH-050 — The KFERQ-like motif of WWOX is **CRYPTIC**, and **Q230 packs directly against it (3.9 Å)**. Proximity prioritizes the dynamic test, but does not predict its outcome."
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1292,
+  "old": "### ⚠️ Due buchi nel paper di Zhang, che vanno detti",
+  "new": "### ⚠️ Two holes in the Zhang paper that must be stated"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1300,
+  "old": "### 🔴 Limiti — questo NON è un dato strutturale",
+  "new": "### 🔴 Limits — this is NOT structural data"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1307,
+  "old": "### 🕳️ Il vuoto strutturale, ora misurato",
+  "new": "### 🕳️ The structural void, now measured"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1315,
+  "old": "### DL-MECH-051 — ⚠️ **SUPERSEDED:** il modello a due vie e C299R catalitico non superano l'audit strutturale",
+  "new": "### DL-MECH-051 — ⚠️ **SUPERSEDED:** the two-pathway model and catalytic C299R do not pass the structural audit"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1320,
+  "old": "### La falsificazione, per prima",
+  "new": "### Falsification first"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1325,
+  "old": "### Il modello corretto: **due vie indipendenti verso la severità**",
+  "new": "### The corrected model: **two independent routes to severity**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1350,
+  "old": "### 🧩 Rompicapo che devo segnalare, non spiegare",
+  "new": "### 🧩 A puzzle I must flag, not explain"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1362,
+  "old": "### DL-MECH-052 — **WEAKENED:** ipotesi di packing elica/degron, non catena meccanicistica Q230P",
+  "new": "### DL-MECH-052 — **WEAKENED:** helix packing/degron hypothesis, not a Q230P mechanistic chain"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1367,
+  "old": "### Come ci sono arrivato (e cosa ho falsificato per strada)",
+  "new": "### How I got there (and what I falsified along the way)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1371,
+  "old": "### Il reperto strutturale",
+  "new": "### The structural finding"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1376,
+  "old": "### 🎯 L'unificazione — e il controllo negativo è nel paper di Zhang stesso",
+  "new": "### 🎯 The unification — and the negative control is in the Zhang paper itself"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1390,
+  "old": "### 🔴 Rischio di over-fitting — da tenere davanti, non in fondo",
+  "new": "### 🔴 Over-fitting risk — to be kept in front, not at the back"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1394,
+  "old": "### 🧪 Le predizioni falsificabili (è qui che il modello si gioca)",
+  "new": "### 🧪 The falsifiable predictions (this is where the model is put at stake)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1409,
+  "old": "### DL-MECH-053 — Una chiamata exon-level corretta puo' nascondere un'architettura WWOX allelica diversa",
+  "new": "### DL-MECH-053 — A correct exon-level call may hide a different allelic WWOX architecture"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1432,
+  "old": "### DL-MECH-054 — Espressione WWOX alta non identifica da sola uno stato funzionale benefico",
+  "new": "### DL-MECH-054 — High WWOX expression alone does not identify a beneficial functional state"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1453,
+  "old": "### DL-MECH-055 — LINC01137/miR-186/WWOX e' un circuito predetto, non un asse causale dimostrato",
+  "new": "### DL-MECH-055 — LINC01137/miR-186/WWOX is a predicted circuit, not a demonstrated causal axis"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1472,
+  "old": "### DL-MECH-056 — Un'associazione SNP nominale non e' ancora funzione WWOX né predizione clinica",
+  "new": "### DL-MECH-056 — A nominal SNP association is not yet WWOX function nor clinical prediction"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1508,
+  "old": "### DL-MECH-058 — pY33→pS14 e' un modello di stato, non uno switch molecolare dimostrato",
+  "new": "### DL-MECH-058 — pY33→pS14 is a state model, not a demonstrated molecular switch"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1526,
+  "old": "### DL-MECH-059 — Una doppia diagnosi impedisce attribuzioni WWOX-specifiche",
+  "new": "### DL-MECH-059 — A dual diagnosis prevents WWOX-specific attributions"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1546,
+  "old": "### DL-MECH-060 — La composizione dei positivi genetici non e' resa diagnostica né prevalenza",
+  "new": "### DL-MECH-060 — The composition of genetic positives is neither diagnostic yield nor prevalence"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1566,
+  "old": "### DL-MECH-061 — Ca²⁺→calpaina come regolatore dell'ABBONDANZA di WWOX in un neurone eccitabile (NON come via di degradazione)",
+  "new": "### DL-MECH-061 — Ca²⁺→calpain as a regulator of WWOX ABUNDANCE in an excitable neuron (NOT as a degradation pathway)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1602,
+  "old": "### STATUS UPDATE — DL-MECH-017 — WW2 non è soltanto uno chaperone: è un secondo modulo di binding condizionale",
+  "new": "### STATUS UPDATE — DL-MECH-017 — WW2 is not merely a chaperone: it is a second conditional binding module"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1612,
+  "old": "### DL-BIO-011 — Pannello multivalente PPxY come endpoint prossimale di rescue funzionale WWOX",
+  "new": "### DL-BIO-011 — Multivalent PPxY panel as a proximal endpoint of WWOX functional rescue"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1625,
+  "old": "### DL-MECH-063 — La topologia del partner è parte dello stato funzionale di WWOX",
+  "new": "### DL-MECH-063 — Partner topology is part of the functional state of WWOX"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1646,
+  "old": "### STATUS UPDATE — autovalutazione del run PMID 35716775",
+  "new": "### STATUS UPDATE — self-assessment of the PMID 35716775 run"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1662,
+  "old": "### DL-MECH-064 — WWOX è un inibitore diretto di GSK3β via motivo Axin-like 388–407/L404, **S9-indipendente**, con Tau come effettore",
+  "new": "### DL-MECH-064 — WWOX is a direct inhibitor of GSK3β via an Axin-like motif 388–407/L404, **S9-independent**, with Tau as effector"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1674,
+  "old": "### DL-MECH-065 — Il degrone ERLIQ e la funzione GSK3β potrebbero essere **lo stesso evento conformazionale**",
+  "new": "### DL-MECH-065 — The ERLIQ degron and GSK3β function may be **the same conformational event**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1685,
+  "old": "### DL-MECH-066 — L'**isoforma GSK3β2 neurone-specifica** potrebbe risolvere la contraddizione storica GSK3β↔neurite (e cambia la lettura del litio)",
+  "new": "### DL-MECH-066 — The neuron-specific **GSK3β2 isoform** may resolve the historical GSK3β↔neurite contradiction (and changes the reading of lithium)"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1753,
+  "old": "### DL-MECH-067 — 🔑 WWOX lega **il sito di Axin**, ed è quindi la classe di inibitore che la letteratura raccomanda per **risparmiare** l'isoforma neuronale",
+  "new": "### DL-MECH-067 — 🔑 WWOX binds **the Axin site**, and is therefore the class of inhibitor that the literature recommends for **sparing** the neuronal isoform"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1765,
+  "old": "### DL-MECH-068 — 🔑 **tau è un substrato SFAVORITO per β2**, e il discrimine è la coda C-terminale: un inibitore ATP-competitivo **non può** separare le isoforme, un ligando del sito di Axin sì",
+  "new": "### DL-MECH-068 — 🔑 **tau is a DISFAVOURED substrate for β2**, and the discriminator is the C-terminal tail: an ATP-competitive inhibitor **cannot** separate the isoforms, an Axin-site ligand can"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1777,
+  "old": "#### 🔴 AGGIUNTA 2026-08-10 — l'aggiudicazione di pagina chiude il debito di locator e corregge tre punti di questa voce",
+  "new": "#### 🔴 ADDENDUM 2026-08-10 — page adjudication closes the locator debt and corrects three points of this entry"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1829,
+  "old": "### DL-BIO-013 — Il rapporto di splicing **β1:β2** di GSK3B come candidato modificatore genetico della severità",
+  "new": "### DL-BIO-013 — The **β1:β2** splicing ratio of GSK3B as a candidate genetic modifier of severity"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1837,
+  "old": "### DL-BIO-012 — Il pull-down GSK3β come **readout di integrità del fold SDR** per gli alleli missense",
+  "new": "### DL-BIO-012 — GSK3β pull-down as a **readout of SDR fold integrity** for missense alleles"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1866,
+  "old": "### DL-MECH-069 — 🔑 L'efficienza dell'NMD potrebbe essere **WWOX-dipendente**, e questo tocca sia l'allele di sito accettore sia l'esperimento disegnato per caratterizzarlo",
+  "new": "### DL-MECH-069 — 🔑 NMD efficiency may be **WWOX-dependent**, and this touches both the acceptor-site allele and the experiment designed to characterize it"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1884,
+  "old": "#### DL-MECH-069b — Il 3′UTR di WWOX è un elemento regolato, e quindi una **scelta di progetto** in qualunque cassetta terapeutica",
+  "new": "#### DL-MECH-069b — The WWOX 3′UTR is a regulated element, and therefore a **design choice** in any therapeutic cassette"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1899,
+  "old": "### DL-MECH-070 — Il ponte WWOX–lipidi/traffico–mielina è una sintesi plausibile, non una catena causale dimostrata",
+  "new": "### DL-MECH-070 — The WWOX–lipid/trafficking–myelin bridge is a plausible synthesis, not a demonstrated causal chain"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1935,
+  "old": "### DL-MECH-071 — Il ratto *lde* separa numero neuronale da maturazione neurite/mielina, ma non dimostra prenatalità, autonomia gliale o reversibilità",
+  "new": "### DL-MECH-071 — The *lde* rat separates neuronal number from neurite/myelin maturation, but does not demonstrate prenatality, glial autonomy or reversibility"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 1975,
+  "old": "### DL-MECH-072 — Il KO murino definisce vulnerabilità PV pan-ippocampale e NPY regionale, con reattività gliale, ma non misura GABA, E/I, morte interneuronale o causalità infiammazione→crisi",
+  "new": "### DL-MECH-072 — The murine KO defines pan-hippocampal PV vulnerability and regional NPY, with glial reactivity, but does not measure GABA, E/I, interneuron death or inflammation→seizure causality"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2039,
+  "old": "### DL-MECH-073 — La catena \"epilettogenesi\" del KO murino non termina in un topo: attraversa PMID 19936220 e atterra nel ratto *lde*",
+  "new": "### DL-MECH-073 — The \"epileptogenesis\" chain of the murine KO does not end in a mouse: it passes through PMID 19936220 and lands in the *lde* rat"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2082,
+  "old": "### DL-MECH-074 — Il null sistemico di Wwox a 2–3 settimane è un animale metabolicamente scompensato: il confondente non è plausibile, è misurato",
+  "new": "### DL-MECH-074 — The systemic Wwox null at 2–3 weeks is a metabolically decompensated animal: the confounder is not plausible, it is measured"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2125,
+  "old": "### DL-MECH-075 — La catena non finisce in assenza di prova: finisce in una prova contraria. Il terminale dichiara che i topi Wwox-null NON hanno epilessia",
+  "new": "### DL-MECH-075 — The chain does not end in absence of proof: it ends in contrary proof. The terminal source declares that Wwox-null mice do NOT have epilepsy"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2191,
+  "old": "### DL-MECH-076 — \"Clearly excluded\": l'esclusione della causa metabolica sistemica nel ratto poggia su una fonte non letta il cui abstract la contraddice in parte",
+  "new": "### DL-MECH-076 — \"Clearly excluded\": the exclusion of a systemic metabolic cause in the rat rests on an unread source whose abstract partly contradicts it"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2233,
+  "old": "### DL-MECH-077 — Il ratto è uremico senza essere ipoglicemico: il confondente non si esclude, si sposta — e gli autori offrono una spiegazione che nessuno ha mai testato",
+  "new": "### DL-MECH-077 — The rat is uraemic without being hypoglycaemic: the confounder is not excluded, it is displaced — and the authors offer an explanation that nobody has ever tested"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2276,
+  "old": "### DL-MECH-078 — Un abstract che sovradichiara il proprio corpo, e la citazione che ci si è appoggiata: il nanismo *lde* NON è spiegato dal GH",
+  "new": "### DL-MECH-078 — An abstract that overstates its own body, and the citation that leaned on it: *lde* dwarfism is NOT explained by GH"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2308,
+  "old": "### DL-METH-079 — Un **titolo** che afferma il contrario del proprio paper, e viaggia più lontano di qualunque altra superficie",
+  "new": "### DL-METH-079 — A **title** that states the opposite of its own paper, and travels further than any other surface"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2319,
+  "old": "### DL-THER-080 — Simvastatina→MCM7 in osteosarcoma *Wwox/Trp53*-null: seme di repurposing, con i suoi limiti attaccati",
+  "new": "### DL-THER-080 — Simvastatin→MCM7 in *Wwox/Trp53*-null osteosarcoma: a repurposing seed, with its limits attached"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2330,
+  "old": "### DL-METH-081 — **Le superfici-titolo si invertono, la scienza no**: seconda occorrenza consecutiva, e adesso è una classe",
+  "new": "### DL-METH-081 — **Title surfaces get inverted, the science does not**: second consecutive occurrence, and now it is a class"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2342,
+  "old": "### DL-METH-082 — **Una coppia è una contraddizione solo se il pannello che falsifica è quello che la frase cita**",
+  "new": "### DL-METH-082 — **A pair is a contradiction only if the panel that falsifies it is the one the sentence cites**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2356,
+  "old": "### DL-MECH-083 — **La catena K63 su WWOX-K274 lo stabilizza: il default che ci aveva morso, misurato al contrario sul gene stesso**",
+  "new": "### DL-MECH-083 — **The K63 chain on WWOX-K274 stabilizes it: the default that had bitten us, measured in reverse on the gene itself**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2366,
+  "old": "#### 🔴 CALIBRAZIONE 2026-08-10 — questa voce era scritta come se fosse nuova, e il modello sapeva già più di lei",
+  "new": "#### 🔴 CALIBRATION 2026-08-10 — this entry was written as if it were new, and the model already knew more than it did"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2378,
+  "old": "### DL-METH-084 — **Due paper dello stesso laboratorio si contraddicono sulla direzione dell'HDR, lo dicono in stampa, e la spiegazione pubblicata è incompleta**",
+  "new": "### DL-METH-084 — **Two papers from the same laboratory contradict each other on the direction of HDR, say so in print, and the published explanation is incomplete**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2410,
+  "old": "### DL-THER-089 — A51, primo intervento farmacologico su un modello neurale umano WWOX-deficiente: recupera i progenitori e non i neuroni di strato",
+  "new": "### DL-THER-089 — A51, first pharmacological intervention on a WWOX-deficient human neural model: it recovers progenitors and not layer neurons"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2462,
+  "old": "### DL-BIO-085 — L'abbondanza di proteina WWOX non è una lettura della funzione di WWOX, e le due misure che lo chiudono vengono da lati opposti",
+  "new": "### DL-BIO-085 — WWOX protein abundance is not a readout of WWOX function, and the two measures that close the matter come from opposite sides"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2484,
+  "old": "### DL-MECH-086 — La review dice «restored» dove il suo stesso primario mostra dieci volte il wild type, e la parentesi che lo falsificherebbe non è disegnata",
+  "new": "### DL-MECH-086 — The review says \"restored\" where its own primary shows ten times the wild type, and the parenthesis that would falsify it is not drawn"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2494,
+  "old": "### DL-THER-087 — L'anello WPRE si chiude dentro un solo documento, e nessuno dei due capi cita l'altro",
+  "new": "### DL-THER-087 — The WPRE loop closes inside a single document, and neither end cites the other"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2510,
+  "old": "### DL-META-088 — Due fonti non referate, lo stesso statuto, due trattamenti diversi a due pagine di distanza",
+  "new": "### DL-META-088 — Two non-refereed sources, the same status, two different treatments two pages apart"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2543,
+  "old": "### DL-BIO-090 — «Missenso» non è una classe funzionale: la premessa sotto la traccia ipomorfi/ASO va riscritta, non difesa con un controesempio",
+  "new": "### DL-BIO-090 — \"Missense\" is not a functional class: the premise under the hypomorph/ASO track must be rewritten, not defended with a counterexample"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2633,
+  "old": "### DL-METH-096 — **Il commentary di un autore sul proprio paper non è un riassunto: la modalità epistemica si degrada, e in modo asimmetrico**",
+  "new": "### DL-METH-096 — **An author's commentary on their own paper is not a summary: the epistemic mode degrades, and asymmetrically**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2647,
+  "old": "### DL-METH-097 — **In nove superfici su trentaquattro le didascalie stanno FUORI dal `<body>`, e chi legge col `<body>` non le vede mai**",
+  "new": "### DL-METH-097 — **In nine surfaces out of thirty-four the captions sit OUTSIDE the `<body>`, and whoever reads with the `<body>` never sees them**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2670,
+  "old": "#### Append 2026-08-10 — rimisurato dopo una contestazione, e il predicato adesso è scritto",
+  "new": "#### Append 2026-08-10 — remeasured after a challenge, and the predicate is now written"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2760,
+  "old": "### 🔴 DL-META-091 — Johannsen 2018 non è mai stato letto, e il modello ci poggia sopra 21 volte",
+  "new": "### 🔴 DL-META-091 — Johannsen 2018 was never read, and the model rests on it 21 times"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2804,
+  "old": "#### 🔴 CORREZIONE APPEND-ONLY, stessa sera, dopo aver provato a leggerlo — **la metà allarmistica di questa voce era sbagliata**",
+  "new": "#### 🔴 APPEND-ONLY CORRECTION, same evening, after trying to read it — **the alarmist half of this entry was wrong**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2888,
+  "old": "### 🔴 DL-MECH-092 — `p.R264Ter` non è un null finché qualcuno non misura: tronca **dopo** l'MTS e **prima** del sito catalitico",
+  "new": "### 🔴 DL-MECH-092 — `p.R264Ter` is not a null until someone measures: it truncates **after** the MTS and **before** the catalytic site"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2919,
+  "old": "### DL-META-093 — Tre modi in cui il riassunto di un paper non è il suo dato, tutti e tre nello stesso articolo",
+  "new": "### DL-META-093 — Three ways in which a paper's summary is not its data, all three in the same article"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 2946,
+  "old": "### 🔴 DL-MECH-094 — La firma «Warburg» degli organoidi è confusa con il difetto di differenziamento che il paper stesso dichiara nel titolo della figura",
+  "new": "### 🔴 DL-MECH-094 — The organoid \"Warburg\" signature is confounded with the differentiation defect that the paper itself declares in the figure title"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3019,
+  "old": "### 🔴 DL-THER-095 — ITCH **alza** l'abbondanza di WWOX, e nessun file canonico lo dice: `DIS-003` ha una maniglia a valle che non ha mai nominato",
+  "new": "### 🔴 DL-THER-095 — ITCH **raises** WWOX abundance, and no canonical file says so: `DIS-003` has a downstream handle it never named"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3085,
+  "old": "#### 🔴 AGGIUNTA 2026-08-11 — il corollario sulla NON-SELETTIVITÀ è `NON ANCORATO`, e lo dichiaro io prima che lo trovi qualcun altro",
+  "new": "#### 🔴 ADDENDUM 2026-08-11 — the corollary on NON-SELECTIVITY is `NON ANCORATO`, and I declare it myself before someone else finds it"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3171,
+  "old": "### DL-METH-093 — **La catena a tre: l'affermazione è più ferma dove la provenienza è più sottile, e attraversa laboratori diversi**",
+  "new": "### DL-METH-093 — **The three-link chain: the claim is firmest where provenance is thinnest, and it crosses different laboratories**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3184,
+  "old": "#### E una nota di parità delle fonti che vale da sola",
+  "new": "#### And a source-parity note that stands on its own"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3205,
+  "old": "### 🔴 DL-MECH-096 — `RUNX2` a valle di `WWOX` non ha *un* segno: ne ha uno per preparazione, ed è un vincolo per la Track C",
+  "new": "### 🔴 DL-MECH-096 — `RUNX2` downstream of `WWOX` does not have *one* sign: it has one per preparation, and it is a constraint for Track C"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3252,
+  "old": "### 🔴 DL-META-097 — L'eterozigote è silente sull'organismo e dimezzato sul tessuto, **nello stesso paper**: «portatore non affetto» è un'affermazione sullo strumento",
+  "new": "### 🔴 DL-META-097 — The heterozygote is silent at the organism level and halved at the tissue level, **in the same paper**: \"unaffected carrier\" is a statement about the instrument"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3291,
+  "old": "### 🔴 DL-META-098 — Un nullo senza test nominato che regge un intero fenotipo, e la legenda che inverte i genotipi",
+  "new": "### 🔴 DL-META-098 — A null without a named test that supports an entire phenotype, and the legend that inverts the genotypes"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3338,
+  "old": "### 🔴 DL-MECH-095 — Abu-Remaileh 2014 regge sull’asse WWOX–HIF1α, ma la digossina era stata raccontata più forte dei suoi pannelli",
+  "new": "### 🔴 DL-MECH-095 — Abu-Remaileh 2014 holds on the WWOX–HIF1α axis, but digoxin had been told more strongly than its panels support"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3354,
+  "old": "### 🔴 DL-MECH-098 — Steinberg 2021 sostiene il modello-organoide, non dimostra né GABA depolarizzante né un programma metabolico separato dalla maturazione",
+  "new": "### 🔴 DL-MECH-098 — Steinberg 2021 supports the organoid model, and demonstrates neither depolarizing GABA nor a metabolic programme separate from maturation"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3371,
+  "old": "### 🔴 DL-MECH-103 — Abu-Odeh 2016 sostiene la competenza DDR di WWOX, ma la catena ATM–ITCH–K63–ATR non è tutta dimostrata nello stesso paper",
+  "new": "### 🔴 DL-MECH-103 — Abu-Odeh 2016 supports the DDR competence of WWOX, but the ATM–ITCH–K63–ATR chain is not all demonstrated in the same paper"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3388,
+  "old": "### 🔴 DL-MECH-104 — Salah 2013 stabilizza **ΔNp63α**, non WWOX: l’attribuzione ITCH ereditata aveva invertito l’oggetto",
+  "new": "### 🔴 DL-MECH-104 — Salah 2013 stabilizes **ΔNp63α**, not WWOX: the inherited ITCH attribution had inverted the object"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3400,
+  "old": "### 🔴 DL-MECH-099 — Un allele condizionale non è un fenotipo condizionale: EIIA-Cre ricrea la crisi sistemica del nullo",
+  "new": "### 🔴 DL-MECH-099 — A conditional allele is not a conditional phenotype: EIIA-Cre recreates the systemic crisis of the null"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3409,
+  "old": "### 🔴 DL-MECH-100 — Il fenotipo steroideo del nullo ha almeno quattro cause compatibili, e il paper non le separa",
+  "new": "### 🔴 DL-MECH-100 — The steroid phenotype of the null has at least four compatible causes, and the paper does not separate them"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3419,
+  "old": "### 🔴 DL-MECH-101 — Eterozigote fisiologicamente silente e suscettibilità a NMBA non sono affermazioni opposte",
+  "new": "### 🔴 DL-MECH-101 — Physiologically silent heterozygote and NMBA susceptibility are not opposite statements"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3429,
+  "old": "### 🔴 DL-MECH-102 — Il 4/13 che fonda l'osteosarcoma Wwox-nullo è morfologico e resta in conflitto con lo 0/9 multimodale",
+  "new": "### 🔴 DL-MECH-102 — The 4/13 that grounds the Wwox-null osteosarcoma is morphological and remains in conflict with the multimodal 0/9"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3439,
+  "old": "### DL-METH-094 — **L'autorialità non è condizione sufficiente dell'erosione: la prova è interna a un solo paper. Sulla figura-modello resta un'ipotesi replicata due volte**",
+  "new": "### DL-METH-094 — **Authorship is not a sufficient condition of erosion: the evidence is internal to a single paper. On the model figure it remains a hypothesis replicated twice**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3455,
+  "old": "#### Due reperti che viaggiano con questa voce",
+  "new": "#### Two findings that travel with this entry"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3463,
+  "old": "### DL-BIO-095 — **Il primo fenotipo umano quantitativo di WWOX fuori dal cancro e fuori dal neurosviluppo — ed è dominante, piccolo, e non codificante**",
+  "new": "### DL-BIO-095 — **The first quantitative human WWOX phenotype outside cancer and outside neurodevelopment — and it is dominant, small, and non-coding**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3476,
+  "old": "#### La parità delle fonti, misurata di nuovo",
+  "new": "#### Source parity, measured again"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3482,
+  "old": "### DL-METH-098 — **Non solo la modalità: anche l'AMPIEZZA. Un titolo di figura generalizza a «in osteosarcoma» ciò che il paper stesso dichiara non evidente nell'umano**",
+  "new": "### DL-METH-098 — **Not only the mode: also the AMPLITUDE. A figure title generalizes to \"in osteosarcoma\" what the paper itself declares not evident in humans**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3495,
+  "old": "#### Il lato clinico regge, ed è la cosa più forte del paper",
+  "new": "#### The clinical side holds, and it is the strongest thing in the paper"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3501,
+  "old": "### DL-THER-105 — **Il rescue di WWOX non è monotòno su tutti gli endpoint: normalizza due marcatori di strato corticale su tre e SUPERA il wild type sul terzo**",
+  "new": "### DL-THER-105 — **WWOX rescue is not monotonic across all endpoints: it normalizes two cortical layer markers out of three and EXCEEDS wild type on the third**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3514,
+  "old": "#### Due negativi adiacenti, ancorati perché nessuno li aveva ancorati",
+  "new": "#### Two adjacent negatives, anchored because nobody had anchored them"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3520,
+  "old": "### DL-BIOM-014 — **Il set di geni glicolitici che riporta la perdita di WWOX non è fisso: cambia fra due contesti dello stesso tessuto, e il gene di punta è quello che cade**",
+  "new": "### DL-BIOM-014 — **The set of glycolytic genes reported for WWOX loss is not fixed: it changes between two contexts of the same tissue, and the lead gene is the one that falls**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3532,
+  "old": "#### Un negativo adiacente che fa lavoro positivo, e un programma con decorso opposto",
+  "new": "#### An adjacent negative doing positive work, and a programme with the opposite course"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3595,
+  "old": "### DL-METH-109 — **Il dato clinico c'è, il driver non è mai misurato, e l'unico trascritto virale misurato sta in una figura supplementare che il testo non cita mai**",
+  "new": "### DL-METH-109 — **The clinical data are there, the driver is never measured, and the only viral transcript measured sits in a supplementary figure that the text never cites**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3609,
+  "old": "### DL-METH-110 — **Un archivio open-access può distribuire le figure a 532 px e insieme depositarne gli stream a 4× nel proprio PDF di rendering: la risoluzione «nativa» è una proprietà della rotta, non dell'articolo**",
+  "new": "### DL-METH-110 — **An open-access archive can distribute figures at 532 px and at the same time deposit their 4× streams in its own rendering PDF: \"native\" resolution is a property of the route, not of the article**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3622,
+  "old": "### DL-MECH-111 — **Una minireview di Tier C definisce l'ubiquitinazione come rotta al proteasoma, cita ACK1, e così consegna a `DIS-001` la provenienza primaria che le mancava — restando essa stessa un'istanza della premessa falsa che l'aveva chiusa**",
+  "new": "### DL-MECH-111 — **A Tier C minireview defines ubiquitination as a route to the proteasome, cites ACK1, and thereby hands `DIS-001` the primary provenance it lacked — while itself remaining an instance of the false premise that had closed it**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3637,
+  "old": "### DL-METH-112 — **Una didascalia annuncia l'istologia dei tumori dell'esperimento e mostra due pannelli che sono **entrambi** bracci di controllo: il braccio sperimentale occupa zero pixel, e l'assenza è visibile solo aprendo l'immagine**",
+  "new": "### DL-METH-112 — **A caption announces the histology of the experiment's tumours and shows two panels that are **both** control arms: the experimental arm occupies zero pixels, and the absence is visible only by opening the image**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3650,
+  "old": "### DL-MECH-113 — **WWOX → Smad4 a livello proteico regge una densitometria ostile; il meccanismo «post-trascrizionale» che gli è attaccato poggia invece interamente su un «data not shown»**",
+  "new": "### DL-MECH-113 — **WWOX → Smad4 at the protein level withstands hostile densitometry; the \"post-transcriptional\" mechanism attached to it rests entirely on a \"data not shown\"**"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3674,
+  "old": "### DL-THER-115 — Tre organismi, una direzione: il restauro di WWOX ALZA la sensibilita apoptotica sotto stress",
+  "new": "### DL-THER-115 — Three organisms, one direction: WWOX restoration RAISES apoptotic sensitivity under stress"
+ },
+ {
+  "file": "research/discovery_ledger_current.md",
+  "line_at_extraction": 3685,
+  "old": "### DL-METH-116 — Sei disaccordi testo-contro-pannello in Steinberg 2021, e cosa cambiano per chi lo cita",
+  "new": "### DL-METH-116 — Six text-versus-panel disagreements in Steinberg 2021, and what they change for those who cite it"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 274,
+  "old": "### 🟢 `21075834` — superficie ARRIVATA il 2026-08-11, preflight fatto, **lettura non aperta**",
+  "new": "### 🟢 `21075834` — surface ARRIVED on 2026-08-11, preflight done, **read not opened**"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 285,
+  "old": "#### ① Cosa è sul disco adesso, e non va ri-derivato",
+  "new": "#### ① What is on disk now, and must not be re-derived"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 306,
+  "old": "#### ② Il denominatore dei pannelli, **contato leggendo le didascalie**",
+  "new": "#### ② The panel denominator, **counted by reading the captions**"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 321,
+  "old": "#### ③ La superficie, verificata e non assunta",
+  "new": "#### ③ The surface, verified and not assumed"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 337,
+  "old": "#### ④ Perché questo paper, e cosa aspettarsi",
+  "new": "#### ④ Why this paper, and what to expect"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1060,
+  "old": "## FT-045 — ✅ CHIUSA il 2026-08-10",
+  "new": "## FT-045 — ✅ CLOSED on 2026-08-10"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1081,
+  "old": "### 🔴 Il reperto: una figura generata da un modello linguistico contraddice il testo, e la regola 5c punta dalla parte sbagliata",
+  "new": "### 🔴 The finding: a figure generated by a language model contradicts the text, and rule 5c points the wrong way"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1102,
+  "old": "### Tre difetti di infrastruttura, annotati e non riparati qui",
+  "new": "### Three infrastructure defects, noted and not repaired here"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1116,
+  "old": "### Cosa cambia una decisione",
+  "new": "### What changes a decision"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1152,
+  "old": "### 🔴 La claim di autonomia cellulare della mielina poggia su un preprint mai dichiarato tale",
+  "new": "### 🔴 The myelin cell-autonomy claim rests on a preprint never declared as such"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1171,
+  "old": "### Due dei quattro preprint sono citazioni scadute, e una tocca lavoro già qui dentro",
+  "new": "### Two of the four preprints are expired citations, and one touches work already in here"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1307,
+  "old": "## FT-047 — un difetto della coda, non di un paper",
+  "new": "## FT-047 — a defect of the queue, not of a paper"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1336,
+  "old": "### 🔴 Come ho contato — e perché il numero va letto con la definizione accanto (2026-08-10)",
+  "new": "### 🔴 How I counted — and why the number must be read with the definition beside it (2026-08-10)"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1443,
+  "old": "## FT-050 — Supplementary di PMID 38182577: il debito che tiene la lettura a `partial`",
+  "new": "## FT-050 — Supplementary of PMID 38182577: the debt that keeps the read at `partial`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1470,
+  "old": "## FT-051 — Supplementari di PMID 38499540, e la lezione applicata invece che ripetuta",
+  "new": "## FT-051 — Supplementaries of PMID 38499540, and the lesson applied instead of repeated"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1539,
+  "old": "## FT-052 — PMID 25331887, e la premessa con cui l'ho accodato era sbagliata",
+  "new": "## FT-052 — PMID 25331887, and the premise with which I queued it was wrong"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1580,
+  "old": "## FT-053 — Il supplementary di PMID 25331887 non è irrecuperato: è **irrecuperabile** dalle vie sancite",
+  "new": "## FT-053 — The supplementary of PMID 25331887 is not unrecovered: it is **unrecoverable** by the sanctioned routes"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1614,
+  "old": "## FT-054 — PMID 24550385, la fonte da cui `25331887` importa K274 e ITCH senza dimostrarli",
+  "new": "## FT-054 — PMID 24550385, the source from which `25331887` imports K274 and ITCH without demonstrating them"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1697,
+  "old": "## FT-065 — ✅ APERTA E CHIUSA il 2026-08-10",
+  "new": "## FT-065 — ✅ OPENED AND CLOSED on 2026-08-10"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1730,
+  "old": "### 🔴 Il verdetto: la premessa NON è falsificata, e la review l'ha presentata come se lo fosse",
+  "new": "### 🔴 The verdict: the premise is NOT falsified, and the review presented it as if it were"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1759,
+  "old": "### 🔴 Terza istanza in una sola review della stessa compressione, ora sul lato clinico",
+  "new": "### 🔴 Third instance in a single review of the same compression, now on the clinical side"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1767,
+  "old": "### Cosa la figura ha risolto e cosa ha rifiutato di risolvere",
+  "new": "### What the figure resolved and what it refused to resolve"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1794,
+  "old": "## FT-056 — 🟡 TRIAGE, NON LETTURA — i due controesempi che decidono la premessa",
+  "new": "## FT-056 — 🟡 TRIAGE, NOT A READ — the two counterexamples that decide the premise"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1801,
+  "old": "### 🔴 Havali 2021 — closed access, e lo dichiaro come rotta, non come proprietà",
+  "new": "### 🔴 Havali 2021 — closed access, and I declare it as a route, not as a property"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1819,
+  "old": "### 🔴 Oliver 2023 — già letto il 2026-08-04, e i suoi locator non sono verificabili",
+  "new": "### 🔴 Oliver 2023 — already read on 2026-08-04, and its locators are not verifiable"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1871,
+  "old": "### ✅ Lettura mirata di Oliver 2023 — `FTR-20260810-36779245-03`, `partial_fulltext_read`",
+  "new": "### ✅ Targeted read of Oliver 2023 — `FTR-20260810-36779245-03`, `partial_fulltext_read`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1880,
+  "old": "#### 🔴 La risposta è più grande della domanda: la classe centrale del framework non esiste nei dati della fonte che l'ha costruita",
+  "new": "#### 🔴 The answer is bigger than the question: the central class of the framework does not exist in the data of the source that built it"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1893,
+  "old": "#### Ciò che i dati sostengono è binario, non ternario, e su un asse solo",
+  "new": "#### What the data support is binary, not ternary, and on a single axis"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1905,
+  "old": "#### 🔴 Il caso introne 4 — ed è la review a sbagliarne la classe",
+  "new": "#### 🔴 The intron 4 case — and it is the review that gets its class wrong"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1916,
+  "old": "#### 🔴 E «missenso» non è affatto una classe di gravità — la risposta profonda alla premessa",
+  "new": "#### 🔴 And \"missense\" is not a severity class at all — the deep answer to the premise"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1929,
+  "old": "#### Due dati che atterrano qui dentro",
+  "new": "#### Two data points that land in here"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1940,
+  "old": "#### 🔴 Perché queste nove citazioni non sono nel manifest",
+  "new": "#### 🔴 Why these nine citations are not in the manifest"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1974,
+  "old": "## FT-055 — Le sette figure di PMID 24308844, e l'esperimento che **non** è stato eseguito",
+  "new": "## FT-055 — The seven figures of PMID 24308844, and the experiment that was **not** performed"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 1985,
+  "old": "### 🔴 Il punto non è la copertura: è che l'esperimento non è stato eseguito",
+  "new": "### 🔴 The point is not coverage: it is that the experiment was not performed"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2001,
+  "old": "### Che cosa manca, con il costo di ciascuna",
+  "new": "### What is missing, with the cost of each"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2029,
+  "old": "## FT-066 — Santini et al., *Oncogene* 2014: la freccia ATM→ITCH non è di questo laboratorio, e dal commentary non è raggiungibile",
+  "new": "## FT-066 — Santini et al., *Oncogene* 2014: the ATM→ITCH arrow is not from this laboratory, and is not reachable from the commentary"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2105,
+  "old": "## FT-061 — I quattro hop che Santini lascia aperti, e le cinque figure che non ho ispezionato",
+  "new": "## FT-061 — The four hops Santini leaves open, and the five figures I did not inspect"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2136,
+  "old": "## FT-068 — I due paper fondativi del KO che il commentary invoca e questo corpus non ha letto",
+  "new": "## FT-068 — The two founding KO papers that the commentary invokes and this corpus has not read"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2178,
+  "old": "### 🔴 Un test negativo da eseguire PRIMA di aprire, e uno degli undici tocca una mia lettura",
+  "new": "### 🔴 A negative test to run BEFORE opening, and one of the eleven touches a reading of mine"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2219,
+  "old": "## FT-069 — Il campo che ho coniato non è controllato da nulla, e lo dico prima che sembri verificato",
+  "new": "## FT-069 — The field I coined is not checked by anything, and I say so before it looks verified"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2268,
+  "old": "## Dove sono gli artefatti",
+  "new": "## Where the artefacts are"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2281,
+  "old": "## Che cosa è stato letto, per sezione",
+  "new": "## What was read, by section"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2288,
+  "old": "## Il debito preciso",
+  "new": "## The precise debt"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2303,
+  "old": "## Due trappole misurate oggi, da non ripagare",
+  "new": "## Two traps measured today, not to be paid again"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2340,
+  "old": "## FT-057 — 🔴 NOVE REFERENZE WWOX-DIRETTE CHE LA CODA NON AVEVA MAI VISTO",
+  "new": "## FT-057 — 🔴 NINE DIRECT WWOX REFERENCES THAT THE QUEUE HAD NEVER SEEN"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2380,
+  "old": "### 🔴 29808465 — tentato per primo, la sera stessa. Chiuso, e il reperto non è quello atteso",
+  "new": "### 🔴 29808465 — attempted first, the same evening. Closed, and the finding is not the expected one"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2418,
+  "old": "## FT-058 — Breton 2021, elettrofisiologia della neocorteccia: ✅ LETTO, e la ricevuta del 26 luglio non era una lettura",
+  "new": "## FT-058 — Breton 2021, neocortical electrophysiology: ✅ READ, and the 26 July receipt was not a read"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2433,
+  "old": "### 🔴 La ricevuta precedente diceva `partial_fulltext_read`. Non era una lettura parziale",
+  "new": "### 🔴 The previous receipt said `partial_fulltext_read`. It was not a partial read"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2446,
+  "old": "### Cosa hanno dato i 29 pannelli",
+  "new": "### What the 29 panels gave"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2473,
+  "old": "## FT-059 — Steinberg 2021, organoidi: 🟡 superficie recuperata, **69 pannelli da leggere**, lettura NON iniziata",
+  "new": "## FT-059 — Steinberg 2021, organoids: 🟡 surface recovered, **69 panels to read**, read NOT started"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2499,
+  "old": "### 🔴 Il conteggio dei pannelli: 69, non 17",
+  "new": "### 🔴 The panel count: 69, not 17"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2511,
+  "old": "### La ricevuta precedente è un'altra delle ventitré del 26 luglio",
+  "new": "### The previous receipt is another of the twenty-three of 26 July"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2526,
+  "old": "### 🔴 Secondo preflight — quello sulle FIGURE, che è una domanda diversa dalla prima",
+  "new": "### 🔴 Second preflight — the one on the FIGURES, which is a different question from the first"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2543,
+  "old": "### 🔴 I supplementari sono dietro un controllo anti-automazione, e non l'ho aggirato",
+  "new": "### 🔴 The supplementaries are behind an anti-automation control, and I did not bypass it"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2604,
+  "old": "## FT-060 — Abu-Odeh 2014: la premessa K274/ITCH chiusa dalla fonte primaria, e ITCH **stabilizza** WWOX",
+  "new": "## FT-060 — Abu-Odeh 2014: the K274/ITCH premise closed by the primary source, and ITCH **stabilizes** WWOX"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2621,
+  "old": "### Il budget contato **leggendo le didascalie**, non da un parser",
+  "new": "### The budget counted by **reading the captions**, not by a parser"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2657,
+  "old": "### Un difetto della didascalia, sul pannello che porta il residuo",
+  "new": "### A caption defect, on the panel that carries the residue"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2709,
+  "old": "## FT-067 — Abu-Odeh 2016, checkpoint ATR: ⬜ NON LETTO, preflight completo, pronto ad aprire",
+  "new": "## FT-067 — Abu-Odeh 2016, ATR checkpoint: ⬜ NOT READ, preflight complete, ready to open"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2735,
+  "old": "### 🔴 Il budget: NON usare il censimento automatico. Contare leggendo",
+  "new": "### 🔴 The budget: do NOT use the automatic census. Count by reading"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2748,
+  "old": "### Da verificare durante la lettura, non prima",
+  "new": "### To be verified during the read, not before"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2756,
+  "old": "### ✅ LETTO INTEGRALMENTE il 2026-08-11",
+  "new": "### ✅ READ IN FULL on 2026-08-11"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2769,
+  "old": "### 🔴 La domanda dell'assegnazione: ATR non è mai misurato",
+  "new": "### 🔴 The question of the assignment: ATR is never measured"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2786,
+  "old": "### La domanda di `FT-062`, risposta",
+  "new": "### The question of `FT-062`, answered"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2792,
+  "old": "### 🔴 Supplementari: `unavailable`, e il buco è portante",
+  "new": "### 🔴 Supplementaries: `unavailable`, and the hole is load-bearing"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2814,
+  "old": "## FT-062 — Salah 2013: la fonte a cui lo stato attribuisce già la stabilizzazione ITCH, mai letta",
+  "new": "## FT-062 — Salah 2013: the source to which the state already attributes ITCH stabilization, never read"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2826,
+  "old": "### 🔴 LA TRAPPOLA DA LEGGERE PRIMA DI APRIRLO — le sei figure stanno FUORI dal `<body>`",
+  "new": "### 🔴 THE TRAP TO READ BEFORE OPENING IT — the six figures sit OUTSIDE the `<body>`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2845,
+  "old": "### Preflight, per una sessione fredda",
+  "new": "### Preflight, for a cold session"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2854,
+  "old": "### La domanda con cui aprirlo",
+  "new": "### The question with which to open it"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2880,
+  "old": "# 📎 APPENDICE — Preflight di superficie sulle nove, eseguito 2026-08-11",
+  "new": "# 📎 APPENDIX — Surface preflight on the nine, executed 2026-08-11"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2915,
+  "old": "## Le due superfici acquisite, nel `files/` del checkout condiviso",
+  "new": "## The two surfaces acquired, in the shared checkout's `files/`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2930,
+  "old": "## La classe `pdf_only`, e la trappola che ha già morso",
+  "new": "## The `pdf_only` class, and the trap that has already bitten"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2945,
+  "old": "# 📎 APPENDICE 2 — Preflight sulle tredici voci senza superficie, 2026-08-11",
+  "new": "# 📎 APPENDIX 2 — Preflight on the thirteen entries without a surface, 2026-08-11"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 2974,
+  "old": "## Le quattro superfici acquisite, nel `files/` del checkout condiviso",
+  "new": "## The four surfaces acquired, in the shared checkout's `files/`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3018,
+  "old": "### 🔴 LETTO il 2026-08-11 — e **l'attribuzione dello stato è invertita nei ruoli**",
+  "new": "### 🔴 READ on 2026-08-11 — and **the state's attribution is inverted in the roles**"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3041,
+  "old": "### La domanda di questa voce, risposta: le due parole non sono lo stesso meccanismo",
+  "new": "### The question of this entry, answered: the two words are not the same mechanism"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3051,
+  "old": "### 🔴 E il frame che riconcilia i due, che è degli autori",
+  "new": "### 🔴 And the frame that reconciles the two, which is the authors'"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3091,
+  "old": "### ✅ `23370280` — da `partial` a `complete`, **senza rileggere**",
+  "new": "### ✅ `23370280` — from `partial` to `complete`, **without rereading**"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3103,
+  "old": "### 🔴 Due identificatori sbagliati, miei, trovati dal ledger e non da una revisione",
+  "new": "### 🔴 Two wrong identifiers, mine, found by the ledger and not by a review"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3131,
+  "old": "### La correzione del DOI nel ledger **non** l'ho fatta — e il motivo è il ledger stesso",
+  "new": "### I did **not** make the DOI correction in the ledger — and the reason is the ledger itself"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3156,
+  "old": "## FT-063 — Le tre referenze che chiudono il gate del multi-hop di `FT-062`",
+  "new": "## FT-063 — The three references that close the multi-hop gate of `FT-062`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3173,
+  "old": "### 🔴 `16061658` — tentato il 2026-08-11: **superficie RIFIUTATA, nulla letto**",
+  "new": "### 🔴 `16061658` — attempted on 2026-08-11: **surface REFUSED, nothing read**"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3209,
+  "old": "### Conseguenza sulla rotta",
+  "new": "### Consequence for the route"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3237,
+  "old": "### Preflight delle altre due, fatto il 2026-08-11 **prima** di aprirle",
+  "new": "### Preflight of the other two, done on 2026-08-11 **before** opening them"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3261,
+  "old": "### ✅ `18487609` — **LETTO il 2026-08-11.** Receipt `FTR-20260811-18487609-01`, `complete_fulltext_read`",
+  "new": "### ✅ `18487609` — **READ on 2026-08-11.** Receipt `FTR-20260811-18487609-01`, `complete_fulltext_read`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3271,
+  "old": "#### Cosa ha dato il paper",
+  "new": "#### What the paper gave"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3284,
+  "old": "#### 🔴 Due difetti di strumento trovati durante questa corsa",
+  "new": "#### 🔴 Two tool defects found during this run"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3304,
+  "old": "### ▶️ NEXT ACTION — scritta per una **sessione fredda**. Nulla di questa conversazione serve.",
+  "new": "### ▶️ NEXT ACTION — written for a **cold session**. Nothing from this conversation is needed."
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3340,
+  "old": "### Le altre due, con lo stato del preflight",
+  "new": "### The other two, with preflight status"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3401,
+  "old": "## FT-064 — Cercare la **terza** istanza del segno che cambia con la preparazione, col predicato già scritto",
+  "new": "## FT-064 — Looking for the **third** instance of the sign that changes with the preparation, with the predicate already written"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3443,
+  "old": "## CORREZIONE APPEND-ONLY FT-059 — copertura disponibile completata, debito ristretto alla fonte assente (2026-08-14)",
+  "new": "## APPEND-ONLY CORRECTION FT-059 — available coverage completed, debt narrowed to the absent source (2026-08-14)"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3475,
+  "old": "# 📎 APPENDICE 3 — «Metadati travestiti da full text»: la classe ha tre forme, non una",
+  "new": "# 📎 APPENDIX 3 — \"Metadata disguised as full text\": the class has three forms, not one"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3495,
+  "old": "## La regola, e deliberatamente senza una soglia",
+  "new": "## The rule, and deliberately without a threshold"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3508,
+  "old": "## E i numeri non coincidono con quelli che mi sono stati passati — è il punto, non un dettaglio",
+  "new": "## And the numbers do not coincide with those I was given — that is the point, not a detail"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3519,
+  "old": "## `PMID 31075076` — Abdeen 2019, perimetro dichiarato e non aperto",
+  "new": "## `PMID 31075076` — Abdeen 2019, scope declared and not opened"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3556,
+  "old": "## FT-070 — Confronto review ↔ primario **già letto**, più la lettura di Schrock",
+  "new": "## FT-070 — Review ↔ already-read primary comparison, plus the Schrock read"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3601,
+  "old": "## FT-071 — L'architettura regolatoria dell'introne 8, e il supplementary che quantifica l'unico dato allele-specifico",
+  "new": "## FT-071 — The regulatory architecture of intron 8, and the supplementary that quantifies the only allele-specific datum"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3662,
+  "old": "## FT-072 — Il supplemento che contiene la confutazione, e i due hop su cui Kurek poggia senza misurarli",
+  "new": "## FT-072 — The supplement that contains the refutation, and the two hops on which Kurek rests without measuring them"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3692,
+  "old": "## ⏳ DEBITO PER PLAN — due voci distinte, non una",
+  "new": "## ⏳ DEBT FOR PLAN — two distinct entries, not one"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3714,
+  "old": "### E una precisazione contro me stesso",
+  "new": "### And a clarification against myself"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3823,
+  "old": "## FT-074 — I quattro stub mTOR/autofagia su cui due file di ragionamento si appoggiano, e il debito che solo uno dei quattro faceva vedere",
+  "new": "## FT-074 — The four mTOR/autophagy stubs on which two reasoning files rely, and the debt that only one of the four made visible"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 3929,
+  "old": "## Aggiornamento 2026-09-09 alla voce `FT-044` (`scientist-a`, task `AQEILAN-FT-A-001`, wave 1)",
+  "new": "## Update 2026-09-09 to entry `FT-044` (`scientist-a`, task `AQEILAN-FT-A-001`, wave 1)"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4108,
+  "old": "## FT-079 — `PMID 16941225` (Nunez 2006) · il livello proteico della distribuzione tissutale di WWOX",
+  "new": "## FT-079 — `PMID 16941225` (Nunez 2006) · the protein level of the tissue distribution of WWOX"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4175,
+  "old": "### 🔴 DISPOSIZIONE DEL RESIDUO ANTICORPO — 2026-09-13, `ALDAZ-FT-B-003`",
+  "new": "### 🔴 DISPOSITION OF THE ANTIBODY RESIDUE — 2026-09-13, `ALDAZ-FT-B-003`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4225,
+  "old": "## FT-081 — `PMID 18193043` (Willer 2008) · il secondo segnale indipendente nello stesso introne",
+  "new": "## FT-081 — `PMID 18193043` (Willer 2008) · the second independent signal in the same intron"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4239,
+  "old": "## FT-082 — `PMID 17458891` (Aqeilan & Croce 2007) · review, quindi rotta verso i primari",
+  "new": "## FT-082 — `PMID 17458891` (Aqeilan & Croce 2007) · review, hence a route to the primaries"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4327,
+  "old": "## FT-086 — `PMID 15073846` e `PMID 15998374` (Guler 2004/2005) · la premessa di co-delezione, mai misurata",
+  "new": "## FT-086 — `PMID 15073846` and `PMID 15998374` (Guler 2004/2005) · the co-deletion premise, never measured"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4344,
+  "old": "## FT-087 — `PMID 12704432` (Yendamuri 2003) · ogni cifra di prevalenza dell'introduzione di `16223882`",
+  "new": "## FT-087 — `PMID 12704432` (Yendamuri 2003) · every prevalence figure in the introduction of `16223882`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4359,
+  "old": "## FT-088 — 🔴 `PMID 16223882` porta una EXPRESSION OF CONCERN permanente · voce di stato, non debito di lettura",
+  "new": "## FT-088 — 🔴 `PMID 16223882` carries a permanent EXPRESSION OF CONCERN · status entry, not a reading debt"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4387,
+  "old": "## FT-089 — `PMID 25238781` (Aqeilan 2014) letto integralmente · voce di stato + il reperto tassonomico",
+  "new": "## FT-089 — `PMID 25238781` (Aqeilan 2014) read in full · status entry + the taxonomic finding"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4425,
+  "old": "## FT-090 — 🔴 `PMID 25416187` (Tabarki 2015) · l'unica citazione che regge l'intero aggancio di `27551470` al genotipo di riferimento",
+  "new": "## FT-090 — 🔴 `PMID 25416187` (Tabarki 2015) · the only citation that bears the entire hook of `27551470` to the reference genotype"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4496,
+  "old": "## FT-091 — `PMID 25245215` (Aqeilan 2014, capitolo 8) · il capitolo dedicato a WWOX, ed è già nel lotto",
+  "new": "## FT-091 — `PMID 25245215` (Aqeilan 2014, chapter 8) · the chapter dedicated to WWOX, and it is already in the batch"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4518,
+  "old": "## FT-092 — `PMID 25238782` (Georgakilas 2014, capitolo 6) · il capitolo che avrebbe già concluso contro la tesi «passiva»",
+  "new": "## FT-092 — `PMID 25238782` (Georgakilas 2014, chapter 6) · the chapter that would already have concluded against the \"passive\" thesis"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4587,
+  "old": "## FT-093 — `PMID 20164920` + `PMID 20164919` (Beroukhim 2010, Bignell 2010) · la premessa di delezione che regge ENTRAMBI i documenti dell'ondata",
+  "new": "## FT-093 — `PMID 20164920` + `PMID 20164919` (Beroukhim 2010, Bignell 2010) · the deletion premise that supports BOTH documents of the wave"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4606,
+  "old": "## FT-094 — `PMID 18000379` (McAvoy 2007) · il negativo che `27551470` assorbe riformulandolo",
+  "new": "## FT-094 — `PMID 18000379` (McAvoy 2007) · the negative that `27551470` absorbs by rephrasing it"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4628,
+  "old": "## FT-095 — i sei capitoli restanti della special issue CMLS 71(23) · enumerati, nessuno letto",
+  "new": "## FT-095 — the six remaining chapters of the CMLS 71(23) special issue · enumerated, none read"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4657,
+  "old": "## FT-096 — PMID 20146584 · le due immagini di figura, debito di acquisizione dichiarato",
+  "new": "## FT-096 — PMID 20146584 · the two figure images, acquisition debt declared"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4689,
+  "old": "## FT-097 — PMID 41390778 · il segnale indipendente più forte sul nodo TRAPPC6A, e la trappola di omonimia",
+  "new": "## FT-097 — PMID 41390778 · the strongest independent signal on the TRAPPC6A node, and the homonym trap"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4788,
+  "old": "## FT-099 — PMID 21766012 · l'aplotipo TRAPPC6A nelle Lothian Birth Cohorts",
+  "new": "## FT-099 — PMID 21766012 · the TRAPPC6A haplotype in the Lothian Birth Cohorts"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4819,
+  "old": "## FT-100 — PMID 32020597 · TIAF1 come variante *protettiva*, direzione opposta al modello Chang",
+  "new": "## FT-100 — PMID 32020597 · TIAF1 as a *protective* variant, opposite direction to the Chang model"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4834,
+  "old": "## FT-101 — PMID 9918798 · il paper di clonaggio di TIAF1, origine del nodo",
+  "new": "## FT-101 — PMID 9918798 · the TIAF1 cloning paper, origin of the node"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4847,
+  "old": "## FT-102 — PMID 25650666 · il paper fondativo di TRAPPC6AΔ, primo nodo della catena Chang",
+  "new": "## FT-102 — PMID 25650666 · the founding paper of TRAPPC6AΔ, first node of the Chang chain"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4917,
+  "old": "## FT-103 — PMID 27569545 · WWOX eterozigote come locus a bassa penetranza per ASD, evidenza umana indipendente",
+  "new": "## FT-103 — PMID 27569545 · heterozygous WWOX as a low-penetrance locus for ASD, independent human evidence"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4941,
+  "old": "## FT-104 — PMID 29067327 · debito residuo dichiarato su una lettura già effettuata",
+  "new": "## FT-104 — PMID 29067327 · residual debt declared on a read already performed"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4960,
+  "old": "## FT-105 — PMID 27569545 · **RETTIFICA DI STATO di `FT-103`: non \"non letto\" ma bloccato da licenza**",
+  "new": "## FT-105 — PMID 27569545 · **STATUS CORRECTION of `FT-103`: not \"unread\" but blocked by licence**"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 4993,
+  "old": "## FT-106 — PMID 42092735 · WWOX neonatale-infantile che mima un disturbo dei neurotrasmettitori",
+  "new": "## FT-106 — PMID 42092735 · neonatal-infantile WWOX mimicking a neurotransmitter disorder"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 5007,
+  "old": "## FT-107 — PMID 41153369 · **già [[paper_registry_current#PAPER 013]]** — e la prima stesura di questa voce era sbagliata",
+  "new": "## FT-107 — PMID 41153369 · **already [[paper_registry_current#PAPER 013]]** — and the first draft of this entry was wrong"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 5035,
+  "old": "## FT-108 — PMID 19484134 · il paper **meccanicistico** su C1q→WWOX, open access, mai letto",
+  "new": "## FT-108 — PMID 19484134 · the **mechanistic** paper on C1q→WWOX, open access, never read"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 5070,
+  "old": "## FT-109 — PMID 18371080 · il primario dietro l'unico puntatore terapeutico in vivo del batch, e **non è leggibile qui**",
+  "new": "## FT-109 — PMID 18371080 · the primary behind the batch's only in vivo therapeutic pointer, and **not readable here**"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 5124,
+  "old": "## FT-110 — I due alleli canonici di splicing mai passati all'RNA: `PMID 42721537` e `PMID 38902482`",
+  "new": "## FT-110 — The two canonical splicing alleles never passed to the RNA: `PMID 42721537` and `PMID 38902482`"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 5159,
+  "old": "## FT-111 — `PMID 35328751` e `PMID 36271927` · lette nel corpo, **debito residuo dichiarato su figure e bibliografia**",
+  "new": "## FT-111 — `PMID 35328751` and `PMID 36271927` · read in the body, **residual debt declared on figures and bibliography**"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 7663,
+  "old": "## FT-175 — `PMID 39868255` (De La Cruz / Machado 2025, **preprint**) · gli otto riferimenti gene-direct che questa lettura lascia aperti",
+  "new": "## FT-175 — `PMID 39868255` (De La Cruz / Machado 2025, **preprint**) · the eight gene-direct references that this read leaves open"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 7699,
+  "old": "## FT-176 — `PMID 35409089` (Park 2022) · gli otto riferimenti gene-direct aperti, e il paper di mezzo del programma",
+  "new": "## FT-176 — `PMID 35409089` (Park 2022) · the eight gene-direct references left open, and the middle paper of the programme"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 7749,
+  "old": "## FT-177 — `PMID 17470496` (Gribaa 2007) · l'antecedente clinico di `PAPER 042`, su cui poggia tutto ciò che questo repository dice del fenotipo SCAR12",
+  "new": "## FT-177 — `PMID 17470496` (Gribaa 2007) · the clinical antecedent of `PAPER 042`, on which everything this repository says about the SCAR12 phenotype rests"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 7798,
+  "old": "## FT-178 — `PMID 28283473` (Singla 2017) · l'antecedente **acuto e per via aerea** dell'asse WWOX-polmone, citato come riferimento 20 da `PMID 33058734` — **LETTO il 2026-09-14** (receipt `FTR-20260914-28283473-01`)",
+  "new": "## FT-178 — `PMID 28283473` (Singla 2017) · the **acute, airway** antecedent of the WWOX-lung axis, cited as reference 20 by `PMID 33058734` — **READ on 2026-09-14** (receipt `FTR-20260914-28283473-01`)"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 7937,
+  "old": "### 🔴 DISPOSIZIONE — 2026-09-13, `ALDAZ-FT-B-004` · il capolinea è stato letto",
+  "new": "### 🔴 DISPOSITION — 2026-09-13, `ALDAZ-FT-B-004` · the terminus has been read"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8003,
+  "old": "## FT-180 — `PMID 19465938` (Bouteille 2009) · l'antecedente indipendente su WWOX che sequestra Dvl nel citoplasma, premessa di un M4b e mai aperto qui",
+  "new": "## FT-180 — `PMID 19465938` (Bouteille 2009) · the independent antecedent on WWOX sequestering Dvl in the cytoplasm, premise of an M4b and never opened here"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8035,
+  "old": "## FT-181 — `PMID 22574198` (Ferguson 2012) · il **ref 55** della review, su cui poggia un confine di `CLAIM 032` che nessuna ricevuta di questo repository attesta",
+  "new": "## FT-181 — `PMID 22574198` (Ferguson 2012) · **ref 55** of the review, on which a boundary of `CLAIM 032` rests that no receipt in this repository attests"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8065,
+  "old": "## FT-182 — `PMID 25538133` (Schrock & Huebner 2014) · review citata come premessa, con la cornice \"passenger vs driver\" che il corpus usa senza averla letta",
+  "new": "## FT-182 — `PMID 25538133` (Schrock & Huebner 2014) · review cited as a premise, with the \"passenger vs driver\" frame that the corpus uses without having read it"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8095,
+  "old": "## FT-183 — `PMID 17178850` (Gaudio 2006) · **la premessa più portante non letta dell'asse polmonare**: l'origine del sequestro di c-Jun che `PMID 28283473` importa in ogni frase meccanicistica",
+  "new": "## FT-183 — `PMID 17178850` (Gaudio 2006) · **the most load-bearing unread premise of the lung axis**: the origin of the c-Jun sequestration that `PMID 28283473` imports into every mechanistic sentence"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8123,
+  "old": "## FT-184 — `PMID 16438931` (Jin 2006) · ezrin–WWOX via WW1 e un motivo poliprolina-tirosina, senza record di identità",
+  "new": "## FT-184 — `PMID 16438931` (Jin 2006) · ezrin–WWOX via WW1 and a polyproline-tyrosine motif, without an identity record"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8148,
+  "old": "## FT-185 — `PMID 25398664` · antecedente VOPP1 nominato dalla lettura di `PMID 30285739`, senza record in alcun registro",
+  "new": "## FT-185 — `PMID 25398664` · VOPP1 antecedent named by the read of `PMID 30285739`, without a record in any registry"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8163,
+  "old": "## FT-186 — `PMID 19525979` · antecedente VOPP1 nominato dalla lettura di `PMID 30285739`, senza record in alcun registro",
+  "new": "## FT-186 — `PMID 19525979` · VOPP1 antecedent named by the read of `PMID 30285739`, without a record in any registry"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8178,
+  "old": "## FT-187 — `PMID 20571887` · antecedente VOPP1 nominato dalla lettura di `PMID 30285739`, senza record in alcun registro",
+  "new": "## FT-187 — `PMID 20571887` · VOPP1 antecedent named by the read of `PMID 30285739`, without a record in any registry"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8193,
+  "old": "## FT-188 — `PMID 21519330` · antecedente VOPP1 nominato dalla lettura di `PMID 30285739`, senza record in alcun registro",
+  "new": "## FT-188 — `PMID 21519330` · VOPP1 antecedent named by the read of `PMID 30285739`, without a record in any registry"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8208,
+  "old": "## FT-189 — `PMID 15735698` · antecedente VOPP1 nominato dalla lettura di `PMID 30285739`, senza record in alcun registro",
+  "new": "## FT-189 — `PMID 15735698` · VOPP1 antecedent named by the read of `PMID 30285739`, without a record in any registry"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8244,
+  "old": "## FT-190 — `PMID 9626493` (Voss 1998) · la premessa non letta dietro la parola «ipomorfo»",
+  "new": "## FT-190 — `PMID 9626493` (Voss 1998) · the unread premise behind the word \"hypomorph\""
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8274,
+  "old": "## FT-191 — tre riferimenti gene-diretti di `PMID 15870886` assenti da ogni superficie",
+  "new": "## FT-191 — three gene-direct references of `PMID 15870886` absent from every surface"
+ },
+ {
+  "file": "research/full_text_queue_current.md",
+  "line_at_extraction": 8323,
+  "old": "## FT-193 — `PMID 41404412` (Grubor 2025) · the figure panels and supplement of a HELD paper: the graded per-arm DRG histopathology behind the field's «immunosuppression can greatly reduce but not eliminate» sentence",
+  "new": "## FT-193 — `PMID 41404412` (Grubor 2025) · the figure panels and supplement of a HELD paper: the graded per-arm DRG histopathology behind the field's \"immunosuppression can greatly reduce but not eliminate\" sentence"
+ }
+]

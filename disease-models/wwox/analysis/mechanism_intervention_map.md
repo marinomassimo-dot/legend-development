@@ -55,7 +55,7 @@ and they are held to the same evidentiary standard as the promoted ones.
    circuit function are four separate questions. A lever justified at one layer is not justified at
    the others ([[meta_gaba_paradox_current]]).
 2. **Direction before candidate** — no intervention enters without its axis's *sign* resolved in the
-   relevant compartment. The Wnt reversal ([[discovery_ledger_current#DL-MOL-003 — Asse Wnt: direzione RISOLTA (WWOX-loss → IPER-attivazione) → leva = INIBIZIONE Wnt; ⚠️ litio CONTRO-indicato dal meccanismo|DL-MOL-003]]) and the redox
+   relevant compartment. The Wnt reversal ([[discovery_ledger_current#DL-MOL-003 — Wnt axis: direction RESOLVED (WWOX-loss → HYPER-activation) → lever = Wnt INHIBITION; ⚠️ lithium CONTRAINDICATED by the mechanism|DL-MOL-003]]) and the redox
    counter-direction ([[claim_registry_current#CLAIM 034]]) are the worked reasons.
 3. **`MECHANISM_TRANSFER_FIREWALL`** — a comparator model is not a read-across bench. P47T is not a
    bench for a buried SDR missense; G372R is a natural-variant comparator, not a validated negative
@@ -100,19 +100,19 @@ interest is not admission.
 | **M2** | **Network-state pathology** — spontaneous neocortical bursting, altered oscillatory organization, ↑phase–amplitude coupling; bursting **needs NMDAR activity** (the gap-junction half withdrawn 2026-09-27; NMDAR function not shown raised) | CLAIM 021 · CLAIM 002 | ✅ hyperexcitable | NMDAR activity (not shown raised); the connexin node is withdrawn pending occlusion |
 | **M3** | **GABAergic / PV-interneuron dysfunction** — ↓PV⁺ markers (−44% whole hippocampus) and **functionally reduced spontaneous inhibition** in L2/3 pyramidal neurons, against ↑GABAergic markers in organoids | CLAIM 005 · CLAIM 021 · [[meta_gaba_paradox_current]] | ⚠️ **NOT resolved** — see §2.3 | chloride gradient (NKCC1/KCC2) — *unmeasured* |
 | **M4** | **GSK3β de-repression** — WWOX is a **direct physical inhibitor** of GSK3β via an Axin-like docking motif at 388–407, L404 strictly required, S9-independent | CLAIM 016 · CLAIM 035 | ✅ loss → de-repression | GSK3β docking site (not the ATP pocket) |
-| **M5** | **Wnt/β-catenin hyperactivation** — WWOX sequesters DVL2 cytoplasmically; loss de-represses. In WWOX-KO cerebral organoids: nuclear β-catenin ~1.7×, WNT ligands / LEF1 / AXIN2 ↑, partially recovered by W-AAV | [[discovery_ledger_current#DL-MOL-003 — Asse Wnt: direzione RISOLTA (WWOX-loss → IPER-attivazione) → leva = INIBIZIONE Wnt; ⚠️ litio CONTRO-indicato dal meccanismo|DL-MOL-003]] · [[discovery_ledger_current#🎯 DL-MECH-034 — Il fenotipo Warburg è confermato **in tessuto neurale umano**: chiude il gap che indeboliva l'ipotesi chetogenica|DL-MECH-034]] · TX-004 | ✅ **hyper**-activation (a reversal of the first reading) | tankyrase / Wnt–β-catenin |
-| **M6** | **HIF1α → PDK1 → PDH block** — WWOX binds HIF1α **via WW1**; loss de-represses HIF1α in normoxia; PDK1, GLUT1, HK2, PKM2 measured up; OXPHOS↓/glycolysis↑ signature reproduced in **human** cerebral organoids | [[discovery_ledger_current#DL-MECH-020 — WWOX-loss induce un fenotipo Warburg-like via HIF1α: razionale meccanicistico WWOX-specifico per la dieta chetogenica|DL-MECH-020]] · [[discovery_ledger_current#DL-BIO-007 — Lattato sierico, glicemia e insulina come biomarcatori metabolici in vivo del deficit di WWOX|DL-BIO-007]] · [[discovery_ledger_current#🎯 DL-MECH-034 — Il fenotipo Warburg è confermato **in tessuto neurale umano**: chiude il gap che indeboliva l'ipotesi chetogenica|DL-MECH-034]] · CLAIM 009 | ✅ in model systems · ❌ **not in patients** (§5, N-06) | pyruvate entry into the TCA cycle |
+| **M5** | **Wnt/β-catenin hyperactivation** — WWOX sequesters DVL2 cytoplasmically; loss de-represses. In WWOX-KO cerebral organoids: nuclear β-catenin ~1.7×, WNT ligands / LEF1 / AXIN2 ↑, partially recovered by W-AAV | [[discovery_ledger_current#DL-MOL-003 — Wnt axis: direction RESOLVED (WWOX-loss → HYPER-activation) → lever = Wnt INHIBITION; ⚠️ lithium CONTRAINDICATED by the mechanism|DL-MOL-003]] · [[discovery_ledger_current#🎯 DL-MECH-034 — The Warburg phenotype is confirmed **in human neural tissue**: it closes the gap that weakened the ketogenic hypothesis|DL-MECH-034]] · TX-004 | ✅ **hyper**-activation (a reversal of the first reading) | tankyrase / Wnt–β-catenin |
+| **M6** | **HIF1α → PDK1 → PDH block** — WWOX binds HIF1α **via WW1**; loss de-represses HIF1α in normoxia; PDK1, GLUT1, HK2, PKM2 measured up; OXPHOS↓/glycolysis↑ signature reproduced in **human** cerebral organoids | [[discovery_ledger_current#DL-MECH-020 — WWOX loss induces a Warburg-like phenotype via HIF1α: a WWOX-specific mechanistic rationale for the ketogenic diet|DL-MECH-020]] · [[discovery_ledger_current#DL-BIO-007 — Serum lactate, glycaemia and insulin as in vivo metabolic biomarkers of WWOX deficiency|DL-BIO-007]] · [[discovery_ledger_current#🎯 DL-MECH-034 — The Warburg phenotype is confirmed **in human neural tissue**: it closes the gap that weakened the ketogenic hypothesis|DL-MECH-034]] · CLAIM 009 | ✅ in model systems · ❌ **not in patients** (§5, N-06) | pyruvate entry into the TCA cycle |
 | **M7** | **Allele-level protein failure (SDR missense class)** — normal transcript, protein not detected; severity tracks residual **function**, not abundance | CLAIM 019 · CLAIM 030 · HYP-08 | ⚠️ bottleneck unidentified (synthesis vs solubility vs turnover) | WWOX folding / turnover / function |
 | **M8** | **Splice-allele failure (canonical acceptor class)** — acceptor abolished (SpliceAI 0.96; MaxEntScan 7.28 → −0.67), cryptic acceptor gain at +8 | CLAIM 018 · [`variant_triage_rescuability.md`](variant_triage_rescuability.md) | ✅ null-like allele | the DNA base itself |
 | **M9** | **Myelination failure** — neuronal deletion → hypomyelination with OPCs present; **oligodendrocytes never transduced** by the rescuing vector, yet myelin improves | CLAIM 003 · CLAIM 004 | ✅ largely **secondary to the neuron** | the neuron, not the oligodendrocyte |
-| **M10** | **Neuroinflammation / glia** — ↑IBA1/GFAP area fraction; gliosis **reduced by neuron-restricted rescue** | CLAIM 005 · CLAIM 006 · [[discovery_ledger_current#DL-MECH-012 — WWOX è un *freno* del segnale infiammatorio: la sua perdita de-reprime microgliosi/astrogliosi e cascata citochinica (asse Aldaz, multi-tessuto)|DL-MECH-012]] | ✅ de-repressed, but **downstream** | IL-1β/NLRP3, NF-κB, microglia |
+| **M10** | **Neuroinflammation / glia** — ↑IBA1/GFAP area fraction; gliosis **reduced by neuron-restricted rescue** | CLAIM 005 · CLAIM 006 · [[discovery_ledger_current#DL-MECH-012 — WWOX is a *brake* on inflammatory signalling: its loss de-represses microgliosis/astrogliosis and the cytokine cascade (Aldaz axis, multi-tissue)|DL-MECH-012]] | ✅ de-repressed, but **downstream** | IL-1β/NLRP3, NF-κB, microglia |
 
 ### 2.2 Refused admission (biologically interesting, therapeutically not a target)
 
 - **mTOR / circuit signalling.** Explicitly named in the assignment, and it does **not** qualify. The
   only WWOX-specific measurement that touches mTOR is the WWOX-KO cerebral-organoid transcriptome,
   where **mTOR/EIF4EBP1 is DOWN and autophagy is DOWN**
-  ([[discovery_ledger_current#🎯 DL-MECH-034 — Il fenotipo Warburg è confermato **in tessuto neurale umano**: chiude il gap che indeboliva l'ipotesi chetogenica|DL-MECH-034]]). An mTOR inhibitor — the reflex repurposing move in
+  ([[discovery_ledger_current#🎯 DL-MECH-034 — The Warburg phenotype is confirmed **in human neural tissue**: it closes the gap that weakened the ketogenic hypothesis|DL-MECH-034]]). An mTOR inhibitor — the reflex repurposing move in
   genetic DEE, imported from TSC — would push the **same direction as the only directional datum**, which is a **non-locatored transcriptomic signal at n = 2/4** and is **not a measurement of mTORC1 signalling**. The only other
   WWOX record naming mTOR is `CORPUS-STUB-043` in the paper registry (an LPS lung-injury study),
   status `not_processed`: **nobody has read it, so it cannot carry a direction** and is not cited
@@ -124,7 +124,7 @@ interest is not admission.
 - **Senolytics.** CLAIM 010 is `background only` / `IPOTESI`, with no WWOX model and no CNS anchor.
 - **DNA-damage-response / ATM.** CLAIM 029 is `in observation` and structurally important, but the
   therapeutic direction is inverted for a developing brain: WWOX loss causes progenitor
-  proliferation **with** loss of the apoptotic checkpoint ([[discovery_ledger_current#DL-MOL-010 — Il banco per testare HYP-08 esiste già. Manca un solo reagente, e il genotipo di riferimento lo possiede.|DL-MOL-010]]) —
+  proliferation **with** loss of the apoptotic checkpoint ([[discovery_ledger_current#DL-MOL-010 — The bench to test HYP-08 already exists. Only one reagent is missing, and the reference genotype has it.|DL-MOL-010]]) —
   restoring checkpoint competence pharmacologically in a proliferative developmental compartment has
   no safe formulation.
 - **ECM / HYAL-2 / SMAD4.** CLAIM 027, explicitly *not promoted to a central pathway*.
@@ -143,7 +143,7 @@ chloride, NKCC1/KCC2, the GABA response itself, or GABA pharmacology
 
 "Depolarizing GABA" is therefore `IPOTESI` — the authors' reading of a marker pattern against the
 developmental literature — and **not** `DATO` of any WWOX study
-([[discovery_ledger_current#DL-MECH-035 — GABA depolarizzante negli organoidi WWOX-KO: perché gli antiepilettici standard sottoperformano|DL-MECH-035]]). Two further constraints bind:
+([[discovery_ledger_current#DL-MECH-035 — Depolarizing GABA in WWOX-KO organoids: why standard antiseizure drugs underperform|DL-MECH-035]]). Two further constraints bind:
 
 - **The systemic-null confounder.** That animal at P14–P18 is metabolically decompensated —
   hypoglycaemic, acidotic, uraemic, hypocalcaemic, leukopenic, anaemic (CLAIM 036). Hypoglycaemia and
@@ -253,10 +253,10 @@ open item in the file.**
 🔵 **Update 2026-10-29 (`BATCH_20261019_027`, `CC-20261029-INTEGRATOR-IT6-REGISTRIES-01`; IT6 P9 and P11; EXPLORATORY; the T1-for-d-APV-only scoring above is unchanged).** d-APV shows that the bursting NEEDS NMDAR activity, not that NMDAR function is raised: three readings fit it and are not ranked (NMDAR gain; permissive necessity in a network whose pyramidal neurons rest about 5.6 mV more depolarised and whose spontaneous inhibitory current amplitude is about half; an AMPAR-led drive), and no NMDAR-specific measurement exists in any Wwox system. The discriminating measurement is the isolated NMDAR current under voltage control (card `F04_nmdar_intervention_class`, step E1), not a drug arm: an AMPAR antagonist is expected to stop an NMDAR-dependent burst whichever reading is true, and a pore blocker is state-dependent (incubation solution 1.3 mM Mg2+, recording bath not stated). Extracellular magnesium as the physiological gate is a hypothesis (`HYP-20261029-01`, card `P11_magnesium_nmdar_gate`), not a node. The baseline burst rate is printed twice, 2.7-fold apart (CLAIM 021 wave note).
 
 **Human-genetics corroboration of the node:** GRIN2A — an NMDAR subunit — sits among the genes
-producing the same burst-suppression phenotype ([[discovery_ledger_current#DL-MECH-002 — GRIN2A nel cohort BS: corroborazione human-genetics del nodo NMDAR|DL-MECH-002]]).
+producing the same burst-suppression phenotype ([[discovery_ledger_current#DL-MECH-002 — GRIN2A in the BS cohort: human-genetics corroboration of the NMDAR node|DL-MECH-002]]).
 **Differential:** the same cohort logic assigns sodium-channel blockers to the Nav channelopathies
 (KCNQ2-GoF, SCN2A) and **not** to WWOX, whose node is different
-([[discovery_ledger_current#DL-REPO-001 — Na-channel blockers: leva per le channelopatie BS, NON per WWOX (differenziale terapeutico)|DL-REPO-001]]) — see §5, N-03.
+([[discovery_ledger_current#DL-REPO-001 — Na-channel blockers: a lever for BS channelopathies, NOT for WWOX (therapeutic differential)|DL-REPO-001]]) — see §5, N-03.
 
 ### CHAIN C — the GSK3β docking site (M4)
 
@@ -291,7 +291,7 @@ more readily with β1 than with β2**, and the source concludes that *"GSK-3 inh
 Axin-binding site in GSK-3 will preserve the beneficial effects of GSK-3β2 on axon growth"*. WWOX
 binds **precisely that site**. Tau is a **disfavoured** substrate for β2, and the discriminant is the
 C-terminal tail: an **ATP-competitive inhibitor cannot separate the isoforms; an Axin-site ligand
-can** ([[discovery_ledger_current#DL-MECH-067 — 🔑 WWOX lega **il sito di Axin**, ed è quindi la classe di inibitore che la letteratura raccomanda per **risparmiare** l'isoforma neuronale|DL-MECH-067]], [[discovery_ledger_current#DL-MECH-068 — 🔑 **tau è un substrato SFAVORITO per β2**, e il discrimine è la coda C-terminale: un inibitore ATP-competitivo **non può** separare le isoforme, un ligando del sito di Axin sì|DL-MECH-068]]). This is
+can** ([[discovery_ledger_current#DL-MECH-067 — 🔑 WWOX binds **the Axin site**, and is therefore the class of inhibitor that the literature recommends for **sparing** the neuronal isoform|DL-MECH-067]], [[discovery_ledger_current#DL-MECH-068 — 🔑 **tau is a DISFAVOURED substrate for β2**, and the discriminator is the C-terminal tail: an ATP-competitive inhibitor **cannot** separate the isoforms, an Axin-site ligand can|DL-MECH-068]]). This is
 **isoform** selectivity, not substrate selectivity — a different claim from the rejected one, and it
 is the most interesting open therapeutic hypothesis on this axis (§7, NEW_HYPOTHESES H-1).
 
@@ -309,14 +309,14 @@ WWOX sequesters DVL2 in the cytoplasm                   [multi-source, oncologic
 
 ⚠️ **The reversal is the finding.** Lithium was the first-named candidate on this axis and is
 **mechanistically contra-indicated here**: lithium stabilizes β-catenin and therefore *activates*
-Wnt, worsening a hyperactivation ([[discovery_ledger_current#DL-MOL-003 — Asse Wnt: direzione RISOLTA (WWOX-loss → IPER-attivazione) → leva = INIBIZIONE Wnt; ⚠️ litio CONTRO-indicato dal meccanismo|DL-MOL-003]]). Lithium is thus
+Wnt, worsening a hyperactivation ([[discovery_ledger_current#DL-MOL-003 — Wnt axis: direction RESOLVED (WWOX-loss → HYPER-activation) → lever = Wnt INHIBITION; ⚠️ lithium CONTRAINDICATED by the mechanism|DL-MOL-003]]). Lithium is thus
 directionally conflicted **across two admitted axes at once** — a plausible GSK3β rationale on M4, a
 harmful direction on M5. **A single compound cannot be scored on its best axis.**
 
 ⚠️ **Allele-level consequence.** WWOX's anti-Wnt function is **WW-scaffold** (DVL2 sequestration),
-not enzymatic ([[discovery_ledger_current#DL-MECH-008 — La funzione anti-Wnt di WWOX è WW-scaffold (sequestro DVL2), non enzimatica → potenzialmente *risparmiata* dalla variante SDR del genotipo di riferimento|DL-MECH-008]]) — so an SDR-domain missense may leave this
+not enzymatic ([[discovery_ledger_current#DL-MECH-008 — The anti-Wnt function of WWOX is WW-scaffold (DVL2 sequestration), not enzymatic → potentially *spared* by the SDR variant of the reference genotype|DL-MECH-008]]) — so an SDR-domain missense may leave this
 axis **partially preserved**, while a null allele does not. The same logic applies to M6: WWOX binds
-HIF1α **via WW1**, not the SDR ([[discovery_ledger_current#DL-MECH-028 — WWOX lega HIF1α via **WW1**, non via SDR: l'asse metabolico potrebbe essere parzialmente preservato in Q230P|DL-MECH-028]]). **Downstream levers are
+HIF1α **via WW1**, not the SDR ([[discovery_ledger_current#DL-MECH-028 — WWOX binds HIF1α via **WW1**, not via SDR: the metabolic axis may be partially preserved in Q230P|DL-MECH-028]]). **Downstream levers are
 not uniformly genotype-agnostic**; only gene addition is.
 
 ### CHAIN E — the metabolic bypass (M6)
@@ -353,13 +353,13 @@ WWOX loss
   uric acid, homocysteine, plasma amino acids, urinary organic acids, transferrin isoforms — normal;
   a complete metabolic and mitochondrial screen including muscle biopsy — normal; MRS — normal. The
   single outlier (cerebral lactate *"extremely low"*, the opposite of the Warburg prediction) carries
-  a confounding second variant in HSPG2 ([[discovery_ledger_current#DL-BIO-009 — Il metabolismo umano nel deficit di WWOX è, per quanto misurato, **normale**. Il modello murino non si trasferisce.|DL-BIO-009]],
-  [[discovery_ledger_current#⚠️ DL-BIO-008 — Contraddizione sul lattato: alto nel siero del topo, **"extremely low" nell'MRS cerebrale umana**|DL-BIO-008]]). **Do not look for confirmation in blood: it has been
+  a confounding second variant in HSPG2 ([[discovery_ledger_current#DL-BIO-009 — Human metabolism in WWOX deficiency is, as far as measured, **normal**. The mouse model does not transfer.|DL-BIO-009]],
+  [[discovery_ledger_current#⚠️ DL-BIO-008 — Lactate contradiction: high in mouse serum, **"extremely low" in human brain MRS**|DL-BIO-008]]). **Do not look for confirmation in blood: it has been
   looked for and, in the cases reported, it is normal (count: see N-06).**
 - **The real-world continuation signal runs against the rationale.** Ketogenic diet was tried in 3
   WWOX-DEE patients and continued in 1; cannabidiol was continued in 4/4 who started it. In a severe
   WOREE case the ketogenic diet is listed among the *ineffective* interventions alongside eleven
-  drugs and three ACTH cycles ([[discovery_ledger_current#DL-MOL-007 — Fallimento sistematico degli ASM sintomatici in WOREE severo → priorità alle leve disease-modifying|DL-MOL-007]]).
+  drugs and three ACTH cycles ([[discovery_ledger_current#DL-MOL-007 — Systematic failure of symptomatic ASMs in severe WOREE → priority to disease-modifying levers|DL-MOL-007]]).
 
 🔵 **Update 2026-10-29 (IT5 P7 systems comparison and P9 card I01; COMPUTATIONAL_RESULT at transcript level, exploratory; not flux, activity or rescue).** The middle link "PDK1 up" has no transcript support in either human neural system held: PDK1 is lower **in sign only** in the knockout organoid (-0.39) and in the shRNA-silenced progenitor library (-0.67; one library per arm), both inside their single-gene null (p about 0.30 and 0.49), and HIF1A mRNA is flat in both; the finding is the absence of support, not a demonstrated decrease. The PDK transcript is higher in Wwox-null mouse fibroblasts and in a human knockout fibroblast line, so its sign depends on cell type; the "PDK1 up" prediction is not to be carried into a neural argument. LDHA and a HIF-type glycolysis subset are higher in both neural systems; the broader glycolysis panel is not distinguishable from chance in the progenitor library. A PDH restraint is documented after chemoconvulsant status epilepticus in two non-WWOX models (seizure, injury, neuron loss and drug exposure are not separable in either; the rat datum is protein and phospho-protein level at one week, not activity; the mouse source is abstract level), so a restraint found in a seizing WWOX-DEE brain would not by itself be WWOX-dependent: a competing explanation that applies to every lever on the PDH axis, this diet included.
 
@@ -400,7 +400,7 @@ an answer ([`proteostasis_rationale.md`](proteostasis_rationale.md) §2).
 clamping that region risks **rescuing abundance while abolishing function** — the "stable but inert"
 trap, with an experimentally identified victim function (working model, *SDR-domain function is
 measurable*). In WWOX, **stability and function are in structural tension: stability is bought with
-occlusion** ([[discovery_ledger_current#DL-MECH-049 — In WWOX **stabilità e funzione sono forse in TENSIONE STRUTTURALE**: WW2 stabilizza WW1 (lavori precedenti) e nella MD senza ligando ne copre in parte il solco (Fig 9, simulazione non verificata sperimentalmente); l'affinità misurata per otto peptidi PPXY è maggiore con WW2 presente. Vincolo di progetto ipotetico per uno stabilizzatore di Q230P.|DL-MECH-049]]).
+occlusion** ([[discovery_ledger_current#DL-MECH-049 — In WWOX **stability and function may be in STRUCTURAL TENSION**: WW2 stabilizes WW1 (earlier work) and in the ligand-free MD partly covers its groove (Fig 9, simulation not experimentally verified); the measured affinity for eight PPXY peptides is higher with WW2 present. Hypothetical design constraint for a Q230P stabilizer.|DL-MECH-049]]).
 
 **Chain G (canonical splice-acceptor worked example, c.1057-2A>G):**
 ```
@@ -425,7 +425,7 @@ fatal for a disease requiring 100% — **may here be enough**.
 ⚠️ **Honesty about the strength of this verdict:** it rests on mechanistic reasoning and standard SSO
 biology. **No systematic counterexample search was performed.** Status is `stress-tested`, **not**
 `refuted`; formal demotion of TX-001 requires an external reviewer or a dedicated bibliographic
-search ([[discovery_ledger_current#DL-MOL-013 — VERDETTO sulla tesi ASO: **regge**, con una via RNA che non avevo considerato|DL-MOL-013]]). **No sequence has been designed. This is not
+search ([[discovery_ledger_current#DL-MOL-013 — VERDICT on the ASO thesis: **it holds**, with an RNA route I had not considered|DL-MOL-013]]). **No sequence has been designed. This is not
 clinical design.**
 
 *Dated note, 2026-11-25 (IT, ADV-257):* the statement above that no systematic counterexample search was performed is now out of date. A pre-registered search (two databases, six formulations) found one report at an AG-destroyed acceptor, SLC26A4 c.919-2A>G (identified in the ADV-257 result): an antisense oligonucleotide against an intronic silencer raised residual full-length splicing in patient cells (31 to 67% and 21.5 to 61.5%); it does not rebuild the AG, and residual use of the mutated site existed before treatment. No exclusion of RNA routes by a primary source was found. Whether c.1057-2A>G keeps any residual correct product is unmeasured. Result: `drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv257_20261125/RESULT_ADV257_IT_20261125.md`.
@@ -434,7 +434,7 @@ clinical design.**
 RT-qPCR quantifies **exon 8→exon 9 junction** transcripts against **core (exons 4–6)** transcripts
 (ratio ~67%, intra-line r=0.68) — the very junction an acceptor-class allele destroys. It supplies
 both a **state biomarker** for the allele and an **efficacy endpoint** for any correction
-([[discovery_ledger_current#DL-BIO-003 — Assay qPCR region-specifico esone 8–9 vs core (esoni 4–6): misura diretta dell'effetto dell'allele di sito accettore|DL-BIO-003]], HYP-20260709-06). Requires junction-spanning primers plus
+([[discovery_ledger_current#DL-BIO-003 — Region-specific qPCR assay exon 8–9 vs core (exons 4–6): direct measurement of the effect of the acceptor-site allele|DL-BIO-003]], HYP-20260709-06). Requires junction-spanning primers plus
 an NMD block (cycloheximide/SMG1i) to unmask the degraded transcript.
 
 ---
@@ -658,7 +658,7 @@ cannot be ranked at all until one measurement exists.
 | **TARGET** | the pathogenic base — restoring the invariant AG acceptor |
 | **MECHANISM** | rebuilds the acceptor destroyed by the variant; the only route that returns the wild-type transcript |
 | **EVIDENCE_LEVEL** | **T6** for WWOX; **T5/T4** for the modality in other genetic disease |
-| **WWOX_DIRECT_EVIDENCE** | none. The **mechanistic exclusion** of every alternative RNA route is the contribution *[2026-11-25, IT ADV-257: no primary source excludes them; one oligonucleotide route is reported at an AG-destroyed acceptor (SLC26A4 c.919-2A>G, identified in the ADV-257 result), conditional on residual use of the mutated site; see the dated note under R-08]* ([[discovery_ledger_current#DL-MOL-013 — VERDETTO sulla tesi ASO: **regge**, con una via RNA che non avevo considerato|DL-MOL-013]]) |
+| **WWOX_DIRECT_EVIDENCE** | none. The **mechanistic exclusion** of every alternative RNA route is the contribution *[2026-11-25, IT ADV-257: no primary source excludes them; one oligonucleotide route is reported at an AG-destroyed acceptor (SLC26A4 c.919-2A>G, identified in the ADV-257 result), conditional on residual use of the mutated site; see the dated note under R-08]* ([[discovery_ledger_current#DL-MOL-013 — VERDICT on the ASO thesis: **it holds**, with an RNA route I had not considered|DL-MOL-013]]) |
 | **NEAR_DISEASE_EVIDENCE** | base/prime editing is advancing in other monogenic diseases; CNS delivery is the shared bottleneck |
 | **HUMAN_USE_STATUS** | investigational |
 | **CLINICAL_MATURITY** | low; **CNS delivery immature**; prime-editor cargo exceeds single-AAV capacity |
@@ -1365,7 +1365,7 @@ Ordered by *information gained per unit cost*, not by ambition.
   simultaneously a **state biomarker** for an acceptor-class allele and the **efficacy endpoint** for
   any correction of it. Without a molecular endpoint no correction is testable; this supplies one that
   already exists and is validated in another context.
-- **H-5 — NMD efficiency may itself be WWOX-dependent** ([[discovery_ledger_current#DL-MECH-069 — 🔑 L'efficienza dell'NMD potrebbe essere **WWOX-dipendente**, e questo tocca sia l'allele di sito accettore sia l'esperimento disegnato per caratterizzarlo|DL-MECH-069]]),
+- **H-5 — NMD efficiency may itself be WWOX-dependent** ([[discovery_ledger_current#DL-MECH-069 — 🔑 NMD efficiency may be **WWOX-dependent**, and this touches both the acceptor-site allele and the experiment designed to characterize it|DL-MECH-069]]),
   which would touch **both** the acceptor allele's fate **and** the design of the very experiment
   meant to characterize it. If it holds, the NMD-block control in E-4 is not a control but a variable.
 
