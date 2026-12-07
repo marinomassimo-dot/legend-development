@@ -76,10 +76,11 @@ ANNOTATION_CAP = 10    # measured 2026-12-07 on runs 3650, 3660 and 3669: exactl
 def failing_tests(run_id: int, repo: str, fetch=fetch_json) -> list[str]:
     """2026-11-21 (HE): the names of the failing suites and tests of one red run, WITHOUT a login. The log needs one (403) and the artifact needs one, but the Regression-tests step of the workflow repeats its failing
     suites and assertion lines as annotations titled `release regression`, and the check-runs API serves annotations to anyone (IT30). Two requests, read-only: the jobs of the run, then the annotations of each failed job.
-    Each line is cut at 170 characters (an assertion line can carry a whole page). GitHub keeps ANNOTATION_CAP error annotations per step, so a list that long may be incomplete: the complete list of failed
-    suites is the runner's `failed suites` notice (from 2026-12-07), printed first; without it a full list says it is cut."""
+    Each line is cut at 170 characters (an assertion line can carry a whole page). GitHub keeps ANNOTATION_CAP error annotations per step, so a list that long is cut: the complete lists are the runner's
+    `failed suites` and `failed tests` notices (from 2026-12-07), printed first. A full list always ends with a line saying what may be missing."""
     out: list[str] = []
     complete: list[str] = []
+    tests: list[str] = []
     for job in fetch(f"https://api.github.com/repos/{repo}/actions/runs/{run_id}/jobs").get("jobs", []):
         if job.get("conclusion") != "failure":
             continue
@@ -88,9 +89,18 @@ def failing_tests(run_id: int, repo: str, fetch=fetch_json) -> list[str]:
                 out.append(" ".join(str(note.get("message", "")).split())[:170])
             elif note.get("title") == "failed suites":
                 complete += [f"failed suite: {name}" for name in str(note.get("message", "")).split("; ")[1:]]
-    if not complete and len(out) >= ANNOTATION_CAP:
-        out.append(f"INCOMPLETE: GitHub keeps {ANNOTATION_CAP} error lines per step; more suites may have failed than are named here")
-    return complete + out
+            elif note.get("title") == "failed tests":
+                head, *names = str(note.get("message", "")).split("; ")
+                tests += [f"failed test: {name}" for name in names] + ([f"failed tests: {head}"] if "named" in head else [])
+    if len(out) >= ANNOTATION_CAP:
+        kept = f"GitHub keeps {ANNOTATION_CAP} error lines per step"
+        if tests:
+            out.append(f"CUT: {kept}; assertion lines may be missing, the failed tests named above are the runner's own list")
+        elif complete:
+            out.append(f"CUT: {kept}; the failed suites above are complete, more tests may have failed than the lines name")
+        else:
+            out.append(f"INCOMPLETE: {kept}; more suites may have failed than are named here")
+    return complete + tests + out
 
 
 def suite_times(runs: list[dict], repo: str, fetch=fetch_json) -> list[str]:
