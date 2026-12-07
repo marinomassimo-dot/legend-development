@@ -287,7 +287,7 @@ def accepted_strings(pattern: str) -> set:
                     part |= grown
             elif name in ("CATEGORY", "ANY"):
                 part = {"1" if str(value).endswith("DIGIT") else "x"}
-            elif name in ("AT", "ASSERT_NOT"):
+            elif name in ("AT", "ASSERT", "ASSERT_NOT"):
                 part = {""}
             else:
                 raise AssertionError(f"pattern part not expanded: {name}")
@@ -658,6 +658,20 @@ class GateTests(unittest.TestCase):
         self.assertIn("Also line(s) 3.", message("Q230P was assayed.\n\nA girl came.\n"))
         many = "".join(f"A girl, Q230P ({n}).\n\n" for n in range(12))
         self.assertIn("Also line(s) " + ", ".join(str(1 + 2 * n) for n in range(1, 12)) + ".", message(many))
+
+    def test_person_words_and_ages_in_four_more_languages(self) -> None:
+        review = ("REVIEW", "DESCRIBED_INDIVIDUAL_NEAR_ALLELE")
+        listed = ("La ragazza", "Il bimbo", "La nostra piccola", "Ha venti mesi", "Ha 7 anni", "Di tre anni",
+                  "El muchacho", "La pequeña", "Tiene quince meses", "De cuatro años",
+                  "Ein Kleinkind", "Der Schüler", "DIE SCHÜLERIN", "DER JUNGE", "Der Jugendliche", "Neun Monate alt", "6 Jahre alt",
+                  "Ein dreijähriges", "La gamine", "L'écolier", "Une tout-petite", "De 5 ans", "A onze mois")
+        for words in listed:
+            with self.subTest(words=words):
+                self.assertIn(review, self.found(f"{words}: Q230P."))
+        for words in ("Un piccolo studio", "Das junge Gewebe", "5 Wochen alte Mäuse", "La petite molécule", "Pochi anni fa",
+                      "Zwei Jahre später"):
+            with self.subTest(words=words):
+                self.assertEqual(set(), self.found(f"{words}: Q230P."))
 
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).

@@ -1197,15 +1197,29 @@ def both_vocabularies(text: str, rel: str, may, has, search_all: bool, line_of) 
 # from any reference allele, one more than 350 characters from it (the distance the parental rule uses), groups
 # ("children", "patients"), sex or family words alone, and animal ages.
 _AGE_NUMBER = r"(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)"
+# Privacy stage 5.3 (2026-12-07, ADV after ADV-596): ages written as words, and person nouns, in four more languages.
+_NUMBER_IT = (r"(?:\d+|uno?|una|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|tredici|quattordici|quindici|"
+              r"sedici|diciassette|diciotto|diciannove|venti|ventiquattro|trenta|trentasei)")
+_NUMBER_ES = (r"(?:\d+|uno?|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieciséis|"
+              r"diecisiete|dieciocho|diecinueve|veinte|veinticuatro|treinta)")
+_NUMBER_DE = (r"(?:\d+|eine?[mn]?|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|dreizehn|vierzehn|fünfzehn|"
+              r"sechzehn|siebzehn|achtzehn|neunzehn|zwanzig|vierundzwanzig|dreißig)")
+_NUMBER_FR = (r"(?:\d+|une?|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|dix-sept|"
+              r"dix-huit|dix-neuf|vingt|vingt-quatre|trente)")
 DESCRIBED_INDIVIDUAL = quicker(re.compile(
     r"(?i)\b(?:son|daughter|brothers?|sisters?|siblings?|twins?|boy|girl|baby|toddler|infant|newborn|child|kid|"
     r"figli[oa]|fratell[oi]|sorell[ae]|gemell[oiae]|bambin[oa]|neonat[oa]|hij[oa]|herman[oa]s?|niñ[oa]|bebé|"
     r"(?-i:Sohn|SOHN|Tochter|TOCHTER|Bruder|BRUDER|Brüder|Schwester[n]?|SCHWESTER|Geschwister|GESCHWISTER|Zwilling[e]?|Kind|KIND|"
-    r"Säugling|Mädchen|MÄDCHEN|Junge)|fils|fille|fillette|frères?|sœurs?|soeurs?|jumeaux|jumelles|enfant|nourrisson|garçon|bébé|"
+    r"Säugling|Mädchen|MÄDCHEN|Junge|JUNGE|Kleinkind(?:es)?|KLEINKIND|Schulkind|SCHULKIND|Schüler(?:in)?|SCHÜLER(?:IN)?|"
+    r"Knabe|KNABE|Jugendliche[rn]?|JUGENDLICHE[RN]?|Neugeborene[rns]?)|"
+    r"ragazz(?:in)?[oaie]|bimb[oaie]|(?:il|la|nostr[oa]|mi[oa]) piccol[oa](?=\s*[,:;.(])|chic[oa]s?|muchach[oa]s?|"
+    r"(?:el|la) pequeñ[oa](?=\s*[,:;.(])|tout[- ]petite?|écoli(?:er|ère)|gamine?|fils|fille|fillette|frères?|sœurs?|soeurs?|jumeaux|jumelles|enfant|nourrisson|garçon|bébé|"
     r"(?-i:[Hh]e|[Ss]he|him|his|hers|[Hh]er|SHE|HIS|HER)|"
     rf"(?:{_AGE_NUMBER}[- ](?:year|month|week|day)s?[- ]old|(?:years?|months?|weeks?) old|aged \d+)"
     r"(?![- ](?:mice|mouse|rats?|animals?|larvae|zebrafish|flies|cultures?|cells?|organoids?))|"
-    r"di \d+ (?:anni|mesi)|(?:anni|mesi) di (?:età|vita)|de \d+ (?:años|meses)|\d+[- ]?(?:jährig|monatig)\w*|âgée? de \d+)\b"
+    r"di \d+ (?:anni|mesi)|(?:anni|mesi) di (?:età|vita)|de \d+ (?:años|meses)|\d+[- ]?(?:jährig|monatig)\w*|âgée? de \d+|"
+    rf"(?:di|ha) {_NUMBER_IT} (?:ann[oi]|mes[ei])|(?:de|tiene) {_NUMBER_ES} (?:años?|mes(?:es)?)|"
+    rf"{_NUMBER_DE} (?:Jahre?|Monate?|Wochen?) alt|{_NUMBER_DE}[- ]?(?:jährig|monatig)\w*|(?:de|a) {_NUMBER_FR} (?:ans?|mois))\b"
 ))
 DESCRIBED_REACH = 350
 
@@ -1478,7 +1492,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "8170ae1153a16b78be71adac8ce42c7a9aaca9c0484ad47ebac0bf9fca394155"
+GUARDS_WRITTEN_FOR = "5e79ee702a1fddcb7acd71ef6de6348d9d92d2b78393bb2823b938d52be496ca"
 
 
 def scan_source_digest() -> str:
