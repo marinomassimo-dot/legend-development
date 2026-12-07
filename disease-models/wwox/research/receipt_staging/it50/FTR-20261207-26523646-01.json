@@ -1,0 +1,40 @@
+{
+ "analysis_at": "2026-12-07T11:30:00Z",
+ "analysis_time_precision": "minute",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "read",
+  "methods": "read",
+  "results": "read",
+  "discussion": "read",
+  "limitations": "read",
+  "figures": "not_read",
+  "tables": "read",
+  "supplementary": "not_read",
+  "references": "not_read"
+ },
+ "event_at": "2026-12-07T11:55:00Z",
+ "event_id": "FTR-20261207-26523646-01",
+ "evidence_basis": [
+  "Full article text and figure legends read through PubMed Central; figure images not viewed. Gene rows taken from the PRIDE PXD001250 MaxQuant protein tables and from supplementary table 3; the other supplementary tables were opened for headers only.",
+  "verbatim_locator | proposition: acutely isolated neurons are progenitors | Results, acutely isolated cell types | \"PSA-NCAM+ neuronal progenitors from P8 mice\"",
+  "verbatim_locator | proposition: identifications are transferred between runs | Online Methods, MS data analysis | \"peptide identification were transferred based on accurate mass and retention times\""
+ ],
+ "evidence_depth": "partial_fulltext_read",
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/pdk_protein_it50_20261207/RESULT_IT44Q05_IT_20261207.md",
+  "disease-models/wwox/research/drug_repurposing/pdk_protein_it50_20261207/values_per_sample.tsv",
+  "disease-models/wwox/research/drug_repurposing/pdk_protein_it50_20261207/pdk_ibaq_shares.tsv"
+ ],
+ "prior_receipt": "FTR-20261110-26523646-97",
+ "record_kind": "contemporaneous_receipt",
+ "reread_reason": "inadequate_prior_coverage",
+ "source_fingerprint": null,
+ "source_kind": "fulltext_remote",
+ "source_locator": "PubMed Central text of PMC7116867 through the PubMed connector; publisher supplementary files and PRIDE PXD001250 over plain HTTPS on 2026-12-07; checksums in the package, bytes not committed",
+ "study_id": {
+  "doi": "10.1038/nn.4160",
+  "pmid": "26523646"
+ },
+ "workflow": "IT44-Q05 (it_50). Staged, not recorded: the ledger of the unlanded translation branch is ahead of main, so a record on main would break its chain; record after that branch lands."
+}
