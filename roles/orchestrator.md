@@ -4,7 +4,7 @@ actor_id: orchestrator
 governance_version: 3.1.1
 session_home: the repository root checkout — where this actor's chat is opened and stays. It is
   a location and nothing more: it confers no ACTOR_ID and no write authority, and it is not a
-  work surface. FROZEN body §8, "Orchestrator vive nella chat grafica associata a <REPO_ROOT>"
+  work surface. FROZEN body §8, "The Orchestrator’s session is the graphical chat associated with <REPO_ROOT>"
 worktree: orchestrator
 canonical_batch_surface: the repository root checkout — CANONICAL_BATCH_COMMIT only, inside a
   batch window only. It is an execution surface, never this actor's WORK surface and never
@@ -101,14 +101,14 @@ section names the fourth concept in order to deny it a field:
 
 ```
 SESSION HOME              the repository root checkout — where the chat is opened and stays
-                          FROZEN body §8, "Orchestrator vive nella chat grafica associata a
-                          <REPO_ROOT>"; §0.2, "la stessa chat viene promossa". A LOCATION.
+                          FROZEN body §8, "The Orchestrator’s session is the graphical chat associated with
+                          <REPO_ROOT>"; §0.2, "the same chat is promoted". A LOCATION.
                           It confers no identity and no authority — §8 says that too
 ACTOR WORK SURFACE        the `orchestrator` worktree, branch `orchestrator`
-                          where WORK_COMMIT happens — Annex D.1 and body §11, "ogni attore,
-                          PROPRIO worktree/branch". Provisioned after promotion, not at bootstrap
+                          where WORK_COMMIT happens — Annex D.1 and body §11, "each actor,
+                          on their own worktree or branch". Provisioned after promotion, not at bootstrap
 CANONICAL BATCH SURFACE   the repository root checkout, branch `main`, batch window only
-                          where CANONICAL_BATCH_COMMIT happens — Annex D.1, "solo Orchestrator,
+                          where CANONICAL_BATCH_COMMIT happens — Annex D.1, "Orchestrator only,
                           root, gate 0–5". The same directory as SESSION HOME, a different
                           concept, and reserved to that one purpose
 ROUTING / DISCOVERY       no filesystem attribute. There is none, and this contract declines to

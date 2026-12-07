@@ -171,8 +171,8 @@ reported without reinterpretation; that it is **limited to the Orchestrator's re
 that authority, the canonical commit, the lease and the gates are all unchanged; and that the
 candidate **does not self-adopt** the divergence.
 
-> **La divergenza è stata giudicata tecnicamente coerente e revisionabile, ma la sua adozione
-> resta una decisione separata dell'operatore.**
+> **The review found the divergence technically coherent and reviewable. The decision to adopt it
+> remains with the operator.**
 
 🔴 **What this ACCEPT is, exactly.** It concerns **the technical correctness of the candidate under
 Option B** and nothing else. It records **no** adoption of the divergence, **no** operational
@@ -220,9 +220,9 @@ acceptance_is_not_adoption: true          ← preserved
 
 ### The trigger, verbatim
 
-> **L'adozione di C-9 sarà riesaminata dopo il completamento della sequenza:
+> **Review adoption of C-9 after completing the sequence
 > HASHDET → P51C9 → ORCHWT
-> e dopo il raggiungimento dello stato ACTIVE_ORCHESTRATOR.**
+> and after reaching ACTIVE_ORCHESTRATOR.**
 
 **Rationale, as given.** Adopting now, while MAJOR candidates are still in transition, would
 introduce a new governance while the previous one is still being validated.
@@ -331,11 +331,10 @@ ruling:
 - **Mirror** keeps identification of the evidence events that require review;
 - **Orchestrator** holds the authority to apply the capability state transition.
 
-### Sunset clause, verbatim
+### Sunset clause (English translation)
 
-> **Questa decisione non costituisce adozione di C-9. Il presente ruling decade automaticamente al
-> momento dell'adozione di C-9, quando la relativa norma sarà assorbita nel documento governance
-> adottato.**
+> **This decision leaves C-9 pending. The ruling expires automatically if C-9 is adopted,
+> at which point the adopted governance document incorporates the relevant rule.**
 
 **Rationale, as given.** It avoids the ambiguous state *"C-9 not adopted, but one of its clauses is
 already in force"*, and keeps three things apart that are easy to collapse: acceptance of the
@@ -736,7 +735,7 @@ four and Scientist's six are not load-bearing, and the evidence is behavioural: 
 preparing three candidates nor Mirror reviewing them was blocked by their being `UNVERIFIED`.
 
 🔴 **This is a deviation and must be ratified, not assumed.** Verified verbatim at
-`annex_i_bootstrap_deployment.md:38` — *"9. condizioni PASS → acquisizione ORCHESTRATOR_LEASE
+`annex_i_bootstrap_deployment.md:38` — *"9. PASS conditions → acquire ORCHESTRATOR_LEASE
 (I.3)"*. The conditions are steps 3–8 **entire**. A three-capability L2 is a narrower reading than
 the text licenses. Available, but not free.
 
@@ -776,7 +775,7 @@ recorded; its arithmetic is `UNVERIFIED` by me.*
 > capability qualification or bootstrap smoke, so L2 is not intrinsically `HUMAN_REQUIRED`. But one
 > row is adjacent and must be quoted rather than summarised away:
 >
-> `| Chat/window chiusa | gli altri continuano | sì, per rebootstrap se necessario |`
+> `| Chat/window closed | others continue | yes, to rebootstrap if needed |`
 >
 > Its trigger is a closed chat, not a capability check — so it does not make L2 qualification
 > human-required. Its *consequence*, however, names rebootstrap, and a rebootstrap contains the
@@ -793,8 +792,7 @@ it moves `main` and voids `HASHDET`'s approval.
 
 The proposal is `deployment/local_instance.md`, derived from I.5's class assignment. **Plan verified
 both load-bearing facts:** I.5 assigns `REPO_ROOT · WORKTREE_ROOT · INTERACTION_PROFILE ·
-RUNTIME_INSTANCE_ID · SESSION_REFS correnti` to the LOCAL RUNTIME INSTANCE and states *"Nessun path
-assoluto nella governance"*; and `git check-ignore -v` confirms `.gitignore:49 →
+RUNTIME_INSTANCE_ID · current SESSION_REFS` to the LOCAL RUNTIME INSTANCE and states *"Governance contains no absolute filesystem paths"*; and `git check-ignore -v` confirms `.gitignore:49 →
 deployment/local_instance.md`. The path satisfies all three constraints and discharges G3, never
 created.
 

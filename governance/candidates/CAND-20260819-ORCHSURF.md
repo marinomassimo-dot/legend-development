@@ -320,7 +320,7 @@ ADDED AT REVISION 3       the governance BODY named as the first and highest sou
 
 ```
 WORK_COMMIT              ogni attore, proprio branch — obbligatorio, non canonico
-CANONICAL_BATCH_COMMIT   solo Orchestrator, root, gate 0–5
+CANONICAL_BATCH_COMMIT   Orchestrator only, in root, gates 0–5
 ```
 
 `governance/annex_d_commit_batch.md` is `status: FROZEN`, `normative: yes`, and sits at rank 1 of
@@ -397,10 +397,10 @@ reading that would save the sentence requires the act it forbids.
 reads, verbatim:
 
 ```
-1.  prima chat in <REPO_ROOT> → CLAUDE.md → nessun lease ACTIVE → BOOTSTRAP_MODE
-4.  crea/verifica worktree: lettore, lettore-b, lettore-c, evidence-index, mirror
-6.  presenta all'operatore la LISTA ESATTA delle 5 chat da aprire (path per ACTOR_ID)
-9.  condizioni PASS → acquisizione ORCHESTRATOR_LEASE (I.3)
+1.  first chat in <REPO_ROOT> → CLAUDE.md → no ACTIVE lease → BOOTSTRAP_MODE
+4.  create or verify worktrees: lettore, lettore-b, lettore-c, evidence-index, mirror
+6.  give the operator the EXACT LIST of 5 chats to open (path per ACTOR_ID)
+9.  PASS conditions → acquire ORCHESTRATOR_LEASE (I.3)
 10. ORCHESTRATOR_REGISTRATION durevole → ACTIVE_ORCHESTRATOR → governance ordinaria
 ```
 
@@ -517,15 +517,15 @@ claim revision 2 made in four places.** `governance/GOVERNANCE_v3.1.1.md` is `st
 from. It reads, verbatim:
 
 ```
-§ 0.2  "La prima chat aperta in <REPO_ROOT> NON è Orchestrator per il fatto di trovarsi lì:
-        BOOTSTRAP_CONTROLLER → qualificazione → ORCHESTRATOR_LEASE acquisito → ACTIVE_ORCHESTRATOR
-        La stessa chat viene promossa; non servono due chat root."
+§ 0.2  "The first chat opened in <REPO_ROOT> gains no Orchestrator authority by being there:
+        BOOTSTRAP_CONTROLLER → qualification → acquire ORCHESTRATOR_LEASE → ACTIVE_ORCHESTRATOR
+        The same chat is promoted. One root chat suffices."
 
-§ 0.4  "il Controller ... presenta all'operatore la lista esatta delle chat da aprire ... e SOLO
-        a condizioni superate acquisisce il lease e diventa ACTIVE_ORCHESTRATOR."
+§ 0.4  "the Controller ... gives the operator the exact list of chats to open ... and acquires
+        the lease and becomes ACTIVE_ORCHESTRATOR only when conditions pass."
 
-§ 47   10. operatore apre le cinque chat restanti
-       14. promozione: BOOTSTRAP_CONTROLLER → ACTIVE_ORCHESTRATOR (lease ACTIVE)
+§ 47   10. the operator opens the five remaining chats
+       14. promotion: BOOTSTRAP_CONTROLLER → ACTIVE_ORCHESTRATOR (lease ACTIVE)
 ```
 
 **`BOOTSTRAP.md`'s deleted sentence was a translation of § 0.2.** Mirror quoted *"The same chat is

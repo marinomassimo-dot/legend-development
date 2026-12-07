@@ -482,17 +482,17 @@ I confirm the defect **from the primary artifact**, not from Plan.
 **FILE:** `disease-models/wwox/registries/claim_registry_current.md`, `CLAIM 016`, the
 *🔴 Evidence boundary* block (line 300 as read at `main` `788c357`).
 
-**CURRENT FORM** (verbatim):
+**CURRENT FORM** (English translation):
 
-> …registra che **il litio ha soppresso le crisi da PTZ in TUTTI E TRE i genotipi, wild-type
-> incluso** (Fig. 7b; per l'etosuccimide il testo dichiara `n.s.` in `+/+` e `+/−` e significativo
-> in `−/−`, e per il litio **non dichiara il converso**).
+> …records that **lithium suppressed PTZ-induced seizures in ALL THREE genotypes, including
+> wild type** (Fig. 7b; for ethosuximide, the text reports `n.s.` in `+/+` and `+/−`, with significance
+> in `−/−`. **The converse is unreported for lithium**).
 
 **PROPOSED FORM:**
 
-> …registra che **il litio ha soppresso le crisi da PTZ in TUTTI E TRE i genotipi, wild-type
-> incluso** (**Fig. 7d**; per l'etosuccimide — **Fig. 7b** — il testo dichiara `n.s.` in `+/+` e
-> `+/−` e significativo in `−/−`, e per il litio **non dichiara il converso**).
+> …records that **lithium suppressed PTZ-induced seizures in ALL THREE genotypes, including
+> wild type** (**Fig. 7d**; for ethosuximide (**Fig. 7b**), the text reports `n.s.` in `+/+` and
+> `+/−`, with significance in `−/−`. **The converse is unreported for lithium**).
 
 **WHY.** A single parenthesis carries two different experiments and labels both with one figure
 number. Figure 7b is the **ethosuximide** panel; Figure 7d is the **lithium** panel. The pointer

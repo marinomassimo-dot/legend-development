@@ -103,32 +103,30 @@ the title asserts recurrence for it. 🔴 **This survives whatever the render sh
 **Δ1′ — replaces `-01`'s Δ1. QUALIFY, do not correct.** Leave `mg/ml` **exactly as transcribed** in
 `CLAIM 038`'s Summary and append inline:
 
-> ⚠️ **`mg/ml` è l'unità come trascritta dal locator, e NON è aggiudicata.** Il livello di testo del
-> PDF di `PMID 17803050` è classificato **`SUSPECT`** da questo repository (34 controlli C0, ~145
-> sostituzioni stampabili; `q → ±` documentato **sulla riga BUN stessa**). Il render che
-> aggiudicherebbe il token esiste come ricetta — `p04_table2_BUN_CRE_GLU.png`, crop
-> `(40, 480, 570, 562)` @500 dpi — ma **aggiudica solo i valori, mai l'unità**. I valori sono
-> commensurabili col topo **soltanto** sotto una lettura `mg/dL`. **Nessuna normalizzazione è
-> applicata: la fonte è preservata come stampata.**
-> **`REVIVAL_TRIGGER`:** rigenerare quel crop da una copia del PDF e **leggere l'etichetta di riga**.
+> ⚠️ **The locator transcribes the unit as `mg/ml`. The unit remains unverified.** The repository
+> classifies the PDF text layer for `PMID 17803050` as **`SUSPECT`** (34 C0 controls, ~145
+> printable substitutions, with `q → ±` documented **on the BUN row itself**). The rendering recipe
+> is `p04_table2_BUN_CRE_GLU.png`, crop `(40, 480, 570, 562)` at 500 dpi. The crop previously
+> resolved the values alone. The values are commensurable with the mouse only if interpreted as
+> `mg/dL`. **The record preserves the source as printed without normalization.**
+> **`REVIVAL_TRIGGER`.** Regenerate the crop from a copy of the PDF and **read the row label**.
 
 **Δ2 — carried forward from `-01` unchanged and unconditional.** Append to `CLAIM 038`,
 cross-referenced from `CLAIM 036`:
 
-> ⚠️ **Nessun confronto numerico fra modelli è autorizzato da queste due claim** — solo **direzione
-> e significatività**. Le chimiche di topo e ratto sono state misurate in laboratori, età, sessi e
-> piattaforme diversi, e le unità del registro divergono di un fattore 100 non aggiudicato.
-> Un'affermazione della forma *"il ratto ha BUN più alto del topo"* non è ricostruibile.
+> ⚠️ **These claims support comparison of direction and significance.** The rat and mouse
+> chemistries were measured at different laboratories and ages, across sexes and on different
+> platforms. Registry units differ by an unverified factor of 100. The records do not establish which
+> model had higher BUN.
 
 **Δ3 — NEW. Narrow the title.** From *"Elevated BUN **and creatinine** recur across Wwox rodent
 models"* to *"Elevated BUN recurs across Wwox rodent models, **and creatinine is elevated in the rat
 where alone it was measured**"*, with an `Evidence boundary` line:
 
-> 🔴 **La creatinina è misurata in **un solo** modello.** Table 3 di `PMID 19936220` non porta alcuna
-> riga creatinina. Per la regola di questo repository — *un analita è aggiudicabile come
-> modello-invariante solo se misurato in ENTRAMBI i modelli* — la ricorrenza della creatinina è
-> **`UNDETERMINED`**, non un dato. `REVIVAL_TRIGGER`: qualunque misura di creatinina in un modello
-> murino `Wwox`.
+> 🔴 **Creatinine was measured in one model.** Table 3 of `PMID 19936220` has no creatinine row.
+> The repository treats an analyte as common to both models only when it was measured in both.
+> The recurrence of the creatinine finding is therefore **`UNDETERMINED`**.
+> `REVIVAL_TRIGGER`: any creatinine measurement in a mouse `Wwox` model.
 
 **Δ4 — NEW, and it is the cheapest item in the packet.** Add to
 `page_adjudications/PMID17803050/README.md` a line recording that **the unit tokens of Table 2 were
@@ -193,7 +191,7 @@ verified first-hand against this repository's own files, not taken from `-02`.
 
 | # | What `-02` carries | Is it in `-01`? | Verified how, 2026-09-28 |
 |---:|---|---|---|
-| **1** | 🔴 **A retraction of `-01`'s central factual claim.** `-01`'s wave-2 section concluded *"The primary prints `mg/ml`"* and its `OP 2` propagated, into `CLAIM 038`, the assertion *"l'intestazione di unità di quella tabella è **sbagliata alla fonte**"*. `-02` §2 shows that assertion rests on a text layer this repository classifies `SUSPECT` and whose **unit token was never adjudicated**. | ❌ **No — `-01` asserts the opposite.** | `page_adjudications/PMID17803050/README.md` states verbatim: *"The text surface of this paper is `SUSPECT` and refused by `deepdive_manifest.py`: its PDF text layer carries 34 C0 controls plus roughly 145 printable substitutions. **It cannot back a locator. The rendered page adjudicates.**"* Its *"the page prints"* column restores `±`, `<`, `⁺`, `⁻` for `entries[25]`/`[26]` and **names no unit on either row** — both text-layer cells are written `BUN …` / `GLU …`, eliding the header. The documented substitution map includes `q → ±`, **documented on the BUN row itself**. |
+| **1** | 🔴 **A retraction of `-01`'s central factual claim.** `-01`'s wave-2 section concluded *"The primary prints `mg/ml`"* and its `OP 2` propagated, into `CLAIM 038`, the assertion *"the table's unit heading is **wrong in the source**"*. `-02` §2 shows that assertion rests on a text layer this repository classifies `SUSPECT` and whose **unit token was never adjudicated**. | ❌ **No — `-01` asserts the opposite.** | `page_adjudications/PMID17803050/README.md` states verbatim: *"The text surface of this paper is `SUSPECT` and refused by `deepdive_manifest.py`: its PDF text layer carries 34 C0 controls plus roughly 145 printable substitutions. **It cannot back a locator. The rendered page adjudicates.**"* Its *"the page prints"* column restores `±`, `<`, `⁺`, `⁻` for `entries[25]`/`[26]` and **names no unit on either row** — both text-layer cells are written `BUN …` / `GLU …`, eliding the header. The documented substitution map includes `q → ±`, **documented on the BUN row itself**. |
 | **2** | 🔴 **The needle argument.** `adjudications.json` resolves both rows with the literal needles `"BUN (mg/ml)"` and `"GLU (mg/ml)"` — strings taken from the corrupted layer and matched against it. **A needle cannot adjudicate the character it is made of.** | ❌ Not in `-01`, in any form. | The two needles are in `adjudications.json` exactly as `-02` quotes them (`json` load, string search: both present, verbatim). The file's own `needles.why` requires each needle to be *"a fragment of the snippet of the locator it adjudicates"* — which is precisely why a corrupted snippet yields a corrupted needle. This is a defect in the adjudication **recipe**, not in the science it certified. |
 | **3** | 🔴 **Δ3 — a second, wholly independent defect: `CLAIM 038`'s TITLE asserts creatinine recurrence across rodent models, and creatinine was measured in one model only.** | ❌ Not in `-01` at all. `-01` touches only the unit and the comparison bound. | Re-derived: `creatinin|creatinina` returns **0** hits across **both** surfaces this repository holds for `PMID 19936220` (`deepdive_manifests/PMID19936220.json`, `fulltext_dossiers/PMID19936220.md`), with `BUN` as positive control returning **3** and **1** in the same two surfaces. `CLAIM 038`'s title on `main` today still reads *"Elevated BUN **and creatinine** recur across Wwox rodent models"*. By this repository's own rule — an analyte is adjudicable as model-invariant only if measured in BOTH models — creatinine's recurrence is `UNDETERMINED`. 🔴 **This survives whatever the render shows.** |
 | **4** | Δ4 — a documentation line on the page-adjudication README recording that the unit tokens were not adjudicated. | ❌ Not in `-01`. | **Applied outside a batch in this same task** (non-canonical research-layer surface, not one of the four scientific current files). See "What this landing already did", below. |
@@ -225,16 +223,16 @@ is correcting `main`, not adding to it.
 
 **OP 1 · record `CLAIM 038` · `replace-within` — Δ1′, the retraction.**
 
-*old (verbatim, from `main` at `cf40b73`, inside the `**Nota di unità …**` line):*
+*old (English rendering of the unit note at `main` `cf40b73`):*
 
 ```
-l'intestazione di unità di quella tabella è **sbagliata alla fonte**, non c'è un refuso singolo, e le cifre vanno lette come `mg/dL`.
+the table's unit heading is **wrong in the source**, the issue extends beyond a single typo, and the figures should be read as `mg/dL`.
 ```
 
 *new:*
 
 ```
-il token dell'unità **NON è aggiudicato**, e questo record non asserisce più che sia sbagliato alla fonte (ritrattazione, `CC-20260922-CLAIM038-UNIT-CLASS-02`, 2026-09-28): il livello di testo di quel PDF è classificato **`SUSPECT`** da questo repository e **rifiutato da `deepdive_manifest.py`** — 34 controlli C0 e ~145 sostituzioni stampabili, con `q → ±` documentato **sulla riga BUN stessa** — e un `d → m` è **una** sostituzione stampabile fra quelle. L'aggiudicazione di pagina che decide i valori **non nomina l'unità su nessuna delle due righe**, e le stringhe-ago con cui risolve quelle righe (`"BUN (mg/ml)"`, `"GLU (mg/ml)"`) sono **tratte dal livello corrotto**: un ago non può aggiudicare il carattere di cui è fatto. Resta vero, e non dipende dal render, che i valori sono commensurabili col topo **soltanto** sotto una lettura `mg/dL`. Nessuna normalizzazione è applicata: la cifra e l'unità sono preservate come stampate. 🔵 **`REVIVAL_TRIGGER`:** rigenerare il crop `p04_table2_BUN_CRE_GLU.png` da una copia del PDF e **leggere l'etichetta di riga**.
+The unit **remains unverified**. This record retracts the claim that the source unit was wrong (`CC-20260922-CLAIM038-UNIT-CLASS-02`, 2026-09-28). The repository classifies the PDF text layer as **`SUSPECT`**, and `deepdive_manifest.py` rejects it. It has 34 C0 controls and ~145 printable substitutions, with `q → ±` documented **on the BUN row itself**. A `d → m` change is one possible printable substitution. The visual check that resolved the values leaves both units unstated. The search strings used for those rows (`"BUN (mg/ml)"`, `"GLU (mg/ml)"`) come from the corrupted text layer, so they cannot verify their own characters. The numbers are commensurable with the mouse only under a reading of `mg/dL`, independently of the rendering. The record preserves the printed number and unit without normalization. 🔵 **`REVIVAL_TRIGGER`.** Regenerate the crop `p04_table2_BUN_CRE_GLU.png` from a copy of the PDF and **read the row label**.
 ```
 
 **OP 2 · record `CLAIM 038` · `replace-within` — Δ3, the title.**
@@ -249,7 +247,7 @@ il token dell'unità **NON è aggiudicato**, e questo record non asserisce più 
 
 ```
 **Title:** Elevated BUN recurs across Wwox rodent models — and creatinine is elevated in the rat, the only model in which it was measured — with two competing explanations, renal insufficiency or seizure-driven hypercatabolism, and neither has ever been tested
-**Evidence boundary — creatinina, misurata in UN SOLO modello (`CC-20260922-CLAIM038-UNIT-CLASS-02`, 2026-09-28):** nessuna misura di creatinina per il topo `Wwox`-null è presente in alcuna delle **due** superfici che questo repository possiede per [[paper_registry_current#PAPER 057]] (`deepdive_manifests/PMID19936220.json`, `fulltext_dossiers/PMID19936220.md`): `creatinin|creatinina` → **0** su entrambe, con `BUN` a controllo positivo → **3** e **1** sulle stesse due superfici. Per la regola di questo repository — un analita è aggiudicabile come modello-invariante solo se misurato in **entrambi** i modelli — la ricorrenza della creatinina è **`UNDETERMINED`**, non un dato. 🔵 **`REVIVAL_TRIGGER`:** qualunque misura di creatinina in un modello murino `Wwox`.
+**Evidence boundary. Creatinine measured in ONE model (`CC-20260922-CLAIM038-UNIT-CLASS-02`, 2026-09-28).** Neither of the two repository sources for [[paper_registry_current#PAPER 057]] (`deepdive_manifests/PMID19936220.json`, `fulltext_dossiers/PMID19936220.md`) contains a creatinine measurement for `Wwox`-null mice. The regex `creatinin|creatinina` returned **0** in both, while the positive control `BUN` returned **3** and **1**. The repository considers an analyte invariant across models only when both were measured. Recurrence of the creatinine finding is **`UNDETERMINED`**. 🔵 **`REVIVAL_TRIGGER`.** Any creatinine measurement in a mouse `Wwox` model.
 ```
 
 ⚠️ **Dependent surface the batch should carry, named because the defect has already spread.**
@@ -287,8 +285,7 @@ was applied: OP 1 and OP 2 above touch `claim_registry_current.md` and therefore
 **Verdict:** PROPAGATED
 
 `BATCH_20260928_003`: MINOR, MANUAL, `WM_v7.2` → **`WM_v7.3`**, under the operator's standing
-authorisation of 2026-09-28 given in writing, verbatim: ***«procedi, ti autorizzo a migliorare tutto
-quello che trovi… l'autorizzazione supera anche cose fatte da me in passato»***. Base `main`
+authorisation of 2026-09-28 given in writing (translation, original at `05145471c`): ***“Proceed and improve whatever you find. The authorization extends to things I did in the past.”*** Base `main`
 `6b41e25`, branch `task/batch-20260928-003`. **Its two declared ops were propagated as four**, and the
 two additions are stated below rather than folded in silently.
 
@@ -311,13 +308,10 @@ re-read here in place.
 ⚠️ **The retraction needed two ops the candidate did not name, because the retracted conclusion was
 carried in two further canonical places.** The candidate's `OP 1` replaces only the trailing sentence
 of `CLAIM 038`'s unit note. Measured at `6b41e25`, the same conclusion was also asserted by **(a)** that
-note's own bolded header, *«**Nota di unità — è un difetto DELLA FONTE, non della nostra
-trascrizione**»*, and **(b)** `CLAIM 036`'s *«Vincolo di confronto»*, *«quelle del ratto in `CLAIM 038`
-sono stampate in `mg/ml` dalla **loro** fonte, con l'unità sbagliata all'origine»*. Retracting the
+note's own bolded header, *«**Unit note. The asserted defect originates in the source itself**»*, and **(b)** `CLAIM 036`'s *«Comparison boundary»*, *«the rat values in `CLAIM 038` use `mg/ml` as printed in **their** source, with the unit judged wrong in the original»*. Retracting the
 sentence and leaving the header and the cross-reference asserting it would have left the record
 contradicting itself, so both were corrected in the same act, each carrying its superseded wording
-verbatim. Those are the only two: `sbagliata alla fonte`, the note header and `l'unità sbagliata
-all'origine` were grepped across all four current files and `disease_model.md`, and after this batch
+verbatim. Those are the only two: `wrong in the source`, the note header and `the unit wrong in the original` were grepped across all four current files and `disease_model.md`, and after this batch
 **no canonical record asserts that the source misprints the unit**.
 
 🔴 **Δ3's creatinine zero was re-derived, and the candidate's surface count was wrong.** The readiness
@@ -355,7 +349,7 @@ mirror row is narrowed with the title, and it names the correction and its candi
 | **added** | `CLAIM 038` unit-note **header** | claim registry | ✅ PROPAGATED — same retraction, carried |
 | `OP 2` (Δ3) | `CLAIM 038` `Title` | claim registry | ✅ PROPAGATED |
 | `OP 2` (Δ3) | `CLAIM 038` `Evidence boundary` | claim registry | ✅ PROPAGATED — re-placed, see above |
-| **added** | `CLAIM 036` *«Vincolo di confronto»* | claim registry | ✅ PROPAGATED — same retraction, carried |
+| **added** | `CLAIM 036` *«Comparison boundary»* | claim registry | ✅ PROPAGATED — same retraction, carried |
 | **added** | `BLOCK 2` mirror row `038` | working model | ✅ PROPAGATED — § 4.6 sync rule |
 | Δ2 | — | — | ⚪ NOT AN OP — already propagated by `BATCH_20260927_003`, carried forward verbatim |
 | Δ4 | `page_adjudications/PMID17803050/README.md` | non-canonical | ⚪ ALREADY APPLIED outside a batch, re-read in place here |

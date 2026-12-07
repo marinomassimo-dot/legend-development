@@ -205,13 +205,13 @@ one (a) case; it extends `W3-C1` rather than replacing it.)*
 **W9-C3 — record that the Wave-8 pattern was tested and narrowed.**
 - **File:** `disease-models/wwox/research/discovery_ledger_current.md` · as a `FM-` (failure-mode) entry, since
   the finding is about **my own inference**, not about the biology
-- **Proposed content:** *"«Denominatore mancante» è stato proposto come difetto ricorrente del portafoglio su
-  quattro istanze e **non regge al test fuori campione**: due strategie su sette lo presentano letteralmente,
-  due richiedono di allargare il termine, due non lo presentano affatto — e in `TX-005` allargarlo **sbaglia la
-  diagnosi** (il difetto vincolante è la specificità, non la n). Le quattro istanze erano state selezionate
-  **dopo** che la cornice era in mente. ⇒ quasi ogni affermazione quantitativa può essere ridescritta come un
-  rapporto con un denominatore implicito; una cornice trovata così richiede un test fuori campione prima di
-  essere usata."*
+- **Proposed content:** *"A missing denominator was proposed as a recurring portfolio defect based on
+  four cases and **fails out-of-sample testing**. Two of seven strategies have the defect literally,
+  two require a broader definition, and two have no such defect. Broadening the term in `TX-005` **misdiagnoses
+  the problem**, whose binding constraint is specificity rather than sample size. The four cases were selected
+  **after** the framing was devised. ⇒ Almost any quantitative statement can be recast as a
+  ratio with an implicit denominator. A framing reached in this way requires an out-of-sample test before
+  it is used."*
 - ⚠️ **Placement is the ledger owner's call**; I am not proposing an ID.
 
 ---
@@ -238,3 +238,5 @@ LEGEND already holds. DOIs carry two routes each; ⚠️ `convert_article_ids` i
 every canonical file; nothing promoted, nothing committed.
 
 [Update 2026-11-17, CC-20261117-ORCHESTRATOR-P47T-ABUNDANCE-WORDING-01 (IT; wording from the closure note IT56-Q05 of SCI, held files only): where this file says P47T protein is normal or at wild-type amount (lines 69), read "present, similar by the authors' wording, not quantified; folded state and stability untested". Descriptive mention only; no argument in this file depends on equal abundance. The original sentences above are not edited. Nothing else in this file changes.]
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/denominator_audit_therapeutic_portfolio_20260922.md).*

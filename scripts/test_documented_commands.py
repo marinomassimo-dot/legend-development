@@ -172,9 +172,12 @@ def documented_cli_invocations() -> list[tuple[Path, int, Path, str]]:
 # 2026-12-06 (HE): this suite is selected on 86% of landings and four fifths of its time was 239 `--help` processes started one after another (21.8 s, none over 0.5 s). Each answers
 # without the others, so they are asked several at a time; the judgement below still walks the documents in order, so the problems and their order are what they were.
 HELP_JOBS = min(4, os.cpu_count() or 1)
+# 2026-12-07: on a saturated machine (load 30+, swap full) a `--help` can pass its limit and two landings were refused for it. A call that runs out of time is asked once more, alone,
+# with four times the limit; only then is it a problem, and it is named a timeout, never a missing flag.
+HELP_TIMEOUT_S = 15
 
 
-def stale_cli_contracts(jobs: int = HELP_JOBS) -> list[str]:
+def stale_cli_contracts(jobs: int = HELP_JOBS, limit: float = HELP_TIMEOUT_S) -> list[str]:
     environment = os.environ.copy()
     environment["PYTHONDONTWRITEBYTECODE"] = "1"
 
@@ -188,32 +191,43 @@ def stale_cli_contracts(jobs: int = HELP_JOBS) -> list[str]:
         words = arguments.split()
         return target, words[0] if words and not words[0].startswith("-") else None
 
-    def ask(key: tuple[Path, str | None]) -> subprocess.CompletedProcess:
+    def ask(key: tuple[Path, str | None], seconds: float = limit) -> subprocess.CompletedProcess | None:
         target, subcommand = key
         command = [sys.executable, str(target)]
         if subcommand:
             command.append(subcommand)
         command.append("--help")
-        return subprocess.run(
-            command,
-            cwd=ROOT,
-            env=environment,
-            check=False,
-            capture_output=True,
-            text=True,
-            timeout=15,
-        )
+        try:
+            return subprocess.run(
+                command,
+                cwd=ROOT,
+                env=environment,
+                check=False,
+                capture_output=True,
+                text=True,
+                timeout=seconds,
+            )
+        except subprocess.TimeoutExpired:
+            return None
 
     invocations = documented_cli_invocations()
     wanted = list(dict.fromkeys(key_of(target, arguments) for _, _, target, arguments in invocations))
     with ThreadPoolExecutor(max_workers=jobs) as pool:
         answers = dict(zip(wanted, pool.map(ask, wanted)))
+    for key in wanted:
+        if answers[key] is None:
+            answers[key] = ask(key, 4 * limit)
     help_by_target = {}
     problems = []
     for document, line_number, target, arguments in invocations:
         key = key_of(target, arguments)
+        completed = answers[key]
+        if completed is None:                    # no help text, so nothing can be said about the flags: one line for the command, and the test fails
+            if key not in help_by_target:
+                help_by_target[key] = ""
+                problems.append(f"{target.relative_to(ROOT)}{' ' + key[1] if key[1] else ''}: --help timeout after {4 * limit:g}s (not a missing flag)")
+            continue
         if key not in help_by_target:
-            completed = answers[key]
             help_by_target[key] = completed.stdout + completed.stderr
             if completed.returncode:
                 subcommand = key[1]
@@ -312,6 +326,31 @@ class DocumentedCommandIntegrityTests(unittest.TestCase):
                 one, several = stale_cli_contracts(jobs=1), stale_cli_contracts()
         self.assertEqual(["scripts/broken.py: --help exited 7", "NOTES.md:3: scripts/good.py does not expose --gone"], one)
         self.assertEqual(one, several)
+
+
+class HelpTimeouts(unittest.TestCase):
+    def problems(self, script: str) -> list[str]:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary).resolve()
+            git = ["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid"]
+            subprocess.run(git + ["init", "-q", str(root)], check=True)
+            (root / "scripts").mkdir()
+            (root / "scripts" / "slow.py").write_text(script)
+            (root / "NOTES.md").write_text("python3 scripts/slow.py --kept\npython3 scripts/slow.py --gone\n")
+            subprocess.run(git + ["-C", str(root), "add", "NOTES.md", "scripts"], check=True)
+            subprocess.run(git + ["-C", str(root), "commit", "-q", "-m", "fixture"], check=True)
+            with patch.dict(markdown_files.__globals__, ROOT=root):
+                return stale_cli_contracts(limit=3)
+
+    def test_a_help_that_is_slow_only_once_is_asked_again_and_judged_on_its_flags(self) -> None:
+        once = ("import pathlib, time\n"
+                "seen = pathlib.Path(__file__).with_suffix('.seen')\n"
+                "if not seen.exists():\n    seen.write_text('x')\n    time.sleep(60)\n"
+                "print('usage: slow.py [--kept]')\n")
+        self.assertEqual(["NOTES.md:2: scripts/slow.py does not expose --gone"], self.problems(once))
+
+    def test_a_help_that_stays_slow_is_reported_once_as_a_timeout_and_never_as_a_missing_flag(self) -> None:
+        self.assertEqual(["scripts/slow.py: --help timeout after 12s (not a missing flag)"], self.problems("import time\ntime.sleep(60)\n"))
 
 
 if __name__ == "__main__":

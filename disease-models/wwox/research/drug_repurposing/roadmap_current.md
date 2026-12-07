@@ -220,7 +220,7 @@ it does not claim that its research experiments, deployments or integrations hav
 
 ## Guiding principle
 
-> **Rendere durevole la capacità di lavorare e migliorarsi, mantenendo semplice cambiare direzione.**
+> **Sustain the ability to keep working and improving while making changes in direction easy.**
 
 Keep improvements lean, flexible, modular and reversible. Reuse existing mechanisms;
 keep tools, plugins, scripts and patterns easy to adopt, replace or remove. Preserve
@@ -421,8 +421,7 @@ Reusable guidance for any drug-repurposing package lives in these places only; r
   other. The *group view* (`ranking_it8.py`, G1…GU) orders depth of evaluation and answers "what has been shown". The
   *investigations view* (`ranking.json` key `investigations`, `investigations.tsv`) orders **research investment** — the
   value of the next discriminating test given its cost and what its result would change — and answers "what should be
-  funded next". It is published under one plain sentence, *ordine delle indagini da finanziare, non classifica di
-  efficacia*, because a numbered public list is otherwise read as a recommendation. Consequences that bind any package
+  funded next". It is published under one plain sentence, *order in which to fund investigations*, with efficacy outside the scope of the ranking, because a numbered public list is otherwise read as a recommendation. Consequences that bind any package
   touching it: evidence depth is displayed beside every row and is never a gate, so a unit that is GU in the group view
   may top the investigations view when its missing premise is cheap and decisive; an unresolved or opposed need direction
   is named in the row's own decisive-uncertainty field and the position never implies a direction the evidence does not

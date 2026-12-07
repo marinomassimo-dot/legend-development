@@ -32,19 +32,17 @@ Read from `main` (`788c357`) via `git show`, never from my checked-out tree.
 | Field | Value |
 |---|---|
 | Reciprocal | **yes** — both records wikilink the other |
-| Declared in | `Meccanismo aggiunto (BATCH_20260726_001)`, `Wikilinks` |
+| Declared in | `Added mechanism (BATCH_20260726_001)`, `Wikilinks` |
 | Relation type | `UNTYPED` — `NO_DECLARED_RELATION_ANNOTATION` |
 | Shared evidence | `PAPER 056` |
 
-The load-bearing sentence, verbatim from `claim_registry_current.md`, `CLAIM 016`:
+The load-bearing sentence, translated from `claim_registry_current.md`, `CLAIM 016`:
 
-> *"WWOX non è soltanto correlata al livello di GSK3β — ne è un **inibitore fisico diretto**,
-> tramite il motivo di docking Axin-like 388–407/L404 del dominio SDR
-> ([[paper_registry_current#PAPER 056]], [[claim_registry_current#CLAIM 035]]). L'affermazione
-> causale si sposta quindi da «GSK3β è elevata» (osservazione di abbondanza) a «GSK3β è
-> de-repressa» (perdita di un freno fisico). L'inibizione è **S9-indipendente**: nel sistema di
-> Wang la fosfo-S9 e l'abbondanza di GSK3β restano invariate mentre l'output della chinasi
-> cambia."*
+> *"WWOX is a **direct physical inhibitor of GSK3β** via the Axin-like 388–407/L404 docking motif
+> in its SDR domain ([[paper_registry_current#PAPER 056]], [[claim_registry_current#CLAIM 035]]).
+> The causal statement moves from elevated GSK3β (an abundance observation) to disinhibited
+> GSK3β (loss of physical inhibition). This inhibition is **S9-independent**. In Wang's system,
+> phospho-S9 and GSK3β abundance stay the same while kinase output changes."*
 
 So the repository's implicit reading of this edge is: **035 supplies the mechanism that makes 016
 causal.** That is the proposition adjudicated below.
@@ -185,10 +183,9 @@ signalling (Akt / PKA / PKC), or the diseased-brain state itself. `CLAIM 036` re
 systemic constitutive `Wwox`-null mouse at this age is metabolically decompensated, which is a
 standing confound for any whole-brain phospho-signalling readout in this model.
 
-The registry already holds half of this insight, in `CLAIM 035`'s `Clinical meaning`: *"la
-de-repressione di GSK3β causata dalla perdita di WWOX sarebbe **invisibile a un western
-anti-fosfo-S9** … qualunque studio WWOX-DEE che usi pS9 come readout di attività GSK3β produrrà
-un **falso negativo**."* **The other half was never drawn.** Cheng did not get a negative — Cheng
+The registry already holds half of this insight, in `CLAIM 035`'s `Clinical meaning`: *"GSK3β
+disinhibition caused by loss of WWOX would be **invisible on an anti-phospho-S9 western blot**.
+… A WWOX-DEE study using pS9 as the GSK3β activity readout would produce a **false negative**."* **The other half was never drawn.** Cheng did not get a negative — Cheng
 got a *positive* Ser9 change, and by `CLAIM 035`'s own logic that positive is evidence of
 something other than the WWOX-proximal mechanism. Two canonical claims are wikilinked to each
 other while one of them contains the argument that the other's key measurement does not mean what

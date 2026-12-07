@@ -21,8 +21,8 @@ identically, and I verified it rather than accepting it.**
 
 ```
 governance/ANNEX_INDEX.md:75      | `LEARNING_INDEX` | E.2 | pending |
-body §15:266                      "Prima di filare: consultare il LEARNING_INDEX —
-                                   simile esistente → conferma con classe, non duplicato."
+body §15:266                      "Before filing, consult LEARNING_INDEX —
+                                   similar item exists → confirmation with class, non duplicato."
 LEARNING_INDEX artefacts          0, across ALL 31 local branches (re-derived, not sampled)
 SLR-mirror-0018 · ADD-001 · ADD-002
                                   mentions of LEARNING_INDEX: 0 · 0 · 0
@@ -51,8 +51,8 @@ run was *"is the act of assigning one legal right now?"*.
 The Orchestrator wrote that **no learning this laboratory has produced can advance past `PROPOSED`
 by the route the governance defines.** I verified E.2 verbatim and that is too strong. E.2 reads:
 
-> Soglia BEST_PRACTICE_CANDIDATE: **≥2 conferme delle prime due classi, o 1 + validazione Mirror.**
-> Dedup: simile esistente → conferma con classe. Conflitti → Mirror aggiudica → SUPERSEDED motivato.
+> BEST_PRACTICE_CANDIDATE threshold: **≥2 confirmations in the first two classes, or 1 plus Mirror validation.**
+> Dedup: similar item exists → confirmation with class. Conflitti → Mirror aggiudica → SUPERSEDED motivato.
 
 **The threshold has two branches and only one of them needs the registry.**
 
@@ -62,7 +62,7 @@ BRANCH A  ≥2 confirmations of the first two classes
 BRANCH B  1 confirmation + Mirror validation
           → needs one confirmation and a Mirror validation. Neither requires ENUMERATING an
             index. NOT blocked by the missing artefact
-DEDUP     "simile esistente → conferma con classe"
+DEDUP     "similar item exists → confirmation with class"
           → VOID, unconditionally. You cannot establish that a learning is not a duplicate of an
             existing one without the ability to enumerate the existing ones. This is the real
             casualty and it survives both branches
@@ -141,7 +141,7 @@ belongs, for the same reason `ADD-002` refused to correct `EVIDENCE_COUNT` in pl
 ```
 ANNEX_INDEX.md:75           | `LEARNING_INDEX` | E.2 | pending |        @ 04693e68
 body §15:266                consultation requirement, verbatim           @ 04693e68
-E.2 threshold               "≥2 conferme … o 1 + validazione Mirror"     @ 04693e68 — two branches
+E.2 threshold               "≥2 conferme … or 1 plus Mirror validation"     @ 04693e68 — two branches
 LEARNING_INDEX artefacts    0 across all 31 local branches
 my records' mentions of it  0 · 0 · 0
 raised at                   orchestrator @ ea4bd9d, read from durable state

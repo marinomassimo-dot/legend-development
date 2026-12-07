@@ -73,14 +73,14 @@ chat but describe it being **promoted in place**. Concluding *"Option A is not a
 than manufacturing an interpretation is the correct outcome.
 
 **Limited to the residence clause:** yes, and the narrowing is earned rather than asserted. §0.2's
-*"la posizione nella root NON conferisce autorità"* does real work — authority derives from role and
+*"being in the root confers no authority"* does real work — authority derives from role and
 ACTIVE lease, so moving where the actor works cannot move what it may do. §8's sentence is split
 and only the first half diverges:
 
 | §8 clause | Status |
 |---|---|
-| *"vive nella chat grafica associata a `<REPO_ROOT>`"* | **DIVERGES** |
-| *"l'unico ruolo che esegue CANONICAL_BATCH_COMMIT"* | **UNCHANGED** |
+| *"has its session in the graphical chat associated with `<REPO_ROOT>`"* | **DIVERGES** |
+| *"the only role that executes CANONICAL_BATCH_COMMIT"* | **UNCHANGED** |
 
 **Authority, canonical commit, lease and gates unchanged:** confirmed, and enumerated by the
 candidate itself under `WHAT IS NOT CHANGED` — root authority (§0.2 already denies location confers

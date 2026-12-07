@@ -47,22 +47,23 @@ mode: OPERATOR_DICTATED_DECISION → LANDED_ON_MAIN_AT_T0
 
 `DEC-20260905-AGILE-HARNESS-MODE`
 
-## OPERATOR_TEXT (verbatim, Italian, as dictated in session)
+## OPERATOR_TEXT (English translation)
 
-> vorrei fare alcune modifiche a questa repo molto importanti: avere una struttura agile e non
-> rigida, se dobbiamo fare cambiamenti sempre in poche ora in T0 e non più T1, T2 o T3, voglio
-> che si lavori sul worktree dedicato solo fino a fine task e poi si metta tutto in main una
-> volta concluso il task, voglio che tutti possano scrivere in root e main. Su tutte queste
-> modifiche non chiedo il permesso o hostile review, semplicemente vanno fatte. Tutte le repo
-> simili a Legend hanno strutture agili e flessibili, solo Legend è così rigida, l'alternativa
-> e tornare ala prima Legend non quella development. Anche Plan a tendere lo vorrei trasformare
-> in un Harness Engeneering che ha un Junior Harness Engeneering che fa scouting su repo simili
-> facendo github, hugging face e Nature portfolio mining, propone settimanalmente candidate a
-> Plan (Harness Engenering) che le implemente in ore non settimane, senza passare per MIrror e
-> senza gate attivi
+The original dictation is preserved at Git commit `f6aff4413`.
 
-And, from the question that preceded it in the same session: *"includi anche Codex nel
-ragionamento"* — Codex is inside the scope of the rule, not outside it.
+> I want to make some important changes to this repository. It should be agile and flexible.
+> When we need changes, make them in a few hours at T0. Working time should stop slipping to
+> T1, T2 or T3. Use a dedicated worktree until the task is done, then land the work on main.
+> Everyone should be able to write in root and on main. Make these changes directly, without
+> asking for permission or waiting for a hostile review. Repositories like LEGEND are agile and
+> flexible. If we keep this rigidity, the alternative is to return to the original LEGEND instead of
+> the development version. Over time, I want Plan to become Harness Engineering, with a junior
+> engineer who scouts similar repositories on GitHub, Hugging Face and the Nature portfolio.
+> The junior proposes candidates weekly. Plan (Harness Engineering) implements them in hours
+> without waiting weeks or going through Mirror or active gates.
+
+The preceding question in the same session asked to “include Codex in the reasoning.”
+Codex is within the scope of the rule.
 
 English rendering (Orchestrator's, non-ratified): an agile, non-rigid structure; decided
 changes are made in hours, at T0, never deferred to T1/T2/T3; work happens in the dedicated
@@ -101,8 +102,8 @@ have been a T2 act.
 | H.1 row (frozen text) | Was | Now (§21e) |
 |---|---|---|
 | Integrazione strutturale / candidate | Plan | Harness Engineering (`plan`) lands its own harness changes; every author lands its own task branch. The INTEGRATION_CANDIDATE object is no longer required for landing. |
-| CANONICAL_BATCH_COMMIT | Orchestrator (unico, lease ACTIVE) | Whoever holds the `BATCH_COMMIT` task, under `LINT`, one batch at a time, no lease. The four scientific current files still change only through `BATCH_COMMIT`. |
-| WORK_COMMIT | ogni attore, solo proprio branch, granularità milestone | Every actor, on its task branch **or directly on `main`** for a change that is finished when it is written. Milestone granularity stands. |
+| CANONICAL_BATCH_COMMIT | Orchestrator (sole holder of the ACTIVE lease) | Whoever holds the `BATCH_COMMIT` task, under `LINT`, one batch at a time, no lease. The four scientific current files still change only through `BATCH_COMMIT`. |
+| WORK_COMMIT | each actor, on their own branch, at milestone granularity | Every actor, on its task branch **or directly on `main`** for a change that is finished when it is written. Milestone granularity stands. |
 | Spese / MAJOR approval / governance | Operatore | Unchanged for spend and for the RESERVED list. Harness changes are no longer "MAJOR approval" items: they are T0 work of Harness Engineering. |
 | Classificazione MAJOR dubbia | Mirror (fail-closed) | Not applicable to harness changes (no classification). Unchanged for scientific baseline reversals (`legend-locator-audit`, `MAJOR` working-model bumps). |
 | Epistemic / method review | Mirror | Unchanged — but ex post and on request, never a precondition for landing. |

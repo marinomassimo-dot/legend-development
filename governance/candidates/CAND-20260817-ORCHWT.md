@@ -94,20 +94,20 @@ not doubtful.
 Revision 1 argued this change from `Annex D.1` and §14 — both of which support it — and quoted
 neither of the clauses that resist it. That was F-2. The resisting text:
 
-> **§8** — *"Orchestrator vive nella chat grafica associata a `<REPO_ROOT>` (valore concreto nel
-> DEPLOYMENT_PROFILE, Annex I) — l'unico ruolo che esegue CANONICAL_BATCH_COMMIT."*
+> **§8** — *"The Orchestrator’s session is the graphical chat associated with `<REPO_ROOT>` (concrete value in
+> DEPLOYMENT_PROFILE, Annex I) — the only role that executes CANONICAL_BATCH_COMMIT."*
 
-> **§0.2** — *"La prima chat aperta in `<REPO_ROOT>` NON è Orchestrator per il fatto di trovarsi
-> lì… La stessa chat viene promossa; non servono due chat root."*
+> **§0.2** — *"The first chat opened in `<REPO_ROOT>` gains no Orchestrator authority by being there.
+> Promotion occurs in that same chat. A second root chat is unnecessary."*
 
 > **§47 step 9** — *"chat root in BOOTSTRAP_MODE: protocollo Annex I…"*
-> **§47 step 14** — *"promozione: BOOTSTRAP_CONTROLLER → ACTIVE_ORCHESTRATOR (lease ACTIVE)"*
+> **§47 step 14** — *"promotion: BOOTSTRAP_CONTROLLER → ACTIVE_ORCHESTRATOR (lease ACTIVE)"*
 
 And the supporting text, for completeness:
 
 > **Annex D.1** — *"WORK_COMMIT (ogni attore, proprio branch — obbligatorio, non canonico)"* ·
-> *"CANONICAL_BATCH_COMMIT (solo Orchestrator, root, gate 0–5)"*
-> **§14** — *"ONE_WRITER_PER_WORKING_DIRECTORY… Critico nella root."*
+> *"CANONICAL_BATCH_COMMIT (Orchestrator only, in root, gates 0–5)"*
+> **§14** — *"ONE_WRITER_PER_WORKING_DIRECTORY… Critical in root."*
 
 ### 3.2 · Why OPTION A cannot be proven, stated plainly
 
@@ -127,7 +127,7 @@ that. **Option A is not available.**
 
 ### 3.3 · What §0.2 *does* give — it narrows the divergence, it does not remove it
 
-*"La posizione nella root NON conferisce autorità."* This is the strongest available argument and
+*"Being in the root confers no authority."* This is the strongest available argument and
 it does real work: it establishes that the Orchestrator's authority derives from the **role and
 the ACTIVE lease**, never from its location. Therefore moving where it works cannot move what it
 may do.
@@ -137,8 +137,8 @@ only the first is touched:
 
 | §8 clause | Status under this candidate |
 |---|---|
-| *"vive nella chat grafica associata a `<REPO_ROOT>`"* | **DIVERGES** |
-| *"l'unico ruolo che esegue CANONICAL_BATCH_COMMIT"* | **UNCHANGED** |
+| *"has its session in the graphical chat associated with `<REPO_ROOT>`"* | **DIVERGES** |
+| *"the only role that executes CANONICAL_BATCH_COMMIT"* | **UNCHANGED** |
 
 ### 3.4 · The divergence, in C-9 §9.3 form
 
@@ -168,7 +168,7 @@ REASON
   records every adjudication rationale. The frozen text therefore requires an artefact it gives
   the actor no lawful way to persist.
 
-  Secondarily and positively: §14 calls ONE_WRITER "critico nella root". Under the existing rule
+  Secondarily and positively: §14 calls ONE_WRITER "critical in root". Under the existing rule
   the root has a standing writer at all times; under the proposed rule it has one only inside a
   batch window.
 

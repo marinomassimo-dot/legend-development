@@ -212,7 +212,7 @@ PROPERTY_ID          ROLE_CONTRACT_ACTIVATION
 NORMATIVE SURFACE    roles/{plan,orchestrator,scientist,mirror}.md line 7 (line 12 for scientist);
                      DEC-20260822-ROLE-CONTRACT-ACTIVATION-STATE, consequence 3
 EXECUTABLE SURFACE   none
-ACTOR / PRODUCER     Operator (H.1 — governance → Operatore)
+ACTOR / PRODUCER     Operator (H.1 — governance → Operator)
 RECEIVER / CONSUMER  all four actors, at every rehydration
 GATE                 none. No gate reads a role contract's status
 CLASS                E3 — NORMATIVE ONLY
@@ -521,7 +521,7 @@ CLASS                E4 — EXECUTION PATH UNREACHABLE
 
 Annex G.3, verbatim: `MIRROR_RETROSPECTIVE ogni N batch — [v3.1.1] condotta primariamente
 sull'EVENT LEDGER consolidato (J.1)`, and, closing the section:
-**`Queste metriche sono la fonte esclusiva della futura v3.2 (freeze).`**
+**`These metrics are the exclusive source for future v3.2 changes during the freeze.`**
 
 Three things follow, and the third is why this is carried separately from EG-07:
 
@@ -596,7 +596,7 @@ destination creates one, which is the defect being repaired — the structural b
 ```
 PROPERTY_ID          CONTROL_PLANE_TRANSPORT
 NORMATIVE SURFACE    P5.1 CONTROL_PLANE_ROOTS (governance/candidates/, ledger/, reviews/);
-                     Annex C.2 "AUTHOR_RESPONSE (obbligatoria; il silenzio non è accettazione)"
+                     Annex C.2 "AUTHOR_RESPONSE (obbligatoria; silence does not count as acceptance)"
 EXECUTABLE SURFACE   none — a candidate structurally CANNOT carry these paths
 CLASS                E4 — EXECUTION PATH UNREACHABLE
 ```
@@ -660,7 +660,7 @@ worktree can read.
 
 ```
 PROPERTY_ID          CAPABILITY_VERIFICATION
-NORMATIVE SURFACE    Annex I.4 + body § 8 — "Orchestrator assegna sulle capabilities VERIFIED";
+NORMATIVE SURFACE    Annex I.4 + body § 8 — "The Orchestrator assigns work based on VERIFIED capabilities";
                      "CONFIGURED != PROVEN"
 EXECUTABLE SURFACE   runtime/agent_card_registry.md (a record, not a mechanism)
 CLASS                E4 — EXECUTION PATH UNREACHABLE
@@ -761,7 +761,7 @@ field without anything noticing.
 
 ```
 PROPERTY_ID          RELEASE_SURFACE_REGRESSION_AT_702df73
-NORMATIVE SURFACE    GATE 2 — "LINT PASS + publication gate PASS/0 nella stessa finestra"
+NORMATIVE SURFACE    GATE 2 — "LINT PASS + publication gate PASS/0 in the same window"
 EXECUTABLE SURFACE   scripts/public_release_gate.py:651 (pattern), :697–709 (scan loop)
                      scripts/test_documented_commands.py — in run_release_regressions.py:18
 CLASS                E1 with two defects — both gates are correct, fail-closed and tested.
@@ -1269,8 +1269,7 @@ EG-05's lease and EG-09's approval queue. **Not decided here.**
 2. **No global total order across files, and none is required.** J.1's `GUARANTEE` names
    attribution and traceability, not global ordering. **Do not invent a global sequence number**;
    it would need a shared writer, which option (a) exists to avoid.
-3. **Causal order via `CLOSES_EVENT_ID` only.** J.1 is strict: *"un evento già scritto NON viene MAI
-   aggiornato — nemmeno per collegarlo alla sua chiusura."* The open→outcome link lives in the
+3. **Causal order via `CLOSES_EVENT_ID` only.** J.1 is strict: *"an existing event is immutable, including when a closure is recorded."* The open→outcome link lives in the
    **closing** event.
 4. **`closed_by` may exist ONLY in the derived view.** Never in a source line. This is the single
    rule most likely to be violated by a convenient implementation, and it is why the view must be
@@ -1295,8 +1294,7 @@ R1  a reconstructed event is MARKED RECONSTRUCTED and is never indistinguishable
 R2  reconstruction reads durable state (commits, receipts, manifests, checkpoints) — never a chat
 R3  reconstructed closures still carry CLOSES_EVENT_ID; a closure without an opening is a FINDING,
     not an event to invent
-R4  🔴 SOVEREIGNTY: "lo stato repo resta sovrano — in conflitto vince il repo; il ledger è audit
-    e analisi, MAI seconda fonte di verità." A reconstruction that contradicts durable state is
+R4  🔴 SOVEREIGNTY: "repository state is authoritative in a conflict. The ledger supports audit and analysis." A reconstruction that contradicts durable state is
     a defect in the reconstruction
 ```
 

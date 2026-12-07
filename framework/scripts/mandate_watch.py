@@ -437,6 +437,31 @@ def _assistant_turns_after(path: Path | None, stamp: str | None) -> int:
     return n
 
 
+def superseded_at(task: str, old_path: Path, bound_at: str | None, sessions: list[dict] | None) -> str | None:
+    """When a STOPPED predecessor lost the task without writing `MANDATE_RELEASED`: the time of the `rebind` that gave it to another session, else None. 2026-12-07: ADV stopped the old HE window and rebound the
+    record, `released` stayed BOUND for good (a stopped session writes nothing) and `handoff` said BOTH_BOUND with one live host. Three conditions, all needed: the session listing is readable and the old session is
+    not live in it; this machine's log holds a `rebind` of the task to another session; the rebind is later than the old session's last bind line. A stop or a crash alone releases nothing."""
+    if sessions is None or any(str(x.get("sessionId") or "") == old_path.stem for x in sessions):
+        return None
+    try:
+        bound = datetime.fromisoformat(str(bound_at).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    for name in (EVENTS_FILE, EVENTS_FILE + ".1"):
+        try:
+            lines = (state_dir() / name).read_text(encoding="utf-8").splitlines()
+        except OSError:
+            continue
+        for line in reversed(lines):
+            try:
+                e = json.loads(line)
+                if e.get("kind") == "rebind" and e.get("task") == task and e.get("session") != old_path.stem and datetime.fromisoformat(e["at"].replace("Z", "+00:00")) > bound:
+                    return e["at"]
+            except (ValueError, KeyError, TypeError, AttributeError):
+                continue
+    return None
+
+
 def handoff_state(task: str, old_path: Path | None, new_path: Path | None, now: datetime, within_min: int = 5, sessions: list[dict] | None = None, new_id: str = "") -> dict:
     """The restart's verification, one verdict: RUNNING (the successor is bound and has made a tool call), STALLED (bound and silent for longer than `within_min`), or the step it is still at
     (WAITING_FOR_RELEASE, WAITING_FOR_BIND, BOUND_WAITING_FIRST_ACTION), BOTH_BOUND (two hosts) or NEW_NOT_FOUND. A READ of two transcripts: it starts, stops and sends nothing. When the successor is stalled it names the
@@ -445,6 +470,9 @@ def handoff_state(task: str, old_path: Path | None, new_path: Path | None, now: 
     old = bind_timeline(old_path, task) if old_path else {"state": "MISSING"}
     new = bind_timeline(new_path, task) if new_path else {"state": "MISSING"}
     out = {"task": task, "old": old, "new": new}
+    moved = superseded_at(task, old_path, old.get("bound_at"), sessions) if old["state"] == "BOUND" else None
+    if moved:
+        old.update(state="RELEASED", released_at=moved, released_by="rebind of a stopped session")
     if new["state"] == "MISSING":
         out.update(verdict="NEW_NOT_FOUND", next="no transcript for the successor's id (a short id works only as a unique prefix of at least 8 characters): launch it again or correct the id")
         return out
@@ -1547,6 +1575,10 @@ def main(argv: list[str] | None = None) -> int:
     if a.cmd == "released":
         path = transcript_for_session(a.session)
         state = mc.marker_state(path, a.task) if path else "MISSING"
+        moved = superseded_at(a.task, path, bind_timeline(path, a.task).get("bound_at"), list_sessions()) if state == "BOUND" else None
+        if moved:
+            print(f"RELEASED (session {a.session[:8]}, task {a.task}: stopped, and the task was rebound to another session at {moved}; it wrote no release line)")
+            return 0
         print(f"{state} (session {a.session[:8]}, task {a.task}" + (f", {path}" if path else ", no transcript found for that id (a short id works only as a unique prefix of at least 8 characters)") + ")")
         near = find_near_release(path, a.task) if state == "BOUND" else None
         if near:

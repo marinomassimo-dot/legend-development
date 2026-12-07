@@ -11,6 +11,7 @@ from annotations import checked, checked_labels, review_inputs, apply_annotation
 from catalog import SCHEMA, update
 from curator import search, matching_sources
 from portal import publish
+from shared_annotations import digest, english_annotations, project
 
 
 class CuratorTest(unittest.TestCase):
@@ -51,6 +52,41 @@ class CuratorTest(unittest.TestCase):
 
     def scan(self, extra=()):
         return update(self.db, self.root, "HEAD", extra)
+
+    def test_english_annotation_preserves_node_ids_and_source_version(self):
+        annotation = dict(
+            scope="SCI_CODEX",
+            path="files/note.jsonl",
+            line=3,
+            version="current",
+            anchor_sha256="excerpt",
+            subject="Original subject",
+            relation="Original relation",
+            object="Original object",
+        )
+        export = self.root / "annotations.jsonl"
+
+        def render(edge, version):
+            export.write_text(json.dumps(edge) + "\n")
+            graph = {"nodes": {}, "edges": []}
+            project(graph, export, {}, {annotation["path"]: version})
+            return graph
+
+        original = render(annotation, "current")
+        localized, = english_annotations(
+            [annotation],
+            {digest(b"Original subject"): "English subject",
+             digest(b"Original relation"): "English relation"},
+        )
+        english = render(localized, "current")
+
+        self.assertEqual(original["nodes"].keys(), english["nodes"].keys())
+        self.assertEqual(original["edges"][0][:2], english["edges"][0][:2])
+        self.assertEqual(english["edges"][0][2], "English relation")
+        self.assertEqual(
+            english["nodes"][english["edges"][0][0]]["label"], "English subject"
+        )
+        self.assertEqual(render(localized, "stale"), {"nodes": {}, "edges": []})
 
     def test_new_registry_revisions_and_removal(self):
         _, delta, errors, _ = self.scan()

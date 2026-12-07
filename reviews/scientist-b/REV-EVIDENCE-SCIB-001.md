@@ -277,8 +277,8 @@ baseline claim and is already flagged.
 The claim now carries two counter-directional primaries: `PAPER 054` (mouse diabetic
 photoreceptor — WWOX **up**-regulated, siRNA knockdown **reduces** superoxide) and `PAPER 071`
 (fly — Wwox loss **lowers** and overexpression **raises** thresholded CM-H2DCFDA, with Wwox×Idh
-and Wwox×Sod interactions). The claim states the consequence explicitly and well: *"la direzione
-deficienza→ROS non è quindi stabilita come monotona né come indipendente dal contesto"*.
+and Wwox×Sod interactions). The claim states the consequence explicitly and well: *"evidence has yet to establish whether the deficiency→ROS relationship is monotonic or
+independent of context"*.
 
 **The `Clinical meaning:` line above it is unchanged:** *"Supports NAC / CoQ10 / creatine / KD
 logic, but remains only partially CNS-linked in pediatric WWOX."*
@@ -290,8 +290,7 @@ reader who reads the operative sentence and stops — which is what an operative
 gets a licence the object's own body withdraws four lines below.
 
 The dossier that introduced the tension (`fulltext_dossiers/PMID21075834.md`) flagged the
-**Summary** sentence and its own Strategy space says *"antiossidanti … non possono essere
-promossi da questo studio"*. Neither reached the `Clinical meaning` line.
+**Summary** sentence and its own Strategy space says *"this study offers insufficient grounds to advance antioxidants"*. Neither reached the `Clinical meaning` line.
 
 **VERDICT: REFINED.**
 
@@ -308,8 +307,7 @@ records.
 ### F-7 · `CLAIM 032`'s human arm is ascertainment-conditioned, and a dominant human WWOX signal has been read and reaches no canonical record
 
 **Object:** `CLAIM 032` — *"WWOX haploinsufficiency is not deleterious"*, `in observation`, T1/T2,
-**VERY HIGH** clinical relevance, cited as redefining *"la soglia di successo di ogni leva del
-portafoglio"*.
+**VERY HIGH** clinical relevance, cited as redefining *"the success threshold for each approach in the portfolio"*.
 
 **STEELMAN, and it is strong.** The animal arm is real and well-quoted: Aldaz 2014 heterozygote
 lifespan *"indistinguishable from WT"*, Tochigi 2019 `+/lde` rats at half band intensity with

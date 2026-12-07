@@ -132,7 +132,7 @@ patient fibroblasts, qRT-PCR and Western blotting.
 
 - `INFERENZA` — the closed body very probably contains a **heterologous-expression arm in HEK293**,
   i.e. a transfected `Q230P` construct, and an **RNA-stability** experiment.
-- 🔴 **Bounded by this repository's own `FM-009`**: *"I termini MeSH non sono contenuto sperimentale"*
+- 🔴 **Bounded by this repository's own `FM-009`**: *"MeSH terms provide no experimental evidence"*
   — Tochigi 2019 is indexed with three MeSH descriptors matching **no** experiment in the paper. A
   cell-line descriptor is more mechanical than a disease descriptor and I weight it higher, **but
   this is an inference about a paper I have not read and it is tagged as one.** It is not evidence
@@ -254,8 +254,8 @@ not normalise a low-temperature arm to β-actin or α-tubulin.**
 ## 3 · The consequence for the reference genotype, at exactly the strength the evidence allows
 
 `DL-MECH-029` currently supports the inference that the reference genotype — formally `null/missense`
-— *"potrebbe essere **funzionalmente null/null**"*, on the strength of Johannsen's `mRNA normale +
-proteina non rilevata`, and that inference is what removes the survival advantage Oliver 2023 grants
+— *"could be **functionally null/null**"*, on the strength of Johannsen's `normal mRNA +
+no detectable protein`, and that inference is what removes the survival advantage Oliver 2023 grants
 the `≥1 missense` class.
 
 **The honest answer is that this census does not weaken that inference, and I will not manufacture a
@@ -674,3 +674,5 @@ useful WWOX.
 
 `REVIVAL_TRIGGER`: any WWOX abundance measurement made with **two** antibodies flanking the lesion;
 or any pellet examined alongside a stringent lysate.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/wwox_missense_abundance_lysis_census_20260922.md).*

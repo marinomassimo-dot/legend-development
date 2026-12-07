@@ -36,9 +36,9 @@ in support of the opposite conclusion.
 ## PROBLEMS
 
 **P-1 — I read §0.2 because Mirror's finding pointed at it, and never read the section titled
-with the subject.** Body §8 is titled *"ORCHESTRATOR — ROOT, AUTORITÀ, IDENTITÀ"*. Its first
-sentence is *"Orchestrator vive nella chat grafica associata a `<REPO_ROOT>`"*; its second
-paragraph is *"La posizione nella root NON conferisce autorità (§0.2)"*. Three revisions and one
+with the subject.** Body §8 is titled *"ORCHESTRATOR — ROOT, AUTHORITY, IDENTITY"*. Its first
+sentence is *"The Orchestrator’s session is the graphical chat associated with `<REPO_ROOT>`"*; its second
+paragraph is *"Being in the root confers no authority (§0.2)"*. Three revisions and one
 hostile review searched `governance/` for the root-promotion mandate and reached §0.2, §0.4, §47
 and Annex I.2 — the four passages that describe the **bootstrap procedure**. None reached the
 section that describes the **steady state**, and the steady state is what the candidate was about.
@@ -203,8 +203,8 @@ EVIDENCE         P-1  governance/GOVERNANCE_v3.1.1.md lines 180–182, read at H
                       five terms hit body lines 67, 70, 86, 440, 444 — all bootstrap passages
 
 REVIEW           L-1 is the entry most worth attacking, and F-1 in the prep document is where it
-                 is load-bearing. A reviewer may hold that body §8's *"vive nella chat grafica
-                 associata a <REPO_ROOT>"* denotes the Orchestrator's association with the root
+                 is load-bearing. A reviewer may hold that body §8's *"has its session in the graphical chat
+                 associated with <REPO_ROOT>"* denotes the Orchestrator's association with the root
                  as canonical batch surface rather than the chat's location — in which case §8
                  does not confirm the operator's architecture, L-1's example evaporates, and the
                  lesson survives only as a general principle without this instance. I do not

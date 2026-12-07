@@ -184,10 +184,10 @@ what I was about to write:
 - **Finding 3 — what *does* discriminate.** Burial. And it resolves the P47T anomaly rather than
   merely recording it: P47 sits **51 Å from the active site**, in an autonomous WW1 module, so its
   lesion is **functional** (PPxY binding abolished, Mallaret's pull-down) **and not structural** —
-  *"ed è esattamente per questo che la proteina P47T è presente a livelli normali. La serie torna."*
+  *"and that is exactly why P47T protein is present at normal levels. The series is internally consistent."*
 - **And a caution on `TX-003` sharper than the one I intended to propose:** a **buried proline in an
-  α-helix imposes a backbone constraint a chaperone cannot remove** — *"un chaperone favorisce il
-  raggiungimento di uno stato foldato, non cambia la chimica del backbone"* — so the open question
+  α-helix imposes a backbone constraint a chaperone cannot remove** — *"a chaperone promotes
+  folding while leaving the backbone chemistry unchanged"* — so the open question
   is whether a folded *and catalytically active* state exists for Q230P at all. With the two sides
   weighed (8.2 Å from the triad, so perturbation by proximity not contact; against 22 heavy contacts
   within 5 Å in a dense core) and the honest verdict that neither is decisive in silico.
@@ -269,3 +269,5 @@ its co-attributed sources is unread and says the opposite — which is a decreas
 not an increase in declared debt.
 
 [Update 2026-11-17, CC-20261117-ORCHESTRATOR-P47T-ABUNDANCE-WORDING-01 (IT; wording from the closure note IT56-Q05 of SCI, held files only): where this file says P47T protein is normal or at wild-type amount (lines 153,175), read "present, similar by the authors' wording, not quantified; folded state and stability untested". Descriptive mention only; no argument in this file depends on equal abundance. The original sentences above are not edited. Nothing else in this file changes.]
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/wave7_verification_mallaret_chain_20260922.md).*

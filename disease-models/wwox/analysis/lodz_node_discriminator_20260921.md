@@ -419,9 +419,9 @@ they simply did not do so in R8 and R9.
 
 ## 5 · Can 33520443 serve as independent corroboration of `DL-MECH-020`? — NO
 
-`DL-MECH-020` carries the standing caution: *"il ramo HIF1α/WWOX è stato lavorato anche dal gruppo
-Bendinelli/Desiderio (CORPUS P396, Eur J Cancer 2013), oggi in watchlist per ritrattazioni seriali →
-non usare quella linea come corroborazione indipendente."* The brief asks whether the Lodz line can
+`DL-MECH-020` carries the standing caution: *"the Bendinelli/Desiderio group also studied the HIF1α/WWOX branch
+(CORPUS P396, Eur J Cancer 2013). That group is now on the watchlist for repeated retractions →
+exclude that line from independent corroboration."* The brief asks whether the Lodz line can
 replace that branch. **It cannot, for four independent reasons, any one of which is sufficient.**
 
 1. 🔴 **It is not an additional voice — it is the same voice, upstream.** Authors:
@@ -657,3 +657,5 @@ Comparators named and verified against the registries via `registry_records.py`:
 [DOI: 10.1038/cdd.2014.95](https://doi.org/10.1038/cdd.2014.95) ·
 [DOI: 10.3390/ijms23063326](https://doi.org/10.3390/ijms23063326).
 **Not medical advice.***
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/lodz_node_discriminator_20260921.md).*

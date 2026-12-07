@@ -10,7 +10,24 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def exportable(root, db):
+def english_annotations(records, translations):
+    """Translate display text without changing annotation node identities."""
+    for source in records:
+        edge = source.copy()
+        for field in ("subject", "relation", "object"):
+            original = edge[field]
+            translated = translations.get(digest(original.encode()), original)
+            if translated == original:
+                continue
+            edge[field] = translated
+            if field != "relation":
+                edge[field + "_id"] = identity(
+                    edge["scope"], edge["path"], edge["line"], original
+                )
+        yield edge
+
+
+def exportable(root, db, translations):
     records = {}
     for audit in reviews(root / "files/graph-curation/output/reviews"):
         for edge in audit.get("edges", []):
@@ -42,7 +59,8 @@ def exportable(root, db):
                 anchor_sha256=digest(edge["anchor"].encode()),
             )
             records[identity(*public.values())] = public
-    return [records[key] for key in sorted(records)]
+    ordered = (records[key] for key in sorted(records))
+    return list(english_annotations(ordered, translations))
 
 
 def project(graph, filename, tracked, laboratory_versions):
@@ -57,8 +75,11 @@ def project(graph, filename, tracked, laboratory_versions):
         if current != edge["version"]:
             continue
         ids = []
-        for name in (edge["subject"], edge["object"]):
-            node_id = "curatore:" + identity(edge["scope"], path, edge["line"], name)
+        for field in ("subject", "object"):
+            name = edge[field]
+            node_id = "curatore:" + edge.get(
+                field + "_id", identity(edge["scope"], path, edge["line"], name)
+            )
             graph["nodes"][node_id] = dict(
                 id=node_id,
                 kind="curator annotation",

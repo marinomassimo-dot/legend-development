@@ -64,8 +64,8 @@ its absence already produced a documented error in this session — mine.
 - **SEVERITY** 🔴 HIGH — not for its size, but because its absence has already caused harm in this
   session.
 - **CURRENT CANONICAL TEXT** — `discovery_ledger_current.md:852`, inside a *limitations* bullet:
-  *"relSASA e SSE sono calcolati su un **monomero**, ma WWOX **omodimerizza via SDR** e l'interfaccia
-  non è modellata"*.
+  *"relSASA and SSE are calculated for a **monomer**, while WWOX **homodimerizes through SDR** and the interface
+  is unmodeled"*.
 - **PROPOSED CHANGE** — **TAG only.** Mark *"WWOX omodimerizza via SDR"* `PREMISE: UNVERIFIED`.
   Nothing deleted, reversed or re-scored.
 - **PRIMARY SUPPORT** — the clause carries **no source, no PMID, no wikilink and no epistemic tag**.
@@ -304,3 +304,5 @@ later surprised that cerebellar supplementary material existed and was seen. **N
 
 🔴 **Nothing in this addendum is medical advice. No canonical file was modified. The six remain
 `PROPOSED, NOT PROPAGATED`, and no recommendation in §2 above has been altered.**
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/disease-models/wwox/research/OPERATOR_DECISION_PACKET_6_20260922.md).*

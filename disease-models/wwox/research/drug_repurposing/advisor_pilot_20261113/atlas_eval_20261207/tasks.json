@@ -1,0 +1,8 @@
+{
+ "T1": "Which compound cards under disease-models/wwox/research/drug_repurposing/continuous_compounds/ and disease-models/wwox/research/drug_repurposing/cards_early/ name PMID 30290271, and in what role (evidence, comparator, caution)? List the card folders and files.",
+ "T2": "What do the held sources and registers contain that measures parvalbumin-positive cell counts in Wwox loss? Give the PMIDs and what each measures.",
+ "T3": "How is perampanel connected to PMID 35654603 in the repository? Give the chain of records.",
+ "T4": "If the claims of PMID 34268881 were withdrawn, which records in disease-models/wwox/registries/claim_registry_current.md and disease-models/wwox/research/discovery_ledger_current.md, and which compound cards under continuous_compounds/ and cards_early/ (drug_repurposing), would need review? List record IDs and card folders.",
+ "T5": "Which open questions or needs concern the chloride gradient or GABA-A polarity in Wwox models, and what is each one's status?",
+ "T6": "Propose three testable hypotheses linking GSK-3 signalling and myelination in Wwox loss, each with the repository records that support it, the closest existing statement it could duplicate, and one finding that would refute it."
+}

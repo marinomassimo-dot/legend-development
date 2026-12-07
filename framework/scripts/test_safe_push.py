@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regressions for safe_push.py — every one is a refusal path, because the refusals are the tool."""
 from __future__ import annotations
-import fcntl, os, subprocess, sys, time, unittest
+import contextlib, fcntl, io, os, subprocess, sys, time, unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -741,6 +741,44 @@ class SafePushCopiedSentences(unittest.TestCase):
             message = subprocess.run(["git", "-C", str(root), "log", "-1", "--format=%B"], capture_output=True, text=True).stdout
             self.assertIn("Copied-Sentence-Check: skipped (--no-copied-sentence-check)", message)
             self.assertNotIn("COPIED_CARD_SENTENCES: stub", done.stdout)
+
+
+class SafePushSlowCommandRetry(unittest.TestCase):
+    """2026-12-07: two landings were refused because a command inside a suite passed its limit on a saturated machine. Such a run is repeated once; a real failure is not."""
+
+    def check(self, body: str):
+        tool = _load_tool()
+        tool._red_at_base = lambda base, reds: {entry: set() for entry in reds}
+        said = io.StringIO()
+        with TemporaryDirectory() as td, contextlib.redirect_stdout(said):
+            suite = ("import pathlib, subprocess, sys, unittest\n"
+                     "runs = pathlib.Path(__file__).with_suffix('.runs')\n"
+                     "runs.write_text(runs.read_text() + 'x' if runs.exists() else 'x')\n"
+                     "class T(unittest.TestCase):\n    def test_x(self):\n" + body +
+                     "if __name__ == '__main__':\n    unittest.main(verbosity=2)\n")
+            (Path(td) / "test_stub.py").write_text(suite, encoding="utf-8")
+            refusal = tool.landing_check("0" * 40, ["test_stub.py"], Path(td))
+            runs = len((Path(td) / "test_stub.runs").read_text())
+        return refusal, runs, said.getvalue()
+
+    SLOW = "        subprocess.run([sys.executable, '-c', 'import time; time.sleep(30)'], timeout=0.5)\n"
+
+    def test_a_command_that_ran_out_of_time_once_is_repeated_and_the_push_goes_on(self) -> None:
+        refusal, runs, said = self.check("        if len(runs.read_text()) == 1:\n    " + self.SLOW)
+        self.assertEqual((refusal, runs), ("", 2), said)
+        self.assertIn("LANDING-SUITE RETRY test_stub.py", said)
+
+    def test_one_that_stays_slow_refuses_and_says_it_is_a_timeout(self) -> None:
+        refusal, runs, said = self.check(self.SLOW)
+        self.assertEqual(runs, 2, said)
+        self.assertIn("this push turns a suite red", refusal)
+        self.assertIn("ran out of time on both runs", refusal)
+
+    def test_a_failed_assertion_is_not_repeated_and_not_called_a_timeout(self) -> None:
+        refusal, runs, said = self.check("        self.assertEqual(1, 2)\n")
+        self.assertEqual(runs, 1, said)
+        self.assertIn("this push turns a suite red", refusal)
+        self.assertNotIn("ran out of time", refusal)
 
 
 class SafePushLandingSuites(unittest.TestCase):

@@ -5,6 +5,9 @@
 carried a `complete_fulltext_read` receipt. The gate re-ran unchanged on 2026-09-09
 ([`2026-09-09.md`](2026-09-09.md) § 2): "the 31 excluded remain correctly excluded."
 
+> 2026-12-06 (SCI, ADV-584): the Italian registry quotations in this audit are given in English translation
+> (the registry held them in Italian); the originals stay in git history at commit `d7cf0acf7`.
+
 This audit does **not** re-read them. The duplicate-work gate exists to prevent exactly that, and
 re-reading on suspicion alone would be the waste it guards against. It ranks the 31 by risk on
 evidence that can be cited, and re-examines only where a **concrete new anomaly** — not a
@@ -71,7 +74,7 @@ registry's own `Source:` and `Wikilinks:` lines.
 
 | # | PMID | Risk | Load-bearing weight | Evidence for the ranking | Triage |
 |---:|---|---|---|---|---|
-| 1 | **34831305** | **HIGH** | Wikilink support of **CB 003** and **CB 004**; PMID-cited inside CLAIM 016 | `paper_registry_current.md` PAPER 063 states verbatim: *Source type:* "review narrativa / atlante di modelli — **nessuna coorte sperimentale nuova**"; *clinical relevance:* "**BACKGROUND come evidenza di claim**"; *Claim links:* "**none — è una sintesi, non una replica indipendente dei primari che elenca**". The registry says it is not claim evidence; two consolidated baselines wikilink it as support. Axis 2 at maximum. | RE-ACQUIRE ONLY |
+| 1 | **34831305** | **HIGH** | Wikilink support of **CB 003** and **CB 004**; PMID-cited inside CLAIM 016 | `paper_registry_current.md` PAPER 063 states (translated from the Italian): *Source type:* "narrative review / atlas of models — **no new experimental cohort**"; *clinical relevance:* "**BACKGROUND as claim evidence**"; *Claim links:* "**none — it is a synthesis, not an independent replication of the primaries it lists**". The registry says it is not claim evidence; two consolidated baselines wikilink it as support. Axis 2 at maximum. | RE-ACQUIRE ONLY |
 | 2 | **34747138** | **HIGH** | **SOLE named `Source:` of CB 004** (T2); co-wikilink of CB 003 | CLAIM 004 `Source:` names PMID 34747138 and no other. The only one of the 31 whose content reaches `disease_model.md` (L43, "Repudi 2021"). Its manifest does not carry the `panel_text_relation` key, so text-versus-figure agreement is undocumented for its 4 figure locators. | RE-ACQUIRE ONLY |
 | 3 | **34634460** | **HIGH** | **SOLE wikilink of CB 021** (T2) | CLAIM 021 `Wikilinks:` names PAPER 031 alone. Manifest self-flags: *"THE PPI IS A THIRD OF THE PREVIOUS PAPER'S AND THAT CHANGED WHAT COULD BE CLAIMED… At full-figure scale I first misread whic[h]"* — a sole-source baseline resting on a figure surface at 101–108 effective ppi. 2 `text_contradicted_by_panel` locators. | RE-ACQUIRE ONLY |
 | 4 | **42422765** | **HIGH** | **SOLE wikilink of CLAIM 011** (`flagged for review`, T2); shared in CLAIM 031 | `disease_model.md` L45 still reads "dose-dependent durable rescue" — the lexicon CLAIM 011's flag and `working_model_current.md` corrected to a *threshold*. An un-propagated correction sitting in the disease model. 2 `text_contradicted_by_panel`, one of them: *"THE PAPER'S TEXT CONTRADICTS ITS OWN FIGURE 4."* | NO ACTION (referred) |
@@ -101,7 +104,7 @@ registry's own `Source:` and `Wikilinks:` lines.
 | 28 | **30370248** | **LOW** | No claim | Narrative review, no claim linkage — axis 2 exposure without axis 1 weight. Digest reproduced. | NO ACTION |
 | 29 | **25491415** | **LOW** | No claim | Review, no claim linkage. | NO ACTION |
 | 30 | **22634283** | **LOW** | No claim (corpus placeholder) | Manifest: *"TWENTY REFS CHECKED, ZERO RECEIPTS ANYWHERE"* — population stated with its denominator. Independent biophysics group; the manifest notes its interpretation is unusually restrained. | NO ACTION |
-| 31 | **24871327** | **LOW** | No claim, **affirmatively** | Registry states: *"Claim links: none — nessuna claim canonica ne dipende, e la lettura è la ragione per cui non ne nasce una."* A read that produced a documented negative. The safest record in the set. | NO ACTION |
+| 31 | **24871327** | **LOW** | No claim, **affirmatively** | Registry states: *"Claim links: none — no canonical claim depends on it, and the read is the reason none arises from it."* (translated from the Italian) A read that produced a documented negative. The safest record in the set. | NO ACTION |
 
 ---
 
@@ -289,8 +292,8 @@ operator's; the registry schema is reserved.
   primaries list of § 7.3.
 
 - **`CC-CANDIDATE-auditor31-34831305-01` · A review carrying baseline weight against its own
-  record.** PAPER 063 declares `Claim links: none — è una sintesi, non una replica indipendente`
-  and `BACKGROUND come evidenza di claim`, while CLAIM 003 and CLAIM 004 — both
+  record.** PAPER 063 declares (translated from the Italian) `Claim links: none — it is a synthesis, not an independent replication`
+  and `BACKGROUND as claim evidence`, while CLAIM 003 and CLAIM 004 — both
   `consolidated baseline` — carry it as a `Wikilinks:` support and CLAIM 016 cites its PMID.
   Proposes that the contradiction be resolved in one direction or the other. **This candidate
   proposes no change to any claim**; adjudicating a baseline is not an auditor's act.
@@ -301,9 +304,9 @@ It is too large to be a candidate and is not mine to resolve.
 
 **Consolidated baseline `CLAIM 003`'s named primary source has never been read in full.** Its
 `Source:` line reads "Repudi et al., 2021, *Brain*" = PAPER 004 = **PMID 33914858**, whose registry
-record carries `Status: integrated` alongside the note *"Full-text PDF OA-ma-bot-blocked (Oxford
-advance-access) → handoff … per recupero manuale; arricchimento quantitativo del claim rimandato al
-PDF."* That PDF was never acquired; § 6.1 of [`2026-09-09.md`](2026-09-09.md) records that
+record carries `Status: integrated` alongside the note *"Full-text PDF OA-but-bot-blocked (Oxford
+advance-access) → handoff … for manual retrieval; quantitative enrichment of the claim deferred to the
+PDF."* (translated from the Italian) That PDF was never acquired; § 6.1 of [`2026-09-09.md`](2026-09-09.md) records that
 `scientist-a` failed to acquire it yesterday through a 19-tier lawful cascade, and that the
 previously held copy did not survive the empty `files/` tree.
 

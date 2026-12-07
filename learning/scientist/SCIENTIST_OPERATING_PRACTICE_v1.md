@@ -118,8 +118,8 @@ scan and before the text. Four operations:
 2. **Profile the senior/corresponding group**: real experimental research (lab / models / therapy
    / trials) versus observational-only versus *academic production* — synthesis with no new
    message. Funding, conflicts, track record.
-3. **Weight, do not decide.** The manual states it flatly: group credibility *"NON decide la
-   verità del claim"* — it raises or lowers **priority and depth of analysis**, nothing else.
+3. **Weight, do not decide.** The manual states it flatly: group credibility *"cannot decide
+   whether a claim is true"* — it raises or lowers **priority and depth of analysis**, nothing else.
 4. **Emit an ALERT** for a high-credibility, high-relevance group so the reading gets more depth,
    not more trust.
 
@@ -135,7 +135,7 @@ Two refinements the practice actually applies, visible in the artifacts:
   `Aqeilan RI[Author] = 137; … AND WWOX[Title/Abstract] = 64`, with the route and date of the
   query. A group is characterised by a measurement, not an adjective.
 - **credibility can be *negative* and it travels.** The discovery ledger carries a
-  ⚠️ *cautela credibilità* on a specific HIF1α/WWOX branch worked by a group under a serial-
+  ⚠️ *credibility caveat* on a specific HIF1α/WWOX branch worked by a group under a serial-
   retraction watch, with the operative consequence spelled out: *do not use that line as
   independent corroboration.* Group context enters as a **constraint on how evidence may be
   combined**, not as a score.
@@ -149,8 +149,8 @@ public, so a new Scientist cannot inherit it.
 
 ## 1.2 · Phase 2 — Surface preflight, before anything is opened (area 1)
 
-`deep_dive_manual.md` § 4bis: *"**Prima di leggere una riga**, cerca la superficie strutturata, e
-registra l'esito in entrambi i casi."*
+`deep_dive_manual.md` § 4bis: *"**Before reading a line**, look for the structured source and
+record whether you found it."*
 
 The rule it operationalises is `gold_is_in_the_details.md` 5d: **prefer XML/HTML PMC over the PDF,
 always, and record the absence.** The manual's own diagnosis of why the rule kept failing is the
@@ -188,7 +188,7 @@ not."*
 
 - **Abstract first or full text first?** Neither, as posed. The abstract is used for *triage
   ordering only*, and `gold_is_in_the_details.md` rule 8 is unusually blunt about the hazard:
-  *"Un abstract non è una lettura"*, and a local abstract corpus is *"a map, never the
+  *"An abstract does not count as a full-text read"*, and a local abstract corpus is *"a map, never the
   territory"* — enforced at the append primitive (`corpus_firewall.py`) rather than asserted,
   precisely because hundreds of greppable local abstracts make answering from them **feel** like
   working. `abstract` is not an evidentiary `surface` anywhere in the manifest schema
@@ -228,26 +228,24 @@ rule 1: no tier, score or category authorises *not* reading; `background`, `Tier
 discarding a study, the ranking is broken — fix the ranking, don't lose the study."* Depth is
 escalated (§ 6.2) when the paper is WWOX-direct, model-shifting, claim-shifting, safety-relevant,
 or opens a research line — and the escalation criterion is stated as a question about the system,
-not about the paper: *"capire cosa il paper permette di vedere che prima il sistema non vedeva
-bene."*
+not about the paper: *"identify what the paper makes visible that the system previously struggled to see."*
 
 ## 1.4 · Phase 4 — Declare the reading budget before spending it (area 3)
 
 `deep_dive_manual.md` § 4ter, and it is the sharpest piece of self-knowledge in the repository:
 
-> `coverage.figures: read` senza un solo locator su una figura **non regge**. È la casella più
-> facile da spuntare e la più difficile da contestare a posteriori, perché nulla nel record dice
-> quante figure c'erano.
+> `coverage.figures: read` **requires at least one figure locator**. It is the easiest box
+> to check and the hardest to challenge later when the record omits the figure count.
 
 So: **every main figure receives a locator or a named waiver**, and — the load-bearing sentence —
 **the denominator is panels, not the reader**:
 
-> *Pannelli coperti su pannelli presenti*, con `figures_present` derivato dalle didascalie — un
-> rapporto `figure per paper` misura quanto è stato letto **diviso quanto quel lettore ha deciso
-> di guardare**, che è una misura di sé stessi.
+> *Panels covered over panels present*, deriving `figures_present` from the captions. A
+> `figure per paper` ratio divides what was read **by what the reader chose to examine**,
+> using the reader’s own choice as the denominator.
 
-No fixed threshold is written down, deliberately: *"una soglia ricordata da una persona è una
-soglia che si aggiorna per far tornare il verde."*
+No fixed threshold is written down, deliberately: *"a threshold kept in someone’s memory can be
+moved to make a check pass."*
 
 Resolution is part of the budget, not an afterthought. `figure_ppi_preflight.py` inventories a
 PDF's raster ceiling **before** rendering; the resolution actually read goes into the locator's
@@ -394,7 +392,7 @@ Three procedural rules that come from figure work specifically:
 2. **Verify the download.** `md5 -q <dir>/*.png | sort -u | wc -l` must equal the number of
    figures, and `file -b` must never say "HTML document". Twice in one day a loop produced seven
    identically-sized HTML error pages that would have been fingerprinted and declared as figures.
-   *"Digest tutti uguali = nessuna figura scaricata."*
+   *"Identical digests for every file mean that no figures were downloaded."*
 3. **Measure every retrieval route and take the best**, because which route wins is not stable:
    on `PMID 34747138` the article PDF held 200 ppi against the OA bundle's 100; on
    `PMID 42422765` every PDF route is closed and a 104 ppi CDN copy is all there is.
@@ -408,14 +406,14 @@ Three procedural rules that come from figure work specifically:
 export found that **no verbatim locator existed anywhere in the canonical state**, across every
 complete read in the ledger — fourteen had to be recovered by reopening papers already read.
 
-> *Catturare la frase mentre il documento è aperto costa secondi; recuperarla dopo costa la
-> lettura una seconda volta.*
+> *Capture the sentence while the document is open. It takes seconds. Retrieving it later costs
+> a second read.*
 
 A locator is four fields plus its binding:
 
 | field | content | failure it prevents |
 |---|---|---|
-| `proposition` | what the quote is evidence **for** — *"se non lo sai dire, la citazione è decorativa"* | a quote that supports nothing |
+| `proposition` | what the quote is evidence **for** — *"a quotation is decorative if you cannot say what it supports"* | a quote that supports nothing |
 | `snippet` | verbatim, ≥30 contiguous characters | reconstruction |
 | `anchor` | section / figure / table, **plus the resolution read at** | an unlocatable or unreproducible claim |
 | `surface` | `body` / `figure` / `table` / `supplement` — **never `abstract`** | abstract material entering as evidence |
@@ -617,8 +615,8 @@ The ranking axes are **two, orthogonal, never collapsed** (`deep_dive_manual.md`
 
 - **TYPE** → evidential strength. A review **corroborates baselines, it does not create `DATO`**;
   a preprint is `observation` until peer-reviewed;
-- **RECENCY** → importance and currency. *"NON declassare uno studio perché recente. 'Nuovo non è
-  migliore, ma nuovo è nuovo'"* — a recent paper starts from the best of the prior work and adds,
+- **RECENCY** → importance and currency. *"A recent publication date alone gives no grounds for downgrading a study. Recency and quality
+  are distinct"* — a recent paper starts from the best of the prior work and adds,
   so it can be the **FRONTIER**. Recency raises **priority and inferential ambition**, never
   certainty. Where a recent paper conflicts with an old baseline, weigh method and replication —
   *"non deferire d'ufficio al vecchio"*.
@@ -659,13 +657,12 @@ on its own, or drive a clinical-strategic choice. Note the shape: the low verdic
 
 ## 1.13 · Phase 13 — Brainstorming, and the wall that keeps it separate (area 11)
 
-`deep_dive_manual.md` § 10 forbids the opposite error too: *"È vietato essere eccessivamente
-conservativi … rifugiarsi in output prudenti ma sterili."* Generation is **mandatory**
+`deep_dive_manual.md` § 10 forbids the opposite error too: *"Avoid excessive caution … produce work that generates new avenues for research."* Generation is **mandatory**
 (§ 7.9 Research Expansion, § 7.10 Strategy Space, § 8.1 hidden-message extraction), with the
 obligatory question:
 
-> *"Se questo paper fosse letto da un ricercatore molto esperto, quale messaggio importante
-> potrebbe vedere che il lettore standard perderebbe?"*
+> *"What important finding might an experienced researcher see in this paper
+> that a typical reader would miss?"*
 
 Separation is achieved by **destination**, not by tone. The five things the task asks to keep
 apart live in five different files with different write rules:
@@ -688,11 +685,10 @@ measurable readout) · a **causal statement written as signed edges** (`Q230P
 evidence *supports / refutes / neutral* · proposed experiment with expected readout and
 feasibility · transfer rationale · novelty · disease relevance · interconnections. Leads are
 **never deleted, only re-statused** (`open · maturing · promoted-to-CC · parked · refuted`), and
-several entries carry a *"Riflessione di processo"* — what reading this taught about reading.
+several entries carry a *"Process reflection"* — what reading this taught about reading.
 
 And the cross-domain expansion has a hard traceability condition (§ 9): every expansion must trace
-back `pathway → WWOX claim → originating paper`. *"Se la tracciabilità si perde, l'espansione non
-è valida."*
+back `pathway → WWOX claim → originating paper`. *"Expansion requires a traceable evidence chain."*
 
 ## 1.14 · Phase 14 — Landing, and the diagnosis that must precede the good news
 

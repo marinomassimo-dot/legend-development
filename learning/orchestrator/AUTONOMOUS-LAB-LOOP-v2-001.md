@@ -167,7 +167,7 @@ OBSERVED   git grep -l "EVENT_ID\|event_ledger\|events.jsonl" <all refs> -- 'led
 ```
 
 Annex J.1 specifies it in full — 23 event types, `CLOSES_EVENT_ID` linkage, strict append-only,
-replay semantics — and delegates one open choice to Plan: *"(a) event file per-attore nel proprio
+replay semantics — and delegates one open choice to Plan: *"(a) each actor's event file in their own
 worktree […] oppure (b) eventi derivati da commit + messaggi ACKati."* **That choice has not been
 made, and consequently nothing has been built.** `governance/plan_defined_parameters.md`
 frontmatter still lists `J.1 ledger design` among its delegated parameters.
@@ -351,10 +351,10 @@ already assigned, and all three to Orchestrator:
 
 | H.1 row | Authority | Dispatch category |
 |---|---|---|
-| Task / priorità / riassegnazione / generation | Orchestrator | ordering |
+| Task / priority / reassignment / generation | Orchestrator | ordering |
 | Livello Ladder (≥ floor) e reviewer | Orchestrator | validation requests |
 | Classificazione `HUMAN_REQUIRED` ordinaria | Orchestrator | the escalation decision itself |
-| Aggiudicazione challenge | Orchestrator (con rationale) | — |
+| Challenge adjudication | Orchestrator (with rationale) | — |
 | `CANONICAL_BATCH_COMMIT` | Orchestrator (unico, lease ACTIVE) | — |
 
 **Routing is the exception, and it is the interesting one.** *Routing* in the dispatch's sense —
@@ -368,7 +368,7 @@ exist.
 | H.1 row | Authority |
 |---|---|
 | Spese / MAJOR approval / governance | Operatore |
-| Strategia complessiva | Operatore |
+| Overall strategy | Operatore |
 
 J.3 refines the first into five approval types: `MAJOR | SPEND | DESTRUCTIVE | GOVERNANCE |
 STRATEGIC`. Annex J.4 fixes `DEFAULT_EXTERNAL_SPEND = 0`, making every paid operation a
@@ -544,11 +544,9 @@ apart will report a healthy actor as failed — which is § 7's problem.
 ### 7.2 · Two structural points about how MONITOR must be built
 
 **It is a derivation, never a poll.** J.1's *"state changes by appending, never by mutating"*
-plus its sovereignty clause — *"lo stato repo resta sovrano — in conflitto vince il repo; il
-ledger è audit e analisi, mai seconda fonte di verità"* — fix the shape completely. The monitor
+plus its sovereignty clause — *"repository state remains authoritative. It resolves conflicts, while the ledger supports audit and analysis"* — fix the shape completely. The monitor
 view is recomputed from the immutable stream and cross-checked against durable repo state; where
-they disagree, **the repo wins and the gap is itself the finding** (J.1 DETECTION: *"incrocio
-ledger ↔ stato durevole (gap = evento mancante)"*).
+they disagree, **the repo wins and the gap is itself the finding** (J.1 DETECTION: *"ledger ↔ durable-state cross-check (a gap is a missing event)"*).
 
 **Absence is not death, and the rule is already written.** From the harness probe, `PROPOSED` and
 adopted here as the constraint on any monitor:
@@ -595,7 +593,7 @@ E.2   LEARNING_INDEX — durability: Plan · epistemic curation: Mirror
       confirmation classes: ORIGINAL_OBSERVATION | REPLICATION | EXPOSURE_AFTER_BROADCAST
       only the first two count fully; threshold ≥2, or 1 + Mirror validation
 E.3   PROVISIONAL_OPERATIONAL_PRACTICE — hypothesis, success AND failure criterion, expiry,
-      rollback. At expiry: PROMOTE | REJECT | EXTEND_WITH_REASON. "Mai provisional per sempre."
+      rollback. At expiry: PROMOTE | REJECT | EXTEND_WITH_REASON. "Provisional status must end."
 E.5   RAW ARCHIVE → Mirror clustering → ACTIVE LESSONS → role subset → rehydration
       lossless raw · derived_from: [LEARN-###] on every lesson · per-role size budget
 E.6   Session Learning Record, persisted by WORK_COMMIT at milestone granularity
@@ -739,7 +737,7 @@ would be defective rather than autonomous:
 - any external spend — `DEFAULT_EXTERNAL_SPEND = 0` makes this fail-closed by default (J.4);
 - reopening an actor declared `DOWN` — the compensating protocol for the absent failure-detector
   is explicitly *"riapertura operatore"* (J.0);
-- promotion of `BOOTSTRAP_CONTROLLER → Orchestrator`, *"mai autoassunzione"* (H.1, Annex I);
+- promotion of `BOOTSTRAP_CONTROLLER → Orchestrator`, *"never self-assigned"* (H.1, Annex I);
 - **the activation act the contracts still need.** `DEC-20260822` consequence 3: *"A new,
   explicit activation act is required […] This record does not perform it, does not schedule it,
   and does not specify its form."*

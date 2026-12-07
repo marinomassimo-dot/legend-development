@@ -32,7 +32,7 @@ What the three sources measured: **survival, lifespan, growth, gross morphology,
 
 > **Title:** *WWOX haploinsufficiency is not deleterious **for survival, growth and gross morphology**: the therapeutic threshold is well below full restoration* — **on those endpoints**.
 >
-> **Summary, first sentence:** *La perdita di un solo allele di WWOX **non produce fenotipo sugli endpoint misurati** (sopravvivenza, crescita, morfologia macroscopica, neoplasia spontanea, comportamento osservato). `PREMISE: NOBODY_LOOKED` su cognizione, EEG ed eccitabilità di rete.*
+> **Summary, first sentence:** *Loss of one WWOX allele **produces no phenotype on the measured endpoints** (survival, growth, gross morphology, spontaneous neoplasia, and observed behavior). `PREMISE: NOBODY_LOOKED` applies to cognition, EEG, and network excitability.*
 
 🔴 **The corollary is where the therapeutic weight actually sits, and it needs one clause, not a rewrite.** *"Correggere o compensare un solo allele basta"* must become *"basta **per gli endpoint su cui la soglia è nota**"*. The dose argument survives; it stops being unconditional.
 
@@ -101,3 +101,5 @@ The candidate bundles **`D-17`** — a new `DEFAULTS THAT BIT US` row generalisi
 ---
 
 *Orchestrator, 2026-09-21. READ-ONLY; no canonical file modified; no candidate propagated. Every quotation re-verified against the registry at commit `4e053ba`. Not medical advice.*
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/disease-models/wwox/research/candidate_adjudication_20260921.md).*

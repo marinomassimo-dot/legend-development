@@ -26,10 +26,10 @@ tidy.
 | **Q1** | *What does this paper establish about WWOX's engagement partners and PPxY/PY-motif binding?* | original read — `partial_fulltext_read`, `reading_state.md:67` |
 | **Q2** | *Does anything in our corpus actually support the assertion that **WWOX homodimerises via its SDR**?* | today |
 
-**Why Q2 exists now.** `discovery_ledger_current.md:852` carries, inside a `Limiti` bullet:
+**Why Q2 exists now.** `discovery_ledger_current.md:852` carries, inside a limitations bullet:
 
-> *"relSASA e SSE sono calcolati su un **monomero**, ma WWOX **omodimerizza via SDR** e l'interfaccia
-> non è modellata"*
+> *"relSASA and SSE are calculated for a **monomer**, while WWOX **homodimerizes through SDR** and the interface
+> is unmodeled"*
 
 🔴 **No source, no PMID, no wikilink, no epistemic tag** — verified at source this session.
 `CC-20260922-SDR-HOMODIMER-PREMISE-01` already proposes tagging it. Q2 asks the next question the
@@ -112,3 +112,5 @@ Not `EXPERIMENT-CHANGING`: no experiment changes, because the decisive test
 session that a re-read's yield came from *the part of the paper the first reader's question made
 irrelevant*. That is now three instances of the same pattern, which is the strongest evidence
 `recursive_reread` has.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/REREAD_schuchardt2013_sdr_homodimer_20260922.md).*

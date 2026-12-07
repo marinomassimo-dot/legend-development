@@ -151,7 +151,7 @@ it calls for. The quoted documents were deliberately left uncorrected.
 
 ### 3.3 Two further assertions worth correcting
 
-- **"Il lavoro non compare nella roadmap corrente"** (register, 2026-10-10, on the rescue paper).
+- **"The work does not appear in the current roadmap"** (register, 2026-10-10, on the rescue paper).
   True of the roadmap; **false of this repository**, which has read the paper. § 5.
 - **Monarch/DGIdb "PARTIAL"** (register, repeatedly, as of the public baseline). Re-measured:
   the adapter is `PRESENT_AND_RUNNABLE` and three of the six P2 improvements the plan asks for
@@ -288,7 +288,7 @@ spend, no new dependency, no new framework, no new gate and no new registry:
 
 | Increment | Status | Evidence |
 |---|---|---|
-| Bridge: the four explicit label-search states, outcome and coverage on separate axes (roadmap § "Stati nel raccordo e nella scheda", P4 "Ricerca delle schede farmacologiche") | **DONE** | `framework/scripts/repurposing_bridge.py`; `test_label_lookup_states_stay_four_different_facts` |
+| Bridge: the four explicit label-search states, outcome and coverage on separate axes (roadmap § “States in the bridge and card”, P4 “Search for drug labels”) | **DONE** | `framework/scripts/repurposing_bridge.py`; `test_label_lookup_states_stay_four_different_facts` |
 | Bridge: the later P4 fields — endpoint pursued, functional evidence available, temporal/model limit, cellular context — present and UNKNOWN rather than absent | **DONE** | same file; `test_later_p4_fields_are_present_and_unknown_not_absent` |
 | Bridge: an empty assertion list reported as an abstention, distinct from a search that returned nothing | **DONE** | `test_empty_assertion_list_is_an_abstention_not_an_empty_lookup` |
 | `WOREE_RESCUE_REFERENCE` scaffold with the five endpoint families and eight demanded columns | **DONE** | [`woree_rescue_reference_scaffold.md`](woree_rescue_reference_scaffold.md) |
@@ -350,3 +350,5 @@ The four scientific current files, `disease_model.md`, `_external_repos/MANIFEST
 `kg_thin_slice.py`, any registry, any ledger, any receipt, and any gate. No computational output
 was promoted to `DATO`. No molecule was named as a candidate. No dose, administration or
 individual recommendation appears anywhere in this directory. Nothing here is medical advice.
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/disease-models/wwox/research/drug_repurposing/reconciliation_20261020.md).*

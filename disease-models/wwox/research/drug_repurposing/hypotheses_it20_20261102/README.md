@@ -1,6 +1,6 @@
 # IT20 P5 — WWOX-guided hypothesis generation and an operational order of the main investigations (2026-11-02)
 
-**Ordine delle indagini da finanziare, non classifica di efficacia.** Every ordered list produced here ranks the value of
+**Priority for funding the next investigations.** Every ordered list produced here ranks the value of
 the next discriminating test — what its result would change, at what cost — and never the probability of benefit. Where a
 need's direction is unresolved or a documented action pushes the other way, the row says so in its own decisive-uncertainty
 field, and the position must not be read as support for a direction the evidence does not carry.

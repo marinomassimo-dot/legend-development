@@ -86,18 +86,18 @@ review, the handoff or any prior revision.
 
 | Reference | Verified? | Text as it actually reads |
 |---|---|---|
-| body §0.2 | **CORRECT** | heading *"Root ≠ authority vale anche al giorno zero"*; *"La prima chat aperta in `<REPO_ROOT>` NON è Orchestrator per il fatto di trovarsi lì"*; *"La stessa chat viene promossa; non servono due chat root. La promozione è un record durevole (Annex I), mai un'autoassunzione."* |
-| body §0.4 | **CORRECT** | the Controller *"presenta all'operatore la lista esatta delle chat da aprire … e SOLO a condizioni superate acquisisce il lease e diventa ACTIVE_ORCHESTRATOR"*; and *"Perimetro di scrittura pre-promozione: SOLO artefatti di bootstrap"* |
-| body §47 step 10 | **CORRECT** | *"operatore apre le cinque chat restanti"* |
-| body §47 step 14 | **CORRECT** | *"promozione: BOOTSTRAP_CONTROLLER → ACTIVE_ORCHESTRATOR (lease ACTIVE)"* |
-| Annex I.2 steps 1, 4, 6, 9–10 | **CORRECT** | reproduced verbatim; plus *"Perimetro pre-promozione: SOLO artefatti di bootstrap. Lease ACTIVE già esistente → la chat è OBSERVER."* |
-| Annex H.1 | **CORRECT** | *"Spese / MAJOR approval / governance → Operatore"*; and — not previously used — *"WORK_COMMIT · ogni attore, **solo proprio branch**, granularità milestone"* |
+| body §0.2 | **CORRECT** | heading *"Root location confers no authority, including on day zero"*; *"The first chat opened in `<REPO_ROOT>` gains no Orchestrator authority by being there"*; *"The same chat is promoted. One root chat suffices. Promotion requires a durable record (Annex I) and prohibits self-appointment."* |
+| body §0.4 | **CORRECT** | the Controller *"gives the operator the exact list of chats to open … then acquires the lease and becomes ACTIVE_ORCHESTRATOR only when conditions pass"*; and *"Before promotion, write only bootstrap artifacts"* |
+| body §47 step 10 | **CORRECT** | *"the operator opens the five remaining chats"* |
+| body §47 step 14 | **CORRECT** | *"promotion: BOOTSTRAP_CONTROLLER → ACTIVE_ORCHESTRATOR (lease ACTIVE)"* |
+| Annex I.2 steps 1, 4, 6, 9–10 | **CORRECT** | reproduced verbatim; plus *"Before promotion, work is limited to bootstrap artifacts. An existing ACTIVE lease makes the chat an OBSERVER."* |
+| Annex H.1 | **CORRECT** | *"Spending / MAJOR approval / governance → Operator"*; and — not previously used — *"WORK_COMMIT · each actor, **on their own branch**, at milestone granularity"* |
 | body §5 precedence | **CORRECT** | rank 1 NON-NEGOTIABLE GOVERNANCE, rank 2 OPERATOR STRATEGIC DIRECTIVE |
 | body §48 | **CORRECT AS TEXT, MISAPPLIED IN THE PACKAGE** | see F-3 |
-| body §14 | **CORRECT AS TEXT, MISAPPLIED IN THE PACKAGE** | *"mai **due attori** abilitati alla scrittura sulla stessa directory. Critico nella root."* — see F-3 |
+| body §14 | **CORRECT AS TEXT, MISAPPLIED IN THE PACKAGE** | *"never authorize **two actors** to write to the same directory. Critical in root."* — see F-3 |
 | **body §8** | **CORRECT — AND NAMED IN NEITHER THE RECORD NOR ANY REVISION OF ORCHSURF** | see F-1. This is the finding. **v2 of the record adopts it as "Primary basis"** |
 | **body §35.1** | **CORRECT — AND STILL NAMED NOWHERE** | *"Recinto Orchestrator: … NON DEVE: committare lavoro proprio; toccare worktree altrui; … **usare la root come spazio libero**"*. This is the rank-1 statement of exactly what the record's §1 item 4 calls *"root as an accidental work surface"* |
-| body §11 | **CORRECT** | *"WORK_COMMIT → ogni attore, PROPRIO worktree/branch. Durevolezza di lavoro e learning. Obbligatorio, non canonico."* |
+| body §11 | **CORRECT** | *"WORK_COMMIT → each actor, on their own worktree or branch. Durevolezza di lavoro e learning. Obbligatorio, non canonico."* |
 | body §18 | **CORRECT** | *"Persistenza durevole NON negoziabile: ogni record MUST raggiungere lo stato durevole via WORK_COMMIT … il messaggio notifica, il commit fa fede."* Load-bearing for F-7 |
 
 ```
@@ -107,10 +107,9 @@ ENUMERATION IN THE RECORD          INCOMPLETE — body §8, §14 and §35.1 bear
                                    uncited. The omission does not weaken the record; all three
                                    support it, and §8 is the strongest support it has
 ONE CITATION READ ONLY IN PART     the record cites body §5 for its own rank-2 position and does
-                                   not carry §5's second half — the *clausola temporale
-                                   (anti-trinceramento)*: "una vecchia direttiva operatore non
-                                   batte l'Orchestrator di oggi … lo stato durevole delle
-                                   priorità decide." The record's `applies_to` claims reach over
+                                   not carry §5's second half — the *time clause
+                                   (against entrenchment)*: "an old operator directive does not override today’s
+                                   Orchestrator … the durable record of priorities governs." The record's `applies_to` claims reach over
                                    "any future candidate", a forward scope that this clause
                                    qualifies. Not a defect in the architecture and not Plan's to
                                    settle; it is a defect in the citation, and it is the same
@@ -124,15 +123,15 @@ ONE CITATION READ ONLY IN PART     the record cites body §5 for its own rank-2 
 
 ### F-1 · 🔴 Body §8 states the operator's architecture at rank 1, and the package quoted one clause of §8 against the rest of it
 
-`governance/GOVERNANCE_v3.1.1.md` §8 is titled **"ORCHESTRATOR — ROOT, AUTORITÀ, IDENTITÀ"** and
+`governance/GOVERNANCE_v3.1.1.md` §8 is titled **"ORCHESTRATOR — ROOT, AUTHORITY, IDENTITY"** and
 reads, verbatim:
 
 ```
-Orchestrator vive nella chat grafica associata a <REPO_ROOT> (valore concreto nel
-DEPLOYMENT_PROFILE, Annex I) — l'unico ruolo che esegue CANONICAL_BATCH_COMMIT.
+The Orchestrator’s session is the graphical chat associated with <REPO_ROOT> (concrete value in
+DEPLOYMENT_PROFILE, Annex I) — the only role that executes CANONICAL_BATCH_COMMIT.
 
-> La posizione nella root NON conferisce autorità (§0.2). L'autorità deriva dal ruolo
-  esplicitamente assegnato e, per Orchestrator, dal LEASE ACTIVE.
+> Being in the root confers no authority (§0.2). Authority comes from the explicitly assigned role
+  and, for the Orchestrator, from the ACTIVE LEASE.
 ```
 
 Those two sentences are decision items **1** and **3**, in `FROZEN`, `normative: yes` body text,
@@ -196,7 +195,7 @@ its own cwd* — which is a **discipline**, not a constraint. It is precisely th
 decision's table prescribes, and it is satisfiable from the root.
 
 **Textual corroboration, independent of the test.** Annex H.1 defines the rule as
-*"WORK_COMMIT · ogni attore, **solo proprio branch**"* — a constraint on the **branch**, not on
+*"WORK_COMMIT · ogni attore, **their own branch only**"* — a constraint on the **branch**, not on
 the location. Annex D.1 is identical: *"ogni attore, proprio branch"*. No governed rule anywhere
 binds `WORK_COMMIT` to a working directory.
 
@@ -223,8 +222,8 @@ sentence rather than to `P5DOMAIN §8.3`.
 
 Body §14, read at source, defines the rule:
 
-> **"ONE_WRITER_PER_WORKING_DIRECTORY — mai *due attori* abilitati alla scrittura sulla stessa
-> directory. Critico nella root."**
+> **"ONE_WRITER_PER_WORKING_DIRECTORY — never authorize *two actors* to write to the same
+> directory. Critical in root."**
 
 The rule prohibits **two actors** enabled to write on one directory. A single root-seated
 Orchestrator is **one**. The §48 condition is not hit by residence; it would be hit by a *second*
@@ -311,7 +310,7 @@ the convention now exists**, proposed by that file and exercised twice — v1 at
 ### F-7 · 🔴 The `orchestrator` worktree is absent from Annex I.2 step 4 because it is not a bootstrap artifact — and that absence is evidence FOR the operator's architecture
 
 **The problem, stated at full strength.** Annex I.2 step 4 enumerates the worktrees the
-Controller creates: *"crea/verifica worktree: lettore, lettore-b, lettore-c, evidence-index,
+Controller creates: *"create or verify worktrees: lettore, lettore-b, lettore-c, evidence-index,
 mirror"*. Five. **`orchestrator` is not among them, and the string appears in no FROZEN document
 as a worktree to create.** `BOOTSTRAP.md` step 3 creates it anyway, citing `CAND-20260817-ORCHWT`.
 The decision's §3(b) asks revision 4 to restore the bootstrap procedure *"consistent with … Annex
@@ -331,7 +330,7 @@ lists answering two different questions, and they were never the same list:
 |---|---|---|
 | Question answered | which worktrees must exist so that the chats of I.2 step 6 have homes | where does the Orchestrator's WORK_COMMIT land |
 | Rank | **1** — FROZEN, `normative: yes` | canonical content, amendable under Annex D |
-| Cardinality | **five, and it is derived**: I.2 step 6 hands the operator *"la LISTA ESATTA delle 5 chat da aprire (path per ACTOR_ID)"* — one path per chat | **one, and it is derived** from the WORK_COMMIT rule: body §11, *"ogni attore, PROPRIO worktree/branch"*, and Annex H.1, *"solo proprio branch"* |
+| Cardinality | **five, and it is derived**: I.2 step 6 hands the operator *"the EXACT LIST of 5 chats to open (path per ACTOR_ID)"* — one path per chat | **one, and it is derived** from the WORK_COMMIT rule: body §11, *"each actor, on their own worktree or branch"*, and Annex H.1, *"their own branch only"* |
 | Lifecycle | bootstrap, **pre**-promotion; a Controller act under body §0.4 | runtime, **post**-promotion |
 | Established by | the governance body and Annex I | `CAND-20260817-ORCHWT` |
 
@@ -532,7 +531,7 @@ REWRITE   the chats table: the `orchestrator` row gains a session-home value (re
 WITHDRAW  "an Orchestrator living in the root had no branch on which a WORK_COMMIT was
           possible" — FALSE (F-2), and it is the premise the section is built on
 REPLACE   with the true statement: WORK_COMMIT is bound to a BRANCH (Annex D.1, Annex H.1
-          "solo proprio branch"), never to a working directory. The Orchestrator commits its own
+          "their own branch only"), never to a working directory. The Orchestrator commits its own
           work on branch `orchestrator`, from wherever its session is open, and the root stays
           clean because nothing is written there outside a batch window
 RETITLE   "The Orchestrator's worktree, and why the root is not it" → the worktree and the root
@@ -631,11 +630,11 @@ REGRESSION              expected DELTA 0; the suite is red at main for a pre-exi
 ## 6 · Where a reviewer should attack this, ranked
 
 **1 · Does body §8 mean session home, or association?** This is the attack that would cost the
-most. *"Orchestrator vive nella chat grafica associata a `<REPO_ROOT>`"* — a reader could hold
-that *associata* denotes the actor's association with the root as its canonical batch surface,
-not the chat's filesystem location. My answer: the subject of *vive* is *la chat grafica*, and a
-chat's location is where it is opened; §8's own title is **"ORCHESTRATOR — ROOT, AUTORITÀ,
-IDENTITÀ"**, and the sentence immediately following denies that this location confers authority —
+most. *"The Orchestrator’s session is the graphical chat associated with `<REPO_ROOT>`"* — a reader could hold
+that *associated* denotes the actor's association with the root as its canonical batch surface,
+not the chat's filesystem location. My answer: the clause identifies the Orchestrator’s session as the graphical chat, and a
+chat's location is where it is opened; §8's own title is **"ORCHESTRATOR — ROOT, AUTHORITY,
+IDENTITY"**, and the sentence immediately following denies that this location confers authority —
 a denial that is only necessary if the location is real. **But it is a reading, and F-1's strength
 depends on it.**
 
@@ -748,11 +747,11 @@ the repository already holds.
 
 ### 7.2 · Ownership of post-promotion provisioning — Plan, at §47 step 15, gated on one unrun measurement
 
-**What §0.4 grants, and what it does not.** *"Il Controller: … crea/verifica i worktree; prepara
-l'actor registry; presenta all'operatore la lista esatta delle chat da aprire …"* Worktree
+**What §0.4 grants, and what it does not.** *"The Controller … creates or verifies worktrees, prepares
+the actor registry and gives the operator the exact list of chats to open …"* Worktree
 creation sits mid-list among bootstrap qualification acts, and its purpose is visible two items
-later: the five worktrees must exist before I.2 step 6 can hand the operator *"la LISTA ESATTA
-delle 5 chat da aprire (path per ACTOR_ID)"* — a path cannot be given before it exists. **The
+later: the five worktrees must exist before I.2 step 6 can hand the operator *"the EXACT LIST of
+5 chats to open (path per ACTOR_ID)"* — a path cannot be given before it exists. **The
 grant is scoped by its own purpose to the bootstrap five. It is not an exclusivity clause**, and
 reading it as one would be the mirror of the error F-7 refused when it declined to read I.2 step
 4's silence as permission.

@@ -229,8 +229,7 @@ Alternates: `FT-017` PMID 39933386, `FT-019` PMID 21444760 — both **0 of 8**. 
 
 ### 3.3 · The question, re-authored
 
-`FT-018`'s `**Why:**` states *"C1q come regolatore a monte dello **stato di attivazione** di WWOX
-(non del livello)"* — a LEGEND inference, made from the abstract, before the reading. Revision 1
+`FT-018`'s `**Why:**` states *"C1q as an upstream regulator of the **activation state** of WWOX, with no claim about its abundance"* — a LEGEND inference, made from the abstract, before the reading. Revision 1
 removed it from the assignment. **Revision 2 must also keep it out of the surface**, because it is
 in the tracking log twice (W-2).
 

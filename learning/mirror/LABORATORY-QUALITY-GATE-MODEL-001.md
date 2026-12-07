@@ -58,8 +58,7 @@ measured_at: >
 
 > **Mirror does not decide scientific truth. Mirror evaluates whether the process that produced a
 > scientific conclusion was reliable.** The dispatch states this as a premise. Annex C states it as
-> a definition of the strongest verdict any reviewer may reach — `CONFIRMED` = *"nessun difetto
-> rilevato dato l'evidence bundle disponibile", **non "vero"***. The premise is therefore not a
+> a definition of the strongest verdict any reviewer may reach — `CONFIRMED` = *"no defect found in the available evidence bundle", **does not mean "true"***. The premise is therefore not a
 > privilege granted to Mirror; it binds every reviewer, and what distinguishes Mirror is the
 > object, not the epistemics.
 >
@@ -208,24 +207,23 @@ non-normative and duplicates I.4's and A.6/A.7's; they are excluded from every c
 
 **J.0 is the same schema, tabulated.** Its left column is the guarantee LEGEND does *not* possess;
 its right column is the compensating protocol. And it closes with a rule that binds this record
-directly: *"Vietato a qualsiasi documento o attore descrivere questi meccanismi con vocabolario più
-forte del protocollo compensativo."* A record that called any of the functions below a *gate* would
+directly: *"No document or actor may describe these mechanisms in terms stronger than the compensating protocol."* A record that called any of the functions below a *gate* would
 be violating exactly that clause. They are detections, and they are called detections.
 
 ### D-2 · 🆕 Five DETECTION lines name Mirror, and between them they are the three layers
 
 | Line | Verbatim | Dispatch layer |
 |---|---|---|
-| **A.6** `:88` | *"(b) **Mirror** monitora il tasso di invalidazione e i casi di ripresa poi contestati"* | **LAYER 2** — freeze conditions, dependency failures |
-| **A.7** `:104` | *"esistenza dell'evidenza nello stato durevole; **Mirror** osserva il rapporto rifatto/totale"* | **LAYER 3** — duplicated work |
-| **E.5** `:52` | *"errori ripetuti su pattern già appresi (**Mirror** retrospettive); richieste degli attori"* | **LAYER 3** — learning, repeated failures |
-| **I.4** `:73` | *"fallimenti ripetuti sullo stesso tipo di task → **Mirror** coordination review"* | **LAYER 3** — repeated failures, capability drift |
-| **J.1** `:58–59` | *"incrocio ledger ↔ stato durevole (gap = evento mancante); aperture senza chiusura oltre soglia → **Mirror** retrospettive"* | **LAYER 2** — handoff integrity, unresolved loops |
+| **A.6** `:88` | *"(b) **Mirror** monitors the invalidation rate and cases where resumed work is later challenged"* | **LAYER 2** — freeze conditions, dependency failures |
+| **A.7** `:104` | *"evidence exists in durable state, and **Mirror** observes the fraction of work that was repeated"* | **LAYER 3** — duplicated work |
+| **E.5** `:52` | *"repeated errors on patterns already learned (**Mirror** retrospectives); requests from actors"* | **LAYER 3** — learning, repeated failures |
+| **I.4** `:73` | *"repeated failures on the same task type → **Mirror** coordination review"* | **LAYER 3** — repeated failures, capability drift |
+| **J.1** `:58–59` | *"ledger ↔ durable-state cross-check (a gap is a missing event); open events that exceed the closing threshold → **Mirror** retrospectives"* | **LAYER 2** — handoff integrity, unresolved loops |
 
 Two more assignments of the same shape sit outside the G/F/D/R blocks:
 
 ```
-F.3   "Mirror: quali classi di dissent Orchestrator tende a OVERRIDE che poi risultano
+F.3   "Mirror: which dissent classes does the Orchestrator tend to OVERRIDE that are later
        VALIDATED_LATER?"  — ex post, mai veto ex ante          → LAYER 2, escalation quality
 G.3   REVIEW YIELD per Ladder level; "yield nullo persistente → rituale → declassare"
       AUTONOMY LEDGER; AUTO-METRICHE; MIRROR_RETROSPECTIVE      → LAYER 3, and the loop's own measure
@@ -434,7 +432,7 @@ checkpoints, and a task record whose `ANTI_RESUME_DECLARATION` invalidates five 
 the A.6 refusal rule.
 
 **First, the honest caveat, before the numbers.** A.6's rate has **no operational definition**:
-`"tasso di invalidazione"` resolves to exactly **1 path across 54 refs — Annex G itself** — and
+`"invalidation rate"` resolves to exactly **1 path across 54 refs — Annex G itself** — and
 `plan_defined_parameters.md` § P2.3 names Mirror as its monitor while defining no numerator and no
 denominator. What follows is therefore **a text-pattern proxy over the checkpoint bodies, not the
 metric**, and the value is not the point.
@@ -452,8 +450,7 @@ expressed as a number: **a metric assigned to a seat is a metric over that seat'
 retrospective computing it without declaring the ref will report a lab-level quantity that is a
 ref-local one, and no reader could tell.
 
-*(The A.7 redone-work ratio, Mirror's other named metric, has the same missing definition — `"rapporto
-lavoro-rifatto"` also resolves to 1 path — and additionally a numerator of zero: no
+*(The A.7 redone-work ratio, Mirror's other named metric, has the same missing definition — `"rework ratio"` also resolves to 1 path — and additionally a numerator of zero: no
 `RESUMED_FROM_MILESTONE` has ever been recorded. Whether that means no work was redone or that
 redone work leaves no trace is not decidable from the durable state, and the second reading is the
 one A.7's own DETECTION line presumes.)*
@@ -616,12 +613,12 @@ ever carried anything.
 | Observation | Route the governance already gives | Exercised? |
 |---|---|---|
 | doubtful MAJOR classification | **H.1**: *"Classificazione MAJOR dubbia → Mirror (fail-closed)"*; body §12: persistent doubt resolves to MAJOR | ✅ the Mirror review corpus records MAJOR findings |
-| a defect in an object under review | C.2 verdict + `AUTHOR_RESPONSE` (*"il silenzio non è accettazione"*) | ✅ 52 reviews |
+| a defect in an object under review | C.2 verdict + `AUTHOR_RESPONSE` (*"silence does not constitute acceptance"*) | ✅ 52 reviews |
 | disagreement with a directive | **F.1** `ADVISORY | MATERIAL | GOVERNANCE_BLOCK`; **F.2** `ORCHESTRATOR_CHALLENGE`, adjudication mandatory with rationale | ⚠️ requires an Orchestrator; none is ACTIVE |
 | a rule that should change | **G.2**: proposal → Plan candidate → independent reviewer chosen by Orchestrator → validation; *"se governance → operatore"* | 🔴 step 1 never instantiated; **step 3 has no occupant**; steps 2 and 4 have working precedents |
 | a MAJOR / spend / governance decision | **J.3** `HUMAN_APPROVAL_QUEUE`; *"APPROVAL ≠ AUTHORIZATION"* | ✅ 2 requests, both resolved by the operator |
 | an instruction ACKed and not executed | **F.4 DIAGNOSE**, four ordered causes | ⚠️ no measured instance in the durable record |
-| an unresolvable review | C.3: *"`DISAGREEMENT_UNRESOLVED` con spiegazione è esito legittimo"* | — |
+| an unresolvable review | C.3: *"`DISAGREEMENT_UNRESOLVED` with an explanation is a legitimate outcome"* | — |
 
 🔴 **The G.2 route is blocked in the middle, not at the end.** INHERITED and re-verified: the
 operator step has the demonstrated precedent; the step with no occupant is the *independent reviewer
@@ -650,9 +647,9 @@ test.**
 ### AB-2 · Requires the Orchestrator — by authority, not by evidence
 
 ```
-H.1  "Task / priorità / riassegnazione / generation"          → Orchestrator
+H.1  "Task / priority / reassignment / generation"          → Orchestrator
 H.1  "Livello Ladder (≥ floor) e reviewer"                    → Orchestrator
-H.1  "Aggiudicazione challenge (con rationale)"               → Orchestrator
+H.1  "Challenge adjudication (with rationale)"               → Orchestrator
 C.3  "Apertura solo via Orchestrator"                         → no review opens without one
 G.2  step 3, the independent reviewer                          → chosen by Orchestrator
 ```
@@ -663,7 +660,7 @@ Its review of Orchestrator is *ex post* and pattern-based, never a veto before t
 ### AB-3 · Requires the operator
 
 ```
-H.1  "Spese / MAJOR approval / governance"    and    "Strategia complessiva"     → Operatore
+H.1  "Spese / MAJOR approval / governance"    and    "Overall strategy"     → Operatore
 G.2  tail: "se governance → operatore"
 G.2  Mirror NON auto-approva: rubrica di review; learning clustering;
      active-learning selection (incl. budget E.5); review-yield methodology;
@@ -709,13 +706,13 @@ Annex F.4 is an **ordered elimination** for a different object — an instructio
 executed — and its ordering is its content:
 
 ```
-1. delivery / runtime failure?     (turno troncato, permission prompt, crash, sessione degradata)
+1. delivery / runtime failure?     (truncated turn, permission prompt, crash, degraded session)
 2. context failure?                (rehydration incompleta, generation stale, checkpoint incompatibile)
-3. task contract ambiguity?        (acceptance criteria non verificabili; INTERACTION_MODE incoerente)
+3. task contract ambiguity?        (unverifiable acceptance criteria, inconsistent INTERACTION_MODE)
 4. actual refusal?
         ↓
-solo (4), ripetuto dopo chiarimento → NON_COMPLIANT → HUMAN_REQUIRED
-(1)-(3) → recovery tecnico / chiarimento contratto, MAI insubordinazione
+only (4), when repeated after clarification → NON_COMPLIANT → HUMAN_REQUIRED
+(1)-(3) → technical recovery or contract clarification, never insubordination
 ```
 
 🔴 **The actor is the LAST hypothesis, and the annex says so in capitals of its own: `MAI`.** The
@@ -832,8 +829,8 @@ B-5  🔴 THREE INSTRUMENTS ARE ABSENT FROM MIRROR'S OWN REF — `scientist_read
      `benchmark_input_surface.py`, `lease_state.py` — all present on `main`. The lease had to be
      derived by running another ref's script against another ref's record. § PRECONDITIONS, § 1.2
 
-B-6  🔴 BOTH METRICS roles/mirror.md CALLS MIRROR'S OWN ARE UNDEFINED. "tasso di invalidazione" and
-     "rapporto lavoro-rifatto" each resolve to 1 path across 54 refs — Annex G, which names them
+B-6  🔴 BOTH METRICS roles/mirror.md CALLS MIRROR'S OWN ARE UNDEFINED. "invalidation rate" and
+     "rework ratio" each resolve to 1 path across 54 refs — Annex G, which names them
      and does not define them. § 2.4
 
 B-7  🔴 THE G.2 ROUTE IS BLOCKED AT STEP 3. INHERITED. No ACTIVE lease → no Orchestrator to choose
@@ -919,7 +916,7 @@ zsh's `:r` modifier and returns a silent false negative on every ref.
 | task records: 5, all `plan` | `git ls-tree -r --name-only <ref> -- ledger/tasks` per ref | 13 refs carry all 5 · 15 refs carry 1–4 · **`mirror` carries 1** |
 | checkpoints: 27 · fingerprint 27/27 | per-file body test over every `ledger/checkpoints/` path in the union | 19 `plan` + 8 `mirror`; **27 of 27** carry `APPLICABLE_GOVERNANCE_FINGERPRINT` |
 | invalidation proxy, three seats | pattern `INCOMPATIBLE\|NOT a compatible\|invalidat` over checkpoint bodies per ref | `mirror` 5/14 · `main` 8/19 · union 10/27 |
-| both Mirror metrics undefined | per-ref sweep for `tasso di invalidazione`, `rapporto lavoro-rifatto` | **1 path each — `annex_g_mirror.md`** |
+| both Mirror metrics undefined | per-ref sweep for `invalidation rate`, `rework ratio` | **1 path each — `annex_g_mirror.md`** |
 | 0 events emitted | per-ref `git grep -lI EVENT_ID`, then `.jsonl` census of the union | 13 paths, all definitional/analytical; 10 `.jsonl`, none an event ledger |
 | 23 minimum event types | `sed -n '/Tipi minimi/,/^$/p' annex_j…` tokenised | 23 |
 | 0 `RESUMED_FROM_MILESTONE` instances | `grep -rl` in `ledger/`; per-ref path union | 0 in `ledger/`; 10 paths, all definitional/analytical |

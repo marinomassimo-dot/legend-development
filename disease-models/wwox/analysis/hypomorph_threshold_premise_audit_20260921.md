@@ -17,14 +17,14 @@ separately. **Not medical advice.**
 
 `CLAIM 032`'s Summary ends with:
 
-> *«Inoltre, il topo **ipomorfo** `Wwox^gt/gt` (proteina bassa **ma rilevabile**) è **vitale**,
-> mentre il null muore a 3-4 settimane ⇒ **la soglia fra letale e vitale sta sotto il 50%**.»*
+> *«In addition, the **hypomorphic** `Wwox^gt/gt` mouse (low **but detectable** protein) is **viable**,
+> whereas the null dies at 3-4 weeks ⇒ **the threshold between lethality and viability lies below 50%**.»*
 
 This is the only sentence anywhere in the canonical state that places the viability threshold
 **below** the heterozygote's ~50%. Everything else in `CLAIM 032` is a statement about
 **heterozygotes**. `CLAIM 032`'s Clinical meaning then converts it into portfolio guidance —
-*"non serve efficienza elevata … un mosaicismo terapeutico parziale può bastare"* — and its
-Impact line says it *"abbassa la soglia di efficacia richiesta a tutte le leve di ripristino"*.
+*"high efficiency is unnecessary … partial therapeutic mosaicism may suffice"* — and its
+Impact line says it *"lowers the required efficacy threshold for all restoration approaches"*.
 
 **Four defects, in ascending order of consequence.**
 
@@ -228,3 +228,5 @@ DOIs — [17823927](https://doi.org/10.1002/gcc.20497) ·
 [24932569](https://doi.org/10.1016/j.bbcan.2014.06.001).
 No canonical file edited. No receipt claimed: **no reading occurred** — `PMC4143238` returned a
 zero-length body, and an abstract is not a read. Not medical advice.*
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/hypomorph_threshold_premise_audit_20260921.md).*

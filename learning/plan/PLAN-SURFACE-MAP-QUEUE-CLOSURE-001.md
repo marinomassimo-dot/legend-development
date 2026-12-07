@@ -271,7 +271,7 @@ there, rather than left unsearched.
 | **Ref / commit** | `plan-orchsurf-r4-transcription` @ `b72af2f`, blob `bad0c1a2d4b8`; **byte-identical (`bad0c1a2d4b8`) on all 30 refs that carry the file** — *corrected in ADD-001 from `27`, which was scoped to the 43 heads and not to this record's declared 52-ref population* |
 | **Writer / owner** | the annex text: `materialized_by: plan`, `status: FROZEN`, `normative: yes`. The *ledger's* writer is delegated, not fixed here — see § 5 |
 | **Readers** | Mirror (primary), Plan (consolidation), any actor |
-| **Authoritative or derived** | 🔴 **NEITHER, by its own words.** J.1: *"lo stato repo resta sovrano — in conflitto vince il repo; il ledger è audit e analisi, mai seconda fonte di verità"* |
+| **Authoritative or derived** | 🔴 **NEITHER, by its own words.** J.1: *"repository state is authoritative in a conflict. The ledger supports audit and analysis"* |
 | **Relation** | J.0 caps its vocabulary; J.2 requires an event per actor/lab transition; J.3 adopts its append discipline; A.5/A.6/A.7 name it for every task transition; G.3 makes it the retrospective's substrate; § P7 supplies its one-writer design |
 | **Materialized instance** | 🔴 **NONE** — § 4.2 |
 
@@ -279,7 +279,7 @@ there, rather than left unsearched.
 
 | | |
 |---|---|
-| **Canonical purpose** | supplies the choice J.1 delegates: *"Design one-writer (decisione di Plan): (a) … oppure (b) …"* |
+| **Canonical purpose** | supplies the choice J.1 delegates: *"Single-writer design (Plan decides): (a) … or (b) …"* |
 | **Path** | `governance/plan_defined_parameters.md` § P7 |
 | **Ref / commit** | HEAD blob `e1f9e1ec6fce`; **§ P7's own text is byte-identical (`5ef9956ab8e5c039`) on all 30 refs carrying the file** — 3 whole-file blobs exist (15 · 11 · 4), and none of them differs inside P7. *Corrected in ADD-001 from `27` (heads-scoped)* |
 | **Writer / owner** | `authored_by: plan`, under J.1's delegation and H.1 |
@@ -345,7 +345,7 @@ suggests**, because the rows an actor must compare sit on a branch it has to kno
 | **Canonical purpose** | A.1 TASK_ASSIGNMENT (15 fields) · A.2 TASK_ACK · A.3 TASK_CLAIM · A.5 states · A.6 CHECKPOINT · A.7 idempotent resume |
 | **Normative path** | `governance/annex_a_task_contract.md`, blob `c5564ef07094` — FROZEN |
 | **Instance path** | `ledger/tasks/<ACTOR_ID>/<TASK_ID>.json` |
-| **Writer authority** | 🔴 **Orchestrator** — H.1 row 1, *"Task / priorità / riassegnazione / generation"*. Not conditioned on a lease |
+| **Writer authority** | 🔴 **Orchestrator** — H.1 row 1, *"Task / priority / reassignment / generation"*. Not conditioned on a lease |
 | **Readers** | the assignee (via A.2); Plan at reconciliation (A.3 `CLAIM_CONFLICT`) |
 | **Authoritative** | yes — durable task state |
 | **Measured population** | **5 records, repository-wide over 52 content refs** |
@@ -574,8 +574,7 @@ J.1's own sovereignty clause supports the third.
 
 **(b) Writers outnumber readers, and a queue is a reader.** Of the ten loop events the sibling
 enumerated, eight have a writer the governance names and only three have an observer who is not
-the writer. Body § 18 supplies the consequence from the other side: *"Ciò che non è nello stato
-durevole non è accaduto."* **An event only its author can see is, for coordination purposes, an
+the writer. Body § 18 supplies the consequence from the other side: *"Work counts as completed once it is in durable state."* **An event only its author can see is, for coordination purposes, an
 event that did not happen** — and that is the defect this dispatch's subject matter is really
 about.
 
@@ -590,7 +589,7 @@ J.1 REQUIREMENT   append-only strict; a written event is NEVER updated, not even
                   closure. Linkage lives in the CLOSING event via CLOSES_EVENT_ID.
                   `closed_by` may exist ONLY in the derived/replayed view built by Plan,
                   never in the source ledger.
-J.1 CONSTRAINT    "Requisito comune: append-only, nessun file condiviso multi-writer."
+J.1 CONSTRAINT    "Both options require append-only records and prohibit shared multi-writer files."
 J.1 DELEGATION    topology (a) or (b) → Plan
 P7 DECISION       (a) per-actor file in the actor's own worktree; Plan consolidates
 P7 PATHS          ledger/events/<ACTOR_ID>.jsonl   ·   ledger/consolidated/
@@ -618,9 +617,9 @@ principle; what is missing is emission, not the distinction.
 ```
 A.2 / A.3     TASK_ACK (assignee's act)      ≠  TASK_CLAIM (durable, before work starts)
               — and A.3 states it as a rule:  "Assigned ≠ claimed."
-B.3           "un messaggio state-changing non ACKato non è mai assunto consegnato"
+B.3           "delivery of a state-changing message requires an ACK"
 C.2           the REVIEWER emits the VERDICT; the AUTHOR owes AUTHOR_RESPONSE;
-              "il silenzio non è accettazione"
+              "silence does not count as acceptance"
 XPORT § 8     HANDOFF ESTABLISHED = 6-term conjunction; sender-side success is term 4 of 6.
               Terms 5 and 6 — "the recipient READ the durable object" and "the recipient
               produced a DURABLE ACK" — are the receiver half, explicitly
@@ -883,8 +882,8 @@ NOT SUPPORTED   🔴 "notify/re-notify the receiver" has no addressable receiver
 `TASK_COMPLETE` emitted by the producer and a durable ACK event by the receiver, "producer output
 exists, receiver never verified" becomes a **query over the ledger** — an opening with no
 matching `CLOSES_EVENT_ID` past a threshold — which is exactly J.1's declared `DETECTION`:
-*"incrocio ledger ↔ stato durevole (gap = evento mancante); aperture senza chiusura oltre soglia
-→ Mirror retrospettive."* **The detector is already specified. It has no input.**
+*"compare the ledger with durable state (a gap identifies a missing event)
+→ Mirror reviews openings whose closure is overdue."* **The detector is already specified. It has no input.**
 
 ### 9.2 · RECOVERY POINT B — actor acknowledged and produced a work commit, closure incomplete
 
@@ -940,10 +939,9 @@ authority, valid scope and existing governance.
 Five independent canonical clauses, all FROZEN, none needing amendment:
 
 ```
-§ 9.5   "Nessun attore escala all'operatore per questioni ordinarie:
-         problema → Orchestrator → recovery/riassegnazione/consultazione."
+§ 9.5   "Ordinary issues go to the Orchestrator for recovery, reassignment or consultation."
 § 4     HUMAN_REQUIRED is a CLOSED taxonomy — a 13-row table. Everything not in it: the system
-         continues. Three of the four "sì" rows are spend, MAJOR/governance, and destructive.
+         continues. Three of the four "yes" rows are spend, MAJOR/governance, and destructive.
 § 2     "Orchestrator controls what work is done, by whom and in which order."
          OPERATIONAL AUTHORITY → WHO / WHAT / WHEN / PRIORITY / REVIEW / RECOVERY
 H.1     Task / priority / reassignment / generation → Orchestrator. Ladder level and reviewer →
@@ -1215,7 +1213,7 @@ UNMEASURED / OUT OF SCOPE
 ```
 
 **No such mechanism is authorized or canonical.** Body § 4 puts a crashed actor's reopening
-explicitly on the human side (*"sì, solo per riaprire la UI"*); § 36.6 routes non-responsiveness
+explicitly on the human side (*"yes, only to reopen the UI"*); § 36.6 routes non-responsiveness
 to `DOWN` → PARKED or reassigned with generation+1 → **asynchronous notification** → rehydration;
 J.0 lists *"Failure detection + restart automatici"* among the guarantees LEGEND **does not
 possess**. **Not originated here.**
@@ -1266,9 +1264,9 @@ REV-ROLES-MIRROR-001 AUTHOR_RESPONSE: required and OUTSTANDING at this HEAD
 ### 15.3 · Duplicate dispatch
 
 ```
-A.3: "Al più UN claim valido per TASK_ID + GENERATION" — the canonical uniqueness rule
+A.3: "At most ONE valid claim per TASK_ID + GENERATION" — the canonical uniqueness rule
 A.3 G/F/D/R names the exact failure: "doppio claim su riassegnazione concorrente o rehydration
-   stale (nessun lock di filesystem)"; detection is CLAIM_CONFLICT at write or at Plan's
+   stale (no filesystem lock)"; detection is CLAIM_CONFLICT at write or at Plan's
    reconciliation; recovery is Orchestrator adjudication
 MEASURED: 5 claims, all by the same actor for distinct TASK_IDs → 0 conflicts, and the
    population cannot produce one. UNMEASURABLE, not PASS

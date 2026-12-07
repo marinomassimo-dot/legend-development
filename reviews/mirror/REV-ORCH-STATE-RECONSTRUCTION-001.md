@@ -47,7 +47,7 @@ authority from it. The authority is traced instead to:
 That is the same derivation `DEC-20260822` demands of every actor, applied to myself.
 
 **I did not assume Orchestrator authority, and hold none.** No lease was taken; none is needed —
-H.1 gives `WORK_COMMIT` to *"ogni attore, solo proprio branch"*.
+H.1 gives `WORK_COMMIT` to *"ogni attore, their own branch only"*.
 
 ---
 
@@ -74,7 +74,7 @@ returns **no normative file**. The Italian **`transizione` is defined exactly tw
 identically**:
 
 ```
-governance/annex_a_task_contract.md:64   "Ogni transizione è stato durevole + evento (Annex J)."
+governance/annex_a_task_contract.md:64   "Every transition creates durable state and an event (Annex J)."
 governance/annex_j_runtime_control_plane.md:74   "Ogni transizione = evento (J.1) + roster durevole."
 ```
 
@@ -87,7 +87,7 @@ evidence that any of them is governed.
 ### B-2 · One dispatch instruction is in tension with C.2, and C.2 wins
 
 The dispatch orders `STEELMAN` at position 6, after the findings. **C.2 requires
-`STEELMAN (obbligatorio, prima delle obiezioni)`** — before the objections. C.2 is FROZEN and
+`STEELMAN (required, before objections)`** — before the objections. C.2 is FROZEN and
 normative; a dispatch is not. **The artifact follows C.2** (§ E precedes § F); the final response
 follows the dispatch's ordering, which costs nothing since both contain the same text.
 
@@ -199,7 +199,7 @@ surfaces is the last actor entitled to a silent correction.
   `Aggiudicazione challenge` to Orchestrator; the Orchestrator is the AUTHOR; C.3 requires
   `AUTHOR ≠ REVIEWER ≠ ADJUDICATOR`. **Adjudication of any disagreement with this review therefore
   escalates to the operator** under H.1 `Spese / MAJOR approval / governance`. I assign nothing.
-- **D-4 · `AUTHOR_RESPONSE` is required and outstanding.** C.2: *"il silenzio non è accettazione"*.
+- **D-4 · `AUTHOR_RESPONSE` is required and outstanding.** C.2: *"silence does not count as acceptance"*.
 
 ---
 
@@ -224,7 +224,7 @@ surfaces is the last actor entitled to a silent correction.
 > to amend the FROZEN H.1 even though it measured a gap in it (Q-7), and states that **a
 > reconstruction running today would return `BLOCKED` on nearly every dispatch** — calling that the
 > correct output rather than hiding it. Under J.0's rule that no artifact may describe a mechanism
-> *"con vocabolario più forte del protocollo compensativo"*, this document is **unusually well
+> *"with wording stronger than the compensating procedure supports"*, this document is **unusually well
 > calibrated**: it names its compensator as *"a reader following pointers by hand"*.
 >
 > Its third strength is **epistemic honesty under self-application.** It caught its own `git grep`
@@ -322,7 +322,7 @@ ownership of any finding or repair.
 #### F-5 · § 5.1 H.1 compatibility — **CONFIRMED**
 
 H.1 counted: **17 rows.** Orchestrator appears in the authority column of exactly **5**
-(`Task / priorità`, `Livello Ladder`, `CANONICAL_BATCH_COMMIT`, `Classificazione HUMAN_REQUIRED`,
+(`Task / priority`, `Ladder level`, `CANONICAL_BATCH_COMMIT`, `HUMAN_REQUIRED classification`,
 `Aggiudicazione challenge`) and as the **target** of a 6th (`Promozione BOOTSTRAP_CONTROLLER →
 Orchestrator … mai autoassunzione`). The object's arithmetic is exact.
 
@@ -332,7 +332,7 @@ The three separations in § 5.1 are each traced to the correct row, and each hol
 |---|---|---|---|
 | Orchestrator as scientific reviewer | `Conclusione scientifica` → Scientist, *"mai a ordine"*; `Epistemic / method review` → Mirror | reconstruction asks **whether a review exists and is closed**, never whether its verdict is right | **sound** — reading a disposition is not reviewing a finding |
 | Orchestrator as governance authority | `Spese / MAJOR approval / governance` → Operatore; `Classificazione MAJOR dubbia` → Mirror fail-closed | `OPERATOR_DECISION_REQUIRED` **routes**, and routing is the opposite of deciding | **sound, with F-7 as the residual** |
-| Orchestrator as owner of others' work | `Integrazione strutturale` → Plan; `WORK_COMMIT` → *"ogni attore, solo proprio branch"* | reconstruction reads other branches, **writes to none** | **sound** — read-only cross-ref access creates no write authority |
+| Orchestrator as owner of others' work | `Integrazione strutturale` → Plan; `WORK_COMMIT` → *"ogni attore, their own branch only"* | reconstruction reads other branches, **writes to none** | **sound** — read-only cross-ref access creates no write authority |
 
 #### F-6 · § 5.2's diagnosis — **CONFIRMED, and it is the document's best sentence**
 
@@ -537,7 +537,7 @@ VERDICT: CONFIRMED (with two sub-claims WEAKENED / REFINED — F-7, F-8)
 **`PROPOSAL-ORCH-STATE-RECONSTRUCTION` is a valid architectural candidate under current repository
 governance.**
 
-Per C.2, `CONFIRMED` means *"nessun difetto rilevato dato l'evidence bundle disponibile"* — **not
+Per C.2, `CONFIRMED` means *"no defect found in the available evidence bundle"* — **not
 "true", and emphatically not "adopt it".** Scoped precisely:
 
 **CONFIRMED:**
@@ -649,7 +649,7 @@ and F-10 is a risk that materialises through *use*, which no reading of a docume
 AUTHOR_RESPONSE: REQUIRED AND OUTSTANDING
 ```
 
-**Annex C.2: `AUTHOR_RESPONSE (obbligatoria; il silenzio non è accettazione)`.**
+**Annex C.2: `AUTHOR_RESPONSE (required. Silence does not count as acceptance)`.**
 
 Owed by the author (`orchestrator`) on **F-7** (WEAKENED — the missed precedent) and **F-8**
 (REFINED — the undeclared counting rule). **This review ratifies nothing until it is written**, and

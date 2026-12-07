@@ -15,8 +15,8 @@
 The chain of the model ([[discovery_ledger_current#DL-MECH-052 — **WEAKENED:** ipotesi di packing elica/degron, non catena meccanicistica Q230P|DL-MECH-052]]):
 
 ```
-Q230P → perturba il segmento 227-249? → cambia il packing dei candidati degron? → route HSC70/endolisosomiale?
-        [screen EXPLO]              [non assegnato]                         [non assegnata]
+Q230P → perturbs the 227-249 segment? → changes candidate degron packing? → HSC70/endolysosomal route?
+        [EXPLO screen]                  [not assigned]                      [not assigned]
 ```
 
 The proposed protocol measured **SASA of 187-191** — **the last link, the slowest.** Exposing a buried motif requires **local unfolding**: hundreds of ns → μs. With 414 residues in a 12 nm box (~140k atoms) on M5/OpenCL one gets ~5-20 ns/day → **months**, only to discover that nothing happened.
@@ -71,7 +71,7 @@ P252A/P282A contextualize the screen but do not calibrate its biological assay s
 | # | Problem of the pilot | Correction |
 |---|---|---|
 | 1 | Simulates **all 414 residues** | **Only the SDR domain (~137-414).** The WW domains (1-91) + flexible linker flail around, dominate RMSD/RMSF and **add noise to an observable that does not concern them**. Smaller box → **~3× more sampling for the same time**. |
-| 2 | Cubic **12 nm** box | With SDR-only **~8,5 nm** suffices (verify a minimum padding of 1,2 nm from the solute). |
+| 2 | Cubic **12 nm** box | With SDR-only **~8.5 nm** suffices (verify a minimum padding of 1.2 nm from the solute). |
 | 3 | Timestep **2 fs** | **HMR (hydrogen mass repartitioning) + 4 fs** → **~2× speedup**. |
 | 4 | No declared equilibration | **NVT (100 ps, restrained positions) → NPT (1 ns, restrained) → free NPT.** Verify **density and RMSD plateau** before starting production. |
 | 5 | Comparison of **total potential energy** WT vs Q230P | ❌ **Meaningless** (different number of waters). *The pilot already caught it — corrected.* **Compare only structural observables.** |
@@ -89,7 +89,7 @@ P252A/P282A contextualize the screen but do not calibrate its biological assay s
 
 **MD is neither the cheapest nor the most discriminating test.** The first wet test must separate synthesis, insolubility and turnover on the exact variant.
 
-> **C299R is withdrawn as a killer control:** the earlier 3,44 Å toward K297 was backbone-backbone; SG(C299)-NZ(K297) = 10,706 Å and C299 contacts H233 at 3,435 Å.
+> **C299R is withdrawn as a killer control:** the earlier 3.44 Å toward K297 was backbone-backbone; SG(C299)-NZ(K297) = 10.706 Å and C299 contacts H233 at 3.435 Å.
 
 C299R may remain as an exploratory comparator, not as an off-route control. Wet priority: exact Q230P with nascent synthesis, soluble/insoluble fractionation, half-life, orthogonal probes of turnover and function; then separate epistasis of the `LRSVQ` and `ERLIQ` candidates and dependence on LAMP2A. MD is complementary, not a substitute.
 

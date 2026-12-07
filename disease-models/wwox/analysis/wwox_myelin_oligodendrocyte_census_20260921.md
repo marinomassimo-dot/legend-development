@@ -10,8 +10,8 @@
 > disagree, the 2026-08 reading wins.** No new receipt is filed for this re-read and none is claimed.
 >
 > **The substantive conclusions of § 2 were already in the model.** `DL-MECH-071` is titled, in full:
-> *"Il ratto* lde *separa numero neuronale da maturazione neurite/mielina, ma non dimostra prenatalità,
-> **autonomia gliale** o reversibilità"* — cell autonomy was already recorded as **not demonstrated**,
+> *"The* lde *rat separates neuron count from neurite/myelin maturation. It establishes neither prenatal onset,
+> **glial autonomy**, nor reversibility"* — cell autonomy was already recorded as **not demonstrated**,
 > which is exactly the Q3 finding here. Treat § 2 as **independent corroboration reached by a second
 > route**, which is worth something, and not as new evidence, which it is not.
 >
@@ -519,3 +519,5 @@ untouched and correct, `A4` remains worth acquiring for the reason §"What is ge
 and no canonical file is edited here. Originally recorded read-only in
 [`tx007_window_and_ceiling_20260921.md`](tx007_window_and_ceiling_20260921.md) §8.1 item 4 on
 2026-09-21, on an unmerged branch; applied here when that file landed.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/wwox_myelin_oligodendrocyte_census_20260921.md).*

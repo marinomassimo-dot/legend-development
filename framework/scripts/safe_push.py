@@ -431,7 +431,12 @@ def _run_or_yield(argv: list[str], yield_now, **kw):
             child.communicate()
 
 
-def _run_suite(entry: str, cwd: Path, yield_now=None) -> tuple[str, set[str], str, float]:
+# 2026-12-07: a command a suite starts can run out of time on a saturated machine and the push was refused as if the suite were broken. Such a run is repeated once; what stays red says so.
+# The whole suite exceeding SUITE_TIMEOUT_S is not repeated: it would double a lock that is already long.
+SLOW_NOTE = "a command inside it ran out of time on both runs"
+
+
+def _run_suite(entry: str, cwd: Path, yield_now=None, again: bool = False) -> tuple[str, set[str], str, float]:
     """(PASS|RED|TIMEOUT|YIELDED, the failing test lines, one line saying why, seconds) of one selector entry (`path` or `path Class`) run in `cwd`."""
     started, env = time.time(), dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
     try:
@@ -448,6 +453,12 @@ def _run_suite(entry: str, cwd: Path, yield_now=None) -> tuple[str, set[str], st
     if not failing:   # a crash or a suite that is not unittest: its last line is its identity
         failing = {next((l.strip() for l in reversed(lines) if l.strip()), f"exit {done.returncode}")}
     why = next((l for l in lines if l.startswith(("FAIL", "ERROR", "AssertionError"))), f"exit {done.returncode}")
+    if not yield_now and any(l.startswith("subprocess.TimeoutExpired: ") or "--help timeout after " in l for l in lines):
+        if not again:
+            print(f"LANDING-SUITE RETRY {entry}: a command inside it ran out of time; the suite is run once more", flush=True)
+            word, failing, why, _ = _run_suite(entry, cwd, again=True)
+            return word, failing, why, time.time() - started
+        why = f"{SLOW_NOTE}; {why}"
     return "RED", failing, why, time.time() - started
 
 
@@ -498,10 +509,13 @@ def landing_check(base: str, picked: list[str], where: Path, yield_now=None, job
     With `jobs` above 1 (only for the throwaway suite clone, and never together with `yield_now`) up to that many suites run at once: they are separate processes on separate files, each writes
     to its own temporary folders, and the verdict of each is the same as run alone. The lines are printed in the order of the selection."""
     reds: dict[str, set[str]] = {}
+    slow: set[str] = set()
 
     def said(entry: str, word: str, failing: set[str], why: str, seconds: float) -> None:
         if word != "PASS":
             reds[entry] = failing
+        if why.startswith(SLOW_NOTE):
+            slow.add(entry)
         print(f"LANDING-SUITE {word} {entry} ({seconds:.0f}s)" + (f": {why[:200]}" if why else ""), flush=True)
 
     if jobs > 1 and len(picked) > 1 and not yield_now:
@@ -528,7 +542,8 @@ def landing_check(base: str, picked: list[str], where: Path, yield_now=None, job
     print(f"LANDING SUITES: {len(picked)} run, {len(reds)} not passing, {len(new)} turned red by this push", flush=True)
     if not new:
         return ""
-    shown = "\n".join(f"  {entry}\n" + "\n".join(f"    {line[:200]}" for line in lines[:6]) for entry, lines in new.items())
+    shown = "\n".join(f"  {entry}" + (f"  ({SLOW_NOTE}: check the load before reading this as a broken test)" if entry in slow else "") + "\n"
+                      + "\n".join(f"    {line[:200]}" for line in lines[:6]) for entry, lines in new.items())
     return ("this push turns a suite red that passes (or does not fail this way) on the remote tip:\n" + shown +
             "\nFix: run the suite in your worktree (python3 -B <suite>), repair, commit, run safe_push again. "
             "If the red must be published, --no-landing-suites skips the suites and records that in the history. Nothing was gated or pushed.")

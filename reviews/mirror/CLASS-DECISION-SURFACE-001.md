@@ -129,8 +129,8 @@ CURRENT LOCATIONS       ledger/approvals/HUMAN_APPROVAL_QUEUE.jsonl
                            95fc81639014  14 lines    2 refs  evidence-index,
                                                              p51c9-rebased-onto-c89c2217
 NORMATIVE BASIS         Annex J.3 (fields + STATE enum + rules) · body § 4 line 130
-                        ("ogni HUMAN_REQUIRED genera un oggetto durevole nella
-                        HUMAN_APPROVAL_QUEUE — mai solo un messaggio") · body § 12 GATE 3
+                        ("every HUMAN_REQUIRED creates a durable object in
+                        HUMAN_APPROVAL_QUEUE — a message alone is insufficient") · body § 12 GATE 3
 IS THE CLASS DEFINED?         YES for the record shape — see § 3 for what inside it is frozen
 IS THE STORAGE SURFACE DEFINED?  NO. The string `ledger/approvals` appears ZERO times in the
                               normative corpus. It is named only by
@@ -139,7 +139,7 @@ IS THE STORAGE SURFACE DEFINED?  NO. The string `ledger/approvals` appears ZERO 
                               governance/decisions/DEC-20260822-ROLE-CONTRACT-ACTIVATION-STATE.md
                               and learning/orchestrator/SCIENTIFIC-PIPELINE-PREPARATION-001.md —
                               i.e. only by artifacts that use it
-IS THE WRITER DEFINED?        🔴 NO. H.1 assigns "Classificazione HUMAN_REQUIRED ordinaria" to
+IS THE WRITER DEFINED?        🔴 NO. H.1 assigns "HUMAN_REQUIRED classification ordinaria" to
                               Orchestrator — that is the classifier, not the writer. Observed
                               writers: `plan` (lines 2,4,6 and HA-1…HA-4), `orchestrator`
                               (lines 7–10, each self-labelled "WORK_COMMIT on the orchestrator
@@ -261,9 +261,9 @@ CURRENT LOCATIONS       🔴 SPLIT ACROSS TWO INCOMPATIBLE SURFACES:
                               `artifact: HUMAN_REQUIRED — protocol scope conflict`
                             governance/candidates/DEC-20260818-007-LAB-REACTIVATION.md
                               `artifact: HUMAN_REQUIRED — lab reactivation`
-NORMATIVE BASIS         body § 4 line 130: "Ogni HUMAN_REQUIRED genera un oggetto durevole nella
-                        HUMAN_APPROVAL_QUEUE (Annex J.3) — mai solo un messaggio" ·
-                        § 4 taxonomy · H.1 "Classificazione HUMAN_REQUIRED ordinaria |
+NORMATIVE BASIS         body § 4 line 130: "Every HUMAN_REQUIRED creates a durable object in
+                        HUMAN_APPROVAL_QUEUE (Annex J.3) — a message alone is insufficient" ·
+                        § 4 taxonomy · H.1 "HUMAN_REQUIRED classification ordinaria |
                         Orchestrator"
 IS THE CLASS DEFINED?         YES — and it names ONE destination, the queue
 IS THE STORAGE SURFACE DEFINED?  YES BY CLASS, NO BY PATH — § 4 names the queue as the

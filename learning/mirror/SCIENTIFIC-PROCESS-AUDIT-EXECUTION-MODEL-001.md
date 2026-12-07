@@ -64,7 +64,7 @@ measured_at: >
 
 > **Mirror asks whether the process that produced a result was reliable. It does not ask whether
 > the result is true.** The dispatch states this as a premise; Annex C.2 states it as a definition
-> — `CONFIRMED` is *"nessun difetto rilevato dato l'evidence bundle disponibile"*, **non "vero"**.
+> — `CONFIRMED` is *"no defect found in the available evidence bundle"*, **does not mean "true"**.
 > The premise is not an exemption granted to Mirror. It is the review protocol read literally, and
 > it binds every reviewer at every rung.
 
@@ -315,12 +315,12 @@ SOFT    the benchmark's identifier net — and it is WIDER than the paper.
 ```
 
 **"Unpublished context"** names nothing on either ref. Its nearest normative relative is C.3's
-*"reviewer senza evidenza contribuita"*, which is § IB-5.
+*"reviewer who did not contribute evidence"*, which is § IB-5.
 
 ### IB-5 · 🆕 Mirror contributed eight quoted findings to the design it is assigned to adjudicate
 
 C.3, verbatim, among the review disciplines: *"per review importanti AUTHOR ≠ REVIEWER ≠
-ADJUDICATOR; **reviewer senza evidenza contribuita**"*.
+ADJUDICATOR; **reviewer who did not contribute evidence**"*.
 
 Measured this session:
 
@@ -445,7 +445,7 @@ change**, and `MIRROR-PROCESS-AUDIT-MODEL-001` § T-7 already recorded the same 
 
 INHERITED from `MIRROR-PROCESS-AUDIT-MODEL-001` § T-7 and re-run this session at a larger ref
 population: **no repository name for the concept, on any ref**, while C.2 already makes its
-antidote mandatory — `WHAT_WOULD_CHANGE_MY_MIND (falsificatore dichiarato, obbligatorio)`.
+antidote mandatory — `WHAT_WOULD_CHANGE_MY_MIND (falsificatore dichiarato, mandatory)`.
 Premature closure is precisely the state of having no answer to that field while the question is
 still open. **Annex C is ahead of the framework on this class.**
 
@@ -485,9 +485,8 @@ The dispatch lists it fifth among failures to classify. Measured — every occur
 `DISAGREEMENT_UNRESOLVED` under `framework/ governance/ roles/`, on both refs, quoted in full:
 
 ```
-GOVERNANCE_v3.1.1.md:333      "INFERENCE_A + INFERENCE_B + DISAGREEMENT_UNRESOLVED con spiegazione
-                               è esito legittimo; la sintesi forzata è un errore."
-annex_c_review_protocol.md:50 "DISAGREEMENT_UNRESOLVED con spiegazione è esito legittimo."
+GOVERNANCE_v3.1.1.md:333      "INFERENCE_A + INFERENCE_B + DISAGREEMENT_UNRESOLVED with an explanation is a legitimate outcome; la sintesi forzata è un errore."
+annex_c_review_protocol.md:50 "DISAGREEMENT_UNRESOLVED with an explanation is a legitimate outcome."
 roles/scientist.md:55         "Forced consensus is an error. INFERENCE_A + INFERENCE_B +
                                DISAGREEMENT_UNRESOLVED, explained, is a legitimate outcome."
 controlled_benchmark_ab.md:675 (main, §8.3)  "…is a legitimate outcome (body §27)."
@@ -518,9 +517,9 @@ Neither is a gap in the governance; both are gaps in the vocabulary. The referen
 
 | Dispatched class | What it already is | Where |
 |---|---|---|
-| **Infrastructure failure** | the six guarantees LEGEND does **not** possess, each with its compensating protocol — atomic task checkout · exactly-once delivery · transactional state with replay · automatic failure detection and restart · runtime-enforced RBAC · guaranteed singleton | **J.0**, a normative table, with the standing rule: *"Vietato a qualsiasi documento o attore descrivere questi meccanismi con vocabolario più forte del protocollo compensativo"* |
-| | plus, at the instruction level: *"delivery/runtime failure? (turno troncato, permission prompt, crash, sessione degradata)"* | **F.4 step 1** |
-| **Governance failure** | `GOVERNANCE_BLOCK` — *stop + escalation* — the third severity of F.1; and *"task contract ambiguity? (acceptance criteria non verificabili; INTERACTION_MODE incoerente)"* | **F.1**, **F.4 step 3** |
+| **Infrastructure failure** | the six guarantees LEGEND does **not** possess, each with its compensating protocol — atomic task checkout · exactly-once delivery · transactional state with replay · automatic failure detection and restart · runtime-enforced RBAC · guaranteed singleton | **J.0**, a normative table, with the standing rule: *"No document or actor may describe these mechanisms in terms stronger than the compensating protocol"* |
+| | plus, at the instruction level: *"delivery/runtime failure? (truncated turn, permission prompt, crash, degraded session)"* | **F.4 step 1** |
+| **Governance failure** | `GOVERNANCE_BLOCK` — *stop + escalation* — the third severity of F.1; and *"task contract ambiguity? (unverifiable acceptance criteria, inconsistent INTERACTION_MODE)"* | **F.1**, **F.4 step 3** |
 
 🔴 **J.0's closing rule binds this record and any audit built from it.** Calling any of those
 compensating mechanisms a *gate* would describe it in stronger vocabulary than the protocol
@@ -531,13 +530,13 @@ supports. They are detections, and this record calls them detections.
 Annex F.4's ordered elimination, verbatim, with its own closing capitals:
 
 ```
-1. delivery / runtime failure?     (turno troncato, permission prompt, crash, sessione degradata)
+1. delivery / runtime failure?     (truncated turn, permission prompt, crash, degraded session)
 2. context failure?                (rehydration incompleta, generation stale, checkpoint incompatibile)
-3. task contract ambiguity?        (acceptance criteria non verificabili; INTERACTION_MODE incoerente)
+3. task contract ambiguity?        (unverifiable acceptance criteria, inconsistent INTERACTION_MODE)
 4. actual refusal?
         ↓
-solo (4), ripetuto dopo chiarimento → NON_COMPLIANT → HUMAN_REQUIRED
-(1)-(3) → recovery tecnico / chiarimento contratto, MAI insubordinazione
+only (4), when repeated after clarification → NON_COMPLIANT → HUMAN_REQUIRED
+(1)-(3) → technical recovery or contract clarification, never insubordination
 ```
 
 ```
@@ -607,7 +606,7 @@ verdict first token:         REQUEST(CHANGES) 17 · ACCEPT 7 · other 9
 refs with a scientist in ANY review seat:   0     (control: `author: plan` on 18 refs)
 ```
 
-C.3 requires *"rotazione; mai coppie fisse"* and, for important reviews, `AUTHOR ≠ REVIEWER ≠
+C.3 requires *"rotate reviewers and avoid fixed pairs"* and, for important reviews, `AUTHOR ≠ REVIEWER ≠
 ADJUDICATOR`. With one reviewer the rotation constraint is satisfied and buys nothing — INHERITED,
 `EPISTEMIC_REVIEW_MODEL-001` § IND-4. 🆕 what this session adds is the **author** and
 **adjudicator** sides: the seat C.4 routes every inference question to has never held anyone, and
@@ -622,9 +621,9 @@ merged.
 ### BS-3 · Requires the Orchestrator — by authority, and one act by assignment
 
 ```
-H.1   Task / priorità / riassegnazione / generation          → Orchestrator
+H.1   Task / priority / reassignment / generation          → Orchestrator
 H.1   Livello Ladder (≥ floor) e reviewer                    → Orchestrator
-H.1   Aggiudicazione challenge (con rationale)               → Orchestrator
+H.1   Challenge adjudication (with rationale)               → Orchestrator
 C.3   "Apertura solo via Orchestrator"                       → no review opens without one
 G.2   step 3, the independent reviewer                       → chosen by Orchestrator
 §5 step 2 (main)  the two Task Contracts                     → Orchestrator, lease ACTIVE
@@ -642,7 +641,7 @@ Derived this session: `ACTIVE by derivation: 0`.
 ### BS-4 · Requires the human operator — including this record's own subject
 
 ```
-H.1   Spese / MAJOR approval / governance   ·   Strategia complessiva      → Operatore
+H.1   Spese / MAJOR approval / governance   ·   Overall strategy      → Operatore
 G.2   "se governance → operatore"
 G.2   Mirror NON auto-approva: rubrica di review; learning clustering; active-learning selection
       (incl. budget E.5); review-yield methodology; autonomy-classification methodology
@@ -689,7 +688,7 @@ OBSERVED → LOCAL → PROVISIONAL → VALIDATING → PROMOTED | REJECTED | SUPE
 | Dispatch tier | E.1 state(s) | What the mapping costs |
 |---|---|---|
 | **observation** | `OBSERVED` | — |
-| **lesson** | `LOCAL` → `PROVISIONAL` | E.3's field set is lost: `SUCCESS_CRITERION`, `FAILURE_CRITERION`, `EXPIRY`, `ROLLBACK`, and *"Mai provisional per sempre"* |
+| **lesson** | `LOCAL` → `PROVISIONAL` | E.3's field set is lost: `SUCCESS_CRITERION`, `FAILURE_CRITERION`, `EXPIRY`, `ROLLBACK`, and *"Provisional status must end"* |
 | **reusable improvement** | `VALIDATING` → `PROMOTED` | E.4's preregistration is lost: *"Preregistrare `prediction / metric / falsifier / rollback`"* |
 | — | 🔴 `REJECTED` · `SUPERSEDED` · `EXPIRED` | **no tier corresponds to any of them** |
 
@@ -707,7 +706,7 @@ RAW ARCHIVE → Mirror clustering → ACTIVE LESSONS → role-specific subset �
 
 GUARANTEE (1)  RAW archive lossless — "il clustering non cancella mai i record originali"
 GUARANTEE (2)  every ACTIVE_LESSON carries derived_from: [LEARN-###, …] — "Mirror non riscrive la storia"
-BUDGET         "ogni subset role-specific ha un budget dimensionale definito da Plan"; overflow →
+BUDGET         "Plan sets a size budget for each role-specific subset"; overflow →
                Mirror compresses or demotes, never touching the RAW
 ```
 
@@ -783,10 +782,9 @@ an unread one is the other, and it is the one currently instantiated.**
 ### LE-4 · The three thresholds already exist, and none of them is Mirror's alone to apply
 
 ```
-E.2   BEST_PRACTICE_CANDIDATE threshold: "≥2 conferme delle prime due classi, o 1 + validazione
-      Mirror". Only ORIGINAL_OBSERVATION and REPLICATION count fully; EXPOSURE_AFTER_BROADCAST
+E.2   BEST_PRACTICE_CANDIDATE threshold: "≥2 confirmations in the first two classes, or 1 plus Mirror validation". Only ORIGINAL_OBSERVATION and REPLICATION count fully; EXPOSURE_AFTER_BROADCAST
       does not
-E.2   Dedup: "simile esistente → conferma con classe". Conflicts → Mirror adjudicates →
+E.2   Dedup: "similar item exists → confirmation with class". Conflicts → Mirror adjudicates →
       SUPERSEDED motivato
 E.5   Material changes to clustering or selection = MIRROR_METHOD_CHANGE (G.2)
 ```
@@ -823,7 +821,7 @@ Annex C.2's heading is `Formato unico`. Mapping the dispatch's five questions on
 
 | Dispatch question | C.2 field it is | Note |
 |---|---|---|
-| **What worked?** | `STEELMAN` | 🆕 and the dispatch independently recovers C.2's ordering rule: *"STEELMAN (obbligatorio, **prima delle obiezioni**)"*. Putting it first is not a stylistic choice in this repository |
+| **What worked?** | `STEELMAN` | 🆕 and the dispatch independently recovers C.2's ordering rule: *"STEELMAN (mandatory, **before objections**)"*. Putting it first is not a stylistic choice in this repository |
 | **What failed?** | `KEY_OBJECTIONS` + `EVIDENCE_AGAINST` | two fields, not one |
 | **Why?** | — | 🔴 **no C.2 field.** The nearest normative instrument is **F.4's ordered DIAGNOSE**, which belongs to non-compliance, not to review |
 | **Would this failure repeat?** | — | 🔴 **no C.2 field.** Nearest: E.2's `CONFIRMATION_CLASSES` (a second instance is a `REPLICATION`) and G.2's `PREDICTION` |
@@ -867,8 +865,7 @@ standard, which the dispatch forbids and G.2 bars.
 
 ### PO-3 · 🆕 The ten-step sequence has no AUTHOR_RESPONSE step
 
-C.2 makes it mandatory and states the reason in four words: `AUTHOR_RESPONSE (obbligatoria; il
-silenzio non è accettazione)`. `roles/scientist.md` repeats it for peer review: *"`AUTHOR_RESPONSE`
+C.2 makes it mandatory and states the reason in four words: `AUTHOR_RESPONSE (required. Silence does not constitute acceptance)`. `roles/scientist.md` repeats it for peer review: *"`AUTHOR_RESPONSE`
 is mandatory — silence is not acceptance."*
 
 Read against §5 (`main`):
@@ -1115,7 +1112,7 @@ B-8  THE PILOT'S OWN LEARNING ROUTE TERMINATES. E.5's chain has one link built; 
 ## OPEN_QUESTIONS
 
 ```
-Q-1  Does C.3's "reviewer senza evidenza contribuita" reach a reviewer who contributed eight
+Q-1  Does C.3's "reviewer who did not contribute evidence" reach a reviewer who contributed eight
      repairs to the design under review (§ IB-5)? The clause reads most naturally as being about
      contributed EVIDENCE; design corrections are a different kind of contribution and arguably a
      heavier one. Not answerable by Mirror about Mirror

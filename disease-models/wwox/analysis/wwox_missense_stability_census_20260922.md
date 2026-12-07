@@ -148,12 +148,12 @@ against every Tier-A and Tier-B variant token.
 `disease-models/wwox/registries/claim_registry_current.md:355` (`CLAIM 019`, `consolidated baseline`),
 `repo-held`, primary = Johannsen 2018, PMID 29808465:
 
-> *"Johannsen et al. 2018, Neurogenetics 19(3):151-156 (PMID 29808465) studia **esattamente Q230P** in
-> due sorelle omozigoti. Nei **fibroblasti di paziente**: **qRT-PCR → livelli di trascritto WWOX
-> normali; Western blot → proteina WWOX non rilevata**. Gli autori lasciano aperte due alternative:
-> **traduzione compromessa oppure degradazione prematura**. Non misurano sintesi, solubilità, emivita
-> o via di smaltimento. Il DATO è quindi l'endpoint `mRNA normale + proteina non rilevata`, non un
-> meccanismo post-traduzionale."*
+> *"Johannsen et al. 2018, Neurogenetics 19(3):151-156 (PMID 29808465) examines **Q230P itself** in two
+> homozygous sisters. In **patient fibroblasts, qRT-PCR showed normal WWOX transcript levels and
+> western blot did not detect WWOX protein**. The authors leave open **impaired translation or
+> premature degradation**. They did not measure synthesis, solubility, half-life or clearance
+> pathway. The DATO is the endpoint `normal mRNA + protein undetected`. A post-translational
+> mechanism remains unestablished."*
 
 And the primary's own abstract, `abstract-depth`, re-read today
 ([DOI](https://doi.org/10.1007/s10048-018-0549-5)):
@@ -163,8 +163,7 @@ And the primary's own abstract, `abstract-depth`, re-read today
 > degradation of the WWOX protein."*
 
 **Class: ABUNDANCE. Not stability, not solubility, not turnover.** `PREMISE: DETECTION_FLOOR` already
-stands on it in `CLAIM 030` (registry line 559): *"non rilevata non è assente: la soglia
-dell'immunoblot non è misurata."* The repository's own paper-registry note names the missing pieces:
+stands on it in `CLAIM 030` (registry line 559): *"protein abundance could be below the detection limit. The immunoblot detection limit is unmeasured."* The repository's own paper-registry note names the missing pieces:
 *"Da recuperare dal PDF: N e controlli del WB, densitometria, e soprattutto **se sia stata testata
 l'inibizione del proteasoma o un chaperone chimico**"* (`paper_registry_current.md:6358`). No PMCID
 is listed for PMID 29808465 and no PMC body exists; the `n`, the controls and the densitometry are
@@ -235,9 +234,9 @@ Zhang 2025, PMID 41124647, PMC12767083, *Adv Sci*, `repo-held` verbatim in
 **(e) `P282A` — the standing demonstration that abundance and function are separable.**
 Same paper. `discovery_ledger_current.md:1104`, `repo-held`:
 
-> *"**Corollario scomodo (DATO). P282A**: stessa domain SDR, **proteina stabile, nessun HSC70** — e
-> **funzione completamente persa**. → **Stabilità e funzione sono separabili nel SDR di WWOX.**
-> 'Stabile ma inerte' è un **fenotipo dimostrato**, non più un timore."*
+> *"**Corollary (DATO). P282A** is in the same SDR domain and produces a **stable protein with
+> no HSC70 association and complete loss of function**. **Stability and function can therefore
+> be separated in the WWOX SDR.** A stable but inactive protein is an observed phenotype."*
 
 **Class: a NEGATIVE stability result with a positive control in the same figure** — the strongest
 form of "no stability defect" in the whole census, because the assay demonstrably detected a defect
@@ -249,7 +248,7 @@ in the sister construct.
 |---|---|---|
 | ThermoMPNN ΔΔG `Q230P` **+1.514 kcal/mol** | `data/WWOX_ThermoMPNN_saturation.csv` (value eyeballed at position 230, Q→P) | **Deep-learning prediction.** Never calibrated against a WWOX measurement. §6.1 falsifies it. |
 | ESM-2 650M LLR `−9.08` | `analysis/README.md` pipeline | **Evolutionary likelihood.** Not a physical quantity. |
-| AlphaFold relSASA `0.000`, α-helix placement | `data/WWOX_Q9NZC7_AlphaFold.pdb` | **Static model of a monomer.** The repository's own limit: *"relSASA e SSE sono calcolati su un **monomero**, ma WWOX **omodimerizza via SDR** e l'interfaccia non è modellata"* (`discovery_ledger_current.md:852`). |
+| AlphaFold relSASA `0.000`, α-helix placement | `data/WWOX_Q9NZC7_AlphaFold.pdb` | **Static model of a monomer.** The repository's own limit: *"relSASA and SSE were calculated for a **monomer**. WWOX **homodimerizes through the SDR**, and the interface was not modeled"* (`discovery_ledger_current.md:852`). |
 | pLDDT high in SDR | same | Confidence in the *structure*, not in a stability prediction. Same locator. |
 | *"rescuable window"* ΔΔG 0.8–3.5 heuristic | `WWOX_pathogenic_missense_classified.csv`; `discovery_ledger_current.md:838` | 🔴 **Already self-declassed:** *"**La finestra non discrimina.**"* |
 | C299R *"acts via catalysis"* | `data/redteam/premises_epistemic_table.csv:13` | 🔴 **Already RETRACTED** by the repo's own second audit: SG(C299)–NZ(K297) = 10.7 Å, the earlier 3.4 Å was a backbone contact. |
@@ -263,7 +262,7 @@ in the sister construct.
 | Soluble / insoluble fractionation | **none, ever** | same row: *"no soluble/insoluble fractionation, so 'protein not detected' on a soluble lysate has never been separated from 'protein present but insoluble'"* |
 | Thermal shift / DSF / CD melting / urea denaturation on a **disease** variant | **none, ever** | §3.4 — the only WWOX biophysics that exists covers residues 16–91 and tested no disease variant |
 | Aggregation assay on a WWOX missense protein | **none, ever** | `git grep` for `aggregat*` × variants returns only the Chang-lab TRAPPC6AΔ/TIAF1/tau cascade, which is about **partner** proteins, not about a WWOX missense protein |
-| Chemical/pharmacological chaperone on any WWOX allele | **none, ever** | `discovery_ledger_current.md:807`: *"I chaperoni chimici (4-PBA, TUDCA) … **non compaiono in nessuno di questi paper**"* — corroborated by a clean PubMed zero, §3.3 |
+| Chemical/pharmacological chaperone on any WWOX allele | **none, ever** | `discovery_ledger_current.md:807`: *"chemical chaperones (4-PBA, TUDCA) … **were absent from these papers**"* — corroborated by a clean PubMed zero, §3.3 |
 | Any degradation assay on `Q230P` itself | **none, ever** | `data/redteam/discriminating_experiment.md:4`: *"**Q230P — the actual patient allele — has never been assayed for degradation, HSC70 binding, or lysosomal routing.**"* |
 | Protein or transcript work on `L239R` | **none** | `l239r_intraallelic_comparator_20260921.md` §4: *"This paper contributes **no** protein-level or transcript-level datum."* |
 
@@ -464,7 +463,7 @@ pellet full of aggregated Q230P**, and nobody has looked in the pellet.
 
 And even if the lesion were degradation and even if abundance were restored, the repository holds the
 demonstration that this is not enough: **`P282A` is stable and functionally dead**, and
-`DL-MECH-049` records that in WWOX *"la stabilità si compra con l'occlusione"* — stability and
+`DL-MECH-049` records that in WWOX *"stability comes at the cost of occlusion"* — stability and
 function are in structural tension. A buried proline imposes a backbone constraint no chaperone
 removes. 🔴 **"More protein" is not "more functional WWOX."**
 
@@ -617,8 +616,8 @@ invisible. But one of the two hits is precisely on point:
 **Transfers as a warning, and this is the one that bites:**
 - 🔴 **SDR destabilisation AT THE DIMER INTERFACE produces AGGREGATES, not clearance.** WWOX
   **homodimerises via the SDR**, and the repository's own structural work explicitly records that the
-  interface **was not modelled** — *"relSASA e SSE sono calcolati su un **monomero**, ma WWOX
-  **omodimerizza via SDR** e l'interfaccia non è modellata"*. **Whether `Gln230` sits at the
+  interface **was not modelled** — *"relSASA and SSE were calculated for a **monomer**. WWOX
+  **homodimerizes through the SDR**, and the interface was not modeled"*. **Whether `Gln230` sits at the
   WWOX SDR dimer interface is unknown, and it is the single structural fact that would flip the
   transferred prior from `degradation` to `aggregation` — i.e. from "a boost is worth trying" to
   "a boost is dangerous".**

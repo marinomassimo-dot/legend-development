@@ -10,7 +10,7 @@ repository and not only from a session scratchpad. Byte-identical to the files t
 |---|---|
 | `census_brief.md` | the one brief both reviewers worked from (classes A/B/C/D, what "represented" means) |
 | `history_units.json` | the 99 units cut deterministically from `working_model_current.md` at `a923e10` (uid, lines, verbatim text) |
-| `census_producer.json` · `census_verifier.json` | the two independent classifications, with every `represented_at` quote and every B proposal |
+| `census_producer.json` · `census_verifier.json` | the two independent classifications, with English renderings of the `represented_at` quotations and every B proposal |
 | `promotion_sources.json` · `promotion_verdicts.json` | the six promoted units and the third agent's verdicts on the restatements (three fixes, applied as recorded in the batch report) |
 | `ops.json` | the seven record-scoped operations `batch_commit.py propagate` applied |
 | `migration_check.py` | the deterministic check, as run |
@@ -82,11 +82,14 @@ Scientist's, through `BATCH_COMMIT`), a pointer from the carrying claim record, 
 what a route's documentation says it loads (Harness Engineering's) — which of the three is for the
 review to say, not for this file to assume.
 
-Re-run from the repository root, **pinned to the batch's own commit** `1e130f0` (0 failures):
+The census quotations above are presented in English. Their original bytes and source locations are
+available at `f16fe6654`. Re-run the exact-text check from the repository root with the archived
+census inputs and the **batch's own commit** `1e130f0` (0 failures):
 
 ```bash
 D=disease-models/wwox/research/wm_history_split_20260928; R=disease-models/wwox/registries
-python3 $D/migration_check.py $D/history_units.json $D/census_producer.json $D/census_verifier.json \
+python3 "$D/migration_check.py" "$D/history_units.json" \
+  <(git show "f16fe6654:$D/census_producer.json") <(git show "f16fe6654:$D/census_verifier.json") \
   <(git show 1e130f0:$R/working_model_current.md) <(git show 1e130f0:$R/working_model_history.md) \
   <(git show 1e130f0:$R/claim_registry_current.md) <(git show a923e10:$R/working_model_current.md)
 ```

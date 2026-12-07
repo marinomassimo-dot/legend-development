@@ -152,7 +152,7 @@ Nothing here is adjudicated. Both sides are given with locators, as the mandate 
 | Backup, **the withdrawal record** | `git show 06ee25a2e80ee61c8c7fd888bfbb51b6fc09f1d9:disease-models/wwox/research/comparison_notes/2026-09-13_PMID29724996_comparison_V4.md` § 10 | records that **both** `main`-side surfaces were corrected — on the VPS branch |
 
 `disease-models/wwox/research/fulltext_dossiers/PMID29724996.md:158` also still carries the
-withdrawn *"nessuna superficie di questo repository può affermare un fold CTGF a 1 mese"*, which the
+withdrawn *"no surface in this repository can assert a CTGF fold change at 1 month"*, which the
 manifest beside it now refutes three times over from vector geometry; the same dossier's lines
 143–154 **do** carry the 3-month correction, so the dossier and the ledger disagree on which
 correction arrived.
@@ -706,3 +706,5 @@ this census would have stopped and said so before classifying anything else.
 | Accept L2's seven sites and decline the other twelve | Reporting all nineteen the backup enumerates | fully; the twelve with rectifications are listed by surface and line in § 4 |
 | Decline to promote two named residues — the per-bar SEM half-lengths, and the M4b-omission census numbers — to `LIVE` | Promoting them, which would have raised the LIVE count to eleven on material that is either re-derivable from artefacts on disk or is a measurement of process | fully; both are named in § 4 and § 5.3 with the reason for declining |
 | Declare the low-depth floor explicitly, including what would have been missed at it | A single "read" figure | n/a — it is a disclosure |
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/disease-models/wwox/research/vps_recovery_20260925/a1_reading_census_20260928.md).*

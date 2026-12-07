@@ -367,8 +367,8 @@ axon growth"* — **the very site WWOX docks at (`388–407`, `L404`)**.
 > and nearly dispensable for β1, and **UniProt P49841** places the β2 insert **13 residues after
 > `K303`** — four residues downstream of the `N285–H299` docking loop, with the ATP site identical
 > between isoforms. `DL-BIO-013` already proposes the β1:β2 ratio as a severity modifier. Even the
-> Wang-vs-Castaño sign contradiction is recorded, as *"Wang cita Castaño (rif. 27) solo per
-> ammettere una contraddizione sulla direzione."*
+> Wang-vs-Castaño sign contradiction is recorded, as *"Wang cites Castaño (ref. 27) solely to
+> acknowledge a contradiction in direction."*
 >
 > ⇒ **`REDISCOVERY`, complete, on every leg. Claimed as novelty by me for approximately four
 > minutes, and caught by the enumerate-then-unscoped-grep protocol, not by luck.** It is the fourth
@@ -746,3 +746,5 @@ do"* and ranked last instead of dressed up, and a stated ceiling that **no full 
 
 **No hypothesis here is canonical, none is a therapy, none is proposed for `BATCH_COMMIT`.**
 Nothing is medical advice.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/generative_hypothesis_cycle_20260922.md).*

@@ -91,9 +91,9 @@ correction own candidate, where F-2 can be answered without holding P5.1 hostage
 ```
 claim     "That is corrected here, and not as a workaround" — argued from Annex D.1 and §14, and
           from "§8 obliges it to produce durable output".
-evidence  Body §8 is titled "ORCHESTRATOR — ROOT, AUTORITÀ, IDENTITÀ" and its first sentence reads
-          "Orchestrator vive nella chat grafica associata a `<REPO_ROOT>`". §0.2 states the
-          promotion is in place — "La stessa chat viene promossa; non servono due chat root" — and
+evidence  Body §8 is titled "ORCHESTRATOR — ROOT, AUTHORITY, IDENTITY" and its first sentence reads
+          "The Orchestrator’s session is the graphical chat associated with `<REPO_ROOT>`". §0.2 states the
+          promotion is in place — "The same chat is promoted. One root chat suffices" — and
           §47 steps 9 and 14 put the root chat in BOOTSTRAP_MODE and promote it there.
           The candidate quotes §8 for the obligation and never for the location.
 problem   The characterisation is right — I independently reach (B), a structural correction:

@@ -381,9 +381,9 @@ Two things, neither of which exists, and both of which the repository already na
 ## APPEND-ONLY CORRECTION NOTE — 2026-09-28, `BATCH_20260928_005`, ACTOR_ID `scientist`
 
 **Source:** `CC-20260921-TX007-CEILING-AND-DOSE-CONTROL-01` op `C3`, propagated by
-`BATCH_20260928_005` under the operator's standing authorisation of 2026-09-28, verbatim:
-*«procedi, ti autorizzo a migliorare tutto quello che trovi… l'autorizzazione supera anche cose
-fatte da me in passato»*. **Nothing above this line is altered.** Three records, in the order they
+`BATCH_20260928_005` under the operator's standing authorisation of 2026-09-28, in translation:
+*“Proceed, I authorize you to improve whatever you find … the authorization also supersedes
+things I did in the past.”* **Nothing above this line is altered.** Three records, in the order they
 bear on this file's own conclusions.
 
 **(i) §7.1's *«ZERO first-order artefacts exist in this checkout»* is SUPERSEDED for two PMIDs.**
@@ -433,3 +433,5 @@ ADV-142 (baseline five-metric reading; AM = accepted manuscript, PP2 = bioRxiv p
 CIRM-reported programme update, 2026-11-21: IND reported cleared and study start-up reported initiated (sponsor text on a funder page); NOT a registry record, NOT an enrolment, NOT an outcome; ClinicalTrials.gov for MZ-9138 = 0, WOREE = natural history only (see `../research/drug_repurposing/clinical_census_20261020.md`, same date). The vector class named for that programme (AAV9, hSyn1 promoter, ICM injection) is the same class as the benchmark (Obeid 2026) and the organoid rescue (AAV9-SynapsinI): a class-level fact only; no inference on doses is drawn. No ranking changes.
 
 Dated line 2026-11-21 (IT, ADV-156): POOLED-ONLY (ADV, from SCI's reading): the week-16 WOREE-over-SCAR12 contrast (printed pooled event-rate ratio about 3.4, no test printed) is carried as POOLED-ONLY: week-16 pooled; per-line ordering is unsupported at the one age with per-line data, week 7, where four lines lie within about 10 percent; the pooled gap is confounded with AAV9-EGFP exposure from week 10; the per-line week-16 table is not printed. No mechanism row and no circuit parameter may use a WOREE-specific rate until the per-line table exists. Sources: advisor_pilot_20261113/brainstorm_20261116/adv142_baseline_five_metric_sci_20261121/RESULT_ADV142_BASELINE_FIVE_METRIC_SCI_20261121.md and advisor_pilot_20261113/brainstorm_20261116/adv140_aqeilan_fig6_sci_20261121/RESULT_ADV140_AQEILAN_FIG6_SCI_20261121.md. The text above is unchanged.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/tx007_window_and_ceiling_20260921.md).*

@@ -14,7 +14,7 @@ demoted or removed; the claim's scientific content is untouched.
 
 `claim_registry_current.md:707`, verbatim:
 
-> *"Nel ratto a 28 giorni: BUN 12.6 → **40.3 mg/ml** (♀, `P<0.05`) e 10.1 → **35.6** (♂, `P<0.01`)"*
+> *"In the rat at 28 days: BUN 12.6 → **40.3 mg/ml** (♀, `P<0.05`) e 10.1 → **35.6** (♂, `P<0.01`)"*
 
 `claim_registry_current.md:666`, the mouse claim, verbatim:
 
@@ -39,7 +39,7 @@ but **it had never been pointed at this claim**.
 
 🟢 **`CLAIM 038`'s scientific content is unaffected.** The claim is that the rat at 28 days is
 **uraemic without being hypoglycaemic** — a statement about **direction and significance**
-(`P<0.05`, `P<0.01`, and *"Glucosio, calcio, Na⁺, K⁺, Cl⁻ e trigliceridi: tutti non significativi"*).
+(`P<0.05`, `P<0.01`, and *"Glucose, calcium, Na⁺, K⁺, Cl⁻ and triglycerides showed no significant difference"*).
 None of that depends on the unit. The contrast with the mouse null — *"profilo opposto"* — is a
 contrast of **signs**, and it stands.
 
@@ -58,10 +58,10 @@ accordingly. **Do not propagate Δ1 until the primary's units are read.**
 **Δ2 — the comparison bound, which is unconditional.** Append to `CLAIM 038` and cross-reference
 from `CLAIM 036`:
 
-> ⚠️ **Nessun confronto numerico fra modelli è autorizzato da queste due claim** — solo
-> **direzione e significatività**. Le chimiche di topo e ratto sono state misurate in laboratori,
-> età, sessi e piattaforme diversi, e le unità del registro hanno divergito (§`CC-20260922-CLAIM038-UNIT-CLASS-01`).
-> Un'affermazione della forma *"il ratto ha BUN più alto del topo"* non è ricostruibile.
+> ⚠️ **These claims support comparison of direction and significance.** A numeric comparison
+> would require comparable assays. The rat and mouse chemistries were measured in different laboratories
+> at different ages, across sexes and on different platforms, and the registry units differed
+> (§`CC-20260922-CLAIM038-UNIT-CLASS-01`). The records do not establish which model had higher BUN.
 
 ## 5 · What this candidate does NOT do
 
@@ -131,13 +131,13 @@ unit at all.
 *old (verbatim, from the current file):*
 
 ```
-**Summary:** Nel ratto a 28 giorni: BUN 12.6 → **40.3** mg/ml (♀, `P<0.05`) e 10.1 → **35.6** (♂, `P<0.01`);
+**Summary:** In the rat at 28 days: BUN 12.6 → **40.3** mg/ml (♀, `P<0.05`) e 10.1 → **35.6** (♂, `P<0.01`);
 ```
 
 *new:*
 
 ```
-**Summary:** Nel ratto a 28 giorni: BUN 12.6 → **40.3** mg/ml ⚠️ *(unità come stampata dal primario; vedi la nota di unità in fondo a questo record)* (♀, `P<0.05`) e 10.1 → **35.6** (♂, `P<0.01`);
+**Summary:** In the rat at 28 days: BUN 12.6 → **40.3** mg/ml ⚠️ *(unit as printed in the primary source. See the unit note at the end of this record)* (♀, `P<0.05`) e 10.1 → **35.6** (♂, `P<0.01`);
 ```
 
 **OP 2 · record `CLAIM 038` · `replace-within`**
@@ -151,7 +151,7 @@ unit at all.
 *new:*
 
 ```
-**Nota di unità — è un difetto DELLA FONTE, non della nostra trascrizione (`CC-20260922-CLAIM038-UNIT-CLASS-01`, verificato 2026-09-27).** La Table 2 di [[paper_registry_current#PAPER 059]] stampa `BUN (mg/ml)` e `GLU (mg/ml)`: le cifre trascritte qui sono **fedeli alla stampa**. Ma `40.3 mg/ml` è `4.030 mg/dL` e `169.0 mg/ml` di glucosio è `16.900 mg/dL` — valori non compatibili con un mammifero vivo, e il fattore è lo stesso (1.000) su entrambe le righe: l'intestazione di unità di quella tabella è **sbagliata alla fonte**, non c'è un refuso singolo, e le cifre vanno lette come `mg/dL`. Locator: `deepdive_manifests/PMID17803050.json` entries 25 e 26, dall'aggiudicazione di pagina `page_adjudications/PMID17803050/p04_table2_BUN_CRE_GLU.png`. 🔴 **Nessun confronto numerico fra modelli è autorizzato da questa claim e da [[claim_registry_current#CLAIM 036]]** — solo **direzione e significatività**. Le chimiche di topo e ratto provengono da laboratori, età, sessi e piattaforme diversi, e le unità dei due primari divergono; un'affermazione della forma *"il ratto ha BUN più alto del topo"* **non è ricostruibile** da questi record.
+**Unit note, original source-error interpretation (`CC-20260922-CLAIM038-UNIT-CLASS-01`, verified 2026-09-27).** Table 2 of [[paper_registry_current#PAPER 059]] prints `BUN (mg/ml)` and `GLU (mg/ml)`. The numbers here match the printed numbers. In literal units, `40.3 mg/ml` becomes `4,030 mg/dL`, and `169.0 mg/ml` glucose becomes `16,900 mg/dL`. These values are incompatible with a living mammal. The report ascribes the same factor (1,000) to both rows and concludes that the units in the source heading are wrong and should be read as `mg/dL`. Locator: `deepdive_manifests/PMID17803050.json` entries 25 and 26, based on the page adjudication in `page_adjudications/PMID17803050/p04_table2_BUN_CRE_GLU.png`. 🔴 **This claim and [[claim_registry_current#CLAIM 036]] support comparison of direction and significance.** The rat and mouse results use different laboratories, ages, sexes and platforms, and the units differ between sources. These records do not establish which model had higher BUN.
 **Wikilinks:** [[paper_registry_current#PAPER 059]] · [[paper_registry_current#PAPER 057]] · [[claim_registry_current#CLAIM 036]] · [[claim_registry_current#CLAIM 037]]
 ```
 
@@ -166,7 +166,7 @@ unit at all.
 *new:*
 
 ```
-**Vincolo di confronto (`CC-20260922-CLAIM038-UNIT-CLASS-01`, 2026-09-27):** le cifre di questo record sono in `mg/dL` come stampate dal proprio primario; quelle del ratto in [[claim_registry_current#CLAIM 038]] sono stampate in `mg/ml` dalla **loro** fonte, con l'unità sbagliata all'origine. **Nessun confronto numerico fra i due modelli è autorizzato** — solo direzione e significatività. Vedi la nota di unità in `CLAIM 038`.
+**Comparison boundary (`CC-20260922-CLAIM038-UNIT-CLASS-01`, 2026-09-27).** The primary source prints these figures in `mg/dL`. The rat source in [[claim_registry_current#CLAIM 038]] prints `mg/ml`, a unit the candidate judged was wrong in the original. **The two models support comparison of direction and significance only.** See the unit note in `CLAIM 038`.
 **Wikilinks:** [[paper_registry_current#PAPER 057]] · [[claim_registry_current#CLAIM 005]] · [[claim_registry_current#CLAIM 038]]
 ```
 

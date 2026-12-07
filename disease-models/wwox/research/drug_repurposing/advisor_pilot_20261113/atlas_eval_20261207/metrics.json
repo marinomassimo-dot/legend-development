@@ -1,0 +1,122 @@
+{
+ "sci_eval_T1_A_20261207": {
+  "turns": 11,
+  "tools": 15,
+  "in": 21,
+  "cache_read": 629175,
+  "cache_create": 67897,
+  "out": 7350,
+  "sec": 303,
+  "atlas_cmds": 2
+ },
+ "sci_eval_T1_B_20261207": {
+  "turns": 13,
+  "tools": 14,
+  "in": 27,
+  "cache_read": 719302,
+  "cache_create": 70118,
+  "out": 7578,
+  "sec": 342,
+  "atlas_cmds": 0
+ },
+ "sci_eval_T2_A_20261207": {
+  "turns": 9,
+  "tools": 16,
+  "in": 17,
+  "cache_read": 487079,
+  "cache_create": 68951,
+  "out": 7983,
+  "sec": 336,
+  "atlas_cmds": 2
+ },
+ "sci_eval_T2_B_20261207": {
+  "turns": 9,
+  "tools": 11,
+  "in": 17,
+  "cache_read": 449704,
+  "cache_create": 54144,
+  "out": 6607,
+  "sec": 233,
+  "atlas_cmds": 0
+ },
+ "sci_eval_T3_B_20261207": {
+  "turns": 9,
+  "tools": 10,
+  "in": 17,
+  "cache_read": 450899,
+  "cache_create": 46088,
+  "out": 7590,
+  "sec": 277,
+  "atlas_cmds": 0
+ },
+ "sci_eval_T3_A_20261207": {
+  "turns": 11,
+  "tools": 14,
+  "in": 21,
+  "cache_read": 609682,
+  "cache_create": 69606,
+  "out": 7786,
+  "sec": 402,
+  "atlas_cmds": 2
+ },
+ "sci_eval_T4_A_20261207": {
+  "turns": 14,
+  "tools": 18,
+  "in": 27,
+  "cache_read": 1063270,
+  "cache_create": 98034,
+  "out": 14596,
+  "sec": 679,
+  "atlas_cmds": 0
+ },
+ "sci_eval_T4_B_20261207": {
+  "turns": 17,
+  "tools": 18,
+  "in": 35,
+  "cache_read": 1291409,
+  "cache_create": 96008,
+  "out": 13868,
+  "sec": 627,
+  "atlas_cmds": 0
+ },
+ "sci_eval_T5_A_20261207": {
+  "turns": 12,
+  "tools": 14,
+  "in": 27,
+  "cache_read": 648260,
+  "cache_create": 65155,
+  "out": 8020,
+  "sec": 681,
+  "atlas_cmds": 3
+ },
+ "sci_eval_T5_B_20261207": {
+  "turns": 13,
+  "tools": 17,
+  "in": 25,
+  "cache_read": 880593,
+  "cache_create": 66330,
+  "out": 12961,
+  "sec": 496,
+  "atlas_cmds": 0
+ },
+ "sci_eval_T6_A_20261207": {
+  "turns": 10,
+  "tools": 14,
+  "in": 20,
+  "cache_read": 649381,
+  "cache_create": 72748,
+  "out": 10325,
+  "sec": 520,
+  "atlas_cmds": 0
+ },
+ "sci_eval_T6_B_20261207": {
+  "turns": 12,
+  "tools": 14,
+  "in": 25,
+  "cache_read": 714394,
+  "cache_create": 82065,
+  "out": 10800,
+  "sec": 512,
+  "atlas_cmds": 0
+ }
+}

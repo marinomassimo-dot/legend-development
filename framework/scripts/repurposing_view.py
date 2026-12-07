@@ -712,7 +712,6 @@ THREAD_TEXT = {
     "Development and glia": "Brain development and support cells: myelin, progenitor proliferation (MYC), neuroinflammation and gliosis.",
     "Symptom-level": "Symptoms treated in their own right: seizures and spasms, blood glucose and growth.",
 }
-CARD_FILE_NOTE_IT = "scheda {id} (file del repository, non incluso in questo pacchetto)"
 # ---------------------------------------------------------------------------------------------
 # Research-priority positions (IT5 P11). One position per card AND per need. There is no global
 # position of a card: the profile lists one position per need and the overview shows the SET of

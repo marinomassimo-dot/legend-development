@@ -61,15 +61,15 @@ verdict_transfer: >
 > pair, and `verify-freeze` takes one receipt and one surface. It has no instrument.
 >
 > **2 · 🔴 The merge cannot produce all three outputs the dispatch asks for, because governance
-> forbids one of them as stated.** Body § 27: *"la sintesi forzata è un errore."* "Scientific
+> forbids one of them as stated.** Body § 27: *"forced synthesis is an error."* "Scientific
 > synthesis" is therefore not a third product sitting beside disagreement — it is only what is
 > left where the two readings align **structurally, by shared locator anchor**, and Plan is
 > barred by § 28 from deciding that two differently-worded claims mean the same thing.
 >
 > **3 · 🔴 "Mirror input" splits into two destinations, and one of them needs an actor the pilot
-> does not have.** Body § 26 routes divergence to **R3 TRIADIC**; Annex C confirms *"disaccordo
-> scientifico persistente → R3"*. R3 needs a third Scientist. Mirror's own object is the R4
-> question — *perché* the two diverged — and § 29.3 [v3.1.1] makes Mirror's **primary** analysis
+> does not have.** Body § 26 routes divergence to **R3 TRIADIC**; Annex C confirms *"persistent scientific
+> disagreement → R3"*. R3 needs a third Scientist. Mirror's own object is the R4
+> question — *why* the two diverged — and § 29.3 [v3.1.1] makes Mirror's **primary** analysis
 > surface the consolidated EVENT LEDGER (J.1). `ledger/` holds four subdirectories at this HEAD;
 > none of them is an event ledger.
 >
@@ -236,8 +236,7 @@ They are an **upper bound**, not a body measurement, and are not comparable to t
 numbers beside them. Only the XML rows above support a C-2 verdict as written.
 
 🔴 **Three of twelve fail C-2 on a measurement the census cannot make.** The queue's own
-Appendix 3 predicted this exact form: *"la forma 2 è la più pericolosa delle tre, ed è quella che
-nessuna guardia attuale vede"* — a body that exists, is 258 characters, passes every existence
+Appendix 3 predicted this exact form: *"form 2 is the most dangerous of the three, and current guards cannot detect it"* — a body that exists, is 258 characters, passes every existence
 check, and would validate as `article_text` in a manifest until a locator tried to quote a
 sentence that is not there.
 
@@ -504,10 +503,10 @@ staffing fact, and it is the argument for mitigation 3 whenever a third party is
 
 ### 5.1 · 🔴 "Scientific synthesis" is not a free-standing output
 
-Body § 27, verbatim:
+Body § 27, English translation.
 
-> `INFERENCE_A + INFERENCE_B + DISAGREEMENT_UNRESOLVED` con spiegazione è esito legittimo;
-> **la sintesi forzata è un errore.**
+> `INFERENCE_A + INFERENCE_B + DISAGREEMENT_UNRESOLVED` is valid with an explanation.
+> **forced synthesis is an error.**
 
 The dispatch asks how the two outputs become a scientific synthesis. **Governance answers that
 they mostly do not, and that making them is an error.** What synthesis legitimately means here is
@@ -515,9 +514,9 @@ narrow and mechanical:
 
 - rows of the comparison matrix are aligned **by shared locator anchor** — same figure, table or
   section unit — **not** by Plan judging that two differently-worded claims mean the same thing.
-  § 28: Plan *"NON risolve significato scientifico conteso."*
+  § 28: Plan *"cannot resolve disputed scientific meaning."*
 - where both readings anchor the same unit and their typed claims agree, the row is **convergent**
-  and § 26 calls independent convergence *"segnale forte"*.
+  and § 26 calls independent convergence *"strong signal"*.
 - where they do not, the row carries a **disagreement flag** and goes to
   `comparison/unresolved_disagreements.md` with both statements quoted and typed, and **stays
   unresolved there**.
@@ -538,17 +537,16 @@ synthesis is a scientific judgement, and § 28 routes it out of Plan entirely:
 
 The dispatch treats "Mirror input" as one destination. Governance splits it.
 
-**§ 26** — *"Convergenza indipendente = segnale forte; divergenza → discussione → **R3** → Mirror
-analizza il PERCHÉ."* **Annex C** confirms the routing table: *"disaccordo scientifico persistente
-→ R3"*, and *"processo inferenziale methodology-changing → R4"*.
+**§ 26** — *"Independent convergence is a strong signal. Divergence → discussion → **R3** → Mirror
+analyzes why the readings diverged."* **Annex C** confirms the routing table: *"persistent scientific disagreement
+→ R3"*, and *"inference process that changes the method → R4"*.
 
 ```
 the disagreement itself   → R3 TRIADIC   → needs a THIRD Scientist
 why they diverged         → R4 METHOD    → Mirror
 ```
 
-**R3 is triadic.** Body § 32 makes A/B/C equivalent and says *"Scientist C da creare subito
-(`lettore-c`), qualificato insieme ad A/B"* — and prior measurement records that C has no fixed
+**R3 is triadic.** Body § 32 makes A/B/C equivalent and says *"Set up Scientist C (`lettore-c`) immediately and qualify C alongside A/B"* — and prior measurement records that C has no fixed
 `ACTOR_ID` and no assigned function (`Q-4`, open). **A pilot run with exactly two Scientists can
 therefore produce the one outcome § 27 explicitly protects and be unable to route it.**
 

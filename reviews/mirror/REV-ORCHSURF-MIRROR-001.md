@@ -140,7 +140,7 @@ BOOTSTRAP OPERATIONAL CONTRADICTION YES  — and it SURVIVES this candidate (§5
 
 ```
 WORK_COMMIT              ogni attore, proprio branch — obbligatorio, non canonico
-CANONICAL_BATCH_COMMIT   solo Orchestrator, root, gate 0–5
+CANONICAL_BATCH_COMMIT   Orchestrator only, in root, gates 0–5
 status: FROZEN · normative: yes · body §5 rank 1 vs role contract rank 4
 ```
 
@@ -175,10 +175,10 @@ the row it names while leaving the two passages that actually execute the arrang
 fingerprint input for orchestrator. § I.2 · *Protocollo BOOTSTRAP_CONTROLLER*:
 
 ```
-1.  prima chat in <REPO_ROOT> → CLAUDE.md → nessun lease ACTIVE → BOOTSTRAP_MODE
-4.  crea/verifica worktree: lettore, lettore-b, lettore-c, evidence-index, mirror
-6.  presenta all'operatore la LISTA ESATTA delle 5 chat da aprire (path per ACTOR_ID)
-9.  condizioni PASS → acquisizione ORCHESTRATOR_LEASE (I.3)
+1.  first chat in <REPO_ROOT> → CLAUDE.md → no ACTIVE lease → BOOTSTRAP_MODE
+4.  create or verify worktrees: lettore, lettore-b, lettore-c, evidence-index, mirror
+6.  give the operator the EXACT LIST of 5 chats to open (path per ACTOR_ID)
+9.  PASS conditions → acquire ORCHESTRATOR_LEASE (I.3)
 10. ORCHESTRATOR_REGISTRATION durevole → ACTIVE_ORCHESTRATOR → governance ordinaria
 ```
 

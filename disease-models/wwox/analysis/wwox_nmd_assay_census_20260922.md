@@ -106,8 +106,8 @@ of it.
 
 - **`emetine` (11).** Every hit is **repository-authored**: a proposed ±emetine arm in
   `research/tx001_experiment_decision_packet_20260921.md` and `discovery_ledger_current.md` → `DL-BIO-002`,
-  or an explicit statement that the count is zero. Verbatim:
-  > *"🔴 **Nessun allele di splicing WWOX è mai stato saggiato con un inibitore di NMD** (`cycloheximide`, `emetine`, `actinomycin`, `nonsense-mediated` = zero, in tondo, informativi)."*
+  or an explicit statement that the count is zero. In translation:
+  > *"🔴 **No WWOX splice allele has been tested with an NMD inhibitor** (`cycloheximide`, `emetine`, `actinomycin`, `nonsense-mediated` = zero informative matches in the main text)."*
   > — `research/discovery_ledger_current.md:481`
   **No published emetine experiment on WWOX exists in this repository.**
 - **`puromycin` (8).** Mixed, and both kinds are false positives: (a) **puromycin as a selection
@@ -472,3 +472,5 @@ reasoning above concerns the WWOX-DEE reference genotype class, and no individua
 anywhere in it.*
 
 **— END OF CENSUS (complete run; § 1–§ 7 all present) —**
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/wwox_nmd_assay_census_20260922.md).*

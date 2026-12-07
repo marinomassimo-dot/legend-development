@@ -226,13 +226,13 @@ the moment a fifth non-existent rule is cited from a live surface.
 - **Merit:** found by the **parallel session**, not by me. Two heads checking each other — the false negative died before costing a real experiment.
 
 ### DIS-008 — «La calpaina è una via di degradazione/turnover per WWOX» → ⏸️ **NON STABILITA (rigettata come affermazione, non come possibilità)**
-- **Chi la afferma:** Saadane et al. 2021, PMID 34214506 — *«Wwox was identified as a substrate for calpain»*, e in Figura 10 l'arco calpaina→WWOX è disegnato come **linea continua**, che la loro stessa legenda definisce *via confermata*.
-- **Load-bearing premise:** che una proteasi che regola l'abbondanza di una proteina la tagli. 🔴 `PREMISE: DEFAULT_FROM_TEXTBOOK` → stessa famiglia di **D-01** (polyUb→proteasoma).
-- **Verdetto:** nessuna proteolisi è mai stata misurata su WWOX in questo lavoro — nessun saggio di taglio, nessun frammento, nessuno shift di peso. Le sole misure sono **abbondanza** (LFQ) e **trascritto** (qRT-PCR). Peggio, la direzione è invertita per un substrato: la calpaina sale **e WWOX sale**; e sale l'**mRNA**, cosa che una proteasi non può causare. Una via più parsimoniosa è nella loro stessa discussione: calpaina degrada IκBα fuori dal sistema ubiquitina-proteasoma; WWOX lega IκBα; quindi calpaina→NF-κB→**trascrizione** di `Wwox` spiega tutto senza toccare WWOX.
-- **Cosa NON viene rigettato:** che la calpaina possa essere una quarta via di turnover di WWOX accanto a proteasoma, CMA e macroautofagia. Resta **aperta e non testata**. È rigettata l'*affermazione*, non l'ipotesi.
-- **`REVIVAL_TRIGGER`:** uno qualsiasi fra — (a) frammento di taglio di WWOX dimostrato su attivazione calpainica; (b) digestione in vitro di WWOX ricombinante con calpaina; (c) sito di taglio calpainico mappato su WWOX; (d) proteina WWOX in calo con mRNA tenuto costante sotto attivazione calpainica.
-- **Gancio di ri-audit:** rigetto di **via di turnover**. Da riesaminare a ogni nuovo `DATO` meccanicistico sulla degradazione di WWOX (proteasoma, CMA, macroautofagia, calpaina), per la regola di ri-audit.
-- **Contesto che spiega l'errore, senza scusarlo:** il gruppo ha 207 lavori, 140 sulla retinopatia diabetica e **1 su WWOX** (questo). L'hit proteomico è non guidato — quindi l'osservazione è forte; l'etichetta meccanicistica è da manuale — quindi l'interpretazione è debole. Le due cose si pesano separatamente.
+- **Who states it:** Saadane et al. 2021, PMID 34214506, writes *«Wwox was identified as a substrate for calpain»*. Figure 10 draws a **solid line** from calpain to WWOX, which its legend defines as a confirmed pathway.
+- **Load-bearing premise:** A protease that regulates protein abundance cleaves that protein. 🔴 `PREMISE: DEFAULT_FROM_TEXTBOOK` → the same error family as **D-01** (polyUb→proteasome).
+- **Verdict:** The work measured **abundance** (LFQ) and **transcript** (qRT-PCR). It reports no cleavage assay, fragment or molecular-weight shift for WWOX. Calpain and WWOX both increase, and the WWOX **transcript** also rises. The authors' Discussion gives a more parsimonious route involving calpain-mediated IκBα degradation outside the ubiquitin–proteasome system and WWOX binding to IκBα. A calpain→NF-κB→`Wwox` transcription route can account for the observations without requiring calpain to cleave WWOX.
+- **Evidence boundary:** Calpain remains an untested possible fourth route for WWOX turnover alongside the proteasome, CMA and macroautophagy.
+- **`REVIVAL_TRIGGER`:** Any of the following. (a) A WWOX cleavage fragment upon calpain activation. (b) In vitro digestion of recombinant WWOX by calpain. (c) A mapped calpain cleavage site in WWOX. (d) A reduction in WWOX protein on calpain activation while mRNA is held constant.
+- **Re-audit trigger:** Rejection of a **turnover pathway**. Review any new mechanistic `DATO` on WWOX degradation involving the proteasome, CMA, macroautophagy or calpain.
+- **Source context:** The group has 207 publications, 140 on diabetic retinopathy and **1 on WWOX** (this study). The unselected proteomics hit supports the observation. The textbook premise gives weaker support to its mechanistic interpretation.
 
 ### DIS-009 — «Un WWOX-mimetico (WWOXtide³⁸⁸⁻⁴⁰⁷) sarebbe più sicuro del litio, perché WWOX inibisce GSK3β in modo substrato-selettivo» → ❌ **RIGETTATA**
 - **Chi la avrebbe affermata:** questa sessione, ragionando su PMID 22193544 (`PAPER 056`, proposto in `CC-20260726-003`). L'argomento era attraente: in cellula WWOX abbatte pTau S396/S404 **senza toccare** β-catenina e fosfo-β-catenina (Fig 1b/c), quindi sembrava un inibitore mirato là dove il litio è globale.
@@ -274,14 +274,14 @@ the moment a fifth non-existent rule is cited from a live surface.
 > il valore di questo ledger.**
 
 ### DIS-010 — «WWOX non lega Tau (Wang 2012)» → ⏸️ **NON STABILITA — il negativo è rifiutato per assenza di dato**
-- *Rigetto di un rigetto. Il negativo non può entrare nel modello.*
-- **Chi lo afferma:** Wang et al. 2012, PMID 22193544, nel testo — *«Tau was not co-immunoprecipitated in the complex (Supplementary Figure A), indicating that WWOX does not stably interact with Tau in SH-SY5Y cells»* — e nella legenda supplementare pubblicata, che dichiara *«anti-Tau was used to detect endogenous Tau protein»*.
-- **Load-bearing premise:** che la Supplementary Figure A contenga un blot anti-Tau, perché testo e legenda lo dichiarano. 🔴 `PREMISE: DEFAULT_FROM_TEXTBOOK` → **D-14**. Il "default da manuale" qui è la regola tacita più invisibile di tutte: *una didascalia descrive la propria figura*. Nessuno la scrive come premessa da verificare, ed è precisamente per questo che non viene mai verificata. **Non lo contiene.** I due pannelli sono etichettati **WWOX** e **GSK3β**; nel secondo si vede una banda debole ma presente nella corsia IP-HA, cioè un co-IP **positivo** di GSK3β, coerente con Fig 2c. Nessun blot Tau è mostrato. Vedi **D-14**.
-- **Verdetto:** **non valutabile.** Non si può stabilire se si tratti di figura scambiata o etichette errate: il record pubblicato non lo permette. Di conseguenza l'arco *tau* di `DL-MECH-019` **non è contraddetto — è intatto**.
-- **Perché conta più del singolo paper:** fidandosi del testo, LEGEND avrebbe registrato un `conflicting evidence` contro un meccanismo vivo, cioè **fabbricato un falso negativo** della specie peggiore — silenzioso, permanente, auto-rinforzante. È esattamente l'asimmetria descritta in cima a questo ledger. Il difetto è stato visto **solo** ispezionando il raster della figura supplementare.
-- **Cosa NON viene rigettato:** che WWOX possa effettivamente non legare Tau in modo diretto e stabile. Resta **aperto e non testato da questo lavoro**. Nota che l'affermazione opposta (Chang/Sze) nasce da yeast two-hybrid, che ha i suoi falsi positivi: **nessuno dei due lati è solido**.
-- **`REVIVAL_TRIGGER`:** (a) una Supplementary Figure A corretta da editore o autori; (b) un co-IP WWOX–Tau indipendente in sistema neuronale; (c) la lettura di [[full_text_queue_current#FT-024]] (PMID 15126504, Sze 2004), che è la controparte diretta della questione.
-- **Gancio di ri-audit:** rigetto di **interazione proteina-proteina**. Da riesaminare a ogni nuovo `DATO` sull'interattoma SDR di WWOX.
+- *The proposed negative finding is ineligible for the model.*
+- **Who states it:** Wang et al. 2012, PMID 22193544. The text says *«Tau was not co-immunoprecipitated in the complex (Supplementary Figure A), indicating that WWOX does not stably interact with Tau in SH-SY5Y cells»*. The published supplementary caption says *«anti-Tau was used to detect endogenous Tau protein»*.
+- **Load-bearing premise:** Supplementary Figure A contains an anti-Tau blot because the text and caption say it does. 🔴 `PREMISE: DEFAULT_FROM_TEXTBOOK` → **D-14**. The tacit assumption is that a caption describes its corresponding figure. The two panels are labeled **WWOX** and **GSK3β**. The second has a faint but present band in the IP-HA lane, a **positive** GSK3β co-IP consistent with Fig 2c. A Tau blot is absent. See **D-14**.
+- **Verdict:** **Unassessable.** The published record cannot distinguish a swapped figure from incorrect labels. The *Tau* edge of `DL-MECH-019` therefore remains open without contradictory evidence from this result.
+- **Why it matters:** Using the text alone would record `conflicting evidence` against an open mechanism and create a **false negative**. The defect was identified only on inspection of the supplementary figure's raster.
+- **Evidence boundary:** Direct and stable WWOX binding to Tau remains untested in this work. The opposite claim (Chang/Sze) comes from yeast two-hybrid and carries that method's false-positive limitations. Both directions remain uncertain.
+- **`REVIVAL_TRIGGER`:** (a) A corrected Supplementary Figure A from the publisher or authors. (b) An independent WWOX–Tau co-IP in a neuronal system. (c) Reading [[full_text_queue_current#FT-024]] (PMID 15126504, Sze 2004), the direct counterpart for this question.
+- **Re-audit trigger:** Rejection of a **protein–protein interaction**. Reassess upon a new `DATO` on the WWOX SDR interactome.
 
 ### DIS-011 — «Il modello murino Wwox-null mostra epilettogenesi» → ❌ **RIGETTATA — la fonte terminale afferma il contrario**
 - *Rigetto di una premessa che cinque superfici canoniche hanno portato per mesi.*
@@ -300,57 +300,58 @@ the moment a fifth non-existent rule is cited from a live surface.
   - **`REVIVAL_TRIGGER` sostitutivo:** uno studio longitudinale in un modello `Wwox` (qualunque allele o specie) con periodo latente, conversione documentata a crisi spontanee ricorrenti, o una manipolazione che la sposti — il solo dato che riaprirebbe questo rigetto. Il fenotipo convulsivo murino vive in [[claim_registry_current#CLAIM 037]].
 
 ### DIS-012 — «Il nanismo del ratto *lde* è causato da GH ipofisario basso» → ❌ **RIGETTATA — la fonte citata riporta una differenza non significativa**
-- *Rigetto di una citazione che ha preso l'abstract della propria fonte al posto del suo corpo.*
-- **Chi lo afferma:** PMID 19500159 — *«The cause of severe dwarfism with retarded bone growth in lde/lde rats may be related, at least in part, to lower levels of pituitary growth hormone (Suzuki et al. 2007)»*.
-- **Load-bearing premise:** che PMID 17803050 avesse dimostrato un GH ridotto. 🔴 `PREMISE: INFERENZA` — e la premessa nasce da una sovradichiarazione **interna alla fonte**.
-- **Verdetto:** **rigettata.** PMID 17803050 riporta che *«although the plasma GH level was slightly lower in mutant than in normal rats, the difference was not significant»* e conclude *«the severe type of dwarfism observed in lde/lde rats cannot be explained solely by low levels of plasma GH»*. Le cellule GH-positive sono presenti e il GH ha peso molecolare normale. La Fig. 6C mostra barre d'errore ampiamente sovrapposte.
-- 🔴 **Dove nasce l'errore, ed è il punto:** l'**abstract** di PMID 17803050 scrive *«as well as decreased concentrations of plasma growth hormone»*, **senza qualificazione**. L'abstract sovradichiara il proprio corpo, e il paper citante ha usato la versione dell'abstract. Verificato meccanicamente: quella frase risolve sulla superficie *abstract* e non sul *body* dell'artefatto.
-- **Cosa NON viene rigettato:** che l'asse GH possa contribuire in qualche misura. Resta **non testato adeguatamente**: il campione è piccolo, e nessuno ha fatto un rescue con GH né misurato l'asse IGF-1. Gli autori argomentano soltanto che un GH plasmatico non elevato rende improbabile un modello tipo Laron da recettore.
-- **Ciò che resta senza spiegazione:** la causa del nanismo `lde` è **ignota**. `WWOX AND "growth hormone"` restituisce **0** record PubMed.
-- **`REVIVAL_TRIGGER`:** (a) un dosaggio GH adeguatamente potenziato; (b) un rescue con GH nel ratto `lde/lde`; (c) misura dell'asse IGF-1.
-- **Gancio di ri-audit:** rigetto di **causa endocrina**. E gancio di metodo: da riesaminare ogni volta che una premessa citata compare come **frase breve e citabile** — è la firma di una citazione presa dall'abstract.
+- *The claim relied on the abstract's wording when citing the source.*
+- **Who states it:** PMID 19500159, *«The cause of severe dwarfism with retarded bone growth in lde/lde rats may be related, at least in part, to lower levels of pituitary growth hormone (Suzuki et al. 2007)»*.
+- **Load-bearing premise:** PMID 17803050 demonstrated a GH reduction. 🔴 `PREMISE: INFERENZA`, from an overstatement within the source.
+- **Verdict:** **Rejected.** PMID 17803050 reports *«although the plasma GH level was slightly lower in mutant than in normal rats, the difference was not significant»* and concludes *«the severe type of dwarfism observed in lde/lde rats cannot be explained solely by low levels of plasma GH»*. GH-positive cells are present and GH has normal molecular weight. Fig. 6C shows widely overlapping error bars.
+- 🔴 **Origin of the error:** The **abstract** of PMID 17803050 states *«as well as decreased concentrations of plasma growth hormone»* without a qualification. The abstract overstates the body, and the citing paper follows the abstract. A mechanical check resolves this sentence to the *abstract* surface only.
+- **Evidence boundary:** A contribution from the GH axis remains possible and inadequately tested. The sample is small and the study used neither GH rescue nor an IGF-1 measurement. The authors argue only that plasma GH was not elevated, making a Laron-like receptor model unlikely.
+- **Open question:** What causes dwarfism in `lde` rats remains **unknown**. `WWOX AND "growth hormone"` returned **0** PubMed records at this check.
+- **`REVIVAL_TRIGGER`:** (a) An adequately powered GH measurement. (b) GH rescue in `lde/lde` rats. (c) Measurement of the IGF-1 axis.
+- **Re-audit trigger:** Rejection of an **endocrine cause**. Review any cited premise presented as a brief, easily quotable sentence, which can indicate that it came from the source abstract.
+
 - **UPDATE 2026-11-08 (DREAM-3 pass; EXPLORATORY; the verdict above stands and no trigger has fired):** (1) The count above is out of date: `(WWOX OR Wwox) AND ("growth hormone" OR "IGF-1" OR "insulin-like growth factor")` now returns 4 PubMed records (PMID 22479346, 28763065, 23666471, 38056170); none measures GH or IGF-1 in a WWOX-deficient animal (two are GWAS gene lists, one an osteosarcoma review, one a cattle carcass GWAS), so trigger (c) is still unfired and the premise is still untested, not tested negative. (2) The same unmeasured axis appears in two other places that explained growth failure by other routes: the Wwox-null mouse rescued by neuronal AAV (`fulltext_dossiers/PMID34747138.md`: glucose, seizures, feeding and growth change together; IGF-1 not stated) and the multi-system derangement note (`analysis/DISCOVERY_TRACE_metabolic_gating_20260922.md`). The loci IGF1 and IGFBP7 named beside WWOX in PMID 22479346 and PMID 28763065 are separate loci in one sentence and are not a WWOX-IGF link. (3) A single readout that would separate an endocrine deficit from growth failure secondary to seizures or feeding, and from a local effect, is staged as exploratory lead `DL-MECH-180` in `discovery_ledger_current.md`; it changes no verdict, need, card or ranking.
 
-### DIS-013 — «PMID 15064722 misura il binding WWOX–PPxY in tessuto neurale» → ❌ **NON SUPPORTATA DA QUESTA FONTE**
-- **PREMISE: DATO:** i sistemi sono peptidi/proteine in vitro, batteri e MCF-7; la biblioteca di cDNA cerebrale è espressa in batteri. Nessun binding neurale è misurato. `PAPER 104`, manifest PMID15064722, audit cieco B7.
-- **Confine:** non nega che il binding possa avvenire nel cervello.
-- **`REVIVAL_TRIGGER`:** pull-down o proximity assay con campione neurale e comparatori pertinenti.
+### DIS-013 — «PMID 15064722 measures WWOX–PPxY binding in neural tissue» → ❌ **NOT SUPPORTED BY THIS SOURCE**
+- **PREMISE: DATO:** The systems are in vitro peptides and proteins, bacteria and MCF-7. The brain cDNA library is expressed in bacteria. Neural binding was unmeasured. `PAPER 104`, manifest PMID15064722, blind audit B7.
+- **Evidence boundary:** Binding in the brain remains possible.
+- **`REVIVAL_TRIGGER`:** Pull-down or proximity assay with a neural sample and relevant comparators.
 
-### DIS-014 — «WWOX WW2 non lega alcun ligando ricco di prolina» → ⏸️ **NEGATIVO NON STABILITO**
-- **PREMISE: DATO:** il testo di PMID 15064722 dice che GST–WWOX-2 non interagisce con i ligandi testati, ma Fig. 1b mostra un debole segnale nella riga CDC25 al livello WW2. Il segnale non è una misura di affinità né prova da solo un'interazione specifica.
-- **Confine:** il rigetto riguarda l'assoluto su ogni ligando, non il risultato principale WW1/WBP-1.
-- **`REVIVAL_TRIGGER`:** misura quantitativa WW2 con controlli di specificità e un insieme dichiarato di ligandi.
+### DIS-014 — «WWOX WW2 binds no proline-rich ligand» → ⏸️ **NEGATIVE NOT ESTABLISHED**
+- **PREMISE: DATO:** PMID 15064722 states that GST–WWOX-2 did not interact with the tested ligands. Fig. 1b has a weak signal on the CDC25 row at WW2. Affinity and interaction specificity remain unresolved by that signal alone.
+- **Evidence boundary:** The rejection applies to the claim about every ligand. The principal WW1/WBP-1 result stands.
+- **`REVIVAL_TRIGGER`:** Quantitative WW2 measurement with specificity controls and a declared ligand set.
 
-### DIS-015 — «Cinque cloni dello screen sono cinque partner WWOX convalidati» → ❌ **NON SUPPORTATA**
-- **PREMISE: DATO:** PMID 15064722 riporta cinque cloni selezionati, quattro lane di conferma far-Western e un quinto clone non identificato al momento della pubblicazione. Fig. 2 definisce la selezione qualitativa per colonie positive duplicate; le macchie non cerchiate non sono ulteriori partner convalidati.
-- **Confine:** quattro conferme nel test non dimostrano quattro interazioni endogene.
-- **`REVIVAL_TRIGGER`:** identificazione e retest del quinto clone, con verifica indipendente della specificità.
+### DIS-015 — «Five screen clones are five validated WWOX partners» → ❌ **NOT SUPPORTED**
+- **PREMISE: DATO:** PMID 15064722 reports five selected clones, four far-Western confirmation lanes and a fifth clone unidentified at publication. Fig. 2 defines qualitative selection by duplicate positive colonies. The uncircled spots do not establish additional validated partners.
+- **Evidence boundary:** Four confirmations in this assay leave endogenous interactions unverified.
+- **`REVIVAL_TRIGGER`:** Identification and repeat testing of the fifth clone, with independent verification of specificity.
 
-### DIS-016 — «Uno screen su una biblioteca esaurisce l'interattoma WW di WWOX» → ❌ **INFERENZA NON LICENZIATA**
-- **PREMISE: DEFAULT_FROM_TEXTBOOK:** l'esaustività di una biblioteca e delle condizioni di screening non è dimostrata da PMID 15064722; il set è condizionato dal saggio.
-- **Confine:** i partner osservati restano candidati nel contesto misurato.
-- **`REVIVAL_TRIGGER`:** schermi indipendenti in altre biblioteche o tessuti, con copertura e sensibilità dichiarate.
+### DIS-016 — «One library screen exhausts the WWOX WW interactome» → ❌ **INFERENCE NOT SUPPORTED**
+- **PREMISE: DEFAULT_FROM_TEXTBOOK:** PMID 15064722 leaves library and screening coverage unestablished. The observed set depends on the assay conditions.
+- **Evidence boundary:** The observed partners remain candidates in the tested context.
+- **`REVIVAL_TRIGGER`:** Independent screens in other libraries or tissues with stated coverage and sensitivity.
 
-### DIS-017 — «L'arricchimento KEGG GABA in PMID 36828035 misura inibizione funzionale» → ❌ **NON MISURATA**
-- **PREMISE: DATO:** la fonte riporta un programma di espressione, senza misura di corrente inibitoria, cloruro o `E_GABA` in quell'analisi (manifest entry 12, audit B7).
-- **Confine:** un cambiamento funzionale resta possibile, non dimostrato da questo endpoint.
-- **`REVIVAL_TRIGGER`:** elettrofisiologia o misura di cloruro/`E_GABA` nello stesso modello e stadio.
+### DIS-017 — «KEGG GABA enrichment in PMID 36828035 measures functional inhibition» → ❌ **NOT MEASURED**
+- **PREMISE: DATO:** The source reports an expression program. Inhibitory current, chloride and `E_GABA` were unmeasured in that analysis (manifest entry 12, audit B7).
+- **Evidence boundary:** A functional change remains possible and requires a different endpoint.
+- **`REVIVAL_TRIGGER`:** Electrophysiology or a chloride/`E_GABA` measurement in the same model and stage.
 - **Check 2026-11-11 (IT46):** trigger **not fired**. No electrophysiology or `E_GABA` measurement exists in this model and stage; the closest primary values (other mouse models, pooled regions) are not the same model. The measurement is now a named question (IT46-Q01, `generation_it46_20261111/s7_case/result_it46.md`).
 
-### DIS-018 — «L'eterozigote P47T è un comparatore fenotipicamente neutro» → ❌ **GENERALIZZAZIONE RESPINTA**
-- **PREMISE: DATO:** Fig. 2d di PMID 36828035 mostra un confronto significativo eterozigote–WT per sociabilità; il testo confronta i due genotipi anche su JSET. I numeri d'organo della tabella supplementare sono descrittivi e non bastano a stabilire differenze statistiche.
-- **Confine:** non tutti gli endpoint eterozigoti sono anomali.
-- **`REVIVAL_TRIGGER`:** coorte eterozigote potenziata, con statistiche per ciascun endpoint d'interesse.
+### DIS-018 — «The P47T heterozygote is a phenotypically neutral comparator» → ❌ **GENERALIZATION REJECTED**
+- **PREMISE: DATO:** Fig. 2d of PMID 36828035 shows a significant heterozygote–WT difference in sociability. The text also compares these genotypes on JSET. Supplementary organ counts are descriptive and insufficient to establish a statistical difference.
+- **Evidence boundary:** Some heterozygote endpoints remain unaffected.
+- **`REVIVAL_TRIGGER`:** A powered heterozygote cohort with statistics for each endpoint of interest.
 
-### DIS-019 — «PMID 36828035 dimostra una riduzione della firma oligodendrocitaria nell'ippocampo» → ❌ **NON DIMOSTRATA**
-- **PREMISE: DATO:** Fig. 6c riporta `p = 0.43` per HPC OLIG, mentre HPC OPC è un endpoint distinto (`p = 0.02`). Il punteggio di deconvoluzione non è una conta cellulare.
-- **Confine:** il risultato non prova equivalenza né assenza di un effetto biologico.
-- **`REVIVAL_TRIGGER`:** misura ippocampale diretta e sufficientemente potenziata degli oligodendrociti.
+### DIS-019 — «PMID 36828035 shows a reduction in the hippocampal oligodendrocyte signature» → ❌ **NOT ESTABLISHED**
+- **PREMISE: DATO:** Fig. 6c reports `p = 0.43` for HPC OLIG. HPC OPC is a distinct endpoint (`p = 0.02`). The deconvolution score estimates composition and gives no direct cell count.
+- **Evidence boundary:** Equivalence and the absence of a biological effect remain unestablished.
+- **`REVIVAL_TRIGGER`:** A direct, adequately powered hippocampal oligodendrocyte measurement.
 
-### DIS-020 — «La gliosi P47T cresce con l'età in ogni sua componente» → ❌ **ASSOLUTO NON SUPPORTATO**
-- **PREMISE: DATO:** PMID 36828035 confronta 80 e 250 giorni per astrogliosi e morfologia microgliale; la progressione dell'abbondanza microgliale non ha un test entro genotipo. La glia non costituisce un solo endpoint (CLAIM 006, audit B7).
-- **Confine:** non inferire un'assenza di progressione dell'abbondanza dal test mancante.
-- **`REVIVAL_TRIGGER`:** confronto longitudinale o a età multiple, con unità animale e conteggi microgliali comparabili.
+### DIS-020 — «Every component of P47T gliosis increases with age» → ❌ **UNIVERSAL CLAIM NOT SUPPORTED**
+- **PREMISE: DATO:** PMID 36828035 compares 80 and 250 days for astrogliosis and microglial morphology. It does not test the age progression of microglial abundance within genotype. The glial measures are separate endpoints (CLAIM 006, audit B7).
+- **Evidence boundary:** Progression of abundance remains unresolved because the relevant test is missing.
+- **`REVIVAL_TRIGGER`:** Longitudinal or multi-age comparisons using the animal as the unit and comparable microglial counts.
 
 ### DIS-022 — «The 16q23.1 microduplication of PMID 24949445 is a WWOX gene-dose-gain datum» → ❌ **NOT SUPPORTED — the interval contains no complete copy of the gene (3′ end only) — a LEGEND liftover DERIVATION, labelled `INFERENZA`: the article itself states only that the duplication *«affects two dose-sensitive genes»* and names no exon, intron or gene boundary for it on any surface (blind audit 2026-10-04, single JATS surface, four tables, no figure and no supplement)**
 - **PREMISE: DATO + INFERENZA:** the source prints `arr 16q23.1 (77,445,915–78,190,209) dup` on NCBI36 (Table 4) and calls WWOX and MAF *«dose-sensitive genes»* it *«affects»*. Mapped to GRCh37 with Ensembl REST (reader's computation) the minimal interval is chr16:78,888,414–79,632,708, which holds only the last WWOX exon (exon 9) and the 3′ part of intron 8. The stated maximum size cannot reach exons 1–8. A partial 3′ copy adds no complete WWOX copy.

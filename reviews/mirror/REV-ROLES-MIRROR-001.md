@@ -46,7 +46,7 @@ all exist and all say what the citing contract says they say.
 
 **All four declared fingerprint sets match `plan_defined_parameters.md § P2.2` exactly** —
 including Scientist's deliberate exclusion of `J.4`, whose stated rationale reproduces A.6's own
-worked example (*"un cambio alla COST_POLICY mentre uno Scientist legge un paper"*) rather than
+worked example (*"a change to COST_POLICY while a Scientist is reading a paper"*) rather than
 inventing one. That is a contract that read its own constitution.
 
 The refusal patterns are real, not decorative. Every capability in every contract is `UNVERIFIED`,
@@ -288,7 +288,7 @@ lines 88–89  Session Learning Review every significant session (body §15, Ann
              persisted by WORK_COMMIT
 ```
 
-Annex D.1 and body §11: `WORK_COMMIT → ogni attore, PROPRIO worktree/branch … Obbligatorio`.
+Annex D.1 and body §11: `WORK_COMMIT → each actor, on their own worktree or branch … Obbligatorio`.
 Body §8: Orchestrator *"MUST fare Session Learning Review"*.
 
 **The contract names one surface, forbids working in it, forbids the commit generally, and then
@@ -487,7 +487,7 @@ solo"*), **I emit no verdict on my own contract.**
 
 Annex H.1 assigns *"Modifica rubrica/metodi di Mirror"* to **"mai Mirror da solo (G.2)"**. A `PASS`
 issued by me on my own contract is precisely the self-approval G.2 forbids. Independently, C.2
-defines `CONFIRMED` as *"nessun difetto rilevato dato l'evidence bundle disponibile"* — a statement
+defines `CONFIRMED` as *"no defect found in the available evidence bundle"* — a statement
 whose whole value is that the reviewer did not assemble the bundle. **Issued by the author of the
 bundle, it carries no independence and therefore no information.**
 
@@ -602,7 +602,7 @@ available. It does not remove the fact that two contracts use the same verb on t
 
 ## 11 · AUTHOR_RESPONSE
 
-**Required and outstanding** (C.2: *"obbligatoria; il silenzio non è accettazione"*). Author of
+**Required and outstanding** (C.2: *"required. Silence does not count as acceptance"*). Author of
 record: `plan`, for all four contracts; `384f05f` for `main`'s `roles/scientist.md`.
 
 **No response is prefilled, assumed or implied here, and this review ratifies nothing.**

@@ -326,6 +326,13 @@ class Annotation(unittest.TestCase):
         self.assertLess(first.index("**Surface:**"), first.index("**Priority:**"))
         self.assertGreater(first.index("**Priorità rivista"), first.index("**Surface:**"))
 
+    def test_the_line_lands_above_the_priority_field_in_italian_and_in_english(self) -> None:
+        for key in ("Priority", "Priorità"):
+            queue = self.QUEUE.replace("**Priority:** HIGH", f"**{key}:** HIGH")
+            first = census.annotate(queue, self.census).split("## FT-002")[0]
+            self.assertLess(first.index("**Title:**"), first.index("**Surface:**"), key)
+            self.assertEqual(first.index("**Surface:**") + len(first[first.index("**Surface:**"):].split("\n")[0]) + 1, first.index(f"**{key}:** HIGH"), key)
+
     def test_an_entry_without_a_priority_field_is_annotated_after_its_identity(self) -> None:
         annotated = census.annotate(self.QUEUE, self.census)
         second = annotated.split("## FT-002")[1]

@@ -71,10 +71,10 @@ Three minimum clauses, each of which the final decision must declare:
 Verified by Plan at source, not relayed:
 
 ```
-annex_h_authority_matrix.md:33   | CANONICAL_BATCH_COMMIT | Orchestrator (unico, lease ACTIVE) |
+annex_h_authority_matrix.md:33   | CANONICAL_BATCH_COMMIT | Orchestrator (sole holder of the ACTIVE lease) |
                                  ← the ONLY occurrence of the lease in the entire annex
-GOVERNANCE_v3.1.1.md:182         "L'autorità deriva dal ruolo esplicitamente assegnato e,
-                                  per Orchestrator, dal LEASE ACTIVE."
+GOVERNANCE_v3.1.1.md:182         "Authority comes from the explicitly assigned role and,
+                                  for the Orchestrator, from the ACTIVE LEASE."
 ```
 
 - **Narrow reading** — the lease gates the canonical batch only. H.1 supports it **by
@@ -109,9 +109,9 @@ occurred at byte, index, row, object, tool and clause scale in this record.
 
 ```
 FAILURE:    due sessioni leggono STALE quasi simultaneamente e tentano entrambe la
-            reacquisition (nessun CAS)
-DETECTION:  doppio record sulla stessa successione → alla scrittura o alla riconciliazione;
-            GATE 0 blocca i batch
+            reacquisition (no CAS)
+DETECTION:  duplicate record for one succession → detected on write or reconciliation.
+            GATE 0 blocks batches
 ```
 
 A lease in `deployment/local_instance.md` is gitignored and does not propagate to worktrees,

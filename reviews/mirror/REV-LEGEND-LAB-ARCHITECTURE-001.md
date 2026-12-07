@@ -337,8 +337,8 @@ states the reason, in the record itself:
 
 So by design, **during exactly the window in which a lease is `ACTIVE`, its row exists only on the
 `orchestrator` branch** — the ref that 24 of 37 heads cannot see, and that the derivation, run
-from any other checkout, does not read. Annex I.3 specifies its own `DETECTION` as *"doppio record
-sulla stessa successione → alla scrittura o alla riconciliazione."* That detector is blind in
+from any other checkout, does not read. Annex I.3 specifies its own `DETECTION` as *"duplicate record
+for one succession, detected on write or reconciliation."* That detector is blind in
 precisely the window it exists for.
 
 This is `OBS-LEASE-DETECTION-GAP-001` **migrated, not closed.** The gitignored interim seat was
@@ -425,7 +425,7 @@ in § 5.5.1, and then does not carry it into § 7.1's table or § 7.2's total:
 > transport."*
 
 Measured, whole period rather than one day: **324 commits since 2026-08-16 across all refs.** H.1
-confines `WORK_COMMIT` to *"ogni attore, solo proprio branch."* There is no merge, no message and
+confines `WORK_COMMIT` to *"ogni attore, their own branch only."* There is no merge, no message and
 no shared file connecting any two sessions. Every session therefore began with an operator-composed
 dispatch naming a role, a mode, a scope and — critically — **which ref to read.** The human is not
 5% of the decisions. The human is 100% of the edges.
@@ -452,7 +452,7 @@ Read at source, `main@788c357`:
 
 ```
 H.1   Aggiudicazione challenge                      → Orchestrator (con rationale)
-H.1   Livello Ladder (≥ floor) e reviewer           → Orchestrator
+H.1   Ladder level (≥ floor) e reviewer           → Orchestrator
 H.1   Epistemic / method review                     → Mirror
 H.1   Modifica rubrica/metodi di Mirror             → mai Mirror da solo (G.2)
 G.2   flusso: proposal → Plan candidate → reviewer INDIPENDENTE SCELTO DA ORCHESTRATOR → validazione
@@ -855,7 +855,7 @@ TO     nothing this actor can enter.
 **What is owed, and by whom — stated as obligations that already exist, not as requests.**
 
 ```
-Annex C.2   AUTHOR_RESPONSE is MANDATORY and "il silenzio non è accettazione".
+Annex C.2   AUTHOR_RESPONSE is MANDATORY and "silence does not count as acceptance".
             Two authors, on two branches, neither reachable from here.
             🔴 There is no channel. This review's own delivery is F-3's transport problem,
                and I cannot solve it from inside the finding.

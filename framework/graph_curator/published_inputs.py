@@ -167,7 +167,13 @@ def export(root, output):
             records.append([group, label, mode, refs, note, version])
         from shared_annotations import exportable
 
-        annotations = exportable(root, db)
+        annotations_file = output / "annotations_en.json"
+        annotation_translations = (
+            json.loads(annotations_file.read_text(encoding="utf-8"))
+            if annotations_file.is_file()
+            else {}
+        )
+        annotations = exportable(root, db, annotation_translations)
     output.mkdir(parents=True, exist_ok=True)
     for name, raw in ((ranking.name, scores), (catalogue.name, associations)):
         atomic(output / name, raw)

@@ -30,7 +30,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 036",
-      "quote": "**Nessun confronto numerico fra i due modelli è autorizzato** — solo direzione e significatività."
+      "quote": "**The two models support comparison of direction and significance only.**"
      }
     },
     {
@@ -73,7 +73,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "resta **neutra** fra questa tesi e le sue rivali"
+      "quote": "remains **neutral** between this hypothesis and its alternatives"
      }
     },
     {
@@ -91,7 +91,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "`Speech` è `Nonverbal` in **11/13** (i pazienti 6 e 10 hanno una parola singola), quindi a varianza minima ma **non nulla**"
+      "quote": "`Speech` is `Nonverbal` in **11/13**. Patients 6 and 10 use one word each, so variance is small and **nonzero**."
      }
     },
     {
@@ -116,7 +116,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "resta **neutra** fra questa tesi e le sue rivali"
+      "quote": "remains **neutral** between this hypothesis and its alternatives"
      }
     },
     {
@@ -265,7 +265,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 036",
-      "quote": "**Nessun confronto numerico fra i due modelli è autorizzato** — solo direzione e significatività."
+      "quote": "**The two models support comparison of direction and significance only.**"
      }
     },
     {
@@ -605,7 +605,7 @@
      "represented_at": {
       "where": "L",
       "locator": "BLOCK 2 — claim registry mirror (row 032)",
-      "quote": "Una copia di WWOX conserva alcuni endpoint osservati, ma non definisce una soglia terapeutica del SNC"
+      "quote": "One WWOX copy preserves some observed endpoints. The CNS therapeutic threshold remains undefined."
      }
     },
     {
@@ -634,7 +634,7 @@
    "why": "This stacked note's live statements — the lithium genotype boundary, the non-cell-autonomous bound, the traced imported-premise chain, the four claims added in observation and the corrected PAPER 021 reading — are all present in the claims, the mirror and BLOCK 1; the promotions, duplicate resolutions and mirror-desync history are provenance.",
    "live_elements": [
     {
-     "element": "il litio ha soppresso le crisi da PTZ in tutti e tre i genotipi, wild-type incluso",
+     "element": "lithium suppressed PTZ-induced seizures in all three genotypes, including wild type",
      "concerns": "CLAIM 016",
      "represented_at": {
       "where": "C",
@@ -754,7 +754,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 036",
-      "quote": "**Nessun confronto numerico fra i due modelli è autorizzato** — solo direzione e significatività."
+      "quote": "**The two models support comparison of direction and significance only.**"
      }
     },
     {
@@ -797,7 +797,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "resta **neutra** fra questa tesi e le sue rivali"
+      "quote": "remains **neutral** between this hypothesis and its alternatives"
      }
     },
     {
@@ -815,7 +815,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "resta **neutra** fra questa tesi e le sue rivali"
+      "quote": "remains **neutral** between this hypothesis and its alternatives"
      }
     }
    ]
@@ -831,7 +831,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "resta **neutra** fra questa tesi e le sue rivali"
+      "quote": "remains **neutral** between this hypothesis and its alternatives"
      }
     },
     {
@@ -980,7 +980,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 033",
-      "quote": "**13 pazienti nuovi + 62 dalla letteratura**"
+      "quote": "**13 new patients + 62 from the literature**"
      }
     },
     {
@@ -998,7 +998,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 036",
-      "quote": "**Nessun confronto numerico fra i due modelli è autorizzato** — solo direzione e significatività."
+      "quote": "**The two models support comparison of direction and significance only.**"
      }
     },
     {
@@ -1347,7 +1347,7 @@
      "represented_at": {
       "where": "L",
       "locator": "BLOCK 2 — claim registry mirror (row 032)",
-      "quote": "Una copia di WWOX conserva alcuni endpoint osservati, ma non definisce una soglia terapeutica del SNC"
+      "quote": "One WWOX copy preserves some observed endpoints. The CNS therapeutic threshold remains undefined."
      }
     },
     {
@@ -1408,7 +1408,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "resta **neutra** fra questa tesi e le sue rivali"
+      "quote": "remains **neutral** between this hypothesis and its alternatives"
      }
     }
    ]
@@ -1650,7 +1650,7 @@
      "represented_at": {
       "where": "L",
       "locator": "BLOCK 2 — claim registry mirror (row 032)",
-      "quote": "Una copia di WWOX conserva alcuni endpoint osservati, ma non definisce una soglia terapeutica del SNC"
+      "quote": "One WWOX copy preserves some observed endpoints. The CNS therapeutic threshold remains undefined."
      }
     },
     {
@@ -2109,7 +2109,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 032",
-      "quote": "**questo articolo non contiene alcuna sorveglianza tumorale** — assenza misurata su questo artefatto"
+      "quote": "**Tumor surveillance is absent from this article**, as measured on this artifact"
      }
     },
     {
@@ -2606,7 +2606,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 019",
-      "quote": "non prova di CMA, del motivo `LRSVQ` o del trigger elicoidale. Il test decisivo deve separare sintesi, insolubilità e degradazione e associare l'abbondanza a un readout funzionale."
+      "quote": "CMA, the `LRSVQ` motif and the helical trigger remain unestablished. A decisive test should separate synthesis, insolubility and degradation and pair abundance with a functional readout."
      }
     }
    ]
@@ -2647,7 +2647,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 019",
-      "quote": "non prova di CMA, del motivo `LRSVQ` o del trigger elicoidale. Il test decisivo deve separare sintesi, insolubilità e degradazione e associare l'abbondanza a un readout funzionale."
+      "quote": "CMA, the `LRSVQ` motif and the helical trigger remain unestablished. A decisive test should separate synthesis, insolubility and degradation and pair abundance with a functional readout."
      }
     }
    ]

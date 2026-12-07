@@ -37,8 +37,8 @@ with it?*
 `CLAIM 011` has been `flagged for review` since 2026-08-10. The flag defers its own rewrite on a
 stated precondition:
 
-> *"Riscrittura rinviata: la Figura 3B risolve sopravvivenza e glicemia, **non** gli altri domini
-> della claim (ECoG/SWD, mielinizzazione, gliosi), e la lettura che li risolverebbe è
+> *"Revision deferred. Figure 3B addresses survival and blood glucose. The other claim domains
+> (ECoG/SWD, myelination, gliosis) still require the reading recorded as
 > `partial_fulltext_read`."*
 
 **The precondition is a fact about read depth. It has been false since 2026-08-14.**
@@ -90,11 +90,11 @@ record in `P7` for as long as a MAJOR gate takes; severed, it clears on the next
 
 **Proposed replacement:**
 
-> *✅ **Condizione di rinvio assolta il 2026-08-14** — `FTR-20260814-42422765-06`,
-> `complete_fulltext_read`, 29 locator (16 attestazioni di figura, 13 snippet di corpo). La lettura
-> completa esiste; i tre domini sono risolti **e non tutti nella stessa direzione**, quindi la
-> riscrittura resta **scientificamente aperta** ed è tracciata in
-> `CC-20260826-AAV9-ENDPOINT-SPLIT-01`. **Il rinvio non è più un blocco di completezza di lettura.***
+> *✅ **Condition for deferral satisfied on 2026-08-14** — `FTR-20260814-42422765-06`,
+> `complete_fulltext_read`, 29 locators (16 figure confirmations, 13 main-text excerpts). The full
+> reading resolves all three domains, **with differing directions**. Rewording remains
+> **scientifically open** under
+> `CC-20260826-AAV9-ENDPOINT-SPLIT-01`. **Reading completeness no longer blocks it.***
 
 **What this delta deliberately does NOT do — each one is a live temptation the severance exists to refuse:**
 
@@ -884,3 +884,5 @@ carries a `PRE_REGISTRATION_BLOCKER: sample size requires a pilot variance estim
   or downgrade; the batch is the Orchestrator's; MAJOR approval is the Operator's.
 - **No sample size was estimated**, and the missing inputs are named in §7.1.
 - **Nothing here is medical advice.**
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/therapeutic_routing_and_endpoint_hardening.md).*
