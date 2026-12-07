@@ -741,6 +741,15 @@ class GateTests(unittest.TestCase):
         self.assertNotIn(listed, self.found(f"One patient. {'Filler words. ' * 40}Q230P."))
         self.assertEqual({"REVIEW"}, {severity for severity, code in self.found("One patient had Q230P.") if code == listed[1]})
 
+    def test_a_number_with_an_age_unit_beside_an_allele_is_listed(self) -> None:
+        listed = ("REVIEW", "AGE_NEAR_ALLELE")
+        for words in ("Diciotto mesi,", "Con 4 años,", "5 ans,", "Von 9 Monaten,", "Sieben Jahre,"):
+            with self.subTest(words=words):
+                self.assertIn(listed, self.found(f"{words} Q230P."))
+        for words in ("Two years,", "Molti anni fa,", "Nach Jahren,", "5 Wochen,"):
+            with self.subTest(words=words):
+                self.assertNotIn(listed, self.found(f"{words} Q230P."))
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""

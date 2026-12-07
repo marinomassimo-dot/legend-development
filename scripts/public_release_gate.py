@@ -1328,6 +1328,11 @@ LISTED_ONLY = (
         r"(?:patient(?:in|e)?|paziente|paciente)\b(?![- ](?:\d|derived|specific|based|alleles?|genotypes?|level|class|count|"
         r"cells?|fibroblasts?|organoids?|ipscs?|samples?|lines?|material|tissue|data|registr|cohort|series|group|"
         r"organi[sz]ation|advoca|population))"))),
+    # 6.3: the ages that carry a preposition are already read as a described individual, and none of these blocks: a
+    # duration reads the same (measured on ADV-597: four false blocks, no linked sentence gained).
+    ("AGE_NEAR_ALLELE", "A number of months or years stands beside a reference allele.", quicker(re.compile(
+        rf"(?i)\b(?:{_NUMBER_IT} (?:anni|mesi)|{_NUMBER_ES} (?:años|meses)|{_NUMBER_FR} (?:ans|mois)|"
+        rf"{_NUMBER_DE} (?:Jahren?|Monaten?))\b(?!\s+(?:später|lang|zuvor|fa|dopo|más tarde|después|plus tard|après))"))),
 )
 
 
@@ -1592,7 +1597,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "cd8f82ad250220a40cf14a66507132cf2cc798dc5aa1f638d9a3d1c7297add9b"
+GUARDS_WRITTEN_FOR = "62df65493d80b4edaed1db29b3df3713a5dc705f8f046ae2f8284bd8f0dd957d"
 
 
 def scan_source_digest() -> str:
