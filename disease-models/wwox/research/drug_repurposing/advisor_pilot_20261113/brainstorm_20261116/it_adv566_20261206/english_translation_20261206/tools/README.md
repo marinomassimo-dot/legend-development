@@ -43,7 +43,7 @@ A line already in English is returned unchanged.
 
 1. Translate only Italian; English text already on the line stays byte-identical (mixed lines too).
 2. Same meaning: no summary, no expansion, no added or removed caution; keep hedges, negation scope, quantifiers, comparisons.
-3. Byte-identical: IDs and numbers (CLAIM, PAPER, PMID, DOI, DL, n =, p values, percentages, years), URLs, `[[wikilinks]]`, backticked spans, paths, gene, drug and author names, emoji and symbols, markdown structure (`**`, `|`, parentheses, the leading `**Field:**` key), guillemets around a quoted source sentence. Only a decimal comma may become a point.
+3. Byte-identical: IDs and numbers (CLAIM, PAPER, PMID, DOI, DL, n =, p values, percentages, years), URLs, wikilinks (double-bracket links), backticked spans, paths, gene, drug and author names, emoji and symbols, markdown structure (`**`, `|`, parentheses, the leading `**Field:**` key), guillemets around a quoted source sentence. Only a decimal comma may become a point.
 4. Controlled ALL-CAPS labels stay as written (DATO, INFERENZA, IPOTESI, PREMESSA, DO_NOT_INFER, REVIVAL_TRIGGER, NOBODY_LOOKED and any token with an underscore or four or more capitals). `legend_lint.py` and other tools parse them.
 5. One line in, one line out.
 6. Terminology follows the already-English parts of the repository (grep before choosing); one rendering per term.

@@ -1532,7 +1532,7 @@ A molecular glue that re-buries a degron is a possibility **conditional** on val
 - **INTEGRITY:** Table 3 classifies the control as ineffective but lists oxcarbazepine as “effective”; dose, time and magnitude of the response are not reported.
 - **PROGNOSI:** abnormal MRI does not increase ineffectiveness (`47,1%` vs `47,4%`); burst-suppression has lower ineffectiveness (`14,3%` vs `36,8%`) despite higher mortality. No test or adjustment supports a predictor.
 - **Belief:** alto sul confondimento duale e sulle incongruenze numeriche; basso su qualunque attribuzione WWOX-specifica o marker prognostico.
-- **the reference genotype:** no information on Q230P/`c.1057-2A>G`; no drug or biomarker promoted. The value is a guardrail against transfers from multi-diagnosis cases.
+- **the reference genotype:** no information on either of its two variants; no drug or biomarker promoted. The value is a guardrail against transfers from multi-diagnosis cases.
 - **PREMESSA: DATO:** pathogenic ATP7A and Menkes biochemical-clinical signs coexist in the same patient.
 - **REVIVAL_TRIGGER:** WWOX case without a second diagnosis, functionally validated variant, longitudinal phenotype and response with pre/post measurement and independent replication.
 - **Interconnections:** *CC-2026-07-22-007 (private commit queue)* · [[claim_registry_current#CLAIM 031]].
