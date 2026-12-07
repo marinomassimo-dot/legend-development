@@ -3252,7 +3252,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "9a5fb1f18495a732",
+  "digest": "2857061e6b05bbfd",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-017"
@@ -3484,7 +3484,8 @@
   "query_id": "Q-DL-BIO-011",
   "terms": [
    "BIO",
-   "WWOX"
+   "WWOX",
+   "Q230P"
   ]
  },
  {

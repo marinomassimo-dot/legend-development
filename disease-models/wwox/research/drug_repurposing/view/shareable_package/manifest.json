@@ -203,7 +203,7 @@
    "DOI": 5,
    "HGNC": 12,
    "NCT": 0,
-   "PMID": 161
+   "PMID": 162
   },
   "links": {
    "distinct_hrefs": 266,
@@ -225,7 +225,7 @@
   "reference": {
    "catalogue_records": 44211,
    "co_attested": {
-    "forbidden-name": 3667,
+    "forbidden-name": 3675,
     "forbidden-wording": 24
    },
    "co_attested_wording": [
@@ -519,7 +519,7 @@
  "files": {
   "COMPARISON.md": {
    "bytes": 7409,
-   "sha256": "929813e97b1596cf64839614089494dc526674b2a25ead602353ffe2fbcf739b"
+   "sha256": "72777ab96e2f22392f83c1837d0cf087bfdfb7fe4a71b2e0acdcc4a19ab4f1fe"
   },
   "LICENSES/CC-BY-4.0.txt": {
    "bytes": 18657,
@@ -539,7 +539,7 @@
   },
   "NOTICE.md": {
    "bytes": 13722,
-   "sha256": "7c89e49bc4601382d5c1b904b30f3549689a93f285c57455a12b8380ded0322c"
+   "sha256": "fe742102170e76d206077857b1de12cb43b49509a601e695d43ec352f609cacc"
   },
   "README.md": {
    "bytes": 4730,
@@ -562,8 +562,8 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5132282,
-   "sha256": "bf06eb19b5d2b8cd8367bfcda4eaa69c6d3c9527cdd005ddfc7d556c6ef76345"
+   "bytes": 5135935,
+   "sha256": "d65f410f354d451d0928f82afa3a3372c948bd557c95e9d114f6c0caa99a44af"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123260,
@@ -590,8 +590,8 @@
    "sha256": "dcbea99260b613ec33e182e3bae8e37b46495f435f8839d4010a15cbdc1bb400"
   },
   "reports/chlorzoxazone.pdf": {
-   "bytes": 128623,
-   "sha256": "b36d8380234f1e861ef85134538be3b95f94bdffdca4e3781d41ebe2394c8572"
+   "bytes": 128696,
+   "sha256": "94a466f16b90341b090bafc29d3aa57d8d54207d9b3e4a69d34ac30302003eb0"
   },
   "reports/cilostazol.pdf": {
    "bytes": 130090,
@@ -610,8 +610,8 @@
    "sha256": "429be1b81749bfb81f260b0f88f94f134ec98fd3e181ff208c34e5abd5f93232"
   },
   "reports/etifoxine.pdf": {
-   "bytes": 121105,
-   "sha256": "ab01b2245d9ccab1dbb0c39b72fdeddbd800433430205a64dc579ec4be3665a4"
+   "bytes": 121775,
+   "sha256": "9e804777819cd924eac6f097a60eb742931f631c7f08fb7d05b34bfbdd7b2e32"
   },
   "reports/f16bp.pdf": {
    "bytes": 123360,
@@ -742,7 +742,7 @@
   "lead_field_redactions": 11,
   "pair_status_rule": "pairs[].p.cr.pha[1] (status classes of the row) is dropped in the shareable build: a status class derives from ChEMBL max_phase, DGIdb approved flags, MATRIX and openFDA together, and the build does not re-derive a class-A-only status per row.",
   "pairs_status_class_dropped": 1034,
-  "repository_file_names_described": 342,
+  "repository_file_names_described": 344,
   "rule": "IT5 P13 fix. Own analysis stays in the shareable build: a conclusion at the level of a need, a class or a card subject, in our own words, short, attributed to a published work. Withheld: (1) a sentence that states a compound-target(-action) pair together with its database of origin when the pair is asserted only by a class-B/C catalogue source; (2) a compound named in prose whose only provenance in the repository is a class-B/C catalogue row (it appears in no cited full text and is not a card subject); (3) a per-compound status, phase, approval or access statement attributed to a class-B/C source; (4) repository file names, which cannot be used outside the repository. The replacement keeps the research conclusion and names the withheld source class with the phrase in withheld_phrase. The FULL build keeps everything. The audit enforces (1) and (2) by derivation from the catalogue, (3) and (4) by pattern, and every redaction below must match exactly once or more: a stale redaction fails the build.",
   "withheld_phrase": "data from a source not included in this version"
  },

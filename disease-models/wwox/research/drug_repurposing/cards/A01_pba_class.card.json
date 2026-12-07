@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "input_sha256": "93fa2696b0f536566ce89cfda5f39d76fbda6ca1119f245f4d571a9753247a76",
+  "input_sha256": "5ac7167e15b2e6c7a11e1efbf25995ff9d0f00ddc7d01a92049b3ad3aaa54f33",
   "epistemic_status": "IPOTESI",
   "canonical": false,
   "assessment": "REQUIRES_QUALIFICATION",
@@ -268,7 +268,7 @@
           "cell_type": "whole larva",
           "developmental_stage": "larva"
         },
-        "measured_result_note": "MEASURED NO RESCUE in null alleles, protein not measured (the authors could not assess stxbp1a or stxbp1b protein: no validated antibodies), bath concentration bounded by larval toxicity (the text, the Fig 1D legend and the supplementary workbook state different bath concentrations and units; wild-type survival about 70 percent at the higher concentration, Fig 1C), assay separation of controls unestablished; movement was the endpoint on stxbp1a (stxbp1b movement also showed no effect), ictal-like events by local field potential on stxbp1b (nine larvae, 4-phenylbutyrate against baseline, unpaired t test on the same nine larvae, P = 0.8593, 95 percent CI -7.18 to 8.51 events per 15 min, so a large fall is not excluded); INCONCLUSIVE for a protein-expressing missense allele. Encoded NO_CHANGE.",
+        "measured_result_note": "MEASURED NO RESCUE in null alleles, protein not measured (the authors could not assess stxbp1a or stxbp1b protein: no validated antibodies), bath concentration bounded by larval toxicity (the text, the Fig 1D legend and the supplementary workbook state different bath concentrations and units; the Fig 1C plot shows wild-type survival full at the lower bath level and below full at the higher one, although the text calls both levels non-toxic (the legend and the plot also disagree on which levels and panels are meant)), assay separation of controls unestablished; movement was the endpoint on stxbp1a (stxbp1b movement also showed no effect), ictal-like events by local field potential on stxbp1b (nine larvae, 4-phenylbutyrate against baseline, unpaired t test on the same nine larvae, P = 0.8593, 95 percent CI -7.18 to 8.51 events per 15 min, so a large fall is not excluded); INCONCLUSIVE for a protein-expressing missense allele. Encoded NO_CHANGE.",
         "receipt": "FTR-20261021-42268630-01"
       },
       {
