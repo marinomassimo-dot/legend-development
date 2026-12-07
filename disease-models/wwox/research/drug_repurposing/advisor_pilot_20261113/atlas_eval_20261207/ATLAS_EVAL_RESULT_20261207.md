@@ -46,3 +46,13 @@ One run per cell, one model and effort, six tasks, keys made by one actor (ADV),
 
 ## Housekeeping
 External cards read only; four clones deleted by their windows; no installation, no API call, no laboratory text left the machine. Disk: 15 to 16 GB throughout (critical line 15): a classifier refusal blocked bulk deletion of old temporary files; clean merged worktrees were removed instead.
+
+## Correction after the independent recount (ADV-593, SCI, 2026-12-07; added by ADV)
+Full table: `../brainstorm_20261116/adv593_atlas_recount_sci_20261207/RESULT_ADV593_SCI_20261207.md`. The recount reproduced the token figures and corrected these statements above; where they disagree, this section wins.
+- **Cost:** cache read minus 9.3 percent is reproduced in all 12 windows, but price-weighted (cache read 0.1, cache write 2, output 5) arm A over arm B is 0.998. **No cost saving is established**; "a possible 10 percent saving" stands only as a cache-read count. The gap is 6 fewer turns, not a lower cost per turn (61.0 k against 61.7 k per turn).
+- **Turns:** 67 against 73, not 69.
+- **Crash:** the `search` error occurred in 5 of the 6 Atlas windows, not 2. "Lost time on a crash" is not shown; slow `overview` runs (one took 16.5 s) are the likelier cost.
+- **Organic use: 0**, not one session in about 151. The two pilot arms were ordered, ADV is the host, and the Harness window only read the script source (its first real CLI run is 2026-12-07T00:02Z). "Rarely used" survives, more strongly.
+- **metrics.json `atlas_cmds`** (sum 9) undercounts: the recount found 32 tool_use blocks (4, 8, 5, 3, 4, 8). `tools/mine_usage.py` counted any tool input containing the string `legend_map` as an MCP call; fixed to tool name only. `usage.json` is not in this folder (it stayed in the host's temporary folder).
+- **Not retested:** the quality statements (keys and grades were excluded from the recount); the Atlas arm ran with the defective `search` and used MCP, which the plan did not provide.
+- **Corrected headline:** over six paired single runs the Atlas arm read 9 percent less cache, took 67 turns against 73, was about 17 percent slower and cost about the same in price-weighted tokens. No token saving is established; unordered use since 2026-12-05: none found.
