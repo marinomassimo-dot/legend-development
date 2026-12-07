@@ -1947,6 +1947,38 @@
      "accepted_at": "2026-12-07T11:50:40Z",
      "evidence": "commit 19552abb4: 0 of 4 cell-system REVIEW lines move to BLOCK; 98 gate tests and cache proof OK",
      "updated_at": "2026-12-07T11:50:40Z"
+    },
+    {
+     "step": "2026-12-07 audit the other release-gate rules for substring matches and English-only vocabulary with synthetic cases; ask ADV before any rule edit",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 item 1",
+     "accepted_at": "2026-12-07T12:10:10Z",
+     "evidence": "note HE_GATE_RULE_AUDIT_20261207.md; candidate sweep +7 BLOCK lines; proposal sent to ADV, no rule edited",
+     "updated_at": "2026-12-07T12:45:00Z"
+    },
+    {
+     "step": "2026-12-07 read-only table of worktrees and local branches not on main for ADV's evening audit, by 18:00Z",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 item 2",
+     "accepted_at": "2026-12-07T12:10:10Z",
+     "evidence": "table of 73 rows sent to ADV at about 12:30Z (job tmp, not committed: job ids trip the gate); nothing removed",
+     "updated_at": "2026-12-07T12:15:22Z"
+    },
+    {
+     "step": "2026-12-07 privacy forms: add the approved new word forms (parental including the colloquial two), new-word-only hits REVIEW when a study is named and no reference allele is near, else BLOCK; before/after counts; failing-then-passing tests; spec in checkpoint AQ",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV decision 2026-12-07 on the rule audit",
+     "accepted_at": "2026-12-07T12:45:44Z"
+    },
+    {
+     "step": "2026-12-07 no-concentration check: fix the missed synthetic cases of the ADV-568 scans with tests, then add the check to the gate as REVIEW-only with the count on main; spec in checkpoint AQ",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV decision 2026-12-07 on the rule audit, point 2",
+     "accepted_at": "2026-12-07T12:45:54Z"
     }
    ]
   }
@@ -3454,6 +3486,34 @@
    "at": "2026-12-07T11:50:40Z",
    "source": "ADV message 2026-12-07 after stage 3 (a277efaff)",
    "step_sha256": "c77bc2ec7b0a",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T12:10:10Z",
+   "source": "ADV message 2026-12-07 item 1",
+   "step_sha256": "a1fbca5d38de",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T12:10:10Z",
+   "source": "ADV message 2026-12-07 item 2",
+   "step_sha256": "960f4be80e86",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T12:45:44Z",
+   "source": "ADV decision 2026-12-07 on the rule audit",
+   "step_sha256": "a00040ff9006",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T12:45:54Z",
+   "source": "ADV decision 2026-12-07 on the rule audit, point 2",
+   "step_sha256": "1f1ced96b23b",
    "reopened_block": false,
    "authorised_by": null
   }
