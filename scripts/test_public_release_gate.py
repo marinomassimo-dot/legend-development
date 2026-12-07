@@ -178,7 +178,7 @@ class GateTests(unittest.TestCase):
 
     def test_a_surfaced_cell_system_sentence_is_listed_for_review(self) -> None:
         for text in ("Known patient-derived lines were exposed to a ketogenic diet.",
-                     "Known: patient-derived organoids, knockout and null controls, 5 mg/kg.",
+                     "Known: patient-derived organoids, engineered knockout, KO and null controls, 5 mg/kg.",
                      "Known individual lines derivate dal paziente, 5 mg/kg."):
             self.assertEqual(self.severities(text), {("REVIEW", "CLINICAL_CASE_CELL_SYSTEM")}, text)
         self.assertEqual(self.severities("Known patient-derived lines from Italy."), {("REVIEW", "GEOGRAPHIC_CASE_CELL_SYSTEM")})
@@ -186,6 +186,7 @@ class GateTests(unittest.TestCase):
     def test_a_surfaced_cell_system_sentence_with_a_variant_or_a_person_still_blocks(self) -> None:
         details = ["c.140C>G", "p.Pro47Arg", "P47R", "Gln230Pro", "exons 6 to 8 deletion", "a biallelic loss", "a missense change",
                    "one allele", "the genotype", "a variant", "a mutation", "Q230P", "the reference genotype",
+                   "a mutant line", "a mutated copy", "a carrier", "una linea mutante", "un portatore",
                    "a 3-year-old", "aged 4", "female", "a boy", "the family", "the mother", "the proband", "his line", "her line"]
         for detail in details:
             text = "Known patient-derived lines, " + detail + ", 5 mg/kg."
