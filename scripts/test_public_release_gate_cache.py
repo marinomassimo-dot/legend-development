@@ -27,6 +27,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 GATE_PATH = HERE / "public_release_gate.py"
 BASE_PATH = HERE / "test_public_release_gate.py"
+BASE_SUITE_SIZE = 94          # 2026-12-07: +3 README-scan tests, +2 negation tests; all pass through the differential
 if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
     print(__doc__)
     sys.exit(0)
@@ -65,6 +66,15 @@ def make_tree(root: Path, extra: dict | None = None) -> None:
     (root / "data.tsv").write_text("a\tb\n1\t2\n", encoding="utf-8")
     for name, text in (extra or {}).items():
         (root / name).write_text(text, encoding="utf-8")
+
+
+class BaseSuiteSize(unittest.TestCase):
+    """The pinned size alone, so that a landing can ask it in a second (`landing_suites.py` selects this class when the gate suite changes)."""
+
+    def test_the_gate_suite_has_the_size_the_proof_was_written_for(self) -> None:
+        base = load(BASE_PATH, "gate_base_tests_for_size")
+        self.assertEqual(unittest.defaultTestLoader.loadTestsFromModule(base).countTestCases(), BASE_SUITE_SIZE,
+                         "the base suite changed size; update BASE_SUITE_SIZE (and say so in the design note)")
 
 
 class DifferentialSuite(unittest.TestCase):
@@ -110,7 +120,7 @@ class DifferentialSuite(unittest.TestCase):
         finally:
             gate.scan_privacy_and_secrets = original
         self.assertTrue(result.wasSuccessful(), [str(x[0]) + x[1][-600:] for x in result.failures + result.errors])
-        self.assertEqual(result.testsRun, 94, "the base suite changed size; update the proof (and say so in the design note)")   # 2026-12-07: +3 README-scan tests, +2 negation tests; all pass through the differential
+        self.assertEqual(result.testsRun, BASE_SUITE_SIZE, "the base suite changed size; update the proof (and say so in the design note)")
         print("DIFFERENTIAL fixtures compared:", counts, file=sys.stderr)
         self.assertGreaterEqual(counts["calls"], 40, counts)
         self.assertGreaterEqual(counts["block"], 20, counts)                  # the BLOCK fixtures are in the comparison, not only clean trees
