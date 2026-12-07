@@ -771,6 +771,11 @@ def scan_privacy_cached(root: Path, findings: list[Finding], verify: bool = Fals
 # 2026-12-07). A finding that exists only in the widened pass goes through `new_form_finding`: REVIEW when the record
 # names a study and no reference allele is near, else BLOCK. The older pass runs alone first, so an added word can
 # neither remove nor soften anything that blocked before, not even through the negation clause.
+#
+# 2026-12-07, accepted by ADV: for an added form, the phrase "reference genotype" disqualifies the REVIEW only when it is
+# near the sentence (a reference allele still counts over the whole record), and on a generated page or script both the
+# study and the allele are asked of the local window. Reason: nothing that blocked before is weaker, and the public
+# atlas build needs it. 'mom' added the same day by the same authority.
 PERSON_WORDS = (
     r"the\s+proband|proband|index patient|patient-specific|"
     r"patient-derived|individual patient|"
@@ -794,7 +799,7 @@ NEW_CLINICAL_FORMS = (
 )
 GEOGRAPHY_WORDS = r"Italy|Italia|Italian"
 NEW_GEOGRAPHY_FORMS = r"Italians|italiano|italiana|italiani|italiane"
-NEW_MATERNAL_FORMS = r"materni|materne|madri|mamma|mums?(?:'s)?"
+NEW_MATERNAL_FORMS = r"materni|materne|madri|mamma|mums?(?:'s)?|moms?(?:'s)?"
 NEW_PATERNAL_FORMS = r"paterni|paterne|padri|papà|dads?(?:'s)?"
 LINKAGE_WORDS = (
     r"compound[- ]het(?:erozyg(?:ous|osity)?)?|"
@@ -837,7 +842,7 @@ GUARDS = {
     "beside": ("folinat", "lamotrigine", "levetiracetam", "mg/kg", "ketogenic", "titration", "clinical r", "patient cell", "cellule", "italy", "italia"),
 }
 WIDENED_GUARDS = {
-    "maternal": GUARDS["maternal"] + ("materni", "materne", "madri", "mamma", "mum"),
+    "maternal": GUARDS["maternal"] + ("materni", "materne", "madri", "mamma", "mum", "mom"),
     "paternal": GUARDS["paternal"] + ("paterni", "paterne", "padri", "papà", "dad"),
     "person": GUARDS["person"] + ("partecipanti", "individual", "bambin"),
     "beside": GUARDS["beside"] + ("folinic", "folinico", "lamotrigina", "chetogenica", "titolazione", "medical record", "cartella clinica",
@@ -849,7 +854,7 @@ NEW_FORM_LITERALS = (
     "affected individuals", "study participants", " indice", " affett", "partecipanti allo studio", "nostro ", "nostra ", "piccolo ",
     "piccola ", "folinic acid", "acido folinico", "lamotrigina", "chetogenica", "ketogenic diets", "seizure titration", "titolazione",
     "medical record", "clinical records", "cartella clinica", "regime clinico", "patient's cell", "del paziente", "mg per kg",
-    "italians", "italiano", "italiana", "italiani", "italiane", "materni", "materne", "madri", "mamma", "mum", "paterni", "paterne",
+    "italians", "italiano", "italiana", "italiani", "italiane", "materni", "materne", "madri", "mamma", "mum", "mom", "paterni", "paterne",
     "padri", "papà", "dad", "same cases", "same individuals", "same patients", "same persons", "heterozygote", "both variants",
     "co-occur", "cooccur", "co occur", "carrying both", "double heterozyg", "stessi ", "stesse ", "medesimi ", "medesime ", "doppia eterozigosi",
     "entrambe le varianti", "coesist", "portando entramb",
@@ -909,7 +914,7 @@ def holds_a_new_form(text: str, lowered: str, search_all: bool) -> bool:
     for literal in NEW_FORM_LITERALS:
         at = lowered.find(literal)
         while at >= 0:
-            inside = literal in ("mum", "dad") and at and lowered[at - 1].isalpha()          # "maximum": no search needed
+            inside = literal in ("mum", "mom", "dad") and at and lowered[at - 1].isalpha()   # "maximum": no search needed
             if not inside and ANY_NEW_FORM.search(text, max(0, at - 24), at + len(literal) + 24):
                 return True
             at = lowered.find(literal, at + 1)
@@ -1153,7 +1158,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "ba879724f9152d6839ff8da7ebf003c88870a8cd8805b67c550fe7491ba88ef4"
+GUARDS_WRITTEN_FOR = "53669ad02e4744b388a51cb350bd2474cb6ea3ccee6ddcb9d243a6160e972f4c"
 
 
 def scan_source_digest() -> str:

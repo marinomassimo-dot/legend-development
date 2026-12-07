@@ -46,6 +46,9 @@ RULES = [
      lambda c: any(st[:1] in ("A", "M") and Path(p).name.startswith("test_") and p.endswith(".py") for st, p in c)),
     # 2026-12-07: the cache proof pins the size of the gate suite; tests added from 8c6c01624 on left main red and no landing ran the proof. Only the class that counts, never the 2-minute proof
     ("scripts/test_public_release_gate_cache.py BaseSuiteSize", lambda c: _any(c, "scripts/test_public_release_gate.py")),
+    # 2026-12-07: a widened privacy vocabulary passed the tree gate and test_pages.py while the real atlas build failed on its own generated page (it scans its output and stops on a BLOCK);
+    # only the publication would have said so. About 4 minutes, so for these two paths only (23 such commits from 2026-11-30 to 12-07)
+    ("framework/graph_curator/pages.py --check", lambda c: _any(c, "scripts/public_release_gate.py", "framework/graph_curator/*")),
     # #2289-#2297: debt_report.py imported the Advisor
     ("framework/scripts/test_strategic_advisor.py", lambda c: _any(c, "framework/scripts/*.py")),
     # #1981, #2289-#2297: a registry changed and the batch queue or the pathograph was not satisfied or not regenerated

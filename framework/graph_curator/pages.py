@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import sqlite3
 import subprocess
+import tempfile
 import sys
 from urllib.parse import quote
 
@@ -676,7 +677,14 @@ def build(root, out):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("output", type=Path)
+    parser.add_argument("output", type=Path, nargs="?")
     parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--check", action="store_true", help="build into a temporary folder, run the release check on it and keep nothing")
     args = parser.parse_args()
-    build(args.root.resolve(), args.output.resolve())
+    if bool(args.output) == args.check:
+        parser.error("give an output folder, or --check")
+    if args.check:
+        with tempfile.TemporaryDirectory(prefix="legend-atlas-check-") as holder:
+            build(args.root.resolve(), Path(holder) / "atlas")
+    else:
+        build(args.root.resolve(), args.output.resolve())

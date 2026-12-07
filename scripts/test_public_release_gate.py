@@ -239,7 +239,7 @@ class GateTests(unittest.TestCase):
                               "A proband, {}.", "GEOGRAPHIC_CASE_LINKAGE")
 
     def test_added_parental_forms_are_read(self) -> None:
-        maternal = ("materni", "materne", "madri", "mamma", "mum", "mums", "mum's")
+        maternal = ("materni", "materne", "madri", "mamma", "mum", "mums", "mum's", "mom", "moms", "mom's")
         paternal = ("paterni", "paterne", "padri", "papà", "dad", "dads", "dad's")
         self.each_form_blocks(maternal + paternal, "The {} Q230P call.", "PARENT_OF_ORIGIN_VARIANT_LINKAGE")
         self.each_form_blocks(maternal, "A {} change and a paternal change.", "PARENT_OF_ORIGIN_PAIRING")
