@@ -44,6 +44,8 @@ RULES = [
     # that names such a suite (this class of the verdict suite, 2 s) ran only in CI: no rule selected it and the suite-naming clause below covers disease-models/ only. Any test file a change adds or edits, anywhere
     ("scripts/test_release_runner_verdict.py EverySuiteCanBeAskedWhyItSkipped",
      lambda c: any(st[:1] in ("A", "M") and Path(p).name.startswith("test_") and p.endswith(".py") for st, p in c)),
+    # 2026-12-07: the cache proof pins the size of the gate suite; tests added from 8c6c01624 on left main red and no landing ran the proof. Only the class that counts, never the 2-minute proof
+    ("scripts/test_public_release_gate_cache.py BaseSuiteSize", lambda c: _any(c, "scripts/test_public_release_gate.py")),
     # #2289-#2297: debt_report.py imported the Advisor
     ("framework/scripts/test_strategic_advisor.py", lambda c: _any(c, "framework/scripts/*.py")),
     # #1981, #2289-#2297: a registry changed and the batch queue or the pathograph was not satisfied or not regenerated

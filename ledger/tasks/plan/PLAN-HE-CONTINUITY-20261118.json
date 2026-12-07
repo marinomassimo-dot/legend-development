@@ -1932,10 +1932,12 @@
     },
     {
      "step": "2026-12-07 privacy stage 3: whole-word negation for clinical and geographic rules, newly surfaced published-attributed hits as REVIEW; measure what still blocks on main before landing",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV decision to HE 2026-12-07",
-     "accepted_at": "2026-12-07T10:39:22Z"
+     "accepted_at": "2026-12-07T10:39:22Z",
+     "evidence": "commit 07a2833e9 (ADV YES with four conditions): old vs new rule loses nothing; 15 surfaced = 8 REVIEW + 7 BLOCK on six lines, reworded or attributed; final gate 0 BLOCK 49 REVIEW; 98 gate tests and cache proof OK",
+     "updated_at": "2026-12-07T11:33:14Z"
     }
    ]
   }

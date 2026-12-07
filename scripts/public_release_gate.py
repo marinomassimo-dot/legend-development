@@ -534,8 +534,9 @@ def person_context_is_explicitly_negated(window: str, whole_word: bool = True) -
     """Allow statements that explicitly remove the person.
 
     `whole_word=False` is the older reading, where a bare "no" also matches inside "genotype", "phenotype", "diagnosis" or
-    "known" and silences the rule that asked. Since 2026-12-07 the two VARIANT rules ask for a whole word; the clinical and
-    geographic rules still ask the older way, because the whole word newly blocks published and method text on main.
+    "known". Since 2026-12-07 only a whole word silences a rule. The clinical and geographic rules still ask the older
+    way too, for one thing: a hit that only the older reading would have silenced may be reported as REVIEW instead of
+    BLOCK (`surfaced_hit_review_code`). A hit the older reading did not silence blocks as before.
 
     KNOWN LIMIT (2026-12-07): any whole-word negation within 100 characters of the person word silences the rule, also one
     that is about something else. A PASS is therefore not proof that no such sentence exists."""
@@ -553,6 +554,45 @@ def person_context_is_explicitly_negated(window: str, whole_word: bool = True) -
         re.search(rf"(?i){negation}.{{0,100}}{subject}", window)
         or re.search(rf"(?i){subject}.{{0,100}}{negation}", window)
     )
+
+
+# Privacy stage 3 (2026-12-07, ADV decision). Words that name a cell system built from donor material, not a person.
+CELL_SYSTEM_WORDS = re.compile(r"(?i)patient-derived|derivat[oaie] da(?:l)? paziente")
+_AMINO3 = "Ala|Arg|Asn|Asp|Cys|Gln|Glu|Gly|His|Ile|Leu|Lys|Met|Phe|Pro|Ser|Thr|Trp|Tyr|Val"
+# Any way of writing a variant, an allele or a genotype. Words that only describe an engineered model (knockout, null,
+# mutant) are not counted when they stand alone. A false match here keeps a finding blocking, so it errs wide.
+ANY_VARIANT_NOTATION = re.compile(
+    r"(?i)\b[cgmnpr]\.[\(\[]?(?:\*|-)?(?:\d|[A-Z][a-z]{0,2}\d)"
+    r"|\b(?-i:[ACDEFGHIKLMNPQRSTVWY]\d{1,4}(?:[ACDEFGHIKLMNPQRSTVWY*X]|fs))\b"
+    rf"|\b(?:{_AMINO3})\d{{1,4}}(?:{_AMINO3}|Ter|fs|\*)"
+    r"|\b(?:genotyp\w*|genotip\w*|allel\w*|biallel\w*|(?:homo|hetero|hemi)zyg\w*|(?:omo|etero|emi)zigo\w*|missense|"
+    r"nonsense|frameshift|splice[- ](?:site|variant)\w*|mutations?|variants?|mutazion[ei]|variant[ei])\b"
+    r"|\bexons?\s*\d+(?:\s*(?:-|–|to)\s*\d+)?\s*(?:del|dup)\w*|\b(?:deletion|duplication) of exons?\b"
+)
+# Age, sex, family, the index person, or a pronoun for one: with any of these the text is about somebody.
+ANY_PERSON_DETAIL = re.compile(
+    r"(?i)\b(?:aged?\s+\d+|\d+[- ](?:year|month|week|day)s?[- ]old|(?:years?|months?|weeks?|days?) of age|"
+    r"at \d+ (?:years?|months?|weeks?)|age (?:of|at)|di età|anni|mesi di vita|"
+    r"male|female|boy|girl|man|woman|child|infant|newborn|maschio|femmina|bambin[oaie]|neonat[oaie]|"
+    r"family|families|mother|father|parents?|parental|maternal|paternal|siblings?|brother|sister|son|daughter|"
+    r"cousin|consanguin\w+|famiglia|madre|padre|genitori|fratell\w+|sorell\w+|"
+    r"proband\w*|index (?:case|patient)|he|she|his|her|hers|him|suo|sua|suoi|sue)\b"
+)
+
+
+def surfaced_hit_review_code(person_word: str, window: str, attribution: str, reference: tuple) -> str:
+    """For a clinical or geographic hit that only the old substring negation silenced: the REVIEW suffix, or "" to BLOCK.
+
+    `reference` holds the patterns of the reference alleles and genotype; one of them anywhere in the window or in the
+    attribution window keeps the hit blocking."""
+    if any(pattern.search(window) or pattern.search(attribution) for pattern in reference):
+        return ""
+    if STUDY_IDENTIFIER.search(attribution):
+        return "ATTRIBUTED"
+    if (CELL_SYSTEM_WORDS.fullmatch(person_word) and not ANY_VARIANT_NOTATION.search(window)
+            and not ANY_PERSON_DETAIL.search(window)):
+        return "CELL_SYSTEM"
+    return ""
 
 
 # ---------------------------------------------------------------------------------------------
@@ -724,7 +764,7 @@ def scan_privacy_cached(root: Path, findings: list[Finding], verify: bool = Fals
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "3f004a6bad301f618ab144d001e8217174cb0ffa74c0fcb95095790385ac7634"
+GUARDS_WRITTEN_FOR = "4c97c3485bb65ebec5ab6054d0f5c93b515d9cd197c3fa0859f877609fa6e7fb"
 
 
 def scan_source_digest() -> str:
@@ -1288,22 +1328,28 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                         "Parent-of-origin is linked to a person and a specific variant.",
                     )
                 )
-            if person_context_is_explicitly_negated(local_context, whole_word=False):
-                continue          # clinical and geographic rules only: see the function's docstring
-            if clinical_context.search(window):
+            # only the old substring negation would have silenced this one: see the function's docstring
+            surfaced = person_context_is_explicitly_negated(local_context, whole_word=False)
+            for rule, kind, message in (
+                (clinical_context, "CLINICAL_CASE", "Clinical regimen/sample detail is linked to a person/proband."),
+                (geography, "GEOGRAPHIC_CASE", "Geography is linked to a person/proband context."),
+            ):
+                if not rule.search(window):
+                    continue
+                review = ""
+                if surfaced:
+                    attribution = ""
+                    for block_offset, block in record_blocks(text, rel):
+                        if block_offset > marker.start():
+                            break
+                        attribution = attribution_window(text, block_offset, block, rel)
+                    review = surfaced_hit_review_code(marker.group(0), window, attribution,
+                                                      (variant_a, variant_b, reference_genotype))
                 findings.append(
                     Finding(
-                        "BLOCK", "CLINICAL_CASE_LINKAGE", rel,
+                        "REVIEW" if review else "BLOCK", f"{kind}_{review or 'LINKAGE'}", rel,
                         line_number(text, marker.start()),
-                        "Clinical regimen/sample detail is linked to a person/proband.",
-                    )
-                )
-            if geography.search(window):
-                findings.append(
-                    Finding(
-                        "BLOCK", "GEOGRAPHIC_CASE_LINKAGE", rel,
-                        line_number(text, marker.start()),
-                        "Geography is linked to a person/proband context.",
+                        message + (" Not blocked; read it before publishing." if review else ""),
                     )
                 )
 

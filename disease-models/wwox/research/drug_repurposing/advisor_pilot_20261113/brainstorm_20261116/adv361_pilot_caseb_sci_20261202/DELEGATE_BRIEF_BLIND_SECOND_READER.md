@@ -8,7 +8,7 @@ GET requests with the generic client name `research-client/1.0`. Do not send any
 
 ## Question
 Between 2026-09-01 and 2026-12-02 (publication date or database entry date; use both), has any publication or preprint reported a
-**WWOX-deficient model** (mouse, rat, zebrafish, fly, cell culture, organoid, or patient-derived system: Wwox null,
+**WWOX-deficient model** (mouse, rat, zebrafish, fly, cell culture, organoid, or donor-derived system: Wwox null,
 knockout, hypomorph, conditional knockout, knockdown, or biallelic loss) that was exposed to a **fasting-type
 intervention** (fasting, caloric or dietary restriction, ketogenic diet, ketone supplementation, glucose restriction or
 deprivation) **with a seizure, seizure-threshold or epileptiform-activity readout**?
@@ -31,3 +31,5 @@ deprivation) **with a seizure, seizure-threshold or epileptiform-activity readou
 Write one file `second_reader_report.md` in the folder named by the dispatch. Sections: query table, instrument check, per-hit table, and
 a closing line that says exactly one of: QUESTION ANSWERED YES (list the items), NOT FOUND AFTER the strings above (give corpus and date), or UNDECIDED
 (say why). Never write "never". Include no dose, regimen or concentration of any intervention and no individual-level patient detail. Nothing here is medical advice.
+
+_Edited 2026-12-07 (HE, release gate): one wording for a cell system in our own prose now reads "donor-derived"; meaning unchanged._

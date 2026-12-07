@@ -60,6 +60,11 @@ class Selection(unittest.TestCase):
                      "analysis/data/dismech_authored_assertions.json"):
             self.assertIn(wanted, names([("M", f"disease-models/wwox/{path}")]), path)
 
+    def test_a_change_of_the_gate_suite_selects_the_pinned_size_class_and_not_the_whole_proof(self) -> None:
+        got = ls.select([("M", "scripts/test_public_release_gate.py")], REPO)
+        self.assertIn("scripts/test_public_release_gate_cache.py BaseSuiteSize", got)
+        self.assertNotIn("scripts/test_public_release_gate_cache.py", got)
+
     def test_a_manifest_or_a_receipt_selects_the_receipt_provenance_suite(self) -> None:
         for path in ("disease-models/wwox/research/deepdive_manifests/PMID1.json", "disease-models/wwox/registries/fulltext_read_receipts.jsonl",
                      "framework/scripts/manifest_receipt_provenance.py"):
