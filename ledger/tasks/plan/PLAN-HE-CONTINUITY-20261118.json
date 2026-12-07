@@ -2107,6 +2107,41 @@
      "accepted_at": "2026-12-07T19:01:11Z",
      "evidence": "6fddaac71 on main, gate PASS; son: 0 findings; 1 of 2 publishers saw the block, PUBLISHED line now carries the count",
      "updated_at": "2026-12-07T19:01:12Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 6.1: false BLOCKs first: cell/animal exclusion in five languages and on both sides of the word, plus the 3 pre-existing quoted table-word cases; not-linked BLOCKs 0 on all three sets",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 1",
+     "accepted_at": "2026-12-07T19:15:04Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 6.2: singular patient (it/es/de/fr too) beside an allele as REVIEW",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 2",
+     "accepted_at": "2026-12-07T19:15:04Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 6.3: age forms beside an allele as REVIEW first; BLOCK only if 0 false positives on all three not-linked sets and the tree",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 3",
+     "accepted_at": "2026-12-07T19:15:04Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 6.4: person words (low value, last)",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 4",
+     "accepted_at": "2026-12-07T19:15:05Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage report: share of the last day's landings with review_on_added above 0",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 5",
+     "accepted_at": "2026-12-07T19:15:05Z"
     }
    ]
   }
@@ -3740,6 +3775,41 @@
    "at": "2026-12-07T19:01:11Z",
    "source": "ADV message 2026-12-07 consuming stage 5",
    "step_sha256": "543b2a7f4ed3",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:04Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 1",
+   "step_sha256": "61d06393ac58",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:04Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 2",
+   "step_sha256": "06ef5aa6d339",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:04Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 3",
+   "step_sha256": "a23d6e7fa537",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:05Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 4",
+   "step_sha256": "37d63f149f4c",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:05Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 5",
+   "step_sha256": "e67d6ae38306",
    "reopened_block": false,
    "authorised_by": null
   }

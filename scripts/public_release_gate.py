@@ -1230,7 +1230,16 @@ DESCRIBED_REACH = 350
 _NOT_A_PERSON_FORM = re.compile(r"(?i)(?:di|de|a) |.*(?:jährig|monatig)")
 _NOT_A_PERSON_NEXT = re.compile(
     r"(?i)[- ](?:mice|mouse|rats?|pups?|animals?|hamster|zebrafish|larvae|cells?|clones?|chromatids?|lines?|cultures?|"
-    r"colony|colonies|strains?)\b")
+    r"colony|colonies|strains?|mäuse|maus|ratten?|tiere?|welpen|zellen?|klonen?|zelllinien?|linien?|kulturen?)\b")
+# Stage 6.1 (2026-12-07, ADV after ADV-597): Italian, Spanish and French put the cell or animal noun BEFORE the family or
+# age word. Only these words are excused that way, and only when the noun stands directly before them.
+_FOLLOWS_ITS_NOUN = re.compile(
+    r"(?i)fratell[io]|sorell[ae]|figli[aeo]?|gemell[aeio]|neonat[aeio]|herman[oa]s?|hij[oa]s?|s(?:œ|oe)urs?|frères?|filles?|"
+    r"fils|jumeaux|jumelles")
+_CELL_OR_ANIMAL_BEFORE = re.compile(
+    r"(?i)\b(?:cloni|clone|linee|linea|cellule|cellula|colture|coltura|colonie|colonia|ceppi|ceppo|cromatidi|topi|topo|ratti|"
+    r"ratto|animali|clones?|clon|líneas?|células?|cultivos?|colonias?|cepas?|cromátidas?|ratones|ratón|ratas?|animales|"
+    r"lignées?|cellules?|colonies|souches?|chromatides?|souris|rats?|animaux)\s+$")
 
 
 # Same day, defect found: "son" is also Spanish "are", French "his/its" and a gene symbol, and "he" Spanish "I have".
@@ -1247,6 +1256,8 @@ def names_a_person(text: str, word: re.Match) -> bool:
     """Whether a described-individual match is firm enough to block."""
     form = word.group()
     if _NOT_A_PERSON_FORM.match(form) or _NOT_A_PERSON_NEXT.match(text, word.end()):
+        return False
+    if _FOLLOWS_ITS_NOUN.fullmatch(form) and _CELL_OR_ANIMAL_BEFORE.search(text[max(0, word.start() - 24):word.start()]):
         return False
     if form.lower() == "he":
         return not _SPANISH_PARTICIPLE.match(text, word.end())
@@ -1548,7 +1559,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "4538838dbb3001c5a2f7ac3d88e0a414c5233e8cd075b55b4f59a34f2adea892"
+GUARDS_WRITTEN_FOR = "81fa5d0db8b43294b342d64269b8c9132dc2cda33df683e84392f49cb2af7208"
 
 
 def scan_source_digest() -> str:
@@ -1558,9 +1569,32 @@ def scan_source_digest() -> str:
     except (OSError, TypeError):
         return ""
     parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
-    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS), _NOT_A_PERSON_FORM.pattern, _NOT_A_PERSON_NEXT.pattern, _SON_AFTER.pattern, _SON_AFTER_ARTICLE.pattern, _SON_ENDS_A_PHRASE.pattern, _SON_THE_GENE.pattern, _SPANISH_PARTICIPLE.pattern]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS), _NOT_A_PERSON_FORM.pattern, _NOT_A_PERSON_NEXT.pattern, _SON_AFTER.pattern, _SON_AFTER_ARTICLE.pattern, _SON_ENDS_A_PHRASE.pattern, _SON_THE_GENE.pattern, _SPANISH_PARTICIPLE.pattern, _FOLLOWS_ITS_NOUN.pattern, _CELL_OR_ANIMAL_BEFORE.pattern, QUOTED_PARENT_WORD.pattern, WORD_FOR_WORD.pattern]
     parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
+
+
+# Stage 6.1: a child's word quoted from a word list ("mum" in a table of first words) is a word, not a parent. Only a
+# parent word that stands alone inside double quotes, with a word for "word" nearby, is set aside, and it is listed.
+_QUOTE = r'(?:["«»“”„]|&quot;)'
+QUOTED_PARENT_WORD = re.compile(
+    rf"(?i){_QUOTE}\s?(mamma|mamá|maman|mama|mum|mom|mummy|mommy|papà|papá|papa|dad|daddy|babbo|mami|papi|mutti|vati)\s?{_QUOTE}")
+WORD_FOR_WORD = re.compile(
+    r"(?i)\b(?:words?|parol[ae]|palabras?|mots?|wort(?:es)?|wörtern?|worten?|vocabulary|vocabolario|vocabulario|vocabulaire|"
+    r"wortschatz)\b")
+
+
+def set_aside_quoted_words(text: str) -> tuple[str, list[int]]:
+    """The text with each quoted word-list parent word blanked at the same length, and where those words were."""
+    at = [m.start(1) for m in QUOTED_PARENT_WORD.finditer(text)
+          if WORD_FOR_WORD.search(text, max(0, m.start() - 100), m.end() + 100)]
+    if not at:
+        return text, at
+    pieces = list(text)
+    for start in at:
+        match = QUOTED_PARENT_WORD.search(text, max(0, start - 10))
+        pieces[match.start(1):match.end(1)] = "x" * len(match.group(1))
+    return "".join(pieces), at
 
 
 def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
@@ -1818,10 +1852,16 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                     "A non-placeholder email address remains in public material.",
                 )
             )
-        as_written = both_vocabularies(text, rel, may, has, search_all, functools.partial(line_number, text))
+        heard, quoted = set_aside_quoted_words(text)        # the same length, so every offset still holds
+        as_written = both_vocabularies(heard, rel, may, has, search_all, functools.partial(line_number, text))
         findings.extend(finding for _, finding in as_written)
-        plain, here, there = plain_copy(text, rel)
-        if plain != text:
+        near = [start for start in quoted
+                if any(allele.search(text, max(0, start - DESCRIBED_REACH), start + DESCRIBED_REACH) for allele in (VARIANT_A, VARIANT_B))]
+        if near:
+            findings.append(Finding("REVIEW", "QUOTED_PARENT_WORD_NEAR_ALLELE", rel, line_number(text, near[0]),
+                                    "A quoted word-list parent word stands beside a reference allele. Not blocked."))
+        plain, here, there = plain_copy(heard, rel)
+        if plain != heard:
             plain_lowered = plain.lower()
             plain_all = not guarding or any(char in plain for char in unusual_case)
 
@@ -1842,7 +1882,7 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                     item = new_form_finding(plain, rel, offset, item, "with the encodings undone")
                 findings.append(item)
         if has(*VARIANT_A_DIGITS, "1057"):
-            if plain == text:
+            if plain == heard:
                 findings.extend(described_individuals(text, rel, functools.partial(line_number, text)))
             else:
                 findings.extend(described_individuals(plain, rel, line_in_file))
@@ -1882,7 +1922,7 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
 
 # bound here, not by name at call time: a test that wraps the scan must not read as a changed scan
 SCAN_PARTS = (scan_privacy_and_secrets, linkage_findings, new_form_finding, holds_a_new_form, record_blocks, semantic_blocks,
-              both_vocabularies, plain_copy, described_individuals, alleles_beside, names_a_person)
+              both_vocabularies, plain_copy, described_individuals, alleles_beside, names_a_person, set_aside_quoted_words)
 
 
 def scan_links(root: Path, findings: list[Finding]) -> None:

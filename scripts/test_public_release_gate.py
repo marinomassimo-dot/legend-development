@@ -704,6 +704,31 @@ class GateTests(unittest.TestCase):
                 GATE.scan_privacy_and_secrets(root, findings)
                 self.assertEqual(expected, block in {(f.severity, f.code) for f in findings})
 
+    def test_cell_and_animal_wording_does_not_block_in_five_languages(self) -> None:
+        block = ("BLOCK", "ALLELE_PAIR_BESIDE_DESCRIBED_INDIVIDUAL")
+        pair = "Q230P, c.1057-2A>G."
+        for words in ("Le linee sorelle:", "Cellule figlie:", "Due colture gemelle:", "Las líneas hermanas:", "Células hijas:",
+                      "Les lignées sœurs:", "Les cellules filles:", "Neugeborene Ratten:", "Schwester-Klone:", "Sister lines:"):
+            with self.subTest(words=words):
+                self.assertNotIn(block, self.found(f"{words} {pair}"))
+        for words in ("La sorella fu vista:", "Su hermano llegó:", "Les deux sœurs:", "Ein Neugeborenes kam:",
+                      "Le cellule della bambina:"):
+            with self.subTest(words=words):
+                self.assertIn(block, self.found(f"{words} {pair}"))
+
+    def test_a_quoted_child_word_is_a_word_not_a_parent(self) -> None:
+        block, review = ("BLOCK", "PARENT_OF_ORIGIN_VARIANT_LINKAGE"), ("REVIEW", "QUOTED_PARENT_WORD_NEAR_ALLELE")
+        for text in ('The word list holds "mum"; variant Q230P.', "Elenco delle parole: «mamma». Variante Q230P.",
+                     "Mot relevé : « maman ». Variant Q230P.", "Palabra anotada: “mamá”. Variante Q230P.",
+                     "Erstes Wort: „Mama“. Variante Q230P."):
+            with self.subTest(text=text):
+                found = self.found(text)
+                self.assertNotIn(block, found)
+                self.assertIn(review, found)
+        for text in ('The "mum" carries Q230P.', "Mum said the word: Q230P.", 'A word from mum: "yes". Q230P.'):
+            with self.subTest(text=text):
+                self.assertIn(block, self.found(text))
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""
