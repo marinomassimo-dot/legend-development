@@ -1887,10 +1887,12 @@
     },
     {
      "step": "2026-12-07 AO micro-upgrade: stop running git status per worktree where nobody reads the count (task_close, session start, window handoff) and count branch ahead/behind in one git call",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV brief to HE_AO 2026-12-07: propose one need-driven micro-upgrade with a measured benefit",
-     "accepted_at": "2026-12-07T08:58:06Z"
+     "accepted_at": "2026-12-07T08:58:06Z",
+     "evidence": "commit 87e00812d; 95 tests of the four affected suites pass; ABBA on the live repository: session-start report 13.5/21.5 s to 0.5/0.4 s with identical 174 rows, task_close listings 19.3/21.8 s to under 0.1 s",
+     "updated_at": "2026-12-07T08:58:17Z"
     }
    ]
   }
