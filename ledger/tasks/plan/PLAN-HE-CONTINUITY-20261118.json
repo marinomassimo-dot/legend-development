@@ -1822,6 +1822,20 @@
      "accepted_at": "2026-11-29T13:35:52Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/PROPOSAL.md, landed 694f9f6b2, reported to ADV",
      "updated_at": "2026-11-29T13:55:25Z"
+    },
+    {
+     "step": "2026-12-07 micro-upgrade: released/handoff count a stopped and rebound predecessor as released (no resume for the release line); measure and land",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "launch brief of he_am 2026-12-07, first task 3 (ADV): one need-driven harness micro-upgrade with a measured benefit",
+     "accepted_at": "2026-12-07T02:52:04Z"
+    },
+    {
+     "step": "2026-12-07 RP-029: measured note on where a landing's minutes go and whether a cache keyed on exact inputs may skip steps; no safe_push change before ADV answers",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message to he_am 2026-12-07 (RP-029 portfolio reconciliation), lower priority than the CI-red follow-up",
+     "accepted_at": "2026-12-07T03:04:18Z"
     }
    ]
   }
@@ -3231,6 +3245,20 @@
    "at": "2026-11-29T13:35:52Z",
    "source": "ADV-340 (assignments/ADV-340.md), ADV message 2026-11-29, relaying the operator mandate",
    "step_sha256": "18970ba8f2ad",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T02:52:04Z",
+   "source": "launch brief of he_am 2026-12-07, first task 3 (ADV): one need-driven harness micro-upgrade with a measured benefit",
+   "step_sha256": "ec38630340f0",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T03:04:18Z",
+   "source": "ADV message to he_am 2026-12-07 (RP-029 portfolio reconciliation), lower priority than the CI-red follow-up",
+   "step_sha256": "db79f9c4af53",
    "reopened_block": false,
    "authorised_by": null
   }
