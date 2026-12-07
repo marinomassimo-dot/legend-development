@@ -4,6 +4,7 @@ import csv
 import hashlib
 import io
 import json
+import sqlite3
 import hashlib
 import tempfile
 import unittest
@@ -13,7 +14,7 @@ from types import SimpleNamespace
 from agent_access import Atlas
 from compound_page import compound_page
 from map_assets import bucket, publish as publish_map
-from pages import write_json
+from pages import index_sources, write_json
 from rank_history import collect
 from paper_page import locate, summarize
 from published_inputs import RANK_ENGLISH, RANK_FIELDS, RANK_TEXT_FIELDS, english_ranking
@@ -40,6 +41,20 @@ class PublicAtlasTest(unittest.TestCase):
             projected = english_ranking(out.getvalue().encode(), root)
             self.assertEqual(read_row(projected), {**source, "barrier": "Reviewed wording"})
             self.assertEqual(english_ranking(projected, root), projected)
+
+    def dropped(self, words: tuple) -> list:
+        notes = [("integrato", f"n{i}.md", "testo", (), f"The {word} copy.", "") for i, word in enumerate(words)]
+        notes.append(("integrato", "kept.md", "testo", (), "A moment of maximum momentum.", ""))
+        with tempfile.TemporaryDirectory() as temp, sqlite3.connect(":memory:") as db:
+            return list(index_sources(db, Path(temp), {}, notes).values())
+
+    def test_a_note_naming_the_female_parent_is_dropped_in_any_added_form(self):
+        words = ("mom", "mum", "mamma", "madri")
+        self.assertEqual(self.dropped(words), ["A moment of maximum momentum."])
+
+    def test_a_note_naming_the_male_parent_is_dropped_in_any_added_form(self):
+        words = ("dad", "papà", "paterni", "paterne")
+        self.assertEqual(self.dropped(words), ["A moment of maximum momentum."])
 
     def test_rankings_accept_english_goal_and_scenario_names(self):
         with tempfile.TemporaryDirectory() as temp:
