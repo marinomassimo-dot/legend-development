@@ -107,7 +107,7 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261206_001
+last_batch_commit_id: BATCH_20261207_001
 last_batch_commit_date: 2026-12-06
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
@@ -126,7 +126,7 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261206_BATCH_20261206_001
+last_lint_id: LINT_20261207_BATCH_20261207_001
 last_lint_date: 2026-12-06
 last_lint_result: WARN
 ```
