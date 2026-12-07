@@ -89,6 +89,16 @@ class ScientistGraphTest(unittest.TestCase):
             "paper_registry_current:PAPER 001": "declared evidence",
             "paper_registry_current:PAPER 002": "cross-reference only"})
 
+    def test_open_question_preserves_uncertainty_about_the_evidence(self):
+        graph = src.Graph()
+        header = "qid\tquestion_text_max300\tdecision_at_stake_max200\tstatus\n"
+        rows = "WO-001\tQuestion\tChange the test\tOPEN\nWO-002\tClosed\tNo action\tCONCLUDED\n"
+        src.frontiers(graph, src.QUESTIONS, header + rows)
+        self.assertEqual(graph.nodes["WO-001"]["details"]["decision_evidence"], {
+            "decision": "Change the test", "availability": "unrecorded",
+        })
+        self.assertNotIn("decision_evidence", graph.nodes["WO-002"]["details"])
+
     def test_map_treats_markup_as_data(self):
         g = {"nodes": {"a": {"label": "</script><script>untrusted()"}}, "edges": []}
         output = atlas.map_bytes(g).decode()
@@ -107,9 +117,17 @@ class ScientistGraphTest(unittest.TestCase):
             subset = atlas.rankings(root, root, "crisi", "base", "Test", 1)
             self.assertEqual((subset["iteration"], subset["items"][0]["score"]), (10, "10"))
             node = {"kind": "compound", "id": "compound:test_name", "label": "Test name"}
-            public = {"nodes": {node["id"]:node}, "edges": []}
+            evidence = {"outcome": "count absolute yield", "availability": "partial",
+                        "source": {"url": "https://example.org/panel"}, "goal": "development"}
+            comparison = {"kind": "compound comparison", "id": "comparison:test_name",
+                          "label": "Test name", "details": {"decision_evidence": evidence}}
+            public = {"nodes": {node["id"]: node, comparison["id"]: comparison}, "edges": []}
             private = atlas.working_layer(public, root, root)
-            self.assertEqual(len(public["nodes"]), 1)
+            self.assertEqual(len(public["nodes"]), 2)
+            self.assertEqual(private["nodes"]["working:base:sviluppo:Test name"]["details"]["decision_evidence"],
+                             evidence)
+            self.assertEqual(private["nodes"]["working:base:crisi:Test name"]["details"]["decision_evidence"],
+                             {"outcome": "check", "availability": "unrecorded"})
             self.assertEqual(len(private["edges"]), 2)
             self.assertTrue(all(e[1] == node["id"] for e in private["edges"]))
 

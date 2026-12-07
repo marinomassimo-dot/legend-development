@@ -293,10 +293,19 @@ def working_layer(graph, root, directory):
     linked, meta = catalog_links(g, root, path, iteration, {r["compound"] for r in table})
     for index, r in enumerate(table, 2):
         nid = "working:" + ":".join([r["scenario"], r["goal"], r["compound"]])
-        g["nodes"][nid] = dict(id=nid, kind="private working rank", label=ranking_compound_label(r["compound"]),
-            line=index, path=path.name, anchor="row " + str(index), status=r["goal"] + " · " + r["scenario"],
-            details={**r, "SCI_CODEX iteration": iteration, "snapshot digest": digest})
         name = r["compound"]
+        targets = aliases[source.slug(name)]
+        evidence = {"outcome": r.get("decision", ""), "availability": "unrecorded"}
+        if len(targets) == 1:
+            compound_id = next(iter(targets))
+            comparison = g["nodes"].get(compound_id.replace("compound:", "comparison:", 1), {})
+            reviewed = comparison.get("details", {}).get("decision_evidence", {})
+            goal = {"crisi": "post-spasm epilepsy", "sviluppo": "development"}.get(r["goal"])
+            if reviewed.get("source") and reviewed.get("goal") == goal:
+                evidence = reviewed
+        g["nodes"][nid] = dict(id=nid, kind="private working rank", label=ranking_compound_label(name),
+            line=index, path=path.name, anchor="row " + str(index), status=r["goal"] + " · " + r["scenario"],
+            details={**r, "SCI_CODEX iteration": iteration, "snapshot digest": digest, "decision_evidence": evidence})
         if linked.get(name):
             group = "working-compound:" + name
             if group not in g["nodes"]:
@@ -307,9 +316,8 @@ def working_layer(graph, root, directory):
                     g["edges"].append((group, target, "catalogued dossier association", basis,
                                        "Association recorded by SCI_CODEX; no inference of efficacy"))
             g["edges"].append((nid, group, "working evaluation of", path.name, ""))
-        targets = aliases[source.slug(r["compound"])]
         if len(targets) == 1:
-            g["edges"].append((nid, next(iter(targets)), "same registered name", path.name, "working priority"))
+            g["edges"].append((nid, compound_id, "same registered name", path.name, "working priority"))
     g["working"] = {"iteration": iteration, "source": path.name, "sha256": digest, "rank_rows": len(table), **meta}
     return g
 

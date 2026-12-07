@@ -444,14 +444,68 @@ STUDY_IDENTIFIER = re.compile(
 # So the widening changes no verdict today, which is the only safe moment to install it: the
 # corpus is 15 complete reads on its way to hundreds of thousands, and trio papers are the
 # normal case in this field, not the exception.
+# Speed only (2026-12-07, ADV go): under (?i) the engine tries every alternative at every word start, so a check of the
+# first character comes first. The characters are read from the pattern itself; anything not understood leaves the
+# pattern as it was (slower, never blind). `test_the_first_character_check_changes_no_match` compares both.
+def _first_characters(items) -> tuple[set, bool]:
+    """Character-class parts a match of this parsed pattern can start with, and whether it can match nothing."""
+    found: set = set()
+    for op, value in items:
+        name = str(op)
+        if name in ("AT", "ASSERT", "ASSERT_NOT"):
+            continue
+        if name == "LITERAL":
+            return found | {re.escape(chr(value))}, False
+        if name == "IN":
+            for kind, item in value:
+                if str(kind) == "LITERAL":
+                    found.add(re.escape(chr(item)))
+                elif str(kind) == "RANGE":
+                    found.add(f"{re.escape(chr(item[0]))}-{re.escape(chr(item[1]))}")
+                elif str(kind) == "CATEGORY" and str(item) == "CATEGORY_DIGIT":
+                    found.add(r"\d")
+                else:
+                    raise ValueError(f"class part {kind} {item}")
+            return found, False
+        if name == "BRANCH":
+            parts = [_first_characters(branch) for branch in value[1]]
+        elif name == "SUBPATTERN":
+            parts = [_first_characters(value[-1])]
+        elif name in ("MAX_REPEAT", "MIN_REPEAT"):
+            first, empty = _first_characters(value[2])
+            parts = [(first, empty or value[0] == 0)]
+        else:
+            raise ValueError(name)
+        for first, _ in parts:
+            found |= first
+        if not any(empty for _, empty in parts):
+            return found, False
+    return found, True
+
+
+def quicker(pattern: re.Pattern) -> re.Pattern:
+    """The same search for a pattern that begins with a word boundary and a group, with the first character checked first."""
+    source = pattern.pattern
+    head = source.find(r"\b(")
+    if not 0 <= head <= 6:
+        return pattern
+    try:
+        found, empty = _first_characters(re._parser.parse(source))
+        if empty or not found:
+            return pattern
+        return re.compile(source[:head + 2] + "(?=[" + "".join(sorted(found)) + "])" + source[head + 2:])
+    except Exception:                       # an unknown construct, or an interpreter without this parser
+        return pattern
+
+
 MATERNAL_WORDS = r"maternal(?:ly)?|mothers?(?:'s?)?|materno|materna|madre"
 PATERNAL_WORDS = r"paternal(?:ly)?|fathers?(?:'s?)?|paterno|paterna|padre"
 PARENT_OF_ORIGIN_WORDS = r"parent[- ]of[- ]origin"
-MATERNAL_ORIGIN = re.compile(rf"(?i)\b(?:{MATERNAL_WORDS})\b")
-PATERNAL_ORIGIN = re.compile(rf"(?i)\b(?:{PATERNAL_WORDS})\b")
-PARENT_ORIGIN = re.compile(
+MATERNAL_ORIGIN = quicker(re.compile(rf"(?i)\b(?:{MATERNAL_WORDS})\b"))
+PATERNAL_ORIGIN = quicker(re.compile(rf"(?i)\b(?:{PATERNAL_WORDS})\b"))
+PARENT_ORIGIN = quicker(re.compile(
     rf"(?i)\b(?:{MATERNAL_WORDS}|{PATERNAL_WORDS}|{PARENT_OF_ORIGIN_WORDS})\b"
-)
+))
 
 
 def record_blocks(text: str, rel: str) -> Iterable[tuple[int, str]]:
@@ -963,11 +1017,11 @@ NEW_FORM_LITERALS = (
 
 
 def _words(*alternatives: str) -> re.Pattern:
-    return re.compile(rf"(?i)\b(?:{'|'.join(alternatives)})\b")
+    return quicker(re.compile(rf"(?i)\b(?:{'|'.join(alternatives)})\b"))
 
 
 def _report(separator: str, report_words: str = REPORT_WORDS) -> re.Pattern:
-    return re.compile(rf"(?i)\b(?:{report_words}){separator}(?<![A-Za-z0-9])((?-i:NG)[-\d]{{5,}})\b")
+    return quicker(re.compile(rf"(?i)\b(?:{report_words}){separator}(?<![A-Za-z0-9])((?-i:NG)[-\d]{{5,}})\b"))
 
 
 OLDER = Words(_report(REPORT_SEPARATOR), _words(PERSON_WORDS), _words(CLINICAL_WORDS), _words(GEOGRAPHY_WORDS), _words(LINKAGE_WORDS),
@@ -997,7 +1051,7 @@ VARIANT_A = re.compile(
 VARIANT_B = re.compile(
     r"(?i)\bc\.\s*1057\s*[-\N{MINUS SIGN}\N{EN DASH}]\s*2\s*A\s*>\s*G\b"
 )
-CROSS_PARAGRAPH_PAIRING = re.compile(
+CROSS_PARAGRAPH_PAIRING = quicker(re.compile(
     r"(?is)\b(?:"
     r"(?:these|the)\s+two\s+(?:variants?|alleles?)|"
     r"together.{0,120}(?:variants?|alleles?)|"
@@ -1009,11 +1063,11 @@ CROSS_PARAGRAPH_PAIRING = re.compile(
     r"(?:ces|les)\s+deux\s+(?:variants?|variantes|allèles)|ensemble.{0,120}(?:variants?|allèles)|(?:variants?|allèles).{0,120}ensemble|"
     r"combin(?:a|ano|ando|ate|ati).{0,120}(?:varianti|alleli)"
     r")\b"
-)
-REFERENCE_GENOTYPE = re.compile(
+))
+REFERENCE_GENOTYPE = quicker(re.compile(
     r"(?i)\b(?:reference genotype|genotipo di riferimento|genotipo de referencia|referenzgenotyps?|g[ée]notype de r[ée]f[ée]rence|"
     r"worked[- ]example alleles?)\b"
-)
+))
 REFERENCE_PATTERNS = (VARIANT_A, VARIANT_B, REFERENCE_GENOTYPE)
 
 
@@ -1143,7 +1197,7 @@ def both_vocabularies(text: str, rel: str, may, has, search_all: bool, line_of) 
 # from any reference allele, one more than 350 characters from it (the distance the parental rule uses), groups
 # ("children", "patients"), sex or family words alone, and animal ages.
 _AGE_NUMBER = r"(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)"
-DESCRIBED_INDIVIDUAL = re.compile(
+DESCRIBED_INDIVIDUAL = quicker(re.compile(
     r"(?i)\b(?:son|daughter|brothers?|sisters?|siblings?|twins?|boy|girl|baby|toddler|infant|newborn|child|kid|"
     r"figli[oa]|fratell[oi]|sorell[ae]|gemell[oiae]|bambin[oa]|neonat[oa]|hij[oa]|herman[oa]s?|niñ[oa]|bebé|"
     r"(?-i:Sohn|SOHN|Tochter|TOCHTER|Bruder|BRUDER|Brüder|Schwester[n]?|SCHWESTER|Geschwister|GESCHWISTER|Zwilling[e]?|Kind|KIND|"
@@ -1152,7 +1206,7 @@ DESCRIBED_INDIVIDUAL = re.compile(
     rf"(?:{_AGE_NUMBER}[- ](?:year|month|week|day)s?[- ]old|(?:years?|months?|weeks?) old|aged \d+)"
     r"(?![- ](?:mice|mouse|rats?|animals?|larvae|zebrafish|flies|cultures?|cells?|organoids?))|"
     r"di \d+ (?:anni|mesi)|(?:anni|mesi) di (?:età|vita)|de \d+ (?:años|meses)|\d+[- ]?(?:jährig|monatig)\w*|âgée? de \d+)\b"
-)
+))
 DESCRIBED_REACH = 350
 
 
@@ -1421,7 +1475,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "791f83468c025eabff0947490c9c823a2b763b34a82b2ff87f48cfc235af9e24"
+GUARDS_WRITTEN_FOR = "ae559aa60beb70a973577a76b04c13bd847f7686df05f7cae874e9733363efda"
 
 
 def scan_source_digest() -> str:
@@ -2345,18 +2399,29 @@ def _privacy_share(files: list[Path]):
     return scan
 
 
+def privacy_shares(files: list[Path], processes: int) -> list[list[Path]]:
+    """The files in `processes` shares of about the same bytes: the largest first, each to the lightest share."""
+    shares: list[list[Path]] = [[] for _ in range(processes)]
+    load = [0] * processes
+    for size, path in sorted(((path.stat().st_size, path) for path in files), reverse=True):
+        lightest = load.index(min(load))
+        shares[lightest].append(path)
+        load[lightest] += size + 3000                 # a file costs something however small
+    return shares
+
+
 def scan_privacy_split(root: Path, findings: list[Finding], processes: int) -> None:
     """The privacy scan over `processes` shares: the first here, each other in a forked process that fails closed like the side scans."""
     if processes <= 1:
         scan_privacy_and_secrets(root, findings)
         return
-    files = list(iter_privacy_files(root))
+    shares = privacy_shares(list(iter_privacy_files(root)), processes)
     others: list[SideScans] = []
     try:
         for number in range(1, processes):
-            others.append(SideScans(root, (_privacy_share(files[number::processes]),), tag="GATE_PRIVACY_SHARES",
+            others.append(SideScans(root, (_privacy_share(shares[number]),), tag="GATE_PRIVACY_SHARES",
                                     running=f"process {number + 1} of {processes} for the privacy scan; {SERIAL_SIDE_SCANS_ENV}=1 runs it in one"))
-        _privacy_share(files[0::processes])(root, findings)
+        _privacy_share(shares[0])(root, findings)
         for other in others:
             findings.extend(other.result())
     finally:
