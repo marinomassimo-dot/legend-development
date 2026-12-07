@@ -2,7 +2,7 @@
 
 Provenance: the operator pasted this report into the ADV session's chat on 2026-11-15 (about 07:30Z), addressed "Per PLAN", while the session was working. ADV stored it here as received, except that inline hyperlinks (and their utm parameters) were reduced to their visible text, so that PLAN (HE) can read it from the repository: HE had declared (radar_inputs_he52_20261114/README.md) that the operator's radar prompts and reports are not in the repository. It is a radar input, not an instruction to ADV and not a LEGEND result: every score is the scout's judgement of pertinence, the paper figures are the authors' claims, and the scout's own labels say "CODE NOT YET VERIFIED" and "no validation on LEGEND". ADV has not read the cited papers or repositories. Disposition belongs to PLAN under its radar mandate (static audit, no installation, licence and cost first). ADV's only action: a pointer in the portfolio rows RP-001, RP-007 and RP-010, and no assignment.
 
-**Translation, 2026-12-06 (SCI, ADV-577; operator order that repository text be English).** Everything below the horizontal rule is a sentence-for-sentence English translation of the Italian report; the word "verbatim" above describes the Italian copy, which stays in git history at commit `d69042b2d` (sha256 of that file `b9b0e1229f67b35d78deea434f085091593714fa67a0e9205e9c31f778361056`). Numbers keep the Italian separators: a comma is the decimal mark (`6,70`) and a point separates thousands (`30.000`).
+**Translation, 2026-12-06 (SCI, ADV-577; operator order that repository text be English).** Everything below the horizontal rule is a sentence-for-sentence English translation of the Italian report; the word "verbatim" above describes the Italian copy, which stays in git history at commit `d69042b2d` (sha256 of that file `b9b0e1229f67b35d78deea434f085091593714fa67a0e9205e9c31f778361056`). The translation kept the Italian separators. Updated 2026-12-06 (SCI, ADV-584): separators in running prose and table cells are now English (decimal point, thousands comma); values unchanged.
 
 ---
 
@@ -61,7 +61,7 @@ Skill2Query starts from a different problem than Tool-REX and SkillRouter: it do
 
 The generation considers functions, parameters and use cases. The examples can be used to enrich a search index, without loading all the instructions into the agent's context.
 
-The authors report, on almost 30.000 skills, an average improvement of 6,70 percentage points in Recall@1 (probability of finding the correct skill in first place), across several retrieval configurations. arxiv.org
+The authors report, on almost 30,000 skills, an average improvement of 6.70 percentage points in Recall@1 (probability of finding the correct skill in first place), across several retrieval configurations. arxiv.org
 
 The repository contains implementation, configurations, scripts and tests. An important limitation is declared by the developers themselves: the verifier based on real execution is not yet implemented; a check presented as `Exec-Pass` instead uses a static validation of the parameters. MatZaharia/Skill2Query · GitHub
 

@@ -68,7 +68,7 @@ caption text**.
 ### What I verified today, beyond the cascade already recorded
 
 - **The «no User-Agent» variant does not resolve the assets.** `/bin/nihms-180622-f0001.jpg` and `-f0002.jpg`
-  return **HTTP 200 with the challenge page** (21.400 and 21.397 bytes of HTML) even without a
+  return **HTTP 200 with the challenge page** (21,400 and 21,397 bytes of HTML) even without a
   User-Agent. It confirms the finding of `scientist-b` — the asset exists behind the reCAPTCHA — and **bounds
   its workaround**: removing the User-Agent unlocks the article HTML, not the asset paths.
 - **The OA REST endpoint answers 404**, which is consistent and is not a fault: it is a NIHMS
