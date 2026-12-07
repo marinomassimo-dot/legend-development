@@ -760,6 +760,19 @@ class GateTests(unittest.TestCase):
             with self.subTest(words=words):
                 self.assertNotIn(listed, self.found(f"{words} Q230P."))
 
+    def test_the_combination_block_says_how_to_reword(self) -> None:
+        pair = "Q230P and c.1057-2A>G"
+        for text in (f"Patient-derived organoids with {pair} were studied.", f"{pair} are in trans.",
+                     "First Q230P.\n\nThen c.1057-2A>G.\n\nThese two variants are in trans."):
+            with self.subTest(text=text):
+                root = self.make_repo()
+                (root / "note.md").write_text(text, encoding="utf-8")
+                findings = []
+                GATE.scan_privacy_and_secrets(root, findings)
+                messages = [f.message for f in findings if f.code == "REIDENTIFYING_VARIANT_COMBINATION"]
+                self.assertTrue(messages and all("patient-derived cell models of the genotype class" in m for m in messages), messages)
+        self.assertEqual(set(), self.found("Patient-derived cell models of the genotype class were studied."))
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""

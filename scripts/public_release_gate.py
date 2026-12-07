@@ -1404,6 +1404,11 @@ def new_form_finding(text: str, rel: str, offset: int, finding: Finding, how: st
     return Finding("BLOCK", families[family], finding.path, finding.line, message)
 
 
+# 2026-12-07 (ADV): the block stands, and says how to get past it without asking anyone.
+REWORD_THE_PAIR = (" To fix: describe the model or group at class level (for example 'patient-derived cell models of the "
+                   "genotype class') and take the two allele names away from it.")
+
+
 def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bool, line_of) -> list[tuple[tuple, Finding]]:
     """The rules that link words to each other, over one file. Each finding comes with a key that names its rule and the
     place it was looked at, so that the widened pass can be compared with the older one."""
@@ -1434,7 +1439,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
             found.append((("combination", block_offset), Finding(
                 "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel,
                 line_of(block_offset + relationship.start()),
-                "An exact two-variant combination is linked as one genotype/case.")))
+                "An exact two-variant combination is linked as one genotype/case." + REWORD_THE_PAIR)))
         maternal = words.maternal.search(block) if sides_here else None
         paternal = words.paternal.search(block) if maternal else None
         if (
@@ -1518,7 +1523,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
         ):
             found.append((("reassembly", pairing.start()), Finding(
                 "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_of(pairing.start()),
-                "Separated worked examples are explicitly reassembled as one genotype.")))
+                "Separated worked examples are explicitly reassembled as one genotype." + REWORD_THE_PAIR)))
 
     # Parent-of-origin plus an exact variant is itself identifying linkage;
     # it does not require an explicit person noun. Explicit statements that
@@ -1573,7 +1578,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
         if VARIANT_A.search(window) and VARIANT_B.search(window):
             found.append((("person_combination", marker.start()), Finding(
                 "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_of(marker.start()),
-                "A person/proband is linked to the exact two-variant combination.")))
+                "A person/proband is linked to the exact two-variant combination." + REWORD_THE_PAIR)))
         if words.parent.search(window) and (
             VARIANT_A.search(window) or VARIANT_B.search(window)
         ):
@@ -1601,7 +1606,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "ba54fad464bc4804139b60690169ae0e141299d2a8b3621a56b4744934b0539e"
+GUARDS_WRITTEN_FOR = "cc6a2421f6943aa6c7e951ef79a8090b1354c69953f26ddf8d7476b4abff495e"
 
 
 def scan_source_digest() -> str:
