@@ -34,4 +34,5 @@ Held chunks p03, p04, q08, q11, q12 and d11 were never retried; their content wa
 - `Reasoning chain` is renamed (BATCH_20261206_025), except one key on a held line.
 - `Statement causale` is **not** renamed. Read as `Causal statement` it would change 14 join lead queries
   (10 terms gained, 19 lost, among them GRIN2A, NMDAR and DVL2), because `Causal statement` takes precedence
-  over the reasoning-chain text. The choice belongs to whoever owns the join.
+  over the reasoning-chain text. **Intentional exception (ADV decision, 2026-12-07):** it stays as a script-read key. Reopen only when the join
+  reads both spellings, which needs the Strategy Lead's confirmation.
