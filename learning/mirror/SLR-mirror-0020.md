@@ -249,14 +249,14 @@ BOUNDARY    the crossing is unspecified in both directions: what must cross, and
 ### B-6 · Between a branch's learning and the system's
 
 ```
-SPECIFIED   Annex E.6 sets persistence as "WORK_COMMIT alla granularità delle milestone (A.7)".
+SPECIFIED   Annex E.6 sets persistence as "WORK_COMMIT at milestone granularity (A.7)".
             No source found here states which ref learning records must reach, or whether they
             must be consolidated at all
 MEASURED    mirror 29 · plan 20 · orchestrator 11 across the ref union. main carries 10, all
             learning/plan. Zero Mirror learning records and zero of 47 reviews/mirror files are on
             main. `git merge-base --is-ancestor mirror main` → FALSE
 BOUNDARY    learning is durable per-branch and invisible across branches. E.2's dedup rule
-            ("simile esistente → conferma con classe") presumes one surface to be similar ON.
+            ("similar item exists → confirmation with class") presumes one surface to be similar ON.
             There are at least three, and the only mechanism that prevented commissioning the same
             analysis twice in this cycle was that a directory listing happened to be run
 ```
