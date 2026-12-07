@@ -1478,7 +1478,7 @@ A molecular glue that re-buries a degron is a possibility **conditional** on val
 - **LIMITS:** many comparisons without multiplicity correction, no follow-up/time-to-event, incomplete genetic QC, overloaded clinical model and no validation. The rs3764340 metastasis association rests on `3 vs 3` events.
 - **NON DATO:** no WWOX measurement in the tumour or SNP→expression/protein/function evidence in this cohort; no predictive increment over the clinical covariates.
 - **Belief:** medium-low on the specific rs12918952 association; high on the principle that the “predictor” label requires validation and incremental performance.
-- **the reference genotype:** nessuna trasferibilita' diretta; SNP comuni oncologici non modellano le varianti bialleliche rare Q230P/`c.1057-2A>G`.
+- **the reference genotype:** no direct transferability; common oncology SNPs do not model rare biallelic variants such as those of the reference genotype class. *(2026-12-07, `BATCH_20261207_001`: translated and reworded under the public edition's privacy rule; source and strength unchanged.)*
 - **Interconnections:** [[paper_registry_current#CORPUS-STUB-057]] · *CC-2026-07-22-004 (private commit queue)*.
 
 **Next-search agenda:** `READ_NEXT` PMID 36530994, after audit-only linking of the corrigendum PMID 37095367 and skipping of the already read records 37248434, 36979157, 36828035 and 36572673.
