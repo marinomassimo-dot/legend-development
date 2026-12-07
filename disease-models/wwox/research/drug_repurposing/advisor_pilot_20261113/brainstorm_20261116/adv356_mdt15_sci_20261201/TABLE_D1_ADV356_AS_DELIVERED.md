@@ -38,7 +38,7 @@ NEGATIVES (exact strings, PubMed, 2026-12-01):
 |---|---|---|---|---|
 | Wwox P47T knock-in mouse (Hussain 2023) | 36828035; PMC10835625 | not re-read | the only missense knock-in found | held |
 | Patient-derived iPSC lines (WOREE and SCAR12 genotypes), brain organoids, plus CRISPR WWOX-knockout isogenic lines (Steinberg 2026, Brain) | 42397075; DOI 10.1093/brain/awag239; no PMC | ABS; OUP page = "only available as PDF", variants not retrievable | Patient-derived organoids showed milder abnormalities than knockout: delayed neuronal differentiation and hyperexcitability rather than radial-glia expansion; neuron-directed gene replacement normalised hyperexcitability. The abstract does not name the patient variants | NEW to this sweep; check whether the repository holds it |
-| Commentary on the above (Bedrosian 2026, Epilepsy Curr) | 43036373; DOI 10.1177/15357597261496145; PMC13769701 | FT | Confirms the design: patient-derived hiPSC organoids from WOREE and SCAR12 patients versus CRISPR knockout versus wild type; "residual WWOX function in patient cells permitted neurogenesis while leaving neurons functionally abnormal"; patient variant identities and protein status not given | NEW (secondary source) |
+| Commentary on the above (Bedrosian 2026, Epilepsy Curr) | 43036373; DOI 10.1177/15357597261496145; PMC13769701 | FT | Confirms the design: donor-derived hiPSC organoids from WOREE and SCAR12 patients versus CRISPR knockout versus wild type; "residual WWOX function in patient cells permitted neurogenesis while leaving neurons functionally abnormal"; patient variant identities and protein status not given | NEW (secondary source) |
 | Neuron-specific WWOX gene therapy in a Wwox-null mouse (Obeid 2026, Mol Ther Adv) | 42422765; DOI 10.1016/j.omta.2026.201791; PMC13343157 | ABS via summariser | Knockout model, not missense; efficacy when started in a P1-P5 window | not a missense model |
 | CRISPR/knock-in of Q230P, G137E, G372R, P47R | none found | — | not found after S2, S7 (`WWOX AND (Q230P OR G137E OR G372R OR P47T OR P47R OR Gln230Pro OR Gly137Glu) AND (cell OR mouse OR model)` -> 2 hits: 39868255 and 36828035 only) | — |
 
@@ -209,3 +209,5 @@ Kuo 2005, Wang 2021 and Obeid 2026 summaries passed through a summariser and sho
 abstract before use.
 
 DELEGATE COMPLETE — papers read at full text: 3 (PMC13769701, PMC9323965, PMC4172445), plus 1 full text read by keyword extraction only (PMC6104168).
+
+_Edited 2026-12-07 (HE, release gate): one wording for a cell system in our own prose now reads "donor-derived"; meaning unchanged._
