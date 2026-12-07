@@ -2152,6 +2152,24 @@
      "accepted_at": "2026-12-07T19:15:05Z",
      "evidence": "sent to ADV: 14 landings visible since 18:26Z, 10 with a count, 0 above 0",
      "updated_at": "2026-12-07T20:03:13Z"
+    },
+    {
+     "step": "2026-12-07 combination block message names the accepted rewording; privacy rules then held",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 consuming stage 6: decision on the organoid blocks",
+     "accepted_at": "2026-12-07T20:17:53Z",
+     "evidence": "b0b39179c on main, gate PASS; no finding changes; rules held until 2026-12-14 or a defect",
+     "updated_at": "2026-12-07T20:17:53Z"
+    },
+    {
+     "step": "2026-12-07 idle-time item: read-only disk map, free space under the 15 GB line",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 consuming stage 6: idle-time line",
+     "accepted_at": "2026-12-07T20:17:53Z",
+     "evidence": "11.1 GB free; nothing removable under the launcher rules; candidates needing a decision reported to ADV and the operator",
+     "updated_at": "2026-12-07T20:17:53Z"
     }
    ]
   }
@@ -3820,6 +3838,20 @@
    "at": "2026-12-07T19:15:05Z",
    "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 5",
    "step_sha256": "e67d6ae38306",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T20:17:53Z",
+   "source": "ADV message 2026-12-07 consuming stage 6: decision on the organoid blocks",
+   "step_sha256": "b3763e9574b2",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T20:17:53Z",
+   "source": "ADV message 2026-12-07 consuming stage 6: idle-time line",
+   "step_sha256": "3549173b6121",
    "reopened_block": false,
    "authorised_by": null
   }
