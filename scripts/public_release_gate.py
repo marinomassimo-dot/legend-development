@@ -535,7 +535,10 @@ def person_context_is_explicitly_negated(window: str, whole_word: bool = True) -
 
     `whole_word=False` is the older reading, where a bare "no" also matches inside "genotype", "phenotype", "diagnosis" or
     "known" and silences the rule that asked. Since 2026-12-07 the two VARIANT rules ask for a whole word; the clinical and
-    geographic rules still ask the older way, because the whole word newly blocks published and method text on main."""
+    geographic rules still ask the older way, because the whole word newly blocks published and method text on main.
+
+    KNOWN LIMIT (2026-12-07): any whole-word negation within 100 characters of the person word silences the rule, also one
+    that is about something else. A PASS is therefore not proof that no such sentence exists."""
     subject = (
         r"(?:person|proband|patient|individual|case|participant|"
         r"clinical regimen|parent[- ]of[- ]origin|institution)"
