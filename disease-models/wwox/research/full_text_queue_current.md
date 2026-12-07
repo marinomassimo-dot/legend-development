@@ -2262,8 +2262,8 @@ instance of the field will arrive before the gate if nobody builds it.
 
 # ⏭️ HANDOFF — lettore B, ramo `lettore-b`, 2026-08-10 22:xx UTC
 
-*Scritto per una **sessione fredda**: chi legge domani non ha nulla di questa conversazione. Tutto
-ciò che serve per ripartire senza rileggere niente sta qui.*
+*Written for a **cold session**: whoever reads tomorrow has nothing of this conversation. Everything
+that is needed to restart without re-reading anything is here.*
 
 ## Where the artefacts are
 **All in the `files/` of the shared checkout** `<REPO_ROOT>/files/fulltext/`,
@@ -2358,7 +2358,7 @@ to the reading plan.
 |---|---|---|
 | **30356099** | Piard 2018 — *The phenotypic spectrum of WWOX-related disorders: 20 additional cases of WOREE syndrome* | **the largest WOREE cohort in the field.** `FT-002` cites it for the datum «antenatal signs in up to 25% of cases» |
 | **25411445** | Mignot 2015 — *WWOX-related encephalopathies: delineation of the phenotypical spectrum* | the work that **defined the spectrum**. Cited as the source of the severe nonsense/frameshift variants |
-| **29808465** | Johannsen 2018 — *A novel missense variant in the SDR domain leads to complete loss of WWOX protein* | 🔴 **CHIUSO COME NON RECUPERABILE PER QUESTE ROTTE — vedi sotto.** Regge **47 citazioni in 7 file canonici** |
+| **29808465** | Johannsen 2018 — *A novel missense variant in the SDR domain leads to complete loss of WWOX protein* | 🔴 **CLOSED AS NOT RECOVERABLE BY THESE ROUTES — see below.** It bears **47 citations in 7 canonical files** |
 | 30158849 | Liu 2018 — *WWOX phosphorylation, signaling, and role in neurodegeneration* | asse neurodegenerazione, *Front Neurosci* |
 | 17823927 | Ludes-Meyers 2007 — WWOX hypomorphic mice | hypomorphic model, not null — the class missing from the comparison  ✅ **read in full on 2026-09-14**, `FTR-20260914-17823927-01` (annotated 2026-09-14) |
 | 16941225 | Nunez 2006 — *WWOX protein expression in normal human tissues* | the baseline expression map on which the tissue arguments rest  ✅ **read in full on 2026-09-13**, `FTR-20260913-16941225-01` (annotated 2026-09-14) |
@@ -2575,7 +2575,7 @@ discussione e referenze **non letti**; figure `captions_only`; supplementari **n
 
 **The precise debt, in order:**
 
-① 🔴 **Gli otto supplementari vanno scaricati A MANO da un browser.** Non è un problema tecnico:
+① 🔴 **The eight supplements must be downloaded BY HAND from a browser.** It is not a technical problem:
 `/articles/instance/8350905/bin/…` risponde `200` con un **challenge proof-of-work**
 (`cloudpmc-viewer-pow`, `POW_DIFFICULTY 4`). **It must not be circumvented.** The files are `s001.pdf`
 (Expanded View Figures), `s004.docx` (Appendix), `s002/003/005/006/008.xlsx` (Table EV1–EV5),
@@ -2944,14 +2944,14 @@ qualunque cosa.
 
 # 📎 APPENDIX 2 — Preflight on the thirteen entries without a surface, 2026-08-11
 
-Stesse regole dell'appendice precedente, e stesso motivo per cui è un'appendice: **le voci vivono
-qui, ma la numerazione e l'integrazione appartengono a chi fonde.** Nessun nuovo `FT-`.
+Same rules as the previous appendix, and same reason why it is an appendix: **the entries live
+here, but numbering and integration belong to whoever merges.** No new `FT-`.
 
-🔴 **Le identità sono state lette dalle voci, non accettate da un elenco.** La sonda che me le ha
-passate restituiva lo stesso `42082822` per `FT-013` **e** `FT-014`. Leggendo il file:
-**`FT-013` = `42082822`, `FT-014` = `41984841`.** Collisione della sonda, non del file — chi l'ha
-scritta lo sospettava e l'ha dichiarato, ed è per questo che ha passato gli `FT-`, che sono
-indirizzi di contenuto, invece dei PMID.
+🔴 **The identities were read from the entries, not accepted from a list.** The probe that
+them to me returned the same `42082822` for `FT-013` **and** `FT-014`. Reading the file:
+**`FT-013` = `42082822`, `FT-014` = `41984841`.** A collision of the probe, not of the file — whoever
+wrote it suspected it and declared it, and that is why they passed the `FT-`, which are
+content addresses, instead of the PMID.
 
 ## Esito
 
@@ -3474,23 +3474,23 @@ stabilises WWOX. The FT-062 debt is closed; the object-reversed sentence of
 `CC-20260810-41984841-01` is superseded by the new candidate, without rewriting the historical file.
 # 📎 APPENDIX 3 — "Metadata disguised as full text": the class has three forms, not one
 
-Il preflight di oggi ha trovato la forma grossolana. Un censimento successivo ne ha aggiunta una
-**più sottile**, e messe in fila si vede che è una sola famiglia con tre gradi di travestimento.
-Nessun nuovo `FT-`; **nessuna ricevuta emessa** — il ramo è divergente e la riconciliazione è di
+Today's preflight found the coarse form. A later census added a
+**subtler** one, and lined up one sees that it is a single family with three degrees of disguise.
+No new `FT-`; **no receipt issued** — the branch is divergent and the reconciliation belongs to
 Plan e dell'operatore.
 
 | forma | come si presenta | esempi misurati |
 |---|---|---|
-| **1 — nessun corpo** | `200`, kilobyte plausibili, **nessun elemento `<body>`** | `PMID42395553_PMC.xml` (9 586 B) · `18487609` sulla rotta `efetch` (11 699 B) · le cinque `pdf_only` di oggi (7–9 KB) |
-| **2 — corpo presente ma vuoto** | `<body>` **c'è**, quindi ogni controllo di esistenza passa — e contiene poche centinaia di caratteri | `PMID38355659_Akkawi2024_PMC.xml` **258 car.** · `PMID30470736_AbuRemaileh2018_PMC.xml` **308 car.** |
-| **3 — corpo pieno, figure fuori** | corpo completo, ma **ogni `<fig>` fuori dal `<body>`**: chi legge col corpo non vede una didascalia | le sette di `DL-METH-092` |
+| **1 — no body** | `200`, plausible kilobytes, **no `<body>` element** | `PMID42395553_PMC.xml` (9 586 B) · `18487609` on the `efetch` route (11 699 B) · today's five `pdf_only` ones (7–9 KB) |
+| **2 — body present but empty** | `<body>` **is there**, so every existence check passes — and it contains a few hundred characters | `PMID38355659_Akkawi2024_PMC.xml` **258 chars** · `PMID30470736_AbuRemaileh2018_PMC.xml` **308 chars** |
+| **3 — full body, figures outside** | complete body, but **every `<fig>` outside the `<body>`**: whoever reads with the body does not see a single caption | the seven of `DL-METH-092` |
 
-🔴 **La forma 2 è la più pericolosa delle tre, ed è quella che nessuna guardia attuale vede.**
-La forma 1 la ferma qualunque controllo che chieda *«esiste `<body>`?»*. La forma 3 la ferma
-`caption_census.py`. La forma 2 **passa entrambi**: il corpo esiste, le figure — zero — sono
-coerentemente «tutte dentro», e il censimento delle didascalie la classifica come **sana**.
-Un manifest che dichiarasse una di queste due come `article_text` validerebbe senza obiezioni
-finché nessun locator prova a citarne una frase che non c'è.
+🔴 **Form 2 is the most dangerous of the three, and it is the one no current guard sees.**
+Form 1 is stopped by any check that asks *«does `<body>` exist?»*. Form 3 is stopped by
+`caption_census.py`. Form 2 **passes both**: the body exists, the figures — zero — are
+consistently «all inside», and the caption census classifies it as **healthy**.
+A manifest that declared one of these two as `article_text` would validate without objections
+as long as no locator tries to cite from it a sentence that is not there.
 
 ## The rule, and deliberately without a threshold
 
@@ -3859,7 +3859,7 @@ the format of the string.** Declaring only one of them — the one the tool can 
 circumventing the check while satisfying it.
 
 **🔴 STATUS — 2026-09-21: PARTIALLY CLOSED, AND THE NEGATIVE CONCLUSION THAT THIS ENTRY PROTECTED
-È FALSIFICATA COME ERA FORMULATA.** Dei quattro, **uno solo era leggibile** e lo si è letto:
+IS FALSIFIED AS IT WAS FORMULATED.** Of the four, **only one was readable** and it was read:
 `24008736` (artefatto `files/fulltext/PMID24008736_PMC_MCPtext.txt`, 32 855 byte, sha256
 `ccfcb113…42c83031`, CC BY-NC-ND 3.0; ricevuta `FTR-20260921-24008736-01`; audit
 [`wwox_autophagy_sign_audit_20260921.md`](../analysis/wwox_autophagy_sign_audit_20260921.md)).
@@ -4130,7 +4130,7 @@ Surface: no structure available (Europe PMC `fullTextXML` 404; `efetch db=pmc` r
 only the front matter with the publisher's refusal; PMC HTML and `/bin/` behind reCAPTCHA). Won the route
 `pmc_pow_fetch.py` sul PDF manoscritto d'autore NIHMS222059.
 
-**CHE COSA CHIUDE.** Esiste la controparte proteica del gel `Figure S3` di `18674750`: un immunoblot a
+**WHAT IT CLOSES.** The protein counterpart of the gel `Figure S3` of `18674750` exists: an immunoblot on
 five tissues (liver, kidney, small intestine, heart, **brain**) and an IHC map of over 30 organs
 with Table 1 (positives, by cell type) and Table 2 (negatives). **The brain carries the protein**
 lysate level — moderate ~46 kDa band — and as in 2008 **the text does not name the brain
@@ -4259,9 +4259,9 @@ Degeneration*. Resolved from **ref. 17** of `PMID 41562193`, which uses its P47T
 **Why, and why it is the highest queue entry of this list.** The ledger carries **two receipts
 parziali e nessuna lettura completa**: `FTR-20260826-36828035-01` (`figures: captions_only`,
 `supplementary: not_read`) e `FTR-20260826-36828035-02` (`figures: read`, `supplementary:
-unavailable`). Nessuno dei due è `complete_fulltext_read`. Nel frattempo `PAPER 007` — il record di
+unavailable`). Neither of the two is `complete_fulltext_read`. Meanwhile `PAPER 007` — the
 record that is its source — is cited by **`CLAIM 006` and `CLAIM 007`, both `consolidated
-baseline`**, e porta `Identifier: pending normalization` con un Full title che non è il titolo di
+baseline`**, and carries `Identifier: pending normalization` with a Full title that is not the title of
 any single article. Two baseline claims therefore rest on a paper that nobody has finished
 reading and on a record whose identity is not normalised. It is also, independently, the only
 reference of this list with an **epileptic** phenotype — hence relevant for the genotype of
@@ -4399,8 +4399,8 @@ assigns it `review-article, Review, Journal Article` and the PMC deposit `articl
 entrambi lo **sovradescrivono**.
 
 🔴 **The finding, and it must be carried by whoever queries the CFS literature.** The first paragraph divides
-i siti fragili in due e assegna **i disordini genetici umani ai siti RARI** e **il cancro ai siti
-COMUNI**: *«Rare fragile sites are seen in a small proportion of individuals, inherited in a
+the fragile sites in two and assigns **human genetic disorders to the RARE sites** and **cancer to the
+COMMON**: *«Rare fragile sites are seen in a small proportion of individuals, inherited in a
 Mendelian manner and are associated with human genetic disorders. In contrast, common fragile sites
 (CFS) are present in all individuals … and are largely involved in cancer.»* WWOX attraversa FRA16D,
 a **common** site; the reference genotype is a recessive Mendelian human genetic disorder of
@@ -4446,7 +4446,7 @@ Reading the source is what allows one to say how strong the fact is, not only th
 **Priorità:** 🔴 **ALTA — the highest among the entries opened by this wave.** **Current status:** ✅ read, complete reading (2026-10-20, `CC-20261019-SCIENTISTD-DEBT-02`, `BATCH_20261019_004`, receipt `FTR-20261019-25416187-01`; route: Internet Archive capture of the PMC author-manuscript page, no figure or table). Answer to this entry's question: the commentary summarises three reports (the SCAR12 families of Mallaret, the nonsense-variant family of Abdel-Salam, one unpublished family with no data) in support of 'germline WWOX variants are associated with neurological disease'; it adds no data of its own, describes no metabolic phenotype of the biallelic families, and its proposed seizure mechanism is a list of possibilities. Landing: [[paper_registry_current#PAPER 364]].
 
 **🔴 STATUS — 2026-09-21: `EVIDENCE_BLOCKED` by licence — BUT THE QUESTION THAT MATTERED IS RESOLVED BY THE
-SOLI METADATI.** Il PMCID è corretto ed è `PMC4935222` (verificato personalmente con
+METADATA ALONE.** The PMCID is correct and is `PMC4935222` (personally verified with
 `convert_article_ids`: `{pmcid: PMC4935222, pmid: 25416187, doi: 10.1177/1535370214561952}`).
 `get_full_text_article` restituisce **successo HTTP con corpo vuoto** (`"full_text":""`, due
 attempts), and `get_copyright_status` explains why: `is_open_access: false`, `found_in_pmc: 0`,
@@ -4732,7 +4732,7 @@ automatic routes: it is material for human acquisition.
 [`adni_trappc6a_score_audit_20260921.md`](../analysis/adni_trappc6a_score_audit_20260921.md).
 **Verdict: it can weigh on the question of the node's independence, and it weighs AGAINST.**
 
-- **Il gene è leggibile — non per simbolo, ma per NOME HGNC ESTESO in tondo**, che l'estrattore non
+- **The gene is readable — not by symbol, but by FULL HGNC NAME in roman type**, which the extractor does not
   delete: *"encodes trafficking protein particle complex 6A."* ⚠️ **Technique to reuse on this
   surface.** The symbol `TRAPPC6A` appears **zero times** in the body **and the metadata abstract
   PubMed does not recover it** — it is damaged in the same way. **Which of the six boxes of the Results
@@ -4769,7 +4769,7 @@ automatic routes: it is material for human acquisition.
   independent of each other** and the «three cohorts» were never three.
 - **The retraction is NOT reopened: the debt is extinguished, the thesis is not resurrected.**
 
-**🔴 RETTIFICA — 2026-09-21, ore 22: LA RIGA QUI SOPRA È SBAGLIATA. Il paper È RECUPERABILE.**
+**🔴 CORRECTION — 2026-09-21, 22:00: THE LINE ABOVE IS WRONG. The paper IS RECOVERABLE.**
 The classification «outside the open-access subset» **had not been measured**: it came from
 `get_copyright_status`, whose `is_open_access: false` arrived with `checked_sources: ["pubmed"]`,
 that is, **PMC had never been consulted**. A fetch attempt on `PMC7577551` returned **a
