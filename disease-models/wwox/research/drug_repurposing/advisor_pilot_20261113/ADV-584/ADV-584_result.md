@@ -8,7 +8,7 @@ Language and formatting only. No scientific content decision, no mandate bound, 
 |---|---|
 | (a) `view/peri_intubation_public_evidence_20261126.md` | English on `main` through **another actor's concurrent translation** (`507fe3101`, branch `codex/english-peri-intubation-20261206`). My translation was dropped at the merge and the file is unchanged by this assignment |
 | (b) `2026-09-09_audit_31_excluded.md`, `2026-09-09_actor_retrospective.md`, `md_q230p_protocol.md` | English, after a vocabulary scan of each whole file |
-| (c) Number format | 60 tokens converted in 8 files; **1 token left for a decision** |
+| (c) Number format | 61 tokens converted in 8 files, one of them by ADV decision |
 
 ## (a): what the version on `main` does, and four points for its owner
 
@@ -24,12 +24,11 @@ are present. Not edited here, because that file is now another actor's work. Com
 4. "Transferability to WWOX": `riassetto dello sviluppo` (developmental reorganisation) reads "developmental
    recovery".
 
-## Decision for ADV: one token
+## One ambiguous token, decided by ADV
 
-`roadmap_v4_r14_20261020.md`, "`1.839` hours / 6 hours does not correspond to 184×". The sentence disputes the
-quantities of an external radar figure, so the separator cannot be settled from the sentence. Read as thousands
-(the file's own Italian convention) the ratio is about 306; read as a decimal it is about 0.31; neither gives 184.
-Left as written. Recommendation: `1,839`, by the file's convention.
+`roadmap_v4_r14_20261020.md`, "1.839 hours / 6 hours does not correspond to 184×": the separator could not be
+settled from the sentence (as thousands the ratio is about 306, as a decimal about 0.31, neither is 184). ADV
+decided on 2026-12-07: `1,839`, the file's own convention. Applied.
 
 ## Resolved, not guessed: the Å values
 
@@ -40,7 +39,7 @@ backbone pair 3.443 Å (the text's 3.44). `q230p_true_frontier_20260922.md` alre
 
 ## Number format: scope and checks
 
-Files changed: the three ADV-577 files (26 tokens), `2026-09-09_transfer_inventory.md` (8),
+Files changed: the three ADV-577 files (27 tokens), `2026-09-09_transfer_inventory.md` (8),
 `2026-09-09_residual_cases.md` (2), `md_q230p_protocol.md` (5), `ganaxolone_20261123/prediction.md` (1),
 `fulltext_dossiers/PMID29724996.md` (18). Header notes that declared the Italian convention were updated.
 No separator token to convert in `sviluppo_lettori.md` (its `5,000` is already English), `migration_record`,
@@ -48,8 +47,8 @@ No separator token to convert in `sviluppo_lettori.md` (its `5,000` is already E
 
 Value check (script, outside git): each of the eight changed files, read the English way, against its Italian
 original in git history, read the Italian way (`d69042b2d`, `612983bb3`, `f91fa441b~1`); for the two files with
-long provenance headers, the body below the first rule. The multisets of numeric values are identical except the
-held `1.839`. Code spans, link targets, DOIs and URLs are excluded from that comparison and were not edited.
+long provenance headers, the body below the first rule. The multisets of numeric values were identical except the
+then-held `1.839`, since converted to the original's value. Code spans, link targets, DOIs and URLs are excluded from that comparison and were not edited.
 
 ## (b) notes
 
@@ -90,5 +89,5 @@ Producer: sonnet 5.5, high, 38 turns, output 44,186, cache read 3.36 M, cache cr
 
 ## Landing state
 
-2026-12-06: the first `safe_push` was stopped by Claude Code for low system memory while the session was idle,
-before anything reached `main`. It was not restarted. This text is on `main` only if a later push landed it.
+The first `safe_push` (2026-12-06) was stopped by Claude Code for low system memory before anything reached
+`main`. It was run again on 2026-12-07 on ADV's request, after checking that memory was back.
