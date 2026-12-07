@@ -271,7 +271,7 @@ def accepted_strings(pattern: str) -> set:
                     elif str(kind) == "RANGE":
                         part.add(chr(item[0]))
                     else:
-                        part.add("x")
+                        part.add("1" if str(item).endswith("DIGIT") else "x")
             elif name == "BRANCH":
                 part = set().union(*(expand(branch) for branch in value[1]))
             elif name == "SUBPATTERN":
@@ -285,9 +285,9 @@ def accepted_strings(pattern: str) -> set:
                     for _ in range(count):
                         grown = {head + tail for head in grown for tail in once}
                     part |= grown
-            elif name == "CATEGORY":
-                part = {"x"}
-            elif name == "AT":
+            elif name in ("CATEGORY", "ANY"):
+                part = {"1" if str(value).endswith("DIGIT") else "x"}
+            elif name in ("AT", "ASSERT_NOT"):
                 part = {""}
             else:
                 raise AssertionError(f"pattern part not expanded: {name}")
@@ -623,6 +623,29 @@ class GateTests(unittest.TestCase):
         for other in ("c.689A>G", "c.1689A>C", "c.689C>A", "689 samples"):
             with self.subTest(other=other):
                 self.assertEqual(set(), self.found(f"The maternal {other}."))
+
+    def test_the_first_character_check_changes_no_match(self) -> None:
+        """Speed only (2026-12-07): each quick pattern must find, in every string it accepts, what it finds without the check."""
+        check = re.compile(r"\(\?=\[(?:\\.|[^\]\\])*\]\)")
+        patterns = [part for words in (GATE.OLDER, GATE.WIDENED) for part in words if isinstance(part, re.Pattern)]
+        patterns += [GATE.ANY_NEW_FORM, GATE.CROSS_PARAGRAPH_PAIRING, GATE.REFERENCE_GENOTYPE, GATE.DESCRIBED_INDIVIDUAL]
+        for pattern in patterns:
+            self.assertRegex(pattern.pattern, check, "a big search runs without its check")
+            plain = re.compile(check.sub("", pattern.pattern, count=1))
+            for word in accepted_strings(plain.pattern):
+                for text in (f" {word} ", word.upper(), f"({word.capitalize()}) and {word}"):
+                    with self.subTest(text=text):
+                        self.assertEqual([m.span() for m in plain.finditer(text)], [m.span() for m in pattern.finditer(text)])
+
+    def test_the_privacy_shares_hold_every_file_once_and_are_balanced_by_size(self) -> None:
+        root = self.make_repo()
+        for number, size in enumerate((9000, 10, 10, 8000, 10, 10, 7000, 10)):
+            (root / f"f{number}.md").write_text("x" * size, encoding="utf-8")
+        files = list(GATE.iter_privacy_files(root))
+        shares = GATE.privacy_shares(files, 3)
+        self.assertEqual(sorted(files), sorted(path for share in shares for path in share))
+        big = [sum(path.stat().st_size >= 7000 for path in share) for share in shares]
+        self.assertEqual([1, 1, 1], big)
 
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
