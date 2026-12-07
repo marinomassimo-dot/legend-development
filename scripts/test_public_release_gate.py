@@ -206,6 +206,102 @@ class GateTests(unittest.TestCase):
         self.assertEqual(self.severities("Linee note derivate dal paziente, 5 mg/kg."), {("BLOCK", "CLINICAL_CASE_LINKAGE")})
         self.assertEqual(self.severities("No proband is described; 5 mg/kg is a mouse dose."), set())
 
+    # New word forms (ADV approval 2026-12-07). Every form is planted once; none of them raised anything before.
+    def found(self, text: str, name: str = "f.md") -> set[tuple[str, str]]:
+        root = self.make_repo()
+        (root / name).write_text(text + "\n", encoding="utf-8")
+        findings: list = []
+        GATE.scan_privacy_and_secrets(root, findings)
+        return {(item.severity, item.code) for item in findings}
+
+    def each_form_blocks(self, forms: tuple, template: str, code: str) -> None:
+        for form in forms:
+            with self.subTest(form=form):
+                self.assertIn(("BLOCK", code), self.found(template.format(form)))
+
+    def test_added_person_forms_are_read(self) -> None:
+        self.each_form_blocks(
+            ("probands", "index patients", "individual patients", "index cases", "case subjects", "affected children",
+             "affected individuals", "study participants", "i probandi", "i pazienti indice", "i casi indice", "i soggetti indice",
+             "i bambini affetti", "le bambine affette", "gli individui affetti", "i soggetti affetti", "i pazienti affetti",
+             "i partecipanti allo studio", "il nostro paziente", "la nostra bambina", "il piccolo paziente", "la piccola paziente"),
+            "Data: {}, 5 mg/kg.", "CLINICAL_CASE_LINKAGE")
+
+    def test_added_clinical_forms_are_read(self) -> None:
+        self.each_form_blocks(
+            ("folinic acid", "acido folinico", "lamotrigina", "dieta chetogenica", "ketogenic diets", "antiseizure titration",
+             "anti-seizure titration", "titolazione", "medical record", "medical records", "clinical records", "cartella clinica",
+             "regime clinico", "patient's cell", "patient's cells", "cellule del paziente", "fibroblasti del paziente", "10 mg per kg"),
+            "A proband and {} appear.", "CLINICAL_CASE_LINKAGE")
+
+    def test_added_geography_forms_are_read(self) -> None:
+        self.each_form_blocks(("Italians", "italiano", "italiana", "italiani", "italiane"),
+                              "A proband, {}.", "GEOGRAPHIC_CASE_LINKAGE")
+
+    def test_added_parental_forms_are_read(self) -> None:
+        maternal = ("materni", "materne", "madri", "mamma", "mum", "mums", "mum's")
+        paternal = ("paterni", "paterne", "padri", "papà", "dad", "dads", "dad's")
+        self.each_form_blocks(maternal + paternal, "The {} Q230P call.", "PARENT_OF_ORIGIN_VARIANT_LINKAGE")
+        self.each_form_blocks(maternal, "A {} change and a paternal change.", "PARENT_OF_ORIGIN_PAIRING")
+        self.each_form_blocks(paternal, "A maternal change and a {} change.", "PARENT_OF_ORIGIN_PAIRING")
+
+    def test_added_linkage_forms_are_read(self) -> None:
+        self.each_form_blocks(
+            ("in the same cases", "in the same individuals", "in the same patients", "in the same persons", "in a compound heterozygote",
+             "in compound-heterozygotes", "as both variants", "which co-occur", "which cooccurs", "in lines carrying both",
+             "as double heterozygous", "as double heterozygotes", "negli stessi casi", "negli stessi individui", "nelle stesse persone",
+             "nei medesimi pazienti", "negli stessi soggetti", "nelle stesse bambine", "in doppia eterozigosi", "entrambe le varianti",
+             "che coesistono", "portando entrambe"),
+            "Q230P and c.1057-2A>G {}.", "REIDENTIFYING_VARIANT_COMBINATION")
+
+    def test_a_report_identifier_written_with_a_separator_is_read(self) -> None:
+        self.each_form_blocks(
+            ("report n. NG-1234567", "referto n. NG-1234567", "Report no. NG-1234567", "referto numero NG-1234567",
+             "report number NG-1234567", "codice referto: NG-1234567", "report #NG-1234567", "report ID: NG-1234567"),
+            "{}", "REPORT_IDENTIFIER")
+
+    def test_a_finding_from_an_added_form_is_review_only_with_a_study_and_no_reference_allele(self) -> None:
+        study = "## PMID 12345678\n\n"
+        for text, code, review in (
+            ("A proband and folinic acid appear.", "CLINICAL_CASE_LINKAGE", "CLINICAL_CASE_ATTRIBUTED"),
+            ("The probands received 5 mg/kg.", "CLINICAL_CASE_LINKAGE", "CLINICAL_CASE_ATTRIBUTED"),
+            ("The proband, italiana.", "GEOGRAPHIC_CASE_LINKAGE", "GEOGRAPHIC_CASE_ATTRIBUTED"),
+            ("A mum change and a dad change.", "PARENT_OF_ORIGIN_PAIRING", "PARENT_OF_ORIGIN_ATTRIBUTED"),
+            ("Il referto n. NG-1234567.", "REPORT_IDENTIFIER", "REPORT_IDENTIFIER_ATTRIBUTED"),
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(self.found(text), {("BLOCK", code)})
+                self.assertEqual(self.found(study + text), {("REVIEW", review)})
+                self.assertIn(("BLOCK", code), self.found(study + text + "\n\nQ230P was typed."))
+        # a cell system is not a way out for an added form: no study, so it blocks
+        self.assertEqual(self.found("Known patient-derived lines, folinic acid."), {("BLOCK", "CLINICAL_CASE_LINKAGE")})
+
+    def test_an_added_form_beside_a_variant_blocks_even_with_a_study(self) -> None:
+        study = "## PMID 12345678\n\n"
+        far = "\n\n" + "Another paragraph about the method. " * 40
+        sentence = "The probands received 5 mg/kg."
+        self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE"), self.found(study + "Q230P." + far + "\n\n" + sentence))
+        self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE"), self.found(study + sentence + " The reference genotype class differs."))
+        self.assertEqual(self.found(study + "The reference genotype class." + far + "\n\n" + sentence),
+                         {("REVIEW", "CLINICAL_CASE_ATTRIBUTED")})
+        self.assertIn(("BLOCK", "PARENT_OF_ORIGIN_VARIANT_LINKAGE"), self.found(study + "The dad Q230P call."))
+        self.assertIn(("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION"), self.found(study + "Q230P and c.1057-2A>G in the same patients."))
+
+    def test_in_a_generated_page_the_study_and_the_allele_are_asked_locally(self) -> None:
+        far, sentence = "<p>" + "a line about the method " * 60 + "</p>\n", "<p>The probands received 5 mg/kg.</p>\n"
+        self.assertEqual(self.found("<p>PMID 12345678</p>\n" + sentence, "p.html"), {("REVIEW", "CLINICAL_CASE_ATTRIBUTED")})
+        self.assertEqual(self.found("<p>PMID 12345678</p>\n" + far + sentence, "p.html"), {("BLOCK", "CLINICAL_CASE_LINKAGE")})
+        self.assertEqual(self.found("<p>Q230P</p>\n" + far + "<p>PMID 12345678</p>\n" + sentence, "p.html"),
+                         {("REVIEW", "CLINICAL_CASE_ATTRIBUTED")})
+        self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE"), self.found("<p>PMID 12345678 Q230P</p>\n" + sentence, "p.html"))
+
+    def test_an_added_form_cannot_remove_or_soften_what_blocked_before(self) -> None:
+        # the added word is a subject of the negation only in the widened pass, so it cannot silence the older one
+        self.assertIn(("BLOCK", "PARENT_OF_ORIGIN_VARIANT_LINKAGE"),
+                      self.found("The maternal Q230P call stands in the notebook from last spring. The dad was removed."))
+        self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE"),
+                      self.found("## PMID 12345678\n\nThe proband and the probands received 5 mg/kg."))
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""
@@ -941,6 +1037,60 @@ class GateTests(unittest.TestCase):
             {item.code for item in findings},
             msg="\n".join(item.message for item in findings),
         )
+
+
+class ConcentrationCheckTests(unittest.TestCase):
+    """No dose or concentration figure in what the Pages publication prints: REVIEW only (ADV 2026-12-07)."""
+
+    DATA = "disease-models/wwox/research/drug_repurposing"
+
+    def test_every_probe_of_the_figure_pattern(self) -> None:
+        # the fifteen probes with a figure; four of the ADV-568 probes were missed by its one-off scans
+        for probe in ("5 µM", "10-20 nM", "5 uM", "3 micromolar", "2 mg/kg", "50 ng/ml", "5 percent solution", "five micromolar", "5 mM",
+                      "5 micromolare", "2 mg/chilo", "5 microgrammi", "cinque micromolare", "0,5 µM", "10 milligrammi per chilo",
+                      "0.1% DMSO", "20 mg/dl", "3 mmol/L"):
+            with self.subTest(probe=probe):
+                self.assertTrue(GATE.CONCENTRATION_FIGURE.search("The assay used " + probe + " in the dish."))
+        for other in ("5 percent of slices", "3 patients", "10 min", "5 mm long", "40 µm sections", "12 months", "low micromolar potency",
+                      "2 of 7 probes", "five cultures", "10 programmes"):
+            with self.subTest(other=other):
+                self.assertFalse(GATE.CONCENTRATION_FIGURE.search("The assay used " + other + " in the dish."))
+        for word in ("low micromolar", "concentrazione micromolare", "sub-nanomolar"):
+            self.assertTrue(GATE.CONCENTRATION_WORD.search(word), word)
+
+    def tree(self, files: dict) -> Path:
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        root = Path(temp.name)
+        for name, text in files.items():
+            (root / name).parent.mkdir(parents=True, exist_ok=True)
+            (root / name).write_text(text, encoding="utf-8")
+        return root
+
+    def found(self, root: Path) -> list:
+        findings: list = []
+        GATE.scan_public_concentrations(root, findings)
+        return [(f.severity, f.code, f.path, f.line) for f in findings]
+
+    def test_the_published_surfaces_are_listed_for_review_and_nothing_else(self) -> None:
+        package, report = self.DATA + "/view/shareable_package/index.html", self.DATA + "/view/research_reports/x.json"
+        root = self.tree({package: '<svg d="M 4 5 M 6"></svg>\n<p>bath at 5 µM</p>\n', report: '{"a": "10 mg/kg"}\n',
+                          self.DATA + "/dossier.md": "5 µM stays in a research record.\n"})
+        self.assertEqual(sorted(self.found(root)), [("REVIEW", "CONCENTRATION_FIGURE", report, 1),
+                                                    ("REVIEW", "CONCENTRATION_FIGURE", package, 2)])
+
+    def test_the_built_card_section_is_checked_and_a_failing_builder_is_said(self) -> None:
+        register = self.DATA + "/continuous_compounds/README.md"
+        card = ('def render(dr, pdf_reports):\n    return \'<section><article class="ca-card" id="analysis-x"><p>at 5 µM</p></article>'
+                '</section>\'\n')
+        root = self.tree({register: "# register\n", GATE.ANALYSES_RENDERER: card})
+        findings: list = []
+        GATE.scan_public_concentrations(root, findings)
+        self.assertEqual([(f.severity, f.code, f.path) for f in findings], [("REVIEW", "CONCENTRATION_FIGURE", register)])
+        self.assertIn("card x", findings[0].message)
+        (root / GATE.ANALYSES_RENDERER).write_text("def render(dr, pdf_reports):\n    raise ValueError\n", encoding="utf-8")
+        self.assertEqual(self.found(root), [("REVIEW", "CONCENTRATION_CHECK_INCOMPLETE", register, 0)])
+        self.assertEqual(list(root.rglob("*.pyc")), [])
 
 
 class UnpublishableExemptionTests(unittest.TestCase):

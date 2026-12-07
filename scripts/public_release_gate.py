@@ -3,7 +3,8 @@
 
 The gate is deliberately standard-library only. It checks:
 privacy and case linkage, common secrets, provenance coverage, local links,
-README/repository consistency, and execution from a clean Git archive.
+README/repository consistency, and execution from a clean Git archive. It also lists, as REVIEW only,
+the dose and concentration figures in what the Pages publication prints.
 
 Exit codes:
   0 = PASS
@@ -28,7 +29,7 @@ import tarfile
 import tempfile
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, NamedTuple
 
 
 TEXT_SUFFIXES = {
@@ -510,11 +511,11 @@ def attribution_window(text: str, block_offset: int, block: str, rel: str) -> st
     return text[start if start >= 0 else 0: block_offset + len(block)]
 
 
-def parent_origin_is_explicitly_negated(window: str) -> bool:
+def parent_origin_is_explicitly_negated(window: str, sides: str = f"{MATERNAL_WORDS}|{PATERNAL_WORDS}") -> bool:
     """Allow policy statements that explicitly remove/decouple this linkage."""
     # Composed from the same vocabulary the detector uses, so this clause can never again
     # recognise parental language that the rules it suppresses do not.
-    subject = rf"(?:{PARENT_OF_ORIGIN_WORDS}|{MATERNAL_WORDS}|{PATERNAL_WORDS})"
+    subject = rf"(?:{PARENT_OF_ORIGIN_WORDS}|{sides})"
     before = (
         r"(?:no|without|removed|redacted|decoupled|de[- ]identified|"
         r"neutralized|excluded)"
@@ -764,9 +765,395 @@ def scan_privacy_cached(root: Path, findings: list[Finding], verify: bool = Fals
     return {"files": len(files), "hits": len(answered), "misses": len(misses), "stored": stored_now, "mismatch": mismatch}
 
 
+# ---------------------------------------------------------------------------------------------
+# The words of the linkage rules. `OLDER` is what the scan read before 2026-12-07 and is judged as it always was.
+# `WIDENED` adds the forms below (plurals, variants, Italian forms, two colloquial parental words; ADV approval
+# 2026-12-07). A finding that exists only in the widened pass goes through `new_form_finding`: REVIEW when the record
+# names a study and no reference allele is near, else BLOCK. The older pass runs alone first, so an added word can
+# neither remove nor soften anything that blocked before, not even through the negation clause.
+PERSON_WORDS = (
+    r"the\s+proband|proband|index patient|patient-specific|"
+    r"patient-derived|individual patient|"
+    r"index case|case subject|affected child|affected individual|"
+    r"study participant|probando|(?:paziente|caso|soggetto) indice|bambin[oa] affett[oa]|(?:individuo|soggetto|paziente) affett[oa]|"
+    r"(?:specifico|specifica) del paziente|derivat[oaie] da(?:l)? paziente|singolo paziente|partecipante allo studio"
+)
+NEW_PERSON_FORMS = (
+    r"probands|index patients|individual patients|index cases|case subjects|affected children|affected individuals|"
+    r"study participants|probandi|(?:pazienti|casi|soggetti) indice|bambin[ie] affett[ie]|(?:individui|soggetti|pazienti) affett[ie]|"
+    r"partecipanti allo studio|(?:nostr[oa]|piccol[oa]) (?:paziente|bambin[oa])"
+)
+CLINICAL_WORDS = (
+    r"folinate|folinato|lamotrigine|levetiracetam|mg/kg|"
+    r"ketogenic diet|AED titration|clinical record|clinical regimen|"
+    r"patient cells?|cellule (?:del|di|the) proband"
+)
+NEW_CLINICAL_FORMS = (
+    r"folinic acid|acido folinico|lamotrigina|dieta chetogenica|ketogenic diets|anti-?seizure titration|titolazione|"
+    r"medical records?|clinical records|cartella clinica|regime clinico|patient's cells?|(?:cellule|fibroblasti) del paziente|mg per kg"
+)
+GEOGRAPHY_WORDS = r"Italy|Italia|Italian"
+NEW_GEOGRAPHY_FORMS = r"Italians|italiano|italiana|italiani|italiane"
+NEW_MATERNAL_FORMS = r"materni|materne|madri|mamma|mums?(?:'s)?"
+NEW_PATERNAL_FORMS = r"paterni|paterne|padri|papà|dads?(?:'s)?"
+LINKAGE_WORDS = (
+    r"compound[- ]het(?:erozyg(?:ous|osity)?)?|"
+    r"biallelic(?: genotype)?|"
+    r"compound[- ]eterozigot[eo]|eterozigosi composta|"
+    r"genotipo biallelico|biallelic[oa]|"
+    r"in trans|paired alleles?|allelic combination|compound genotype|"
+    r"same (?:case|individual|patient|person)|co[- ]?occurr(?:ing|ed|ence)|"
+    r"carr(?:y|ies|ied) both|two[- ]variant genotype|"
+    r"(?:stess[oa]|medesim[oa]) (?:caso|individuo|paziente|persona|soggetto|bambin[oa])|eterozigot[eiao] compost[oaie]|"
+    r"biallelic(?:i|he)|(?:porta|portano|portatore di|portatrice di) entramb[ei]|combinazione allelica|genotipo composto|"
+    r"alleli (?:appaiati|accoppiati)|genotipo a due varianti|co[- ]?occorr(?:ono|enza|enti?)"
+)
+NEW_LINKAGE_FORMS = (
+    r"same (?:cases|individuals|patients|persons)|compound[- ]heterozygotes?|both variants|co[- ]?occurs?|carrying both|"
+    r"double heterozyg\w*|(?:stessi|stesse|medesimi|medesime) (?:casi|individui|pazienti|persone|soggetti|bambin[ie])|"
+    r"doppia eterozigosi|entrambe le varianti|coesist\w+|portando entramb[ei]"
+)
+REPORT_SEPARATOR = r"\s+(?:id\s*)?"
+NEW_REPORT_SEPARATOR = r"\s*(?:(?:id|n\.|no\.|numero|number)\s*)?[:#]?\s*"
+
+
+class Words(NamedTuple):
+    report_id: re.Pattern
+    person: re.Pattern
+    clinical: re.Pattern
+    geography: re.Pattern
+    linkage: re.Pattern
+    maternal: re.Pattern
+    paternal: re.Pattern
+    parent: re.Pattern
+    sides: str                  # the parental alternation, for the negation clause of the same pass
+    guards: dict                # literals one of which any match of that group contains (speed only, see GUARDS_WRITTEN_FOR)
+
+
+GUARDS = {
+    "maternal": ("materna", "materno", "mother", "madre"),
+    "paternal": ("paterna", "paterno", "father", "padre"),
+    "person": ("proband", "patient", "index case", "case subject", "affected ", "study participant", "indice", "affett", "paziente", "partecipante"),
+    "beside": ("folinat", "lamotrigine", "levetiracetam", "mg/kg", "ketogenic", "titration", "clinical r", "patient cell", "cellule", "italy", "italia"),
+}
+WIDENED_GUARDS = {
+    "maternal": GUARDS["maternal"] + ("materni", "materne", "madri", "mamma", "mum"),
+    "paternal": GUARDS["paternal"] + ("paterni", "paterne", "padri", "papà", "dad"),
+    "person": GUARDS["person"] + ("partecipanti", "individual", "bambin"),
+    "beside": GUARDS["beside"] + ("folinic", "folinico", "lamotrigina", "chetogenica", "titolazione", "medical record", "cartella clinica",
+                                  "regime clinico", "patient's cell", "del paziente", "mg per kg", "italian"),
+}
+# one of these is part of every added form; the search around it decides ("mum" is also inside "maximum")
+NEW_FORM_LITERALS = (
+    "probands", "probandi", "index patients", "individual patients", "index cases", "case subjects", "affected children",
+    "affected individuals", "study participants", " indice", " affett", "partecipanti allo studio", "nostro ", "nostra ", "piccolo ",
+    "piccola ", "folinic acid", "acido folinico", "lamotrigina", "chetogenica", "ketogenic diets", "seizure titration", "titolazione",
+    "medical record", "clinical records", "cartella clinica", "regime clinico", "patient's cell", "del paziente", "mg per kg",
+    "italians", "italiano", "italiana", "italiani", "italiane", "materni", "materne", "madri", "mamma", "mum", "paterni", "paterne",
+    "padri", "papà", "dad", "same cases", "same individuals", "same patients", "same persons", "heterozygote", "both variants",
+    "co-occur", "cooccur", "co occur", "carrying both", "double heterozyg", "stessi ", "stesse ", "medesimi ", "medesime ", "doppia eterozigosi",
+    "entrambe le varianti", "coesist", "portando entramb",
+)
+
+
+def _words(*alternatives: str) -> re.Pattern:
+    return re.compile(rf"(?i)\b(?:{'|'.join(alternatives)})\b")
+
+
+def _report(separator: str) -> re.Pattern:
+    return re.compile(rf"(?i)\b(?:referto|report){separator}(?<![A-Za-z0-9])((?-i:NG)[-\d]{{5,}})\b")
+
+
+OLDER = Words(_report(REPORT_SEPARATOR), _words(PERSON_WORDS), _words(CLINICAL_WORDS), _words(GEOGRAPHY_WORDS), _words(LINKAGE_WORDS),
+              MATERNAL_ORIGIN, PATERNAL_ORIGIN, PARENT_ORIGIN, f"{MATERNAL_WORDS}|{PATERNAL_WORDS}", GUARDS)
+WIDENED = Words(
+    _report(NEW_REPORT_SEPARATOR),
+    _words(NEW_PERSON_FORMS, PERSON_WORDS), _words(NEW_CLINICAL_FORMS, CLINICAL_WORDS), _words(NEW_GEOGRAPHY_FORMS, GEOGRAPHY_WORDS),
+    _words(NEW_LINKAGE_FORMS, LINKAGE_WORDS),
+    _words(NEW_MATERNAL_FORMS, MATERNAL_WORDS), _words(NEW_PATERNAL_FORMS, PATERNAL_WORDS),
+    _words(NEW_MATERNAL_FORMS, NEW_PATERNAL_FORMS, MATERNAL_WORDS, PATERNAL_WORDS, PARENT_OF_ORIGIN_WORDS),
+    f"{NEW_MATERNAL_FORMS}|{NEW_PATERNAL_FORMS}|{MATERNAL_WORDS}|{PATERNAL_WORDS}",
+    WIDENED_GUARDS,
+)
+# a file with none of these (and no report identifier written the new way) reads the same under both vocabularies
+ANY_NEW_FORM = _words(NEW_PERSON_FORMS, NEW_CLINICAL_FORMS, NEW_GEOGRAPHY_FORMS, NEW_MATERNAL_FORMS, NEW_PATERNAL_FORMS, NEW_LINKAGE_FORMS)
+
+VARIANT_A = re.compile(
+    r"(?i)(?:\bQ\s*230\s*P\b|\bp\.\s*\(?Gln\s*230\s*Pro\)?\b|"
+    r"\bGln\s*230\s*Pro\b)"
+)
+VARIANT_B = re.compile(
+    r"(?i)\bc\.\s*1057\s*[-\N{MINUS SIGN}\N{EN DASH}]\s*2\s*A\s*>\s*G\b"
+)
+CROSS_PARAGRAPH_PAIRING = re.compile(
+    r"(?is)\b(?:"
+    r"(?:these|the)\s+two\s+(?:variants?|alleles?)|"
+    r"together.{0,120}(?:variants?|alleles?)|"
+    r"(?:variants?|alleles?).{0,120}together|"
+    r"combin(?:e|es|ed|ing).{0,120}(?:variants?|alleles?)|"
+    r"(?:queste|le)\s+due\s+(?:varianti|alleli)|insieme.{0,120}(?:varianti|alleli)|(?:varianti|alleli).{0,120}insieme|"
+    r"combin(?:a|ano|ando|ate|ati).{0,120}(?:varianti|alleli)"
+    r")\b"
+)
+REFERENCE_GENOTYPE = re.compile(
+    r"(?i)\b(?:reference genotype|genotipo di riferimento|"
+    r"worked[- ]example alleles?)\b"
+)
+REFERENCE_PATTERNS = (VARIANT_A, VARIANT_B, REFERENCE_GENOTYPE)
+
+
+def holds_a_new_form(text: str, lowered: str, search_all: bool) -> bool:
+    """Whether any added word form is in the file; without one, both vocabularies read it the same."""
+    if search_all:
+        return bool(ANY_NEW_FORM.search(text))
+    for literal in NEW_FORM_LITERALS:
+        at = lowered.find(literal)
+        while at >= 0:
+            inside = literal in ("mum", "dad") and at and lowered[at - 1].isalpha()          # "maximum": no search needed
+            if not inside and ANY_NEW_FORM.search(text, max(0, at - 24), at + len(literal) + 24):
+                return True
+            at = lowered.find(literal, at + 1)
+    return False
+
+
+def attribution_at(text: str, rel: str, offset: int) -> str:
+    """The attribution window of the record that holds `offset`."""
+    holder = None
+    for block_offset, block in record_blocks(text, rel):
+        if block_offset > offset:
+            break
+        holder = (block_offset, block)
+    # asked once: on a page with no heading each call reaches back to the start of the file
+    return attribution_window(text, *holder, rel) if holder else ""
+
+
+def new_form_finding(text: str, rel: str, offset: int, finding: Finding) -> Finding:
+    """Judge a finding that only an added word form produced: REVIEW when a study is named and no reference allele is
+    near, else BLOCK. A finding that pairs a variant or the reference genotype stays BLOCK as it came.
+
+    "Near" for a reference allele is the local window AND the whole attribution window (as wide as the study that can
+    suspend the block). The phrase "reference genotype" is no allele and counts in the local window only: in a per-paper
+    JSON record the attribution window is the file, and the phrase alone there says nothing about the sentence.
+
+    A generated page or script (`PRIVACY_EXTRA_SUFFIXES`) has no records to attribute to: its attribution window would
+    be everything above the sentence, so there both the study and the allele are asked of the local window."""
+    families = {"CLINICAL_CASE": "CLINICAL_CASE_LINKAGE", "GEOGRAPHIC_CASE": "GEOGRAPHIC_CASE_LINKAGE",
+                "PARENT_OF_ORIGIN_PAIR": "PARENT_OF_ORIGIN_PAIRING", "REPORT_IDENTIFIER": "REPORT_IDENTIFIER"}
+    paired = finding.code in ("PARENT_OF_ORIGIN_PAIRING", "PARENT_OF_ORIGIN_ATTRIBUTED")
+    family = "PARENT_OF_ORIGIN_PAIR" if paired else next(
+        (name for name in families if finding.code == name or finding.code.startswith(name + "_")), None)
+    if family is None:
+        return finding
+    window = text[max(0, offset - 700):offset + 700]
+    message = finding.message.replace(" Not blocked; read it before publishing.", "")
+    attribution = window if Path(rel).suffix.lower() in PRIVACY_EXTRA_SUFFIXES else attribution_at(text, rel, offset)
+    near = REFERENCE_GENOTYPE.search(window) or any(
+        allele.search(window) or allele.search(attribution) for allele in (VARIANT_A, VARIANT_B))
+    if STUDY_IDENTIFIER.search(attribution) and not near:
+        code = ("PARENT_OF_ORIGIN" if paired else family) + "_ATTRIBUTED"
+        return Finding("REVIEW", code, finding.path, finding.line,
+                       message + " Found only by a word form added 2026-12-07; not blocked; read it before publishing.")
+    return Finding("BLOCK", families[family], finding.path, finding.line, message)
+
+
+def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bool) -> list[tuple[tuple, Finding]]:
+    """The rules that link words to each other, over one file. Each finding comes with a key that names its rule and the
+    place it was looked at, so that the widened pass can be compared with the older one."""
+    found: list[tuple[tuple, Finding]] = []
+    has_230, has_1057 = has("230"), has("1057")                # VARIANT_A, VARIANT_B
+    has_maternal = may(*words.guards["maternal"])
+    has_paternal = may(*words.guards["paternal"])
+    has_parent = has_maternal or has_paternal or may("parent")
+    if has("NG") and may("report", "referto"):
+        for match in words.report_id.finditer(text):
+            found.append((("report", match.start(1)), Finding(
+                "BLOCK", "REPORT_IDENTIFIER", rel, line_number(text, match.start()),
+                "A case/report identifier remains in public material.")))
+
+    # A linked two-variant genotype can re-identify even when words such as
+    # "proband" have been removed. A generic disease-level genotype rule
+    # beside independent worked examples must remain allowed.
+    # both findings of a record need the two variants, or the two parental sides, inside it
+    variants_here, sides_here = has_230 and has_1057, has_maternal and has_paternal
+    for block_offset, block in record_blocks(text, rel) if variants_here or sides_here else ():
+        relationship = (words.linkage.search(block)
+                        if search_all or (variants_here and "230" in block and "1057" in block) else None)
+        if (
+            relationship
+            and VARIANT_A.search(block)
+            and VARIANT_B.search(block)
+        ):
+            found.append((("combination", block_offset), Finding(
+                "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel,
+                line_number(text, block_offset + relationship.start()),
+                "An exact two-variant combination is linked as one genotype/case.")))
+        maternal = words.maternal.search(block) if sides_here else None
+        paternal = words.paternal.search(block) if maternal else None
+        if (
+            maternal
+            and paternal
+            and not parent_origin_is_explicitly_negated(block, words.sides)
+        ):
+            # 🔴 ATTRIBUTION, added 2026-08-10 after this rule blocked a published case
+            # report and the two sharp rules stayed silent — correctly, because the
+            # variants involved are not the reference genotype's.
+            #
+            # This is the broad net of the three: a maternal word and a paternal word in
+            # one block, no variant, no person noun, no reference genotype. Its POPULATION
+            # is "every paragraph naming both parents"; its TARGET is "paragraphs about the
+            # private individual". A repository built on trio literature lives in the
+            # complement, and the corpus had only avoided it by accident — no earlier paper
+            # happened to mention both parents in one paragraph.
+            #
+            # What the line actually is, measured against what already passes: this state
+            # carries published individual-level readings throughout — a single-patient case
+            # report with age, sex and a ClinVar accession; a thirteen-patient cohort with
+            # per-patient variants. All on `main`, all through this gate. So the boundary
+            # the repository enforces is not "no individual data", it is "not the private
+            # overlay's individual", which is exactly what `CLAUDE.md` says the layering is.
+            #
+            # So the net now asks whose parents these are, by the only mechanical proxy
+            # that separates the two: is this record ATTRIBUTED to a published study. The
+            # reference genotype is never suppressed — its variants below force the BLOCK
+            # whatever the attribution says, and the two sharp rules fire independently.
+            #
+            # And a suppression is REPORTED, not silent. A privacy exemption nobody can see
+            # in the output is the one that stops being reviewed.
+            window = attribution_window(text, block_offset, block, rel)
+            # 🔴 THE SAME WINDOW FOR BOTH QUESTIONS, and the first version got this wrong
+            # in the dangerous direction: attribution was evaluated on the wide window and
+            # the safeguard on the narrow block. A heading naming `Q230P` then WIDENED the
+            # attribution without widening the protection, so the reference genotype
+            # stopped being unsuppressable exactly when its variant sat in a section title
+            # instead of a paragraph — which is the realistic shape, a queue entry titled
+            # with its paper and arguing three paragraphs below.
+            #
+            # A safeguard must be at least as wide as whatever can suspend it. Widening it
+            # is conservative in one direction only: it can produce more BLOCKs, never
+            # fewer. Found by a reader who tried the neighbouring case instead of the one
+            # the test declared.
+            reference_present = bool(
+                VARIANT_A.search(window)
+                or VARIANT_B.search(window)
+                or REFERENCE_GENOTYPE.search(window)
+            )
+            attributed = bool(STUDY_IDENTIFIER.search(window))
+            line = line_number(
+                text, block_offset + min(maternal.start(), paternal.start()))
+            if attributed and not reference_present:
+                found.append((("pairing", block_offset), Finding(
+                        "REVIEW",
+                        "PARENT_OF_ORIGIN_ATTRIBUTED",
+                        rel,
+                        line,
+                        "Maternal and paternal sides are paired, and the record is "
+                        "attributed to a published study whose variants are not the "
+                        "reference genotype's. Not blocked; read it before publishing.")))
+            else:
+                found.append((("pairing", block_offset), Finding(
+                        "BLOCK",
+                        "PARENT_OF_ORIGIN_PAIRING",
+                        rel,
+                        line,
+                        "Maternal and paternal disease-model sides are paired in one "
+                        "record, with no published study to attribute them to.")))
+    # Catch a concluding cross-paragraph reassembly only when it uses
+    # explicit pairing language such as "these two variants" or "together".
+    for pairing in CROSS_PARAGRAPH_PAIRING.finditer(text) if has_230 and has_1057 else ():
+        start = max(0, pairing.start() - 2200)
+        end = min(len(text), pairing.end() + 500)
+        window = text[start:end]
+        relationship = words.linkage.search(window)
+        if (
+            relationship
+            and VARIANT_A.search(window)
+            and VARIANT_B.search(window)
+        ):
+            found.append((("reassembly", pairing.start()), Finding(
+                "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_number(text, pairing.start()),
+                "Separated worked examples are explicitly reassembled as one genotype.")))
+
+    # Parent-of-origin plus an exact variant is itself identifying linkage;
+    # it does not require an explicit person noun. Explicit statements that
+    # the relationship was removed or decoupled are allowed.
+    # both findings need a parental word and, near it, a variant or the reference genotype
+    near = has_230 or has_1057 or may("reference genotype", "genotipo di riferimento", "example allele")
+    for marker in words.parent.finditer(text) if has_parent and near else ():
+        start = max(0, marker.start() - 350)
+        end = min(len(text), marker.end() + 350)
+        if rel.endswith(".jsonl"):
+            # One record per line: a parental word in one record and a variant in the
+            # next are two records, and this window must not reach across them.
+            start = max(start, text.rfind("\n", 0, marker.start()) + 1)
+            line_end = text.find("\n", marker.end())
+            end = min(end, len(text) if line_end < 0 else line_end)
+        window = text[start:end]
+        if (
+            (VARIANT_A.search(window) or VARIANT_B.search(window))
+            and not parent_origin_is_explicitly_negated(window, words.sides)
+        ):
+            found.append((("PARENT_OF_ORIGIN_VARIANT_LINKAGE", marker.start()), Finding(
+                "BLOCK", "PARENT_OF_ORIGIN_VARIANT_LINKAGE", rel, line_number(text, marker.start()),
+                "Parent-of-origin is linked to an exact variant.")))
+        if (
+            REFERENCE_GENOTYPE.search(window)
+            and not parent_origin_is_explicitly_negated(window, words.sides)
+        ):
+            found.append((("PARENT_OF_ORIGIN_REFERENCE_GENOTYPE", marker.start()), Finding(
+                "BLOCK", "PARENT_OF_ORIGIN_REFERENCE_GENOTYPE", rel, line_number(text, marker.start()),
+                "Parent-of-origin is linked to the persistent reference genotype.")))
+
+    # Semantic/case-linkage checks use local windows, not isolated keywords.
+    # a person noun is a finding only beside: both variants; a parental word and one variant; a clinical term; a country
+    person_possible = may(*words.guards["person"]) and (
+        (has_230 and has_1057) or (has_parent and (has_230 or has_1057)) or may(*words.guards["beside"]))
+    for marker in words.person.finditer(text) if person_possible else ():
+        local_context = text[
+            max(0, marker.start() - 120):min(len(text), marker.end() + 120)
+        ]
+        if person_context_is_explicitly_negated(local_context):
+            continue
+        start = max(0, marker.start() - 700)
+        end = min(len(text), marker.end() + 700)
+        # Deliberately NOT clipped to one record on `.jsonl`: clipping it removed
+        # cross-record BLOCKs (a person noun in one record, the two variants in the
+        # next two) that the file-wide window raised. Uncertainty resolves towards
+        # scanning more, never less; the parental-word window above is the one record
+        # rule, because a parental word and a variant in different records are not a
+        # transmission claim. Blind review R-1, 2026-09-08.
+        window = text[start:end]
+        if VARIANT_A.search(window) and VARIANT_B.search(window):
+            found.append((("person_combination", marker.start()), Finding(
+                "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_number(text, marker.start()),
+                "A person/proband is linked to the exact two-variant combination.")))
+        if words.parent.search(window) and (
+            VARIANT_A.search(window) or VARIANT_B.search(window)
+        ):
+            found.append((("person_parent", marker.start()), Finding(
+                "BLOCK", "PARENT_OF_ORIGIN_LINKAGE", rel, line_number(text, marker.start()),
+                "Parent-of-origin is linked to a person and a specific variant.")))
+        # only the old substring negation would have silenced this one: see the function's docstring
+        surfaced = person_context_is_explicitly_negated(local_context, whole_word=False)
+        for rule, kind, message in (
+            (words.clinical, "CLINICAL_CASE", "Clinical regimen/sample detail is linked to a person/proband."),
+            (words.geography, "GEOGRAPHIC_CASE", "Geography is linked to a person/proband context."),
+        ):
+            if not rule.search(window):
+                continue
+            review = ""
+            if surfaced:
+                review = surfaced_hit_review_code(marker.group(0), window, attribution_at(text, rel, marker.start()),
+                                                  REFERENCE_PATTERNS)
+            found.append(((kind, marker.start()), Finding(
+                "REVIEW" if review else "BLOCK", f"{kind}_{review or 'LINKAGE'}", rel,
+                line_number(text, marker.start()),
+                message + (" Not blocked; read it before publishing." if review else ""))))
+    return found
+
+
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "4c97c3485bb65ebec5ab6054d0f5c93b515d9cd197c3fa0859f877609fa6e7fb"
+GUARDS_WRITTEN_FOR = "ba879724f9152d6839ff8da7ebf003c88870a8cd8805b67c550fe7491ba88ef4"
 
 
 def scan_source_digest() -> str:
@@ -775,7 +1162,9 @@ def scan_source_digest() -> str:
         parts = [inspect.getsource(part) for part in SCAN_PARTS]
     except (OSError, TypeError):
         return ""
-    parts += [pattern.pattern for pattern in (MATERNAL_ORIGIN, PATERNAL_ORIGIN, PARENT_ORIGIN)]
+    parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS)]
+    parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
 
 
@@ -882,7 +1271,6 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
         r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}"
         r"(?![A-Z0-9_%+-])"
     )
-    report_id = re.compile(r"(?i)\b(?:referto|report)\s+(?:id\s*)?(?<![A-Za-z0-9])((?-i:NG)[-\d]{5,})\b")
     private_key = re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----")
     token_patterns = [
         ("OPENAI_KEY", re.compile(r"\bsk-[A-Za-z0-9_-]{20,}\b")),
@@ -894,58 +1282,6 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
         ),
     ]
 
-    variant_a = re.compile(
-        r"(?i)(?:\bQ\s*230\s*P\b|\bp\.\s*\(?Gln\s*230\s*Pro\)?\b|"
-        r"\bGln\s*230\s*Pro\b)"
-    )
-    variant_b = re.compile(
-        r"(?i)\bc\.\s*1057\s*[-\N{MINUS SIGN}\N{EN DASH}]\s*2\s*A\s*>\s*G\b"
-    )
-    person_context = re.compile(
-        r"(?i)\b(?:the\s+proband|proband|index patient|patient-specific|"
-        r"patient-derived|individual patient|"
-        r"index case|case subject|affected child|affected individual|"
-        r"study participant|probando|(?:paziente|caso|soggetto) indice|bambin[oa] affett[oa]|(?:individuo|soggetto|paziente) affett[oa]|"
-        r"(?:specifico|specifica) del paziente|derivat[oaie] da(?:l)? paziente|singolo paziente|partecipante allo studio)\b"
-    )
-    # The gap recorded here on 2026-08-10 — `mother'?s` matched *mother's* but not bare
-    # *mother* — is closed at the module-level vocabulary, with the measurement that the
-    # deferral demanded written beside it.
-    parent_origin = PARENT_ORIGIN
-    maternal_origin = MATERNAL_ORIGIN
-    paternal_origin = PATERNAL_ORIGIN
-    compound_linkage = re.compile(
-        r"(?i)\b(?:compound[- ]het(?:erozyg(?:ous|osity)?)?|"
-        r"biallelic(?: genotype)?|"
-        r"compound[- ]eterozigot[eo]|eterozigosi composta|"
-        r"genotipo biallelico|biallelic[oa]|"
-        r"in trans|paired alleles?|allelic combination|compound genotype|"
-        r"same (?:case|individual|patient|person)|co[- ]?occurr(?:ing|ed|ence)|"
-        r"carr(?:y|ies|ied) both|two[- ]variant genotype|"
-        r"(?:stess[oa]|medesim[oa]) (?:caso|individuo|paziente|persona|soggetto|bambin[oa])|eterozigot[eiao] compost[oaie]|"
-        r"biallelic(?:i|he)|(?:porta|portano|portatore di|portatrice di) entramb[ei]|combinazione allelica|genotipo composto|"
-        r"alleli (?:appaiati|accoppiati)|genotipo a due varianti|co[- ]?occorr(?:ono|enza|enti?))\b"
-    )
-    cross_paragraph_pairing = re.compile(
-        r"(?is)\b(?:"
-        r"(?:these|the)\s+two\s+(?:variants?|alleles?)|"
-        r"together.{0,120}(?:variants?|alleles?)|"
-        r"(?:variants?|alleles?).{0,120}together|"
-        r"combin(?:e|es|ed|ing).{0,120}(?:variants?|alleles?)|"
-        r"(?:queste|le)\s+due\s+(?:varianti|alleli)|insieme.{0,120}(?:varianti|alleli)|(?:varianti|alleli).{0,120}insieme|"
-        r"combin(?:a|ano|ando|ate|ati).{0,120}(?:varianti|alleli)"
-        r")\b"
-    )
-    clinical_context = re.compile(
-        r"(?i)\b(?:folinate|folinato|lamotrigine|levetiracetam|mg/kg|"
-        r"ketogenic diet|AED titration|clinical record|clinical regimen|"
-        r"patient cells?|cellule (?:del|di|the) proband)\b"
-    )
-    geography = re.compile(r"(?i)\b(?:Italy|Italia|Italian)\b")
-    reference_genotype = re.compile(
-        r"(?i)\b(?:reference genotype|genotipo di riferimento|"
-        r"worked[- ]example alleles?)\b"
-    )
     public_taint = re.compile(
         r"(?im)^\s*(?:source_scope|provenance)\s*:\s*(?:PRIVATE|MIXED)\b"
     )
@@ -993,10 +1329,6 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
         def has(*literals: str) -> bool:               # for a case-sensitive one
             return search_all or any(literal in text for literal in literals)
 
-        has_230, has_1057 = has("230"), has("1057")                # variant_a, variant_b
-        has_maternal = may("materna", "materno", "mother", "madre")
-        has_paternal = may("paterna", "paterno", "father", "padre")
-        has_parent = has_maternal or has_paternal or may("parent")
         # an identifier is a whole run of 3 to 24 letters: with none of them sensitive, the loop below finds nothing
         new_words = set(letter_runs.findall(text)) - harmless
         sensitive = {word for word in new_words if len(word) <= 24 and is_sensitive(word)}
@@ -1091,11 +1423,13 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                     "A non-placeholder email address remains in public material.",
                 )
             )
-        if has("NG") and may("report", "referto"):
-            add_matches(
-                findings, root, path, text, "REPORT_IDENTIFIER",
-                report_id, "A case/report identifier remains in public material.",
-            )
+        older = linkage_findings(text, rel, OLDER, may, has, search_all)
+        findings.extend(finding for _, finding in older)
+        if holds_a_new_form(text, lowered, search_all) or (has("NG") and may("report", "referto") and WIDENED.report_id.search(text)):
+            seen = {key for key, _ in older}
+            findings.extend(new_form_finding(text, rel, key[1], finding)
+                            for key, finding in linkage_findings(text, rel, WIDENED, may, has, search_all)
+                            if key not in seen)
         if has("PRIVATE KEY-----"):
             add_matches(
                 findings, root, path, text, "PRIVATE_KEY",
@@ -1128,236 +1462,10 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                     )
                 )
 
-        # A linked two-variant genotype can re-identify even when words such as
-        # "proband" have been removed. A generic disease-level genotype rule
-        # beside independent worked examples must remain allowed.
-        # both findings of a record need the two variants, or the two parental sides, inside it
-        variants_here, sides_here = has_230 and has_1057, has_maternal and has_paternal
-        for block_offset, block in record_blocks(text, rel) if variants_here or sides_here else ():
-            relationship = (compound_linkage.search(block)
-                            if search_all or (variants_here and "230" in block and "1057" in block) else None)
-            if (
-                relationship
-                and variant_a.search(block)
-                and variant_b.search(block)
-            ):
-                findings.append(
-                    Finding(
-                        "BLOCK",
-                        "REIDENTIFYING_VARIANT_COMBINATION",
-                        rel,
-                        line_number(text, block_offset + relationship.start()),
-                        "An exact two-variant combination is linked as one genotype/case.",
-                    )
-                )
-            maternal = maternal_origin.search(block) if sides_here else None
-            paternal = paternal_origin.search(block) if maternal else None
-            if (
-                maternal
-                and paternal
-                and not parent_origin_is_explicitly_negated(block)
-            ):
-                # 🔴 ATTRIBUTION, added 2026-08-10 after this rule blocked a published case
-                # report and the two sharp rules stayed silent — correctly, because the
-                # variants involved are not the reference genotype's.
-                #
-                # This is the broad net of the three: a maternal word and a paternal word in
-                # one block, no variant, no person noun, no reference genotype. Its POPULATION
-                # is "every paragraph naming both parents"; its TARGET is "paragraphs about the
-                # private individual". A repository built on trio literature lives in the
-                # complement, and the corpus had only avoided it by accident — no earlier paper
-                # happened to mention both parents in one paragraph.
-                #
-                # What the line actually is, measured against what already passes: this state
-                # carries published individual-level readings throughout — a single-patient case
-                # report with age, sex and a ClinVar accession; a thirteen-patient cohort with
-                # per-patient variants. All on `main`, all through this gate. So the boundary
-                # the repository enforces is not "no individual data", it is "not the private
-                # overlay's individual", which is exactly what `CLAUDE.md` says the layering is.
-                #
-                # So the net now asks whose parents these are, by the only mechanical proxy
-                # that separates the two: is this record ATTRIBUTED to a published study. The
-                # reference genotype is never suppressed — its variants below force the BLOCK
-                # whatever the attribution says, and the two sharp rules fire independently.
-                #
-                # And a suppression is REPORTED, not silent. A privacy exemption nobody can see
-                # in the output is the one that stops being reviewed.
-                window = attribution_window(text, block_offset, block, rel)
-                # 🔴 THE SAME WINDOW FOR BOTH QUESTIONS, and the first version got this wrong
-                # in the dangerous direction: attribution was evaluated on the wide window and
-                # the safeguard on the narrow block. A heading naming `Q230P` then WIDENED the
-                # attribution without widening the protection, so the reference genotype
-                # stopped being unsuppressable exactly when its variant sat in a section title
-                # instead of a paragraph — which is the realistic shape, a queue entry titled
-                # with its paper and arguing three paragraphs below.
-                #
-                # A safeguard must be at least as wide as whatever can suspend it. Widening it
-                # is conservative in one direction only: it can produce more BLOCKs, never
-                # fewer. Found by a reader who tried the neighbouring case instead of the one
-                # the test declared.
-                reference_present = bool(
-                    variant_a.search(window)
-                    or variant_b.search(window)
-                    or reference_genotype.search(window)
-                )
-                attributed = bool(STUDY_IDENTIFIER.search(window))
-                line = line_number(
-                    text, block_offset + min(maternal.start(), paternal.start()))
-                if attributed and not reference_present:
-                    findings.append(
-                        Finding(
-                            "REVIEW",
-                            "PARENT_OF_ORIGIN_ATTRIBUTED",
-                            rel,
-                            line,
-                            "Maternal and paternal sides are paired, and the record is "
-                            "attributed to a published study whose variants are not the "
-                            "reference genotype's. Not blocked; read it before publishing.",
-                        )
-                    )
-                else:
-                    findings.append(
-                        Finding(
-                            "BLOCK",
-                            "PARENT_OF_ORIGIN_PAIRING",
-                            rel,
-                            line,
-                            "Maternal and paternal disease-model sides are paired in one "
-                            "record, with no published study to attribute them to.",
-                        )
-                    )
-        # Catch a concluding cross-paragraph reassembly only when it uses
-        # explicit pairing language such as "these two variants" or "together".
-        for pairing in cross_paragraph_pairing.finditer(text) if has_230 and has_1057 else ():
-            start = max(0, pairing.start() - 2200)
-            end = min(len(text), pairing.end() + 500)
-            window = text[start:end]
-            relationship = compound_linkage.search(window)
-            if (
-                relationship
-                and variant_a.search(window)
-                and variant_b.search(window)
-            ):
-                findings.append(
-                    Finding(
-                        "BLOCK",
-                        "REIDENTIFYING_VARIANT_COMBINATION",
-                        rel,
-                        line_number(text, pairing.start()),
-                        "Separated worked examples are explicitly reassembled as one genotype.",
-                    )
-                )
-
-        # Parent-of-origin plus an exact variant is itself identifying linkage;
-        # it does not require an explicit person noun. Explicit statements that
-        # the relationship was removed or decoupled are allowed.
-        # both findings need a parental word and, near it, a variant or the reference genotype
-        near = has_230 or has_1057 or may("reference genotype", "genotipo di riferimento", "example allele")
-        for marker in parent_origin.finditer(text) if has_parent and near else ():
-            start = max(0, marker.start() - 350)
-            end = min(len(text), marker.end() + 350)
-            if rel.endswith(".jsonl"):
-                # One record per line: a parental word in one record and a variant in the
-                # next are two records, and this window must not reach across them.
-                start = max(start, text.rfind("\n", 0, marker.start()) + 1)
-                line_end = text.find("\n", marker.end())
-                end = min(end, len(text) if line_end < 0 else line_end)
-            window = text[start:end]
-            if (
-                (variant_a.search(window) or variant_b.search(window))
-                and not parent_origin_is_explicitly_negated(window)
-            ):
-                findings.append(
-                    Finding(
-                        "BLOCK",
-                        "PARENT_OF_ORIGIN_VARIANT_LINKAGE",
-                        rel,
-                        line_number(text, marker.start()),
-                        "Parent-of-origin is linked to an exact variant.",
-                    )
-                )
-            if (
-                reference_genotype.search(window)
-                and not parent_origin_is_explicitly_negated(window)
-            ):
-                findings.append(
-                    Finding(
-                        "BLOCK",
-                        "PARENT_OF_ORIGIN_REFERENCE_GENOTYPE",
-                        rel,
-                        line_number(text, marker.start()),
-                        "Parent-of-origin is linked to the persistent reference genotype.",
-                    )
-                )
-
-        # Semantic/case-linkage checks use local windows, not isolated keywords.
-        # a person noun is a finding only beside: both variants; a parental word and one variant; a clinical term; a country
-        person_possible = may("proband", "patient", "index case", "case subject", "affected ", "study participant",
-                              "indice", "affett", "paziente", "partecipante") and (
-            (has_230 and has_1057) or (has_parent and (has_230 or has_1057))
-            or may("folinat", "lamotrigine", "levetiracetam", "mg/kg", "ketogenic", "titration", "clinical r",
-                   "patient cell", "cellule", "italy", "italia"))
-        for marker in person_context.finditer(text) if person_possible else ():
-            local_context = text[
-                max(0, marker.start() - 120):min(len(text), marker.end() + 120)
-            ]
-            if person_context_is_explicitly_negated(local_context):
-                continue
-            start = max(0, marker.start() - 700)
-            end = min(len(text), marker.end() + 700)
-            # Deliberately NOT clipped to one record on `.jsonl`: clipping it removed
-            # cross-record BLOCKs (a person noun in one record, the two variants in the
-            # next two) that the file-wide window raised. Uncertainty resolves towards
-            # scanning more, never less; the parental-word window above is the one record
-            # rule, because a parental word and a variant in different records are not a
-            # transmission claim. Blind review R-1, 2026-09-08.
-            window = text[start:end]
-            if variant_a.search(window) and variant_b.search(window):
-                findings.append(
-                    Finding(
-                        "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel,
-                        line_number(text, marker.start()),
-                        "A person/proband is linked to the exact two-variant combination.",
-                    )
-                )
-            if parent_origin.search(window) and (
-                variant_a.search(window) or variant_b.search(window)
-            ):
-                findings.append(
-                    Finding(
-                        "BLOCK", "PARENT_OF_ORIGIN_LINKAGE", rel,
-                        line_number(text, marker.start()),
-                        "Parent-of-origin is linked to a person and a specific variant.",
-                    )
-                )
-            # only the old substring negation would have silenced this one: see the function's docstring
-            surfaced = person_context_is_explicitly_negated(local_context, whole_word=False)
-            for rule, kind, message in (
-                (clinical_context, "CLINICAL_CASE", "Clinical regimen/sample detail is linked to a person/proband."),
-                (geography, "GEOGRAPHIC_CASE", "Geography is linked to a person/proband context."),
-            ):
-                if not rule.search(window):
-                    continue
-                review = ""
-                if surfaced:
-                    attribution = ""
-                    for block_offset, block in record_blocks(text, rel):
-                        if block_offset > marker.start():
-                            break
-                        attribution = attribution_window(text, block_offset, block, rel)
-                    review = surfaced_hit_review_code(marker.group(0), window, attribution,
-                                                      (variant_a, variant_b, reference_genotype))
-                findings.append(
-                    Finding(
-                        "REVIEW" if review else "BLOCK", f"{kind}_{review or 'LINKAGE'}", rel,
-                        line_number(text, marker.start()),
-                        message + (" Not blocked; read it before publishing." if review else ""),
-                    )
-                )
 
 
 # bound here, not by name at call time: a test that wraps the scan must not read as a changed scan
-SCAN_PARTS = (scan_privacy_and_secrets, record_blocks, semantic_blocks)
+SCAN_PARTS = (scan_privacy_and_secrets, linkage_findings, new_form_finding, holds_a_new_form, record_blocks, semantic_blocks)
 
 
 def scan_links(root: Path, findings: list[Finding]) -> None:
@@ -1679,6 +1787,86 @@ def run_clean_clone(root: Path, findings: list[Finding], report_json: str | None
             )
 
 
+# ---------------------------------------------------------------------------------------------
+# No dose or drug concentration figure in what the Pages publication prints (ADV decision 2026-12-06, ADV-568 and
+# ADV-570). REVIEW only, never BLOCK: ADV decides after a week of counts. Endogenous levels were kept on purpose and are
+# listed too. A molar word without a figure is allowed by the same decision, so `CONCENTRATION_WORD` is not reported
+# here; the one-off scans of ADV-568 use both patterns.
+_AMOUNT = r"\b\d[\d.,]*(?:\s?[–-]\s?\d[\d.,]*)?"
+_COUNTED = r"(?i:one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|fifty|hundred|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|venti|trenta|cinquanta|cento)"
+_SYMBOL_UNIT = (r"(?:(?:µ|μ|u|n|m|p)?M|(?:µ|μ|u|n|m|p|f)mol(?:/(?:[lL]|kg))?|mol/(?:[lL]|kg)|"
+                r"(?:µ|μ|u|n|m|p|mc)?g/(?:m[lL]|d[lL]|[lL]|kg|chilo)|(?:m|µ|μ|mc)g)\b")
+_WORD_UNIT = r"(?i:(?:micro|nano|milli|pico)?(?:molar[ei]?|moles?|grams?|gramm[oi]))\b"
+CONCENTRATION_FIGURE = re.compile(
+    rf"{_AMOUNT}\s?(?:{_SYMBOL_UNIT}|{_WORD_UNIT})"
+    rf"|\b{_COUNTED}[\s-](?:{_SYMBOL_UNIT}|{_WORD_UNIT})"
+    rf"|{_AMOUNT}\s?(?:%|(?i:percent\b|per cent\b|per cento\b))\s?"
+    r"(?i:\(?[wv]/[wv]\)?|(?:solutions?|soluzione|DMSO|saline|emulsion|ointment|cream|gel)\b)"
+)
+CONCENTRATION_WORD = re.compile(
+    r"(?i:\b(?:(?:low|sub|high)-?)?(?:micro|nano|milli|pico)molar[ei]?\b|µM-type|\bpIC\s?50\b|\bpEC\s?50\b|\bpKi\b)"
+)
+PUBLIC_DATA_DIR = "disease-models/wwox/research/drug_repurposing"
+ANALYSES_RENDERER = "framework/scripts/repurposing_compound_analyses.py"
+
+
+def visible_text(markup: str) -> str:
+    """The text of a page without its tags, line numbers kept (drawing data in attributes is not text)."""
+    return re.sub(r"<[^>]*>", lambda tag: "\n" * tag.group(0).count("\n") or " ", markup)
+
+
+def scan_public_concentrations(root: Path, findings: list[Finding]) -> None:
+    """The committed Pages package, the sources of its report PDFs and the Compound Analyses section as it is built.
+
+    A surface that cannot be read is said so as REVIEW: this check never blocks and never passes in silence."""
+    data = root / PUBLIC_DATA_DIR
+
+    def report(rel: str, line: int, text: str, where: str = "") -> None:
+        count = len(CONCENTRATION_FIGURE.findall(text))
+        if count:
+            findings.append(Finding(
+                "REVIEW", "CONCENTRATION_FIGURE", rel, line,
+                f"{count} dose or concentration figure(s) in published text{where}. Not blocked; keep only an endogenous level."))
+
+    def incomplete(rel: str, exc: Exception) -> None:
+        findings.append(Finding("REVIEW", "CONCENTRATION_CHECK_INCOMPLETE", rel, 0,
+                                f"This published surface was not checked for concentration figures ({type(exc).__name__})."))
+
+    files = [path for path in sorted((data / "view/shareable_package").rglob("*"))
+             if path.is_file() and path.suffix.lower() in {".html", ".md", ".json", ".txt"}]
+    files += sorted((data / "view/research_reports").glob("*.json"))
+    for path in files:
+        if not in_scope(root, path):
+            continue
+        rel = path.relative_to(root).as_posix()
+        try:
+            text = path.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError) as exc:
+            incomplete(rel, exc)
+            continue
+        if path.suffix.lower() == ".html":
+            text = visible_text(text)
+        for number, line in enumerate(text.split("\n"), 1):
+            report(rel, number, line)
+
+    register = data / "continuous_compounds/README.md"
+    renderer = root / ANALYSES_RENDERER
+    if not (register.is_file() and renderer.is_file() and in_scope(root, register)):
+        return
+    rel = register.relative_to(root).as_posix()
+    try:                        # compiled from source: a check leaves no bytecode in the tree it checks
+        module: dict = {"__name__": "gate_compound_analyses", "__file__": str(renderer)}
+        exec(compile(renderer.read_text(encoding="utf-8"), str(renderer), "exec"), module)
+        section = module["render"](data, set())
+    except Exception as exc:    # a renderer that fails is said, not hidden, and does not block
+        incomplete(rel, exc)
+        return
+    card = re.compile(r'<article class="ca-card" id="analysis-([^"]+)">.*?</article>', re.S)
+    for match in card.finditer(section):
+        report(rel, 0, visible_text(match.group(0)), f" on the card {match.group(1)}")
+    report(rel, 0, visible_text(card.sub(" ", section)), " outside the cards of the Compound Analyses section")
+
+
 def deduplicate(findings: list[Finding]) -> list[Finding]:
     unique: dict[tuple[str, str, str, int, str], Finding] = {}
     for finding in findings:
@@ -1763,7 +1951,7 @@ def _die_with_parent(parent: int) -> None:
 
 
 class SideScans:
-    """The three cross-file scans in a forked process, beside the privacy scan.
+    """The cross-file scans in a forked process, beside the privacy scan.
 
     Fail closed: every way the process can end without a complete result raises in the gate (exit 3). The scans run in
     this process only when asked (LEGEND_GATE_SERIAL=1) or when no second process can be started at all, and the line
@@ -1771,7 +1959,7 @@ class SideScans:
     """
 
     def __init__(self, root: Path, scans, tag: str = "GATE_SIDE_SCANS",
-                 running: str = f"second process (links, provenance, README); {SERIAL_SIDE_SCANS_ENV}=1 runs them in one"):
+                 running: str = f"second process (links, provenance, README, concentrations); {SERIAL_SIDE_SCANS_ENV}=1 runs them in one"):
         self.root, self.scans, self.pid, self.source, self.tag = root, scans, None, None, tag
         if os.environ.get(SERIAL_SIDE_SCANS_ENV) == "1":
             self._say(f"serial ({SERIAL_SIDE_SCANS_ENV}=1)")
@@ -1908,7 +2096,7 @@ def main() -> int:
     side = None
     try:
         if not precheck:
-            side = SideScans(root, (scan_links, scan_provenance, scan_readme_consistency))
+            side = SideScans(root, (scan_links, scan_provenance, scan_readme_consistency, scan_public_concentrations))
         use_cache = not args.no_cache and not precheck and (
             args.cache or args.cache_verify or os.environ.get(CACHE_ENV) == "1")
         if use_cache:
@@ -1926,7 +2114,8 @@ def main() -> int:
         if precheck:    # tree-level scans and the clean clone belong to the gate, not to the pre-check
             scan_links(root, findings)
             scan_readme_consistency(root, findings)
-        else:           # same order of findings as one process: privacy, links, provenance, README
+            scan_public_concentrations(root, findings)
+        else:           # same order of findings as one process: privacy, links, provenance, README, concentrations
             findings.extend(side.result())
         if args.mode in {"release", "clone"} and not args.skip_clean_clone:
             run_clean_clone(root, findings, args.report_json)

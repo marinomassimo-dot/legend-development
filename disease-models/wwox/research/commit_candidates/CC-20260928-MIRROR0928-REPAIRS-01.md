@@ -564,10 +564,12 @@ Parsed from the JATS markup of `files/fulltext/PMID36779245_Oliver2023_PMC_2026-
    **9–10**, i.e. **after** both patients of interest. The examination rows carry **14** cells and no
    `colspan`. Both patients are `c.689A > C, p.Gln230Pro (homozygous)` / `Missense/missense`.
 2. **`Speech` is NOT invariant across the 13 patients.** `Intellectual disability` = `Profound`
-   **13/13** ✅ · `Walking/ambulant` = `No` **13/13** ✅ · `Speech` = `Nonverbal` **11/13** ❌ —
-   patient **6** carries *«Single word "Dad"»* and patient **10** *«Single word "Mama"»*. The
+   **13/13** ✅ · `Walking/ambulant` = `No` **13/13** ✅ · `Speech` = `Nonverbal` **11/13** ❌. The
    reviewer's *«all 13 … zero variance»* is false on that axis; the candidate's narrower statement is
    what landed, and **triple 8, which records the reviewer's error, is kept**.
+   *Edit note, 2026-12-07 (HE): the two sentences of this item changed places, so that the table's
+   cells stand after the verdict; no quoted source text was altered.* The two cells that differ:
+   patient **6** carries *«Single word "Dad"»* and patient **10** *«Single word "Mama"»*.
 
 ### `paper_registry_current.md` — the verbatim-outside post-condition, checked
 
