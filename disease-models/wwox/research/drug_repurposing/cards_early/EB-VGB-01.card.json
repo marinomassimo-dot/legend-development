@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "input_sha256": "5732f3a40cff8cdaba7b95d2889a3ac9339c1ca51d562f616faa0ddb3fd62df4",
+  "input_sha256": "77948cd929637f94bdd48cd7fd8f64a006394024a012e7aa02492b5b62efb4b1",
   "epistemic_status": "IPOTESI",
   "canonical": false,
   "assessment": "REQUIRES_QUALIFICATION",
@@ -348,7 +348,7 @@
         "endpoint": "seizure control on vigabatrin (criterion not carried by the registry entry)",
         "direction": "NO_CHANGE",
         "source": "Chong 2023 (PMID 36537114) case series, one vigabatrin-resistant case, as carried by CLAIM 001",
-        "locator": "CLAIM 001 Summary: «Chong 2023: un caso resistente al vigabatrin»",
+        "locator": "CLAIM 001 Summary: «Chong 2023: one case resistant to vigabatrin»",
         "epistemic_status": "DATO",
         "reading_depth": "queried_not_full_read",
         "context": {
@@ -367,7 +367,7 @@
         "endpoint": "seizure control on vigabatrin in combination with the ketogenic diet (criterion not carried)",
         "direction": "UNKNOWN",
         "source": "Chong 2023 (PMID 36537114) case series, one case improved only in combination with the diet, as carried by CLAIM 001",
-        "locator": "CLAIM 001 Summary: «uno migliora in combinazione con KD»",
+        "locator": "CLAIM 001 Summary: «one improves in combination with KD»",
         "epistemic_status": "DATO",
         "reading_depth": "queried_not_full_read",
         "context": {

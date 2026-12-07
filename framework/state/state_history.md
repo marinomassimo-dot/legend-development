@@ -24,6 +24,8 @@ the repeated `prev_batch_commit_id` and the `target_wm_version` / `last_wm_updat
 `BATCH_20260909_001` — and none of them is a current value.
 
 ```yaml
+batch_20261206_022_scope: "No version bump, WM_v7.29 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59 (IT successor 48, English translation). Card EB-VGB-01: two quotations of the claim registry (CLAIM 003 sentence on Chong 2023) now carry the English wording the registry has; card rebuilt from its packet by the bridge. MINOR, no status or grade changed; no PAPER record added."
+batch_20261206_022_candidates: "CC-20261207-ORCHESTRATOR-EN-TRANSLATION-CARD-QUOTES-01 (propagated)"
 batch_20261206_021_scope: "No version bump, WM_v7.29 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59 (IT successor 48, English translation). Derived files regenerated after the translation: the dismech sidecar (two fields differ, the verbatim span and the source field label), the pathograph inventory and export; three Italian anchor labels aliased in derive_dismech_sidecar.py. No registry text changed. MINOR, no status or grade changed; no PAPER record added."
 batch_20261206_021_candidates: "CC-20261207-ORCHESTRATOR-EN-TRANSLATION-DERIVED-01 (propagated)"
 batch_20261206_020_scope: "No version bump, WM_v7.29 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59 (IT successor 48, English translation of the repository, operator order 2026-12-06 relayed by ADV). Twenty-one Italian headings (therapeutic 4, discovery 3, queue 14) and two Italian bold lead-ins. No reference to any of the old heading texts exists in the repository. MINOR, no status or grade changed; no PAPER record added."
