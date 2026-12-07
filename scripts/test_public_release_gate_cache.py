@@ -27,7 +27,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 GATE_PATH = HERE / "public_release_gate.py"
 BASE_PATH = HERE / "test_public_release_gate.py"
-BASE_SUITE_SIZE = 111         # 2026-12-07: +3 README-scan, +2 negation, +4 privacy stage 3, +10 added word forms, +3 concentration check; all pass through the differential
+BASE_SUITE_SIZE = 116         # 2026-12-07: +5 second reading of encoded text, +3 README-scan, +2 negation, +4 privacy stage 3, +10 added word forms, +3 concentration check; all pass through the differential
 if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
     print(__doc__)
     sys.exit(0)

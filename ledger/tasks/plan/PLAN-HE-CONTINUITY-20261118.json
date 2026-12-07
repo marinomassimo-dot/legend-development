@@ -2017,6 +2017,27 @@
      "accepted_at": "2026-12-07T14:39:17Z",
      "evidence": "checkpoint_he_20261120/HE_GENERATED_PAGE_WINDOWS_DESIGN_20261207.md; no code edit",
      "updated_at": "2026-12-07T14:40:24Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 4.1: additive pass over normalised text (html entities, whitespace and line breaks, hyphen variants); re-scan tree and rebuilt atlas, counts only",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07, ADV-594",
+     "accepted_at": "2026-12-07T15:34:04Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 4.2: es/de/fr forms for the existing rules",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07, ADV-594 item 2",
+     "accepted_at": "2026-12-07T15:34:11Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 4.3: described-individual words (sibling and child included) beside a reference allele as REVIEW",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07, ADV-594 item 3",
+     "accepted_at": "2026-12-07T15:34:11Z"
     }
    ]
   }
@@ -3580,6 +3601,27 @@
    "at": "2026-12-07T14:39:17Z",
    "source": "ADV message 2026-12-07 after 1dea7004d",
    "step_sha256": "5059122bb823",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T15:34:04Z",
+   "source": "ADV message 2026-12-07, ADV-594",
+   "step_sha256": "698d46a2beb2",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T15:34:11Z",
+   "source": "ADV message 2026-12-07, ADV-594 item 2",
+   "step_sha256": "bf7b4b7582e5",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T15:34:11Z",
+   "source": "ADV message 2026-12-07, ADV-594 item 3",
+   "step_sha256": "bee933d9de6b",
    "reopened_block": false,
    "authorised_by": null
   }

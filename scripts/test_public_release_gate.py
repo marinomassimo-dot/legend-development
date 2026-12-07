@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import html
 import importlib.util
 import time
 import os
@@ -301,6 +302,52 @@ class GateTests(unittest.TestCase):
                       self.found("The maternal Q230P call stands in the notebook from last spring. The dad was removed."))
         self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE"),
                       self.found("## PMID 12345678\n\nThe proband and the probands received 5 mg/kg."))
+
+    def rows(self, text: str, name: str = "note.md") -> list[tuple[str, str, int]]:
+        root = self.make_repo()
+        (root / name).write_text(text, encoding="utf-8")
+        findings = []
+        GATE.scan_privacy_and_secrets(root, findings)
+        return sorted((item.severity, item.code, item.line) for item in findings)
+
+    def test_an_encoded_allele_is_read(self) -> None:
+        combination = ("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION")
+        splice = "c.1057-2A>G"
+        forms = [html.escape(splice), "c.1057-2A&#62;G", "c.1057-2A&#x3E;G", r"c.1057-2A\u003eG", r"c.1057-2A\>G",
+                 "c.1057\u20112A>G", "c.1057\u00ad-2A>G", "c.\u00a01057-2A>G", r"c.1057\u20112A\u003eG",
+                 html.escape(r"c.1057-2A\>G")]
+        for form in forms:
+            for name in ("note.md", "page.html", "data.json"):
+                with self.subTest(form=form, name=name):
+                    self.assertIn(combination, self.found(f"Q230P and {form} are in trans.", name))
+
+    def test_a_phrase_broken_over_lines_or_by_a_hard_space_is_read(self) -> None:
+        combination = ("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION")
+        for gap in ("\n", "  \n   ", "\n> ", "&nbsp;", "\u00a0", r"\n"):
+            with self.subTest(gap=repr(gap)):
+                self.assertIn(combination, self.found(f"Q230P and c.1057-2A>G sit in{gap}trans."))
+                self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE"), self.found(f"The index{gap}case received 5 mg/kg."))
+
+    def test_the_second_reading_reports_the_line_of_the_file_and_adds_no_copy(self) -> None:
+        text = "Intro.\n\nSecond paragraph\nQ230P and c.1057-2A&gt;G are\nin trans.\n"
+        self.assertEqual([("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", 5)], self.rows(text))
+        plain = "Q230P and c.1057-2A>G are in trans.\n"
+        self.assertEqual([("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", 1)], self.rows(plain))
+        self.assertEqual([("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", 1)], self.rows(plain.replace(" are ", "  are\u00a0")))
+
+    def test_the_second_reading_keeps_records_paragraphs_and_headings_apart(self) -> None:
+        record = '{"t": "The maternal side."}\n{"t": "Q230P was assayed."}\n'
+        self.assertEqual([], self.rows(record, "ledger.jsonl"))
+        self.assertEqual([], self.rows("A maternal factor.\n\nA paternal factor.\n"))
+        self.assertEqual([], self.rows("A maternal factor.\n  \nA paternal factor.\n"))
+        headed = "## PMID 12345678\n\nOne.\n## Another entry\n\nThe maternal and the\npaternal side.\n"
+        self.assertIn("PARENT_OF_ORIGIN_PAIRING", {code for _, code, _ in self.rows(headed)})
+
+    def test_what_only_the_second_reading_shows_is_review_with_a_study_and_no_reference_allele(self) -> None:
+        wrapped = "## PMID 12345678\n\nThe index\ncase received 5 mg/kg.\n"
+        self.assertEqual([("REVIEW", "CLINICAL_CASE_ATTRIBUTED", 3)], self.rows(wrapped))
+        self.assertEqual([("BLOCK", "CLINICAL_CASE_LINKAGE", 3)], self.rows(wrapped.replace("PMID 12345678", "Notes")))
+        self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE", 3), self.rows(wrapped.replace("mg/kg.", "mg/kg and had Q230P.")))
 
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).

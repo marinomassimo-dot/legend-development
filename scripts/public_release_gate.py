@@ -15,9 +15,11 @@ Exit codes:
 from __future__ import annotations
 
 import argparse
+import bisect
 import fnmatch
 import functools
 import hashlib
+import html
 import inspect
 import importlib.util
 import json
@@ -922,6 +924,112 @@ def holds_a_new_form(text: str, lowered: str, search_all: bool) -> bool:
     return False
 
 
+# Privacy stage 4.1 (2026-12-07, ADV go from the independent test ADV-594). A page built with `html.escape` writes the
+# splice allele with an entity, embedded JSON writes `\u003e` and `\n`, and prose wraps a phrase over two lines or uses a
+# non-breaking hyphen: the rules read none of that. So the linkage rules are asked a SECOND time of a plain copy of the
+# text. Additive only: the reading of the text as written is unchanged and its findings stand whatever the copy says.
+# The copy keeps blank lines and markdown headings (paragraph and attribution limits) and every line of a data file
+# (`LINE_RECORDS`). What ONLY the copy shows is judged like an added word form (`new_form_finding`): BLOCK, or REVIEW
+# when a study is named and no reference allele is near.
+# NOT covered by the copy: the identifier, address and secret searches, markup inside a phrase, percent-encoding.
+# A line break in these separates records or lies between values, never inside one: their lines are kept.
+LINE_RECORDS = {".json", ".jsonl", ".tsv", ".csv"}
+SAME_LENGTH = {
+    **{code: " " for code in (0xA0, 0x1680, *range(0x2000, 0x200B), 0x202F, 0x205F, 0x3000)},
+    **{code: "-" for code in (*range(0x2010, 0x2016), 0x2212, 0xFE58, 0xFE63, 0xFF0D)},
+    0xFF1E: ">",
+}
+INVISIBLE = "\u00ad\u200b\u200c\u200d\u200e\u200f\u2060\ufeff"
+PLAIN_CHARACTERS = {**SAME_LENGTH, 9: " ", 10: " ", 13: " ", **{ord(char): None for char in INVISIBLE}}
+LINE_WRAP = re.compile(r"\n(?<![ \r\n]\n)(?![ \r\n>]|#{1,6} )")          # a bare wrap inside a paragraph
+# Each search starts with a literal or a small class, so that it skips through the text (one combined pattern was 15
+# times slower). Same-length changes are made first, in one sweep each; these are the ones that change the length.
+INDENTED_WRAP = re.compile(r"\n(?![ \r]*\n)(?![ ]*#{1,6} )[ ]*(?:>[ ]*)*")      # a wrap with spaces or a quote mark
+SPACE_RUN = re.compile(r"  +")
+ESCAPE = re.compile(r"\\(?:u[0-9a-fA-F]{4}|[ntr>-]|(?=&(?:gt|#62|#x3[eE]);))")     # the last: `\>` escaped again
+ENTITY = re.compile(r"&(?:#[0-9]{1,7}|#[xX][0-9a-fA-F]{1,6}|[A-Za-z][A-Za-z0-9]{1,31});")
+INVISIBLE_CHARACTER = re.compile(f"[{INVISIBLE}]")
+PLAIN_SEARCHES = (LINE_WRAP, INDENTED_WRAP, SPACE_RUN, ESCAPE, ENTITY, INVISIBLE_CHARACTER)
+
+
+def plain_copy(text: str, rel: str) -> tuple[str, list[int], list[int]]:
+    """`text` with its encodings undone, and where each stretch of the copy starts in the copy and in the text."""
+    suffix = Path(rel).suffix.lower()
+    keep_lines = suffix in LINE_RECORDS
+    base = text if suffix in (".tsv", ".csv") else text.replace("\t", " ")       # a tab there separates cells
+    if not base.isascii():
+        for code, new in SAME_LENGTH.items():
+            if chr(code) in base:
+                base = base.replace(chr(code), new)
+    if not keep_lines:
+        base = LINE_WRAP.sub(" ", base)
+
+    changes: list[tuple[int, int, str]] = []                                      # (start, minus end, replacement)
+    if not keep_lines:
+        for match in INDENTED_WRAP.finditer(base):
+            begin = match.start()
+            while begin and base[begin - 1] in " \r":
+                begin -= 1
+            if begin and base[begin - 1] != "\n":                                 # else the line above is blank
+                changes.append((begin, -match.end(), " "))
+        changes += [(match.start(), -match.end(), " ") for match in SPACE_RUN.finditer(base)]
+    for match in ESCAPE.finditer(base) if "\\" in base else ():
+        body = match.group()[1:]
+        if not body:
+            new = ""
+        elif body[0] == "u":
+            code = int(body[1:], 16)
+            new = match.group() if 0xD800 <= code <= 0xDFFF else chr(code).translate(PLAIN_CHARACTERS)
+        else:
+            new = " " if body in "ntr" else body
+        changes.append((match.start(), -match.end(), new))
+    if "&" in base:
+        changes += [(match.start(), -match.end(), html.unescape(match.group()).translate(PLAIN_CHARACTERS))
+                    for match in ENTITY.finditer(base)]
+    if any(char in base for char in INVISIBLE):
+        changes += [(match.start(), -match.end(), "") for match in INVISIBLE_CHARACTER.finditer(base)]
+
+    pieces: list[str] = []
+    here, there = [0], [0]
+    end = size = 0
+    spaced = False                                                                # the copy so far ends with a space
+    for begin, minus_end, new in sorted(changes):
+        stop = -minus_end
+        if begin < end:
+            continue
+        if begin > end:
+            spaced = base[begin - 1] == " "
+        if new == " " and (spaced or base[stop:stop + 1] == " "):
+            new = ""
+        if new == base[begin:stop]:
+            continue
+        size += begin - end
+        pieces += (base[end:begin], new)
+        here.append(size)
+        there.append(begin)
+        size += len(new)
+        spaced = new.endswith(" ") or (not new and spaced)
+        end = stop
+        here.append(size)
+        there.append(end)
+    pieces.append(base[end:])
+    return "".join(pieces), here, there
+
+
+def both_vocabularies(text: str, rel: str, may, has, search_all: bool, line_of) -> list[tuple[int, Finding]]:
+    """The linkage rules over one text: the older words, then whatever only an added word form finds. Each finding comes
+    with the offset it was looked at."""
+    older = linkage_findings(text, rel, OLDER, may, has, search_all, line_of)
+    found = [(key[1], finding) for key, finding in older]
+    lowered = text.lower()
+    if holds_a_new_form(text, lowered, search_all) or (has("NG") and may("report", "referto") and WIDENED.report_id.search(text)):
+        seen = {key for key, _ in older}
+        found.extend((key[1], new_form_finding(text, rel, key[1], finding))
+                     for key, finding in linkage_findings(text, rel, WIDENED, may, has, search_all, line_of)
+                     if key not in seen)
+    return found
+
+
 def attribution_at(text: str, rel: str, offset: int) -> str:
     """The attribution window of the record that holds `offset`."""
     holder = None
@@ -933,7 +1041,10 @@ def attribution_at(text: str, rel: str, offset: int) -> str:
     return attribution_window(text, *holder, rel) if holder else ""
 
 
-def new_form_finding(text: str, rel: str, offset: int, finding: Finding) -> Finding:
+NEW_WORD = "by a word form added 2026-12-07"
+
+
+def new_form_finding(text: str, rel: str, offset: int, finding: Finding, how: str = NEW_WORD) -> Finding:
     """Judge a finding that only an added word form produced: REVIEW when a study is named and no reference allele is
     near, else BLOCK. A finding that pairs a variant or the reference genotype stays BLOCK as it came.
 
@@ -958,11 +1069,11 @@ def new_form_finding(text: str, rel: str, offset: int, finding: Finding) -> Find
     if STUDY_IDENTIFIER.search(attribution) and not near:
         code = ("PARENT_OF_ORIGIN" if paired else family) + "_ATTRIBUTED"
         return Finding("REVIEW", code, finding.path, finding.line,
-                       message + " Found only by a word form added 2026-12-07; not blocked; read it before publishing.")
+                       message + f" Found only {how}; not blocked; read it before publishing.")
     return Finding("BLOCK", families[family], finding.path, finding.line, message)
 
 
-def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bool) -> list[tuple[tuple, Finding]]:
+def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bool, line_of) -> list[tuple[tuple, Finding]]:
     """The rules that link words to each other, over one file. Each finding comes with a key that names its rule and the
     place it was looked at, so that the widened pass can be compared with the older one."""
     found: list[tuple[tuple, Finding]] = []
@@ -973,7 +1084,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     if has("NG") and may("report", "referto"):
         for match in words.report_id.finditer(text):
             found.append((("report", match.start(1)), Finding(
-                "BLOCK", "REPORT_IDENTIFIER", rel, line_number(text, match.start()),
+                "BLOCK", "REPORT_IDENTIFIER", rel, line_of(match.start()),
                 "A case/report identifier remains in public material.")))
 
     # A linked two-variant genotype can re-identify even when words such as
@@ -991,7 +1102,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
         ):
             found.append((("combination", block_offset), Finding(
                 "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel,
-                line_number(text, block_offset + relationship.start()),
+                line_of(block_offset + relationship.start()),
                 "An exact two-variant combination is linked as one genotype/case.")))
         maternal = words.maternal.search(block) if sides_here else None
         paternal = words.paternal.search(block) if maternal else None
@@ -1044,8 +1155,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
                 or REFERENCE_GENOTYPE.search(window)
             )
             attributed = bool(STUDY_IDENTIFIER.search(window))
-            line = line_number(
-                text, block_offset + min(maternal.start(), paternal.start()))
+            line = line_of(block_offset + min(maternal.start(), paternal.start()))
             if attributed and not reference_present:
                 found.append((("pairing", block_offset), Finding(
                         "REVIEW",
@@ -1076,7 +1186,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
             and VARIANT_B.search(window)
         ):
             found.append((("reassembly", pairing.start()), Finding(
-                "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_number(text, pairing.start()),
+                "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_of(pairing.start()),
                 "Separated worked examples are explicitly reassembled as one genotype.")))
 
     # Parent-of-origin plus an exact variant is itself identifying linkage;
@@ -1099,14 +1209,14 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
             and not parent_origin_is_explicitly_negated(window, words.sides)
         ):
             found.append((("PARENT_OF_ORIGIN_VARIANT_LINKAGE", marker.start()), Finding(
-                "BLOCK", "PARENT_OF_ORIGIN_VARIANT_LINKAGE", rel, line_number(text, marker.start()),
+                "BLOCK", "PARENT_OF_ORIGIN_VARIANT_LINKAGE", rel, line_of(marker.start()),
                 "Parent-of-origin is linked to an exact variant.")))
         if (
             REFERENCE_GENOTYPE.search(window)
             and not parent_origin_is_explicitly_negated(window, words.sides)
         ):
             found.append((("PARENT_OF_ORIGIN_REFERENCE_GENOTYPE", marker.start()), Finding(
-                "BLOCK", "PARENT_OF_ORIGIN_REFERENCE_GENOTYPE", rel, line_number(text, marker.start()),
+                "BLOCK", "PARENT_OF_ORIGIN_REFERENCE_GENOTYPE", rel, line_of(marker.start()),
                 "Parent-of-origin is linked to the persistent reference genotype.")))
 
     # Semantic/case-linkage checks use local windows, not isolated keywords.
@@ -1130,13 +1240,13 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
         window = text[start:end]
         if VARIANT_A.search(window) and VARIANT_B.search(window):
             found.append((("person_combination", marker.start()), Finding(
-                "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_number(text, marker.start()),
+                "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_of(marker.start()),
                 "A person/proband is linked to the exact two-variant combination.")))
         if words.parent.search(window) and (
             VARIANT_A.search(window) or VARIANT_B.search(window)
         ):
             found.append((("person_parent", marker.start()), Finding(
-                "BLOCK", "PARENT_OF_ORIGIN_LINKAGE", rel, line_number(text, marker.start()),
+                "BLOCK", "PARENT_OF_ORIGIN_LINKAGE", rel, line_of(marker.start()),
                 "Parent-of-origin is linked to a person and a specific variant.")))
         # only the old substring negation would have silenced this one: see the function's docstring
         surfaced = person_context_is_explicitly_negated(local_context, whole_word=False)
@@ -1152,14 +1262,14 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
                                                   REFERENCE_PATTERNS)
             found.append(((kind, marker.start()), Finding(
                 "REVIEW" if review else "BLOCK", f"{kind}_{review or 'LINKAGE'}", rel,
-                line_number(text, marker.start()),
+                line_of(marker.start()),
                 message + (" Not blocked; read it before publishing." if review else ""))))
     return found
 
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "53669ad02e4744b388a51cb350bd2474cb6ea3ccee6ddcb9d243a6160e972f4c"
+GUARDS_WRITTEN_FOR = "75af70c009dbfde78ae267118687a4fcfad8363e07e4dc47ba17ed87946bce45"
 
 
 def scan_source_digest() -> str:
@@ -1169,7 +1279,7 @@ def scan_source_digest() -> str:
     except (OSError, TypeError):
         return ""
     parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
-    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS)]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS))]
     parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
 
@@ -1429,13 +1539,29 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                     "A non-placeholder email address remains in public material.",
                 )
             )
-        older = linkage_findings(text, rel, OLDER, may, has, search_all)
-        findings.extend(finding for _, finding in older)
-        if holds_a_new_form(text, lowered, search_all) or (has("NG") and may("report", "referto") and WIDENED.report_id.search(text)):
-            seen = {key for key, _ in older}
-            findings.extend(new_form_finding(text, rel, key[1], finding)
-                            for key, finding in linkage_findings(text, rel, WIDENED, may, has, search_all)
-                            if key not in seen)
+        as_written = both_vocabularies(text, rel, may, has, search_all, functools.partial(line_number, text))
+        findings.extend(finding for _, finding in as_written)
+        plain, here, there = plain_copy(text, rel)
+        if plain != text:
+            plain_lowered = plain.lower()
+            plain_all = not guarding or any(char in plain for char in unusual_case)
+
+            def line_in_file(offset: int) -> int:
+                at = bisect.bisect_right(here, offset) - 1
+                return line_number(text, there[at] + offset - here[at])
+
+            seen = {(finding.code, finding.line) for _, finding in as_written}
+            for offset, item in both_vocabularies(
+                    plain, rel,
+                    lambda *literals: plain_all or any(literal in plain_lowered for literal in literals),
+                    lambda *literals: plain_all or any(literal in plain for literal in literals),
+                    plain_all, line_in_file):
+                if (item.code, item.line) in seen:
+                    continue
+                # what only the copy shows is judged like an added word form: REVIEW with a study and no reference allele
+                if item.severity == "BLOCK":
+                    item = new_form_finding(plain, rel, offset, item, "with the encodings undone")
+                findings.append(item)
         if has("PRIVATE KEY-----"):
             add_matches(
                 findings, root, path, text, "PRIVATE_KEY",
@@ -1471,7 +1597,8 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
 
 
 # bound here, not by name at call time: a test that wraps the scan must not read as a changed scan
-SCAN_PARTS = (scan_privacy_and_secrets, linkage_findings, new_form_finding, holds_a_new_form, record_blocks, semantic_blocks)
+SCAN_PARTS = (scan_privacy_and_secrets, linkage_findings, new_form_finding, holds_a_new_form, record_blocks, semantic_blocks,
+              both_vocabularies, plain_copy)
 
 
 def scan_links(root: Path, findings: list[Finding]) -> None:
