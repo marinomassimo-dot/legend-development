@@ -390,7 +390,7 @@ generation: 1
 outcome: BLOCKED — MISSING_INPUT
 ```
 
-The consolidation instruction opens with *"In allegato a questa istruzione trovi il documento:
+The consolidation instruction opens with *"The following document is attached to this instruction:
 `LEGEND v3.1 — TARGETED HOSTILE PRIOR-ART REVIEW`"*. **No document accompanied the
 instruction.** The transmission carried the seven steps and nothing else.
 
@@ -1038,3 +1038,5 @@ STATUS:             PROVISIONAL
 ```
 
 **Durable persistence** (§18): via the WORK_COMMIT carrying MAT-011.
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/governance/design_records/materialization_log.md).*

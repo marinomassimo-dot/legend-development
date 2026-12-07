@@ -244,8 +244,8 @@ export.
 An implicit relationship is an edge a reader can extract but no field declares. Three species
 of it are present, each with a worked case.
 
-**4.1 Arrow-in-prose.** `CLAIM 004` contains `Restauro neuronale-only → mielinizzazione
-migliorata non-cell-autonoma; gliosi downstream della disfunzione neuronale`. Two typed edges
+**4.1 Arrow-in-prose.** In English translation, `CLAIM 004` contains `Neuron-only restoration → improved
+myelination through non-cell-autonomous effects, with gliosis downstream of neuronal dysfunction`. Two typed edges
 with a directness call (`non-cell-autonomous`, i.e.
 `INDIRECT_UNKNOWN_INTERMEDIATES` with the oligodendrocyte explicitly *not* transduced) and a
 topological call (`downstream`), written as punctuation.
@@ -390,3 +390,5 @@ count of pre-v3 locators is derived by the validator, never typed by a person.
    narrower rule risks never firing.
 4. Do negative edges (`polarity: asserted_absent`) enter the same graph as positive ones, or a
    separate register read alongside the dismissal ledger?
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/framework/protocols/scientist_evidence_standard.md).*

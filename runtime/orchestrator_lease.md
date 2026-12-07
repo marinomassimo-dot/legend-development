@@ -12,8 +12,8 @@ derivation: framework/scripts/lease_state.py — STATUS below is NEVER authorita
 ## What this file is, and the one thing it is not
 
 **It is the lease record, tracked, versioned, and readable by every actor from every checkout.**
-That restores the `DETECTION` Annex I.3 specifies for its own `FAILURE` mode — *"doppio record
-sulla stessa successione → alla scrittura o alla riconciliazione"* — which the interim
+That restores the `DETECTION` Annex I.3 specifies for its own `FAILURE` mode — *"duplicate record
+for the same succession → detected when writing or reconciling"* — which the interim
 git-ignored seat removed rather than weakened, since a file no other checkout can read cannot
 produce a double record observable by anyone.
 
@@ -177,3 +177,5 @@ python3 framework/scripts/lease_state.py --check
 
 **Do not normalise a historical row to make the check pass.** A disagreement is a finding about
 the record, and a record edited to agree with its own derivation has stopped being evidence.
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/2e6169d32de3cd155e39bf6d82d2ddb56f0ece34/runtime/orchestrator_lease.md).*
