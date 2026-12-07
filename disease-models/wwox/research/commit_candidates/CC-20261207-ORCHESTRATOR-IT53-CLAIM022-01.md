@@ -20,8 +20,8 @@
 ## 2b · Composed wording (ADV decision 2026-12-07: ABNORMAL kept; imaging mild stated; genotype mismatch stated)
 Title: «A WWOX-null fetus can show brain abnormalities before birth: reported in one family (homozygous p.Arg264Ter).»
 - W1. In one Sicilian family (PAPER 020, PMID 32581702) a fetus homozygous for the nonsense variant p.Arg264Ter was terminated at 21 weeks of gestation.
-- W2. Fetal brain MRI, confirmed on post-mortem MRI, showed mild cerebellar vermis hypoplasia, and cortical gyration and lamination were appropriate for gestational age on imaging.
-- W3. At autopsy no other macroscopic malformation was found, and histology showed anomalous migration of the external granular layer within the molecular layer.
+- W2. Fetal brain MRI, confirmed on post-mortem MRI, showed mild cerebellar vermis hypoplasia, and the authors state that cortical gyration and lamination were appropriate for gestational age on imaging (image not shown in the paper).
+- W3. At autopsy no other macroscopic brain malformation was found, and histology showed anomalous migration of the external granular layer within the molecular layer.
 - W4. This is one fetus in one family; the same fetus is reproduced in a review (PAPER 046) and listed in a review table (PAPER 040), which add no case.
 - W5. The earlier text of this claim (deletion of the first six exons) matches no held record; the identified fetus carries a nonsense variant; CORPUS P216 stays unidentified.
 - Imaging was mild: the finding is a limit on "detectable by imaging", not a normal fetus.
@@ -30,7 +30,7 @@ Title: «A WWOX-null fetus can show brain abnormalities before birth: reported i
 `LEAD_VALDUGA_25716914_IT_20261207.md`: PMID 25716914 (Valduga 2015, doi 10.1038/jhg.2015.17) reports, per its PubMed abstract, a fetus with a homozygous 0.6 Mb deletion including the first six exons of WWOX and brain anomalies on prenatal ultrasound, with an affected older sister; this matches the claim's own genotype wording, but `CORPUS P216` is not identified with it. Second independent family at abstract depth only; it cannot count until its body is read. The narrowing and the status flag should be applied with this lead stated, or held until a body read exists.
 
 ## 3 · Checks
-One blind reader (sonnet, medium). Classification stated in the RESULT: ABNORMAL on histology; if read as MILD-OR-NORMAL the rule gives a downgrade. The second reader on W1 to W5 is recorded in the RESULT (section Second reader) once run.
+One blind reader (sonnet, medium). Classification stated in the RESULT: ABNORMAL on histology; if read as MILD-OR-NORMAL the rule gives a downgrade. The second reader on W1 to W5 ran on 2026-12-07 (RESULT, section Second reader): W1, W2, W3, W4 supported, with the two limits now in the wording; W5 as a question about the held record: PAPER 020 reports no first-six-exon deletion in any individual. No further reader is owed on this wording.
 
 ## 4 · Consumer
 The `CLAIM 022` lines above only. Dependants to regenerate on landing: any card or view that copies the `CLAIM 022` sentence (`copied_card_sentences.py --base <old tip>`).
