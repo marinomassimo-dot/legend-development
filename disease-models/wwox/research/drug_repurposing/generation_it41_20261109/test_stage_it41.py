@@ -65,13 +65,14 @@ class ReaderConsumption(unittest.TestCase):
 
 class Rendered(unittest.TestCase):
     def test_pages(self):
-        n = 0
+        seen = set()
         for p in sorted((DR / "view").glob("index*.html")):
-            h = p.read_text(encoding="utf-8"); n += 1
+            h = p.read_text(encoding="utf-8")
+            seen.add((p.name.startswith("index_shareable"), re.search(r'<html lang="(\w+)"', h).group(1)))
             self.assertEqual(len(re.findall(r'class="cv-i ', h)), len(rv.compound_view(DR, False)), p.name)
             names = len(re.findall(r'class="cv-name"', h))
             self.assertEqual(names > 0, not p.name.startswith("index_shareable"), p.name)
-        self.assertEqual(n, 10)
+        self.assertEqual(seen, {(shareable, lang) for shareable in (False, True) for lang in rv.OUTPUT_LANGS}, sorted(seen))      # both editions in every language the tool builds
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
