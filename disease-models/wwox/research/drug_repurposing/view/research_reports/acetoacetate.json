@@ -10,7 +10,7 @@
     "experiment": "Pair single-fusion glutamate with chloride and ATP."
   },
   "evidence": [
-    "Purified VGLUT2 showed a reported functional IC50 for acetoacetate at a low external assay chloride level. The digitized fits predict about 42% versus 88% of normalized baseline uptake at the lower versus the higher chloride level with acetoacetate held fixed.",
+    "Purified VGLUT2 showed a reported functional IC50 for acetoacetate at the paper's standard external assay chloride level, the lower of the two levels it compared. The digitized fits predict about 42% versus 88% of normalized baseline uptake at the lower versus the higher chloride level with acetoacetate held fixed.",
     "CA1 mini currents fell from 9.03 to 6.88 pA in the high nominal lithium acetoacetate comparison. The matched lithium control adds extracellular chloride at a matched level; intracellular chloride was not measured.",
     "Adult dietary ketosis increased plasma acetoacetate from 0.2 to 1.7 mM and PET brain metabolic rate from 0.7 to 4.8 micromoles per 100 grams per minute. Plasma and PET do not measure unbound presynaptic exposure."
   ],

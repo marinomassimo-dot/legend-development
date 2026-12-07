@@ -1123,3 +1123,4 @@
 {"assessment": "HOST", "id": "ADV-585", "key": "atlas-eval-arm-a-with-atlas-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T23:10:18Z"}
 {"assessment": "HOST", "id": "ADV-586", "key": "atlas-eval-arm-b-without-atlas-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T23:10:18Z"}
 {"assessment": "HOST", "id": "ADV-587", "key": "external-graph-rag-design-card-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-06T23:10:18Z"}
+{"assessment": "HOST", "id": "ADV-588", "key": "adv575-preexisting-defects-and-owed-reads-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-07T02:06:21Z"}
