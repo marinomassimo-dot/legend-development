@@ -3,6 +3,30 @@
 from html import escape
 from urllib.parse import quote
 
+from map_assets import locator_page
+
+
+def decision_link(row):
+    e = escape
+    evidence = row.get("decision_evidence") or {"outcome": row["decision"]}
+    source = evidence.get("source", {})
+    locator = source.get("locator")
+    if locator:
+        href = "../" + locator_page(locator)
+    else:
+        href = source.get("url") or "../" + row["record"]
+    status = {
+        "available": "Data available",
+        "partial": "Partial evidence",
+        "unavailable": "Decisive data unavailable",
+    }.get(evidence.get("availability"), "Availability not recorded")
+    outcome = evidence.get("outcome") or "No decision-changing result is specified."
+    note = evidence.get("note") or "No exact evidence link is recorded here."
+    return (
+        '<div class="decision-evidence"><a href="' + e(href) + '">What evidence would change the decision?</a>'
+        '<p><strong>' + e(status) + '</strong> · ' + e(note) + '</p><p>' + e(outcome) + '</p></div>'
+    )
+
 
 def compound_page(
     compound, goals, dossiers, bibliography, iteration, history=None, scenarios=None
@@ -15,7 +39,6 @@ def compound_page(
         row = goals[key]
         fields = (
             ("Main limitation", row["barrier"]),
-            ("Evidence that could change priority", row["decision"]),
             ("Basis for qualification", row["qualification_basis"]),
         )
         details = "".join(
@@ -23,7 +46,7 @@ def compound_page(
             for title, value in fields
         )
         panels.append(
-            f'<section><h2>{label}</h2><p><strong>{e(str(row["score"]))}/100</strong> · rank {e(str(row["rank"]))} · qualified: {e(str(row["qualified"]))}</p><dl>{details}</dl><a href="../{e(row["record"])}">View the decision in the graph</a></section>'
+            f'<section><h2>{label}</h2><p><strong>{e(str(row["score"]))}/100</strong> · rank {e(str(row["rank"]))} · qualified: {e(str(row["qualified"]))}</p>{decision_link(row)}<dl>{details}</dl><a href="../{e(row["record"])}">View the decision in the graph</a></section>'
         )
     sensitivity = ""
     if scenarios:
@@ -146,5 +169,5 @@ def compound_page(
         )
     title = e(compound)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · LEGEND Atlas</title>
-<style>:root{{font:16px/1.5 system-ui,sans-serif;color:#172e28;background:#f6f7f3}}*{{box-sizing:border-box}}body{{margin:0}}header,main{{padding:1rem max(5vw,calc((100vw - 1080px)/2))}}header{{background:#163d33;color:white}}header a{{color:white}}h1,h2{{font-family:Georgia,serif;font-weight:500;line-height:1.12}}h1{{font-size:clamp(2rem,5vw,3.5rem)}}a{{color:#135e4b;text-underline-offset:3px}}.goals{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}}section,details{{background:white;border:1px solid #c3d5cb;padding:1rem;border-radius:4px}}section h2{{margin-top:0}}dt,summary{{font-weight:600}}table{{border-collapse:collapse}}th,td{{padding:.25rem .65rem;text-align:left;border-bottom:1px solid #d8e1dc}}dd{{margin:0 0 .8rem}}details{{margin:.5rem 0;overflow-wrap:anywhere}}summary{{cursor:pointer}}a:focus-visible,summary:focus-visible{{outline:3px solid #cc7800;outline-offset:2px}}</style></head>
+<style>:root{{font:16px/1.5 system-ui,sans-serif;color:#172e28;background:#f6f7f3}}*{{box-sizing:border-box}}body{{margin:0}}header,main{{padding:1rem max(5vw,calc((100vw - 1080px)/2))}}header{{background:#163d33;color:white}}header a{{color:white}}h1,h2{{font-family:Georgia,serif;font-weight:500;line-height:1.12}}h1{{font-size:clamp(2rem,5vw,3.5rem)}}a{{color:#135e4b;text-underline-offset:3px}}.goals{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}}section,details{{background:white;border:1px solid #c3d5cb;padding:1rem;border-radius:4px}}section h2{{margin-top:0}}.decision-evidence{{background:#edf4ee;border-left:3px solid #135e4b;padding:.75rem;overflow-wrap:anywhere}}.decision-evidence p{{margin:.4rem 0 0}}.decision-evidence a{{font-weight:600}}dt,summary{{font-weight:600}}table{{border-collapse:collapse}}th,td{{padding:.25rem .65rem;text-align:left;border-bottom:1px solid #d8e1dc}}dd{{margin:0 0 .8rem}}details{{margin:.5rem 0;overflow-wrap:anywhere}}summary{{cursor:pointer}}a:focus-visible,summary:focus-visible{{outline:3px solid #cc7800;outline-offset:2px}}</style></head>
 <body><header><a href="../">LEGEND Atlas</a></header><main><h1>{title}</h1><p>SCI_CODEX research priority · round {int(iteration)} · base scenario</p><div class="goals">{"".join(panels)}</div>{sensitivity}{timeline}<h2>Dossiers and cited studies</h2><p>Each PMID opens the original study. Where available, the graph record documents how the study was used.</p>{"".join(documents)}</main></body></html>"""

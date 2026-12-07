@@ -265,13 +265,51 @@ def chains(g, path, body):
                    edge["source"], edge.get("note", ""))
 
 
+def dossier_decision(section):
+    """Read an explicit decision and source from the existing dossier."""
+    fields = dict(re.findall(r"^- \*\*([A-Za-z ]+):\*\* (.+)$", section, re.M))
+    link = re.fullmatch(r"\[([^\]]+)\]\((https://[^\s)<>]+)\)", fields.get("Source", ""))
+    locator = fields.get("Atlas locator", "").strip("`")
+    availability = fields.get("Availability", "").casefold()
+    if not (link and fields.get("Outcome") and fields.get("Evidence limit")
+            and availability in {"available", "partial", "unavailable"}):
+        raise ValueError("Decision evidence needs an outcome, availability, limit and HTTPS source")
+    if locator and not re.fullmatch(r"PMID:\d{6,9}:[0-9a-f]{20}(?::\d+)?", locator):
+        raise ValueError("Expected an exact Atlas source locator ID")
+    return {
+        "outcome": fields["Outcome"],
+        "availability": availability,
+        "note": fields["Evidence limit"],
+        "source": {"label": link[1], "url": link[2], "locator": locator},
+        "goal": fields.get("Goal", "").casefold(),
+    }
+
+
+def attach_dossier_decisions(g):
+    for start, end, relation, _, _ in g.edges:
+        if relation != "dossier evidence":
+            continue
+        node, dossier = g.nodes[start], g.nodes[end]
+        evidence = dossier["details"].get("decision_evidence")
+        if not evidence:
+            continue
+        locator = evidence["source"]["locator"]
+        if locator and g.nodes.get(locator, {}).get("kind") != "source locator":
+            # Keep the publisher citation if a revised reading removed this locator.
+            evidence["source"]["locator"] = ""
+        if node["details"].get("decision_evidence", {}).get("source"):
+            raise ValueError("More than one decision evidence dossier for " + start)
+        node["details"]["decision_evidence"] = evidence
+
+
 def frontiers(g, path, body):
     if path == NEEDS:
         for e in json.loads(body)["entries"]:
             nid = "need:" + e["need"]
+            details = {k: e[k] for k in ("would_change", "window_state", "data", "feasibility", "date") if k in e}
+            details["decision_evidence"] = {"outcome": compact(e.get("would_change") or ""), "availability": "unrecorded"}
             g.node(nid, "research need", e["question"], path, anchor=e["need"],
-                   status=" · ".join(w["state"] for w in e.get("window_state") or []), details={k: e[k] for k in
-                   ("would_change", "window_state", "data", "feasibility", "date") if k in e})
+                   status=" · ".join(w["state"] for w in e.get("window_state") or []), details=details)
             for c in e["cards"]:
                 g.link(nid, "card:" + c, "candidate for question", path)
         return
@@ -279,9 +317,13 @@ def frontiers(g, path, body):
         portfolio = path == PORTFOLIO
         nid = row["id" if portfolio else "qid"]
         title = row["opportunity" if portfolio else "question_text_max300"]
+        details = {k: v for k, v in row.items() if v and k not in
+                   ("id", "qid", "opportunity", "question_text_max300", "claimed_by", "mandate_id")}
+        if row["status"].casefold() not in {"concluded", "done", "closed", "cancelled", "superseded"}:
+            decision = row.get("decision" if portfolio else "decision_at_stake_max200", "")
+            details["decision_evidence"] = {"decision": decision, "availability": "unrecorded"}
         g.node(nid, "research portfolio" if portfolio else "open question", title, path, line=i,
-               status=row["status"], details={k: v for k, v in row.items() if v and k not in
-               ("id", "qid", "opportunity", "question_text_max300", "claimed_by", "mandate_id")})
+               status=row["status"], details=details)
         g.references(nid, compact(row), path + ":" + str(i))
         for ref in re.findall(r"\b(?:RP|WO)-\d+\b", compact(row)):
             if ref != nid:
@@ -307,6 +349,8 @@ def sections(g, path, body):
             continue
         end = headings[j + 1][0] if j + 1 < len(headings) else len(body)
         paragraph = body[offset:end].split("\n", 1)[-1].strip()
+        if dossier and label == "Decision evidence":
+            g.nodes[doc]["details"]["decision_evidence"] = dossier_decision(paragraph)
         nid = doc + "#" + key(label)
         if nid in g.nodes:
             nid += ":" + str(line)
@@ -379,6 +423,7 @@ def build(root, commit, files):
         if n["kind"] in ("research strand", "evidence chain"):
             g.link(hub, n["id"], "navigation only", n["path"])
     g.finish()
+    attach_dossier_decisions(g)
     return {"commit": commit, "nodes": g.nodes, "edges": g.edges, "coverage": dict(g.coverage),
             "unresolved": dict(g.unresolved)}
 
@@ -403,7 +448,8 @@ def compound_register(g, path, body, files):
                 g.node(cid, "compound", name, path, line=line_no)
             g.node(nid, "compound comparison", name, path, line=line_no, status=purpose, details={
                 "pathway": pathway, "rationale": rationale, "uncertainty": uncertain,
-                "what changes the decision": test, "evidence": evidence})
+                "what changes the decision": test, "evidence": evidence,
+                "decision_evidence": {"outcome": test, "availability": "unrecorded"}})
             g.link(cid, nid, "research comparison", path + ":" + str(line_no))
             for kind, value in (("research strand", pathway), ("investigation", investigation)):
                 target = kind + ":" + value

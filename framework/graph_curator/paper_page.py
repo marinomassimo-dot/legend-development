@@ -26,11 +26,12 @@ STATUS = {
 }
 
 
-def locate(node, record):
+def locate(node, record, publisher_source=None):
     fields = node["details"]
     tag = str(fields.get("found_or_sought", "")).strip()
     match = re.match(r"^(found|sought)\b", tag, re.I)
-    return {
+    result = {
+        "id": node.get("id", ""),
         "finding": node["label"],
         "anchor": node["anchor"],
         "record": record,
@@ -42,6 +43,9 @@ def locate(node, record):
         if tag
         else "unspecified",
     }
+    if publisher_source:
+        result["publisher_source"] = publisher_source
+    return result
 
 
 def summarize(rows):
@@ -67,8 +71,15 @@ def page(number, rows, url):
                 labels.append(
                     PANEL.get(item["panel_text_relation"], item["panel_text_relation"])
                 )
+            locator_id = item.get("id")
+            fragment = ' id="' + e(locator_id) + '"' if locator_id else ""
+            publisher = item.get("publisher_source")
+            primary = (
+                '</p><p><a href="' + e(publisher["url"]) + '">' + e(publisher["label"]) + "</a>"
+                if publisher else ""
+            )
             entries.append(
-                '<li><a href="../'
+                '<li' + fragment + '><a href="../'
                 + e(item["record"])
                 + '">'
                 + e(anchor)
@@ -76,6 +87,7 @@ def page(number, rows, url):
                 + e(" · ".join(labels))
                 + "<p>"
                 + e(item["finding"])
+                + primary
                 + "</p></li>"
             )
         parts.append(
@@ -88,6 +100,18 @@ def page(number, rows, url):
     total = summarize(rows)["reading_status"]
     counts = " · ".join(e(STATUS[k]) + ": " + str(v) for k, v in total.items())
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMID {e(number)} · LEGEND Atlas</title>
-<style>body{{max-width:860px;margin:2rem auto;padding:0 1rem;background:#f6f7f3;color:#172e28;font:16px/1.5 system-ui}}a{{color:#135e4b}}h1,h2{{font-family:Georgia,serif;font-weight:500}}summary{{cursor:pointer;font-weight:600}}details{{padding:.75rem;background:white;border:1px solid #c3d5cb;margin:.5rem 0;border-radius:4px}}li{{padding:.5rem 0;overflow-wrap:anywhere}}li p{{margin:.25rem 0}}</style>
+<style>body{{max-width:860px;margin:2rem auto;padding:0 1rem;background:#f6f7f3;color:#172e28;font:16px/1.5 system-ui}}a{{color:#135e4b}}h1,h2{{font-family:Georgia,serif;font-weight:500}}summary{{cursor:pointer;font-weight:600}}details{{padding:.75rem;background:white;border:1px solid #c3d5cb;margin:.5rem 0;border-radius:4px}}li{{padding:.5rem 0;overflow-wrap:anywhere}}li p{{margin:.25rem 0}}li:target{{background:#e2eee7;outline:2px solid #135e4b}}</style>
 <a href="../">LEGEND Atlas</a><main><h1>Study PMID {e(number)}</h1><p><a href="{e(url)}">Open the study on PubMed</a> · <a href="../atlante-wwox.html#PMID%3A{e(number)}">Open the graph node</a></p>
-<h2>Recorded passages ({len(rows)})</h2><p>{counts}</p><p>The status reflects how the lab recorded the passage. Consult the cited model, conditions, and panel to establish the experimental result.</p>{"".join(parts)}</main></html>"""
+<h2>Recorded passages ({len(rows)})</h2><p>{counts}</p><p>The status reflects how the lab recorded the passage. Consult the cited model, conditions, and panel to establish the experimental result.</p>{"".join(parts)}</main>
+<script>
+function showLocator() {{
+  const row = document.getElementById(location.hash.slice(1).replace(/%3a/ig, ":"));
+  const group = row?.closest('details');
+  if (group) {{
+    group.open = true;
+    row.scrollIntoView();
+  }}
+}}
+showLocator();
+window.addEventListener('hashchange', showLocator);
+</script></html>"""

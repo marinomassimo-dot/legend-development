@@ -13,10 +13,10 @@ from types import SimpleNamespace
 
 from agent_access import Atlas
 from compound_page import compound_page
-from map_assets import bucket, publish as publish_map
+from map_assets import bucket, publish as publish_map, record as map_record
 from pages import index_sources, write_json
 from rank_history import collect
-from paper_page import locate, summarize
+from paper_page import locate, page as paper_page, summarize
 from published_inputs import RANK_ENGLISH, RANK_FIELDS, RANK_TEXT_FIELDS, english_ranking
 from shared_annotations import project
 
@@ -249,6 +249,31 @@ class PublicAtlasTest(unittest.TestCase):
         self.assertIn(
             "An explicit SCI_CODEX catalog link is pending", compound_page("A", {}, [], {}, 2)
         )
+
+    def test_decisive_source_links_to_the_exact_panel_record(self):
+        locator_id = "PMID:42397075:" + "1" * 20
+        publisher = {"label": "Supplementary Fig. S7G", "url": "https://example.org/supplement",
+                     "locator": locator_id}
+        record = {"kind": "compound comparison", "id": "comparison:btx_a51", "label": "BTX-A51",
+                  "details": {"decision_evidence": {"availability": "partial", "source": publisher,
+                      "note": "The panel reports a percentage.", "outcome": "Count absolute neuron yield."}}}
+        evidence = map_record(record, "pinned")["decision_evidence"]
+        row = dict(score="39", rank="3", qualified="no", barrier="Percentage only", decision="Previous rationale",
+                   qualification_basis="unmeasured", record="atlante-wwox.html#rank", decision_evidence=evidence)
+        html = compound_page("BTX-A51", {"sviluppo": row}, [], {}, 313)
+        self.assertLess(html.index("What evidence would change the decision?"), html.index("Main limitation"))
+        self.assertIn('href="../fonti/PMID42397075.html#' + locator_id + '"', html)
+        self.assertIn("The panel reports a percentage.", html)
+        self.assertIn("Partial evidence", html)
+        self.assertIn("Count absolute neuron yield.", html)
+
+        locator = {"id": locator_id, "anchor": "entries[9]", "label": "Displayed measure is a percentage",
+                   "details": {"surface": "figure"}}
+        article = paper_page("42397075", [locate(locator, "atlante-wwox.html#panel", publisher)],
+                             "https://pubmed.ncbi.nlm.nih.gov/42397075/")
+        self.assertIn('id="' + locator_id + '"', article)
+        self.assertIn('href="https://example.org/supplement">Supplementary Fig. S7G</a>', article)
+        self.assertEqual(evidence["source"]["record"], "fonti/PMID42397075.html#" + locator_id)
 
     def test_compact_mode_reads_the_same_edition_and_goal_values(self):
         with tempfile.TemporaryDirectory() as temp:

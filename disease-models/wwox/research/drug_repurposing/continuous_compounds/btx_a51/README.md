@@ -26,6 +26,15 @@ Measure early MYC per viable progenitor with the same early MYC reduction. Then 
 - A change in fraction with loss of cells, or no functional gain: lowers the branch.
 - Qualification needs independent differentiations and an attributable functional effect. The 3/28 internal score on the external note is not an estimate of benefit or priority.
 
+### Decision evidence
+
+- **Outcome:** An increase in the absolute number of new viable neurons per organoid after BTX-A51 versus vehicle, with a viable progenitor pool, would strengthen the neurogenesis interpretation. A higher fraction with no absolute gain would lower its priority.
+- **Availability:** Partial
+- **Evidence limit:** S7G plots a percentage of NEUN-positive cells. The panel does not report the absolute number of new viable neurons per organoid.
+- **Source:** [Steinberg et al., Supplementary Fig. S7G (File010, PDF page 12)](https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag239/8724067#supplementary-data)
+- **Atlas locator:** `PMID:42397075:054f7c3f3f026e16ce6c`
+- **Goal:** Development
+
 ## Review record and limits
 
 - Producer: SCI_CODEX analyses of the primary figure, patient-line transfer and plasticity (2026-12-04). Verifier: Strategy Lead re-read of the original panel, legend, method exception for the MYC assay and reagent identity (2026-12-04). Graphical readings are approximate.

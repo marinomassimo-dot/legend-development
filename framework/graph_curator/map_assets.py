@@ -4,7 +4,6 @@ from collections import defaultdict
 import hashlib
 from urllib.parse import quote
 
-
 FIELDS = (
     "target_id",
     "endpoint",
@@ -15,11 +14,17 @@ FIELDS = (
     "evidence_scope",
     "surface",
     "panel_text_relation",
+    "decision_evidence",
 )
 
 
 def bucket(node_id):
     return hashlib.sha256(node_id.encode("utf-8")).hexdigest()[:2]
+
+
+def locator_page(locator):
+    pmid = locator.split(":")[1]
+    return f"fonti/PMID{pmid}.html#{locator}"
 
 
 def source_for(node, revision):
@@ -51,6 +56,13 @@ def record(node, revision):
         "line": node.get("line"),
         **{key: details[key] for key in FIELDS if key in details},
     }
+    evidence = result.get("decision_evidence", {})
+    exact = evidence.get("source", {})
+    if exact.get("locator"):
+        result["decision_evidence"] = {
+            **evidence,
+            "source": {**exact, "record": locator_page(exact["locator"])},
+        }
     if source:
         result["source"] = source
     if node.get("anchor"):
@@ -67,7 +79,7 @@ def publish(out, graph, write_json):
         {
             "revision": revision,
             "records": [
-                {key: value for key, value in node.items() if key != "source"}
+                {key: value for key, value in node.items() if key not in {"source", "decision_evidence"}}
                 for node in nodes.values()
             ],
         },
