@@ -103,6 +103,18 @@ class FailingTests(unittest.TestCase):
         self.assertEqual(len(said), 1)
         self.assertIn("failing tests not read (OSError: rate limit)", said[0])                  # the verdict was already printed and is not touched
 
+    def test_a_full_list_is_said_to_be_incomplete_and_the_failed_suites_notice_replaces_the_warning(self):
+        ten = [{"title": "release regression", "message": f"FAIL: test_{i}"} for i in range(ci_runs.ANNOTATION_CAP)]
+        notes = list(ten)
+        fetch = lambda url: self.JOBS if url.endswith("/jobs") else notes  # noqa: E731
+        self.assertTrue(ci_runs.failing_tests(7, "o/r", fetch)[-1].startswith("INCOMPLETE:"))
+        notes = ten[:9]
+        self.assertFalse(any("INCOMPLETE" in n for n in ci_runs.failing_tests(7, "o/r", fetch)))
+        notes = ten + [{"title": "failed suites", "message": "2 failed; scripts/test_a.py; framework/scripts/test_b.py"}]
+        names = ci_runs.failing_tests(7, "o/r", fetch)
+        self.assertEqual(names[:2], ["failed suite: scripts/test_a.py", "failed suite: framework/scripts/test_b.py"])
+        self.assertFalse(any("INCOMPLETE" in n for n in names))
+
     def test_a_red_run_without_a_regression_annotation_says_so(self):
         red = dict(run(5, conclusion="failure"), id=5)
         empty = lambda url: self.JOBS if url.endswith("/jobs") else [{"title": "", "message": "x"}]  # noqa: E731

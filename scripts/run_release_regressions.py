@@ -386,6 +386,18 @@ def format_timing_annotation(durations: list[tuple[str, float]], environ, top: i
     return ["::notice title=suite time::" + "; ".join(parts)]
 
 
+def format_failed_annotation(failed: list[str], environ) -> list[str]:
+    """One GitHub `::notice` line naming EVERY failed suite, only inside Actions.
+
+    GitHub keeps 10 error annotations per step, so the workflow's repeated failure lines are cut without saying so. 2026-12-07: four
+    suites were repaired from a list of ten lines, "one red left" was reported, and the next run showed three failures of a fifth suite.
+    """
+    if environ.get("GITHUB_ACTIONS") != "true" or not failed:
+        return []
+    names = sorted(set(failed))
+    return [f"::notice title=failed suites::{len(names)} failed; " + "; ".join(names)]
+
+
 def print_timing_annotation(durations: list[tuple[str, float]]) -> None:
     """Printed LAST: the workflow shows only the tail of the log, and a command line it does not show is no annotation."""
     sys.stderr.flush()
@@ -693,6 +705,9 @@ def main() -> int:
             print(f"NOT VERIFIED IN THIS RUN ({len(skips)} skipped):", file=sys.stderr)
             for line in format_success_verdict(len(selected), skips)[1:]:
                 print(line, file=sys.stderr)
+        sys.stderr.flush()
+        for line in format_failed_annotation([f[0] for f in failures] + [w[0] for w in writers], os.environ):
+            print(line, flush=True)
         print_timing_annotation(durations)
         return 1
     for line in format_success_verdict(len(selected), skips):

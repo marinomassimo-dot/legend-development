@@ -106,6 +106,14 @@ class VerdictFormattingTests(unittest.TestCase):
         self.assertEqual([line.split()[-1] for line in lines[1:]], ["b.py", "c.py"])
         self.assertEqual(runner.format_timing_summary([]), [])
 
+    def test_the_failed_suite_annotation_names_every_one_in_one_line(self) -> None:
+        failed = [f"scripts/test_{i:02d}.py" for i in range(14)]
+        self.assertEqual(runner.format_failed_annotation(failed, {}), [])
+        self.assertEqual(runner.format_failed_annotation([], {"GITHUB_ACTIONS": "true"}), [])
+        line, = runner.format_failed_annotation(failed + failed[:2], {"GITHUB_ACTIONS": "true"})
+        self.assertTrue(line.startswith("::notice title=failed suites::14 failed; "))
+        self.assertTrue(all(name in line for name in failed))
+
     def test_the_timing_annotation_is_one_line_and_only_inside_actions(self) -> None:
         durations = [("a.py", 1.0), ("b.py", 30.4), ("c.py", 2.5)]
         self.assertEqual(runner.format_timing_annotation(durations, {}), [])
