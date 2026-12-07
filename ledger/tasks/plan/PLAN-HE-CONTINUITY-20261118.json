@@ -1997,12 +1997,12 @@
      "owner": "plan",
      "source": "ADV message 2026-12-07 after fe313b867, decisions 1 and 2",
      "accepted_at": "2026-12-07T14:19:42Z",
-     "blocker": "note and 'mom' landed; the atlas-page widening is held: it moves the page offsets and the fixed windows then catch a linkage word and both alleles of two unrelated records. ADV chooses: reword one word at discovery_ledger_current.md:1480, or change the windows of generated pages",
+     "blocker": "ADV chose A: IT_52 checks the source, picks the faithful wording at discovery_ledger_current.md:1480, lands it and sends the SHA; then HE lands the held widening (job 5b9f130f tmp, held_pages_widening.patch)",
      "unblock_when": {
       "path": "disease-models/wwox/research/drug_repurposing/checkpoint_he_20261120/ADV_CHOICE_ATLAS_WINDOW_20261207.md",
       "contains": "CHOICE:"
      },
-     "updated_at": "2026-12-07T14:33:59Z"
+     "updated_at": "2026-12-07T14:39:17Z"
     },
     {
      "step": "2026-12-07 atlas build as a landing check only when the gate or graph_curator changes; report the measured extra time of the first landing that runs it",
@@ -2012,6 +2012,15 @@
      "accepted_at": "2026-12-07T14:19:42Z",
      "evidence": "1dea7004d on main: first landing ran pages.py --check, PASS in 109 s; suites wall 113 s against 88 s for the next longest suite (about 25 s extra); selected only for the gate or graph_curator",
      "updated_at": "2026-12-07T14:36:52Z"
+    },
+    {
+     "step": "2026-12-07 design note (no code edit): judging generated pages record by record instead of fixed 1400-character windows: what it catches and loses, cost, how the alignment fragility shows",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after 1dea7004d",
+     "accepted_at": "2026-12-07T14:39:17Z",
+     "evidence": "checkpoint_he_20261120/HE_GENERATED_PAGE_WINDOWS_DESIGN_20261207.md; no code edit",
+     "updated_at": "2026-12-07T14:40:24Z"
     }
    ]
   }
@@ -3568,6 +3577,13 @@
    "at": "2026-12-07T14:19:42Z",
    "source": "ADV message 2026-12-07 after fe313b867, decision 3",
    "step_sha256": "1fc1ba7e2abf",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T14:39:17Z",
+   "source": "ADV message 2026-12-07 after 1dea7004d",
+   "step_sha256": "5059122bb823",
    "reopened_block": false,
    "authorised_by": null
   }
