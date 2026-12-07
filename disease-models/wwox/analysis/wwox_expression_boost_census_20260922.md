@@ -75,8 +75,8 @@ exactly this test to every agent class below.
 ### 1.4 · The anti-miR arm, already closed twice on two different grounds
 
 - `therapeutic_hypotheses_ledger_current.md:231` — `HYP-20260709-03` (anti-miR-153):
-  🔴 **Red.** “miR-153 has many other documented targets (PTEN, AKT), so an antagomiR has
-  pleiotropic effects.” It remains an example that **demonstrates the principle**.
+  🔴 **Red.** “The effect lacks WWOX specificity. miR-153 has many other documented targets (PTEN, AKT),
+  so an antagomiR has pleiotropic effects.” It remains a **proof of principle** without nominating the compound.
 - `discovery_ledger_current.md:1815` — `DL-MECH-069b`, on the miR-186-5p site, translated.
   > **Why an antagomiR lacks support for this genotype.** Relieving repression … can increase
   > output only from an allele that produces an mRNA with the 3′UTR … the identified concern is
@@ -90,7 +90,8 @@ It survives today's withdrawal intact, and it now applies to *both* alleles rath
 
 - `discovery_ledger_current.md:96` — `DL-MOL-004`, “dCas9-VPR/CRISPRa at the WWOX promoter and
   small-molecule **WWOX agonism** (toosendanin/TSN as a research tool).” The accompanying caveat
-  describes TSN as an oncology research tool used to test whether WWOX can be increased pharmacologically.
+  describes TSN as an oncology research tool without pediatric drug use, cited here only to test whether
+  WWOX can be increased pharmacologically.
 - `downstream_wwox_independent_rescue_census_20260921.md:79` — Toosendanin, PMID 34015398:
   *"hepatocellular carcinoma lines — ❌ **WWOX is being induced** … **NOT TRANSFERABLE** … **Category
   error for WOREE.** An agent that works by raising WWOX has nothing to raise in a null"*.
@@ -240,7 +241,8 @@ tumour suppressor by a non-significant margin, is a risk profile no reading of t
 
 `HYP-20260709-02` records this assessment.
 
-> 🟡 **Yellow for proteotoxic risk.** … Increasing synthesis of an unstable protein
+> 🟡 **Yellow for proteotoxic risk.** The concern here is protein stability rather than organ toxicity.
+> … Increasing synthesis of an unstable protein
 > (ΔΔG +1.51 kcal/mol) in a neuron can have a neutral or **harmful** effect. …
 > **The aim is to restore physiological function within its normal range.**
 
@@ -450,3 +452,5 @@ unreachable in this act. Everything above is from PubMed and the committed tree.
 
 *End of census. Scientist R, 2026-09-22. No canonical file was edited; no BATCH_COMMIT was run.*
 *Not medical advice.*
+
+*The exact source-language wording is preserved in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/wwox_expression_boost_census_20260922.md).*

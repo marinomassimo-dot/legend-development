@@ -85,7 +85,7 @@ threshold · `DESCRIPTIVELY DIFFERENT` = asserted difference, no test reported o
 | R18 | same | 150–280 d, n = 5/group | **Cerebellar RNA-seq** | Enrichment for *"cerebellar dysfunction"* and movement-disorder gene sets | 🔴 NO | 🟡 region-resolved transcriptome | 🔴 **An enrichment label is an annotation, not a measurement of cerebellar function.** The paper's *"severe cerebellar dysfunction"* rests on histology + transcriptome, **never** on a physiological or cerebellum-specific behavioural readout |
 | R19 | **Mouse `Wwox^gt/gt` hypomorph**, `PMID 17823927` | lifespan | Lifespan, testis histology, fertility, B-cell lymphoma incidence | — | 🔴 NO | 🔴 **NO — no neurological or motor phenotyping is reported at all** | **NOT TESTED.** 🔴 See § 1.3 — the brief's hard constraint, verified |
 | R20 | **Rat `lde/lde`** (exon-9 13-bp frameshift), `PMID 19500159` / `PMID 17803050` | 21–33 d | **EEG**, 8 channels (4 unipolar, 4 bipolar) | Interictal spikes on **bipolar occipital leads**; audiogenic seizures 19/20 = 95 % (females only) | 🔴 NO | 🔴 **NO — scalp/cortical montage, no cerebellar lead** | **FORMALLY COMPARED** for seizures (0/14 controls). Cerebellum: **NOT TESTED** |
-| R21 | same | — | *"Ataxic gait"*, 95 % of mutants vs 0 % of controls | **Observational, unblinded**, scored inside the *"Observation of epilepsy"* section | 🔴 NO | 🔴 NO | 🔴 Repo audit, verbatim: *"non sono stati eseguiti test motori quantitativi (rotarod, footprint, analisi cinematica)"*. **DESCRIPTIVELY DIFFERENT** |
+| R21 | same | — | *"Ataxic gait"*, 95 % of mutants vs 0 % of controls | **Observational, unblinded**, scored inside the *"Observation of epilepsy"* section | 🔴 NO | 🔴 NO | 🔴 Repository audit, translated: *"No quantitative motor tests were performed (rotarod, footprint, kinematic analysis)"*. **DESCRIPTIVELY DIFFERENT** |
 | R22 | same | perinatal / immature | `PMID 31340538` — **cerebral cortex** neurite growth, oligodendrocyte and glial counts | — | 🔴 NO | 🔴 **NO — cortex, and anatomical** | Not a functional measurement and not cerebellar |
 | R23 | **Mouse `Wwox^+/−`** | 3 weeks / P13–17 | Rotarod, footprint, clasping (R1–R3); slice LFP (R6) | — | 🔴 NO | 🔴 NO | Motor battery **all ns**; Tc-MEP latency `p < 0.05` with normal amplitude; 4/23 S-HT slices burst vs 0/11 S-WT. A subclinical **forebrain** network phenotype. Cerebellum: **NOT TESTED** |
 
@@ -564,3 +564,5 @@ supplements**, so every negative in §1 is bounded to the served surface.
 
 **No row is canonical; none is proposed for `BATCH_COMMIT`.** The `Pcp2`-Cre × `Wwox^fl/fl` cross
 needed for necessity is correctly listed under what this experiment **cannot** settle.
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/cerebellar_functional_readout_census_20260922.md).*

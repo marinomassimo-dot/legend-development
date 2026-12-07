@@ -66,7 +66,7 @@ own key registered, or reuse the system one.
 ## 4 · Sequence for the same host
 
 ```bash
-# come root, dopo aver creato l'utente desktop
+# As root, after creating the desktop user
 install -d -o desktop -g desktop /home/desktop/legend-development
 cp -a  /root/legend-development/.           /home/desktop/legend-development/
 cp -a  /root/.claude/projects/-root-legend-development \
@@ -148,9 +148,9 @@ As the desktop user, from the new project directory:
 
 ```bash
 cd /home/desktop/legend-development
-ls ~/.claude/projects/-home-desktop-legend-development/*.jsonl   # 1. i file sono al loro posto
-claude --resume                                                  # 2. il picker le elenca
-claude --resume 3e1bc608-80c5-4c1c-a5a3-3c4da9b68c75             # 3. si apre per id
+ls ~/.claude/projects/-home-desktop-legend-development/*.jsonl   # 1. Confirm the files are in place
+claude --resume                                                  # 2. The picker lists the sessions
+claude --resume 3e1bc608-80c5-4c1c-a5a3-3c4da9b68c75             # 3. Open the session by ID
 ```
 
 | Step | What it proves | Required outcome |

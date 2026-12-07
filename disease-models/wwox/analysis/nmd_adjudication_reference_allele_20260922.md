@@ -65,9 +65,9 @@ were degraded"* (`CC-20260922-SPLICE-ARM-01` §2). Here it was not caught.
 `DL-MECH-045` was written on **2026-07-10** — **one day after** line 216 — and its entire point is
 the opposite conclusion:
 
-> *"la sorveglianza NMD degrada i trascritti con codone di stop prematuro **solo se il PTC si trova
-> a monte dell'ultima giunzione esone-esone** (regola dei ~50-55 nt). Tutti gli esiti plausibili di
-> questa variante … collocano il PTC **a valle dell'ultima giunzione**. → **NMD-escape**"*
+> *"NMD surveillance degrades transcripts with a premature stop codon **only if the PTC is
+> upstream of the last exon–exon junction** (the ~50-55 nt rule). All plausible outcomes for
+> this variant … place the PTC **downstream of the last junction**. → **NMD-escape**"*
 
 **Line 216 was never updated.** The two contradicting loci named in the brief —
 `paper_registry_current.md:6469` and `:6535` — are both **downstream restatements of `DL-MECH-045`**,
@@ -566,3 +566,5 @@ retrieval — currently blocked at CONNECT.
 ---
 
 **END OF DOCUMENT — complete run.**
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/nmd_adjudication_reference_allele_20260922.md).*
