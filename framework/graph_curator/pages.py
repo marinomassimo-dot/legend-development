@@ -135,6 +135,11 @@ def evidence_files(out, graph):
             }
             for paper_id in {":".join(ident.split(":")[:2]) for ident in (a, b)}:
                 contrasts[paper_id].append(edge)
+    publisher_sources = {}
+    for node in graph["nodes"].values():
+        source = node["details"].get("decision_evidence", {}).get("source", {})
+        if source.get("locator"):
+            publisher_sources[source["locator"]] = source
     for paper in graph["nodes"].values():
         if paper["kind"] != "paper evidence" or not re.fullmatch(
             r"PMID:\d{6,9}", paper["id"]
@@ -142,7 +147,7 @@ def evidence_files(out, graph):
             continue
         number = paper["id"].split(":")[1]
         locators = [
-            locate(graph["nodes"][node], source_url(graph["nodes"][node]))
+            locate(graph["nodes"][node], source_url(graph["nodes"][node]), publisher_sources.get(node))
             for node in dict.fromkeys(by_paper[paper["id"]])
         ]
         details = "fonti/PMID" + number + "-passaggi.json"
@@ -340,7 +345,9 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                             "qualified",
                             "barrier",
                             "decision",
+                            "decision_evidence",
                         )
+                        if field in row
                     }
                     for goal, row in rows.items()
                 },
