@@ -2063,10 +2063,12 @@
     },
     {
      "step": "2026-12-07 privacy stage 5.1: the cDNA name of the missense reference allele as a recognised form, counted on the tree first",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 1",
-     "accepted_at": "2026-12-07T17:53:04Z"
+     "accepted_at": "2026-12-07T17:53:04Z",
+     "evidence": "04b031221 on main, gate PASS: tree BLOCK 0, REVIEW 198 -> 200, shareable pages nothing new",
+     "updated_at": "2026-12-07T18:03:51Z"
     },
     {
      "step": "2026-12-07 privacy stage 5.2: at landing, show only the REVIEWs on lines added by the pushed commits (counts, file:line, code; never hit text)",

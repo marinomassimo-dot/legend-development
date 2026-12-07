@@ -31,7 +31,7 @@ sys.path.insert(0, str(ROOT / "framework/scripts"))
 import scientific_graph as science
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from public_release_gate import WIDENED, scan_privacy_and_secrets
+from public_release_gate import WIDENED, privacy_processes, scan_privacy_split
 
 PARENTAL = WIDENED.parent      # a note, label or detail that names a parent is not published
 
@@ -667,7 +667,7 @@ def build(root, out):
     )
     add_revision_notice(out / "verifiche.html", out, state["revision"])
     findings = []
-    scan_privacy_and_secrets(out, findings)
+    scan_privacy_split(out, findings, privacy_processes())
     blocks = [(f.code, f.path) for f in findings if f.severity == "BLOCK"]
     if blocks:
         raise ValueError(f"Public atlas release check: {blocks}")
