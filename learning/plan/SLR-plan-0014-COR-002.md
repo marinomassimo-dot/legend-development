@@ -31,8 +31,8 @@ LEARNING_INDEX artefacts, enumerated across every branch in the repository
 
 governance/ANNEX_INDEX.md line 75   | `LEARNING_INDEX` | E.2 | pending |
                                     the governance's own word for it, not an inference
-body §15 line 266                   "Prima di filare: consultare il LEARNING_INDEX —
-                                     simile esistente → conferma con classe, non duplicato."
+body §15 line 266                   "Consult the LEARNING_INDEX before filing. For a similar entry,
+                                     record a confirmation with its class."
 ACTIVE_LESSONS                      also absent — 0 paths, and CLAUDE.md says so in terms
 ```
 

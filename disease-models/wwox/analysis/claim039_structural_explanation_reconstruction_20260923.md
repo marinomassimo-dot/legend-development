@@ -81,7 +81,7 @@ statement about its **caption or running text**, never about pixels.
 | **B2** | The 2019 histology block *"spans the whole length of the hippocampus"*; males only; n ≥ 3 + 3; PND 5/10/15/21; no blinding; no motor test | same file `:374-398` § 6.2 | 🔴 **NO.** Verified first-hand, **and extended** — see § 2.2 |
 | **B3** | The allele × cerebellar-evidence matrix — which allele had its cerebellum sectioned, assayed, Purkinje-marked | `cerebellar_measurement_census_20260922.md:360-388` § 4.3 | 🔴 **NOT REBUILT.** Cited as it stands |
 | **B4** | The `A-f4` split: Q1 (is the cerebellum damaged) ≠ Q2 (does the vector reach Purkinje cells); `lde/lde` sits in **Q4**, blocked by an unnamed custody question at Nippon Veterinary and Life Science University, `HUMAN_REQUIRED` | same file `:539-561` § 6.2 | 🔴 **NOT REMADE.** Cited |
-| **B5** | CLAIM 039 **already carries** the `LIGHT_MICROSCOPY_FLOOR` premise, the 32-locator parameter blank, the P1 foliation counter-evidence and *"il silenzio a 28 giorni non è mai stato evidenza di normalità cerebellare"* | `claim_registry_current.md:726`; audited `cerebellar_measurement_census_20260922.md:531` | 🔴 **NO.** I propose **no defect** on those limbs |
+| **B5** | CLAIM 039 **already carries** the `LIGHT_MICROSCOPY_FLOOR` premise, the 32-locator parameter blank, the P1 foliation counter-evidence and *"the 28-day finding left cerebellar normality unestablished"* | `claim_registry_current.md:726`; audited `cerebellar_measurement_census_20260922.md:531` | 🔴 **NO.** I propose **no defect** on those limbs |
 | **B6** | The 2019 read's own dossier and its 11-locator manifest | `research/fulltext_dossiers/PMID31340538.md`; `research/deepdive_manifests/PMID31340538.json` | 🔴 **NO** — but see § 2.1c, where their **contents decide the propagation question** |
 | **B7** | The propagation-defect pattern: CLAIM 016 (lithium arm not genotype-specific, `:302`), CLAIM 039 limb (b) (the P1 foliation locator never captured, `:726`) | `claim_registry_current.md` | 🔴 **NO.** Counted, not re-derived |
 | **B8** | Tochigi 2019's modal audit — *"axon-first explanation is explicitly modal"*, *"oligodendrocyte-first explanation is indicative"* | `wwox_myelin_oligodendrocyte_census_20260921.md:367-375` | 🔴 **NO.** Cited, and **§ 2.7 adds the point it misses** |
@@ -418,37 +418,37 @@ claim and this is an Operator decision.** If the Operator authorises it, the cha
 candidate and a `BATCH_COMMIT`, not here.
 
 ⚠️ **My recommendation is DELIBERATELY MINIMAL, and it is NOT the edit the overnight finding invites.**
-The finding *feels* like it should soften *"non ha spiegazione strutturale"*. It should not: that clause is
-**true of PAPER 059** and the sentence already says *"in questo paper"*. The defect is **incompleteness as a
+The finding *feels* like it should soften *"leaves the structural basis unresolved"*. It should not: that clause is
+**true of PAPER 059** and the sentence already says *"in this paper"*. The defect is **incompleteness as a
 statement about the state of knowledge**, and the honest repair is an **addition** that is itself
 **restrictive**, because what exists is not a cerebellar explanation.
 
 ### EDIT 1 — scope-guard on the opening clause (additive; nothing deleted)
 
-**BEFORE** (exact string, `claim_registry_current.md` CLAIM 039, `Evidence boundary`, opening):
+**BEFORE** (English rendering, `claim_registry_current.md` CLAIM 039, `Evidence boundary`, opening):
 
 ```
-**Evidence boundary:** L'atassia **non ha spiegazione strutturale** in questo paper: il cervelletto è istologicamente indenne e nessun'altra regione, oltre a ippocampo e amigdala, mostra alterazioni al microscopio ottico.
+**Evidence boundary:** The paper **leaves the structural basis of ataxia unresolved**. It reports intact cerebellar histology under light microscopy and changes confined to the hippocampus and amygdala.
 ```
 
-**AFTER** (exact string proposed):
+**AFTER** (proposed wording in English):
 
 ```
-**Evidence boundary:** L'atassia **non ha spiegazione strutturale** in questo paper: il cervelletto è istologicamente indenne e nessun'altra regione, oltre a ippocampo e amigdala, mostra alterazioni al microscopio ottico. ⚠️ **La clausola vale di [[paper_registry_current#PAPER 059]] e non dello stato delle conoscenze**: un'attribuzione strutturale pubblicata esiste, è **extra-cerebellare** ed è `IPOTESI` — limb (d).
+**Evidence boundary:** The paper **leaves the structural basis of ataxia unresolved**. It reports intact cerebellar histology under light microscopy and changes confined to the hippocampus and amygdala. ⚠️ **This clause applies to [[paper_registry_current#PAPER 059]]**. A published structural explanation exists as an **extracerebellar** `IPOTESI` — limb (d).
 ```
 
 ### EDIT 2 — insert a new limb (d) immediately before the `REVIVAL_TRIGGER` sentence
 
-**INSERTION ANCHOR** (exact string; the new text goes **immediately before** it, nothing deleted):
+**INSERTION ANCHOR** (English rendering):
 
 ```
-🔴 **Nessuna delle due, né insieme, stabilisce una relazione causale fra cervelletto e fenotipo funzionale.** `REVIVAL_TRIGGER`:
+🔴 **The observations, individually or together, leave a causal link between the cerebellum and the functional phenotype unestablished.** `REVIVAL_TRIGGER`:
 ```
 
-**TEXT TO INSERT** (exact string proposed):
+**TEXT TO INSERT** (proposed wording in English):
 
 ```
-(d) 🔴 **Narrowing 2026-09-23 — esiste UNA attribuzione strutturale pubblicata, ed è EXTRA-CEREBELLARE e `IPOTESI`.** [[paper_registry_current#PAPER 021]] (Tochigi 2019, PMID 31340538 / PMC6678113, CC BY) scrive in Discussion, verbatim: *"In `lde/lde` rats, epileptic seizures and ataxic gait occur after PND 16 […]. Such neurological defects have been reported in several mutant animals showing hypomyelination […]. Therefore, part of the phenotype of `lde/lde` rats is associated with hypomyelination, accompanied by a reduced number of mature oligodendrocytes."* ⚠️ **Non è un DATO, non riguarda il cervelletto e non spiega l'atassia.** (i) Verbo *"is associated with"*, quantificatore *"part of the phenotype"*, e **premessa portante un'analogia con altri mutanti ipomielinizzanti** — non una misura: `PREMISE: ANALOGY_TO_OTHER_MUTANTS`. (ii) **In quel paper l'atassia non è misurata**: entra solo come citazione di letteratura in Introduzione; nei Methods non esiste alcun test motorio, comportamentale o elettrofisiologico. **Nessun animale ha avuto misurati insieme mielina e andatura.** (iii) 🔴 **Il blocco istologico non contiene cervelletto**: Methods § 4.3, *"sectioning into 5-µm-thick sequential coronal sections spanning the whole length of the hippocampus"*. Ogni misura MBP/CNP/APC è **corteccia cerebrale e corpo calloso**; il western che nomina il cervelletto è sui **normali**, mentre nel mutante il blot è *"the whole brain and cerebral cortex"*. (iv) Parametri: **solo maschi**, *"At least three affected and three normal males"*, PND 5/10/15/21, **nessuna dichiarazione di cecità**, nessuna randomizzazione, t-test non corretti, cucciolata ridotta a <5 per favorire la sopravvivenza dei mutanti. (v) 🔴 **`NEVER MEASURED`: nessuna misura di conduzione nervosa, EMG, g-ratio, microscopia elettronica, rotarod, footprint o balance-beam esiste in TUTTA la letteratura WWOX** — censimento PubMed 2026-09-23, query dedicata → **3 record, tutti e tre falsi positivi su "electron microscopy"** (PMID 40006511, 33300063, 15664696). (vi) **L'attribuzione non è mai stata ripetuta, nemmeno in casa:** [[paper_registry_current#PAPER 020]] (Iacomino 2020), che ha Tochigi e Suzuki fra gli autori, nomina l'andatura atassica e cita Tochigi 2019 **per la sola ipomielinizzazione**, in frasi adiacenti, **senza unirle**. ⇒ **La clausola «non ha spiegazione strutturale» resta vera di PAPER 059; come affermazione sullo stato delle conoscenze è incompleta, ma ciò che esiste è un'ipotesi ipomielinizzante di PROSENCEFALO, non una spiegazione cerebellare, e non sposta di un passo la domanda anatomica di questa claim.**
+(d) 🔴 **Narrowing 2026-09-23 — ONE published structural explanation exists. It concerns a region outside the cerebellum and remains an `IPOTESI`.** [[paper_registry_current#PAPER 021]] (Tochigi 2019, PMID 31340538 / PMC6678113, CC BY) states in the Discussion: *"In `lde/lde` rats, epileptic seizures and ataxic gait occur after PND 16 […]. Such neurological defects have been reported in several mutant animals showing hypomyelination […]. Therefore, part of the phenotype of `lde/lde` rats is associated with hypomyelination, accompanied by a reduced number of mature oligodendrocytes."* ⚠️ **This hypothesis concerns a region outside the cerebellum and leaves ataxia unexplained.** (i) The phrases *"is associated with"* and *"part of the phenotype"* limit the claim. Its underlying premise is analogy with other hypomyelinating mutants, recorded as `PREMISE: ANALOGY_TO_OTHER_MUTANTS`. (ii) The paper cites ataxia only from the literature in the Introduction. The Methods contain no motor, behavioral or electrophysiological tests. **Myelin and gait were never measured in the same animal.** (iii) 🔴 **The histology block excludes the cerebellum.** Methods § 4.3 describes *"sectioning into 5-µm-thick sequential coronal sections spanning the whole length of the hippocampus"*. All MBP/CNP/APC measures concern cerebral cortex and corpus callosum. The western blot reference to cerebellum concerns controls, while the mutant blot used *"the whole brain and cerebral cortex"*. (iv) Design: **males only**, *"At least three affected and three normal males"*, PND 5/10/15/21, no stated blinding, no randomization, uncorrected t-tests, and litter size reduced to <5 to promote mutant survival. (v) 🔴 **`NEVER MEASURED` in the WWOX corpus surveyed:** nerve conduction, EMG, g-ratio, electron microscopy, rotarod, footprint or balance beam. The dedicated 2026-09-23 PubMed query returned **3 records, all false positives for "electron microscopy"** (PMID 40006511, 33300063, 15664696). (vi) **The authors did not repeat the attribution.** [[paper_registry_current#PAPER 020]] (Iacomino 2020), with Tochigi and Suzuki as coauthors, cites Tochigi 2019 for hypomyelination alone. Ataxic gait appears in an adjacent sentence without a causal link. ⇒ **PAPER 059 still leaves the structural basis unresolved. The additional literature proposes a forebrain hypomyelination hypothesis and leaves the anatomical question of cerebellar involvement open.**
 ```
 
 ### EDIT 3 — wikilinks
@@ -468,9 +468,9 @@ statement about the state of knowledge**, and the honest repair is an **addition
 ### 🔴 WHAT I EXPLICITLY DO **NOT** PROPOSE
 
 - ❌ **No change to `Status` (`in observation`), `Type` (`DATO`), `Transferability` (`T3`),
-  `clinical relevance` (`INDIRECT`) or `Impact on Working Model` (`nessun cambio BLOCCO 1`).** Nothing here
+  `clinical relevance` (`INDIRECT`) or `Impact on Working Model` (`BLOCK 1 unchanged`).** Nothing here
   moves any of them.
-- ❌ **No deletion of the clause *"non ha spiegazione strutturale"*.** It is true of its paper.
+- ❌ **No deletion of the clause *"leaves the structural basis unresolved"*.** It is true of its paper.
 - ❌ **No change to the existing `REVIVAL_TRIGGER`.** Limb (d) does **not** satisfy it: a forebrain myelin
   association is neither a quantitative cerebellar endpoint nor a motor battery. The trigger stays armed.
 - ❌ **No change to CLAIM 037, CLAIM 038, CLAIM 016, PAPER 020, PAPER 021, the working model, the discovery

@@ -809,8 +809,7 @@ Plan has no such branch and inventing one would be a governed change. So the con
 
 **The rule, at source.** Body §15: *"Ogni sessione significativa MUST chiudersi con Session
 Learning Review."* — the trigger is **session closure**, not review submission. Annex E.6 gives
-the record's schema and its persistence route: *"Persistenza: `WORK_COMMIT` alla granularità delle
-milestone (A.7)."* P5.1 classifies the destination: *"`learning/` is CONTENT — by intent, not by
+the record's schema and its persistence route: *"Persist via `WORK_COMMIT` at milestone granularity (A.7)."* P5.1 classifies the destination: *"`learning/` is CONTENT — by intent, not by
 omission … they therefore belong to the content domain and **must** move the candidate hash when
 they change."* And Annex D.2: *"ogni approvazione si lega a `CANDIDATE_CONTENT_HASH + BASE_HEAD`;
 qualsiasi modifica materiale le invalida."*
