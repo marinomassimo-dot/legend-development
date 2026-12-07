@@ -1339,5 +1339,63 @@ class SideScanTests(unittest.TestCase):
         self.assert_gone(pidfile)
 
 
+class ReadmePrivacyContradictionTests(unittest.TestCase):
+    """The README rule reads one file at a time and tries the marker pattern only where it can begin: both must answer
+    exactly as one search over the joined texts. This file is gate-internal, so the markers below are not findings."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        spec = importlib.util.spec_from_file_location("gate_readme_rule", Path(__file__).with_name("public_release_gate.py"))
+        cls.g = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = cls.g
+        spec.loader.exec_module(cls.g)
+
+    MARKERS = ("NG-123456", "NG12345", "Allele Materno", "ALLELE PATERNO", "maternal c.1057-2A>G", "Maternal\n\n c.1057-2a>g",
+               "paternal Q230P", "PATERNAL\tp.gln230pro", "the proband received folinate", "The Proband\n" + "x" * 190 + " mg/kg",
+               "the proband had patient cells", "\u017f then the proband took folinato")
+    NOT_MARKERS = ("xNG123456", "\u017fNG123456", "NG1234", "NG123456a", "ng-123456", "allele  materno", "maternal c.1057",
+                   "paternal  Q230", "the proband " + "x" * 201 + "folinate", "the probands", "a maternal allele", "")
+
+    def test_the_anchored_search_agrees_with_one_search(self) -> None:
+        pattern = self.g.PATIENT_MARKERS
+        for body in (*self.MARKERS, *self.NOT_MARKERS):
+            for text in (body, f"intro {body} outro", f"\u0130 {body}", f"the proband and NG0 first, then {body}"):
+                with self.subTest(text=text[:60]):
+                    self.assertEqual(pattern.search(text) is not None, self.g.has_patient_marker(text))
+        self.assertTrue(all(pattern.search(m) for m in self.MARKERS), "a positive control stopped being one")
+        self.assertFalse(any(pattern.search(m) for m in self.NOT_MARKERS), "a negative control stopped being one")
+
+    def test_reading_file_by_file_agrees_with_the_joined_text(self) -> None:
+        claim = "This repository contains no patient clinical record."
+        filler = "w" * (3 * self.g.MARKER_SEAM)
+        cases = [
+            [claim, "NG-123456"], ["NG-123456", claim], [claim, "nothing"], ["NG-123456"],
+            [claim, filler + " the proband", "got folinate"], [claim, "maternal", "c.1057-2A>G"], [claim, "the proband", "", "x", "mg/kg"],
+            [claim, filler, "NG-123456"], [claim, filler + "xNG123456"], [claim, "x" + "NG123456" + "y" * (self.g.MARKER_SEAM - 8), "tail"],
+            [claim, "the proband " + filler, "folinate"], ["contains no", "patient clinical record", "NG-123456"],
+        ]
+        seen = set()
+        for texts in cases:
+            joined = "\n".join(texts)
+            whole = bool(self.g.NO_PATIENT_CLAIM.search(joined) and self.g.PATIENT_MARKERS.search(joined))
+            seen.add(whole)
+            with self.subTest(texts=[t[:30] for t in texts]):
+                self.assertEqual(whole, self.g.claim_and_markers(iter(texts)))
+        self.assertEqual({True, False}, seen)
+
+    def test_the_gate_still_blocks_a_claim_beside_a_marker_in_two_files(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary).resolve()
+            (root / "README.md").write_text("No patient is referenced here.\n")
+            (root / "notes.md").write_text("Reference " + "NG" + "-123456 was used.\n")
+            findings: list = []
+            self.g.scan_readme_consistency(root, findings)
+            self.assertIn("README_PRIVACY_CONTRADICTION", [f.code for f in findings])
+            (root / "notes.md").write_text("Nothing here.\n")
+            findings = []
+            self.g.scan_readme_consistency(root, findings)
+            self.assertNotIn("README_PRIVACY_CONTRADICTION", [f.code for f in findings])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
