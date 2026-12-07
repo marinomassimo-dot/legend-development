@@ -289,7 +289,7 @@ Every stage above already has a named home. **Nothing in this chain is a new com
 C.2 fixes four values and defines the first one narrowly:
 
 ```
-CONFIRMED   "nessun difetto rilevato dato l'evidence bundle disponibile", esplicitamente NON "vero"
+CONFIRMED   "no defect found in the available evidence bundle", explicitly does not mean "true"
 WEAKENED    the object survives, with less support than claimed
 REFINED     the object survives, reformulated (+ REFINED_FORMULATION, mandatory)
 REFUTED     the object does not survive
@@ -418,7 +418,7 @@ carry and least equipped to run.
 `PROPOSED — NOT ADOPTED.` These seven are **not a rubric**. They are a map of criteria that
 already bind, showing where each is owned. Turning them into a scored rubric would be a material
 change to Mirror's review rubric and is barred to Mirror by G.2 and by H.1's row *"Modifica
-rubrica/metodi di Mirror → mai Mirror da solo"*.
+Mirror rubric/methods → Mirror must never decide alone"*.
 
 ---
 
@@ -457,7 +457,7 @@ MEASURED      the one blind protocol this repository has EXECUTED — per-item r
               (INHERITED: ANALYSIS-INDEPENDENT-REVIEW-PROTOCOL-001 § I-2)
 
 MEASURED      reviewer: mirror in 36 of 36 · level: R4 in 30 of 30 · 0 rotations, ever.
-              C.3 requires "rotazione; mai coppie fisse". With one reviewer the constraint is
+              C.3 requires "rotate reviewers and avoid fixed pairs". With one reviewer the constraint is
               satisfied and buys nothing
 ```
 
@@ -478,7 +478,7 @@ G.1   NO_MIRROR = "routine coperta da validator".  A Mirror review that re-runs 
 G.3   REVIEW YIELD: per Ladder level; "yield nullo persistente → rituale → declassare"
       🔴 MEASURED: REVIEW_YIELD — 0 files, 52 refs. The metric that detects ritual review has
          never been computed, and G.3 makes it one of Mirror's two exclusive metrics AND
-         "la fonte esclusiva della futura v3.2"
+         "la exclusive source for the future v3.2"
 ```
 
 **The operative rule is already written and needs no addition:** if Mirror's finding on a class
@@ -493,7 +493,7 @@ Three separate bars, all textual, none enforced at runtime (J.0: *"RBAC enforced
 *"authority matrix testuale + audit + event ledger"*, and the event ledger has 0 objects):
 
 ```
-H.1   Aggiudicazione challenge            → Orchestrator (con rationale)
+H.1   Challenge adjudication            → Orchestrator (with rationale)
 H.1   Spese / MAJOR approval / governance → Operatore
 G / roles  Mirror holds no command over any actor, produces no primary evidence,
            and its review of Orchestrator is "ex post and pattern-based — never a veto before the fact"
@@ -554,7 +554,7 @@ CONTENT       present at scale — FAILURE_PATTERN in 13 of 33 learning records
 🔴 COUPLING   0 of 85 executables read learning/ or reviews/  [control: 26 'def ' in legend_lint.py]
 🔴 LIFECYCLE  both fully-fielded correction memories expire "at Mirror's first coordination
               review"; 0 such artefacts exist; cadence N is unassigned; G.2 bars Mirror from
-              setting it. Annex E.3: "Mai provisional per sempre"
+              setting it. Annex E.3: "Provisional status must end"
 ```
 
 I re-ran the coupling test on this ref with the same shape: **0 of 87** Python files under

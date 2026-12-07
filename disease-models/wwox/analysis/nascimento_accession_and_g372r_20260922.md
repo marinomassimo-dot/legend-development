@@ -369,9 +369,9 @@ bounded**:
 | Quantified | yes, for `P47T` (*"similar amounts"*) | 🔴 **no** — qualitative wording only |
 
 These are **not commensurable**, which the repository already knows and has already written down as
-`FM-014`: *"Abbondanza ≠ funzione, e le misure di abbondanza non sono confrontabili tra loro … la
-regola: quando si costruisce una serie genotipo-fenotipo, verificare che le misure siano la stessa
-misura."* **`FM-014` is the correct governing rule here and it was already in the repository before
+`FM-014`: *"Abundance ≠ function, and these abundance measurements cannot be compared … the
+rule is to check that the measurements represent the same endpoint when building a genotype–phenotype
+series."* **`FM-014` is the correct governing rule here and it was already in the repository before
 today.** What this file adds is that for `G372R` the mismatch is worse than `FM-014` states: one side
 of the comparison is not a measurement at all.
 
@@ -529,3 +529,5 @@ mouse, rat) are kept rigidly separate throughout, and every variant string and i
 file was read from a served source today — **none reconstructed from memory.**
 
 [Update 2026-11-17, CC-20261117-ORCHESTRATOR-P47T-ABUNDANCE-WORDING-01 (IT; wording from the closure note IT56-Q05 of SCI, held files only): where this file says P47T protein is normal or at wild-type amount (lines 388), read "present, similar by the authors' wording, not quantified; folded state and stability untested". "Both protein-normal" becomes "both protein present"; the burial argument is unchanged. The original sentences above are not edited. Nothing else in this file changes.]
+
+*English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/nascimento_accession_and_g372r_20260922.md).*

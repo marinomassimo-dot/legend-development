@@ -4,7 +4,7 @@
   {
    "uid": "H001",
    "class": "A",
-   "why": "Every live element — the retraction of the `sbagliata alla fonte` unit conclusion, the `UNADJUDICATED` unit token, the `UNDETERMINED` creatinine recurrence and CLAIM 030's bounded twelve-axis re-measurement with the OPEN screening boundary — is carried verbatim in the claim records themselves.",
+   "why": "Every live element — the retraction of the `unit wrong in the source` unit conclusion, the `UNADJUDICATED` unit token, the `UNDETERMINED` creatinine recurrence and CLAIM 030's bounded twelve-axis re-measurement with the OPEN screening boundary — is carried verbatim in the claim records themselves.",
    "live_elements": [
     {
      "element": "the unit is `UNADJUDICATED`, not wrong at source",
@@ -12,7 +12,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 038",
-      "quote": "il token dell'unità **NON è aggiudicato**, e questo record non asserisce più che sia sbagliato alla fonte"
+      "quote": "the unit **remains unverified**, and this record retracts the claim that the source unit was wrong"
      }
     },
     {
@@ -21,7 +21,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 038",
-      "quote": "la ricorrenza della creatinina è **`UNDETERMINED`**, non un dato"
+      "quote": "recurrence of the creatinine finding is **`UNDETERMINED`**"
      }
     },
     {
@@ -30,7 +30,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "Se i due accertamenti siano equivalenti NON è decidibile su questo artefatto"
+      "quote": "This artifact leaves equivalence of the two assessments unresolved"
      }
     },
     {
@@ -98,7 +98,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "questa coppia NON DISCRIMINA, e la lettura precedente — che «rafforza» la tesi — invertiva la regola del claim stesso"
+      "quote": "the pairing CANNOT DISTINGUISH THE HYPOTHESES. The earlier reading that it strengthened the hypothesis reversed the claim's own rule"
      }
     },
     {
@@ -107,7 +107,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 038",
-      "quote": "il fattore è lo stesso (**×100**, perché 1 dL = 100 ml"
+      "quote": "the factor is identical (**×100**, because 1 dL = 100 ml"
      }
     },
     {
@@ -116,7 +116,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 025",
-      "quote": "nella coorte ovarica (`n = 228` — **il più numeroso dei cinque strati molecolari**"
+      "quote": "in the ovarian cohort (`n = 228`, **the largest of the five molecular strata**"
      }
     },
     {
@@ -175,7 +175,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 024",
-      "quote": "il dominio WW1 isolato è sufficiente in un pull-down da lisato HEK293, quindi la cooperatività tandem non è richiesta per ogni interazione di WWOX"
+      "quote": "the isolated WW1 domain is sufficient in a HEK293 lysate pull-down, so some WWOX interactions occur without tandem cooperativity"
      }
     },
     {
@@ -184,7 +184,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 037",
-      "quote": "**per asse, perché i tre assi non hanno la stessa evidenza**"
+      "quote": "**by axis, because the three axes have different evidence**"
      }
     },
     {
@@ -193,7 +193,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 004",
-      "quote": "nessuna affermazione della forma «il fenotipo è riscattato» è sostenuta da questo record"
+      "quote": "this record leaves the general claim of phenotype rescue unsupported"
      }
     }
    ]
@@ -218,7 +218,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 033",
-      "quote": "i 75 casi sono **45 null/null, 15 null/missense, 15 missense/missense**"
+      "quote": "the 75 cases comprise **45 null/null, 15 null/missense and 15 missense/missense**"
      }
     },
     {
@@ -227,7 +227,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 025",
-      "quote": "gli autori la dichiarano descrittiva e generatrice di ipotesi, non un raggruppamento prognostico validato"
+      "quote": "the authors describe it as descriptive and hypothesis-generating. Prognostic grouping remains unvalidated."
      }
     },
     {
@@ -504,7 +504,7 @@
      "represented_at": {
       "where": "L",
       "locator": "BLOCK 2 claim mirror row 032",
-      "quote": "conserva alcuni endpoint osservati, ma non definisce una soglia terapeutica del SNC"
+      "quote": "preserves some observed endpoints. The CNS therapeutic threshold remains undefined."
      }
     },
     {
@@ -533,7 +533,7 @@
    "why": "This stacked entry is long but every scientific element in it survives in a current record: the lithium genotype boundary and CLAIM 003's scope, the traced premise chain with its explicit mouse negative, the four claims added in observation, the Tochigi/PND5–21 correction and the withdrawn degradation datum.",
    "live_elements": [
     {
-     "element": "il litio ha soppresso le crisi da PTZ in tutti e tre i genotipi, wild-type incluso",
+     "element": "lithium suppressed PTZ-induced seizures in all three genotypes, including wild type",
      "concerns": "CLAIM 016",
      "represented_at": {
       "where": "C",
@@ -574,7 +574,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 019",
-      "quote": "Gli autori lasciano aperte due alternative: **traduzione compromessa oppure degradazione prematura**"
+      "quote": "The authors leave open **impaired translation or premature degradation**"
      }
     },
     {
@@ -599,7 +599,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 038",
-      "quote": "Nessuna normalizzazione è applicata: la cifra e l'unità sono preservate come stampate"
+      "quote": "the figure and unit are retained as printed, without normalization"
      }
     },
     {
@@ -608,7 +608,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 038",
-      "quote": "i valori sono commensurabili col topo **soltanto** sotto una lettura `mg/dL`"
+      "quote": "the values are commensurable with the mouse only if interpreted as `mg/dL`"
      }
     },
     {
@@ -617,7 +617,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 038",
-      "quote": "la ricorrenza della creatinina è **`UNDETERMINED`**, non un dato"
+      "quote": "recurrence of the creatinine finding is **`UNDETERMINED`**"
      }
     },
     {
@@ -642,7 +642,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "Su questi assi la concordanza è vera **per costruzione** e non porta informazione"
+      "quote": "concordance in these axes follows from their construction and provides no additional information"
      }
     },
     {
@@ -651,7 +651,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "**La neutralità della coppia non dipende da questa misura e non ne ha mai avuto bisogno: segue dalla sola premessa a livello di allele**"
+      "quote": "**The pair's neutrality follows from the allele-level premise alone and is independent of this measurement**"
      }
     },
     {
@@ -660,7 +660,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 002",
-      "quote": "la conclusione di questa nota ne esce **più forte**, non più debole"
+      "quote": "this strengthens the note's conclusion"
      }
     }
    ]
@@ -676,7 +676,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 030",
-      "quote": "e resta **neutra** fra questa tesi e le sue rivali"
+      "quote": "and remains **neutral** between this hypothesis and its alternatives"
      }
     },
     {
@@ -1312,7 +1312,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 019",
-      "quote": "Il DATO è quindi l'endpoint `mRNA normale + proteina non rilevata`, non un meccanismo post-traduzionale"
+      "quote": "the DATO is the endpoint `normal mRNA + protein undetected`. A post-translational mechanism remains unestablished."
      }
     },
     {
@@ -1688,7 +1688,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 037",
-      "quote": "**Non si può quindi affermare l'equivalenza trattato-vs-WT: si può affermare la riduzione.**"
+      "quote": "**The measurement supports a reduction. Equivalence of treated and WT groups remains unestablished.**"
      }
     }
    ]
@@ -1713,7 +1713,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 004",
-      "quote": "nessuna affermazione della forma «il fenotipo è riscattato» è sostenuta da questo record"
+      "quote": "this record leaves the general claim of phenotype rescue unsupported"
      }
     }
    ]
@@ -1729,7 +1729,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 011",
-      "quote": "**questo articolo non contiene alcuna sorveglianza tumorale** — assenza misurata su questo artefatto"
+      "quote": "**Tumor surveillance is absent from this article**, as measured on this artifact"
      }
     },
     {
@@ -1871,7 +1871,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 002",
-      "quote": "Ciò che manca su questo checkout è l’**artefatto**, non la lettura"
+      "quote": "the reading occurred and its **artifact** is missing from this checkout"
      }
     }
    ]
@@ -2181,7 +2181,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 019",
-      "quote": "Gli autori lasciano aperte due alternative: **traduzione compromessa oppure degradazione prematura**"
+      "quote": "The authors leave open **impaired translation or premature degradation**"
      }
     }
    ]
@@ -2267,7 +2267,7 @@
      "represented_at": {
       "where": "C",
       "locator": "CLAIM 019",
-      "quote": "il rescue proteostatico richiede prima prova di turnover accelerato sulla variante esatta"
+      "quote": "proteostasis rescue first requires evidence of accelerated turnover of the exact variant"
      }
     }
    ]

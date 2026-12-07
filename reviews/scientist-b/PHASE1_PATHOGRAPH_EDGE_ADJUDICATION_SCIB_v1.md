@@ -292,7 +292,7 @@ PMID 32000863 re-verified byte-identical to the manifest, and the Wang 2012 XML 
 |---|---|
 | **SOURCE CONCEPT** | CLAIM 035 — *"WWOX is a direct, residue-mapped inhibitor of GSK3β through an Axin-like docking motif in the SDR domain (388–407 / L404); the inhibition is S9-independent and its neuronal output requires Tau"* |
 | **TARGET CONCEPT** | CLAIM 016 — *"GSK3β hyperactivation may contribute to seizure susceptibility in WWOX deficiency"* |
-| **CURRENT REPOSITORY ASSERTION** | `claim_registry_current.md:297`, field `Meccanismo aggiunto (BATCH_20260726_001)`: *"WWOX non è soltanto correlata al livello di GSK3β — ne è un **inibitore fisico diretto**, tramite il motivo di docking Axin-like 388–407/L404 del dominio SDR ([[paper_registry_current#PAPER 056]], [[claim_registry_current#CLAIM 035]])."* Declared reciprocal by the assembler; the reverse direction is a bare `Wikilinks` entry (`:299`). |
+| **CURRENT REPOSITORY ASSERTION** | `claim_registry_current.md:297`, field `Added mechanism (BATCH_20260726_001)`: *"WWOX is a **direct physical inhibitor of GSK3β** via the Axin-like 388–407/L404 docking motif in its SDR domain ([[paper_registry_current#PAPER 056]], [[claim_registry_current#CLAIM 035]])."* Declared reciprocal by the assembler; the reverse direction is a bare `Wikilinks` entry (`:299`). |
 | **PRIMARY SOURCES** | PAPER 056 = Wang *et al.* 2012, *Cell Death Differ* 19:1049–1059, PMID 22193544 · PAPER 019 = Cheng *et al.* 2020, *Acta Neuropathol Commun*, PMID 32000863 |
 | **ARTIFACT IDENTITY** | `PMID22193544_Wang2012_PMC_JATS.xml` sha256 `eb6f568d046f8df831d15e7f8795fcb1d6ac713ec6305f7ded3ad2a330388268` · `PMID32000863_Cheng2020_PMC.xml` sha256 `792b5b29…f00f5` · `40478_2020_883_Fig7_HTML.png` sha256 `ced68a66…62542`, native 1946×1627 |
 
@@ -336,10 +336,10 @@ i.e. PAPER 056 itself.
    are a single-lane pS9 blot with no statistics, and a lithium experiment adjudicated below.
 3. 🔴 **The two arms use incompatible readouts, and nobody in this repository has said so.** Wang
    2012's inhibition is **S9-independent** — the registry records this (`:297`) and CLAIM 035's own
-   `Clinical meaning` draws the consequence for *future* work: *"la de-repressione di GSK3β causata
-   dalla perdita di WWOX sarebbe **invisibile a un western anti-fosfo-S9**, che è il saggio standard
-   — qualunque studio WWOX-DEE che usi pS9 come readout di attività GSK3β produrrà un **falso
-   negativo**."* CLAIM 016's principal molecular evidence **is a pS9 western in a WWOX-deficient
+   `Clinical meaning` draws the consequence for *future* work: *"GSK3β disinhibition caused by loss
+   of WWOX would be **invisible on an anti-phospho-S9 western blot**, the standard assay.
+   A WWOX-DEE study using pS9 to read GSK3β activity would produce a **false
+   negative**."* CLAIM 016's principal molecular evidence **is a pS9 western in a WWOX-deficient
    setting.** If Wang's mechanism holds, the Ser9 dephosphorylation Cheng observes cannot be the
    signature of the lost WWOX brake; it needs a second, unmeasured cause. The warning was written,
    exported (`dismech_export_spec.md`, assertion `035-f`), reviewed — and never turned around and
@@ -426,9 +426,9 @@ belongs to a principle/instance plane the graph does not yet have. See §7 DC-3.
 ### E-030-035 · CLAIM 030 ↔ CLAIM 035
 
 **CURRENT REPOSITORY ASSERTION.** `claim_registry_current.md:637`, CLAIM 035 `Clinical meaning`:
-*"**(1) Un saggio funzionale per gli alleli missense del dominio SDR** — pull-down GSK3β +
-inibizione della chinasi su Tau in vitro — più economico e meglio definito dell'attività
-ossidoreduttasica, il cui substrato fisiologico è ignoto (vedi [[claim_registry_current#CLAIM
+*"**(1) A functional assay for SDR-domain missense alleles** using GSK3β pull-down and
+kinase inhibition on Tau in vitro. It is cheaper and better defined than measuring oxidoreductase
+activity, whose physiological substrate remains unknown (see [[claim_registry_current#CLAIM
 030]])."* One-way, `035 → 030`. Shared paper PAPER 056, via qualifier `030 (supplies the functional
 assay)`.
 
@@ -438,8 +438,7 @@ abundance). It is a good and non-obvious link. It asserts nothing about WWOX cau
 CLAIM 030's subject matter.
 
 Worth recording because it strengthens both endpoints: CLAIM 030's four-allele series is explicitly
-non-commensurable (`Impact on Working Model`: *"le misure di abbondanza confrontate non sono
-commensurabili (WB su fibroblasti per P47T e Q230P; IF su organoidi per G372R)"*), and CLAIM 035
+non-commensurable (`Impact on Working Model`: *"abundance measurements are incomparable (WB in fibroblasts for P47T and Q230P, IF in organoids for G372R)"*), and CLAIM 035
 offers the commensurable functional readout that would fix that. **G372R is the natural negative
 control** the registry already names.
 
@@ -511,8 +510,8 @@ architecture-sensitive** (*bounds-the-interpretation-of*).
 
 ### E-036-038 · CLAIM 036 ↔ CLAIM 038
 
-Declared in CLAIM 038 `Summary`: *"Il ratto è dunque **uremico senza essere ipoglicemico** — profilo
-opposto a quello del topo null, che è entrambi (vedi CLAIM 036)."* Reciprocal. Shared paper
+Declared in CLAIM 038 `Summary`: *"The rat is **uremic without hypoglycemia**. The null mouse has both findings
+(see CLAIM 036)."* Reciprocal. Shared paper
 PAPER 057, qualifier `038 (supplies the mouse renal datum)`.
 
 **Verified**: rat values `12.6 → 40.3` (♀) and `10.1 → 35.6` (♂) for BUN, `0.64` / `0.58` for
@@ -549,15 +548,15 @@ one animal*, which is real and is not a causal relation between the propositions
 🔴 **One new observation from this re-reading, unremarked anywhere I searched:** Suzuki 2009 reports
 *"The relative weight of brain was significantly larger in affected than in normal females and
 males."* That is the **same brain-sparing-in-cachexia signature** CLAIM 036 identifies and warns
-about in the mouse (*"assoluto 0.390 → 0.356 g (−8.7%), relativo 5.0% → 8.5% … la significatività è
-sul relativo, guidata dal denominatore crollato"*). The confounder CLAIM 036 quantifies for the
+about in the mouse (*"absolute 0.390 → 0.356 g (−8.7%), relative 5.0% → 8.5% … the relative value is
+significant because the denominator fell sharply"*). The confounder CLAIM 036 quantifies for the
 mouse has an unremarked counterpart in the rat, in a paper both CLAIM 037 and CLAIM 038 rest on.
 This bears on E-005-036, E-036-038 and E-037-038 simultaneously and belongs in whichever of them
 survives.
 
 ### E-009-034 · CLAIM 009 ↔ CLAIM 034 — the second typeable edge
 
-Declared in CLAIM 034 `Summary`: *"La direzione è opposta alla cornice deficienza→ROS di
+Declared in CLAIM 034 `Summary`: *"The direction is opposite to the deficiency→ROS model in
 CLAIM 009."* Reciprocal, and the reverse side is the `⚠️ Counter-directional evidence` field.
 Shared papers PAPER 054, PAPER 071.
 
@@ -565,8 +564,7 @@ Shared papers PAPER 054, PAPER 071.
 photoreceptors, that WWOX rises and its siRNA knockdown **reduces** superoxide by 27–37%. This is a
 genuine disagreement about the **sign** of a biological relation, and the registry has already
 refused to over-state it: CLAIM 009's own note explains why the status stays `in observation` and
-does not rise to `conflicting evidence` — *"il protocollo riserva quello stato a studi comparabili,
-e questi non lo sono"*.
+does not rise to `conflicting evidence` — *"the protocol reserves that status for comparable studies, and these differ in design"*.
 
 **Type: `CONTROVERSIAL_OPEN`.** This is the value's proper use: two claims asserting opposite signs
 for the same relation, with the non-comparability declared rather than hidden.
@@ -584,8 +582,8 @@ graph today without hesitation.**
 
 ### E-028-034 · CLAIM 028 ↔ CLAIM 034
 
-Declared in CLAIM 034 `Clinical meaning`: *"è evidenza concreta che il segno della relazione
-WWOX↔ROS è fissato dal contesto, e istanzia direttamente CLAIM 028."* One-way, `034 → 028`.
+Declared in CLAIM 034 `Clinical meaning`: *"this shows that context determines the sign of the WWOX↔ROS relationship,
+a direct instance of CLAIM 028."* One-way, `034 → 028`.
 
 **Interpretation.** Explicit instantiation — the registry uses the word *"istanzia"*. Same structural
 shape as E-028-035, and the same verdict: **no governed type fits**; principle/instance is not

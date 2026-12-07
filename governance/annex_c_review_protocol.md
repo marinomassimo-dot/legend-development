@@ -9,57 +9,57 @@ materialized_from: operator-supplied annex text, transmitted verbatim
 body: GOVERNANCE_v3.1.1.md
 ---
 
-> **Materialization note (Plan).** The text below is the annex exactly as supplied. Nothing was
-> added, summarized or reordered.
+> **Materialization note (Plan).** The first materialization transcribed the operator’s text verbatim.
+> This edition translates its wording. The original is available at Git commit `f6aff4413`.
 
 ---
 
 ## ANNEX C — REVIEW PROTOCOL
 
-### C.1 · Review Ladder con floor
+### C.1 · Review Ladder and floors
 
 `R0 · R1 PEER · R2 INDEPENDENT (semi-blind) · R3 TRIADIC · R4 METHOD (Mirror) · R5 CROSS-MODEL (Codex)`.
 
-| Classe | Floor |
+| Class | Floor |
 |---|---|
-| osservazione L1 ordinaria | R0 |
-| inferenza L2 importante | R1 |
-| inferenza therapeutic-actionable | R2 |
-| disaccordo scientifico persistente | R3 |
-| processo inferenziale methodology-changing | R4 |
-| **contraddizione, correzione o sostituzione di un `verbatim_locator` già persistito** | **R4** |
-| casi cross-model specificati | R5 |
+| Routine L1 observation | R0 |
+| Important L2 inference | R1 |
+| Inference actionable for therapy | R2 |
+| Persistent scientific disagreement | R3 |
+| Inference process that changes the method | R4 |
+| **Contradiction, correction or replacement of a persisted `verbatim_locator`** | **R4** |
+| Specified cross-model cases | R5 |
 
-Derogabili solo verso l'ALTO; sotto il floor solo con rationale registrato.
+Review may move upward. Moving below the floor requires a recorded rationale.
 
-> **Riga aggiunta il 2026-09-10.** L'audit copre **solo le triple contraddette**, non l'intera
-> lettura: il costo è limitato dalla frequenza dell'evento, misurata in 3 occorrenze su undici
-> wave (`disease-models/wwox/analysis/orchestration_reviews/2026-09-09_actor_retrospective.md`
-> § 9.1). Esiste perché la modifica di un locator già persistito è l'atto che un lettore compie
-> con la massima fiducia — crede di correggere un errore — e nello sweep del 2026-09-09 una
-> correzione **falsa a un locator corretto**, argomentata dai pixel, non ha incontrato nessun
-> gate: non toccava una `consolidated baseline` claim e nessun auditor è mai stato convocato.
-> Sui sei quasi-errori a un passo dal record, le macchine ne hanno colti **zero** (§ 5.2).
-> Condizione di innesco e forma operativa: `.claude/skills/legend-locator-audit/SKILL.md`.
+> **Row added on 2026-09-10.** The audit covers only the contradicted triples. Its cost is limited by
+> how often this occurs, measured at 3 occurrences in eleven waves
+> (`disease-models/wwox/analysis/orchestration_reviews/2026-09-09_actor_retrospective.md`
+> § 9.1). Readers are most confident when they believe they are correcting a mistake in a
+> persisted locator. In the 2026-09-09 sweep, an **incorrect correction of an accurate locator**
+> justified from the pixels encountered no gate because the change affected no
+> `consolidated baseline` claim, and no auditor was convened. Automated checks caught **zero**
+> of the six near misses that almost entered the record (§ 5.2).
+> See `.claude/skills/legend-locator-audit/SKILL.md` for the trigger and procedure.
 
-### C.2 · Formato unico
+### C.2 · Review format
 
 ```
 REVIEW_ID / OBJECT (claim id / CANDIDATE_CONTENT_HASH / directive id) / LEVEL / REVIEWER / AUTHOR / ADJUDICATOR
-STEELMAN (obbligatorio, prima delle obiezioni)
+STEELMAN (required, before objections)
 EVIDENCE_FOR / EVIDENCE_AGAINST / ALTERNATIVES_CONSIDERED / KEY_OBJECTIONS
 VERDICT: CONFIRMED | WEAKENED | REFINED (+REFINED_FORMULATION) | REFUTED
 REVIEWER_CONFIDENCE / RESIDUAL_UNCERTAINTY / EVIDENCE_NEEDED
-WHAT_WOULD_CHANGE_MY_MIND (falsificatore dichiarato, obbligatorio)
-AUTHOR_RESPONSE (obbligatoria; il silenzio non è accettazione)
+WHAT_WOULD_CHANGE_MY_MIND (required, state what would falsify the finding)
+AUTHOR_RESPONSE (required. Silence does not count as acceptance)
 ```
 
-CONFIRMED = "nessun difetto rilevato dato l'evidence bundle disponibile", non "vero".
+CONFIRMED means the reviewer found no defect in the available evidence bundle.
 
-### C.3 · Disciplina
+### C.3 · Review rules
 
-Apertura solo via Orchestrator; rotazione; per review importanti AUTHOR ≠ REVIEWER ≠ ADJUDICATOR; reviewer senza evidenza contribuita; max 2 round → adjudication; cap una review attiva per Scientist; semi-blind = `independence by task framing, not by information barrier`; `DISAGREEMENT_UNRESOLVED` con spiegazione è esito legittimo.
+Only the Orchestrator opens reviews. Rotate reviewers. For important reviews, AUTHOR ≠ REVIEWER ≠ ADJUDICATOR. The reviewer must have contributed no evidence. Hold at most 2 rounds, then adjudicate. Each Scientist can handle one active review at a time. Semi-blind review means `independence by task framing, not by information barrier`. `DISAGREEMENT_UNRESOLVED` is a valid outcome with an explanation.
 
-### C.4 · Tre oggetti
+### C.4 · Review objects
 
 `EVIDENCE → Scientist + Plan/provenance · INFERENCE → peer Scientist · SYSTEM → Mirror`.

@@ -53,16 +53,15 @@ observation`, **Type:** `DATO`, **Transferability:** T3, **clinical relevance:**
 > **Title:** *"Ataxic gait is the most penetrant phenotype of the rat `lde/lde` model — 95% versus
 > 0% — **and it is not cerebellar**"*
 
-> **Summary:** *"**95%** dei mutanti mostra andatura atassica contro **0%** dei normali. È più
-> penetrante delle crisi spontanee (~34%) e più penetrante di qualunque altro fenotipo neurologico
-> del modello. Gli autori esaminano il cervelletto e **non trovano alterazioni patologiche
-> marcate**, in contrasto esplicito con il topo *ataxia and male sterility* (AMS)."*
+> **Summary:** *"**95%** of mutants show ataxic gait, versus **0%** of controls. It is more
+> penetrant than spontaneous seizures (~34%) and any other neurological phenotype in this model.
+> The authors examined the cerebellum and **found no marked pathological changes**, in explicit
+> contrast to the *ataxia and male sterility* (AMS) mouse."*
 
-> **Evidence boundary:** *"L'atassia **non ha spiegazione strutturale** in questo paper: il
-> cervelletto è istologicamente indenne e nessun'altra regione, oltre a ippocampo e amigdala,
-> mostra alterazioni **al microscopio ottico**. **Non sono stati eseguiti test motori quantitativi
-> (rotarod, footprint, analisi cinematica): la valutazione è osservazionale e non in cieco.**
-> Nessun dato su progressione temporale."*
+> **Evidence boundary:** *"The paper **leaves the structural basis of ataxia unresolved**. It reports intact cerebellar histology
+> and changes confined to the hippocampus and amygdala **under light microscopy**.
+> **Quantitative motor tests (rotarod, footprint or kinematic analysis) were absent. Assessment was
+> observational and unblinded.** The paper provides no progression data."*
 
 **Source named:** `[[paper_registry_current#PAPER 059]]` — **Suzuki H, Takenaka M, Suzuki K. 2007,
 PMID 17803050**, receipt `FTR-20260806-17803050-01`. A **single** source; no co-source.
@@ -106,9 +105,8 @@ observation**, where animals were watched *">6 h per day until death"* (locator 
 observational husbandry protocol, not a motor assay. PubMed's own MeSH indexing of the record
 carries **`Lameness, Animal`** — a categorical observational descriptor — and no motor-testing term.
 
-The claim's own evidence boundary already says this in as many words (*"Non sono stati eseguiti test
-motori quantitativi (rotarod, footprint, analisi cinematica): la valutazione è osservazionale e non
-in cieco"*). **The audit did not have to infer it and neither did I: it is declared canon.** The
+The claim's own evidence boundary already says this in as many words (*"Quantitative motor tests (rotarod,
+footprint or kinematic analysis) were absent. Assessment was observational and unblinded"*). **The audit did not have to infer it and neither did I: it is declared canon.** The
 source-level check confirms the declaration is accurate.
 
 **The audit is not corrected on this point. `CLAIM 039` names no motor test, and there is none.**
@@ -216,18 +214,18 @@ not change it.
 > Retitle `CLAIM 039` to: **"Ataxic gait is the most penetrant phenotype of the rat `lde/lde` model
 > — 95% versus 0% — and it has no gross cerebellar histopathology on light microscopy; the anatomical
 > substrate is unresolved."** Leave the 95%-vs-0% finding, the `Status: in observation` and the
-> `DATO` type untouched. Append to the existing evidence boundary: *"Il negativo cerebellare è una
-> singola frase di istologia in microscopia ottica non in cieco (**«we did not detect any marked
-> pathologic changes in the cerebella of `lde/lde` rats»**, PMID 17803050, Discussione p. 8), senza n
-> dichiarato, senza età dichiarata, senza colorazione dichiarata e senza quantificazione: **non
-> esclude un contributo cerebellare** (conta delle cellule di Purkinje, spessore dello strato
-> molecolare, elettrofisiologia e cinematica quantitativa dell'andatura non sono stati misurati).
-> 🔴 **Contro-evidenza intra-corpus, stessa specie e stesso ceppo:** PMID 32581702 riporta nel ratto
-> `lde/lde` a P1 «the development of cerebellum was delayed … as shown by reduced number of
-> foliation» — una frase sola, n=3 per genotipo, non in cieco, non quantificata, e il pannello non è
-> verificabile con la strumentazione di questo deployment. Età non sovrapposte (P1 contro ~28 giorni):
-> le due osservazioni sono compatibili come misure, ed è precisamente per questo che il silenzio
-> dell'endpoint a 28 giorni non è mai stato prova di normalità cerebellare."*
+> `DATO` type untouched. Append to the existing evidence boundary: *"The negative cerebellar finding is a
+> single sentence of unblinded light-microscopy histology (**“we did not detect any marked
+> pathologic changes in the cerebella of `lde/lde` rats”**, PMID 17803050, Discussion p. 8).
+> The source gives no sample size, age, stain or quantification. **A cerebellar contribution
+> remains possible.** Purkinje cell counts, molecular layer thickness, electrophysiology and
+> quantitative gait kinematics were unmeasured.
+> 🔴 **Counterevidence from the same species and strain within the corpus.** PMID 32581702 reports
+> in `lde/lde` rats at P1 “the development of cerebellum was delayed … as shown by reduced number of
+> foliation.” This is a single unblinded, unquantified sentence, with n=3 per genotype. The panel
+> could not be verified using the available tools. The ages are distinct (P1 versus ~28 days).
+> The observations are compatible, and the 28-day endpoint leaves normal cerebellar function
+> unestablished."*
 > Propagate the narrowed title into BLOCK 2 row 039 and attach the `🔴` marker the mirror already uses
 > on row 011. Precedent for the method: `CLAIM 023`, `BATCH_20260909_001`.
 
@@ -401,30 +399,30 @@ strain, and `CLAIM 014` should carry that. Two corrections are required before i
 **Closing line — the exact wording change I would propose, as text, not as an edit:**
 
 > Append to `CLAIM 014`'s existing evidence boundary, leaving `Status: consolidated baseline`, the
-> title and the summary untouched: *"🔴 **Auto-restringimento dello stesso gruppo, a un anno di
-> distanza.** PMID 31340538 conclude, in Discussione, che «**Wwox is not required for proliferation
-> and migration of immature neurons**», sulla base di densità NeuN normale, espressione NeuN normale
-> al western blot **e conta di neuroni NeuN⁺ per singolo strato corticale a PND21** — con gli strati
-> delimitati «based on specific morphology of NeuN-positive cells», cioè dalla stessa
-> citoarchitettura che costituisce il fenotipo. PMID 32581702 — **stessi investigatori (Tochigi primo
-> autore del 2019 e terzo del 2020; Suzuki senior su entrambi), stesso ceppo `lde/lde`, stessa
-> colonia** — conclude che «**Wwox deficiency impairs prenatal neuronal migration which is required
-> for normal cortical layer formation at birth in rats**», con marcatori di identità laminare
-> (densità Satb2 ridotta nello strato II e aumentata nella zona intermedia; distribuzione Tbr1
-> invariata) e birth-dating BrdU a E16.5 letto a P1. ⚠️ **Non è una smentita delle misure, ed è una
-> reversione di una sola delle due proposizioni:** il numero dei neuroni resta normale e il ramo
-> «proliferation» non è mai stato testato da PMID 32581702 (nessun Ki67, nessuna conta totale;
-> spessore della parete corticale non significativo, coerente col 2019); a essere rovesciato è il
-> ramo «migration» **come conclusione non qualificata**. Le finestre temporali **non si sovrappongono**
-> — PND5–21 contro E16.5→P1 — e il difetto è dichiarato «**delayed**». **Il numero dei neuroni era
-> normale; la collocazione laminare no**: un endpoint che conta cellule dentro bande definite dalla
-> morfologia NeuN non può vedere uno sfasamento di identità molecolare. Entrambi gli studi sono **non
-> in cieco**, con t-test di Student senza correzione per confronti multipli e n = 3 per genotipo
-> (PMID 31340538: soli maschi; PMID 32581702: entrambi i sessi). ⚠️ Le dimensioni d'effetto Satb2/BrdU
-> risiedono nei pannelli di Figura 3 e **non sono verificabili con la strumentazione di questo
-> deployment**; il testo del 2020 riporta il risultato BrdU come «altered distribution», senza numero.
-> Il confine `BATCH_20260806_002` resta valido e invariato: PMID 31340538 continua a non contribuire
-> al ramo prenatale di questa claim."*
+> title and the summary untouched: *"🔴 **The same group narrowed its interpretation a year later.** PMID 31340538 concludes in the
+> Discussion that “**Wwox is not required for proliferation and migration of immature neurons**.”
+> This conclusion rests on normal NeuN density, normal NeuN expression on western blot and
+> **layer-by-layer NeuN⁺ cell counts at PND21**. The layers were delineated “based on specific
+> morphology of NeuN-positive cells,” the same cytoarchitecture that constitutes the phenotype.
+> PMID 32581702 has the **same investigators (Tochigi first author in 2019 and third in 2020,
+> Suzuki senior author on both), the same `lde/lde` strain and the same colony**. It concludes
+> that “**Wwox deficiency impairs prenatal neuronal migration which is required for normal cortical
+> layer formation at birth in rats**,” using markers of laminar identity (lower Satb2 cell density
+> in layer II and higher density in the intermediate zone, with unchanged Tbr1 distribution) and
+> BrdU birth dating at E16.5 assessed at P1.
+> ⚠️ **The measurements are compatible and the interpretation changes for migration alone.**
+> Neuron counts remained normal and PMID 32581702 never tested the proliferation claim. It had
+> neither Ki67 measurements nor total counts. Cortical wall thickness was not significantly
+> different, consistent with the 2019 study. The unqualified conclusion about migration was
+> reversed. The age windows do not overlap (PND5–21 versus E16.5→P1) and the defect is described
+> as “**delayed**.” **Neuron counts were normal and laminar placement differed.** Counts in bands
+> defined by NeuN morphology cannot detect a shift in molecular identity. Both studies were
+> **unblinded**, used Student's t-tests without multiple-comparison correction and had n = 3 per
+> genotype (PMID 31340538, males only. PMID 32581702, both sexes).
+> ⚠️ The Satb2/BrdU effect sizes are in Figure 3 and could not be verified with the available
+> tools. The 2020 text calls the BrdU result “altered distribution” and gives no value. The boundary
+> set by `BATCH_20260806_002` still holds. PMID 31340538 supplies no evidence for the prenatal arm
+> of this claim."*
 
 ---
 

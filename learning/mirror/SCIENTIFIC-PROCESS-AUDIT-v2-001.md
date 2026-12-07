@@ -62,8 +62,8 @@ measured_at: >
 
 > **Mirror asks whether the process that produced a result was reliable. It does not ask whether
 > the result is true.** The dispatch states this as a premise. Annex C.2 states it as a
-> definition — `CONFIRMED` is *"nessun difetto rilevato dato l'evidence bundle disponibile",
-> **non "vero"***. The premise is not an exemption Mirror is granted; it is the review protocol
+> definition — `CONFIRMED` is *"no defect found in the available evidence bundle",
+> **does not mean "true"***. The premise is not an exemption Mirror is granted; it is the review protocol
 > read literally, and it binds every reviewer.
 
 ---
@@ -243,7 +243,7 @@ a table.** § FQ-4 is about what follows from that.
 
 Body §26, verbatim, and it is the section's whole content:
 
-> **SEMI-BLIND — BEST EFFORT.** Convergenza indipendente = segnale forte; divergenza →
+> **SEMI-BLIND — BEST EFFORT.** Independent convergence = strong signal. Divergence →
 > discussione → R3 → Mirror analizza il PERCHÉ. `Independence by task framing, not by
 > information barrier`.
 
@@ -551,8 +551,8 @@ to tell the two apart.
 ### P-1 · Wrong assignment — the detector exists because it already failed once
 
 Annex A.3: *"Al più UN claim valido per TASK_ID + GENERATION"*, with its guarantee block stating
-the compensating protocol rather than a lock — `GUARANTEE: unicità per costruzione organizzativa`,
-`FAILURE: doppio claim … nessun lock di filesystem`, `DETECTION: CLAIM_CONFLICT`.
+the compensating protocol rather than a lock — `GUARANTEE: uniqueness by organisational design`,
+`FAILURE: duplicate claim … no filesystem lock`, `DETECTION: CLAIM_CONFLICT`.
 
 Inside the benchmark the check is tighter, and protocol §7 (`main`) records why:
 
@@ -680,7 +680,7 @@ OBSERVED_FAILURE / CURRENT_RULE / PROPOSED_RULE / EXPECTED_BENEFIT / POTENTIAL_H
 PREDICTION / FALSIFIER / VALIDATION_SAMPLE / ROLLBACK / SCOPE
 
 Flusso: proposal → Plan candidate → reviewer indipendente scelto da Orchestrator →
-        validazione; se governance → operatore.
+        validation. Governance issues → Operator.
 ```
 
 ```
@@ -721,9 +721,9 @@ shorter or cheaper."*
 Fixed by explicit design, and none of it is the pilot's to revise:
 
 ```
-body §50             "Design FROZEN: la v3.2 nascerà dai dati del laboratorio, o non nascerà"
-Annex G.3            "Queste metriche sono la fonte esclusiva della futura v3.2 (freeze)"
-Annex C.2            CONFIRMED = "nessun difetto rilevato dato l'evidence bundle disponibile", non "vero"
+body §50             "Design FROZEN: v3.2 depends on laboratory data and cannot proceed without them"
+Annex G.3            "These metrics are the exclusive source for the future v3.2 (freeze)"
+Annex C.2            CONFIRMED = "no defect found in the available evidence bundle", does not mean "true"
 body §27 / §8.3      INFERENCE_A + INFERENCE_B + DISAGREEMENT_UNRESOLVED is a legitimate outcome
 protocol §8.5        no overall score, no weighting, every count an enumerated set
 ```
@@ -785,7 +785,7 @@ its branches are defects.
 ### FQ-2 · F.4 supplies the ordering, and the actor is last — INHERITED
 
 Annex F.4's ordered elimination (delivery/runtime → context → contract ambiguity → actual refusal)
-concludes *"(1)-(3) → recovery tecnico / chiarimento contratto, **MAI insubordinazione**"*.
+concludes *"(1)-(3) → recovery tecnico / chiarimento contratto, **never insubordination**"*.
 INHERITED from `LABORATORY-QUALITY-GATE-MODEL-001` § AQ-1: the actor is the last hypothesis, and
 the annex says so in capitals of its own.
 
@@ -845,7 +845,7 @@ answered with silence"* survives and belongs to Mirror.
 
 Body §41, verbatim, on the first scientific batch:
 
-> **PICCOLO (1–2 PMID a testa)** … Scopo del primo ciclo: **scienza vera + qualificazione
+> **SMALL (1–2 PMIDs per actor)** … First-cycle goal: **real science and qualification
 > simultanea** di claim, messaging, challenge, peer review, work commit, learning, integrazione,
 > sampling Mirror, canonical batch, recovery.
 

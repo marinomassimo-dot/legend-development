@@ -10,8 +10,8 @@ body: GOVERNANCE_v3.1.1.md
 plan_defined_parameters: CANDIDATE_CONTENT_HASH deterministic definition (D.2) — see plan_defined_parameters.md
 ---
 
-> **Materialization note (Plan).** The text below is the annex exactly as supplied. Nothing was
-> added, summarized or reordered. Where the annex delegates a definition to Plan, that
+> **Materialization note (Plan).** The first materialization transcribed the operator’s text verbatim.
+> This edition translates its wording. The original is available at Git commit `f6aff4413`. Where the annex delegates a definition to Plan, that
 > definition is in [`plan_defined_parameters.md`](plan_defined_parameters.md), never inline here.
 
 > **AMENDMENT 2026-09-05 — `DEC-20260905-AGILE-HARNESS-MODE` (operator decision).** Where the
@@ -28,38 +28,38 @@ plan_defined_parameters: CANDIDATE_CONTENT_HASH deterministic definition (D.2) �
 
 ## ANNEX D — COMMIT & BATCH
 
-### D.1 · Tre tipi
+### D.1 · Three commit types
 
 ```
-WORK_COMMIT (ogni attore, proprio branch — obbligatorio, non canonico;
-             granularità = MILESTONE_PLAN del task, A.1/A.7 — niente commit noise) [v3.1.1]
-INTEGRATION_CANDIDATE (Plan — selezione + integrazione + validazione + manifest)
-CANONICAL_BATCH_COMMIT (solo Orchestrator, root, gate 0–5)
+WORK_COMMIT (each actor, on their own branch. Required and noncanonical.
+             Granularity follows the task MILESTONE_PLAN, A.1/A.7. Avoid unnecessary commits.) [v3.1.1]
+INTEGRATION_CANDIDATE (Plan selects, integrates and validates the change and provides the manifest)
+CANONICAL_BATCH_COMMIT (Orchestrator only, in root, gates 0–5)
 ```
 
 ### D.2 · CANDIDATE MANIFEST
 
 ```
 CANDIDATE_ID / BASE_HEAD / SOURCE_COMMITS
-CANDIDATE_CONTENT_HASH: hash del CONTENUTO (tree/patch deterministico definito da Plan) —
-                        NON l'hash git del commit futuro
+CANDIDATE_CONTENT_HASH: deterministic hash of the content (tree or patch as defined by Plan).
+                        This differs from the future commit's Git hash.
 CHANGE_CLASS: ORDINARY | MAJOR
 LINT_RESULT + pointer / PUBLICATION_GATE + pointer
 MIRROR_REVIEW: n/a | PASS | FAIL + REVIEW_ID
-HUMAN_APPROVAL: n/a | APPROVAL_ID (J.3) con hash approvato
+HUMAN_APPROVAL: n/a | APPROVAL_ID (J.3) with the approved hash
 SNAPSHOT_ID
 ```
 
-**[MAJOR] Binding:** ogni approvazione si lega a `CANDIDATE_CONTENT_HASH + BASE_HEAD`; qualsiasi modifica materiale le invalida.
+**[MAJOR] Binding.** Each approval is bound to `CANDIDATE_CONTENT_HASH + BASE_HEAD`. Any material change invalidates the approval.
 
 ### D.3 · GATE 0 — ROOT STATE
 
-`BASE_HEAD == atteso · root clean · GOVERNANCE_VERSION corretta · lease ACTIVE singleton · ONE_WRITER`. Un FAIL → NO BATCH, `BLOCKED_BY_GOVERNANCE`.
+`BASE_HEAD == expected · root clean · correct GOVERNANCE_VERSION · one ACTIVE lease · ONE_WRITER`. Any FAIL means NO BATCH and `BLOCKED_BY_GOVERNANCE`.
 
-### D.4 · Transazione
+### D.4 · Transaction
 
-`SNAPSHOT → APPLY EXACT CANDIDATE → POST-COMMIT VALIDATE → SUCCESS | BATCH_ABORTED → restore → record → nuovo candidate`. Vietata la riparazione manuale in root. **[v3.1.1, E4]** L'HUMAN_APPROVAL non bypassa questa sezione né i gate: approva l'intento, non l'esecuzione fuori regola.
+`SNAPSHOT → APPLY EXACT CANDIDATE → POST-COMMIT VALIDATE → SUCCESS | BATCH_ABORTED → restore → record → new candidate`. Manual repair in root is prohibited. **[v3.1.1, E4]** HUMAN_APPROVAL authorizes the intent. Execution still requires this procedure and the applicable gates.
 
-### D.5 · Dimensione e deadlock
+### D.5 · Batch size and deadlock
 
-Smallest coherent auditable unit; finestre prevedibili come momento, non criterio. 2 FAIL Plan↔Mirror → Orchestrator convoca; se MAJOR → HUMAN_REQUIRED.
+Use the smallest coherent auditable unit. Schedule predictable windows and choose batch size on its merits. After 2 FAIL outcomes between Plan and Mirror, the Orchestrator convenes them. MAJOR requires HUMAN_REQUIRED.
