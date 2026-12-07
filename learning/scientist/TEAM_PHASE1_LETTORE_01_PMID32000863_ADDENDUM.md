@@ -132,9 +132,9 @@ The abundance change is 9–18% on unreplicated single lanes with no statistics;
 is a ~2× fall on the same lanes. Calling the finding *"GSK3β is elevated"* and tagging it
 `DATO (abbondanza)` puts the load on the weakest quantity the panel produced.
 
-The same claim record already contains its own correction, in the `Meccanismo aggiunto` block:
-*"L'affermazione causale si sposta quindi da «GSK3β è elevata» (osservazione di abbondanza) a
-«GSK3β è de-repressa» (perdita di un freno fisico)."* **The correction was written and the
+The same claim record already contains its own correction, in the `Added mechanism` block:
+*"The causal statement moves from elevated GSK3β (an abundance observation) to disinhibited
+GSK3β (loss of physical inhibition)."* **The correction was written and the
 `Summary` and `Type` lines it corrects were never updated.** The record therefore says two
 different things about the same panel, and a graph materialiser reading the `Title`, `Summary` or
 `Type` field — the fields a graph actually reads — gets the superseded one.

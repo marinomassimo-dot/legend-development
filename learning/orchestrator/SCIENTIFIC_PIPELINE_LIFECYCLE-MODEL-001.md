@@ -15,9 +15,8 @@ classification:
   - NOT GOVERNANCE
   - NOT EXECUTION AUTHORIZATION
 authority_claimed: >
-  One, and it is named: Annex H.1 `WORK_COMMIT — ogni attore, solo proprio branch, granularità
-  milestone`, and Annex D.1 `WORK_COMMIT (ogni attore, proprio branch — obbligatorio, non
-  canonico)`. That row is not conditioned on a lease. No other authority is claimed or exercised.
+  One, and it is named: Annex H.1 `WORK_COMMIT — each actor, on their own branch, at milestone
+  granularity`, and Annex D.1 `WORK_COMMIT (each actor, on their own branch. Required and noncanonical)`. That row is not conditioned on a lease. No other authority is claimed or exercised.
 domain: >
   CONTENT. CONTROL_PLANE_ROOTS (`governance/plan_defined_parameters.md` § P5.1) are exhaustively
   `governance/candidates/`, `ledger/` and `reviews/`, measured at `main` @ 788c357 — `learning/`
@@ -139,7 +138,7 @@ it is cited as agreement, never as the source of the rule. The operative sources
 than to a named one, and it is not conditioned on a lease:
 
 ```
-| WORK_COMMIT | ogni attore, solo proprio branch, granularità milestone |     — Annex H.1
+| WORK_COMMIT | each actor, on their own branch, at milestone granularity |     — Annex H.1
   WORK_COMMIT (ogni attore, proprio branch — obbligatorio, non canonico)      — Annex D.1
 ```
 
@@ -274,7 +273,7 @@ type that covers it, or `—` if J.1 has none. **What exists** = measured.
 | **3** | **reading** | the Scientist, on a claimed task | ⚠️ **the receipt ledger** — genuinely, and it is the only real observer in the table | a **contemporaneous receipt**, hash-chained and tail-anchored | 🔴 **none. J.1 has no reading event type** | ✅ **the strongest state in the system.** 128 chained receipts, `verify` OK, LINT consumes it; `record_kind` = 105 contemporaneous · 22 legacy_reconstruction · 1 invalidation |
 | **4** | **analysis** | the Scientist | ⚠️ partial — `deepdive_manifest.py --verify-artifacts`, `locator_audit.py` | the five-step acceptance test (`scientist_reading_modes.md` §§ 3.6, 3.8) | 🔴 **none. J.1 has no analysis event type** | ✅ 64 deep-dive manifests; locator audit runs clean over 54. 🔴 **Step 5 — the blind locator audit — is agent-conducted and has no scripted form.** `locator_audit.py` answers the narrower precondition (*does the quote occur in its artifact*), not the judgement (*does the quote support the proposition*) |
 | **5** | **handoff** | the sending actor | 🔴 **nobody** | 🔴 **nothing** | 🔴 **none — and this is the sharpest gap in the table (F-3)** | **15 handoff artifacts across 6 namespaces**, each with a shape of its own. `HANDOFF` is named in the B.2 type list and **specified nowhere else**: no required field, no state effect, no closure |
-| **6** | **review** | **Orchestrator only** — C.3 *"apertura solo via Orchestrator"* | the reviewer; C.2 is the strongest object in the lifecycle (mandatory `STEELMAN` before objections, mandatory `WHAT_WOULD_CHANGE_MY_MIND`) | 🔴 **the author, not the reviewer** — C.2: *"AUTHOR_RESPONSE obbligatoria; il silenzio non è accettazione"* | `REVIEW_OPENED`, `REVIEW_CLOSED` | **40 `REV-*` against 8 `AUTHOR-RESPONSE-*`** (union, 47 refs). With no reachable Orchestrator, reviews are opened by `HANDOFF-*` artifacts written by the reviewed party |
+| **6** | **review** | **Orchestrator only** — C.3 *"apertura solo via Orchestrator"* | the reviewer; C.2 is the strongest object in the lifecycle (mandatory `STEELMAN` before objections, mandatory `WHAT_WOULD_CHANGE_MY_MIND`) | 🔴 **the author, not the reviewer** — C.2: *"AUTHOR_RESPONSE obbligatoria; silence does not count as acceptance"* | `REVIEW_OPENED`, `REVIEW_CLOSED` | **40 `REV-*` against 8 `AUTHOR-RESPONSE-*`** (union, 47 refs). With no reachable Orchestrator, reviews are opened by `HANDOFF-*` artifacts written by the reviewed party |
 | **7** | **adjudication** | Orchestrator, *with rationale* (H.1); F.2 verdicts `ACCEPT \| MODIFY \| OVERRIDE_WITH_RATIONALE \| ESCALATE` | 🔴 nobody, ex ante; Mirror ex post and pattern-based only (F.3) | the recorded rationale | `CHALLENGE_ADJUDICATED` — ⚠️ **covers challenges only. Persistent scientific disagreement (C.1 floor R3) has no event type** | 🔴 **zero adjudication records of either kind.** C.3 requires `AUTHOR ≠ REVIEWER ≠ ADJUDICATOR`; when the H.1 adjudicator authored the object, the only remaining adjudicator is the operator |
 | **8** | **closure** | — | — | 🔴 **nothing, anywhere** | `TASK_COMPLETE` + `CLOSES_EVENT_ID` — J.1 is explicit that open→outcome linkage lives **only** in the closing event | 🔴 **the closing instrument does not exist as a file on any of 47 refs.** A task is complete when its owner says so in a file its owner also writes |
 | **9** | **learning** | any actor (E.6 Session Learning Record) | Mirror — whose **designated** primary surface is the consolidated event ledger (G.3), *"non leggendo le chat"* | E.2 `LEARNING_INDEX` entry; E.5 compression into `ACTIVE_LESSONS` | `LEARNING_PROMOTED` — ⚠️ **covers promotion only. E.1's `OBSERVED → LOCAL → PROVISIONAL → VALIDATING` transitions have no event type, and neither does retrieval** | ✅ raw archive intact (`learning/` + `reviews/` records across refs) · 🔴 `LEARNING_INDEX` **0/47** · 🔴 `ACTIVE_LESSONS` **0/47** · 🔴 Mirror's designated input surface **0/47** |
@@ -498,7 +497,7 @@ a measurement of *why* the human is needed, **not a plan to remove anyone.**
 
 | # | Decision | Source |
 |---|---|---|
-| H-1 | Scientific priority and scope — which studies, in what order | H.1 *"Strategia complessiva → Operatore"* |
+| H-1 | Scientific priority and scope — which studies, in what order | H.1 *"Strategia complessiva → Operator"* |
 | H-2 | Governance change, MAJOR approval, spend (`DEFAULT_EXTERNAL_SPEND = 0`, fail-closed) | H.1; J.4 |
 | H-3 | Persistent scientific disagreement — floor R3 TRIADIC, derogable only upward; forced consensus is an error | C.1; body § 27 |
 | H-4 | Adjudication where H.1's adjudicator authored the object — C.3's `AUTHOR ≠ REVIEWER ≠ ADJUDICATOR` has no solution inside a four-role lab | C.3; H.1 |
@@ -655,8 +654,7 @@ between them**:
 2. keep two ledgers with a declared, validated join (the receipt ledger stays sovereign for
    reading; events reference receipts by `event_id`);
 3. treat reading and analysis as *durable state* rather than events, on the grounds that J.1
-   already declares *"lo stato repo resta sovrano … il ledger è audit e analisi, mai seconda fonte
-   di verità"* — in which case the join is a query, not a schema.
+   already declares *"repository state is authoritative … the ledger supports audit and analysis"* — in which case the join is a query, not a schema.
 
 Reading 3 has the strongest textual support and the weakest instrument support. Registered as
 **Q-1**.

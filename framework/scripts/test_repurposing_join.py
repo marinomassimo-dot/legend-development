@@ -1527,10 +1527,17 @@ class PerimeterOfThePredictiveResultIT8(unittest.TestCase):
 
     def test_the_view_labels_say_what_the_condition_is(self):
         pt = self.read(self.D + "view/predictive_test.json")
-        self.assertIn("quattro archi HIF1A duplicati (già presenti nella rete esterna) contro rete solo esterna", pt)
-        self.assertIn("non verifica la conoscenza WWOX", pt)
+        self.assertIn(
+            "four duplicated HIF1A edges (already present in the external network) "
+            "versus external-only network",
+            pt,
+        )
+        self.assertIn("does not test WWOX knowledge", pt)
         src = self.read("framework/scripts/repurposing_view.py")
-        self.assertIn('"pred_v_no_added_value": "nessun vantaggio dimostrato secondo i criteri preregistrati"', src)
+        self.assertIn(
+            '"pred_v_no_added_value": "no advantage demonstrated according to the preregistered criteria"',
+            src,
+        )
 
     def test_the_summary_keeps_the_signature_route_apart(self):
         readme = self.read(self.D + "README.md")

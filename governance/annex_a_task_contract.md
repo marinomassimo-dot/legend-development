@@ -44,12 +44,11 @@ INTERNAL_EDGES: the relations among the members of the lot, resolved BEFORE the 
 **`INTERNAL_EDGES`** — a lot whose members cite one another, or share a container, an author or
 a reagent, is to be read as one set and **declared as such at M0, not discovered at M5**. The
 sharpest `compression` finding of the 2026-09-09 sweep exists only because two papers
-happened to fall in the same wave, and the reader *"stava per scrivere il primo dossier come se stesse in
-piedi da solo"* [was about to write the first dossier as if it stood on its own]. Baseline: **0 contracts out of 3** carried the block, while at least **4 real edges**
+happened to fall in the same wave, and the reader *“was about to write the first dossier as if it stood on its own”* (translated). Baseline: **0 contracts out of 3** carried the block, while at least **4 real edges**
 existed. It is generated with a single query over data the dispatch already has:
 
 ```bash
-python3 framework/scripts/lot_internal_edges.py --from-contract <contratto> --json
+python3 framework/scripts/lot_internal_edges.py --from-contract <contract> --json
 ```
 
 The block also names the members that are **not screenable**: a paper whose reference list is not
@@ -64,7 +63,7 @@ of [`fulltext_read_receipt.md` § *Before reading: context policy*](../framework
 only recalled here. A contract that states LEGEND's current answer is `QUESTION_DRIVEN`,
 never `SOURCE_FIRST`. The slot exists because the M1 audit (2026-09-26,
 [`m1_adoption_audit_20260926.md`](design_records/m1_adoption_audit_20260926.md)) found the
-declaration in **0/42** sessions: the rule said *"nello `SCOPE` del contratto"* [in the `SCOPE` of the contract], but the
+declaration in **0/42** sessions: the rule said *“in the `SCOPE` of the contract”* (translated), but the
 contract had no place to write it.
 
 ### A.1b · WAVE_n_RESULT — and the two keys that §21c produces **[added 2026-09-10]**

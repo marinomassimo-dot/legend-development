@@ -67,11 +67,11 @@ legacy arrangement to be corrected:
 This record is a **CONFIRMATION of existing FROZEN governance**, not a
 governance change:
 
-- **Primary basis — body §8** ("ORCHESTRATOR — ROOT, AUTORITÀ,
-  IDENTITÀ"): "Orchestrator vive nella chat grafica associata a
-  <REPO_ROOT>" and "La posizione nella root NON conferisce autorità.
-  L'autorità deriva dal ruolo esplicitamente assegnato e, per
-  Orchestrator, dal LEASE ACTIVE." Items 1 and 3 of §1 above are
+- **Primary basis — body §8** ("ORCHESTRATOR — ROOT, AUTHORITY,
+  IDENTITY"): "The Orchestrator’s session is the graphical chat associated with
+  <REPO_ROOT>" and "Being in the root confers no authority.
+  Authority comes from the explicitly assigned role and, for
+  the Orchestrator, from the ACTIVE LEASE." Items 1 and 3 of §1 above are
   therefore **already FROZEN normative text at rank 1** (per Plan
   finding F-1, session of 2026-08-20). This record does not grant the
   architecture; it recognizes it, and it removes the ambiguity under
