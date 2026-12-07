@@ -1923,13 +1923,12 @@
     },
     {
      "step": "2026-12-07 privacy stage 2: land the Italian forms (local branch he/privacy-italian-forms-20261207) once the five lines are reworded on main",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message to HE 2026-12-07 (staging approved)",
      "accepted_at": "2026-12-07T10:39:21Z",
-     "blocker": "five lines of main would block; ADV assigned their rewording to IT_49",
-     "no_condition": "IT_49's SHA is not known yet",
-     "updated_at": "2026-12-07T10:39:21Z"
+     "updated_at": "2026-12-07T11:10:50Z",
+     "evidence": "commit e12dc08ab on main (published by the same safe_push); IT_49 repair ee3169001; gate PASS 0 blocks, 94 gate tests and cache proof OK"
     },
     {
      "step": "2026-12-07 privacy stage 3: whole-word negation for clinical and geographic rules, newly surfaced published-attributed hits as REVIEW; measure what still blocks on main before landing",
