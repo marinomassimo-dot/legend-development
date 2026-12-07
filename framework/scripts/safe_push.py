@@ -583,6 +583,16 @@ def review_on_added(gate_output: str, diff: str) -> list[str]:
     return [f"REVIEW ON ADDED LINES: {len(shown)} (of {total} REVIEW lines on the tree); read these before the next push"] + shown[:40]
 
 
+def review_tail(said: list[str]) -> str:
+    """What the PUBLISHED line adds: the count of REVIEWs on added lines, when not zero. Sessions often keep only that line
+    of the landing log (2026-12-07: one of two other publishers saw the block)."""
+    count = said[0].split(": ", 1)[1].split(" ", 1)[0] if said else "0"
+    return "" if count == "0" else f"  review_on_added={count} (see REVIEW ON ADDED LINES above)"
+
+
+_REVIEW_TAIL = [""]
+
+
 def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> str:
     """The landing suites, the view checks and the gate on commit `sha`: '' when all pass, else the first refusal in that order. With `parallel` they run at the same time, the suites in a
     throwaway clone, because the gate reads the worktree."""
@@ -641,7 +651,9 @@ def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> s
     if base:
         diff = run("git", "-c", "core.quotePath=false", "diff", "--unified=0", "--no-color", "--no-renames", "--no-ext-diff", base, sha)
         if diff.returncode == 0:
-            print("\n".join(review_on_added(gate.stdout, diff.stdout)), flush=True)
+            said = review_on_added(gate.stdout, diff.stdout)
+            _REVIEW_TAIL[0] = review_tail(said)
+            print("\n".join(said), flush=True)
         else:
             print("REVIEW ON ADDED LINES: not computed (git diff failed)", flush=True)
     if gate.returncode != 0:
@@ -913,7 +925,7 @@ def main(argv: list[str]) -> int:
         return fail(f"post-push verification failed: remote is {remote_sha or '(absent)'}, "
                     f"expected {after}")
 
-    print(f"PUBLISHED  remote={remote}  branch={branch}  sha={after}  gate=PASS  verified=ls-remote")
+    print(f"PUBLISHED  remote={remote}  branch={branch}  sha={after}  gate=PASS  verified=ls-remote{_REVIEW_TAIL[0]}")
     return 0
 
 

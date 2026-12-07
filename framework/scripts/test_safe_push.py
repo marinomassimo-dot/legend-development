@@ -1180,6 +1180,12 @@ class SafePushReviewOnAddedLines(unittest.TestCase):
                                  "  CODE_ONE a.md:3", "  CODE_TWO a.md:4", "  CODE_FIVE b c.md:1", "  CODE_SIX a.md (whole file)"])
         self.assertNotIn("SECRET", "".join(shown))
 
+    def test_the_published_line_carries_the_count_only_when_there_is_one(self):
+        sp = _load_tool()
+        self.assertEqual(sp.review_tail(sp.review_on_added(self.GATE_OUT, self.DIFF)),
+                         "  review_on_added=4 (see REVIEW ON ADDED LINES above)")
+        self.assertEqual(sp.review_tail(sp.review_on_added(self.GATE_OUT, "")), "")
+
     def test_nothing_added_says_so_in_one_line(self):
         sp = _load_tool()
         self.assertEqual(sp.review_on_added(self.GATE_OUT, ""), ["REVIEW ON ADDED LINES: 0 (of 7 REVIEW lines on the tree)"])

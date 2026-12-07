@@ -2083,17 +2083,21 @@
     },
     {
      "step": "2026-12-07 privacy stage 5.3: it/es/de/fr words for the 8 ADV-596 misses not by design",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 3",
-     "accepted_at": "2026-12-07T17:53:04Z"
+     "accepted_at": "2026-12-07T17:53:04Z",
+     "evidence": "c94d97ed3 on main, gate PASS: ADV-596 misses not by design 8 -> 0, tree unchanged",
+     "updated_at": "2026-12-07T18:49:02Z"
     },
     {
      "step": "2026-12-07 privacy stage 5.4: both reference alleles beside a described individual BLOCK without a linking phrase, only if 0 tree files hit and 0 BLOCK on the 35 not-linked sentences; else counts to ADV first",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 4",
-     "accepted_at": "2026-12-07T17:53:04Z"
+     "accepted_at": "2026-12-07T17:53:04Z",
+     "evidence": "1a0def8bf on main, gate PASS: tree and built pages unchanged, 0 BLOCK of 35 not-linked, linked BLOCK 10 -> 15 of 70",
+     "updated_at": "2026-12-07T18:49:02Z"
     }
    ]
   }
