@@ -168,6 +168,43 @@ class GateTests(unittest.TestCase):
         text = "The proband has " + a + " and " + b + "; no seizures that week.\n"
         self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("k.md", text))
 
+    # Privacy stage 3. "Known" holds the letters of a negation: the old reading silenced the whole sentence.
+    def severities(self, text: str, name: str = "s.md") -> set[tuple[str, str]]:
+        root = self.make_repo()
+        (root / name).write_text(text + "\n", encoding="utf-8")
+        findings = []
+        GATE.scan_privacy_and_secrets(root, findings)
+        return {(item.severity, item.code) for item in findings if "_CASE_" in item.code}
+
+    def test_a_surfaced_cell_system_sentence_is_listed_for_review(self) -> None:
+        for text in ("Known patient-derived lines were exposed to a ketogenic diet.",
+                     "Known: patient-derived organoids, knockout and null controls, 5 mg/kg.",
+                     "Known individual lines derivate dal paziente, 5 mg/kg."):
+            self.assertEqual(self.severities(text), {("REVIEW", "CLINICAL_CASE_CELL_SYSTEM")}, text)
+        self.assertEqual(self.severities("Known patient-derived lines from Italy."), {("REVIEW", "GEOGRAPHIC_CASE_CELL_SYSTEM")})
+
+    def test_a_surfaced_cell_system_sentence_with_a_variant_or_a_person_still_blocks(self) -> None:
+        details = ["c.140C>G", "p.Pro47Arg", "P47R", "Gln230Pro", "exons 6 to 8 deletion", "a biallelic loss", "a missense change",
+                   "one allele", "the genotype", "a variant", "a mutation", "Q230P", "the reference genotype",
+                   "a 3-year-old", "aged 4", "female", "a boy", "the family", "the mother", "the proband", "his line", "her line"]
+        for detail in details:
+            text = "Known patient-derived lines, " + detail + ", 5 mg/kg."
+            self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE"), self.severities(text), detail)
+            self.assertNotIn(("REVIEW", "CLINICAL_CASE_CELL_SYSTEM"), self.severities(text), detail)
+
+    def test_a_surfaced_sentence_is_review_when_a_study_is_named_and_block_when_not(self) -> None:
+        text = "Known: the proband received 5 mg/kg."
+        self.assertEqual(self.severities(text), {("BLOCK", "CLINICAL_CASE_LINKAGE")})
+        self.assertEqual(self.severities("## PMID 12345678\n\n" + text), {("REVIEW", "CLINICAL_CASE_ATTRIBUTED")})
+        self.assertEqual(self.severities("## PMID 12345678\n\n## Another section\n\n" + text), {("BLOCK", "CLINICAL_CASE_LINKAGE")})
+        self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE"), self.severities("## PMID 12345678\n\nQ230P.\n\n" + text))
+
+    def test_stage_three_weakens_nothing_the_old_reading_already_blocked(self) -> None:
+        for text in ("The patient-derived lines received 5 mg/kg.", "## PMID 12345678\n\nThe proband received 5 mg/kg."):
+            self.assertEqual(self.severities(text), {("BLOCK", "CLINICAL_CASE_LINKAGE")}, text)
+        self.assertEqual(self.severities("Linee note derivate dal paziente, 5 mg/kg."), {("BLOCK", "CLINICAL_CASE_LINKAGE")})
+        self.assertEqual(self.severities("No proband is described; 5 mg/kg is a mouse dose."), set())
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""

@@ -32,7 +32,7 @@ Per need: `id`, `label`, `family`, `track` and `goal` (two separate objects, eac
 - `evidence_scope` (per observation; the need-level list is the union of its observations): the bridge's labels (`WWOX_EXPERIMENT_IN_DEE_SYSTEM`, `WWOX_BIOLOGY_OTHER_CONTEXT`,
   `OTHER_DISEASE_PRECEDENT`, `COMPUTATIONAL_RESULT`) plus `UNVERIFIED_HYPOTHESIS`; the model type (mouse null, neuron-specific
   deletion, organoid, patient cells, case report, fly) is on each observation. Computational results are repository analyses of
-  deposited data, not experiments. Scope labels follow the bridge's definition; non-neural systems (fibroblasts, mouse embryonic fibroblasts, blood) are labelled `WWOX_EXPERIMENT_IN_DEE_SYSTEM` where they are patient-derived or engineered knockout cells, and the observation says they are non-neural.
+  deposited data, not experiments. Scope labels follow the bridge's definition; non-neural systems (fibroblasts, mouse embryonic fibroblasts, blood) are labelled `WWOX_EXPERIMENT_IN_DEE_SYSTEM` where they are donor-derived or engineered knockout cells, and the observation says they are non-neural.
 - `coverage`: `NOT_ASSESSED` everywhere; the module sets it.
 
 **Track** A = variant-independent, B = variant- or lesion-specific. **Goal** = `deep_recovery` (restore the lost function) or
