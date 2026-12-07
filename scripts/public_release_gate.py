@@ -1319,6 +1319,39 @@ def described_individuals(text: str, rel: str, line_of) -> list[Finding]:
     return found
 
 
+# Privacy stage 6.2 to 6.4 (2026-12-07, ADV after ADV-597). These searches can only list: the words are too open or too
+# often innocent to stop a publication.
+LISTED_ONLY = (
+    ("SINGLE_PATIENT_NEAR_ALLELE", "A single patient is mentioned beside a reference allele.", quicker(re.compile(
+        r"(?i)\b(?:an?|one|this|that|the|our|il|la|un|una|une|el|le|ein|eine|der|die|diese[rs]?|questo|questa|este|esta|"
+        r"cette|unsere?|nostr[oa]|nuestr[oa]|notre)\s+(?:(?:young|male|female|affected|index)\s+)?"
+        r"(?:patient(?:in|e)?|paziente|paciente)\b(?![- ](?:\d|derived|specific|based|alleles?|genotypes?|level|class|count|"
+        r"cells?|fibroblasts?|organoids?|ipscs?|samples?|lines?|material|tissue|data|registr|cohort|series|group|"
+        r"organi[sz]ation|advoca|population))"))),
+)
+
+
+def listed_only(text: str, rel: str, line_of) -> list[Finding]:
+    """One REVIEW per file and kind of mention within reach of a reference allele; every line is named."""
+    one_line_records = Path(rel).suffix.lower() in (".jsonl", ".tsv", ".csv")
+    windows = []
+    for match in sorted((m for allele in (VARIANT_A, VARIANT_B) for m in allele.finditer(text)), key=re.Match.start):
+        low, high = max(0, match.start() - DESCRIBED_REACH), match.end() + DESCRIBED_REACH
+        if one_line_records:
+            low = max(low, text.rfind("\n", 0, match.start()) + 1)
+            stop = text.find("\n", match.end())
+            high = min(high, len(text) if stop < 0 else stop)
+        windows.append((low, high))
+    found = []
+    for code, message, pattern in LISTED_ONLY:
+        numbers = dict.fromkeys(line_of(word.start()) for low, high in windows for word in pattern.finditer(text, low, high))
+        if numbers:
+            first, *others = numbers
+            more = f" Also line(s) {', '.join(map(str, others))}." if others else ""
+            found.append(Finding("REVIEW", code, rel, first, f"{message} Not blocked; read it before publishing.{more}"))
+    return found
+
+
 def attribution_at(text: str, rel: str, offset: int) -> str:
     """The attribution window of the record that holds `offset`."""
     holder = None
@@ -1559,7 +1592,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "81fa5d0db8b43294b342d64269b8c9132dc2cda33df683e84392f49cb2af7208"
+GUARDS_WRITTEN_FOR = "cd8f82ad250220a40cf14a66507132cf2cc798dc5aa1f638d9a3d1c7297add9b"
 
 
 def scan_source_digest() -> str:
@@ -1569,7 +1602,7 @@ def scan_source_digest() -> str:
     except (OSError, TypeError):
         return ""
     parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
-    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS), _NOT_A_PERSON_FORM.pattern, _NOT_A_PERSON_NEXT.pattern, _SON_AFTER.pattern, _SON_AFTER_ARTICLE.pattern, _SON_ENDS_A_PHRASE.pattern, _SON_THE_GENE.pattern, _SPANISH_PARTICIPLE.pattern, _FOLLOWS_ITS_NOUN.pattern, _CELL_OR_ANIMAL_BEFORE.pattern, QUOTED_PARENT_WORD.pattern, WORD_FOR_WORD.pattern]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS), _NOT_A_PERSON_FORM.pattern, _NOT_A_PERSON_NEXT.pattern, _SON_AFTER.pattern, _SON_AFTER_ARTICLE.pattern, _SON_ENDS_A_PHRASE.pattern, _SON_THE_GENE.pattern, _SPANISH_PARTICIPLE.pattern, _FOLLOWS_ITS_NOUN.pattern, _CELL_OR_ANIMAL_BEFORE.pattern, QUOTED_PARENT_WORD.pattern, WORD_FOR_WORD.pattern, *(pattern.pattern for _, _, pattern in LISTED_ONLY)]
     parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
 
@@ -1883,9 +1916,11 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                 findings.append(item)
         if has(*VARIANT_A_DIGITS, "1057"):
             if plain == heard:
-                findings.extend(described_individuals(text, rel, functools.partial(line_number, text)))
+                read, line_there = text, functools.partial(line_number, text)
             else:
-                findings.extend(described_individuals(plain, rel, line_in_file))
+                read, line_there = plain, line_in_file
+            findings.extend(described_individuals(read, rel, line_there))
+            findings.extend(listed_only(read, rel, line_there))
         if has("PRIVATE KEY-----"):
             add_matches(
                 findings, root, path, text, "PRIVATE_KEY",
@@ -1922,7 +1957,7 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
 
 # bound here, not by name at call time: a test that wraps the scan must not read as a changed scan
 SCAN_PARTS = (scan_privacy_and_secrets, linkage_findings, new_form_finding, holds_a_new_form, record_blocks, semantic_blocks,
-              both_vocabularies, plain_copy, described_individuals, alleles_beside, names_a_person, set_aside_quoted_words)
+              both_vocabularies, plain_copy, described_individuals, alleles_beside, names_a_person, set_aside_quoted_words, listed_only)
 
 
 def scan_links(root: Path, findings: list[Finding]) -> None:

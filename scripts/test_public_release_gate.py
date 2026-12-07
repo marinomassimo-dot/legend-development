@@ -729,6 +729,18 @@ class GateTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertIn(block, self.found(text))
 
+    def test_a_single_patient_beside_an_allele_is_listed_and_never_blocks(self) -> None:
+        listed = ("REVIEW", "SINGLE_PATIENT_NEAR_ALLELE")
+        for words in ("One patient had", "La paziente aveva", "Un paciente tenía", "Eine Patientin hatte", "La patiente avait"):
+            with self.subTest(words=words):
+                self.assertIn(listed, self.found(f"{words} Q230P."))
+        for words in ("Six patients had", "Patient-derived lines had", "The patient fibroblasts had", "The patient registry lists",
+                      "No patient had", "Patient 5 had", "The patient allele is"):
+            with self.subTest(words=words):
+                self.assertNotIn(listed, self.found(f"{words} Q230P."))
+        self.assertNotIn(listed, self.found(f"One patient. {'Filler words. ' * 40}Q230P."))
+        self.assertEqual({"REVIEW"}, {severity for severity, code in self.found("One patient had Q230P.") if code == listed[1]})
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""
