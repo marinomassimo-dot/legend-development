@@ -28,3 +28,8 @@ The purpose is a critical appraisal of controls in published knockdown experimen
 ## For the operator (the only route to the provider)
 
 Forward this report, with the counts, to the provider's safeguards/feedback channel as a false-positive pattern report (rare-disease literature appraisal, category `bio`), asking whether an allow-listed research context exists for this deployment. If the provider allows a research context or tells us which response features trigger, that is the removal.
+
+## Addendum 2026-12-07 ~18:40Z: a stop on pure bookkeeping
+
+- 18:24Z: window `cdad5e49` (IT successor) was stopped, category `bio`, while doing a read-only audit of the portfolio TSV (counting, per waiting row, whether an ending condition and an owner are named). Tool before the stop: Bash. Work class: coordination bookkeeping over research rows, no experiment, no molecular-biology method discussed. Census after it: 140 stops in 57 sessions.
+- This weakens the hypothesis above (that the classifier reacts only to molecular-biology method vocabulary): it also fires on tabular bookkeeping where the rows only mention a rare disease and its candidate drugs. Pattern, not proof.
