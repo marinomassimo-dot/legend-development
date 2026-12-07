@@ -2006,10 +2006,12 @@
     },
     {
      "step": "2026-12-07 atlas build as a landing check only when the gate or graph_curator changes; report the measured extra time of the first landing that runs it",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after fe313b867, decision 3",
-     "accepted_at": "2026-12-07T14:19:42Z"
+     "accepted_at": "2026-12-07T14:19:42Z",
+     "evidence": "1dea7004d on main: first landing ran pages.py --check, PASS in 109 s; suites wall 113 s against 88 s for the next longest suite (about 25 s extra); selected only for the gate or graph_curator",
+     "updated_at": "2026-12-07T14:36:52Z"
     }
    ]
   }
