@@ -1920,6 +1920,23 @@
      "accepted_at": "2026-12-07T10:06:38Z",
      "evidence": "HE_PRIVACY_RULE_COVERAGE_20261207.md; stage 1 of the rule with 8 planted cases, 93 tests, privacy scan of main blocks nothing; ADV go of 2026-12-07 for the rule edit",
      "updated_at": "2026-12-07T10:27:34Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 2: land the Italian forms (local branch he/privacy-italian-forms-20261207) once the five lines are reworded on main",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "ADV message to HE 2026-12-07 (staging approved)",
+     "accepted_at": "2026-12-07T10:39:21Z",
+     "blocker": "five lines of main would block; ADV assigned their rewording to IT_49",
+     "no_condition": "IT_49's SHA is not known yet",
+     "updated_at": "2026-12-07T10:39:21Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 3: whole-word negation for clinical and geographic rules, newly surfaced published-attributed hits as REVIEW; measure what still blocks on main before landing",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV decision to HE 2026-12-07",
+     "accepted_at": "2026-12-07T10:39:22Z"
     }
    ]
   }
@@ -3406,6 +3423,20 @@
    "at": "2026-12-07T10:06:38Z",
    "source": "ADV message to HE 2026-12-07 (coverage gap found by IT_49)",
    "step_sha256": "5bcd301ea8a4",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T10:39:21Z",
+   "source": "ADV message to HE 2026-12-07 (staging approved)",
+   "step_sha256": "076de45c2d85",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T10:39:22Z",
+   "source": "ADV decision to HE 2026-12-07",
+   "step_sha256": "cb3dff7a60c3",
    "reopened_block": false,
    "authorised_by": null
   }

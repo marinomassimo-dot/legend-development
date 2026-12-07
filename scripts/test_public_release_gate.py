@@ -149,6 +149,12 @@ class GateTests(unittest.TestCase):
                      "The patient was removed; " + a + " and " + b + " are worked examples."):
             self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("w.md", text + "\n"), text)
 
+    def test_known_limit_an_unrelated_negation_still_silences_the_variant_rule(self) -> None:
+        """Records the limit, does not endorse it: whoever binds the negation to the person word turns this into assertIn."""
+        a, b = "Q230P", "c.1057-2A>G"
+        text = "The proband has " + a + " and " + b + "; no seizures that week.\n"
+        self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("k.md", text))
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""
