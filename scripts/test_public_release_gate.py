@@ -673,6 +673,29 @@ class GateTests(unittest.TestCase):
             with self.subTest(words=words):
                 self.assertEqual(set(), self.found(f"{words}: Q230P."))
 
+    def test_both_alleles_beside_a_described_individual_block(self) -> None:
+        block = ("BLOCK", "ALLELE_PAIR_BESIDE_DESCRIBED_INDIVIDUAL")
+        pair = "The panel lists Q230P. It also lists c.1057-2A>G."
+        for words in ("A girl was seen.", "Her scan was normal.", "A 4-year-old was assessed.", "Una bambina fu vista.",
+                      "Un muchacho fue visto.", "Ein Kleinkind kam.", "Une écolière est venue."):
+            with self.subTest(words=words):
+                self.assertIn(block, self.found(f"{words} {pair}"))
+                self.assertIn(block, self.found(f"{pair} {words}"))
+        for words in ("Sister clones were made.", "Newborn mice were used.", "Daughter cells were counted.",
+                      "Con un seguimiento de 2 años.", "Eine zweijährige Studie.", "Baby hamster cells were used.",
+                      "A published group was counted."):
+            with self.subTest(words=words):
+                self.assertNotIn(block, self.found(f"{words} {pair}"))
+        self.assertNotIn(block, self.found("A girl was seen. The panel lists Q230P."))
+        self.assertNotIn(block, self.found(f"A girl was seen. {'Filler words. ' * 40}{pair}"))
+        for name, text, expected in (("one.tsv", f"A girl.\t{pair}\n", True), ("two.tsv", "A girl, Q230P.\nc.1057-2A>G\n", False)):
+            with self.subTest(file=name):
+                root = self.make_repo()
+                (root / name).write_text(text, encoding="utf-8")
+                findings = []
+                GATE.scan_privacy_and_secrets(root, findings)
+                self.assertEqual(expected, block in {(f.severity, f.code) for f in findings})
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""

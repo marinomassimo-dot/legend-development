@@ -1224,10 +1224,35 @@ DESCRIBED_INDIVIDUAL = quicker(re.compile(
 DESCRIBED_REACH = 350
 
 
+# Privacy stage 5.4 (2026-12-07, ADV decision after ADV-596): both reference alleles beside a described individual
+# block, with no linking phrase. A word that names no person stays a REVIEW: a duration ("de 2 años", "zweijährig"), or a
+# family or age word that qualifies cells or animals ("sister clones", "newborn mice").
+_NOT_A_PERSON_FORM = re.compile(r"(?i)(?:di|de|a) |.*(?:jährig|monatig)")
+_NOT_A_PERSON_NEXT = re.compile(
+    r"(?i)[- ](?:mice|mouse|rats?|pups?|animals?|hamster|zebrafish|larvae|cells?|clones?|chromatids?|lines?|cultures?|"
+    r"colony|colonies|strains?)\b")
+
+
+def alleles_beside(text: str, words: dict, one_line_records: bool, line_of) -> int | None:
+    """The first line of a person word that has both reference alleles within reach, or None."""
+    spans = [[m.span() for m in allele.finditer(text)] for allele in (VARIANT_A, VARIANT_B)]
+    if not all(spans):
+        return None
+    for start, word in sorted(words.items()):
+        if _NOT_A_PERSON_FORM.match(word.group()) or _NOT_A_PERSON_NEXT.match(text, word.end()):
+            continue
+        if all(any(low - word.end() <= DESCRIBED_REACH and start - high <= DESCRIBED_REACH
+                   and not (one_line_records and "\n" in text[min(low, start):max(high, word.end())])
+                   for low, high in allele) for allele in spans):
+            return line_of(start)
+    return None
+
+
 def described_individuals(text: str, rel: str, line_of) -> list[Finding]:
     """One REVIEW per file and code, at its first allele line: with or without a published study named within 700 characters.
     The message names every other line that holds the allele or the word, so that a landing can tell what is new."""
     lines: dict[str, dict[int, None]] = {}
+    people: dict[int, re.Match] = {}
     one_line_records = Path(rel).suffix.lower() in (".jsonl", ".tsv", ".csv")
     for match in sorted((m for allele in (VARIANT_A, VARIANT_B) for m in allele.finditer(text)), key=re.Match.start):
         low, high = max(0, match.start() - DESCRIBED_REACH), match.end() + DESCRIBED_REACH
@@ -1238,12 +1263,17 @@ def described_individuals(text: str, rel: str, line_of) -> list[Finding]:
         words = list(DESCRIBED_INDIVIDUAL.finditer(text, low, high))
         if not words:
             continue
+        people.update((word.start(), word) for word in words)
         attributed = STUDY_IDENTIFIER.search(text, max(0, match.start() - 700), match.end() + 700)
         code = "DESCRIBED_INDIVIDUAL_ATTRIBUTED" if attributed else "DESCRIBED_INDIVIDUAL_NEAR_ALLELE"
         named = lines.setdefault(code, {})
         named[line_of(match.start())] = None
         named.update(dict.fromkeys(line_of(word.start()) for word in words))
     found = []
+    pair_line = alleles_beside(text, people, one_line_records, line_of)
+    if pair_line is not None:
+        found.append(Finding("BLOCK", "ALLELE_PAIR_BESIDE_DESCRIBED_INDIVIDUAL", rel, pair_line,
+                             "Both reference alleles stand beside a described individual."))
     for code, numbers in lines.items():
         first, *others = numbers
         more = f" Also line(s) {', '.join(map(str, others))}." if others else ""
@@ -1492,7 +1522,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "5e79ee702a1fddcb7acd71ef6de6348d9d92d2b78393bb2823b938d52be496ca"
+GUARDS_WRITTEN_FOR = "781a48b6cab172c310c1c638683b4813bd98e75060fa502b8cb3039c2d35fe16"
 
 
 def scan_source_digest() -> str:
@@ -1502,7 +1532,7 @@ def scan_source_digest() -> str:
     except (OSError, TypeError):
         return ""
     parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
-    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS)]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS), _NOT_A_PERSON_FORM.pattern, _NOT_A_PERSON_NEXT.pattern]
     parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
 
@@ -1826,7 +1856,7 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
 
 # bound here, not by name at call time: a test that wraps the scan must not read as a changed scan
 SCAN_PARTS = (scan_privacy_and_secrets, linkage_findings, new_form_finding, holds_a_new_form, record_blocks, semantic_blocks,
-              both_vocabularies, plain_copy, described_individuals)
+              both_vocabularies, plain_copy, described_individuals, alleles_beside)
 
 
 def scan_links(root: Path, findings: list[Finding]) -> None:
