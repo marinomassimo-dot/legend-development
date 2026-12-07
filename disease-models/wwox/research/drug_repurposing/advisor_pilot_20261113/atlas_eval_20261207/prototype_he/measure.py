@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import copy
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -39,7 +40,8 @@ def current(graph, safe, query, limit):
 
 
 def found(wanted, text):
-    return [w for w in wanted if w.casefold() in text.casefold()]
+    # Bounded on the right, so that a record id does not match a longer one (DL-MECH-03 in DL-MECH-034).
+    return [w for w in wanted if re.search(re.escape(w) + r"(?![0-9A-Za-z_])", text, re.I)]
 
 
 def main(argv=None) -> int:
@@ -61,9 +63,11 @@ def main(argv=None) -> int:
             old = current(graph, safe, query, 10)
             ranked, _ = index.search(query)
             rows = [("current search+open 10", old["with_open_tokens"], old["text"], f"hits {old['hits']}, search alone {old['search_tokens']} tok, crashes unfixed {old['crash']}")]
+            wide = current(graph, safe, query, 25)
+            rows.append(("current search+open 25", wide["with_open_tokens"], wide["text"], ""))
             rows.append(("new search 10", ap.cost(ap.search_text(index, query, 10)), ap.search_text(index, query, 10), f"hits {len(ranked)}"))
             rows.append(("new search 25", ap.cost(ap.search_text(index, query, 25)), ap.search_text(index, query, 25), ""))
-            for budget in (1500, 3000, 6000):
+            for budget in (1500, 3000, 6000, 12000):
                 out = ap.pack(index, query, budget)
                 marks = sum(1 for line in out.splitlines() if line.startswith("! "))
                 quals = sum(1 for line in out.splitlines() if line.startswith("~ "))

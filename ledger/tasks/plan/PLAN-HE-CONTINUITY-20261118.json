@@ -1852,10 +1852,12 @@
     },
     {
      "step": "2026-12-07 Atlas prototype (ranked search + bounded pack) in a new removable folder, measured on T1-T6; adoption is ADV's",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message to he_am 2026-12-07 (Atlas evaluation follow-up); no Codex-owned file edited",
-     "accepted_at": "2026-12-07T04:29:28Z"
+     "accepted_at": "2026-12-07T04:29:28Z",
+     "evidence": "atlas_eval_20261207/prototype_he/ (frozen 0e42459b6 before the keys); RESULT_ATLAS_PACK_HE_20261207.md; T3 2/2, T4 16 of 16 linked keys, 914 citations unlinked by the loader; no existing file edited; adoption is ADV's",
+     "updated_at": "2026-12-07T04:35:58Z"
     }
    ]
   }
