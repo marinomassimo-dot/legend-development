@@ -1137,7 +1137,7 @@ document and costs zero: the caption declares the generator** — FigureLabs (Fi
   compensation: a proximal, signed and pharmacologically mature node that **nobody here has yet
   guardato**.
 
-### ✅ Debito multi-hop chiuso lo stesso giorno — 103 riferimenti, 35 WWOX-diretti, 4 preprint
+### ✅ Multi-hop debt closed the same day — 103 references, 35 WWOX-direct, 4 preprints
 
 **The verdict on the delimiter is computed, not asserted:** 100% of the accepted entries begins
 with the first author's surname, 87.4% carries a DOI, and the check prints a rejection if one
@@ -2075,7 +2075,7 @@ paper the effect were inhibitory, the model of `27308504` is overturned.
 full body, all eight captions, **3 figures of 8** inspected, **5 supplementary
 non recuperate**.
 
-### La risposta, e la direzione regge mentre la fermezza no
+### The answer: the direction holds while the firmness does not
 
 **The sign is positive**, so the model of `27308504` is not overturned. But the chain
 of the statement, three papers and three fingerprint-verified artefacts, reads as follows:
@@ -2516,7 +2516,7 @@ that **PAPER 039 declares `coverage_status: complete_fulltext_read`** — so the
 claims a complete reading and the ledger contains a reconstruction. It is the misalignment that
 the ratchet `registry_only_fulltext_declarations` counts, seen from the inside.
 
-### Cosa ha prodotto la lettura mirata
+### What the targeted reading produced
 
 `DL-MECH-094` — the OXPHOS↓/glycolysis↑ signature is **confounded with the differentiation defect** that
 the paper declares in the title of the section from which the datum comes. Operational consequence: a
@@ -2626,7 +2626,7 @@ that failed by returning a small and plausible number. **`figures_present` deriv
 means reading the captions; it never meant waiting for a parser to know how
 to count.** The budget is a means, not a gate.
 
-### Cosa chiude, e cosa aggiunge
+### What it closes, and what it adds
 
 | | |
 |---|---|
@@ -2639,7 +2639,7 @@ knew the sign.** ITCH appears 18 times in the canonical files and **every** ment
 something to *inhibit* (`DIS-001`, which rightly advises against: it would take away from WWOX the
 DDR function via ATM). **None says that ITCH activity raises WWOX abundance.**
 
-### 🔴 La convergenza: due premesse aperte, un solo esperimento
+### 🔴 The convergence: two open premises, one experiment
 
 `DIS-003` rejects *«boosting WWOX expression»* **because the bottleneck is downstream of
 transcription** — and ITCH-mediated K63 ubiquitination **is** a downstream handle
@@ -2664,7 +2664,7 @@ holds; but whoever follows the legend for the **K274** spectrum ends up on a blo
 **Counting the panels by reading is what put it in front of me; a parser would have counted seven
 lettere e tirato dritto.**
 
-### ✅ CHIUSO la stessa sera — seconda passata sui pannelli, metodi e referenze
+### ✅ CLOSED the same evening — second pass over panels, methods and references
 
 Receipt **`FTR-20260810-24550385-02`**, `complete_fulltext_read`, which closes the partial `-01`.
 Manifest **20 locator, 9 artefatti**, `MANIFEST STRICT PASS` sotto entrambi i validatori.
@@ -2892,7 +2892,7 @@ the operation I was told not to do.
 **No new `FT-` number**, deliberately: two numbering collisions in two days were
 enough. This block must be **folded back inside the entry of the nine** by whoever integrates.
 
-## Esito, registrato in entrambi i casi
+## Outcome, recorded in both cases
 
 | PMID | PMCID | DOI | licenza (letterale) | classe |
 |---|---|---|---|---|
@@ -2953,7 +2953,7 @@ them to me returned the same `42082822` for `FT-013` **and** `FT-014`. Reading t
 wrote it suspected it and declared it, and that is why they passed the `FT-`, which are
 content addresses, instead of the PMID.
 
-## Esito
+## Outcome
 
 | voce | PMID | PMCID | licenza (letterale) | classe |
 |---|---|---|---|---|
@@ -3344,7 +3344,7 @@ number is never a denominator.
 | **`12514174`** Chang 2003 | 🟡 **not on disk.** `pmcid: null`, not in PMC. Unpaywall: `is_oa: true`, hybrid, PDF at the publisher `jbc.org`. 🔴 **It must be retrieved and then screened**: it is a 2003 JBC PDF, contemporary with the one just rejected, and the risk that it carries the same corruption is high. **Screen before calling it a read.** 🔴 **And now the screening has a first move that costs a second and requires extracting nothing**: open the PDF and ask, **font by font**, whether it has a `ToUnicode`. `18487609` — a JBC five years later, same publisher, same typesetting chain — has `MathematicalPi-One`, `MathematicalPi-Four` and `Universal-GreekwithMathPi` **without a map**, and is `SUSPECT` by absence despite having seven. If the PDF that arrives resembles that one, **the answer is known before reading a line**. Necessary but not sufficient: the sentinel on the extracted text remains the arbiter. |
 | **`16061658`** Aqeilan 2005 | ✅ **ADJUDICATED on 2026-08-11**, on direct authorisation from the operator. Surface **still `SUSPECT` and not rehabilitated**: the text layer served only for orientation and coordinates. Receipt `-02`, `partial_fulltext_read`, **5/17 panels** — declared bound, not missed coverage. Figures 2, 3 and 4 remain a reading debt on this article. |
 
-### ✅ `16061658` — cosa ha dato l'aggiudicazione
+### ✅ `16061658` — what the adjudication gave
 
 **The `DATO`, anchored to the page.** YAP2 titration in co-IP: at low YAP2 *«ErbB-4
 interacts exclusively with WWOX»*; alzando YAP2, YAP ne guadagna un po' ma *«ErbB-4-WWOX
@@ -3461,7 +3461,7 @@ reopened or repeated the rest of the paper.
 
 ---
 
-## CORREZIONE APPEND-ONLY FT-062 — Salah 2013 LETTO E CHIUSO (2026-08-14)
+## APPEND-ONLY CORRECTION FT-062 — Salah 2013 READ AND CLOSED (2026-08-14)
 
 Read completed in a single run: structured XML and nine-page PDF, all sections,
 6/6 figure e 23/23 pannelli, 66/66 riferimenti; tabelle e supplementi `not_present`. Manifest
@@ -4250,7 +4250,7 @@ medium as an index. **Current status:** ⬜ open.
 
 ---
 
-## FT-083 — `PMID 36828035` (Hussain 2023) · ✅ lettura completa e claim corrette
+## FT-083 — `PMID 36828035` (Hussain 2023) · ✅ complete read and claims corrected
 
 **Paper:** PMID 36828035 — Hussain T, Sanchez K, Crayton J, *et al.*, *WWOX P47T Partial
 Loss-Of-Function Mutation Induces Epilepsy, Progressive Neuroinflammation, and Cerebellar
@@ -4271,7 +4271,7 @@ reference and not only for the hygiene of the register. **Historical priority:**
 
 ---
 
-## FT-084 — `PMID 30350478` (Hussain/Aldaz 2018) · la letteratura-premessa dietro `CLAIM 029`
+## FT-084 — `PMID 30350478` (Hussain/Aldaz 2018) · the premise literature behind `CLAIM 029`
 
 **Paper:** PMID 30350478 — Hussain T, Liu B, Shrock MS, Williams T, Aldaz CM, *WWOX, the FRA16D
 gene: A target of and a contributor to genomic instability*. Resolved from **ref. 12** of
@@ -4285,7 +4285,7 @@ literature or consistent with it. **Priorità:** medium-high. **Current status:*
 
 ---
 
-## FT-085 — `PMID 27773744` e `PMID 27869163` (Schrock 2016/2017) · le linee MEF usate, e la rotta Wwox–Brca1
+## FT-085 — `PMID 27773744` and `PMID 27869163` (Schrock 2016/2017) · the MEF lines used, and the Wwox–Brca1 route
 
 **Paper:** PMID 27773744 — Schrock MS, Karras JR, Guggenbiller MJ, Druck T, Batar B, Huebner K,
 *Fhit and Wwox loss-associated genome instability: A genome caretaker one-two punch*; e
@@ -4711,7 +4711,7 @@ literature. See the correction in `chang_ncku_wave2_node_independence_20260920.m
 
 ---
 
-## FT-098 — PMID 33134515 · TRAPPC6A in un transcriptional risk score AD, coorti indipendenti
+## FT-098 — PMID 33134515 · TRAPPC6A in a transcriptional risk score for AD, independent cohorts
 
 **Paper:** PMID 33134515 — Park 2020, *Neurol Genet* 6(6):e517 · PMCID `PMC7577551` · DOI 10.1212/NXG.0000000000000517
 **Surface:** non acquisito — solo metadata PubMed

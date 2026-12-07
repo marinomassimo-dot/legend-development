@@ -241,7 +241,7 @@
 
 ### DL-MECH-012 — WWOX is a *brake* on inflammatory signalling: its loss de-represses microgliosis/astrogliosis and the cytokine cascade (Aldaz axis, multi-tissue)
 - **Status**: maturing · **Tag**: DATO (convergent on ≥3 models) · **Fonte**: Aldaz lab — SCAR12 cerebellum (PMID 36828035, [DOI](https://doi.org/10.1016/j.pneurobio.2023.102425)); sepsis/neuroinflammation (PMID 39868255, [DOI](https://doi.org/10.1101/2025.01.17.633677)); VILI lung (PMID 38563965, [DOI](https://doi.org/10.1152/ajplung.00277.2023)) *(via PubMed)*
-- **L'indizio**: across all tissues **loss of WWOX increases inflammation** — cerebellum: progressive astro-microgliosis + Purkinje loss (Wwox^P47T); sepsis: worse cerebral gliosis/apoptosis after LPS; pulmonary endothelium: ↑ IL-6/IL-8/IL-1β/MCP-1 with **↑ERK/JNK and ↓p38 MAPK**, through zyxin. WWOX normally *holds back* pro-inflammatory signalling (WW scaffold on MAPK/NF-κB partners).
+- **The clue**: across all tissues **loss of WWOX increases inflammation** — cerebellum: progressive astro-microgliosis + Purkinje loss (Wwox^P47T); sepsis: worse cerebral gliosis/apoptosis after LPS; pulmonary endothelium: ↑ IL-6/IL-8/IL-1β/MCP-1 with **↑ERK/JNK and ↓p38 MAPK**, through zyxin. WWOX normally *holds back* pro-inflammatory signalling (WW scaffold on MAPK/NF-κB partners).
 - **ABC map**: A=WWOX-loss · B=**de-repression of MAPK(ERK/JNK)/NF-κB → cytokines → microglia/astrocytes** · C=druggable inflammatory node (→ DL-REPO-002) · **Causal statement**: `WWOX —restrains→ inflammatory_MAPK/NFκB_signaling`; therefore `WWOX(loss) —increases→ IL1β/IL6/IL8/MCP1 + gliosis` · **Belief**: medium-high (multi-tissue convergence, unambiguous direction)
 - **Catena di ragionamento**: this is the **mechanistic anchor** that makes REPO-002 directionally valid and raises the priority of the **neuroinflammation meta (meta 6, pending)**. At the disease level: if the SDR-mutated protein is globally unstable/absent ([[discovery_ledger_current#DL-MECH-008 — The anti-Wnt function of WWOX is WW-scaffold (DVL2 sequestration), not enzymatic → potentially *spared* by the SDR variant of the reference genotype|DL-MECH-008]]), it loses this brake too → the inflammatory axis is relevant for her. Note: the Aldaz model is **P47T (WW1-scaffold)**, a different domain from that of the reference genotype (SDR) → the anti-inflammatory brake could be in part a WW-scaffold function; to be verified whether it is WW- or SDR-dependent (links to MECH-006 enzyme-vs-scaffold).
 - **Why it matters**: opens a second therapeutic axis (downstream, symptomatic/slowing) complementary to gene therapy; and names activity biomarkers (GFAP/Iba1/cytokines — ⚠️ distal Tier 3, NOT a WWOX biomarker) · **Possible next step**: NS-020/021; 🔵 pointer attached by `CC-20261019-SCIENTIST-A-LIPID-06` (source: PMID 41704776, a 2026 narrative review read in full, WWOX absent): a lipid-derived danger signal (very-long-chain ceramide converted to sphingosine 1-phosphate, then NF-kB or IMD signalling) is the review's proposed link between lipid dysmetabolism and glial inflammation, from one group's fly work, stated by the review as causally unproven. No S1P or sphingolipid measurement exists in any WWOX system; the direction of any WWOX lipid change is not given by it (the mouse CerS2 papers of the same lot show the opposite lesion, loss of very-long species, also with a glial response (astrocytic GFAP rise or an expanded microglial subset)). IPOTESI, not a claim; clarify whether the inflammatory brake is WW- or SDR-dependent · **Interconnections**: [[discovery_ledger_current#DL-REPO-002 — Repurposed anti-neuroinflammatory drug as a lever for WWOX LoF (Aldaz axis): direction RESOLVED (WWOX-loss → inflammation ↑ → INHIBITION needed)|DL-REPO-002]], [[discovery_ledger_current#DL-MECH-008 — The anti-Wnt function of WWOX is WW-scaffold (DVL2 sequestration), not enzymatic → potentially *spared* by the SDR variant of the reference genotype|DL-MECH-008]], [[discovery_ledger_current#DL-MECH-010 — *Neuronal* WWOX (SynI) is SUFFICIENT to rescue non-cell-autonomous (myelin, gliosis) and systemic (glucose) phenotypes → the neuronal compartment is the upstream driver; the oligodendrocytic promoter (MBP) is less effective|DL-MECH-010]] (gliosis downstream of the neuron)
@@ -588,7 +588,7 @@ current state. A new row is appended there; a new lead is appended here.
 
 - 🔴 **UPDATE — 2026-09-21: the therapeutic gap of corollary (c) HAS BEEN FILLED, AND THE FOUR LEVERS ALL FAILED, IN THE SAME PATIENT.** Source: `PMID 35573960` (Riva A, Nobile G, … Zara F, Iacomino M 2022, *Front Pediatr* 10:847549, PMCID PMC9100683, Genova), **read in full**; receipt `FTR-20260921-35573960-01`; audit [`woree_phenotypic_approach_audit_20260921.md`](../analysis/woree_phenotypic_approach_audit_20260921.md). Verbatim, personally verified against the artefact:
   > *"Several anti-seizure medications (ASM) were ineffective (i.e., valproate, **vigabatrin**, clonazepam, clobazam, levetiracetam, rufinamide, and **CBD oil**) or determined adverse events such as extreme drowsiness or increased secretions (i.e., phenobarbital, nitrazepam). Moreover, **three cycles of ACTH had very poor results**. **The ketogenic diet did not significantly improve seizures and was suspended.**"*
-  - **Paziente (of the published case report `PMID 35573960`):** biallelic null — a stop
+  - **Patient (of the published case report `PMID 35573960`):** biallelic null — a stop
     `c.790C>T` (p.Arg264\*) and an 84 828 bp deletion that removes exon 6, each from a
     unaffected parent. **Two null alleles: no residual protein, no missense allele.**
   - **Onset on the FIRST DAY OF LIFE**, against a declared WOREE mean of 2–3 months: it is the extreme early tail. Asymmetric tonic seizures several times a day up to 50/day, which *"never responded to any pharmacological treatment"*.
@@ -1351,7 +1351,7 @@ The verified datum is Q230P → protein not detected; C299R neither confirms nor
 **`P282A` sits 1.3 Å from the catalytic triad**, **completely abolishes** the tumour-suppressor function (Zhang, in vitro and in vivo), the **protein is stable** — and **the homozygous carrier has no neurological disease at all**.
 → If confirmed, it would suggest that **the neuronal function of WWOX is not its SDR catalysis**. It would be relevant for the reference genotype (the rescue target would not be the enzymatic activity but the **presence/interactions** of the protein). **But it is n=1**, and Zhang's assays are on tumour lines, not neurons. **Flagged as an open puzzle, not as an inference.**
 
-### Limiti
+### Limits
 - Serie **piccola (n=11)** e fenotipi da fonti eterogenee (case report, coorti, ClinVar).
 - **Burial and KFERQ-proximity are confounded** for Q230/L239: they sit in the **same pocket**. I cannot separate *"generic core lesion"* from *"specific exposure of the CMA motif"* with geometry alone.
   **→ The experiment that separates them remains the same: mutate the motif (L187A/V190A) in the Q230P context.** If degradation persists, it is not the KFERQ.
@@ -1401,7 +1401,7 @@ The verified datum is Q230P → protein not detected; C299R neither confirms nor
 A molecular glue that re-buries a degron is a possibility **conditional** on validation of route, degron and functional folded state. It is not yet a design-ready target.
 ⚠️ **Constraint `D-04` to be verified before any design:** the lid helix is **6.8 Å from the catalytic triad** (S281/Y293/K297). A ligand there **risks occluding the active site** → *stable but inert*. **To be checked, not assumed.**
 
-### Limiti
+### Limits
 **Static**, **wild-type**, **AlphaFold** model (no experimental structure of the SDR exists). No dynamics: **MD (WT vs Q230P, SASA/RMSF at 187-191) remains the correct in-silico test**, and cannot be run in-session (μs on GPU are needed; a short run would give a **self-confident false negative** — see `D-05`).
 
 ---
@@ -1583,7 +1583,7 @@ A molecular glue that re-buries a degron is a possibility **conditional** on val
 
 ---
 
-### DL-MECH-062 — Neuroligina-3 nello stesso set proteomico calpaina-sensibile
+### DL-MECH-062 — Neuroligin-3 in the same calpain-sensitive proteomic set
 
 - **Status:** `open-lead` · **Tag:** IPOTESI — ago incidentale
 - **Fonte:** Saadane et al. 2021, PMID 34214506, Table 2 (read from a rasterized image, not from the text layer).

@@ -19,7 +19,7 @@
 
 ---
 
-## Ipotesi
+## Hypotheses
 
 ### HYP-20260705-01 — Sleep/network-state as a WWOX-linked distal endpoint
 - **Lever:** 4 + 5
@@ -352,7 +352,7 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
 - 🔵 **UPDATE 2026-10-29 (`BATCH_20261019_027`, `CC-20261029-INTEGRATOR-IT6-REGISTRIES-01`; IT6 P5 and P6; EXPLORATORY; NOT WWOX EVIDENCE for every external item; Status, tags and the minimal falsifying experiment are unchanged).** (1) A proposed order of work, not a ranking: the wild-type function ruler first (see the update on `DL-BIO-085`), then the three-fraction fate experiment, then the lever panel; the ruler is what converts a fold gain in protein into a function number. (2) Route blockade of a destabilised cytosolic enzyme returned protein of unequal worth in the best-resolved precedent, cystathionine beta-synthase (a PLP tetramer; NOT WWOX EVIDENCE): stabilisation sufficed for a regulatory-domain allele in mouse liver, improved three catalytic-domain alleles and failed for one; an ERAD arm raised the activity of one allele without a change in its half-life while another gained both; the better drug did not track proteasome inhibition; effective exposure was toxic and tolerated exposure gave no significant activity gain for the allele that had rescued at high exposure; wild type rose alongside. In ASPA C152W (`paper_registry_current#PAPER 434`) blocking the Hsp70/Hsp110 route accumulated insoluble pellet protein whose activity was not measured (yeast and U2OS; the authors' attempts could not test it; the earlier reports they cite give none in COS-7 cells and, in the Discussion, very low activity in Pichia) [corrected 2026-11-25, ADV-279]. Whether a stabilised Q230P-class protein is active is predicted by neither: if it behaves like a catalytic-domain allele stabilisation alone is expected to be insufficient, and the repository red-team record expects a lysosomal route, which would make a proteasome arm the wrong lever; both expectations are unranked. (3) No experiment gave a route blocker, chaperone or proteostasis modulator to a WWOX missense system beyond the P252A route arms (searches screened by title, not proof of absence), and no precedent separates stabilisation from a transcript effect (transgene mRNA under treatment is absent from all four CBS papers). The prediction fails if a stabilised Q230P-class protein is active on the ruler. Card A02 was revised; A05 stays an abstention. Sources: `drug_repurposing/wwox_function_reference_it6_20261029.md`, `drug_repurposing/broad_recovery_it6_p6_20261029/README.md`; independently verified; receipts `FTR-20261029-37319242-01`, `FTR-20261029-38051092-01`, `FTR-20261029-39041895-01`, `FTR-20261029-31605637-01`, `FTR-20261029-33914734-02`. Not medical advice.
 - 🔵 **NOTE 2026-10-30 (`BATCH_20261019_030`, `CC-20261030-INTEGRATOR-IT8-BATCH-01`; IT8 P3 pharmacological qualification; EXPLORATORY; NOT WWOX EVIDENCE; non-canonical note; the Status, the absence of a ranking line and the reopening condition are unchanged; no claim is promoted and no support is added)** Identity and potency of the phenylbutyrate arm: the HDAC value carried earlier is the sodium-salt record (Ki about 6.3 micromolar), while the parent acid carries 2.8 micromolar in the same document and assay, so the two records of one paper differ 2.3 fold; HDAC1 IC50 is 162,000 nM on the salt and 64,000 nM on the acid (different documents). At the US label Cmax the class I and IIb IC50s of the acid are exceeded about 5 to 20 fold, so a phenylbutyrate arm cannot be read as a chaperone arm at any concentration of that order; no folding, binding or chaperone potency on any client was found, and the HDAC-free arm remains a condition of the experiment. Source: `drug_repurposing/pharmacological_qualification_it8_p3_20261029/README.md` (database and label values; primary papers largely unread; a database measure is not proof of functional benefit). Association is not modulation is not rescue. Not medical advice; no dose.
 
-## Aggiornamento 2026-07-10 a HYP-20260709-08 (rescue proteostatico) — **la domanda cambia forma**
+## Update 2026-07-10 to HYP-20260709-08 (proteostatic rescue) — **the question changes shape**
 
 > I am not adding a hypothesis: I am refining the existing one, because the allelic series that has just closed changes its target.
 
@@ -428,7 +428,7 @@ Point 4 of the plan foresees MG-132 as a probe. In the analogue, MG-132 is mute.
 **3. ⚠️ HSP70 co-inducers could make things worse — and I include a candidate that I myself had proposed.**
 **Arimoclomol** has a paediatric profile that seemed ideal (NPC, 2-18 years, FDA-approved, 48-month OLE). But **HSC70 is the chaperone that delivers the mutant to the lysosome**. Amplifying the HSP70 axis risks **accelerating** the degradation of Q230P. **I withdraw the candidate**: the direction of the effect is not known and could be reversed. It stands as a general warning: *"it is a chaperone" does not give the sign of the effect — it depends on which chaperone and which pathway.*
 
-### 🟢 Cosa la CMA apre, invece
+### 🟢 What CMA opens instead
 
 The mutant is not degraded because it is **broken**: it is degraded because it is **floppy**. The flexibility exposes the KFERQ. So the correct target is a **conformational stabiliser of the SDR fold**, which should (a) reduce the exposure of the motif → less CMA → more protein, and (b) perhaps restore function.
 **Operational novelty: there is now a direct mechanistic readout to measure it** — loss of the co-IP with HSC70 and of the co-localisation with LAMP1. Before, the readout was only "how much protein do I see", which [[discovery_ledger_current#⭐ DL-MECH-033 — The WWOX allelic series: **protein quantity does not predict severity. Residual function matters.**|DL-MECH-033]] had already taught us to distrust.
@@ -440,7 +440,7 @@ The mutant is not degraded because it is **broken**: it is degraded because it i
 The same patient carries **P282A**: same SDR domain, **stable protein, no binding to HSC70** — and **completely devoid of function** (it inhibits neither growth nor invasion, in vitro and in vivo; it loses binding to POLE4).
 → **For WWOX SDR missense variants, stability and function are separable.** The doubt already marked in HYP-08 (*"it could be stable-but-inert"*) now has a **real case**. **The functional readout is not optional: it is the measurement that counts.**
 
-### Limiti onesti
+### Honest limits
 
 - The homozygous P252A+P282A patient **had no neurological disease**: they are **hypomorphs**, not equivalent to Q230P (severe WOREE). **The mechanism transfers; the severity does not.**
 - All in thyroid cancer lines and HEK293T **in overexpression**, not in neurons or patient cells. CMA is tissue-specific.

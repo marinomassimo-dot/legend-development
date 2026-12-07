@@ -24,6 +24,8 @@ the repeated `prev_batch_commit_id` and the `target_wm_version` / `last_wm_updat
 `BATCH_20260909_001` — and none of them is a current value.
 
 ```yaml
+batch_20261206_020_scope: "No version bump, WM_v7.29 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59 (IT successor 48, English translation of the repository, operator order 2026-12-06 relayed by ADV). Twenty-one Italian headings (therapeutic 4, discovery 3, queue 14) and two Italian bold lead-ins. No reference to any of the old heading texts exists in the repository. MINOR, no status or grade changed; no PAPER record added."
+batch_20261206_020_candidates: "CC-20261207-ORCHESTRATOR-EN-TRANSLATION-HEADINGS-02 (propagated)"
 batch_20261206_019_scope: "No version bump, WM_v7.29 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59 (IT successor 48, English translation of the repository, operator order 2026-12-06 relayed by ADV). 196 short Italian lines (table cells, list items, wrapped fragments) that the extractor's two-function-word threshold never selected, in sections holding no held-chunk line: claim 12, paper 2, therapeutic 10, discovery 66, queue 106. MINOR, no status or grade changed; no PAPER record added."
 batch_20261206_019_candidates: "CC-20261207-ORCHESTRATOR-EN-TRANSLATION-SHORT-LINES-01 (propagated)"
 batch_20261206_018_scope: "No version bump, WM_v7.29 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59 (IT successor 48, English translation). Wording fixes asked by the release regressions: one claim line and two paper lines reworded away from forbidden rewrite phrasings, one discovery table cell states the K63 remark as an analogy, one locator count moved next to its manifest path. MINOR, no status or grade changed; no PAPER record added."
