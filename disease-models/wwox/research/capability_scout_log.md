@@ -3472,3 +3472,761 @@ and states what the conversion drops. Candidate for the harness scout, not imple
 
 ## 2026-12-01 - ADV, CellGemma (operator request, normal capability discovery)
 Gap: no model-based prediction of a transcriptomic response to a perturbation in a neuronal context; measured signature sets (LINCS) carry a documented anti-proliferative confound. Candidate: CellGemma (Google DeepMind, Apache 2.0, 15.6 GB, human genes, ten public perturbation sets, none neuronal). Verdict: TRIAL, conditional and desk-only for now. This machine cannot run it (no GPU, 15 GB RAM); decoders do not transfer across assays; fine-tuning sets include L1000, so it cannot independently check LINCS-based results. CHANGE = NONE in the harness. Smallest improvement: a zero-inference overlap of the shipped mean-shift vectors (about 2 MB) with the held WWOX-KO signature, one SCI increment, row RP-056. Evidence: `drug_repurposing/cellgemma_capability_20261201/ASSESSMENT_CELLGEMMA_20261201.md`.
+
+## 2026-11-26 · scout_daily · Discovery:reopen:recoverable_it13_p3b_20261031/NP3B1
+
+**WWOX question.** A compound arm with a Ca2+ or multi-electrode-array readout in a WWOX-deficient human organoid or neuron culture a publication or deposit re
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [dataset/huggingface] Zenodo-ML/JUMP-RR-Compatible-Compound-Tables (2026-11-26, other, revision 8274fea90997, 4 files) [bridge to the question: compound] https://huggingface.co/datasets/Zenodo-ML/JUMP-RR-Compatible-Compound-Tables; [dataset/huggingface] Zenodo-ML/RASCAL-MCES-MassSpecGym-Compounds (2026-11-26, other, revision 2efd0f2f62b2, 4 files) [+1 mirror(s) merged] [bridge to the question: compound] https://huggingface.co/datasets/Zenodo-ML/RASCAL-MCES-MassSpecGym-Compounds; [paper/nature] Human colon organoid Transwell model for investigating epithelial growth and repair (2026-06-02, journal-article) [bridge to the question: human] https://doi.org/10.1038/s44385-026-00089-3; [paper/nature] A human cerebral organoid model of West Nile virus encephalitis shows innate immunocompetency (2026-03-07, journal-article) [bridge to the question: human] https://doi.org/10.1038/s41467-026-70281-x
+
+**Why asked.** reopen recoverable_it13_p3b_20261031 table row NP3B1 [NEEDS-DATUM] [disease-models/wwox/research/drug_repurposing/recoverable_it13_p3b_20261031/reopen_searches_it13_p3b.tsv @ blob df81bba161, main b8f59255b807]: "A compound arm with a Ca2+ or multi-electrode-array readout in a WWOX-deficient human organoid or neuron cultu"
+
+**If confirmed (decision).** reopen condition met? a publication or deposit reporting such an arm Roadmap: R2.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-26 · scout_daily · Discovery:open-slot
+
+**WWOX question.** unplanned find: no gap assumed
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] Wu-Junqi/biotask-lens (2026-11-26, none stated) https://github.com/Wu-Junqi/biotask-lens; [repository/github] User-Zhao-bot/BioMDT (2026-11-25, none stated) https://github.com/User-Zhao-bot/BioMDT; [model/huggingface] spadeMIA/falcon-h1-7b-base-biomedical-lora-r16 (2026-11-26, none stated) https://huggingface.co/spadeMIA/falcon-h1-7b-base-biomedical-lora-r16; [space/huggingface] Biomedical/Degradation_predict (2026-11-26, none stated) https://huggingface.co/spaces/Biomedical/Degradation_predict; [dataset/huggingface] healthcare-biomedical-ai/Viral-Vaccine-Clinical-Trial-Eligibility-Criteria-Reasoning-Dataset (2026-11-25, none stated) https://huggingface.co/datasets/healthcare-biomedical-ai/Viral-Vaccine-Clinical-Trial-Eligibility-Criteria-Reasoning-Dataset
+
+**Why asked.** open slot: no priority assumed
+
+**If confirmed (decision).** whether it reveals a question we did not know to ask Roadmap: R9.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-27 · scout_daily · PubMed:wwox_any
+
+**WWOX question.** New WWOX paper or external precedent that could reopen a research question
+
+**Contribution vs existing.** a grep of the tracked files by PMID, not intake triage (which decides new vs already read): no PMID is mentioned in the repository's tracked notes
+
+**Detected.** 43089433 Putative Deep Deletions at the WW Domain Containing Oxidoreductase (WWOX) Common Fragile S
+
+**Cost / licence.** abstract screen: minutes; a full read needs its receipt; PubMed metadata; full text per paper.
+
+**Proof.** https://pubmed.ncbi.nlm.nih.gov/?term=43089433
+
+**Outcome.** TO_TRIAGE (abstract = discovery, not a reading)
+
+## 2026-11-27 · scout_daily · Discovery:reopen:recoverable_it13_p3b_20261031/NP3B3
+
+**WWOX question.** A WT + AAV9-WWOX arm or a dead-mutant WWOX arm in the same protocol a report of either arm
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/nature] The CAPTCHA protocol (2026-05-20, journal-article) [bridge to the question: protocol] https://doi.org/10.1038/d41586-026-01085-8
+
+**Why asked.** reopen recoverable_it13_p3b_20261031 table row NP3B3 [NEEDS-DATUM] [disease-models/wwox/research/drug_repurposing/recoverable_it13_p3b_20261031/reopen_searches_it13_p3b.tsv @ blob df81bba161, main 839498933156]: "A WT + AAV9-WWOX arm or a dead-mutant WWOX arm in the same protocol a report of either arm"
+
+**If confirmed (decision).** reopen condition met? a report of either arm Roadmap: R1/R8.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-27 · scout_daily · Discovery:reopen:scout_it15_p5_20261101/0
+
+**WWOX question.** ChEMBL 37 SQLite/PostgreSQL dump (offline) Reopen when a task needs a gene-per-subunit or variant-aware potency table across many compounds,
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] indiser/Rxcheck (2026-06-03, MIT, default-branch head d6039826908c 2026-06-03, release none published) [bridge to the question: postgresql] https://github.com/indiser/Rxcheck; [repository/github] akaleem1/invivo-ai-platform (2026-05-11, MIT, default-branch head 697b6dba8f6e 2026-05-11, release none published) [bridge to the question: postgresql] https://github.com/akaleem1/invivo-ai-platform; [repository/github] yanis2003/Scientific-Data-Extraction-Pipeline (2026-03-23, none stated, default-branch head dfd7a60c589c 2026-02-09, release none published) [bridge to the question: postgresql] https://github.com/yanis2003/Scientific-Data-Extraction-Pipeline; [paper/nature] Uncovering the potential anti-cancer compounds from Strobilanthes cusia against colorectal cancer through network pharmacology and molecular (2026-06-15, journal-article) [bridge to the question: compounds] https://doi.org/10.1038/s41598-026-56319-6
+
+**Why asked.** reopen scout_it15_p5_20261101 table row 0 [WATCH] [disease-models/wwox/research/drug_repurposing/scout_it15_p5_20261101/decisions.tsv @ blob e35f77d452, main 839498933156]: "ChEMBL 37 SQLite/PostgreSQL dump (offline) Reopen when a task needs a gene-per-subunit or variant-aware potenc"
+
+**If confirmed (decision).** reopen condition met? Reopen when a task needs a gene-per-subunit or variant-aware potency table across many compounds, or when REST status.json returns 5xx for a Roadmap: R5.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-27 · scout_daily · Discovery:open-slot
+
+**WWOX question.** unplanned find: no gap assumed
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] merolaagi/ddd (2026-11-27, none stated) https://github.com/merolaagi/ddd; [repository/github] kkukadia/drug-repurposing (2026-11-26, none stated) https://github.com/kkukadia/drug-repurposing; [repository/github] khang-code/BTL8 (2026-11-26, none stated) https://github.com/khang-code/BTL8; [space/huggingface] cliqtomedia/crypto-prediction-markets-fx-data (2026-11-27, none stated) https://huggingface.co/spaces/cliqtomedia/crypto-prediction-markets-fx-data; [model/huggingface] unnati14/myopia-risk-prediction (2026-11-26, mit) https://huggingface.co/unnati14/myopia-risk-prediction; [model/huggingface] Sejal2610/nyc-airbnb-prediction (2026-11-26, mit) https://huggingface.co/Sejal2610/nyc-airbnb-prediction
+
+**Why asked.** open slot: no priority assumed
+
+**If confirmed (decision).** whether it reveals a question we did not know to ask Roadmap: R9.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-28 · scout_daily · Discovery:reopen:scout_it15_p5_20261101/2
+
+**WWOX question.** UniChem bulk files (table_dumps, wholeSourceMapping) Reopen only for a task needing >30 compound id joins across resources not covered by Ch
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [dataset/huggingface] knowledge-education-research-datasets/German-Word-Formation-and-Compound-Noun-Knowledge-QA-Dataset (2026-11-27, none stated, revision 956f3621cf42, 3 files) [bridge to the question: compound] https://huggingface.co/datasets/knowledge-education-research-datasets/German-Word-Formation-and-Compound-Noun-Knowledge-QA-Dataset; [dataset/huggingface] samyakbayar/pubchem-compounds (2026-11-24, cc0-1.0, revision f51e104fe539, 9 files) [bridge to the question: compound] https://huggingface.co/datasets/samyakbayar/pubchem-compounds; [dataset/huggingface] Zenodo-ML/MOTIVE-Bidirectional-Gene-Compound-Prediction-Rankings-22105202 (2026-11-24, cc0-1.0, revision f31307bad46c, 4 files) [bridge to the question: compound] https://huggingface.co/datasets/Zenodo-ML/MOTIVE-Bidirectional-Gene-Compound-Prediction-Rankings-22105202; [paper/nature] AI is ditching hallucinated references — and other bad habits (2026-11-19, journal-article) [bridge to the question: references] https://doi.org/10.1038/d41586-026-03753-1; [paper/nature] Wheat resilience under compound stress (2026-11-02, journal-article) [bridge to the question: compound] https://doi.org/10.1038/s43016-026-01459-1
+
+**Why asked.** reopen scout_it15_p5_20261101 table row 2 [WATCH] [disease-models/wwox/research/drug_repurposing/scout_it15_p5_20261101/decisions.tsv @ blob e35f77d452, main c50476465e74]: "UniChem bulk files (table_dumps, wholeSourceMapping) Reopen only for a task needing >30 compound id joins acro"
+
+**If confirmed (decision).** reopen condition met? Reopen only for a task needing >30 compound id joins across resources not covered by ChEMBL cross-references, and after the EMBL-EBI terms a Roadmap: R2.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-28 · scout_daily · Discovery:open-slot
+
+**WWOX question.** unplanned find: no gap assumed
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] open-goat/rare-diseases (2026-11-28, Apache-2.0) [+1 mirror(s) merged] https://github.com/open-goat/rare-diseases
+
+**Why asked.** open slot: no priority assumed
+
+**If confirmed (decision).** whether it reveals a question we did not know to ask Roadmap: R9.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-28 · scout_daily · Team:knowledge-education-research-datasets
+
+**WWOX question.** UniChem bulk files (table_dumps, wholeSourceMapping) Reopen only for a task needing >30 compound id joins across resources not covered by Ch
+
+**Contribution vs existing.** one-level exploration of knowledge-education-research-datasets's public listing (30 scanned, 28 without a shared term); not recursive
+
+**Detected.** owner of discovered knowledge-education-research-datasets/German-Word-Formation-and-Compound-Noun-Knowledge-QA-Dataset; other public work matching ['resources']: [huggingface] knowledge-education-research-datasets/Quantitative-Claim-Verification-Dataset-for-Open-Educational-Resources (2026-11-27, none stated, matched ['resources']) https://huggingface.co/datasets/knowledge-education-research-datasets/Quantitative-Claim-Verification-Dataset-for-Open-Educational-Resources
+
+**Why asked.** reopen scout_it15_p5_20261101 table row 2 [WATCH] [disease-models/wwox/research/drug_repurposing/scout_it15_p5_20261101/decisions.tsv @ blob e35f77d452, main c50476465e74]: "UniChem bulk files (table_dumps, wholeSourceMapping) Reopen only for a task needing >30 compound id joins acro"
+
+**If confirmed (decision).** reopen condition met? Reopen only for a task needing >30 compound id joins across resources not covered by ChEMBL cross-references, and after the EMBL-EBI terms a Roadmap: R2.
+
+**Minimal test.** read the repository's README and latest default-branch commit; record the SHA and release apart
+
+**Cost / licence.** reading the listing entries: minutes; per item, shown where stated.
+
+**Proof.** public huggingface listing of knowledge-education-research-datasets, no key
+
+**Outcome.** TO_TRIAGE (a listing match is a lead, not a reading)
+
+## 2026-11-29 · scout_daily · Discovery:reopen:scout_it18_20261101/0
+
+**WWOX question.** Chem-PerturBridge Reopen when a WWOX question needs perturbation data and a dataset metadata table under 100 MB with a stated licence exists
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/nature] LoRA-Perturb: efficient perturbation-based layer importance for differentiated LoRA configuration (2026-11-27, journal-article) [bridge to the question: perturbridge, perturbation] https://doi.org/10.1038/s41598-026-81651-2; [paper/nature] Multiscale calculation of equivalent elastic modulus for rock mass based on perturbation theory (2026-11-25, journal-article) [bridge to the question: perturbridge, perturbation] https://doi.org/10.1038/s41598-026-79895-z
+
+**Why asked.** reopen scout_it18_20261101 table row 0 [WATCH] [disease-models/wwox/research/drug_repurposing/scout_it18_20261101/decisions.tsv @ blob 22b2001af7, main 8c46b7227bde]: "Chem-PerturBridge Reopen when a WWOX question needs perturbation data and a dataset metadata table under 100 M"
+
+**If confirmed (decision).** reopen condition met? Reopen when a WWOX question needs perturbation data and a dataset metadata table under 100 MB with a stated licence exists; the -s subsample Roadmap: R2.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-29 · scout_daily · Discovery:reopen:scout_it18_20261101/3
+
+**WWOX question.** CLAMP Reopen when the module has an assay-text-to-molecule task it can score against simple baselines and frequent hitters
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/europepmc] Physiological Responses to Four Different Baseline Accelerations on a Human Centrifuge. (2026-02-01, published record) [bridge to the question: baselines] https://europepmc.org/article/MED/41592724; [repository/github] wngstnr-code/clamp (2026-11-29, MIT, default-branch head 78eb659fd367 2026-11-29, release none published) [bridge to the question: clamp] https://github.com/wngstnr-code/clamp; [repository/github] stdlib-js/math-base-special-clamp (2026-11-29, Apache-2.0, default-branch head 5e4c3c269f12 2026-11-29, release none published) [bridge to the question: clamp] https://github.com/stdlib-js/math-base-special-clamp; [repository/github] gbagnoli/ucore-images (2026-11-29, Apache-2.0, default-branch head f898312b4d25 2026-11-29, release none published) [bridge to the question: clamp] https://github.com/gbagnoli/ucore-images; [model/huggingface] davidlam39/or-task-spring-clamp-rail (2026-11-24, none stated) [bridge to the question: clamp] https://huggingface.co/davidlam39/or-task-spring-clamp-rail; [model/huggingface] KarlRobinson/toggle-clamp-transfer (2026-11-23, none stated) [bridge to the question: clamp] https://huggingface.co/KarlRobinson/toggle-clamp-transfer; [dataset/huggingface] armnet/eval_open_clamp_molmoact2_yam_fft_step20000_50eps (2026-10-17, apache-2.0) [bridge to the question: clamp] https://huggingface.co/datasets/armnet/eval_open_clamp_molmoact2_yam_fft_step20000_50eps
+
+**Why asked.** reopen scout_it18_20261101 table row 3 [WATCH] [disease-models/wwox/research/drug_repurposing/scout_it18_20261101/decisions.tsv @ blob 22b2001af7, main 8c46b7227bde]: "CLAMP Reopen when the module has an assay-text-to-molecule task it can score against simple baselines and freq"
+
+**If confirmed (decision).** reopen condition met? Reopen when the module has an assay-text-to-molecule task it can score against simple baselines and frequent hitters Roadmap: R1/R8.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-30 · scout_daily · ToolUniverse
+
+**WWOX question.** Can one live-lookup layer (MCP) answer gene-level WWOX queries?
+
+**Contribution vs existing.** optional isolated tool; see tooluniverse_capability_test_20261026.md (work saved) and tool_survey row 12
+
+**Detected.** release: 'v1.5.11' -> 'v1.5.12'
+
+**Cost / licence.** reading the change: minutes; any adoption: unestimated until triaged; Apache-2.0.
+
+**Proof.** https://github.com/mims-harvard/ToolUniverse/releases
+
+**Outcome.** TO_TRIAGE (a detected change is not a reading)
+
+## 2026-11-30 · scout_daily · Discovery:reopen:recovery_it10_p23_20261031/R1
+
+**WWOX question.** Q230P protein fate (made and cleared, or not made) any report of Q230P protein detected, or of a patient line with a stability or translatio
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/nature] Secret watermark labels proteins as ‘made by AI’ (2026-09-30, journal-article) [bridge to the question: protein] https://doi.org/10.1038/d41586-026-03033-y
+
+**Why asked.** reopen recovery_it10_p23_20261031 table row R1 [NEEDS-DATUM] [disease-models/wwox/research/drug_repurposing/recovery_it10_p23_20261031/reopen_searches.tsv @ blob fdf0a4549b, main 13bb7cce3a14]: "Q230P protein fate (made and cleared, or not made) any report of Q230P protein detected, or of a patient line "
+
+**If confirmed (decision).** reopen condition met? any report of Q230P protein detected, or of a patient line with a stability or translation measurement Roadmap: R1/R8.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-30 · scout_daily · Discovery:reopen:recovery_it10_p23_20261031/R2
+
+**WWOX question.** ACK1 inhibition and WWOX in a neural or variant context a paper measuring WWOX after an ACK1 inhibitor or TNK2 loss; TNK2 variant cells with
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/nature] Genetic variant that reshaped the human brain was inherited from Neanderthals (2026-11-16, journal-article) [bridge to the question: variant] https://doi.org/10.1038/d41586-026-03762-0
+
+**Why asked.** reopen recovery_it10_p23_20261031 table row R2 [NEEDS-DATUM] [disease-models/wwox/research/drug_repurposing/recovery_it10_p23_20261031/reopen_searches.tsv @ blob fdf0a4549b, main 13bb7cce3a14]: "ACK1 inhibition and WWOX in a neural or variant context a paper measuring WWOX after an ACK1 inhibitor or TNK2"
+
+**If confirmed (decision).** reopen condition met? a paper measuring WWOX after an ACK1 inhibitor or TNK2 loss; TNK2 variant cells with a WWOX measurement Roadmap: R1/R8.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-11-30 · scout_daily · Discovery:open-slot
+
+**WWOX question.** unplanned find: no gap assumed
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [space/huggingface] Corollary-Labs/roberta-base-biomedical-clinical-online (2026-11-28, none stated, revision f541e407002f, 6 files) https://huggingface.co/spaces/Corollary-Labs/roberta-base-biomedical-clinical-online; [dataset/huggingface] healthcare-biomedical-ai/Viral-Vaccine-Platform-Selection-Reasoning-QA-Dataset (2026-11-27, none stated, revision f75882dd3d33, 3 files) https://huggingface.co/datasets/healthcare-biomedical-ai/Viral-Vaccine-Platform-Selection-Reasoning-QA-Dataset; [dataset/huggingface] healthcare-biomedical-ai/Rhinology-Clinical-Case-JSON-Consistency-Evaluation-Dataset (2026-11-27, none stated, revision 9da7be5a59e6, 3 files) https://huggingface.co/datasets/healthcare-biomedical-ai/Rhinology-Clinical-Case-JSON-Consistency-Evaluation-Dataset
+
+**Why asked.** open slot: no priority assumed
+
+**If confirmed (decision).** whether it reveals a question we did not know to ask Roadmap: R9.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-01 · scout_daily · Discovery:reopen:recovery_it10_p23_20261031/R4
+
+**WWOX question.** Albendazole as a WWOX binder (SPR) full text obtained or an orthogonal binding paper appears; if binding is confirmed at the SDR domain it e
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/nature] Albendazole induces ferroptosis through the USP7-GPX4 axis in B-cell acute lymphoblastic leukemia (2026-10-27, journal-article) [bridge to the question: albendazole] https://doi.org/10.1038/s42003-026-11229-1; [paper/nature] Combined high-quality metagenomics reveals off-target effects of albendazole, ivermectin-albendazole and moxidectin-albendazole on the human (2026-05-29, journal-article) [bridge to the question: albendazole] https://doi.org/10.1038/s41522-026-01018-3
+
+**Why asked.** reopen recovery_it10_p23_20261031 table row R4 [NEEDS-DATUM] [disease-models/wwox/research/drug_repurposing/recovery_it10_p23_20261031/reopen_searches.tsv @ blob fdf0a4549b, main b583fc6a1b56]: "Albendazole as a WWOX binder (SPR) full text obtained or an orthogonal binding paper appears; if binding is co"
+
+**If confirmed (decision).** reopen condition met? full text obtained or an orthogonal binding paper appears; if binding is confirmed at the SDR domain it enters card A03 (client-binding chap Roadmap: R1/R8.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-01 · scout_daily · Discovery:open-slot
+
+**WWOX question.** unplanned find: no gap assumed
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [dataset/huggingface] benjessel/prediction_arb_poc (2026-12-01, none stated) https://huggingface.co/datasets/benjessel/prediction_arb_poc; [space/huggingface] yuhsintw/pd-ktv-uf-ml-prediction (2026-12-01, none stated, revision 6bc054da07a5, 28 files) https://huggingface.co/spaces/yuhsintw/pd-ktv-uf-ml-prediction; [model/huggingface] monmon1011/credit-risk-prediction (2026-11-30, none stated, revision 8eda32035350, 7 files) https://huggingface.co/monmon1011/credit-risk-prediction
+
+**Why asked.** open slot: no priority assumed
+
+**If confirmed (decision).** whether it reveals a question we did not know to ask Roadmap: R9.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-01 · scout_daily · Follow:mims-harvard/ToolUniverse
+
+**WWOX question.** live-lookup layer tried on a capability the adapters lack
+
+**Contribution vs existing.** followed since 2026-11-01 (WATCH ToolUniverse; tooluniverse_capability_test_20261026.md)
+
+**Detected.** default-branch head df5ee941a89c -> 0def7887bcb9; latest release {"date": "2026-11-14", "tag": "v1.5.10"} -> {"date": "2026-11-29", "tag": "v1.5.12"}
+
+**If confirmed (decision).** reopen condition: a capability the adapters lack becomes available, or terms change Roadmap: R9.
+
+**Cost / licence.** reading the change: minutes; see source.
+
+**Proof.** https://github.com/mims-harvard/ToolUniverse
+
+**Outcome.** TO_TRIAGE (a detected change is not a reading)
+
+## 2026-12-01 · scout_daily · Follow:everycure-org/matrix
+
+**WWOX question.** open drug-disease score matrix, inconclusive trial
+
+**Contribution vs existing.** followed since 2026-11-01 (WATCH EveryCure-MATRIX-code; p3b1/txgnn_matrix_outcomes_20261026.md)
+
+**Detected.** default-branch head 233511014e57 -> 6a06f94ed839; latest release {"date": "2026-02-05", "tag": "v0.15.0-matrix"} -> {"date": "2026-02-05", "tag": "v0.15.0-matrix"}
+
+**If confirmed (decision).** reopen condition: a stated licence for the scores table, or a code/data release Roadmap: R9.
+
+**Cost / licence.** reading the change: minutes; see source.
+
+**Proof.** https://github.com/everycure-org/matrix
+
+**Outcome.** TO_TRIAGE (a detected change is not a reading)
+
+## 2026-12-02 · scout_daily · PubMed:wwox_any
+
+**WWOX question.** New WWOX paper or external precedent that could reopen a research question
+
+**Contribution vs existing.** a grep of the tracked files by PMID, not intake triage (which decides new vs already read): 43115778 already mentioned in disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv361_pilot_caseb_sci_20261202/RESULT_CASEB_DIS38_SCI_20261202.md, disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/discovery_loop_review_20261201/PILOT_PREREGISTRATION_20261201.md
+
+**Detected.** 43115778 WWOX alleviates acute lung injury by suppressing macrophage glycolysis and mitochondrial d [already mentioned in disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv361_pilot_caseb_sci_20261202/RESULT_CASEB_DIS38_SCI_20261202.md]
+
+**Cost / licence.** abstract screen: minutes; a full read needs its receipt; PubMed metadata; full text per paper.
+
+**Proof.** https://pubmed.ncbi.nlm.nih.gov/?term=43115778
+
+**Outcome.** TO_TRIAGE (abstract = discovery, not a reading)
+
+## 2026-12-02 · scout_daily · Discovery:reopen:recovery_it10_p23_20261031/R7
+
+**WWOX question.** RNF138 - hnRNPA0 - WWOX mRNA axis full text obtained and a transcript-limited allele appears
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/nature] Machine learning classification of acute concussion using data obtained from neurological tests delivered through virtual reality (2026-11-12, journal-article) [bridge to the question: obtained] https://doi.org/10.1038/s41598-026-75902-5; [paper/nature] Briefing Chat: An invisible tattoo that appears under UV light – and then disappears (2026-10-16, journal-article) [bridge to the question: appears] https://doi.org/10.1038/d41586-026-03341-3
+
+**Why asked.** reopen recovery_it10_p23_20261031 table row R7 [NEEDS-DATUM (low priorit] [disease-models/wwox/research/drug_repurposing/recovery_it10_p23_20261031/reopen_searches.tsv @ blob fdf0a4549b, main 0200feb8f3a8]: "RNF138 - hnRNPA0 - WWOX mRNA axis full text obtained and a transcript-limited allele appears"
+
+**If confirmed (decision).** reopen condition met? full text obtained and a transcript-limited allele appears Roadmap: R1/R8.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-02 · scout_daily · Discovery:open-slot
+
+**WWOX question.** unplanned find: no gap assumed
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] danielh325/EVA_MVA2026 (2026-11-30, none stated, default-branch head 0814d5765f6c 2026-11-30, release none published) https://github.com/danielh325/EVA_MVA2026
+
+**Why asked.** open slot: no priority assumed
+
+**If confirmed (decision).** whether it reveals a question we did not know to ask Roadmap: R9.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-03 · scout_daily · Discovery:reopen:scout_it20_20261102/10
+
+**WWOX question.** Hugging Face eve-bio/drug-target-activity Reopen if the schema or terms become readable without registration
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/nature] POM-DB: a machine-readable, structure-aware dataset of experimental polyoxometalates (2026-11-27, journal-article) [bridge to the question: readable] https://doi.org/10.1038/s41597-026-08684-0; [paper/nature] The calibration method coupled with registration errors of secondary imaging spectral polarimetric remote sensing system (2026-11-19, journal-article) [bridge to the question: registration] https://doi.org/10.1038/s41598-026-79458-2
+
+**Why asked.** reopen scout_it20_20261102 table row 10 [NEEDS-DATUM (questions 1] [disease-models/wwox/research/drug_repurposing/scout_it20_20261102/decisions.tsv @ blob ccd48f0413, main a529beb73404]: "Hugging Face eve-bio/drug-target-activity Reopen if the schema or terms become readable without registration"
+
+**If confirmed (decision).** reopen condition met? Reopen if the schema or terms become readable without registration Roadmap: R2.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-04 · scout_daily · ToolUniverse
+
+**WWOX question.** Can one live-lookup layer (MCP) answer gene-level WWOX queries?
+
+**Contribution vs existing.** optional isolated tool; see tooluniverse_capability_test_20261026.md (work saved) and tool_survey row 12
+
+**Detected.** release: 'v1.5.12' -> 'v1.5.13'
+
+**Cost / licence.** reading the change: minutes; any adoption: unestimated until triaged; Apache-2.0.
+
+**Proof.** https://github.com/mims-harvard/ToolUniverse/releases
+
+**Outcome.** TO_TRIAGE (a detected change is not a reading)
+
+## 2026-12-04 · scout_daily · EveryCure-kg-nodes
+
+**WWOX question.** Did the MATRIX knowledge-graph nodes change content or terms (graph terms are separate; upstream licences stay in force)?
+
+**Contribution vs existing.** p3b1/txgnn_matrix_outcomes_20261026.md section 2.1
+
+**Detected.** card_oid: '876c65ddabb4c5fbc63e7369863823f702dbbaf0' -> '7faaa887f64778d552e431b2446d3487a1b69497'; sha: 'cfb7d6579105ee73ba72b34717f9f2c8b0d0f90d' -> '0e1033929e56555b20c0e40b5d02fbb2ab567740'
+
+**Cost / licence.** reading the change: minutes; any adoption: unestimated until triaged; other.
+
+**Proof.** https://github.com/everycure/kg-nodes/releases
+
+**Outcome.** TO_TRIAGE (a detected change is not a reading)
+
+## 2026-12-04 · scout_daily · EveryCure-kg-edges
+
+**WWOX question.** Did the MATRIX knowledge-graph edges change content or terms (separate from nodes, scores, code)?
+
+**Contribution vs existing.** p3b1/txgnn_matrix_outcomes_20261026.md section 2.1
+
+**Detected.** card_oid: '99db56bc72c682da8eb3dd685e4efbb67a1b3823' -> '595da53e1726b267fc32a0e0d78df08a6571e9bf'; sha: '4b6fd25467fcb4499058024cc9da80514db8dd31' -> '2b773bee6ff3eb4b030d4181b37922e3a4ea2fd3'
+
+**Cost / licence.** reading the change: minutes; any adoption: unestimated until triaged; other.
+
+**Proof.** https://github.com/everycure/kg-edges/releases
+
+**Outcome.** TO_TRIAGE (a detected change is not a reading)
+
+## 2026-12-04 · scout_daily · Discovery:reopen:scout_it20_20261102/14
+
+**WWOX question.** GitHub repository search (capability queries) Run again from the next scheduled slot with short two-word queries (e.g. 'chembl mechanism', '
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [preprint/europepmc] Validated Semantic Scoring Improves Filtering of Generic Concepts from Knowledge Graphs for Drug Repurposing Queries (2026-10-06, preprint (not peer reviewed)) [bridge to the question: queries] https://europepmc.org/article/PPR/PPR1335225; [preprint/europepmc] DQHTFI: Dynamic-Query Hypergraph Transformer for Fine-Grained Drug–Target Interaction and Affinity Prediction (2026-08-14, preprint (not peer reviewed)) [bridge to the question: target] https://europepmc.org/article/PPR/PPR1298815; [preprint/europepmc] NetMedGPT - A network medicine foundation model for extensive disease mechanism mining and drug repurposing (2026-01-04, preprint (not peer reviewed)) [bridge to the question: mechanism] https://europepmc.org/article/PPR/PPR1229213; [repository/github] robinson-vidva/drugtargets (2026-10-01, none stated, default-branch head 537bf9bd9031 2026-10-01, release none published) [bridge to the question: target] https://github.com/robinson-vidva/drugtargets; [paper/nature] Network analysis and drug repurposing reveal targets for combination therapy in drug resistant breast cancer (2026-09-03, journal-article) [bridge to the question: target] https://doi.org/10.1038/s41540-026-00803-2; [paper/nature] Repurposing molecular imaging to map drug targets in vivo (2026-07-13, journal-article) [bridge to the question: target] https://doi.org/10.1038/s43856-026-01749-6
+
+**Why asked.** reopen scout_it20_20261102 table row 14 [NEEDS-DATUM: channel not] [disease-models/wwox/research/drug_repurposing/scout_it20_20261102/decisions.tsv @ blob ccd48f0413, main 59db50c8a3d6]: "GitHub repository search (capability queries) Run again from the next scheduled slot with short two-word queri"
+
+**If confirmed (decision).** reopen condition met? Run again from the next scheduled slot with short two-word queries (e.g. 'chembl mechanism', 'dgidb', 'benchmark leakage drug target', 'evid Roadmap: R3.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-04 · scout_daily · Discovery:reopen:scout_it20_20261102/2
+
+**WWOX question.** ProvBench EGFR bioactivity (Hugging Face dataset) Reopen if a channel or group target version appears, or a release column is added; file re
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/europepmc] Cell membrane electrostatically cloaked dendrimeric nanocarbons for high-bioactivity and -stability natural drug screening. (2026-09-23, published record) [bridge to the question: bioactivity] https://europepmc.org/article/MED/42785083; [paper/europepmc] Recent advances in the design, development and therapeutic targets of chrysin derivatives. (2026-10-31, published record) [bridge to the question: target] https://europepmc.org/article/MED/42965832; [paper/europepmc] Molecular insights into the bioactivity of H-thiazine compounds against breast cancer cells: a computational study. (2026-01-14, published record) [bridge to the question: bioactivity] https://europepmc.org/article/MED/41552637; [repository/github] GunjanBhardwaj14/EGFR-AI-Predictor (2026-12-03, none stated, default-branch head a1d2b1a7dfbf 2026-12-03, release none published) [bridge to the question: bioactivity] https://github.com/GunjanBhardwaj14/EGFR-AI-Predictor; [repository/github] ChrisLou-bioinfo/AImednews (2026-12-02, NOASSERTION, default-branch head bacadb4f30e9 2026-12-02, release none published) [bridge to the question: target] https://github.com/ChrisLou-bioinfo/AImednews
+
+**Why asked.** reopen scout_it20_20261102 table row 2 [PARTIAL (question 1): ea] [disease-models/wwox/research/drug_repurposing/scout_it20_20261102/decisions.tsv @ blob ccd48f0413, main 59db50c8a3d6]: "ProvBench EGFR bioactivity (Hugging Face dataset) Reopen if a channel or group target version appears, or a re"
+
+**If confirmed (decision).** reopen condition met? Reopen if a channel or group target version appears, or a release column is added; file read in scratch (24 MB) and deleted, nothing tracked Roadmap: R1/R8.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-04 · scout_daily · Discovery:open-slot
+
+**WWOX question.** unplanned find: no gap assumed
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] Yang10f/scientific-agent-reliability (2026-11-30, NOASSERTION) https://github.com/Yang10f/scientific-agent-reliability; [dataset/huggingface] healthcare-biomedical-ai/Viral-Vaccine-Label-and-Indication-Consistency-Reasoning-Dataset (2026-12-03, none stated) https://huggingface.co/datasets/healthcare-biomedical-ai/Viral-Vaccine-Label-and-Indication-Consistency-Reasoning-Dataset; [dataset/huggingface] healthcare-biomedical-ai/Vascular-Intervention-Indication-and-Contraindication-Constraint-Verification-Benchmark (2026-12-03, none stated) https://huggingface.co/datasets/healthcare-biomedical-ai/Vascular-Intervention-Indication-and-Contraindication-Constraint-Verification-Benchmark; [model/huggingface] LabBiomedica/roberta-base-biomedical-clinical-es-finetuned-deid (2026-12-02, apache-2.0) https://huggingface.co/LabBiomedica/roberta-base-biomedical-clinical-es-finetuned-deid
+
+**Why asked.** open slot: no priority assumed
+
+**If confirmed (decision).** whether it reveals a question we did not know to ask Roadmap: R9.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-05 · scout_daily · PubMed:wwox_any
+
+**WWOX question.** New WWOX paper or external precedent that could reopen a research question
+
+**Contribution vs existing.** a grep of the tracked files by PMID, not intake triage (which decides new vs already read): no PMID is mentioned in the repository's tracked notes
+
+**Detected.** 43135548 Clinical and Genetic Insights of Developmental and Epileptic Encephalopathies With Intelle; 43134343 RecurSieve: A Python Package to Detect Subtle Gene Expression Differences Across Single-Ce
+
+**Cost / licence.** abstract screen: minutes; a full read needs its receipt; PubMed metadata; full text per paper.
+
+**Proof.** https://pubmed.ncbi.nlm.nih.gov/?term=43135548+43134343
+
+**Outcome.** TO_TRIAGE (abstract = discovery, not a reading)
+
+## 2026-12-05 · scout_daily · PubMed:wwox_dee
+
+**WWOX question.** New WWOX paper or external precedent that could reopen a research question
+
+**Contribution vs existing.** a grep of the tracked files by PMID, not intake triage (which decides new vs already read): no PMID is mentioned in the repository's tracked notes
+
+**Detected.** 43135548 Clinical and Genetic Insights of Developmental and Epileptic Encephalopathies With Intelle
+
+**Cost / licence.** abstract screen: minutes; a full read needs its receipt; PubMed metadata; full text per paper.
+
+**Proof.** https://pubmed.ncbi.nlm.nih.gov/?term=43135548
+
+**Outcome.** TO_TRIAGE (abstract = discovery, not a reading)
+
+## 2026-12-05 · scout_daily · Discovery:reopen:scout_it20_20261102/3
+
+**WWOX question.** BenchAudit (benchmark data audit: cross-split duplicates, label conflicts, DTI protein overlap) Reopen when a contrasting-case comparison ne
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] bylapidist/dtifx (2026-12-05, MIT, default-branch head db1dd4917eb0 2026-12-05, release @dtifx/extractors@5.1.0 2026-05-04) [bridge to the question: audit] https://github.com/bylapidist/dtifx; [paper/nature] Spectral audit of in-context operator networks (2026-12-02, journal-article) [bridge to the question: audit] https://doi.org/10.1038/s44387-026-00176-1; [paper/nature] A cue-locality audit framework for attributing spurious temporal shortcuts in deep sequence models (2026-11-15, journal-article) [bridge to the question: audit] https://doi.org/10.1038/s41598-026-75482-4
+
+**Why asked.** reopen scout_it20_20261102 table row 3 [PARTIAL (question 3): it] [disease-models/wwox/research/drug_repurposing/scout_it20_20261102/decisions.tsv @ blob ccd48f0413, main b74a60f960fb]: "BenchAudit (benchmark data audit: cross-split duplicates, label conflicts, DTI protein overlap) Reopen when a "
+
+**If confirmed (decision).** reopen condition met? Reopen when a contrasting-case comparison needs row-level duplicate/conflict detection beyond fixtures, or when a dependency-free install of Roadmap: R3.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-05 · scout_daily · Discovery:reopen:scout_it20_20261102/4
+
+**WWOX question.** Bindel and Seifert PDSP Ki vs Guide to Pharmacology series (histamine H1-H4, beta-adrenoceptors, pleiotropic ligands) Reopen when a suppleme
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] selisir/PDSP (2026-11-20, MIT, default-branch head 1c903f1b6bfa 2026-11-20, release none published) [bridge to the question: pharmacology] https://github.com/selisir/PDSP
+
+**Why asked.** reopen scout_it20_20261102 table row 4 [NEEDS-DATUM (question 2)] [disease-models/wwox/research/drug_repurposing/scout_it20_20261102/decisions.tsv @ blob ccd48f0413, main b74a60f960fb]: "Bindel and Seifert PDSP Ki vs Guide to Pharmacology series (histamine H1-H4, beta-adrenoceptors, pleiotropic l"
+
+**If confirmed (decision).** reopen condition met? Reopen when a supplementary table with per-ligand pKi, assay system and source is read and contains voltage-gated channel subunits, or a cha Roadmap: R5.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-05 · scout_daily · Discovery:open-slot
+
+**WWOX question.** unplanned find: no gap assumed
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] JulietChinenyeDuru/drug-review-kg-absa (2026-12-05, MIT, default-branch head 24b7ccf38bfe 2026-12-05, release none published) https://github.com/JulietChinenyeDuru/drug-review-kg-absa; [repository/github] SoJ02/trustmed-medical-knowledge-assistant (2026-12-05, none stated) https://github.com/SoJ02/trustmed-medical-knowledge-assistant; [repository/github] ultranet1/Biomedical-Graph-AI (2026-12-04, Apache-2.0) https://github.com/ultranet1/Biomedical-Graph-AI; [space/huggingface] Yuvaraj0912/disease-prediction-ai (2026-12-05, none stated) https://huggingface.co/spaces/Yuvaraj0912/disease-prediction-ai; [model/huggingface] ysmttan/used-car-price-prediction (2026-12-04, none stated) https://huggingface.co/ysmttan/used-car-price-prediction; [model/huggingface] ferirstnd/bankruptcy-prediction-decision-tree (2026-12-04, none stated) https://huggingface.co/ferirstnd/bankruptcy-prediction-decision-tree
+
+**Why asked.** open slot: no priority assumed
+
+**If confirmed (decision).** whether it reveals a question we did not know to ask Roadmap: R9.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-05 · scout_daily · Team:bylapidist
+
+**WWOX question.** BenchAudit (benchmark data audit: cross-split duplicates, label conflicts, DTI protein overlap) Reopen when a contrasting-case comparison ne
+
+**Contribution vs existing.** one-level exploration of bylapidist's public listing (10 scanned, 8 without a shared term); not recursive
+
+**Detected.** owner of discovered bylapidist/dtifx; other public work matching ['dti']: [github] bylapidist/dtifx-example (2026-12-03, MIT, matched ['dti']) https://github.com/bylapidist/dtifx-example
+
+**Why asked.** reopen scout_it20_20261102 table row 3 [PARTIAL (question 3): it] [disease-models/wwox/research/drug_repurposing/scout_it20_20261102/decisions.tsv @ blob ccd48f0413, main b74a60f960fb]: "BenchAudit (benchmark data audit: cross-split duplicates, label conflicts, DTI protein overlap) Reopen when a "
+
+**If confirmed (decision).** reopen condition met? Reopen when a contrasting-case comparison needs row-level duplicate/conflict detection beyond fixtures, or when a dependency-free install of Roadmap: R3.
+
+**Minimal test.** read the repository's README and latest default-branch commit; record the SHA and release apart
+
+**Cost / licence.** reading the listing entries: minutes; per item, shown where stated.
+
+**Proof.** public github listing of bylapidist, no key
+
+**Outcome.** TO_TRIAGE (a listing match is a lead, not a reading)
+
+## 2026-12-06 · scout_daily · Discovery:reopen:scout_it20_20261102/5
+
+**WWOX question.** Every Cure Knowledge Graph (EC-KG, preprint) Reopen when a downloadable edge sample with primary and aggregator source fields and a licence 
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [paper/nature] How to advance revolutionary science: high turnover, high risk and a licence to fail (2026-07-08, journal-article) [bridge to the question: licence] https://doi.org/10.1038/d41586-026-02090-7; [paper/nature] HIV-1 signalling remodels nuclear pores to licence infection (2026-05-06, journal-article) [bridge to the question: licence] https://doi.org/10.1038/s41586-026-10453-3
+
+**Why asked.** reopen scout_it20_20261102 table row 5 [NEEDS-DATUM (question 1)] [disease-models/wwox/research/drug_repurposing/scout_it20_20261102/decisions.tsv @ blob ccd48f0413, main 4e1de1e88027]: "Every Cure Knowledge Graph (EC-KG, preprint) Reopen when a downloadable edge sample with primary and aggregato"
+
+**If confirmed (decision).** reopen condition met? Reopen when a downloadable edge sample with primary and aggregator source fields and a licence is found Roadmap: R2.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-06 · scout_daily · Discovery:reopen:scout_it20_20261102/7
+
+**WWOX question.** Open Targets timeseries and novelty (Zenodo, code on GitHub) Reopen if a dated table for drug mechanism-of-action records or a small slice i
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [dataset/huggingface] healthcare-biomedical-ai/Constraint-Reasoning-Dataset-for-Lead-Compound-Optimization-in-Metabolic-Small-Molecule-Drug (2026-12-03, none stated, revision 4bb4812eb910, 3 files) [bridge to the question: small] https://huggingface.co/datasets/healthcare-biomedical-ai/Constraint-Reasoning-Dataset-for-Lead-Compound-Optimization-in-Metabolic-Small-Molecule-Drug; [model/huggingface] kojima-lab/molcrawl-compounds-bert-small (2026-06-22, apache-2.0, revision 6fb61ca43e74, 12 files) [bridge to the question: small] https://huggingface.co/kojima-lab/molcrawl-compounds-bert-small
+
+**Why asked.** reopen scout_it20_20261102 table row 7 [NEEDS-DATUM (question 1)] [disease-models/wwox/research/drug_repurposing/scout_it20_20261102/decisions.tsv @ blob ccd48f0413, main 4e1de1e88027]: "Open Targets timeseries and novelty (Zenodo, code on GitHub) Reopen if a dated table for drug mechanism-of-act"
+
+**If confirmed (decision).** reopen condition met? Reopen if a dated table for drug mechanism-of-action records or a small slice is published Roadmap: R2.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-06 · scout_daily · Discovery:open-slot
+
+**WWOX question.** unplanned find: no gap assumed
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [repository/github] bukharilab/pulmobench (2026-12-05, MIT, default-branch head a88b69cd3642 2026-12-05, release none published) https://github.com/bukharilab/pulmobench; [dataset/huggingface] Zenodo-ML/SynDRA-Structure-Anchored-Synonym-Cross-Reference-Hub-Drug-Repurposing-20823252 (2026-12-04, other) https://huggingface.co/datasets/Zenodo-ML/SynDRA-Structure-Anchored-Synonym-Cross-Reference-Hub-Drug-Repurposing-20823252; [dataset/huggingface] Zenodo-ML/Every-Cure-Knowledge-Graph-Drug-Repurposing (2026-12-04, other) https://huggingface.co/datasets/Zenodo-ML/Every-Cure-Knowledge-Graph-Drug-Repurposing
+
+**Why asked.** open slot: no priority assumed
+
+**If confirmed (decision).** whether it reveals a question we did not know to ask Roadmap: R9.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
+
+## 2026-12-06 · scout_daily · Team:bukharilab
+
+**WWOX question.** Every Cure Knowledge Graph (EC-KG, preprint) Reopen when a downloadable edge sample with primary and aggregator source fields and a licence 
+
+**Contribution vs existing.** one-level exploration of bukharilab's public listing (9 scanned, 7 without a shared term); not recursive
+
+**Detected.** owner of discovered bukharilab/pulmobench; other public work matching ['knowledge']: [github] bukharilab/KG4BioMedCntnAuthoring (2025-01-15, none stated, matched ['knowledge']) https://github.com/bukharilab/KG4BioMedCntnAuthoring
+
+**Why asked.** reopen scout_it20_20261102 table row 5 [NEEDS-DATUM (question 1)] [disease-models/wwox/research/drug_repurposing/scout_it20_20261102/decisions.tsv @ blob ccd48f0413, main 4e1de1e88027]: "Every Cure Knowledge Graph (EC-KG, preprint) Reopen when a downloadable edge sample with primary and aggregato"
+
+**If confirmed (decision).** reopen condition met? Reopen when a downloadable edge sample with primary and aggregator source fields and a licence is found Roadmap: R2.
+
+**Minimal test.** read the repository's README and latest default-branch commit; record the SHA and release apart
+
+**Cost / licence.** reading the listing entries: minutes; per item, shown where stated.
+
+**Proof.** public github listing of bukharilab, no key
+
+**Outcome.** TO_TRIAGE (a listing match is a lead, not a reading)
+
+## 2026-12-07 · scout_daily · ToolUniverse
+
+**WWOX question.** Can one live-lookup layer (MCP) answer gene-level WWOX queries?
+
+**Contribution vs existing.** optional isolated tool; see tooluniverse_capability_test_20261026.md (work saved) and tool_survey row 12
+
+**Detected.** release: 'v1.5.13' -> 'v1.5.14'
+
+**Cost / licence.** reading the change: minutes; any adoption: unestimated until triaged; Apache-2.0.
+
+**Proof.** https://github.com/mims-harvard/ToolUniverse/releases
+
+**Outcome.** TO_TRIAGE (a detected change is not a reading)
+
+## 2026-12-07 · scout_daily · Discovery:reopen:scout_it21_p6_20261103/0
+
+**WWOX question.** LINCS L1000 shRNA knockdown signatures (iLINCS library LIB_6) Reopen when a WWOX question needs a gene-knockdown readout AND WWOX or a modul
+
+**Contribution vs existing.** unchecked: a search hit is the first look (no relevance scoring)
+
+**Detected.** [preprint/europepmc] Guarded LINCS/L1000 reversal of severe equine asthma recovers disease biology but no coherent non-steroidal reversal class (2026-07-13, preprint (not peer reviewed)) [bridge to the question: lincs, l1000] https://europepmc.org/article/PPR/PPR1277907; [paper/europepmc] Does connectivity mapping find drugs for frailty? A prespecified validation of a LINCS L1000 repurposing pipeline. (2026-12-02, published record) [bridge to the question: lincs, l1000] https://europepmc.org/article/MED/43123422; [preprint/europepmc] Generative Molecular Design for Senescence-Associated Secretory Phenotype (SASP) Reversal: A REINVENT4 Pipeline Trained on Real LINCS L1000  (2026-09-29, preprint (not peer reviewed)) [bridge to the question: lincs, l1000] https://europepmc.org/article/PPR/PPR1330255; [repository/github] qkrvlfg123/perturbseq-virtual-cell-lab (2026-12-07, MIT, default-branch head 6d652f9bbd6b 2026-12-07, release none published) [bridge to the question: lincs] https://github.com/qkrvlfg123/perturbseq-virtual-cell-lab; [repository/github] zalatwioneuk/lincs-legends-map (2026-12-05, none stated, default-branch head 5d3ff3cbc3ab 2026-12-05, release none published) [bridge to the question: lincs] https://github.com/zalatwioneuk/lincs-legends-map; [repository/github] sktchan/LincsFM (2026-12-04, none stated, default-branch head a5280966acbc 2026-12-04, release none published) [bridge to the question: lincs] https://github.com/sktchan/LincsFM; [dataset/huggingface] Raynhu/tbs-lincs-proteomics-inference (2026-11-19, cc-by-4.0) [bridge to the question: lincs] https://huggingface.co/datasets/Raynhu/tbs-lincs-proteomics-inference; [dataset/huggingface] Tino3141/lincs-pharmaco-training-maccs (2026-06-29, cc-by-4.0) [bridge to the question: lincs] https://huggingface.co/datasets/Tino3141/lincs-pharmaco-training-maccs; [dataset/huggingface] Tino3141/lincs-pharmaco-training (2026-05-04, none stated) [bridge to the question: lincs] https://huggingface.co/datasets/Tino3141/lincs-pharmaco-training; [paper/nature] IGFBP5 knockdown is associated with improved early neurovascular regeneration after sciatic nerve injury (2026-10-20, journal-article) [bridge to the question: knockdown] https://doi.org/10.1038/s41598-026-76434-8; [paper/nature] MUTYH knockdown suppresses the growth of hepatocellular carcinoma cells and modulates their response to chemotherapy (2026-10-09, journal-article) [bridge to the question: knockdown] https://doi.org/10.1038/s41598-026-75262-0
+
+**Why asked.** reopen scout_it21_p6_20261103 table row 0 [WATCH] [disease-models/wwox/research/drug_repurposing/scout_it21_p6_20261103/decisions.tsv @ blob 35fe6251b1, main cc4c15f5c6e6]: "LINCS L1000 shRNA knockdown signatures (iLINCS library LIB_6) Reopen when a WWOX question needs a gene-knockdo"
+
+**If confirmed (decision).** reopen condition met? Reopen when a WWOX question needs a gene-knockdown readout AND WWOX or a module-gene knockdown is measured (non-landmark genes are not): thi Roadmap: R2.
+
+**Minimal test.** read the source; reproduce one stated result on public inputs before any adoption
+
+**Cost / licence.** screening: minutes; adoption: unestimated until read (licence, version, provenance); per item and per part (code / data / weights / service / article), shown where stated.
+
+**Proof.** GitHub, Hugging Face, Crossref (Nature portfolio), Europe PMC: public endpoints, no key
+
+**Outcome.** TO_TRIAGE (a search hit is discovery, not a reading; 'no useful opportunity' is valid)
