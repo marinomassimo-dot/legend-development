@@ -2110,38 +2110,48 @@
     },
     {
      "step": "2026-12-07 privacy stage 6.1: false BLOCKs first: cell/animal exclusion in five languages and on both sides of the word, plus the 3 pre-existing quoted table-word cases; not-linked BLOCKs 0 on all three sets",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 1",
-     "accepted_at": "2026-12-07T19:15:04Z"
+     "accepted_at": "2026-12-07T19:15:04Z",
+     "evidence": "e9685e06d: not-linked blocks 0 on 596 and both 597 batches and 594 sentences; 594 probes 8 -> 4, the 4 organoid combination blocks left for ADV decision",
+     "updated_at": "2026-12-07T20:02:15Z"
     },
     {
      "step": "2026-12-07 privacy stage 6.2: singular patient (it/es/de/fr too) beside an allele as REVIEW",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 2",
-     "accepted_at": "2026-12-07T19:15:04Z"
+     "accepted_at": "2026-12-07T19:15:04Z",
+     "evidence": "41405c100: single patient listed (narrow form, +75 REVIEW, no BLOCK change)",
+     "updated_at": "2026-12-07T20:02:15Z"
     },
     {
      "step": "2026-12-07 privacy stage 6.3: age forms beside an allele as REVIEW first; BLOCK only if 0 false positives on all three not-linked sets and the tree",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 3",
-     "accepted_at": "2026-12-07T19:15:04Z"
+     "accepted_at": "2026-12-07T19:15:04Z",
+     "evidence": "e6b799184: bare ages listed; blocking measured at 4 false positives and no gain, so REVIEW",
+     "updated_at": "2026-12-07T20:02:15Z"
     },
     {
      "step": "2026-12-07 privacy stage 6.4: person words (low value, last)",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 4",
-     "accepted_at": "2026-12-07T19:15:05Z"
+     "accepted_at": "2026-12-07T19:15:05Z",
+     "evidence": "9dea1e19f: more person words listed; ADV-597 linked silent 3 of 70",
+     "updated_at": "2026-12-07T20:02:15Z"
     },
     {
      "step": "2026-12-07 privacy stage report: share of the last day's landings with review_on_added above 0",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 5",
-     "accepted_at": "2026-12-07T19:15:05Z"
+     "accepted_at": "2026-12-07T19:15:05Z",
+     "evidence": "sent to ADV: 14 landings visible since 18:26Z, 10 with a count, 0 above 0",
+     "updated_at": "2026-12-07T20:03:13Z"
     }
    ]
   }
