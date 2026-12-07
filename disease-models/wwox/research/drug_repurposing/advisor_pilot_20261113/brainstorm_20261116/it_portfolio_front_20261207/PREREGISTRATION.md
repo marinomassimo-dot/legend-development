@@ -1,7 +1,7 @@
 # Pre-registration: where the newest decision note sits in portfolio rows (IT54, 2026-12-07)
 
 Fixed before any offset was computed. Assigned by ADV on 2026-12-07 after the Atlas decision test
-(`../atlas_eval_20261207/RESULT_ATLAS_DECISION_TEST_20261207.md`): in D1 the decisive notes sit past
+(`../../atlas_eval_20261207/RESULT_ATLAS_DECISION_TEST_20261207.md`): in D1 the decisive notes sit past
 character 7,500 of the `RP-054` row and one arm never read that far. Read-only: the portfolio is not
 edited.
 
