@@ -1093,8 +1093,8 @@ class SupersededWordingGoneIT6(unittest.TestCase):
             self.assertIn("UPDATE 2026-10-29 (`" + self.BATCH + "`", blk, ident)
             self.assertIn(phrase, blk, ident)
         # append-only: the earlier heading of DL-REPO-002 and the earlier wording of DL-MOL-001 are still there
-        self.assertIn("direzione RISOLTA (WWOX-loss → infiammazione ↑ → serve INIBIRE)", disc)
-        self.assertIn("dipendenza NMDAR dimostrata (Breton)", disc)
+        self.assertIn("direction RESOLVED (WWOX-loss → inflammation ↑ → INHIBITION needed)", disc)
+        self.assertIn("NMDAR dependence demonstrated (Breton)", disc)
         hyp = self.read("disease-models/wwox/research/therapeutic_hypotheses_ledger_current.md")
         for ident, phrase in (("HYP-20261027-01 ", "F04_nmdar_intervention_class"), ("HYP-20261026-10 ", "no resolvable sign at about 0.3"),
                               ("HYP-20260709-08 ", "wild-type function ruler first")):
