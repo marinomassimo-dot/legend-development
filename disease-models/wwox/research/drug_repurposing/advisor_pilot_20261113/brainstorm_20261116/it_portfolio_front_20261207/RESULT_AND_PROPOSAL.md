@@ -4,8 +4,8 @@
 
 Rule: `PREREGISTRATION.md` (Amendment 1 made after the as-fixed counts). Data: the portfolio at
 `d54cdce11`, 59 rows. Counts: `COUNTS_AS_PREREGISTERED.txt` (rule as fixed) and `COUNTS_AMENDED.txt`.
-Independent recount: a sonnet/medium reader with only the rule and the TSV (asked sonnet/medium, read back
-as reported by its run; its script and output are `RECOUNT_INDEPENDENT_OUTPUT.txt`). It reproduced every
+Independent recount: a sonnet/medium reader with only the rule and the TSV (asked sonnet/medium, read back claude-sonnet-5-5 / medium, 4 turns;
+its script and output are `RECOUNT_INDEPENDENT_OUTPUT.txt`). It reproduced every
 as-fixed count and every per-row figure compared (RP-054, RP-042, RP-043).
 
 ## Counts
