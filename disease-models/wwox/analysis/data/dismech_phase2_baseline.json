@@ -1,6 +1,6 @@
 {
-  "frozen_at": "2026-11-28T09:05:59Z",
-  "git_head_at_freeze": "9f1e2d7b528259e2070bbd7b0f3e55f6e0e35a8c",
+  "frozen_at": "2026-12-07T09:53:33Z",
+  "git_head_at_freeze": "02401647801d505d5457bd65fb6dd119e41d3eca",
   "git_verification_policy": "baseline bytes must match HEAD; every declared input and output must match git_head_at_freeze:path via git cat-file; freeze commit must be an ancestor of HEAD",
   "inputs": {
     "authored_assertions": {
@@ -22,21 +22,21 @@
     "claim_registry": {
       "path": "disease-models/wwox/registries/claim_registry_current.md",
       "scope_block_sha256": {
-        "CLAIM 016": "45b5f428f7e4179b230f130581fae791fa2896d84f967cd86aed39319fd6d79b",
-        "CLAIM 024": "b720170fc2e4f0c150c5b72d75ac271aad8ebb7120d8d30054b125ba4e17afc7",
-        "CLAIM 035": "1c2309fa686adfa01d1082410d82600f27f5007f32d7f71c52d7b25866d5b0ce"
+        "CLAIM 016": "e0029bee905b65700d06482842a43e65d27058deb5333d532768f5a6499cdd18",
+        "CLAIM 024": "1e707c8326f7d0b1e0ced207ad1f55d470e82cf50c41605345bf40cd55e5d433",
+        "CLAIM 035": "8d119943c21ff5a75f7916bf366929fec8d09eb0e8abbf1cac42c6f6b44c0cc9"
       },
       "scope_blocks": [
         "CLAIM 016",
         "CLAIM 024",
         "CLAIM 035"
       ],
-      "scope_sha256": "795a765ca130011b1db004ed89e3e928efa561f95ce0faf20a45ddabeeed87ff",
+      "scope_sha256": "b9048ab4360364cb852c44b3a9858b8e3e89f0146099aed4287aa43bf54cc077",
       "verification_policy": "sealed_scope"
     },
     "derivation_script": {
       "path": "disease-models/wwox/analysis/scripts/derive_dismech_sidecar.py",
-      "sha256": "dd42be987c61b3e2af96862a0147a0e8398e32cff509d06fad646dfd29462c04"
+      "sha256": "2cf359ceceed65367faa67b1abc7d00be4a373a07b2d90b09772578004646009"
     },
     "independent_authored_output": {
       "path": "disease-models/wwox/analysis/data/dismech_second_derivation_authored_016_024_035.jsonl",
@@ -54,15 +54,15 @@
       "path": "disease-models/wwox/registries/paper_registry_current.md",
       "scope_block_sha256": {
         "PAPER 019": "4297dbe02aaf590f5fc111592a279a29a175356707ee7f571d06d583e74b904d",
-        "PAPER 055": "99d27a6d8a6baca392aa17fca7827bf7c843146a5824951fbd9f1054a73145c4",
-        "PAPER 056": "d84d2f78863fe569d145839004871a9edb248436d06641ed601c7f82200f3662"
+        "PAPER 055": "89a3a74ab0628b1faab948514308b2bdd06aac6dcb9b1ee3b4539ec78ef208b4",
+        "PAPER 056": "5d8917a12215c05013e3b77f594c10ad31e1d27b64cae30127e6497d9b97079c"
       },
       "scope_blocks": [
         "PAPER 019",
         "PAPER 055",
         "PAPER 056"
       ],
-      "scope_sha256": "72a26148d18797a88f8337d03d150bc8b336911f8ba7e56c7bcb4bb1b734eeff",
+      "scope_sha256": "d4136cf090a7cbd8fffe0366006eef33e80c70bead255e04fb45718d28bbed5b",
       "verification_policy": "sealed_scope"
     },
     "receipt_ledger": {
@@ -113,9 +113,9 @@
   "output": {
     "path": "disease-models/wwox/analysis/data/dismech_sidecar_016_024_035.jsonl",
     "records": 49,
-    "sha256": "5fcc8e1a9292e39a0468f060d0708454177d9eefe4cc4b2014c5c3db3924bfe1"
+    "sha256": "4f1362052f39d9f03e5140c8ee46d43d8100130baccf25e66adeea2f59213dc0"
   },
-  "revision": "rev.21 (BATCH_20261128_004, 2026-11-28): CLAIM 016 additive dated clause of that batch; also absorbs two earlier committed batch drifts found at re-seal and traced before absorbing: CLAIM 035 (BATCH_20261120_001, additive evidence-boundary field) and PAPER 019 (BATCH_20261019_012 stale locator total; BATCH_20261019_027 reading update)",
+  "revision": "rev.22 (2026-12-07 English translation: BATCH_20261206_008/010/011 translated CLAIM 016/024/035 and PAPER 055/056; BATCH_20261206_021 added three field-label aliases to the derivation script and regenerated the sidecar, where only 14 raw_registry_span and 10 claim_source_field strings differ; translation fidelity rests on the translation batches' own checks)",
   "revision_history": [
     {
       "frozen_at": "2026-09-28T03:13:48Z",
@@ -134,9 +134,15 @@
       "git_head_at_freeze": "64b33e71fd46b49bd37c5d69a550fa7f95293ce2",
       "revision": "rev.20 (BATCH_20261004_007, 2026-10-04): absorbing the CLAIM 016 and CLAIM 035 sealed-scope drift left standing by BATCH_20261004_004's D6 reciprocal Ser9 boundary appends, after measuring that the drift is exactly those two declared appends (one added line each, 1633 and 1593 bytes) and that CLAIM 024 is byte-identical",
       "revision_ordinal": 20
+    },
+    {
+      "frozen_at": "2026-11-28T09:05:59Z",
+      "git_head_at_freeze": "9f1e2d7b528259e2070bbd7b0f3e55f6e0e35a8c",
+      "revision": "rev.21 (BATCH_20261128_004, 2026-11-28): CLAIM 016 additive dated clause of that batch; also absorbs two earlier committed batch drifts found at re-seal and traced before absorbing: CLAIM 035 (BATCH_20261120_001, additive evidence-boundary field) and PAPER 019 (BATCH_20261019_012 stale locator total; BATCH_20261019_027 reading update)",
+      "revision_ordinal": 21
     }
   ],
-  "revision_ordinal": 21,
+  "revision_ordinal": 22,
   "window": {
     "before_phase5_pr": "Run assert_exportable(). It supersedes the manual re-verification this field used to describe: it reports per-block drift and refuses to export over anything unacknowledged. The risk it protects against is unchanged \u2014 shipping a contribution derived from superseded claims.",
     "closed_on": "2026-08-06",
