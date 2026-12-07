@@ -213,8 +213,20 @@ def _field_bodies(block: str) -> list[dict[str, str]]:
     return fields
 
 
+# The registry's field labels were translated into English (2026-12-07). Anchors recorded before
+# that date, in the committed data files, still name the Italian label; each resolves to its
+# English form so the recorded anchors, spans and hashes stay valid unchanged.
+LABEL_ALIASES = {
+    "Meccanismo aggiunto (BATCH_20260726_001)": "Mechanism added (BATCH_20260726_001)",
+    "\U0001F534 `PREMISE_TAG` sul claim esistente": "\U0001F534 `PREMISE_TAG` on the existing claim",
+    "Precisazione meccanicistica (BATCH_20260726_001, fonte primaria identificata)":
+        "Mechanistic clarification (BATCH_20260726_001, primary source identified)",
+}
+
+
 def read_anchor(claim_id: str, field_label: str, sentence: int | None) -> str:
     """Return the verbatim registry text at an anchor, or raise."""
+    field_label = LABEL_ALIASES.get(field_label, field_label)
     text = REGISTRY.read_text(encoding="utf-8")
     blocks = [b for b in re.split(r"\n## CLAIM ", text)[1:] if b[:3] == claim_id]
     if not blocks:

@@ -34,10 +34,10 @@ annotations is reported below whatever it happens to be.
 | Nodes carrying a biological scale | 0 |
 | Deep-dive manifests read | 599 |
 | …of which bound to at least one claim | 96 |
-| Propositions scanned | 9637 |
-| …carrying a relational connective | 2029 |
-| …locator-backed candidates | 1989 |
-| …locator-backed and bound to a claim | 436 |
+| Propositions scanned | 9702 |
+| …carrying a relational connective | 2047 |
+| …locator-backed candidates | 2007 |
+| …locator-backed and bound to a claim | 447 |
 
 The scanned population is three declared surfaces and no others: every claim
 `Title`, every row of the working model's BLOCK 2 mirror, and every
@@ -61,14 +61,14 @@ regex sweep of one would produce fragments wearing an extraction's authority.
 | CLAIM 009 | WWOX deficiency plausibly alters mitochondrial quality control, redox and energy efficiency | in observation | INFERENZA | P5 — metabolism / mitochondria / redox / | NOT_ANNOTATED | 7 | 12 |
 | CLAIM 010 | Mitophagy may be more relevant than senolytics for WWOX-related mitochondrial dysfunction | background only | IPOTESI | P5 — metabolism / mitochondria / mitopha | NOT_ANNOTATED | 0 | 0 |
 | CLAIM 011 | AAV9-hSynI-hWWOX in Wwox-null murine model: durable survival rescue at the high dose only; dose- | flagged for review | DATO preclinico (full text reviewed) | P7 — gene therapy readiness; P4 — myelin | NOT_ANNOTATED | 11 | 1 |
-| CLAIM 012 | Fenotipo WWOX severo neonatale-fatale con MRI inizialmente normale: genotipo-severità heterogene | consolidated baseline | DATO descrittivo (full text reviewed) | clinical spectrum / genotype-phenotype | NOT_ANNOTATED | 0 | 1 |
-| CLAIM 013 | In WWOX-DEE, genotipi biallelici null/null associati a maggiore rischio di crisi, ipertonia e co | in observation | DATO con limiti metodologici dichiarati | Clinical spectrum / genotype-phenotype / | NOT_ANNOTATED | 0 | 2 |
+| CLAIM 012 | Severe neonatal-fatal WWOX phenotype with initially normal MRI: genotype-severity heterogeneity | consolidated baseline | DATO descrittivo (full text reviewed) | clinical spectrum / genotype-phenotype | NOT_ANNOTATED | 0 | 1 |
+| CLAIM 013 | In WWOX-DEE, biallelic null/null genotypes associated with a higher risk of seizures, hypertonia | in observation | DATO with declared methodological limits | Clinical spectrum / genotype-phenotype / | NOT_ANNOTATED | 0 | 2 |
 | CLAIM 014 | WWOX loss perturbs prenatal cortical development, neuronal migration and cortical maturation acr | consolidated baseline | DATO | P3 — neurodevelopment / migration / cort | NOT_ANNOTATED | 0 | 3 |
 | CLAIM 015 | Part of WWOX-related epileptic encephalopathy likely arises on a structurally misassembled prena | consolidated baseline | INFERENZA strongly supported | P3 / P1 / P4 | NOT_ANNOTATED | 0 | 3 |
-| CLAIM 016 | GSK3β hyperactivation may contribute to seizure susceptibility in WWOX deficiency | in observation | DATO densitometrico NOT_TESTED (murino)  | emerging node — GSK3β / seizure suscepti | NOT_ANNOTATED | 17 | 2 |
+| CLAIM 016 | GSK3β hyperactivation may contribute to seizure susceptibility in WWOX deficiency | in observation | DATO densitometric NOT_TESTED (murine) — | emerging node — GSK3β / seizure suscepti | NOT_ANNOTATED | 17 | 2 |
 | CLAIM 017 | WWOX-related human disease spans a spectrum from severe WOREE/WWOX-DEE to milder SCAR12-like phe | consolidated baseline | DATO | human spectrum / genotype-phenotype | NOT_ANNOTATED | 1 | 0 |
 | CLAIM 018 | The exon 6 splice-site variant c.517-2A>G is pathogenic and causes exon 6 skipping in humans | consolidated baseline | DATO | genotype / splicing / pathogenicity | NOT_ANNOTATED | 0 | 2 |
-| CLAIM 019 | Q230P is pathogenic in severe human compound context and must not be treated as a benign or weak | consolidated baseline | DATO (endpoint funzionale: mRNA normale  | genotype / compound-context interpretati | NOT_ANNOTATED | 8 | 4 |
+| CLAIM 019 | Q230P is pathogenic in severe human compound context and must not be treated as a benign or weak | consolidated baseline | DATO (functional endpoint: normal mRNA + | genotype / compound-context interpretati | NOT_ANNOTATED | 8 | 4 |
 | CLAIM 020 | Selected WWOX-related trajectories may include survival into adulthood with severe disability an | consolidated baseline | DATO | natural history / clinical spectrum | NOT_ANNOTATED | 1 | 0 |
 | CLAIM 021 | Neuron-specific WWOX loss induces neocortical network hyperexcitability in slices, with synaptic | consolidated baseline | DATO | P1 — network hyperexcitability / cortica | NOT_ANNOTATED | 0 | 1 |
 | CLAIM 022 | Severe WWOX-null phenotypes can begin prenatally and may include detectable fetal brain abnormal | consolidated baseline | DATO | prenatal developmental architecture / se | NOT_ANNOTATED | 0 | 0 |
@@ -79,24 +79,24 @@ regex sweep of one would produce fragments wearing an extraction's authority.
 | CLAIM 027 | WWOX may act as an ECM/membrane-to-nucleus signaling node through HYAL-2/SMAD4 complexes, with c | in observation | INFERENZA | ECM / membrane signaling / injury respon | NOT_ANNOTATED | 0 | 2 |
 | CLAIM 028 | WWOX biological output is strongly partner- and context-dependent; expression level alone is ins | flagged for review | INFERENZA — principio interpretativo tra | cross-pathway interpretive principle | NOT_ANNOTATED | 4 | 6 |
 | CLAIM 029 | WWOX contributes directly to DNA-damage-response competence and genome-stability maintenance, at | in observation | DATO + INFERENZA prudente | genome stability / ATM / DNA damage resp | NOT_ANNOTATED | 0 | 4 |
-| CLAIM 030 | In WWOX the severity tracks residual protein FUNCTION, not protein abundance | in observation | DATO (serie allelica su cellule di pazie | genotype / protein function / proteostas | NOT_ANNOTATED | 10 | 6 |
-| CLAIM 031 | WWOX-DEE is a developmental AND epileptic encephalopathy: seizure control does not rescue develo | in observation | DATO (osservazione clinica) + INFERENZA  | clinical course / therapeutic strategy | NOT_ANNOTATED | 8 | 3 |
-| CLAIM 032 | Una copia di WWOX conserva alcuni endpoint osservati, ma non definisce una soglia terapeutica de | in observation | DATO (endpoint specifici in topo, ratto  | P7 — gene therapy readiness / dose-thres | NOT_ANNOTATED | 10 | 21 |
-| CLAIM 033 | Biallelic null WWOX carries higher mortality than genotypes with at least one missense — but the | in observation | DATO (statistica di coorte) + IPOTESI (l | genotype-phenotype / prognosis | NOT_ANNOTATED | 13 | 7 |
+| CLAIM 030 | In WWOX the severity tracks residual protein FUNCTION, not protein abundance | in observation | DATO (allelic series on patient cells) + | genotype / protein function / proteostas | NOT_ANNOTATED | 10 | 6 |
+| CLAIM 031 | WWOX-DEE is a developmental AND epileptic encephalopathy: seizure control does not rescue develo | in observation | DATO (clinical observation) + INFERENZA  | clinical course / therapeutic strategy | NOT_ANNOTATED | 8 | 3 |
+| CLAIM 032 | One copy of WWOX preserves some observed endpoints, but does not define a CNS therapeutic thresh | in observation | DATO (specific endpoints in mouse, rat a | P7 — gene therapy readiness / dose-thres | NOT_ANNOTATED | 10 | 21 |
+| CLAIM 033 | Biallelic null WWOX carries higher mortality than genotypes with at least one missense — but the | in observation | DATO (cohort statistic) + IPOTESI (the a | genotype-phenotype / prognosis | NOT_ANNOTATED | 13 | 7 |
 | CLAIM 034 | In a post-mitotic excitable neuron under metabolic stress, WWOX up-regulation is pro-oxidant — r | in observation | DATO (sistema fotorecettoriale) + ESPANS | P5 — metabolism / redox · secondario P1  | NOT_ANNOTATED | 6 | 2 |
-| CLAIM 035 | WWOX is a direct, residue-mapped inhibitor of GSK3β through an Axin-like docking motif in the SD | in observation | DATO (biochimica, cinque saggi ortogonal | P1 neurosviluppo / GSK3β–Tau–microtubuli | NOT_ANNOTATED | 9 | 1 |
-| CLAIM 036 | A systemic constitutive Wwox-null mouse at P18 is metabolically decompensated, so any brain phen | in observation | DATO (le misure) + INFERENZA (la portata | P5 — metabolismo / rene; confondente tra | NOT_ANNOTATED | 7 | 4 |
+| CLAIM 035 | WWOX is a direct, residue-mapped inhibitor of GSK3β through an Axin-like docking motif in the SD | in observation | DATO (biochemistry, five orthogonal assa | P1 neurodevelopment / GSK3β–Tau–microtub | NOT_ANNOTATED | 9 | 1 |
+| CLAIM 036 | A systemic constitutive Wwox-null mouse at P18 is metabolically decompensated, so any brain phen | in observation | DATO (the measurements) + INFERENZA (the | P5 — metabolismo / rene; confondente tra | NOT_ANNOTATED | 7 | 4 |
 | CLAIM 037 | Seizure-related phenotypes in WWOX rodent models are documented in the rat `lde/lde` (audiogenic | in observation | DATO | P2 — eccitabilità / epilettogenesi | NOT_ANNOTATED | 19 | 3 |
 | CLAIM 038 | Elevated BUN recurs across Wwox rodent models — and creatinine is elevated in the rat, the only  | in observation | DATO (le misure) + IPOTESI (entrambe le  | P5 — metabolismo / rene | NOT_ANNOTATED | 7 | 3 |
 | CLAIM 039 | Ataxic gait is the most penetrant phenotype of the rat `lde/lde` model — 95% versus 0% — and **n | in observation | DATO | P1 — neurosviluppo / funzione motoria | NOT_ANNOTATED | 3 | 1 |
-| CLAIM 040 | Neuronal restoration of WWOX suppresses spike-wave discharges in the `Wwox`-null mouse to a leve | in observation | DATO | P1 — neurosviluppo; P7 — eccitabilità di | NOT_ANNOTATED | 12 | 1 |
+| CLAIM 040 | Neuronal restoration of WWOX suppresses spike-wave discharges in the `Wwox`-null mouse to a leve | in observation | DATO | P1 — neurodevelopment; P7 — network exci | NOT_ANNOTATED | 12 | 1 |
 | CLAIM 041 | In the P47T knock-in mouse, sampled cerebellar regions show fewer calbindin-positive Purkinje pr | in observation | DATO (mouse histology) + INFERENZA (rela | P1 — cerebellar neuronal structure; adja | NOT_ANNOTATED | 1 | 2 |
 | CLAIM 042 | In one WOREE case series, three of five patients are reported to have improved seizure control a | in observation | DATO (uncontrolled case series, clinical | P1 — clinical epilepsy management; P5 —  | NOT_ANNOTATED | 2 | 3 |
 | CLAIM 043 | The WWOX → TRAPPC6AΔ/TIAF1 → caspase → tau/Aβ cascade has no link measured in a neuron carrying  | in observation | DATO (what each cited link measures, rea | P4 — proteostasis / aggregation cascade | NOT_ANNOTATED | 3 | 5 |
 | CLAIM 044 | The direction of WWOX activity in stressed neurons is unresolved: one in-vivo record makes activ | in observation | DATO (the injury time course and its bou | P3 — neuronal injury and WWOX directiona | NOT_ANNOTATED | 2 | 2 |
-| CLAIM 045 | One WWOX allele is not electrophysiologically silent in the murine neocortex, and no endpoint be | in observation | DATO (la proporzione) + INFERENZA (la le | P2 — eccitabilità / rete neocorticale | NOT_ANNOTATED | 1 | 2 |
-| CLAIM 046 | The three direct WWOX read-outs a published protocol demonstrates are Tier 1 modalities and none | in observation | DATO (le proprietà di misura) + INFERENZ | P9 — measurement / assay specification | NOT_ANNOTATED | 3 | 1 |
-| CLAIM 047 | A CNS AAV restoration cassette can be partly but not fully specified in advance: four bounds mea | in observation | DATO (ogni numero misurato) + INFERENZA  | P7 — gene-therapy design / restoration s | NOT_ANNOTATED | 3 | 4 |
+| CLAIM 045 | One WWOX allele is not electrophysiologically silent in the murine neocortex, and no endpoint be | in observation | DATO (the proportion) + INFERENZA (the r | P2 — eccitabilità / rete neocorticale | NOT_ANNOTATED | 1 | 2 |
+| CLAIM 046 | The three direct WWOX read-outs a published protocol demonstrates are Tier 1 modalities and none | in observation | DATO (the measurement properties) + INFE | P9 — measurement / assay specification | NOT_ANNOTATED | 3 | 1 |
+| CLAIM 047 | A CNS AAV restoration cassette can be partly but not fully specified in advance: four bounds mea | in observation | DATO (every measured number) + INFERENZA | P7 — gene-therapy design / restoration s | NOT_ANNOTATED | 3 | 4 |
 
 ## 2 · Edges declared by the registry
 
@@ -124,8 +124,8 @@ regex sweep of one would produce fragments wearing an extraction's authority.
 | CLAIM 011 <-> CLAIM 031 | **one-way** | Summary | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
 | CLAIM 011 <-> CLAIM 037 | yes | Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
 | CLAIM 011 <-> CLAIM 040 | yes | Summary, Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 011 |
-| CLAIM 016 <-> CLAIM 033 | **one-way** | Nota di direzione (INFERENZA, taglia in entrambi i sensi) | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
-| CLAIM 016 <-> CLAIM 035 | yes | Meccanismo aggiunto (BATCH_20260726_001), Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 056 |
+| CLAIM 016 <-> CLAIM 033 | **one-way** | Direction note (INFERENZA, cuts both ways) | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
+| CLAIM 016 <-> CLAIM 035 | yes | Mechanism added (BATCH_20260726_001), Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 056 |
 | CLAIM 016 <-> CLAIM 037 | yes | Clinical meaning, Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
 | CLAIM 016 <-> CLAIM 039 | **one-way** | Evidence boundary | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
 | CLAIM 016 <-> CLAIM 040 | yes | Clinical meaning, Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
@@ -142,7 +142,7 @@ regex sweep of one would produce fragments wearing an extraction's authority.
 | CLAIM 031 <-> CLAIM 033 | yes | Clinical meaning, Summary | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 018 |
 | CLAIM 032 <-> CLAIM 033 | yes | Clinical meaning, Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
 | CLAIM 032 <-> CLAIM 043 | **one-way** | Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 138 |
-| CLAIM 036 <-> CLAIM 038 | yes | Summary, Vincolo di confronto (`CC-20260922-CLAIM038-UNIT-CLASS-01`, 2026-09-27) | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 057 |
+| CLAIM 036 <-> CLAIM 038 | yes | Comparison constraint (`CC-20260922-CLAIM038-UNIT-CLASS-01`, 2026-09-27), Summary | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 057 |
 | CLAIM 037 <-> CLAIM 038 | yes | Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 058, PAPER 059 |
 | CLAIM 037 <-> CLAIM 039 | yes | Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 059 |
 | CLAIM 037 <-> CLAIM 040 | yes | Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
@@ -189,7 +189,7 @@ assembler lists the titles and stops there.
 | CLAIM 007 | `abolishes` | CAUSAL | finite or multiword | P47T abolishes or near-abolishes WWOX recovery by two PPPY peptides in vitro |
 | CLAIM 009 | `control` | AMBIGUOUS_LEXICAL_FORM | ambiguous bare form | WWOX deficiency plausibly alters mitochondrial quality control, redox and energy efficienc |
 | CLAIM 011 | `rescue` | AMBIGUOUS_LEXICAL_FORM | ambiguous bare form | AAV9-hSynI-hWWOX in Wwox-null murine model: durable survival rescue at the high dose only; |
-| CLAIM 013 | `associati a` | ASSOCIATIVE | finite or multiword | In WWOX-DEE, genotipi biallelici null/null associati a maggiore rischio di crisi, ipertoni |
+| CLAIM 013 | `associated with` | ASSOCIATIVE | finite or multiword | In WWOX-DEE, biallelic null/null genotypes associated with a higher risk of seizures, hype |
 | CLAIM 014 | `perturbs` | CAUSAL | finite or multiword | WWOX loss perturbs prenatal cortical development, neuronal migration and cortical maturati |
 | CLAIM 016 | `contribute to` | CAUSAL | finite or multiword | GSK3β hyperactivation may contribute to seizure susceptibility in WWOX deficiency |
 | CLAIM 018 | `causes` | CAUSAL | finite or multiword | The exon 6 splice-site variant c.517-2A>G is pathogenic and causes exon 6 skipping in huma |
@@ -322,15 +322,15 @@ each side is a reading, and every record carries `endpoints_resolved: false`.
 | Source | Candidates |
 |---|---|
 | claim_title | 21 |
-| locator_proposition | 1989 |
+| locator_proposition | 2007 |
 | working_model_mirror_title | 19 |
 
 | Connective class (lexical) | Candidates |
 |---|---|
-| AMBIGUOUS_LEXICAL_FORM | 1458 |
+| AMBIGUOUS_LEXICAL_FORM | 1472 |
 | ARROW | 18 |
 | ASSOCIATIVE | 90 |
-| CAUSAL | 359 |
+| CAUSAL | 363 |
 | DEPENDENCY | 104 |
 
 A connective class is a property of the word, not a verdict about the
@@ -356,12 +356,12 @@ its sentence is a reading, and this tool does not perform readings.
 | CLAIM 007 | claim_title | `abolishes` | P47T abolishes or near-abolishes WWOX recovery by two PPPY peptides in vitro |
 | CLAIM 009 | claim_title | `control` | WWOX deficiency plausibly alters mitochondrial quality control, redox and energy efficiency |
 | CLAIM 011 | claim_title | `rescue` | AAV9-hSynI-hWWOX in Wwox-null murine model: durable survival rescue at the high dose only; dose-grading is shown on surv |
-| CLAIM 013 | claim_title | `associati a` | In WWOX-DEE, genotipi biallelici null/null associati a maggiore rischio di crisi, ipertonia e complicanze respiratorie r |
+| CLAIM 013 | claim_title | `associated with` | In WWOX-DEE, biallelic null/null genotypes associated with a higher risk of seizures, hypertonia and respiratory complic |
 | CLAIM 014 | claim_title | `perturbs` | WWOX loss perturbs prenatal cortical development, neuronal migration and cortical maturation across species |
 | CLAIM 016 | claim_title | `contribute to` | GSK3β hyperactivation may contribute to seizure susceptibility in WWOX deficiency |
 | CLAIM 018 | claim_title | `causes` | The exon 6 splice-site variant c.517-2A>G is pathogenic and causes exon 6 skipping in humans |
 
-Showing 12 of 476 bound candidates; the
+Showing 12 of 487 bound candidates; the
 complete set, with evidence and provenance, is in the export. The worklist
 in cost order — what needs an annotation, what needs a type, what needs a
 decomposition, what needs a reading — is printed by:
@@ -378,6 +378,6 @@ carried no connective from the lexicon.
 ## Provenance
 
 Derived from 602 input files; digest
-`b5751551d125806a`. Sources: the claim, paper and
+`90978bff0fc94065`. Sources: the claim, paper and
 working-model registries, and every deep-dive work manifest.
 
