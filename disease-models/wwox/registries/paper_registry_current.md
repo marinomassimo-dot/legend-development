@@ -2566,12 +2566,12 @@ Rule: these records are registry placeholders only. They do NOT imply processing
 - 185, 190, 193, 197, 201, 202, 203, 205, 208, 209, 211, 215, 217, 220
 
 ### Non-substantive update
-- **198** — corrigendum / nessun impatto operativo
+- **198** — corrigendum / no operational impact
 
 ### Processing notes
 - Deep-dive / high-confidence: 182, 191, 204, 206, 207, 210, 214, 216
 - Advanced triage only: all remaining papers in this range
-- Schede complete da aggiungere in sessioni future, paper-by-paper, secondo priorità
+- Full records to be added in future sessions, paper-by-paper, by priority
 
 
 ---

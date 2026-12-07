@@ -49,7 +49,7 @@
 - **Minimal falsification experiment:** measure pSTAT3/pJAK2 in WWOX-LoF iPSC/glia ± WWOX rescue; if absent, park it.
 - **Ranking:** actionability 1/3 · evidence 1/3 · safety 0/3 · time-to-benefit 1/3 · partial value 2/3 → **5/15**
 - **Status:** `flagged`
-- **Note L9:** non proporre a Layer 9; solo next-search/meccanismo.
+- **Note L9:** do not propose to Layer 9; next-search/mechanism only.
 - 🔵 **UPDATE 2026-10-29 (`BATCH_20261019_027`, `CC-20261029-INTEGRATOR-IT6-REGISTRIES-01`; IT6 P10; EXPLORATORY; Status `flagged` and the ranking line are unchanged).** The glial premise of this bridge has a counter-sign: the rat lde/lde cortex shows lower GFAP-positive and Iba1-positive cell density, the human knockout organoid shows no reactive programme at week 15, and no WWOX-system pSTAT3 or pJAK2 measurement exists; see the updates on `DL-REPO-002` and `DL-MECH-012`. Not medical advice.
 
 ### HYP-20260705-03 — SCD5/oleic-acid/macrophage axis as a WWOX immunometabolic bridge
@@ -89,12 +89,12 @@
 - **Meccanismo:** Zfra interacts with WWOX and is reported as a suppressor of neurodegeneration, but may accelerate WWOX degradation.
 - **Evidence PRO:** [[discovery_ledger_current#DL-MOL-006 — Zfra peptide as a WWOX-related neurodegeneration-suppression axis|DL-MOL-006]].
 - **Evidence AGAINST / uncertainties:** strong theoretical risk in WWOX-LoF: degrading WWOX is the wrong direction if useful residual protein remains. Full text Lee 2017 (PMID 29067327): inconsistent numbers/attrition, peptide not detected in the brain, non-selective protein cross-linking/degradation, benefit hypothesised via the spleen and failure with later treatment.
-- **Safety (BLOCK 1):** rosso. Peptide sperimentale, nessun profilo pediatrico/CNS.
+- **Safety (BLOCK 1):** red. Experimental peptide, no pediatric/CNS profile.
 - **Translatability to the disease model:** very low.
 - **Time sensitivity:** bassa.
 - **Minimal falsification experiment:** in vitro test on WWOX-LoF/rescue neurons; if it reduces residual WWOX or worsens viability/network, refuted.
 - **Ranking:** actionability 0/3 · evidence 1/3 · safety 0/3 · time-to-benefit 0/3 · partial value 1/3 → **2/15**
-- **Status:** `flagged` — confermato 2026-07-09; belief terapeutico declassato
+- **Status:** `flagged` — confirmed 2026-07-09; therapeutic belief downgraded
 - **Note L9:** non sale; resta monitor.
 
 - 🔴 **UPDATE — 2026-09-21: the «strong theoretical risk» of this entry is no longer theoretical, and is now supported by an EXTERNAL laboratory, in NEURONS.** `PMID 35984507` — Carvalho C, Correia SC, Seiça R, Moreira PI 2022, *Cell Mol Life Sci* 79(9):487, [DOI](https://doi.org/10.1007/s00018-022-04508-7), **Center for Neuroscience and Cell Biology / CIBB, University of Coimbra**, no link to NCKU. **The title is the finding:** *"**WWOX inhibition** by Zfra1-31 **restores** mitochondrial homeostasis and viability of neuronal cells exposed to high glucose."* Zfra1-31 is described there as *"**the specific inhibitor of WWOX**"*, and the direction is explicit: *"the **activation of WWOX preceded** mitochondrial dysfunction and cell death"*; *"the **inhibition of WWOX with Zfra1-31 reversed**, totally or partially, the alterations promoted by high glucose."*
@@ -158,7 +158,7 @@
 ---
 
 ## Sintesi ranking 2026-07-05
-| Rank | ID | Ipotesi | Verdetto |
+| Rank | ID | Hypothesis | Verdict |
 |---:|---|---|---|
 | 1 | HYP-20260705-01 | Sleep/network-state endpoint | usare come monitoring candidate, non biomarker WWOX |
 | 2 | HYP-20260705-08 | Corrigendum HIF1A/p73 gate | verify before strengthening metabolism |
@@ -170,8 +170,8 @@
 | 8 | HYP-20260705-05 | Zfra peptide | flagged, non salire |
 
 ## Change-log
-- **2026-07-05** — sessione forge su PubMed GALNT14/export batch: 8 ipotesi generate, 8 stress-tested/ranked, 2 flagged, 2 parked, 0 proposed-to-L9. Nessun parere medico; output non canonico.
-- **2026-07-09** — batch storico 50: Zfra ulteriormente declassato; evodiamina/digossina/paclitaxel-axis parcheggiati o esclusi come candidati clinici. Nuove ipotesi usate solo come pannelli sperimentali HIF/UPR/DDR; 0 proposte a Layer 9.
+- **2026-07-05** — forge session on PubMed GALNT14/export batch: 8 hypotheses generated, 8 stress-tested/ranked, 2 flagged, 2 parked, 0 proposed-to-L9. No medical opinion; non-canonical output.
+- **2026-07-09** — historical batch 50: Zfra further downgraded; evodiamine/digoxin/paclitaxel-axis parked or excluded as clinical candidates. New hypotheses used only as experimental HIF/UPR/DDR panels; 0 proposals to Layer 9.
 
 ---
 
@@ -250,7 +250,7 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
 - **Meccanismo:** a peptide mimetic replaces the downstream function without having to correct the allele — it bypasses both the splicing defect and the misfolding of the missense allele.
 - **Evidence PRO:** Sze 2015 reports that the peptide **mitigates the MPP+ Parkinson-like syndrome in the rat** and explicitly proposes it "for the restoration of neural function under WWOX deficiency in vivo".
 - **Evidence AGAINST / uncertainties:** the datum is **on MPP+, not on WWOX-null**. The commentary does not report dose, route of administration, BBB penetration, duration. Primary source (Lo 2008, PMID 18371080) **not yet read**.
-- **Safety (BLOCK 1):** ⚪ non valutabile — nessun dato ADMET/BBB.
+- **Safety (BLOCK 1):** ⚪ not assessable — no ADMET/BBB data.
 - **🔻 STATUS: `refuted` (2026-07-09b) — the premise was wrong.** Abstract of the primary source acquired (Lo CP et al. 2008, *Eur J Neurosci*, PMID 18371080, [DOI](https://doi.org/10.1111/j.1460-9568.2008.06139.x), via PubMed): *"activated WOX1 plays an **essential role in the MPP+-induced neuronal death**"*. WOX1 phosphorylated at Tyr33 is **pro-apoptotic**; the peptide **blocks** neuronal death, i.e. it acts as a **competitive inhibitor** of the WWOX-dependent function, not as its substitute. In a patient **deficient** in WWOX, inhibiting the WWOX function restores nothing. **The Sze 2015 commentary had over-interpreted the primary.** See [[discovery_ledger_current#DL-MOL-008 — pTyr33-WWOX peptide: a "restoration" candidate already tested in vivo in a neurological model|DL-MOL-008]] and [[discovery_ledger_current#^fm-010|FM-010]].
 - **What remains:** the peptide could be of interest as a **generic neuroprotectant** (it blocks a downstream neuronal death pathway) — but it is a different mechanism, never tested in WWOX-deficiency. It is not the same hypothesis and does not inherit its rationale.
 - **Note on honesty:** the full text is paywalled (Wiley 402); the refutation rests on the abstract, which is however explicit. If the full text showed otherwise, it must be reopened.
@@ -360,9 +360,9 @@ The transcriptome is not the metabolic flux: OXPHOS/glycolysis gene expression *
 
 - **P47T** (WW1): protein **at normal levels**, **PPxY binding abolished** → **mild phenotype** (patients alive at 17-26 years). The authors: *"the dehydrogenase/reductase domain of the mutant protein is presumably still functional."*
   - 🔵 **Append-only, 2026-09-26 (`BATCH_20260926_MALLARET`) — the P47T row is stronger than its source.** In Mallaret 2014 (PMID 24369382) the abundance of the P47T protein is judged *"based on visual inspection"* in the fibroblasts of a single patient, without densitometry: it is **present and similar to controls by eye, not quantified** — not "at normal levels" as a measurement. The lost binding is **in vitro, towards a single PPPY peptide** (WBP1); the generalisation to PPxY motifs is the authors' figure caption. The conclusion of this entry does not depend on that word; the note also applies to the other occurrences of *normal protein* in this update. See [[claim_registry_current#CLAIM 030]]. **No other content is modified.**
-- **G372R** (SDR): proteina **quasi non rilevabile**, organoidi **quasi normali** → **fenotipo lieve**.
-- **Q230P** (SDR): proteina **assente** → **fenotipo severo**.
-- **p.Arg54\*** (null): proteina zero → **letale a 16 mesi**.
+- **G372R** (SDR): protein **almost undetectable**, organoids **almost normal** → **mild phenotype**.
+- **Q230P** (SDR): protein **absent** → **severe phenotype**.
+- **p.Arg54\*** (null): zero protein → **lethal at 16 months**.
 
 **The two consequences, one good and one uncomfortable.**
 
