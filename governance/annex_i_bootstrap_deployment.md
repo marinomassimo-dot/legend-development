@@ -9,81 +9,81 @@ materialized_from: operator-supplied annex text, transmitted verbatim
 body: GOVERNANCE_v3.1.1.md
 ---
 
-> **Materialization note (Plan).** The text below is the annex exactly as supplied. Nothing was
-> added, summarized or reordered. I.5 forbids absolute paths in the governance; the concrete
+> **Materialization note (Plan).** The first materialization transcribed the operator’s text verbatim.
+> This edition translates its wording. The original is available at Git commit `f6aff4413`. I.5 forbids absolute paths in the governance; the concrete
 > local values therefore live in the deployment profile, not here.
 
 ---
 
 ## ANNEX I — BOOTSTRAP & DEPLOYMENT
 
-### I.1 · Nucleo bootstrap canonico
+### I.1 · Canonical bootstrap core
 
 ```
-/BOOTSTRAP.md · /governance/ (corpo + annessi + design_records/) · /roles/*.md ·
-/deployment/deployment_profile.md · CLAUDE.md root = router minimo (§0.3)
+/BOOTSTRAP.md · /governance/ (body, annexes and design_records/) · /roles/*.md ·
+/deployment/deployment_profile.md · root CLAUDE.md = minimal router (§0.3)
 ```
 
-### I.2 · Protocollo BOOTSTRAP_CONTROLLER
+### I.2 · BOOTSTRAP_CONTROLLER protocol
 
 ```
-1. prima chat in <REPO_ROOT> → CLAUDE.md → nessun lease ACTIVE → BOOTSTRAP_MODE
-2. legge /BOOTSTRAP.md, governance, deployment profile
-3. verifica: identità repo · stato root · GOVERNANCE_VERSION · nessun root writer concorrente · worktree
-4. crea/verifica worktree: lettore, lettore-b, lettore-c, evidence-index, mirror
-5. prepara Agent Card registry (I.4) e inventory scheletro
-6. presenta all'operatore la LISTA ESATTA delle 5 chat da aprire (path per ACTOR_ID)
-7. ogni attore legge /roles/<suo>.md, si reidrata, si REGISTRA (ACTOR_ID + SESSION_REF + capabilities dichiarate)
-8. L1 messaging smoke → L2 capability smoke (capabilities → VERIFIED/UNVERIFIED)
-9. condizioni PASS → acquisizione ORCHESTRATOR_LEASE (I.3)
-10. ORCHESTRATOR_REGISTRATION durevole → ACTIVE_ORCHESTRATOR → governance ordinaria
+1. First chat in <REPO_ROOT> → CLAUDE.md → no ACTIVE lease → BOOTSTRAP_MODE
+2. Read /BOOTSTRAP.md, governance and the deployment profile
+3. Verify repository identity, root state, GOVERNANCE_VERSION, absence of a concurrent root writer and worktrees
+4. Create or verify worktrees: lettore, lettore-b, lettore-c, evidence-index, mirror
+5. Prepare the Agent Card registry (I.4) and inventory skeleton
+6. Give the operator the EXACT LIST of 5 chats to open, with the path for each ACTOR_ID
+7. Each actor reads its own /roles/<role>.md, rehydrates and REGISTERS (ACTOR_ID + SESSION_REF + declared capabilities)
+8. L1 messaging smoke test → L2 capability smoke test (capabilities → VERIFIED/UNVERIFIED)
+9. PASS conditions → acquire ORCHESTRATOR_LEASE (I.3)
+10. Durable ORCHESTRATOR_REGISTRATION → ACTIVE_ORCHESTRATOR → ordinary governance
 ```
 
-Perimetro pre-promozione: SOLO artefatti di bootstrap. Lease ACTIVE già esistente → la chat è OBSERVER.
+Before promotion, work is limited to bootstrap artifacts. An existing ACTIVE lease makes the chat an OBSERVER.
 
-### I.3 · ORCHESTRATOR_LEASE — singleton con scadenza
+### I.3 · ORCHESTRATOR_LEASE — single lease with expiry
 
 ```
 LEASE: ACTOR_ID=orchestrator / SESSION_REF / GOVERNANCE_VERSION / ROOT_HEAD /
        ACTIVATED_AT / LAST_RENEWED (heartbeat) / EXPIRES_AT / STATUS: ACTIVE | STALE | RELEASED
 ```
 
-Un solo ACTIVE; rinnovo via heartbeat; scadenza → STALE; reacquisition SOLO su STALE/RELEASED con successione registrata; in dubbio → operatore. Lease STALE con Orchestrator vivo ma degradato = segnale di rotazione, non usurpazione.
+Only one lease may be ACTIVE. Heartbeats renew it and expiry makes it STALE. Reacquire only when STALE or RELEASED, with the succession recorded. Consult the operator when uncertain. A STALE lease with a live but degraded Orchestrator calls for rotation and confers no authority to take over.
 
 ```
-GUARANTEE:  nessuna autoproclamazione; successione tracciata
-FAILURE:    due sessioni leggono STALE quasi simultaneamente e tentano entrambe la reacquisition (nessun CAS)
-DETECTION:  doppio record sulla stessa successione → alla scrittura o alla riconciliazione; GATE 0 blocca i batch
-RECOVERY:   entrambe si fermano (stop condition); l'operatore designa; successione registrata
+GUARANTEE:  no self-appointment. Succession is recorded
+FAILURE:    two sessions see STALE nearly simultaneously, and both attempt reacquisition (no CAS)
+DETECTION:  duplicate record for one succession, detected on write or reconciliation. GATE 0 blocks batches
+RECOVERY:   both sessions stop (stop condition). The operator designates the successor. Record the succession
 ```
 
-### I.4 · LEGEND AGENT CARD — identità e capacità **[v3.1.1, E5a]**
+### I.4 · LEGEND AGENT CARD — identity and capabilities **[v3.1.1, E5a]**
 
 ```
-ACTOR_ID (permanente) / ROLE / WORKTREE / ROLE_CONTRACT (path) / ROLE_CONTRACT_HASH
+ACTOR_ID (permanent) / ROLE / WORKTREE / ROLE_CONTRACT (path) / ROLE_CONTRACT_HASH
 CAPABILITIES: [{capability, declared_in_role_contract, status: VERIFIED (L2) | UNVERIFIED, last_verified}]
-CURRENT_SESSION_REF (effimero) / CURRENT_SESSION_ID / STATUS / LAST_SEEN
+CURRENT_SESSION_REF (ephemeral) / CURRENT_SESSION_ID / STATUS / LAST_SEEN
 ```
 
-Dopo crash: ACTOR_ID identico, SESSION_REF nuovo. Il `from` è routing; l'ACTOR_ID è identità, provenance, learning. Orchestrator assegna sulle capabilities VERIFIED; una capability con fallimenti ripetuti torna UNVERIFIED (nuovo smoke). Continuità storica col lineage `actor_id → sessionId` del runtime background.
+After a crash, retain ACTOR_ID and use a new SESSION_REF. The `from` field routes messages. ACTOR_ID tracks identity, provenance and learning. The Orchestrator assigns work based on VERIFIED capabilities. Repeated failures return a capability to UNVERIFIED pending a new smoke test. Retain historical continuity through the background runtime's `actor_id → sessionId` lineage.
 
 ```
-GUARANTEE:  assegnazioni su capacità verificate, non presunte (CONFIGURED != PROVEN)
-FAILURE:    capability degradata dopo L2 (deriva del runtime)
-DETECTION:  fallimenti ripetuti sullo stesso tipo di task → Mirror coordination review
-RECOVERY:   retrocessione a UNVERIFIED → nuovo smoke → riabilitazione
+GUARANTEE:  assignments use verified capabilities (CONFIGURED != PROVEN)
+FAILURE:    capability degrades after L2 (runtime drift)
+DETECTION:  repeated failures on the same task type → Mirror coordination review
+RECOVERY:   demote to UNVERIFIED → new smoke test → restore capability
 ```
 
-### I.5 · DEPLOYMENT_PROFILE — portabilità
+### I.5 · DEPLOYMENT_PROFILE — portability
 
 ```
-PORTABLE LAB DEFINITION (repo): governance, annessi, design_records, roles, BOOTSTRAP.md, skills, learning, actor definitions
-LOCAL RUNTIME INSTANCE (per macchina): REPO_ROOT, WORKTREE_ROOT, INTERACTION_PROFILE (VISIBLE_VSCODE),
-                                       RUNTIME_INSTANCE_ID, SESSION_REFS correnti
+PORTABLE LAB DEFINITION (repository): governance, annexes, design_records, roles, BOOTSTRAP.md, skills, learning, actor definitions
+LOCAL RUNTIME INSTANCE (per machine): REPO_ROOT, WORKTREE_ROOT, INTERACTION_PROFILE (VISIBLE_VSCODE),
+                                       RUNTIME_INSTANCE_ID, current SESSION_REFS
 ```
 
-Nessun path assoluto nella governance. Stesso lab, altra macchina → cambia solo la runtime instance.
+Governance contains no absolute filesystem paths. Moving the same lab to another machine changes only the runtime instance.
 
-### I.6 · Fresh-install vs migration
+### I.6 · Fresh installation and migration
 
-Migration: Plan materializza → review → commit → bootstrap §47. Fresh-install: la governance è già nella repo — si legge, non si rimaterializza. Criterio di accettazione: il test §0.1 del corpo.
+For migration, Plan materializes the governance, then review and commit precede bootstrap under §47. For a fresh installation, read the governance that is already in the repository. The acceptance criterion is the test in body §0.1.

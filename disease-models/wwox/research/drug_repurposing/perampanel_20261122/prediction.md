@@ -1,8 +1,28 @@
-# Perampanel — previsioni prima del calcolo
+# Perampanel — predictions recorded before computation
 
-Sono già noti il profilo oligodendrogliale pubblicato da LEGEND, il modello AMPAR genetico e il risultato nel coniglio con emorragia. Le stime aggiuntive per i pannelli seguenti non sono state ancora calcolate. Analisi esplorativa, senza campioni trattati WWOX.
+This is an English rendering of the preregistered text preserved at Git commit `05145471c`
+(SHA-256 of the original: `83b9ec58e3adb3eff76dea93e0fa56b73a75c35249e825c6a3da660237f8b670`).
 
-1. Un eccesso generalizzato di trascrizione dei recettori AMPA predice un aumento di Gria1–4 in corteccia dopo correzione per maturazione. Riportare anche ciascuna subunità. Un pannello piatto o in calo indebolisce solo la premessa trascrizionale. Il pannello Gria2/3/4 è pertinente al precedente oligodendrogliale ma il bulk comprende anche neuroni.
-2. Una componente simile alla lesione predice un aumento coordinato dei pannelli microglia reattiva (Apoe, Trem2, Cst7, Lpl) e stress immediato (Atf3, Ddit3, Hmox1) accanto a marcatori oligodendrogliali tardivi ridotti. Questi pannelli non misurano il glutammato o la morte cellulare. L'alternativa di scarso supporto assonale predice minori marcatori di risposta all'attività (Fos, Arc, Egr1, Npas4, Junb, Nr4a1) insieme al deficit tardivo. I due scenari possono coesistere.
-3. Confrontare corteccia P17 KO neuronale 3 contro 4, ippocampo dello stesso tipo di KO 3 contro 2 separatamente, e ippocampo non-WWOX dopo kainato contro veicolo a 14 giorni (GSE319769). Score medio log2(TPM+1) o log2(CPM+1), contrasto KO meno controllo, correzione maturativa corticale e intervallo togliendo un animale per volta. Nel modello acquisito il confronto è direzionale e include gli effetti della lesione. Mancanza di concordanza non dimostra specificità.
-4. Contestualizzare il bersaglio nei nuclei ippocampali per classe con assegnazione LEGEND A2, analisi descrittiva dei pool, senza test per nucleo. Cercare una perturbazione farmacologica con esposizione, un secondo antagonista AMPA e un anticonvulsivante con diverso bersaglio. Dare priorità di verifica solo se osservazioni funzionali pertinenti distinguono i segni. Una classificazione molecolare del tessuto non stima l'efficacia.
+The published LEGEND oligodendroglial profile, genetic AMPAR model and hemorrhage result in rabbits
+were already known. The estimates for the panels below had yet to be computed. The analysis is
+exploratory and has no treated WWOX samples.
+
+1. Generalized AMPA receptor overtranscription predicts higher Gria1–4 in cortex after adjustment
+   for maturation. Report each subunit as well. A flat or lower panel weakens only the
+   transcriptional premise. The Gria2/3/4 panel is pertinent to the oligodendroglial precedent.
+   The bulk sample also contains neurons.
+2. An injury-like component predicts coordinated increases in reactive microglia (Apoe, Trem2, Cst7,
+   Lpl) and immediate stress panels (Atf3, Ddit3, Hmox1), along with reduced late oligodendroglial
+   markers. These panels leave glutamate and cell death unmeasured. As an alternative, weak axonal
+   support predicts reduced activity-response markers (Fos, Arc, Egr1, Npas4, Junb, Nr4a1) alongside
+   the late deficit. Both scenarios can coexist.
+3. Compare P17 neuronal KO cortex (3 versus 4), hippocampus from the same KO type (3 versus 2,
+   analyzed separately) and non-WWOX hippocampus after kainate versus vehicle at 14 days (GSE319769).
+   Use mean log2(TPM+1) or log2(CPM+1), the KO-minus-control contrast, cortical maturation
+   adjustment and a leave-one-animal-out interval. In the acquired model, the comparison is
+   directional and includes injury effects. Discordance alone cannot establish specificity.
+4. Contextualize the target across classes of hippocampal nuclei assigned by LEGEND A2. Pool-level
+   summaries are descriptive. Seek a pharmacological perturbation with exposure information,
+   a second AMPA antagonist and an antiseizure agent with a different target. Prioritize a test
+   only if relevant functional observations can distinguish the directions. Molecular tissue
+   classification cannot estimate efficacy.

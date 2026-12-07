@@ -162,32 +162,32 @@ below is a consequence of that one sentence.
 
 ---
 
-## Operator's dictation, 2026-09-29 (verbatim)
+## Operator's dictation, 2026-09-29 (English translation)
 
-> agilità, flessibilità, no rigidità e gate, governance e harness semplice da modificare,
-> semplicità di implementazione di nuovi pattern considerati best practice ed estrapolati da
-> altre repo tier 1, riduzione costo e token dei registri,e conclusioni scientifiche non vengono
-> sigilate ma possono essere indebolite e potenziate dopo aver letto altri studi, gli studi
-> possono essere letti più volte read1, read2, read3... in base alle necessità degli Scientist,
-> paradigma dato-inferenza-ipotesi-espansione-esperimento, focus su creare stimolo alla ricerca
-> e cercare spunti terapeutici anche a costo di non essere eccessivamente rigorosi: lo scopo non
-> è essere troppo rigorosi e smontare tutta la ricerca ma cercare gold nei dettagli e cercare
-> spunti per terapie, esperimenti, miglioramento continuo di harness e legend, micro upgrade
-> continui, correction log e mmigro upgrade sistematici, migliorie implementate sulla base delle
-> esigenze concrete di Legend e attività degli Scientist e di Harness Engeneer, scouting e mining
-> continuo e ricerca di best practice per creare pipeline di sviluppo
+The original wording is preserved at Git commit `f6aff4413`.
+
+> Work with agility and flexibility. Keep governance and the harness simple to change and avoid
+> rigid processes and gates. Make it easy to adopt proven patterns from other tier 1 repositories.
+> Reduce the cost and token use of the registries. Keep scientific conclusions open to revision as
+> more studies are read. Those conclusions can gain or lose support. Scientists can reread studies
+> as needed (read1, read2, read3 and onward). Move from data to inference, hypothesis, expansion and
+> experiment. Spark further research and look for therapeutic ideas. Be rigorous enough to find
+> the valuable details without dismantling the research in the process. Look for therapeutic and
+> experimental ideas. Improve the harness and LEGEND continually with small, systematic changes and
+> a correction log. Base improvements on what LEGEND, the Scientists and Harness Engineering need
+> in practice. Continue scouting and mining for good practices to build the development pipeline.
 
 Principles 1–2, 5, 9–13, 16, 19–22 and 24 come from this dictation. Principles 3–4, 6–8, 14–15,
 17–18, 23 and 25–27 were added by Harness Engineering from the canonical homes named beside each.
 The operator added principles 28 and 29 later the same day:
 
-> aggiungiamo pensiero divergente per favorire intuizioni (non ricordo bene come avevi chimato il
-> pattern), Humani in the loop è un eccezione il loop deve andare avanti da solo anche per ore ed
-> ore senza operatore
+> Add divergent thinking to encourage insights. I don't remember what you called that pattern.
+> Human involvement is an exception. The loop should keep running on its own for hours without
+> the operator.
 
 and principle 30:
 
-> se ti scrivo in italiano nella chat rispondimi sempre in italiano non voglio misunderstanding
+> When I write to you in Italian in chat, always reply in Italian so we can avoid misunderstandings.
 >
-> [...] deve essere un principio scalabile a livello glabale, Chat nell astessa lingua con cui ti
-> vengono poste le domande, files always <english
+> […] This principle should scale globally. Reply in the language of the question. Always write
+> files in English.

@@ -286,8 +286,8 @@ another**, which is the exact route the dispatch names.
 
 **F-3 · The sentence carrying the defect diagnoses the defect class in its own final clause.**
 
-> *"Il locator esisteva dal giorno della lettura e non era mai arrivato fin qui: è un difetto di
-> propagazione, non di lettura."*
+> *"The locator had existed since the read and had never reached this record. The failure was in
+> propagation."*
 
 The batch that named *propagation, not reading* committed a propagation defect in the same
 sentence. **READING FAILURE: none. TRANSPORT FAILURE: this.**
@@ -363,7 +363,7 @@ figure numbers for the same claim, and nothing reconciles them.** Correct output
 **H-2 · 🔴 The same exclusion drops the qualification that prevents the causal overreach.** Zero
 records in the DisMech sidecar derive from `Evidence boundary`; `genotipo-specifico` and `TUTTI E
 TRE` are absent from the sidecar entirely. The fields that *do* reach it for CLAIM 016 are
-`Summary`, `Meccanismo aggiunto`, `Clinical meaning`, `Transferability`, `PREMISE_TAG`. **The single
+`Summary`, `Added mechanism`, `Clinical meaning`, `Transferability`, `PREMISE_TAG`. **The single
 most load-bearing qualification on the claim — that the lithium experiment establishes no
 WWOX-specific rescue — does not exist downstream in any form.** All 9 representation items that do
 survive carry `representation_state: SCHEMA_LOSS`.

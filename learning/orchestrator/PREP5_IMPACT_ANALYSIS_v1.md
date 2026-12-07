@@ -217,8 +217,7 @@ registering that rationale is itself an act with an author the laboratory does n
 carrying `ACTOR_ID`; `A.6` requires `ACTOR_ID` in a checkpoint. `OBS` `ledger/tasks/` holds
 **5 contracts, all under `plan/`**, and the one inspected carries `OWNER: "plan"` —
 a seat name, self-declared. `ledger/checkpoints/` holds **19 checkpoints, all under `plan/`**,
-`ACTOR_ID: "plan"`, all tracked on `main`. `OBS` `A.3`'s stated guarantee is *"unicità per
-costruzione organizzativa — **single-assigner (Orchestrator)** + claim record durevole"*.
+`ACTOR_ID: "plan"`, all tracked on `main`. `OBS` `A.3`'s stated guarantee is *"uniqueness by organizational design, through a **single assigner (Orchestrator)** and a durable claim record"*.
 
 `INF` The precedent for producing these objects without a conferred actorhood is not hypothetical
 — it is the entire existing population. What `OPS-DEC-01` decides is precisely whether that
@@ -237,11 +236,11 @@ product* is unobtainable without it.
 ### 4.1 · RICERCA SCIENTIFICA — reading and analysing a source (`Φ4`)
 
 ```
-REHEARSAL POSSIBILE?   YES
+REHEARSAL POSSIBLE?   YES
 GOVERNED REQUIRED?     NO for the act · YES only for the resulting claim to be typed canonical
 ```
 
-**REQUISITI MINIMI** — `ACTOR_ID` no · lease no · event ledger no · reviewer no (review is
+**MINIMUM REQUIREMENTS** — `ACTOR_ID` no · lease no · event ledger no · reviewer no (review is
 downstream) · approval no · **durable state yes** (dossiers, deepdive manifests — tracked,
 non-canonical).
 
@@ -263,11 +262,11 @@ later be credited to anyone, and `C.2`'s `AUTHOR ≠ REVIEWER` rule needs distin
 ### 4.2 · PRODUZIONE EVIDENZE — receipts, surfaces, populations, freezes (`Φ1b · Φ1c · Φ1d · Φ5 · Φ6`)
 
 ```
-REHEARSAL POSSIBILE?   YES — but 🔴 NOT DECLARABLE IN THE ARTIFACT (§ 2)
+REHEARSAL POSSIBLE?   YES — but 🔴 NOT DECLARABLE IN THE ARTIFACT (§ 2)
 GOVERNED REQUIRED?     NO by any instrument — and the write happens either way
 ```
 
-**REQUISITI MINIMI** — `ACTOR_ID` **not required and not accepted** by the receipt writer (14
+**MINIMUM REQUIREMENTS** — `ACTOR_ID` **not required and not accepted** by the receipt writer (14
 `REQUIRED` fields, no actor field) · `--actor-id` **required** by `benchmark_input_surface.py
 freeze`, as a consistency check only, and only under `SURFACE-FULL` · lease no · event ledger no ·
 reviewer no · approval no · **durable state: MANDATORY** — two tracked files, one hash-chained,
@@ -292,11 +291,11 @@ cannot be disowned.
 ### 4.3 · REVIEW — audit, peer review, method review (`Φ7 · Φ8 · Φ9`)
 
 ```
-REHEARSAL POSSIBILE?   YES for FINDINGS · NO for a LADDER VERDICT
+REHEARSAL POSSIBLE?   YES for FINDINGS · NO for a LADDER VERDICT
 GOVERNED REQUIRED?     YES — for any verdict that satisfies a C.1 floor
 ```
 
-**REQUISITI MINIMI** — `ACTOR_ID` for the reviewer: **not required** (`C.2` needs a *distinguishable*
+**MINIMUM REQUIREMENTS** — `ACTOR_ID` for the reviewer: **not required** (`C.2` needs a *distinguishable*
 `REVIEWER`/`AUTHOR`/`ADJUDICATOR`, not a registered one) · **lease: REQUIRED to open** (`C.3`) ·
 event ledger no (`J.1` lists `REVIEW_OPENED`/`REVIEW_CLOSED` as event types, and the ledger has
 0 entries) · reviewer: by definition · approval no · durable state: yes, into `reviews/`, which
@@ -321,14 +320,14 @@ this failure has already taken, AS REPORTED by the Mirror analysis.
 ### 4.4 · CANDIDATE GENERATION (`Φ10`) — two objects that must not be conflated
 
 ```
-SCIENTIFIC COMMIT CANDIDATE      REHEARSAL POSSIBILE? YES   GOVERNED REQUIRED? NO
-GOVERNANCE INTEGRATION_CANDIDATE REHEARSAL POSSIBILE? NO    GOVERNED REQUIRED? YES
+SCIENTIFIC COMMIT CANDIDATE      REHEARSAL POSSIBLE? YES   GOVERNED REQUIRED? NO
+GOVERNANCE INTEGRATION_CANDIDATE REHEARSAL POSSIBLE? NO    GOVERNED REQUIRED? YES
 ```
 
-**REQUISITI MINIMI (scientific)** — none of `ACTOR_ID` / lease / ledger / reviewer / approval.
+**MINIMUM REQUIREMENTS (scientific)** — none of `ACTOR_ID` / lease / ledger / reviewer / approval.
 Durable state: a tracked, non-canonical proposal file.
 
-**REQUISITI MINIMI (governance)** — `H.1` assigns *"Integrazione strutturale / candidate"* to Plan;
+**MINIMUM REQUIREMENTS (governance)** — `H.1` assigns *"Structural integration / candidate"* to Plan;
 `D.2` requires `CANDIDATE_ID / BASE_HEAD / SOURCE_COMMITS / CANDIDATE_CONTENT_HASH / CHANGE_CLASS /
 LINT_RESULT / MIRROR_REVIEW / HUMAN_APPROVAL / SNAPSHOT_ID`; MAJOR ⇒ `HUMAN_APPROVAL` (J.3).
 
@@ -353,11 +352,11 @@ hazard is entirely in the next activity.
 ### 4.5 · CHECKPOINT (`A.6`)
 
 ```
-REHEARSAL POSSIBILE?   YES — and it is the established practice
+REHEARSAL POSSIBLE?   YES — and it is the established practice
 GOVERNED REQUIRED?     the FIELD is required; the CONFERRAL is enforced by nothing
 ```
 
-**REQUISITI MINIMI** — `ACTOR_ID` **required by the schema** · `APPLICABLE_GOVERNANCE_FINGERPRINT`
+**MINIMUM REQUIREMENTS** — `ACTOR_ID` **required by the schema** · `APPLICABLE_GOVERNANCE_FINGERPRINT`
 required (`H.1`: composition is Plan's, a *governed* modification) · lease no · event ledger:
 `J.1` names `CHECKPOINT_WRITTEN` as an event type, and the ledger has 0 entries, so the event is
 not written · reviewer no · approval no · durable state yes, control plane.
@@ -378,12 +377,12 @@ protocol is named in `J.0` and its precondition is absent.
 ### 4.6 · COMMIT — three kinds, and the layer disagreement
 
 ```
-WORK_COMMIT               REHEARSAL POSSIBILE? NO — H.1 says "ogni ATTORE"   GOVERNED REQUIRED? YES
-INTEGRATION_CANDIDATE     REHEARSAL POSSIBILE? NO                            GOVERNED REQUIRED? YES (Plan)
-CANONICAL_BATCH_COMMIT    REHEARSAL POSSIBILE? NO                            GOVERNED REQUIRED? YES, unconditionally
+WORK_COMMIT               REHEARSAL POSSIBLE? NO — H.1 says "each ACTOR"   GOVERNED REQUIRED? YES
+INTEGRATION_CANDIDATE     REHEARSAL POSSIBLE? NO                            GOVERNED REQUIRED? YES (Plan)
+CANONICAL_BATCH_COMMIT    REHEARSAL POSSIBLE? NO                            GOVERNED REQUIRED? YES, unconditionally
 ```
 
-**REQUISITI MINIMI (canonical)** — `D.1`: *"solo Orchestrator, root, gate 0–5"*. `D.3` GATE 0:
+**MINIMUM REQUIREMENTS (canonical)** — `D.1`: *"Orchestrator only, in root, gates 0–5"*. `D.3` GATE 0:
 `BASE_HEAD == atteso · root clean · GOVERNANCE_VERSION corretta · **lease ACTIVE singleton** ·
 ONE_WRITER`. One FAIL → `NO BATCH, BLOCKED_BY_GOVERNANCE`. `OBS` `ACTIVE by derivation: 0`.
 
@@ -437,18 +436,17 @@ decisions.**
 ### 4.7 · LEARNING LOOP (`Annex E`)
 
 ```
-REHEARSAL POSSIBILE?   YES for OBSERVED / LOCAL / the Session Learning Record
+REHEARSAL POSSIBLE?   YES for OBSERVED / LOCAL / the Session Learning Record
 GOVERNED REQUIRED?     YES for PROMOTED — and PROMOTED is currently unreachable for a
                        structural reason that neither decision touches
 ```
 
-**REQUISITI MINIMI** — `E.2` requires `ORIGIN_ACTOR` and `CONFIRMATION_CLASSES: {actor, session,
-class}` · `E.6` requires `ACTOR_ID` and persists *"via `WORK_COMMIT` alla granularità delle
-milestone"* ⇒ `OPS-DEC-01` · lease no · event ledger: `J.1` names `LEARNING_PROMOTED`, 0 entries ·
-reviewer: Mirror holds *"cura epistemica"*, Plan *"durevolezza"* · approval no.
+**MINIMUM REQUIREMENTS** — `E.2` requires `ORIGIN_ACTOR` and `CONFIRMATION_CLASSES: {actor, session,
+class}` · `E.6` requires `ACTOR_ID` and persists *"via `WORK_COMMIT` at milestone granularity"* ⇒ `OPS-DEC-01` · lease no · event ledger: `J.1` names `LEARNING_PROMOTED`, 0 entries ·
+reviewer: Mirror holds *"epistemic curation"*, Plan *"durability"* · approval no.
 
-`OBS` `E.2`: *"Contano pienamente solo `ORIGINAL_OBSERVATION` e `REPLICATION`"*; threshold is
-*"≥2 conferme delle prime due classi, o 1 + validazione Mirror"*. `OBS` `active_lessons/` **does
+`OBS` `E.2`: *"Only `ORIGINAL_OBSERVATION` and `REPLICATION` count in full"*; threshold is
+*"≥2 confirmations in the first two classes, or 1 with Mirror validation"*. `OBS` `active_lessons/` **does
 not exist** on disk, and `CLAUDE.md` says so itself: *"not yet materialized"*.
 
 `INF` With one seat and no registered actors, `REPLICATION` across distinct actors is unavailable
@@ -465,11 +463,11 @@ as an argument for either branch.
 ### 4.8 · GOVERNANCE UPDATE
 
 ```
-REHEARSAL POSSIBILE?   NO — there is no such thing as a rehearsal amendment to a FROZEN file
+REHEARSAL POSSIBLE?   NO — there is no such thing as a rehearsal amendment to a FROZEN file
 GOVERNED REQUIRED?     YES, unconditionally, and by the operator
 ```
 
-**REQUISITI MINIMI** — `H.1`: *"Spese / MAJOR approval / **governance**"* → Operatore ·
+**MINIMUM REQUIREMENTS** — `H.1`: *"Spending / MAJOR approval / **governance**"* → Operator ·
 `H.2`: macro-upgrade → version increment + `GOVERNANCE_UPDATE` with ACK; mismatch on an area →
 assignments suspended · `G.1` classes a normative protocol binding every actor as
 `MIRROR_REQUIRED`/MAJOR · `J.3` routes MAJOR to the operator, and *"APPROVAL ≠ AUTHORIZATION"*.
@@ -494,11 +492,11 @@ reviewed protocols sitting one operator act from binding, with the act never req
 ### 4.9 · CROSS-SESSION HANDOFF (`Annex B` + `XPORT`)
 
 ```
-REHEARSAL POSSIBILE?   YES — and it is already what happens, including for this dispatch
+REHEARSAL POSSIBLE?   YES — and it is already what happens, including for this dispatch
 GOVERNED REQUIRED?     only if a message body is treated as authoritative payload
 ```
 
-**REQUISITI MINIMI** — `B.1` envelope: `MESSAGE_ID / TASK_ID / **ACTOR_ID (identità)** / FROM / TO /
+**MINIMUM REQUIREMENTS** — `B.1` envelope: `MESSAGE_ID / TASK_ID / **ACTOR_ID (identity)** / FROM / TO /
 TYPE / STATE_CHANGE / DURABLE_POINTER` · `B.3`: ACK mandatory on `STATE_CHANGE: yes` · lease no ·
 event ledger no · reviewer no · approval no · durable state: `XPORT`'s whole rule is that the
 durable artifact, not the message, is the payload.

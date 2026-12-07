@@ -15,9 +15,9 @@ status: OPEN — unrepaired, scope fixed
 `governance/annex_c_review_protocol.md` marks **three** elements `obbligatorio`:
 
 ```
-line 38   STEELMAN (obbligatorio, prima delle obiezioni)
-line 42   WHAT_WOULD_CHANGE_MY_MIND (falsificatore dichiarato, obbligatorio)
-line 43   AUTHOR_RESPONSE (obbligatoria; il silenzio non è accettazione)
+line 38   STEELMAN (required, before objections)
+line 42   WHAT_WOULD_CHANGE_MY_MIND (required, state what would falsify the finding)
+line 43   AUTHOR_RESPONSE (required. Silence does not count as acceptance)
 ```
 
 I had been stating two. The Orchestrator supplied the third; the correction is accepted, and it does
