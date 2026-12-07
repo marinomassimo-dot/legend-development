@@ -103,7 +103,7 @@ remote name and walk the whole push workflow (2026-09-24; nothing was published)
 Usage: safe_push.py <remote> [<branch>] [--expect-sha <rev>] [--serialize [--lock-timeout <s>] [--no-regenerate-derived] [--no-landing-suites] [--serial-checks] [--no-copied-sentence-check]] [--landing-suites]      (default branch: main)
 """
 from __future__ import annotations
-import atexit, contextlib, fcntl, importlib.util, os, shutil, signal, subprocess, sys, tempfile, threading, time
+import atexit, contextlib, fcntl, importlib.util, os, re, shutil, signal, subprocess, sys, tempfile, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
@@ -549,6 +549,40 @@ def landing_check(base: str, picked: list[str], where: Path, yield_now=None, job
             "If the red must be published, --no-landing-suites skips the suites and records that in the history. Nothing was gated or pushed.")
 
 
+REVIEW_LINE = re.compile(r"^\[REVIEW\] (\S+) (.+?):(\d+) — (.*)$")
+
+
+def review_on_added(gate_output: str, diff: str) -> list[str]:
+    """What the landing says about REVIEWs: those naming a line that `diff` (unified, no context) adds. Code, file and line
+    only, never the finding's text. 2026-12-07 (ADV after ADV-596): the landing printed the verdict only, so a REVIEW on a
+    new sentence was seen by nobody."""
+    added: dict[str, set[int]] = {}
+    path = None
+    for line in diff.splitlines():
+        if line.startswith("+++ "):
+            path = line[6:].rstrip("\t") if line.startswith("+++ b/") else None
+        elif path and line.startswith("@@ "):
+            start, _, count = line.split(" +", 1)[1].split(" ", 1)[0].partition(",")
+            added.setdefault(path, set()).update(range(int(start), int(start) + int(count or 1)))
+    total, shown = 0, []
+    for line in gate_output.splitlines():
+        found = REVIEW_LINE.match(line)
+        if not found:
+            continue
+        total += 1
+        code, where, first, message = found.groups()
+        also = re.search(r"Also line\(s\) ([\d, ]+)", message)
+        named = {int(first)} | {int(number) for number in re.findall(r"\d+", also.group(1) if also else "")}
+        new = sorted(named & added.get(where, set()))
+        if new:
+            shown.append(f"  {code} {where}:{','.join(map(str, new[:20]))}")
+        elif first == "0" and added.get(where):          # a finding about the file as a whole
+            shown.append(f"  {code} {where} (whole file)")
+    if not shown:
+        return [f"REVIEW ON ADDED LINES: 0 (of {total} REVIEW lines on the tree)"]
+    return [f"REVIEW ON ADDED LINES: {len(shown)} (of {total} REVIEW lines on the tree); read these before the next push"] + shown[:40]
+
+
 def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> str:
     """The landing suites, the view checks and the gate on commit `sha`: '' when all pass, else the first refusal in that order. With `parallel` they run at the same time, the suites in a
     throwaway clone, because the gate reads the worktree."""
@@ -604,6 +638,12 @@ def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> s
     for line in gate.stderr.splitlines():      # how the side scans ran (serial, fallback) and why a gate failed closed reach the landing log
         if line.startswith(("GATE_SIDE_SCANS:", "GATE_PRIVACY_SHARES:", "GATE_ERROR:")):
             print(line, flush=True)
+    if base:
+        diff = run("git", "-c", "core.quotePath=false", "diff", "--unified=0", "--no-color", "--no-renames", "--no-ext-diff", base, sha)
+        if diff.returncode == 0:
+            print("\n".join(review_on_added(gate.stdout, diff.stdout)), flush=True)
+        else:
+            print("REVIEW ON ADDED LINES: not computed (git diff failed)", flush=True)
     if gate.returncode != 0:
         return (f"publication gate exit {gate.returncode} -- not PASS. Nothing was pushed.\n"
                 + "\n".join(l for l in gate.stdout.splitlines() if "[BLOCK]" in l))

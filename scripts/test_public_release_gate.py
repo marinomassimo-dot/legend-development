@@ -647,6 +647,18 @@ class GateTests(unittest.TestCase):
         big = [sum(path.stat().st_size >= 7000 for path in share) for share in shares]
         self.assertEqual([1, 1, 1], big)
 
+    def test_the_described_individual_line_names_every_allele_and_word_line(self) -> None:
+        def message(text: str) -> str:
+            root = self.make_repo()
+            (root / "note.md").write_text(text, encoding="utf-8")
+            findings = []
+            GATE.scan_privacy_and_secrets(root, findings)
+            return next(f.message for f in findings if f.code.startswith("DESCRIBED_INDIVIDUAL"))
+
+        self.assertIn("Also line(s) 3.", message("Q230P was assayed.\n\nA girl came.\n"))
+        many = "".join(f"A girl, Q230P ({n}).\n\n" for n in range(12))
+        self.assertIn("Also line(s) " + ", ".join(str(1 + 2 * n) for n in range(1, 12)) + ".", message(many))
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""

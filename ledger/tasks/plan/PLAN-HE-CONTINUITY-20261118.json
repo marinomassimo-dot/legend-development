@@ -2047,10 +2047,12 @@
     },
     {
      "step": "2026-12-07 gate speed step: before/after timings on the same machine state, identical findings (diff of the REVIEW list), no rule loosened",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV approval 2026-12-07 after stage 4.2",
-     "accepted_at": "2026-12-07T17:31:49Z"
+     "accepted_at": "2026-12-07T17:31:49Z",
+     "evidence": "88e35c970 on main (6becd363e): back to back tree scan 117 -> 69 s wall, atlas scan 85 -> 31 s, findings identical; landing gate 139 -> 109 s, atlas check 166 -> 102 s, lock 205 -> 144 s",
+     "updated_at": "2026-12-07T18:17:38Z"
     },
     {
      "step": "2026-12-07 RP-060: fix the kind-less graph search crash with its test; one factual sentence in CONTRIBUTING.md; remove the dated note in the graph manual",
