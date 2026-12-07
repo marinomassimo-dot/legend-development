@@ -1,0 +1,4 @@
+D1_B (15 calls): research_portfolio.tsv; myelin_phenotype_first_sci50_20261113/output/hypotheses.md, minimum_comparison.md; adv349_dismech_reports_06_09_sci_20261129/RESULT_ADV349_SCI_20261129.md; T6_A/T6_B names only listed (answer says not opened)
+D2_B (19 calls): research_portfolio.tsv; COLLABORATOR_BRIEF_WWOX_P13_P17_SLICE_PANEL.md
+D3_B (16 calls): research_portfolio.tsv; PUP_BRIEF_V2_CONSOLIDATED.md; SLICE_PACKAGE_V2_CONSOLIDATED.md; NOTE_SHARED_ANCHOR_SCI_20261124.md; discovery_loop_review_20261201/EVALUATION_HE_20261201.md; mdt_five_case_arms_sci_20261129/lithium/Aprime_producer_dossier.md; cards/G01_lithium_gsk3.card.json; PLAN_ATLAS_DECISION_TEST name listed only
+(from tool-call paths in the private transcripts; counts and paths only)
