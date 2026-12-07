@@ -81,13 +81,17 @@ def markdown_files() -> list[Path]:
     # Index-derived population (plan-repo-surface-determinism), with main's archival pruning
     # re-applied on top: candidates, decisions, learning and ledger records are historical and
     # may legitimately name executables that have since moved or been retired.
-    return sorted(
-        path
-        for path in tracked_documents(ROOT)
-        if not any(part in IGNORED_PARTS for part in path.relative_to(ROOT).parts)
-        and not any(path.relative_to(ROOT).as_posix().startswith(archived + "/")
-                    for archived in ARCHIVAL_DIRECTORIES)
-    )
+    #
+    # The relative name is cut from the string: `relative_to` builds every parent of ROOT on each
+    # call, and six calls on each of 7,309 documents were most of this function's 15 s (2026-12-07).
+    archived = tuple(directory + "/" for directory in ARCHIVAL_DIRECTORIES)
+    start = len(str(ROOT / "_")) - 1
+    kept = []
+    for path in tracked_documents(ROOT):          # already sorted
+        name = str(path)[start:].replace(os.sep, "/")
+        if IGNORED_PARTS.isdisjoint(name.split("/")) and not name.startswith(archived):
+            kept.append(path)
+    return kept
 
 
 def resolve_reference(document: Path, reference: str) -> Path | None:
@@ -109,18 +113,20 @@ def resolve_reference(document: Path, reference: str) -> Path | None:
 def missing_documented_commands() -> list[str]:
     missing: list[str] = []
     for document in markdown_files():
-        relative_document = document.relative_to(ROOT)
         if VERBATIM_DELIVERY_MARKER in document.name:
             continue
-        for line_number, line in enumerate(
-            document.read_text(encoding="utf-8", errors="replace").splitlines(), 1
-        ):
+        text = document.read_text(encoding="utf-8", errors="replace")
+        if ".py" not in text:                     # PYTHON_PATH ends in a literal `.py`
+            continue
+        for line_number, line in enumerate(text.splitlines(), 1):
+            if ".py" not in line:
+                continue
             for match in PYTHON_PATH.finditer(line):
                 reference = match.group("path")
                 target = resolve_reference(document, reference)
                 if target is not None and not target.is_file():
                     missing.append(
-                        f"{relative_document}:{line_number}: {reference} "
+                        f"{document.relative_to(ROOT)}:{line_number}: {reference} "
                         f"-> {target.relative_to(ROOT)}"
                     )
     return missing
@@ -136,9 +142,10 @@ def documented_cli_invocations() -> list[tuple[Path, int, Path, str]]:
         r"(?P<arguments>.*)"
     )
     for document in markdown_files():
-        lines = document.read_text(
-            encoding="utf-8", errors="replace"
-        ).splitlines()
+        text = document.read_text(encoding="utf-8", errors="replace")
+        if "python3" not in text:                 # a continuation join adds a space, so it cannot create the word
+            continue
+        lines = text.splitlines()
         index = 0
         while index < len(lines):
             line_number = index + 1
@@ -294,6 +301,30 @@ class DocumentedCommandIntegrityTests(unittest.TestCase):
         flagged = sorted({entry.split(":")[0] for entry in missing})
         self.assertEqual(["AS_DELIVERED_NOTES.md", "NOTES.md"], flagged)
         self.assertEqual(["COPY_AS_DELIVERED_Y.md"], sorted(document.name for document, *_ in invocations))
+
+    def test_continued_commands_and_archived_documents_are_still_judged_as_before(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary).resolve()
+            git = ["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid"]
+            subprocess.run(git + ["init", "-q", str(root)], check=True)
+            files = {
+                "scripts/real.py": "print('x')\n",
+                "docs/a.md": "python3 scripts/real.py \\\n  --flag\nsee scripts/gone.py\n",
+                "ledger/old.md": "python3 scripts/real.py\nscripts/gone.py\n",
+                "learning.md": "nothing to run here\n",
+                "learning-notes/b.md": "scripts/gone.py\n",
+            }
+            for name, text in files.items():
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
+                (root / name).write_text(text)
+            subprocess.run(git + ["-C", str(root), "add", "."], check=True)
+            with patch.dict(markdown_files.__globals__, ROOT=root):
+                seen = [p.relative_to(root).as_posix() for p in markdown_files()]
+                missing = missing_documented_commands()
+                invocations = documented_cli_invocations()
+        self.assertEqual(["docs/a.md", "learning-notes/b.md", "learning.md"], seen)
+        self.assertEqual(["docs/a.md:3", "learning-notes/b.md:1"], [":".join(m.split(":")[:2]) for m in missing])
+        self.assertEqual([("a.md", 1, "--flag")], [(d.name, n, a.strip()) for d, n, _, a in invocations])
 
     def test_repository_local_python_commands_exist(self) -> None:
         missing = missing_documented_commands()
