@@ -65,7 +65,7 @@ def startup(root: Path, actor: str, today: dt.date | None = None) -> dict:
     result["radar"] = radar()
     if actor == "plan":
         try:
-            report = build_report(root, None, 1, None, None)
+            report = build_report(root, None, 1, None, None, count_dirty=False)  # only totals and names are read
             result["branch_hygiene"] = report["totals"]
             result["overdue_branches"] = [r["branch"] for r in report["branches"]
                                          if r["class"] == LAND_OVERDUE]

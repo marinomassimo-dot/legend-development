@@ -1884,6 +1884,13 @@
      "accepted_at": "2026-12-07T08:21:58Z",
      "evidence": "commit 8c6c01624: 92 gate tests OK; README check 151 to 26 s; whole gate on a saturated machine unchanged near 220 s",
      "updated_at": "2026-12-07T08:22:53Z"
+    },
+    {
+     "step": "2026-12-07 AO micro-upgrade: stop running git status per worktree where nobody reads the count (task_close, session start, window handoff) and count branch ahead/behind in one git call",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV brief to HE_AO 2026-12-07: propose one need-driven micro-upgrade with a measured benefit",
+     "accepted_at": "2026-12-07T08:58:06Z"
     }
    ]
   }
@@ -3342,6 +3349,13 @@
    "at": "2026-12-07T08:21:58Z",
    "source": "ADV request 2026-12-07 for the release-gate step timings; HE recall: need-driven micro-upgrade with measured benefit",
    "step_sha256": "942e45457c36",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T08:58:06Z",
+   "source": "ADV brief to HE_AO 2026-12-07: propose one need-driven micro-upgrade with a measured benefit",
+   "step_sha256": "8d6550f5adb9",
    "reopened_block": false,
    "authorised_by": null
   }

@@ -107,6 +107,29 @@ class TheReportClassifiesWhatItBuilt(unittest.TestCase):
         self.assertEqual(1, trees[self.fx.wt.resolve()]["dirty"])
         self.assertEqual(0, trees[self.fx.repo.resolve()]["dirty"])
 
+    def test_an_uncounted_listing_runs_no_status_and_keeps_everything_else(self) -> None:
+        seen, real = [], bh.git
+        bh.git = lambda args, cwd: (seen.append(args[0]), real(args, cwd))[1]
+        try:
+            quick = bh.worktrees(self.fx.repo, count_dirty=False)
+        finally:
+            bh.git = real
+        self.assertNotIn("status", seen)
+        strip = lambda trees: [{k: v for k, v in t.items() if k != "dirty"} for t in trees]
+        self.assertEqual(strip(bh.worktrees(self.fx.repo)), strip(quick))
+        self.assertEqual({None}, {t["dirty"] for t in quick})
+
+    def test_the_one_call_counts_match_the_branch_by_branch_ones(self) -> None:
+        now, real = dt.datetime.now(dt.timezone.utc), bh.ahead_behind
+        fast = bh.branches(self.fx.repo, "main", now)
+        bh.ahead_behind = lambda root, main: {}  # an older git
+        try:
+            slow = bh.branches(self.fx.repo, "main", now)
+        finally:
+            bh.ahead_behind = real
+        self.assertEqual(slow, fast)
+        self.assertIn(1, {r["ahead"] for r in fast})
+
     def test_the_totals_line_counts_the_classes(self) -> None:
         self.assertEqual("5 branches · 2 ahead-of-main commits total · 1 LAND_OVERDUE · "
                          "1 DELETE_READY · base `main` (named with --main)", self.report["totals"])
