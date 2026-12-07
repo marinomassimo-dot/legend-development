@@ -4,12 +4,20 @@ usage: residual_scan.py <pages dir>
 (2) sentences with a ratio word AND an in-vivo word AND an in-vitro word (candidate in-vitro to in-vivo fold ratios).
 Every digit in the printed context is masked as '#', so the log carries no figure."""
 import html
+import importlib.util
 import re
 import sys
 from pathlib import Path
 
-UNIT = re.compile(r"\b\d[\d.,]*\s?(?:[–-]\s?\d[\d.,]*\s?)?(?:µ|μ|u|n|m|p)?(?:mol/L|M|mol/kg|g/kg|mg/kg|µg/mL|μg/mL|ug/mL|mg/mL|ng/mL|mg|µg|μg|g/L|mmol|nmol|pmol|fmol)\b")
-WORDS = re.compile(r"\b(?:micromolar|nanomolar|millimolar|picomolar|(?:low|sub|high)-?(?:micro|nano|milli)molar)\b|µM-type|\bpIC\s?50\b|\bpEC\s?50\b|\bpKi\b", re.I)
+# 2026-12-07 (HE): the unit patterns are the release gate's, which also reads a lower-case litre, a vehicle percentage, Italian forms and a
+# number written as a word. The logs in this folder were produced with the earlier patterns (git history holds them).
+_SPEC = importlib.util.spec_from_file_location("release_gate", Path(__file__).resolve().parents[6] / "scripts/public_release_gate.py")
+GATE = importlib.util.module_from_spec(_SPEC)
+sys.modules[_SPEC.name] = GATE
+_SPEC.loader.exec_module(GATE)
+
+UNIT = GATE.CONCENTRATION_FIGURE
+WORDS = GATE.CONCENTRATION_WORD
 POT = re.compile(r"\b(?:IC\s?50|IC₅₀|EC\s?50|EC₅₀|Ki|Kd)\b[^.]{0,40}\b\d[\d.,]*\b")
 RAT = re.compile(r"×|\d\s?x\b|-fold|\bfold\b|\btimes\b|orders? of magnitude|\bmultiple\b", re.I)
 VIV = re.compile(r"\b(?:plasma|serum|CSF|cerebrospinal|brain|blood|exposure|cohort|oral|peak|clinical|pediatric|adult|free fraction|unbound|Cmax)\b", re.I)

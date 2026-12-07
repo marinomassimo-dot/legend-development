@@ -65,6 +65,14 @@ class Selection(unittest.TestCase):
         self.assertIn("scripts/test_public_release_gate_cache.py BaseSuiteSize", got)
         self.assertNotIn("scripts/test_public_release_gate_cache.py", got)
 
+    def test_a_change_of_the_gate_or_of_the_atlas_selects_the_atlas_build_and_nothing_else_does(self) -> None:
+        build = "framework/graph_curator/pages.py --check"
+        for path in ("scripts/public_release_gate.py", "framework/graph_curator/pages.py", "framework/graph_curator/map_assets.py"):
+            self.assertIn(build, ls.select([("M", path)], REPO), path)
+        for path in ("scripts/test_public_release_gate.py", "framework/scripts/safe_push.py", "disease-models/wwox/registries/claim_registry_current.md",
+                     "README.md", "framework/scripts/scientific_graph.py"):
+            self.assertNotIn(build, ls.select([("M", path)], REPO), path)
+
     def test_a_manifest_or_a_receipt_selects_the_receipt_provenance_suite(self) -> None:
         for path in ("disease-models/wwox/research/deepdive_manifests/PMID1.json", "disease-models/wwox/registries/fulltext_read_receipts.jsonl",
                      "framework/scripts/manifest_receipt_provenance.py"):

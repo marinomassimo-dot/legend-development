@@ -2,13 +2,20 @@
 report PDFs through pdftotext). Reports kinds and counts per file; every digit in a printed context is masked.
 usage: package_molar_scan.py <pages dir>"""
 import html
+import importlib.util
 import re
 import subprocess
 import sys
 from pathlib import Path
 
-UNIT = re.compile(r"\b\d[\d.,]*\s?(?:[–-]\s?\d[\d.,]*\s?)?(?:µ|μ|u|n|m|p)?(?:mol/L|M|mol/kg|g/kg|mg/kg|µg/mL|μg/mL|ug/mL|mg/mL|ng/mL|mg|µg|μg|g/L|mmol|nmol|pmol|fmol)\b")
-WORDS = re.compile(r"\b\d[\d.,]*\s?(?:micro|nano|milli|pico)?(?:grams?|molar|moles?)(?:\s+per\s+(?:millilit|lit|gram|kilogram)\w*)?", re.I)
+# 2026-12-07 (HE): the unit patterns are the release gate's, which also reads a lower-case litre, a vehicle percentage, Italian forms and a
+# number written as a word. The logs in this folder were produced with the earlier patterns (git history holds them).
+_SPEC = importlib.util.spec_from_file_location("release_gate", Path(__file__).resolve().parents[6] / "scripts/public_release_gate.py")
+GATE = importlib.util.module_from_spec(_SPEC)
+sys.modules[_SPEC.name] = GATE
+_SPEC.loader.exec_module(GATE)
+
+UNIT = GATE.CONCENTRATION_FIGURE
 root = Path(sys.argv[1])
 sec_text = ""
 tot = 0
@@ -28,7 +35,7 @@ for f in sorted(root.rglob("*")):
     else:
         continue
     txt = re.sub(r"\s+", " ", txt)
-    hits = [m for m in list(UNIT.finditer(txt)) + list(WORDS.finditer(txt))]
+    hits = list(UNIT.finditer(txt))
     if hits:
         tot += len(hits)
         print(f"{f.relative_to(root)}: {len(hits)} unit-bearing figure(s)")
