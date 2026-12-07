@@ -26,3 +26,6 @@
 
 ## 4 · Consumer
 `trace_claim_foundation.py` (CLAIM 017 and 020 gain evidence edges). On landing: `claim_registry` copies in cards or views (`copied_card_sentences.py --base <old tip>`), and re-run `consumer_count.py` if a reading queue uses it.
+
+## 5 · Open point for the next BATCH_COMMIT (ADV, 2026-12-07; not changed by this candidate)
+The `CLAIM 017` `Summary` says the milder phenotypes go with "slower development". Against the severe end the six SCAR12 patients have a less severe delay, so the wording is ambiguous. Decide it when this candidate is applied.
