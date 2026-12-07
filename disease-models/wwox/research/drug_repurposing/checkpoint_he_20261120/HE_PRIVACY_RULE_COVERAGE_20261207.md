@@ -25,6 +25,6 @@ Neither attaches V1 or V2 to a person. No further person-level read is needed be
 
 - **Stage 2** (Italian forms) landed at `965b766d0` after IT_49 reworded the lines that would have blocked.
 - **Stage 3:** the clinical and geographic rules are silenced only by a whole-word negation. A hit that only the old substring reading silenced is REVIEW when (a) the attribution window names a study, or (b) the person word is "patient-derived" (or the Italian phrase) and the 700-character window holds no variant notation, allele or genotype word, age, sex, family, index person or pronoun; in both cases no reference allele or genotype may be near. Everything else blocks. (b) was approved by ADV on these conditions.
-- Words that only describe an engineered model (knockout, null, mutant) do not count as variant notation when they stand alone.
+- Words that only describe an engineered model (knockout, null, KO, engineered) do not count as variant notation when they stand alone; "mutant", "mutation", "variant" and "carrier" do (ADV, same day; measured: no REVIEW line moves back to BLOCK).
 - Measured over one tree, old rule against new: no earlier finding lost or changed; 15 newly surfaced findings, of which 8 REVIEW and 7 BLOCK on six lines. Five of those lines were reworded in our own prose and one section heading now names its study (which makes it REVIEW). Final gate: 0 BLOCK, 49 REVIEW (40 before).
 - The known limit above (an unrelated real "no" or "not" nearby silences a rule) is unchanged.

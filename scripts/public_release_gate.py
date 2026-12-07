@@ -559,14 +559,16 @@ def person_context_is_explicitly_negated(window: str, whole_word: bool = True) -
 # Privacy stage 3 (2026-12-07, ADV decision). Words that name a cell system built from donor material, not a person.
 CELL_SYSTEM_WORDS = re.compile(r"(?i)patient-derived|derivat[oaie] da(?:l)? paziente")
 _AMINO3 = "Ala|Arg|Asn|Asp|Cys|Gln|Glu|Gly|His|Ile|Leu|Lys|Met|Phe|Pro|Ser|Thr|Trp|Tyr|Val"
-# Any way of writing a variant, an allele or a genotype. Words that only describe an engineered model (knockout, null,
-# mutant) are not counted when they stand alone. A false match here keeps a finding blocking, so it errs wide.
+# Any way of writing a variant, an allele or a genotype, "mutant" and "carrier" included. Words that only describe an
+# engineered model (knockout, null, KO, engineered) are not counted when they stand alone. A false match here keeps a
+# finding blocking, so it errs wide.
 ANY_VARIANT_NOTATION = re.compile(
     r"(?i)\b[cgmnpr]\.[\(\[]?(?:\*|-)?(?:\d|[A-Z][a-z]{0,2}\d)"
     r"|\b(?-i:[ACDEFGHIKLMNPQRSTVWY]\d{1,4}(?:[ACDEFGHIKLMNPQRSTVWY*X]|fs))\b"
     rf"|\b(?:{_AMINO3})\d{{1,4}}(?:{_AMINO3}|Ter|fs|\*)"
     r"|\b(?:genotyp\w*|genotip\w*|allel\w*|biallel\w*|(?:homo|hetero|hemi)zyg\w*|(?:omo|etero|emi)zigo\w*|missense|"
-    r"nonsense|frameshift|splice[- ](?:site|variant)\w*|mutations?|variants?|mutazion[ei]|variant[ei])\b"
+    r"nonsense|frameshift|splice[- ](?:site|variant)\w*|mutations?|mutants?|mutated|variants?|carriers?|"
+    r"mutazion[ei]|mutant[ei]|mutat[oaie]|variant[ei]|portator[ei]|portatric[ei])\b"
     r"|\bexons?\s*\d+(?:\s*(?:-|–|to)\s*\d+)?\s*(?:del|dup)\w*|\b(?:deletion|duplication) of exons?\b"
 )
 # Age, sex, family, the index person, or a pronoun for one: with any of these the text is about somebody.
