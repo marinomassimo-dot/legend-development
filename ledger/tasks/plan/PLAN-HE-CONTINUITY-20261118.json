@@ -1840,6 +1840,15 @@
      "accepted_at": "2026-12-07T03:04:18Z",
      "evidence": "answered NO to ADV 2026-12-07 (msg 474b840a): suites are already selected by changed path; a declared-input skip of regeneration would drop the step in 5 of the last 40 main updates (about 8 s per landing) and could hide a surface already stale on the base; ADV had asked for three lines in that case; no safe_push change; gate cache stays off (e1d40a96f)",
      "updated_at": "2026-12-07T03:12:42Z"
+    },
+    {
+     "step": "2026-12-07 CI red follow-up: the red list of a gate run is complete or says it is not (GitHub 10-annotation cap)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "launch brief of he_am 2026-12-07, first task 1 (ADV): re-check the next completed main run and report the red count",
+     "accepted_at": "2026-12-07T03:48:28Z",
+     "evidence": "commit 063894e66; test_ci_runs 30 OK, test_release_runner_verdict 27 OK; run 3671 reads INCOMPLETE; 3 further failures of test_repurposing_view reproduced and sent to ADV (msg e4c0ee65) with an addendum for the Strategy Lead; no Codex file edited",
+     "updated_at": "2026-12-07T03:48:29Z"
     }
    ]
   }
@@ -3263,6 +3272,13 @@
    "at": "2026-12-07T03:04:18Z",
    "source": "ADV message to he_am 2026-12-07 (RP-029 portfolio reconciliation), lower priority than the CI-red follow-up",
    "step_sha256": "db79f9c4af53",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T03:48:28Z",
+   "source": "launch brief of he_am 2026-12-07, first task 1 (ADV): re-check the next completed main run and report the red count",
+   "step_sha256": "2aa0a0bf80eb",
    "reopened_block": false,
    "authorised_by": null
   }
