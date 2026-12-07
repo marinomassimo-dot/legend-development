@@ -40,7 +40,7 @@ def main():
                 base, upd = (prem[:cut], prem[cut:]) if cut >= 0 else (prem, "")
                 if "Missing bridge:" in base:                             # the premise lives inside the relation cell: show only the bridge, not the relation twice
                     base = base[base.index("Missing bridge:") + len("Missing bridge:"):]
-                rows[-1]["hypothesised"] += " Unresolved premise: " + short(clean(base.strip()), 360) + (" " + upd.strip() if upd else "")
+                rows[-1]["hypothesised"] += " Unresolved premise: " + short(clean(base.strip()), 380 if hid == "KH1-K" else 360) + (" " + upd.strip() if upd else "")
             for k in ("label", "observed", "hypothesised", "alternatives", "strengthen", "weaken"):    # tool names the shareable audit refuses in public text
                 for a, b in (("a ZD7288-insensitive component", "a component insensitive to the Ih tool blocker"), ("ZD7288-insensitive", "insensitive to the Ih tool blocker"), ("ZD7288", "the Ih tool blocker"), ("XE991", "the Kv7 tool blocker"), ("experiment.tsv X1-X3", "the package steps X1-X3")):
                     rows[-1][k] = rows[-1][k].replace(a, b)
