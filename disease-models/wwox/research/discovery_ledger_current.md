@@ -1477,7 +1477,7 @@ Modello **statico**, **wild-type**, **AlphaFold** (nessuna struttura sperimental
 - **LIMITI:** molte comparazioni senza multiplicity correction, nessun follow-up/time-to-event, QC genetico incompleto, modello clinico sovraccarico e nessuna validazione. L'associazione metastasi rs3764340 poggia su `3 vs 3` eventi.
 - **NON DATO:** nessuna misura WWOX nel tumore o prova SNP→espressione/proteina/funzione in questa coorte; nessun incremento predittivo rispetto alle covariate cliniche.
 - **Belief:** medio-basso sull'associazione rs12918952 specifica; alto sul principio che l'etichetta “predictor” richieda validazione e performance incrementale.
-- **il genotipo di riferimento:** nessuna trasferibilita' diretta; SNP comuni oncologici non modellano le varianti bialleliche rare Q230P/`c.1057-2A>G`.
+- **the reference genotype:** no direct transferability; common oncology SNPs do not model rare biallelic variants such as those of the reference genotype class. *(2026-12-07, `BATCH_20261207_001`: translated and reworded under the public edition's privacy rule; source and strength unchanged.)*
 - **Interconnessioni:** [[paper_registry_current#CORPUS-STUB-057]] · *CC-2026-07-22-004 (private commit queue)*.
 
 **Next-search agenda:** `READ_NEXT` PMID 36530994, dopo collegamento audit-only del corrigendum PMID 37095367 e skip dei record già letti 37248434, 36979157, 36828035 e 36572673.
@@ -1531,7 +1531,7 @@ Modello **statico**, **wild-type**, **AlphaFold** (nessuna struttura sperimental
 - **INTEGRITY:** la Tabella 3 classifica il controllo come inefficace ma elenca oxcarbazepina “efficace”; dose, tempo ed entita' della risposta non sono riportati.
 - **PROGNOSI:** RM anomala non aumenta l'inefficacia (`47,1%` vs `47,4%`); burst-suppression ha inefficacia inferiore (`14,3%` vs `36,8%`) pur con mortalita' maggiore. Nessun test o aggiustamento sostiene un predictor.
 - **Belief:** alto sul confondimento duale e sulle incongruenze numeriche; basso su qualunque attribuzione WWOX-specifica o marker prognostico.
-- **il genotipo di riferimento:** nessuna informazione su Q230P/`c.1057-2A>G`; nessun farmaco o biomarcatore promosso. Il valore e' un guardrail per evitare trasferimenti da casi multi-diagnosi.
+- **the reference genotype:** no information on either of its two variants; no drug or biomarker promoted. The value is a guardrail against transfers from multi-diagnosis cases.
 - **PREMESSA: DATO:** ATP7A patogena e segni biochimico-clinici Menkes coesistono nel medesimo paziente.
 - **REVIVAL_TRIGGER:** caso WWOX senza seconda diagnosi, variante funzionalmente validata, fenotipo e risposta longitudinali con misura pre/post e replica indipendente.
 - **Interconnessioni:** *CC-2026-07-22-007 (private commit queue)* · [[claim_registry_current#CLAIM 031]].
