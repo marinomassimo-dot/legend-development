@@ -1133,3 +1133,4 @@
 {"assessment": "HOST", "id": "ADV-594", "key": "privacy-gate-independent-adversarial-test-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-07T15:14:13Z"}
 {"assessment": "HOST", "id": "ADV-595", "key": "atlas-decision-test-arms-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-07T15:23:05Z"}
 {"assessment": "HOST", "id": "ADV-596", "key": "privacy-gate-fresh-blind-rerun-after-stage-4-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-07T17:34:22Z"}
+{"assessment": "HOST", "id": "ADV-597", "key": "privacy-gate-third-blind-set-after-stage-5-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-07T18:49:34Z"}
