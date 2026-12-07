@@ -1,0 +1,36 @@
+{
+ "analysis_at": "2026-12-07T12:05:00Z",
+ "analysis_time_precision": "minute",
+ "coverage": {
+  "introduction": "unavailable",
+  "methods": "unavailable",
+  "results": "unavailable",
+  "discussion": "unavailable",
+  "limitations": "unavailable",
+  "figures": "unavailable",
+  "tables": "unavailable",
+  "supplementary": "unavailable",
+  "references": "unavailable",
+  "abstract": "read"
+ },
+ "event_at": "2026-12-07T12:10:00Z",
+ "event_id": "FTR-20261207-PPR1047580-02",
+ "evidence_basis": [
+  "Abstract read from the bioRxiv public API (HTTP 200; JSON sha256 f2ca119e7e3492974738f5c12e36c726586c74c0ba46e6f6ce75d457c9388ba7). The bioRxiv JATS full-text route returned HTTP 403 with a Cloudflare challenge page; no other bioRxiv route was tried.",
+  "verbatim_locator | proposition: GPR17 knockout did not enhance remyelination in two demyelination models | abstract | \"remyelination in both the cuprizone and lysolecithin-induced demyelination models was not enhanced in the absence of GPR17\""
+ ],
+ "evidence_depth": "abstract_only",
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/myelin_literature_it51_20261207/RESULT_IT50Q08_IT_20261207.md"
+ ],
+ "prior_receipt": null,
+ "record_kind": "contemporaneous_receipt",
+ "reread_reason": "first_read",
+ "source_fingerprint": null,
+ "source_kind": "abstract",
+ "source_locator": "https://api.biorxiv.org/details/biorxiv/10.1101/2025.07.08.659146 (bioRxiv API record, version 1 of 2025-07-11, over plain HTTPS on 2026-12-07)",
+ "study_id": {
+  "doi": "10.1101/2025.07.08.659146"
+ },
+ "workflow": "IT50-Q08 (it_51). Staged, not recorded: see the Gabrd receipt."
+}

@@ -1,0 +1,40 @@
+{
+ "analysis_at": "2026-12-07T12:05:00Z",
+ "analysis_time_precision": "minute",
+ "coverage": {
+  "abstract": "read",
+  "discussion": "read",
+  "figures": "not_read",
+  "introduction": "read",
+  "limitations": "read",
+  "methods": "read",
+  "references": "not_read",
+  "results": "read",
+  "supplementary": "not_read",
+  "tables": "unavailable"
+ },
+ "event_at": "2026-12-07T12:09:00Z",
+ "event_id": "FTR-20261207-PPR1259441-01",
+ "evidence_basis": [
+  "Full article body read from the Research Square public HTML page (HTTP 200, 238,965 bytes, extracted text sha256 be9e348707c3e69905380319f117d0c574a7fcebddcefa464145bb89e04da91f); figure images, supplements and references not read; the figure legends are absent from the extracted text but present in the page HTML and were not read by the producer (a later independent check read them, see the result file).",
+  "verbatim_locator | proposition: the Gabrd global KO shows hippocampal myelination change restricted to hippocampus, not corpus callosum | Results, Gabrd Deficiency Increases PV+ Interneuron Density | \"comparable hypermyelination was absent in the adjacent white matter\"",
+  "verbatim_locator | proposition: the authors cannot attribute the myelin change to a cell-autonomous mechanism | Discussion, limitations | \"limits our ability to definitively determine whether the enhanced myelination of PV+ neurons arises from cell\"",
+  "verbatim_locator | proposition: clemastine is described as an M1 antagonist | Results, Pharmacological Induction of Myelination | \"M1 muscarinic receptor antagonist clemastine, a known pro-myelinating agent\"",
+  "verbatim_locator | proposition: Methods describe single-cell Smart-seq2 with two animals per genotype while Results name snRNA-seq | Methods, Single-Cell RNA Sequencing | \"two animals per genotype\"",
+  "verbatim_locator | proposition: data are not public | Declarations, availability | \"Data are available from the corresponding author upon reasonable request\""
+ ],
+ "evidence_depth": "partial_fulltext_read",
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/myelin_literature_it51_20261207/RESULT_IT50Q08_IT_20261207.md"
+ ],
+ "prior_receipt": "FTR-20261105-RS10024120-06",
+ "record_kind": "contemporaneous_receipt",
+ "reread_reason": "inadequate_prior_coverage",
+ "source_fingerprint": null,
+ "source_kind": "fulltext_remote",
+ "source_locator": "https://www.researchsquare.com/article/rs-10024120/v1 (Research Square preprint page over plain HTTPS on 2026-12-07; status Under Revision, CC BY; Europe PMC PPR1259441; bytes not committed, checksums in the result)",
+ "study_id": {
+  "doi": "10.21203/rs.3.rs-10024120/v1"
+ },
+ "workflow": "IT50-Q08 (it_51). Staged, not recorded: the ledger of the unlanded translation branch is ahead of main; record after that branch lands, -01 before -02."
+}
