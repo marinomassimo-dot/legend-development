@@ -1157,7 +1157,7 @@ An item with `actionability: none` is not an error: it is **declared background*
 | **3-MA** (macroautofagia) | ❌ nessun effetto |
 | **Co-IP HSC70** | ✅ binds **only the mutant** (not WT, not P282A) |
 | **Co-loc. LAMP1** | ✅ presente |
-| Polyubiquitination | ↑, predominantly **K63** (K63 enhances HSC70 recognition, cf. HIF1α via STUB1) |
+| Polyubiquitination | ↑, predominantly **K63** (by analogy only: K63 aids HSC70 recognition of HIF1α via STUB1; not a general CMA signal) |
 | Motivo KFERQ-like | **LRSVQ, aa 187-191** |
 
 **Mechanism (the authors' model, not entirely demonstrated):** the missense reduces rigidity, exposes a KFERQ-like motif and leads to HSC70/CMA. The data demonstrate HSC70-associated lysosomal turnover for P252A; without dependence on LAMP2A or epistasis of the motif they do not definitively distinguish CMA from other HSC70/endolysosomal routes.

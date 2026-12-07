@@ -110,9 +110,9 @@ class ScientificConsistencyTests(unittest.TestCase):
         ).read_text(encoding="utf-8")
         required = {
             "claim registry: recoverability heuristic withdrawal":
-                "non ha valore predittivo dimostrato" in claims,
+                "has no demonstrated predictive value" in claims,
             "claim registry: mechanism unresolved":
-                "CAUSA NON RISOLTA" in claims,
+                "CAUSE NOT RESOLVED" in claims,
             "strategy: P47T equivalence retracted":
                 "P47T↔Q230P equivalence were retracted" in strategies,
             "strategy: ASO does not repair sequence":
