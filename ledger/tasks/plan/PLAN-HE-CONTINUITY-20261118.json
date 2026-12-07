@@ -3484,20 +3484,26 @@
   }
  ],
  "SESSION_BINDING": {
-  "session_id": "87af4394-ccec-45fe-a0dd-01060985befc",
-  "name_at_binding": "he_ao_20261207",
-  "bound_at": "2026-12-07T08:46:35Z",
-  "authorised_by": "ADV host 2026-12-07: HE window 969c2770 handed over at checkpoint AN (~240k context); successor he_ao_20261207 verified AN digest and is ready",
+  "session_id": "3b5a4d4e-f08d-409e-82f0-9ffc084a3895",
+  "name_at_binding": "he_ap_20261207",
+  "bound_at": "2026-12-07T10:49:51Z",
+  "authorised_by": "ADV host 2026-12-07: HE window 87af4394 handed over at checkpoint AP (279k context); successor he_ap_20261207 verified AP digest",
   "previous": {
-   "session_id": "969c2770-bdef-4a74-b7df-65fcf2fd24a4",
-   "name_at_binding": "he_an_20261207",
-   "bound_at": "2026-12-07T05:09:54Z",
-   "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; HE context 324k, checkpoint AM 1483fd92; ADV launched successor he_an_20261207",
+   "session_id": "87af4394-ccec-45fe-a0dd-01060985befc",
+   "name_at_binding": "he_ao_20261207",
+   "bound_at": "2026-12-07T08:46:35Z",
+   "authorised_by": "ADV host 2026-12-07: HE window 969c2770 handed over at checkpoint AN (~240k context); successor he_ao_20261207 verified AN digest and is ready",
    "previous": {
-    "session_id": "4d06af43-380b-4128-aa47-71055565d8e4",
-    "name_at_binding": "he_am_20261207",
-    "bound_at": "2026-12-07T02:36:57Z",
-    "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; HE context 312k, checkpoint AL e3dafb0bc; ADV launched successor he_am_20261207"
+    "session_id": "969c2770-bdef-4a74-b7df-65fcf2fd24a4",
+    "name_at_binding": "he_an_20261207",
+    "bound_at": "2026-12-07T05:09:54Z",
+    "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; HE context 324k, checkpoint AM 1483fd92; ADV launched successor he_an_20261207",
+    "previous": {
+     "session_id": "4d06af43-380b-4128-aa47-71055565d8e4",
+     "name_at_binding": "he_am_20261207",
+     "bound_at": "2026-12-07T02:36:57Z",
+     "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; HE context 312k, checkpoint AL e3dafb0bc; ADV launched successor he_am_20261207"
+    }
    }
   }
  }
