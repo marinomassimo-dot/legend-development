@@ -1,0 +1,37 @@
+# RESULT: CLAIM 022 stands on one family, not on a consolidated baseline (IT, 2026-12-07)
+
+Row approved by ADV on 2026-12-07 with conditions (the negative `PAPER 046` kept as a limit; narrowing or downgrade stays a commit candidate; no placeholder guessed). Hypothesis level; not medical advice. Rule, pool and decision were committed first: `PREREG_CLAIM022_IT_20261207.md`, `POOL_CLAIM022.tsv` (commit 9e1c40184). The blind reader's table: `delegate_blind/TABLE_D1_CLAIM022.md` (sonnet, medium, read back from its report).
+
+## Result
+
+**Exactly one family passes (rule: exactly 1 family ABNORMAL).** The only identified, read record with a human biallelic loss-of-function genotype and a fetal brain finding is `PAPER 020` (Iacomino 2020, PMID 32581702): a Sicilian non-consanguineous family, fetus II.3 homozygous p.Arg264Ter, terminated at 21 weeks.
+
+| What | Source statement (reader's quotes; the figure legend sentence re-checked by IT in the extracted text) |
+|---|---|
+| Genotype | "homozygous variant introducing a p.Arg264Ter stop codon"; prenatal testing of II.3 "in the homozygous state" |
+| Imaging | fetal brain MRI "documented mild cerebellar vermis hypoplasia", confirmed on post-mortem MRI; ultrasound growth compatible with gestational age, nuchal lucency normal |
+| Macroscopic autopsy | "Apart of cerebellar vermis hypoplasia, there were no anatomical defects or malformations detected" |
+| Histology | "anomalous migration of the external granular layer within the molecular layer" (Figure 2A, individual II.3) |
+| Cortex on MRI | "laminar organization of the cerebral hemispheres and cortical gyration are appropriate for the gestational age" |
+
+**`PAPER 046` is not a second case and not a separate negative.** Battaglia 2023 is a mini-review whose Figure 1 reproduces this same 21-week fetus ("Courtesy of Prof. Salpietro", reference 50 = Iacomino). Its "gyration appropriate" sentence is the same fetus's MRI. `PAPER 040` (a review table citing Iacomino as "45 days/prenatal") is likewise the same case. So the limit on "detectable fetal brain abnormalities" is carried by this single fetus: macroscopically only mild vermis hypoplasia and normal gyration and lamination on MRI; the abnormality that is more than mild is a histological migration anomaly of the external granular layer.
+
+**Classification choice, stated.** The rule defines ABNORMAL as "a brain abnormality is described" and MILD-OR-NORMAL as "stated normal or only mildly abnormal". This fetus fits both: mild at imaging and macroscopy, abnormal at histology. I recorded ABNORMAL because of the histology (the reader did the same). If ADV reads it as MILD-OR-NORMAL, the count is 0 families ABNORMAL and the rule's outcome is a downgrade; the narrowing below is the stronger form of that.
+
+**Not counted.** `PAPER 018` (Oliver 2023): a sibling with fetal death at 34 weeks, genotype not stated. `PAPER 041` and `PAPER 042`: homozygous missense, not loss-of-function (H2); `PAPER 041` patient 2 had intrauterine growth restriction, no brain statement; `PAPER 042` is abstract-only in the held file. `PAPER 045`: "foetal distress" was at delivery. Organoid, review and cohort records (14 of 20) carry no case. Not in the pool for lack of a held file or results-depth read: `PAPER 029` (42128308), `PAPER 314` (41885587), `PAPER 320` (36686527), `PAPER 401` (40327201); not read, so not a negative.
+
+**Mismatch inside the claim.** `CLAIM 022`'s own summary and genotype line speak of a homozygous deletion of the first six exons in a fetus. No record in the pool carries that genotype; the identified fetus is a nonsense variant, p.Arg264Ter. The summary cannot be sourced as written. The placeholder `CORPUS P216` is not identified and no guess is made.
+
+**One lead, not followed.** `PAPER 040`'s table lists a second row with onset "prenatal" citing reference 63 (Valduga et al.), not held and not in the pool. No claim is made that it is `P216`.
+
+## Checks and limits
+
+- One reader, one model family, targeted searches plus Results and case sections; supplementary tables (`PAPER 018` Table S1, `PAPER 045` footnote naming a prenatally terminated case) and organoid methods were not read.
+- The pool is registry-keyword-linked, not a literature search: the result speaks about the held set, which is a registry census of identified records with these words, not about all WWOX fetal reports.
+- IT re-checked in the extracted text only the figure-legend sentence and the histology sentence; the genotype and imaging quotes are the reader's, matched to the table in the file.
+
+## Consumer
+
+`CLAIM 022` `Summary`, `Genotype/model relevance`, `Source` and status. Proposed, as a commit candidate only (no `BATCH_COMMIT` while the translation branch is unlanded): replace the first-six-exons wording by the p.Arg264Ter fetus of `PAPER 020` with its findings and limit; narrow the title to "reported in one family"; flag `consolidated baseline` for ADV's review (one family, one fetus). `CLAIM 014`'s 2026-11-28 pointer (only PMID 32581702 observes development before birth in its own material) is consistent with this. No ranking or working-model change is proposed.
+
+Commit candidate: `CC-20261207-ORCHESTRATOR-IT53-CLAIM022-01.md` (not applied).
