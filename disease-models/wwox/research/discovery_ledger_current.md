@@ -1751,95 +1751,95 @@ Candidato: `CC-20260726-003`. Manifest: `deepdive_manifests/PMID22193544.json`.
 > WWOX-deficient neuron → **`IPOTESI`, never measured by anyone**.
 
 ### DL-MECH-067 — 🔑 WWOX lega **il sito di Axin**, ed è quindi la classe di inibitore che la letteratura raccomanda per **risparmiare** l'isoforma neuronale
-- **Status**: open · **Tag**: `INFERENZA` da convergenza di due fonti che non si parlano · **il lead terapeuticamente più interessante emerso finora sull'asse GSK3β**
+- **Status**: open · **Tag**: `INFERENZA` from the convergence of two sources that do not speak to each other · **the most therapeutically interesting lead to emerge so far on the GSK3β axis**
 - **Fonte**: convergenza fra **PMID 22193544** (Wang 2012, letto integralmente — WWOX lega la tasca di docking Axin/FRAT/GSKIP: α-elica G262-L273 + loop N285-H299, omologa ad Axin-GID) e **PMID 20067585** (Castaño 2010, `abstract_only`)
-- **Finding**: Castaño riporta che **Axin si associa più facilmente a β1 che a β2**, e conclude — testualmente — che *«GSK-3 inhibitors that target the Axin-binding site in GSK-3 will preserve the beneficial effects of GSK-3β2 on axon growth»*. **WWOX lega esattamente quel sito.**
-- **Statement causale (inferenziale)**: `ligando del sito Axin —inibisce preferenzialmente→ β1 (pro-fosforilazione tau, anti-crescita) —risparmiando→ β2 (pro-crescita assonale, arricchita nei coni di crescita, massima nel cervello in sviluppo)`
-- **Perché è importante**: **nessuno dei due lavori fa questa connessione.** Wang cita Castaño (rif. 27) solo per *ammettere* una contraddizione sulla direzione, non per risolverla via isoforma; Castaño non conosce WWOX. Ne segue che **WWOX è un inibitore endogeno, naturale, della classe raccomandata** — isoforma-*biased* per costruzione strutturale, non per selettività di substrato. E ne segue un modello più coerente della patologia: **la perdita di WWOX de-reprime selettivamente β1** → più fosforilazione di tau *e* più inibizione della crescita, mentre β2 resta intatta. Più pulito del generico *«GSK3β sale»*.
-- 🔴 **Premessa portante da verificare**: che il legame al sito di Axin conferisca **preferenza per β1**. 🔴 `PREMISE: INFERENZA` — deriva dall'affermazione abstract-level di Castaño sull'affinità di Axin, **non da una misura su WWOX**. Wang non ha mai testato le isoforme. **È l'esperimento decisivo, e non è mai stato fatto.**
-- **Effetto sui candidati terapeutici — i due si separano in direzioni opposte**: (a) 🔴 **litio e inibitori ATP-competitivi globali** ([[therapeutic_strategies_current#TX-005 — Repurposing: lithium / GSK3β (and other nodes)|TX-005]]): nulla suggerisce che discriminino le isoforme, e la conclusione di Castaño implica che **non lo facciano** → sopprimere β2 **in un cervello in sviluppo** rimuove una chinasi pro-crescita arricchita nei coni di crescita e ai suoi massimi proprio in quella finestra. **Rischio di finestra evolutiva oggi assente dal punteggio SAFETY di TX-005.** (b) 🟢 **approcci diretti al sito Axin/GID**, inclusa la logica WWOX-mimetica: profilo **potenzialmente migliore**, per un motivo del tutto diverso da quello rigettato in `DIS-009`.
-- **Belief**: medio sull'inferenza (due fonti solide ma una a livello di abstract, e il ponte è mio); **alto sul fatto che sia una domanda decisiva e non posta**.
-- **Esperimento**: pull-down e saggio chinasico di WWOX (e di WWOXtide³⁸⁸⁻⁴⁰⁷) contro **β1 vs β2** in parallelo, con lettura di pTau S396/S404. Se WWOX inibisce β1 ≫ β2, la logica WWOX-mimetica acquista un razionale di sicurezza che il litio non ha. Se le inibisce uguale, cade — e con essa il vantaggio.
+- **Finding**: Castaño reports that **Axin associates more readily with β1 than with β2**, and concludes — verbatim — that *«GSK-3 inhibitors that target the Axin-binding site in GSK-3 will preserve the beneficial effects of GSK-3β2 on axon growth»*. **WWOX binds exactly that site.**
+- **Causal statement (inferential)**: `ligando del sito Axin —inibisce preferenzialmente→ β1 (pro-fosforilazione tau, anti-crescita) —risparmiando→ β2 (pro-crescita assonale, arricchita nei coni di crescita, massima nel cervello in sviluppo)`
+- **Why it matters**: **neither paper makes this connection.** Wang cites Castaño (ref. 27) only to *admit* a contradiction about direction, not to resolve it via isoform; Castaño does not know WWOX. It follows that **WWOX is an endogenous, natural inhibitor of the recommended class** — isoform-*biased* by structural construction, not by substrate selectivity. And a more coherent model of the pathology follows: **loss of WWOX selectively de-represses β1** → more tau phosphorylation *and* more growth inhibition, while β2 remains intact. Cleaner than the generic *«GSK3β goes up»*.
+- 🔴 **Load-bearing premise to be verified**: that binding to the Axin site confers **preference for β1**. 🔴 `PREMISE: INFERENZA` — it derives from Castaño's abstract-level statement on the affinity of Axin, **not from a measurement on WWOX**. Wang never tested the isoforms. **It is the decisive experiment, and it has never been done.**
+- **Effect on the therapeutic candidates — the two separate in opposite directions**: (a) 🔴 **lithium and global ATP-competitive inhibitors** ([[therapeutic_strategies_current#TX-005 — Repurposing: lithium / GSK3β (and other nodes)|TX-005]]): nothing suggests that they discriminate between the isoforms, and Castaño's conclusion implies that they **do not** → suppressing β2 **in a developing brain** removes a pro-growth kinase enriched in growth cones and at its maximum precisely in that window. **Developmental-window risk currently absent from the SAFETY score of TX-005.** (b) 🟢 **direct approaches to the Axin/GID site**, including the WWOX-mimetic logic: **potentially better** profile, for an entirely different reason from the one rejected in `DIS-009`.
+- **Belief**: medium on the inference (two solid sources but one at abstract level, and the bridge is mine); **high that it is a decisive question and one not yet asked**.
+- **Esperimento**: pull-down and kinase assay of WWOX (and of WWOXtide³⁸⁸⁻⁴⁰⁷) against **β1 vs β2** in parallel, with a pTau S396/S404 readout. If WWOX inhibits β1 ≫ β2, the WWOX-mimetic logic acquires a safety rationale that lithium lacks. If it inhibits them equally, it falls — and with it the advantage.
 - **Interconnessioni**: `DL-MECH-064` · `DL-MECH-066` · `DIS-009` · [[therapeutic_strategies_current#TX-005 — Repurposing: lithium / GSK3β (and other nodes)|TX-005]] · [[full_text_queue_current#FT-022]] · [[full_text_queue_current#FT-026]]
 
 ### DL-MECH-068 — 🔑 **tau è un substrato SFAVORITO per β2**, e il discrimine è la coda C-terminale: un inibitore ATP-competitivo **non può** separare le isoforme, un ligando del sito di Axin sì
-- **Status**: open · **Tag**: `DATO` (biochimica primaria, full text letto) + `INFERENZA` (conseguenza per il litio) + `IPOTESI` (preferenza di isoforma di WWOX, mai misurata)
-- **Fonte**: **Saeki K, Machida M, Kinoshita Y, Takasawa R, Tanuma S 2011**, *Biol Pharm Bull* 34(1):146-149 — **PMID 21212533**, DOI 10.1248/bpb.34.146. Full text J-STAGE, letto integralmente (ricevuta `FTR-20260726-21212533-01`, figure ispezionate come immagini). Lab senza alcun investimento pregresso su GSK-3 (Tanuma S: 259 lavori, **1** su GSK, **0** su WWOX).
-- **Finding (`DATO`)**: β2 fosforila tau su **Ser396** molto meno di β1 — in cellule HEK293T co-esprimenti (Fig 1) e con proteina ricombinante in vitro (Fig 3: β1 attiva già a **1 µg/mL**, β2 serve **10 µg/mL** → ~3–10×). 🔑 **Ma non è un deficit generale di attività**: la fosforilazione di **APP-Thr668 è equivalente** fra le due isoforme in cellula (Fig 2), e l'attività chinasica sul peptide **pGS-2 è equivalente e quantificata** (Tab. 1: β1 **234.5±7.8** vs β2 **246.5±2.4** nmol/min/mg — β2 marginalmente *superiore*). ⇒ **«tau è un substrato sfavorito per β2»**, non «β2 è una chinasi debole».
-- **Meccanismo (`DATO`)**: la **coda C-terminale (CT, 40 aa)** ha **sequenza identica** nelle due isoforme (Fig 4), ma è **indispensabile per β2 e quasi dispensabile per β1**: `β2ΔCT` **perde quasi del tutto** l'attività su tau, `β1ΔCT` la riduce solo lievemente (Fig 5 — verificata come immagine: le bande αGSK-3β mostrano che ΔCT **è espresso**, quindi non è perdita di espressione). Interpretazione degli autori: β1 può ingaggiare tau via CT **e** regioni adiacenti, β2 **solo** via CT, la cui struttura d'ordine superiore è alterata dall'inserto. ⚠️ **La CT è invisibile in tutte le strutture cristallografiche di GSK-3β** (rif. 13–24) per flessibilità → **nessuna struttura di β2 esiste**, e il meccanismo resta un'ipotesi strutturale degli autori, dichiarata come tale.
-- 🔑 **Il dato di posizione, verificato su fonte terza e citabile**: **UniProt P49841** — isoforma canonica **420 aa**; **isoforma 2 = `K303 → KDSSGTGHFTSGVR`**, cioè inserto di **13 residui dopo Lys303** (`VSP_004790`). La tasca di docking Axin/GID che **WWOX lega** è, per Wang 2012, l'α-elica **G262-L273** + loop **N285-H299**. ⇒ **l'inserto cade 4 residui a valle di H299**: immediatamente adiacente alla superficie di docking. Mentre il **sito ATP** (dominio catalitico, ~85 e ~134-200) è **identico** fra le isoforme e lontano da 303.
-- **Statement causale**: `inserto 13aa dopo K303 —altera→ {struttura CT, superficie adiacente al loop di docking N285-H299} —riduce→ ingaggio di tau da parte di β2` ; e `sito ATP identico —implica→ inibitore ATP-competitivo NON discrimina β1/β2`
-- **Rilevanza di malattia / implicazione — qui i due candidati si separano in modo pulito**:
-  🔴 **(a) Litio e inibitori ATP-competitivi** ([[therapeutic_strategies_current#TX-005 — Repurposing: lithium / GSK3β (and other nodes)|TX-005]]): poiché le due isoforme differiscono **solo** per 13 residui dopo K303 e il sito ATP è identico, un inibitore ATP-competitivo **non può** separarle. Colpirebbe quindi anche **β2**, che Castaño riporta *necessaria* per la crescita assonale, arricchita nei **coni di crescita** e **massima nel cervello in sviluppo**. **Rischio di finestra evolutiva, oggi assente dal punteggio SAFETY di TX-005** — e ora sostanziato da identità di sequenza, non da congettura.
-  🟢 **(b) Ligandi del sito Axin/GID, inclusa la logica WWOX-mimetica**: agiscono su una superficie **adiacente all'inserto**, quindi hanno una base strutturale per discriminare. Rafforza `DL-MECH-067`.
-  🧩 **(c) Coerenza ritrovata**: β2 promuove la crescita assonale **pur essendo una cattiva chinasi di tau** ⇒ il suo ruolo sulla crescita passa per **altri substrati** (CRMP-2, MAP1B — non testati qui). Il profilo ideale diventa quindi esplicito: **inibire β1, risparmiare β2.**
-- 🔴 **Premesse portanti da non perdere di vista**: (i) che il legame al sito di Axin conferisca preferenza per **β1** resta `PREMISE: INFERENZA` — deriva dall'affinità differenziale di **Axin** (Castaño, `abstract_only`), **mai misurata su WWOX**; (ii) Saeki usa **HEK293T**, non neuroni; (iii) **Ser404 non è stato testato** da nessuno per isoforma.
+- **Status**: open · **Tag**: `DATO` (primary biochemistry, full text read) + `INFERENZA` (consequence for lithium) + `IPOTESI` (WWOX isoform preference, never measured)
+- **Fonte**: **Saeki K, Machida M, Kinoshita Y, Takasawa R, Tanuma S 2011**, *Biol Pharm Bull* 34(1):146-149 — **PMID 21212533**, DOI 10.1248/bpb.34.146. Full text J-STAGE, read in full (receipt `FTR-20260726-21212533-01`, figures inspected as images). Lab with no prior investment in GSK-3 (Tanuma S: 259 papers, **1** on GSK, **0** on WWOX).
+- **Finding (`DATO`)**: β2 phosphorylates tau on **Ser396** far less than β1 — in co-expressing HEK293T cells (Fig 1) and with recombinant protein in vitro (Fig 3: β1 active already at **1 µg/mL**, β2 needs **10 µg/mL** → ~3–10×). 🔑 **But it is not a general deficit of activity**: the phosphorylation of **APP-Thr668 is equivalent** between the two isoforms in cells (Fig 2), and the kinase activity on the **pGS-2 peptide is equivalent and quantified** (Tab. 1: β1 **234.5±7.8** vs β2 **246.5±2.4** nmol/min/mg — β2 marginally *higher*). ⇒ **«tau is a disfavoured substrate for β2»**, not «β2 is a weak kinase».
+- **Mechanism (`DATO`)**: the **C-terminal tail (CT, 40 aa)** has an **identical sequence** in the two isoforms (Fig 4), but is **indispensable for β2 and nearly dispensable for β1**: `β2ΔCT` **loses almost all** activity on tau, `β1ΔCT` reduces it only slightly (Fig 5 — verified as an image: the αGSK-3β bands show that ΔCT **is expressed**, so it is not a loss of expression). Authors' interpretation: β1 can engage tau via CT **and** adjacent regions, β2 **only** via CT, whose higher-order structure is altered by the insert. ⚠️ **The CT is invisible in all crystallographic structures of GSK-3β** (refs 13–24) because of flexibility → **no structure of β2 exists**, and the mechanism remains a structural hypothesis of the authors, declared as such.
+- 🔑 **The position datum, verified on a third and citable source**: **UniProt P49841** — canonical isoform **420 aa**; **isoform 2 = `K303 → KDSSGTGHFTSGVR`**, that is an insert of **13 residues after Lys303** (`VSP_004790`). The Axin/GID docking pocket that **WWOX binds** is, per Wang 2012, the α-helix **G262-L273** + loop **N285-H299**. ⇒ **the insert falls 4 residues downstream of H299**: immediately adjacent to the docking surface. Whereas the **ATP site** (catalytic domain, ~85 and ~134-200) is **identical** between the isoforms and far from 303.
+- **Causal statement**: `inserto 13aa dopo K303 —altera→ {struttura CT, superficie adiacente al loop di docking N285-H299} —riduce→ ingaggio di tau da parte di β2` ; and `sito ATP identico —implica→ inibitore ATP-competitivo NON discrimina β1/β2`
+- **Disease relevance / implication — here the two candidates separate cleanly**:
+  🔴 **(a) Lithium and ATP-competitive inhibitors** ([[therapeutic_strategies_current#TX-005 — Repurposing: lithium / GSK3β (and other nodes)|TX-005]]): since the two isoforms differ **only** by 13 residues after K303 and the ATP site is identical, an ATP-competitive inhibitor **cannot** separate them. It would therefore also hit **β2**, which Castaño reports as *necessary* for axonal growth, enriched in **growth cones** and **maximal in the developing brain**. **Developmental-window risk, currently absent from the SAFETY score of TX-005** — and now substantiated by sequence identity, not by conjecture.
+  🟢 **(b) Ligands of the Axin/GID site, including the WWOX-mimetic logic**: they act on a surface **adjacent to the insert**, so they have a structural basis to discriminate. Strengthens `DL-MECH-067`.
+  🧩 **(c) Coherence regained**: β2 promotes axonal growth **despite being a poor tau kinase** ⇒ its role in growth runs through **other substrates** (CRMP-2, MAP1B — not tested here). The ideal profile thus becomes explicit: **inhibit β1, spare β2.**
+- 🔴 **Load-bearing premises not to be lost sight of**: (i) that binding to the Axin site confers preference for **β1** remains `PREMISE: INFERENZA` — it derives from the differential affinity of **Axin** (Castaño, `abstract_only`), **never measured on WWOX**; (ii) Saeki uses **HEK293T**, not neurons; (iii) **Ser404 has not been tested** by anyone per isoform.
 #### 🔴 AGGIUNTA 2026-08-10 — l'aggiudicazione di pagina chiude il debito di locator e corregge tre punti di questa voce
 
-La lettura del 2026-07-26 era completa ma **senza locator**: il debito era dichiarato nel
-manifest e non colmato. Colmarlo ha richiesto la strada lunga, perché il **text layer di questo
+The reading of 2026-07-26 was complete but **without locators**: the debt was declared in the
+manifest and not filled. Filling it required the long road, because the **text layer of this
 PDF è `SUSPECT`** — `×` diventa `U+0002`, `±` diventa `U+0003`, e **`µ` viene semplicemente
-perso**, così che *«10 μl di tampone 2×»* si estrae come *«10 ml of 2\x02»*: un volume sbagliato
+lost**, so that *«10 μl di tampone 2×»* extracts as *«10 ml of 2\x02»*: a wrong volume
 di mille volte, in una frase che continua a leggersi come inglese corretto. Non esiste superficie
-XML/HTML per questo articolo. I 14 locator sono quindi ancorati alla **pagina stampata**, ognuno
+XML/HTML for this article. The 14 locators are therefore anchored to the **printed page**, each
 dentro un ritaglio che si rigenera al proprio digest dal PDF sorgente
 ([`page_adjudications/PMID21212533/adjudications.json`](page_adjudications/PMID21212533/adjudications.json),
 11 ritagli, `regenerate_adjudications.py verify` PASS). Aprire le figure ha cambiato tre cose.
 
-1. 🔴 **Il fattore «~3–10×» sopra non è una misura, ed è sbagliato per difetto.** Le due
-   titolazioni di Figura 3 **non sono appaiate**: β1 corre 0–0.1–0.3–1–3 µg/mL, β2 corre
+1. 🔴 **The factor «~3–10×» above is not a measurement, and it is wrong by default.** The two
+   titrations of Figure 3 are **not paired**: β1 runs 0–0.1–0.3–1–3 µg/mL, β2 runs
    0–0.3–1–3–10. **Non esiste una concentrazione massima comune** e β1 non è mai stata testata a
-   10. Il pannello inferiore αGSK-3β mostra enzima **solo nelle corsie più alte** di ciascuna
+   10. The lower αGSK-3β panel shows enzyme **only in the highest lanes** of each
    serie: è un controllo di presenza, non di input equivalente. Nessuna densitometria, figura
    *«representative of three independent experiments»*. Ciò che il pannello sostiene è
-   **β1-a-1 contro β2-a-10**, cioè **dell'ordine di 10× e plausibilmente più**; ciò che non può
-   sostenere è un rapporto misurato. *Sostituire «~3–10×» con «≥10× a ispezione, non
+   **β1-at-1 against β2-at-10**, that is **of the order of 10× and plausibly more**; what it cannot
+   sustain is a measured ratio. *Replace «~3–10×» with «≥10× by inspection, not
    quantificato».*
-2. 🔴 **La posizione dell'inserto: la figura degli autori e UniProt non concordano di un
-   residuo.** Figura 4 marca l'inserto **fra V303 e K304**, e dà CT = **380–420** in β1 e
+2. 🔴 **The position of the insert: the authors' figure and UniProt do not agree by one
+   residue.** Figure 4 marks the insert **between V303 and K304**, and gives CT = **380–420** in β1 and
    **393–433** in β2, con didascalia *«The sequence of CT is identical between GSK-3β1 and
-   GSK-3β2»*. Questa voce cita `UniProt P49841` / `VSP_004790` come **`K303`**. Nulla di portante
-   si muove — su entrambe le numerazioni l'inserto cade **4–5 residui a valle di H299**, adiacente
-   alla superficie di docking Axin/GID (`G262-L273` + `N285-H299`) che WWOX lega, e lontano dal
+   GSK-3β2»*. This entry cites `UniProt P49841` / `VSP_004790` as **`K303`**. Nothing load-bearing
+   moves — on both numberings the insert falls **4–5 residues downstream of H299**, adjacent
+   to the Axin/GID docking surface (`G262-L273` + `N285-H299`) that WWOX binds, and far from the
    sito ATP identico — ma il numero **non va citato come se le due fonti coincidessero**.
-3. 🟢 **Figura 5 dice più di quanto dicesse questa voce, nella direzione giusta.** Nel pannello
-   β1 la banda `αptau(Ser396)` di `ΔCT` è **comparabile al WT** mentre la sua banda `αGSK-3β` è
+3. 🟢 **Figure 5 says more than this entry said, in the right direction.** In the
+   β1 panel the `αptau(Ser396)` band of `ΔCT` is **comparable to WT** while its `αGSK-3β` band is
    **visibilmente più debole** del WT: fosforilazione piena con **meno enzima**. Nel pannello β2
-   `ΔCT` scende **al livello del mock** con banda `αGSK-3β` forte. Quindi la perdita in β2 non è
-   perdita di espressione *e* la tenuta in β1 non è un vantaggio di espressione. 🔴 **Confine:**
+   `ΔCT` drops **to the mock level** with a strong `αGSK-3β` band. So the loss in β2 is not a
+   loss of expression *and* the holding in β1 is not an expression advantage. 🔴 **Boundary:**
    i due pannelli sono **blot separati** — la figura confronta WT contro ΔCT *dentro* un'isoforma
-   e non autorizza alcun confronto di ampiezza β1-contro-β2.
+   and does not authorise any β1-against-β2 comparison of magnitude.
 4. ⚠️ **Figura 1 non è normalizzata, e conviene saperlo.** Il controllo `αtau` **non è uguale fra
-   le corsie**: nella corsia β1 domina la banda superiore (ritardata) e quella inferiore è
+   the lanes**: in the β1 lane the upper (retarded) band dominates and the lower one is
    impoverita — lo shift di mobilità atteso da tau fortemente fosforilata — mentre mock e β2
    mostrano entrambe le bande. Nessuna densitometria. La direzione dell'asimmetria corre **contro**
    la conclusione del paper, non a favore: β1 raggiunge più fosfo-tau su meno substrato non
    spostato. La conclusione regge; un numero preso da quel pannello no.
-5. ⚠️ **Il controllo APP è «equivalente per segnale totale», non per unità di enzima**: nel
+5. ⚠️ **The APP control is «equivalent by total signal», not per unit of enzyme**: in the
    pannello inferiore di Figura 2 β2 è espressa almeno quanto β1.
 
 Nessuna di queste sposta lo `statement causale` né l'argomento del sito ATP. Tre spostano un
 numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
 `deepdive_manifests/PMID21212533.json`, voci 5–11.
 
-- **Belief**: **alto** sul dato biochimico (controlli interni di specificità APP e pGS-2, doppio sistema cellule + ricombinante, figure coerenti col testo); **alto** sull'argomento del sito ATP (identità di sequenza); **medio-basso** sulla preferenza di isoforma di WWOX (non misurata).
-- **Esperimento**: invariato e decisivo — **WWOX e WWOXtide³⁸⁸⁻⁴⁰⁷ contro β1 vs β2 in parallelo**, con lettura di pTau S396 **e S404**. Aggiungere `β2ΔCT` come controllo: se WWOX inibisce β1 ≫ β2 e l'effetto su β2 non cambia rimuovendo la CT, la discriminazione è nella tasca di docking e non nella coda.
+- **Belief**: **high** on the biochemical datum (internal specificity controls APP and pGS-2, dual system cells + recombinant, figures coherent with the text); **high** on the argument of the ATP site (sequence identity); **medium-low** on the isoform preference of WWOX (not measured).
+- **Esperimento**: unchanged and decisive — **WWOX and WWOXtide³⁸⁸⁻⁴⁰⁷ against β1 vs β2 in parallel**, with a pTau S396 **and S404** readout. Add `β2ΔCT` as a control: if WWOX inhibits β1 ≫ β2 and the effect on β2 does not change on removing the CT, the discrimination lies in the docking pocket and not in the tail.
 - **Interconnessioni**: `DL-MECH-064` · `DL-MECH-066` · `DL-MECH-067` · `DL-BIO-013` · `DIS-009` · [[therapeutic_strategies_current#TX-005 — Repurposing: lithium / GSK3β (and other nodes)|TX-005]] · [[claim_registry_current#CLAIM 016]] · [[full_text_queue_current#FT-027]] · [[full_text_queue_current#FT-028]]
 
 ### DL-BIO-013 — Il rapporto di splicing **β1:β2** di GSK3B come candidato modificatore genetico della severità
-- **Status**: open · **Tag**: `IPOTESI` / `ESPANSIONE` · **Cosa si misura**: rapporto di trascritti GSK3B β1:β2 · **Matrice**: RNA (sangue, fibroblasti, organoidi) · **Tier**: 3 — distale, non WWOX-specifico
-- **Fonte**: **PMID 20067585** (`abstract_only`): *«un polimorfismo genetico che aumenta il rapporto GSK-3β1/GSK-3β2 interagisce con gli aplotipi di tau per modificare il rischio di malattia in Parkinson e Alzheimer»*
-- **Finding / implicazione**: esiste una **variabilità genetica umana comune** che sposta il rapporto fra l'isoforma pro-fosforilazione-tau e quella pro-crescita, con effetto dimostrato su rischio di malattia **in interazione con tau**. Se l'asse WWOX→β1→tau è reale, quel rapporto è un candidato **modificatore della severità** in un disturbo che già mostra ampia variabilità fenotipica a genotipo simile ([[claim_registry_current#CLAIM 017]], [[claim_registry_current#CLAIM 030]]).
-- 🔴 **Limiti da non mascherare**: il dato è su malattie neurodegenerative dell'adulto, non su una encefalopatia evolutiva; è abstract-level; non esiste alcuna evidenza di interazione WWOX × GSK3B nell'uomo. **Non è un biomarcatore, è una domanda.**
-- **Esperimento**: misurare il rapporto β1:β2 (qPCR isoforma-specifica) nei modelli WWOX-carenti già disponibili, prima di qualunque ipotesi clinica.
+- **Status**: open · **Tag**: `IPOTESI` / `ESPANSIONE` · **What is measured**: GSK3B β1:β2 transcript ratio · **Matrix**: RNA (blood, fibroblasts, organoids) · **Tier**: 3 — distal, not WWOX-specific
+- **Fonte**: **PMID 20067585** (`abstract_only`): *«a genetic polymorphism that increases the GSK-3β1/GSK-3β2 ratio interacts with tau haplotypes to modify disease risk in Parkinson's and Alzheimer's»*
+- **Finding / implication**: there exists a **common human genetic variability** that shifts the ratio between the pro-tau-phosphorylation isoform and the pro-growth one, with a demonstrated effect on disease risk **in interaction with tau**. If the WWOX→β1→tau axis is real, that ratio is a candidate **severity modifier** in a disorder that already shows wide phenotypic variability at a similar genotype ([[claim_registry_current#CLAIM 017]], [[claim_registry_current#CLAIM 030]]).
+- 🔴 **Limits not to be masked**: the datum concerns adult neurodegenerative diseases, not a developmental encephalopathy; it is abstract-level; there is no evidence of a WWOX × GSK3B interaction in humans. **It is not a biomarker, it is a question.**
+- **Esperimento**: measure the β1:β2 ratio (isoform-specific qPCR) in the WWOX-deficient models already available, before any clinical hypothesis.
 - **Interconnessioni**: `DL-MECH-067` · `DL-MECH-066` · [[claim_registry_current#CLAIM 017]] · [[claim_registry_current#CLAIM 030]]
 
 ### DL-BIO-012 — Il pull-down GSK3β come **readout di integrità del fold SDR** per gli alleli missense
-- **Status**: open · **Tag**: `DATO` (il saggio esiste e funziona) + `IPOTESI` (che discrimini gli alleli di malattia) · **Cosa si misura**: legame WWOX–GSK3β e inibizione della fosforilazione di Tau · **Matrice**: proteina ricombinante, poi lisato cellulare · **Tier**: 1 — gene-linked, funzionale, diretto
-- **Fonte**: **PMID 22193544** (saggio e controlli); domanda da [[claim_registry_current#CLAIM 030]]
-- **Finding**: due saggi economici e già validati — pull-down GST e inibizione della chinasi su Tau — con una **mutazione di controllo interna** (`L404A`) che li azzera entrambi. Trasformano la domanda *«la proteina salvata è funzionale?»* in una misura binaria e leggibile.
-- **Rilevanza di malattia / implicazione**: risponde a [[claim_registry_current#CLAIM 030]] meglio dell'attività ossidoreduttasica, il cui **substrato fisiologico è ignoto** — non si può misurare bene un'attività di cui non si conosce il substrato. E poiché **Q230 dista 174 residui da L404**, l'esito riporta **integrità globale del fold**, che è esattamente ciò che serve per decidere se uno stabilizzatore ha prodotto proteina *funzionale* o soltanto proteina *presente*. Da usare **in parallelo** all'abbondanza, mai in sua sostituzione.
-- **Limite onesto**: nessun allele di malattia è stato testato in questo saggio da nessuno. Che discrimini Q230P da G372R è **previsione, non risultato**.
+- **Status**: open · **Tag**: `DATO` (the assay exists and works) + `IPOTESI` (that it discriminates disease alleles) · **What is measured**: WWOX–GSK3β binding and inhibition of Tau phosphorylation · **Matrix**: recombinant protein, then cell lysate · **Tier**: 1 — gene-linked, functional, direct
+- **Fonte**: **PMID 22193544** (assay and controls); question from [[claim_registry_current#CLAIM 030]]
+- **Finding**: two cheap and already validated assays — GST pull-down and kinase inhibition on Tau — with an **internal control mutation** (`L404A`) that abolishes both. They turn the question *«is the rescued protein functional?»* into a binary and readable measurement.
+- **Disease relevance / implication**: answers [[claim_registry_current#CLAIM 030]] better than oxidoreductase activity, whose **physiological substrate is unknown** — one cannot measure well an activity whose substrate one does not know. And since **Q230 is 174 residues from L404**, the outcome reports **global integrity of the fold**, which is exactly what is needed to decide whether a stabiliser has produced *functional* protein or merely *present* protein. To be used **in parallel** with abundance, never in its place.
+- **Honest limit**: no disease allele has been tested in this assay by anyone. That it discriminates Q230P from G372R is **a prediction, not a result**.
 - **Esperimento**: WT vs Q230P vs G372R vs L404A, in parallelo a western per l'abbondanza.
 - **Interconnessioni**: `DL-MECH-064` · `DL-MECH-019` · [[claim_registry_current#CLAIM 030]] · [[therapeutic_strategies_current#TX-003 — Pharmacological chaperone / proteostasis modulators (Q230P example)|TX-003]] · [[discovery_ledger_current#DL-BIO-001 — Livello + attività ossidoreduttasica di WWOX in fibroblasti donor-derived, nominati dalla destabilizzazione predetta dell'allele missense SDR (AlphaFold3/AlphaMissense)|DL-BIO-001]]
 
@@ -1847,19 +1847,19 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
 
 ### STATUS UPDATE — DL-MECH-055 (2026-08-05)
 
-`DL-MECH-055` è stato **verificato in modo indipendente contro il documento**, non ereditato. Nella edizione pubblica non esisteva alcuna ricevuta per PMID 37519886 (`fulltext_receipts.py status --pmid 37519886` → `[]`, exit 1) e il dossier citato (`staging/deepdive_PMID37519886_Kolat2023.md`) non era presente, perché `staging/` è escluso dal privacy hard-guard: **la lettura era avvenuta, la prova non aveva viaggiato**. Il protocollo vieta di dedurre una ricevuta completa da un lead promosso, quindi il paper è stato riletto integralmente il 2026-08-05 — testo, sette figure principali e dieci figure supplementari **ispezionate come immagini**, tre tabelle supplementari, 80 referenze enumerate. Ricevuta `FTR-20260805-37519886-01`; dossier ricostruito allo stesso path.
+`DL-MECH-055` was **independently verified against the document**, not inherited. In the public edition no receipt existed for PMID 37519886 (`fulltext_receipts.py status --pmid 37519886` → `[]`, exit 1) and the cited dossier (`staging/deepdive_PMID37519886_Kolat2023.md`) was not present, because `staging/` is excluded by the privacy hard-guard: **the reading had taken place, the proof had not travelled**. The protocol forbids inferring a complete receipt from a promoted lead, so the paper was re-read in full on 2026-08-05 — text, seven main figures and ten supplementary figures **inspected as images**, three supplementary tables, 80 references enumerated. Receipt `FTR-20260805-37519886-01`; dossier rebuilt at the same path.
 
-**Esito: conclusioni confermate, nessuna correzione.** Il paragrafo di rischio strutturale di `DL-MECH-055` regge in ogni sua parte. La rilettura aggiunge però quantificazione e provenienza che il lead non conteneva, e che cambiano *quanto* il paper può essere citato:
+**Outcome: conclusions confirmed, no correction.** The structural-risk paragraph of `DL-MECH-055` holds in every part. The re-reading adds, however, quantification and provenance that the lead did not contain, and that change *how far* the paper can be cited:
 
-- l'unità di replicazione è scritta **in faccia alla Figura 1** — *«each variant (WK, WA, WC, KA, KC, KK) had 3 biological replicates (one per specific cell line)»*;
-- **miR-186 non è mai stato un DEG** nel loro stesso CAGE-seq: non compare fra i 31 ncRNA differenziali (Figura 2A) ed entra solo come nodo predetto da database (Figura 3A, Suppl. Fig. S1, senza il bordo che la legenda riserva ai DEG);
-- la feature **meglio classificata era HIPK1-AS1** (AvgRank 1.0, `***`), scartata perché *scende* con WWOX-OE; `LINC01137` (AvgRank 2.6) è stata scelta perché la direzione corrisponde all'ipotesi sotto test → nuovo gate `RANK_OVERRIDE_SELECTION_GATE`;
-- la correlazione che sostiene lo sponge è `r = −0.234` (5% di varianza) con una fascia densa di campioni a MIR186 = 0; `miR-6515` dava `r = −0.081, p = 0.102` ed è stato lasciato cadere;
-- 🔴 **l'arco che fallisce la validazione indipendente è esattamente lo sponge**: in GSE31684 la correlazione LINC01137↔MIR186 sparisce, mentre WWOX↔LINC01137 e WWOX↔MIR186 tengono (Suppl. Fig. S8). Gli autori lo concedono in una subordinata; abstract e conclusione no;
-- i numeri di sopravvivenza, leggibili solo nelle risk table: **WWOX non è prognostico in TCGA-BLCA su nessun endpoint** (`p = 0.163 / 0.392 / 0.943`), `MIR186` non lo è in nessuna delle due coorti, e il risultato di punta — `HR 0.190` per WWOX↑&LINC01137↑ — è **25 pazienti contro 7**, con 58 scartati su 93, non replicato in TCGA (`0.933 / 0.760 / 0.789`). I segnali prognostici più consistenti dell'intera tabella sono `RAB34` e `HES1`, che non appartengono all'asse del titolo → nuovo gate `CUTPOINT_ENDPOINT_DRIFT_GATE`;
-- tre geni (`ACTB`, `S100A9`, `RPS19`) sono stati **rimossi dal set finale** perché introducevano «excessive deviation» (Suppl. Fig. S7), e l'intersezione a tre vie per il double-strand break repair è **vuota** (Suppl. Fig. S6) benché il DSBR sia uno dei cinque processi che strutturano l'analisi.
+- the unit of replication is written **on the face of Figure 1** — *«each variant (WK, WA, WC, KA, KC, KK) had 3 biological replicates (one per specific cell line)»*;
+- **miR-186 was never a DEG** in their own CAGE-seq: it does not appear among the 31 differential ncRNAs (Figure 2A) and enters only as a node predicted from a database (Figure 3A, Suppl. Fig. S1, without the border that the legend reserves for DEGs);
+- the **best-ranked feature was HIPK1-AS1** (AvgRank 1.0, `***`), discarded because it *goes down* with WWOX-OE; `LINC01137` (AvgRank 2.6) was chosen because the direction matches the hypothesis under test → new gate `RANK_OVERRIDE_SELECTION_GATE`;
+- the correlation that supports the sponge is `r = −0.234` (5% of variance) with a dense band of samples at MIR186 = 0; `miR-6515` gave `r = −0.081, p = 0.102` and was dropped;
+- 🔴 **the arc that fails independent validation is exactly the sponge**: in GSE31684 the LINC01137↔MIR186 correlation disappears, while WWOX↔LINC01137 and WWOX↔MIR186 hold (Suppl. Fig. S8). The authors concede it in a subordinate clause; abstract and conclusion do not;
+- the survival numbers, legible only in the risk tables: **WWOX is not prognostic in TCGA-BLCA on any endpoint** (`p = 0.163 / 0.392 / 0.943`), `MIR186` is not in either of the two cohorts, and the headline result — `HR 0.190` for WWOX↑&LINC01137↑ — is **25 patients against 7**, with 58 discarded out of 93, not replicated in TCGA (`0.933 / 0.760 / 0.789`). The most consistent prognostic signals in the whole table are `RAB34` and `HES1`, which do not belong to the axis of the title → new gate `CUTPOINT_ENDPOINT_DRIFT_GATE`;
+- three genes (`ACTB`, `S100A9`, `RPS19`) were **removed from the final set** because they introduced «excessive deviation» (Suppl. Fig. S7), and the three-way intersection for double-strand break repair is **empty** (Suppl. Fig. S6) although DSBR is one of the five processes that structure the analysis.
 
-**Lezione di processo, indipendente dal paper:** un lead promosso in una edizione non è una lettura in un'altra. Il ledger portava la conclusione; il receipt ledger — l'unica autorità sulla lettura — era vuoto. La disciplina ha funzionato: ha imposto di riaprire il documento, e riaprendolo sono emersi undici fatti a livello di figura che il lead non conteneva.
+**Process lesson, independent of the paper:** a lead promoted in one edition is not a reading in another. The ledger carried the conclusion; the receipt ledger — the only authority on reading — was empty. The discipline worked: it forced the document to be reopened, and on reopening eleven figure-level facts emerged that the lead did not contain.
 
 ---
 
@@ -1903,29 +1903,29 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   PMCID PMC7727818 / DOI 10.3390/ijms21238922; full text, nove figure e due tabelle
   supplementari letti il 2026-08-06 (`FTR-20260806-33255508-01`). Dossier:
   `research/fulltext_dossiers/PMID33255508.md`.
-- **Cosa mostra davvero:** la rianalisi di BrainRNAseq colloca Wwox più alto negli OPC che
-  negli oligodendrociti maturi; i primari citati collegano separatamente WWOX a metabolismo
+- **What it really shows:** the BrainRNAseq reanalysis places Wwox higher in OPCs than
+  in mature oligodendrocytes; the cited primary papers separately link WWOX to metabolism
   lipidico e proteine di traffico endosoma/lisosoma. Nessun esperimento del paper perturba
   questi nodi in neuroni o oligodendrociti e nessuna mediazione della mielinizzazione è
   misurata.
-- **Statement epistemico:** `WWOX -> {lipid homeostasis, endomembrane trafficking}` è
+- **Epistemic statement:** `WWOX -> {lipid homeostasis, endomembrane trafficking}` is
   supportato da primari esterni; `{lipid homeostasis, trafficking} -> myelin biogenesis` è
   biologia generale; quindi `WWOX -> myelination via those routes` resta `INFERENZA`.
 - **Confronto col grafo:** non crea un claim. `CLAIM 003/004` e `DL-MECH-010/031` possiedono
   prove primarie più forti per un difetto mielinico non-cell-autonomo guidato dal neurone;
   `CLAIM 026/DL-MECH-018` porta l'interattoma cellulare, ma non il trasferimento neurale.
-  L'espressione negli OPC non dimostra autonomia cellulare e non contraddice la genetica
+  Expression in OPCs does not demonstrate cell autonomy and does not contradict the genetics
   condizionale successiva.
-- **Q230P:** la review conta otto casi in sei famiglie ma dichiara ignoto il meccanismo della
+- **Q230P:** the review counts eight cases in six families but declares the mechanism of the
   maggior parte dei missense. La ricorrenza non autorizza né perdita catalitica né
-  misfolding; il record resta subordinato ai dati funzionali primari già presenti nel grafo.
-- **Esperimento discriminante:** in un modello neurale isogenico WWOX-loss/rescue, misurare
+  misfolding unknown; the record remains subordinate to the primary functional data already present in the graph.
+- **Esperimento discriminante:** in an isogenic neural WWOX-loss/rescue model, measure
   in parallelo traffico SEC23IP/SCAMP3/VOPP1, lipidomica della linea oligodendrogliale e
-  maturazione/mielina; una normalizzazione della mielina senza normalizzazione dei primi due
+  maturation/myelin; a normalisation of myelin without normalisation of the first two
   falsifica la mediazione proposta.
 - **Debito esplicito:** leggere PMID 24871327 (`FT-039`) e PMID 31340538 (`FT-040`) prima di
-  usare il ponte come premessa; PMID 30290271 e 30619736 restano rispettivamente `FT-008` e
-  `FT-038`. **Belief:** alto che il ponte sia una domanda ben motivata; basso che la via
+  use the bridge as a premise; PMID 30290271 and 30619736 remain `FT-008` and, respectively,
+  `FT-038`. **Belief:** high that the bridge is a well-motivated question; low that the pathway
   mediatrice sia già identificata.
 - **Interconnessioni:** `CLAIM 003` · `CLAIM 004` · `CLAIM 005` · `CLAIM 026` ·
   `DL-MECH-010` · `DL-MECH-012` · `DL-MECH-018` · `DL-MECH-031` · `FT-039` · `FT-040`.
@@ -1939,35 +1939,35 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   et al. 2019, PMID 31340538 / PMCID PMC6678113 / DOI 10.3390/ijms20143596; testo, sei
   figure e 56 riferimenti letti integralmente il 2026-08-06, receipt
   `FTR-20260806-31340538-01`; dossier `research/fulltext_dossiers/PMID31340538.md`.
-- **DATO:** tra PND5 e PND21 il `lde/lde` non mostra differenze rilevate in conta NeuN,
+- **DATO:** between PND5 and PND21 the `lde/lde` shows no differences detected in NeuN count,
   NeuN-WB o spessore corticale, ma mostra MAP2/processi neuritici ridotti, MBP/CNP ridotti e
-  meno oligodendrociti maturi APC/CC1 a PND15–21. GFAP/Iba1 corticali sono ridotti, non
+  fewer mature APC/CC1 oligodendrocytes at PND15–21. Cortical GFAP/Iba1 are reduced, not
   attivati.
-- **Correzione di perimetro:** “neuroni intatti” in `DL-MECH-027` significa soltanto
-  **abbondanza NeuN e spessore misurati preservati**; neuriti, connettività e fisiologia non
-  sono intatti. “Il substrato è salvabile” resta `IPOTESI`: nessun rescue o reversibilità è
+- **Correction of perimeter:** “intact neurons” in `DL-MECH-027` means only
+  **preserved measured NeuN abundance and thickness**; neurites, connectivity and physiology are not
+  intact. “The substrate is salvageable” remains `IPOTESI`: no rescue or reversibility is
   testato. Il paper non conta OPC (`NG2/PDGFRA/Olig2`) e quindi non dimostra arresto di
-  maturazione. Non separa un effetto oligodendrocitario autonomo da malattia sistemica o
+  maturation. It does not separate an autonomous oligodendrocytic effect from systemic disease or
   segnalazione assone–glia.
 - **Correzione temporale:** tutti i nuovi esperimenti sono PND5–21. Questo studio sostiene
-  maturazione corticale/mielinica **postnatale precoce**, non è da solo un dato prenatale né
+  **early postnatal** cortical/myelin maturation, it is not by itself a prenatal datum nor
   una prova di migrazione/cortical layering. `CLAIM 014/015` dipendono per la prenatalità
-  dagli altri studi della convergenza.
-- **Tensione gliale:** gli autori dichiarano il contrasto con PMID 30290271: riduzione
+  from the other studies of the convergence.
+- **Glial tension:** the authors declare the contrast with PMID 30290271: reduction
   GFAP/Iba1 nella corteccia del ratto contro attivazione astro/microgliale nell'ippocampo del
   topo KO. La direzione gliale è regione/modello/stadio-dipendente finché un disegno
   comparativo non la risolve; non usare uno dei due segni come universale.
 - **Genotipo:** la delezione esone 9 `c.1190_1202del/p.Leu371Thrfs*53` rende il ratto un
-  comparator utile per il lato exon-9/null del genotipo di riferimento, non un modello di
+  useful comparator for the exon-9/null side of the reference genotype, not a model of
   splicing correggibile e non un modello di Q230P. La bandina mutante è osservata; instabilità
-  e assenza di funzione sono interpretazioni non misurate qui.
+  and absence of function are interpretations not measured here.
 - **Qualità:** soli maschi, almeno `n=3+3` per età/esperimento, molti t-test senza correzione
   di molteplicità, nessun blinding/randomizzazione/power dichiarato, litter size ridotta per
   sopravvivenza. Effetti grandi e convergenti fra IHC/WB sostengono il fenotipo; precisione e
   causalità di linea cellulare restano limitate.
 - **Esperimento discriminante:** confronto isogenico/condizionale con conta OPC, lineage
   tracing, g-ratio/EM e funzione di conduzione, più rescue neuronale versus oligodendrogliale.
-  L'esito separa ritardo sistemico, segnale assone–glia e difetto gliale autonomo.
+  The outcome separates systemic delay, axon–glia signal and autonomous glial defect.
 - **Debito:** `FT-041` (PMID 17803050, fenotipo originario del ratto) e `FT-042` (PMID
   19500159, mappatura causale/epilessia) prima di usare penetranza delle crisi o causalità
   genetica come dati letti. **Interconnessioni:** `DL-MECH-026` · `DL-MECH-027` ·
@@ -1978,22 +1978,22 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   livelli epistemici aggiuntivi e non devono migrare come stati canonici.
 - **Fonte:** Hussain et al. 2019, *Neurobiology of Disease* — PMID **30290271**,
   PMCID **PMC7104842**, DOI `10.1016/j.nbd.2018.09.026`; full text, sei figure,
-  Table 1, entrambi i supplementi e 90 riferimenti letti integralmente; receipt
+  Table 1, both supplements and 90 references read in full; receipt
   `FTR-20260806-30290271-01`.
 - **DATO — PV:** nel KO sistemico a due settimane i conteggi stereologici PV+ sono inferiori
-  in DG (`p<.005`), CA1 (`p<.05`) e ippocampo intero (−44%, `p<.005`); CA3 non raggiunge
-  significatività. `n=7/gruppo`.
+  in DG (`p<.005`), CA1 (`p<.05`) and whole hippocampus (−44%, `p<.005`); CA3 does not reach
+  significance. `n=7/gruppo`.
 - **DATO — NPY:** riduzione del 30% soltanto in DG (`p<.05`); CA1, CA3 e ippocampo intero
-  non sono significativi. `n=6/gruppo`. La sintesi testuale degli autori è più larga dei
+  are not significant. `n=6/gruppo`. The authors' textual synthesis is broader than the
   pannelli quantitativi.
 - **CORREZIONE — marker ≠ perdita cellulare:** PV+/NPY+ sono conteggi di cellule positive al
   marcatore. Senza lineage pan-GABA, fate mapping, apoptosi o birthdating non distinguono
   morte da downregulation del marcatore, cambio di destino o ritardo maturativo.
 - **DATO — glia:** area fraction IBA1 e GFAP aumentata in CA1/CA3/ippocampo intero, DG
-  marginale; la morfologia IBA1 è compatibile con reattività. Area fraction non è numero di
+  marginal; the IBA1 morphology is compatible with reactivity. Area fraction is not the number of
   cellule e non separa ipertrofia da iperplasia. Solo `Il6`, non `Tnf-a`, è significativo
   (`n=4/gruppo`). [CORRECTED 2026-10-30, `BATCH_20261019_031`, `CC-20261030-INTEGRATOR-IT9-BATCH-01`: `Il6` and `Tnf-a` transcripts are both more than 1.5-fold up by qPCR (p below 0.05, n=4 per group) in the paper's Results 3.3, re-read in full text by the IT9 P1 verifier (`research/locator_audits/2026-10-30_it9_p1_verifier.md`, finding H1); the sentence above is the earlier registry reading and is superseded; no read receipt is recorded for that re-read.]
-- **TENSION:** PMID 31340538 misura nel ratto *lde* una riduzione corticale di GFAP/Iba1,
+- **TENSION:** PMID 31340538 measures in the *lde* rat a cortical reduction of GFAP/Iba1,
   segno opposto a questo ippocampo murino. Regione, specie, età, modello e stadio di malattia
   restano spiegazioni concorrenti; “WWOX loss causa gliosi” non è una direzione universale.
 - **CORREZIONE — GABA/E-I:** il Western mostra meno GAD65/67 (`n=5/gruppo`), non GABA,
@@ -2001,13 +2001,13 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   deficit inibitorio funzionale va attribuito al diverso studio elettrofisiologico, non
   retroproiettato qui.
 - **DATO — RNA-seq:** neurosfere ippocampali neonatali coltivate, KO `n=2` versus WT `n=3`;
-  283 DEG (184 up, 99 down), con singoli trascritti in entrambe le direzioni: `Kcna2`, `Grm3`,
-  `Grin2b`, `Arx`, `Atp1a2`, `Grin2c` e `Wwox` down; `Gabbr2`, `Gabra2`, `Calb2` e `Htr3a`
-  up. Con questo `n`, il dataset non stabilisce né il programma “epilessia” degli autori né
-  un coerente contro-programma “misto”. Le categorie IPA sono annotazione/enrichment, non
-  validazione causale; la validazione qPCR completa nelle neurosfere è `data not shown`. In
+  283 DEGs (184 up, 99 down), with individual transcripts in both directions: `Kcna2`, `Grm3`,
+  `Grin2b`, `Arx`, `Atp1a2`, `Grin2c` and `Wwox` down; `Gabbr2`, `Gabra2`, `Calb2` and `Htr3a`
+  up. With this `n`, the dataset establishes neither the authors' “epilepsy” programme nor
+  a coherent “mixed” counter-programme. The IPA categories are annotation/enrichment, not
+  causal validation; the complete qPCR validation in the neurospheres is `data not shown`. In
   vivo sono mostrati solo `Grin2c`, `Grm3` e `Kcna2` concordanti (`n=4/gruppo`).
-- **UNRESOLVED — causalità:** nessun EEG, crisi, comportamento, rescue o KO condizionale.
+- **UNRESOLVED — causality:** no EEG, seizures, behaviour, rescue or conditional KO.
   Gli autori stessi dichiarano irrisolto che l'infiammazione sia causa o conseguenza.
   `PREMISE IMPORTATA`: epileptogenesis e morte a circa tre settimane sono attribuite nel
   paper a Ludes-Meyers 2009 (PMID 19936220) e Mallaret 2014, non rimisurate qui. Finché
@@ -2015,7 +2015,7 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   non una base verificata per un rigetto canonico.
 - **Transfer:** T2 per vulnerabilità conservata da perdita biallelica di WWOX; basso per
   residuo funzionale Q230P, allele splice-acceptor e strategia farmacologica. Il paper non
-  testa farmaci e non autorizza una regola clinica “carico GABAergico forte = cautela”.
+  tests drugs and does not authorise a clinical rule “strong GABAergic load = caution”.
 - **Esperimento discriminante:** KO neuronale/interneurone-condizionale e time course prima e
   dopo l'esordio, con lineage pan-GABA + PV/NPY, apoptosi, GABA misurato, patch clamp/EEG e
   quantificazione gliale per numero/morfologia; rescue temporizzato di Wwox per separare
@@ -2023,13 +2023,13 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
 - **Impatto sul grafo:** `PAPER 006`/`LIT-006` vanno normalizzati con PMID/PMCID/DOI e uniti
   append-only al duplicato `CORPUS-STUB-085`; `CLAIM 005` e il meta GABA devono preservare
   PV pan-ippocampale versus NPY DG-specifico ed essere privati dell'inferenza farmacologica
-  non sostenuta. Correzioni isolate in
+  not supported. Isolated corrections in
   `staging/commit_candidate_20260806_30290271.md`, in attesa di `BATCH_COMMIT`.
 - **Multi-hop:** tutte le 90 referenze enumerate; 20 WWOX-/modello-/malattia-dirette. PMID
-  **19936220**, primario per generazione del modello, non ha receipt ed è ora `FT-043`.
+  **19936220**, primary for the generation of the model, has no receipt and is now `FT-043`.
   PMID **19500159** resta `FT-042`. PMID **17470496** è solo lineage SCAR pre-gene, già
   documentato altrove e non load-bearing per gli endpoint di questo studio.
-- **RISOLTO 2026-08-06 (parziale):** `FT-043` è stato letto integralmente
+- **RESOLVED 2026-08-06 (partial):** `FT-043` was read in full
   (`FTR-20260806-19936220-01`). La premessa importata si spezza in due: la **morte precoce**
   è misurata di prima mano in PMID 19936220; l'**epilettogenesi non è misurata lì in nessuna
   forma**. Vedi `DL-MECH-073`. La causalità resta `UNRESOLVED`, ma il confondente sistemico
@@ -2038,44 +2038,44 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
 
 ### DL-MECH-073 — La catena "epilettogenesi" del KO murino non termina in un topo: attraversa PMID 19936220 e atterra nel ratto *lde*
 - **Status:** open · **Tag epistemico:** `DATO` (assenza di misura, verificata) +
-  `CORREZIONE` di attribuzione. `CORREZIONE` è una funzione diagnostica del ledger, non uno
+  attribution `CORREZIONE`. `CORREZIONE` is a diagnostic function of the ledger, not a
   stato canonico.
 - **Fonte:** Ludes-Meyers et al. 2009, *PLoS ONE* 4:e7775 — PMID **19936220**,
   PMCID **PMC2777388**, DOI `10.1371/journal.pone.0007775`; full text JATS, sei figure
-  ispezionate come immagini, tre tabelle e 28 riferimenti letti integralmente; receipt
+  inspected as images, three tables and 28 references read in full; receipt
   `FTR-20260806-19936220-01`, manifest con 23 locator verbatim verificati.
 - 🔴 **DATO — assenza di misura:** PMID 19936220 non contiene EEG, osservazione di crisi,
   test comportamentale, istologia cerebrale o esame neurologico. L'**unica** misura cerebrale
   dell'intero paper è il peso del cervello in Table 2. Le parole *seizure* ed *epilepsy*
-  compaiono nel corpo una sola volta ciascuna, dentro una singola frase di Discussione che
+  appear in the body only once each, within a single Discussion sentence that
   cita un **ratto** (referenza 26 = PMID 19500159). Le stringhe `EEG`, `hippocamp`, `GABA`,
-  `convuls` e `behav` non compaiono affatto. Verificato con audit meccanico **dopo** la
+  `convuls` and `behav` do not appear at all. Verified with a mechanical audit **after** the
   lettura, non al posto di essa.
-- **DATO — l'altra metà regge:** la mortalità precoce è di prima mano e quantificata: 43%
+- **DATO — the other half holds:** early mortality is first-hand and quantified: 43%
   (15/35) morti a 72 h, 77% entro il giorno 17, nessuno oltre lo svezzamento; Figura 3B
   mostra un **arresto** della crescita (plateau a ~4 g dal giorno 10 al 17), non un
   rallentamento.
-- 🔴 **CORREZIONE — doppio salto non dichiarato:** l'allele del ratto *lde* è una delezione
-  di 13 bp nell'esone 9 → frameshift C-terminale (371–424aa), **non un null**, e le crisi
+- 🔴 **CORREZIONE — undeclared double jump:** the allele of the *lde* rat is a deletion
+  of 13 bp in exon 9 → C-terminal frameshift (371–424aa), **not a null**, and the seizures
   citate sono **audiogene**. Trasferirle a un KO murino null attraversa specie *e* classe
-  allelica senza che nessuna delle due transizioni sia mai stata scritta.
+  allelic without either of the two transitions ever having been written.
 - 🔴 **CORREZIONE — driver Cre diverso:** PMID 19936220 usa **EIIA-Cre** (Jackson 003724),
   PMID 30290271 usa **BK5-Cre**. Condividono l'allele floxed, non il knockout. PMID 19936220
   è il primario per l'**allele**, solo parzialmente per il **modello**.
 - 🔴 **PREMISE: DEFAULT_FROM_TEXTBOOK — ablazione nel cervello mai mostrata.** Il Western
   (Fig. 2C, identità dei tessuti visibile solo nel raster) copre **rene, polmone e milza**;
-  l'IHC (Fig. 6) copre solo il rene. Nessun lisato cerebrale, in nessun punto del paper.
-  "Una Cre zigotica delete ovunque" è attesa, non misura — ed è esattamente il tipo di
+  the IHC (Fig. 6) covers only the kidney. No brain lysate, at any point in the paper.
+  "A zygotic Cre deletes everywhere" is an expectation, not a measurement — and it is exactly the kind of
   premessa troppo ovvia per essere scritta che questo sistema obbliga a nominare.
 - **Impatto sul grafo:** cinque superfici ripetono la stessa frase e vanno **spezzate**, non
-  cancellate: `CLAIM 005` (evidence boundary), changelog `WM_v4.0`, dossier PMID 30290271,
+  deleted: `CLAIM 005` (evidence boundary), changelog `WM_v4.0`, dossier PMID 30290271,
   session evaluation 2026-08-06, e `DL-MECH-072` sopra. Morte precoce → confermata di prima
   mano; epilettogenesi → non in questo paper.
-- **Debito:** `FT-042` (PMID 19500159) e `FT-041` (PMID 17803050) passano da "primari del
-  modello ratto" a **terminale effettivo di una premessa oggi attribuita a un paper murino**.
-  Nessun nuovo debito aperto: 22 delle 28 referenze sono già nello stato strutturato e le
+- **Debt:** `FT-042` (PMID 19500159) and `FT-041` (PMID 17803050) move from "primaries of the
+  rat model" to **effective terminal of a premise now attributed to a murine paper**.
+  No new debt opened: 22 of the 28 references are already in the structured state and the
   due che contano erano già in coda.
-- **Esperimento discriminante:** nessuno serve per questa correzione — è una questione di
+- **Esperimento discriminante:** none is needed for this correction — it is a question of
   attribuzione, risolvibile solo leggendo `FT-042`/`FT-041`. **Interconnessioni:**
   `DL-MECH-072` · `DL-MECH-074` · `CLAIM 005` · `FT-041` · `FT-042` · `FT-043`.
 
@@ -2086,38 +2086,38 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   `FTR-20260806-19936220-01`.
 - **DATO — crisi metabolica sistemica a P18:** glucosio 143.5 vs 250.6 mg/dL (`p=0.000131`);
   bicarbonato totale 14.50±3.5 vs 21.67 mEq/L (`p=0.006227`); BUN 37.25 vs 17.67 mg/dL
-  (`p=0.01086`); calcio 10.18 vs 11.13 mg/dL (`p=0.000385`); WBC 4.2 vs 9.45 ×10³/µL
+  (`p=0.01086`); calcium 10.18 vs 11.13 mg/dL (`p=0.000385`); WBC 4.2 vs 9.45 ×10³/µL
   (`n=2/gruppo`, non testato); 3% di eritrociti nucleati in 1 KO su 2. Più atrofia splenica
-  (0.21% vs 0.53% del peso corporeo, `p=0.0015`) con ipocellularità della polpa rossa e
-  corticale timica assottigliata.
+  (0.21% vs 0.53% of body weight, `p=0.0015`) with hypocellularity of the red pulp and
+  thinned thymic cortex.
 - **INFERENZA — perché conta oltre questo paper:** ipoglicemia e acidosi metabolica alterano
   di per sé espressione dei marcatori interneuronali, reattività gliale e soglia convulsiva.
   Qualunque fenotipo ippocampale misurato in un null **sistemico** a 2–3 settimane è misurato
   in un animale simultaneamente ipoglicemico, acidotico, uremico e anemico. Questo non
-  confuta quei fenotipi: rende **impossibile per design** separare la perdita neuronale
-  cell-autonoma di Wwox dal danno metabolico secondario. È esattamente il divario che
+  refutes those phenotypes: it makes it **impossible by design** to separate cell-autonomous
+  neuronal loss of Wwox from secondary metabolic damage. It is exactly the gap that
   l'allele condizionale generato in questo paper è stato costruito per chiudere.
 - 🔴 **CORREZIONE — peso del cervello letto al contrario:** Table 2 dà assoluto 0.390 → 0.356 g
   (−8.7%) e relativo 5.0% → **8.5%** del peso corporeo (`p=0.0003`). La significatività è sul
   **relativo** ed è guidata dal denominatore crollato. È **brain sparing** in cachessia, non
-  crescita cerebrale. Importare "increased brain weight in KO mice" senza il rapporto inverte
+  brain growth. Importing "increased brain weight in KO mice" without the ratio inverts
   la biologia.
-- **DATO — l'ipotesi degli autori, e cosa ne è stato:** il paper propone l'acidosi tubulare
+- **DATO — the authors' hypothesis, and what became of it:** the paper proposes tubular acidosis
   renale come causa di morte (`we hypothesize`, `we speculate`), sostenuta dall'espressione
-  di Wwox nei tubuli contorti distali (Fig. 6). Densità di campo misurata 2026-08-06: la query
+  of Wwox in the distal convoluted tubules (Fig. 6). Field density measured 2026-08-06: the query
   `WWOX AND ("metabolic acidosis" OR "renal tubular acidosis")` restituisce **esattamente un
-  record — questo paper**. `WWOX AND hematopoiesis` → 3 (uno è questo); `WWOX AND "bone
+  record — this paper**. `WWOX AND hematopoiesis` → 3 (one is this); `WWOX AND "bone
   mineralization"` → 1 (questo). `WWOX AND osteosarcoma` → 28. In diciassette anni nessuno,
-  autori compresi, ha testato il meccanismo che il paper propone per la letalità.
+  authors included, has tested the mechanism that the paper proposes for the lethality.
 - **TENSION — osteosarcoma, conflitto esplicito e irrisolto:** 9 KO per necroscopia completa,
   raggi X, istopatologia multiorgano e microCT → **zero** lesioni neoplastiche. Aqeilan 2007
   (PMID 17360458) riporta 4/13 (31%) con lesioni periostali compatibili con osteosarcoma.
   Secondo conflitto: attività osteoclastica superiore in Aqeilan **senza quantificazione**,
   nessuna differenza qui **con** quantificazione. Gli autori chiudono con *"The reason(s) for
   the discrepancies between studies remain to be determined."* → `conflicting evidence`, non
-  biologia risolta.
+  resolved biology.
 - **Esperimento discriminante:** delezione condizionale ristretta al sistema nervoso con
-  l'allele `Wwox^flox` già validato qui, con chimica del sangue misurata in parallelo, per
+  the `Wwox^flox` allele already validated here, with blood chemistry measured in parallel, for
   separare Wwox neuronale cell-autonomo da acidosi/ipoglicemia sistemica. Il reagente esiste
   dal 2009 e, per le densità sopra, è largamente inutilizzato in questa direzione.
 - **Interconnessioni:** `DL-MECH-072` · `DL-MECH-073` · `CLAIM 005` · `FT-043`.
@@ -2126,9 +2126,9 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
 - **Status:** open · **Tag epistemico:** `DATO` (come resoconto della letteratura fatto dal
   terminale) + `CORREZIONE` di attribuzione.
 - **Fonte:** Suzuki et al. 2009, *Genes Brain Behav* 8:650–660 — PMID **19500159**, DOI
-  `10.1111/j.1601-183X.2009.00502.x`, nessun PMCID; undici pagine, otto figure, due tabelle e
+  `10.1111/j.1601-183X.2009.00502.x`, no PMCID; eleven pages, eight figures, two tables and
   referenze lette integralmente; receipt `FTR-20260806-19500159-01`, manifest con 30 locator
-  verificati. Full text ottenuto dall'operatore per via istituzionale dopo il rifiuto di otto
+  verified. Full text obtained by the operator through an institutional route after the refusal of eight
   tier automatici.
 - 🔴 **DATO — il terminale afferma l'opposto della premessa, quattro volte:** *"Although
   neither epileptic seizures nor abnormal behavior has been reported in Wwox KO (knockout)
@@ -2141,22 +2141,22 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
 - **Catena completa, ora chiusa:** PMID 30290271 *"this model develops epileptogenesis"* →
   cita PMID 19936220, che **non lo misura** → cita PMID 19500159, che **lo nega per il topo**.
   Due salti di citazione hanno trasformato un negativo esplicito su un **ratto** in
-  un'asserzione positiva su un **topo**.
-- **DATO — il fenotipo del ratto è invece solido:** 19/20 (95%) con almeno una crisi
+  a positive assertion about a **mouse**.
+- **DATO — the rat phenotype is instead solid:** 19/20 (95%) with at least one seizure
   audiogena su tre prove; 30/50 (60%) crisi spontanee nella progenie backcross; 0/14 nei
   controlli normali; latenza che si accorcia 56±24 → 36±4 → 25±3 s (progressione
   kindling-like); spike interictali ~10 Hz in **tutti** i mutanti non stimolati, occipitali >
-  frontali, assenti nei normali (`n=5`); vacuoli extracellulari nell'ippocampo di 9/9 affetti
+  frontal, absent in normals (`n=5`); extracellular vacuoles in the hippocampus of 9/9 affected
   e nell'amigdala di 6, contro 0/10 normali.
 - 🔴 **Restrizione visibile solo nella figura:** la didascalia della Fig. 6 specifica *"21- to
-  33-day-old lde/lde **females**"*. Il 95% di titolo è una coorte **solo femminile**. Né i
+  33-day-old lde/lde **females**"*. The 95% headline is a **female-only** cohort. Neither the
   Results né l'abstract lo dicono.
 - 🔴 **Didascalia della Fig. 1 sbagliata:** il titolo assegna normal a (a, b) e affetti a
   (c, d); l'immagine mostra a e c puliti, b e d vacuolati. Chi legge la didascalia senza
-  guardare l'immagine inverte quale ippocampo è malato. È esattamente la classe di difetto per
-  cui esiste il valore di copertura `captions_only`.
+  looking at the image inverts which hippocampus is diseased. It is exactly the class of defect for
+  which the coverage value `captions_only` exists.
 - **CORREZIONE — classe allelica, precisata:** avevo registrato da PMID 19936220 che l'allele
-  del ratto è "un frameshift C-terminale, **non un null**". Fedele alla descrizione di
+  of the rat is "a C-terminal frameshift, **not a null**". Faithful to the description of
   Ludes-Meyers, ma incompleto. Qui è misurato: mRNA **normale** (Fig. 4), proteina **assente**
   — né 47 né 42 kDa in testicolo e ippocampo `lde/lde` (Fig. 5) — con il controllo che rende
   la conclusione ammissibile: *"The Wwox epitope bound by the anti-Wwox antibody used in this
@@ -2165,35 +2165,35 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   **Formulazione corretta:** strutturalmente frameshift C-terminale, funzionalmente null a
   livello proteico nei due tessuti saggiati. Le due metà viaggiano insieme.
 - 🔴 **PREMISE: DEFAULT_FROM_TEXTBOOK nel terminale stesso:** *"may lead to the aberrant
-  conformation of them, **as degenerated by ubiquitin proteasome system**"*. Nessun saggio di
+  conformation of them, **as degenerated by ubiquitin proteasome system**"*. No assay of
   turnover, nessun inibitore, nessuna determinazione di via in tutto il paper. È lo stesso
-  default "misfolded → proteasoma" che il caso del 2026-07-12 ha già falsificato per un altro
+  default "misfolded → proteasome" that the case of 2026-07-12 has already falsified for another
   allele WWOX, dove il turnover passava per una via lisosomiale HSC70-associata e non
   rispondeva a MG-132. **`REVIVAL_TRIGGER`:** un chase con cicloesimide più inibitori
-  proteasomali versus lisosomiali/CMA sulla proteina lde chiude la questione.
-- **DATO — differenza di sopravvivenza:** Table 2 dà 2–3 settimane per il KO murino contro
-  **3–12 settimane** per `lde/lde`. È la base materiale della spiegazione degli autori — i
+  proteasomal versus lysosomal/CMA on the lde protein settles the question.
+- **DATO — survival difference:** Table 2 gives 2–3 weeks for the murine KO against
+  **3–12 weeks** for `lde/lde`. It is the material basis of the authors' explanation — the
   topi potrebbero morire prima di poter convulsionare — **testabile e mai testata in
-  diciassette anni**.
+  seventeen years**.
 - **Densità di campo:** `Wwox AND audiogenic` → **2 record**; `Wwox AND "lethal dwarfism"` →
-  **2**. In entrambi i casi la coppia è questo paper e `FT-041`, dallo stesso laboratorio,
-  **mai replicati indipendentemente**. Nota a favore: il laboratorio non è un gruppo WWOX (43
-  record, 2 su Wwox) e il fenotipo epilettico fu osservato **prima** che il gene fosse noto,
-  quindi non può essere un gruppo WWOX-motivato che trova un risultato WWOX-forma.
-- **Esperimento discriminante:** EEG longitudinale in topi Wwox-null **prima** della morte,
+  **2**. In both cases the pair is this paper and `FT-041`, from the same laboratory,
+  **never independently replicated**. Note in favour: the laboratory is not a WWOX group (43
+  records, 2 on Wwox) and the epileptic phenotype was observed **before** the gene was known,
+  so it cannot be a WWOX-motivated group finding a WWOX-shaped result.
+- **Esperimento discriminante:** longitudinal EEG in Wwox-null mice **before** death,
   con stimolazione audiogena, per distinguere "il topo non convulsiona" da "il topo muore
-  prima di convulsionare". Il reagente condizionale di PMID 19936220 permette inoltre di
+  before convulsing". The conditional reagent of PMID 19936220 moreover makes it possible to
   prolungare la sopravvivenza deletendo solo nel sistema nervoso.
 - **Interconnessioni:** `DL-MECH-072` · `DL-MECH-073` · `DL-MECH-076` · `CLAIM 005` ·
   `FT-041` · `FT-042` · `FT-043`.
-- 🔵 **Rettifica append-only, 2026-09-27 (Scientist, wave-2 `m002`, Mirror di `BATCH_20260927_002`, follow-up 2):** il titolo *«Il terminale dichiara che i topi Wwox-null NON hanno epilessia»* resta vero **come resoconto di ciò che PMID 19500159 scrive**, ma non come stato della letteratura murina: quel terminale è un'indagine su lavori murini nessuno dei quali registrava crisi. Mallaret 2014 (PMID 24369382, [[paper_registry_current#PAPER 042]], `FTR-20260913-24369382-01`) riporta di prima mano, nel null costitutivo della stessa linea Aldaz, crisi spontanee a ∼2 settimane e crisi audiogene (*«three of eight»* a 16 giorni; i quattro sopravvissuti a 20 giorni secondo i Results, tre secondo la legenda della Fig. 4), contro 0/8 wild type; comportamentale, non scorato, senza EEG. La **differenza di sopravvivenza** sopra (*«2–3 settimane per il KO murino»*, dalla Table 2 del terminale) è superata: Mallaret scrive *«a short lifespan of only 3 to 4 weeks maximum»* e i suoi topi convulsionano **dentro** quella vita, quindi *«i topi potrebbero morire prima di poter convulsionare … mai testata»* non vale più. **L'esperimento discriminante** è superato nella sua metà audiogena — la stimolazione audiogena del topo è stata fatta e il topo convulsiona; resta aperta la sola metà **elettrografica** (nessun EEG di una crisi audiogena murina) e la **progressione kindling-like**, documentata solo nel ratto. **Non cambia:** il fenotipo del ratto, la classe allelica `lde`, il default proteasomale, e il divieto di asserire **epilettogenesi** come processo misurato ([[claim_registry_current#CLAIM 005]]). Canonico: [[claim_registry_current#CLAIM 037]] (WM_v6.0); rigetto collegato: `DIS-011` (ri-audit 2026-09-27).
+- 🔵 **Append-only correction, 2026-09-27 (Scientist, wave-2 `m002`, Mirror of `BATCH_20260927_002`, follow-up 2):** the title *«The terminal declares that Wwox-null mice do NOT have epilepsy»* remains true **as an account of what PMID 19500159 writes**, but not as the state of the murine literature: that terminal is a survey of murine papers none of which recorded seizures. Mallaret 2014 (PMID 24369382, [[paper_registry_current#PAPER 042]], `FTR-20260913-24369382-01`) reports first-hand, in the constitutive null of the same Aldaz line, spontaneous seizures at ∼2 weeks and audiogenic seizures (*«three of eight»* at 16 days; the four survivors at 20 days according to the Results, three according to the Fig. 4 legend), against 0/8 wild type; behavioural, not scored, without EEG. The **survival difference** above (*«2–3 weeks for the murine KO»*, from Table 2 of the terminal) is superseded: Mallaret writes *«a short lifespan of only 3 to 4 weeks maximum»* and his mice convulse **within** that lifespan, so *«the mice might die before being able to convulse … never tested»* no longer holds. **The discriminating experiment** is superseded in its audiogenic half — audiogenic stimulation of the mouse has been done and the mouse convulses; only the **electrographic** half remains open (no EEG of a murine audiogenic seizure) and the **kindling-like progression**, documented only in the rat. **Unchanged:** the rat phenotype, the allelic class `lde`, the proteasomal default, and the prohibition on asserting **epileptogenesis** as a measured process ([[claim_registry_current#CLAIM 005]]). Canonical: [[claim_registry_current#CLAIM 037]] (WM_v6.0); linked rejection: `DIS-011` (re-audit 2026-09-27).
 
 ### DL-MECH-076 — "Clearly excluded": l'esclusione della causa metabolica sistemica nel ratto poggia su una fonte non letta il cui abstract la contraddice in parte
 - **Status:** open · **Tag epistemico:** `INFERENZA` contestata. **Non risolvibile senza
   `FT-041`.**
 - **Fonti:** PMID **19500159** (letto, `FTR-20260806-19500159-01`) e PMID **17803050**
   (`FT-041`, **NON letto** — il 2026-08-06 l'operatore ne ha fornito il **solo abstract**).
-- **Il contesto:** il 2026-08-06 `DL-MECH-074` ha stabilito, da PMID 19936220, che il null
+- **The context:** on 2026-08-06 `DL-MECH-074` established, from PMID 19936220, that the null
   **murino** sistemico a P18 è metabolicamente scompensato — ipoglicemia, acidosi, uremia,
   ipocalcemia, leucopenia, anemia — un confondente misurato per qualunque fenotipo cerebrale
   in quella finestra.
@@ -2203,56 +2203,56 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   abnormal excitabilities are resulted from a systemic metabolic disorder"*. Se reggesse, i
   due roditori formerebbero una dissociazione naturale pulita: **crisi senza crisi metabolica**
   (ratto) contro **crisi metabolica senza crisi** (topo).
-- 🔴 **La tensione:** l'intera affermazione è citata a `FT-041`, non letto. Il suo abstract
+- 🔴 **The tension:** the whole statement is cited to `FT-041`, unread. Its abstract
   riporta che i ratti mutanti *"had significantly increased concentrations of plasma **urea
   nitrogen, creatinine, and inorganic phosphate**"*. Non sono costituenti sierici normali: è
-  una **firma di compromissione renale** — la stessa misurata nel topo null (BUN 37.25 vs
-  17.67 mg/dL) e la stessa che Ludes-Meyers 2009 annotava esplicitamente come *coerente tra le
+  a **signature of renal impairment** — the same one measured in the null mouse (BUN 37.25 vs
+  17.67 mg/dL) and the same one that Ludes-Meyers 2009 explicitly noted as *consistent among the
   due specie*.
-- **Precisione necessaria:** le due affermazioni non sono strettamente contraddittorie —
+- **Necessary precision:** the two statements are not strictly contradictory —
   l'elenco del 2009 è proteine/glucosio/colesterolo/elettroliti/calcio, mentre le anomalie del
-  2007 sono BUN/creatinina/fosfato. **Ma "clearly excluded" fa un lavoro che la sua stessa
+  2007 are BUN/creatinine/phosphate. **But "clearly excluded" does a job that its own
   fonte non autorizza.** Un ratto con urea e creatinina elevate ha una derangement sistemica;
   se basti a guidare l'ipereccitabilità è una domanda aperta, non esclusa.
 - **Convergenza che rafforza il segnale renale:** firma renale nel topo (`DL-MECH-074`,
   misurata), nel ratto (abstract di `FT-041`), e notata come conservata da Ludes-Meyers. La
   query `WWOX AND ("metabolic acidosis" OR "renal tubular acidosis")` restituisce **un solo
-  record** e nessuno ha mai testato l'ipotesi. Il rene continua a comparire e nessuno lo
+  record** and nobody has ever tested the hypothesis. The kidney keeps appearing and nobody
   guarda.
-- **Un abstract non è una lettura.** Questa voce registra la tensione, non la risolve, e non
-  cancella il debito di `FT-041`.
+- **An abstract is not a reading.** This entry records the tension, does not resolve it, and does not
+  cancel the debt of `FT-041`.
 - **Esperimento discriminante / azione:** ottenere `FT-041` e leggere la sua tabella di
-  chimica ematica. È la singola azione con il rapporto valore/costo più alto oggi disponibile.
+  blood chemistry. It is the single action with the highest value/cost ratio available today.
 - **Interconnessioni:** `DL-MECH-073` · `DL-MECH-074` · `DL-MECH-075` · `FT-041` · `FT-042`.
 - **RISOLTO 2026-08-06:** `FT-041` letto integralmente (`FTR-20260806-17803050-01`). Verdetto
   diviso: il **contrasto specifico** con il topo è confermato (glucosio, calcio, elettroliti
-  normali nel ratto), ma **"clearly excluded" è sovradimensionato** — BUN ~3.2–3.5× e
+  normal in the rat), but **"clearly excluded" is oversized** — BUN ~3.2–3.5× and
   creatinina significativamente aumentati. Vedi `DL-MECH-077`. E una seconda affermazione di
   `FT-042` è **refutata dalla sua stessa fonte**: vedi `DL-MECH-078`.
 
 ### DL-MECH-077 — Il ratto è uremico senza essere ipoglicemico: il confondente non si esclude, si sposta — e gli autori offrono una spiegazione che nessuno ha mai testato
 - **Status:** open · **Tag epistemico:** `DATO` (le misure) + `IPOTESI` (le due spiegazioni
-  concorrenti).
+  competing).
 - **Fonte:** Suzuki, Takenaka, Suzuki 2007, *Comparative Medicine* 57(4):360–369 — PMID
-  **17803050**, **nessun DOI, nessun PMCID**; dieci pagine, sei figure, tre tabelle e 35
+  **17803050**, **no DOI, no PMCID**; ten pages, six figures, three tables and 35
   referenze lette integralmente; receipt `FTR-20260806-17803050-01`, manifest con 32 locator
   verificati. Full text ottenuto dall'operatore dopo il rifiuto di ogni aggregatore.
 - **DATO — Table 2, `n=4` normali e `5` mutanti per sesso:** BUN 12.6 → **40.3** mg/ml (♀,
-  `P<0.05`) e 10.1 → **35.6** (♂, `P<0.01`); creatinina 0.48 → **0.64** (♀, `P<0.01`) e 0.45 →
+  `P<0.05`) and 10.1 → **35.6** (♂, `P<0.01`); creatinine 0.48 → **0.64** (♀, `P<0.01`) and 0.45 →
   **0.58** (♂, `P<0.01`); fosfato inorganico significativo solo nelle femmine. **Glucosio,
   calcio, Na⁺, K⁺, Cl⁻ e trigliceridi: tutti non significativi.**
-- **VERDETTO sulla tensione di `DL-MECH-076`, diviso:** il **contrasto specifico** che
+- **VERDICT on the tension of `DL-MECH-076`, split:** the **specific contrast** that
   `FT-042` traccia col topo è **confermato** — il ratto non ha ipoglicemia, ipocalcemia né
-  squilibrio elettrolitico, che sono invece il profilo del null murino. Ma la frase
+  electrolyte imbalance, which are instead the profile of the murine null. But the sentence
   *"**Normal levels of serum constituents** clearly excluded the possibility that these
   abnormal excitabilities are resulted from a systemic metabolic disorder"* è **falsa come
   affermazione generale**: BUN triplo e creatinina elevata non sono livelli normali. Il ratto
-  è **uremico senza essere ipoglicemico**. Il confondente sistemico non è escluso: è di natura
+  is **uraemic without being hypoglycaemic**. The systemic confounder is not excluded: it is of a nature
   diversa da quella del topo.
-- 🔴 **IPOTESI CONCORRENTE MAI TESTATA — la scoperta che questa lettura porta:** gli autori
+- 🔴 **IPOTESI CONCORRENTE MAI TESTATA — the discovery that this reading brings:** the authors
   scrivono *"Alternatively, the increases in plasma BUN and CRE may be related to the
   **increased production** of these compounds"* e *"the production of urea-nitrogen and
-  creatinine may be increased due to **hypercatabolism and muscle disruption**"*, con
+  creatinine may be increased due to **hypercatabolism and muscle disruption**"*, with
   precedente nominato: il ceppo **SER** ha BUN elevato insieme a ritardo di crescita e crisi
   motorie. **Questo compete direttamente con l'ipotesi di acidosi tubulare renale che PMID
   19936220 ha costruito per il topo sullo stesso marcatore** — e quel paper non l'ha mai
@@ -2263,10 +2263,10 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   identify any manifestations of proteinuria and anemia"*; e la cautela degli autori *"if
   renal excretive function is reduced in the mutant rats, the degree of dysfunction may not be
   severe"*. Da confrontare col topo, dove PMID 19936220 trovò invece anemia (3% NRBC in 1 di 2).
-- **Densità di campo 2026-08-06:** `WWOX AND ("blood urea nitrogen" OR creatinine)` → **1**
+- **Field density 2026-08-06:** `WWOX AND ("blood urea nitrogen" OR creatinine)` → **1**
   record. `WWOX AND (hypercatabolism OR "muscle disruption")` → **0**. Il BUN elevato è ora
-  documentato di prima mano in **tre** luoghi — topo null, questo ratto, e la citazione
-  incrociata fra i due — con **tre spiegazioni implicite diverse e zero follow-up**.
+  documented first-hand in **three** places — null mouse, this rat, and the cross
+  citation between the two — with **three different implicit explanations and zero follow-up**.
 - **Esperimento discriminante:** gli autori lo nominano e spiegano perché non l'hanno fatto —
   test di clearance renale, impraticabile perché nanismo e letalità rendono difficile
   raccogliere urina. Nel topo servirebbe in parallelo creatina-chinasi e massa muscolare per
@@ -2280,100 +2280,100 @@ numero che era presentato come misura, e uno rafforza il meccanismo. Locator:
   dwarfism with retarded bone growth in lde/lde rats may be related, at least in part, to
   **lower levels of pituitary growth hormone** (Suzuki et al. 2007)"*. Ma PMID 17803050 —
   la fonte citata — dice il contrario nel corpo: *"although the plasma GH level was slightly
-  lower in mutant than in normal rats, **the difference was not significant**"*, e conclude
+  lower in mutant than in normal rats, **the difference was not significant**"*, and concludes
   *"suggesting that the severe type of dwarfism observed in lde/lde rats **cannot be explained
   solely by low levels of plasma GH**"*. Le cellule GH-positive sono presenti e il GH ha peso
   molecolare normale.
 - 🔴 **Da dove nasce l'errore — ed è il punto:** l'**abstract** di PMID 17803050 scrive *"as
   well as decreased concentrations of plasma growth hormone"*, **senza qualificazione**,
   mentre il corpo la dichiara non significativa. **L'abstract sovradichiara il proprio corpo**,
-  e il paper del 2009 ha citato la versione dell'abstract. Verificato meccanicamente: quella
+  and the 2009 paper cited the abstract's version. Verified mechanically: that
   frase risolve sulla superficie *abstract* e non sul *body* dell'artefatto.
-- **Perché conta per il metodo, non solo per il fatto:** il 2026-08-06 l'operatore ha fornito
-  esattamente quell'abstract e la sessione ha rifiutato di trattarlo come lettura. Se lo avesse
-  accettato, **"GH ridotto" sarebbe entrato nel modello come dato, e non lo è.** È la
-  dimostrazione più pulita possibile della regola *un abstract non è una lettura*, e la terza
+- **Why it matters for the method, not only for the fact:** on 2026-08-06 the operator supplied
+  exactly that abstract and the session refused to treat it as a reading. Had it
+  accepted it, **"reduced GH" would have entered the model as a datum, and it is not.** It is the
+  cleanest possible demonstration of the rule *an abstract is not a reading*, and the third
   istanza in giornata di `IMPORTED_PREMISE_ATTRIBUTION_GATE` — la prima in cui la
   sovradichiarazione nasce **dentro l'abstract della fonte** anziché nel paper citante.
-- **DATO — cosa resta non spiegato:** il nanismo *lde* non ha causa nota. Non è GH, non è
-  recettore del GH (gli autori argomentano che un GH plasmatico non elevato esclude il modello
+- **DATO — what remains unexplained:** *lde* dwarfism has no known cause. It is not GH, it is not
+  GH receptor (the authors argue that a non-elevated plasma GH rules out the model
   Laron), e la crescita cerebrale relativa raddoppiata è dichiarata GH-indipendente. Densità di
   campo: `WWOX AND "growth hormone"` → **0** record.
-- **DATO collaterale — l'atassia:** 95% dei mutanti, 0% dei normali, e **non cerebellare**
+- **DATO collateral — ataxia:** 95% of mutants, 0% of normals, and **non-cerebellar**
   (*"we did not detect any marked pathologic changes in the cerebella"*). È il fenotipo più
   penetrante dell'intero modello *lde*, più delle crisi (34%), e la letteratura a valle non lo
   porta affatto.
 - **Interconnessioni:** `DL-MECH-075` · `DL-MECH-076` · `DL-MECH-077` · `FT-041` · `FT-042`.
 
 ### DL-METH-079 — Un **titolo** che afferma il contrario del proprio paper, e viaggia più lontano di qualunque altra superficie
-- **Status:** open · **Tag epistemico:** `CORREZIONE` di attribuzione a livello di **titolo**, non di claim.
+- **Status:** open · **Tag epistemico:** `CORREZIONE` of attribution at the level of the **title**, not of the claim.
 - **Fonte:** PMID **38182577** (Akkawi 2024, *Cell Death Dis*; letto integralmente, `FTR-20260810-38182577-01`, manifest strict PASS 22 locator).
-- 🔴 **Il fatto:** il titolo pubblicato è *"WWOX **promotes** osteosarcoma development via **upregulation** of Myc"*. Letto alla lettera afferma che WWOX promuove il tumore e alza MYC. Il paper dimostra l'opposto su **tre** superfici concordi: il corpo (*"depletion of WWOX results in Myc upregulation as an early event"*), la didascalia della propria Figura 6 (*"WWOX expression is inversely correlated with c-Myc in OS"*) e l'**abstract**, che è corretto e coerente. La lettura intesa è *"WWOX **[loss]** promotes…"*. L'errata PMID 38355659 corregge un nome d'autore e **non tocca il titolo**.
-- 🔴 **Perché è un reperto di metodo e non di biologia:** il titolo è l'artefatto che viaggia più lontano. Sta in PubMed, nel TSV `NOT_EVIDENCE` del corpus, nelle liste di citazione, e **stava nella tabella di triage consegnata dalla sessione fornitore il 2026-08-10** come "WWOX promuove l'osteosarcoma via Myc". Un modello costruito leggendo titoli registra **WWOX come oncogene nell'osso** — cioè l'inverso della sua funzione. È la dimostrazione concreta della **regola 4** (`grep`/keyword vietati come metodo d'analisi) e del perché il corpus di abstract è `NOT_EVIDENCE`: qui nemmeno l'abstract sbaglia, sbaglia solo il titolo, e nessuna quantità di triage sui metadati poteva accorgersene.
-- **DATO — la direzione, che è quella giusta:** WWOX↓ → MYC↑, misurata in quattro modi indipendenti nel paper (RNA-seq DKO vs SKO; qPCR; ChIP-Seq di MYC sui promotori; e correlazione inversa WWOX/MYC in osteosarcoma umano TCGA TARGET GTEx, P<0,001). **Stessa direzione** di PMID 29724996 nel fegato, letto lo stesso giorno. **Nessun conflitto cross-tissue: WWOX sopprime MYC in entrambi i tessuti.**
+- 🔴 **The fact:** the published title is *"WWOX **promotes** osteosarcoma development via **upregulation** of Myc"*. Read literally it asserts that WWOX promotes the tumour and raises MYC. The paper demonstrates the opposite on **three** concordant surfaces: the body (*"depletion of WWOX results in Myc upregulation as an early event"*), the legend of its own Figure 6 (*"WWOX expression is inversely correlated with c-Myc in OS"*) and the **abstract**, which is correct and coherent. The intended reading is *"WWOX **[loss]** promotes…"*. The erratum PMID 38355659 corrects an author name and **does not touch the title**.
+- 🔴 **Why it is a finding of method and not of biology:** the title is the artefact that travels farthest. It sits in PubMed, in the `NOT_EVIDENCE` TSV of the corpus, in citation lists, and **it was in the triage table handed over by the supplier session on 2026-08-10** as "WWOX promotes osteosarcoma via Myc". A model built by reading titles records **WWOX as an oncogene in bone** — that is, the inverse of its function. It is the concrete demonstration of **rule 4** (`grep`/keyword forbidden as an analysis method) and of why the abstract corpus is `NOT_EVIDENCE`: here not even the abstract is wrong, only the title is, and no amount of metadata triage could have noticed.
+- **DATO — the direction, which is the right one:** WWOX↓ → MYC↑, measured in four independent ways in the paper (RNA-seq DKO vs SKO; qPCR; ChIP-Seq of MYC on promoters; and inverse WWOX/MYC correlation in human osteosarcoma TCGA TARGET GTEx, P<0.001). **Same direction** as PMID 29724996 in the liver, read the same day. **No cross-tissue conflict: WWOX suppresses MYC in both tissues.**
 - 🔵 **Rettifica append-only, 2026-09-28 (task `a1-residue-repairs`) — la generalizzazione cross-tessuto va portata con la sua condizione, che qui manca.** La frase qui sopra è **priva del suo limite**: nel lavoro epatico (PMID 29724996) la concordanza è **dipendente dal carcinogeno**. Senza DEN, **MYC non porta marca di significatività e si muovono soltanto JUN e FOS** — locator su `main`: `fulltext_dossiers/PMID29724996.md:136` (*«E MYC, lì, non è marcato: **senza carcinogeno si muovono solo JUN e FOS**»*) e `deepdive_manifests/PMID29724996.json` `entries[31]` (snippet *«MYC ~1.05 -> ~1.78 with NO mark»*). 🔴 **Formulazione corretta: la concordanza cross-tessuto vale per la DIREZIONE e non per la CONDIZIONE.** *«Nessun conflitto cross-tissue»* resta vero della direzione; non è dimostrato in fegato carcinogeno-libero. Il dato di questa voce (osteosarcoma, quattro misure indipendenti) **non cambia**; cambia il perimetro della frase di trasferimento. Provenienza: la qualificazione era in un solo record del set decisione-A1 (`git show 06ee25a2e80ee61c8c7fd888bfbb51b6fc09f1d9:disease-models/wwox/research/comparison_notes/2026-09-12_PMID29724996_comparison_REPAIRED.md` § R7) e **il suo successore V4 non la nomina**, per cui non è viaggiata con la lettura: è esattamente la classe di residuo che il censimento § 8 descrive — un reperto il cui bersaglio non era un artefatto recuperato. **Nessun altro contenuto di questa voce è modificato.**
-- ⚠️ **Limite da portare con il dato:** la "restoration" di WWOX in Fig 6G è una **sovraespressione 9×** che porta MYC a 0,4, cioè *sotto* la baseline SKO; e il divario proteico DKO/SKO è **1,4×** contro **4,7×** di mRNA, non riconciliato dal paper. Il livello fisiologico di WWOX non è stato testato.
-- **REVIVAL_TRIGGER per la classe di errore:** ogni volta che una sessione ordina o cita un paper del corpus **a partire dal titolo**, quel titolo va considerato non verificato finché il corpo non è aperto. Un titolo non è un abstract e non è una lettura.
+- ⚠️ **Limit to carry with the datum:** the "restoration" of WWOX in Fig 6G is a **9× overexpression** that brings MYC to 0.4, that is *below* the SKO baseline; and the DKO/SKO protein gap is **1.4×** against **4.7×** of mRNA, not reconciled by the paper. The physiological level of WWOX was not tested.
+- **REVIVAL_TRIGGER for the error class:** every time a session orders or cites a paper of the corpus **starting from the title**, that title must be considered unverified until the body is opened. A title is not an abstract and is not a reading.
 - **Interconnessioni:** `DL-MECH-078` · `IMPORTED_PREMISE_ATTRIBUTION_GATE` · regola 4 in [[gold_is_in_the_details]].
 
 ### DL-THER-080 — Simvastatina→MCM7 in osteosarcoma *Wwox/Trp53*-null: seme di repurposing, con i suoi limiti attaccati
 - **Status:** open · **Tag epistemico:** `IPOTESI` / seme di repurposing. **Non** un candidato terapeutico.
 - **Fonte:** PMID **38182577**, Figura 7 (ispezionata a 1975 px).
-- **DATO in vivo:** simvastatina 60 mg/kg per gavage, 10 giorni, su tumori da iniezione di yBM DKO in NOD/SCID: dimensione da ~0,42 a ~0,21 cm³ (`****`), peso da ~0,71 a ~0,55 g (`***`), MCM7 all'IHC da ~0,43 a ~0,30 (`**`).
-- ⚠️ **Tre limiti che il testo non porta, e che il pannello sì:**
-  1. la selettività dichiarata è smentita dalla figura stessa — il testo scrive *"did not affect control BM cells"*, ma in Fig 7C la vitalità del midollo di controllo scende da ~1,05 a ~0,73 a 40 µM: **effetto ridotto, non assente**;
+- **DATO in vivo:** simvastatin 60 mg/kg by gavage, 10 days, on tumours from injection of yBM DKO in NOD/SCID: size from ~0.42 to ~0.21 cm³ (`****`), weight from ~0.71 to ~0.55 g (`***`), MCM7 on IHC from ~0.43 to ~0.30 (`**`).
+- ⚠️ **Three limits that the text does not carry, and that the panel does:**
+  1. the stated selectivity is contradicted by the figure itself — the text writes *"did not affect control BM cells"*, but in Fig 7C the viability of control marrow falls from ~1.05 to ~0.73 at 40 µM: **reduced effect, not absent**;
   2. il trattamento abbassa **sia MCM7 sia c-Myc** (Fig 7B), quindi l'esperimento non separa i due bersagli;
-  3. la maggiore sensibilità del DKO rispetto al SKO (Fig 7E) è affermata **senza alcun test statistico nel pannello** e su due repliche biologiche per gruppo.
-- 🔴 **Perché NON entra in BLOCK-1 oggi:** il bersaglio è MCM7 nell'osso; non esiste in questo paper alcun razionale CNS, nessuna misura di penetrazione della barriera, nessun legame con un genotipo WWOX-DEE. Promuoverlo richiederebbe che la direzione WWOX→MYC sia stabilita *nel cervello* e che il MYC neuronale sia un bersaglio con un readout prossimale — nessuna delle due condizioni è soddisfatta. 🔴 **Caution attached by `CC-20261019-SCIENTIST-A-LIPID-05` (source: PMID 42454491, a 2026 narrative review, read in full, WWOX absent):** statins are named there as sterol-biosynthesis-inhibiting medications, and the review states that after the blood-brain barrier forms the developing brain depends almost entirely on its own sterol synthesis and that cholesterol is needed for myelin growth. Any CNS-directed or paediatric reading of this seed therefore carries a developing-brain sterol question that the source (an osteosarcoma bone paper) never raises; it belongs in the BLOCK-1 screen if the seed is ever promoted. IPOTESI; the review's own epidemiological association rests on its authors' separate database study and is not evidence about statins in any WWOX setting. Not medical advice.
+  3. the greater sensitivity of DKO compared with SKO (Fig 7E) is asserted **without any statistical test in the panel** and on two biological replicates per group.
+- 🔴 **Why it does NOT enter BLOCK-1 today:** the target is MCM7 in bone; this paper contains no CNS rationale, no measurement of barrier penetration, no link to a WWOX-DEE genotype. Promoting it would require that the WWOX→MYC direction be established *in the brain* and that neuronal MYC be a target with a proximal readout — neither condition is met. 🔴 **Caution attached by `CC-20261019-SCIENTIST-A-LIPID-05` (source: PMID 42454491, a 2026 narrative review, read in full, WWOX absent):** statins are named there as sterol-biosynthesis-inhibiting medications, and the review states that after the blood-brain barrier forms the developing brain depends almost entirely on its own sterol synthesis and that cholesterol is needed for myelin growth. Any CNS-directed or paediatric reading of this seed therefore carries a developing-brain sterol question that the source (an osteosarcoma bone paper) never raises; it belongs in the BLOCK-1 screen if the seed is ever promoted. IPOTESI; the review's own epidemiological association rests on its authors' separate database study and is not evidence about statins in any WWOX setting. Not medical advice.
 - **Interconnessioni:** `DL-METH-079` · PMID **29724996** (asse WWOX–proliferazione, `c-Myc` soppresso nel fegato).
 
 ### DL-METH-081 — **Le superfici-titolo si invertono, la scienza no**: seconda occorrenza consecutiva, e adesso è una classe
-- **Status:** open · **Tag epistemico:** `CORREZIONE` di attribuzione a livello di **superficie**, mai di dato.
+- **Status:** open · **Epistemic tag:** `CORREZIONE` of attribution at the **surface** level, never of data.
 - **Fonti:** PMID **38182577** (`DL-METH-079`) e PMID **38499540** (letto, `FTR-20260810-38499540-01`), stesso laboratorio, consecutivi.
-- 🔴 **Il pattern:** in entrambi i paper il **corpo**, i titoli di sezione dei Risultati e — dove esiste — l'**abstract grafico** sono corretti e concordi. A invertirsi è la superficie che fa da titolo:
-  - `38182577`: il **titolo dell'articolo** dice *«WWOX promotes osteosarcoma development via upregulation of Myc»* mentre il paper dimostra che è la **perdita** di WWOX ad alzare MYC;
-  - `38499540`: **tre didascalie di figura su sei**. Fig 2 dice *«redirects the DSB repair to NHEJ»* e il pannello mostra 53BP1 (NHEJ) che **scende** da ~0,123 a ~0,027 (`***`) e RAD51 (HDR) che **sale** da ~0,008 a ~0,052 (`***`). Fig 4 e Fig 5 dicono *«Loss of WWOX…»* su esperimenti di **sovraespressione**, con i pannelli etichettati `EV` vs `WWOX OE` — e la didascalia della Fig 4 si smentisce da sola **undici parole dopo**, scrivendo *«with EV (left) or WWOX OE (right)»*.
-- 🔴 **Perché è un reperto di sistema e non di due paper:** un curatore automatico che ingerisce **titoli e didascalie prima del corpo** — cioè il comportamento normale di un estrattore — registrerebbe su questi due lavori **l'esatto contrario di ciò che dimostrano**. È la dimostrazione più concreta disponibile del perché serve il source-lock verso DisMech, e del perché la **regola 4** vieta grep e keyword come metodo d'analisi. Nessuna quantità di triage sui metadati poteva accorgersene: qui nemmeno gli abstract sbagliano.
-- **DATO di 38499540, direzione corretta:** WWOX presente → NHEJ; WWOX perso → NHEJ compromesso e più HDR. Misurato in vivo (Fig 2A/B) e in vitro (Fig 5E: 53BP1 sale nell'OE, `****`).
-- ⚠️ **Tre limiti che il testo non dichiara:** il reporter SeeSaw **non fa see-saw** — l'HDR sta allo 0,03–0,83% degli eventi, quindi il nullo sull'HDR poggia su una misura al pavimento e solo il NHEJ si muove; il braccio di controllo della sopravvivenza (Fig 1B) porta **due sole marche di censura** e nessun *n* stampato; e il corpo afferma che il danno al DNA non varia mentre Fig 5C stampa `**` **due volte** proprio nella linea dove gli effetti sono massimi.
-- **REVIVAL_TRIGGER:** se un terzo paper dello stesso gruppo mostra la stessa inversione, non è più una classe di errore editoriale ma un problema di produzione da segnalare alla Fondazione, che finanzia il laboratorio.
+- 🔴 **The pattern:** in both papers the **body**, the section titles of the Results and — where it exists — the **graphical abstract** are correct and in agreement. What inverts is the surface that serves as the title:
+  - `38182577`: the **article title** says *«WWOX promotes osteosarcoma development via upregulation of Myc»* while the paper shows that it is the **loss** of WWOX that raises MYC;
+  - `38499540`: **three figure captions out of six**. Fig 2 says *«redirects the DSB repair to NHEJ»* and the panel shows 53BP1 (NHEJ) **falling** from ~0.123 to ~0.027 (`***`) and RAD51 (HDR) **rising** from ~0.008 to ~0.052 (`***`). Fig 4 and Fig 5 say *«Loss of WWOX…»* on **overexpression** experiments, with the panels labelled `EV` vs `WWOX OE` — and the caption of Fig 4 contradicts itself **eleven words later**, writing *«with EV (left) or WWOX OE (right)»*.
+- 🔴 **Why it is a finding about the system and not about two papers:** an automatic curator that ingests **titles and captions before the body** — that is, the normal behaviour of an extractor — would record on these two works **the exact opposite of what they show**. It is the most concrete demonstration available of why the source-lock towards DisMech is needed, and of why **rule 4** forbids grep and keywords as an analysis method. No amount of metadata triage could have noticed it: here not even the abstracts are wrong.
+- **DATO of 38499540, correct direction:** WWOX present → NHEJ; WWOX lost → NHEJ compromised and more HDR. Measured in vivo (Fig 2A/B) and in vitro (Fig 5E: 53BP1 rises in the OE, `****`).
+- ⚠️ **Three limits that the text does not declare:** the SeeSaw reporter **does not see-saw** — HDR sits at 0.03–0.83% of events, so the null on HDR rests on a floor measurement and only NHEJ moves; the survival control arm (Fig 1B) carries **only two censoring marks** and no printed *n*; and the body states that DNA damage does not vary while Fig 5C prints `**` **twice** precisely in the line where the effects are largest.
+- **REVIVAL_TRIGGER:** if a third paper from the same group shows the same inversion, it is no longer a class of editorial error but a production problem to report to the Foundation, which funds the laboratory.
 - **Interconnessioni:** `DL-METH-079` · regola 4 in [[gold_is_in_the_details]] · spec di export/source-lock.
 
 ### DL-METH-082 — **Una coppia è una contraddizione solo se il pannello che falsifica è quello che la frase cita**
-- **Status:** open · **Tag epistemico:** `CORREZIONE` di metodo, applicata retroattivamente a tre manifest già validati.
-- **Origine:** regola proposta da A e verificata dall'orchestratore nell'XML; audit eseguito il 2026-08-10 su tutte le **14 coppie** `text_contradicted_by_panel` esistenti nei manifest di questa sessione (`PMID29724996` 6, `PMID38182577` 4, `PMID38499540` 4).
-- 🔴 **La regola:** una coppia testo↔pannello afferma che *il paper si contraddice*. Quell'affermazione regge solo se il pannello che falsifica è **quello che la frase stessa cita**. Se il lettore ha scelto un altro pannello, l'asimmetria si rovescia: non è la frase smentita dalla propria evidenza, è **un'altra evidenza che la qualifica** — relazione più debole, e da dichiarare come tale. Operativamente: lo snippet del bersaglio è **esteso fino a contenere la citazione dell'autore**, così il collegamento frase→pannello diventa un'asserzione della fonte e non del lettore; ogni entry-pannello porta un `cited_panel_check` che dice se il pannello letto è quello citato.
-- **Esito dell'audit — 12 su 14 passano, 2 declassate.** Le due che non passano sono entrambe in `38182577`, ed è la seconda volta in due giorni che il supplement e poi l'audit correggono le mie coppie sullo stesso paper:
-  - la frase *«significant reduction in Myc levels upon WWOX restoration»* cita **Fig 6D**, io avevo usato **Fig 6G**;
-  - la frase *«low expression of Myc and its targets in SKO yBM»* cita **Fig 6A, B**, io avevo usato **Fig 6C**.
-  Nessuna delle due è stata **ri-puntata**: ri-puntare avrebbe fatto sembrare sane le coppie e cancellato il disallineamento, che è esso stesso il reperto. Sono state declassate a `panel_qualifies_text` con puntatore `qualifies`, campo coniato in anticipo sulla spec esattamente come `panel_text_relation`.
-- 🔴 **Reperto nuovo emerso dall'audit — la citazione di `38182577` punta a un pannello che non contiene l'esperimento.** La frase riporta l'effetto della **ri-espressione di WWOX** su Myc e cita Fig 6D. Fig 6D, per **propria didascalia** (*«D mRNA levels of Myc target genes in DKO and SKO yBM cells»*) e per **propri pixel** (cinque grafici, due sole categorie sull'asse x, `SKO-yBM` e `DKO-yBM`, nessuna corsia `EV`/`OE`), **non contiene alcun braccio di sovraespressione** — e il suo c-Myc va nella direzione **opposta** alla frase, `~4,7×` in **salita** nel doppio knockout (`****`). L'unico pannello con una corsia WWOX OE è **6G**, che la frase non cita. Terza superficie difettosa nello stesso articolo dopo il titolo invertito (`DL-METH-079`): **titolo, e ora puntatore interno**. Il corpo, di nuovo, resta corretto.
-- ⚠️ **Errore mio, dichiarato:** sulla frase *«low expression of Myc… in SKO yBM»* il mio snippet si fermava **prima del comparatore dell'autore** — *«as compared to those in DKO cells»*. Tolto il comparatore, una frase **relativa** sembra assoluta, e la coppia che ci poggiava sopra era una mia costruzione, non un errore del paper. È la stessa forma della calibrazione Iatan segnalata dall'operatore: **una citazione che perde il qualificatore diventa un'affermazione diversa.** Lo snippet ora arriva fino alla citazione.
-- **Sesta coppia di `29724996`, tenuta ma etichettata debole:** *«it continued rising in Wwox ΔHep mice»* **non cita alcuna figura**; la citazione `(Fig. 7a, b )` appartiene alla frase precedente. L'eredità è dichiarata su entrambi i membri invece di restare invisibile. Debole e dichiarata, non scartata.
-- **REVIVAL_TRIGGER:** se il validator adotta `panel_qualifies_text`, le due coppie declassate vanno rilette per stabilire se il disallineamento è un errore di citazione dell'autore (`6D`: dimostrato) o una scelta del lettore (`6C`: sì).
-- **Interconnessioni:** `DL-METH-079` · `DL-METH-081` · `PATTERN_ALREADY_SOLVED_GATE` — l'invariante `surface: figure`/`article_text` e questo `cited_panel_check` sono la stessa disciplina applicata a due livelli, e in entrambi i casi il secondo livello è stato scoperto **dopo** aver applicato il primo.
+- **Status:** open · **Epistemic tag:** `CORREZIONE` of method, applied retroactively to three manifests already validated.
+- **Origine:** rule proposed by A and verified by the orchestrator in the XML; audit run on 2026-08-10 on all **14 pairs** `text_contradicted_by_panel` existing in the manifests of this session (`PMID29724996` 6, `PMID38182577` 4, `PMID38499540` 4).
+- 🔴 **The rule:** a text↔panel pair asserts that *the paper contradicts itself*. That assertion holds only if the panel that falsifies is **the one the sentence itself cites**. If the reader chose another panel, the asymmetry reverses: it is not the sentence refuted by its own evidence, it is **other evidence that qualifies it** — a weaker relation, and one to be declared as such. Operationally: the target's snippet is **extended until it contains the author's citation**, so that the sentence→panel link becomes an assertion of the source and not of the reader; every panel entry carries a `cited_panel_check` that says whether the panel read is the one cited.
+- **Audit outcome — 12 of 14 pass, 2 downgraded.** The two that do not pass are both in `38182577`, and it is the second time in two days that the supplement and then the audit correct my pairs on the same paper:
+  - the sentence *«significant reduction in Myc levels upon WWOX restoration»* cites **Fig 6D**, I had used **Fig 6G**;
+  - the sentence *«low expression of Myc and its targets in SKO yBM»* cites **Fig 6A, B**, I had used **Fig 6C**.
+  Neither of the two was **re-pointed**: re-pointing would have made the pairs look sound and erased the misalignment, which is itself the finding. They were downgraded to `panel_qualifies_text` with pointer `qualifies`, a field coined in advance of the spec exactly like `panel_text_relation`.
+- 🔴 **New finding that emerged from the audit — the citation of `38182577` points to a panel that does not contain the experiment.** The sentence reports the effect of **WWOX re-expression** on Myc and cites Fig 6D. Fig 6D, by **its own caption** (*«D mRNA levels of Myc target genes in DKO and SKO yBM cells»*) and by **its own pixels** (five graphs, only two categories on the x axis, `SKO-yBM` and `DKO-yBM`, no `EV`/`OE` lane), **contains no overexpression arm** — and its c-Myc goes in the direction **opposite** to the sentence, `~4,7×` **rising** in the double knockout (`****`). The only panel with a WWOX OE lane is **6G**, which the sentence does not cite. Third defective surface in the same article after the inverted title (`DL-METH-079`): **title, and now internal pointer**. The body, again, remains correct.
+- ⚠️ **My error, declared:** on the sentence *«low expression of Myc… in SKO yBM»* my snippet stopped **before the author's comparator** — *«as compared to those in DKO cells»*. With the comparator removed, a **relative** sentence looks absolute, and the pair that rested on it was a construction of mine, not an error of the paper. It is the same form as the Iatan calibration flagged by the operator: **a citation that loses the qualifier becomes a different assertion.** The snippet now extends to the citation.
+- **Sixth pair of `29724996`, kept but labelled weak:** *«it continued rising in Wwox ΔHep mice»* **cites no figure**; the citation `(Fig. 7a, b )` belongs to the previous sentence. The inheritance is declared on both members instead of remaining invisible. Weak and declared, not discarded.
+- **REVIVAL_TRIGGER:** if the validator adopts `panel_qualifies_text`, the two downgraded pairs are to be re-read to establish whether the misalignment is a citation error of the author (`6D`: shown) or a choice of the reader (`6C`: yes).
+- **Interconnessioni:** `DL-METH-079` · `DL-METH-081` · `PATTERN_ALREADY_SOLVED_GATE` — the invariant `surface: figure`/`article_text` and this `cited_panel_check` are the same discipline applied at two levels, and in both cases the second level was discovered **after** applying the first.
 
 ### DL-MECH-083 — **La catena K63 su WWOX-K274 lo stabilizza: il default che ci aveva morso, misurato al contrario sul gene stesso**
 - **Status:** open · **Tag epistemico:** `DATO` sul meccanismo in cellule tumorali e MEF; `INFERENZA` per qualunque trasferimento a un genotipo WWOX-DEE.
-- **Fonte:** PMID **25331887** (Abu-Odeh 2014, *PNAS*; letto, `FTR-20260810-25331887-01`, manifest strict PASS 29 locator).
-- 🔴 **Il fatto:** WWOX porta poliubiquitinazione **K63-linked** sulla lisina **K274**, mediata dall'E3 ligasi **ITCH**, e quella catena **non lo degrada — lo conserva e lo sposta**. Il mutante `K274R` ha **emivita più corta** del wild type e non accumula nel nucleo. La ubiquitinazione è qui il segnale di *ingresso nel nucleo* e di *stabilizzazione*, non di distruzione.
-- 🔴 **Perché è un reperto per il sistema e non solo per il paper:** la tabella `DEFAULTS THAT BIT US` del dismissal ledger apre con *polyUb → proteasoma*, il default che il 2026-07-12 aveva prodotto un falso negativo. Qui lo stesso default è misurato al contrario **sulla proteina di cui ci occupiamo**, non su un substrato analogo. **Regola di ri-audit:** ogni rigetto che poggia su «è ubiquitinato, quindi è degradato» va rivisto contro questo dato — e in particolare qualunque ragionamento su turnover, stabilizzazione o rescue di un allele WWOX deve partire dal fatto che almeno una delle sue catene fa il contrario.
-- ⚠️ **Limiti attaccati al dato, tutti dal pannello e non dal testo:** in Fig 6A l'**input** di `K274R` è molto più debole del wild type, quindi il pull-down confronta un'esca abbondante con una scarsa e «lacked ubiquitination» non è separabile da «ce n'era meno» — e il paper stesso dichiara `K274R` meno stabile, il che **peggiora** il confondimento invece di spiegarlo. La discriminazione K63-contro-K48 vive in **Fig S6C**, e il supplementary è **irrecuperabile** (`FT-053`). L'identificazione di K274 e di ITCH **non è un risultato di questo paper**: è importata dal rif. 3 (Abu-Odeh 2014 *JBC*), non letto e accodato — `IMPORTED_PREMISE_ATTRIBUTION_GATE`.
-- **PREMISE_TAG:** `PREMISE: DATO` per la direzione (emivita più corta senza la lisina); `PREMISE: INFERENZA` per il ruolo di K274 come accettore principale, che è misurato con un confondimento di input dichiarato.
-- **REVIVAL_TRIGGER:** se il supplementary o il rif. 3 diventano leggibili, riverificare S6C e la mappatura ITCH→K274 e promuovere o declassare di conseguenza.
+- **Fonte:** PMID **25331887** (Abu-Odeh 2014, *PNAS*; read, `FTR-20260810-25331887-01`, manifest strict PASS 29 locators).
+- 🔴 **The fact:** WWOX carries **K63-linked** polyubiquitination on lysine **K274**, mediated by the E3 ligase **ITCH**, and that chain **does not degrade it — it preserves it and moves it**. The `K274R` mutant has a **shorter half-life** than wild type and does not accumulate in the nucleus. Ubiquitination here is the signal of *entry into the nucleus* and of *stabilisation*, not of destruction.
+- 🔴 **Why it is a finding for the system and not only for the paper:** the `DEFAULTS THAT BIT US` table of the dismissal ledger opens with *polyUb → proteasome*, the default that on 2026-07-12 had produced a false negative. Here the same default is measured in reverse **on the protein we are dealing with**, not on an analogous substrate. **Re-audit rule:** every rejection that rests on «it is ubiquitinated, therefore it is degraded» must be reviewed against this datum — and in particular any reasoning about turnover, stabilisation or rescue of a WWOX allele must start from the fact that at least one of its chains does the opposite.
+- ⚠️ **Limits attached to the datum, all from the panel and not from the text:** in Fig 6A the **input** of `K274R` is much weaker than wild type, so the pull-down compares an abundant bait with a scarce one and «lacked ubiquitination» cannot be separated from «there was less of it» — and the paper itself declares `K274R` less stable, which **worsens** the confounding instead of explaining it. The K63-versus-K48 discrimination lives in **Fig S6C**, and the supplementary is **unrecoverable** (`FT-053`). The identification of K274 and of ITCH **is not a result of this paper**: it is imported from ref. 3 (Abu-Odeh 2014 *JBC*), not read and queued — `IMPORTED_PREMISE_ATTRIBUTION_GATE`.
+- **PREMISE_TAG:** `PREMISE: DATO` for the direction (shorter half-life without the lysine); `PREMISE: INFERENZA` for the role of K274 as the main acceptor, which is measured with a declared input confound.
+- **REVIVAL_TRIGGER:** if the supplementary or ref. 3 become readable, re-verify S6C and the ITCH→K274 mapping and promote or downgrade accordingly.
 - **Interconnessioni:** `DEFAULTS THAT BIT US` in [[dismissal_ledger_current]] · `DL-METH-084` · [[epistemic_discipline]].
 
 #### 🔴 CALIBRAZIONE 2026-08-10 — questa voce era scritta come se fosse nuova, e il modello sapeva già più di lei
-Aperto il rif. 3 (`PMID 24550385`, `FT-054`) sono emerse tre cose che riscrivono la voce sopra. Registrate qui invece che riscrivendola, perché la differenza fra ciò che avevo concluso e ciò che il modello già conteneva è essa stessa il reperto.
+Having opened ref. 3 (`PMID 24550385`, `FT-054`), three things emerged that rewrite the entry above. Recorded here instead of rewriting it, because the difference between what I had concluded and what the model already contained is itself the finding.
 
-1. **`DL-MECH-083` non si aggancia a niente, e doveva.** `DL-MECH-048` (superseded), `DIS-001` (**riaperta**) e la riga **`D-01`** della tabella `DEFAULTS THAT BIT US` trattano già ACK1/ITCH e il default *polyUb → proteasoma*, con più sfumature di quante ne avessi io. **Mahajan 2005 è già in casa come `corpus placeholder`, PMID 16288044.** Ho scritto una voce parallela a un ragionamento esistente: è la stessa **applicazione disomogenea** che ho contestato altrove oggi, commessa da me.
+1. **`DL-MECH-083` does not attach to anything, and it should have.** `DL-MECH-048` (superseded), `DIS-001` (**reopened**) and the row **`D-01`** of the `DEFAULTS THAT BIT US` table already deal with ACK1/ITCH and the default *polyUb → proteasome*, with more nuance than I had. **Mahajan 2005 is already in house as `corpus placeholder`, PMID 16288044.** I wrote an entry parallel to an existing line of reasoning: it is the same **uneven application** that I contested elsewhere today, committed by me.
 
-2. **La formulazione giusta non è «il default è invertito», è «su WWOX la via è biforcata».** Il rif. 3 nomina **due** vie di ubiquitinazione con esiti opposti sulla stessa proteina: la propria — ITCH, catena **K63**, **Lys-274**, esito localizzazione nucleare — e quella di Mahajan, dove **WWOX full-length è poliubiquitinato *e degradato*** mentre `WWOXΔ5–8` non lo è. Gli autori notano che gli esoni 5–8 contengono proprio il residuo K274 e dichiarano aperto se sia lo stesso: *«Whether Lys-274 is the same lysine in the WWOX C terminus that also targets WWOX for degradation is not known and would be of great interest to determine»* — verificato verbatim contro l'artefatto. Quindi il default non va sostituito con il suo inverso: **va sostituito con l'obbligo di misurare la via**, che è ciò che `D-01` diceva già.
+2. **The right formulation is not «the default is inverted», it is «on WWOX the route is bifurcated».** Ref. 3 names **two** ubiquitination routes with opposite outcomes on the same protein: its own — ITCH, **K63** chain, **Lys-274**, outcome nuclear localisation — and Mahajan's, where **full-length WWOX is polyubiquitinated *and degraded*** while `WWOXΔ5–8` is not. The authors note that exons 5–8 contain precisely the residue K274 and declare it open whether it is the same: *«Whether Lys-274 is the same lysine in the WWOX C terminus that also targets WWOX for degradation is not known and would be of great interest to determine»* — verified verbatim against the artefact. So the default is not to be replaced by its inverse: **it is to be replaced by the obligation to measure the route**, which is what `D-01` already said.
 
-3. ✅ **E qui il ri-audit produce compounding invece di sola correzione.** `DIS-001` porta, come cautela argomentata e senza fonte, *«inhibiting ITCH would strip WWOX of its DDR function via ATM»*. Era un ragionamento scritto **prima** che qualcuno leggesse `25331887`. Adesso ha una misura sotto: `25331887` mostra che la deplezione di WWOX smorza il checkpoint ATM, e in **Fig 7C** che i MEF `Itch`-KO hanno p-KAP1 ridotto **e** accumulo di WWOX ridotto. **La cautela di `DIS-001` passa da inferenza a inferenza sostenuta**, e la sua conclusione operativa — ITCH come *sonda sperimentale*, mai come bersaglio terapeutico — si rafforza.
+3. ✅ **And here the re-audit produces compounding instead of mere correction.** `DIS-001` carries, as an argued caution without a source, *«inhibiting ITCH would strip WWOX of its DDR function via ATM»*. It was a line of reasoning written **before** anyone read `25331887`. Now it has a measurement under it: `25331887` shows that WWOX depletion dampens the ATM checkpoint, and in **Fig 7C** that `Itch`-KO MEFs have reduced p-KAP1 **and** reduced WWOX accumulation. **The caution of `DIS-001` passes from inference to supported inference**, and its operational conclusion — ITCH as an *experimental probe*, never as a therapeutic target — is strengthened.
 
-- **PREMISE_TAG aggiornato:** `PREMISE: DATO` per l'identificazione ITCH/K63/Lys-274 (spettrometria sul peptide `FTDINDSLGK274LDFSR` più mutagenesi `K274R`, rif. 3 Fig 5 E–G — da riverificare come locator alla lettura completa); 🔴 `PREMISE: NON RISOLTA` per la **stabilizzazione**, che poggia sulla sola asserzione di `25331887` con l'evidenza in `Fig S7B`, cioè in un supplementary **irrecuperabile** (`FT-053`).
-- **Interconnessioni aggiunte:** `DL-MECH-048` · `DIS-001` · `D-01` · `FT-053` · `FT-054` · PMID **16288044**.
+- **PREMISE_TAG updated:** `PREMISE: DATO` for the ITCH/K63/Lys-274 identification (spectrometry on the peptide `FTDINDSLGK274LDFSR` plus `K274R` mutagenesis, ref. 3 Fig 5 E–G — to be re-verified as a locator at the full reading); 🔴 `PREMISE: NON RISOLTA` for the **stabilisation**, which rests on the sole assertion of `25331887` with the evidence in `Fig S7B`, that is in an **unrecoverable** supplementary (`FT-053`).
+- **Interconnections added:** `DL-MECH-048` · `DIS-001` · `D-01` · `FT-053` · `FT-054` · PMID **16288044**.
 
 ### DL-METH-084 — **Due paper dello stesso laboratorio si contraddicono sulla direzione dell'HDR, lo dicono in stampa, e la spiegazione pubblicata è incompleta**
 - **Status:** open · **Tag epistemico:** `DATO` per entrambe le misure; `INFERENZA` per la riconciliazione.
@@ -2386,32 +2386,32 @@ Aperto il rif. 3 (`PMID 24550385`, `FT-054`) sono emerse tre cose che riscrivono
 | `38499540` Fig 2A/B | **perdita** di *Wwox* | epitelio mammario murino, foci | **più** RAD51 e **meno** 53BP1 — la perdita **alza** l'HDR |
 
 - ✅ **Gli autori lo dichiarano**, e questo va detto a loro credito: *«In contrast, a previous paper by Abu-Odeh and colleagues, has shown that WWOX enhances HDR in U2OS cells [36]»*, attribuendolo a linee cellulari e sistemi reporter diversi.
-- 🔴 **Ciò che la spiegazione pubblicata omette, e che si vede solo aprendo il pannello:** in Fig 3E di `25331887` **non esiste alcun braccio di perdita di funzione**. Tutte e quattro le barre sono costrutti *aggiunti* a U2OS — `EV`, `WWOX`, `WFPA`, `K274R`. Quindi un paper misura il **guadagno** e l'altro la **perdita**, e i due risultati **non sono opposti simmetrici**: non è escluso che WWOX alzi l'HDR in sovraespressione *e* che la sua assenza la alzi per un'altra via (resezione precoce, come sostiene Park et al., rif. 17). «Linee diverse» è vero e insufficiente: la differenza di **direzione della manipolazione** è la variabile non nominata.
-- ⚠️ **Nota sulla barra `K274R`:** sta a **~8,3%**, cioè **sotto** l'`EV` a 10,0%. Il testo la rende come *«was not associated with improved HR»*. Un mutante che scende sotto la linea di base non è semplicemente inattivo, e il paper non lo commenta.
-- 🔴 **E l'errore che ha portato qui era mio:** avevo accodato `25331887` (`FT-052`) sostenendo che `38499540` vi ancorasse la propria direzione in vivo. La frase *«correspond with previous in vitro findings»* cita **[17], [38], [39]**; `25331887` è il **[36]**. Avevo attribuito una citazione senza leggere il numero — la stessa forma dell'audit `cited_panel_check`, spostata dal pannello alla bibliografia. Corretto nel `multihop` di `PMID38499540.json` e in `FT-052`.
-- **Conseguenza operativa:** qualunque claim canonico su «WWOX e scelta della via di riparazione» deve portare il conflitto attaccato e **dichiarare la direzione della manipolazione**, non solo il sistema. Un claim che dica soltanto «WWOX favorisce il NHEJ» o «WWOX favorisce l'HDR» è sottospecificato rispetto a ciò che la letteratura contiene oggi.
-- **REVIVAL_TRIGGER:** la lettura di Park et al. (rif. 17 di `38499540`, PMID non risolto) è ora l'hop di massimo valore: è lo studio con cui `38499540` dichiara allineamento, e definirebbe se la via «resezione precoce» riconcilia le due misure.
+- 🔴 **What the published explanation omits, and which is seen only by opening the panel:** in Fig 3E of `25331887` there is **no loss-of-function arm at all**. All four bars are constructs *added* to U2OS — `EV`, `WWOX`, `WFPA`, `K274R`. So one paper measures the **gain** and the other the **loss**, and the two results are **not symmetric opposites**: it is not excluded that WWOX raises HDR on overexpression *and* that its absence raises it by another route (early resection, as Park et al., ref. 17, maintain). «Different lines» is true and insufficient: the difference in **direction of the manipulation** is the unnamed variable.
+- ⚠️ **Note on the `K274R` bar:** it sits at **~8.3%**, that is **below** the `EV` at 10.0%. The text renders it as *«was not associated with improved HR»*. A mutant that drops below baseline is not simply inactive, and the paper does not comment on it.
+- 🔴 **And the error that led here was mine:** I had queued `25331887` (`FT-052`) claiming that `38499540` anchored its in vivo direction there. The sentence *«correspond with previous in vitro findings»* cites **[17], [38], [39]**; `25331887` is **[36]**. I had attributed a citation without reading the number — the same form as the `cited_panel_check` audit, moved from the panel to the bibliography. Corrected in the `multihop` of `PMID38499540.json` and in `FT-052`.
+- **Operational consequence:** any canonical claim on «WWOX and choice of repair route» must carry the conflict attached and **declare the direction of the manipulation**, not only the system. A claim that says only «WWOX favours NHEJ» or «WWOX favours HDR» is underspecified with respect to what the literature contains today.
+- **REVIVAL_TRIGGER:** reading Park et al. (ref. 17 of `38499540`, PMID unresolved) is now the highest-value hop: it is the study with which `38499540` declares alignment, and it would define whether the «early resection» route reconciles the two measurements.
 - **Interconnessioni:** `DL-MECH-083` · `IMPORTED_PREMISE_ATTRIBUTION_GATE` · `DL-METH-082`.
-- 🔵 **Rettifica append-only, 2026-09-27 (wave-2 `provenance`, da `CC-20260913-35409089-01` §2; lettura completa `FTR-20260913-35409089-01`, 61 locator STRICT PASS).** **L'hop di massimo valore ha un PMID, e il trigger resta aperto.** Il riferimento 17 di `38499540` è risolto **di prima mano** sull'artefatto che questo corpus già tiene (`files/fulltext/PMID38499540_BidanyMizrahi2024_PMC.xml`, elemento `<ref id="CR17">`): Park D, Gharghabi M, Schrock MS, Plow R, Druck T, Yungvirt C, Aldaz CM, Huebner K, *Interaction of Wwox with Brca1 and associated complex proteins prevents premature resection at double-strand breaks and aberrant homologous recombination*, **DNA Repair (Amst.) 2022;110:103264**, DOI `10.1016/j.dnarep.2021.103264`, **PMID 34998176**. Il rif. 39 dello stesso XML è invece PMID 35409089, il paper letto qui. 🔴 **Il REVIVAL_TRIGGER NON è chiuso:** lo studio con cui `38499540` dichiara allineamento è 34998176, che resta **non letto** (in coda come `FT-176`, priorità ALTA); attribuire la citazione senza leggere il numero è esattamente il difetto che la storia di questa voce registra. **Ciò che la lettura di 35409089 aggiunge, alla sua forza reale:** la via «resezione precoce» proposta come riconciliazione ha ora una **misura diretta nel topo** — SMART assay, tratti di ssDNA 5–10 μm nei KO contro 1–2 μm nei WT a 1 h dopo IR, con pRPA32-S4/S8 elevato — dallo stesso laboratorio che l'ha proposta, mentre il braccio umano sta nel 34998176 non letto. `PREMISE: DATO` sulla misura di resezione, `PREMISE: INFERENZA` sulla sua capacità di riconciliare due paper che non ha misurato. **E sulla domanda operativa della voce** — dichiarare la direzione della manipolazione: 35409089 è **solo perdita e silenziamento**, 27869163 porta perdita **e** ripristino, e **nessuno dei due** porta sovraespressione in una cellula WWOX-proficiente: il limbo di guadagno-di-funzione del conflitto resta intoccato da questo lotto.
+- 🔵 **Append-only correction, 2026-09-27 (wave-2 `provenance`, from `CC-20260913-35409089-01` §2; full read `FTR-20260913-35409089-01`, 61 locators STRICT PASS).** **The highest-value hop has a PMID, and the trigger remains open.** Reference 17 of `38499540` is resolved **first-hand** on the artefact this corpus already holds (`files/fulltext/PMID38499540_BidanyMizrahi2024_PMC.xml`, element `<ref id="CR17">`): Park D, Gharghabi M, Schrock MS, Plow R, Druck T, Yungvirt C, Aldaz CM, Huebner K, *Interaction of Wwox with Brca1 and associated complex proteins prevents premature resection at double-strand breaks and aberrant homologous recombination*, **DNA Repair (Amst.) 2022;110:103264**, DOI `10.1016/j.dnarep.2021.103264`, **PMID 34998176**. Reference 39 of the same XML is instead PMID 35409089, the paper read here. 🔴 **The REVIVAL_TRIGGER is NOT closed:** the study with which `38499540` declares alignment is 34998176, which remains **unread** (queued as `FT-176`, priority HIGH); attributing the citation without reading the number is exactly the defect that the history of this entry records. **What the reading of 35409089 adds, at its real strength:** the «early resection» route proposed as a reconciliation now has a **direct measurement in the mouse** — SMART assay, ssDNA tracts of 5–10 μm in the KOs against 1–2 μm in the WTs at 1 h after IR, with elevated pRPA32-S4/S8 — from the same laboratory that proposed it, while the human arm sits in the unread 34998176. `PREMISE: DATO` on the resection measurement, `PREMISE: INFERENZA` on its ability to reconcile two papers it did not measure. **And on the operational question of the entry** — declare the direction of the manipulation: 35409089 is **loss and silencing only**, 27869163 carries loss **and** restoration, and **neither** carries overexpression in a WWOX-proficient cell: the gain-of-function limb of the conflict remains untouched by this batch.
 
-> 🔴 **Nota di merge, 2026-08-10.** Le voci che seguono arrivano da un secondo ramo che ha
+> 🔴 **Merge note, 2026-08-10.** The entries that follow come from a second branch that has
 > appeso al ledger nello stesso momento del precedente. **Tenute entrambe**: un ledger
 > append-only si somma, non si sceglie, e scartare un lato avrebbe cancellato la lettura di un
 > attore nel file che esiste per accumularla.
 >
-> Una collisione di numerazione va dichiarata invece che nascosta: i due rami hanno allocato
-> «il prossimo numero libero» contro istantanee diverse, ed entrambi sono arrivati a **081**.
-> La voce di questo secondo blocco è stata rinumerata da `DL-THER-081` a **`DL-THER-089`**,
-> che era il buco lasciato dalla stessa collisione — verificato prima di toccarla che nessun
-> file la citasse, mentre `DL-METH-081` è citata dalla coda dei full text e quindi non si
-> muove. È la stessa forma dei quattro `FT-` duplicati trovati oggi, e la stessa ragione:
+> A numbering collision must be declared instead of hidden: the two branches allocated
+> «the next free number» against different snapshots, and both arrived at **081**.
+> The entry of this second block was renumbered from `DL-THER-081` to **`DL-THER-089`**,
+> which was the hole left by the same collision — verified before touching it that no
+> file cited it, whereas `DL-METH-081` is cited by the full-text queue and therefore does not
+> move. It is the same form as the four duplicate `FT-` found today, and the same reason:
 > **due rami che contano l'ultimo numero di due code diverse producono lo stesso numero.**
 
 ### DL-THER-089 — A51, primo intervento farmacologico su un modello neurale umano WWOX-deficiente: recupera i progenitori e non i neuroni di strato
-- **Status:** open · **Tag epistemico:** `IPOTESI`. **Non è un candidato terapeutico** e non va descritto come tale: nessuno dei quattro requisiti di Track C è soddisfatto — la direzione di pathway non è firmata, il readout prossimale non è Tier 1/2, la sicurezza CNS pediatrica non è valutata, e il composto non è selettivo per il bersaglio nominato.
-- **Fonti:** PMID **42397075** (letto, `FTR-20260810-42397075-04`, manifest `PMID42397075.json`, **30 locator**, `MANIFEST STRICT PASS`). *Conteggio e receipt aggiornati il 2026-08-10 sera: la voce era stata scritta a 25 locator e sul receipt `-03`, entrambi veri quando scritti e superati dalla chiusura della lettura.*
-- **Cosa è A51:** un inibitore **multi-chinasi**, non un inibitore di MYC. Il paper stesso lo definisce *"a multi-kinase inhibitor (A51) established to suppress Wnt and MYC expression"*. Dose submassimale 125 nM, dalla settimana 8 alla 15 in vitro, composto fornito dal gruppo Ben-Neriah. 🔴 `PREMISE_TAG` · `PREMISE: INFERENZA` — «l'inibizione di MYC recupera la neurogenesi» poggia su un intervento che sopprime **due** vie, e l'attribuzione causale a MYC eredita l'ambiguità. Gli autori la dichiarano, non la nascondono.
-- 🔴 **DATO dai pannelli — il recupero è parziale e selettivo, e il pannello separa ciò che la frase unisce** (Suppl. Fig. 7F–G, letta a 170 ppi e **ri-letta a 258 ppi** il 2026-08-10 sera — il contenitore ne forniva 213 e la lettura originale era sotto; i valori qui sotto **reggono**, artefatti entrambi fingerprintati):
+- **Status:** open · **Epistemic tag:** `IPOTESI`. **It is not a therapeutic candidate** and must not be described as such: none of the four Track C requirements is met — the pathway direction is not signed, the proximal readout is not Tier 1/2, paediatric CNS safety is not assessed, and the compound is not selective for the named target.
+- **Fonti:** PMID **42397075** (read, `FTR-20260810-42397075-04`, manifest `PMID42397075.json`, **30 locators**, `MANIFEST STRICT PASS`). *Count and receipt updated on the evening of 2026-08-10: the entry had been written at 25 locators and on receipt `-03`, both true when written and superseded by the closing of the reading.*
+- **What A51 is:** a **multi-kinase** inhibitor, not a MYC inhibitor. The paper itself defines it as *"a multi-kinase inhibitor (A51) established to suppress Wnt and MYC expression"*. Submaximal dose 125 nM, from week 8 to 15 in vitro, compound supplied by the Ben-Neriah group. 🔴 `PREMISE_TAG` · `PREMISE: INFERENZA` — «MYC inhibition rescues neurogenesis» rests on an intervention that suppresses **two** pathways, and the causal attribution to MYC inherits the ambiguity. The authors declare it, they do not hide it.
+- 🔴 **DATO from the panels — the rescue is partial and selective, and the panel separates what the sentence joins** (Suppl. Fig. 7F–G, read at 170 ppi and **re-read at 258 ppi** on the evening of 2026-08-10 — the container provided 213 and the original reading was below that; the values below **hold**, both artefacts fingerprinted):
 
   | misura | WT | KO | KO + A51 | verdetto |
   |---|---:|---:|---:|---|
@@ -2419,14 +2419,14 @@ Aperto il rif. 3 (`PMID 24550385`, `FT-054`) sono emerse tre cose che riscrivono
   | SOX2⁺MYC⁺ | ≈48% | ≈72% | ≈50% | normalizzato (`ns` vs WT) |
   | NEUN⁺ | ≈30% | ≈6% | ≈18% | recuperato (`*` vs KO) |
   | **SATB2⁺** | ≈1,4% | ≈0,35% | ≈0,7% | **`ns` KO-vs-A51 — nessun recupero** |
-  | **CTIP2⁺** | ≈12,5% | ≈0,2% | ≈0,3% | **`ns` KO-vs-A51**, resta `****` sotto WT |
+  | **CTIP2⁺** | ≈12.5% | ≈0.2% | ≈0.3% | **`ns` KO-vs-A51**, remains `****` below WT |
 
-  Inibire MYC ripristina **identità progenitrice e marcatura pan-neuronale** e lascia dove stava la **produzione di neuroni di strato**, profondi e superficiali. Qualunque riformulazione a valle deve portarsi dietro questa scissione.
-- 🔴 **BLOCK-1 — la domanda di sicurezza, aperta e non risolta:** un inibitore multi-chinasi che sopprime **Wnt** in un contesto **neurologico pediatrico in sviluppo**. Wnt canonico è richiesto per la proliferazione dei progenitori neurali e la patterning corticale; sopprimerlo durante la corticogenesi non è un effetto collaterale ipotetico ma il meccanismo stesso per cui il composto riduce i progenitori — che in questo esperimento è l'esito desiderato. **La finestra terapeutica fra «riduce i progenitori in eccesso» e «impedisce la corticogenesi normale» non è misurata da nessuna parte in questo lavoro**, che testa una dose sola su un genotipo solo. Nessuna promozione oltre `IPOTESI` finché non esiste una curva dose-risposta con un braccio WT trattato.
-- **Vincoli metodologici ereditati, tutti dichiarati dal paper:** l'esperimento di inibizione MYC è uno dei **tre** che il paper esclude dalle differenziazioni indipendenti (con scRNA-seq e ChIP-seq NSC) — cioè i tre su cui poggia la tesi WWOX–MYC; e *"No randomization or blinding was applied in this study"*.
-- **Cosa serve per muoverlo di un gradino:** (a) un inibitore MYC selettivo, per separare Wnt da MYC; (b) una dose-risposta con braccio WT trattato, per la finestra; (c) un readout prossimale Tier 1/2 legato al gene, che oggi non esiste — SOX2 e NEUN sono marcatori di identità cellulare, non biomarcatori di funzione WWOX.
+  Inhibiting MYC restores **progenitor identity and pan-neuronal marking** and leaves where it was the **production of layer neurons**, deep and superficial. Any downstream reformulation must carry this split with it.
+- 🔴 **BLOCK-1 — the safety question, open and unresolved:** a multi-kinase inhibitor that suppresses **Wnt** in a **developing paediatric neurological** context. Canonical Wnt is required for the proliferation of neural progenitors and cortical patterning; suppressing it during corticogenesis is not a hypothetical side effect but the very mechanism by which the compound reduces progenitors — which in this experiment is the desired outcome. **The therapeutic window between «reduces excess progenitors» and «prevents normal corticogenesis» is not measured anywhere in this work**, which tests one dose only on one genotype only. No promotion beyond `IPOTESI` until a dose-response curve with a treated WT arm exists.
+- **Inherited methodological constraints, all declared by the paper:** the MYC inhibition experiment is one of the **three** that the paper excludes from the independent differentiations (with scRNA-seq and NSC ChIP-seq) — that is, the three on which the WWOX–MYC thesis rests; and *"No randomization or blinding was applied in this study"*.
+- **What is needed to move it up one step:** (a) a selective MYC inhibitor, to separate Wnt from MYC; (b) a dose-response with a treated WT arm, for the window; (c) a proximal Tier 1/2 readout tied to the gene, which does not exist today — SOX2 and NEUN are markers of cellular identity, not biomarkers of WWOX function.
 - **Interconnessioni:** `FT-039` · `DL-MECH-078` · [[claim_registry_current#CLAIM 003]] · [[therapeutic_hypotheses_ledger_current]] · manifest `PMID42397075.json` entries A51.
-- **Destinazione dichiarata:** questa voce **è materiale per un commit candidate**, non un commit candidate. La distinzione è quella che l'orchestratore ha isolato oggi: né il nome di un file né una stringa contenuta identificano un candidato, quindi lo dichiaro qui in prosa e la promozione resta di chi possiede il gate.
+- **Destinazione dichiarata:** this entry **is material for a commit candidate**, not a commit candidate. The distinction is the one the orchestrator isolated today: neither the name of a file nor a contained string identifies a candidate, so I declare it here in prose and the promotion remains with whoever owns the gate.
 - 🔴 **Provenance state, measured 2026-10-04 (`BATCH_20261004_004`, from `CC-20261004W10-Y-PANEL-VS-TEXT-01`; the candidate addressed `DL-THER-081`, which the merge note above renumbered to this entry on 2026-08-10 — the integrator re-measured the target before writing): the panel readouts of this lead are UN-RE-VERIFIABLE, and its dose and schedule are not.** The published supplement `brain-2025-03809-File009.pdf` and the supplementary-figures volume of PMID 42397075 exist in **no checkout and nowhere on this host** — an SHA-256 sweep of the whole host (`evidence_presence.py --search`, step 0 of this batch) recovered **none** of the sixteen absent artefacts of that reading — and neither is obtainable by any lawful free route reachable today (Oxford Academic answers 403 behind an interstitial; there is no PMC deposit). ⚠️ **The preprint cannot rescue them:** the bioRxiv v2 full PDF was obtained free and carries the full Materials and Methods inline, but the A51 experiment is **absent from the preprint entirely** — `A51` 0 occurrences against 3 in the published article, `MYC inhibition` 0 against 5, `multi-kinase` 0 against 1 — because it was added in revision (counts re-measured by an independent blind audit, 2026-10-04). 🔵 **One correction to the state as first drafted, and it matters:** the **dose and schedule are printed in the re-acquired article itself** (*«125 nM, from week 8 to week 15 in vitro»*, with the compound credited in the Acknowledgements), so they are verifiable today; what cannot be re-audited against its source are the **Suppl. Fig. 7F–G panel values** quoted in the table above. The lead stands at `IPOTESI` with its BLOCK-1 question unchanged, and nothing in it is withdrawn.
 - 🔵 **Attribution and BLOCK-1 additions, 2026-10-24 (`BATCH_20261019_016`, from `CC-20261021-SCIENTIST-C-R3-A51-ATTRIBUTION-01`, MINOR additive; `WM_v7.27` preserved).** The candidate had been `DEFERRED` since 2026-10-22 under one condition written in its own header — *HELD until the repaired manifests are audited by someone other than the producer* — and that condition is now met. The repairs behind (a) and (b) were audited blind by a different auditor in `page_adjudications/locator_audit_R3_repairs_R3b_20261022.md` (all eleven repaired entries of PMID 40156289 held; of PMID 38147624 seven of eight repaired entries held, the eighth a minor `OVERSHOOT` on a lane reading, discussed in (a)); the two sources behind (c) were audited blind today in `page_adjudications/locator_audit_block1_sources_20261024.md`, exhaustively over both manifests — **43 triples judged, 43 `SUPPORTED`, 0 adverse, 0 unverifiable**, with two anchor-level defects (a supplementary-figure numbering mix-up and a wrong ppi note) that leave every content statement verified against the files named. Nothing below creates, reverses or narrows a claim, and no `consolidated baseline` record is touched. 🔴 **Every source named in this block is `NOT WWOX EVIDENCE`**: none is a WWOX experiment, and none is an A51 experiment in a neural system. **No dose, no administration schedule and no suitability statement is carried**, and **nothing at all is carried from PMID 40665325** (adult phase 1): the one entry of that manifest the blind audit left `OVERSHOOT` is its dose-proportionality table, and no sentence here reproduces it in any form. Not medical advice.
 
@@ -2446,22 +2446,22 @@ Aperto il rif. 3 (`PMID 24550385`, `FT-054`) sono emerse tre cose che riscrivono
 
 ---
 
-> ## 🔢 Nota di allocazione — perché queste quattro voci partono da 085 e non da 082
+> ## 🔢 Allocation note — why these four entries start from 085 and not from 082
 >
-> `082` e `084` sono liberi. Non li prendo. **L'allocazione degli ID di questo ledger è
-> concorrente e non guardata**, e la collisione di allocazione è stata isolata come classe
+> `082` and `084` are free. I am not taking them. **The allocation of IDs in this ledger is
+> concurrent and unguarded**, and the allocation collision was isolated as a class
 > proprio oggi: chi scrive fa la cosa giusta e collide lo stesso, perché nessuna disciplina di
-> scrittura la previene — solo una guardia o un'allocazione centralizzata. So che B ha in mano
+> writing prevents it — only a guard or a centralised allocation. I know that B has in hand
 > `DL-METH-079` e `DL-MECH-083`; non so cosa abbiano Plan e Codex.
 >
 > Quindi prendo **085–088 come blocco contiguo, con uno stacco sopra 083**, e lo dichiaro qui
-> invece di prendere i numeri liberi in silenzio. Uno stacco costa nulla; una collisione costa
+> instead of taking the free numbers in silence. A gap costs nothing; a collision costs
 > un `BLOCK_BATCH_COMMIT` a chi merge per secondo. Se l'allocazione diventa centralizzata,
-> questa nota è il primo posto da cui cancellarla.
+> this note is the first place from which to delete it.
 
 ### DL-BIO-085 — L'abbondanza di proteina WWOX non è una lettura della funzione di WWOX, e le due misure che lo chiudono vengono da lati opposti
-- **Status:** open · **Tag epistemico:** `DATO` per ciascuna delle due osservazioni, `INFERENZA` per la conclusione congiunta.
-- **Fonti:** PMID **42128308** (letto, `FTR-20260810-42128308-02`, manifest `PMID42128308.json`, 25 locator, `MANIFEST STRICT PASS`), sezioni 10.1 e 10.3. **Nessuna delle due misure dipende da un preprint** — è la ragione per cui questa voce è la più solida delle quattro.
+- **Status:** open · **Epistemic tag:** `DATO` for each of the two observations, `INFERENZA` for the joint conclusion.
+- **Fonti:** PMID **42128308** (read, `FTR-20260810-42128308-02`, manifest `PMID42128308.json`, 25 locators, `MANIFEST STRICT PASS`), sections 10.1 and 10.3. **Neither of the two measurements depends on a preprint** — which is the reason this entry is the most solid of the four.
 - 🔴 **Le due misure, e sono in direzione opposta:**
 
   | modello | proteina WWOX | fenotipo | fonte primaria citata |
@@ -2469,25 +2469,25 @@ Aperto il rif. 3 (`PMID 24550385`, `FT-054`) sono emerse tre cose che riscrivono
   | **`Wwox^P47T/P47T`** knock-in murino | **pari al wild type** | epilessia ad esordio adulto, neurodegenerazione cerebellare, atassia, neuroinfiammazione progressiva | Hussain et al. 2023 |
   | **Organoidi frontali SCAR12** da iPSC paziente | **minima** | morfologia, marcatori di strato e rapporto E/I **simili ai controlli sani** | Steinberg et al. 2021 |
 
-- **Il meccanismo che spiega la prima riga è dichiarato:** la mutazione P47T *«disrupts the WW1 domain's PPXY motif, leading to partial WWOX loss-of-function and impaired binding with downstream interaction partners»*. Cioè **perdita di funzione per interazione fallita, non per proteina persa.**
-- 🔴 **La conseguenza per il layer biomarker, che è la ragione di questa voce:** un biomarcatore Tier 1/2 costruito sull'**abbondanza** di WWOX classificherebbe **P47T come normale** e **SCAR12 come gravemente colpito**, e sarebbe sbagliato **in entrambi i casi e in direzioni opposte**. L'abbondanza non predice né la presenza né l'assenza del fenotipo cellulare.
-- **Come si connette a ciò che questo repository già sa:** è l'asse **funzione** che fallisce mentre **sintesi** e **solubilità** passano — la separazione a cinque vie (*sintesi · solubilità · turnover · rotta · funzione*) che il caso del carcinoma tiroideo del 2026-07-12 impose a questo sistema. Allora fu dimostrata su una linea tumorale e su un allele; **qui è dimostrata in vivo su un allele di malattia e su materiale neurale umano di paziente.**
-- 🔴 `PREMISE_TAG` — *«se la proteina c'è, la funzione c'è»* · `PREMISE: DEFAULT_FROM_TEXTBOOK`. Va nella tabella `DEFAULTS THAT BIT US` del [[dismissal_ledger_current]], accanto a *«stabilizzare ⇒ funzione ripristinata»*, che è la stessa premessa vista dal lato terapeutico.
-- **Cosa serve per muoverlo di un gradino:** un readout **funzionale** prossimale e legato al gene — un partner di interazione la cui occupazione si misuri, non una banda su un blot. Oggi non esiste in questo corpus, e questa voce serve soprattutto a dire che **il posto vuoto è quello**.
+- **The mechanism that explains the first row is declared:** the P47T mutation *«disrupts the WW1 domain's PPXY motif, leading to partial WWOX loss-of-function and impaired binding with downstream interaction partners»*. That is **loss of function through failed interaction, not through lost protein.**
+- 🔴 **The consequence for the biomarker layer, which is the reason for this entry:** a Tier 1/2 biomarker built on WWOX **abundance** would classify **P47T as normal** and **SCAR12 as severely affected**, and would be wrong **in both cases and in opposite directions**. Abundance predicts neither the presence nor the absence of the cellular phenotype.
+- **How it connects to what this repository already knows:** it is the **function** axis that fails while **synthesis** and **solubility** pass — the five-way separation (*synthesis · solubility · turnover · route · function*) that the thyroid carcinoma case of 2026-07-12 imposed on this system. Then it was shown on one tumour line and one allele; **here it is shown in vivo on a disease allele and on human patient neural material.**
+- 🔴 `PREMISE_TAG` — *«if the protein is there, the function is there»* · `PREMISE: DEFAULT_FROM_TEXTBOOK`. It goes in the `DEFAULTS THAT BIT US` table of the [[dismissal_ledger_current]], next to *«stabilising ⇒ function restored»*, which is the same premise seen from the therapeutic side.
+- **What is needed to move it up one step:** a proximal **functional** readout tied to the gene — an interaction partner whose occupancy can be measured, not a band on a blot. Today it does not exist in this corpus, and this entry serves above all to say that **the empty place is that one**.
 - **Interconnessioni:** `FT-045` · `DL-THER-089` · `DEFAULTS THAT BIT US` in [[dismissal_ledger_current]] · [[biomarker_endpoint]].
-- **Destinazione dichiarata:** **materiale per un commit candidate**, non un candidato. Promozione a chi possiede il gate.
-- 🔵 **Append-only, 2026-09-26 (`BATCH_20260926_ALDAZ`) — la prima riga della tabella è più forte della fonte primaria.** «Proteina pari al wild type» per `Wwox^P47T/P47T` è la parola della review (PMID 42128308); nel primario (PMID 36828035, lettura completa `FTR-20260913-36828035-03`) gli autori scrivono «similar levels» sulla corsia input 10% del pull-down, n = 2 per genotipo, **non quantificata in nessun punto del paper**: la banda Wwox è presente in tutte e quattro le corsie, e l'abbondanza di proteina **non è mostrata né invariata né ridotta**. Ciò che è quantificato è il **trascritto**, invariato in cervelletto (qRT-PCR, n = 6) e in quattro regioni (RNA-seq, n = 5). La tesi della voce — l'abbondanza non legge la funzione — **regge sul braccio del trascritto**, non su quello della proteina. Nella stessa riga, «neuroinfiammazione progressiva» vale per l'astrogliosi ippocampale; per la microglia la progressione è mostrata solo nella morfologia ([[claim_registry_current#CLAIM 006]]). Vedi [[claim_registry_current#CLAIM 007]]. **Nessun altro contenuto di questa voce è modificato.**
-- 🔵 **Append-only, 2026-09-26 (`BATCH_20260926_MALLARET`) — le parole su P47T in questa voce sono più forti della fonte.** In Mallaret 2014 (PMID 24369382) la proteina P47T è *presente, di abbondanza simile ai controlli all'ispezione visiva (non quantificata)*, in un solo paziente e senza densitometria — non "a livelli normali" o "a livello wild type" come misura; il binding è perduto *in vitro* verso un solo peptide PPPY (WBP1), e la generalizzazione ai motivi PPxY è della didascalia degli autori. Vedi [[claim_registry_current#CLAIM 030]]. **Nessun altro contenuto di questa voce è modificato.**
-- 🔵 **Append-only, 2026-09-27 (wave-2 `development`, `CC-20260922-MODEL-HORIZON-01` §4) — «epilessia ad esordio adulto» nella prima riga della tabella è più forte della fonte primaria.** Nel primario (PMID 36828035, lettura completa `FTR-20260913-36828035-03`) l'unica età legata all'accertamento delle crisi è quella della coorte EEG: *«was performed during 24-hour sessions in adult (aged >6 weeks)»* (Methods 4.4, n = 3 per genotipo); i Results introducono le crisi spontanee **senza alcuna età d'esordio** (*«displayed signs of spontaneous seizures, occasionally beginning with wild running and jumping»*). **Registrato negli adulti ≠ esordio in età adulta:** la cella va letta come *«epilessia — crisi spontanee registrate in adulti (>6 settimane); età d'esordio non riportata»*. Locator in `deepdive_manifests/PMID36828035.json`, entries 59–61. Stesso difetto di classe di *«primo osservato anomalo» ≠ «esordio»*. **Nessun altro contenuto di questa voce è modificato.**
+- **Destinazione dichiarata:** **material for a commit candidate**, not a candidate. Promotion to whoever owns the gate.
+- 🔵 **Append-only, 2026-09-26 (`BATCH_20260926_ALDAZ`) — the first row of the table is stronger than the primary source.** «Protein equal to wild type» for `Wwox^P47T/P47T` is the word of the review (PMID 42128308); in the primary (PMID 36828035, full read `FTR-20260913-36828035-03`) the authors write «similar levels» on the input 10% lane of the pull-down, n = 2 per genotype, **not quantified anywhere in the paper**: the Wwox band is present in all four lanes, and the protein abundance **is shown neither unchanged nor reduced**. What is quantified is the **transcript**, unchanged in cerebellum (qRT-PCR, n = 6) and in four regions (RNA-seq, n = 5). The thesis of the entry — abundance does not read function — **holds on the transcript arm**, not on the protein one. In the same row, «progressive neuroinflammation» holds for hippocampal astrogliosis; for microglia the progression is shown only in morphology ([[claim_registry_current#CLAIM 006]]). See [[claim_registry_current#CLAIM 007]]. **No other content of this entry is modified.**
+- 🔵 **Append-only, 2026-09-26 (`BATCH_20260926_MALLARET`) — the words on P47T in this entry are stronger than the source.** In Mallaret 2014 (PMID 24369382) the P47T protein is *present, of abundance similar to controls on visual inspection (not quantified)*, in a single patient and without densitometry — not "at normal levels" or "at wild type level" as a measurement; binding is lost *in vitro* towards a single PPPY peptide (WBP1), and the generalisation to PPxY motifs belongs to the authors' caption. See [[claim_registry_current#CLAIM 030]]. **No other content of this entry is modified.**
+- 🔵 **Append-only, 2026-09-27 (wave-2 `development`, `CC-20260922-MODEL-HORIZON-01` §4) — «adult-onset epilepsy» in the first row of the table is stronger than the primary source.** In the primary (PMID 36828035, full read `FTR-20260913-36828035-03`) the only age tied to the ascertainment of seizures is that of the EEG cohort: *«was performed during 24-hour sessions in adult (aged >6 weeks)»* (Methods 4.4, n = 3 per genotype); the Results introduce spontaneous seizures **without any age of onset** (*«displayed signs of spontaneous seizures, occasionally beginning with wild running and jumping»*). **Recorded in adults ≠ onset in adult age:** the cell should be read as *«epilepsy — spontaneous seizures recorded in adults (>6 weeks); age of onset not reported»*. Locators in `deepdive_manifests/PMID36828035.json`, entries 59–61. Same class defect as *«first observed abnormal» ≠ «onset»*. **No other content of this entry is modified.**
 - 🔵 **UPDATE 2026-10-29 (`BATCH_20261019_027`, `CC-20261029-INTEGRATOR-IT6-REGISTRIES-01`; IT6 P5; EXPLORATORY; a DESIGN, nothing measured; Status `open` and earlier bullets are not edited).** The 'functional readout proximal to the gene' that this record says is missing has been specified from the published WWOX assays (`drug_repurposing/wwox_function_reference_it6_20261029.md`, independently verified): no assay in the record is a validated ruler of function per molecule. The enzymology paper's activity is a crude bacterial extract with no variant, no purification and no dead mutant (13 of 14 Km values below the lowest substrate concentration); the catalytic-triad mutants exist only as unpublished observations in a review; the nearest quantitative arm set (null cells, wild-type add-back, WW1 mutant, empty vector; glucose uptake, n = 3 per arm) reports the WW1-dependent axis only; the SDR-region binding probe L404A is a negative control for GSK3beta binding, Tau and neurite readouts only. The proposed ruler is a wild-type titration at measured per-cell protein in one isogenic null background, with the variant placed on that curve and a per-molecule binding-competence ratio beside it; a rise in abundance is read as rescue only when the compound arm moves along the variant's own curve with transcript flat and the null line unaffected, and a result on the Tier 1 curve is read as recovery of the WW1-dependent axis, not of SDR-domain function, unless an SDR-region readout agrees. No function per molecule has been measured for any WWOX allele. This is the design that the card A01 next-measurement field now carries.
 
 ### DL-MECH-086 — La review dice «restored» dove il suo stesso primario mostra dieci volte il wild type, e la parentesi che lo falsificherebbe non è disegnata
-- **Status:** open · **Tag epistemico:** `DATO` sui due fatti, `INFERENZA` sul nesso.
-- **Fonti:** PMID **42128308** §10.4 (testo) contro PMID **42397075** Suppl. Fig. 10B–C (pannelli, riletti a **258 ppi**).
-- **Il fatto testuale:** la review, dello stesso gruppo e con lo stesso primo autore del primario di ottimizzazione, scrive che la ri-espressione neuronale di WWOX ha *«restored deep-layer neuronal markers (CTIP2, SATB2)»*.
-- 🔴 **Il fatto grafico:** nel primario, SATB2 mRNA nel WOREE trattato **non torna al wild type**: la scatola va da ≈1 a ≈11 contro wild type a ≈1,3, con la linea non trattata a ≈0,6. BCL11B/CTIP2 arriva a ≈3,0 contro 1. *(Correzione registrata: avevo prima scritto «circa dieci volte» come valore centrale; a 258 ppi quello è il tetto della scatola. La lettura corretta **affila** il reperto — una distribuzione trattata che va da wild type a undici volte wild type è **assenza di controllo del livello**, che nomina il meccanismo invece della magnitudine.)*
-- 🔴 **Perché la parola sopravvive, ed è la parte strutturale:** le parentesi di significatività corrono **WT-vs-EGFP** e **EGFP-vs-WWOX**. **La parentesi WT-vs-trattato non è disegnata.** Il confronto che falsificherebbe *«restored»* non è mai stato fatto. Verificato come **assenza** a 258 ppi dopo che la lettura originale era a 170 — *una parentesi assente è un reperto ed è anche ciò che una risoluzione bassa fabbrica*, quindi ogni affermazione di assenza di quella pagina è stata ricontrollata, non solo la sospetta.
-- 🔴 **Il passaggio che va nominato e non dato per fatto:** la review cita `Steinberg et al. 2024` al **DOI del preprint** `10.1101/2024.12.22.630016`, mentre io ho letto il **manoscritto accettato** (`PMID 42397075`, *Brain*). La contraddizione è quindi fra **la lettura che la review fa del preprint** e **la mia del manoscritto accettato**. Non si dissolve — la versione accettata è quella che il campo citerà — ma i pannelli supplementari aggiudicati a 258 ppi **possono non essere quelli che la review ha letto**, e questo va scritto nel candidate invece che assunto.
+- **Status:** open · **Epistemic tag:** `DATO` on the two facts, `INFERENZA` on the link.
+- **Fonti:** PMID **42128308** §10.4 (text) against PMID **42397075** Suppl. Fig. 10B–C (panels, re-read at **258 ppi**).
+- **The textual fact:** the review, from the same group and with the same first author as the optimisation primary, writes that neuronal re-expression of WWOX has *«restored deep-layer neuronal markers (CTIP2, SATB2)»*.
+- 🔴 **The graphic fact:** in the primary, SATB2 mRNA in treated WOREE **does not return to wild type**: the box runs from ≈1 to ≈11 against wild type at ≈1.3, with the untreated line at ≈0.6. BCL11B/CTIP2 reaches ≈3.0 against 1. *(Correction recorded: I had first written «about ten times» as the central value; at 258 ppi that is the top of the box. The correct reading **sharpens** the finding — a treated distribution that runs from wild type to eleven times wild type is **absence of control of the level**, which names the mechanism instead of the magnitude.)*
+- 🔴 **Why the word survives, and this is the structural part:** the significance brackets run **WT-vs-EGFP** and **EGFP-vs-WWOX**. **The WT-vs-treated bracket is not drawn.** The comparison that would falsify *«restored»* was never made. Verified as an **absence** at 258 ppi after the original reading was at 170 — *an absent bracket is a finding and is also what low resolution fabricates*, so every assertion of absence on that page was rechecked, not only the suspect one.
+- 🔴 **The step that must be named and not taken as fact:** the review cites `Steinberg et al. 2024` at the **preprint DOI** `10.1101/2024.12.22.630016`, whereas I read the **accepted manuscript** (`PMID 42397075`, *Brain*). The contradiction is therefore between **the reading the review makes of the preprint** and **mine of the accepted manuscript**. It does not dissolve — the accepted version is the one the field will cite — but the supplementary panels adjudicated at 258 ppi **may not be the ones the review read**, and this must be written in the candidate instead of assumed.
 - **Interconnessioni:** `FT-045` · `FT-039` · `DL-MECH-087` · manifest `PMID42128308.json` entries[5] e `PMID42397075.json` entries[22].
 - **Destinazione dichiarata:** **materiale per un commit candidate**.
 
@@ -2497,52 +2497,52 @@ Aperto il rif. 3 (`PMID 24550385`, `FT-054`) sono emerse tre cose che riscrivono
 
   | dove | cosa dice |
   |---|---|
-  | **§10.4** | rimuovere WPRE era *«aimed at avoiding excessive or poorly controlled transgene expression while preserving sufficient therapeutic efficacy»* |
-  | **primario** | la rimozione **richiese sei volte la dose** per recuperare efficacia; la proteina senza WPRE a 2E10 sta **a o sotto il wild type** |
-  | **§11** | *«high-dose AAV administration»* è il motore della patologia dei gangli delle radici dorsali e *«a key regulatory concern in pediatric CNS gene therapy programs»* |
+  | **§10.4** | removing WPRE was *«aimed at avoiding excessive or poorly controlled transgene expression while preserving sufficient therapeutic efficacy»* |
+  | **primary** | the removal **required six times the dose** to recover efficacy; the protein without WPRE at 2E10 is **at or below wild type** |
+  | **§11** | *«high-dose AAV administration»* is the driver of the dorsal root ganglia pathology and *«a key regulatory concern in pediatric CNS gene therapy programs»* |
 
-- 🔴 **L'efficacia non è stata *preservata a dose*: è stata ricomprata con vettore**, nella valuta che la review stessa nomina come il problema di sicurezza. La review celebra la scelta di progetto in una sezione e, due sezioni dopo, nomina il costo di quella scelta come il principale ostacolo regolatorio del campo — **senza collegarli**.
-- **Il vincolo che il primario e la review si scambiano senza saperlo:** §11 pretende che *«any effective strategy must recapitulate its natural spatiotemporal expression patterns»*; `PMID 42397075` mostra che l'AAV9 produce WWOX **da 0,4 a 7 volte il wild type** fra linee trattate con lo stesso vettore. **La review enuncia un requisito che il vettore corrente dimostrabilmente non soddisfa, e il primario che lo dimostra è dello stesso gruppo.**
-- **Cosa serve per muoverlo di un gradino:** una curva dose-risposta che riporti **insieme** efficacia e biodistribuzione periferica sullo stesso asse. Oggi vivono in paper diversi e in sezioni diverse dello stesso paper.
+- 🔴 **Efficacy was not *preserved at dose*: it was bought back with vector**, in the currency the review itself names as the safety problem. The review celebrates the design choice in one section and, two sections later, names the cost of that choice as the field's main regulatory obstacle — **without connecting them**.
+- **The constraint that the primary and the review exchange without knowing it:** §11 demands that *«any effective strategy must recapitulate its natural spatiotemporal expression patterns»*; `PMID 42397075` shows that AAV9 produces WWOX **from 0.4 to 7 times wild type** between lines treated with the same vector. **The review states a requirement that the current vector demonstrably does not meet, and the primary that demonstrates it is from the same group.**
+- **What is needed to move it up one step:** a dose-response curve that reports **together** efficacy and peripheral biodistribution on the same axis. Today they live in different papers and in different sections of the same paper.
 - **Interconnessioni:** `FT-045` · `FT-041` · `DL-MECH-086` · manifest `PMID42128308.json` entries[6].
-- **Destinazione dichiarata:** **materiale per un commit candidate**.
+- **Destinazione dichiarata:** **material for a commit candidate**.
 
 ### DL-META-088 — Due fonti non referate, lo stesso statuto, due trattamenti diversi a due pagine di distanza
-- **Status:** open · **Tag epistemico:** `DATO`. **Non è una critica al paper: è un fatto sulla superficie che un lettore a valle eredita senza vederlo.**
+- **Status:** open · **Epistemic tag:** `DATO`. **It is not a criticism of the paper: it is a fact about the surface that a downstream reader inherits without seeing it.**
 - **Fonti:** PMID **42128308**, bibliografia enumerata (**103 voci**, 35 WWOX-dirette, 4 preprint, tutti WWOX-diretti).
 - **L'asimmetria:**
 
   | fonte | statuto | come la review la presenta |
   |---|---|---|
   | Lucas-Clarke et al. 2025 | bioRxiv `10.1101/2025.05.01.651195` | *«A recent preprint by (Lucas-Clarke et al., 2025)»* — **dichiarato** |
-  | **Abudiab et al. 2025** | bioRxiv `10.1101/2025.11.22.689900` | citato **sette volte in modo sostanziale** — **mai dichiarato** |
+  | **Abudiab et al. 2025** | bioRxiv `10.1101/2025.11.22.689900` | cited **seven times in a substantive way** — **never declared** |
 
-- 🔴 **Dove pesa:** due citazioni in sezione 6 (WWOX fra i geni oligodendrogliali più disregolati; il risultato cuprizone *«at least in part through regulation of the key oligodendrocyte transcription factor SOX10»*) e **quattro righe distinte della Tabella 1** — Olig2-Cre O-KO, la sfida cuprizone su quella linea, la coltura OPC ex vivo, lo snRNA-seq delle lesioni MS. La Tabella 2 chiama il concetto cell-autonomo *«a particularly important emerging concept»* e i meccanismi SOX10 *«a major new direction»*.
-- **Chi legge la Tabella 1 porta via quattro righe di evidenza murina senza sapere che nessuna è referata.**
-- 🔴 **Conseguenza già pagata, su di me:** avevo registrato il contrasto basale-contro-cuprizone come *requisito condizionale* con la formula *«un readout oligodendrogliale non sfidato è un falso negativo per costruzione»*. **Declassato a `IPOTESI`**: fonte unica, non referata. La forma del reperto non cambia; il suo supporto sì, e non avevo controllato quale. `PREMISE_TAG` mancante sotto una conclusione che sembrava reggersi da sola.
-- **Il reperto collaterale, che vale una riga in coda e non un'indagine:** due dei quattro preprint (`Steinberg 2024`, `Obeid 2026`) sono citati a DOI di preprint **benché pubblicati** come `PMID 42397075` e `PMID 42422765`. **Il corpus contiene ora almeno due paper la cui citazione più recente in letteratura punta a una versione che non abbiamo.**
-- **Cosa lo renderebbe generale invece che aneddotico:** un controllo su ogni review nel corpus che confronti **quante fonti non referate cita** con **quante ne dichiara tali**. Riporterebbe `matched N of population P` ed esibirebbe `P − N`, che è la forma che Mirror ha isolato oggi. Non l'ho costruito: è infrastruttura e questa era una sessione di lettura.
+- 🔴 **Where it weighs:** two citations in section 6 (WWOX among the most dysregulated oligodendroglial genes; the cuprizone result *«at least in part through regulation of the key oligodendrocyte transcription factor SOX10»*) and **four distinct rows of Table 1** — Olig2-Cre O-KO, the cuprizone challenge on that line, the ex vivo OPC culture, the snRNA-seq of MS lesions. Table 2 calls the cell-autonomous concept *«a particularly important emerging concept»* and the SOX10 mechanisms *«a major new direction»*.
+- **Whoever reads Table 1 carries away four rows of murine evidence without knowing that none is peer-reviewed.**
+- 🔴 **Consequence already paid, on me:** I had recorded the basal-versus-cuprizone contrast as a *conditional requirement* with the formula *«an unchallenged oligodendroglial readout is a false negative by construction»*. **Downgraded to `IPOTESI`**: single source, not peer-reviewed. The shape of the finding does not change; its support does, and I had not checked which. `PREMISE_TAG` missing under a conclusion that seemed to stand on its own.
+- **The collateral finding, worth a line in the queue and not an investigation:** two of the four preprints (`Steinberg 2024`, `Obeid 2026`) are cited at preprint DOIs **although published** as `PMID 42397075` and `PMID 42422765`. **The corpus now contains at least two papers whose most recent citation in the literature points to a version we do not have.**
+- **What would make it general instead of anecdotal:** a check on every review in the corpus that compares **how many non-peer-reviewed sources it cites** with **how many it declares as such**. It would report `matched N of population P` and display `P − N`, which is the form Mirror isolated today. I have not built it: it is infrastructure and this was a reading session.
 - 🔴 **AGGIUNTO LA SERA STESSA — l'asimmetria dei preprint non è isolata: è una delle TRE compressioni indipendenti dello stesso documento, su tre lati diversi.** Tre istanze indipendenti in un solo testo non sono uno stile: sono un modo di leggere le fonti, ed è una proprietà della superficie che un lettore a valle eredita per intero.
 
   | lato | la review dice | il suo stesso primario mostra |
   |---|---|---|
   | **molecolare** | AAV9 ha *«restored deep-layer neuronal markers (CTIP2, SATB2)»* | SATB2 va da wild type a **undici volte** wild type, e **la parentesi WT-vs-trattato non è disegnata** (`PMID 42397075`) |
-  | **terapeutico** | rimuovere WPRE *«aimed at avoiding excessive or poorly controlled transgene expression while preserving sufficient therapeutic efficacy»* | la rimozione richiese **sei volte la dose**, e §11 della review stessa nomina l'alta dose come la principale preoccupazione regolatoria pediatrica (`PMID 42422765`) |
-  | **clinico** | *«a homozygous missense WWOX mutation (p.Ser304Tyr) … despite the mutation type typically being associated with milder phenotypes»* | la variante è **ACMG «Unclear clinical significance»**, gli autori scrivono che la patogenicità *«require[s] validation»*, e c'è un **secondo candidato in `CACNA1A`** contro una DEE **autosomica dominante** (`PMID 39416860`) |
+  | **therapeutic** | removing WPRE *«aimed at avoiding excessive or poorly controlled transgene expression while preserving sufficient therapeutic efficacy»* | the removal required **six times the dose**, and §11 of the review itself names high dose as the main paediatric regulatory concern (`PMID 42422765`) |
+  | **clinical** | *«a homozygous missense WWOX mutation (p.Ser304Tyr) … despite the mutation type typically being associated with milder phenotypes»* | the variant is **ACMG «Unclear clinical significance»**, the authors write that pathogenicity *«require[s] validation»*, and there is a **second candidate in `CACNA1A`** against an **autosomal dominant** DEE (`PMID 39416860`) |
 
-  **Tre volte la metà semplice**, e ogni volta la metà che cade è quella che introdurrebbe una qualificazione. Nessuna delle tre è visibile leggendo la review; tutte e tre lo sono leggendo **ciò che la review cita**. Fonti: `FT-045` · `FT-065` · manifest `PMID42128308.json` entries[5], entries[6], entries[23], entries[24].
-- 🔴 **QUARTA, TROVATA DOPO LE ALTRE TRE, E DI UNA SPECIE DIVERSA: le prime tre RIDUCONO un risultato, questa ne INVERTE il senso.** La review presenta il caso dell'introne 4 di Oliver 2023 come una crepa nel framework — *«technically falls under category 2 … However, the observed clinical severity was comparable to that of patients with category 1 genotypes»*. Ma Oliver **codifica quella delezione come null**, perché causa lo skipping dell'esone 5 mentre quella dell'introne 3 è benigna, e tabula il paziente 6 come **`Missense/null`**: un ordinario caso di classe 2. E in uno schema dove la classe 2 **non mostra alcun fenotipo intermedio**, un classe-2 grave quanto un classe-1 è **il risultato atteso**. La review lo offre come anomalia; è il framework che funziona come la sua fonte dice che funziona. Fonte: `FT-056`, `FTR-20260810-36779245-03`.
+  **Three times the simple half**, and each time the half that falls is the one that would introduce a qualification. None of the three is visible reading the review; all three are visible reading **what the review cites**. Sources: `FT-045` · `FT-065` · manifest `PMID42128308.json` entries[5], entries[6], entries[23], entries[24].
+- 🔴 **FOURTH, FOUND AFTER THE OTHER THREE, AND OF A DIFFERENT KIND: the first three REDUCE a result, this one INVERTS its sense.** The review presents the case of the intron 4 of Oliver 2023 as a crack in the framework — *«technically falls under category 2 … However, the observed clinical severity was comparable to that of patients with category 1 genotypes»*. But Oliver **codes that deletion as null**, because it causes skipping of exon 5 whereas the intron 3 one is benign, and tabulates patient 6 as **`Missense/null`**: an ordinary class 2 case. And in a scheme where class 2 **shows no intermediate phenotype**, a class-2 as severe as a class-1 is **the expected result**. The review offers it as an anomaly; it is the framework working as its source says it works. Source: `FT-056`, `FTR-20260810-36779245-03`.
 
 ---
 
-> ## 🔢 Nota di allocazione — `089` lasciato libero
-> Il blocco `085`–`088` era il mio, dichiarato. Questa voce arriva dopo ed è indipendente, quindi
+> ## 🔢 Allocation note — `089` left free
+> The block `085`–`088` was mine, declared. This entry comes after and is independent, so
 > prendo **`090`** lasciando `089` come stacco, per la ragione già scritta sopra: l'allocazione
 > è concorrente e non guardata, e nel frattempo altri attori hanno allocato.
 
 ### DL-BIO-090 — «Missenso» non è una classe funzionale: la premessa sotto la traccia ipomorfi/ASO va riscritta, non difesa con un controesempio
 - **Status:** open · **Tag epistemico:** `DATO` sulle tre osservazioni, `INFERENZA` sulla riscrittura.
-- **Perché esiste questa voce:** oggi la premessa *«missenso ⇒ funzione residua ⇒ più lieve»* è stata attaccata due volte cercando un **controesempio** — Feng 2024, poi Oliver 2023. **Era il modo sbagliato di affrontarla.** Un controesempio presuppone che la categoria sia ben formata e che qualche membro si comporti male. Qui è la **categoria** a non esistere.
+- **Why this entry exists:** today the premise *«missense ⇒ residual function ⇒ milder»* was attacked twice by looking for a **counterexample** — Feng 2024, then Oliver 2023. **That was the wrong way to tackle it.** A counterexample presupposes that the category is well formed and that some member behaves badly. Here it is the **category** that does not exist.
 
 - 🔴 **Le tre osservazioni, tutte dalla stessa fonte e tutte verbatim:**
 
@@ -2550,129 +2550,129 @@ Aperto il rif. 3 (`PMID 24550385`, `FT-054`) sono emerse tre cose che riscrivono
   |---|---|
   | **stesso residuo, due malattie** | *«p.Pro47 has been associated with two pathogenic variants; the more conservative change to threonine was found in SCAR12»* — contro l'arginina in WWOX-DEE |
   | **nessuna via di scampo regionale** | *«no region of the gene emerged as specific for being associated with WWOX-DEE»*; le due missenso SCAR12 stanno **vicine** a varianti DEE |
-  | **nessun intermedio, dalla fonte dello schema** | *«We found no difference between individuals with one or two missense variants and therefore no evidence to support an "intermediate" phenotype»* |
+  | **no intermediate, from the source of the scheme** | *«We found no difference between individuals with one or two missense variants and therefore no evidence to support an "intermediate" phenotype»* |
 
-- **La riscrittura, e va usata al posto della premessa vecchia:** la gravità in WWOX è **specifica della sostituzione**, non del tipo di variante, non del residuo e non della regione. `p.Pro47Thr` e `p.Pro47Arg` sono entrambi missensi sullo **stesso residuo** e danno malattie diverse. Quindi:
-  - **`missense` è una categoria di annotazione, non una categoria funzionale.** Usarla per predire la gravità, la funzione residua o l'idoneità a un approccio terapeutico è una **inferenza non supportata**, e ogni volta che compare in questo repository va sostituita con la domanda *«questa sostituzione, misurata come?»*.
-  - **La sola stratificazione che i dati sostengono è binaria e su un asse solo:** null/null contro *almeno un missenso*, sulla **sopravvivenza** (p = .0085). Sull'esordio delle crisi **nessuna differenza fra i tre gruppi** (p = .65).
-  - 🔴 **Conseguenza per la traccia ASO/ipomorfi:** un allele non è un bersaglio ASO perché è missenso. Lo è se **quella sostituzione** lascia proteina misurabilmente funzionale — che è la domanda di `DL-BIO-085`, dove `P47T` mostra proteina a livello wild type e funzione persa per fallimento di interazione. **Le due voci sono la stessa domanda vista dalle due estremità:** 085 dice che l'abbondanza non misura la funzione, 090 dice che l'annotazione non la predice. **Fra le due non resta nessuna scorciatoia: la funzione va misurata.**
+- **The rewrite, and it is to be used in place of the old premise:** severity in WWOX is **specific to the substitution**, not to the variant type, not to the residue and not to the region. `p.Pro47Thr` and `p.Pro47Arg` are both missense at the **same residue** and give different diseases. Therefore:
+  - **`missense` is an annotation category, not a functional category.** Using it to predict severity, residual function or suitability for a therapeutic approach is an **unsupported inference**, and every time it appears in this repository it must be replaced with the question *«this substitution, measured how?»*.
+  - **The only stratification the data support is binary and on a single axis:** null/null versus *at least one missense*, on **survival** (p = .0085). On seizure onset **no difference among the three groups** (p = .65).
+  - 🔴 **Consequence for the ASO/hypomorph track:** an allele is not an ASO target because it is missense. It is one if **that substitution** leaves measurably functional protein — which is the question of `DL-BIO-085`, where `P47T` shows protein at wild-type level and function lost through failure of interaction. **The two entries are the same question seen from its two ends:** 085 says that abundance does not measure function, 090 says that annotation does not predict it. **Between the two no shortcut remains: function has to be measured.**
 
-- 🔴 **E la ricorrenza cambia quanto vale rispondere.** `p.Gln230Pro` compare in **tre dei dodici pazienti non imparentati** di Oliver — omozigote in due — **più sei famiglie già riportate** da Iran, Afghanistan, Francia e Marocco. È **l'allele missenso WWOX-DEE più ricorrente della letteratura**, ed è quello attorno a cui è costruito l'intero lavoro di proteostasi di questo repository. La domanda su Q230P non è uno studio di caso: **riguarda l'allele più frequente del campo.**
+- 🔴 **And recurrence changes how much answering is worth.** `p.Gln230Pro` appears in **three of Oliver's twelve unrelated patients** — homozygous in two — **plus six families already reported** from Iran, Afghanistan, France and Morocco. It is **the most recurrent WWOX-DEE missense allele in the literature**, and it is the one around which the whole proteostasis work of this repository is built. The question about Q230P is not a case study: **it concerns the most frequent allele in the field.**
 
-- **Cautela sull'unico numero che qualcuno sarà tentato di citare come prognosi:** la coorte di Oliver è dichiaratamente **più anziana** (media 8a 2m contro 3a 4m) e **meno letale** (23% contro 38%) della letteratura con cui è messa in pool, con null/null al 50% contro 60%. La curva di sopravvivenza è un **confronto fra gruppi**, non una prognosi. Chi la citasse come prognosi userebbe un dato di ascertainment come dato clinico.
+- **Caution on the only number that someone will be tempted to cite as prognosis:** Oliver's cohort is declaredly **older** (mean 8y 2m versus 3y 4m) and **less lethal** (23% versus 38%) than the literature it is pooled with, with null/null at 50% versus 60%. The survival curve is a **comparison between groups**, not a prognosis. Whoever cited it as prognosis would be using an ascertainment datum as a clinical datum.
 
-- **Cosa serve per muoverlo di un gradino:** un saggio funzionale per singola sostituzione — non abbondanza, non solubilità, ma **occupazione di un partner di interazione** — applicato per primo a `Q230P` per ricorrenza e a `P47T`/`P47R` perché sono la coppia che dimostra il punto sullo stesso residuo.
+- **What it takes to move it up one step:** a functional assay per single substitution — not abundance, not solubility, but **occupancy of an interaction partner** — applied first to `Q230P` for recurrence and to `P47T`/`P47R` because they are the pair that demonstrates the point on the same residue.
 - **Interconnessioni:** `DL-BIO-085` · `DL-META-088` · `FT-065` · `FT-056` · `DEFAULTS THAT BIT US` in [[dismissal_ledger_current]] · [[claim_registry_current]].
-- **Destinazione dichiarata:** **materiale per un commit candidate.** È una *sostituzione* di premessa, non un'aggiunta, quindi tocca affermazioni già in stato canonico e la promozione va fatta da chi possiede il gate, non da me.
+- **Destinazione dichiarata:** **material for a commit candidate.** It is a premise *replacement*, not an addition, so it touches statements already in canonical state and the promotion has to be done by whoever owns the gate, not by me.
 - **Interconnessioni:** `FT-045` · `DL-MECH-086` · manifest `PMID42128308.json` entries[7], entries[23], entries[24].
 - **Destinazione dichiarata:** **materiale per un commit candidate**.
-- 🔵 **Append-only, 2026-09-26 (`BATCH_20260926_MALLARET`) — le parole su P47T in questa voce sono più forti della fonte.** In Mallaret 2014 (PMID 24369382) la proteina P47T è *presente, di abbondanza simile ai controlli all'ispezione visiva (non quantificata)*, in un solo paziente e senza densitometria — non "a livelli normali" o "a livello wild type" come misura; il binding è perduto *in vitro* verso un solo peptide PPPY (WBP1), e la generalizzazione ai motivi PPxY è della didascalia degli autori. Vedi [[claim_registry_current#CLAIM 030]]. **Nessun altro contenuto di questa voce è modificato.**
+- 🔵 **Append-only, 2026-09-26 (`BATCH_20260926_MALLARET`) — the words about P47T in this entry are stronger than the source.** In Mallaret 2014 (PMID 24369382) the P47T protein is *present, of abundance similar to controls on visual inspection (not quantified)*, in a single patient and without densitometry — not "at normal levels" or "at wild-type level" as a measurement; binding is lost *in vitro* towards a single PPPY peptide (WBP1), and the generalisation to PPxY motifs is from the authors' caption. See [[claim_registry_current#CLAIM 030]]. **No other content of this entry is changed.**
 
 ---
 
-> 🔴 **Nota di merge, 2026-08-11.** Le due voci che seguono arrivano da un terzo ramo che ha
+> 🔴 **Merge note, 2026-08-11.** The two entries that follow arrive from a third branch that had
 > appeso al ledger contro un'istantanea anteriore. **Tenute entrambe**, come sempre: un ledger
-> append-only si somma, non si sceglie.
+> append-only adds up, one does not choose.
 >
 > *(Rinumerate una seconda volta un'ora dopo, `091/092 → 096/097`, alla fusione del quarto
-> ramo: quello alloca `091`–`095` e `FTR-…` nomina `DL-META-091` **sei volte** dentro la
-> catena hash. Stessa regola, stesso verso: si muove chi non è nominato da una ricevuta
-> incatenata. Ho scoperto la collisione solo alla seconda passata perché la prima
-> enumerazione cercava `^### DL-` e quelle intestazioni portano un emoji prima
+> branch: that one allocates `091`–`095` and `FTR-…` names `DL-META-091` **six times** inside the
+> hash chain. Same rule, same direction: the one that moves is the one not named by a chained
+> receipt. I discovered the collision only on the second pass because the first
+> enumeration searched for `^### DL-` and those headings carry an emoji before
 > dell'identificatore — **l'anti-pattern sulla decorazione delle intestazioni che ho scritto
-> ieri, che ha morso me oggi.** Il LINT deve normalizzarla, ed è già registrato come debito.)*
+> yesterday, which bit me today.** The LINT must normalise it, and it is already recorded as debt.)*
 >
 > 🔴 **CORREZIONE, scritta dopo aver rinumerato e verificato: la collisione non c'era, e la
-> premessa che me l'ha fatta vedere l'ho presa da una nota di merge invece che dai dati.**
+> premise that made me see it I took from a merge note instead of from the data.**
 >
-> Avevo letto `DL-METH-085` contro `DL-BIO-085` come collisione perché una nota precedente in
-> questo stesso file dichiara che qui la numerazione è *«globale fra le famiglie»* — e su
-> quella base aveva già rinumerato `DL-THER-081`. **I dati dicono il contrario, e in modo
+> I had read `DL-METH-085` against `DL-BIO-085` as a collision because an earlier note in
+> this same file declares that here the numbering is *«global across families»* — and on
+> that basis it had already renumbered `DL-THER-081`. **The data say the opposite, and in a
 > netto:** `DL-BIO-001`, `DL-MECH-001`, `DL-MOL-001` e `DL-REPO-001` convivono da sempre in
-> questo ledger, e così `002`. La numerazione **è per famiglia**. Né `085`/`086` né
-> `DL-METH-091` contro `DL-META-091` erano collisioni.
+> this ledger, and so is `002`. The numbering **is per family**. Neither `085`/`086` nor
+> `DL-METH-091` against `DL-META-091` were collisions.
 >
 > Quindi le due rinumerazioni — `085 → 091 → 096`, `086 → 092 → 097` — **non servivano**.
-> Restano applicate perché gli identificatori risultanti sono validi e unici e un terzo giro di
+> They stay applied because the resulting identifiers are valid and unique and a third round of
 > rinomina costerebbe più di quanto vale, ma restano registrate come **non necessarie**, non
-> come dovute. I riferimenti sono stati ri-puntati insieme, il che è l'unica parte che era
+> as due. The references were re-pointed together, which is the only part that was
 > giusta a prescindere.
 >
-> **Il reperto vero non è il mio errore: è come si è propagato.** Una nota di merge ha
-> asserito una regola, la nota successiva l'ha applicata senza verificarla, e la terza — la
-> mia — l'ha applicata due volte. Nessuno l'ha controllata contro il file che la conteneva. È
+> **The real finding is not my error: it is how it propagated.** A merge note
+> asserted a rule, the next note applied it without verifying it, and the third —
+> mine — applied it twice. Nobody checked it against the file that contained it. It is
 > `PREMISE: DEFAULT_FROM_TEXTBOOK` nella sua forma locale: **una premessa troppo ovvia per
 > essere riletta, e sbagliata**.
 >
-> 🟡 **SECONDA CORREZIONE, e stavolta l'errore è dentro la riga che diagnosticava il primo.**
+> 🟡 **SECOND CORRECTION, and this time the error is inside the line that was diagnosing the first.**
 >
-> Avevo scritto qui che `DL-MECH-017` e `DL-MECH-055` erano *«le collisioni vere, che nessuno
-> ha visto»*. **Non lo sono.** Le seconde occorrenze sono blocchi `### STATUS UPDATE — …`,
-> cioè aggiornamenti append-only a una voce esistente: il modo in cui questo ledger è
+> I had written here that `DL-MECH-017` and `DL-MECH-055` were *«the real collisions, which nobody
+> had seen»*. **They are not.** The second occurrences are `### STATUS UPDATE — …` blocks,
+> that is, append-only updates to an existing entry: the way in which this ledger is
 > progettato per funzionare. Lo stesso vale per `DL-MOL-006` e `DL-MOL-008`, che una ricerca
-> più larga aggiunge e che sono blocchi `### Update — …`. **Zero duplicati veri.**
+> wider adds and which are `### Update — …` blocks. **Zero real duplicates.**
 >
-> Avevo contato gli identificatori nelle intestazioni senza distinguere una **definizione** da
+> I had counted the identifiers in the headings without distinguishing a **definition** from
 > un **aggiornamento** — cioè un predicato plausibile che risponde a una domanda diversa da
-> quella che gli ponevo, con un risultato ben formato. È **esattamente la classe che la riga
+> the one I was putting to it, with a well-formed result. It is **exactly the class that the line
 > qui sopra stava diagnosticando**, commessa mentre la scrivevo.
 >
-> E la conseguenza pratica è la parte che conta: un controllo di unicità `DL-` costruito su
-> quel conteggio avrebbe segnalato **ogni blocco `STATUS UPDATE`**, cioè la pratica che questo
-> ledger esiste per rendere possibile — e il suo numero sarebbe cresciuto con la qualità del
+> And the practical consequence is the part that counts: a `DL-` uniqueness check built on
+> that count would have flagged **every `STATUS UPDATE` block**, that is, the practice that this
+> ledger exists to make possible — and its number would have grown with the quality of the
 > lavoro. **Una guardia progettata a partire da un elenco di difetti non aggiudicato punisce
-> la pratica che genera quei "difetti".** L'aggiudicazione non è una cortesia prima di
-> costruire: è il passo che decide se è una guardia o un freno.
+> the practice that generates those "defects".** Adjudication is not a courtesy before
+> building: it is the step that decides whether it is a guard or a brake.
 >
-> L'allarme sbagliato resta scritto accanto alla sua correzione invece di essere cancellato,
-> che è la regola di questo file. Trovato da un altro attore che ha aperto le intestazioni
+> The wrong alarm stays written next to its correction instead of being deleted,
+> which is the rule of this file. Found by another actor who opened the headings
 > invece di riportare il mio numero.
 
 ---
 
 ### DL-METH-096 — **Il commentary di un autore sul proprio paper non è un riassunto: la modalità epistemica si degrada, e in modo asimmetrico**
 
-- **Classificazione:** `DATO` sul fatto misurato (le occorrenze sono contate contro due artefatti impronta-verificati); `INFERENZA` sulla generalizzazione oltre questo laboratorio.
-- **Fonte:** `PMID 27308504` (Hazan, Abu-Odeh, Hofmann, Aqeilan, *Mol Cell Oncol* 2015 — `article-commentary`) contro `PMID 25331887` (Abu-Odeh *et al.*, *PNAS* 2014), entrambi dichiarati come `article_text` nello stesso manifest e citati verbatim su entrambi i lati. `FTR-20260810-27308504-01`.
-- **Il reperto.** Quattro attenuazioni presenti nel paper primario mancano dall'Author's View che gli stessi autori gli dedicano un anno dopo: (1) il modale — *«might result in»* diventa *«results in»*, stessa costruzione, operatore epistemico cancellato; (2) la parola **«Hypothetical»**, che nel primario intitola la figura-modello e nel commentary non compare mai (`hypothetic`: **zero occorrenze** su tutto il documento); (3) la **citazione a terzi** per la freccia ATM→ITCH, che il primario attribuisce al suo rif. 42 (Santini, *Oncogene* 2014) e il commentary asserisce senza numero, dentro un modello presentato come proprio, **senza quel riferimento in bibliografia**; (4) l'**attribuzione della stabilizzazione**, che il commentary assegna al rif. 5 (`25331887`) mentre `25331887` la assegna al proprio rif. 3 (`24550385`) — cioè al paper che l'ha davvero misurata, letto da A in questa stessa sessione.
-- 🔴 **Perché è un reperto di metodo e non un rilievo.** L'unico *«might»* superstite dell'intero commentary sta sull'**ipotesi introduttiva che gli autori poi dichiarano confermata** — l'unico posto dove un'attenuazione non costa nulla. E l'unico segno di incertezza dell'intera figura, un `?` in grassetto, sta accanto al complesso **MRE11/RAD50/NBS1**, che non è nominato né nel testo del commentary né nella prosa corrente del primario. **Il lessico dell'attenuazione non si perde: si ridistribuisce** — resta sull'ipotesi superata e su ciò che non è rivendicazione propria, sparisce dalle conclusioni vive. È l'asimmetria ordinaria della fiducia nei propri risultati, ed è esattamente il motivo per cui un commentary non può essere letto come sintesi di ciò che è stabilito.
-- **Conseguenza per il genotipo di riferimento, e non è metodologica.** Lo schema etichetta i due rami con **simboli di genotipo** — `WWOX+/+` contro `WWOX+/−` sopra `WWOX−/−` — e il ramo mutante termina in una freccia disegnata verso **«Cancer»**. Gli esperimenti dietro quel ramo sono HEK293-Sh-WWOX, MCF7-shWWOX e MEF Wwox-KO: un knockdown e un nullo. **Nel primario non esiste alcun sistema eterozigote**, ed è per questo che il primario scriveva *«might»*. Una frase di didascalia può leggersi come abbreviazione di «cellule con meno WWOX»; un `WWOX+/−` stampato su un diagramma no — ed è la forma più trasferibile che una affermazione possa assumere. Per un modello i cui portatori hanno genitori eterozigoti, questo è un rischio di trasferimento specifico, **e si è visto guardando i pixel, non leggendo la didascalia**.
-- **Il caso di controllo, registrato per primo nel manifest.** Non tutto è gonfiato: la monomerizzazione di ATM WWOX-dipendente è una misura reale (Fig 4D del primario, co-IP Flag-ATM/YFP-ATM) e questo corpus **possiede già un locator su quel pannello** — `PMID25331887 entries[26]`. Il verbo più forte del commentary, *«revealed»*, lì è guadagnato. Quattro scarti contro un documento per il resto accurato: è l'unico tipo di scarto che valga la pena riportare.
-- **REVIVAL_TRIGGER / falsificazione:** la generalizzazione cade se un secondo Author's View di un laboratorio diverso, letto con lo stesso metodo — conteggio delle attenuazioni su entrambi i lati contro artefatti impronta-verificati — mostra modalità **conservata**. Un solo caso non stabilisce un tasso: `FT-068` fornisce due paper dello stesso gruppo su cui provare, e la prova sarebbe più forte su un gruppo terzo.
-- **Conseguenza operativa immediata:** nessun claim canonico può citare `PMID 27308504` come fonte di alcunché. È `article-commentary`, non ha dati primari, e ogni sua asserzione empirica è una riformulazione di `25331887`. Vale come **oggetto di studio sulla trasmissione della modalità**, non come evidenza.
+- **Classificazione:** `DATO` on the measured fact (the occurrences are counted against two fingerprint-verified artefacts); `INFERENZA` on the generalisation beyond this laboratory.
+- **Fonte:** `PMID 27308504` (Hazan, Abu-Odeh, Hofmann, Aqeilan, *Mol Cell Oncol* 2015 — `article-commentary`) against `PMID 25331887` (Abu-Odeh *et al.*, *PNAS* 2014), both declared as `article_text` in the same manifest and quoted verbatim on both sides. `FTR-20260810-27308504-01`.
+- **The finding.** Four hedges present in the primary paper are missing from the Author's View that the same authors devote to it one year later: (1) the modal — *«might result in»* becomes *«results in»*, same construction, epistemic operator deleted; (2) the word **«Hypothetical»**, which in the primary titles the model figure and in the commentary never appears (`hypothetic`: **zero occurrences** in the whole document); (3) the **third-party citation** for the ATM→ITCH arrow, which the primary attributes to its ref. 42 (Santini, *Oncogene* 2014) and the commentary asserts without a number, inside a model presented as its own, **without that reference in the bibliography**; (4) the **attribution of the stabilisation**, which the commentary assigns to ref. 5 (`25331887`) while `25331887` assigns it to its own ref. 3 (`24550385`) — that is, to the paper that actually measured it, read by A in this same session.
+- 🔴 **Why it is a method finding and not a quibble.** The only surviving *«might»* in the whole commentary sits on the **introductory hypothesis that the authors then declare confirmed** — the only place where a hedge costs nothing. And the only sign of uncertainty in the whole figure, a bold `?`, sits next to the **MRE11/RAD50/NBS1** complex, which is named neither in the text of the commentary nor in the running prose of the primary. **The vocabulary of hedging is not lost: it is redistributed** — it stays on the superseded hypothesis and on what is not their own claim, it disappears from the live conclusions. It is the ordinary asymmetry of confidence in one's own results, and it is exactly why a commentary cannot be read as a synthesis of what is established.
+- **Consequence for the reference genotype, and it is not methodological.** The scheme labels the two branches with **genotype symbols** — `WWOX+/+` versus `WWOX+/−` above `WWOX−/−` — and the mutant branch ends in an arrow drawn towards **«Cancer»**. The experiments behind that branch are HEK293-Sh-WWOX, MCF7-shWWOX and Wwox-KO MEFs: a knockdown and a null. **In the primary there is no heterozygous system at all**, and that is why the primary wrote *«might»*. A caption sentence can be read as shorthand for «cells with less WWOX»; a `WWOX+/−` printed on a diagram cannot — and it is the most transferable form a statement can take. For a model whose carriers have heterozygous parents, this is a specific transfer risk, **and it was seen by looking at the pixels, not by reading the caption**.
+- **The control case, recorded first in the manifest.** Not everything is inflated: the WWOX-dependent monomerisation of ATM is a real measurement (Fig 4D of the primary, Flag-ATM/YFP-ATM co-IP) and this corpus **already holds a locator on that panel** — `PMID25331887 entries[26]`. The strongest verb of the commentary, *«revealed»*, is earned there. Four discrepancies against a document otherwise accurate: it is the only kind of discrepancy worth reporting.
+- **REVIVAL_TRIGGER / falsification:** the generalisation falls if a second Author's View from a different laboratory, read with the same method — counting the hedges on both sides against fingerprint-verified artefacts — shows modality **preserved**. A single case does not establish a rate: `FT-068` provides two papers from the same group on which to try, and the test would be stronger on a third group.
+- **Immediate operational consequence:** no canonical claim may cite `PMID 27308504` as the source of anything. It is `article-commentary`, it has no primary data, and every empirical assertion in it is a reformulation of `25331887`. It counts as an **object of study on the transmission of modality**, not as evidence.
 - **Interconnessioni:** `IMPORTED_PREMISE_ATTRIBUTION_GATE` · `DL-METH-084` · `DL-MECH-083` · [[epistemic_discipline]] · `FT-066` · `FT-069`.
 
 ---
 
 ### DL-METH-097 — **In nove superfici su trentaquattro le didascalie stanno FUORI dal `<body>`, e chi legge col `<body>` non le vede mai**
 
-*(Titolo corretto il 2026-08-11 da «dieci su trentacinque». Il numero era sbagliato — il decimo
-stava in `/tmp` e non nel `files/` condiviso — ed è stato corretto nell'append qui sotto lo stesso
-giorno, ma **il titolo era rimasto quello vecchio**. È letteralmente la lezione che questa
-sessione ha già scritto una volta: **a viaggiare è il titolo**, non l'ultimo paragrafo.)*
+*(Title corrected on 2026-08-11 from «ten out of thirty-five». The number was wrong — the tenth
+was in `/tmp` and not in the shared `files/` — and it was corrected in the append below on the same
+day, but **the title had remained the old one**. It is literally the lesson that this
+session has already written once: **it is the title that travels**, not the last paragraph.)*
 
 *(Rinumerata `092 → 097` alla fusione dello stesso giorno, per collisione con `DL-MECH-092`
 di un altro ramo. Le due modifiche sono arrivate sullo stesso titolo da due lati e sono state
 tenute entrambe: il numero da qui, il conteggio corretto dall'altro. **Scegliere un lato
-avrebbe silenziosamente disfatto una correzione**, che è il modo in cui una fusione perde
-lavoro senza che nessuno se ne accorga.)*
+would have silently undone a correction**, which is the way a merge loses
+work without anyone noticing.)*
 
-- **Classificazione:** `DATO` — censimento meccanico su tutte le superfici XML del `files/` condiviso, riproducibile con cinque righe.
-- **Il numero.** **10 su 35** superfici XML collocano gli elementi `<fig>` fuori da `<body>`: `21318118`, `22193544`, `23370280`, **`24308844`**, `27551470`, `30755385`, `31340538`, `33255508`, `34747138`, e — reperto d'origine — `23435430` nella via `efetch`, dove Europe PMC invece le include. Sullo stesso articolo le due vie danno corpo di 29 341 contro 46 114 caratteri: **la differenza sono otto didascalie.**
-- 🔴 **DOVE *NON* È IL PROBLEMA, dichiarato per primo perché stavo per sbagliarlo.** Ero a un passo dall'affermare che questo apre un buco di verifica. **È falso, e l'ho verificato prima di scriverlo.** `_xml_surfaces` di `main` percorre l'**articolo**, non il `<body>`: separa l'abstract e nient'altro. Provato direttamente — una didascalia di `24308844`, presa da dentro un `<fig>` fuori dal corpo, viene trovata dall'estrattore del validatore (`mode=folded`). **I locator su didascalia restano verificabili ovunque stiano.** Il contratto è sano.
-- **DOVE È, DAVVERO: è un difetto di *lettura*, non di *verifica*.** Su quei dieci articoli, un agente che legga con un estrattore delimitato al `<body>` — come il mio `extract_body.py` — **non vede una sola didascalia**. Non riceve un errore, non vede un buco: riceve un testo che scorre bene e sembra completo. E il manifest passa lo stesso, perché il validatore controlla ciò che *hai citato*, non ciò che *hai potuto leggere*.
-- 🔴 **E ha morso me, misurabilmente.** `PMID 24308844` è uno dei dieci: 0 didascalie su 7 dentro il corpo, e l'ho letto con l'estrattore delimitato. Il suo manifest **non contiene un solo locator su didascalia** — le sette voci figura sono tutte attestazioni da pixel. Su `25331887`, dove la superficie era HTML e le didascalie stavano nella pagina, ne ho due, ed **entrambe portano peso**: la didascalia che nomina un agente diverso da quello del testo, e la parola «Hypothetical» che oggi è diventata il reperto centrale di `DL-METH-096`. L'assenza su `24308844` sembrava una scelta di budget — è ciò che dice `FT-055`. **Non lo era: era una superficie che non ho mai visto.**
-- **Perché è la terza volta che la stessa lezione si ripresenta cambiando forma.** «Superficie strutturata trovata» non implica «migliore superficie figure trovata» (già a manuale). Non implica **«tutte le vie mettono le stesse cose nel corpo»**. E su `27308504`, poche ore prima, avevo scelto `efetch` **contro** Europe PMC perché solo `efetch` portava le referenze strutturate — la scelta opposta a quella giusta qui. **Non esiste una via preferibile: esiste una domanda da porre a ogni articolo, su che cosa serve citare.**
-- **Conseguenza operativa, e costa cinque righe:** prima di dichiarare un `article_text`, contare `<fig>` dentro `<body>` contro `<fig>` nell'articolo. Se differiscono, o si sceglie la via che le include, o si dichiara esplicitamente che le didascalie vanno lette a parte. Il conteggio va nel manifest accanto a `figure_coverage`, che oggi misura quante figure hanno un locator e **non** se le loro didascalie erano leggibili.
-- **REVIVAL_TRIGGER:** se una futura versione di `_xml_surfaces` restringesse l'estrazione al `<body>` — ottimizzazione plausibile e apparentemente innocua — il difetto di lettura diventerebbe **anche** un difetto di verifica, e dieci manifest esistenti cambierebbero verdetto in silenzio. Da rileggere prima di qualunque modifica a quella funzione.
+- **Classificazione:** `DATO` — mechanical census over all the XML surfaces of the shared `files/`, reproducible with five lines.
+- **The number.** **10 out of 35** XML surfaces place the `<fig>` elements outside `<body>`: `21318118`, `22193544`, `23370280`, **`24308844`**, `27551470`, `30755385`, `31340538`, `33255508`, `34747138`, and — the originating finding — `23435430` on the `efetch` route, where Europe PMC instead includes them. On the same article the two routes give a body of 29 341 versus 46 114 characters: **the difference is eight captions.**
+- 🔴 **WHERE THE PROBLEM IS *NOT*, declared first because I was about to get it wrong.** I was one step from asserting that this opens a verification hole. **It is false, and I checked it before writing it.** `_xml_surfaces` of `main` walks the **article**, not the `<body>`: it separates the abstract and nothing else. Tested directly — a caption of `24308844`, taken from inside a `<fig>` outside the body, is found by the validator's extractor (`mode=folded`). **Locators on captions remain verifiable wherever they are.** The contract is sound.
+- **WHERE IT REALLY IS: it is a *reading* defect, not a *verification* one.** On those ten articles, an agent reading with an extractor confined to `<body>` — like my `extract_body.py` — **does not see a single caption**. It receives no error, it sees no hole: it receives a text that flows well and seems complete. And the manifest passes all the same, because the validator checks what *you cited*, not what *you were able to read*.
+- 🔴 **And it bit me, measurably.** `PMID 24308844` is one of the ten: 0 captions out of 7 inside the body, and I read it with the confined extractor. Its manifest **contains not a single locator on a caption** — the seven figure entries are all pixel attestations. On `25331887`, where the surface was HTML and the captions were in the page, I have two, and **both carry weight**: the caption that names an agent different from that of the text, and the word «Hypothetical» which today became the central finding of `DL-METH-096`. The absence on `24308844` looked like a budget choice — that is what `FT-055` says. **It was not: it was a surface I never saw.**
+- **Why this is the third time the same lesson comes back changing shape.** «Structured surface found» does not imply «best figure surface found» (already in the manual). It does not imply **«all routes put the same things in the body»**. And on `27308504`, a few hours earlier, I had chosen `efetch` **over** Europe PMC because only `efetch` carried the structured references — the choice opposite to the right one here. **There is no preferable route: there is a question to put to every article, about what needs to be cited.**
+- **Operational consequence, and it costs five lines:** before declaring an `article_text`, count `<fig>` inside `<body>` against `<fig>` in the article. If they differ, either choose the route that includes them, or declare explicitly that the captions must be read separately. The count goes in the manifest next to `figure_coverage`, which today measures how many figures have a locator and **not** whether their captions were readable.
+- **REVIVAL_TRIGGER:** if a future version of `_xml_surfaces` narrowed the extraction to `<body>` — a plausible and apparently harmless optimisation — the reading defect would become **also** a verification defect, and ten existing manifests would silently change verdict. To be reread before any change to that function.
 - **Interconnessioni:** `FT-055` · `FT-066` · `FT-068` · `DL-METH-096` · `PATTERN_ALREADY_SOLVED_GATE` · [[gold_is_in_the_details]].
 
 #### Append 2026-08-10 — rimisurato dopo una contestazione, e il predicato adesso è scritto
 
-L'Orchestrator ha rimisurato questa classe e riportato **14 su 62, di cui 8 pure**, contro il mio
-10 su 35. Ho **rieseguito invece di accettare**, con uno script che pretende una radice assoluta e
-la stampa — la loro prima misura di questa stessa classe era sbagliata perché la shell aveva
-ereditato la cwd di un worktree, e la mia era stata scritta senza dichiarare il predicato.
+The Orchestrator remeasured this class and reported **14 out of 62, of which 8 pure**, against my
+10 out of 35. I **re-ran instead of accepting**, with a script that demands an absolute root and
+prints it — their first measurement of this same class was wrong because the shell had
+inherited the cwd of a worktree, and mine had been written without declaring the predicate.
 [`caption_census.py`](../../../framework/scripts/caption_census.py), predicato esplicito:
 `inbody = |{fig : fig ∈ descendants(body)}|` contro `tot = |{fig : fig ∈ descendants(article)}|`.
 
@@ -2680,7 +2680,7 @@ ereditato la cwd di un worktree, e la mia era stata scritta senza dichiarare il 
 
 | | |
 |---|---|
-| superfici XML analizzabili | **34** (35 file, 1 non analizzabile) |
+| parsable XML surfaces | **34** (35 files, 1 not parsable) |
 | tutte le didascalie dentro `<body>` | 22 |
 | **tutte fuori — la classe pura** | **7** |
 | alcune fuori | 2 |
@@ -2690,70 +2690,70 @@ ereditato la cwd di un worktree, e la mia era stata scritta senza dichiarare il 
 sette nomi: `21318118` · `22193544` · **`23370280`** · `24308844` · `27551470` · `31340538` ·
 `33255508`. Nessuna divergenza dove il difetto morde.
 
-🔴 **E il loro puntamento è il contributo più utile del messaggio:** `PMID23370280_Salah2013_PMC.xml`,
-**6 figure su 6 fuori dal corpo**, è il paper a cui lo stato attribuisce la stabilizzazione ITCH e
+🔴 **And their pointer is the most useful contribution of the message:** `PMID23370280_Salah2013_PMC.xml`,
+**6 figures out of 6 outside the body**, is the paper to which the state attributes the ITCH stabilisation and
 che nessuno ha letto. Chi lo aprirà con un estrattore delimitato non vedrà una sola didascalia —
 sullo stesso filone dove stanotte una didascalia («Hypothetical») è diventata il reperto centrale.
 
-**Dove le due misure divergevano — RISOLTO, e la causa è un carattere.** *(Aggiornato poche ore
-dopo: l'Orchestrator ha pubblicato il predicato, e pubblicarlo è bastato a chiudere la questione.
-Il paragrafo che segue è conservato com'era scritto, perché il ragionamento che ha portato alla
+**Where the two measurements diverged — RESOLVED, and the cause is one character.** *(Updated a few hours
+later: the Orchestrator published the predicate, and publishing it was enough to close the question.
+The paragraph that follows is kept as it was written, because the reasoning that led to the
 richiesta è il reperto; la risoluzione viene dopo.)*
 
 La loro riga «parziali» contiene `27308504`,
-`32581702`, `34268881`, `36779245`, `39416860`, che il predicato sopra dà **interamente dentro il
-corpo** (1/1, 4/4, 11/11, 4/4, 1/1). Ho cercato di ricostruire la loro definizione e ne ho
+`32581702`, `34268881`, `36779245`, `39416860`, which the predicate above gives as **entirely inside the
+body** (1/1, 4/4, 11/11, 4/4, 1/1). I tried to reconstruct their definition and
 falsificata una: su `34268881` i `<graphic>` sono **12** contro 11 `<fig>`, quindi contare le
 grafiche spiegherebbe quel caso — **ma non `36779245`, dove `<graphic>` e `<fig>` sono entrambi 4.**
-Non so quale predicato produca 14, e **non lo assumo**: chi ha misurato pubblichi il predicato,
+I do not know which predicate produces 14, and **I do not assume it**: let whoever measured publish the predicate,
 come io ho dovuto pubblicare il mio. *Due conteggi che non nominano la propria definizione non
 sono in disaccordo — non sono ancora confrontabili.*
 
-🔴 **E il predicato, pubblicato, conteneva la risposta: `re.findall(r"<fig\b|<figure\b", …)`.**
-**`<fig\b` matcha `<fig-count>`** — dopo `fig` viene un trattino, che è un confine di parola,
-quindi `\b` è soddisfatto. `<fig-count>` è un contatore di metadati JATS: vive in `<article-meta>`,
+🔴 **And the predicate, once published, contained the answer: `re.findall(r"<fig\b|<figure\b", …)`.**
+**`<fig\b` matches `<fig-count>`** — after `fig` comes a hyphen, which is a word boundary,
+so `\b` is satisfied. `<fig-count>` is a JATS metadata counter: it lives in `<article-meta>`,
 cioè **sempre fuori dal corpo, sempre esattamente uno**. Riprodotto qui in modo indipendente prima
-di accettarlo: su tutti e cinque i file contestati `fig-count` è **1 in `<article-meta>` e 0 in
+of accepting it: on all five contested files `fig-count` is **1 in `<article-meta>` and 0 in
 `<body>`**, e quel predicato applicato all'intero `files/` classifica come «parziali» esattamente
 **7** file. La classe «alcune fuori» dell'altra misura va a **zero**, e questa classificazione
-regge intatta. **Numero canonico: 9 su 34, di cui 7 pure.**
+holds intact. **Canonical number: 9 out of 34, of which 7 pure.**
 
 **Due cose che vale la pena tenere separate, perché insegnano l'opposto l'una dell'altra.**
 La ricostruzione che avevo tentato — contare i `<graphic>` — **era falsa**, e l'avevo falsificata
-io stesso su `36779245` invece di fermarmi al caso che tornava. Non aver assunto una risoluzione
-plausibile è ciò che ha lasciato spazio a quella vera. E la causa vera è **la stessa classe di
+myself on `36779245` instead of stopping at the case that added up. Not having assumed a plausible
+resolution is what left room for the true one. And the true cause is **the same class of
 `CC-` dentro `OCC-`**: una forma sintatticamente valida che punta alla cosa sbagliata, invisibile
 a qualunque controllo che verifichi soltanto che il conteggio sia ben formato. **Un conteggio
 plausibile non è un conteggio verificato**, e la differenza non si vede mai dal risultato — solo
 dal predicato.
 
-**Sulla popolazione, il disaccordo è invece di categoria e si chiude qui.** Loro contano 62 =
-35 XML + 27 HTML. **A un HTML questa domanda non si può porre:** una pagina ha esattamente un
-`<body>` e tutto ci sta dentro per costruzione, quindi «figure fuori dal corpo» non è né vero né
-falso — è indefinito. Le 27 superfici HTML vanno contate a parte e con un'altra domanda (*la
-didascalia è raggiungibile?*), mai sommate al denominatore di questa. Sommandole si abbassa la
-percentuale di una classe di rischio diluendola con casi che non possono appartenervi.
+**On the population, the disagreement is instead one of category and it closes here.** They count 62 =
+35 XML + 27 HTML. **This question cannot be put to an HTML:** a page has exactly one
+`<body>` and everything is inside it by construction, so «figures outside the body» is neither true nor
+false — it is undefined. The 27 HTML surfaces must be counted separately and with another question (*is the
+caption reachable?*), never added to the denominator of this one. Adding them lowers the
+percentage of a risk class by diluting it with cases that cannot belong to it.
 
-**Correzione al mio numero originale, e non è un arrotondamento.** Avevo scritto «10 su 35».
-Sono **9 su 34**: il decimo era `23435430`, che sta in `/tmp` e **non nel `files/` condiviso**, e
-il denominatore includeva un file non analizzabile. Ho contato insieme un artefatto del corpus e
-un artefatto di lavoro — esattamente il confine che [[CLAUDE]] impone di non attraversare, sbagliato
-da me nella riga che quel confine lo stava insegnando.
+**Correction to my original number, and it is not a rounding.** I had written «10 out of 35».
+It is **9 out of 34**: the tenth was `23435430`, which is in `/tmp` and **not in the shared `files/`**, and
+the denominator included a file that could not be parsed. I counted together a corpus artefact and
+a working artefact — exactly the boundary that [[CLAUDE]] requires one not to cross, got wrong
+by me in the very line that was teaching that boundary.
 
-- **Conseguenza operativa aggiuntiva:** `PMID42395553_PMC.xml` non è di questa classe ed è peggio —
+- **Additional operational consequence:** `PMID42395553_PMC.xml` is not of this class and is worse —
   9 586 byte, **nessun `<body>` e nessuna `<fig>`**: metadati soltanto, come `18487609`. È una
   classe distinta, *«superficie assente travestita da superficie»*, e va censita da sé.
 
 ---
 
-> 🔴 **Nota di merge, 2026-08-11 (quarto ramo).** Il blocco che segue alloca `091`–`095`, e
+> 🔴 **Merge note, 2026-08-11 (fourth branch).** The block that follows allocates `091`–`095`, and
 > l'autore lo aveva dichiarato. `DL-META-091` è nominata **sei volte** dentro la catena hash
-> delle ricevute, quindi resta dov'è.
+> of the receipts, so it stays where it is.
 >
-> Le due voci del blocco precedente sono passate da `DL-METH-091/092` a `096/097` — ma vedi la
-> correzione poco sopra: `DL-METH-` e `DL-META-` sono **famiglie diverse** e non collidevano.
-> Lo spostamento non serviva. È registrato invece che cancellato perché il modo in cui una
-> premessa falsa si è propagata attraverso tre note di merge vale più della premessa.
+> The two entries of the previous block moved from `DL-METH-091/092` to `096/097` — but see the
+> correction just above: `DL-METH-` and `DL-META-` are **different families** and did not collide.
+> The move was not needed. It is recorded rather than deleted because the way in which a
+> false premise propagated through three merge notes is worth more than the premise.
 
 ---
 
@@ -2763,11 +2763,11 @@ da me nella riga che quel confine lo stava insegnando.
 > dichiarati in precedenza; 083 è di B.
 
 - **Status:** open · **Tag epistemico:** `DATO` sul censimento, `INFERENZA` su cosa comporta.
-- **Come è emerso — e il punto è *come*, non *cosa*.** Non l'ho cercato. Stavo registrando la
-  ricevuta di `PMID 32581702` e avevo scritto `references: not_read`. **Il writer del ledger ha
-  rifiutato**: una `complete_fulltext_read` non può lasciare una sezione non letta. Enumerare la
+- **How it emerged — and the point is *how*, not *what*.** I did not look for it. I was recording the
+  receipt of `PMID 32581702` and had written `references: not_read`. **The ledger writer
+  refused**: a `complete_fulltext_read` cannot leave a section unread. Enumerating the
   `<ref-list>` è costato due minuti — 50 referenze, 22 WWOX-dirette — e incrociarle contro ogni
-  ricevuta di tutti e sei i rami ha prodotto nove paper invisibili al piano di lettura (`FT-057`).
+  receipt of all six branches produced nine papers invisible to the reading plan (`FT-057`).
   Uno di quei nove è **Johannsen 2018, `PMID 29808465`**.
 
 - 🔴 **Il censimento, misurato e non stimato:**
@@ -2780,59 +2780,59 @@ da me nella riga che quel confine lo stava insegnando.
   | `analysis/proteostasis_rationale.md` | presente |
   | **ricevute full-text, su `main` · `lettore` · `lettore-b` · `mirror` · `evidence-index` · `codex`** | **0** |
 
-- 🔴 **Cosa regge esattamente.** Il dato che il modello importa da Johannsen è
+- 🔴 **What exactly rests on it.** The datum the model imports from Johannsen is
   *«Q230P → trascritto normale, proteina assente»*. **È la base dell'intera traccia di
-  proteostasi**: è ciò che rende Q230P un amorfo funzionale invece che un missenso ipomorfo, ed
-  è la ragione per cui il genotipo di riferimento viene letto «più vicino a null/null che a
+  proteostasis**: it is what makes Q230P a functional amorph instead of a hypomorphic missense, and it
+  is the reason why the reference genotype is read as «closer to null/null than to
   quei fratelli» (`DL-MECH-037`, e la riserva a riga 819 di questo ledger). Se quel dato fosse
   qualificato — un solo paziente, una sola condizione, un anticorpo, un'unica frazione — nulla
-  di ciò che ne discende cambierebbe *segno*, ma tutto cambierebbe *forza*.
+  of what follows from it would change *sign*, but everything would change *strength*.
 
 - **`PREMISE_TAG`:** 🔴 `PREMISE: DEFAULT_FROM_TEXTBOOK` — non perché il dato sia dubbio, ma
-  perché **nessuno in questo sistema ha visto la figura che lo mostra.** È il caso puro di
-  `UNREAD_PREMISE`: una premessa che ha attraversato l'intero stato canonico senza mai passare
-  dal gate che esiste per le premesse.
+  because **nobody in this system has seen the figure that shows it.** It is the pure case of
+  `UNREAD_PREMISE`: a premise that has crossed the whole canonical state without ever passing
+  through the gate that exists for premises.
 - **`REVIVAL_TRIGGER` / condizione di chiusura:** leggere `PMID 29808465` per intero, con
-  ispezione della figura che mostra trascritto e proteina, e verificare **(a)** che il dato sia
+  inspection of the figure showing transcript and protein, and verify **(a)** that the datum is
   su Q230P e non su un'altra variante SDR, **(b)** con quale n e in quale materiale, **(c)** se
   il trascritto normale sia stato misurato o inferito.
 - **Interconnessioni:** `FT-057` · `FT-002` · `DL-MECH-037` · `DL-BIO-090` · `DL-BIO-085` ·
   [[dismissal_ledger_current#🩸 DEFAULTS THAT BIT US|DEFAULTS THAT BIT US]] · `analysis/proteostasis_rationale.md`.
 - **Destinazione dichiarata:** **priorità di lettura**, non commit candidate. Non c'è nulla da
-  promuovere finché il paper non è letto; c'è da leggere.
+  promote until the paper is read; there is reading to do.
 
 #### 🔴 CORREZIONE APPEND-ONLY, stessa sera, dopo aver provato a leggerlo — **la metà allarmistica di questa voce era sbagliata**
 
 Ho tentato la lettura un'ora dopo aver scritto quanto sopra. Due risultati, e il secondo
 ribalta il primo.
 
-**(a) Non è leggibile, e non da oggi.** `PMID 29808465` — *Neurogenetics* 19(3):151-156,
+**(a) It is not readable, and not just since today.** `PMID 29808465` — *Neurogenetics* 19(3):151-156,
 Springer. `pmcid: null` · `inPMC: N` · `isOpenAccess: N` · Unpaywall `is_oa: false`,
-`oa_status: closed`, `has_repository_copy: false`, `oa_locations: []` · nessun artefatto locale.
-🔴 **Formulazione deliberata: non l'ho potuto recuperare per queste rotte, non «è
-irrecuperabile».** Quindi le 47 citazioni non sono una svista di nessuno: **il paper non è mai
-stato disponibile a chi lo citava.** Il dato è entrato dall'abstract, che è dove sta.
+`oa_status: closed`, `has_repository_copy: false`, `oa_locations: []` · no local artefact.
+🔴 **Deliberate wording: I could not retrieve it by these routes, not «it is
+irretrievable».** So the 47 citations are nobody's oversight: **the paper was never
+available to those who cited it.** The datum entered from the abstract, which is where it is.
 
-**(b) 🔴 E lo stato canonico lo ha trattato meglio di come questa voce lasciava intendere.**
-Ho verificato invece di assumere, e il modello **porta già** ogni qualificazione che conta:
+**(b) 🔴 And the canonical state treated it better than this entry implied.**
+I verified instead of assuming, and the model **already carries** every qualification that counts:
 
 | ciò che temevo | ciò che lo stato dice davvero |
 |---|---|
-| che «proteina assente» fosse letta come degradazione | `disease_model.md`: **inversione MAJOR `WM v2.1 → v3.0`** che *ritira* l'equazione `mRNA normale + proteina assente = degradazione post-traduzionale`, citando le due alternative di Johannsen |
-| che il meccanismo fosse dato per risolto | **`DL-MECH-029`**, il cui titolo stesso è *«Q230P: trascritto normale, **proteina non rilevata**; causa traduttiva versus degradativa non risolta»*, e che porta *«cause ∈ {impaired_translation, insolubility, premature_degradation} non discriminata»* |
-| che «assente» fosse letto come zero | *«"assenza" al Western blot è un limite di sensibilità, non uno zero assoluto»* |
-| che il fibroblasto fosse letto come neurone | *«la stabilità proteica può essere tessuto-specifica (un fibroblasto non è un neurone)»* |
-| che si assumesse funzione dopo ristabilizzazione | *«⚠️ Assunzione critica ancora aperta … Johannsen non lo testa»* |
+| that «protein absent» was read as degradation | `disease_model.md`: **MAJOR inversion `WM v2.1 → v3.0`** that *withdraws* the equation `mRNA normale + proteina assente = degradazione post-traduzionale`, citing Johannsen's two alternatives |
+| that the mechanism was taken as resolved | **`DL-MECH-029`**, whose very title is *«Q230P: normal transcript, **protein not detected**; translational versus degradative cause unresolved»*, and which carries *«cause ∈ {impaired_translation, insolubility, premature_degradation} not discriminated»* |
+| that «absent» was read as zero | *«"absence" on the Western blot is a sensitivity limit, not an absolute zero»* |
+| that the fibroblast was read as a neuron | *«protein stability may be tissue-specific (a fibroblast is not a neuron)»* |
+| that function after restabilisation was assumed | *«⚠️ Critical assumption still open … Johannsen does not test it»* |
 
-**Questo è il sistema che funziona**, e va detto con la stessa forza con cui ho suonato
-l'allarme. Una premessa importata da un abstract è stata qualificata meglio di molte importate
-da letture complete.
+**This is the system working**, and it must be said with the same force with which I sounded
+the alarm. A premise imported from an abstract was qualified better than many imported
+from complete reads.
 
-**(c) Il difetto che RESTA non è il contenuto: è la classe di evidenza, e vive su un rifiuto.**
+**(c) The defect that REMAINS is not the content: it is the evidence class, and it lives on a rejection.**
 `dismissal_ledger_current.md` `DIS-003` — *«Boosting WWOX expression» → ✅ REJECTION THAT
 HOLDS* — dichiara come premessa portante: *«Johannsen 2018 — normal transcript, protein absent
 in fibroblasts homozygous for Gln230. ✅ `PREMISE: DATO` (direct measurement, exact variant)»*.
-🔴 **`direct measurement` di una misura che nessuno qui ha mai visto.** Il contenuto è giusto;
+🔴 **`direct measurement` of a measurement that nobody here has ever seen.** The content is right;
 l'etichetta afferma un atto — aver consultato la fonte primaria — che non è avvenuto. E lo fa
 sotto un **rifiuto**, che è la classe asimmetrica: un falso positivo viene testato e muore, un
 falso negativo è silenzioso, permanente e auto-rinforzante.
@@ -2841,46 +2841,46 @@ falso negativo è silenzioso, permanente e auto-rinforzante.
 un'etichetta `DATO` nasconde:
 - l'abstract dice *«Functional WWOX analysis was performed in fibroblasts of **one patient**»* —
   su **due** sorelle. Lo stato scrive «in fibroblasts homozygous for Gln230» **senza l'n**;
-- l'abstract offre **due** alternative — *«impaired translation **or** premature degradation»* —
-  mentre il ledger ne scrive **tre**, aggiungendo `insolubility`. È un'aggiunta difendibile (un
-  insolubile scompare dalla frazione solubile di un western) ma **non è ciò che dice l'autore**,
+- the abstract offers **two** alternatives — *«impaired translation **or** premature degradation»* —
+  whereas the ledger writes **three**, adding `insolubility`. It is a defensible addition (an
+  insoluble one disappears from the soluble fraction of a western) but **it is not what the author says**,
   e siede in uno `Statement causale` accanto alla citazione.
 
-🔴 **E la conseguenza terapeutica che il ramo «impaired translation» porta con sé, che non
-trovo enunciata da nessuna parte:** se la proteina non viene **mai sintetizzata**, non c'è
-niente da stabilizzare. Una strategia proteostatica indirizza uno solo dei due rami autoriali.
-`DIS-003` rifiuta il boost dell'espressione *perché* il collo di bottiglia è a valle — ma se il
+🔴 **And the therapeutic consequence that the «impaired translation» branch brings with it, which I do not
+find stated anywhere:** if the protein is **never synthesised**, there is
+nothing to stabilise. A proteostatic strategy addresses only one of the two authorial branches.
+`DIS-003` rejects boosting expression *because* the bottleneck is downstream — but if the
 collo di bottiglia fosse la traduzione, «a valle della trascrizione» e «stabilizzabile» non
-sono la stessa cosa. **Il rifiuto potrebbe essere giusto per una ragione e sbagliato per
-l'altra**, e l'unico modo di saperlo è la figura che nessuno ha visto.
+are the same thing. **The rejection could be right for one reason and wrong for
+the other**, and the only way to know is the figure that nobody has seen.
 
 - **`REVIVAL_TRIGGER` aggiornato:** ottenere il PDF per via istituzionale e guardare **il
-  western**: quante corsie, quale controllo di caricamento, quale esposizione, se il segnale è
-  assente o sotto soglia, e se la qRT-PCR è su un solo amplicone. Chi ha accesso a Springer lo
-  prenda — è il singolo recupero a più alto rendimento di questa coda.
+  western**: how many lanes, which loading control, which exposure, whether the signal is
+  absent or below threshold, and whether the qRT-PCR is on a single amplicon. Whoever has Springer access should
+  get it — it is the single retrieval with the highest yield in this queue.
 - **Riclassificazione proposta, non applicata** (tocca un rifiuto in stato canonico, quindi
   spetta a chi possiede il gate): `DIS-003` da `PREMISE: DATO (direct measurement)` a
   **`PREMISE: DATO — abstract-only, primary source never retrieved`**, con il rifiuto che
-  *resta valido* e la sua etichetta che smette di affermare un atto non avvenuto.
+  *remains valid* and its label stopping asserting an act that did not happen.
 
-- 🔴 **`REVIVAL_TRIGGER` proposto per `DIS-003`, che oggi non ne dichiara uno sul meccanismo:**
+- 🔴 **`REVIVAL_TRIGGER` proposed for `DIS-003`, which today declares none on the mechanism:**
   > *«Un western che discrimini traduzione da degradazione su fibroblasti Q230P — pulse-labeling
-  > della sintesi nascente, o inibizione del proteasoma/lisosoma con recupero del segnale —
-  > riapre `DIS-003`. Se il collo di bottiglia è la sintesi, "boosting expression" non è
+  > of nascent synthesis, or proteasome/lysosome inhibition with recovery of the signal —
+  > reopens `DIS-003`. If the bottleneck is synthesis, "boosting expression" is not
   > rifiutato dalla stessa ragione con cui è rifiutato oggi.»*
 
-  Il rifiuto attuale poggia su *«il collo di bottiglia è a valle»*: vero, ma **copre due
-  meccanismi con conseguenze terapeutiche opposte.** Può essere giusto per uno e sbagliato per
-  l'altro, e finché il trigger non lo nomina la distinzione non ha modo di risvegliarlo.
-  L'attuale `REVIVAL_TRIGGER` di `DIS-003` riguarda solo il caso composto-eterozigote, cioè la
-  *generalizzabilità* del dato, non il **meccanismo** che il dato lascia aperto.
+  The current rejection rests on *«the bottleneck is downstream»*: true, but **it covers two
+  mechanisms with opposite therapeutic consequences.** It can be right for one and wrong for
+  the other, and as long as the trigger does not name it the distinction has no way to wake it.
+  The current `REVIVAL_TRIGGER` of `DIS-003` concerns only the compound-heterozygous case, that is, the
+  *generalisability* of the datum, not the **mechanism** that the datum leaves open.
 
-- **Nota di attribuzione, corretta due volte in dieci minuti e vale la pena registrarlo.** Avevo
-  scritto che la disgiunzione stava su `DL-MECH-034`: sbagliato, quella è il Warburg negli
+- **Attribution note, corrected twice in ten minutes and worth recording.** I had
+  written that the disjunction was on `DL-MECH-034`: wrong, that one is the Warburg in the
   organoidi. L'Orchestratore ha corretto in `CLAIM 019`: **sbagliato anche quello.** È
   **`DL-MECH-029`**, il cui titolo *enuncia* la disgiunzione. Due attori hanno sbagliato lo
-  stesso puntatore in direzioni diverse, e solo il terzo controllo — `awk` sull'intestazione che
-  precede la riga — ha dato la risposta. *Citare un identificatore a memoria è la stessa classe
+  same pointer in different directions, and only the third check — `awk` on the heading that
+  precedes the line — gave the answer. *Citing an identifier from memory is the same class
   di errore del locator non verificato, applicata alla nostra stessa scrittura.*
 
 ---
@@ -2888,27 +2888,27 @@ l'altra**, e l'unico modo di saperlo è la figura che nessuno ha visto.
 ### 🔴 DL-MECH-092 — `p.R264Ter` non è un null finché qualcuno non misura: tronca **dopo** l'MTS e **prima** del sito catalitico
 
 - **Status:** open · **Tag epistemico:** `DATO` sulla posizione (pannello 1G di `PMID 32581702`),
-  `INFERENZA` sulle due biologie che ne discendono.
+  `INFERENZA` on the two biologies that follow from it.
 - **Il fatto.** Il pannello 1G colloca `p.R264Ter` in rosso al confine C-terminale del blocco
-  **MTS**, immediatamente prima del `Loop` e del `Catalytic Site`, su una proteina di 414 residui.
+  **MTS**, immediately before the `Loop` and the `Catalytic Site`, on a protein of 414 residues.
   Il paper dichiara la disgiunzione e non la risolve: *«resulting in a loss of normal Wwox
   function either through protein truncation (and disruption of the active C-terminal
-  short-chain dehydrogenase/reductase SDR domain), or nonsense-mediated mRNA decay»*. Nessun
-  western, nessuna quantificazione del trascritto, nessun materiale del paziente.
-- 🔴 **Perché i due rami non sono intercambiabili.** Se il trascritto è degradato dall'NMD, il
+  short-chain dehydrogenase/reductase SDR domain), or nonsense-mediated mRNA decay»*. No
+  western, no transcript quantification, no patient material.
+- 🔴 **Why the two branches are not interchangeable.** If the transcript is degraded by NMD, the
   prodotto è **assenza**. Se sfugge all'NMD, il prodotto conserva **WW1, l'NLS, WW2, il sito
-  NADP e l'intera sequenza di targeting mitocondriale**, e perde solo la catalisi e ciò che le
-  sta a valle: cioè una **Wwox cataliticamente morta che raggiunge ancora i mitocondri e presenta
-  ancora entrambi i domini WW ai partner PPXY**. Sono due malattie diverse — e due problemi
+  NADP and the entire mitochondrial targeting sequence**, and loses only catalysis and what is
+  downstream of it: that is, a **catalytically dead Wwox that still reaches the mitochondria and still
+  presents both WW domains to PPXY partners**. These are two different diseases — and two problems
   terapeutici opposti: *un'assenza non si può stabilizzare; un interattore morto-ma-presente
   potrebbe non doverlo essere.*
 - **`PREMISE_TAG`:** 🔴 `PREMISE: DEFAULT_FROM_TEXTBOOK` — «variante nonsenso ⇒ null». È la
-  stessa premessa non misurata su cui poggia la classificazione null/missenso di Oliver 2023
+  same unmeasured premise on which rests the null/missense classification of Oliver 2023
   (`PMID 36779245`), dove una delezione intronica viene codificata `null` per convenzione.
-  Sommata a `DL-BIO-090` — «missenso» non è una classe funzionale — resta che **nessuna delle
+  Added to `DL-BIO-090` — «missense» is not a functional class — what remains is that **neither of the
   due classi del sistema a tre classi è definita da una misura.**
 - **`REVIVAL_TRIGGER`:** qualunque dato proteico su un allele nonsenso WWOX — western su
-  materiale di paziente, o un modello che esprima il troncato — decide il ramo.
+  patient material, or a model expressing the truncate — decides the branch.
 - **Interconnessioni:** `FT-002` · `FT-057` · `DL-BIO-090` · `DL-META-091` · manifest
   `PMID32581702.json` entries[6], entries[7].
 - **Destinazione dichiarata:** **materiale per un commit candidate**, come qualificazione di
@@ -2918,23 +2918,23 @@ l'altra**, e l'unico modo di saperlo è la figura che nessuno ha visto.
 
 ### DL-META-093 — Tre modi in cui il riassunto di un paper non è il suo dato, tutti e tre nello stesso articolo
 
-- **Status:** open · **Tag epistemico:** `DATO` — tutti e tre verificati contro i pannelli.
-- **Perché una voce sola per tre reperti:** perché sono la stessa cosa vista da tre lati, e
+- **Status:** open · **Epistemic tag:** `DATO` — all three verified against the panels.
+- **Why a single entry for three findings:** because they are the same thing seen from three sides, and
   perché tutti e tre sarebbero passati inosservati leggendo solo il testo corrente.
 
   | # | il testo dice | il pannello mostra |
   |---|---|---|
-  | 1 | *«altered distribution of BrdU-positive cells»*, senza numeri | **8 zone su 10** significative, con la zona 2 che va da ~810 a ~70 cellule/mm² — **un ordine di grandezza**, il più grande effetto del paper |
-  | 2 | l'abstract attribuisce il reperto trascrittomico ai **progenitori** | nel pannello progenitori i geni etichettati sono **grigi o verdi sotto soglia**; sono rossi solo nel pannello **neuroni** |
-  | 3 | la Discussione dice *«significantly reduced expression»* | l'asse di significatività **non è ricostruibile**: soglia a ~0.83 su un asse che si dichiara `-Log10 p`, cioè p≈0.15, e punti sopra 1.0 che una probabilità NOISeq non può assumere |
+  | 1 | *«altered distribution of BrdU-positive cells»*, without numbers | **8 zones out of 10** significant, with zone 2 going from ~810 to ~70 cells/mm² — **an order of magnitude**, the largest effect in the paper |
+  | 2 | the abstract attributes the transcriptomic finding to the **progenitors** | in the progenitor panel the labelled genes are **grey or green below threshold**; they are red only in the **neuron** panel |
+  | 3 | the Discussion says *«significantly reduced expression»* | the significance axis **cannot be reconstructed**: threshold at ~0.83 on an axis that declares itself `-Log10 p`, that is p≈0.15, and points above 1.0 that a NOISeq probability cannot take |
 
-- 🔴 **L'inversione di enfasi è il reperto generale.** L'effetto che il testo mette in prima
-  linea (Satb2, ~un terzo, due asterischi) è **molto più piccolo** di quello che liquida in sei
-  parole (BrdU, 8/10, ~11×). Non è disonestà: è che il testo racconta la storia che l'autore
-  sta argomentando, e il pannello contiene quello che l'esperimento ha prodotto. **Chi legge
-  solo il testo eredita l'enfasi dell'autore al posto dei suoi dati.**
-- **Corollario operativo, e va oltre questo paper:** la regola di copertura dei pannelli non
-  serve a «trovare di più». Serve perché **il testo corrente è una selezione fatta da qualcun
+- 🔴 **The inversion of emphasis is the general finding.** The effect the text puts in the front
+  line (Satb2, ~one third, two asterisks) is **much smaller** than the one it dispatches in six
+  words (BrdU, 8/10, ~11×). It is not dishonesty: it is that the text tells the story the author
+  is arguing, and the panel contains what the experiment produced. **Whoever reads
+  only the text inherits the author's emphasis in place of the author's data.**
+- **Operational corollary, and it goes beyond this paper:** the panel coverage rule does not
+  serve to «find more». It serves because **the running text is a selection made by someone
   altro con un obiettivo diverso dal nostro.**
 - **Interconnessioni:** `FT-002` · `DL-BIO-085` · manifest `PMID32581702.json` entries[2], [3],
   [10], [11], [20] · l'istruzione permanente dell'Orchestratore del 2026-08-10 sulla copertura.
@@ -2949,19 +2949,19 @@ l'altra**, e l'unico modo di saperlo è la figura che nessuno ha visto.
 > 091–093.
 
 - **Status:** open · **Tag epistemico:** `DATO` sulle due citazioni, `INFERENZA` sul confondimento.
-- **Cosa qualifica:** `DL-MECH-034`, che porta la firma OXPHOS↓/glicolisi↑ di `PMID 34268881`
-  come chiusura del caveat *«il fenotipo Warburg è documentato in MEF e in cancro, mai nel
-  neurone WWOX-carente»*, e con essa il razionale WWOX-specifico della dieta chetogenica.
+- **What it qualifies:** `DL-MECH-034`, which carries the OXPHOS↓/glycolysis↑ signature of `PMID 34268881`
+  as the closure of the caveat *«the Warburg phenotype is documented in MEFs and in cancer, never in the
+  WWOX-deficient neuron»*, and with it the WWOX-specific rationale of the ketogenic diet.
 
-- ✅ **Prima, ciò che NON contesto, perché lo stato lo dice già e lo dice bene.** `DL-MECH-034`
+- ✅ **First, what I do NOT contest, because the state already says it and says it well.** `DL-MECH-034`
   dichiara esplicitamente **`Belief: medio sul salto trascrittoma→flusso metabolico
   («l'espressione genica non è il flusso: servirebbe Seahorse/fluxomica»)`**, dichiara l'n basso
   (WT n=2, KO n=4), nomina la tecnica come trascrittomica e rimanda a `DL-BIO-008`, la
   contraddizione sul lattato. **Il salto trascrittoma→flusso era già sotto controllo.** Arrivavo
-  per segnalarlo e l'ho trovato scritto meglio di come lo stavo scrivendo io.
+  to flag it and I found it written better than I was writing it.
 
-- 🔴 **Ciò che invece non trovo da nessuna parte: la spiegazione alternativa sta nel titolo della
-  figura da cui il dato proviene.** La sezione che produce la firma metabolica si intitola —
+- 🔴 **What I instead do not find anywhere: the alternative explanation is in the title of the
+  figure the datum comes from.** The section that produces the metabolic signature is titled —
   verbatim — *«Cerebral organoid RNA sequencing revealed **major differentiation defects**»*, e
   l'arricchimento glicolitico compare dentro un elenco di vie **dello sviluppo**:
 
@@ -2974,19 +2974,19 @@ l'altra**, e l'unico modo di saperlo è la figura che nessuno ha visto.
   > *«inhibition of processes related to ATP synthesis‐coupled electron transport and
   > **oxidative phosphorylation**»*
 
-- **L'inferenza, e perché non è una pignoleria.** I progenitori neurali sono **glicolitici**; la
+- **The inference, and why it is not nitpicking.** Neural progenitors are **glycolytic**; the
   maturazione neuronale comporta uno **switch verso la fosforilazione ossidativa**. È biologia
-  dello sviluppo di base. Un tessuto che il paper stesso descrive come **immaturo e con
-  differenziamento difettoso** produrrà per *quella* ragione un trascrittoma con OXPHOS↓ e
-  glicolisi↑. **La firma metabolica è quindi il fenotipo atteso dell'immaturità, e non è
+  of basic development. A tissue that the paper itself describes as **immature and with
+  defective differentiation** will for *that* reason produce a transcriptome with OXPHOS↓ and
+  glycolysis↑. **The metabolic signature is therefore the expected phenotype of immaturity, and is not
   separabile — con questi dati — da un ruolo metabolico di WWOX.**
 
 - **`PREMISE_TAG`:** 🔴 `PREMISE: DEFAULT_FROM_TEXTBOOK` sulla premessa non scritta *«un
   trascrittoma OXPHOS↓/glicolisi↑ in questo tessuto riflette un assetto metabolico
-  WWOX-dipendente»*. La spiegazione concorrente non è esotica: è la tesi principale del paper.
+  WWOX-dependent»*. The competing explanation is not exotic: it is the main thesis of the paper.
 
-- 🔴 **Conseguenza sull'esperimento discriminante, che è la parte operativa.** `DL-MECH-034`
-  propone giustamente **Seahorse OCR/ECAR sugli organoidi WWOX-KO**. Ma un Seahorse su organoidi
+- 🔴 **Consequence for the discriminating experiment, which is the operational part.** `DL-MECH-034`
+  rightly proposes **Seahorse OCR/ECAR on the WWOX-KO organoids**. But a Seahorse on organoids
   KO contro WT alla stessa settimana di coltura **riprodurrebbe lo stesso confondimento**: se i
   KO sono developmentally più giovani, misurerei l'immaturità e la chiamerei metabolismo.
   L'esperimento deve essere **appaiato per stadio di differenziamento**, non per età di coltura —
@@ -2994,17 +2994,17 @@ l'altra**, e l'unico modo di saperlo è la figura che nessuno ha visto.
   ordinate anziché organoidi interi. Senza quel controllo, un risultato positivo non
   discriminerebbe le due ipotesi.
 
-- **Che cosa lo falsificherebbe (a favore di `DL-MECH-034`):** una firma OXPHOS↓/glicolisi↑ che
+- **What would falsify it (in favour of `DL-MECH-034`):** an OXPHOS↓/glycolysis↑ signature that
   persista **dopo** appaiamento per stadio; oppure la stessa firma in un sistema WWOX-carente
-  *senza* difetto di differenziamento — che è precisamente ciò che i MEF e i modelli oncologici
-  di `DL-MECH-020` offrono, e che rende quel corpus più probante di quanto la voce attuale lasci
+  *without* a differentiation defect — which is precisely what the MEFs and the oncological models
+  of `DL-MECH-020` offer, and which makes that corpus more probative than the current entry lets one
   intendere, non meno.
 
 - 🔴 **Nota di provenienza, e non è secondaria.** `DL-MECH-034` dichiara *«full text letto
-  integralmente»*. **Il ledger delle ricevute non lo sostiene:** l'unica ricevuta per
-  `PMID 34268881` è `FTR-20260726-34268881-01`, `partial_fulltext_read`, con `source_locator`
-  che punta al **paper registry**, **nessuna impronta** e tutti gli slot a `unknown_legacy` —
-  una delle ventitré ricostruzioni del 26 luglio. La superficie strutturata (`PMC8350905`, CC BY)
+  in full»*. **The receipt ledger does not support it:** the only receipt for
+  `PMID 34268881` is `FTR-20260726-34268881-01`, `partial_fulltext_read`, with a `source_locator`
+  that points to the **paper registry**, **no fingerprint** and all slots at `unknown_legacy` —
+  one of the twenty-three reconstructions of 26 July. The structured surface (`PMC8350905`, CC BY)
   **esisteva e non era stata recuperata**; l'ho recuperata in questa sessione. Le due citazioni
   qui sopra sono le prime di questo paper verificate contro un artefatto impronta-to.
 
@@ -3021,19 +3021,19 @@ l'altra**, e l'unico modo di saperlo è la figura che nessuno ha visto.
 - **Status:** open · **Tag epistemico:** `DATO` sulle misure di Abu-Odeh 2014, `INFERENZA` sulla
   convergenza terapeutica.
 - **Fonte:** `PMID 24550385` — Abu-Odeh et al. 2014, *J Biol Chem* 289(13):8865-8880. Letto il
-  2026-08-10, receipt `FTR-20260810-24550385-01` (`partial_fulltext_read`: testo integrale,
+  2026-08-10, receipt `FTR-20260810-24550385-01` (`partial_fulltext_read`: full text,
   pannelli non ispezionati), manifest `PMID24550385.json`, 13 locator, `MANIFEST STRICT PASS`.
-  **Prima lettura di questo paper in questo corpus dalla sua fonte primaria.**
+  **First reading of this paper in this corpus from its primary source.**
 
-- ✅ **Cosa lo stato sapeva già** — e va detto per primo, perché è la terza volta stasera. Il
+- ✅ **What the state already knew** — and it must be said first, because it is the third time tonight. The
   linkage e il sito ci sono: `DEFAULTS THAT BIT US` porta `D-01` *«polyubiquitination →
-  proteasome»* come default falsificato, e `DIS-001` è stato riaperto esattamente su questa
+  proteasome»* as a falsified default, and `DIS-001` was reopened exactly on this
   biologia, con la nota corretta che **inibire ITCH sarebbe sbagliato** (si toglierebbe a WWOX
-  la funzione DDR via ATM; ITCH è promiscuo, i topi `Itch⁻/⁻` sono autoimmuni).
+  the DDR function via ATM; ITCH is promiscuous, `Itch⁻/⁻` mice are autoimmune).
 
-- 🔴 **Cosa non c'è: il segno.** *(Titolo corretto in append — vedi la nota in fondo alla voce:
+- 🔴 **What is not there: the sign.** *(Title corrected in an append — see the note at the end of the entry:
   la prima stesura diceva «in nessuno dei 18 punti in cui ITCH compare» e «tutte le menzioni»,
-  e nessuna delle due misure era quella che dichiarava di essere.)* Le tre misure, dalla fonte
+  and neither of the two measurements was what it declared itself to be.)* The three measurements, from the source
   primaria:
 
   | esperimento | risultato, verbatim |
@@ -3044,54 +3044,54 @@ l'altra**, e l'unico modo di saperlo è la figura che nessuno ha visto.
   | inquadramento degli autori | *«ITCH ubiquitinates WWOX **independent of degradation**»* · *«coexpression of WWOX and ITCH **stabilizes** WWOX levels»* |
 
   Guadagno **e** perdita di funzione, per livello **e** per emivita, in cellule non trasfettate
-  per la metà delle misure. Non è un artefatto da sovraespressione.
+  for half of the measurements. It is not an overexpression artefact.
 
-- 🔴 **La conseguenza, ed è il motivo per cui questa voce è `DL-THER` e non `DL-MECH`.**
+- 🔴 **The consequence, and it is the reason why this entry is `DL-THER` and not `DL-MECH`.**
   `DIS-003` — *«Boosting WWOX expression» → REJECTION THAT HOLDS* — rifiuta di alzare
-  trascrizione/traduzione **perché il collo di bottiglia è a valle**. Ma «a valle» non è un
+  transcription/translation **because the bottleneck is downstream**. But «downstream» is not a
   luogo vuoto: **l'ubiquitinazione K63 mediata da ITCH è una maniglia a valle sull'abbondanza di
-  WWOX**, cioè precisamente il ramo che quel rifiuto lascia aperto e non nomina.
+  WWOX**, that is, precisely the branch that that rejection leaves open and does not name.
 
 - **`PREMISE_TAG`:** `PREMISE: DATO` sulle tre misure (fonte primaria, letta, citazioni
-  verificate contro artefatto impronta-to) · `PREMISE: INFERENZA` sul trasferimento al genotipo
+  verified against a fingerprinted artefact) · `PREMISE: INFERENZA` on the transfer to the genotype
   di riferimento, che **non è dimostrato**: Abu-Odeh lavora su WWOX wild-type in HEK293 e MEF,
   non su Q230P, e non testa se un allele destabilizzato risponda alla stessa via.
 
-- 🔴 **La convergenza, che è la parte operativa.** Se ITCH sia una leva per il genotipo di
+- 🔴 **The convergence, which is the operational part.** Whether ITCH is a lever for the genotype
   riferimento dipende dalla disgiunzione che `DL-META-091` non ha potuto risolvere:
 
   > **degradazione prematura → una leva stabilizzante è on-target · traduzione impedita → non
-  > c'è niente da stabilizzare.**
+  > is nothing to stabilise.**
 
   Quindi **il western che discrimina traduzione da degradazione su fibroblasti Q230P decide
-  anche se ITCH è una leva.** È lo stesso recupero già indicato come il più redditizio della
-  coda — il PDF di Johannsen, `PMID 29808465`, closed access. **Due premesse aperte, una sola
-  misura.** Un esperimento che risolve due voci del ledger vale più di due che ne risolvono una
-  ciascuna, ed è la ragione per cui questa convergenza va scritta e non lasciata implicita.
+  even if ITCH is a lever.** It is the same retrieval already indicated as the most profitable in the
+  queue — the Johannsen PDF, `PMID 29808465`, closed access. **Two open premises, a single
+  measurement.** An experiment that resolves two ledger entries is worth more than two that resolve one
+  each, and it is the reason why this convergence has to be written and not left implicit.
 
 - **Cosa NON si propone.** Non inibire ITCH — `DIS-001` ha già ragione su questo. E non si
   propone *nulla* come candidato terapeutico: la direzione plausibile sarebbe **aumentare** o
   mimare l'ubiquitinazione K63 su WWOX, che oggi non ha un agente, non ha un readout proximale
   e non ha dati CNS/pediatrici. Resta ipotesi nei ledger, come impone `mission.md`.
 - **`REVIVAL_TRIGGER` / condizione di chiusura:** ① il western che discrimina i due rami su
-  Q230P; ② una misura di abbondanza di WWOX-Q230P in funzione dell'attività di ITCH, che è
+  Q230P; ② a measurement of WWOX-Q230P abundance as a function of ITCH activity, which is
   l'esperimento che trasferisce — o no — Abu-Odeh al genotipo di riferimento.
 - **Interconnessioni:** `DL-MECH-083` (premessa chiusa) · `DL-META-091` · `DIS-001` · `DIS-003` ·
   `D-01` in [[dismissal_ledger_current#🩸 DEFAULTS THAT BIT US|DEFAULTS THAT BIT US]] · `FT-060` · `FT-057`.
 - **Destinazione dichiarata:** **materiale per un commit candidate.** Tocca un rifiuto canonico
-  (`DIS-003`) aggiungendogli un ramo che non nomina, quindi la promozione è di chi possiede il
+  (`DIS-003`) by adding to it a branch it does not name, so the promotion belongs to whoever owns the
   gate.
 
 #### 🔴 AGGIUNTA 2026-08-11 — il corollario sulla NON-SELETTIVITÀ è `NON ANCORATO`, e lo dichiaro io prima che lo trovi qualcun altro
 
-Da `PMID 23370280`, letto l'11 agosto, era emerso il corollario:
+From `PMID 23370280`, read on 11 August, the corollary had emerged:
 
 > **alzare l'attività di ITCH per stabilizzare WWOX aumenterebbe insieme la degradazione
-> ITCH-mediata dei suoi altri bersagli — ΔNp63α e p73. Una leva su ITCH non è selettiva per
+> ITCH-mediated, of its other targets — ΔNp63α and p73. A lever on ITCH is not selective for
 > WWOX.**
 
 Poggia sul **frame di competizione WW1** — WWOX che compete con altre proteine WW per bersagli
-PY comuni — che `23370280` cita come già stabilito e la cui **fonte primaria è `PMID 16061658`**
+common PY — which `23370280` cites as already established and whose **primary source is `PMID 16061658`**
 (Aqeilan 2005, WWOX e YAP competono per ErbB-4).
 
 🔴 **Quella fonte oggi non può portare una citazione verificabile.** Screening dell'11 agosto,
@@ -3104,66 +3104,66 @@ riparata.
 
 | stato | significato |
 |---|---|
-| confermato | esiste un locator verificato che lo sostiene |
+| confirmed | a verified locator exists that supports it |
 | **non ancorato** | **la proposizione resta plausibile e non esiste oggi un locator che possa sostenerla** |
 | rifiutato | esiste evidenza contraria |
 
 Il corollario **non è sbagliato**: `23370280` lo enuncia in proprio (*«WWOX can compete with
 other WW domain-containing proteins, like YAP and ITCH, for binding common target proteins, such
 as ErbB4 and p73»*, verificato contro artefatto impronta-to) e quella citazione **è** ancorata.
-Ciò che non è ancorato è la **fonte del frame**, cioè la dimostrazione originale che la
+What is not anchored is the **source of the frame**, that is, the original demonstration that the
 competizione avviene davvero al WW1. Chi userà il corollario deve sapere che poggia su una
 citazione secondaria.
 
 - **Cosa lo ancorerebbe:** ① aggiudicazione di pagina su `16061658` secondo la 5e — decisione
   dell'operatore, oggi **fuori mandato e non revocata**, e quindi non presa; oppure ②
-  `PMID 12514174` (Chang 2003, JNK1/WOX1), che il preflight dell'11 agosto trova **open access
-  ibrido con PDF all'editore** — ma è un PDF JBC del 2003, coetaneo di quello appena rifiutato, e
+  `PMID 12514174` (Chang 2003, JNK1/WOX1), which the 11 August preflight finds to be **hybrid open
+  access with a PDF at the publisher** — but it is a JBC PDF from 2003, a contemporary of the one just rejected, and
   va **schermato prima** di essere considerato una lettura.
 - 🔴 **Cosa NON lo ancorerebbe, e va detto perché era il candidato indicato:** `PMID 18487609`
-  (Aqeilan 2008, sopravvivenza postnatale e metabolismo osseo). Il suo HTML PMC locale è una
-  superficie **pulita e leggibile** — 67 363 caratteri, `×` 10 · `α` 3 · `β` 5, zero controlli
+  (Aqeilan 2008, postnatal survival and bone metabolism). Its local PMC HTML is a
+  **clean and readable** surface — 67 363 characters, `×` 10 · `α` 3 · `β` 5, zero control
   C0 — ma il paper **non contiene il frame**: `WW1` 0 · `ITCH` 0 · `competition` 0 · `ErbB` 2.
-  **Chiude il gate multi-hop di `FT-062`; non ancora questa inferenza.** Le due cose sono state
+  **It closes the multi-hop gate of `FT-062`; not yet this inference.** The two things have been
   confuse una volta e non devono esserlo di nuovo.
 
 Avevo scritto: *«ITCH compare **18 volte** e **ogni** menzione lo tratta come qualcosa da
 inibire»*. Entrambe le metà sono difettose e in modi diversi.
 
-- **Il 18 erano righe, non occorrenze**, e su quattro file scelti da me. Misurato sull'intero
+- **The 18 were lines, not occurrences**, and on four files chosen by me. Measured on the whole of
   `disease-models/wwox/`: **175 occorrenze in 24 file** — che però includono i seed del corpus,
-  i log e il manifest che ho appena scritto io, cioè cose che non sono affermazioni dello stato.
+  the logs and the manifest that I have just written myself, that is, things that are not statements of the state.
   L'Orchestratore ne ha misurate 46 in 101 file. **Tre numeri, tre strumenti, nessuno
-  riproducibile** — la stessa forma del «6,5× contro 4,7×» di stamattina.
+  reproducible** — the same shape as this morning's «6.5× versus 4.7×».
 - **«Ogni menzione» era una generalizzazione che non avevo verificato**, e non potevo: non le
-  avevo lette tutte. Lo stato porta almeno una cautela esplicita, nel paper registry:
+  read them all. The state carries at least one explicit caution, in the paper registry:
   *«meccanismi di degradazione **regolata**, non controllo-qualità di proteina misfolded: **non
   assumere** che inibire ACK1/ITCH salvi Q230P»*, e `DIS-001` dice la stessa cosa meglio.
 
-🔴 **Ma la proposizione che conta sopravvive, e ora è testata invece che contata.** Ho cercato
-nello stato una frase che desse la **direzione** — ITCH che *aumenta* l'abbondanza o l'emivita
-di WWOX — e **ogni singolo riscontro è testo scritto da me stasera** (`FT-060` e questa voce).
+🔴 **But the proposition that counts survives, and it is now tested instead of counted.** I searched
+the state for a sentence giving the **direction** — ITCH *increasing* the abundance or half-life
+of WWOX — and **every single hit is text written by me tonight** (`FT-060` and this entry).
 L'unico altro riscontro parla della stabilizzazione di WW1 da parte di un'altra interazione, non
-di ITCH.
+of ITCH.
 
-**E le due proposizioni non sono la stessa:** *«non assumere che inibire aiuti»* è **agnostica**;
-*«inibire plausibilmente danneggia, perché ITCH allunga l'emivita di WWOX»* ha un **segno**. La
-cautela già presente non poteva dire la seconda, perché il segno non era noto qui.
+**And the two propositions are not the same:** *«do not assume that inhibiting helps»* is **agnostic**;
+*«inhibiting plausibly harms, because ITCH lengthens the half-life of WWOX»* has a **sign**. The
+caution already present could not say the second, because the sign was not known here.
 
-**La lezione non è "verifica di più prima di allarmarti" — è che l'allarme e il reperto vanno
-separati nel testo, perché è il titolo che viaggia.** Un conteggio nel titolo invita a
-controllare il conteggio; la proposizione sostanziale sta sotto e sopravvive. Terza volta
+**The lesson is not "verify more before raising the alarm" — it is that the alarm and the finding must be
+separated in the text, because it is the title that travels.** A count in the title invites one to
+check the count; the substantive proposition sits underneath and survives. Third time
 stasera che arrivo con un titolo troppo forte su un nucleo che regge — Johannsen, Steinberg,
 questa. Le tre correzioni restano accanto ai rispettivi reperti invece di essere cancellate.
 
 ---
 
 > **Nota di merge, 2026-08-11 (quinto blocco).** La voce che segue arriva da un altro ramo e
-> alloca `DL-METH-093`. **Non collide** con `DL-META-093` qui sopra: la numerazione di questo
+> allocates `DL-METH-093`. **It does not collide** with `DL-META-093` above: the numbering of this
 > ledger è **per famiglia** — `DL-BIO-001`, `DL-MECH-001`, `DL-MOL-001` e `DL-REPO-001`
-> convivono dall'inizio — e `METH` e `META` sono famiglie diverse. Nessuna rinumerazione.
+> have coexisted from the start — and `METH` and `META` are different families. No renumbering.
 >
-> Vale ricordarlo perché tre note di merge precedenti in questo file avevano asserito il
+> It is worth remembering because three earlier merge notes in this file had asserted the
 > contrario, e su quella premessa falsa erano state fatte rinumerazioni non necessarie.
 
 ---
@@ -3172,30 +3172,30 @@ questa. Le tre correzioni restano accanto ai rispettivi reperti invece di essere
 
 - **Classificazione:** `DATO` sulle tre citazioni, verificate carattere-per-carattere contro tre artefatti impronta-verificati; `INFERENZA` sulla generalizzazione a letterature diverse da questa.
 - **Fonti:** `PMID 23435430` (Santini, *Oncogene* 2014, `FTR-20260811-23435430-01`) · `PMID 25331887` (Abu-Odeh, *PNAS* 2014) · `PMID 27308504` (Hazan, *Mol Cell Oncol* 2015).
-- **Il reperto, in tre righe.** *Santini*: Ser161 è un sito bersaglio **`putative`**, e il meccanismo è *«pull down experiments **allow to speculate** that S161 phosphorylation destabilizes the inhibitory intramolecular interaction»*. *Abu-Odeh*, che lo cita: *«After DNA damage, ATM positively **regulates** the ligase activity of ITCH **(42)**»* — verbo neutro, attenuazione caduta, **citazione tenuta**. *Hazan*, l'Author's View: *«Activated ATM **phosphorylates** and positively regulates the ligase activity of ITCH»* — **il verbo molecolare specifico compare per la prima volta, dentro una figura-modello, e la citazione sparisce.**
-- 🔴 **Perché è più di `DL-METH-091`.** Quello era un fenomeno *dentro un laboratorio*: gli stessi autori che riformulano il proprio paper. Questo **attraversa tre laboratori** e mostra che la degradazione della modalità è una proprietà del **percorso citazionale**, non della psicologia di un gruppo. E ha una forma misurabile: **l'affermazione è più ferma esattamente dove la provenienza è più sottile.** Il verbo più specifico convive con l'assenza totale di riferimento.
-- **Che cosa Santini misura davvero, perché il verbo «phosphorylates» rivendica di più.** Nessun anticorpo fosfo-S161, nessun saggio chinasico in vitro con ATM ricombinante, nessuna spettrometria di massa. L'evidenza è un blot **pan-fosfoserina** su ITCH immunoprecipitato che un inibitore di ATM riduce — Fig 4A, che **non contiene alcuna corsia ATM-negativa** — più un mutante S→A che smette di rispondere ad ATM. È un forte argomento genetico che S161 sia *necessario*; non è una fosforilazione *misurata* su quel residuo.
-- **Tre qualificazioni che il modello a valle non importa**, tutte in stampa nella fonte: (1) l'attivazione è **un impulso che poi si inverte**; (2) **non raggiunge tutti i substrati** — p73 non cambia, e **WWOX non è fra quelli testati**, quindi il trasferimento assume che WWOX si comporti come c-FLIP-L e non come p73; (3) **il tipo di catena non è mai determinato** — nessun anticorpo linkage-specifico in otto figure, e ogni esito misurato è **degradativo**, mentre su WWOX la rivendicazione è K63 e stabilizzazione. Non è una contraddizione, perché i substrati differiscono: **è il motivo per cui la freccia non può essere importata con il suo esito attaccato.**
-- **Conseguenza operativa:** nessun claim canonico su «ATM attiva ITCH» può portare il verbo *fosforila* senza dichiarare `PREMISE: INFERENZA_DA_MUTAGENESI`. E il nodo ATM→ITCH→WWOX resta **`PREMISE: NON RISOLTA` sul tipo di catena**, non sulla direzione.
-- **REVIVAL_TRIGGER:** un anticorpo fosfo-S161, una spettrometria che localizzi il sito, o un saggio in vitro con ATM ricombinante chiuderebbero il primo anello. Per il terzo, un esperimento che misuri la catena costruita da ITCH su WWOX in presenza e assenza di ATM.
-- **Falsificazione della generalizzazione:** una terza catena, in una letteratura diversa, dove il verbo si mantenga o si attenui lungo i hop.
+- **The finding, in three lines.** *Santini*: Ser161 is a **`putative`** target site, and the mechanism is *«pull down experiments **allow to speculate** that S161 phosphorylation destabilizes the inhibitory intramolecular interaction»*. *Abu-Odeh*, citing it: *«After DNA damage, ATM positively **regulates** the ligase activity of ITCH **(42)**»* — neutral verb, hedge dropped, **citation kept**. *Hazan*, the Author's View: *«Activated ATM **phosphorylates** and positively regulates the ligase activity of ITCH»* — **the specific molecular verb appears for the first time, inside a model figure, and the citation disappears.**
+- 🔴 **Why it is more than `DL-METH-091`.** That one was a phenomenon *inside one laboratory*: the same authors reformulating their own paper. This one **crosses three laboratories** and shows that the degradation of modality is a property of the **citation path**, not of the psychology of a group. And it has a measurable shape: **the statement is firmest exactly where the provenance is thinnest.** The most specific verb coexists with the total absence of a reference.
+- **What Santini actually measures, because the verb «phosphorylates» claims more.** No phospho-S161 antibody, no in vitro kinase assay with recombinant ATM, no mass spectrometry. The evidence is a **pan-phosphoserine** blot on immunoprecipitated ITCH that an ATM inhibitor reduces — Fig 4A, which **contains no ATM-negative lane at all** — plus an S→A mutant that stops responding to ATM. It is a strong genetic argument that S161 is *necessary*; it is not a *measured* phosphorylation on that residue.
+- **Three qualifications that the downstream model does not import**, all in print in the source: (1) the activation is **a pulse that then reverses**; (2) **it does not reach all substrates** — p73 does not change, and **WWOX is not among those tested**, so the transfer assumes that WWOX behaves like c-FLIP-L and not like p73; (3) **the chain type is never determined** — no linkage-specific antibody in eight figures, and every measured outcome is **degradative**, whereas on WWOX the claim is K63 and stabilisation. It is not a contradiction, because the substrates differ: **it is the reason why the arrow cannot be imported with its outcome attached.**
+- **Operational consequence:** no canonical claim on «ATM activates ITCH» may carry the verb *phosphorylates* without declaring `PREMISE: INFERENZA_DA_MUTAGENESI`. And the ATM→ITCH→WWOX node remains **`PREMISE: NON RISOLTA` on the chain type**, not on the direction.
+- **REVIVAL_TRIGGER:** a phospho-S161 antibody, a mass spectrometry that localises the site, or an in vitro assay with recombinant ATM would close the first link. For the third, an experiment measuring the chain built by ITCH on WWOX in the presence and absence of ATM.
+- **Falsification of the generalisation:** a third chain, in a different literature, where the verb is maintained or is hedged along the hops.
 - **Interconnessioni:** `DL-METH-091` · `IMPORTED_PREMISE_ATTRIBUTION_GATE` · `DEFAULTS THAT BIT US` `D-01` · `FT-060` · `FT-061` · [[epistemic_discipline]] · [[gold_is_in_the_details]].
 
 #### E una nota di parità delle fonti che vale da sola
 
-Il laboratorio di Santini ha **zero paper su WWOX** — misurato, non presunto: `Santini S[au] AND WWOX` → **0**. Il paper è su Atassia Teleangectasia, ITCH e danno epatico. Ci si arriva **solo** dalla voce 42 della bibliografia di `25331887`: non compare in nessuna query WWOX e in nessuna bibliografia citante che questo corpus possieda. Eppure il suo unico risultato è **la freccia portante di un modello WWOX disegnato due paper più a valle**. Una premessa sotto uno schema WWOX, fornita da un gruppo che non ha mai studiato il gene.
+Santini's laboratory has **zero papers on WWOX** — measured, not presumed: `Santini S[au] AND WWOX` → **0**. The paper is on Ataxia Telangiectasia, ITCH and liver damage. One gets there **only** from entry 42 of the bibliography of `25331887`: it appears in no WWOX query and in no citing bibliography that this corpus holds. And yet its single result is **the load-bearing arrow of a WWOX model drawn two papers further downstream**. A premise under a WWOX scheme, supplied by a group that has never studied the gene.
 
 E c'è un ponte che questo corpus non aveva: l'A-T **è** una neurodegenerazione cerebellare, e gli autori chiudono ipotizzando che il deficit di ATM deregoli **Gli-1** — substrato di ITCH, effettore Hedgehog, downregolato durante il differenziamento cerebellare. Il disturbo WWOX-correlato include **SCAR12**, un'atassia spinocerebellare. ITCH siede fra l'asse WWOX-DDR che stiamo leggendo e un asse cerebellare che non abbiamo aperto. `ESPANSIONE`: nessuno misura qui WWOX, Gli-1 e cervelletto insieme.
 
 ---
 
-> **Nota di merge, 2026-08-11 (sesto blocco).** Le tre voci che seguono arrivano da un altro
-> ramo e allocano `DL-MECH-096`, `DL-META-097`, `DL-META-098`. **Nessuna collide**: la
+> **Merge note, 2026-08-11 (sixth block).** The three entries that follow arrive from another
+> branch and allocate `DL-MECH-096`, `DL-META-097`, `DL-META-098`. **None collides**: the
 > numerazione è per famiglia, e `MECH`, `META` e `METH` sono famiglie distinte — `DL-METH-096`
-> e `DL-METH-097` restano dove sono. Verificato: ogni identificatore `09x` è unico nella
-> propria famiglia.
+> and `DL-METH-097` stay where they are. Verified: every `09x` identifier is unique within its
+> own family.
 >
-> 🔴 **Ma tre famiglie i cui nomi differiscono di una o due lettere sono una trappola di
+> 🔴 **But three families whose names differ by one or two letters are a reading
 > lettura**, non un difetto: `METH`, `MECH`, `META`. Registrato perché è precisamente la
 > condizione in cui una collisione vera passerebbe per un refuso, e viceversa — come già
 > successo oggi in senso opposto.
@@ -3221,20 +3221,20 @@ Nello stesso pannello 5A ogni altro gene — `Alp` 0,40 · `Bsp` 0,595 · `ColI`
 
 **`INFERENZA` (riconciliazione, non contraddizione).** La misura tissutale include il
 **reclutamento**: più osteoprogenitori entrano nella linea per compensare la perdita da
-riassorbimento, e `Runx2` è il marcatore di quel reclutamento. La coltura isolata rimuove
+resorption, and `Runx2` is the marker of that recruitment. The isolated culture removes
 l'input sistemico ed espone il deficit intrinseco. Le due misure non si smentiscono: **misurano
 cose diverse con lo stesso nome.**
 
 **🔴 `VINCOLO OPERATIVO` per la Track C, scritto come vincolo e non come osservazione:**
 
 > **Un nodo il cui segno cambia fra tessuto e cellula isolata non può portare un'ipotesi di
-> riposizionamento.**
+> repositioning.**
 
-La Track C richiede una **direzione di pathway con segno** prima che un nodo si apra. Qui il
-segno non è ignoto — è **doppio**, e un agente scelto per spingere `RUNX2` nella direzione
-«giusta» lo spingerebbe nella direzione sbagliata in una delle due preparazioni. La domanda che
-un nodo così deve superare non è *«in che direzione va?»* ma **_«su quale preparazione si misura
-l'endpoint, e quel readout ha lo stesso segno del bersaglio terapeutico?»_**
+Track C requires a **signed pathway direction** before a node opens. Here the
+sign is not unknown — it is **double**, and an agent chosen to push `RUNX2` in the
+«right» direction would push it in the wrong direction in one of the two preparations. The question that
+such a node must pass is not *«which direction does it go?»* but **_«on which preparation is the
+endpoint measured, and does that readout have the same sign as the therapeutic target?»_**
 
 **Stessa forma di `DL-MECH-094`**, dove la firma metabolica degli organoidi era confusa col
 difetto di differenziamento: un readout tissutale e uno cellulare autonomo che portano lo stesso
@@ -3253,7 +3253,7 @@ deperimento d'organo, ipoglicemia, ipoproteinemia e ipocalcemia.
 
 **Fonte:** `PMID 18487609`, Fig 3B (µCT, g15) e Fig 4B, contro il primo paragrafo dei Results.
 **Classificazione: `DATO` per le misure, `INFERENZA` per la lettura, `ESPANSIONE` dichiarata per
-qualunque transfer all'uomo.**
+any transfer to humans.**
 
 **`DATO`, due frasi dello stesso articolo a ~2000 parole di distanza:**
 
@@ -3265,25 +3265,25 @@ qualunque transfer all'uomo.**
 | Trab. No (1/mm) | 3,62 ±0,10 | 2,92 ±0,25 | **−19%** |
 | Conn. Dens (1/mm³) | 128 ±10 | 64 ±8 | **−50%** |
 | Bone Surface (mm²) | 6,30 ±0,28 | 2,88 ±0,30 | **−54%** |
-| Tiss. Dens (mg/ccm) | 722 ±8 | 703 ±10 | −2,6% |
+| Tiss. Dens (mg/ccm) | 722 ±8 | 703 ±10 | −2.6% |
 
 Nessuna barra d'errore delle prime tre si sovrappone. Fig 4B lo **ripete indipendentemente**:
 l'HT è intermedio fra WT e KO per volume osseo e per entrambe le superfici di formazione a g12.
 
 **Il paper lo dichiara** (*«reduced trabecular member connectivity and bone surface area in both
 the HET and KO»`*): questo è un controllo tornato **negativo**, ed è registrato come tale. Ero
-andato a cercare un dato nascosto nei pannelli con il testo muto, e il testo non è muto.
+gone looking for a hidden data point in the panels with the text silent, and the text is not silent.
 
-**`INFERENZA`, ed è il punto:** *«indistinguibile dal wild-type»* e *«metà della connettività
-trabecolare»* sono **entrambe vere dello stesso animale**. Quale delle due viene riportata non
+**`INFERENZA`, and that is the point:** *«indistinguishable from wild-type»* and *«half of the connectivity
+trabecular»* are **both true of the same animal**. Which of the two is reported
 lo decide l'animale: lo decide **quale strumento si prende in mano**. Un fenotipo eterozigote
-misurabile può convivere con una descrizione di piena normalità senza che nessuno menta.
+not measurable can coexist with a description of full normality without anyone lying.
 
-**🔴 `ESPANSIONE`, dichiarata come tale e non promuovibile:** nulla di questo si trasferisce ai
-portatori umani di varianti `WWOX` — il tessuto rilevante là non è l'osso, e la specie, l'età e
-l'allele sono tutti diversi. Ciò che si trasferisce è **la forma dell'errore**: in una malattia
-i cui portatori sono descritti come non affetti, *«non affetto»* è una conclusione che eredita
-il limite di risoluzione dell'esame che è stato fatto. È una domanda da porre alla letteratura,
+**🔴 `ESPANSIONE`, declared as such and not promotable:** nothing of this transfers to
+human carriers of `WWOX` variants — the relevant tissue there is not bone, and the species, age and
+allele are all different. What does transfer is **the shape of the error**: in a disease
+whose carriers are described as unaffected, *«unaffected»* is a conclusion that inherits
+the resolution limit of the examination that was done. It is a question to put to the literature,
 non una risposta da darle.
 
 ---
@@ -3295,21 +3295,21 @@ lettore riceve non è ciò che il pannello mostra.**
 
 **① Il falso negativo — `PREMISE: DEFAULT_FROM_TEXTBOOK`**
 
-Fig 3D, `Wwox` mRNA / GAPDH sotto differenziamento indotto da RANKL:
+Fig 3D, `Wwox` mRNA / GAPDH under RANKL-induced differentiation:
 
     RAW264.7    1,00  ->  0,77     (−23%, barre d'errore dentro il tratto della barra)
-    midollo     2,23  ->  1,67     (−25%)
+    marrow      2.23  ->  1.67     (−25%)
 
-**Due sistemi indipendenti, stessa direzione.** Il testo: *«Differentiation to osteoclasts
+**Two independent systems, same direction.** The text: *«Differentiation to osteoclasts
 (induced by RANKL) did not result in significant changes in WWOX expression»*. **Nessun test
 statistico, nessun `n`, nessuna soglia** compaiono nella legenda, nei Methods o sul pannello.
 
-La premessa portante è *«un 25% in una qPCR è rumore»*, e **non è scritta da nessuna parte
-perché sembrava troppo ovvia per scriverla** — la forma esatta che la disciplina sulle premesse
+The load-bearing premise is *«a 25% in a qPCR is noise»*, and **it is not written anywhere
+because it seemed too obvious to write** — the exact form that the discipline on premises
 esiste per catturare. Il paper stesso registra che l'esperimento risolutivo era impossibile:
 *«it was not possible to isolate viable progenitors from bone marrow or spleen from the
 Wwox-/- mice»*. Su quel nullo poggia la conclusione *«osteoclast activity is not impaired in
-vivo with WWOX deficiency»*, ed è così che **l'intero fenotipo di riassorbimento viene attribuito
+vivo with WWOX deficiency»*, and that is how **the entire resorption phenotype gets attributed
 all'ipocalcemia sistemica** anziché a un ruolo dell'osteoclasta.
 
 **`REVIVAL_TRIGGER`:** qualunque misura di WWOX (proteina o attività) lungo l'osteoclastogenesi
@@ -3317,9 +3317,9 @@ RANKL-dipendente **con un test dichiarato**, oppure una delezione `Wwox` osteocl
 
 **② La legenda con tre barre e due etichette**
 
-Fig 4B: sei grafici, tre barre per gruppo d'età. La legenda ha **tre riquadri e due etichette** —
+Fig 4B: six graphs, three bars per age group. The legend has **three boxes and two labels** —
 grigio chiaro `WT HT`, nero `KO`, e un terzo riquadro grigio scuro **senza alcun testo**. Presa
-alla lettera, il knockout è la barra nera: a g12 avrebbe volume osseo 4,3 su 5,25 mm³, cioè
+taken literally, the knockout is the black bar: at g12 it would have bone volume 4.3 of 5.25 mm³, that is
 **quasi normale**, e la barra grigio scura resterebbe inspiegata.
 
 L'assegnamento vero — chiaro = WT, nero = HT, **scuro = KO** — è forzato da tre affermazioni
@@ -3328,24 +3328,24 @@ direzionali indipendenti del testo, ed è recuperabile **solo** incrociandole:
 | verifica | g7 | esito |
 |---|---|---|
 | densità minerale ridotta nel KO | 485 · 480 · **295** | solo il grigio scuro è ridotto |
-| porosità corticale **non** più alta a g7 | 9,6 · 11,1 · **8,6** | solo il grigio scuro è più basso, come il testo richiede |
-| superfici di formazione ridotte (subperiostale, g12) | 1,50 · 0,97 · **0,45** | idem |
+| cortical porosity **not** higher at g7 | 9.6 · 11.1 · **8.6** | only the dark grey is lower, as the text requires |
+| reduced formation surfaces (subperiosteal, g12) | 1.50 · 0.97 · **0.45** | same |
 
-**Stessa classe dell'asterisco non marcato del 2026-08-06.** Un lettore che si fida della legenda
-non ottiene un numero impreciso: ottiene **il fenotipo invertito**. E l'unica difesa è ciò che la
+**Same class as the unmarked asterisk of 2026-08-06.** A reader who trusts the legend
+does not get an imprecise number: they get **the inverted phenotype**. And the only defence is what the
 regola 5c prescrive comunque — guardare il pannello alla risoluzione originale e leggerlo contro
 il testo, mai attraverso di esso.
 ### 🔴 DL-MECH-095 — Abu-Remaileh 2014 regge sull’asse WWOX–HIF1α, ma la digossina era stata raccontata più forte dei suoi pannelli
 
 - **Status:** open · **Tag epistemico:** `DATO` per pannelli/testo; `CORREZIONE` per la propagazione precedente.
-- **Fonte:** Abu-Remaileh & Aqeilan 2014, PMID 25012504 / PMC4211377 — lettura completa con figure e supplementi, receipt `FTR-20260814-25012504-01`.
-- **Cosa resta forte:** Wwox-null MEF → glucosio/lattato↑, OCR/ATP/NADH↓, HIF1α normossico↑ e target glicolitici inclusa PDK1↑; full-length WWOX e shHIF1α correggono l’uptake; WFPA W44F/P47A non lega né corregge. L’asse WW1/HIF1α resta un buon readout funzionale.
-- **Correzione 1 — endpoint:** `DL-MECH-020` dice che l’inibizione farmacologica reverte l’uptake di glucosio *in vivo*. Il topo misura invece **glicemia ematica acuta**, 40 minuti dopo una singola iniezione; nessun uptake, flux, durata, sopravvivenza o endpoint neurologico in vivo.
-- **Correzione 2 — trascritti:** `DL-MOL-009` attribuisce alla digossina la riduzione di **PDK1 e PHD3**. Supplementary Figure S5 misura **GLUT1 e PHD3**, non PDK1. Inoltre `n=2` per condizione e nessuna statistica inferenziale è mostrata.
+- **Fonte:** Abu-Remaileh & Aqeilan 2014, PMID 25012504 / PMC4211377 — full read with figures and supplements, receipt `FTR-20260814-25012504-01`.
+- **What remains strong:** Wwox-null MEF → glucose/lactate↑, OCR/ATP/NADH↓, normoxic HIF1α↑ and glycolytic targets including PDK1↑; full-length WWOX and shHIF1α correct the uptake; WFPA W44F/P47A neither binds nor corrects. The WW1/HIF1α axis remains a good functional readout.
+- **Correction 1 — endpoint:** `DL-MECH-020` says that pharmacological inhibition reverts glucose uptake *in vivo*. The mouse instead measures **acute blood glucose**, 40 minutes after a single injection; no uptake, flux, duration, survival or neurological endpoint in vivo.
+- **Correction 2 — transcripts:** `DL-MOL-009` attributes to digoxin the reduction of **PDK1 and PHD3**. Supplementary Figure S5 measures **GLUT1 and PHD3**, not PDK1. Moreover `n=2` per condition and no inferential statistics are shown.
 - **Correzione 3 — dose:** il controllo richiesto sul PDF è chiuso: HTML e PDF stampano entrambi **`100 mg/kg`**. È farmacologicamente implausibile, ma non esiste base documentale per riscriverlo in µg/kg; resta `REPORTED_DOSE_AMBIGUITY`, non “refuso verificato”.
-- **Correzione 4 — specificità:** Figure 5C mostra il KO passare da ~10 a ~115 mg/dl dopo digossina, ma mostra anche il WT scendere visivamente da ~105 a ~75 mg/dl; nessun confronto statistico è disegnato per quest’ultimo. “Specifico” descrive la significatività dichiarata del rialzo KO, non dimostra assenza di effetto WT.
-- **Due limiti ulteriori dai pannelli:** Figure 2F dà succinato `P<0.09`, quindi non significativo; Supplementary Figure S5 inverte B/C tra titolo del pannello e legenda/testo (pannello B dice WT, pannello C KO; legenda e testo dicono il contrario).
-- **Impatto:** digossina resta **validazione del bersaglio**, non candidato. Il test trasferibile al genotipo di riferimento è cellulare: HIF1α/HRE, OCR–ECAR, phospho-PDH e rescue Q230P a quantità proteica controllata.
+- **Correction 4 — specificity:** Figure 5C shows the KO going from ~10 to ~115 mg/dl after digoxin, but also shows the WT visibly falling from ~105 to ~75 mg/dl; no statistical comparison is drawn for the latter. “Specific” describes the declared significance of the KO rise, it does not demonstrate absence of a WT effect.
+- **Two further limits from the panels:** Figure 2F gives succinate `P<0.09`, therefore not significant; Supplementary Figure S5 swaps B/C between panel title and legend/text (panel B says WT, panel C KO; legend and text say the opposite).
+- **Impact:** digoxin remains **target validation**, not a candidate. The test transferable to the reference genotype is cellular: HIF1α/HRE, OCR–ECAR, phospho-PDH and Q230P rescue at controlled protein amount.
 - **Interconnessioni:** `DL-MECH-020` · `DL-MECH-028` · `DL-BIO-007` · `DL-MOL-009` · `HYP-20260709-01` · dossier `PMID25012504.md`.
 - **Destinazione dichiarata:** materiale per commit candidate; nessuna modifica canonica fuori da `BATCH_COMMIT`.
 
@@ -3354,14 +3354,14 @@ il testo, mai attraverso di esso.
 ### 🔴 DL-MECH-098 — Steinberg 2021 sostiene il modello-organoide, non dimostra né GABA depolarizzante né un programma metabolico separato dalla maturazione
 
 - **Status:** open · **Tag epistemico:** `DATO` per le misure; `CORREZIONE` per la forza delle inferenze propagate.
-- **Fonte:** Steinberg et al. 2021, PMID 34268881 / PMC8350905 — testo principale completo, 11 figure/69 pannelli, cinque tabelle Excel, Expanded View e peer-review file letti; receipt `FTR-20260814-34268881-03` resta `partial_fulltext_read` perché Appendix Figures S1–S6 non sono nel pacchetto ufficiale disponibile.
-- **Cosa resta forte:** organoidi WWOX-KO isogenici e patient-derived ricapitolano ipereccitabilità, alterazioni di differenziamento/astrogenesi/DDR/Wnt e stratificazione; la reintroduzione di WWOX corregge diversi endpoint. È una piattaforma disease-relevant e un proof-of-concept di modificabilità del fenotipo.
-- **Correzione 1 — GABA:** nessun pannello misura `E_GABA`, cloro intracellulare, NKCC1/KCC2, risposta a GABA o farmacologia GABAergica. Il paper misura marcatori GABAergici + componenti recettoriali + ipereccitabilità e collega questi dati alla letteratura sul GABA depolarizzante. Quindi `GABA depolarizzante` è `IPOTESI`, non `DATO` di questo studio.
-- **Correzione 2 — RNA-seq:** da 4 WT + 4 KO vengono esclusi due WT, lasciando **2 WT vs 4 KO**. Le liste EV1/EV2 usano fold-change e **P grezzo <0,01**, non un filtro FDR; numerosi geni inclusi hanno `padj >0,05`.
-- **Correzione 3 — metabolismo:** OXPHOS↓/glicolisi↑ deriva da bulk RNA-seq nello stesso campione con forti difetti di regionalizzazione, asse e maturazione. Non misura flusso e non separa effetto metabolico da composizione/stadio. `DL-MECH-094` resta la formulazione corretta; la promozione richiede OCR/ECAR o isotope tracing stage-matched/sorted.
-- **Correzione 4 — rescue:** promotore ubiquitario, espressione in tutte le popolazioni, livello supraphysiological e rescue parziale, dichiarati dagli autori e contestati dai revisori. Dimostra reversibilità nel modello, non dose fisiologica, targeting, finestra o sicurezza.
-- **Correzione 5 — provenance statistica:** nessuna randomizzazione o cecità; sample size empirico; 11 outlier rimossi con ROUT Q=1% in Figure 1F; solo due famiglie patient-derived. L'esperimento BrdU sulla provenienza degli astrociti è definito inconclusivo nella peer review.
-- **Correzione 6 — artefatto:** cinque simboli genici nelle tabelle sono corrotti dall'auto-conversione Excel (`SEPT7`, `SEPT5`, `MARCH7`, `MARCH2`, `MARCH8` → date). Entrez ID/descrizione consentono il recupero, ma il file non va trattato come lossless.
+- **Fonte:** Steinberg et al. 2021, PMID 34268881 / PMC8350905 — main text in full, 11 figures/69 panels, five Excel tables, Expanded View and peer-review file read; receipt `FTR-20260814-34268881-03` remains `partial_fulltext_read` because Appendix Figures S1–S6 are not in the official package available.
+- **What remains strong:** isogenic and patient-derived WWOX-KO organoids recapitulate hyperexcitability, alterations of differentiation/astrogenesis/DDR/Wnt and stratification; reintroduction of WWOX corrects several endpoints. It is a disease-relevant platform and a proof-of-concept of modifiability of the phenotype.
+- **Correction 1 — GABA:** no panel measures `E_GABA`, intracellular chloride, NKCC1/KCC2, response to GABA or GABAergic pharmacology. The paper measures GABAergic markers + receptor components + hyperexcitability and links these data to the literature on depolarizing GABA. Therefore `GABA depolarizzante` is `IPOTESI`, not `DATO` of this study.
+- **Correction 2 — RNA-seq:** from 4 WT + 4 KO two WT are excluded, leaving **2 WT vs 4 KO**. The EV1/EV2 lists use fold-change and **raw P <0.01**, not an FDR filter; numerous genes included have `padj >0,05`.
+- **Correction 3 — metabolism:** OXPHOS↓/glycolysis↑ derives from bulk RNA-seq in the same sample with strong defects of regionalization, axis and maturation. It does not measure flux and does not separate metabolic effect from composition/stage. `DL-MECH-094` remains the correct formulation; promotion requires stage-matched/sorted OCR/ECAR or isotope tracing.
+- **Correction 4 — rescue:** ubiquitous promoter, expression in all populations, supraphysiological level and partial rescue, declared by the authors and contested by the reviewers. It demonstrates reversibility in the model, not physiological dose, targeting, window or safety.
+- **Correction 5 — statistical provenance:** no randomization or blinding; empirical sample size; 11 outliers removed with ROUT Q=1% in Figure 1F; only two patient-derived families. The BrdU experiment on the provenance of astrocytes is defined as inconclusive in the peer review.
+- **Correction 6 — artefact:** five gene symbols in the tables are corrupted by Excel auto-conversion (`SEPT7`, `SEPT5`, `MARCH7`, `MARCH2`, `MARCH8` → dates). Entrez ID/description allow recovery, but the file must not be treated as lossless.
 - **Esperimenti discriminanti:** gramicidin perforated patch + NKCC1/KCC2 e risposta GABA per il ramo GABA; fluxomics su stadio/cell type abbinati per il ramo metabolico; rescue titolato e cell-type-specific per la traslazione GT.
 - **Interconnessioni:** `PAPER 039` · `DL-MECH-034` · `DL-MECH-094` · `meta_gaba_paradox_current.md` · dossier `PMID34268881.md`.
 - **Destinazione dichiarata:** commit candidate per correggere PAPER 039 e le formulazioni canoniche solo via `BATCH_COMMIT`; nessuna modifica diretta ai quattro current scientifici.
@@ -3370,15 +3370,15 @@ il testo, mai attraverso di esso.
 
 ### 🔴 DL-MECH-103 — Abu-Odeh 2016 sostiene la competenza DDR di WWOX, ma la catena ATM–ITCH–K63–ATR non è tutta dimostrata nello stesso paper
 
-- **Status:** open · **Tag epistemico:** `DATO` per i fenotipi cellulari; `CORREZIONE` per la forza della catena causale.
-- **Fonte:** Abu-Odeh et al. 2016, PMID 26675548 / PMC4826209 — testo, 6 figure principali, Supplementary Figures S1–S6 e Table S1 letti integralmente; receipt `FTR-20260814-26675548-01`.
-- **Cosa regge:** APH/HU/UVC aumentano WWOX; perdita/deplezione di WWOX attenua p-CHK1 e il checkpoint G2/M e aumenta le rotture cromosomiche dopo APH; il rescue wild-type riduce le rotture, mentre K274R/WFPA non riproducono il rescue.
-- **Confine causale 1 — ITCH/K63:** questo paper mostra ubiquitinazione di GST-WWOX dopo danno e perdita del segnale con K274R/WFPA. Non manipola ITCH e non misura direttamente il legame K63; quei due archi vengono da lavori precedenti citati.
-- **Confine causale 2 — ATM:** il pull-down contiene p-ATM dopo IR/UVC/HU, ma non mostra un controllo GST-only. La dipendenza da ATM usa KU-55933 per 48 ore e riduce insieme ATM/p-ATM, ITCH, WWOX e segnali downstream; è compatibile con dipendenza, non epistasi genetica lineare.
-- **Endpoint più forte:** dopo `0.2 μM` APH, circa `2.8 ± 1` rotture/cellula nei WT contro `5.7 ± 1.7` nei KO (`P<0.05`), con rescue WWOX. Molti altri pannelli non dichiarano il numero di repliche biologiche.
-- **Discrepanza artefatto:** Table S1 stampa `0.2 mM` APH; Results, Methods, Figure 3 e Supplementary Figure S6 stampano `0.2 μM`. La tabella non può essere usata per riscrivere la dose convergente delle altre superfici.
-- **Provenienza:** NLM indica Oncotarget in MEDLINE dal volume 1 (2010) al volume 8 issue 30 (2017), poi di nuovo dal volume 13 (2022). Il paper 2016 cade nel primo intervallo indicizzato; la storia successiva della rivista non sostituisce il controllo dei dati.
-- **Trasferibilità:** bassa verso il genotipo di riferimento e il SNC; moderata come blueprint di assay endogeno `p-CHK1 + fork/chromosome stability` e come vincolo di sicurezza su ipotesi di inibizione ITCH.
+- **Status:** open · **Epistemic tag:** `DATO` for the cellular phenotypes; `CORREZIONE` for the strength of the causal chain.
+- **Fonte:** Abu-Odeh et al. 2016, PMID 26675548 / PMC4826209 — text, 6 main figures, Supplementary Figures S1–S6 and Table S1 read in full; receipt `FTR-20260814-26675548-01`.
+- **What holds:** APH/HU/UVC increase WWOX; loss/depletion of WWOX attenuates p-CHK1 and the G2/M checkpoint and increases chromosomal breaks after APH; wild-type rescue reduces the breaks, while K274R/WFPA do not reproduce the rescue.
+- **Causal boundary 1 — ITCH/K63:** this paper shows ubiquitination of GST-WWOX after damage and loss of the signal with K274R/WFPA. It does not manipulate ITCH and does not directly measure K63 linkage; those two arcs come from earlier cited works.
+- **Causal boundary 2 — ATM:** the pull-down contains p-ATM after IR/UVC/HU, but does not show a GST-only control. The ATM dependence uses KU-55933 for 48 hours and reduces ATM/p-ATM, ITCH, WWOX and downstream signals together; it is compatible with dependence, not with linear genetic epistasis.
+- **Strongest endpoint:** after `0.2 μM` APH, about `2.8 ± 1` breaks/cell in WT versus `5.7 ± 1.7` in KO (`P<0.05`), with WWOX rescue. Many other panels do not declare the number of biological replicates.
+- **Artefact discrepancy:** Table S1 prints `0.2 mM` APH; Results, Methods, Figure 3 and Supplementary Figure S6 print `0.2 μM`. The table cannot be used to rewrite the converging dose of the other surfaces.
+- **Provenance:** NLM lists Oncotarget in MEDLINE from volume 1 (2010) to volume 8 issue 30 (2017), then again from volume 13 (2022). The 2016 paper falls in the first indexed interval; the later history of the journal does not replace the check of the data.
+- **Trasferibilità:** low toward the reference genotype and the CNS; moderate as a blueprint of an endogenous assay `p-CHK1 + fork/chromosome stability` and as a safety constraint on ITCH-inhibition hypotheses.
 - **Esperimenti discriminanti:** ATM loss/rescue o degradazione acuta; ITCH KO + rescue ligase-dead; assay ubiquitina K63-specifici; editing endogeno K274; fork assay e break mapping in cellule del genotipo di riferimento.
 - **Interconnessioni:** `FT-060` · `DIS-001` · `CORPUS-STUB-081` · dossier `PMID26675548.md` · `CC-20260814-26675548-01`.
 - **Destinazione dichiarata:** materiale per commit candidate; nessuna modifica ai quattro current scientifici fuori da `BATCH_COMMIT`.
@@ -3387,155 +3387,155 @@ il testo, mai attraverso di esso.
 
 ### 🔴 DL-MECH-104 — Salah 2013 stabilizza **ΔNp63α**, non WWOX: l’attribuzione ITCH ereditata aveva invertito l’oggetto
 
-- **Status:** open · **Tag epistemico:** `DATO` per interazione/ubiquitinazione/emivita/localizzazione; `CORREZIONE` per l’attribuzione propagata; `INFERENZA` per il vincolo sugli assay di rescue.
-- **Fonte:** Salah et al. 2013, PMID 23370280 / PMC3564006 — XML e PDF letti integralmente; 6 figure/23 pannelli ispezionati; 66 riferimenti enumerati; nessuna tabella o supplemento distribuito; receipt `FTR-20260814-23370280-01`.
-- **Direzione misurata:** `WWOX lega ΔNp63α → riduce l’interazione ITCH–ΔNp63α → riduce ubiquitinazione/degradazione proteasomale di ΔNp63α → aumenta l’emivita di ΔNp63α`. Figura 3 non mostra ITCH che stabilizza WWOX.
-- **Correzione di provenienza:** il bullet 3 di `CC-20260810-41984841-01` attribuisce a PMID 23370280 *«direct ITCH/proteasomal stabilization»*. La formulazione è troppo ellittica e, nel contesto WWOX, inverte l’oggetto. `CC-20260814-23370280-01` la supersede append-only. L’ITCH/K63-stabilizzazione di **WWOX** resta attribuita a PMID 24550385, non a questo paper.
-- **Hidden gold:** WWOX aumenta l’abbondanza di ΔNp63α ma ne riduce l’attività trascrizionale tramite redistribuzione citoplasmatica. Quindi abbondanza proteica e recupero funzionale possono divergere; un assay di stabilizzazione deve misurare anche localizzazione, partner occupancy e output.
-- **Confini:** cellule tumorali trasformate e tutte p53-deficienti; prevale la sovraespressione; Y33R è un controllo ingegnerizzato, non una variante di malattia; nessun neurone, genotipo di riferimento o esperimento in vivo.
-- **Figura 6:** la doxiciclina da sola aumenta la morte cellulare di circa 2,6 volte e potenzia il cisplatino nel controllo. Cisplatino e doxiciclina non sono lead WWOX-DEE derivabili da questo studio.
-- **REVIVAL_TRIGGER per il trasferimento al genotipo:** dimostrare a quantità proteica appaiata che WWOX-Q230P conserva interazione/competizione, corretta localizzazione e output funzionale; la sola crescita di abbondanza non basta.
+- **Status:** open · **Epistemic tag:** `DATO` for interaction/ubiquitination/half-life/localization; `CORREZIONE` for the propagated attribution; `INFERENZA` for the constraint on rescue assays.
+- **Fonte:** Salah et al. 2013, PMID 23370280 / PMC3564006 — XML and PDF read in full; 6 figures/23 panels inspected; 66 references enumerated; no table or supplement distributed; receipt `FTR-20260814-23370280-01`.
+- **Measured direction:** `WWOX lega ΔNp63α → riduce l’interazione ITCH–ΔNp63α → riduce ubiquitinazione/degradazione proteasomale di ΔNp63α → aumenta l’emivita di ΔNp63α`. Figure 3 does not show ITCH stabilizing WWOX.
+- **Provenance correction:** bullet 3 of `CC-20260810-41984841-01` attributes to PMID 23370280 *«direct ITCH/proteasomal stabilization»*. The formulation is too elliptical and, in the WWOX context, inverts the object. `CC-20260814-23370280-01` supersedes it append-only. The ITCH/K63-stabilization of **WWOX** remains attributed to PMID 24550385, not to this paper.
+- **Hidden gold:** WWOX increases the abundance of ΔNp63α but reduces its transcriptional activity through cytoplasmic redistribution. Therefore protein abundance and functional recovery can diverge; a stabilization assay must also measure localization, partner occupancy and output.
+- **Boundaries:** transformed tumour cells and all p53-deficient; overexpression prevails; Y33R is an engineered control, not a disease variant; no neuron, reference genotype or in vivo experiment.
+- **Figure 6:** doxycycline alone increases cell death by about 2.6 times and potentiates cisplatin in the control. Cisplatin and doxycycline are not WWOX-DEE leads derivable from this study.
+- **REVIVAL_TRIGGER for transfer to the genotype:** demonstrate at matched protein amount that WWOX-Q230P preserves interaction/competition, correct localization and functional output; the increase in abundance alone is not enough.
 - **Interconnessioni:** `FT-062` · `DL-THER-095` · `DIS-001` · `CC-20260810-41984841-01` · dossier `PMID23370280.md` · `CC-20260814-23370280-01`.
 - **Destinazione dichiarata:** correzione al prossimo `BATCH_COMMIT`; nessuna modifica diretta ai quattro current scientifici.
 ### 🔴 DL-MECH-099 — Un allele condizionale non è un fenotipo condizionale: EIIA-Cre ricrea la crisi sistemica del nullo
 
-- **Status:** open · **Tag epistemico:** `DATO` per allele, delezione e osso; `INFERENZA` per le cellule “malignant appearing”.
+- **Status:** open · **Epistemic tag:** `DATO` for allele, deletion and bone; `INFERENZA` for the “malignant appearing” cells.
 - **Fonte:** PMID 23254685, letto integralmente il 2026-08-11, receipt `FTR-20260811-23254685-01`; dossier [[PMID23254685]].
-- Il `Wwox^fl/fl` non ricombinato non mostra un fenotipo evidente in circa due anni, mentre EIIA-Cre abolisce WWOX e ricrea crescita ridotta, ipoglicemia, morte entro tre settimane e osteopenia. La parola *conditional* descrive il reagente; questo esperimento usa una delezione germinale globale.
-- Figure 4–5: la perdita ossea è robusta; la neoplasia no. Le rarissime cellule atipiche non hanno marker, denominatore d'incidenza o decorso. Il confronto con PMID 19936220 resta `CONFLICTING EVIDENCE`.
+- The non-recombined `Wwox^fl/fl` shows no evident phenotype in about two years, while EIIA-Cre abolishes WWOX and recreates reduced growth, hypoglycaemia, death within three weeks and osteopenia. The word *conditional* describes the reagent; this experiment uses a global germline deletion.
+- Figure 4–5: bone loss is robust; neoplasia is not. The very rare atypical cells have no marker, incidence denominator or course. The comparison with PMID 19936220 remains `CONFLICTING EVIDENCE`.
 - **Interconnessioni:** [[claim_registry_current#CLAIM 036]] · [[PMID19936220]].
 - **Destinazione:** commit candidate `CC-20260811-WWOX-MOUSE-SERIES-01`; promozione canonica riservata all'operatore.
 
 ### 🔴 DL-MECH-100 — Il fenotipo steroideo del nullo ha almeno quattro cause compatibili, e il paper non le separa
 
-- **Status:** open · **Tag epistemico:** `DATO` per gonadi, testosterone, Fsh/Lh e trascritti; `INFERENZA` per cell-autonomy/“essential for steroidogenesis”.
-- **Fonte:** PMID 18974271, letto integralmente il 2026-08-11, receipt `FTR-20260811-18974271-01`; dossier [[PMID18974271]].
-- Nel nullo giovanile coesistono ipoplasia gonadica, testosterone non rilevabile, riduzione di Fsh/Lh ipofisari, ritardo dello sviluppo e crisi metabolica terminale. Ciascuno può contribuire alla firma gonadica; il disegno globale non li discrimina.
-- MLTC-1 aggiunge una dipendenza dal primo WW domain per alcuni trascritti `Hsd`, ma non identifica il partner, non misura flusso steroideo e non replica tutti i geni alterati in vivo.
+- **Status:** open · **Epistemic tag:** `DATO` for gonads, testosterone, Fsh/Lh and transcripts; `INFERENZA` for cell-autonomy/“essential for steroidogenesis”.
+- **Fonte:** PMID 18974271, read in full on 2026-08-11, receipt `FTR-20260811-18974271-01`; dossier [[PMID18974271]].
+- In the juvenile null there coexist gonadal hypoplasia, undetectable testosterone, reduction of pituitary Fsh/Lh, developmental delay and terminal metabolic crisis. Each can contribute to the gonadal signature; the global design does not discriminate them.
+- MLTC-1 adds a dependence on the first WW domain for some `Hsd` transcripts, but does not identify the partner, does not measure steroid flux and does not replicate all the genes altered in vivo.
 - **REVIVAL_TRIGGER:** knockout gonadico cell-type-specific o rescue gonadico con ormoni ipofisari e stato metabolico controllati.
 - **Interconnessioni:** [[claim_registry_current#CLAIM 036]] · [[PMID19936220]].
-- **Destinazione:** commit candidate `CC-20260811-WWOX-MOUSE-SERIES-01`.
+- **Destination:** commit candidate `CC-20260811-WWOX-MOUSE-SERIES-01`.
 
 ### 🔴 DL-MECH-101 — Eterozigote fisiologicamente silente e suscettibilità a NMBA non sono affermazioni opposte
 
-- **Status:** open · **Tag epistemico:** `DATO` per suscettibilità; `INFERENZA` per haploinsufficiency stretta.
-- **Fonte:** PMID 17575124, letto integralmente il 2026-08-11, receipt `FTR-20260811-17575124-01`; dossier [[PMID17575124]].
-- Dopo NMBA, tumori del forestomach: 25/26 HET contro 10/34 WT; SCC invasivo: 7/26 contro 0/34. È una forte interazione genotipo–carcinogeno, non un fenotipo spontaneo del portatore.
-- L'immunoistochimica mostra Wwox residuo che cala con la progressione, ma non dimostra che il secondo allele sia geneticamente integro. “Haploinsufficiency” è quindi una lettura compatibile, non l'unico meccanismo.
+- **Status:** open · **Epistemic tag:** `DATO` for susceptibility; `INFERENZA` for strict haploinsufficiency.
+- **Fonte:** PMID 17575124, read in full on 2026-08-11, receipt `FTR-20260811-17575124-01`; dossier [[PMID17575124]].
+- After NMBA, forestomach tumours: 25/26 HET versus 10/34 WT; invasive SCC: 7/26 versus 0/34. It is a strong genotype–carcinogen interaction, not a spontaneous phenotype of the carrier.
+- Immunohistochemistry shows residual Wwox that falls with progression, but does not demonstrate that the second allele is genetically intact. “Haploinsufficiency” is therefore a compatible reading, not the only mechanism.
 - **REVIVAL_TRIGGER:** genotipo/copy number e metilazione del secondo allele nelle lesioni, con coorte non trattata parallela.
 - **Interconnessioni:** [[claim_registry_current#CLAIM 032]].
 - **Destinazione:** commit candidate `CC-20260811-WWOX-MOUSE-SERIES-01`.
 
 ### 🔴 DL-MECH-102 — Il 4/13 che fonda l'osteosarcoma Wwox-nullo è morfologico e resta in conflitto con lo 0/9 multimodale
 
-- **Status:** open · **Tag epistemico:** `DATO` per quattro lesioni focali su tredici; `INFERENZA` per la diagnosi di osteosarcoma; `CONFLICTING EVIDENCE` contro PMID 19936220.
-- **Fonte:** PMID 17360458, letto integralmente il 2026-08-11, receipt `FTR-20260811-17360458-01`; dossier [[PMID17360458]].
-- Le lesioni periostali dei nulli sono compatibili morfologicamente con osteosarcoma/chondroid osteosarcoma, ma mancano marker, clonality, adjudication cieca e decorso. Il successivo 0/9 con necroscopia, X-ray, istologia e microCT non è un negativo meno diretto; è un conflitto reale.
-- Negli adulti HET, tumori spontanei 10/58 contro 2/60 WT e, dopo ENU, 37/46 contro 20/42. Il dato sostiene suscettibilità dipendente dal contesto; la positività Wwox nei tumori non prova da sola haploinsufficiency.
+- **Status:** open · **Epistemic tag:** `DATO` for four focal lesions out of thirteen; `INFERENZA` for the diagnosis of osteosarcoma; `CONFLICTING EVIDENCE` against PMID 19936220.
+- **Fonte:** PMID 17360458, read in full on 2026-08-11, receipt `FTR-20260811-17360458-01`; dossier [[PMID17360458]].
+- The periosteal lesions of the nulls are morphologically compatible with osteosarcoma/chondroid osteosarcoma, but markers, clonality, blind adjudication and course are missing. The later 0/9 with necropsy, X-ray, histology and microCT is not a less direct negative; it is a real conflict.
+- In HET adults, spontaneous tumours 10/58 versus 2/60 WT and, after ENU, 37/46 versus 20/42. The datum supports context-dependent susceptibility; Wwox positivity in the tumours does not by itself prove haploinsufficiency.
 - 🔴 Il testo ENU chiama due volte entrambi i gruppi `WT`; Table 1 rende ricostruibile la direzione corretta (HET 59% vs WT 31% per linfoma). Errore d'autore registrato, non normalizzato.
 - **REVIVAL_TRIGGER:** coorte preregistrata con patologia cieca, marker tumorali e identica finestra/allele/background nei due modelli.
 - **Interconnessioni:** [[claim_registry_current#CLAIM 032]] · [[claim_registry_current#CLAIM 036]] · [[PMID19936220]].
 - **Destinazione:** commit candidate `CC-20260811-WWOX-MOUSE-SERIES-01`.
 ### DL-METH-094 — **L'autorialità non è condizione sufficiente dell'erosione: la prova è interna a un solo paper. Sulla figura-modello resta un'ipotesi replicata due volte**
 
-> 🔴 **Titolo corretto il 2026-08-11**, da *«Non sono gli autori a perdere l'attenuazione: è la figura-modello»*. Quel titolo affermava due cose che i dati non reggono: che l'autorialità **non abbia** valore predittivo — mentre la lettura mostra soltanto che **non basta** — e che la figura-modello sia **ciò che predice** il fenomeno, mentre due figure di **un solo laboratorio** fanno un'ipotesi replicata due volte, non una causa stabilita. È la lezione di `DL-METH-092` applicata a se stessa: **a viaggiare è il titolo**, e questo era più forte del corpo.
+> 🔴 **Title corrected on 2026-08-11**, from *«It is not the authors who lose the attenuation: it is the model figure»*. That title stated two things that the data do not support: that authorship **has no** predictive value — whereas the reading shows only that it **is not enough** — and that the model figure is **what predicts** the phenomenon, whereas two figures from **a single laboratory** make a hypothesis replicated twice, not an established cause. It is the lesson of `DL-METH-092` applied to itself: **it is the title that travels**, and this one was stronger than the body.
 
-- **Classificazione:** `DATO` sul confronto, verificato su entrambi i lati contro un unico artefatto impronta-verificato; `INFERENZA` sulla generalizzazione oltre questo laboratorio.
+- **Classificazione:** `DATO` on the comparison, verified on both sides against a single fingerprint-verified artefact; `INFERENZA` on the generalization beyond this laboratory.
 - **Fonte:** `PMID 31075076` — Abdeen & Aqeilan, *Cell Cycle* 2019;18(11):1177–1186, review del proprio studio primario. `FTR-20260811-31075076-01`, `file:files/fulltext/PMID31075076_Abdeen2019_PMC.html @ 556336ea…`
-- 🔴 **FALSIFICA LA FORMA UNIVERSALE DI `DL-METH-091`, ED È IL MOTIVO PER CUI QUESTA LETTURA VALEVA.** Avevo concluso che *«il commentary di un autore sul proprio paper non è un riassunto: la modalità si degrada»*. Questa è una **review dello stesso laboratorio sul proprio studio primario**, e il testo corrente **attenua correttamente e ripetutamente**: *«Our recent study **suggests** new mechanisms»* · *«The first mechanism **we propose**»* · *«it is **possible to speculate**»* · *«is **still to be investigated**»*. **L'autorialità non è dunque condizione *sufficiente* dell'erosione.** 🔴 Correzione del 2026-08-11: avevo scritto *«l'autorialità non predice l'erosione»*, che è più forte di quanto un controesempio possa dimostrare. **Un controesempio abbatte l'universale, non il valore predittivo**, e `DL-METH-091` resta in piedi nella sua forma condizionata.
+- 🔴 **IT FALSIFIES THE UNIVERSAL FORM OF `DL-METH-091`, AND THAT IS WHY THIS READING WAS WORTH DOING.** I had concluded that *«an author's commentary on their own paper is not a summary: the modality degrades»*. This is a **review by the same laboratory on its own primary study**, and the running text **correctly and repeatedly attenuates**: *«Our recent study **suggests** new mechanisms»* · *«The first mechanism **we propose**»* · *«it is **possible to speculate**»* · *«is **still to be investigated**»*. **Authorship is therefore not a *sufficient* condition of erosion.** 🔴 Correction of 2026-08-11: I had written *«authorship does not predict erosion»*, which is stronger than what a counterexample can demonstrate. **A counterexample brings down the universal, not the predictive value**, and `DL-METH-091` stands in its conditional form.
 - 🔴 **DOVE I MODALI SI COMPRIMONO — e il confronto è INTERNO.** Il paragrafo che introduce la Figura 1 attenua **tre volte in due frasi**. La didascalia immediatamente sotto enuncia gli stessi tre meccanismi **all'indicativo**: *«WWOX modulates ER expression and function, which in turn positively or negatively affects p53»*, senza alcun modale. E il disegno non porta né tratteggio né punto interrogativo. Stessi autori, stesso anno, stessa rivista, **stesso paragrafo**: controlla ciò che servirebbe a una spiegazione basata su chi scrive o su dove. **La compressione non è fra documenti: è fra il testo corrente e il diagramma dentro un solo documento.**
-  🔴 **Ma non è vero che la figura non si qualifichi affatto** — correzione del 2026-08-11. La didascalia **apre** con *«WWOX regulates p53 function, **model** of action and scenarios»*: **la parola «model» è stampata.** L'affermazione vera e più stretta è che la didascalia etichetta l'insieme come modello **mentre enuncia ogni singolo meccanismo all'indicativo**, e che le tre attenuazioni specifiche del testo adiacente non sopravvivono in essa. La versione precedente diceva «nessuna qualificazione», ed era falsa contro il pixel e contro la prosa.
-  🔴 **Corretto anche il conteggio dei nodi:** sono **cinque**, non sei — WWOX, Genomic instability, ER pathway, EMT, p53. E la topologia: `ER→p53` due linee opposte; `Genomic instability↔p53` due inibizioni reciproche; **`p53–EMT` una sola linea inibitoria, non due reciproche.** Il locator originale descriveva pixel inesistenti.
-- **La seconda metà replica `PMID 27308504`, e la formulazione va ristretta.** L'unico punto in cui *questa* figura marca è `ER→p53`, disegnato con **due linee opposte simultanee** — ed è il punto in cui **il testo stesso conserva esplicitamente incertezza direzionale** (*«positively or negatively»*). Su `27308504` l'unica attenuazione era un `?` sul complesso MRN, che il testo di quel paper non rivendica. 🔴 **La versione precedente diceva «dove gli autori non hanno interesse»: è attribuzione psicologica non misurata, ed è ritirata.** Due paper di **un solo laboratorio**: **ipotesi replicata due volte**, non regola stabilita sulle figure-modello in generale.
-- **Conseguenza operativa, e sostituisce quella di `DL-METH-091`:** non «diffidare dei commentary d'autore», che è falso, ma **`PREMISE_TAG` obbligatorio su ogni affermazione tratta da una figura-modello**, indipendentemente da tipo di articolo, rivista e autore. E dove il testo corrente accanto alla figura porta un'attenuazione che la didascalia non porta, **è il testo corrente a fare fede**.
-- **REVIVAL_TRIGGER / falsificazione:** una figura-modello, in un paper che attenua nel testo, che porti attenuazione anche nel disegno — tratteggio, `?`, o «proposed» nella grafica — su una rivendicazione **propria** degli autori. Due istanze contrarie basterebbero a rovesciare la regola.
+  🔴 **But it is not true that the figure does not qualify itself at all** — correction of 2026-08-11. The caption **opens** with *«WWOX regulates p53 function, **model** of action and scenarios»*: **the word «model» is printed.** The true and narrower statement is that the caption labels the whole as a model **while stating every single mechanism in the indicative**, and that the three specific attenuations of the adjacent text do not survive in it. The previous version said «no qualification», and it was false against the pixel and against the prose.
+  🔴 **The node count is also corrected:** there are **five**, not six — WWOX, Genomic instability, ER pathway, EMT, p53. And the topology: `ER→p53` two opposite lines; `Genomic instability↔p53` two reciprocal inhibitions; **`p53–EMT` a single inhibitory line, not two reciprocal ones.** The original locator described non-existent pixels.
+- **The second half replicates `PMID 27308504`, and the formulation must be narrowed.** The only point where *this* figure marks is `ER→p53`, drawn with **two simultaneous opposite lines** — and it is the point where **the text itself explicitly retains directional uncertainty** (*«positively or negatively»*). On `27308504` the only attenuation was a `?` on the MRN complex, which the text of that paper does not claim. 🔴 **The previous version said «where the authors have no interest»: it is unmeasured psychological attribution, and it is withdrawn.** Two papers from **a single laboratory**: **a hypothesis replicated twice**, not an established rule on model figures in general.
+- **Operational consequence, and it replaces that of `DL-METH-091`:** not «distrust author commentaries», which is false, but **mandatory `PREMISE_TAG` on every statement drawn from a model figure**, regardless of article type, journal and author. And where the running text next to the figure carries an attenuation that the caption does not carry, **the running text prevails**.
+- **REVIVAL_TRIGGER / falsification:** a model figure, in a paper that attenuates in the text, that carries attenuation also in the drawing — dashing, `?`, or «proposed» in the graphics — on a claim that is **the authors' own**. Two contrary instances would suffice to overturn the rule.
 - **Interconnessioni:** `DL-METH-091` (**forma forte falsificata, non cancellata**) · `DL-METH-093` · `IMPORTED_PREMISE_ATTRIBUTION_GATE` · [[epistemic_discipline]] · `FT-070`.
-- 🔵 **Rettifica append-only, 2026-09-27 (wave-2 `provenance`, da `CC-20260913-27869163-01` §3; lettura completa `FTR-20260913-27869163-01`, 67 locator STRICT PASS).** **Due cose, e la seconda è un'istanza sola.** **(1)** La domanda aperta della voce — se Schrock stabilisca la dominanza del NHEJ, e a quali condizioni — è risolta: **il paper è ora letto**, e il riassunto in una frase che il corpus possedeva è **corretto nella direzione, sottospecificato nella portata**. L'espressione di Wwox aumenta NHEJ e alt-NHEJ e riduce HDR e SSA, misurati su quattro reporter integrati in quattro linee ospiti diverse, ciascuna col proprio basale, e **non esiste alcun esperimento in cui due vie competano per la stessa rottura**: la «dominanza» non è ciò che è stato misurato. **(2)** Verso il `REVIVAL_TRIGGER` — una figura-modello che porti l'attenuazione **anche nel disegno**, su una rivendicazione propria degli autori — la Figura 7c di 27869163 è esattamente quel caso: la legenda la dichiara *«A model of putative role of Wwox in DSB repair pathway choice»* e **nel disegno** un `?` è stampato accanto alla linea inibitoria Wwox→MRN, cioè proprio sul passaggio su cui il modello gira. 🔴 **È un'istanza e non può valerne due:** il secondo candidato sarebbe la Figura 6 di PMID 35409089, **dello stesso laboratorio**, e la correzione propria di questa voce vieta di trattare due figure di un solo laboratorio come regola. Entrambe le figure restano registrate; **il trigger resta aperto.**
+- 🔵 **Append-only rectification, 2026-09-27 (wave-2 `provenance`, from `CC-20260913-27869163-01` §3; full read `FTR-20260913-27869163-01`, 67 locators STRICT PASS).** **Two things, and the second is a single instance.** **(1)** The open question of the entry — whether Schrock establishes the dominance of NHEJ, and under what conditions — is resolved: **the paper is now read**, and the one-sentence summary that the corpus possessed is **correct in direction, underspecified in scope**. Wwox expression increases NHEJ and alt-NHEJ and reduces HDR and SSA, measured on four reporters integrated in four different host lines, each with its own baseline, and **there is no experiment in which two pathways compete for the same break**: «dominance» is not what was measured. **(2)** Toward the `REVIVAL_TRIGGER` — a model figure that carries the attenuation **also in the drawing**, on a claim of the authors' own — Figure 7c of 27869163 is exactly that case: the legend declares it *«A model of putative role of Wwox in DSB repair pathway choice»* and **in the drawing** a `?` is printed next to the inhibitory line Wwox→MRN, that is, exactly on the step on which the model turns. 🔴 **It is one instance and cannot count as two:** the second candidate would be Figure 6 of PMID 35409089, **from the same laboratory**, and the correction proper to this entry forbids treating two figures from a single laboratory as a rule. Both figures remain recorded; **the trigger remains open.**
 
 #### Due reperti che viaggiano con questa voce
 
-**Un fenotipo eterozigote, registrato come EVIDENZA SECONDARIA** — 🔴 corretto il 2026-08-11 su due punti. *«aged germline Wwox-heterozygous mice in mammary susceptible C3H genetic background develop mammary tumors with ~50% penetrance»*: questa review **non lo misura, lo riporta**, citando il proprio rif. 40 — Abdeen SK, Salah Z, Maly B, *et al.*, *Wwox inactivation enhances mammary tumorigenesis*, **Oncogene 2011;30(36):3900–3906**, non letto. Avevo scritto «esiste ed è misurato», accreditando una misura a un documento che non ne contiene. E avevo scritto **«il primo fenotipo eterozigote che questo corpus àncora»**: un'affermazione sull'intero corpus fatta **senza averlo verificato**, ritirata invece che difesa — richiederebbe un audit. **Quel che resta valido è il contrasto** con `27308504`: là uno schema stampava `WWOX+/−` mentre nel primario che riformulava **nessun sistema eterozigote esisteva**; qui un sistema eterozigote almeno **esiste nella letteratura citata**. E le condizioni al contorno pesano quanto il numero: tumori **mammari**, ceppo **scelto per suscettibilità mammaria**, animali **anziani**. Un fenotipo oncologico in un fondo sensibilizzato **non è** un'affermazione sui portatori di un genotipo neurosviluppo.
+**A heterozygous phenotype, recorded as SECONDARY EVIDENCE** — 🔴 corrected on 2026-08-11 on two points. *«aged germline Wwox-heterozygous mice in mammary susceptible C3H genetic background develop mammary tumors with ~50% penetrance»*: this review **does not measure it, it reports it**, citing its own ref. 40 — Abdeen SK, Salah Z, Maly B, *et al.*, *Wwox inactivation enhances mammary tumorigenesis*, **Oncogene 2011;30(36):3900–3906**, not read. I had written «it exists and is measured», crediting a measurement to a document that does not contain it. And I had written **«the first heterozygous phenotype that this corpus anchors»**: a statement about the whole corpus made **without having verified it**, withdrawn instead of defended — it would require an audit. **What remains valid is the contrast** with `27308504`: there a scheme printed `WWOX+/−` while in the primary that it reformulated **no heterozygous system existed**; here a heterozygous system at least **exists in the cited literature**. And the boundary conditions weigh as much as the number: **mammary** tumours, a strain **chosen for mammary susceptibility**, **aged** animals. An oncological phenotype in a sensitized background **is not** a statement about carriers of a neurodevelopmental genotype.
 
-**Una POSSIBILE terza direzione, non letta, su un conflitto già aperto** — 🔴 corretto: non «una terza voce» già stabilita. Qui si **riporta**, in una frase, che Schrock MS, Batar B, Lee J, *et al.*, *Wwox-Brca1 interaction: role in DNA repair pathway choice*, **Oncogene 2017;36(16):2215–2227** (`PMID 27869163`, `PMC5398941`) mostri il complesso BRCA1–WWOX sostenere il **NHEJ**. `DL-METH-084` porta già il conflitto HDR/NHEJ fra `25331887` e `38499540`. **Ciò che questo corpus possiede è il riassunto che una review fa di quel paper, lungo una frase**: se Schrock stabilisca la dominanza del NHEJ, e a quali condizioni, è ignoto finché non è letto. Chiamarlo terza direzione stabilita sarebbe **esattamente il difetto di premessa importata** che questa lettura documenta. Accodato in `FT-070`.
+**A POSSIBLE third direction, not read, on an already open conflict** — 🔴 corrected: not «a third voice» already established. Here it is **reported**, in one sentence, that Schrock MS, Batar B, Lee J, *et al.*, *Wwox-Brca1 interaction: role in DNA repair pathway choice*, **Oncogene 2017;36(16):2215–2227** (`PMID 27869163`, `PMC5398941`) shows the BRCA1–WWOX complex to support **NHEJ**. `DL-METH-084` already carries the HDR/NHEJ conflict between `25331887` and `38499540`. **What this corpus possesses is the summary that a review makes of that paper, one sentence long**: whether Schrock establishes the dominance of NHEJ, and under what conditions, is unknown until it is read. To call it an established third direction would be **exactly the imported-premise defect** that this reading documents. Queued in `FT-070`.
 
 ---
 
 ### DL-BIO-095 — **Il primo fenotipo umano quantitativo di WWOX fuori dal cancro e fuori dal neurosviluppo — ed è dominante, piccolo, e non codificante**
 
 - **Classificazione:** `DATO` sull'associazione e sui numeri; `DATO` sulla funzione in vitro con il limite dichiarato dagli autori; `ESPANSIONE` su qualunque trasferimento al genotipo di riferimento.
-- **Fonte:** `PMID 18674750` — Lee JC, …, Pajukanta P, *Am J Hum Genet* 2008;83(2):180–192. `FTR-20260811-18674750-01`, `file:files/fulltext/PMID18674750_Lee2008_PMC.html @ 7c12f31f…`. Lettura **parziale**: corpo integrale, 2 tabelle, **3 figure su 3** ispezionate, **supplementary non recuperato**.
-- **Il reperto.** `rs2548861`, **introne 8** di `WWOX`, associato a HDL-C basso con significatività region-wide (`p = 6,9 × 10⁻⁷`) su **9 798 soggetti** — famiglie dislipidemiche, casi-controllo, e due coorti finlandesi *non selezionate*, di cui una **prospettica su 21 anni**. Reporter luciferasi ed EMSA in HepG2 mostrano che la regione funziona da **elemento cis-regolatorio con effetto allele-specifico**.
-- 🔴 **Perché tocca questo modello, e con quale cautela.** L'effetto è **DOMINANTE**: *«one copy of the T allele … increases the probability for low HDL-C by approximately 17%»*. Questo corpus ha discusso a lungo che cosa faccia un eterozigote WWOX — su `27308504` uno schema stampava `WWOX+/−` su evidenza che **non conteneva alcun sistema eterozigote**. Qui l'effetto eterozigote **è la misura**. **Ma è piccolo e gli autori lo dichiarano**: *«not a major HDL-C determinant but rather … a modifier variant»*, **1,5%** della varianza. Un allele regolatorio dominante e di piccolo effetto **non è** una perdita di funzione biallelica: l'unico trasferimento onesto è a livello di **domanda** — *il dosaggio di WWOX conta fuori dal sistema nervoso, nell'uomo, su scala di popolazione?* — e la risposta qui è **sì**.
-- 🔴 **Una classe di meccanismo nuova per questo corpus: il non codificante.** Il risequenziamento degli esoni trova **un solo** non sinonimo (Ala179Val) e **non è associato** (`p = 0,63`). L'introne 8 porta inoltre un **secondo enhancer funzionale**, dimostrato *in vivo* in topi transgenici da terzi, e tre delezioni omozigoti in linee di adenocarcinoma gastrico. **Due elementi funzionali e due segnali di associazione indipendenti in un solo introne**: l'architettura regolatoria di `WWOX` è un soggetto a sé, e qui ogni meccanismo letto finora è a livello proteico. `FT-071`.
-- **Il negativo, messo dagli autori stessi:** `rs2548861` **non** è significativo nella meta-analisi GWAS sui lipidi con modello additivo. La loro spiegazione — accertamento diverso, dominante contro additivo, diabete e obesità confondenti — è ragionata e plausibile, e **il fatto viaggia col risultato**. E il top hit GWAS della regione, `rs2667590`, sta **nello stesso introne 8 senza alcun LD** (`r² < 0,02`): due varianti indipendenti in un introne sostengono **il locus**, non la variante.
-- **Due reperti dai pannelli, che nessuna frase del testo contiene.** *Figura 2*, la rivendicazione longitudinale: **asse x non in scala** — 1980, 1983, 1986, 2001 equispaziati, quindi 15 anni occupano la larghezza di 3, e **tre dei quattro punti stanno nei primi sei anni**; e **nessuna barra d'errore** su otto punti, mentre la Tabella 2 li riporta tutti come media ± SEM. Le due tracce sono **parallele**: il risultato è **persistenza, non progressione**. *Figura 1*: il picco è **isolato** — il punto più alto successivo in 12,4 Mb sta a ~3,1, e fra 3,1 e 5,85 non c'è nulla, benché il testo dichiari LD con i tag SNP immediatamente circostanti.
-- **REVIVAL_TRIGGER / che cosa lo rafforzerebbe:** il supplementary S4 (EMSA competitiva, l'unico supporto quantitativo del legame allele-preferenziale); la lettura del rif. 42 (secondo enhancer in introne 8); e un dato di espressione di WWOX allele-specifico in fegato umano.
-- **Conseguenza operativa:** nessun claim canonico può usare questo lavoro per affermare qualcosa sul fenotipo neurologico. Vale per la domanda *«WWOX ha funzioni tessuto-specifiche misurabili nell'uomo?»* e come **primo ancoraggio umano di un effetto eterozigote**, con i suoi limiti attaccati.
-- **Interconnessioni:** `FT-057` (il KO murino, di cui questo paper riporta di seconda mano la morte metabolica inspiegata) · `FT-071` · `DL-METH-094` · [[gold_is_in_the_details]].
+- **Fonte:** `PMID 18674750` — Lee JC, …, Pajukanta P, *Am J Hum Genet* 2008;83(2):180–192. `FTR-20260811-18674750-01`, `file:files/fulltext/PMID18674750_Lee2008_PMC.html @ 7c12f31f…`. **Partial** read: full body, 2 tables, **3 figures out of 3** inspected, **supplementary not retrieved**.
+- **The finding.** `rs2548861`, **intron 8** of `WWOX`, associated with low HDL-C with region-wide significance (`p = 6,9 × 10⁻⁷`) in **9 798 subjects** — dyslipidaemic families, case-control, and two *unselected* Finnish cohorts, one of which **prospective over 21 years**. Luciferase reporter and EMSA in HepG2 show that the region works as a **cis-regulatory element with allele-specific effect**.
+- 🔴 **Why it touches this model, and with what caution.** The effect is **DOMINANT**: *«one copy of the T allele … increases the probability for low HDL-C by approximately 17%»*. This corpus has long discussed what a WWOX heterozygote does — on `27308504` a scheme printed `WWOX+/−` on evidence that **contained no heterozygous system**. Here the heterozygous effect **is the measurement**. **But it is small and the authors declare it**: *«not a major HDL-C determinant but rather … a modifier variant»*, **1.5%** of the variance. A dominant regulatory allele of small effect **is not** a biallelic loss of function: the only honest transfer is at the level of the **question** — *does WWOX dosage matter outside the nervous system, in humans, at population scale?* — and the answer here is **yes**.
+- 🔴 **A new mechanism class for this corpus: the non-coding.** Exon resequencing finds **a single** non-synonymous variant (Ala179Val) and it is **not associated** (`p = 0,63`). Intron 8 also carries a **second functional enhancer**, demonstrated *in vivo* in transgenic mice by third parties, and three homozygous deletions in gastric adenocarcinoma lines. **Two functional elements and two independent association signals in a single intron**: the regulatory architecture of `WWOX` is a subject in itself, and here every mechanism read so far is at protein level. `FT-071`.
+- **The negative, put by the authors themselves:** `rs2548861` is **not** significant in the GWAS meta-analysis on lipids with an additive model. Their explanation — different ascertainment, dominant against additive, diabetes and obesity as confounders — is reasoned and plausible, and **the fact travels with the result**. And the top GWAS hit of the region, `rs2667590`, sits **in the same intron 8 without any LD** (`r² < 0,02`): two independent variants in one intron support **the locus**, not the variant.
+- **Two findings from the panels, which no sentence of the text contains.** *Figure 2*, the longitudinal claim: **x axis not to scale** — 1980, 1983, 1986, 2001 equally spaced, so 15 years occupy the width of 3, and **three of the four points lie in the first six years**; and **no error bar** on eight points, while Table 2 reports them all as mean ± SEM. The two traces are **parallel**: the result is **persistence, not progression**. *Figure 1*: the peak is **isolated** — the next highest point in 12.4 Mb sits at ~3.1, and between 3.1 and 5.85 there is nothing, although the text declares LD with the immediately surrounding SNP tags.
+- **REVIVAL_TRIGGER / what would strengthen it:** supplementary S4 (competitive EMSA, the only quantitative support of the allele-preferential binding); the reading of ref. 42 (second enhancer in intron 8); and an allele-specific WWOX expression datum in human liver.
+- **Operational consequence:** no canonical claim may use this work to state anything about the neurological phenotype. It holds for the question *«does WWOX have measurable tissue-specific functions in humans?»* and as the **first human anchor of a heterozygous effect**, with its limits attached.
+- **Interconnessioni:** `FT-057` (the murine KO, of which this paper reports second-hand the unexplained metabolic death) · `FT-071` · `DL-METH-094` · [[gold_is_in_the_details]].
 
 #### La parità delle fonti, misurata di nuovo
 
-`Pajukanta P[au] AND WWOX` → **2** su **174**. È un gruppo di genetica umana dei lipidi, **non un laboratorio WWOX**: il gene è semplicemente ciò che sta sotto il loro picco di linkage. Arriva qui da **fuori dalla propria letteratura**, e a differenza della via oncologica questa non è nemmeno adiacente.
+`Pajukanta P[au] AND WWOX` → **2** out of **174**. It is a human lipid genetics group, **not a WWOX laboratory**: the gene is simply what sits under their linkage peak. It arrives here from **outside its own literature**, and unlike the oncology route this one is not even adjacent.
 
 ---
 
 ### DL-METH-098 — **Non solo la modalità: anche l'AMPIEZZA. Un titolo di figura generalizza a «in osteosarcoma» ciò che il paper stesso dichiara non evidente nell'umano**
 
-- **Classificazione:** `DATO` sulle tre citazioni e sull'ispezione del pannello, verificate contro artefatti impronta-verificati.
-- **Fonte:** `PMID 20530675` — Kurek 2010, *Oncogene*. `FTR-20260814-20530675-01`, `file:files/fulltext/PMID20530675_Kurek2010_PMC.html @ 8fadfda1…`. Lettura **parziale**: corpo integrale, 2 figure su 5 ispezionate, **supplementary non recuperato**.
-- **Il reperto.** La Figura 5 è intitolata *«Inverse association of WWOX and RUNX2 expression **in osteosarcoma**»*. Due paragrafi dopo, nei Risultati: *«Although WWOX and RUNX2 results suggested an inverse association in human OSs, **this was not evident when paired comparisons were performed on the 56 available cases**»*. E i numeri vanno **nella direzione opposta**: **78% (7/9)** delle biopsie WWOX-forti erano **RUNX2 positive**, e 55% (6/11) delle WWOX-ridotte erano RUNX2 negative — co-occorrenza nello stesso verso, non inversa.
-- 🔴 **Ed è una classe DIVERSA da `DL-METH-094`.** Là ciò che superava l'evidenza era la **modalità**: attenuazioni presenti nel testo e assenti dalla figura. **Qui la modalità è intatta** — gli autori attenuano correttamente, nei Risultati, in stampa. Ciò che viaggia oltre l'evidenza è **l'AMPIEZZA di un titolo**: una rivendicazione sulla malattia, su una figura che contiene linee cellulari. **Il rimedio è diverso**: questa non si cattura cercando i modali mancanti.
-- **La terna sul pannello, letta dai pixel.** Corpo: *«murine cell lines MC3T3 and K7M2 express Wwox and have reduced Runx2 expression»*. Didascalia 5A: *«HOS, Saos2 and KHOS (WWOX-reduced) cells have higher levels of RUNX2 compared to MC3T3 and K7M2 (Wwox-positive) cells»*. **Pannello: MC3T3 e K7M2 portano bande RUNX2 nette**, confrontabili con HOS — che la stessa didascalia colloca sul lato RUNX2-alto. L'unica corsia davvero vuota è **MCF7**, che è una linea mammaria. `cited_panel_check` soddisfatto.
-- **E una corsia che il paper non nomina mai:** dieci corsie nel blot, la didascalia ne rende conto di cinque e il paragrafo dei Risultati di nove. **`ROS` non compare da nessuna parte**, e porta la banda RUNX2 più scura della riga.
-- **Che cosa la contraddizione NON è:** non rovescia la tesi. Le linee umane WWOX-basse portano davvero RUNX2 alto, e MCF7 contro MDA-MB231 va davvero in senso inverso. **Fallisce il contrasto specifico su cui la didascalia costruisce l'affermazione** — e gli autori registrano essi stessi che altre due linee, MG-63 e U2OS, non seguono la correlazione.
-- **Conseguenza operativa:** al `PREMISE_TAG` sulle figure-modello va affiancato un controllo di **ampiezza**: quando un titolo di figura nomina la malattia e il pannello contiene solo linee cellulari o modelli, la differenza va dichiarata. E `DL-METH-094` va letta come *compressione di modalità*, non come la regola generale che credevo.
-- **REVIVAL_TRIGGER:** il **Supplemental Table 8**, dove il confronto appaiato fallisce, non è stato recuperato. Recuperarlo rende quantificabile ciò che oggi è solo la frase degli autori.
+- **Classificazione:** `DATO` on the three quotations and on the panel inspection, verified against fingerprint-verified artefacts.
+- **Fonte:** `PMID 20530675` — Kurek 2010, *Oncogene*. `FTR-20260814-20530675-01`, `file:files/fulltext/PMID20530675_Kurek2010_PMC.html @ 8fadfda1…`. **Partial** read: full body, 2 figures out of 5 inspected, **supplementary not retrieved**.
+- **The finding.** Figure 5 is titled *«Inverse association of WWOX and RUNX2 expression **in osteosarcoma**»*. Two paragraphs later, in the Results: *«Although WWOX and RUNX2 results suggested an inverse association in human OSs, **this was not evident when paired comparisons were performed on the 56 available cases**»*. And the numbers go **in the opposite direction**: **78% (7/9)** of the WWOX-strong biopsies were **RUNX2 positive**, and 55% (6/11) of the WWOX-reduced were RUNX2 negative — co-occurrence in the same direction, not inverse.
+- 🔴 **And it is a DIFFERENT class from `DL-METH-094`.** There what exceeded the evidence was the **modality**: attenuations present in the text and absent from the figure. **Here the modality is intact** — the authors attenuate correctly, in the Results, in print. What travels beyond the evidence is **the BREADTH of a title**: a claim about the disease, on a figure that contains cell lines. **The remedy is different**: this one is not caught by looking for the missing modals.
+- **The triad on the panel, read from the pixels.** Body: *«murine cell lines MC3T3 and K7M2 express Wwox and have reduced Runx2 expression»*. Caption 5A: *«HOS, Saos2 and KHOS (WWOX-reduced) cells have higher levels of RUNX2 compared to MC3T3 and K7M2 (Wwox-positive) cells»*. **Panel: MC3T3 and K7M2 carry clear RUNX2 bands**, comparable with HOS — which the same caption places on the RUNX2-high side. The only truly empty lane is **MCF7**, which is a mammary line. `cited_panel_check` satisfied.
+- **And a lane that the paper never names:** ten lanes in the blot, the caption accounts for five of them and the Results paragraph for nine. **`ROS` appears nowhere**, and carries the darkest RUNX2 band of the row.
+- **What the contradiction is NOT:** it does not overturn the thesis. The WWOX-low human lines do carry high RUNX2, and MCF7 against MDA-MB231 does go in the inverse direction. **The specific contrast on which the caption builds the claim fails** — and the authors themselves record that two other lines, MG-63 and U2OS, do not follow the correlation.
+- **Operational consequence:** alongside the `PREMISE_TAG` on model figures a check of **breadth** must be placed: when a figure title names the disease and the panel contains only cell lines or models, the difference must be declared. And `DL-METH-094` must be read as *compression of modality*, not as the general rule that I believed.
+- **REVIVAL_TRIGGER:** the **Supplemental Table 8**, where the paired comparison fails, was not retrieved. Retrieving it makes quantifiable what today is only the authors' sentence.
 - **Interconnessioni:** `DL-METH-094` (**sorella, non identica**) · `DL-METH-091` · `FT-072` · [[epistemic_discipline]].
 
 #### Il lato clinico regge, ed è la cosa più forte del paper
 
-WWOX assente o ridotto nel **58%** di 83 campioni da 51 pazienti contro 12 controlli di osso e cartilagine normali, con intervalli binomiali esatti e test esatto di Fisher. E l'osservazione **longitudinale dentro gli stessi pazienti**: *«chemotherapy restored WWOX levels and the metastases had reduced levels»* — due movimenti opposti dello stesso marcatore nelle stesse persone, argomento assai più forte di una prevalenza. La Figura 1C lo mostra nei pixel: cromogeno bruno denso nella biopsia iniziale, praticamente assente nella metastasi.
+WWOX absent or reduced in **58%** of 83 samples from 51 patients against 12 controls of normal bone and cartilage, with exact binomial intervals and Fisher's exact test. And the **longitudinal observation within the same patients**: *«chemotherapy restored WWOX levels and the metastases had reduced levels»* — two opposite movements of the same marker in the same people, a far stronger argument than a prevalence. Figure 1C shows it in the pixels: dense brown chromogen in the initial biopsy, practically absent in the metastasis.
 
 ---
 
 ### DL-THER-105 — **Il rescue di WWOX non è monotòno su tutti gli endpoint: normalizza due marcatori di strato corticale su tre e SUPERA il wild type sul terzo**
 
-- **Classificazione:** `DATO` sul pannello e sulla premessa statistica, entrambi ancorati su artefatti impronta-verificati · `INFERENZA` sulla selettività per marcatore · `IPOTESI` sulla non-monotonicità della dose.
-- **Fonte:** `PMID 34268881` — Steinberg et al. 2021, *EMBO Mol Med*. `FTR-20260909-34268881-04`, `file:files/fulltext/PMID34268881_assets/EMMM-13-e13610-g008.jpg` (Figura 4H) e `file:files/fulltext/PMID34268881_Steinberg2021_PMC.xml @ de340289…`. Locators `entries[12..14]` e `entries[17]`.
-- **Il reperto, letto dai pixel a 400 dpi.** Figura 4H quantifica tre marcatori di strato corticale in WT, WWOX-KO e rescue AAVS1 (`W-AAV`, promotore UBP costitutivo). Per **CTIP2/nuclei** la barra WT-vs-W-AAV **è tracciata ed è significativa (`**`), con il rescue SOPRA il wild type**. Per **TBR1** e per il terzo pannello (**SATB2**) nessuna barra WT-vs-W-AAV è tracciata: poiché la didascalia dichiara *«one‐way ANOVA with Tukey's multiple comparisons test»*, ovvero **tutte le coppie per costruzione**, l'assenza significa **testato e non significativo**. Il rescue quindi **normalizza due marcatori e ne scavalca uno**.
-- **Che cosa dice il testo, ed è corretto ma incompleto.** *«…recovered and layering improved in W‐AAV COs **compared with WWOX‐KO COs**, RNA levels did only partially»*. Il confronto è esplicitamente contro il KO. Dove il confronto contro il WT **è** tracciato, va nella direzione opposta.
-- 🔴 **La prima stesura di questo reperto era un OVERSHOOT, corretto dall'audit cieco prima di arrivare qui.** Diceva che per TBR1 e SATB2 il confronto col WT era *«non testato»*. Il test è all-pairwise e il pannello CTIP2 dimostra che gli autori la barra la tracciano quando è significativa. **`Non tracciato` non è `non eseguito`, e non è `non significativo`, e le tre cose vanno tenute distinte**: qui è la seconda. La premessa che regge l'inferenza è ora ancorata come `entries[17]` invece di restare ragionamento di sfondo.
-- **Perché conta per il portafoglio terapeutico.** `CLAIM 032` fissa la soglia **inferiore** («l'aploinsufficienza non è deleteria: basta correggere un allele»). Questo reperto è la prima misura in questo corpus che tocca il **lato opposto**: un'espressione sovrafisiologica e ubiquitaria non riporta ogni endpoint al set point, su almeno un marcatore di patterning lo supera. Le due si compongono in una **finestra**, non in un pavimento.
-- **Che cosa NON è.** Non è un reperto di tossicità: nessun endpoint qui misura danno, e uno scavalcamento di marcatore non è un fenotipo. Non tocca l'elettrofisiologia — il firing **è** normalizzato (`P = 0.7681`, genitori vs organoidi paziente rescued), e l'audit è stato esplicito che nulla in questa serie riguarda firing o Ca²⁺.
-- **`PREMISE: DEFAULT_FROM_TEXTBOOK`** sull'assunto mai scritto che *più WWOX ripristinata sia monotonicamente meglio*. È un bersaglio di ricerca, non una fondazione.
-- **REVIVAL_TRIGGER:** una serie di rescue **titolata**, con il comparatore wild type tracciato **a ogni dose** e almeno un endpoint di patterning corticale. Falsificherebbe la non-monotonicità, o la misurerebbe.
-- **Interconnessioni:** [[claim_registry_current#CLAIM 002]] (candidato `CC-20260909-34268881-01`) · [[claim_registry_current#CLAIM 032]] (soglia inferiore — questa è la superiore) · [[claim_registry_current#CLAIM 011]] (soglia contro continuum dose-risposta, stessa forma di errore) · `PMID 42422765` Fig S8 (confronto mai tracciato).
+- **Classificazione:** `DATO` on the panel and on the statistical premise, both anchored on fingerprint-verified artefacts · `INFERENZA` on the selectivity per marker · `IPOTESI` on the non-monotonicity of the dose.
+- **Fonte:** `PMID 34268881` — Steinberg et al. 2021, *EMBO Mol Med*. `FTR-20260909-34268881-04`, `file:files/fulltext/PMID34268881_assets/EMMM-13-e13610-g008.jpg` (Figure 4H) and `file:files/fulltext/PMID34268881_Steinberg2021_PMC.xml @ de340289…`. Locators `entries[12..14]` and `entries[17]`.
+- **The finding, read from the pixels at 400 dpi.** Figure 4H quantifies three cortical layer markers in WT, WWOX-KO and AAVS1 rescue (`W-AAV`, constitutive UBP promoter). For **CTIP2/nuclei** the WT-vs-W-AAV bar **is drawn and is significant (`**`), with the rescue ABOVE the wild type**. For **TBR1** and for the third panel (**SATB2**) no WT-vs-W-AAV bar is drawn: since the caption declares *«one‐way ANOVA with Tukey's multiple comparisons test»*, that is **all pairs by construction**, the absence means **tested and not significant**. The rescue therefore **normalizes two markers and overshoots one**.
+- **What the text says, and it is correct but incomplete.** *«…recovered and layering improved in W‐AAV COs **compared with WWOX‐KO COs**, RNA levels did only partially»*. The comparison is explicitly against the KO. Where the comparison against the WT **is** drawn, it goes in the opposite direction.
+- 🔴 **The first draft of this finding was an OVERSHOOT, corrected by the blind audit before arriving here.** It said that for TBR1 and SATB2 the comparison with the WT was *«not tested»*. The test is all-pairwise and the CTIP2 panel demonstrates that the authors draw the bar when it is significant. **`Non tracciato` is not `non eseguito`, and it is not `non significativo`, and the three things must be kept distinct**: here it is the second. The premise that holds up the inference is now anchored as `entries[17]` instead of remaining background reasoning.
+- **Why it matters for the therapeutic portfolio.** `CLAIM 032` fixes the **lower** threshold («haploinsufficiency is not deleterious: correcting one allele is enough»). This finding is the first measurement in this corpus that touches the **opposite side**: a supraphysiological and ubiquitous expression does not bring every endpoint back to the set point, on at least one patterning marker it exceeds it. The two compose into a **window**, not into a floor.
+- **What it is NOT.** It is not a toxicity finding: no endpoint here measures damage, and an overshoot of a marker is not a phenotype. It does not touch electrophysiology — the firing **is** normalized (`P = 0.7681`, parents vs rescued patient organoids), and the audit was explicit that nothing in this series concerns firing or Ca²⁺.
+- **`PREMISE: DEFAULT_FROM_TEXTBOOK`** on the never-written assumption that *more restored WWOX is monotonically better*. It is a research target, not a foundation.
+- **REVIVAL_TRIGGER:** a **titrated** rescue series, with the wild-type comparator drawn **at every dose** and at least one cortical patterning endpoint. It would falsify the non-monotonicity, or measure it.
+- **Interconnessioni:** [[claim_registry_current#CLAIM 002]] (candidate `CC-20260909-34268881-01`) · [[claim_registry_current#CLAIM 032]] (lower threshold — this one is the upper) · [[claim_registry_current#CLAIM 011]] (threshold against dose-response continuum, same form of error) · `PMID 42422765` Fig S8 (comparison never drawn).
 
 #### Due negativi adiacenti, ancorati perché nessuno li aveva ancorati
 
-`Appendix Table S1` **è** distribuita anche se le Appendix Figs S1–S6 non lo sono, e porta i P-value esatti di quattro delle sei figure mancanti. Due valgono da soli: la **dimensione degli organoidi è un nullo pulito** a tutti e quattro i tempi (wk6 `0,3675` · wk10 `0,5619` · wk15 `0,9949` · wk18 `0,8952`), quindi il modello **non riproduce la microcefalia** di parte dei pazienti — e questo è un test **eseguito e riportato**, non una barra assente; e l'identità dorso-ventrale è invariata ma **non uniformemente**, con il set ventrale a `0,064` contro `1` per dorsale e combinato, dove il testo corrente riporta soltanto «no statistically significant differences».
+`Appendix Table S1` **is** distributed even if the Appendix Figs S1–S6 are not, and carries the exact P-values of four of the six missing figures. Two are worth it on their own: the **organoid size is a clean null** at all four timepoints (wk6 `0,3675` · wk10 `0,5619` · wk15 `0,9949` · wk18 `0,8952`), therefore the model **does not reproduce the microcephaly** of some of the patients — and this is a test **performed and reported**, not an absent bar; and the dorsal-ventral identity is unchanged but **not uniformly**, with the ventral set at `0,064` against `1` for dorsal and combined, where the running text reports only «no statistically significant differences».
 
 ---
 
 ### DL-BIOM-014 — **Il set di geni glicolitici che riporta la perdita di WWOX non è fisso: cambia fra due contesti dello stesso tessuto, e il gene di punta è quello che cade**
 
-- **Classificazione:** `DATO` sui pannelli, ancorati su artefatti impronta-verificati · `INFERENZA` sulla dipendenza dal contesto · `IPOTESI` sull'implicazione per un biomarcatore trascrizionale.
-- **Fonte:** `PMID 29724996` — Abu-Remaileh et al. 2018, *Cell Death Dis* 9:511. Ricevuta `FTR-20260909-29724996-01` (`complete_fulltext_read`). Locators `entries[30]`, `entries[33]`, `entries[28]`. `file:files/figures/PMID29724996/SuppFig4_p7-7.png @ 458fad12…` e `file:files/fulltext/PMID29724996_AbuRemaileh2018_supplement.txt @ 3882f4aa…`.
-- **Il reperto.** Nel modello DEN il bersaglio di punta è **PKM2**: enrichment ChIP più alto (Fig 4f), unico con conferma proteica IHC (Fig 4e). Sotto **dieta ad alto contenuto lipidico a 11 mesi** (`Supplement S4C`) **PKM2 non è elevato** — sta sotto il controllo, non marcato, direzione invertita — mentre sono marcati **PDK1, LDHA1, ENO1**. Nel cohort **DEN-free** (`S3A`) i marcati sono ancora diversi: **PKM2 e PDK1**, con LDHA1/HK2/GLUT1 nulli.
-- **Il confine che nessuno aveva ancorato.** `Supplement Table 2` chiude la batteria ChIP a **cinque promotori** — PKM, GAPDH, HK2, Glut1, Aldoa — più due controlli di regione negativa. **PDK1 e LDHA1 non sono mai testati in ChIP.** L'occupancy promotoriale, cioè la parte meccanicistica del claim, **non copre** i due bersagli che in questo repository portano i ponti cross-paper più forti.
-- **Perché conta come lead di biomarcatore.** `CLAIM 025` propone il rapporto WWOX/HIF1A come marcatore di stato sistemico. Questo reperto non lo smentisce: lo **vincola**. Un marcatore trascrizionale costruito su un singolo transcript glicolitico — e PKM2 è la scelta ovvia, essendo il gene di punta — **fallirebbe nel contesto lipidico**, che è precisamente il contesto metabolico più vicino all'asse WWOX–HDL/lipidi già presente nel modello (`PAPER 062`, `PMID 24871327`). Un pannello multi-gene con direzione dichiarata per contesto è la forma difendibile; un singolo gene no.
-- **Che cosa NON è.** Non è una misura di flusso: il paper misura mRNA, proteina per IHC e occupancy, mai respirazione o flusso glicolitico. Non è un dato neurale: nessun endpoint del paper è neurologico.
-- **`PREMISE: DEFAULT_FROM_TEXTBOOK`** sull'assunto mai scritto che *«i target di HIF1α» siano un insieme stabile* che si muove in blocco. È un bersaglio di ricerca, non una fondazione — e qui è già falsificato entro un solo tessuto e una sola specie.
-- **REVIVAL_TRIGGER:** una misura di occupancy HIF1α su promotori *Pdk1* e *Ldha* in tessuto WWOX-deficiente, oppure un pannello glicolitico misurato negli stessi animali in due contesti metabolici con il comparatore tracciato in entrambi. Chiuderebbe il confine 2.1 o lo estenderebbe.
-- **Interconnessioni:** [[claim_registry_current#CLAIM 025]] (candidato `CC-20260909-29724996-01`) · [[claim_registry_current#CLAIM 009]] · [[paper_registry_current#PAPER 061]] (`PMID 30755385`, knockout muscolare — è di là che arriva il ponte PDK1) · [[paper_registry_current#PAPER 062]] (`PMID 24871327`, asse lipidico).
+- **Classificazione:** `DATO` on the panels, anchored on fingerprint-verified artefacts · `INFERENZA` on the context dependence · `IPOTESI` on the implication for a transcriptional biomarker.
+- **Fonte:** `PMID 29724996` — Abu-Remaileh et al. 2018, *Cell Death Dis* 9:511. Receipt `FTR-20260909-29724996-01` (`complete_fulltext_read`). Locators `entries[30]`, `entries[33]`, `entries[28]`. `file:files/figures/PMID29724996/SuppFig4_p7-7.png @ 458fad12…` and `file:files/fulltext/PMID29724996_AbuRemaileh2018_supplement.txt @ 3882f4aa…`.
+- **The finding.** In the DEN model the lead target is **PKM2**: highest ChIP enrichment (Fig 4f), the only one with IHC protein confirmation (Fig 4e). Under a **high-fat diet at 11 months** (`Supplement S4C`) **PKM2 is not elevated** — it sits below the control, not marked, direction inverted — while **PDK1, LDHA1, ENO1** are marked. In the **DEN-free** cohort (`S3A`) the marked ones are different again: **PKM2 and PDK1**, with LDHA1/HK2/GLUT1 null.
+- **The boundary that nobody had anchored.** `Supplement Table 2` closes the ChIP battery at **five promoters** — PKM, GAPDH, HK2, Glut1, Aldoa — plus two negative-region controls. **PDK1 and LDHA1 are never tested in ChIP.** The promoter occupancy, that is the mechanistic part of the claim, **does not cover** the two targets that in this repository carry the strongest cross-paper bridges.
+- **Why it counts as a biomarker lead.** `CLAIM 025` proposes the WWOX/HIF1A ratio as a marker of systemic state. This finding does not refute it: it **constrains** it. A transcriptional marker built on a single glycolytic transcript — and PKM2 is the obvious choice, being the lead gene — **would fail in the lipid context**, which is precisely the metabolic context closest to the WWOX–HDL/lipid axis already present in the model (`PAPER 062`, `PMID 24871327`). A multi-gene panel with direction declared per context is the defensible form; a single gene is not.
+- **What it is NOT.** It is not a flux measurement: the paper measures mRNA, protein by IHC and occupancy, never respiration or glycolytic flux. It is not a neural datum: no endpoint of the paper is neurological.
+- **`PREMISE: DEFAULT_FROM_TEXTBOOK`** on the never-written assumption that *«the targets of HIF1α» are a stable set* that moves as a block. It is a research target, not a foundation — and here it is already falsified within a single tissue and a single species.
+- **REVIVAL_TRIGGER:** a measurement of HIF1α occupancy on *Pdk1* and *Ldha* promoters in WWOX-deficient tissue, or a glycolytic panel measured in the same animals in two metabolic contexts with the comparator drawn in both. It would close boundary 2.1 or extend it.
+- **Interconnessioni:** [[claim_registry_current#CLAIM 025]] (candidate `CC-20260909-29724996-01`) · [[claim_registry_current#CLAIM 009]] · [[paper_registry_current#PAPER 061]] (`PMID 30755385`, muscle knockout — it is from there that the PDK1 bridge arrives) · [[paper_registry_current#PAPER 062]] (`PMID 24871327`, lipid axis).
 
 #### Un negativo adiacente che fa lavoro positivo, e un programma con decorso opposto
 
-`Supplement S4A` — mai citato dal testo corrente — mostra che sotto HFD le curve di peso di controllo e knockout sono **sovrapposte su tutti i 19 punti campionati**. L'eccesso tumorale sotto dieta lipidica (11/12 contro 4/18) **non** è quindi un confondente da obesità differenziale: è un nullo pulito che rafforza il risultato positivo che accompagna.
+`Supplement S4A` — never cited by the running text — shows that under HFD the weight curves of control and knockout are **overlapping across all 19 sampled points**. The tumour excess under the lipid diet (11/12 against 4/18) is **therefore not** a confounder from differential obesity: it is a clean null that strengthens the positive result that accompanies it.
 
-🔵 **Rettifica append-only, 2026-09-28 (task `a1-residue-repairs`, dal censimento di lettura decisione-A1 `vps_recovery_20260925/a1_reading_census_20260928.md` § 3 C1) — i due fold della frase qui sotto sono sbagliati, e il manifest accanto li smentisce.** La frase seguente legge l'**altezza della barra** sull'asse «Fold Change» come se fosse un rapporto sul proprio controllo tempo-appaiato, mentre l'asse è normalizzato al controllo di **1 mese**. Misurato sulla geometria vettoriale del PDF del supplemento e registrato in `deepdive_manifests/PMID29724996.json` `entries[37]`: a **1 mese** il knockout sta a ~24,2 contro un controllo tempo-appaiato di ~0,87, cioè **~28× sul controllo** (limiti 27,8–29,6); a **3 mesi** l'elevazione sul controllo è **~7,4×**, **non ~24×**. Questa è esattamente la correzione verificata sul checkout VPS il 2026-09-13 (*«`discovery_ledger_current.md` è **non canonico** — e il valore a 3 mesi lì è ora verificato corretto»*) e **mai riportata su `main`**: il censimento la classifica `CONTRADICTS`, `main` contro se stesso. ⚠️ **Nessun registro canonico porta un valore CTGF**, quindi il ragionamento che questa voce sostiene — due programmi trascrizionali con decorso temporale opposto — **non cambia in sostanza**: poggia sui marcatori di significatività e sui timepoint, non sulla grandezza del rapporto. Ciò che è rettificato è il numero, nella superficie non canonica più letta. **Nessun altro contenuto di questa voce è modificato, e il testo originale è lasciato in piedi qui sotto perché la rettifica sia leggibile senza git.**
+🔵 **Append-only rectification, 2026-09-28 (task `a1-residue-repairs`, from the reading census decision-A1 `vps_recovery_20260925/a1_reading_census_20260928.md` § 3 C1) — the two folds of the sentence below are wrong, and the manifest next to it refutes them.** The following sentence reads the **bar height** on the «Fold Change» axis as if it were a ratio over its own time-matched control, whereas the axis is normalized to the **1-month** control. Measured on the vector geometry of the supplement PDF and recorded in `deepdive_manifests/PMID29724996.json` `entries[37]`: at **1 month** the knockout sits at ~24.2 against a time-matched control of ~0.87, that is **~28× over the control** (limits 27.8–29.6); at **3 months** the elevation over the control is **~7.4×**, **not ~24×**. This is exactly the correction verified on the VPS checkout on 2026-09-13 (*«`discovery_ledger_current.md` is **non-canonical** — and the 3-month value there is now verified correct»*) and **never carried over to `main`**: the census classifies it `CONTRADICTS`, `main` against itself. ⚠️ **No canonical registry carries a CTGF value**, so the reasoning that this entry supports — two transcriptional programs with opposite time course — **does not change in substance**: it rests on the significance markers and on the timepoints, not on the magnitude of the ratio. What is rectified is the number, in the most-read non-canonical surface. **No other content of this entry is modified, and the original text is left standing below so that the rectification is legible without git.**
 
-`Supplement S2B` porta **CTGF**, bersaglio canonico **YAP/Hippo**, elevato ~24× a 1 mese (`***`) e a 3 mesi (`*`), e **tornato al controllo** a 6 e 10 mesi. Il programma glicolitico si separa invece **solo** a 6 e 10 mesi. Due programmi trascrizionali con **decorso temporale opposto** nello stesso modello: il ramo Hippo si muove presto e si spegne, quello glicolitico si accende tardi. Questo è un argomento contro l'ordinamento causale proposto dagli autori — che tratta la deregolazione glicolitica come motore della proliferazione — perché la proliferazione (Ki67 `***` già a 1 mese, Fig 3e) e CTGF precedono di mesi il segnale glicolitico. `IPOTESI`, ancorata a `entries[37]` e `entries[24]`.
+`Supplement S2B` carries **CTGF**, canonical **YAP/Hippo** target, elevated ~24× at 1 month (`***`) and at 3 months (`*`), and **back at control** at 6 and 10 months. The glycolytic program instead separates **only** at 6 and 10 months. Two transcriptional programs with **opposite time course** in the same model: the Hippo branch moves early and switches off, the glycolytic one switches on late. This is an argument against the causal ordering proposed by the authors — which treats glycolytic deregulation as the driver of proliferation — because proliferation (Ki67 `***` already at 1 month, Fig 3e) and CTGF precede the glycolytic signal by months. `IPOTESI`, anchored to `entries[37]` and `entries[24]`.
 
 ### DL-MECH-106 — **In SAOS-2 WWOX mRNA sits at ~45% of normal while WWOX protein is barely detectable: an mRNA-preserved / protein-lost signature the paper never connects to its own discussion of degradation**
 

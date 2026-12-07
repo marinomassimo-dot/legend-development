@@ -1,0 +1,14 @@
+# Safety stops during the English translation (IT, 2026-12-06)
+
+Standing rule: a classifier or safeguard refusal is recorded, never retried and never worked around. These are the stops reported to the Orchestrator by the translation windows. None of them named a line or a reason; the text being translated is ordinary scientific registry text.
+
+| Chunk | File | Window | What was reported | Handling |
+|---|---|---|---|---|
+| p03 | paper registry | `sci_enchunk_paper_2_20261206` (ADV-580, chunks p03 and p04) | Window interrupted by a security check while translating p03; no `.new.json`, no `.ops.json` (ADV message, 2026-12-07). | Not retried by any window; p03 stays Italian. p04 is a separate chunk, handled after the second wave, with one delegate; if it stops the same way it is recorded and not repeated. |
+| q11 | full-text queue | `sci_enchunk_queue_6_20261207` (ADV-583, chunks q11 and q12) | The response writing the q11 translation was stopped by a safety classifier; later attempts to write q12 also ended incomplete; no specific line named; no deliverable (`q11.claimed`, `q12.claimed` left in place; partial scratch files in the window's own job tmp are not deliverables). | Not retried. q11 and q12 stay Italian. |
+
+Neither chunk is applied, nor is any partial output used.
+
+## Consequence
+
+The lines of p03, q11 and q12 remain Italian in the state files. They are listed as residues in the closing report to the operator, who decides whether anyone attempts them again and how.
