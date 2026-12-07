@@ -107,6 +107,148 @@ def planted_cases():
               ("u.md", "\u017fource_scope: PRIVATE\n", "NON_PUBLIC_PROVENANCE")]
     return cases
 
+# one planted example per Spanish, German and French form (privacy stage 4.2)
+OTHER_LANGUAGE_FORMS = (
+    ('maternal', 'madres'),
+    ('maternal', 'maternos'),
+    ('maternal', 'maternas'),
+    ('maternal', 'maternel'),
+    ('maternal', 'maternelle'),
+    ('maternal', 'maternelles'),
+    ('maternal', 'mamá'),
+    ('maternal', 'mamás'),
+    ('maternal', 'Mutter'),
+    ('maternal', 'Mütter'),
+    ('maternal', 'mütterlich'),
+    ('maternal', 'mütterlichen'),
+    ('maternal', 'mütterlicherseits'),
+    ('maternal', 'maman'),
+    ('maternal', 'mère'),
+    ('maternal', 'mères'),
+    ('paternal', 'padres'),
+    ('paternal', 'paternos'),
+    ('paternal', 'paternas'),
+    ('paternal', 'paternel'),
+    ('paternal', 'paternelle'),
+    ('paternal', 'papá'),
+    ('paternal', 'papás'),
+    ('paternal', 'papa'),
+    ('paternal', 'Vater'),
+    ('paternal', 'Vaters'),
+    ('paternal', 'Väter'),
+    ('paternal', 'väterlich'),
+    ('paternal', 'väterliche'),
+    ('paternal', 'väterlicherseits'),
+    ('paternal', 'père'),
+    ('paternal', 'pères'),
+    ('origin', 'origen parental'),
+    ('origin', 'origine parentale'),
+    ('origin', 'elterliche Herkunft'),
+    ('origin', 'elterlichen Ursprungs'),
+    ('person', 'probandos'),
+    ('person', 'probanda'),
+    ('person', 'Probanden'),
+    ('person', 'Probandin'),
+    ('person', 'paciente índice'),
+    ('person', 'casos índice'),
+    ('person', 'niña afectada'),
+    ('person', 'paciente afectado'),
+    ('person', 'individuos afectados'),
+    ('person', 'nuestro paciente'),
+    ('person', 'nuestra niña'),
+    ('person', 'participante del estudio'),
+    ('person', 'participantes en el estudio'),
+    ('person', 'derivadas del paciente'),
+    ('person', 'específico del paciente'),
+    ('person', 'paciente individual'),
+    ('person', 'Indexpatient'),
+    ('person', 'Indexpatientin'),
+    ('person', 'Indexfall'),
+    ('person', 'betroffene Kind'),
+    ('person', 'betroffenen Patienten'),
+    ('person', 'betroffene Person'),
+    ('person', 'unser Patient'),
+    ('person', 'unsere Patientin'),
+    ('person', 'unser Kind'),
+    ('person', 'Studienteilnehmer'),
+    ('person', 'Studienteilnehmerin'),
+    ('person', 'patienteneigene'),
+    ('person', 'patientenspezifische'),
+    ('person', 'cas index'),
+    ('person', 'patient index'),
+    ('person', 'patiente index'),
+    ('person', 'propositus'),
+    ('person', 'le proposant'),
+    ('person', 'la proposante'),
+    ('person', 'enfant atteint'),
+    ('person', 'patiente atteinte'),
+    ('person', 'notre patient'),
+    ('person', 'notre enfant'),
+    ('person', "participant à l'étude"),
+    ('person', 'dérivées du patient'),
+    ('clinical', 'ácido folínico'),
+    ('clinical', 'dieta cetogénica'),
+    ('clinical', 'historia clínica'),
+    ('clinical', 'régimen clínico'),
+    ('clinical', 'células del paciente'),
+    ('clinical', 'mg por kg'),
+    ('clinical', 'Folinsäure'),
+    ('clinical', 'ketogene Diät'),
+    ('clinical', 'ketogenen Diät'),
+    ('clinical', 'Lamotrigin'),
+    ('clinical', 'Krankenakte'),
+    ('clinical', 'Patientenakte'),
+    ('clinical', 'Patientenzellen'),
+    ('clinical', 'Fibroblasten des Patienten'),
+    ('clinical', 'mg pro kg'),
+    ('clinical', 'acide folinique'),
+    ('clinical', 'régime cétogène'),
+    ('clinical', 'dossier médical'),
+    ('clinical', 'cellules du patient'),
+    ('clinical', 'mg par kg'),
+    ('geography', 'Italien'),
+    ('geography', 'italienne'),
+    ('geography', 'italienische'),
+    ('geography', 'Italienerin'),
+    ('geography', 'Italie'),
+    ('linkage', 'heterocigoto compuesto'),
+    ('linkage', 'heterocigosis compuesta'),
+    ('linkage', 'doble heterocigosis'),
+    ('linkage', 'bialélico'),
+    ('linkage', 'bialélica'),
+    ('linkage', 'en trans'),
+    ('linkage', 'combinación alélica'),
+    ('linkage', 'genotipo compuesto'),
+    ('linkage', 'mismo paciente'),
+    ('linkage', 'misma persona'),
+    ('linkage', 'ambas variantes'),
+    ('linkage', 'portadora de ambas'),
+    ('linkage', 'coexisten'),
+    ('linkage', 'coexistencia'),
+    ('linkage', 'kombiniert heterozygot'),
+    ('linkage', 'doppelt heterozygote'),
+    ('linkage', 'compound-heterozygoten'),
+    ('linkage', 'biallelische'),
+    ('linkage', 'beide Varianten'),
+    ('linkage', 'trägt beide'),
+    ('linkage', 'derselbe Patient'),
+    ('linkage', 'dieselbe Person'),
+    ('linkage', 'Allelkombination'),
+    ('linkage', 'hétérozygote composite'),
+    ('linkage', 'hétérozygotie composite'),
+    ('linkage', 'double hétérozygote'),
+    ('linkage', 'biallélique'),
+    ('linkage', 'combinaison allélique'),
+    ('linkage', 'génotype composite'),
+    ('linkage', 'les deux variants'),
+    ('linkage', 'porte les deux'),
+    ('linkage', 'le même patient'),
+    ('linkage', 'la même personne'),
+    ('linkage', 'porteur des deux'),
+    ('linkage', 'porteuse des deux'),
+)
+
+
 class GateTests(unittest.TestCase):
     def make_repo(self) -> Path:
         temp = tempfile.TemporaryDirectory()
@@ -348,6 +490,36 @@ class GateTests(unittest.TestCase):
         self.assertEqual([("REVIEW", "CLINICAL_CASE_ATTRIBUTED", 3)], self.rows(wrapped))
         self.assertEqual([("BLOCK", "CLINICAL_CASE_LINKAGE", 3)], self.rows(wrapped.replace("PMID 12345678", "Notes")))
         self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE", 3), self.rows(wrapped.replace("mg/kg.", "mg/kg and had Q230P.")))
+
+    def test_spanish_german_and_french_forms_are_read(self) -> None:
+        sentences = {
+            "maternal": ("The {} change and the paternal change.", "PARENT_OF_ORIGIN_PAIRING"),
+            "paternal": ("The maternal change and the {} change.", "PARENT_OF_ORIGIN_PAIRING"),
+            "origin": ("Q230P, {}.", "PARENT_OF_ORIGIN_VARIANT_LINKAGE"),
+            "person": ("{} received 5 mg/kg.", "CLINICAL_CASE_LINKAGE"),
+            "clinical": ("The proband: {}.", "CLINICAL_CASE_LINKAGE"),
+            "geography": ("The proband, {}.", "GEOGRAPHIC_CASE_LINKAGE"),
+            "linkage": ("Q230P c.1057-2A>G {}.", "REIDENTIFYING_VARIANT_COMBINATION"),
+        }
+        self.assertEqual({group for group, _ in OTHER_LANGUAGE_FORMS}, set(sentences))
+        for group, form in OTHER_LANGUAGE_FORMS:
+            sentence, code = sentences[group]
+            with self.subTest(group=group, form=form):
+                self.assertIn(("BLOCK", code), self.found(sentence.format(form)))
+                self.assertIn(("BLOCK", code), self.found(sentence.format(form.upper())))
+
+    def test_spanish_german_and_french_report_reassembly_and_reference_phrases(self) -> None:
+        for text in ("informe NG12345", "Befund Nr. NG12345", "Bericht NG-12345", "rapport n° NG12345", "compte rendu NG12345"):
+            with self.subTest(text=text):
+                self.assertIn(("BLOCK", "REPORT_IDENTIFIER"), self.found(text))
+        for closing in ("Estas dos variantes estan en trans.", "Diese beiden Varianten liegen in trans.",
+                        "Ces deux variants sont en trans.", "Zusammen sind die Allele biallelisch."):
+            with self.subTest(closing=closing):
+                self.assertIn(("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION"),
+                              self.found("First Q230P.\n\nThen c.1057-2A>G.\n\n" + closing))
+        for phrase in ("genotipo de referencia", "Referenzgenotyp", "génotype de référence"):
+            with self.subTest(phrase=phrase):
+                self.assertIn(("BLOCK", "PARENT_OF_ORIGIN_REFERENCE_GENOTYPE"), self.found("The maternal side of the " + phrase + "."))
 
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).

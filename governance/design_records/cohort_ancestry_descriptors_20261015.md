@@ -56,11 +56,11 @@ that are already the rule and are restated here only so nobody re-derives them:
 2. **attributed** — the sentence that carries it names, or sits in a record that names, the
    published source it comes from;
 3. **never combined with the reference genotype** — no sentence may place a cohort descriptor
-   and a feature of the reference genotype (age, sex, variant at individual resolution, timing) in
-   the same individual-level frame; this edition has no parent of origin linked to it at all. That
+   and a feature of the reference genotype (age, sex, variant at individual resolution, timing, and
+   also, excluded here altogether, parent of origin) in the same individual-level frame. That
    combination is what the gate's person/proband context rule catches, and it stays the only
-   enforced check. *(2026-12-07, HE: parent of origin moved out of the bracketed list into its own
-   clause, same prohibition; the privacy scan now reads a phrase wrapped over two lines.)*
+   enforced check. *(2026-12-07, HE: wording change only, same list and same prohibition; the
+   privacy scan now reads a phrase wrapped over two lines.)*
 
 ## What this changes
 

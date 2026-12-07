@@ -821,8 +821,105 @@ NEW_LINKAGE_FORMS = (
     r"double heterozyg\w*|(?:stessi|stesse|medesimi|medesime) (?:casi|individui|pazienti|persone|soggetti|bambin[ie])|"
     r"doppia eterozigosi|entrambe le varianti|coesist\w+|portando entramb[ei]"
 )
+# Privacy stage 4.2 (2026-12-07, ADV go from ADV-594): Spanish, German and French forms of the same groups. Each row is
+# (group, strings of which every match holds one, "|"-separated, pattern): the search guards are built from the second column, so a
+# form cannot be added without its guard. They count as added word forms (REVIEW with a study and no reference allele).
+# Negations are NOT translated: in these languages a rule is silenced less, never more. Written without a native
+# speaker; a PASS is not proof that no such sentence exists.
+OTHER_LANGUAGES = (
+    ('maternal', 'madres', r"madres"),
+    ('maternal', 'maternos|maternas|maternel', r"maternos|maternas|maternel(?:le)?s?"),
+    ('maternal', 'mamá', r"mamás?"),
+    ('maternal', 'mutter', r"mutter"),
+    ('maternal', 'mütter', r"mütter(?:n|lich(?:e[mnrs]?|erseits)?)?"),
+    ('maternal', 'maman', r"mamans?"),
+    ('maternal', 'mère', r"mères?"),
+    ('paternal', 'padres', r"padres"),
+    ('paternal', 'paternos|paternas|paternel', r"paternos|paternas|paternel(?:le)?s?"),
+    ('paternal', 'papá', r"papás?"),
+    ('paternal', 'papa', r"papa"),
+    ('paternal', 'vater', r"vaters?"),
+    ('paternal', 'väter', r"väter(?:n|lich(?:e[mnrs]?|erseits)?)?"),
+    ('paternal', 'père', r"pères?"),
+    ('origin', 'origen parental', r"origen parental"),
+    ('origin', 'origine parentale', r"origine parentale"),
+    ('origin', 'elterlich', r"elterliche[rn]? (?:herkunft|ursprungs?)"),
+    ('person', 'probandos', r"probandos"),
+    ('person', 'probanda', r"probandas?"),
+    ('person', 'probanden', r"probanden"),
+    ('person', 'probandin', r"probandin(?:nen)?"),
+    ('person', 'índice', r"(?:paciente|caso)s? índices?"),
+    ('person', 'afectad', r"(?:niñ[oa]|individuo|paciente|sujeto)s? afectad[oa]s?"),
+    ('person', 'nuestr', r"nuestr[oa]s? (?:paciente|niñ[oa])s?"),
+    ('person', 'participante', r"participantes? (?:del|en el) estudio"),
+    ('person', 'derivad|específic|un solo|paciente individual', r"derivad[oa]s? del? paciente|(?:específic[oa]s? del|un solo) paciente|paciente individual"),
+    ('person', 'indexpatient|indexf', r"indexpatient(?:in)?(?:en|innen)?|indexf(?:all|älle)"),
+    ('person', 'betroffen', r"betroffene[nrs]? (?:kind(?:es|er|ern)?|patient(?:in|en)?|person|individuum)"),
+    ('person', 'unser', r"unser(?:e[mnrs]?)? (?:patient(?:in|en)?|kind(?:es)?)"),
+    ('person', 'studienteilnehm', r"studienteilnehmer(?:in|n|innen)?"),
+    ('person', 'patienteneigen|patientenspezifisch', r"patienten(?:eigen|spezifisch)\w*"),
+    ('person', 'cas index', r"cas index"),
+    ('person', 'patient index|patiente index', r"patiente? index"),
+    ('person', 'propositus', r"propositus"),
+    ('person', 'proposant', r"(?:le|la) proposante?"),
+    ('person', 'atteint', r"(?:enfant|patiente?|sujet|individu)s? atteinte?s?"),
+    ('person', 'notre ', r"notre (?:patiente?|enfant)"),
+    ('person', 'étude', r"participante?s? à l['’]étude"),
+    ('person', 'érivé', r"dérivée?s? d[ue] patient(?:e)?"),
+    ('clinical', 'folínico', r"ácido folínico"),
+    ('clinical', 'cetog', r"dieta cetog[ée]nica"),
+    ('clinical', 'historia', r"historias? clínicas?"),
+    ('clinical', 'gimen cl', r"r[ée]gimen clínico"),
+    ('clinical', 'del paciente', r"(?:células|fibroblastos) del paciente"),
+    ('clinical', 'mg por kg', r"mg por kg"),
+    ('clinical', 'folins', r"folinsäure"),
+    ('clinical', 'ketogene di|ketogenen di|ketogener di', r"ketogene[nr]? diät"),
+    ('clinical', 'lamotrigin', r"lamotrigin"),
+    ('clinical', 'krankenakte|patientenakte', r"(?:kranken|patienten)akten?"),
+    ('clinical', 'patientenzellen|des patienten', r"patientenzellen|(?:zellen|fibroblasten) des patienten"),
+    ('clinical', 'mg pro kg', r"mg pro kg"),
+    ('clinical', 'folinique', r"acide folinique"),
+    ('clinical', 'gime c', r"r[ée]gime cétogène"),
+    ('clinical', 'dossier médical|dossier clinique', r"dossier (?:médical|clinique)"),
+    ('clinical', 'du patient', r"(?:cellules|fibroblastes) du patient"),
+    ('clinical', 'mg par kg', r"mg par kg"),
+    ('geography', 'italien', r"italien(?:ne)?s?|italienisch\w*|italiener(?:in|n|innen)?"),
+    ('geography', 'italie', r"italie"),
+    ('linkage', 'heterocig', r"heterocigot[oa]s? compuest[oa]s?|heterocigosis compuesta|doble heterocig\w+"),
+    ('linkage', 'lélic', r"bial[ée]lic[oa]s?"),
+    ('linkage', 'en trans', r"en trans"),
+    ('linkage', 'alélica', r"combinación alélica"),
+    ('linkage', 'genotipo compuesto', r"genotipo compuesto"),
+    ('linkage', 'mismo |misma |mismos |mismas ', r"mism[oa]s? (?:caso|individuo|paciente|persona|sujeto|niñ[oa])s?"),
+    ('linkage', 'ambas', r"ambas variantes|(?:porta|portan|portador(?:a)? de) ambas"),
+    ('linkage', 'coexisten', r"coexist(?:en|encia)"),
+    ('linkage', 'kombiniert|doppelt|heterozygoten|heterozygotem|heterozygoter', r"(?:kombiniert|doppelt)[- ]heterozygot\w*|compound[- ]heterozygot(?:e[mnrs]?)?"),
+    ('linkage', 'biallelisch', r"biallelisch\w*"),
+    ('linkage', 'beide', r"beiden? varianten|trägt beide"),
+    ('linkage', 'selbe', r"(?:der|die|das)selben? (?:patient\w*|person|fall|individuum|kind)"),
+    ('linkage', 'allelkombination', r"allelkombination"),
+    ('linkage', 'hétérozyg', r"hétérozygot(?:e|ie)s? composites?|double hétérozyg\w+"),
+    ('linkage', 'allélique', r"bialléliques?|combinaison allélique"),
+    ('linkage', 'génotype composite', r"génotype composite"),
+    ('linkage', 'les deux', r"les deux variante?s?|porte(?:nt)? les deux"),
+    ('linkage', 'même', r"(?:le|la) même (?:cas|individu|patiente?|personne|sujet|enfant)"),
+    ('linkage', 'des deux', r"porteu(?:r|se) des deux"),
+)
+
+
+def _also(group: str, forms: str = "") -> str:
+    return "|".join(([forms] if forms else []) + [pattern for name, _, pattern in OTHER_LANGUAGES if name == group])
+
+
+def _literals(*groups: str) -> tuple:
+    return tuple(dict.fromkeys(literal for name, literals, _ in OTHER_LANGUAGES if name in groups for literal in literals.split("|")))
+
+
 REPORT_SEPARATOR = r"\s+(?:id\s*)?"
-NEW_REPORT_SEPARATOR = r"\s*(?:(?:id|n\.|no\.|numero|number)\s*)?[:#]?\s*"
+NEW_REPORT_SEPARATOR = r"\s*(?:(?:id|n\.|no\.|nr\.?|n\.?[°º]|numero|number)\s*)?[:#]?\s*"
+REPORT_WORDS = r"referto|report"
+NEW_REPORT_WORDS = r"informe|befund|bericht|rapport|compte[- ]rendu"
+REPORT_GUARDS = ("report", "referto", "informe", "befund", "bericht", "rapport", "compte")
 
 
 class Words(NamedTuple):
@@ -845,11 +942,12 @@ GUARDS = {
     "beside": ("folinat", "lamotrigine", "levetiracetam", "mg/kg", "ketogenic", "titration", "clinical r", "patient cell", "cellule", "italy", "italia"),
 }
 WIDENED_GUARDS = {
-    "maternal": GUARDS["maternal"] + ("materni", "materne", "madri", "mamma", "mum", "mom"),
-    "paternal": GUARDS["paternal"] + ("paterni", "paterne", "padri", "papà", "dad"),
-    "person": GUARDS["person"] + ("partecipanti", "individual", "bambin"),
+    "maternal": GUARDS["maternal"] + ("materni", "materne", "madri", "mamma", "mum", "mom") + _literals("maternal"),
+    "paternal": GUARDS["paternal"] + ("paterni", "paterne", "padri", "papà", "dad") + _literals("paternal"),
+    "origin": _literals("origin"),
+    "person": GUARDS["person"] + ("partecipanti", "individual", "bambin") + _literals("person"),
     "beside": GUARDS["beside"] + ("folinic", "folinico", "lamotrigina", "chetogenica", "titolazione", "medical record", "cartella clinica",
-                                  "regime clinico", "patient's cell", "del paziente", "mg per kg", "italian"),
+                                  "regime clinico", "patient's cell", "del paziente", "mg per kg", "italian") + _literals("clinical", "geography"),
 }
 # one of these is part of every added form; the search around it decides ("mum" is also inside "maximum")
 NEW_FORM_LITERALS = (
@@ -861,30 +959,33 @@ NEW_FORM_LITERALS = (
     "padri", "papà", "dad", "same cases", "same individuals", "same patients", "same persons", "heterozygote", "both variants",
     "co-occur", "cooccur", "co occur", "carrying both", "double heterozyg", "stessi ", "stesse ", "medesimi ", "medesime ", "doppia eterozigosi",
     "entrambe le varianti", "coesist", "portando entramb",
-)
+) + _literals(*dict.fromkeys(name for name, _, _ in OTHER_LANGUAGES))
 
 
 def _words(*alternatives: str) -> re.Pattern:
     return re.compile(rf"(?i)\b(?:{'|'.join(alternatives)})\b")
 
 
-def _report(separator: str) -> re.Pattern:
-    return re.compile(rf"(?i)\b(?:referto|report){separator}(?<![A-Za-z0-9])((?-i:NG)[-\d]{{5,}})\b")
+def _report(separator: str, report_words: str = REPORT_WORDS) -> re.Pattern:
+    return re.compile(rf"(?i)\b(?:{report_words}){separator}(?<![A-Za-z0-9])((?-i:NG)[-\d]{{5,}})\b")
 
 
 OLDER = Words(_report(REPORT_SEPARATOR), _words(PERSON_WORDS), _words(CLINICAL_WORDS), _words(GEOGRAPHY_WORDS), _words(LINKAGE_WORDS),
               MATERNAL_ORIGIN, PATERNAL_ORIGIN, PARENT_ORIGIN, f"{MATERNAL_WORDS}|{PATERNAL_WORDS}", GUARDS)
 WIDENED = Words(
-    _report(NEW_REPORT_SEPARATOR),
-    _words(NEW_PERSON_FORMS, PERSON_WORDS), _words(NEW_CLINICAL_FORMS, CLINICAL_WORDS), _words(NEW_GEOGRAPHY_FORMS, GEOGRAPHY_WORDS),
-    _words(NEW_LINKAGE_FORMS, LINKAGE_WORDS),
-    _words(NEW_MATERNAL_FORMS, MATERNAL_WORDS), _words(NEW_PATERNAL_FORMS, PATERNAL_WORDS),
-    _words(NEW_MATERNAL_FORMS, NEW_PATERNAL_FORMS, MATERNAL_WORDS, PATERNAL_WORDS, PARENT_OF_ORIGIN_WORDS),
-    f"{NEW_MATERNAL_FORMS}|{NEW_PATERNAL_FORMS}|{MATERNAL_WORDS}|{PATERNAL_WORDS}",
+    _report(NEW_REPORT_SEPARATOR, f"{REPORT_WORDS}|{NEW_REPORT_WORDS}"),
+    _words(_also("person", NEW_PERSON_FORMS), PERSON_WORDS), _words(_also("clinical", NEW_CLINICAL_FORMS), CLINICAL_WORDS),
+    _words(_also("geography", NEW_GEOGRAPHY_FORMS), GEOGRAPHY_WORDS),
+    _words(_also("linkage", NEW_LINKAGE_FORMS), LINKAGE_WORDS),
+    _words(_also("maternal", NEW_MATERNAL_FORMS), MATERNAL_WORDS), _words(_also("paternal", NEW_PATERNAL_FORMS), PATERNAL_WORDS),
+    _words(_also("maternal", NEW_MATERNAL_FORMS), _also("paternal", NEW_PATERNAL_FORMS), _also("origin"), MATERNAL_WORDS,
+           PATERNAL_WORDS, PARENT_OF_ORIGIN_WORDS),
+    f"{_also('maternal', NEW_MATERNAL_FORMS)}|{_also('paternal', NEW_PATERNAL_FORMS)}|{_also('origin')}|{MATERNAL_WORDS}|{PATERNAL_WORDS}",
     WIDENED_GUARDS,
 )
 # a file with none of these (and no report identifier written the new way) reads the same under both vocabularies
-ANY_NEW_FORM = _words(NEW_PERSON_FORMS, NEW_CLINICAL_FORMS, NEW_GEOGRAPHY_FORMS, NEW_MATERNAL_FORMS, NEW_PATERNAL_FORMS, NEW_LINKAGE_FORMS)
+ANY_NEW_FORM = _words(NEW_PERSON_FORMS, NEW_CLINICAL_FORMS, NEW_GEOGRAPHY_FORMS, NEW_MATERNAL_FORMS, NEW_PATERNAL_FORMS, NEW_LINKAGE_FORMS,
+                      *(pattern for _, _, pattern in OTHER_LANGUAGES))
 
 VARIANT_A = re.compile(
     r"(?i)(?:\bQ\s*230\s*P\b|\bp\.\s*\(?Gln\s*230\s*Pro\)?\b|"
@@ -900,11 +1001,14 @@ CROSS_PARAGRAPH_PAIRING = re.compile(
     r"(?:variants?|alleles?).{0,120}together|"
     r"combin(?:e|es|ed|ing).{0,120}(?:variants?|alleles?)|"
     r"(?:queste|le)\s+due\s+(?:varianti|alleli)|insieme.{0,120}(?:varianti|alleli)|(?:varianti|alleli).{0,120}insieme|"
+    r"(?:estas|las)\s+dos\s+(?:variantes|alelos)|junt[oa]s.{0,120}(?:variantes|alelos)|(?:variantes|alelos).{0,120}junt[oa]s|"
+    r"(?:diese|die)\s+beiden\s+(?:varianten|allele)|zusammen.{0,120}(?:varianten|allele[n]?)|(?:varianten|allele).{0,120}zusammen|"
+    r"(?:ces|les)\s+deux\s+(?:variants?|variantes|allèles)|ensemble.{0,120}(?:variants?|allèles)|(?:variants?|allèles).{0,120}ensemble|"
     r"combin(?:a|ano|ando|ate|ati).{0,120}(?:varianti|alleli)"
     r")\b"
 )
 REFERENCE_GENOTYPE = re.compile(
-    r"(?i)\b(?:reference genotype|genotipo di riferimento|"
+    r"(?i)\b(?:reference genotype|genotipo di riferimento|genotipo de referencia|referenzgenotyps?|g[ée]notype de r[ée]f[ée]rence|"
     r"worked[- ]example alleles?)\b"
 )
 REFERENCE_PATTERNS = (VARIANT_A, VARIANT_B, REFERENCE_GENOTYPE)
@@ -917,7 +1021,7 @@ def holds_a_new_form(text: str, lowered: str, search_all: bool) -> bool:
     for literal in NEW_FORM_LITERALS:
         at = lowered.find(literal)
         while at >= 0:
-            inside = literal in ("mum", "mom", "dad") and at and lowered[at - 1].isalpha()   # "maximum": no search needed
+            inside = literal in ("mum", "mom", "dad", "en trans", "papa") and at and lowered[at - 1].isalpha()   # "maximum", "been transcribed"
             if not inside and ANY_NEW_FORM.search(text, max(0, at - 24), at + len(literal) + 24):
                 return True
             at = lowered.find(literal, at + 1)
@@ -1022,7 +1126,7 @@ def both_vocabularies(text: str, rel: str, may, has, search_all: bool, line_of) 
     older = linkage_findings(text, rel, OLDER, may, has, search_all, line_of)
     found = [(key[1], finding) for key, finding in older]
     lowered = text.lower()
-    if holds_a_new_form(text, lowered, search_all) or (has("NG") and may("report", "referto") and WIDENED.report_id.search(text)):
+    if holds_a_new_form(text, lowered, search_all) or (has("NG") and may(*REPORT_GUARDS) and WIDENED.report_id.search(text)):
         seen = {key for key, _ in older}
         found.extend((key[1], new_form_finding(text, rel, key[1], finding))
                      for key, finding in linkage_findings(text, rel, WIDENED, may, has, search_all, line_of)
@@ -1080,8 +1184,8 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     has_230, has_1057 = has("230"), has("1057")                # VARIANT_A, VARIANT_B
     has_maternal = may(*words.guards["maternal"])
     has_paternal = may(*words.guards["paternal"])
-    has_parent = has_maternal or has_paternal or may("parent")
-    if has("NG") and may("report", "referto"):
+    has_parent = has_maternal or has_paternal or may("parent", *words.guards.get("origin", ()))
+    if has("NG") and may(*REPORT_GUARDS):
         for match in words.report_id.finditer(text):
             found.append((("report", match.start(1)), Finding(
                 "BLOCK", "REPORT_IDENTIFIER", rel, line_of(match.start()),
@@ -1193,7 +1297,8 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     # it does not require an explicit person noun. Explicit statements that
     # the relationship was removed or decoupled are allowed.
     # both findings need a parental word and, near it, a variant or the reference genotype
-    near = has_230 or has_1057 or may("reference genotype", "genotipo di riferimento", "example allele")
+    near = has_230 or has_1057 or may("reference genotype", "genotipo di riferimento", "genotipo de referencia", "referenzgenotyp",
+                                      "notype de r", "example allele")
     for marker in words.parent.finditer(text) if has_parent and near else ():
         start = max(0, marker.start() - 350)
         end = min(len(text), marker.end() + 350)
@@ -1269,7 +1374,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "75af70c009dbfde78ae267118687a4fcfad8363e07e4dc47ba17ed87946bce45"
+GUARDS_WRITTEN_FOR = "f2fb89a3bacab065d4d8ac4e1cbdfd46421c19bdb57762e6231b67f52f877549"
 
 
 def scan_source_digest() -> str:
@@ -1279,7 +1384,7 @@ def scan_source_digest() -> str:
     except (OSError, TypeError):
         return ""
     parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
-    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS))]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS))]
     parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
 
