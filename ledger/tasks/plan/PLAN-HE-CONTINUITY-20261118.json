@@ -1938,6 +1938,15 @@
      "accepted_at": "2026-12-07T10:39:22Z",
      "evidence": "commit 07a2833e9 (ADV YES with four conditions): old vs new rule loses nothing; 15 surfaced = 8 REVIEW + 7 BLOCK on six lines, reworded or attributed; final gate 0 BLOCK 49 REVIEW; 98 gate tests and cache proof OK",
      "updated_at": "2026-12-07T11:33:14Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 3 stricter reading: mutant and carrier count as variant notation beside patient-derived; measure which REVIEW lines move to BLOCK",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after stage 3 (a277efaff)",
+     "accepted_at": "2026-12-07T11:50:40Z",
+     "evidence": "commit 19552abb4: 0 of 4 cell-system REVIEW lines move to BLOCK; 98 gate tests and cache proof OK",
+     "updated_at": "2026-12-07T11:50:40Z"
     }
    ]
   }
@@ -3438,6 +3447,13 @@
    "at": "2026-12-07T10:39:22Z",
    "source": "ADV decision to HE 2026-12-07",
    "step_sha256": "cb3dff7a60c3",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T11:50:40Z",
+   "source": "ADV message 2026-12-07 after stage 3 (a277efaff)",
+   "step_sha256": "c77bc2ec7b0a",
    "reopened_block": false,
    "authorised_by": null
   }
