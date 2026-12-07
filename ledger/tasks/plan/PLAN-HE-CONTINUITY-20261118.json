@@ -1858,6 +1858,15 @@
      "accepted_at": "2026-12-07T04:29:28Z",
      "evidence": "atlas_eval_20261207/prototype_he/ (frozen 0e42459b6 before the keys); RESULT_ATLAS_PACK_HE_20261207.md; T3 2/2, T4 16 of 16 linked keys, 914 citations unlinked by the loader; no existing file edited; adoption is ADV's",
      "updated_at": "2026-12-07T04:35:58Z"
+    },
+    {
+     "step": "2026-12-07 AN: publish every failing test name of a red gate run (runner notice + ci_runs), and say when assertion lines are cut",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "CHECKPOINT_HE_20261207_AM section 4.1; ADV launch brief 2026-12-07",
+     "accepted_at": "2026-12-07T05:13:05Z",
+     "evidence": "commit 2720a6c99: test_ci_runs 30 OK, test_release_runner_verdict 28 OK; visible on CI only from the next red run that contains it",
+     "updated_at": "2026-12-07T05:22:47Z"
     }
    ]
   }
@@ -3295,6 +3304,13 @@
    "at": "2026-12-07T04:29:28Z",
    "source": "ADV message to he_am 2026-12-07 (Atlas evaluation follow-up); no Codex-owned file edited",
    "step_sha256": "9e1a6c77d5fa",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T05:13:05Z",
+   "source": "CHECKPOINT_HE_20261207_AM section 4.1; ADV launch brief 2026-12-07",
+   "step_sha256": "f123bd50a866",
    "reopened_block": false,
    "authorised_by": null
   }
