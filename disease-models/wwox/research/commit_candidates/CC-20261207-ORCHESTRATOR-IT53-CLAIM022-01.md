@@ -5,29 +5,27 @@
 > Public, disease-level, de-identified. Hypothesis level; nothing here is medical advice.
 
 ## 1 · CHANGE CLASS
-**MINOR, no version bump** (status flag for ADV). One record: `CLAIM 022`.
+**MINOR, no version bump.** One record: `CLAIM 022`. **ADV decision of 2026-12-07 supersedes the first proposal:** the claim is NOT narrowed to "one family" and the flag is NOT lifted; the status stays `flagged for review`.
 
 | Record | Change | Kind |
 |---|---|---|
-| `CLAIM 022`, title and `Summary` | «Severe WWOX-null phenotypes can begin prenatally…» narrowed to a report in one family: homozygous p.Arg264Ter fetus (Sicilian family) terminated at 21 weeks, mild cerebellar vermis hypoplasia on fetal and post-mortem MRI, external granular layer migration anomaly on histology, cortical gyration and lamination appropriate for age on MRI | **edit** |
-| `CLAIM 022`, `Genotype/model relevance` | «deletion of the first six exons» replaced by the genotype of the identified fetus; the old wording kept as a dated pointer (no record in the pool carries it) | **edit** |
-| `CLAIM 022`, `Source` and wikilinks | add `PAPER 020` (PMID 32581702) as the identified source; `CORPUS P216` kept as history, not identified | **edit** |
-| `CLAIM 022`, status | `consolidated baseline`: flag for ADV review (one family, one fetus) | **flag** |
+| `CLAIM 022`, `Summary` and `Source` | name the identified fetus (`PAPER 020`, PMID 32581702) with its findings and limits, and a second family at abstract depth only (Valduga 2015, PMID 25716914) | **edit** |
+| `CLAIM 022`, `Genotype/model relevance` | keep the first-six-exon wording but attribute it to the abstract of PMID 25716914 (not read); state that the read fetus is a nonsense variant | **edit** |
+| `CLAIM 022`, status | stays `flagged for review`; revival trigger: a results-depth read of PMID 25716914 by an open route or a supplied text | **no change, trigger added** |
 
 ## 2 · Sources
 `drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_claim022_20261207/`: `PREREG_CLAIM022_IT_20261207.md`, `POOL_CLAIM022.tsv`, `delegate_blind/TABLE_D1_CLAIM022.md`, `RESULT_CLAIM022_IT_20261207.md`.
 
-## 2b · Composed wording (ADV decision 2026-12-07: ABNORMAL kept; imaging mild stated; genotype mismatch stated)
-Title: «A WWOX-null fetus can show brain abnormalities before birth: reported in one family (homozygous p.Arg264Ter).»
+## 2b · Composed wording (ADV decision 2026-12-07)
 - W1. In one Sicilian family (PAPER 020, PMID 32581702) a fetus homozygous for the nonsense variant p.Arg264Ter was terminated at 21 weeks of gestation.
 - W2. Fetal brain MRI, confirmed on post-mortem MRI, showed mild cerebellar vermis hypoplasia, and the authors state that cortical gyration and lamination were appropriate for gestational age on imaging (image not shown in the paper).
 - W3. At autopsy no other macroscopic brain malformation was found, and histology showed anomalous migration of the external granular layer within the molecular layer.
-- W4. This is one fetus in one family; the same fetus is reproduced in a review (PAPER 046) and listed in a review table (PAPER 040), which add no case.
-- W5. The earlier text of this claim (deletion of the first six exons) matches no held record; the identified fetus carries a nonsense variant; CORPUS P216 stays unidentified.
-- Imaging was mild: the finding is a limit on "detectable by imaging", not a normal fetus.
+- W4. This is one fetus in one family read at results depth; the same fetus is reproduced in a review (PAPER 046) and listed in a review table (PAPER 040), which add no case. Imaging was mild: the finding is a limit on "detectable by imaging", not a normal fetus.
+- W6. A second family is reported at abstract depth only: Valduga et al. 2015 (PMID 25716914) describe a fetus with a 0.6 Mb homozygous deletion including the first six exons of WWOX and brain anomalies, with an older sister who died at 22 months and was also homozygous; the abstract does not give the anomalies, the gestational age or the outcome, and the body was not read. `CORPUS P216` is not identified with this paper.
+- W5. The first-six-exon wording of the earlier claim text matches no record read at results depth; the fetus read at results depth is a nonsense variant.
 
 ## 2c · Lead (abstract only, ADV 2026-12-07)
-`LEAD_VALDUGA_25716914_IT_20261207.md`: PMID 25716914 (Valduga 2015, doi 10.1038/jhg.2015.17) reports, per its PubMed abstract, a fetus with a homozygous 0.6 Mb deletion including the first six exons of WWOX and brain anomalies on prenatal ultrasound, with an affected older sister; this matches the claim's own genotype wording, but `CORPUS P216` is not identified with it. Second independent family at abstract depth only; it cannot count until its body is read. The narrowing and the status flag should be applied with this lead stated, or held until a body read exists.
+`LEAD_VALDUGA_25716914_IT_20261207.md`: PMID 25716914 (Valduga 2015, doi 10.1038/jhg.2015.17) reports, per its PubMed abstract, a fetus with a homozygous 0.6 Mb deletion including the first six exons of WWOX and brain anomalies on prenatal ultrasound, with an affected older sister; this matches the claim's own genotype wording, but `CORPUS P216` is not identified with it. Second independent family at abstract depth only; it cannot count until its body is read. 
 
 ## 3 · Checks
 One blind reader (sonnet, medium). Classification stated in the RESULT: ABNORMAL on histology; if read as MILD-OR-NORMAL the rule gives a downgrade. The second reader on W1 to W5 ran on 2026-12-07 (RESULT, section Second reader): W1, W2, W3, W4 supported, with the two limits now in the wording; W5 as a question about the held record: PAPER 020 reports no first-six-exon deletion in any individual. No further reader is owed on this wording.

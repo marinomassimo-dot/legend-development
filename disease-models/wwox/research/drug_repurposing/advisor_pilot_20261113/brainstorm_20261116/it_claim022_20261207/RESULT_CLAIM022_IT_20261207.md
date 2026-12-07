@@ -38,8 +38,12 @@ Given three papers and five sentences, not the conclusion. W1 (p.Arg264Ter homoz
 
 `LEAD_VALDUGA_25716914_IT_20261207.md`: the abstract of Valduga 2015 (PMID 25716914) describes a fetus with a homozygous deletion including the first six exons of WWOX and brain anomalies on prenatal ultrasound, plus an affected older sister. Same wording as the claim's genotype line; `CORPUS P216` is not identified with it. At abstract depth it cannot count; if its body shows a prenatal brain finding, the rule gives "2 or more families: stands" and "reported in one family" understates. The narrowing and status flag should be applied with this lead stated or held until a body read exists.
 
+## ADV decision (2026-12-07, after the Valduga abstract)
+
+Not narrowed to "one family"; flag not lifted. The composed wording says the sentence stands on one family read at results depth (`PAPER 020`) plus a second family at abstract depth only (Valduga 2015, PMID 25716914); the status stays `flagged for review`, revival trigger: a results-depth read of PMID 25716914 by an open route or a supplied text. PMID 25716914 has no PMCID (ADV checked): no open body now. The classification choice above (ABNORMAL on histology) was kept by ADV.
+
+Check of the new sentence (W6): compared by IT with the PubMed abstract text (one reader, abstract only); W1 to W5 had the independent second reader above.
+
 ## Consumer
 
-`CLAIM 022` `Summary`, `Genotype/model relevance`, `Source` and status. Proposed, as a commit candidate only (no `BATCH_COMMIT` while the translation branch is unlanded): replace the first-six-exons wording by the p.Arg264Ter fetus of `PAPER 020` with its findings and limit; narrow the title to "reported in one family"; flag `consolidated baseline` for ADV's review (one family, one fetus). `CLAIM 014`'s 2026-11-28 pointer (only PMID 32581702 observes development before birth in its own material) is consistent with this. No ranking or working-model change is proposed.
-
-Commit candidate: `CC-20261207-ORCHESTRATOR-IT53-CLAIM022-01.md` (not applied).
+`CLAIM 022` `Summary`, `Genotype/model relevance` and `Source`; status unchanged. Commit candidate: `CC-20261207-ORCHESTRATOR-IT53-CLAIM022-01.md` (not applied; no `BATCH_COMMIT` while the translation branch is unlanded).
