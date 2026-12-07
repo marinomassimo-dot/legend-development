@@ -55,3 +55,22 @@ The `CLAIM 017` `Wikilinks` line says Abdel-Salam 2014 is not in the registry. I
 
 An independent reader receives the elements, the rule and the held reads, not the producer's
 verdicts, and fills the same pair table. Disagreements are resolved against the source text.
+
+## Amendment 1 (2026-12-07, before opening any PMID 30356099 evidence)
+
+Added pair: `CLAIM 017` against `PAPER 117` (PMID 30356099, Piard, Genetics in Medicine, 20-case
+cohort), held reads `deepdive_manifests/PMID30356099.json` and, if present, its dossier. Rule unchanged.
+
+Reason: the claim's `Wikilinks` labels `PAPER 025` "(Piard)", but `PAPER 025` is PMID 30853297
+(Weisz-Hubshman); its byline was corrected on 2026-09-27 and the label on the claim was not. The
+claim's `Source` ("Piard 2018") means PMID 30356099. `PAPER 025` stays in the pair list and is tested
+on its own data.
+
+## Amendment 2 (2026-12-07, made AFTER the producer saw article sentences of the other six papers)
+
+Added pair: `CLAIM 017` against `PAPER 042` (PMID 24369382, Mallaret), held reads
+`deepdive_manifests/PMID24369382.json` and its dossier. Rule unchanged.
+
+Reason: the milder end of the claim (E2 to E5) is the SCAR12 description; the cohort and review papers
+in the list report it from earlier patients, and the claim cites no paper that reports SCAR12 patients
+of its own. This pair was not in the list fixed first.
