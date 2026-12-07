@@ -2054,10 +2054,40 @@
     },
     {
      "step": "2026-12-07 RP-060: fix the kind-less graph search crash with its test; one factual sentence in CONTRIBUTING.md; remove the dated note in the graph manual",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "portfolio RP-060, relayed by IT 2026-12-07",
-     "accepted_at": "2026-12-07T17:49:39Z"
+     "accepted_at": "2026-12-07T17:49:39Z",
+     "evidence": "8b5b61fa6 on main, gate PASS; both manual search examples run; test added; CONTRIBUTING sentence in; dated note removed",
+     "updated_at": "2026-12-07T17:53:04Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 5.1: the cDNA name of the missense reference allele as a recognised form, counted on the tree first",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 1",
+     "accepted_at": "2026-12-07T17:53:04Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 5.2: at landing, show only the REVIEWs on lines added by the pushed commits (counts, file:line, code; never hit text)",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 2",
+     "accepted_at": "2026-12-07T17:53:04Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 5.3: it/es/de/fr words for the 8 ADV-596 misses not by design",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 3",
+     "accepted_at": "2026-12-07T17:53:04Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 5.4: both reference alleles beside a described individual BLOCK without a linking phrase, only if 0 tree files hit and 0 BLOCK on the 35 not-linked sentences; else counts to ADV first",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 4",
+     "accepted_at": "2026-12-07T17:53:04Z"
     }
    ]
   }
@@ -3656,6 +3686,34 @@
    "at": "2026-12-07T17:49:39Z",
    "source": "portfolio RP-060, relayed by IT 2026-12-07",
    "step_sha256": "1b0f375869cc",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:53:04Z",
+   "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 1",
+   "step_sha256": "0b2ca8f4137b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:53:04Z",
+   "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 2",
+   "step_sha256": "1debf8d5eafd",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:53:04Z",
+   "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 3",
+   "step_sha256": "c1f2403783e6",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:53:04Z",
+   "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 4",
+   "step_sha256": "c58a89a3d691",
    "reopened_block": false,
    "authorised_by": null
   }

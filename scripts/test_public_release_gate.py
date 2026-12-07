@@ -610,6 +610,20 @@ class GateTests(unittest.TestCase):
                         if not any(item in word.lower() for item in GATE.NEW_FORM_LITERALS)]
         self.assertEqual([], sorted(missing))
 
+    def test_the_cdna_name_of_the_missense_allele_is_the_allele(self) -> None:
+        splice = "c.1057-2A>G"
+        for name in ("c.689A>C", "C. 689 a > c", "c.689A&gt;C"):
+            with self.subTest(name=name):
+                self.assertIn(("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION"), self.found(f"{name} and {splice} are in trans."))
+                self.assertIn(("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION"),
+                              self.found(f"First {name}.\n\nThen {splice}.\n\nThese two variants are in trans."))
+                self.assertIn(("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION"), self.found(f"The proband: {name}, {splice}."))
+                self.assertIn(("BLOCK", "PARENT_OF_ORIGIN_VARIANT_LINKAGE"), self.found(f"The maternal {name}."))
+                self.assertIn(("REVIEW", "DESCRIBED_INDIVIDUAL_NEAR_ALLELE"), self.found(f"A girl with {name}."))
+        for other in ("c.689A>G", "c.1689A>C", "c.689C>A", "689 samples"):
+            with self.subTest(other=other):
+                self.assertEqual(set(), self.found(f"The maternal {other}."))
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""
