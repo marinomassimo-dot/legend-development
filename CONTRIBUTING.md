@@ -10,7 +10,7 @@ python3 scripts/public_release_gate.py --root . --mode staging --skip-clean-clon
 python3 scripts/run_release_regressions.py
 ```
 
-All three must be green before and after your change. The release gate is not a formality — it checks re-identifying *combinations*, provenance labelling, link integrity and clean-clone executability.
+All three must be green before and after your change. The release gate is not a formality — it checks re-identifying *combinations*, provenance labelling, link integrity and clean-clone executability. A PASS is not evidence that a page holds no person-linked sentence.
 
 ## The rules that are not negotiable
 

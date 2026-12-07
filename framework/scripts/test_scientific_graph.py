@@ -47,6 +47,20 @@ class ScientistGraphTest(unittest.TestCase):
         self.assertEqual(atlas.search({"nodes": g.nodes}, "network", context="adult"), [])
         self.assertTrue(any(e[2] == "in context: species" for e in g.edges))
 
+    def test_a_need_with_window_states_is_searchable_and_keeps_every_note(self):
+        g = src.Graph()
+        states = [{"state": "prevented_early_window", "note": "first note"}, {"state": "recovered_post_onset_model", "note": "second note"}]
+        entries = [{"need": "NEED-X", "question": "gene addition window", "window_state": states, "cards": []},
+                   {"need": "NEED-Y", "question": "another question", "cards": []}]
+        src.frontiers(g, src.NEEDS, json.dumps({"entries": entries}))
+        node = g.nodes["need:NEED-X"]
+        self.assertEqual(node["status"], "prevented_early_window · recovered_post_onset_model")
+        self.assertEqual(g.nodes["need:NEED-Y"]["status"], "")
+        self.assertEqual(node["details"]["window_state"], states)
+        found = atlas.search({"nodes": g.nodes}, "gene addition", status="recovered_post_onset")
+        self.assertEqual([n["id"] for n in found], ["need:NEED-X"])
+        self.assertEqual([n["id"] for n in atlas.search({"nodes": g.nodes}, "second note")], ["need:NEED-X"])
+
     def test_locators_preserve_direction_of_qualification(self):
         g = src.Graph()
         path = src.RESEARCH + "deepdive_manifests/PMID12345678.json"
