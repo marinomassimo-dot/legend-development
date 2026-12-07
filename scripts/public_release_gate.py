@@ -1333,6 +1333,10 @@ LISTED_ONLY = (
     ("AGE_NEAR_ALLELE", "A number of months or years stands beside a reference allele.", quicker(re.compile(
         rf"(?i)\b(?:{_NUMBER_IT} (?:anni|mesi)|{_NUMBER_ES} (?:años|meses)|{_NUMBER_FR} (?:ans|mois)|"
         rf"{_NUMBER_DE} (?:Jahren?|Monaten?))\b(?!\s+(?:später|lang|zuvor|fa|dopo|más tarde|después|plus tard|après))"))),
+    # 6.4: nouns and chart abbreviations met unlisted. The list is open-ended and ambiguous, so it only lists.
+    ("PERSON_WORD_NEAR_ALLELE", "A word that may name one person stands beside a reference allele.", quicker(re.compile(
+        r"(?i)\b(?:little one|gosses?|demoiselle|bout de chou|chavale?|chiquit[oa]|(?:le petit|la petite)(?=\s*[,:;.(])|"
+        r"(?-i:(?:[Dd]er|[Dd]ie|[Dd]as) Kleine(?=\s*[,:;.(])|Bube[n]?|Jungen|Mama|(?:Pt|Paz|Pac|Pat)\.(?=\s*\d)))"))),
 )
 
 
@@ -1597,7 +1601,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "62df65493d80b4edaed1db29b3df3713a5dc705f8f046ae2f8284bd8f0dd957d"
+GUARDS_WRITTEN_FOR = "ba54fad464bc4804139b60690169ae0e141299d2a8b3621a56b4744934b0539e"
 
 
 def scan_source_digest() -> str:

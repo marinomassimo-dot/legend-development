@@ -750,6 +750,16 @@ class GateTests(unittest.TestCase):
             with self.subTest(words=words):
                 self.assertNotIn(listed, self.found(f"{words} Q230P."))
 
+    def test_more_person_words_beside_an_allele_are_listed_only(self) -> None:
+        listed = ("REVIEW", "PERSON_WORD_NEAR_ALLELE")
+        for words in ("The little one", "Ce gosse", "La demoiselle", "Le petit,", "El chaval", "Der Kleine,", "Ein Bube",
+                      "Die Jungen", "Seine Mama", "Pt. 3,"):
+            with self.subTest(words=words):
+                self.assertIn(listed, self.found(f"{words} Q230P."))
+        for words in ("La petite molécule", "Eine kleine Gruppe", "A little more,", "The junge form"):
+            with self.subTest(words=words):
+                self.assertNotIn(listed, self.found(f"{words} Q230P."))
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""
