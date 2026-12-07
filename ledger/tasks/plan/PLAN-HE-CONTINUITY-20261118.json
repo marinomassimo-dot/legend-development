@@ -1902,6 +1902,15 @@
      "accepted_at": "2026-12-07T09:07:13Z",
      "evidence": "CHECKPOINT_HE_20261207_AO.md section 3; 12 orphan browser trees measured, nothing signalled, ADV asked",
      "updated_at": "2026-12-07T09:07:13Z"
+    },
+    {
+     "step": "2026-12-07 AO third step: the text-provenance comparison of repurposing_view package indexes only the page's own word sequences and reads the corpus one file at a time, with identical output",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "CHECKPOINT_HE_20261207_AN open item 4.2; ADV message 2026-12-07: continue with your own next need-driven step",
+     "accepted_at": "2026-12-07T09:23:02Z",
+     "evidence": "commit 20dcd2903; byte-identical result on 2713 texts; peak 3.38 to 0.27 GB; test_shareable_audit_languages and the two provenance tests of test_repurposing_view pass",
+     "updated_at": "2026-12-07T09:31:20Z"
     }
    ]
   }
@@ -3374,6 +3383,13 @@
    "at": "2026-12-07T09:07:13Z",
    "source": "HE own direction pass under the no-idle rule, reported to ADV 2026-12-07",
    "step_sha256": "f9b19c47226c",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T09:23:02Z",
+   "source": "CHECKPOINT_HE_20261207_AN open item 4.2; ADV message 2026-12-07: continue with your own next need-driven step",
+   "step_sha256": "b637cd0d5abc",
    "reopened_block": false,
    "authorised_by": null
   }
