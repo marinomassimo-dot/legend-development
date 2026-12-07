@@ -81,6 +81,21 @@ class VerifiableTranslationWords(unittest.TestCase):
             self.assertFalse(rep.ok, label)
 
 
+class TextOverlapReadsTheCorpusOneTextAtATime(unittest.TestCase):
+    def test_same_answer_as_with_the_corpus_in_memory_and_the_first_text_is_named(self):
+        shared = "one two three four five six seven eight nine ten"
+        with tempfile.TemporaryDirectory() as td:
+            d = Path(td)
+            (d / "a.txt").write_text("start " + shared + " end", encoding="utf-8")
+            (d / "b.txt").write_text(shared + " eleven twelve", encoding="utf-8")
+            (d / "short.md").write_text("too short", encoding="utf-8")
+            page = {"cur": {"why": shared + " eleven twelve", "none": "words that no held text carries at all here"}}
+            streamed = au.text_overlap(page, [d, d])          # a repeated directory counts each text once
+            self.assertEqual(au.text_overlap(page, [d], texts=au.read_corpus([d])), streamed)
+        self.assertEqual((3, {"md": 1, "txt": 2}, 26), (streamed["corpus_files"], streamed["corpus_by_extension"], streamed["corpus_words"]))
+        self.assertEqual([(12, "a.txt")], [(r["words"], Path(r["source"]).name) for r in streamed["runs"]])
+
+
 DR = Path(__file__).resolve().parents[2] / "disease-models/wwox/research/drug_repurposing"
 
 
