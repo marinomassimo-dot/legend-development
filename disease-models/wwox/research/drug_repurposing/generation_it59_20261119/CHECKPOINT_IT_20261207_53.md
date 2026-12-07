@@ -2,7 +2,7 @@
 
 **Worktree / branch:** `/home/desktop/legend-development/.claude/worktrees/it47-g01-it52q01-20261206`, `worktree-it47-g01-it52q01-20261206` (holds BATCH_005-025 of the English translation, unlanded; its `safe_push` is the operator's item: never run it, never work around the classifier refusal). Session c511061b (it_53), bound at 2026-12-07T16:08Z; the recall cron `9da6d2b9` dies with this window (recreate only if CronList shows none with the `[IT59-RECALL ...]` mark). Start from checkpoints 50, 52 and this file.
 
-## Done this window (all on `main`, gate PASS, small branch `task-it53-claim028-20261207` in `$CLAIM_JOB_DIR/tmp/wt-it53`, last publish `4803efd5d`)
+## Done this window (all on `main`, gate PASS, small branch `task-it53-claim028-20261207` in `/home/desktop/.claude/jobs/c511061b/tmp/wt-it53`, last publish `4803efd5d`)
 - Row CLAIM 028 (`it_claim028_20261207/`): rule fixed first; 5 clean groups + 1 partial (PAPER 102) vs threshold 3; independent second reader applied; candidate `CC-20261207-ORCHESTRATOR-IT53-CLAIM028-01` NOT applied.
 - Row CLAIM 022 (`it_claim022_20261207/`): one family read at results depth (PAPER 020, homozygous p.Arg264Ter fetus); ADV decision: not narrowed, flag kept; Valduga 2015 (PMID 25716914, no PMCID) as abstract-level second family and revival trigger (a results-depth read by an open route or a supplied text); `CORPUS P216` never identified; candidate `CC-20261207-ORCHESTRATOR-IT53-CLAIM022-01` NOT applied.
 - Both candidates wait for `BATCH_COMMIT` until the translation branch lands; a second reader on W6 (the Valduga abstract sentence) was not run (IT compared it with the PubMed abstract only).
