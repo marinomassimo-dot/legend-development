@@ -1,0 +1,37 @@
+{
+ "record_kind": "contemporaneous_receipt",
+ "event_id": "FTR-20261207-43130847-01",
+ "event_at": "2026-12-07T05:45:00Z",
+ "analysis_at": "2026-12-07T05:45Z",
+ "analysis_time_precision": "minute",
+ "study_id": {
+  "pmid": "43130847",
+  "doi": "10.1007/s11064-026-04966-6"
+ },
+ "prior_receipt": null,
+ "reread_reason": "first_read",
+ "evidence_depth": "abstract_only",
+ "coverage": {
+  "abstract": "read",
+  "introduction": "not_read",
+  "methods": "not_read",
+  "results": "not_read",
+  "figures": "not_read",
+  "tables": "not_read",
+  "discussion": "not_read",
+  "limitations": "not_read",
+  "supplementary": "not_read"
+ },
+ "source_kind": "abstract",
+ "source_locator": "files/fulltext/PMID43130847_epmc_core.json",
+ "source_fingerprint": "a024c547ad9688b07d50b6e9a52bf1955dd4de60298336f9d20e2fcae2b14cf1",
+ "workflow": "ADV-591 SCI reading of the saracatinib OPC pair; Europe PMC REST core record and PubMed record; no PMC id; publisher page returns a Client Challenge (not worked around); context_policy QUESTION_DRIVEN",
+ "evidence_basis": [
+  "Abstract only by SCI; full text unreachable (no PMC id, OpenAlex closed, publisher Client Challenge page). Question: which OPC stage changes, arm design, whether a Src-family measurement or a separating control is named.",
+  "verbatim_locator [Abstract] \"Transcriptome sequencing identified Cenpe as a candidate target.\"",
+  "verbatim_locator [Abstract] \"These protective effects were accompanied by decreased Cenpe expression and were abrogated by Cenpe overexpression.\""
+ ],
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv591_saracatinib_opc_pair_sci_20261207/RESULT_ADV591_SCI_20261207.md"
+ ]
+}
