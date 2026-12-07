@@ -332,7 +332,7 @@ def rename(args, root: Path, say=print, listing=inventory, view_factory=Tmux, st
 def cleanup(root: Path, old: dict, say, projects: Path) -> None:
     """Report only. A check that cannot run says so; it never changes the verdict of the handoff."""
     try:
-        rows = bh.removal_rows(root, bh.worktrees(root), bh.resolve_base(root, None)["ref"], projects)
+        rows = bh.removal_rows(root, bh.worktrees(root, count_dirty=False), bh.resolve_base(root, None)["ref"], projects)
     except (bh.GitError, OSError) as why:
         say(f"cleanup        not checked: {str(why)[:200]}")
         return

@@ -41,6 +41,7 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
+from itertools import islice
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -844,11 +845,16 @@ def dynamic_surfaces(html_path: Path, P: dict) -> tuple[list[tuple[str, str]], d
 # ---------------------------------------------------------------------------- provenance of the cards' own text
 def read_corpus(corpus_dirs: list[Path]) -> dict[str, list[str]]:
     """Token lists of the third-party texts held locally (full texts, abstracts, label JSON)."""
+    return dict(iter_corpus(corpus_dirs))
+
+
+def iter_corpus(corpus_dirs: list[Path]):
+    """(path, token list) of each of those texts, one at a time: a caller that does not keep them holds one text, not the corpus."""
     import subprocess
-    texts: dict[str, list[str]] = {}
+    seen: set = set()
     for d in corpus_dirs:
         for f in sorted(d.rglob("*")):
-            if not f.is_file():
+            if not f.is_file() or str(f) in seen:
                 continue
             ext = f.suffix.lower()
             try:
@@ -864,8 +870,8 @@ def read_corpus(corpus_dirs: list[Path]) -> dict[str, list[str]]:
                     continue
             except Exception:
                 continue
-            texts[str(f)] = tokens(s)
-    return texts
+            seen.add(str(f))
+            yield str(f), tokens(s)
 
 
 class Literature:
@@ -884,19 +890,21 @@ class Literature:
 
 def text_overlap(P: dict, corpus_dirs: list[Path], k: int = 7, texts: dict | None = None) -> dict:
     """Longest verbatim run (in words) of each output string against the third-party texts held locally (full texts, abstracts, label JSON)."""
-    texts = texts if texts is not None else read_corpus(corpus_dirs)
-    idx: dict[str, str] = {}
-    for f, w in texts.items():
-        for i in range(len(w) - k + 1):
-            idx.setdefault(" ".join(w[i:i + k]), f)
+    strings = [(path, val, tokens(val)) for path, val, is_key in walk(dict(P, ui={}, pairs=[])) if isinstance(val, str) and not is_key]
+    # Only the word sequences of the OUTPUT are indexed, and the corpus is read one text at a time. Indexing every sequence of the corpus
+    # instead cost over 3 GB for the same answer (HE 2026-12-07).
+    wanted = {tuple(w[i:i + k]) for _, _, w in strings for i in range(len(w) - k + 1)}
+    idx: dict[tuple, str] = {}          # sequence -> the first text, in reading order, that holds it
+    by_ext: Counter = Counter()
+    corpus_words = 0
+    for f, w in (texts.items() if texts is not None else iter_corpus(corpus_dirs)):
+        by_ext[Path(f).suffix.lower().lstrip(".")] += 1
+        corpus_words += len(w)
+        for gram in wanted.intersection(zip(*(islice(w, j, None) for j in range(k)))):
+            idx.setdefault(gram, f)
     rows = []
-    for path, val, is_key in walk(dict(P, ui={}, pairs=[])):
-        if not isinstance(val, str) or is_key:
-            continue
-        w = tokens(val)
-        if len(w) < k:
-            continue
-        hit = [i for i in range(len(w) - k + 1) if " ".join(w[i:i + k]) in idx]
+    for path, val, w in strings:
+        hit = [i for i in range(len(w) - k + 1) if tuple(w[i:i + k]) in idx]
         if not hit:
             continue
         runs, st, pr = [], hit[0], hit[0]
@@ -908,10 +916,9 @@ def text_overlap(P: dict, corpus_dirs: list[Path], k: int = 7, texts: dict | Non
                 st = pr = h
         runs.append((st, pr))
         a, b = max(runs, key=lambda r: r[1] - r[0])
-        rows.append({"words": b - a + k, "path": path, "run": " ".join(w[a:b + k]), "source": idx[" ".join(w[a:a + k])], "string": val})
+        rows.append({"words": b - a + k, "path": path, "run": " ".join(w[a:b + k]), "source": idx[tuple(w[a:a + k])], "string": val})
     rows.sort(key=lambda r: -r["words"])
-    by_ext = Counter(Path(f).suffix.lower().lstrip(".") for f in texts)
-    return {"corpus_files": len(texts), "corpus_by_extension": dict(sorted(by_ext.items())), "corpus_words": sum(len(v) for v in texts.values()), "runs": rows}
+    return {"corpus_files": sum(by_ext.values()), "corpus_by_extension": dict(sorted(by_ext.items())), "corpus_words": corpus_words, "runs": rows}
 
 
 def _json_strings(o):

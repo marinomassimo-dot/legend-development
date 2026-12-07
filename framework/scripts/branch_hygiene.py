@@ -81,8 +81,12 @@ def repo_root(start: Path) -> Path:
     return Path(git(["rev-parse", "--show-toplevel"], start).strip())
 
 
-def worktrees(root: Path) -> List[Dict[str, object]]:
-    """`git worktree list --porcelain`, plus a dirty count per checkout that still exists."""
+def worktrees(root: Path, count_dirty: bool = True) -> List[Dict[str, object]]:
+    """`git worktree list --porcelain`, plus a dirty count per checkout that still exists.
+
+    The count is one `git status` per checkout, almost all of the cost of this call: a caller that never reads
+    `dirty` passes `count_dirty=False` and gets None there (measured 2026-12-07: 32 s for 29 checkouts, paid twice
+    by every landing)."""
     out: List[Dict[str, object]] = []
     current: Dict[str, object] = {}
     for line in git(["worktree", "list", "--porcelain"], root).splitlines():
@@ -114,6 +118,9 @@ def worktrees(root: Path) -> List[Dict[str, object]]:
             entry["dirty"] = None
             continue
         entry["missing"] = False
+        if not count_dirty:
+            entry["dirty"] = None
+            continue
         try:
             porcelain = git(["status", "--porcelain"], path)
             entry["dirty"] = len([ln for ln in porcelain.splitlines() if ln.strip()])
@@ -194,10 +201,21 @@ def resolve_base(root: Path, requested: Optional[str] = None) -> Dict[str, str]:
     return {"ref": best, "note": f"base `{best}` (there is no local `main`)"}
 
 
+def ahead_behind(root: Path, main: str) -> Dict[str, str]:
+    """`<ahead> <behind>` of every local branch from ONE git call (git 2.41+); empty on an older git, and the
+    caller then asks branch by branch as before."""
+    try:
+        listing = git(["for-each-ref", f"--format=%(refname:short)%09%(ahead-behind:{main})", "refs/heads"], root)
+    except GitError:
+        return {}
+    return dict(line.split("\t", 1) for line in listing.splitlines() if "\t" in line)
+
+
 def branches(root: Path, main: str, now: dt.datetime) -> List[Dict[str, object]]:
     rows: List[Dict[str, object]] = []
     listing = git(["for-each-ref", "--format=%(refname:short)%09%(committerdate:iso-strict)",
                    "refs/heads"], root)
+    counted = ahead_behind(root, main)
     for line in listing.splitlines():
         if not line.strip():
             continue
@@ -209,14 +227,12 @@ def branches(root: Path, main: str, now: dt.datetime) -> List[Dict[str, object]]
             when = when.replace(tzinfo=dt.timezone.utc)
         age_seconds = max(0, (now - when).total_seconds())
         age_days = int(age_seconds // 86400)
+        # Local `main` under a remote-tracking base is counted like any branch: how far it lags is the reason the
+        # base was chosen.
         if name == main:
             behind = ahead = 0
-        elif name == "main":
-            # The local integration branch when the base is a remote-tracking ref: it is
-            # never a task branch, but how far it lags is the reason the base was chosen.
-            counts = git(["rev-list", "--left-right", "--count", f"{main}...{name}"], root)
-            left, _, right = counts.strip().partition("\t")
-            behind, ahead = int(left or 0), int(right or 0)
+        elif name in counted:
+            ahead, behind = (int(n) for n in counted[name].split())
         else:
             counts = git(["rev-list", "--left-right", "--count", f"{main}...{name}"], root)
             left, _, right = counts.strip().partition("\t")
@@ -387,11 +403,12 @@ def render_markdown(root: Path, rows: List[Dict[str, object]],
 
 
 def build_report(root: Path, main: Optional[str], max_age_days: int, include: Optional[str],
-                 exclude: Optional[str], now: Optional[dt.datetime] = None) -> Dict[str, object]:
+                 exclude: Optional[str], now: Optional[dt.datetime] = None,
+                 count_dirty: bool = True) -> Dict[str, object]:
     now = now or dt.datetime.now(dt.timezone.utc)
     base = resolve_base(root, main)
     main = base["ref"]
-    trees = worktrees(root)
+    trees = worktrees(root, count_dirty)
     rows = branches(root, main, now)
     if include:
         rows = [r for r in rows if re.search(include, str(r["branch"])) or r["branch"] == main]

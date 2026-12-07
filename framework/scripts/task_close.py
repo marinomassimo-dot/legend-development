@@ -182,7 +182,7 @@ def close_task(start: Path, remove_worktree: bool = False,
                dry_run: bool = False, resume_branch: str | None = None,
                stale_because: str | None = None) -> list[list[str]]:
     source = repo_root(start).resolve()
-    trees = worktrees(source)
+    trees = worktrees(source, count_dirty=False)
     mains = [Path(str(t["path"])).resolve() for t in trees if t["branch"] == "main"]
     if len(mains) > 1:
         raise GitError("main must be checked out in exactly one worktree")
@@ -331,7 +331,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         # decided before closing: --remove-worktree leaves no directory to ask afterwards
-        main_held = any(t["branch"] == "main" for t in worktrees(repo_root(Path.cwd()).resolve()))
+        main_held = any(t["branch"] == "main" for t in worktrees(repo_root(Path.cwd()).resolve(), count_dirty=False))
         tip_before = git(["rev-parse", "HEAD"], Path.cwd()).strip()
         landed_refs = [] if main_held else published_in(Path.cwd(), tip_before)
         commands = close_task(Path.cwd(), args.remove_worktree, args.dry_run, args.branch,

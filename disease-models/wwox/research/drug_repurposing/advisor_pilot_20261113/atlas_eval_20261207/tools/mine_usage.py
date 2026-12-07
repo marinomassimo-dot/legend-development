@@ -34,7 +34,7 @@ for f in cand:
                 if not isinstance(b, dict) or b.get('type') != 'tool_use': continue
                 nm = b.get('name', ''); inp = b.get('input', {}) or {}
                 s = json.dumps(inp)
-                if 'legend_map' in nm or 'legend_map' in s:
+                if 'legend_map' in nm:  # 2026-12-07 ADV-593: tool NAME only; matching the input string counted writes and greps as MCP calls
                     calls.append(('mcp_legend_map', nm, s[:160]))
                 elif nm == 'Bash' and 'scientific_graph.py' in s:
                     sub = re.search(r'scientific_graph\.py\s+(\w+)', inp.get('command', ''))

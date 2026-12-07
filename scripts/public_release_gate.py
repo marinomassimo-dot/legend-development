@@ -1437,6 +1437,56 @@ def scan_provenance(root: Path, findings: list[Finding]) -> None:
             )
 
 
+NO_PATIENT_CLAIM = re.compile(
+    r"(?i)(?:no (?:real )?patient (?:is )?referenced|"
+    r"contains no patient(?:'s)? clinical record)"
+)
+PATIENT_MARKERS = re.compile(
+    r"(?i)(?:(?<![A-Za-z0-9])(?-i:NG)[-\d]{5,}(?![-\dA-Za-z])|allele materno|allele paterno|"
+    r"maternal\s+c\.1057-2A>G|paternal\s+(?:Q230P|p\.Gln230Pro)|"
+    r"the proband.{0,200}(?:folinato|folinate|mg/kg|patient cells))",
+    flags=re.DOTALL,
+)
+# What each alternative of PATIENT_MARKERS begins with (the first one, `NG`, is case-sensitive). None of these four holds an
+# i, k or s, the only ASCII letters that `(?i)` also matches outside ASCII, so `lower()` finds every place the pattern can start.
+MARKER_STARTS = ("allele ", "maternal", "paternal", "the proband")
+MARKER_SEAM = 1000      # characters of the previous files kept in front of the next one: a match may cross a file boundary
+
+
+def has_patient_marker(text: str, start: int = 0) -> bool:
+    """Whether `PATIENT_MARKERS.search(text, start)` finds anything, tried only where an alternative can begin.
+
+    One search over every text of the repository joined took 120 s of the 151 s of the README check, which was the
+    longest path of the whole gate (2026-12-07).
+    """
+    lowered = text.lower()
+    if len(lowered) != len(text):          # U+0130 lowers to two characters: positions would shift
+        return PATIENT_MARKERS.search(text, start) is not None
+    for needle, haystack in (("NG", text), *((word, lowered) for word in MARKER_STARTS)):
+        at = haystack.find(needle, start)
+        while at >= 0:
+            if PATIENT_MARKERS.match(text, at):
+                return True
+            at = haystack.find(needle, at + 1)
+    return False
+
+
+def claim_and_markers(texts: Iterable[str]) -> bool:
+    """True when the texts, read as one joined by newlines, hold both a no-patient claim and a case-linkage marker."""
+    claimed = marked = False
+    seam = None
+    for text in texts:
+        claimed = claimed or NO_PATIENT_CLAIM.search(text) is not None     # literal spaces only: it cannot cross a boundary
+        if not marked:
+            window = text if seam is None else f"{seam}\n{text}"
+            # a cut seam keeps one extra character that is only looked behind, never started from
+            marked = has_patient_marker(window, 1 if seam is not None and len(seam) > MARKER_SEAM else 0)
+            seam = window[-(MARKER_SEAM + 1):]
+        if claimed and marked:
+            return True
+    return False
+
+
 def scan_readme_consistency(root: Path, findings: list[Finding]) -> None:
     readme = root / "README.md"
     if not readme.exists():
@@ -1467,24 +1517,9 @@ def scan_readme_consistency(root: Path, findings: list[Finding]) -> None:
             )
         )
 
-    corpus = "\n".join(
-        read_text(path)
-        for path in iter_text_files(root)
-        if str(path.relative_to(root)) not in GATE_INTERNAL_FILES
-    )
-    no_patient_claim = re.search(
-        r"(?i)(?:no (?:real )?patient (?:is )?referenced|"
-        r"contains no patient(?:'s)? clinical record)",
-        corpus,
-    )
-    patient_markers = re.search(
-        r"(?i)(?:(?<![A-Za-z0-9])(?-i:NG)[-\d]{5,}(?![-\dA-Za-z])|allele materno|allele paterno|"
-        r"maternal\s+c\.1057-2A>G|paternal\s+(?:Q230P|p\.Gln230Pro)|"
-        r"the proband.{0,200}(?:folinato|folinate|mg/kg|patient cells))",
-        corpus,
-        flags=re.DOTALL,
-    )
-    if no_patient_claim and patient_markers:
+    # One text at a time: joined, they were a string of 331 million characters.
+    internal = {str(root / name) for name in GATE_INTERNAL_FILES}
+    if claim_and_markers(read_text(path) for path in iter_text_files(root) if str(path) not in internal):
         findings.append(
             Finding(
                 "BLOCK", "README_PRIVACY_CONTRADICTION", "README.md", 1,

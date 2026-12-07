@@ -1,0 +1,14 @@
+id	date_run	corpus	date_field_and_window	query_gist	returned	note
+S1	2026-12-07	PubMed (MCP search_articles)	EDAT 2026/11/27-2026/12/07	WWOX, long name, WOREE, SCAR12, WOX1, FRA16D	3	43134343 (RecurSieve, held by DOI/title), 43115778 (held), 43135548 (held: ADV-560 result, 2026-12-05)
+S2	2026-12-07	PubMed census tool	standing query, whole index	pubmed_delta_census.py --json	712	new_count 0; false_absent 1 (43134343); WOX1 probe 0
+S3	2026-12-07	PubMed	EDAT same window	GluN2B/GluN2A/NMDA receptor AND epilepsy/seizure AND development/neonatal/encephalopathy	1	43099988 (re-seen, ADV-379 item 3)
+S4	2026-12-07	PubMed	EDAT same window	class term: developmental and epileptic encephalopathy / epileptic encephalopathy	15	titles triaged; none names Wwox or a named premise at primary level except 43135548 (held)
+S5	2026-12-07	PubMed	EDAT same window	oligodendrocyte/myelin/OPC AND seizure/epilepsy	8	one relevant: 43130847 (new)
+S6	2026-12-07	PubMed	EDAT same window	GSK-3 AND oligodendrocyte/OPC/myelin	0	not found after this query, this window, PubMed
+S7	2026-12-07	PubMed	EDAT same window	24S-hydroxycholesterol/CYP46A1/SREBP2/sterol or cholesterol synthesis AND epilepsy/seizure/neurodevelopmental	0	not found after this query, this window, PubMed
+S8	2026-12-07	PubMed	EDAT same window	chaperone/proteostasis/stability/degradation AND missense/variant AND epilepsy/encephalopathy/neurodevelopmental	34	title triage: one relevant 43132334 (new); the rest are Alzheimer abstract-supplement entries and unrelated
+S9	2026-12-07	PubMed	EDAT same window	short-chain dehydrogenase/SDR/oxidoreductase AND missense/chaperone/destabil*	5	none relevant (steroid dehydrogenase case report, oncology, immunology)
+S10	2026-12-07	PubMed	EDAT same window	minigene/splice reporter/splicing assay AND variant AND exon	4	none on a first-exonic-base variant (CFTR U1 snRNA, LMNA splice, SCN1A curation)
+S11	2026-12-07	PubMed	EDAT same window	KCC2/NKCC1/SLC12A5/chloride homeostasis/E-GABA AND seizure/epilepsy	1	43109568 (SUDEP autonomic reflex, no chloride datum); no E_GABA datum
+S12	2026-12-07	bioRxiv + medRxiv API (30 records per page; a first run with a 100 step stopped early and was repeated)	posting date 2026-11-27 to 2026-12-07	regex over title+abstract, 10 topic families	2748 records (2197 bioRxiv, 551 medRxiv; versions counted)	WWOX: only RecurSieve (held). Relevant: KCNQ2 neonatal-slice preprint (new); GABRG2 proteostasis (re-seen); APC/AXIN1 SREBP2 v3 (re-seen). No neural WWOX/WOREE/SCAR12/WOX1/FRA16D preprint
+S13	2026-12-07	Publisher pages (HTTP status only)	n/a	10.1007/s11064-026-04966-6 and 10.1016/j.expneurol.2026.116154	200 and 200	no access marker parseable from the saved page; access UNVERIFIED for both; no PMC id in PubMed

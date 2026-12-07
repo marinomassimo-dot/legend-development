@@ -398,6 +398,31 @@ def format_failed_annotation(failed: list[str], environ) -> list[str]:
     return [f"::notice title=failed suites::{len(names)} failed; " + "; ".join(names)]
 
 
+FAILED_TEST_RE = re.compile(r"^(?:FAIL|ERROR): (\w+) \(([\w.]+)\)", re.MULTILINE)
+
+
+def extract_failed_tests(output: str) -> list[str]:
+    """`Class.method` of every failed or erroring unittest case in one suite's output."""
+    names = []
+    for method, where in FAILED_TEST_RE.findall(output):
+        where = where.removeprefix("__main__.")
+        names.append(where if where.endswith("." + method) else f"{where}.{method}")
+    return names
+
+
+def format_failed_tests_annotation(failed: list[tuple[str, str]], environ, limit: int = 100) -> list[str]:
+    """One GitHub `::notice` line naming EVERY failed test, only inside Actions.
+
+    The suite names alone do not say what to repair, and the workflow's `FAIL:` lines share GitHub's 10 error annotations with the
+    assertion and TIME lines: runs 3679 and 3680 filled all ten with four test names.
+    """
+    if environ.get("GITHUB_ACTIONS") != "true" or not failed:
+        return []
+    names = list(dict.fromkeys(f"{Path(suite).name}::{test}" for suite, test in failed))
+    head = f"{len(names)} failed" + (f", first {limit} named" if len(names) > limit else "")
+    return ["::notice title=failed tests::" + "; ".join([head] + names[:limit])]
+
+
 def print_timing_annotation(durations: list[tuple[str, float]]) -> None:
     """Printed LAST: the workflow shows only the tail of the log, and a command line it does not show is no annotation."""
     sys.stderr.flush()
@@ -601,6 +626,7 @@ def main() -> int:
         return 2
 
     failures = []
+    failed_tests: list[tuple[str, str]] = []
     skips: list[tuple[str, str]] = []
     writers: list[tuple[str, list[str]]] = []
     durations: list[tuple[str, float]] = []
@@ -641,6 +667,7 @@ def main() -> int:
             print(f"SUITE_STATUS {relative}: {status}", flush=True)
         if result.returncode or status == "ZERO_TESTS":
             failures.append((relative, result.returncode, status))
+            failed_tests.extend((relative, name) for name in extract_failed_tests(result.stdout))
 
     one_by_one = list(selected)
     if jobs > 1:
@@ -706,7 +733,8 @@ def main() -> int:
             for line in format_success_verdict(len(selected), skips)[1:]:
                 print(line, file=sys.stderr)
         sys.stderr.flush()
-        for line in format_failed_annotation([f[0] for f in failures] + [w[0] for w in writers], os.environ):
+        for line in (format_failed_annotation([f[0] for f in failures] + [w[0] for w in writers], os.environ)
+                     + format_failed_tests_annotation(failed_tests, os.environ)):
             print(line, flush=True)
         print_timing_annotation(durations)
         return 1

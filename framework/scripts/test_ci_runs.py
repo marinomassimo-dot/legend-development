@@ -114,6 +114,13 @@ class FailingTests(unittest.TestCase):
         names = ci_runs.failing_tests(7, "o/r", fetch)
         self.assertEqual(names[:2], ["failed suite: scripts/test_a.py", "failed suite: framework/scripts/test_b.py"])
         self.assertFalse(any("INCOMPLETE" in n for n in names))
+        self.assertIn("more tests may have failed", names[-1])                                   # suites complete, test lines still cut
+        notes = notes + [{"title": "failed tests", "message": "2 failed; test_a.py::A.test_x; test_b.py::B.test_y"}]
+        names = ci_runs.failing_tests(7, "o/r", fetch)
+        self.assertEqual(names[2:4], ["failed test: test_a.py::A.test_x", "failed test: test_b.py::B.test_y"])
+        self.assertIn("assertion lines may be missing", names[-1])
+        notes = [{"title": "failed tests", "message": "101 failed, first 100 named; test_a.py::A.test_x"}]
+        self.assertEqual(ci_runs.failing_tests(7, "o/r", fetch)[-1], "failed tests: 101 failed, first 100 named")
 
     def test_a_red_run_without_a_regression_annotation_says_so(self):
         red = dict(run(5, conclusion="failure"), id=5)

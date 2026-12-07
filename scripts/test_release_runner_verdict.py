@@ -114,6 +114,30 @@ class VerdictFormattingTests(unittest.TestCase):
         self.assertTrue(line.startswith("::notice title=failed suites::14 failed; "))
         self.assertTrue(all(name in line for name in failed))
 
+    def test_every_failed_test_is_named_in_one_line_from_real_unittest_output(self) -> None:
+        program = ("import unittest\n"
+                   "class A(unittest.TestCase):\n"
+                   "    def test_fails(self): self.fail('FAIL: not a header')\n"
+                   "    def test_errors(self): raise ValueError('x')\n"
+                   "    def test_passes(self): pass\n"
+                   "    def test_sub(self):\n"
+                   "        for i in (1, 2):\n"
+                   "            with self.subTest(i=i): self.fail('no')\n"
+                   "class B(unittest.TestCase):\n"
+                   "    @classmethod\n"
+                   "    def setUpClass(cls): raise RuntimeError('setup')\n"
+                   "    def test_never(self): pass\n"
+                   "unittest.main()\n")
+        output = subprocess.run([sys.executable, "-c", program], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True).stdout
+        names = runner.extract_failed_tests(output)
+        self.assertEqual(sorted(set(names)), ["A.test_errors", "A.test_fails", "A.test_sub", "B.setUpClass"])
+        pairs = [("scripts/test_a.py", name) for name in names]
+        self.assertEqual(runner.format_failed_tests_annotation(pairs, {}), [])
+        line, = runner.format_failed_tests_annotation(pairs, {"GITHUB_ACTIONS": "true"})
+        self.assertTrue(line.startswith("::notice title=failed tests::4 failed; test_a.py::"))
+        short, = runner.format_failed_tests_annotation(pairs, {"GITHUB_ACTIONS": "true"}, limit=1)
+        self.assertIn("4 failed, first 1 named; ", short)
+
     def test_the_timing_annotation_is_one_line_and_only_inside_actions(self) -> None:
         durations = [("a.py", 1.0), ("b.py", 30.4), ("c.py", 2.5)]
         self.assertEqual(runner.format_timing_annotation(durations, {}), [])

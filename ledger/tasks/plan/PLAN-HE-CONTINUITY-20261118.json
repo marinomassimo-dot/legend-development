@@ -1653,13 +1653,12 @@
     },
     {
      "step": "2026-11-29: recheck and delete files/adv174_negraes_custodian_he/ in the root checkout (sealed, outside git)",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "checkpoint HE-AD section 3 item 2",
      "accepted_at": "2026-11-28T09:52:52Z",
-     "blocker": "Recheck done 2026-11-29T00:03Z (no consumer, digests match); deletion held: ADV said KEEP because the classifier refused the message that would authorise it; folder untouched, operator decides",
-     "no_condition": "waiting on the operator's decision to delete or keep files/adv174_negraes_custodian_he/; then HE deletes only that folder after re-checking the three digests",
-     "updated_at": "2026-11-29T00:04:17Z"
+     "updated_at": "2026-12-07T08:21:50Z",
+     "evidence": "2026-12-07 ADV decision (cross-session message): KEEP the folder, NO deletion made (144 KB, sealed, outside git; the classifier once refused the authorising message and it is not routed around). Step closed without its deletion; reopen only if the operator asks"
     },
     {
      "step": "ADV-315: blind extraction of Mu 2019, Crawford 2010, Palma 2022 calibration rows, then cell-by-cell comparison with the ADV-313 table",
@@ -1849,6 +1848,69 @@
      "accepted_at": "2026-12-07T03:48:28Z",
      "evidence": "commit 063894e66; test_ci_runs 30 OK, test_release_runner_verdict 27 OK; run 3671 reads INCOMPLETE; 3 further failures of test_repurposing_view reproduced and sent to ADV (msg e4c0ee65) with an addendum for the Strategy Lead; no Codex file edited",
      "updated_at": "2026-12-07T03:48:29Z"
+    },
+    {
+     "step": "2026-12-07 Atlas prototype (ranked search + bounded pack) in a new removable folder, measured on T1-T6; adoption is ADV's",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message to he_am 2026-12-07 (Atlas evaluation follow-up); no Codex-owned file edited",
+     "accepted_at": "2026-12-07T04:29:28Z",
+     "evidence": "atlas_eval_20261207/prototype_he/ (frozen 0e42459b6 before the keys); RESULT_ATLAS_PACK_HE_20261207.md; T3 2/2, T4 16 of 16 linked keys, 914 citations unlinked by the loader; no existing file edited; adoption is ADV's",
+     "updated_at": "2026-12-07T04:35:58Z"
+    },
+    {
+     "step": "2026-12-07 AN: publish every failing test name of a red gate run (runner notice + ci_runs), and say when assertion lines are cut",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "CHECKPOINT_HE_20261207_AM section 4.1; ADV launch brief 2026-12-07",
+     "accepted_at": "2026-12-07T05:13:05Z",
+     "evidence": "commit 2720a6c99: test_ci_runs 30 OK, test_release_runner_verdict 28 OK; visible on CI only from the next red run that contains it",
+     "updated_at": "2026-12-07T05:22:47Z"
+    },
+    {
+     "step": "2026-12-07 AN: one restored checkout for test_repository_surface_determinism, fail closed, measured before and after",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "CHECKPOINT_HE_20261207_AM section 4.2; proposal sent to ADV 2026-12-07 (msg d760ff5a)",
+     "accepted_at": "2026-12-07T05:33:38Z",
+     "evidence": "commit 32e21a168: ABBA old 1468/904 s, new 1112/1045 s (modest, load-bound); documented-commands guard fixed in the same commit with identical answers on 7309 documents",
+     "updated_at": "2026-12-07T07:06:11Z"
+    },
+    {
+     "step": "2026-12-07 AN: release gate README check reads one text at a time and tries the marker pattern only where it can start (same verdict)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV request 2026-12-07 for the release-gate step timings; HE recall: need-driven micro-upgrade with measured benefit",
+     "accepted_at": "2026-12-07T08:21:58Z",
+     "evidence": "commit 8c6c01624: 92 gate tests OK; README check 151 to 26 s; whole gate on a saturated machine unchanged near 220 s",
+     "updated_at": "2026-12-07T08:22:53Z"
+    },
+    {
+     "step": "2026-12-07 AO micro-upgrade: stop running git status per worktree where nobody reads the count (task_close, session start, window handoff) and count branch ahead/behind in one git call",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV brief to HE_AO 2026-12-07: propose one need-driven micro-upgrade with a measured benefit",
+     "accepted_at": "2026-12-07T08:58:06Z",
+     "evidence": "commit 87e00812d; 95 tests of the four affected suites pass; ABBA on the live repository: session-start report 13.5/21.5 s to 0.5/0.4 s with identical 174 rows, task_close listings 19.3/21.8 s to under 0.1 s",
+     "updated_at": "2026-12-07T08:58:17Z"
+    },
+    {
+     "step": "2026-12-07 AO second step: diagnose the full swap, read-only, and write checkpoint AO",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "HE own direction pass under the no-idle rule, reported to ADV 2026-12-07",
+     "accepted_at": "2026-12-07T09:07:13Z",
+     "evidence": "CHECKPOINT_HE_20261207_AO.md section 3; 12 orphan browser trees measured, nothing signalled, ADV asked",
+     "updated_at": "2026-12-07T09:07:13Z"
+    },
+    {
+     "step": "2026-12-07 AO third step: the text-provenance comparison of repurposing_view package indexes only the page's own word sequences and reads the corpus one file at a time, with identical output",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "CHECKPOINT_HE_20261207_AN open item 4.2; ADV message 2026-12-07: continue with your own next need-driven step",
+     "accepted_at": "2026-12-07T09:23:02Z",
+     "evidence": "commit 20dcd2903; byte-identical result on 2713 texts; peak 3.38 to 0.27 GB; test_shareable_audit_languages and the two provenance tests of test_repurposing_view pass",
+     "updated_at": "2026-12-07T09:31:20Z"
     }
    ]
   }
@@ -3281,6 +3343,55 @@
    "step_sha256": "2aa0a0bf80eb",
    "reopened_block": false,
    "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T04:29:28Z",
+   "source": "ADV message to he_am 2026-12-07 (Atlas evaluation follow-up); no Codex-owned file edited",
+   "step_sha256": "9e1a6c77d5fa",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T05:13:05Z",
+   "source": "CHECKPOINT_HE_20261207_AM section 4.1; ADV launch brief 2026-12-07",
+   "step_sha256": "f123bd50a866",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T05:33:38Z",
+   "source": "CHECKPOINT_HE_20261207_AM section 4.2; proposal sent to ADV 2026-12-07 (msg d760ff5a)",
+   "step_sha256": "ea496297a573",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T08:21:58Z",
+   "source": "ADV request 2026-12-07 for the release-gate step timings; HE recall: need-driven micro-upgrade with measured benefit",
+   "step_sha256": "942e45457c36",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T08:58:06Z",
+   "source": "ADV brief to HE_AO 2026-12-07: propose one need-driven micro-upgrade with a measured benefit",
+   "step_sha256": "8d6550f5adb9",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T09:07:13Z",
+   "source": "HE own direction pass under the no-idle rule, reported to ADV 2026-12-07",
+   "step_sha256": "f9b19c47226c",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T09:23:02Z",
+   "source": "CHECKPOINT_HE_20261207_AN open item 4.2; ADV message 2026-12-07: continue with your own next need-driven step",
+   "step_sha256": "b637cd0d5abc",
+   "reopened_block": false,
+   "authorised_by": null
   }
  ],
  "VERIFICATION_EVIDENCE": [
@@ -3326,9 +3437,21 @@
   }
  ],
  "SESSION_BINDING": {
-  "session_id": "4d06af43-380b-4128-aa47-71055565d8e4",
-  "name_at_binding": "he_am_20261207",
-  "bound_at": "2026-12-07T02:36:57Z",
-  "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; HE context 312k, checkpoint AL e3dafb0bc; ADV launched successor he_am_20261207"
+  "session_id": "87af4394-ccec-45fe-a0dd-01060985befc",
+  "name_at_binding": "he_ao_20261207",
+  "bound_at": "2026-12-07T08:46:35Z",
+  "authorised_by": "ADV host 2026-12-07: HE window 969c2770 handed over at checkpoint AN (~240k context); successor he_ao_20261207 verified AN digest and is ready",
+  "previous": {
+   "session_id": "969c2770-bdef-4a74-b7df-65fcf2fd24a4",
+   "name_at_binding": "he_an_20261207",
+   "bound_at": "2026-12-07T05:09:54Z",
+   "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; HE context 324k, checkpoint AM 1483fd92; ADV launched successor he_an_20261207",
+   "previous": {
+    "session_id": "4d06af43-380b-4128-aa47-71055565d8e4",
+    "name_at_binding": "he_am_20261207",
+    "bound_at": "2026-12-07T02:36:57Z",
+    "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; HE context 312k, checkpoint AL e3dafb0bc; ADV launched successor he_am_20261207"
+   }
+  }
  }
 }
