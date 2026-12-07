@@ -13,6 +13,8 @@ python3 framework/scripts/scientific_graph.py search Q230P
 python3 framework/scripts/scientific_graph.py search recall --kind tool
 ```
 
+*Note 2026-12-07: kind-less search crashes until RP-060 (a).* The first two `search` examples above (no `--kind`) stop with `AttributeError: 'list' object has no attribute 'casefold'`, because one record has a list in its status; add `--kind <kind>` as in the last example, or use `open` and `overview`, which work.
+
 Each record shows available source, location, identity, and status. Arrows retain their recorded direction when followed backward. The symbols ! and ≈ denote explicit contrary evidence and qualifications, respectively. These links appear first. Counts by type include entries beyond the display limit. `UNTYPED` denotes a reference between claims. Paths may traverse citations, questions, and hypotheses. Inspect the declared type and source before interpreting a relationship biologically. Check whether entries reuse the same experiment before treating them as independent evidence. Graph proximity and the number of paths describe graph structure. Open the source for experimental conditions and contrary evidence. Missing information remains unknown.
 
 Science and SCI_CODEX can start with a question and a subset of relevant findings. When making a decision or synthesis, open the complete records, including negative findings and conditions for reopening. For an independent first reading, record observations from the source before opening the graph. Use the model and full registers for a wider audit. The `registry_records.py get` command retrieves records from the checkout when the graph is unavailable.
