@@ -1376,30 +1376,36 @@
   }
  ],
  "SESSION_BINDING": {
-  "session_id": "d2fa4f2b-6f60-4776-9abc-93aee8de5cc3",
-  "name_at_binding": "it_51_20261207",
-  "bound_at": "2026-12-07T12:01:18Z",
-  "authorised_by": "ADV host 2026-12-07: IT window d81b58d8 handed over at checkpoint 50 (260k context); successor it_51_20261207 verified checkpoint digest and branch head 57201e657",
+  "session_id": "7676cafd-7d33-4b5a-9453-62c168cb4824",
+  "name_at_binding": "it_52_20261207",
+  "bound_at": "2026-12-07T13:11:26Z",
+  "authorised_by": "ADV host 2026-12-07: IT window d2fa4f2b (it_51) stopped while blocked on a human permission prompt since 12:11Z; successor it_52_20261207 verified checkpoint 50 digest and branch head 1e9969e98",
   "previous": {
-   "session_id": "d81b58d8-0289-404e-93d7-8f75a7b4d559",
-   "name_at_binding": "it_50_20261207",
-   "bound_at": "2026-12-07T11:20:55Z",
-   "authorised_by": "ADV host 2026-12-07: IT window a51ac7e6 handed over at checkpoint 49 (254k context); successor it_50_20261207 verified the checkpoint digest and branch head",
+   "session_id": "d2fa4f2b-6f60-4776-9abc-93aee8de5cc3",
+   "name_at_binding": "it_51_20261207",
+   "bound_at": "2026-12-07T12:01:18Z",
+   "authorised_by": "ADV host 2026-12-07: IT window d81b58d8 handed over at checkpoint 50 (260k context); successor it_51_20261207 verified checkpoint digest and branch head 57201e657",
    "previous": {
-    "session_id": "a51ac7e6-fb5a-4c10-b2b0-a20972b64fe3",
-    "name_at_binding": "it_49_20261207",
-    "bound_at": "2026-12-07T07:55:18Z",
-    "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; IT context 246k, checkpoint 48 (sha 6e9687ec); ADV launched successor it_49_20261207",
+    "session_id": "d81b58d8-0289-404e-93d7-8f75a7b4d559",
+    "name_at_binding": "it_50_20261207",
+    "bound_at": "2026-12-07T11:20:55Z",
+    "authorised_by": "ADV host 2026-12-07: IT window a51ac7e6 handed over at checkpoint 49 (254k context); successor it_50_20261207 verified the checkpoint digest and branch head",
     "previous": {
-     "session_id": "69251c88-c7ac-44f9-a05e-f79d560281bf",
-     "name_at_binding": "it_48_20261207",
-     "bound_at": "2026-12-07T04:19:37Z",
-     "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; IT context 277k, checkpoint 47 (sha 15232d9b); ADV launched successor it_48_20261207",
+     "session_id": "a51ac7e6-fb5a-4c10-b2b0-a20972b64fe3",
+     "name_at_binding": "it_49_20261207",
+     "bound_at": "2026-12-07T07:55:18Z",
+     "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; IT context 246k, checkpoint 48 (sha 6e9687ec); ADV launched successor it_49_20261207",
      "previous": {
-      "session_id": "0dc581ca-9084-4331-814b-90cfef75c76d",
-      "name_at_binding": "it_47_20261206",
-      "bound_at": "2026-12-06T19:02:15Z",
-      "authorised_by": "operator chat message to ADV 2026-12-06 evening: nothing is reserved to the operator, ADV is authorised to do everything; old IT window c59505c5 is done and offline"
+      "session_id": "69251c88-c7ac-44f9-a05e-f79d560281bf",
+      "name_at_binding": "it_48_20261207",
+      "bound_at": "2026-12-07T04:19:37Z",
+      "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; IT context 277k, checkpoint 47 (sha 15232d9b); ADV launched successor it_48_20261207",
+      "previous": {
+       "session_id": "0dc581ca-9084-4331-814b-90cfef75c76d",
+       "name_at_binding": "it_47_20261206",
+       "bound_at": "2026-12-06T19:02:15Z",
+       "authorised_by": "operator chat message to ADV 2026-12-06 evening: nothing is reserved to the operator, ADV is authorised to do everything; old IT window c59505c5 is done and offline"
+      }
      }
     }
    }
