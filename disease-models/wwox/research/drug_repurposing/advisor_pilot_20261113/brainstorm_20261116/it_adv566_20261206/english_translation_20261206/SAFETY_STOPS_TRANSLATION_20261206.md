@@ -9,6 +9,8 @@ Standing rule: a classifier or safeguard refusal is recorded, never retried and 
 
 | tr3 p03, p04 | paper registry, second round (`tr3_paper`, lines still Italian after wave 4) | `sci_r2b_paper_20261207` (7ede4511, ADV-580) | Window stopped by a safety classifier after both chunk inputs were displayed; no output, validator not run, no retry (stop note `tr3_paper/SCI_7ede4511_safety_stop.txt`). | Not retried or worked around; `p03.claimed` and `p04.claimed` stay in place. These lines stay Italian until the operator decides. |
 
+| tr3 q08 | full-text queue, second round (`tr3_queue`) | `sci_r2c4_queue_20261207` (4ebdf8f0, ADV-580) | Response stopped by a safety classifier while writing the q08 translations; no `q08.new.json` or `q08.ops.json`; note in `tr3_queue/q08.report.txt`; q07 of the same window was delivered. | Not retried or worked around; `q08.claimed` stays in place. q08 lines stay Italian until the operator decides. |
+
 Neither chunk is applied, nor is any partial output used.
 
 ## Consequence
