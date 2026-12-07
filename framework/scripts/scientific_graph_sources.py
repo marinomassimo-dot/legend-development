@@ -270,7 +270,7 @@ def frontiers(g, path, body):
         for e in json.loads(body)["entries"]:
             nid = "need:" + e["need"]
             g.node(nid, "research need", e["question"], path, anchor=e["need"],
-                   status=e.get("window_state", ""), details={k: e[k] for k in
+                   status=" · ".join(w["state"] for w in e.get("window_state") or []), details={k: e[k] for k in
                    ("would_change", "window_state", "data", "feasibility", "date") if k in e})
             for c in e["cards"]:
                 g.link(nid, "card:" + c, "candidate for question", path)

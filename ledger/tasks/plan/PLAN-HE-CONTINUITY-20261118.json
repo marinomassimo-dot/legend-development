@@ -2038,10 +2038,26 @@
     },
     {
      "step": "2026-12-07 privacy stage 4.3: described-individual words (sibling and child included) beside a reference allele as REVIEW",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07, ADV-594 item 3",
-     "accepted_at": "2026-12-07T15:34:11Z"
+     "accepted_at": "2026-12-07T15:34:11Z",
+     "evidence": "fa80724f0 on main, gate PASS: tree BLOCK 0, 142 new REVIEW lines (101 no study near, 41 with), lost 0; blind with allele 10 BLOCK + 18 REVIEW of 35, not-linked 0 of 30; 4.2 guard gaps repaired",
+     "updated_at": "2026-12-07T17:31:49Z"
+    },
+    {
+     "step": "2026-12-07 gate speed step: before/after timings on the same machine state, identical findings (diff of the REVIEW list), no rule loosened",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV approval 2026-12-07 after stage 4.2",
+     "accepted_at": "2026-12-07T17:31:49Z"
+    },
+    {
+     "step": "2026-12-07 RP-060: fix the kind-less graph search crash with its test; one factual sentence in CONTRIBUTING.md; remove the dated note in the graph manual",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "portfolio RP-060, relayed by IT 2026-12-07",
+     "accepted_at": "2026-12-07T17:49:39Z"
     }
    ]
   }
@@ -3626,6 +3642,20 @@
    "at": "2026-12-07T15:34:11Z",
    "source": "ADV message 2026-12-07, ADV-594 item 3",
    "step_sha256": "bee933d9de6b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:31:49Z",
+   "source": "ADV approval 2026-12-07 after stage 4.2",
+   "step_sha256": "dd09518506ec",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:49:39Z",
+   "source": "portfolio RP-060, relayed by IT 2026-12-07",
+   "step_sha256": "1b0f375869cc",
    "reopened_block": false,
    "authorised_by": null
   }
