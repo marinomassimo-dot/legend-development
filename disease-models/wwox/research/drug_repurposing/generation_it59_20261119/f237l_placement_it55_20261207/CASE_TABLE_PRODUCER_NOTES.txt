@@ -1,0 +1,38 @@
+f237l_producer notes (2026-12-07). Held files only; no web; no repo edits. No predicted stability values used.
+
+FILES SEARCHED (grep -l 'homozyg' over analysis/, research/fulltext_dossiers/, research/deepdive_manifests/; read relevant passages only)
+analysis: oliver2023_table1_independent_reconstruction_20260921, oliver2023_tableS1_and_q230p_cohort_map_20260923, q230p_survival_paradox_20260921, q230p_person_count_reconciliation_20260923 (grep), johannsen2018_fulltext_q230p_revival_20260923 (grep), johannsen2018_acquisition_and_body_20260922 (grep), human_genotype_and_claim025_wave1b_20260921, ft116_cohort_triage_20260921, hypomorph_threshold_premise_audit_20260921 (mouse only), nascimento_accession_and_g372r_20260922, model_horizon_and_p47t_platform_20260922 (mouse/P47T knock-in), l239r_intraallelic_comparator_20260921, wwox_missense_stability_census_20260922, missense_splice_reclassification_risk_20260921, woree_therapeutic_class_census_20260921 (grep).
+dossiers: PMID35712340, 39507621, 40083435, 41153369, 41835067, 42092735, 24369382, 32214227, 26499798, 35792847, 36779245, 30356099, 33916893, 29808465, 39416860, 40183601, 41124647, 27495153, 40183510 (grep), 16152610 (grep).
+deepdive_manifests: grep -l only (JSON locator files; not opened; dossiers used instead).
+Source of row 1: ADV-560_result.md section 1, copied; paper not read.
+
+TABULATED: 25 rows (see tsv). Unit is an individual or a stated family/pair.
+
+EXCLUDED CASES SEEN (non-exhaustive lower bound; overlaps between cohorts unresolved, so counts are approximate)
+- homozygous nonsense: about 10 (Elsaadany W44* pair 2; Piard R264* sibling pair 2; FT116 R264* 1; Abdel-Salam R54* 1; Al Baradie R54* 3; Henry nonsense 1)
+- homozygous frameshift: 1 (c.33del, PMID 36937954 dossier line 13)
+- homozygous splice / deep intronic: 3 (Al Baradie c.606-1G>A 2 sibs; Henry c.107+119C>G 1)
+- homozygous deletion: about 3 (Oliver exon 5 deletion pt; exon-6 deletion case; Piard P10 contiguous deletion)
+- compound heterozygous: about 19 (Peking 12 children, all compound het; Q230P compound hets about 7: Oliver pt 1, Weisz-Hubshman 2, Piard frameshift and [K200E;T358I]/Q230P, Banne French/Yemenite rows partly overlapping)
+- Oliver Table 1 also has 15 missense/missense patients in total; only Patients 2 and 5 are named in held passages; other 13 not tabulated (their alleles are not in any held passage I read).
+TOTAL EXCLUDED approx 36 (lower bound, overlaps possible).
+
+MENTIONS OF HOMOZYGOUS MISSENSE CASES NOT TABULATED, AND WHY
+- Banne 2021 Q230P homozygous Moroccan and Iranian rows (PMID 33916893 dossier line 124): census-level, no per-patient data; probably the same people as Piard rows (Piard pt #20 Moroccan, pt #7 Iran) and as Q230P-PIARD-P20/-b; overlap unresolved (q230p_survival_paradox F-ζ).
+- Serin 2018 (PMID 30094525) homozygous L239R: queued, unread (per PMID41835067 dossier), no held data.
+- Hengel 2020 TR08 G372R: same family as Mallaret family 2, not a separate case.
+- Mallaret 2014 per-individual ages, onset, ID grade: dossier says detail lives in Gribaa 2007 (PMID 17470496, unread); so NOT_STATED / GROUP_ONLY.
+- Johannsen 2018 per-patient age and onset: held only through the Banne census table (secondary); the primary body was read by earlier readers, but its patient-level age/onset text was not in the passages I opened.
+- Weisz-Hubshman 2019: contains zero Q230P homozygotes (compound het with c.517-2A>G); excluded.
+- PMID 16152610 S329F: somatic tumour missense, called homozygous; not a germline case; excluded.
+- PMID 40590574 ELOVL1: different gene.
+- Mouse homozygotes (Wwox gt/gt, P47T knock-in): not human; excluded.
+- Hengel and others' phenotype columns omit epilepsy; not inferred.
+
+FLAGS
+- Row Q230P-ALBARADIE-F6: dossier table header says homozygous, the dossier line 55 says 'compound heterozygous'; the same file notes an affected brother who is Q230P heterozygous only. Zygosity unresolved; treat with caution.
+- Row T12M: homozygosity not confirmed (no parental genotypes); non-consanguineous.
+- Row L239R-SERCE and L239R-SUNNETCI-49 may be the same child (dossier says identity not excluded); L239R-YIGIT may be the sibling of #50 per dossier; L239R counts must not be summed blindly.
+- Rows I136V, A141T, P252A/P282A are non-DEE or non-neurological homozygous missense (included because they are held human homozygous missense cases).
+- Q230P-OLI-P5 may re-report an earlier Q230P family; Q230P-PIARD-* and Banne Table S1 homozygous rows may overlap each other and Oliver.
+- age_at_report for Johannsen pair is GROUP_ONLY (12 y and 10 y, pair, census endpoint, not assigned).
