@@ -270,7 +270,7 @@
 - **Safety/BLOCK 1**: JAK inhibitors CNS/pediatric = rischio immunosoppressione/infezioni; qualunque ipotesi repurposing resta **flagged** finché non esiste bridge neuro-WWOX specifico.
 - **Interconnections**: [[discovery_ledger_current#DL-MECH-012 — WWOX is a *brake* on inflammatory signalling: its loss de-represses microgliosis/astrogliosis and the cytokine cascade (Aldaz axis, multi-tissue)|DL-MECH-012]]
 - **Dated note 2026-11-25 (ADV-265, `CC-20261125-ORCHESTRATOR-ADV265-WORDING-01`, `BATCH_20261125_002`; the source statements blind-checked 2026-11-25, the ADV-231 and ADV-249 pointers not):** the interaction primary (PMID 30154439) was read in part (above); in vivo arms all Wwox-overexpression xenografts; ADV-231 found no neural STAT3-target echo where measurable; the lead's own primary (PMID 42275215) is still unread (publisher 403, no receipt, ADV-249).
-- **Aggiornamento 2026-11-25 (second blind check, `CC-20261125-ORCHESTRATOR-BATCH1-HELDBACK-01`, BATCH_20261125_003; hypothesis level):** in Figures 3 and 4 of the interaction primary the experiments are in transfected 293T cells (Fig 3a, 4a, 4c, 4e) and, by endogenous co-IP, in MCF-10A, MCF-7 and T47D breast lines (Fig 3b, 4b; Fig 4f after Wwox siRNA in MCF-7); no neural cell type appears in the held text (Supplementary Fig 5 legends not held).
+- **Update 2026-11-25 (second blind check, `CC-20261125-ORCHESTRATOR-BATCH1-HELDBACK-01`, BATCH_20261125_003; hypothesis level):** in Figures 3 and 4 of the interaction primary the experiments are in transfected 293T cells (Fig 3a, 4a, 4c, 4e) and, by endogenous co-IP, in MCF-10A, MCF-7 and T47D breast lines (Fig 3b, 4b; Fig 4f after Wwox siRNA in MCF-7); no neural cell type appears in the held text (Supplementary Fig 5 legends not held).
 
 ### DL-MECH-015 — WWOX/NME2/KAT1/SCD5/oleic-acid axis: ponte immunometabolico verso macrofagi M2
 - **Status**: maturing · **Tag**: INFERENZA/ESPANSIONE · **Fonte**: Liu et al. 2024, *J Immunother Cancer*, PMID 39500530 / PMCID PMC11552608, "WWOX tuning of oleic acid signaling orchestrates immunosuppressive macrophage polarization and sensitizes hepatocellular carcinoma to immunotherapy" (🔴 **source note corrected by `CC-20261019-SCIENTIST-A-LIPID-02`:** no receipt and no PAPER record existed for this PMID before 2026-10-19 (CORPUS-STUB-015, not_processed); the first full-text reading is `FTR-20261019-39500530-01`, complete, 22 locators. What it measured: WWOX knockdown or overexpression in four human HCC lines, in conditioned medium, about 1.3-fold more oleic acid with knockdown and 0.6 to 0.8-fold with overexpression, by ELISA and one untargeted metabolomics run, n = 5 versus 5; no germline loss, no neural cell, no tissue or serum lipid measurement; the oleate dose used on macrophages is not stated; the PD-1 resistance arm is confounded with 2.6-fold faster shWWOX tumour growth; the macrophage-depletion arms are all under anti-PD-1; the SCD inhibitor is dual SCD1/5 and was tested in Huh7 models with no shWWOX arm. Human SCD5 has no mouse or rat orthologue in Ensembl (REST query 2026-10-19), so the SCD5 arm of the minimal experiment needs human cells, not a Wwox-null mouse.)
@@ -453,7 +453,7 @@ current state. A new row is appended there; a new lead is appended here.
 
 ### Update DL-MOL-006 — Zfra dopo full text Lee 2017
 - **Status:** resta open/flagged · **Belief:** basso-medio → basso per trasferimento terapeutico.
-- **Nuovo dato:** Zfra4–10 improves memory/reduces aggregates in 3×Tg-AD with small numbers and inconsistent reporting; peptide not detected in the brain, cross-links/accelerates non-selective protein degradation and fails if started later.
+- **New datum:** Zfra4–10 improves memory/reduces aggregates in 3×Tg-AD with small numbers and inconsistent reporting; peptide not detected in the brain, cross-links/accelerates non-selective protein degradation and fails if started later.
 - **Safety:** possible reduction of residual WWOX + unknown target/off-target. It does not rise to Layer 9; only a probe with proteomics/LC-MS and isogenic controls.
 
 ### Lead molecole parcheggiati
@@ -576,7 +576,7 @@ current state. A new row is appended there; a new lead is appended here.
   - **Sixth abstract-vs-Results instance in this literature:** the abstract says the knockdown induces oedema *"with similarities to conditions observed in human breast cancer"*, while the Discussion closes with *"further studies are required to determine whether the present zebrafish edema was derived from carcinogenic processes."*
   - ✅ **What remains, and it is the part that counts:** **the platform**, exactly as this lead had already identified it at point (3). Morphant + oedema/morphometry readout + ratiometric Ca²⁺ imaging + a working rescue arm = a ready in vivo rig in which to inject a human allele of the reference genotype class. The experiment already written below **does not change and goes up in relative priority**, because it is the only way to make this system say something that today it does not say.
   - **Consequence for `TX-007` / `TX-003`:** **do not cite this work in an argument about packaging or construct scope.** Full-length WWOX already fits in an AAV; a weak fish datum with no comparator must not buy a truncation that discards domains of untested necessity — all the more so since the rescuing species **lacks the NLS**.
-  - **Statement causale, riscritto:** `wwox_loss —altera (qualitativamente, peri-edema, non-cerebrale)→ Ca²⁺_dynamics` holds as a description; `SDR_domain_alone —sufficient_to_rescue→ edema_phenotype` **is downgraded to an untested assertion of the authors**.
+  - **Causal statement, rewritten:** `wwox_loss —altera (qualitativamente, peri-edema, non-cerebrale)→ Ca²⁺_dynamics` holds as a description; `SDR_domain_alone —sufficient_to_rescue→ edema_phenotype` **is downgraded to an untested assertion of the authors**.
   - 🔵 **Dated note 2026-12-06 (ADV-566 triage, IT; complete read `FTR-20261206-25649963-01`, 4 of 4 figure images inspected; no change of status or belief, which stays low).** Figure 2E, the morphometry panel (body length and eye size) that carries the rescue comparison, labels its groups WT, Control, Phenotype and Rescue and does not say which reagent (translation-blocking morpholino, siRNA or pooled) the Phenotype and Rescue embryos received; rescue is quantified by morphometry only, with no rescue edema rate. Figure 4 is one still image per condition with an unnumbered colour bar, so no Ca2+ rate can be read from it. What stays open: the start codon or tag of the rescue fragment (the Methods name the ADH-domain region three times and nothing says full-length RNA was used) and any protein-level check of knockdown or rescue.
 
 ### DL-MECH-022 — Genotype-phenotype positioning: the reference genotype lies between the pure null (WOREE) and the hypomorph (SCAR12)
@@ -645,7 +645,7 @@ current state. A new row is appended there; a new lead is appended here.
 - **Status**: open · **Tag**: DATO (rat) + INFERENZA (transfer to the reference genotype)
 - **Fonte**: Suzuki H et al. 2009, *Genes Brain Behav* 8(7):650-60 (PMID 19500159, [DOI](https://doi.org/10.1111/j.1601-183X.2009.00502.x)) — **abstract PubMed, full-text paywalled**; corroborated by the full text of Tochigi Y et al. 2019, *Int J Mol Sci* 20(14):3596 (PMID 31340538, PMC6678113, [DOI](https://doi.org/10.3390/ijms20143596))
 - **Finding (DATO)**: the *lde/lde* rat carries a **13 bp deletion in exon 9 of Wwox** (`c.1190_1202del`, frameshift `p.Leu371Thrfs*53`). Western blot: **mutant mRNA present, protein undetectable** in testis and hippocampus (only a very faint band at 46.2 kDa, unstable mutant). Phenotype: dwarfism, postnatal lethality, male hypogonadism, **vacuoles in hippocampus and amygdala**, and **audiogenic seizures in 95% of the animals** (wild running → tonic-clonic convulsions), with EEG showing interictal spikes, fast waves during wild running and spike bursts in the clonic phase. Wwox is expressed in the CNS.
-- **Dato aggiuntivo da Tochigi 2019 (DATO)**: the **`+/lde` heterozygote expresses about half the protein**, with a band of normal molecular weight.
+- **Additional datum from Tochigi 2019 (DATO)**: the **`+/lde` heterozygote expresses about half the protein**, with a band of normal molecular weight.
 - **Disease relevance / implication**: **it is the genotypically closest model to the acceptor-site allele of the reference genotype that exists.** the acceptor-site allele hits the exon 9 acceptor; *lde* is an intra-exonic deletion of the same exon. Different molecular events, **same exon and same protein outcome: no functional protein**. This (a) **independently corroborates** that the splice-null side of the reference genotype is null-like at the protein level — until now it was an in-silico prediction (SpliceAI/MaxEntScan); (b) provides a **living model with a WWOX-dependent epileptic phenotype** on which to test levers; (c) the **audiogenic** epilepsy and the hippocampus/amygdala vacuoles are a concrete network phenotype, not an abstraction.
 - **Belief**: high on the datum (WB + genetic mapping), medium-high on the transfer (different species; the reference class is null/missense while the rat is biallelic null → the rat models the *splice-null side*, **not** the missense allele).
 - **Esperimento**: express human `WWOX-Q230P` in the *lde/lde* background → partial or absent rescue? It would be the first in vivo functional test of the missense allele of the reference genotype, on the genetic background that models the splice-null side.
@@ -656,7 +656,7 @@ current state. A new row is appended there; a new lead is appended here.
 - **Status**: open · **Tag**: DATO (rat) + INFERENZA (nature of the defect) + IPOTESI (reversibility)
 - **Fonte**: Tochigi Y et al. 2019, *Int J Mol Sci* (PMID 31340538, PMC6678113) — **full text letto integralmente**
 - **Finding (DATO)**, cerebral cortex, PND 5/10/15/21:
-  - **Number of neurons, cortical thickness and distribution per layer: NESSUNA difference** compared with wild-type. Wwox is not needed for neuronal proliferation or migration.
+  - **Number of neurons, cortical thickness and distribution per layer: NO difference** compared with wild-type. Wwox is not needed for neuronal proliferation or migration.
   - **MAP2 significantly reduced at all ages** → **impaired neurite outgrowth**, with neurons present.
   - **MBP and CNPase severely reduced (PND 5-21)**; **mature oligodendrocytes (APC/CC1) reduced (PND 15-21)**, both in cortex and corpus callosum.
   - Astrocytes (GFAP) and microglia (Iba1) reduced. **Wwox is expressed in neurons, astrocytes and oligodendrocytes, but NOT in microglia** (first report in oligodendrocytes) → the microglial decrease is probably secondary.
@@ -978,7 +978,7 @@ current state. A new row is appended there; a new lead is appended here.
 ### DL-BIO-009 — Human metabolism in WWOX deficiency is, as far as measured, **normal**. The mouse model does not transfer.
 - **Status**: open · **Tag**: DATO (two primary sources, 3 patients, with normal blood and urine screening; one secondary normal MRS; one primary MRS in the opposite direction — count corrected 2026-10-27, `research/locator_audits/2026-10-27_hypcurrent_independent_verification.md`; the previous wording «convergence of 4 human sources» was not supported) — **partially closes [[discovery_ledger_current#DL-BIO-006 — circRNA KIRKOS + exosomal WWOX mRNA as a liquid readout of the locus|DL-BIO-006]]**
 - **Fonti**: Shaukat 2018 (both patients: **lactate, ammonium, acylcarnitines, uric acid, homocysteine, plasma amino acids, urinary organic acids, transferrin isoforms — all normal**) · Abdel-Salam 2014 (one genotyped child, II:4: metabolic screening on blood and urine normal; the paper reports no muscle biopsy and no mitochondrial study — «muscle biopsy included» was NOT_IN_SOURCE, corrected 2026-10-27) · Battaglia 2023 (MRS normal in Johannsen's patient 1: secondary report of a narrative review, primary not read, not independent) · Davids 2019 (MRS: cerebral lactate "extremely low", non-essential amino acids reduced — **the only outlier, in a patient with a second confounding variant in HSPG2**).
-- **Contro**: topo Wwox-KO → **ipoglicemia letale, lattato sierico aumentato, morte a 3-4 settimane** (Abu-Remaileh 2014); organoidi cerebrali umani WWOX-KO → **OXPHOS ridotta, glicolisi aumentata** a livello trascrittomico (Steinberg 2021).
+- **Against**: topo Wwox-KO → **ipoglicemia letale, lattato sierico aumentato, morte a 3-4 settimane** (Abu-Remaileh 2014); organoidi cerebrali umani WWOX-KO → **OXPHOS ridotta, glicolisi aumentata** a livello trascrittomico (Steinberg 2021).
 - **Honest synthesis**: the metabolic phenotype is **robust in the mouse and in the cellular model, but does not manifest as a measurable biochemical abnormality in human patients.** The two things are not necessarily in contradiction — a *neuronal* bioenergetic defect can exist without altering systemic metabolism or peripheral lactate — but **it means that today we have no usable metabolic biomarker in the reference genotype**, neither peripheral nor imaging.
 - **Operational consequences**:
   1. [[discovery_ledger_current#DL-BIO-005 — Pannello funzionale WWOX–HIF1α/GLUT1/PKM2 + alanina|DL-BIO-005]] (lactate) remains **downgraded**; the downgrading is now supported by two primary sources (3 patients, normal blood and urine screenings), not by one; the MRS picture is one secondary normal case and one primary case in the opposite direction.
@@ -1023,7 +1023,7 @@ current state. A new row is appended there; a new lead is appended here.
 - **Why it is a noisy proxy, with our own evidence:**
   1. **A "missense" can be functionally null.** Johannsen 2018: **Q230P** → normal transcript, **absent protein** ([[discovery_ledger_current#🎯 DL-MECH-034 — The Warburg phenotype is confirmed **in human neural tissue**: it closes the gap that weakened the ketogenic hypothesis|DL-MECH-034]]). Syntactically missense; functionally amorphic.
   2. **A "missense" can retain the protein and lose only one function.** Mallaret 2014: **P47T** → protein at **normal** levels, PPxY binding **abolished**, **mild** phenotype.
-  3. **Lo stesso residuo, due sostituzioni, due classi cliniche.** **P47T** → SCAR12 lieve; **P47R** → WWOX-DEE severo. Identica posizione, identica etichetta "missense".
+  3. **The same residue, two substitutions, two clinical classes.** **P47T** → SCAR12 lieve; **P47R** → WWOX-DEE severo. Identica posizione, identica etichetta "missense".
   4. **A "null" can be leaky.** Partial aberrant splicing, read-through, alternative isoforms: the note by Davids 2019 documents the **compensatory overexpression of a short isoform** lacking the SDR domain — abundance without function.
   → Inside the "missense" label **at least three distinct mechanisms** coexist (normal protein/lost function · absent protein · reduced protein/partial function). The label does not distinguish them.
 - **Statistical consequence (INFERENZA, and not a technicality)**: the misclassification here is plausibly **non-differential** with respect to the outcome → its expected effect is to **dilute** the true difference between the classes toward the null. That is: the `p = .0085` of Oliver could be an **underestimate** of the real separation between *"residual function present"* and *"absent"*. **The true biological variable is residual function; null/missense is only its shadow.** This cuts in both directions and favours no prognosis.
@@ -1053,7 +1053,7 @@ The reservation on CLAIM 031 ("the advantage of the ≥1 missense class may not 
 
 ### 🔴 DL-MECH-045 — Exon 9 is **the last exon**: the acceptor-site allele of the reference genotype is not a "silent null", but probably produces an **unstable truncated protein**
 - **Status**: open · **Tag**: strong INFERENZA (splicing/NMD rules applied to verified data) — **not** DATO
-- **Fatti verificati**:
+- **Verified facts**:
   1. **WWOX has nine exons** (Shaukat 2018, PMID 30361190: *"contains nine exons"*). Therefore **exon 9 is the last**.
   2. The acceptor-site allele `c.1057-2A>G` destroys the **invariant AG dinucleotide** of the acceptor of intron 8 → exon 9. `c.1057` corresponds to **codon 353**: exon 9 encodes the last ~62 amino acids (C-terminal of the SDR domain).
   3. In-silico prediction already on the registry: **SpliceAI DS_AL 0.96** (acceptor loss) + **DS_AG 0.64** (cryptic site at +8); **MaxEntScan Δ −7.95**.
@@ -1457,7 +1457,7 @@ A molecular glue that re-buries a degron is a possibility **conditional** on val
 - **Statement:** `co-espressione WWOX/LINC01137/MIR186 + archi predetti —non dimostra→ feedback ceRNA/triplex causale`.
 - **DATO:** WWOX-OE is associated with higher LINC01137, UPF1 and ZC3H12A and relatively lower MIR186 in three BLCA lines; qPCR corroborates the expression associations.
 - **NON DATO:** no miRNA reporter, AGO-RIP, LINC01137–miR-186 binding, perturbation/rescue, UPF1 ChIP or triplex assay. TargetScan, RNAhybrid, GTRD and ncFANs produce hypotheses, they do not close the arcs.
-- **Rischio strutturale:** the three lines are treated as biological replicates; 10-fold CV on 18 profiles, feature selection and data-derived validation, multiple cutpoints and absence of multivariate Cox. The headline prognostic signals do not replicate consistently between GSE31684 and TCGA-BLCA.
+- **Structural risk:** the three lines are treated as biological replicates; 10-fold CV on 18 profiles, feature selection and data-derived validation, multiple cutpoints and absence of multivariate Cox. The headline prognostic signals do not replicate consistently between GSE31684 and TCGA-BLCA.
 - **Belief:** high that the paper supports a contextual WWOX-OE/RNA association; low on the causal circuit and on prognostic/translational value.
 - **ABC map:** A=`aumento WWOX in linee BLCA` · B=`cambiamenti RNA contestuali` · C=`perturbazioni a coppie + rescue + assay fisici + repliche within-line`.
 - **the reference genotype:** nessun trasferimento diretto. LINC01137/miR-186 non salgono a biomarker o target; UPF1 resta un ponte teorico verso NMD, ma qui non e' collegato a `c.1057-2A>G` o Q230P.
@@ -1493,7 +1493,7 @@ A molecular glue that re-buries a degron is a possibility **conditional** on val
 - **Fonte:** Chu et al. 2022 [corrected 2026-11-25 (IT, from SCI's ADV-276b batch 1; IT checked the held XML: Chu is first author and Chen third; the dossier file name keeps the old label)], PMID 36530994 / PMCID PMC9756969; main text, eight figures, five figures and ten supplementary tables read in full. Dossier: `staging/deepdive_PMID36530994_Chen2022.md`.
 - **Statement:** `outcome migliore nei trattati GG —non dimostra→ efficacia differenziale di ADI-PEG20 per genotipo` without a control comparison and interaction test.
 - **DATO:** in the ADI-PEG20 monotherapy cohort, `GG n=9` associates with OS with adjusted HR `0,420` (`0,180–0,980`; `p=0,045`). The signal is null in the ADI-PEG20+mFOLFOX cohort (`GG n=5`) and in the pooled one (`GG n=14`).
-- **DATO BIOLOGICO:** GG is associated with lower WWOX/ASS1 T/N in resected tissues; shWWOX under CoCl2 increases HIF1A, reduces ASS1 and attenuates Alamar Blue under ADI-PEG20.
+- **BIOLOGICAL DATO:** GG is associated with lower WWOX/ASS1 T/N in resected tissues; shWWOX under CoCl2 increases HIF1A, reduces ASS1 and attenuates Alamar Blue under ADI-PEG20.
 - **NON DATO:** no SNP→WWOX causality, no HIF1A epistasis or ASS1 rescue, no evidence of death/autophagy, no combined TACE/TKI/immunotherapy treatment tested.
 - **Belief:** low on the rs13338697 clinical predictor; medium on the contextual role of WWOX in the HIF1A/ASS1 response under CoCl2; high on the methodological gate.
 - **the reference genotype:** no therapeutic transferability; the oncological strategy of reducing WWOX/ASS1 is opposite to WWOX-LoF rescue.
@@ -1604,7 +1604,7 @@ A molecular glue that re-buries a degron is a possibility **conditional** on val
 - **Status:** `open` → `maturing` · **Tag:** structural/biophysical DATO + assay-design INFERENZA
 - **Certified source:** Rotem-Bamberger et al. 2022, PMID 35716775 / PMCID PMC9293652 / DOI 10.1016/j.jbc.2022.102145; main text, Figure 1–8, Tabelle 1–4 e supplemento S1–S6 letti integralmente. Dossier: `staging/deepdive_PMID35716775_RotemBamberger2022.md`; ricevuta completa `FTR-20260726-35716775-02`.
 - **Correction/refinement:** the old statement `WW2 —stabilizes→ WW1_fold` remains supported but was incomplete. The full chain is `WW2 —pre-orders→ WW1` and, for tandem ligands with compatible geometry, `PPxY1—binds→WW1 → local concentration ↑ → PPxY2—binds weakly→WW2 → affinity ↑`.
-- **Quantificazione:** PY3 on WW1 `K_D 78 ± 10,9 μM`; on WW1–WW2 `30 ± 2,3 μM`. Engineered PY3PY3 on WW1–WW2 `3,1 ± 0,3 μM`, but on isolated WW1 `50 ± 16 μM`: the ~10× increase requires WW2 and is not simple avidity.
+- **Quantification:** PY3 on WW1 `K_D 78 ± 10,9 μM`; on WW1–WW2 `30 ± 2,3 μM`. Engineered PY3PY3 on WW1–WW2 `3,1 ± 0,3 μM`, but on isolated WW1 `50 ± 16 μM`: the ~10× increase requires WW2 and is not simple avidity.
 - **Guardrail:** the clearest direct WW2 effect uses tandem peptides with an engineered short linker. The natural PY1PY2 binds the tandem at `14 ± 2,6 μM` but shows an apparent WW2 affinity of about `1000 μM`, therefore predominantly WW1. `due motivi presenti —non implica automaticamente→ occupazione WW2`.
 - **Belief:** high on WW2→WW1 stabilisation and topology-dependent cooperativity in the fragment; medium on the atomistic parallel pose; low on transfer to full-length WWOX/Q230P.
 - **Interconnections:** [[claim_registry_current#CLAIM 024]] (corroborates and refines) · [[claim_registry_current#CLAIM 028]] (supports partner/context dependence) · [[therapeutic_strategies_current#TX-003 — Pharmacological chaperone / proteostasis modulators (Q230P example)|TX-003]] (assay principle only, not proof for SDR).
@@ -2020,7 +2020,7 @@ number that was presented as a measurement, and one strengthens the mechanism. L
   dopo l'esordio, con lineage pan-GABA + PV/NPY, apoptosi, GABA misurato, patch clamp/EEG e
   glial quantification by number/morphology; timed rescue of Wwox to separate
   primary defect from consequence of seizures/disease.
-- **Impatto sul grafo:** `PAPER 006`/`LIT-006` vanno normalizzati con PMID/PMCID/DOI e uniti
+- **Impact on the graph:** `PAPER 006`/`LIT-006` vanno normalizzati con PMID/PMCID/DOI e uniti
   append-only to the duplicate `CORPUS-STUB-085`; `CLAIM 005` and the GABA meta must preserve
   pan-hippocampal PV versus DG-specific NPY and be stripped of the pharmacological inference
   not supported. Isolated corrections in
@@ -2084,7 +2084,7 @@ number that was presented as a measurement, and one strengthens the mechanism. L
   confondente).
 - **Fonte:** PMID **19936220**, Table 2, Table 3 e Figure 4/6; receipt
   `FTR-20260806-19936220-01`.
-- **DATO — crisi metabolica sistemica a P18:** glucosio 143.5 vs 250.6 mg/dL (`p=0.000131`);
+- **DATO — systemic metabolic crisis at P18:** glucosio 143.5 vs 250.6 mg/dL (`p=0.000131`);
   bicarbonato totale 14.50±3.5 vs 21.67 mEq/L (`p=0.006227`); BUN 37.25 vs 17.67 mg/dL
   (`p=0.01086`); calcium 10.18 vs 11.13 mg/dL (`p=0.000385`); WBC 4.2 vs 9.45 ×10³/µL
   (`n=2/gruppo`, not tested); 3% nucleated erythrocytes in 1 KO of 2. Plus splenic atrophy
@@ -2162,7 +2162,7 @@ number that was presented as a measurement, and one strengthens the mechanism. L
   the conclusion admissible: *"The Wwox epitope bound by the anti-Wwox antibody used in this
   study did not contain the region altered by the lde mutation"*. Verbatim from the authors: *"the
   13-bp deletion in exon 9 of the Wwox gene is a **functional null mutation**"*.
-  **Formulazione corretta:** strutturalmente frameshift C-terminale, funzionalmente null a
+  **Correct formulation:** strutturalmente frameshift C-terminale, funzionalmente null a
   protein level in the two tissues assayed. The two halves travel together.
 - 🔴 **PREMISE: DEFAULT_FROM_TEXTBOOK in the terminal itself:** *"may lead to the aberrant
   conformation of them, **as degenerated by ubiquitin proteasome system**"*. No assay of
@@ -2237,7 +2237,7 @@ number that was presented as a measurement, and one strengthens the mechanism. L
   **17803050**, **no DOI, no PMCID**; ten pages, six figures, three tables and 35
   referenze lette integralmente; receipt `FTR-20260806-17803050-01`, manifest con 32 locator
   verified. Full text obtained by the operator after the refusal of every aggregator.
-- **DATO — Table 2, `n=4` normali e `5` mutanti per sesso:** BUN 12.6 → **40.3** mg/ml (♀,
+- **DATO — Table 2, `n=4` normal and `5` mutants per sex:** BUN 12.6 → **40.3** mg/ml (♀,
   `P<0.05`) and 10.1 → **35.6** (♂, `P<0.01`); creatinine 0.48 → **0.64** (♀, `P<0.01`) and 0.45 →
   **0.58** (♂, `P<0.01`); inorganic phosphate significant only in females. **Glucose,
   calcium, Na⁺, K⁺, Cl⁻ and triglycerides: all not significant.**
@@ -2759,7 +2759,7 @@ by me in the very line that was teaching that boundary.
 
 ### 🔴 DL-META-091 — Johannsen 2018 was never read, and the model rests on it 21 times
 
-> **Allocazione:** 091–093 sono miei (sessione A, 2026-08-10 sera). 084 e 089 restano i buchi
+> **Allocation:** 091–093 sono miei (sessione A, 2026-08-10 sera). 084 e 089 restano i buchi
 > dichiarati in precedenza; 083 è di B.
 
 - **Status:** open · **Tag epistemico:** `DATO` sul censimento, `INFERENZA` su cosa comporta.
@@ -2945,7 +2945,7 @@ the other**, and the only way to know is the figure that nobody has seen.
 
 ### 🔴 DL-MECH-094 — The organoid "Warburg" signature is confounded with the differentiation defect that the paper itself declares in the figure title
 
-> **Allocazione:** 094 è mio (sessione A, 2026-08-10 sera). Vedi `DL-META-091` per l'allocazione
+> **Allocation:** 094 è mio (sessione A, 2026-08-10 sera). Vedi `DL-META-091` per l'allocazione
 > 091–093.
 
 - **Status:** open · **Tag epistemico:** `DATO` sulle due citazioni, `INFERENZA` sul confondimento.
@@ -3769,7 +3769,7 @@ The same reading demonstrates a second, cheaper rule. **Four of this paper's fin
 - **Falsifying experiment:** a primate study under one constant regimen in which neuronal-degeneration incidence does **not** change with dose while infiltrate does; or a matched immunosuppressed-versus-not comparison at a single dose in which infiltrate incidence is unchanged. [2026-10-04, wave 9: PMID 41404412 supplies three such comparisons and in none was infiltrate incidence unchanged (animals with infiltrate 2/3 to 1/3, 3/3 to 2/3, 3/3 to 2/3), while neuron loss fell further; they vary regimen, not dose, so the dose dial is untested and the lead is neither confirmed nor refuted.]
 - **Transfer limit:** cynomolgus macaque; cargoes GBA1, FXN, AP4M1, SMN1, ASPA and EGFP, **none of them WWOX**; promoters from a weak synthetic (UsP) to a CMV-enhancer/CBA; doses 1 × 10^13 – 1.68 × 10^14 vg per animal by lumbar intrathecal or intracisterna-magna routes. **No WWOX construct exists, so no dose in these units transfers to one.** Not medical advice.
 - **Dated note 2026-11-25 (ADV-265, `CC-20261125-ORCHESTRATOR-ADV265-WORDING-01`, `BATCH_20261125_002`; each statement blind-checked 2026-11-25):** the AAV5 intracisterna-magna animals of PMID 41078870 are in Study 2 (Table 1), whose steroid dose halves from day 31; that study is not a constant-regimen dataset, and the entry's own causal statement about constant regimen concerns PMID 36951961 only.
-- **Aggiornamento 2026-11-25 (second blind check, `CC-20261125-ORCHESTRATOR-BATCH1-HELDBACK-01`, BATCH_20261125_003; hypothesis level):** Hudry's Table S1 prints an intrathecal range of 4.8E+12 to 9.2E+13 vg per animal; no intrathecal arm in its Table S2 is below 1.0E+13 (Studies A to D print 1.0 to 6.0 E+13; Study D group 4 prints no dose) and the article text gives about 1 to 6E+13, so the Table S1 bounds match no listed arm. The verifier also saw that Table S1 gives 110 intrathecal animals against 105 dosed animals in the same table (internally inconsistent; not checked further).
+- **Update 2026-11-25 (second blind check, `CC-20261125-ORCHESTRATOR-BATCH1-HELDBACK-01`, BATCH_20261125_003; hypothesis level):** Hudry's Table S1 prints an intrathecal range of 4.8E+12 to 9.2E+13 vg per animal; no intrathecal arm in its Table S2 is below 1.0E+13 (Studies A to D print 1.0 to 6.0 E+13; Study D group 4 prints no dose) and the article text gives about 1 to 6E+13, so the Table S1 bounds match no listed arm. The verifier also saw that Table S1 gives 110 intrathecal animals against 105 dosed animals in the same table (internally inconsistent; not checked further).
 - **Links:** [[paper_registry_current#PAPER 183]] · [[paper_registry_current#PAPER 184]] · [[paper_registry_current#PAPER 185]] · [[paper_registry_current#PAPER 186]] · [[paper_registry_current#PAPER 187]] · [[paper_registry_current#PAPER 188]] · `RL-C-20261003w6` · `DL-METH-118` · `DL-METH-120` · `DIS-031`
 
 ### DL-METH-120 — A nonclinical tolerability statement is not readable without its Methods: read the immunosuppression regimen before carrying the safety sentence
