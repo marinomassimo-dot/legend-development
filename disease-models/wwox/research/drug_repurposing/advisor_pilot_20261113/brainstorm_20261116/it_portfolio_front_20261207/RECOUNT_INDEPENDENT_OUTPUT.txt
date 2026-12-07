@@ -1,0 +1,67 @@
+header ['id', 'theme', 'opportunity', 'decision', 'priority', 'why_now', 'next_action', 'status', 'sources', 'mandate_id', 'resume_when', 'outcome', 'updated_utc'] 13
+{'id': 'RP-001', 'len': 4796, 'lt': 1940, 'ltdate': '2026-12-04', 'ltcnt': 3, 'dn': 1932, 'col': 'outcome', 'decision': 92, 'status': 566, 'next_action': 279, 'resume_when': 952}
+{'id': 'RP-002', 'len': 603, 'lt': 249, 'ltdate': '2026-11-17', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 87, 'status': 492, 'next_action': 245, 'resume_when': 581}
+{'id': 'RP-003', 'len': 3836, 'lt': 2187, 'ltdate': '2026-12-21', 'ltcnt': 1, 'dn': 1623, 'col': 'next_action', 'decision': 83, 'status': 3020, 'next_action': 220, 'resume_when': 3210}
+{'id': 'RP-004', 'len': 2371, 'lt': 1131, 'ltdate': '2026-11-22', 'ltcnt': 2, 'dn': 1127, 'col': 'next_action', 'decision': 90, 'status': 1696, 'next_action': 320, 'resume_when': 1939}
+{'id': 'RP-005', 'len': 16620, 'lt': 15923, 'ltdate': '2026-12-06', 'ltcnt': 1, 'dn': 15683, 'col': 'next_action', 'decision': 74, 'status': 16167, 'next_action': 234, 'resume_when': 16332}
+{'id': 'RP-006', 'len': 1029, 'lt': 230, 'ltdate': '2026-11-17', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 92, 'status': 510, 'next_action': 226, 'resume_when': 711}
+{'id': 'RP-007', 'len': 1138, 'lt': 215, 'ltdate': '2026-11-17', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 72, 'status': 452, 'next_action': 211, 'resume_when': 799}
+{'id': 'RP-008', 'len': 6534, 'lt': 5534, 'ltdate': '2026-12-05', 'ltcnt': 2, 'dn': 5530, 'col': 'outcome', 'decision': 134, 'status': 2451, 'next_action': 407, 'resume_when': 2844}
+{'id': 'RP-009', 'len': 643, 'lt': 248, 'ltdate': '2026-11-17', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 103, 'status': 486, 'next_action': 244, 'resume_when': 621}
+{'id': 'RP-010', 'len': 2258, 'lt': 413, 'ltdate': '2026-11-21', 'ltcnt': 2, 'dn': 409, 'col': 'next_action', 'decision': 88, 'status': 1421, 'next_action': 215, 'resume_when': 1737}
+{'id': 'RP-011', 'len': 3509, 'lt': 342, 'ltdate': '2026-11-22', 'ltcnt': 4, 'dn': 338, 'col': 'next_action', 'decision': 98, 'status': 1408, 'next_action': 214, 'resume_when': 1565}
+{'id': 'RP-012', 'len': 2879, 'lt': 2071, 'ltdate': '2026-11-22', 'ltcnt': 2, 'dn': 2067, 'col': 'next_action', 'decision': 107, 'status': 2612, 'next_action': 259, 'resume_when': 2717}
+{'id': 'RP-013', 'len': 4475, 'lt': 980, 'ltdate': '2026-11-23', 'ltcnt': 2, 'dn': 976, 'col': 'next_action', 'decision': 87, 'status': 1396, 'next_action': 244, 'resume_when': 1548}
+{'id': 'RP-014', 'len': 958, 'lt': 497, 'ltdate': '2026-11-15', 'ltcnt': 3, 'dn': 0, 'col': 'id', 'decision': 82, 'status': 422, 'next_action': 294, 'resume_when': 491}
+{'id': 'RP-015', 'len': 37333, 'lt': 16519, 'ltdate': '2026-12-04', 'ltcnt': 29, 'dn': 1653, 'col': 'next_action', 'decision': 111, 'status': 18890, 'next_action': 261, 'resume_when': 20475}
+{'id': 'RP-016', 'len': 13957, 'lt': 11248, 'ltdate': '2026-12-04', 'ltcnt': 2, 'dn': 594, 'col': 'next_action', 'decision': 99, 'status': 12058, 'next_action': 259, 'resume_when': 13129}
+{'id': 'RP-017', 'len': 34262, 'lt': 28130, 'ltdate': '2026-12-04', 'ltcnt': 7, 'dn': 19560, 'col': 'next_action', 'decision': 109, 'status': 30320, 'next_action': 250, 'resume_when': 31052}
+{'id': 'RP-018', 'len': 12391, 'lt': 11342, 'ltdate': '2026-12-06', 'ltcnt': 1, 'dn': 10783, 'col': 'next_action', 'decision': 107, 'status': 12106, 'next_action': 250, 'resume_when': 12204}
+{'id': 'RP-019', 'len': 26632, 'lt': 9762, 'ltdate': '2026-12-06', 'ltcnt': 18, 'dn': 5762, 'col': 'next_action', 'decision': 109, 'status': 18330, 'next_action': 254, 'resume_when': 18791}
+{'id': 'RP-020', 'len': 3114, 'lt': 509, 'ltdate': '2026-11-22', 'ltcnt': 2, 'dn': 505, 'col': 'next_action', 'decision': 88, 'status': 2135, 'next_action': 234, 'resume_when': 2321}
+{'id': 'RP-021', 'len': 1586, 'lt': 1153, 'ltdate': '2026-11-20', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 136, 'status': 768, 'next_action': 600, 'resume_when': 1134}
+{'id': 'RP-022', 'len': 2426, 'lt': 1647, 'ltdate': '2026-11-15', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 127, 'status': 1156, 'next_action': 870, 'resume_when': 1544}
+{'id': 'RP-023', 'len': 5486, 'lt': 5466, 'ltdate': '2026-12-04', 'ltcnt': 1, 'dn': 1603, 'col': 'next_action', 'decision': 147, 'status': 3803, 'next_action': 1046, 'resume_when': 4140}
+{'id': 'RP-024', 'len': 24541, 'lt': 23467, 'ltdate': '2026-12-05', 'ltcnt': 2, 'dn': 23459, 'col': 'outcome', 'decision': 1414, 'status': 21724, 'next_action': 2203, 'resume_when': 23317}
+{'id': 'RP-025', 'len': 2010, 'lt': 686, 'ltdate': '2026-11-18', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 391, 'status': 1786, 'next_action': 943, 'resume_when': 1988}
+{'id': 'RP-026', 'len': 9296, 'lt': 5982, 'ltdate': '2026-12-28', 'ltcnt': 1, 'dn': 4848, 'col': 'next_action', 'decision': 336, 'status': 8929, 'next_action': 900, 'resume_when': 9274}
+{'id': 'RP-027', 'len': 1648, 'lt': 518, 'ltdate': '2026-11-18', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 346, 'status': 1422, 'next_action': 813, 'resume_when': 1626}
+{'id': 'RP-028', 'len': 2099, 'lt': 2079, 'ltdate': '2026-11-18', 'ltcnt': 1, 'dn': 0, 'col': 'id', 'decision': 324, 'status': 1850, 'next_action': 777, 'resume_when': 2077}
+{'id': 'RP-029', 'len': 2879, 'lt': 2046, 'ltdate': '2026-12-07', 'ltcnt': 3, 'dn': 1562, 'col': 'next_action', 'decision': 165, 'status': 1974, 'next_action': 576, 'resume_when': 2042}
+{'id': 'RP-030', 'len': 2215, 'lt': 2195, 'ltdate': '2026-11-18', 'ltcnt': 1, 'dn': 0, 'col': 'id', 'decision': 413, 'status': 2060, 'next_action': 928, 'resume_when': 2193}
+{'id': 'RP-031', 'len': 6710, 'lt': 1657, 'ltdate': '2026-12-04', 'ltcnt': 8, 'dn': 0, 'col': 'id', 'decision': 315, 'status': 5153, 'next_action': 706, 'resume_when': 5540}
+{'id': 'RP-032', 'len': 1325, 'lt': 1305, 'ltdate': '2026-11-18', 'ltcnt': 1, 'dn': 0, 'col': 'id', 'decision': 317, 'status': 1124, 'next_action': 653, 'resume_when': 1303}
+{'id': 'RP-033', 'len': 18537, 'lt': 17537, 'ltdate': '2026-12-02', 'ltcnt': 1, 'dn': 17207, 'col': 'next_action', 'decision': 272, 'status': 18308, 'next_action': 771, 'resume_when': 18437}
+{'id': 'RP-034', 'len': 2105, 'lt': 2085, 'ltdate': '2026-11-20', 'ltcnt': 1, 'dn': 0, 'col': 'id', 'decision': 455, 'status': 1166, 'next_action': 941, 'resume_when': 1357}
+{'id': 'RP-035', 'len': 1705, 'lt': 430, 'ltdate': '2026-11-21', 'ltcnt': 3, 'dn': 0, 'col': 'id', 'decision': 250, 'status': 848, 'next_action': 761, 'resume_when': 1027}
+{'id': 'RP-036', 'len': 2322, 'lt': 1928, 'ltdate': '2026-12-04', 'ltcnt': 1, 'dn': 1920, 'col': 'outcome', 'decision': 235, 'status': 1445, 'next_action': 905, 'resume_when': 1684}
+{'id': 'RP-037', 'len': 14081, 'lt': 11803, 'ltdate': '2026-12-05', 'ltcnt': 4, 'dn': 11795, 'col': 'outcome', 'decision': 339, 'status': 6133, 'next_action': 1199, 'resume_when': 6936}
+{'id': 'RP-038', 'len': 18968, 'lt': 12014, 'ltdate': '2026-12-06', 'ltcnt': 1, 'dn': 9614, 'col': 'next_action', 'decision': 199, 'status': 16558, 'next_action': 604, 'resume_when': 16887}
+{'id': 'RP-039', 'len': 6088, 'lt': 4293, 'ltdate': '2026-11-28', 'ltcnt': 2, 'dn': 4033, 'col': 'next_action', 'decision': 287, 'status': 4931, 'next_action': 779, 'resume_when': 5294}
+{'id': 'RP-040', 'len': 66625, 'lt': 35905, 'ltdate': '2026-12-05', 'ltcnt': 42, 'dn': 35897, 'col': 'outcome', 'decision': 353, 'status': 3206, 'next_action': 789, 'resume_when': 3541}
+{'id': 'RP-041', 'len': 7528, 'lt': 2039, 'ltdate': '2026-12-07', 'ltcnt': 2, 'dn': 2035, 'col': 'next_action', 'decision': 623, 'status': 2478, 'next_action': 1289, 'resume_when': 2670}
+{'id': 'RP-042', 'len': 4473, 'lt': 2534, 'ltdate': '2027-03-06', 'ltcnt': 1, 'dn': 1581, 'col': 'next_action', 'decision': 482, 'status': 1954, 'next_action': 1006, 'resume_when': 2234}
+{'id': 'RP-043', 'len': 19854, 'lt': 1386, 'ltdate': '2026-12-06', 'ltcnt': 5, 'dn': 0, 'col': 'id', 'decision': 712, 'status': 17043, 'next_action': 1279, 'resume_when': 17439}
+{'id': 'RP-044', 'len': 2711, 'lt': 1962, 'ltdate': '2026-11-21', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 795, 'status': 1515, 'next_action': 1195, 'resume_when': 1670}
+{'id': 'RP-045', 'len': 18311, 'lt': 18173, 'ltdate': '2026-12-21', 'ltcnt': 1, 'dn': 14911, 'col': 'next_action', 'decision': 718, 'status': 17524, 'next_action': 1145, 'resume_when': 17787}
+{'id': 'RP-046', 'len': 42550, 'lt': 11830, 'ltdate': '2026-12-05', 'ltcnt': 42, 'dn': 11822, 'col': 'outcome', 'decision': 759, 'status': 1880, 'next_action': 1170, 'resume_when': 2117}
+{'id': 'RP-047', 'len': 3799, 'lt': 1393, 'ltdate': '2026-11-28', 'ltcnt': 1, 'dn': 0, 'col': 'id', 'decision': 757, 'status': 2906, 'next_action': 1972, 'resume_when': 3476}
+{'id': 'RP-048', 'len': 2417, 'lt': 1505, 'ltdate': '2026-11-28', 'ltcnt': 2, 'dn': 1501, 'col': 'next_action', 'decision': 897, 'status': 1914, 'next_action': 1212, 'resume_when': 2061}
+{'id': 'RP-049', 'len': 13463, 'lt': 5448, 'ltdate': '2026-12-04', 'ltcnt': 9, 'dn': 3897, 'col': 'next_action', 'decision': 751, 'status': 8944, 'next_action': 1321, 'resume_when': 9520}
+{'id': 'RP-050', 'len': 2831, 'lt': 548, 'ltdate': '2026-12-07', 'ltcnt': 3, 'dn': 0, 'col': 'id', 'decision': 375, 'status': 2320, 'next_action': 1982, 'resume_when': 2671}
+{'id': 'RP-051', 'len': 1288, 'lt': 77, 'ltdate': '2026-11-28', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 461, 'status': 782, 'next_action': 645, 'resume_when': 1026}
+{'id': 'RP-052', 'len': 2031, 'lt': 837, 'ltdate': '2026-11-29', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 832, 'status': 1433, 'next_action': 1243, 'resume_when': 1630}
+{'id': 'RP-053', 'len': 2494, 'lt': 110, 'ltdate': '2026-11-29', 'ltcnt': 4, 'dn': 0, 'col': 'id', 'decision': 790, 'status': 1532, 'next_action': 1182, 'resume_when': 1807}
+{'id': 'RP-054', 'len': 28013, 'lt': 23643, 'ltdate': '2026-12-07', 'ltcnt': 2, 'dn': 23639, 'col': 'next_action', 'decision': 3644, 'status': 24056, 'next_action': 3860, 'resume_when': 26612}
+{'id': 'RP-055', 'len': 2434, 'lt': 1622, 'ltdate': '2026-12-07', 'ltcnt': 2, 'dn': 1618, 'col': 'next_action', 'decision': 888, 'status': 2225, 'next_action': 1209, 'resume_when': 2308}
+{'id': 'RP-056', 'len': 2655, 'lt': 770, 'ltdate': '2026-12-02', 'ltcnt': 5, 'dn': 0, 'col': 'id', 'decision': 506, 'status': 1679, 'next_action': 1029, 'resume_when': 1931}
+{'id': 'RP-057', 'len': 3998, 'lt': 2643, 'ltdate': '2026-12-03', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 1204, 'status': 3641, 'next_action': 1549, 'resume_when': 3847}
+{'id': 'RP-058', 'len': 1690, 'lt': 1212, 'ltdate': '2026-12-02', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 747, 'status': 1416, 'next_action': 1023, 'resume_when': 1540}
+{'id': 'RP-059', 'len': 10949, 'lt': 9132, 'ltdate': '2026-12-04', 'ltcnt': 2, 'dn': 0, 'col': 'id', 'decision': 859, 'status': 9942, 'next_action': 1175, 'resume_when': 10802}
+rows 59
+1000 dn beyond 28 len> 56 none 0
+3000 dn beyond 16 len> 31 none 0
+7500 dn beyond 11 len> 19 none 0
+decision 72 315 3644
+status 422 2060 30320
+next_action 211 779 3860
