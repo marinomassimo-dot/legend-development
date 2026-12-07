@@ -624,7 +624,7 @@ class TheVocabularyIsTheAnnexes(LedgerCase):
     def test_every_type_j1_names_is_accepted_and_nothing_else_is(self) -> None:
         annex = (ROOT / "governance" / "annex_j_runtime_control_plane.md").read_text(
             encoding="utf-8")
-        line = next(l for l in annex.splitlines() if l.startswith("Tipi minimi:"))
+        line = next(l for l in annex.splitlines() if l.startswith(("Minimum types:", "Tipi minimi:")))      # the annex was translated on 2026-12-06
         named = {t.strip().strip("`.") for t in line.split(":", 1)[1].split(",")}
         self.assertEqual(named, set(el.EVENT_TYPES),
                          "the constant and J.1's minimum list have drifted apart")

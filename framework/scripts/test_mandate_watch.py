@@ -631,6 +631,54 @@ class ReleasedCheck(unittest.TestCase):
                 self.assertNotIn("NEAR_MISS", self.run_cli(f)[1], quiet)
 
 
+class StoppedAndRebound(unittest.TestCase):
+    """2026-12-07: the predecessor was stopped and the record rebound; it could write no release line, so `released` and `handoff` waited for good."""
+    TASK, NOW = "T-1", datetime(2026, 12, 7, 3, 0, tzinfo=timezone.utc)
+
+    def setUp(self):
+        box = tempfile.TemporaryDirectory()
+        self.addCleanup(box.cleanup)
+        self.base = Path(box.name)
+        env = mock.patch.dict(os.environ, {"LEGEND_MANDATE_WATCH_STATE": str(self.base / "state")})
+        env.start()
+        self.addCleanup(env.stop)
+        self.old = self.transcript("old-session", "2026-12-06T18:00:00.000Z")
+        self.new = self.transcript("new-session", "2026-12-07T02:30:00.000Z")
+
+    def transcript(self, name, stamp):
+        path = self.base / f"{name}.jsonl"
+        path.write_text(json.dumps({"type": "assistant", "timestamp": stamp, "message": {"content": [{"type": "text", "text": "MANDATE_BOUND: T-1"}, {"type": "tool_use", "name": "Bash"}]}}) + "\n", encoding="utf-8")
+        return path
+
+    def rebound(self, at, session="new-session", task="T-1"):
+        (self.base / "state").mkdir(exist_ok=True)
+        (self.base / "state" / mw.EVENTS_FILE).write_text(json.dumps({"at": at, "kind": "rebind", "task": task, "session": session}) + "\n", encoding="utf-8")
+
+    def released(self, live):
+        buf = io.StringIO()
+        with mock.patch.object(mw, "transcript_for_session", return_value=self.old), mock.patch.object(mw, "list_sessions", return_value=live), contextlib.redirect_stdout(buf):
+            rc = mw.main(["released", "--session", "old-session", "--task", self.TASK])
+        return rc, buf.getvalue().split()[0]
+
+    def test_stopped_and_rebound_is_released_for_both_readers(self):
+        self.rebound("2026-12-07T02:36:57Z")
+        live = [{"sessionId": "new-session"}]
+        self.assertEqual(self.released(live), (0, "RELEASED"))
+        self.assertEqual(mw.handoff_state(self.TASK, self.old, self.new, self.NOW, 5, live, "new-session")["verdict"], "RUNNING")
+
+    def test_each_missing_condition_leaves_it_bound(self):
+        stopped = [{"sessionId": "new-session"}]
+        self.assertEqual(self.released(stopped), (1, "BOUND"))                                  # a stop with no rebind
+        for kwargs in ({"at": "2026-12-06T17:00:00Z"}, {"at": "2026-12-07T02:36:57Z", "task": "T-2"}, {"at": "2026-12-07T02:36:57Z", "session": "old-session"}):
+            self.rebound(**kwargs)                                                              # rebind before the bind line, of another task, or to itself
+            self.assertEqual(self.released(stopped), (1, "BOUND"), kwargs)
+        self.rebound("2026-12-07T02:36:57Z")
+        self.assertEqual(self.released(None), (1, "BOUND"))                                     # unreadable listing
+        live = [{"sessionId": "old-session"}, {"sessionId": "new-session"}]
+        self.assertEqual(self.released(live), (1, "BOUND"))                                     # still running
+        self.assertEqual(mw.handoff_state(self.TASK, self.old, self.new, self.NOW, 5, live, "new-session")["verdict"], "BOTH_BOUND")
+
+
 class HandoffCheck(unittest.TestCase):
     """2026-11-20: the successor of SCI checkpoint L bound with a text-only message and sat 41 minutes; the check reads the transcripts: RUNNING only after a tool call that follows the bind line."""
     NOW = datetime(2026, 11, 20, 8, 0, tzinfo=timezone.utc)

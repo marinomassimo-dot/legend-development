@@ -109,7 +109,7 @@ class Rendered(unittest.TestCase):
             self.assertEqual(len(blocks), n_inv)
             for b in blocks:
                 self.assertIsNone(NAMES.search(re.sub(r"<[^>]+>", " ", b)), p.name)
-        self.assertEqual(len(seen), 10, sorted(seen))
+        self.assertEqual(seen, {(shareable, lang) for shareable in (False, True) for lang in rv.OUTPUT_LANGS}, sorted(seen))      # both editions in every language the tool builds
 
 
 if __name__ == "__main__":
