@@ -2020,10 +2020,12 @@
     },
     {
      "step": "2026-12-07 privacy stage 4.1: additive pass over normalised text (html entities, whitespace and line breaks, hyphen variants); re-scan tree and rebuilt atlas, counts only",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07, ADV-594",
-     "accepted_at": "2026-12-07T15:34:04Z"
+     "accepted_at": "2026-12-07T15:34:04Z",
+     "evidence": "6b5525af2 on main, gate PASS: tree BLOCK 0, REVIEW 56 unchanged, lost 0; atlas and shareable pages nothing new; escaped pages now equal to .md except the 1400-character window cases; gate 92 s in landing (75 before)",
+     "updated_at": "2026-12-07T16:17:30Z"
     },
     {
      "step": "2026-12-07 privacy stage 4.2: es/de/fr forms for the existing rules",
