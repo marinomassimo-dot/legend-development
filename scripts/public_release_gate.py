@@ -530,7 +530,12 @@ def parent_origin_is_explicitly_negated(window: str) -> bool:
     )
 
 
-def person_context_is_explicitly_negated(window: str) -> bool:
+def person_context_is_explicitly_negated(window: str, whole_word: bool = True) -> bool:
+    """Allow statements that explicitly remove the person.
+
+    `whole_word=False` is the older reading, where a bare "no" also matches inside "genotype", "phenotype", "diagnosis" or
+    "known" and silences the rule that asked. Since 2026-12-07 the two VARIANT rules ask for a whole word; the clinical and
+    geographic rules still ask the older way, because the whole word newly blocks published and method text on main."""
     subject = (
         r"(?:person|proband|patient|individual|case|participant|"
         r"clinical regimen|parent[- ]of[- ]origin|institution)"
@@ -539,6 +544,8 @@ def person_context_is_explicitly_negated(window: str) -> bool:
         r"(?:no|not|without|removed|redacted|decoupled|de[- ]identified|"
         r"never|excluded)"
     )
+    if whole_word:
+        negation = rf"\b{negation}\b"
     return bool(
         re.search(rf"(?i){negation}.{{0,100}}{subject}", window)
         or re.search(rf"(?i){subject}.{{0,100}}{negation}", window)
@@ -714,7 +721,7 @@ def scan_privacy_cached(root: Path, findings: list[Finding], verify: bool = Fals
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "0de73db64a94cc0b014a5210f7aee747a21e87739d069744908babad18d9f7f1"
+GUARDS_WRITTEN_FOR = "ee82d29fdc19cc086eea4d486ced24f745b5911b1ac2303e9e1d6191e8856244"
 
 
 def scan_source_digest() -> str:
@@ -1271,6 +1278,8 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                         "Parent-of-origin is linked to a person and a specific variant.",
                     )
                 )
+            if person_context_is_explicitly_negated(local_context, whole_word=False):
+                continue          # clinical and geographic rules only: see the function's docstring
             if clinical_context.search(window):
                 findings.append(
                     Finding(

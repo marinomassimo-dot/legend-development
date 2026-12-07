@@ -79,6 +79,9 @@ def planted_cases():
     cases.append(("c.md", "The proband has " + a + ".\n\nAlso " + b + ".\n", "REIDENTIFYING_VARIANT_COMBINATION"))
     cases.append(("c.md", "The proband carries a maternal " + a + ".\n", "PARENT_OF_ORIGIN_LINKAGE"))
     cases.append(("c.js", "/* the affected child, " + a + ", father side */\n", "PARENT_OF_ORIGIN_LINKAGE"))
+    for word in ("genotype", "phenotype", "diagnosis", "known"):          # each contains "no": none of them is a negation
+        cases.append(("n.md", "The proband " + word + ": " + a + " and " + b + ".\n", "REIDENTIFYING_VARIANT_COMBINATION"))
+        cases.append(("n.md", "The proband " + word + ": a maternal " + a + ".\n", "PARENT_OF_ORIGIN_LINKAGE"))
     # non-ASCII letters that (?i) reads as i, s or k: lowercasing does not (except the Kelvin sign), so the guards must not rely on it
     cases += [("u.md", "A \u017ftudy participant at 5 mg/kg.\n", "CLINICAL_CASE_LINKAGE"),
               ("u.md", "PAT\u0130ENT-DERIVED line, ketogenic diet.\n", "CLINICAL_CASE_LINKAGE"),
@@ -139,6 +142,12 @@ class GateTests(unittest.TestCase):
         findings = []
         module.scan_privacy_and_secrets(root, findings)
         self.assertIn("PRIVATE_KEY", {item.code for item in findings})
+
+    def test_a_whole_word_negation_still_removes_the_person(self) -> None:
+        a, b = "Q230P", "c.1057-2A>G"
+        for text in ("No proband is described; " + a + " and " + b + " are worked examples.",
+                     "The patient was removed; " + a + " and " + b + " are worked examples."):
+            self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("w.md", text + "\n"), text)
 
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).

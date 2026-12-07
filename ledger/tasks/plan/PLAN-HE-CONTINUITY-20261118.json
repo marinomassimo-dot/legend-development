@@ -1911,6 +1911,15 @@
      "accepted_at": "2026-12-07T09:23:02Z",
      "evidence": "commit 20dcd2903; byte-identical result on 2713 texts; peak 3.38 to 0.27 GB; test_shareable_audit_languages and the two provenance tests of test_repurposing_view pass",
      "updated_at": "2026-12-07T09:31:20Z"
+    },
+    {
+     "step": "2026-12-07 AO fourth step: measure whether the re-identification rule of the release gate covers Italian wording, deliver note and test, ask ADV before editing the rule",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message to HE 2026-12-07 (coverage gap found by IT_49)",
+     "accepted_at": "2026-12-07T10:06:38Z",
+     "evidence": "HE_PRIVACY_RULE_COVERAGE_20261207.md; stage 1 of the rule with 8 planted cases, 93 tests, privacy scan of main blocks nothing; ADV go of 2026-12-07 for the rule edit",
+     "updated_at": "2026-12-07T10:27:34Z"
     }
    ]
   }
@@ -3390,6 +3399,13 @@
    "at": "2026-12-07T09:23:02Z",
    "source": "CHECKPOINT_HE_20261207_AN open item 4.2; ADV message 2026-12-07: continue with your own next need-driven step",
    "step_sha256": "b637cd0d5abc",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T10:06:38Z",
+   "source": "ADV message to HE 2026-12-07 (coverage gap found by IT_49)",
+   "step_sha256": "5bcd301ea8a4",
    "reopened_block": false,
    "authorised_by": null
   }
