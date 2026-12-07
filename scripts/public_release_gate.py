@@ -987,9 +987,12 @@ WIDENED = Words(
 ANY_NEW_FORM = _words(NEW_PERSON_FORMS, NEW_CLINICAL_FORMS, NEW_GEOGRAPHY_FORMS, NEW_MATERNAL_FORMS, NEW_PATERNAL_FORMS, NEW_LINKAGE_FORMS,
                       *(pattern for _, _, pattern in OTHER_LANGUAGES))
 
+# Privacy stage 5.1 (2026-12-07, ADV decision after ADV-596): the cDNA name of the same missense allele was read by no
+# rule. `VARIANT_A_DIGITS`: every match holds one of them, for the searches that skip a text without the allele.
+VARIANT_A_DIGITS = ("230", "689")
 VARIANT_A = re.compile(
     r"(?i)(?:\bQ\s*230\s*P\b|\bp\.\s*\(?Gln\s*230\s*Pro\)?\b|"
-    r"\bGln\s*230\s*Pro\b)"
+    r"\bGln\s*230\s*Pro\b|\bc\.\s*689\s*A\s*>\s*C\b)"
 )
 VARIANT_B = re.compile(
     r"(?i)\bc\.\s*1057\s*[-\N{MINUS SIGN}\N{EN DASH}]\s*2\s*A\s*>\s*G\b"
@@ -1225,7 +1228,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     """The rules that link words to each other, over one file. Each finding comes with a key that names its rule and the
     place it was looked at, so that the widened pass can be compared with the older one."""
     found: list[tuple[tuple, Finding]] = []
-    has_230, has_1057 = has("230"), has("1057")                # VARIANT_A, VARIANT_B
+    has_a, has_b = has(*VARIANT_A_DIGITS), has("1057")          # VARIANT_A, VARIANT_B
     has_maternal = may(*words.guards["maternal"])
     has_paternal = may(*words.guards["paternal"])
     has_parent = has_maternal or has_paternal or may("parent", *words.guards.get("origin", ()))
@@ -1239,10 +1242,10 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     # "proband" have been removed. A generic disease-level genotype rule
     # beside independent worked examples must remain allowed.
     # both findings of a record need the two variants, or the two parental sides, inside it
-    variants_here, sides_here = has_230 and has_1057, has_maternal and has_paternal
+    variants_here, sides_here = has_a and has_b, has_maternal and has_paternal
     for block_offset, block in record_blocks(text, rel) if variants_here or sides_here else ():
         relationship = (words.linkage.search(block)
-                        if search_all or (variants_here and "230" in block and "1057" in block) else None)
+                        if search_all or (variants_here and "1057" in block and any(digits in block for digits in VARIANT_A_DIGITS)) else None)
         if (
             relationship
             and VARIANT_A.search(block)
@@ -1323,7 +1326,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
                         "record, with no published study to attribute them to.")))
     # Catch a concluding cross-paragraph reassembly only when it uses
     # explicit pairing language such as "these two variants" or "together".
-    for pairing in CROSS_PARAGRAPH_PAIRING.finditer(text) if has_230 and has_1057 else ():
+    for pairing in CROSS_PARAGRAPH_PAIRING.finditer(text) if has_a and has_b else ():
         start = max(0, pairing.start() - 2200)
         end = min(len(text), pairing.end() + 500)
         window = text[start:end]
@@ -1341,7 +1344,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     # it does not require an explicit person noun. Explicit statements that
     # the relationship was removed or decoupled are allowed.
     # both findings need a parental word and, near it, a variant or the reference genotype
-    near = has_230 or has_1057 or may("reference genotype", "genotipo di riferimento", "genotipo de referencia", "referenzgenotyp",
+    near = has_a or has_b or may("reference genotype", "genotipo di riferimento", "genotipo de referencia", "referenzgenotyp",
                                       "notype de r", "example allele")
     for marker in words.parent.finditer(text) if has_parent and near else ():
         start = max(0, marker.start() - 350)
@@ -1371,7 +1374,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     # Semantic/case-linkage checks use local windows, not isolated keywords.
     # a person noun is a finding only beside: both variants; a parental word and one variant; a clinical term; a country
     person_possible = may(*words.guards["person"]) and (
-        (has_230 and has_1057) or (has_parent and (has_230 or has_1057)) or may(*words.guards["beside"]))
+        (has_a and has_b) or (has_parent and (has_a or has_b)) or may(*words.guards["beside"]))
     for marker in words.person.finditer(text) if person_possible else ():
         local_context = text[
             max(0, marker.start() - 120):min(len(text), marker.end() + 120)
@@ -1418,7 +1421,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "6e6906403fa06b8f2a795d313e5724768387dfcab464390355330bdc9791df46"
+GUARDS_WRITTEN_FOR = "791f83468c025eabff0947490c9c823a2b763b34a82b2ff87f48cfc235af9e24"
 
 
 def scan_source_digest() -> str:
@@ -1428,7 +1431,7 @@ def scan_source_digest() -> str:
     except (OSError, TypeError):
         return ""
     parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
-    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH)]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS)]
     parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
 
@@ -1711,7 +1714,7 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                 if item.severity == "BLOCK":
                     item = new_form_finding(plain, rel, offset, item, "with the encodings undone")
                 findings.append(item)
-        if has("230", "1057"):
+        if has(*VARIANT_A_DIGITS, "1057"):
             if plain == text:
                 findings.extend(described_individuals(text, rel, functools.partial(line_number, text)))
             else:
