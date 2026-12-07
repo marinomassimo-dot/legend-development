@@ -1233,13 +1233,39 @@ _NOT_A_PERSON_NEXT = re.compile(
     r"colony|colonies|strains?)\b")
 
 
+# Same day, defect found: "son" is also Spanish "are", French "his/its" and a gene symbol, and "he" Spanish "I have".
+# For a BLOCK "son" must read as the English noun, and "he" must not stand before a Spanish participle.
+_SON_AFTER = re.compile(r"(?i)(?:\b(?:the|their|his|her|our|my|your|one|first|second|third|youngest|eldest|oldest|older|"
+                        r"younger|affected|only)|['’]s)\s+$")
+_SON_AFTER_ARTICLE = re.compile(r"(?i)\ban?\s+$")
+_SON_ENDS_A_PHRASE = re.compile(r"(?i)\s*(?:[,.;:()]|$)|\s+(?:with|who|was|is|of|has|had|and|aged|born|carries|carried)\b")
+_SON_THE_GENE = re.compile(r"(?i)\s+(?:protein|gene|mrna|knockdown|splicing)\b")
+_SPANISH_PARTICIPLE = re.compile(r"(?i)\s+\w+(?:ado|ido|isto|echo|uesto)\b")
+
+
+def names_a_person(text: str, word: re.Match) -> bool:
+    """Whether a described-individual match is firm enough to block."""
+    form = word.group()
+    if _NOT_A_PERSON_FORM.match(form) or _NOT_A_PERSON_NEXT.match(text, word.end()):
+        return False
+    if form.lower() == "he":
+        return not _SPANISH_PARTICIPLE.match(text, word.end())
+    if form.lower() == "son":
+        before = text[max(0, word.start() - 16):word.start()]
+        if _SON_THE_GENE.match(text, word.end()):
+            return False
+        return bool(_SON_AFTER.search(before)
+                    or (_SON_AFTER_ARTICLE.search(before) and _SON_ENDS_A_PHRASE.match(text, word.end())))
+    return True
+
+
 def alleles_beside(text: str, words: dict, one_line_records: bool, line_of) -> int | None:
     """The first line of a person word that has both reference alleles within reach, or None."""
     spans = [[m.span() for m in allele.finditer(text)] for allele in (VARIANT_A, VARIANT_B)]
     if not all(spans):
         return None
     for start, word in sorted(words.items()):
-        if _NOT_A_PERSON_FORM.match(word.group()) or _NOT_A_PERSON_NEXT.match(text, word.end()):
+        if not names_a_person(text, word):
             continue
         if all(any(low - word.end() <= DESCRIBED_REACH and start - high <= DESCRIBED_REACH
                    and not (one_line_records and "\n" in text[min(low, start):max(high, word.end())])
@@ -1522,7 +1548,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "781a48b6cab172c310c1c638683b4813bd98e75060fa502b8cb3039c2d35fe16"
+GUARDS_WRITTEN_FOR = "4538838dbb3001c5a2f7ac3d88e0a414c5233e8cd075b55b4f59a34f2adea892"
 
 
 def scan_source_digest() -> str:
@@ -1532,7 +1558,7 @@ def scan_source_digest() -> str:
     except (OSError, TypeError):
         return ""
     parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
-    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS), _NOT_A_PERSON_FORM.pattern, _NOT_A_PERSON_NEXT.pattern]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS), _NOT_A_PERSON_FORM.pattern, _NOT_A_PERSON_NEXT.pattern, _SON_AFTER.pattern, _SON_AFTER_ARTICLE.pattern, _SON_ENDS_A_PHRASE.pattern, _SON_THE_GENE.pattern, _SPANISH_PARTICIPLE.pattern]
     parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
 
@@ -1856,7 +1882,7 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
 
 # bound here, not by name at call time: a test that wraps the scan must not read as a changed scan
 SCAN_PARTS = (scan_privacy_and_secrets, linkage_findings, new_form_finding, holds_a_new_form, record_blocks, semantic_blocks,
-              both_vocabularies, plain_copy, described_individuals, alleles_beside)
+              both_vocabularies, plain_copy, described_individuals, alleles_beside, names_a_person)
 
 
 def scan_links(root: Path, findings: list[Finding]) -> None:

@@ -686,6 +686,14 @@ class GateTests(unittest.TestCase):
                       "A published group was counted."):
             with self.subTest(words=words):
                 self.assertNotIn(block, self.found(f"{words} {pair}"))
+        for words in ("Her son was tested.", "They have a son.", "They have a son with seizures.", "The couple's son came.",
+                      "He was seen."):
+            with self.subTest(words=words):
+                self.assertIn(block, self.found(f"{words} {pair}"))
+        for words in ("Estas variantes son raras.", "No son frecuentes.", "Chaque allele a son identifiant.",
+                      "The splicing factor SON was not tested.", "The SON protein was measured.", "He contado las filas."):
+            with self.subTest(words=words):
+                self.assertNotIn(block, self.found(f"{words} {pair}"))
         self.assertNotIn(block, self.found("A girl was seen. The panel lists Q230P."))
         self.assertNotIn(block, self.found(f"A girl was seen. {'Filler words. ' * 40}{pair}"))
         for name, text, expected in (("one.tsv", f"A girl.\t{pair}\n", True), ("two.tsv", "A girl, Q230P.\nc.1057-2A>G\n", False)):
