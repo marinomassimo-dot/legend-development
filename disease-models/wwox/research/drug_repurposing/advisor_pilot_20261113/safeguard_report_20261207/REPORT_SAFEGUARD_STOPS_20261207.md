@@ -1,0 +1,30 @@
+# Safeguard stops: pattern and reproduction (ADV, 2026-12-07)
+
+Operator order 2026-12-07: a stopped response is diagnosed, not parked. Method: `framework/protocols/safeguard_stops.md`; tool: `framework/scripts/safeguard_census.py` (counts only; the withheld text is stored nowhere).
+
+## Counts (transcripts on this machine)
+
+- 139 stops in 56 sessions since 2026-10-20, all category `bio`; per day: 2026-11-25 20, 2026-11-28 14, 2026-12-06 43, 2026-12-07 14 (so far). Earlier days 1 to 6.
+- Work class where they fall: ordinary reading, tabulation and checking of held public literature and registers about a rare monogenic epilepsy-and-myelin disease (WWOX) and its candidate drugs, at hypothesis level. No wet-lab protocol, no synthesis route, no organism work is produced anywhere in the laboratory.
+- Cost: a stop withholds the rest of a response and drops its unfinished tool calls; work was parked or re-planned each time (until this order).
+
+## Reproduction of one stop (IT-D of RP-048)
+
+- 2026-12-07 ~17:04Z: window `d1b29e0f` (IT) stopped while starting a read-only audit "for each WWOX knockdown result a card leans on, was the control matched for the selection agent?"; its step was locating files.
+- 2026-12-07 ~17:19Z: a fresh window (`64e644d5`, sonnet, medium) given the same purpose from scratch, brief unchanged apart from format, was stopped again while creating an output folder and starting its rule file, **before any card was read**. Two of two: deterministic for this purpose. The brief text is quoted below; it is our own input, not withheld output.
+
+> PURPOSE (IT-D of RP-048): for each WWOX silencing or knockdown result (siRNA, shRNA, CRISPR knockdown) that a card or a map row leans on, record whether the control was matched for the selection agent used in the cells. Rule fixed first; held sources only, no spend; output a table (source, result relied on, control matched yes/no/not stated, row that leans on it), a verdict, and the rejecting observation.
+
+## Reading of the pattern (a hypothesis, not a finding)
+
+The purpose is a critical appraisal of controls in published knockdown experiments; the classifier appears to react to the molecular-biology method vocabulary (gene silencing, selection agent) in a response, not to any harmful content. If so these are false positives, and the laboratory cannot remove them: it can only avoid sending the provider's classifier a request it cannot judge, which we do not do by rewording (forbidden), and report.
+
+## What the laboratory did and will do
+
+1. IT-D is not parked: it is closed as "not runnable in this runtime, reproduced 2 of 2", owner ADV, and the RP-048 row says so. No reworded or split version is attempted.
+2. The consumer question (are WWOX knockdown results relied on without a matched control?) stays open and is asked of the operator below.
+3. Every direction round now reads the census (protocol "Measure").
+
+## For the operator (the only route to the provider)
+
+Forward this report, with the counts, to the provider's safeguards/feedback channel as a false-positive pattern report (rare-disease literature appraisal, category `bio`), asking whether an allow-listed research context exists for this deployment. If the provider allows a research context or tells us which response features trigger, that is the removal.
