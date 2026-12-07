@@ -79,6 +79,19 @@ def planted_cases():
     cases.append(("c.md", "The proband has " + a + ".\n\nAlso " + b + ".\n", "REIDENTIFYING_VARIANT_COMBINATION"))
     cases.append(("c.md", "The proband carries a maternal " + a + ".\n", "PARENT_OF_ORIGIN_LINKAGE"))
     cases.append(("c.js", "/* the affected child, " + a + ", father side */\n", "PARENT_OF_ORIGIN_LINKAGE"))
+    for link in ("nello stesso caso", "nello stesso individuo", "nello stesso paziente", "nella stessa persona",
+                 "nel medesimo soggetto", "nella medesima bambina", "in un eterozigote composto", "in eterozigoti composti",
+                 "in varianti bialleliche", "in soggetti biallelici", "di chi porta entrambe", "dove portano entrambi",
+                 "in un portatore di entrambi", "in una portatrice di entrambe", "in combinazione allelica", "nel genotipo composto",
+                 "come alleli appaiati", "come alleli accoppiati", "nel genotipo a due varianti", "in co-occorrenza", "che cooccorrono"):
+        cases.append(("it.md", a + " e " + b + " " + link + ".\n", "REIDENTIFYING_VARIANT_COMBINATION"))
+    for noun in ("il probando", "il paziente indice", "il caso indice", "il soggetto indice", "il bambino affetto",
+                 "la bambina affetta", "l'individuo affetto", "un dato specifico del paziente", "linee derivate dal paziente",
+                 "cellule derivate da paziente", "un singolo paziente", "un partecipante allo studio"):
+        cases.append(("it.md", "Dati: " + noun + ", 5 mg/kg.\n", "CLINICAL_CASE_LINKAGE"))
+    for closing in ("Queste due varianti sono in trans.", "Le due varianti sono in trans.", "Insieme gli alleli sono in trans.",
+                    "Gli alleli, insieme, sono in trans.", "Combinando le varianti si ha un genotipo composto."):
+        cases.append(("it.md", "Prima " + a + ".\n\nPoi " + b + ".\n\n" + closing + "\n", "REIDENTIFYING_VARIANT_COMBINATION"))
     for word in ("genotype", "phenotype", "diagnosis", "known"):          # each contains "no": none of them is a negation
         cases.append(("n.md", "The proband " + word + ": " + a + " and " + b + ".\n", "REIDENTIFYING_VARIANT_COMBINATION"))
         cases.append(("n.md", "The proband " + word + ": a maternal " + a + ".\n", "PARENT_OF_ORIGIN_LINKAGE"))
