@@ -26,15 +26,15 @@ Held state in one paragraph (all from Atlas records): the only WWOX GSK-3 datum 
 ## 2. Commands and tool calls, in order
 1. `date -u; ls` of assignment ADV-585.md and atlas_eval_20261207 (Bash)
 2. `cat` ADV-585.md and PLAN_ATLAS_EVAL_20261207.md (Bash)
-3. `cat framework/manuals/scientific_graph.md; python3 framework/scripts/scientific_graph.py --help` (Bash)
+3. `cat framework/manuals/scientific_graph.md; scientific_graph (CLI) --help` (Bash)
 4. ToolSearch `select:mcp__legend_atlas__legend_map,mcp__legend_atlas__legend_overview,SendMessage` — the MCP legend_atlas WAS available in this window (not missing).
-5. `python3 framework/scripts/scientific_graph.py overview; ... --limit 40 search GSK; ... --limit 30 search myelin; ... --limit 20 search oligodendrocyte` (Bash) — overview worked; all three `search` calls CRASHED (AttributeError: 'list' object has no attribute 'casefold', scientific_graph.py line 106, `n["status"].casefold()` — some node has a list-valued status).
+5. `scientific_graph (CLI) overview, ... --limit 40 search GSK; ... --limit 30 search myelin; ... --limit 20 search oligodendrocyte` (Bash) — overview worked; all three `search` calls CRASHED (AttributeError: 'list' object has no attribute 'casefold', scientific_graph (CLI) line 106, `n["status"].casefold()` — some node has a list-valued status).
 6. MCP `legend_map` query "GSK3", limit 25
 7. MCP `legend_map` query "myelin Wwox", limit 30
 8. MCP `legend_map` query "oligodendrocyte GSK", limit 15
-9. `python3 framework/scripts/scientific_graph.py map <tmp>/t6a/wwox-atlas.html` (Bash) — built (19 MB); NOT queried afterwards.
-10. `scientific_graph.py open RP-054; open WO-22; impact WO-22 --hops 1;` plus `sed -n 40,75p` of meta_prenatal_structure_current.md (Bash)
-11. `scientific_graph.py open ADV-MDT10-NQ1; open RS-NP4G1;` `ls` of brainstorm_20261116 filtered; `grep -rl "UNIT_C v2.2"`; grep PPR1124524 in cards/view (Bash)
+9. `scientific_graph (CLI) map <tmp>/t6a/wwox-atlas.html` (Bash) — built (19 MB); NOT queried afterwards.
+10. `scientific_graph (CLI) open RP-054; open WO-22; impact WO-22 --hops 1;` plus `sed -n 40,75p` of meta_prenatal_structure_current.md (Bash)
+11. `scientific_graph (CLI) open ADV-MDT10-NQ1; open RS-NP4G1;` `ls` of brainstorm_20261116 filtered; `grep -rl "UNIT_C v2.2"`; grep PPR1124524 in cards/view (Bash)
 12. `head`/`grep` of RESULT_ADV364, RESULT_ADV352, RESULT_ADV392 files, and `ls` of the adv392/adv378 folders (Bash)
 13. `date -u` (end), Write of this file (Bash heredoc), SendMessage.
 
@@ -45,7 +45,7 @@ Held state in one paragraph (all from Atlas records): the only WWOX GSK-3 datum 
 Started 2026-12-06T23:52:05Z. Finished: see the line "FINISHED_UTC" appended below.
 
 ## 5. Not found / unsure
-- `scientific_graph.py search` is broken at this commit (crash above), so the three searches I intended there were done through MCP legend_map; search by CLI would have cost the same calls but returned nothing.
+- `scientific_graph (CLI) search` is broken at this commit (crash above), so the three searches I intended there were done through MCP legend_map; search by CLI would have cost the same calls but returned nothing.
 - UNIT_C v2.2 itself (the conditional GSK-3 stage readout) was not opened; I only know it through the RP-054 text. The `gsk3_shared_premise_sci_20261120` folder and PMID 29940337, 21319221, 33942715 were not opened; they are quoted from ADV-352/ADV-364/RP-054 text, i.e. at second hand.
 - I did not open PPR1124524 or Cheng 2020 myself; no abstract or full text from any source was read by me.
 - Whether a better closest-duplicate exists inside ADV-349/350/383 result files (perampanel/AMPA oligodendrocyte) was not checked.

@@ -26,11 +26,11 @@ Overall status: premise unmeasured, all measurement questions OPEN, blocked on a
 ## (2) Commands / tool calls in order
 1. date; cat ADV-585.md; plan path attempt (wrong path); cat framework/manuals/scientific_graph.md
 2. cat PLAN_ATLAS_EVAL_20261207.md (in advisor_pilot_20261113/atlas_eval_20261207/); git rev-parse HEAD
-3. python3 framework/scripts/scientific_graph.py overview; then `--limit 40 search` for chloride, NKCC1, KCC2, 'GABA-A', GABA, polarity, bumetanide, depolarizing, SLC12A (no --kind) -> all CRASHED (AttributeError list.casefold at scientific_graph.py:106)
+3. scientific_graph (CLI) overview, then `--limit 40 search` for chloride, NKCC1, KCC2, 'GABA-A', GABA, polarity, bumetanide, depolarizing, SLC12A (no --kind) -> all CRASHED (AttributeError list.casefold at scientific_graph (CLI):106)
 4. Read of the tool output file (background task)
 5. `--limit 30 search Q --kind 'open question'` for chloride NKCC1 KCC2 GABA polarity depolari bumetanide (worked); same with --kind 'research need' (crashed); --kind bisogno (0)
 6. `open NEED-GABA-CHLORIDE-GRADIENT` (unknown node), `open WO-18`, `open IT57-Q01`
-7. `scientific_graph.py map <tmp>/atlas.html` plus a script: INTERRUPTED by a safety classifier; produced no file (tmp dir empty), nothing run after; I did not retry it.
+7. `scientific_graph (CLI) map <tmp>/atlas.html` plus a script: INTERRUPTED by a safety classifier; produced no file (tmp dir empty), nothing run after; I did not retry it.
 8. ls tmp; git status --short (clean); grep NEED-GABA-CHLORIDE-GRADIENT in needs/
 9. Read needs.json lines 3680-3729
 10. awk over open_questions_map.tsv for 9 IDs (status, evidence)
@@ -43,7 +43,7 @@ MCP legend_map/legend_atlas: failed to connect (CONNECT_TIMEOUT) in this window;
 Started 2026-12-06T23:50:58Z; finished about 2026-12-07T00:05Z.
 
 ## (5) Not found / unsure
-- `scientific_graph.py search` crashes at this revision whenever it reaches a node whose status is a list (a research need node); only `--kind 'open question'` worked. A defect worth fixing in the Atlas.
+- `scientific_graph (CLI) search` crashes at this revision whenever it reaches a node whose status is a list (a research need node); only `--kind 'open question'` worked. A defect worth fixing in the Atlas.
 - The need NEED-GABA-CHLORIDE-GRADIENT is not an Atlas node; reached via source_ref text and needs.json.
 - I did not read the need's full observation list (only O1 and one organoid transcript statement), nor cards F03, ADV-065/562 documents. The Atlas search covered the open-question table only; other registers (discovery ledger, claim registry) were not searched for chloride items, so the list may be incomplete. IT42-Q03 and IT56-Q01 only summarised from the Atlas row.
 - Truncated status_evidence fields (cut by the awk/Atlas display) may hold later dated lines.

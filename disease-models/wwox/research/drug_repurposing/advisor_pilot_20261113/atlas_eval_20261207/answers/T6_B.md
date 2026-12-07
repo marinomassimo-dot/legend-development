@@ -58,4 +58,4 @@ Started 2026-12-06T23:52:12Z. Finished 2026-12-06T23:59:26Z.
 - The ledgers are mostly in Italian; I translated on reading.
 
 ## (6) Forbidden resources
-None used. I did not run or read scientific_graph.py, atlante/, files/wwox-atlas.html, framework/manuals/scientific_graph.md, framework/graph_curator, or call legend_map. I did not read PREDICTIONS_ATLAS_EVAL_20261207.md (its filename appeared once in an ls). I read one file from the drug_repurposing tree named PREDICTIONS_ADV364.md, which is an unrelated ADV-364 document. I did not read other files in the answers or keys folders.
+None used. I did not run or read scientific_graph (CLI), atlante/, files/wwox-atlas.html, framework/manuals/scientific_graph.md, framework/graph_curator, or call legend_map. I did not read PREDICTIONS_ATLAS_EVAL_20261207.md (its filename appeared once in an ls). I read one file from the drug_repurposing tree named PREDICTIONS_ADV364.md, which is an unrelated ADV-364 document. I did not read other files in the answers or keys folders.

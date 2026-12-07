@@ -41,4 +41,4 @@ Start 2026-12-06T23:38:02Z; finish approx 2026-12-06T23:42Z (last timestamp chec
 - I did not view figures.
 
 ## (6) Forbidden resources
-None used. I did not run or read scientific_graph.py, atlante/, files/wwox-atlas.html, framework/manuals/scientific_graph.md, framework/graph_curator, and did not call legend_map. The PREDICTIONS file was listed by `ls` (name only) and not read. Note: the step-2 grep excluded atlas paths by name filter.
+None used. I did not run or read scientific_graph (CLI), atlante/, files/wwox-atlas.html, framework/manuals/scientific_graph.md, framework/graph_curator, and did not call legend_map. The PREDICTIONS file was listed by `ls` (name only) and not read. Note: the step-2 grep excluded atlas paths by name filter.

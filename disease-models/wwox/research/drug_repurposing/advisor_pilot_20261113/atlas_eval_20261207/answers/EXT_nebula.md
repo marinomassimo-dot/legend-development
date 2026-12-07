@@ -102,7 +102,7 @@ Elasticsearch, which has its own licence (not assessed here).
 ## What could transfer to the WWOX Atlas
 
 Ideas only; no code or service needed. The Atlas-side statements come from reading
-`framework/scripts/scientific_graph.py`, `framework/graph_curator/agent_access.py`, `curator.py` and
+`scientific_graph (CLI)`, `framework/graph_curator/agent_access.py`, `curator.py` and
 `catalog.py`; none was run or measured here.
 
 1. **Rank the private full-text search (small, direct).** `curator.search` queries an FTS5 table with

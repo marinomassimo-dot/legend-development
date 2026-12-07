@@ -39,7 +39,7 @@ Other mentions (bookkeeping, no new content): ADV-341/474/475 assignments, adv43
 1. Bash: `date -u`; `cat` the ADV-585 assignment; `ls` the plan folder (filenames only).
 2. Bash: `cat` PLAN_ATLAS_EVAL_20261207.md and `framework/manuals/scientific_graph.md`.
 3. ToolSearch: `select:mcp__legend_atlas__legend_map,SendMessage`.
-4. Bash: `scientific_graph.py path compound:perampanel PMID:35654603`; `search perampanel --limit 60` (rejected: `--limit` goes before the subcommand); `open PMID:35654603`.
+4. Bash: `scientific_graph (CLI) path compound:perampanel PMID:35654603`; `search perampanel --limit 60` (rejected: `--limit` goes before the subcommand); `open PMID:35654603`.
 5. Bash: `--limit 60 search perampanel` (crashed); `--limit 40 open comparison:perampanel`; `--limit 40 open compound:perampanel`; `--limit 40 impact PMID:35654603 --hops 2`; `rankings Perampanel` (no local snapshot).
 6. Bash: `git grep -n 35654603`.
 7. Bash: `grep`/`sed`/`cut` on the delta, cycle README, IT41 TSVs, ADV-503 result.
@@ -47,7 +47,7 @@ Other mentions (bookkeeping, no new content): ADV-341/474/475 assignments, adv43
 9. MCP `legend_map` node_id `PMID:35654603` (not run: same classifier event).
 10. Bash: retry of call 8 (ran).
 11. MCP `legend_map` node_id `PMID:35654603` (ran; Atlas revision `f6aff4413`).
-12. Bash: per-commit count of the PMID in the card register; `scientific_graph.py search perampanel` (same crash); `grep -c` on the kainate README; `date -u`.
+12. Bash: per-commit count of the PMID in the card register; `scientific_graph (CLI) search perampanel` (same crash); `grep -c` on the kainate README; `date -u`.
 13. Write: this file.
 14. SendMessage to ADV.
 
@@ -61,7 +61,7 @@ Start 2026-12-06T23:38:19Z. Finish about 2026-12-06T23:45Z (last measured stamp 
 
 ## 5 · Not found, or unsure
 
-- `scientific_graph.py search perampanel` crashes at this revision (`AttributeError: 'list' object has no attribute 'casefold'`, line 106). `path`, `open` and `impact` work.
+- `scientific_graph (CLI) search perampanel` crashes at this revision (`AttributeError: 'list' object has no attribute 'casefold'`, line 106). `path`, `open` and `impact` work.
 - The MCP `legend_map` **was available** in this window (the plan expected it to be missing). Its revision (`f6aff4413`) differs from the checkout (`d5bed3ef2`); the six edges for this PMID matched the CLI.
 - The Atlas reaches only the card row and the delta (6 edges). Rows 1-3, 5, 8 and 10 of the table came from `git grep`, not from the Atlas.
 - The standalone HTML map was not built or opened.

@@ -19,13 +19,13 @@ Reference genotype class only; not medical advice. No doses quoted.
 1. Bash: date -u; cat ADV-585.md; ls atlas_eval_20261207 (listed PREDICTIONS file name only; NOT opened)
 2. Bash: cat PLAN_ATLAS_EVAL_20261207.md; cat framework/manuals/scientific_graph.md
 3. ToolSearch select legend_atlas MCP tools + SendMessage (schemas)
-4. Bash: python3 framework/scripts/scientific_graph.py overview | head -60; scientific_graph.py --limit 40 search parvalbumin; search 'PV interneuron'  -> BOTH SEARCHES CRASHED (AttributeError: n["status"] is a list at scientific_graph.py:106)
+4. Bash: scientific_graph (CLI) overview | head -60; scientific_graph --limit 40 search parvalbumin; search 'PV interneuron'  -> BOTH SEARCHES CRASHED (AttributeError: n["status"] is a list at scientific_graph (CLI):106)
 5. mcp legend_map query=parvalbumin limit=30 -> "Error executing tool" (error at limit 30)
 6. mcp legend_sources query=parvalbumin limit=20 -> total 0
 7. mcp legend_map query=parvalbumin (default limit) -> 5 records (35079122 x2, 42536722 x2, 35243344; none Wwox)
-8. Bash: scientific_graph.py map <tmp>/atlas.html (built OK; not opened/grepped); sed of scientific_graph.py search code
+8. Bash: scientific_graph (CLI) map <tmp>/atlas.html (built OK; not opened/grepped); sed of scientific_graph (CLI) search code
 9. Bash: python3 <tmp>/s.py (my own script importing scientific_graph.graph_at to run the same search with the list-status bug bypassed; regex for parvalbumin/PV/Pvalb over all 87 hits; flagged those also naming Wwox)
-10. Bash: scientific_graph.py open PMID:30290271; grep open_questions_map.tsv (RS-NP3A1, IT-ADV236-NQ1, IT-ADV562-NQ1); grep RP-019 research_portfolio.tsv; python -I read of deepdive manifest PMID30290271.json
+10. Bash: scientific_graph (CLI) open PMID:30290271; grep open_questions_map.tsv (RS-NP3A1, IT-ADV236-NQ1, IT-ADV562-NQ1); grep RP-019 research_portfolio.tsv; python -I read of deepdive manifest PMID30290271.json
 11. Bash: grep -rilE parvalbumin|pvalb|PV+... over disease-models/wwox and framework (file list); ls files
 12. Bash: grep/head of fulltext_dossiers (30290271, 34268881, 42157962, 41477840, 39847501, 42349402) and pv_inv15_20261107/output/evidence.tsv + README.md
 13. Bash: head interneuron_null_explanandum_audit; grep analysis files; grep measurements.tsv

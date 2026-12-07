@@ -38,7 +38,7 @@ Top-level continuous_compounds/README.md also matches on name/accession. Exclude
 - Evidence chains glia (o3) and isr-sign (o1); FT-059, FT-064, FT-115; LIT-0365; PAPER 039 and CORPUS P365; mechanism_intervention_map.md, therapeutic_translation_second_pass.md, experiment_ledger_current.md, therapeutic_hypotheses_ledger_current.md.
 
 ## 2. Commands and tool calls, in order
-Working directory: the adv_successor_a_20261120 worktree. S = framework/scripts/scientific_graph.py.
+Working directory: the adv_successor_a_20261120 worktree. S = scientific_graph (CLI).
 1. Bash: date; cat ADV-585.md; ls and cat of the plan.
 2. Bash: cat framework/manuals/scientific_graph.md; S --help.
 3. Bash: git rev-parse HEAD; S overview; S --limit 200 open PMID:34268881; S --limit 300 impact PMID:34268881 --hops 1 (returned 0 items).

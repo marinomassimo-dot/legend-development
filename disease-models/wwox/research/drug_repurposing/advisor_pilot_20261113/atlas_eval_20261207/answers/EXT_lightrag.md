@@ -74,7 +74,7 @@ Chunks are turned by an LLM into an entity and relation graph; entities, relatio
 7. Quality depends on the extraction model; the docs describe output loops and timeouts with local models.
 
 ## What could transfer to the WWOX Atlas
-Current state seen: `scientific_graph.py search` requires every query term as a substring; the curator catalog already has an SQLite FTS5 table. The Atlas already keeps direction, contrary evidence, qualifications and status, which LightRAG lacks.
+Current state seen: `scientific_graph (CLI) search` requires every query term as a substring; the curator catalog already has an SQLite FTS5 table. The Atlas already keeps direction, contrary evidence, qualifications and status, which LightRAG lacks.
 
 Candidates, in order of expected value over cost (all untested):
 1. **A hard token budget on query output.** A `--max-tokens` option that keeps whole records in rank order, reports what was omitted, and **reserves room for contrary and qualifying links first** (LightRAG has no such reservation; the Atlas needs it).

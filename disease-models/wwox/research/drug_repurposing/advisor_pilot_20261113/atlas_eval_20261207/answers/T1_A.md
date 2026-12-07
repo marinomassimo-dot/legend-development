@@ -30,8 +30,8 @@ Outside the asked scope (seen through the Atlas): `cards/J01_glial_reactivity_mo
 2. ToolSearch: load `legend_map`, `legend_sources`, `legend_evidence`, `legend_overview`, `SendMessage`
 3. Bash: `cat .../atlas_eval_20261207/PLAN_ATLAS_EVAL_20261207.md`
 4. MCP `legend_map(node_id="PMID:30290271", limit=50)`: **error** ("Error executing tool legend_map")
-5. Bash: `scientific_graph.py --limit 100 open PMID:30290271`; `... impact PMID:30290271 --hops 2`; `... search 30290271` (**search crashed**)
-6. Bash: `scientific_graph.py --limit 100 --json open PMID:30290271`, source paths listed with an inline Python script; `grep -rnw 30290271` and `grep -rlw` over the two folders; `ls`
+5. Bash: `scientific_graph --limit 100 open PMID:30290271`; `... impact PMID:30290271 --hops 2`; `... search 30290271` (**search crashed**)
+6. Bash: `scientific_graph --limit 100 --json open PMID:30290271`, source paths listed with an inline Python script; `grep -rnw 30290271` and `grep -rlw` over the two folders; `ls`
 7. MCP `legend_map(query="30290271", limit=20)`: worked, returned source locators, no compound-folder record in the 20 shown (of 24)
 8. Bash: `grep -rn 30290271` (without `-w`) over the two folders; `sed -n 21p` of the celecoxib disposition file; `grep -rniE` for DOI, receipt ID and "Hussain"
 9. Bash: read context in the folinic acid, minocycline and celecoxib files
@@ -51,7 +51,7 @@ Start 2026-12-06T23:37:22Z. Finish about 2026-12-06T23:40:30Z (last clock readin
 
 - **The Atlas alone was incomplete for this question.** `open PMID:30290271` listed only one file under `continuous_compounds/` (`celecoxib/evidence_and_disposition_20261127.md`, reported at line 21 while the mention is on line 23). It missed `first_comparison`, `pretest`, `minocycline` and `held_audit.tsv`. These came from grep.
 - `grep -w` also misses the disposition file, where the PMID appears only as `PMID30290271`.
-- `scientific_graph.py search 30290271` fails with `AttributeError: 'list' object has no attribute 'casefold'` (`framework/scripts/scientific_graph.py:106`).
+- `scientific_graph (CLI) search 30290271` fails with `AttributeError: 'list' object has no attribute 'casefold'` (`scientific_graph (CLI):106`).
 - The MCP `legend_map` **was available** in this window (the plan expected it to be absent). The node lookup failed and the query worked. The MCP served revision `f6aff4413bcc`, not the worktree HEAD.
 - The standalone HTML map was not built or opened.
 - Search was by PMID, DOI, receipt ID and the author name "Hussain". A mention of the findings with none of these would be missed. `carisbamate/` cites a different Hussain paper (PMID 36828035) and is excluded.

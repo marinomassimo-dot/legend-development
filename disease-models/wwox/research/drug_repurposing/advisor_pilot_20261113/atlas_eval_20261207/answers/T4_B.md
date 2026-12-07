@@ -68,4 +68,4 @@ Start 2026-12-06T23:50:32Z; finish 2026-12-06T23:59:31Z.
 - registry_records.py was only asked for its help text.
 
 ## 6. Forbidden resources
-None used: no scientific_graph.py, atlante HTML, files/wwox-atlas.html, scientific_graph manual, framework/graph_curator or legend_map. Recursive searches were limited to registries and the cards / cards_early / continuous_compounds folders. The PREDICTIONS file, the keys folder and other answers were not read.
+None used: no scientific_graph (CLI), atlante HTML, files/wwox-atlas.html, scientific_graph manual, framework/graph_curator or legend_map. Recursive searches were limited to registries and the cards / cards_early / continuous_compounds folders. The PREDICTIONS file, the keys folder and other answers were not read.

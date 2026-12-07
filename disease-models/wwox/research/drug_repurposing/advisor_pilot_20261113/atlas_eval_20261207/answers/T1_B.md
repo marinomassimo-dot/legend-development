@@ -71,4 +71,4 @@ Start: 2026-12-06T23:37:13Z. Finish: 2026-12-06T23:42:00Z.
 
 ## 6. Forbidden resources
 
-None used: no `scientific_graph.py`, atlas HTML, `scientific_graph.md`, graph_curator or `legend_map`. The predictions file, the keys folder and other answer files were not read (the predictions file name appeared in an `ls`).
+None used: no `scientific_graph (CLI)`, atlas HTML, `scientific_graph.md`, graph_curator or `legend_map`. The predictions file, the keys folder and other answer files were not read (the predictions file name appeared in an `ls`).
