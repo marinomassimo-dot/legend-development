@@ -3276,5 +3276,11 @@
    "log_sha256": "3bf380fc3618c8061f25c579bb63757792836497943bcd283856e6eff31e2c96",
    "clone": "REMOVED"
   }
- ]
+ ],
+ "SESSION_BINDING": {
+  "session_id": "4d06af43-380b-4128-aa47-71055565d8e4",
+  "name_at_binding": "he_am_20261207",
+  "bound_at": "2026-12-07T02:36:57Z",
+  "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; HE context 312k, checkpoint AL e3dafb0bc; ADV launched successor he_am_20261207"
+ }
 }
