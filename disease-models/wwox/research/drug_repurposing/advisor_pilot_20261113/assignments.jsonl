@@ -1135,3 +1135,4 @@
 {"assessment": "HOST", "id": "ADV-596", "key": "privacy-gate-fresh-blind-rerun-after-stage-4-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-07T17:34:22Z"}
 {"assessment": "HOST", "id": "ADV-597", "key": "privacy-gate-third-blind-set-after-stage-5-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-07T18:49:34Z"}
 {"assessment": "HOST", "id": "ADV-598", "key": "week-result-census-1-8-dec-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T12:13:45Z"}
+{"assessment": "HOST", "id": "ADV-599", "key": "codex-queue-top10-rerank-against-foundation-bar-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T12:18:07Z"}
