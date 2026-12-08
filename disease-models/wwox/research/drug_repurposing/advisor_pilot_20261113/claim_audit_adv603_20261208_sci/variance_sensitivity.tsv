@@ -1,0 +1,17 @@
+arm	bins_read_of_60	N	mean_S	sigma_log_rho0.6	sigma_log_rho1.0
+7b +/+ PTZ	37	20	0.514	0.69	0.83
+7b +/+ PTZ+ETS	60	16	0.477	0.96	1.12
+7b +/- PTZ	27	18	0.687	0.57	0.69
+7b +/- PTZ+ETS	60	12	0.553	0.80	0.95
+7d +/+ PTZ	60	12	0.269	1.09	1.30
+7d +/- PTZ	60	12	0.414	1.05	1.22
+7b -/- PTZ	53	6	1.673	0.54	0.67
+7d -/- PTZ	60	6	1.094	0.78	0.94
+
+case	interaction_n_per_cell (rho 0.6 .. rho 1.0)
+knockout 7b+7d; wild type PTZ-alone 7d (lithium experiment; ADV-061 held)	183 .. 318
+knockout 7b only; wild type PTZ-alone 7b (37 of 60 minutes read; ADV-600)	95 .. 141
+knockout 7b only; wild type PTZ+ETS arm 7b (60 of 60 minutes read; drug n.s. in wild type by the authors)	150 .. 211
+knockout 7b only; heterozygote PTZ-alone 7b (27 of 60 minutes read)	77 .. 115
+knockout 7b only; heterozygote PTZ+ETS 7b (60 of 60 minutes read)	115 .. 167
+knockout 7b only; wild type PTZ-alone 7d	183 .. 265

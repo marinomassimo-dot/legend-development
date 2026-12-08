@@ -1,0 +1,26 @@
+drug	case_rows	publications	scorecard_compound	A_tier	meets_A2_by_listing	current_tier_below_A2
+levetiracetam	24	10	Levetiracetam	A2	yes	no
+vigabatrin	23	11	Vigabatrin	A2	yes	no
+phenobarbital	20	12	(no scorecard row)	-	yes	-
+valproate	18	8	Valproate	A2	yes	no
+topiramate	14	8	Topiramate	A2	yes	no
+clobazam	12	7	Clobazam	A2	yes	no
+cannabidiol	8	3	Purified cannabidiol	A1	yes	YES
+cannabidiol	8	3	Cannabidivarin	A1	yes	YES
+clonazepam	7	4	Clonazepam	A2	yes	no
+lamotrigine	7	3	Lamotrigine	A0	yes	YES
+carbamazepine	6	4	Carbamazepine	A0	yes	YES
+phenytoin	4	3	Phenytoin	A1	yes	YES
+zonisamide	4	4	Zonisamide	A0	yes	YES
+lacosamide	3	1	Lacosamide	A1	yes	YES
+midazolam	3	1	(no scorecard row)	-	yes	-
+oxcarbazepine	3	2	Oxcarbazepine	A0	yes	YES
+perampanel	3	2	perampanel	A0	yes	YES
+rufinamide	3	2	Rufinamide	A2	yes	no
+pyridoxine	2	2	Pyridoxine	A0	yes	YES
+pyridoxine	2	2	Pyridoxamine	A0	yes	YES
+diazepam	2	1	(no scorecard row)	-	yes	-
+ethosuximide	2	2	ethosuximide (cycle 2026-11-23)	A4	yes	no
+nitrazepam	2	2	(no scorecard row)	-	yes	-
+brivaracetam	1	1	Brivaracetam	A0	yes	YES
+fenfluramine	1	1	Fenfluramine	A1	yes	YES
