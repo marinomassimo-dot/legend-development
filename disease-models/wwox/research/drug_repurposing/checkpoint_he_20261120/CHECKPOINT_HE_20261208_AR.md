@@ -33,7 +33,7 @@ still hold. Never edited once committed; an addendum is a new file.
 - A word list that gains blocking power needs invented non-linked sentences that meet every other part of the rule, in
   each language (Spanish and French "son", the gene `SON`, Spanish "He" blocked for some hours).
 - After any change to the scan, set `GUARDS_WRITTEN_FOR` to `scan_source_digest()` (helper
-  `~/.claude/jobs/5b9f130f/tmp/digest.py`), and bump `BASE_SUITE_SIZE` (now 134). A digest can by chance contain a
+  digest.py in the temporary folder of job 5b9f130f), and bump `BASE_SUITE_SIZE` (now 134). A digest can by chance contain a
   name the detector-source test forbids: change a comment word and reseal.
 - Other helpers in that folder: `measure_all.py` (all blind sets, counts only; their sentences stay out of git and out
   of messages), `compare.py` (findings before and after on the tree), `wt_report24.py` (removable worktrees).
