@@ -93,3 +93,12 @@ Lithium (narrow window with serial levels: the named counterexample), valproate,
 ## 9. Files
 
 In this folder: [`prediction.md`](prediction.md) (written before scoring) and [`scorecard.tsv`](scorecard.tsv). Scripts in [`scripts/`](scripts/): `build_base.py` parses the queue table, `build_table.py` maps rows to dossier folders and verdict paragraphs, `make_scorecard.py` applies the explicit overrides and writes the scorecard. Run the three in that order from the repository root with `python3 -I`, each with the paths its header states; the intermediate JSON files are not kept in the repository.
+
+---
+
+**Dated corrections, ADV 2026-12-08 (history above is not edited; each line cites its source and says how far it was checked).**
+
+1. Ethosuximide has TWO published human case rows, not one (ADV-602, `case_treatment_adv602_20261208_sci/RESULT.md`: PMID 36779245 Table 2 Patient 6 was missed by section 0 of this README and by the census W2.5). One reader, not yet re-opened by ADV. The human record still gives no per-drug outcome for it.
+2. Topiramate case: only one of the two three-month intervals was on topiramate (ADV-602, one reader).
+3. Under this README's own A2 rule, cannabidiol, lacosamide, lamotrigine, zonisamide, oxcarbazepine and brivaracetam are under-tiered (ADV-602). The ranking is therefore provisional until a combined re-tier after ADV-600b (blind scoring) and ADV-601 (ethosuximide sizing).
+4. Variance source (ADV-600 window, `blind_scoring_adv600_20261208_sci/interaction_n_check.py`, one reader, recomputation by ADV-601 pending): the 180-320 animals per cell took its wild-type variance from the lithium experiment (Fig 7d); with the ethosuximide experiment's own wild-type arm (Fig 7b) the same calculation gives 95-141.
