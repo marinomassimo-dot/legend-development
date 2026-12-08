@@ -1136,3 +1136,6 @@
 {"assessment": "HOST", "id": "ADV-597", "key": "privacy-gate-third-blind-set-after-stage-5-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-07T18:49:34Z"}
 {"assessment": "HOST", "id": "ADV-598", "key": "week-result-census-1-8-dec-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T12:13:45Z"}
 {"assessment": "HOST", "id": "ADV-599", "key": "codex-queue-top10-rerank-against-foundation-bar-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T12:18:07Z"}
+{"assessment": "HOST", "id": "ADV-600", "key": "blind-independent-scoring-of-compound-sample-vs-foundation-bar-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T12:38:41Z"}
+{"assessment": "HOST", "id": "ADV-601", "key": "ethosuximide-spike-wave-endpoint-sizing-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T12:38:44Z"}
+{"assessment": "HOST", "id": "ADV-602", "key": "published-wwox-case-antiseizure-drug-timeline-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T12:38:47Z"}
