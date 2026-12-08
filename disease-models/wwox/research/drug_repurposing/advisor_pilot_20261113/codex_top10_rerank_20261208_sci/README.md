@@ -92,4 +92,4 @@ Lithium (narrow window with serial levels: the named counterexample), valproate,
 
 ## 9. Files
 
-`prediction.md` (before scoring), `scorecard.tsv`, `scripts/build_base.py`, `scripts/build_table.py`, `scripts/make_scorecard.py` (rerun: `python3 -I scripts/make_scorecard.py <table.json> <this folder> <base.json>`, inputs rebuilt by the two earlier scripts).
+In this folder: [`prediction.md`](prediction.md) (written before scoring) and [`scorecard.tsv`](scorecard.tsv). Scripts in [`scripts/`](scripts/): `build_base.py` parses the queue table, `build_table.py` maps rows to dossier folders and verdict paragraphs, `make_scorecard.py` applies the explicit overrides and writes the scorecard. Run the three in that order from the repository root with `python3 -I`, each with the paths its header states; the intermediate JSON files are not kept in the repository.
