@@ -1,0 +1,59 @@
+pmid	first_author	year	label_in_paper	drugs_in_printed_order_with_outcome_code	age_at_start_or_response	stated_response	development
+24456803	Abdel-Salam	2014	II:1	VPA:BC LTG:BC	seizures from 40 days; drug start not stated	partial control	not stated
+24456803	Abdel-Salam	2014	II:4	VPA:BC LTG:BC	seizures from 2 months; response described at 12 months	partial response	severe delay
+27495153	Elsaadany	2016	Patient 1	PB:N CZP:N PHT:N LEV:N	seizures from 7 weeks	all failed	severe impairment
+27495153	Elsaadany	2016	Patient 2	PB:BC CLB:BC TPM:BC	seizures from 7 weeks	partial response; intractable at 16 months	not stated
+28721938	Tarta-Arsene	2017	single case	PB:B VGB:B ACTH:B	PB at 4 weeks; seizure free at 6 months	PB controlled focal seizures only; VGB full control for one month then relapse; ACTH full seizure control, EEG still abnormal; seizures returned when PB taper was considered and later resisted all drugs	no motor or cognitive development
+29808465	Johannsen	2018	Patient 2	KD:N	spasms from 2 months; status at 10 years	refractory to drugs and diet	no development
+30061856	Ko	2018	WWOX (1)	KD:B	cohort row	at least 90% reduction at 3, 6 and 12 months	not stated
+30361190	Shaukat	2018	Case 1	STER:B VGB:B LEV:B	steroid at about 7 months	steroid partial; spasms resolved with VGB; later seizure types improved with LEV; infrequent seizures at 2 years	profound delay at 2 years
+30361190	Shaukat	2018	Case 2	PB:B VGB:B VPA:NC CLB:NC	PB at about 5 weeks; VGB at 4 months	PB improved; VGB partial; spasms at 11 months on VGB, VPA, CLB, PB	profound delay
+30362252	Davids	2019	single case	PB:NC TPM:NC B6:NC	seizures from 2 weeks	little relief	not stated
+32037574	Su	2020	single case	PB:BC TPM:BC	not in abstract	seizures controlled (duration not in abstract)	poor prognosis stated
+33336130	Mir	2020	WWOX (1)	KD:L	cohort row	no outcome by gene	not stated
+35573960	Riva	2022	single case	VPA:N VGB:N CZP:N CLB:N LEV:N RFM:N CBD:N PB:A NZP:A ACTH:N KD:N	not stated per drug	ineffective; PB and nitrazepam adverse (drowsiness or secretions)	multi-daily seizures
+35715422	Yang	2022	Patient 10	OXC:X	seizure onset 3.5 months	text: effective; table: ineffective column	not stated
+35792847	Al Baradie	2022	Patient 1.1	LEV:B	seizures from 6 months; controlled at 9 years 9 months	one seizure every 6-10 months; longest seizure-free interval 21 months	profound delay
+35792847	Al Baradie	2022	Patient 1.2	PB:L TPM:L LTG:L CBZ:L LEV:L CLB:L	seizures from 6 months	tonic seizures several times a week on the last three	global delay
+35792847	Al Baradie	2022	Patient 2.1	VGB:B	started at onset (2 months)	controlled; myoclonic seizures on a later EEG	no visual fixation
+35792847	Al Baradie	2022	Patient 2.2	LEV:L VGB:B	LEV then VGB after hypsarrhythmia (onset 2 months)	controlled on VGB	non-verbal, non-ambulatory
+35792847	Al Baradie	2022	Patient 3.1	PB:N CZP:N TPM:N KD:B	onset 2 months; diet after 14 months of age or later	refractory to the drugs; responded well to the diet	non-verbal, non-ambulatory
+35792847	Al Baradie	2022	Patient 3.2	PB:L LEV:L VPA:L	not stated	no outcome	profound delay
+35792847	Al Baradie	2022	Patient 4	LEV:BC TPM:BC VPA:L	onset 6 months	myoclonic and focal seizures controlled on LEV and TPM	not stated
+35792847	Al Baradie	2022	Patient 5	VPA:L TPM:L CZP:L VGB:L	onset 40 days	no outcome after VGB was added	delay and regression
+35792847	Al Baradie	2022	Patient 6	VGB:B KD:L	VGB at onset (3 weeks); diet at 11 months	VGB controlled; breakthrough with fever; seizure free about 9 months at last visit while on the diet	globally delayed
+36537114	Chong	2023	Patient 1	KD:B	not stated	notably improved seizure control	profound delay
+36537114	Chong	2023	Patient 2	KD:B	not stated	notably improved seizure control	profound delay
+36537114	Chong	2023	Patient 4	KD:B	not stated	notably improved seizure control	profound delay
+36537114	Chong	2023	text patient (number not resolved on the held surface)	CLB:NC VGB:NC ZNS:NC	at 2 years	poorly controlled	severely impaired
+36779245	Oliver	2023	Patient 1	PB:L VPA:L RFM:L VGB:L PHT:L	seizure onset 2 d; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 2	LEV:L VPA:L LTG:L CLB:L CBZ:L ACTH:L CZP:L	seizure onset 34 d; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 3	VGB:L VPA:L LEV:L CZP:L	seizure onset 2 m; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 4	PB:L RFM:L LEV:L CBZ:L	seizure onset 7 d; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 5	VPA:L LEV:L	seizure onset 1 m; drug ages not printed	not drug resistant (current VPA; LEV stopped)	not stated
+36779245	Oliver	2023	Patient 6	CLB:L TPM:L CBD:L MDZ:L PER:L PB:L LEV:L CZP:L OXC:L VGB:L LCM:L ESM:L LTG:L DZP:L	seizure onset 2.5 m; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 7	LTG:L ZNS:L CLB:L LCM:L MDZ:L PHT:L PB:L STER:L ACTH:L TPM:L KD:L VGB:L VPA:L LEV:L	seizure onset 17 d; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 8	VGB:L PB:L DZP:L	seizure onset 14 d; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 9	LEV:L OXC:L CBD:L	seizure onset 10 m; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 10	LEV:L VGB:L CBD:L	seizure onset 4 m; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 11	CLB:L LCM:L CBD:L LEV:L CBZ:L STER:L VGB:L KD:L VPA:L	seizure onset 1 d; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 12	VPA:L KD:L PB:L LEV:L TPM:L CLB:L MDZ:L	seizure onset 2 m; drug ages not printed	drug resistant; no per-drug outcome	not stated
+36779245	Oliver	2023	Patient 13	VPA:L LTG:L BRV:L VGB:L LEV:L CLB:L TPM:L PER:L	seizure onset 4 m; drug ages not printed	drug resistant; no per-drug outcome	not stated
+37583270	Nagarajan	2023	row 37	STER:N VGB:B	seizures from 2 months; seizure free at 12 months	hormonal therapy failed; response with vigabatrin	not stated
+37583270	Nagarajan	2023	row 38	STER:B NZP:B	spasms from 3 months; seizure free at 12 months	hormonal response then relapse; response with nitrazepam	non-ambulatory
+37583270	Nagarajan	2023	row 39	STER:N ZNS:B	seizures from 2 months; seizure free at 6 months	hormonal therapy failed; response with zonisamide; spasms persisted in outcome column	not stated
+37583270	Nagarajan	2023	row 40	STER:N KD:N	spasms from 2 months; at 30 months	poor responder; diet failed	non-ambulatory
+37974179	Dong	2023	single case	VPA:NC TPM:NC	seizures from 15 days	not effective	not stated
+38256219	Vetri	2024	#007	LEV:L PHT:L VGB:L	age 7 at testing	no outcome (a fourth abbreviation, PH, is not defined by the paper)	severe
+38407561	Nishino	2024	single case	B6:NC ZNS:NC ACTH:N	early infancy	seizures not relieved; intractable	severe delay
+39101447	You	2024	single case	LEV:BC PB:BC TPM:B VGB:B	LEV+PB at onset (19 days); TPM at 5 months; VGB at 8 months	about 3 months without recurrence on LEV+PB; about 3 months after TPM; seizures decreased with VGB, none visible at 13 months, some still on EEG at 11 months	no motor milestones
+39416860	Feng	2024	single case	PB:L LEV:L	not stated	no seizure outcome; died at 6 months	not stated
+39507621	Teplyshova	2024	single case	PB:L VPA:L CBZ:L TPM:L LEV:L ESM:L PER:L	not stated per drug	no sustained positive effect of the list; spasms and autonomic seizures stopped by 1.5 years (not attributed)	severe
+40126049	Cerulli Irelli	2025	WWOX (3 pts), responders	CBD:B	add-on	at least 50% reduction (2 of 3)	not stated
+40126049	Cerulli Irelli	2025	WWOX (3 pts), responders (second)	CBD:B	add-on	at least 50% reduction (2 of 3)	not stated
+40126049	Cerulli Irelli	2025	WWOX (3 pts), non-responder	CBD:N	add-on	below 50% reduction	not stated
+41442931	Choi	2026	child 1	VGB:A	not in abstract	MRI signal changes during vigabatrin	profound delay
+41442931	Choi	2026	child 2	VGB:A	not in abstract	MRI signal changes during vigabatrin	profound delay
+42092735	Serce Pehlevan	2026	single case	PB:B VGB:N VPA:B CLB:B	PB after day 14; seizure free 1 month at age 4 months	PB marked reduction; spasms continued with VGB; fewer with VPA; ceased after CLB was added	movement disorder persisted
+42193054	Sapuppo	2026	single case	LEV:N CBZ:L	neonatal	seizures persisted; drug resistant	died before 3 months
+42334048	Villanueva	2026	WWOX (1)	FFA:L	cohort row	no outcome by gene	not stated
