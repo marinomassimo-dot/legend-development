@@ -1,0 +1,13 @@
+Exact one-sided 95 percent lower bound on the alive fraction at P90, if the replicate reproduces 10 of 13:
+  n=13: 10 alive, lower bound 0.505
+  n=20: 15 alive, lower bound 0.544
+  n=26: 20 alive, lower bound 0.595
+Fisher one-sided, high-dose arm alive against an arm with zero alive at P90:
+  n=5 per arm, 4 alive of 5 versus 0 of 5: p=0.02381
+  n=8 per arm, 6 alive of 8 versus 0 of 8: p=0.00350
+  n=10 per arm, 8 alive of 10 versus 0 of 10: p=0.00036
+  n=13 per arm, 10 alive of 13 versus 0 of 13: p=0.00005
+If the true high-dose alive fraction in the new laboratory were only 0.5, power (one-sided Fisher 0.05, other arm 0) by n:
+  n=10: power 0.828
+  n=13: power 0.952
+  n=20: power 0.994
