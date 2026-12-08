@@ -44,4 +44,4 @@ Not medical advice. No dose, regimen or concentration of any drug appears here.
 
 ## Update 2026-12-08
 
-The fresh window was stopped too; see `02_second_stop_and_checks.md`. Ending condition of the stop record reached.
+The fresh window was stopped too; see `02_second_stop_and_checks.md`. The ending condition of the stop record is reached.
