@@ -1,0 +1,31 @@
+compound	query_term	hits	pmids
+acetazolamide	acetazolamide	0	
+brivaracetam	brivaracetam	0	
+clemastine	clemastine	0	
+clobazam	clobazam	0	
+creatine monohydrate	creatine	0	
+cannabidiol	cannabidiol	0	
+ethosuximide	ethosuximide	0	
+fenfluramine	fenfluramine	0	
+lacosamide	lacosamide	0	
+levetiracetam	levetiracetam	0	
+levocarnitine	carnitine	1	33854788
+lithium	lithium	1	32000863
+memantine	memantine	0	
+N-acetylcysteine	(acetylcysteine OR 'N-acetyl-L-cysteine')	2	41677633 37897534
+perampanel	perampanel	0	
+phenytoin	phenytoin	0	
+radiprodil	radiprodil	0	
+rufinamide	rufinamide	0	
+taurine	taurine	1	32180796
+thiamine	thiamine	0	
+topiramate	topiramate	1	32037574
+triheptanoin	triheptanoin	0	
+valproate	(valproate OR 'valproic acid')	2	31353122 23464470
+vigabatrin	vigabatrin	2	41442931 39101447
+ketamine	ketamine	0	
+carbamazepine	carbamazepine	0	
+trimetadione	(trimethadione OR trimetadione)	0	
+D-serine	'D-serine'	0	
+bovine lactoferrin	lactoferrin	0	
+flunarizine	flunarizine	0	

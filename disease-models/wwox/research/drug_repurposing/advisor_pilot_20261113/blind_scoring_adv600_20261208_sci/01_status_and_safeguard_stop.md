@@ -41,3 +41,7 @@ Not medical advice. No dose, regimen or concentration of any drug appears here.
 2. Held texts under `files/` (Piard 2019 supplement, Aqeilan 2021 Table S1, Cheng 2020 assets) and the
    intervention census `disease-models/wwox/analysis/downstream_wwox_independent_rescue_census_20260921.md`.
 3. Safety axis from US labels (openFDA `drug/label`) and PubMed abstracts for compounds without a US label.
+
+## Update 2026-12-08
+
+The fresh window was stopped too; see `02_second_stop_and_checks.md`. Ending condition of the stop record reached.
