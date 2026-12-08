@@ -1143,3 +1143,5 @@
 {"assessment": "HOST", "id": "ADV-604", "key": "combined-retier-of-adv599-after-audit-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T13:35:37Z"}
 {"assessment": "HOST", "id": "ADV-605", "key": "foundation-bar-for-interventions-outside-the-compound-queue-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T14:13:35Z"}
 {"assessment": "HOST", "id": "ADV-606", "key": "decisive-experiment-package-wwox-null-pups-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T15:00:04Z"}
+{"changed": [], "note": "", "residual": [], "result": "CHANGED", "rome_date": "2026-12-08", "state": "RECONCILED", "utc": "2026-12-08T16:14:25Z"}
+{"changed": ["RP-047", "RP-062"], "note": "RP-062 added (Foundation bar); RP-047 next_action updated; two rows lost a leading space only", "residual": [], "result": "CHANGED", "rome_date": "2026-12-08", "state": "RECONCILED", "utc": "2026-12-08T16:17:09Z"}
