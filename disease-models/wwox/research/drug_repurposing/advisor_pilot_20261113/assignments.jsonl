@@ -1140,3 +1140,4 @@
 {"assessment": "HOST", "id": "ADV-601", "key": "ethosuximide-spike-wave-endpoint-sizing-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T12:38:44Z"}
 {"assessment": "HOST", "id": "ADV-602", "key": "published-wwox-case-antiseizure-drug-timeline-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T12:38:47Z"}
 {"assessment": "HOST", "id": "ADV-603", "key": "claim-level-verification-of-adv599-rows-that-decide-next-step-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T13:21:26Z"}
+{"assessment": "HOST", "id": "ADV-604", "key": "combined-retier-of-adv599-after-audit-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-08T13:35:37Z"}
