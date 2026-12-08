@@ -19,7 +19,7 @@ for pid, c in enumerate(cells[1:], 1):
     text = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", marked)))
     for d in re.split(r"[ ,]+", text):
         d = d.strip()
-        if d:
+        if d and d != "_":
             by_drug.setdefault(d.strip("_"), []).append((pid, d.startswith("_")))
 print("drug\tpatients_listing\tpatients_marked_current")
 for d in sorted(by_drug):
