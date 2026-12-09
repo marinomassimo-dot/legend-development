@@ -1148,3 +1148,4 @@
 {"assessment": "HOST", "id": "ADV-607", "key": "unconsumed-disease-reads-and-discovery-questions-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-09T07:13:59Z"}
 {"assessment": "HOST", "id": "ADV-608", "key": "cerebellar-oxphos-composition-or-neuron-intrinsic-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-09T07:26:43Z"}
 {"assessment": "HOST", "id": "ADV-609", "key": "forebrain-arm-of-question-a-stage-sets-per-animal-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-09T07:47:54Z"}
+{"assessment": "HOST", "id": "ADV-610", "key": "question-b-graded-loss-or-one-interface-held-allele-tables-sci", "origin": "host", "recipient": "Science", "state": "DRAFTED", "utc": "2026-12-09T08:00:52Z"}
