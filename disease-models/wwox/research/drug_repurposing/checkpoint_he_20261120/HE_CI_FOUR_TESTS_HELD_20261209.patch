@@ -1,0 +1,144 @@
+diff --git a/disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/test_ranking_it8.py b/disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/test_ranking_it8.py
+index 727831b15..39bb02ce5 100755
+--- a/disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/test_ranking_it8.py
++++ b/disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/test_ranking_it8.py
+@@ -601,7 +601,7 @@ class WithTheView(unittest.TestCase):
+         U = self.rv.UI_IT
+         html = self.rv.render(self.P)
+         sec = html[html.index('id="ranking"'):html.index('id="rankingprint"')]
+-        for must in ("Graduatoria provvisoria", "non è consiglio medico", "Gruppi di priorità", "Elenco completo", "Evoluzione"):
++        for must in ("Provisional ranking", "not medical advice", "Priority groups", "Complete list", "Evolution"):
+             self.assertIn(must, sec)
+         for k in ("rk_btn_tsv", "rk_btn_json", "rk_btn_print1", "rk_count", "nav_ranking"):
+             self.assertTrue(U[k].strip())
+diff --git a/disease-models/wwox/research/drug_repurposing/view/shareable_sources.json b/disease-models/wwox/research/drug_repurposing/view/shareable_sources.json
+index f221849cb..b76466865 100644
+--- a/disease-models/wwox/research/drug_repurposing/view/shareable_sources.json
++++ b/disease-models/wwox/research/drug_repurposing/view/shareable_sources.json
+@@ -288,11 +288,11 @@
+       },
+       {
+         "find": "and research PDK inhibitors (AZD7545, VER-246608). Devimistat is NOT counted: DGIdb gives it no action type on PDK2-4.",
+-        "replace": "and research PDK inhibitors. A further candidate is NOT counted: its catalogue record gives no action type on PDK2-4 (dato di una fonte non inclusa in questa versione)."
++        "replace": "and research PDK inhibitors. A further candidate is NOT counted: its catalogue record gives no action type on PDK2-4 (data from a source not included in this version)."
+       },
+       {
+         "find": "MCT1 blockade (AZD3965 in DGIdb)",
+-        "replace": "MCT1 blockade (a research MCT1 inhibitor; dato di una fonte non inclusa in questa versione)"
++        "replace": "MCT1 blockade (a research MCT1 inhibitor; data from a source not included in this version)"
+       },
+       {
+         "find": "Set aside, not excluded: suvecaltamide, Z944, TTA-A2, ML218 (access and independence not established).",
+@@ -304,31 +304,31 @@
+       },
+       {
+         "find": "clinical candidate by ChEMBL, max phase 1, no curated mechanism row",
+-        "replace": "status and mechanism statements withheld: dato di una fonte non inclusa in questa versione"
++        "replace": "status and mechanism statements withheld: data from a source not included in this version"
+       },
+       {
+         "find": "(sodium dichloroacetate, ChEMBL mechanism rows INHIBITOR at PDK1 to PDK4, clinical candidate, access: experimental)",
+-        "replace": "(sodium dichloroacetate; mechanism, status and access statements withheld: dato di una fonte non inclusa in questa versione)"
++        "replace": "(sodium dichloroacetate; mechanism, status and access statements withheld: data from a source not included in this version)"
+       },
+       {
+         "find": "DCA inhibits PDK isoforms (ChEMBL curated mechanism, enzyme level, potency not reproduced here)",
+-        "replace": "DCA inhibits PDK isoforms (enzyme level; dato di una fonte non inclusa in questa versione; potency not reproduced here)"
++        "replace": "DCA inhibits PDK isoforms (enzyme level; data from a source not included in this version; potency not reproduced here)"
+       },
+       {
+         "find": "(ChEMBL_37 curated mechanism: 'Voltage-gated T-type calcium channel blocker'; max phase 2; no approval statement in any source used)",
+-        "replace": "(mechanism, phase and approval statements withheld: dato di una fonte non inclusa in questa versione)"
++        "replace": "(mechanism, phase and approval statements withheld: data from a source not included in this version)"
+       },
+       {
+         "find": "Catalogue: experimental for the sodium salt (ChEMBL), status unverified in DGIdb;",
+-        "replace": "Catalogue access statements withheld (dato di una fonte non inclusa in questa versione);"
++        "replace": "Catalogue access statements withheld (data from a source not included in this version);"
+       },
+       {
+         "find": "ChEMBL records a clinical-candidate statement only;",
+-        "replace": "the catalogue status statement is withheld (dato di una fonte non inclusa in questa versione);"
++        "replace": "the catalogue status statement is withheld (data from a source not included in this version);"
+       },
+       {
+         "find": "The comparator (butyric acid in ChEMBL) was more potent than the phenylbutyrate class on HDAC3 and HDAC8 in one ChEMBL document; on HDAC1 and HDAC2 the held table gives butyric acid two values (16 and 300 micromolar for HDAC1; 12 and 400 micromolar for HDAC2) that bracket the phenylbutyrate values (64 micromolar for the acid, 162 micromolar for the sodium salt), and which document carries which value is not resolvable from the held aggregate rows, so that premise is document-dependent. In the held ChEMBL table its HDAC6 value is only a lower bound, above 2 millimolar, a bound that lies below the 5 millimolar applied, so HDAC6 inhibition at that level is neither shown nor excluded",
+-        "replace": "The comparator was more potent than the phenylbutyrate class on class-I HDAC enzymes in one source document but weaker in another (dato di una fonte non inclusa in questa versione), so that premise is document-dependent. HDAC6 inhibition at the applied level is neither shown nor excluded"
++        "replace": "The comparator was more potent than the phenylbutyrate class on class-I HDAC enzymes in one source document but weaker in another (data from a source not included in this version), so that premise is document-dependent. HDAC6 inhibition at the applied level is neither shown nor excluded"
+       }
+     ],
+     "lead_fields": [
+@@ -336,7 +336,7 @@
+         "id": "LD-001",
+         "field": "why",
+         "expect_startswith": "ChEMBL curated mechanism (T-type blocker",
+-        "replace": "A catalogue mechanism statement (T-type blocker, three subtypes; dato di una fonte non inclusa in questa versione) coherent with a direction-evaluable need; structurally unrelated to ethosuximide, the only drug result of the need. Mechanism-level discriminator only; apinocaltamide sources are abstract-level, adult rodents and healthy adults."
++        "replace": "A catalogue mechanism statement (T-type blocker, three subtypes; data from a source not included in this version) coherent with a direction-evaluable need; structurally unrelated to ethosuximide, the only drug result of the need. Mechanism-level discriminator only; apinocaltamide sources are abstract-level, adult rodents and healthy adults."
+       },
+       {
+         "id": "LD-002",
+@@ -348,7 +348,7 @@
+         "id": "LD-002",
+         "field": "why",
+         "expect_startswith": "Stated action is agonism",
+-        "replace": "Stated action is agonism of NMDA-receptor subunits (dato di una fonte non inclusa in questa versione), the opposite sign to a need whose direction is down. Caveats: the catalogue holds no curated mechanism row for either compound; the rows are family-level listings, not subunit-selective statements, and their identity was verified against the source's own identifiers. The sign is right pharmacologically (aspartate at the glutamate site, glycine as co-agonist) but the classification rests on weak rows; it is not a dose or suitability statement."
++        "replace": "Stated action is agonism of NMDA-receptor subunits (data from a source not included in this version), the opposite sign to a need whose direction is down. Caveats: the catalogue holds no curated mechanism row for either compound; the rows are family-level listings, not subunit-selective statements, and their identity was verified against the source's own identifiers. The sign is right pharmacologically (aspartate at the glutamate site, glycine as co-agonist) but the classification rests on weak rows; it is not a dose or suitability statement."
+       },
+       {
+         "id": "LD-003",
+@@ -360,7 +360,7 @@
+         "id": "LD-003",
+         "field": "why",
+         "expect_startswith": "The 'opposed' flag",
+-        "replace": "The 'opposed' flag rested on one ligand row (dato di una fonte non inclusa in questa versione) beside a run of unrelated transporter rows. The cause was an identity error in the database export (a target identifier read as a gene identifier), not a gene-list expansion or a name collision; after the repair the rows sit on their true receptor targets, which are not targets of this need. Neither an opposite nor a consistent mechanism is established. The compounds' real pharmacology may bear on seizure control through receptors this need does not list; that is not assessed here."
++        "replace": "The 'opposed' flag rested on one ligand row (data from a source not included in this version) beside a run of unrelated transporter rows. The cause was an identity error in the database export (a target identifier read as a gene identifier), not a gene-list expansion or a name collision; after the repair the rows sit on their true receptor targets, which are not targets of this need. Neither an opposite nor a consistent mechanism is established. The compounds' real pharmacology may bear on seizure control through receptors this need does not list; that is not assessed here."
+       },
+       {
+         "id": "LD-003",
+@@ -378,19 +378,19 @@
+         "id": "LD-004",
+         "field": "why",
+         "expect_startswith": "Need direction is uncertain",
+-        "replace": "Need direction is uncertain, so exploration only. The catalogue holds no curated mechanism row for EIF2AK4; the target appears only in listings from sources not included in this version (dato di una fonte non inclusa in questa versione): a pharmacogenomic association for five antipsychotics (an association, not modulation) and a screen-level row of a research kinase inhibitor among many targets. That kinase-inhibitor candidate has no row in the priorities for this need, so search and coverage disagree on it (not resolved here). The only GCN2 datum is genetic suppression in a fly model: genetic suppression is not pharmacology."
++        "replace": "Need direction is uncertain, so exploration only. The catalogue holds no curated mechanism row for EIF2AK4; the target appears only in listings from sources not included in this version (data from a source not included in this version): a pharmacogenomic association for five antipsychotics (an association, not modulation) and a screen-level row of a research kinase inhibitor among many targets. That kinase-inhibitor candidate has no row in the priorities for this need, so search and coverage disagree on it (not resolved here). The only GCN2 datum is genetic suppression in a fly model: genetic suppression is not pharmacology."
+       },
+       {
+         "id": "LD-004",
+         "field": "reopening_condition",
+         "expect_startswith": "(i) phospho-GCN2",
+-        "replace": "(i) phospho-GCN2 / ATF4 elevation in a Wwox-deficient neural system; or (ii) a selective GCN2 modulator, or a curated mechanism row for EIF2AK4, with a stated action. A screen-level row of a multi-kinase compound (dato di una fonte non inclusa in questa versione) does not reopen it: it carries no selectivity or mechanism."
++        "replace": "(i) phospho-GCN2 / ATF4 elevation in a Wwox-deficient neural system; or (ii) a selective GCN2 modulator, or a curated mechanism row for EIF2AK4, with a stated action. A screen-level row of a multi-kinase compound (data from a source not included in this version) does not reopen it: it carries no selectivity or mechanism."
+       },
+       {
+         "id": "LD-005",
+         "field": "why",
+         "expect_startswith": "PANX1 is an intervention target",
+-        "replace": "PANX1 is an intervention target of the need, but the catalogue returns no compound for it (no curated mechanism row, no database row). Some blockers exist in the catalogue under other targets and are not linked by name. Paralogue listings on PANX2 and PANX3 (dato di una fonte non inclusa in questa versione) are not PANX1 evidence and are not used. The only WWOX datum (one slice, one blocker) is a rise in burst frequency, never tested."
++        "replace": "PANX1 is an intervention target of the need, but the catalogue returns no compound for it (no curated mechanism row, no database row). Some blockers exist in the catalogue under other targets and are not linked by name. Paralogue listings on PANX2 and PANX3 (data from a source not included in this version) are not PANX1 evidence and are not used. The only WWOX datum (one slice, one blocker) is a rise in burst frequency, never tested."
+       }
+     ],
+     "lead_substrings": [
+@@ -398,7 +398,7 @@
+         "id": "LD-006",
+         "field": "why",
+         "find": "(ChEMBL: ataluren 80S ribosome modulator)",
+-        "replace": "(dato di una fonte non inclusa in questa versione)"
++        "replace": "(data from a source not included in this version)"
+       }
+     ]
+   },
+diff --git a/framework/scripts/test_repurposing_view.py b/framework/scripts/test_repurposing_view.py
+index eb1ff66e3..ffb09fc1a 100755
+--- a/framework/scripts/test_repurposing_view.py
++++ b/framework/scripts/test_repurposing_view.py
+@@ -1254,8 +1254,8 @@ class SourceWordingFixes(unittest.TestCase):
+         txt = json.dumps(rv.UI_IT, ensure_ascii=False) + json.dumps(rv.POS_IT, ensure_ascii=False)
+         for bad in ("prima di sperare", "Controprova", "controprova", "Prova mancante", "e o nessun", "disegnare un test", "una indicazione", "Perché lo studiamo", "Nessun risultato di assenza"):
+             self.assertNotIn(bad, txt)
+-        self.assertIn("before considering the hypothesis", txt)
+-        self.assertIn("design a test", txt)
++        self.assertIn("before the hypothesis is considered", txt)
++        self.assertIn("before a test can be designed", txt)
+         self.assertIn("investigational", rv.UI_IT["acc_experimental"])
+         self.assertIn("hypothesis from the target, no test in WWOX", rv.UI_IT["g3_cell_F3"])
+         self.assertIn("hypothesis, weak WWOX readout", rv.UI_IT["g3_cell_F2"])

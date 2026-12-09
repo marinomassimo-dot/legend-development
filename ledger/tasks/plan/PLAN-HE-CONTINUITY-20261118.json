@@ -2170,6 +2170,13 @@
      "accepted_at": "2026-12-07T20:17:53Z",
      "evidence": "11.1 GB free; nothing removable under the launcher rules; candidates needing a decision reported to ADV and the operator",
      "updated_at": "2026-12-07T20:17:53Z"
+    },
+    {
+     "step": "Repair the four red Codex-owned tests (test_ranking_it8 x1, test_repurposing_view x3): tests and expectations only, hand back wording/claim-label protections to ADV, land on main, confirm the Public release gate on the exact SHA",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-09 ~21:50Z accepting HE option A",
+     "accepted_at": "2026-12-09T21:49:04Z"
     }
    ]
   }
@@ -3852,6 +3859,13 @@
    "at": "2026-12-07T20:17:53Z",
    "source": "ADV message 2026-12-07 consuming stage 6: idle-time line",
    "step_sha256": "3549173b6121",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-09T21:49:04Z",
+   "source": "ADV message 2026-12-09 ~21:50Z accepting HE option A",
+   "step_sha256": "5da947549313",
    "reopened_block": false,
    "authorised_by": null
   }
