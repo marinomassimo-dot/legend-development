@@ -10,13 +10,14 @@ critical. Tool: `python3 framework/scripts/storage_policy.py report` / `sweep`.
 therefore not an option for these; what ships is the derivation (a manifest, a regenerator),
 never the derived bytes. The repository carries the *index* of what is outside it.
 
-## Five classes
+## Six classes
 
 | Class | What | Where | Rule |
 |---|---|---|---|
 | A. Evidence that cannot be republished | full texts, supplements, page crops, purchased papers | `files/fulltext`, `files/supplement`, `files/figures`, `files/deepening_downloads` | Keep on the VPS while a claim, receipt or open question cites it. Archive on the operator's Mac once untouched for 60 days AND not cited by open work; leave a stub line in `files/ARCHIVE_INDEX.tsv` (id, original name, SHA-256, size, date archived, Mac folder). Never delete before the operator confirms the Mac copy. Paid or purchased texts: archive on the Mac first, always. |
 | B. Public data that can be downloaded again | GEO/LINCS (`files/geo/GSE92742`, 22 GB), BrainSpan, reference tables | `files/geo`, `files/rsr6_*` | Keep a manifest beside it (accession, URL, file names, SHA-256, the script or command that fetches it, and the repository paths of the derived tables). Delete the raw bytes once the derived tables are committed and the fetch command is verified; re-download on demand. Operator approves each dataset once. |
-| C. Regenerable output | `files/graph-curation/output` (nav, catalog.sqlite), caches, rendered pages, `*_cache_*` | `files/` | Never archived. Keep only the latest build; rebuild by the named command. Old builds are deleted at the next build. |
+| C. Regenerable output | derived caches, rendered pages, `*_cache_*`, built page folders | `files/` | Never archived. Keep only the latest build; rebuild by the named command. Old builds are deleted at the next build. The Atlas catalog is NOT in this class (next row). |
+| F. Live database | `files/graph-curation/output/catalog.sqlite` and its folder (reviews, curation state, history; read by the curator and the Atlas MCP) | `files/graph-curation/output` | Never deleted and never swept. Not regenerable: it holds curation decisions. If space is needed, copy to the Mac; the VPS copy stays. Only its owner changes it. |
 | D. Scratch | `/tmp/legend-*`, `/tmp/tmp*`, battery and test clones, `~/.claude/jobs/<id>/tmp`, `files/legend-*.XXXXXX` audit folders | see left | Time to live 2 days after the owner finishes; `storage_policy.py sweep --apply` removes it (skips anything with an open handle, the current job's folder, or anything not directly under an allowed root). The creator of a clone or venv deletes it at task end; a scratch path is never cited by a tracked file. |
 | E. Transcripts and logs | `~/.claude/projects` (about 9 GB) | VPS | Archive to the Mac when older than 30 days; the repository keeps summaries, not transcripts. Operator-run (`rsync` from the Mac). |
 
