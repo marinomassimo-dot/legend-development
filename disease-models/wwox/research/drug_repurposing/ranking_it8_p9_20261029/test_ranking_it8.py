@@ -601,7 +601,7 @@ class WithTheView(unittest.TestCase):
         U = self.rv.UI_IT
         html = self.rv.render(self.P)
         sec = html[html.index('id="ranking"'):html.index('id="rankingprint"')]
-        for must in ("Graduatoria provvisoria", "non è consiglio medico", "Gruppi di priorità", "Elenco completo", "Evoluzione"):
+        for must in ("Provisional ranking", "not medical advice", "Priority groups", "Complete list", "Evolution"):
             self.assertIn(must, sec)
         for k in ("rk_btn_tsv", "rk_btn_json", "rk_btn_print1", "rk_count", "nav_ranking"):
             self.assertTrue(U[k].strip())

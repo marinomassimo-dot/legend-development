@@ -1254,8 +1254,8 @@ class SourceWordingFixes(unittest.TestCase):
         txt = json.dumps(rv.UI_IT, ensure_ascii=False) + json.dumps(rv.POS_IT, ensure_ascii=False)
         for bad in ("prima di sperare", "Controprova", "controprova", "Prova mancante", "e o nessun", "disegnare un test", "una indicazione", "Perché lo studiamo", "Nessun risultato di assenza"):
             self.assertNotIn(bad, txt)
-        self.assertIn("before considering the hypothesis", txt)
-        self.assertIn("design a test", txt)
+        self.assertIn("before the hypothesis is considered", txt)
+        self.assertIn("before a test can be designed", txt)
         self.assertIn("investigational", rv.UI_IT["acc_experimental"])
         self.assertIn("hypothesis from the target, no test in WWOX", rv.UI_IT["g3_cell_F3"])
         self.assertIn("hypothesis, weak WWOX readout", rv.UI_IT["g3_cell_F2"])

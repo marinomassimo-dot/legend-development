@@ -11,10 +11,11 @@ Common origin of the four: the interface source became English on 2026-12-06 (`3
 
 - `framework/scripts/test_repurposing_view.py:test_goal_tiles_count_every_position_link` — `All {n} candidate-to-need links are counted` → `The {n} candidate–need links are all counted`; the page sentence (`goal_cross`) was reworded, the count checked is the same (49).
 
-## Held for ADV, not applied (`HE_CI_FOUR_TESTS_HELD_20261209.patch`)
+## Held for ADV, then approved ("yes ABC", 2026-12-09) and applied (`HE_CI_FOUR_TESTS_HELD_20261209.patch`)
 
-With the patch applied on top of the change above, the four tests passed (3 view tests and 1 ranking test, run by name).
-The full suites were not run with it.
+Before the approval the four tests passed with the patch applied (run by name). On applying it, the views and the
+shareable package were rebuilt: on the five shareable pages the only difference is the placeholder (23 occurrences per
+page, Italian to the page language; in French the apostrophe is HTML-encoded). The full views did not change.
 
 1. `test_repurposing_view.py:test_wording_fixes_hold`, protects scientific wording.
    - `before considering the hypothesis` → `before the hypothesis is considered`. Page text (`fam_C_txt`): "a neutral,
@@ -34,5 +35,5 @@ The full suites were not run with it.
 
 ## Seen and not changed
 
-The `assertNotIn` list in `test_wording_fixes_hold` holds Italian phrases only. On an English source it cannot fail,
+**DEAD ASSERTION** (left as is on ADV's instruction): the `assertNotIn` list in `test_wording_fixes_hold` holds Italian phrases only. On an English source it cannot fail,
 so those earlier wording fixes are currently unguarded. Writing the English equivalents is a wording decision.
