@@ -1,0 +1,57 @@
+# Storage policy — what is kept, archived, regenerated or deleted
+
+Operator order 2026-12-09: the VPS stays in use about nine more months; `files/` and the job
+folders must be disciplined so the disk does not fill again. Thresholds (operator 2026-11-30):
+below 50 GB free = attention, below 30 GB = preventive cleanup without asking, below 15 GB =
+critical. Tool: `python3 framework/scripts/storage_policy.py report` / `sweep`.
+
+**Why `files/` is not in git.** It holds copyrighted full texts and page crops
+(all-rights-reserved, never republished) and large public datasets. "Move it to GitHub" is
+therefore not an option for these; what ships is the derivation (a manifest, a regenerator),
+never the derived bytes. The repository carries the *index* of what is outside it.
+
+## Five classes
+
+| Class | What | Where | Rule |
+|---|---|---|---|
+| A. Evidence that cannot be republished | full texts, supplements, page crops, purchased papers | `files/fulltext`, `files/supplement`, `files/figures`, `files/deepening_downloads` | Keep on the VPS while a claim, receipt or open question cites it. Archive on the operator's Mac once untouched for 60 days AND not cited by open work; leave a stub line in `files/ARCHIVE_INDEX.tsv` (id, original name, SHA-256, size, date archived, Mac folder). Never delete before the operator confirms the Mac copy. Paid or purchased texts: archive on the Mac first, always. |
+| B. Public data that can be downloaded again | GEO/LINCS (`files/geo/GSE92742`, 22 GB), BrainSpan, reference tables | `files/geo`, `files/rsr6_*` | Keep a manifest beside it (accession, URL, file names, SHA-256, the script or command that fetches it, and the repository paths of the derived tables). Delete the raw bytes once the derived tables are committed and the fetch command is verified; re-download on demand. Operator approves each dataset once. |
+| C. Regenerable output | `files/graph-curation/output` (nav, catalog.sqlite), caches, rendered pages, `*_cache_*` | `files/` | Never archived. Keep only the latest build; rebuild by the named command. Old builds are deleted at the next build. |
+| D. Scratch | `/tmp/legend-*`, `/tmp/tmp*`, battery and test clones, `~/.claude/jobs/<id>/tmp`, `files/legend-*.XXXXXX` audit folders | see left | Time to live 2 days after the owner finishes; `storage_policy.py sweep --apply` removes it (skips anything with an open handle, the current job's folder, or anything not directly under an allowed root). The creator of a clone or venv deletes it at task end; a scratch path is never cited by a tracked file. |
+| E. Transcripts and logs | `~/.claude/projects` (about 9 GB) | VPS | Archive to the Mac when older than 30 days; the repository keeps summaries, not transcripts. Operator-run (`rsync` from the Mac). |
+
+Worktrees: remove at landing (LEGEND_CORE 21e item 3); a worktree clean, on main and idle for
+40 hours goes at the next check. Never a live window's, never SCI_CODEX's, never one with commits
+not on main.
+
+## Who does what
+
+- **Creators of scratch** (any actor, any window): write to `$CLAUDE_JOB_DIR/tmp` or a path under
+  `/tmp/legend-<task>-<date>`, delete it at task end, never leave a clone for someone else to find.
+  A battery or release check uses the verification-run tool, which removes its own clone.
+- **ADV, at every hourly check:** `storage_policy.py report`; at attention level run
+  `sweep` (plan) then `sweep --apply`; at preventive level also list class B/C/A candidates for
+  the operator; at critical level suspend only non-essential large-data jobs.
+- **Operator, on the Mac:** pulls class A and E archives. Command pattern (the host is the
+  operator's, not written here): `rsync -a --progress <vps>:~/legend-development/files/<folder>/ ~/legend_archive/<folder>/`;
+  after the Mac copy is verified (SHA-256 equal to the index), the operator tells ADV and ADV removes
+  the VPS copy and writes the index line. ADV never deletes a class A file on its own.
+- **Not touched by the sweep:** `files/` evidence, datasets, worktrees, transcripts, other actors'
+  folders, anything in use.
+
+## Decisions taken and still open
+
+1. DONE 2026-12-09, operator order: `files/geo/GSE92742` raw `.gctx` (23 GB) deleted; derived cache,
+   info tables and `README_REFETCH.md` (source, SHA-512, re-fetch steps) kept.
+2. DONE 2026-12-09: `files/legend-*.XXXXXX` audit folders removed (42, 331 MB; one in use kept).
+3. OPEN: `files/graph-curation/output` (8 GB) is NOT plain regenerable output: `catalog.sqlite`
+   (3.8 GB) is the live curator database (reviews, curation counts, updated hourly by the curator).
+   Rule until its owner says otherwise: do not delete; the Atlas MCP and the curator read it. If space
+   is needed, archive a copy to the Mac, never remove it from the VPS.
+4. OPEN: class A archive threshold (60 days untouched) and the Mac folder; transcripts older than 30
+   days to the Mac (class E).
+
+Dated lesson, 2026-12-09: 20 GB free with 28 GB of finished battery clones in /tmp, about 20 GB of
+job scratch and 22 GB of one re-downloadable dataset; nobody owned reclaiming them. The classifier
+blocks `rm -rf "$var"` when the variable could be empty; the safe form is `"${var:?}"`, and the
+sweep tool resolves and checks every path before it removes anything.
