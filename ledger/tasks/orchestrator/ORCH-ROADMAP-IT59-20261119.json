@@ -779,10 +779,12 @@
     },
     {
      "step": "IT57 micro-upgrade: unblock_when accepts a date, so a calendar blocker unblocks itself; apply it to the ADV-286 step (next date 2026-12-12)",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "orchestrator",
      "source": "IT57 own micro-upgrade under roadmap OPERATOR_GUIDANCE no idle laboratory; told ADV 2026-12-09",
-     "accepted_at": "2026-12-09T21:42:46Z"
+     "accepted_at": "2026-12-09T21:42:46Z",
+     "evidence": "commit 3b1cbc51a: unblock_when date in mandate_continuity.py, test_mandate_continuity.py 84 tests OK; ADV-286 step now carries {date: 2026-12-12}",
+     "updated_at": "2026-12-09T21:43:24Z"
     }
    ]
   }
