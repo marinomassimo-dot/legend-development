@@ -1,0 +1,9 @@
+region	dropped	OXPHOS_group_diff
+CB	none	0.222
+CB	drop M3(WT)	0.180
+CB	drop M2(WT)	0.248
+CB	drop F5(WT)	0.206
+CB	drop F4(WT)	0.256
+CB	drop M6(P47T)	0.163
+CB	drop F8(P47T)	0.257
+CB	drop F10(P47T)	0.247

@@ -1,0 +1,13 @@
+region	dropped	n_P47T_vs_WT	NES_OXPHOS	BH_q	leading_edge_size	call	n_hallmarks_called_positive_CB_only
+CB	none	3 vs 4	2.87	0.007947	130	CALL	13
+CB	drop M3	3 vs 3	2.69	0.007452	135	CALL	15
+CB	drop M2	3 vs 3	2.84	0.007832	145	CALL	15
+CB	drop F5	3 vs 3	2.65	0.009542	123	CALL	13
+CB	drop F4	3 vs 3	2.98	0.005585	136	CALL	14
+CB	drop M6	2 vs 4	2.54	0.00943	129	CALL	12
+CB	drop F8	2 vs 4	2.77	0.006411	145	CALL	11
+CB	drop F10	2 vs 4	2.64	0.01125	136	CALL	17
+HPC	none	5 vs 5	2.08	0.002842	119	CALL	
+HPC	drop M6	4 vs 5	2.11	0.00307	117	CALL	
+HPC	drop F8	4 vs 5	2.50	0.002713	132	CALL	
+HPC	drop M6+F8	3 vs 5	2.48	0.003487	120	CALL	

@@ -1,0 +1,32 @@
+CB animals ['M3', 'M2', 'F5', 'F4', 'M6', 'F8', 'F10'] genotype [0, 0, 0, 0, 1, 1, 1] TMM done; genes in table 55010
+CB full GSEA OXPHOS: NES 2.87 ES 0.548 q 0.007947 LE 130 n_genes 194 (IT12: NES 2.85, q 0.00694, LE 130, n 194)
+CB hallmarks called positive (NES>0, q<0.05): ['ADIPOGENESIS', 'BILE_ACID_METABOLISM', 'CHOLESTEROL_HOMEOSTASIS', 'COAGULATION', 'DNA_REPAIR', 'FATTY_ACID_METABOLISM', 'MTORC1_SIGNALING', 'MYC_TARGETS_V1', 'OXIDATIVE_PHOSPHORYLATION', 'P53_PATHWAY', 'PEROXISOME', 'REACTIVE_OXIGEN_SPECIES_PATHWAY', 'XENOBIOTIC_METABOLISM']
+M-cult NEURON candidates 1166 used 60 
+M-cult ASTRO candidates 721 used 60 
+M-cult OLIGO candidates 371 used 60 
+M-cult MICRO candidates 1857 used 60 
+M-CGN NEURON candidates 2312 used 60 
+M-CGN ASTRO candidates 721 used 60 
+M-CGN OLIGO candidates 315 used 60 
+M-CGN MICRO candidates 1534 used 60 
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors) NEURON candidates 494 used 60 
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors) ASTRO candidates 713 used 60 
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors) OLIGO candidates 482 used 60 
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors) MICRO candidates 686 used 60 
+OXPHOS expressed genes used: 194 of 195
+OXPHOS per animal: {'M3': -0.221, 'M2': -0.019, 'F5': -0.145, 'F4': 0.005, 'M6': 0.245, 'F8': 0.059, 'F10': 0.077} group diff 0.222
+CB OXPHOS order desc: ['M6', 'F10', 'F8', 'F4', 'M2', 'F5', 'M3'] top2 are M6,F8: False
+GSEA CB ['CB', 'none', '3 vs 4', '2.87', '0.007947', '130', 'CALL', '13']
+GSEA CB ['CB', 'drop M3', '3 vs 3', '2.69', '0.007452', '135', 'CALL', '15']
+GSEA CB ['CB', 'drop M2', '3 vs 3', '2.84', '0.007832', '145', 'CALL', '15']
+GSEA CB ['CB', 'drop F5', '3 vs 3', '2.65', '0.009542', '123', 'CALL', '13']
+GSEA CB ['CB', 'drop F4', '3 vs 3', '2.98', '0.005585', '136', 'CALL', '14']
+GSEA CB ['CB', 'drop M6', '2 vs 4', '2.54', '0.00943', '129', 'CALL', '12']
+GSEA CB ['CB', 'drop F8', '2 vs 4', '2.77', '0.006411', '145', 'CALL', '11']
+GSEA CB ['CB', 'drop F10', '2 vs 4', '2.64', '0.01125', '136', 'CALL', '17']
+ACTIVITY_IEG per animal {'M3': -0.522, 'M2': 0.859, 'F5': -0.619, 'F4': 0.698, 'M6': -0.102, 'F8': 0.248, 'F10': -0.562} rho with OXPHOS pooled 0.11 centred 0.50
+GSEA HPC ['HPC', 'none', '5 vs 5', '2.08', '0.002842', '119', 'CALL', '']
+GSEA HPC ['HPC', 'drop M6', '4 vs 5', '2.11', '0.00307', '117', 'CALL', '']
+GSEA HPC ['HPC', 'drop F8', '4 vs 5', '2.50', '0.002713', '132', 'CALL', '']
+GSEA HPC ['HPC', 'drop M6+F8', '3 vs 5', '2.48', '0.003487', '120', 'CALL', '']
+done
