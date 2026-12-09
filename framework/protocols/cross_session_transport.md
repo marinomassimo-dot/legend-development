@@ -955,7 +955,7 @@ summary.
 The mandate lives in the task record as an `AUTHORISED_QUEUE*` block (Annex A.1c):
 `MANDATE_STATE` plus, per objective, steps that each carry a `status` (`TODO`, `IN_PROGRESS`,
 `DONE` with `evidence`, `BLOCKED` with a named `blocker`).
-A `BLOCKED` step may carry `unblock_when` (`{"path": "<file>", "contains": "<text>"}` or `{"record": "<TASK_ID>", "state": "<MANDATE_STATE>"}`): when that one file or record already shows the answer, the check counts the step executable and the wait ends without anyone noticing it; a reply that leaves no durable trace keeps the wait.
+A `BLOCKED` step may carry `unblock_when` (`{"path": "<file>", "contains": "<text>"}`, `{"record": "<TASK_ID>", "state": "<MANDATE_STATE>"}` or, for a calendar wait, `{"date": "YYYY-MM-DD"}`): when that one file or record already shows the answer, or the day has arrived (UTC), the check counts the step executable and the wait ends without anyone noticing it; a reply that leaves no durable trace keeps the wait.
 `python3 framework/scripts/mandate_continuity.py status --task <TASK_ID>` prints the verdict:
 `CONTINUE` with the next step, `ALL_BLOCKED`, `COMPLETE_PENDING`, `RELEASED`, or a hold
 (`EVIDENCE_PENDING`, `INCONSISTENT_COMPLETE`, `MALFORMED`). Run it at bootstrap, after every

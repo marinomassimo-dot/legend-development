@@ -717,9 +717,11 @@
      "owner": "orchestrator",
      "source": "checkpoint 38 section 2 item 4; IT39 launch message 2026-11-28",
      "accepted_at": "2026-11-28T16:30:25Z",
-     "blocker": "calendar: nothing to do before 2026-12-05",
-     "no_condition": "a date, not a repository event",
-     "updated_at": "2026-11-28T16:30:25Z"
+     "blocker": "calendar: C1 and C2 looked 2026-12-07, both unchanged (commit 23efe6605); next look 2026-12-12, closing C1 UNRESOLVED if no printed poster date",
+     "updated_at": "2026-12-09T21:43:15Z",
+     "unblock_when": {
+      "date": "2026-12-12"
+     }
     },
     {
      "step": "IT39: second reading of the ADV-335 composition, compare with HE ADV-336, dated note on ADV-246/251, IT38 self-evaluation addendum",
@@ -774,6 +776,13 @@
      "accepted_at": "2026-11-29T14:37:46Z",
      "updated_at": "2026-11-29T17:20:12Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/TEST_RESULT_IT_20261129.md; I and J not drafted: value not shown"
+    },
+    {
+     "step": "IT57 micro-upgrade: unblock_when accepts a date, so a calendar blocker unblocks itself; apply it to the ADV-286 step (next date 2026-12-12)",
+     "status": "TODO",
+     "owner": "orchestrator",
+     "source": "IT57 own micro-upgrade under roadmap OPERATOR_GUIDANCE no idle laboratory; told ADV 2026-12-09",
+     "accepted_at": "2026-12-09T21:42:46Z"
     }
    ]
   }
@@ -1371,6 +1380,13 @@
    "at": "2026-11-29T14:37:46Z",
    "source": "ADV-344",
    "step_sha256": "2d161d4d34fb",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-09T21:42:46Z",
+   "source": "IT57 own micro-upgrade under roadmap OPERATOR_GUIDANCE no idle laboratory; told ADV 2026-12-09",
+   "step_sha256": "f5607ef7d1cc",
    "reopened_block": false,
    "authorised_by": null
   }

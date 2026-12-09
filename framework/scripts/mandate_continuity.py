@@ -220,7 +220,7 @@ def _is_evidence(value) -> bool:
 
 def unblock_met(spec) -> str:
     """Has the awaited thing already arrived? A BLOCKED step may carry `unblock_when` naming one cheap, durable fact: `{"path": "<file>", "contains": "<text, optional>"}` (a file that exists in the checkout,
-    and holds the text when one is given) or `{"record": "<TASK_ID>", "state": "<MANDATE_STATE>"}`. Returns why it is met, or ''. Nothing is searched: no transcript, no listing, one file or one record.
+    and holds the text when one is given), `{"record": "<TASK_ID>", "state": "<MANDATE_STATE>"}` or `{"date": "YYYY-MM-DD"}` (a calendar wait: met from that day, UTC; a malformed date is never met). Returns why it is met, or ''. Nothing is searched: no transcript, no listing, one file or one record.
     A reply that never leaves a durable trace cannot be seen this way and the step stays BLOCKED."""
     if not isinstance(spec, dict):
         return ""
@@ -247,6 +247,10 @@ def unblock_met(spec) -> str:
             ref = str(spec.get("ref") or "development/main")
             return f"commit {spec['commit_sha'][:12]} is on {ref}" if subprocess.run(["git", "-C", str(ROOT), "merge-base", "--is-ancestor", spec["commit_sha"].strip(), ref],
                                                                                         capture_output=True, timeout=15).returncode == 0 else ""
+        if isinstance(spec.get("date"), str):
+            # 2026-12-09 (IT57): a step that waited for a day had no typed condition, so it stayed BLOCKED after the day had passed until someone happened to reread it.
+            due = datetime.strptime(spec["date"].strip(), "%Y-%m-%d").date()
+            return f"date {due.isoformat()} has arrived (UTC)" if datetime.now(timezone.utc).date() >= due else ""
         if isinstance(spec.get("record"), str) and isinstance(spec.get("state"), str):
             for path in (ROOT / "ledger" / "tasks").glob(f"*/{spec['record']}.json"):
                 rec = json.loads(path.read_text(encoding="utf-8"))
@@ -736,7 +740,7 @@ def set_step(root: Path, task_id: str, match: str, status: str, *, evidence: str
 
 
 NO_CONDITION_WARNING = ("WARNING: BLOCKED recorded with no typed condition, so nothing checks whether the awaited thing arrived. Add --unblock-when with one of "
-                        '{"path": ...}, {"commit": ...}, {"commit_sha": ...}, {"record": ...}, or --no-condition "why none can be typed" to silence this line (the tick still lists the step).')
+                        '{"path": ...}, {"commit": ...}, {"commit_sha": ...}, {"record": ...}, {"date": ...}, or --no-condition "why none can be typed" to silence this line (the tick still lists the step).')
 
 
 # ---------------------------------------------------------------- bounded stop hook
@@ -937,7 +941,7 @@ def main(argv: list[str] | None = None) -> int:
     sp.add_argument("--status", required=True)
     sp.add_argument("--evidence", default="")
     sp.add_argument("--blocker", default="")
-    sp.add_argument("--unblock-when", default="", help='JSON, for example {"commit": "ADV-064", "ref": "development/main"} or {"path": "x.md", "contains": "text"}')
+    sp.add_argument("--unblock-when", default="", help='JSON, for example {"commit": "ADV-064", "ref": "development/main"} or {"path": "x.md", "contains": "text"} or {"date": "2026-12-12"}')
     sp.add_argument("--no-condition", default="", help="BLOCKED only: why no typed unblock_when can be given; recorded in the row and silences the warning line")
     sp.add_argument("--root", type=Path, default=ROOT)
     ev = sub.add_parser("events", help="what the stop hook decided on this machine")
