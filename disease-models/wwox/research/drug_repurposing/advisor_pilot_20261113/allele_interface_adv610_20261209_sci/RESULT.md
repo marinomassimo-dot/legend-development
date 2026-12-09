@@ -194,3 +194,5 @@ monomer lacks the dimer interface and the WW1 pLDDT is low; no conservation file
 `PREREG_adv610.md`, `PREREG_adv610.sha256`, `units_table_adv610.tsv`, `spread_computation_adv610.tsv`,
 `position_burial_exploratory_adv610.tsv`, this file. Temporary scripts (xlsx dump, burial, spread) stayed in the job tmp
 directory; their logic is in section 2 and the TSV headers.
+
+**Cost (session_model_census.py, this window, 77 turns, sonnet-5-5, effort high, no delegate):** first-turn context 33,149; peak context 225,383; cache read 9,527,615; output 70,141 tokens.
