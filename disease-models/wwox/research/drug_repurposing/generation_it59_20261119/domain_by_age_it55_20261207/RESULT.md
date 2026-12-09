@@ -25,7 +25,7 @@ Read of the table: the two WW-region alleles are both in group A, which is the d
 * Q230P, in the SDR core, already has both early deaths and a case reported past 23 years: one allele sits in both groups when the rule is applied to the case rather than to the allele, so a domain cannot separate the groups.
 * Most group B alleles are infants at report. The age is the age at the report or last examination, which is censoring by publication, not survival.
 * Ascertainment differs: the WW-region alleles were reported through ataxia or adult settings, the group B alleles mostly through infant epileptic-encephalopathy cohorts.
-* Three domain placements are the repository's range, not the papers' (residue 12, residue 237 and the SDR alleles generally).
+* Three domain placements are the repository's range, not the papers' (residue 12, residue 237 and the SDR alleles generally). **Dated correction 2026-12-09 (IT56, ADV-610 check):** a fourth is G372R. "C-terminal tail (331-414)" is the repository's own region rule, not a source label: Mallaret 2014 (PMID 24369382) places residue 372 in "the C-terminal part of the dehydrogenase/reductase domain"; Piard 2019 Supplemental Table 2 lists it as "No" known functional domain (its SRD label stops before residue 358). Counted in the SDR domain, the G372R cell moves to SDR core group B 3 and tail 0 and 0; "outside the SDR core" reads 2 of 4 against 0 of 3 (6 in 21, the arrangement probability already given for the WW region). The result is unchanged: the groups cannot be told apart in the held table.
 * Group A counts only four alleles; one of them (T12M) has homozygosity not confirmed.
 
 ## Method and checks
