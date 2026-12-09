@@ -1241,7 +1241,7 @@ class SourceWordingFixes(unittest.TestCase):
         self.assertGreater(n_links, 0)
         goals = re.findall(r'<div class="goal (?:deep|partial)".*?<span class="mini mut">\((\d+)\)</span></div></div>', self.page, re.S)
         self.assertEqual(sum(map(int, goals)), n_links)
-        self.assertIn(f"All {n_links} candidate-to-need links are counted", self.page)
+        self.assertIn(f"The {n_links} candidate–need links are all counted", self.page)
 
     def test_no_raw_status_code_in_the_header_and_italian_labels(self):
         head = self.page[:self.page.index('<nav aria-label=')]
