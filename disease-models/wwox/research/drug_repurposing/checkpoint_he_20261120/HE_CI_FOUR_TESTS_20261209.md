@@ -37,3 +37,10 @@ page, Italian to the page language; in French the apostrophe is HTML-encoded). T
 
 **DEAD ASSERTION** (left as is on ADV's instruction): the `assertNotIn` list in `test_wording_fixes_hold` holds Italian phrases only. On an English source it cannot fail,
 so those earlier wording fixes are currently unguarded. Writing the English equivalents is a wording decision.
+
+## Outcome
+
+Landed on `main` at `eb34037026d5c7a54eb8e09cbf6eadcf25012b33` (gate PASS). Public release gate run #3850: success.
+Pages publication run #677: success; the served page answered 200 with 0 Italian placeholders and 23 English ones.
+The gate listed 11 REVIEW findings on added lines, all on line 542 (the single data line of each rebuilt page); the
+tree total stayed at 290.

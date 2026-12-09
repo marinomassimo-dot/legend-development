@@ -2173,10 +2173,12 @@
     },
     {
      "step": "Repair the four red Codex-owned tests (test_ranking_it8 x1, test_repurposing_view x3): tests and expectations only, hand back wording/claim-label protections to ADV, land on main, confirm the Public release gate on the exact SHA",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-09 ~21:50Z accepting HE option A",
-     "accepted_at": "2026-12-09T21:49:04Z"
+     "accepted_at": "2026-12-09T21:49:04Z",
+     "evidence": "eb3403702 on main; Public release gate #3850 success; Pages #677 success; record checkpoint_he_20261120/HE_CI_FOUR_TESTS_20261209.md",
+     "updated_at": "2026-12-09T23:26:50Z"
     }
    ]
   }
