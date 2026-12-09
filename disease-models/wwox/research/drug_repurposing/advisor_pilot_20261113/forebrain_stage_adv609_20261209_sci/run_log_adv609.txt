@@ -1,0 +1,43 @@
+HPC animals ['M3', 'M2', 'M1', 'F5', 'F4', 'M7', 'M6', 'F9', 'F8', 'F10'] genotype [0, 0, 0, 0, 0, 1, 1, 1, 1, 1] genes 54900
+HPC mutants left after M6+F8 removal: ['M7', 'F9', 'F10']
+HPC MATURE adv303 full -0.194 (ADV-303 target -0.194)
+HPC MATURE ascending order ['M1', 'M2', 'F8', 'F10', 'F9', 'M6', 'M3', 'F4', 'M7', 'F5'] mutants below WT mean: 4 of 5 group diff -0.052
+HPC COMMITTED ascending order ['M6', 'M2', 'M1', 'F8', 'F9', 'M3', 'F10', 'F5', 'F4', 'M7'] mutants below WT mean: 3 of 5 group diff -0.126
+HPC OPC ascending order ['F8', 'M3', 'F9', 'F4', 'M6', 'M2', 'M1', 'F5', 'F10', 'M7'] mutants below WT mean: 3 of 5 group diff 0.016
+HPC OXPHOS ascending order ['M1', 'M3', 'F8', 'F4', 'M2', 'F9', 'M6', 'M7', 'F10', 'F5'] mutants below WT mean: 1 of 5 group diff 0.057
+HPC activity per animal {'M3': -0.409, 'M2': -0.429, 'M1': -0.158, 'F5': -1.338, 'F4': 0.621, 'M7': -0.991, 'M6': 2.02, 'F9': -1.098, 'F8': 2.63, 'F10': -0.847} group diff 0.685
+HPC M-cult glial class collinearity rho (A-O, A-M, O-M): 0.50 0.92 0.49
+HPC M-CGN glial class collinearity rho (A-O, A-M, O-M): 0.39 0.92 0.42
+HPC MATURE random: real diff -0.052, random mean 0.018 sd 0.086, 95% [-0.137, 0.208], tail 0.189; median-lfc real -0.194 random mean -0.001 tail 0.002; M6,F8 the two most extreme: real False random 0.076
+HPC OXPHOS random: real diff 0.057, random mean 0.004 sd 0.017, 95% [-0.027, 0.039], tail 0.003; median-lfc real 0.069 random mean -0.006 tail 0.001; M6,F8 the two most extreme: real False random 0.345
+HPC COMMITTED random: real diff -0.126, random mean 0.024 sd 0.121, 95% [-0.191, 0.293], tail 0.094; median-lfc real -0.130 random mean -0.001 tail 0.078; M6,F8 the two most extreme: real False random 0.129
+HPC OPC random: real diff 0.016, random mean 0.003 sd 0.108, 95% [-0.183, 0.262], tail 0.401; median-lfc real -0.072 random mean -0.006 tail 0.776; M6,F8 the two most extreme: real False random 0.160
+CTX animals ['M3', 'M2', 'M1', 'F5', 'F4', 'M7', 'M6', 'F9', 'F8', 'F10'] genotype [0, 0, 0, 0, 0, 1, 1, 1, 1, 1] genes 54900
+CTX mutants left after M6+F8 removal: ['M7', 'F9', 'F10']
+CTX MATURE adv303 full -0.460 (ADV-303 target -0.460)
+CTX MATURE ascending order ['F10', 'M6', 'M7', 'M2', 'F9', 'F5', 'F8', 'F4', 'M1', 'M3'] mutants below WT mean: 5 of 5 group diff -0.435
+CTX COMMITTED ascending order ['M6', 'M2', 'M7', 'M1', 'F9', 'F10', 'M3', 'F8', 'F5', 'F4'] mutants below WT mean: 4 of 5 group diff -0.224
+CTX OPC ascending order ['M6', 'M3', 'M7', 'F8', 'F9', 'M1', 'M2', 'F10', 'F5', 'F4'] mutants below WT mean: 4 of 5 group diff -0.111
+CTX OXPHOS ascending order ['F4', 'F5', 'F10', 'F8', 'F9', 'M7', 'M2', 'M3', 'M1', 'M6'] mutants below WT mean: 4 of 5 group diff 0.033
+CTX activity per animal {'M3': -0.771, 'M2': 0.388, 'M1': 0.231, 'F5': -1.32, 'F4': 0.91, 'M7': -1.247, 'M6': 1.391, 'F9': -1.045, 'F8': 1.643, 'F10': -0.181} group diff 0.224
+CTX M-cult glial class collinearity rho (A-O, A-M, O-M): 0.25 0.64 -0.19
+CTX M-CGN glial class collinearity rho (A-O, A-M, O-M): 0.25 0.60 0.04
+CTX MATURE random: real diff -0.435, random mean -0.001 sd 0.087, 95% [-0.146, 0.197], tail 0.001; median-lfc real -0.460 random mean -0.008 tail 0.001; M6,F8 the two most extreme: real False random 0.052
+CTX OXPHOS random: real diff 0.033, random mean -0.000 sd 0.019, 95% [-0.037, 0.038], tail 0.040; median-lfc real 0.055 random mean -0.004 tail 0.002; M6,F8 the two most extreme: real False random 0.091
+CTX COMMITTED random: real diff -0.224, random mean -0.018 sd 0.128, 95% [-0.234, 0.234], tail 0.032; median-lfc real -0.233 random mean -0.032 tail 0.018; M6,F8 the two most extreme: real False random 0.074
+CTX OPC random: real diff -0.111, random mean -0.005 sd 0.124, 95% [-0.233, 0.251], tail 0.176; median-lfc real -0.087 random mean -0.007 tail 0.202; M6,F8 the two most extreme: real False random 0.052
+PFC animals ['M3', 'M2', 'M1', 'F5', 'F4', 'M7', 'M6', 'F9', 'F8', 'F10'] genotype [0, 0, 0, 0, 0, 1, 1, 1, 1, 1] genes 54900
+PFC mutants left after M6+F8 removal: ['M7', 'F9', 'F10']
+PFC MATURE adv303 full -0.621 (ADV-303 target -0.621)
+PFC MATURE ascending order ['M7', 'M6', 'F10', 'F5', 'M3', 'F9', 'F8', 'F4', 'M1', 'M2'] mutants below WT mean: 5 of 5 group diff -0.582
+PFC COMMITTED ascending order ['M3', 'M6', 'M7', 'F4', 'M1', 'M2', 'F10', 'F5', 'F8', 'F9'] mutants below WT mean: 2 of 5 group diff 0.027
+PFC OPC ascending order ['M3', 'F8', 'F4', 'M2', 'M1', 'F5', 'M6', 'F10', 'M7', 'F9'] mutants below WT mean: 1 of 5 group diff 0.115
+PFC OXPHOS ascending order ['M7', 'M2', 'F10', 'M6', 'M1', 'F4', 'F5', 'M3', 'F9', 'F8'] mutants below WT mean: 3 of 5 group diff 0.015
+PFC activity per animal {'M3': -0.666, 'M2': 0.86, 'M1': 0.172, 'F5': -1.509, 'F4': 0.502, 'M7': -1.244, 'M6': 1.213, 'F9': -1.259, 'F8': 1.835, 'F10': 0.096} group diff 0.256
+PFC M-cult glial class collinearity rho (A-O, A-M, O-M): -0.28 0.81 -0.13
+PFC M-CGN glial class collinearity rho (A-O, A-M, O-M): -0.30 0.87 -0.35
+PFC MATURE random: real diff -0.582, random mean 0.024 sd 0.093, 95% [-0.134, 0.232], tail 0.001; median-lfc real -0.621 random mean 0.001 tail 0.001; M6,F8 the two most extreme: real False random 0.035
+PFC OXPHOS random: real diff 0.015, random mean 0.015 sd 0.019, 95% [-0.023, 0.053], tail 0.496; median-lfc real 0.011 random mean -0.001 tail 0.224; M6,F8 the two most extreme: real False random 0.211
+PFC COMMITTED random: real diff 0.027, random mean -0.004 sd 0.129, 95% [-0.231, 0.266], tail 0.360; median-lfc real 0.087 random mean -0.020 tail 0.117; M6,F8 the two most extreme: real False random 0.097
+PFC OPC random: real diff 0.115, random mean 0.013 sd 0.114, 95% [-0.175, 0.287], tail 0.147; median-lfc real 0.119 random mean -0.005 tail 0.074; M6,F8 the two most extreme: real False random 0.140
+done
