@@ -1,0 +1,9 @@
+condition	n_units_classed	n_groups_with_ge2_families	those_groups	n_within_pairs	within_mean_abs_diff	n_between_pairs	between_mean_abs_diff	ratio_within_over_between
+strict genotype group | PRIMARY survival-axis scale | DEE-class missense only	10	1	Q230P hom	6	0.5	39	0.333	1.5
+strict genotype group | PRIMARY survival-axis scale | with SCAR12 families	12	1	Q230P hom	6	0.5	60	0.617	0.81
+strict genotype group | SENSITIVITY literal scale | DEE-class missense only	17	3	Q230P hom;Q230P/null;E17K/null	12	0.0	124	0.0	NA
+strict genotype group | SENSITIVITY literal scale | with SCAR12 families	19	3	Q230P hom;Q230P/null;E17K/null	12	0.0	159	0.428	0.0
+allele-level (zygosity ignored) | PRIMARY survival-axis scale | DEE-class missense only	10	2	Q230P;E17K	16	0.312	29	0.379	0.82
+allele-level (zygosity ignored) | PRIMARY survival-axis scale | with SCAR12 families	12	2	Q230P;E17K	16	0.312	50	0.7	0.45
+allele-level (zygosity ignored) | SENSITIVITY literal scale | DEE-class missense only	17	3	Q230P;E17K;G137E	32	0.0	104	0.0	NA
+allele-level (zygosity ignored) | SENSITIVITY literal scale | with SCAR12 families	19	3	Q230P;E17K;G137E	32	0.0	139	0.489	0.0
