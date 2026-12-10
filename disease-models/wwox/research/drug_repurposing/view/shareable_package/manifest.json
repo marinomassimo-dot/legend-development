@@ -203,7 +203,7 @@
    "DOI": 5,
    "HGNC": 12,
    "NCT": 0,
-   "PMID": 162
+   "PMID": 163
   },
   "links": {
    "distinct_hrefs": 266,
@@ -519,7 +519,7 @@
  "files": {
   "COMPARISON.md": {
    "bytes": 7409,
-   "sha256": "72777ab96e2f22392f83c1837d0cf087bfdfb7fe4a71b2e0acdcc4a19ab4f1fe"
+   "sha256": "ad0a87e3e51db3a27a602da34ccb55e0c8226939ad1c2ada3c929b88cd1ba1d0"
   },
   "LICENSES/CC-BY-4.0.txt": {
    "bytes": 18657,
@@ -539,7 +539,7 @@
   },
   "NOTICE.md": {
    "bytes": 13722,
-   "sha256": "fe742102170e76d206077857b1de12cb43b49509a601e695d43ec352f609cacc"
+   "sha256": "0433ed0e776813ce43c7ebd5fac84c065baeaddaf52d9f95cad02bcae59fc237"
   },
   "README.md": {
    "bytes": 4730,
@@ -562,8 +562,8 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5136230,
-   "sha256": "067f697f19a23506ecebfb14e3a471e5821b6a75ff49674c0c03cea0c52feecf"
+   "bytes": 5136778,
+   "sha256": "c6bd13f34745f737e3ff5ff4ddf5557bb2bc696e44a3b2a33b7a74f5b3262f31"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123260,
@@ -742,7 +742,7 @@
   "lead_field_redactions": 11,
   "pair_status_rule": "pairs[].p.cr.pha[1] (status classes of the row) is dropped in the shareable build: a status class derives from ChEMBL max_phase, DGIdb approved flags, MATRIX and openFDA together, and the build does not re-derive a class-A-only status per row.",
   "pairs_status_class_dropped": 1034,
-  "repository_file_names_described": 344,
+  "repository_file_names_described": 346,
   "rule": "IT5 P13 fix. Own analysis stays in the shareable build: a conclusion at the level of a need, a class or a card subject, in our own words, short, attributed to a published work. Withheld: (1) a sentence that states a compound-target(-action) pair together with its database of origin when the pair is asserted only by a class-B/C catalogue source; (2) a compound named in prose whose only provenance in the repository is a class-B/C catalogue row (it appears in no cited full text and is not a card subject); (3) a per-compound status, phase, approval or access statement attributed to a class-B/C source; (4) repository file names, which cannot be used outside the repository. The replacement keeps the research conclusion and names the withheld source class with the phrase in withheld_phrase. The FULL build keeps everything. The audit enforces (1) and (2) by derivation from the catalogue, (3) and (4) by pattern, and every redaction below must match exactly once or more: a stale redaction fails the build.",
   "withheld_phrase": "data from a source not included in this version"
  },
