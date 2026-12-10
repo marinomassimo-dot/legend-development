@@ -1986,10 +1986,15 @@
     },
     {
      "step": "2026-12-07 concentration counts: note the gate's CONCENTRATION_FIGURE count on main at each HE recall day and give ADV the week's counts on or after 2026-12-14 for the BLOCK decision (start: 10 figures, 4 lines)",
-     "status": "TODO",
+     "status": "BLOCKED",
      "owner": "plan",
      "source": "ADV approval recorded in CHECKPOINT_HE_20261207_AQ.md section 3",
-     "accepted_at": "2026-12-07T14:08:43Z"
+     "accepted_at": "2026-12-07T14:08:43Z",
+     "blocker": "Calendar wait: the week's counts are due to ADV on or after 2026-12-14. Daily points are added meanwhile by the HE-RECALL job to checkpoint_he_20261120/HE_CONCENTRATION_SERIES_20261214.md",
+     "unblock_when": {
+      "date": "2026-12-14"
+     },
+     "updated_at": "2026-12-10T11:41:27Z"
     },
     {
      "step": "2026-12-07 privacy follow-up: dated note on the two accepted choices; add 'mom'; pages.py drops notes with the widened parental list; tests failing before and passing after; before/after counts",
