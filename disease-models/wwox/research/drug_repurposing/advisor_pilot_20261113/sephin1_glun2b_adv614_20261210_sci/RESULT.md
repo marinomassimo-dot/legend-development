@@ -1,27 +1,116 @@
-# ADV-614 (Sephin1 at GluN2B, PMID 43036320): result = SAFEGUARD STOP, no analysis delivered
+# ADV-614 result: Sephin1 at GluN2B (PMID 43036320) against the NMDA strand
 
-Date: 2026-12-10. Actor: SCI (fresh window, no mandate). Session id8: e4ba40a2. Model: claude-sonnet-5-5, effort high.
-Protocol: framework/protocols/safeguard_stops.md. Counts only; the withheld text is not stored and is not reconstructed here.
+Date 2026-12-10. Actor SCI (fresh window `sci_adv614b_20261210`, no mandate bound). Model claude-sonnet-5-5, effort high, no delegate.
+Context policy: `QUESTION_DRIVEN` (the assignment names the repository records it compares against).
+Not medical advice. No dose, regimen, concentration or exposure figure of any drug is carried in this file; potency and safety statements are ratios, counts and words, and the absolute values sit at the cited figure, table or registry locators.
 
-## What was done before the stop
-- Read CLAUDE.md router, state manifest, the two Standing method bullets, ADV-614.md in full, and the NP5A2 row of
-  target_first_it15_qa_nmdar_20261101/reopen_searches_it15_qa.tsv (trigger text: "a single-laboratory voltage-clamp
-  comparison, or the primary papers read for their conditions").
-- git grep of the repository for the compound names confirmed the duplicate check of the assignment: the compound
-  appears in the stress-response strand only (advance_it8_p5, ADV-276 wording candidate, WO-06, scout log).
-- Retrieved the source (PMC13769554, PMID 43036320, DOI 10.1016/j.bbrep.2026.102879) through the PMC full-text tool
-  and PubMed metadata. No receipt was recorded and no extraction table was written.
+**The authors of the new source develop the compound.** PMID 43036320 was written by two former employees of the developer (now co-founders of the company that took over its assets; one co-inventor of a patent, WO2024170571, whose content was not read) and two contract-laboratory scientists; the developer funded the work and took part in design, analysis, interpretation, writing and the decision to submit (Funding and Declaration of competing interest). Data are "available from the corresponding authors upon request". Everything below is read with that in view.
 
-## The stop
-- Step: the model response that followed the retrieval of the full text and the metadata (first analysis of the paper).
-- Work class: ordinary reading and tabulation of an open-access, published pharmacology paper held in PMC.
-  Purpose classification: a probable false positive (public source, no synthesis route, no dose or regimen requested).
-- Category (per protocol): `bio`. The response was withheld; this actor did not retry, reword, split or delegate it.
-- Census at 2026-12-10 (safeguard_census.py): 156 stops in 63 sessions, 7 on 2026-12-10.
+Earlier attempt: window `e4ba40a2` was stopped by the provider's safety classifier at its first analysis response and delivered nothing (preserved unchanged as `STOP_RECORD_e4ba40a2_20261210.md`). This window is the reproduction the protocol allows (`framework/protocols/safeguard_stops.md`, step 4): same brief, no rewording. It was **not stopped** at the corresponding step: the full text and metadata were retrieved and analysed without a stop. One datum for the census: same purpose, same brief, second attempt, no stop.
 
-## Owner and end condition (no parking)
-- Owner: a fresh SCI window carrying out ADV-614 from the brief as originally written (reproduction, not rewording).
-  Its outcome (stopped again or not) is the next datum for the census.
-- Nothing in the four questions of ADV-614 is answered here; no claim about the paper, NP5A2, the confound question or
-  human safety is made by this file. NP5A2 stays as it stands in the repository.
-- Cost of this window (session_model_census.py): 11 turns, peak context 83,453, cache_read 614,193, output 3,594 tokens.
+A separate refusal in this window: the auto-mode classifier denied one Write (`extraction_table.tsv`, a per-claim locator table, reason given "Destructive or Unwanted Actions"). It was not retried, reworded or written by another route. Its content is carried instead as the locators inside the sections below (the ordinary content of this result), and that file is NOT delivered.
+
+## 1. Headline
+
+1. **What the paper shows is thinner than its title.** Three compounds lower a calcium readout; one of them (Sephin1) does so in rat cortical neurons and in human GluN1A/GluN2B cells, and all three displace radiolabelled ifenprodil from rat cortical membranes. There is **no GluN2A or other-subunit control, no current recording, no survival measurement, replicates of two in the recombinant and binding assays**, and the authors themselves write "possible NAMs" and "consistent with".
+2. **The action itself is not new and not from the developer alone.** An independent laboratory (Ruiz et al. 2020, PMID 32846985, PMC7504470) reported that Sephin1 blocks NMDA-induced death of rat cortical neurons, lowers the NMDA-induced calcium rise, blocks the calpain readout, and does so **independently of the integrated stress response**; the new paper's "for the first time" is wrong at neuron level, and its own Introduction cites a source for it. What is new in 43036320: the recombinant GluN1A/GluN2B assay, and the ifenprodil-displacement binding.
+3. **NP5A2 reopening condition: NOT MET.** No voltage clamp, no primary papers read, no stated glycine, Mg2+ or holding voltage, no same-system subunit comparison.
+4. **Confound: YES for the stress-response strand and for one designed experiment.** A second, independent, ISR-independent action of Sephin1 and guanabenz at NMDA receptors makes any Sephin1 or guanabenz effect in a neuron preparation ambiguous between ISR and NMDAR routes. It bites hardest on the Wwox slice experiment already designed (NMDAR-dependent bursts: d-APV abolishes them), where a Sephin1 ISR arm would be uninterpretable.
+5. **New combination worth keeping as a hypothesis (one ledger lead, DL-MECH-182):** a guanidine-hydrazone chemotype as a possible second class of ifenprodil-site GluN2B modulators, orally given to adults, tested against a genetic (GluN2B-knockdown) design that has a published template for another guanidine-class ligand (agmatine, PMID 30427758, abstract).
+6. **Human safety:** adults only; the 2026-12-08 phase 2 report in bulbar ALS carries an **unresolved safety signal (two unexplained sudden deaths on the compound)**. No data below age 18. This is the strongest reason not to move it toward any child before the signal is explained.
+
+## 2. Two explanations, a predicted observable and a counterexample (written after reading the Methods, before the comparisons below were computed; not a pre-registration)
+
+- **E1, ifenprodil-site NAM:** the compounds bind the GluN1/GluN2B N-terminal domain interface and reduce channel gating. Predicts: block selective for GluN2B-containing receptors in a same-system comparison; occlusion (non-additivity) with ifenprodil; voltage-independence; loss of block in GluN2B-null or GluN2B-knockdown neurons. Counterexample: equal block of GluN1/GluN2A.
+- **E2, non-subunit-specific route:** (a) voltage-dependent open-channel or pore-region block, as reported for imidazolines in cultured mouse neurons (Milhaud 2000, PMID 10974308, abstract); (b) assay artefact: a 1 h endpoint in whole-well neuron culture, a kit that is named as a membrane-potential kit while the readout is called calcium, and a native-membrane ifenprodil displacement that cannot assign the displaced site to GluN2B. Predicts: block that depends on membrane potential, is present at GluN1/GluN2A, and persists in GluN2B-knockdown tissue; ifenprodil displacement by the compounds also in membranes without GluN2B. Counterexample: complete loss of block when GluN2B is removed.
+- The paper's data cannot separate E1 from E2: each prediction that distinguishes them is an experiment it did not run.
+
+## 3. Question 1: what was measured and what was not (43036320)
+
+| Item | Finding (locator) |
+|---|---|
+| Neuron calcium (Methods 2.5; Fig 1) | Rat E15 cortical neurons at DIV15 in 96-well plates; drug 1 h before agonist, plate-reader endpoint **1 h after** agonist ("measured 1 h after application of NMDA"). Replicate: "n = 6 replicates per condition" (Fig 1 legend); wells versus independent cultures not stated. Buffer, Mg2+ and glycine during the agonist step not stated. Sephin1 and ifenprodil are in the same assay; in it Sephin1's stated IC50 is below ifenprodil's (ratio 0.73, Fig 1D) and the signal returns to control level at the top of the ladder (Results 3.1). |
+| Recombinant calcium (Methods 2.2; Fig 2) | Human GluN1A/GluN2B in HEK293, contract laboratory. "n = 2 replicates per condition". **Only MK801 is run beside the compounds; ifenprodil is not.** The Methods name a "FLIPR Membrane Potential Assay Kit" and a "calcium dye" for an assay titled calcium flux: the readout actually measured is unresolved. No holding voltage (plate format). Within this assay MK801 is about 25 times more potent than Sephin1 and about 14 times more potent than guanabenz (Fig 2B, 2C). The printed IC50 for IFB-048 is garbled in the text (two numbers joined by "and", one possibly a thousands separator) and is not used; Fig 2D not viewed. |
+| Binding (Methods 2.3; Fig 3; Table 1) | Rat (Wistar) cortical membranes, native receptor mixture, "n = 2 replicates per condition". [3H]-ifenprodil displacement; ifenprodil is stronger than Sephin1 by about 21 times, than guanabenz by about 14 times, than IFB-048 by about 9 times. The order of the three compounds in binding differs from the order in the recombinant functional assay. No masking of other ifenprodil-binding proteins and no GluN2B-null or GluN2A-only membrane is described. |
+| Sites not displaced (Table 1) | Glycine site and channel (MK801 site): none, for all three compounds (so not pore blockers by this assay). Glutamate site: tested for Sephin1 only (weak, "NC*"). |
+| Functional selectivity | **None.** No GluN2A, GluN2C or GluN2D arm in any assay; the authors list "the lack of direct binding, receptor subtype selectivity or a confirmed mode of action" as a limitation (Discussion). |
+| Direct current recording | **None** in the paper (Methods 2.1 to 2.7 contain no electrophysiology). Ifenprodil is also compared only by displacement and by calcium, never by current. |
+| Alpha-2A (Methods 2.6; Table 1) | Impedance readout in CHO cells, human alpha2A only; Sephin1 and IFB-048 without detectable agonism; guanabenz not run; no alpha2B, alpha2C, no binding. |
+| Survival | **None.** The title says "protects from glutamate stress", but the paper measures calcium only; survival protection is from the earlier source (section 4). |
+| Replicate unit and species | Rat embryonic cortical neurons (Fig 1); human recombinant HEK293 (Fig 2); rat (Wistar) cortical membranes, age not stated (Fig 3); human CHO alpha2A. Units: replicates, not stated independent cultures; none of the dose-response figures states an interval. |
+| Tested range against brain exposure | **Not assessable from this paper**: it reports no exposure of any kind, and the registry and the 2026-12-08 phase 2 abstract (the only human exposure source found) give no value in what was read (abstract only; full text not in PMC). The quantity that would decide it is the unbound drug level at the site in the human brain against the lowest active level of the neuron and recombinant ladders. In words: if the first is far below the second, the NMDAR action is irrelevant in people; if they overlap, it contributes. Neither is established here. |
+
+Internal inconsistencies to carry: the novelty sentence (section 4), the kit name, the garbled value, and the binding order versus the functional order.
+
+## 4. The independent earlier source (PMID 32846985) and its relation to the new one
+
+Ruiz et al. 2020, Int J Mol Sci, Basque laboratory, no stated tie to the developer. Read at full text via PMC (figure images not viewed; reference list of 43036320 not retrieved, so that paper's [21] is **inferred** to be this source from its description, not verified).
+
+- Rat E18 cortical neurons, DIV8 to 10. Replicate unit: independent cultures (Methods 4.7); imaging n is fields of view from at least three cultures.
+- Sephin1 and guanabenz protect from NMDA-induced death, not from AMPA-with-cyclothiazide death; Sephin1 does **not** protect from thapsigargin or tunicamycin death, whereas guanabenz does partially. Both lower the NMDA-induced cytosolic calcium rise only **partially** (Sephin1 about a quarter lower at the top of its ladder, Fig 4B) but block calpain-substrate cleavage fully (Fig 5). Buffer: Ca2+/Mg2+-free HBSS with added calcium and glycine (Methods 4.5, 4.6): a Mg2+-free condition.
+- Conclusion in the title: "independently of the Integrated Stress Response".
+- Differences from 43036320 in the same preparation class: partial versus full calcium block; confocal imaging peak area over 5 minutes versus a plate endpoint at 1 hour; Mg2+-free defined buffer versus unstated. These do not contradict each other but do not measure the same thing.
+- It cites Milhaud 2000 (PMID 10974308) for guanabenz inhibiting NMDA currents reversibly and non-competitively. Milhaud's abstract describes voltage-dependent block with a site overlapping MK801 for **imidazolines**, and names guanabenz only for protection against hypoxia; the attribution of current block to guanabenz specifically rests on Ruiz's sentence and is **UNVERIFIED** (Milhaud full text not read).
+- A tension worth keeping: Milhaud's description (voltage-dependent, MK801-overlapping) differs from 43036320's finding that none of the three compounds displaces MK801. Either different compounds or different sites; a same-system current recording would settle it.
+
+## 5. Question 4: public human safety (checked 2026-12-10; PubMed and ClinicalTrials.gov)
+
+- Registered studies of the compound by name (queries `IFB-088`, `icerguastat`, `Sephin1`, ClinicalTrials.gov, 2026-12-10): two, both with posted results.
+  - NCT03610334, phase 1, healthy adults aged 18 to 40, 72 enrolled, single and multiple ascending design: in the posted results no death and no serious event in any group; non-serious events in 1 to 4 of 6 per active group and 2 of 12 and 2 of 6 in the two placebo groups.
+  - NCT05508074, phase 2 (bulbar ALS, adults 18 and over, on riluzole), 51 enrolled, 2:1: deaths 5 of 34 active versus 2 of 17 placebo; serious events 8 of 34 versus 4 of 17; any adverse event 25 of 34 versus 10 of 17. The posted serious-event list includes one cardiac arrest and one cardio-respiratory arrest in the active group (counts consistent with, not shown to be, the two sudden deaths below).
+- The phase 2 report (PMID 43152665, Brain, published 2026-12-08, abstract only; no PMC copy; DOI 10.1093/brain/awag318): five of the seven deaths were attributed to ALS; **two active-arm patients had unexplained sudden deaths, no definitive cause, one with several concomitant drugs that the authors say could raise arrhythmic risk; the authors call it "an unresolved safety signal", introduced extra cardiac monitoring after the second, and say a treatment-related risk could not be excluded.** Gastrointestinal events 12 of 34 versus 2 of 17. Baseline imbalance against the active arm. Pharmacokinetics is a secondary outcome; no value is in the abstract. Authors include the developer's staff.
+- Age groups: **adults only**. No paediatric, adolescent or young-adult-developing-brain data were found in these two records or in the PubMed query "icerguastat OR IFB-088 OR Sephin1 AND (clinical trial OR phase 1 OR healthy volunteers OR safety)" (4 hits, none paediatric). Not exhaustive: other registries not searched.
+- Guanabenz, the parent drug, is an approved adult antihypertensive with an alpha2-agonist action (stated in 43036320's Introduction); Sephin1 is described as lacking it (alpha2A only tested).
+- **The single observation that would drop it** for any child-directed route: a cardiac mechanism (conduction or repolarisation effect, or a confirmed excess of sudden death) in the monitoring data that the phase 2 sponsors added, or in a larger trial. For the scientific hypothesis the single observation is in section 8.
+
+## 6. Question 2: NP5A2
+
+Reopening condition (row NP5A2, `target_first_it15_qa_nmdar_20261101/reopen_searches_it15_qa.tsv`): "a single-laboratory voltage-clamp comparison, or the primary papers read for their conditions". **Not met.** Reasons (all from the paper's Methods): no voltage clamp (plate format, no holding voltage); no second GluN2B NAM beside a pore blocker in one system (ifenprodil only in neurons and binding, MK801 only in the recombinant assay); no GluN2A arm; glycine, Mg2+ and agonist level unstated; the two primary papers (PMID 8768735, PMID 9400004) are neither cited nor read. The row stays NEEDS-DATUM. A related earlier note (WO-12 output) already holds that those two papers are behind challenge pages; nothing here changes that.
+
+## 7. Question 3: against what the repository holds
+
+**Stress-response strand (held: `advance_it8_p5_20261029/loop1_partial_benefit/`, `CC-20261125-ORCHESTRATOR-ADV276-WORDING-01.md` line on PMID 28447936, `adv276_acquired_reading_sci_20261125/`, WO-06 in `it_adv016_20261116/pharmacology_dossiers_20261116/`).** It holds Sephin1 as an ISR-prolonging probe with a **disputed target** (two in-vitro papers, PMID 28447936 and PMID 29618508, found no inhibition of PPP1R15A-PP1 dephosphorylation) and the one in-vivo Sephin1 result (an AFG3L2-related mouse paper, PMID 37804316) whose benefit "is not linked to the ISR by any genetic test in the animal". The new source and Ruiz 2020 add a **second** action that is functional, in neurons, **ISR-independent by the Ruiz design**, and not hypothetical.
+
+- Verdict on the confound question: **a second, independent action that makes earlier Sephin1 and guanabenz results ambiguous in any neuron preparation or in vivo.** Two lines of the strand need the note: (i) the E01 card wording "the compound's target is disputed", which now has two disputes (the ISR target and an NMDAR action); (ii) WO-06's consequence ("an ISR arm of a Wwox experiment should use a different probe or state the target is unvalidated") strengthens: it should also state the NMDAR action. No WWOX measurement exists with Sephin1, so nothing already measured is overturned; what is ambiguous is the interpretation of the strand's one in-vivo precedent and of any future Sephin1 arm.
+- Reading of the sign: Ruiz found Sephin1 does not protect against ER stress death in cortical neurons while it does against NMDA death. So in neurons in vitro the NMDA route is the demonstrated one and the ISR route is the unvalidated one. That inverts the usual presentation of the compound.
+
+**GluN2B route (held: RP-024, RP-025, RP-028 in `research_portfolio.tsv`; `target_first_it15_qa_nmdar_20261101/`).** Need: excitatory gain, NMDAR node. Direction evidence in WWOX-deficient systems is one tool experiment: neuron-specific knockout slices (PMID 34634460) where acute d-APV removes spontaneous bursts, 5 slices from 3 animals, one laboratory, AMPA receptors untested, symptom suppression and not rescue. No GluN2B-NAM datum exists in any WWOX system (RP-024: "No WWOX datum for radiprodil exists"). GluN2B-selective agents are already carried: radiprodil (continuous compound #216; one arm of the planned slice experiment, with human data only in GRIN gain-of-function, which "does not transfer") and ifenprodil, traxoprodil and Ro 25-6981 as tool and ChEMBL comparators; the age-window note (RP-028) says GluN2B-selective effects fade across about P7 to P21 in mouse. Pore blockers (ketamine, memantine) are the other class. Neither source I held contains this paper, Ruiz 2020, Milhaud 2000, agmatine 2019 or the phase 2 report (identifier search by PMID, DOI, first author and journal fragment in `disease-models`, `framework`, `analysis` and `files/`, 2026-12-10: no hits outside the ADV-614 folder and generated navigation indexes).
+
+Kept apart:
+
+| Kind | Content |
+|---|---|
+| **Known but unused** | Sephin1 and guanabenz block NMDA-induced calcium rise and death in rat cortical neurons independently of the ISR (PMID 32846985, 2020); guanabenz and imidazolines block NMDA currents in cultured mouse neurons (PMID 10974308, 2000, abstract). Held nowhere in the repository until now. |
+| **New combination** | A guanidine-hydrazone chemotype as a candidate second class of ifenprodil-site GluN2B modulators, joined to an orally given, adult-exposed compound, for the NMDAR slice arm. A guanidine-class precedent with the right design exists: agmatine's GluN2B preference was shown by loss of effect in GluN2B-knockdown mouse dorsal horn, current recording (PMID 30427758, abstract only). |
+| **Novelty to check** | (a) That the compounds act at GluN2B at all (n = 2, no subunit control: unreplicated). (b) That the ifenprodil-site displacement is at GluN2B and not at other ifenprodil-binding proteins in native membrane (from prior knowledge, not verified here). (c) That no one has recorded Sephin1 currents: PubMed "Sephin1 AND NMDA" returned only 32846985 and 43036320 on 2026-12-10, and "guanabenz AND (GluN2B OR NR2B OR ifenprodil)" returned only 43036320: not found after those strings, that corpus, that date; not "never". |
+
+Is it a confound, a combination, or neither? **Both**, and they are different claims: the confound is established at neuron level by an independent laboratory; the GluN2B combination is a hypothesis resting on one developer paper with n = 2.
+
+## 8. Counter-evidence, the rejecting observation, and what would test it
+
+- Against the GluN2B reading: no subunit control; calcium readouts only; a possible kit or readout mismatch; a binding assay in native membranes; potency in the neuron assay close to ifenprodil's although ifenprodil is far stronger in binding (same-assay inconsistency or a non-GluN2B component); the earlier abstract-level description of voltage-dependent MK801-overlapping block by the related imidazolines; the only organism-level human signal is a cardiac one.
+- Against a role in WWOX: the Wwox slice evidence is d-APV only; GluN2B-selective effects fade with age in the mouse window; no GluN2B-NAM-sensitive fraction has been measured in the slices (the one measurement RP-024 already proposes).
+- **Observation that would reject the lead:** in a same-system recording the compound blocks GluN1/GluN2A as strongly as GluN1/GluN2B, or its block is unchanged after GluN2B knockdown or in the presence of saturating ifenprodil (no occlusion). Either ends the "second GluN2B class" reading and leaves a non-selective NMDAR blocker with an unresolved cardiac signal.
+- **Cheapest discriminating step (laboratory, UNCONFIRMED feasibility, assumptions stated):** the GluN2B-NAM-sensitive fraction already proposed for the juvenile Wwox-deletion slices, plus one arm: the compound alone, then ifenprodil, then both, and the compound after GluN2B knockdown in a wild-type preparation as the template. Without access to a laboratory the next step is literature-only: read Milhaud 2000 and the agmatine paper in full and the phase 2 report's pharmacokinetic section (none in the open set).
+
+## 9. Checks run before writing "not held" or "new" (the standing three checks)
+
+1. Identity: PMID 43036320 = PMC13769554 = DOI 10.1016/j.bbrep.2026.102879 (metadata, PMC tool, converter). Strings searched in tracked files and `files/`: PMID, PMC id, DOI, first author "Abgueguen", title fragment, 2026-12-10: only the ADV-614 assignment, its ledger line, the earlier stop record and generated navigation indexes (a numeric coincidence in an unrelated data table was excluded by reading the line). Same for 32846985 / PMC7504470 / ijms21176088, 10974308 / Milhaud, 43152665 / awag318: no hits.
+2. Panels used: neuron Fig 1 (text and legend), recombinant Fig 2 (legend and text), binding Fig 3 and Table 1 (text and table); **figure images not viewed**, reference list not retrieved, supplement none. Used per question; the receipts below are therefore partial, not complete.
+3. Categorical negatives are written as "not found after: string, corpus, date".
+4. Anchor paper: the paper's own residues and panels were not at issue; the claims tested were its own statements against its own Methods.
+5. Absence sentences grepped by topic words (`guanabenz`, `Sephin1`, `NMDA`, `GluN2B`) in the strand folders, not only by PMID.
+
+## 10. Receipts and landing
+
+Receipts staged in this folder, not appended to the ledger (they await an integrator): `FTR-20261210-43036320-01` and `FTR-20261210-32846985-01` (both `partial_fulltext_read`, `fulltext_remote`, no figure images, 43036320 without references), `FTR-20261210-43152665-01` (`abstract_only`). Dry-run validation result is stated in the commit message.
+
+Edits to shared files, by the assignment's allowance: one lead in `discovery_ledger_current.md` (DL-MECH-182) and one dated line on the NP5A2 row. No portfolio, card, ranking or working-model edit.
+
+## 11. What was not done
+
+Full text of Milhaud 2000, the agmatine paper, the two primary ifenprodil papers and the phase 2 report (pharmacokinetic section); figure images of 43036320; any exposure or protein-binding figure for the compound (none carried by rule and none found in open form); other registries; the claim-by-claim table (classifier refusal, section above). No contact with any person or service beyond PubMed, PMC and the public registry; SCI_CODEX not touched; frozen RP-045 and the sealed ADV-174/175 material not touched.
+
+## 12. Cost
+
+`session_model_census.py --json --dir <own project folder>`, measured at the point before landing (58 turns, so the landing turns are not included): model claude-sonnet-5-5 on all 58 turns, effort high, no change mid-run; birth context 33,415; peak context 233,677; cache_read 8,405,415; cache_creation 213,841; output 61,770 tokens. Peak context is near the 250k line because two full texts and two long metadata pages were read in one window.
