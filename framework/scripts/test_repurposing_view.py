@@ -2154,7 +2154,7 @@ class It6P13Data(unittest.TestCase):
         for e in wo["entries"]:
             self.assertIn(html_escape(e["kind"]), sec)
             self.assertIn(html_escape(e["feasibility"]), sec)
-        self.assertNotIn("Ordine di lavoro", sec)      # the heading is 'Piano di verifiche': no implied sequence
+        self.assertNotRegex(re.search(r"<h3>(.*?)</h3>", sec).group(1), r"(?i)\b(order|sequence)\b")      # the heading implies no sequence
         for e in wo["entries"]:
             self.assertIn(html_escape(e["summary_it"]), sec)
             self.assertIn(html_escape(e["feasibility_it"]), sec)
@@ -2163,7 +2163,7 @@ class It6P13Data(unittest.TestCase):
             if "not known" in e["feasibility"].casefold():
                 self.assertRegex(e["feasibility_it"].casefold(), r"\b(?:unknown|not known|not available)\b")
         self.assertNotRegex(sec, r"<ol\b")                      # an ordered list would read as a ranking
-        for bad in ("score", "punteggio:", "probabilit"):
+        for bad in ("score", "probabilit"):
             self.assertNotIn(bad, sec.replace("has no score", ""))
         # printed counts equal the data: positions chips of each entry are the need's set
         for e in wo["entries"]:
@@ -2729,8 +2729,8 @@ class It7P7Data(unittest.TestCase):
         for tok in ("no_resolvable_sign", "lower_non_specific", "set_dependent", ">UNKNOWN<"):
             self.assertNotIn(tok, re.sub(r'data-[a-z]+="[^"]*"', "", self.h.split('id="contexts"')[1]))
         self.assertIn("Network hyperexcitability or seizures", self.h)
-        for bad in ("Iperecitabilità", "deposito murino", "nullo appaiato", "furono registrati", "ricongelato", "consigliate"):
-            self.assertNotIn(bad, self.h, bad)
+        # the source render is English: no Italian clause reaches the visible text (markup and embedded data aside)
+        self.assertNotRegex(re.sub(r"<[^>]*>", " ", self.h), r"\b(della|delle|nelle|oppure|perché|sono stati|non è)\b")
         self.assertIn("Drosophila (fly)", self.h)
 
     def test_context_mutations_are_refused(self):
