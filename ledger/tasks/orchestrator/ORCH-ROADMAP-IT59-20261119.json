@@ -713,15 +713,12 @@
     },
     {
      "step": "ADV-286 dates: C1 re-check 2026-12-05; C2 not before 2026-12-06; UNRESOLVED 2026-12-12 if no printed poster date",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "orchestrator",
      "source": "checkpoint 38 section 2 item 4; IT39 launch message 2026-11-28",
      "accepted_at": "2026-11-28T16:30:25Z",
-     "blocker": "calendar: C1 and C2 looked 2026-12-07, both unchanged (commit 23efe6605); next look 2026-12-12, closing C1 UNRESOLVED if no printed poster date",
-     "updated_at": "2026-12-09T21:43:15Z",
-     "unblock_when": {
-      "date": "2026-12-12"
-     }
+     "updated_at": "2026-12-12T22:35:12Z",
+     "evidence": "adv286_prospective_hold_it_20261126/C1_CLOSE_IT57_20261212.md: C1 closed UNRESOLVED 2026-12-12, sealed answers unopened; C2 has no date and is followed by portfolio row RP-043"
     },
     {
      "step": "IT39: second reading of the ADV-335 composition, compare with HE ADV-336, dated note on ADV-246/251, IT38 self-evaluation addendum",
