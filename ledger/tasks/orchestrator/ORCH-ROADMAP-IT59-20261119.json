@@ -782,6 +782,13 @@
      "accepted_at": "2026-12-09T21:42:46Z",
      "evidence": "commit 3b1cbc51a: unblock_when date in mandate_continuity.py, test_mandate_continuity.py 84 tests OK; ADV-286 step now carries {date: 2026-12-12}",
      "updated_at": "2026-12-09T21:43:24Z"
+    },
+    {
+     "step": "Operator weekly delta intervention of 2026-12-12 (items 1 and 3 to 7; item 2 done): see CHECKPOINT_IT_20261212_57.md",
+     "status": "TODO",
+     "owner": "orchestrator",
+     "source": "operator message to the Orchestrator, 2026-12-12T22:36:50Z, pasted in ADV session a5e6f2ad",
+     "accepted_at": "2026-12-12T22:39:28Z"
     }
    ]
   }
@@ -1386,6 +1393,13 @@
    "at": "2026-12-09T21:42:46Z",
    "source": "IT57 own micro-upgrade under roadmap OPERATOR_GUIDANCE no idle laboratory; told ADV 2026-12-09",
    "step_sha256": "f5607ef7d1cc",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-12T22:39:28Z",
+   "source": "operator message to the Orchestrator, 2026-12-12T22:36:50Z, pasted in ADV session a5e6f2ad",
+   "step_sha256": "176a6d3ce29d",
    "reopened_block": false,
    "authorised_by": null
   }
