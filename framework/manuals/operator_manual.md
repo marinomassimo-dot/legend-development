@@ -219,7 +219,7 @@ A missing file listed in the meta index indicates an inconsistency.
 
 - Checks pass → FULL
 - Uncertainty → STANDARD
-- A problem is confirmed → STOP
+- A problem → STOP
 
 ---
 
@@ -243,7 +243,7 @@ Save, replace and reload the files it specifies.
 
 LEGEND produces a change log for every modified file. It records additions, changes and any anomalies, such as nonstandard claim statuses.
 
-Read the change log to see what changed. The operator does not need to interpret it or modify files manually. Include the change log with the commit.
+Read the change log to see what changed. The operator must not interpret or modify it: zero interpretation, zero manual editing. Include the change log with the commit.
 
 ---
 
@@ -289,4 +289,4 @@ Rigorous commit mandatory. First-run laboratory setup follows `BOOTSTRAP.md`.
 
 # Final principle
 
-> Stop a commit if it puts months of research at risk.
+> Better to block a commit than to lose months of research.

@@ -271,8 +271,8 @@ Determine what the paper lets LEGEND see more clearly than before.
 
 ### 6.3.1 Two independent axes for weighting
 
-- **Study type** (review, preprint, primary study or RCT) determines evidentiary strength. Reviews can corroborate primary findings. Treat a preprint as an `observation` pending peer review.
-- **Recency** determines currency and importance. A recent study can build on prior work and add a new finding at the frontier. Treat its new message as a reason for deeper analysis and new inferences.
+- **Study type** (review, preprint, primary study or RCT) determines evidentiary strength. A review corroborates; it does not create DATO (data). Treat a preprint as an `observation` pending peer review.
+- **Recency** determines currency and importance. Do not downgrade a study because it is recent. A recent study can build on prior work and add a new finding at the frontier. Treat its new message as a reason for deeper analysis and new inferences.
 - Stay open and critical. Recency can increase priority and inferential ambition. Certainty still depends on method and replication.
 - Mark **FRONTIER** when a result is recent, comes from a credible group and carries a new message. When a recent study conflicts with an older baseline, decide weight by method and replication.
 
@@ -289,7 +289,7 @@ Determine what the paper lets LEGEND see more clearly than before.
 
 ### 6.3.3 Reviews and secondary sources
 
-A review can corroborate the baseline. Queue each relevant primary study summarized by the review for its own full-text deep dive. A recent review by the source group can carry high importance as a current synthesis.
+A review can corroborate the baseline; it does not create primary DATO. Queue each relevant primary study summarized by the review for its own full-text deep dive. A recent review by the source group can carry high importance as a current synthesis.
 
 ### 6.3.4 Tension pass (mandatory)
 
@@ -352,7 +352,7 @@ Analyze:
 - the principal biological node;
 - implied or explicit causal links.
 
-Explain why the paper is biologically interesting. The analysis depends on a substantive answer to this question.
+Explain why the paper is biologically interesting. If this section is weak, the whole analysis is considered failed.
 
 ---
 
@@ -445,7 +445,7 @@ For each therapeutic inference, ask:
 ### Epistemic rule
 
 - Label each proposal as rationale support, candidate idea, repurposing hypothesis or non-operational hypothesis.
-- Keep strategy-space entries at the level of research hypotheses.
+- Keep strategy-space entries at the level of research hypotheses. Never turn strategy space into a direct clinical recommendation.
 - If support for the reference genotype comes only from analogy, state that explicitly.
 - Record biologically interesting and traceable ideas even when the signal is noisy.
 
@@ -470,7 +470,7 @@ Assess effects on claims, the working model and research.
 Permitted outputs:
 
 - no update;
-- section 2 only;
+- Working Model BLOCK 2 only;
 - flag for review;
 - direct update potential.
 
@@ -533,11 +533,11 @@ Inspect figures as images at their original resolution.
 - 🔴 **A download may save error pages under figure filenames.** Twice on the same day, a download loop returned seven same-size HTML files that would otherwise have been fingerprinted and counted as figures. Check after each set of downloads:
 
   ```bash
-  md5 -q <dir>/*.png | sort -u | wc -l      # compare with the number of figures
+  md5sum <dir>/*.png | cut -d' ' -f1 | sort -u | wc -l      # must equal the number of figures
   file -b <dir>/*.png                        # require PNG/JPEG
   ```
 
-  In those cases, identical digests exposed the failed downloads. This check already prevented two false readings.
+  If all digests are identical, no figure was downloaded. Identical digests have exposed failed downloads. This check already prevented two false readings.
 - ⚠️ **PMC can supply a resized copy.** The `supplementaryFiles` endpoint also returns images at around 790 px. A panel can be recognizable at that size while an asterisk or axis label remains illegible. Use the original when reading significance markers. Record the resolution used in the locator's `anchor`.
 
 ---
