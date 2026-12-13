@@ -1,0 +1,45 @@
+measure	unit	WT1	WT2	KO1	KO2	KO3	KO4
+run	SRA accession	SRR12453540	SRR12453541	SRR12453542	SRR12453543	SRR12453544	SRR12453545
+total_reads	reads	43224881	34397207	44698561	47200367	44324506	39086079
+exon1_depth	mean reads per base, repeat-unmasked positions	14.36	12.44	14.25	9.66	20.84	14.25
+exon2_depth	mean reads per base, repeat-unmasked positions	23.37	17.6	27.97	22.52	35.05	22.66
+exon3_depth	mean reads per base, repeat-unmasked positions	25.67	19.33	39.59	28.79	49.97	28.21
+exon4_depth	mean reads per base, repeat-unmasked positions	18.56	14.83	22.61	25.27	29.21	18.05
+exon5_depth	mean reads per base, repeat-unmasked positions	5.68	3.58	15.64	17.41	12.73	10.25
+exon6_depth	mean reads per base, repeat-unmasked positions	13.63	6.53	6.3	13.34	12.24	10.25
+exon7_depth	mean reads per base, repeat-unmasked positions	10.79	6.91	17.22	18.2	18.89	10.97
+exon8_depth	mean reads per base, repeat-unmasked positions	5.79	10.34	16.66	14.76	20.7	12.09
+exon9_depth	mean reads per base, repeat-unmasked positions	8.9	9.53	18.25	15.54	21.39	13.31
+junction_E1-E2	spliced reads, anchor >= 8 nt	14	13	19	14	22	19
+junction_E2-E3	spliced reads, anchor >= 8 nt	23	14	31	26	41	20
+junction_E3-E4	spliced reads, anchor >= 8 nt	16	16	24	19	31	20
+junction_E4-E5	spliced reads, anchor >= 8 nt	5	5	16	22	19	6
+junction_E5-E6	spliced reads, anchor >= 8 nt	6	3	4	8	9	10
+junction_E6-E7	spliced reads, anchor >= 8 nt	14	8	13	19	18	8
+junction_E7-E8	spliced reads, anchor >= 8 nt	5	3	15	22	15	11
+junction_E8-E9	spliced reads, anchor >= 8 nt	5	4	13	7	12	3
+donor_side_E1:next_exon	reads crossing the exon 3' end, anchor >= 12 nt	12	11	15	11	17	14
+donor_side_E1:other_exon	reads crossing the exon 3' end, anchor >= 12 nt	0	1	3	0	3	1
+donor_side_E1:unspliced_intron	reads crossing the exon 3' end, anchor >= 12 nt	5	3	2	2	9	8
+donor_side_E2:next_exon	reads crossing the exon 3' end, anchor >= 12 nt	20	13	27	22	36	20
+donor_side_E3:next_exon	reads crossing the exon 3' end, anchor >= 12 nt	15	15	24	18	29	18
+donor_side_E3:other_exon	reads crossing the exon 3' end, anchor >= 12 nt	1	0	1	0	0	0
+donor_side_E4:next_exon	reads crossing the exon 3' end, anchor >= 12 nt	4	5	15	22	17	5
+donor_side_E4:other_site	reads crossing the exon 3' end, anchor >= 12 nt	1	2	1	1	0	1
+donor_side_E4:unspliced_intron	reads crossing the exon 3' end, anchor >= 12 nt	0	0	0	0	0	1
+donor_side_E5:next_exon	reads crossing the exon 3' end, anchor >= 12 nt	6	3	4	8	9	10
+donor_side_E6:next_exon	reads crossing the exon 3' end, anchor >= 12 nt	14	7	13	18	17	8
+donor_side_E6:other_exon	reads crossing the exon 3' end, anchor >= 12 nt	0	1	0	0	0	1
+donor_side_E7:next_exon	reads crossing the exon 3' end, anchor >= 12 nt	5	2	14	20	10	11
+donor_side_E8:next_exon	reads crossing the exon 3' end, anchor >= 12 nt	3	4	12	6	12	2
+donor_side_E8:other_site	reads crossing the exon 3' end, anchor >= 12 nt	0	0	0	0	0	1
+intron1_reads	reads inside the intron, unmasked, uniqueness not verified	12	8	3	5	15	9
+intron2_reads	reads inside the intron, unmasked, uniqueness not verified	1	0	0	0	0	0
+intron3_reads	reads inside the intron, unmasked, uniqueness not verified	0	0	0	0	1	0
+intron4_reads	reads inside the intron, unmasked, uniqueness not verified	79	62	81	111	114	110
+intron5_reads	reads inside the intron, unmasked, uniqueness not verified	211	213	283	249	282	260
+intron6_reads	reads inside the intron, unmasked, uniqueness not verified	3	0	3	1	2	2
+intron7_reads	reads inside the intron, unmasked, uniqueness not verified	0	0	0	0	0	0
+intron8_reads	reads inside the intron, unmasked, uniqueness not verified	184	120	167	199	222	205
+cut_site_reference_allele	reads with the exact reference 12-mer	17	18	0	1	0	0
+cut_site_one_base_insertion	reads with the exact edited 13-mer	0	0	10	8	11	8

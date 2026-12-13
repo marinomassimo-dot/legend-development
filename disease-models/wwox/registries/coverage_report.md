@@ -36,7 +36,7 @@ the whole known corpus, not the part already processed.
 ## Receipt trace
 
 - Authoritative ledger: `disease-models/wwox/registries/fulltext_read_receipts.jsonl`
-- **4200** append-only events: **4173** contemporaneous · **22** conservative legacy reconstructions · **1** invalidation(s) · **4** identity correction(s)
+- **4201** append-only events: **4174** contemporaneous · **22** conservative legacy reconstructions · **1** invalidation(s) · **4** identity correction(s)
 - **311** registry records have a persisted `complete_fulltext_read` receipt
 - **3** records still rely on a historical registry full-text declaration without a surviving complete coverage receipt
 - **2875** receipt event(s) do not yet map to a registry record
