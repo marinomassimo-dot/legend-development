@@ -2,6 +2,12 @@
 
 Nothing here is medical advice. Public sources only; no individual-level data of any real person.
 
+> **Correction 2026-12-13 ([ADV-621](ADV-621_result.md), independent recount).** The knockout libraries
+> carry **two** edited alleles, +T (stop codon 15) and **+TTTT** (stop codon 16), not one +1 T. Reads over
+> the site per KO library are 16–26, not 8–18, and the figure's two clones have different allele pairs.
+> The KO/WT ratio, junction medians, library sizes and the decision are confirmed. The text below is
+> unchanged.
+
 ## Question
 
 In the public *WWOX* knockout dataset GSE156243 (human cerebral organoids, knockout with a known

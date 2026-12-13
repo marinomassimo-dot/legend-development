@@ -1,0 +1,19 @@
+measure	unit	WT1	WT2	KO1	KO2	KO3	KO4
+run	SRA accession	SRR12453540	SRR12453541	SRR12453542	SRR12453543	SRR12453544	SRR12453545
+total_reads	reads	43224881	34397207	44698561	47200367	44324506	39086079
+wwox_any	reads with an exact 31-mer of NM_016373.4	297	275	505	447	597	388
+wwox_exons2_9	reads with an exact 31-mer within exons 2-9	256	241	460	417	531	339
+wwox_exon1	reads with an exact 31-mer within exon 1	41	39	51	33	69	53
+junction_E1-E2	reads with an exact 24-mer, >=8 nt each side	14	13	18	14	22	18
+junction_E2-E3	reads with an exact 24-mer, >=8 nt each side	26	14	28	29	41	22
+junction_E3-E4	reads with an exact 24-mer, >=8 nt each side	17	16	26	20	32	24
+junction_E4-E5	reads with an exact 24-mer, >=8 nt each side	5	5	16	23	18	5
+junction_E5-E6	reads with an exact 24-mer, >=8 nt each side	5	3	5	8	8	10
+junction_E6-E7	reads with an exact 24-mer, >=8 nt each side	14	8	14	19	16	8
+junction_E7-E8	reads with an exact 24-mer, >=8 nt each side	5	3	14	20	13	9
+junction_E8-E9	reads with an exact 24-mer, >=8 nt each side	5	4	13	7	12	3
+site_reference_24mer	reads, exact 24-mer, >=8 nt each side	17	17	0	1	0	0
+site_plus_T_24mer	reads, exact 24-mer, >=8 nt each side	0	0	10	7	11	8
+site_reference_short	reads, 7 nt left and 5 nt right of the T run	17	18	0	1	0	0
+site_plus_T_short	reads, 7 nt left and 5 nt right of the T run	0	0	10	8	11	8
+site_plus_TTTT_short	reads, 7 nt left and 5 nt right of the T run	0	0	13	7	15	11
