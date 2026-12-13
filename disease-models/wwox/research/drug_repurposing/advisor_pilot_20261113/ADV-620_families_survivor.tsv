@@ -1,0 +1,103 @@
+fam_id	set	source	cls	note_class	count_status	merge_candidate	flag	basis	lived5	year	read_depth	note
+F01	ADV-616 A	Abdel-Salam	A		counted		N	deceased	N	2014	full text held	two sibs died young
+F02	ADV-616 A	Valduga	A		counted		U	NA	U	2015	paywalled	unresolved
+F03	ADV-616 A	Ben-Salem	A		counted		U	NA	U	2015	paywalled	unresolved
+F04	ADV-616 A	Tabarki	B		counted		N	deceased	U	2015	review text held	'early death' of three sibs, ages not given; unpublished family; low confidence
+F05	ADV-616 A	Tabarki	B		counted		U	NA	U	2015	review text held	second Saudi family not described in held text
+F06	ADV-616 A	Mignot	C	ifdel_to_A	counted		U	NA	U	2015	paywalled	unresolved
+F07	ADV-616 A	Mignot	A		counted		U	NA	U	2015	paywalled	unresolved
+F08	ADV-616 A	Mignot	A		counted		U	NA	U	2015	paywalled	unresolved
+F09	ADV-616 A	Elsaadany	A		counted		Y	alive_ge5	Y	2016	full text held	proband alive at report, past 5 y
+F10	ADV-616 A	Ehaideb	B		counted		N	alive_lt5	N	2018	full text held	
+F11	ADV-616 A	Ehaideb	A		counted		N	alive_lt5	N	2018	full text held	two affected, both under 5
+F12	ADV-616 A	Shaukat	C	ifdel_to_A	counted		N	alive_lt5	N	2018	full text held	exon 3-4 del is in frame by arithmetic (237 nt); ADV-616 label DEL
+F13	ADV-616 A	Shaukat	B		counted		N	alive_lt5	N	2018	full text held	
+F14	ADV-616 A	Piard	C	ifdel_to_B	counted		N	alive_lt5	N	2019	supplement table	P1
+F15	ADV-616 A	Piard	C	ifdel_to_A	counted		N	alive_lt5	N	2019	supplement table	P2
+F16	ADV-616 A	Piard	C	ifdel_to_A	counted		N	deceased	N	2019	supplement table	P4
+F17	ADV-616 A	Piard	C	ifdel_to_A	counted		N	deceased	N	2019	supplement table	P5
+F18	ADV-616 A	Piard	B		counted		N	deceased	N	2019	supplement table	P8
+F19	ADV-616 A	Piard	A		counted		N	deceased	N	2019	supplement table	P10
+F20	ADV-616 A	Piard	C	ifdel_to_A	counted		N	deceased	N	2019	supplement table	P11
+F21	ADV-616 A	Piard	A		counted		N	deceased	Y	2019	supplement table	P13/P14: both died; both reached 5 y or more (flag N by the letter, lived5 Y)
+F22	ADV-616 A	Piard	A		counted		N	alive_lt5	N	2019	supplement table	P18
+F23	ADV-616 A	Weisz-Hubshman	B		counted		N	alive_lt5	N	2019	full text held	
+F24	ADV-616 A	Weisz-Hubshman	B		counted		N	deceased	N	2019	full text held	one died in infancy, sib under 1 y
+F25	ADV-616 A	Davids	A		counted		Y	alive_ge5	Y	2019	full text held	UPD homozygote, alive past 5 y at report
+F26	ADV-616 A	Su	B		counted		U	NA	U	2020	abstract only	unresolved
+F27	ADV-616 A	Iacomino	A		counted		N	alive_lt5	N	2020	full text held	proband under 5; second affected prenatal
+F28	ADV-616 A	Riva	A		counted		N	alive_lt5	N	2022	full text held	
+F29	ADV-616 A	He	B		counted		U	NA	U	2020	abstract only	unresolved
+F30	ADV-616 A	Oliver	A		counted		Y	alive_ge5	Y	2023	Table 1	pt3
+F31	ADV-616 A	Oliver	A		counted		Y	alive_ge5	Y	2023	Table 1	pt4
+F32	ADV-616 A	Oliver	A		counted		N	alive_lt5	N	2023	Table 1	pt7, just under 5
+F33	ADV-616 A	Oliver	A		counted		N	deceased	Y	2023	Table 1	pt8 died at 5 y or more (flag N by the letter, lived5 Y)
+F34	ADV-616 A	Oliver	A		counted		Y	alive_ge5	Y	2023	Table 1	one of the sibs alive past 5 y
+F35	ADV-616 A	Oliver	B		counted		Y	alive_ge5	Y	2023	Table 1	pt13
+F36	ADV-616 A	Dong	C	ifdel_to_A	counted		N	deceased	N	2023	full text held	died in infancy
+F37	ADV-616 A	Catania (Sapuppo)	A		counted		N	deceased	N	2026	full text held	died within 3 months; unphased
+F38	ADV-616 A	Nagarajan	B		counted		N	alive_lt5	N	2023	table	last follow-up under 5 y; W398* last exon
+F39	ADV-616 A	Nagarajan	A		counted		N	alive_lt5	N	2023	table	
+F40	ADV-616 A	Nagarajan	A		counted		N	alive_lt5	N	2023	table	
+F41	ADV-616 A	You	B		counted		N	alive_lt5	N	2024	full text held	
+F42	ADV-616 A	Japan UPD	B		counted		U	NA	U	2024	abstract only	unresolved
+B01	ADV-616 B	Mignot fam 3	C		counted		U	NA	U	2015	paywalled	unresolved
+B02	ADV-616 B	Piard	C		counted		N	alive_lt5	N	2019	supplement table	P3
+B03	ADV-616 B	Piard	C		counted		Y	alive_ge5	Y	2019	supplement table	P6
+B04	ADV-616 B	Piard	C		counted		N	alive_lt5	N	2019	supplement table	P7
+B05	ADV-616 B	Piard	C		counted		N	deceased	N	2019	supplement table	P9
+B06	ADV-616 B	Piard	C		counted		Y	alive_ge5	Y	2019	supplement table	P12
+B07	ADV-616 B	Piard	C		counted		Y	alive_ge5	Y	2019	supplement table	P15/16 sibs
+B08	ADV-616 B	Piard	C		counted		N	alive_lt5	N	2019	supplement table	P17
+B09	ADV-616 B	Piard	C		counted		Y	alive_ge5	Y	2019	supplement table	P19
+B10	ADV-616 B	Piard	C		counted		N	deceased	N	2019	supplement table	P20
+B11	ADV-616 B	Johannsen	C		counted		Y	alive_ge5	Y	2018	full text held	two affected, both past 5 y
+B12	ADV-616 B	Weisz-Hubshman	C		counted		N	alive_lt5	N	2019	full text held	family 2; other affected child's age not read
+B13	ADV-616 B	Mallaret	C		counted		Y	alive_ge5	Y	2014	full text held	SCAR12 family 1
+B14	ADV-616 B	Mallaret	C		counted		Y	alive_ge5	Y	2014	full text held	SCAR12 family 2 (one sib at 5 y, one older)
+B15	ADV-616 B	Serin	C		counted		U	NA	U		not identified	source not identified in the held record
+B16	ADV-616 B	Havali	C		counted		U	NA	U	2021	paywalled	unresolved
+B17	ADV-616 B	Havali	C		counted		U	NA	U	2021	paywalled	unresolved
+B18	ADV-616 B	Havali	C		counted		U	NA	U	2021	paywalled	unresolved
+B19	ADV-616 B	Oliver	C		counted		N	alive_lt5	N	2023	Table 1	pt1
+B20	ADV-616 B	Oliver	C		counted		Y	alive_ge5	Y	2023	Table 1	pt2 (adult)
+B21	ADV-616 B	Oliver	C		counted		N	deceased	Y	2023	Table 1	pt5 died at 5 y or more (flag N by the letter, lived5 Y)
+B22	ADV-616 B	Oliver	C		counted		N	deceased	Y	2023	Table 1	pt6 died at 5 y or more (flag N by the letter, lived5 Y)
+B23	ADV-616 B	Oliver	C		counted		N	alive_lt5	N	2023	Table 1	pt11
+B24	ADV-616 B	Oliver	C		counted		N	alive_lt5	N	2023	Table 1	pt12
+B25	ADV-616 B	Yang	C		counted		U	NA	U	2019	paywalled	unresolved
+B26	ADV-616 B	Teplyshova	C		counted		Y	alive_ge5	Y	2024	full text held	adult
+B27	ADV-616 B	Bayanova	C		counted		U	NA	U	2023	full text held	proband age at report not stated; sib died in infancy
+B28	ADV-616 B	Kocaeli	C		counted		N	alive_lt5	N	2026	full text via PMC	4 months at last report
+B29	ADV-616 B	Sukkar	C		counted		N	alive_lt5	N	2022	full text held	21 months
+B30	ADV-616 B	Yang (EIMFS)	C		counted		U	NA	U	2022	full text held	no per-family age tied to the WWOX family
+N01	ADV-619	Rim 2018 pt P17	C	ifdel_to_B	counted		U	NA	U	2018	table_row	Table 1 (WWOX P17 row)
+N02	ADV-619	Fernandez-Marmiesse 2019 pt 1238	C	ifdel_to_B	counted		U	NA	U	2019	table_row	Epi-panel results table
+N03	ADV-619	Dharmadhikari 2019 WH11	C	ifdel_to_A	counted		U	NA	U	2019	table_row	PCNV exonic deletion table (WH11)
+N04	ADV-619	Dharmadhikari 2019 WH12	A		counted		U	NA	U	2019	text_passage	Results, QC array WWOX (WH12)
+N05	ADV-619	Dharmadhikari 2019 WH13	C	ifdel_to_A	counted		U	NA	U	2019	table_row	PCNV exonic deletion table (WH13)
+N06	ADV-619	Nejabat 2021 pt 24	C	ifdel_to_A	counted		U	NA	U	2021	text_passage	Discussion (patients 24, 37, 42 paragraph)
+N07	ADV-619	Nejabat 2021 pt 42	A		counted		U	NA	U	2021	text_passage	Discussion (patients 24, 37, 42 paragraph)
+N08	ADV-619	Alotibi 2023 (Saudi) c.606-1G>A	B		counted	yes	U	NA	U	2023	table_row	Table 2 SNV variants
+N09	ADV-619	Alotibi 2023 (Saudi) c.33del	A		counted		U	NA	U	2023	table_row	Table 2 SNV variants
+N10	ADV-619	Gowda 2021 neonate	A		counted		U	NA	U	2021	text_passage	Table 1 and Discussion (case 3)
+N11	ADV-619	Hamanaka 2025 Pt2317	B		counted		U	NA	U	2025	table_row	Variant table (Pt2317)
+N12	ADV-619	Karaer 2026 case 29	A		counted		U	NA	U	2026	table_row	Variant table (case 29) and Discussion
+N13	ADV-619	Karaer 2026 case 51	A		counted	yes	U	NA	U	2026	table_row	Variant table (case 51) and Discussion
+N14	ADV-619	Vetri 2024 pt 007	A		counted		Y	alive_ge5	Y	2024	table_row	Table 2 (ID 007) and Table 3 [vital status implied by age listed at testing/exam]
+P01	ADV-619	Wang 2022 (nuclear pedigrees)	C		counted		N	alive_lt5	N	2022	text_passage	Results 3.4.2 UDP 30
+P02	ADV-619	Krygier 2023 pt 52	C		counted		Y	alive_ge5	Y	2023	table_row	Table 2 (ID 52) [vital status implied by age listed at testing/exam]
+P03	ADV-619	Majethia 2024 pt P64	C	noncanonical	counted		N	alive_lt5	N	2024	table_row	Variant/demographics table (P64)
+P04	ADV-619	Henry 2025 (Stockholm WGS)	C	noncanonical	counted		U	NA	U	2025	text_passage	Results, deep intronic variants
+P05	ADV-619	Gimeno 2025 (UDN)	C		counted	yes	U	NA	U	2025	table_row	Table of diagnoses (case 29)
+P06	ADV-619	Feng 2024	C		counted		N	deceased	N	2024	text_passage	Section 2.3 Treatment and follow-up
+P07	ADV-619	Nejabat 2021 pt 37	C		counted		U	NA	U	2021	text_passage	Discussion (patients 24, 37, 42 paragraph)
+P08	ADV-619	Shah 2026 family A	C		counted		Y	alive_ge5	Y	2026	text_passage	Results 3.1 Family-A [vital status implied by age listed at testing/exam]
+P09	ADV-619	Sunnetci-Akkoyunlu 2025 cases 49-50	C		counted	yes	N	alive_lt5	N	2025	table_row	Table of cases 49-50 (sex/age column)
+P10	ADV-619	Kava 2025 pt P31	C		counted	yes	U	NA	U	2025	table_row	Variant table (P31) and Table 1
+P11	ADV-619	CP cohort Turkey 2026 pt CP_P14.1 (Front Neurol)	C		counted	yes	N	alive_lt5	N	2026	table_row	Table 1 (CP_P14.1)
+P12	ADV-619	Turkish consanguineous trio exome 2022 family a	C		counted	yes	U	NA	U	2022	text_passage	Results, recurrent variants paragraph
+P13	ADV-619	Turkish consanguineous trio exome 2022 family b	C		counted	yes	U	NA	U	2022	text_passage	Results, recurrent variants paragraph
+P14	ADV-619	Morocco 2025	C		counted		U	NA	U	2025	table_row	Variant table (WWOX row)
+P15	ADV-619	Sydney 2018 pt 4	C		counted	yes	Y	alive_ge5	Y	2018	table_row	Table 1 (Fam 4) [vital status implied by age listed at testing/exam]
+P16	ADV-619	Thyroid cancer case 2026	C		counted		U	NA	U	2026	text_passage	adult thyroid-cancer case, no neurological disease; delegate read Y; main treats as U (not a DEE-affected family, survival after surgery not stated)
