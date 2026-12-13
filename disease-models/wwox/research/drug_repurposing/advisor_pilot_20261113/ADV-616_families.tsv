@@ -1,0 +1,43 @@
+fam_id	source	pmid	allele_1	class_1	allele_2	class_2	origin	flags	read_depth
+F01	Abdel-Salam 2014	24456803	c.160C>T p.Arg54Ter	NS	c.160C>T p.Arg54Ter	NS	Egypt	hom; R54* recurs in F11,F22	table (Cells 2021 S1 + Oliver S1 + Piard T3)
+F02	Valduga 2015	25716914	exon 1-6 del	DEL	exon 1-6 del	DEL	Turkey	hom	table
+F03	Ben-Salem 2015	25403906	exon 5 del	DEL_OOF	exon 5 del	DEL_OOF	UAE	hom	table
+F04	Tabarki 2015 fam 1	25416187	c.606-1G>A	SPL	c.606-1G>A	SPL	Saudi Arabia	hom; recurrent allele (F05,F13)	table
+F05	Tabarki 2015 fam 2	25416187	c.606-1G>A	SPL	c.606-1G>A	SPL	Saudi Arabia	hom; recurrent allele	table
+F06	Mignot 2015 fam 1	24520212	exon 1-5 del	DEL	exon 6-8 del	DEL_IF	France?/Portugal	compound	table (Piard T3, Oliver S1)
+F07	Mignot 2015 fam 2	24520212	exon 6 del	DEL_OOF	c.1005G>A p.Trp335Ter	NS	Portugal	compound	table
+F08	Mignot 2015 fam 4	24520212	c.889A>T p.Lys297Ter	NS	exon 1-9 del	DEL	France?/Portugal	compound	table
+F09	Elsaadany 2016	27495153	c.131G>A p.Trp44Ter	NS	c.131G>A p.Trp44Ter	NS	Qatar	hom (2 pts)	full text local (PMC xml) + table
+F10	Ehaideb 2018 fam A	30746283	c.409+1G>T	SPL	c.409+1G>T	SPL	Saudi Arabia	hom	full text local
+F11	Ehaideb 2018 fam B	30746283	c.160C>T p.Arg54Ter	NS	c.160C>T p.Arg54Ter	NS	Saudi Arabia	hom (2 probands in one consanguineous family; Pt2 Pt3)	full text local
+F12	Shaukat 2018 case 1	30361190	exon 3-4 del	DEL	exon 3-4 del	DEL	UAE	hom	full text local (txt)
+F13	Shaukat 2018 case 2	30361190	c.606-1G>A	SPL	c.606-1G>A	SPL	UAE	hom; recurrent allele	full text local (txt)
+F14	Piard 2019 P1	30356099	c.173-1G>T	SPL	c.517_1056dup exon 6-8	DUP_IF	France	compound	supplement table
+F15	Piard 2019 P2	30356099	c.231_409del exon 4	DEL_OOF	c.606_791del exon 7	DEL_IF	Italy	compound	supplement table
+F16	Piard 2019 P4	30356099	c.410_516del exon 5	DEL_OOF	c.606_791del exon 7	DEL_IF	France	compound	supplement table
+F17	Piard 2019 P5	30356099	c.517_1056del exon 6-8	DEL_IF	c.517_1056del exon 6-8	DEL_IF	Sub-Saharan Africa	hom, consanguineous	supplement table
+F18	Piard 2019 P8	30356099	c.173-1G>T	SPL	c.918del p.Glu306AspfsTer21	FS	Romania	compound; probable reuse with Tarta-Arsene 2017 (Romanian, same two alleles) counted once	supplement table
+F19	Piard 2019 P10	30356099	exon 1-4 del	DEL	exon 1-4 del	DEL	Pakistan	hom, consanguineous	supplement table
+F20	Piard 2019 P11	30356099	c.517_1056del exon 6-8	DEL_IF	c.705dupG p.His236AlafsTer34	FS	Britain	compound	supplement table
+F21	Piard 2019 P13/P14	30356099	c.790C>T p.Arg264Ter	NS	c.790C>T p.Arg264Ter	NS	India	hom, consanguineous, 2 sibs = 1 family	supplement table
+F22	Piard 2019 P18	30356099	c.160C>T p.Arg54Ter	NS	c.1094_1095del p.Val365AlafsTer47	FS	France	compound	supplement table
+F23	Weisz-Hubshman 2019 fam 1	30853297	c.517-2A>G	SPL	c.517-2A>G	SPL	Yemenite+Ashkenazi Jewish	hom; founder allele (F24)	full text local
+F24	Weisz-Hubshman 2019 fam 3	30853297	c.517-2A>G	SPL	c.517-2A>G	SPL	Yemenite Jewish	hom; founder allele	full text local
+F25	Davids 2019	30362252	exon 6 del	DEL_OOF	exon 6 del	DEL_OOF	USA	hom via UPD	full text local
+F26	Su 2020	32037574	c.229_230+2del	SPL	c.1065dup p.Ala356SerfsTer173	FS	China	compound	abstract + Oliver S1 + Cells S1
+F27	Iacomino 2020	32581702	c.790C>T p.Arg264Ter	NS	c.790C>T p.Arg264Ter	NS	Sicily	hom; proband + terminated fetus = 1 family; regional recurrence with F28	full text local
+F28	Riva 2022	35573960	c.790C>T p.Arg264Ter	NS	exon 6 del	DEL_OOF	Sicily	compound; same region as F27	full text local
+F29	He 2020	32051108	c.172+1G>C	SPL	c.984C>G p.Tyr328Ter	NS	China	compound	abstract + Oliver S1
+F30	Oliver 2023 pt3	36779245	c.1043del p.Phe348SerfsTer57	FS	exon 7-8 del	DEL	Italy	compound	full text local (Table 1)
+F31	Oliver 2023 pt4	36779245	c.790C>T p.Arg264Ter	NS	c.790C>T p.Arg264Ter	NS	Italy	hom	full text local
+F32	Oliver 2023 pt7	36779245	c.864G>A p.Trp288Ter	NS	exon 6 del	DEL_OOF	Australia	compound	full text local
+F33	Oliver 2023 pt8	36779245	exon 5 del	DEL_OOF	exon 5 del	DEL_OOF	Australia (Pakistani)	hom, consanguineous	full text local
+F34	Oliver 2023 sibs 9-10	36779245	c.727_728insT p.Gln244ProfsTer26	FS	exon 5 dup p.His173GlyfsTer14	DUP_OOF	USA	compound; 2 sibs = 1 family	full text local
+F35	Oliver 2023 pt13	36779245	c.107+2_107+5del	SPL	c.107+2_107+5del	SPL	Germany (Turkish)	hom, consanguineous	full text local
+F36	Dong 2023	37974179	exon 6-8 del	DEL_IF	exon 6 + intron 5 del	DEL_OOF	China	compound (WGS-resolved)	full text local
+F37	Catania case 2026	42193054	exon 6-7 del	DEL_OOF	c.1043del p.Phe348SerfsTer57	FS	Italy	UNPHASED (no parental testing); 2nd Italian carrier of c.1043del (cf F30)	full text via PMC (MCP)
+F38	Nagarajan 2023 #37	37583270	c.553_566del p.Ala185ArgfsTer6	FS	c.1193G>A p.Trp398Ter	NS	India	compound	full text local
+F39	Nagarajan 2023 #38	37583270	c.155_156del p.Arg52LysfsTer16	FS	c.744C>A p.Cys248Ter	NS	India	compound	full text local
+F40	Nagarajan 2023 #40	37583270	c.790C>T p.Arg264Ter	NS	c.790C>T p.Arg264Ter	NS	India	hom; same allele as F21 (India)	full text local
+F41	You 2024	39101447	c.172+1G>C	SPL	c.172+1G>C	SPL	China	hom	full text local
+F42	Japan UPD 2024	38407561	c.516+1G>A	SPL	c.516+1G>A	SPL	Japan	hom via paternal UPD	abstract only
