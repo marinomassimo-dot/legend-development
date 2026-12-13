@@ -474,3 +474,7 @@ anywhere in it.*
 **— END OF CENSUS (complete run; § 1–§ 7 all present) —**
 
 *English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/wwox_nmd_assay_census_20260922.md).*
+
+---
+
+**Update 2026-12-13 (ADV; dated line, the census above is unchanged).** Row **T-11** added from ADV-623: Riva 2022, PMID 35573960, fibroblast RNA of a family with c.790C>T (p.Arg264*) as one allele, one endpoint RT-PCR gel (33 cycles, exon 4-7 amplicon), 1 family, no quantity, no NMD block; the stop allele's product is visibly present and, by the reader's eye, fainter than the other allele's; classification: detected, not informative for an order decision (ADV-623, receipt FTR-20261213-35573960-23). It does not change the count of "NMD-perturbation assays on any WWOX allele: zero".

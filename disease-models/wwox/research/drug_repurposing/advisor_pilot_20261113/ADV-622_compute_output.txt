@@ -1,0 +1,40 @@
+== 1. Stop-class floor and ceiling ==
+any-allele nonsense, ADV-619 enlarged: 19/56 = 33.9% (22.9-47.0)
+any-allele nonsense, ADV-616 original: 15/42 = 35.7% (23.0-50.8)
+recurrent core (R264*+R54*): 10/56 = 17.9% (10.0-29.8);  ADV-616: 8/42 = 19.0%
+open whatever the result: 9/19 nonsense families = 9/56 of all = 16.1% (8.7-27.8);  ADV-616 floor 7/42 = 16.7%
+  of the 9 open: position rule predicts 5 NMD-degraded (C248*, W288*, W44*, K297*, Y328*), 1 borderline (W335*, 51 nt), 3 last-exon retained (Q354*, G372*, W398*)
+
+== 2. Stop-class consequence of the two recurrent-allele calls (denominator 56; 19 nonsense families) ==
+R264*  R54*  | supported | lost-from-core | open (incl. 9 never-measured) | supported share of 56
+  R     R    |   10      |      0         |    9                         | 17.9%
+  R     D    |    7      |      3         |    9                         | 12.5%
+  R     U    |    7      |      0         |   12                         | 12.5%
+  D     R    |    3      |      7         |    9                         | 5.4%
+  D     D    |    0      |     10         |    9                         | 0.0%
+  D     U    |    0      |      7         |   12                         | 0.0%
+  U     R    |    3      |      0         |   16                         | 5.4%
+  U     D    |    0      |      3         |   16                         | 0.0%
+  U     U    |    0      |      0         |   19                         | 0.0%
+
+== 3. Order of routes: stage-1 pairs (R264* x c.606-1G>A), rule 2 of section 0 ==
+current order (RP-064): stop route reopened, splice route not reopened -> 'stop first'
+-- main (ADV-619 table): R264*=7, c.606-1G>A=4: flips 2, confirms stop-first 3, moot (both supported counts 0) 4 of 9
+   R/R:stop; R/D:stop; R/U:stop; D/R:splice; D/D:moot; D/U:moot; U/R:splice; U/D:moot; U/U:moot
+-- c606 merged (Saudi candidate): R264*=7, c.606-1G>A=3: flips 2, confirms stop-first 3, moot (both supported counts 0) 4 of 9
+   R/R:stop; R/D:stop; R/U:stop; D/R:splice; D/D:moot; D/U:moot; U/R:splice; U/D:moot; U/U:moot
+-- lineage-collapsed: R264*=3, c.606-1G>A=2: flips 2, confirms stop-first 3, moot (both supported counts 0) 4 of 9
+   R/R:stop; R/D:stop; R/U:stop; D/R:splice; D/D:moot; D/U:moot; U/R:splice; U/D:moot; U/U:moot
+
+== 4. Rule 3: can an allele's result change the order? (main counts) ==
+  R264: result can change the order for some outcome of the others: True
+  R54: result can change the order for some outcome of the others: True
+  C606: result can change the order for some outcome of the others: True
+  after R264* RETAINED (7 supported): max splice supported = 4 -> ratio 1.75 -> splice allele cannot change the order
+  after R264*=D: order depends on R54* and c.606 (R54* R, c606 not R -> stop; c606 R, R54* R -> tie->splice; c606 R, R54* not R -> splice)
+  after R264*=U: order depends on R54* and c.606 (R54* R, c606 not R -> stop; c606 R, R54* R -> tie->splice; c606 R, R54* not R -> splice)
+
+== 5. Independent units (decision-level counts) ==
+  stage 1: R264* only: 2 patient-derived family lines + 3 unrelated controls = 5 lines; x3 independent preparations x2 conditions = 30 preparations
+  stage 2a: + c.606-1G>A: 4 patient-derived family lines + 3 unrelated controls = 7 lines; x3 independent preparations x2 conditions = 42 preparations
+  full: + R54*: 6 patient-derived family lines + 3 unrelated controls = 9 lines; x3 independent preparations x2 conditions = 54 preparations
