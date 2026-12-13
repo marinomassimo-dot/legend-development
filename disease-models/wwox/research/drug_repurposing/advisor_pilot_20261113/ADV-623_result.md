@@ -41,7 +41,7 @@ Does Figure 1C (and the text) of Riva 2022 (PMID 35573960, PMC9100683) allow a s
 
 **Method [WWOX datum]:** endpoint RT-PCR, primers exon 4F / exon 7R across exon 6, "TaKaRa LA Taq", **33 cycles**, agarose gel; RNA "from fibroblast extracts of patient and unaffected parents and age-matched neurotypical control" (Methods, Agarose Gel Electrophoresis). One gel, one lane per individual: Pt, Mo, Fa, Ctrl (+ ladder). No replicate lanes, no loading control, no densitometry, no NMD block (no cycloheximide, emetine or other perturbation anywhere in the paper), no qPCR on RNA (the qPCR in Figure 1E is on **DNA**, exon dosage).
 
-**Genotype [WWOX datum]:** proband = c.790C>T (maternal, exon 7) + 84.8 kb deletion of exon 6 only (paternal). Mother = stop carrier; father = deletion carrier (Figure 1E: exon 6 dosage ≈ 0.5 in proband and father, ≈ 1.1 in mother).
+**Genotype [WWOX datum]:** proband = c.790C>T (exon 7) on one allele + 84.8 kb deletion of exon 6 only on the other, each inherited from a different parent. Lane Mo = the stop-allele carrier parent; lane Fa = the deletion-carrier parent (Figure 1E: exon 6 dosage ≈ 0.5 in the proband and in the deletion carrier, ≈ 1.1 in the stop carrier).
 
 **What the lanes show (my reading of the image; nothing in the paper states it):**
 
@@ -70,7 +70,7 @@ Text/legend statement: "RT-PCR by fibroblasts showing that the proband and his f
 
 **Holds (WWOX datum, n = 1 family):** the stop allele's exon-6-containing transcript is detectable in patient fibroblasts at 33 PCR cycles; the deletion allele gives an exon 5→7 fusion product (Sanger, Figure 1D) in the same cells; the DNA dosage is as stated.
 
-**Visible but not usable as a measurement (hypothesis):** in the proband lane the stop-allele band looks fainter than the deletion-allele band, although the shorter product is the one expected to amplify more efficiently in a competitive end-point PCR, and although in the father (normal + deletion) the longer, normal-allele band is the stronger. Read at face value that points to a *lower* steady-state stop-allele product than the deletion product; it is also compatible with a lower product of the stop allele than the normal allele, since the proband upper band is fainter than that of father, mother and control. It does not separate NMD from lower transcription, unequal input, primer-site or PCR-plateau effects: 33 cycles is likely near plateau for the strong lanes, there is no input normalisation, and a single image has no variance.
+**Visible but not usable as a measurement (hypothesis):** in the proband lane the stop-allele band looks fainter than the deletion-allele band, although the shorter product is the one expected to amplify more efficiently in a competitive end-point PCR, and although in the Fa lane (normal + deletion) the longer, normal-allele band is the stronger. Read at face value that points to a *lower* steady-state stop-allele product than the deletion product; it is also compatible with a lower product of the stop allele than the normal allele, since the proband upper band is fainter than that of the Fa, Mo and Ctrl lanes. It does not separate NMD from lower transcription, unequal input, primer-site or PCR-plateau effects: 33 cycles is likely near plateau for the strong lanes, there is no input normalisation, and a single image has no variance.
 
 **Does not hold:** any ratio, any statement that the stop allele is degraded, any statement about the order of stop versus splice routes.
 
