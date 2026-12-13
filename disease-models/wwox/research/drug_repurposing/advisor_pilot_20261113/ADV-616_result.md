@@ -113,7 +113,7 @@ Relative to all 42 LoF families: UGA-bearing 11 (26.2%, CI 15.3-41.1), UAG-beari
 
 ## 6 · Founder, reuse and merge flags
 
-- **Merged (counted once):** Piard P13+P14 (sibs, c.790C>T); Iacomino 2020 (proband + terminated fetus, one family); Ehaideb fam B (two probands, c.160C>T); Oliver sibs 9-10; Valduga (two sibs + prenatal case); Elsaadany (2 patients); Weisz-Hubshman families are separate families of a Yemenite-Jewish founder allele (c.517-2A>G).
+- **Merged (counted once):** Piard P13+P14 (sibs, c.790C>T); Iacomino 2020 (affected child + terminated fetus, one family); Ehaideb fam B (two affected children, c.160C>T); Oliver sibs 9-10; Valduga (two sibs + prenatal case); Elsaadany (2 patients); Weisz-Hubshman families are separate families of a Yemenite-Jewish founder allele (c.517-2A>G).
 - **Probable patient reuse, counted once:** Piard 2019 P8 (Romania, c.173-1G>T + c.918del) and Tarta-Arsene 2017 carry the same two alleles; Oliver 2023 Table S1 itself reuses patient identifiers (a "pt #19" row lists three alleles — that row is excluded; this is Oliver's own table defect, recorded earlier in `oliver2023_tableS1_and_q230p_cohort_map_20260923.md`).
 - **Founder / regional recurrence among the nonsense families:** c.790C>T — Sicily/Italy ×3 (F27, F28, F31) and India ×2 (F21, F40) are plausibly 2 regional lineages; c.160C>T — Saudi Arabia, Egypt, France are three ancestries, more consistent with independent CpG events. Effective independent nonsense lineages after collapsing: 12 of 15.
 - **Unphased:** Catania 2026 (exon 6-7 deletion + c.1043del) has no parental testing; it carries no stop allele, so no nonsense number depends on it.

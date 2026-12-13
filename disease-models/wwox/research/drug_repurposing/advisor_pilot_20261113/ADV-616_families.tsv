@@ -9,7 +9,7 @@ F07	Mignot 2015 fam 2	24520212	exon 6 del	DEL_OOF	c.1005G>A p.Trp335Ter	NS	Portu
 F08	Mignot 2015 fam 4	24520212	c.889A>T p.Lys297Ter	NS	exon 1-9 del	DEL	France?/Portugal	compound	table
 F09	Elsaadany 2016	27495153	c.131G>A p.Trp44Ter	NS	c.131G>A p.Trp44Ter	NS	Qatar	hom (2 pts)	full text local (PMC xml) + table
 F10	Ehaideb 2018 fam A	30746283	c.409+1G>T	SPL	c.409+1G>T	SPL	Saudi Arabia	hom	full text local
-F11	Ehaideb 2018 fam B	30746283	c.160C>T p.Arg54Ter	NS	c.160C>T p.Arg54Ter	NS	Saudi Arabia	hom (2 probands in one consanguineous family; Pt2 Pt3)	full text local
+F11	Ehaideb 2018 fam B	30746283	c.160C>T p.Arg54Ter	NS	c.160C>T p.Arg54Ter	NS	Saudi Arabia	hom (two affected children in one consanguineous family)	full text local
 F12	Shaukat 2018 case 1	30361190	exon 3-4 del	DEL	exon 3-4 del	DEL	UAE	hom	full text local (txt)
 F13	Shaukat 2018 case 2	30361190	c.606-1G>A	SPL	c.606-1G>A	SPL	UAE	hom; recurrent allele	full text local (txt)
 F14	Piard 2019 P1	30356099	c.173-1G>T	SPL	c.517_1056dup exon 6-8	DUP_IF	France	compound	supplement table
@@ -25,7 +25,7 @@ F23	Weisz-Hubshman 2019 fam 1	30853297	c.517-2A>G	SPL	c.517-2A>G	SPL	Yemenite+As
 F24	Weisz-Hubshman 2019 fam 3	30853297	c.517-2A>G	SPL	c.517-2A>G	SPL	Yemenite Jewish	hom; founder allele	full text local
 F25	Davids 2019	30362252	exon 6 del	DEL_OOF	exon 6 del	DEL_OOF	USA	hom via UPD	full text local
 F26	Su 2020	32037574	c.229_230+2del	SPL	c.1065dup p.Ala356SerfsTer173	FS	China	compound	abstract + Oliver S1 + Cells S1
-F27	Iacomino 2020	32581702	c.790C>T p.Arg264Ter	NS	c.790C>T p.Arg264Ter	NS	Sicily	hom; proband + terminated fetus = 1 family; regional recurrence with F28	full text local
+F27	Iacomino 2020	32581702	c.790C>T p.Arg264Ter	NS	c.790C>T p.Arg264Ter	NS	Sicily	hom; affected child + terminated fetus = 1 family; regional recurrence with F28	full text local
 F28	Riva 2022	35573960	c.790C>T p.Arg264Ter	NS	exon 6 del	DEL_OOF	Sicily	compound; same region as F27	full text local
 F29	He 2020	32051108	c.172+1G>C	SPL	c.984C>G p.Tyr328Ter	NS	China	compound	abstract + Oliver S1
 F30	Oliver 2023 pt3	36779245	c.1043del p.Phe348SerfsTer57	FS	exon 7-8 del	DEL	Italy	compound	full text local (Table 1)
