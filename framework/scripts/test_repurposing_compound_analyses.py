@@ -36,6 +36,19 @@ class CompoundAnalyses(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             self.assertEqual(analyses.cortical_rna_profiles(Path(directory)), {})
 
+    def test_rna_context_does_not_conflate_models_or_create_new_cards(self):
+        dr = Path(__file__).resolve().parents[2] / analyses.DATA_PATH
+        notes = analyses.contextual_rna_notes(dr)
+        self.assertEqual(len(notes), 13)
+        self.assertEqual(notes["parthenolide"]["coverage"], "formulation_only")
+        cards = analyses.load_cards(dr)
+        for slug in ("riboflavin", "dalfampridine", "d_biotin"):
+            self.assertNotIn("cortical_rna", cards[slug])
+            self.assertEqual(cards[slug]["rna_context"], notes[slug])
+        self.assertIn("epileptiform", analyses.render_card("dalfampridine", cards["dalfampridine"], "Test", set()))
+        with tempfile.TemporaryDirectory() as directory:
+            self.assertEqual(analyses.contextual_rna_notes(Path(directory)), {})
+
     def test_cortical_screen_rejects_duplicate_drug_profiles(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

@@ -1,0 +1,62 @@
+# Thirteen compounds across neural RNA studies
+
+14 December 2026 · [scope fixed before the new matrices were scored](plan.md) · [all 13 dispositions](notes.tsv) · [RNA comparisons](contrasts.tsv) · [per-marker sensitivity](markers.tsv)
+
+**Decision.** No compound clears the combined requirement of demonstrable rescue in WWOX loss and retained energy and evoked function. Pioglitazone is the strongest reason to test whether the starting cellular state matters. Dalfampridine provides an adverse control for the RNA criterion. These are exploratory research comparisons with no promotion or clinical inference.
+
+## What changes the research question
+
+The original [cortical screen](../README.md) asked whether a perturbation raises ARC and EGR1 while preserving NPTX2. Human WWOX-deficient organoids and juvenile neuronal knockout cortex have low ARC, low EGR1 and elevated NPTX2. Maintaining that elevation is one hypothesis. Avoiding a fall below a healthy reference is a different one. Neither establishes retained NPTX2-dependent recruitment of inhibitory cells.
+
+In [GSE208530](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208530), Ndufs4 knockout mice have a mitochondrial complex I defect. Vehicle-treated cortex resembles the three-marker WWOX pattern. [Reanalysis](pioglitazone.tsv) uses log2(1 + CPM) and two libraries per cell of the four-arm design in each forebrain region. The tissues could come from the same animals. All 16 cortex and hippocampal libraries are in sequencing batch 2.
+
+| Cortex | KO vehicle − WT vehicle | Treated KO − KO vehicle | Treated KO − WT vehicle | Treated WT − WT vehicle |
+|---|---:|---:|---:|---:|
+| ARC | −1.82 | +0.91 | −0.91 | −0.83 |
+| EGR1 | −1.21 | +1.12 | −0.09 | −0.15 |
+| NPTX2 | +1.07 | −0.60 | +0.47 | +1.01 |
+| Other early genes | −1.05 | +0.64 | −0.41 | −0.57 |
+
+Each cortical marker moves closer to untreated WT after every single-library omission. Hippocampal residuals are −0.87, −0.13 and +0.32. ARC and NPTX2 improve in seven of eight omissions there. WT also moves. The near convergence against treated WT on ARC partly reflects falling expression in WT. The two medulla groups do not replicate the full pattern. WT medulla alone passes the pooled screen and fails the omission check. The metadata summary miscounts medulla samples. The actual matrix and sample annotations give 10 KO and 8 WT. Human samples in this accession are annotated untreated and excluded.
+
+**Stress tests devised after observing the interaction.** The genotype-by-treatment difference for mean ARC and EGR1 is +1.51 in cortex and +1.08 in hippocampus. After subtracting the other nine immediate early genes it falls to +0.30 and +0.38. The observed cortical interaction is matched or exceeded by 1/36 possible within-genotype treatment assignments before adjustment and by 9/36 afterwards. These [ranks](resolution.tsv) are resolution checks, not confirmatory p-values. Independent units, randomization and exchangeability are uncertain. A median-ratio sensitivity gives a similar reduction. This could reflect a broad activity-state change.
+
+We also checked [genes outside the filter](signature.tsv) in [GSE156243](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156243) and [GSE158682](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158682). Match uppercase symbols, require mean normalized abundance at least one, concordance, signs stable under single omissions, and magnitudes at least 0.25 or 0.50 in both WWOX references. Exclude WWOX and all panel genes. For each mouse region require mean CPM at least one. Compare mean log expression of WWOX-low minus WWOX-high genes. Positive changes support the intended direction. For 782 low and 208 high genes in cortex, this contrast rises +0.104 in KO and +0.119 in WT. At the stricter threshold it rises +0.266 and +0.252. In hippocampus it changes by −0.054 in KO and +0.051 in WT at 0.25. [No consistent genotype-specific correction of the wider signature](background.tsv). PPARG and PPARGC1A are already higher in both WWOX references. RNA cannot assign PPARγ activity or identify an agonist deficit. Symbol matching can omit orthologs.
+
+The GEO record specifies daily exposure from P25 with no verified terminal age or brain concentration for these libraries. A [study of the same genetic model, Fig. 8D–E](https://pmc.ncbi.nlm.nih.gov/articles/PMC12961535/#cpr70109-fig-0008) reports increased phospho-AMPK and brain ATP after pioglitazone. Panel E is tissue ATP content (n ≥ 3), not synaptic reserve under demand. Fig. 5B reports rotarod differences at D40 and D50 after an early start. These measurements do not establish the RNA animals' identities, preserved neural coding, late reversal or WWOX transfer.
+
+**One comparison to resolve the lead.** In deficient and corrected human cortical neuron–glia cultures with a documented evoked deficit, compare pioglitazone versus vehicle at matched initial evoked activity. Estimate the genotype-by-exposure difference for stimulus-induced ARC and EGR1 in the same cell class. Compare with the other early genes. Condition advancement on preserved NPTX2 protein and PV recruitment, energy recovery after repeated activity and evoked discrimination without increased spontaneous bursts. Drop this rationale if the signal follows general excitation, reflects suppression of the reference, or loses inhibitory recruitment or energetic reserve. A decline of excess NPTX2 toward the reference only passes if recruitment is preserved.
+
+## Audit of the other observations
+
+For the three original exposures use [GSE110256](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110256) and the [218 profiles](../profiles.tsv). E16.5 mouse cortical cultures, DIV21, 8 hours, one library each and nine vehicles. Carvedilol 0.4 µM gives +1.65/+1.23/+1.70 in ARC/EGR1/NPTX2 order, with glycolysis −0.32 and other early genes +0.86. Mebendazole 0.3 µM gives +1.60/+0.37/+1.70 with stress +0.78 and other early genes +1.68. Pioglitazone hydrochloride 1 µM gives −1.00/−0.93/−1.26. Rosiglitazone also lowers all three. No matched engagement or efficacy comparisons follow. Replaying [locality.py](../locality.py) against the five closest active profiles leaves none of these three selective. Post-treatment matching can subtract true shared effects.
+
+Other datasets use differences of group means on the log2(1 + normalized abundance) scale, or supplied log RMA values. See [library labels](samples.tsv). Summing separate rows with the same symbol is allowed for non-anchor genes in the count and FPKM inputs. All three anchors must be unique. For arrays use the mean of unambiguous probes per symbol. The coverage column follows the original panel order. Analytical thresholds are descriptive across assays. No region, model or sex is counted as a replication of another.
+
+| Compound and source | What is actually tested | Interpretation |
+|---|---|---|
+| [Pravastatin](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111945) | E14.5 mouse cortical neurospheres at passage 3, 10 µM, 24 h, 3 vs 3 libraries per sex. Author expression columns in workbook sheet 3. | Both sexes increase all three, but ARC is small in males and unstable in females. No selectivity over other early genes. Respiratory RNA falls especially in males. Consider [cell fate and viability](https://pubmed.ncbi.nlm.nih.gov/29738536/) before a plasticity interpretation. |
+| [Withaferin A](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84156) | Male 23-week obese mice, hypothalamus, four treatment days after vehicle lead-in, 4 vs 4 arrays. GPL6246. | No paired increase. No cortical conclusion. |
+| [Xanthohumol](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174820) | Female mouse hippocampus, sham 4 vs 3 and ovariectomy 4 vs 4, TPM. Age, exposure and harvest interval unresolved. | ARC and EGR1 oppose each other in each stratum. |
+| [Parthenolide formulation](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE355443) | Injured mouse cortex, functionalized carbon dots 30 minutes after injury and next day, 6 vs 6. | All three fall in a broad response to injury and formulation. No free-drug claim. |
+| [Disulfiram formulation](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE244966) | Mouse brain injury, C-β-LG/DSF vs injury, 3 vs 3, FPKM. [Study](https://pubmed.ncbi.nlm.nih.gov/38198543/). | ARC unstable. Nanoparticle effects cannot be separated from free drug. |
+| [Dalfampridine / 4-AP](https://pubmed.ncbi.nlm.nih.gov/38664009/) | ∼12-week mouse neocortical slices, 100 µM, 3 h, 8 exposed and 6 controls. Fig. 3C and [Extended Data 3-1](https://pmc-oa-opendata.s3.amazonaws.com/PMC11129778.1/eneuro-11-ENEURO.0520-23.2024-s003.xls), rows 36, 32, 25. | [ARC +2.45, EGR1 +1.26, NPTX2 +1.03](four_ap.tsv) during intense epileptiform discharges, NPAS4 +4.15. Use the authors' log2FC and heatmap direction. The statistic column has opposite signs. One methods phrase names aminopyrimidine, whereas the abstract and experiment identify 4-aminopyridine. The 0.58 figure cutoff versus 0.585 in text changes one unrelated gene. See [previous assessment](../../continuous_compounds/dalfampridine/README.md). |
+| [Riboflavin](https://pubmed.ncbi.nlm.nih.gov/28382968/) | Human transporter-deficient iPSC motor neurons, 5 nM vs 1 µM, pooled material, two biological replicates reported per patient/control group. Exact RNA exposure interval unresolved. [Supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC5382781.1/srep46271-s1.pdf), tables 2–3. | [Baseline and exposure ratios](riboflavin.tsv). ARC and EGR1 start high and fall. NPTX2 starts low and is absent from the treatment list. A thresholded list cannot establish preservation. Retain the [flavin question](../../continuous_compounds/riboflavin/README.md). |
+| [Biotin](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298070) | Female mice from three weeks of age, nine dietary weeks. [Two-gene qPCR](biotin.tsv), high vs normal diet, mean log2 normalized expression after omitting null values. | BDNF direction differs across regions. The requested genes were not measured. Keep [glial metabolism](../../continuous_compounds/d_biotin/README.md) separate. |
+| Alfacalcidol and fenretinide | No adequate three-marker exposure verified. | Alfacalcidol has a small RNA observation below. [Fenretinide after cord injury](https://pmc.ncbi.nlm.nih.gov/articles/PMC6634105/) does not test the required neuronal signature. |
+
+[Additional screen](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE216991) of human NGN2 neurons on differentiation days 19–20, 10 µM for 24 hours. [Seven libraries](miRNA.tsv) cover six agents including two forms of pioglitazone. Use log2(1 + counts per million annotated miRNA reads) versus same sequencing-batch DMSO median, with forskolin as a positive control. miR-132-3p is [activity responsive](https://pubmed.ncbi.nlm.nih.gov/19557767/). It increases above the observed vehicle range for pravastatin sodium and disulfiram. Each observation has one well, miR-212 is sparse and miR-124 also shifts. The study selected wells after viability and read-depth exclusions. No mRNA imputation or exclusion of toxicity. Biotin has only 10 reads for miR-132-3p.
+
+## Reproduction and limits
+
+Screen of public GEO metadata by drug names and neural contexts with targeted article, figure and supplement checks. Coverage is incomplete. For example, [GSE319409](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE319409) is a distinct 4-AP traumatic injury study whose spatial matrices were not scored. No complete publication read or independent replication is claimed.
+
+Use Python 3.10+, NumPy, xlrd and pdftotext. Put public inputs from [GEO](https://ftp.ncbi.nlm.nih.gov/geo/series/) in one working directory using [these filenames](sources.sha256) and [secondary files](secondary.sha256). Get GPL6246.annot.gz from GEO platforms. Save the original 4-AP xls as V4_0 and the riboflavin supplement as r-supp.pdf. FILES is the public GEO and Ensembl layout in the [parent analysis](../README.md). Set S to this directory's absolute path and run from the input directory.
+
+    sha256sum -c "$S/sources.sha256"
+    sha256sum -c "$S/secondary.sha256"
+    python3 -B "$S/compare.py" OUT
+    python3 -B "$S/secondary.py" OUT
+    python3 -B "$S/context_test.py" FILES OUT
+
+[All decisions](notes.tsv) are separate from the original assay fields in Compound Analysis. Formulations, partial evidence and missing data never acquire a synthetic cortical result.

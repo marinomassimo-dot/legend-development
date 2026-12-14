@@ -1,0 +1,14 @@
+slug	coverage	finding
+carvedilol	cortical_screen	ARC and EGR1 rose alongside broad early gene induction, higher NPTX2 and lower glycolytic RNA. The selective increase disappears against five similar drug profiles.
+parthenolide	formulation_only	All three markers fell after parthenolide-functionalized carbon dots in injured mouse brain. The contribution from free parthenolide remains unresolved.
+pravastatin	other_neural_model	Embryonic cortical progenitors showed higher EGR1 and NPTX2 with a weaker ARC response and lower respiratory RNA. The early response lacked selectivity.
+d_biotin	secondary_only	Mouse brain qPCR measured BDNF and NOS1. The human neuronal small RNA screen did not measure the three messenger RNAs.
+riboflavin	partial_other_genotype	ARC and EGR1 were initially high in transporter-deficient motor neurons and fell after supplementation. This is the opposite starting state from the two main WWOX anchors.
+pioglitazone	cortical_and_genetic	All three transcripts approached untreated control levels in Ndufs4-deficient mouse cortex, despite an unfavorable standard cortical screen. Other early genes moved too. Only two libraries per arm.
+withaferin_a	other_neural_model	Mouse hypothalamic RNA showed no joint increase in ARC and EGR1. The effect on cortical neurons in WWOX loss remains unknown.
+disulfiram	formulation_and_secondary	A nanoparticle intervention in injured mouse brain cannot isolate disulfiram. A human neuronal microRNA signal leaves messenger RNA and function unresolved.
+alfacalcidol	secondary_only	One human neuronal small RNA exposure offers no direct ARC, EGR1 or NPTX2 measurement.
+xanthohumol	other_neural_model	ARC and EGR1 moved in opposing directions in both mouse hippocampal strata, and the signs changed with surgical context.
+mebendazole	cortical_screen	The increase in the three transcripts coincided with strong early gene and stress responses. It failed the specificity check.
+fenretinide	no_comparable_profile	No comparable three-marker exposure was verified. Tumor responses and injury outcomes cannot fill this gap.
+dalfampridine	epileptiform_control	All three genes increased in mouse cortical slices during intense epileptiform activity. This is a counterexample to treating RNA induction as functional recovery.

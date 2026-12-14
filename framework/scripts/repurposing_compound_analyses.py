@@ -292,6 +292,9 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     details = f'<p>{escape(summary)}</p>' if summary else ""
     if card.get("cortical_rna"):
         details += cortical_rna_detail(card["cortical_rna"])
+    if observation := card.get("rna_context"):
+        details += (f'<p><strong>RNA in context</strong> · {escape(observation["finding"])} '
+                    f'<a href="{REPOSITORY}{DATA_PATH}{RNA_SCREEN}/extension13/README.md">Models, controls and limits</a></p>')
     if next_step and card["question"] and card["question"] != next_step:
         details += f'<p><strong>Research question</strong> {escape(card["question"])}</p>'
     if links:
@@ -405,6 +408,21 @@ def cortical_rna_detail(profile: dict) -> str:
             f'<a href="{REPOSITORY}{DATA_PATH}{RNA_SCREEN}/README.md">RNA screen and limitations</a></p>')
 
 
+def contextual_rna_notes(dr: Path) -> dict:
+    """Keep distinct exposures and partial observations outside the cortical scoring fields."""
+    path = dr / RNA_SCREEN / "extension13" / "notes.tsv"
+    if not path.is_file():
+        return {}
+    notes = {}
+    with path.open(encoding="utf-8", newline="") as stream:
+        for record in csv.DictReader(stream, delimiter="\t"):
+            key = record["slug"]
+            if not key or key in notes or not record["coverage"] or not record["finding"]:
+                raise ValueError(f"Check RNA context at {key}")
+            notes[key] = record
+    return notes
+
+
 def load_cards(dr: Path, public_compounds=()) -> dict:
     cards = cycle_cards(dr)
     for slug, card in programme_cards(dr).items():
@@ -424,6 +442,9 @@ def load_cards(dr: Path, public_compounds=()) -> dict:
     for slug, profile in cortical_rna_profiles(dr).items():
         if slug in cards:
             cards[slug]["cortical_rna"] = profile
+    for slug, observation in contextual_rna_notes(dr).items():
+        if slug in cards:
+            cards[slug]["rna_context"] = observation
     return cards
 
 
