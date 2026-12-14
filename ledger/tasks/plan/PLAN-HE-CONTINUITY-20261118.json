@@ -2184,22 +2184,33 @@
     },
     {
      "step": "2026-12-14 ADV decisions: ADV decides the BLOCK question on the concentration series and keep-or-change of the generated-page windows; implement the chosen option with tests (B1, B2 or B1+B2) or record keep; keep one concentration point per recall day until ADV says stop",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-14 (series due) and HE message 69bdc15d",
      "accepted_at": "2026-12-14T00:32:12Z",
-     "blocker": "waiting for ADV's decision on the series and the window options (message 69bdc15d sent 2026-12-14)",
-     "unblock_when": {
-      "date": "2026-12-15"
-     },
-     "updated_at": "2026-12-14T00:32:12Z"
+     "updated_at": "2026-12-14T00:47:58Z",
+     "evidence": "ADV decided GO B1+B2 on 2026-12-14; series accepted (no BLOCK), portfolio check accepted"
     },
     {
      "step": "2026-12-14 privacy windows B1+B2: judge the embedded graph record by record at any distance plus a deterministic N=700 distance rule across records and for other generated files; tests (offset-flip regression, long-record case), real atlas build and gate on the exact SHA, before/after findings over the whole tree, dated line in the design note, one message to ADV",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-14 GO B1+B2",
-     "accepted_at": "2026-12-14T00:34:04Z"
+     "accepted_at": "2026-12-14T00:34:04Z",
+     "evidence": "landed 6ff3a18c0 (gate PASS, 10 landing suites 0 red); tree findings 290 REVIEW identical before/after, atlas page identical; design note dated 2026-12-14",
+     "updated_at": "2026-12-14T00:47:58Z"
+    },
+    {
+     "step": "2026-12-15 follow-up: CI on 6ff3a18c0 and the Pages publication run (any red is new); scout W51 triage when governance/candidates/HARNESS-SCOUT-2026-W51.md appears; one concentration point per recall day until ADV says stop",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "HE recall routine; ADV message 2026-12-14",
+     "accepted_at": "2026-12-14T00:47:58Z",
+     "blocker": "CI on the pushed SHA runs over an hour; scout W51 not yet generated",
+     "unblock_when": {
+      "date": "2026-12-15"
+     },
+     "updated_at": "2026-12-14T00:47:58Z"
     }
    ]
   }
@@ -3903,6 +3914,13 @@
    "at": "2026-12-14T00:34:04Z",
    "source": "ADV message 2026-12-14 GO B1+B2",
    "step_sha256": "01ba43f72218",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-14T00:47:58Z",
+   "source": "HE recall routine; ADV message 2026-12-14",
+   "step_sha256": "67616f88b75d",
    "reopened_block": false,
    "authorised_by": null
   }
