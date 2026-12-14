@@ -542,6 +542,112 @@ def record_blocks(text: str, rel: str) -> Iterable[tuple[int, str]]:
     yield from semantic_blocks(text)
 
 
+GRAPH_SLOT = '<script id="graph-data" type="application/json">'
+DISTANCE_RULE = 700          # the span two linked parts may have inside a window cut from a long paragraph
+
+
+def graph_records(text: str) -> list[tuple[int, int]] | None:
+    """Spans (start, end) of every node and edge of a graph embedded as JSON in a generated page, or None.
+
+    2026-12-14 (ADV, B1): a page whose data is one embedded graph has records, and a rule that describes one record is
+    judged over that record at any distance, not over a window that moves when anything earlier in the page changes.
+    None when the page has no such graph or it does not parse in the expected shape: the caller then keeps the windows."""
+    start = text.find(GRAPH_SLOT)
+    if start < 0:
+        return None
+    start += len(GRAPH_SLOT)
+    end = text.find("</script>", start)
+    if end < 0:
+        return None
+    decoder, spans = json.JSONDecoder(), []
+
+    def skip(pos: int) -> int:
+        while pos < end and text[pos] in " \t\r\n":
+            pos += 1
+        return pos
+
+    try:
+        pos = skip(start)
+        if text[pos] != "{":
+            return None
+        pos = skip(pos + 1)
+        while text[pos] != "}":
+            key, pos = decoder.raw_decode(text, pos)
+            pos = skip(pos)
+            if text[pos] != ":":
+                return None
+            pos = skip(pos + 1)
+            opener = text[pos]
+            if key in ("nodes", "edges") and opener in "{[":
+                closer = "}" if opener == "{" else "]"
+                pos = skip(pos + 1)
+                while text[pos] != closer:
+                    first = pos
+                    if opener == "{":
+                        _, pos = decoder.raw_decode(text, pos)            # the node id
+                        pos = skip(pos)
+                        if text[pos] != ":":
+                            return None
+                        pos = skip(pos + 1)
+                    _, pos = decoder.raw_decode(text, pos)
+                    spans.append((first, pos))
+                    pos = skip(pos)
+                    if text[pos] == ",":
+                        pos = skip(pos + 1)
+                    elif text[pos] != closer:
+                        return None
+                pos = skip(pos + 1)
+            else:
+                _, pos = decoder.raw_decode(text, pos)
+            pos = skip(pos)
+            if text[pos] == ",":
+                pos = skip(pos + 1)
+            elif text[pos] != "}":
+                return None
+        if pos >= end or skip(pos + 1) != end:
+            return None
+    except (ValueError, IndexError):
+        return None
+    return spans or None
+
+
+def record_units(text: str, rel: str) -> Iterable[tuple[int, str, int | None]]:
+    """`record_blocks` for the rules that pair two parts of a record, with the distance the pair may have.
+
+    The third item is None when the whole unit is one record or one short paragraph (the parts may be anywhere in it),
+    and DISTANCE_RULE when the unit is a window cut from a long paragraph of a generated page: there the pair counts
+    only when both parts lie within that many characters, wherever the cut falls. Every catch that is certain today
+    (a pair within 700 characters is always inside one window; a short paragraph is judged whole) is kept; what goes is
+    the catch between 701 and 1400 characters that depended on where the page happened to be cut.
+    Records of an embedded graph are units of their own at any length."""
+    if rel.endswith(".jsonl") or Path(rel).suffix.lower() not in PRIVACY_EXTRA_SUFFIXES:
+        for offset, block in record_blocks(text, rel):
+            yield offset, block, None
+        return
+    for first, last in graph_records(text) or ():
+        yield first, text[first:last], None
+    for offset, block in semantic_blocks(text):
+        if len(block) <= EXTRA_WINDOW:
+            yield offset, block, None
+            continue
+        step = EXTRA_WINDOW // 2
+        for start in range(0, len(block), step):
+            yield offset + start, block[start:start + EXTRA_WINDOW], DISTANCE_RULE
+            if start + EXTRA_WINDOW >= len(block):
+                break
+
+
+def within(limit: int, *groups: list[re.Match]) -> tuple[re.Match, ...] | None:
+    """One match from each group, all inside `limit` characters, or None."""
+    if not all(groups):
+        return None
+    for anchor in sorted({m.start() for group in groups for m in group}):
+        picked = [next((m for m in group if m.start() >= anchor and m.end() <= anchor + limit), None) for group in groups]
+        if all(picked):
+            return tuple(picked)
+    return None
+
+
 def attribution_window(text: str, block_offset: int, block: str, rel: str) -> str:
     """The text a block's parental claim may be attributed to.
 
@@ -1428,9 +1534,12 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     # beside independent worked examples must remain allowed.
     # both findings of a record need the two variants, or the two parental sides, inside it
     variants_here, sides_here = has_a and has_b, has_maternal and has_paternal
-    for block_offset, block in record_blocks(text, rel) if variants_here or sides_here else ():
+    for block_offset, block, limit in record_units(text, rel) if variants_here or sides_here else ():
         relationship = (words.linkage.search(block)
                         if search_all or (variants_here and "1057" in block and any(digits in block for digits in VARIANT_A_DIGITS)) else None)
+        if relationship and limit is not None:           # a window of a long paragraph: the three parts must lie close together
+            close = within(limit, list(words.linkage.finditer(block)), list(VARIANT_A.finditer(block)), list(VARIANT_B.finditer(block)))
+            relationship = close[0] if close else None
         if (
             relationship
             and VARIANT_A.search(block)
@@ -1442,6 +1551,9 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
                 "An exact two-variant combination is linked as one genotype/case." + REWORD_THE_PAIR)))
         maternal = words.maternal.search(block) if sides_here else None
         paternal = words.paternal.search(block) if maternal else None
+        if maternal and paternal and limit is not None:
+            close = within(limit, list(words.maternal.finditer(block)), list(words.paternal.finditer(block)))
+            maternal, paternal = close if close else (None, None)
         if (
             maternal
             and paternal
@@ -1606,7 +1718,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "cc6a2421f6943aa6c7e951ef79a8090b1354c69953f26ddf8d7476b4abff495e"
+GUARDS_WRITTEN_FOR = "06c6ed4fa0177ed5f8f3dae25bba112f9f1f895901cb9b72396288325b925ea8"   # 2026-12-14 B1+B2: guards re-read; the pre-checks (has_a, has_b, has_maternal, has_paternal) are unchanged and the new windows only narrow what a guarded match may pair; planted cases: test_the_verdict_on_an_embedded_graph_does_not_move_with_what_precedes_it, test_a_link_inside_one_long_record_is_caught_at_any_distance
 
 
 def scan_source_digest() -> str:

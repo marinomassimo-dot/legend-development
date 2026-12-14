@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import html
 import importlib.util
+import json
 import time
 import os
 import shutil
@@ -926,6 +927,62 @@ class GateTests(unittest.TestCase):
         for pad in range(0, 1400, 97):
             text = "x" * pad + " biallelic Q230P c.1057-2A>G " + "y" * 3000
             self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("s.html", text), pad)
+
+    @staticmethod
+    def graph_page(first: str, second: str, gap: int, lead: int = 0, extra_notes: int = 0) -> str:
+        """A page whose data is one embedded graph (the shape of the atlas): two neighbouring records `gap` characters
+        apart, `lead` characters of unrelated text before them, and `extra_notes` more unrelated nodes ahead of both."""
+        nodes = {f"x{i}": {"label": "lorem ipsum " * 20} for i in range(extra_notes)}
+        nodes["a1"] = {"label": "a" * lead + " " + first}
+        nodes["a2"] = {"label": "b" * gap + " " + second}
+        nodes["tail"] = {"label": "lorem ipsum " * 300}                # the page is one paragraph longer than 1,400 characters, as the atlas is
+        graph = json.dumps({"nodes": nodes, "edges": [["a1", "a2", "related"]], "meta": {"n": 2}}, separators=(",", ":"))
+        return '<html><body><script id="graph-data" type="application/json">' + graph + "</script><script>run()</script></body></html>\n"
+
+    def test_the_verdict_on_an_embedded_graph_does_not_move_with_what_precedes_it(self) -> None:
+        """ADV 2026-12-14, B1+B2. Two unrelated neighbouring records 1,090 characters apart used to be caught for some
+        page offsets and not for others, so any edit earlier in the page flipped the build. Now: not caught at any offset
+        (records are judged one by one), while a pair within 700 characters is caught at every offset."""
+        apart = {GATE_CODE for lead in range(0, 1500, 111) for GATE_CODE in
+                 self.scan_text("far.html", self.graph_page("biallelic ledger entry", "Q230P and c.1057-2A>G", 1090, lead, lead % 5))}
+        self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", apart)
+        for lead in range(0, 1500, 111):
+            near = self.scan_text("near.html", self.graph_page("biallelic ledger entry", "Q230P and c.1057-2A>G", 300, lead, lead % 5))
+            self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", near, lead)
+        # the same two records with one earlier note dropped or added give the same verdict
+        for notes in range(0, 12):
+            verdicts = {"REIDENTIFYING_VARIANT_COMBINATION" in self.scan_text("c.html", self.graph_page("biallelic ledger entry", "Q230P and c.1057-2A>G", 1090, 0, notes))}
+            self.assertEqual(verdicts, {False}, notes)
+
+    def test_a_link_inside_one_long_record_is_caught_at_any_distance(self) -> None:
+        filler = "x" * 3000
+        page = self.graph_page("biallelic " + filler + " Q230P " + filler + " c.1057-2A>G", "unrelated", 50)
+        self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("long.html", page))
+        # the same three parts spread over three different records stay unlinked
+        nodes = {"a": {"label": "biallelic"}, "b": {"label": filler + "Q230P"}, "c": {"label": filler + "c.1057-2A>G"}}
+        spread = '<script id="graph-data" type="application/json">' + json.dumps({"nodes": nodes, "edges": []}, separators=(",", ":")) + "</script>\n"
+        self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("spread.html", spread))
+
+    def test_a_graph_that_does_not_parse_keeps_the_fixed_windows(self) -> None:
+        self.assertIsNone(GATE.graph_records("<p>no graph</p>"))
+        self.assertIsNone(GATE.graph_records('<script id="graph-data" type="application/json">{"nodes":{"a":</script>'))
+        self.assertIsNone(GATE.graph_records('<script id="graph-data" type="application/json">[1,2]</script>'))
+        good = '<script id="graph-data" type="application/json">{"nodes":{"a":{"k":1},"b":{"k":2}},"edges":[[1,2]]}</script>'
+        self.assertEqual(len(GATE.graph_records(good)), 3)
+        broken = self.graph_page("biallelic", "Q230P c.1057-2A>G", 50).replace('"edges"', '"edges" 7')
+        self.assertIsNone(GATE.graph_records(broken))
+        self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("broken.html", broken))      # near, still caught by the windows
+        filler = " lorem ipsum" * 400
+        self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("far.html", "<x>biallelic" + filler + " Q230P" + filler + " c.1057-2A>G"))
+
+    def test_a_long_paragraph_without_a_graph_catches_what_lies_within_700_characters_and_nothing_between_701_and_1400(self) -> None:
+        for lead in range(0, 1500, 211):
+            text = "z" * lead + " biallelic " + "y" * 200 + " Q230P and c.1057-2A>G " + "w" * 3000
+            self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("n.html", text), lead)
+            wide = "z" * lead + " biallelic " + "y" * 1000 + " Q230P and c.1057-2A>G " + "w" * 3000
+            self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("w.html", wide), lead)
+        short = " biallelic " + "y" * 1000 + " Q230P and c.1057-2A>G \n"          # a short paragraph is still judged whole
+        self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("s.html", short))
 
     def test_added_suffixes_do_not_widen_the_link_or_corpus_checks(self) -> None:
         root = self.make_repo()

@@ -46,3 +46,32 @@ By record at any distance, plus across records within 700. It gains the long rec
 
 - Other generated files were not measured for stretches that pass by luck; the scan of the tree reports no block on them today.
 - The cut applies to paragraphs without blank lines; markdown, JSON and JSONL files are not affected.
+
+## Decision and landing, 2026-12-14
+
+ADV decided **B1+B2**: the embedded graph is judged record by record at any distance, and a long paragraph of any generated
+page is judged by a deterministic distance rule of 700 characters. Conditions (tests with the offset flip, real atlas build and
+gate on the exact SHA, no other rule narrowed, fallback to the fixed windows, cache keyed on the script) are met as follows.
+
+- **Code** (`scripts/public_release_gate.py`): `graph_records` returns the span of every node and edge of the graph embedded in
+  `<script id="graph-data">` and returns nothing when the page has none or it does not parse in the expected shape, so the
+  windows are kept; `record_units` yields each record as a unit of its own, a paragraph of 1400 characters or fewer whole (as
+  before), and a longer paragraph in the same fixed windows as before but with the distance rule; `within` picks the parts
+  that lie inside 700 characters. Only the two rules that pair two parts of one record (linkage word with both alleles, the two
+  parental sides) use it. The centred linkage rules, `record_blocks` and `attribution_at` are unchanged. The privacy result
+  cache is keyed on the script, so it refreshes by itself; `GUARDS_WRITTEN_FOR` was re-read (no guard or pre-check changed) and
+  set to the new digest.
+- **Tests** (`scripts/test_public_release_gate.py`, four new): the same graph page with the pair 1090 characters apart gives the
+  same verdict at every offset and with 0 to 11 notes added ahead of it (not caught); a pair 300 characters apart is caught at
+  every offset; a link inside one record longer than 1400 characters is caught, and the same three parts spread over three
+  records are not; a graph that does not parse falls back to the windows; a long paragraph without a graph catches 200 apart at
+  every offset and never 1000 apart, while a short paragraph is judged whole. All four fail on the previous gate. Full gate suite
+  138 tests OK, `test_pages` 14 OK, `test_tool_routing` OK.
+- **Before and after, whole tree** (gate on the same tree, previous and new code): VERDICT PASS both, 0 BLOCK, 290 REVIEW lines
+  both, the sorted finding lines identical. **Atlas**: built with both versions from the same commit: the page is byte for byte
+  identical, 46,357 graph records (20,317 nodes and 26,040 edges), 735 over 1400 characters, longest 67,243; build 72 s; no
+  block.
+- **What was given up**: only the catch between 701 and 1400 characters across two unrelated records of a long paragraph, which
+  depended on where the page was cut. Any pair within 700 characters is still always caught, and a short paragraph is still
+  judged whole.
+

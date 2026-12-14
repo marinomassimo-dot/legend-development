@@ -2193,6 +2193,13 @@
       "date": "2026-12-15"
      },
      "updated_at": "2026-12-14T00:32:12Z"
+    },
+    {
+     "step": "2026-12-14 privacy windows B1+B2: judge the embedded graph record by record at any distance plus a deterministic N=700 distance rule across records and for other generated files; tests (offset-flip regression, long-record case), real atlas build and gate on the exact SHA, before/after findings over the whole tree, dated line in the design note, one message to ADV",
+     "status": "TODO",
+     "owner": "plan",
+     "source": "ADV message 2026-12-14 GO B1+B2",
+     "accepted_at": "2026-12-14T00:34:04Z"
     }
    ]
   }
@@ -3889,6 +3896,13 @@
    "at": "2026-12-14T00:32:12Z",
    "source": "ADV message 2026-12-14 (series due) and HE message 69bdc15d",
    "step_sha256": "ac4ee1f68d13",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-14T00:34:04Z",
+   "source": "ADV message 2026-12-14 GO B1+B2",
+   "step_sha256": "01ba43f72218",
    "reopened_block": false,
    "authorised_by": null
   }
