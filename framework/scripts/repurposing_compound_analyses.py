@@ -365,6 +365,19 @@ def cortical_rna_profiles(dr: Path) -> dict:
                                   robust=row["robust_selective"] == "1", functional_recovery=None,
                                   robust_floor=row["robust_floor_selective"] == "1",
                                   omit_selective=int(row["omit_selective"]), flags=row["flags"])
+    # Post-treatment neighbours can share real biology. They never replace vehicle estimates.
+    followup = path.with_name("followup.tsv")
+    if followup.is_file():
+        by_gsm = {profile["gsm"]: profile for profile in profiles.values()}
+        with followup.open(encoding="utf-8", newline="") as stream:
+            for row in csv.DictReader(stream, delimiter="\t"):
+                record = by_gsm[row["gsm"]]
+                size = int(row["n"])
+                contrasts = record.setdefault("active_comparisons", {})
+                if (record["form"] != row["compound"] or size not in (3, 5, 10)
+                        or size in contrasts or row["selective_floor"] not in ("0", "1")):
+                    raise ValueError(f"Check cortical comparison at {record['gsm']}")
+                contrasts[size] = row["selective_floor"] == "1"
     return profiles
 
 
@@ -382,6 +395,9 @@ def cortical_rna_detail(profile: dict) -> str:
         status = "The broad filter passed, but the selective RNA criterion failed."
     else:
         status = "The joint RNA criterion failed in this exposure."
+    comparisons = profile.get("active_comparisons", {})
+    if len(comparisons) == 3 and not any(comparisons.values()):
+        status += " The selective pattern did not hold against other drugs with similar RNA profiles."
     return (f'<p><strong>Mouse cortical RNA</strong> · {escape(profile["form"])} '
             f'({profile["nominal_uM"]:g} µM, 8 h). {changes} in log2(1 + CPM) versus the median of nine vehicles. '
             f'{status} One library in a culture without WWOX loss. Energy, firing and functional rescue were unmeasured. '

@@ -22,6 +22,8 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertGreater(profiles["ramipril"]["delta"]["NPTX2"], .15)
         self.assertFalse(profiles["ramipril"]["selective"])
         self.assertEqual([key for key, r in profiles.items() if r["robust_floor"]], ["ramipril"])
+        self.assertEqual(profiles["ramipril"]["active_comparisons"], {3: False, 5: False, 10: False})
+        self.assertNotIn("active_comparisons", profiles["oxcarbazepine"])
         self.assertEqual(profiles["oxcarbazepine"]["nominal_uM"], 100)
         cards = analyses.load_cards(dr)
         self.assertNotIn("cortical_rna", cards["perampanel"])

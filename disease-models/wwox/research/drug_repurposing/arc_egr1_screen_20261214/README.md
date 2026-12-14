@@ -53,6 +53,16 @@ For any fixed exposure, omission changes the reference by the same amount across
 
 **Post hoc diagnostic.** The [reference audit](reference_audit.tsv) repeats both normalizations and CPM omissions using an arithmetic mean of logged values or dropping one extreme at each end before averaging. Widths remain 0.461 and 0.486. Dropping only the upper bound on NPTX2 while retaining all stress, activity and selectivity checks leaves ramipril under all three estimators. Ondansetron survives the two means only. This asks a different question. Ramipril's median-reference omissions give ARC +0.55 to +1.01, EGR1 +0.50 to +0.95 and NPTX2 +0.13 to +0.65. Each individual shift is inside observed vehicle variability. The two vehicles sharing identifier 3147 yield +0.68, +0.65 and +0.02. The second dot-separated library identifier is a technical sensitivity check of uncertain biological matching. The 29 other drugs sharing 3147 give +1.40, +1.02 and +0.92 and a broad early response of +0.72. Active drugs cannot substitute for controls.
 
+## Can a shared RNA state mimic the finding?
+
+This second check changes the decision. It was devised **after** seeing the leads. For ramipril the mean respiratory change of −0.063 passes the planned floor, yet all 11 respiratory markers go down and all 12 synaptic markers rise. [Marker counts](coherence.tsv) show this combination in five of 218 exposures, all within GSM2983350–GSM2983355. The sixth has 11 of 12 synaptic markers up. Only one of 218 has both complete patterns with median ratios. For ramipril, seven respiratory genes remain lower under that normalization. The genes are correlated, not independent trials.
+
+Excluding all screening markers and angiotensin probes, 11,049 count rows with median CPM ≥5 across the 218 active exposures enter a descriptive comparison. Center each log2(1 + CPM) row at its median. Compute cosine similarity of the centered library profiles. [Each of the six](neighbours.tsv) has its closest active profile within that segment. Their mean pairwise similarity is 0.899, second highest among [213 overlapping windows](windows.tsv) of six active accessions. A shared culture or technical effect is credible. Accession order does not identify a plate. These selected windows cannot yield a valid discovery p-value.
+
+[Follow-up of the eight](followup.tsv) compares each drug with the gene-wise median of its 3, 5 or 10 closest other exposures by that off-panel similarity. None retains the one-sided selective screen against those comparators. For ramipril versus the closest five, ARC +0.71 and EGR1 +0.34 remain higher, with NPTX2 +0.30. The excess over other immediate early genes falls from +0.35 to +0.066, below +0.15 at all three neighborhood sizes. The mean respiratory difference becomes +0.021. These are post-treatment matches. They can remove real shared biology. They neither replace vehicles nor establish that a batch caused the signal.
+
+**Implication.** Retain ramipril as a contrast for replication. Resolve plate, vehicle and independent culture provenance before attributing a selective response or interpreting the weak respiratory change as a drug effect. With no matched validation, no compound advances.
+
 ## New question raised by ramipril
 
 Of seven ACE inhibitors, only ramipril meets the eight-profile filter. At the same nominal 0.1 µM, enalapril gives −0.19, −0.16 and +0.26. Captopril, fosinopril, lisinopril, perindopril and trandolapril also fail this filter at their respective exposures. Unmatched conversion and engagement preclude a compound versus class conclusion.
@@ -69,5 +79,6 @@ Python 3.10+ and NumPy. Download the combined count table and series matrix from
 
     python3 -B screen.py INPUT OUT
     python3 -B context.py FILES OUT
+    python3 -B locality.py INPUT OUT
 
-OUT also includes contrasts.tsv with every exposure, normalization, omission, available identifier comparison and active-drug sensitivity. Profiles record the tested form and GSM. A missing exposure stays untested. The Compound Analysis loader links matching forms to existing cards without creating or promoting candidates.
+OUT also includes gene_check.tsv (individual markers), closest_actives.tsv (all active comparisons) and contrasts.tsv with every exposure, normalization, omission, available identifier comparison and active-drug sensitivity. Profiles record the tested form and GSM. A missing exposure stays untested. The Compound Analysis loader links matching forms to existing cards without creating or promoting candidates.
