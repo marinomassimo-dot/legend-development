@@ -479,6 +479,25 @@ class RotationReconcileDream(unittest.TestCase):
         row = sa.portfolio_update({"id": "RP-001", "next_action": "something else"})
         self.assertEqual(row["updated_utc"], "2026-11-20T12:00:00Z")
 
+    def test_portfolio_check_names_changed_ids_outside_the_expected_ones_and_rows_that_went_back_to_an_earlier_version(self):
+        def commit(msg):
+            for cmd in (["add", "-A"], ["-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", msg]):
+                subprocess.run(["git", *cmd], cwd=self.root, check=True, capture_output=True)
+        subprocess.run(["git", "init", "-q"], cwd=self.root, check=True, capture_output=True)
+        rows = lambda a, b: [{"id": "RP-001", "opportunity": "o", "status": "ready", "next_action": a, "updated_utc": "2026-11-01T00:00:00Z"},
+                             {"id": "RP-002", "opportunity": "p", "status": "ready", "next_action": b, "updated_utc": "2026-11-01T00:00:00Z"}]
+        self.portfolio(rows("old", "x")); commit("v1")
+        self.portfolio(rows("new", "x")); commit("v2")
+        self.portfolio(rows("new", "y")); commit("v3")                                            # RP-001 is current at "new"
+        self.portfolio(rows("old", "z"))                                                           # stale copy: RP-001 back to "old" (v1), RP-002 really changed
+        with patch.object(sa, "ROOT", self.root):
+            report = sa.portfolio_check(["RP-002"])
+        self.assertEqual(report["changed"], ["RP-001", "RP-002"]); self.assertEqual(report["unexpected"], ["RP-001"])
+        self.assertIn("RP-001", report["identical_to_earlier_version"]); self.assertNotIn("RP-002", report["identical_to_earlier_version"])
+        self.portfolio(rows("new", "y"))
+        with patch.object(sa, "ROOT", self.root):
+            self.assertEqual(sa.portfolio_check([])["changed"], [])                                # an untouched copy reports nothing
+
     def test_a_portfolio_patch_works_in_a_linked_worktree_on_its_own_tsv_while_the_campaign_commands_still_refuse(self):
         self.portfolio([{"id": "RP-001", "opportunity": "o", "status": "ready", "next_action": "n", "updated_utc": "2026-11-01T00:00:00Z"}])
         (self.root / ".git").write_text("gitdir: /elsewhere\n", encoding="utf-8")                   # this checkout is now a linked worktree

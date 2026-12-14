@@ -606,8 +606,10 @@ is a lead, never evidence. An operator instruction remains authoritative over al
 ADV consults the portfolio at startup/resume and after compaction, before selecting work,
 after a material result, when the queue ends and before a portfolio-wide wait. The index
 finds the relevant rows; their complete sources support a substantive decision. Contributions
-use `strategic_advisor.py portfolio --upsert <JSON file>` from the primary checkout, or an
-ordinary edit to the same TSV; the read-only analyst proposes optional patches for its host
+use `strategic_advisor.py portfolio --upsert <JSON file>` run inside the worktree that will commit the file
+(never copy another checkout's TSV over it: on 2026-12-13 a root copy did, three times, and restored older rows;
+`portfolio --check --expect <id>` before the commit names every changed id outside the expected ones and every
+changed row identical to an earlier version), or an ordinary edit to the same TSV; the read-only analyst proposes optional patches for its host
 procedure. Source and decision fields preserve provenance. Priorities are ordinal with a reason,
 not invented utility scores. Linked task records own execution state; the portfolio records the
 result's consumer, the next question or a suspension's revival condition, not a second task queue.
