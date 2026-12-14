@@ -86,9 +86,19 @@ def portfolio_rows() -> tuple[list[dict[str, str]], list[str]]:
         return [], [f"portfolio unreadable: {exc}"]
 
 
+PORTFOLIO_FIELD_LIMIT = 16 * 1024 * 1024         # one field of one row; the csv default (131072) was exceeded by a real revision (RP-040 outcome, 131595 characters)
+
+
 def _portfolio_parse(text: str) -> dict[str, dict[str, str]]:
-    reader = csv.DictReader(io.StringIO(text), delimiter="\t")
-    return {(r.get("id") or "").strip(): {k: (v or "").strip() for k, v in r.items() if k is not None and k != "updated_utc"} for r in reader if any(r.values())}
+    """Every row of one TSV version, dates left out. Raises ValueError when the text cannot be read completely."""
+    previous = csv.field_size_limit(PORTFOLIO_FIELD_LIMIT)
+    try:
+        reader = csv.DictReader(io.StringIO(text), delimiter="\t")
+        return {(r.get("id") or "").strip(): {k: (v or "").strip() for k, v in r.items() if k is not None and k != "updated_utc"} for r in reader if any(r.values())}
+    except csv.Error as exc:
+        raise ValueError(str(exc)) from exc
+    finally:
+        csv.field_size_limit(previous)
 
 
 def portfolio_check(expect: list[str] | None = None, against: str = "HEAD", depth: int = 40) -> dict[str, Any]:
@@ -101,13 +111,19 @@ def portfolio_check(expect: list[str] | None = None, against: str = "HEAD", dept
     base_text = _git("show", f"{against}:{PORTFOLIO_REL}", strip=False)
     if not base_text:
         return {"error": f"no committed copy of the portfolio at {against}"}
-    now, base = _portfolio_parse(path.read_text(encoding="utf-8")), _portfolio_parse(base_text)
+    try:
+        now, base = _portfolio_parse(path.read_text(encoding="utf-8")), _portfolio_parse(base_text)
+    except ValueError as exc:
+        return {"error": f"revision not readable ({exc}); no comparison was made"}
     changed = sorted(i for i in set(now) | set(base) if now.get(i) != base.get(i))
     older: dict[str, dict[str, dict[str, str]]] = {}
     for rev in _git("log", f"-n{depth}", "--format=%h", against, "--", PORTFOLIO_REL).split()[1:]:
         text = _git("show", f"{rev}:{PORTFOLIO_REL}", strip=False)
         if text:
-            older[rev] = _portfolio_parse(text)
+            try:
+                older[rev] = _portfolio_parse(text)
+            except ValueError as exc:                    # a version that cannot be read is a version that was not compared: never a clean answer
+                return {"error": f"revision {rev} of the history not readable ({exc}); no comparison was made"}
     stale = {}
     for ident in changed:
         if ident in now:

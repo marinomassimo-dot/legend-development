@@ -498,6 +498,22 @@ class RotationReconcileDream(unittest.TestCase):
         with patch.object(sa, "ROOT", self.root):
             self.assertEqual(sa.portfolio_check([])["changed"], [])                                # an untouched copy reports nothing
 
+    def test_portfolio_check_reads_a_field_above_the_csv_default_and_refuses_one_above_its_own_limit(self):
+        def commit(msg):
+            for cmd in (["add", "-A"], ["-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", msg]):
+                subprocess.run(["git", *cmd], cwd=self.root, check=True, capture_output=True)
+        subprocess.run(["git", "init", "-q"], cwd=self.root, check=True, capture_output=True)
+        big = lambda n, nxt: [{"id": "RP-001", "opportunity": "o", "status": "ready", "outcome": "x" * n, "next_action": nxt, "updated_utc": "2026-11-01T00:00:00Z"}]
+        self.portfolio(big(131595, "old")); commit("v1")                 # a field above the csv default of 131072, in the history
+        self.portfolio(big(10, "mid")); commit("v2")
+        self.portfolio(big(131595, "new"))                               # and in the working copy
+        with patch.object(sa, "ROOT", self.root):
+            report = sa.portfolio_check(["RP-001"], against="HEAD")
+            self.assertNotIn("error", report); self.assertEqual(report["changed"], ["RP-001"]); self.assertEqual(report["versions_compared"], 1)
+            with patch.object(sa, "PORTFOLIO_FIELD_LIMIT", 1000):        # above our own bound: an explicit refusal, never a clean answer
+                refused = sa.portfolio_check(["RP-001"])
+        self.assertIn("not readable", refused["error"]); self.assertNotIn("changed", refused)
+
     def test_a_portfolio_patch_works_in_a_linked_worktree_on_its_own_tsv_while_the_campaign_commands_still_refuse(self):
         self.portfolio([{"id": "RP-001", "opportunity": "o", "status": "ready", "next_action": "n", "updated_utc": "2026-11-01T00:00:00Z"}])
         (self.root / ".git").write_text("gitdir: /elsewhere\n", encoding="utf-8")                   # this checkout is now a linked worktree
