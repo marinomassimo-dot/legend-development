@@ -1,0 +1,219 @@
+gsm	compound	nominal_uM
+GSM2983368	Acarbose	0.15
+GSM2983369	Acebutolol·HCl	5
+GSM2983476	Acetazolamide	80
+GSM2983370	Acetylcysteine	15
+GSM2983327	Acyclovir	5
+GSM2983328	Allopurinol	100
+GSM2983371	Almotriptan	0.2
+GSM2983372	Ambrisentan	1.5
+GSM2983286	Aminophylline	90
+GSM2983321	Anastrozole	0.15
+GSM2983473	Apigenin	5
+GSM2983366	Aprepitant	2
+GSM2983470	Benzbromarone	20
+GSM2983373	Benztropine Mesylate	0.4
+GSM2983329	Betamethasone	0.4
+GSM2983280	Betaxolol·HCl	0.1
+GSM2983483	Bezafibrate	20
+GSM2983374	Biperiden·HCl	0.3
+GSM2983375	Bisoprolol Fumarate	0.1
+GSM2983376	Brompheniramine Maleate	0.03
+GSM2983304	Bumetanide	0.5
+GSM2983377	Bupropion	0.4
+GSM2983330	Buspirone·HCl	0.009
+GSM2983305	Captopril	2
+GSM2983295	Carvedilol	0.4
+GSM2983494	CE-210666	1
+GSM2983495	CE-326597	1
+GSM2983319	Celecoxib	2
+GSM2983312	Cetirizine 2HCl	0.5
+GSM2983452	Chlorpropamide	400
+GSM2983485	Ciprofibrate	50
+GSM2983332	Citalopram·HBr	0.3
+GSM2983289	Clemastine Fumarate	0.004
+GSM2983484	Clofibrate	200
+GSM2983378	Clonazepam	0.3
+GSM2983379	Cortisone Acetate	0.6
+GSM2983486	CP-448187	1
+GSM2983493	CP-610927-01	1
+GSM2983492	CP-945598	1
+GSM2983367	Cyproheptadine·HCl Sesquihydrate	0.1
+GSM2983475	Daidzein	0.5
+GSM2983380	Darifenacin·HBr	0.004
+GSM2983474	Deferasirox	20
+GSM2983303	Dexamethasone	0.5
+GSM2983333	Dextromethorphan	0.1
+GSM2983317	Diazoxide	80
+GSM2983334	Diclofenac·Na Salt	8
+GSM2983381	Dicyclomine·HCl	0.3
+GSM2983481	Diflunisal	200
+GSM2983298	Diltiazem·HCl	0.3
+GSM2983382	Dimenhydrinate	0.2
+GSM2983322	Dolasetron	1.5
+GSM2983383	Doxepin·HCl	0.5
+GSM2983335	Doxycycline Monohydrate	20
+GSM2983384	Duloxetine·HCl	0.4
+GSM2983336	Enalapril	0.1
+GSM2983292	Escitalopram	0.2
+GSM2983478	Ethosuximide	700
+GSM2983453	Etodolac	60
+GSM2983385	Everolimus	0.008
+GSM2983337	Famciclovir	15
+GSM2983288	Famotidine	0.5
+GSM2983386	Febuxostat	10
+GSM2983302	Felodipine	0.03
+GSM2983338	Fenofibrate	80
+GSM2983387	Fexofenadine·HCl	0.5
+GSM2983339	Finasteride	0.03
+GSM2983388	Fingolimod	1.5
+GSM2983363	Fluoxetine·HCl	1
+GSM2983389	Fluvoxamine Maleate	0.5
+GSM2983390	Formoterol	0.03
+GSM2983323	Fosinopril·Na	0.8
+GSM2983297	Galantamine·HBr	0.2
+GSM2983340	Gemfibrozil	90
+GSM2983468	Genistein	1
+GSM2983341	Glimepiride	1
+GSM2983318	Glyburide	0.4
+GSM2983324	Granisetron·HCl	0.05
+GSM2983293	Guanfacine·HCl	0.4
+GSM2983454	Hydroxyurea	125
+GSM2983391	Hydroxyzine Dihydrochloride	0.2
+GSM2983287	Imipramine·HCl	0.9
+GSM2983342	Indapamide	0.5
+GSM2983392	Irbesartan	6
+GSM2983393	Isosorbide Dinitrate	0.2
+GSM2983394	Isotretinoin	0.5
+GSM2983469	Kaempferol	0.1
+GSM2983308	Ketoprofen	10
+GSM2983361	Ketotifen Fumarate	8
+GSM2983395	Labetalol·HCl	0.5
+GSM2983455	Lacosamide	20
+GSM2983396	Lamivudine	8
+GSM2983397	Lansoprazole	2
+GSM2983320	Letrozole	0.15
+GSM2983398	Leucovorin Calcium Pentahydrate	0.5
+GSM2983482	Levetiracetam	200
+GSM2983456	Levocarnitine	80
+GSM2983399	Levothyroxine·Na	0.2
+GSM2983400	Liothyronine·Na	0.01
+GSM2983343	Lisinopril·2H2O	0.2
+GSM2983344	Loratadine	0.1
+GSM2983401	Lorazepam	0.8
+GSM2983345	Losartan Potassium	2.5
+GSM2983290	Lovastatin	0.02
+GSM2983402	Loxapine Succinate	0.2
+GSM2983472	Luteolin	5
+GSM2983403	Maraviroc	0.1
+GSM2983346	Mebendazole	0.3
+GSM2983347	Medroxyprogesterone Acetate	0.008
+GSM2983477	Mefenamic Acid	40
+GSM2983309	Meloxicam	5
+GSM2983284	Memantine·HCl	0.7
+GSM2983296	Metformin·HCl	5
+GSM2983457	Methazolamide	150
+GSM2983458	Methocarbamol	160
+GSM2983479	Methsuximide	20
+GSM2983348	Metoprolol Tartrate	0.3
+GSM2983404	Mexiletine·HCl	8
+GSM2983405	Mirtazapine	0.3
+GSM2983365	Misoprostol	0.001
+GSM2983349	Mitoxantrone·HCl	0.05
+GSM2983406	Modafinil	5
+GSM2983307	Moxifloxacin·HCl	10
+GSM2983350	Nabumetone	1
+GSM2983407	Nadolol	0.8
+GSM2983362	Naloxone·HCl	0.1
+GSM2983282	Naltrexone·HCl	0.1
+GSM2983408	Naratriptan·HCl	0.1
+GSM2983409	Nebivolol·HCl	0.05
+GSM2983410	Nevirapine	10
+GSM2983299	Nifedipine	0.4
+GSM2983411	Nilotinib	10
+GSM2983300	Nimodipine	0.1
+GSM2983412	Nitrofurantoin	10
+GSM2983413	Nortriptyline·HCl	0.7
+GSM2983351	Omeprazole	10
+GSM2983364	Ondansetron	1
+GSM2983414	Orlistat	0.018
+GSM2983325	Oseltamivir Phosphate	2
+GSM2983415	Oxaprozin	1.4
+GSM2983416	Oxazepam	5
+GSM2983352	Oxcarbazepine	100
+GSM2983480	Oxtriphylline	20
+GSM2983417	Oxybutynin Chloride	0.05
+GSM2983418	Palonosetron·HCl	0.016
+GSM2983353	Pantoprazole	10
+GSM2983354	Paroxetine·HCl	0.1
+GSM2983419	Perindopril Erbumine	0.3
+GSM2983487	PF-04191834-00	1
+GSM2983491	PF-04995274-00	1
+GSM2983496	PF-05019702-00	1
+GSM2983488	PF-05416266-00	1
+GSM2983420	Phenelzine Sulfate	0.15
+GSM2983281	Pindolol	0.3
+GSM2983313	Pioglitazone·HCl	1
+GSM2983421	Posaconazole	1
+GSM2983326	Pramipexole Dihydrochloride Monohydrate	0.02
+GSM2983422	Prasugrel	1.5
+GSM2983423	Pregabalin	20
+GSM2983459	Primidone	50
+GSM2983460	Probenecid	200
+GSM2983356	Propranolol·HCl	1
+GSM2983424	Protriptyline·HCl	1
+GSM2983461	Pyrazinamide	600
+GSM2983425	Pyridostigmine Bromide	0.5
+GSM2983471	Quercetin	10
+GSM2983426	Quinidine·HCl·H2O	15
+GSM2983427	Rabeprazole·Na	1.5
+GSM2983428	Raltegravir	0.2
+GSM2983355	Ramipril	0.1
+GSM2983429	Rasagiline Mesylate	0.3
+GSM2983430	Repaglinide	0.01
+GSM2983431	Rifabutin	0.2
+GSM2983311	Rifampin	10
+GSM2983285	Riluzole·HCl	1.8
+GSM2983314	Rivastigmine Tartrate	0.025
+GSM2983432	Rizatriptan Benzoate	0.2
+GSM2983433	Ropinirole·HCl	0.02
+GSM2983279	Rosiglitazone	0.8
+GSM2983462	Rufinamide	70
+GSM2983489	SD-7300	1
+GSM2983434	Selegiline·HCl	0.4
+GSM2983435	Sertraline·HCl	0.7
+GSM2983291	Sildenafil Citrate	0.75
+GSM2983310	Simvastatin	0.01
+GSM2983436	Sitagliptin Phosphate	3
+GSM2983357	Spironolactone	0.5
+GSM2983463	Sulfamethoxazole	200
+GSM2983315	Sulindac	10
+GSM2983437	Tacrolimus	0.02
+GSM2983438	Tadalafil	1
+GSM2983358	Tamsulosin·HCl	0.04
+GSM2983359	Telmisartan	2
+GSM2983439	Temazepam	0.5
+GSM2983360	Terazosin·HCl	0.2
+GSM2983440	Tetrabenazine	0.04
+GSM2983331	Thalidomide	5
+GSM2983464	Theophylline	80
+GSM2983294	Tizanidine·HCl	0.1
+GSM2983441	Tolterodine Tartrate	0.05
+GSM2983465	Topiramate	25
+GSM2983442	Trandolapril	0.02
+GSM2983306	Tranylcypromine Hemisulfate	1
+GSM2983443	Trazodone·HCl	2
+GSM2983444	Triamterene	0.4
+GSM2983445	Triazolam	0.1
+GSM2983446	Trihexyphenidyl·HCl	0.6
+GSM2983447	Trimipramine Maleate	0.6
+GSM2983448	Ursodiol	10
+GSM2983466	Valganciclovir·HCl	20
+GSM2983449	Varenicline Tartrate	0.03
+GSM2983301	Verapamil·HCl	0.5
+GSM2983467	Vigabatrin	50
+GSM2983450	Voriconazole	15
+GSM2983490	WAY-202041	1
+GSM2983316	Zafirlukast	0.1
+GSM2983451	Ziprasidone	0.5
+GSM2983283	Zolmitriptan	0.03

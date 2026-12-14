@@ -8,6 +8,43 @@ from repurposing_shareable_audit import split_dossier_backlinks
 
 
 class CompoundAnalyses(unittest.TestCase):
+    def test_cortical_screen_is_exposure_specific_and_does_not_assign_a_rank(self):
+        dr = Path(__file__).resolve().parents[2] / analyses.DATA_PATH
+        profiles = analyses.cortical_rna_profiles(dr)
+        self.assertEqual(len(profiles), 218)
+        self.assertEqual({key for key, row in profiles.items() if row["selective"]},
+                         {"methsuximide", "omeprazole", "tadalafil"})
+        self.assertEqual(sum(r["guarded"] for r in profiles.values()), 8)
+        self.assertFalse(any(r["robust"] or r["functional_recovery"] is not None for r in profiles.values()))
+        self.assertEqual(profiles["memantine"]["form"], "Memantine·HCl")
+        self.assertNotIn("gabapentin", profiles)
+        self.assertNotIn("mhd", profiles)
+        self.assertGreater(profiles["ramipril"]["delta"]["NPTX2"], .15)
+        self.assertFalse(profiles["ramipril"]["selective"])
+        self.assertEqual([key for key, r in profiles.items() if r["robust_floor"]], ["ramipril"])
+        self.assertEqual(profiles["oxcarbazepine"]["nominal_uM"], 100)
+        cards = analyses.load_cards(dr)
+        self.assertNotIn("cortical_rna", cards["perampanel"])
+        card = cards["methsuximide"]
+        self.assertEqual(card["cortical_rna"], profiles["methsuximide"])
+        detail = analyses.render_card("methsuximide", card, "Test", set())
+        self.assertIn("GSM2983479", detail)
+        self.assertIn("functional rescue were unmeasured", detail)
+        self.assertIn("depended on the reference", detail)
+        with tempfile.TemporaryDirectory() as directory:
+            self.assertEqual(analyses.cortical_rna_profiles(Path(directory)), {})
+
+    def test_cortical_screen_rejects_duplicate_drug_profiles(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / analyses.RNA_SCREEN
+            folder.mkdir()
+            source = Path(__file__).resolve().parents[2] / analyses.DATA_PATH / analyses.RNA_SCREEN / "profiles.tsv"
+            header, row = source.read_text().splitlines()[:2]
+            (folder / "profiles.tsv").write_text("\n".join([header, row, row]))
+            with self.assertRaises(ValueError):
+                analyses.cortical_rna_profiles(root)
+
     def test_publication_deduplicates_updates_and_preserves_priorities(self):
         with tempfile.TemporaryDirectory() as directory:
             dr = Path(directory)

@@ -1,6 +1,8 @@
 """Render the public compound analysis index from the published decision registers."""
 
+import csv
 from html import escape
+import math
 from pathlib import Path
 import re
 
@@ -288,6 +290,8 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     new_text = any(s not in shown for s in re.split(r"(?<=[.!?])\s+(?=[A-Z])", card["result"]) if s)
     summary = card["result"] if (card.get("why") or reopen) and new_text else ""
     details = f'<p>{escape(summary)}</p>' if summary else ""
+    if card.get("cortical_rna"):
+        details += cortical_rna_detail(card["cortical_rna"])
     if next_step and card["question"] and card["question"] != next_step:
         details += f'<p><strong>Research question</strong> {escape(card["question"])}</p>'
     if links:
@@ -330,6 +334,61 @@ def pending_card(label: str, item: dict) -> dict:
                 next_step=next_step, question="", row=item.get("item_id") or "", group="pending", links={})
 
 
+RNA_SCREEN = "arc_egr1_screen_20261214"
+RNA_FIELDS = ("ARC", "EGR1", "NPTX2", "glycolysis", "respiration", "synapse", "other_IEG", "ISR", "heat")
+# Reviewed form-to-card links only. Keep the actual tested form on each record.
+RNA_FORMS = {"clemastine_fumarate": "clemastine", **{
+    name + "_hcl": name for name in ("guanfacine", "memantine", "metformin", "riluzole", "terazosin", "verapamil")
+}}
+
+
+def cortical_rna_profiles(dr: Path) -> dict:
+    """Measured perturbations in non-WWOX mouse cultures. No functional or ranking inference."""
+    path = dr / RNA_SCREEN / "profiles.tsv"
+    if not path.is_file():
+        return {}
+    profiles = {}
+    seen = set()
+    with path.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            form = public_slug(row["compound"])
+            slug = RNA_FORMS.get(form, form)
+            gsm = row["gsm"]
+            changes = {name: float(row[name]) for name in RNA_FIELDS}
+            dose = float(row["nominal_uM"])
+            if (not slug or slug in profiles or gsm in seen or not re.fullmatch(r"GSM[0-9]+", gsm)
+                    or not 0 < dose < math.inf or not all(map(math.isfinite, changes.values()))):
+                raise ValueError(f"Check cortical RNA profile for {slug} at {gsm}")
+            seen.add(gsm)
+            profiles[slug] = dict(form=row["compound"], gsm=gsm, nominal_uM=dose, delta=changes,
+                                  guarded=row["guarded"] == "1", selective=row["selective"] == "1",
+                                  robust=row["robust_selective"] == "1", functional_recovery=None,
+                                  robust_floor=row["robust_floor_selective"] == "1",
+                                  omit_selective=int(row["omit_selective"]), flags=row["flags"])
+    return profiles
+
+
+def cortical_rna_detail(profile: dict) -> str:
+    """Keep the result and its transfer limit together in the evidence drawer."""
+    values = profile["delta"]
+    changes = ", ".join(f"{key} {values[key]:+.2f}" for key in ("ARC", "EGR1", "NPTX2"))
+    if profile["robust"]:
+        status = "The RNA pattern survived the reference checks."
+    elif profile["robust_floor"]:
+        status = "Only the one-sided check held. NPTX2 could rise further."
+    elif profile["selective"]:
+        status = "The pattern depended on the reference. Its variation exceeded the NPTX2 stability band."
+    elif profile["guarded"]:
+        status = "The broad filter passed, but the selective RNA criterion failed."
+    else:
+        status = "The joint RNA criterion failed in this exposure."
+    return (f'<p><strong>Mouse cortical RNA</strong> · {escape(profile["form"])} '
+            f'({profile["nominal_uM"]:g} µM, 8 h). {changes} in log2(1 + CPM) versus the median of nine vehicles. '
+            f'{status} One library in a culture without WWOX loss. Energy, firing and functional rescue were unmeasured. '
+            f'<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc={profile["gsm"]}">{profile["gsm"]}</a> · '
+            f'<a href="{REPOSITORY}{DATA_PATH}{RNA_SCREEN}/README.md">RNA screen and limitations</a></p>')
+
+
 def load_cards(dr: Path, public_compounds=()) -> dict:
     cards = cycle_cards(dr)
     for slug, card in programme_cards(dr).items():
@@ -346,6 +405,9 @@ def load_cards(dr: Path, public_compounds=()) -> dict:
             if not slug or slug in cards:
                 continue
             cards[slug] = pending_card(label, item)
+    for slug, profile in cortical_rna_profiles(dr).items():
+        if slug in cards:
+            cards[slug]["cortical_rna"] = profile
     return cards
 
 
