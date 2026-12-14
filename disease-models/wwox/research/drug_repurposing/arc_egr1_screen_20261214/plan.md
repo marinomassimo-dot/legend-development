@@ -1,0 +1,11 @@
+# Inverse screen plan · 14 December 2026
+
+Question set before inspecting the 218 names against the joint filter. Previous work already examined oxcarbazepine, pregabalin, the correlation between NPTX2 and ARC and several programs in this same screen. This is exploratory reanalysis. The cutoffs are working assumptions, not validated biological margins.
+
+Human organoids and P17 neuronal deletion cortex have lower ARC and EGR1 and higher NPTX2. Hippocampal EGR1 is unstable to library omission. We test the hypothesis that retaining NPTX2 is useful. Increased NPTX2 could be compensatory or maladaptive. Do not reward further increases. Both an induced transcriptional response and preserved evoked function would have to be measured in deficient cells to claim recovery.
+
+In the 218-drug GSE110256 screen use log2(1 + CPM) minus the median of nine vehicles. Test vehicles in turn against the other eight. Use a second normalization with median ratios. Means of log differences represent RNA programs only.
+
+1. Directional follow-up requires ARC and EGR1 each at least +0.25, NPTX2 at least −0.15. Flag values above +0.50 separately. A value within ±0.15 is the strict preservation hypothesis.
+2. Keep the existing nine-gene glucose metabolism and 12 synapse panels. Add respiratory chain genes Ndufs1 Ndufs2 Ndufv1 Sdha Sdhb Uqcrc1 Uqcrc2 Cox4i1 Cox5a Atp5a1 Atp5b. Require each program mean at least −0.15. Require the nine other immediate early genes (IEG without ARC and EGR1) at least −0.25. Exclude dominant stress or indiscriminate induction by requiring ISR and heat each at most +0.25, other IEG at most +0.50.
+3. For a selective lead require both genes at least +0.15 above the other IEG mean, strict preservation and all these checks under CPM, median ratios and omission of each vehicle in the CPM reference. No hits is an allowed answer. Show matched sequencing identifier checks where possible, the empirical vehicle range, threshold sensitivity and the background of other active agents. Treat gene movements within that range as unresolved. One library per drug precludes replicated effect inference. Even a strong profile is insufficient to raise any clinical or functional priority.
