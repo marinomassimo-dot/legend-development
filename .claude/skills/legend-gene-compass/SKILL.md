@@ -17,7 +17,7 @@ Start with the genetic lesion and a functional question. A transcript can be com
 
 Use one assay stratum per comparison. Separate exact drug, salt, metabolite, formulation and class. Include free exposure when measured, duration, batch and vehicle. Rank neither unmeasured genes nor missing compounds as zero. For wild-type drug screens report opposition to the signature as a prediction. For another genotype verify baseline concordance and state the missing transfer step.
 
-With four arms use the [calculator](scripts/gene_compass.py) on a tab-separated table of already normalized log expression means, one row per gene, in this exact order. The loss column is an independent disease-minus-reference difference.
+With four arms use the [calculator](./scripts/gene_compass.py) on a tab-separated table of already normalized log expression means, one row per gene, in this exact order. The loss column is an independent disease-minus-reference difference.
 
     gene	loss	reference_vehicle	reference_drug	mutant_vehicle	mutant_drug
     example	-1	5	3	3	3
