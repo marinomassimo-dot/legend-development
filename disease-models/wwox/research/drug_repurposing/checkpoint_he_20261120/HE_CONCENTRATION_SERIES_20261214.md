@@ -14,6 +14,7 @@ lines; lines = number of those lines. One point per day, appended here.
 | 2026-12-13 | 10 | 4 | `efb8f54c3` |
 | 2026-12-14 | 10 | 4 | `864dc73aa` |
 | 2026-12-15 | **39** | **33** | `235a0c578` |
+| 2026-12-15 (after the fix) | 10 | 4 | `6bfb4bd55` |
 
 The four lines on 2026-12-10: `continuous_compounds/README.md` (card pyridoxamine, 2),
 `view/research_reports/acetoacetate.json:15` (3), `view/shareable_package/index.html:476` (1) and `:542` (4).
@@ -29,7 +30,7 @@ BLOCK. The count did not move through several landings of generated pages and a 
 The count moved from 10 figures in 4 lines to **39 in 33**. The 29 new lines are 29 compound cards of the Compound Analyses section as it is built: the
 "Mouse cortical RNA" detail of each card (renderer `cortical_rna_detail`, from the Codex-loop commit that also added the "RNA in context" link, 1c7f17780 or the
 commits around it) prints the in-vitro screening concentration beside the compound name. Same four earlier lines unchanged. REVIEW only, no BLOCK; it is the
-kind of figure the repository rule excludes (ADV-568 removed such figures from 34 cards on 2026-12-06). Not changed by HE: the form of the correction is ADV's decision.
+kind of figure the repository rule excludes (ADV-568 removed such figures from 34 cards on 2026-12-06). Corrected the same day on ADV's go (`6bfb4bd55`): the rendered line no longer prints the concentration and time, a test passes every cortical_rna/rna_context card through the gate's pattern, and the gate count is back to 10 figures in 4 lines.
 
 ## Branch hygiene, 2026-12-10
 
