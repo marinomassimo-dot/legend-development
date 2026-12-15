@@ -1,0 +1,4 @@
+interface:
+  display_name: "LEGEND Gene Compass"
+  short_description: "Trace a genetic loss signature through drug responses"
+  default_prompt: "Use $legend-gene-compass to test whether an exposure moves a genetic loss signature toward its reference without loss of function."

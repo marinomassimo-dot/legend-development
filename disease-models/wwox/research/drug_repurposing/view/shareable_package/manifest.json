@@ -206,7 +206,7 @@
    "PMID": 163
   },
   "links": {
-   "distinct_hrefs": 266,
+   "distinct_hrefs": 267,
    "external_public": 99,
    "hosts": [
     "civicdb.org",
@@ -562,8 +562,8 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5136778,
-   "sha256": "be54983e75aea69339542ff738c51d83b1dfe8779f25b3b77b85686cbfe1a5ed"
+   "bytes": 5136877,
+   "sha256": "06a74c9dc95c842e60f2387429e434fb433227d06c8d306787028c3295c04370"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123260,
@@ -660,6 +660,10 @@
   "reports/oxaloacetate.pdf": {
    "bytes": 122993,
    "sha256": "78c5011d8c34932915f811facc3443268bef30a696a063f94b903f4b5ae9dbc7"
+  },
+  "reports/pioglitazone.pdf": {
+   "bytes": 140336,
+   "sha256": "e591ec7a8d39abf42b998436eefcb97b8f597387a0ad44c4c2a56655eff93d0e"
   },
   "reports/piracetam.pdf": {
    "bytes": 123755,

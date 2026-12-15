@@ -344,7 +344,7 @@ RNA_SCREEN = "arc_egr1_screen_20261214"
 RNA_FIELDS = ("ARC", "EGR1", "NPTX2", "glycolysis", "respiration", "synapse", "other_IEG", "ISR", "heat")
 # Reviewed form-to-card links only. Keep the actual tested form on each record.
 RNA_FORMS = {"clemastine_fumarate": "clemastine", **{
-    name + "_hcl": name for name in ("guanfacine", "memantine", "metformin", "riluzole", "terazosin", "verapamil")
+    name + "_hcl": name for name in ("guanfacine", "memantine", "metformin", "pioglitazone", "riluzole", "terazosin", "verapamil")
 }}
 
 

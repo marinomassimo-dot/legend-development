@@ -1,6 +1,6 @@
 # Skills & agents — what this system can actually do
 
-The reasoning power of LEGEND does not live in one big prompt. It lives in **25 composable skills** and **5 reusable subagents** that call each other in a defined order, each with its own gate, its own output contract and — where it exists — its own runnable code.
+The reasoning power of LEGEND does not live in one big prompt. It lives in **26 composable skills** and **5 reusable subagents** that call each other in a defined order, each with its own gate, its own output contract and — where it exists — its own runnable code.
 
 This page is the catalogue. It exists because a skill is only useful if you can find it.
 
@@ -87,6 +87,7 @@ The dotted arrow is the point of the whole system: a batch does not only add kno
 
 | Skill | What it does | Status |
 |---|---|---|
+| [`legend-gene-compass`](.claude/skills/legend-gene-compass/SKILL.md) | Compare a genetic loss signature with drug perturbations. Separate movement toward untreated reference from reference drift, activity and toxicity. | **BUNDLED** |
 | [`legend-hypothesis-forge`](.claude/skills/legend-hypothesis-forge/SKILL.md) | The co-scientist loop: generate → critique → rank → evolve, producing scored candidate therapeutic hypotheses — as many mechanistically distinct ones as the explanatory space holds, each with a discriminating test — with a mandatory epistemic tag and a safety gate. Ships a knowledge-graph slice builder, [`kg_thin_slice.py`](.claude/skills/legend-hypothesis-forge/scripts/kg_thin_slice.py) (queries Monarch/DGIdb, so it needs network), and a [ranking rubric](.claude/skills/legend-hypothesis-forge/references/ranking_rubric.md). | IMPLEMENTED · online |
 | [`legend-safety-triage`](.claude/skills/legend-safety-triage/SKILL.md) | The BLOCK-1 gate for candidate molecules: ADMET prediction and drug-likeness/structural alerts, with blood–brain-barrier penetration treated as decisive for a CNS target. Predictions are hypotheses in silico, never validation. | EXTERNAL · ADMET-AI / medchem |
 | [`legend-aso-designer`](.claude/skills/legend-aso-designer/SKILL.md) | Splice-switching antisense triage: target accessibility (RNA structure, RBP occupancy, conservation), chemistry patterns, gapmer vs SSO — wired into splice-correction logic, not knockdown. Rationale support, never clinical design. | SPECIFIED |

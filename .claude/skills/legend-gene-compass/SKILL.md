@@ -1,0 +1,35 @@
+---
+name: legend-gene-compass
+description: Start a repurposing comparison from a defined genetic perturbation and its measured RNA signature. Use for inverse drug screens, testing genotype-dependent rescue or distinguishing gene normalization from generic activity, stress and loss of function.
+---
+
+# LEGEND Gene Compass
+
+Start with the genetic lesion and a functional question. A transcript can be compensatory. Specify which response must improve and which must be preserved before selecting a pathway or compound. Useful for comparing drugs with different targets or a parent, metabolite and class control.
+
+## Anchor the question
+
+1. Check the existing dossier, nearest comparison and strongest objection. In LEGEND use the [lookup route](../../../framework/manuals/scientific_graph.md#choose-the-lookup), existing data and [reading protocol](../../../framework/protocols/fulltext_read_receipt.md). Record the revision and prior exposure to the result. Mark any choices made after inspection.
+2. Freeze the reference and lesion (allele, cell type, developmental stage, organ and species), unit of replication, direction or acceptable band and the counterexample that would reverse a decision. Keep tissue surrogates, for example nasal RNA, separate. Check whether a comparator has the deficit before calling anything a rescue. Distinguish late intervention after a measured deficit from prevention.
+3. Build the signature without using the candidate response. Keep accession, contrast, abundance, exclusions, orthology, raw inputs or hashes, uncertainty and drop-one-unit stability. Report discordances by age and region. Counts from many nuclei in one pool still describe one pool. If composition could change the sign, recheck within cell classes and with matched depth or state.
+
+## Test directional transfer
+
+Use one assay stratum per comparison. Separate exact drug, salt, metabolite, formulation and class. Include free exposure when measured, duration, batch and vehicle. Rank neither unmeasured genes nor missing compounds as zero. For wild-type drug screens report opposition to the signature as a prediction. For another genotype verify baseline concordance and state the missing transfer step.
+
+With four arms use the [calculator](scripts/gene_compass.py) on a tab-separated table of already normalized log expression means, one row per gene, in this exact order. The loss column is an independent disease-minus-reference difference.
+
+    gene	loss	reference_vehicle	reference_drug	mutant_vehicle	mutant_drug
+    example	-1	5	3	3	3
+
+    python3 -B .claude/skills/legend-gene-compass/scripts/gene_compass.py means.tsv
+
+Output goes to stdout. Positive distance gain means closer to untreated reference. Check the crossing flag and reference drift. The example has a positive interaction and a closed treated gap entirely because the reference fell. Its distance gain is zero. Group means support descriptive contrasts. Use independent biological units and the actual design for inference.
+
+- Separate selection and evaluation samples if selecting on an abnormal baseline. With limited units report each split and withhold replication claims. Compare against abundance-matched control genes or shuffled directions under the same selection. Do not count dependent genes or overlapping splits as independent experiments.
+- Check other early response genes, metabolic and synaptic modules, stress and viability, and an adverse perturbation that produces the desired signature. Retain the unadjusted contrast too. A covariate changed by treatment can remove a real effect.
+- Compare preservation of evoked response and energy under matched work with spontaneous activity. A quiet culture, excessive firing or loss of one cell population can each counterfeit rescue. For a developmental claim separate retained function after the intervention from suppression of events.
+
+## Return a decision
+
+Give the measured lesion, drug direction, distance to reference, strongest rival, matched comparison, source locator and one disqualifying observation. Distinguish direct disease results, transfers, inference and unknowns. When inputs are insufficient, identify the missing measurement and stop that inference. No automatic score or promotion follows. Apply the project's existing scoring rubric only when requested. A worked [WWOX comparison](../../../disease-models/wwox/research/drug_repurposing/pioglitazone_20261215/README.md) includes splits and a drug-class control.
