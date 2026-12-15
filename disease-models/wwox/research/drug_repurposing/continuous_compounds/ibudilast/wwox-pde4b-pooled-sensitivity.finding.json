@@ -1,22 +1,22 @@
 {
-  "id": "wwox-pde4b-pooled-sensitivity",
-  "topics": [
-    "Microglia",
-    "Neuroinflammation",
-    "PDE4B"
-  ],
-  "related": [
-    "compound:ibudilast",
-    "compound:amlexanox",
-    "compound:roflumilast"
-  ],
-  "classification": "DATA",
-  "context": "GSE158684, juvenile mouse hippocampus, neuronal Wwox deletion. One pooled nuclear library per condition. This reuses the ibudilast observations.",
-  "endpoint": "Pde4b nuclear RNA per million UMIs by assigned cell class under alternate definitions and depth weighting.",
-  "finding": "GSE158684 PDE4B sensitivity across cell classes. Pde4b RNA was higher in the knockout microglial pool across seven readings, lower in the astrocyte pool across four. The amlexanox, ibudilast and roflumilast links are for comparison only.",
-  "limits": "One pool per arm. The strict microglial subset had 3 and 13 UMIs. Repeated readings are not biological replicates. No drug response, target activity, cAMP direction or efficacy established. The macrophage study is not the source of these counts.",
-  "source": "glial_feedback_and_disposition_20261127.md",
-  "source_blob": "6a2e441651f4ead757ed29c53e5637858cb96c52",
-  "line": 46,
-  "reading_depth": "dataset_only"
+ "id": "wwox-pde4b-pooled-sensitivity",
+ "topics": [
+  "Microglia",
+  "Neuroinflammation",
+  "PDE4B"
+ ],
+ "related": [
+  "compound:ibudilast",
+  "compound:amlexanox",
+  "compound:roflumilast"
+ ],
+ "classification": "DATA",
+ "context": "GSE158684, juvenile mouse hippocampus, neuronal Wwox deletion. One pooled nuclear library per condition. This reuses the ibudilast observations.",
+ "endpoint": "Pde4b nuclear RNA per million UMIs by assigned cell class under alternate definitions and depth weighting.",
+ "finding": "GSE158684 PDE4B sensitivity across cell classes. Pde4b RNA was higher in the knockout microglial pool across seven readings, lower in the astrocyte pool across four. The amlexanox, ibudilast and roflumilast links are for comparison only.",
+ "limits": "One pool per arm. The strict microglial subset had 3 and 13 UMIs. Repeated readings are not biological replicates. No drug response, target activity, cAMP direction or efficacy established. The macrophage study is not the source of these counts. Without Olig2- or Sox10-positive nuclei the knockout count falls from 68 to 42 UMI (depth-balanced 152 to 114 per million); five such nuclei carry 26 of the 68; the direction holds, the magnitude is filter-dependent.",
+ "source": "glial_feedback_and_disposition_20261127.md",
+ "source_blob": "c96e534b0a3ff3a1fc1055a6a9d76b98919a109f",
+ "line": 46,
+ "reading_depth": "dataset_only"
 }
