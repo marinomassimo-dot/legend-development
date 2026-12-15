@@ -19,6 +19,16 @@ Science and SCI_CODEX can start with a question and a subset of relevant finding
 
 The overview groups records by domain terms in their titles or by record type. Open a line between groups to see the registered relationships and their sources. Selecting a node opens its neighborhood. Select **+** on a neighbor to expand a branch while keeping the current anchor. Open branches persist when you change grouping or return to the overview. **Find related mentions** searches titles, targets, recorded contexts, and outcomes beyond the immediate neighborhood. A text match is a discovery aid with a source link. Registered relationships are displayed separately. Bookmarks persist during the visit. Outcome direction comes from structured fields. Directed cycles can include documentary references.
 
+## Publish a classified finding
+
+The scientist or ADV closing a WWOX question records the finding with the reviewed source in the same change. This includes negative results, corrections and hypotheses. Apply the usual publication and scientific checks. Keep confidential work in the private review channel. Preserve the underlying registers and reading receipts.
+
+1. For a public note under `disease-models/wwox/research/`, put its repository path in the portfolio's semicolon-separated `sources` field where applicable. A uniquely resolved Markdown path creates a citation link. If classification is pending, the private curator receives the note for review.
+2. Once classified, add one `*.finding.json` per result beside the Markdown note. Follow [the microglia example](../../disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/wu_ich_20261215/microglia.finding.json). Keep the ID stable. Give the source filename, exact Git blob from `git hash-object <note>`, line, context, endpoint, finding, limits and topics. Reuse existing topic labels. Include a portfolio ID and a PMID only when applicable. Write the PMID explicitly in the source. Optional `related` IDs link to existing questions for navigation only.
+3. Choose `DATA`, `INFERENCE`, `HYPOTHESIS` or `EXPANSION`. Preserve the documented reading depth (`dataset_only`, `abstract_only`, `queried_not_full_read`, `partial_fulltext_read`, `complete_fulltext_read`). A reanalysis remains distinct from study passages. No automatic causal claim, ranking or evidence upgrade follows.
+4. After committing, check the exact finding and topic with `python3 -B framework/scripts/scientific_graph.py open finding:<id>` and `open topic:<slug>`. Publication on main rebuilds the public Atlas. Verify the revision and the finding in `legend_map` and, for studies, the separate `derived_findings` in `legend_evidence`.
+5. On a source edit the old finding disappears from the rebuilt graph. Recheck the conclusion, limitations, line and blob before renewing it. Remove a withdrawn record. The private refresh records gaps in `status.json` under `finding_review`. Daily review prioritizes changed and unclassified portfolio sources in bounded batches. Reviewers flag missing or withdrawn files separately. The responsible scientist decides which classifications to publish.
+
 ## Local map
 
 The server supplies an updated view on reload. The standalone HTML works offline for search, records, and internal relationships. Links to GitHub and PubMed require network access.

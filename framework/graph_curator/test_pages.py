@@ -14,7 +14,7 @@ from types import SimpleNamespace
 from agent_access import Atlas
 from compound_page import compound_page
 from map_assets import bucket, publish as publish_map, record as map_record
-from pages import index_sources, write_json
+from pages import index_sources, write_json, evidence_files
 from rank_history import collect
 from paper_page import locate, page as paper_page, summarize
 from published_inputs import RANK_ENGLISH, RANK_FIELDS, RANK_TEXT_FIELDS, english_ranking
@@ -22,6 +22,25 @@ from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def test_analysis_is_never_a_study_passage(self):
+        paper = dict(id="PMID:12345678", kind="bibliographic reference", details={})
+        node = dict(id="finding:test", kind="classified finding", path="result.md", line=4,
+                    label="RNA <control>", details=dict(epistemic_status="EXPANSION", context="tissue",
+                    target_id="Glia", evidence_scope="No causal claim", endpoint="RNA"))
+        graph = dict(commit="123", nodes={n["id"]: n for n in (paper, node)},
+                     edges=[(node["id"], paper["id"], "analysis linked to study", "", "")])
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp)
+            for kind in ("bibliographic reference", "paper evidence"):
+                paper["kind"] = kind
+                evidence_files(out, graph)
+                card = json.loads((out / "fonti/PMID12345678.json").read_text())
+                self.assertEqual(card["locators_total"], 0)
+                self.assertEqual(card["derived_findings"][0]["id"], "finding:test")
+                display = (out / card["page"]).read_text()
+                self.assertIn("RNA &lt;control&gt;", display)
+                self.assertIn("No causal claim", display)
+
     def test_rank_translation_matches_source_text_and_preserves_scores(self):
         def read_row(raw):
             return next(csv.DictReader(io.StringIO(raw.decode()), delimiter="\t"))

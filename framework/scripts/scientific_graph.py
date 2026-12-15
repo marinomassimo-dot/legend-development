@@ -53,7 +53,8 @@ def graph_at(root, rev):
         signature.update((HERE / name).read_bytes())
     # Tool availability depends on the tracked filenames as well as the scientific blobs.
     for path, oid in files.items():
-        if source.selected(path) or source.TOOL.fullmatch(path):
+        if (source.selected(path) or source.TOOL.fullmatch(path)
+                or path.startswith(source.RESEARCH) and path.endswith(".md")):
             signature.update((path + "\0" + oid + "\n").encode())
     cache = root / "files/scientific_graph_cache" / (signature.hexdigest() + ".json.gz")
     try:

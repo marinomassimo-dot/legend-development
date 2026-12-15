@@ -53,6 +53,20 @@ class CuratorTest(unittest.TestCase):
     def scan(self, extra=()):
         return update(self.db, self.root, "HEAD", extra)
 
+    def test_priority_once_per_version(self):
+        path = "source.md"
+        (self.root / path).write_text("unclassified result " * 12)
+        subprocess.run(["git", "add", path], cwd=self.root, check=True)
+        subprocess.run(["git", "-c", "user.name=Test", "-c", "user.email=test@example.invalid",
+                        "commit", "-qm", "source"], cwd=self.root, check=True)
+        self.scan()
+        queue = {path: "Check source"}
+        first = sample(self.db, self.files, finding_review=queue)[0]
+        self.assertEqual(first["review_reason"], "Check source")
+        (self.files / "test.json").write_text(json.dumps({"reviewed": [first["key"]]}))
+        again = sample(self.db, self.files, finding_review=queue)
+        self.assertNotIn(first["key"], [row["key"] for row in again])
+
     def test_english_annotation_preserves_node_ids_and_source_version(self):
         annotation = dict(
             scope="SCI_CODEX",

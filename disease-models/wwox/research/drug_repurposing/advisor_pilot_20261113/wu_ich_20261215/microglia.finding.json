@@ -1,0 +1,16 @@
+{
+  "id": "wu-ich-microglia",
+  "source": "NOTE_ADV_WU_ICH_20261215.md",
+  "source_blob": "6e36c1a44b494a2495ef8f1b83133ecc18b8d688",
+  "line": 13,
+  "pmid": "43173287",
+  "portfolio": "RP-066",
+  "topics": ["Microglia", "Neuroinflammation", "Acute brain injury"],
+  "related": ["chain:glia:n1"],
+  "classification": "EXPANSION",
+  "reading_depth": "partial_fulltext_read",
+  "context": "GSE266873, human peri-haematoma microglia after intracerebral haemorrhage. Different donors at 12 and 26–32 hours, three per group.",
+  "endpoint": "WWOX RNA per million UMI, equal weight per donor",
+  "finding": "In these samples, mean microglial WWOX RNA was higher at 26–32 h than at 12 h after intracerebral haemorrhage (2.24-fold, exact two-sided P = 0.20).",
+  "limits": "Exploratory reanalysis. Accounting for cell composition and other long genes reduces the ratio to about 1.59 (P = 0.50). One sensitivity analysis changes direction on donor omission. No peripheral confirmation. No WOREE model, causal direction or functional recovery shown."
+}

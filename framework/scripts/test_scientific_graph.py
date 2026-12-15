@@ -11,6 +11,48 @@ import scientific_graph_sources as src
 
 
 class ScientistGraphTest(unittest.TestCase):
+    def test_versioned_finding(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def commit():
+                subprocess.run(["git", "add", src.RESEARCH], cwd=root, check=True)
+                subprocess.run(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid",
+                                "commit", "-qm", "test"], cwd=root, check=True)
+                return atlas.graph_at(root, "HEAD")
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            rp = root / src.PORTFOLIO
+            rp.parent.mkdir(parents=True)
+            note = rp.parent / "result.md"
+            path = note.relative_to(root).as_posix()
+            rp.write_text("id\ttheme\topportunity\tstatus\tsources\nRP-001\tglia\ttest\topen\tresult.md\n")
+            note.write_text("PMID 12345678")
+            g = commit()
+            self.assertIn(path, g["finding_review"])
+            self.assertTrue(any(e[2] == "lists source" for e in g["edges"]))
+            classification = note.with_suffix(".finding.json")
+            data = dict(id="test", pmid="12345678", portfolio="RP-001", source=note.name,
+                        classification="EXPANSION", reading_depth="dataset_only", line=1,
+                        topics=["Glia"], finding="test", limits="exploratory", endpoint="RNA", context="sample")
+            def classify():
+                data["source_blob"] = subprocess.check_output(
+                    ["git", "hash-object", str(note)], cwd=root, text=True).strip()
+                classification.write_text(json.dumps(data))
+                return commit()
+            g = classify()
+            self.assertFalse(g["finding_review"])
+            self.assertEqual(g["nodes"]["PMID:12345678"]["kind"], "bibliographic reference")
+            self.assertEqual(g["nodes"]["finding:test"]["details"]["evidence_scope"], "exploratory")
+            self.assertTrue(any(e[:2] == ("finding:test", "topic:glia") for e in g["edges"]))
+            note.write_text("revised PMID 12345678")
+            g = commit()
+            self.assertIn(path, g["finding_review"])
+            self.assertNotIn("finding:test", g["nodes"])
+            self.assertIn("finding:test", classify()["nodes"])
+            data["pmid"] = "99999999"
+            self.assertNotIn("finding:test", classify()["nodes"])
+            classification.unlink()
+            self.assertIn(path, commit()["finding_review"])
+
     def test_immutable_revision_and_diffs(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

@@ -72,6 +72,7 @@ Three facts bind before you have finished reading anything else:
 | Persistent opportunities for ADV and the sessions, with source and mandate links | [Living Research Portfolio](disease-models/wwox/research/drug_repurposing/research_portfolio.tsv) · `python3 framework/scripts/strategic_advisor.py portfolio` |
 | **MEETING** — six-hour or significant-event team alignment; priority-ordered pending work and prospects, actual participant replies, strategic and operational decisions | [cross-session transport §13](framework/protocols/cross_session_transport.md#13--meeting) · `strategic_advisor.py meeting --campaign <DIR>` |
 | Orienting a WWOX discovery session, following a compound to its evidence or resuming after handoff | [Scientific graph](framework/manuals/scientific_graph.md) |
+| Classifying a new WWOX finding (including negative results and transferred hypotheses) | [Publish a classified finding](framework/manuals/scientific_graph.md#publish-a-classified-finding) with its source or route it to the curator before closing |
 | The disease-level model | [`disease-models/wwox/registries/working_model_current.md`](disease-models/wwox/registries/working_model_current.md) |
 
 ### The multi-agent laboratory

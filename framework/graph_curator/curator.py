@@ -153,6 +153,7 @@ def refresh(args, out):
                 "select count(*) from directed"
             ).fetchone()[0],
             "scientific_inputs": graph["coverage"],
+            "finding_review": graph.pop("finding_review", {}),
             "unresolved_scientific": graph["unresolved"],
             "working": graph.get("working", {}),
             "registered_sources": db.execute(

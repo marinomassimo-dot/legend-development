@@ -55,8 +55,19 @@ def summarize(rows):
     }
 
 
-def page(number, rows, url):
+def page(number, rows, url, derived=()):
     e = escape
+    findings = ""
+    if derived:
+        findings = "<h2>LEGEND analyses</h2><p>These findings come from separate analyses by LEGEND.</p>"
+        for result in derived:
+            findings += (
+                f'<article><p><strong>{e(result["epistemic_status"])}</strong> · {e(result["target_id"])}</p>'
+                f'<p>{e(result["context"])} {e(result["endpoint"])}</p>'
+                f'<p>{e(result["finding"])}</p><p>{e(result["evidence_scope"])}</p>'
+                f'<a href="{e(result["source"])}">Read the analysis</a> · '
+                f'<a href="../{e(result["record"])}">Open the graph</a></article>'
+            )
     groups = {}
     for row in rows:
         groups.setdefault(row["surface"], []).append(row)
@@ -102,7 +113,7 @@ def page(number, rows, url):
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMID {e(number)} · LEGEND Atlas</title>
 <style>body{{max-width:860px;margin:2rem auto;padding:0 1rem;background:#f6f7f3;color:#172e28;font:16px/1.5 system-ui}}a{{color:#135e4b}}h1,h2{{font-family:Georgia,serif;font-weight:500}}summary{{cursor:pointer;font-weight:600}}details{{padding:.75rem;background:white;border:1px solid #c3d5cb;margin:.5rem 0;border-radius:4px}}li{{padding:.5rem 0;overflow-wrap:anywhere}}li p{{margin:.25rem 0}}li:target{{background:#e2eee7;outline:2px solid #135e4b}}</style>
 <a href="../">LEGEND Atlas</a><main><h1>Study PMID {e(number)}</h1><p><a href="{e(url)}">Open the study on PubMed</a> · <a href="../atlante-wwox.html#PMID%3A{e(number)}">Open the graph node</a></p>
-<h2>Recorded passages ({len(rows)})</h2><p>{counts}</p><p>The status reflects how the lab recorded the passage. Consult the cited model, conditions, and panel to establish the experimental result.</p>{"".join(parts)}</main>
+{findings}<h2>Recorded passages ({len(rows)})</h2><p>{counts}</p><p>The status reflects how the lab recorded the passage. Consult the cited model, conditions, and panel to establish the experimental result.</p>{"".join(parts)}</main>
 <script>
 function showLocator() {{
   const row = document.getElementById(location.hash.slice(1).replace(/%3a/ig, ":"));
