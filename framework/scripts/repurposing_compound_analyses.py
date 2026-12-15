@@ -404,8 +404,9 @@ def cortical_rna_detail(profile: dict) -> str:
     comparisons = profile.get("active_comparisons", {})
     if len(comparisons) == 3 and not any(comparisons.values()):
         status += " The selective pattern did not hold against other drugs with similar RNA profiles."
-    return (f'<p><strong>Mouse cortical RNA</strong> · {escape(profile["form"])} '
-            f'({profile["nominal_uM"]:g} µM, 8 h). {changes} in log2(1 + CPM) versus the median of nine vehicles. '
+    # 2026-12-15 (ADV, concentration series): the screen's nominal concentration and exposure time are NOT printed on a card; they stay in the deposit tables of the screen folder.
+    # The Codex-loop generator must not add them back: the shareable text carries no concentration of any drug (gate CONCENTRATION_FIGURE).
+    return (f'<p><strong>Mouse cortical RNA</strong> · {escape(profile["form"])}. {changes} in log2(1 + CPM) versus the median of nine vehicles. '
             f'{status} One library in a culture without WWOX loss. Energy, firing and functional rescue were unmeasured. '
             f'<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc={profile["gsm"]}">{profile["gsm"]}</a> · '
             f'<a href="{REPOSITORY}{DATA_PATH}{RNA_SCREEN}/README.md">RNA screen and limitations</a></p>')

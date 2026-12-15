@@ -69,6 +69,29 @@ class CompoundAnalyses(unittest.TestCase):
         au.link_checks(f'<html><body><a href="{analyses.REPOSITORY}{analyses.DATA_PATH}arc_egr1_screen_20261214/extension13/private.md">x</a></body></html>', report)
         self.assertIn("link-host-not-public-reference", [v["kind"] for v in report.violations])    # an unrelated path in the same folder stays refused
 
+    def test_no_card_prints_a_concentration_in_the_cortical_or_context_rna_detail(self):
+        """2026-12-15: 29 cards printed the screen's nominal concentration and time ("Mouse cortical RNA"); the gate counted 39 CONCENTRATION_FIGURE matches instead of the earlier 10.
+        Every rendered card with cortical_rna or rna_context is passed through the gate's own pattern; the screen's data table keeps its values (source deposit, not card text)."""
+        import importlib.util
+        root = Path(__file__).resolve().parents[2]
+        spec = importlib.util.spec_from_file_location("gate_for_concentration", root / "scripts" / "public_release_gate.py")
+        import sys
+        gate = importlib.util.module_from_spec(spec); sys.modules[spec.name] = gate; spec.loader.exec_module(gate)
+        cards = analyses.load_cards(root / analyses.DATA_PATH)
+        checked = 0
+        for slug, card in cards.items():
+            if not (card.get("cortical_rna") or card.get("rna_context")):
+                continue
+            text = gate.visible_text(analyses.render_card(slug, card, "Test", set()))
+            if card.get("cortical_rna"):
+                self.assertIn("Mouse cortical RNA", text, slug)
+            checked += 1
+            start = text.find("Mouse cortical RNA")
+            detail = text[start:text.find("RNA screen and limitations", start)] if start >= 0 else ""
+            self.assertEqual(gate.CONCENTRATION_FIGURE.findall(detail), [], slug)
+            self.assertFalse(re.search(r"\bµM\b|\b8 h\b", detail), slug)
+        self.assertGreaterEqual(checked, 20)
+
     def test_cortical_screen_rejects_duplicate_drug_profiles(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
