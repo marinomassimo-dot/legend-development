@@ -190,7 +190,10 @@ def report(context, endpoint=None, requested=(), effects=None, model="none", fun
                        endpoint=endpoint or "both", basis="RNA", consequence="NA", rival="NA",
                        deciding_measure="Resolve cell, stage and functional direction", sources="NA")
             if c:
-                row.update({k: v for k, v in c.items() if k not in ("contexts", "genes")})
+                # Only export fixed fields. Optional warnings belong to assessment.
+                for field in ("module", "role", "severity", "endpoint", "basis", "consequence",
+                              "rival", "deciding_measure", "sources"):
+                    row[field] = c[field]
             row["assessment"] = interpretation(row["role"], sign, loss, obs)
             if c and c.get("caution"):
                 row["assessment"] += "|" + c["caution"]

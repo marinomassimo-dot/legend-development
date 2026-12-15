@@ -85,6 +85,19 @@ class DirectionTest(unittest.TestCase):
         for word in ("crosses_reference", "unchanged_distance", "aggregate_only"):
             self.assertIn(word, flags)
 
+    def test_mixed_report_schema_and_complete_export(self):
+        import direction
+        for context in direction.CONTEXTS:
+            flags = ["--pioglitazone"] if context in ("ctx", "hip") else []
+            rows = self.run_reader("--context", context, *flags)
+            self.assertEqual(len({r["gene"] for r in rows}),107)
+            self.assertTrue(all(None not in r and "caution" not in r for r in rows))
+            self.assertTrue(any("sparse_cell_source" in r["assessment"] for r in rows))
+            for goal in ("seizures","development"):
+                for r in self.run_reader("--context", context, *flags, "--endpoint", goal):
+                    self.assertEqual(set(r), set(rows[0]))
+                    self.assertNotIn(None, r.values())
+
     def test_strong_tissue_hits_do_not_get_functional_credit(self):
         rows = self.run_reader("--context", "ctx", "--endpoint", "seizures",
                                "--pioglitazone", "--genes", "HSPB6", "SETD7", "RAB7B", "GPNMB")

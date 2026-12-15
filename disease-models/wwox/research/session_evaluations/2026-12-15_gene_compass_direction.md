@@ -11,12 +11,12 @@
 
 ## Capability and correction
 
-[Direction guide](../../../../.claude/skills/legend-gene-compass/references/direction.md) and [regressions](../../../../.claude/skills/legend-gene-compass/scripts/test_gene_compass.py). A separate public-only review compared the 140 regional records, including 68 overlapping prior estimates. It exposed a rounding tie, an endpoint filter that could relabel out-of-scope genes, a potential compensation warning hidden by a baseline mismatch, and insufficient indication that aggregate inputs omit replication. All four were addressed and checked. Self-review corrected the count of selected secondary investigations beyond ARC to eleven. The analytical and skill-package tests preserve the fixes. A subsequent review of all five hits at the higher threshold added three selected genes, six more regional estimates and three more tables. Separate tests now cover 146 rows including 74 overlapping prior contrasts. A fresh run reproduced all fourteen final tables byte for byte. The earlier review covers the original 140 only. No assay-specific effect or eligibility is derived from these checks.
+[Direction guide](../../../../.claude/skills/legend-gene-compass/references/direction.md) and [regressions](../../../../.claude/skills/legend-gene-compass/scripts/test_gene_compass.py). A separate public-only review compared the 140 regional records, including 68 overlapping prior estimates. It exposed a rounding tie, an endpoint filter that could relabel out-of-scope genes, a potential compensation warning hidden by a baseline mismatch, and insufficient indication that aggregate inputs omit replication. All four were addressed and checked. Self-review corrected the count of selected secondary investigations beyond ARC to eleven. The analytical and skill-package tests preserve the fixes. A subsequent review of all five hits at the higher threshold added three selected genes, six more regional estimates and three more tables. Separate tests now cover 146 rows including 74 overlapping prior contrasts. A fresh run reproduced all fourteen final tables byte for byte. The earlier review covers the original 140 only. A final mixed CLI export exposed an optional warning field that could break serialization when it occurred after a row without that field. The reader now uses a fixed record with warnings only in the assessment. The regression exercises full and goal-specific exports for each context. No assay-specific effect or eligibility is derived from these checks.
 
 ```
 ATTRIBUTION_CENSUS
-incidents: 5
-machine: 0   blind_auditor: 0   peer: 4   self: 1
+incidents: 6
+machine: 0   blind_auditor: 0   peer: 4   self: 2
 severity_high: 2   of which self: 0
 undetected_known: 0
 ```
