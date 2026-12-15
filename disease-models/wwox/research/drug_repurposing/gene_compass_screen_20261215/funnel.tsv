@@ -1,0 +1,7 @@
+route	unit	n	through_core	through_support	through_compensation	through_physiology	through_activity	through_stress	core_guarded	robust	robust_core
+inhibition	drug	218	5	3	1	1	0	0	0	0	0
+inhibition	vehicle	9	1	1	0	0	0	0	0	0	0
+axonal	drug	218	39	3	0	0	0	0	5	0	0
+axonal	vehicle	9	3	0	0	0	0	0	0	0	0
+plasticity	drug	218	13	6	1	1	1	1	1	0	0
+plasticity	vehicle	9	0	0	0	0	0	0	0	0	0

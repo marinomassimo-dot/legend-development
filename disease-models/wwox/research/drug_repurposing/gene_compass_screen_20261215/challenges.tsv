@@ -1,0 +1,672 @@
+compound	route	method	core_value	support_best	protected_min	below	fail	passes
+Pregabalin	inhibition	primary	0.26524	0.128282	-2.252065	HSPB6,NPTX2	support,compensation,physiology,activity	0
+Pregabalin	inhibition	ratio	0.238222	0.106482	-2.229406	HSPB6,NPTX2	core,support,compensation,physiology,activity	0
+Pregabalin	inhibition	omit_24	0.201437	0.14849	-1.944674	HSPB6,NPTX2	core,support,compensation,physiology,activity	0
+Pregabalin	inhibition	omit_36	0.184565	0.119672	-1.944674	HSPB6,NPTX2	core,support,compensation,physiology,activity	0
+Pregabalin	inhibition	omit_53	0.184565	0.119672	-1.944674	HSPB6,NPTX2	core,support,compensation,physiology,activity	0
+Pregabalin	inhibition	omit_64	0.184565	0.14849	-2.463776	HSPB6,NPTX2	core,support,compensation,physiology,activity	0
+Pregabalin	inhibition	omit_132	0.282112	0.13988	-2.463776	HSPB6,NPTX2	support,compensation,physiology,activity	0
+Pregabalin	inhibition	omit_168	0.282112	0.14849	-2.463776	HSPB6,NPTX2	support,compensation,physiology,activity	0
+Pregabalin	inhibition	omit_184	0.282112	0.14849	-2.156386	HSPB6,NPTX2	support,compensation,physiology,activity	0
+Pregabalin	inhibition	omit_190	0.184565	0.119672	-1.944674	HSPB6,NPTX2	core,support,compensation,physiology,activity	0
+Pregabalin	inhibition	omit_214	0.282112	0.119672	-2.463776	HSPB6,NPTX2	support,compensation,physiology,activity	0
+Pregabalin	inhibition	block	0.26524	0.111063	-2.675488	HSPB6,NPTX2,SLC2A4	support,compensation,physiology,activity	0
+Methocarbamol	axonal	primary	0.322042	-0.033266	-0.155623	NPTX2,NPY	support,compensation	0
+Methocarbamol	axonal	ratio	0.316194	-0.04994	-0.157955	NPY	support,compensation	0
+Methocarbamol	axonal	omit_24	0.302076	-0.035214	-0.167176	NPY	support,compensation,activity	0
+Methocarbamol	axonal	omit_36	0.389357	-0.035214	-0.167176	NPY	support,compensation,activity	0
+Methocarbamol	axonal	omit_53	0.450491	-0.035214	-0.167176	NPY	support,compensation,activity	0
+Methocarbamol	axonal	omit_64	0.450491	0.001362	-0.365478	NPTX2	support,compensation	0
+Methocarbamol	axonal	omit_132	0.201757	0.001362	-0.365478	NPTX2,NPY	core,support,compensation	0
+Methocarbamol	axonal	omit_168	0.201757	0.001362	-0.365478	NPTX2	core,support,compensation	0
+Methocarbamol	axonal	omit_184	0.291103	0.001362	-0.12624	-	support	0
+Methocarbamol	axonal	omit_190	0.450491	-0.035214	-0.137793	-	support,activity	0
+Methocarbamol	axonal	omit_214	0.301834	-0.000585	-0.365478	NPTX2	support,compensation	0
+Methocarbamol	axonal	block	0.532425	0.035991	-0.57719	NPTX2	support,compensation	0
+Sitagliptin Phosphate	plasticity	primary	0.275415	0.418223	-0.764322	NPTX2	compensation,physiology	0
+Sitagliptin Phosphate	plasticity	ratio	0.229477	0.369986	-0.782877	NPTX2	core,compensation,physiology	0
+Sitagliptin Phosphate	plasticity	omit_24	0.548866	0.420736	-0.456932	NPTX2	compensation,physiology	0
+Sitagliptin Phosphate	plasticity	omit_36	0.636353	0.344632	-0.456932	NPTX2	compensation	0
+Sitagliptin Phosphate	plasticity	omit_53	0.636353	0.342119	-0.456932	NPTX2	compensation	0
+Sitagliptin Phosphate	plasticity	omit_64	0.187928	0.420736	-0.976034	NPTX2	core,compensation,physiology,activity	0
+Sitagliptin Phosphate	plasticity	omit_132	0.187928	0.342119	-0.976034	NPTX2	core,compensation,physiology,activity	0
+Sitagliptin Phosphate	plasticity	omit_168	0.187928	0.420736	-0.976034	NPTX2	core,compensation,physiology,activity	0
+Sitagliptin Phosphate	plasticity	omit_184	0.55963	0.420736	-0.668643	NPTX2	compensation,physiology	0
+Sitagliptin Phosphate	plasticity	omit_190	0.636353	0.342119	-0.456932	NPTX2	compensation,physiology	0
+Sitagliptin Phosphate	plasticity	omit_214	0.187928	0.342119	-0.976034	NPTX2	core,compensation,physiology,activity	0
+Sitagliptin Phosphate	plasticity	block	-0.26706	0.54001	-1.918932	NPTX2	core,compensation,physiology,activity	0
+Tacrolimus	plasticity	primary	1.035567	0.311585	-0.33963	NPTX2	compensation,physiology	0
+Tacrolimus	plasticity	ratio	1.038532	0.304416	-0.309907	NPTX2	compensation,physiology,activity	0
+Tacrolimus	plasticity	omit_24	1.309018	0.314098	-0.099312	-	physiology,activity	0
+Tacrolimus	plasticity	omit_36	1.396505	0.237994	-0.099312	-	physiology,activity	0
+Tacrolimus	plasticity	omit_53	1.396505	0.235481	-0.099312	-	physiology,activity	0
+Tacrolimus	plasticity	omit_64	0.94808	0.314098	-0.551342	NPTX2	compensation,physiology	0
+Tacrolimus	plasticity	omit_132	0.94808	0.235481	-0.551342	NPTX2	compensation,physiology	0
+Tacrolimus	plasticity	omit_168	0.94808	0.314098	-0.551342	NPTX2	compensation,physiology	0
+Tacrolimus	plasticity	omit_184	1.396505	0.314098	-0.243952	NPTX2	compensation,physiology,activity	0
+Tacrolimus	plasticity	omit_190	1.396505	0.235481	-0.069929	-	physiology,activity	0
+Tacrolimus	plasticity	omit_214	0.94808	0.235481	-0.551342	NPTX2	compensation,physiology	0
+Tacrolimus	plasticity	block	0.493093	0.433372	-1.49424	NPTX2	compensation,physiology,activity	0
+Tadalafil	plasticity	primary	0.607848	0.213867	-0.105185	-	-	1
+Tadalafil	plasticity	ratio	0.600846	0.19861	-0.108593	-	core	0
+Tadalafil	plasticity	omit_24	0.881299	0.21638	-0.116738	-	activity	0
+Tadalafil	plasticity	omit_36	0.968786	0.140277	-0.116738	-	support,activity	0
+Tadalafil	plasticity	omit_53	0.968786	0.137764	-0.116738	-	support,activity	0
+Tadalafil	plasticity	omit_64	0.520361	0.21638	-0.104496	-	-	1
+Tadalafil	plasticity	omit_132	0.520361	0.137764	-0.116738	-	support	0
+Tadalafil	plasticity	omit_168	0.520361	0.21638	-0.104496	-	-	1
+Tadalafil	plasticity	omit_184	0.930557	0.21638	-0.075802	-	-	1
+Tadalafil	plasticity	omit_190	0.968786	0.137764	-0.087355	-	support,activity	0
+Tadalafil	plasticity	omit_214	0.520361	0.137764	-0.104496	-	support	0
+Tadalafil	plasticity	block	0.065373	0.335655	-1.047394	NPTX2	core,compensation,physiology,activity	0
+Theophylline	axonal	primary	0.556403	-0.562859	-0.161987	HSPB6	support,compensation,activity,stress	0
+Theophylline	axonal	ratio	0.631863	-0.501108	-0.127619	-	support,activity,stress	0
+Theophylline	axonal	omit_24	0.536438	-0.564806	-0.139243	-	support,activity,stress	0
+Theophylline	axonal	omit_36	0.645064	-0.564806	-0.205583	HSPB6,SLC2A4	support,compensation,activity,stress	0
+Theophylline	axonal	omit_53	0.68455	-0.564806	-0.205583	HSPB6,SLC2A4	support,compensation,activity,stress	0
+Theophylline	axonal	omit_64	0.68455	-0.52823	-0.139243	-	support,activity,stress	0
+Theophylline	axonal	omit_132	0.417831	-0.52823	-0.205583	HSPB6,SLC2A4	support,compensation,activity,stress	0
+Theophylline	axonal	omit_168	0.417831	-0.52823	-0.139243	-	support,activity,stress	0
+Theophylline	axonal	omit_184	0.507177	-0.52823	-0.139243	-	support,activity,stress	0
+Theophylline	axonal	omit_190	0.68455	-0.564806	-0.205583	HSPB6,SLC2A4	support,compensation,activity,stress	0
+Theophylline	axonal	omit_214	0.517908	-0.530177	-0.178359	HSPB6,SLC2A4	support,compensation,activity,stress	0
+Theophylline	axonal	block	0.210195	0.064256	-0.104679	-	core,support,activity,stress	0
+Rufinamide	axonal	primary	0.576073	-0.383737	-0.154415	SLC2A4	support,compensation	0
+Rufinamide	axonal	ratio	0.577114	-0.39821	-0.164617	SLC2A4	support,compensation	0
+Rufinamide	axonal	omit_24	0.553225	-0.385685	-0.127324	-	support	0
+Rufinamide	axonal	omit_36	0.611917	-0.385685	-0.296768	SLC2A4	support,compensation	0
+Rufinamide	axonal	omit_53	0.651333	-0.385685	-0.296768	SLC2A4	support,compensation	0
+Rufinamide	axonal	omit_64	0.651333	-0.349109	-0.103686	-	support	0
+Rufinamide	axonal	omit_132	0.43243	-0.349109	-0.296768	SLC2A4	support,compensation	0
+Rufinamide	axonal	omit_168	0.43243	-0.349109	-0.103686	-	support	0
+Rufinamide	axonal	omit_184	0.487307	-0.349109	-0.103686	-	support	0
+Rufinamide	axonal	omit_190	0.651333	-0.385685	-0.296768	SLC2A4	support,compensation	0
+Rufinamide	axonal	omit_214	0.498037	-0.351056	-0.246038	SLC2A4	support,compensation	0
+Rufinamide	axonal	block	0.190324	0.243378	-0.898462	NPTX2	core,compensation,activity	0
+Sulfamethoxazole	axonal	primary	0.965789	-0.567591	-0.164632	SLC2A4	support,compensation,activity	0
+Sulfamethoxazole	axonal	ratio	1.006174	-0.53974	-0.145304	-	support,activity	0
+Sulfamethoxazole	axonal	omit_24	0.945824	-0.569538	-0.14354	-	support,activity	0
+Sulfamethoxazole	axonal	omit_36	1.047076	-0.569538	-0.306985	SLC2A4	support,compensation,activity	0
+Sulfamethoxazole	axonal	omit_53	1.047076	-0.569538	-0.306985	SLC2A4	support,compensation,activity	0
+Sulfamethoxazole	axonal	omit_64	1.047076	-0.532962	-0.113902	-	support,activity	0
+Sulfamethoxazole	axonal	omit_132	0.817374	-0.532962	-0.306985	SLC2A4	support,compensation,activity	0
+Sulfamethoxazole	axonal	omit_168	0.817374	-0.532962	-0.113902	-	support,activity	0
+Sulfamethoxazole	axonal	omit_184	0.858737	-0.532962	-0.113902	-	support,activity	0
+Sulfamethoxazole	axonal	omit_190	1.047076	-0.569538	-0.306985	SLC2A4	support,compensation,activity	0
+Sulfamethoxazole	axonal	omit_214	0.869467	-0.534909	-0.256255	SLC2A4	support,compensation,activity	0
+Sulfamethoxazole	axonal	block	0.561754	0.059524	0.031984	-	support	0
+Valganciclovir·HCl	axonal	primary	0.495096	-0.460574	-0.068785	-	support	0
+Valganciclovir·HCl	axonal	ratio	0.52366	-0.443844	-0.056791	-	support	0
+Valganciclovir·HCl	axonal	omit_24	0.475131	-0.462522	-0.018055	-	support,activity	0
+Valganciclovir·HCl	axonal	omit_36	0.583543	-0.462522	-0.211137	SLC2A4	support,compensation,activity	0
+Valganciclovir·HCl	axonal	omit_53	0.583543	-0.462522	-0.211137	SLC2A4	support,compensation,activity	0
+Valganciclovir·HCl	axonal	omit_64	0.583543	-0.425945	-0.018055	-	support,activity	0
+Valganciclovir·HCl	axonal	omit_132	0.381397	-0.425945	-0.211137	SLC2A4	support,compensation,activity	0
+Valganciclovir·HCl	axonal	omit_168	0.381397	-0.425945	-0.018055	-	support,activity	0
+Valganciclovir·HCl	axonal	omit_184	0.470743	-0.425945	-0.018055	-	support	0
+Valganciclovir·HCl	axonal	omit_190	0.583543	-0.462522	-0.211137	SLC2A4	support,compensation,activity	0
+Valganciclovir·HCl	axonal	omit_214	0.481474	-0.427893	-0.160407	SLC2A4	support,compensation,activity	0
+Valganciclovir·HCl	axonal	block	0.203838	0.166541	-0.071596	-	core,activity	0
+Kaempferol	axonal	primary	0.333724	-0.413166	-0.261566	HSPB6	support,compensation,activity	0
+Kaempferol	axonal	ratio	0.353876	-0.404507	-0.276436	HSPB6	support,compensation,activity	0
+Kaempferol	axonal	omit_24	0.313759	-0.415113	-0.238822	HSPB6	support,compensation,activity	0
+Kaempferol	axonal	omit_36	0.382401	-0.415113	-0.277937	HSPB6,SLC2A4	support,compensation,activity	0
+Kaempferol	axonal	omit_53	0.462174	-0.415113	-0.255193	HSPB6,SLC2A4	support,compensation,activity	0
+Kaempferol	axonal	omit_64	0.462174	-0.378537	-0.238822	HSPB6	support,compensation,activity	0
+Kaempferol	axonal	omit_132	0.18531	-0.378537	-0.277937	HSPB6,SLC2A4	core,support,compensation,activity	0
+Kaempferol	axonal	omit_168	0.18531	-0.378537	-0.238822	HSPB6	core,support,compensation,activity	0
+Kaempferol	axonal	omit_184	0.258789	-0.378537	-0.238822	HSPB6	support,compensation,activity	0
+Kaempferol	axonal	omit_190	0.462174	-0.415113	-0.277937	HSPB6,SLC2A4	support,compensation,activity	0
+Kaempferol	axonal	omit_214	0.18531	-0.380485	-0.277937	HSPB6	core,support,compensation,activity	0
+Kaempferol	axonal	block	0.174765	0.213949	-0.358339	HSPB6,NPTX2	core,compensation	0
+Rosiglitazone	axonal	primary	0.757413	0.264029	-1.474475	NPTX2	compensation,physiology,activity,stress	0
+Rosiglitazone	axonal	ratio	0.741064	0.21144	-1.489126	NPTX2	compensation,physiology,activity	0
+Rosiglitazone	axonal	omit_24	0.746682	0.262081	-1.167084	NPTX2	compensation,physiology,activity	0
+Rosiglitazone	axonal	omit_36	0.746682	0.262081	-1.167084	NPTX2	compensation,physiology,activity	0
+Rosiglitazone	axonal	omit_53	0.846759	0.262081	-1.167084	NPTX2	compensation,physiology,activity	0
+Rosiglitazone	axonal	omit_64	0.846759	0.298657	-1.686186	NPTX2	compensation,physiology,activity	0
+Rosiglitazone	axonal	omit_132	0.746682	0.298657	-1.686186	NPTX2	compensation,physiology,activity	0
+Rosiglitazone	axonal	omit_168	0.746682	0.298657	-1.686186	NPTX2	compensation,physiology,activity,stress	0
+Rosiglitazone	axonal	omit_184	0.836028	0.298657	-1.378796	NPTX2	compensation,physiology,activity,stress	0
+Rosiglitazone	axonal	omit_190	0.846759	0.262081	-1.167084	NPTX2	compensation,physiology,activity	0
+Rosiglitazone	axonal	omit_214	0.797956	0.29671	-1.686186	NPTX2	compensation,physiology,activity	0
+Rosiglitazone	axonal	block	-0.179227	0.151746	-0.859694	NPTX2	core,compensation,physiology,activity	0
+Betaxolol·HCl	axonal	primary	0.764147	-0.019371	0.031746	-	support,physiology,stress	0
+Betaxolol·HCl	axonal	ratio	0.766124	-0.052517	0.035702	-	support,physiology,stress	0
+Betaxolol·HCl	axonal	omit_24	0.753416	-0.021319	0.069037	-	support,physiology,stress	0
+Betaxolol·HCl	axonal	omit_36	0.890204	-0.021319	0.069037	-	support,physiology,stress	0
+Betaxolol·HCl	axonal	omit_53	0.890204	-0.021319	0.069037	-	support,physiology,stress	0
+Betaxolol·HCl	axonal	omit_64	0.890204	0.015257	-0.179966	NPTX2	support,compensation,physiology,activity,stress	0
+Betaxolol·HCl	axonal	omit_132	0.753416	0.015257	-0.179966	NPTX2	support,compensation,physiology,activity,stress	0
+Betaxolol·HCl	axonal	omit_168	0.753416	0.015257	-0.179966	NPTX2	support,compensation,physiology,activity,stress	0
+Betaxolol·HCl	axonal	omit_184	0.842762	0.015257	0.109973	-	support,physiology,stress	0
+Betaxolol·HCl	axonal	omit_190	0.890204	-0.021319	0.09842	-	support,physiology,stress	0
+Betaxolol·HCl	axonal	omit_214	0.853492	0.01331	-0.179966	NPTX2	support,compensation,physiology,activity,stress	0
+Betaxolol·HCl	axonal	block	0.093087	-0.131654	-0.05852	-	core,support,activity,stress	0
+Pindolol	axonal	primary	0.731317	0.00821	-0.365054	NPTX2	support,compensation,physiology,activity,stress	0
+Pindolol	axonal	ratio	0.733722	-0.019915	-0.355836	NPTX2	support,compensation,physiology,activity,stress	0
+Pindolol	axonal	omit_24	0.708469	0.006262	-0.057664	-	support,physiology	0
+Pindolol	axonal	omit_36	0.806577	0.006262	-0.057664	-	support,physiology	0
+Pindolol	axonal	omit_53	0.806577	0.006262	-0.057664	-	support,physiology	0
+Pindolol	axonal	omit_64	0.806577	0.042839	-0.576766	NPTX2	support,compensation,physiology,activity,stress	0
+Pindolol	axonal	omit_132	0.708469	0.042839	-0.576766	NPTX2	support,compensation,physiology,activity,stress	0
+Pindolol	axonal	omit_168	0.708469	0.042839	-0.576766	NPTX2	support,compensation,physiology,activity,stress	0
+Pindolol	axonal	omit_184	0.783728	0.042839	-0.269375	NPTX2	support,compensation,physiology,activity,stress	0
+Pindolol	axonal	omit_190	0.806577	0.006262	-0.057664	-	support,physiology	0
+Pindolol	axonal	omit_214	0.708469	0.040891	-0.576766	NPTX2	support,compensation,physiology,activity	0
+Pindolol	axonal	block	-0.071243	-0.104073	-0.151762	SLC2A4	core,support,compensation	0
+Memantine·HCl	axonal	primary	0.541035	-0.258702	0.216938	-	support,stress	0
+Memantine·HCl	axonal	ratio	0.490558	-0.318614	0.169907	-	support,stress	0
+Memantine·HCl	axonal	omit_24	0.52107	-0.260649	0.205384	-	support	0
+Memantine·HCl	axonal	omit_36	0.581566	-0.260649	0.205384	-	support,stress	0
+Memantine·HCl	axonal	omit_53	0.648386	-0.260649	0.205384	-	support,stress	0
+Memantine·HCl	axonal	omit_64	0.648386	-0.224073	0.017264	-	support,stress	0
+Memantine·HCl	axonal	omit_132	0.39262	-0.224073	0.017264	-	support,stress	0
+Memantine·HCl	axonal	omit_168	0.39262	-0.224073	0.017264	-	support,stress	0
+Memantine·HCl	axonal	omit_184	0.449837	-0.224073	0.246321	-	support,stress	0
+Memantine·HCl	axonal	omit_190	0.648386	-0.260649	0.221827	-	support,stress	0
+Memantine·HCl	axonal	omit_214	0.460568	-0.22602	0.017264	-	support	0
+Memantine·HCl	axonal	block	-0.299838	-0.370985	-0.515976	HSPB6,SLC2A4	core,support,compensation	0
+Riluzole·HCl	axonal	primary	0.426104	0.073608	-1.076997	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	ratio	0.478737	0.093805	-1.018668	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	omit_24	0.415373	0.071661	-0.769607	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	omit_36	0.415373	0.071661	-0.769607	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	omit_53	0.51545	0.071661	-0.769607	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	omit_64	0.51545	0.108237	-1.288709	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	omit_132	0.415373	0.108237	-1.288709	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	omit_168	0.415373	0.108237	-1.288709	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	omit_184	0.465932	0.108237	-0.981319	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	omit_190	0.51545	0.071661	-0.769607	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	omit_214	0.51545	0.106289	-1.288709	NPTX2	support,compensation,physiology,activity	0
+Riluzole·HCl	axonal	block	-0.54714	-0.038675	-0.462217	NPTX2	core,support,compensation,physiology,activity	0
+Naltrexone·HCl	axonal	primary	0.618178	0.178751	-0.78735	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	ratio	0.59965	0.123228	-0.805677	NPTX2	support,compensation,physiology,activity	0
+Naltrexone·HCl	axonal	omit_24	0.595329	0.176804	-0.47996	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	omit_36	0.693437	0.176804	-0.47996	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	omit_53	0.693437	0.176804	-0.47996	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	omit_64	0.693437	0.21338	-0.999062	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	omit_132	0.595329	0.21338	-0.999062	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	omit_168	0.595329	0.21338	-0.999062	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	omit_184	0.670589	0.21338	-0.691672	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	omit_190	0.693437	0.176804	-0.47996	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	omit_214	0.595329	0.211433	-0.999062	NPTX2	compensation,physiology,activity	0
+Naltrexone·HCl	axonal	block	-0.176633	0.066468	-0.17257	NPTX2	core,support,compensation,physiology	0
+Zolmitriptan	axonal	primary	0.570038	-0.002315	0.103287	-	support,physiology,activity	0
+Zolmitriptan	axonal	ratio	0.592558	-0.005439	0.114762	-	support,physiology,activity	0
+Zolmitriptan	axonal	omit_24	0.54719	-0.004262	0.091733	-	support,physiology	0
+Zolmitriptan	axonal	omit_36	0.66471	-0.004262	0.091733	-	support,physiology	0
+Zolmitriptan	axonal	omit_53	0.66471	-0.004262	0.091733	-	support,physiology	0
+Zolmitriptan	axonal	omit_64	0.66471	0.032314	-0.09663	-	support,physiology,activity	0
+Zolmitriptan	axonal	omit_132	0.54719	0.032314	-0.09663	-	support,physiology,activity	0
+Zolmitriptan	axonal	omit_168	0.54719	0.032314	-0.09663	-	support,physiology,activity	0
+Zolmitriptan	axonal	omit_184	0.622449	0.032314	0.13267	-	support,physiology	0
+Zolmitriptan	axonal	omit_190	0.66471	-0.004262	0.121116	-	support,physiology	0
+Zolmitriptan	axonal	omit_214	0.54719	0.030367	-0.09663	-	support,physiology,activity	0
+Zolmitriptan	axonal	block	-0.052578	-0.114598	-0.14925	-	core,support,activity	0
+Aminophylline	axonal	primary	0.521252	-0.420875	-0.365007	SLC2A4	support,compensation,stress	0
+Aminophylline	axonal	ratio	0.48024	-0.471356	-0.397578	SLC2A4	support,compensation,physiology,stress	0
+Aminophylline	axonal	omit_24	0.480228	-0.422822	-0.314277	SLC2A4	support,compensation,stress	0
+Aminophylline	axonal	omit_36	0.480228	-0.422822	-0.50736	SLC2A4	support,compensation,stress	0
+Aminophylline	axonal	omit_53	0.547048	-0.422822	-0.50736	SLC2A4	support,compensation,stress	0
+Aminophylline	axonal	omit_64	0.547048	-0.386246	-0.314277	SLC2A4	support,compensation,physiology,stress	0
+Aminophylline	axonal	omit_132	0.372837	-0.386246	-0.50736	SLC2A4	support,compensation,physiology,stress	0
+Aminophylline	axonal	omit_168	0.372837	-0.386246	-0.314277	SLC2A4	support,compensation,physiology,stress	0
+Aminophylline	axonal	omit_184	0.397618	-0.386246	-0.314277	SLC2A4	support,compensation,physiology,stress	0
+Aminophylline	axonal	omit_190	0.547048	-0.422822	-0.50736	SLC2A4	support,compensation,stress	0
+Aminophylline	axonal	omit_214	0.408349	-0.388194	-0.45663	SLC2A4	support,compensation,stress	0
+Aminophylline	axonal	block	-0.352056	-0.533158	-0.949955	SLC2A4	core,support,compensation,activity,stress	0
+Imipramine·HCl	axonal	primary	0.365424	-0.314833	0.182492	-	support,physiology,activity	0
+Imipramine·HCl	axonal	ratio	0.410445	-0.281942	0.231133	-	support,activity	0
+Imipramine·HCl	axonal	omit_24	0.345458	-0.316781	0.170939	-	support,activity	0
+Imipramine·HCl	axonal	omit_36	0.481849	-0.316781	0.167225	-	support,activity	0
+Imipramine·HCl	axonal	omit_53	0.493873	-0.316781	0.167225	-	support,activity	0
+Imipramine·HCl	axonal	omit_64	0.493873	-0.280205	0.211875	-	support,physiology,activity	0
+Imipramine·HCl	axonal	omit_132	0.325509	-0.280205	0.167225	-	support,physiology,activity	0
+Imipramine·HCl	axonal	omit_168	0.325509	-0.280205	0.211875	-	support,physiology,activity	0
+Imipramine·HCl	axonal	omit_184	0.414855	-0.280205	0.211875	-	support,physiology,activity	0
+Imipramine·HCl	axonal	omit_190	0.493873	-0.316781	0.167225	-	support,activity	0
+Imipramine·HCl	axonal	omit_214	0.425585	-0.282152	0.211875	-	support,activity	0
+Imipramine·HCl	axonal	block	-0.355072	-0.427116	-0.275371	HSPB6,SLC2A4	core,support,compensation	0
+Clemastine Fumarate	axonal	primary	0.449646	-0.203589	0.250122	-	support,physiology	0
+Clemastine Fumarate	axonal	ratio	0.475744	-0.189054	0.279779	-	support,physiology,activity	0
+Clemastine Fumarate	axonal	omit_24	0.429681	-0.205536	0.238569	-	support,activity	0
+Clemastine Fumarate	axonal	omit_36	0.578096	-0.205536	0.238569	-	support,activity	0
+Clemastine Fumarate	axonal	omit_53	0.578096	-0.205536	0.238569	-	support,activity	0
+Clemastine Fumarate	axonal	omit_64	0.578096	-0.16896	0.279505	-	support,physiology	0
+Clemastine Fumarate	axonal	omit_132	0.323041	-0.16896	0.238569	-	support,physiology	0
+Clemastine Fumarate	axonal	omit_168	0.323041	-0.16896	0.279505	-	support,physiology	0
+Clemastine Fumarate	axonal	omit_184	0.412387	-0.16896	0.279505	-	support,physiology,activity	0
+Clemastine Fumarate	axonal	omit_190	0.578096	-0.205536	0.267952	-	support,activity	0
+Clemastine Fumarate	axonal	omit_214	0.423118	-0.170907	0.279505	-	support,physiology	0
+Clemastine Fumarate	axonal	block	-0.337288	-0.315872	-0.253967	HSPB6	core,support,compensation,activity	0
+Lovastatin	axonal	primary	0.71137	-0.2021	0.145293	-	support	0
+Lovastatin	axonal	ratio	0.691338	-0.232446	0.128811	-	support	0
+Lovastatin	axonal	omit_24	0.691404	-0.204047	0.13374	-	support,activity	0
+Lovastatin	axonal	omit_36	0.776074	-0.204047	0.13374	-	support,activity	0
+Lovastatin	axonal	omit_53	0.839819	-0.204047	0.13374	-	support,activity	0
+Lovastatin	axonal	omit_64	0.839819	-0.167471	0.174676	-	support	0
+Lovastatin	axonal	omit_132	0.608156	-0.167471	0.13374	-	support	0
+Lovastatin	axonal	omit_168	0.608156	-0.167471	0.174676	-	support	0
+Lovastatin	axonal	omit_184	0.697502	-0.167471	0.174676	-	support	0
+Lovastatin	axonal	omit_190	0.839819	-0.204047	0.163123	-	support,activity	0
+Lovastatin	axonal	omit_214	0.708233	-0.169418	0.174676	-	support	0
+Lovastatin	axonal	block	-0.19067	-0.314382	-0.072823	-	core,support,activity	0
+Sildenafil Citrate	axonal	primary	0.504225	0.124347	-0.003135	-	support,physiology,stress	0
+Sildenafil Citrate	axonal	ratio	0.501189	0.085315	-0.028176	-	support,physiology,stress	0
+Sildenafil Citrate	axonal	omit_24	0.493494	0.122399	-0.014689	-	support,physiology,stress	0
+Sildenafil Citrate	axonal	omit_36	0.493494	0.122399	-0.014689	-	support,physiology,stress	0
+Sildenafil Citrate	axonal	omit_53	0.593571	0.122399	-0.014689	-	support,physiology,stress	0
+Sildenafil Citrate	axonal	omit_64	0.593571	0.158976	-0.110877	-	physiology,activity,stress	0
+Sildenafil Citrate	axonal	omit_132	0.493494	0.158976	-0.110877	-	physiology,activity,stress	0
+Sildenafil Citrate	axonal	omit_168	0.493494	0.158976	-0.110877	-	physiology,activity,stress	0
+Sildenafil Citrate	axonal	omit_184	0.58284	0.158976	0.026248	-	physiology,stress	0
+Sildenafil Citrate	axonal	omit_190	0.593571	0.122399	0.014694	-	support,physiology,stress	0
+Sildenafil Citrate	axonal	omit_214	0.555222	0.157028	-0.110877	-	physiology,activity,stress	0
+Sildenafil Citrate	axonal	block	-0.294431	0.012064	-0.2063	HSPB6	core,support,compensation,stress	0
+Tizanidine·HCl	axonal	primary	0.760742	0.298152	-0.277231	NPTX2	compensation,physiology,activity	0
+Tizanidine·HCl	axonal	ratio	0.71526	0.210276	-0.328645	NPTX2	compensation,physiology,activity	0
+Tizanidine·HCl	axonal	omit_24	0.737893	0.296204	-0.018879	-	physiology,activity	0
+Tizanidine·HCl	axonal	omit_36	0.789603	0.296204	-0.018879	-	physiology,activity	0
+Tizanidine·HCl	axonal	omit_53	0.836001	0.296204	-0.018879	-	physiology,activity	0
+Tizanidine·HCl	axonal	omit_64	0.836001	0.33278	-0.488942	NPTX2	compensation,physiology,activity	0
+Tizanidine·HCl	axonal	omit_132	0.737893	0.33278	-0.488942	NPTX2	compensation,physiology,activity	0
+Tizanidine·HCl	axonal	omit_168	0.737893	0.33278	-0.488942	NPTX2	compensation,physiology,activity	0
+Tizanidine·HCl	axonal	omit_184	0.813152	0.33278	-0.181552	NPTX2	compensation,physiology,activity	0
+Tizanidine·HCl	axonal	omit_190	0.836001	0.296204	0.010504	-	physiology,activity	0
+Tizanidine·HCl	axonal	omit_214	0.737893	0.330833	-0.488942	NPTX2	compensation,physiology,activity	0
+Tizanidine·HCl	axonal	block	-0.129477	0.185869	-0.146436	-	core,physiology	0
+Metformin·HCl	axonal	primary	0.669555	0.086694	0.031927	-	support,physiology,activity	0
+Metformin·HCl	axonal	ratio	0.645669	0.029875	-0.011274	-	support,physiology,activity	0
+Metformin·HCl	axonal	omit_24	0.655257	0.084747	0.020373	-	support	0
+Metformin·HCl	axonal	omit_36	0.798005	0.084747	0.020373	-	support	0
+Metformin·HCl	axonal	omit_53	0.798005	0.084747	0.020373	-	support	0
+Metformin·HCl	axonal	omit_64	0.798005	0.121323	-0.031085	-	support,physiology,activity	0
+Metformin·HCl	axonal	omit_132	0.655257	0.121323	-0.031085	-	support,physiology,activity	0
+Metformin·HCl	axonal	omit_168	0.655257	0.121323	-0.031085	-	support,physiology,activity	0
+Metformin·HCl	axonal	omit_184	0.744603	0.121323	0.06131	-	support,physiology	0
+Metformin·HCl	axonal	omit_190	0.798005	0.084747	0.049756	-	support	0
+Metformin·HCl	axonal	omit_214	0.755333	0.119376	-0.031085	-	support,physiology,activity	0
+Metformin·HCl	axonal	block	-0.050695	-0.025588	-0.114325	-	core,support	0
+Dexamethasone	axonal	primary	0.433009	-0.21123	0.165371	-	support,physiology,activity,stress	0
+Dexamethasone	axonal	ratio	0.457409	-0.198351	0.193312	-	support,physiology,activity,stress	0
+Dexamethasone	axonal	omit_24	0.413044	-0.213178	0.153818	-	support,physiology,activity,stress	0
+Dexamethasone	axonal	omit_36	0.540071	-0.213178	0.153818	-	support,physiology,activity,stress	0
+Dexamethasone	axonal	omit_53	0.561459	-0.213178	0.153818	-	support,physiology,activity,stress	0
+Dexamethasone	axonal	omit_64	0.561459	-0.176602	0.194754	-	support,physiology,stress	0
+Dexamethasone	axonal	omit_132	0.390522	-0.176602	0.153818	-	support,physiology,stress	0
+Dexamethasone	axonal	omit_168	0.390522	-0.176602	0.194754	-	support,physiology,stress	0
+Dexamethasone	axonal	omit_184	0.479868	-0.176602	0.194754	-	support,physiology,activity,stress	0
+Dexamethasone	axonal	omit_190	0.561459	-0.213178	0.183201	-	support,physiology,activity,stress	0
+Dexamethasone	axonal	omit_214	0.490599	-0.178549	0.194754	-	support,physiology,stress	0
+Dexamethasone	axonal	block	-0.269807	-0.323513	0.026261	-	core,support,activity,stress	0
+Felodipine	axonal	primary	0.590526	0.109336	-0.639924	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	ratio	0.588269	0.074497	-0.637401	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	omit_24	0.567677	0.107388	-0.332534	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	omit_36	0.591965	0.107388	-0.332534	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	omit_53	0.665785	0.107388	-0.332534	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	omit_64	0.665785	0.143965	-0.851636	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	omit_132	0.567677	0.143965	-0.851636	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	omit_168	0.567677	0.143965	-0.851636	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	omit_184	0.619163	0.143965	-0.544246	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	omit_190	0.665785	0.107388	-0.332534	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	omit_214	0.567677	0.142017	-0.851636	NPTX2	support,compensation,physiology,activity,stress	0
+Felodipine	axonal	block	-0.314663	-0.002947	-0.155743	NPY	core,support,compensation,activity,stress	0
+Tranylcypromine Hemisulfate	axonal	primary	0.831741	-0.140021	0.07861	-	support	0
+Tranylcypromine Hemisulfate	axonal	ratio	0.796477	-0.185187	0.070055	-	support	0
+Tranylcypromine Hemisulfate	axonal	omit_24	0.805612	-0.141969	0.17804	-	support,activity	0
+Tranylcypromine Hemisulfate	axonal	omit_36	0.805612	-0.141969	0.082293	-	support,activity	0
+Tranylcypromine Hemisulfate	axonal	omit_53	0.872432	-0.141969	0.082293	-	support,activity	0
+Tranylcypromine Hemisulfate	axonal	omit_64	0.872432	-0.105392	-0.133102	-	support	0
+Tranylcypromine Hemisulfate	axonal	omit_132	0.683326	-0.105392	-0.133102	-	support	0
+Tranylcypromine Hemisulfate	axonal	omit_168	0.683326	-0.105392	-0.133102	-	support	0
+Tranylcypromine Hemisulfate	axonal	omit_184	0.717092	-0.105392	0.174288	-	support,activity	0
+Tranylcypromine Hemisulfate	axonal	omit_190	0.872432	-0.141969	0.082293	-	support,activity	0
+Tranylcypromine Hemisulfate	axonal	omit_214	0.727822	-0.10734	-0.133102	-	support	0
+Tranylcypromine Hemisulfate	axonal	block	-0.032583	-0.252304	-0.40913	HSPB6,SLC2A4	core,support,compensation,activity	0
+Ketoprofen	axonal	primary	0.440466	-0.119027	-0.031473	-	support,stress	0
+Ketoprofen	axonal	ratio	0.448159	-0.122427	0.003049	-	support,stress	0
+Ketoprofen	axonal	omit_24	0.420501	-0.120975	0.136571	-	support	0
+Ketoprofen	axonal	omit_36	0.562525	-0.120975	0.130726	-	support	0
+Ketoprofen	axonal	omit_53	0.568916	-0.120975	0.130726	-	support	0
+Ketoprofen	axonal	omit_64	0.568916	-0.084398	-0.243185	NPTX2	support,compensation,physiology,activity,stress	0
+Ketoprofen	axonal	omit_132	0.334957	-0.084398	-0.243185	NPTX2	support,compensation,physiology,activity,stress	0
+Ketoprofen	axonal	omit_168	0.334957	-0.084398	-0.243185	NPTX2	support,compensation,physiology,activity,stress	0
+Ketoprofen	axonal	omit_184	0.424303	-0.084398	0.064205	-	support,physiology,stress	0
+Ketoprofen	axonal	omit_190	0.568916	-0.120975	0.130726	-	support	0
+Ketoprofen	axonal	omit_214	0.435034	-0.086346	-0.243185	NPTX2	support,compensation,activity	0
+Ketoprofen	axonal	block	-0.325372	-0.23131	-0.314731	HSPB6,SLC2A4	core,support,compensation	0
+Meloxicam	axonal	primary	0.480551	-0.337392	0.307091	-	support,stress	0
+Meloxicam	axonal	ratio	0.480349	-0.337107	0.322123	-	support,stress	0
+Meloxicam	axonal	omit_24	0.413741	-0.33934	0.295537	-	support,activity,stress	0
+Meloxicam	axonal	omit_36	0.413741	-0.33934	0.295537	-	support,activity,stress	0
+Meloxicam	axonal	omit_53	0.480561	-0.33934	0.295537	-	support,activity,stress	0
+Meloxicam	axonal	omit_64	0.480561	-0.302763	0.277875	-	support,stress	0
+Meloxicam	axonal	omit_132	0.390803	-0.302763	0.277875	-	support,stress	0
+Meloxicam	axonal	omit_168	0.390803	-0.302763	0.277875	-	support,stress	0
+Meloxicam	axonal	omit_184	0.390803	-0.302763	0.336474	-	support,stress	0
+Meloxicam	axonal	omit_190	0.480561	-0.33934	0.32492	-	support,activity,stress	0
+Meloxicam	axonal	omit_214	0.390803	-0.304711	0.277875	-	support,stress	0
+Meloxicam	axonal	block	-0.402307	-0.449675	-0.112338	-	core,support,activity,stress	0
+Glyburide	axonal	primary	0.391663	-0.089895	0.067434	-	support	0
+Glyburide	axonal	ratio	0.454272	-0.039688	0.13345	-	support	0
+Glyburide	axonal	omit_24	0.368814	-0.091842	0.05588	-	support	0
+Glyburide	axonal	omit_36	0.466922	-0.091842	0.05588	-	support	0
+Glyburide	axonal	omit_53	0.466922	-0.091842	0.05588	-	support	0
+Glyburide	axonal	omit_64	0.466922	-0.055266	-0.112433	-	support,physiology	0
+Glyburide	axonal	omit_132	0.368814	-0.055266	-0.112433	-	support,physiology	0
+Glyburide	axonal	omit_168	0.368814	-0.055266	-0.112433	-	support,physiology	0
+Glyburide	axonal	omit_184	0.444073	-0.055266	0.096816	-	support,physiology	0
+Glyburide	axonal	omit_190	0.466922	-0.091842	0.085263	-	support	0
+Glyburide	axonal	omit_214	0.377181	-0.057213	-0.112433	-	support,physiology	0
+Glyburide	axonal	block	-0.187955	-0.202178	-0.713908	HSPB6,SLC2A4	core,support,compensation	0
+Celecoxib	axonal	primary	0.459848	0.068815	-1.297658	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	ratio	0.487454	0.072454	-1.256103	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	omit_24	0.436999	0.066868	-0.990268	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	omit_36	0.535107	0.066868	-0.990268	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	omit_53	0.535107	0.066868	-0.990268	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	omit_64	0.535107	0.103444	-1.50937	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	omit_132	0.436999	0.103444	-1.50937	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	omit_168	0.436999	0.103444	-1.50937	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	omit_184	0.512259	0.103444	-1.20198	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	omit_190	0.535107	0.066868	-0.990268	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	omit_214	0.436999	0.101496	-1.50937	NPTX2	support,compensation,physiology,activity	0
+Celecoxib	axonal	block	-0.32159	-0.043468	-0.73943	HSPB6,NPTX2	core,support,compensation,physiology	0
+Benzbromarone	plasticity	primary	0.977665	0.149981	-0.515529	HSPB6,NPY,SLC2A4	support,compensation,activity	0
+Benzbromarone	plasticity	ratio	1.029536	0.189385	-0.493154	HSPB6,NPY,SLC2A4	compensation,activity	0
+Benzbromarone	plasticity	omit_24	1.251116	0.175169	-0.464799	HSPB6,NPY,SLC2A4	compensation,activity	0
+Benzbromarone	plasticity	omit_36	1.336658	0.175169	-0.657881	HSPB6,NPY,SLC2A4	support,compensation,activity	0
+Benzbromarone	plasticity	omit_53	1.336658	0.175169	-0.657881	HSPB6,NPY,SLC2A4	support,compensation,activity	0
+Benzbromarone	plasticity	omit_64	0.873814	0.123558	-0.464799	HSPB6,NPTX2,NPY,SLC2A4	support,compensation	0
+Benzbromarone	plasticity	omit_132	0.873814	0.123558	-0.657881	HSPB6,NPTX2,NPY,SLC2A4	support,compensation	0
+Benzbromarone	plasticity	omit_168	0.873814	0.123558	-0.464799	HSPB6,NPTX2,NPY,SLC2A4	support,compensation	0
+Benzbromarone	plasticity	omit_184	1.135794	0.123558	-0.464799	HSPB6,NPY,SLC2A4	support,compensation,activity	0
+Benzbromarone	plasticity	omit_190	1.336658	0.175169	-0.657881	HSPB6,NPY,SLC2A4	support,compensation,activity	0
+Benzbromarone	plasticity	omit_214	0.873814	0.148746	-0.607151	HSPB6,NPTX2,NPY,SLC2A4	support,compensation	0
+PF-05416266-00	plasticity	primary	0.761064	-0.039512	-0.468747	NPTX2,SLC2A4	support,compensation	0
+PF-05416266-00	plasticity	ratio	0.782794	-0.029444	-0.420461	NPTX2,SLC2A4	support,compensation	0
+PF-05416266-00	plasticity	omit_24	1.034514	-0.014325	-0.161357	NPTX2,SLC2A4	support,compensation	0
+PF-05416266-00	plasticity	omit_36	1.122001	-0.014325	-0.344719	NPTX2,SLC2A4	support,compensation	0
+PF-05416266-00	plasticity	omit_53	1.122001	-0.014325	-0.344719	NPTX2,SLC2A4	support,compensation	0
+PF-05416266-00	plasticity	omit_64	0.663311	-0.065936	-0.680459	NPTX2,SLC2A4	support,compensation	0
+PF-05416266-00	plasticity	omit_132	0.663311	-0.065936	-0.680459	NPTX2,SLC2A4	support,compensation,physiology	0
+PF-05416266-00	plasticity	omit_168	0.663311	-0.065936	-0.680459	NPTX2,SLC2A4	support,compensation,physiology	0
+PF-05416266-00	plasticity	omit_184	0.925292	-0.065936	-0.373069	NPTX2,SLC2A4	support,compensation,physiology	0
+PF-05416266-00	plasticity	omit_190	1.122001	-0.014325	-0.344719	NPTX2,SLC2A4	support,compensation	0
+PF-05416266-00	plasticity	omit_214	0.663311	-0.040748	-0.680459	NPTX2,SLC2A4	support,compensation,physiology	0
+PF-04995274-00	plasticity	primary	1.565856	-0.000706	-0.286638	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	ratio	1.636947	0.05703	-0.24905	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	omit_24	1.839307	0.024481	-0.235908	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	omit_36	1.926794	0.024481	-0.42899	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	omit_53	1.926794	0.024481	-0.42899	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	omit_64	1.478369	-0.027129	-0.235908	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	omit_132	1.478369	-0.027129	-0.42899	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	omit_168	1.478369	-0.027129	-0.235908	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	omit_184	1.851717	-0.027129	-0.235908	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	omit_190	1.926794	0.024481	-0.42899	SLC2A4	support,compensation,activity	0
+PF-04995274-00	plasticity	omit_214	1.478369	-0.001942	-0.378261	SLC2A4	support,compensation,activity	0
+Ondansetron	plasticity	primary	0.435182	0.11186	-0.210811	SLC2A4	support,compensation	0
+Ondansetron	plasticity	ratio	0.464825	0.110084	-0.212195	SLC2A4	support,compensation	0
+Ondansetron	plasticity	omit_24	0.697162	0.114373	-0.160081	SLC2A4	support,compensation	0
+Ondansetron	plasticity	omit_36	0.697162	0.082465	-0.353164	SLC2A4	support,compensation	0
+Ondansetron	plasticity	omit_53	0.697162	0.082465	-0.353164	SLC2A4	support,compensation	0
+Ondansetron	plasticity	omit_64	0.234318	0.114373	-0.160081	SLC2A4	core,support,compensation	0
+Ondansetron	plasticity	omit_132	0.234318	0.035756	-0.353164	SLC2A4	core,support,compensation	0
+Ondansetron	plasticity	omit_168	0.234318	0.114373	-0.160081	SLC2A4	core,support,compensation	0
+Ondansetron	plasticity	omit_184	0.496299	0.114373	-0.160081	SLC2A4	support,compensation	0
+Ondansetron	plasticity	omit_190	0.697162	0.082465	-0.353164	SLC2A4	support,compensation	0
+Ondansetron	plasticity	omit_214	0.234318	0.056042	-0.302434	SLC2A4	core,support,compensation	0
+Ethosuximide	plasticity	primary	0.747063	0.230684	-0.24954	NPY,SLC2A4	compensation,activity	0
+Ethosuximide	plasticity	ratio	0.771373	0.243373	-0.241527	NPY,SLC2A4	compensation,activity	0
+Ethosuximide	plasticity	omit_24	1.020514	0.255872	-0.209685	NPY,SLC2A4	compensation,activity	0
+Ethosuximide	plasticity	omit_36	1.035999	0.255872	-0.391892	NPY,SLC2A4	compensation,activity	0
+Ethosuximide	plasticity	omit_53	1.035999	0.255872	-0.391892	NPY,SLC2A4	compensation,activity	0
+Ethosuximide	plasticity	omit_64	0.573154	0.204261	-0.19881	NPY,SLC2A4	compensation	0
+Ethosuximide	plasticity	omit_132	0.573154	0.204261	-0.391892	NPY,SLC2A4	compensation	0
+Ethosuximide	plasticity	omit_168	0.573154	0.204261	-0.19881	NPY,SLC2A4	compensation	0
+Ethosuximide	plasticity	omit_184	0.835135	0.204261	-0.19881	NPY,SLC2A4	compensation,activity	0
+Ethosuximide	plasticity	omit_190	1.035999	0.255872	-0.391892	NPY,SLC2A4	compensation,activity	0
+Ethosuximide	plasticity	omit_214	0.573154	0.229449	-0.341162	NPY,SLC2A4	compensation	0
+Methsuximide	plasticity	primary	0.417403	0.190701	-0.336429	HSPB6,SLC2A4	compensation	0
+Methsuximide	plasticity	ratio	0.434219	0.196099	-0.333486	HSPB6,SLC2A4	compensation	0
+Methsuximide	plasticity	omit_24	0.690818	0.215888	-0.285699	HSPB6,SLC2A4	compensation	0
+Methsuximide	plasticity	omit_36	0.690818	0.215888	-0.478781	HSPB6,SLC2A4	compensation	0
+Methsuximide	plasticity	omit_53	0.690818	0.215888	-0.478781	HSPB6,SLC2A4	compensation	0
+Methsuximide	plasticity	omit_64	0.227974	0.164277	-0.285699	HSPB6,NPTX2,SLC2A4	core,compensation	0
+Methsuximide	plasticity	omit_132	0.227974	0.164277	-0.478781	HSPB6,NPTX2,SLC2A4	core,compensation	0
+Methsuximide	plasticity	omit_168	0.227974	0.164277	-0.285699	HSPB6,NPTX2,SLC2A4	core,compensation	0
+Methsuximide	plasticity	omit_184	0.489955	0.164277	-0.285699	HSPB6,SLC2A4	compensation	0
+Methsuximide	plasticity	omit_190	0.690818	0.215888	-0.478781	HSPB6,SLC2A4	compensation	0
+Methsuximide	plasticity	omit_214	0.227974	0.189465	-0.428051	HSPB6,NPTX2,SLC2A4	core,compensation	0
+Clofibrate	axonal	primary	0.292719	-0.398728	-0.613571	NPTX2	support,compensation,activity	0
+Clofibrate	axonal	ratio	0.29167	-0.435657	-0.613674	NPTX2,NPY	core,support,compensation,activity	0
+Clofibrate	axonal	omit_24	0.281988	-0.400676	-0.306181	NPTX2,NPY	support,compensation,activity	0
+Clofibrate	axonal	omit_36	0.33249	-0.400676	-0.306181	NPTX2,NPY	support,compensation,activity	0
+Clofibrate	axonal	omit_53	0.382065	-0.400676	-0.306181	NPTX2,NPY	support,compensation,activity	0
+Clofibrate	axonal	omit_64	0.382065	-0.3641	-0.825283	NPTX2	support,compensation	0
+Clofibrate	axonal	omit_132	0.234382	-0.3641	-0.825283	NPTX2,NPY	core,support,compensation	0
+Clofibrate	axonal	omit_168	0.234382	-0.3641	-0.825283	NPTX2	core,support,compensation	0
+Clofibrate	axonal	omit_184	0.309641	-0.3641	-0.517893	NPTX2	support,compensation,activity	0
+Clofibrate	axonal	omit_190	0.382065	-0.400676	-0.306181	NPTX2	support,compensation,activity	0
+Clofibrate	axonal	omit_214	0.234382	-0.366047	-0.825283	NPTX2	core,support,compensation	0
+Ciprofibrate	axonal	primary	0.426098	-0.356222	-1.195242	NPTX2	support,compensation,stress	0
+Ciprofibrate	axonal	ratio	0.418012	-0.400294	-1.202303	NPTX2	core,support,compensation,physiology,stress	0
+Ciprofibrate	axonal	omit_24	0.415368	-0.35817	-0.887852	NPTX2	support,compensation,stress	0
+Ciprofibrate	axonal	omit_36	0.415368	-0.35817	-0.887852	NPTX2	support,compensation,stress	0
+Ciprofibrate	axonal	omit_53	0.515444	-0.35817	-0.887852	NPTX2	support,compensation,stress	0
+Ciprofibrate	axonal	omit_64	0.515444	-0.321594	-1.406954	NPTX2	support,compensation,physiology,activity,stress	0
+Ciprofibrate	axonal	omit_132	0.415368	-0.321594	-1.406954	NPTX2	support,compensation,physiology,activity,stress	0
+Ciprofibrate	axonal	omit_168	0.415368	-0.321594	-1.406954	NPTX2	support,compensation,physiology,activity,stress	0
+Ciprofibrate	axonal	omit_184	0.449914	-0.321594	-1.099564	NPTX2	support,compensation,physiology,stress	0
+Ciprofibrate	axonal	omit_190	0.515444	-0.35817	-0.887852	NPTX2	support,compensation,stress	0
+Ciprofibrate	axonal	omit_214	0.452774	-0.323541	-1.406954	NPTX2	support,compensation,activity,stress	0
+CP-448187	axonal	primary	0.475621	-0.37184	-0.245262	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	ratio	0.55043	-0.310181	-0.211948	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	omit_24	0.455655	-0.373787	-0.222518	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	omit_36	0.522871	-0.373787	-0.346263	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	omit_53	0.589691	-0.373787	-0.346263	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	omit_64	0.589691	-0.337211	-0.222518	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	omit_132	0.327206	-0.337211	-0.346263	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	omit_168	0.327206	-0.337211	-0.222518	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	omit_184	0.327206	-0.337211	-0.222518	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	omit_190	0.589691	-0.373787	-0.346263	HSPB6,SLC2A4	support,compensation,activity	0
+CP-448187	axonal	omit_214	0.327206	-0.339158	-0.295533	HSPB6,SLC2A4	support,compensation,activity	0
+CP-610927-01	axonal	primary	0.43815	-0.427714	-0.071318	-	support,activity	0
+CP-610927-01	axonal	ratio	0.442997	-0.43389	-0.075775	-	support,activity	0
+CP-610927-01	axonal	omit_24	0.418184	-0.429661	-0.020588	-	support,activity	0
+CP-610927-01	axonal	omit_36	0.462725	-0.429661	-0.21367	SLC2A4	support,compensation,activity	0
+CP-610927-01	axonal	omit_53	0.529545	-0.429661	-0.21367	SLC2A4	support,compensation,activity	0
+CP-610927-01	axonal	omit_64	0.529545	-0.393085	-0.152733	NPTX2	support,compensation	0
+CP-610927-01	axonal	omit_132	0.289735	-0.393085	-0.21367	NPTX2,SLC2A4	support,compensation	0
+CP-610927-01	axonal	omit_168	0.289735	-0.393085	-0.152733	NPTX2	support,compensation	0
+CP-610927-01	axonal	omit_184	0.289735	-0.393085	-0.020588	-	support,activity	0
+CP-610927-01	axonal	omit_190	0.529545	-0.429661	-0.21367	SLC2A4	support,compensation,activity	0
+CP-610927-01	axonal	omit_214	0.289735	-0.395033	-0.16294	NPTX2,SLC2A4	support,compensation	0
+Fexofenadine·HCl	inhibition	primary	0.250885	0.563008	-2.0789	NPTX2	compensation,physiology,activity,stress	0
+Fexofenadine·HCl	inhibition	ratio	0.18171	0.498869	-2.096531	NPTX2	core,support,compensation,physiology,activity,stress	0
+Fexofenadine·HCl	inhibition	omit_24	0.187082	0.583216	-1.77151	NPTX2	core,compensation,physiology,activity	0
+Fexofenadine·HCl	inhibition	omit_36	0.172309	0.554399	-1.77151	NPTX2	core,compensation,physiology,activity	0
+Fexofenadine·HCl	inhibition	omit_53	0.17021	0.554399	-1.77151	NPTX2	core,compensation,physiology,activity,stress	0
+Fexofenadine·HCl	inhibition	omit_64	0.17021	0.583216	-2.290612	NPTX2	core,compensation,physiology,activity,stress	0
+Fexofenadine·HCl	inhibition	omit_132	0.267756	0.574606	-2.290612	NPTX2	compensation,physiology,activity,stress	0
+Fexofenadine·HCl	inhibition	omit_168	0.267756	0.583216	-2.290612	NPTX2	compensation,physiology,activity,stress	0
+Fexofenadine·HCl	inhibition	omit_184	0.267756	0.583216	-1.983222	NPTX2	compensation,physiology,activity,stress	0
+Fexofenadine·HCl	inhibition	omit_190	0.17021	0.554399	-1.77151	NPTX2	core,compensation,physiology,activity,stress	0
+Fexofenadine·HCl	inhibition	omit_214	0.267756	0.554399	-2.290612	NPTX2	compensation,physiology,activity	0
+Fexofenadine·HCl	inhibition	block	-0.008739	0.563008	-0.101989	-	core,physiology,activity,stress	0
+Levothyroxine·Na	inhibition	primary	0.279169	0.504446	-2.19088	NPTX2	compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	ratio	0.212223	0.445252	-2.203625	NPTX2	core,compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	omit_24	0.221614	0.524654	-1.88349	NPTX2	core,compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	omit_36	0.221614	0.495836	-1.88349	NPTX2	core,compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	omit_53	0.221614	0.495836	-1.88349	NPTX2	core,compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	omit_64	0.237253	0.524654	-2.402592	NPTX2	core,compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	omit_132	0.294809	0.516044	-2.402592	NPTX2	compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	omit_168	0.294809	0.524654	-2.402592	NPTX2	compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	omit_184	0.294809	0.524654	-2.095202	NPTX2	compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	omit_190	0.221614	0.495836	-1.88349	NPTX2	core,compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	omit_214	0.294809	0.495836	-2.402592	NPTX2	compensation,physiology,activity	0
+Levothyroxine·Na	inhibition	block	0.082423	0.504446	-0.213969	NPTX2	core,compensation,physiology	0
+Letrozole	axonal	primary	1.078826	-0.068057	0.172706	-	support	0
+Letrozole	axonal	ratio	1.11336	-0.057455	0.198238	-	support	0
+Letrozole	axonal	omit_24	1.055977	-0.070005	0.161153	-	support	0
+Letrozole	axonal	omit_36	1.119318	-0.070005	0.161153	-	support	0
+Letrozole	axonal	omit_53	1.154085	-0.070005	0.161153	-	support	0
+Letrozole	axonal	omit_64	1.154085	-0.033428	0.202089	-	support,physiology	0
+Letrozole	axonal	omit_132	1.055977	-0.033428	0.161153	-	support,physiology	0
+Letrozole	axonal	omit_168	1.055977	-0.033428	0.202089	-	support,physiology	0
+Letrozole	axonal	omit_184	1.131236	-0.033428	0.202089	-	support,physiology	0
+Letrozole	axonal	omit_190	1.154085	-0.070005	0.190535	-	support	0
+Letrozole	axonal	omit_214	1.055977	-0.035376	0.202089	-	support	0
+Letrozole	axonal	block	1.164479	-0.292203	-0.130414	-	support,activity	0
+Famciclovir	axonal	primary	0.32975	-0.362762	0.156218	-	support,activity,stress	0
+Famciclovir	axonal	ratio	0.341357	-0.350807	0.165589	-	support,activity,stress	0
+Famciclovir	axonal	omit_24	0.26294	-0.364709	0.206948	-	support,activity	0
+Famciclovir	axonal	omit_36	0.26294	-0.364709	0.013866	-	support,activity,stress	0
+Famciclovir	axonal	omit_53	0.32976	-0.364709	0.013866	-	support,activity,stress	0
+Famciclovir	axonal	omit_64	0.32976	-0.328133	0.206948	-	support,activity,stress	0
+Famciclovir	axonal	omit_132	0.26294	-0.328133	0.013866	-	support,activity,stress	0
+Famciclovir	axonal	omit_168	0.26294	-0.328133	0.206948	-	support,activity,stress	0
+Famciclovir	axonal	omit_184	0.285442	-0.328133	0.206948	-	support,activity,stress	0
+Famciclovir	axonal	omit_190	0.32976	-0.364709	0.013866	-	support,activity,stress	0
+Famciclovir	axonal	omit_214	0.32976	-0.33008	0.064596	-	support,activity	0
+Famciclovir	axonal	block	0.498687	-0.586908	-0.301977	HSPB6,SLC2A4	support,compensation,activity	0
+Finasteride	inhibition	primary	0.256829	0.29328	0.117014	-	activity	0
+Finasteride	inhibition	ratio	0.147109	0.191297	0.059855	-	core,support,activity	0
+Finasteride	inhibition	omit_24	0.199274	0.313488	0.339938	-	core,activity	0
+Finasteride	inhibition	omit_36	0.199274	0.28467	0.298131	-	core,activity	0
+Finasteride	inhibition	omit_53	0.199274	0.28467	0.298131	-	core,activity	0
+Finasteride	inhibition	omit_64	0.210783	0.313488	-0.094697	-	core,activity	0
+Finasteride	inhibition	omit_132	0.272469	0.304878	-0.094697	-	activity	0
+Finasteride	inhibition	omit_168	0.272469	0.313488	-0.094697	-	activity	0
+Finasteride	inhibition	omit_184	0.272469	0.313488	0.212693	-	activity	0
+Finasteride	inhibition	omit_190	0.199274	0.28467	0.298131	-	core,activity	0
+Finasteride	inhibition	omit_214	0.272469	0.28467	-0.094697	-	activity	0
+Finasteride	inhibition	block	-0.052453	0.0489	0.048371	-	core,support	0
+Gemfibrozil	axonal	primary	0.433804	-0.515888	0.187232	-	support,activity	0
+Gemfibrozil	axonal	ratio	0.417134	-0.531753	0.175267	-	core,support,activity	0
+Gemfibrozil	axonal	omit_24	0.366995	-0.517835	0.237962	-	core,support	0
+Gemfibrozil	axonal	omit_36	0.366995	-0.517835	0.04488	-	core,support	0
+Gemfibrozil	axonal	omit_53	0.433814	-0.517835	0.04488	-	support	0
+Gemfibrozil	axonal	omit_64	0.433814	-0.481259	0.237962	-	support,activity	0
+Gemfibrozil	axonal	omit_132	0.366995	-0.481259	0.04488	-	core,support,activity	0
+Gemfibrozil	axonal	omit_168	0.366995	-0.481259	0.237962	-	support,activity	0
+Gemfibrozil	axonal	omit_184	0.367004	-0.481259	0.237962	-	support	0
+Gemfibrozil	axonal	omit_190	0.433814	-0.517835	0.04488	-	core,support	0
+Gemfibrozil	axonal	omit_214	0.380933	-0.483207	0.09561	-	support,activity	0
+Gemfibrozil	axonal	block	0.540566	-0.740034	-0.184294	SLC2A4	core,support,compensation,activity	0
+CE-210666	plasticity	primary	0.755462	0.061464	-0.212596	NPY,SLC2A4	support,compensation,activity	0
+CE-210666	plasticity	ratio	0.760812	0.055699	-0.216762	NPY,SLC2A4	core,support,compensation,activity	0
+CE-210666	plasticity	omit_24	1.028913	0.086652	-0.170779	NPY,SLC2A4	support,compensation,activity	0
+CE-210666	plasticity	omit_36	1.1164	0.086652	-0.354949	NPY,SLC2A4	support,compensation,activity	0
+CE-210666	plasticity	omit_53	1.1164	0.086652	-0.354949	NPY,SLC2A4	support,compensation,activity	0
+CE-210666	plasticity	omit_64	0.667975	0.035041	-0.161866	SLC2A4	support,compensation	0
+CE-210666	plasticity	omit_132	0.667975	0.035041	-0.354949	NPY,SLC2A4	support,compensation	0
+CE-210666	plasticity	omit_168	0.667975	0.035041	-0.161866	SLC2A4	support,compensation	0
+CE-210666	plasticity	omit_184	1.070794	0.035041	-0.161866	SLC2A4	support,compensation,activity	0
+CE-210666	plasticity	omit_190	1.1164	0.086652	-0.354949	SLC2A4	support,compensation,activity	0
+CE-210666	plasticity	omit_214	0.667975	0.060229	-0.304219	SLC2A4	support,compensation	0
+CE-210666	plasticity	block	0.813985	0.011277	-0.226731	NPY	support,compensation	0
+Carvedilol	plasticity	primary	1.229571	-0.0823	-0.649905	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	ratio	1.284553	-0.040202	-0.636934	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	omit_24	1.503022	-0.057113	-0.627161	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	omit_36	1.590509	-0.057113	-0.666276	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	omit_53	1.590509	-0.057113	-0.643532	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	omit_64	1.142085	-0.108724	-0.627161	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	omit_132	1.142085	-0.108724	-0.666276	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	omit_168	1.142085	-0.108724	-0.627161	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	omit_184	1.590509	-0.108724	-0.627161	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	omit_190	1.590509	-0.057113	-0.666276	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	omit_214	1.142085	-0.083536	-0.666276	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Carvedilol	plasticity	block	1.288095	-0.050802	-0.571357	HSPB6,SLC2A4	support,compensation,physiology,activity	0
+Omeprazole	plasticity	primary	0.415105	0.162693	-0.382522	SLC2A4	compensation	0
+Omeprazole	plasticity	ratio	0.45092	0.186578	-0.368134	SLC2A4	compensation	0
+Omeprazole	plasticity	omit_24	0.688556	0.187881	-0.331792	SLC2A4	compensation	0
+Omeprazole	plasticity	omit_36	0.743334	0.187881	-0.524874	HSPB6,SLC2A4	support,compensation	0
+Omeprazole	plasticity	omit_53	0.743334	0.187881	-0.524874	SLC2A4	support,compensation	0
+Omeprazole	plasticity	omit_64	0.280489	0.13627	-0.331792	NPTX2,SLC2A4	support,compensation	0
+Omeprazole	plasticity	omit_132	0.280489	0.13627	-0.524874	HSPB6,NPTX2,SLC2A4	support,compensation	0
+Omeprazole	plasticity	omit_168	0.280489	0.13627	-0.331792	NPTX2,SLC2A4	support,compensation	0
+Omeprazole	plasticity	omit_184	0.54247	0.13627	-0.331792	SLC2A4	support,compensation	0
+Omeprazole	plasticity	omit_190	0.743334	0.187881	-0.524874	HSPB6,SLC2A4	support,compensation	0
+Omeprazole	plasticity	omit_214	0.280489	0.161458	-0.474144	HSPB6,NPTX2,SLC2A4	support,compensation	0
+Omeprazole	plasticity	block	0.41098	0.107592	-0.406836	NPTX2,SLC2A4	support,compensation,activity	0
+Oxcarbazepine	axonal	primary	0.572182	-0.290042	-0.872031	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	ratio	0.597778	-0.289293	-0.833266	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	omit_24	0.549334	-0.29199	-0.56464	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	omit_36	0.628873	-0.29199	-0.56464	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	omit_53	0.647442	-0.29199	-0.56464	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	omit_64	0.647442	-0.255414	-1.083742	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	omit_132	0.549334	-0.255414	-1.083742	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	omit_168	0.549334	-0.255414	-1.083742	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	omit_184	0.624593	-0.255414	-0.776352	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	omit_190	0.647442	-0.29199	-0.56464	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	omit_214	0.549334	-0.257361	-1.083742	NPTX2	support,compensation,activity	0
+Oxcarbazepine	axonal	block	0.342891	0.047298	-1.197438	NPTX2,NPY	support,compensation,activity	0
+Ramipril	axonal	primary	0.37027	-0.395164	-0.196402	HSPB6,SLC2A4	support,compensation	0
+Ramipril	axonal	ratio	0.43275	-0.364838	-0.191392	HSPB6,SLC2A4	support,compensation	0
+Ramipril	axonal	omit_24	0.359539	-0.397112	-0.173658	HSPB6	support,compensation	0
+Ramipril	axonal	omit_36	0.382786	-0.397112	-0.332156	HSPB6,SLC2A4	support,compensation	0
+Ramipril	axonal	omit_53	0.449606	-0.397112	-0.332156	HSPB6,SLC2A4	support,compensation	0
+Ramipril	axonal	omit_64	0.449606	-0.360536	-0.173658	HSPB6	support,compensation	0
+Ramipril	axonal	omit_132	0.359539	-0.360536	-0.332156	HSPB6,SLC2A4	support,compensation	0
+Ramipril	axonal	omit_168	0.359539	-0.360536	-0.173658	HSPB6	support,compensation	0
+Ramipril	axonal	omit_184	0.382796	-0.360536	-0.173658	HSPB6	support,compensation	0
+Ramipril	axonal	omit_190	0.449606	-0.397112	-0.332156	HSPB6,SLC2A4	support,compensation	0
+Ramipril	axonal	omit_214	0.388536	-0.362483	-0.281426	HSPB6,SLC2A4	support,compensation	0
+Ramipril	axonal	block	0.071809	-0.057824	-0.122998	-	core,support	0
+Ramipril	plasticity	primary	0.588795	0.087545	-0.196402	HSPB6,SLC2A4	support,compensation	0
+Ramipril	plasticity	ratio	0.63184	0.118371	-0.191392	HSPB6,SLC2A4	support,compensation	0
+Ramipril	plasticity	omit_24	0.862246	0.112733	-0.173658	HSPB6	support,compensation	0
+Ramipril	plasticity	omit_36	0.949733	0.112733	-0.332156	HSPB6,SLC2A4	support,compensation	0
+Ramipril	plasticity	omit_53	0.949733	0.112733	-0.332156	HSPB6,SLC2A4	support,compensation	0
+Ramipril	plasticity	omit_64	0.501308	0.061122	-0.173658	HSPB6	support,compensation	0
+Ramipril	plasticity	omit_132	0.501308	0.061122	-0.332156	HSPB6,SLC2A4	support,compensation	0
+Ramipril	plasticity	omit_168	0.501308	0.061122	-0.173658	HSPB6	support,compensation	0
+Ramipril	plasticity	omit_184	0.811097	0.061122	-0.173658	HSPB6	support,compensation	0
+Ramipril	plasticity	omit_190	0.949733	0.112733	-0.332156	HSPB6,SLC2A4	support,compensation	0
+Ramipril	plasticity	omit_214	0.501308	0.086309	-0.281426	HSPB6,SLC2A4	support,compensation	0
+Ramipril	plasticity	block	0.647319	0.032443	-0.122998	-	support	0
+Propranolol·HCl	inhibition	primary	0.299952	0.494172	-0.723227	NPTX2	support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	ratio	0.262038	0.464027	-0.709121	NPTX2	support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	omit_24	0.238506	0.51438	-0.415837	NPTX2	core,support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	omit_36	0.221634	0.485563	-0.415837	NPTX2	core,support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	omit_53	0.221634	0.485563	-0.415837	NPTX2	core,support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	omit_64	0.221634	0.51438	-0.934939	NPTX2	core,support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	omit_132	0.315591	0.50577	-0.934939	NPTX2	support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	omit_168	0.315591	0.51438	-0.934939	NPTX2	support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	omit_184	0.315591	0.51438	-0.627549	NPTX2	support,compensation,physiology,activity,stress	0
+Propranolol·HCl	inhibition	omit_190	0.221634	0.485563	-0.415837	NPTX2	core,support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	omit_214	0.315591	0.485563	-0.934939	NPTX2	support,compensation,physiology,activity	0
+Propranolol·HCl	inhibition	block	0.222155	0.627585	-1.048634	NPTX2	core,support,compensation,physiology,activity,stress	0
+Spironolactone	axonal	primary	0.348112	0.050586	-0.223608	NPY	support,compensation,stress	0
+Spironolactone	axonal	ratio	0.37029	0.038286	-0.221464	NPY	support,compensation,physiology,stress	0
+Spironolactone	axonal	omit_24	0.337381	0.048639	-0.235162	NPY	support,compensation,stress	0
+Spironolactone	axonal	omit_36	0.433076	0.048639	-0.235162	NPY	support,compensation,stress	0
+Spironolactone	axonal	omit_53	0.437457	0.048639	-0.235162	NPY	support,compensation,stress	0
+Spironolactone	axonal	omit_64	0.437457	0.085215	-0.289415	NPTX2,NPY	support,compensation,physiology,stress	0
+Spironolactone	axonal	omit_132	0.337381	0.085215	-0.289415	NPTX2,NPY	support,compensation,physiology,stress	0
+Spironolactone	axonal	omit_168	0.337381	0.085215	-0.289415	NPTX2,NPY	support,compensation,physiology,stress	0
+Spironolactone	axonal	omit_184	0.426727	0.085215	-0.194225	NPY	support,compensation,physiology,stress	0
+Spironolactone	axonal	omit_190	0.437457	0.048639	-0.205779	NPY	support,compensation,stress	0
+Spironolactone	axonal	omit_214	0.359866	0.083268	-0.289415	NPTX2,NPY	support,compensation,stress	0
+Medroxyprogesterone Acetate	axonal	primary	0.920943	-0.606883	0.041167	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	ratio	0.944046	-0.584192	0.058276	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	omit_24	0.854133	-0.60883	0.091897	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	omit_36	0.854133	-0.60883	-0.101185	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	omit_53	0.920953	-0.60883	-0.101185	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	omit_64	0.920953	-0.572254	0.091897	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	omit_132	0.854133	-0.572254	-0.101185	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	omit_168	0.854133	-0.572254	0.091897	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	omit_184	0.854143	-0.572254	0.091897	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	omit_190	0.920953	-0.60883	-0.101185	-	support,activity,stress	0
+Medroxyprogesterone Acetate	axonal	omit_214	0.920953	-0.574201	-0.050455	-	support,activity,stress	0
+Metoprolol Tartrate	axonal	primary	0.306458	-0.347671	0.115699	-	support,activity,stress	0
+Metoprolol Tartrate	axonal	ratio	0.271486	-0.381705	0.095297	-	support,activity,stress	0
+Metoprolol Tartrate	axonal	omit_24	0.239648	-0.349619	0.104146	-	core,support,activity	0
+Metoprolol Tartrate	axonal	omit_36	0.239648	-0.349619	0.060424	-	core,support,activity	0
+Metoprolol Tartrate	axonal	omit_53	0.306467	-0.349619	0.060424	-	support,activity	0
+Metoprolol Tartrate	axonal	omit_64	0.306467	-0.313043	0.145082	-	support,activity,stress	0
+Metoprolol Tartrate	axonal	omit_132	0.239648	-0.313043	0.060424	-	core,support,activity,stress	0
+Metoprolol Tartrate	axonal	omit_168	0.239648	-0.313043	0.145082	-	core,support,activity,stress	0
+Metoprolol Tartrate	axonal	omit_184	0.239657	-0.313043	0.145082	-	core,support,activity,stress	0
+Metoprolol Tartrate	axonal	omit_190	0.306467	-0.349619	0.060424	-	support,activity	0
+Metoprolol Tartrate	axonal	omit_214	0.306467	-0.31499	0.111154	-	support,activity	0

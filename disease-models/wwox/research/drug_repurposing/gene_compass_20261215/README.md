@@ -2,6 +2,8 @@
 
 15 December 2026 · SCI_CODEX · exploratory disease-level analysis · [decision sequence](plan.md) · [Gene Compass](../../../../../.claude/skills/legend-gene-compass/SKILL.md) · [machine-readable judgments](../../../../../.claude/skills/legend-gene-compass/references/wwox.json)
 
+[Follow-up with Gene Compass across the same 218 exposures](../gene_compass_screen_20261215/README.md) · [per-compound results](../gene_compass_screen_20261215/all_218.md)
+
 **Decision.** Two adverse processes take precedence because they have functional anchors in WWOX models. Their RNA markers help choose a measurement. No single downstream transcript in this assessment has replicated evidence that selectively reversing it restores WWOX function. No downstream compensation has a WWOX-specific loss-of-protection demonstration here. The order below concerns research. No clinical or compound ranking changes follow.
 
 ## Which harms matter most?

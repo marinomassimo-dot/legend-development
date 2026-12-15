@@ -2,6 +2,8 @@
 
 14 December 2026 · exploratory RNA comparison for Compound Analysis · [original filter](plan.md) · [all 218 exposures](profiles.tsv) · [reference audit](reference_audit.tsv)
 
+[Follow-up with Gene Compass across the same 218 exposures](../gene_compass_screen_20261215/README.md) · [per-compound results](../gene_compass_screen_20261215/all_218.md)
+
 ## Decision
 
 **No exposure demonstrates functional restoration.** A stable NPTX2 band cannot be resolved with these controls. If preserving NPTX2 means avoiding a decrease, ramipril merits a replication check. Increasing an already high transcript could also be undesirable. Neither definition is a validated proxy for protecting inhibition. This comparison carries no automatic ranking weight.
