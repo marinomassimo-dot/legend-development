@@ -1,0 +1,21 @@
+{
+  "id": "ich-cd14-paired-wwox",
+  "pmid": "33749664",
+  "portfolio": "RP-066",
+  "topics": [
+    "Neuroinflammation",
+    "Acute brain injury"
+  ],
+  "related": [
+    "finding:wu-ich-microglia"
+  ],
+  "classification": "EXPANSION",
+  "context": "GSE163256, human CD14+ monocytes/macrophages in haematoma effluent and blood after intracerebral haemorrhage. First to last matched day, 37 to 171 h overall.",
+  "endpoint": "Within-person haematoma change minus blood change in log2(WWOX CPM + 0.5). Technical replicates collapsed.",
+  "finding": "GSE163256 paired CD14+ analysis. WWOX change was greater in haematoma than blood in 12 of 16 people (median difference +1.043 log2, two-sided exact sign P = 0.077).",
+  "limits": "Exploratory reanalysis of an acquired injury. These are not resident microglia and the observations start later than GSE266873. No WOREE replication, therapeutic direction or change in RP-066 priority.",
+  "source": "NOTE_ADV_RP066_PAIRED_20261215.md",
+  "source_blob": "7e9bd8c80db838fffa77a53b092b810559552bda",
+  "line": 8,
+  "reading_depth": "dataset_only"
+}
