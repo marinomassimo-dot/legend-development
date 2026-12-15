@@ -17,6 +17,7 @@ BASE = "disease-models/wwox/"
 RESEARCH = BASE + "research/"
 DRUG = RESEARCH + "drug_repurposing/"
 PORTFOLIO = DRUG + "research_portfolio.tsv"
+CORRECTIONS = DRUG + "portfolio_corrections.tsv"
 QUESTIONS = DRUG + "batch_sci_20261105/map/open_questions_map.tsv"
 CHAIN = DRUG + "view/evidence_graph.json"
 NEEDS = DRUG + "view/work_order.json"
@@ -49,7 +50,7 @@ def finding_file(path):
 
 def selected(path):
     p = PurePosixPath(path)
-    return (path in {*REGISTRIES, CHAIN, NEEDS, PATHOGRAPH, ROUTER, PORTFOLIO, QUESTIONS}
+    return (path in {*REGISTRIES, CHAIN, NEEDS, PATHOGRAPH, ROUTER, PORTFOLIO, CORRECTIONS, QUESTIONS}
             or finding_file(path)
             or (path.startswith(RESEARCH + "deepdive_manifests/") and p.suffix == ".json"
                 and p.name.startswith("PMID"))
@@ -119,8 +120,8 @@ class Graph:
             else:
                 self.unresolved[kind] += 1
         # Put deposited objections and qualifications in bounded previews, in both directions.
-        priority = {"contradicts": 0, "qualifies": 1}
-        self.edges = sorted(edges, key=lambda edge: (priority.get(edge[2], 2), edge))
+        priority = {"contradicts": 0, "qualifies": 1, "corrects interpretation": 2}
+        self.edges = sorted(edges, key=lambda edge: (priority.get(edge[2], 3), edge))
 
     def references(self, node, body, basis):
         for tool in set(TOOL.findall(body)):
@@ -492,9 +493,43 @@ def classified_findings(g, records, files, root):
     return dict(sorted(review.items()))
 
 
+def correction_digest(details, fields):
+    """Bind the editorial review to the named RP fields, independently of other rows."""
+    data = {key: details.get(key, "") for key in fields}
+    return hashlib.sha256(json.dumps(data, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def reviewed_corrections(g, body, review):
+    """Expose reviewed wording separately from lexical hints and scientific findings."""
+    seen, stale = set(), []
+    for line, row in enumerate(csv.DictReader(io.StringIO(body), delimiter="\t"), 2):
+        rp, text = row["id"], row["correction"]
+        fields = row["fields"].split(",")
+        if (not re.fullmatch(r"RP-\d+", rp) or rp in seen or not text.strip() or len(text) > 600
+                or not set(fields) <= {"why_now", "next_action", "outcome"}
+                or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"])):
+            raise ValueError(f"{CORRECTIONS}:{line}: invalid or duplicate review for {rp}")
+        seen.add(rp)
+        item = g.nodes.get(rp)
+        if (not item or item["path"] != PORTFOLIO
+                or correction_digest(item["details"], fields) != row["sha256"]):
+            stale.append(rp)
+            continue
+        item["details"]["reviewed_correction"] = text
+        node = g.node("correction:" + rp, "reviewed correction", text, CORRECTIONS,
+                      line=line, status="Portfolio review",
+                      details={"source_fields": row["fields"], "context": rp})
+        g.link(node, rp, "corrects interpretation", f"{PORTFOLIO}:{item['line']}", row["fields"])
+        g.coverage["reviewed corrections"] += 1
+    if stale:
+        review[PORTFOLIO] = "Recheck reviewed correction fields for " + ", ".join(stale)
+        g.unresolved["correction needs review"] += len(stale)
+
+
 def build(root, commit, files):
     g = Graph()
     findings = []
+    corrections = ""
     for path, body in blobs(root, files):
         g.coverage["source files"] += 1
         if finding_file(path):
@@ -507,6 +542,8 @@ def build(root, commit, files):
             pathograph(g, path, body)
         elif path == CHAIN:
             chains(g, path, body)
+        elif path == CORRECTIONS:
+            corrections = body
         elif path in (PORTFOLIO, QUESTIONS, NEEDS):
             frontiers(g, path, body)
         elif path.endswith(".card.json"):
@@ -518,6 +555,7 @@ def build(root, commit, files):
         else:
             sections(g, path, body)
     review = classified_findings(g, findings, files, root)
+    reviewed_corrections(g, corrections, review)
     # A citation is navigable even if this tree has no matching deep-dive manifest.
     for _, target, _, _, _ in g.pending:
         if re.fullmatch(r"PMID:\d+", target) and target not in g.nodes:

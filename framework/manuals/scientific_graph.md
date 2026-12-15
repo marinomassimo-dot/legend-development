@@ -58,6 +58,12 @@ The scientist or ADV closing a WWOX question records the finding with the review
 4. After committing, check the exact finding and topic with `python3 -B framework/scripts/scientific_graph.py open finding:<id>` and `open topic:<slug>`. Publication on main rebuilds the public Atlas. Verify the revision and the finding in `legend_map` and, for studies, the separate `derived_findings` in `legend_evidence`.
 5. On a source edit the old finding disappears from the rebuilt graph. Recheck the conclusion, limitations, line and blob before renewing it. Remove a withdrawn record. The private refresh records gaps in `status.json` under `finding_review`. Daily review prioritizes changed and unclassified portfolio sources in bounded batches. Reviewers flag missing or withdrawn files separately. The responsible scientist decides which classifications to publish.
 
+## Reviewed portfolio corrections
+
+When a review clarifies an existing register entry, keep the dated original. Record the interpretation and its limit in [portfolio_corrections.tsv](../../disease-models/wwox/research/drug_repurposing/portfolio_corrections.tsv), one row per question. Identify the reviewed fields and any supporting paths and lines. Compute `correction_digest(row, fields)` in `scientific_graph_sources.py` from the portfolio row and the list of field names. Check the support again before renewing a digest. A changed field suppresses the summary and places the question ID in the portfolio review queue.
+
+Open `correction:RP-005` for an example. The portfolio brief and map show the reviewed text separately from keyword matches. The link documents interpretation of the existing record. A new scientific finding still follows the classification and receipt process above.
+
 ## Local map
 
 The server supplies an updated view on reload. The standalone HTML works offline for search, records, and internal relationships. Links to GitHub and PubMed require network access.

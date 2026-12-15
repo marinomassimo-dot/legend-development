@@ -47,6 +47,7 @@ const navigatorMap = (() => {
         'research topic',
         'portfolio source',
         'research portfolio',
+        'reviewed correction',
         'discovery_ledger',
         'dismissal_ledger',
         'esperimento',

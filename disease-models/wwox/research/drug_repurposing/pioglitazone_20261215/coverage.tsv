@@ -1,0 +1,11 @@
+identifier	depth	locator_used	limit
+27527983	queried_not_full_read	Methods diet and monitoring, Results 3.4, Fig. 6a–c caption (P32–33, n = 4)	Figure image unavailable in inspected XML distribution, effect as reported
+40767000	queried_not_full_read	Mouse treatment and rotarod methods, Fig. 5A–F and Fig. 8D–E images and legends	No individual linkage between figures and GEO
+30498564	queried_not_full_read	Eligibility, participant disposition, adverse events and Table 2	No attribution of neutropenia and no extrapolation of neurological safety
+21819568	queried_not_full_read	Normal animal PK and plasma/CSF comparison (50.53 ± 23.92 ng/ml)	No free brain concentration
+21937914	abstract_only	Progenitor cultures, differentiation and complex IV data	No individual panel attribution
+23513224	queried_not_full_read	Abstract and result on permeabilized myoblasts	No neuronal engagement claim
+28555877	abstract_only	Acute provoked flurothyl endpoint	No spontaneous burden inference
+11772907	abstract_only	Methods age, time and number randomized in pediatric diabetes	No WOREE outcome
+ACTOS	label_sections	US label 8.4, boxed warning, 5, 7, 12.3	Regulatory constraint independent of score
+GSE156243;GSE158682;GSE158681;GSE158684;GSE208530;GSE110256	data_reanalysis	See inputs.sha256 and replay.py	No new wet-lab replication

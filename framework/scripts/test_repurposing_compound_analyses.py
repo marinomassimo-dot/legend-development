@@ -27,6 +27,9 @@ class CompoundAnalyses(unittest.TestCase):
         self.assertEqual(profiles["oxcarbazepine"]["nominal_uM"], 100)
         cards = analyses.load_cards(dr)
         self.assertNotIn("cortical_rna", cards["perampanel"])
+        self.assertEqual(cards["pioglitazone"]["cortical_rna"]["form"], "Pioglitazone·HCl")
+        self.assertEqual(cards["pioglitazone"]["rna_context"]["coverage"], "cortical_and_genetic")
+        self.assertIsNone(cards["pioglitazone"]["cortical_rna"]["functional_recovery"])
         card = cards["methsuximide"]
         self.assertEqual(card["cortical_rna"], profiles["methsuximide"])
         detail = analyses.render_card("methsuximide", card, "Test", set())

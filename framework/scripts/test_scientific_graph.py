@@ -11,6 +11,36 @@ import scientific_graph_sources as src
 
 
 class ScientistGraphTest(unittest.TestCase):
+    def test_review_is_bound_to_the_source_fields_and_survives_short_previews(self):
+        rp = "RP-001"
+        note = "Evidence limit. " * 22 + "Retain the comparator."
+        digest = src.correction_digest({"outcome": "old"}, ["outcome"])
+        header = "id\tfields\tsha256\tcorrection\n"
+        row = f"{rp}\toutcome\t{digest}\t{note}\n"
+
+        def build(outcome, other="new detail", records=row):
+            text = ("id\topportunity\tstatus\tnext_action\toutcome\n"
+                    f"{rp}\ttest\twaiting\t{other}\t{outcome}\n")
+            with patch.object(src, "blobs", return_value=[
+                    (src.CORRECTIONS, header + records), (src.PORTFOLIO, text)]):
+                return src.build(None, "test", {})
+
+        self.assertTrue(src.selected(src.CORRECTIONS))
+        graph = build("old")
+        short = {k: json.loads(v) for k, v in atlas.brief_rows(graph)}
+        self.assertEqual(short[rp]["reviewed_correction"], note)
+        correction = "correction:" + rp
+        self.assertEqual(short[correction]["label"], note)
+        self.assertEqual(short[correction]["source"], src.CORRECTIONS + ":2")
+        self.assertEqual(short[rp]["links"][0][1:], ["corrects interpretation", correction])
+        self.assertIn(correction, build("old", "changed action")["nodes"])
+        stale = build("new")
+        self.assertNotIn(correction, stale["nodes"])
+        self.assertNotIn("reviewed_correction", stale["nodes"][rp]["details"])
+        self.assertIn(rp, stale["finding_review"][src.PORTFOLIO])
+        with self.assertRaises(ValueError):
+            build("old", records=row + row)
+
     def test_versioned_finding(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
