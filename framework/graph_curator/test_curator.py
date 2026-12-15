@@ -6,6 +6,7 @@ import sqlite3
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from annotations import checked, checked_labels, review_inputs, apply_annotations, sample
 from catalog import SCHEMA, update
@@ -150,6 +151,33 @@ class CuratorTest(unittest.TestCase):
         _, delta, errors, _ = self.scan([("unmounted", self.root / "unmounted")])
         self.assertTrue(errors)
         self.assertNotIn("ritirate", delta)
+
+    def test_a_worktree_removed_during_the_scan_is_dropped_not_counted_as_errors(self):
+        """2026-12-15: sync_pages.py removed its temporary checkout while the scan was reading it; 14,924 file errors, none on the rerun. A path that was never reachable stays an error."""
+        import catalog
+        work = Path(self.temp.name + "-work")
+        subprocess.run(["git", "-C", str(self.root), "worktree", "add", "--detach", "-q", str(work), "HEAD"], check=True, capture_output=True)
+        self.addCleanup(lambda: subprocess.run(["git", "-C", str(self.root), "worktree", "remove", "--force", str(work)], capture_output=True))
+        (work / "files").mkdir()
+        (work / "files" / "late.jsonl").write_text('{"pmid":"1","result":"x"}\n')
+        real = catalog.scan_dir
+
+        def vanishing(base, start, scope, errors, excluded):
+            if base == work:
+                yield from real(base, start, scope, errors, excluded)
+                errors.append((scope, str(work / "files" / "late.jsonl"), "FileNotFoundError"))      # what the walk reported once the directory was gone
+                subprocess.run(["git", "-C", str(self.root), "worktree", "remove", "--force", str(work)], check=True, capture_output=True)
+                return
+            yield from real(base, start, scope, errors, excluded)
+
+        with patch.object(catalog, "scan_dir", vanishing):
+            _, _, errors, excluded = self.scan()
+        self.assertEqual([e for e in errors if str(work) in e[0] or str(work) in e[1]], [])
+        self.assertEqual(excluded["worktree rimosso durante la scansione"], 1)
+        self.assertEqual(self.db.execute("select count(*) from src where scope like ?", ("lavoro:" + str(work) + "%",)).fetchone()[0], 0)
+        _, _, errors, excluded = self.scan([("unmounted", self.root / "unmounted")])               # a genuinely unreachable scope is still reported
+        self.assertTrue([e for e in errors if e[0] == "unmounted"])
+        self.assertNotIn("worktree rimosso durante la scansione", excluded)
 
     def test_curator_proposals_require_exact_evidence_and_retire_on_source_change(self):
         self.scan()

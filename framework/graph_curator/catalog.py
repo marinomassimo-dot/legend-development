@@ -176,11 +176,13 @@ def inventory(root, revision, extra):
         if x.startswith("worktree ")
     ]
     private_roots = set()
+    scanned = []
     for base in dict.fromkeys([root, *worktrees]):
         if not base.is_dir():
             errors.append(("worktree", str(base), "inaccessibile"))
             continue
         scope = "lavoro:" + str(base)
+        scanned.append(base)
         try:
             head = git(base, "rev-parse", "HEAD").strip().decode()
             ancestor = git(base, "merge-base", sha, head).strip().decode()
@@ -217,7 +219,24 @@ def inventory(root, revision, extra):
             continue
         for src in scan_dir(base, ".", label, errors, excluded):
             sources[src.scope, src.path] = src
-    return sha, sources, errors, excluded
+    return sha, *vanished_worktrees_dropped(root, scanned, sources, errors, excluded), excluded
+
+
+def vanished_worktrees_dropped(root, scanned, sources, errors, excluded):
+    """A worktree that existed when its scan began and is gone, and unlisted, when it ends was removed by someone else (2026-12-15: sync_pages.py deletes its temporary checkout of a published
+    commit; one scan counted 14,924 file errors under it, the rerun on the same revision none). What it held can no longer be read, so its sources and errors are dropped and one line in `excluded` says
+    how many worktrees went. A worktree that was never reachable stays an error ("inaccessibile"), and so does any error under a worktree that still exists."""
+    if not scanned:
+        return sources, errors
+    try:
+        listed = {Path(x[9:]) for x in names(git(root, "worktree", "list", "--porcelain", "-z")) if x.startswith("worktree ")}
+    except (OSError, subprocess.CalledProcessError):
+        return sources, errors
+    gone = {"lavoro:" + str(base) for base in scanned if not base.is_dir() and base not in listed}
+    if not gone:
+        return sources, errors
+    excluded["worktree rimosso durante la scansione"] += len(gone)
+    return ({k: v for k, v in sources.items() if k[0] not in gone}, [e for e in errors if e[0] not in gone])
 
 
 class Blobs:
