@@ -394,12 +394,39 @@ def read_brief_index(path, signature, node=None):
         return None
 
 
+NUMBERED_HEADING = re.compile(r"\b(ADV-\d+)\s+\d{4}-\d{2}-\d{2}\b")
+# A boundary the numbered form does not show (2026-12-15, ADV STRATEGY-47): after a `|` or `||` separator, `ADV <date> (ADV-n ...)`, a bare `ADV <date>` or another author's `IT55 <date>`.
+SEPARATED_HEADING = re.compile(r"(?:^|\|\|?)\s*(?P<head>(?P<who>[A-Z][A-Za-z_]*\d*)\s+\d{4}-\d{2}-\d{2}(?!\d)(?:\s*\((?P<paren>[^)]*)\))?)")
+
+
+def note_spans(text):
+    """Every dated-note boundary of a `next_action` as (ref, label, start, end), in order; the one place that cuts it.
+
+    A numbered heading `ADV-n <date>` is indexed under that id. A separated heading `| ADV <date> (ADV-n, tags)` is indexed under n when the parenthesis holds exactly one ADV id; with none or several
+    (`ADV-242, ADV-244`), or for another author's heading (`|| IT55 <date>`) or a bare `| ADV <date>`, it ends the previous note and is kept UNINDEXED (ref None): the text stays reachable by its offset and is
+    never credited to a neighbour. A bare mention of an id is not a heading. Text and offsets are the source's own."""
+    marks = [(m.start(), m[1], m[0]) for m in NUMBERED_HEADING.finditer(text)]
+    taken = {start for start, _, _ in marks}
+    for m in SEPARATED_HEADING.finditer(text):
+        start = m.start("head")
+        if start in taken or not re.fullmatch(r"ADV|[A-Z]{2,}[A-Za-z_]*\d*", m["who"]):
+            continue
+        ids = re.findall(r"ADV-\d+", m["paren"] or "") if m["who"] == "ADV" else []
+        marks.append((start, ids[0] if len(ids) == 1 else None, m["head"]))
+    marks.sort(key=lambda mark: mark[0])
+    return [(ref, label, start, marks[i + 1][0] if i + 1 < len(marks) else len(text)) for i, (start, ref, label) in enumerate(marks)]
+
+
 def review_notes(text):
-    """Split only at dated ADV headings. A mention in a sentence is not a heading."""
-    headings = list(re.finditer(r"\b(ADV-\d+)\s+\d{4}-\d{2}-\d{2}\b", text))
-    for i, match in enumerate(headings):
-        end = headings[i + 1].start() if i + 1 < len(headings) else len(text)
-        yield match[1], text[match.start():end].strip()
+    """The indexed notes of a `next_action`: (id, text) cut at every boundary `note_spans` knows, so a later author's text never spills into the note before it."""
+    for ref, _, start, end in note_spans(text):
+        if ref:
+            yield ref, text[start:end].strip()
+
+
+def unindexed_headers(text):
+    """Headings that bound a note but name no single ADV id: label and character offset only."""
+    return [f"{label} at character {start}" for ref, label, start, _ in note_spans(text) if not ref]
 
 
 CORRECTION_WORD = re.compile(r"(?i)\b(?:correct(?:ion|ions|ed|s)|withdr(?:aw|awn|awal|ew)|supersed(?:ed|es)|retract(?:ed|ion|ions)|erratum)\b")
@@ -417,11 +444,9 @@ def correction_pointers(details):
         shown = PREVIEW_CHARS if field == "outcome" else 0
         flagged = []
         if field == "next_action":
-            heads = list(re.finditer(r"\b(ADV-\d+)\s+\d{4}-\d{2}-\d{2}\b", text))
-            for i, head in enumerate(heads):
-                stop = heads[i + 1].start() if i + 1 < len(heads) else len(text)
-                if re.search(r"\bcorrect(?:ion|ed|s)\b", text[head.start():stop], re.I):
-                    flagged.append((head.start(), stop))
+            for ref, _, start, stop in note_spans(text):
+                if ref and re.search(r"\bcorrect(?:ion|ed|s)\b", text[start:stop], re.I):
+                    flagged.append((start, stop))
         hits = [m.start() for m in CORRECTION_WORD.finditer(text) if m.start() >= shown and not any(a <= m.start() < b for a, b in flagged)]
         if hits:
             out.append(f"{field}: {len(hits)} match(es), first at character {hits[0]} of {len(text)}")
@@ -539,6 +564,9 @@ def brief(root, rev, node, limit, notes=()):
         excerpts = list(review_notes(row.get("next_action") or ""))
         result["selected_notes"] = [note for ref, note in excerpts if ref in notes]
         result["missing_notes"] = sorted(set(notes) - {ref for ref, _ in excerpts})
+        loose = unindexed_headers(row.get("next_action") or "")
+        if loose:
+            result["unindexed_headers"] = loose            # a note id listed in missing_notes may sit under one of these: absent from the index is not absent from the row
     if result["found"]:
         result["links"] = result["links"][:limit]
         result["omitted_links"] = result["total_links"] - len(result["links"])
@@ -617,6 +645,8 @@ def render_text(result):
     for name, value in result.items():
         if name in {"dated_notes", "correction_flags", "missing_notes"}:
             lines.append(name + " · " + ", ".join(value))
+        elif name == "unindexed_headers":
+            lines.append(name + " (headings with no single ADV id; read the row at `source`) · " + "; ".join(value))
         elif name == "correction_language_outside_preview":
             lines.append(name + " (read the field in the row at `source`) · " + "; ".join(value))
         elif isinstance(value, list):
