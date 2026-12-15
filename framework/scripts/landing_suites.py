@@ -35,6 +35,9 @@ RULES = [
     # 2026-12-15 (gate runs #3946 to #3951 red from 7566d6942, about 70 minutes each): a manual named the depth `complete_fulltext_read` and no landing ran this 0.1 s suite. The paths are its INSTRUCTION_SURFACES
     ("scripts/test_locator_obligation_reaches_every_route.py",
      lambda c: _any(c, "CLAUDE.md", "AGENTS.md", ".claude/skills/*/SKILL.md", ".claude/agents/*.md", "framework/manuals/*.md", "framework/protocols/*.md", "framework/instruction/*.md", "scripts/test_locator_obligation_reaches_every_route.py")),
+    # 2026-12-15 (gate runs #3954, #3955 red, second cause): a new skill was not in the full-text route registry. A new or removed skill or agent, or the registry itself (0.4 s)
+    ("scripts/test_fulltext_trace_contract.py",
+     lambda c: _any(c, ".claude/skills/*/SKILL.md", ".claude/agents/*.md", "framework/config/fulltext_route_registry.json", "scripts/test_fulltext_trace_contract.py")),
     # #2067: a ragged TSV
     ("scripts/test_structured_data_integrity.py", lambda c: _any(c, "*.tsv", "*.csv", "*.json", "*.jsonl")),
     ("scripts/test_link_targets.py", lambda c: _any(c, "*.md")),
