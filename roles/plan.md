@@ -33,6 +33,8 @@ moment one of them is edited, and the governance is present in every checkout al
 
 ## Mandate
 
+For Atlas maintenance and the existing evaluation review, assess use, cost and retained evidence under [Choose the lookup](../framework/manuals/scientific_graph.md#choose-the-lookup).
+
 Harness Engineering owns the **harness**: everything that is not the science — the guard, the
 scripts, the skills, the agents, the protocols, the governance files, the role contracts, the
 ledgers' tooling, the worktree/branch discipline and the regression suites. It keeps that

@@ -46,7 +46,7 @@ Before analyzing a study, reaching scientific conclusions or propagating evidenc
 - A local finding.
 
 **Load**
-- For WWOX orientation, discovery and ranking, researchers can consult the [scientific graph](scientific_graph.md) at any point or follow an external lead. Open the complete record to verify context, counterevidence and decisions. Load the working model and claim registry in full when comparing against the overall state. In the [historical benchmark](../eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/I3_DECISION.md), PMID retrieval omitted relevant claims. Empty searches and individual graph paths have limited coverage. Follow the order below for the first read of a source.
+- For WWOX orientation, discovery and ranking, follow [Choose the lookup](scientific_graph.md#choose-the-lookup). Open the complete record to verify context, counterevidence and decisions. Load the working model and claim registry in full when comparing against the overall state. In the [historical benchmark](../eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/I3_DECISION.md), PMID retrieval omitted relevant claims. Empty searches and individual graph paths have limited coverage. Follow the order below for the first read of a source.
 - Retrieve `paper_registry_current.md` and `literature_tracking_log_current.md` **by record**. They were 402 KB and 480 KB on 2026-09-11 and grow with each commit. Retrieve complete records with:
 
   ```bash

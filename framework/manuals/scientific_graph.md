@@ -1,6 +1,35 @@
 # WWOX Research Atlas
 
-Scientists choose their starting point, hypotheses, and path. The map is an optional aid at any stage of research. The graph is built from a Git revision. Use the same revision and node ID to revisit a record from another session.
+## Choose the lookup
+
+Use this route across LEGEND roles and runtimes, including SCI_CODEX. Scientific judgment and choice of hypothesis stay with the reader.
+
+| Task | First action |
+|---|---|
+| Blind review or SOURCE_FIRST | Complete independent observations first. Use the graph only once comparison is allowed. Respect any continuing blind or control condition. |
+| Known source, fact, registry ID or PMID | Go straight to the source or `registry_records.py get`. For a known rank, use the relevant ranking row. |
+| Discovery across records, comparison of alternatives, dependencies or scientific handoff | Make one focused Atlas lookup at the relevant revision. Reuse an existing lookup for the same question and revision. Follow the decision and strongest available objection to their source records. |
+| Infrastructure, editing or unrelated work | Skip the graph unless it is the subject of the work. |
+
+Use `legend_map(node_id="RP-054", limit=3)` or the local `brief` below. For an unknown ID use `legend_map(query="microglia", limit=3)` or local search. Expand only when an omitted edge could affect the decision. A stale release, absent hit, unavailable tool or uncommitted source calls for a direct check. Never interpret a missing link as a negative result. Maintain the required global, registry and source reading coverage.
+
+For a comparison or handoff, include one line in the existing decision record with the node and revision, verified source locator, and what it changed or confirmed. If the route failed, name the gap and direct source used. A lookup alone does not count as verification. ADV checks this when consuming results. Leave this line out of blind materials and do not create an extra report.
+
+## Short local lookup
+
+`brief` returns the source, status, decision fields and at most ten typed links. Direct qualifications and objections come first. Check omitted counts, labels marked as excerpts and dated notes before relying on a summary. Correction flags are keyword hints. Notes are sections starting with a dated ADV heading in the portfolio next-action field. Undated text and other fields still require the full row. Request the exact note again for each ID you need. The curator prepares an index from committed content before private overlays. Other checkouts rebuild it on demand when the revision or reader differs.
+
+```bash
+python3 framework/scripts/scientific_graph.py brief RP-054
+python3 framework/scripts/scientific_graph.py brief RP-054 --note ADV-380 --note ADV-390 --note ADV-395
+python3 framework/scripts/scientific_graph.py brief finding:wu-ich-microglia
+```
+
+## Check usefulness
+
+In the existing review, sample eligible handoffs. Count those with an actual verified source, a changed decision, confirmation or fallback. Check whether a missed objection would reverse the decision. Compare time and returned text on the same task and revision, including cold starts. Use provider token counts only where recorded. Local `usage --worktrees --since YYYY-MM-DD` aggregates CLI events across available worktrees, excluding new `--measure` trials. It excludes MCP and deleted worktrees and cannot distinguish every historical test. It records no query text or actor. Treat counts as diagnostics. A higher call count is no success criterion.
+
+## Further navigation
 
 ```bash
 python3 framework/scripts/scientific_graph.py overview

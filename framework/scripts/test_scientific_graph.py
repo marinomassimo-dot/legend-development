@@ -189,6 +189,57 @@ class ScientistGraphTest(unittest.TestCase):
             self.assertEqual(links["Acadesina"], {("source:" + source, "catalogo_10.tsv:row 2")})
             self.assertEqual(meta["names_with_catalogued_sources"], 1)
 
+    def test_short_route_preserves_critical_fields_and_prioritizes_objections(self):
+        g = src.Graph()
+        g.node("root", "classified finding", "measured result", "source.md", status="EXPANSION",
+               details=dict(evidence_scope="limit " * 90, reading_depth="dataset_only",
+                            context="other model", endpoint="RNA"))
+        for i in range(12):
+            g.node(str(i), "record", str(i), "source.md")
+            g.link("root", str(i), "citation")
+        g.link("9", "root", "qualifies")
+        g.link("8", "root", "contradicts")
+        g.finish()
+        graph = {"nodes": g.nodes, "edges": g.edges, "commit": "rev"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            atlas.prepare_briefs(root, graph)
+            path = root / atlas.BRIEF_INDEX
+            row = atlas.read_brief_index(path, atlas.brief_signature("rev"), "root")
+            self.assertEqual(row["limits"], "limit " * 90)
+            self.assertEqual(row["total_links"], 14)
+            self.assertEqual(len(row["links"]), 10)
+            self.assertEqual([edge[1] for edge in row["links"][:2]], ["contradicts", "qualifies"])
+            self.assertIsNone(atlas.read_brief_index(path, atlas.brief_signature("new"), "root"))
+            path.write_bytes(b"damaged")
+            self.assertIsNone(atlas.read_brief_index(path, atlas.brief_signature("rev"), "root"))
+            with patch.object(atlas.tempfile, "TemporaryDirectory", side_effect=PermissionError):
+                self.assertEqual(atlas.prepare_briefs(root, graph, "root"), row)
+
+    def test_notes_respect_revision_and_ignore_bare_mentions(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                subprocess.run(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid",
+                                *args], cwd=root, check=True)
+            git("init", "-q")
+            row = root / src.PORTFOLIO
+            row.parent.mkdir(parents=True)
+            def commit(text):
+                row.write_text("id\topportunity\tstatus\tnext_action\nRP-002\tcase\topen\t" + text + "\n")
+                git("add", src.PORTFOLIO)
+                git("commit", "-qm", "record")
+            commit("See ADV-003. ADV-005 2026-12-03 CORRECTION to ADV-003. ADV-006 2026-12-04 revised")
+            result = atlas.brief(root, "HEAD", "RP-002", 2, ["ADV-005", "ADV-003"])
+            self.assertEqual(result["dated_notes"], ["ADV-005", "ADV-006"])
+            self.assertEqual(result["correction_flags"], ["ADV-005"])
+            self.assertEqual(result["selected_notes"], ["ADV-005 2026-12-03 CORRECTION to ADV-003."])
+            self.assertEqual(result["missing_notes"], ["ADV-003"])
+            with patch.object(atlas, "graph_at", side_effect=AssertionError):
+                self.assertFalse(atlas.brief(root, "HEAD", "unknown", 1)["found"])
+            commit("withdrawn")
+            self.assertNotIn("dated_notes", atlas.brief(root, "HEAD", "RP-002", 2))
+
     def test_usage_is_aggregate_and_locally_reproducible(self):
         with tempfile.TemporaryDirectory() as temp:
             p = Path(temp)
@@ -196,6 +247,16 @@ class ScientistGraphTest(unittest.TestCase):
             atlas.record_usage(p, "open", 0.3, 900)
             self.assertEqual(atlas.usage(p)["actions"]["open"]["median_output_bytes"], 700)
             self.assertIsNone(atlas.usage(p)["provider_tokens"])
+            atlas.record_usage(p, "brief", 0.1, 200, measured=True)
+            atlas.record_usage(p, "brief", 0.1, 100, matched=False)
+            with atlas.usage_file(p).open("a") as out:
+                out.write("malformed\n")
+            result = atlas.usage(p)
+            self.assertEqual(result["invalid_rows"], 1)
+            self.assertEqual(result["measurements_excluded"], 1)
+            self.assertEqual(result["actions"]["brief"]["empty"], 1)
+            self.assertEqual(result["observations"], 3)
+            self.assertEqual(atlas.usage(p, since="2100-01-01")["observations"], 0)
 
 
 if __name__ == "__main__":

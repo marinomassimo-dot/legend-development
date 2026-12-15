@@ -120,6 +120,8 @@ def refresh(args, out):
         import scientific_graph
 
         graph = scientific_graph.graph_at(args.root, sha)
+        # Precompute from the committed graph before attaching any private material.
+        scientific_graph.prepare_briefs(args.root, graph)
         working_root = args.root / "files/coordination/adv-codex-loop"
         ranks = sorted(working_root.glob("wooree_sab_ranking_dinamico_*"), reverse=True)
         for directory in ranks:

@@ -7,6 +7,8 @@ from collections import Counter, defaultdict, deque
 import csv
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import re
+import sqlite3
 import statistics
 import gzip
 import hashlib
@@ -89,7 +91,7 @@ def overview(g, limit=10):
     return {"scope": SCOPE, "counts": dict(sorted(counts.items())), "edges": len(g["edges"]),
             "sources": g["coverage"], "unresolved_references": g["unresolved"],
             "orientation_total": len(axes), "orientation": [concise(n) for n in axes[:limit]],
-            "next": "search WORDS, open ID, path FROM TO, impact ID, diff REV, map FILE, rankings"}
+            "next": "search WORDS, brief ID, open ID, path FROM TO, impact ID, diff REV, map FILE, rankings"}
 
 
 def search(g, query, kind="", context="", status=""):
@@ -365,14 +367,159 @@ def serve(root, rev, port):
         server.serve_forever()
 
 
+def brief_signature(revision):
+    digest = hashlib.sha256(revision.encode())
+    for name in ("scientific_graph.py", "scientific_graph_sources.py", "registry_records.py",
+                 "repurposing_compound_analyses.py"):
+        digest.update((HERE / name).read_bytes())
+    return digest.hexdigest()
+
+
+def read_brief_index(path, signature, node=None):
+    """Match both the exact committed revision and the reader before reusing a lab index."""
+    if not path.is_file() or path.is_symlink():
+        return None
+    try:
+        db = sqlite3.connect(path.resolve().as_uri() + "?mode=ro&immutable=1", uri=True)
+        try:
+            if db.execute("select signature from version").fetchone() != (signature,):
+                return None
+            if node is None:
+                return True
+            row = db.execute("select payload from brief where id=?", (node,)).fetchone()
+            return json.loads(row[0]) if row else {"found": False}
+        finally:
+            db.close()
+    except (OSError, sqlite3.Error, ValueError):
+        return None
+
+
+def review_notes(text):
+    """Split only at dated ADV headings. A mention in a sentence is not a heading."""
+    headings = list(re.finditer(r"\b(ADV-\d+)\s+\d{4}-\d{2}-\d{2}\b", text))
+    for i, match in enumerate(headings):
+        end = headings[i + 1].start() if i + 1 < len(headings) else len(text)
+        yield match[1], text[match.start():end].strip()
+
+
+def brief_rows(graph):
+    """Navigation only. Preserve complete limits on findings, keep large fields out of previews."""
+    links = link_index(graph)
+    nodes = graph["nodes"]
+    priority = {"contradicts": 0, "qualifies": 1, "classified finding": 2,
+                "analysis linked to study": 2, "indexed under topic": 2, "related question only": 2,
+                "dossier evidence": 3, "documented in": 3, "paper identity": 3}
+    disputed = {end for a, b, rel, _, _ in graph["edges"]
+                if rel in ("contradicts", "qualifies") for end in (a, b)}
+
+    def order(edge):
+        other, _, relation, _, _ = edge
+        return priority.get(relation, 4 if other in disputed else 5), other
+
+    def short(value, length):
+        value = source.compact(value)
+        return value if len(value) <= length else value[:length] + "… [excerpt]"
+
+    for key, n in nodes.items():
+        d = n["details"]
+        path = n["path"]
+        result = dict(found=True, id=key, kind=n["kind"], status=short(n["status"], 120),
+                      source=path if "://" in path else f"{path}:{n['line']}")
+        if n["kind"] == "classified finding":
+            result.update(label=n["label"], limits=d["evidence_scope"], context=d["context"],
+                          endpoint=d["endpoint"], reading_depth=d["reading_depth"])
+        else:
+            result["label"] = short(n["label"], 180)
+            for field in ("decision", "decision_at_stake_max200", "resume_when", "uncertainty",
+                          "what changes the decision", "evidence_scope", "outcome"):
+                if d.get(field):
+                    result[field] = short(d[field], 270)
+        if n["kind"] == "research portfolio":
+            entries = list(review_notes(d.get("next_action", "")))
+            if entries:
+                result["dated_notes"] = [ref for ref, _ in entries]
+                result["correction_flags"] = [
+                    ref for ref, note in entries if re.search(r"\bcorrect(?:ion|ed|s)\b", note, re.I)
+                ]
+        near = sorted(links.get(key, ()), key=order)
+        result["total_links"] = len(near)
+        result["links"] = [[direction, relation, other] for other, direction, relation, _, _ in near[:10]]
+        yield key, json.dumps(result, ensure_ascii=False, separators=(",", ":"))
+
+
+BRIEF_INDEX = Path("files/scientific_graph_cache/brief.sqlite")
+
+
+def prepare_briefs(root, graph, wanted=None):
+    """One replaceable file per checkout. A read-only checkout can still answer directly."""
+    path = root / BRIEF_INDEX
+    signature = brief_signature(graph["commit"])
+    if wanted is None and read_brief_index(path, signature):
+        return
+    answer = {"found": False}
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=path.parent) as temp:
+            stage = Path(temp) / "index"
+            db = sqlite3.connect(stage)
+            try:
+                db.execute("create table version(signature text)")
+                db.execute("insert into version values (?)", (signature,))
+                db.execute("create table brief(id text primary key, payload text)")
+                for key, payload in brief_rows(graph):
+                    if wanted == key:
+                        answer = json.loads(payload)
+                    db.execute("insert into brief values (?,?)", (key, payload))
+                db.commit()
+            finally:
+                db.close()
+            os.replace(stage, path)
+    except (OSError, sqlite3.Error):
+        if wanted is not None:
+            for key, payload in brief_rows(graph):
+                if key == wanted:
+                    return json.loads(payload)
+    return answer
+
+
+def brief(root, rev, node, limit, notes=()):
+    commit = subprocess.check_output(
+        ["git", "rev-parse", "--verify", "--end-of-options", rev + "^{commit}"],
+        cwd=root, text=True).strip()
+    signature = brief_signature(commit)
+    result = read_brief_index(root / BRIEF_INDEX, signature, node)
+    if result is None:
+        # Linked worktrees can use the curator's prebuilt snapshot, never a different revision.
+        common = Path(subprocess.check_output(
+            ["git", "rev-parse", "--path-format=absolute", "--git-common-dir"],
+            cwd=root, text=True).strip())
+        if common.name == ".git" and common.parent != root.resolve():
+            result = read_brief_index(common.parent / BRIEF_INDEX, signature, node)
+    if result is None:
+        result = prepare_briefs(root, graph_at(root, commit), node)
+    if notes:
+        if not result["found"] or result["kind"] != "research portfolio":
+            raise ValueError("Select a portfolio node to read dated notes")
+        raw = subprocess.check_output(["git", "show", commit + ":" + source.PORTFOLIO], cwd=root)
+        row = next(r for r in csv.DictReader(io.StringIO(raw.decode()), delimiter="\t") if r["id"] == node)
+        excerpts = list(review_notes(row.get("next_action") or ""))
+        result["selected_notes"] = [note for ref, note in excerpts if ref in notes]
+        result["missing_notes"] = sorted(set(notes) - {ref for ref, _ in excerpts})
+    if result["found"]:
+        result["links"] = result["links"][:limit]
+        result["omitted_links"] = result["total_links"] - len(result["links"])
+    return {"commit": commit, **result,
+            "scope": "Navigation only. Verify the source, limits and contrary records. Missing links are inconclusive."}
+
+
 def usage_file(root):
     return root / "files/scientific_graph_cache/usage.jsonl"
 
 
-def record_usage(root, action, elapsed, size):
+def record_usage(root, action, elapsed, size, *, measured=False, matched=None):
     # No terms, names, ranking values or provider estimates enter the event stream.
     event = dict(utc=datetime.now(timezone.utc).isoformat(), action=action,
-                 wall_seconds=round(elapsed, 4), output_bytes=size)
+                 wall_seconds=round(elapsed, 4), output_bytes=size, measured=measured, matched=matched)
     path = usage_file(root)
     try:
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -382,20 +529,49 @@ def record_usage(root, action, elapsed, size):
         pass
 
 
-def usage(root):
-    path = usage_file(root)
+def usage(root, worktrees=False, since=""):
+    """Local CLI counts only. No prompts, identities or file names in the returned aggregate."""
+    roots = [root]
+    if worktrees:
+        entries = subprocess.check_output(
+            ["git", "worktree", "list", "--porcelain", "-z"], cwd=root
+        ).decode().split("\0")
+        roots = [Path(s[9:]) for s in entries if s.startswith("worktree ")]
+    if since:
+        since = datetime.strptime(since, "%Y-%m-%d").date().isoformat()
     rows = []
-    if path.is_file():
-        for line in path.read_text().splitlines():
+    skipped = measured = logs = 0
+    for checkout in roots:
+        path = usage_file(checkout)
+        if not path.is_file() or path.is_symlink():
+            continue
+        logs += 1
+        for line in path.read_text(errors="replace").splitlines():
             try:
-                rows.append(json.loads(line))
+                row = json.loads(line)
+                if (not isinstance(row, dict) or not isinstance(row.get("utc"), str)
+                        or not isinstance(row.get("action"), str)
+                        or not isinstance(row.get("wall_seconds"), (int, float))
+                        or not isinstance(row.get("output_bytes"), int)):
+                    raise ValueError
             except ValueError:
+                skipped += 1
                 continue
+            if row["utc"][:10] < since:
+                continue
+            if row.get("measured"):
+                measured += 1
+                continue
+            rows.append(row)
     groups = defaultdict(list)
     for row in rows:
         groups[row["action"]].append(row)
-    return {"observations": len(rows), "actions": {k: {
-        "uses": len(rs), "median_wall_seconds": statistics.median(r["wall_seconds"] for r in rs),
+    return {"observations": len(rows), "logs": logs, "invalid_rows": skipped,
+        "measurements_excluded": measured,
+        "scope": "Local CLI only. Older tests may be included. Calls cannot establish scientific use.",
+        "actions": {k: {
+        "uses": len(rs), "empty": sum(r.get("matched") is False for r in rs),
+        "median_wall_seconds": statistics.median(r["wall_seconds"] for r in rs),
         "median_output_bytes": statistics.median(r["output_bytes"] for r in rs)}
         for k, rs in sorted(groups.items())},
         "provider_tokens": None, "scientific_comprehension": "requires independent outcome review"}
@@ -405,7 +581,9 @@ def usage(root):
 def render_text(result):
     lines = []
     for name, value in result.items():
-        if isinstance(value, list):
+        if name in {"dated_notes", "correction_flags", "missing_notes"}:
+            lines.append(name + " · " + ", ".join(value))
+        elif isinstance(value, list):
             lines.append(f"{name} ({len(value)})")
             for v in value:
                 if isinstance(v, dict) and "id" in v:
@@ -429,7 +607,12 @@ def cli():
     p.add_argument("--measure", action="store_true", help="report wall time and output bytes; provider tokens unknown")
     sub = p.add_subparsers(dest="action")
     sub.add_parser("overview")
-    sub.add_parser("usage")
+    report = sub.add_parser("usage")
+    report.add_argument("--worktrees", action="store_true", help="Aggregate local worktree logs")
+    report.add_argument("--since", default="", help="First UTC day, YYYY-MM-DD")
+    short = sub.add_parser("brief", help="Short navigation record for an exact node")
+    short.add_argument("node")
+    short.add_argument("--note", action="append", default=[], help="Dated ADV note in a portfolio row (repeatable)")
     sub.add_parser("serve").add_argument("--port", type=int, default=8765)
     s = sub.add_parser("search")
     s.add_argument("question")
@@ -461,7 +644,9 @@ def cli():
     if a.action == "serve":
         return serve(a.root, a.rev, a.port)
     if a.action == "usage":
-        result = usage(a.root)
+        result = usage(a.root, a.worktrees, a.since)
+    elif a.action == "brief":
+        result = brief(a.root, a.rev, a.node, a.limit, a.note)
     elif a.action == "rankings":
         result = rankings(a.root, a.directory, a.goal, a.scenario, a.compound, a.limit)
     else:
@@ -501,7 +686,11 @@ def cli():
     output = json.dumps(result, ensure_ascii=False, indent=2) if a.json else render_text(result)
     print(output)
     if a.action != "usage":
-        record_usage(a.root, a.action or "overview", time.monotonic()-start, len((output + "\n").encode()))
+        matched = result.get("found")
+        if "matched" in result:
+            matched = bool(result["matched"])
+        record_usage(a.root, a.action or "overview", time.monotonic()-start,
+                     len((output + "\n").encode()), measured=a.measure, matched=matched)
     if a.measure:
         print(json.dumps({"wall_seconds": round(time.monotonic()-start, 4),
                           "output_bytes": len((output + "\n").encode()), "provider_tokens": None}), file=sys.stderr)
