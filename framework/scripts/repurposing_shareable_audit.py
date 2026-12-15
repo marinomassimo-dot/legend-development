@@ -620,7 +620,7 @@ def link_checks(text: str, rep: Report, rendered_hrefs: list[str] | None = None)
     body = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", rest, flags=re.S)
     hrefs = re.findall(r'href="([^"]*)"', body) + list(rendered_hrefs or [])
     from repurposing_research_reports import BASENAME
-    from repurposing_compound_analyses import DATA_PATH, DOSSIER, REPOSITORY
+    from repurposing_compound_analyses import DATA_PATH, DOSSIER, REPOSITORY, RNA_CONTEXT_LINK
 
     pages = {"index.html", "atlante/"}
     is_report = lambda path: re.fullmatch(rf"reports/{BASENAME}\.pdf", path)
@@ -630,7 +630,8 @@ def link_checks(text: str, rep: Report, rendered_hrefs: list[str] | None = None)
     for h in hrefs:
         if h.startswith(("http://", "https://")):
             host = h.split("/")[2]
-            own_dossier = h.startswith(REPOSITORY + DATA_PATH) and DOSSIER.fullmatch(h.removeprefix(REPOSITORY + DATA_PATH))
+            own_path = h.removeprefix(REPOSITORY + DATA_PATH) if h.startswith(REPOSITORY + DATA_PATH) else ""
+            own_dossier = own_path and (DOSSIER.fullmatch(own_path) or RNA_CONTEXT_LINK.fullmatch(own_path))
             if not own_dossier and host not in PUBLIC_HOSTS and not host.endswith((".nih.gov", ".ebi.ac.uk")):
                 rep.bad("link-host-not-public-reference", "href", h)
     if re.search(r'(src|href)="\.\./', text):

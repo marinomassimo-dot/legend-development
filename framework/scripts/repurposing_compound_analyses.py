@@ -12,6 +12,9 @@ DATA_PATH = "disease-models/wwox/research/drug_repurposing/"
 PDF_LABEL_NOTES = {"baricitinib": "earlier version of the report, 28 November 2026"}
 LINK = re.compile(r"\[([^\]\n]+)\]\(([^)\s]+)\)")
 DOSSIER = re.compile(r"(?:continuous_compounds/)?[a-z0-9_-]+/[a-zA-Z0-9_.-]+\.md")
+# 2026-12-15 (HE, ADV request after Pages runs #755/#756): the "RNA in context" detail links one file two levels down. Exactly that shape is accepted by the shareable audit,
+# apart from DOSSIER (which also decides which register paths become links): a dated screen folder, one `extensionNN` folder, README.md, nothing else.
+RNA_CONTEXT_LINK = re.compile(r"arc_egr1_screen_[0-9]{8}/extension[0-9]+/README\.md")
 RUNTIME_LABEL = re.compile(r"\b(?:(?:SCI(?:ENCE)?[ _-]+)?CODEX(?:[ _-]+STRATEGY)?|CLAUDE(?:[ _-]+CODE)?)\b", re.I)
 # A kept research role: "retain as a ... probe", or a clause that begins with Retain or Keep, or "stays a ... comparator". A clause start excludes a result sentence such as "8/10 slices retained a response".
 RETAINED_COMPARISON = re.compile(r"\bretain(?:ed)?\s+(?:as|for)\s+[^.!?]{0,65}\b(?:probe|comparator|comparison)\b"

@@ -49,6 +49,26 @@ class CompoundAnalyses(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             self.assertEqual(analyses.contextual_rna_notes(Path(directory)), {})
 
+    def test_every_rna_context_link_the_renderer_emits_passes_the_shareable_link_audit(self):
+        """2026-12-15 (peer review via ADV): the Pages build went red because the renderer emitted a link the audit refuses; the content check above never looked at the href.
+        The hrefs of every card that carries an rna_context are passed through the same `link_checks` the package build runs."""
+        import repurposing_shareable_audit as au
+        dr = Path(__file__).resolve().parents[2] / analyses.DATA_PATH
+        cards = analyses.load_cards(dr)
+        with_context = [slug for slug, card in cards.items() if card.get("rna_context")]
+        self.assertGreaterEqual(len(with_context), 1)
+        seen = set()
+        for slug in with_context:
+            html = analyses.render_card(slug, cards[slug], "Test", set())
+            seen.update(re.findall(r'href="(https://github[^"]*)"', html))
+            report = au.Report()
+            au.link_checks(f"<html><body>{html}</body></html>", report)
+            self.assertEqual([v for v in report.violations if v["kind"].startswith("link-")], [], slug)
+        self.assertTrue(any("/extension" in h for h in seen), seen)                       # the two-level link is really among them
+        report = au.Report()
+        au.link_checks(f'<html><body><a href="{analyses.REPOSITORY}{analyses.DATA_PATH}arc_egr1_screen_20261214/extension13/private.md">x</a></body></html>', report)
+        self.assertIn("link-host-not-public-reference", [v["kind"] for v in report.violations])    # an unrelated path in the same folder stays refused
+
     def test_cortical_screen_rejects_duplicate_drug_profiles(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
