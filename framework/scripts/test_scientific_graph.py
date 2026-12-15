@@ -296,6 +296,34 @@ class ScientistGraphTest(unittest.TestCase):
             plain = atlas.brief(root, "HEAD", "RP-003", 2)
             self.assertNotIn("correction_language_outside_preview", plain)               # a bare ADV identifier and an in-preview word alert nothing
 
+    def test_a_note_ends_at_the_next_explicit_heading_even_when_that_has_no_selectable_id(self):
+        """2026-12-15 (ADV STRATEGY-47): `| ADV <date> (ADV-n)` was swallowed by the numbered note before it and its own id reported missing; `|| IT55 <date>` text was credited to the ADV note before it."""
+        text = ("See ADV-591 in passing. ADV-414 2026-12-01 first plain note. || IT55 2026-12-07 later author CORRECTED a count. "
+                "ADV-417 2026-12-04 numbered note. | ADV 2026-12-07 (ADV-591, SCI): own paragraph. | ADV 2026-11-25 (ADV-242, ADV-244, SCI): two ids. "
+                "| ADV 2026-12-08 bare heading. ADV-417 2026-12-09 repeated id.")
+        spans = atlas.note_spans(text)
+        self.assertEqual([ref for ref, *_ in spans], ["ADV-414", None, "ADV-417", "ADV-591", None, None, "ADV-417"])
+        notes = dict(atlas.review_notes(text))
+        self.assertNotIn("IT55", notes["ADV-414"]); self.assertNotIn("CORRECTED", notes["ADV-414"])      # a later author is not credited to the earlier note
+        self.assertNotIn("own paragraph", notes["ADV-417"]); self.assertTrue(notes["ADV-591"].startswith("ADV 2026-12-07 (ADV-591"))
+        self.assertEqual([r for r, _ in atlas.review_notes(text)].count("ADV-417"), 2)                    # a repeated id keeps both passages
+        self.assertEqual(len(atlas.unindexed_headers(text)), 3)                                           # IT55, two ids, bare ADV: bounded, never attributed
+        self.assertNotIn("See ADV-591", " ".join(note for _, note in atlas.review_notes(text)))         # a bare mention is no heading
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                subprocess.run(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid", *args], cwd=root, check=True)
+            git("init", "-q")
+            row = root / src.PORTFOLIO
+            row.parent.mkdir(parents=True)
+            row.write_text("id\topportunity\tstatus\tnext_action\nRP-009\tcase\topen\t" + text + "\n")
+            git("add", src.PORTFOLIO); git("commit", "-qm", "record")
+            result = atlas.brief(root, "HEAD", "RP-009", 2, ["ADV-591", "ADV-414"])
+            self.assertEqual(result["missing_notes"], [])
+            self.assertEqual(len(result["unindexed_headers"]), 3)
+            self.assertNotIn("CORRECTED", " ".join(result["selected_notes"]))
+            self.assertNotIn("ADV-414", result.get("correction_flags", []))                                # the correction sits in the IT55 segment, not in that note
+
     def test_usage_is_aggregate_and_locally_reproducible(self):
         with tempfile.TemporaryDirectory() as temp:
             p = Path(temp)
