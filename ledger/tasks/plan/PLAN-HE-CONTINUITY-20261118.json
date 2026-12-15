@@ -2206,11 +2206,11 @@
      "owner": "plan",
      "source": "HE recall routine; ADV message 2026-12-14",
      "accepted_at": "2026-12-14T00:47:58Z",
-     "blocker": "CI on the pushed SHA runs over an hour; scout W51 not yet generated",
+     "blocker": "gate runs #3933, #3935, #3936 still in progress (over an hour each); Pages #757, #759, #760 green; scout W51 report not yet generated",
      "unblock_when": {
-      "date": "2026-12-15"
+      "date": "2026-12-16"
      },
-     "updated_at": "2026-12-14T00:47:58Z"
+     "updated_at": "2026-12-15T00:53:16Z"
     }
    ]
   }
