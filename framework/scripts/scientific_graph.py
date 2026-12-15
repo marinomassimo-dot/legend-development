@@ -402,6 +402,32 @@ def review_notes(text):
         yield match[1], text[match.start():end].strip()
 
 
+CORRECTION_WORD = re.compile(r"(?i)\b(?:correct(?:ion|ions|ed|s)|withdr(?:aw|awn|awal|ew)|supersed(?:ed|es)|retract(?:ed|ion|ions)|erratum)\b")
+PREVIEW_CHARS = 270          # what `brief` shows of a field
+
+
+def correction_pointers(details):
+    """Where correction language sits OUTSIDE what the brief shows, as a field and a character offset only (2026-12-15, ADV STRATEGY-44).
+
+    A lexical match is a place to look, never a finding: no text is copied, no verdict is drawn, and a bare ADV identifier matches nothing. `why_now` is not shown at all; `outcome` is
+    shown to PREVIEW_CHARS; `next_action` is shown through its dated notes, and a note already flagged in `correction_flags` is not pointed at twice."""
+    out = []
+    for field in ("why_now", "next_action", "outcome"):
+        text = details.get(field) or ""
+        shown = PREVIEW_CHARS if field == "outcome" else 0
+        flagged = []
+        if field == "next_action":
+            heads = list(re.finditer(r"\b(ADV-\d+)\s+\d{4}-\d{2}-\d{2}\b", text))
+            for i, head in enumerate(heads):
+                stop = heads[i + 1].start() if i + 1 < len(heads) else len(text)
+                if re.search(r"\bcorrect(?:ion|ed|s)\b", text[head.start():stop], re.I):
+                    flagged.append((head.start(), stop))
+        hits = [m.start() for m in CORRECTION_WORD.finditer(text) if m.start() >= shown and not any(a <= m.start() < b for a, b in flagged)]
+        if hits:
+            out.append(f"{field}: {len(hits)} match(es), first at character {hits[0]} of {len(text)}")
+    return out
+
+
 def brief_rows(graph):
     """Navigation only. Preserve complete limits on findings, keep large fields out of previews."""
     links = link_index(graph)
@@ -441,6 +467,10 @@ def brief_rows(graph):
                 result["correction_flags"] = [
                     ref for ref, note in entries if re.search(r"\bcorrect(?:ion|ed|s)\b", note, re.I)
                 ]
+        if n["kind"] == "research portfolio":
+            outside = correction_pointers(d)
+            if outside:
+                result["correction_language_outside_preview"] = outside
         near = sorted(links.get(key, ()), key=order)
         result["total_links"] = len(near)
         result["links"] = [[direction, relation, other] for other, direction, relation, _, _ in near[:10]]
@@ -583,6 +613,8 @@ def render_text(result):
     for name, value in result.items():
         if name in {"dated_notes", "correction_flags", "missing_notes"}:
             lines.append(name + " · " + ", ".join(value))
+        elif name == "correction_language_outside_preview":
+            lines.append(name + " (read the field in the row at `source`) · " + "; ".join(value))
         elif isinstance(value, list):
             lines.append(f"{name} ({len(value)})")
             for v in value:

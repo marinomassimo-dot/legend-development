@@ -240,6 +240,32 @@ class ScientistGraphTest(unittest.TestCase):
             commit("withdrawn")
             self.assertNotIn("dated_notes", atlas.brief(root, "HEAD", "RP-002", 2))
 
+    def test_correction_language_outside_the_preview_is_pointed_at_by_field_and_offset_only(self):
+        """2026-12-15 (ADV STRATEGY-44): a correction in why_now, in an unnumbered part of next_action or in the hidden tail of outcome was reachable from nothing in the brief."""
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                subprocess.run(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid", *args], cwd=root, check=True)
+            git("init", "-q")
+            row = root / src.PORTFOLIO
+            row.parent.mkdir(parents=True)
+            head = "id\topportunity\tstatus\twhy_now\tnext_action\toutcome\n"
+            def commit(why, nxt, out):
+                row.write_text(head + f"RP-003\tcase\topen\t{why}\t{nxt}\t{out}\n")
+                git("add", src.PORTFOLIO); git("commit", "-qm", "record")
+            tail = "x" * 300
+            commit("ADV-619 dated line, then CORRECTED the same evening", "ADV-622 corrected twice. ADV-630 2026-12-14 CORRECTION to ADV-622. ADV-631 2026-12-15 note", tail + " the claim was WITHDRAWN here")
+            result = atlas.brief(root, "HEAD", "RP-003", 2)
+            pointers = result["correction_language_outside_preview"]
+            self.assertEqual([p.split(":")[0] for p in pointers], ["why_now", "next_action", "outcome"])
+            self.assertIn("first at character 8 of", pointers[1])                       # the unnumbered text before the first dated note
+            self.assertEqual(result["correction_flags"], ["ADV-630"])                  # the flagged numbered note is not pointed at twice (one match left, the unnumbered one)
+            self.assertIn("1 match(es)", pointers[1])
+            self.assertNotIn("WITHDRAWN", json.dumps(result)); self.assertNotIn("CORRECTED", json.dumps(result))      # no text is copied
+            commit("ADV-619 ADV-623 mention only", "ADV-640 2026-12-15 plain note", "short outcome with a correction in the first words")
+            plain = atlas.brief(root, "HEAD", "RP-003", 2)
+            self.assertNotIn("correction_language_outside_preview", plain)               # a bare ADV identifier and an in-preview word alert nothing
+
     def test_usage_is_aggregate_and_locally_reproducible(self):
         with tempfile.TemporaryDirectory() as temp:
             p = Path(temp)
