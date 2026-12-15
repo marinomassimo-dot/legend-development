@@ -173,7 +173,8 @@ def report(context, endpoint=None, requested=(), effects=None, model="none", fun
             if context not in c["contexts"].split():
                 continue
             genes = selected.intersection(c["genes"].split())
-            if endpoint and c["endpoint"] not in (endpoint, "both") and c["role"] != "protect_hypothesis":
+            caution = c.get("caution")
+            if endpoint and c["endpoint"] not in (endpoint, "both") and c["role"] != "protect_hypothesis" and not caution:
                 matched.update(genes)
                 continue
         else:
@@ -191,6 +192,8 @@ def report(context, endpoint=None, requested=(), effects=None, model="none", fun
             if c:
                 row.update({k: v for k, v in c.items() if k not in ("contexts", "genes")})
             row["assessment"] = interpretation(row["role"], sign, loss, obs)
+            if c and c.get("caution"):
+                row["assessment"] += "|" + c["caution"]
             if function == "adverse":
                 row["assessment"] = "reject_functional_rescue|" + row["assessment"]
             row.update({k: obs.get(k, "NA") if obs else "NA" for k in METRICS})

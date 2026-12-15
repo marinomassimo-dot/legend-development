@@ -153,7 +153,8 @@
     "rival": "Tissue increase is consistent. No supporting microglial molecules in the assigned nuclear pools. Injury burden and cell composition are rivals.",
     "deciding_measure": "Locate protein and measure neuronal survival at matched initial injury. A reduction tracking less injury is not evidence that suppression helps.",
     "sources": "38782114 39992792",
-    "role": "protect_hypothesis"
+    "role": "protect_hypothesis",
+    "caution": "sparse_cell_source"
   },
   {
     "module": "glucose",
@@ -310,5 +311,47 @@
     "deciding_measure": "Verify the functional protein and disease phenotype independently. Do not count WWOX RNA as downstream rescue.",
     "sources": "34747138 33914858",
     "role": "control"
+  },
+  {
+    "module": "stress_survival",
+    "endpoint": "development",
+    "severity": 0,
+    "basis": "transfer",
+    "contexts": "org ctx hip nestin null",
+    "genes": "HSPB6",
+    "consequence": "Possible stress response limiting secondary injury",
+    "rival": "Rat post-kainate hippocampal assays have the opposite starting sign. All WWOX nuclear classes are sparse. Tissue injury or a missing lineage could explain the rise.",
+    "deciding_measure": "Check cellular origin, total and phosphorylated HSPB6, survival and evoked function at matched injury. A fall with preserved function can reflect less injury.",
+    "sources": "30511325 23713735",
+    "role": "protect_hypothesis",
+    "caution": "sparse_cell_source"
+  },
+  {
+    "module": "rab7b_state",
+    "endpoint": "development",
+    "severity": 0,
+    "basis": "transfer",
+    "contexts": "org ctx hip nestin null",
+    "genes": "RAB7B",
+    "consequence": "Possible restraint on oligodendroglial differentiation",
+    "rival": "Lower tissue RNA may reflect fewer myelinating cells. Matched-depth RNA within assigned myelinating cells is nearly unchanged and sparse. A cell line suggests that a decrease could favor differentiation.",
+    "deciding_measure": "Check Rab7b per independently staged cell alongside membrane maturation and axon support. Establish whether restoring it helps or hinders transmission. Distinguish Rab7.",
+    "sources": "37248316 GSE158684",
+    "role": "unresolved",
+    "caution": "check_composition_and_possible_adaptation"
+  },
+  {
+    "module": "setd7_state",
+    "endpoint": "both",
+    "severity": 0,
+    "basis": "transfer",
+    "contexts": "org ctx hip nestin null",
+    "genes": "SETD7",
+    "consequence": "Stage-specific chromatin and metabolic regulation",
+    "rival": "Markedly different directions across oligodendroglial stages. In ischemic mouse brain, a lower enzyme level could instead be protective. SIRT5 RNA does not rise with lower SETD7 in these four WWOX mouse contrasts.",
+    "deciding_measure": "Resolve enzyme activity and SIRT5 in the same cells with glutamate handling, survival and evoked function. Do not assign a common sign to precursor and mature cells.",
+    "sources": "38365969 GSE158684",
+    "role": "unresolved",
+    "caution": "opposing_cell_states"
   }
 ]

@@ -85,6 +85,19 @@ class DirectionTest(unittest.TestCase):
         for word in ("crosses_reference", "unchanged_distance", "aggregate_only"):
             self.assertIn(word, flags)
 
+    def test_strong_tissue_hits_do_not_get_functional_credit(self):
+        rows = self.run_reader("--context", "ctx", "--endpoint", "seizures",
+                               "--pioglitazone", "--genes", "HSPB6", "SETD7", "RAB7B", "GPNMB")
+        flags = {r["gene"]: r["assessment"].split("|") for r in rows}
+        self.assertIn("check_composition_and_possible_adaptation", flags["RAB7B"])
+        self.assertIn("opposing_cell_states", flags["SETD7"])
+        self.assertIn("check_loss_of_compensation", flags["HSPB6"])
+        self.assertIn("sparse_cell_source", flags["GPNMB"])
+        for r in rows:
+            self.assertEqual(r["severity"], "0")
+            self.assertIn("no_benefit_direction", flags[r["gene"]])
+            self.assertNotIn("function_required", flags[r["gene"]])
+
     def test_control_blocks_false_rescue(self):
         rows = self.run_reader("--context", "ctx", "--four-ap", "--genes", "Arc", "Egr1", "Nptx2")
         self.assertEqual(len(rows), 3)

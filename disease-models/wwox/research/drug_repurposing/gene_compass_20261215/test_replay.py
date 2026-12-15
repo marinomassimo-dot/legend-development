@@ -50,10 +50,36 @@ class PublicReplay(unittest.TestCase):
         r, = (r for r in read("pools") if r["gene"]=="GPNMB" and r["group"]=="microglia")
         self.assertEqual((r["ko_umi"], r["ctrl_umi"], r["sparse"]), ("0", "0", "1"))
 
+    def test_strong_tissue_signals_and_cell_states(self):
+        rows = read("strong_pools")
+        self.assertEqual(len(rows), 54)
+        x = {(r["gene"], r["group"]): r for r in rows}
+        self.assertEqual(len(x), len(rows))
+        for r in rows:
+            if r["gene"] in ("RAB7B", "HSPB6", "GPNMB"):
+                self.assertEqual(r["sparse"], "1")
+        self.assertEqual(x["RAB7B","MFOL"]["ko_positive"], "6")
+        self.assertAlmostEqual(float(x["RAB7B","MFOL"]["ctrl_std"]),
+                               float(x["RAB7B","MFOL"]["ko_std"]), delta=.25)
+        for group, sign in (("MFOL", 1), ("MOL", -1), ("astro", -1), ("OPC", 1)):
+            cell = x["SETD7",group]
+            self.assertGreater(sign*(float(cell["ko_std"])-float(cell["ctrl_std"])),0)
+        for r in read("strong_composition"):
+            self.assertAlmostEqual(float(r["ko_retained"])-float(r["ctrl_retained"]),
+                                   float(r["within"])+float(r["composition"]), delta=3e-6)
+        strict = {r["gene"]:r for r in read("strong_context")}
+        self.assertEqual({g for g,v in strict.items() if v["stable_five"]=="1"},
+                         {"ARC","HSPB6","GPNMB","RAB7B","SETD7"})
+        for context in ("ctx", "hip", "nestin", "null"):
+            self.assertEqual(strict["SIRT5"][context+"_direction"], "-1")
+        paired = {r["region"]:r for r in read("transfer") if r["gene"]=="SETD7"}
+        self.assertEqual(paired["COR"]["closer_all"],"1")
+        self.assertLess(float(paired["HIP"]["distance_gain"]),0)
+
     def test_transfer(self):
         old = {(r["gene"], r["region"]): r for r in read("../pioglitazone_20261215/transfer")}
         rows = read("transfer")
-        self.assertEqual(len(rows), 140)
+        self.assertEqual(len(rows), 146)
         overlap = 0
         for r in rows:
             baseline, effect, drift = map(float, [r["baseline"], r["drug_shift"], r["reference_shift"]])
@@ -64,7 +90,7 @@ class PublicReplay(unittest.TestCase):
                 overlap += 1
                 for field in ("baseline", "drug_shift", "reference_shift", "distance_gain", "interaction", "residual"):
                     self.assertEqual(r[field], prior[field])
-        self.assertEqual(overlap, 68)
+        self.assertEqual(overlap, 74)
         for region, aligned in (("COR", 0), ("HIP", 1)):
             markers = [r for r in rows if r["region"]==region and r["gene"] in MYELIN]
             self.assertEqual(sum(float(r["drug_shift"]) > 0 for r in markers), 6)
@@ -73,7 +99,7 @@ class PublicReplay(unittest.TestCase):
 
     def test_reference_noise_and_missingness(self):
         r = {x["gene"]: x for x in read("reference")}
-        self.assertEqual((len(r),sum(int(x["usable"]) for x in r.values())),(70,65))
+        self.assertEqual((len(r),sum(int(x["usable"]) for x in r.values())),(73,68))
         self.assertEqual((r["NPTX2"]["below_0_15"],r["NPTX2"]["below_floor"]),("135","29"))
         self.assertEqual(r["PVALB"]["pioglitazone_shift"],"NA")
 

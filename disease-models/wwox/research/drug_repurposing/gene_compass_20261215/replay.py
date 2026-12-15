@@ -49,6 +49,9 @@ FOLLOW = {
 EXTENDED = {cls: FOCUS.get(cls, []) + FOLLOW.get(cls,"").split()
             for cls in sorted(set(FOCUS) | set(FOLLOW))}
 SECOND = sorted(set(sum(EXTENDED.values(), [])) - set(PANEL))
+# Secondary review after seeing the 0.50 sensitivity result. Freeze its own list separately.
+STRICT = ["ARC", "GPNMB", "HSPB6", "RAB7B", "SETD7"]
+EXPOSURE = sorted(set(PANEL + SECOND + STRICT))
 
 
 def checked(i, folder):
@@ -141,6 +144,8 @@ def survey(files, out, wide):
     for threshold in (.15, .25, .50):
         base, shifted = (common(block, threshold) for block in (extended, centered))
         kept = {g for g in base & shifted if extended[0][g][1]*centered[0][g][1] > 0}
+        if threshold == .50 and sorted(kept) != STRICT:
+            raise ValueError("Check secondary selection against unrounded inputs")
         if threshold == .25:
             stable_genes = kept
         cross.append(dict(threshold=threshold, eligible=sum(
@@ -190,6 +195,7 @@ def survey(files, out, wide):
         return result
 
     write(out, "panel", table(PANEL))
+    write(out, "strong_context", table(STRICT + ["SIRT5", "GLS"], True))
     stable_rows = []
     for gene in sorted(stable_genes):
         row = dict(gene=gene, original_panel=int(gene in PANEL), followed=int(gene in SECOND))
@@ -243,12 +249,12 @@ def standardized(ctrl, ko):
     return sum(weights), *np.average(pairs, axis=0, weights=weights)
 
 
-def nuclear(files, out):
+def nuclear(files, out, *, targets_by_class=EXTENDED, prefix=""):
     # Reuse the repository classifier. Remove overlap for a given focal gene
     # without removing every marker of a class. A gene's arm always uses the same rule.
     for i in range(8, 14):
         checked(i, files / "geo/GSE158684")
-    wanted = sorted(set(sum(EXTENDED.values(), [])))
+    wanted = sorted(set(sum(targets_by_class.values(), [])))
     symbols = {g: g.capitalize() for g in wanted}
     full = totals(files, symbols.values())
     # Each pass uses all nine classes. GAD1, GAD2 and SLC32A1 need separate exclusions.
@@ -256,6 +262,8 @@ def nuclear(files, out):
     rows, mixtures = [], []
     for excluded in passes:
         relevant = [g for g in wanted if not excluded or symbols[g] in excluded]
+        if not relevant:
+            continue
         parts = {(arm, group): (depth, counts)
                  for arm, group, depth, counts in assigned_nuclei(
                      files, [], [], [symbols[g] for g in relevant], exclude_markers=excluded)}
@@ -265,7 +273,7 @@ def nuclear(files, out):
             rule = ",".join(excluded) or "original"
             if not all(name in counts for depth, counts in parts.values()):
                 raise ValueError("No matching nuclear feature " + name)
-            for cls, targets in EXTENDED.items():
+            for cls, targets in targets_by_class.items():
                 if g not in targets:
                     continue
                 row = dict(gene=g, group=cls, markers_removed=rule)
@@ -304,8 +312,16 @@ def nuclear(files, out):
                 raise ValueError("mixture decomposition failed")
             mixtures.append(dict(gene=g, markers_removed=rule, ctrl_retained=ref, ko_retained=mut,
                                  within=change, composition=mix))
-    write(out, "pools", rows)
-    write(out, "composition", mixtures)
+    write(out, prefix + "pools", rows)
+    write(out, prefix + "composition", mixtures)
+
+
+def strongest(files, out):
+    """Secondary analysis of the five hits from the 0.50 sensitivity check."""
+    # Rab7 and Rab7b are separate features. Retain the former as an assay comparator.
+    classes = "exc inh astro microglia OPC COP NFOL MFOL MOL".split()
+    nuclear(files, out, targets_by_class={k: STRICT + ["RAB7"] for k in classes},
+            prefix="strong_")
 
 
 def totals(files, wanted):
@@ -368,7 +384,7 @@ def transfer(folder, out, data):
         if list(map(len, groups)) != [2]*4:
             raise ValueError("Unexpected arm sizes")
         wt, _, ko, kop = groups
-        for gene in PANEL + SECOND:
+        for gene in EXPOSURE:
             if gene not in counts or np.mean((counts[gene]/denom)[sum(groups, [])]) < 1:
                 continue
             y = np.log2(1+counts[gene]/denom)
@@ -399,7 +415,7 @@ def reference_only(folder, out):
     for row in rows:
         values = np.array(row[8:], float)
         total += values
-        if row[3].upper() in PANEL + SECOND:
+        if row[3].upper() in EXPOSURE:
             counts[row[3].upper()] += values
     with (PREVIOUS.parent / "profiles.tsv").open() as f:
         selected = {r["compound"] for r in csv.DictReader(f, delimiter="\t") if r["selective"] == "1"}
@@ -407,7 +423,7 @@ def reference_only(folder, out):
     if len(active) != 218 or not selected <= set(names):
         raise ValueError("Previous screen identity")
     results = []
-    for gene in sorted(PANEL + SECOND):
+    for gene in EXPOSURE:
         row = dict(gene=gene, vehicle_median_cpm="NA", usable=0, floor="NA",
                    below_0_15="NA", below_floor="NA", prior_three_below="NA",
                    pioglitazone_shift="NA")
@@ -442,6 +458,7 @@ def main():
     reference_only(args.reference, args.out)
     nuclear(args.files, args.out)
     strata_check(args.files, args.out)
+    strongest(args.files, args.out)
 
 
 if __name__ == "__main__":
