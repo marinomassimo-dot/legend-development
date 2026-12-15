@@ -80,7 +80,7 @@ const displayTerm=(term)=>({
 })[term]||term;
 for(const k of [...new Set(all.map(n=>n.kind))].sort())el('kind').add(new Option(displayTerm(k),k));
 const relationType=e=>e.r==='contradicts'?'contradiction':e.r==='qualifies'?'qualification':'ordinary';
-const priority=e=>e.r==='contradicts'?0:e.r==='qualifies'?1:/eviden|support|locator|identity|fond|source/i.test(e.r)?2:3;
+const priority=e=>e.r==='contradicts'?0:e.r==='qualifies'||e.r==='corrects interpretation'?1:/eviden|support|locator|identity|fond|source/i.test(e.r)?2:3;
 const ordered=xs=>[...xs].sort((a,b)=>priority(a)-priority(b)||a.r.localeCompare(b.r)||a.i-b.i);
 const privateSource=n=>(n.kind||'').startsWith('private ')||/^(files\/|\/|\.\.\/)/.test(n.path||'');
 function displaySource(n){const p=n.path||'';if(p.startsWith('https://pubmed.ncbi.nlm.nih.gov/'))return p;const dir=n.kind==='compound'&&!p.endsWith('.md');return 'https://github.com/marinomassimo-dot/legend-development/'+(dir?'tree/':'blob/')+g.commit+'/'+p.split('/').map(encodeURIComponent).join('/')+(dir?'':'#L'+(n.line||1));}
@@ -153,6 +153,17 @@ el('route-find').onclick = () => {
 };
 el('route-clear').onclick = clearRoute;
 function candidates(id){const dir=el('direction').value;return ordered((adjacency.get(id)||[]).filter(e=>allowed(e)&&(dir==='both'||e.dir===dir)));}
+function reviewedCorrection(n) {
+  const text = n.details?.reviewed_correction;
+  if (!text) return null;
+  const box = make('div', '');
+  box.className = 'decision-evidence';
+  const link = make('a', 'Reviewed correction');
+  link.href = '#' + encodeURIComponent('correction:' + n.id);
+  box.append(link, make('p', text));
+  return box;
+}
+
 function decisionEvidence(n) {
   const evidence = n.details?.decision_evidence;
   if (!evidence) return null;
@@ -178,7 +189,7 @@ function decisionEvidence(n) {
   return box;
 }
 
-function show(id,push=true){if(!g.nodes[id])return;const active=document.activeElement,restore=active?.closest?.('#list')?'list':active?.closest?.('#map,#edges')?'map':'';selected=id;navigatorMap.locate(id);edgeLimit=40;if(push&&location.hash!=='#'+encodeURIComponent(id))history.pushState(null,'','#'+encodeURIComponent(id));const n=g.nodes[id];el('maptitle').textContent=n.label;const d=el('details');d.replaceChildren(make('h3',n.label),make('p',chips(n)));const evidence=decisionEvidence(n);if(evidence)d.append(evidence);d.append(sourceLink(n));const ident=make('p',n.id);ident.className='identifier';d.append(ident);const dl=make('dl','');for(const [k,v] of Object.entries(n.details||{}))if(k!=='decision_evidence')dl.append(make('dt',k),make('dd',typeof v==='string'?v:JSON.stringify(v,null,2)));d.append(dl);el('edge-focus').hidden=true;table();draw(n);edgeList();if(restore)(restore==='list'?el('list').querySelector('[aria-current=true]')||el('map').querySelector('.center'):el('map').querySelector('.center'))?.focus({preventScroll:true});}
+function show(id,push=true){if(!g.nodes[id])return;const active=document.activeElement,restore=active?.closest?.('#list')?'list':active?.closest?.('#map,#edges')?'map':'';selected=id;navigatorMap.locate(id);edgeLimit=40;if(push&&location.hash!=='#'+encodeURIComponent(id))history.pushState(null,'','#'+encodeURIComponent(id));const n=g.nodes[id];el('maptitle').textContent=n.label;const d=el('details');d.replaceChildren(make('h3',n.label),make('p',chips(n)));const correction=reviewedCorrection(n);if(correction)d.append(correction);const evidence=decisionEvidence(n);if(evidence)d.append(evidence);d.append(sourceLink(n));const ident=make('p',n.id);ident.className='identifier';d.append(ident);const dl=make('dl','');for(const [k,v] of Object.entries(n.details||{}))if(k!=='decision_evidence'&&k!=='reviewed_correction')dl.append(make('dt',k),make('dd',typeof v==='string'?v:JSON.stringify(v,null,2)));d.append(dl);el('edge-focus').hidden=true;table();draw(n);edgeList();if(restore)(restore==='list'?el('list').querySelector('[aria-current=true]')||el('map').querySelector('.center'):el('map').querySelector('.center'))?.focus({preventScroll:true});}
 function describeEdge(e){const box=el('edge-focus');box.hidden=false;box.replaceChildren(make('h3',displayTerm(e.r)),make('p',g.nodes[e.a].label+' → '+g.nodes[e.b].label),make('p','Recorded source: '+(e.basis||'unspecified')),make('p','Qualification: '+(e.note||'no note recorded')));el('map-status').textContent='Selected edge: '+displayTerm(e.r)+'. Source and qualification are displayed below the map.';}
 function edgeList(){const box=el('edges'),near=selected?candidates(selected):[];box.replaceChildren();el('edge-count').textContent=near.length+' relationships match the current filter · '+visibleEdges.length+' edges drawn, including subsequent hops';for(const e of near.slice(0,edgeLimit)){const card=make('details','');card.className='edge-card';const summary=make('summary',(e.dir==='out'?'→ ':'← ')+displayTerm(e.r)+' · '+g.nodes[e.dst].label);card.append(summary);if(priority(e)<2){const badge=make('span',e.r==='contradicts'?'! Contrary evidence':'≈ Limitation');badge.className='badge '+(e.r==='contradicts'?'bad':'qual');card.append(badge);}card.append(make('p','From: '+g.nodes[e.a].label+'\nTo: '+g.nodes[e.b].label),make('p','Recorded source: '+(e.basis||'unspecified')),make('p','Qualification: '+(e.note||'no note recorded')));const b=make('button','Open linked record');b.onclick=()=>show(e.dst);card.append(b);box.append(card);}if(near.length>edgeLimit){const b=make('button','More connections ('+(near.length-edgeLimit)+')');b.onclick=()=>{edgeLimit+=40;edgeList();};box.append(b);}if(!near.length)box.append(make('p','No relationships match the current filter. Change the relationship type or direction to expand the view.'));}
 const ns='http://www.w3.org/2000/svg';function svg(tag,attrs={}){const x=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,v);return x;}

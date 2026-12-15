@@ -14,6 +14,8 @@ FIELDS = (
     "evidence_scope",
     "surface",
     "panel_text_relation",
+    "reviewed_correction",
+    "source_fields",
     "decision_evidence",
 )
 

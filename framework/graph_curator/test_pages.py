@@ -22,6 +22,15 @@ from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def test_public_review_is_scoped_to_its_question(self):
+        node = dict(id="RP-001", kind="research portfolio", label="Question",
+                    path="research_portfolio.tsv", line=2,
+                    details={"reviewed_correction": "Assay limit", "next_action": "long text"})
+        record = map_record(node, "revision")
+        self.assertEqual(record["reviewed_correction"], "Assay limit")
+        self.assertNotIn("next_action", record)
+        self.assertTrue(record["source"].endswith("research_portfolio.tsv#L2"))
+
     def test_analysis_is_never_a_study_passage(self):
         paper = dict(id="PMID:12345678", kind="bibliographic reference", details={})
         node = dict(id="finding:test", kind="classified finding", path="result.md", line=4,

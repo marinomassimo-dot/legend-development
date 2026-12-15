@@ -432,7 +432,7 @@ def brief_rows(graph):
     """Navigation only. Preserve complete limits on findings, keep large fields out of previews."""
     links = link_index(graph)
     nodes = graph["nodes"]
-    priority = {"contradicts": 0, "qualifies": 1, "classified finding": 2,
+    priority = {"contradicts": 0, "qualifies": 1, "corrects interpretation": 2, "classified finding": 2,
                 "analysis linked to study": 2, "indexed under topic": 2, "related question only": 2,
                 "dossier evidence": 3, "documented in": 3, "paper identity": 3}
     disputed = {end for a, b, rel, _, _ in graph["edges"]
@@ -451,7 +451,11 @@ def brief_rows(graph):
         path = n["path"]
         result = dict(found=True, id=key, kind=n["kind"], status=short(n["status"], 120),
                       source=path if "://" in path else f"{path}:{n['line']}")
-        if n["kind"] == "classified finding":
+        if d.get("reviewed_correction"):
+            result["reviewed_correction"] = d["reviewed_correction"]
+        if n["kind"] == "reviewed correction":
+            result.update(label=n["label"], source_fields=d["source_fields"])
+        elif n["kind"] == "classified finding":
             result.update(label=n["label"], limits=d["evidence_scope"], context=d["context"],
                           endpoint=d["endpoint"], reading_depth=d["reading_depth"])
         else:
