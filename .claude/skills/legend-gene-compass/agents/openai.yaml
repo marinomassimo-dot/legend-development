@@ -1,4 +1,4 @@
 interface:
   display_name: "LEGEND Gene Compass"
-  short_description: "Distinguish RNA changes, harm and possible compensation"
-  default_prompt: "Use $legend-gene-compass to evaluate a genetic loss signature, rank adverse processes by functional consequence and check possible compensation before interpreting a drug response."
+  short_description: "Check RNA reversal against matched genes and compensation"
+  default_prompt: "Use $legend-gene-compass to assess an RNA change against genes matched on expression and initial deficit, checking functional harm and possible compensation."

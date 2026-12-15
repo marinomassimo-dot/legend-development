@@ -9,7 +9,8 @@ import math
 import sys
 from pathlib import Path
 
-from gene_compass import INPUT, compare
+from gene_compass import INPUT, compare, controls, means
+import matched_controls as mc
 
 SKILL = Path(__file__).resolve().parents[1]
 WWOX = SKILL.parents[2] / "disease-models/wwox/research/drug_repurposing/gene_compass_20261215"
@@ -63,39 +64,8 @@ def directions(context):
 
 def shifts(path):
     """Drug minus vehicle, one stratum. Never impute a starting gap."""
-    with path.open(encoding="utf-8-sig", newline="") as f:
-        rows = csv.DictReader(f, delimiter="\t")
-        if tuple(rows.fieldnames or ()) != ("gene", "drug_shift"):
-            raise ValueError("Expected gene and drug_shift")
-        data = {}
-        for r in rows:
-            gene = (r["gene"] or "").strip().upper()
-            if not gene or gene in data or None in r or not r["drug_shift"]:
-                raise ValueError("Missing or repeated measurement")
-            value = float(r["drug_shift"])
-            if not math.isfinite(value):
-                raise ValueError("Non-finite measurement")
-            data[gene] = (None, {"drug_shift": value})
-        if not data:
-            raise ValueError("No measurements")
-        return data
-
-
-def means(path):
-    with path.open(encoding="utf-8-sig", newline="") as f:
-        rows = csv.DictReader(f, delimiter="\t")
-        if tuple(rows.fieldnames or ()) != INPUT:
-            raise ValueError("Expected the six Gene Compass aggregate columns")
-        data = {}
-        for r in rows:
-            gene = (r["gene"] or "").strip().upper()
-            if not gene or gene in data or None in r or any(not r[k] for k in INPUT[1:]):
-                raise ValueError("Missing, duplicate or malformed measurement")
-            loss, *groups = (float(r[k]) for k in INPUT[1:])
-            data[gene] = (loss, compare(loss, *groups))
-        if not data:
-            raise ValueError("No measurements")
-        return data
+    return {g: (None, {"drug_shift": v}) for g, (v,) in
+            mc.read_values(path, ("gene", "drug_shift")).items()}
 
 
 def transfer(context):
@@ -210,6 +180,8 @@ def main(args=None, stream=None):
     cli.add_argument("--endpoint", choices=("seizures", "development"))
     cli.add_argument("--genes", nargs="+", default=[])
     data = cli.add_mutually_exclusive_group()
+    data.add_argument("--matrix", type=Path, help="Four-arm means with full control universe")
+    data.add_argument("--shift-matrix", type=Path, help="Drug shifts with full control universe, needs --selection")
     data.add_argument("--means", type=Path, help="Four-arm research group means only")
     data.add_argument("--shifts", type=Path, help="Two aggregate columns: gene and drug_shift")
     cli.add_argument("--model", choices=("wwox", "transfer", "reference"), help="Required with input file")
@@ -217,17 +189,36 @@ def main(args=None, stream=None):
                      help="Adverse functional finding under the same exposure overrides RNA")
     data.add_argument("--four-ap", action="store_true", help="Adverse, non-WWOX slice control in ctx")
     data.add_argument("--pioglitazone", action="store_true", help="Ndufs4 transfer example in ctx or hip")
+    mc.add_options(cli)
     opt = cli.parse_args(args)
-    if bool(opt.means or opt.shifts) != bool(opt.model) or (opt.means and opt.model=="reference"):
-        cli.error("Label input using --model. Reference-only data require --shifts")
+    four, shifts_file = opt.means or opt.matrix, opt.shifts or opt.shift_matrix
+    if bool(four or shifts_file) != bool(opt.model) or (four and opt.model == "reference"):
+        cli.error("Label input using --model. Reference-only data require shifts")
     if opt.four_ap and opt.context != "ctx":
         cli.error("Use ctx for the neocortical adverse control")
     if opt.pioglitazone and opt.context not in ("ctx", "hip"):
         cli.error("The built-in transfer covers ctx and hip only")
-    if opt.function != "unknown" and not (opt.means or opt.shifts):
+    if opt.function != "unknown" and not (four or shifts_file):
         cli.error("Attach function only to an explicitly supplied exposure")
     effects = None
-    if opt.four_ap:
+    anchors = directions(opt.context)
+    universe = None
+    if opt.matrix or opt.shift_matrix:
+        if opt.background:
+            cli.error("A full matrix already supplies its background")
+        fields = ("gene", *INPUT[2:]) if opt.matrix else ("gene", "drug_shift")
+        universe = mc.read_values(four or shifts_file, fields)
+        effects = {}
+        for gene in sorted(anchors.keys() & universe.keys()):
+            arms = universe[gene]
+            if opt.matrix:
+                loss = anchors[gene]
+                effects[gene] = (loss, dict(reference_level=arms[0], **compare(loss, *arms)))
+            else:
+                effects[gene] = (None, {"drug_shift": arms[0]})
+        if not effects:
+            cli.error("No WWOX panel genes in the matrix")
+    elif opt.four_ap:
         effects = challenge()
         opt.function = "adverse"
         opt.model = "four_ap_reference"
@@ -238,12 +229,20 @@ def main(args=None, stream=None):
     elif opt.shifts:
         effects = shifts(opt.shifts)
     model = "Ndufs4_transfer" if opt.pioglitazone else opt.model or "none"
-    rows = report(opt.context, opt.endpoint, opt.genes, effects, model, opt.function)
+    # Complete matrices also report missing panel genes unless a display subset was requested.
+    requested = opt.genes or (anchors.keys() if universe is not None else ())
+    rows = report(opt.context, opt.endpoint, requested, effects, model, opt.function)
     if not rows:
         cli.error("No applicable record for that endpoint. Try without --endpoint")
-    writer = csv.DictWriter(stream or sys.stdout, fieldnames=rows[0], delimiter="\t", lineterminator="\n")
-    writer.writeheader()
-    writer.writerows(rows)
+    if opt.background and not (four or shifts_file):
+        cli.error("Use --means or --shifts for matching. Built-in examples lack the full assay.")
+    matches = controls(opt, effects, anchors, projection=bool(shifts_file), universe=universe)
+    for row in rows:
+        status = "no_exposure_data"
+        if row["drug_shift"] != "NA":
+            status = "needs_background" if row["baseline"] != "NA" else "needs_disease_baseline_and_background"
+        row.update(matches.get(row["gene"], mc.empty(status)))
+    mc.write_rows(rows, stream or sys.stdout)
 
 
 if __name__ == "__main__":

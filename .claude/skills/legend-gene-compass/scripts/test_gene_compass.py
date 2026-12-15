@@ -150,5 +150,154 @@ class DirectionTest(unittest.TestCase):
                 self.run_reader("--context", "ctx", "--model", "wwox", "--means", f.name)
 
 
+class MatchingTest(unittest.TestCase):
+    def setUp(self):
+        import argparse
+        import matched_controls as mc
+        from pathlib import Path
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        parser = argparse.ArgumentParser()
+        mc.add_options(parser)
+        self.opt = parser.parse_args([])
+        self.opt.background = self.tsv("controls", INPUT[:1]+INPUT[2:], [
+            ("B", 5, 5, 4, 4.5),  # tie in both metrics
+            ("A", 5, 5.4, 4, 4.6),  # closer, largely due to shared response
+            ("C", 5, 5, 4, 3.9),
+            ("LARGE", 5, 5, 2, 5), ("RARE", 1, 1, 0, 1),
+            ("OPPOSITE", 5, 5, 6, 5), ("SMALL", 5, 5, 4.95, 5),
+            ("NPTX2", 5, 5, 4, 4.5), ("Arc", 5, 5, 4, 4.5)])
+        self.path = self.tsv("targets", INPUT, [("ARC", -1, 5, 5, 4, 4.5)])
+
+    def tsv(self, name, header, rows):
+        import csv
+        path = self.root/name
+        with path.open("w") as f:
+            writer = csv.writer(f, delimiter="\t")
+            writer.writerow(header)
+            writer.writerows(rows)
+        return path
+
+    def result(self):
+        import gene_compass as gc
+        return gc.controls(self.opt, gc.means(self.path), {"ARC": -1, "NPTX2": 1})["ARC"]
+
+    def test_primary_is_bounded_even_when_more_neighbors_are_requested(self):
+        r = self.result()
+        self.assertEqual((r["bounded_n"], r["nearest_n"], r["nearest_within_n"]), (3, 5, 3))
+        self.assertEqual((r["bounded_closer_n"], r["bounded_gain_ge"], r["bounded_joint_ge"]), (2, 2, 1))
+        self.assertEqual((r["match_status"],r["match_mode"]), ("sparse_controls","same_baseline"))
+        self.assertEqual(r["bounded_gain_excess"], 0)
+        self.opt.neighbors = 1
+        self.opt.min_controls = 3
+        self.assertEqual(self.result()["nearest_n"],1)
+        self.assertEqual(self.result()["bounded_n"],3)
+        self.assertEqual(self.result()["match_status"],"matched")
+
+    def test_disjoint_selection_freezes_denominator_and_exposes_regression(self):
+        self.opt.background = self.tsv("controls", INPUT[:1]+INPUT[2:],
+                                       [("B", 4, 5, 5, 4), ("A", 5, 5, 4, 4.5)])
+        self.opt.selection = self.tsv("selection", ("gene", "reference_vehicle", "mutant_vehicle"),
+                                      [("B", 5, 4), ("A", 8, 7), ("ARC", 5, 4)])
+        r = self.result()
+        self.assertEqual((r["bounded_n"], r["bounded_confirmed_n"],r["match_mode"]), (1,0,"separate_baseline"))
+        self.path = self.tsv("targets", INPUT, [("ARC", -1, 5, 5, 4.9, 5)])
+        self.assertEqual(self.result()["match_status"],"baseline_not_confirmed")
+
+    def test_upregulated_target_and_no_close_controls(self):
+        import gene_compass as gc
+        self.path = self.tsv("targets", INPUT, [("UP", 1, 5, 5, 6, 5.5)])
+        r = gc.controls(self.opt, gc.means(self.path))["UP"]
+        self.assertEqual((r["bounded_n"],r["target_oriented"],r["bounded_joint_ge"]), (1,.5,1))
+        self.path = self.tsv("targets", INPUT, [("UP", 1, 8, 8, 9, 8.5)])
+        r = gc.controls(self.opt, gc.means(self.path))["UP"]
+        self.assertEqual((r["match_status"],r["bounded_n"],r["bounded_joint_ge"]),("no_close_controls",0,"NA"))
+        self.assertEqual(r["nearest_n"],1)
+
+    def test_direction_preserves_veto_and_excludes_all_anchors(self):
+        import csv
+        import direction
+        buf = io.StringIO()
+        direction.main(["--context","ctx","--model","transfer","--means",str(self.path),
+                        "--function","adverse","--background",str(self.opt.background),
+                        "--pairs-out",str(self.root/"audit")],buf)
+        row = next(csv.DictReader(io.StringIO(buf.getvalue()), delimiter="\t"))
+        self.assertTrue(row["assessment"].startswith("reject_functional_rescue"))
+        self.assertEqual(row["bounded_n"],"3")
+        with (self.root/"audit").open() as f:
+            ids = [r["control"] for r in csv.DictReader(f, delimiter="\t")]
+        self.assertEqual(ids[:3],["A","B","C"])
+        self.assertNotIn("NPTX2",ids)
+
+    def test_projection_never_imputes_rescue(self):
+        import csv
+        import direction
+        shifts = self.tsv("shifts",("gene","drug_shift"),[("NPTX2",-.8)])
+        bg = self.tsv("peers",("gene","drug_shift"),[("B",-.9)])
+        select = self.tsv("start",("gene","reference_vehicle","mutant_vehicle"),[("NPTX2",2,3),("B",2,3)])
+        args = ["--context","ctx","--model","reference","--shifts",str(shifts),"--background",str(bg)]
+        with self.assertRaises(ValueError):
+            direction.main(args,io.StringIO())
+        buf = io.StringIO()
+        direction.main(args+["--selection",str(select)],buf)
+        row = next(csv.DictReader(io.StringIO(buf.getvalue()), delimiter="\t"))
+        self.assertEqual((row["match_mode"],row["bounded_oriented_ge"]),("projection","1"))
+        self.assertIn("check_loss_of_compensation",row["assessment"])
+        for k in ("bounded_joint_ge","target_gain","interaction","distance_gain","bounded_closer_n"):
+            self.assertEqual(row[k],"NA")
+
+    def test_complete_matrix_uses_implicit_universe_and_reports_missing_genes(self):
+        import csv
+        import direction
+        buf = io.StringIO()
+        direction.main(["--matrix",str(self.opt.background),"--model","transfer","--context","ctx"],buf)
+        rows = {r["gene"]: r for r in csv.DictReader(io.StringIO(buf.getvalue()), delimiter="\t")}
+        self.assertEqual(len(rows),107)
+        self.assertEqual(rows["ARC"]["bounded_n"],"3")
+        self.assertEqual(rows["NPTX2"]["match_status"],"discordant_or_small_baseline")
+        self.assertEqual(rows["SLC16A7"]["match_status"],"no_exposure_data")
+
+    def test_projection_with_independent_baseline_and_empty_audit(self):
+        import csv
+        import direction
+        matrix = self.tsv("matrix",("gene","drug_shift"),[("ARC",1),("B",.9)])
+        select = self.tsv("start",("gene","reference_vehicle","mutant_vehicle"),[("ARC",3,2),("B",2,3)])
+        buf = io.StringIO()
+        args = ["--shift-matrix",str(matrix),"--context","ctx","--model","reference","--genes","ARC",
+                "--selection",str(select),"--pairs-out",str(self.root/"audit")]
+        direction.main(args,buf)
+        row = next(csv.DictReader(io.StringIO(buf.getvalue()), delimiter="\t"))
+        self.assertEqual(row["match_status"],"no_close_controls")
+        self.assertEqual(len((self.root/"audit").read_text().splitlines()),1)
+        with self.assertRaises(FileExistsError):
+            direction.main(args,io.StringIO())
+
+    def test_validation(self):
+        self.opt.gap_window = float("nan")
+        with self.assertRaises(ValueError):
+            self.result()
+        self.opt.gap_window = .15
+        self.opt.selection = self.tsv("selection",("gene","reference_vehicle","mutant_vehicle"),[("ARC",5,4)])
+        with self.assertRaises(ValueError):
+            self.result()
+        self.opt.selection = None
+        for rows in [[("A",1,2,3,4),("a",1,2,3,4)],[("A",1,2,3,"inf")]]:
+            self.opt.background = self.tsv("controls",INPUT[:1]+INPUT[2:],rows)
+            with self.assertRaises(ValueError):
+                self.result()
+
+    def test_mismatch_unanchored_and_no_background(self):
+        import gene_compass as gc
+        self.path = self.tsv("targets",INPUT,[("ARC",1,5,5,4,4.5),("U",0,5,5,4,4.5),
+                                                 ("S",-1,5,5,5.1,5)])
+        rows=gc.controls(self.opt,gc.means(self.path),{"ARC":-1,"U":0,"S":-1})
+        self.assertEqual([x["match_status"] for x in rows.values()],
+                         ["anchor_mismatch","no_stable_anchor","discordant_or_small_baseline"])
+        buf = io.StringIO()
+        main(self.path,buf)
+        self.assertIn("needs_background",buf.getvalue())
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)
