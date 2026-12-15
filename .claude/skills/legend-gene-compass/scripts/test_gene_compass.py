@@ -27,5 +27,102 @@ class CompassTest(unittest.TestCase):
                 main(f.name, io.StringIO())
 
 
+
+class DirectionTest(unittest.TestCase):
+    def run_reader(self, *args):
+        import csv
+        import direction
+        buf = io.StringIO()
+        direction.main(list(args), buf)
+        return list(csv.DictReader(io.StringIO(buf.getvalue()), delimiter="\t"))
+
+    def test_strata(self):
+        import direction
+        self.assertEqual([direction.directions(c)["NPTX2"] for c in direction.CONTEXTS],
+                         [1, 1, 1, -1, 0])
+        for context in direction.CONTEXTS:
+            rows = direction.report(context)
+            self.assertEqual(len(set(x["gene"] for x in rows)), 107)
+            self.assertEqual([x["severity"] for x in rows],
+                             sorted([x["severity"] for x in rows], reverse=True))
+            for r in rows:
+                if r["severity"]:
+                    self.assertIn(r["role"], ("damage_marker", "harm_hypothesis"))
+                    self.assertEqual(r["direction"], -1)
+                if r["role"] == "protect_hypothesis":
+                    self.assertEqual((r["severity"], r["direction"]), (0, 1))
+
+    def test_protection_not_portable_across_deletions(self):
+        for c in ("nestin", "null"):
+            row, = self.run_reader("--context", c, "--genes", "NPTX2")
+            self.assertEqual(row["role"], "unresolved")
+
+    def test_risk_survives_endpoint_filter(self):
+        for goal, gene, true_goal in [("development", "NPTX2", "seizures"),
+                                       ("development", "NPY", "seizures"),
+                                       ("seizures", "SLC2A4", "development")]:
+            row, = self.run_reader("--context", "ctx", "--pioglitazone",
+                                   "--endpoint", goal, "--genes", gene)
+            self.assertEqual(row["endpoint"], true_goal)
+            self.assertIn("check_loss_of_compensation", row["assessment"])
+            self.assertIn("no_benefit_direction", row["assessment"])
+            self.assertEqual(row["model"], "Ndufs4_transfer")
+
+    def test_mismatch_and_possible_compensation(self):
+        import direction
+        for anchor, wt, ko, post in [(1, 2, 1, 0), (-1, 2, 3, 1)]:
+            flags = direction.interpretation("protect_hypothesis", 1, anchor,
+                                             compare(anchor, wt, wt, ko, post))
+            self.assertIn("check_loss_of_compensation", flags)
+            self.assertIn("no_transfer", flags)
+            self.assertNotIn("closer", flags)
+
+    def test_rounding_and_unknown_replication(self):
+        import direction
+        r = compare(-1, 4, 4, 3.9, 4.1)
+        self.assertEqual(r["distance_gain"], 0)
+        flags = direction.interpretation("harm_hypothesis", -1, -1, r)
+        for word in ("crosses_reference", "unchanged_distance", "aggregate_only"):
+            self.assertIn(word, flags)
+
+    def test_control_blocks_false_rescue(self):
+        rows = self.run_reader("--context", "ctx", "--four-ap", "--genes", "Arc", "Egr1", "Nptx2")
+        self.assertEqual(len(rows), 3)
+        for r in rows:
+            self.assertGreater(float(r["drug_shift"]), 1)
+            self.assertIn("reject_functional_rescue", r["assessment"])
+            self.assertEqual(r["distance_gain"], "NA")
+
+    def test_unknown_and_missing(self):
+        rows = self.run_reader("--context", "ctx", "--genes", "EXAMPLE", "WWOX", "KCNC2")
+        self.assertEqual({r["assessment"] for r in rows},
+                         {"no_anchor", "verify_protein", "unstable_low_or_small"})
+        self.assertEqual({r["severity"] for r in rows}, {"0"})
+
+    def test_only_effects(self):
+        with tempfile.NamedTemporaryFile(mode="w+") as f:
+            f.write("gene\tdrug_shift\nARC\t1\nNPTX2\t-0.8\n")
+            f.flush()
+            rows = self.run_reader("--context", "ctx", "--model", "reference", "--shifts", f.name)
+            self.assertTrue(all(r["baseline"] == "NA" and "no_baseline" in r["assessment"] for r in rows))
+            self.assertTrue(any("check_loss_of_compensation" in r["assessment"] for r in rows))
+            f.write("arc\t3\n")
+            f.flush()
+            with self.assertRaises(ValueError):
+                self.run_reader("--context", "ctx", "--model", "reference", "--shifts", f.name)
+
+    def test_aggregate_input(self):
+        with tempfile.NamedTemporaryFile(mode="w+") as f:
+            f.write("\t".join(INPUT) + "\nARC\t-1\t5\t5\t4.999999\t5\n")
+            f.flush()
+            row, = self.run_reader("--context", "ctx", "--model", "wwox", "--means", f.name)
+            self.assertIn("aggregate_only", row["assessment"])
+            self.assertIn("function_required", row["assessment"])
+            f.write("GAMT\t-1\t5\t5\t3\tnan\n")
+            f.flush()
+            with self.assertRaises(ValueError):
+                self.run_reader("--context", "ctx", "--model", "wwox", "--means", f.name)
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)

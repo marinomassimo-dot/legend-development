@@ -6,6 +6,8 @@
 
 Atlas at 0aa9fbd18 returned no pioglitazone hit. Nodes `compound:metformin` and `compound:riboflavin` led to the [AMPK and developmental stage comparison](../continuous_compounds/metformin/exposure_and_ampk_20261127.md) and [flavin compartment check](../continuous_compounds/riboflavin/flavins.md). The [archived Q2 model, row 76](../generation_it22_p1_20261103/eng_merged/candidates_Q2.tsv#L76) actually placed pioglitazone hydrochloride in the mimic arm for increased HK2 and SLC2A1 through PPARG. A network prediction cannot identify a favorable metabolic flux. This follow-up tests the RNA premise directly. The original drug screen and the genetic phenotype were known. The separate nuclear check below is exploratory.
 
+> **Follow-up, 15 December 2026.** The [Gene Compass analysis of adverse and compensatory processes](../gene_compass_20261215/README.md) extends the comparison to additional genes and checks each region against untreated controls. The original analysis and prioritization below stand.
+
 ## 1. What is shared with the two knockout studies?
 
 Differences below are knockout minus control means on log2(1 + abundance), normalizing counts to CPM for human organoids and using summed transcript TPM for mouse. These are separate comparisons. The units are libraries, without an assumption of separate donors or independent animals across regions.

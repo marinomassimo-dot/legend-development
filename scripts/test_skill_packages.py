@@ -23,6 +23,7 @@ EXPECTED_NON_CONTENT_ASSETS = {
     "legend-batch-inferential-sweep/scripts/test_batch_inferential_sweep.py",
     "legend-dashboard/agents/openai.yaml",
     "legend-gene-compass/agents/openai.yaml",
+    "legend-gene-compass/scripts/direction.py",
     "legend-gene-compass/scripts/gene_compass.py",
     "legend-gene-compass/scripts/test_gene_compass.py",
     "legend-hypothesis-forge/scripts/kg_thin_slice.py",

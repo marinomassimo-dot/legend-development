@@ -14,7 +14,9 @@ def compare(loss, reference_vehicle, reference_drug, mutant_vehicle, mutant_drug
     after = mutant_drug - reference_vehicle
     drug = mutant_drug - mutant_vehicle
     drift = reference_drug - reference_vehicle
-    gain = abs(before) - abs(after)
+    # A symmetric crossing can differ only by floating-point rounding.
+    gain = (0.0 if math.isclose(abs(before), abs(after), rel_tol=1e-12, abs_tol=1e-12)
+            else abs(before) - abs(after))
     return dict(concordant=int(loss * before > 0), baseline=before, drug_shift=drug,
                 reference_shift=drift, interaction=drug-drift, residual=after,
                 distance_gain=gain, treated_gap=mutant_drug-reference_drug,

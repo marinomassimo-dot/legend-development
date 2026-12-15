@@ -1,6 +1,6 @@
 ---
 name: legend-gene-compass
-description: Start a repurposing comparison from a defined genetic perturbation and its measured RNA signature. Use for inverse drug screens, testing genotype-dependent rescue or distinguishing gene normalization from generic activity, stress and loss of function.
+description: Start a repurposing comparison from a defined genetic perturbation and its measured RNA signature. Use for inverse screens, possible harmful versus compensatory changes, WWOX functional consequences and genotype-dependent drug responses.
 ---
 
 # LEGEND Gene Compass
@@ -12,6 +12,10 @@ Start with the genetic lesion and a functional question. A transcript can be com
 1. Check the existing dossier, nearest comparison and strongest objection. In LEGEND use the [lookup route](../../../framework/manuals/scientific_graph.md#choose-the-lookup), existing data and [reading protocol](../../../framework/protocols/fulltext_read_receipt.md). Record the revision and prior exposure to the result. Mark any choices made after inspection.
 2. Freeze the reference and lesion (allele, cell type, developmental stage, organ and species), unit of replication, direction or acceptable band and the counterexample that would reverse a decision. Keep tissue surrogates, for example nasal RNA, separate. Check whether a comparator has the deficit before calling anything a rescue. Distinguish late intervention after a measured deficit from prevention.
 3. Build the signature without using the candidate response. Keep accession, contrast, abundance, exclusions, orthology, raw inputs or hashes, uncertainty and drop-one-unit stability. Report discordances by age and region. Counts from many nuclei in one pool still describe one pool. If composition could change the sign, recheck within cell classes and with matched depth or state.
+
+## Decide which direction matters
+
+Before evaluating a reversal, use the [functional direction guide](references/direction.md). Keep damage markers, potential drivers, possible protective responses and unresolved changes separate. Order adverse processes by functional consequence and show causal evidence independently. For WWOX use the [context-specific reader](./scripts/direction.py) and review all compensation warnings even when the average signature improves. Never infer a therapeutic direction from correlation. Shared LEGEND examples use public disease-level data only.
 
 ## Test directional transfer
 
