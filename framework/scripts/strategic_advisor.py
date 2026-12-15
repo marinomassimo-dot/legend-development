@@ -1821,6 +1821,9 @@ def waiting_work(campaign: Path, now: dt.datetime | None = None) -> dict[str, An
     return {"minutes_since_host_edit": minutes, "last_host_edit": {"utc": _utc(last) if last else None, "kind": kind}, "waiting_without_resume": bare, "line": line}
 
 
+TICK_EVENTS_SHOWN = 12     # 2026-12-15 (ADV STRATEGY-42): the tick showed the OLDEST 12 of the stored events and said nothing of the rest; it shows the newest 12 and always the total and the omitted count (view only)
+
+
 def tick(campaign: Path) -> dict[str, Any]:
     """The hourly check: mostly mechanical, no model. Verdicts: NONE (nothing new: reuse the previous assessment), EVALUATE (one strategic evaluation is due), and the reasons it is not
     (RUNNING, DISABLED, EXPIRED, BUDGET, DEFERRED). A stalled mandate is reported, not restarted: recovery stays with the mandate watch."""
@@ -1982,7 +1985,8 @@ def tick(campaign: Path) -> dict[str, Any]:
             "queue": {**obs["queue"], "scope": "written executable tasks only; not a statement about the portfolio", "blocked_paths": [{k: w.get(k, "") for k in ("task", "step", "blocker")} for w in obs["waits"]], "portfolio_ready": list(obs["portfolio"].get("actionable") or [])},
             "last_incomplete": state.get("last_incomplete") or {},
             "operator_controls": [f"{c['kind']}: {c['text']}" for c in (active_suspensions(ctl) + [c for c in ctl if c["kind"] in ("URGENT", "INTEGRATION")])[-6:]],
-            "events": obs["events"][:12], "open_mandates": obs["open_mandates"], "waiting_on": [f"{w['task']}: {w['blocker'][:70]}" for w in obs["waits"]][:4] + ([f"... {len(obs['waits'])} in all"] if len(obs["waits"]) > 4 else []),
+            "events": list(reversed(obs["events"]))[:TICK_EVENTS_SHOWN], "events_total": len(obs["events"]), "events_omitted": max(0, len(obs["events"]) - TICK_EVENTS_SHOWN),
+            "events_read": f"newest first; the full list, oldest first, is `pending_events` in {_state_path(campaign)}", "open_mandates": obs["open_mandates"], "waiting_on": [f"{w['task']}: {w['blocker'][:70]}" for w in obs["waits"]][:4] + ([f"... {len(obs['waits'])} in all"] if len(obs["waits"]) > 4 else []),
              "portfolio": {k: obs["portfolio"][k] for k in ("path", "available", "actionable", "errors")},
             "sessions": obs["sessions"], "activity": activity, "digest": digest,
             "recall": recall,
