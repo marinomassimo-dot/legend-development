@@ -32,6 +32,9 @@ RULES = [
     ("scripts/test_fresh_clone_reader_journey.py", lambda c: _any(c, "*.md")),
     # #2237, #2277, #2285: a new document or script naming a command that does not exist
     ("scripts/test_documented_commands.py", lambda c: _any(c, "*.py", "*.md")),
+    # 2026-12-15 (gate runs #3946 to #3951 red from 7566d6942, about 70 minutes each): a manual named the depth `complete_fulltext_read` and no landing ran this 0.1 s suite. The paths are its INSTRUCTION_SURFACES
+    ("scripts/test_locator_obligation_reaches_every_route.py",
+     lambda c: _any(c, "CLAUDE.md", "AGENTS.md", ".claude/skills/*/SKILL.md", ".claude/agents/*.md", "framework/manuals/*.md", "framework/protocols/*.md", "framework/instruction/*.md", "scripts/test_locator_obligation_reaches_every_route.py")),
     # #2067: a ragged TSV
     ("scripts/test_structured_data_integrity.py", lambda c: _any(c, "*.tsv", "*.csv", "*.json", "*.jsonl")),
     ("scripts/test_link_targets.py", lambda c: _any(c, "*.md")),
