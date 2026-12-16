@@ -343,5 +343,19 @@ class ScientistGraphTest(unittest.TestCase):
             self.assertEqual(atlas.usage(p, since="2100-01-01")["observations"], 0)
 
 
+
+class LiveFindings(unittest.TestCase):
+    """2026-12-15 (ADV): a *.finding.json whose `limits` was 691 characters (the bound is 600) landed with the gate PASS and broke `open finding:<id>` and the Atlas read. The landing selector runs this class for any changed finding file (2 s)."""
+
+    def test_every_committed_finding_file_builds_into_the_graph(self):
+        root = atlas.ROOT
+        files = subprocess.check_output(["git", "ls-files", "-z", "--", "disease-models/wwox/research/*.finding.json"], cwd=root, text=True).split("\0")
+        files = [f for f in files if f]
+        if not files:
+            self.skipTest("no committed finding file in this checkout")
+        graph = atlas.graph_at(root, "HEAD")       # raises ValueError with the file name for an invalid field, a bad identity or a duplicate id: the Atlas read would fail the same way
+        nodes = [n for n in graph["nodes"].values() if n["kind"] == "classified finding"]
+        self.assertEqual(len(nodes) + graph["unresolved"].get("finding needs review", 0), len(files))
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
