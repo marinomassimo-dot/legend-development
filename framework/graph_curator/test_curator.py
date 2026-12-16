@@ -179,17 +179,32 @@ class CuratorTest(unittest.TestCase):
         self.assertTrue([e for e in errors if e[0] == "unmounted"])
         self.assertNotIn("worktree rimosso durante la scansione", excluded)
 
-    def test_status_says_whether_the_installed_public_reader_is_the_intended_one(self):
-        from curator import public_reader_status
-        root = Path(self.temp.name)
-        self.assertEqual(public_reader_status(root)["current"], False)                       # nothing installed
+    def test_status_compares_the_installed_public_reader_with_the_source_at_the_revision_it_describes(self):
+        """2026-12-16 (ADV STRATEGY-62): the installed worker has no sibling agent_access.py, and the revision described is not always the checkout. Unknown target is not a mismatch."""
+        from curator import public_reader_status, READER
+        root = self.root
+        def commit(text, message):
+            (root / READER).parent.mkdir(parents=True, exist_ok=True)
+            (root / READER).write_text(text)
+            subprocess.run(["git", "-C", str(root), "add", READER], check=True)
+            subprocess.run(["git", "-C", str(root), "-c", "user.name=Test", "-c", "user.email=test@example.invalid", "commit", "-qm", message], check=True)
+            return subprocess.check_output(["git", "-C", str(root), "rev-parse", "HEAD"], text=True).strip()
+        first = commit("reader one\n", "one")
         installed = root / "files/graph-curation/bin/public-atlas/agent_access.py"
+        self.assertIsNone(public_reader_status(root, first)["installed"])                    # nothing installed: a known target, no reader
+        self.assertFalse(public_reader_status(root, first)["current"])
         installed.parent.mkdir(parents=True)
-        installed.write_text("old reader\n")
-        stale = public_reader_status(root)
-        self.assertFalse(stale["current"]); self.assertNotEqual(stale["installed"], stale["intended"])
-        installed.write_bytes((Path(__file__).with_name("agent_access.py")).read_bytes())
-        self.assertTrue(public_reader_status(root)["current"])
+        installed.write_text("reader one\n")                                                   # no sibling file anywhere: the worker's installed layout
+        self.assertTrue(public_reader_status(root, first)["current"])
+        second = commit("reader two\n", "two")                                                 # the revision described differs from the checkout's older one
+        self.assertTrue(public_reader_status(root, first)["current"])
+        self.assertFalse(public_reader_status(root, second)["current"])
+        installed.write_text("reader two\n")                                                   # a changed installed file
+        self.assertTrue(public_reader_status(root, second)["current"])
+        installed.write_text("reader two, edited\n")
+        self.assertFalse(public_reader_status(root, second)["current"])
+        unknown = public_reader_status(root, "0" * 40)                                         # an unavailable target reads as unknown, separate from a mismatch
+        self.assertIsNone(unknown["current"]); self.assertIsNone(unknown["intended"])
 
     def test_curator_proposals_require_exact_evidence_and_retire_on_source_change(self):
         self.scan()
