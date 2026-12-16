@@ -290,14 +290,18 @@ def link_research_context(graph):
     translations, text matches and graph distance cannot establish the link.
     """
     nodes = graph["nodes"]
-    by_path = defaultdict(set)
-    for cid, node in nodes.items():
-        if node["kind"] == "compound" and node.get("path", "").startswith(source.DRUG + "continuous_compounds/"):
-            by_path[node["path"] + "/README.md"].add(cid)
+    # Registered compounds can point at the aggregate register instead of a folder.
+    # Join through the same document node on both sides, using only the top README.
+    owners = defaultdict(set)
+    for cid, doc, kind, _, _ in graph["edges"]:
+        if kind == "dossier" and nodes[cid]["kind"] == "compound":
+            expected = source.DRUG + "continuous_compounds/" + cid.removeprefix("compound:") + "/README.md"
+            if nodes[doc].get("path") == expected:
+                owners[doc].add(cid)
     dossiers, findings = defaultdict(set), defaultdict(dict)
     for a, b, kind, basis, note in graph["edges"]:
         if kind == "catalogued dossier association":
-            dossiers[a].update(by_path.get(nodes[b].get("path"), ()))
+            dossiers[a].update(owners.get(b, ()))
         if kind == "related question only" and nodes[a]["kind"] == "classified finding":
             findings[b][a] = basis
     for group, targets in sorted(dossiers.items()):

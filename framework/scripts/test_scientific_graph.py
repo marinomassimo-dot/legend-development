@@ -103,11 +103,12 @@ class ScientistGraphTest(unittest.TestCase):
         graph = {"nodes": {"finding:test": {"kind": "classified finding"}},
                  "edges": [("finding:test", "compound:a", "related question only", "card", "")]}
         for key in ("a", "b"):
-            graph["nodes"]["compound:" + key] = {"kind": "compound", "path": path + key}
+            graph["nodes"]["compound:" + key] = {"kind": "compound", "path": path + "README.md"}
+            graph["edges"].append(("compound:" + key, key, "dossier", "ref", ""))
             graph["nodes"][key] = {"kind": "dossier", "path": path + key + "/README.md"}
             graph["edges"].append(("working-compound:x", key, "catalogued dossier association", "ref", ""))
         atlas.link_research_context(graph)
-        self.assertEqual(len(graph["edges"]), 3)
+        self.assertEqual(len(graph["edges"]), 5)
         graph["edges"].pop()
         atlas.link_research_context(graph)
         self.assertEqual(graph["edges"][-1][:3], ("working-compound:x", "finding:test", "related research"))
