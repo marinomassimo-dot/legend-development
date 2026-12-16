@@ -511,6 +511,9 @@ def brief_rows(graph):
             result["reviewed_correction"] = d["reviewed_correction"]
         if n["kind"] == "reviewed correction":
             result.update(label=n["label"], source_fields=d["source_fields"])
+        elif n["kind"] == "intervention card":
+            result.update(label=n["label"])
+            result.update({k: d[k] for k in ("directional_summary", "assessment", "limits", "input_sha256") if k in d})
         elif n["kind"] == "classified finding":
             result.update({k: d[k] for k in ("attribution", "version", "evidence_sets") if k in d})
             result.update(label=n["label"], limits=d["evidence_scope"], context=d["context"],

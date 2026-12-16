@@ -997,6 +997,10 @@ const navigatorMap = (() => {
     if (effect(id)) box.append(make('p', effect(id) + ' · ' + (d.endpoint || n.label)));
     if (d.epistemic_status || d.evidence_scope)
       box.append(make('p', [d.epistemic_status, d.evidence_scope].filter(Boolean).join(' · ')));
+    if (n.kind === 'intervention card') {
+      box.append(make('p', [d.directional_summary, d.assessment].filter(Boolean).join(' · ')));
+      for (const limit of d.limits || []) box.append(make('p', limit));
+    }
     if (d.attribution || d.version || d.evidence_sets)
       box.append(make('p', [d.attribution, d.version, ...(d.evidence_sets || [])].filter(Boolean).join(' · ')));
     box.append(sourceLink(n));

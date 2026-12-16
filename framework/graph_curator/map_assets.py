@@ -61,6 +61,14 @@ def record(node, revision):
         "line": node.get("line"),
         **{key: details[key] for key in FIELDS if key in details},
     }
+    if node["kind"] == "intervention card":
+        result.update({k: details[k] for k in ("directional_summary", "assessment", "limits", "input_sha256")
+                       if k in details})
+    elif node["kind"] in ("disease assertions", "drug assertions"):
+        # Keep the card URL and the original source locator separate.
+        for key in ("source", "locator"):
+            if details.get(key):
+                result["assertion_" + key] = details[key]
     evidence = result.get("decision_evidence", {})
     exact = evidence.get("source", {})
     if exact.get("locator"):

@@ -75,6 +75,14 @@ Open `evidence-set:gse158684-syn1-p17-hippocampus` to see several analyses of th
 
 A finding must explicitly link a compound via `related`. The ranking catalogue must resolve to one registered compound through its dossier README. The resulting research links are for navigation only. They never assign a score. Check the full compound card, brief, both goals and scenarios in the new edition. Review any change to a ranking rationale separately. A superseded or withdrawn finding should disappear from active views. Preserve its history in Git.
 
+### Intervention cards and physiological packages
+
+The graph accepts a single `disease_assertion` or a list of `disease_assertions`. Both formats expose one node per assertion. The input digest covers the sorted JSON input encoded by the bridge. The card URL and the original assertion source and locator have separate fields in the reader. A matching digest verifies the input representation only. Rebuild the card and compare the entire result before relying on its interpretation.
+
+For conflicting exact matches, the bridge returns `UNRESOLVED` with the candidate identifiers. Reconcile contexts and competing results before reuse. Within a physiological package the reader rejects duplicate primary keys and repeated identical consumer links. Local IDs can recur in other packages.
+
+Keep only current rows in the active inputs. When marked withdrawn or superseded via `withdrawn` or `superseded_by`, a classified finding leaves active views and its source enters review. Affected bridge packets and hypothesis tables require a reviewed replacement before import. Keep prior versions and the reason for the change in the source history. These checks do not infer a replacement from similar wording.
+
 ## Reviewed portfolio corrections
 
 When a review clarifies an existing register entry, keep the dated original. Record the interpretation and its limit in [portfolio_corrections.tsv](../../disease-models/wwox/research/drug_repurposing/portfolio_corrections.tsv), one row per question. Identify the reviewed fields and any supporting paths and lines. Compute `correction_digest(row, fields)` in `scientific_graph_sources.py` from the portfolio row and the list of field names. Check the support again before renewing a digest. A changed field suppresses the summary and places the question ID in the portfolio review queue.

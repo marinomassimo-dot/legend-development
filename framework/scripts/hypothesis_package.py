@@ -96,6 +96,11 @@ def _rel(path: Path) -> str:
         return str(path)
 
 
+def _inactive(row: dict) -> bool:
+    flag = str(row.get("withdrawn") or "").strip().lower()
+    return flag not in ("", "false", "0", "no") or bool(row.get("superseded_by"))
+
+
 def _tsv_lined(path: Path) -> list[tuple[dict, str]]:
     """Rows verbatim, each with its repo-relative file:line (the line where the row starts)."""
     out = []
@@ -104,6 +109,8 @@ def _tsv_lined(path: Path) -> list[tuple[dict, str]]:
         rd.fieldnames  # reads the header, so the next row starts on the line after it
         last = rd.line_num
         for r in rd:
+            if _inactive(r):
+                raise PackageError(f"{_rel(path)}:{last + 1}: supply current rows only")
             out.append((r, f"{_rel(path)}:{last + 1}"))
             last = rd.line_num
     return out
@@ -150,8 +157,14 @@ def load_package(pkg: Path) -> dict:
     def keyed(name, key, tag):
         d = {}
         for r, ref in _tsv_lined(out / name):
-            d[r[key]] = r
-            refs[f"{tag}:{r[key]}"] = ref
+            identity = r.get(key)
+            if not identity or not identity.strip() or identity != identity.strip():
+                raise PackageError(f"{ref}: invalid {key}")
+            slot = f"{tag}:{identity}"
+            if identity in d:
+                raise PackageError(f"{ref}: duplicate {key} {identity} (first at {refs[slot]})")
+            d[identity] = r
+            refs[slot] = ref
         return d
 
     hyps = keyed("hypotheses.tsv", "hyp_id", "hyp")
@@ -449,11 +462,18 @@ def record_for(pkgs: list[dict], inv_id: str) -> dict:
     """The consumer record for one investigation: every linked physiological hypothesis with its alternatives, experiments and arms, verbatim."""
     hyps = []
     for pkg in (p for p in pkgs if p.get("role") == "physiological_hypotheses"):
+        if _inactive(pkg):
+            raise PackageError("Supply current packages only")
         alts, arms, cols = pkg["alts"], pkg["arms"], _matrix_columns(pkg)
         acol = alt_columns(pkg)
         known = set(alts) | set(pkg["hyps"]) | set(arms) | set(cols) | set(pkg["exps"]) | pkg["obs"]
-        for l in (x for x in pkg["links"] if x["inv_id"] == inv_id):
+        selected_links = [x for x in pkg["links"] if x["inv_id"] == inv_id]
+        if len({tuple(sorted(x.items())) for x in selected_links}) != len(selected_links):
+            raise PackageError(f"{inv_id}: duplicate consumer link in one package")
+        for l in selected_links:
             h = pkg["hyps"][l["hyp_id"]]
+            if any(_inactive(row) for row in (h, l)):
+                raise PackageError("Supply current hypotheses and links only")
             cited = {c: _tokens(h.get(c, ""), known)[0] for c in HYP_CELLS}
             ids = list(dict.fromkeys(t for c in HYP_CELLS for t in cited[c]))
             unresolved = list(dict.fromkeys(t for c in HYP_CELLS for t in _tokens(h.get(c, ""), known)[1]))

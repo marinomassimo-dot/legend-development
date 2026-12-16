@@ -93,6 +93,9 @@ class ScientistGraphTest(unittest.TestCase):
             data.update(version="2", limits="revised scope")
             revised = classify()["nodes"]["finding:test"]["details"]
             self.assertEqual((revised["version"], revised["evidence_scope"]), ("2", "revised scope"))
+            data["withdrawn"] = True
+            self.assertNotIn("finding:test", classify()["nodes"])
+            del data["withdrawn"]
             data["pmid"] = "99999999"
             self.assertNotIn("finding:test", classify()["nodes"])
             classification.unlink()
@@ -134,6 +137,29 @@ class ScientistGraphTest(unittest.TestCase):
             delta = atlas.diff(original, updated, 2)
             self.assertEqual(delta["revised"]["items"], ["RP-001"])
             self.assertEqual(atlas.graph_at(root, "HEAD^")["nodes"], original["nodes"])
+
+    def test_unverified_or_inactive_intervention_inputs_are_rejected(self):
+        for row in (dict(input_sha256="changed"), dict(withdrawn=True),
+                    dict(input={"disease_assertion": {"id": "test"}, "disease_assertions": []})):
+            with self.assertRaises(ValueError):
+                src.card(src.Graph(), "test.card.json", json.dumps(row))
+
+    def test_all_archived_assertions_are_projected_verbatim(self):
+        folder = atlas.ROOT / src.DRUG
+        files = sorted(path for group in ("cards", "cards_early")
+                       for path in (folder / group).glob("*.card.json"))
+        if not files:
+            self.skipTest("no archived cards")
+        g = src.Graph()
+        for path in files:
+            card = json.loads(path.read_text())
+            src.card(g, path.relative_to(atlas.ROOT).as_posix(), path.read_text())
+            cid = "card:" + path.name.removesuffix(".card.json")
+            packet = card["input"]
+            diseases = packet.get("disease_assertions", [packet.get("disease_assertion")])
+            for row in diseases + packet["drug_assertions"]:
+                self.assertEqual(g.nodes[cid + ":" + row["id"]]["details"], row)
+            self.assertEqual(g.nodes[cid]["details"]["input_sha256"], card["input_sha256"])
 
     def test_negative_and_context_travel_with_assertions(self):
         g = src.Graph()

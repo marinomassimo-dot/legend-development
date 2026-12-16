@@ -121,6 +121,21 @@ class Synthetic(unittest.TestCase):
         (o / "consumer_links.tsv").write_text(links)
         return hp.load_package(tmp / "p")
 
+    def test_physiological_keys_and_links_cannot_hide_or_duplicate_rows(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder = Path(t)
+            p = self.pkg(folder, self.L)
+            tab = p["dir"] / "hypotheses.tsv"
+            tab.write_text("hyp_id\tstatus\nX1\tfirst\nX1\tsecond\n")
+            with self.assertRaisesRegex(hp.PackageError, "duplicate hyp_id X1"):
+                hp.load_package(folder / "p")
+            tab.write_text("hyp_id\twithdrawn\nX1\ttrue\n")
+            with self.assertRaisesRegex(hp.PackageError, "current rows"):
+                hp.load_package(folder / "p")
+            p["links"] = [dict(hyp_id="X1", inv_id="INV-9")] * 2
+            with self.assertRaisesRegex(hp.PackageError, "duplicate consumer link"):
+                hp.record_for([p], "INV-9")
+
     L = "hyp_id\tkind\tneed_id\tinv_id\tcard_ids\tlink_state\tcarried_check\tsource\n"
     INVS = {"INV-9": {"next_test": "a d-APV arm", "intervention": "tool"}}
 

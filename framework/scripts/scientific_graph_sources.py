@@ -218,13 +218,28 @@ def card(g, path, body):
     inputs = d.get("input", {})
     cid = "card:" + PurePosixPath(path).name.split(".card.json")[0]
     name = inputs.get("candidate", {}).get("name", cid)
-    details = {k: d[k] for k in ("directional_summary", "p4_fields", "translation", "next_step", "limits") if d.get(k)}
+    if "input_sha256" in d:
+        raw = json.dumps(inputs, sort_keys=True, ensure_ascii=False, allow_nan=False).encode()
+        if d["input_sha256"] != hashlib.sha256(raw).hexdigest():
+            raise ValueError(f"{path}: input digest mismatch")
+    if "disease_assertion" in inputs and "disease_assertions" in inputs:
+        raise ValueError(f"{path}: conflicting disease assertion formats")
+    diseases = ([inputs["disease_assertion"]] if "disease_assertion" in inputs
+                else inputs.get("disease_assertions", []))
+    drugs = inputs.get("drug_assertions", [])
+    if any(row.get("withdrawn") or row.get("superseded_by") for row in [d, inputs, *diseases, *drugs]):
+        raise ValueError(f"{path}: rebuild the card from current assertions")
+    ids = [row["id"] for row in diseases + drugs]
+    if len(set(ids)) != len(ids):
+        raise ValueError(f"{path}: duplicate assertion ID")
+    details = {k: d[k] for k in ("directional_summary", "p4_fields", "translation", "next_step",
+                                  "limits", "assessment", "input_sha256") if d.get(k)}
     for k in ("evidence_against", "not_known", "bridge_gaps_exposed"):
         if inputs.get(k):
             details[k] = inputs[k]
     g.node(cid, "intervention card", name, path, status=d.get("epistemic_status", ""), details=details)
-    for group in ("disease_assertions", "drug_assertions"):
-        for a in inputs.get(group, []):
+    for group, rows in (("disease_assertions", diseases), ("drug_assertions", drugs)):
+        for a in rows:
             nid = cid + ":" + a["id"]
             g.node(nid, group.replace("_", " "), compact(a.get("target_id") or a["id"]), path,
                    anchor=a["id"], status=compact(a.get("direction", "unknown")), details=a)
@@ -451,6 +466,10 @@ def classified_findings(g, records, files, root):
         if ident in seen:
             raise ValueError(f"{path}: duplicate finding ID {ident}")
         seen.add(ident)
+        if row.get("withdrawn") or row.get("superseded_by"):
+            review[source] = "Inactive classification. Review the current source and any replacement."
+            g.unresolved["finding needs review"] += 1
+            continue
         if files.get(source) != field("source_blob") or (rp and rp not in g.nodes):
             review[source] = "Source changed or portfolio reference missing"
             g.unresolved["finding needs review"] += 1

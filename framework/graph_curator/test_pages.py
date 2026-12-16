@@ -22,6 +22,16 @@ from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def test_bridge_card_and_assertion_keep_their_own_sources(self):
+        base = dict(id="card:q", path="test.card.json", label="test")
+        card = map_record(dict(base, kind="intervention card", details=dict(
+            directional_summary="UNRESOLVED", limits=["sample"], input_sha256="hash")), "r")
+        self.assertEqual((card["directional_summary"], card["limits"]), ("UNRESOLVED", ["sample"]))
+        row = map_record(dict(base, kind="disease assertions", details=dict(
+            source="study", locator="Table 1")), "r")
+        self.assertEqual((row["assertion_source"], row["assertion_locator"]), ("study", "Table 1"))
+        self.assertTrue(row["source"].endswith("/test.card.json"))
+
     def test_pin_local_refuses_mixed_revisions(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp)

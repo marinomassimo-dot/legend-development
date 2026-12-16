@@ -155,6 +155,8 @@ def check_roadmap_rows(block: object) -> None:
 def validate_assertion(row: dict) -> None:
     if not isinstance(row, dict):
         raise ValueError("assertion must be an object")
+    if row.get("withdrawn") or row.get("superseded_by"):
+        raise ValueError("Supply only current assertions and rebuild the card")
     for field in ("id", "target_id", "endpoint", "source", "locator"):
         if not isinstance(row.get(field), str) or not row[field].strip():
             raise ValueError(f"assertion requires nonempty {field}")
@@ -186,6 +188,8 @@ def build_card(payload: dict) -> dict:
         for key in ("id", "name")
     ):
         raise ValueError("candidate requires id and name")
+    if payload.get("withdrawn") or payload.get("superseded_by"):
+        raise ValueError("Supply only current packets")
     plural = "disease_assertions" in payload
     if plural:
         # Several endpoints, or none: an empty list is a disease side nobody qualified.
@@ -217,8 +221,15 @@ def build_card(payload: dict) -> dict:
         reasons = []
         same = [d for d in diseases if not plural or (
             d["target_id"] == row["target_id"] and d["endpoint"] == row["endpoint"])]
-        disease = next((d for d in same if d["context"] == row["context"]),
-                       same[0] if same else None)
+        exact = [d for d in same if d["context"] == row["context"]]
+        # An arbitrary first disease row must never decide the comparison.
+        if len({d["direction"] for d in exact}) > 1 or (not exact and len(same) > 1):
+            reason = ("conflicting disease directions in the same context" if exact
+                      else "multiple disease contexts without an exact match")
+            results.append({"assertion_id": row["id"], "status": "UNRESOLVED",
+                            "reasons": [reason], "candidate_ids": sorted(d["id"] for d in exact or same)})
+            continue
+        disease = exact[0] if exact else same[0] if same else None
         if disease is None:
             reasons.append("no disease assertion on this target and endpoint")
             results.append({"assertion_id": row["id"], "status": "UNRESOLVED", "reasons": reasons})
