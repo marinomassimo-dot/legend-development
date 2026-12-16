@@ -135,11 +135,17 @@ class PublicAtlasTest(unittest.TestCase):
             write_json(root / "scenari/indice.json", {
                 "revision": "v1",
                 "iteration": 5,
-                "ranking": {"meccanismo_preclinico": {"sviluppo": [row]}},
+                "ranking": {"meccanismo_preclinico": {"sviluppo": [row, {**row, "compound": "Next"}]}},
             })
             atlas = Atlas(root)
             ranks = atlas.ranks("development", 1, "preclinical mechanism")
             self.assertEqual(ranks, atlas.ranks("sviluppo", 1, "meccanismo_preclinico"))
+            self.assertEqual((ranks["total"], ranks["offset"]), (2, 0))
+            second = atlas.ranks("development", 1, "preclinical mechanism", offset=1)
+            self.assertEqual(second["ranking"][0]["compound"], "Next")
+            self.assertFalse(atlas.ranks("development", 1, "preclinical mechanism", offset=2)["ranking"])
+            with self.assertRaises(ValueError):
+                atlas.ranks("development", 1, "preclinical mechanism", offset=-1)
             self.assertEqual(ranks["goal_label"], "development")
             self.assertEqual(ranks["scenario_label"], "preclinical mechanism")
 

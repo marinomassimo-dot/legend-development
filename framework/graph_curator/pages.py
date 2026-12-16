@@ -326,6 +326,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         scenario_rankings[scenario][goal].append(
             {
                 "compound": name,
+                "label": n["label"],
                 **compact.get(name, {}),
                 "rank": r["rank"],
                 "score": r["score"],

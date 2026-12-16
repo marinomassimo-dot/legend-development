@@ -334,7 +334,9 @@ class Atlas:
             + quote_query(term),
         }
 
-    def ranks(self, goal, limit, scenario="base"):
+    def ranks(self, goal, limit, scenario="base", offset=0):
+        if offset < 0:
+            raise ValueError("Use a nonnegative ranking offset")
         goal_keys = {label: key for key, label in RANK_GOALS.items()}
         scenario_keys = {label: key for key, label in RANK_SCENARIOS.items()}
         goal = goal_keys.get(goal.strip().casefold().replace("_", " "), goal)
@@ -348,13 +350,15 @@ class Atlas:
         return {
             "revision": data["revision"],
             "round": data["iteration"],
+            "total": len(ranking[goal]),
+            "offset": offset,
             "goal": goal,
             "goal_label": RANK_GOALS[goal],
             "scenario": scenario,
             "scenario_label": RANK_SCENARIOS[scenario],
             "ranking": [
                 {**row, "record": urljoin(PUBLIC, row["record"])}
-                for row in ranking[goal][: max(1, min(25, limit))]
+                for row in ranking[goal][offset : offset + max(1, min(25, limit))]
             ],
         }
 
@@ -509,9 +513,9 @@ def main():
         return atlas.sources(query, scope, limit, offset)
 
     @server.tool()
-    def legend_rankings(goal: str, limit: int = 5, scenario: str = "base") -> dict:
-        """Read the research priorities for post-spasm epilepsy or development. Scenarios are base, preclinical mechanism, and access and feasibility."""
-        return atlas.ranks(goal, limit, scenario)
+    def legend_rankings(goal: str, limit: int = 5, scenario: str = "base", offset: int = 0) -> dict:
+        """Read the research priorities for post-spasm epilepsy or development. Use offset to page through up to 25 rows at a time. Scenarios are base, preclinical mechanism, and access and feasibility."""
+        return atlas.ranks(goal, limit, scenario, offset)
 
     @server.tool()
     def legend_compound(
