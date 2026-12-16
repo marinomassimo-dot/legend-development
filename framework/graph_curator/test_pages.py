@@ -237,6 +237,32 @@ class PublicAtlasTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 client.read("../other.json")
 
+    def test_a_term_that_differs_only_by_punctuation_finds_its_record_and_other_forms_never_do(self):
+        """2026-12-16 (ADV STRATEGY-60): 12 of 51 displayed labels missed their record. Same name apart from punctuation resolves; a different form, salt, amide or formulation stays unmatched and says so."""
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "composti").mkdir()
+            names = [("Acetil-L-carnitina", "Acetyl-L-carnitine"), ("N-acetilcisteina", "N-acetylcysteine"), ("Ubichinolo-10", "Ubiquinol-10"),
+                     ("Cannabidiolo purificato", "Purified cannabidiol"), ("Gemello A", "Twin-one"), ("Gemello B", "Twin one")]
+            compounds, cards = [], {}
+            for number, (name, label) in enumerate(names):
+                record = f"composti/{number:016x}.json"
+                compounds.append({"compound": name, "label": label, "record": record})
+                cards[record] = {"compound": name, "label": label, "revision": "v1", "iteration": 3, "goals": {"crisi": {"score": number}}}
+                (root / record).write_text(json.dumps(cards[record]))
+            (root / "indice.json").write_text(json.dumps({"revision": "v1", "iteration": 3, "compounds": compounds}))
+            client = Atlas(root)
+            hit = client.compound("acetyl l carnitine")
+            self.assertTrue(hit["ranked"]); self.assertEqual(hit["compound"], "Acetil-L-carnitina"); self.assertIn("matched_by", hit)
+            self.assertNotIn("matched_by", client.compound("Acetyl-L-carnitine"))                       # the exact name behaves as before
+            for term in ("NAC", "NACA", "ubiquinol", "cannabidiol", "TWIN  ONE"):                         # forms, amides, generic versus purified, and an ambiguous fold
+                miss = client.compound(term)
+                self.assertFalse(miss["ranked"], term)
+                self.assertEqual((miss["lookup"], miss["verified_absent"]), ("not_matched", False), term)
+            self.assertEqual(client.compound("ubiquinol")["matches"], ["Ubiquinol-10"])
+            self.assertEqual(client.compound("cannabidiol")["matches"], ["Purified cannabidiol"])
+            self.assertEqual(client.compound("NACA")["matches"], [])                                       # the amide is not routed to N-acetylcysteine
+
     def test_citations_have_separate_source_and_evidence_links(self):
         row = dict(
             score="75",
