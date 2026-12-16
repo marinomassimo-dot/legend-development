@@ -1,0 +1,21 @@
+{
+  "id": "redox-balance-reserve",
+  "topics": [
+    "Glutathione",
+    "NADPH",
+    "Astrocytes"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "README.md",
+  "source_blob": "78c762b76a463ad4eb569fe0d363507dd4225254",
+  "line": 23,
+  "context": "Primary rat astrocytes outside WWOX.",
+  "endpoint": "Basal GSH to GSSG ratio and regeneration after oxidative challenge.",
+  "finding": "Inhibiting G6PD impaired regeneration despite a high ratio at baseline.",
+  "limits": "Pharmacological perturbation outside WOREE. Cannot infer a defect in WWOX.",
+  "pmid": "37394677"
+}
