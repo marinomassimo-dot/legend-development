@@ -136,6 +136,16 @@ def inspect(gene, sign, data, columns, required, designs, matches, minimum, shif
     return result | dict(stability_alerts="|".join(flags) or "no_sign_change")
 
 
+def read_units(path, labels):
+    with open(path, newline="", encoding="utf-8-sig") as src:
+        header = next(csv.reader(src, delimiter="\t"), [])
+    columns = {s:i for i,s in enumerate(header[1:])}
+    if not header or header[0]!="gene" or "gene" in columns or len(header)-1!=len(columns) or set(columns)!=set(labels):
+        raise ValueError("Expected gene followed by exactly the sample labels across designs")
+    data = mc.read_values(path, tuple(header))
+    return columns, data
+
+
 def audit(opt):
     projection = opt.model == "reference"
     required = TWO if projection else FOUR
@@ -149,12 +159,7 @@ def audit(opt):
                 for v in (opt.min_gap,opt.level_window,opt.gap_window)):
         raise ValueError("Use finite positive matching parameters")
     designs, labels = read_designs(opt.design, required)
-    with open(opt.units, newline="", encoding="utf-8-sig") as src:
-        header = next(csv.reader(src, delimiter="\t"), [])
-    columns = {s:i for i,s in enumerate(header[1:])}
-    if not header or header[0]!="gene" or "gene" in columns or len(header)-1!=len(columns) or set(columns)!=set(labels):
-        raise ValueError("Expected gene followed by exactly the sample labels across designs")
-    data = mc.read_values(opt.units, tuple(header))
+    columns, data = read_units(opt.units, labels)
     anchors = direction.directions(opt.context)
     primary = arms_for(designs[0],columns,required)
     observed = {g:contrast(vals,primary) for g,vals in data.items()}

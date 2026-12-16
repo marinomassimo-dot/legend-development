@@ -394,5 +394,56 @@ class StabilityTest(unittest.TestCase):
                 self.check("gene\ta\tb\nARC\t4\t5\n",cases)
 
 
+class MarkerTests(unittest.TestCase):
+    def fixture(self, mode, data, design, extra=None):
+        import csv
+        import marker_axes
+        with tempfile.TemporaryDirectory() as d:
+            units = d+"/counts.tsv"
+            arms = d+"/design.tsv"
+            with open(units,"w") as f:
+                f.write(data)
+            with open(arms,"w") as f:
+                f.write("sample\tunit\tarm\n"+design)
+            out=io.StringIO()
+            args=["--units",units,"--design",arms,"--mode",mode]
+            marker_axes.main(args+(extra or ["--target","M","--lineage","L","--state","S"]),out)
+            out.seek(0)
+            return list(csv.DictReader(out,delimiter="\t"))
+
+    def test_axis_is_not_a_correction(self):
+        data="gene\ta\tb\tc\td\nM\t3\t5\t5\t7\nL\t1\t3\t3\t5\nS\t1\t1\t1\t1\n"
+        design=("a\t1\treference_vehicle\nb\t2\treference_vehicle\n"
+                "c\t1\treference_drug\nd\t2\treference_drug\n")
+        rows=self.fixture("reference",data,design)
+        self.assertEqual([float(r['drug_shift']) for r in rows],[2,0,2])
+        self.assertEqual(rows[1]["valid_omissions"],"2")
+        self.assertEqual(float(rows[0]["drug_shift_hi"]),2)
+
+    def test_axis_incomplete_and_singletons(self):
+        data="gene\ta\tb\nM\t4\t3\nL\t2\t1\n"
+        design="a\t1\treference_vehicle\nb\t2\tmutant_vehicle\n"
+        rows=self.fixture("baseline",data,design)
+        self.assertEqual(float(rows[0]["baseline"]),-1)
+        self.assertEqual(rows[0]["status"],"incomplete_omissions")
+        self.assertEqual(rows[2]["status"],"low_axis_coverage")
+        partial=self.fixture("baseline",data,design,["--target","M","X","--lineage","L","--state","S"])
+        self.assertTrue(all(r["status"]=="incomplete_target" for r in partial))
+
+    def test_axis_four_arms(self):
+        data="gene\ta\tb\tc\td\nM\t6\t5\t4\t5\nL\t2\t2\t2\t2\nS\t4\t3\t2\t3\n"
+        design="".join(f"{c}\t{c}\t{a}\n" for c,a in zip("abcd",INPUT[2:]))
+        rows=self.fixture("four",data,design)
+        self.assertEqual(float(rows[0]["distance_gain"]),1)
+        self.assertEqual(float(rows[1]["interaction"]),2)
+        self.assertEqual(float(rows[2]["distance_gain"]),0)
+
+    def test_axis_collision(self):
+        import marker_axes
+        for lists in [(["g"],["h"],["G"]),(["x","X"],["h"],["g"]),([],["h"],["g"])]:
+            with self.assertRaises(ValueError):
+                marker_axes.panels(*lists)
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)

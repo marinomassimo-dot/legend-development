@@ -25,6 +25,7 @@ EXPECTED_NON_CONTENT_ASSETS = {
     "legend-gene-compass/agents/openai.yaml",
     "legend-gene-compass/scripts/direction.py",
     "legend-gene-compass/scripts/gene_compass.py",
+    "legend-gene-compass/scripts/marker_axes.py",
     "legend-gene-compass/scripts/matched_controls.py",
     "legend-gene-compass/scripts/stability.py",
     "legend-gene-compass/scripts/test_gene_compass.py",
