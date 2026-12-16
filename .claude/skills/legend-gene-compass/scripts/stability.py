@@ -67,6 +67,31 @@ def contrast(values, arms):
     return dict(reference_level=x[0], **compare(0, *x))
 
 
+def detection(values, designs, threshold):
+    """Report support at a specified floor in the original matrix scale for each arm.
+
+    Designs are ordered mappings of arm name to unit indices, with one value per
+    biological unit (or explicitly labelled proxy) in a given arm. Only untreated
+    samples can trigger a baseline warning. Never filter on treatment response.
+    """
+    if not math.isfinite(threshold):
+        raise ValueError("Use a finite detection floor in the input scale")
+    support = []
+    weak = []
+    for i, groups in enumerate(designs, 1):
+        for arm, indices in groups.items():
+            n = len(indices)
+            if not n or len(set(indices)) != n:
+                raise ValueError("Expected distinct units in each nonempty arm")
+            observed = sum(int(values[j] >= threshold) for j in indices)
+            name = f"{i}/{arm}"
+            support.append(f"{name}={observed}/{n}")
+            if arm.endswith("_vehicle") and 2 * observed < n:
+                weak.append(name)
+    return dict(detection_floor=threshold, detection_by_arm="|".join(support),
+                sparse_vehicle_arms="|".join(weak) or "-")
+
+
 def inspect(gene, sign, data, columns, required, designs, matches, minimum, shift_threshold=None, peer_fraction=None):
     """Keep the original matched set even when an omission invalidates a baseline."""
     full, omitted, incomplete = [], [], []
@@ -161,6 +186,7 @@ def audit(opt):
     designs, labels = read_designs(opt.design, required)
     columns, data = read_units(opt.units, labels)
     anchors = direction.directions(opt.context)
+    grouped = [dict(zip(required, arms_for(d, columns, required))) for d in designs]
     primary = arms_for(designs[0],columns,required)
     observed = {g:contrast(vals,primary) for g,vals in data.items()}
     if opt.selection:
@@ -188,6 +214,10 @@ def audit(opt):
                 peers = [p["control"] for p in audit_pairs if p["within"]]
                 diag = inspect(g,anchors[g],data,columns,required,designs,peers,opt.min_gap,
                                opt.shift_threshold,opt.peer_fraction)
+                if opt.detection_floor is not None:
+                    diag.update(detection(data[g], grouped, opt.detection_floor))
+                    if diag["sparse_vehicle_arms"] != "-":
+                        diag["stability_alerts"] += "|sparse_vehicle"
                 pairs.extend(audit_pairs)
             else:
                 comp = mc.empty("no_exposure_data")
@@ -209,6 +239,8 @@ def main(args=None, stream=None):
     cli.add_argument("--units", required=True, type=Path)
     cli.add_argument("--design", required=True, type=Path, action="append",
                      help="Sample mapping. Repeat only for alternate vehicle sets.")
+    cli.add_argument("--detection-floor", type=float,
+                     help="Report units reaching this value on the same scale as --units")
     cli.add_argument("--genes", nargs="+", default=[])
     cli.add_argument("--function", choices=("unknown","adverse"), default="unknown")
     cli.add_argument("--shift-threshold", type=float, help="Predeclared opposing drug shift magnitude")

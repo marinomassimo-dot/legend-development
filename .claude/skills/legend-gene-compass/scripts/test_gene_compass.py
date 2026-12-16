@@ -352,6 +352,25 @@ class StabilityTest(unittest.TestCase):
         self.assertIn("reject_functional_rescue",d["assessment"])
         self.assertEqual(d["sensitivity_excess_min"],"NA")
 
+    def test_support_uses_untreated_units_not_arm_mean(self):
+        table = "gene\ta\tb\tc\td\te\tf\nARC\t4\t0\t0\t0\t0\t0\n"
+        mapping = "".join(f"{s}\t{s}\treference_vehicle\n" for s in "abc")
+        mapping += "".join(f"{s}\t{s}\treference_drug\n" for s in "def")
+        row = self.check(table, [mapping], extras=["--detection-floor","1"])["ARC"]
+        self.assertEqual(row["sparse_vehicle_arms"], "1/reference_vehicle")
+        self.assertIn("1/reference_drug=0/3", row["detection_by_arm"])
+        self.assertIn("sparse_vehicle", row["stability_alerts"])
+        with self.assertRaises(ValueError):
+            self.check(table, [mapping], extras=["--detection-floor","nan"])
+
+    def test_detected_half_and_alternate_reference(self):
+        import stability
+        arms=[{"reference_vehicle":[0,1],"reference_drug":[2,3]},
+              {"reference_vehicle":[1,4,5],"reference_drug":[2,3]}]
+        row=stability.detection([1,0,0,0,1,0],arms,1)
+        self.assertEqual(row["sparse_vehicle_arms"], "2/reference_vehicle")
+        self.assertIn("1/reference_vehicle=1/2", row["detection_by_arm"])
+
     def test_singleton_is_incomplete(self):
         d=self.check("gene\ta\tb\nARC\t4\t5\n",
                      ["a\tu\treference_vehicle\nb\tv\treference_drug\n"])["ARC"]
