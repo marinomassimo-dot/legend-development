@@ -1,4 +1,4 @@
 interface:
   display_name: "LEGEND Gene Compass"
-  short_description: "Check RNA reversal against matched genes and compensation"
-  default_prompt: "Use $legend-gene-compass to assess an RNA change against genes matched on expression and initial deficit, checking functional harm and possible compensation."
+  short_description: "Check RNA direction, matched genes and unit sensitivity"
+  default_prompt: "Use $legend-gene-compass to assess an RNA change against genes matched on expression and initial deficit, checking alternative references, unit sensitivity, functional harm and possible compensation."

@@ -299,5 +299,100 @@ class MatchingTest(unittest.TestCase):
         self.assertIn("needs_background",buf.getvalue())
 
 
+class StabilityTest(unittest.TestCase):
+    def setUp(self):
+        from pathlib import Path
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name)
+
+    def put(self, name, data):
+        file = self.root/name
+        file.write_text(data)
+        return str(file)
+
+    def check(self, table, designs, model="reference", extras=()):
+        import stability
+        import csv
+        args = ["--model",model,"--context","ctx","--units",self.put("units",table)]
+        for i, d in enumerate(designs):
+            args += ["--design",self.put(str(i),"sample\tunit\tarm\n"+d)]
+        if model=="reference":
+            args += ["--selection",self.put("selection","gene\treference_vehicle\tmutant_vehicle\n"
+                     "ARC\t4\t3\nX\t4\t3\nNPTX2\t4\t5\nEGR1\t4\t3\n")]
+        buf = io.StringIO()
+        stability.main(args+["--genes","ARC","EGR1","NPTX2",*extras],stream=buf)
+        return {r['gene']:r for r in csv.DictReader(buf.getvalue().splitlines(),delimiter="\t")}
+
+    def test_replica_and_alternate_reference(self):
+        refs = ["a\tu\treference_vehicle\nb\tv\treference_vehicle\n",
+                "c\tw\treference_vehicle\nd\tx\treference_vehicle\n"]
+        treatments = "e\tu\treference_drug\nf\tv\treference_drug\n"
+        m = ("gene\ta\tb\tc\td\te\tf\nARC\t2\t4\t5\t5\t3\t5\n"
+             "X\t2\t4\t5\t5\t4\t6\nNPTX2\t3\t3\t3\t3\t2\t2\n")
+        rows=self.check(m,[s+treatments for s in refs])
+        a=rows["ARC"]
+        self.assertIn("reference_sensitive_drug_shift",a["stability_alerts"])
+        self.assertEqual((a["reference_drug_shift_min"],a["reference_drug_shift_max"]),("-1.0","1.0"))
+        self.assertEqual(a["sensitivity_excess_max"],"-1.0")
+        self.assertEqual(a["computed_omissions"],"6")  # two paired, four independent
+        self.assertEqual(a["distance_gain"],"NA")
+        self.assertEqual(a["match_status"],"sparse_controls")
+        self.assertEqual(rows["EGR1"]["stability_alerts"],"no_exposure_data")
+        self.assertIn("check_loss_of_compensation",rows["NPTX2"]["assessment"])
+
+    def test_leave_one_gain_no_local_peer(self):
+        design="".join(f"{i}\t{i}\t{a}\n" for i,a in enumerate(
+            ("reference_vehicle","reference_drug","mutant_vehicle","mutant_drug")*2))
+        d=self.check("gene\t0\t1\t2\t3\t4\t5\t6\t7\nARC\t5\t5\t4\t5\t5\t5\t4\t7\n",
+                     [design],"transfer",["--function","adverse"])["ARC"]
+        self.assertEqual(d["sensitivity_distance_gain_min"],"-1.0")
+        self.assertIn("unit_sensitive_distance_gain",d["stability_alerts"])
+        self.assertIn("no_local_comparison",d["stability_alerts"])
+        self.assertIn("reject_functional_rescue",d["assessment"])
+        self.assertEqual(d["sensitivity_excess_min"],"NA")
+
+    def test_singleton_is_incomplete(self):
+        d=self.check("gene\ta\tb\nARC\t4\t5\n",
+                     ["a\tu\treference_vehicle\nb\tv\treference_drug\n"])["ARC"]
+        self.assertEqual(d["computed_omissions"],"0")
+        self.assertEqual(d["unavailable_omissions"],"2")
+        self.assertIn("incomplete_omissions",d["stability_alerts"])
+
+    def test_same_sign_changes_both_decisions(self):
+        refs = ["a\tu\treference_vehicle\nb\tv\treference_vehicle\n",
+                "c\tw\treference_vehicle\nd\tx\treference_vehicle\n"]
+        treatments = "e\ty\treference_drug\nf\tz\treference_drug\n"
+        m = ("gene\ta\tb\tc\td\te\tf\nARC\t2\t2\t1.7\t1.7\t2.1\t2.1\n"
+             "X\t2\t2\t2\t2\t2.2\t2.2\nEGR1\t2\t2\t2\t2\t2.3\t2.3\n")
+        a = self.check(m,[s+treatments for s in refs],extras=[
+            "--shift-threshold","0.25","--peer-fraction","0.10"])["ARC"]
+        self.assertIn("reference_sensitive_shift_cut",a["stability_alerts"])
+        self.assertIn("reference_sensitive_peer_cut",a["stability_alerts"])
+        self.assertNotIn("reference_sensitive_drug_shift",a["stability_alerts"])
+        self.assertEqual(a["reference_ge_fraction_max"],"1.0")
+        self.assertEqual(a["reference_ge_fraction_min"],"0.0")
+        self.assertEqual(a["bounded_n"],"1")
+        self.assertEqual(a["match_status"],"sparse_controls")
+
+    def test_missing_and_invalid_thresholds(self):
+        d="a\tu\treference_vehicle\nb\tv\treference_drug\n"
+        for k,v in [("--peer-fraction","nan"),("--peer-fraction","1.1"),
+                    ("--shift-threshold","-1"),("--shift-threshold","inf")]:
+            with self.assertRaises(ValueError):
+                self.check("gene\ta\tb\nARC\t4\t5\n",[d],extras=[k,v])
+        r=self.check("gene\ta\tb\nARC\t4\t5\n",[d])["ARC"]
+        self.assertEqual(r["reference_shift_cut_max"],"NA")
+        self.assertEqual(r["reference_peer_cut_min"],"NA")
+
+    def test_bad_designs(self):
+        a="a\tu\treference_vehicle\nb\tv\treference_drug\n"
+        for cases in ([a,a],[a,a.replace("b\t","x\t")],[a,a.replace("b\tv","b\tw")],
+                      [a+"x\tu\treference_vehicle\n"],[a+"a\tw\treference_drug\n"],
+                      [a+"c\tu\n"],[a.replace("a\t","z\t")]):
+            with self.subTest(case=cases), self.assertRaises(ValueError):
+                self.check("gene\ta\tb\nARC\t4\t5\n",cases)
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)

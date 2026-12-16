@@ -1,6 +1,6 @@
 ---
 name: legend-gene-compass
-description: Start a repurposing comparison from a defined genetic perturbation and its measured RNA signature. Use for inverse screens, possible harmful versus compensatory changes, WWOX functional consequences and genotype-dependent drug responses. Check specificity with genes matched on expression and initial deficit.
+description: Start a repurposing comparison from a defined genetic perturbation and its measured RNA signature. Use for inverse screens, possible harmful versus compensatory changes, WWOX functional consequences and genotype-dependent drug responses. Check specificity with genes matched on expression and initial deficit, alternate references and single-unit omissions.
 ---
 
 # LEGEND Gene Compass
@@ -22,6 +22,8 @@ Before evaluating a reversal, use the [functional direction guide](references/di
 Use one assay stratum per comparison. Separate exact drug, salt, metabolite, formulation and class. Include free exposure when measured, duration, batch and vehicle. Rank neither unmeasured genes nor missing compounds as zero. For wild-type drug screens report opposition to the signature as a prediction. For another genotype verify baseline concordance and state the missing transfer step.
 
 For **every** comparison use the [matched gene control](references/matching.md) or report which input is missing. For a full WWOX comparison use `direction.py --matrix` with the appropriate context and model. This automatically compares each marker with genes of similar untreated expression and signed starting deficit. For shifts alone use `--shift-matrix` with an independent disease baseline for a projection. Never call an exceptional shift a rescue. Keep scarce controls, discordant starting states and possible compensation visible.
+
+When biological units are available, [check reference and unit sensitivity](references/stability.md) with `stability.py`. Hold the matched genes fixed, omit each biological unit across its arms and challenge plausible alternative vehicles. Distinguish a missing check from a negative one. A large interaction can be driven by reference drift even when the treated mutant barely improves.
 
 With four arms use the [calculator](./scripts/gene_compass.py) on a tab-separated table of already normalized log expression means, one row per gene, in this exact order. The loss column is an independent disease-minus-reference difference.
 
