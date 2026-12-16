@@ -434,22 +434,8 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         )
     tables = []
     for key, title in goals.items():
-        nodes = sorted(
-            (xs[key] for xs in grouped.values() if key in xs),
-            key=lambda n: int(n["details"]["rank"]),
-        )
-        groups[key] = [
-            {
-                "compound": n["details"]["compound"],
-                **compact.get(n["details"]["compound"], {}),
-                "label": n["label"],
-                "rank": n["details"]["rank"],
-                "score": n["details"]["score"],
-                "qualified": n["details"]["qualified"],
-                "record": source_url(n),
-            }
-            for n in nodes
-        ]
+        # Keep the scenario source order within ties in every projection.
+        groups[key] = scenario_rankings["base"][key]
         rows = "".join(
             '<tr data-compound="' + e(row["compound"]) + '"><td>'
             + e(str(row["rank"]))
