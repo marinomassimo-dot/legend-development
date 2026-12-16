@@ -1,0 +1,21 @@
+{
+  "id": "astro-nac-provocation",
+  "source": "README.md",
+  "source_blob": "f77de0896f5a00ef2b1aa19fa773ec0a18ad3a52",
+  "line": 26,
+  "topics": [
+    "Glutamate",
+    "Slc7a11",
+    "Seizures"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "context": "Separate acute experiments in rats and mice, Figures 4c and 5e–g.",
+  "endpoint": "Hippocampal extracellular glutamate in awake rats and susceptibility to provoked seizures in mice.",
+  "finding": "Local NAC raised rat extracellular glutamate. In mice NAC increased susceptibility in acute challenges. The pilocarpine threshold effect was absent in xCT-null mice.",
+  "limits": "Separate species and experiments. No demonstration of spontaneous seizure changes or paired GSH and glutamate effects in WWOX.",
+  "pmid": "21490221"
+}
