@@ -371,6 +371,43 @@ class StabilityTest(unittest.TestCase):
         self.assertEqual(row["sparse_vehicle_arms"], "2/reference_vehicle")
         self.assertIn("1/reference_vehicle=1/2", row["detection_by_arm"])
 
+    def test_capacity_is_blind_to_drug_response(self):
+        import stability
+        data = {g:dict(direction=-1, measured=True, baseline=None, match_status="matched")
+                for g in "ABCDE"}
+        def check(missing=()):
+            return stability.route_capacity("ABC","DE",data,missing)
+        self.assertEqual(check()["capacity"], 1)
+        self.assertEqual(check(["synapse"])["capacity"], 0)
+        data["A"]["match_status"]="sparse_controls"
+        data["D"]["baseline"]=.26
+        self.assertEqual(check()["capacity"], 1)
+        data["B"]["match_status"]="no_close_controls"
+        self.assertEqual(check()["capacity"], 0)
+        self.assertEqual(check()["with_guards"], 1)
+        data["E"]["measured"]=False
+        self.assertEqual(check()["measurable"], 0)
+        self.assertIn("E/unmeasured",check()["limitations"])
+        with self.assertRaises(ValueError):
+            stability.route_capacity("ABC","AC",data,[])
+
+    def test_guard_warning_kept_after_apparent_normalization(self):
+        import stability
+        self.assertEqual(stability.guard_drop(1.,-.9,.25,.15), "fall_toward_reference")
+        self.assertEqual(stability.guard_drop(.25,-.6,.25,.15), "fall_beyond_reference_band")
+        self.assertEqual(stability.guard_drop(.05,-.2,.25,.15), "fall_without_clear_excess")
+        self.assertEqual(stability.guard_drop(None,-.9,.25,.15), "fall_no_disease_comparison")
+        self.assertEqual(stability.guard_drop(1.,-.15,.25,.15), "no_large_fall")
+        with self.assertRaises(ValueError):
+            stability.guard_drop(float("nan"),-.9,.25,.15)
+        labels = [str(n) for n in range(8)]
+        design = "".join(f"{n}\tu{n}\t{INPUT[2+n//2]}\n" for n in range(8))
+        table = "gene\t"+"\t".join(labels)+"\nNPTX2\t1\t1\t1\t1\t2\t2\t1\t1\n"
+        result = self.check(table,[design],"transfer",["--guard-band","0.15"])["NPTX2"]
+        self.assertEqual(result["guard_primary"],"fall_toward_reference")
+        self.assertEqual(result["reference_fall_any"],"0")
+        self.assertIn("check_loss_of_compensation",result["assessment"])
+
     def test_singleton_is_incomplete(self):
         d=self.check("gene\ta\tb\nARC\t4\t5\n",
                      ["a\tu\treference_vehicle\nb\tv\treference_drug\n"])["ARC"]

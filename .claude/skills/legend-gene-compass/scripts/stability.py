@@ -67,6 +67,76 @@ def contrast(values, arms):
     return dict(reference_level=x[0], **compare(0, *x))
 
 
+def route_capacity(core, supports, rows, missing_guards, *, minimum=.25, sign=-1):
+    """Can this route even clear the planned rule, before inspecting any drug response?
+
+    Require all core + >=1 support anchored and measured, and matched controls for
+    a strict majority of core + >=1 support. One row per gene after collapsing roles.
+    Each row supplies direction, measured, baseline (None for projections), match_status.
+    """
+    core, supports = tuple(core), tuple(supports)
+    if not core or not supports or len(set(core+supports)) != len(core+supports):
+        raise ValueError("Provide distinct core and supporting genes")
+    if sign not in (-1, 1) or not math.isfinite(minimum) or minimum <= 0:
+        raise ValueError("Specify a direction and a positive minimum gap")
+    eligible, matched, reasons = set(), set(), []
+    for g in core+supports:
+        r = rows[g]
+        if r["direction"] != sign:
+            reasons.append(g+"/anchor")
+        elif not r["measured"]:
+            reasons.append(g+"/unmeasured")
+        elif r["baseline"] is not None and not mc.at_least(sign*r["baseline"], minimum):
+            reasons.append(g+"/starting_gap")
+        else:
+            eligible.add(g)
+            if r["match_status"] == "matched":
+                matched.add(g)
+            else:
+                reasons.append(g+"/peers")
+    anchor_ready = set(core) <= eligible and bool(eligible.intersection(supports))
+    with_guards = anchor_ready and not missing_guards
+    with_peers = (len(matched.intersection(core)) > len(core)/2 and bool(matched.intersection(supports)))
+    return dict(measurable=int(anchor_ready), with_guards=int(with_guards),
+                with_matches=int(anchor_ready and with_peers),
+                capacity=int(with_guards and with_peers), limitations=" ".join(reasons) or "-")
+
+
+def guard_drop(baseline, shift, minimum, band):
+    """Describe a fall in a putatively elevated protective marker. Never infer function."""
+    if not (math.isfinite(minimum) and minimum > 0 and math.isfinite(band) and band >= 0
+            and math.isfinite(shift) and (baseline is None or math.isfinite(baseline))):
+        raise ValueError("Invalid guard contrast or margins")
+    if mc.at_least(shift, -band):
+        return "no_large_fall"
+    if baseline is None:
+        return "fall_no_disease_comparison"
+    residual = baseline + shift
+    if not mc.at_least(baseline, minimum):
+        return "fall_without_clear_excess"
+    if abs(residual) >= abs(baseline) or not mc.at_least(residual, -band):
+        return "fall_beyond_reference_band"
+    return "fall_toward_reference"
+
+
+def guard_audit(values, columns, required, designs, minimum, band):
+    labels = []
+    drift = []
+    incomplete = False
+    for rows in designs:
+        for unit in [None, *sorted({u for _, u, _ in rows})]:
+            groups = arms_for(rows, columns, required, unit)
+            if not all(groups):
+                incomplete = True
+                continue
+            x = contrast(values, groups)
+            labels.append(guard_drop(x.get("baseline"), x["drug_shift"], minimum, band))
+            if "reference_shift" in x:
+                drift.append(not mc.at_least(x["reference_shift"], -band))
+    return dict(guard_primary=labels[0], guard_observed="|".join(sorted(set(labels))),
+                guard_incomplete=int(incomplete), reference_fall_any=int(any(drift)) if drift else "NA")
+
+
 def detection(values, designs, threshold):
     """Report support at a specified floor in the original matrix scale for each arm.
 
@@ -174,6 +244,8 @@ def read_units(path, labels):
 def audit(opt):
     projection = opt.model == "reference"
     required = TWO if projection else FOUR
+    if opt.guard_band is not None and not (0 <= opt.guard_band < math.inf):
+        raise ValueError("Guard band must be finite and nonnegative")
     if opt.shift_threshold is not None and not (0 < opt.shift_threshold < math.inf):
         raise ValueError("Use a finite positive shift threshold")
     if opt.peer_fraction is not None and not 0 <= opt.peer_fraction <= 1:
@@ -224,6 +296,9 @@ def audit(opt):
                 diag = {"stability_alerts":"no_exposure_data"}
             saved[g] = comp | diag
         row.update(saved[g])
+        if (opt.guard_band is not None and g in effects and row["role"]=="protect_hypothesis"
+                and anchors[g]==1):
+            row.update(guard_audit(data[g],columns,required,designs,opt.min_gap,opt.guard_band))
         if g in effects:
             row["assessment"] = row["assessment"].replace("aggregate_only", "see_unit_sensitivity")
     if opt.pairs_out:
@@ -241,6 +316,8 @@ def main(args=None, stream=None):
                      help="Sample mapping. Repeat only for alternate vehicle sets.")
     cli.add_argument("--detection-floor", type=float,
                      help="Report units reaching this value on the same scale as --units")
+    cli.add_argument("--guard-band", type=float,
+                     help="Separate falls toward or beyond reference for elevated protective hypotheses")
     cli.add_argument("--genes", nargs="+", default=[])
     cli.add_argument("--function", choices=("unknown","adverse"), default="unknown")
     cli.add_argument("--shift-threshold", type=float, help="Predeclared opposing drug shift magnitude")

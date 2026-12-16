@@ -38,3 +38,22 @@ When a proposed decision uses a magnitude or a matched-gene cutoff, declare it *
 Pass `--detection-floor 1` for one CPM on a log2(1 + CPM) scale. Use a prespecified floor on the actual input scale. Omit the option for residuals or normalized effects without an interpretable detection floor. For each gene the output gives the numerator and denominator for every arm of every design. A vehicle arm with **fewer than half** its units reaching the floor triggers `sparse_vehicle`. Exact equality is included. This is a sensitivity flag. Record any singleton, missing observations and censored counts separately. A sparse baseline can support an induction hypothesis but weakens a quantitative estimate of a reduction. Sparse drug arms can reflect biology or toxicity. Never require detectable RNA after treatment to include the unit, and never replace unmeasured genes with zeros. Anchor and control membership remain frozen.
 
 When the starting gap, the measured cell type or the guarded process differs across systems, list the reason the assay cannot answer a question before counting successes or failures. A positive control for maturation may fail an immediate-response gene test. Require functional corroboration for the process of interest.
+
+## When a potential compensation falls
+
+For genes marked `protect_hypothesis` with a positive anchor, use `--guard-band 0.15` on log2 measurements if that margin was chosen before comparison. The starting excess must also meet `--min-gap` (default 0.25). The command reports the primary pattern, the set across references and omitted units, incomplete comparisons and any concurrent fall in treated reference. Interpret each stratum separately.
+
+| Observation | Interpretation to test |
+|---|---|
+| No disease comparison, or no clear excess at baseline | A large fall cannot be attributed to reduced need for protection. |
+| Large fall, closer to untreated reference, residual ≥ −band | Both relief of the original disturbance and loss of protection remain possible. Check inhibition at the same input and follow activity between events. |
+| Excess followed by undershoot beyond the band or failure to get closer | Investigate suppression, population loss and functional failure before advancing. |
+| Fall within the margin or increase | No evidence from this rule that compensation works. |
+
+The filter retains every compensation warning, including small declines. It never credits a reversal. The guard band describes an RNA movement and has no clinical calibration. The [external genetic comparator](../../../../disease-models/wwox/research/drug_repurposing/gene_compass_discovery_20261216/README.md) shows why even large falls require context.
+
+## Report the denominator before interpreting a screen
+
+Use `stability.route_capacity(core, supports, rows, missing_guards)` for the LEGEND rule that requires all core markers, one supporting marker, and bounded matches for a strict majority of core and one support marker. Both lists are disjoint. Provide a mapping from each symbol to `direction` (anchored sign), `measured` (boolean observation eligibility), `baseline` (untreated mutant minus reference, or None for a projection), and `match_status` from the matched control. Provide an empty list only when all required guards were observable. The default tests a negative disease direction and minimum gap of 0.25 log2. The function consumes no treated effect sizes. See the [worked aggregation](../../../../disease-models/wwox/research/drug_repurposing/gene_compass_discovery_20261216/rollup.py).
+
+Count missingness, mismatched stage, insufficient comparators and observed contrary responses separately. Capacity is an upper bound on the number of contrasts that could qualify under the chosen rules. Do not infer the frequency of inactive drugs from all rows. Do not change the required controls after seeing the results. Repeated concentrations, time points, controls, regions and reprocessing of the same units count as dependent comparisons.
