@@ -7,6 +7,7 @@ import fcntl
 import html
 import secrets
 from http.cookies import SimpleCookie, CookieError
+import hashlib
 import json
 import os
 import re
@@ -158,6 +159,7 @@ def refresh(args, out):
             "finding_review": graph.pop("finding_review", {}),
             "unresolved_scientific": graph["unresolved"],
             "working": graph.get("working", {}),
+            "public_reader": public_reader_status(args.root),
             "registered_sources": db.execute(
                 "select count(*) from src where scope='integrato' and (path like '%/registries/%' or path like '%_current.md' or path like 'ledger/%')"
             ).fetchone()[0],
@@ -340,6 +342,20 @@ def serve(root, out, port):
             pass
 
     ThreadingHTTPServer(("127.0.0.1", port), View).serve_forever()
+
+
+def public_reader_status(root):
+    """2026-12-16 (ADV STRATEGY-61): the MCP tool runs the INSTALLED copy of agent_access.py, which stayed on the pre-fix blob after the source changed. One line in status.json: the Git blob of each and whether they are the same. Read-only."""
+    def blob(path):
+        try:
+            data = Path(path).read_bytes()
+        except OSError:
+            return None
+        return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
+
+    installed = blob(Path(root) / "files/graph-curation/bin/public-atlas/agent_access.py")
+    intended = blob(Path(__file__).with_name("agent_access.py"))
+    return {"installed": installed, "intended": intended, "current": installed is not None and installed == intended}
 
 
 def main():

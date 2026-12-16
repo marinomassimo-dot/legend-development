@@ -179,6 +179,18 @@ class CuratorTest(unittest.TestCase):
         self.assertTrue([e for e in errors if e[0] == "unmounted"])
         self.assertNotIn("worktree rimosso durante la scansione", excluded)
 
+    def test_status_says_whether_the_installed_public_reader_is_the_intended_one(self):
+        from curator import public_reader_status
+        root = Path(self.temp.name)
+        self.assertEqual(public_reader_status(root)["current"], False)                       # nothing installed
+        installed = root / "files/graph-curation/bin/public-atlas/agent_access.py"
+        installed.parent.mkdir(parents=True)
+        installed.write_text("old reader\n")
+        stale = public_reader_status(root)
+        self.assertFalse(stale["current"]); self.assertNotEqual(stale["installed"], stale["intended"])
+        installed.write_bytes((Path(__file__).with_name("agent_access.py")).read_bytes())
+        self.assertTrue(public_reader_status(root)["current"])
+
     def test_curator_proposals_require_exact_evidence_and_retire_on_source_change(self):
         self.scan()
         stamp = self.db.execute(
