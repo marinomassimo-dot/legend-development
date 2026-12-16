@@ -38,6 +38,8 @@ RULES = [
     # 2026-12-15 (gate runs #3954, #3955 red, second cause): a new skill was not in the full-text route registry. A new or removed skill or agent, or the registry itself (0.4 s)
     ("scripts/test_fulltext_trace_contract.py",
      lambda c: _any(c, ".claude/skills/*/SKILL.md", ".claude/agents/*.md", "framework/config/fulltext_route_registry.json", "scripts/test_fulltext_trace_contract.py")),
+    # 2026-12-15 (ADV): a classified finding with a 691-character `limits` (bound 600) landed green and broke the Atlas read; the class builds the real graph, 2 s
+    ("framework/scripts/test_scientific_graph.py LiveFindings", lambda c: _any(c, "*.finding.json", "framework/scripts/scientific_graph_sources.py")),
     # #2067: a ragged TSV
     ("scripts/test_structured_data_integrity.py", lambda c: _any(c, "*.tsv", "*.csv", "*.json", "*.jsonl")),
     ("scripts/test_link_targets.py", lambda c: _any(c, "*.md")),
