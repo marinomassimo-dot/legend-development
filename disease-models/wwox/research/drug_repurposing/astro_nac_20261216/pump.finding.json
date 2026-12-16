@@ -1,0 +1,21 @@
+{
+  "id": "astro-nac-pump",
+  "topics": [
+    "Atp1a2",
+    "Slc1a2",
+    "Astrocytes",
+    "Glutamate clearance"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "partners.md",
+  "source_blob": "910fd8ac3144fb4cf6425ddbd655b786cf86b3bf",
+  "line": 7,
+  "context": "GSE158684, hippocampal nuclei in juvenile neuronal Wwox deletion. One untreated pool per genotype.",
+  "endpoint": "Matched astrocyte nuclear RNA in two Slc1a2 bands.",
+  "finding": "Atp1a2 fell from 2146.8 to 1486.3 CPM in the high band and 1275.2 to 559.5 CPM in the low band. Both directions held across 24 overlapping checks. High-band Slc1a3, Glul and Atp1b2 means rose in the primary analysis.",
+  "limits": "Exploratory follow-up. No pump activity, localization, uptake under demand or NAC effect measured. Other pump components do not have a uniform direction."
+}

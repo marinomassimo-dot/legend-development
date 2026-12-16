@@ -17,15 +17,17 @@ TARGETS = ["Slc1a2", "Slc7a11"]
 MARKERS = "Aqp4 Aldh1l1 Glul Slc1a3 Sox10 Olig2".split()
 
 
-def inputs(cache):
+def inputs(cache, extra=()):
+    features = list(dict.fromkeys(TARGETS + MARKERS + list(extra)))
     folder = cache / "geo/GSE158684"
     with (HERE.parent / "continuous_compounds/creatine/inputs.tsv").open() as f:
         for r in csv.DictReader(f, delimiter="\t"):
             if r["filename"].startswith("GSE158684"):
                 assert hashlib.sha256((folder / r["filename"]).read_bytes()).hexdigest() == r["sha256"]
     groups = {}
+    pooled = {}
     for label, drop in [("exclude", ["Slc1a2"]), ("reference", [])]:
-        for arm, kind, depth, g in assigned_nuclei(cache, [], [], TARGETS+MARKERS,
+        for arm, kind, depth, g in assigned_nuclei(cache, [], [], features,
                                                  exclude_markers=drop):
             if kind == "astro":
                 groups[label, arm] = (depth, g)
@@ -38,10 +40,11 @@ def inputs(cache):
             matrix = np.fromstring(f.read(), dtype=np.int64, sep=" ").reshape(-1, 3)
         depth = np.bincount(matrix[:, 1]-1, weights=matrix[:, 2], minlength=n)
         g = {}
-        for gene in TARGETS + MARKERS:
+        for gene in features:
             assert names.count(gene) == 1
             m = matrix[matrix[:, 0] == names.index(gene)+1]
             g[gene] = np.bincount(m[:, 1]-1, weights=m[:, 2], minlength=n)
+        pooled[arm] = (depth, g)
         for label, mask in [
             ("both", (g["Aqp4"] > 0) & (g["Aldh1l1"] > 0)),
             ("alt", (g["Glul"] > 0) & (g["Slc1a3"] > 0) &
@@ -49,14 +52,14 @@ def inputs(cache):
         ]:
             mask &= depth >= 500
             groups[label, arm] = depth[mask], {k: v[mask] for k, v in g.items()}
-    return groups
+    return groups, pooled
 
 
-def metrics(depth, g, mode):
+def metrics(depth, g, mode, target):
     bins = np.floor(np.log2(depth/500) * (2 if mode == "fine" else 1)).astype(int)
     markers = (g["Aqp4"] > 0).astype(int) + (g["Aldh1l1"] > 0).astype(int)
     strata = 10*bins + (0 if mode == "depth" else markers)
-    x, y = [g[z] for z in TARGETS]
+    x, y = g["Slc1a2"], g[target]
     # A sensitivity check uses a common denominator within each depth bin.
     score = x if mode == "counts" else 1e6*x/depth
     p = [1-math.prod((n-500-i)/(n-i) for i in range(k)) if k <= n-500 else 1.
@@ -64,11 +67,11 @@ def metrics(depth, g, mode):
     return strata, score, y, 1e6*y/depth, np.array(p)
 
 
-def analyze(groups):
+def analyze(groups, target="Slc7a11"):
     rows, overlap = [], []
     for label in ("exclude", "alt", "both", "reference"):
         for mode in ("primary", "fine", "depth", "counts"):
-            ctrl, ko = [metrics(*groups[label, a], mode) for a in ARMS]
+            ctrl, ko = [metrics(*groups[label, a], mode, target) for a in ARMS]
             shared = sorted(set(ctrl[0]) & set(ko[0]))
             # Equal stratum composition across genotype pools.
             weights = {k: min(int((p[0] == k).sum()) for p in (ctrl, ko)) for k in shared}
@@ -79,7 +82,7 @@ def analyze(groups):
                 order = np.argsort(xc)
                 cut = xc[order[np.searchsorted(np.cumsum(cw[order]), q*cw.sum())]]
                 if mode == "counts":
-                    # Use a fixed integer control median separately in each bin.
+                    # Use a fixed control median of raw counts separately in each bin.
                     cuts = {k: np.median(xc[sc == k]) for k in shared}
                 else:
                     cuts = {k: cut for k in shared}
@@ -128,7 +131,7 @@ def analyze(groups):
 
 
 if __name__ == "__main__":
-    bands, joint = analyze(inputs(Path(sys.argv[1])))
+    bands, joint = analyze(inputs(Path(sys.argv[1]))[0])
     key = "selector mode quantile cut arm "
     tsv(HERE/"bands.tsv", (key+"Slc1a2_band strata common_weight nuclei Slc7a11_UMI "
                            "Slc7a11_detected Slc7a11_CPM detected_pct expected500_pct capped_CPM max_contribution omit_min_change omit_max_change").split(), bands)
