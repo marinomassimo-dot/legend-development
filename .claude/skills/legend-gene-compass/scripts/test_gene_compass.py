@@ -450,6 +450,44 @@ class StabilityTest(unittest.TestCase):
                 self.check("gene\ta\tb\nARC\t4\t5\n",cases)
 
 
+class PreflightTests(unittest.TestCase):
+    def setUp(self):
+        import matched_controls as mc
+        from types import SimpleNamespace
+        self.opt = SimpleNamespace(level_window=.5, gap_window=.15, min_controls=2, min_gap=.25)
+        self.panel = {"X": -1, "Y": 1, "Z": 0, "Q": -1}
+        self.base = dict(X=mc.Baseline(5, -1), Y=mc.Baseline(5, -1), Z=mc.Baseline(5, -1),
+                         A=mc.Baseline(5.5, -.85), B=mc.Baseline(5, -1.30),
+                         C=mc.Baseline(7, -1), D=mc.Baseline(5, 1))
+
+    def test_radius_excludes_full_panel_and_opposite(self):
+        import preflight
+        r = preflight.overlap("X", self.panel, self.base, self.opt)
+        self.assertEqual((r["eligible"],r["level_only"],r["gap_only"],r["bounded"]), (3,2,2,1))
+        self.assertAlmostEqual(r["radius_at_minimum"], 2)
+        self.assertEqual(r["match_status"], "sparse_controls")
+        self.opt.min_controls = 4
+        self.assertEqual(preflight.overlap("X", self.panel, self.base, self.opt)["radius_at_minimum"], "NA")
+
+    def test_opportunity_is_not_an_effect(self):
+        import preflight
+        for g, flag in [("Z","no_stable_anchor"),("Q","unmeasured"),("Y","discordant_or_small_baseline")]:
+            self.assertEqual(preflight.overlap(g, self.panel, self.base, self.opt)["match_status"], flag)
+        self.opt.gap_window = 0
+        with self.assertRaises(ValueError):
+            preflight.overlap("X", self.panel, self.base, self.opt)
+
+    def test_cli_is_baseline_only(self):
+        import preflight
+        with tempfile.NamedTemporaryFile(mode="w") as f:
+            f.write("gene\treference_vehicle\tmutant_vehicle\nARC\t4\t3\nOTHER\t4\t3\n")
+            f.flush()
+            stream = io.StringIO()
+            preflight.main(["--selection",f.name,"--context","ctx","--genes","ARC","EGR1"], stream)
+            self.assertIn("sparse_controls", stream.getvalue())
+            self.assertIn("unmeasured", stream.getvalue())
+
+
 class MarkerTests(unittest.TestCase):
     def fixture(self, mode, data, design, extra=None):
         import csv

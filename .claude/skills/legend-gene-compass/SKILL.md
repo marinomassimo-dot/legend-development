@@ -27,7 +27,7 @@ For a falling potential compensation, [check the starting excess and residual](r
 
 For bulk data with a lineage or maturation rival, [contrast the target against both marker sets](references/marker-axes.md) within each unit. Keep the unadjusted change, check the same contrast in the untreated disease and report differences in marker coverage. A disappearing residual may reflect a shared state change that matters for function.
 
-Before comparing hit rates, [check which routes could have passed](references/stability.md#report-the-denominator-before-interpreting-a-screen) with the available markers, matched controls and guards. In sparse assays, count units reaching a prespecified detection floor per arm. A high mean can come from one unit. Distinguish an unavailable measure from an absent response.
+Before opening treated responses, [check baseline overlap](references/stability.md#before-screening-compounds) with `preflight.py`. Do this separately for each anchor and stage. Before comparing hit rates, [check which routes could have passed](references/stability.md#report-the-denominator-before-interpreting-a-screen) with the available markers, matched controls and guards. In sparse assays, count units reaching a prespecified detection floor per arm. A high mean can come from one unit. Distinguish an unavailable measure from an absent response.
 
 When biological units are available, [check reference and unit sensitivity](references/stability.md) with `stability.py`. Hold the matched genes fixed, omit each biological unit across its arms and challenge plausible alternative vehicles. Distinguish a missing check from a negative one. A large interaction can be driven by reference drift even when the treated mutant barely improves.
 
