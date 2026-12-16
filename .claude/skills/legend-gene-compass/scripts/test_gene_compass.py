@@ -532,6 +532,37 @@ class MarkerTests(unittest.TestCase):
         self.assertEqual(float(rows[1]["interaction"]),2)
         self.assertEqual(float(rows[2]["distance_gain"]),0)
 
+    def test_coordinated_paired_and_gene_omissions(self):
+        import marker_axes as ma
+        sets = ma.panels(["X"], ["A", "B"], ["C", "D"])
+        columns = {s:i for i,s in enumerate("abcd")}
+        rows = [(s,s.lower(),a) for a,items in zip(ma.TWO, ["ab","cd"]) for s in items]
+        rows = [(s,str(i % 2),a) for i,(s,u,a) in enumerate(rows)]
+        data = {"A":[0,0,1,1], "B":[0,0,1,1], "C":[0,0,1,3], "D":[0,0,1,1]}
+        raw,relative = ma.coordinated(data,columns,rows,"reference",sets)
+        self.assertEqual(raw["valid_configurations"],9)
+        self.assertEqual(relative["valid_configurations"],27)
+        self.assertEqual((raw["drug_shift"],relative["drug_shift"]), (1.5,.5))
+        self.assertEqual((relative["drug_shift_lo"],relative["drug_shift_hi"]), (0,2))
+        del data["B"]
+        raw,relative = ma.coordinated(data,columns,rows,"reference",sets)
+        self.assertEqual(raw["status"],"observed")
+        self.assertEqual(relative["status"],"incomplete_markers")
+        self.assertNotIn("drug_shift", relative)
+
+    def test_coordinated_interaction_checks_every_gene_and_unit(self):
+        import marker_axes as ma
+        sets = ma.panels(["X"], ["A", "B"], ["C", "D"])
+        columns = {str(i):i for i in range(8)}
+        rows = [(s,s,ma.FOUR[i//2]) for s,i in columns.items()]
+        data = {"A":[1]*8, "B":[1]*8,"C":[5,5,5,5,3,3,4,4],"D":[5,5,5,5,3,3,4,4]}
+        _,r = ma.coordinated(data,columns,rows,"four",sets)
+        self.assertEqual((r["baseline"],r["distance_gain_lo"],r["interaction_hi"]), (-2,1,1))
+        self.assertEqual(r["valid_configurations"],81)
+        _,r = ma.coordinated(data,columns,rows[1:],"four",sets)
+        self.assertEqual(r["status"],"incomplete_omissions")
+        self.assertEqual(r["invalid_configurations"],9)
+
     def test_axis_collision(self):
         import marker_axes
         for lists in [(["g"],["h"],["G"]),(["x","X"],["h"],["g"]),([],["h"],["g"])]:
