@@ -1,0 +1,22 @@
+{
+  "id": "redox4-recovery",
+  "source": "README.md",
+  "source_blob": "9eb4f1e8ff908042281fdb6248cd06d9ab90e2ee",
+  "line": 25,
+  "topics": [
+    "Glutathione",
+    "Oxidative stress"
+  ],
+  "related": [
+    "compound:acetylcysteine",
+    "compound:gamma_glutamylcysteine",
+    "compound:n_acetylcysteine_amide",
+    "compound:ubiquinol"
+  ],
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "context": "Proposed test in WWOX-deficient and corrected neural preparations with a pre-existing recovery deficit.",
+  "endpoint": "Recovery of evoked signal discrimination after demand with preserved first response.",
+  "finding": "Compare NAC and gamma-glutamylcysteine separately. Separate neuronal synthesis from astroglial support and check extracellular glutamate. Consider NACA for distribution or ubiquinol for a measured CoQ-dependent deficit.",
+  "limits": "This is a research hypothesis. Improved glutathione alone, general suppression or slower deterioration would fail to establish recovered network function. No efficacy or clinical inference."
+}

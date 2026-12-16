@@ -1,0 +1,21 @@
+{
+  "id": "redox4-synthesis",
+  "source": "README.md",
+  "source_blob": "9eb4f1e8ff908042281fdb6248cd06d9ab90e2ee",
+  "line": 11,
+  "topics": [
+    "Glutathione",
+    "Oxidative stress",
+    "Reference controls"
+  ],
+  "related": [
+    "compound:acetylcysteine",
+    "compound:gamma_glutamylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "context": "GSE158681 bulk (2 controls and 3 neuronal knockouts) and GSE158684 nuclei (one pool per genotype), juvenile mouse hippocampus, neuronal Wwox deletion, untreated.",
+  "endpoint": "Gss log2(1 + TPM) contrast after marker subtraction and ratio of pooled Gss to Gclc UMI.",
+  "finding": "Gss in hippocampus fell by 0.525 log units. The relative contrast was +0.353, −0.434 or −0.516 depending on the neuronal reference panel. The KO/control ratio of Gss/Gclc was 0.66 in excitatory nuclei and 1.17 in astrocyte nuclei.",
+  "limits": "One pool per group, with 21 and 31 astrocyte Gss UMI. Tissue composition and state remain confounded. RNA ratios do not measure GSS capacity or establish that providing gamma-glutamylcysteine bypasses a limiting step."
+}
