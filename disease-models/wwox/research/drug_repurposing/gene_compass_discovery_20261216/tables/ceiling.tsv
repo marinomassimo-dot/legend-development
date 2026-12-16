@@ -1,0 +1,64 @@
+context	route	dropped_column	ref_n	mut_n	measurable	with_guards	with_matches	capacity	limitations	untreated_guard_gaps
+org	inhibition	none	2	4	0	0	0	0	KCNC1/anchor GAD1/anchor SLC32A1/anchor ATP1A2/anchor	NPY
+org	axonal	none	2	4	0	0	0	0	MBP/anchor PLP1/anchor MAG/anchor CNP/anchor MYRF/anchor CMTM5/unmeasured	NPY
+org	plasticity	none	2	4	1	1	0	0	EGR1/peers	NPY
+org	inhibition	4	1	4	0	0	0	0	KCNC1/anchor GAD1/anchor SLC32A1/anchor ATP1A2/anchor	NPY
+org	axonal	4	1	4	0	0	0	0	MBP/anchor PLP1/anchor MAG/anchor CNP/anchor MYRF/anchor CMTM5/unmeasured	NPY
+org	plasticity	4	1	4	1	1	0	0	EGR1/peers	NPY
+org	inhibition	5	1	4	0	0	0	0	KCNC1/anchor GAD1/anchor SLC32A1/anchor ATP1A2/anchor	NPY
+org	axonal	5	1	4	0	0	0	0	MBP/anchor PLP1/anchor MAG/anchor CNP/anchor MYRF/anchor CMTM5/unmeasured	NPY
+org	plasticity	5	1	4	1	1	0	0	EGR1/peers	NPY
+org	inhibition	0	2	3	0	0	0	0	KCNC1/anchor GAD1/anchor SLC32A1/anchor ATP1A2/anchor	NPY
+org	axonal	0	2	3	0	0	0	0	MBP/anchor PLP1/anchor MAG/anchor CNP/anchor MYRF/anchor CMTM5/unmeasured	NPY
+org	plasticity	0	2	3	1	1	0	0	EGR1/peers	NPY
+org	inhibition	1	2	3	0	0	0	0	KCNC1/anchor GAD1/anchor SLC32A1/anchor ATP1A2/anchor	NPY
+org	axonal	1	2	3	0	0	0	0	MBP/anchor PLP1/anchor MAG/anchor CNP/anchor MYRF/anchor CMTM5/unmeasured	NPY
+org	plasticity	1	2	3	1	1	1	1	-	NPY
+org	inhibition	2	2	3	0	0	0	0	KCNC1/anchor GAD1/anchor SLC32A1/anchor ATP1A2/anchor	NPY
+org	axonal	2	2	3	0	0	0	0	MBP/anchor PLP1/anchor MAG/anchor CNP/anchor MYRF/anchor CMTM5/unmeasured	NPY
+org	plasticity	2	2	3	1	1	0	0	EGR1/peers	NPY
+org	inhibition	3	2	3	0	0	0	0	KCNC1/anchor GAD1/anchor SLC32A1/anchor ATP1A2/anchor	NPY
+org	axonal	3	2	3	0	0	0	0	MBP/anchor PLP1/anchor MAG/anchor CNP/anchor MYRF/anchor CMTM5/unmeasured	NPY
+org	plasticity	3	2	3	1	1	1	1	-	NPY
+ctx	inhibition	none	4	3	1	1	1	1	-	-
+ctx	axonal	none	4	3	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+ctx	plasticity	none	4	3	1	1	0	0	ARC/peers EGR1/peers	-
+ctx	inhibition	0	3	3	1	1	1	1	-	-
+ctx	axonal	0	3	3	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+ctx	plasticity	0	3	3	1	1	0	0	ARC/peers EGR1/peers	-
+ctx	inhibition	1	3	3	1	1	1	1	-	-
+ctx	axonal	1	3	3	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+ctx	plasticity	1	3	3	1	1	0	0	ARC/peers EGR1/peers	-
+ctx	inhibition	2	3	3	1	1	1	1	-	-
+ctx	axonal	2	3	3	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+ctx	plasticity	2	3	3	1	1	0	0	ARC/peers EGR1/peers	-
+ctx	inhibition	3	3	3	1	1	1	1	-	-
+ctx	axonal	3	3	3	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+ctx	plasticity	3	3	3	1	1	0	0	ARC/peers EGR1/peers	-
+ctx	inhibition	4	4	2	1	1	1	1	-	-
+ctx	axonal	4	4	2	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+ctx	plasticity	4	4	2	1	1	0	0	ARC/peers EGR1/peers	-
+ctx	inhibition	5	4	2	0	0	0	0	GAD1/starting_gap SLC32A1/starting_gap	-
+ctx	axonal	5	4	2	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+ctx	plasticity	5	4	2	1	1	0	0	ARC/peers EGR1/peers	-
+ctx	inhibition	6	4	2	1	1	1	1	-	-
+ctx	axonal	6	4	2	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+ctx	plasticity	6	4	2	1	1	0	0	ARC/peers EGR1/peers	-
+hip	inhibition	none	2	3	1	1	1	1	-	-
+hip	axonal	none	2	3	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+hip	plasticity	none	2	3	0	0	0	0	EGR1/anchor	-
+hip	inhibition	0	1	3	0	0	0	0	SLC32A1/starting_gap	-
+hip	axonal	0	1	3	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+hip	plasticity	0	1	3	0	0	0	0	EGR1/anchor	-
+hip	inhibition	1	1	3	1	1	1	1	-	GPNMB
+hip	axonal	1	1	3	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	GPNMB
+hip	plasticity	1	1	3	0	0	0	0	EGR1/anchor	GPNMB
+hip	inhibition	2	2	2	1	1	1	1	-	-
+hip	axonal	2	2	2	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+hip	plasticity	2	2	2	0	0	0	0	ARC/peers EGR1/anchor	-
+hip	inhibition	3	2	2	0	0	0	0	SLC32A1/starting_gap	-
+hip	axonal	3	2	2	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+hip	plasticity	3	2	2	0	0	0	0	EGR1/anchor	-
+hip	inhibition	4	2	2	1	1	1	1	-	-
+hip	axonal	4	2	2	1	1	0	0	MBP/peers PLP1/peers MAG/peers CNP/peers	-
+hip	plasticity	4	2	2	0	0	0	0	EGR1/anchor	-

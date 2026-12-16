@@ -1,0 +1,47 @@
+assay	mode	n	axis	status	missing	valid_configurations	invalid_configurations	baseline	baseline_lo	baseline_hi	drug_shift	drug_shift_lo	drug_shift_hi	reference_shift	reference_shift_lo	reference_shift_hi	distance_gain	distance_gain_lo	distance_gain_hi	interaction	interaction_lo	interaction_hi	joint_ge	allocations	robust
+organoid	baseline	2/4	state	incomplete_markers	ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+organoid	baseline	2/4	state_minus_lineage	incomplete_markers	ERMN,OPALIN,FA2H,SOX10,OLIG1,OLIG2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+cortex	baseline	4/3	state	observed	-	40	0	-0.938981	-1.147925	-0.716353	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+cortex	baseline	4/3	state_minus_lineage	observed	-	160	0	-0.489423	-0.859792	-0.070571	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+hippocampus	baseline	2/3	state	incomplete_markers	ERMN	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+hippocampus	baseline	2/3	state_minus_lineage	incomplete_markers	ERMN	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+nestin	baseline	2/2	state	observed	-	25	0	-0.715121	-1.149734	-0.283952	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+nestin	baseline	2/2	state_minus_lineage	observed	-	100	0	0.289213	-0.222409	0.963612	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+null	baseline	3/2	state	observed	-	30	0	-1.787286	-2.186728	-1.455049	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+null	baseline	3/2	state_minus_lineage	observed	-	120	0	-1.109419	-1.524085	-0.750522	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+P47T_HPC	baseline	5/5	state	observed	-	55	0	-0.108313	-0.36311	0.102755	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+P47T_HPC	baseline	5/5	state_minus_lineage	observed	-	220	0	0.069152	-0.161563	0.286315	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+P47T_PFC	baseline	5/5	state	observed	-	55	0	-0.674653	-0.811899	-0.518235	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+P47T_PFC	baseline	5/5	state_minus_lineage	observed	-	220	0	-0.571527	-0.712757	-0.458124	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+P47T_CTX	baseline	5/5	state	observed	-	55	0	-0.444244	-0.585364	-0.274069	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+P47T_CTX	baseline	5/5	state_minus_lineage	observed	-	220	0	-0.18546	-0.350611	-0.053347	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+P47T_CB	baseline	4/3	state	observed	-	40	0	0.425887	0.237	0.614207	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+P47T_CB	baseline	4/3	state_minus_lineage	observed	-	160	0	0.255244	0.050611	0.542639	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+beta-sitosterol_1h	reference	4/4	state	observed	-	45	0	NA	NA	NA	0.046448	-0.121195	0.209066	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+beta-sitosterol_1h	reference	4/4	state_minus_lineage	observed	-	180	0	NA	NA	NA	0.015111	-0.194331	0.180035	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+beta-sitosterol_6h	reference	4/4	state	observed	-	45	0	NA	NA	NA	-0.270505	-0.400825	-0.192147	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+beta-sitosterol_6h	reference	4/4	state_minus_lineage	observed	-	180	0	NA	NA	NA	-0.0064	-0.150396	0.122647	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+stigmasterol_1h	reference	3/3	state	observed	-	35	0	NA	NA	NA	0.478201	0.291354	0.618962	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+stigmasterol_1h	reference	3/3	state_minus_lineage	observed	-	140	0	NA	NA	NA	-0.026323	-0.130077	0.126232	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+stigmasterol_6h	reference	3/3	state	observed	-	35	0	NA	NA	NA	0.226488	0.001279	0.486718	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+stigmasterol_6h	reference	3/3	state_minus_lineage	observed	-	140	0	NA	NA	NA	-0.072064	-0.290921	0.171072	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+E6R	four	5/5/6/6	state	observed	-	115	0	-0.486994	-0.650381	-0.369897	0.145403	0.042538	0.252731	-0.263342	-0.410096	-0.09758	0.145403	0.042538	0.252731	0.408744	0.241864	0.568527	5319	232848	0
+E6R	four	5/5/6/6	state_minus_lineage	observed	-	460	0	-0.274848	-0.410492	-0.139875	0.088837	-0.008951	0.177632	-0.081093	-0.215748	0.08445	0.088837	-0.008951	0.177632	0.16993	-0.000203	0.328127	5319	232848	0
+2BAct_P14_Control Diet	four	3/3/3/4	state	observed	-	70	0	-2.279972	-3.874015	-1.385937	1.299459	1.025305	1.558586	1.792839	0.402905	2.831053	1.299459	1.025305	1.558586	-0.49338	-1.393272	1.021409	365	700	0
+2BAct_P14_Control Diet	four	3/3/3/4	state_minus_lineage	observed	-	280	0	-1.445663	-2.756283	-0.736586	0.727432	0.126358	1.158248	1.044487	0.17911	1.99536	0.727432	0.126358	1.158248	-0.317055	-0.953064	0.849718	365	700	0
+2BAct_P19_Control Diet	four	3/3/4/3	state	observed	-	70	0	-4.493765	-4.970135	-4.053533	1.184132	0.693986	1.700689	0.13629	-0.093501	0.330095	1.184132	0.693986	1.700689	1.047843	0.518884	1.626312	3	700	1
+2BAct_P19_Control Diet	four	3/3/4/3	state_minus_lineage	observed	-	280	0	-3.732151	-4.412973	-3.087913	1.236199	0.740294	1.691141	-0.387951	-0.827529	-0.017382	1.236199	0.740294	1.691141	1.62415	0.992245	2.191482	3	700	1
+genetic_control_P19_olig2-Cre neg.	four	4/4/4/4	state	observed	-	85	0	-4.111097	-4.663538	-3.708862	2.135925	1.845111	2.618672	0.123554	-0.115395	0.338581	2.135925	1.845111	2.618672	2.012371	1.591319	2.626949	11	4900	1
+genetic_control_P19_olig2-Cre neg.	four	4/4/4/4	state_minus_lineage	observed	-	340	0	-3.304655	-3.902407	-2.890809	1.733476	1.363118	2.269348	-0.120764	-0.317872	0.058505	1.733476	1.363118	2.269348	1.85424	1.450784	2.471725	11	4900	1
+bryostatin-1_24h_NT	reference	3/3	state	incomplete_markers	ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_NT	reference	3/3	state_minus_lineage	incomplete_markers	ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_IL4	reference	3/3	state	incomplete_markers	ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_IL4	reference	3/3	state_minus_lineage	incomplete_markers	ERMN,OPALIN,FA2H,SOX10	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_LPS	reference	3/3	state	incomplete_markers	ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_LPS	reference	3/3	state_minus_lineage	incomplete_markers	ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_LPS_IFNg	reference	3/3	state	incomplete_markers	ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_LPS_IFNg	reference	3/3	state_minus_lineage	incomplete_markers	ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+metformin_Aneg	reference	4/4	state	observed	-	25	0	NA	NA	NA	0.55299	0.209632	0.838941	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+metformin_Aneg	reference	4/4	state_minus_lineage	observed	-	100	0	NA	NA	NA	0.454225	-0.00791	1.014603	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+metformin_Apos	reference	4/4	state	observed	-	25	0	NA	NA	NA	-0.249984	-0.53098	0.057684	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+metformin_Apos	reference	4/4	state_minus_lineage	observed	-	100	0	NA	NA	NA	0.061612	-0.118335	0.26882	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
