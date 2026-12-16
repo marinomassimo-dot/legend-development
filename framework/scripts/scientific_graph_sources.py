@@ -213,6 +213,17 @@ def manifest(g, path, body):
                 g.link(nid, path + "|" + str(entry[relation]), relation, path + "|" + pointer)
 
 
+def assertion_locators(locator):
+    """Match only explicit entry lists directly following their own paper."""
+    pattern = (r"(?<![\w/])(?:" + re.escape(RESEARCH) + r")?(deepdive_manifests/PMID\d+\.json)"
+               r"\s+(?:verbatim_locators[. ])?entr(?:ies|y)"
+               r"(\[\d+\](?:,\s*\[\d+\])*|\s+\d+(?:(?:,\s*| and (?:entry )?)\d+)*)"
+               r"(?=\s*(?:$|[;(]))")
+    for match in re.finditer(pattern, locator):
+        for index in re.findall(r"\d+", match[2]):
+            yield RESEARCH + match[1] + "|entries[" + index + "]"
+
+
 def card(g, path, body):
     d = json.loads(body)
     inputs = d.get("input", {})
@@ -253,10 +264,8 @@ def card(g, path, body):
                         g.node(ctx, "experimental context", label, path, anchor=a["id"], status=dimension)
                     g.link(nid, ctx, "in context: " + dimension, path + "#" + a["id"])
             locator = compact(a.get("locator", ""))
-            manifest_path = re.search(r"disease-models/wwox/research/deepdive_manifests/PMID\d+\.json", locator)
-            if manifest_path:
-                for ix in re.findall(r"\[(\d+)\]", locator):
-                    g.link(nid, manifest_path[0] + "|entries[" + ix + "]", "cites locator", locator)
+            for pointer in assertion_locators(locator):
+                g.link(nid, pointer, "cites locator", locator)
             g.references(nid, compact(a), path + "#" + a["id"])
     for i, outcome in enumerate(d.get("endpoint_outcomes", [])):
         oid = cid + ":outcome:" + key(compact(outcome["question"]))

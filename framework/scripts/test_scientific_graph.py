@@ -161,6 +161,21 @@ class ScientistGraphTest(unittest.TestCase):
                 self.assertEqual(g.nodes[cid + ":" + row["id"]]["details"], row)
             self.assertEqual(g.nodes[cid]["details"]["input_sha256"], card["input_sha256"])
 
+    def test_card_cites_each_manifest_with_its_own_indices(self):
+        first = src.RESEARCH + "deepdive_manifests/PMID31340538.json"
+        second = src.RESEARCH + "deepdive_manifests/PMID33914858.json"
+        locator = f"{first} entries[5]; {second} entries[29], [39]; other note [88]"
+        g = src.Graph()
+        src.card(g, "demo.card.json", json.dumps({"input": {
+            "disease_assertion": {"id": "test", "locator": locator}}}))
+        self.assertEqual([edge[1] for edge in g.pending if edge[2] == "cites locator"],
+                         [first + "|entries[5]", second + "|entries[29]", second + "|entries[39]"])
+        short = first.removeprefix(src.RESEARCH)
+        self.assertEqual(list(src.assertion_locators(short + " entries 0, 3 and 5 (Figure 4)")),
+                         [first + f"|entries[{i}]" for i in [0, 3, 5]])
+        self.assertEqual(list(src.assertion_locators(short + " entries 5 to 9")), [])
+        self.assertEqual(list(src.assertion_locators(short + " Fig. 3 [9]")), [])
+
     def test_negative_and_context_travel_with_assertions(self):
         g = src.Graph()
         obj = {"input": {"candidate": {"name": "example"}, "evidence_against": ["competing explanation"],
