@@ -30,6 +30,11 @@ consumer_links.tsv) and `pharmacological_comparison` (comparison.tsv rows with n
 linked by the manifest's inv_id). Every returned row carries `source_ref` (repo-relative file and line). An alternative's
 `matrix_column`, when the package writes one, is read and validated against the matrix header; a blank stays unmapped.
 
+In comparison packages with id_map.tsv, source_locator_depth supplies the producer IDs.
+Ambiguous ranges and prose remain visible. comparison_supersessions.tsv beside the manifest
+records package-scoped corrections. The original comparison text remains an archival quotation.
+Only decisive_cited is the list of active cited propositions.
+
 Unresolved tokens are classified by simple rules, never by meaning: AGE (P13), CARD_ID (a card file with that prefix),
 PROBE_NAME (named in the package's probes.tsv), BROKEN_REFERENCE (the id family exists but that number does not) and
 UNCLASSIFIED. Only BROKEN_REFERENCE is a defect. Naming a term in a cell shows it is named; only the output of a path
@@ -227,20 +232,27 @@ def load_comparison(pkg: Path) -> dict:
     info = comparison_source(Path(pkg))
     out = info["dir"]
     refs, rows, meas, dec = {}, {}, {}, {}
+    mappings = {}
     if info["state"] != "AMBIGUOUS_SOURCE":
-        for r, ref in (_tsv_lined(out / "comparison.tsv") if (out / "comparison.tsv").is_file() else []):
-            k = r[next(iter(r))].split(" (")[0].strip()   # the first column is the row key (hyp_id in one package, row_id in another)
-            rows[k] = r
-            refs[f"cmp:{k}"] = ref
-        for r, ref in (_tsv_lined(out / "new_measurements.tsv") if (out / "new_measurements.tsv").is_file() else []):
-            meas[r["meas_id"]] = r
-            refs[f"meas:{r['meas_id']}"] = ref
-        dp = out / "decisive.tsv"
-        if dp.exists():
-            for r, ref in _tsv_lined(dp):
-                dec[r["prop_id"]] = r
-                refs[f"dec:{r['prop_id']}"] = ref
-    return {"role": "pharmacological_comparison", "dir": out, "cmp": rows, "meas": meas, "dec": dec, "refs": refs,
+        for table, field, tag, dest in (("comparison", None, "cmp", rows),
+                                        ("new_measurements", "meas_id", "meas", meas),
+                                        ("decisive", "prop_id", "dec", dec)):
+            path = out / (table + ".tsv")
+            if not path.is_file():
+                continue
+            for row, ref in _tsv_lined(path):
+                key = row[field] if field else row[next(iter(row))].split(" (")[0].strip()
+                if not key or key in dest:
+                    raise PackageError(f"{ref}: empty or duplicate {tag} key {key!r}")
+                dest[key] = row
+                refs[f"{tag}:{key}"] = ref
+        if (out / "id_map.tsv").is_file():
+            for row, ref in _tsv_lined(out / "id_map.tsv"):
+                key, source = row["engine_prop_id"], row["source_prop_id"]
+                if key not in dec or key in mappings or not source or not row["source_table"]:
+                    raise PackageError(f"{ref}: invalid or duplicate mapping for {key}")
+                mappings[key] = {**row, "ref": ref}
+    return {"role": "pharmacological_comparison", "dir": out, "id_map": mappings, "cmp": rows, "meas": meas, "dec": dec, "refs": refs,
             "source": out.name, "candidates": info["candidates"], "state": info["state"], "diagnosis": info["diagnosis"]}
 
 
@@ -320,7 +332,30 @@ def load_all(manifest: Path = MANIFEST) -> list[dict]:
         p = (load_package(d) if m["role"] == "physiological_hypotheses" else load_hypotheses_only(d) if m["role"] == "hypotheses_only" else load_design_only(d) if m["role"] == "design_only" else load_comparison(d))
         p.update({"name": m["package"], "inv_id": m.get("inv_id") or "", "why": m.get("why") or ""})
         out.append(p)
+    revisions = Path(manifest).with_name("comparison_supersessions.tsv")
+    if revisions.is_file():
+        _apply_supersessions(out, revisions)
     return out
+
+
+def _apply_supersessions(packages, path):
+    """Retain the archived reference without returning it as current evidence."""
+    index = {}
+    for p in packages:
+        if p["role"] == "pharmacological_comparison":
+            if p["name"] in index:
+                raise PackageError(f"duplicate comparison package {p['name']}")
+            index[p["name"]] = p
+    for change, ref in _tsv_lined(path):
+        old = index.get(change["package"])
+        new = index.get(change["replacement_package"])
+        prop = change["prop_id"]
+        if (not old or not new or old is new or old["inv_id"] != new["inv_id"]
+                or prop not in old["dec"] or prop in old.get("retired", {}) or not change["reason"]):
+            raise PackageError(f"{ref}: invalid or ambiguous supersession")
+        old.setdefault("retired", {})[prop] = {
+            **change, "ref": ref, "archived_ref": old["refs"]["dec:" + prop],
+            "replacement_state": new["state"]}
 
 
 def alt_columns(pkg: dict) -> dict[str, str]:
@@ -517,20 +552,54 @@ def record_for(pkgs: list[dict], inv_id: str) -> dict:
     return {"inv_id": inv_id, "state": "LINKED" if hyps else "UNLINKED", "hypotheses": hyps}
 
 
+def _comparison_citations(pkg, row):
+    """A producer ID is local to its source table. Never join bare IDs across namespaces."""
+    mapping = pkg.get("id_map", {})
+    known = set(pkg["dec"])
+    locator = row.get("source_locator_depth", "")
+    if not mapping:
+        cited, missing = _tokens(" ".join(row.values()), known | set(pkg["meas"]))
+        return [t for t in cited if t in known], [t for t in missing if re.fullmatch(r"D\d{2}", t)], []
+    aliases = {}
+    for key, entry in mapping.items():
+        aliases.setdefault(entry["source_prop_id"], []).append(key)
+    identity = all(k == v["source_prop_id"] for k, v in mapping.items())
+    hits, unresolved = [], []
+    for part in locator.split(";"):
+        token = part.strip()
+        # Expand only an explicitly scoped list within a single identity-mapped table.
+        span = re.fullmatch(r"([A-Z])(\d{2})-\1(\d{2})", token)
+        if span and identity and int(span[2]) <= int(span[3]):
+            keys = [f"{span[1]}{i:02}" for i in range(int(span[2]), int(span[3]) + 1)]
+            if (all(k in mapping for k in keys)
+                    and len({mapping[k]["source_table"] for k in keys}) == 1):
+                hits.extend(keys)
+                continue
+        if token in aliases and len(aliases[token]) == 1:
+            hits.append(aliases[token][0])
+        else:
+            if token:
+                unresolved.append(token)
+    return list(dict.fromkeys(hits)), [], unresolved
+
+
 def comparison_for(pkgs: list[dict], inv_id: str) -> dict:
     """The pharmacological comparison rows of the packages the manifest ties to this investigation: a different kind of record, not merged with hypotheses."""
     out, sources = [], []
     for pkg in (p for p in pkgs if p.get("role") == "pharmacological_comparison" and p.get("inv_id") == inv_id):
-        sources.append({"package": pkg["dir"].parent.name, "source": pkg.get("source"), "state": pkg.get("state", "OK"), "diagnosis": pkg.get("diagnosis", "")})
-        known_d = set(pkg["dec"])
+        sources.append({"package": pkg["dir"].parent.name, "source": pkg.get("source"),
+                        "state": pkg.get("state", "OK"), "diagnosis": pkg.get("diagnosis", ""),
+                        "why": pkg.get("why", ""), "supersessions": list(pkg.get("retired", {}).values())})
         for k, r in pkg["cmp"].items():
             meas = [m for m in pkg["meas"].values() if k in _blocked_keys(m["blocks_which_comparison_row"], pkg["cmp"])]
-            cited, miss = _tokens(" ".join(v for v in r.values()), known_d | set(pkg["meas"]))
-            d_hit = [t for t in cited if t in known_d]
-            d_miss = [t for t in miss if re.fullmatch(r"D\d{2}", t)]
+            cited, d_miss, unresolved = _comparison_citations(pkg, r)
+            retired = pkg.get("retired", {})
+            d_hit = [t for t in cited if t not in retired]
             out.append({"key": k, "package": pkg["dir"].parent.name, "kind": "pharmacological_comparison", "gene_arc": False,
                         "row": r, "new_measurements": meas, "decisive_cited": [pkg["dec"][t] for t in d_hit],
-                        "broken_decisive_refs": d_miss,
+                        "broken_decisive_refs": d_miss, "unresolved_locator_parts": unresolved,
+                        "supersessions": [retired[t] for t in cited if t in retired],
+                        "source_mappings": [pkg["id_map"][t] for t in d_hit if t in pkg.get("id_map", {})],
                         "qualifier_cells": {c: r[c] for c in r if c.startswith("compound_or_probe") or c.endswith("_limits") or c.startswith("conditions") or c.startswith("outcome_")},
                         "source_refs": {f"cmp:{k}": pkg["refs"][f"cmp:{k}"], **{f"meas:{m['meas_id']}": pkg["refs"][f"meas:{m['meas_id']}"] for m in meas},
                                         **{f"dec:{t}": pkg["refs"][f"dec:{t}"] for t in d_hit}}})
@@ -638,6 +707,10 @@ def _brief_cmp(rec: dict) -> str:
     L = [f"{rec['inv_id']} pharmacological comparison: {rec['state']}"]
     for r in rec["rows"]:
         L.append(f"  {r['key']} [{r['package']}] measurements={','.join(m['meas_id'] for m in r['new_measurements']) or '-'} decisive={','.join(d['prop_id'] + ''.join(f"[{v}]" for v in prop_facets(d).values() if v != UNCLASSIFIED) for d in r['decisive_cited']) or '-'} broken={','.join(r['broken_decisive_refs']) or '-'} ref={r['source_refs']['cmp:' + r['key']]}")
+        for change in r["supersessions"]:
+            L.append(f"    {change['prop_id']} superseded by {change['replacement_package']} ({change['replacement_state']}). {change['reason']}")
+        if r["unresolved_locator_parts"]:
+            L.append("    Without a unique proposition link: " + "; ".join(r["unresolved_locator_parts"]))
     return "\n".join(L)
 
 

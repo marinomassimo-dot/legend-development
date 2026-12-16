@@ -276,6 +276,39 @@ class Reader(unittest.TestCase):
             for frag in ("required", "not found", "names the investigation"):
                 self.assertTrue(any(frag in e for e in errs), frag)
 
+    def test_public_evidence_stays_in_its_table_and_retains_corrections(self):
+        packages = hp.load_all()
+        dca = next(row for row in hp.comparison_for(packages, "INV-07")["rows"] if row["key"] == "C-PDK1")
+        self.assertEqual(["D07", "D08"], [r["prop_id"] for r in dca["decisive_cited"]])
+        self.assertEqual(["A3D09", "A3D10"], [r["source_prop_id"] for r in dca["source_mappings"]])
+        result = hp.comparison_for(packages, "INV-08")
+        rows = {r["key"]: r for r in result["rows"]}
+        for key in ["C-K1", "C-K6"]:
+            self.assertNotIn("dec:D20", rows[key]["source_refs"])
+            self.assertEqual(rows[key]["supersessions"][0]["prop_id"], "D20")
+            self.assertIn("SCI48", rows[key]["supersessions"][0]["reason"])
+        self.assertIn("D20 superseded", hp._brief_cmp(result))
+        self.assertTrue(any("supersedes SCI46 row D20" in source["why"] for source in result["sources"]))
+        self.assertEqual([r["prop_id"] for r in rows["C-K1"]["decisive_cited"]],
+                         [f"D{i:02}" for i in range(1, 12)] + ["D21"])
+
+    def test_only_unique_scoped_deterministic_proposition_ids_resolve(self):
+        pkg = {"dec": {"D01": {}, "D02": {}}, "id_map": {
+            "D01": {"source_prop_id": "A3D04", "source_table": "a3"},
+            "D02": {"source_prop_id": "A3D04", "source_table": "a4"}}}
+        row = {"source_locator_depth": "A3D04; D01-D02", "note": "D02"}
+        self.assertEqual(hp._comparison_citations(pkg, row), ([], [], ["A3D04", "D01-D02"]))
+        pkg["id_map"]["D02"]["source_prop_id"] = "A4D04"
+        self.assertEqual(hp._comparison_citations(pkg, row), (["D01"], [], ["D01-D02"]))
+
+    def test_repeated_comparison_ids_never_overwrite_an_earlier_row(self):
+        with tempfile.TemporaryDirectory() as t:
+            out = Path(t) / "engine"
+            out.mkdir()
+            (out / "comparison.tsv").write_text("row_id\tname\nA (first)\t1\nA (second)\t2\n")
+            with self.assertRaisesRegex(hp.PackageError, "duplicate cmp"):
+                hp.load_comparison(Path(t))
+
     def test_comparison_on_real_data_stays_apart_from_hypotheses(self):
         pkgs = hp.load_all()
         rec = hp.record_for(pkgs, "INV-05")
