@@ -238,6 +238,9 @@ def assess(idx, x, arms, context, selection, key, out, paired=False):
         if g not in anchor and abs(baselines[g].gap) >= 0.25 - 1e-12
     }
     guard = checks(data["shift"][:, 0], idx)
+    import stage_metrics
+
+    guard.update(stage_metrics.measure(idx, x, arms, paired))
     out["checks"].append(
         key
         | dict(

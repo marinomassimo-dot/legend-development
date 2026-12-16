@@ -54,7 +54,11 @@ def tables(w):
     write(
         out,
         "response",
-        [r for r in read(w, "run13/checks") if r["study"] == "GSE274435" and r["norm"] != "center"],
+        [
+            {k: v for k, v in r.items() if not k.startswith(("cohort_", "shared4_", "late5_"))}
+            for r in read(w, "run13/checks")
+            if r["study"] == "GSE274435" and r["norm"] != "center"
+        ],
     )
     write(
         out,

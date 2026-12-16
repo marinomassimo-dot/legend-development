@@ -120,6 +120,7 @@ def replay(files, work):
     run("pool_check", files, work / "run15")
     run("rollup", work)
     run("publish_tables", work)
+    run("state_report", work)
 
 
 def main():
