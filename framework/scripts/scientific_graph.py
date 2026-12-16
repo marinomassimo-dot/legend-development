@@ -283,6 +283,32 @@ def catalog_links(g, root, snapshot, iteration, compounds):
                       "names_with_catalogued_sources": len(declared)}
 
 
+def link_research_context(graph):
+    """Expose related questions without changing the rank or its decision evidence.
+
+    Only join via a unique, explicitly catalogued compound README. Labels,
+    translations, text matches and graph distance cannot establish the link.
+    """
+    nodes = graph["nodes"]
+    by_path = defaultdict(set)
+    for cid, node in nodes.items():
+        if node["kind"] == "compound" and node.get("path", "").startswith(source.DRUG + "continuous_compounds/"):
+            by_path[node["path"] + "/README.md"].add(cid)
+    dossiers, findings = defaultdict(set), defaultdict(dict)
+    for a, b, kind, basis, note in graph["edges"]:
+        if kind == "catalogued dossier association":
+            dossiers[a].update(by_path.get(nodes[b].get("path"), ()))
+        if kind == "related question only" and nodes[a]["kind"] == "classified finding":
+            findings[b][a] = basis
+    for group, targets in sorted(dossiers.items()):
+        if len(targets) != 1:
+            continue
+        target = next(iter(targets))
+        for fid, basis in sorted(findings.get(target, {}).items()):
+            graph["edges"].append((group, fid, "related research", basis,
+                                   "Via " + target + ". Check limits before interpreting the rank."))
+
+
 def working_layer(graph, root, directory):
     iteration, path, digest, table = ranking_table(root, directory)
     g = dict(graph, nodes=dict(graph["nodes"]), edges=list(graph["edges"]))
@@ -321,6 +347,7 @@ def working_layer(graph, root, directory):
             g["edges"].append((nid, group, "working evaluation of", path.name, ""))
         if len(targets) == 1:
             g["edges"].append((nid, compound_id, "same registered name", path.name, "working priority"))
+    link_research_context(g)
     g["working"] = {"iteration": iteration, "source": path.name, "sha256": digest, "rank_rows": len(table), **meta}
     return g
 
@@ -481,6 +508,7 @@ def brief_rows(graph):
         if n["kind"] == "reviewed correction":
             result.update(label=n["label"], source_fields=d["source_fields"])
         elif n["kind"] == "classified finding":
+            result.update({k: d[k] for k in ("attribution", "version", "evidence_sets") if k in d})
             result.update(label=n["label"], limits=d["evidence_scope"], context=d["context"],
                           endpoint=d["endpoint"], reading_depth=d["reading_depth"])
         else:

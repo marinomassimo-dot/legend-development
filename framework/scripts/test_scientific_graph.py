@@ -68,7 +68,19 @@ class ScientistGraphTest(unittest.TestCase):
                     ["git", "hash-object", str(note)], cwd=root, text=True).strip()
                 classification.write_text(json.dumps(data))
                 return commit()
+            data.update(attribution="Example lab", version="1", evidence_sets=["study-a"])
             g = classify()
+            details = g["nodes"]["finding:test"]["details"]
+            self.assertEqual((details["attribution"], details["version"]), ("Example lab", "1"))
+            self.assertIn("evidence-set:study-a", g["nodes"])
+            self.assertTrue(any(e[:3] == ("finding:test", "evidence-set:study-a", "analyses input")
+                                for e in g["edges"]))
+            for invalid in (["study-a", "study-a"], ["bad path"], "study-a", [None]):
+                data["evidence_sets"] = invalid
+                with self.assertRaisesRegex(ValueError, "evidence_sets"):
+                    classify()
+            data["evidence_sets"] = ["study-a"]
+            classify()
             self.assertFalse(g["finding_review"])
             self.assertEqual(g["nodes"]["PMID:12345678"]["kind"], "bibliographic reference")
             self.assertEqual(g["nodes"]["finding:test"]["details"]["evidence_scope"], "exploratory")
@@ -77,11 +89,28 @@ class ScientistGraphTest(unittest.TestCase):
             g = commit()
             self.assertIn(path, g["finding_review"])
             self.assertNotIn("finding:test", g["nodes"])
-            self.assertIn("finding:test", classify()["nodes"])
+            self.assertNotIn("evidence-set:study-a", g["nodes"])
+            data.update(version="2", limits="revised scope")
+            revised = classify()["nodes"]["finding:test"]["details"]
+            self.assertEqual((revised["version"], revised["evidence_scope"]), ("2", "revised scope"))
             data["pmid"] = "99999999"
             self.assertNotIn("finding:test", classify()["nodes"])
             classification.unlink()
             self.assertIn(path, commit()["finding_review"])
+
+    def test_related_finding_requires_unambiguous_catalogue_link(self):
+        path = src.DRUG + "continuous_compounds/"
+        graph = {"nodes": {"finding:test": {"kind": "classified finding"}},
+                 "edges": [("finding:test", "compound:a", "related question only", "card", "")]}
+        for key in ("a", "b"):
+            graph["nodes"]["compound:" + key] = {"kind": "compound", "path": path + key}
+            graph["nodes"][key] = {"kind": "dossier", "path": path + key + "/README.md"}
+            graph["edges"].append(("working-compound:x", key, "catalogued dossier association", "ref", ""))
+        atlas.link_research_context(graph)
+        self.assertEqual(len(graph["edges"]), 3)
+        graph["edges"].pop()
+        atlas.link_research_context(graph)
+        self.assertEqual(graph["edges"][-1][:3], ("working-compound:x", "finding:test", "related research"))
 
     def test_immutable_revision_and_diffs(self):
         with tempfile.TemporaryDirectory() as temp:

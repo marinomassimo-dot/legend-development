@@ -17,6 +17,9 @@ FIELDS = (
     "reviewed_correction",
     "source_fields",
     "decision_evidence",
+    "attribution",
+    "version",
+    "evidence_sets",
 )
 
 
@@ -70,6 +73,16 @@ def record(node, revision):
     if node.get("anchor"):
         result["anchor"] = node["anchor"]
     return result
+
+
+def credit_line(item):
+    """Render only public attribution. Leave the producer unknown when undeclared."""
+    parts = [item.get("attribution", "")]
+    if item.get("version"):
+        parts.append("Version " + item["version"])
+    if item.get("evidence_sets"):
+        parts.append("Inputs " + ", ".join(item["evidence_sets"]))
+    return " · ".join(filter(None, parts))
 
 
 def publish(out, graph, write_json):

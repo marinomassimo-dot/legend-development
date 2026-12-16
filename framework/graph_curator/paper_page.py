@@ -2,6 +2,7 @@
 
 from collections import Counter
 from html import escape
+from map_assets import credit_line
 import re
 
 SURFACES = {
@@ -59,10 +60,11 @@ def page(number, rows, url, derived=()):
     e = escape
     findings = ""
     if derived:
-        findings = "<h2>LEGEND analyses</h2><p>These findings come from separate analyses by LEGEND.</p>"
+        findings = "<h2>Linked analyses</h2><p>These analyses are separate from the original study. They may share its samples.</p>"
         for result in derived:
             findings += (
                 f'<article><p><strong>{e(result["epistemic_status"])}</strong> · {e(result["target_id"])}</p>'
+                f'<p>{e(credit_line(result))}</p>'
                 f'<p>{e(result["context"])} {e(result["endpoint"])}</p>'
                 f'<p>{e(result["finding"])}</p><p>{e(result["evidence_scope"])}</p>'
                 f'<a href="{e(result["source"])}">Read the analysis</a> · '

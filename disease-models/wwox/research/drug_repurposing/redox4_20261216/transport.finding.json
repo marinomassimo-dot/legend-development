@@ -17,5 +17,10 @@
   "context": "GSE158681 bulk (2 controls and 3 neuronal knockouts) and GSE158684 nuclei (one pool per genotype), juvenile mouse hippocampus, neuronal Wwox deletion, untreated.",
   "endpoint": "Mean nuclear RNA CPM with common depth and marker-count weights.",
   "finding": "Slc7a11 in astrocyte nuclei fell from 444.2 to 102.3 CPM and Slc1a1 in excitatory nuclei from 132.3 to 97.9. Both directions persisted under stricter selection. Inhibitory Slc1a1 was sensitive to selection.",
-  "limits": "Bulk magnitudes depend on the marker panel. Joint omission of a marker and a library can reverse the Slc7a11 contrast in two panels. Nuclei in one pool are not animal replicates. No cysteine flux, xCT activity or drug response measured."
+  "limits": "Bulk magnitudes depend on the marker panel. Joint omission of a marker and a library can reverse the Slc7a11 contrast in two panels. Nuclei in one pool are not animal replicates. No cysteine flux, xCT activity or drug response measured.",
+  "show_limits": true,
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158684-syn1-p17-hippocampus"
+  ]
 }

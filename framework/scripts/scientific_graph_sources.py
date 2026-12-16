@@ -124,11 +124,11 @@ class Graph:
         self.edges = sorted(edges, key=lambda edge: (priority.get(edge[2], 3), edge))
 
     def references(self, node, body, basis):
-        for tool in set(TOOL.findall(body)):
+        for tool in sorted(set(TOOL.findall(body))):
             self.link(node, "tool:" + tool, "documented analysis tool", basis)
         for stem, name in WIKILINK.findall(body):
             self.link(node, stem + ":" + (identity_token(name) or name), "document reference", basis)
-        for pmid in set(PMID.findall(body)):
+        for pmid in sorted(set(PMID.findall(body))):
             self.link(node, "PMID:" + pmid, "PMID mentioned", basis)
 
 
@@ -373,7 +373,7 @@ def capabilities(g, path, body, files):
         description = re.search(r"^description:\s*(.+)$", body, re.M)
         g.node("skill:" + title, "skill", title, path,
                details={"purpose": description[1].strip("'\"")} if description else {})
-        for tool in set(TOOL.findall(body)):
+        for tool in sorted(set(TOOL.findall(body))):
             g.link("skill:" + title, "tool:" + tool, "references tool", path)
         return
     topic = ""
@@ -467,9 +467,34 @@ def classified_findings(g, records, files, root):
                        evidence_scope=field("limits"), epistemic_status=level,
                        reading_depth=depth, target_id=" / ".join(topics),
                        classification_file=path)
+        # Public, reviewed metadata only. One analysis can reuse several inputs.
+        # Do not infer independence from a missing key or from distinct analysis IDs.
+        for key in ("attribution", "version"):
+            if key in row:
+                value = field(key)
+                if len(value) > (160 if key == "attribution" else 40) or not value.isprintable():
+                    raise ValueError(f"{path}: invalid public {key}")
+                details[key] = value
+        if not isinstance(row.get("show_limits", False), bool):
+            raise ValueError(f"{path}: show_limits must be boolean")
+        if row.get("show_limits"):
+            details["show_limits"] = True
+        sets = row.get("evidence_sets", [])
+        if (not isinstance(sets, list) or len(sets) > 32
+                or not all(isinstance(k, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,95}", k) for k in sets)
+                or len(sets) != len(set(sets))):
+            raise ValueError(f"{path}: invalid evidence_sets")
+        if sets:
+            details["evidence_sets"] = sorted(sets)
         nid = g.node("finding:" + ident, "classified finding", field("finding"),
                      source, line=line, status=level, details=details)
         note = level + " · " + details["evidence_scope"]
+        for key in sorted(sets):
+            sid = "evidence-set:" + key
+            if sid not in g.nodes:
+                g.node(sid, "evidence set", key, path,
+                       status="Shared source material. Count biological replication separately.")
+            g.link(nid, sid, "analyses input", path, note)
         if pmid:
             g.link(nid, "PMID:" + pmid, "analysis linked to study", path, note)
         if rp:

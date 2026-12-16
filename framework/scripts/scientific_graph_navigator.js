@@ -869,6 +869,7 @@ const navigatorMap = (() => {
     target: 'Target',
     model: 'Model or context',
     endpoint: 'Outcome',
+    provenance: 'Attribution, version or input',
   };
   function renderLateral(box, nearby) {
     const panel = make('details', '');
@@ -879,7 +880,7 @@ const navigatorMap = (() => {
     };
     panel.append(make('summary', 'Find related mentions'));
     const form = make('form', '');
-    const label = make('label', 'Target, model, or outcome');
+    const label = make('label', 'Find related records');
     label.htmlFor = 'nv-lateral-term';
     const input = document.createElement('input');
     input.type = 'search';
@@ -913,6 +914,7 @@ const navigatorMap = (() => {
           target: String(d.target_id || ''),
           model: d.context ? JSON.stringify(d.context) : '',
           endpoint: String(d.endpoint || ''),
+          provenance: [d.attribution, d.version, ...(d.evidence_sets || [])].filter(Boolean).join(' '),
         };
         const fields = Object.keys(texts).filter(
           (key) =>
@@ -995,6 +997,8 @@ const navigatorMap = (() => {
     if (effect(id)) box.append(make('p', effect(id) + ' · ' + (d.endpoint || n.label)));
     if (d.epistemic_status || d.evidence_scope)
       box.append(make('p', [d.epistemic_status, d.evidence_scope].filter(Boolean).join(' · ')));
+    if (d.attribution || d.version || d.evidence_sets)
+      box.append(make('p', [d.attribution, d.version, ...(d.evidence_sets || [])].filter(Boolean).join(' · ')));
     box.append(sourceLink(n));
   }
   function renderSide() {

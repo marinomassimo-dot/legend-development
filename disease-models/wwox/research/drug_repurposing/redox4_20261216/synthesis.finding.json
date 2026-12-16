@@ -17,5 +17,9 @@
   "context": "GSE158681 bulk (2 controls and 3 neuronal knockouts) and GSE158684 nuclei (one pool per genotype), juvenile mouse hippocampus, neuronal Wwox deletion, untreated.",
   "endpoint": "Gss log2(1 + TPM) contrast after marker subtraction and ratio of pooled Gss to Gclc UMI.",
   "finding": "Gss in hippocampus fell by 0.525 log units. The relative contrast was +0.353, −0.434 or −0.516 depending on the neuronal reference panel. The KO/control ratio of Gss/Gclc was 0.66 in excitatory nuclei and 1.17 in astrocyte nuclei.",
-  "limits": "One pool per group, with 21 and 31 astrocyte Gss UMI. Tissue composition and state remain confounded. RNA ratios do not measure GSS capacity or establish that providing gamma-glutamylcysteine bypasses a limiting step."
+  "limits": "One pool per group, with 21 and 31 astrocyte Gss UMI. Tissue composition and state remain confounded. RNA ratios do not measure GSS capacity or establish that providing gamma-glutamylcysteine bypasses a limiting step.",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158684-syn1-p17-hippocampus"
+  ]
 }

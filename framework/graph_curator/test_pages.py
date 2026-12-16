@@ -12,9 +12,9 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from agent_access import Atlas
-from compound_page import compound_page
+from compound_page import compound_page, related_section
 from map_assets import bucket, publish as publish_map, record as map_record
-from pages import index_sources, write_json, evidence_files
+from pages import index_sources, write_json, evidence_files, research_context
 from rank_history import collect
 from paper_page import locate, page as paper_page, summarize
 from published_inputs import RANK_ENGLISH, RANK_FIELDS, RANK_TEXT_FIELDS, english_ranking
@@ -22,6 +22,50 @@ from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def test_pin_local_refuses_mixed_revisions(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp)
+            for name in ("revisione", "indice"):
+                (path / (name + ".json")).write_text('{"revision": "one"}')
+            atlas = Atlas(path)
+            atlas.pin_local()
+            (path / "indice.json").write_text('{"revision": "two"}')
+            with self.assertRaisesRegex(ValueError, "revision mismatch"):
+                atlas.read("indice.json")
+            with self.assertRaisesRegex(ValueError, "revision mismatch"):
+                Atlas(path).pin_local()
+
+    def test_related_findings_provenance_and_shared_material(self):
+        graph = {"nodes": {}, "edges": [], "commit": "abc"}
+        for k in ("1", "2", "3"):
+            fid = "finding:" + k
+            graph["nodes"][fid] = dict(id=fid, path="example.md", label="Result " + k,
+                kind="classified finding", details=dict(context="sample", endpoint="RNA",
+                epistemic_status="DATA", evidence_scope="One pool" if k != "3" else "",
+                attribution="A <lab>", version="2", evidence_sets=["input-a"], show_limits=k == "1"))
+            graph["edges"].append(("working-compound:x", fid, "related research", "example", ""))
+        graph["edges"].append(graph["edges"][0])
+        brief, full = research_context(graph)
+        summary = brief["x"]["research_context"]
+        self.assertEqual((summary["finding_count"], summary["shared_inputs"]), (2, ["input-a"]))
+        self.assertNotIn("related_findings", brief["x"])
+        self.assertEqual(summary["limits"], [{"id": "finding:1", "limits": "One pool"}])
+        page = related_section(full["x"])
+        self.assertIn("A &lt;lab&gt;", page)
+        self.assertIn("Version 2", page)
+        self.assertIn("One pool", page)
+        self.assertNotIn("Result 3", page)
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp)
+            (path / "revisione.json").write_text('{"revision": "abc"}')
+            (path / "mappa").mkdir()
+            (path / "mappa/indice.json").write_text(json.dumps(dict(revision="abc",
+                records=[map_record(graph["nodes"]["finding:1"], "abc")])))
+            client = Atlas(path)
+            result = client.explore("input-a", field="provenance")
+            self.assertEqual(result["records"][0]["evidence_scope"], "One pool")
+            self.assertEqual(client.explore("input-a", field="endpoint")["total"], 0)
+
     def test_public_review_is_scoped_to_its_question(self):
         node = dict(id="RP-001", kind="research portfolio", label="Question",
                     path="research_portfolio.tsv", line=2,
@@ -431,6 +475,11 @@ class PublicAtlasTest(unittest.TestCase):
                 ],
                 "MDT-38",
             )
+            page = client.sources("MDT-38", limit=1, offset=1)
+            self.assertEqual((page["total"], page["results"][0]["scope"]), (2, "integrato"))
+            self.assertFalse(client.sources("MDT-38", offset=2)["results"])
+            with self.assertRaises(ValueError):
+                client.sources("MDT-38", offset=-1)
             (root / "nav" / ids).write_text("unrelated")
             with self.assertRaises(ValueError):
                 Atlas(root).sources("MDT-38")

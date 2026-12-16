@@ -16,5 +16,9 @@
   "context": "GSE158681 and GSE158684, juvenile neuronal Wwox deletion, hippocampus.",
   "endpoint": "Whole tissue TPM and aggregate nuclear CPM, within-assay comparisons.",
   "finding": "Slc1a2 fell from 357 to 209 TPM in tissue but rose from 598 to 817 CPM across all retained nuclei. Fixing the UMI fraction with Aqp4 or Aldh1l1 detected to the control share gave 812 CPM.",
-  "limits": "Two and three bulk libraries, one nuclear pool per group, no verified pairing. Residual composition, localization and capture unresolved. No protein, uptake or NAC response."
+  "limits": "Two and three bulk libraries, one nuclear pool per group, no verified pairing. Residual composition, localization and capture unresolved. No protein, uptake or NAC response.",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158684-syn1-p17-hippocampus"
+  ]
 }

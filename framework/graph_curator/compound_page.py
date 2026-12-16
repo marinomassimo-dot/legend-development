@@ -3,7 +3,7 @@
 from html import escape
 from urllib.parse import quote
 
-from map_assets import locator_page
+from map_assets import credit_line, locator_page
 
 
 def decision_link(row):
@@ -28,8 +28,29 @@ def decision_link(row):
     )
 
 
+def related_section(research):
+    if not research:
+        return ""
+    e = escape
+    parts = ['<section id="related"><h2>Related analyses and limits</h2>',
+             '<p>These links describe related research questions. They do not establish an effect on the score.</p>']
+    shared = research["research_context"]["shared_inputs"]
+    if shared:
+        parts.append('<p><strong>Several findings use the same material.</strong> '
+                     + e(", ".join(shared)) + '. Count biological replication separately.</p>')
+    for item in research["related_findings"]:
+        parts.append(
+            f'<details><summary>{e(item["epistemic_status"])} · {e(item["endpoint"])}</summary>'
+            f'<p>{e(credit_line(item))}</p><p>{e(item["context"])}</p>'
+            f'<p>{e(item["finding"])}</p><p><strong>Limits</strong> · {e(item["evidence_scope"])}</p>'
+            f'<a href="{e(item["source"])}">Source</a> · '
+            f'<a href="../{e(item["record"])}">Map</a></details>'
+        )
+    return "".join(parts) + "</section>"
+
+
 def compound_page(
-    compound, goals, dossiers, bibliography, iteration, history=None, scenarios=None
+    compound, goals, dossiers, bibliography, iteration, history=None, scenarios=None, research=None
 ):
     e = escape
     panels = []
@@ -170,4 +191,4 @@ def compound_page(
     title = e(compound)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · LEGEND Atlas</title>
 <style>:root{{font:16px/1.5 system-ui,sans-serif;color:#172e28;background:#f6f7f3}}*{{box-sizing:border-box}}body{{margin:0}}header,main{{padding:1rem max(5vw,calc((100vw - 1080px)/2))}}header{{background:#163d33;color:white}}header a{{color:white}}h1,h2{{font-family:Georgia,serif;font-weight:500;line-height:1.12}}h1{{font-size:clamp(2rem,5vw,3.5rem)}}a{{color:#135e4b;text-underline-offset:3px}}.goals{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1rem}}section,details{{background:white;border:1px solid #c3d5cb;padding:1rem;border-radius:4px}}section h2{{margin-top:0}}.decision-evidence{{background:#edf4ee;border-left:3px solid #135e4b;padding:.75rem;overflow-wrap:anywhere}}.decision-evidence p{{margin:.4rem 0 0}}.decision-evidence a{{font-weight:600}}dt,summary{{font-weight:600}}table{{border-collapse:collapse}}th,td{{padding:.25rem .65rem;text-align:left;border-bottom:1px solid #d8e1dc}}dd{{margin:0 0 .8rem}}details{{margin:.5rem 0;overflow-wrap:anywhere}}summary{{cursor:pointer}}a:focus-visible,summary:focus-visible{{outline:3px solid #cc7800;outline-offset:2px}}</style></head>
-<body><header><a href="../">LEGEND Atlas</a></header><main><h1>{title}</h1><p>SCI_CODEX research priority · round {int(iteration)} · base scenario</p><div class="goals">{"".join(panels)}</div>{sensitivity}{timeline}<h2>Dossiers and cited studies</h2><p>Each PMID opens the original study. Where available, the graph record documents how the study was used.</p>{"".join(documents)}</main></body></html>"""
+<body><header><a href="../">LEGEND Atlas</a></header><main><h1>{title}</h1><p>SCI_CODEX research priority · round {int(iteration)} · base scenario</p><div class="goals">{"".join(panels)}</div>{related_section(research)}{sensitivity}{timeline}<h2>Dossiers and cited studies</h2><p>Each PMID opens the original study. Where available, the graph record documents how the study was used.</p>{"".join(documents)}</main></body></html>"""

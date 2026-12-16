@@ -256,9 +256,48 @@ def dossier_records(out, db, graph):
     return records, bibliography
 
 
+def research_context(graph):
+    """Collect linked analyses from the screened graph, independently of scoring."""
+    records = defaultdict(dict)
+    for group, fid, kind, _, _ in graph["edges"]:
+        if kind != "related research" or not group.startswith("working-compound:"):
+            continue
+        node = graph["nodes"][fid]
+        d = node["details"]
+        if not all(d.get(k) for k in ("evidence_scope", "context", "epistemic_status", "endpoint")):
+            continue  # never project an unqualified claim
+        records[group.removeprefix("working-compound:")][fid] = {
+            "id": fid, "finding": node["label"], "record": source_url(node),
+            "source": source_for(node, graph["commit"]),
+            **{k: d[k] for k in ("epistemic_status", "context", "endpoint", "evidence_scope",
+                                 "attribution", "version", "reading_depth", "evidence_sets") if k in d},
+        }
+    brief, full = {}, {}
+    for name, items in records.items():
+        inputs = defaultdict(list)
+        for fid, item in items.items():
+            for key in item.get("evidence_sets", []):
+                inputs[key].append(fid)
+        shared = sorted(key for key, ids in inputs.items() if len(ids) > 1)
+        # Reuse the reviewed wording. Never shorten a caveat or guess which ones matter.
+        limits = [
+            {"id": fid, "limits": items[fid]["evidence_scope"]}
+            for fid in sorted(items) if graph["nodes"][fid]["details"].get("show_limits")
+        ]
+        brief[name] = {"research_context": {
+            **({"limits": limits} if limits else {}),
+            "map_node": "working-compound:" + name, "finding_count": len(items),
+            "shared_inputs": shared,
+            "scope": "Related questions only. Read the full compound card for limits. Findings can reuse samples.",
+        }}
+        full[name] = {**brief[name], "related_findings": [items[k] for k in sorted(items)]}
+    return brief, full
+
+
 def dashboard(out, state, graph, dossier_index, bibliography, history):
     e = html.escape
     goals = {"crisi": "Post-spasm epilepsy", "sviluppo": "Development"}
+    compact, full = research_context(graph)
     grouped = defaultdict(dict)
     variants = defaultdict(lambda: defaultdict(dict))
     scenario_rankings = defaultdict(lambda: defaultdict(list))
@@ -287,6 +326,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         scenario_rankings[scenario][goal].append(
             {
                 "compound": name,
+                **compact.get(name, {}),
                 "rank": r["rank"],
                 "score": r["score"],
                 "qualified": r["qualified"],
@@ -338,6 +378,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
                 "goals": rows,
+                **full.get(compound, {}),
                 "dossiers": dossier_links.get("working-compound:" + compound, []),
             },
         )
@@ -363,6 +404,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                     }
                     for goal, row in rows.items()
                 },
+                **compact.get(compound, {}),
                 "full_record": "composti/" + name,
             },
         )
@@ -373,6 +415,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                 "label": label,
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
+                **compact.get(compound, {}),
                 "scenarios": variants[compound],
             },
         )
@@ -385,6 +428,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                 graph["working"]["iteration"],
                 history["compounds"][compound],
                 variants[compound],
+                full.get(compound, {}),
             )
         )
     tables = []
@@ -396,6 +440,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         groups[key] = [
             {
                 "compound": n["details"]["compound"],
+                **compact.get(n["details"]["compound"], {}),
                 "label": n["label"],
                 "rank": n["details"]["rank"],
                 "score": n["details"]["score"],
@@ -415,7 +460,14 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             + e(str(row["score"]))
             + '</td><td><a href="'
             + card_urls[row["compound"]]
-            + '">Record</a></td></tr>'
+            + '">'
+            + ("Record and limits" if "research_context" in row else "Record")
+            + "</a>"
+            + "".join('<details><summary>Research limit</summary><a href="atlante-wwox.html#'
+                      + quote(note["id"], safe="") + '">' + e(note["id"]) + "</a> · "
+                      + e(note["limits"]) + "</details>"
+                      for note in row.get("research_context", {}).get("limits", []))
+            + "</td></tr>"
             for row in groups[key]
         )
         tables.append(
@@ -485,6 +537,11 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             "curator_reviews": "verifiche.html",
         },
         "curated_edges": state["curated_edges"],
+        "research_context": {
+            "compounds_with_findings": len(compact),
+            "evidence_sets": sum(n["kind"] == "evidence set" for n in graph["nodes"].values()),
+            "lookup": "Search legend_map by provenance. Open the full compound card for related findings and limits.",
+        },
         "routes": routes,
         "counts": {
             goal: {

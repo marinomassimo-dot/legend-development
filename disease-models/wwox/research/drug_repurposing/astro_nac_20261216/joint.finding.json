@@ -17,5 +17,8 @@
   "context": "GSE158684, juvenile mouse hippocampus, neuronal Wwox deletion, one aggregate library per genotype. No NAC intervention.",
   "endpoint": "Depth and marker matched Slc7a11 mean CPM in nuclei classified without Slc1a2, stratified by the control Slc1a2 median.",
   "finding": "In the high Slc1a2 band Slc7a11 fell from 654.1 to 214.8 CPM and in the low band from 355.5 to 82.8. The high-band direction held in 24 of 24 sensitivity analyses, the low in 21.",
-  "limits": "Overlapping analyses of the same pools. High-band Slc7a11 exceeds low-band Slc7a11 in both primary groups. No within-cell longitudinal change, biological replication, protein or flux."
+  "limits": "Overlapping analyses of the same pools. High-band Slc7a11 exceeds low-band Slc7a11 in both primary groups. No within-cell longitudinal change, biological replication, protein or flux.",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ]
 }
