@@ -19,3 +19,19 @@ Downloaded `GSE112627_Normalized_counts_file_on_ALL_groups.tab.gz` (sha256 171e8
 - Recorded seizures are an ascertainment, not a measure of injury; do not equate observation of seizures with measured injury.
 - Bulk tissue: cell composition is not resolved. Mouse, different gene, different model: no WWOX specificity, no treatment effect, no ranking and no new replication follows. The result neither refutes nor supports the astrocytic Slc7a11 decline in the Wwox neuronal deletion; it keeps a seizure-state contribution of that order open for the hippocampal contrast of germline type (-0.30 in the science session's table).
 - Check any comparator by its own accession (GSE112627) as well as by the target name.
+
+## Exploratory follow-up, 17 December 2026
+
+All three recent-seizure pools had lower hippocampal Slc7a11 than either pool with no seizures observed. The ordering held in the deposited normalised counts and in counts per million (CPM) calculated from raw gene counts. This post hoc observation reuses the same five libraries. Both scales depend on the same RNA molecules.
+
+| GEO sample | Recent seizures | Deposited column | Normalised count | Slc7a11 reads | Assigned gene counts | CPM |
+|---|---|---:|---:|---:|---:|---:|
+| GSM3074527 | Recorded | 3 | 1134.69 | 1705 | 22026211 | 77.41 |
+| GSM3074528 | Recorded | 2 | 1116.71 | 1469 | 19553419 | 75.13 |
+| GSM3074529 | Recorded | 1 | 972.98 | 1329 | 21298295 | 62.40 |
+| GSM3074530 | None observed | 4 | 1430.47 | 1105 | 11606720 | 95.20 |
+| GSM3074531 | None observed | 5 | 1280.06 | 1538 | 17813918 | 86.34 |
+
+Strategy rechecked the SCI_CODEX comparison against [GSE112627](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE112627). Run [check_order.py](check_order.py) with the directory containing the GEO RAW tar and normalised count file as its sole argument. It checks both file digests and matches each raw library to one normalised column by proportionality across 24,421 gene counts. CPM uses their sum per library. The first and third columns exchange positions within one group relative to accession order.
+
+**Question to revisit.** Does lower Slc7a11 track the interval since a recorded seizure within genotype? Reopen when an independent hippocampal series links individual samples to the recording window, seizure timing and baseline severity. Compare recent events with equally monitored event-free intervals at comparable age. Keep incomplete coverage unclassified. A consistent decline near an event followed by attenuation with time would favour a transient state component. A difference already present before documented onset would favour pre-existing susceptibility. Compare cell composition and injury separately, since injury may also be downstream. Neither direction alone identifies causality or transfers the result to WWOX.
