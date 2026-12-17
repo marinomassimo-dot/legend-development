@@ -34,6 +34,7 @@ In comparison packages with id_map.tsv, source_locator_depth supplies the produc
 Ambiguous ranges and prose remain visible. comparison_supersessions.tsv beside the manifest
 records package-scoped corrections. load_comparison reads the archive as delivered.
 load_all applies reviewed wording in comparison_corrections.tsv beside the manifest.
+A revision_sha256 in the manifest pins the complete set of edits for one package.
 Each replacement must match the archived cell and a registered supersession. The original
 text remains at its source locator and in the correction record.
 Only decisive_cited is the list of active cited propositions.
@@ -67,6 +68,7 @@ A missing link is UNLINKED, and a missing experiment is NO_EXPERIMENT: both mean
 from __future__ import annotations
 
 import argparse
+import hashlib
 import subprocess
 import csv
 import json
@@ -327,24 +329,50 @@ def read_manifest(path: Path = MANIFEST) -> list[dict]:
     return _tsv(path) if Path(path).exists() else []
 
 
+def revision_digest(package, tables):
+    """Hash the package's complete edit set, independent of row order or physical line numbers."""
+    edits = sorted(json.dumps([name, row], sort_keys=True, separators=(",", ":"))
+                   for name, entries in tables.items() for row, _ in entries
+                   if row.get("package") == package)
+    return hashlib.sha256("\n".join(edits).encode()).hexdigest() if edits else ""
+
+
+def read_revision_tables(manifest=MANIFEST):
+    """Read both edit tables for review before checking the per-package digests."""
+    tables = {}
+    for filename in ("comparison_supersessions.tsv", "comparison_corrections.tsv"):
+        path = Path(manifest).with_name(filename)
+        tables[filename] = _tsv_lined(path) if path.is_file() else []
+    return tables
+
+
+def _revision_tables(manifest, entries):
+    tables = read_revision_tables(manifest)
+    for m in entries:
+        if m.get("revision_sha256", "") != revision_digest(m["package"], tables):
+            raise PackageError(f"{m['package']}: incomplete or changed comparison revision. "
+                               "Use the manifest and both revision tables from the same edition.")
+    return tables
+
+
 def load_all(manifest: Path = MANIFEST) -> list[dict]:
     """Only the folders the manifest names, in its order. A folder that is merely present is not read."""
     out = []
-    for m in read_manifest(manifest):
+    entries = read_manifest(manifest)
+    revisions = _revision_tables(manifest, entries)
+    for m in entries:
         d = DR / m["dir"]
         p = (load_package(d) if m["role"] == "physiological_hypotheses" else load_hypotheses_only(d) if m["role"] == "hypotheses_only" else load_design_only(d) if m["role"] == "design_only" else load_comparison(d))
         p.update({"name": m["package"], "inv_id": m.get("inv_id") or "", "why": m.get("why") or ""})
         out.append(p)
-    revisions = Path(manifest).with_name("comparison_supersessions.tsv")
-    if revisions.is_file():
-        _apply_supersessions(out, revisions)
-    corrections = Path(manifest).with_name("comparison_corrections.tsv")
-    if corrections.is_file():
-        _apply_corrections(out, corrections)
+    if revisions["comparison_supersessions.tsv"]:
+        _apply_supersessions(out, revisions["comparison_supersessions.tsv"])
+    if revisions["comparison_corrections.tsv"]:
+        _apply_corrections(out, revisions["comparison_corrections.tsv"])
     return out
 
 
-def _apply_supersessions(packages, path):
+def _apply_supersessions(packages, entries):
     """Retain the archived reference without returning it as current evidence."""
     index = {}
     for p in packages:
@@ -355,7 +383,7 @@ def _apply_supersessions(packages, path):
     # The successor is a package, not an asserted one-to-one proposition match.
     # Require an acyclic chain so an archived package cannot revive its successor.
     successors = {}
-    for change, ref in _tsv_lined(path):
+    for change, ref in entries:
         old = index.get(change["package"])
         new = index.get(change["replacement_package"])
         prop = change["prop_id"]
@@ -376,13 +404,13 @@ def _apply_supersessions(packages, path):
             "replacement_state": new["state"]}
 
 
-def _apply_corrections(packages, path):
+def _apply_corrections(packages, entries):
     """Project reviewed text without changing identifiers, evidence or citation links."""
     editable = {"cmp": {"compound_or_probe", "documented_action_and_limits", "outcome_unresolved"},
                 "meas": {"measurement", "why_no_literature_can_substitute"}}
     index = {p["name"]: p for p in packages if p["role"] == "pharmacological_comparison"}
     seen = set()
-    for c, ref in _tsv_lined(path):
+    for c, ref in entries:
         pkg = index.get(c["package"], {})
         target, field = c["target"], c["field"]
         tag, _, key = target.partition(":")

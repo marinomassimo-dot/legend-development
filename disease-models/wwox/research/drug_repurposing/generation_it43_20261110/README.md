@@ -61,3 +61,23 @@ Added after the S10 run: the same listing path over S10 (KEAP1/NFE2L2) returns 8
 The decision generator now excludes superseded propositions before deriving tiers and pairs. For V19, RA839 retains SCI48 N01 and bardoxolone methyl retains SCI46 D05. Dropping the retired SCI46 D20 leaves a single proposition for bardoxolone methyl. Neither role nor evidence tier changes.
 
 The original SCI46 tables and earlier decisions remain traceable. For current decisions use the registered packages via `hypothesis_package.load_all()`. The [supersession](../comparison_supersessions.tsv) and [wording corrections](../comparison_corrections.tsv) carry the [SCI48 review and dated correction](../nrf2_comparator_sci48_20261112/README.md) to C-K6 and M-K4. The archived and current cells share one source history. The correction creates no new observation.
+
+### Checking a copied edition
+
+The manifest binds each revised package to its complete set of approved supersessions and wording corrections. `revision_sha256` is empty for a package with no edits. File order can change without altering this value. An absent, truncated or changed edit set stops the registered reader. Obtain all three tables from the same commit before retrying. This check assumes a trusted manifest. A separate digest of the distributed archive is needed to verify the whole copy.
+
+When preparing a reviewed revision, calculate each affected digest from the repository root with the command below. Verify the cell changes against the dated source before recording the new digest in `hypothesis_packages.tsv`. Keep the manifest and both tables in one change.
+
+```bash
+PYTHONPATH=framework/scripts python3 -B - <<'PY'
+import hypothesis_package as hp
+
+tables = hp.read_revision_tables()
+for entry in hp.read_manifest():
+    key = entry["package"]
+    digest = hp.revision_digest(key, tables)
+    if digest or entry.get("revision_sha256"):
+        print(key, digest)
+PY
+python3 -B framework/scripts/hypothesis_package.py check
+```
