@@ -54,3 +54,5 @@ Paths in `sources` are relative to `disease-models/wwox/research/drug_repurposin
 ## 6. UNVERIFIED
 
 Whether P3 is revised after its verification (its numbers are quoted from commit `0d9d9879`); the exact label text of phenylbutyrate and dichloroacetate (label lookup NOT_ATTEMPTED / no match in openFDA on 2026-10-29); that the human use of the magnesium preparations named in the supplement record matches any preparation tested in the cited animal study; whether the recording bath of the NMDAR source equals its incubation solution.
+
+**Dated correction, 2026-12-17 (IT, ADV order DRUG-EXPOSURE-FIGURES; HE trace).** Dose, regimen and drug plasma, serum or brain level figures that stood in this directory's text were replaced by qualitative wording with the source kept; in-vitro potency and assay values were left as labelled assay values. No score, rank, tier, role or conclusion changed. The old wording stays in git history; the row-by-row table (without the figures) is `atlas_review_it_20261217/drug_exposure_figures_correction_20261217.tsv`.

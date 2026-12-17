@@ -112,7 +112,7 @@ def f03(o):
         "IT8 P3 2026-10-29: GtoPdb (human, one document) gives pIC50 5.60 for NKCC1 and 6.48 for the kidney transporter, so the drug is about 7.6 fold more potent on the renal target; mouse brain to plasma ratio about 0.015 to 0.02 "
         "and efflux at the blood-brain barrier (abstract level); at the single intravenous dose reported, far above the diuretic range, modelled free brain concentrations were in the NKCC1-inhibitory range, and diuretic-range doses do not reach neuronal inhibitory concentrations; "
         "a close derivative that does not inhibit NKCC1 reproduces some CNS effects (PMID 30248303), so a CNS effect of the drug is not evidence of NKCC1 action. "
-        "A systemic arm is therefore interpretable only if the free brain concentration is measured (the neonatal maturation of the barrier and efflux in the Wwox-null model is not addressed by these sources); the premise test is ex vivo with the drug in the bath, where the NKCC1 range of about 1.5 to 2.5 micromolar is the exposure target.", "f03.pharm")
+        "A systemic arm is therefore interpretable only if the free brain concentration is measured (the neonatal maturation of the barrier and efflux in the Wwox-null model is not addressed by these sources); the premise test is ex vivo with the drug in the bath, where the in-vitro NKCC1 inhibitory range (an assay value, about 1.5 to 2.5 micromolar) is the exposure target.", "f03.pharm")
     nk = o["not_known"]
     for i, t in enumerate(nk):
         if t == "Brain exposure of bumetanide at a relevant dose.":

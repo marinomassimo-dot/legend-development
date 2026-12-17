@@ -6926,7 +6926,7 @@
    "item_id": "N15",
    "kind": "target_class",
    "provenance": "own_search",
-   "reason": "A candidate gap in the phenotype-first list: in the Wwox-null mouse digoxin raised blood glucose within 40 minutes (n=3, no wild-type arm attested; the printed dose of 100 mg/kg i.p. is flagged implausible), a readout the vector add-back also recovers longitudinally (glycaemia normal from P20, PMID 42422765). Same endpoint class, a different measure (acute versus longitudinal), systemic not neural, one source relayed from the repository census (PMC body empty on 2026-09-22), and digoxin acts through Na/K-ATPase with HIF1A inhibition as a side pharmacology. A cardiac glycoside is generally understood to have a narrow therapeutic window (general pharmacology, not checked here). Not a neural benefit and not a candidate; recorded so the gap in the phenotype-first list is visible.",
+   "reason": "A candidate gap in the phenotype-first list: in the Wwox-null mouse digoxin raised blood glucose within 40 minutes (n=3, no wild-type arm attested; the printed intraperitoneal dose (not repeated here) is flagged implausible), a readout the vector add-back also recovers longitudinally (glycaemia normal from P20, PMID 42422765). Same endpoint class, a different measure (acute versus longitudinal), systemic not neural, one source relayed from the repository census (PMC body empty on 2026-09-22), and digoxin acts through Na/K-ATPase with HIF1A inhibition as a side pharmacology. A cardiac glycoside is generally understood to have a narrow therapeutic window (general pharmacology, not checked here). Not a neural benefit and not a candidate; recorded so the gap in the phenotype-first list is visible.",
    "related_unit": "",
    "source_pointers": "recoverable_it13_p3b_20261031/bypass_on_recoverable_readouts_it13_p3b.tsv (digoxin row)",
    "what_would_reopen": "a replicated null-mouse glycaemia arm with a wild-type comparator and a verified dose, or a neural or neuron-level readout for the HIF1A axis in WWOX-deficient cells"
@@ -7028,9 +7028,9 @@
       {
        "case": "Q01",
        "contrary": "The same concentrations inhibit class I HDACs, so an effect at the applied levels cannot be assigned to protein folding; wild-type protein rises with the mutant in precedents (card A01).",
-       "human_exposure": "US prescription label (see sources): peak plasma 218 ug/mL (about 1.3 mM if expressed as the acid; molar basis of the label figure not stated) after a single 5 g tablet dose in fasting adults. Paediatric suitability for WWOX-DEE UNKNOWN. CSF/brain concentration: UNKNOWN (not found in the label or i…",
+       "human_exposure": "US prescription label (see sources): a peak plasma level after a single labelled dose in fasting adults is given (figure and dose not repeated here; molar basis of the label figure not stated). Paediatric suitability for WWOX-DEE UNKNOWN. CSF/brain concentration: UNKNOWN (not found in the label or…",
        "nervous_system_data": "HDAC6 tubulin acetylation in mouse primary forebrain neurons at 92.5 uM (ChEMBL row); no WWOX-system datum.",
-       "new_decision": "UNCHANGED as a decision; the numbers quantify it. At a plasma level of about 1.3 mM the HDAC1/2/8 IC50s (64-93 uM) are exceeded about 14-20 fold and HDAC3/6 (240-260 uM) about 5 fold, so a PBA arm ca…",
+       "new_decision": "UNCHANGED as a decision; the numbers quantify it. At the labelled peak plasma level (figure not repeated here) the in-vitro HDAC1/2/8 IC50s (64-93 uM) are exceeded by more than an order of magnitude…",
        "quantitative": "phenylbutyrate (sodium salt as tested/labelled; parent acid): Glycogen synthase kinase-3 beta [Homo sapiens; assay type B; CHEMBL1469] % inhibition at stated conc. (n=1; see assay text in detail) | Histone deacetylase [Homo sapiens; assay type B; CHEMBL1469] % inhibition at stated conc. (n=4; see assay text in detail) | Histone deacetylase [Homo sapiens; assay type B; CHEMBL1746] Ki = 6340 nM (n=1) | Histone deacetylase [Homo sapiens; assay type B; CHEMBL1469] Ki = 2800 nM (n=1) | Histone deace…",
        "status": "no_change_data_cannot_change",
        "unknown": "Folding/chaperone potency; CSF exposure; whether the Q230P-class protein is made then cleared."
@@ -7112,7 +7112,7 @@
     "T2_pertinence": "91e62b924fe30a2a",
     "T3_receipts": "a9c1bfdbae9b3483",
     "T4_needs": "9ae567485b16c45c",
-    "T5_pharmacology": "5a8cb0a3e0569a83",
+    "T5_pharmacology": "ee7ef536937cc9e0",
     "T6_identity": "37847be0f29d1700"
    },
    "kind": "drug_class",
@@ -10459,13 +10459,13 @@
     },
     "P_pharmacology": {
      "brain_penetration": "Stiripentol brain LDH engagement asserted by secondary sources, not verified; catalogue and cached ChEMBL fields give no brain, CSF or blood-brain-barrier statement (P2). Research inhibitors: no datum.",
-     "human_exposure": "Stiripentol: marketed with a paediatric label for Dravet syndrome together with clobazam; free brain concentration estimated 0.2 to 1 uM in a review (secondary). Research LDHA inhibitors: none.",
+     "human_exposure": "Stiripentol: marketed with a paediatric label for Dravet syndrome together with clobazam; free brain concentration estimated in a review (secondary; figure not repeated here). Research LDHA inhibitors: none.",
      "potency_with_assay_context": "Stiripentol: 9.9 percent inhibition of recombinant human LDHA at 500 uM, IC50 greater than 500 uM (single-concentration cell-free assay; racemate and enantiomers differ; no fitted potency); a review puts LDH-effective concentrations at 42 to 500 uM, above total plasma levels at effective doses. GSK2837808A potent on LDHA in vitro; no CNS datum retrieved.",
      "qualification": [
       {
        "case": "Q03",
        "contrary": "Two readable human-enzyme assays give 7 percent at 2 mM (ChEMBL, '=') and about 10 percent at 0.5 mM (independent report), with 'Not active' at 0.5 mM in the ChEMBL document; no fitted LDH potency among the 28 filtered rows or the 58 other-type rows read (2 further rows not read); the label itself…",
-       "human_exposure": "Total plasma 17 to 106 uM at about 50 mg/kg/day and free brain 0.2 to 1 uM are from a manufacturer-authored review (secondary, card E02). The US prescription label (see sources) gives no Cmax and states that protein binding is 99 percent and that the anticonvulsant mechanism in humans is unknown, n…",
+       "human_exposure": "A total plasma range at a daily dose and an estimated free brain range (figures and dose not repeated here) come from a manufacturer-authored review (secondary, card E02). The US prescription label (see sources) gives no Cmax and states that protein binding is 99 percent and that the anticonvulsant…",
        "nervous_system_data": "Brain LDH engagement is asserted by secondary sources citing Sada 2015 (abstract only here); no primary brain datum retrieved.",
        "new_decision": "CHANGED (pertinence of the compound), worded as no enzyme-level support, not as a proof of absence. Stiripentol is not carried forward as the LDH-engagement probe of the need: the readable enzyme dat…",
        "quantitative": "stiripentol (racemate): GABA-A receptor; alpha-1/beta-2/gamma- [Homo sapiens; assay type B; CHEMBL1983350] EC50 = 46000 nM (n=1) | Unchecked [NA; ASSAY ORGANISM Homo sapiens; assay type B; CHEMBL1983350] % inhibition at stated conc. (n=4; see assay text in detail) | Unchecked [NA; assay type B; CHEMBL1983350] Potency = 28183.8 nM (n=1) | OTHER TYPE Unchecked [NA; assay type F; CHEMBL1983350] AC50 = 630.96-631 nM (n=2) | OTHER TYPE Unchecked [NA; ASSAY ORGANISM Mus musculus; assay type B; CHEMBL…",
@@ -10549,7 +10549,7 @@
     "T2_pertinence": "1959a04e90dbf178",
     "T3_receipts": "ae083abe227589e9",
     "T4_needs": "a3face7aa0d2e275",
-    "T5_pharmacology": "07a3719a2976ec86",
+    "T5_pharmacology": "42cefe0cae25bd38",
     "T6_identity": "b95d3d12430d688c"
    },
    "kind": "drug_class",
@@ -14115,7 +14115,7 @@
       {
        "case": "Q08",
        "contrary": "Poor brain penetration with active efflux; renal transporter more sensitive than NKCC1; no E_GABA measurement in any Wwox system; no transcript hint of a raised NKCC1:KCC2 ratio (card).",
-       "human_exposure": "Mouse: brain:plasma ratio about 0.015 to 0.02 (PMID 25449033); free brain concentrations reach the NKCC1-inhibitory range only at 10 mg/kg i.v. in mice (PMID 33279441); doses in the human diuretic range do not reach the concentrations needed to inhibit NKCC1 in hippocampal and neocortical neurons (…",
+       "human_exposure": "Mouse: brain:plasma ratio about 0.015 to 0.02 (PMID 25449033); free brain concentrations reach the NKCC1-inhibitory range only at a high intravenous dose in mice (PMID 33279441; dose not repeated here); doses in the human diuretic range do not reach the concentrations needed to inhibit NKCC1 in hip…",
        "nervous_system_data": "A close derivative that does not inhibit NKCC1 reproduces some CNS effects (PMID 30248303), so CNS effects of bumetanide are not by themselves evidence of NKCC1 action.",
        "new_decision": "CHANGED (feasibility of the in-vivo arm), worded to what the abstracts support. The brain-exposure unknown is partly closed from primary mouse pharmacokinetics (brain:plasma about 0.015 to 0.02; at t…",
        "quantitative": "bumetanide: Solute carrier family 12 member 2 [Homo sapiens; assay type B; CHEMBL1072] IC50 = 1540 nM (n=1) | Solute carrier family 12 member 2 [Homo sapiens; assay type B; CHEMBL1072] % inhibition at stated conc. (n=2; see assay text in detail) | Unchecked [NA; ASSAY ORGANISM Mus musculus; assay type B; CHEMBL1072] % inhibition at stated conc. (n=2; see assay text in detail) | OTHER TYPE Hepatic sodium/bile acid cotransporter [Homo sapiens; ASSAY ORGANISM Xenopus laevis; assay type F; CHEMBL10…",
@@ -14192,7 +14192,7 @@
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "df658bcd84aa9354",
     "T4_needs": "6cb13a89d47f10ac",
-    "T5_pharmacology": "4cfc018740c85d41",
+    "T5_pharmacology": "b6f8a90caea9491f",
     "T6_identity": "c8a9075059e82981"
    },
    "kind": "single_compound_class_level",
@@ -14440,7 +14440,7 @@
       {
        "case": "Q09",
        "contrary": "Not genotype-specific; Ser9 dephosphorylation not intermediate in the heterozygote (card).",
-       "human_exposure": "US prescription label (excerpt appended, effective 2026-04-27): titrate to serum lithium 0.8 to 1.2 mEq/L (acute) and 0.8 to 1 mEq/L (maintenance), i.e. about 0.8 to 1.2 mM for a monovalent ion; boxed warning present (toxicity). Narrow margin. Brain lithium UNKNOWN from these sources. Category: US…",
+       "human_exposure": "US prescription label (excerpt appended, effective 2026-04-27): titrate to a labelled serum lithium range, with separate acute and maintenance ranges (figures not repeated here; see the label); boxed warning present (toxicity). Narrow margin. Brain lithium UNKNOWN from these sources. Category: US p…",
        "nervous_system_data": "Lithium suppressed the provoked seizure in wild type and heterozygote as in the null (Cheng 2020 Figure 7d, card G01): the effect is not genotype-specific.",
        "new_decision": "UNCHANGED, with the search recorded: the potency datum that would test whether the labelled serum range engages GSK3 is absent from ChEMBL (mechanism curated, no activity row), GtoPdb and DGIdb; it i…",
        "quantitative": "lithium carbonate: no row matching the case target/assay filter",
@@ -14525,7 +14525,7 @@
     "T2_pertinence": "db0343ccb25dda32",
     "T3_receipts": "dfcdffb68d24aab3",
     "T4_needs": "f8af163a656e7af1",
-    "T5_pharmacology": "8e5ccb8ab12853d1",
+    "T5_pharmacology": "da354b354b7042c9",
     "T6_identity": "c599af8bf00c008f"
    },
    "kind": "single_compound",
@@ -18973,7 +18973,7 @@
      "l1": {},
      "l2": {},
      "opposed_needs": [],
-     "text": "generated proposal (IT9 seed-based engine): decisive datum: The declared main target PPARG belongs to the metabolite mesalamine, not to the dosed molecule: 0 of 678 balsalazide rows (complete) and 0 of 428 mesalamine rows are on PPARG; the cited primary work activates PPARG-driven reporter in HT-29 cells at 30 mM, whereas the label gives 5-ASA Cmax 0.22 ug/…"
+     "text": "generated proposal (IT9 seed-based engine): decisive datum: The declared main target PPARG belongs to the metabolite mesalamine, not to the dosed molecule: 0 of 678 balsalazide rows (complete) and 0 of 428 mesalamine rows are on PPARG; the cited primary work activates PPARG-driven reporter in HT-29 cells at 30 mM, whereas the label gives a 5-ASA Cmax far be…"
     },
     "P_pharmacology": {
      "brain_penetration": "see the qualification record",
@@ -19045,7 +19045,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "generated in IT9 (seed-based engine); the IT7 P3 comparison is not used",
    "inputs": {
-    "T1_cards": "10a44f95194cde28",
+    "T1_cards": "eaeda0477532d146",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c124efeb8d5edb82",
     "T4_needs": "92a8fbeb46cd903e",

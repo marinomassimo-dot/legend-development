@@ -80,9 +80,9 @@ def f03(o):
     c = o["p4_card"]
     c["pharmacology"] = seg(
         c["pharmacology"], "A systemic arm is therefore interpretable only", "is the exposure target.",
-        "A systemic bumetanide response therefore requires verification of relevant exposure, that is a free brain concentration in the NKCC1 range of about 1.5 to 2.5 micromolar; arithmetic from the mouse figures (brain unbound fraction 6 to 17 percent for three diuretics, "
-        "brain to plasma ratio about 0.015 to 0.02) puts the corresponding total brain concentration at about 9 to 42 micromolar, an assumption-bound figure and not a prediction (the neonatal maturation of the barrier and efflux in the Wwox-null model is not addressed by these sources; "
-        "the human plasma concentration is not stated in the US label excerpt read, so it is UNKNOWN here). The premise test is ex vivo with the drug in the bath, where the NKCC1 range of about 1.5 to 2.5 micromolar is the exposure target.", "f03.pharm")
+        "A systemic bumetanide response therefore requires verification of relevant exposure, that is a free brain concentration in the in-vitro NKCC1 inhibitory range (an assay value, about 1.5 to 2.5 micromolar); arithmetic from the mouse figures (brain unbound fraction 6 to 17 percent for three diuretics, "
+        "brain to plasma ratio about 0.015 to 0.02) puts the corresponding total brain concentration at several-fold that range (figure not repeated here), an assumption-bound figure and not a prediction (the neonatal maturation of the barrier and efflux in the Wwox-null model is not addressed by these sources; "
+        "the human plasma concentration is not stated in the US label excerpt read, so it is UNKNOWN here). The premise test is ex vivo with the drug in the bath, where the in-vitro NKCC1 inhibitory range (an assay value, about 1.5 to 2.5 micromolar) is the exposure target.", "f03.pharm")
     c["next_measurement"] = seg(
         c["next_measurement"], "the compound is applied in the bath ex vivo", "(IT8 P3);",
         "the compound is applied in the bath ex vivo, and a systemic response requires verification of relevant exposure (IT8 P3, restated IT9 P4a);", "f03.next")
