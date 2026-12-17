@@ -2238,6 +2238,15 @@
       "date": "2026-12-18"
      },
      "updated_at": "2026-12-17T03:21:10Z"
+    },
+    {
+     "step": "Standing scout rule (ADV 2026-12-17): GitHub leg is web-search only, unauthenticated, no token; every weekly report says 'GitHub API rate-limited; stars and last-commit dates not read; web search only'; revisit only if a scout shows an ADOPT or TRIAL candidate that cannot be judged without repo metadata",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-17 (W51 scout decision)",
+     "accepted_at": "2026-12-17T03:23:52Z",
+     "evidence": "recorded; applies to HARNESS-SCOUT-2026-W52 onward",
+     "updated_at": "2026-12-17T03:23:52Z"
     }
    ]
   }
@@ -3969,6 +3978,13 @@
    "at": "2026-12-17T03:21:10Z",
    "source": "HE recall 2026-12-17",
    "step_sha256": "6b4abb29f96e",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T03:23:52Z",
+   "source": "ADV message 2026-12-17 (W51 scout decision)",
+   "step_sha256": "58a2b9afd97b",
    "reopened_block": false,
    "authorised_by": null
   }
