@@ -15,3 +15,5 @@ For the antiseizure drugs that appear in these files, one row each: `drug, targe
 
 ## And `README.md`
 Answer first (one page): how many rows per role per investigation; which investigation has no `mechanism_separating` comparator in the files; which cells you left `NOT_IN_FILES`. Never fill a cell from memory. Final message: completed or not, the row counts, and the model and effort you observe.
+
+**Dated correction, 2026-12-17 (IT, ADV order DRUG-EXPOSURE-FIGURES; HE trace).** Dose, regimen and drug plasma, serum or brain level figures that stood in this directory's text were replaced by qualitative wording with the source kept; in-vitro potency and assay values were left as labelled assay values. No score, rank, tier, role or conclusion changed. The old wording stays in git history; the row-by-row table (without the figures) is `atlas_review_it_20261217/drug_exposure_figures_correction_20261217.tsv`.
