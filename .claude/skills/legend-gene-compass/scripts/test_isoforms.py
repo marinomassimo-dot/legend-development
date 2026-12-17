@@ -213,3 +213,7 @@ class AssayTests(unittest.TestCase):
         units()
         with self.assertRaisesRegex(ValueError, "unit data disagree"):
             self.output(stability.main, args)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

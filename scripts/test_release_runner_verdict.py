@@ -391,6 +391,43 @@ class EverySuiteCanBeAskedWhyItSkipped(unittest.TestCase):
             found = "bare"
         return found
 
+    @staticmethod
+    def _tests_that_never_run(path: Path) -> bool:
+        """True when the file defines unittest cases but has no `if __name__ == "__main__"` block and no `unittest.main` call.
+
+        The battery runs every suite as a script (`python3 <file>`): such a file prints nothing, exits 0 and is read as ZERO_TESTS, which fails the release gate. A local run of the same
+        file by discovery passes, and no landing ran it as a script (2026-12-17, run #4051: .claude/skills/legend-gene-compass/scripts/test_isoforms.py)."""
+        import ast
+        try:
+            tree = ast.parse(path.read_text(encoding="utf-8", errors="replace"))
+        except SyntaxError:
+            return False
+        cases = any(isinstance(node, ast.ClassDef) and any(
+            (isinstance(base, ast.Attribute) and base.attr.endswith("TestCase")) or (isinstance(base, ast.Name) and base.id.endswith("TestCase"))
+            for base in node.bases) for node in ast.walk(tree))
+        guarded = any(isinstance(node, ast.If) and isinstance(node.test, ast.Compare) and isinstance(node.test.left, ast.Name) and node.test.left.id == "__name__"
+                      for node in ast.walk(tree))
+        return cases and not guarded and EverySuiteCanBeAskedWhyItSkipped._verbosity(path) is None
+
+    def test_no_inventory_suite_defines_cases_that_a_script_run_would_not_execute(self) -> None:
+        import run_release_regressions as runner
+        silent = [relative for relative in runner.TESTS
+                  if (runner.ROOT / relative).is_file() and self._tests_that_never_run(runner.ROOT / relative)]
+        self.assertFalse(silent, "these suites define unittest cases but have no `if __name__ == \"__main__\": unittest.main(verbosity=2)`, so the battery, which runs each file as a "
+                                 "script, executes zero tests and fails the release gate (ZERO_TESTS):\n  " + "\n  ".join(silent))
+
+    def test_that_check_tells_the_cases_without_a_runner_from_the_others(self) -> None:
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, body, expected in (
+                    ("silent.py", "import unittest\n\nclass T(unittest.TestCase):\n    def test_a(self):\n        pass\n", True),
+                    ("guarded.py", "import unittest\n\nclass T(unittest.TestCase):\n    def test_a(self):\n        pass\n\nif __name__ == '__main__':\n    unittest.main(verbosity=2)\n", False),
+                    ("called.py", "import unittest\n\nclass T(unittest.TestCase):\n    pass\nunittest.main(verbosity=2)\n", False),
+                    ("plain.py", "def main():\n    return 0\nraise SystemExit(main())\n", False)):
+                path = Path(tmp) / name
+                path.write_text(body, encoding="utf-8")
+                self.assertEqual(expected, self._tests_that_never_run(path), name)
+
     def test_no_inventory_suite_hides_its_skip_reasons(self) -> None:
         import run_release_regressions as runner
         bare = [relative for relative in runner.TESTS
