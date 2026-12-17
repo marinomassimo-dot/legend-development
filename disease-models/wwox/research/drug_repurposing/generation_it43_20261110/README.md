@@ -81,3 +81,7 @@ for entry in hp.read_manifest():
 PY
 python3 -B framework/scripts/hypothesis_package.py check
 ```
+
+### 2026-12-17 source coverage
+
+When no package establishes a potency pair, a package with several eligible propositions takes precedence over one with zero or one. Replaying all 33 comparisons changes only this description for GYKI 53655, NBQX and sulforaphane. The evidence tiers and roles are unchanged. Where the engine declares a role table it must be readable and supply the compound and role fields. A missing table could otherwise remove a restriction on the role. Check the entire source inventory before using a transferred copy. Equal-priority explanations still follow manifest order.

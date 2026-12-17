@@ -58,14 +58,18 @@ def stated_roles(pkg: dict, nm: str, universe: list[str]) -> list[dict]:
     """The rows of the package's own role table that name this compound and no other: role word, the cell verbatim, context, source row. Shared rows are returned apart, assigned to none."""
     folder = pkg["dir"].parent if pkg.get("dir") else None          # a package built in memory (the synthetic callers) has no folder and no role table
     spec = ROLE_TABLES.get(folder.name) if folder else None
-    if not spec or not (folder / spec[0]).is_file():
+    if not spec:
         return []
     path, ccol, rcol, ctx = spec
+    if not (folder / path).is_file():
+        raise hp.PackageError(f"Missing declared role table: {folder.name}/{path}")
     pat, out = pattern(nm), []
     with open(folder / path, encoding="utf-8", newline="") as fh:
         table = list(csv.DictReader(fh, delimiter="\t"))
+    if not table or any(not (r.get(k) or "").strip() for r in table for k in (ccol, rcol)):
+        raise hp.PackageError(f"Empty or incomplete declared role table: {folder.name}/{path}")
     for r in table:
-        cell = r.get(ccol, "")
+        cell = r[ccol]
         if not pat.search(cell):
             continue
         listed = [x for x in re.split(r"\s+and\s+|;|,", re.sub(r"\s*\(.*?\)", "", cell)) if x.strip()]   # a compound cell that lists several names (outside parentheses) is one row about several compounds
@@ -146,13 +150,17 @@ def derive(items: list[dict], pkg: dict, tag: str = "") -> list[dict]:
     return out
 
 def _STATE_RANK(state: str) -> int:
-    """Across packages the weakest answer wins: a documented incompatibility, then insufficient information, then agreement."""
-    return 3 if state.startswith("NOT_COMPARABLE") else 2 if state.startswith("CONDITIONS_INSUFFICIENT") else 1 if state == "COMPARABLE" else 0
+    """Preserve pair evidence first. Without pairs, retain a multiple-proposition source."""
+    if state.startswith("NOT_COMPARABLE"):
+        return 3
+    if state.startswith("CONDITIONS_INSUFFICIENT"):
+        return 2
+    return {"COMPARABLE": 1, "NO_POTENCY_PAIR": 0, "SINGLE_OR_NONE": -1}[state]
 
 RANK = {"PRIMARY": 3, "TRANSFER": 2, "ABSTRACT": 1, "NONE": 0}
 
 def merge(rows: list[dict]) -> list[dict]:
-    """One row per (item, name) across packages: the strongest tier wins, every package's props, premises and states are kept."""
+    """One row per (item, name) across packages: retain propositions and premises, select the strongest tier and highest-priority state."""
     by: dict = {}
     for r in rows:
         k = (r["item_id"], r["name"])

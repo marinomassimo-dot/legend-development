@@ -23,6 +23,16 @@ class Contrast(unittest.TestCase):
             self.assertEqual(row[key], "")
         self.assertIn("D01", p["dec"])
 
+    def test_multiple_propositions_survive_an_empty_source_in_either_order(self):
+        items = [item("V1", "Zed")]
+        a = ce.derive(items, pkg([]), "a")
+        b = ce.derive(items, pkg([prop("D01", "Zed named"), prop("D02", "Zed measured")]), "b")
+        for rows in (a + b, b + a):
+            row, = ce.merge(rows)
+            self.assertEqual(row["comparison_state"], "NO_POTENCY_PAIR")
+            self.assertEqual(row["tier_props"], "b:D01,b:D02")
+        self.assertGreater(ce._STATE_RANK("COMPARABLE"), ce._STATE_RANK("NO_POTENCY_PAIR"))
+
     def test_measure_does_not_transfer_to_another_molecule(self):
         p = pkg([prop("D01", "DATO: alpha inhibits recombinant GluN1/GluN2B with IC50 72 nM"), prop("D02", "DATO: alpha and beta inhibit GluN1/GluN2B, IC50 72 nM and 9 nM")])
         r = {x["name"]: x for x in ce.derive([item("V1", "alpha; beta")], p)}
@@ -176,6 +186,17 @@ class StatedRoles(unittest.TestCase):
     def run_zed(self, rows, props=None):
         pk = self.table(rows); pk["dec"] = {x["prop_id"]: x for x in (props or [prop("D01", "Zed inhibits the current with IC50 5 uM", system="mouse BMDM")])}
         return ce.merge(ce.derive([item("V1", "Zed")], pk))[0]
+
+    def test_missing_or_unusable_declared_table_cannot_raise_a_role(self):
+        p = self.table([])
+        path = p["dir"].parent / "output" / "roles.tsv"
+        for text in ("", "row_id\treagent\trole\nM1\tZed\t\n", None):
+            if text is None:
+                path.unlink()
+            else:
+                path.write_text(text)
+            with self.assertRaisesRegex(hp.PackageError, "declared role table"):
+                ce.derive([item("V1", "Zed")], p)
 
     def test_a_comparator_the_tier_would_call_a_probe_is_shown_as_a_comparator(self):
         r = self.run_zed([["M1", "Zed", "comparator (rule 2: class myeloid, loss unverified)", "mouse BMDM; molecular"]])
