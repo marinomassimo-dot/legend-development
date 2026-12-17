@@ -14,7 +14,7 @@ Order: ADV, after Strategy's check of the two adult trials (STRATEGY-67-20261217
 
 ## Not reproduced, so not written into any file
 
-* "The arm nominally matching trial 401's regimen is the 0/10 arm": the registry and EU pages label the arms of 402 by amount only and do not state dosing frequency; whether any arm equals the 401 regimen cannot be established from those pages. The replacement text omits that claim.
+* "The arm nominally matching trial 401's regimen is the 0/10 arm": left out of the card text because the figure rule forbids stating the amounts, not because it is unsupported. Correction (2026-12-17, after ADV's re-read): the EU results page does state the schedule for every Part A arm (tablet three times daily up to Week 13) and the AES 3.187 abstract gives the 401 regimen as three times daily, so a nominal amount-and-frequency match with the 0/10 late-responder arm is supportable from EU plus AES. My first statement here, that the pages give no dosing frequency, was wrong.
 * Six-week responder 9/48 vs 1/12 and the Vertex press release: not opened (HTTP 403 in ADV's check; not retried here).
 * Seizure freedom 1/9 in the lowest arm (Kepler): not re-extracted.
 
