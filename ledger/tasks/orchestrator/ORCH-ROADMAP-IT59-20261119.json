@@ -874,6 +874,15 @@
      "accepted_at": "2026-12-17T02:48:51Z",
      "evidence": "conversion removed in cases.json, comparison.tsv, ranking.json, three READMEs; page and package regenerated; checks ok",
      "updated_at": "2026-12-17T02:48:51Z"
+    },
+    {
+     "step": "ADV one-off R8RX-1712: Gene Compass coverage/aliases for AUT00206, parthenolide, mebendazole, azithromycin; one independent check vs matched controls; note to meeting/R8RX-1712-it.md, no repo edit",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17 R8RX-1712",
+     "accepted_at": "2026-12-17T15:59:26Z",
+     "evidence": "Notes written outside the repo: meeting/R8RX-1712-it.md (coverage table, mebendazole matched check) and meeting/R8RX-1712B-it.md (raw GSE110256 run-block check of Slc7a11/Slc1a2); ADV notified, no repo edit",
+     "updated_at": "2026-12-17T16:46:50Z"
     }
    ]
   }
@@ -1548,6 +1557,13 @@
    "at": "2026-12-17T02:48:51Z",
    "source": "ADV message 2026-12-17 (HE scan c79a158d3, ethosuximide conversion)",
    "step_sha256": "db51e2254b88",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T15:59:26Z",
+   "source": "ADV message 2026-12-17 R8RX-1712",
+   "step_sha256": "141c4de141cc",
    "reopened_block": false,
    "authorised_by": null
   }
