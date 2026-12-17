@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/desktop/legend-development/.claude/worktrees/sci_atlas_review_20261216/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/atlas_review_sci_20261216/scripts/slc7a11_snrna_gse306031.py", line 18, in <module>
+    a, b, c = l.split("\t"); X[gmap[int(a)]][int(b) - 1] += int(c)
+                                                            ^^^^^^
+ValueError: invalid literal for int() with base 10: ''

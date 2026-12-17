@@ -1,0 +1,37 @@
+GSE112627 columns: 25
+{'P24_F1_KO_Sz': 3, 'P24_F1_KO': 2, 'P24_F1_WT': 3, 'P24_129_KO': 3, 'P24_129_WT': 3, 'P14_F1_KO': 3, 'P14_F1_WT': 3, 'P14_129_KO': 3, 'P14_129_WT': 2}
+-- GSE112627 (bulk hippocampus, Scn1a+/-); P24 129 columns EXCLUDED by rule
+P14 F1 KO v WT (pre-onset)         Slc7a11: KO ['10.14', '10.12', '10.23'] WT ['10.35', '10.14', '10.18']  D=-0.055 log2  Welch p=0.509  decile-matched percentile=0.223 (n genes in decile 2442, mean expr decile 8)
+P24 F1 all KO v WT                 Slc7a11: KO ['9.93', '10.13', '10.15', '10.48', '10.32'] WT ['10.30', '10.23', '10.15']  D=-0.024 log2  Welch p=0.827  decile-matched percentile=0.439 (n genes in decile 2442, mean expr decile 8)
+P24 F1 KO_Sz v WT (seizures)       Slc7a11: KO ['9.93', '10.13', '10.15'] WT ['10.30', '10.23', '10.15']  D=-0.158 log2  Welch p=0.142  decile-matched percentile=0.202 (n genes in decile 2442, mean expr decile 8)
+P24 F1 KO no-seizure v WT          Slc7a11: KO ['10.48', '10.32'] WT ['10.30', '10.23', '10.15']  D=+0.178 log2  Welch p=0.222  decile-matched percentile=0.959 (n genes in decile 2442, mean expr decile 8)
+P24 F1 KO_Sz v KO no-seizure       Slc7a11: KO ['9.93', '10.13', '10.15'] WT ['10.48', '10.32']  D=-0.335 log2  Welch p=0.069  decile-matched percentile=0.050 (n genes in decile 2442, mean expr decile 8)
+P24 F1 KO_Sz v WT                  Slc1a2: KO ['15.90', '15.98', '15.64'] WT ['16.03', '16.11', '15.98']  D=-0.200 log2  Welch p=0.183  decile-matched percentile=0.176 (n genes in decile 2442, mean expr decile 9)
+P24 F1 KO_Sz v WT                  Slc1a1: KO ['11.41', '10.88', '11.07'] WT ['11.14', '11.15', '11.26']  D=-0.063 log2  Welch p=0.727  decile-matched percentile=0.414 (n genes in decile 2442, mean expr decile 9)
+P24 F1 KO_Sz v WT                  Gfap: KO ['15.11', '15.47', '15.61'] WT ['13.11', '13.19', '12.99']  D=+2.296 log2  Welch p=0.001  decile-matched percentile=1.000 (n genes in decile 2442, mean expr decile 9)
+P24 F1 KO_Sz v WT                  Aif1: KO ['6.26', '7.29', '7.05'] WT ['6.47', '6.57', '6.34']  D=+0.411 log2  Welch p=0.319  decile-matched percentile=0.898 (n genes in decile 2442, mean expr decile 5)
+-- context: 129 P14 (descriptive, not P24 129)
+P14 129 KO v WT                    Slc7a11: KO ['10.62', '10.57', '10.47'] WT ['10.46', '10.52']  D=+0.062 log2  Welch p=0.338  decile-matched percentile=0.799 (n genes in decile 2442, mean expr decile 8)
+-- Wwox bulk legs (local GEO files; same function; log2(TPM+1), D = KO - control)
+GSE158681 hippocampus P17 columns: ['S_Ctrl_1', 'S_Ctrl_2', 'S_KO_1', 'S_KO_2', 'S_KO_3', 'N_Ctrl_1', 'N_Ctrl_2', 'N_KO_1', 'N_KO_2', 'KO_1', 'KO_2', 'WT_1', 'WT_2', 'WT_3']
+GSE158681 hippocampus P17 neuronal deletion S (3 v 2) Slc7a11 ABSENT
+   same, gene Slc1a2 Slc1a2 ABSENT
+   same, gene Slc1a1 Slc1a1 ABSENT
+   same, gene Gfap Gfap ABSENT
+   same, gene Aif1 Aif1 ABSENT
+GSE158681 hippocampus P17 N contrast (2 v 2) Slc7a11 ABSENT
+   same, gene Slc1a2 Slc1a2 ABSENT
+   same, gene Slc1a1 Slc1a1 ABSENT
+   same, gene Gfap Gfap ABSENT
+   same, gene Aif1 Aif1 ABSENT
+GSE158681 hippocampus P17 germline-type WT/KO (if present) (2 v 3) Slc7a11 ABSENT
+   same, gene Slc1a2 Slc1a2 ABSENT
+   same, gene Slc1a1 Slc1a1 ABSENT
+   same, gene Gfap Gfap ABSENT
+   same, gene Aif1 Aif1 ABSENT
+GSE158682 cortex P17 columns: ['CRTX_S_Ctrl_1', 'CRTX_S_Ctrl_2', 'CRTX_S_Ctrl_3', 'CRTX_S_Ctrl_4', 'CRTX_S_KO_1', 'CRTX_S_KO_2', 'CRTX_S_KO_3']
+GSE158682 cortex P17 neuronal deletion S (3 v 4) Slc7a11 ABSENT
+   same, gene Slc1a2 Slc1a2 ABSENT
+   same, gene Slc1a1 Slc1a1 ABSENT
+   same, gene Gfap Gfap ABSENT
+   same, gene Aif1 Aif1 ABSENT
