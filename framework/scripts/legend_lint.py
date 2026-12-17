@@ -733,7 +733,7 @@ def card_receipt_depth_gaps(repo_root):
 
 
 def _check_card_receipt_depth(findings, repo_root):
-    """A warning, never a block (2026-12-17): the four assertions standing today are being relinked by IT; it becomes a failure when that lands and this list is empty."""
+    """A failure (2026-12-17, switched from a warning after IT's relinking, 435884733, left the list empty): an assertion labelled complete_fulltext_read whose cited receipts are all partial blocks BATCH_COMMIT, like other receipt-ledger defects; it does not block landing."""
     try:
         gaps = card_receipt_depth_gaps(repo_root)
     except Exception as error:                           # noqa: BLE001 - reported, not raised
@@ -742,7 +742,7 @@ def _check_card_receipt_depth(findings, repo_root):
     if gaps:
         ids = sorted({assertion for _, assertion, _ in gaps})
         findings.append(Finding(
-            "WARN_BUT_PROCEED", "CARD_RECEIPT_DEPTH",
+            "BLOCK_BATCH_COMMIT", "CARD_RECEIPT_DEPTH",
             f"{len(ids)} assertion(s) labelled complete_fulltext_read cite no complete receipt in the ledger: " + ", ".join(ids)
             + " (" + "; ".join(f"{path.rsplit('/', 1)[-1]}:{assertion} -> {receipt}" for path, assertion, receipt in gaps) + ")"))
 

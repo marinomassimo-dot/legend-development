@@ -637,14 +637,20 @@ class CardReceiptDepthTests(unittest.TestCase):
             self.build(Path(temporary), "FTR-20261019-1-01", {"FTR-20261019-1-01": "partial_fulltext_read"}, label="partial_fulltext_read")
             self.assertEqual(self.gaps(Path(temporary)), [])                           # only the complete label is compared
 
-    def test_the_finding_is_a_warning_that_lists_the_ids_and_does_not_block(self) -> None:
+    def test_the_finding_is_a_batch_commit_failure_that_lists_the_ids(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             make_repository(root, GOOD_CLAIMS, GOOD_PAPERS)
             self.build(root, "FTR-20261019-1-01", {"FTR-20261019-1-01": "partial_fulltext_read"})
             found = [item for item in lint(temporary).findings if item.code == "CARD_RECEIPT_DEPTH"]
-            self.assertEqual([item.severity for item in found], ["WARN_BUT_PROCEED"])
+            self.assertEqual([item.severity for item in found], ["BLOCK_BATCH_COMMIT"])
+            self.assertTrue(lint(temporary).verdict.startswith("BLOCK"))              # the toy ledger has no hash chain, so the verdict may be the stronger BLOCK_SYSTEM
             self.assertIn("DA-X01-001", found[0].message)
+        with tempfile.TemporaryDirectory() as temporary:                              # negative: a complete receipt leaves the repository passing
+            root = Path(temporary)
+            make_repository(root, GOOD_CLAIMS, GOOD_PAPERS)
+            self.build(root, "FTR-20261019-1-01", {"FTR-20261019-1-01": "complete_fulltext_read"})
+            self.assertEqual([item for item in lint(temporary).findings if item.code == "CARD_RECEIPT_DEPTH"], [])
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
