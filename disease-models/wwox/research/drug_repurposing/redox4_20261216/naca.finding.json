@@ -1,0 +1,21 @@
+{
+  "id": "redox4-naca",
+  "source": "README.md",
+  "source_blob": "9eb4f1e8ff908042281fdb6248cd06d9ab90e2ee",
+  "line": 21,
+  "topics": [
+    "Glutathione",
+    "Oxidative stress"
+  ],
+  "related": [
+    "compound:acetylcysteine",
+    "compound:n_acetylcysteine_amide"
+  ],
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "context": "Mouse plasma pharmacokinetics outside WWOX.",
+  "endpoint": "Disposition of N-acetylcysteine amide and NAC.",
+  "finding": "Rapid NACA conversion to NAC complicates attribution of any advantage to the intact amide.",
+  "limits": "Plasma disposition does not identify the active species in brain or establish functional recovery at matched precursor availability.",
+  "pmid": "31740394"
+}

@@ -14,7 +14,7 @@ from types import SimpleNamespace
 from agent_access import Atlas
 from compound_page import compound_page
 from map_assets import bucket, publish as publish_map, record as map_record
-from pages import index_sources, write_json
+from pages import index_sources, write_json, evidence_files
 from rank_history import collect
 from paper_page import locate, page as paper_page, summarize
 from published_inputs import RANK_ENGLISH, RANK_FIELDS, RANK_TEXT_FIELDS, english_ranking
@@ -22,6 +22,34 @@ from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def test_public_review_is_scoped_to_its_question(self):
+        node = dict(id="RP-001", kind="research portfolio", label="Question",
+                    path="research_portfolio.tsv", line=2,
+                    details={"reviewed_correction": "Assay limit", "next_action": "long text"})
+        record = map_record(node, "revision")
+        self.assertEqual(record["reviewed_correction"], "Assay limit")
+        self.assertNotIn("next_action", record)
+        self.assertTrue(record["source"].endswith("research_portfolio.tsv#L2"))
+
+    def test_analysis_is_never_a_study_passage(self):
+        paper = dict(id="PMID:12345678", kind="bibliographic reference", details={})
+        node = dict(id="finding:test", kind="classified finding", path="result.md", line=4,
+                    label="RNA <control>", details=dict(epistemic_status="EXPANSION", context="tissue",
+                    target_id="Glia", evidence_scope="No causal claim", endpoint="RNA"))
+        graph = dict(commit="123", nodes={n["id"]: n for n in (paper, node)},
+                     edges=[(node["id"], paper["id"], "analysis linked to study", "", "")])
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp)
+            for kind in ("bibliographic reference", "paper evidence"):
+                paper["kind"] = kind
+                evidence_files(out, graph)
+                card = json.loads((out / "fonti/PMID12345678.json").read_text())
+                self.assertEqual(card["locators_total"], 0)
+                self.assertEqual(card["derived_findings"][0]["id"], "finding:test")
+                display = (out / card["page"]).read_text()
+                self.assertIn("RNA &lt;control&gt;", display)
+                self.assertIn("No causal claim", display)
+
     def test_rank_translation_matches_source_text_and_preserves_scores(self):
         def read_row(raw):
             return next(csv.DictReader(io.StringIO(raw.decode()), delimiter="\t"))
@@ -208,6 +236,32 @@ class PublicAtlasTest(unittest.TestCase):
             self.assertFalse(client.compound("missing")["ranked"])
             with self.assertRaises(ValueError):
                 client.read("../other.json")
+
+    def test_a_term_that_differs_only_by_punctuation_finds_its_record_and_other_forms_never_do(self):
+        """2026-12-16 (ADV STRATEGY-60): 12 of 51 displayed labels missed their record. Same name apart from punctuation resolves; a different form, salt, amide or formulation stays unmatched and says so."""
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "composti").mkdir()
+            names = [("Acetil-L-carnitina", "Acetyl-L-carnitine"), ("N-acetilcisteina", "N-acetylcysteine"), ("Ubichinolo-10", "Ubiquinol-10"),
+                     ("Cannabidiolo purificato", "Purified cannabidiol"), ("Gemello A", "Twin-one"), ("Gemello B", "Twin one")]
+            compounds, cards = [], {}
+            for number, (name, label) in enumerate(names):
+                record = f"composti/{number:016x}.json"
+                compounds.append({"compound": name, "label": label, "record": record})
+                cards[record] = {"compound": name, "label": label, "revision": "v1", "iteration": 3, "goals": {"crisi": {"score": number}}}
+                (root / record).write_text(json.dumps(cards[record]))
+            (root / "indice.json").write_text(json.dumps({"revision": "v1", "iteration": 3, "compounds": compounds}))
+            client = Atlas(root)
+            hit = client.compound("acetyl l carnitine")
+            self.assertTrue(hit["ranked"]); self.assertEqual(hit["compound"], "Acetil-L-carnitina"); self.assertIn("matched_by", hit)
+            self.assertNotIn("matched_by", client.compound("Acetyl-L-carnitine"))                       # the exact name behaves as before
+            for term in ("NAC", "NACA", "ubiquinol", "cannabidiol", "TWIN  ONE"):                         # forms, amides, generic versus purified, and an ambiguous fold
+                miss = client.compound(term)
+                self.assertFalse(miss["ranked"], term)
+                self.assertEqual((miss["lookup"], miss["verified_absent"]), ("not_matched", False), term)
+            self.assertEqual(client.compound("ubiquinol")["matches"], ["Ubiquinol-10"])
+            self.assertEqual(client.compound("cannabidiol")["matches"], ["Purified cannabidiol"])
+            self.assertEqual(client.compound("NACA")["matches"], [])                                       # the amide is not routed to N-acetylcysteine
 
     def test_citations_have_separate_source_and_evidence_links(self):
         row = dict(

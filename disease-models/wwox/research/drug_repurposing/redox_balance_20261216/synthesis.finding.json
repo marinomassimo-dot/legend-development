@@ -1,0 +1,21 @@
+{
+  "id": "redox-balance-synthesis",
+  "topics": [
+    "Glutathione",
+    "Astrocytes",
+    "Gss"
+  ],
+  "related": [
+    "compound:acetylcysteine",
+    "compound:gamma_glutamylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "78c762b76a463ad4eb569fe0d363507dd4225254",
+  "line": 17,
+  "context": "GSE158684, one hippocampal nuclear pool per genotype, neuronal Wwox deletion.",
+  "endpoint": "Depth and marker weighted CPM, Gss in excitatory nuclei and Gsr in astrocyte nuclei.",
+  "finding": "Excitatory Gss fell from 21.78 to 12.92. Astrocyte Gsr rose from 40.0 to 59.5 but fell from 48.3 to 43.8 with alternate selection.",
+  "limits": "Sparse astrocyte Gss. No common synthesis or recycling defect established. Reuses REDOX4 samples."
+}

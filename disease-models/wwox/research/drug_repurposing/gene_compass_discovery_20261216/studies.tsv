@@ -1,0 +1,61 @@
+accession	run	preparation	main_limit
+GSE63804	1	Mouse stem cell derived oligodendrocyte precursors, 2/6/12 h	Two libraries per condition. Late markers sparse. Precursor ATP1A2 does not measure astrocyte function.
+GSE117174	1	Mouse prefrontal cortex, acute 2 h	Two saline series. Alternate comparisons reuse the same exposed libraries.
+GSE286904	1	Mouse cortical RiboTag fractions, 48 h to 1 month	Cell type and time separated. Ribosome-associated RNA differs from whole-tissue expression.
+GSE252135	1,2	Ts65Dn male mouse, cortex and hippocampus, 4 months of exposure	Shared individuals across regions and unbalanced sample prefixes. Sensitivity restricted to shared prefix.
+GSE211774	2,4,6,15	Hdac2 conditional deletion in mouse pyramidal neurons, frontal cortex, 10 d	5/5/6/6 libraries. Age unresolved in deposited sample characteristics. Histology and reference drift matter.
+GSE334405	2	Juvenile Scn1a-deficient mouse hippocampus, nuclear pseudobulk	Four libraries per arm with cell subsets. Library is the unit. Age and prior provocation need reconciliation.
+GSE319615	3	Adnp heterozygous mouse prefrontal cortex at P40	Three arms, missing drug-exposed reference.
+GSE319616	3	Dyrk1a heterozygous mouse prefrontal cortex at P40	Lithium and processing batch confounded.
+GSE319618	3	Pten mutant mouse prefrontal cortex at P40	Three arms, activity-gene changes can reflect general induction.
+GSE319620	3	Tbr1 heterozygous mouse prefrontal cortex at P40	Three arms, missing drug-exposed reference.
+GSE285032	3	Fmr1 mouse hippocampal synaptoneurosomes	Gene abundance only. Does not test splice rescue.
+GSE264537	3	Kcna1-deficient mouse, hippocampus	Diet comparator outside the compound count.
+GSE109055	3	Mouse 3xTg, PolB and combined backgrounds, array	Deposited standardized values. Do not compare scale to log2 RNA-seq.
+GSE135999	3	APP/PS1 mouse cortex and hippocampus, array	Different model, region and scale from GSE109055.
+GSE134460	4,6,15	Mouse reference hippocampus, 1 and 6 h	Agent and series support stigmasterol. Protocol text conflicts. Distinct from GSE134467.
+GSE134467	4,6,15	Mouse reference hippocampus, 1 and 6 h	Separate protocol. No randomization between sterols.
+GSE189653	4	Arid1b mouse whole brain at P120 after early exposure	P3–P21 maternal exposure, no test of late rescue.
+GSE162092	4	Chromosomal deletion mouse cortex	Verapamil and curcumin inseparable.
+GSE247577	4	Rat hippocampus P10, 72 h after P7 exposure	Author C_11 exclusion. Identifier blocks and unique mapping checked.
+GSE229627	4	Rat primary neurons and astrocytes, embryonic cultures	Nested repeats collapsed. Allopregnanolone is a distinct exposure from ganaxolone.
+GSE328496	4	Mouse trisomic hippocampus under memory task	Scale ambiguity. Only directions within task arm.
+GSE198403	5	Adult Fmr1-deficient mouse hippocampus at 6 months	Initial activity-gene direction can oppose the WWOX anchor.
+GSE160146	5	Human MECP2-deficient organoids, two backgrounds	No concurrent WT drug response. Cross-line discordance.
+GSE117511	5	Human R133C induced inhibitory neurons, depolarization	One library per condition. Descriptive only.
+GSE278037	5	Fmr1 mouse synaptoneurosomes	No WT here. Separate from GSE285032.
+GSE247159	6,15	Human primary oligodendroglia, 10 µM, 2 d	29 libraries, 14 vehicle pairs, four pediatric donors with both fractions. No WWOX genotype.
+GSE282369	6	Human graft and mouse host glia, exposure days 42–63, read day 70	Five pools. A chip is not an animal. Whole graft and fixed composition checked.
+GSE331058	6b	Rat oligodendrocyte precursors with inflammatory stimulation, 24 h	Different disease context. Check non-inflamed treatment shift.
+GSE172497	6b	Rat oligodendrocyte precursors, 36 h	Activity genes in glia are not neuronal recruitment.
+GSE329788	6b	Mouse PLP-150Q versus PLP-23Q, four matched batches	No drug-treated control genotype.
+GSE308370	6b	Human induced neurons	Single cell line, three libraries per group.
+GSE225983	7	Shank3-deficient mouse medial prefrontal cortex	Antibiotic and sex strata checked separately.
+GSE245823	7	Human astrocyte and neuron system, four disease and six reference lines	Direct exposure of astrocytes. Neuronal change after reunion cannot identify direct neuronal engagement.
+GSE246245	7	Ts65Dn basal forebrain cholinergic neurons	Maternal exposure, uncertain litter structure and centering sensitivity.
+GSE296095	7	Aged Ts65Dn basal forebrain cholinergic neurons	Maternal exposure in another age group. No late-treatment contrast.
+GSE101112	7	SAMP8 hippocampus and primary rat neurons	Kept separate by species and preparation.
+GSE109445	7	Chronic stress rat hippocampus	Three arms. Albiflorin spelling follows the design field.
+GSE164788	8	Human ReNcell VM differentiated mixed cultures, 24 h	One immortalized background. Shared DMSO wells and plate layout limit inference.
+GSE249964	9	Embryonic Kat6b mouse neuronal cultures	47 runs collapse to eight embryos from three litters.
+GSE160374	9	Adult mouse Clock mutant ventral tegmental area, 14 d	Vehicle and genotype imbalance.
+GSE115205	9	Human tau variant induced neurons	One background. NPTX2 insufficient.
+GSE115206	9	Mouse cortical neurons under miR-203 perturbation	Use corresponding vehicle and expression background.
+GSE159441	9	Mouse CA1, heart failure model	Three arms. Different injury context.
+GSE292759	10	Human NGN2 neurons, 72 h, ten concentrations	Plate edge and ordering. 4/28 controls reach detection floor for ARC.
+GSE172544	10	Human cortical maturation comparator across four lines	Multifactor intervention. Sequencing and electrophysiology exposures differ.
+GSE286949	11	Human TSC2 isogenic NGN2 series, day 40	Two common date blocks. Earlier start also means longer exposure.
+GSE239412	11	Human TSC1 progenitors, total RNA and polysomes	Short 2 h exposure. Separate fractions and distinct model.
+GSE171191	11,12	Adult Scn1a-reconstituted mouse cortex and hippocampus	Genetic comparator, three arms. One expected cortical library absent.
+GSE277743	11,12	Mouse hippocampus after kainate, day 30	Three libraries per arm. No drug-exposed sham. BBB injury is a rival.
+GSE189785	11,12	PTZ rat hippocampus, 3/3/2	No treated reference, challenged model.
+GSE193580	13	PTZ rat hippocampus, 4/5/5	No treated reference, cohort independence uncertain.
+GSE202301	13	Healthy hippocampus after chronic exposure	Truncated files and missing concurrent control. Inventory only.
+GSE109328	13	Male Shank3-deficient mouse prefrontal cortex, 5–8 weeks	Three arms and two treated libraries.
+GSE309506	13	Human induced motor neurons, nine paired donor lines	Readout time depends on neurite decline. No exposed isogenic correction.
+GSE270378	13	Adult-derived mouse hypothalamic line, 6 or 24 h	Immortalized, time and exposure kept separate.
+GSE76700	13	Mouse cortex and hippocampus, 10 days	Microarray, three per arm. Regional measurements can share animals.
+GSE274435	13,14	Embryonic rat primary hippocampal neurons at DIV7, 4 or 24 h	Fumarates 30 µM in DMSO. CBD 6 µM in ethanol. Use matched solvent and inspect parent versus metabolite.
+GSE274859	13	Stimulated microglia, 4 or 24 h	Stimulus and solvent need separate controls. No neuronal outcome.
+GSE277705	15	Mouse Jimpy brain at P14 and P19, plus separate Perk conditional series	P7 excluded for reversed filenames. Sample metadata give P19 versus P21 in series narrative.
+GSE280579	15	Newborn mouse mixed glia, 50 nM, 24 h	NT and IL4 from experiment 2. LPS and LPS plus IFNγ from experiment 1. No neuronal cells.

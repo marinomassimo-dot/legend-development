@@ -44,7 +44,7 @@ def annotation_versions(db, audits):
     ]
 
 
-def sample(db, folder, per_group=3):
+def sample(db, folder, per_group=3, finding_review=None):
     audits = list(reviews(folder))
     seen = {key for audit in audits for key in audit.get("reviewed", [])}
     picked = []
@@ -84,6 +84,39 @@ def sample(db, folder, per_group=3):
         paths.add((scope, path))
         if len(picked) >= per_group:
             break
+    # Reserve a bounded slot for portfolio notes. Review the first excerpt
+    # once per version, with withdrawn or changed findings first.
+    queue = finding_review or {}
+    latest = dict(db.execute(
+        "select path,max(seq) from change_log where scope='integrato' group by path"
+    )) if queue else {}
+    def priority(path):
+        return queue[path].startswith("Portfolio source"), -latest.get(path, 0), path
+
+    for path in sorted(queue, key=priority):
+        scope = "integrato"
+        if (scope, path) in paths:
+            continue
+        row = db.execute(
+            """select s.stamp,p.line,p.id from src s join part p on p.src=s.id
+               where s.scope=? and s.path=? order by p.line,p.id limit 1""", (scope, path)
+        ).fetchone()
+        if not row:
+            continue
+        stamp, line, part = row
+        key = identity(scope, path, stamp, line, part)
+        if key in seen:
+            continue
+        excerpt = db.execute(
+            "select substr(content,1,2800) from search where rowid=?", (part,)
+        ).fetchone()
+        if not excerpt or not excerpt[0].strip():
+            continue
+        picked.append(dict(key=key, scope=scope, path=path, stamp=stamp,
+                           line=line, excerpt=excerpt[0], review_reason=queue[path]))
+        paths.add((scope, path))
+        if sum(s["path"] in queue for s in picked) >= min(2, per_group):
+            break
     for recent in (True, False):
         where = (
             """and exists(select 1 from change_log c where s.scope=c.scope and
@@ -98,7 +131,9 @@ def sample(db, folder, per_group=3):
                  and s.path not like 'files/graph-curation/%' """
             + where
             + """
-                 order by case when s.path like '%DECISIONE.md' then 0
+                 order by case when s.path like '%/RESULT%.md' or s.path like '%/NOTE_ADV_%.md'
+                               or s.path like '%/ADV-%_result.md' then 0
+                               when s.path like '%DECISIONE.md' then 0
                                when s.path like '%/registries/%' then 1 else 2 end,s.id,p.id"""
         )
         count = 0

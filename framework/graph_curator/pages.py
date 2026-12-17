@@ -21,7 +21,7 @@ from catalog import Blobs, classify, keys, tree
 from portal import publish
 from published_inputs import DATA
 from shared_annotations import project
-from map_assets import publish as publish_map
+from map_assets import publish as publish_map, source_for
 from evaluation_log import render as render_evaluations
 from evaluate_public import evaluate
 from records import declared_relations
@@ -120,8 +120,18 @@ def source_url(node):
 
 def evidence_files(out, graph):
     by_paper = defaultdict(list)
+    analyses = defaultdict(list)
     contrasts = defaultdict(list)
     for a, b, kind, basis, note in graph["edges"]:
+        if kind == "analysis linked to study":
+            result = graph["nodes"][a]
+            required = {"context", "endpoint", "epistemic_status", "target_id", "evidence_scope"}
+            if not required.issubset(result["details"]):
+                continue
+            analyses[b].append({
+                "id": a, "finding": result["label"], "record": source_url(result),
+                "source": source_for(result, graph["commit"]), **result["details"],
+            })
         if kind == "located in paper":
             by_paper[b].append(a)
         if kind in ("contradicts", "qualifies"):
@@ -141,7 +151,8 @@ def evidence_files(out, graph):
         if source.get("locator"):
             publisher_sources[source["locator"]] = source
     for paper in graph["nodes"].values():
-        if paper["kind"] != "paper evidence" or not re.fullmatch(
+        derived = analyses.get(paper["id"], [])
+        if (paper["kind"] != "paper evidence" and not derived) or not re.fullmatch(
             r"PMID:\d{6,9}", paper["id"]
         ):
             continue
@@ -157,7 +168,7 @@ def evidence_files(out, graph):
             out / details,
             {"pmid": number, "revision": graph["commit"], "locators": locators},
         )
-        (out / html_page).write_text(paper_page(number, locators, pubmed))
+        (out / html_page).write_text(paper_page(number, locators, pubmed, derived))
         relations = list(
             {
                 (r["from"], r["to"], r["relation"]): r for r in contrasts[paper["id"]]
@@ -173,6 +184,7 @@ def evidence_files(out, graph):
                 "revision": graph["commit"],
                 "pubmed": "https://pubmed.ncbi.nlm.nih.gov/" + number + "/",
                 "record": source_url(paper),
+                "derived_findings": derived,
                 "locators_total": len(locators),
                 "locators": locators[:5],
                 "locator_counts": locator_counts(locators),
@@ -592,6 +604,7 @@ def build(root, out):
     commit, files = tree(root, "HEAD")
     data = root / DATA
     graph = science.working_layer(science.graph_at(root, commit), root, data)
+    graph.pop("finding_review", None)
     laboratory = [
         json.loads(line)
         for line in (data / "laboratory.jsonl").read_text().splitlines()

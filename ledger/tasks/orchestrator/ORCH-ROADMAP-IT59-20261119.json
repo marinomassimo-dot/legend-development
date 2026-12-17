@@ -820,6 +820,24 @@
      "accepted_at": "2026-12-14T11:33:52Z",
      "evidence": "answer written to files/coordination/adv-codex-loop/meeting/WWOX-R6-1412-it.md (no git); path sent to ADV; no safeguard stop",
      "updated_at": "2026-12-14T11:37:32Z"
+    },
+    {
+     "step": "ADV ATLAS-REVIEW IT item (target 04:45Z 17 Dec): audit source-to-view chain PDH/PDK SCI44 C-PDK1, NRF2 N02, SCI46 D20, IT48 COUNTER, V19; dated corrections only; report to ADV",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17 (ATLAS-REVIEW via ADV)",
+     "accepted_at": "2026-12-16T23:56:21Z",
+     "evidence": "RESULT atlas_review_it_20261217/RESULT.md: 5 findings (key spaces, C-PDK1 D09-D10 vs D07-D08, N01/N02 vs V19 2-of-105, SCI46 D20 supersession, role probe closed); dated notes in 3 READMEs; cell and view corrections left as patch plan with owners",
+     "updated_at": "2026-12-16T23:58:56Z"
+    },
+    {
+     "step": "ADV order ATLAS-REVIEW 2026-12-17: (A) C-PDK1 cell and locator to D07/D08, (B) regenerate INV-07 rows and view trio with diff shown, (C) pioglitazone qualification line, (D) hold V19 2-of-105, (E) D20 marker only if no change to hypothesis_package.py or reader",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17, TO-it-ATLAS-REVIEW-ORDER-20261217.md",
+     "accepted_at": "2026-12-17T00:03:55Z",
+     "evidence": "A, B, C applied; D held for SCI; E README marker only; before/after INV-07 record in atlas_review_it_20261217; reader suites OK",
+     "updated_at": "2026-12-17T00:07:48Z"
     }
    ]
   }
@@ -1452,6 +1470,20 @@
    "at": "2026-12-14T11:33:52Z",
    "source": "ADV message 2026-12-14 (operator request relayed by strategy session)",
    "step_sha256": "690bcd5aa61f",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-16T23:56:21Z",
+   "source": "ADV message 2026-12-17 (ATLAS-REVIEW via ADV)",
+   "step_sha256": "331e57da42d3",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T00:03:55Z",
+   "source": "ADV message 2026-12-17, TO-it-ATLAS-REVIEW-ORDER-20261217.md",
+   "step_sha256": "e8fc70695749",
    "reopened_block": false,
    "authorised_by": null
   }

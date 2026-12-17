@@ -49,6 +49,8 @@ with two homes is a rule with two versions.
 Naming is not stating: nothing above tells you what to *do*, and every one of them will
 refuse you at a gate if you skipped its file.
 
+For WWOX work in Codex, follow the shared [Atlas and direct lookup route](framework/manuals/scientific_graph.md#choose-the-lookup) in the same context order as `CLAUDE.md`.
+
 ## 2 · Fail closed
 
 **If any surface in § 1 cannot be read, stop.** Do not proceed on the ones that loaded, and

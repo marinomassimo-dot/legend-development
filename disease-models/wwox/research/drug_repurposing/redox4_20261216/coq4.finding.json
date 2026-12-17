@@ -1,0 +1,19 @@
+{
+  "id": "redox4-coq4",
+  "source": "README.md",
+  "source_blob": "9eb4f1e8ff908042281fdb6248cd06d9ab90e2ee",
+  "line": 13,
+  "topics": [
+    "Oxidative stress",
+    "Mitochondria"
+  ],
+  "related": [
+    "compound:ubiquinol"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "context": "GSE158681 bulk (2 controls and 3 neuronal knockouts) and GSE158684 nuclei (one pool per genotype), juvenile mouse hippocampus, neuronal Wwox deletion, untreated.",
+  "endpoint": "Coq4 RNA relative to two mitochondrial panels and in assigned nuclear classes.",
+  "finding": "Coq4 remained lower in hippocampal bulk relative to both mitochondrial panels. Matched excitatory nuclear CPM fell from 19.8 to 12.4. Inhibitory CPM rose from 12.5 to 25.1.",
+  "limits": "One pooled library per genotype. Only 23 and 39 inhibitory UMI, falling to 1 and 4 under stricter filtering. The direction in one class cannot establish a brain-wide CoQ deficit, respiratory failure or response to ubiquinol."
+}

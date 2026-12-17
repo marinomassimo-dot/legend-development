@@ -1536,6 +1536,29 @@ class Continuous(Proactive):
         self.assertEqual((first["verdict"], second["verdict"]), ("EVALUATE", "EVALUATE"))
         self.assertEqual(first["digest"], second["digest"])
 
+    def test_the_tick_shows_the_newest_events_and_always_says_how_many_it_left_out(self) -> None:
+        """2026-12-15 (ADV STRATEGY-42): with more than 12 stored events the newest two deliveries were hidden and nothing said so. View only: digest, persisted events and verdict are unchanged."""
+        self.held_campaign()
+        state = sa._load_state(self.campaign)
+        old = [f"delivery: old{n:02d} earlier result" for n in range(12)]
+        state.update(pending_events=old, pending_commits=1)
+        sa._save_state(self.campaign, state)
+        self.at("2026-11-13T17:00:00Z")
+        self.land("SCI71 record COMPLETE; package delivered")
+        self.land("SCI72 record COMPLETE; package delivered")
+        result = sa.tick(self.campaign)
+        stored = sa._load_state(self.campaign)["pending_events"]
+        self.assertGreater(len(stored), 12)                                              # the stored list is complete and in arrival order
+        self.assertEqual(stored[:12], old)
+        self.assertEqual(result["events_total"], len(stored)); self.assertEqual(result["events_omitted"], len(stored) - 12)
+        self.assertEqual(len(result["events"]), 12)
+        self.assertEqual(result["events"][0], stored[-1])                                # newest first: the latest delivery is visible
+        self.assertIn("pending_events", result["events_read"])
+        self.assertEqual(result["verdict"], "EVALUATE")
+        small = sa.tick(self.campaign)                                                   # same state again: the same view, no change to what is stored
+        self.assertEqual(sa._load_state(self.campaign)["pending_events"], stored)
+        self.assertEqual(small["digest"], result["digest"])
+
     def test_a_hold_consumes_what_it_lists_and_is_not_an_evaluation(self) -> None:
         self.held_campaign()
         self.assertEqual(sa.tick(self.campaign)["verdict"], "EVALUATE")

@@ -1,0 +1,9 @@
+plate	contrast	compound	gene	primary	total	assessable	opposition	nptx_preserved	no_alert	full
+dge1	vehicle	entinostat	GAMT	1	4620	4620	9	5	0	0
+dge1	vehicle	entinostat	any	0	4620	4620	176	142	0	0
+dge1	observed	entinostat	GAMT	1	462	462	247	0	0	0
+dge1	observed	entinostat	any	0	462	462	247	0	0	0
+dge2	vehicle	pf-06463922	ARFGEF1	1	9240	9240	1064	410	0	0
+dge2	vehicle	pf-06463922	any	0	9240	9240	1064	410	0	0
+dge2	observed	pf-06463922	ARFGEF1	1	924	924	431	0	0	0
+dge2	observed	pf-06463922	any	0	924	924	431	0	0	0

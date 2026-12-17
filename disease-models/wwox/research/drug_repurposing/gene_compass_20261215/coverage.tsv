@@ -1,0 +1,4 @@
+threshold	fixed_panel	hip_eligible	hip_agrees	hip_opposes	all_three	retained	added	mouse_pair	organoid_cortex
+0	1008	980	732	87	1749	732	1017	5395	2505
+0.25	1008	980	684	63	702	684	18	4163	1034
+0.5	1008	980	496	33	52	50	2	1436	117

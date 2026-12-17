@@ -352,6 +352,17 @@ class Atlas:
             )
         ), None)
 
+    @staticmethod
+    def folded_entry(data, name):
+        """The one entry whose name equals the term apart from case, punctuation and spacing ("acetyl l carnitine" is "Acetyl-L-carnitine"). Never a different form, salt, amide or
+        formulation: "nac" is not "naca", "ubiquinol" is not "Ubiquinol-10". Two entries that fold alike are ambiguous and return nothing."""
+        key = fold_name(name)
+        found = {
+            entry["record"]: entry for entry in data["compounds"]
+            if key and key in (fold_name(entry["compound"]), fold_name(entry.get("label", entry["compound"])))
+        }
+        return next(iter(found.values())) if len(found) == 1 else None
+
     def compound(self, term, brief=False, scenarios=False):
         if brief and scenarios:
             raise ValueError(
@@ -363,6 +374,10 @@ class Atlas:
         for _ in range(2):
             data = self.read("indice.json")
             entry = self.compound_entry(data, name)
+            folded = False
+            if entry is None:
+                entry = self.folded_entry(data, name)
+                folded = entry is not None
             if entry is None:
                 try:
                     mentions = self.sources(term, "ADV", 3)["results"]
@@ -373,6 +388,13 @@ class Atlas:
                 return {
                     "revision": data["revision"],
                     "ranked": False,
+                    "lookup": "not_matched",
+                    "verified_absent": False,
+                    "reading": (
+                        "No ranking record carries this name. That is a term that did not match, not a verified absence: a synonym, a punctuation variant or another form "
+                        "(salt, amide, formulation) may be ranked under a different name. `matches` lists catalogue names that contain the term and are NOT confirmed to be the same "
+                        "compound or form; open the dossier before treating one as the other."
+                    ),
                     "ADV_catalogue_mentions": mentions,
                     "search_catalogue": PUBLIC + "catalogo.html?q=" + quote_query(term),
                     "matches": [
@@ -394,8 +416,12 @@ class Atlas:
                 card.get("revision") == data["revision"]
                 and card["iteration"] == data["iteration"]
             ):
-                return {**card, "ranked": True, "base_url": PUBLIC}
+                return {**card, "ranked": True, "base_url": PUBLIC, **({"matched_by": "name equal apart from case, punctuation and spacing"} if folded else {})}
         raise ValueError("Atlas release changed while reading. Retry the request.")
+
+
+def fold_name(text):
+    return " ".join(re.findall(r"[^\W_]+", text.casefold()))
 
 
 def quote_query(term):

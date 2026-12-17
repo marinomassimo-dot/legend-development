@@ -1,0 +1,20 @@
+{
+  "id": "redox-balance-coq",
+  "topics": [
+    "Coq9",
+    "Coq4",
+    "Mitochondria"
+  ],
+  "related": [
+    "compound:ubiquinol"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "78c762b76a463ad4eb569fe0d363507dd4225254",
+  "line": 19,
+  "context": "GSE158684 juvenile mouse hippocampal nuclei and GSE158681 bulk.",
+  "endpoint": "Excitatory nuclear Coq4 and Coq9 compared with whole hippocampal RNA.",
+  "finding": "Coq4 fell from 19.54 to 12.43 CPM and Coq9 rose from 22.38 to 45.62. Whole hippocampal Coq9 shift +0.022 log units with unstable sign.",
+  "limits": "Only one pool per genotype. Post hoc matching. No measured CoQ deficiency or ubiquinol response."
+}

@@ -2202,15 +2202,24 @@
     },
     {
      "step": "2026-12-15 follow-up: CI on 6ff3a18c0 and the Pages publication run (any red is new); scout W51 triage when governance/candidates/HARNESS-SCOUT-2026-W51.md appears; one concentration point per recall day until ADV says stop",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "HE recall routine; ADV message 2026-12-14",
      "accepted_at": "2026-12-14T00:47:58Z",
-     "blocker": "CI on the pushed SHA runs over an hour; scout W51 not yet generated",
+     "updated_at": "2026-12-16T00:55:51Z",
+     "evidence": "2026-12-16: CI gate green on 6bfb4bd55 line (#3958, #3960, #3964, #3966-#3968), Pages green (#757, #759, #760); concentration 12-16 = 10 figures in 4 lines (726d8184d). Scout W51 not yet generated: carried to the 12-17 step"
+    },
+    {
+     "step": "2026-12-17 follow-up: harness scout W51 triage when governance/candidates/HARNESS-SCOUT-2026-W51.md appears; weekly branch hygiene (last 2026-12-10); CI of the newest main push (any red is new); one concentration point per recall day until ADV says stop",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "HE-RECALL 2026-12-16; ADV directive 2026-12-14 (one point per day)",
+     "accepted_at": "2026-12-16T00:55:55Z",
+     "blocker": "scout W51 report not yet generated; branch hygiene due about 2026-12-17; CI gate run on the newest main push in progress",
      "unblock_when": {
-      "date": "2026-12-15"
+      "date": "2026-12-17"
      },
-     "updated_at": "2026-12-14T00:47:58Z"
+     "updated_at": "2026-12-16T00:55:55Z"
     }
    ]
   }
@@ -3921,6 +3930,13 @@
    "at": "2026-12-14T00:47:58Z",
    "source": "HE recall routine; ADV message 2026-12-14",
    "step_sha256": "67616f88b75d",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-16T00:55:55Z",
+   "source": "HE-RECALL 2026-12-16; ADV directive 2026-12-14 (one point per day)",
+   "step_sha256": "140dfc2bb203",
    "reopened_block": false,
    "authorised_by": null
   }

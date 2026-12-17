@@ -121,5 +121,24 @@ class RealEditions(unittest.TestCase):
             self.assertIn("forbidden-name", {v["kind"] for v in rep2.violations}, lang)
 
 
+class RepositoryLinkShapes(unittest.TestCase):
+    """2026-12-15: the audit refused the generated "RNA in context" link (two directory levels) and the Pages publication went red. Exactly that shape is accepted; nothing wider."""
+    BASE = "https://github.com/marinomassimo-dot/legend-development/blob/main/disease-models/wwox/research/drug_repurposing/"
+
+    def violations(self, path):
+        rep = au.Report()
+        au.link_checks(f'<html><body><a href="{self.BASE}{path}">x</a></body></html>', rep)
+        return [v["kind"] for v in rep.violations]
+
+    def test_the_observed_two_level_link_passes_and_wider_shapes_do_not(self):
+        self.assertEqual(self.violations("arc_egr1_screen_20261214/extension13/README.md"), [])
+        self.assertEqual(self.violations("example/README.md"), [])                                              # the old shape is unchanged
+        for wider in ("arc_egr1_screen_20261214/extension13/notes.md", "arc_egr1_screen_20261214/extension13/sub/README.md",
+                      "other_folder/extension13/README.md", "arc_egr1_screen_2026/extension13/README.md",
+                      "arc_egr1_screen_20261214/extensions/README.md", "arc_egr1_screen_20261214/extension13/README.md?raw=1",
+                      "../arc_egr1_screen_20261214/extension13/README.md"):
+            self.assertIn("link-host-not-public-reference", self.violations(wider), wider)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

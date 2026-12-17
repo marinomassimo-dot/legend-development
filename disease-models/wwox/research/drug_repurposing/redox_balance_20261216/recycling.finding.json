@@ -1,0 +1,21 @@
+{
+  "id": "redox-balance-recycling",
+  "topics": [
+    "Glutathione",
+    "NADPH",
+    "Oxidative stress"
+  ],
+  "related": [
+    "compound:acetylcysteine",
+    "compound:gamma_glutamylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "78c762b76a463ad4eb569fe0d363507dd4225254",
+  "line": 7,
+  "context": "GSE156243 human organoids and GSE158682 and GSE158681 neuronal Wwox deletion in mouse cortex and hippocampus.",
+  "endpoint": "KO minus control shift in GSR less the mean of G6PD and PGD on log2(1 + abundance).",
+  "finding": "Organoids +0.553, cortex −0.482, hippocampus +0.006. Leaving one library out preserved the first two signs.",
+  "limits": "One human cell line. Different regions and models. No NADPH availability, GSR activity, flux or NAC effect measured."
+}

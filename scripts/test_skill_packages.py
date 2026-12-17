@@ -16,12 +16,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / ".claude" / "skills"
-EXPECTED_COUNT = 25
+EXPECTED_COUNT = 26
 NAME = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 EXPECTED_NON_CONTENT_ASSETS = {
     "legend-batch-inferential-sweep/scripts/batch_inferential_sweep.py",
     "legend-batch-inferential-sweep/scripts/test_batch_inferential_sweep.py",
     "legend-dashboard/agents/openai.yaml",
+    "legend-gene-compass/agents/openai.yaml",
+    "legend-gene-compass/scripts/direction.py",
+    "legend-gene-compass/scripts/gene_compass.py",
+    "legend-gene-compass/scripts/marker_axes.py",
+    "legend-gene-compass/scripts/matched_controls.py",
+    "legend-gene-compass/scripts/preflight.py",
+    "legend-gene-compass/scripts/stability.py",
+    "legend-gene-compass/scripts/test_gene_compass.py",
     "legend-hypothesis-forge/scripts/kg_thin_slice.py",
     "legend-hypothesis-forge/scripts/test_kg_thin_slice.py",
     "legend-lint-repair-plan/agents/openai.yaml",

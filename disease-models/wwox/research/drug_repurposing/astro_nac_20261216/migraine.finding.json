@@ -1,0 +1,22 @@
+{
+  "id": "astro-nac-migraine",
+  "topics": [
+    "Atp1a2",
+    "Astrocytes",
+    "Glutamate clearance",
+    "Potassium"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "partners.md",
+  "source_blob": "910fd8ac3144fb4cf6425ddbd655b786cf86b3bf",
+  "line": 9,
+  "context": "Familial hemiplegic migraine type 2 knock-in mouse cortex.",
+  "endpoint": "Glutamate and potassium clearance and perisynaptic GLT-1a density.",
+  "finding": "Slower clearance of glutamate and potassium accompanied lower transporter density in perisynaptic processes.",
+  "limits": "Different genotype and region. Does not attribute a WWOX phenotype to the pump or predict NAC response.",
+  "pmid": "27354390"
+}

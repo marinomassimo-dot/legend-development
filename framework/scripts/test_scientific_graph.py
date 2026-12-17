@@ -11,6 +11,78 @@ import scientific_graph_sources as src
 
 
 class ScientistGraphTest(unittest.TestCase):
+    def test_review_is_bound_to_the_source_fields_and_survives_short_previews(self):
+        rp = "RP-001"
+        note = "Evidence limit. " * 22 + "Retain the comparator."
+        digest = src.correction_digest({"outcome": "old"}, ["outcome"])
+        header = "id\tfields\tsha256\tcorrection\n"
+        row = f"{rp}\toutcome\t{digest}\t{note}\n"
+
+        def build(outcome, other="new detail", records=row):
+            text = ("id\topportunity\tstatus\tnext_action\toutcome\n"
+                    f"{rp}\ttest\twaiting\t{other}\t{outcome}\n")
+            with patch.object(src, "blobs", return_value=[
+                    (src.CORRECTIONS, header + records), (src.PORTFOLIO, text)]):
+                return src.build(None, "test", {})
+
+        self.assertTrue(src.selected(src.CORRECTIONS))
+        graph = build("old")
+        short = {k: json.loads(v) for k, v in atlas.brief_rows(graph)}
+        self.assertEqual(short[rp]["reviewed_correction"], note)
+        correction = "correction:" + rp
+        self.assertEqual(short[correction]["label"], note)
+        self.assertEqual(short[correction]["source"], src.CORRECTIONS + ":2")
+        self.assertEqual(short[rp]["links"][0][1:], ["corrects interpretation", correction])
+        self.assertIn(correction, build("old", "changed action")["nodes"])
+        stale = build("new")
+        self.assertNotIn(correction, stale["nodes"])
+        self.assertNotIn("reviewed_correction", stale["nodes"][rp]["details"])
+        self.assertIn(rp, stale["finding_review"][src.PORTFOLIO])
+        with self.assertRaises(ValueError):
+            build("old", records=row + row)
+
+    def test_versioned_finding(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def commit():
+                subprocess.run(["git", "add", src.RESEARCH], cwd=root, check=True)
+                subprocess.run(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid",
+                                "commit", "-qm", "test"], cwd=root, check=True)
+                return atlas.graph_at(root, "HEAD")
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            rp = root / src.PORTFOLIO
+            rp.parent.mkdir(parents=True)
+            note = rp.parent / "result.md"
+            path = note.relative_to(root).as_posix()
+            rp.write_text("id\ttheme\topportunity\tstatus\tsources\nRP-001\tglia\ttest\topen\tresult.md\n")
+            note.write_text("PMID 12345678")
+            g = commit()
+            self.assertIn(path, g["finding_review"])
+            self.assertTrue(any(e[2] == "lists source" for e in g["edges"]))
+            classification = note.with_suffix(".finding.json")
+            data = dict(id="test", pmid="12345678", portfolio="RP-001", source=note.name,
+                        classification="EXPANSION", reading_depth="dataset_only", line=1,
+                        topics=["Glia"], finding="test", limits="exploratory", endpoint="RNA", context="sample")
+            def classify():
+                data["source_blob"] = subprocess.check_output(
+                    ["git", "hash-object", str(note)], cwd=root, text=True).strip()
+                classification.write_text(json.dumps(data))
+                return commit()
+            g = classify()
+            self.assertFalse(g["finding_review"])
+            self.assertEqual(g["nodes"]["PMID:12345678"]["kind"], "bibliographic reference")
+            self.assertEqual(g["nodes"]["finding:test"]["details"]["evidence_scope"], "exploratory")
+            self.assertTrue(any(e[:2] == ("finding:test", "topic:glia") for e in g["edges"]))
+            note.write_text("revised PMID 12345678")
+            g = commit()
+            self.assertIn(path, g["finding_review"])
+            self.assertNotIn("finding:test", g["nodes"])
+            self.assertIn("finding:test", classify()["nodes"])
+            data["pmid"] = "99999999"
+            self.assertNotIn("finding:test", classify()["nodes"])
+            classification.unlink()
+            self.assertIn(path, commit()["finding_review"])
+
     def test_immutable_revision_and_diffs(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -147,6 +219,111 @@ class ScientistGraphTest(unittest.TestCase):
             self.assertEqual(links["Acadesina"], {("source:" + source, "catalogo_10.tsv:row 2")})
             self.assertEqual(meta["names_with_catalogued_sources"], 1)
 
+    def test_short_route_preserves_critical_fields_and_prioritizes_objections(self):
+        g = src.Graph()
+        g.node("root", "classified finding", "measured result", "source.md", status="EXPANSION",
+               details=dict(evidence_scope="limit " * 90, reading_depth="dataset_only",
+                            context="other model", endpoint="RNA"))
+        for i in range(12):
+            g.node(str(i), "record", str(i), "source.md")
+            g.link("root", str(i), "citation")
+        g.link("9", "root", "qualifies")
+        g.link("8", "root", "contradicts")
+        g.finish()
+        graph = {"nodes": g.nodes, "edges": g.edges, "commit": "rev"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            atlas.prepare_briefs(root, graph)
+            path = root / atlas.BRIEF_INDEX
+            row = atlas.read_brief_index(path, atlas.brief_signature("rev"), "root")
+            self.assertEqual(row["limits"], "limit " * 90)
+            self.assertEqual(row["total_links"], 14)
+            self.assertEqual(len(row["links"]), 10)
+            self.assertEqual([edge[1] for edge in row["links"][:2]], ["contradicts", "qualifies"])
+            self.assertIsNone(atlas.read_brief_index(path, atlas.brief_signature("new"), "root"))
+            path.write_bytes(b"damaged")
+            self.assertIsNone(atlas.read_brief_index(path, atlas.brief_signature("rev"), "root"))
+            with patch.object(atlas.tempfile, "TemporaryDirectory", side_effect=PermissionError):
+                self.assertEqual(atlas.prepare_briefs(root, graph, "root"), row)
+
+    def test_notes_respect_revision_and_ignore_bare_mentions(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                subprocess.run(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid",
+                                *args], cwd=root, check=True)
+            git("init", "-q")
+            row = root / src.PORTFOLIO
+            row.parent.mkdir(parents=True)
+            def commit(text):
+                row.write_text("id\topportunity\tstatus\tnext_action\nRP-002\tcase\topen\t" + text + "\n")
+                git("add", src.PORTFOLIO)
+                git("commit", "-qm", "record")
+            commit("See ADV-003. ADV-005 2026-12-03 CORRECTION to ADV-003. ADV-006 2026-12-04 revised")
+            result = atlas.brief(root, "HEAD", "RP-002", 2, ["ADV-005", "ADV-003"])
+            self.assertEqual(result["dated_notes"], ["ADV-005", "ADV-006"])
+            self.assertEqual(result["correction_flags"], ["ADV-005"])
+            self.assertEqual(result["selected_notes"], ["ADV-005 2026-12-03 CORRECTION to ADV-003."])
+            self.assertEqual(result["missing_notes"], ["ADV-003"])
+            with patch.object(atlas, "graph_at", side_effect=AssertionError):
+                self.assertFalse(atlas.brief(root, "HEAD", "unknown", 1)["found"])
+            commit("withdrawn")
+            self.assertNotIn("dated_notes", atlas.brief(root, "HEAD", "RP-002", 2))
+
+    def test_correction_language_outside_the_preview_is_pointed_at_by_field_and_offset_only(self):
+        """2026-12-15 (ADV STRATEGY-44): a correction in why_now, in an unnumbered part of next_action or in the hidden tail of outcome was reachable from nothing in the brief."""
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                subprocess.run(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid", *args], cwd=root, check=True)
+            git("init", "-q")
+            row = root / src.PORTFOLIO
+            row.parent.mkdir(parents=True)
+            head = "id\topportunity\tstatus\twhy_now\tnext_action\toutcome\n"
+            def commit(why, nxt, out):
+                row.write_text(head + f"RP-003\tcase\topen\t{why}\t{nxt}\t{out}\n")
+                git("add", src.PORTFOLIO); git("commit", "-qm", "record")
+            tail = "x" * 300
+            commit("ADV-619 dated line, then CORRECTED the same evening", "ADV-622 corrected twice. ADV-630 2026-12-14 CORRECTION to ADV-622. ADV-631 2026-12-15 note", tail + " the claim was WITHDRAWN here")
+            result = atlas.brief(root, "HEAD", "RP-003", 2)
+            pointers = result["correction_language_outside_preview"]
+            self.assertEqual([p.split(":")[0] for p in pointers], ["why_now", "next_action", "outcome"])
+            self.assertIn("first at character 8 of", pointers[1])                       # the unnumbered text before the first dated note
+            self.assertEqual(result["correction_flags"], ["ADV-630"])                  # the flagged numbered note is not pointed at twice (one match left, the unnumbered one)
+            self.assertIn("1 match(es)", pointers[1])
+            self.assertNotIn("WITHDRAWN", json.dumps(result)); self.assertNotIn("CORRECTED", json.dumps(result))      # no text is copied
+            commit("ADV-619 ADV-623 mention only", "ADV-640 2026-12-15 plain note", "short outcome with a correction in the first words")
+            plain = atlas.brief(root, "HEAD", "RP-003", 2)
+            self.assertNotIn("correction_language_outside_preview", plain)               # a bare ADV identifier and an in-preview word alert nothing
+
+    def test_a_note_ends_at_the_next_explicit_heading_even_when_that_has_no_selectable_id(self):
+        """2026-12-15 (ADV STRATEGY-47): `| ADV <date> (ADV-n)` was swallowed by the numbered note before it and its own id reported missing; `|| IT55 <date>` text was credited to the ADV note before it."""
+        text = ("See ADV-591 in passing. ADV-414 2026-12-01 first plain note. || IT55 2026-12-07 later author CORRECTED a count. "
+                "ADV-417 2026-12-04 numbered note. | ADV 2026-12-07 (ADV-591, SCI): own paragraph. | ADV 2026-11-25 (ADV-242, ADV-244, SCI): two ids. "
+                "| ADV 2026-12-08 bare heading. ADV-417 2026-12-09 repeated id.")
+        spans = atlas.note_spans(text)
+        self.assertEqual([ref for ref, *_ in spans], ["ADV-414", None, "ADV-417", "ADV-591", None, None, "ADV-417"])
+        notes = dict(atlas.review_notes(text))
+        self.assertNotIn("IT55", notes["ADV-414"]); self.assertNotIn("CORRECTED", notes["ADV-414"])      # a later author is not credited to the earlier note
+        self.assertNotIn("own paragraph", notes["ADV-417"]); self.assertTrue(notes["ADV-591"].startswith("ADV 2026-12-07 (ADV-591"))
+        self.assertEqual([r for r, _ in atlas.review_notes(text)].count("ADV-417"), 2)                    # a repeated id keeps both passages
+        self.assertEqual(len(atlas.unindexed_headers(text)), 3)                                           # IT55, two ids, bare ADV: bounded, never attributed
+        self.assertNotIn("See ADV-591", " ".join(note for _, note in atlas.review_notes(text)))         # a bare mention is no heading
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                subprocess.run(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid", *args], cwd=root, check=True)
+            git("init", "-q")
+            row = root / src.PORTFOLIO
+            row.parent.mkdir(parents=True)
+            row.write_text("id\topportunity\tstatus\tnext_action\nRP-009\tcase\topen\t" + text + "\n")
+            git("add", src.PORTFOLIO); git("commit", "-qm", "record")
+            result = atlas.brief(root, "HEAD", "RP-009", 2, ["ADV-591", "ADV-414"])
+            self.assertEqual(result["missing_notes"], [])
+            self.assertEqual(len(result["unindexed_headers"]), 3)
+            self.assertNotIn("CORRECTED", " ".join(result["selected_notes"]))
+            self.assertNotIn("ADV-414", result.get("correction_flags", []))                                # the correction sits in the IT55 segment, not in that note
+
     def test_usage_is_aggregate_and_locally_reproducible(self):
         with tempfile.TemporaryDirectory() as temp:
             p = Path(temp)
@@ -154,7 +331,31 @@ class ScientistGraphTest(unittest.TestCase):
             atlas.record_usage(p, "open", 0.3, 900)
             self.assertEqual(atlas.usage(p)["actions"]["open"]["median_output_bytes"], 700)
             self.assertIsNone(atlas.usage(p)["provider_tokens"])
+            atlas.record_usage(p, "brief", 0.1, 200, measured=True)
+            atlas.record_usage(p, "brief", 0.1, 100, matched=False)
+            with atlas.usage_file(p).open("a") as out:
+                out.write("malformed\n")
+            result = atlas.usage(p)
+            self.assertEqual(result["invalid_rows"], 1)
+            self.assertEqual(result["measurements_excluded"], 1)
+            self.assertEqual(result["actions"]["brief"]["empty"], 1)
+            self.assertEqual(result["observations"], 3)
+            self.assertEqual(atlas.usage(p, since="2100-01-01")["observations"], 0)
 
+
+
+class LiveFindings(unittest.TestCase):
+    """2026-12-15 (ADV): a *.finding.json whose `limits` was 691 characters (the bound is 600) landed with the gate PASS and broke `open finding:<id>` and the Atlas read. The landing selector runs this class for any changed finding file (2 s)."""
+
+    def test_every_committed_finding_file_builds_into_the_graph(self):
+        root = atlas.ROOT
+        files = subprocess.check_output(["git", "ls-files", "-z", "--", "disease-models/wwox/research/*.finding.json"], cwd=root, text=True).split("\0")
+        files = [f for f in files if f]
+        if not files:
+            self.skipTest("no committed finding file in this checkout")
+        graph = atlas.graph_at(root, "HEAD")       # raises ValueError with the file name for an invalid field, a bad identity or a duplicate id: the Atlas read would fail the same way
+        nodes = [n for n in graph["nodes"].values() if n["kind"] == "classified finding"]
+        self.assertEqual(len(nodes) + graph["unresolved"].get("finding needs review", 0), len(files))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

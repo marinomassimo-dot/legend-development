@@ -27,6 +27,7 @@ const navigatorMap = (() => {
     [
       'Studies and passages',
       [
+        'classified finding',
         'source locator',
         'paper evidence',
         'paper_registry',
@@ -43,7 +44,10 @@ const navigatorMap = (() => {
         'research need',
         'research strand',
         'investigation',
+        'research topic',
+        'portfolio source',
         'research portfolio',
+        'reviewed correction',
         'discovery_ledger',
         'dismissal_ledger',
         'esperimento',
