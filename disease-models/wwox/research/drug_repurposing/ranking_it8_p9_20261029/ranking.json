@@ -15217,7 +15217,7 @@
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "ff70718974dbf619",
     "T4_needs": "34001ad580d89a15",
-    "T5_pharmacology": "be1496e7d6ce915a",
+    "T5_pharmacology": "8c626cf958b60b56",
     "T6_identity": "b9cf666861d789c0"
    },
    "kind": "mechanism_class",
@@ -17479,7 +17479,7 @@
       "A"
      ],
      "transfer_limits": [
-      "brain concentration of the acid; reason for termination of NCT01501383; caspase selectivity of the acid; paediatric safety"
+      "brain concentration of the acid; reason for termination of NCT01501383 (administrative sponsor decision, no clinical reason stated, per the EU register results page read 2026-12-17); caspase selectivity of the acid; paediatric safety"
      ],
      "window_note": []
     },
@@ -17489,9 +17489,9 @@
      "measured_in_wwox_system": 0,
      "mechanism_only_or_outside_counter": 0,
      "premise_missing": 0,
-     "text": "no WWOX-system result of the compound; what is unknown: brain concentration of the acid; reason for termination of NCT01501383; caspase selectivity of the acid; paediatric safety",
+     "text": "no WWOX-system result of the compound; what is unknown: brain concentration of the acid; reason for termination of NCT01501383 (administrative sponsor decision, no clinical reason stated, per the EU register results page read 2026-12-17); caspase selectiv…",
      "unknown": [
-      "brain concentration of the acid; reason for termination of NCT01501383; caspase selectivity of the acid; paediatric safety"
+      "brain concentration of the acid; reason for termination of NCT01501383 (administrative sponsor decision, no clinical reason stated, per the EU register results page read 2026-12-17); caspase selectivity of the acid; paediatric safety"
      ]
     },
     "W_wwox_evidence": {
@@ -17628,7 +17628,7 @@
       "wwox_null_harm_mixed": 0,
       "wwox_signs": {}
      },
-     "main_limit": "brain concentration of the acid; reason for termination of NCT01501383; caspase selectivity of the acid; paediatric safety | decisive datum: active acid VRT-043198 (CHEMBL4802237) Ki 0.8 nM caspase-1 and PBMC IL-1beta release IC50 470 nM; mouse anticonvulsant data; but edge is protein processing while seed is a transcript",
+     "main_limit": "brain concentration of the acid; reason for termination of NCT01501383 (administrative sponsor decision, no clinical reason stated, per the EU register results page read 2026-12-17); caspase selectivity of the acid; paediatric safety | decisive datum: active acid VRT-043198 (CHEMBL4802237) Ki 0.8 nM caspase-1 and PBMC IL-1beta release IC50 470 nM; mouse anticonvulsant data; but edge is protein processing while seed is a transcript",
      "member": true,
      "next": {
       "feasibility": "high in vitro",
