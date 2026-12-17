@@ -45,6 +45,26 @@ class PublicAtlasTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "revision mismatch"):
                 Atlas(path).pin_local()
 
+    def test_evidence_absence_requires_an_inventory_and_a_missing_card_is_an_error(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp)
+            (path / "fonti").mkdir()
+            (path / "indice.json").write_text('{"revision": "one"}')
+            atlas = Atlas(path)
+            with self.assertRaisesRegex(ValueError, "unavailable"):
+                atlas.evidence("12345678")
+            (path / "indice.json").write_text('{"revision": "one", "evidence_pmids": ["12345678"]}')
+            with self.assertRaisesRegex(ValueError, "unavailable"):
+                atlas.evidence("12345678")
+            self.assertFalse(atlas.evidence("99999999")["indexed"])
+            name = "fonti/PMID12345678-passaggi.json"
+            card = {"revision": "one", "pmid": "12345678", "all_locators": name}
+            (path / "fonti/PMID12345678.json").write_text(json.dumps(card))
+            with self.assertRaisesRegex(ValueError, "Missing locator"):
+                atlas.evidence("12345678")
+            (path / name).write_text(json.dumps(dict(card, locators=[])))
+            self.assertEqual(atlas.evidence("12345678", limit=1)["matching_locators"], 0)
+
     def test_related_findings_provenance_and_shared_material(self):
         graph = {"nodes": {}, "edges": [], "commit": "abc"}
         for k in ("1", "2", "3"):
@@ -63,6 +83,13 @@ class PublicAtlasTest(unittest.TestCase):
         partial = research_context(graph)[1]["x"]
         self.assertIn("available for 1 of 2 findings", related_section(partial))
         self.assertEqual(partial["research_context"]["shared_inputs"], [])
+        self.assertIn("Inputs not declared", related_section(partial))
+        self.assertEqual(partial["research_context"]["findings_without_inputs"], 1)
+        graph["edges"].append(("working-compound:y", "finding:1", "related research", "example", ""))
+        across = research_context(graph)[1]["y"]
+        self.assertEqual(across["research_context"]["shared_inputs"], ["input-a"])
+        self.assertEqual(across["also_used_for"], {"input-a": ["x"]})
+        self.assertIn("also used for x", related_section(across))
         self.assertNotIn("related_findings", brief["x"])
         self.assertEqual(summary["limits"], [{"id": "finding:1", "limits": "One pool"}])
         page = related_section(full["x"])

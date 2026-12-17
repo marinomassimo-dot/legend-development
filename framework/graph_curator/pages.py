@@ -119,6 +119,7 @@ def source_url(node):
 
 
 def evidence_files(out, graph):
+    exported = []
     by_paper = defaultdict(list)
     analyses = defaultdict(list)
     contrasts = defaultdict(list)
@@ -157,6 +158,7 @@ def evidence_files(out, graph):
         ):
             continue
         number = paper["id"].split(":")[1]
+        exported.append(number)
         locators = [
             locate(graph["nodes"][node], source_url(graph["nodes"][node]), publisher_sources.get(node))
             for node in dict.fromkeys(by_paper[paper["id"]])
@@ -194,6 +196,7 @@ def evidence_files(out, graph):
                 "examples": examples,
             },
         )
+    return sorted(exported)
 
 
 def dossier_records(out, db, graph):
@@ -272,13 +275,19 @@ def research_context(graph):
             **{k: d[k] for k in ("epistemic_status", "context", "endpoint", "evidence_scope",
                                  "attribution", "version", "reading_depth", "evidence_sets") if k in d},
         }
-    brief, full = {}, {}
+    # A single finding per compound can still describe the very same samples.
+    uses = defaultdict(set)
+    owners = defaultdict(set)
     for name, items in records.items():
-        inputs = defaultdict(list)
         for fid, item in items.items():
             for key in item.get("evidence_sets", []):
-                inputs[key].append(fid)
-        shared = sorted(key for key, ids in inputs.items() if len(ids) > 1)
+                uses[key].add(fid)
+                owners[key].add(name)
+    brief, full = {}, {}
+    for name, items in records.items():
+        inputs = {key for item in items.values() for key in item.get("evidence_sets", [])}
+        shared = sorted(key for key in inputs if len(uses[key]) > 1 or len(owners[key]) > 1)
+        elsewhere = {key: sorted(owners[key] - {name}) for key in shared if len(owners[key]) > 1}
         # Reuse the reviewed wording. Never shorten a caveat or guess which ones matter.
         limits = [
             {"id": fid, "limits": items[fid]["evidence_scope"]}
@@ -289,13 +298,14 @@ def research_context(graph):
             "map_node": "working-compound:" + name, "finding_count": len(items),
             "findings_with_inputs": sum(bool(item.get("evidence_sets")) for item in items.values()),
             "declared_input_count": len(inputs), "shared_inputs": shared,
+            "findings_without_inputs": sum(not item.get("evidence_sets") for item in items.values()),
             "scope": "Related questions only. Read the full compound card for limits. Findings can reuse samples.",
         }}
-        full[name] = {**brief[name], "related_findings": [items[k] for k in sorted(items)]}
+        full[name] = {**brief[name], "also_used_for": elsewhere, "related_findings": [items[k] for k in sorted(items)]}
     return brief, full
 
 
-def dashboard(out, state, graph, dossier_index, bibliography, history):
+def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_pmids):
     e = html.escape
     goals = {"crisi": "Post-spasm epilepsy", "sviluppo": "Development"}
     compact, full = research_context(graph)
@@ -472,6 +482,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         "sources": state["scopes"],
         "nodes": len(graph["nodes"]),
         "edges": len(graph["edges"]),
+        "evidence_pmids": evidence_pmids,
         "ranking": groups,
         "compounds": names,
     }
@@ -704,10 +715,10 @@ def build(root, out):
             db, root, out, graph, state, public_page=out / "catalogo.html", notes=notes
         )
         dossier_index, bibliography = dossier_records(out, db, graph)
-    evidence_files(out, graph)
+    evidence_pmids = evidence_files(out, graph)
     history = json.loads((data / "rank_history.json").read_bytes())
     publish_history(out, state["revision"], history, write_json)
-    dashboard(out, state, graph, dossier_index, bibliography, history)
+    dashboard(out, state, graph, dossier_index, bibliography, history, evidence_pmids)
     (out / "aggiornamenti.js").write_bytes(
         (Path(__file__).parent / "revision_notice.js").read_bytes()
     )

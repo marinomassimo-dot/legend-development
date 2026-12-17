@@ -40,13 +40,20 @@ def related_section(research):
         parts.append(f'<p>Input identifiers are available for {summary["findings_with_inputs"]} '
                      f'of {summary["finding_count"]} findings. '
                      f'Distinct identifiers recorded here: {summary["declared_input_count"]}.</p>')
+    if summary.get("findings_without_inputs"):
+        parts.append(f'<p>Inputs undeclared for {summary["findings_without_inputs"]} findings. '
+                     'Sample overlap remains unknown for these records.</p>')
     if shared:
-        parts.append('<p><strong>Several findings use the same material.</strong> '
+        parts.append('<p><strong>Several records use the same material.</strong> '
                      + e(", ".join(shared)) + '. Count biological replication separately.</p>')
+    for key, names in research.get("also_used_for", {}).items():
+        parts.append(f'<p>{e(key)} also used for {e(", ".join(names))}.</p>')
     for item in research["related_findings"]:
         parts.append(
             f'<details><summary>{e(item["epistemic_status"])} · {e(item["endpoint"])}</summary>'
-            f'<p>{e(credit_line(item))}</p><p>{e(item["context"])}</p>'
+            f'<p>{e(credit_line(item))}</p>'
+            + ('' if item.get("evidence_sets") else '<p>Inputs not declared.</p>')
+            + f'<p>{e(item["context"])}</p>'
             f'<p>{e(item["finding"])}</p><p><strong>Limits</strong> · {e(item["evidence_scope"])}</p>'
             f'<a href="{e(item["source"])}">Source</a> · '
             f'<a href="../{e(item["record"])}">Map</a></details>'
