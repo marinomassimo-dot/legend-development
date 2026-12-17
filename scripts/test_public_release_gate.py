@@ -1621,6 +1621,43 @@ class ConcentrationCheckTests(unittest.TestCase):
         self.assertEqual(list(root.rglob("*.pyc")), [])
 
 
+class DrugExposureFigureTests(unittest.TestCase):
+    """2026-12-17 (ADV, DRUG-EXPOSURE-FIGURES): a dose, a regimen or a drug plasma/brain level on a generated page is listed for review;
+    in-vitro potency, assay conditions, endogenous values and typographically quoted source text are not."""
+
+    DATA = "disease-models/wwox/research/drug_repurposing"
+
+    def test_the_strings_removed_by_the_cleanup_are_found(self) -> None:
+        for text in ("Total plasma 17 to 106 uM at about 50 mg/kg/day and free brain 0.2 to 1 uM",
+                     "US prescription label: peak plasma 218 ug/mL (about 1.3 mM)", "titrate to serum lithium 0.8 to 1.2 mEq/L",
+                     "a total plasma Cmax of 44.0 ng/mL in the neonatal mouse", "the plasma peak was about 300 micromolar at 5 minutes",
+                     "against a labelled human plasma range of about 280 to 700 uM", "at the single 10 mg/kg i.v. dose reported",
+                     "the printed dose of 100 mg/kg i.p. is flagged", "a dose of 5 mg per day", "20 mg twice daily", "30 mg intravenously"):
+            with self.subTest(text=text):
+                self.assertTrue(GATE.drug_exposure_hits(text), text)
+
+    def test_potency_assay_endogenous_and_quoted_text_are_left_out(self) -> None:
+        for text in ("persistent-current IC50 about 0.6 mM in stably transfected cells", "at the labelled peak plasma level (figure not repeated here) the "
+                     "in-vitro HDAC1/2/8 IC50s (64-93 uM) are exceeded", "the lactate range of 2.4 to 3.3 mmol/L in one individual",
+                     "Homocysteine fell by about half (mean 345 to 179 micromolar)", "no detergent named, 5 percent DMSO", "oocytes, -40 mV, 100 uM glutamate plus 50 uM glycine",
+                     "mice of 24 to 30 grams", "a review puts LDH-effective concentrations at 42 to 500 uM, above total plasma levels at effective doses",
+                     "the label says “plasma 17 to 106 uM at 50 mg/kg/day” and nothing else", "the dose is not repeated here", "ten patients"):
+            with self.subTest(text=text):
+                self.assertEqual(GATE.drug_exposure_hits(text), [], text)
+
+    def test_the_generated_pages_are_listed_for_review_only(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            page, other = root / self.DATA / "view/index.en.html", root / self.DATA / "dossier.md"
+            page.parent.mkdir(parents=True)
+            page.write_text("<p>ok</p>\n<p>at 10 mg/kg i.v. in mice, plasma 5 uM</p>\n", encoding="utf-8")
+            other.write_text("10 mg/kg stays in a research record.\n", encoding="utf-8")
+            findings: list = []
+            GATE.scan_public_concentrations(root, findings)
+            found = [(f.severity, f.code, f.path, f.line) for f in findings if f.code == "DRUG_DOSE_OR_LEVEL_FIGURE"]
+            self.assertEqual(found, [("REVIEW", "DRUG_DOSE_OR_LEVEL_FIGURE", self.DATA + "/view/index.en.html", 2)])
+
+
 class UnpublishableExemptionTests(unittest.TestCase):
     """The scan exemption must key on publishability, not on directory name.
 

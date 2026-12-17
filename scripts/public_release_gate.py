@@ -2424,6 +2424,37 @@ CONCENTRATION_FIGURE = re.compile(
 CONCENTRATION_WORD = re.compile(
     r"(?i:\b(?:(?:low|sub|high)-?)?(?:micro|nano|milli|pico)molar[ei]?\b|µM-type|\bpIC\s?50\b|\bpEC\s?50\b|\bpKi\b)"
 )
+# 2026-12-17 (ADV, after IT's DRUG-EXPOSURE-FIGURES cleanup): the generated view pages carry research prose that can state a dose,
+# a regimen or a drug plasma/serum/brain level. CONCENTRATION_FIGURE above counts every figure and so reads 200 in-vitro potencies;
+# this class names only the two things the repository rule forbids and leaves out in-vitro potency, assay conditions, endogenous
+# values and typographically quoted source text. REVIEW only, like the class above.
+_FIGURE = r"\d[\d.,]*(?:\s?(?:–|-|to)\s?\d[\d.,]*)?"
+_MASS = r"(?:µ|μ|u|m|n|mc)?g"
+_LEVEL_UNIT = (r"(?:(?:µ|μ|u|n|m|p)M\b|(?:µ|μ|u|n|m|p|mc)?g/(?:m[lL]|d[lL]|[lL])\b|mEq/[lL]\b|(?:µ|μ|u|n|m|p)?mol(?:/[lL])?\b|"
+               r"(?i:micromolar|nanomolar|millimolar))")
+DRUG_DOSE = re.compile(
+    rf"(?i:{_FIGURE}\s?{_MASS}\s?/\s?kg\b|{_FIGURE}\s?{_MASS}\s?(?:/|per\s)\s?(?:day|dose)\b|{_FIGURE}\s?{_MASS}\s?(?:once |twice )?daily\b|"
+    rf"{_FIGURE}\s?{_MASS}\s+(?:i\.v\.|i\.p\.|p\.o\.|s\.c\.|intravenous(?:ly)?|intraperitoneal(?:ly)?|orally))")
+DRUG_LEVEL = re.compile(
+    rf"(?i:\b(?:plasma|serum|cmax|total brain|free brain|brain concentration|csf|blood level|trough)\b)[^.;\n]{{0,70}}?{_FIGURE}\s?{_LEVEL_UNIT}")
+_NOT_A_LEVEL = re.compile(r"(?i)IC\s?50|EC\s?50|AC50|\bKi\b|potenc|in[- ]vitro|assay|applied|lactate|homocysteine|methylglyoxal|acetoacetate|endogenous")
+_QUOTED = re.compile(r"“[^”\n]{0,600}”|«[^»\n]{0,600}»")
+
+
+def drug_exposure_hits(text: str) -> list[tuple[int, str]]:
+    """(offset, matched text) of a dose or regimen figure, or a drug plasma/serum/brain level figure, outside typographic quotes."""
+    quoted = [match.span() for match in _QUOTED.finditer(text)]
+    hits = []
+    for rx, guarded in ((DRUG_DOSE, False), (DRUG_LEVEL, True)):
+        for match in rx.finditer(text):
+            if any(low <= match.start() < high for low, high in quoted):
+                continue
+            if guarded and _NOT_A_LEVEL.search(match.group(0)):
+                continue
+            hits.append((match.start(), match.group(0)))
+    return sorted(hits)
+
+
 PUBLIC_DATA_DIR = "disease-models/wwox/research/drug_repurposing"
 ANALYSES_RENDERER = "framework/scripts/repurposing_compound_analyses.py"
 
@@ -2466,6 +2497,24 @@ def scan_public_concentrations(root: Path, findings: list[Finding]) -> None:
             text = visible_text(text)
         for number, line in enumerate(text.split("\n"), 1):
             report(rel, number, line)
+
+    for path in sorted((data / "view").glob("index*.html")):
+        if not in_scope(root, path):
+            continue
+        rel = path.relative_to(root).as_posix()
+        try:
+            text = visible_text(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError) as exc:
+            incomplete(rel, exc)
+            continue
+        hits = drug_exposure_hits(text)
+        if hits:
+            lines = list(dict.fromkeys(text.count("\n", 0, start) + 1 for start, _ in hits))
+            more = f" Also line(s) {', '.join(map(str, lines[1:]))}." if len(lines) > 1 else ""
+            findings.append(Finding(
+                "REVIEW", "DRUG_DOSE_OR_LEVEL_FIGURE", rel, lines[0],
+                f"{len(hits)} dose, regimen or drug plasma/brain-level figure(s) in a generated page, first: {hits[0][1]!r}. "
+                "Not blocked; use qualitative wording (in-vitro potency, endogenous values and quoted source text are not counted)." + more))
 
     register = data / "continuous_compounds/README.md"
     renderer = root / ANALYSES_RENDERER
