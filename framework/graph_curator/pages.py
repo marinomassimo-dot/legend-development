@@ -287,7 +287,8 @@ def research_context(graph):
         brief[name] = {"research_context": {
             **({"limits": limits} if limits else {}),
             "map_node": "working-compound:" + name, "finding_count": len(items),
-            "shared_inputs": shared,
+            "findings_with_inputs": sum(bool(item.get("evidence_sets")) for item in items.values()),
+            "declared_input_count": len(inputs), "shared_inputs": shared,
             "scope": "Related questions only. Read the full compound card for limits. Findings can reuse samples.",
         }}
         full[name] = {**brief[name], "related_findings": [items[k] for k in sorted(items)]}

@@ -34,7 +34,12 @@ def related_section(research):
     e = escape
     parts = ['<section id="related"><h2>Related analyses and limits</h2>',
              '<p>These links describe related research questions. They do not establish an effect on the score.</p>']
-    shared = research["research_context"]["shared_inputs"]
+    summary = research["research_context"]
+    shared = summary["shared_inputs"]
+    if summary.get("findings_with_inputs"):
+        parts.append(f'<p>Input identifiers are available for {summary["findings_with_inputs"]} '
+                     f'of {summary["finding_count"]} findings. '
+                     f'Distinct identifiers recorded here: {summary["declared_input_count"]}.</p>')
     if shared:
         parts.append('<p><strong>Several findings use the same material.</strong> '
                      + e(", ".join(shared)) + '. Count biological replication separately.</p>')

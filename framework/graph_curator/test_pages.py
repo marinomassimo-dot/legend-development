@@ -58,6 +58,11 @@ class PublicAtlasTest(unittest.TestCase):
         brief, full = research_context(graph)
         summary = brief["x"]["research_context"]
         self.assertEqual((summary["finding_count"], summary["shared_inputs"]), (2, ["input-a"]))
+        self.assertEqual((summary["findings_with_inputs"], summary["declared_input_count"]), (2, 1))
+        del graph["nodes"]["finding:2"]["details"]["evidence_sets"]
+        partial = research_context(graph)[1]["x"]
+        self.assertIn("available for 1 of 2 findings", related_section(partial))
+        self.assertEqual(partial["research_context"]["shared_inputs"], [])
         self.assertNotIn("related_findings", brief["x"])
         self.assertEqual(summary["limits"], [{"id": "finding:1", "limits": "One pool"}])
         page = related_section(full["x"])

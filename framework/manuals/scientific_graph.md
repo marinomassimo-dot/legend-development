@@ -71,7 +71,9 @@ The classification supports these optional fields.
 | `evidence_sets` | Up to 32 unique public identifiers for shared inputs. Use lowercase letters, digits and hyphens, starting with a letter or digit, up to 96 characters. Reuse an existing ID when the material matches. |
 | `show_limits` | Set to `true` when the entire reviewed `limits` text should accompany the linked compound in compact summaries and ranking results. |
 
-Open `evidence-set:gse158684-syn1-p17-hippocampus` to see several analyses of the same pools. Inspect the sample lists before counting independent observations. Different identifiers can still overlap. An absent identifier leaves overlap unknown.
+Open `evidence-set:gse158684-syn1-p17-hippocampus` to see several analyses of the same pools. Inspect the sample lists before counting independent observations. Different identifiers can still overlap. An absent identifier leaves overlap unknown. The compound summary reports how many linked findings declare inputs (`findings_with_inputs`) and how many unique identifiers occur among them (`declared_input_count`). Neither counts independent experiments. Follow the `related_findings` IDs on the full card to audit the assignments.
+
+On 17 December 2026 we checked the source notes for the earlier glial, selector and redox analyses. The graph now groups the shared hippocampal nuclei, bulk tissue, cortical libraries and organoids by preparation. This metadata addition leaves the deposited claims and rankings unchanged.
 
 A finding must explicitly link a compound via `related`. The ranking catalogue must resolve to one registered compound through its dossier README. The resulting research links are for navigation only. They never assign a score. Check the full compound card, brief, both goals and scenarios in the new edition. Review any change to a ranking rationale separately. A superseded or withdrawn finding should disappear from active views. Preserve its history in Git.
 

@@ -18,5 +18,8 @@
  "source": "glial_feedback_and_disposition_20261127.md",
  "source_blob": "61e70b0b339ad52e6b6c4f28c24870c6aa724553",
  "line": 46,
- "reading_depth": "dataset_only"
+ "reading_depth": "dataset_only",
+ "evidence_sets": [
+  "gse158684-syn1-p17-hippocampus"
+ ]
 }

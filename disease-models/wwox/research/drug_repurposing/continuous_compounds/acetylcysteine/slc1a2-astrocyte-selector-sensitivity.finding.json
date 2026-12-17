@@ -16,5 +16,8 @@
  "context": "GSE158684, juvenile mouse hippocampus, neuronal Wwox deletion; one pooled nuclear library per genotype; four astrocyte selectors, depth-matched.",
  "endpoint": "Depth-matched mean Slc1a2 CPM and expected 500-UMI detection probability in astrocyte-assigned nuclei, with Slc1a2 excluded from assignment in one selector.",
  "finding": "The higher knockout Slc1a2 mean persists in all four selectors (for example 6,484 to 8,584 CPM after excluding Slc1a2 from assignment) while the detection contrast changes sign across selectors; Slc7a11 falls in every selector.",
- "limits": "One pool per genotype; post hoc selector family; nuclei are not animals. Abundance and detection are not uptake, flux or clearance; the clearance question stays open. No drug response."
+ "limits": "One pool per genotype; post hoc selector family; nuclei are not animals. Abundance and detection are not uptake, flux or clearance; the clearance question stays open. No drug response.",
+ "evidence_sets": [
+  "gse158684-syn1-p17-hippocampus"
+ ]
 }
