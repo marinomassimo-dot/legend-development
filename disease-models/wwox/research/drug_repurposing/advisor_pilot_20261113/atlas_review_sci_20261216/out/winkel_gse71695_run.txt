@@ -1,0 +1,33 @@
+groups {'BMDM_Nrf2+/+_DMSO': 4, 'BMDM_Nrf2+/+_RA839': 4, 'BMDM_Nrf2-/-_DMSO': 4, 'BMDM_Nrf2-/-_RA839': 4, 'BMDM_Nrf2+/+_siControl': 4, 'BMDM_Nrf2+/+_Keap1-1': 4, 'BMDM_Nrf2+/+_Keap1-2': 4}
+P-a WT probe sets |log2FC|>1,p<0.01: 83 genes 58
+P-b KO probe sets: 0 genes 0
+  probe 1418715_at Pank1 KO 0.15 p 0.06277 WT 0.11 p 0.4075
+  probe 1431028_a_at Pank1 KO -0.04 p 0.7308 WT -0.01 p 0.9612
+  probe 1441765_at Pank1 KO 0.30 p 0.1331 WT -0.20 p 0.2138
+  probe 1457110_at Pank1 KO 1.03 p 0.02352 WT 0.20 p 0.2698
+P-c overlap WT∩KO probe sets: 0 []
+sens fc>1.0 p<0.05: WT 110 KO 2 overlap 0
+sens fc>1.0 p<0.001: WT 35 KO 0 overlap 0
+sens fc>0.585 p<0.01: WT 217 KO 4 overlap 0
+P-d residual (same sign, |log2FC|>0.585 in KO, not significant) among WT-passing: 6 of 83 =7.2%
+median KO/WT log2FC ratio among WT-passing: 0.059
+interaction p<0.01 among WT-passing: 58 of 83 ; p<0.05: 67
+P-e KO vs WT DMSO, selected genes (probe: log2FC KO-WT, p):
+   Nfe2l2 1416543_at -9.32 p 1.775e-08
+   Nfe2l2 1457117_at -0.82 p 0.001365
+   Nqo1 1423627_at -4.83 p 1.682e-07
+   Gclm 1418627_at -2.69 p 3.019e-05
+   Gclm 1439050_at -2.31 p 5.407e-05
+   Gclc 1424296_at -1.45 p 0.0006462
+   Gclc 1455959_s_at -1.22 p 0.0008565
+   Hmox1 1448239_at -0.53 p 0.03496
+   Txnrd1 1421529_a_at -1.47 p 0.0003113
+   Txnrd1 1424486_a_at -2.65 p 0.0001949
+   Txnrd1 1424487_x_at -2.41 p 0.0002088
+   Srxn1 1419942_at -2.84 p 6.594e-08
+   Srxn1 1425351_at -2.77 p 9.487e-07
+   Srxn1 1426875_s_at -2.99 p 6.985e-08
+   Srxn1 1451680_at -3.45 p 7.509e-06
+   Keap1 1450746_at -0.18 p 0.1691
+   Keap1 1450747_at -0.15 p 0.2867
+number of probe sets KO vs WT DMSO |log2FC|>1 p<0.01: 885
