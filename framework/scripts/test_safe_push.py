@@ -435,6 +435,74 @@ class SafePushSerialize(unittest.TestCase):
             self.assertEqual(self._remote_main(bare), head, "the regenerated commit, the one gated, is the one published")
             self.assertEqual(len(log.read_text().splitlines()), 2, "one gate run, on the regenerated commit")
 
+    # 2026-12-17 (IT, SAFEPUSH-VIEWFIX): a fake view tool outside the repository. Its three checks say STALE until the file the four regeneration steps write holds "fresh".
+    VIEWTOOL = (
+        "import sys, pathlib\n"
+        "a = sys.argv[1:]\n"
+        "page = pathlib.Path('disease-models/wwox/research/drug_repurposing/view/page.txt')\n"
+        "if a and a[-1] == 'check' or a == ['package', '--check']:\n"
+        "    print('STALE: page differs' if not page.exists() or page.read_text().strip() != 'fresh' else 'fresh')\n"
+        "elif a == ['run']:\n"
+        "    import os\n"
+        "    if os.environ.get('VIEWTOOL_MODE') == 'fail': print('boom'); sys.exit(2)\n"
+        "    page.parent.mkdir(parents=True, exist_ok=True); page.write_text('fresh\\n')\n"
+        "    if os.environ.get('VIEWTOOL_MODE') == 'outside': pathlib.Path('elsewhere.txt').write_text('x\\n')\n"
+        "elif os.environ.get('VIEWTOOL_MODE') == 'still' if False else False: pass\n"
+    )
+
+    def _with_view(self, root: Path, mode: str = "", stale: bool = True) -> dict:
+        tool = root.parent / "viewtool.py"
+        tool.write_text(self.VIEWTOOL, encoding="utf-8")
+        page = root / "disease-models/wwox/research/drug_repurposing/view/page.txt"
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text("old\n" if stale else "fresh\n", encoding="utf-8")
+        subprocess.run(["git", "-C", str(root), "add", "-A"], check=True)
+        subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "view page"], check=True)
+        env = {"LEGEND_SAFE_PUSH_VIEWTOOL": str(tool)}
+        if mode:
+            env["VIEWTOOL_MODE"] = mode
+        return env
+
+    def test_a_view_left_behind_by_the_regeneration_is_regenerated_under_the_lock_and_gated(self) -> None:
+        with TemporaryDirectory() as td:
+            root, bare = self._slow_remote(td)
+            view_env = self._with_view(root)
+            mine = self._commit(root, "mine.txt")
+            log = Path(td) / "gate.log"
+            r = self._run(root, "origin", "main", "--serialize", "--expect-sha", mine, LEGEND_TEST_LOG=str(log), LEGEND_TEST_SLEEP="0", **view_env, **self._with_regen(root, self.REGEN_OK))
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertIn("VIEW REGENERATED under the landing lock", r.stdout)
+            self.assertIn("view regeneration step", r.stdout)
+            head = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+            self.assertEqual(self._remote_main(bare), head, "the commit that holds the regenerated view is the one gated and published")
+            changed = subprocess.run(["git", "-C", str(root), "show", "--name-only", "--format=", "HEAD"], capture_output=True, text=True).stdout.split()
+            self.assertEqual(changed, ["disease-models/wwox/research/drug_repurposing/view/page.txt"], "exactly the regenerated file")
+
+    def test_a_current_view_is_not_regenerated_and_adds_no_commit(self) -> None:
+        with TemporaryDirectory() as td:
+            root, bare = self._slow_remote(td)
+            view_env = self._with_view(root, stale=False)
+            mine = self._commit(root, "mine.txt")
+            r = self._run(root, "origin", "main", "--serialize", "--expect-sha", mine, LEGEND_TEST_LOG=str(Path(td) / "g.log"), LEGEND_TEST_SLEEP="0", **view_env, **self._with_regen(root, self.REGEN_OK))
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertNotIn("VIEW REGENERATED", r.stdout)
+            self.assertNotIn("view regeneration step", r.stdout)
+
+    def test_a_failing_view_regeneration_refuses_with_the_commands_and_leaves_the_tree_as_it_was(self) -> None:
+        for mode, said in (("fail", "exited 2"), ("outside", "not the view's")):
+            with self.subTest(mode=mode), TemporaryDirectory() as td:
+                root, bare = self._slow_remote(td)
+                view_env = self._with_view(root, mode)
+                before = self._remote_main(bare)
+                mine = self._commit(root, "mine.txt")
+                r = self._run(root, "origin", "main", "--serialize", "--expect-sha", mine, LEGEND_TEST_SLEEP="0", **view_env, **self._with_regen(root, self.REGEN_OK))
+                self.assertEqual(r.returncode, 1, r.stdout)
+                self.assertIn(said, r.stderr)
+                self.assertIn("repurposing_view.py run", r.stderr)
+                self.assertIn("Nothing was gated or pushed", r.stderr)
+                self.assertEqual(self._remote_main(bare), before)
+                self.assertEqual(subprocess.run(["git", "-C", str(root), "status", "--porcelain"], capture_output=True, text=True).stdout.strip(), "")
+
     def test_a_failing_regeneration_gates_and_pushes_nothing(self) -> None:
         with TemporaryDirectory() as td:
             root, bare = self._slow_remote(td)
