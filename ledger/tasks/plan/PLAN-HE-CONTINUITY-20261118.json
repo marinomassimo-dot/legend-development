@@ -2211,15 +2211,12 @@
     },
     {
      "step": "2026-12-17 follow-up: harness scout W51 triage when governance/candidates/HARNESS-SCOUT-2026-W51.md appears; weekly branch hygiene (last 2026-12-10); CI of the newest main push (any red is new); one concentration point per recall day until ADV says stop",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "HE-RECALL 2026-12-16; ADV directive 2026-12-14 (one point per day)",
      "accepted_at": "2026-12-16T00:55:55Z",
-     "blocker": "scout W51 report not yet generated; branch hygiene due about 2026-12-17; CI gate run on the newest main push in progress",
-     "unblock_when": {
-      "date": "2026-12-17"
-     },
-     "updated_at": "2026-12-16T00:55:55Z"
+     "updated_at": "2026-12-17T03:21:10Z",
+     "evidence": "2026-12-17: concentration point 10/4 landed (536bb05ad); branch hygiene run (79 LAND_OVERDUE, 102 DELETE_READY, none HE; nothing deleted, Codex paused); scout W51 triaged and landed (253b75310; GitHub leg 403 rate limit not worked around); CI gates #4007, #4008, #4013, #4014 success"
     },
     {
      "step": "Switch CARD_RECEIPT_DEPTH in legend_lint.py from WARN_BUT_PROCEED to a failure once ADV reports that IT's relinking (TO-it-ATLAS-REVIEW-ORDER2-20261217) has landed and the list is empty",
@@ -2229,6 +2226,18 @@
      "accepted_at": "2026-12-17T00:32:55Z",
      "updated_at": "2026-12-17T01:33:48Z",
      "evidence": "ADV 2026-12-17: IT order 2 landed (435884733), list empty; severity switched to BLOCK_BATCH_COMMIT with positive and negative tests, landed on main"
+    },
+    {
+     "step": "2026-12-18 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new); ADV answer on the scout GitHub-leg access (web-search only or an authenticated read-only route); next weekly branch hygiene about 2026-12-24",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "HE recall 2026-12-17",
+     "accepted_at": "2026-12-17T03:21:10Z",
+     "blocker": "next recall day; waits for the calendar",
+     "unblock_when": {
+      "date": "2026-12-18"
+     },
+     "updated_at": "2026-12-17T03:21:10Z"
     }
    ]
   }
@@ -3953,6 +3962,13 @@
    "at": "2026-12-17T00:32:55Z",
    "source": "ADV message 2026-12-17 (LINT-RECEIPT-DEPTH follow-up)",
    "step_sha256": "a6b12941cd9b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T03:21:10Z",
+   "source": "HE recall 2026-12-17",
+   "step_sha256": "6b4abb29f96e",
    "reopened_block": false,
    "authorised_by": null
   }
