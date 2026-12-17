@@ -93,7 +93,7 @@
       },
       "measured_result_note": "GFAP-positive cells per square millimetre about 470 against 255 (PND 5), 620 against 330, 1100 against 540, 1570 against 850: a roughly constant half from the first age measured; Iba1-positive cells not significantly different at PND 5 (about 50 against 43) and lower at PND 10, 15 and 21 (about 0.7, 0.6 and 0.6 of wild type); GFAP western significantly lower only at PND 15; Iba1 western already lower at PND 5, and the two assays for Iba1 disagree in size at PND 10; no seizure is measured in this paper, which cites earlier work for sound-evoked seizures after PND 16; counts from a cortical subarea containing white matter; at least three males per genotype; t-test at each age with no multiplicity correction reported.",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
-      "receipt": "FTR-20261019-31340538-01"
+      "receipt": "FTR-20260806-31340538-01 (complete read; text locators entries[4], [7]); FTR-20261029-31340538-01 (partial re-read: Figure 5A-E opened at native size, source of the cell counts); FTR-20261019-31340538-01 (partial re-read, Figures 3 to 6 captions only)"
     },
     {
       "id": "DA-J01-005",
@@ -113,7 +113,7 @@
       },
       "measured_result_note": "About 5 in wild type, about 44 in knockout, about 5 treated; the same treatment also removes seizures and restores survival, so the fall in GFAP does not say that seizures or neuronal signalling were the route; the S7 panels cannot be read across one another.",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
-      "receipt": "FTR-20261019-42422765-01"
+      "receipt": "FTR-20260814-42422765-06 (complete read; Supplementary Figure S8 panel I); FTR-20260810-42422765-05 (first visual read of S6 to S8, partial); FTR-20261019-42422765-01 (partial re-read, supplementary captions only)"
     },
     {
       "id": "DA-J01-006",

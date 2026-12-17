@@ -253,7 +253,9 @@ class RolesKeepTheirContextInTheRealRows(unittest.TestCase):
         v19 = self.row("generation_it41_20261109/compound_view.tsv", "item_id", "V19")
         self.assertIn("myeloid-cell data only", v19["name_full"])
         self.assertIn("catalogue id not reconciled", v19["name_full"])               # recognised by name, not reconciled with the paper's structure
-        self.assertIn("a comparator for a survivor set, not a probe", v19["counter"])
+        self.assertIn("it is a comparator, and the two genes that responded only without NRF2 are a candidate NRF2-independent set, not a rate", v19["counter"])   # ATLAS-REVIEW 2026-12-17: replaces "a comparator for a survivor set, not a probe"
+        self.assertIn("none of the 105 wild-type probe sets persisted", v19["counter"])
+        self.assertNotIn("2 of 105 probe sets persisted", v19["counter"])
 
 
 if __name__ == "__main__": unittest.main(verbosity=2)

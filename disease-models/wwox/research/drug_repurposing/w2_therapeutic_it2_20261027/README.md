@@ -170,3 +170,5 @@ gabazine, an NKCC1 knockdown arm; discriminating result a depolarised E_GABA tha
 3. The statement that DL-MECH-002 corroborates the node but not the sign (depends on the unknown GRIN2A variant class in the cohort; check the full text of PMID 42190144 once a lawful copy is held).
 4. The F02 precision point on `PMID42422765` entries 6, 7, 43.
 5. ChEMBL identity statements (bumetanide NKCC2-only curated mechanism; memantine no curated mechanism) as of release 37.
+
+**Dated correction, 2026-12-17 (IT, ADV order ATLAS-REVIEW ORDER2; SCI Finding 2).** Rows DA-W2-010 and DA-W2-011 of card F02 cited `FTR-20261019-42422765-01` under the label complete_fulltext_read; that event is a partial re-read (figures and supplementary captions only). The `receipt` field in `build_cards.py`, `cards/F02*` and `join/cards.json` now names the complete earlier event `FTR-20260814-42422765-06`, where the cited Fig 6E and 6F content is in the manifest locators, and keeps the partial re-read as a labelled mention. Wording, readings and the reading_depth label are unchanged. Old and new strings: `atlas_review_it_20261217/receipt_bindings_correction_20261217.tsv`.

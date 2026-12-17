@@ -838,6 +838,15 @@
      "accepted_at": "2026-12-17T00:03:55Z",
      "evidence": "A, B, C applied; D held for SCI; E README marker only; before/after INV-07 record in atlas_review_it_20261217; reader suites OK",
      "updated_at": "2026-12-17T00:07:48Z"
+    },
+    {
+     "step": "ADV ATLAS-REVIEW ORDER2 2026-12-17: (1) reword V19 counter, N02, SCI48 README (0 of 105, different units), regenerate nine view pages, row diff before landing; (2) four receipt-binding dated corrections per SCI plan, adv281/adv282 dated notes, ledger never hand-edited",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17, TO-it-ATLAS-REVIEW-ORDER2-20261217.md",
+     "accepted_at": "2026-12-17T00:26:31Z",
+     "evidence": "items 1 and 2 applied; V19/N02 wording, 3 translations, ten pages, receipts of four assertions, check_cards rule; see atlas_review_it_20261217/RESULT.md",
+     "updated_at": "2026-12-17T01:16:04Z"
     }
    ]
   }
@@ -1484,6 +1493,13 @@
    "at": "2026-12-17T00:03:55Z",
    "source": "ADV message 2026-12-17, TO-it-ATLAS-REVIEW-ORDER-20261217.md",
    "step_sha256": "e8fc70695749",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T00:26:31Z",
+   "source": "ADV message 2026-12-17, TO-it-ATLAS-REVIEW-ORDER2-20261217.md",
+   "step_sha256": "ed735766e75a",
    "reopened_block": false,
    "authorised_by": null
   }
