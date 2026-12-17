@@ -1,7 +1,7 @@
 {
   "id": "scn1a-slc7a11-seizure-state",
   "source": "NOTE_ADV_SCN1A_SEIZURE_STATE_20261217.md",
-  "source_blob": "534bee85e358f51a7c202cfb2e029769df11890c",
+  "source_blob": "d78080d0f77a6f6e8a6e2c0fad6dbfdf4d8bd2f0",
   "line": 25,
   "topics": [
     "Slc7a11",
@@ -16,10 +16,10 @@
   "context": "GSE112627, postnatal day 24 hippocampus of Scn1a heterozygous F1 mice, bulk RNA. Same genotype, recorded seizures (3 pooled libraries, 3-4 mice each) versus none observed (2 pooled libraries, 12-16 mice each). Not a WWOX model.",
   "endpoint": "Slc7a11 ordering in deposited normalised counts and raw-derived CPM. Mean log2(normalised count + 1) contrasts with two-sided Welch tests.",
   "finding": "All three recent-seizure pools had lower Slc7a11 than either pool with no seizures observed on both scales (62.40–77.41 vs 86.34–95.20 CPM). This ordering is exploratory. The mean log2 difference was -0.335 (P = 0.069). Against wild type the seizure group differed by -0.158 (P = 0.142), missing the prespecified criterion, and all mutant libraries together by -0.024.",
-  "limits": "Both normalisations and all contrasts reuse the same libraries. One evidence origin. Small, unequal pools and possible severity selection. Recorded seizures do not measure injury. Bulk tissue, different model. No causal, WWOX-specific or treatment inference. Revisit with independent samples linked to seizure timing and monitoring coverage.",
+  "limits": "Both normalisations and all contrasts reuse the same libraries. One evidence origin. Small, unequal pools and possible severity selection. Recorded seizures do not measure injury. Bulk tissue, different model. No causal, WWOX-specific or treatment inference. Companion astrocyte genes move in the same libraries (homeostatic transporters down, reactive markers up), so a ratio depends on its denominator and a shared reactive-astrocyte state is not excluded. Revisit with independent samples linked to seizure timing and monitoring coverage.",
   "evidence_sets": [
     "gse112627-scn1a-f1-p24-hippocampus"
   ],
   "show_limits": true,
-  "version": "2026-12-17.2"
+  "version": "2026-12-17.3"
 }
