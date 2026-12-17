@@ -42,12 +42,12 @@ Use one local JSON manifest per contrast. Paths resolve from its directory. This
 - **Sequences**. Use sense spliced nuclear cDNA FASTA with Ensembl-style headers such as `>TX.1 gene:G.1 gene_symbol:X transcript_biotype:protein_coding`. Use a single full-length protein FASTA per product with its accession as the first token or a UniProt header. Keep sequence versions and hashes in the analysis record. Optionally add `cds_starts` mapping transcript IDs to curated 1-based start positions with `cds_source`. Otherwise the script searches all three sense frames and marks predicted starts. Segments are optional ordered, non-overlapping 1-based inclusive amino acid ranges. Require meaningful functional regions. Omit them for exact-only analysis.
 - **Assignment**. Use optional `resolved` lists of transcript IDs only with a documented `assignment_source` for this assay. Estimates from short-read allocation alone are insufficient. With `read_length`, count positions whose unambiguous sequence is absent from every model of this gene outside the tested group. Zero raises an alert for an expressed group member. This within-gene test says nothing about observed coverage, other loci, paired fragments, sequencing errors or actual support for a junction. Repeat with plausible lengths.
 
-From the skill directory, with inputs supplied locally, run
+From the repository root, with inputs supplied locally, run
 
-    python3 -B scripts/isoforms.py assay.json
-    python3 -B scripts/isoforms.py assay.json --view transcripts
-    python3 -B scripts/isoforms.py assay.json --view units
-    python3 -B scripts/direction.py --context ctx --genes SIGIRR --isoforms assay.json
+    python3 -B .claude/skills/legend-gene-compass/scripts/isoforms.py assay.json
+    python3 -B .claude/skills/legend-gene-compass/scripts/isoforms.py assay.json --view transcripts
+    python3 -B .claude/skills/legend-gene-compass/scripts/isoforms.py assay.json --view units
+    python3 -B .claude/skills/legend-gene-compass/scripts/direction.py --context ctx --genes SIGIRR --isoforms assay.json
 
 Use `--isoforms` on each applicable entry point. The assay must match the reported context and contrast.
 
