@@ -533,9 +533,9 @@
       "unknown": "E_GABA in Wwox-deficient neurons; human CSF bumetanide.",
       "context": "Gramicidin perforated-patch E_GABA in Wwox-deficient slices or neurons (card F03 next measurement; PROPOSED).",
       "old_decision": "Card F03 prediction: if GABA is depolarising, bumetanide 'at a brain-relevant exposure' lowers burst frequency; brain exposure listed as an unknown (cns_exposure UNKNOWN).",
-      "new_decision": "CHANGED (feasibility of the in-vivo arm), worded to what the abstracts support. The brain-exposure unknown is partly closed from primary mouse pharmacokinetics (brain:plasma about 0.015 to 0.02; at the single intravenous dose reported, 10 mg/kg, far above the human diuretic range, modelled free brain concentrations were in the NKCC1-inhibitory range; diuretic-range doses do not reach neuronal NKCC1-inhibitory concentrations), so a systemic arm is interpretable only if the free brain concentration is measured; without it a systemic negative cannot be read against the premise. The premise measurement (E_GABA) is unaffected and is done ex vivo with the compound in the bath, where the NKCC1 IC50 range (1.5 to 2.5 uM) is the exposure target and the renal-selective potency is irrelevant. The neonatal maturation of the blood-brain barrier and efflux in the Wwox-null model is not addressed by these sources.",
+      "new_decision": "CHANGED (feasibility of the in-vivo arm), worded to what the abstracts support. The brain-exposure unknown is partly closed from primary mouse pharmacokinetics (brain:plasma about 0.015 to 0.02; at the single intravenous dose reported (dose not repeated here), far above the human diuretic range, modelled free brain concentrations were in the NKCC1-inhibitory range; diuretic-range doses do not reach neuronal NKCC1-inhibitory concentrations), so a systemic arm is interpretable only if the free brain concentration is measured; without it a systemic negative cannot be read against the premise. The premise measurement (E_GABA) is unaffected and is done ex vivo with the compound in the bath, where the NKCC1 IC50 range (1.5 to 2.5 uM) is the exposure target and the renal-selective potency is irrelevant. The neonatal maturation of the blood-brain barrier and efflux in the Wwox-null model is not addressed by these sources.",
       "decision_status": "changed",
-      "changed_datum": "PMID 25449033 brain:plasma ratio about 0.015-0.02; PMID 33279441 modelled free brain concentration in the NKCC1-inhibitory range at the single 10 mg/kg i.v. dose reported (abstracts); GtoPdb NKCC1 pIC50 5.60 versus NKCC2 6.48",
+      "changed_datum": "PMID 25449033 brain:plasma ratio about 0.015-0.02; PMID 33279441 modelled free brain concentration in the NKCC1-inhibitory range at the single intravenous dose reported (dose not repeated here) (abstracts); GtoPdb NKCC1 pIC50 5.60 versus NKCC2 6.48",
       "literature": [
         {
           "pmid": "25449033",
@@ -548,7 +548,7 @@
           "pmid": "33279441",
           "doi": "10.1016/j.yebeh.2020.107616",
           "level": "abstract_only",
-          "point": "free brain concentration in the NKCC1-inhibitory range at the single 10 mg/kg i.v. dose reported in mice",
+          "point": "free brain concentration in the NKCC1-inhibitory range at the single intravenous dose reported (dose not repeated here) in mice",
           "quote": "With the systemic doses (10 mg/kg i.v.) used, free brain concentrations of bumetanide and torasemide were in the NKCC1-inhibitory concentration range"
         },
         {

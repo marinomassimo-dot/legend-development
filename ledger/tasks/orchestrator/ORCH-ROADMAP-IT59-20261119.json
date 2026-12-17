@@ -856,6 +856,15 @@
      "accepted_at": "2026-12-17T01:37:32Z",
      "evidence": "dose/exposure figures replaced at origin and copies, ranking, cards, pages regenerated; correction table in atlas_review_it_20261217; suites rc 0",
      "updated_at": "2026-12-17T02:05:48Z"
+    },
+    {
+     "step": "ADV follow-up to DRUG-EXPOSURE-FIGURES 2026-12-17: three leftovers in pharmacological_qualification_it8_p3 (cases.json 536/538, README 52/60, comparison.tsv 10 mg/kg prose): qualitative wording, dated line, hashes",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17",
+     "accepted_at": "2026-12-17T02:16:44Z",
+     "evidence": "three leftovers fixed: cases.json 536/538/551, comparison.tsv row 9, package README, p4a README; dated line; table row; checks ok",
+     "updated_at": "2026-12-17T02:21:44Z"
     }
    ]
   }
@@ -1516,6 +1525,13 @@
    "at": "2026-12-17T01:37:32Z",
    "source": "ADV message 2026-12-17, TO-it-DRUG-EXPOSURE-FIGURES-20261217.md",
    "step_sha256": "d98398b4db97",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T02:16:44Z",
+   "source": "ADV message 2026-12-17",
+   "step_sha256": "212b82e0fbd8",
    "reopened_block": false,
    "authorised_by": null
   }
