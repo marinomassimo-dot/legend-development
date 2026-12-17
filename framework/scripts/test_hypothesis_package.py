@@ -292,6 +292,40 @@ class Reader(unittest.TestCase):
         self.assertEqual([r["prop_id"] for r in rows["C-K1"]["decisive_cited"]],
                          [f"D{i:02}" for i in range(1, 12)] + ["D21"])
 
+    def test_current_measurement_wording_is_scoped_and_traced(self):
+        packages = hp.load_all()
+        result = hp.comparison_for(packages, "INV-08")
+        rows = {r["key"]: r for r in result["rows"]}
+        k6 = rows["C-K6"]
+        self.assertIn("comparator", k6["row"]["compound_or_probe"])
+        self.assertIn("two genes", k6["row"]["documented_action_and_limits"])
+        self.assertEqual(set(k6["correction_refs"]), {"cmp:C-K6", "meas:M-K4"})
+        self.assertEqual(set(rows["C-K2"]["correction_refs"]), {"meas:M-K4"})
+        self.assertFalse(rows["C-K1"]["correction_refs"])
+        self.assertNotIn("2 of 105", str(result))
+        self.assertIn("comparison_corrections.tsv", hp._brief_cmp(result))
+        with self.assertRaisesRegex(hp.PackageError, "stale comparison correction"):
+            hp._apply_corrections(packages, hp.MANIFEST.with_name("comparison_corrections.tsv"))
+
+    def test_supersession_cycle_cannot_remove_all_evidence(self):
+        pkgs = [dict(name=n, inv_id="INV", role="pharmacological_comparison", state="OK",
+                     dec={"D01": {}}, refs={"dec:D01": n}) for n in "ABC"]
+        with tempfile.TemporaryDirectory() as t:
+            path = Path(t) / "comparison_supersessions.tsv"
+            path.write_text("package\tprop_id\treplacement_package\treason\n"
+                            "A\tD01\tB\tchange\nB\tD01\tC\tchange\nC\tD01\tA\tchange\n")
+            with self.assertRaisesRegex(hp.PackageError, "circular supersession"):
+                hp._apply_supersessions(pkgs, path)
+
+    def test_padded_proposition_cannot_shadow_an_id(self):
+        with tempfile.TemporaryDirectory() as t:
+            out = Path(t) / "engine"
+            out.mkdir()
+            (out / "comparison.tsv").write_text("row_id\tname\nA\t1\n")
+            (out / "decisive.tsv").write_text("prop_id\tstatement\nD01\tx\nD01 \ty\n")
+            with self.assertRaisesRegex(hp.PackageError, "padded identifier"):
+                hp.load_comparison(Path(t))
+
     def test_only_unique_scoped_deterministic_proposition_ids_resolve(self):
         pkg = {"dec": {"D01": {}, "D02": {}}, "id_map": {
             "D01": {"source_prop_id": "A3D04", "source_table": "a3"},

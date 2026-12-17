@@ -32,7 +32,10 @@ linked by the manifest's inv_id). Every returned row carries `source_ref` (repo-
 
 In comparison packages with id_map.tsv, source_locator_depth supplies the producer IDs.
 Ambiguous ranges and prose remain visible. comparison_supersessions.tsv beside the manifest
-records package-scoped corrections. The original comparison text remains an archival quotation.
+records package-scoped corrections. load_comparison reads the archive as delivered.
+load_all applies reviewed wording in comparison_corrections.tsv beside the manifest.
+Each replacement must match the archived cell and a registered supersession. The original
+text remains at its source locator and in the correction record.
 Only decisive_cited is the list of active cited propositions.
 
 Unresolved tokens are classified by simple rules, never by meaning: AGE (P13), CARD_ID (a card file with that prefix),
@@ -242,8 +245,8 @@ def load_comparison(pkg: Path) -> dict:
                 continue
             for row, ref in _tsv_lined(path):
                 key = row[field] if field else row[next(iter(row))].split(" (")[0].strip()
-                if not key or key in dest:
-                    raise PackageError(f"{ref}: empty or duplicate {tag} key {key!r}")
+                if not key or key.strip() != key or key in dest:
+                    raise PackageError(f"{ref}: empty or duplicate {tag} key or padded identifier {key!r}")
                 dest[key] = row
                 refs[f"{tag}:{key}"] = ref
         if (out / "id_map.tsv").is_file():
@@ -335,6 +338,9 @@ def load_all(manifest: Path = MANIFEST) -> list[dict]:
     revisions = Path(manifest).with_name("comparison_supersessions.tsv")
     if revisions.is_file():
         _apply_supersessions(out, revisions)
+    corrections = Path(manifest).with_name("comparison_corrections.tsv")
+    if corrections.is_file():
+        _apply_corrections(out, corrections)
     return out
 
 
@@ -346,6 +352,9 @@ def _apply_supersessions(packages, path):
             if p["name"] in index:
                 raise PackageError(f"duplicate comparison package {p['name']}")
             index[p["name"]] = p
+    # The successor is a package, not an asserted one-to-one proposition match.
+    # Require an acyclic chain so an archived package cannot revive its successor.
+    successors = {}
     for change, ref in _tsv_lined(path):
         old = index.get(change["package"])
         new = index.get(change["replacement_package"])
@@ -353,9 +362,40 @@ def _apply_supersessions(packages, path):
         if (not old or not new or old is new or old["inv_id"] != new["inv_id"]
                 or prop not in old["dec"] or prop in old.get("retired", {}) or not change["reason"]):
             raise PackageError(f"{ref}: invalid or ambiguous supersession")
+        todo, seen = [new["name"]], set()
+        while todo:
+            name = todo.pop()
+            if name == old["name"]:
+                raise PackageError(f"{ref}: circular supersession")
+            if name not in seen:
+                seen.add(name)
+                todo.extend(successors.get(name, ()))
+        successors.setdefault(old["name"], set()).add(new["name"])
         old.setdefault("retired", {})[prop] = {
             **change, "ref": ref, "archived_ref": old["refs"]["dec:" + prop],
             "replacement_state": new["state"]}
+
+
+def _apply_corrections(packages, path):
+    """Project reviewed text without changing identifiers, evidence or citation links."""
+    editable = {"cmp": {"compound_or_probe", "documented_action_and_limits", "outcome_unresolved"},
+                "meas": {"measurement", "why_no_literature_can_substitute"}}
+    index = {p["name"]: p for p in packages if p["role"] == "pharmacological_comparison"}
+    seen = set()
+    for c, ref in _tsv_lined(path):
+        pkg = index.get(c["package"], {})
+        target, field = c["target"], c["field"]
+        tag, _, key = target.partition(":")
+        row = pkg.get(tag, {}).get(key) if tag in editable else None
+        change = pkg.get("retired", {}).get(c["prop_id"])
+        cell = (c["package"], target, field)
+        if (not change or change["replacement_state"] != "OK" or not row
+                or field not in editable[tag] or row.get(field) != c["archived"]
+                or not c["current"].strip() or c["archived"] == c["current"] or cell in seen):
+            raise PackageError(f"{ref}: missing, ambiguous or stale comparison correction")
+        seen.add(cell)
+        row[field] = c["current"]
+        pkg.setdefault("corrections", {}).setdefault(target, {})[field] = ref
 
 
 def alt_columns(pkg: dict) -> dict[str, str]:
@@ -598,6 +638,9 @@ def comparison_for(pkgs: list[dict], inv_id: str) -> dict:
             out.append({"key": k, "package": pkg["dir"].parent.name, "kind": "pharmacological_comparison", "gene_arc": False,
                         "row": r, "new_measurements": meas, "decisive_cited": [pkg["dec"][t] for t in d_hit],
                         "broken_decisive_refs": d_miss, "unresolved_locator_parts": unresolved,
+                        "correction_refs": {target: pkg["corrections"][target]
+                                            for target in [f"cmp:{k}", *(f"meas:{m['meas_id']}" for m in meas)]
+                                            if target in pkg.get("corrections", {})},
                         "supersessions": [retired[t] for t in cited if t in retired],
                         "source_mappings": [pkg["id_map"][t] for t in d_hit if t in pkg.get("id_map", {})],
                         "qualifier_cells": {c: r[c] for c in r if c.startswith("compound_or_probe") or c.endswith("_limits") or c.startswith("conditions") or c.startswith("outcome_")},
@@ -709,6 +752,8 @@ def _brief_cmp(rec: dict) -> str:
         L.append(f"  {r['key']} [{r['package']}] measurements={','.join(m['meas_id'] for m in r['new_measurements']) or '-'} decisive={','.join(d['prop_id'] + ''.join(f"[{v}]" for v in prop_facets(d).values() if v != UNCLASSIFIED) for d in r['decisive_cited']) or '-'} broken={','.join(r['broken_decisive_refs']) or '-'} ref={r['source_refs']['cmp:' + r['key']]}")
         for change in r["supersessions"]:
             L.append(f"    {change['prop_id']} superseded by {change['replacement_package']} ({change['replacement_state']}). {change['reason']}")
+        for target, refs in r["correction_refs"].items():
+            L.append(f"    Corrected {target} wording: " + ", ".join(refs.values()))
         if r["unresolved_locator_parts"]:
             L.append("    Without a unique proposition link: " + "; ".join(r["unresolved_locator_parts"]))
     return "\n".join(L)

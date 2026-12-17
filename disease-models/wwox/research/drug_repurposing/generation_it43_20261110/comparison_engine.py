@@ -105,7 +105,9 @@ def comparable(a: dict, b: dict) -> tuple[bool, str]:
 
 def derive(items: list[dict], pkg: dict, tag: str = "") -> list[dict]:
     """items: compound_view rows (item_id, name_full, kind...); pkg: a loaded pharmacological_comparison package (hp.load_comparison)."""
-    dec, cmp_, meas = pkg["dec"], pkg["cmp"], pkg["meas"]; out = []
+    # load_all retains retired propositions for historical lookup only.
+    dec = {key: p for key, p in pkg["dec"].items() if key not in pkg.get("retired", {})}
+    cmp_, meas = pkg["cmp"], pkg["meas"]; out = []
     universe = [n for i in items for n in names_of(i["name_full"])] + ["CP-465,022", "cyclothiazide", "TCN-201", "CP-101,606"]
     for it in items:
         for nm in names_of(it["name_full"]):
