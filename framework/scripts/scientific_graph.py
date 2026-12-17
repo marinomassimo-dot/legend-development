@@ -514,6 +514,15 @@ def brief_rows(graph):
         elif n["kind"] == "intervention card":
             result.update(label=n["label"])
             result.update({k: d[k] for k in ("directional_summary", "assessment", "limits", "input_sha256") if k in d})
+        elif n["kind"] in ("disease assertions", "drug assertions"):
+            # A change in the measurement or its provenance need not change its direction.
+            raw = json.dumps(d, ensure_ascii=False, sort_keys=True, allow_nan=False).encode()
+            result.update(label=n["label"], assertion_sha256=hashlib.sha256(raw).hexdigest())
+            result.update({k: d[k] for k in ("shared_origin", "receipt", "receipt_reference",
+                          "evidence_scope", "reading_depth", "epistemic_status", "endpoint") if k in d})
+            for field in ("note", "measured_result_note"):
+                if d.get(field):
+                    result[field] = short(d[field], 270)
         elif n["kind"] == "classified finding":
             result.update({k: d[k] for k in ("attribution", "version", "evidence_sets") if k in d})
             result.update(label=n["label"], limits=d["evidence_scope"], context=d["context"],

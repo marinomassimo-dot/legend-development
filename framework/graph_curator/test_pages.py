@@ -28,7 +28,10 @@ class PublicAtlasTest(unittest.TestCase):
             directional_summary="UNRESOLVED", limits=["sample"], input_sha256="hash")), "r")
         self.assertEqual((card["directional_summary"], card["limits"]), ("UNRESOLVED", ["sample"]))
         row = map_record(dict(base, kind="disease assertions", details=dict(
-            source="study", locator="Table 1")), "r")
+            source="study", locator="Table 1", shared_origin="pool-A",
+            receipt="read-1", measured_result_note="No comparator")), "r")
+        self.assertEqual((row["shared_origin"], row["receipt"], row["measured_result_note"]),
+                         ("pool-A", "read-1", "No comparator"))
         self.assertEqual((row["assertion_source"], row["assertion_locator"]), ("study", "Table 1"))
         self.assertTrue(row["source"].endswith("/test.card.json"))
 

@@ -176,6 +176,19 @@ class ScientistGraphTest(unittest.TestCase):
         self.assertEqual(list(src.assertion_locators(short + " entries 5 to 9")), [])
         self.assertEqual(list(src.assertion_locators(short + " Fig. 3 [9]")), [])
 
+    def test_assertion_revision_visible_even_beyond_the_excerpt(self):
+        def read(note):
+            graph = src.Graph()
+            value = {"input": {"drug_assertions": [{"id": "T", "direction": "unknown",
+                     "measured_result_note": "long " * 70 + note, "shared_origin": "pooled"}]}}
+            src.card(graph, "x.card.json", json.dumps(value))
+            graph.finish()
+            return json.loads(dict(atlas.brief_rows(dict(nodes=graph.nodes, edges=graph.edges)))["card:x:T"])
+        a, b = read("earlier"), read("later")
+        self.assertEqual(a["shared_origin"], "pooled")
+        self.assertEqual(a["measured_result_note"], b["measured_result_note"])
+        self.assertNotEqual(a["assertion_sha256"], b["assertion_sha256"])
+
     def test_negative_and_context_travel_with_assertions(self):
         g = src.Graph()
         obj = {"input": {"candidate": {"name": "example"}, "evidence_against": ["competing explanation"],

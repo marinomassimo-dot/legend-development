@@ -69,6 +69,10 @@ def record(node, revision):
         for key in ("source", "locator"):
             if details.get(key):
                 result["assertion_" + key] = details[key]
+        for key in ("measured_result_note", "note", "shared_origin", "receipt", "receipt_reference",
+                    "evidence_label", "sign_vs_contrast", "compound_tested"):
+            if key in details:
+                result[key] = details[key]
     evidence = result.get("decision_evidence", {})
     exact = evidence.get("source", {})
     if exact.get("locator"):
