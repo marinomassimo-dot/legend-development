@@ -187,7 +187,7 @@ needs and pathways, next experiment or useful control, what could change its pos
   lower viability of human neurons with recombinant WWOX (preprint). G1 rests on one row (high-dose survival, n=30 vs 10, `audit_repair_not_rejudged`):
   adjudicate that audit repair before any claim-level use. A null beside the favourable rows lowers the group by one step.
 * **Ethosuximide (G2b):** a drug-by-genotype test with an informative (not floor-limited) wild-type arm; a T-type measurement in the model (none
-  exists; ChEMBL potency is above 5 mM or 600 uM with no target, against a labelled plasma range of about 283 to 708 uM); the one outside-WWOX harm row
+  exists; ChEMBL potency is above 5 mM or 600 uM with no target, against the labelled plasma range); the one outside-WWOX harm row
   is class-level (other T-type blockers).
 * **Lithium (G2b):** a drug-by-genotype interaction (the effect is also present in wild type and heterozygote); GSK3beta/IMPase engagement at the
   exposure reached (no ChEMBL activity row exists).
@@ -494,3 +494,5 @@ The shareable edition shows a class label for every investigations row (`view/sh
 **`as_of` (IT36 P2B).** Before IT36 the date shown was the newest dated name among all entries of the module folder, so a folder added or renamed beside it (IT35 renamed folders to avoid a change in the derived files) could move the scientific date. It is now the newest of: the dated folders that `ranking_it8.py` itself names, and the newest `analysis_at` date in the receipt ledger it counts. It answers "the date of the latest evidence read"; it does not read a clock and does not change when an unrelated folder is created or renamed. Inputs without a date of their own (needs, investigation rows) move the input hashes and the order digest, not the date. The value today is unchanged (2026-11-08), so no derived file moves. Tests: `AsOfDate` in `test_ranking_it8.py`.
 
 **Dated correction, 2026-12-17 (IT, ADV order DRUG-EXPOSURE-FIGURES; HE trace).** Dose, regimen and drug plasma, serum or brain level figures that stood in this directory's text were replaced by qualitative wording with the source kept; in-vitro potency and assay values were left as labelled assay values. No score, rank, tier, role or conclusion changed. The old wording stays in git history; the row-by-row table (without the figures) is `atlas_review_it_20261217/drug_exposure_figures_correction_20261217.tsv`.
+
+**Dated correction, 2026-12-17 (IT, ADV last item of the DRUG-EXPOSURE-FIGURES order).** The molar conversion of the ethosuximide label range, which was our own arithmetic and not label text, was removed from this directory's text; the label figure in mcg/mL stays as the label's own words, and the sentence that the range brackets the fitted ChEMBL potency now names the molecular weight so a reader can convert. No score, rank, tier or conclusion changed. Old wording in git history.

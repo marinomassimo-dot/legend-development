@@ -865,6 +865,15 @@
      "accepted_at": "2026-12-17T02:16:44Z",
      "evidence": "three leftovers fixed: cases.json 536/538/551, comparison.tsv row 9, package README, p4a README; dated line; table row; checks ok",
      "updated_at": "2026-12-17T02:21:44Z"
+    },
+    {
+     "step": "ADV last item 2026-12-17: remove our molar conversion of the ethosuximide label range; regenerate page; dated line",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17 (HE scan c79a158d3, ethosuximide conversion)",
+     "accepted_at": "2026-12-17T02:48:51Z",
+     "evidence": "conversion removed in cases.json, comparison.tsv, ranking.json, three READMEs; page and package regenerated; checks ok",
+     "updated_at": "2026-12-17T02:48:51Z"
     }
    ]
   }
@@ -1532,6 +1541,13 @@
    "at": "2026-12-17T02:16:44Z",
    "source": "ADV message 2026-12-17",
    "step_sha256": "212b82e0fbd8",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T02:48:51Z",
+   "source": "ADV message 2026-12-17 (HE scan c79a158d3, ethosuximide conversion)",
+   "step_sha256": "db51e2254b88",
    "reopened_block": false,
    "authorised_by": null
   }

@@ -11908,7 +11908,7 @@
       {
        "case": "Q07",
        "contrary": "No T-type measurement in the Wwox-null preparation; a class-level progenitor-viability harm signal for T-type blockers in vitro (card).",
-       "human_exposure": "Ethosuximide US label (excerpt appended): average plasma levels within the accepted therapeutic range of 40 to 100 mcg/mL, i.e. about 283 to 708 uM (arithmetic with molecular weight 141.2 g/mol), which brackets the only fitted ChEMBL T-type value (600 uM, target unspecified) and sits far below the…",
+       "human_exposure": "Ethosuximide US label (excerpt appended): average plasma levels within the accepted therapeutic range of 40 to 100 mcg/mL, which, at a molecular weight of 141.2 g/mol, brackets the only fitted ChEMBL T-type value (600 uM, target unspecified) and sits far below the FLIPR bound (above 5,000 uM): at t…",
        "nervous_system_data": "Ethosuximide suppressed PTZ-induced seizure in Wwox-/- mice, not in wild type or heterozygote (Cheng 2020, one experiment, graphical reading, card EB-ETX-01; no drug-by-genotype test).",
        "new_decision": "UNCHANGED as to kind and position. The data add a quantitative reason why a potent tool is needed: at the labelled therapeutic range ethosuximide sits at about the one fitted T-type value (600 uM, un…",
        "quantitative": "ethosuximide: Unchecked [NA; ASSAY ORGANISM Homo sapiens; assay type B; CHEMBL696] IC50 = 600000 nM (n=1) | Voltage-dependent T-type calcium chann [Homo sapiens; assay type B; CHEMBL696] IC50 > 5e+06 nM (n=1) | OTHER TYPE Voltage-dependent L-type calcium chann [Rattus norve; assay type F; CHEMBL696] AC50 > 10000 nM (n=1) | OTHER TYPE Voltage-dependent T-type calcium chann [Homo sapiens; assay type B; CHEMBL696] Activity = no value NA (n=1) ## apinocaltamide (ACT-709478): T-type calcium channel…",
@@ -11992,7 +11992,7 @@
     "T2_pertinence": "8b0a047e9ce40434",
     "T3_receipts": "1549a3586fb30425",
     "T4_needs": "503be10cec75e346",
-    "T5_pharmacology": "5da5f03bb1490bdc",
+    "T5_pharmacology": "832cf5b7be4410eb",
     "T6_identity": "589dd4de63446384"
    },
    "kind": "single_compound",
@@ -14800,7 +14800,7 @@
       {
        "case": "Q07",
        "contrary": "No T-type measurement in the Wwox-null preparation; a class-level progenitor-viability harm signal for T-type blockers in vitro (card).",
-       "human_exposure": "Ethosuximide US label (excerpt appended): average plasma levels within the accepted therapeutic range of 40 to 100 mcg/mL, i.e. about 283 to 708 uM (arithmetic with molecular weight 141.2 g/mol), which brackets the only fitted ChEMBL T-type value (600 uM, target unspecified) and sits far below the…",
+       "human_exposure": "Ethosuximide US label (excerpt appended): average plasma levels within the accepted therapeutic range of 40 to 100 mcg/mL, which, at a molecular weight of 141.2 g/mol, brackets the only fitted ChEMBL T-type value (600 uM, target unspecified) and sits far below the FLIPR bound (above 5,000 uM): at t…",
        "nervous_system_data": "Ethosuximide suppressed PTZ-induced seizure in Wwox-/- mice, not in wild type or heterozygote (Cheng 2020, one experiment, graphical reading, card EB-ETX-01; no drug-by-genotype test).",
        "new_decision": "UNCHANGED as to kind and position. The data add a quantitative reason why a potent tool is needed: at the labelled therapeutic range ethosuximide sits at about the one fitted T-type value (600 uM, un…",
        "quantitative": "ethosuximide: Unchecked [NA; ASSAY ORGANISM Homo sapiens; assay type B; CHEMBL696] IC50 = 600000 nM (n=1) | Voltage-dependent T-type calcium chann [Homo sapiens; assay type B; CHEMBL696] IC50 > 5e+06 nM (n=1) | OTHER TYPE Voltage-dependent L-type calcium chann [Rattus norve; assay type F; CHEMBL696] AC50 > 10000 nM (n=1) | OTHER TYPE Voltage-dependent T-type calcium chann [Homo sapiens; assay type B; CHEMBL696] Activity = no value NA (n=1) ## apinocaltamide (ACT-709478): T-type calcium channel…",
@@ -14880,7 +14880,7 @@
     "T2_pertinence": "904f40dca9a2c7f5",
     "T3_receipts": "e459b4b2b485416e",
     "T4_needs": "503be10cec75e346",
-    "T5_pharmacology": "5da5f03bb1490bdc",
+    "T5_pharmacology": "832cf5b7be4410eb",
     "T6_identity": "61b1f388d5aca48f"
    },
    "kind": "single_compound",
