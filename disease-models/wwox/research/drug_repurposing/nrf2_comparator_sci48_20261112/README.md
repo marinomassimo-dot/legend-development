@@ -44,3 +44,5 @@ Winkel supplement S1–S4 (the knock-out baseline, the direction and names of th
 ## Files
 
 `S0_before_search.md` (with two dated addenda); `BRIEF_P.md`, `VERIFIER_BRIEF.md`; `output/` (producer tables, `matrix.tsv`, `COLUMNS.md`, `CORRECTIONS.tsv`, `apply_v10_corrections.py`, receipts); `verify/` (audit, verdicts 137 rows, recompute_figures, queries, receipts); `matrix_compact.tsv`; `engine/` (`decisive.tsv` N01–N13 with the relation and direction cells, `comparison.tsv`, `new_measurements.tsv`, `id_map.tsv`); `consumer_delta.md`; `COST_NOTE.md`.
+
+**Dated note, 2026-12-17 (IT, ATLAS-REVIEW).** N01 states the two knock-out-arm genes (Zfp192, Pank1) were not regulated in wild type, while N02, line 31 of this README and the V19 counter call them "2 of 105 probe sets persisted" / a "survivor set"; the 105 are probe sets in wild type and the two are genes in the knock-out arm. Wording is held until SCI's check of the primary text; plan in `atlas_review_it_20261217/RESULT.md`.
