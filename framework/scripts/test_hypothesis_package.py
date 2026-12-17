@@ -305,7 +305,32 @@ class Reader(unittest.TestCase):
         self.assertNotIn("2 of 105", str(result))
         self.assertIn("comparison_corrections.tsv", hp._brief_cmp(result))
         with self.assertRaisesRegex(hp.PackageError, "stale comparison correction"):
-            hp._apply_corrections(packages, hp.MANIFEST.with_name("comparison_corrections.tsv"))
+            hp._apply_corrections(packages, hp._tsv_lined(hp.MANIFEST.with_name("comparison_corrections.tsv")))
+
+    def test_revision_inventory_detects_missing_truncated_or_changed_corrections(self):
+        with tempfile.TemporaryDirectory() as t:
+            manifest = Path(t) / hp.MANIFEST.name
+            manifest.write_bytes(hp.MANIFEST.read_bytes())
+            corrections = manifest.with_name("comparison_corrections.tsv")
+            supersessions = manifest.with_name("comparison_supersessions.tsv")
+            with self.assertRaisesRegex(hp.PackageError, "incomplete or changed"):
+                hp.load_all(manifest)
+            supersessions.write_bytes(hp.MANIFEST.with_name(supersessions.name).read_bytes())
+            lines = hp.MANIFEST.with_name(corrections.name).read_text().splitlines()
+            for end in range(len(lines)):
+                with self.subTest(end=end):
+                    if end:
+                        corrections.write_text("\n".join(lines[:end]) + "\n")
+                    with self.assertRaisesRegex(hp.PackageError, "incomplete or changed"):
+                        hp.load_all(manifest)
+            corrections.write_text("\n".join(lines) + " altered\n")
+            with self.assertRaisesRegex(hp.PackageError, "incomplete or changed"):
+                hp.load_all(manifest)
+            corrections.write_text("\n".join([lines[0], *reversed(lines[1:])]) + "\n")
+            self.assertEqual(len(hp.load_all(manifest)), len(hp.read_manifest()))
+            supersessions.unlink()
+            with self.assertRaisesRegex(hp.PackageError, "incomplete or changed"):
+                hp.load_all(manifest)
 
     def test_supersession_cycle_cannot_remove_all_evidence(self):
         pkgs = [dict(name=n, inv_id="INV", role="pharmacological_comparison", state="OK",
@@ -315,7 +340,7 @@ class Reader(unittest.TestCase):
             path.write_text("package\tprop_id\treplacement_package\treason\n"
                             "A\tD01\tB\tchange\nB\tD01\tC\tchange\nC\tD01\tA\tchange\n")
             with self.assertRaisesRegex(hp.PackageError, "circular supersession"):
-                hp._apply_supersessions(pkgs, path)
+                hp._apply_supersessions(pkgs, hp._tsv_lined(path))
 
     def test_padded_proposition_cannot_shadow_an_id(self):
         with tempfile.TemporaryDirectory() as t:
