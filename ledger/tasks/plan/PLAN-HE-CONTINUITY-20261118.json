@@ -2223,13 +2223,12 @@
     },
     {
      "step": "Switch CARD_RECEIPT_DEPTH in legend_lint.py from WARN_BUT_PROCEED to a failure once ADV reports that IT's relinking (TO-it-ATLAS-REVIEW-ORDER2-20261217) has landed and the list is empty",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-17 (LINT-RECEIPT-DEPTH follow-up)",
      "accepted_at": "2026-12-17T00:32:55Z",
-     "blocker": "waits for ADV's message that IT's relinking has landed (the four ids DA-J01-004/005, DA-W2-010/011 still listed by legend_lint)",
-     "no_condition": "the trigger is a peer message from ADV, not a file or commit state; verify with: python3 framework/scripts/legend_lint.py . | grep CARD_RECEIPT_DEPTH",
-     "updated_at": "2026-12-17T00:32:55Z"
+     "updated_at": "2026-12-17T01:33:48Z",
+     "evidence": "ADV 2026-12-17: IT order 2 landed (435884733), list empty; severity switched to BLOCK_BATCH_COMMIT with positive and negative tests, landed on main"
     }
    ]
   }
