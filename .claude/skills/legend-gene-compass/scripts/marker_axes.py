@@ -5,11 +5,8 @@ import sys
 from pathlib import Path
 from statistics import median
 
-from stability import FOUR, TWO, arms_for, contrast, read_designs, read_units
-
-VEHICLES = (FOUR[0], FOUR[2])
-GROUPS = {"baseline": VEHICLES, "reference": TWO, "four": FOUR}
-
+from assay import FOUR, GROUPS, TWO, VEHICLES, arms_for
+from stability import contrast, read_designs, read_units
 
 def panels(target, lineage, state):
     used = set()
@@ -134,6 +131,8 @@ def main(args=None, stream=None):
     sets=panels(opt.target,opt.lineage,opt.state)
     fn = coordinated if opt.coordinated else audit
     results=list(fn(data,columns,designs[0],opt.mode,sets))
+    for row in results:
+        row["isoform_status"] = "gene_set_only"
     header=list(dict.fromkeys(k for row in results for k in row))
     writer=csv.DictWriter(stream or sys.stdout,fieldnames=header,delimiter="\t",
                           restval="NA",lineterminator="\n")

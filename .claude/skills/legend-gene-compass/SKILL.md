@@ -1,6 +1,6 @@
 ---
 name: legend-gene-compass
-description: Start a repurposing comparison from a defined genetic perturbation and its measured RNA signature. Use for inverse screens, possible harmful versus compensatory changes, WWOX functional consequences and genotype-dependent drug responses. Check specificity with genes matched on expression and initial deficit, alternate references, single-unit omissions and cell composition.
+description: Start a repurposing comparison from a defined genetic perturbation and its measured RNA signature. Use for inverse screens, possible harmful versus compensatory changes, WWOX functional consequences and genotype-dependent drug responses. Audit transcript isoforms, protein sequence compatibility and assignment uncertainty. Check specificity with genes matched on expression and initial deficit, alternate references, single-unit omissions and cell composition.
 ---
 
 # LEGEND Gene Compass
@@ -12,6 +12,10 @@ Start with the genetic lesion and a functional question. A transcript can be com
 1. Check the existing dossier, nearest comparison and strongest objection. In LEGEND use the [lookup route](../../../framework/manuals/scientific_graph.md#choose-the-lookup), existing data and [reading protocol](../../../framework/protocols/fulltext_read_receipt.md). Record the revision and prior exposure to the result. Mark any choices made after inspection.
 2. Freeze the reference and lesion (allele, cell type, developmental stage, organ and species), unit of replication, direction or acceptable band and the counterexample that would reverse a decision. Keep tissue surrogates, for example nasal RNA, separate. Check whether a comparator has the deficit before calling anything a rescue. Distinguish late intervention after a measured deficit from prevention.
 3. Build the signature without using the candidate response. Keep accession, contrast, abundance, exclusions, orthology, raw inputs or hashes, uncertainty and drop-one-unit stability. Report discordances by age and region. Counts from many nuclei in one pool still describe one pool. If composition could change the sign, recheck within cell classes and with matched depth or state.
+
+## Check the functional product in every comparison
+
+Before interpreting the gene total, [audit isoforms and coding potential](references/isoforms.md) separately for the untreated lesion and the matched exposure. Define which product could mediate the function. Compare all transcripts, exact protein matches and models retaining the required segments. Verify transcript assignment, coding starts, allele, compartment and unit sensitivity. Keep decay-prone, retained-intron, truncated and alternative products visible. Use `--isoforms` with matched data. Always report `isoform_status` and `isoform_flags`. When only gene counts exist, name the missing product measurement. Withhold product-specific conclusions for unresolved or discordant profiles. Sequence compatibility alone cannot establish translation or activity.
 
 ## Decide which direction matters
 

@@ -10,34 +10,8 @@ from statistics import median
 
 import direction
 import matched_controls as mc
-from gene_compass import INPUT, compare
-
-TWO = INPUT[2:4]
-FOUR = INPUT[2:]
-
-
-def design(path, required):
-    """Same biological unit in two arms denotes a paired observation."""
-    with open(path, newline="", encoding="utf-8-sig") as src:
-        reader = csv.DictReader(src, delimiter="\t")
-        if reader.fieldnames != ["sample", "unit", "arm"]:
-            raise ValueError("Expected sample, unit, arm columns")
-        rows = [tuple((r[k] or "").strip() for k in reader.fieldnames) for r in reader
-                if _valid_row(r)]
-    if not rows or {a for _, _, a in rows} != set(required):
-        raise ValueError("Every design must cover exactly the required arms")
-    if len({s for s, _, _ in rows}) != len(rows) or any(not all(r) for r in rows):
-        raise ValueError("Supply unique sample labels and nonempty fields")
-    if len({(u, a) for _, u, a in rows}) != len(rows):
-        raise ValueError("Collapse technical repeats within each biological unit and arm")
-    return rows
-
-
-def _valid_row(r):
-    if None in r or None in r.values():
-        raise ValueError("Malformed design row")
-    return True
-
+import isoforms
+from assay import FOUR, TWO, arms_for, compare, design
 
 def read_designs(paths, required):
     designs = [design(path, required) for path in paths]
@@ -54,10 +28,6 @@ def read_designs(paths, required):
             raise ValueError("For reference sensitivity keep all drug samples fixed")
         treated = current
     return designs, labels
-
-
-def arms_for(rows, columns, required, omit=None):
-    return [[columns[s] for s, u, a in rows if a == arm and u != omit] for arm in required]
 
 
 def contrast(values, arms):
@@ -301,6 +271,8 @@ def audit(opt):
             row.update(guard_audit(data[g],columns,required,designs,opt.min_gap,opt.guard_band))
         if g in effects:
             row["assessment"] = row["assessment"].replace("aggregate_only", "see_unit_sensitivity")
+    isoforms.attach(rows, getattr(opt, "isoforms", None), "reference" if projection else "four",
+                    context=opt.context, model=opt.model, units=(designs[0], columns, data))
     if opt.pairs_out:
         with open(opt.pairs_out, "x", newline="") as stream:
             mc.write_rows(pairs,stream,mc.PAIR_FIELDS)
@@ -323,6 +295,7 @@ def main(args=None, stream=None):
     cli.add_argument("--shift-threshold", type=float, help="Predeclared opposing drug shift magnitude")
     cli.add_argument("--peer-fraction", type=float, help="Predeclared maximum fraction at least as opposed")
     mc.add_options(cli)
+    isoforms.add_options(cli)
     opt = cli.parse_args(args)
     if opt.background:
         cli.error("Supply all eligible background genes in --units")

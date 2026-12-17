@@ -4,30 +4,25 @@ import math
 import sys
 
 import matched_controls as mc
-
-INPUT = ('gene', 'loss', 'reference_vehicle', 'reference_drug', 'mutant_vehicle', 'mutant_drug')
-
-
-def compare(loss, reference_vehicle, reference_drug, mutant_vehicle, mutant_drug):
-    """loss is an independently anchored disease minus reference expression difference."""
-    if not all(map(math.isfinite, (loss, reference_vehicle, reference_drug, mutant_vehicle, mutant_drug))):
-        raise ValueError('Missing or non-finite value. Use a separate coverage list.')
-    before = mutant_vehicle - reference_vehicle
-    after = mutant_drug - reference_vehicle
-    drug = mutant_drug - mutant_vehicle
-    drift = reference_drug - reference_vehicle
-    # A symmetric crossing can differ only by floating-point rounding.
-    gain = (0.0 if math.isclose(abs(before), abs(after), rel_tol=1e-12, abs_tol=1e-12)
-            else abs(before) - abs(after))
-    return dict(concordant=int(loss * before > 0), baseline=before, drug_shift=drug,
-                reference_shift=drift, interaction=drug-drift, residual=after,
-                distance_gain=gain, treated_gap=mutant_drug-reference_drug,
-                crosses=int(after*before < 0))
+import isoforms
+from assay import INPUT, compare
 
 
 def means(path):
     return {gene: (loss, dict(reference_level=arms[0], **compare(loss, *arms)))
             for gene, (loss, *arms) in mc.read_values(path, INPUT).items()}
+
+
+def arm_levels(effects):
+    levels = {}
+    for g, (_, obs) in effects.items():
+        if "baseline" not in obs:
+            levels[g] = (obs["drug_shift"],)
+        else:
+            rv = obs["reference_level"]
+            mv = rv + obs["baseline"]
+            levels[g] = (rv, rv + obs["reference_shift"], mv, mv + obs["drug_shift"])
+    return levels
 
 
 def controls(options, targets, anchors=None, *, projection=False, universe=None):
@@ -81,13 +76,13 @@ def controls(options, targets, anchors=None, *, projection=False, universe=None)
 
 def main(path, stream, options=None):
     data = means(path)
+    rows = [dict(gene=g, **obs) for g, (_, obs) in data.items()]
+    isoforms.attach(rows, getattr(options, "isoforms", None), "four", levels=arm_levels(data))
     matches = controls(options, data) if options else {}
-    rows = []
-    for gene, (_, obs) in data.items():
-        row = dict(gene=gene, **obs)
+    for row in rows:
+        gene = row["gene"]
         del row["reference_level"]
         row.update(matches[gene] if matches else mc.empty("needs_background"))
-        rows.append(row)
     mc.write_rows(rows, stream)
 
 
@@ -95,5 +90,6 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("means")
     mc.add_options(cli)
+    isoforms.add_options(cli)
     opt = cli.parse_args()
     main(opt.means, sys.stdout, opt)

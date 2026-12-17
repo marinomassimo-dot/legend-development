@@ -9,8 +9,9 @@ import math
 import sys
 from pathlib import Path
 
-from gene_compass import INPUT, compare, controls, means
+from gene_compass import INPUT, arm_levels, compare, controls, means
 import matched_controls as mc
+import isoforms
 
 SKILL = Path(__file__).resolve().parents[1]
 WWOX = SKILL.parents[2] / "disease-models/wwox/research/drug_repurposing/gene_compass_20261215"
@@ -171,6 +172,7 @@ def report(context, endpoint=None, requested=(), effects=None, model="none", fun
                 row["assessment"] = "reject_functional_rescue|" + row["assessment"]
             row.update({k: obs.get(k, "NA") if obs else "NA" for k in METRICS})
             result.append(row)
+    isoforms.attach(result, None, "baseline")
     return result
 
 
@@ -190,6 +192,7 @@ def main(args=None, stream=None):
     data.add_argument("--four-ap", action="store_true", help="Adverse, non-WWOX slice control in ctx")
     data.add_argument("--pioglitazone", action="store_true", help="Ndufs4 transfer example in ctx or hip")
     mc.add_options(cli)
+    isoforms.add_options(cli)
     opt = cli.parse_args(args)
     four, shifts_file = opt.means or opt.matrix, opt.shifts or opt.shift_matrix
     if bool(four or shifts_file) != bool(opt.model) or (four and opt.model == "reference"):
@@ -236,6 +239,11 @@ def main(args=None, stream=None):
         cli.error("No applicable record for that endpoint. Try without --endpoint")
     if opt.background and not (four or shifts_file):
         cli.error("Use --means or --shifts for matching. Built-in examples lack the full assay.")
+    if opt.isoforms and (opt.pioglitazone or opt.four_ap or (shifts_file and opt.model != "reference")):
+        cli.error("Use a matched four-arm assay, untreated WWOX baseline or reference-only shifts")
+    mode = "four" if four else "reference" if shifts_file else "baseline"
+    isoforms.attach(rows, opt.isoforms, mode, context=opt.context, model=opt.model or "wwox",
+                    levels=arm_levels(effects) if opt.isoforms and effects else None)
     matches = controls(opt, effects, anchors, projection=bool(shifts_file), universe=universe)
     for row in rows:
         status = "no_exposure_data"

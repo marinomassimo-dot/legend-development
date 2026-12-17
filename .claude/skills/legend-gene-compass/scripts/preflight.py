@@ -9,6 +9,7 @@ import math
 import sys
 import direction
 import matched_controls as mc
+import isoforms
 
 
 def overlap(gene, panel, starts, opt):
@@ -55,6 +56,7 @@ def main(args=None, stream=None):
     cli.add_argument("--min-gap", type=float, default=.25)
     cli.add_argument("--level-window", type=float, default=.50)
     cli.add_argument("--gap-window", type=float, default=.15)
+    isoforms.add_options(cli)
     opt = cli.parse_args(args)
     try:
         table = mc.read_values(opt.selection, ("gene", "reference_vehicle", "mutant_vehicle"))
@@ -66,6 +68,7 @@ def main(args=None, stream=None):
         if not (set(starts) - set(panel)):
             raise ValueError("Supply the eligible gene background")
         rows = [overlap(g, panel, starts, opt) for g in targets]
+        isoforms.attach(rows, opt.isoforms, "baseline", context=opt.context, levels=table)
     except (OSError, ValueError) as e:
         cli.error(str(e))
     writer = csv.DictWriter(stream or sys.stdout, fieldnames=list(rows[0]), delimiter="\t", lineterminator="\n")
