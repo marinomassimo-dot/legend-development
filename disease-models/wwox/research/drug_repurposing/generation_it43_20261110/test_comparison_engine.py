@@ -14,6 +14,15 @@ def prop(i, stmt, depth="partial_fulltext_read", cls="compound/class", system="X
 def item(i, name, kind="probe"): return {"item_id": i, "name_full": name, "kind": kind}
 
 class Contrast(unittest.TestCase):
+    def test_retired_proposition_cannot_supply_a_tier_or_a_counter(self):
+        p = pkg([prop("D01", "Alpha inhibits the current")])
+        p["retired"] = {"D01": {"reason": "corrected"}}
+        row, = ce.derive([item("V1", "Alpha")], p, "sample")
+        self.assertEqual(row["evidence_tier"], "NONE")
+        for key in ("tier_props", "uncounted_props", "counter_props", "unclassified_props"):
+            self.assertEqual(row[key], "")
+        self.assertIn("D01", p["dec"])
+
     def test_measure_does_not_transfer_to_another_molecule(self):
         p = pkg([prop("D01", "DATO: alpha inhibits recombinant GluN1/GluN2B with IC50 72 nM"), prop("D02", "DATO: alpha and beta inhibit GluN1/GluN2B, IC50 72 nM and 9 nM")])
         r = {x["name"]: x for x in ce.derive([item("V1", "alpha; beta")], p)}
@@ -211,6 +220,10 @@ class StatedRoles(unittest.TestCase):
         with open(HERE / "compound_decisions_inv08_it44.tsv", encoding="utf-8", newline="") as fh:
             rows = {r["name"]: r for r in csv.DictReader(fh, delimiter="\t")}
         self.assertEqual((rows["RA839"]["role_derived"], rows["sulforaphane"]["role_derived"]), ("comparator", "comparator"))
+        self.assertEqual(rows["RA839"]["tier_props"], "nrf2:N01")
+        self.assertEqual(rows["bardoxolone methyl"]["tier_props"], "keap1:D05")
+        self.assertEqual(rows["bardoxolone methyl"]["comparison_state"], "SINGLE_OR_NONE")
+        self.assertNotIn("2 of 105", rows["RA839"]["relaunch_question"])
         ki = rows["KI-696"]
         self.assertEqual(ki["role_derived"], "probe")
         self.assertIn("probe (conditional: with a verified NRF2-loss arm", ki["package_roles"])      # the package's condition is not dropped
