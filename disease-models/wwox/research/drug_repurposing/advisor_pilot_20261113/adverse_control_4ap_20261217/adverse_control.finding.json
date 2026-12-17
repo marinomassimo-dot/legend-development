@@ -1,7 +1,7 @@
 {
   "id": "dalfampridine-4ap-adverse-control",
   "source": "NOTE_ADV_4AP_ADVERSE_CONTROL_20261217.md",
-  "source_blob": "b986f6f34ff548385f4e09f6b505717d9ad2f9e6",
+  "source_blob": "1761a5d049cff9059ba3e168a8c1879ce7513045",
   "line": 7,
   "pmid": "38664009",
   "topics": [
@@ -17,10 +17,10 @@
   "context": "PMID 38664009, about 12-week mouse neocortical slices, 3 hours of 4-aminopyridine (dalfampridine, 4-AP) exposure with intense epileptiform discharges; 8 exposed and 6 control slices. Not a WWOX model.",
   "endpoint": "ARC, EGR1 and NPTX2 log2 fold change, exposed over control, author-reported (Extended Data 3-1).",
   "finding": "ARC rose by 2.45, EGR1 by 1.26 and NPTX2 by 1.03 log2 units (NPAS4 4.15) in slices with epileptiform activity. A rise of ARC and EGR1 can therefore occur with hyperexcitability.",
-  "limits": "A gene-only rise of ARC or EGR1 must not be read as restored network function. Unit is the slice, animal number not given in the passages read. One dataset and one origin, shared with the Gene Compass screen. The statistic column of the table has the opposite sign to the log2 fold change, so direction follows the authors' fold change, the text and the Figure 3C heatmap (one experiment, shown twice). Drug versus induced activity not separated. Healthy adult tissue, not a WWOX model: no rescue, treatment effect, ranking or axonal inference.",
+  "limits": "A gene-only rise of ARC or EGR1 must not be read as restored network function. Unit is the slice, animal number not given in the passages read. One dataset and one origin, shared with the Gene Compass screen. Fold changes are the treatment effect at the reference sex of a model with a sex interaction (female slices 3 exposed, 3 control), not a pooled estimate. The statistic column of the table has the opposite sign to the authors' own model output, which agrees with the fold changes; direction follows the fold change, the text, the model output and the Figure 3C heatmap (one experiment, shown several ways). Drug versus induced activity not separated. Healthy adult tissue, not a WWOX model: no rescue, treatment effect, ranking or axonal inference.",
   "evidence_sets": [
     "prjna1032094-4ap-neocortical-slices"
   ],
   "show_limits": true,
-  "version": "2026-12-17.2"
+  "version": "2026-12-17.3"
 }
