@@ -1,0 +1,25 @@
+{
+  "id": "scn1a-slc7a11-seizure-state",
+  "source": "NOTE_ADV_SCN1A_SEIZURE_STATE_20261217.md",
+  "source_blob": "cab08c261fa45f4c06c19ef59325848ed3326cdd",
+  "line": 8,
+  "topics": [
+    "Slc7a11",
+    "Seizures",
+    "Astrocytes"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "context": "GSE112627, postnatal day 24 hippocampus of Scn1a heterozygous F1 mice, bulk RNA. Same genotype, recorded seizures (3 pooled libraries, 3-4 mice each) versus none observed (2 pooled libraries, 12-16 mice each). Not a WWOX model.",
+  "endpoint": "Slc7a11, difference of mean log2(normalised count + 1), Welch two-sided P.",
+  "finding": "Slc7a11 was 0.335 log2 lower in the seizure libraries than in the no-seizure libraries (P = 0.069). Against wild type the seizure group differed by -0.158 (P = 0.142), missing the criterion set beforehand, and all mutant libraries together by -0.024.",
+  "limits": "One dataset and one evidence origin across contrasts; the contrasts share the same libraries. Small, unequal pools. Pool allocation by recorded seizures may select for severity. Observed seizures are not measured injury. Bulk tissue and a different model: no WWOX specificity, treatment effect, ranking or replication follows.",
+  "evidence_sets": [
+    "gse112627-scn1a-f1-p24-hippocampus"
+  ],
+  "show_limits": true,
+  "version": "2026-12-17"
+}
