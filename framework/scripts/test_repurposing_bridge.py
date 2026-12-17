@@ -37,6 +37,28 @@ def packet():
 
 
 class BridgeTests(unittest.TestCase):
+    def test_competing_disease_rows_never_select_a_sign_by_input_order(self):
+        data = packet()
+        first = data.pop("disease_assertion")
+        second = dict(first, id="disease-2", direction="DECREASE")
+        data["disease_assertions"] = [first, second]
+        for rows in ([first, second], [second, first]):
+            data["disease_assertions"] = rows
+            card = build_card(data)
+            self.assertEqual(card["directional_summary"], "UNRESOLVED")
+            self.assertEqual(card["comparisons"][0]["candidate_ids"], ["disease-1", "disease-2"])
+        second["context"] = dict(first["context"], species="other")
+        self.assertEqual(build_card(data)["directional_summary"], "OPPOSES_DISEASE_CHANGE")
+        first["context"]["species"] = "third"
+        self.assertEqual(build_card(data)["directional_summary"], "UNRESOLVED")
+
+    def test_do_not_silently_count_inactive_assertions(self):
+        for key, value in (("withdrawn", True), ("superseded_by", "next")):
+            data = packet()
+            data["drug_assertions"][0][key] = value
+            with self.assertRaisesRegex(ValueError, "current assertions"):
+                build_card(data)
+
     def test_opposition_is_only_hypothesis_and_preserves_packet(self):
         data = packet()
         data["drug_assertions"][0]["relation_assertions"] = [

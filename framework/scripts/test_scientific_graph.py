@@ -68,7 +68,19 @@ class ScientistGraphTest(unittest.TestCase):
                     ["git", "hash-object", str(note)], cwd=root, text=True).strip()
                 classification.write_text(json.dumps(data))
                 return commit()
+            data.update(attribution="Example lab", version="1", evidence_sets=["study-a"])
             g = classify()
+            details = g["nodes"]["finding:test"]["details"]
+            self.assertEqual((details["attribution"], details["version"]), ("Example lab", "1"))
+            self.assertIn("evidence-set:study-a", g["nodes"])
+            self.assertTrue(any(e[:3] == ("finding:test", "evidence-set:study-a", "analyses input")
+                                for e in g["edges"]))
+            for invalid in (["study-a", "study-a"], ["bad path"], "study-a", [None]):
+                data["evidence_sets"] = invalid
+                with self.assertRaisesRegex(ValueError, "evidence_sets"):
+                    classify()
+            data["evidence_sets"] = ["study-a"]
+            classify()
             self.assertFalse(g["finding_review"])
             self.assertEqual(g["nodes"]["PMID:12345678"]["kind"], "bibliographic reference")
             self.assertEqual(g["nodes"]["finding:test"]["details"]["evidence_scope"], "exploratory")
@@ -77,11 +89,32 @@ class ScientistGraphTest(unittest.TestCase):
             g = commit()
             self.assertIn(path, g["finding_review"])
             self.assertNotIn("finding:test", g["nodes"])
-            self.assertIn("finding:test", classify()["nodes"])
+            self.assertNotIn("evidence-set:study-a", g["nodes"])
+            data.update(version="2", limits="revised scope")
+            revised = classify()["nodes"]["finding:test"]["details"]
+            self.assertEqual((revised["version"], revised["evidence_scope"]), ("2", "revised scope"))
+            data["withdrawn"] = True
+            self.assertNotIn("finding:test", classify()["nodes"])
+            del data["withdrawn"]
             data["pmid"] = "99999999"
             self.assertNotIn("finding:test", classify()["nodes"])
             classification.unlink()
             self.assertIn(path, commit()["finding_review"])
+
+    def test_related_finding_requires_unambiguous_catalogue_link(self):
+        path = src.DRUG + "continuous_compounds/"
+        graph = {"nodes": {"finding:test": {"kind": "classified finding"}},
+                 "edges": [("finding:test", "compound:a", "related question only", "card", "")]}
+        for key in ("a", "b"):
+            graph["nodes"]["compound:" + key] = {"kind": "compound", "path": path + "README.md"}
+            graph["edges"].append(("compound:" + key, key, "dossier", "ref", ""))
+            graph["nodes"][key] = {"kind": "dossier", "path": path + key + "/README.md"}
+            graph["edges"].append(("working-compound:x", key, "catalogued dossier association", "ref", ""))
+        atlas.link_research_context(graph)
+        self.assertEqual(len(graph["edges"]), 5)
+        graph["edges"].pop()
+        atlas.link_research_context(graph)
+        self.assertEqual(graph["edges"][-1][:3], ("working-compound:x", "finding:test", "related research"))
 
     def test_immutable_revision_and_diffs(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -104,6 +137,57 @@ class ScientistGraphTest(unittest.TestCase):
             delta = atlas.diff(original, updated, 2)
             self.assertEqual(delta["revised"]["items"], ["RP-001"])
             self.assertEqual(atlas.graph_at(root, "HEAD^")["nodes"], original["nodes"])
+
+    def test_unverified_or_inactive_intervention_inputs_are_rejected(self):
+        for row in (dict(input_sha256="changed"), dict(withdrawn=True),
+                    dict(input={"disease_assertion": {"id": "test"}, "disease_assertions": []})):
+            with self.assertRaises(ValueError):
+                src.card(src.Graph(), "test.card.json", json.dumps(row))
+
+    def test_all_archived_assertions_are_projected_verbatim(self):
+        folder = atlas.ROOT / src.DRUG
+        files = sorted(path for group in ("cards", "cards_early")
+                       for path in (folder / group).glob("*.card.json"))
+        if not files:
+            self.skipTest("no archived cards")
+        g = src.Graph()
+        for path in files:
+            card = json.loads(path.read_text())
+            src.card(g, path.relative_to(atlas.ROOT).as_posix(), path.read_text())
+            cid = "card:" + path.name.removesuffix(".card.json")
+            packet = card["input"]
+            diseases = packet.get("disease_assertions", [packet.get("disease_assertion")])
+            for row in diseases + packet["drug_assertions"]:
+                self.assertEqual(g.nodes[cid + ":" + row["id"]]["details"], row)
+            self.assertEqual(g.nodes[cid]["details"]["input_sha256"], card["input_sha256"])
+
+    def test_card_cites_each_manifest_with_its_own_indices(self):
+        first = src.RESEARCH + "deepdive_manifests/PMID31340538.json"
+        second = src.RESEARCH + "deepdive_manifests/PMID33914858.json"
+        locator = f"{first} entries[5]; {second} entries[29], [39]; other note [88]"
+        g = src.Graph()
+        src.card(g, "demo.card.json", json.dumps({"input": {
+            "disease_assertion": {"id": "test", "locator": locator}}}))
+        self.assertEqual([edge[1] for edge in g.pending if edge[2] == "cites locator"],
+                         [first + "|entries[5]", second + "|entries[29]", second + "|entries[39]"])
+        short = first.removeprefix(src.RESEARCH)
+        self.assertEqual(list(src.assertion_locators(short + " entries 0, 3 and 5 (Figure 4)")),
+                         [first + f"|entries[{i}]" for i in [0, 3, 5]])
+        self.assertEqual(list(src.assertion_locators(short + " entries 5 to 9")), [])
+        self.assertEqual(list(src.assertion_locators(short + " Fig. 3 [9]")), [])
+
+    def test_assertion_revision_visible_even_beyond_the_excerpt(self):
+        def read(note):
+            graph = src.Graph()
+            value = {"input": {"drug_assertions": [{"id": "T", "direction": "unknown",
+                     "measured_result_note": "long " * 70 + note, "shared_origin": "pooled"}]}}
+            src.card(graph, "x.card.json", json.dumps(value))
+            graph.finish()
+            return json.loads(dict(atlas.brief_rows(dict(nodes=graph.nodes, edges=graph.edges)))["card:x:T"])
+        a, b = read("earlier"), read("later")
+        self.assertEqual(a["shared_origin"], "pooled")
+        self.assertEqual(a["measured_result_note"], b["measured_result_note"])
+        self.assertNotEqual(a["assertion_sha256"], b["assertion_sha256"])
 
     def test_negative_and_context_travel_with_assertions(self):
         g = src.Graph()

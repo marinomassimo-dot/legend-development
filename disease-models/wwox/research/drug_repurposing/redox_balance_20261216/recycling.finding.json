@@ -17,5 +17,10 @@
   "context": "GSE156243 human organoids and GSE158682 and GSE158681 neuronal Wwox deletion in mouse cortex and hippocampus.",
   "endpoint": "KO minus control shift in GSR less the mean of G6PD and PGD on log2(1 + abundance).",
   "finding": "Organoids +0.553, cortex −0.482, hippocampus +0.006. Leaving one library out preserved the first two signs.",
-  "limits": "One human cell line. Different regions and models. No NADPH availability, GSR activity, flux or NAC effect measured."
+  "limits": "One human cell line. Different regions and models. No NADPH availability, GSR activity, flux or NAC effect measured.",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus"
+  ]
 }

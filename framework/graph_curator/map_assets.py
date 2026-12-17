@@ -17,6 +17,9 @@ FIELDS = (
     "reviewed_correction",
     "source_fields",
     "decision_evidence",
+    "attribution",
+    "version",
+    "evidence_sets",
 )
 
 
@@ -58,6 +61,18 @@ def record(node, revision):
         "line": node.get("line"),
         **{key: details[key] for key in FIELDS if key in details},
     }
+    if node["kind"] == "intervention card":
+        result.update({k: details[k] for k in ("directional_summary", "assessment", "limits", "input_sha256")
+                       if k in details})
+    elif node["kind"] in ("disease assertions", "drug assertions"):
+        # Keep the card URL and the original source locator separate.
+        for key in ("source", "locator"):
+            if details.get(key):
+                result["assertion_" + key] = details[key]
+        for key in ("measured_result_note", "note", "shared_origin", "receipt", "receipt_reference",
+                    "evidence_label", "sign_vs_contrast", "compound_tested"):
+            if key in details:
+                result[key] = details[key]
     evidence = result.get("decision_evidence", {})
     exact = evidence.get("source", {})
     if exact.get("locator"):
@@ -70,6 +85,16 @@ def record(node, revision):
     if node.get("anchor"):
         result["anchor"] = node["anchor"]
     return result
+
+
+def credit_line(item):
+    """Render only public attribution. Leave the producer unknown when undeclared."""
+    parts = [item.get("attribution", "")]
+    if item.get("version"):
+        parts.append("Version " + item["version"])
+    if item.get("evidence_sets"):
+        parts.append("Inputs " + ", ".join(item["evidence_sets"]))
+    return " · ".join(filter(None, parts))
 
 
 def publish(out, graph, write_json):

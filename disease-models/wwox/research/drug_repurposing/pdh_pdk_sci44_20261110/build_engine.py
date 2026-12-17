@@ -85,8 +85,15 @@ def main():
     items = [r for r in csv.DictReader(open(DR / "generation_it41_20261109/compound_view.tsv", encoding="utf-8"), delimiter="\t") if r["item_id"] == "V13"]
     pkg = hp.load_comparison(OUT)
     res = ce.merge(ce.derive(items, pkg, "sci44"))
-    with open(OUT / "derived_roles_check.tsv", "w", encoding="utf-8", newline="") as fh:
-        w = csv.DictWriter(fh, ce.OUT_FIELDS, delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(res)
+    # merge() uses private role annotations. Serialize its public schema only.
+    # Build in memory so a schema mismatch cannot truncate the last valid table.
+    from io import StringIO
+    table = StringIO()
+    writer = csv.DictWriter(table, ce.OUT_FIELDS, quoting=csv.QUOTE_ALL, delimiter="\t", lineterminator="\n")
+    writer.writeheader()
+    for row in res:
+        writer.writerow({key: value for key, value in row.items() if key != "_stated"})
+    (OUT / "derived_roles_check.tsv").write_text(table.getvalue(), encoding="utf-8")
     for r in res: print(r["item_id"], r["name"], r["evidence_tier"], r["role_derived"], "|", r["comparison_state"][:70], "|", r["premise_needed"])
 if __name__ == "__main__":
     if len(sys.argv) > 1: print(__doc__)

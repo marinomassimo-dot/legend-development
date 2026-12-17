@@ -16,6 +16,7 @@ lines; lines = number of those lines. One point per day, appended here.
 | 2026-12-15 | **39** | **33** | `235a0c578` |
 | 2026-12-15 (after the fix) | 10 | 4 | `6bfb4bd55` |
 | 2026-12-16 | 10 | 4 | `726d8184d` |
+| 2026-12-17 | 10 | 4 | `585689255` |
 
 The four lines on 2026-12-10: `continuous_compounds/README.md` (card pyridoxamine, 2),
 `view/research_reports/acetoacetate.json:15` (3), `view/shareable_package/index.html:476` (1) and `:542` (4).
@@ -37,3 +38,7 @@ kind of figure the repository rule excludes (ADV-568 removed such figures from 3
 
 `branch_hygiene.py`: 25 HE branches already contained in `main` deleted with `git branch -d`. Left in place: branches
 of other actors, including `worktree-sci-adv592` (2 commits not on `main`) and the 70-commit IT translation branch.
+
+## Branch hygiene, 2026-12-17
+
+`branch_hygiene.py` (base `development/main`): 79 LAND_OVERDUE (67 `codex/*`, 9 `task/*`, 3 other), 102 DELETE_READY (63 `codex/*`, 32 `task/*`), 3 checked-out worktree branches, no HE branch left. Nothing deleted this week: the Codex lane is paused and its branches are review-only for HE, the `task/*` ones belong to other actors, and free disk is 57 GB (above the 50 GB attention line), so no cleanup is due. The largest scratch is a 27 GB verification clone under `/tmp` (from 2026-12-15) that HE did not create.

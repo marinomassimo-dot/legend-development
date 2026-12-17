@@ -600,5 +600,51 @@ class PublicLintTests(unittest.TestCase):
                   "## FT-002\n**Paper:** 97 — Iacomino 2020\n"))
 
 
+
+class CardReceiptDepthTests(unittest.TestCase):
+    """2026-12-17 (SCI ATLAS-REVIEW finding 2): a card assertion labelled complete_fulltext_read whose cited receipts are all partial."""
+
+    def build(self, root: Path, receipt: str, depth_of_ledger: dict[str, str], label: str = "complete_fulltext_read") -> None:
+        import json
+        from legend_lint import CARD_ROOT, RECEIPT_LEDGER
+        ledger = root / RECEIPT_LEDGER
+        ledger.parent.mkdir(parents=True, exist_ok=True)
+        ledger.write_text("".join(json.dumps({"event_id": k, "evidence_depth": v}) + "\n" for k, v in depth_of_ledger.items()), encoding="utf-8")
+        card = root / CARD_ROOT / "cards" / "X01_demo.card.json"
+        card.parent.mkdir(parents=True, exist_ok=True)
+        card.write_text(json.dumps({"input": {"disease_assertions": [{"id": "DA-X01-001", "receipt": receipt, "reading_depth": label}]}}), encoding="utf-8")
+
+    def gaps(self, root: Path):
+        from legend_lint import card_receipt_depth_gaps
+        return [assertion for _, assertion, _ in card_receipt_depth_gaps(root)]
+
+    def test_a_partial_only_receipt_is_listed_by_id(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            self.build(Path(temporary), "FTR-20261019-1-01", {"FTR-20261019-1-01": "partial_fulltext_read"})
+            self.assertEqual(self.gaps(Path(temporary)), ["DA-X01-001"])
+
+    def test_one_complete_event_among_free_text_receipts_is_enough(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            self.build(Path(temporary), "FTR-20261019-1-02 (body); FTR-20261019-1-03 (figures)",
+                       {"FTR-20261019-1-02": "partial_fulltext_read", "FTR-20261019-1-03": "complete_fulltext_read"})
+            self.assertEqual(self.gaps(Path(temporary)), [])
+
+    def test_an_unknown_receipt_id_and_other_depth_labels_are_handled(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            self.build(Path(temporary), "FTR-NOT-IN-LEDGER-01", {})
+            self.assertEqual(self.gaps(Path(temporary)), ["DA-X01-001"])             # a cited id the ledger does not hold is not a complete event
+        with tempfile.TemporaryDirectory() as temporary:
+            self.build(Path(temporary), "FTR-20261019-1-01", {"FTR-20261019-1-01": "partial_fulltext_read"}, label="partial_fulltext_read")
+            self.assertEqual(self.gaps(Path(temporary)), [])                           # only the complete label is compared
+
+    def test_the_finding_is_a_warning_that_lists_the_ids_and_does_not_block(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            make_repository(root, GOOD_CLAIMS, GOOD_PAPERS)
+            self.build(root, "FTR-20261019-1-01", {"FTR-20261019-1-01": "partial_fulltext_read"})
+            found = [item for item in lint(temporary).findings if item.code == "CARD_RECEIPT_DEPTH"]
+            self.assertEqual([item.severity for item in found], ["WARN_BUT_PROCEED"])
+            self.assertIn("DA-X01-001", found[0].message)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

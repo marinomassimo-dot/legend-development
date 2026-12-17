@@ -124,11 +124,11 @@ class Graph:
         self.edges = sorted(edges, key=lambda edge: (priority.get(edge[2], 3), edge))
 
     def references(self, node, body, basis):
-        for tool in set(TOOL.findall(body)):
+        for tool in sorted(set(TOOL.findall(body))):
             self.link(node, "tool:" + tool, "documented analysis tool", basis)
         for stem, name in WIKILINK.findall(body):
             self.link(node, stem + ":" + (identity_token(name) or name), "document reference", basis)
-        for pmid in set(PMID.findall(body)):
+        for pmid in sorted(set(PMID.findall(body))):
             self.link(node, "PMID:" + pmid, "PMID mentioned", basis)
 
 
@@ -213,18 +213,44 @@ def manifest(g, path, body):
                 g.link(nid, path + "|" + str(entry[relation]), relation, path + "|" + pointer)
 
 
+def assertion_locators(locator):
+    """Match only explicit entry lists directly following their own paper."""
+    pattern = (r"(?<![\w/])(?:" + re.escape(RESEARCH) + r")?(deepdive_manifests/PMID\d+\.json)"
+               r"\s+(?:verbatim_locators[. ])?entr(?:ies|y)"
+               r"(\[\d+\](?:,\s*\[\d+\])*|\s+\d+(?:(?:,\s*| and (?:entry )?)\d+)*)"
+               r"(?=\s*(?:$|[;(]))")
+    for match in re.finditer(pattern, locator):
+        for index in re.findall(r"\d+", match[2]):
+            yield RESEARCH + match[1] + "|entries[" + index + "]"
+
+
 def card(g, path, body):
     d = json.loads(body)
     inputs = d.get("input", {})
     cid = "card:" + PurePosixPath(path).name.split(".card.json")[0]
     name = inputs.get("candidate", {}).get("name", cid)
-    details = {k: d[k] for k in ("directional_summary", "p4_fields", "translation", "next_step", "limits") if d.get(k)}
+    if "input_sha256" in d:
+        raw = json.dumps(inputs, sort_keys=True, ensure_ascii=False, allow_nan=False).encode()
+        if d["input_sha256"] != hashlib.sha256(raw).hexdigest():
+            raise ValueError(f"{path}: input digest mismatch")
+    if "disease_assertion" in inputs and "disease_assertions" in inputs:
+        raise ValueError(f"{path}: conflicting disease assertion formats")
+    diseases = ([inputs["disease_assertion"]] if "disease_assertion" in inputs
+                else inputs.get("disease_assertions", []))
+    drugs = inputs.get("drug_assertions", [])
+    if any(row.get("withdrawn") or row.get("superseded_by") for row in [d, inputs, *diseases, *drugs]):
+        raise ValueError(f"{path}: rebuild the card from current assertions")
+    ids = [row["id"] for row in diseases + drugs]
+    if len(set(ids)) != len(ids):
+        raise ValueError(f"{path}: duplicate assertion ID")
+    details = {k: d[k] for k in ("directional_summary", "p4_fields", "translation", "next_step",
+                                  "limits", "assessment", "input_sha256") if d.get(k)}
     for k in ("evidence_against", "not_known", "bridge_gaps_exposed"):
         if inputs.get(k):
             details[k] = inputs[k]
     g.node(cid, "intervention card", name, path, status=d.get("epistemic_status", ""), details=details)
-    for group in ("disease_assertions", "drug_assertions"):
-        for a in inputs.get(group, []):
+    for group, rows in (("disease_assertions", diseases), ("drug_assertions", drugs)):
+        for a in rows:
             nid = cid + ":" + a["id"]
             g.node(nid, group.replace("_", " "), compact(a.get("target_id") or a["id"]), path,
                    anchor=a["id"], status=compact(a.get("direction", "unknown")), details=a)
@@ -238,10 +264,8 @@ def card(g, path, body):
                         g.node(ctx, "experimental context", label, path, anchor=a["id"], status=dimension)
                     g.link(nid, ctx, "in context: " + dimension, path + "#" + a["id"])
             locator = compact(a.get("locator", ""))
-            manifest_path = re.search(r"disease-models/wwox/research/deepdive_manifests/PMID\d+\.json", locator)
-            if manifest_path:
-                for ix in re.findall(r"\[(\d+)\]", locator):
-                    g.link(nid, manifest_path[0] + "|entries[" + ix + "]", "cites locator", locator)
+            for pointer in assertion_locators(locator):
+                g.link(nid, pointer, "cites locator", locator)
             g.references(nid, compact(a), path + "#" + a["id"])
     for i, outcome in enumerate(d.get("endpoint_outcomes", [])):
         oid = cid + ":outcome:" + key(compact(outcome["question"]))
@@ -373,7 +397,7 @@ def capabilities(g, path, body, files):
         description = re.search(r"^description:\s*(.+)$", body, re.M)
         g.node("skill:" + title, "skill", title, path,
                details={"purpose": description[1].strip("'\"")} if description else {})
-        for tool in set(TOOL.findall(body)):
+        for tool in sorted(set(TOOL.findall(body))):
             g.link("skill:" + title, "tool:" + tool, "references tool", path)
         return
     topic = ""
@@ -451,6 +475,10 @@ def classified_findings(g, records, files, root):
         if ident in seen:
             raise ValueError(f"{path}: duplicate finding ID {ident}")
         seen.add(ident)
+        if row.get("withdrawn") or row.get("superseded_by"):
+            review[source] = "Inactive classification. Review the current source and any replacement."
+            g.unresolved["finding needs review"] += 1
+            continue
         if files.get(source) != field("source_blob") or (rp and rp not in g.nodes):
             review[source] = "Source changed or portfolio reference missing"
             g.unresolved["finding needs review"] += 1
@@ -467,9 +495,34 @@ def classified_findings(g, records, files, root):
                        evidence_scope=field("limits"), epistemic_status=level,
                        reading_depth=depth, target_id=" / ".join(topics),
                        classification_file=path)
+        # Public, reviewed metadata only. One analysis can reuse several inputs.
+        # Do not infer independence from a missing key or from distinct analysis IDs.
+        for key in ("attribution", "version"):
+            if key in row:
+                value = field(key)
+                if len(value) > (160 if key == "attribution" else 40) or not value.isprintable():
+                    raise ValueError(f"{path}: invalid public {key}")
+                details[key] = value
+        if not isinstance(row.get("show_limits", False), bool):
+            raise ValueError(f"{path}: show_limits must be boolean")
+        if row.get("show_limits"):
+            details["show_limits"] = True
+        sets = row.get("evidence_sets", [])
+        if (not isinstance(sets, list) or len(sets) > 32
+                or not all(isinstance(k, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,95}", k) for k in sets)
+                or len(sets) != len(set(sets))):
+            raise ValueError(f"{path}: invalid evidence_sets")
+        if sets:
+            details["evidence_sets"] = sorted(sets)
         nid = g.node("finding:" + ident, "classified finding", field("finding"),
                      source, line=line, status=level, details=details)
         note = level + " · " + details["evidence_scope"]
+        for key in sorted(sets):
+            sid = "evidence-set:" + key
+            if sid not in g.nodes:
+                g.node(sid, "evidence set", key, path,
+                       status="Shared source material. Count biological replication separately.")
+            g.link(nid, sid, "analyses input", path, note)
         if pmid:
             g.link(nid, "PMID:" + pmid, "analysis linked to study", path, note)
         if rp:

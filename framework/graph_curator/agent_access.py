@@ -28,6 +28,14 @@ RANK_SCENARIOS = {
 class Atlas:
     def __init__(self, folder=None):
         self.folder = folder
+        self.expected_revision = None
+
+    def pin_local(self):
+        """Refuse a browser-only export or a folder replaced during a session."""
+        self.expected_revision = self.read("revisione.json")["revision"]
+        if not self.expected_revision:
+            raise ValueError("The local Atlas needs a revision")
+        self.read("indice.json")
 
     def read(self, name):
         if not re.fullmatch(
@@ -36,7 +44,10 @@ class Atlas:
         ):
             raise ValueError("Unknown atlas resource")
         if self.folder:
-            return json.loads((self.folder / name).read_bytes())
+            data = json.loads((self.folder / name).read_bytes())
+            if self.expected_revision and data.get("revision") != self.expected_revision:
+                raise ValueError("Local Atlas revision mismatch. Use a single edition and restart the reader.")
+            return data
         with urlopen(
             Request(
                 PUBLIC + name,
@@ -98,8 +109,8 @@ class Atlas:
         term = query.casefold().strip()
         if not term and not node_id:
             raise ValueError("Supply a search query or an exact node id")
-        if field not in ("all", "title", "target", "model", "endpoint"):
-            raise ValueError("Use all, title, target, model or endpoint")
+        if field not in ("all", "title", "target", "model", "endpoint", "provenance"):
+            raise ValueError("Use all, title, target, model, endpoint or provenance")
         revision = self.read("revisione.json")["revision"]
 
         def public(node):
@@ -158,6 +169,8 @@ class Atlas:
                     "target": str(node.get("target_id", "")),
                     "model": json.dumps(context, ensure_ascii=False) if context else "",
                     "endpoint": str(node.get("endpoint", "")),
+                    "provenance": " ".join((node.get("attribution", ""), node.get("version", ""),
+                                            *node.get("evidence_sets", []))),
                 }
                 hits = [
                     key
@@ -234,11 +247,11 @@ class Atlas:
             raise ValueError("Unexpected catalogue record")
         return json.loads(raw[len(header) : -len(ending)])
 
-    def sources(self, query, scope="", limit=8):
+    def sources(self, query, scope="", limit=8, offset=0):
         term = query.strip()
-        if (not term and not scope) or not 1 <= limit <= 30:
+        if (not term and not scope) or not 1 <= limit <= 30 or offset < 0:
             raise ValueError(
-                "Supply a source name, identifier or scope and a limit of 1 to 30"
+                "Supply a source name, identifier or scope, offset >= 0 and limit 1 to 30"
             )
         key = term.upper()
         if re.fullmatch(r"(?:PMID[: #_-]*)?\d{6,9}", key):
@@ -268,6 +281,7 @@ class Atlas:
         terms = term.casefold().split()
         rows = []
         counts = {}
+        total = 0
         for source_id, group, path, mode, _, _ in meta["sources"]:
             if scope and group != scope:
                 continue
@@ -275,7 +289,8 @@ class Atlas:
             if not by_reference and not all(t in path.casefold() for t in terms):
                 continue
             counts[group] = counts.get(group, 0) + 1
-            if len(rows) < limit:
+            total += 1
+            if total > offset and len(rows) < limit:
                 rows.append(
                     {
                         "scope": group,
@@ -308,7 +323,8 @@ class Atlas:
         return {
             "revision": pointer["revision"],
             "query": term,
-            "total": sum(counts.values()),
+            "total": total,
+            "offset": offset,
             "by_scope": counts,
             "results": rows,
             "catalogue": PUBLIC
@@ -318,7 +334,9 @@ class Atlas:
             + quote_query(term),
         }
 
-    def ranks(self, goal, limit, scenario="base"):
+    def ranks(self, goal, limit, scenario="base", offset=0):
+        if offset < 0:
+            raise ValueError("Use a nonnegative ranking offset")
         goal_keys = {label: key for key, label in RANK_GOALS.items()}
         scenario_keys = {label: key for key, label in RANK_SCENARIOS.items()}
         goal = goal_keys.get(goal.strip().casefold().replace("_", " "), goal)
@@ -332,13 +350,15 @@ class Atlas:
         return {
             "revision": data["revision"],
             "round": data["iteration"],
+            "total": len(ranking[goal]),
+            "offset": offset,
             "goal": goal,
             "goal_label": RANK_GOALS[goal],
             "scenario": scenario,
             "scenario_label": RANK_SCENARIOS[scenario],
             "ranking": [
                 {**row, "record": urljoin(PUBLIC, row["record"])}
-                for row in ranking[goal][: max(1, min(25, limit))]
+                for row in ranking[goal][offset : offset + max(1, min(25, limit))]
             ],
         }
 
@@ -419,6 +439,56 @@ class Atlas:
                 return {**card, "ranked": True, "base_url": PUBLIC, **({"matched_by": "name equal apart from case, punctuation and spacing"} if folded else {})}
         raise ValueError("Atlas release changed while reading. Retry the request.")
 
+    def evidence(self, pmid, status="", offset=0, limit=5):
+        """Reserve indexed=false for confirmed absence from the public card inventory."""
+        number = re.fullmatch(r"(?:PMID[: ]*)?(\d{6,9})", pmid.strip(), re.I)
+        if not number:
+            raise ValueError("Enter a PubMed identifier")
+        try:
+            card = self.read("fonti/PMID" + number[1] + ".json")
+        except (FileNotFoundError, HTTPError) as exc:
+            if isinstance(exc, FileNotFoundError) or exc.code == 404:
+                index = self.read("indice.json")
+                expected = index.get("evidence_pmids")
+                if expected is None or number[1] in expected:
+                    raise ValueError("Evidence card unavailable. Check the Atlas edition before inferring absence.") from exc
+                return {
+                    "indexed": False,
+                    "revision": index["revision"],
+                    "catalogue": PUBLIC + "catalogo.html?q=PMID%3A" + number[1],
+                }
+            raise
+        expected_path = "fonti/PMID" + number[1] + "-passaggi.json"
+        if card.get("pmid") != number[1] or card.get("all_locators") != expected_path:
+            raise ValueError("Unexpected paper or locator reference")
+        if self.folder and not (self.folder / expected_path).is_file():
+            raise ValueError("Local Atlas is incomplete. Missing locator file for PMID " + number[1])
+        if status or offset or limit != 5:
+            if (
+                status not in ("", "found", "sought", "other", "unspecified")
+                or offset < 0
+                or not 1 <= limit <= 30
+            ):
+                raise ValueError(
+                    "Use a known status, offset >= 0 and a limit of 1 to 30"
+                )
+            records = self.read(card["all_locators"])
+            if records.get("pmid") != number[1] or records["revision"] != card["revision"]:
+                raise ValueError(
+                    "Atlas release changed while reading. Retry the request."
+                )
+            rows = [
+                row
+                for row in records["locators"]
+                if not status or row["reading_status"] == status
+            ]
+            card.update(
+                locators=rows[offset : offset + limit],
+                offset=offset,
+                matching_locators=len(rows),
+            )
+        return {**card, "base_url": PUBLIC}
+
 
 def fold_name(text):
     return " ".join(re.findall(r"[^\W_]+", text.casefold()))
@@ -440,13 +510,15 @@ def main():
     parser.add_argument(
         "--field",
         default="all",
-        choices=("all", "title", "target", "model", "endpoint"),
+        choices=("all", "title", "target", "model", "endpoint", "provenance"),
     )
     parser.add_argument("--limit", default=8, type=int)
     parser.add_argument("--offset", default=0, type=int)
     parser.add_argument("--direction", default="both", choices=("both", "in", "out"))
     args = parser.parse_args()
     atlas = Atlas(args.atlas_dir)
+    if args.atlas_dir is not None:
+        atlas.pin_local()
     if args.query is not None or args.node is not None:
         print(
             json.dumps(
@@ -482,24 +554,24 @@ def main():
         limit: int = 8,
         field: str = "all",
     ) -> dict:
-        """Find records by title, target, model or endpoint. Open an exact node to see its directed edges and sources. Supply both node_id and query to find lateral text matches outside its immediate neighborhood. Matches are navigation, with the matched fields indicated."""
+        """Find records by title, target, model, endpoint or provenance (credit, version or input ID). Open an exact node to see its directed edges and sources. Supply both node_id and query to find lateral text matches outside its immediate neighborhood. Matches are navigation, with the matched fields indicated."""
         return atlas.explore(query, node_id, direction, offset, limit, field)
 
     @server.tool()
-    def legend_sources(query: str, scope: str = "", limit: int = 8) -> dict:
-        """Search public source paths, registries, dossiers and declared identifiers. Scope can be ADV, SCI_CODEX, bibliografia or integrato; a mention is not an efficacy finding."""
-        return atlas.sources(query, scope, limit)
+    def legend_sources(query: str, scope: str = "", limit: int = 8, offset: int = 0) -> dict:
+        """Search public source paths, registries, dossiers and declared identifiers. Use offset to page through results. Scope can be ADV, SCI_CODEX, bibliografia or integrato; a mention is not an efficacy finding."""
+        return atlas.sources(query, scope, limit, offset)
 
     @server.tool()
-    def legend_rankings(goal: str, limit: int = 5, scenario: str = "base") -> dict:
-        """Read the research priorities for post-spasm epilepsy or development. Scenarios are base, preclinical mechanism, and access and feasibility."""
-        return atlas.ranks(goal, limit, scenario)
+    def legend_rankings(goal: str, limit: int = 5, scenario: str = "base", offset: int = 0) -> dict:
+        """Read the research priorities for post-spasm epilepsy or development. Use offset to page through up to 25 rows at a time. Scenarios are base, preclinical mechanism, and access and feasibility."""
+        return atlas.ranks(goal, limit, scenario, offset)
 
     @server.tool()
     def legend_compound(
         name: str, brief: bool = False, scenarios: bool = False
     ) -> dict:
-        """Read both goals and barriers. Set brief=true for the compact decision card, use scenarios=true for the weighted criteria under all three scenarios, or keep the default for dossiers."""
+        """Read both goals and barriers. Open the full card for related research and its limits, separate from the score. Set brief=true for the compact decision card, use scenarios=true for the weighted criteria under all three scenarios, or keep the default for dossiers."""
         return atlas.compound(name, brief, scenarios)
 
     @server.tool()
@@ -510,10 +582,11 @@ def main():
             index = atlas.read("storia/indice.json")
             if current["revision"] != index["revision"]:
                 continue
-            entry = atlas.compound_entry(current, name.strip().casefold())
+            key = name.strip().casefold()
+            entry = atlas.compound_entry(current, key) or atlas.folded_entry(current, key)
             record = index["compounds"].get(entry["compound"]) if entry else None
             if not record:
-                return {"found": False, "revision": index["revision"]}
+                return {"found": False, "verified_absent": False, "revision": index["revision"]}
             history = atlas.read(record)
             if history["revision"] == index["revision"]:
                 return {**history, "found": True, "base_url": PUBLIC}
@@ -531,43 +604,7 @@ def main():
         pmid: str, status: str = "", offset: int = 0, limit: int = 5
     ) -> dict:
         """Read a paper’s locators with their recorded surface and status. Page with offset/limit; status can be found, sought, other or unspecified."""
-        number = re.fullmatch(r"(?:PMID[: ]*)?(\d{6,9})", pmid.strip(), re.I)
-        if not number:
-            raise ValueError("Enter a PubMed identifier")
-        try:
-            card = atlas.read("fonti/PMID" + number[1] + ".json")
-        except (FileNotFoundError, HTTPError) as exc:
-            if isinstance(exc, FileNotFoundError) or exc.code == 404:
-                return {
-                    "indexed": False,
-                    "catalogue": PUBLIC + "catalogo.html?q=PMID%3A" + number[1],
-                }
-            raise
-        if status or offset or limit != 5:
-            if (
-                status not in ("", "found", "sought", "other", "unspecified")
-                or offset < 0
-                or not 1 <= limit <= 30
-            ):
-                raise ValueError(
-                    "Use a known status, offset >= 0 and a limit of 1 to 30"
-                )
-            records = atlas.read(card["all_locators"])
-            if records["revision"] != card["revision"]:
-                raise ValueError(
-                    "Atlas release changed while reading. Retry the request."
-                )
-            rows = [
-                row
-                for row in records["locators"]
-                if not status or row["reading_status"] == status
-            ]
-            card.update(
-                locators=rows[offset : offset + limit],
-                offset=offset,
-                matching_locators=len(rows),
-            )
-        return {**card, "base_url": PUBLIC}
+        return atlas.evidence(pmid, status, offset, limit)
 
     server.run(transport="stdio")
 
