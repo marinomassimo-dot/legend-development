@@ -119,12 +119,32 @@ def changes(root: Path, base: str) -> list[tuple[str, str]]:
     return out
 
 
+# ADV-660 (2026-12-18): a test file a push adds or edits is run by the landing wherever it lives, EXCEPT these. 24 of the 29 test files that eleven commits touched that day were never named by the
+# landing (the selector named a changed test file only under disease-models/), and five gate runs were red on a test of the day's own. The seconds are the gate runner's, from `ci_runs.py times` on the
+# green run of 938ae6f4; a suite over about 90 s there is held back and PRINTED by name ("changed, not run here, run by the gate"), so the smaller population is said and not silent.
+SLOW_SUITES = {
+    "framework/scripts/test_repurposing_view.py": 668,
+    "scripts/test_repository_surface_determinism.py": 383,
+    "framework/scripts/test_safe_push.py": 103,
+    "framework/scripts/test_self_test_coverage.py": 95,
+}
+
+
+def is_test_file(path: str) -> bool:
+    return Path(path).name.startswith("test_") and path.endswith(".py")
+
+
 def select(changed: list[tuple[str, str]], root: Path) -> list[str]:
-    """Suites for the changed paths: a path, or a path and one class of it. A rule whose suite is not in this checkout is skipped; a `test_*.py` the change adds or edits under disease-models/ is named itself (#2023)."""
+    """Suites for the changed paths: a path, or a path and one class of it. A rule whose suite is not in this checkout is skipped; a `test_*.py` the change adds or edits, anywhere, is named itself unless it is
+    in SLOW_SUITES (then `held_back` lists it). A deleted file is never named."""
     picked = [suite for suite, wanted in RULES if (root / suite.split()[0]).is_file() and wanted(changed)]
-    picked += [path for st, path in changed
-               if st != "D" and path.startswith("disease-models/") and Path(path).name.startswith("test_") and path.endswith(".py") and (root / path).is_file()]
+    picked += [path for st, path in changed if st != "D" and is_test_file(path) and path not in SLOW_SUITES and (root / path).is_file()]
     return list(dict.fromkeys(picked))
+
+
+def held_back(changed: list[tuple[str, str]], root: Path) -> list[str]:
+    """The slow suites this change adds or edits: named by the push as "changed, not run here, run by the gate"."""
+    return [path for path in dict.fromkeys(p for st, p in changed if st != "D") if path in SLOW_SUITES and (root / path).is_file()]
 
 
 def command_for(picked: list[str]) -> str:
@@ -148,6 +168,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  {path}")
     if picked:
         print("run them: " + command_for(picked))
+    for path in held_back(changed, root):
+        print(f"  CHANGED, NOT RUN HERE, RUN BY THE GATE: {path} (about {SLOW_SUITES[path]} s on the runner)")
     return 0
 
 

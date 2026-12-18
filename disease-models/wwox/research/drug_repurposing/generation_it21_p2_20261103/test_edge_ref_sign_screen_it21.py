@@ -120,6 +120,7 @@ class Tables(unittest.TestCase):
         self.assertTrue(any(r["outcome"] == "FN" for r in v), "the miss is reported, not removed")
 
     def test_no_email_string(self):
+        self.assertTrue(list(OUT.glob("*.tsv")), "the tables this check reads are not there: an empty glob would read as 'no address found'")   # ADV-662
         for p in list(OUT.glob("*.tsv")) + [HERE / "edge_ref_sign_screen_it21.py"]:
             self.assertIsNone(re.search(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}", p.read_text()), p.name)
 

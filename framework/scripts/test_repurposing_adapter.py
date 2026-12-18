@@ -74,6 +74,7 @@ class ShippedAdapters(unittest.TestCase):
                 self.assertEqual(result["citation"], module.INFO["citation"])
 
     def test_no_record_carries_an_email_address(self):
+        self.assertTrue(list(ADAPTERS.glob("*.py")), "no adapter found: an empty glob would read as 'no address found'")   # ADV-662
         for path in list(ADAPTERS.glob("*.py")) + [ra.DEFAULT_ACK]:
             self.assertNotRegex(path.read_text(encoding="utf-8"), r"[\w.+-]+@[\w-]+\.[\w.]+", path.name)
 
