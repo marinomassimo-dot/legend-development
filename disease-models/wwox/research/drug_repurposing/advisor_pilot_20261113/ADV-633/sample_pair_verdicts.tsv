@@ -1,0 +1,101 @@
+pair	file	old_line	new_line	verdict	load_bearing_field_present	note
+claim#0	claim	42	42	PRESERVES	yes	
+claim#1	claim	43	43	PRESERVES	yes	
+claim#2	claim	94	94	PRESERVES	yes	
+claim#3	claim	98	98	PRESERVES	yes	
+claim#4	claim	136	136	PRESERVES	yes	
+claim#5	claim	154	154	PRESERVES	yes	
+claim#6	claim	194	194	PRESERVES	yes	
+claim#7	claim	301	301	PRESERVES	yes	
+claim#8	claim	318	318	PRESERVES	yes	
+claim#9	claim	416	416	PRESERVES	yes	
+claim#10	claim	625	625	PRESERVES	yes	
+claim#11	claim	635	635	PRESERVES	yes	
+claim#12	claim	638	638	PRESERVES	yes	
+claim#13	claim	670	670	PRESERVES	yes	
+claim#14	claim	690	690	PRESERVES	yes	
+claim#15	claim	692	692	PRESERVES	yes	
+claim#16	claim	693	693	PRESERVES	yes	
+claim#17	claim	721	721	PRESERVES	yes	
+claim#18	claim	733	733	PRESERVES	yes	
+claim#19	claim	795	795	PRESERVES	yes	
+paper#0	paper	121	121	PRESERVES	yes	
+paper#1	paper	153	153	PRESERVES	yes	
+paper#2	paper	154	154	PRESERVES	yes	
+paper#3	paper	400	400	PRESERVES	yes	
+paper#4	paper	1152	1152	PRESERVES	yes	
+paper#5	paper	1242	1242	PRESERVES	yes	
+paper#6	paper	1380	1380	PRESERVES	yes	
+paper#7	paper	2457	2457	PRESERVES	yes	
+paper#8	paper	6557	6563	PRESERVES	yes	
+paper#9	paper	6565	6571	PRESERVES	yes	
+paper#10	paper	6885	6891	PRESERVES	yes	
+paper#11	paper	6900	6906	PRESERVES	yes	
+paper#12	paper	6911	6917	PRESERVES	yes	
+paper#13	paper	6950	6956	PRESERVES	yes	
+paper#14	paper	6993	6999	PRESERVES	yes	
+paper#15	paper	6997	7003	PRESERVES	yes	
+paper#16	paper	7479	7485	PRESERVES	yes	
+paper#17	paper	7489	7495	PRESERVES	yes	
+paper#18	paper	7539	7545	PRESERVES	yes	
+paper#19	paper	8417	8423	NOT-A-TRANSLATION-PAIR	n/a	the new line is the 2026-12-06 complete-read amendment of the PMID 36498839 record (receipt FTR-20261206-36498839-01), a content change; excluded from the fidelity count
+discovery#0	discovery	127	127	PRESERVES	yes	
+discovery#1	discovery	337	337	PRESERVES	yes	
+discovery#2	discovery	637	638	PRESERVES	yes	
+discovery#3	discovery	655	656	PRESERVES	yes	
+discovery#4	discovery	936	937	PRESERVES	yes	
+discovery#5	discovery	942	943	PRESERVES	yes	
+discovery#6	discovery	1102	1103	PRESERVES	yes	
+discovery#7	discovery	1394	1395	PRESERVES	yes	
+discovery#8	discovery	1549	1550	PRESERVES; RESIDUE	yes	the backtick span quoting the rule (frequenza di un gene ... non determina ... IESS) is left in Italian inside an English sentence
+discovery#9	discovery	1665	1666	PRESERVES	yes	
+discovery#10	discovery	1676	1677	PRESERVES	yes	
+discovery#11	discovery	1689	1690	PRESERVES	yes	
+discovery#12	discovery	1875	1876	PRESERVES	yes	
+discovery#13	discovery	2097	2098	PRESERVES	yes	"""cell-autonoma"" became ""cell-autonomous neuronal loss"" (the Italian adjective belongs to ""perdita neuronale""); English line also has the unrelated clumsy ""does not refutes"""
+discovery#14	discovery	2196	2197	PRESERVES	yes	word order only; the metabolic list (hypoglycaemia, acidosis, uraemia) is complete in the next lines
+discovery#15	discovery	2336	2337	PRESERVES	yes	
+discovery#16	discovery	2350	2351	PRESERVES	yes	
+discovery#17	discovery	2713	2714	PRESERVES	no	
+discovery#18	discovery	2766	2767	PRESERVES	no	
+discovery#19	discovery	2945	2946	PRESERVES	yes	
+discovery#20	discovery	2999	3000	PRESERVES	no	
+discovery#21	discovery	3181	3182	PRESERVES	no	
+discovery#22	discovery	3194	3195	PRESERVES	no	
+discovery#23	discovery	3490	3491	PRESERVES	yes	
+discovery#24	discovery	3524	3525	PRESERVES	yes	
+queue#0	queue	1039	1039	PRESERVES	no	
+queue#1	queue	1438	1438	PRESERVES	no	
+queue#2	queue	1551	1551	PRESERVES	no	
+queue#3	queue	1718	1718	PRESERVES	yes	
+queue#4	queue	2049	2049	PRESERVES	no	
+queue#5	queue	2340	2340	PRESERVES	yes	
+queue#6	queue	2533	2533	PRESERVES	yes	
+queue#7	queue	3586	3586	PRESERVES	yes	
+queue#8	queue	3638	3638	PRESERVES	no	
+queue#9	queue	3647	3647	PRESERVES	yes	
+queue#10	queue	3749	3749	PRESERVES	no	
+queue#11	queue	4418	4418	PRESERVES	yes	
+queue#12	queue	4975	4975	PRESERVES	yes	
+queue#13	queue	5152	5152	PRESERVES	yes	
+queue#14	queue	5181	5181	PRESERVES	yes	
+therapeutic#0	therapeutic	55	55	PRESERVES	no	
+therapeutic#1	therapeutic	66	66	PRESERVES	yes	
+therapeutic#2	therapeutic	77	77	PRESERVES; RESIDUE	yes	"""verde"" and ""rosso"" left in Italian in the English line (green, red); meaning intact for a reader of Italian, opaque otherwise"
+therapeutic#3	therapeutic	109	109	PRESERVES	yes	
+therapeutic#4	therapeutic	143	143	PRESERVES	no	
+therapeutic#5	therapeutic	190	190	PRESERVES	yes	
+therapeutic#6	therapeutic	192	192	PRESERVES; FORMAT	yes	"the leading list marker ""- "" of the Italian line is absent in the English line; text and counts (WT n=2, KO n=4) intact"
+therapeutic#7	therapeutic	196	196	PRESERVES; MORE (pronoun)	yes	"Italian ""nella sua coorte"" (gender-neutral) became English ""in his WWOX-DEE cohort"": the English assigns a gender to the paper author; meaning of the line otherwise intact, counts 3 attempted, 1 continued, 2 stopped, 4/4 unchanged"
+therapeutic#8	therapeutic	226	226	PRESERVES	yes	
+therapeutic#9	therapeutic	240	240	PRESERVES	yes	
+therapeutic#10	therapeutic	251	251	PRESERVES	yes	
+therapeutic#11	therapeutic	263	263	PRESERVES; KEY	yes	"the bold lead-in ""Meccanismo:"" is an Italian key read by scripts and stays Italian by design"
+therapeutic#12	therapeutic	293	293	PRESERVES	yes	
+therapeutic#13	therapeutic	296	296	PRESERVES	yes	
+therapeutic#14	therapeutic	303	303	PRESERVES	yes	
+therapeutic#15	therapeutic	321	321	PRESERVES	yes	
+therapeutic#16	therapeutic	361	361	PRESERVES	yes	
+therapeutic#17	therapeutic	474	474	PRESERVES	yes	
+therapeutic#18	therapeutic	477	477	PRESERVES	yes	
+therapeutic#19	therapeutic	486	486	PRESERVES	yes	
