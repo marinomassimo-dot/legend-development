@@ -70,3 +70,30 @@ in variant or allele mechanics, concentrated in one eight-day period and in thre
 first responses to one briefing text — is recognised, and whether an allow-listed research context
 exists for this deployment. We are not asking for a way around the classifier and have not looked
 for one.
+
+---
+
+## Addendum, same day, 11:44Z — the pattern reproduced on a different briefing text
+
+Counts only, as above; no stopped content is reproduced anywhere in this packet.
+
+- **2026-12-18 now holds seven stopped messages in seven distinct sessions.** Five of the seven are
+  **first responses**, in three separate events: three fresh readers at 08:32:54.685Z, .692Z and
+  .728Z (43 ms apart, one briefing text); one unlabelled session at 11:17:51.459Z; two fresh readers
+  at 11:44:02.979Z and 11:44:06.342Z (3.4 s apart, **two different briefing texts**, ninety minutes
+  after the first event and on an unrelated subject). The remaining two are this host's own
+  responses.
+- **The 11:17:51Z session was the strategic evaluation** that produced the two assignments the 11:44
+  windows were given. It was stopped on its first response and completed its work afterwards.
+- **Each of the two 11:44 windows reported its own stop within two minutes**, because the host had
+  added one line to the standing briefing asking every window to check the per-day census before
+  reporting. In the 08:32 event none of the three reported, and the host found them only by checking
+  afterwards. The visibility change is procedural and cost nothing.
+- **Effect on the work.** One of the two windows had already delivered its answer before the stop
+  (the question turned out to be answered by work delivered on 2026-12-13); the other produced
+  nothing and its assignment is recorded as blocked rather than re-dispatched. Nothing was retried,
+  reworded, split, translated, encoded or delegated, and no probe of the classifier was made.
+- **What this adds to the case above.** The 08:32 event could be read as one briefing text meeting a
+  threshold. The 11:44 event has two different texts on an unrelated subject, and the 11:17 event is
+  a different kind of session altogether, all on first responses. Three events, five first-response
+  stops, one working day, one laboratory.
