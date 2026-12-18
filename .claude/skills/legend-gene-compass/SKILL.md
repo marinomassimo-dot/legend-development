@@ -1,11 +1,15 @@
 ---
 name: legend-gene-compass
-description: Run Gene Compass 2.0 gene-first drug screens, rank directional RNA projections in comparable assay strata, and investigate genotype-dependent responses. Use for public LINCS, ReFRAME and cortical signatures, isoforms, compensation, matched genes, alternative references, unit omissions and cell composition.
+description: Run Gene Compass 2.1 to rank public drug signatures within comparable RNA strata, verify chemical identity and assess pharmacology. Use for LINCS, ReFRAME and cortical screens, exposure, pediatric precedent, risk, genotype interactions, isoforms, compensation, matched genes, control sensitivity and cell composition.
 ---
 
 # LEGEND Gene Compass
 
-## Gene Compass 2.0
+## Gene Compass 2.1
+
+For pharmacological prioritization, first verify the frozen 2.0 screen below. Use the [2.1 decision contract](references/pharmacology.md) and [replay guide](references/review_replay.md). Bind public reviews to an exact source, ID, context, program and receipt. Preserve unresolved identities, failed controls and the unreviewed population. Keep confidential comparisons outside this workflow. State the comparator, cheapest informative test and stopping result for each research question.
+
+## Gene Compass 2.0 RNA screen
 
 For a compound library, start with the [screening and replay guide](references/screening.md) and its [directional plan](references/screening.json). Lock the biological question, input hashes, evidence types and rules before ranking. Generate separate queues by context and coverage. Verify the result receipt before any independent comparison. Keep the unscorable population, failed checks and conflicting conditions visible. A search result can nominate a follow-up. It cannot change a therapeutic rank.
 
