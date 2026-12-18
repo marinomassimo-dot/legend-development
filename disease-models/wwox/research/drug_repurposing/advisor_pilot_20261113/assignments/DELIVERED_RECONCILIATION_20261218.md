@@ -61,3 +61,27 @@ in them, and the heuristic's inability to tell a wait from a history sentence st
 for the tool. HE judged a row-level marker to be a feature and did not build it, which was the right
 call; it is recorded here so the next host does not mistake silence in the report for correctness in
 the rows.
+
+## The end of this thread, same day: what the heuristic was actually doing
+
+The reconciliation now tells a wait from a history sentence (ADV-636, Harness, 400cf3f08), and the
+first thing it did was make this whole week's premise collapse in the right direction. **The old
+rule listed a row only when every assignment id it named had concluded**, so a row with a mixed
+history — one id consumed, another still awaited — could never appear, and the only rows that ever
+surfaced were those that did nothing but narrate. RP-008, RP-012, RP-029 and RP-056 were not the
+problem; they were the whole visible symptom of a rule that could show nothing else.
+
+Under the new reading the list is one row, and it was a real one. **RP-018** held a comparison at
+ADV "until the ADV-169 addendum is delivered". That addendum was delivered on **2026-11-22**, with
+its own pre-registration and a second receipt, covering every item the hold named, and it concluded
+with a narrowed optional reword and a rejection as new work — **carrying no clause onward**. The
+promised verified delta was empty by decision, not pending; the hold was ADV's own and had been
+stale for twenty-six days. Released and landed (72faf0cec).
+
+**RP-018 stays on the list, deliberately.** Its resolved wait sentence remains in `next_action` as
+history, and the detector reads the cue before the id. Harness examined teaching it to read history
+there and refused, with the decisive counterexample: that row already carried a history-shaped
+clause naming ADV-169 from *before* the addendum existed, so such a rule would have silenced RP-018
+on the first run and hidden the stale hold the tool had just found — a row routinely records part
+one consumed and part two held under one id. One candidate line per reconciliation is the accepted
+cost, attested with its reason, and no row's history is moved to buy silence.
