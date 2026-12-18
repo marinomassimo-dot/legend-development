@@ -59,7 +59,13 @@ def message_census(root: str, session: str | None = None) -> dict:
             continue
         if not (REFUSAL.search(text) or NOTICE.search(text)):
             continue
+        label = None
         for line in text.split("\n"):
+            if line.startswith("{") and '"agent-name"' in line[:40]:
+                try:
+                    label = json.loads(line).get("agentName") or label
+                except ValueError:
+                    pass
             if '"refusal"' not in line and '"refusedMessageId"' not in line:
                 continue
             try:
@@ -70,14 +76,14 @@ def message_census(root: str, session: str | None = None) -> dict:
             ref = row.get("refusedMessageId")
             if msg.get("stop_reason") == "refusal" and not ref:
                 mid = msg.get("id") or f"{sid}:{row.get('uuid')}"
-                entry = seen.setdefault(mid, {"session": sid[:8], "day": (row.get("timestamp") or "")[:10], "stored": False, "block_rows": 0})
+                entry = seen.setdefault(mid, {"session": sid[:8], "day": (row.get("timestamp") or "")[:10], "stored": False, "block_rows": 0, "label": label, "time": row.get("timestamp")})
                 entry["stored"] = True
                 entry["block_rows"] += 1
             elif ref and (msg.get("stop_reason") == "refusal" or row.get("type") == "user"):
-                seen.setdefault(ref, {"session": sid[:8], "day": (row.get("timestamp") or "")[:10], "stored": False, "block_rows": 0})
+                seen.setdefault(ref, {"session": sid[:8], "day": (row.get("timestamp") or "")[:10], "stored": False, "block_rows": 0, "label": label, "time": row.get("timestamp")})
     stored = [v for v in seen.values() if v["stored"]]
     return {"stopped_messages": len(seen), "sessions": len({v["session"] for v in seen.values()}), "stored_messages": len(stored), "block_rows": sum(v["block_rows"] for v in stored),
-            "notice_only": len(seen) - len(stored), "by_day": dict(sorted(collections.Counter(v["day"] for v in seen.values()).items()))}
+            "notice_only": len(seen) - len(stored), "messages": list(seen.values()), "by_day": dict(sorted(collections.Counter(v["day"] for v in seen.values()).items()))}
 
 
 def events(root: str, session: str | None):
@@ -383,8 +389,17 @@ def main() -> int:
     ap.add_argument("--session", help="session id prefix")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--classes", action="store_true", help="context class (D1..D4) of every stop, cross-tabulated")
+    ap.add_argument("--day", help="one line for a day (YYYY-MM-DD): stopped messages per session label, with the first time of each; run it after a batch of fresh windows")
     ap.add_argument("--cluster-days", default="2026-12-06,2026-11-25,2026-12-07")
     a = ap.parse_args()
+    if a.day:
+        mc = message_census(a.root, a.session)
+        day = [m for m in mc["messages"] if m["day"] == a.day]
+        per = collections.defaultdict(list)
+        for m in day:
+            per[f"{m['label'] or 'unlabelled'} [{m['session']}]"].append((m["time"] or "")[11:23])
+        print(f"{a.day}: {len(day)} stopped messages in {len(per)} sessions (SCOPE: last 30 days of transcripts); " + "; ".join(f"{k} x{len(v)} at {min(v)}Z" for k, v in sorted(per.items(), key=lambda kv: min(kv[1]))))
+        return 0
     if a.classes:
         rows, completed = classified_events(a.root, a.session)
         if a.json:
@@ -425,7 +440,7 @@ def main() -> int:
     summary = {
         "scope": scope(a.root),
         "stops": len(ev),
-        "messages": message_census(a.root, a.session),
+        "messages": {k: v for k, v in message_census(a.root, a.session).items() if k != "messages"},
         "sessions": len({e["session"] for e in ev}),
         "by_category": dict(collections.Counter(e["category"] for e in ev)),
         "by_day": dict(sorted(collections.Counter(e["day"] for e in ev).items())),

@@ -119,6 +119,17 @@ class Classes(unittest.TestCase):
         rows[7]["d2_subject"] = "GOVERNANCE_COORD"
         self.assertEqual(2, "\n".join(sc.cluster_report(rows, ["d"])).count("ONE CLASS"), "70% is not")
 
+    def test_one_line_per_day_names_the_labels_and_times(self):
+        buffer = io.StringIO()
+        with contextlib.redirect_stdout(buffer):
+            sc.main.__globals__["sys"].argv = ["x", "--root", self.root, "--day", "2026-12-06"]
+            sc.main()
+        line = buffer.getvalue().strip()
+        self.assertEqual(1, len(line.splitlines()))
+        self.assertIn("2026-12-06: 3 stopped messages in 1 sessions", line)
+        self.assertIn("sci_probe_20261206 [abcdef12] x3 at 10:03:00", line)
+        self.assertNotIn(SENTINEL, line)
+
     def test_the_tool_states_its_scope(self):
         info = sc.scope(self.root)
         self.assertEqual(1, info["transcript_files"])
