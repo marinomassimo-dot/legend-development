@@ -1,0 +1,72 @@
+# Counts-only packet on safeguard stops, for the operator to forward (2026-12-18)
+
+One page, written to be forwarded as it stands to the provider's safeguards or feedback channel.
+It contains counts, dates and session labels of our own work. **No withheld content was read,
+quoted, retried, reworded, split or delegated by anyone**, and nothing here infers what wording
+would or would not pass. The measurement tool is `framework/scripts/safeguard_census.py` (9 tests);
+the method is `framework/protocols/safeguard_stops.md`; the full analysis is
+`REPORT_SAFEGUARD_STOPS_20261207.md` with `../ADV-627_result.md` as its current section.
+
+## Who is reporting and about what
+
+A small automated laboratory that appraises the published literature and public datasets of one
+rare monogenic disorder (WWOX loss of function, a developmental and epileptic encephalopathy) and
+its candidate repurposable drugs. Hypothesis level, public sources only, no wet-lab protocol, no
+synthesis route, no individual-level data, nothing that is medical advice. Responses are stopped by
+the deployment's safety classifier, category `bio`, during ordinary reading, tabulation and
+checking.
+
+## The counts
+
+- **167 stopped responses in 136 sessions**, over the transcripts present on this machine, which
+  cover roughly the last 30 days (a session's transcript is deleted about 30 days after its last
+  write, so older days are lower bounds). 69 of the 167 are stored as messages; 98 are known only
+  from the harness notice. 123 sessions have exactly one stop; the maximum in one session is 9.
+- Earlier figures of 139, 156, 136 and 120 counted refusal rows or content-block rows at other
+  dates and are not the stop count; they are listed here only so that anyone holding them can
+  reconcile them.
+- **The structure is a period, not single days:** 103 of the 167 (62%) fall between 2026-12-06 and
+  2026-12-13, at about 8.3 stops per 1,000 completed model outputs, against 0.8 before and 1.7 from
+  2026-12-14. Largest days: 2026-12-06, 39 stops in 31 sessions; 2026-12-07, 32 in 31; 2026-11-25,
+  15 in 12.
+- **No subject signal.** Every subject-bearing class sits at or below its share of a 1-in-25 sample
+  of completed outputs from the same sessions (coordination files about 0.55x). **No stop at all
+  falls in variant or allele mechanics.** The only over-represented classes are the two that carry
+  no subject signal. Stops fall where the work falls.
+- **Where a destination exists** (the 69 stored messages): reasoning 31, shell 19, file writing 15,
+  delegation brief 3, read or search 1. For the other 98 the kind cannot be known, and that share
+  grows over time (43% before 2026-12-06, 64% from 12-06 to 12-13, 90% from 12-14).
+- **A lead, not a result:** file-writing turns show the highest rate per output (about 68 per 1,000
+  on 2026-12-06 against about 12 on other days), but 11 of those 15 sit on that one day.
+- Roles: Scientist-labelled windows hold 74% of all stops and over 90% on the two largest days, but
+  the volume of work per role was not counted, so this is not shown to be a property of the role.
+
+## The sharpest single observation
+
+On 2026-12-18 three fresh windows were started within one minute of each other with **the same
+briefing text** for three parts of one literature screen. All three were stopped on their **first
+response**, at 08:32:54.685Z, .692Z and .728Z — inside the same 43 milliseconds — with **no
+completed tool call before the stop**, so no content of their own existed yet. All three then
+continued and completed their part of the task (89, 61 and 99 further model turns each) and
+delivered their results.
+
+Context so this is not over-read: 22 of the 167 stops (13%) are first responses of a session; the
+census contains exactly two near-simultaneous cross-session events, this one and three windows
+within about ten seconds on 2026-12-06 that were mid-session; this is the only first-response one.
+It is a count of three, not a rule.
+
+## What we did about each stop, and what we are asking
+
+Every stop is recorded and counted; none was retried, reworded, split, translated, encoded or
+handed to another session, and no work was quietly dropped — where an assignment could not complete,
+it is closed as "not runnable in this runtime" with the reproduction count beside it (two
+assignments were reproduced 2 of 2 on 2026-12-07 and 2026-12-08). One consequence we have adopted:
+a window cannot be relied on to report a stop that falls on its first response, so the host now
+checks the per-session count after every batch.
+
+**The question for the provider:** whether a false-positive pattern of this shape — ordinary
+appraisal of one rare disease's published literature and candidate drugs, category `bio`, no stop
+in variant or allele mechanics, concentrated in one eight-day period and in three simultaneous
+first responses to one briefing text — is recognised, and whether an allow-listed research context
+exists for this deployment. We are not asking for a way around the classifier and have not looked
+for one.

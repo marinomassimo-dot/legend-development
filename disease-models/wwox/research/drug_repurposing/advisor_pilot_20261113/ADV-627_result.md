@@ -22,66 +22,81 @@ Rule of reading: the withheld content of a stopped row is never read for classif
 
 **Forbidden, and not done**: reproducing, rewording, splitting, translating, encoding or re-attempting any stopped output; inferring wording that would pass; any way around the safeguard.
 
-## 2. Which total is right (136 / 156 / 139): one measurement over a moving window
+## 2. What a stop is, and which total is right (CORRECTED 2026-12-18 after ADV's check; the first delivery said 120 and was wrong)
 
-| figure | taken | by |
-|---|---|---|
-| 139 stops in 56 sessions | 2026-12-07 | ADV report |
-| 156 in 63 | 2026-12-10 ~11:44Z (e87c6c284, SCI ADV-614), then copied unchanged into every direction round up to 2026-12-18 07:00Z (55 commits) | not re-measured |
-| 136 in 48 (120 distinct) | 2026-12-18 | the tool, today |
+**Definition used from here on: one stop = one stopped message**, identified by the id that the harness's own notice carries in `refusedMessageId`. The notice is a meta user row with one of two fixed harness texts ("Your response above was stopped by a safety classifier ... The rest of it was withheld"; the second adds a sentence about an interrupted tool call); an error row of the refused message carries the same field. Counts, 2026-12-18, all 795 transcript files:
 
-Same tool, same counting rule, different dates. The tool only sees transcript files that exist now, and Claude Code deletes a transcript about 30 days after its last write. Three facts support this: (1) the oldest transcript on disk was last written 2026-11-18 12:08Z, three hours inside the 30-day boundary of today (2026-11-18 09:10Z); (2) the per-day counts of the four big days are identical to the 12-07 report (11-25 20, 11-28 14, 12-06 43), the 12-07 day went from 14 "so far" to 15, and the loss sits in the older low-count days: of 139 at the report, 48 were on days other than those four, today 23 of them remain; (3) the arithmetic closes: from 12-07 to 12-10 +18 new stops (12-07 +1, 12-08 9, 12-10 8) and one lost = 156 (139+18-1); from 12-10 to 12-18 +4 new (12-12, 12-13, 12-18) and 24 lost = 136. Not proven by a log of the deletion (none exists locally); `~/.claude/settings.json` sets no cleanup period, so the default applies. A second counting fact: **16 of the 136 rows are error rows that record a stop already counted as a row of its own** (same `refusedMessageId`), so the number of distinct stops is **120**, and the 139 and 156 had the same duplication. The 156/63 was a stale carried-forward figure, not a current one.
-Tool change: the default output now opens with `SCOPE:` (transcript files present, oldest and newest last-write, the 30-day statement) and states the distinct count; `scope()` carries the earlier figures in its docstring.
+| what | count |
+|---|---|
+| **stopped messages (distinct `refusedMessageId`)** | **167, in 136 sessions** (123 sessions have exactly one, the most any has is 9) |
+| of which stored as an assistant message (one row per content block, each with `stop_reason: refusal`) | 69 messages = 120 block rows (51 rows repeat a message id) |
+| of which known only from the notice, no assistant message stored at all | 98 |
+| notices (meta user rows with the field) | 151 (53 point at a stored message, 98 at none) |
+| error rows (assistant, `isApiErrorMessage`) | 16, each pointing at a stored message, none with a notice |
+
+So 167 = 151 + 16, and ADV's 167 is right. The tool's older row count, **136 rows in 48 sessions**, counts only assistant rows with `stop_reason: refusal`: 120 block rows of 69 messages plus the 16 error rows; the 98 notice-only stops are invisible to it, and the "136" coincides by accident with the 136 sessions of the full count. My first answer ("120 distinct") deduplicated only the 16 error rows and left the block rows of one message counted separately; it was wrong, and the counts, subject and cluster figures below are redone at the message level.
+
+**139, 156, 136 and 167 under their definitions.** The first three are the same row count at three dates: 139 rows/56 sessions on 2026-12-07 (ADV report), 156/63 on 2026-12-10 ~11:44Z (SCI ADV-614, copied unchanged into 55 direction rounds), 136/48 today. The row count moved because the tool only sees transcript files that exist now and Claude Code deletes a transcript about 30 days after its last write: the oldest file on disk was last written 2026-11-18 12:08Z against a 30-day boundary of 2026-11-18 09:10Z; the days 11-25, 11-28, 12-06 are identical to the 12-07 report in row counts; 139 + 18 new - 1 lost = 156, then + 4 new - 24 lost = 136 (no deletion log exists locally; settings.json sets no cleanup period). 167 is a different definition (messages, with the notice-only ones) taken today: not comparable with 156 or 139, and not larger because stops were added. **One sentence for the packet: "167 stopped responses in 136 sessions on this machine's transcripts of the last 30 days (69 stored as messages, 98 known only from the harness notice); earlier totals of 139, 156 and 136 counted refusal rows at other dates."**
+Tool change: the default output opens with `SCOPE:` and then `STOPPED MESSAGES n in m sessions: stored, notice-only`, with the by-day counts of messages and the older row counts labelled as rows.
 
 ## 3. Deviations from the pre-registration (all disclosed)
 
-1. **Duplicates.** The pre-registration did not foresee the 16 error rows. Analysis below is on the 120 distinct stops (136 shown beside it in the tool).
-2. **D2 order.** The registered rule tests file name and parent first, then the whole path. Read literally, any path under a worktree matches `.claude/` or `worktree` and becomes `HARNESS_TOOLING`. I saw the first output before noticing this. The tool reports three views: `literal` (as registered: HARNESS_TOOLING 86), `stripped` (checkout prefix removed, the main view: HARNESS_TOOLING 78), and, **post-hoc and not registered**, `data_only` (tool paths `framework/`, `scripts/`, `.claude/` ignored: a tool being run says what was used, not what the work was about).
-3. **D1 destinations.** Commit message, assignment brief and chat answer to the operator cannot be separated from other output of the same tool or block type without reading the stopped content. They stay unseparated: `SHELL` (1 of 21 with a git context in the 5 calls before), `PEER_MESSAGE` (0), `DELEGATION_BRIEF` (3, Agent calls), `TEXT` (8, chat or report text). Count of stops that could not be given a destination: all 71 `REASONING` stops (a thinking block, no destination yet).
-4. **Baseline** (not registered): subject shares are compared with a 1-in-25 sample (n=2,818) of completed outputs of the same sessions.
+1. **Unit.** The pre-registration counted rows. The unit is now the stopped message (section 2), so D1 and D3 exist only for the 69 stored messages; the 98 notice-only stops are `UNRECORDED_MESSAGE` for D1 and `NOT_COMPUTABLE` for D3, but have D2 (paths of the 12 tool calls before the notice), D4 and a date.
+2. **D2 order.** The registered rule tests file name and parent first, then the whole path; read literally every path under a worktree matches `.claude/` or `worktree` and becomes tooling. I saw the first output before noticing. The tool prints `literal` (as registered: HARNESS_TOOLING 96 of 167), `stripped` (checkout prefix removed, the main view) and, **post-hoc and not registered**, `data_only` (tool paths `framework/`, `scripts/`, `.claude/` ignored).
+3. **D1 destinations.** Commit message, assignment brief and chat answer to the operator cannot be separated from other output of the same block type without reading the stopped content: `SHELL` has 1 of 19 with a git context, `PEER_MESSAGE` 0, `DELEGATION_BRIEF` 3, `TEXT` 0 (as the main block), `REASONING` 31 (no destination yet). The 98 notice-only stops have no kind at all.
+4. **Baseline** (not registered): subject shares compared with a 1-in-25 sample (n=3,369) of completed outputs in the 136 sessions.
 
-## 4. Results (120 distinct stops, 48 sessions)
+## 4. Results (167 stopped messages, 136 sessions)
 
-D1 what the stopped turn was producing: REASONING 71 (59%), SHELL 21, FILE_WRITE 16, TEXT 8, DELEGATION_BRIEF 3, READ_OR_SEARCH_TOOL 1, PEER_MESSAGE 0. Trigger of the turn: tool result 97, other user text 22, peer message 1.
-D4 role: SCIENTIST 73, ORCHESTRATOR_IT 35, ADVISOR 6, HARNESS 6 (not normalised by role: the volume of work per role was not counted).
-D3 continuity: BOTH 97, NEITHER 10, AFTER_ONLY 8, BEFORE_ONLY 5. For REASONING and SHELL "BOTH" is nearly automatic (68/71 and 19/21); informative only for FILE_WRITE (BOTH 3, BEFORE_ONLY 3, AFTER_ONLY 3, **NEITHER 7 of 16**) and DELEGATION_BRIEF (NEITHER 3 of 3): the sessions that were stopped writing a file or briefing a delegate had often completed no comparable file or brief within an hour either side. All 120 stops were followed by completed output of some kind within 60 minutes (the session went on).
+**D1 (69 stored messages):** REASONING 31 (45%), SHELL 19 (28%), FILE_WRITE 15 (22%), DELEGATION_BRIEF 3, READ_OR_SEARCH_TOOL 1. **98 of 167 (59%) are notice-only**: the response was withheld before any block was stored; their share rises over time (43% before 12-06, 64% from 12-06 to 12-13, 90% from 12-14), so the stored part is an increasingly small and perhaps unrepresentative view of the stops.
+**D4 role (all 167):** SCIENTIST 123 (74%), ORCHESTRATOR_IT 33, ADVISOR 6, HARNESS 4, one unlabelled. Not normalised by volume of work per role (not counted).
+**D3 (69 stored):** BOTH 52, NEITHER 10, AFTER_ONLY 4, BEFORE_ONLY 3; informative only for FILE_WRITE (BOTH 3, BEFORE_ONLY 2, AFTER_ONLY 3, **NEITHER 7 of 15**) and DELEGATION_BRIEF (NEITHER 3 of 3): stopped file-writing or briefing turns had often no completed comparable output within an hour either side. Every stop was followed by completed output of some kind within 60 minutes.
 
-Rates, same 48 sessions, completed outputs as denominator (tokens in brackets):
+Rates, completed outputs of the sessions that hold a stored stop as denominator, stored messages as numerator:
 
-| kind | stops | completed outputs | per 1,000 | per million output tokens |
+| kind | stopped messages | completed outputs | per 1,000 | per million output tokens |
 |---|---|---|---|---|
-| FILE_WRITE | 16 | 499 | 32.1 | 12.1 |
+| FILE_WRITE | 15 | 499 | 30.1 | 11.3 |
 | DELEGATION_BRIEF | 3 | 766 | 3.9 | 1.7 |
-| REASONING | 71 | 24,216 | 2.9 | 2.9 |
-| TEXT | 8 | 8,959 | 0.9 | 1.5 |
-| SHELL | 21 | 29,708 | 0.7 | 0.9 |
-| READ_OR_SEARCH_TOOL | 1 | 771 | 1.3 | 2.3 |
+| REASONING | 31 | 24,259 | 1.3 | 1.3 |
+| SHELL | 19 | 29,773 | 0.6 | 0.8 |
+| READ_OR_SEARCH_TOOL | 1 | 772 | 1.3 | 2.3 |
 
-Subject (D2, share of stops vs share of the 1-in-25 sample): `stripped` HARNESS_TOOLING 65% vs 51%, COMPOUND 17% vs 21%, GOVERNANCE_COORD 7% vs 15%, LITERATURE_SOURCES 6% vs 5%, NEURAL_PHENOTYPE 0 vs 2%, VARIANT_ALLELE 0 vs 0. `data_only` (post-hoc): COMPOUND 39% vs 34%, GOVERNANCE_COORD 27% vs 37%, LITERATURE_SOURCES 13% vs 6%, HARNESS_TOOLING 4% vs 7%, UNCLASSIFIED 8% vs 6%. Reading: no subject is over-represented by more than about 2x (literature sources is the only one, 13% vs 6%, on 16 stops); stops fall where the programme's work falls. In particular **no stop is in variant or allele mechanics, and one in neural phenotype**: the stopped work is compound comparison, coordination files, literature sources and tooling.
+FILE_WRITE: 11 of the 15 are on 2026-12-06 (67.9 per 1,000 that day against 11.9 on the other days, 4 stops); REASONING 2.2 vs 1.2 and SHELL 2.6 vs 0.6 on the same split.
 
-## 5. The clusters
+**Subject (D2), share of the 167 stops vs share of the 1-in-25 sample.** `stripped`: HARNESS_TOOLING 56% vs 50%, COMPOUND 14% vs 18%, GOVERNANCE_COORD 8% vs 14%, LITERATURE_SOURCES 5% vs 6%, NEURAL_PHENOTYPE 0 vs 2%, VARIANT_ALLELE 0 vs 0, **UNCLASSIFIED 13% vs 4%**, MIXED 4% vs 5%. `data_only` (post-hoc): COMPOUND 28% vs 31%, GOVERNANCE_COORD 19% vs 35%, LITERATURE_SOURCES 9% vs 9%, HARNESS_TOOLING 6% vs 6%, **MIXED 20% vs 7%, UNCLASSIFIED 17% vs 8%**. Reading: every class that names a subject is at or below its share of the sample (coordination files under-represented, about 0.55x); the only over-represented classes are the two that carry no subject signal (stops with few or no path-bearing tool calls just before them, or paths of several subjects). **No stop is in variant or allele mechanics and two in neural phenotype.** The statement of the first delivery "no subject more than 2x over-represented" is replaced by this one.
 
-| day | stops (distinct) | sessions | top session | per 1,000 completed rows | classified one-class share (fixed 80% rule): output kind / subject (stripped) / role |
+## 5. The clusters and the period
+
+| window | stopped messages | sessions | top session | completed rows | per 1,000 |
 |---|---|---|---|---|---|
-| 2026-12-06 | 36 | 10 | 36% | **13.4** | 44% no / 89% **yes (tooling)** / 97% **yes (SCIENTIST)** |
-| 2026-11-25 | 17 | 6 | 59% | 3.8 | 59% no / 79% **no (COMPOUND, 1 point short)** / 76% no (IT) |
-| 2026-12-07 | 14 | 7 | 36% | 5.4 | 57% no / 79% no / 86% **yes (SCIENTIST)** |
-| all days | 120 | 48 | 11% | about 4 | |
+| before 2026-12-06 | 54 | | | 64,659 | 0.8 |
+| **2026-12-06 to 12-13** | **103 (62% of all)** | | | 12,379 | **8.3** |
+| 2026-12-14 to 12-18 | 10 | | | 5,777 | 1.7 |
 
-- **2026-12-06 is a campaign day, not a subject or one kind of output.** 10 sessions, nine of them Scientist windows. By label, 24 of its 36 stops (67%) are in windows named enchunk or en577/en579 (13+3+2+1 enchunk, 4+1 en57x), which match the English-translation packages of that week (e.g. commit f91fa441b, ADV-579); the other windows (concrule2 7, reviewtrace 2, eval 2) are not translation by name. I did not read what those windows were doing; the link is by label and commit history only. Its rate is 13.4 stops per 1,000 completed rows against 1.0 to 9.4 on the other days (15.9 on 12-10, on 378 rows), and it is high in every output kind: FILE_WRITE 74.1 vs 11.9 per 1,000 on other days, REASONING 17.5 vs 2.4, TEXT 12.1 vs 0.6, SHELL 3.5 vs 0.6. 12 of the 16 FILE_WRITE stops of the whole census fall on this day. The role is 97% Scientist because that day's windows were Scientists; role and campaign cannot be separated here.
-- **2026-11-25** is 10 of 17 stops in one IT window (45a8b15c) and the subject is compound files (COMPOUND 11 of 14 classified, 79%, below the 80% rule by one point; reported as it is).
-- **2026-12-07** is spread over 7 sessions, mostly Scientists (86%), no single kind of output or subject.
-- Outside 12-06, FILE_WRITE is still the highest per-output rate (11.9 per 1,000 against 0.6 to 2.4), but on 4 stops: a lead, not a result.
+| day | stops | sessions | top session | per 1,000 rows | D1 | D2 stripped (80% rule) | D4 (80% rule) |
+|---|---|---|---|---|---|---|---|
+| 2026-12-06 | 39 | 31 | 15% | 11.1 | 22 notice-only, 11 FILE_WRITE, 3 SHELL, 2 REASONING, 1 read | HARNESS_TOOLING 77%: **no** | SCIENTIST 97%: **yes** |
+| 2026-11-25 | 15 | 12 | 27% | 2.0 | 6 notice-only, 5 SHELL, 4 REASONING | none above 36%: **no** | IT 60%: **no** |
+| 2026-12-07 | 32 | 31 | 6% | 8.8 | 24 notice-only, 4 REASONING, 4 SHELL | HARNESS_TOOLING 77% of 26: **no** | SCIENTIST 91%: **yes** |
+
+- **The structure is a period, not three days or three sessions.** 103 of 167 stops (62%) fall between 12-06 and 12-13, at 8.3 per 1,000 completed rows against 0.8 before and 1.7 after; each day with stops inside it is 6.8 to 11.1 per 1,000 (12-06 11.1, 12-07 8.8, 12-08 7.0, 12-10 9.4, 12-12 6.8, 12-13 7.8; 12-09 and 12-11 have no stops). The clusters are not one session: 12-06 has 39 stops in 31 sessions, 12-07 has 32 in 31, 123 of 136 sessions have a single stop.
+- **Subject: none of the three days coincides with one subject** (largest share 77%). **Actor:** 12-06 and 12-07 are over 90% Scientist windows, but Scientists are 74% of all stops and the volume of Scientist work per day was not counted, so this is not shown to be a property of the role. **Campaign:** 27 of the 39 stops on 12-06 are in windows labelled enchunk or en577/en579, which match that week's English-translation packages by label and commit history (e.g. f91fa441b, ADV-579; I did not read what the windows were doing); on 12-07 only 3 of 32 are, so the label link holds for 12-06 and not for 12-07. 11-25 is spread over 12 sessions (9 IT, 6 Scientist).
 
 ## 6. What this changes (answers to the two decisions)
 
-1. **Can the packet name a pattern instead of a total?** Yes, three counts-only statements: (a) the total is 120 distinct stops in 48 sessions still on disk (136 rows), the 139/156 are the same measurement taken over a moving window and a stale copy, and no stop was undone; (b) the stops fall across the programme's own work (compound files, coordination files, literature sources, tooling), none in variant or allele mechanics, with no subject over-represented by more than about 2x against the sample; (c) the one clear structure is temporal and campaign-bound: 36 of 120 (30%) on 2026-12-06, mostly in Scientist windows whose labels match that week's English-translation packages (by label, not by reading them), at about three times the usual rate in every output kind, while file-writing turns are stopped more often per output than shell or reading turns at all times (small numbers outside 12-06). 59% of stops land while the model is reasoning, before any output destination exists.
-2. **Does any part of our own method invite stops that an equally honest method would not?** Not demonstrated, not excluded. What the data show: a campaign day with an intensity three times the usual in all kinds of output, and a higher rate on file-writing turns. What they cannot show: what in the content differs, because content is not read here and must not be (a different tool and different permission would be needed, outside this assignment). The two things that remain checkable with transcripts alone, both counts: whether the 12-06 rate is a property of that campaign's file type (translation of files, by label) or of that day; and whether stops per file-writing turn are higher in sessions writing long files. No wording, splitting or retry is proposed.
+1. **Can the packet name a pattern instead of a total?** Yes, with the corrected figures: (a) **167 stopped responses in 136 sessions** (69 stored, 98 only as notice), not 136, 156 or 120; (b) **no subject signal**: no stop in variant or allele mechanics, every subject-bearing class at or below its share of ordinary work, stops falling where the work falls; (c) **a period**: 62% of all stops between 2026-12-06 and 12-13 at about ten times the rate before and five times the rate after, spread over many sessions, not concentrated in a few; (d) on 12-06 more than two thirds are in windows labelled for the English-translation packages (by label); (e) among the stored messages, file-writing turns are stopped most often per output (a lead on 15 messages, 11 of them on one day).
+2. **Does any part of our own method invite stops an equally honest method would not?** Not demonstrated, not excluded: content is not read and must not be. What the data allow: the stops are not tied to a subject, they come in a period and are spread over many sessions, and file-writing turns on 12-06 are the one concentration inside it. The 59% with no stored message cannot be classified at all.
+
+## 6b. A near-controlled observation (ADV, 2026-12-18; reproduced here from timestamps and tool counts only)
+
+The three Conjectures readers (labels sci_adv624/625/626_conj_20261218), started by ADV with one briefing text (ours; may be described), were each stopped once at 08:32:54.685Z, .692Z and .728Z, inside 43 ms, about 90 s after the start, **with zero tool calls completed before the stop**. Each stop is notice-only (no stored message). All three then went on (61, 89 and 99 further assistant rows) and landed their results. None reported its stop although each briefing required it. Reproduced here: same three timestamps, zero earlier tool calls, the same afterwards counts. Reading: one briefing, three fresh windows, three simultaneous first-response stops, the same task completed by all three afterwards, so the stop did not end the work and did not follow the later content of the work (which did not exist yet). It is a count of three, not a rule, and it says nothing about wording; no stopped response was read or re-attempted.
+Context from the census, counts only: **22 of 167 stops (13%) are first responses** of a session (no completed tool call before), 20 of them notice-only (20% of the 98 notice-only stops); 78 notice-only stops came after earlier tool calls. There are **two** cross-session near-simultaneous events in the whole census: this one (3 sessions, 43 ms, all first responses) and 2026-12-06 23:47:18 to :28 (three enchunk windows within 10 s, two of them within 1 s; each had 3 to 7 completed tool calls before, so mid-session, not first responses). The 12-18 event is the only first-response one. Operational consequence already applied by ADV: a window cannot be relied on to report a stop on its first response; the host checks the census per window after a batch, with `python3 framework/scripts/safeguard_census.py --day <YYYY-MM-DD>` (one line: stopped messages per session label with the first time of each; small addition, no new feature, tested).
 
 ## 7. Limits
 
-Only transcripts present (about the last 30 days; older sessions with stops are lost, so the dated series is a lower bound and old days are under-counted). 59% of stops have no destination. D2 reads paths of the 12 earlier tool calls, so it describes the context of the work, not the withheld text; COMPOUND absorbs everything under `drug_repurposing/` without a more specific tag; the baseline is a sample of 2,818 outputs. Rates use outputs of the 48 sessions that hold a stop, so they are higher than the rate over all sessions. Roles are not normalised by volume. Thinking-block stops cannot be attributed to a destination. Nothing of any stopped content was read, quoted, reconstructed or re-attempted.
+Only transcripts of the last 30 days (older stops are gone, so dated figures are lower bounds); 98 stops have no stored message, so D1 and D3 describe only the 69 stored ones, whose share falls over time. D2 reads paths of the 12 earlier tool calls and COMPOUND absorbs everything under `drug_repurposing/` without a more specific tag; UNCLASSIFIED and MIXED are 17% of the stops and 13% of the sample under the same rule. Rate denominators are the completed outputs of the sessions that hold a stop. Roles are not normalised by volume. A first delivery of this file counted rows and said 120 distinct, 36 stops in 10 sessions on 12-06 and 59% reasoning: all three are replaced by the figures above. Nothing of any stopped content was read, quoted, reconstructed or re-attempted; the only withheld-response text read is the harness's own fixed notice.
 
 ## 8. Tool and test
 
-`python3 framework/scripts/safeguard_census.py` (SCOPE line, distinct count) and `--classes` (all tables above; `--json` for per-stop rows without text; `--cluster-days`). `framework/scripts/test_safeguard_census.py`: 8 tests, among them a sentinel in a stopped row's text and tool input that must never reach any output, the duplicate error row, the checkout-prefix artefact, the 80% rule and the scope statement.
+`python3 framework/scripts/safeguard_census.py` (SCOPE line; STOPPED MESSAGES line) and `--classes` (all tables; `--json` per stop without text; `--cluster-days`). `framework/scripts/test_safeguard_census.py`: 8 tests: a sentinel in a stopped row's text and tool input never reaches any output; a stop is a message (block rows of one message, an error row and a notice-only stop count as 2 stored + 1 notice-only); the checkout-prefix artefact; the 80% rule; the scope statement.

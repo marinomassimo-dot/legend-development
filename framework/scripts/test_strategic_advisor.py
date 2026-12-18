@@ -3026,5 +3026,152 @@ class OrdinaryWorkDoesNotNeedIt(unittest.TestCase):
             else:
                 self.assertFalse(imports, path.name)
 
+class LedgerIdsAndDelivered(Base):
+    """ADV-629 (2026-12-18). Defect 1: `assign` numbered from the count of ledger rows and reused ids that result files already carried. Defect 2: the state never advances when work comes back, so rotation and
+    status showed delivered assignments as open. The tool now reads the artefacts; the ledger and `deliver`'s vocabulary are untouched."""
+
+    TEXT = ("## Assignments\n### ASSIGNMENT 1\nkey: {key}\nrecipient: Science\nquestion: q\nwhy_now: w\nroadmap_link: r\nrelated_work: rw\nsources: s\ndecision_changed_by_result: d\n"
+            "perimeter_and_budget: p\nmethod_autonomy: m\ndeliver_to: Orchestrator\nduplicate_check: c\n")
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.repo = _repo_with_records(self.tmp, {"ORCH-CLOSED": "COMPLETE"})
+        self.patches = [patch.object(sa, "ROOT", self.repo), patch.object(sa, "STATE_DIR", self.tmp / "state"), patch.dict(os.environ, {"LEGEND_ADVISOR_NOW": "2026-12-18T10:00:00Z"})]
+        for each in self.patches:
+            each.start()
+        self.campaign.mkdir(exist_ok=True)
+        (self.campaign / "budget.json").write_text(json.dumps({"expires_utc": "2026-11-14T00:00:00Z", "max_invocations": 1, "max_assignments": 1}))
+        (self.campaign / sa.CONTINUOUS).write_text(json.dumps({"mode": "continuous", "authorised_utc": "2026-11-14T00:00:00Z"}))
+        for n in (1, 2):
+            self.log(id=f"ADV-{n:03d}", state="DRAFTED", key=f"old-{n}", recipient="Science")
+
+    def tearDown(self) -> None:
+        for each in reversed(self.patches):
+            each.stop()
+        super().tearDown()
+
+    def log(self, **row) -> None:
+        with (self.campaign / "assignments.jsonl").open("a") as fh:
+            fh.write(json.dumps({"utc": "2026-12-01T08:00:00Z", **row}) + "\n")
+
+    def touch(self, rel: str) -> None:
+        path = self.campaign.parent / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("x", encoding="utf-8")
+
+    def test_the_name_rule_carries_an_id_only_as_a_whole_number(self) -> None:
+        carried = lambda name: [int(m.group(1)) for m in sa.ID_IN_NAME.finditer(name)]
+        self.assertEqual([615], carried("ADV-615_result.md"))
+        self.assertEqual([298], carried("adv298_functional_vs_structural_myelin_it_20261128"))
+        self.assertEqual([298], carried("RESULT_ADV298_IT_20261128.md"))
+        self.assertEqual([12], carried("ADV-12.md"), "ADV-12 is not ADV-120")
+        self.assertEqual([], carried("adv20261208_note"), "more than four digits is a date, not an id")
+        self.assertEqual([], carried("badv615.md"), "a letter before adv is another word")
+
+    def test_the_next_id_is_above_every_id_the_ledger_or_an_artefact_carries(self) -> None:
+        """The old rule gave ADV-003 here (two ledger rows, plus one)."""
+        self.touch("campaign/ADV-615_result.md")
+        (self.campaign.parent / "brainstorm" / "adv620_x").mkdir(parents=True)
+        self.touch("campaign/assignments/ADV-627.md")
+        number, basis = sa.next_assignment_number(self.campaign, {"ADV-001": {}, "ADV-002": {}})
+        self.assertEqual(628, number)
+        self.assertIn("ADV-627", basis)
+        self.assertIn("assignments/ADV-627.md", basis)
+
+    def test_assign_skips_what_artefacts_carry_and_two_in_a_row_do_not_collide(self) -> None:
+        self.touch("campaign/ADV-615_result.md")
+        self.touch("campaign/ADV-616_result.md")
+        first = sa.register_assignments(self.campaign, "HOST", self.TEXT.format(key="first-new"), origin="host")
+        second = sa.register_assignments(self.campaign, "HOST", self.TEXT.format(key="second-new"), origin="host")
+        self.assertEqual(["ADV-617", "ADV-618"], [first[0]["id"], second[0]["id"]])
+        self.assertTrue((self.campaign / "assignments" / "ADV-617.md").is_file())
+        self.assertEqual("x", (self.campaign / "ADV-615_result.md").read_text(), "a delivered result is never touched")
+        row = [e for e in sa._events(self.campaign) if e.get("id") == "ADV-617"][0]
+        self.assertIn("ADV-616", row["id_basis"])
+
+    def test_an_id_carried_by_an_artefact_is_refused_and_the_refusal_names_it(self) -> None:
+        self.touch("brainstorm/adv040_consumption_it/RESULT_ADV040_IT.md")
+        message = sa.allocation_refusal(self.campaign, 40)
+        self.assertIn("ADV-040 is already carried by", message)
+        self.assertIn("brainstorm/adv040_consumption_it", message)
+        self.assertEqual("", sa.allocation_refusal(self.campaign, 41))
+        with patch.object(sa, "next_assignment_number", return_value=(40, "forced")):
+            self.assertEqual([], sa.register_assignments(self.campaign, "HOST", self.TEXT.format(key="forced-collision"), origin="host"))
+        rejected = [e for e in sa._events(self.campaign) if e["state"] == "REJECTED" and e["key"] == "forced-collision"]
+        self.assertEqual(1, len(rejected))
+        self.assertIn("adv040_consumption_it", rejected[0]["why"])
+        self.assertFalse((self.campaign / "assignments" / "ADV-040.md").exists())
+
+    def test_delivered_work_on_disk_marks_the_state_beside_it_and_the_brief_does_not(self) -> None:
+        self.log(id="ADV-050", state="DRAFTED", key="k50", recipient="Orchestrator")
+        self.log(id="ADV-051", state="DRAFTED", key="k51", recipient="Orchestrator")
+        self.log(id="ADV-052", state="DRAFTED", key="k52", recipient="Orchestrator")
+        self.touch("campaign/assignments/ADV-050.md")                              # the brief is the assignment, not its delivery
+        self.touch("brainstorm/adv051_x_it/RESULT_ADV051_IT.md")
+        self.log(id="ADV-052", state="STRAND", strand="s", basis="withdrawn before sending: duplicate of ADV-012")
+        states = sa.assignment_states(self.campaign)
+        self.assertNotIn("closed", states["ADV-050"])
+        self.assertEqual("DELIVERED", states["ADV-051"]["closed"])
+        self.assertTrue(states["ADV-051"]["closed_by"].endswith("RESULT_ADV051_IT.md"), states["ADV-051"]["closed_by"])
+        self.assertEqual("WITHDRAWN", states["ADV-052"]["closed"])
+        self.assertEqual(["DRAFTED"], states["ADV-051"]["levels"], "the transport's evidence levels are not rewritten, and no new state value appears")
+        self.assertEqual("DRAFTED", states["ADV-051"]["highest"])
+        text = sa.render_assignment_states(states)
+        self.assertIn("DELIVERED", text)
+        self.assertIn("RESULT_ADV051_IT.md", text)
+
+    def test_rotation_does_not_list_delivered_or_withdrawn_work_as_open(self) -> None:
+        for i, hhmm in enumerate(("01:00", "02:00", "03:00")):
+            sa.record_strand(self.campaign, f"X{i}", "agents", "test", at=f"2026-12-18T{hhmm}:00Z")
+        self.log(id="ADV-060", state="DRAFTED", key="k60", recipient="Science", strand="myelin", utc="2026-12-18T04:00:00Z")
+        self.log(id="ADV-061", state="DRAFTED", key="k61", recipient="Science", strand="myelin", utc="2026-12-18T04:00:00Z")
+        self.touch("brainstorm/adv060_x/RESULT_ADV060.md")
+        before = sa.rotation_status(self.campaign)
+        self.assertEqual(["ADV-061"], before["open_other"])
+        self.assertEqual(["ADV-060"], before["closed_by_evidence"])
+        self.assertIn("ADV-060", before["line"])
+        self.touch("brainstorm/adv061_x/RESULT_ADV061.md")
+        after = sa.rotation_status(self.campaign)
+        self.assertEqual([], after["open_other"])
+        self.assertEqual("DUE", after["state"], "nothing is in flight, so the rotation is owed")
+
+    def test_status_prints_the_evidence_beside_the_state(self) -> None:
+        self.log(id="ADV-070", state="DRAFTED", key="k70", recipient="Science")
+        self.touch("brainstorm/adv070_x/RESULT_ADV070.md")
+        out = sa.status(self.campaign)
+        self.assertIn("ADV-070 [Science] k70", out)
+        self.assertIn("DELIVERED by evidence, not open work: brainstorm/adv070_x/RESULT_ADV070.md", out)
+
+
+class LedgerFixtureOfTheRealCampaign(unittest.TestCase):
+    """The dated reconciliation record of 2026-12-18 is the fixture: its seven delivered ids come back delivered with their own result as evidence, and ADV-126 is not open work."""
+
+    REAL = Path(__file__).resolve().parents[2]
+    CAMPAIGN = REAL / "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113"
+
+    def test_the_seven_delivered_ids_are_delivered_and_adv_126_is_not_open(self) -> None:
+        record = (self.CAMPAIGN / "assignments/DELIVERED_RECONCILIATION_20261218.md").read_text(encoding="utf-8")
+        rows = re.findall(r"^\| (ADV-\d+) \| `[^`]+` \| `([^`]+)` \| [0-9a-f]+ \|", record, re.M)
+        self.assertEqual(7, len(rows))
+        with patch.object(sa, "ROOT", self.REAL):
+            states = sa.assignment_states(self.CAMPAIGN)
+            carried = sa.artefacts_by_id(self.CAMPAIGN)
+            for ident, path in rows:
+                self.assertEqual("DELIVERED", states[ident].get("closed"), ident)
+                self.assertIn("advisor_pilot_20261113/" + path, carried[int(ident[4:])], f"{ident}: the fixture's own result is among the artefacts that carry it")
+            self.assertEqual("WITHDRAWN", states["ADV-126"].get("closed"))
+            rotation = sa.rotation_status(self.CAMPAIGN)
+        for ident in [i for i, _ in rows] + ["ADV-126"]:
+            self.assertNotIn(ident, rotation["open_other"] + rotation["open_same"], ident)
+
+    def test_the_hand_written_ids_pass_the_new_check(self) -> None:
+        """ADV-627, ADV-628 and ADV-629 were written by hand: each is carried by one assignment brief and nothing collides with a different delivered artefact."""
+        with patch.object(sa, "ROOT", self.REAL):
+            carried = sa.artefacts_by_id(self.CAMPAIGN)
+            for n in (627, 628, 629):
+                self.assertTrue(any(p.endswith(f"assignments/ADV-{n}.md") for p in carried[n]), n)
+            self.assertGreater(sa.next_assignment_number(self.CAMPAIGN, {})[0], 629)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
