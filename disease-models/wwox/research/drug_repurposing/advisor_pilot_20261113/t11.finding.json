@@ -1,0 +1,24 @@
+{
+  "id": "wwox-stop-rna-t11",
+  "source": "ADV-623_result.md",
+  "source_blob": "01e43ec147ad01dbbf41d4f55d410e594ec37b3e",
+  "line": 50,
+  "pmid": "35573960",
+  "topics": [
+    "WWOX stop-bearing RNA"
+  ],
+  "related": [
+    "RP-064"
+  ],
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "context": "Riva 2022, Figure 1C. Fibroblast RNA. Assignment follows from the reported genotype.",
+  "endpoint": "Endpoint RT-PCR across exon 6, 33 cycles.",
+  "finding": "WWOX c.790C>T (p.Arg264Ter) fibroblast RT-PCR is consistent with a detectable stop-bearing RNA alongside a shorter exon-6 deletion product.",
+  "limits": "Qualitative band assignment. Gel intensity cannot establish allele abundance or NMD. No neuronal, drug or readthrough result. Do not compare band intensity between studies.",
+  "evidence_sets": [
+    "pmid35573960-wwox-rt-pcr"
+  ],
+  "show_limits": true,
+  "version": "2026-12-18.1"
+}

@@ -78,6 +78,8 @@ Text/legend statement: "RT-PCR by fibroblasts showing that the proband and his f
 
 ## 6 · Other held sources with transcript-level data on a WWOX stop allele
 
+**Scope update, 18 December 2026.** The search result below records the 13 December review. [Census entry T-12](WWOX_T12_source.md) adds a qualitative stop-bearing cDNA observation at c.864G>A in a different cell system (PMID 42397075). The observation does not replicate the c.790C>T result. Neither source quantifies an allele-specific response to NMD inhibition. The decision in section 7 stands.
+
 By content search (§2): **none found.** The held items that touch transcripts or NMD for WWOX are not stop alleles:
 
 | PMID | Allele class | What is shown | Unit | Bearing |
