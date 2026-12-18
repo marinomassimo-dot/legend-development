@@ -1259,6 +1259,56 @@ class SafePushReviewOnAddedLines(unittest.TestCase):
         self.assertEqual(sp.review_on_added(self.GATE_OUT, ""), ["REVIEW ON ADDED LINES: 0 (of 7 REVIEW lines on the tree)"])
 
 
+class SafePushReviewReraisedByDigest(unittest.TestCase):
+    """2026-12-18 (ADV-638): IT read the REVIEW lines of two landings and 26 of 27 were chaff: one input hash on a generated page's long line re-raised every code on it. A line that differs
+    from the line it replaces only in hexadecimal digests is counted apart, and listed, never hidden; anything else stays in the first list."""
+    H1, H2 = "a" * 8 + "0123456789abcdef" + "b" * 8 + "1" * 8, "f" * 8 + "fedcba9876543210" + "9" * 16
+    OLD = f'<script id="data">{{"input_hash":"{H1}","n":3,"text":"a single patient beside the allele"}}</script>'
+    GATE_OUT = ("VERDICT: PASS\n"
+                "[REVIEW] SINGLE_PATIENT_NEAR_ALLELE view/index.html:5 — A single patient. Not blocked.\n"
+                "[REVIEW] DESCRIBED_INDIVIDUAL_NEAR_ALLELE view/index.html:5 — Text. Also line(s) 7.\n"
+                "[REVIEW] DRUG_DOSE_OR_LEVEL_FIGURE view/index.html:7 — Text.\n"
+                "[REVIEW] CODE_OTHER notes.md:2 — Text.\n")
+
+    def diff(self, old: str, new: str, extra: str = "") -> str:
+        return (f"diff --git a/view/index.html b/view/index.html\n--- a/view/index.html\n+++ b/view/index.html\n@@ -5 +5 @@\n-{old}\n+{new}\n" + extra)
+
+    def test_a_line_that_changes_only_a_digest_is_counted_apart_and_still_listed(self):
+        sp = _load_tool()
+        said = sp.review_on_added(self.GATE_OUT, self.diff(self.OLD, self.OLD.replace(self.H1, self.H2)))
+        self.assertEqual(said[0], "REVIEW ON ADDED LINES: 0 (of 4 REVIEW lines on the tree; 2 more re-raised by a digest-only change of the same line, listed below)")
+        self.assertTrue(said[1].startswith("REVIEW RE-RAISED BY A DIGEST-ONLY CHANGE OF THE SAME LINE: 2"))
+        self.assertEqual(said[2:], ["  DESCRIBED_INDIVIDUAL_NEAR_ALLELE view/index.html:5", "  SINGLE_PATIENT_NEAR_ALLELE view/index.html:5"])
+        self.assertEqual(sp.review_tail(said), "  review_reraised=2 (see REVIEW ON ADDED LINES above)")
+
+    def test_a_word_a_figure_or_an_unpaired_line_is_never_moved_to_the_second_list(self):
+        sp = _load_tool()
+        for new in (self.OLD.replace(self.H1, self.H2).replace("a single patient", "a single patient aged 3 years"),      # a word changed beside the digest
+                    self.OLD.replace(self.H1, self.H2).replace('"n":3', '"n":300'),                                          # a figure changed beside the digest
+                    self.OLD.replace("beside the allele", "beside the allele of the reference genotype"),                    # no digest involved
+                    self.OLD.replace(self.H1, "a1b2c3")):                                                                    # a short token is not a digest
+            said = sp.review_on_added(self.GATE_OUT, self.diff(self.OLD, new))
+            self.assertTrue(said[0].startswith("REVIEW ON ADDED LINES: 2 ") and "re-raised" not in said[0], said)
+        unpaired = (f"diff --git a/view/index.html b/view/index.html\n--- a/view/index.html\n+++ b/view/index.html\n@@ -5 +5,2 @@\n-{self.OLD}\n+{self.OLD.replace(self.H1, self.H2)}\n+an added line\n")
+        self.assertTrue(sp.review_on_added(self.GATE_OUT, unpaired)[0].startswith("REVIEW ON ADDED LINES: 2 "))
+
+    def test_both_lists_appear_when_one_line_changed_a_digest_and_another_is_new(self):
+        sp = _load_tool()
+        gate = self.GATE_OUT.replace("notes.md:2", "view/index.html:2")
+        said = sp.review_on_added(gate, self.diff(self.OLD, self.OLD.replace(self.H1, self.H2), "@@ -0,0 +2 @@\n+a new sentence\n"))
+        self.assertEqual(said[0], "REVIEW ON ADDED LINES: 1 (of 4 REVIEW lines on the tree; 2 more re-raised by a digest-only change of the same line, listed below); read these before the next push")
+        self.assertEqual(said[1], "  CODE_OTHER view/index.html:2")
+        self.assertEqual(said[2].split(":")[0], "REVIEW RE-RAISED BY A DIGEST-ONLY CHANGE OF THE SAME LINE")
+        self.assertEqual(sp.review_tail(said), "  review_on_added=1 review_reraised=2 (see REVIEW ON ADDED LINES above)")
+
+    def test_the_digest_rule_is_exact(self):
+        sp = _load_tool()
+        self.assertTrue(sp.hash_only_change(f"x {self.H1} y", f"x {self.H2} y"))
+        self.assertFalse(sp.hash_only_change("same", "same"))
+        self.assertFalse(sp.hash_only_change(f"x {self.H1} y", f"x {self.H2} z"))
+        self.assertFalse(sp.hash_only_change("x deadbeef y", "x cafebabe y"))                                                    # eight digits are not a digest
+
+
 class SafePushViewCurrency(unittest.TestCase):
     """2026-11-24 (ADV): a committed derived view that is behind its sources turned CI red for hours because nothing before the landing checked it. `check` and the i18n inventory check
     (about 12 s together) now run before the gate; a stale answer refuses and names the regeneration commands."""

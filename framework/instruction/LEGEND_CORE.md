@@ -63,6 +63,8 @@ Write first-party repository content in English, including registry entries, kno
 Atlas text, reviews and generated descriptions. Preserve source identifiers and locators. Label
 translations of source passages and keep each translation traceable to its original.
 
+In a sentence about the reference genotype, a study or its authors, the subject is the class or the study and the pronoun is not gendered unless a source states one, in a fresh sentence as much as in a translation: write "relevant for the reference genotype", not "relevant for her" (the Italian "per lei" had carried a gender onto the class), and "in its WWOX-DEE cohort", not "in his WWOX-DEE cohort" (the Italian "nella sua coorte" is neutral and the cohort belongs to the study; both corrected 2026-12-18, ADV-640).
+
 ---
 
 ## 3. EPISTEMIC DISCIPLINE
