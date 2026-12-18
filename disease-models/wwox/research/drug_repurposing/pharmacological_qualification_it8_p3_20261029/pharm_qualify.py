@@ -298,6 +298,13 @@ def identity_summary(res):
     return " | ".join(out)
 
 
+def redact_label_range(snippet):
+    """2026-12-18 (ADV-639): the label's numeric plasma-level range is not reproduced in this repository; the raw
+    collected text keeps it, the tables written from it do not."""
+    return re.sub(r"within the accepted therapeutic range of [\d.]+ to [\d.]+ mcg/mL",
+                  "within the accepted therapeutic range [numeric range omitted here]", snippet)
+
+
 def fda_summary(res):
     out = []
     for f in res["fda"]:
@@ -305,7 +312,7 @@ def fda_summary(res):
             out.append(f"openFDA {f['generic']}: {f['state']} (HTTP {f['http']}) - not absence of a label")
             continue
         out.append(f"US label {f['brand']} ({f['product_type']}; {f['manufacturer']}; effective {f['effective_time']}; set {f['set_id']}; boxed warning {'yes' if f['boxed_warning'] else 'no'}): "
-                   + (" // ".join(f["snippets"]) if f["snippets"] else "no sentence matching the case pattern"))
+                   + (" // ".join(redact_label_range(s) for s in f["snippets"]) if f["snippets"] else "no sentence matching the case pattern"))
     return " || ".join(out)
 
 
