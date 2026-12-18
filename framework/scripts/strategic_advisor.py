@@ -2070,6 +2070,97 @@ def _log_assignment(campaign: Path, row: dict[str, Any]) -> None:
         handle.write(json.dumps({**row, "utc": _utc(_now())}, sort_keys=True) + "\n")
 
 
+ID_IN_NAME = re.compile(r"(?<![A-Za-z0-9])adv[-_ ]?0*(\d{1,4})(?![0-9])", re.I)
+"""The artefact-matching rule (ADV-629, fixed before the tests): a file or folder NAME carries assignment N when it contains `adv`, an optional `-`, `_` or space, optional zeros, then N, and no
+digit after it, with no letter or digit before `adv`. `ADV-615_result.md`, `adv298_functional_..._20261128`, `RESULT_ADV298_IT_20261128.md` carry 298 and 615; `ADV-12` does not carry 120 and
+`adv20261208` carries nothing (more than four digits). Contents of files are never read."""
+BRIEF_DIR = "assignments"      # `assignments/ADV-nnn.md` is the assignment itself: it carries the id (so the id is taken) but it is not delivered work
+
+
+def _tracked_names(base: Path, campaign: Path) -> set[str]:
+    """Paths under `base` (the folder that holds the campaign and its sibling brainstorm folders), relative to it: what is tracked on HEAD and on the published main (a delivery that landed there and is not
+    merged into this checkout yet), plus everything on disk in the campaign folder itself (a new brief or result not committed yet). Outside this repository (tests) the whole `base` is walked."""
+    names: set[str] = set()
+
+    def walk(top: Path) -> None:
+        for dirpath, dirnames, filenames in os.walk(top):
+            dirnames[:] = [d for d in dirnames if d != ".git"]
+            for entry in dirnames + filenames:
+                if "adv" in entry.lower():
+                    names.add((Path(dirpath) / entry).relative_to(base).as_posix())
+
+    try:
+        rel = base.resolve().relative_to(ROOT).as_posix()
+    except ValueError:
+        walk(base)
+        return names
+    walk(Path(campaign))
+    for ref in ("HEAD", f"{PUBLISHED_REMOTE}/main"):
+        done = subprocess.run(["git", "-C", str(ROOT), "ls-tree", "-r", "--name-only", ref, "--", rel], capture_output=True, text=True, errors="replace", check=False)
+        for line in done.stdout.splitlines():
+            if "adv" in line.lower():
+                names.add(line[len(rel) + 1:] if line.startswith(rel + "/") else line)
+    return names
+
+
+def artefacts_by_id(campaign: Path) -> dict[int, list[str]]:
+    """Assignment number -> the paths (relative to the folder that holds the campaign and its sibling brainstorm folders) of every file or folder whose name carries it, shortest carrying prefix first."""
+    base = Path(campaign).parent
+    found: dict[int, set[str]] = {}
+    for name in _tracked_names(base, Path(campaign)):
+        parts = name.split("/")
+        for i, part in enumerate(parts):
+            for m in ID_IN_NAME.finditer(part):
+                found.setdefault(int(m.group(1)), set()).add("/".join(parts[:i + 1]))
+    return {n: sorted(v, key=lambda x: (x.count("/"), x)) for n, v in found.items()}
+
+
+RESULT_NAMES = (re.compile(r"result", re.I), re.compile(r"record|consumption|closure", re.I), re.compile(r"summary|report", re.I))
+
+
+def delivered_by_evidence(paths: list[str]) -> str:
+    """The path that shows delivered work: not the assignment brief itself (`assignments/ADV-nnn.md`)."""
+    candidates = [p for p in paths if BRIEF_DIR not in p.split("/")[:-1] and not p.endswith(".jsonl")]
+    for rx in RESULT_NAMES:                                    # a RESULT file first, then a record, then a report; else the shortest carrying folder or file
+        hit = next((p for p in candidates if rx.search(p.split("/")[-1])), "")
+        if hit:
+            return hit
+    return candidates[0] if candidates else ""
+
+
+def next_assignment_number(campaign: Path, drafted: dict[str, Any]) -> tuple[int, str]:
+    """The next free number: above every id the ledger holds and every id any artefact of the campaign carries (a result file, a folder, an assignment brief). The count of ledger rows is NOT the id: on
+    2026-12-18 `len(drafted) + 1` reused ADV-615 and ADV-616 (and would have reused the ids up to ADV-626) because those ids exist only as result files."""
+    ledger = {int(m.group(1)) for e in _events(Path(campaign)) if e.get("id") for m in [re.fullmatch(r"ADV-(\d+)", str(e["id"]))] if m}
+    ledger |= {int(i[4:]) for i in drafted if re.fullmatch(r"ADV-\d+", i)}
+    carried = artefacts_by_id(campaign)
+    top = max(ledger | set(carried), default=0)
+    where = "the ledger" if top in ledger and top not in carried else (carried[top][0] if top in carried else "the ledger")
+    unledgered = sum(1 for n in carried if n not in ledger)
+    return top + 1, f"above ADV-{top:03d} (highest id carried, in {where}); {unledgered} ids are carried by artefacts with no ledger row"
+
+
+def allocation_refusal(campaign: Path, number: int) -> str:
+    """Empty when no artefact carries ADV-<number>; else the refusal text, naming what was found."""
+    found = artefacts_by_id(campaign).get(number, [])
+    return f"ADV-{number:03d} is already carried by: " + "; ".join(found[:6]) + (f" and {len(found) - 6} more" if len(found) > 6 else "") if found else ""
+
+
+def closed_by_evidence(campaign: Path, ident: str, events: list[dict[str, Any]], carried: dict[int, list[str]] | None = None) -> tuple[str, str]:
+    """(`DELIVERED`, path) when delivered work carries the id; (`WITHDRAWN`, basis) when a STRAND event of the ledger gives a basis that starts with "withdrawn"; else ("", ""). Reading only: the ledger
+    row and `deliver`'s vocabulary are untouched, so no other tool meets a new state value."""
+    m = re.fullmatch(r"ADV-(\d+)", ident)
+    if not m:
+        return "", ""
+    path = delivered_by_evidence((carried if carried is not None else artefacts_by_id(campaign)).get(int(m.group(1)), []))
+    if path:
+        return "DELIVERED", path
+    for e in reversed(events):
+        if e.get("id") == ident and e.get("state") == "STRAND" and re.match(r"(?i)\s*withdrawn", str(e.get("basis", ""))):
+            return "WITHDRAWN", str(e["basis"])[:160]
+    return "", ""
+
+
 def register_assignments(campaign: Path, label: str, text: str, *, origin: str = "assessment") -> list[dict[str, str]]:
     """Serialise only draft-id allocation, not research, delivery or consultation."""
     lock = _state_path(Path(campaign)).parent / "assignments.lock"
@@ -2095,12 +2186,16 @@ def _register_assignments(campaign: Path, label: str, text: str, *, origin: str)
             _log_assignment(campaign, {"id": "", "state": "DUPLICATE", "key": key, "why": "key already drafted or already named in a task record", "assessment": label}); continue
         if len(drafted) >= cap:
             _log_assignment(campaign, {"id": "", "state": "OVER_BUDGET", "key": key, "why": f"the campaign allows {cap} assignments", "assessment": label}); continue
-        ident = f"ADV-{len(drafted) + 1:03d}"
+        number, basis = next_assignment_number(campaign, drafted)
+        ident = f"ADV-{number:03d}"
+        refusal = allocation_refusal(campaign, number)
+        if refusal:
+            _log_assignment(campaign, {"id": "", "state": "REJECTED", "key": key, "why": refusal, "assessment": label}); print(f"REFUSED: {refusal}", file=sys.stderr); continue
         out = campaign / "assignments"
         out.mkdir(exist_ok=True)
         attribution = "host decision (not an independent assessment)" if origin == "host" else f"assessment {label}"
         (out / f"{ident}.md").write_text(f"# {ident} ({attribution}, campaign {campaign.name})\n\nRecipient: {block['recipient']}\n\n{block['_text']}\n", encoding="utf-8")
-        row = {"id": ident, "state": "DRAFTED", "key": key, "recipient": block["recipient"], "assessment": label, "origin": origin}
+        row = {"id": ident, "state": "DRAFTED", "key": key, "recipient": block["recipient"], "assessment": label, "origin": origin, "id_basis": basis}
         if block.get("strand"):
             row["strand"] = block["strand"]                      # the thread this increment belongs to (scientific rotation); optional, never a reason to refuse a draft
         _log_assignment(campaign, row); drafted[ident] = row; made.append({"id": ident, **block})
@@ -2202,6 +2297,12 @@ def assignment_states(campaign: Path) -> dict[str, dict[str, Any]]:
                     out[ident].setdefault("mandates", []).append({"task": d.get("TASK_ID", path.stem), "verdict": verdict, "path": str(path.relative_to(ROOT))})
                 if o and "EXECUTED" not in out[ident]["levels"]:
                     out[ident]["levels"].append("EXECUTED")
+    if out:
+        carried, events = artefacts_by_id(campaign), _events(campaign)
+        for ident, v in out.items():
+            kind, evidence = closed_by_evidence(campaign, ident, events, carried)
+            if kind:
+                v["closed"], v["closed_by"] = kind, evidence      # beside the state, never instead of it: `levels` and `highest` keep what the transport recorded
     for v in out.values():
         order = ["DRAFTED", "SENT", "TAKEN", "EXECUTED"]
         v["highest"] = max((x for x in v["levels"] if x in order), key=order.index, default="")
@@ -2370,7 +2471,8 @@ def render_assignment_states(states: dict[str, Any]) -> str:
         for m in v.get("mandates", []):
             mandates.setdefault(m["task"], {key: val for key, val in m.items() if key != "task"})
             ids.append(m["task"])
-        lines.append(_compact({"id": k, "recipient": v["recipient"], "key": v["key"], "origin": v.get("origin", "assessment"), "highest": v["highest"], "mandates": ids}))
+        lines.append(_compact({"id": k, "recipient": v["recipient"], "key": v["key"], "origin": v.get("origin", "assessment"), "highest": v["highest"], "mandates": ids,
+                               **({"closed": v["closed"], "closed_by": v["closed_by"]} if v.get("closed") else {})}))
     return "Mandates referenced below (task: verdict and path):\n" + "\n".join(f"{t}: {_compact(m)}" for t, m in mandates.items()) + "\nAssignments (one per line):\n" + "\n".join(lines)
 
 
@@ -2760,8 +2862,10 @@ def rotation_status(campaign: Path) -> dict[str, Any]:
     # a rotation is an assignment drafted once the threshold was reached (at the conclusion of the ROTATION_RUN-th increment of the run), not an old assignment still open in another strand
     threshold = full[ROTATION_RUN - 1]["at"] if len(full) >= ROTATION_RUN else ""
     drafted_at = {e["id"]: e.get("utc", "") for e in _events(campaign) if e.get("state") == "DRAFTED"}
-    open_all = [i for i, m in smap.items() if not m["outside"] and m["strand"] and m["strand"].lower() not in NOT_SCIENTIFIC and "EXECUTED" not in states.get(i, {}).get("levels", []) and i in states
-                and (not threshold or drafted_at.get(i, "") >= threshold)]
+    pending = [i for i, m in smap.items() if not m["outside"] and m["strand"] and m["strand"].lower() not in NOT_SCIENTIFIC and "EXECUTED" not in states.get(i, {}).get("levels", []) and i in states
+               and (not threshold or drafted_at.get(i, "") >= threshold)]
+    open_all = [i for i in pending if not states[i].get("closed")]                   # ADV-629: delivered work found on main, or a ledger-recorded withdrawal, is not open work
+    closed_by_evidence_ids = [i for i in pending if states[i].get("closed") and smap[i]["strand"] != strand]
     open_other = [i for i in open_all if smap[i]["strand"] != strand]
     open_same = [i for i in open_all if smap[i]["strand"] == strand]
     deferred = next((e for e in reversed(_events(campaign)) if e.get("state") == "ROTATION_DEFERRED"), None)
@@ -2782,9 +2886,11 @@ def rotation_status(campaign: Path) -> dict[str, Any]:
                 + (f". Open in the same strand: {', '.join(open_same)}" if open_same else ""))
     else:
         state, line = "OK", f"scientific rotation: {len(run)}/{ROTATION_RUN} consecutive increments in strand '{strand}'" + (f"; open in another strand: {', '.join(open_other)}" if open_other else "")
+    if closed_by_evidence_ids:
+        line += f"; not open although the ledger state never advanced (delivered work on main or withdrawn): {', '.join(closed_by_evidence_ids)}"
     if unclassified:
         line += f"; UNCLASSIFIED executed assignments of the last {UNCLASSIFIED_WINDOW_H} h (not counted: record `strand`): {', '.join(unclassified[:4])}" + (f" and {len(unclassified) - 4} more" if len(unclassified) > 4 else "")
-    return {"state": state, "run": len(run), "strand": strand, "ids": run, "open_other": open_other, "open_same": open_same, "deferred": deferred, "unclassified": unclassified, "line": line}
+    return {"state": state, "run": len(run), "strand": strand, "ids": run, "open_other": open_other, "open_same": open_same, "closed_by_evidence": closed_by_evidence_ids, "deferred": deferred, "unclassified": unclassified, "line": line}
 
 
 def dream_pending(campaign: Path, now: dt.datetime | None = None) -> list[str]:
@@ -3017,7 +3123,8 @@ def status(campaign: Path) -> str:
     for ln in discipline_lines(campaign):
         lines.append("  " + ln)
     for ident, v in sorted(assignment_states(campaign).items()):
-        lines.append(f"  {ident} [{v['recipient']}] {v['key']}: highest evidence {v['highest'] or 'none'}; origin {v.get('origin', 'assessment')}; levels {','.join(v['levels'])}" + ("; UNREACHABLE (residual stays in the queue)" if v["unreachable"] else ""))
+        lines.append(f"  {ident} [{v['recipient']}] {v['key']}: highest evidence {v['highest'] or 'none'}; origin {v.get('origin', 'assessment')}; levels {','.join(v['levels'])}" + ("; UNREACHABLE (residual stays in the queue)" if v["unreachable"] else "")
+                     + (f"; {v['closed']} by evidence, not open work: {v['closed_by']}" if v.get("closed") else ""))
     return "\n".join(lines)
 
 
