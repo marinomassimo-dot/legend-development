@@ -88,6 +88,8 @@ judged against
 [`framework/master/harness_development_principles.md`](../framework/master/harness_development_principles.md)
 (operator instruction, 2026-09-29): need-driven micro-upgrades at T0, no gates, pattern over
 runtime, lower cost, an unattended loop, discovery before rigor.
+Before you trust or write a check, apply principle 3a there: what population did it examine, and
+would it have printed the same thing if that population were empty?
 
 **Standing reading, not a weekly task.**
 [`governance/design_records/sviluppo_lettori.md`](../governance/design_records/sviluppo_lettori.md)

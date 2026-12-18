@@ -25,6 +25,25 @@ below is a consequence of that one sentence.
    welcome; what is forbidden is anything that waits on a person, a round or a token of
    approval. A check earns its place only if it will still be informative at the thousandth
    batch. → [`designed_for_growth.md`](designed_for_growth.md)
+   **3a. A check that examined nothing reports the same as one that examined everything.** Before
+   you trust a check, or write one, ask two questions. **What population did it examine** (which
+   files, rows, suites, labels, tests: a count you can read, not a name)? **Would it have printed the
+   same thing if that population were empty?** A check that cannot answer the first is a report; a
+   check whose answer to the second is "yes" is not a test. The mechanism is always the same: the
+   examined set is computed somewhere the author does not look (a directory walk, a discovery step, a
+   pairing, an optional comparand), so the check passes by default when the set shrinks or vanishes.
+   The cure is one line, not a gate: print the denominator, and fail or say "nothing examined" when
+   it is zero or when it is smaller than a number written down beforehand. Evidence, 2026-12-18:
+   a suite with no `__main__` ran as a script, counted **zero tests** and read green while discovery
+   passed (CI #4051; the release battery now classifies ZERO_TESTS); the section-reference suite
+   walked the **disk**, not the tracked index, so an untracked file settled the verdict in one
+   checkout only (ADV-641); a replay check printed `paired rows 0` twice for a library where
+   nothing could be paired, which reads as clean (ADV-655, the Gene Compass 2.1 `check.py`); and
+   `if expected and hashes[name] != expected` skipped the comparison silently when the expected
+   value was empty (ADV-655, `light_check.py`). Three of the four are our own code. Companion
+   rules already homed elsewhere: a suite that ran zero tests fails the battery
+   ([`repurposing_adapter_convention.md`](../protocols/repurposing_adapter_convention.md)); a
+   declaration is not an attestation ([`advisor_practice.md`](../../roles/advisor_practice.md), row 13).
 4. **Answer a mistake with a habit or a tool, never with a new gate, authority, auditor, registry
    or workflow.** A primitive that becomes a gate has failed: a gate turns a thinking move into a
    compliance move, satisfied by the cheapest output that passes.
