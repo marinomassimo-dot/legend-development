@@ -89,14 +89,18 @@ class SweepCandidates(unittest.TestCase):
         """verify_run.py checks cwd, executable, open files and mapped files; the sweep looked only at the first and the third."""
         box = self.clone("legend-verify-exe", 5)
         mine = box / "sleeper"
-        shutil.copy(shutil.which("sleep") or "/bin/sleep", mine)
+        shutil.copy(os.path.realpath(getattr(sys, "_base_executable", sys.executable)), mine)      # a copy of the interpreter runs under any name; a copy of `sleep` may be a multi-call binary that refuses to run as "sleeper"
         mine.chmod(0o755)
         age(box, 5)
-        child = subprocess.Popen([str(mine), "30"], cwd="/")
+        child = subprocess.Popen([str(mine), "-c", "import time; time.sleep(30)"], cwd="/", env={**os.environ, "PYTHONHOME": sys.base_prefix + os.pathsep + sys.base_exec_prefix})
         self.addCleanup(child.wait)
         self.addCleanup(child.terminate)
-        time.sleep(0.3)
-        self.assertTrue(sp.in_use(box, sp.open_paths()))
+        want, deadline = str(mine.resolve()), time.time() + 20
+        while time.time() < deadline and child.poll() is None and os.readlink(f"/proc/{child.pid}/exe") != want:       # CI #4141/#4145/#4148: a fixed 0.3 s sleep raced the exec of the copy on a loaded runner; wait for the state, do not sleep for it
+            time.sleep(0.05)
+        self.assertIsNone(child.poll(), "the copy exited at once; the test would examine no running process")
+        self.assertEqual(os.readlink(f"/proc/{child.pid}/exe"), want, "the child never started running the copy")
+        self.assertTrue(sp.in_use(box.resolve(), sp.open_paths()))
         self.assertIn("legend-verify-exe", self.names())            # old by date, so a candidate; `in_use` is the second gate, applied by `sweep`
 
 
