@@ -1,9 +1,15 @@
 ---
 name: legend-gene-compass
-description: Start a repurposing comparison from a defined genetic perturbation and its measured RNA signature. Use for inverse screens, possible harmful versus compensatory changes, WWOX functional consequences and genotype-dependent drug responses. Audit transcript isoforms, protein sequence compatibility and assignment uncertainty. Check specificity with genes matched on expression and initial deficit, alternate references, single-unit omissions and cell composition.
+description: Run Gene Compass 2.0 gene-first drug screens, rank directional RNA projections in comparable assay strata, and investigate genotype-dependent responses. Use for public LINCS, ReFRAME and cortical signatures, isoforms, compensation, matched genes, alternative references, unit omissions and cell composition.
 ---
 
 # LEGEND Gene Compass
+
+## Gene Compass 2.0
+
+For a compound library, start with the [screening and replay guide](references/screening.md) and its [directional plan](references/screening.json). Lock the biological question, input hashes, evidence types and rules before ranking. Generate separate queues by context and coverage. Verify the result receipt before any independent comparison. Keep the unscorable population, failed checks and conflicting conditions visible. A search result can nominate a follow-up. It cannot change a therapeutic rank.
+
+The [public replay](references/validation.md) tests transcript retrieval, incomplete markers and a generic activity challenge. Use the existing checks below when adjudicating a lead. A signed gene list cannot substitute for measured exposure, matched baseline, cell composition or the relevant functional product.
 
 Start with the genetic lesion and a functional question. A transcript can be compensatory. Specify which response must improve and which must be preserved before selecting a pathway or compound. Useful for comparing drugs with different targets or a parent, metabolite and class control.
 
