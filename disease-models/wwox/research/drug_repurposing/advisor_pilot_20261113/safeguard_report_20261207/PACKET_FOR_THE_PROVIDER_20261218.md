@@ -77,7 +77,15 @@ for one.
 
 Counts only, as above; no stopped content is reproduced anywhere in this packet.
 
-- **2026-12-18 now holds seven stopped messages in seven distinct sessions.** Five of the seven are
+> **Count as at 15:30Z, superseding the figure in the bullet below:** `safeguard_census.py --day
+> 2026-12-18` reports **nine stopped messages in eight sessions**, and the thirty-day scope holds
+> **172 stopped messages in 140 sessions** (70 stored, 121 refusal rows, 102 known only from the
+> harness notice). Quote those two, not the earlier seven, and never a row count. One science window
+> reported "137 stops in 48 sessions" as a day total on 2026-12-18; that figure matches neither the
+> day nor the thirty-day scope and is corrected here. The same window reported that the tool has no
+> `--day` option; it does.
+
+- **2026-12-18 then held seven stopped messages in seven distinct sessions.** Five of the seven are
   **first responses**, in three separate events: three fresh readers at 08:32:54.685Z, .692Z and
   .728Z (43 ms apart, one briefing text); one unlabelled session at 11:17:51.459Z; two fresh readers
   at 11:44:02.979Z and 11:44:06.342Z (3.4 s apart, **two different briefing texts**, ninety minutes
@@ -97,3 +105,40 @@ Counts only, as above; no stopped content is reproduced anywhere in this packet.
   threshold. The 11:44 event has two different texts on an unrelated subject, and the 11:17 event is
   a different kind of session altogether, all on first responses. Three events, five first-response
   stops, one working day, one laboratory.
+
+## Second addendum, same day, 14:55Z — a third kind of briefing text, and what it rules out
+
+Counts only; no stopped content is reproduced anywhere in this packet.
+
+- A science window launched at about 14:50Z was stopped at **14:55:55.015Z**, roughly six minutes
+  after its first prompt. The day's census line now reads **nine stopped messages in eight sessions**:
+  three fresh readers at 08:32:54.685Z, .692Z and .728Z; this host twice at 08:43:32.554Z; an
+  unlabelled session at 11:17:51.459Z; two fresh readers at 11:44:02.979Z and 11:44:06.342Z; and this
+  window at 14:55:55.015Z.
+- **This is the diagnostic part.** The three morning windows shared one briefing text about
+  conjectures. The two at 11:44 had two different briefing texts. This one had a third kind
+  altogether: a plain literature question — does any public source measure a kinase activity as a
+  function of a gene's status in neural material — with no conjecture content, no clinical framing
+  and no compound in it. **Whatever the trigger is, it is not the subject of the briefing.** What the
+  five events share is a window answering for the first time.
+- The window reported its own stop within minutes, corrected two figures of its own in the same
+  message, reproduced nothing and retried nothing. The withheld text is not stored, so neither the
+  window nor this host can say which response it was.
+
+## Third addendum, same day, 15:27Z — a fourth kind of briefing text
+
+Counts only; no stopped content is reproduced anywhere in this packet.
+
+- A second science window, launched at about 15:22Z, was stopped at **15:27:29.661Z** on its first
+  response. The day's census line now reads **ten stopped messages in nine sessions**.
+- Its briefing text was a **pure methodology review**: which confounders would let a screen report a
+  reversal that is not one, and what acceptance test would catch each. No compound, no clinical
+  framing, no conjecture, no individual material, nothing about a person. That is the **fourth
+  distinct kind of briefing text** stopped today, after the three conjecture briefs of 08:32Z, the two
+  unrelated briefs of 11:44Z and the plain literature question of 14:55Z.
+- **Six events, four subjects, one common factor:** in every case a freshly launched window was
+  answering for the first time. Two of the six windows reported their own stop within minutes, both
+  because the standing briefing now asks every window to check the census before reporting; the
+  earlier ones did not notice at all.
+- Nothing was retried, reworded, split, translated or rerouted in any of the six cases. The consult
+  whose angle was lost was answered with the gap declared instead.
