@@ -1,4 +1,4 @@
 interface:
-  display_name: "LEGEND Gene Compass 2.0"
-  short_description: "Screen directional RNA responses with matched controls"
-  default_prompt: "Use $legend-gene-compass to lock gene directions, screen comparable exposure profiles and audit coverage, inference, isoforms, matched controls, unit sensitivity, cell composition, harm and possible compensation."
+  display_name: "LEGEND Gene Compass 2.1"
+  short_description: "Check RNA signals, chemical identity and pharmacology"
+  default_prompt: "Use $legend-gene-compass to lock gene directions, screen comparable exposure profiles and review identity, controls, compensation, functional evidence, exposure, pediatric risks and stopping criteria."
