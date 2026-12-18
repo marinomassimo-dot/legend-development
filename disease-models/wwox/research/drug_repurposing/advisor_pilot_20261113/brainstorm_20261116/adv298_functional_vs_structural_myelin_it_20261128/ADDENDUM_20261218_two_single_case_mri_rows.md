@@ -13,3 +13,5 @@ Why it exists: on 2026-12-18 the assignment was dispatched a second time and bot
 | Sapuppo 2026, PMID 42193054 | patient, female infant | 10 days | two heterozygous pathogenic WWOX variants (CNV deletion plus frameshift); inheritance not determined | MRI: myelination | STRUCTURAL | 1 patient | incomplete myelination, normal for age; no other abnormalities of cerebral, cerebellar or brainstem parenchyma | Figure 1 legend | "showing incomplete myelination, normal for age (10 days)" | FULL TEXT |
 
 Reading note: the Sapuppo statement is a normal-for-age finding at 10 days, so it is a structural row that states no abnormality; the Dong rows state an abnormality without an age. Neither carries a conduction readout.
+
+Delegate census (session_model_census.py, read from the transcripts, 2026-12-18): a57ac325698793727, asked sonnet/medium, ran claude-sonnet-5-5 on 49 of 49 turns, effort medium read back; a6879b2beeab2e986 (stopped), asked sonnet/high, claude-sonnet-5-5 on 4 of 4 turns, effort high read back.
