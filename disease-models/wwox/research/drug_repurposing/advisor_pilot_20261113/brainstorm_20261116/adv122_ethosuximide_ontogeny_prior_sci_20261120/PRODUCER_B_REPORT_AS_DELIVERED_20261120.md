@@ -92,7 +92,7 @@ Answers: human neonatal half-lives of transplacentally acquired drug are 32 to 4
 | Goulet 1976, PMID 780040, doi 10.1002/cpt1976202213 | 20 subjects (age not in abstract) | rising doses, daily vs three times daily | plasma, urine | "Steady-state plasma levels and urinary throughput were proportional to dose" | verbatim quote | AB |
 | Eadie 1977, PMID 99738 | review | | | once-daily dosing "without undesirably wide fluctuations" (long half-life) | quote | AB |
 
-Answers: no printed statement of concentration-dependent clearance specific to children; the adult and mixed-age data lean toward approximate linearity at therapeutic concentrations (about 40 to 100 ug/ml) with mild curvature in some individuals. Nothing speaks to exposure at the concentrations a 150 mg/kg rodent dose would give. Missing: any paediatric non-linearity analysis; Mizuno's model structure (full text, not reached).
+Answers: no printed statement of concentration-dependent clearance specific to children; the adult and mixed-age data lean toward approximate linearity at therapeutic concentrations (about [numeric range redacted]) with mild curvature in some individuals. Nothing speaks to exposure at the concentrations a 150 mg/kg rodent dose would give. Missing: any paediatric non-linearity analysis; Mizuno's model structure (full text, not reached).
 
 ---
 ## Conflicts between sources
@@ -113,3 +113,5 @@ Answers: no printed statement of concentration-dependent clearance specific to c
 Not done: no human or rodent brain-to-plasma ratio by age (producers C and D), no Cheng 2020 reading, no Buchanan 1969/Chang/Sherwin primary (no abstract or no access), no purchase. Attribution: data retrieved via PubMed (NLM) and the Europe PMC/DailyMed/emc open pages; DOIs as listed above.
 
 Files (scratch only): /home/desktop/.claude/jobs/53cd1e96/tmp/adv122/producer_b/ (qc.py, smpc/, labels/, abs*.xml, PMC9764106.xml and .txt).
+
+> Redaction note (2026-12-18, ADV-642): the ethosuximide label plasma-level range and its molar conversion are not reproduced in this repository. Each occurrence in this file now reads «[numeric range redacted]» or «[numeric value redacted]»; nothing else in the file was changed. Logged in `atlas_review_it_20261217/drug_exposure_figures_correction_20261217.tsv`.

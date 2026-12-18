@@ -104,7 +104,7 @@
   "hash": "d185378274c9",
   "len": 608,
   "score": 17,
-  "text": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is above 5 mM or 600 uM with no target against a labelled plasma range of about 283 to 708 uM; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
+  "text": "abstract_only; audiogenic_mouse_and_MEST; higher_concentration_than_for_absence; not_WWOX | the only WWOX link of this intervention is the ethosuximide result: the need is defined by it and T-type mediation is NOT measured; ethosuximide T-type potency (ChEMBL) is above 5 mM or 600 uM with no target against a labelled plasma range of about [numeric range redacted]; apinocaltamide is nanomolar at Cav3.1/3.2/3.3, so the documented action is coherent with the need's direction but does not itself support WWOX relevance; outside WWOX its benefit is in absence-type models, convulsive models only at higher concentration",
   "n": 62
  },
  {
@@ -122,7 +122,7 @@
   "hash": "8a0c8b1fbb87",
   "len": 685,
   "score": 14,
-  "text": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is above 5 mM (screening bound) or 600 uM with target unspecified, against a labelled plasma range of about 283 to 708 uM: T-type mediation of the observed effect is not measured",
+  "text": "control_variability_comparable_to_effect; endpoint_downstream_of_need; graphical_reading; late_phase_only; no_T_type_measurement; no_drug_by_genotype_test | same paper and laboratory as lithium (PMID 32000863), one experiment, i.p., one PTZ dose, effect confined to the late phase; no wild-type or drug-by-genotype test and the wild-type arm is floor-limited, so absence of a wild-type effect is unknown, not clean; the paper reports lithium better than ethosuximide | ethosuximide T-type potency in ChEMBL is above 5 mM (screening bound) or 600 uM with target unspecified, against a labelled plasma range of about [numeric range redacted]: T-type mediation of the observed effect is not measured",
   "n": 64
  },
  {

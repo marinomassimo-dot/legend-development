@@ -59,7 +59,7 @@ PMC article pages and CDN images with the default agent: all worked; the images 
 
 ## Limits and UNVERIFIED
 
-* Band edges and curve crossings in Fig 7B are read by eye from a 708 x 482 image (band about 0.25 to 0.9 mM, consistent with the ranking README's labelled 283 to 708 uM); no digitisation. The GIRK1/2 + Gbg crossings (0.4 to 1 mM) are by eye and agree with the authors' "EC50 ~1 mM" for the wild-type Gbg case.
+* Band edges and curve crossings in Fig 7B are read by eye from a 708 x 482 image (band about 0.25 to 0.9 mM, consistent with the ranking README's labelled [numeric range redacted]); no digitisation. The GIRK1/2 + Gbg crossings (0.4 to 1 mM) are by eye and agree with the authors' "EC50 ~1 mM" for the wild-type Gbg case.
 * S8 and S9 pixels were viewed on the corpus page rasters of the same supplement PDF, not byte-compared to renders of the public PDF; the legends were read in the public PDF and agree.
 * The other 20 triples and all supplement items other than S7-S9 of 32719346 stay UNVERIFIED; the 37275776 Data Sheet was not opened.
 * The ledger DL-MECH-170 statements built on these figures stay labelled unaudited until the batch records the proposed receipts.
@@ -71,3 +71,5 @@ PMC article pages and CDN images with the default agent: all worked; the images 
 3. Record the four proposed receipts (`proposed_receipts.tsv`) in event order after the usual scratch-clone trial; none was written here.
 4. Update the R2 rerun accounting: of the 28 open triples, 8 now judged (6 SUPPORTED, 1 WRONG clause, 1 OVERSTATED), 20 open; the adverse count for the rerun lot becomes 1 + 2.
 5. Queue: 42536722 #21 next; the rest only on demand.
+
+> Redaction note (2026-12-18, ADV-642): the ethosuximide label plasma-level range and its molar conversion are not reproduced in this repository. Each occurrence in this file now reads «[numeric range redacted]» or «[numeric value redacted]»; nothing else in the file was changed. Logged in `atlas_review_it_20261217/drug_exposure_figures_correction_20261217.tsv`.

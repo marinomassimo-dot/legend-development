@@ -50,7 +50,7 @@ Intended benefit: lower provoked-seizure severity in null pups, a stepping stone
 Unit rule: sides are comparable only within species, matrix and total-versus-free; where not, I stop at per-source values.
 | Quantity | Value | Matrix, species, age | Assumption / source |
 |---|---|---|---|
-| Label plasma interval | 40 to 100 µg/mL = about 283 to 708 µM (my arithmetic, molecular weight 141.17) | total plasma, human | ethosuximide_20261123 README; label |
+| Label plasma interval | [numeric range redacted] = about [numeric range redacted] (my arithmetic, molecular weight 141.17) | total plasma, human | ethosuximide_20261123 README; label |
 | Cortical-culture WNT-marker exposure | 700 µM nominal (0.099 mg/mL) | medium, mouse DIV21 cultures | cortex README; one treated library |
 | Recombinant human T-type persistent current IC50 | 0.6 mM | cloned channels | progenitor_calcium README (Gomora 2001, PMID 11641441, receipted 2026-11-27) |
 | Native rat/cat thalamic neurons | no T-current block "at up to 1 mM" | slices, rat/cat | rebound README (Leresche) |
@@ -58,7 +58,7 @@ Unit rule: sides are comparable only within species, matrix and total-versus-fre
 | Prior bound, Wwox-null pup brain at the source regimen | 0.22 to 4.2 mM (central 0.89 to 1.8) | total brain, P12 to P17 | ADV-122 RESULT §1; inference chain, no pup datum |
 | Free vs total | CSF to plasma ratio "almost equal to the free fraction" in dog (Löscher 1984, PMID 6723594, abstract; ethosuximide entered CSF with half-time 3 to 7 min) | dog | new; with negligible binding assumed from label, free is about total (assumption) |
 | Nuclear β-catenin negative | 2 and 10 µM | C2C12 mouse cells | wnt_fate README |
-INFERENCE: the in vitro WNT-marker exposure (700 µM), the label total-plasma ceiling (about 708 µM) and the recombinant IC50 (600 µM) coincide within 20%, so exposure cannot separate a WNT-marker route from a channel route; the pup prior spans all three.
+INFERENCE: the in vitro WNT-marker exposure (700 µM), the label total-plasma ceiling (about [numeric value redacted]) and the recombinant IC50 (600 µM) coincide within 20%, so exposure cannot separate a WNT-marker route from a channel route; the pup prior spans all three.
 
 ## 3. The decisive uncertainty and the decision it changes
 Uncertainty: whether, at a measured brain exposure in an age-matched Wwox-null pup, ethosuximide's effect differs by genotype and is attributable to a low-threshold current rather than to general suppression.
@@ -116,3 +116,5 @@ Existing material not reopened by me: Cheng supplement, Gomora, Leresche, Knowle
 
 # Not done
 No dose or drug-level source at full text beyond those listed; no pup brief (OPP-03 stage 2) reopened; WWOX-with-persistent-sodium not searched; seven of the first ten "WWOX AND spike-wave" hits and 30 more not examined; Doshisha thesis not opened; 40 tool calls used of 45.
+
+> Redaction note (2026-12-18, ADV-642): the ethosuximide label plasma-level range and its molar conversion are not reproduced in this repository. Each occurrence in this file now reads «[numeric range redacted]» or «[numeric value redacted]»; nothing else in the file was changed. Logged in `atlas_review_it_20261217/drug_exposure_figures_correction_20261217.tsv`.
