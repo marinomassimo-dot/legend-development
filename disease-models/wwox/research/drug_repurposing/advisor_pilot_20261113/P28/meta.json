@@ -1,0 +1,302 @@
+{
+  "capture": {
+    "assessment_sha256": "dc56ae356671184e2af63180ce3da75a19ed161b3ff4bca526e7bd1d727d5fe1",
+    "method": "runtime result event of the headless stream (stream-json), saved verbatim",
+    "published": "assessment.md and this file only; the raw stream and the session transcript stay local",
+    "raw_stream": "/tmp/legend-advisor-raw/advisor_pilot_20261113-P28/stream.jsonl",
+    "raw_stream_sha256": "3d8070bd68db0f63e7f09daf0fee3808e63dea0140d659fa35e2aad9dfa8460f",
+    "source_session_id": "a169ec3d-7966-443f-b694-33a61b46c7f0",
+    "transcribed_by_caller": false,
+    "transcript_cross_check": true
+  },
+  "context": {
+    "brief_chars": 519544
+  },
+  "deliveries": [],
+  "ended_utc": "2026-12-18T11:24:35Z",
+  "label": "P28",
+  "profile": {
+    "agent": "legend-strategic-advisor",
+    "denied": [
+      "Bash",
+      "Write",
+      "Edit",
+      "NotebookEdit",
+      "Agent",
+      "Task",
+      "WebSearch",
+      "SendMessage",
+      "Skill",
+      "Read(**/advisor_sealed/**)"
+    ],
+    "effort_asked": "high",
+    "model_asked": "opus",
+    "permission_mode": "dontAsk",
+    "restricted": false,
+    "tools_flag": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ]
+  },
+  "runtime_readback": {
+    "census": {
+      "changed_mid_run": false,
+      "efforts": {
+        "high": 10
+      },
+      "first_turn_context": 247657,
+      "models": {
+        "claude-opus-5": 10
+      },
+      "peak_context": 290506,
+      "totals": {
+        "cache_creation": 290875,
+        "cache_read": 2458499,
+        "output": 26743
+      },
+      "turns": 10
+    },
+    "final_turn_model": "claude-opus-5",
+    "init_mcp_servers": [],
+    "init_model": "claude-opus-5-5",
+    "init_permission_mode": "dontAsk",
+    "init_tools": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ],
+    "model_usage": {
+      "claude-opus-5": {
+        "cacheCreationEphemeral1hInputTokens": 290875,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 290875,
+        "cacheReadInputTokens": 2458499,
+        "canonicalModel": "claude-opus-5",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 4.806674500000001,
+        "inputTokens": 20,
+        "maxOutputTokens": 64000,
+        "outputTokens": 26743,
+        "provider": "firstParty",
+        "thinkingTokens": 14197,
+        "webSearchRequests": 0
+      },
+      "claude-opus-5-5": {
+        "cacheCreationEphemeral1hInputTokens": 247654,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 247654,
+        "cacheReadInputTokens": 247654,
+        "canonicalModel": "claude-opus-5-5",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 2.0307788,
+        "inputTokens": 4,
+        "maxOutputTokens": 128000,
+        "outputTokens": 0,
+        "provider": "firstParty",
+        "thinkingTokens": 0,
+        "webSearchRequests": 0
+      }
+    },
+    "num_turns": 16,
+    "refusal_fallbacks": [
+      {
+        "apiRefusalCategory": null,
+        "direction": "retry",
+        "fallbackModel": null,
+        "originalModel": null,
+        "scope": "session",
+        "trigger": "refusal"
+      }
+    ],
+    "total_cost_usd": 6.837453300000002,
+    "turn_models": {
+      "claude-opus-5": 10
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 538529,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 538529,
+      "cache_read_input_tokens": 2458499,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 22,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1489,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1489,
+          "cache_read_input_tokens": 289015,
+          "input_tokens": 2,
+          "output_tokens": 13613,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 26743,
+      "output_tokens_details": {
+        "thinking_tokens": 14197
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "snapshot_note": "see the brief for the dispatch snapshot",
+  "stage": "P",
+  "started_utc": "2026-12-18T11:17:38Z",
+  "tool_calls": [
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/conjectures_screen_20261218/NOTE_CONJECTURES_SCREEN_20261218.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# A complete screen of a 270-item public conjecture catalog produced no WWOX lead (2026-12-18)\n2\t\n3\tAll 270 items of the public catalog \"Claude Conjectures: G"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P27/assessment.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\tI'm recommending two assignments and an early MEETING. SCI dropped Batch S (ADV-021) at its own stop rule. The Wnt idea that IT kept as a rival is already con"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/.codex-attachments/789d681c-02bc-453e-9a67-2e7b6a22a986/74511f61-fd4d-4393-a23c-3a8c265b0602/Amlexanox and Cognitive Improvement in WWOX.pdf",
+        "pages": "1-8"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "[{\"type\": \"text\", \"text\": \"PDF pages extracted: 4 page(s) from /home/desktop/legend-development/.codex-attachments/789d681c-02bc-453e-9a67-2e7b6a22a986/74511f61"
+    },
+    {
+      "input": {
+        "-n": true,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/research_portfolio.tsv",
+        "pattern": "^RP-06[4-9]\\t"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "65:[Omitted long matching line]\n66:[Omitted long matching line]\n67:[Omitted long matching line]\n68:[Omitted long matching line]"
+    },
+    {
+      "input": {
+        "-i": true,
+        "head_limit": 40,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox",
+        "pattern": "amlexanox"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 40 files limit: 40\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md\ndisease-models/wwox/"
+    },
+    {
+      "input": {
+        "-i": true,
+        "head_limit": 40,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox",
+        "pattern": "TBK1|IKK.?epsilon|IKBKE|IRF3"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 40 files limit: 40\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md\ndisease-models/wwox/"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/continuous_compounds/amlexanox/README.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# Amlexanox, nonsense-allele readthrough and WWOX p.Arg264Ter\n2\t\n3\tIntegrated 2026-12-04 under ADV-464 from two records that agree on the numbers: the produce"
+    },
+    {
+      "input": {
+        "head_limit": 30,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research",
+        "pattern": "interferon|Isg15|ISG15|Irf7|IRF7|Ifit1|Oasl|interferon-stimulated"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 30 files limit: 30\ndisease-models/wwox/research/drug_repurposing/view/shareable_package/index.html\ndisease-models/wwox/research/drug_repurposing/view/inde"
+    },
+    {
+      "input": {
+        "-i": true,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/cards",
+        "pattern": "baricitinib"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 2 files\ndisease-models/wwox/research/drug_repurposing/cards/J01_glial_reactivity_modulation.packet.json\ndisease-models/wwox/research/drug_repurposing/card"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/route2_baricitinib_arms_sci_20261128/RESULT_ROUTE2_SCI_20261128.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# Route 2 result: held developmental data do not separate inflammatory target engagement from loss of trophic support (SCI window BK, 2026-11-28)\n2\t\n3\tHypothe"
+    },
+    {
+      "input": {
+        "head_limit": 15,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development",
+        "pattern": "codex-attachments|Inflammation-Based Hypothesis|Cognitive Improvement in WWOX"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "No files found"
+    },
+    {
+      "input": {
+        "output_mode": "count",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/research_portfolio.tsv",
+        "pattern": "RP-067|conjectures_screen|RP-064"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "disease-models/wwox/research/drug_repurposing/research_portfolio.tsv:2\n\nFound 2 total occurrences across 1 file."
+    },
+    {
+      "input": {
+        "-n": true,
+        "-o": true,
+        "head_limit": 30,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/research_portfolio.tsv",
+        "pattern": "RP-06[0-9]"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "16:RP-061\n16:RP-061\n48:RP-062\n61:RP-060\n61:RP-060\n62:RP-061\n63:RP-062\n64:RP-063\n64:RP-061\n64:RP-061\n65:RP-064\n65:RP-062\n65:RP-065\n65:RP-062\n66:RP-065\n67:RP-066\n"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/research_portfolio.tsv",
+        "limit": 1,
+        "offset": 68
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "68\tRP-067\tLiterature\tDo the 270 model-assisted conjectures of the public Claude Conjectures catalog (Genome Gazing, announced 2026-12-17) hold anything useful, "
+    }
+  ]
+}
