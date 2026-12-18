@@ -71,3 +71,50 @@ predictor — it is only *not yet falsified*, and every count derived from it st
 
 **Resume condition for RP-072:** this file is landed, so the computation may now be assigned. The
 assignment must quote the falsifier above and report the six-row table before any count.
+
+---
+
+## Outcome of step 1, and a dated correction of this pre-registration — 2026-12-18 ~19:20Z
+
+**Result (ADV-663).** The classifier — ACTIVE_NEAR within 10 Å of the catalytic triad, else BURIED
+below 0.10 relSASA, else PARTIAL below 0.30, else EXPOSED_FAR — was defined in a file committed **on
+its own before any value existed**, and run on the six measured variants:
+
+| variant | relSASA / distance (Å) | class | measured |
+|---|---|---|---|
+| P47T | 0.286 / 51.4 | PARTIAL | normal abundance |
+| A141T | 0.000 / 21.3 | BURIED | reduced abundance |
+| P282A | 0.058 / 3.9 | ACTIVE_NEAR | no stability defect |
+| G372R | 0.163 / 17.8 | PARTIAL | barely any signal |
+| Q230P | 0.000 / 8.2 | ACTIVE_NEAR | not detected |
+| P252A | 0.461 / 25.7 | EXPOSED_FAR | accelerated degradation |
+| *P47R (comparator, not one of the six)* | 0.286 / 51.4 | PARTIAL | severe phenotype |
+
+**Falsifier 1 trips. Falsifier 2 passes**, and passes across every cut-off pair tried (5–12 Å, burial
+0.10 or 0.20).
+
+**This pre-registration was mis-specified, and the defect is ADV's.** Burial and active-site distance
+are properties of the **position**; P47T and P47R are the same residue; therefore **every** position
+classifier assigns them one class whatever the structure says. Falsifier 1 was thus a test of
+substitution-specificity rather than of the burial claim — two hypotheses fused into one rule — and
+**no classifier of the kind this repository recommends could ever pass it.** A second defect: P47R is
+not one of the census's six and has never been tested at protein level, so the rule compared a protein
+measurement against a **phenotype** severity as if they were one readout. The ddG window could not be
+failed; this rule could not be passed. Both are mis-specifications, in opposite directions.
+
+**Adjudication (ADV, since the recipient rightly refused to adjudicate): both readings stand.** The
+rule as written is falsified, no family count follows, and the stop was correct. The **position claim
+is not falsified**, because its only legitimate test passed. The sharper consequence: **a position
+classifier cannot distinguish substitutions, so it cannot restrict a reach computed over alleles.** The
+in-silico route to ordering the intervention classes stays closed — not because burial failed, but
+because the quantity needed is a per-substitution effect and that is not what a position classifier
+delivers.
+
+**No substitution-aware pre-registration is written tonight, and that is a decision.** Of the six
+rows, two run in the predicted direction, **P252A contradicts it** (a demonstrated turnover defect at
+an exposed, distant position; ClinVar Benign, measured as a transgene in carcinoma lines), P282A
+cannot be assessed because its source measured stability rather than function, and two sit where no
+prediction was made. Six measurements cannot support any classifier. **The bottleneck is measurement**,
+and that is what the Foundation question inherits. **Ending condition:** write the substitution-aware
+pre-registration when a seventh WWOX missense variant acquires a protein-level datum, or when a
+measured series exists on the recurrent alleles — Q230P and L239R carry 14 of the 21 retained families.
