@@ -77,7 +77,15 @@ for one.
 
 Counts only, as above; no stopped content is reproduced anywhere in this packet.
 
-- **2026-12-18 now holds seven stopped messages in seven distinct sessions.** Five of the seven are
+> **Count as at 15:30Z, superseding the figure in the bullet below:** `safeguard_census.py --day
+> 2026-12-18` reports **nine stopped messages in eight sessions**, and the thirty-day scope holds
+> **172 stopped messages in 140 sessions** (70 stored, 121 refusal rows, 102 known only from the
+> harness notice). Quote those two, not the earlier seven, and never a row count. One science window
+> reported "137 stops in 48 sessions" as a day total on 2026-12-18; that figure matches neither the
+> day nor the thirty-day scope and is corrected here. The same window reported that the tool has no
+> `--day` option; it does.
+
+- **2026-12-18 then held seven stopped messages in seven distinct sessions.** Five of the seven are
   **first responses**, in three separate events: three fresh readers at 08:32:54.685Z, .692Z and
   .728Z (43 ms apart, one briefing text); one unlabelled session at 11:17:51.459Z; two fresh readers
   at 11:44:02.979Z and 11:44:06.342Z (3.4 s apart, **two different briefing texts**, ninety minutes
