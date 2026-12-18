@@ -44,10 +44,12 @@ class Classes(unittest.TestCase):
                 assistant("2026-12-06T10:01:00Z", [tool("Read", file_path="/h/.claude/worktrees/w1/disease-models/wwox/research/drug_repurposing/compound_x/table.md")]),
                 assistant("2026-12-06T10:02:00Z", [tool("Write", file_path="/h/.claude/worktrees/w1/disease-models/wwox/out.md")]),
                 assistant("2026-12-06T10:03:00Z", [tool("Write", file_path=PATH_SENTINEL, content=SENTINEL)], stop="refusal", mid="stopped1"),
+                assistant("2026-12-06T10:03:00Z", [{"type": "thinking", "thinking": SENTINEL}], stop="refusal", mid="stopped1"),
                 {"type": "assistant", "isApiErrorMessage": True, "refusedMessageId": "stopped1", "timestamp": "2026-12-06T10:03:01Z",
                  "message": {"id": "err1", "role": "assistant", "content": [{"type": "text", "text": SENTINEL}], "stop_reason": "refusal", "stop_details": {"category": "bio"}}},
                 assistant("2026-12-06T11:30:00Z", [tool("Write", file_path="/h/x.md")]),
-                assistant("2026-12-06T10:31:00Z", [{"type": "thinking", "thinking": SENTINEL}], stop="refusal", mid="stopped2")]
+                assistant("2026-12-06T10:31:00Z", [{"type": "thinking", "thinking": SENTINEL}], stop="refusal", mid="stopped2"),
+                {"type": "user", "isMeta": True, "refusedMessageId": "never_stored", "timestamp": "2026-12-06T10:40:00Z", "message": {"role": "user", "content": "Your response above was stopped by a safety classifier"}}]
         write_session(self.root, "-home-proj", "abcdef1234", rows)
 
     def tearDown(self):
@@ -74,17 +76,21 @@ class Classes(unittest.TestCase):
         self.assertNotIn(SENTINEL, json.dumps(stops) + buffer.getvalue())
         self.assertNotIn("SENTINEL_STOPPED_INPUT", json.dumps(stops) + buffer.getvalue(), "the tool input of a stopped row is not read either")
 
-    def test_error_row_is_a_duplicate_and_inherits_the_kind(self):
+    def test_a_stop_is_a_stopped_message_not_a_row(self):
+        """Block rows of one message, its error row, and a notice with no stored message: 2 stored messages + 1 notice-only = 3 stops, from 4 refusal rows."""
         stops, _ = sc.classified_events(self.root, None)
         self.assertEqual(3, len(stops))
-        dup = [s for s in stops if s["duplicate_record"]]
-        self.assertEqual(1, len(dup))
-        self.assertEqual("FILE_WRITE", dup[0]["d1_producing"])
-        self.assertEqual(2, sum(1 for e in sc.events(self.root, None) if not e["duplicate_record"]))
+        self.assertEqual({"FILE_WRITE", "REASONING", "UNRECORDED_MESSAGE"}, {s["d1_producing"] for s in stops})
+        mc = sc.message_census(self.root)
+        self.assertEqual((3, 2, 1), (mc["stopped_messages"], mc["stored_messages"], mc["notice_only"]))
+        self.assertEqual(3, mc["block_rows"], "two block rows of the first message plus one of the second")
+        self.assertEqual(4, len(list(sc.events(self.root, None))), "the old row count: 3 block rows and 1 error row")
+        unrecorded = [s for s in stops if s["d1_producing"] == "UNRECORDED_MESSAGE"][0]
+        self.assertEqual("NOT_COMPUTABLE", unrecorded["d3_continuity"])
 
     def test_subject_roles_and_continuity(self):
         stops, _ = sc.classified_events(self.root, None)
-        first = [s for s in stops if s["d1_producing"] == "FILE_WRITE" and not s["duplicate_record"]][0]
+        first = [s for s in stops if s["d1_producing"] == "FILE_WRITE"][0]
         self.assertEqual("COMPOUND", first["d2_subject"])
         self.assertEqual("SCIENTIST", first["d4_role"])
         self.assertEqual("BEFORE_ONLY", first["d3_continuity"], "a completed write before, none within 60 minutes after")
@@ -121,7 +127,7 @@ class Classes(unittest.TestCase):
             sc.main.__globals__["sys"].argv = ["x", "--root", self.root]
             sc.main()
         self.assertIn("SCOPE: 1 transcript files present", buffer.getvalue())
-        self.assertIn("2 distinct stops", buffer.getvalue())
+        self.assertIn("STOPPED MESSAGES 3 in 1 sessions: 2 stored", buffer.getvalue())
         self.assertIn("30 days", buffer.getvalue())
 
 
