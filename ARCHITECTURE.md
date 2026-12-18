@@ -91,6 +91,7 @@ The operational capability set, genericized:
 | `legend-session-self-eval` | Post-batch self-diagnosis: executable gate, then the written judgement, then the micro-upgrade |
 | `legend-locator-audit` | Blind adversarial audit of a reading's quotes before it may touch a baseline claim |
 | `legend-research-loop` | Controlled micro-experiments (baseline → one variable → KEEP/DISCARD) |
+| `legend-gene-compass` | Tests drug-response signatures anchored to genetic loss and a functional endpoint |
 | `legend-discovery-method` | Optional reasoning primitives for questions that need more than a lookup (gates nothing) |
 | `legend-capability-scout` | Post-session capability-growth radar |
 | `legend-dream` | Light reconsider-connect-deliver pass over recent work (called from self-eval) |

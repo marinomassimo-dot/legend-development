@@ -1,0 +1,41 @@
+ctrl: 3182 nuclei; Slc7a11 detected in 305 (9.6%); Wwox UMIs 2041
+ko: 2920 nuclei; Slc7a11 detected in 156 (5.3%); Wwox UMIs 204
+
+class fractions (nuclei) and Slc7a11 CPM per class (class counts summed / class nCount summed x 1e6)
+class       n_ctrl  f_ctrl  n_ko    f_ko   CPM_ctrl  CPM_ko  log2(ko/ctrl)  det%ctrl det%ko
+ExN          1540   0.484  1268   0.434       5.3      3.9    -0.45     3.4    3.2
+InN           143   0.045   179   0.061       3.8      3.7    -0.04     2.8    2.2
+Astro         525   0.165   653   0.224     287.1     84.4    -1.77    42.9   15.5
+Micro         155   0.049   181   0.062       9.8      7.0    -0.49     1.3    1.1
+Oligo         604   0.190   134   0.046      20.7      8.0    -1.37     2.8    3.0
+OPC            46   0.014   114   0.039      51.9      0.0   -35.60     4.3    0.0
+Vasc           31   0.010    51   0.017       0.0     12.4     +nan     0.0    2.0
+unassigned    138   0.043   340   0.116       7.4      8.2    +0.15     1.4    1.2
+
+whole-pool Slc7a11 CPM: ctrl 40.5  ko 17.7  log2 ratio -1.19
+composition-only expectation (ko fractions, ctrl class CPM and size): log2 +0.333
+within-class-only expectation (ctrl fractions, ko class CPM): log2 -1.541
+
+bootstrap over nuclei (within-pool descriptive, NOT across-animal), log2 ratio ko/ctrl of class CPM, 2000 resamples:
+  Astro [-2.26710076 -1.77326188 -1.32104857]
+  Micro [-2.57163216 -0.48183766  1.52462833]
+  Oligo [-3.48469276e+00 -1.42244471e+00  3.01878336e-04]
+  ExN [-1.09789733 -0.45848262  0.17270572]
+  InN [-2.35318533 -0.03748095  2.37345886]
+
+context genes, class CPM ctrl -> ko (Astro and Micro):
+   Gfap Astro 94->202; Micro 20->49; ExN 3->6
+   Aif1 Astro 2->2; Micro 49->28; ExN 1->0
+   Cd68 Astro 3->3; Micro 15->21; ExN 0->2
+   Trem2 Astro 3->3; Micro 123->80; ExN 1->1
+   Lcn2 Astro 0->0; Micro 0->3; ExN 0->0
+   C3 Astro 0->0; Micro 0->0; ExN 0->0
+   Serpina3n Astro 1->2; Micro 5->7; ExN 3->2
+   Hmox1 Astro 0->2; Micro 0->0; ExN 0->1
+   Gclm Astro 39->41; Micro 39->38; ExN 27->24
+   Atf4 Astro 26->23; Micro 25->56; ExN 16->16
+   Ddit3 Astro 5->2; Micro 5->3; ExN 2->1
+   Slc1a2 Astro 3851->4053; Micro 221->321; ExN 159->170
+   Slc1a1 Astro 67->64; Micro 59->31; ExN 127->96
+   Slc3a2 Astro 60->52; Micro 69->115; ExN 49->57
+   Wwox Astro 164->15; Micro 196->45; ExN 76->10

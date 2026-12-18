@@ -1,6 +1,35 @@
 # WWOX Research Atlas
 
-Scientists choose their starting point, hypotheses, and path. The map is an optional aid at any stage of research. The graph is built from a Git revision. Use the same revision and node ID to revisit a record from another session.
+## Choose the lookup
+
+Use this route across LEGEND roles and runtimes, including SCI_CODEX. Scientific judgment and choice of hypothesis stay with the reader.
+
+| Task | First action |
+|---|---|
+| Blind review or SOURCE_FIRST | Complete independent observations first. Use the graph only once comparison is allowed. Respect any continuing blind or control condition. |
+| Known source, fact, registry ID or PMID | Go straight to the source or `registry_records.py get`. For a known rank, use the relevant ranking row. |
+| Discovery across records, comparison of alternatives, dependencies or scientific handoff | Make one focused Atlas lookup at the relevant revision. Reuse an existing lookup for the same question and revision. Follow the decision and strongest available objection to their source records. |
+| Infrastructure, editing or unrelated work | Skip the graph unless it is the subject of the work. |
+
+Use `legend_map(node_id="RP-054", limit=3)` or the local `brief` below. For an unknown ID use `legend_map(query="microglia", limit=3)` or local search. Expand only when an omitted edge could affect the decision. A stale release, absent hit, unavailable tool or uncommitted source calls for a direct check. Never interpret a missing link as a negative result. Maintain the required global, registry and source reading coverage.
+
+For a comparison or handoff, include one line in the existing decision record with the node and revision, verified source locator, and what it changed or confirmed. If the route failed, name the gap and direct source used. A lookup alone does not count as verification. ADV checks this when consuming results. Leave this line out of blind materials and do not create an extra report.
+
+## Short local lookup
+
+`brief` returns the source, status, decision fields and at most ten typed links. Direct qualifications and objections come first. Check omitted counts, labels marked as excerpts and dated notes before relying on a summary. Correction flags are keyword hints. Notes are sections starting with a dated ADV heading in the portfolio next-action field. Undated text and other fields still require the full row. Request the exact note again for each ID you need. The curator prepares an index from committed content before private overlays. Other checkouts rebuild it on demand when the revision or reader differs.
+
+```bash
+python3 framework/scripts/scientific_graph.py brief RP-054
+python3 framework/scripts/scientific_graph.py brief RP-054 --note ADV-380 --note ADV-390 --note ADV-395
+python3 framework/scripts/scientific_graph.py brief finding:wu-ich-microglia
+```
+
+## Check usefulness
+
+In the existing review, sample eligible handoffs. Count those with an actual verified source, a changed decision, confirmation or fallback. Check whether a missed objection would reverse the decision. Compare time and returned text on the same task and revision, including cold starts. Use provider token counts only where recorded. Local `usage --worktrees --since YYYY-MM-DD` aggregates CLI events across available worktrees, excluding new `--measure` trials. It excludes MCP and deleted worktrees and cannot distinguish every historical test. It records no query text or actor. Treat counts as diagnostics. A higher call count is no success criterion.
+
+## Further navigation
 
 ```bash
 python3 framework/scripts/scientific_graph.py overview
@@ -18,6 +47,49 @@ Each record shows available source, location, identity, and status. Arrows retai
 Science and SCI_CODEX can start with a question and a subset of relevant findings. When making a decision or synthesis, open the complete records, including negative findings and conditions for reopening. For an independent first reading, record observations from the source before opening the graph. Use the model and full registers for a wider audit. The `registry_records.py get` command retrieves records from the checkout when the graph is unavailable.
 
 The overview groups records by domain terms in their titles or by record type. Open a line between groups to see the registered relationships and their sources. Selecting a node opens its neighborhood. Select **+** on a neighbor to expand a branch while keeping the current anchor. Open branches persist when you change grouping or return to the overview. **Find related mentions** searches titles, targets, recorded contexts, and outcomes beyond the immediate neighborhood. A text match is a discovery aid with a source link. Registered relationships are displayed separately. Bookmarks persist during the visit. Outcome direction comes from structured fields. Directed cycles can include documentary references.
+
+## Publish a classified finding
+
+The scientist or ADV closing a WWOX question records the finding with the reviewed source in the same change. This includes negative results, corrections and hypotheses. Apply the usual publication and scientific checks. Keep confidential work in the private review channel. Preserve the underlying registers and reading receipts.
+
+1. For a public note under `disease-models/wwox/research/`, put its repository path in the portfolio's semicolon-separated `sources` field where applicable. A uniquely resolved Markdown path creates a citation link. If classification is pending, the private curator receives the note for review.
+2. Once classified, add one `*.finding.json` per result beside the Markdown note. Follow [the microglia example](../../disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/wu_ich_20261215/microglia.finding.json). Keep the ID stable. Give the source filename, exact Git blob from `git hash-object <note>`, line, context, endpoint, finding, limits and topics. Reuse existing topic labels. Include a portfolio ID and a PMID only when applicable. Write the PMID explicitly in the source. Optional `related` IDs link to existing questions for navigation only.
+3. Choose `DATA`, `INFERENCE`, `HYPOTHESIS` or `EXPANSION`. Preserve the documented reading depth (`dataset_only`, `abstract_only`, `queried_not_full_read`, `partial_fulltext_read`, `complete_fulltext_read`). A complete read requires a [full-text receipt](../protocols/fulltext_read_receipt.md) with `verbatim_locators` captured while the paper is open. A reanalysis remains distinct from study passages. No automatic causal claim, ranking or evidence upgrade follows.
+4. After committing, check the exact finding and topic with `python3 -B framework/scripts/scientific_graph.py open finding:<id>` and `open topic:<slug>`. Publication on main rebuilds the public Atlas. Verify the revision and the finding in `legend_map` and, for studies, the separate `derived_findings` in `legend_evidence`.
+5. On a source edit the old finding disappears from the rebuilt graph. Recheck the conclusion, limitations, line and blob before renewing it. Remove a withdrawn record. The private refresh records gaps in `status.json` under `finding_review`. Daily review prioritizes changed and unclassified portfolio sources in bounded batches. Reviewers flag missing or withdrawn files separately. The responsible scientist decides which classifications to publish.
+
+### Provenance and reuse
+
+Use one stable finding ID for a claim across corrections. A distinct analysis can reuse the same material. Record the original research team, input accession, samples or pools, and the analysis method in the approved public note. Keep the date, reason for a correction and version it replaces there. Publish only approved extracts. Do not copy private review locations into the public files.
+
+The classification supports these optional fields.
+
+| Field | Meaning |
+|---|---|
+| `attribution` | Approved credit for the analysis, up to 160 printable characters. Credit the original investigators separately in the note. |
+| `version` | Printable string up to 40 characters. Keep the same ID when updating the note and classification together. |
+| `evidence_sets` | Up to 32 unique public identifiers for shared inputs. Use lowercase letters, digits and hyphens, starting with a letter or digit, up to 96 characters. Reuse an existing ID when the material matches. |
+| `show_limits` | Set to `true` when the entire reviewed `limits` text should accompany the linked compound in compact summaries and ranking results. |
+
+Open `evidence-set:gse158684-syn1-p17-hippocampus` to see several analyses of the same pools. Inspect the sample lists before counting independent observations. Different identifiers can still overlap. An absent identifier leaves overlap unknown. The compound summary reports how many linked findings declare inputs (`findings_with_inputs`) and how many unique identifiers occur among them (`declared_input_count`). Neither counts independent experiments. The shared input warning includes reuse across compounds. The full record lists these other compounds under `also_used_for`. Missing declarations leave the overlap unknown. Follow the `related_findings` IDs on the full card to audit the assignments.
+
+On 17 December 2026 we checked the source notes for the earlier glial, selector and redox analyses. The graph now groups the shared hippocampal nuclei, bulk tissue, cortical libraries and organoids by preparation. This metadata addition leaves the deposited claims and rankings unchanged.
+
+A finding must explicitly link a compound via `related`. The ranking catalogue must resolve to one registered compound through its dossier README. The resulting research links are for navigation only. They never assign a score. Check the full compound card, brief, both goals and scenarios in the new edition. Review any change to a ranking rationale separately. A superseded or withdrawn finding should disappear from active views. Preserve its history in Git.
+
+### Intervention cards and physiological packages
+
+The graph accepts a single `disease_assertion` or a list of `disease_assertions`. Both formats expose one node per assertion. The input digest covers the sorted JSON input encoded by the bridge. The card URL and the original assertion source and locator have separate fields in the reader. A matching digest verifies the input representation only. Rebuild the card and compare the entire result before relying on its interpretation.
+
+For conflicting exact matches, the bridge returns `UNRESOLVED` with the candidate identifiers. Reconcile contexts and competing results before reuse. Within a physiological package the reader rejects duplicate primary keys and repeated identical consumer links. Local IDs can recur in other packages.
+
+Keep only current rows in the active inputs. When marked withdrawn or superseded via `withdrawn` or `superseded_by`, a classified finding leaves active views and its source enters review. Affected bridge packets and hypothesis tables require a reviewed replacement before import. Keep prior versions and the reason for the change in the source history. These checks do not infer a replacement from similar wording.
+
+## Reviewed portfolio corrections
+
+When a review clarifies an existing register entry, keep the dated original. Record the interpretation and its limit in [portfolio_corrections.tsv](../../disease-models/wwox/research/drug_repurposing/portfolio_corrections.tsv), one row per question. Identify the reviewed fields and any supporting paths and lines. Compute `correction_digest(row, fields)` in `scientific_graph_sources.py` from the portfolio row and the list of field names. Check the support again before renewing a digest. A changed field suppresses the summary and places the question ID in the portfolio review queue.
+
+Open `correction:RP-005` for an example. The portfolio brief and map show the reviewed text separately from keyword matches. The link documents interpretation of the existing record. A new scientific finding still follows the classification and receipt process above.
 
 ## Local map
 
@@ -70,9 +142,18 @@ The dashboard links to the [LEGEND Atlas](https://marinomassimo-dot.github.io/le
 
 `atlante/orientamento.json` provides entry points. `atlante/indice.json` identifies each compound file. `atlante/fonti/PMID<id>.json` gives sample locators, supporting qualifications, and contrary links. Each result includes its revision. Run the read-only MCP server with the Python MCP v2 SDK using `python framework/graph_curator/agent_access.py`. It provides `legend_overview`, `legend_map`, `legend_sources`, `legend_rankings`, `legend_compound`, `legend_dossier`, `legend_history`, and `legend_evidence`.
 
-In `legend_map`, search by name or identifier, or open an exact node to see its neighbors, directions, sources, and qualifications. Supply both `node_id` and `query` to search outside the node’s immediate neighborhood. The optional `field` accepts `title`, `target`, `model`, or `endpoint`. The dedicated lookup index is `atlante/mappa/indice.json`. Adjacency files are partitioned by the first two hexadecimal digits of SHA-256 on the UTF-8 node ID. Without MCP, `python3 framework/graph_curator/agent_access.py --node RP-019` reads the same public neighborhood. Use `--query` and `--field` for text search and `--atlas-dir` to read a local build.
+In `legend_map`, search by name or identifier, or open an exact node to see its neighbors, directions, sources, and qualifications. Supply both `node_id` and `query` to search outside the node’s immediate neighborhood. The optional `field` accepts `title`, `target`, `model`, `endpoint`, or `provenance` (credit, version or input ID). `legend_sources` and `legend_rankings` accept a zero-based `offset` and return the total across all pages in the selected scope. Advance by the number of returned rows, including ties. Keep the revision fixed while paging. The dedicated lookup index is `atlante/mappa/indice.json`. Adjacency files are partitioned by the first two hexadecimal digits of SHA-256 on the UTF-8 node ID. Without MCP, `python3 framework/graph_curator/agent_access.py --node RP-019` reads the same public neighborhood. Use `--query` and `--field` for text search and `--atlas-dir` to read a local build.
 
 `legend_compound` with `brief=true` returns the rank, score, status, limitation, and deciding evidence for both goals. Follow a dossier ID to its citations. Integrated documents link to the source line at the recorded revision. Indexed studies can have separate evidence records. The comparison with Graphify can be repeated by indexing the curator's code through its local extractor and querying that graph over MCP.
+
+For a read-only local edition, build from a clean checkout of one approved public commit into a **new** directory. Use the complete directory, including the catalogue assets. Keep `agent_access.py` and `map_assets.py` from that commit together. With the Python MCP v2 SDK installed, configure the local stdio process to run the second command with absolute paths.
+
+```bash
+python3 -B framework/graph_curator/pages.py /path/to/edition
+python3 -B framework/graph_curator/agent_access.py --atlas-dir /path/to/edition
+```
+
+Check the distributed file hashes before launch. The reader pins the local revision and rejects mixed revision records. It does not authenticate the files. Give it read-only access to the snapshot. Omitting `--atlas-dir` selects the public web service. Client prompts and tool results may still reach the chosen model provider. Verify the revision with `legend_overview`, check a known finding and its limits, and test a compound and its history. Stage updates separately and restart the reader with the new path. Keep the previous directory for rollback.
 
 On a lab host with the MCP SDK installed, register the server in Claude Code from the project root using `claude mcp add --scope local --transport stdio legend_atlas -- /path/to/lab/files/graph-curation/bin/public-atlas/venv/bin/python /path/to/lab/files/graph-curation/bin/public-atlas/agent_access.py`. Fresh sessions can discover the project server from linked worktrees. Check the connection with `claude mcp get legend_atlas`. The Python command provides an alternative for isolated configurations.
 

@@ -238,7 +238,7 @@ significant"* and *"not tested"*.
 - 🔴 **Error pages save as figures.** Twice in one day a download loop produced seven files of
   identical size that were HTML, and that would have been fingerprinted and declared as
   figures. The mandatory check after any figure-set download —
-  `md5 -q <dir>/*.png | sort -u | wc -l` must equal the figure count, and `file -b` must never
+  `md5sum <dir>/*.png | cut -d' ' -f1 | sort -u | wc -l` must equal the figure count, and `file -b` must never
   say *HTML document* — is the cheapest control in the system and has already prevented two
   false readings.
 - ⚠️ **The PMC copy is resized.** ~790 px is enough to see a panel and **not enough to read an

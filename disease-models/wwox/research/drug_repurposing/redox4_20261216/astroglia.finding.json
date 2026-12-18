@@ -1,0 +1,20 @@
+{
+  "id": "redox4-astroglia",
+  "source": "README.md",
+  "source_blob": "9eb4f1e8ff908042281fdb6248cd06d9ab90e2ee",
+  "line": 17,
+  "topics": [
+    "Glutathione",
+    "Astrocytes"
+  ],
+  "related": [
+    "compound:gamma_glutamylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "context": "Rat astroglia-rich primary culture after depletion, outside WWOX.",
+  "endpoint": "Glutathione replenishment during glutamate-cysteine ligase inhibition.",
+  "finding": "Glutathione replenishment with gamma-glutamylcysteine and glycine persisted during ligase inhibition in depleted astroglia-rich cultures.",
+  "limits": "Peptide uptake and the cell responsible were not resolved. Exposure and depletion differ from the neuron-rich comparison. No WWOX intervention.",
+  "pmid": "9231749"
+}

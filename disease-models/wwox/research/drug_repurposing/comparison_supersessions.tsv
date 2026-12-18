@@ -1,0 +1,2 @@
+package	prop_id	replacement_package	reason
+keap1_nrf2_sci46_20261111	D20	nrf2_comparator_sci48_20261112	The SCI48 review revises the probe qualification. See hypothesis_packages.tsv and the SCI46 README update of 2026-11-12.

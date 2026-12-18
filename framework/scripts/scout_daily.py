@@ -1428,11 +1428,25 @@ def bridge_terms(theme: dict) -> list[str]:
     return out[:14]
 
 
+# 2026-12-14 (ADV, STRATEGY-32): on the roadmap row R11 (shareability: rights and redistribution of code, data, weights) the bare word 'redistribution' alone bridged a cyclone paper and a honeycomb-structure paper.
+# One word, with no rights or software-distribution word beside it, is adjacent. Only for a question asked from R11, only for that single bridge: other questions (biological redistribution) and every
+# bridge of two or more words are untouched, and there is no exclusion list. The positive controls (a package under a licence, a dataset policy) keep their bridge. To undo: delete this block and the call below.
+RIGHTS_CONTEXT = re.compile(r"(?i)\b(licen[cs]e[sd]?|licensing|copyright|rights?|permissions?|terms|policy|policies|open[- ]source|software|package|packages|code|dataset|datasets|library|repository|MIT|GPL|Apache|CC[- ]BY)\b")
+
+
+def asked_from_r11(theme: dict) -> bool:
+    origin = theme.get("origin") or {}
+    return origin.get("surface") == "roadmap" and str(origin.get("locator", "")).split(" ")[0] == "R11"
+
+
 def shared_bridge(theme: dict, *texts: str) -> list[str]:
     terms = bridge_terms(theme)
     toks = set().union(*(_tokens(t) for t in texts)) if texts else set()
     # a long word also matches on its 7-letter stem (oligodendroglial / oligodendrocyte); a short one only as a whole word or with a plain suffix
-    return [t for t in terms if any(k == t or (k.startswith(t) and k[len(t):] in TERM_SUFFIXES) or (len(t) >= 9 and len(k) >= 7 and k.startswith(t[:7])) for k in toks)]
+    found = [t for t in terms if any(k == t or (k.startswith(t) and k[len(t):] in TERM_SUFFIXES) or (len(t) >= 9 and len(k) >= 7 and k.startswith(t[:7])) for k in toks)]
+    if found == ["redistribution"] and asked_from_r11(theme) and not any(RIGHTS_CONTEXT.search(t or "") for t in texts):
+        return []
+    return found
 
 
 def mentions(pmid: str, root: Path | None = None, limit: int = 2) -> list[str]:
@@ -1926,7 +1940,7 @@ def briefing(report: dict, persisted: dict | None = None) -> str:
         lines += [f"Delta {n}: {item['id']}",
                   f"  source / version+date / fact+limit: {item['detail'][:600]}",
                   f"  question + decision: {item.get('wwox_question', '')} -> {item.get('decision', 'decide whether to examine')}",
-                  f"  roadmap placement: {item.get('roadmap', 'R9/R12')}; proposed use: {item.get('use', 'none until examined')}",
+                  f"  roadmap placement: {placement_text(item)}; proposed use: {item.get('use', 'none until examined')}",
                   f"  minimal test: {item.get('test', 'read the change at its source')}",
                   f"  cost + terms: {item.get('estimated_cost', '?')}; {item.get('licence', '?')}",
                   f"  outcome / reopen: {item.get('outcome', '?')}"]
@@ -1944,10 +1958,21 @@ def briefing(report: dict, persisted: dict | None = None) -> str:
     return "\n".join(lines) + "\n"
 
 
+def placement_text(item: dict) -> str:
+    """The roadmap row a finding is filed under, said apart from the row that asked the question. The placement follows the question's category; the origin is the roadmap row the question was derived from
+    (2026-12-14, ADV STRATEGY-32: a shared-bridge item showed origin R11 and placement R2 with no word on why they differ)."""
+    place, origin = str(item.get("roadmap", "R9/R12")), item.get("origin") or {}
+    if origin.get("surface") == "roadmap":
+        asked = str(origin.get("locator", "")).split(" ")[0]
+        if asked and asked not in place.split("/"):
+            return f"{place} (filed by category {item.get('question_category') or '?'}; asked from roadmap {asked}: a deliberately different destination)"
+    return place
+
+
 def entry_markdown(item: dict, when: str) -> str:
     extra = ""
     if item.get("decision"):
-        extra += f"**If confirmed (decision).** {item['decision']} Roadmap: {item.get('roadmap', 'R9')}.\n\n"
+        extra += f"**If confirmed (decision).** {item['decision']} Roadmap placement: {placement_text(item) if 'origin' in item else item.get('roadmap', 'R9')}.\n\n"
     if "origin" in item:
         extra = f"**Why asked.** {origin_line(item['origin'])}\n\n" + extra
     if item.get("test"):

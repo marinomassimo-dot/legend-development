@@ -8,6 +8,104 @@ from repurposing_shareable_audit import split_dossier_backlinks
 
 
 class CompoundAnalyses(unittest.TestCase):
+    def test_cortical_screen_is_exposure_specific_and_does_not_assign_a_rank(self):
+        dr = Path(__file__).resolve().parents[2] / analyses.DATA_PATH
+        profiles = analyses.cortical_rna_profiles(dr)
+        self.assertEqual(len(profiles), 218)
+        self.assertEqual({key for key, row in profiles.items() if row["selective"]},
+                         {"methsuximide", "omeprazole", "tadalafil"})
+        self.assertEqual(sum(r["guarded"] for r in profiles.values()), 8)
+        self.assertFalse(any(r["robust"] or r["functional_recovery"] is not None for r in profiles.values()))
+        self.assertEqual(profiles["memantine"]["form"], "Memantine·HCl")
+        self.assertNotIn("gabapentin", profiles)
+        self.assertNotIn("mhd", profiles)
+        self.assertGreater(profiles["ramipril"]["delta"]["NPTX2"], .15)
+        self.assertFalse(profiles["ramipril"]["selective"])
+        self.assertEqual([key for key, r in profiles.items() if r["robust_floor"]], ["ramipril"])
+        self.assertEqual(profiles["ramipril"]["active_comparisons"], {3: False, 5: False, 10: False})
+        self.assertNotIn("active_comparisons", profiles["oxcarbazepine"])
+        self.assertEqual(profiles["oxcarbazepine"]["nominal_uM"], 100)
+        cards = analyses.load_cards(dr)
+        self.assertNotIn("cortical_rna", cards["perampanel"])
+        self.assertEqual(cards["pioglitazone"]["cortical_rna"]["form"], "Pioglitazone·HCl")
+        self.assertEqual(cards["pioglitazone"]["rna_context"]["coverage"], "cortical_and_genetic")
+        self.assertIsNone(cards["pioglitazone"]["cortical_rna"]["functional_recovery"])
+        card = cards["methsuximide"]
+        self.assertEqual(card["cortical_rna"], profiles["methsuximide"])
+        detail = analyses.render_card("methsuximide", card, "Test", set())
+        self.assertIn("GSM2983479", detail)
+        self.assertIn("functional rescue were unmeasured", detail)
+        self.assertIn("depended on the reference", detail)
+        with tempfile.TemporaryDirectory() as directory:
+            self.assertEqual(analyses.cortical_rna_profiles(Path(directory)), {})
+
+    def test_rna_context_does_not_conflate_models_or_create_new_cards(self):
+        dr = Path(__file__).resolve().parents[2] / analyses.DATA_PATH
+        notes = analyses.contextual_rna_notes(dr)
+        self.assertEqual(len(notes), 13)
+        self.assertEqual(notes["parthenolide"]["coverage"], "formulation_only")
+        cards = analyses.load_cards(dr)
+        for slug in ("riboflavin", "dalfampridine", "d_biotin"):
+            self.assertNotIn("cortical_rna", cards[slug])
+            self.assertEqual(cards[slug]["rna_context"], notes[slug])
+        self.assertIn("epileptiform", analyses.render_card("dalfampridine", cards["dalfampridine"], "Test", set()))
+        with tempfile.TemporaryDirectory() as directory:
+            self.assertEqual(analyses.contextual_rna_notes(Path(directory)), {})
+
+    def test_every_rna_context_link_the_renderer_emits_passes_the_shareable_link_audit(self):
+        """2026-12-15 (peer review via ADV): the Pages build went red because the renderer emitted a link the audit refuses; the content check above never looked at the href.
+        The hrefs of every card that carries an rna_context are passed through the same `link_checks` the package build runs."""
+        import repurposing_shareable_audit as au
+        dr = Path(__file__).resolve().parents[2] / analyses.DATA_PATH
+        cards = analyses.load_cards(dr)
+        with_context = [slug for slug, card in cards.items() if card.get("rna_context")]
+        self.assertGreaterEqual(len(with_context), 1)
+        seen = set()
+        for slug in with_context:
+            html = analyses.render_card(slug, cards[slug], "Test", set())
+            seen.update(re.findall(r'href="(https://github[^"]*)"', html))
+            report = au.Report()
+            au.link_checks(f"<html><body>{html}</body></html>", report)
+            self.assertEqual([v for v in report.violations if v["kind"].startswith("link-")], [], slug)
+        self.assertTrue(any("/extension" in h for h in seen), seen)                       # the two-level link is really among them
+        report = au.Report()
+        au.link_checks(f'<html><body><a href="{analyses.REPOSITORY}{analyses.DATA_PATH}arc_egr1_screen_20261214/extension13/private.md">x</a></body></html>', report)
+        self.assertIn("link-host-not-public-reference", [v["kind"] for v in report.violations])    # an unrelated path in the same folder stays refused
+
+    def test_no_card_prints_a_concentration_in_the_cortical_or_context_rna_detail(self):
+        """2026-12-15: 29 cards printed the screen's nominal concentration and time ("Mouse cortical RNA"); the gate counted 39 CONCENTRATION_FIGURE matches instead of the earlier 10.
+        Every rendered card with cortical_rna or rna_context is passed through the gate's own pattern; the screen's data table keeps its values (source deposit, not card text)."""
+        import importlib.util
+        root = Path(__file__).resolve().parents[2]
+        spec = importlib.util.spec_from_file_location("gate_for_concentration", root / "scripts" / "public_release_gate.py")
+        import sys
+        gate = importlib.util.module_from_spec(spec); sys.modules[spec.name] = gate; spec.loader.exec_module(gate)
+        cards = analyses.load_cards(root / analyses.DATA_PATH)
+        checked = 0
+        for slug, card in cards.items():
+            if not (card.get("cortical_rna") or card.get("rna_context")):
+                continue
+            text = gate.visible_text(analyses.render_card(slug, card, "Test", set()))
+            if card.get("cortical_rna"):
+                self.assertIn("Mouse cortical RNA", text, slug)
+            checked += 1
+            start = text.find("Mouse cortical RNA")
+            detail = text[start:text.find("RNA screen and limitations", start)] if start >= 0 else ""
+            self.assertEqual(gate.CONCENTRATION_FIGURE.findall(detail), [], slug)
+            self.assertFalse(re.search(r"\bµM\b|\b8 h\b", detail), slug)
+        self.assertGreaterEqual(checked, 20)
+
+    def test_cortical_screen_rejects_duplicate_drug_profiles(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / analyses.RNA_SCREEN
+            folder.mkdir()
+            source = Path(__file__).resolve().parents[2] / analyses.DATA_PATH / analyses.RNA_SCREEN / "profiles.tsv"
+            header, row = source.read_text().splitlines()[:2]
+            (folder / "profiles.tsv").write_text("\n".join([header, row, row]))
+            with self.assertRaises(ValueError):
+                analyses.cortical_rna_profiles(root)
+
     def test_publication_deduplicates_updates_and_preserves_priorities(self):
         with tempfile.TemporaryDirectory() as directory:
             dr = Path(directory)

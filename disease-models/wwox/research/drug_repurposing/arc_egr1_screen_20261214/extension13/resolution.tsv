@@ -1,0 +1,9 @@
+region	normalization	readout	interaction	assignments	at_least_observed	absolute_at_least_observed
+COR	CPM	ARC_EGR1	1.51024	36	1	2
+COR	CPM	relative_to_IEG	0.298203	36	9	18
+COR	ratio	ARC_EGR1	1.513889	36	2	4
+COR	ratio	relative_to_IEG	0.293675	36	10	20
+HIP	CPM	ARC_EGR1	1.083645	36	1	2
+HIP	CPM	relative_to_IEG	0.379221	36	4	8
+HIP	ratio	ARC_EGR1	1.080456	36	1	2
+HIP	ratio	relative_to_IEG	0.379235	36	4	8

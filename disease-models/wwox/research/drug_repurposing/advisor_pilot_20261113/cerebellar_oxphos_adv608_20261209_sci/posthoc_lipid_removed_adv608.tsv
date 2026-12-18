@@ -1,0 +1,13 @@
+definition	class	n_lipid_genes_removed	removed	n_genes_scored	spearman_pooled_n7	spearman_centred_n7	group_diff_P47T_minus_WT	residual_diff_M6	residual_diff_F8	residual_diff_F10	verdict_M6	verdict_F8	verdict_F10
+M-cult	OLIGO	8	Gpd1,Hsd17b7,Hmgcs1,Acox1,Nsdhl,Lss,Scd2,Dhcr24	52	0.93	0.50	0.089	0.211	0.063	0.001	survives	survives	absent
+M-cult	ASTRO	7	Prdx6,Hmgn2,Hmga1,Aldoc,Ephx1,Chchd10,Maoa	53	0.96	0.86	0.182	0.041	-0.094	0.054	absent	absent	survives
+M-cult	MICRO	6	Prdx1,Lgals3,Prdx5,Aldh2,Gusb,Erp29	54	0.93	0.75	0.287	0.016	-0.058	0.002	absent	absent	absent
+M-cult	NEURON	1	Gnai1	59	0.00	0.18	-0.011	0.349	0.142	0.171	survives	survives	survives
+M-cult	GLIA_COMPOSITE_mean_of_3_scores	0			0.96	0.86	0.187	0.036	-0.066	-0.000	absent	absent	absent
+M-cult	NEURON_minus_GLIA_COMPOSITE	0			-0.89	-0.57	-0.198						
+M-CGN	OLIGO	8	Fabp5,Gpd1,Hsd17b7,Hmgcs1,Lss,Mvk,Dhcr24,Scd2	52	0.79	0.50	0.106	0.188	0.089	-0.000	survives	survives	absent
+M-CGN	ASTRO	4	Prdx6,Hmga1,Maoa,Ctnnb1	56	0.96	0.75	0.156	0.034	-0.086	0.081	absent	absent	survives
+M-CGN	MICRO	4	Lgals3,Aldh2,Gusb,Blvra	56	0.93	0.75	0.261	0.040	-0.083	0.026	absent	absent	absent
+M-CGN	NEURON	6	Mif,Hmgb2,Fabp3,Mtch2,Hmgb3,Eno2	54	-0.86	-0.68	-0.060	0.149	0.024	-0.059	survives	absent	absent
+M-CGN	GLIA_COMPOSITE_mean_of_3_scores	0			0.93	0.79	0.177	0.041	-0.069	0.012	absent	absent	absent
+M-CGN	NEURON_minus_GLIA_COMPOSITE	0			-0.93	-0.75	-0.210						

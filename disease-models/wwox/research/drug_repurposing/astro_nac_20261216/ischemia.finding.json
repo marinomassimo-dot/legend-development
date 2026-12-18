@@ -1,0 +1,20 @@
+{
+  "id": "astro-nac-ischemia",
+  "source": "README.md",
+  "source_blob": "f77de0896f5a00ef2b1aa19fa773ec0a18ad3a52",
+  "line": 28,
+  "topics": [
+    "Glutamate",
+    "Glutamate clearance"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "context": "Rat focal cerebral ischemia with NAC pretreatment, Figures 1G and 2G.",
+  "endpoint": "Extracellular glutamate compared with ischemic controls.",
+  "finding": "Lower hippocampal glutamate at 30 and 60 minutes and lower frontal cortical glutamate also at 90 minutes.",
+  "limits": "Different injury and exposure context. Release and uptake remain unresolved. No WWOX intervention.",
+  "pmid": "29045497"
+}

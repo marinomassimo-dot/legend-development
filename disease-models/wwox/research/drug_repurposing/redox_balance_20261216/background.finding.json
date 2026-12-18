@@ -1,0 +1,24 @@
+{
+  "id": "redox-balance-background",
+  "topics": [
+    "Glutathione",
+    "NADPH",
+    "Reference controls"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "78c762b76a463ad4eb569fe0d363507dd4225254",
+  "line": 15,
+  "context": "Untreated GSE156243 and GSE158682.",
+  "endpoint": "Follow-up background using shared symbols at similar baseline expression in both preparations.",
+  "finding": "Of 100,000 trios, 2,175 met both directional thresholds, 11,506 reached the absolute between-model gap.",
+  "limits": "Exploratory criteria chosen after inspection. Correlated genes and repeated draws. No p-value or species interaction.",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158682-syn1-p17-cortex"
+  ]
+}

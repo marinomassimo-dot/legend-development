@@ -1,0 +1,20 @@
+{
+ "id": "hydroxocobalamin-gain-vs-unaffected-range",
+ "topics": [
+  "Cobalamin",
+  "Propionate flux",
+  "Reference controls"
+ ],
+ "related": [
+  "compound:hydroxocobalamin"
+ ],
+ "classification": "DATA",
+ "reading_depth": "dataset_only",
+ "source": "flux.md",
+ "source_blob": "ef49de4378e0230cb1c0d5f9730103f2b7c5f1fe",
+ "line": 19,
+ "context": "Forny et al. Source Data Table 1: intact-cell propionate incorporation with and without hydroxocobalamin in two low-MMAA fibroblast lines and nine unaffected lines with both paired values.",
+ "endpoint": "Absolute change and ratio of paired incorporation against the unaffected distribution.",
+ "finding": "Both lines start below every unaffected baseline and their ratios (2.53, 4.85) exceed all unaffected ratios (0.78 to 1.29), but their absolute changes (+2,300, +2,580) lie inside the unaffected range (-923 to +3,238); two unaffected lines exceed both.",
+ "limits": "Post hoc descriptive reading; nine unaffected lines, different cultures, unknown batch matching; no matched starting level without extrapolation. Not an equal-response result, no efficacy, recovery or neural claim, no WWOX arm."
+}

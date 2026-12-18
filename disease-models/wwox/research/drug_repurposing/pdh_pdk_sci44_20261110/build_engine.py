@@ -34,9 +34,9 @@ CMP_COLS = ["row_id", "action_context_hypothesised_benefit", "compound_or_probe"
             "measurement_that_makes_it_interpretable", "outcome_favourable", "outcome_contrary", "outcome_unresolved", "explanations_not_separated", "source_locator_depth", "public_or_new_measurement", "needs_new_experiment"]
 CMP = [
 ["C-PDK1", "IPOTESI: lower PDK activity to release PDH in the neural cell class where a restraint is measured; dichloroacetate is the reference of the design (millimolar, pyruvate-site); the first decision is the premise, not the molecule",
- "dichloroacetate (reference)", "typed ChEMBL family record (CHEMBL2096665) and DGIdb records; acid and salt not joined by the salt-stripping key", "see A3D09, A3D10 (D09-D10 here): isoform-dependent millimolar inhibition in vitro; neural results mixed; neuropathy in one trial (abstract)",
+ "dichloroacetate (reference)", "typed ChEMBL family record (CHEMBL2096665) and DGIdb records; acid and salt not joined by the salt-stripping key", "see A3D09, A3D10 (D07-D08 here): isoform-dependent millimolar inhibition in vitro; neural results mixed (package decisive.tsv rows 8 to 10, a different key space); neuropathy in one trial (abstract)",
  "PDH phosphorylation and activity change, lactate, pyruvate and redox state, then a functional readout", "the two other chemotypes and a genetic knockdown of the dominant isoform", "M-P1 (cell-resolved premise)",
- "phosphorylation falls and activity rises with the isoform knockdown in the same class", "no restraint measured, or a functional readout worsens", "a restraint in one class only", "dose-toxicity of a millimolar compound; peripheral effects", "A3D09; A3D10; D08-D13", "new measurement", "yes: M-P1; M-P2"],
+ "phosphorylation falls and activity rises with the isoform knockdown in the same class", "no restraint measured, or a functional readout worsens", "a restraint in one class only", "dose-toxicity of a millimolar compound; peripheral effects", "A3D09; A3D10; D07; D08; package decisive.tsv rows 8 to 13 (neural and lactate-side results, a different key space)", "new measurement", "yes: M-P1; M-P2"],
 ["C-PDK2", "IPOTESI: a second chemotype at the ATP site (all four isoforms with IC50 rows) to ask whether the effect is PDK-dependent",
  "VER-246608 (probe)", "GtoPdb typed four isoform rows; catalogue record DGIdb-only", "IC50 35, 84, 40, 91 nM on four constructs in an E1-only assay; species and numbering unverified; PC-3 cells: effects on metabolism only under glucose depletion",
  "same readouts as C-PDK1 at matched phosphorylation change", "dichloroacetate and the genetic arm", "M-P1; M-P2",
@@ -85,8 +85,15 @@ def main():
     items = [r for r in csv.DictReader(open(DR / "generation_it41_20261109/compound_view.tsv", encoding="utf-8"), delimiter="\t") if r["item_id"] == "V13"]
     pkg = hp.load_comparison(OUT)
     res = ce.merge(ce.derive(items, pkg, "sci44"))
-    with open(OUT / "derived_roles_check.tsv", "w", encoding="utf-8", newline="") as fh:
-        w = csv.DictWriter(fh, ce.OUT_FIELDS, delimiter="\t", lineterminator="\n"); w.writeheader(); w.writerows(res)
+    # merge() uses private role annotations. Serialize its public schema only.
+    # Build in memory so a schema mismatch cannot truncate the last valid table.
+    from io import StringIO
+    table = StringIO()
+    writer = csv.DictWriter(table, ce.OUT_FIELDS, quoting=csv.QUOTE_ALL, delimiter="\t", lineterminator="\n")
+    writer.writeheader()
+    for row in res:
+        writer.writerow({key: value for key, value in row.items() if key != "_stated"})
+    (OUT / "derived_roles_check.tsv").write_text(table.getvalue(), encoding="utf-8")
     for r in res: print(r["item_id"], r["name"], r["evidence_tier"], r["role_derived"], "|", r["comparison_state"][:70], "|", r["premise_needed"])
 if __name__ == "__main__":
     if len(sys.argv) > 1: print(__doc__)

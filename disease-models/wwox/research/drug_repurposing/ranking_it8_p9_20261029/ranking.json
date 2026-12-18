@@ -5195,7 +5195,7 @@
    "could_rise": "already at the top group; it holds while no null, unfavourable or mixed WWOX-system result appears beside it | further questions: an overexpression or ceiling endpoint and a tumour-surveillance endpoint (none exists); whether the organoid radial-glia and SATB2 findings (same-laboratory human-system results, PMID 34268881 and 42397075, context only, not separate positions) hold | stored work-order statement: Quantified myelination would add a controlled row on the same need; a failure would move the card to C2 by rule; a treated-after-onset arm would show whether the word recovery may be used for that endpoint. A post-onset arm that moved a circuit readout but not quantified sheath structure would match the precedents. The reverse pattern would be the first of…",
    "counter_evidence_statements": "Rescue is not normalisation: unmyelinated axons per field remain about 52 versus about 26 in wild type. | The neuron-promoter vector corrected neuronal function without correcting radial-glia abnormalities (organoid arm); SATB2 mRNA overshoots wild type up to about eleven-fold in treated organoids. | No ceiling is measured and no tumour-surveillance or overexpression-toxicity endpoint exists in the mouse study; applied recombinant WWOX lowered viability of human ESC-derived cortical neurons in a preprint. More is not safer.",
    "depth_of_evidence": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5244,7 +5244,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no reading-limit flag (found: graphical_reading); a favourable WWOX readout carries no design-limit flag (found: one_experiment); one and the same readout meets all four | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
    "counter_evidence_statements": "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited BELOW the shaded band, while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes. | IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged.",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5287,7 +5287,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no design-limit flag (found: nonspecific_also_in_wild_type, one_experiment_N6_arm); one and the same readout meets all four | further questions: GSK3beta/IMPase engagement at the exposure reached at tolerated levels (no activity row exists for lithium) | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5329,7 +5329,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no design-limit flag (found: one_experiment_n5_slices, tool_compound_d-APV); one and the same readout meets all four | further questions: gap-junction dependence (carbenoxolone, 87 percent reduction) and bursting in heterozygote slices as rival explanations of the d-APV result | stored work-order statement: E1 decides whether an NMDAR gain is present or the dependence is permissive; a partial blocker is read only after E1, and without E1 a memantine result cannot be attributed to pyramidal receptors. A titration that cannot lower bursts inside a reachable range closes the magnesium strand. A silencer that lowers firing without raising CTIP2/SATB2 would be read…",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "no class- or mechanism-level WWOX-system assertion at card level; a tool-compound result supports the evaluation of the MECHANISM only, not of any clinical agent",
    "evidence_of_molecule": "d-APV (competitive NMDAR block; a tool compound, not a candidate drug): tested in a WWOX system (1 assertion(s): 1 benefit)",
@@ -5384,7 +5384,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: If MYC difference vanishes within cell-cycle and potency strata, MYC is a marker and the need moves to inert for lever purposes. If genetic MYC lowering moves neuronal fractions in knockout beyond corrected cells and cell counts hold, the driver reading advances to a second model and the development question (a prenatal window) becomes the limit. If progeni…",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5425,7 +5425,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5471,7 +5471,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
    "evidence_of_mechanism_or_class": "no class- or mechanism-level WWOX-system assertion at card level",
    "evidence_of_molecule": "Vigabatrin: tested in a WWOX system (7 assertion(s): 2 benefit, 3 null, 1 partial_benefit, 1 unresolved)",
@@ -5560,7 +5560,7 @@
    "could_rise": "would rise to F2/F1 with a first signed result of the intervention in a WWOX system against an untreated same-genotype comparator; criteria not met now: a signed result of the intervention in a WWOX system exists; an outside-WWOX harm or null signal stands without a favourable outside signal; the signed rows behind this position were read beyond abstract, query or unknown depth (found: 2 row(s)) | further questions: a T-type measurement in the Wwox model, to test whether the ethosuximide sensitivity is T-type mediated at all | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
    "counter_evidence_statements": "IT12 P2.2 (dated 2026-10-31): the only WWOX link of apinocaltamide is the ethosuximide result, and that result should not be carried to apinocaltamide as T-type evidence: ethosuximide has a measured non-T-type target (GIRK) inside or below the labelled plasma range in oocytes (PMID 37275776 Fig 7B), and T-type mediation is not measured in any Wwox system. Group G4a is unchanged.",
    "depth_of_evidence": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5601,7 +5601,7 @@
    "could_rise": "already at the top group; it holds while no null, unfavourable or mixed WWOX-system result appears beside it | further questions: an overexpression or ceiling endpoint and a tumour-surveillance endpoint (none exists); whether the organoid radial-glia and SATB2 findings (same-laboratory human-system results, PMID 34268881 and 42397075, context only, not separate positions) hold | stored work-order statement: Quantified myelination would add a controlled row on the same need; a failure would move the card to C2 by rule; a treated-after-onset arm would show whether the word recovery may be used for that endpoint. A post-onset arm that moved a circuit readout but not quantified sheath structure would match the precedents. The reverse pattern would be the first of…",
    "counter_evidence_statements": "Rescue is not normalisation: unmyelinated axons per field remain about 52 versus about 26 in wild type. | The neuron-promoter vector corrected neuronal function without correcting radial-glia abnormalities (organoid arm); SATB2 mRNA overshoots wild type up to about eleven-fold in treated organoids. | No ceiling is measured and no tumour-surveillance or overexpression-toxicity endpoint exists in the mouse study; applied recombinant WWOX lowered viability of human ESC-derived cortical neurons in a preprint. More is not safer.",
    "depth_of_evidence": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5650,7 +5650,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no reading-limit flag (found: graphical_reading); a favourable WWOX readout carries no design-limit flag (found: one_experiment); one and the same readout meets all four | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
    "counter_evidence_statements": "IT12 P2.2 figure audit (dated 2026-10-31, PMID 37275776 Fig 7B, image viewed): the stored statement that the GIRK2 crossings lie inside the therapeutic band is wrong on one clause. In oocytes the GIRK2 homomer activated by Gbeta-gamma is half-maximally inhibited BELOW the shaded band, while the brain-predominant GIRK1/2 plus Gbeta-gamma channel crosses inside it (partial block, about 20 to 60 percent). So a measured non-T-type target exists at labelled exposure, and the wording 'T-type potency is weak against the labelled range' is not the whole story: the ethosuximide result in the WWOX mouse (PTZ seizure score) cannot be attributed to T-type mediation. An oocyte datum, not a WWOX mechanism; the authors say neuronal GIRK2 homomer abundance is unknown. In a genetic absence model the relay-neuron T-type current is smaller than control and the burst-threshold difference follows Ih (PMID 24953239 Figs 5 and 6). No group or member evidence changes. | IT13 P3a (2026-10-31): ethosuximide's attribution to T-type channels is not supported by any measurement in Wwox tissue: the catalogue mechanism record lists T-type only, the source paper's own oocyte data show GIRK block near the labelled band (a GIRK route would predict the opposite sign; prior knowledge), the two PTZ-alone null cohorts of the figure differ by about the size of the drug effect, no interaction test, and P17 Cacna1g/h/Kcnj6 transcripts are inside the control-line background. The late-phase effect stays one experiment in one laboratory; the group is unchanged.",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5693,7 +5693,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no design-limit flag (found: nonspecific_also_in_wild_type, one_experiment_N6_arm); one and the same readout meets all four | further questions: GSK3beta/IMPase engagement at the exposure reached at tolerated levels (no activity row exists for lithium) | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5735,7 +5735,7 @@
    "could_rise": "would rise to G1 if one and the same readout met the criteria not met now: a favourable WWOX readout carries no design-limit flag (found: one_experiment_n5_slices, tool_compound_d-APV); one and the same readout meets all four | further questions: gap-junction dependence (carbenoxolone, 87 percent reduction) and bursting in heterozygote slices as rival explanations of the d-APV result | stored work-order statement: E1 decides whether an NMDAR gain is present or the dependence is permissive; a partial blocker is read only after E1, and without E1 a memantine result cannot be attributed to pyramidal receptors. A titration that cannot lower bursts inside a reachable range closes the magnesium strand. A silencer that lowers firing without raising CTIP2/SATB2 would be read…",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 1 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "no class- or mechanism-level WWOX-system assertion at card level; a tool-compound result supports the evaluation of the MECHANISM only, not of any clinical agent",
    "evidence_of_molecule": "d-APV (competitive NMDAR block; a tool compound, not a candidate drug): tested in a WWOX system (1 assertion(s): 1 benefit)",
@@ -5790,7 +5790,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: If MYC difference vanishes within cell-cycle and potency strata, MYC is a marker and the need moves to inert for lever purposes. If genetic MYC lowering moves neuronal fractions in knockout beyond corrected cells and cell counts hold, the driver reading advances to a second model and the development question (a prenatal window) becomes the limit. If progeni…",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5831,7 +5831,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | further questions: an overexpression or ceiling endpoint and a tumour-surveillance endpoint (none exists); whether the organoid radial-glia and SATB2 findings (same-laboratory human-system results, PMID 34268881 and 42397075, context only, not separate positions) hold | stored work-order statement: It would resolve the two glucose rows and either remove the C2 or make it a C1.",
    "counter_evidence_statements": "Rescue is not normalisation: unmyelinated axons per field remain about 52 versus about 26 in wild type. | The neuron-promoter vector corrected neuronal function without correcting radial-glia abnormalities (organoid arm); SATB2 mRNA overshoots wild type up to about eleven-fold in treated organoids. | No ceiling is measured and no tumour-surveillance or overexpression-toxicity endpoint exists in the mouse study; applied recombinant WWOX lowered viability of human ESC-derived cortical neurons in a preprint. More is not safer.",
    "depth_of_evidence": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 12 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5880,7 +5880,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E4 card reviewed, 2 WWOX-side assertion(s) read beyond abstract; class pharmacology table (IT7 P5)",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -5926,7 +5926,7 @@
    "could_rise": "would rise if the null or mixed rows were shown to be an artefact of dose, timing, genotype or reading depth and a controlled, unflagged favourable readout stood alone | stored work-order statement: A reproduced interaction would give an F1 on the T-type and seizure needs; a not-reproduced one gives C1. For the diet and vigabatrin the denominators decide whether C2 stays.",
    "counter_evidence_statements": "none stated beyond the counts",
    "depth_of_evidence": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
    "evidence_of_mechanism_or_class": "no class- or mechanism-level WWOX-system assertion at card level",
    "evidence_of_molecule": "Vigabatrin: tested in a WWOX system (7 assertion(s): 2 benefit, 3 null, 1 partial_benefit, 1 unresolved)",
@@ -6015,7 +6015,7 @@
    "could_rise": "would rise to F2/F1 with a first signed result of the intervention in a WWOX system against an untreated same-genotype comparator; criteria not met now: a signed result of the intervention in a WWOX system exists; an outside-WWOX harm or null signal stands without a favourable outside signal; the signed rows behind this position were read beyond abstract, query or unknown depth (found: 2 row(s)) | further questions: a T-type measurement in the Wwox model, to test whether the ethosuximide sensitivity is T-type mediated at all | stored work-order statement: A direct measurement would turn the F2 into a row with a mechanism; a negative would add a null to the need.",
    "counter_evidence_statements": "IT12 P2.2 (dated 2026-10-31): the only WWOX link of apinocaltamide is the ethosuximide result, and that result should not be carried to apinocaltamide as T-type evidence: ethosuximide has a measured non-T-type target (GIRK) inside or below the labelled plasma range in oocytes (PMID 37275776 Fig 7B), and T-type mediation is not measured in any Wwox system. Group G4a is unchanged.",
    "depth_of_evidence": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
-   "evaluated_on": "2026-12-06",
+   "evaluated_on": "2026-12-13",
    "evaluation_depth": "E3 card reviewed with assertions; no WWOX-side result read beyond abstract",
    "evidence_of_mechanism_or_class": "not applicable: a single intervention, not a class",
    "evidence_of_molecule": "the intervention's own WWOX-system results (all card-level assertions belong to it)",
@@ -6046,7 +6046,7 @@
   }
  ],
  "summary": {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-13",
   "classes": {
    "EXCL": "EXCLUDED FROM A SPECIFIC COMPARISON WITH REASON",
    "INSUFF": "STILL INSUFFICIENTLY EVALUATED",
@@ -6093,15 +6093,15 @@
    "coverage_generated_from": {
     "assertion_pertinence.tsv": "c9a9c8fa92207fb3",
     "card_links.json": "2aac19ca3b0b7686",
-    "cards_and_packets": "03df321e91904ce1",
+    "cards_and_packets": "b2e3d244c9988b2e",
     "catalog.jsonl.gz": "75652786013b931d",
     "catalog_stats.json": "87ac308ce3ab9b3f",
     "measure_next.json": "dbe861c221e4d76d",
-    "needs.json": "b39b571bf3d39192",
+    "needs.json": "45dd8a43a7613f9d",
     "source_artefacts.tsv": "efd24d2cf8eb3fdb",
     "target_roles.tsv": "eba59af50b33cfe8"
    },
-   "receipt_ledger_lines": 4199
+   "receipt_ledger_lines": 4203
   },
   "inventory": {
    "all_families_by_access_category": {
@@ -6926,7 +6926,7 @@
    "item_id": "N15",
    "kind": "target_class",
    "provenance": "own_search",
-   "reason": "A candidate gap in the phenotype-first list: in the Wwox-null mouse digoxin raised blood glucose within 40 minutes (n=3, no wild-type arm attested; the printed dose of 100 mg/kg i.p. is flagged implausible), a readout the vector add-back also recovers longitudinally (glycaemia normal from P20, PMID 42422765). Same endpoint class, a different measure (acute versus longitudinal), systemic not neural, one source relayed from the repository census (PMC body empty on 2026-09-22), and digoxin acts through Na/K-ATPase with HIF1A inhibition as a side pharmacology. A cardiac glycoside is generally understood to have a narrow therapeutic window (general pharmacology, not checked here). Not a neural benefit and not a candidate; recorded so the gap in the phenotype-first list is visible.",
+   "reason": "A candidate gap in the phenotype-first list: in the Wwox-null mouse digoxin raised blood glucose within 40 minutes (n=3, no wild-type arm attested; the printed intraperitoneal dose (not repeated here) is flagged implausible), a readout the vector add-back also recovers longitudinally (glycaemia normal from P20, PMID 42422765). Same endpoint class, a different measure (acute versus longitudinal), systemic not neural, one source relayed from the repository census (PMC body empty on 2026-09-22), and digoxin acts through Na/K-ATPase with HIF1A inhibition as a side pharmacology. A cardiac glycoside is generally understood to have a narrow therapeutic window (general pharmacology, not checked here). Not a neural benefit and not a candidate; recorded so the gap in the phenotype-first list is visible.",
    "related_unit": "",
    "source_pointers": "recoverable_it13_p3b_20261031/bypass_on_recoverable_readouts_it13_p3b.tsv (digoxin row)",
    "what_would_reopen": "a replicated null-mouse glycaemia arm with a wild-type comparator and a verified dose, or a neural or neuron-level readout for the HIF1A axis in WWOX-deficient cells"
@@ -7028,9 +7028,9 @@
       {
        "case": "Q01",
        "contrary": "The same concentrations inhibit class I HDACs, so an effect at the applied levels cannot be assigned to protein folding; wild-type protein rises with the mutant in precedents (card A01).",
-       "human_exposure": "US prescription label (see sources): peak plasma 218 ug/mL (about 1.3 mM if expressed as the acid; molar basis of the label figure not stated) after a single 5 g tablet dose in fasting adults. Paediatric suitability for WWOX-DEE UNKNOWN. CSF/brain concentration: UNKNOWN (not found in the label or i…",
+       "human_exposure": "US prescription label (see sources): a peak plasma level after a single labelled dose in fasting adults is given (figure and dose not repeated here; molar basis of the label figure not stated). Paediatric suitability for WWOX-DEE UNKNOWN. CSF/brain concentration: UNKNOWN (not found in the label or…",
        "nervous_system_data": "HDAC6 tubulin acetylation in mouse primary forebrain neurons at 92.5 uM (ChEMBL row); no WWOX-system datum.",
-       "new_decision": "UNCHANGED as a decision; the numbers quantify it. At a plasma level of about 1.3 mM the HDAC1/2/8 IC50s (64-93 uM) are exceeded about 14-20 fold and HDAC3/6 (240-260 uM) about 5 fold, so a PBA arm ca…",
+       "new_decision": "UNCHANGED as a decision; the numbers quantify it. At the labelled peak plasma level (figure not repeated here) the in-vitro HDAC1/2/8 IC50s (64-93 uM) are exceeded by more than an order of magnitude…",
        "quantitative": "phenylbutyrate (sodium salt as tested/labelled; parent acid): Glycogen synthase kinase-3 beta [Homo sapiens; assay type B; CHEMBL1469] % inhibition at stated conc. (n=1; see assay text in detail) | Histone deacetylase [Homo sapiens; assay type B; CHEMBL1469] % inhibition at stated conc. (n=4; see assay text in detail) | Histone deacetylase [Homo sapiens; assay type B; CHEMBL1746] Ki = 6340 nM (n=1) | Histone deacetylase [Homo sapiens; assay type B; CHEMBL1469] Ki = 2800 nM (n=1) | Histone deace…",
        "status": "no_change_data_cannot_change",
        "unknown": "Folding/chaperone potency; CSF exposure; whether the Q230P-class protein is made then cleared."
@@ -7108,11 +7108,11 @@
    ],
    "exploratory_it7": "None. Not in the P3 universe (card-linked families were firewalled out of every method) and P3 tested a transcript module, not protein fate. P2: a class with a catalogued target row only for HDAC at enzyme level; no chaperone target row in ChEMBL, GtoPdb or DGIdb.",
    "inputs": {
-    "T1_cards": "bf8281f85007d606",
+    "T1_cards": "8d6459d87cf9e7d0",
     "T2_pertinence": "91e62b924fe30a2a",
     "T3_receipts": "a9c1bfdbae9b3483",
     "T4_needs": "9ae567485b16c45c",
-    "T5_pharmacology": "5a8cb0a3e0569a83",
+    "T5_pharmacology": "ee7ef536937cc9e0",
     "T6_identity": "37847be0f29d1700"
    },
    "kind": "drug_class",
@@ -7408,7 +7408,7 @@
    ],
    "exploratory_it7": "None; outside the P3 universe and not a transcript question.",
    "inputs": {
-    "T1_cards": "af2dc5732ddd5073",
+    "T1_cards": "e139e911dc04c15a",
     "T2_pertinence": "a99cbab9e0538513",
     "T3_receipts": "49fbbcfad053678c",
     "T4_needs": "9ae567485b16c45c",
@@ -7661,7 +7661,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "75c4aea1d229b17c",
+    "T1_cards": "e57df97ae318f30e",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "7f52a116621e2516",
     "T4_needs": "9ae567485b16c45c",
@@ -7892,7 +7892,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "78938a0c04426c39",
+    "T1_cards": "b65e99ea16613cb5",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a21e0e1f6bb3f8b0",
     "T4_needs": "9ae567485b16c45c",
@@ -8122,7 +8122,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "5d1accd5284b511e",
+    "T1_cards": "2f3152fa1e7ee9cd",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "a21e0e1f6bb3f8b0",
     "T4_needs": "9ae567485b16c45c",
@@ -8388,7 +8388,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "0128ac13e39b722f",
+    "T1_cards": "76898fdd463c04a2",
     "T2_pertinence": "e8ab801c472fdfe7",
     "T3_receipts": "f80b69650bd2dc15",
     "T4_needs": "aa528d3f09f497b0",
@@ -8744,7 +8744,7 @@
    ],
    "exploratory_it7": "None. Gene addition is not a compound question; P2 counts it as direction-evaluable by target only (zero signed records on the need target) and P3 did not touch it.",
    "inputs": {
-    "T1_cards": "b36ad358d4a69690",
+    "T1_cards": "5acde5d91275c285",
     "T2_pertinence": "59d15d3c06233d6c",
     "T3_receipts": "7331554d95d510be",
     "T4_needs": "87e24b6b4eb37de3",
@@ -9139,9 +9139,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "d7a507cce3c829a1",
+    "T1_cards": "27683c78407d890e",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "c9d61097544f13ad",
+    "T3_receipts": "4c5d7ee4b7cf4a15",
     "T4_needs": "66cebf15a40b040e",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "6e4d2856f932376a"
@@ -9203,7 +9203,7 @@
     "25649963",
     "30853297"
    ],
-   "receipts_on_cited_pmids": 8,
+   "receipts_on_cited_pmids": 7,
    "research_objective": "",
    "tracks": [
     "B"
@@ -9370,7 +9370,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "64747728848a75fe",
+    "T1_cards": "4bcc0b20a8b69836",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "23702ccfad676580",
     "T4_needs": "10a1be2af4314710",
@@ -9614,9 +9614,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "4e239f038b1f1bc4",
+    "T1_cards": "98eb3f0c9791b75e",
     "T2_pertinence": "8e52657c67b7cf9d",
-    "T3_receipts": "5153c7b40ba5d4bf",
+    "T3_receipts": "98002779e82eaf6f",
     "T4_needs": "a7a80e55c71b1e22",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "2302f3b36a077aa0"
@@ -9714,7 +9714,7 @@
     "40665325",
     "42397075"
    ],
-   "receipts_on_cited_pmids": 40,
+   "receipts_on_cited_pmids": 42,
    "research_objective": "",
    "tracks": [
     "A"
@@ -9967,9 +9967,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "309f91e7ea31dccb",
+    "T1_cards": "e4199f0d7bc748f2",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "a9f84825678448d4",
+    "T3_receipts": "416837794ef4dec8",
     "T4_needs": "55ff62f47762bab4",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "a51c161c63ba11d3"
@@ -10031,7 +10031,7 @@
     "34268881",
     "42397075"
    ],
-   "receipts_on_cited_pmids": 54,
+   "receipts_on_cited_pmids": 56,
    "research_objective": "",
    "tracks": [
     "A"
@@ -10253,9 +10253,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "4805adbf29fd0a62",
+    "T1_cards": "90d00fa35bbd8e64",
     "T2_pertinence": "079230f81c69cb2e",
-    "T3_receipts": "32f442fe385d762b",
+    "T3_receipts": "b722b17c0a9362a5",
     "T4_needs": "ac27518af19cc333",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "57198814e915cf0b"
@@ -10325,7 +10325,7 @@
     "42771346",
     "42909904"
    ],
-   "receipts_on_cited_pmids": 55,
+   "receipts_on_cited_pmids": 57,
    "research_objective": "",
    "tracks": [
     "A"
@@ -10459,13 +10459,13 @@
     },
     "P_pharmacology": {
      "brain_penetration": "Stiripentol brain LDH engagement asserted by secondary sources, not verified; catalogue and cached ChEMBL fields give no brain, CSF or blood-brain-barrier statement (P2). Research inhibitors: no datum.",
-     "human_exposure": "Stiripentol: marketed with a paediatric label for Dravet syndrome together with clobazam; free brain concentration estimated 0.2 to 1 uM in a review (secondary). Research LDHA inhibitors: none.",
+     "human_exposure": "Stiripentol: marketed with a paediatric label for Dravet syndrome together with clobazam; free brain concentration estimated in a review (secondary; figure not repeated here). Research LDHA inhibitors: none.",
      "potency_with_assay_context": "Stiripentol: 9.9 percent inhibition of recombinant human LDHA at 500 uM, IC50 greater than 500 uM (single-concentration cell-free assay; racemate and enantiomers differ; no fitted potency); a review puts LDH-effective concentrations at 42 to 500 uM, above total plasma levels at effective doses. GSK2837808A potent on LDHA in vitro; no CNS datum retrieved.",
      "qualification": [
       {
        "case": "Q03",
        "contrary": "Two readable human-enzyme assays give 7 percent at 2 mM (ChEMBL, '=') and about 10 percent at 0.5 mM (independent report), with 'Not active' at 0.5 mM in the ChEMBL document; no fitted LDH potency among the 28 filtered rows or the 58 other-type rows read (2 further rows not read); the label itself…",
-       "human_exposure": "Total plasma 17 to 106 uM at about 50 mg/kg/day and free brain 0.2 to 1 uM are from a manufacturer-authored review (secondary, card E02). The US prescription label (see sources) gives no Cmax and states that protein binding is 99 percent and that the anticonvulsant mechanism in humans is unknown, n…",
+       "human_exposure": "A total plasma range at a daily dose and an estimated free brain range (figures and dose not repeated here) come from a manufacturer-authored review (secondary, card E02). The US prescription label (see sources) gives no Cmax and states that protein binding is 99 percent and that the anticonvulsant…",
        "nervous_system_data": "Brain LDH engagement is asserted by secondary sources citing Sada 2015 (abstract only here); no primary brain datum retrieved.",
        "new_decision": "CHANGED (pertinence of the compound), worded as no enzyme-level support, not as a proof of absence. Stiripentol is not carried forward as the LDH-engagement probe of the need: the readable enzyme dat…",
        "quantitative": "stiripentol (racemate): GABA-A receptor; alpha-1/beta-2/gamma- [Homo sapiens; assay type B; CHEMBL1983350] EC50 = 46000 nM (n=1) | Unchecked [NA; ASSAY ORGANISM Homo sapiens; assay type B; CHEMBL1983350] % inhibition at stated conc. (n=4; see assay text in detail) | Unchecked [NA; assay type B; CHEMBL1983350] Potency = 28183.8 nM (n=1) | OTHER TYPE Unchecked [NA; assay type F; CHEMBL1983350] AC50 = 630.96-631 nM (n=2) | OTHER TYPE Unchecked [NA; ASSAY ORGANISM Mus musculus; assay type B; CHEMBL…",
@@ -10545,11 +10545,11 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, minimum detectable effect about rho 0.15, independently verified): NO ADDED VALUE of a signed external network (rho 0.047) or a WWOX-enriched network (difference -0.0015) for ranking compounds by opposition of the six-gene module; the signature route is effect not detected, not excluded (rho 0.143, 0.007 under the 0.15 threshold, 90 pe…",
    "inputs": {
-    "T1_cards": "f68eb59e1b96f29b",
+    "T1_cards": "f1cb8d7e55f0154e",
     "T2_pertinence": "1959a04e90dbf178",
-    "T3_receipts": "b42b2dd1532d7c77",
+    "T3_receipts": "ae083abe227589e9",
     "T4_needs": "a3face7aa0d2e275",
-    "T5_pharmacology": "07a3719a2976ec86",
+    "T5_pharmacology": "42cefe0cae25bd38",
     "T6_identity": "b95d3d12430d688c"
    },
    "kind": "drug_class",
@@ -10715,7 +10715,7 @@
     "42035940",
     "42909904"
    ],
-   "receipts_on_cited_pmids": 78,
+   "receipts_on_cited_pmids": 80,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -10943,9 +10943,9 @@
    ],
    "exploratory_it7": "P3 (IT7, exploratory, independently verified): the same result as CMP-04 - network routes NO ADDED VALUE, signature route not detected and not excluded (weak positive counter-evidence: lower bound 0.039, top-decile hit rate 15 percent); module transfer inconclusive (null 95th percentile 0.389 and p 0.060 on the producer's draw, 0.396 and 0.0595 on the verif…",
    "inputs": {
-    "T1_cards": "623ad1b59a950c40",
+    "T1_cards": "8b5307f6e6644482",
     "T2_pertinence": "4f588d870d868008",
-    "T3_receipts": "667792ea7ea6b16c",
+    "T3_receipts": "c527cd1aff5a63e2",
     "T4_needs": "364bca1d317075b9",
     "T5_pharmacology": "dd38ed70d7c73b56",
     "T6_identity": "5947102b41b2b474"
@@ -11152,7 +11152,7 @@
     "42909904",
     "625308"
    ],
-   "receipts_on_cited_pmids": 111,
+   "receipts_on_cited_pmids": 113,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -11359,9 +11359,9 @@
    ],
    "exploratory_it7": "None. A diet has no compound target row, so neither P2 method applies, and the P3 negative says nothing about it.",
    "inputs": {
-    "T1_cards": "e3129090415b4a55",
+    "T1_cards": "4ac71e309f297a08",
     "T2_pertinence": "d95f7e8dcd00a63d",
-    "T3_receipts": "cbd235b7004b281a",
+    "T3_receipts": "772f1b33f8ac12a0",
     "T4_needs": "744c0fd8813698d6",
     "T5_pharmacology": "ab6539460fdd860d",
     "T6_identity": "67350028339e1f89"
@@ -11467,7 +11467,7 @@
     "36828035",
     "42909904"
    ],
-   "receipts_on_cited_pmids": 61,
+   "receipts_on_cited_pmids": 62,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -11682,9 +11682,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "a02df6c3d1ce07fe",
+    "T1_cards": "8b9ab751cb1b6cbd",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "e8b228bc2fe176d4",
+    "T3_receipts": "cfe3bdde589e5569",
     "T4_needs": "c2293d59cfe3febe",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "c9cae65ddbc78cd7"
@@ -11770,7 +11770,7 @@
     "36537114",
     "37566028"
    ],
-   "receipts_on_cited_pmids": 35,
+   "receipts_on_cited_pmids": 37,
    "research_objective": "",
    "tracks": [
     "A"
@@ -11908,7 +11908,7 @@
       {
        "case": "Q07",
        "contrary": "No T-type measurement in the Wwox-null preparation; a class-level progenitor-viability harm signal for T-type blockers in vitro (card).",
-       "human_exposure": "Ethosuximide US label (excerpt appended): average plasma levels within the accepted therapeutic range of 40 to 100 mcg/mL, i.e. about 283 to 708 uM (arithmetic with molecular weight 141.2 g/mol), which brackets the only fitted ChEMBL T-type value (600 uM, target unspecified) and sits far below the…",
+       "human_exposure": "Ethosuximide US label (excerpt appended): average plasma levels within the accepted therapeutic range of 40 to 100 mcg/mL, which, at a molecular weight of 141.2 g/mol, brackets the only fitted ChEMBL T-type value (600 uM, target unspecified) and sits far below the FLIPR bound (above 5,000 uM): at t…",
        "nervous_system_data": "Ethosuximide suppressed PTZ-induced seizure in Wwox-/- mice, not in wild type or heterozygote (Cheng 2020, one experiment, graphical reading, card EB-ETX-01; no drug-by-genotype test).",
        "new_decision": "UNCHANGED as to kind and position. The data add a quantitative reason why a potent tool is needed: at the labelled therapeutic range ethosuximide sits at about the one fitted T-type value (600 uM, un…",
        "quantitative": "ethosuximide: Unchecked [NA; ASSAY ORGANISM Homo sapiens; assay type B; CHEMBL696] IC50 = 600000 nM (n=1) | Voltage-dependent T-type calcium chann [Homo sapiens; assay type B; CHEMBL696] IC50 > 5e+06 nM (n=1) | OTHER TYPE Voltage-dependent L-type calcium chann [Rattus norve; assay type F; CHEMBL696] AC50 > 10000 nM (n=1) | OTHER TYPE Voltage-dependent T-type calcium chann [Homo sapiens; assay type B; CHEMBL696] Activity = no value NA (n=1) ## apinocaltamide (ACT-709478): T-type calcium channel…",
@@ -11988,11 +11988,11 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "2d04493a08478783",
+    "T1_cards": "748fb4e281206c2d",
     "T2_pertinence": "8b0a047e9ce40434",
     "T3_receipts": "1549a3586fb30425",
     "T4_needs": "503be10cec75e346",
-    "T5_pharmacology": "5da5f03bb1490bdc",
+    "T5_pharmacology": "832cf5b7be4410eb",
     "T6_identity": "589dd4de63446384"
    },
    "kind": "single_compound",
@@ -12340,7 +12340,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "2ef2515f3f947f9d",
+    "T1_cards": "98859e3e5dc5fa41",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -12588,9 +12588,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "96cd36f792571fac",
+    "T1_cards": "94e173fbc0c24c96",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "c6f1eac92273394f",
+    "T3_receipts": "0ae8c9f7e9269ddd",
     "T4_needs": "e47c99263fff82cc",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "6bb7feb0f8155010"
@@ -12686,7 +12686,7 @@
     "24008736",
     "34268881"
    ],
-   "receipts_on_cited_pmids": 27,
+   "receipts_on_cited_pmids": 29,
    "research_objective": "",
    "tracks": [
     "A"
@@ -12914,9 +12914,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "293024d88f687b8c",
+    "T1_cards": "9f78d693457f73e9",
     "T2_pertinence": "40d3f822d9a26184",
-    "T3_receipts": "02f2f8c92de9c960",
+    "T3_receipts": "941965c185653815",
     "T4_needs": "614b4e0a41c6a227",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "30921a9013e88d22"
@@ -13181,7 +13181,7 @@
     "42735667",
     "9168839"
    ],
-   "receipts_on_cited_pmids": 224,
+   "receipts_on_cited_pmids": 227,
    "research_objective": "",
    "tracks": [
     "A"
@@ -13480,9 +13480,9 @@
    ],
    "exploratory_it7": "None from P3 (a receptor-physiology question, not a transcript module; memantine and perampanel are card-linked and firewalled). P2: memantine and perampanel are usable by the network method (signed antagonist actions on GRIN and GRIA targets) and have no neural LINCS signature, so the signature method does not apply; the need has 179 linked records by targ…",
    "inputs": {
-    "T1_cards": "49de0af527accbc3",
+    "T1_cards": "400a6ffc03563dc1",
     "T2_pertinence": "4744af9e5e721d31",
-    "T3_receipts": "9d4ddf41eadd93b2",
+    "T3_receipts": "a0f45154fac0485d",
     "T4_needs": "a9f2ecba72fedb1c",
     "T5_pharmacology": "83e16cf80f0d93c6",
     "T6_identity": "d72dab466f7f0934"
@@ -13740,7 +13740,7 @@
     "42837646",
     "9872743"
    ],
-   "receipts_on_cited_pmids": 97,
+   "receipts_on_cited_pmids": 99,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -13935,9 +13935,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "9e55e27f472c3542",
+    "T1_cards": "78dde06104f31c34",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "fbaa23d16ae15f96",
+    "T3_receipts": "61e258cc9110120b",
     "T4_needs": "c3cb663b4a8f81ca",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "1b6967b150a8ef31"
@@ -14003,7 +14003,7 @@
     "42397075",
     "42422765"
    ],
-   "receipts_on_cited_pmids": 112,
+   "receipts_on_cited_pmids": 114,
    "research_objective": "",
    "tracks": [
     "A"
@@ -14115,7 +14115,7 @@
       {
        "case": "Q08",
        "contrary": "Poor brain penetration with active efflux; renal transporter more sensitive than NKCC1; no E_GABA measurement in any Wwox system; no transcript hint of a raised NKCC1:KCC2 ratio (card).",
-       "human_exposure": "Mouse: brain:plasma ratio about 0.015 to 0.02 (PMID 25449033); free brain concentrations reach the NKCC1-inhibitory range only at 10 mg/kg i.v. in mice (PMID 33279441); doses in the human diuretic range do not reach the concentrations needed to inhibit NKCC1 in hippocampal and neocortical neurons (…",
+       "human_exposure": "Mouse: brain:plasma ratio about 0.015 to 0.02 (PMID 25449033); free brain concentrations reach the NKCC1-inhibitory range only at a high intravenous dose in mice (PMID 33279441; dose not repeated here); doses in the human diuretic range do not reach the concentrations needed to inhibit NKCC1 in hip…",
        "nervous_system_data": "A close derivative that does not inhibit NKCC1 reproduces some CNS effects (PMID 30248303), so CNS effects of bumetanide are not by themselves evidence of NKCC1 action.",
        "new_decision": "CHANGED (feasibility of the in-vivo arm), worded to what the abstracts support. The brain-exposure unknown is partly closed from primary mouse pharmacokinetics (brain:plasma about 0.015 to 0.02; at t…",
        "quantitative": "bumetanide: Solute carrier family 12 member 2 [Homo sapiens; assay type B; CHEMBL1072] IC50 = 1540 nM (n=1) | Solute carrier family 12 member 2 [Homo sapiens; assay type B; CHEMBL1072] % inhibition at stated conc. (n=2; see assay text in detail) | Unchecked [NA; ASSAY ORGANISM Mus musculus; assay type B; CHEMBL1072] % inhibition at stated conc. (n=2; see assay text in detail) | OTHER TYPE Hepatic sodium/bile acid cotransporter [Homo sapiens; ASSAY ORGANISM Xenopus laevis; assay type F; CHEMBL10…",
@@ -14188,11 +14188,11 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "bcfb7dbfcec55d80",
+    "T1_cards": "c07aea3e31757b28",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "b94f264e72a12065",
+    "T3_receipts": "df658bcd84aa9354",
     "T4_needs": "6cb13a89d47f10ac",
-    "T5_pharmacology": "4cfc018740c85d41",
+    "T5_pharmacology": "0a290a56c343127a",
     "T6_identity": "c8a9075059e82981"
    },
    "kind": "single_compound_class_level",
@@ -14294,7 +14294,7 @@
     "35292925",
     "36828035"
    ],
-   "receipts_on_cited_pmids": 103,
+   "receipts_on_cited_pmids": 105,
    "research_objective": "",
    "tracks": [
     "A"
@@ -14440,7 +14440,7 @@
       {
        "case": "Q09",
        "contrary": "Not genotype-specific; Ser9 dephosphorylation not intermediate in the heterozygote (card).",
-       "human_exposure": "US prescription label (excerpt appended, effective 2026-04-27): titrate to serum lithium 0.8 to 1.2 mEq/L (acute) and 0.8 to 1 mEq/L (maintenance), i.e. about 0.8 to 1.2 mM for a monovalent ion; boxed warning present (toxicity). Narrow margin. Brain lithium UNKNOWN from these sources. Category: US…",
+       "human_exposure": "US prescription label (excerpt appended, effective 2026-04-27): titrate to a labelled serum lithium range, with separate acute and maintenance ranges (figures not repeated here; see the label); boxed warning present (toxicity). Narrow margin. Brain lithium UNKNOWN from these sources. Category: US p…",
        "nervous_system_data": "Lithium suppressed the provoked seizure in wild type and heterozygote as in the null (Cheng 2020 Figure 7d, card G01): the effect is not genotype-specific.",
        "new_decision": "UNCHANGED, with the search recorded: the potency datum that would test whether the labelled serum range engages GSK3 is absent from ChEMBL (mechanism curated, no activity row), GtoPdb and DGIdb; it i…",
        "quantitative": "lithium carbonate: no row matching the case target/assay filter",
@@ -14521,11 +14521,11 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "6f048b75551da936",
+    "T1_cards": "2e0f8fdfdc6439e8",
     "T2_pertinence": "db0343ccb25dda32",
     "T3_receipts": "dfcdffb68d24aab3",
     "T4_needs": "f8af163a656e7af1",
-    "T5_pharmacology": "8e5ccb8ab12853d1",
+    "T5_pharmacology": "da354b354b7042c9",
     "T6_identity": "c599af8bf00c008f"
    },
    "kind": "single_compound",
@@ -14800,7 +14800,7 @@
       {
        "case": "Q07",
        "contrary": "No T-type measurement in the Wwox-null preparation; a class-level progenitor-viability harm signal for T-type blockers in vitro (card).",
-       "human_exposure": "Ethosuximide US label (excerpt appended): average plasma levels within the accepted therapeutic range of 40 to 100 mcg/mL, i.e. about 283 to 708 uM (arithmetic with molecular weight 141.2 g/mol), which brackets the only fitted ChEMBL T-type value (600 uM, target unspecified) and sits far below the…",
+       "human_exposure": "Ethosuximide US label (excerpt appended): average plasma levels within the accepted therapeutic range of 40 to 100 mcg/mL, which, at a molecular weight of 141.2 g/mol, brackets the only fitted ChEMBL T-type value (600 uM, target unspecified) and sits far below the FLIPR bound (above 5,000 uM): at t…",
        "nervous_system_data": "Ethosuximide suppressed PTZ-induced seizure in Wwox-/- mice, not in wild type or heterozygote (Cheng 2020, one experiment, graphical reading, card EB-ETX-01; no drug-by-genotype test).",
        "new_decision": "UNCHANGED as to kind and position. The data add a quantitative reason why a potent tool is needed: at the labelled therapeutic range ethosuximide sits at about the one fitted T-type value (600 uM, un…",
        "quantitative": "ethosuximide: Unchecked [NA; ASSAY ORGANISM Homo sapiens; assay type B; CHEMBL696] IC50 = 600000 nM (n=1) | Voltage-dependent T-type calcium chann [Homo sapiens; assay type B; CHEMBL696] IC50 > 5e+06 nM (n=1) | OTHER TYPE Voltage-dependent L-type calcium chann [Rattus norve; assay type F; CHEMBL696] AC50 > 10000 nM (n=1) | OTHER TYPE Voltage-dependent T-type calcium chann [Homo sapiens; assay type B; CHEMBL696] Activity = no value NA (n=1) ## apinocaltamide (ACT-709478): T-type calcium channel…",
@@ -14876,11 +14876,11 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "b675628a4f55e499",
+    "T1_cards": "8be4133c16e46cdd",
     "T2_pertinence": "904f40dca9a2c7f5",
     "T3_receipts": "e459b4b2b485416e",
     "T4_needs": "503be10cec75e346",
-    "T5_pharmacology": "5da5f03bb1490bdc",
+    "T5_pharmacology": "832cf5b7be4410eb",
     "T6_identity": "61b1f388d5aca48f"
    },
    "kind": "single_compound",
@@ -15213,11 +15213,11 @@
    ],
    "exploratory_it7": "None from P3 (not the glycolysis module). P2: the need is exploration-only (direction uncertain) with 521 linked records by target association, 331 usable by the network method and 4 neural-signature records among them; association only, no direction toward a need, nothing evaluated.",
    "inputs": {
-    "T1_cards": "8a190cc972278622",
+    "T1_cards": "20d88b7785f575ba",
     "T2_pertinence": "c124efeb8d5edb82",
-    "T3_receipts": "5179a9b366884ed6",
+    "T3_receipts": "ff70718974dbf619",
     "T4_needs": "34001ad580d89a15",
-    "T5_pharmacology": "be1496e7d6ce915a",
+    "T5_pharmacology": "8c626cf958b60b56",
     "T6_identity": "b9cf666861d789c0"
    },
    "kind": "mechanism_class",
@@ -15291,7 +15291,7 @@
     "42111266",
     "42422765"
    ],
-   "receipts_on_cited_pmids": 105,
+   "receipts_on_cited_pmids": 107,
    "research_objective": "useful_partial_benefit",
    "tracks": [
     "A"
@@ -15510,7 +15510,7 @@
    ],
    "exploratory_it7": "None. An ion has no signed target row for the network method and no neural LINCS perturbation; the P3 negative does not apply.",
    "inputs": {
-    "T1_cards": "d51be12d72e7274d",
+    "T1_cards": "909b2ab75248bcb3",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "034a0fad77cc0480",
     "T4_needs": "a9f2ecba72fedb1c",
@@ -15839,9 +15839,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "920ac01c106f8ad2",
+    "T1_cards": "c0ebf36aef044fde",
     "T2_pertinence": "419afd58578b735f",
-    "T3_receipts": "86c25bf178bed40c",
+    "T3_receipts": "c314e4286aff23c3",
     "T4_needs": "bbaa10de8747dfa1",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "8e6731310b854960"
@@ -15981,7 +15981,7 @@
     "42150425",
     "42909904"
    ],
-   "receipts_on_cited_pmids": 67,
+   "receipts_on_cited_pmids": 69,
    "research_objective": "",
    "tracks": [
     "A"
@@ -16169,7 +16169,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "efe0b11a621e96ee",
+    "T1_cards": "8d54d67804de55a7",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "5814cc40fa21030d",
     "T4_needs": "c2293d59cfe3febe",
@@ -16331,7 +16331,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "12e3d407ca765506",
+    "T1_cards": "eab5614acddd5733",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "fa46a8a1dbda3eda",
     "T4_needs": "e8f542e80e326fc9",
@@ -16491,7 +16491,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "2640db318f5e61a9",
+    "T1_cards": "017f000a93c085e6",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c124efeb8d5edb82",
     "T4_needs": "97e5657152aa720b",
@@ -16684,9 +16684,9 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "f55fd5ace0813a36",
+    "T1_cards": "18e1115aa0065e43",
     "T2_pertinence": "1d8e37b50e10f4e0",
-    "T3_receipts": "aadbc8917409b621",
+    "T3_receipts": "509d9780576617d6",
     "T4_needs": "04b598094105956f",
     "T5_pharmacology": "177f2f40ad8ae91b",
     "T6_identity": "af32521d73bf653e"
@@ -16889,7 +16889,7 @@
     "39684792",
     "42939870"
    ],
-   "receipts_on_cited_pmids": 47,
+   "receipts_on_cited_pmids": 49,
    "research_objective": "",
    "tracks": [
     "A"
@@ -17140,7 +17140,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "no pharmacological-comparison record for this unit; no IT7 P3/P2 information",
    "inputs": {
-    "T1_cards": "5c898f5ed349b16f",
+    "T1_cards": "84f2f12cd293f20b",
     "T2_pertinence": "403956ddfaf8ef49",
     "T3_receipts": "4639fb639b23f0c7",
     "T4_needs": "492f1e05d520cfd1",
@@ -17479,7 +17479,7 @@
       "A"
      ],
      "transfer_limits": [
-      "brain concentration of the acid; reason for termination of NCT01501383; caspase selectivity of the acid; paediatric safety"
+      "brain concentration of the acid; reason for termination of NCT01501383 (administrative sponsor decision, no clinical reason stated, per the EU register results page read 2026-12-17); caspase selectivity of the acid; paediatric safety"
      ],
      "window_note": []
     },
@@ -17489,9 +17489,9 @@
      "measured_in_wwox_system": 0,
      "mechanism_only_or_outside_counter": 0,
      "premise_missing": 0,
-     "text": "no WWOX-system result of the compound; what is unknown: brain concentration of the acid; reason for termination of NCT01501383; caspase selectivity of the acid; paediatric safety",
+     "text": "no WWOX-system result of the compound; what is unknown: brain concentration of the acid; reason for termination of NCT01501383 (administrative sponsor decision, no clinical reason stated, per the EU register results page read 2026-12-17); caspase selectiv…",
      "unknown": [
-      "brain concentration of the acid; reason for termination of NCT01501383; caspase selectivity of the acid; paediatric safety"
+      "brain concentration of the acid; reason for termination of NCT01501383 (administrative sponsor decision, no clinical reason stated, per the EU register results page read 2026-12-17); caspase selectivity of the acid; paediatric safety"
      ]
     },
     "W_wwox_evidence": {
@@ -17628,7 +17628,7 @@
       "wwox_null_harm_mixed": 0,
       "wwox_signs": {}
      },
-     "main_limit": "brain concentration of the acid; reason for termination of NCT01501383; caspase selectivity of the acid; paediatric safety | decisive datum: active acid VRT-043198 (CHEMBL4802237) Ki 0.8 nM caspase-1 and PBMC IL-1beta release IC50 470 nM; mouse anticonvulsant data; but edge is protein processing while seed is a transcript",
+     "main_limit": "brain concentration of the acid; reason for termination of NCT01501383 (administrative sponsor decision, no clinical reason stated, per the EU register results page read 2026-12-17); caspase selectivity of the acid; paediatric safety | decisive datum: active acid VRT-043198 (CHEMBL4802237) Ki 0.8 nM caspase-1 and PBMC IL-1beta release IC50 470 nM; mouse anticonvulsant data; but edge is protein processing while seed is a transcript",
      "member": true,
      "next": {
       "feasibility": "high in vitro",
@@ -18973,7 +18973,7 @@
      "l1": {},
      "l2": {},
      "opposed_needs": [],
-     "text": "generated proposal (IT9 seed-based engine): decisive datum: The declared main target PPARG belongs to the metabolite mesalamine, not to the dosed molecule: 0 of 678 balsalazide rows (complete) and 0 of 428 mesalamine rows are on PPARG; the cited primary work activates PPARG-driven reporter in HT-29 cells at 30 mM, whereas the label gives 5-ASA Cmax 0.22 ug/…"
+     "text": "generated proposal (IT9 seed-based engine): decisive datum: The declared main target PPARG belongs to the metabolite mesalamine, not to the dosed molecule: 0 of 678 balsalazide rows (complete) and 0 of 428 mesalamine rows are on PPARG; the cited primary work activates PPARG-driven reporter in HT-29 cells at 30 mM, whereas the label gives a 5-ASA Cmax far be…"
     },
     "P_pharmacology": {
      "brain_penetration": "see the qualification record",
@@ -19045,7 +19045,7 @@
    "excluded_from_comparisons": [],
    "exploratory_it7": "generated in IT9 (seed-based engine); the IT7 P3 comparison is not used",
    "inputs": {
-    "T1_cards": "10a44f95194cde28",
+    "T1_cards": "eaeda0477532d146",
     "T2_pertinence": "c124efeb8d5edb82",
     "T3_receipts": "c124efeb8d5edb82",
     "T4_needs": "92a8fbeb46cd903e",

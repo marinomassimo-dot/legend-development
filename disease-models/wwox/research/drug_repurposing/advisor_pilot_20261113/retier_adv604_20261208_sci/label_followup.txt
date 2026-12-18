@@ -1,0 +1,34 @@
+== ethosuximide warnings NDA012380 effective 20260525
+ - WARNINGS Blood Dyscrasias: Blood dyscrasias, including some with fatal outcome, have been reported to be associated with the use of ethosuximide; therefore, periodic blood counts should be performed.
+ - Should signs and/or symptoms of infection (e.g., sore throat, fever) develop, blood counts should be considered at that point.
+ - Effects on Liver and Kidneys: Ethosuximide is capable of producing morphological and functional changes in the animal liver.
+ - In humans, abnormal liver and renal function studies have been reported.
+ - Ethosuximide should be administered with extreme caution to patients with known liver or renal disease.
+ - Periodic urinalysis and liver function studies are advised for all patients receiving the drug.
+ - Systemic Lupus Erythematosus: Cases of systemic lupus erythematosus have been reported with the use of ethosuximide.
+ - Suicidal Behavior and Ideation: Antiepileptic drugs (AEDs), including Zarontin, increase the risk of suicidal thoughts or behavior in patients taking these drugs for any indication.
+ - Patients treated with any AED for any indication should be monitored for the emergence or worsening of depression, suicidal thoughts or behavior, and/or any unusual changes in mood or behavior.
+ - There were four suicides in drug-treated patients in the trials and none in placebo-treated patients, but the number is too small to allow any conclusion about drug effect on suicide.
+ - The increased risk of suicidal thoughts or behavior with AEDs was observed as early as one week after starting drug treatment with AEDs and persisted for the duration of treatment assessed.
+ - Because most trials included in the analysis did not extend beyond 24 weeks, the risk of suicidal thoughts or behavior beyond 24 weeks could not be assessed.
+== zonisamide warnings ANDA077634 effective 20260604
+ - Seven deaths from severe rash [i.e., Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN)] were reported in the first 11 years of marketing in Japan.
+ - Oligohidrosis and Hyperthermia in Pediatric Patients: Oligohidrosis, sometimes resulting in heat stroke and hospitalization, is seen in association with zonisamide in pediatric patients.
+ - During the pre-approval development program in Japan, one case of oligohidrosis was reported in 403 pediatric patients, an incidence of 1 case per 285 patient-years of exposure.
+ - Pediatric patients appear to be at an increased risk for zonisamide-associated oligohidrosis and hyperthermia.
+ - This metabolic acidosis is caused by renal bicarbonate loss due to the inhibitory effect of zonisamide on carbonic anhydrase.
+ - Generally, zonisamide-induced metabolic acidosis occurs early in treatment, but it can develop at any time during treatment.
+ - Some manifestations of acute or chronic metabolic acidosis include hyperventilation, nonspecific symptoms such as fatigue and anorexia, or more severe sequelae including cardiac arrhythmias or stupor.
+ - Chronic, untreated, metabolic acidosis may increase the risk for nephrolithiasis or nephrocalcinosis.
+ - Metabolic acidosis can also increase the risk for hyperammonemia, particularly in the presence of drugs which can cause hyperammonemia.
+ - Chronic, untreated metabolic acidosis may result in osteomalacia (referred to as rickets in pediatric patients) and/or osteoporosis with an increased risk for fracture.
+ - Chronic, untreated metabolic acidosis in pediatric patients may reduce growth rates.
+ - If metabolic acidosis develops and persists, consideration should be given to reducing the dose or discontinuing zonisamide (using dose tapering).
+== amantadine immediate release ANDA214580 effective 20250606
+ - Pediatric Use The safety and efficacy of amantadine in newborn infants and infants below the age of 1 year have not been established.
+== dextromethorphan over-the-counter age statements (age words only)
+ - children under 12 years of age adults and childr | children under 12 years of age do not use Warnin | children under 4 years do not use Warnings Do n | children under 4 years of age do not use Warnin
+== clonazepam ANDA077147 effective 20260316
+ - INDICATIONS AND USAGE Seizure Disorders: Clonazepam tablets are useful alone or as an adjunct in the treatment of the Lennox-Gastaut syndrome (petit mal variant), akinetic, and myoclonic seizures.
+ - The effectiveness of clonazepam tablets in long-term use, that is, for more than 9 weeks, has not been systematically studied in controlled clinical trials.
+ - The physician who elects to use clonazepam tablets for extended periods should periodically reevaluate the long-term usefulness of the drug for the individual patient (see DOSAGE AND ADMINISTRATION ).

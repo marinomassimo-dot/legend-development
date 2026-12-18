@@ -17,6 +17,7 @@ BASE = "disease-models/wwox/"
 RESEARCH = BASE + "research/"
 DRUG = RESEARCH + "drug_repurposing/"
 PORTFOLIO = DRUG + "research_portfolio.tsv"
+CORRECTIONS = DRUG + "portfolio_corrections.tsv"
 QUESTIONS = DRUG + "batch_sci_20261105/map/open_questions_map.tsv"
 CHAIN = DRUG + "view/evidence_graph.json"
 NEEDS = DRUG + "view/work_order.json"
@@ -43,9 +44,14 @@ def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", text.casefold()).strip("-")
 
 
+def finding_file(path):
+    return path.startswith(RESEARCH) and path.endswith(".finding.json")
+
+
 def selected(path):
     p = PurePosixPath(path)
-    return (path in {*REGISTRIES, CHAIN, NEEDS, PATHOGRAPH, ROUTER, PORTFOLIO, QUESTIONS}
+    return (path in {*REGISTRIES, CHAIN, NEEDS, PATHOGRAPH, ROUTER, PORTFOLIO, CORRECTIONS, QUESTIONS}
+            or finding_file(path)
             or (path.startswith(RESEARCH + "deepdive_manifests/") and p.suffix == ".json"
                 and p.name.startswith("PMID"))
             or p.parent.as_posix() in (DRUG + "cards", DRUG + "cards_early") and p.name.endswith(".card.json")
@@ -114,15 +120,15 @@ class Graph:
             else:
                 self.unresolved[kind] += 1
         # Put deposited objections and qualifications in bounded previews, in both directions.
-        priority = {"contradicts": 0, "qualifies": 1}
-        self.edges = sorted(edges, key=lambda edge: (priority.get(edge[2], 2), edge))
+        priority = {"contradicts": 0, "qualifies": 1, "corrects interpretation": 2}
+        self.edges = sorted(edges, key=lambda edge: (priority.get(edge[2], 3), edge))
 
     def references(self, node, body, basis):
-        for tool in set(TOOL.findall(body)):
+        for tool in sorted(set(TOOL.findall(body))):
             self.link(node, "tool:" + tool, "documented analysis tool", basis)
         for stem, name in WIKILINK.findall(body):
             self.link(node, stem + ":" + (identity_token(name) or name), "document reference", basis)
-        for pmid in set(PMID.findall(body)):
+        for pmid in sorted(set(PMID.findall(body))):
             self.link(node, "PMID:" + pmid, "PMID mentioned", basis)
 
 
@@ -207,18 +213,44 @@ def manifest(g, path, body):
                 g.link(nid, path + "|" + str(entry[relation]), relation, path + "|" + pointer)
 
 
+def assertion_locators(locator):
+    """Match only explicit entry lists directly following their own paper."""
+    pattern = (r"(?<![\w/])(?:" + re.escape(RESEARCH) + r")?(deepdive_manifests/PMID\d+\.json)"
+               r"\s+(?:verbatim_locators[. ])?entr(?:ies|y)"
+               r"(\[\d+\](?:,\s*\[\d+\])*|\s+\d+(?:(?:,\s*| and (?:entry )?)\d+)*)"
+               r"(?=\s*(?:$|[;(]))")
+    for match in re.finditer(pattern, locator):
+        for index in re.findall(r"\d+", match[2]):
+            yield RESEARCH + match[1] + "|entries[" + index + "]"
+
+
 def card(g, path, body):
     d = json.loads(body)
     inputs = d.get("input", {})
     cid = "card:" + PurePosixPath(path).name.split(".card.json")[0]
     name = inputs.get("candidate", {}).get("name", cid)
-    details = {k: d[k] for k in ("directional_summary", "p4_fields", "translation", "next_step", "limits") if d.get(k)}
+    if "input_sha256" in d:
+        raw = json.dumps(inputs, sort_keys=True, ensure_ascii=False, allow_nan=False).encode()
+        if d["input_sha256"] != hashlib.sha256(raw).hexdigest():
+            raise ValueError(f"{path}: input digest mismatch")
+    if "disease_assertion" in inputs and "disease_assertions" in inputs:
+        raise ValueError(f"{path}: conflicting disease assertion formats")
+    diseases = ([inputs["disease_assertion"]] if "disease_assertion" in inputs
+                else inputs.get("disease_assertions", []))
+    drugs = inputs.get("drug_assertions", [])
+    if any(row.get("withdrawn") or row.get("superseded_by") for row in [d, inputs, *diseases, *drugs]):
+        raise ValueError(f"{path}: rebuild the card from current assertions")
+    ids = [row["id"] for row in diseases + drugs]
+    if len(set(ids)) != len(ids):
+        raise ValueError(f"{path}: duplicate assertion ID")
+    details = {k: d[k] for k in ("directional_summary", "p4_fields", "translation", "next_step",
+                                  "limits", "assessment", "input_sha256") if d.get(k)}
     for k in ("evidence_against", "not_known", "bridge_gaps_exposed"):
         if inputs.get(k):
             details[k] = inputs[k]
     g.node(cid, "intervention card", name, path, status=d.get("epistemic_status", ""), details=details)
-    for group in ("disease_assertions", "drug_assertions"):
-        for a in inputs.get(group, []):
+    for group, rows in (("disease_assertions", diseases), ("drug_assertions", drugs)):
+        for a in rows:
             nid = cid + ":" + a["id"]
             g.node(nid, group.replace("_", " "), compact(a.get("target_id") or a["id"]), path,
                    anchor=a["id"], status=compact(a.get("direction", "unknown")), details=a)
@@ -232,10 +264,8 @@ def card(g, path, body):
                         g.node(ctx, "experimental context", label, path, anchor=a["id"], status=dimension)
                     g.link(nid, ctx, "in context: " + dimension, path + "#" + a["id"])
             locator = compact(a.get("locator", ""))
-            manifest_path = re.search(r"disease-models/wwox/research/deepdive_manifests/PMID\d+\.json", locator)
-            if manifest_path:
-                for ix in re.findall(r"\[(\d+)\]", locator):
-                    g.link(nid, manifest_path[0] + "|entries[" + ix + "]", "cites locator", locator)
+            for pointer in assertion_locators(locator):
+                g.link(nid, pointer, "cites locator", locator)
             g.references(nid, compact(a), path + "#" + a["id"])
     for i, outcome in enumerate(d.get("endpoint_outcomes", [])):
         oid = cid + ":outcome:" + key(compact(outcome["question"]))
@@ -265,13 +295,51 @@ def chains(g, path, body):
                    edge["source"], edge.get("note", ""))
 
 
+def dossier_decision(section):
+    """Read an explicit decision and source from the existing dossier."""
+    fields = dict(re.findall(r"^- \*\*([A-Za-z ]+):\*\* (.+)$", section, re.M))
+    link = re.fullmatch(r"\[([^\]]+)\]\((https://[^\s)<>]+)\)", fields.get("Source", ""))
+    locator = fields.get("Atlas locator", "").strip("`")
+    availability = fields.get("Availability", "").casefold()
+    if not (link and fields.get("Outcome") and fields.get("Evidence limit")
+            and availability in {"available", "partial", "unavailable"}):
+        raise ValueError("Decision evidence needs an outcome, availability, limit and HTTPS source")
+    if locator and not re.fullmatch(r"PMID:\d{6,9}:[0-9a-f]{20}(?::\d+)?", locator):
+        raise ValueError("Expected an exact Atlas source locator ID")
+    return {
+        "outcome": fields["Outcome"],
+        "availability": availability,
+        "note": fields["Evidence limit"],
+        "source": {"label": link[1], "url": link[2], "locator": locator},
+        "goal": fields.get("Goal", "").casefold(),
+    }
+
+
+def attach_dossier_decisions(g):
+    for start, end, relation, _, _ in g.edges:
+        if relation != "dossier evidence":
+            continue
+        node, dossier = g.nodes[start], g.nodes[end]
+        evidence = dossier["details"].get("decision_evidence")
+        if not evidence:
+            continue
+        locator = evidence["source"]["locator"]
+        if locator and g.nodes.get(locator, {}).get("kind") != "source locator":
+            # Keep the publisher citation if a revised reading removed this locator.
+            evidence["source"]["locator"] = ""
+        if node["details"].get("decision_evidence", {}).get("source"):
+            raise ValueError("More than one decision evidence dossier for " + start)
+        node["details"]["decision_evidence"] = evidence
+
+
 def frontiers(g, path, body):
     if path == NEEDS:
         for e in json.loads(body)["entries"]:
             nid = "need:" + e["need"]
+            details = {k: e[k] for k in ("would_change", "window_state", "data", "feasibility", "date") if k in e}
+            details["decision_evidence"] = {"outcome": compact(e.get("would_change") or ""), "availability": "unrecorded"}
             g.node(nid, "research need", e["question"], path, anchor=e["need"],
-                   status=e.get("window_state", ""), details={k: e[k] for k in
-                   ("would_change", "window_state", "data", "feasibility", "date") if k in e})
+                   status=" · ".join(w["state"] for w in e.get("window_state") or []), details=details)
             for c in e["cards"]:
                 g.link(nid, "card:" + c, "candidate for question", path)
         return
@@ -279,9 +347,13 @@ def frontiers(g, path, body):
         portfolio = path == PORTFOLIO
         nid = row["id" if portfolio else "qid"]
         title = row["opportunity" if portfolio else "question_text_max300"]
+        details = {k: v for k, v in row.items() if v and k not in
+                   ("id", "qid", "opportunity", "question_text_max300", "claimed_by", "mandate_id")}
+        if row["status"].casefold() not in {"concluded", "done", "closed", "cancelled", "superseded"}:
+            decision = row.get("decision" if portfolio else "decision_at_stake_max200", "")
+            details["decision_evidence"] = {"decision": decision, "availability": "unrecorded"}
         g.node(nid, "research portfolio" if portfolio else "open question", title, path, line=i,
-               status=row["status"], details={k: v for k, v in row.items() if v and k not in
-               ("id", "qid", "opportunity", "question_text_max300", "claimed_by", "mandate_id")})
+               status=row["status"], details=details)
         g.references(nid, compact(row), path + ":" + str(i))
         for ref in re.findall(r"\b(?:RP|WO)-\d+\b", compact(row)):
             if ref != nid:
@@ -307,6 +379,8 @@ def sections(g, path, body):
             continue
         end = headings[j + 1][0] if j + 1 < len(headings) else len(body)
         paragraph = body[offset:end].split("\n", 1)[-1].strip()
+        if dossier and label == "Decision evidence":
+            g.nodes[doc]["details"]["decision_evidence"] = dossier_decision(paragraph)
         nid = doc + "#" + key(label)
         if nid in g.nodes:
             nid += ":" + str(line)
@@ -323,7 +397,7 @@ def capabilities(g, path, body, files):
         description = re.search(r"^description:\s*(.+)$", body, re.M)
         g.node("skill:" + title, "skill", title, path,
                details={"purpose": description[1].strip("'\"")} if description else {})
-        for tool in set(TOOL.findall(body)):
+        for tool in sorted(set(TOOL.findall(body))):
             g.link("skill:" + title, "tool:" + tool, "references tool", path)
         return
     topic = ""
@@ -345,11 +419,175 @@ def capabilities(g, path, body, files):
             g.link(gid, nid, "routes to", path + ":" + str(number))
 
 
+def portfolio_notes(g, files):
+    """Route existing declarations even before a scientist classifies a result."""
+    notes = {}
+    for rp in list(g.nodes.values()):
+        if rp["kind"] != "research portfolio":
+            continue
+        for item in rp["details"].get("sources", "").split(";"):
+            name = item.strip().split("#")[0].strip()
+            paths = [base + name for base in ("", DRUG, DRUG + "advisor_pilot_20261113/")]
+            matches = {path for path in paths if path in files and path.startswith(RESEARCH)
+                       and path.endswith(".md") and not selected(path)}
+            if len(matches) != 1:
+                continue
+            path = matches.pop()
+            nid = "note:" + key(path)
+            if path not in notes:
+                notes[path] = g.node(nid, "portfolio source", PurePosixPath(path).name,
+                                     path, status="Source link only")
+            g.link(rp["id"], nid, "lists source", PORTFOLIO + ":" + str(rp["line"]))
+    return notes
+
+
+def classified_findings(g, records, files, root):
+    """Only explicit, version-bound statements may create scientific navigation edges."""
+    notes = portfolio_notes(g, files)
+    current = set()
+    seen = set()
+    review = {}
+    for path, row in records:
+        def field(name):
+            value = row.get(name)
+            if not isinstance(value, str) or not value.strip() or len(value) > 600:
+                raise ValueError(f"{path}: missing or invalid {name}")
+            return value.strip()
+
+        name, ident = field("source"), field("id")
+        pmid = field("pmid") if "pmid" in row else None
+        level, depth = field("classification"), field("reading_depth")
+        rp = field("portfolio") if "portfolio" in row else None
+        line = row.get("line")
+        topics, related = row.get("topics"), row.get("related", [])
+        if (not re.fullmatch(r"[a-z0-9][a-z0-9-]{0,80}", ident)
+                or (pmid and not re.fullmatch(r"[0-9]{6,9}", pmid))
+                or (rp and not re.fullmatch(r"RP-\d+", rp))
+                or not name.endswith(".md") or PurePosixPath(name).name != name
+                or type(line) is not int or line < 1
+                or level not in {"DATA", "INFERENCE", "HYPOTHESIS", "EXPANSION"}
+                or depth not in {"abstract_only", "queried_not_full_read", "partial_fulltext_read",
+                                 "complete_fulltext_read", "dataset_only"}
+                or not isinstance(topics, list) or not topics or not isinstance(related, list)
+                or not all(isinstance(t, str) and slug(t) and len(t) <= 100 for t in topics + related)):
+            raise ValueError(f"{path}: invalid finding identity, scope or topics")
+        source = str(PurePosixPath(path).with_name(name))
+        if ident in seen:
+            raise ValueError(f"{path}: duplicate finding ID {ident}")
+        seen.add(ident)
+        if row.get("withdrawn") or row.get("superseded_by"):
+            review[source] = "Inactive classification. Review the current source and any replacement."
+            g.unresolved["finding needs review"] += 1
+            continue
+        if files.get(source) != field("source_blob") or (rp and rp not in g.nodes):
+            review[source] = "Source changed or portfolio reference missing"
+            g.unresolved["finding needs review"] += 1
+            continue
+        body = subprocess.check_output(
+            ["git", "cat-file", "blob", files[source]], cwd=root
+        ).decode("utf-8")
+        if line > len(body.splitlines()) or (pmid and pmid not in PMID.findall(body)):
+            review[source] = "Check finding locator or PMID against the source"
+            g.unresolved["finding needs review"] += 1
+            continue
+        current.add(source)
+        details = dict(context=field("context"), endpoint=field("endpoint"),
+                       evidence_scope=field("limits"), epistemic_status=level,
+                       reading_depth=depth, target_id=" / ".join(topics),
+                       classification_file=path)
+        # Public, reviewed metadata only. One analysis can reuse several inputs.
+        # Do not infer independence from a missing key or from distinct analysis IDs.
+        for key in ("attribution", "version"):
+            if key in row:
+                value = field(key)
+                if len(value) > (160 if key == "attribution" else 40) or not value.isprintable():
+                    raise ValueError(f"{path}: invalid public {key}")
+                details[key] = value
+        if not isinstance(row.get("show_limits", False), bool):
+            raise ValueError(f"{path}: show_limits must be boolean")
+        if row.get("show_limits"):
+            details["show_limits"] = True
+        sets = row.get("evidence_sets", [])
+        if (not isinstance(sets, list) or len(sets) > 32
+                or not all(isinstance(k, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]{0,95}", k) for k in sets)
+                or len(sets) != len(set(sets))):
+            raise ValueError(f"{path}: invalid evidence_sets")
+        if sets:
+            details["evidence_sets"] = sorted(sets)
+        nid = g.node("finding:" + ident, "classified finding", field("finding"),
+                     source, line=line, status=level, details=details)
+        note = level + " · " + details["evidence_scope"]
+        for key in sorted(sets):
+            sid = "evidence-set:" + key
+            if sid not in g.nodes:
+                g.node(sid, "evidence set", key, path,
+                       status="Shared source material. Count biological replication separately.")
+            g.link(nid, sid, "analyses input", path, note)
+        if pmid:
+            g.link(nid, "PMID:" + pmid, "analysis linked to study", path, note)
+        if rp:
+            g.link(rp, nid, "classified finding", path, note)
+        if source in notes:
+            g.link(nid, notes[source], "documented in", path)
+        for label in topics:
+            topic = "topic:" + slug(label)
+            if topic not in g.nodes:
+                g.node(topic, "research topic", label, path, status="Navigation only")
+            elif g.nodes[topic]["label"].casefold() != label.casefold():
+                raise ValueError(f"{path}: ambiguous topic {label}")
+            g.link(nid, topic, "indexed under topic", path, note)
+        for other in related:
+            if other not in g.nodes:
+                review[source] = "Check missing related node " + other
+            g.link(nid, other, "related question only", path, note)
+    for path in notes.keys() - current:
+        review.setdefault(path, "Portfolio source without a classified finding")
+    g.coverage["classified findings"] = len(records) - g.unresolved.get("finding needs review", 0)
+    return dict(sorted(review.items()))
+
+
+def correction_digest(details, fields):
+    """Bind the editorial review to the named RP fields, independently of other rows."""
+    data = {key: details.get(key, "") for key in fields}
+    return hashlib.sha256(json.dumps(data, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def reviewed_corrections(g, body, review):
+    """Expose reviewed wording separately from lexical hints and scientific findings."""
+    seen, stale = set(), []
+    for line, row in enumerate(csv.DictReader(io.StringIO(body), delimiter="\t"), 2):
+        rp, text = row["id"], row["correction"]
+        fields = row["fields"].split(",")
+        if (not re.fullmatch(r"RP-\d+", rp) or rp in seen or not text.strip() or len(text) > 600
+                or not set(fields) <= {"why_now", "next_action", "outcome"}
+                or not re.fullmatch(r"[a-f0-9]{64}", row["sha256"])):
+            raise ValueError(f"{CORRECTIONS}:{line}: invalid or duplicate review for {rp}")
+        seen.add(rp)
+        item = g.nodes.get(rp)
+        if (not item or item["path"] != PORTFOLIO
+                or correction_digest(item["details"], fields) != row["sha256"]):
+            stale.append(rp)
+            continue
+        item["details"]["reviewed_correction"] = text
+        node = g.node("correction:" + rp, "reviewed correction", text, CORRECTIONS,
+                      line=line, status="Portfolio review",
+                      details={"source_fields": row["fields"], "context": rp})
+        g.link(node, rp, "corrects interpretation", f"{PORTFOLIO}:{item['line']}", row["fields"])
+        g.coverage["reviewed corrections"] += 1
+    if stale:
+        review[PORTFOLIO] = "Recheck reviewed correction fields for " + ", ".join(stale)
+        g.unresolved["correction needs review"] += len(stale)
+
+
 def build(root, commit, files):
     g = Graph()
+    findings = []
+    corrections = ""
     for path, body in blobs(root, files):
         g.coverage["source files"] += 1
-        if path in REGISTRIES:
+        if finding_file(path):
+            findings.append((path, json.loads(body)))
+        elif path in REGISTRIES:
             registries(g, path, body)
         elif path == DRUG + "continuous_compounds/README.md":
             compound_register(g, path, body, files)
@@ -357,6 +595,8 @@ def build(root, commit, files):
             pathograph(g, path, body)
         elif path == CHAIN:
             chains(g, path, body)
+        elif path == CORRECTIONS:
+            corrections = body
         elif path in (PORTFOLIO, QUESTIONS, NEEDS):
             frontiers(g, path, body)
         elif path.endswith(".card.json"):
@@ -367,6 +607,8 @@ def build(root, commit, files):
             capabilities(g, path, body, files)
         else:
             sections(g, path, body)
+    review = classified_findings(g, findings, files, root)
+    reviewed_corrections(g, corrections, review)
     # A citation is navigable even if this tree has no matching deep-dive manifest.
     for _, target, _, _, _ in g.pending:
         if re.fullmatch(r"PMID:\d+", target) and target not in g.nodes:
@@ -379,7 +621,8 @@ def build(root, commit, files):
         if n["kind"] in ("research strand", "evidence chain"):
             g.link(hub, n["id"], "navigation only", n["path"])
     g.finish()
-    return {"commit": commit, "nodes": g.nodes, "edges": g.edges, "coverage": dict(g.coverage),
+    attach_dossier_decisions(g)
+    return {"commit": commit, "finding_review": review, "nodes": g.nodes, "edges": g.edges, "coverage": dict(g.coverage),
             "unresolved": dict(g.unresolved)}
 
 
@@ -403,7 +646,8 @@ def compound_register(g, path, body, files):
                 g.node(cid, "compound", name, path, line=line_no)
             g.node(nid, "compound comparison", name, path, line=line_no, status=purpose, details={
                 "pathway": pathway, "rationale": rationale, "uncertainty": uncertain,
-                "what changes the decision": test, "evidence": evidence})
+                "what changes the decision": test, "evidence": evidence,
+                "decision_evidence": {"outcome": test, "availability": "unrecorded"}})
             g.link(cid, nid, "research comparison", path + ":" + str(line_no))
             for kind, value in (("research strand", pathway), ("investigation", investigation)):
                 target = kind + ":" + value

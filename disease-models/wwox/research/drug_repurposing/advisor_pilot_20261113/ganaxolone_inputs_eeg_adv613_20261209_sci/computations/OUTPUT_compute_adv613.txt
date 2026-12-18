@@ -1,0 +1,40 @@
+== C1 printed Breton ratios (KO over control), layer II/III pyramidal cells, mouse, P13-P17 ==
+  sEPSC amplitude (pA) CTL 23.3 KO 24.7: ratio 1.060 (+6.0 percent)
+  sEPSC frequency (Hz) CTL 9.9 KO 10.1: ratio 1.020 (+2.0 percent)
+  sIPSC amplitude (pA) CTL 57.3 KO 27.5: ratio 0.480 (-52.0 percent)
+  sIPSC frequency (Hz) CTL 10.3 KO 8.4: ratio 0.816 (-18.4 percent)
+  sag at -200 pA, Table 1 KO 2.57 / WT 1.18: ratio 2.178 (+117.8 percent)
+  post-inhibitory rebound, Table 1 KO 1.86 / WT 0.96: ratio 1.938 (+93.8 percent)
+  interneuron AP amplitude, Table 1 KO 45.03 / (WT+HT) 60.78: ratio 0.741 (-25.9 percent)
+  printed inhibitory charge proxy (amp ratio x freq ratio): 0.391
+
+== C2 resting potential, Table 1 pyramidal (mV) ==
+  KO minus WT: 5.63 | KO minus HT: 1.89 | pooled control (cell-weighted WT 13 + HT 15, my derivation): -77.25 -> KO minus pooled 3.63
+  MDT_32 model WT -65 KO -60: delta 5.0; absolute offsets above printed: 14.25 13.62
+  MDT_42 network -70 -> -65: delta 5.0; absolute offsets: 9.25 8.62
+  spike threshold, Table 1 pyramidal: WT -43.77 KO -41.32; MDT_32 model -45 -> shift to printed WT 1.23 to printed KO 3.68 mV
+
+== C3 central model inputs against printed (inhibitory side) ==
+  printed: amplitude loss 52.0 percent; frequency loss 18.4 percent
+  MDT_32 (single cell; GABA-A event amp 0.6x, interneuron event rate 0.6x): amp loss 40.0 (printed minus model +12.0 pts); freq loss 40.0 (model over printed x2.17); charge fold of control 0.360 against printed 0.391
+  MDT_42 network (inhibitory amplitude 0.65; 36 percent of interneurons silenced): amp loss 35.0 (printed minus model +17.0 pts); freq loss 36.0 (model over printed x1.95); charge fold of control 0.416 against printed 0.391
+  MDT_42 Monte Carlo midpoints (frequency loss 25-55, amplitude loss 20-50): amp loss 35.0 (printed minus model +17.0 pts); freq loss 40.0 (model over printed x2.17); charge fold of control 0.390 against printed 0.391
+  MDT_44 network (GABA weight 1.6 -> 0.9; 45 percent release failure): amp loss 43.8 (printed minus model +8.3 pts); freq loss 45.0 (model over printed x2.44); charge fold of control 0.309 against printed 0.391
+
+== C4 MDT_42 phasic-charge arithmetic (the report's own identity Q = f x q) ==
+  report low end: total loss 51.2 pts; frequency share by symmetric decomposition 20.6 pts = 40.2 percent; frequency-alone residual if charge per event were restored 25.0 pts = 48.8 percent
+  report high end: total loss 70.8 pts; frequency share by symmetric decomposition 45.4 pts = 64.1 percent; frequency-alone residual if charge per event were restored 55.0 pts = 77.7 percent
+  printed: total loss 60.9 pts; frequency share by symmetric decomposition 13.6 pts = 22.4 percent; frequency-alone residual if charge per event were restored 18.4 pts = 30.3 percent
+  report quoted 19.6 of 51.3 (38 percent) at its low end; recomputed symmetric value is 20.6 (40.2 percent)
+  gain needed to restore control charge: at printed baseline 2.55 ; at the report median 0.325: 3.08
+
+== C5 burst rate, MDT_44 network against Breton ==
+  model KO 1.33 per second = 79.8 per minute; printed 2.29 per minute (Results 2.1, layer II/III, 18 slices 9 animals for the interval fit): x 34.8 ; against 0.84 per minute (Supplementary Table S1 as read by ADV-348/ADV-360, not opened here): x 95.0
+
+== C6 MDT_32 margin lookup in the report's own extrusion sweep (not re-simulated) ==
+  threshold shift +1.23 mV -> margin 3.74 mV (from 2.51 at the reference, extrusion time constant 30 s) -> report's own sweep late suppression about -1.9 percent (reference -6.8); sign change near 4.7 mV in its F4
+  threshold shift +3.68 mV -> margin 6.19 mV (from 2.51 at the reference, extrusion time constant 30 s) -> report's own sweep late suppression about +6.9 percent (reference -6.8); sign change near 4.7 mV in its F4
+
+== C7 cell-level uncertainty IF the printed SDs were across cells (the text does not say: unit unstated) ==
+  sIPSC frequency: difference 1.9, SE 4.53, t 0.42 (cells 14 control, 9 KO; Fig. 4 legend); hypothetical only
+  sIPSC amplitude: difference 29.8, SE 10.51, t 2.84 (cells 14 control, 9 KO; Fig. 4 legend); hypothetical only

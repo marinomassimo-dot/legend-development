@@ -4,7 +4,6 @@ from collections import defaultdict
 import hashlib
 from urllib.parse import quote
 
-
 FIELDS = (
     "target_id",
     "endpoint",
@@ -15,11 +14,22 @@ FIELDS = (
     "evidence_scope",
     "surface",
     "panel_text_relation",
+    "reviewed_correction",
+    "source_fields",
+    "decision_evidence",
+    "attribution",
+    "version",
+    "evidence_sets",
 )
 
 
 def bucket(node_id):
     return hashlib.sha256(node_id.encode("utf-8")).hexdigest()[:2]
+
+
+def locator_page(locator):
+    pmid = locator.split(":")[1]
+    return f"fonti/PMID{pmid}.html#{locator}"
 
 
 def source_for(node, revision):
@@ -51,11 +61,40 @@ def record(node, revision):
         "line": node.get("line"),
         **{key: details[key] for key in FIELDS if key in details},
     }
+    if node["kind"] == "intervention card":
+        result.update({k: details[k] for k in ("directional_summary", "assessment", "limits", "input_sha256")
+                       if k in details})
+    elif node["kind"] in ("disease assertions", "drug assertions"):
+        # Keep the card URL and the original source locator separate.
+        for key in ("source", "locator"):
+            if details.get(key):
+                result["assertion_" + key] = details[key]
+        for key in ("measured_result_note", "note", "shared_origin", "receipt", "receipt_reference",
+                    "evidence_label", "sign_vs_contrast", "compound_tested"):
+            if key in details:
+                result[key] = details[key]
+    evidence = result.get("decision_evidence", {})
+    exact = evidence.get("source", {})
+    if exact.get("locator"):
+        result["decision_evidence"] = {
+            **evidence,
+            "source": {**exact, "record": locator_page(exact["locator"])},
+        }
     if source:
         result["source"] = source
     if node.get("anchor"):
         result["anchor"] = node["anchor"]
     return result
+
+
+def credit_line(item):
+    """Render only public attribution. Leave the producer unknown when undeclared."""
+    parts = [item.get("attribution", "")]
+    if item.get("version"):
+        parts.append("Version " + item["version"])
+    if item.get("evidence_sets"):
+        parts.append("Inputs " + ", ".join(item["evidence_sets"]))
+    return " · ".join(filter(None, parts))
 
 
 def publish(out, graph, write_json):
@@ -67,7 +106,7 @@ def publish(out, graph, write_json):
         {
             "revision": revision,
             "records": [
-                {key: value for key, value in node.items() if key != "source"}
+                {key: value for key, value in node.items() if key not in {"source", "decision_evidence"}}
                 for node in nodes.values()
             ],
         },

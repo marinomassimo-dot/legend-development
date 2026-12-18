@@ -1,0 +1,60 @@
+# ADV-606: decisive-experiment package, gene addition and ethosuximide, for a laboratory with a Wwox-null colony
+
+Research use only. Not medical advice. No dose, titre, concentration, regimen or exposure figure of any drug or vector appears in this folder; no individual-level detail. Written 2026-12-08 by one fresh SCI window (no delegate, no outside contact, no spend, SCI_CODEX not touched, no mandate bound, frozen RP-045 and sealed ADV-174/175 not touched). **No classifier or safeguard stop occurred in this window.** Prediction fixed before any number was computed: [`prediction.md`](prediction.md). The package itself (five parts, within four pages): [`PACKAGE.md`](PACKAGE.md).
+
+Depth, stated once. Re-opened here: the held PMC XML of Obeid 2026 (PMID 42422765, PMC13343157, DOI 10.1016/j.omta.2026.201791; sha256 7bea83346b708e541d2c432e5da4029f69673e1abc3c6fe70926ad0e3ec2eef2, `PMID42422765_Obeid2026_PMC_r2.xml`) and of Cheng 2020 (PMID 32000863, PMC6990504, DOI 10.1186/s40478-020-0883-3; sha256 792b5b296863674d0295a7dba918ee7c59ade8cdff64ee8ec9d8f01bd12f00f5), by script, for the strings spike-wave, SWD, ECoG, litter, Mendelian. **Read in full from the repository, not re-measured:** ADV-605 RESULT, ADV-603 RESULT and `variance_sensitivity.txt`, ADV-604 host decisions, ADV-601 closure, the SWD readout note of 2026-11-20 and the ADV-121 power note. Every benchmark number is carried from those cards; none was re-measured from a figure. No complete-read receipt, no second reader, no blind recompute.
+
+## 0. The answer, plainly
+
+1. **The package exists, and it is only half realistic.** Gene-addition replication (Arm A: wild type with control vector, null reference item, null low level, null high level; 75 pups) needs **55 null pups = 220 pups born = 35 to 46 litters**, not the "at least 12 litters" of ADV-605 (12 is the floor for the random effect; the nulls are what is scarce: one pup in four). Ethosuximide as ADV-603 sized it (provoked score, genotype by drug) needs **190 to 636 null pups = 760 to 2544 pups born = 103 to 530 litters**: unrealistic for any laboratory. I therefore replace it with a **spontaneous spike-wave arm** (B1): 17 analysable null pups per arm (26 enrolled), **52 nulls, 33 to 44 litters**. Both together: **107 nulls, 428 pups born, 67 to 90 litters**, not realistic for one laboratory in one season unless its colony is large (UNCONFIRMED; litter size and null yield are assumptions, section 5).
+2. **The two candidates cannot share the scarce item.** A null pup is used once. They can share the colony, the genotyping, the randomisation and the statistician, and wild-type littermates come free (one in four), but they are **two cohorts with separate controls**. Sharing saves no null pups.
+3. **Which goes first: gene addition.** It decides a question (does a second laboratory reproduce survival and weight?) that moves R from "partly" to "met" and has fixed decision rules. **The smaller package that still decides one candidate** is Arm A minimal: 12 wild type with control vector, 10 null reference item, 20 null high level; **30 nulls, 120 pups born, 19 to 25 litters**. It loses the low-level arm (dose-response and the low-versus-high discrimination at P90).
+4. **Ethosuximide cannot reach "met" on R by any design a laboratory could run.** The one test of genotype specificity (provoked score, genotype by drug) is unrealistic; the spontaneous endpoint has no genotype contrast because wild type shows almost no spike-wave (0.00 to 0.07 per hour against 0.33 to 0.80 in null pups, 5 pups each, one laboratory). The best B1 can do is P "partly" and a second origin for the drug itself.
+5. **Where the evidence does not reach the foundation bar (operator correction of 2026-12-08), and what this package does and does not change.** (R) gene addition: one laboratory; a replication would move it to "met", nothing else can. Ethosuximide: one experiment, 6 null pups per arm, provoked score; "partly" at best after B1. (P) both: no treatment after onset is possible in any held model (gene addition acts in the first postnatal days; untreated nulls die by about P17 to P22); P stays "partly". (S) gene addition: "not established" for an infant intraventricular route (ADV host decision 6); the package adds immune, ganglion, expression and liver readouts but no pass rule. Ethosuximide: S2 carried, not re-opened. **A sized design does not make either candidate meet the bar, so it is not grounds for a contact today. It is a design held ready.** Two things could change that: an independent laboratory's published gene-addition result, or the Foundation's own judgement that one-time monitored gene addition is not "hard to manage" in the lithium sense (ADV decision 6 reads it as not lithium-type by route, with S unresolved for the infant route).
+
+## 1. Prediction check
+
+| Fixed ([`prediction.md`](prediction.md)) | Result |
+|---|---|
+| E1: null yield is the binding constraint; the 12-litter floor is not the number | **Held**: 35 to 46 litters for Arm A at litter size 8 to 6 (1.25 margin); 32 to 43 for a 90 percent chance of enough nulls with no margin ([`OUTPUT_package_sizing.txt`](OUTPUT_package_sizing.txt)) |
+| E2: arms cannot share nulls; one must go first | **Held**: nulls add (55 + 52 = 107) |
+| O2: provoked genotype-by-drug needs more than 700 pups born | **Held**: 760 to 2544 |
+| O3: a spontaneous arm fits in tens of nulls but cannot test genotype specificity | **Held**, with a number: 52 nulls enrolled for a halving at the upper-bound spread |
+| O4: the smaller package is gene addition without the low-level arm | **Held**: 30 nulls, 19 to 25 litters |
+| ADV-601 closure's claim (Obeid 2026 reports no spike-wave) is wrong | **Held** (section 2) |
+| "Per cell" in ADV-603 is per cell of a 2 x 2 design, so two null cells | **Held** (header of `variance_sensitivity.py`: "mouse pups per cell of a 2 genotype x 2 treatment design") |
+| Counterexample (held litter size or null yield above one null per litter; an independent laboratory's gene-addition result) | **Not found after**: strings "litter", "Mendelian" in the held XML of Obeid 2026 and Cheng 2020, and "litter" in the ADV-120 and ADV-121 results, 2026-12-08 (the only litter statements are fertility and "WT littermates"). The independent-laboratory negative is carried from ADV-605 section 1 (PubMed `WWOX AAV gene therapy mouse`, 2026-12-08; a weak query). |
+
+## 2. A correction for ADV: the ADV-601 closure is wrong on its premise
+
+The closure of 2026-12-08 says "PMID 42422765 is the Obeid 2026 AAV9 gene-therapy paper, not a paper that reports spike-wave discharges (PubMed record, abstract depth)... A spontaneous spike-wave sizing from held material therefore has no source". **The paper does report them.** Found after: strings "spike-wave" and "SWD" in the held PMC XML of PMID 42422765 (PMC13343157), 15 matches, 2026-12-08. Section heading "WWOX deficiency promotes early epileptiform activity, while optimized AAV-mediated WWOX delivery suppresses spike-wave discharges"; Fig 7 title "Wwox KO littermates exhibit elevated spike activity compared with WT pups, and AAV-mediated WWOX restoration rescues SWDs in Wwox KO pups"; panel 7D, a representative burst of generalized spike-wave discharges in a null pup at about P14; panel 7E, "Quantification of SWD events per animal across groups"; 12 matches for "ECoG". The abstract does not say so, which is what the closure read. The SWD readout note of 2026-11-20 (`brainstorm_20261116/swd_bridge_readout_sci_20261120/`) measured panel 7E per animal (null 0.33, 0.61, 0.69, 0.73, 0.80 per hour; mean 0.63, SD 0.18; wild type 0.00 to 0.07; rescued 0.00 to 0.25) and sized it: about 12 per arm at the observed spread and about 58 at its upper bound for a 0.7 ratio; 5 and 17 for a halving. I recomputed the four numbers ([`package_sizing.py`](package_sizing.py)): 12, 58, 5, 17, all reproduced. **A spontaneous-endpoint sizing from held material therefore exists, and ADV-601 should not stand as "no source".** The panel has its own limits (5 pups; panels 7B and 7C carry fewer animals than the legend and a p value the Results sentence contradicts; the event is undefined; survivors per day are not stated). The closure's other conclusion stands: the Fig 7b provoked-score bracket (95 to 318 per cell) is what ADV-603 holds for genotype specificity. Whether to reopen ADV-601 is ADV's call; B1 of the package already uses the sizing.
+
+## 3. Two things changed from ADV-605 section 5
+
+- **No ECoG in the gene-addition arm.** ADV-605 listed a spike-wave readout in 5 pups per group within the same arm; implant surgery at about P12 to P14 would contaminate the P90 survival primary. Here spike-wave belongs to B1 only.
+- **Blinding wording.** Null pups are visibly smaller, so genotype cannot be blinded; the package blinds treatment and vector level and says so.
+
+Unchanged: the 75 pups, the four groups, the decision rules (12 of 20 alive; at most 1 of 20 in the low arm; at most 5 of 20 for "not replicated"). New: operating characteristics of the replicated rule at several true alive fractions: 0.77 gives 0.975; 0.62 gives 0.67; 0.50 gives 0.25; 0.25 gives 0.001 (exact binomial, [`OUTPUT_package_sizing.txt`](OUTPUT_package_sizing.txt)). **The rule is a replication screen: a laboratory whose truth were about two thirds of the benchmark's alive fraction would still meet it one time in four**, which is why the low-level arm and weight at P10 sit beside it.
+
+## 4. What it answers for ADV
+
+| Decision (assignment) | Answer |
+|---|---|
+| Does ADV put a single package before the operator and the Foundation? | **Yes, as a design held ready, not as grounds for a contact** (section 0, item 5). The plain-language page is [`PACKAGE.md`](PACKAGE.md) section 5. |
+| Which arm goes first if the total is unrealistic? | **Gene addition (Arm A; the minimal version if the laboratory has a small colony).** Ethosuximide B1 second; B2 never. |
+| Is the total unrealistic for one laboratory? | **Yes**: 107 nulls, 428 pups, 67 to 90 litters (all under assumptions); 19 to 25 litters for the smaller package. |
+
+## 5. Limits
+
+- **Assumptions, UNCONFIRMED, not from any held Wwox paper:** litter size 6 to 8; null fraction 0.25 (Mendelian, het-by-het); margin 1.25 for losses before treatment and genotyping failures; attrition 1.5 for B1 (implant surgery and deaths in the recording week). A real colony's yield changes every litter count; the pup counts do not move.
+- **Carried, not re-measured:** the benchmark survival fractions (10 of 13 implied at risk against legend n 30 for the high level, ADV-120), weight and clasping spreads (hidden-marker ceilings, ADV-121), the SWD per-animal values (a jpeg raster, one reader), the 95 to 318 bracket (assumed within-animal correlation 0.6 to 1.0, ADV-603). B1's spread rests on 5 pups with 4 degrees of freedom.
+- **Not computed:** operating characteristics of B1's rate-ratio rules (count model; the treated arm is more dispersed); litter intraclass correlation (unmeasured everywhere); power of the safety subset (no pass rule by design).
+- The spike-wave arm tests a mouse surrogate with an undefined event; ethosuximide exposure in a null pup is unknown; treatment starts before the death window but not in established disease.
+- Stop-rule thresholds are proposals. Infant intraventricular AAV9 safety is "not established"; abstract depth only, from ADV-605.
+- No outside contact; any collaboration, material transfer or spend belongs to the operator (reserved).
+
+## 6. Files
+
+[`prediction.md`](prediction.md) · [`PACKAGE.md`](PACKAGE.md) · [`package_sizing.py`](package_sizing.py) · [`OUTPUT_package_sizing.txt`](OUTPUT_package_sizing.txt). Run `python3 -I package_sizing.py` from this folder (standard library only; no input files).
+
+Cost, measured (`session_model_census.py --json --dir <own project folder>`, this window, before this line was written): 19 turns, model claude-sonnet-5-5, effort high, no delegate; peak context 120,057 tokens; cache read 1,312,819; output 32,352.

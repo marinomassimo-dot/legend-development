@@ -1,0 +1,38 @@
+{
+ "analysis_at": "2026-12-10T12:03Z",
+ "analysis_time_precision": "minute",
+ "coverage": {
+  "abstract": "read",
+  "discussion": "not_read",
+  "figures": "not_read",
+  "introduction": "not_read",
+  "limitations": "not_read",
+  "methods": "not_read",
+  "references": "not_read",
+  "results": "not_read",
+  "supplementary": "not_read",
+  "tables": "not_read"
+ },
+ "event_at": "2026-12-10T12:05:00Z",
+ "event_id": "FTR-20261210-43152665-01",
+ "evidence_basis": [
+  "coverage_map",
+  "Abstract read through the PubMed metadata tool on 2026-12-10; no PMC copy exists (converter returned no PMC id).",
+  "Result: disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/sephin1_glun2b_adv614_20261210_sci/RESULT.md"
+ ],
+ "evidence_depth": "abstract_only",
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/sephin1_glun2b_adv614_20261210_sci/RESULT.md"
+ ],
+ "prior_receipt": null,
+ "record_kind": "contemporaneous_receipt",
+ "reread_reason": "first_read",
+ "source_fingerprint": null,
+ "source_kind": "abstract",
+ "source_locator": "https://pubmed.ncbi.nlm.nih.gov/43152665/",
+ "study_id": {
+  "doi": "10.1093/brain/awag318",
+  "pmid": "43152665"
+ },
+ "workflow": "SCI ADV-614 (reading for the Sephin1 and GluN2B question; depth as stated in coverage; staged as a file and was not appended at preparation time)"
+}

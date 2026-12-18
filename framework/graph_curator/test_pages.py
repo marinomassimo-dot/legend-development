@@ -12,16 +12,133 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from agent_access import Atlas
-from compound_page import compound_page
-from map_assets import bucket, publish as publish_map
-from pages import index_sources, write_json
+from compound_page import compound_page, related_section
+from map_assets import bucket, publish as publish_map, record as map_record
+from pages import index_sources, write_json, evidence_files, research_context
 from rank_history import collect
-from paper_page import locate, summarize
+from paper_page import locate, page as paper_page, summarize
 from published_inputs import RANK_ENGLISH, RANK_FIELDS, RANK_TEXT_FIELDS, english_ranking
 from shared_annotations import project
 
 
 class PublicAtlasTest(unittest.TestCase):
+    def test_bridge_card_and_assertion_keep_their_own_sources(self):
+        base = dict(id="card:q", path="test.card.json", label="test")
+        card = map_record(dict(base, kind="intervention card", details=dict(
+            directional_summary="UNRESOLVED", limits=["sample"], input_sha256="hash")), "r")
+        self.assertEqual((card["directional_summary"], card["limits"]), ("UNRESOLVED", ["sample"]))
+        row = map_record(dict(base, kind="disease assertions", details=dict(
+            source="study", locator="Table 1", shared_origin="pool-A",
+            receipt="read-1", measured_result_note="No comparator")), "r")
+        self.assertEqual((row["shared_origin"], row["receipt"], row["measured_result_note"]),
+                         ("pool-A", "read-1", "No comparator"))
+        self.assertEqual((row["assertion_source"], row["assertion_locator"]), ("study", "Table 1"))
+        self.assertTrue(row["source"].endswith("/test.card.json"))
+
+    def test_pin_local_refuses_mixed_revisions(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp)
+            for name in ("revisione", "indice"):
+                (path / (name + ".json")).write_text('{"revision": "one"}')
+            atlas = Atlas(path)
+            atlas.pin_local()
+            (path / "indice.json").write_text('{"revision": "two"}')
+            with self.assertRaisesRegex(ValueError, "revision mismatch"):
+                atlas.read("indice.json")
+            with self.assertRaisesRegex(ValueError, "revision mismatch"):
+                Atlas(path).pin_local()
+
+    def test_evidence_absence_requires_an_inventory_and_a_missing_card_is_an_error(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp)
+            (path / "fonti").mkdir()
+            (path / "indice.json").write_text('{"revision": "one"}')
+            atlas = Atlas(path)
+            with self.assertRaisesRegex(ValueError, "unavailable"):
+                atlas.evidence("12345678")
+            (path / "indice.json").write_text('{"revision": "one", "evidence_pmids": ["12345678"]}')
+            with self.assertRaisesRegex(ValueError, "unavailable"):
+                atlas.evidence("12345678")
+            self.assertFalse(atlas.evidence("99999999")["indexed"])
+            name = "fonti/PMID12345678-passaggi.json"
+            card = {"revision": "one", "pmid": "12345678", "all_locators": name}
+            (path / "fonti/PMID12345678.json").write_text(json.dumps(card))
+            with self.assertRaisesRegex(ValueError, "Missing locator"):
+                atlas.evidence("12345678")
+            (path / name).write_text(json.dumps(dict(card, locators=[])))
+            self.assertEqual(atlas.evidence("12345678", limit=1)["matching_locators"], 0)
+
+    def test_related_findings_provenance_and_shared_material(self):
+        graph = {"nodes": {}, "edges": [], "commit": "abc"}
+        for k in ("1", "2", "3"):
+            fid = "finding:" + k
+            graph["nodes"][fid] = dict(id=fid, path="example.md", label="Result " + k,
+                kind="classified finding", details=dict(context="sample", endpoint="RNA",
+                epistemic_status="DATA", evidence_scope="One pool" if k != "3" else "",
+                attribution="A <lab>", version="2", evidence_sets=["input-a"], show_limits=k == "1"))
+            graph["edges"].append(("working-compound:x", fid, "related research", "example", ""))
+        graph["edges"].append(graph["edges"][0])
+        brief, full = research_context(graph)
+        summary = brief["x"]["research_context"]
+        self.assertEqual((summary["finding_count"], summary["shared_inputs"]), (2, ["input-a"]))
+        self.assertEqual((summary["findings_with_inputs"], summary["declared_input_count"]), (2, 1))
+        del graph["nodes"]["finding:2"]["details"]["evidence_sets"]
+        partial = research_context(graph)[1]["x"]
+        self.assertIn("available for 1 of 2 findings", related_section(partial))
+        self.assertEqual(partial["research_context"]["shared_inputs"], [])
+        self.assertIn("Inputs not declared", related_section(partial))
+        self.assertEqual(partial["research_context"]["findings_without_inputs"], 1)
+        graph["edges"].append(("working-compound:y", "finding:1", "related research", "example", ""))
+        across = research_context(graph)[1]["y"]
+        self.assertEqual(across["research_context"]["shared_inputs"], ["input-a"])
+        self.assertEqual(across["also_used_for"], {"input-a": ["x"]})
+        self.assertIn("also used for x", related_section(across))
+        self.assertNotIn("related_findings", brief["x"])
+        self.assertEqual(summary["limits"], [{"id": "finding:1", "limits": "One pool"}])
+        page = related_section(full["x"])
+        self.assertIn("A &lt;lab&gt;", page)
+        self.assertIn("Version 2", page)
+        self.assertIn("One pool", page)
+        self.assertNotIn("Result 3", page)
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp)
+            (path / "revisione.json").write_text('{"revision": "abc"}')
+            (path / "mappa").mkdir()
+            (path / "mappa/indice.json").write_text(json.dumps(dict(revision="abc",
+                records=[map_record(graph["nodes"]["finding:1"], "abc")])))
+            client = Atlas(path)
+            result = client.explore("input-a", field="provenance")
+            self.assertEqual(result["records"][0]["evidence_scope"], "One pool")
+            self.assertEqual(client.explore("input-a", field="endpoint")["total"], 0)
+
+    def test_public_review_is_scoped_to_its_question(self):
+        node = dict(id="RP-001", kind="research portfolio", label="Question",
+                    path="research_portfolio.tsv", line=2,
+                    details={"reviewed_correction": "Assay limit", "next_action": "long text"})
+        record = map_record(node, "revision")
+        self.assertEqual(record["reviewed_correction"], "Assay limit")
+        self.assertNotIn("next_action", record)
+        self.assertTrue(record["source"].endswith("research_portfolio.tsv#L2"))
+
+    def test_analysis_is_never_a_study_passage(self):
+        paper = dict(id="PMID:12345678", kind="bibliographic reference", details={})
+        node = dict(id="finding:test", kind="classified finding", path="result.md", line=4,
+                    label="RNA <control>", details=dict(epistemic_status="EXPANSION", context="tissue",
+                    target_id="Glia", evidence_scope="No causal claim", endpoint="RNA"))
+        graph = dict(commit="123", nodes={n["id"]: n for n in (paper, node)},
+                     edges=[(node["id"], paper["id"], "analysis linked to study", "", "")])
+        with tempfile.TemporaryDirectory() as temp:
+            out = Path(temp)
+            for kind in ("bibliographic reference", "paper evidence"):
+                paper["kind"] = kind
+                evidence_files(out, graph)
+                card = json.loads((out / "fonti/PMID12345678.json").read_text())
+                self.assertEqual(card["locators_total"], 0)
+                self.assertEqual(card["derived_findings"][0]["id"], "finding:test")
+                display = (out / card["page"]).read_text()
+                self.assertIn("RNA &lt;control&gt;", display)
+                self.assertIn("No causal claim", display)
+
     def test_rank_translation_matches_source_text_and_preserves_scores(self):
         def read_row(raw):
             return next(csv.DictReader(io.StringIO(raw.decode()), delimiter="\t"))
@@ -63,11 +180,17 @@ class PublicAtlasTest(unittest.TestCase):
             write_json(root / "scenari/indice.json", {
                 "revision": "v1",
                 "iteration": 5,
-                "ranking": {"meccanismo_preclinico": {"sviluppo": [row]}},
+                "ranking": {"meccanismo_preclinico": {"sviluppo": [row, {**row, "compound": "Next"}]}},
             })
             atlas = Atlas(root)
             ranks = atlas.ranks("development", 1, "preclinical mechanism")
             self.assertEqual(ranks, atlas.ranks("sviluppo", 1, "meccanismo_preclinico"))
+            self.assertEqual((ranks["total"], ranks["offset"]), (2, 0))
+            second = atlas.ranks("development", 1, "preclinical mechanism", offset=1)
+            self.assertEqual(second["ranking"][0]["compound"], "Next")
+            self.assertFalse(atlas.ranks("development", 1, "preclinical mechanism", offset=2)["ranking"])
+            with self.assertRaises(ValueError):
+                atlas.ranks("development", 1, "preclinical mechanism", offset=-1)
             self.assertEqual(ranks["goal_label"], "development")
             self.assertEqual(ranks["scenario_label"], "preclinical mechanism")
 
@@ -209,6 +332,32 @@ class PublicAtlasTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 client.read("../other.json")
 
+    def test_a_term_that_differs_only_by_punctuation_finds_its_record_and_other_forms_never_do(self):
+        """2026-12-16 (ADV STRATEGY-60): 12 of 51 displayed labels missed their record. Same name apart from punctuation resolves; a different form, salt, amide or formulation stays unmatched and says so."""
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "composti").mkdir()
+            names = [("Acetil-L-carnitina", "Acetyl-L-carnitine"), ("N-acetilcisteina", "N-acetylcysteine"), ("Ubichinolo-10", "Ubiquinol-10"),
+                     ("Cannabidiolo purificato", "Purified cannabidiol"), ("Gemello A", "Twin-one"), ("Gemello B", "Twin one")]
+            compounds, cards = [], {}
+            for number, (name, label) in enumerate(names):
+                record = f"composti/{number:016x}.json"
+                compounds.append({"compound": name, "label": label, "record": record})
+                cards[record] = {"compound": name, "label": label, "revision": "v1", "iteration": 3, "goals": {"crisi": {"score": number}}}
+                (root / record).write_text(json.dumps(cards[record]))
+            (root / "indice.json").write_text(json.dumps({"revision": "v1", "iteration": 3, "compounds": compounds}))
+            client = Atlas(root)
+            hit = client.compound("acetyl l carnitine")
+            self.assertTrue(hit["ranked"]); self.assertEqual(hit["compound"], "Acetil-L-carnitina"); self.assertIn("matched_by", hit)
+            self.assertNotIn("matched_by", client.compound("Acetyl-L-carnitine"))                       # the exact name behaves as before
+            for term in ("NAC", "NACA", "ubiquinol", "cannabidiol", "TWIN  ONE"):                         # forms, amides, generic versus purified, and an ambiguous fold
+                miss = client.compound(term)
+                self.assertFalse(miss["ranked"], term)
+                self.assertEqual((miss["lookup"], miss["verified_absent"]), ("not_matched", False), term)
+            self.assertEqual(client.compound("ubiquinol")["matches"], ["Ubiquinol-10"])
+            self.assertEqual(client.compound("cannabidiol")["matches"], ["Purified cannabidiol"])
+            self.assertEqual(client.compound("NACA")["matches"], [])                                       # the amide is not routed to N-acetylcysteine
+
     def test_citations_have_separate_source_and_evidence_links(self):
         row = dict(
             score="75",
@@ -249,6 +398,31 @@ class PublicAtlasTest(unittest.TestCase):
         self.assertIn(
             "An explicit SCI_CODEX catalog link is pending", compound_page("A", {}, [], {}, 2)
         )
+
+    def test_decisive_source_links_to_the_exact_panel_record(self):
+        locator_id = "PMID:42397075:" + "1" * 20
+        publisher = {"label": "Supplementary Fig. S7G", "url": "https://example.org/supplement",
+                     "locator": locator_id}
+        record = {"kind": "compound comparison", "id": "comparison:btx_a51", "label": "BTX-A51",
+                  "details": {"decision_evidence": {"availability": "partial", "source": publisher,
+                      "note": "The panel reports a percentage.", "outcome": "Count absolute neuron yield."}}}
+        evidence = map_record(record, "pinned")["decision_evidence"]
+        row = dict(score="39", rank="3", qualified="no", barrier="Percentage only", decision="Previous rationale",
+                   qualification_basis="unmeasured", record="atlante-wwox.html#rank", decision_evidence=evidence)
+        html = compound_page("BTX-A51", {"sviluppo": row}, [], {}, 313)
+        self.assertLess(html.index("What evidence would change the decision?"), html.index("Main limitation"))
+        self.assertIn('href="../fonti/PMID42397075.html#' + locator_id + '"', html)
+        self.assertIn("The panel reports a percentage.", html)
+        self.assertIn("Partial evidence", html)
+        self.assertIn("Count absolute neuron yield.", html)
+
+        locator = {"id": locator_id, "anchor": "entries[9]", "label": "Displayed measure is a percentage",
+                   "details": {"surface": "figure"}}
+        article = paper_page("42397075", [locate(locator, "atlante-wwox.html#panel", publisher)],
+                             "https://pubmed.ncbi.nlm.nih.gov/42397075/")
+        self.assertIn('id="' + locator_id + '"', article)
+        self.assertIn('href="https://example.org/supplement">Supplementary Fig. S7G</a>', article)
+        self.assertEqual(evidence["source"]["record"], "fonti/PMID42397075.html#" + locator_id)
 
     def test_compact_mode_reads_the_same_edition_and_goal_values(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -352,6 +526,11 @@ class PublicAtlasTest(unittest.TestCase):
                 ],
                 "MDT-38",
             )
+            page = client.sources("MDT-38", limit=1, offset=1)
+            self.assertEqual((page["total"], page["results"][0]["scope"]), (2, "integrato"))
+            self.assertFalse(client.sources("MDT-38", offset=2)["results"])
+            with self.assertRaises(ValueError):
+                client.sources("MDT-38", offset=-1)
             (root / "nav" / ids).write_text("unrelated")
             with self.assertRaises(ValueError):
                 Atlas(root).sources("MDT-38")

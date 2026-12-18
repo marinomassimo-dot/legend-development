@@ -1,0 +1,36 @@
+## Colony yield. columns: nulls needed; pups born at 0.25; litters (expected x margin 1.25) at m 6,7,8; litters for 90 percent probability of enough nulls (no margin) at m 6,7,8
+arm	nulls	pups_born	L_m6_marg	L_m7_marg	L_m8_marg	L90_m6	L90_m7	L90_m8
+GA full (null vehicle 15, low 20, high 20)	55	220	46	40	35	43	37	32
+GA minimal (null vehicle 10, high 20)	30	120	25	22	19	25	21	19
+SWD arm as packaged (2 x 17 analysable = halving at upper-bound SD, x1.5 attrition = 2 x 26)	52	208	44	38	33	41	35	31
+SWD arm, small version (2 x 12 analysable = 0.7 at observed SD, x1.5 = 2 x 18)	36	144	30	26	23	29	25	22
+SWD upper-bound-SD arm (2 x 58 x1.5 = 174)	174	696	145	125	109	126	108	95
+provoked genotype-by-drug, per-cell 95: null cells = 2	190	760	159	136	119	137	118	103
+provoked genotype-by-drug, per-cell 318: null cells = 2	636	2544	530	455	398	443	380	333
+combined full package: GA full + SWD as packaged	107	428	90	77	67	80	68	60
+combined minimal: GA minimal + SWD small version	66	264	55	48	42	51	43	38
+
+## Wild-type littermates available for free per litter set (same pups): 0.25 of pups born; GA needs 20 or 12
+pups_born 220: wild type expected 55; hets 110
+pups_born 120: wild type expected 30; hets 60
+pups_born 428: wild type expected 107; hets 214
+pups_born 264: wild type expected 66; hets 132
+
+## Gene addition decision rules, operating characteristics (exact binomial). Alive at P90 / pups alive at injection.
+n_high	rep_rule(>=)	notrep_rule(<=)	true_p	P(replicated)	P(not replicated)	P(uninformative)
+20	12	5	0.77	0.975	0.000	0.025
+20	12	5	0.62	0.666	0.001	0.333
+20	12	5	0.5	0.252	0.021	0.728
+20	12	5	0.25	0.001	0.617	0.382
+13	8	3	0.77	0.944	0.000	0.056
+13	8	3	0.62	0.633	0.005	0.362
+13	8	3	0.5	0.291	0.046	0.663
+13	8	3	0.25	0.006	0.584	0.410
+(benchmark: 10 alive of 13 implied at risk = 0.77; the exact 95 percent interval of 10/13 is wide)
+Clopper-Pearson 10/13: 0.46 to 0.95
+
+## Spontaneous spike-wave arm (Obeid 2026 Fig 7E, 5 knockout pups, log SD 0.284, 4 df). n per arm, two-sided 0.05, power 0.80, normal approx plus 2
+treated/untreated rate 0.7: SD observed: n per arm 12
+treated/untreated rate 0.7: SD upper bound x2.37: n per arm 58
+treated/untreated rate 0.5: SD observed: n per arm 5
+treated/untreated rate 0.5: SD upper bound x2.37: n per arm 17

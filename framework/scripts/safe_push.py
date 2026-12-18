@@ -57,6 +57,11 @@ remote name and walk the whole push workflow (2026-09-24; nothing was published)
      `repurposing_view.py i18n --what check` (the committed i18n content inventory equals a fresh collection) and `repurposing_view.py package --check` (the committed `view/shareable_package/` and the DEPLOY.md file table equal a fresh build; about 22 s; added 2026-11-24 after CI #2187/#2188 went red because two page refreshes skipped the package and the first two checks cannot see it) run after the merge and any regeneration, before the gate, and a stale
      answer REFUSES with the exact regeneration commands, so a stale view is caught in about 12 s here instead of by an 18-minute CI suite after it landed (CI red since #2129). It
      applies to every publisher, `--serialize` or not; a repository without `framework/scripts/repurposing_view.py` skips it; nothing is loosened and nothing is written.
+     2026-12-17 (IT, order SAFEPUSH-VIEWFIX; 2 of 5 landings of one day were refused after the regeneration of item 10 left the view behind, 166 to 214 s of lock each): when item 10 committed something AND the
+     view check is now stale, the four regeneration steps (run, run --source shareable, package, i18n --what collect: the order of VIEW_FIX) run under the same lock and exactly the files under
+     `disease-models/wwox/research/drug_repurposing/view/` that differ are committed (`VIEW REGENERATED ... a -> b`, `view regeneration step Ns`); the gate then judges that commit. A failing step, a change
+     outside that directory or a view still stale afterwards restores the tree and refuses with the same words and the VIEW_FIX chain as above: a half-regenerated view is never committed or pushed.
+     A current view costs nothing (one check, about 12 s).
 
   12. Free space is checked at the START and again just before the gate (2026-11-24, ADV-207): `/` was 100% full (219 MB free) and a landing died midway with 'No space left on device'. The tool refuses,
      before any lock, gate or merge, when the directory the gate builds a clone in (tempfile's: TMPDIR, else /tmp) or the repository's own filesystem has less than MIN_FREE_GB free (1.5 GB, step 18; 2 GB until 2026-11-28), names the number and
@@ -103,7 +108,7 @@ remote name and walk the whole push workflow (2026-09-24; nothing was published)
 Usage: safe_push.py <remote> [<branch>] [--expect-sha <rev>] [--serialize [--lock-timeout <s>] [--no-regenerate-derived] [--no-landing-suites] [--serial-checks] [--no-copied-sentence-check]] [--landing-suites]      (default branch: main)
 """
 from __future__ import annotations
-import atexit, contextlib, fcntl, importlib.util, os, shutil, signal, subprocess, sys, tempfile, threading, time
+import atexit, contextlib, fcntl, importlib.util, os, re, shutil, signal, subprocess, sys, tempfile, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
@@ -121,6 +126,46 @@ COPIES = Path(os.environ.get("LEGEND_SAFE_PUSH_COPIES", ROOT / "framework" / "sc
 VIEWTOOL = Path(os.environ.get("LEGEND_SAFE_PUSH_VIEWTOOL", ROOT / "framework" / "scripts" / "repurposing_view.py"))
 VIEW_FIX = ("python3 -B framework/scripts/repurposing_view.py run && python3 -B framework/scripts/repurposing_view.py run --source shareable && "
             "python3 -B framework/scripts/repurposing_view.py package && python3 -B framework/scripts/repurposing_view.py i18n --what collect")
+
+
+# 2026-12-17 (IT, order SAFEPUSH-VIEWFIX): the same four steps as VIEW_FIX, in the same order, as argument lists for the view tool, so that a landing whose regenerated derived surfaces left the view behind
+# completes in one pass instead of being refused. Everything it may write lives under this directory; a change anywhere else is not the view's and ends the landing.
+VIEW_STEPS = (["run"], ["run", "--source", "shareable"], ["package"], ["i18n", "--what", "collect"])
+VIEW_DIR = "disease-models/wwox/research/drug_repurposing/view/"
+
+
+def fix_views_under_lock() -> str:
+    """Regenerate the view trio (full, shareable, package, i18n inventory) on the merged tip and commit exactly what changed under VIEW_DIR.
+
+    Returns '' on success (a commit, or nothing to commit) and otherwise the reason, with the tree restored to HEAD: a half-regenerated view is never committed or pushed."""
+    def restore() -> None:
+        run("git", "restore", "--source=HEAD", "--staged", "--worktree", "--", ".")
+        for line in run("git", "status", "--porcelain").stdout.splitlines():
+            if line.startswith("??"):
+                run("git", "clean", "-fdq", "--", line[3:].strip())
+
+    for args in VIEW_STEPS:
+        r = run(sys.executable, "-B", str(VIEWTOOL), *args)
+        if r.returncode != 0:
+            restore()
+            return f"[repurposing_view.py {' '.join(args)}] exited {r.returncode}: {(r.stderr or r.stdout).strip()[-300:]}"
+    changed = [line[3:].strip().strip('"') for line in run("git", "status", "--porcelain").stdout.splitlines() if line.strip()]
+    outside = [path for path in changed if not path.startswith(VIEW_DIR)]
+    if outside:
+        restore()
+        return "the view regeneration changed files that are not the view's: " + ", ".join(outside[:6])
+    still = stale_derived_views()
+    if still:
+        restore()
+        return "the view is still behind its sources after regeneration: " + still
+    if changed:
+        run("git", "add", "--", *changed)
+        made = run("git", "commit", "-q", "-m", "repository: regenerate the view under the landing lock\n\nsafe_push ran the view regeneration steps on the merged tip after the derived surfaces changed; "
+                   "exactly the files under " + VIEW_DIR + " that differ are committed.")
+        if made.returncode != 0:
+            restore()
+            return "the commit of the regenerated view failed: " + (made.stderr or made.stdout).strip()[-300:]
+    return ""
 
 
 def _start_ticks(pid: int) -> str:
@@ -549,6 +594,50 @@ def landing_check(base: str, picked: list[str], where: Path, yield_now=None, job
             "If the red must be published, --no-landing-suites skips the suites and records that in the history. Nothing was gated or pushed.")
 
 
+REVIEW_LINE = re.compile(r"^\[REVIEW\] (\S+) (.+?):(\d+) — (.*)$")
+
+
+def review_on_added(gate_output: str, diff: str) -> list[str]:
+    """What the landing says about REVIEWs: those naming a line that `diff` (unified, no context) adds. Code, file and line
+    only, never the finding's text. 2026-12-07 (ADV after ADV-596): the landing printed the verdict only, so a REVIEW on a
+    new sentence was seen by nobody."""
+    added: dict[str, set[int]] = {}
+    path = None
+    for line in diff.splitlines():
+        if line.startswith("+++ "):
+            path = line[6:].rstrip("\t") if line.startswith("+++ b/") else None
+        elif path and line.startswith("@@ "):
+            start, _, count = line.split(" +", 1)[1].split(" ", 1)[0].partition(",")
+            added.setdefault(path, set()).update(range(int(start), int(start) + int(count or 1)))
+    total, shown = 0, []
+    for line in gate_output.splitlines():
+        found = REVIEW_LINE.match(line)
+        if not found:
+            continue
+        total += 1
+        code, where, first, message = found.groups()
+        also = re.search(r"Also line\(s\) ([\d, ]+)", message)
+        named = {int(first)} | {int(number) for number in re.findall(r"\d+", also.group(1) if also else "")}
+        new = sorted(named & added.get(where, set()))
+        if new:
+            shown.append(f"  {code} {where}:{','.join(map(str, new[:20]))}")
+        elif first == "0" and added.get(where):          # a finding about the file as a whole
+            shown.append(f"  {code} {where} (whole file)")
+    if not shown:
+        return [f"REVIEW ON ADDED LINES: 0 (of {total} REVIEW lines on the tree)"]
+    return [f"REVIEW ON ADDED LINES: {len(shown)} (of {total} REVIEW lines on the tree); read these before the next push"] + shown[:40]
+
+
+def review_tail(said: list[str]) -> str:
+    """What the PUBLISHED line adds: the count of REVIEWs on added lines, when not zero. Sessions often keep only that line
+    of the landing log (2026-12-07: one of two other publishers saw the block)."""
+    count = said[0].split(": ", 1)[1].split(" ", 1)[0] if said else "0"
+    return "" if count == "0" else f"  review_on_added={count} (see REVIEW ON ADDED LINES above)"
+
+
+_REVIEW_TAIL = [""]
+
+
 def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> str:
     """The landing suites, the view checks and the gate on commit `sha`: '' when all pass, else the first refusal in that order. With `parallel` they run at the same time, the suites in a
     throwaway clone, because the gate reads the worktree."""
@@ -604,6 +693,14 @@ def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> s
     for line in gate.stderr.splitlines():      # how the side scans ran (serial, fallback) and why a gate failed closed reach the landing log
         if line.startswith(("GATE_SIDE_SCANS:", "GATE_PRIVACY_SHARES:", "GATE_ERROR:")):
             print(line, flush=True)
+    if base:
+        diff = run("git", "-c", "core.quotePath=false", "diff", "--unified=0", "--no-color", "--no-renames", "--no-ext-diff", base, sha)
+        if diff.returncode == 0:
+            said = review_on_added(gate.stdout, diff.stdout)
+            _REVIEW_TAIL[0] = review_tail(said)
+            print("\n".join(said), flush=True)
+        else:
+            print("REVIEW ON ADDED LINES: not computed (git diff failed)", flush=True)
     if gate.returncode != 0:
         return (f"publication gate exit {gate.returncode} -- not PASS. Nothing was pushed.\n"
                 + "\n".join(l for l in gate.stdout.splitlines() if "[BLOCK]" in l))
@@ -818,6 +915,18 @@ def main(argv: list[str]) -> int:
         if regenerated != before:
             print(f"REGENERATED derived surfaces under the landing lock: {before[:12]} -> {regenerated[:12]}", flush=True)
             before = regenerated
+            # 2026-12-17 (IT: 2 of 5 landings refused, 166 to 214 s of lock each): the view reads the surfaces just regenerated. Only when it is now behind, regenerate it under the same lock.
+            if stale_derived_views():
+                view_from = time.time()
+                why = fix_views_under_lock()
+                print(f"view regeneration step {time.time() - view_from:.0f}s", flush=True)
+                if why:
+                    return fail("a committed derived view is behind its sources and the regeneration under the lock did not complete: " + why +
+                                "\nRegenerate by hand on the merged tip, commit, and run safe_push again:\n  " + VIEW_FIX + "\nNothing was gated or pushed.")
+                after = run("git", "rev-parse", "HEAD").stdout.strip()
+                if after != before:
+                    print(f"VIEW REGENERATED under the landing lock: {before[:12]} -> {after[:12]}", flush=True)
+                    before = after
 
     if skip_recorded:
         marked = run("git", "commit", "--allow-empty", "-m", "safe_push: landing suites skipped\n\n" + SKIP_TRAILER)
@@ -873,7 +982,7 @@ def main(argv: list[str]) -> int:
         return fail(f"post-push verification failed: remote is {remote_sha or '(absent)'}, "
                     f"expected {after}")
 
-    print(f"PUBLISHED  remote={remote}  branch={branch}  sha={after}  gate=PASS  verified=ls-remote")
+    print(f"PUBLISHED  remote={remote}  branch={branch}  sha={after}  gate=PASS  verified=ls-remote{_REVIEW_TAIL[0]}")
     return 0
 
 

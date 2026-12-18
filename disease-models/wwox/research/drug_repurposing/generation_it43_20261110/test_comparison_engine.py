@@ -14,6 +14,25 @@ def prop(i, stmt, depth="partial_fulltext_read", cls="compound/class", system="X
 def item(i, name, kind="probe"): return {"item_id": i, "name_full": name, "kind": kind}
 
 class Contrast(unittest.TestCase):
+    def test_retired_proposition_cannot_supply_a_tier_or_a_counter(self):
+        p = pkg([prop("D01", "Alpha inhibits the current")])
+        p["retired"] = {"D01": {"reason": "corrected"}}
+        row, = ce.derive([item("V1", "Alpha")], p, "sample")
+        self.assertEqual(row["evidence_tier"], "NONE")
+        for key in ("tier_props", "uncounted_props", "counter_props", "unclassified_props"):
+            self.assertEqual(row[key], "")
+        self.assertIn("D01", p["dec"])
+
+    def test_multiple_propositions_survive_an_empty_source_in_either_order(self):
+        items = [item("V1", "Zed")]
+        a = ce.derive(items, pkg([]), "a")
+        b = ce.derive(items, pkg([prop("D01", "Zed named"), prop("D02", "Zed measured")]), "b")
+        for rows in (a + b, b + a):
+            row, = ce.merge(rows)
+            self.assertEqual(row["comparison_state"], "NO_POTENCY_PAIR")
+            self.assertEqual(row["tier_props"], "b:D01,b:D02")
+        self.assertGreater(ce._STATE_RANK("COMPARABLE"), ce._STATE_RANK("NO_POTENCY_PAIR"))
+
     def test_measure_does_not_transfer_to_another_molecule(self):
         p = pkg([prop("D01", "DATO: alpha inhibits recombinant GluN1/GluN2B with IC50 72 nM"), prop("D02", "DATO: alpha and beta inhibit GluN1/GluN2B, IC50 72 nM and 9 nM")])
         r = {x["name"]: x for x in ce.derive([item("V1", "alpha; beta")], p)}
@@ -168,6 +187,17 @@ class StatedRoles(unittest.TestCase):
         pk = self.table(rows); pk["dec"] = {x["prop_id"]: x for x in (props or [prop("D01", "Zed inhibits the current with IC50 5 uM", system="mouse BMDM")])}
         return ce.merge(ce.derive([item("V1", "Zed")], pk))[0]
 
+    def test_missing_or_unusable_declared_table_cannot_raise_a_role(self):
+        p = self.table([])
+        path = p["dir"].parent / "output" / "roles.tsv"
+        for text in ("", "row_id\treagent\trole\nM1\tZed\t\n", None):
+            if text is None:
+                path.unlink()
+            else:
+                path.write_text(text)
+            with self.assertRaisesRegex(hp.PackageError, "declared role table"):
+                ce.derive([item("V1", "Zed")], p)
+
     def test_a_comparator_the_tier_would_call_a_probe_is_shown_as_a_comparator(self):
         r = self.run_zed([["M1", "Zed", "comparator (rule 2: class myeloid, loss unverified)", "mouse BMDM; molecular"]])
         self.assertEqual((r["evidence_tier"], r["role_derived"]), ("PRIMARY", "comparator"))
@@ -211,6 +241,10 @@ class StatedRoles(unittest.TestCase):
         with open(HERE / "compound_decisions_inv08_it44.tsv", encoding="utf-8", newline="") as fh:
             rows = {r["name"]: r for r in csv.DictReader(fh, delimiter="\t")}
         self.assertEqual((rows["RA839"]["role_derived"], rows["sulforaphane"]["role_derived"]), ("comparator", "comparator"))
+        self.assertEqual(rows["RA839"]["tier_props"], "nrf2:N01")
+        self.assertEqual(rows["bardoxolone methyl"]["tier_props"], "keap1:D05")
+        self.assertEqual(rows["bardoxolone methyl"]["comparison_state"], "SINGLE_OR_NONE")
+        self.assertNotIn("2 of 105", rows["RA839"]["relaunch_question"])
         ki = rows["KI-696"]
         self.assertEqual(ki["role_derived"], "probe")
         self.assertIn("probe (conditional: with a verified NRF2-loss arm", ki["package_roles"])      # the package's condition is not dropped
@@ -253,7 +287,9 @@ class RolesKeepTheirContextInTheRealRows(unittest.TestCase):
         v19 = self.row("generation_it41_20261109/compound_view.tsv", "item_id", "V19")
         self.assertIn("myeloid-cell data only", v19["name_full"])
         self.assertIn("catalogue id not reconciled", v19["name_full"])               # recognised by name, not reconciled with the paper's structure
-        self.assertIn("a comparator for a survivor set, not a probe", v19["counter"])
+        self.assertIn("it is a comparator, and the two genes that responded only without NRF2 are a candidate NRF2-independent set, not a rate", v19["counter"])   # ATLAS-REVIEW 2026-12-17: replaces "a comparator for a survivor set, not a probe"
+        self.assertIn("no overlap or rate is defined from the article", v19["counter"])
+        self.assertNotIn("2 of 105 probe sets persisted", v19["counter"])
 
 
 if __name__ == "__main__": unittest.main(verbosity=2)

@@ -1,0 +1,10 @@
+INV-07: UNLINKED
+  no package states a hypothesis for this investigation; that is not evidence against it or its compounds
+INV-07 hypotheses in their own layout: NO_HYPOTHESES_LISTED
+INV-07 pharmacological comparison: COMPARISON_PRESENT
+  C-PDK1 [pdh_pdk_sci44_20261110] measurements=M-P1,M-P2 decisive=D07,D08 broken=- ref=disease-models/wwox/research/drug_repurposing/pdh_pdk_sci44_20261110/engine/comparison.tsv:2
+  C-PDK2 [pdh_pdk_sci44_20261110] measurements=M-P1,M-P2 decisive=- broken=- ref=disease-models/wwox/research/drug_repurposing/pdh_pdk_sci44_20261110/engine/comparison.tsv:3
+  C-PDK3 [pdh_pdk_sci44_20261110] measurements=M-P1,M-P2 decisive=- broken=- ref=disease-models/wwox/research/drug_repurposing/pdh_pdk_sci44_20261110/engine/comparison.tsv:4
+  C-LAC1 [pdh_pdk_sci44_20261110] measurements=M-P3,M-P4 decisive=- broken=- ref=disease-models/wwox/research/drug_repurposing/pdh_pdk_sci44_20261110/engine/comparison.tsv:5
+  C-PDK4 [pdh_pdk_sci44_20261110] measurements=M-P1,M-P3 decisive=- broken=- ref=disease-models/wwox/research/drug_repurposing/pdh_pdk_sci44_20261110/engine/comparison.tsv:6
+INV-07 design rows in their own layout: NO_DESIGN_LISTED

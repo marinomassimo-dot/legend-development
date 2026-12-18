@@ -1,0 +1,4 @@
+interface:
+  display_name: "LEGEND Gene Compass"
+  short_description: "Check RNA direction, isoforms and matched controls"
+  default_prompt: "Use $legend-gene-compass to assess an RNA change against genes matched on expression and initial deficit, checking protein-compatible isoforms, read assignment, alternative references, unit sensitivity, cell composition, functional harm and possible compensation."

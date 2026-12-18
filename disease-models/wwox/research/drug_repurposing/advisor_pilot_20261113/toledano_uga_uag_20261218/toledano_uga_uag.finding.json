@@ -1,0 +1,24 @@
+{
+  "id": "toledano-uga-uag-trp-pairs",
+  "source": "NOTE_TOLEDANO_UGA_UAG_PAIRS_20261218.md",
+  "source_blob": "3d064e6f0d0c9bde4af660e6af4d54ec962cc689",
+  "line": 5,
+  "pmid": "39174735",
+  "topics": [
+    "Stop-codon readthrough reporters"
+  ],
+  "related": [
+    "RP-064"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "context": "Toledano 2024, Supplementary Table 3 sheet 4: 17 matched UGA/UAG tryptophan reporter pairs in 12 genes; reanalysis, independently re-read.",
+  "endpoint": "Paired readthrough gain over untreated, UGA minus UAG, with 2,6-diaminopurine, clitocine and G418.",
+  "finding": "In 17 of 17 matched reporter pairs differing only at the stop codon, the diaminopurine gain over untreated was larger for UGA than UAG (median paired difference 2.957 points, range 0.686 to 3.917); UAG also rose (median 0.409). Clitocine and G418 point the same way.",
+  "limits": "Single reporter study, exploratory site selection. The small UAG shift resembles the UAA shift. Its origin is unresolved. Keep an untreated comparison per variant. No WWOX Trp288 reporter in this table. No transfer of the median, drug ranking, functional or clinical inference. Separate from the c.864G>A observation.",
+  "evidence_sets": [
+    "pmid39174735-toledano-s3-uga-uag-pairs"
+  ],
+  "show_limits": true,
+  "version": "2026-12-18.2"
+}

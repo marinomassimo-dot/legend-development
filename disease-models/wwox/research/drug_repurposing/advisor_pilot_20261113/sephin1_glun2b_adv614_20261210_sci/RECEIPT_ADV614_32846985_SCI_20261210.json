@@ -1,0 +1,38 @@
+{
+ "analysis_at": "2026-12-10T12:03Z",
+ "analysis_time_precision": "minute",
+ "coverage": {
+  "abstract": "read",
+  "discussion": "read",
+  "figures": "captions_only",
+  "introduction": "read",
+  "limitations": "read",
+  "methods": "read",
+  "references": "not_read",
+  "results": "read",
+  "supplementary": "not_read",
+  "tables": "not_read"
+ },
+ "event_at": "2026-12-10T12:05:00Z",
+ "event_id": "FTR-20261210-32846985-01",
+ "evidence_basis": [
+  "coverage_map",
+  "Text retrieved through the PMC full-text tool on 2026-12-10; figure images not viewed; reference list absent from the retrieved text.",
+  "Result: disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/sephin1_glun2b_adv614_20261210_sci/RESULT.md"
+ ],
+ "evidence_depth": "partial_fulltext_read",
+ "outputs": [
+  "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/sephin1_glun2b_adv614_20261210_sci/RESULT.md"
+ ],
+ "prior_receipt": null,
+ "record_kind": "contemporaneous_receipt",
+ "reread_reason": "first_read",
+ "source_fingerprint": null,
+ "source_kind": "fulltext_remote",
+ "source_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7504470/",
+ "study_id": {
+  "doi": "10.3390/ijms21176088",
+  "pmid": "32846985"
+ },
+ "workflow": "SCI ADV-614 (reading for the Sephin1 and GluN2B question; depth as stated in coverage; staged as a file and was not appended at preparation time)"
+}

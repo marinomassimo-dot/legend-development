@@ -1986,10 +1986,12 @@
     },
     {
      "step": "2026-12-07 concentration counts: note the gate's CONCENTRATION_FIGURE count on main at each HE recall day and give ADV the week's counts on or after 2026-12-14 for the BLOCK decision (start: 10 figures, 4 lines)",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV approval recorded in CHECKPOINT_HE_20261207_AQ.md section 3",
-     "accepted_at": "2026-12-07T14:08:43Z"
+     "accepted_at": "2026-12-07T14:08:43Z",
+     "updated_at": "2026-12-14T00:31:59Z",
+     "evidence": "2026-12-14: eight daily points 12-07..12-14, 10 figures / 4 lines each day, landed e0cfbd3cb; series, window decision and portfolio check (e4cb16aa7) sent to ADV, msg 69bdc15d"
     },
     {
      "step": "2026-12-07 privacy follow-up: dated note on the two accepted choices; add 'mom'; pages.py drops notes with the widened parental list; tests failing before and passing after; before/after counts",
@@ -2020,24 +2022,240 @@
     },
     {
      "step": "2026-12-07 privacy stage 4.1: additive pass over normalised text (html entities, whitespace and line breaks, hyphen variants); re-scan tree and rebuilt atlas, counts only",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07, ADV-594",
-     "accepted_at": "2026-12-07T15:34:04Z"
+     "accepted_at": "2026-12-07T15:34:04Z",
+     "evidence": "6b5525af2 on main, gate PASS: tree BLOCK 0, REVIEW 56 unchanged, lost 0; atlas and shareable pages nothing new; escaped pages now equal to .md except the 1400-character window cases; gate 92 s in landing (75 before)",
+     "updated_at": "2026-12-07T16:17:30Z"
     },
     {
      "step": "2026-12-07 privacy stage 4.2: es/de/fr forms for the existing rules",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07, ADV-594 item 2",
-     "accepted_at": "2026-12-07T15:34:11Z"
+     "accepted_at": "2026-12-07T15:34:11Z",
+     "evidence": "fa7eaee19 on main, gate PASS: tree BLOCK 0, REVIEW 56 unchanged, lost 0; atlas and shareable pages nothing new; blind sentences with allele 5 -> 10 of 35, 2 of 7 in each language, 0 of 30 not-linked; gate 137 s in landing",
+     "updated_at": "2026-12-07T16:51:17Z"
     },
     {
      "step": "2026-12-07 privacy stage 4.3: described-individual words (sibling and child included) beside a reference allele as REVIEW",
-     "status": "TODO",
+     "status": "DONE",
      "owner": "plan",
      "source": "ADV message 2026-12-07, ADV-594 item 3",
-     "accepted_at": "2026-12-07T15:34:11Z"
+     "accepted_at": "2026-12-07T15:34:11Z",
+     "evidence": "fa80724f0 on main, gate PASS: tree BLOCK 0, 142 new REVIEW lines (101 no study near, 41 with), lost 0; blind with allele 10 BLOCK + 18 REVIEW of 35, not-linked 0 of 30; 4.2 guard gaps repaired",
+     "updated_at": "2026-12-07T17:31:49Z"
+    },
+    {
+     "step": "2026-12-07 gate speed step: before/after timings on the same machine state, identical findings (diff of the REVIEW list), no rule loosened",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV approval 2026-12-07 after stage 4.2",
+     "accepted_at": "2026-12-07T17:31:49Z",
+     "evidence": "88e35c970 on main (6becd363e): back to back tree scan 117 -> 69 s wall, atlas scan 85 -> 31 s, findings identical; landing gate 139 -> 109 s, atlas check 166 -> 102 s, lock 205 -> 144 s",
+     "updated_at": "2026-12-07T18:17:38Z"
+    },
+    {
+     "step": "2026-12-07 RP-060: fix the kind-less graph search crash with its test; one factual sentence in CONTRIBUTING.md; remove the dated note in the graph manual",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "portfolio RP-060, relayed by IT 2026-12-07",
+     "accepted_at": "2026-12-07T17:49:39Z",
+     "evidence": "8b5b61fa6 on main, gate PASS; both manual search examples run; test added; CONTRIBUTING sentence in; dated note removed",
+     "updated_at": "2026-12-07T17:53:04Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 5.1: the cDNA name of the missense reference allele as a recognised form, counted on the tree first",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 1",
+     "accepted_at": "2026-12-07T17:53:04Z",
+     "evidence": "04b031221 on main, gate PASS: tree BLOCK 0, REVIEW 198 -> 200, shareable pages nothing new",
+     "updated_at": "2026-12-07T18:03:51Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 5.2: at landing, show only the REVIEWs on lines added by the pushed commits (counts, file:line, code; never hit text)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 2",
+     "accepted_at": "2026-12-07T17:53:04Z",
+     "evidence": "c681c343f on main, gate PASS; landing prints REVIEW ON ADDED LINES (code, file:line only); 204/204 real REVIEW lines recognised",
+     "updated_at": "2026-12-07T18:29:25Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 5.3: it/es/de/fr words for the 8 ADV-596 misses not by design",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 3",
+     "accepted_at": "2026-12-07T17:53:04Z",
+     "evidence": "c94d97ed3 on main, gate PASS: ADV-596 misses not by design 8 -> 0, tree unchanged",
+     "updated_at": "2026-12-07T18:49:02Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 5.4: both reference alleles beside a described individual BLOCK without a linking phrase, only if 0 tree files hit and 0 BLOCK on the 35 not-linked sentences; else counts to ADV first",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 4",
+     "accepted_at": "2026-12-07T17:53:04Z",
+     "evidence": "1a0def8bf on main, gate PASS: tree and built pages unchanged, 0 BLOCK of 35 not-linked, linked BLOCK 10 -> 15 of 70",
+     "updated_at": "2026-12-07T18:49:02Z"
+    },
+    {
+     "step": "2026-12-07 after stage 5: count French son, answer on the REVIEW line, fix the 5.4 false-block defect",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 consuming stage 5",
+     "accepted_at": "2026-12-07T19:01:11Z",
+     "evidence": "6fddaac71 on main, gate PASS; son: 0 findings; 1 of 2 publishers saw the block, PUBLISHED line now carries the count",
+     "updated_at": "2026-12-07T19:01:12Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 6.1: false BLOCKs first: cell/animal exclusion in five languages and on both sides of the word, plus the 3 pre-existing quoted table-word cases; not-linked BLOCKs 0 on all three sets",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 1",
+     "accepted_at": "2026-12-07T19:15:04Z",
+     "evidence": "e9685e06d: not-linked blocks 0 on 596 and both 597 batches and 594 sentences; 594 probes 8 -> 4, the 4 organoid combination blocks left for ADV decision",
+     "updated_at": "2026-12-07T20:02:15Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 6.2: singular patient (it/es/de/fr too) beside an allele as REVIEW",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 2",
+     "accepted_at": "2026-12-07T19:15:04Z",
+     "evidence": "41405c100: single patient listed (narrow form, +75 REVIEW, no BLOCK change)",
+     "updated_at": "2026-12-07T20:02:15Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 6.3: age forms beside an allele as REVIEW first; BLOCK only if 0 false positives on all three not-linked sets and the tree",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 3",
+     "accepted_at": "2026-12-07T19:15:04Z",
+     "evidence": "e6b799184: bare ages listed; blocking measured at 4 false positives and no gain, so REVIEW",
+     "updated_at": "2026-12-07T20:02:15Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage 6.4: person words (low value, last)",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 4",
+     "accepted_at": "2026-12-07T19:15:05Z",
+     "evidence": "9dea1e19f: more person words listed; ADV-597 linked silent 3 of 70",
+     "updated_at": "2026-12-07T20:02:15Z"
+    },
+    {
+     "step": "2026-12-07 privacy stage report: share of the last day's landings with review_on_added above 0",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 5",
+     "accepted_at": "2026-12-07T19:15:05Z",
+     "evidence": "sent to ADV: 14 landings visible since 18:26Z, 10 with a count, 0 above 0",
+     "updated_at": "2026-12-07T20:03:13Z"
+    },
+    {
+     "step": "2026-12-07 combination block message names the accepted rewording; privacy rules then held",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 consuming stage 6: decision on the organoid blocks",
+     "accepted_at": "2026-12-07T20:17:53Z",
+     "evidence": "b0b39179c on main, gate PASS; no finding changes; rules held until 2026-12-14 or a defect",
+     "updated_at": "2026-12-07T20:17:53Z"
+    },
+    {
+     "step": "2026-12-07 idle-time item: read-only disk map, free space under the 15 GB line",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-07 consuming stage 6: idle-time line",
+     "accepted_at": "2026-12-07T20:17:53Z",
+     "evidence": "11.1 GB free; nothing removable under the launcher rules; candidates needing a decision reported to ADV and the operator",
+     "updated_at": "2026-12-07T20:17:53Z"
+    },
+    {
+     "step": "Repair the four red Codex-owned tests (test_ranking_it8 x1, test_repurposing_view x3): tests and expectations only, hand back wording/claim-label protections to ADV, land on main, confirm the Public release gate on the exact SHA",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-09 ~21:50Z accepting HE option A",
+     "accepted_at": "2026-12-09T21:49:04Z",
+     "evidence": "eb3403702 on main; Public release gate #3850 success; Pages #677 success; record checkpoint_he_20261120/HE_CI_FOUR_TESTS_20261209.md",
+     "updated_at": "2026-12-09T23:26:50Z"
+    },
+    {
+     "step": "2026-12-14 ADV decisions: ADV decides the BLOCK question on the concentration series and keep-or-change of the generated-page windows; implement the chosen option with tests (B1, B2 or B1+B2) or record keep; keep one concentration point per recall day until ADV says stop",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-14 (series due) and HE message 69bdc15d",
+     "accepted_at": "2026-12-14T00:32:12Z",
+     "updated_at": "2026-12-14T00:47:58Z",
+     "evidence": "ADV decided GO B1+B2 on 2026-12-14; series accepted (no BLOCK), portfolio check accepted"
+    },
+    {
+     "step": "2026-12-14 privacy windows B1+B2: judge the embedded graph record by record at any distance plus a deterministic N=700 distance rule across records and for other generated files; tests (offset-flip regression, long-record case), real atlas build and gate on the exact SHA, before/after findings over the whole tree, dated line in the design note, one message to ADV",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-14 GO B1+B2",
+     "accepted_at": "2026-12-14T00:34:04Z",
+     "evidence": "landed 6ff3a18c0 (gate PASS, 10 landing suites 0 red); tree findings 290 REVIEW identical before/after, atlas page identical; design note dated 2026-12-14",
+     "updated_at": "2026-12-14T00:47:58Z"
+    },
+    {
+     "step": "2026-12-15 follow-up: CI on 6ff3a18c0 and the Pages publication run (any red is new); scout W51 triage when governance/candidates/HARNESS-SCOUT-2026-W51.md appears; one concentration point per recall day until ADV says stop",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "HE recall routine; ADV message 2026-12-14",
+     "accepted_at": "2026-12-14T00:47:58Z",
+     "updated_at": "2026-12-16T00:55:51Z",
+     "evidence": "2026-12-16: CI gate green on 6bfb4bd55 line (#3958, #3960, #3964, #3966-#3968), Pages green (#757, #759, #760); concentration 12-16 = 10 figures in 4 lines (726d8184d). Scout W51 not yet generated: carried to the 12-17 step"
+    },
+    {
+     "step": "2026-12-17 follow-up: harness scout W51 triage when governance/candidates/HARNESS-SCOUT-2026-W51.md appears; weekly branch hygiene (last 2026-12-10); CI of the newest main push (any red is new); one concentration point per recall day until ADV says stop",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "HE-RECALL 2026-12-16; ADV directive 2026-12-14 (one point per day)",
+     "accepted_at": "2026-12-16T00:55:55Z",
+     "updated_at": "2026-12-17T03:21:10Z",
+     "evidence": "2026-12-17: concentration point 10/4 landed (536bb05ad); branch hygiene run (79 LAND_OVERDUE, 102 DELETE_READY, none HE; nothing deleted, Codex paused); scout W51 triaged and landed (253b75310; GitHub leg 403 rate limit not worked around); CI gates #4007, #4008, #4013, #4014 success"
+    },
+    {
+     "step": "Switch CARD_RECEIPT_DEPTH in legend_lint.py from WARN_BUT_PROCEED to a failure once ADV reports that IT's relinking (TO-it-ATLAS-REVIEW-ORDER2-20261217) has landed and the list is empty",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-17 (LINT-RECEIPT-DEPTH follow-up)",
+     "accepted_at": "2026-12-17T00:32:55Z",
+     "updated_at": "2026-12-17T01:33:48Z",
+     "evidence": "ADV 2026-12-17: IT order 2 landed (435884733), list empty; severity switched to BLOCK_BATCH_COMMIT with positive and negative tests, landed on main"
+    },
+    {
+     "step": "2026-12-18 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new); ADV answer on the scout GitHub-leg access (web-search only or an authenticated read-only route); next weekly branch hygiene about 2026-12-24",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "HE recall 2026-12-17",
+     "accepted_at": "2026-12-17T03:21:10Z",
+     "updated_at": "2026-12-18T00:55:28Z",
+     "evidence": "2026-12-18 00:53Z: concentration point 10/4 landed; CI #4053 on the CI #4051 fix 5a1e1fe9 success, #4051 and #4052 red as expected (test_isoforms ZERO_TESTS, fixed); #4054 and #4055 running; scout W51 current"
+    },
+    {
+     "step": "Standing scout rule (ADV 2026-12-17): GitHub leg is web-search only, unauthenticated, no token; every weekly report says 'GitHub API rate-limited; stars and last-commit dates not read; web search only'; revisit only if a scout shows an ADOPT or TRIAL candidate that cannot be judged without repo metadata",
+     "status": "DONE",
+     "owner": "plan",
+     "source": "ADV message 2026-12-17 (W51 scout decision)",
+     "accepted_at": "2026-12-17T03:23:52Z",
+     "evidence": "recorded; applies to HARNESS-SCOUT-2026-W52 onward",
+     "updated_at": "2026-12-17T03:23:52Z"
+    },
+    {
+     "step": "2026-12-19 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new); ADV report on the first real view regeneration step line; next weekly branch hygiene about 2026-12-24; harness scout W52 due 2026-12-21 (GitHub leg web search only, say so in the report)",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "HE recall 2026-12-18",
+     "accepted_at": "2026-12-18T00:55:28Z",
+     "blocker": "next recall day; waits for the calendar",
+     "unblock_when": {
+      "date": "2026-12-19"
+     },
+     "updated_at": "2026-12-18T00:55:28Z"
     }
    ]
   }
@@ -3622,6 +3840,167 @@
    "at": "2026-12-07T15:34:11Z",
    "source": "ADV message 2026-12-07, ADV-594 item 3",
    "step_sha256": "bee933d9de6b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:31:49Z",
+   "source": "ADV approval 2026-12-07 after stage 4.2",
+   "step_sha256": "dd09518506ec",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:49:39Z",
+   "source": "portfolio RP-060, relayed by IT 2026-12-07",
+   "step_sha256": "1b0f375869cc",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:53:04Z",
+   "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 1",
+   "step_sha256": "0b2ca8f4137b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:53:04Z",
+   "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 2",
+   "step_sha256": "1debf8d5eafd",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:53:04Z",
+   "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 3",
+   "step_sha256": "c1f2403783e6",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T17:53:04Z",
+   "source": "ADV message 2026-12-07 after ADV-596, stage 5 item 4",
+   "step_sha256": "c58a89a3d691",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:01:11Z",
+   "source": "ADV message 2026-12-07 consuming stage 5",
+   "step_sha256": "543b2a7f4ed3",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:04Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 1",
+   "step_sha256": "61d06393ac58",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:04Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 2",
+   "step_sha256": "06ef5aa6d339",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:04Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 3",
+   "step_sha256": "a23d6e7fa537",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:05Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 4",
+   "step_sha256": "37d63f149f4c",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T19:15:05Z",
+   "source": "ADV message 2026-12-07 after ADV-597, stage 6 item 5",
+   "step_sha256": "e67d6ae38306",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T20:17:53Z",
+   "source": "ADV message 2026-12-07 consuming stage 6: decision on the organoid blocks",
+   "step_sha256": "b3763e9574b2",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-07T20:17:53Z",
+   "source": "ADV message 2026-12-07 consuming stage 6: idle-time line",
+   "step_sha256": "3549173b6121",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-09T21:49:04Z",
+   "source": "ADV message 2026-12-09 ~21:50Z accepting HE option A",
+   "step_sha256": "5da947549313",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-14T00:32:12Z",
+   "source": "ADV message 2026-12-14 (series due) and HE message 69bdc15d",
+   "step_sha256": "ac4ee1f68d13",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-14T00:34:04Z",
+   "source": "ADV message 2026-12-14 GO B1+B2",
+   "step_sha256": "01ba43f72218",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-14T00:47:58Z",
+   "source": "HE recall routine; ADV message 2026-12-14",
+   "step_sha256": "67616f88b75d",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-16T00:55:55Z",
+   "source": "HE-RECALL 2026-12-16; ADV directive 2026-12-14 (one point per day)",
+   "step_sha256": "140dfc2bb203",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T00:32:55Z",
+   "source": "ADV message 2026-12-17 (LINT-RECEIPT-DEPTH follow-up)",
+   "step_sha256": "a6b12941cd9b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T03:21:10Z",
+   "source": "HE recall 2026-12-17",
+   "step_sha256": "6b4abb29f96e",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T03:23:52Z",
+   "source": "ADV message 2026-12-17 (W51 scout decision)",
+   "step_sha256": "58a2b9afd97b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-18T00:55:28Z",
+   "source": "HE recall 2026-12-18",
+   "step_sha256": "f6abf12ae802",
    "reopened_block": false,
    "authorised_by": null
   }

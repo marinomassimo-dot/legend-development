@@ -1,0 +1,69 @@
+--- MAIN: fixed rule, all counted families  (families 102; known flag 64; U 38 = 37.3%)
+class	families	Y	N	U	known	Y/known	Wilson95
+A null/null	28	6	12	10	18	33.3%	16.3-56.3
+B splice or last-exon stop	15	1	8	6	9	11.1%	2.0-43.5
+C missense or in-frame	59	12	25	22	37	32.4%	19.6-48.5
+non-null B+C	74	13	33	28	46	28.3%	17.3-42.5
+ratio non-null/A = 0.85; Fisher two-sided p (index only) = 0.764
+VERDICT: NOT SUPPORTED
+--- sensitivities (reported, not substituted)
+--- (a) drop merge_candidate  (families 93; known flag 61; U 32 = 34.4%)
+class	families	Y	N	U	known	Y/known	Wilson95
+A null/null	27	6	12	9	18	33.3%	16.3-56.3
+B splice or last-exon stop	14	1	8	5	9	11.1%	2.0-43.5
+C missense or in-frame	52	11	23	18	34	32.4%	19.1-49.2
+non-null B+C	66	12	31	23	43	27.9%	16.7-42.7
+ratio non-null/A = 0.84; Fisher two-sided p (index only) = 0.761
+VERDICT: NOT SUPPORTED
+--- (b) drop sources before 2015  (families 99; known flag 61; U 38 = 38.4%)
+class	families	Y	N	U	known	Y/known	Wilson95
+A null/null	27	6	11	10	17	35.3%	17.3-58.7
+B splice or last-exon stop	15	1	8	6	9	11.1%	2.0-43.5
+C missense or in-frame	57	10	25	22	35	28.6%	16.3-45.1
+non-null B+C	72	11	33	28	44	25.0%	14.6-39.4
+ratio non-null/A = 0.71; Fisher two-sided p (index only) = 0.527
+VERDICT: NOT SUPPORTED
+--- (c) non-canonical alleles (P03, P04) left out of the classes  (families 102; known flag 63; U 39 = 38.2%)
+class	families	Y	N	U	known	Y/known	Wilson95
+A null/null	28	6	12	10	18	33.3%	16.3-56.3
+B splice or last-exon stop	15	1	8	6	9	11.1%	2.0-43.5
+C missense or in-frame	57	12	24	21	36	33.3%	20.2-49.7
+non-null B+C	72	13	32	27	45	28.9%	17.7-43.4
+ratio non-null/A = 0.87; Fisher two-sided p (index only) = 0.767
+VERDICT: NOT SUPPORTED
+--- (d) Y only where vital status is stated, not implied (4 Y rows to U)  (families 102; known flag 60; U 42 = 41.2%)
+class	families	Y	N	U	known	Y/known	Wilson95
+A null/null	28	5	12	11	17	29.4%	13.3-53.1
+B splice or last-exon stop	15	1	8	6	9	11.1%	2.0-43.5
+C missense or in-frame	59	9	25	25	34	26.5%	14.6-43.1
+non-null B+C	74	10	33	31	43	23.3%	13.2-37.7
+ratio non-null/A = 0.79; Fisher two-sided p (index only) = 0.743
+VERDICT: NOT SUPPORTED
+--- (e) POST-HOC (added after the main table was seen): 'lived to 5 y or more' (alive or dead) instead of alive at report  (families 102; known flag 63; U 39 = 38.2%)
+class	families	Y	N	U	known	Y/known	Wilson95
+A null/null	28	8	10	10	18	44.4%	24.6-66.3
+B splice or last-exon stop	15	1	7	7	8	12.5%	2.2-47.1
+C missense or in-frame	59	14	23	22	37	37.8%	24.1-53.9
+non-null B+C	74	15	30	29	45	33.3%	21.4-47.9
+ratio non-null/A = 0.75; Fisher two-sided p (index only) = 0.563
+VERDICT: NOT SUPPORTED
+--- (f) POST-HOC (added after the main table was seen) in-frame whole-exon deletions/duplications counted null (A, or B if a splice/last-exon stop allele is also present)  (families 102; known flag 64; U 38 = 37.3%)
+class	families	Y	N	U	known	Y/known	Wilson95
+A null/null	38	6	18	14	24	25.0%	12.0-44.9
+B splice or last-exon stop	18	1	9	8	10	10.0%	1.8-40.4
+C missense or in-frame	46	12	18	16	30	40.0%	24.6-57.7
+non-null B+C	64	13	27	24	40	32.5%	20.1-48.0
+ratio non-null/A = 1.30; Fisher two-sided p (index only) = 0.583
+VERDICT: INDETERMINATE (ratio between 1.2 and 2)
+--- (g) set A only (the 42 LoF/LoF; class C = in-frame allele)  (families 42; known flag 33; U 9 = 21.4%)
+class	families	Y	N	U	known	Y/known	Wilson95
+A null/null	21	5	12	4	17	29.4%	13.3-53.1
+B splice or last-exon stop	13	1	8	4	9	11.1%	2.0-43.5
+C missense or in-frame	8	0	7	1	7	0.0%	0.0-35.4
+non-null B+C	21	1	15	5	16	6.2%	1.1-28.3
+ratio non-null/A = 0.21; Fisher two-sided p (index only) = 0.175
+VERDICT: NOT SUPPORTED
+--- N breakdown among known: deceased vs alive under 5
+A N deceased 5 N alive<5 7
+B N deceased 3 N alive<5 5
+C N deceased 9 N alive<5 16

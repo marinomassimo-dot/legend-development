@@ -713,13 +713,12 @@
     },
     {
      "step": "ADV-286 dates: C1 re-check 2026-12-05; C2 not before 2026-12-06; UNRESOLVED 2026-12-12 if no printed poster date",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "orchestrator",
      "source": "checkpoint 38 section 2 item 4; IT39 launch message 2026-11-28",
      "accepted_at": "2026-11-28T16:30:25Z",
-     "blocker": "calendar: nothing to do before 2026-12-05",
-     "no_condition": "a date, not a repository event",
-     "updated_at": "2026-11-28T16:30:25Z"
+     "updated_at": "2026-12-12T22:35:12Z",
+     "evidence": "adv286_prospective_hold_it_20261126/C1_CLOSE_IT57_20261212.md: C1 closed UNRESOLVED 2026-12-12, sealed answers unopened; C2 has no date and is followed by portfolio row RP-043"
     },
     {
      "step": "IT39: second reading of the ADV-335 composition, compare with HE ADV-336, dated note on ADV-246/251, IT38 self-evaluation addendum",
@@ -774,6 +773,116 @@
      "accepted_at": "2026-11-29T14:37:46Z",
      "updated_at": "2026-11-29T17:20:12Z",
      "evidence": "disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/TEST_RESULT_IT_20261129.md; I and J not drafted: value not shown"
+    },
+    {
+     "step": "IT57 micro-upgrade: unblock_when accepts a date, so a calendar blocker unblocks itself; apply it to the ADV-286 step (next date 2026-12-12)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "IT57 own micro-upgrade under roadmap OPERATOR_GUIDANCE no idle laboratory; told ADV 2026-12-09",
+     "accepted_at": "2026-12-09T21:42:46Z",
+     "evidence": "commit 3b1cbc51a: unblock_when date in mandate_continuity.py, test_mandate_continuity.py 84 tests OK; ADV-286 step now carries {date: 2026-12-12}",
+     "updated_at": "2026-12-09T21:43:24Z"
+    },
+    {
+     "step": "Operator weekly delta intervention of 2026-12-12 (items 1 and 3 to 7; item 2 done): see CHECKPOINT_IT_20261212_57.md",
+     "status": "BLOCKED",
+     "owner": "orchestrator",
+     "source": "operator message to the Orchestrator, 2026-12-12T22:36:50Z, pasted in ADV session a5e6f2ad",
+     "accepted_at": "2026-12-12T22:39:28Z",
+     "evidence": "items 1,3-7 done and published ab003fb278fadd5cd9c451c3ae98687eea661b18 (gate PASS, battery rc=0 on base 7617f05fb); item 2 205f1e232; remote-branch deletion and translation merge remain operator items",
+     "updated_at": "2026-12-12T23:45:51Z",
+     "blocker": "item 4 remainder: whether material held only on adv-land-it47-20261209 (commit candidates, two complete-read folders) is already in main is NOT assessed; IT58 response stopped by the provider safety classifier 2026-12-12T23:44Z during that step, not retried; owner: operator/ADV",
+     "no_condition": "ends on an operator or ADV decision, no dated or file condition exists"
+    },
+    {
+     "step": "ADV feasibility check (max 15 min): label-permutation control over a pre-fixed signature set on the six GSE156243 libraries (RP-056 / R3); report to ADV, no inference",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-14 (STRATEGY-27 via ADV)",
+     "accepted_at": "2026-12-13T20:12:12Z",
+     "evidence": "stopped as instructed: the permitted LINCS level-5 matrix is missing (raw gctx deleted 2026-12-09, extract.npy and scores.npy deleted 2026-11-30, both operator-ordered); source GEO GSE92742 + README_REFETCH.md; reported to ADV",
+     "updated_at": "2026-12-13T20:12:46Z"
+    },
+    {
+     "step": "ADV check: do animal counts and slice counts in held sources refer to the same animals (STRATEGY-28 bound, KO 36/42 vs HT 4/23); report to ADV",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-14 (STRATEGY-28 via ADV)",
+     "accepted_at": "2026-12-13T22:09:13Z",
+     "evidence": "same cohort in Breton 2021 and Repudi 2021 (7/14/24 animals, 11/23/42 slices); Repudi Fig 2 legend already reports animals with bursting: KO 20/24, HT 3/14, WT 0/7, inside the bound; precedent CC-20261003R-CARRIER-WORDING-01 row 94; reported to ADV",
+     "updated_at": "2026-12-13T22:10:25Z"
+    },
+    {
+     "step": "ADV consultation WWOX-R6-1412 (five areas, public sources, answer to files/coordination/adv-codex-loop/meeting/WWOX-R6-1412-it.md, no git)",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-14 (operator request relayed by strategy session)",
+     "accepted_at": "2026-12-14T11:33:52Z",
+     "evidence": "answer written to files/coordination/adv-codex-loop/meeting/WWOX-R6-1412-it.md (no git); path sent to ADV; no safeguard stop",
+     "updated_at": "2026-12-14T11:37:32Z"
+    },
+    {
+     "step": "ADV ATLAS-REVIEW IT item (target 04:45Z 17 Dec): audit source-to-view chain PDH/PDK SCI44 C-PDK1, NRF2 N02, SCI46 D20, IT48 COUNTER, V19; dated corrections only; report to ADV",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17 (ATLAS-REVIEW via ADV)",
+     "accepted_at": "2026-12-16T23:56:21Z",
+     "evidence": "RESULT atlas_review_it_20261217/RESULT.md: 5 findings (key spaces, C-PDK1 D09-D10 vs D07-D08, N01/N02 vs V19 2-of-105, SCI46 D20 supersession, role probe closed); dated notes in 3 READMEs; cell and view corrections left as patch plan with owners",
+     "updated_at": "2026-12-16T23:58:56Z"
+    },
+    {
+     "step": "ADV order ATLAS-REVIEW 2026-12-17: (A) C-PDK1 cell and locator to D07/D08, (B) regenerate INV-07 rows and view trio with diff shown, (C) pioglitazone qualification line, (D) hold V19 2-of-105, (E) D20 marker only if no change to hypothesis_package.py or reader",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17, TO-it-ATLAS-REVIEW-ORDER-20261217.md",
+     "accepted_at": "2026-12-17T00:03:55Z",
+     "evidence": "A, B, C applied; D held for SCI; E README marker only; before/after INV-07 record in atlas_review_it_20261217; reader suites OK",
+     "updated_at": "2026-12-17T00:07:48Z"
+    },
+    {
+     "step": "ADV ATLAS-REVIEW ORDER2 2026-12-17: (1) reword V19 counter, N02, SCI48 README (0 of 105, different units), regenerate nine view pages, row diff before landing; (2) four receipt-binding dated corrections per SCI plan, adv281/adv282 dated notes, ledger never hand-edited",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17, TO-it-ATLAS-REVIEW-ORDER2-20261217.md",
+     "accepted_at": "2026-12-17T00:26:31Z",
+     "evidence": "items 1 and 2 applied; V19/N02 wording, 3 translations, ten pages, receipts of four assertions, check_cards rule; see atlas_review_it_20261217/RESULT.md",
+     "updated_at": "2026-12-17T01:16:04Z"
+    },
+    {
+     "step": "ADV order DRUG-EXPOSURE-FIGURES 2026-12-17: replace 26 dose/exposure figures on the generated page by qualitative wording with PMID kept; generators changed, dated correction lines, views regenerated, no score/rank/tier change; stop if a conclusion depends on a number",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17, TO-it-DRUG-EXPOSURE-FIGURES-20261217.md",
+     "accepted_at": "2026-12-17T01:37:32Z",
+     "evidence": "dose/exposure figures replaced at origin and copies, ranking, cards, pages regenerated; correction table in atlas_review_it_20261217; suites rc 0",
+     "updated_at": "2026-12-17T02:05:48Z"
+    },
+    {
+     "step": "ADV follow-up to DRUG-EXPOSURE-FIGURES 2026-12-17: three leftovers in pharmacological_qualification_it8_p3 (cases.json 536/538, README 52/60, comparison.tsv 10 mg/kg prose): qualitative wording, dated line, hashes",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17",
+     "accepted_at": "2026-12-17T02:16:44Z",
+     "evidence": "three leftovers fixed: cases.json 536/538/551, comparison.tsv row 9, package README, p4a README; dated line; table row; checks ok",
+     "updated_at": "2026-12-17T02:21:44Z"
+    },
+    {
+     "step": "ADV last item 2026-12-17: remove our molar conversion of the ethosuximide label range; regenerate page; dated line",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17 (HE scan c79a158d3, ethosuximide conversion)",
+     "accepted_at": "2026-12-17T02:48:51Z",
+     "evidence": "conversion removed in cases.json, comparison.tsv, ranking.json, three READMEs; page and package regenerated; checks ok",
+     "updated_at": "2026-12-17T02:48:51Z"
+    },
+    {
+     "step": "ADV one-off R8RX-1712: Gene Compass coverage/aliases for AUT00206, parthenolide, mebendazole, azithromycin; one independent check vs matched controls; note to meeting/R8RX-1712-it.md, no repo edit",
+     "status": "DONE",
+     "owner": "orchestrator",
+     "source": "ADV message 2026-12-17 R8RX-1712",
+     "accepted_at": "2026-12-17T15:59:26Z",
+     "evidence": "Notes written outside the repo: meeting/R8RX-1712-it.md (coverage table, mebendazole matched check) and meeting/R8RX-1712B-it.md (raw GSE110256 run-block check of Slc7a11/Slc1a2); ADV notified, no repo edit",
+     "updated_at": "2026-12-17T16:46:50Z"
     }
    ]
   }
@@ -1373,48 +1482,144 @@
    "step_sha256": "2d161d4d34fb",
    "reopened_block": false,
    "authorised_by": null
+  },
+  {
+   "at": "2026-12-09T21:42:46Z",
+   "source": "IT57 own micro-upgrade under roadmap OPERATOR_GUIDANCE no idle laboratory; told ADV 2026-12-09",
+   "step_sha256": "f5607ef7d1cc",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-12T22:39:28Z",
+   "source": "operator message to the Orchestrator, 2026-12-12T22:36:50Z, pasted in ADV session a5e6f2ad",
+   "step_sha256": "176a6d3ce29d",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-13T20:12:12Z",
+   "source": "ADV message 2026-12-14 (STRATEGY-27 via ADV)",
+   "step_sha256": "a37bfb172b39",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-13T22:09:13Z",
+   "source": "ADV message 2026-12-14 (STRATEGY-28 via ADV)",
+   "step_sha256": "c806aebd8de9",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-14T11:33:52Z",
+   "source": "ADV message 2026-12-14 (operator request relayed by strategy session)",
+   "step_sha256": "690bcd5aa61f",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-16T23:56:21Z",
+   "source": "ADV message 2026-12-17 (ATLAS-REVIEW via ADV)",
+   "step_sha256": "331e57da42d3",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T00:03:55Z",
+   "source": "ADV message 2026-12-17, TO-it-ATLAS-REVIEW-ORDER-20261217.md",
+   "step_sha256": "e8fc70695749",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T00:26:31Z",
+   "source": "ADV message 2026-12-17, TO-it-ATLAS-REVIEW-ORDER2-20261217.md",
+   "step_sha256": "ed735766e75a",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T01:37:32Z",
+   "source": "ADV message 2026-12-17, TO-it-DRUG-EXPOSURE-FIGURES-20261217.md",
+   "step_sha256": "d98398b4db97",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T02:16:44Z",
+   "source": "ADV message 2026-12-17",
+   "step_sha256": "212b82e0fbd8",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T02:48:51Z",
+   "source": "ADV message 2026-12-17 (HE scan c79a158d3, ethosuximide conversion)",
+   "step_sha256": "db51e2254b88",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-17T15:59:26Z",
+   "source": "ADV message 2026-12-17 R8RX-1712",
+   "step_sha256": "141c4de141cc",
+   "reopened_block": false,
+   "authorised_by": null
   }
  ],
  "SESSION_BINDING": {
-  "session_id": "d1b29e0f-628d-4580-a91f-577c2a4ed9b0",
-  "name_at_binding": "it_54",
-  "bound_at": "2026-12-07T16:39:03Z",
-  "authorised_by": "ADV host handoff IT it_53 c511061b to it_54 d1b29e0f (checkpoint 53, 2026-12-07, standing ADV mandate)",
+  "session_id": "cdad5e49-f9f0-47d1-97fa-6c375393445c",
+  "name_at_binding": "it_56",
+  "bound_at": "2026-12-07T18:24:25Z",
+  "authorised_by": "ADV host handoff IT it_55 8f6d0243 to it_56 cdad5e49 (checkpoint 55, 2026-12-07, standing ADV mandate)",
   "previous": {
-   "session_id": "c511061b-b59d-44d1-b40b-51314f227b07",
-   "name_at_binding": "it_53",
-   "bound_at": "2026-12-07T16:08:31Z",
-   "authorised_by": "ADV host handoff IT it_52 7676cafd to it_53 c511061b (checkpoint 52, 2026-12-07, standing ADV mandate)",
+   "session_id": "8f6d0243-8e6f-4ed9-bbe8-095276b40fd3",
+   "name_at_binding": "it_55",
+   "bound_at": "2026-12-07T17:19:54Z",
+   "authorised_by": "ADV host handoff IT it_54 d1b29e0f to it_55 8f6d0243 (checkpoint 54, 2026-12-07, standing ADV mandate)",
    "previous": {
-    "session_id": "7676cafd-7d33-4b5a-9453-62c168cb4824",
-    "name_at_binding": "it_52_20261207",
-    "bound_at": "2026-12-07T13:11:26Z",
-    "authorised_by": "ADV host 2026-12-07: IT window d2fa4f2b (it_51) stopped while blocked on a human permission prompt since 12:11Z; successor it_52_20261207 verified checkpoint 50 digest and branch head 1e9969e98",
+    "session_id": "d1b29e0f-628d-4580-a91f-577c2a4ed9b0",
+    "name_at_binding": "it_54",
+    "bound_at": "2026-12-07T16:39:03Z",
+    "authorised_by": "ADV host handoff IT it_53 c511061b to it_54 d1b29e0f (checkpoint 53, 2026-12-07, standing ADV mandate)",
     "previous": {
-     "session_id": "d2fa4f2b-6f60-4776-9abc-93aee8de5cc3",
-     "name_at_binding": "it_51_20261207",
-     "bound_at": "2026-12-07T12:01:18Z",
-     "authorised_by": "ADV host 2026-12-07: IT window d81b58d8 handed over at checkpoint 50 (260k context); successor it_51_20261207 verified checkpoint digest and branch head 57201e657",
+     "session_id": "c511061b-b59d-44d1-b40b-51314f227b07",
+     "name_at_binding": "it_53",
+     "bound_at": "2026-12-07T16:08:31Z",
+     "authorised_by": "ADV host handoff IT it_52 7676cafd to it_53 c511061b (checkpoint 52, 2026-12-07, standing ADV mandate)",
      "previous": {
-      "session_id": "d81b58d8-0289-404e-93d7-8f75a7b4d559",
-      "name_at_binding": "it_50_20261207",
-      "bound_at": "2026-12-07T11:20:55Z",
-      "authorised_by": "ADV host 2026-12-07: IT window a51ac7e6 handed over at checkpoint 49 (254k context); successor it_50_20261207 verified the checkpoint digest and branch head",
+      "session_id": "7676cafd-7d33-4b5a-9453-62c168cb4824",
+      "name_at_binding": "it_52_20261207",
+      "bound_at": "2026-12-07T13:11:26Z",
+      "authorised_by": "ADV host 2026-12-07: IT window d2fa4f2b (it_51) stopped while blocked on a human permission prompt since 12:11Z; successor it_52_20261207 verified checkpoint 50 digest and branch head 1e9969e98",
       "previous": {
-       "session_id": "a51ac7e6-fb5a-4c10-b2b0-a20972b64fe3",
-       "name_at_binding": "it_49_20261207",
-       "bound_at": "2026-12-07T07:55:18Z",
-       "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; IT context 246k, checkpoint 48 (sha 6e9687ec); ADV launched successor it_49_20261207",
+       "session_id": "d2fa4f2b-6f60-4776-9abc-93aee8de5cc3",
+       "name_at_binding": "it_51_20261207",
+       "bound_at": "2026-12-07T12:01:18Z",
+       "authorised_by": "ADV host 2026-12-07: IT window d81b58d8 handed over at checkpoint 50 (260k context); successor it_51_20261207 verified checkpoint digest and branch head 57201e657",
        "previous": {
-        "session_id": "69251c88-c7ac-44f9-a05e-f79d560281bf",
-        "name_at_binding": "it_48_20261207",
-        "bound_at": "2026-12-07T04:19:37Z",
-        "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; IT context 277k, checkpoint 47 (sha 15232d9b); ADV launched successor it_48_20261207",
+        "session_id": "d81b58d8-0289-404e-93d7-8f75a7b4d559",
+        "name_at_binding": "it_50_20261207",
+        "bound_at": "2026-12-07T11:20:55Z",
+        "authorised_by": "ADV host 2026-12-07: IT window a51ac7e6 handed over at checkpoint 49 (254k context); successor it_50_20261207 verified the checkpoint digest and branch head",
         "previous": {
-         "session_id": "0dc581ca-9084-4331-814b-90cfef75c76d",
-         "name_at_binding": "it_47_20261206",
-         "bound_at": "2026-12-06T19:02:15Z",
-         "authorised_by": "operator chat message to ADV 2026-12-06 evening: nothing is reserved to the operator, ADV is authorised to do everything; old IT window c59505c5 is done and offline"
+         "session_id": "a51ac7e6-fb5a-4c10-b2b0-a20972b64fe3",
+         "name_at_binding": "it_49_20261207",
+         "bound_at": "2026-12-07T07:55:18Z",
+         "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; IT context 246k, checkpoint 48 (sha 6e9687ec); ADV launched successor it_49_20261207",
+         "previous": {
+          "session_id": "69251c88-c7ac-44f9-a05e-f79d560281bf",
+          "name_at_binding": "it_48_20261207",
+          "bound_at": "2026-12-07T04:19:37Z",
+          "authorised_by": "operator 2026-12-06: full rotation, nothing reserved; IT context 277k, checkpoint 47 (sha 15232d9b); ADV launched successor it_48_20261207",
+          "previous": {
+           "session_id": "0dc581ca-9084-4331-814b-90cfef75c76d",
+           "name_at_binding": "it_47_20261206",
+           "bound_at": "2026-12-06T19:02:15Z",
+           "authorised_by": "operator chat message to ADV 2026-12-06 evening: nothing is reserved to the operator, ADV is authorised to do everything; old IT window c59505c5 is done and offline"
+          }
+         }
         }
        }
       }

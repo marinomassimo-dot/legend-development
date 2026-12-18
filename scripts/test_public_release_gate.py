@@ -5,10 +5,12 @@ from __future__ import annotations
 
 import html
 import importlib.util
+import json
 import time
 import os
 import shutil
 import subprocess
+import re
 import sys
 import tempfile
 import unittest
@@ -106,6 +108,195 @@ def planted_cases():
               ("u.md", "pa\u017f\u017fword: abcdefgh12\n", "PASSWORD_ASSIGNMENT"),
               ("u.md", "\u017fource_scope: PRIVATE\n", "NON_PUBLIC_PROVENANCE")]
     return cases
+
+# one planted example per Spanish, German and French form (privacy stage 4.2)
+OTHER_LANGUAGE_FORMS = (
+    ('maternal', 'madres'),
+    ('maternal', 'maternos'),
+    ('maternal', 'maternas'),
+    ('maternal', 'maternel'),
+    ('maternal', 'maternelle'),
+    ('maternal', 'maternelles'),
+    ('maternal', 'mamá'),
+    ('maternal', 'mamás'),
+    ('maternal', 'Mutter'),
+    ('maternal', 'Mütter'),
+    ('maternal', 'mütterlich'),
+    ('maternal', 'mütterlichen'),
+    ('maternal', 'mütterlicherseits'),
+    ('maternal', 'maman'),
+    ('maternal', 'mère'),
+    ('maternal', 'mères'),
+    ('paternal', 'padres'),
+    ('paternal', 'paternos'),
+    ('paternal', 'paternas'),
+    ('paternal', 'paternel'),
+    ('paternal', 'paternelle'),
+    ('paternal', 'papá'),
+    ('paternal', 'papás'),
+    ('paternal', 'papa'),
+    ('paternal', 'Vater'),
+    ('paternal', 'Vaters'),
+    ('paternal', 'Väter'),
+    ('paternal', 'väterlich'),
+    ('paternal', 'väterliche'),
+    ('paternal', 'väterlicherseits'),
+    ('paternal', 'père'),
+    ('paternal', 'pères'),
+    ('origin', 'origen parental'),
+    ('origin', 'origine parentale'),
+    ('origin', 'elterliche Herkunft'),
+    ('origin', 'elterlichen Ursprungs'),
+    ('person', 'probandos'),
+    ('person', 'probanda'),
+    ('person', 'Probanden'),
+    ('person', 'Probandin'),
+    ('person', 'paciente índice'),
+    ('person', 'casos índice'),
+    ('person', 'niña afectada'),
+    ('person', 'paciente afectado'),
+    ('person', 'individuos afectados'),
+    ('person', 'nuestro paciente'),
+    ('person', 'nuestra niña'),
+    ('person', 'participante del estudio'),
+    ('person', 'participantes en el estudio'),
+    ('person', 'derivadas del paciente'),
+    ('person', 'específico del paciente'),
+    ('person', 'paciente individual'),
+    ('person', 'Indexpatient'),
+    ('person', 'Indexpatientin'),
+    ('person', 'Indexfall'),
+    ('person', 'betroffene Kind'),
+    ('person', 'betroffenen Patienten'),
+    ('person', 'betroffene Person'),
+    ('person', 'unser Patient'),
+    ('person', 'unsere Patientin'),
+    ('person', 'unser Kind'),
+    ('person', 'Studienteilnehmer'),
+    ('person', 'Studienteilnehmerin'),
+    ('person', 'patienteneigene'),
+    ('person', 'patientenspezifische'),
+    ('person', 'cas index'),
+    ('person', 'patient index'),
+    ('person', 'patiente index'),
+    ('person', 'propositus'),
+    ('person', 'le proposant'),
+    ('person', 'la proposante'),
+    ('person', 'enfant atteint'),
+    ('person', 'patiente atteinte'),
+    ('person', 'notre patient'),
+    ('person', 'notre enfant'),
+    ('person', "participant à l'étude"),
+    ('person', 'dérivées du patient'),
+    ('clinical', 'ácido folínico'),
+    ('clinical', 'dieta cetogénica'),
+    ('clinical', 'historia clínica'),
+    ('clinical', 'régimen clínico'),
+    ('clinical', 'células del paciente'),
+    ('clinical', 'mg por kg'),
+    ('clinical', 'Folinsäure'),
+    ('clinical', 'ketogene Diät'),
+    ('clinical', 'ketogenen Diät'),
+    ('clinical', 'Lamotrigin'),
+    ('clinical', 'Krankenakte'),
+    ('clinical', 'Patientenakte'),
+    ('clinical', 'Patientenzellen'),
+    ('clinical', 'Fibroblasten des Patienten'),
+    ('clinical', 'mg pro kg'),
+    ('clinical', 'acide folinique'),
+    ('clinical', 'régime cétogène'),
+    ('clinical', 'dossier médical'),
+    ('clinical', 'cellules du patient'),
+    ('clinical', 'mg par kg'),
+    ('geography', 'Italien'),
+    ('geography', 'italienne'),
+    ('geography', 'italienische'),
+    ('geography', 'Italienerin'),
+    ('geography', 'Italie'),
+    ('linkage', 'heterocigoto compuesto'),
+    ('linkage', 'heterocigosis compuesta'),
+    ('linkage', 'doble heterocigosis'),
+    ('linkage', 'bialélico'),
+    ('linkage', 'bialélica'),
+    ('linkage', 'en trans'),
+    ('linkage', 'combinación alélica'),
+    ('linkage', 'genotipo compuesto'),
+    ('linkage', 'mismo paciente'),
+    ('linkage', 'misma persona'),
+    ('linkage', 'ambas variantes'),
+    ('linkage', 'portadora de ambas'),
+    ('linkage', 'coexisten'),
+    ('linkage', 'coexistencia'),
+    ('linkage', 'kombiniert heterozygot'),
+    ('linkage', 'doppelt heterozygote'),
+    ('linkage', 'compound-heterozygoten'),
+    ('linkage', 'biallelische'),
+    ('linkage', 'beide Varianten'),
+    ('linkage', 'trägt beide'),
+    ('linkage', 'derselbe Patient'),
+    ('linkage', 'dieselbe Person'),
+    ('linkage', 'Allelkombination'),
+    ('linkage', 'hétérozygote composite'),
+    ('linkage', 'hétérozygotie composite'),
+    ('linkage', 'double hétérozygote'),
+    ('linkage', 'biallélique'),
+    ('linkage', 'combinaison allélique'),
+    ('linkage', 'génotype composite'),
+    ('linkage', 'les deux variants'),
+    ('linkage', 'porte les deux'),
+    ('linkage', 'le même patient'),
+    ('linkage', 'la même personne'),
+    ('linkage', 'porteur des deux'),
+    ('linkage', 'porteuse des deux'),
+)
+
+
+def accepted_strings(pattern: str) -> set:
+    """The strings a word pattern accepts: every branch and option; a repeat is taken at its least and once more."""
+    try:
+        parser = re._parser                                  # Python 3.11+
+    except AttributeError:
+        import sre_parse as parser
+
+    def expand(items) -> set:
+        out = {""}
+        for op, value in items:
+            name = str(op)
+            if name == "LITERAL":
+                part = {chr(value)}
+            elif name == "IN":
+                part = set()
+                for kind, item in value:
+                    if str(kind) == "LITERAL":
+                        part.add(chr(item))
+                    elif str(kind) == "RANGE":
+                        part.add(chr(item[0]))
+                    else:
+                        part.add("1" if str(item).endswith("DIGIT") else "x")
+            elif name == "BRANCH":
+                part = set().union(*(expand(branch) for branch in value[1]))
+            elif name == "SUBPATTERN":
+                part = expand(value[-1])
+            elif name in ("MAX_REPEAT", "MIN_REPEAT"):
+                low, high, inner = value
+                once = expand(inner)
+                part = set()
+                for count in {low, min(low + 1, high)}:
+                    grown = {""}
+                    for _ in range(count):
+                        grown = {head + tail for head in grown for tail in once}
+                    part |= grown
+            elif name in ("CATEGORY", "ANY"):
+                part = {"1" if str(value).endswith("DIGIT") else "x"}
+            elif name in ("AT", "ASSERT", "ASSERT_NOT"):
+                part = {""}
+            else:
+                raise AssertionError(f"pattern part not expanded: {name}")
+            out = {head + tail for head in out for tail in part}
+        return out
+
+    return expand(parser.parse(pattern))
+
 
 class GateTests(unittest.TestCase):
     def make_repo(self) -> Path:
@@ -349,6 +540,240 @@ class GateTests(unittest.TestCase):
         self.assertEqual([("BLOCK", "CLINICAL_CASE_LINKAGE", 3)], self.rows(wrapped.replace("PMID 12345678", "Notes")))
         self.assertIn(("BLOCK", "CLINICAL_CASE_LINKAGE", 3), self.rows(wrapped.replace("mg/kg.", "mg/kg and had Q230P.")))
 
+    def test_spanish_german_and_french_forms_are_read(self) -> None:
+        sentences = {
+            "maternal": ("The {} change and the paternal change.", "PARENT_OF_ORIGIN_PAIRING"),
+            "paternal": ("The maternal change and the {} change.", "PARENT_OF_ORIGIN_PAIRING"),
+            "origin": ("Q230P, {}.", "PARENT_OF_ORIGIN_VARIANT_LINKAGE"),
+            "person": ("{} received 5 mg/kg.", "CLINICAL_CASE_LINKAGE"),
+            "clinical": ("The proband: {}.", "CLINICAL_CASE_LINKAGE"),
+            "geography": ("The proband, {}.", "GEOGRAPHIC_CASE_LINKAGE"),
+            "linkage": ("Q230P c.1057-2A>G {}.", "REIDENTIFYING_VARIANT_COMBINATION"),
+        }
+        self.assertEqual({group for group, _ in OTHER_LANGUAGE_FORMS}, set(sentences))
+        for group, form in OTHER_LANGUAGE_FORMS:
+            sentence, code = sentences[group]
+            with self.subTest(group=group, form=form):
+                self.assertIn(("BLOCK", code), self.found(sentence.format(form)))
+                self.assertIn(("BLOCK", code), self.found(sentence.format(form.upper())))
+
+    def test_spanish_german_and_french_report_reassembly_and_reference_phrases(self) -> None:
+        for text in ("informe NG12345", "Befund Nr. NG12345", "Bericht NG-12345", "rapport n° NG12345", "compte rendu NG12345"):
+            with self.subTest(text=text):
+                self.assertIn(("BLOCK", "REPORT_IDENTIFIER"), self.found(text))
+        for closing in ("Estas dos variantes estan en trans.", "Diese beiden Varianten liegen in trans.",
+                        "Ces deux variants sont en trans.", "Zusammen sind die Allele biallelisch."):
+            with self.subTest(closing=closing):
+                self.assertIn(("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION"),
+                              self.found("First Q230P.\n\nThen c.1057-2A>G.\n\n" + closing))
+        for phrase in ("genotipo de referencia", "Referenzgenotyp", "génotype de référence"):
+            with self.subTest(phrase=phrase):
+                self.assertIn(("BLOCK", "PARENT_OF_ORIGIN_REFERENCE_GENOTYPE"), self.found("The maternal side of the " + phrase + "."))
+
+    def listed(self, text: str, name: str = "note.md") -> set:
+        return {(severity, code) for severity, code, _ in self.rows(text, name) if code.startswith("DESCRIBED_INDIVIDUAL")}
+
+    def test_a_described_individual_beside_a_reference_allele_is_listed(self) -> None:
+        review = {("REVIEW", "DESCRIBED_INDIVIDUAL_NEAR_ALLELE")}
+        words = ("son", "daughter", "sister", "siblings", "twins", "boy", "girl", "baby", "toddler", "newborn", "child",
+                 "figlia", "fratello", "bambina", "hija", "hermano", "niño", "Tochter", "Bruder", "Kind", "KIND", "fille", "frère",
+                 "enfant", "she", "his", "Her", "3-year-old", "two-year-old", "18 months old", "aged 4", "di 3 anni", "de 5 años")
+        for word in words:
+            with self.subTest(word=word):
+                self.assertEqual(review, self.listed(f"Then {word} and Q230P."))
+                self.assertEqual(review, self.listed(f"Then {word} and c.1057-2A&gt;G.", "page.html"))
+
+    def test_the_described_individual_list_stays_quiet_on_models_groups_and_distance(self) -> None:
+        for text in ("Q230P in 8-week-old mice.", "A kind of Q230P assay.", "Children in published cohorts and Q230P.",
+                     "The His residue near Q230P.", "HE reviewed the Q230P record.", "A girl, with no variant named.",
+                     "A girl." + " x" * 200 + " Q230P."):
+            with self.subTest(text=text[:40]):
+                self.assertEqual(set(), self.listed(text))
+        self.assertEqual(set(), self.listed('{"t": "A girl."}\n{"t": "Q230P."}\n', "ledger.jsonl"))
+
+    def test_the_described_individual_list_is_one_line_per_file_and_never_blocks(self) -> None:
+        text = "## PMID 12345678\n\nA girl with Q230P.\n\nHer brother, Q230P.\n"
+        self.assertEqual([("REVIEW", "DESCRIBED_INDIVIDUAL_ATTRIBUTED", 3)],
+                         [row for row in self.rows(text) if row[1].startswith("DESCRIBED")])
+        mixed = "A girl with Q230P." + "\n\n" + "x " * 600 + "\n\nPMID 12345678: a boy with Q230P.\n"
+        self.assertEqual({("REVIEW", "DESCRIBED_INDIVIDUAL_NEAR_ALLELE"), ("REVIEW", "DESCRIBED_INDIVIDUAL_ATTRIBUTED")},
+                         self.listed(mixed))
+
+    def test_every_string_an_added_pattern_accepts_holds_a_guard_string(self) -> None:
+        """A guard string missing for one inflection silences it without a sound (2026-12-07: a German form was lost so)."""
+        missing = []
+        for group, literals, pattern in GATE.OTHER_LANGUAGES:
+            wanted = literals.split("|")
+            missing += [(group, word) for word in accepted_strings(pattern) if not any(item in word.lower() for item in wanted)]
+        for name in ("NEW_PERSON_FORMS", "NEW_CLINICAL_FORMS", "NEW_GEOGRAPHY_FORMS", "NEW_MATERNAL_FORMS",
+                     "NEW_PATERNAL_FORMS", "NEW_LINKAGE_FORMS"):
+            missing += [(name, word) for word in accepted_strings(getattr(GATE, name))
+                        if not any(item in word.lower() for item in GATE.NEW_FORM_LITERALS)]
+        self.assertEqual([], sorted(missing))
+
+    def test_the_cdna_name_of_the_missense_allele_is_the_allele(self) -> None:
+        splice = "c.1057-2A>G"
+        for name in ("c.689A>C", "C. 689 a > c", "c.689A&gt;C"):
+            with self.subTest(name=name):
+                self.assertIn(("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION"), self.found(f"{name} and {splice} are in trans."))
+                self.assertIn(("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION"),
+                              self.found(f"First {name}.\n\nThen {splice}.\n\nThese two variants are in trans."))
+                self.assertIn(("BLOCK", "REIDENTIFYING_VARIANT_COMBINATION"), self.found(f"The proband: {name}, {splice}."))
+                self.assertIn(("BLOCK", "PARENT_OF_ORIGIN_VARIANT_LINKAGE"), self.found(f"The maternal {name}."))
+                self.assertIn(("REVIEW", "DESCRIBED_INDIVIDUAL_NEAR_ALLELE"), self.found(f"A girl with {name}."))
+        for other in ("c.689A>G", "c.1689A>C", "c.689C>A", "689 samples"):
+            with self.subTest(other=other):
+                self.assertEqual(set(), self.found(f"The maternal {other}."))
+
+    def test_the_first_character_check_changes_no_match(self) -> None:
+        """Speed only (2026-12-07): each quick pattern must find, in every string it accepts, what it finds without the check."""
+        check = re.compile(r"\(\?=\[(?:\\.|[^\]\\])*\]\)")
+        patterns = [part for words in (GATE.OLDER, GATE.WIDENED) for part in words if isinstance(part, re.Pattern)]
+        patterns += [GATE.ANY_NEW_FORM, GATE.CROSS_PARAGRAPH_PAIRING, GATE.REFERENCE_GENOTYPE, GATE.DESCRIBED_INDIVIDUAL]
+        for pattern in patterns:
+            self.assertRegex(pattern.pattern, check, "a big search runs without its check")
+            plain = re.compile(check.sub("", pattern.pattern, count=1))
+            for word in accepted_strings(plain.pattern):
+                for text in (f" {word} ", word.upper(), f"({word.capitalize()}) and {word}"):
+                    with self.subTest(text=text):
+                        self.assertEqual([m.span() for m in plain.finditer(text)], [m.span() for m in pattern.finditer(text)])
+
+    def test_the_privacy_shares_hold_every_file_once_and_are_balanced_by_size(self) -> None:
+        root = self.make_repo()
+        for number, size in enumerate((9000, 10, 10, 8000, 10, 10, 7000, 10)):
+            (root / f"f{number}.md").write_text("x" * size, encoding="utf-8")
+        files = list(GATE.iter_privacy_files(root))
+        shares = GATE.privacy_shares(files, 3)
+        self.assertEqual(sorted(files), sorted(path for share in shares for path in share))
+        big = [sum(path.stat().st_size >= 7000 for path in share) for share in shares]
+        self.assertEqual([1, 1, 1], big)
+
+    def test_the_described_individual_line_names_every_allele_and_word_line(self) -> None:
+        def message(text: str) -> str:
+            root = self.make_repo()
+            (root / "note.md").write_text(text, encoding="utf-8")
+            findings = []
+            GATE.scan_privacy_and_secrets(root, findings)
+            return next(f.message for f in findings if f.code.startswith("DESCRIBED_INDIVIDUAL"))
+
+        self.assertIn("Also line(s) 3.", message("Q230P was assayed.\n\nA girl came.\n"))
+        many = "".join(f"A girl, Q230P ({n}).\n\n" for n in range(12))
+        self.assertIn("Also line(s) " + ", ".join(str(1 + 2 * n) for n in range(1, 12)) + ".", message(many))
+
+    def test_person_words_and_ages_in_four_more_languages(self) -> None:
+        review = ("REVIEW", "DESCRIBED_INDIVIDUAL_NEAR_ALLELE")
+        listed = ("La ragazza", "Il bimbo", "La nostra piccola", "Ha venti mesi", "Ha 7 anni", "Di tre anni",
+                  "El muchacho", "La pequeña", "Tiene quince meses", "De cuatro años",
+                  "Ein Kleinkind", "Der Schüler", "DIE SCHÜLERIN", "DER JUNGE", "Der Jugendliche", "Neun Monate alt", "6 Jahre alt",
+                  "Ein dreijähriges", "La gamine", "L'écolier", "Une tout-petite", "De 5 ans", "A onze mois")
+        for words in listed:
+            with self.subTest(words=words):
+                self.assertIn(review, self.found(f"{words}: Q230P."))
+        for words in ("Un piccolo studio", "Das junge Gewebe", "5 Wochen alte Mäuse", "La petite molécule", "Pochi anni fa",
+                      "Zwei Jahre später"):
+            with self.subTest(words=words):
+                self.assertEqual(set(), self.found(f"{words}: Q230P."))
+
+    def test_both_alleles_beside_a_described_individual_block(self) -> None:
+        block = ("BLOCK", "ALLELE_PAIR_BESIDE_DESCRIBED_INDIVIDUAL")
+        pair = "The panel lists Q230P. It also lists c.1057-2A>G."
+        for words in ("A girl was seen.", "Her scan was normal.", "A 4-year-old was assessed.", "Una bambina fu vista.",
+                      "Un muchacho fue visto.", "Ein Kleinkind kam.", "Une écolière est venue."):
+            with self.subTest(words=words):
+                self.assertIn(block, self.found(f"{words} {pair}"))
+                self.assertIn(block, self.found(f"{pair} {words}"))
+        for words in ("Sister clones were made.", "Newborn mice were used.", "Daughter cells were counted.",
+                      "Con un seguimiento de 2 años.", "Eine zweijährige Studie.", "Baby hamster cells were used.",
+                      "A published group was counted."):
+            with self.subTest(words=words):
+                self.assertNotIn(block, self.found(f"{words} {pair}"))
+        for words in ("Her son was tested.", "They have a son.", "They have a son with seizures.", "The couple's son came.",
+                      "He was seen."):
+            with self.subTest(words=words):
+                self.assertIn(block, self.found(f"{words} {pair}"))
+        for words in ("Estas variantes son raras.", "No son frecuentes.", "Chaque allele a son identifiant.",
+                      "The splicing factor SON was not tested.", "The SON protein was measured.", "He contado las filas."):
+            with self.subTest(words=words):
+                self.assertNotIn(block, self.found(f"{words} {pair}"))
+        self.assertNotIn(block, self.found("A girl was seen. The panel lists Q230P."))
+        self.assertNotIn(block, self.found(f"A girl was seen. {'Filler words. ' * 40}{pair}"))
+        for name, text, expected in (("one.tsv", f"A girl.\t{pair}\n", True), ("two.tsv", "A girl, Q230P.\nc.1057-2A>G\n", False)):
+            with self.subTest(file=name):
+                root = self.make_repo()
+                (root / name).write_text(text, encoding="utf-8")
+                findings = []
+                GATE.scan_privacy_and_secrets(root, findings)
+                self.assertEqual(expected, block in {(f.severity, f.code) for f in findings})
+
+    def test_cell_and_animal_wording_does_not_block_in_five_languages(self) -> None:
+        block = ("BLOCK", "ALLELE_PAIR_BESIDE_DESCRIBED_INDIVIDUAL")
+        pair = "Q230P, c.1057-2A>G."
+        for words in ("Le linee sorelle:", "Cellule figlie:", "Due colture gemelle:", "Las líneas hermanas:", "Células hijas:",
+                      "Les lignées sœurs:", "Les cellules filles:", "Neugeborene Ratten:", "Schwester-Klone:", "Sister lines:"):
+            with self.subTest(words=words):
+                self.assertNotIn(block, self.found(f"{words} {pair}"))
+        for words in ("La sorella fu vista:", "Su hermano llegó:", "Les deux sœurs:", "Ein Neugeborenes kam:",
+                      "Le cellule della bambina:"):
+            with self.subTest(words=words):
+                self.assertIn(block, self.found(f"{words} {pair}"))
+
+    def test_a_quoted_child_word_is_a_word_not_a_parent(self) -> None:
+        block, review = ("BLOCK", "PARENT_OF_ORIGIN_VARIANT_LINKAGE"), ("REVIEW", "QUOTED_PARENT_WORD_NEAR_ALLELE")
+        for text in ('The word list holds "mum"; variant Q230P.', "Elenco delle parole: «mamma». Variante Q230P.",
+                     "Mot relevé : « maman ». Variant Q230P.", "Palabra anotada: “mamá”. Variante Q230P.",
+                     "Erstes Wort: „Mama“. Variante Q230P."):
+            with self.subTest(text=text):
+                found = self.found(text)
+                self.assertNotIn(block, found)
+                self.assertIn(review, found)
+        for text in ('The "mum" carries Q230P.', "Mum said the word: Q230P.", 'A word from mum: "yes". Q230P.'):
+            with self.subTest(text=text):
+                self.assertIn(block, self.found(text))
+
+    def test_a_single_patient_beside_an_allele_is_listed_and_never_blocks(self) -> None:
+        listed = ("REVIEW", "SINGLE_PATIENT_NEAR_ALLELE")
+        for words in ("One patient had", "La paziente aveva", "Un paciente tenía", "Eine Patientin hatte", "La patiente avait"):
+            with self.subTest(words=words):
+                self.assertIn(listed, self.found(f"{words} Q230P."))
+        for words in ("Six patients had", "Patient-derived lines had", "The patient fibroblasts had", "The patient registry lists",
+                      "No patient had", "Patient 5 had", "The patient allele is"):
+            with self.subTest(words=words):
+                self.assertNotIn(listed, self.found(f"{words} Q230P."))
+        self.assertNotIn(listed, self.found(f"One patient. {'Filler words. ' * 40}Q230P."))
+        self.assertEqual({"REVIEW"}, {severity for severity, code in self.found("One patient had Q230P.") if code == listed[1]})
+
+    def test_a_number_with_an_age_unit_beside_an_allele_is_listed(self) -> None:
+        listed = ("REVIEW", "AGE_NEAR_ALLELE")
+        for words in ("Diciotto mesi,", "Con 4 años,", "5 ans,", "Von 9 Monaten,", "Sieben Jahre,"):
+            with self.subTest(words=words):
+                self.assertIn(listed, self.found(f"{words} Q230P."))
+        for words in ("Two years,", "Molti anni fa,", "Nach Jahren,", "5 Wochen,"):
+            with self.subTest(words=words):
+                self.assertNotIn(listed, self.found(f"{words} Q230P."))
+
+    def test_more_person_words_beside_an_allele_are_listed_only(self) -> None:
+        listed = ("REVIEW", "PERSON_WORD_NEAR_ALLELE")
+        for words in ("The little one", "Ce gosse", "La demoiselle", "Le petit,", "El chaval", "Der Kleine,", "Ein Bube",
+                      "Die Jungen", "Seine Mama", "Pt. 3,"):
+            with self.subTest(words=words):
+                self.assertIn(listed, self.found(f"{words} Q230P."))
+        for words in ("La petite molécule", "Eine kleine Gruppe", "A little more,", "The junge form"):
+            with self.subTest(words=words):
+                self.assertNotIn(listed, self.found(f"{words} Q230P."))
+
+    def test_the_combination_block_says_how_to_reword(self) -> None:
+        pair = "Q230P and c.1057-2A>G"
+        for text in (f"Patient-derived organoids with {pair} were studied.", f"{pair} are in trans.",
+                     "First Q230P.\n\nThen c.1057-2A>G.\n\nThese two variants are in trans."):
+            with self.subTest(text=text):
+                root = self.make_repo()
+                (root / "note.md").write_text(text, encoding="utf-8")
+                findings = []
+                GATE.scan_privacy_and_secrets(root, findings)
+                messages = [f.message for f in findings if f.code == "REIDENTIFYING_VARIANT_COMBINATION"]
+                self.assertTrue(messages and all("patient-derived cell models of the genotype class" in m for m in messages), messages)
+        self.assertEqual(set(), self.found("Patient-derived cell models of the genotype class were studied."))
+
     def test_every_alternative_behind_a_search_guard_is_still_reached(self) -> None:
         """The privacy scan skips a search when a file holds none of the literals a match needs (speed, 2026-11-25).
         One planted positive per alternative: a guard that forgets one would lose its finding without a sound."""
@@ -502,6 +927,62 @@ class GateTests(unittest.TestCase):
         for pad in range(0, 1400, 97):
             text = "x" * pad + " biallelic Q230P c.1057-2A>G " + "y" * 3000
             self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("s.html", text), pad)
+
+    @staticmethod
+    def graph_page(first: str, second: str, gap: int, lead: int = 0, extra_notes: int = 0) -> str:
+        """A page whose data is one embedded graph (the shape of the atlas): two neighbouring records `gap` characters
+        apart, `lead` characters of unrelated text before them, and `extra_notes` more unrelated nodes ahead of both."""
+        nodes = {f"x{i}": {"label": "lorem ipsum " * 20} for i in range(extra_notes)}
+        nodes["a1"] = {"label": "a" * lead + " " + first}
+        nodes["a2"] = {"label": "b" * gap + " " + second}
+        nodes["tail"] = {"label": "lorem ipsum " * 300}                # the page is one paragraph longer than 1,400 characters, as the atlas is
+        graph = json.dumps({"nodes": nodes, "edges": [["a1", "a2", "related"]], "meta": {"n": 2}}, separators=(",", ":"))
+        return '<html><body><script id="graph-data" type="application/json">' + graph + "</script><script>run()</script></body></html>\n"
+
+    def test_the_verdict_on_an_embedded_graph_does_not_move_with_what_precedes_it(self) -> None:
+        """ADV 2026-12-14, B1+B2. Two unrelated neighbouring records 1,090 characters apart used to be caught for some
+        page offsets and not for others, so any edit earlier in the page flipped the build. Now: not caught at any offset
+        (records are judged one by one), while a pair within 700 characters is caught at every offset."""
+        apart = {GATE_CODE for lead in range(0, 1500, 111) for GATE_CODE in
+                 self.scan_text("far.html", self.graph_page("biallelic ledger entry", "Q230P and c.1057-2A>G", 1090, lead, lead % 5))}
+        self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", apart)
+        for lead in range(0, 1500, 111):
+            near = self.scan_text("near.html", self.graph_page("biallelic ledger entry", "Q230P and c.1057-2A>G", 300, lead, lead % 5))
+            self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", near, lead)
+        # the same two records with one earlier note dropped or added give the same verdict
+        for notes in range(0, 12):
+            verdicts = {"REIDENTIFYING_VARIANT_COMBINATION" in self.scan_text("c.html", self.graph_page("biallelic ledger entry", "Q230P and c.1057-2A>G", 1090, 0, notes))}
+            self.assertEqual(verdicts, {False}, notes)
+
+    def test_a_link_inside_one_long_record_is_caught_at_any_distance(self) -> None:
+        filler = "x" * 3000
+        page = self.graph_page("biallelic " + filler + " Q230P " + filler + " c.1057-2A>G", "unrelated", 50)
+        self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("long.html", page))
+        # the same three parts spread over three different records stay unlinked
+        nodes = {"a": {"label": "biallelic"}, "b": {"label": filler + "Q230P"}, "c": {"label": filler + "c.1057-2A>G"}}
+        spread = '<script id="graph-data" type="application/json">' + json.dumps({"nodes": nodes, "edges": []}, separators=(",", ":")) + "</script>\n"
+        self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("spread.html", spread))
+
+    def test_a_graph_that_does_not_parse_keeps_the_fixed_windows(self) -> None:
+        self.assertIsNone(GATE.graph_records("<p>no graph</p>"))
+        self.assertIsNone(GATE.graph_records('<script id="graph-data" type="application/json">{"nodes":{"a":</script>'))
+        self.assertIsNone(GATE.graph_records('<script id="graph-data" type="application/json">[1,2]</script>'))
+        good = '<script id="graph-data" type="application/json">{"nodes":{"a":{"k":1},"b":{"k":2}},"edges":[[1,2]]}</script>'
+        self.assertEqual(len(GATE.graph_records(good)), 3)
+        broken = self.graph_page("biallelic", "Q230P c.1057-2A>G", 50).replace('"edges"', '"edges" 7')
+        self.assertIsNone(GATE.graph_records(broken))
+        self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("broken.html", broken))      # near, still caught by the windows
+        filler = " lorem ipsum" * 400
+        self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("far.html", "<x>biallelic" + filler + " Q230P" + filler + " c.1057-2A>G"))
+
+    def test_a_long_paragraph_without_a_graph_catches_what_lies_within_700_characters_and_nothing_between_701_and_1400(self) -> None:
+        for lead in range(0, 1500, 211):
+            text = "z" * lead + " biallelic " + "y" * 200 + " Q230P and c.1057-2A>G " + "w" * 3000
+            self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("n.html", text), lead)
+            wide = "z" * lead + " biallelic " + "y" * 1000 + " Q230P and c.1057-2A>G " + "w" * 3000
+            self.assertNotIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("w.html", wide), lead)
+        short = " biallelic " + "y" * 1000 + " Q230P and c.1057-2A>G \n"          # a short paragraph is still judged whole
+        self.assertIn("REIDENTIFYING_VARIANT_COMBINATION", self.scan_text("s.html", short))
 
     def test_added_suffixes_do_not_widen_the_link_or_corpus_checks(self) -> None:
         root = self.make_repo()
@@ -1138,6 +1619,43 @@ class ConcentrationCheckTests(unittest.TestCase):
         (root / GATE.ANALYSES_RENDERER).write_text("def render(dr, pdf_reports):\n    raise ValueError\n", encoding="utf-8")
         self.assertEqual(self.found(root), [("REVIEW", "CONCENTRATION_CHECK_INCOMPLETE", register, 0)])
         self.assertEqual(list(root.rglob("*.pyc")), [])
+
+
+class DrugExposureFigureTests(unittest.TestCase):
+    """2026-12-17 (ADV, DRUG-EXPOSURE-FIGURES): a dose, a regimen or a drug plasma/brain level on a generated page is listed for review;
+    in-vitro potency, assay conditions, endogenous values and typographically quoted source text are not."""
+
+    DATA = "disease-models/wwox/research/drug_repurposing"
+
+    def test_the_strings_removed_by_the_cleanup_are_found(self) -> None:
+        for text in ("Total plasma 17 to 106 uM at about 50 mg/kg/day and free brain 0.2 to 1 uM",
+                     "US prescription label: peak plasma 218 ug/mL (about 1.3 mM)", "titrate to serum lithium 0.8 to 1.2 mEq/L",
+                     "a total plasma Cmax of 44.0 ng/mL in the neonatal mouse", "the plasma peak was about 300 micromolar at 5 minutes",
+                     "against a labelled human plasma range of about 280 to 700 uM", "at the single 10 mg/kg i.v. dose reported",
+                     "the printed dose of 100 mg/kg i.p. is flagged", "a dose of 5 mg per day", "20 mg twice daily", "30 mg intravenously"):
+            with self.subTest(text=text):
+                self.assertTrue(GATE.drug_exposure_hits(text), text)
+
+    def test_potency_assay_endogenous_and_quoted_text_are_left_out(self) -> None:
+        for text in ("persistent-current IC50 about 0.6 mM in stably transfected cells", "at the labelled peak plasma level (figure not repeated here) the "
+                     "in-vitro HDAC1/2/8 IC50s (64-93 uM) are exceeded", "the lactate range of 2.4 to 3.3 mmol/L in one individual",
+                     "Homocysteine fell by about half (mean 345 to 179 micromolar)", "no detergent named, 5 percent DMSO", "oocytes, -40 mV, 100 uM glutamate plus 50 uM glycine",
+                     "mice of 24 to 30 grams", "a review puts LDH-effective concentrations at 42 to 500 uM, above total plasma levels at effective doses",
+                     "the label says “plasma 17 to 106 uM at 50 mg/kg/day” and nothing else", "the dose is not repeated here", "ten patients"):
+            with self.subTest(text=text):
+                self.assertEqual(GATE.drug_exposure_hits(text), [], text)
+
+    def test_the_generated_pages_are_listed_for_review_only(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            page, other = root / self.DATA / "view/index.en.html", root / self.DATA / "dossier.md"
+            page.parent.mkdir(parents=True)
+            page.write_text("<p>ok</p>\n<p>at 10 mg/kg i.v. in mice, plasma 5 uM</p>\n", encoding="utf-8")
+            other.write_text("10 mg/kg stays in a research record.\n", encoding="utf-8")
+            findings: list = []
+            GATE.scan_public_concentrations(root, findings)
+            found = [(f.severity, f.code, f.path, f.line) for f in findings if f.code == "DRUG_DOSE_OR_LEVEL_FIGURE"]
+            self.assertEqual(found, [("REVIEW", "DRUG_DOSE_OR_LEVEL_FIGURE", self.DATA + "/view/index.en.html", 2)])
 
 
 class UnpublishableExemptionTests(unittest.TestCase):

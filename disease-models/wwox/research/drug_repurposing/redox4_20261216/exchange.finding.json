@@ -1,0 +1,21 @@
+{
+  "id": "redox4-exchange",
+  "source": "README.md",
+  "source_blob": "9eb4f1e8ff908042281fdb6248cd06d9ab90e2ee",
+  "line": 9,
+  "topics": [
+    "Glutathione",
+    "Astrocytes",
+    "Glutamate"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "context": "xCT deletion in mice outside WWOX.",
+  "endpoint": "Hippocampal glutathione and extracellular glutamate.",
+  "finding": "Hippocampal glutathione was maintained while extracellular glutamate was lower in mice lacking xCT.",
+  "limits": "Compensation is a rival explanation for a lower Slc7a11 signal in WWOX. A knockout in a different model cannot determine the direction of a drug effect in WOREE.",
+  "pmid": "21490221"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "wwox-pde4b-pooled-sensitivity",
+ "topics": [
+  "Microglia",
+  "Neuroinflammation",
+  "PDE4B"
+ ],
+ "related": [
+  "compound:ibudilast",
+  "compound:amlexanox",
+  "compound:roflumilast"
+ ],
+ "classification": "DATA",
+ "context": "GSE158684, juvenile mouse hippocampus, neuronal Wwox deletion. One pooled nuclear library per condition. This reuses the ibudilast observations.",
+ "endpoint": "Pde4b nuclear RNA per million UMIs by assigned cell class under alternate definitions and depth weighting.",
+ "finding": "GSE158684 PDE4B sensitivity across cell classes. Pde4b RNA was higher in the knockout microglial pool across seven readings, lower in the astrocyte pool across four. The amlexanox, ibudilast and roflumilast links are for comparison only.",
+ "limits": "One pool per arm; repeated readings are not replicates. Strict microglial subset 3 and 13 UMI; without Olig2/Sox10-positive nuclei 68 falls to 42 UMI. Matching excitatory nuclei on proxy detectability removes the apparent excitatory rise (362.5 to 400.3 becomes 391.8 to 386.0 per million); strict astrocyte raw contrast flat. No drug response, target activity, cAMP direction or efficacy. The macrophage study is not the source of these counts.",
+ "source": "glial_feedback_and_disposition_20261127.md",
+ "source_blob": "61e70b0b339ad52e6b6c4f28c24870c6aa724553",
+ "line": 46,
+ "reading_depth": "dataset_only",
+ "evidence_sets": [
+  "gse158684-syn1-p17-hippocampus"
+ ]
+}

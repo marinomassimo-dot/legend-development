@@ -1,0 +1,21 @@
+{
+  "id": "astro-nac-gain",
+  "source": "README.md",
+  "source_blob": "f77de0896f5a00ef2b1aa19fa773ec0a18ad3a52",
+  "line": 30,
+  "topics": [
+    "Slc7a11",
+    "Glutamate",
+    "Synaptic transmission"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "context": "Mouse hippocampus, loss of xCT.",
+  "endpoint": "CA1 AMPA receptors and CA3 to CA1 synaptic transmission.",
+  "finding": "Greater postsynaptic AMPA receptor abundance and stronger synaptic transmission in the absence of xCT.",
+  "limits": "Genetic loss is distinct from NAC exposure or lower nuclear RNA. Cannot attribute a WWOX neocortical phenotype to hippocampal xCT.",
+  "pmid": "25429150"
+}

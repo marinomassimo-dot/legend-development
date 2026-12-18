@@ -1,6 +1,8 @@
 """Render the public compound analysis index from the published decision registers."""
 
+import csv
 from html import escape
+import math
 from pathlib import Path
 import re
 
@@ -10,6 +12,9 @@ DATA_PATH = "disease-models/wwox/research/drug_repurposing/"
 PDF_LABEL_NOTES = {"baricitinib": "earlier version of the report, 28 November 2026"}
 LINK = re.compile(r"\[([^\]\n]+)\]\(([^)\s]+)\)")
 DOSSIER = re.compile(r"(?:continuous_compounds/)?[a-z0-9_-]+/[a-zA-Z0-9_.-]+\.md")
+# 2026-12-15 (HE, ADV request after Pages runs #755/#756): the "RNA in context" detail links one file two levels down. Exactly that shape is accepted by the shareable audit,
+# apart from DOSSIER (which also decides which register paths become links): a dated screen folder, one `extensionNN` folder, README.md, nothing else.
+RNA_CONTEXT_LINK = re.compile(r"arc_egr1_screen_[0-9]{8}/extension[0-9]+/README\.md")
 RUNTIME_LABEL = re.compile(r"\b(?:(?:SCI(?:ENCE)?[ _-]+)?CODEX(?:[ _-]+STRATEGY)?|CLAUDE(?:[ _-]+CODE)?)\b", re.I)
 # A kept research role: "retain as a ... probe", or a clause that begins with Retain or Keep, or "stays a ... comparator". A clause start excludes a result sentence such as "8/10 slices retained a response".
 RETAINED_COMPARISON = re.compile(r"\bretain(?:ed)?\s+(?:as|for)\s+[^.!?]{0,65}\b(?:probe|comparator|comparison)\b"
@@ -288,6 +293,11 @@ def render_card(slug: str, card: dict, label: str, pdf_reports: set[str]) -> str
     new_text = any(s not in shown for s in re.split(r"(?<=[.!?])\s+(?=[A-Z])", card["result"]) if s)
     summary = card["result"] if (card.get("why") or reopen) and new_text else ""
     details = f'<p>{escape(summary)}</p>' if summary else ""
+    if card.get("cortical_rna"):
+        details += cortical_rna_detail(card["cortical_rna"])
+    if observation := card.get("rna_context"):
+        details += (f'<p><strong>RNA in context</strong> · {escape(observation["finding"])} '
+                    f'<a href="{REPOSITORY}{DATA_PATH}{RNA_SCREEN}/extension13/README.md">Models, controls and limits</a></p>')
     if next_step and card["question"] and card["question"] != next_step:
         details += f'<p><strong>Research question</strong> {escape(card["question"])}</p>'
     if links:
@@ -330,6 +340,93 @@ def pending_card(label: str, item: dict) -> dict:
                 next_step=next_step, question="", row=item.get("item_id") or "", group="pending", links={})
 
 
+RNA_SCREEN = "arc_egr1_screen_20261214"
+RNA_FIELDS = ("ARC", "EGR1", "NPTX2", "glycolysis", "respiration", "synapse", "other_IEG", "ISR", "heat")
+# Reviewed form-to-card links only. Keep the actual tested form on each record.
+RNA_FORMS = {"clemastine_fumarate": "clemastine", **{
+    name + "_hcl": name for name in ("guanfacine", "memantine", "metformin", "pioglitazone", "riluzole", "terazosin", "verapamil")
+}}
+
+
+def cortical_rna_profiles(dr: Path) -> dict:
+    """Measured perturbations in non-WWOX mouse cultures. No functional or ranking inference."""
+    path = dr / RNA_SCREEN / "profiles.tsv"
+    if not path.is_file():
+        return {}
+    profiles = {}
+    seen = set()
+    with path.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            form = public_slug(row["compound"])
+            slug = RNA_FORMS.get(form, form)
+            gsm = row["gsm"]
+            changes = {name: float(row[name]) for name in RNA_FIELDS}
+            dose = float(row["nominal_uM"])
+            if (not slug or slug in profiles or gsm in seen or not re.fullmatch(r"GSM[0-9]+", gsm)
+                    or not 0 < dose < math.inf or not all(map(math.isfinite, changes.values()))):
+                raise ValueError(f"Check cortical RNA profile for {slug} at {gsm}")
+            seen.add(gsm)
+            profiles[slug] = dict(form=row["compound"], gsm=gsm, nominal_uM=dose, delta=changes,
+                                  guarded=row["guarded"] == "1", selective=row["selective"] == "1",
+                                  robust=row["robust_selective"] == "1", functional_recovery=None,
+                                  robust_floor=row["robust_floor_selective"] == "1",
+                                  omit_selective=int(row["omit_selective"]), flags=row["flags"])
+    # Post-treatment neighbours can share real biology. They never replace vehicle estimates.
+    followup = path.with_name("followup.tsv")
+    if followup.is_file():
+        by_gsm = {profile["gsm"]: profile for profile in profiles.values()}
+        with followup.open(encoding="utf-8", newline="") as stream:
+            for row in csv.DictReader(stream, delimiter="\t"):
+                record = by_gsm[row["gsm"]]
+                size = int(row["n"])
+                contrasts = record.setdefault("active_comparisons", {})
+                if (record["form"] != row["compound"] or size not in (3, 5, 10)
+                        or size in contrasts or row["selective_floor"] not in ("0", "1")):
+                    raise ValueError(f"Check cortical comparison at {record['gsm']}")
+                contrasts[size] = row["selective_floor"] == "1"
+    return profiles
+
+
+def cortical_rna_detail(profile: dict) -> str:
+    """Keep the result and its transfer limit together in the evidence drawer."""
+    values = profile["delta"]
+    changes = ", ".join(f"{key} {values[key]:+.2f}" for key in ("ARC", "EGR1", "NPTX2"))
+    if profile["robust"]:
+        status = "The RNA pattern survived the reference checks."
+    elif profile["robust_floor"]:
+        status = "Only the one-sided check held. NPTX2 could rise further."
+    elif profile["selective"]:
+        status = "The pattern depended on the reference. Its variation exceeded the NPTX2 stability band."
+    elif profile["guarded"]:
+        status = "The broad filter passed, but the selective RNA criterion failed."
+    else:
+        status = "The joint RNA criterion failed in this exposure."
+    comparisons = profile.get("active_comparisons", {})
+    if len(comparisons) == 3 and not any(comparisons.values()):
+        status += " The selective pattern did not hold against other drugs with similar RNA profiles."
+    # 2026-12-15 (ADV, concentration series): the screen's nominal concentration and exposure time are NOT printed on a card; they stay in the deposit tables of the screen folder.
+    # The Codex-loop generator must not add them back: the shareable text carries no concentration of any drug (gate CONCENTRATION_FIGURE).
+    return (f'<p><strong>Mouse cortical RNA</strong> · {escape(profile["form"])}. {changes} in log2(1 + CPM) versus the median of nine vehicles. '
+            f'{status} One library in a culture without WWOX loss. Energy, firing and functional rescue were unmeasured. '
+            f'<a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc={profile["gsm"]}">{profile["gsm"]}</a> · '
+            f'<a href="{REPOSITORY}{DATA_PATH}{RNA_SCREEN}/README.md">RNA screen and limitations</a></p>')
+
+
+def contextual_rna_notes(dr: Path) -> dict:
+    """Keep distinct exposures and partial observations outside the cortical scoring fields."""
+    path = dr / RNA_SCREEN / "extension13" / "notes.tsv"
+    if not path.is_file():
+        return {}
+    notes = {}
+    with path.open(encoding="utf-8", newline="") as stream:
+        for record in csv.DictReader(stream, delimiter="\t"):
+            key = record["slug"]
+            if not key or key in notes or not record["coverage"] or not record["finding"]:
+                raise ValueError(f"Check RNA context at {key}")
+            notes[key] = record
+    return notes
+
+
 def load_cards(dr: Path, public_compounds=()) -> dict:
     cards = cycle_cards(dr)
     for slug, card in programme_cards(dr).items():
@@ -346,6 +443,12 @@ def load_cards(dr: Path, public_compounds=()) -> dict:
             if not slug or slug in cards:
                 continue
             cards[slug] = pending_card(label, item)
+    for slug, profile in cortical_rna_profiles(dr).items():
+        if slug in cards:
+            cards[slug]["cortical_rna"] = profile
+    for slug, observation in contextual_rna_notes(dr).items():
+        if slug in cards:
+            cards[slug]["rna_context"] = observation
     return cards
 
 

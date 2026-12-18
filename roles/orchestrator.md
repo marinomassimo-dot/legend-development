@@ -219,6 +219,8 @@ actor that enforces it on others.
 
 ## Dispatch obligations — what this actor owes a reading lot before anyone reads
 
+For WWOX comparison and handoff route the task through [Choose the lookup](../framework/manuals/scientific_graph.md#choose-the-lookup).
+
 > Added 2026-09-10. The 2026-09-09 retrospective § 4.5 records two defects that were the
 > orchestrator's and were multiplied by three actors: a **false acquisition hint** carried into a
 > task contract as fact (`pmcid: null` for a paper that had a PMC deposit) under a brief that told

@@ -59,6 +59,13 @@ def strings(node):
 
 def main() -> int:
     ledger = (ROOT / "disease-models" / "wwox" / "registries" / "fulltext_read_receipts.jsonl").read_text(encoding="utf-8")
+    DEPTH = {}
+    for _l in ledger.splitlines():
+        try:
+            _e = json.loads(_l)
+            DEPTH[_e["event_id"]] = _e.get("evidence_depth")
+        except (ValueError, KeyError):
+            pass
     problems = []
     packets = sorted(HERE.glob("*.packet.json"))
     for path in packets:
@@ -102,6 +109,13 @@ def main() -> int:
             for rid in RECEIPT.findall(text):
                 if rid not in ledger:
                     problems.append(f"{name}: receipt {rid} not found in the ledger")
+        # ATLAS-REVIEW 2026-12-17 (SCI Finding 2): a row labelled complete_fulltext_read must cite at least one ledger event that is itself complete.
+        # The label describes the paper; the receipt is the event a reader follows. Four rows named a captions-only re-read.
+        for row in list(packet.get("disease_assertions", [])) + list(packet.get("drug_assertions", [])):
+            if row.get("reading_depth") == "complete_fulltext_read" and row.get("receipt"):
+                cited = RECEIPT.findall(str(row["receipt"]))
+                if cited and not any(DEPTH.get(rid) == "complete_fulltext_read" for rid in cited):
+                    problems.append(f"{name}: {row.get('id')} is labelled complete_fulltext_read but cites no complete ledger event ({', '.join(cited)})")
         for row in packet["drug_assertions"]:
             if NW_MISSING(row, packet):
                 problems.append(f"{name}: {row['id']} lacks the NOT WWOX EVIDENCE label")

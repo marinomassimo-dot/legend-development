@@ -27,6 +27,7 @@ const navigatorMap = (() => {
     [
       'Studies and passages',
       [
+        'classified finding',
         'source locator',
         'paper evidence',
         'paper_registry',
@@ -43,7 +44,10 @@ const navigatorMap = (() => {
         'research need',
         'research strand',
         'investigation',
+        'research topic',
+        'portfolio source',
         'research portfolio',
+        'reviewed correction',
         'discovery_ledger',
         'dismissal_ledger',
         'esperimento',
@@ -865,6 +869,7 @@ const navigatorMap = (() => {
     target: 'Target',
     model: 'Model or context',
     endpoint: 'Outcome',
+    provenance: 'Attribution, version or input',
   };
   function renderLateral(box, nearby) {
     const panel = make('details', '');
@@ -875,7 +880,7 @@ const navigatorMap = (() => {
     };
     panel.append(make('summary', 'Find related mentions'));
     const form = make('form', '');
-    const label = make('label', 'Target, model, or outcome');
+    const label = make('label', 'Find related records');
     label.htmlFor = 'nv-lateral-term';
     const input = document.createElement('input');
     input.type = 'search';
@@ -909,6 +914,7 @@ const navigatorMap = (() => {
           target: String(d.target_id || ''),
           model: d.context ? JSON.stringify(d.context) : '',
           endpoint: String(d.endpoint || ''),
+          provenance: [d.attribution, d.version, ...(d.evidence_sets || [])].filter(Boolean).join(' '),
         };
         const fields = Object.keys(texts).filter(
           (key) =>
@@ -991,6 +997,12 @@ const navigatorMap = (() => {
     if (effect(id)) box.append(make('p', effect(id) + ' · ' + (d.endpoint || n.label)));
     if (d.epistemic_status || d.evidence_scope)
       box.append(make('p', [d.epistemic_status, d.evidence_scope].filter(Boolean).join(' · ')));
+    if (n.kind === 'intervention card') {
+      box.append(make('p', [d.directional_summary, d.assessment].filter(Boolean).join(' · ')));
+      for (const limit of d.limits || []) box.append(make('p', limit));
+    }
+    if (d.attribution || d.version || d.evidence_sets)
+      box.append(make('p', [d.attribution, d.version, ...(d.evidence_sets || [])].filter(Boolean).join(' · ')));
     box.append(sourceLink(n));
   }
   function renderSide() {

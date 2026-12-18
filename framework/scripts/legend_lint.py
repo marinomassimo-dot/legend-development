@@ -688,6 +688,65 @@ def _check_evidence_availability(findings, repo_root):
         "on any reading (per PMID: session_self_eval.py or evidence_presence.py)"))
 
 
+CARD_ROOT = "disease-models/wwox/research/drug_repurposing"
+RECEIPT_ID = re.compile(r"FTR-[0-9A-Za-z-]+")
+
+
+def card_receipt_depth_gaps(repo_root):
+    """Card assertions labelled `complete_fulltext_read` none of whose cited receipts is a complete event in the ledger (2026-12-17, SCI ATLAS-REVIEW finding 2).
+
+    Returns [(card path, assertion id, receipt field)]. The receipt field is free text ("FTR-..-02 (body); FTR-..-03 (figures)"), so every `FTR-` id in it is looked up; one complete event among
+    them is enough, an id absent from the ledger counts as not complete. Nothing is written; no ledger is touched."""
+    root = Path(repo_root)
+    ledger = root / RECEIPT_LEDGER
+    cards = sorted((root / CARD_ROOT).rglob("*.card.json")) if (root / CARD_ROOT).is_dir() else []
+    if not ledger.is_file() or not cards:
+        return []
+    depth = {}
+    for line in ledger.read_text(encoding="utf-8").splitlines():
+        try:
+            event = json.loads(line)
+        except ValueError:
+            continue
+        if isinstance(event, dict) and event.get("event_id"):
+            depth[event["event_id"]] = event.get("evidence_depth")
+    gaps = []
+
+    def walk(node, path):
+        if isinstance(node, dict):
+            if {"receipt", "reading_depth", "id"} <= node.keys() and node["reading_depth"] == "complete_fulltext_read":
+                cited = RECEIPT_ID.findall(str(node["receipt"]))
+                if not any(depth.get(item) == "complete_fulltext_read" for item in cited):
+                    gaps.append((path, str(node["id"]), str(node["receipt"])))
+            for value in node.values():
+                walk(value, path)
+        elif isinstance(node, list):
+            for value in node:
+                walk(value, path)
+
+    for card in cards:
+        try:
+            walk(json.loads(card.read_text(encoding="utf-8")), str(card.relative_to(root)))
+        except (OSError, ValueError):
+            continue
+    return gaps
+
+
+def _check_card_receipt_depth(findings, repo_root):
+    """A failure (2026-12-17, switched from a warning after IT's relinking, 435884733, left the list empty): an assertion labelled complete_fulltext_read whose cited receipts are all partial blocks BATCH_COMMIT, like other receipt-ledger defects; it does not block landing."""
+    try:
+        gaps = card_receipt_depth_gaps(repo_root)
+    except Exception as error:                           # noqa: BLE001 - reported, not raised
+        findings.append(Finding("INFO", "CARD_RECEIPT_DEPTH_UNCHECKED", f"the card receipt-depth check could not run: {type(error).__name__}: {error}"))
+        return
+    if gaps:
+        ids = sorted({assertion for _, assertion, _ in gaps})
+        findings.append(Finding(
+            "BLOCK_BATCH_COMMIT", "CARD_RECEIPT_DEPTH",
+            f"{len(ids)} assertion(s) labelled complete_fulltext_read cite no complete receipt in the ledger: " + ", ".join(ids)
+            + " (" + "; ".join(f"{path.rsplit('/', 1)[-1]}:{assertion} -> {receipt}" for path, assertion, receipt in gaps) + ")"))
+
+
 def _check_locator_propagation(findings, repo_root):
     """Corrections that have not reached the persisted locator they retire (P5, 2026-09-14).
 
@@ -933,6 +992,7 @@ def lint(repo_root):
         _check_fulltext_receipts(findings, repo_root)
         _check_evidence_availability(findings, repo_root)
         _check_locator_propagation(findings, repo_root)
+        _check_card_receipt_depth(findings, repo_root)
         _check_sync_epochs(findings, repo_root)
         if not any(item.severity == "BLOCK_SYSTEM" for item in findings):
             _check_session_self_evaluation(findings, repo_root)

@@ -1,0 +1,14 @@
+exposure	accession	context	form	unit	control_n	treated_n	control	treated
+pravastatin	GSE111945	F cortical neurospheres	free	author_expression	3	3	F51,F71,F81	F53,F73,F83
+pravastatin	GSE111945	M cortical neurospheres	free	author_expression	3	3	M31,M41,M61	M33,M43,M63
+xanthohumol	GSE174820	sham hippocampus	free	TPM	3	4	TPM (sham_1),TPM (sham_2),TPM (sham_3)	TPM (sham_xmo_1),TPM (sham_xmo_2),TPM (sham_xmo_3),TPM (sham_xmo_4)
+xanthohumol	GSE174820	OVX hippocampus	free	TPM	4	4	TPM (OVX_1),TPM (OVX_2),TPM (OVX_3),TPM (OVX_4)	TPM (OVX_Xmo_1),TPM (OVX_Xmo_2),TPM (OVX_Xmo_3),TPM (OVX_Xmo_4)
+withaferin A	GSE84156	DIO hypothalamus	free	RMA_log2	4	4	GSM2228303,GSM2228304,GSM2228305,GSM2228306	GSM2228311,GSM2228312,GSM2228313,GSM2228314
+pioglitazone	GSE208530	Wild-type Cortex	free	CPM	2	2	CORWT_V1,CORWT_V2	CORWT_P1,CORWT_P2
+pioglitazone	GSE208530	Ndufs4-knockout Cortex	free	CPM	2	2	CORKO_V1,CORKO_V2	CORKO_P1,CORKO_P2
+pioglitazone	GSE208530	Wild-type Hippocampus	free	CPM	2	2	HIPWT_V1,HIPWT_V2	HIPWT_P1,HIPWT_P2
+pioglitazone	GSE208530	Ndufs4-knockout Hippocampus	free	CPM	2	2	HIPKO_V1,HIPKO_V2	HIPKO_P1,HIPKO_P2
+pioglitazone	GSE208530	Wild-type Medulla	free	CPM	4	4	MEWT_V,WTME_V1,WT_ME_V_9_18_LCG6369,WT_ME_V_LCG6365	MEWT_P,WTME_P1,WT_ME_P_9_18_LCG6370,WT_ME_P_LCG6366
+pioglitazone	GSE208530	Ndufs4-knockout Medulla	free	CPM	5	5	KOME_V1,MEKO_V,KO_ME_V_LCG6367,KO_V_LCG6363,S16_31_LCG6375	KOME_P1,MEKO_P,KO_ME_P_LCG6368,KO_P_LCG6364,S16_30_LCG6376
+parthenolide	GSE355443	TBI cortex	PTLCDs	CPM	6	6	TBI-1.Count,TBI-2.Count,TBI-3.Count,TBI-4.Count,TBI-5.Count,TBI-6.Count	PTLCDs-1.Count,PTLCDs-2.Count,PTLCDs-3.Count,PTLCDs-4.Count,PTLCDs-5.Count,PTLCDs-6.Count
+disulfiram	GSE244966	TBI brain	C-beta-LG/DSF	FPKM	3	3	T1_FPKM,T2_FPKM,T4_FPKM	C2_FPKM,C3_FPKM,C5_FPKM

@@ -1,0 +1,721 @@
+definition	class	gene	share_in_class	median_ibaq_in_class
+M-cult	NEURON	Tubb2b	0.610	5969300000
+M-cult	NEURON	Crmp1	0.739	3799000000
+M-cult	NEURON	Gpm6a	0.933	3747800000
+M-cult	NEURON	Dpysl3	0.684	3419900000
+M-cult	NEURON	Tubb3	0.926	3146300000
+M-cult	NEURON	Ncam1	0.730	2927200000
+M-cult	NEURON	Dpysl5	0.804	2595900000
+M-cult	NEURON	Atp1a3	0.921	1723600000
+M-cult	NEURON	Stxbp1	0.658	1688000000
+M-cult	NEURON	Camk2b	0.807	1660300000
+M-cult	NEURON	Stx1b	0.846	1383000000
+M-cult	NEURON	Dclk1	0.912	1356200000
+M-cult	NEURON	Syp	0.976	1351300000
+M-cult	NEURON	Acot7	0.650	1210400000
+M-cult	NEURON	Thy1	0.797	1192700000
+M-cult	NEURON	Cnrip1	0.723	1169000000
+M-cult	NEURON	Cd200	0.908	1082900000
+M-cult	NEURON	Dbn1	0.727	1053700000
+M-cult	NEURON	Pcp4	0.983	1001000000
+M-cult	NEURON	Cxadr	0.940	997570000
+M-cult	NEURON	Bdh1	0.889	933220000
+M-cult	NEURON	Stx1a	0.993	880310000
+M-cult	NEURON	Prkar2b	0.844	880290000
+M-cult	NEURON	Dcx	0.955	815170000
+M-cult	NEURON	Slc25a22	0.712	803240000
+M-cult	NEURON	Snap25	0.990	787370000
+M-cult	NEURON	Scamp5	0.641	782050000
+M-cult	NEURON	Arpc1a	0.644	743530000
+M-cult	NEURON	Casp3	0.679	704210000
+M-cult	NEURON	Pafah1b3	0.709	687960000
+M-cult	NEURON	Snap91	0.827	668790000
+M-cult	NEURON	Dnm1	0.695	642540000
+M-cult	NEURON	Ppp3r1	0.617	618780000
+M-cult	NEURON	Rab3a	0.691	612240000
+M-cult	NEURON	Syt1	0.993	610540000
+M-cult	NEURON	Napb	0.988	609870000
+M-cult	NEURON	Kif5c	0.662	607860000
+M-cult	NEURON	Vsnl1	0.978	605680000
+M-cult	NEURON	Snca	0.928	573140000
+M-cult	NEURON	Mapt	0.642	571050000
+M-cult	NEURON	Gdap1	0.893	544370000
+M-cult	NEURON	Mrpl13	0.741	544350000
+M-cult	NEURON	Rab3d	0.751	539240000
+M-cult	NEURON	Camkv	0.999	535110000
+M-cult	NEURON	Nipsnap1	0.673	504190000
+M-cult	NEURON	Gpm6b	0.803	498020000
+M-cult	NEURON	Syn1	0.964	484940000
+M-cult	NEURON	Ly6h	0.931	482780000
+M-cult	NEURON	Fam49a	0.780	479170000
+M-cult	NEURON	Syngr3	0.990	454390000
+M-cult	NEURON	Alg2	0.606	450370000
+M-cult	NEURON	Rac3	1.000	438700000
+M-cult	NEURON	Stmn2	0.602	423430000
+M-cult	NEURON	Opcml	0.648	420470000
+M-cult	NEURON	Sncb	1.000	414620000
+M-cult	NEURON	Elavl4	0.647	409230000
+M-cult	NEURON	Amph	0.930	400280000
+M-cult	NEURON	Edil3	0.869	393920000
+M-cult	NEURON	Gnai1	0.842	384450000
+M-cult	NEURON	Gdap1l1	0.897	358580000
+M-cult	ASTRO	Vim	0.664	50702000000
+M-cult	ASTRO	Gstm1	0.821	18780000000
+M-cult	ASTRO	Gfap	0.867	11397000000
+M-cult	ASTRO	Prdx6	0.760	9464600000
+M-cult	ASTRO	Hmgn2	0.632	6377000000
+M-cult	ASTRO	Cald1	0.904	6130000000
+M-cult	ASTRO	Cnn3	0.862	4641400000
+M-cult	ASTRO	Hmga1	0.710	4507200000
+M-cult	ASTRO	Tpm1	0.850	3848600000
+M-cult	ASTRO	Tagln	0.777	3656000000
+M-cult	ASTRO	Mt1	0.858	3418000000
+M-cult	ASTRO	Ddah1	0.773	3389700000
+M-cult	ASTRO	Lmna	0.637	3036300000
+M-cult	ASTRO	Mt3	0.915	2981000000
+M-cult	ASTRO	Myh10	0.679	2848000000
+M-cult	ASTRO	Phgdh	0.609	2700800000
+M-cult	ASTRO	Rbp1	0.891	2512500000
+M-cult	ASTRO	Slc1a3	0.881	2320000000
+M-cult	ASTRO	Dhrs1	0.658	2318700000
+M-cult	ASTRO	Actn1	0.659	2301300000
+M-cult	ASTRO	Dcun1d5	0.819	2271800000
+M-cult	ASTRO	Aldoc	0.612	2202300000
+M-cult	ASTRO	Mt2	0.893	2168000000
+M-cult	ASTRO	Fhl1	0.748	2067000000
+M-cult	ASTRO	Tppp3	0.950	1947300000
+M-cult	ASTRO	Ephx1	0.714	1899200000
+M-cult	ASTRO	Crip2	0.640	1855500000
+M-cult	ASTRO	Lin7c	0.635	1774700000
+M-cult	ASTRO	Flnb	0.796	1656400000
+M-cult	ASTRO	Acot1	0.841	1576800000
+M-cult	ASTRO	Gsta4	0.878	1538300000
+M-cult	ASTRO	Map4	0.625	1483400000
+M-cult	ASTRO	Bsg	0.735	1363400000
+M-cult	ASTRO	Slc16a1	0.783	1354300000
+M-cult	ASTRO	Vcl	0.692	1351600000
+M-cult	ASTRO	Pdlim4	0.734	1344900000
+M-cult	ASTRO	Cnn1	0.921	1285500000
+M-cult	ASTRO	Ak3	0.678	1226900000
+M-cult	ASTRO	Sfxn5	0.853	1161500000
+M-cult	ASTRO	Pdlim5	0.684	1147200000
+M-cult	ASTRO	Glipr2	0.858	1065900000
+M-cult	ASTRO	Mgst1	0.686	1002700000
+M-cult	ASTRO	Fxyd1	0.953	999060000
+M-cult	ASTRO	Pfkp	0.673	869490000
+M-cult	ASTRO	Acsf2	0.771	819320000
+M-cult	ASTRO	Cryab	0.940	796920000
+M-cult	ASTRO	Nes	0.643	792030000
+M-cult	ASTRO	Sorbs2	0.962	777540000
+M-cult	ASTRO	Atp1b2	0.724	772560000
+M-cult	ASTRO	Slc25a18	0.938	761060000
+M-cult	ASTRO	Chchd10	0.973	759560000
+M-cult	ASTRO	Maoa	0.754	716300000
+M-cult	ASTRO	Akap12	0.665	697040000
+M-cult	ASTRO	Hspa2	0.751	665290000
+M-cult	ASTRO	Cyb5r1	0.719	654540000
+M-cult	ASTRO	Nebl	0.889	644580000
+M-cult	ASTRO	Cav1	0.773	634320000
+M-cult	ASTRO	Epdr1	0.679	623900000
+M-cult	ASTRO	Pdlim1	0.930	604070000
+M-cult	ASTRO	Csrp2	0.863	597700000
+M-cult	OLIGO	Mbp	0.994	15239000000
+M-cult	OLIGO	Plp1	0.996	8002400000
+M-cult	OLIGO	Cnp	0.944	7716700000
+M-cult	OLIGO	Sirt2	0.747	2195700000
+M-cult	OLIGO	Tppp	0.975	1947300000
+M-cult	OLIGO	Tubb4a	0.765	1887200000
+M-cult	OLIGO	Bcas1	0.965	1532700000
+M-cult	OLIGO	Gpd1	0.877	1366300000
+M-cult	OLIGO	Hsd17b7	0.913	1214900000
+M-cult	OLIGO	Phyhipl	0.631	1199500000
+M-cult	OLIGO	Hmgcs1	0.642	934690000
+M-cult	OLIGO	Trp53i11	0.667	581130000
+M-cult	OLIGO	Cldn11	0.989	513390000
+M-cult	OLIGO	Acox1	0.654	459560000
+M-cult	OLIGO	Chd2	0.724	437180000
+M-cult	OLIGO	Slc12a2	0.850	423600000
+M-cult	OLIGO	Stk39	0.816	418250000
+M-cult	OLIGO	Map1a	0.734	330980000
+M-cult	OLIGO	Ptgds	0.877	311550000
+M-cult	OLIGO	Pls1	0.918	291870000
+M-cult	OLIGO	Mog	0.996	288670000
+M-cult	OLIGO	Papss1	0.626	265140000
+M-cult	OLIGO	Nsdhl	0.619	255830000
+M-cult	OLIGO	Xxylt1	0.931	240700000
+M-cult	OLIGO	Enpp6	0.775	231050000
+M-cult	OLIGO	Mag	0.985	228020000
+M-cult	OLIGO	Gng12	0.691	223720000
+M-cult	OLIGO	1810030O07Rik	0.688	210950000
+M-cult	OLIGO	Impad1	0.617	210020000
+M-cult	OLIGO	Lss	0.696	200270000
+M-cult	OLIGO	Nfasc	0.806	197330000
+M-cult	OLIGO	Sox10	0.996	186630000
+M-cult	OLIGO	Scd2	0.779	183670000
+M-cult	OLIGO	Tmem88b	0.993	174080000
+M-cult	OLIGO	Pllp	1.000	169130000
+M-cult	OLIGO	Adamts4	0.977	159470000
+M-cult	OLIGO	Tmeff2	0.937	151260000
+M-cult	OLIGO	Tmem163	0.798	140110000
+M-cult	OLIGO	Epn2	0.668	139670000
+M-cult	OLIGO	Lrrn1	0.640	133950000
+M-cult	OLIGO	Ggct	0.662	121120000
+M-cult	OLIGO	Slc6a6	0.608	120230000
+M-cult	OLIGO	Il1rap	0.898	119040000
+M-cult	OLIGO	Apod	1.000	118510000
+M-cult	OLIGO	5031439G07Rik	0.663	117960000
+M-cult	OLIGO	Pde4b	0.829	117010000
+M-cult	OLIGO	Dhcr24	0.709	111780000
+M-cult	OLIGO	Limch1	0.614	111370000
+M-cult	OLIGO	Brd7	0.763	108960000
+M-cult	OLIGO	Slc9a3r2	0.659	106750000
+M-cult	OLIGO	Mlf2	0.657	100670000
+M-cult	OLIGO	Pacs2	0.713	100250000
+M-cult	OLIGO	Pex5l	0.948	97537000
+M-cult	OLIGO	Rgs3	0.959	97079000
+M-cult	OLIGO	Gab1	0.709	95850000
+M-cult	OLIGO	Gas1	0.618	81198000
+M-cult	OLIGO	Cers1	0.615	80835000
+M-cult	OLIGO	Tnr	0.894	79137000
+M-cult	OLIGO	Nipa1	0.775	78158000
+M-cult	OLIGO	Slc7a6os	0.996	73143000
+M-cult	MICRO	Tmsb4x	0.756	84066000000
+M-cult	MICRO	Prdx1	0.628	22335000000
+M-cult	MICRO	Rplp2	0.607	17935000000
+M-cult	MICRO	Lgals3	0.709	16007000000
+M-cult	MICRO	Cotl1	0.626	11242000000
+M-cult	MICRO	Cstb	0.642	10784000000
+M-cult	MICRO	Sh3bgrl3	0.869	10751000000
+M-cult	MICRO	Ctsb	0.604	9723000000
+M-cult	MICRO	Calr	0.643	9374800000
+M-cult	MICRO	Ctsd	0.811	8956400000
+M-cult	MICRO	Hmox1	0.964	8758200000
+M-cult	MICRO	Pgd	0.763	8209100000
+M-cult	MICRO	Lcp1	0.832	7598700000
+M-cult	MICRO	Rpl19	0.616	7560500000
+M-cult	MICRO	Ftl1	0.689	7497000000
+M-cult	MICRO	Capg	0.751	7441700000
+M-cult	MICRO	Lyz2	0.974	6462900000
+M-cult	MICRO	Hexb	0.833	6215500000
+M-cult	MICRO	Prdx5	0.648	6037800000
+M-cult	MICRO	Atox1	0.861	5861700000
+M-cult	MICRO	Arhgdib	0.769	5725300000
+M-cult	MICRO	Efhd2	0.605	5630300000
+M-cult	MICRO	Rpl35	0.655	5515100000
+M-cult	MICRO	Rpl39	0.733	5365900000
+M-cult	MICRO	Arpc2	0.629	5282000000
+M-cult	MICRO	Psap	0.826	5045900000
+M-cult	MICRO	Npc2	0.669	5035100000
+M-cult	MICRO	Fth1	0.730	4680700000
+M-cult	MICRO	Akr1a1	0.769	4660000000
+M-cult	MICRO	Prdx4	0.833	4656900000
+M-cult	MICRO	Aif1	0.915	4538100000
+M-cult	MICRO	Ssr4	0.718	4425800000
+M-cult	MICRO	Cndp2	0.780	4278200000
+M-cult	MICRO	Arpc5	0.632	4167100000
+M-cult	MICRO	Arpc4	0.685	4003900000
+M-cult	MICRO	Mtpn	0.676	3896600000
+M-cult	MICRO	Arpc1b	0.662	3778600000
+M-cult	MICRO	Capza2	0.629	3542800000
+M-cult	MICRO	Ctsz	0.655	3538800000
+M-cult	MICRO	Clta	0.627	3328800000
+M-cult	MICRO	Aldh2	0.697	3311900000
+M-cult	MICRO	Ctsa	0.799	3263100000
+M-cult	MICRO	Capza1	0.631	3165800000
+M-cult	MICRO	Gusb	0.886	3106100000
+M-cult	MICRO	Blvrb	0.810	3008200000
+M-cult	MICRO	Pnp	0.704	2947400000
+M-cult	MICRO	Ifitm3	0.649	2765300000
+M-cult	MICRO	Rpl9	0.712	2758200000
+M-cult	MICRO	Snx2	0.779	2643500000
+M-cult	MICRO	Fermt3	0.942	2549200000
+M-cult	MICRO	Atp6v0d1	0.690	2545900000
+M-cult	MICRO	Tln1	0.713	2444100000
+M-cult	MICRO	Fcgr2b	0.972	2401400000
+M-cult	MICRO	Rpl12	0.615	2384800000
+M-cult	MICRO	Tbca	0.657	2274700000
+M-cult	MICRO	Pitpna	0.677	2234300000
+M-cult	MICRO	Erp29	0.618	2228100000
+M-cult	MICRO	Hcls1	0.825	2210000000
+M-cult	MICRO	Iqgap1	0.795	2198900000
+M-cult	MICRO	Snx5	0.867	2179700000
+M-CGN	NEURON	Mif	0.693	23120000000
+M-CGN	NEURON	Anp32a	0.601	12203000000
+M-CGN	NEURON	Vamp2	0.690	10240000000
+M-CGN	NEURON	Tuba1a	0.862	6917000000
+M-CGN	NEURON	Snca	0.990	6587300000
+M-CGN	NEURON	Stxbp1	0.957	6140200000
+M-CGN	NEURON	Tubb3	0.905	5966600000
+M-CGN	NEURON	Hmgb2	0.667	5709200000
+M-CGN	NEURON	Matr3	0.752	5239900000
+M-CGN	NEURON	Snap25	0.999	4671300000
+M-CGN	NEURON	Atp5l	0.648	4574800000
+M-CGN	NEURON	Crmp1	0.727	4449400000
+M-CGN	NEURON	Atp1a3	0.965	4424600000
+M-CGN	NEURON	Gpm6a	0.934	4402700000
+M-CGN	NEURON	Syt1	1.000	4257700000
+M-CGN	NEURON	Gap43	0.899	4224400000
+M-CGN	NEURON	Dpysl5	0.825	4179700000
+M-CGN	NEURON	Banf1	0.668	4100000000
+M-CGN	NEURON	Sncb	0.998	3987100000
+M-CGN	NEURON	Fabp3	0.831	3919300000
+M-CGN	NEURON	Stx1b	0.957	3635600000
+M-CGN	NEURON	Ncam1	0.728	3494000000
+M-CGN	NEURON	Rab3a	0.876	3385200000
+M-CGN	NEURON	Mtch2	0.603	3326700000
+M-CGN	NEURON	Dpysl4	0.798	3319400000
+M-CGN	NEURON	Hmgb3	0.850	3212900000
+M-CGN	NEURON	Fxyd6	0.984	3159500000
+M-CGN	NEURON	Vat1l	0.985	2993400000
+M-CGN	NEURON	Gng2	1.000	2797100000
+M-CGN	NEURON	Map1lc3a	0.661	2765200000
+M-CGN	NEURON	Hk1	0.627	2646400000
+M-CGN	NEURON	Atp1b2	0.705	2613200000
+M-CGN	NEURON	Ptbp2	0.922	2555400000
+M-CGN	NEURON	Snap91	0.827	2279600000
+M-CGN	NEURON	Dpp6	0.997	2268500000
+M-CGN	NEURON	Ddah2	0.668	2241300000
+M-CGN	NEURON	Bdh1	0.750	2229500000
+M-CGN	NEURON	Scamp5	0.856	2217600000
+M-CGN	NEURON	Eef1a2	0.987	2174900000
+M-CGN	NEURON	Slc1a2	0.972	2122300000
+M-CGN	NEURON	Dazap1	0.689	2114300000
+M-CGN	NEURON	Arpc1a	0.811	2104700000
+M-CGN	NEURON	Cadps	0.993	2061900000
+M-CGN	NEURON	Psip1	0.695	2005300000
+M-CGN	NEURON	Scrn1	0.606	1983300000
+M-CGN	NEURON	Dnm1	0.741	1969200000
+M-CGN	NEURON	Hnrnpdl	0.663	1916800000
+M-CGN	NEURON	Syn1	0.982	1909800000
+M-CGN	NEURON	Cnrip1	0.745	1814200000
+M-CGN	NEURON	Cadm3	0.984	1807600000
+M-CGN	NEURON	Ppm1h	0.917	1797500000
+M-CGN	NEURON	Spock2	0.993	1788900000
+M-CGN	NEURON	Eno2	0.692	1786700000
+M-CGN	NEURON	Vsnl1	0.997	1753000000
+M-CGN	NEURON	Camk2b	0.746	1669900000
+M-CGN	NEURON	Tfrc	0.629	1617700000
+M-CGN	NEURON	Mapt	0.841	1616400000
+M-CGN	NEURON	Cse1l	0.726	1600600000
+M-CGN	NEURON	Ndrg2	0.615	1532100000
+M-CGN	NEURON	Cd47	0.747	1496100000
+M-CGN	ASTRO	Vim	0.628	64094000000
+M-CGN	ASTRO	Prdx6	0.715	24662000000
+M-CGN	ASTRO	Gfap	0.710	21473000000
+M-CGN	ASTRO	Gstm1	0.659	19685000000
+M-CGN	ASTRO	Tppp3	0.903	7747600000
+M-CGN	ASTRO	Cnn3	0.827	6581000000
+M-CGN	ASTRO	Glo1	0.736	6322400000
+M-CGN	ASTRO	Tagln	0.769	5177700000
+M-CGN	ASTRO	Cald1	0.905	5099100000
+M-CGN	ASTRO	Tpm1	0.842	4328000000
+M-CGN	ASTRO	Hmga1	0.678	4133600000
+M-CGN	ASTRO	Actn1	0.691	4011100000
+M-CGN	ASTRO	Myh10	0.710	3718400000
+M-CGN	ASTRO	Crip2	0.839	3716500000
+M-CGN	ASTRO	Rbp1	0.947	3634600000
+M-CGN	ASTRO	Mt1	0.762	3366500000
+M-CGN	ASTRO	Acot1	0.632	2414800000
+M-CGN	ASTRO	Fhl1	0.709	2400600000
+M-CGN	ASTRO	Ak3	0.627	2334700000
+M-CGN	ASTRO	Nefm	0.623	2195400000
+M-CGN	ASTRO	Flnb	0.836	2184800000
+M-CGN	ASTRO	Sfxn5	0.776	2133100000
+M-CGN	ASTRO	Mt2	0.850	2008800000
+M-CGN	ASTRO	Cnn1	0.930	1872800000
+M-CGN	ASTRO	Pdlim4	0.758	1861300000
+M-CGN	ASTRO	Mt3	0.915	1772100000
+M-CGN	ASTRO	Pdlim5	0.626	1657000000
+M-CGN	ASTRO	Vcl	0.679	1474800000
+M-CGN	ASTRO	Ezr	0.671	1403400000
+M-CGN	ASTRO	Pter	0.835	1383800000
+M-CGN	ASTRO	Ndrg1	0.677	1382600000
+M-CGN	ASTRO	Glipr2	0.874	1377000000
+M-CGN	ASTRO	Nes	0.710	1374500000
+M-CGN	ASTRO	Pdlim1	0.924	1311600000
+M-CGN	ASTRO	Slc16a1	0.770	1246900000
+M-CGN	ASTRO	Maoa	0.671	1226600000
+M-CGN	ASTRO	Slc25a18	0.657	1220000000
+M-CGN	ASTRO	Dcun1d5	0.665	1207100000
+M-CGN	ASTRO	Acsf2	0.708	1133800000
+M-CGN	ASTRO	Slc2a1	0.669	1130600000
+M-CGN	ASTRO	Sorbs2	0.939	1120500000
+M-CGN	ASTRO	Hspa2	0.716	1109100000
+M-CGN	ASTRO	Fxyd1	0.726	992090000
+M-CGN	ASTRO	Cryab	0.964	923410000
+M-CGN	ASTRO	Fn1	0.800	912950000
+M-CGN	ASTRO	Flnc	0.875	860710000
+M-CGN	ASTRO	Ahnak	0.741	856420000
+M-CGN	ASTRO	Ivd	0.617	855510000
+M-CGN	ASTRO	Macrod1	0.813	808220000
+M-CGN	ASTRO	Me2	0.607	785430000
+M-CGN	ASTRO	Hspa4l	0.698	784830000
+M-CGN	ASTRO	Ctnna1	0.700	754230000
+M-CGN	ASTRO	Ctnnb1	0.604	743600000
+M-CGN	ASTRO	Psph	0.783	690970000
+M-CGN	ASTRO	Hspb1	0.862	670650000
+M-CGN	ASTRO	Gmpr	0.687	643060000
+M-CGN	ASTRO	Nebl	0.768	636020000
+M-CGN	ASTRO	Csrp2	0.931	598860000
+M-CGN	ASTRO	Cnn2	0.709	590090000
+M-CGN	ASTRO	Mpp6	0.721	562170000
+M-CGN	OLIGO	Fabp5	0.628	27014000000
+M-CGN	OLIGO	Mbp	0.997	22132000000
+M-CGN	OLIGO	Plp1	0.992	10772000000
+M-CGN	OLIGO	Cnp	0.911	8655500000
+M-CGN	OLIGO	Ppp1r11	0.881	5586500000
+M-CGN	OLIGO	Sirt2	0.740	3855400000
+M-CGN	OLIGO	Marcksl1	0.659	2444800000
+M-CGN	OLIGO	Tppp	0.932	2438500000
+M-CGN	OLIGO	Gpd1	0.764	1613000000
+M-CGN	OLIGO	Bcas1	1.000	1561000000
+M-CGN	OLIGO	Hsd17b7	0.924	1490200000
+M-CGN	OLIGO	Hmgcs1	0.762	1282900000
+M-CGN	OLIGO	Stk39	0.829	716530000
+M-CGN	OLIGO	Gpc1	0.663	647710000
+M-CGN	OLIGO	Slc12a2	0.850	642080000
+M-CGN	OLIGO	Mag	0.999	622920000
+M-CGN	OLIGO	Pls1	0.939	443490000
+M-CGN	OLIGO	Fmnl2	0.680	426810000
+M-CGN	OLIGO	Agrn	0.627	423740000
+M-CGN	OLIGO	Ptgds	0.700	394110000
+M-CGN	OLIGO	Lss	0.731	386610000
+M-CGN	OLIGO	Adamts4	0.991	352460000
+M-CGN	OLIGO	Papss1	0.654	340360000
+M-CGN	OLIGO	Opcml	0.622	312400000
+M-CGN	OLIGO	Cldn11	1.000	303310000
+M-CGN	OLIGO	Enpp6	1.000	284680000
+M-CGN	OLIGO	Mog	0.993	267620000
+M-CGN	OLIGO	Il1rap	0.911	251150000
+M-CGN	OLIGO	Apod	0.913	222970000
+M-CGN	OLIGO	Sox10	1.000	216060000
+M-CGN	OLIGO	Bpgm	0.661	215750000
+M-CGN	OLIGO	Eml1	0.759	212660000
+M-CGN	OLIGO	Epn2	0.696	194350000
+M-CGN	OLIGO	Pllp	1.000	192710000
+M-CGN	OLIGO	Mocs2	0.846	179940000
+M-CGN	OLIGO	Mvk	0.736	172820000
+M-CGN	OLIGO	Tnr	0.774	172560000
+M-CGN	OLIGO	Xxylt1	0.793	172120000
+M-CGN	OLIGO	Dhcr24	0.906	159090000
+M-CGN	OLIGO	Gab1	0.713	159010000
+M-CGN	OLIGO	Tmeff2	0.921	156030000
+M-CGN	OLIGO	Tmem88b	0.994	154860000
+M-CGN	OLIGO	Map6d1	0.808	153050000
+M-CGN	OLIGO	Pde4b	0.631	142620000
+M-CGN	OLIGO	5031439G07Rik	0.738	135310000
+M-CGN	OLIGO	Plcl1	0.642	132580000
+M-CGN	OLIGO	Ggct	0.708	130700000
+M-CGN	OLIGO	Scd2	0.693	130150000
+M-CGN	OLIGO	Tmem163	0.892	128250000
+M-CGN	OLIGO	Pex5l	0.996	118800000
+M-CGN	OLIGO	Plekha1	0.864	118420000
+M-CGN	OLIGO	Nipa1	0.836	118200000
+M-CGN	OLIGO	Ermn	0.899	116550000
+M-CGN	OLIGO	Cep131	0.745	105750000
+M-CGN	OLIGO	Gas7	0.772	99696000
+M-CGN	OLIGO	Gnb4	0.610	94390000
+M-CGN	OLIGO	Dusp15	0.820	94000000
+M-CGN	OLIGO	Mtmr2	0.718	91727000
+M-CGN	OLIGO	Rgs3	0.955	87920000
+M-CGN	OLIGO	Slc6a6	0.717	87811000
+M-CGN	MICRO	Tmsb4x	0.806	83432000000
+M-CGN	MICRO	Ctsd	0.646	19503000000
+M-CGN	MICRO	Rplp1	0.637	18746000000
+M-CGN	MICRO	Hmox1	0.947	15888000000
+M-CGN	MICRO	Lgals3	0.692	15770000000
+M-CGN	MICRO	Lcp1	0.833	14855000000
+M-CGN	MICRO	Sh3bgrl3	0.882	14336000000
+M-CGN	MICRO	Ftl1	0.674	13730000000
+M-CGN	MICRO	Aldh2	0.688	11886000000
+M-CGN	MICRO	Lyz2	0.937	11459000000
+M-CGN	MICRO	Pgd	0.743	10729000000
+M-CGN	MICRO	Capg	0.781	10727000000
+M-CGN	MICRO	Arhgdib	0.769	8941500000
+M-CGN	MICRO	Ctss	0.863	8712600000
+M-CGN	MICRO	Cndp2	0.724	7990400000
+M-CGN	MICRO	Hexb	0.757	7088400000
+M-CGN	MICRO	Akr1a1	0.728	6645300000
+M-CGN	MICRO	Ssr4	0.683	6325800000
+M-CGN	MICRO	Pnp	0.713	6252200000
+M-CGN	MICRO	Psap	0.788	5647800000
+M-CGN	MICRO	Arpc5	0.620	5517300000
+M-CGN	MICRO	Creg1	0.917	5349500000
+M-CGN	MICRO	Rpl38	0.679	4924000000
+M-CGN	MICRO	Arg1	0.989	4900800000
+M-CGN	MICRO	Fth1	0.653	4849700000
+M-CGN	MICRO	Lgals3bp	0.937	4848200000
+M-CGN	MICRO	Gusb	0.861	4844000000
+M-CGN	MICRO	Ostf1	0.797	4654800000
+M-CGN	MICRO	Mtpn	0.672	4518200000
+M-CGN	MICRO	Aif1	0.901	4326700000
+M-CGN	MICRO	Ctsa	0.742	4306400000
+M-CGN	MICRO	Tln1	0.715	4228100000
+M-CGN	MICRO	Arpc1b	0.708	4205700000
+M-CGN	MICRO	Kctd12	0.766	3994300000
+M-CGN	MICRO	Blvrb	0.750	3715200000
+M-CGN	MICRO	Fermt3	0.919	3689800000
+M-CGN	MICRO	Snx5	0.789	3582600000
+M-CGN	MICRO	Abhd12	0.785	3581300000
+M-CGN	MICRO	Pycard	0.941	3567700000
+M-CGN	MICRO	G6pdx	0.680	3520300000
+M-CGN	MICRO	Lipa	0.978	3384500000
+M-CGN	MICRO	Asah1	0.718	3301700000
+M-CGN	MICRO	Mpeg1	0.931	3285700000
+M-CGN	MICRO	Iqgap1	0.765	3233600000
+M-CGN	MICRO	Snx2	0.711	3132500000
+M-CGN	MICRO	Lamtor3	0.771	3092100000
+M-CGN	MICRO	Clta	0.629	3013400000
+M-CGN	MICRO	Itgam	0.948	2936400000
+M-CGN	MICRO	Hexa	0.740	2872000000
+M-CGN	MICRO	Alox5ap	0.973	2733100000
+M-CGN	MICRO	Itgb2	0.919	2715700000
+M-CGN	MICRO	Lamp2	0.625	2658900000
+M-CGN	MICRO	Fam49b	0.673	2604900000
+M-CGN	MICRO	Bola2	0.713	2539200000
+M-CGN	MICRO	Blvra	0.700	2481300000
+M-CGN	MICRO	Gnpda1	0.787	2477800000
+M-CGN	MICRO	Ctsc	0.859	2450100000
+M-CGN	MICRO	Gpnmb	0.883	2439700000
+M-CGN	MICRO	Grn	0.760	2430100000
+M-CGN	MICRO	Rap2b	0.731	2417600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Hmgb3	0.629	3289600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Abracl	0.712	1759100000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Dcx	0.606	434250000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Nfix	0.609	419470000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Calb2	0.658	351830000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Rbfox2	0.642	308170000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Nfib	0.685	275600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Slc25a22	0.623	274200000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Prkcg	0.692	212900000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Camk2a	0.623	205970000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Trp53i11	0.878	204510000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Dut	0.736	199500000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Elavl2	0.709	169660000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Nt5dc3	0.688	162260000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Pbx1	0.655	155780000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Stmn2	0.625	151870000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Mturn	0.661	109360000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Lsm14b	0.613	104500000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Celf4	0.724	103740000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Cpne5	0.660	103570000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Ss18l1	0.690	99639000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Bcl11a	0.825	88201000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Nsg2	0.710	76776000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Serpinb1b	0.787	73794000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Zbtb18	0.807	73450000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Mpped2	0.662	69785000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Zcchc10	0.648	67795000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Sez6l2	0.623	65060000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Ube2b	0.704	62311000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Tcf4	0.682	60596000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Rcor2	0.849	58079000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Vma21	0.636	50358000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Pomgnt2	0.606	50090000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Pax6	0.730	47832000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Meis1	0.718	47799000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Srsf12	0.760	44736000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Tead1	0.670	44318000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Bmi1	0.739	43253000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Rbfox3	0.874	43100000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Tiam2	0.905	40508000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Cwf19l2	0.877	39591000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Phip	0.618	39239000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Ociad2	0.609	38440000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Rem2	0.847	37901000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Cks1b	0.634	37520000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	L1cam	0.605	35585000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Mex3a	0.723	35402000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Celf6	0.769	34784000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Bcl11b	0.726	34721000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Fastkd5	0.713	34400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Nol4	0.880	33559000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Magee1	0.699	33316000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Fcf1	0.710	31578000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Foxp1	0.765	31276000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Slc1a6	0.782	30940000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Unc50	0.625	30463000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Pou3f4	0.813	30329000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Nsg1	0.713	28633000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Zic2	0.686	28116000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	NEURON	Phc2	0.721	27723000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Vim	0.644	5160500000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Gfap	0.914	5049000000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Aldoc	0.833	4475700000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Glul	0.884	4064500000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Gstm1	0.765	3157300000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Ndrg2	0.809	2969500000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Sfxn5	0.780	2869300000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Atp1a2	0.674	2448600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Tst	0.823	2119400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Abat	0.651	2109000000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Aldh1l1	0.877	2018900000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Acox1	0.638	1866000000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Slc1a3	0.874	1811200000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Pcx	0.715	1723800000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Serpinh1	0.687	1492400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Apoe	0.705	1487500000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Hadh	0.600	1433900000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Acot1	0.646	1424700000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Pygb	0.746	1334000000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Aldh7a1	0.724	1307400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Atp1b2	0.800	1293900000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Slc25a18	0.852	1245900000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Lxn	0.767	1197800000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Cnn3	0.679	1161900000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Acsbg1	0.932	1126800000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Aldh5a1	0.645	1113600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Hsdl2	0.830	1041900000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Phyhipl	0.638	1023200000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Eci2	0.661	992720000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Rcn2	0.642	983190000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Acsf2	0.841	966160000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Fads2	0.669	829180000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Dhrs1	0.700	810170000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Cst3	0.730	802330000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Csrp1	0.695	731890000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Slc1a2	0.896	713030000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Acsl6	0.748	693820000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Slc6a11	0.867	677460000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Pfkm	0.614	659650000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Slc4a4	0.937	635020000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Pon2	0.721	601980000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Ahcyl1	0.601	544820000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Aldh4a1	0.651	529960000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Slc27a1	0.823	500110000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Cpe	0.688	498230000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Add3	0.653	485770000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Myo6	0.758	479690000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Gja1	0.853	479100000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Mgst1	0.832	453240000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Cbs	0.890	443710000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Dhrs4	0.635	429960000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Fermt2	0.627	416800000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Gsta4	0.722	415990000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Gcdh	0.640	408360000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Agpat3	0.714	406390000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Me1	0.643	398000000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Crot	0.730	397400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Ak4	0.745	381170000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Gstk1	0.715	378470000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	ASTRO	Tpm3	0.617	377200000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Mbp	0.987	8715600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Plp1	0.966	3026400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Cnp	0.866	2741000000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Tubb4a	0.729	1395300000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	S100a13	0.674	1309100000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Sirt2	0.776	1136900000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Gsn	0.661	771210000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Tppp	0.787	764950000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Ncald	0.729	671350000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Acot7	0.605	585530000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	S100a16	0.701	522090000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Bcas1	0.888	443990000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Gltp	0.754	375160000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Trim27	0.629	305940000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Eno2	0.693	301720000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	S100a6	0.726	281680000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Ado	0.618	277990000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Gatc	0.928	262600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Sox10	0.915	254170000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Nr2c2ap	0.694	252070000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Tceal5	0.696	251180000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Ugdh	0.665	247160000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Cbln4	0.634	230560000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Nap1l5	0.637	224820000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Cutc	0.703	208160000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Mag	0.898	207660000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Gpm6b	0.680	201860000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Epn2	0.793	200860000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Ermn	0.860	193970000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Enpp6	0.892	189160000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Tns3	0.675	188820000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Tceal3	0.728	188770000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Map1a	0.646	179970000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Pvalb	0.649	173610000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Dhcr24	0.772	155920000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Vat1l	0.631	150530000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Nefl	0.652	147400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Dapk3	0.859	145820000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Asns	0.666	144030000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Tmed8	0.857	134580000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Itpr2	0.649	133980000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Wasf1	0.619	127170000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Nabp2	0.721	124100000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Ctsf	0.657	122540000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Hip1r	0.645	117260000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Fbxo7	0.720	115220000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Cetn3	0.776	112790000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Eml1	0.777	111380000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Ndrg1	0.657	100200000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Ric8b	0.944	96137000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Rap1gap	0.642	96086000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Mog	0.700	95975000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Arhgef9	0.705	90186000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Gpr17	0.934	85841000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Kcnj6	0.909	79315000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Phldb1	0.778	79284000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Fa2h	0.951	68581000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	1110065P20Rik	0.938	68552000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Ppp1r12c	0.668	68099000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	OLIGO	Fntb	0.662	67845000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Ctsd	0.616	3315800000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Cotl1	0.622	2487400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Ctsb	0.680	2280600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Sh3bgrl3	0.622	2083800000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Hexb	0.806	1976900000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Npl	0.790	1952400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Coro1a	0.909	1873600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Lgals1	0.744	1735600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Kctd12	0.762	1550800000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Anxa5	0.610	1518800000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Clic1	0.663	1450600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Ctsz	0.919	1439000000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Pnp	0.657	1397100000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Arsb	0.726	1280500000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Lcp1	0.852	1191300000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Arhgdib	0.846	1190600000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Anxa3	0.861	1142100000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Snx2	0.652	1136500000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	F13a1	0.765	1132400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Rgs10	0.898	1034700000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Pycard	0.896	962920000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Hpgds	0.949	893510000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Blvrb	0.611	867610000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Gpx1	0.667	844400000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Aif1	0.924	835930000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Arpc1b	0.757	777590000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Snx5	0.646	737370000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Tpp1	0.605	721410000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Ptpn6	0.961	692470000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Tpd52	0.625	691090000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Ctsa	0.626	619530000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Cbln1	0.671	616880000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Rhog	0.626	604190000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Tln1	0.629	601380000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Ehd4	0.888	582310000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Pld3	0.623	578940000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Gusb	0.757	575470000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Hexa	0.692	548250000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Cryl1	0.706	523470000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Plek	0.960	495660000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Fermt3	0.912	493640000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Hcls1	0.871	490990000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Bin1	0.701	472930000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Lgmn	0.738	459950000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Gnpda1	0.691	455180000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Rac2	0.927	452560000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Ptgds	0.687	446000000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	C1qb	0.608	440250000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Dab2	0.684	421740000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Lgals3	0.799	409850000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Cpq	0.609	409090000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Ptn	0.736	399670000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Anxa4	0.791	396780000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Cd68	0.978	395510000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Lamp2	0.638	392230000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Vwa5a	0.684	388620000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Ctss	0.906	383890000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Pld4	0.936	380830000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Vps26a	0.613	377240000
+acute-P8 (descriptive; neurons are PSA-NCAM+ progenitors)	MICRO	Naga	0.643	372850000

@@ -1,0 +1,2 @@
+region	set	n_genes	real_group_diff	random_mean_diff	random_sd_diff	p_random_ge_real_one_sided	random_fraction_M6_F8_top2	real_M6_F8_top2
+CB	OXPHOS	194	0.222	-0.028	0.018	0.001	0.001	False

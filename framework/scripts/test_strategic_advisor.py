@@ -479,6 +479,41 @@ class RotationReconcileDream(unittest.TestCase):
         row = sa.portfolio_update({"id": "RP-001", "next_action": "something else"})
         self.assertEqual(row["updated_utc"], "2026-11-20T12:00:00Z")
 
+    def test_portfolio_check_names_changed_ids_outside_the_expected_ones_and_rows_that_went_back_to_an_earlier_version(self):
+        def commit(msg):
+            for cmd in (["add", "-A"], ["-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", msg]):
+                subprocess.run(["git", *cmd], cwd=self.root, check=True, capture_output=True)
+        subprocess.run(["git", "init", "-q"], cwd=self.root, check=True, capture_output=True)
+        rows = lambda a, b: [{"id": "RP-001", "opportunity": "o", "status": "ready", "next_action": a, "updated_utc": "2026-11-01T00:00:00Z"},
+                             {"id": "RP-002", "opportunity": "p", "status": "ready", "next_action": b, "updated_utc": "2026-11-01T00:00:00Z"}]
+        self.portfolio(rows("old", "x")); commit("v1")
+        self.portfolio(rows("new", "x")); commit("v2")
+        self.portfolio(rows("new", "y")); commit("v3")                                            # RP-001 is current at "new"
+        self.portfolio(rows("old", "z"))                                                           # stale copy: RP-001 back to "old" (v1), RP-002 really changed
+        with patch.object(sa, "ROOT", self.root):
+            report = sa.portfolio_check(["RP-002"])
+        self.assertEqual(report["changed"], ["RP-001", "RP-002"]); self.assertEqual(report["unexpected"], ["RP-001"])
+        self.assertIn("RP-001", report["identical_to_earlier_version"]); self.assertNotIn("RP-002", report["identical_to_earlier_version"])
+        self.portfolio(rows("new", "y"))
+        with patch.object(sa, "ROOT", self.root):
+            self.assertEqual(sa.portfolio_check([])["changed"], [])                                # an untouched copy reports nothing
+
+    def test_portfolio_check_reads_a_field_above_the_csv_default_and_refuses_one_above_its_own_limit(self):
+        def commit(msg):
+            for cmd in (["add", "-A"], ["-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", msg]):
+                subprocess.run(["git", *cmd], cwd=self.root, check=True, capture_output=True)
+        subprocess.run(["git", "init", "-q"], cwd=self.root, check=True, capture_output=True)
+        big = lambda n, nxt: [{"id": "RP-001", "opportunity": "o", "status": "ready", "outcome": "x" * n, "next_action": nxt, "updated_utc": "2026-11-01T00:00:00Z"}]
+        self.portfolio(big(131595, "old")); commit("v1")                 # a field above the csv default of 131072, in the history
+        self.portfolio(big(10, "mid")); commit("v2")
+        self.portfolio(big(131595, "new"))                               # and in the working copy
+        with patch.object(sa, "ROOT", self.root):
+            report = sa.portfolio_check(["RP-001"], against="HEAD")
+            self.assertNotIn("error", report); self.assertEqual(report["changed"], ["RP-001"]); self.assertEqual(report["versions_compared"], 1)
+            with patch.object(sa, "PORTFOLIO_FIELD_LIMIT", 1000):        # above our own bound: an explicit refusal, never a clean answer
+                refused = sa.portfolio_check(["RP-001"])
+        self.assertIn("not readable", refused["error"]); self.assertNotIn("changed", refused)
+
     def test_a_portfolio_patch_works_in_a_linked_worktree_on_its_own_tsv_while_the_campaign_commands_still_refuse(self):
         self.portfolio([{"id": "RP-001", "opportunity": "o", "status": "ready", "next_action": "n", "updated_utc": "2026-11-01T00:00:00Z"}])
         (self.root / ".git").write_text("gitdir: /elsewhere\n", encoding="utf-8")                   # this checkout is now a linked worktree
@@ -1500,6 +1535,29 @@ class Continuous(Proactive):
         second = sa.tick(self.campaign)
         self.assertEqual((first["verdict"], second["verdict"]), ("EVALUATE", "EVALUATE"))
         self.assertEqual(first["digest"], second["digest"])
+
+    def test_the_tick_shows_the_newest_events_and_always_says_how_many_it_left_out(self) -> None:
+        """2026-12-15 (ADV STRATEGY-42): with more than 12 stored events the newest two deliveries were hidden and nothing said so. View only: digest, persisted events and verdict are unchanged."""
+        self.held_campaign()
+        state = sa._load_state(self.campaign)
+        old = [f"delivery: old{n:02d} earlier result" for n in range(12)]
+        state.update(pending_events=old, pending_commits=1)
+        sa._save_state(self.campaign, state)
+        self.at("2026-11-13T17:00:00Z")
+        self.land("SCI71 record COMPLETE; package delivered")
+        self.land("SCI72 record COMPLETE; package delivered")
+        result = sa.tick(self.campaign)
+        stored = sa._load_state(self.campaign)["pending_events"]
+        self.assertGreater(len(stored), 12)                                              # the stored list is complete and in arrival order
+        self.assertEqual(stored[:12], old)
+        self.assertEqual(result["events_total"], len(stored)); self.assertEqual(result["events_omitted"], len(stored) - 12)
+        self.assertEqual(len(result["events"]), 12)
+        self.assertEqual(result["events"][0], stored[-1])                                # newest first: the latest delivery is visible
+        self.assertIn("pending_events", result["events_read"])
+        self.assertEqual(result["verdict"], "EVALUATE")
+        small = sa.tick(self.campaign)                                                   # same state again: the same view, no change to what is stored
+        self.assertEqual(sa._load_state(self.campaign)["pending_events"], stored)
+        self.assertEqual(small["digest"], result["digest"])
 
     def test_a_hold_consumes_what_it_lists_and_is_not_an_evaluation(self) -> None:
         self.held_campaign()

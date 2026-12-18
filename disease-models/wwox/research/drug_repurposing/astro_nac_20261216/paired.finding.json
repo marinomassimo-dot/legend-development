@@ -1,0 +1,21 @@
+{
+  "id": "astro-nac-paired",
+  "source": "README.md",
+  "source_blob": "f77de0896f5a00ef2b1aa19fa773ec0a18ad3a52",
+  "line": 24,
+  "topics": [
+    "Glutathione",
+    "Glutamate",
+    "Microglia"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "context": "Activated BV2 microglial cell line exposed to free NAC, Figure 5.",
+  "endpoint": "Intracellular GSH and net extracellular glutamate accumulation.",
+  "finding": "Both increased with free NAC. Inhibition of system xc− attenuated the glutamate increase.",
+  "limits": "No WWOX astrocytes. Extracellular accumulation does not measure isolated export or identify how intact NAC enters. Dendrimer conjugation differs from NAC amide.",
+  "pmid": "29258545"
+}

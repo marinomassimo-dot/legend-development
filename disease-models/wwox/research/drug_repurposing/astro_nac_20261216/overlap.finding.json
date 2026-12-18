@@ -1,0 +1,23 @@
+{
+  "id": "astro-nac-overlap",
+  "source": "README.md",
+  "source_blob": "f77de0896f5a00ef2b1aa19fa773ec0a18ad3a52",
+  "line": 20,
+  "topics": [
+    "Astrocytes",
+    "Slc7a11",
+    "Slc1a2"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "context": "GSE158684, juvenile mouse hippocampus, neuronal Wwox deletion, one aggregate library per genotype. No NAC intervention.",
+  "endpoint": "Co-occurrence of high Slc1a2 and undetected Slc7a11 versus the product of their marginal proportions within depth and marker strata.",
+  "finding": "Joint frequency rose from 17.97% to 36.15%. Relative to the reference it was 4.85 and 4.82 percentage points lower respectively. Changes in the individual proportions can account for the rise.",
+  "limits": "This descriptive comparison cannot establish equivalent associations or a coordinated switch. Nondetection may reflect sampling.",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ]
+}

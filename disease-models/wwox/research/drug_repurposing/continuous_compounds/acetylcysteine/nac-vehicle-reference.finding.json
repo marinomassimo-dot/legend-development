@@ -1,0 +1,19 @@
+{
+ "id": "nac-vehicle-reference",
+ "topics": [
+  "Oxidative stress",
+  "Reference controls"
+ ],
+ "related": [
+  "compound:acetylcysteine"
+ ],
+ "classification": "DATA",
+ "reading_depth": "dataset_only",
+ "source": "README.md",
+ "source_blob": "a9ef7b207e2facdb8288185c5787267502537c0a",
+ "line": 15,
+ "context": "GSE110256 reference mouse cortical cultures. One library per compound and nine vehicle libraries. No WWOX comparison.",
+ "endpoint": "Difference in log2(1 + CPM) against two vehicle references.",
+ "finding": "GSE110256 acetylcysteine (GSM2983370). The SLC7A11 contrast changes from +0.912 versus the pooled vehicle median to -0.224 versus the only same-prefix vehicle. ARC also changes sign. All 31 drugs sharing this prefix exceeded the pooled median on SLC7A11.",
+ "limits": "The sequencing prefix does not establish biological pairing or a preferred reference; 44 of 218 exposures have no same-prefix vehicle. No evidence of benefit or harm in WOREE. This sensitivity concerns a screen, not neuronal glutathione or recovery."
+}

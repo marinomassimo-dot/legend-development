@@ -80,6 +80,8 @@ is a legitimate outcome (body §27).
 
 ## Working discipline
 
+At WWOX comparison and handoff follow [Choose the lookup](../framework/manuals/scientific_graph.md#choose-the-lookup).
+
 Work on a drug-repurposing package follows the [Standing method](../disease-models/wwox/research/drug_repurposing/roadmap_current.md#standing-method) (retrieval, coverage states, imported documents, graded comparisons); it is reached by this link, not copied here.
 
 The scientific method of this repository is not replaced by the governance and is not negotiable

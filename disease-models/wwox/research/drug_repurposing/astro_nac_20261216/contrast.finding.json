@@ -1,0 +1,21 @@
+{
+  "id": "astro-nac-contrast",
+  "source": "README.md",
+  "source_blob": "f77de0896f5a00ef2b1aa19fa773ec0a18ad3a52",
+  "line": 38,
+  "topics": [
+    "Glutathione",
+    "Glutamate clearance",
+    "Astrocytes",
+    "Glutamate"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "context": "Proposed comparison in WWOX-deficient and corrected preparations after a documented deficit.",
+  "endpoint": "New neuronal GSH, resting and late extracellular glutamate at comparable initial release, evoked recovery and pathological discharges.",
+  "finding": "A gain in neuronal GSH with recovered evoked function and no worsened glutamate accumulation or discharges would support a precursor hypothesis. A lower resting level alone could reflect reduced export.",
+  "limits": "Untested. Glial GSH alone is insufficient. Increased accumulation with worse network activity would lower priority for this endpoint."
+}

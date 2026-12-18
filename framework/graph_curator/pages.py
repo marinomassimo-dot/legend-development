@@ -21,7 +21,7 @@ from catalog import Blobs, classify, keys, tree
 from portal import publish
 from published_inputs import DATA
 from shared_annotations import project
-from map_assets import publish as publish_map
+from map_assets import publish as publish_map, source_for
 from evaluation_log import render as render_evaluations
 from evaluate_public import evaluate
 from records import declared_relations
@@ -31,7 +31,7 @@ sys.path.insert(0, str(ROOT / "framework/scripts"))
 import scientific_graph as science
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from public_release_gate import WIDENED, scan_privacy_and_secrets
+from public_release_gate import WIDENED, privacy_processes, scan_privacy_split
 
 PARENTAL = WIDENED.parent      # a note, label or detail that names a parent is not published
 
@@ -119,9 +119,20 @@ def source_url(node):
 
 
 def evidence_files(out, graph):
+    exported = []
     by_paper = defaultdict(list)
+    analyses = defaultdict(list)
     contrasts = defaultdict(list)
     for a, b, kind, basis, note in graph["edges"]:
+        if kind == "analysis linked to study":
+            result = graph["nodes"][a]
+            required = {"context", "endpoint", "epistemic_status", "target_id", "evidence_scope"}
+            if not required.issubset(result["details"]):
+                continue
+            analyses[b].append({
+                "id": a, "finding": result["label"], "record": source_url(result),
+                "source": source_for(result, graph["commit"]), **result["details"],
+            })
         if kind == "located in paper":
             by_paper[b].append(a)
         if kind in ("contradicts", "qualifies"):
@@ -135,14 +146,21 @@ def evidence_files(out, graph):
             }
             for paper_id in {":".join(ident.split(":")[:2]) for ident in (a, b)}:
                 contrasts[paper_id].append(edge)
+    publisher_sources = {}
+    for node in graph["nodes"].values():
+        source = node["details"].get("decision_evidence", {}).get("source", {})
+        if source.get("locator"):
+            publisher_sources[source["locator"]] = source
     for paper in graph["nodes"].values():
-        if paper["kind"] != "paper evidence" or not re.fullmatch(
+        derived = analyses.get(paper["id"], [])
+        if (paper["kind"] != "paper evidence" and not derived) or not re.fullmatch(
             r"PMID:\d{6,9}", paper["id"]
         ):
             continue
         number = paper["id"].split(":")[1]
+        exported.append(number)
         locators = [
-            locate(graph["nodes"][node], source_url(graph["nodes"][node]))
+            locate(graph["nodes"][node], source_url(graph["nodes"][node]), publisher_sources.get(node))
             for node in dict.fromkeys(by_paper[paper["id"]])
         ]
         details = "fonti/PMID" + number + "-passaggi.json"
@@ -152,7 +170,7 @@ def evidence_files(out, graph):
             out / details,
             {"pmid": number, "revision": graph["commit"], "locators": locators},
         )
-        (out / html_page).write_text(paper_page(number, locators, pubmed))
+        (out / html_page).write_text(paper_page(number, locators, pubmed, derived))
         relations = list(
             {
                 (r["from"], r["to"], r["relation"]): r for r in contrasts[paper["id"]]
@@ -168,6 +186,7 @@ def evidence_files(out, graph):
                 "revision": graph["commit"],
                 "pubmed": "https://pubmed.ncbi.nlm.nih.gov/" + number + "/",
                 "record": source_url(paper),
+                "derived_findings": derived,
                 "locators_total": len(locators),
                 "locators": locators[:5],
                 "locator_counts": locator_counts(locators),
@@ -177,6 +196,7 @@ def evidence_files(out, graph):
                 "examples": examples,
             },
         )
+    return sorted(exported)
 
 
 def dossier_records(out, db, graph):
@@ -239,9 +259,56 @@ def dossier_records(out, db, graph):
     return records, bibliography
 
 
-def dashboard(out, state, graph, dossier_index, bibliography, history):
+def research_context(graph):
+    """Collect linked analyses from the screened graph, independently of scoring."""
+    records = defaultdict(dict)
+    for group, fid, kind, _, _ in graph["edges"]:
+        if kind != "related research" or not group.startswith("working-compound:"):
+            continue
+        node = graph["nodes"][fid]
+        d = node["details"]
+        if not all(d.get(k) for k in ("evidence_scope", "context", "epistemic_status", "endpoint")):
+            continue  # never project an unqualified claim
+        records[group.removeprefix("working-compound:")][fid] = {
+            "id": fid, "finding": node["label"], "record": source_url(node),
+            "source": source_for(node, graph["commit"]),
+            **{k: d[k] for k in ("epistemic_status", "context", "endpoint", "evidence_scope",
+                                 "attribution", "version", "reading_depth", "evidence_sets") if k in d},
+        }
+    # A single finding per compound can still describe the very same samples.
+    uses = defaultdict(set)
+    owners = defaultdict(set)
+    for name, items in records.items():
+        for fid, item in items.items():
+            for key in item.get("evidence_sets", []):
+                uses[key].add(fid)
+                owners[key].add(name)
+    brief, full = {}, {}
+    for name, items in records.items():
+        inputs = {key for item in items.values() for key in item.get("evidence_sets", [])}
+        shared = sorted(key for key in inputs if len(uses[key]) > 1 or len(owners[key]) > 1)
+        elsewhere = {key: sorted(owners[key] - {name}) for key in shared if len(owners[key]) > 1}
+        # Reuse the reviewed wording. Never shorten a caveat or guess which ones matter.
+        limits = [
+            {"id": fid, "limits": items[fid]["evidence_scope"]}
+            for fid in sorted(items) if graph["nodes"][fid]["details"].get("show_limits")
+        ]
+        brief[name] = {"research_context": {
+            **({"limits": limits} if limits else {}),
+            "map_node": "working-compound:" + name, "finding_count": len(items),
+            "findings_with_inputs": sum(bool(item.get("evidence_sets")) for item in items.values()),
+            "declared_input_count": len(inputs), "shared_inputs": shared,
+            "findings_without_inputs": sum(not item.get("evidence_sets") for item in items.values()),
+            "scope": "Related questions only. Read the full compound card for limits. Findings can reuse samples.",
+        }}
+        full[name] = {**brief[name], "also_used_for": elsewhere, "related_findings": [items[k] for k in sorted(items)]}
+    return brief, full
+
+
+def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_pmids):
     e = html.escape
     goals = {"crisi": "Post-spasm epilepsy", "sviluppo": "Development"}
+    compact, full = research_context(graph)
     grouped = defaultdict(dict)
     variants = defaultdict(lambda: defaultdict(dict))
     scenario_rankings = defaultdict(lambda: defaultdict(list))
@@ -270,6 +337,8 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         scenario_rankings[scenario][goal].append(
             {
                 "compound": name,
+                "label": n["label"],
+                **compact.get(name, {}),
                 "rank": r["rank"],
                 "score": r["score"],
                 "qualified": r["qualified"],
@@ -321,6 +390,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
                 "goals": rows,
+                **full.get(compound, {}),
                 "dossiers": dossier_links.get("working-compound:" + compound, []),
             },
         )
@@ -340,10 +410,13 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                             "qualified",
                             "barrier",
                             "decision",
+                            "decision_evidence",
                         )
+                        if field in row
                     }
                     for goal, row in rows.items()
                 },
+                **compact.get(compound, {}),
                 "full_record": "composti/" + name,
             },
         )
@@ -354,6 +427,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                 "label": label,
                 "revision": state["revision"],
                 "iteration": graph["working"]["iteration"],
+                **compact.get(compound, {}),
                 "scenarios": variants[compound],
             },
         )
@@ -366,25 +440,13 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
                 graph["working"]["iteration"],
                 history["compounds"][compound],
                 variants[compound],
+                full.get(compound, {}),
             )
         )
     tables = []
     for key, title in goals.items():
-        nodes = sorted(
-            (xs[key] for xs in grouped.values() if key in xs),
-            key=lambda n: int(n["details"]["rank"]),
-        )
-        groups[key] = [
-            {
-                "compound": n["details"]["compound"],
-                "label": n["label"],
-                "rank": n["details"]["rank"],
-                "score": n["details"]["score"],
-                "qualified": n["details"]["qualified"],
-                "record": source_url(n),
-            }
-            for n in nodes
-        ]
+        # Keep the scenario source order within ties in every projection.
+        groups[key] = scenario_rankings["base"][key]
         rows = "".join(
             '<tr data-compound="' + e(row["compound"]) + '"><td>'
             + e(str(row["rank"]))
@@ -396,7 +458,14 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             + e(str(row["score"]))
             + '</td><td><a href="'
             + card_urls[row["compound"]]
-            + '">Record</a></td></tr>'
+            + '">'
+            + ("Record and limits" if "research_context" in row else "Record")
+            + "</a>"
+            + "".join('<details><summary>Research limit</summary><a href="atlante-wwox.html#'
+                      + quote(note["id"], safe="") + '">' + e(note["id"]) + "</a> · "
+                      + e(note["limits"]) + "</details>"
+                      for note in row.get("research_context", {}).get("limits", []))
+            + "</td></tr>"
             for row in groups[key]
         )
         tables.append(
@@ -413,6 +482,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
         "sources": state["scopes"],
         "nodes": len(graph["nodes"]),
         "edges": len(graph["edges"]),
+        "evidence_pmids": evidence_pmids,
         "ranking": groups,
         "compounds": names,
     }
@@ -466,6 +536,11 @@ def dashboard(out, state, graph, dossier_index, bibliography, history):
             "curator_reviews": "verifiche.html",
         },
         "curated_edges": state["curated_edges"],
+        "research_context": {
+            "compounds_with_findings": len(compact),
+            "evidence_sets": sum(n["kind"] == "evidence set" for n in graph["nodes"].values()),
+            "lookup": "Search legend_map by provenance. Open the full compound card for related findings and limits.",
+        },
         "routes": routes,
         "counts": {
             goal: {
@@ -585,6 +660,7 @@ def build(root, out):
     commit, files = tree(root, "HEAD")
     data = root / DATA
     graph = science.working_layer(science.graph_at(root, commit), root, data)
+    graph.pop("finding_review", None)
     laboratory = [
         json.loads(line)
         for line in (data / "laboratory.jsonl").read_text().splitlines()
@@ -639,10 +715,10 @@ def build(root, out):
             db, root, out, graph, state, public_page=out / "catalogo.html", notes=notes
         )
         dossier_index, bibliography = dossier_records(out, db, graph)
-    evidence_files(out, graph)
+    evidence_pmids = evidence_files(out, graph)
     history = json.loads((data / "rank_history.json").read_bytes())
     publish_history(out, state["revision"], history, write_json)
-    dashboard(out, state, graph, dossier_index, bibliography, history)
+    dashboard(out, state, graph, dossier_index, bibliography, history, evidence_pmids)
     (out / "aggiornamenti.js").write_bytes(
         (Path(__file__).parent / "revision_notice.js").read_bytes()
     )
@@ -667,7 +743,7 @@ def build(root, out):
     )
     add_revision_notice(out / "verifiche.html", out, state["revision"])
     findings = []
-    scan_privacy_and_secrets(out, findings)
+    scan_privacy_split(out, findings, privacy_processes())
     blocks = [(f.code, f.path) for f in findings if f.severity == "BLOCK"]
     if blocks:
         raise ValueError(f"Public atlas release check: {blocks}")

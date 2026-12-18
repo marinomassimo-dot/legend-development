@@ -1,0 +1,655 @@
+compound	estimator	omit_NPTX2_low	omit_NPTX2_high	span	feasible_band	stable_strict	stable_floor_selective
+Acarbose	median	-0.627521	-0.108419	0.519102	0	0	0
+Acarbose	mean	-0.552357	-0.091671	0.460686	0	0	0
+Acarbose	trim_one	-0.592492	-0.106569	0.485924	0	0	0
+Acebutolol·HCl	median	-0.492596	0.026506	0.519102	0	0	0
+Acebutolol·HCl	mean	-0.417433	0.043253	0.460686	0	0	0
+Acebutolol·HCl	trim_one	-0.457568	0.028356	0.485924	0	0	0
+Acetazolamide	median	-0.597169	-0.078067	0.519102	0	0	0
+Acetazolamide	mean	-0.522005	-0.061319	0.460686	0	0	0
+Acetazolamide	trim_one	-0.562141	-0.076217	0.485924	0	0	0
+Acetylcysteine	median	-2.337892	-1.81879	0.519102	0	0	0
+Acetylcysteine	mean	-2.262729	-1.802043	0.460686	0	0	0
+Acetylcysteine	trim_one	-2.302864	-1.81694	0.485924	0	0	0
+Acyclovir	median	-2.332643	-1.813541	0.519102	0	0	0
+Acyclovir	mean	-2.257479	-1.796793	0.460686	0	0	0
+Acyclovir	trim_one	-2.297614	-1.811691	0.485924	0	0	0
+Allopurinol	median	-2.491021	-1.971919	0.519102	0	0	0
+Allopurinol	mean	-2.415857	-1.955171	0.460686	0	0	0
+Allopurinol	trim_one	-2.455993	-1.970069	0.485924	0	0	0
+Almotriptan	median	-2.381047	-1.861945	0.519102	0	0	0
+Almotriptan	mean	-2.305883	-1.845197	0.460686	0	0	0
+Almotriptan	trim_one	-2.346018	-1.860095	0.485924	0	0	0
+Ambrisentan	median	-2.520195	-2.001093	0.519102	0	0	0
+Ambrisentan	mean	-2.445031	-1.984345	0.460686	0	0	0
+Ambrisentan	trim_one	-2.485167	-1.999243	0.485924	0	0	0
+Aminophylline	median	0.488647	1.007749	0.519102	0	0	0
+Aminophylline	mean	0.56381	1.024496	0.460686	0	0	0
+Aminophylline	trim_one	0.523675	1.009599	0.485924	0	0	0
+Anastrozole	median	-0.252451	0.266651	0.519102	0	0	0
+Anastrozole	mean	-0.177288	0.283398	0.460686	0	0	0
+Anastrozole	trim_one	-0.217423	0.268501	0.485924	0	0	0
+Apigenin	median	1.216311	1.735414	0.519102	0	0	0
+Apigenin	mean	1.291475	1.752161	0.460686	0	0	0
+Apigenin	trim_one	1.25134	1.737264	0.485924	0	0	0
+Aprepitant	median	-0.132221	0.386881	0.519102	0	0	0
+Aprepitant	mean	-0.057057	0.403628	0.460686	0	0	0
+Aprepitant	trim_one	-0.097193	0.388731	0.485924	0	0	0
+Benzbromarone	median	-0.263843	0.255259	0.519102	0	0	0
+Benzbromarone	mean	-0.188679	0.272007	0.460686	0	0	0
+Benzbromarone	trim_one	-0.228814	0.257109	0.485924	0	0	0
+Benztropine Mesylate	median	-2.176928	-1.657826	0.519102	0	0	0
+Benztropine Mesylate	mean	-2.101764	-1.641078	0.460686	0	0	0
+Benztropine Mesylate	trim_one	-2.141899	-1.655976	0.485924	0	0	0
+Betamethasone	median	-0.784672	-0.26557	0.519102	0	0	0
+Betamethasone	mean	-0.709509	-0.248823	0.460686	0	0	0
+Betamethasone	trim_one	-0.749644	-0.26372	0.485924	0	0	0
+Betaxolol·HCl	median	-0.179966	0.339136	0.519102	0	0	0
+Betaxolol·HCl	mean	-0.104802	0.355884	0.460686	0	0	0
+Betaxolol·HCl	trim_one	-0.144937	0.340986	0.485924	0	0	0
+Bezafibrate	median	-0.405709	0.113393	0.519102	0	0	0
+Bezafibrate	mean	-0.330545	0.130141	0.460686	0	0	0
+Bezafibrate	trim_one	-0.370681	0.115243	0.485924	0	0	0
+Biperiden·HCl	median	-2.471762	-1.95266	0.519102	0	0	0
+Biperiden·HCl	mean	-2.396598	-1.935912	0.460686	0	0	0
+Biperiden·HCl	trim_one	-2.436733	-1.95081	0.485924	0	0	0
+Bisoprolol Fumarate	median	-1.095529	-0.576427	0.519102	0	0	0
+Bisoprolol Fumarate	mean	-1.020365	-0.559679	0.460686	0	0	0
+Bisoprolol Fumarate	trim_one	-1.060501	-0.574577	0.485924	0	0	0
+Brompheniramine Maleate	median	-0.956513	-0.437411	0.519102	0	0	0
+Brompheniramine Maleate	mean	-0.88135	-0.420664	0.460686	0	0	0
+Brompheniramine Maleate	trim_one	-0.921485	-0.435561	0.485924	0	0	0
+Bumetanide	median	-1.194207	-0.675105	0.519102	0	0	0
+Bumetanide	mean	-1.119044	-0.658358	0.460686	0	0	0
+Bumetanide	trim_one	-1.159179	-0.673255	0.485924	0	0	0
+Bupropion	median	-0.939749	-0.420647	0.519102	0	0	0
+Bupropion	mean	-0.864585	-0.403899	0.460686	0	0	0
+Bupropion	trim_one	-0.90472	-0.418797	0.485924	0	0	0
+Buspirone·HCl	median	-2.119184	-1.600082	0.519102	0	0	0
+Buspirone·HCl	mean	-2.04402	-1.583334	0.460686	0	0	0
+Buspirone·HCl	trim_one	-2.084156	-1.598232	0.485924	0	0	0
+Captopril	median	-0.517887	0.001215	0.519102	0	0	0
+Captopril	mean	-0.442723	0.017963	0.460686	0	0	0
+Captopril	trim_one	-0.482859	0.003065	0.485924	0	0	0
+Carvedilol	median	1.488094	2.007196	0.519102	0	0	0
+Carvedilol	mean	1.563258	2.023944	0.460686	0	0	0
+Carvedilol	trim_one	1.523123	2.009046	0.485924	0	0	0
+CE-210666	median	0.649014	1.168116	0.519102	0	0	0
+CE-210666	mean	0.724178	1.184864	0.460686	0	0	0
+CE-210666	trim_one	0.684042	1.169966	0.485924	0	0	0
+CE-326597	median	1.344427	1.863529	0.519102	0	0	0
+CE-326597	mean	1.41959	1.880276	0.460686	0	0	0
+CE-326597	trim_one	1.379455	1.865379	0.485924	0	0	0
+Celecoxib	median	-1.50937	-0.990268	0.519102	0	0	0
+Celecoxib	mean	-1.434206	-0.97352	0.460686	0	0	0
+Celecoxib	trim_one	-1.474342	-0.988418	0.485924	0	0	0
+Cetirizine 2HCl	median	-0.197975	0.321127	0.519102	0	0	0
+Cetirizine 2HCl	mean	-0.122811	0.337875	0.460686	0	0	0
+Cetirizine 2HCl	trim_one	-0.162946	0.322977	0.485924	0	0	0
+Chlorpropamide	median	-0.362663	0.156439	0.519102	0	0	0
+Chlorpropamide	mean	-0.2875	0.173186	0.460686	0	0	0
+Chlorpropamide	trim_one	-0.327635	0.158289	0.485924	0	0	0
+Ciprofibrate	median	-1.406954	-0.887852	0.519102	0	0	0
+Ciprofibrate	mean	-1.331791	-0.871105	0.460686	0	0	0
+Ciprofibrate	trim_one	-1.371926	-0.886002	0.485924	0	0	0
+Citalopram·HBr	median	-0.719809	-0.200707	0.519102	0	0	0
+Citalopram·HBr	mean	-0.644645	-0.183959	0.460686	0	0	0
+Citalopram·HBr	trim_one	-0.68478	-0.198857	0.485924	0	0	0
+Clemastine Fumarate	median	0.750528	1.26963	0.519102	0	0	0
+Clemastine Fumarate	mean	0.825692	1.286378	0.460686	0	0	0
+Clemastine Fumarate	trim_one	0.785556	1.27148	0.485924	0	0	0
+Clofibrate	median	-0.825283	-0.306181	0.519102	0	0	0
+Clofibrate	mean	-0.75012	-0.289434	0.460686	0	0	0
+Clofibrate	trim_one	-0.790255	-0.304331	0.485924	0	0	0
+Clonazepam	median	-2.927697	-2.408595	0.519102	0	0	0
+Clonazepam	mean	-2.852533	-2.391847	0.460686	0	0	0
+Clonazepam	trim_one	-2.892668	-2.406745	0.485924	0	0	0
+Cortisone Acetate	median	-0.178132	0.34097	0.519102	0	0	0
+Cortisone Acetate	mean	-0.102968	0.357718	0.460686	0	0	0
+Cortisone Acetate	trim_one	-0.143103	0.34282	0.485924	0	0	0
+CP-448187	median	1.278219	1.797321	0.519102	0	0	0
+CP-448187	mean	1.353382	1.814068	0.460686	0	0	0
+CP-448187	trim_one	1.313247	1.799171	0.485924	0	0	0
+CP-610927-01	median	-0.152733	0.366369	0.519102	0	0	0
+CP-610927-01	mean	-0.077569	0.383117	0.460686	0	0	0
+CP-610927-01	trim_one	-0.117704	0.368219	0.485924	0	0	0
+CP-945598	median	0.720371	1.239474	0.519102	0	0	0
+CP-945598	mean	0.795535	1.256221	0.460686	0	0	0
+CP-945598	trim_one	0.7554	1.241324	0.485924	0	0	0
+Cyproheptadine·HCl Sesquihydrate	median	-1.155352	-0.63625	0.519102	0	0	0
+Cyproheptadine·HCl Sesquihydrate	mean	-1.080189	-0.619503	0.460686	0	0	0
+Cyproheptadine·HCl Sesquihydrate	trim_one	-1.120324	-0.6344	0.485924	0	0	0
+Daidzein	median	0.052726	0.571828	0.519102	0	0	0
+Daidzein	mean	0.127889	0.588575	0.460686	0	0	0
+Daidzein	trim_one	0.087754	0.573678	0.485924	0	0	0
+Darifenacin·HBr	median	-0.880552	-0.36145	0.519102	0	0	0
+Darifenacin·HBr	mean	-0.805388	-0.344702	0.460686	0	0	0
+Darifenacin·HBr	trim_one	-0.845523	-0.3596	0.485924	0	0	0
+Deferasirox	median	-1.196472	-0.67737	0.519102	0	0	0
+Deferasirox	mean	-1.121308	-0.660622	0.460686	0	0	0
+Deferasirox	trim_one	-1.161444	-0.67552	0.485924	0	0	0
+Dexamethasone	median	0.413871	0.932973	0.519102	0	0	0
+Dexamethasone	mean	0.489035	0.949721	0.460686	0	0	0
+Dexamethasone	trim_one	0.448899	0.934823	0.485924	0	0	0
+Dextromethorphan	median	-0.093701	0.425401	0.519102	0	0	0
+Dextromethorphan	mean	-0.018537	0.442149	0.460686	0	0	0
+Dextromethorphan	trim_one	-0.058672	0.427251	0.485924	0	0	0
+Diazoxide	median	-1.09913	-0.580028	0.519102	0	0	0
+Diazoxide	mean	-1.023966	-0.56328	0.460686	0	0	0
+Diazoxide	trim_one	-1.064102	-0.578178	0.485924	0	0	0
+Diclofenac·Na Salt	median	-0.934313	-0.415211	0.519102	0	0	0
+Diclofenac·Na Salt	mean	-0.859149	-0.398463	0.460686	0	0	0
+Diclofenac·Na Salt	trim_one	-0.899284	-0.41336	0.485924	0	0	0
+Dicyclomine·HCl	median	-2.457182	-1.93808	0.519102	0	0	0
+Dicyclomine·HCl	mean	-2.382018	-1.921332	0.460686	0	0	0
+Dicyclomine·HCl	trim_one	-2.422154	-1.93623	0.485924	0	0	0
+Diflunisal	median	-2.515427	-1.996325	0.519102	0	0	0
+Diflunisal	mean	-2.440264	-1.979578	0.460686	0	0	0
+Diflunisal	trim_one	-2.480399	-1.994475	0.485924	0	0	0
+Diltiazem·HCl	median	-1.395235	-0.876133	0.519102	0	0	0
+Diltiazem·HCl	mean	-1.320071	-0.859385	0.460686	0	0	0
+Diltiazem·HCl	trim_one	-1.360206	-0.874283	0.485924	0	0	0
+Dimenhydrinate	median	-2.564167	-2.045065	0.519102	0	0	0
+Dimenhydrinate	mean	-2.489003	-2.028317	0.460686	0	0	0
+Dimenhydrinate	trim_one	-2.529139	-2.043215	0.485924	0	0	0
+Dolasetron	median	-1.054127	-0.535025	0.519102	0	0	0
+Dolasetron	mean	-0.978963	-0.518277	0.460686	0	0	0
+Dolasetron	trim_one	-1.019098	-0.533175	0.485924	0	0	0
+Doxepin·HCl	median	-2.304177	-1.785075	0.519102	0	0	0
+Doxepin·HCl	mean	-2.229014	-1.768328	0.460686	0	0	0
+Doxepin·HCl	trim_one	-2.269149	-1.783225	0.485924	0	0	0
+Doxycycline Monohydrate	median	0.767993	1.287096	0.519102	0	0	0
+Doxycycline Monohydrate	mean	0.843157	1.303843	0.460686	0	0	0
+Doxycycline Monohydrate	trim_one	0.803022	1.288946	0.485924	0	0	0
+Duloxetine·HCl	median	-0.53468	-0.015578	0.519102	0	0	0
+Duloxetine·HCl	mean	-0.459516	0.00117	0.460686	0	0	0
+Duloxetine·HCl	trim_one	-0.499651	-0.013727	0.485924	0	0	0
+Enalapril	median	0.044974	0.564076	0.519102	0	0	0
+Enalapril	mean	0.120138	0.580824	0.460686	0	0	0
+Enalapril	trim_one	0.080002	0.565926	0.485924	0	0	0
+Escitalopram	median	-1.468722	-0.94962	0.519102	0	0	0
+Escitalopram	mean	-1.393558	-0.932872	0.460686	0	0	0
+Escitalopram	trim_one	-1.433693	-0.94777	0.485924	0	0	0
+Ethosuximide	median	0.032426	0.551528	0.519102	0	0	0
+Ethosuximide	mean	0.10759	0.568276	0.460686	0	0	0
+Ethosuximide	trim_one	0.067455	0.553378	0.485924	0	0	0
+Etodolac	median	-0.613471	-0.094369	0.519102	0	0	0
+Etodolac	mean	-0.538308	-0.077622	0.460686	0	0	0
+Etodolac	trim_one	-0.578443	-0.092519	0.485924	0	0	0
+Everolimus	median	-0.762312	-0.24321	0.519102	0	0	0
+Everolimus	mean	-0.687149	-0.226463	0.460686	0	0	0
+Everolimus	trim_one	-0.727284	-0.24136	0.485924	0	0	0
+Famciclovir	median	1.111855	1.630957	0.519102	0	0	0
+Famciclovir	mean	1.187018	1.647704	0.460686	0	0	0
+Famciclovir	trim_one	1.146883	1.632807	0.485924	0	0	0
+Famotidine	median	0.963747	1.482849	0.519102	0	0	0
+Famotidine	mean	1.03891	1.499596	0.460686	0	0	0
+Famotidine	trim_one	0.998775	1.484699	0.485924	0	0	0
+Febuxostat	median	-1.389979	-0.870877	0.519102	0	0	0
+Febuxostat	mean	-1.314815	-0.854129	0.460686	0	0	0
+Febuxostat	trim_one	-1.35495	-0.869027	0.485924	0	0	0
+Felodipine	median	-0.851636	-0.332534	0.519102	0	0	0
+Felodipine	mean	-0.776473	-0.315787	0.460686	0	0	0
+Felodipine	trim_one	-0.816608	-0.330684	0.485924	0	0	0
+Fenofibrate	median	-0.801437	-0.282335	0.519102	0	0	0
+Fenofibrate	mean	-0.726273	-0.265587	0.460686	0	0	0
+Fenofibrate	trim_one	-0.766408	-0.280485	0.485924	0	0	0
+Fexofenadine·HCl	median	-2.290612	-1.77151	0.519102	0	0	0
+Fexofenadine·HCl	mean	-2.215448	-1.754762	0.460686	0	0	0
+Fexofenadine·HCl	trim_one	-2.255583	-1.76966	0.485924	0	0	0
+Finasteride	median	-0.094697	0.424405	0.519102	0	0	0
+Finasteride	mean	-0.019534	0.441152	0.460686	0	0	0
+Finasteride	trim_one	-0.059669	0.426255	0.485924	0	0	0
+Fingolimod	median	-2.104079	-1.584977	0.519102	0	0	0
+Fingolimod	mean	-2.028915	-1.568229	0.460686	0	0	0
+Fingolimod	trim_one	-2.06905	-1.583127	0.485924	0	0	0
+Fluoxetine·HCl	median	0.495117	1.014219	0.519102	0	0	0
+Fluoxetine·HCl	mean	0.57028	1.030966	0.460686	0	0	0
+Fluoxetine·HCl	trim_one	0.530145	1.016069	0.485924	0	0	0
+Fluvoxamine Maleate	median	-1.355377	-0.836275	0.519102	0	0	0
+Fluvoxamine Maleate	mean	-1.280213	-0.819527	0.460686	0	0	0
+Fluvoxamine Maleate	trim_one	-1.320349	-0.834425	0.485924	0	0	0
+Formoterol	median	-2.947865	-2.428763	0.519102	0	0	0
+Formoterol	mean	-2.872701	-2.412015	0.460686	0	0	0
+Formoterol	trim_one	-2.912837	-2.426913	0.485924	0	0	0
+Fosinopril·Na	median	-0.50178	0.017322	0.519102	0	0	0
+Fosinopril·Na	mean	-0.426616	0.03407	0.460686	0	0	0
+Fosinopril·Na	trim_one	-0.466751	0.019172	0.485924	0	0	0
+Galantamine·HBr	median	-1.886615	-1.367513	0.519102	0	0	0
+Galantamine·HBr	mean	-1.811452	-1.350766	0.460686	0	0	0
+Galantamine·HBr	trim_one	-1.851587	-1.365663	0.485924	0	0	0
+Gemfibrozil	median	0.526474	1.045576	0.519102	0	0	0
+Gemfibrozil	mean	0.601638	1.062324	0.460686	0	0	0
+Gemfibrozil	trim_one	0.561502	1.047426	0.485924	0	0	0
+Genistein	median	-1.058735	-0.539633	0.519102	0	0	0
+Genistein	mean	-0.983572	-0.522886	0.460686	0	0	0
+Genistein	trim_one	-1.023707	-0.537783	0.485924	0	0	0
+Glimepiride	median	1.661708	2.18081	0.519102	0	0	0
+Glimepiride	mean	1.736871	2.197557	0.460686	0	0	0
+Glimepiride	trim_one	1.696736	2.18266	0.485924	0	0	0
+Glyburide	median	-0.112433	0.406669	0.519102	0	0	0
+Glyburide	mean	-0.03727	0.423416	0.460686	0	0	0
+Glyburide	trim_one	-0.077405	0.408519	0.485924	0	0	0
+Granisetron·HCl	median	-2.215979	-1.696877	0.519102	0	0	0
+Granisetron·HCl	mean	-2.140816	-1.68013	0.460686	0	0	0
+Granisetron·HCl	trim_one	-2.180951	-1.695027	0.485924	0	0	0
+Guanfacine·HCl	median	-1.187778	-0.668676	0.519102	0	0	0
+Guanfacine·HCl	mean	-1.112614	-0.651929	0.460686	0	0	0
+Guanfacine·HCl	trim_one	-1.15275	-0.666826	0.485924	0	0	0
+Hydroxyurea	median	-1.012885	-0.493783	0.519102	0	0	0
+Hydroxyurea	mean	-0.937721	-0.477035	0.460686	0	0	0
+Hydroxyurea	trim_one	-0.977857	-0.491933	0.485924	0	0	0
+Hydroxyzine Dihydrochloride	median	-2.9362	-2.417098	0.519102	0	0	0
+Hydroxyzine Dihydrochloride	mean	-2.861037	-2.400351	0.460686	0	0	0
+Hydroxyzine Dihydrochloride	trim_one	-2.901172	-2.415248	0.485924	0	0	0
+Imipramine·HCl	median	0.378226	0.897328	0.519102	0	0	0
+Imipramine·HCl	mean	0.45339	0.914076	0.460686	0	0	0
+Imipramine·HCl	trim_one	0.413254	0.899178	0.485924	0	0	0
+Indapamide	median	0.201613	0.720715	0.519102	0	0	0
+Indapamide	mean	0.276777	0.737463	0.460686	0	0	0
+Indapamide	trim_one	0.236642	0.722565	0.485924	0	0	0
+Irbesartan	median	-2.721714	-2.202612	0.519102	0	0	0
+Irbesartan	mean	-2.646551	-2.185865	0.460686	0	0	0
+Irbesartan	trim_one	-2.686686	-2.200762	0.485924	0	0	0
+Isosorbide Dinitrate	median	-1.528835	-1.009733	0.519102	0	0	0
+Isosorbide Dinitrate	mean	-1.453672	-0.992986	0.460686	0	0	0
+Isosorbide Dinitrate	trim_one	-1.493807	-1.007883	0.485924	0	0	0
+Isotretinoin	median	-2.598979	-2.079877	0.519102	0	0	0
+Isotretinoin	mean	-2.523815	-2.063129	0.460686	0	0	0
+Isotretinoin	trim_one	-2.56395	-2.078026	0.485924	0	0	0
+Kaempferol	median	0.584559	1.103661	0.519102	0	0	0
+Kaempferol	mean	0.659722	1.120408	0.460686	0	0	0
+Kaempferol	trim_one	0.619587	1.105511	0.485924	0	0	0
+Ketoprofen	median	-0.243185	0.275917	0.519102	0	0	0
+Ketoprofen	mean	-0.168022	0.292664	0.460686	0	0	0
+Ketoprofen	trim_one	-0.208157	0.277767	0.485924	0	0	0
+Ketotifen Fumarate	median	0.339834	0.858936	0.519102	0	0	0
+Ketotifen Fumarate	mean	0.414998	0.875684	0.460686	0	0	0
+Ketotifen Fumarate	trim_one	0.374862	0.860786	0.485924	0	0	0
+Labetalol·HCl	median	-1.945726	-1.426624	0.519102	0	0	0
+Labetalol·HCl	mean	-1.870562	-1.409876	0.460686	0	0	0
+Labetalol·HCl	trim_one	-1.910698	-1.424774	0.485924	0	0	0
+Lacosamide	median	-1.110219	-0.591117	0.519102	0	0	0
+Lacosamide	mean	-1.035056	-0.57437	0.460686	0	0	0
+Lacosamide	trim_one	-1.075191	-0.589267	0.485924	0	0	0
+Lamivudine	median	-2.712289	-2.193187	0.519102	0	0	0
+Lamivudine	mean	-2.637126	-2.17644	0.460686	0	0	0
+Lamivudine	trim_one	-2.677261	-2.191337	0.485924	0	0	0
+Lansoprazole	median	-2.815784	-2.296682	0.519102	0	0	0
+Lansoprazole	mean	-2.740621	-2.279935	0.460686	0	0	0
+Lansoprazole	trim_one	-2.780756	-2.294832	0.485924	0	0	0
+Letrozole	median	0.257481	0.776583	0.519102	0	0	0
+Letrozole	mean	0.332645	0.793331	0.460686	0	0	0
+Letrozole	trim_one	0.29251	0.778434	0.485924	0	0	0
+Leucovorin Calcium Pentahydrate	median	-3.026475	-2.507373	0.519102	0	0	0
+Leucovorin Calcium Pentahydrate	mean	-2.951311	-2.490625	0.460686	0	0	0
+Leucovorin Calcium Pentahydrate	trim_one	-2.991447	-2.505523	0.485924	0	0	0
+Levetiracetam	median	-1.283589	-0.764487	0.519102	0	0	0
+Levetiracetam	mean	-1.208425	-0.747739	0.460686	0	0	0
+Levetiracetam	trim_one	-1.248561	-0.762637	0.485924	0	0	0
+Levocarnitine	median	1.056908	1.57601	0.519102	0	0	0
+Levocarnitine	mean	1.132071	1.592757	0.460686	0	0	0
+Levocarnitine	trim_one	1.091936	1.57786	0.485924	0	0	0
+Levothyroxine·Na	median	-2.402592	-1.88349	0.519102	0	0	0
+Levothyroxine·Na	mean	-2.327428	-1.866742	0.460686	0	0	0
+Levothyroxine·Na	trim_one	-2.367563	-1.88164	0.485924	0	0	0
+Liothyronine·Na	median	-2.455549	-1.936447	0.519102	0	0	0
+Liothyronine·Na	mean	-2.380386	-1.9197	0.460686	0	0	0
+Liothyronine·Na	trim_one	-2.420521	-1.934597	0.485924	0	0	0
+Lisinopril·2H2O	median	1.533285	2.052387	0.519102	0	0	0
+Lisinopril·2H2O	mean	1.608449	2.069135	0.460686	0	0	0
+Lisinopril·2H2O	trim_one	1.568314	2.054237	0.485924	0	0	0
+Loratadine	median	0.773597	1.292699	0.519102	0	0	0
+Loratadine	mean	0.84876	1.309446	0.460686	0	0	0
+Loratadine	trim_one	0.808625	1.294549	0.485924	0	0	0
+Lorazepam	median	-2.288029	-1.768927	0.519102	0	0	0
+Lorazepam	mean	-2.212866	-1.75218	0.460686	0	0	0
+Lorazepam	trim_one	-2.253001	-1.767077	0.485924	0	0	0
+Losartan Potassium	median	-0.167054	0.352048	0.519102	0	0	0
+Losartan Potassium	mean	-0.091891	0.368795	0.460686	0	0	0
+Losartan Potassium	trim_one	-0.132026	0.353898	0.485924	0	0	0
+Lovastatin	median	0.664619	1.183721	0.519102	0	0	0
+Lovastatin	mean	0.739782	1.200468	0.460686	0	0	0
+Lovastatin	trim_one	0.699647	1.185571	0.485924	0	0	0
+Loxapine Succinate	median	-0.185017	0.334085	0.519102	0	0	0
+Loxapine Succinate	mean	-0.109853	0.350833	0.460686	0	0	0
+Loxapine Succinate	trim_one	-0.149988	0.335935	0.485924	0	0	0
+Luteolin	median	0.647975	1.167077	0.519102	0	0	0
+Luteolin	mean	0.723139	1.183825	0.460686	0	0	0
+Luteolin	trim_one	0.683003	1.168927	0.485924	0	0	0
+Maraviroc	median	-0.294586	0.224516	0.519102	0	0	0
+Maraviroc	mean	-0.219422	0.241264	0.460686	0	0	0
+Maraviroc	trim_one	-0.259558	0.226366	0.485924	0	0	0
+Mebendazole	median	1.493055	2.012157	0.519102	0	0	0
+Mebendazole	mean	1.568219	2.028905	0.460686	0	0	0
+Mebendazole	trim_one	1.528084	2.014007	0.485924	0	0	0
+Medroxyprogesterone Acetate	median	1.444397	1.963499	0.519102	0	0	0
+Medroxyprogesterone Acetate	mean	1.51956	1.980246	0.460686	0	0	0
+Medroxyprogesterone Acetate	trim_one	1.479425	1.965349	0.485924	0	0	0
+Mefenamic Acid	median	-1.483343	-0.964241	0.519102	0	0	0
+Mefenamic Acid	mean	-1.40818	-0.947494	0.460686	0	0	0
+Mefenamic Acid	trim_one	-1.448315	-0.962391	0.485924	0	0	0
+Meloxicam	median	0.277875	0.796978	0.519102	0	0	0
+Meloxicam	mean	0.353039	0.813725	0.460686	0	0	0
+Meloxicam	trim_one	0.312904	0.798828	0.485924	0	0	0
+Memantine·HCl	median	0.017264	0.536366	0.519102	0	0	0
+Memantine·HCl	mean	0.092428	0.553114	0.460686	0	0	0
+Memantine·HCl	trim_one	0.052293	0.538216	0.485924	0	0	0
+Metformin·HCl	median	-0.031085	0.488017	0.519102	0	0	0
+Metformin·HCl	mean	0.044079	0.504765	0.460686	0	0	0
+Metformin·HCl	trim_one	0.003944	0.489868	0.485924	0	0	0
+Methazolamide	median	1.0538	1.572902	0.519102	0	0	0
+Methazolamide	mean	1.128963	1.589649	0.460686	0	0	0
+Methazolamide	trim_one	1.088828	1.574752	0.485924	0	0	0
+Methocarbamol	median	-0.365478	0.153624	0.519102	0	0	0
+Methocarbamol	mean	-0.290315	0.170371	0.460686	0	0	0
+Methocarbamol	trim_one	-0.33045	0.155474	0.485924	0	0	0
+Methsuximide	median	-0.239925	0.279177	0.519102	0	0	0
+Methsuximide	mean	-0.164761	0.295925	0.460686	0	0	0
+Methsuximide	trim_one	-0.204896	0.281028	0.485924	0	0	0
+Metoprolol Tartrate	median	1.002085	1.521187	0.519102	0	0	0
+Metoprolol Tartrate	mean	1.077249	1.537935	0.460686	0	0	0
+Metoprolol Tartrate	trim_one	1.037113	1.523037	0.485924	0	0	0
+Mexiletine·HCl	median	-1.16923	-0.650128	0.519102	0	0	0
+Mexiletine·HCl	mean	-1.094066	-0.63338	0.460686	0	0	0
+Mexiletine·HCl	trim_one	-1.134202	-0.648278	0.485924	0	0	0
+Mirtazapine	median	-2.724208	-2.205106	0.519102	0	0	0
+Mirtazapine	mean	-2.649044	-2.188358	0.460686	0	0	0
+Mirtazapine	trim_one	-2.689179	-2.203255	0.485924	0	0	0
+Misoprostol	median	-0.485188	0.033914	0.519102	0	0	0
+Misoprostol	mean	-0.410025	0.050661	0.460686	0	0	0
+Misoprostol	trim_one	-0.45016	0.035764	0.485924	0	0	0
+Mitoxantrone·HCl	median	1.60796	2.127062	0.519102	0	0	0
+Mitoxantrone·HCl	mean	1.683124	2.14381	0.460686	0	0	0
+Mitoxantrone·HCl	trim_one	1.642989	2.128912	0.485924	0	0	0
+Modafinil	median	-2.155118	-1.636016	0.519102	0	0	0
+Modafinil	mean	-2.079955	-1.619269	0.460686	0	0	0
+Modafinil	trim_one	-2.12009	-1.634166	0.485924	0	0	0
+Moxifloxacin·HCl	median	-1.171607	-0.652505	0.519102	0	0	0
+Moxifloxacin·HCl	mean	-1.096443	-0.635757	0.460686	0	0	0
+Moxifloxacin·HCl	trim_one	-1.136579	-0.650655	0.485924	0	0	0
+Nabumetone	median	-0.166097	0.353005	0.519102	0	0	0
+Nabumetone	mean	-0.090934	0.369752	0.460686	0	0	0
+Nabumetone	trim_one	-0.131069	0.354855	0.485924	0	0	0
+Nadolol	median	-2.940451	-2.421349	0.519102	0	0	0
+Nadolol	mean	-2.865287	-2.404601	0.460686	0	0	0
+Nadolol	trim_one	-2.905423	-2.419499	0.485924	0	0	0
+Naloxone·HCl	median	-2.855318	-2.336216	0.519102	0	0	0
+Naloxone·HCl	mean	-2.780154	-2.319468	0.460686	0	0	0
+Naloxone·HCl	trim_one	-2.820289	-2.334366	0.485924	0	0	0
+Naltrexone·HCl	median	-0.999062	-0.47996	0.519102	0	0	0
+Naltrexone·HCl	mean	-0.923899	-0.463213	0.460686	0	0	0
+Naltrexone·HCl	trim_one	-0.964034	-0.47811	0.485924	0	0	0
+Naratriptan·HCl	median	-2.984696	-2.465594	0.519102	0	0	0
+Naratriptan·HCl	mean	-2.909532	-2.448846	0.460686	0	0	0
+Naratriptan·HCl	trim_one	-2.949667	-2.463743	0.485924	0	0	0
+Nebivolol·HCl	median	-2.764697	-2.245595	0.519102	0	0	0
+Nebivolol·HCl	mean	-2.689534	-2.228848	0.460686	0	0	0
+Nebivolol·HCl	trim_one	-2.729669	-2.243745	0.485924	0	0	0
+Nevirapine	median	-2.449155	-1.930053	0.519102	0	0	0
+Nevirapine	mean	-2.373991	-1.913305	0.460686	0	0	0
+Nevirapine	trim_one	-2.414126	-1.928203	0.485924	0	0	0
+Nifedipine	median	-1.903216	-1.384114	0.519102	0	0	0
+Nifedipine	mean	-1.828052	-1.367366	0.460686	0	0	0
+Nifedipine	trim_one	-1.868188	-1.382264	0.485924	0	0	0
+Nilotinib	median	-1.002979	-0.483877	0.519102	0	0	0
+Nilotinib	mean	-0.927816	-0.46713	0.460686	0	0	0
+Nilotinib	trim_one	-0.967951	-0.482027	0.485924	0	0	0
+Nimodipine	median	-2.525681	-2.006579	0.519102	0	0	0
+Nimodipine	mean	-2.450518	-1.989832	0.460686	0	0	0
+Nimodipine	trim_one	-2.490653	-2.004729	0.485924	0	0	0
+Nitrofurantoin	median	-2.753081	-2.233979	0.519102	0	0	0
+Nitrofurantoin	mean	-2.677918	-2.217232	0.460686	0	0	0
+Nitrofurantoin	trim_one	-2.718053	-2.232129	0.485924	0	0	0
+Nortriptyline·HCl	median	-1.99288	-1.473778	0.519102	0	0	0
+Nortriptyline·HCl	mean	-1.917716	-1.45703	0.460686	0	0	0
+Nortriptyline·HCl	trim_one	-1.957851	-1.471927	0.485924	0	0	0
+Omeprazole	median	-0.293141	0.225961	0.519102	0	0	0
+Omeprazole	mean	-0.217977	0.242709	0.460686	0	0	0
+Omeprazole	trim_one	-0.258112	0.227811	0.485924	0	0	0
+Ondansetron	median	0.32552	0.844622	0.519102	0	0	0
+Ondansetron	mean	0.400684	0.86137	0.460686	0	0	1
+Ondansetron	trim_one	0.360548	0.846472	0.485924	0	0	1
+Orlistat	median	-2.303869	-1.784767	0.519102	0	0	0
+Orlistat	mean	-2.228705	-1.768019	0.460686	0	0	0
+Orlistat	trim_one	-2.26884	-1.782916	0.485924	0	0	0
+Oseltamivir Phosphate	median	-1.007446	-0.488344	0.519102	0	0	0
+Oseltamivir Phosphate	mean	-0.932283	-0.471597	0.460686	0	0	0
+Oseltamivir Phosphate	trim_one	-0.972418	-0.486494	0.485924	0	0	0
+Oxaprozin	median	-2.931542	-2.41244	0.519102	0	0	0
+Oxaprozin	mean	-2.856378	-2.395692	0.460686	0	0	0
+Oxaprozin	trim_one	-2.896513	-2.410589	0.485924	0	0	0
+Oxazepam	median	-3.373266	-2.854164	0.519102	0	0	0
+Oxazepam	mean	-3.298102	-2.837416	0.460686	0	0	0
+Oxazepam	trim_one	-3.338237	-2.852314	0.485924	0	0	0
+Oxcarbazepine	median	-1.083742	-0.56464	0.519102	0	0	0
+Oxcarbazepine	mean	-1.008579	-0.547893	0.460686	0	0	0
+Oxcarbazepine	trim_one	-1.048714	-0.56279	0.485924	0	0	0
+Oxtriphylline	median	0.215475	0.734577	0.519102	0	0	0
+Oxtriphylline	mean	0.290638	0.751324	0.460686	0	0	0
+Oxtriphylline	trim_one	0.250503	0.736427	0.485924	0	0	0
+Oxybutynin Chloride	median	-1.983559	-1.464457	0.519102	0	0	0
+Oxybutynin Chloride	mean	-1.908395	-1.447709	0.460686	0	0	0
+Oxybutynin Chloride	trim_one	-1.948531	-1.462607	0.485924	0	0	0
+Palonosetron·HCl	median	-1.490634	-0.971532	0.519102	0	0	0
+Palonosetron·HCl	mean	-1.41547	-0.954784	0.460686	0	0	0
+Palonosetron·HCl	trim_one	-1.455606	-0.969682	0.485924	0	0	0
+Pantoprazole	median	-0.742266	-0.223164	0.519102	0	0	0
+Pantoprazole	mean	-0.667103	-0.206417	0.460686	0	0	0
+Pantoprazole	trim_one	-0.707238	-0.221314	0.485924	0	0	0
+Paroxetine·HCl	median	-0.149965	0.369137	0.519102	0	0	0
+Paroxetine·HCl	mean	-0.074801	0.385885	0.460686	0	0	0
+Paroxetine·HCl	trim_one	-0.114936	0.370988	0.485924	0	0	0
+Perindopril Erbumine	median	-1.539753	-1.020651	0.519102	0	0	0
+Perindopril Erbumine	mean	-1.464589	-1.003903	0.460686	0	0	0
+Perindopril Erbumine	trim_one	-1.504724	-1.018801	0.485924	0	0	0
+PF-04191834-00	median	-0.273304	0.245798	0.519102	0	0	0
+PF-04191834-00	mean	-0.198141	0.262545	0.460686	0	0	0
+PF-04191834-00	trim_one	-0.238276	0.247648	0.485924	0	0	0
+PF-04995274-00	median	1.634674	2.153776	0.519102	0	0	0
+PF-04995274-00	mean	1.709838	2.170524	0.460686	0	0	0
+PF-04995274-00	trim_one	1.669702	2.155626	0.485924	0	0	0
+PF-05019702-00	median	0.691995	1.211097	0.519102	0	0	0
+PF-05019702-00	mean	0.767158	1.227844	0.460686	0	0	0
+PF-05019702-00	trim_one	0.727023	1.212947	0.485924	0	0	0
+PF-05416266-00	median	-0.680459	-0.161357	0.519102	0	0	0
+PF-05416266-00	mean	-0.605296	-0.14461	0.460686	0	0	0
+PF-05416266-00	trim_one	-0.645431	-0.159507	0.485924	0	0	0
+Phenelzine Sulfate	median	-2.349559	-1.830457	0.519102	0	0	0
+Phenelzine Sulfate	mean	-2.274395	-1.813709	0.460686	0	0	0
+Phenelzine Sulfate	trim_one	-2.314531	-1.828607	0.485924	0	0	0
+Pindolol	median	-0.576766	-0.057664	0.519102	0	0	0
+Pindolol	mean	-0.501602	-0.040916	0.460686	0	0	0
+Pindolol	trim_one	-0.541737	-0.055814	0.485924	0	0	0
+Pioglitazone·HCl	median	-1.467553	-0.948451	0.519102	0	0	0
+Pioglitazone·HCl	mean	-1.39239	-0.931704	0.460686	0	0	0
+Pioglitazone·HCl	trim_one	-1.432525	-0.946601	0.485924	0	0	0
+Posaconazole	median	-0.728773	-0.209671	0.519102	0	0	0
+Posaconazole	mean	-0.65361	-0.192924	0.460686	0	0	0
+Posaconazole	trim_one	-0.693745	-0.207821	0.485924	0	0	0
+Pramipexole Dihydrochloride Monohydrate	median	-1.674238	-1.155136	0.519102	0	0	0
+Pramipexole Dihydrochloride Monohydrate	mean	-1.599075	-1.138389	0.460686	0	0	0
+Pramipexole Dihydrochloride Monohydrate	trim_one	-1.63921	-1.153286	0.485924	0	0	0
+Prasugrel	median	-2.15366	-1.634558	0.519102	0	0	0
+Prasugrel	mean	-2.078497	-1.617811	0.460686	0	0	0
+Prasugrel	trim_one	-2.118632	-1.632708	0.485924	0	0	0
+Pregabalin	median	-2.463776	-1.944674	0.519102	0	0	0
+Pregabalin	mean	-2.388613	-1.927927	0.460686	0	0	0
+Pregabalin	trim_one	-2.428748	-1.942824	0.485924	0	0	0
+Primidone	median	0.430148	0.94925	0.519102	0	0	0
+Primidone	mean	0.505312	0.965998	0.460686	0	0	0
+Primidone	trim_one	0.465177	0.9511	0.485924	0	0	0
+Probenecid	median	-1.098897	-0.579795	0.519102	0	0	0
+Probenecid	mean	-1.023733	-0.563047	0.460686	0	0	0
+Probenecid	trim_one	-1.063869	-0.577945	0.485924	0	0	0
+Propranolol·HCl	median	-0.934939	-0.415837	0.519102	0	0	0
+Propranolol·HCl	mean	-0.859775	-0.399089	0.460686	0	0	0
+Propranolol·HCl	trim_one	-0.899911	-0.413987	0.485924	0	0	0
+Protriptyline·HCl	median	-1.44997	-0.930868	0.519102	0	0	0
+Protriptyline·HCl	mean	-1.374806	-0.91412	0.460686	0	0	0
+Protriptyline·HCl	trim_one	-1.414942	-0.929018	0.485924	0	0	0
+Pyrazinamide	median	-0.684153	-0.165051	0.519102	0	0	0
+Pyrazinamide	mean	-0.608989	-0.148303	0.460686	0	0	0
+Pyrazinamide	trim_one	-0.649125	-0.163201	0.485924	0	0	0
+Pyridostigmine Bromide	median	-2.236774	-1.717672	0.519102	0	0	0
+Pyridostigmine Bromide	mean	-2.16161	-1.700924	0.460686	0	0	0
+Pyridostigmine Bromide	trim_one	-2.201745	-1.715822	0.485924	0	0	0
+Quercetin	median	-0.52712	-0.008018	0.519102	0	0	0
+Quercetin	mean	-0.451956	0.00873	0.460686	0	0	0
+Quercetin	trim_one	-0.492091	-0.006168	0.485924	0	0	0
+Quinidine·HCl·H2O	median	-0.172604	0.346498	0.519102	0	0	0
+Quinidine·HCl·H2O	mean	-0.097441	0.363245	0.460686	0	0	0
+Quinidine·HCl·H2O	trim_one	-0.137576	0.348348	0.485924	0	0	0
+Rabeprazole·Na	median	-2.108106	-1.589004	0.519102	0	0	0
+Rabeprazole·Na	mean	-2.032942	-1.572256	0.460686	0	0	0
+Rabeprazole·Na	trim_one	-2.073077	-1.587154	0.485924	0	0	0
+Raltegravir	median	-0.478658	0.040444	0.519102	0	0	0
+Raltegravir	mean	-0.403494	0.057191	0.460686	0	0	0
+Raltegravir	trim_one	-0.44363	0.042294	0.485924	0	0	0
+Ramipril	median	0.131354	0.650456	0.519102	0	0	1
+Ramipril	mean	0.206518	0.667204	0.460686	0	0	1
+Ramipril	trim_one	0.166382	0.652306	0.485924	0	0	1
+Rasagiline Mesylate	median	-0.706957	-0.187855	0.519102	0	0	0
+Rasagiline Mesylate	mean	-0.631794	-0.171108	0.460686	0	0	0
+Rasagiline Mesylate	trim_one	-0.671929	-0.186005	0.485924	0	0	0
+Repaglinide	median	0.121635	0.640737	0.519102	0	0	0
+Repaglinide	mean	0.196799	0.657485	0.460686	0	0	0
+Repaglinide	trim_one	0.156664	0.642587	0.485924	0	0	0
+Rifabutin	median	-1.262705	-0.743603	0.519102	0	0	0
+Rifabutin	mean	-1.187542	-0.726856	0.460686	0	0	0
+Rifabutin	trim_one	-1.227677	-0.741753	0.485924	0	0	0
+Rifampin	median	-1.996706	-1.477604	0.519102	0	0	0
+Rifampin	mean	-1.921543	-1.460857	0.460686	0	0	0
+Rifampin	trim_one	-1.961678	-1.475754	0.485924	0	0	0
+Riluzole·HCl	median	-1.288709	-0.769607	0.519102	0	0	0
+Riluzole·HCl	mean	-1.213545	-0.752859	0.460686	0	0	0
+Riluzole·HCl	trim_one	-1.25368	-0.767757	0.485924	0	0	0
+Rivastigmine Tartrate	median	-0.361255	0.157847	0.519102	0	0	0
+Rivastigmine Tartrate	mean	-0.286091	0.174595	0.460686	0	0	0
+Rivastigmine Tartrate	trim_one	-0.326226	0.159697	0.485924	0	0	0
+Rizatriptan Benzoate	median	-1.101867	-0.582765	0.519102	0	0	0
+Rizatriptan Benzoate	mean	-1.026703	-0.566017	0.460686	0	0	0
+Rizatriptan Benzoate	trim_one	-1.066839	-0.580915	0.485924	0	0	0
+Ropinirole·HCl	median	-0.836409	-0.317307	0.519102	0	0	0
+Ropinirole·HCl	mean	-0.761245	-0.300559	0.460686	0	0	0
+Ropinirole·HCl	trim_one	-0.801381	-0.315457	0.485924	0	0	0
+Rosiglitazone	median	-1.686186	-1.167084	0.519102	0	0	0
+Rosiglitazone	mean	-1.611023	-1.150337	0.460686	0	0	0
+Rosiglitazone	trim_one	-1.651158	-1.165234	0.485924	0	0	0
+Rufinamide	median	0.044436	0.563538	0.519102	0	0	0
+Rufinamide	mean	0.1196	0.580286	0.460686	0	0	0
+Rufinamide	trim_one	0.079465	0.565388	0.485924	0	0	0
+SD-7300	median	-1.051167	-0.532065	0.519102	0	0	0
+SD-7300	mean	-0.976003	-0.515317	0.460686	0	0	0
+SD-7300	trim_one	-1.016139	-0.530215	0.485924	0	0	0
+Selegiline·HCl	median	-1.181936	-0.662834	0.519102	0	0	0
+Selegiline·HCl	mean	-1.106772	-0.646086	0.460686	0	0	0
+Selegiline·HCl	trim_one	-1.146908	-0.660984	0.485924	0	0	0
+Sertraline·HCl	median	0.494814	1.013916	0.519102	0	0	0
+Sertraline·HCl	mean	0.569977	1.030663	0.460686	0	0	0
+Sertraline·HCl	trim_one	0.529842	1.015766	0.485924	0	0	0
+Sildenafil Citrate	median	-0.110877	0.408225	0.519102	0	0	0
+Sildenafil Citrate	mean	-0.035714	0.424972	0.460686	0	0	0
+Sildenafil Citrate	trim_one	-0.075849	0.410075	0.485924	0	0	0
+Simvastatin	median	-0.065234	0.453868	0.519102	0	0	0
+Simvastatin	mean	0.00993	0.470616	0.460686	0	0	0
+Simvastatin	trim_one	-0.030206	0.455718	0.485924	0	0	0
+Sitagliptin Phosphate	median	-0.976034	-0.456932	0.519102	0	0	0
+Sitagliptin Phosphate	mean	-0.90087	-0.440184	0.460686	0	0	0
+Sitagliptin Phosphate	trim_one	-0.941005	-0.455082	0.485924	0	0	0
+Spironolactone	median	-0.289415	0.229687	0.519102	0	0	0
+Spironolactone	mean	-0.214251	0.246435	0.460686	0	0	0
+Spironolactone	trim_one	-0.254386	0.231538	0.485924	0	0	0
+Sulfamethoxazole	median	1.044618	1.56372	0.519102	0	0	0
+Sulfamethoxazole	mean	1.119782	1.580468	0.460686	0	0	0
+Sulfamethoxazole	trim_one	1.079646	1.56557	0.485924	0	0	0
+Sulindac	median	-0.549721	-0.030619	0.519102	0	0	0
+Sulindac	mean	-0.474558	-0.013872	0.460686	0	0	0
+Sulindac	trim_one	-0.514693	-0.028769	0.485924	0	0	0
+Tacrolimus	median	-0.551342	-0.03224	0.519102	0	0	0
+Tacrolimus	mean	-0.476178	-0.015492	0.460686	0	0	0
+Tacrolimus	trim_one	-0.516313	-0.03039	0.485924	0	0	0
+Tadalafil	median	-0.104496	0.414606	0.519102	0	0	0
+Tadalafil	mean	-0.029332	0.431354	0.460686	0	0	0
+Tadalafil	trim_one	-0.069468	0.416456	0.485924	0	0	0
+Tamsulosin·HCl	median	0.309435	0.828537	0.519102	0	0	0
+Tamsulosin·HCl	mean	0.384599	0.845285	0.460686	0	0	0
+Tamsulosin·HCl	trim_one	0.344463	0.830387	0.485924	0	0	0
+Telmisartan	median	-1.526894	-1.007792	0.519102	0	0	0
+Telmisartan	mean	-1.45173	-0.991044	0.460686	0	0	0
+Telmisartan	trim_one	-1.491865	-1.005941	0.485924	0	0	0
+Temazepam	median	-2.59377	-2.074668	0.519102	0	0	0
+Temazepam	mean	-2.518607	-2.057921	0.460686	0	0	0
+Temazepam	trim_one	-2.558742	-2.072818	0.485924	0	0	0
+Terazosin·HCl	median	-0.737942	-0.21884	0.519102	0	0	0
+Terazosin·HCl	mean	-0.662778	-0.202092	0.460686	0	0	0
+Terazosin·HCl	trim_one	-0.702914	-0.21699	0.485924	0	0	0
+Tetrabenazine	median	-1.443446	-0.924344	0.519102	0	0	0
+Tetrabenazine	mean	-1.368282	-0.907596	0.460686	0	0	0
+Tetrabenazine	trim_one	-1.408417	-0.922494	0.485924	0	0	0
+Thalidomide	median	-0.441026	0.078076	0.519102	0	0	0
+Thalidomide	mean	-0.365862	0.094824	0.460686	0	0	0
+Thalidomide	trim_one	-0.405998	0.079926	0.485924	0	0	0
+Theophylline	median	1.821017	2.340119	0.519102	0	0	0
+Theophylline	mean	1.896181	2.356867	0.460686	0	0	0
+Theophylline	trim_one	1.856045	2.341969	0.485924	0	0	0
+Tizanidine·HCl	median	-0.488942	0.03016	0.519102	0	0	0
+Tizanidine·HCl	mean	-0.413779	0.046907	0.460686	0	0	0
+Tizanidine·HCl	trim_one	-0.453914	0.03201	0.485924	0	0	0
+Tolterodine Tartrate	median	-0.27192	0.247182	0.519102	0	0	0
+Tolterodine Tartrate	mean	-0.196756	0.26393	0.460686	0	0	0
+Tolterodine Tartrate	trim_one	-0.236891	0.249032	0.485924	0	0	0
+Topiramate	median	0.521676	1.040778	0.519102	0	0	0
+Topiramate	mean	0.596839	1.057525	0.460686	0	0	0
+Topiramate	trim_one	0.556704	1.042628	0.485924	0	0	0
+Trandolapril	median	-1.170357	-0.651255	0.519102	0	0	0
+Trandolapril	mean	-1.095193	-0.634507	0.460686	0	0	0
+Trandolapril	trim_one	-1.135328	-0.649405	0.485924	0	0	0
+Tranylcypromine Hemisulfate	median	-0.133102	0.386	0.519102	0	0	0
+Tranylcypromine Hemisulfate	mean	-0.057938	0.402748	0.460686	0	0	0
+Tranylcypromine Hemisulfate	trim_one	-0.098074	0.38785	0.485924	0	0	0
+Trazodone·HCl	median	-1.187146	-0.668044	0.519102	0	0	0
+Trazodone·HCl	mean	-1.111983	-0.651297	0.460686	0	0	0
+Trazodone·HCl	trim_one	-1.152118	-0.666194	0.485924	0	0	0
+Triamterene	median	-1.041548	-0.522446	0.519102	0	0	0
+Triamterene	mean	-0.966384	-0.505698	0.460686	0	0	0
+Triamterene	trim_one	-1.006519	-0.520595	0.485924	0	0	0
+Triazolam	median	-2.63145	-2.112348	0.519102	0	0	0
+Triazolam	mean	-2.556286	-2.0956	0.460686	0	0	0
+Triazolam	trim_one	-2.596422	-2.110498	0.485924	0	0	0
+Trihexyphenidyl·HCl	median	-1.0983	-0.579198	0.519102	0	0	0
+Trihexyphenidyl·HCl	mean	-1.023136	-0.56245	0.460686	0	0	0
+Trihexyphenidyl·HCl	trim_one	-1.063272	-0.577348	0.485924	0	0	0
+Trimipramine Maleate	median	0.233656	0.752759	0.519102	0	0	0
+Trimipramine Maleate	mean	0.30882	0.769506	0.460686	0	0	0
+Trimipramine Maleate	trim_one	0.268685	0.754609	0.485924	0	0	0
+Ursodiol	median	-1.889134	-1.370032	0.519102	0	0	0
+Ursodiol	mean	-1.81397	-1.353284	0.460686	0	0	0
+Ursodiol	trim_one	-1.854106	-1.368182	0.485924	0	0	0
+Valganciclovir·HCl	median	0.871302	1.390404	0.519102	0	0	0
+Valganciclovir·HCl	mean	0.946465	1.407151	0.460686	0	0	0
+Valganciclovir·HCl	trim_one	0.90633	1.392254	0.485924	0	0	0
+Varenicline Tartrate	median	0.223966	0.743068	0.519102	0	0	0
+Varenicline Tartrate	mean	0.29913	0.759816	0.460686	0	0	0
+Varenicline Tartrate	trim_one	0.258994	0.744918	0.485924	0	0	0
+Verapamil·HCl	median	-0.271847	0.247255	0.519102	0	0	0
+Verapamil·HCl	mean	-0.196683	0.264003	0.460686	0	0	0
+Verapamil·HCl	trim_one	-0.236818	0.249105	0.485924	0	0	0
+Vigabatrin	median	-0.823858	-0.304756	0.519102	0	0	0
+Vigabatrin	mean	-0.748694	-0.288008	0.460686	0	0	0
+Vigabatrin	trim_one	-0.788829	-0.302906	0.485924	0	0	0
+Voriconazole	median	0.0456	0.564702	0.519102	0	0	0
+Voriconazole	mean	0.120764	0.58145	0.460686	0	0	0
+Voriconazole	trim_one	0.080629	0.566552	0.485924	0	0	0
+WAY-202041	median	-1.251825	-0.732723	0.519102	0	0	0
+WAY-202041	mean	-1.176661	-0.715975	0.460686	0	0	0
+WAY-202041	trim_one	-1.216796	-0.730872	0.485924	0	0	0
+Zafirlukast	median	-0.957027	-0.437925	0.519102	0	0	0
+Zafirlukast	mean	-0.881864	-0.421178	0.460686	0	0	0
+Zafirlukast	trim_one	-0.921999	-0.436075	0.485924	0	0	0
+Ziprasidone	median	-0.212074	0.307028	0.519102	0	0	0
+Ziprasidone	mean	-0.13691	0.323776	0.460686	0	0	0
+Ziprasidone	trim_one	-0.177046	0.308878	0.485924	0	0	0
+Zolmitriptan	median	-0.09663	0.422473	0.519102	0	0	0
+Zolmitriptan	mean	-0.021466	0.43922	0.460686	0	0	0
+Zolmitriptan	trim_one	-0.061601	0.424323	0.485924	0	0	0

@@ -121,6 +121,21 @@ class Synthetic(unittest.TestCase):
         (o / "consumer_links.tsv").write_text(links)
         return hp.load_package(tmp / "p")
 
+    def test_physiological_keys_and_links_cannot_hide_or_duplicate_rows(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder = Path(t)
+            p = self.pkg(folder, self.L)
+            tab = p["dir"] / "hypotheses.tsv"
+            tab.write_text("hyp_id\tstatus\nX1\tfirst\nX1\tsecond\n")
+            with self.assertRaisesRegex(hp.PackageError, "duplicate hyp_id X1"):
+                hp.load_package(folder / "p")
+            tab.write_text("hyp_id\twithdrawn\nX1\ttrue\n")
+            with self.assertRaisesRegex(hp.PackageError, "current rows"):
+                hp.load_package(folder / "p")
+            p["links"] = [dict(hyp_id="X1", inv_id="INV-9")] * 2
+            with self.assertRaisesRegex(hp.PackageError, "duplicate consumer link"):
+                hp.record_for([p], "INV-9")
+
     L = "hyp_id\tkind\tneed_id\tinv_id\tcard_ids\tlink_state\tcarried_check\tsource\n"
     INVS = {"INV-9": {"next_test": "a d-APV arm", "intervention": "tool"}}
 
@@ -260,6 +275,98 @@ class Reader(unittest.TestCase):
             errs = hp.validate_manifest(m)
             for frag in ("required", "not found", "names the investigation"):
                 self.assertTrue(any(frag in e for e in errs), frag)
+
+    def test_public_evidence_stays_in_its_table_and_retains_corrections(self):
+        packages = hp.load_all()
+        dca = next(row for row in hp.comparison_for(packages, "INV-07")["rows"] if row["key"] == "C-PDK1")
+        self.assertEqual(["D07", "D08"], [r["prop_id"] for r in dca["decisive_cited"]])
+        self.assertEqual(["A3D09", "A3D10"], [r["source_prop_id"] for r in dca["source_mappings"]])
+        result = hp.comparison_for(packages, "INV-08")
+        rows = {r["key"]: r for r in result["rows"]}
+        for key in ["C-K1", "C-K6"]:
+            self.assertNotIn("dec:D20", rows[key]["source_refs"])
+            self.assertEqual(rows[key]["supersessions"][0]["prop_id"], "D20")
+            self.assertIn("SCI48", rows[key]["supersessions"][0]["reason"])
+        self.assertIn("D20 superseded", hp._brief_cmp(result))
+        self.assertTrue(any("supersedes SCI46 row D20" in source["why"] for source in result["sources"]))
+        self.assertEqual([r["prop_id"] for r in rows["C-K1"]["decisive_cited"]],
+                         [f"D{i:02}" for i in range(1, 12)] + ["D21"])
+
+    def test_current_measurement_wording_is_scoped_and_traced(self):
+        packages = hp.load_all()
+        result = hp.comparison_for(packages, "INV-08")
+        rows = {r["key"]: r for r in result["rows"]}
+        k6 = rows["C-K6"]
+        self.assertIn("comparator", k6["row"]["compound_or_probe"])
+        self.assertIn("two genes", k6["row"]["documented_action_and_limits"])
+        self.assertEqual(set(k6["correction_refs"]), {"cmp:C-K6", "meas:M-K4"})
+        self.assertEqual(set(rows["C-K2"]["correction_refs"]), {"meas:M-K4"})
+        self.assertFalse(rows["C-K1"]["correction_refs"])
+        self.assertNotIn("2 of 105", str(result))
+        self.assertIn("comparison_corrections.tsv", hp._brief_cmp(result))
+        with self.assertRaisesRegex(hp.PackageError, "stale comparison correction"):
+            hp._apply_corrections(packages, hp._tsv_lined(hp.MANIFEST.with_name("comparison_corrections.tsv")))
+
+    def test_revision_inventory_detects_missing_truncated_or_changed_corrections(self):
+        with tempfile.TemporaryDirectory() as t:
+            manifest = Path(t) / hp.MANIFEST.name
+            manifest.write_bytes(hp.MANIFEST.read_bytes())
+            corrections = manifest.with_name("comparison_corrections.tsv")
+            supersessions = manifest.with_name("comparison_supersessions.tsv")
+            with self.assertRaisesRegex(hp.PackageError, "incomplete or changed"):
+                hp.load_all(manifest)
+            supersessions.write_bytes(hp.MANIFEST.with_name(supersessions.name).read_bytes())
+            lines = hp.MANIFEST.with_name(corrections.name).read_text().splitlines()
+            for end in range(len(lines)):
+                with self.subTest(end=end):
+                    if end:
+                        corrections.write_text("\n".join(lines[:end]) + "\n")
+                    with self.assertRaisesRegex(hp.PackageError, "incomplete or changed"):
+                        hp.load_all(manifest)
+            corrections.write_text("\n".join(lines) + " altered\n")
+            with self.assertRaisesRegex(hp.PackageError, "incomplete or changed"):
+                hp.load_all(manifest)
+            corrections.write_text("\n".join([lines[0], *reversed(lines[1:])]) + "\n")
+            self.assertEqual(len(hp.load_all(manifest)), len(hp.read_manifest()))
+            supersessions.unlink()
+            with self.assertRaisesRegex(hp.PackageError, "incomplete or changed"):
+                hp.load_all(manifest)
+
+    def test_supersession_cycle_cannot_remove_all_evidence(self):
+        pkgs = [dict(name=n, inv_id="INV", role="pharmacological_comparison", state="OK",
+                     dec={"D01": {}}, refs={"dec:D01": n}) for n in "ABC"]
+        with tempfile.TemporaryDirectory() as t:
+            path = Path(t) / "comparison_supersessions.tsv"
+            path.write_text("package\tprop_id\treplacement_package\treason\n"
+                            "A\tD01\tB\tchange\nB\tD01\tC\tchange\nC\tD01\tA\tchange\n")
+            with self.assertRaisesRegex(hp.PackageError, "circular supersession"):
+                hp._apply_supersessions(pkgs, hp._tsv_lined(path))
+
+    def test_padded_proposition_cannot_shadow_an_id(self):
+        with tempfile.TemporaryDirectory() as t:
+            out = Path(t) / "engine"
+            out.mkdir()
+            (out / "comparison.tsv").write_text("row_id\tname\nA\t1\n")
+            (out / "decisive.tsv").write_text("prop_id\tstatement\nD01\tx\nD01 \ty\n")
+            with self.assertRaisesRegex(hp.PackageError, "padded identifier"):
+                hp.load_comparison(Path(t))
+
+    def test_only_unique_scoped_deterministic_proposition_ids_resolve(self):
+        pkg = {"dec": {"D01": {}, "D02": {}}, "id_map": {
+            "D01": {"source_prop_id": "A3D04", "source_table": "a3"},
+            "D02": {"source_prop_id": "A3D04", "source_table": "a4"}}}
+        row = {"source_locator_depth": "A3D04; D01-D02", "note": "D02"}
+        self.assertEqual(hp._comparison_citations(pkg, row), ([], [], ["A3D04", "D01-D02"]))
+        pkg["id_map"]["D02"]["source_prop_id"] = "A4D04"
+        self.assertEqual(hp._comparison_citations(pkg, row), (["D01"], [], ["D01-D02"]))
+
+    def test_repeated_comparison_ids_never_overwrite_an_earlier_row(self):
+        with tempfile.TemporaryDirectory() as t:
+            out = Path(t) / "engine"
+            out.mkdir()
+            (out / "comparison.tsv").write_text("row_id\tname\nA (first)\t1\nA (second)\t2\n")
+            with self.assertRaisesRegex(hp.PackageError, "duplicate cmp"):
+                hp.load_comparison(Path(t))
 
     def test_comparison_on_real_data_stays_apart_from_hypotheses(self):
         pkgs = hp.load_all()

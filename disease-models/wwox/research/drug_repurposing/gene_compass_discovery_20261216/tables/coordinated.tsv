@@ -1,0 +1,47 @@
+assay	mode	n	axis	status	missing	valid_configurations	invalid_configurations	baseline	baseline_lo	baseline_hi	drug_shift	drug_shift_lo	drug_shift_hi	reference_shift	reference_shift_lo	reference_shift_hi	distance_gain	distance_gain_lo	distance_gain_hi	interaction	interaction_lo	interaction_hi	joint_ge	allocations	robust
+organoid	baseline	2/4	state	incomplete_markers	KLK6,ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+organoid	baseline	2/4	state_minus_lineage	incomplete_markers	KLK6,ERMN,OPALIN,FA2H,SOX10,OLIG1,OLIG2	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+cortex	baseline	4/3	state	observed	-	48	0	-1.010224	-1.260234	-0.770075	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+cortex	baseline	4/3	state_minus_lineage	observed	-	192	0	-0.560666	-0.972101	-0.143666	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+hippocampus	baseline	2/3	state	incomplete_markers	KLK6,ERMN	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+hippocampus	baseline	2/3	state_minus_lineage	incomplete_markers	KLK6,ERMN	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+nestin	baseline	2/2	state	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+nestin	baseline	2/2	state_minus_lineage	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+null	baseline	3/2	state	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+null	baseline	3/2	state_minus_lineage	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+P47T_HPC	baseline	5/5	state	observed	-	66	0	0.094064	-0.258112	0.436111	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+P47T_HPC	baseline	5/5	state_minus_lineage	observed	-	264	0	0.271529	-0.056565	0.61967	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+P47T_PFC	baseline	5/5	state	observed	-	66	0	-0.59077	-0.766473	-0.443722	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+P47T_PFC	baseline	5/5	state_minus_lineage	observed	-	264	0	-0.487644	-0.670177	-0.345093	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+P47T_CTX	baseline	5/5	state	observed	-	66	0	-0.337667	-0.539241	-0.214053	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+P47T_CTX	baseline	5/5	state_minus_lineage	observed	-	264	0	-0.078884	-0.304488	0.099317	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+P47T_CB	baseline	4/3	state	observed	-	48	0	0.438635	0.247091	0.63279	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+P47T_CB	baseline	4/3	state_minus_lineage	observed	-	192	0	0.267991	0.109578	0.493503	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+beta-sitosterol_1h	reference	4/4	state	observed	-	54	0	NA	NA	NA	-0.033772	-0.229845	0.201895	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+beta-sitosterol_1h	reference	4/4	state_minus_lineage	observed	-	216	0	NA	NA	NA	-0.065109	-0.302982	0.172864	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+beta-sitosterol_6h	reference	4/4	state	observed	-	54	0	NA	NA	NA	-0.296706	-0.436263	-0.22089	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+beta-sitosterol_6h	reference	4/4	state_minus_lineage	observed	-	216	0	NA	NA	NA	-0.032601	-0.197861	0.093903	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+stigmasterol_1h	reference	3/3	state	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+stigmasterol_1h	reference	3/3	state_minus_lineage	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+stigmasterol_6h	reference	3/3	state	observed	-	42	0	NA	NA	NA	0.143521	-0.170936	0.491764	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+stigmasterol_6h	reference	3/3	state_minus_lineage	observed	-	168	0	NA	NA	NA	-0.155031	-0.463137	0.176118	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+E6R	four	5/5/6/6	state	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+E6R	four	5/5/6/6	state_minus_lineage	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+2BAct_P14_Control Diet	four	3/3/3/4	state	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+2BAct_P14_Control Diet	four	3/3/3/4	state_minus_lineage	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+2BAct_P19_Control Diet	four	3/3/4/3	state	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+2BAct_P19_Control Diet	four	3/3/4/3	state_minus_lineage	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+genetic_control_P19_olig2-Cre neg.	four	4/4/4/4	state	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+genetic_control_P19_olig2-Cre neg.	four	4/4/4/4	state_minus_lineage	incomplete_markers	KLK6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_NT	reference	3/3	state	incomplete_markers	KLK6,ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_NT	reference	3/3	state_minus_lineage	incomplete_markers	KLK6,ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_IL4	reference	3/3	state	incomplete_markers	KLK6,ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_IL4	reference	3/3	state_minus_lineage	incomplete_markers	KLK6,ERMN,OPALIN,FA2H,SOX10	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_LPS	reference	3/3	state	incomplete_markers	KLK6,ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_LPS	reference	3/3	state_minus_lineage	incomplete_markers	KLK6,ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_LPS_IFNg	reference	3/3	state	incomplete_markers	KLK6,ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+bryostatin-1_24h_LPS_IFNg	reference	3/3	state_minus_lineage	incomplete_markers	KLK6,ERMN,OPALIN,FA2H	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+metformin_Aneg	reference	4/4	state	observed	-	30	0	NA	NA	NA	0.521848	0.249527	0.769165	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1
+metformin_Aneg	reference	4/4	state_minus_lineage	observed	-	120	0	NA	NA	NA	0.423083	-0.032274	0.944827	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+metformin_Apos	reference	4/4	state	observed	-	30	0	NA	NA	NA	-0.262975	-0.528531	0.01739	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0
+metformin_Apos	reference	4/4	state_minus_lineage	observed	-	120	0	NA	NA	NA	0.048621	-0.115885	0.228526	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0

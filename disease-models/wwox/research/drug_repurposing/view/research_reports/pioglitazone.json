@@ -1,0 +1,79 @@
+{
+  "investigation": "INV-07",
+  "title": "Pioglitazone and WWOX loss",
+  "date": "15 December 2026",
+  "summary": "Keep pioglitazone as a comparator for impaired recovery after repeated activity. The genetic transfer test weakens the case for broad developmental rescue. A separate seizure question remains open.",
+  "graph": {
+    "evidence": "Selected RNA markers move closer in a different knockout.",
+    "inference": "The wider response varies by region.",
+    "hypothesis": "Benefit may require impaired reserve under demand.",
+    "experiment": "Measure energy and information together."
+  },
+  "evidence": ["In Ndufs4-deficient mouse cortex, three selected transcripts approached untreated control levels. A broader test of WWOX-associated genes gave opposing drug interactions in cortex and hippocampus."],
+  "inference": ["A response in one metabolic disease may depend on the starting state. Respiratory transcripts in WWOX loss do not isolate complex I as the primary lesion."],
+  "hypothesis": ["Cells with poor energy recovery may sustain meaningful responses for longer if energy supply improves."],
+  "experiment": ["After documenting a deficit, test whether repeated inputs remain distinguishable while energy recovers. Track spontaneous discharges separately."],
+  "limits": ["The drug has not been shown here to restore WWOX function. CNS exposure and pediatric safety remain independent barriers."],
+  "sources": [
+    {"label":"Ndufs4 mouse RNA data, GSE208530","url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208530"},
+    {"label":"Genetic model and functional measurements, Figs. 5 and 8","url":"https://doi.org/10.1111/cpr.70109"}
+  ],
+  "chapters": [
+    {
+      "title":"Where the genetic analogy ends",
+      "takeaway":"Several respiratory modules fall together. The data do not establish that WWOX loss reproduces a complex I disorder.",
+      "table":{"columns":["RNA contrast","Organoid","Cortex","Hippocampus"],"rows":[["NDUFS4","+0.09","−0.11","−0.94"],["Complex I","−0.12","−0.04","−0.53"],["Complex III","−0.31","−0.24","−0.89"],["PPARG","+0.54","+0.40","+0.17"]]},
+      "sections":[
+        {"label":"What the numbers mean","paragraphs":["Differences are knockout minus control means of log2(1 + normalized abundance). Complex rows are medians over measurable nuclear subunits. Human organoids at week 15 have four knockout and two control libraries. Neuronal Wwox deletion at mouse P17 has three knockout libraries in each region and four cortical and two hippocampal controls."]},
+        {"label":"Cell composition matters","paragraphs":["Omitting one cortex library at a time changes the sign for complex I. In hippocampal nuclear pools the large bulk Ndufs4 decline is absent in excitatory assignments and reverses in inhibitory assignments. Pparg RNA rises in the former and falls in the latter. One pool per genotype leaves animal variability unknown. No protein activity was measured."]}
+      ],
+      "sources":[
+        {"label":"Human organoids, GSE156243","url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE156243"},
+        {"label":"Cortex, GSE158682","url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158682"},
+        {"label":"Hippocampus, GSE158681","url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158681"},
+        {"label":"Hippocampal nuclear pools, GSE158684","url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158684"}
+      ]
+    },
+    {
+      "title":"The three genes and the wider test",
+      "takeaway":"Two transcripts rise and a third moves down toward the reference. This still leaves open whether the circuit retains inhibition.",
+      "table":{"columns":["Ndufs4 cortex","KO gap","KO drug shift","Residual gap"],"rows":[["Arc","−1.82","+0.91","−0.91"],["Egr1","−1.21","+1.12","−0.09"],["Nptx2","+1.07","−0.60","+0.47"]]},
+      "sections":[
+        {"label":"An untreated reference","paragraphs":["The drug also lowers Arc in healthy cortex by 0.83 log units. Comparing treated groups alone overstates convergence. Accounting for nine early genes reduces the average Arc and Egr1 interaction from +1.51 to +0.30."]},
+        {"label":"An independent direction for selection","paragraphs":["Use 990 cortical and 987 hippocampal genes with concordant directions in the WWOX organoid and cortex data. Select abnormalities with one mutant and one control vehicle library. Evaluate with the other vehicle pair and both treated groups. There are only two libraries per arm.","After orienting expression toward the WWOX reference, the response difference between genotypes was positive in all four cortical splits and negative in all four hippocampal splits. Splits reuse the same data. The cortical distance gain exceeded the median after sign shuffling by only 0.001 to 0.025 log units."]}
+      ],
+      "sources":[
+        {"label":"Mouse count table, GSE208530","url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208530"},
+        {"label":"Standard cortical screen, GSE110256","url":"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110256"}
+      ]
+    },
+    {
+      "title":"Function and timing",
+      "takeaway":"The strongest seizure and motor observations come from two different genetic disorders. Each has a different rival explanation.",
+      "sections":[
+        {"label":"Spontaneous events in Kv1.1-null mice","paragraphs":["Frequency and severity-weighted burden fell by about 80% in four mice. Saline always came first, for two days beginning at P32–33. Five drug days followed. Time and order remain confounded. The nuclear PPARγ2 measurement used a separate protocol. This finding cannot require restoration of a missing Kv1.1 channel. A time-matched comparison is essential."]},
+        {"label":"A slower loss of motor performance","paragraphs":["In Ndufs4-null mice the intervention began on day 25. The first rotarod test was already on treatment. Groups separated on days 40 and 50, with at least six animals per group. Weight and survival also differed. Slower decline, altered endurance and survival selection remain plausible. No acquired developmental milestone was demonstrated."]},
+        {"label":"Energy at rest and during use","paragraphs":["Brain ATP increased in a tissue assay with at least three animals per group. Energy recovery after equal work and the fidelity of repeated signals remain unmeasured. The transcriptome and functional study are not independent confirmations."]}
+      ],
+      "sources":[
+        {"label":"Simeone et al., Results 3.4 and Fig. 6 caption","url":"https://doi.org/10.1016/j.expneurol.2016.08.006"},
+        {"label":"Ndufs4 study, Figs. 5A–F and 8D–E","url":"https://doi.org/10.1111/cpr.70109"}
+      ]
+    },
+    {
+      "title":"What would warrant another study?",
+      "takeaway":"Test preserved function before advancing a metabolic compound. Keep exposure and safety as separate requirements.",
+      "table":{"columns":["Comparator","Check first","Reason to stop"],"rows":[["Pioglitazone","PPARγ response by cell class","Broad activation alone"],["Metformin","AMPK substrate and energy recovery","Lower work or impaired wrapping"],["Riboflavin","FMN and FAD production after uptake","Cofactor gain without function"]]},
+      "sections":[
+        {"label":"A single matched comparison","paragraphs":["Compare each drug separately with vehicle in deficient and corrected human neuron–glia cultures after a documented deficit. Match initial recruitment and measure free exposure. Require recovery of energy and the ability to distinguish evoked patterns without excess spontaneous firing. Verify NPTX2 protein and inhibitory recruitment. Retest after washout."]},
+        {"label":"Separate reasons for caution","paragraphs":["Total CSF in five rhesus monkeys does not establish free pediatric brain exposure. A 16-week pediatric study enrolled children aged 5–12 and excluded known genetic syndromes. Of 28 starters, 25 finished. Three mild neutropenias included one pre-existing case. US labeling advises against pediatric use. Fluid retention and heart failure warrant specific attention."]},
+        {"label":"Coverage","paragraphs":["Public datasets and targeted results, figures, captions and regulatory sections were checked. No full-publication certification or clinical efficacy inference."]}
+      ],
+      "sources":[
+        {"label":"Rhesus pharmacokinetics","url":"https://doi.org/10.1186/1742-2094-8-91"},
+        {"label":"Pediatric eligibility and adverse events","url":"https://doi.org/10.1186/s13229-018-0241-5"},
+        {"label":"ACTOS prescribing information, section 8.4","url":"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c"}
+      ]
+    }
+  ]
+}

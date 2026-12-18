@@ -444,14 +444,68 @@ STUDY_IDENTIFIER = re.compile(
 # So the widening changes no verdict today, which is the only safe moment to install it: the
 # corpus is 15 complete reads on its way to hundreds of thousands, and trio papers are the
 # normal case in this field, not the exception.
+# Speed only (2026-12-07, ADV go): under (?i) the engine tries every alternative at every word start, so a check of the
+# first character comes first. The characters are read from the pattern itself; anything not understood leaves the
+# pattern as it was (slower, never blind). `test_the_first_character_check_changes_no_match` compares both.
+def _first_characters(items) -> tuple[set, bool]:
+    """Character-class parts a match of this parsed pattern can start with, and whether it can match nothing."""
+    found: set = set()
+    for op, value in items:
+        name = str(op)
+        if name in ("AT", "ASSERT", "ASSERT_NOT"):
+            continue
+        if name == "LITERAL":
+            return found | {re.escape(chr(value))}, False
+        if name == "IN":
+            for kind, item in value:
+                if str(kind) == "LITERAL":
+                    found.add(re.escape(chr(item)))
+                elif str(kind) == "RANGE":
+                    found.add(f"{re.escape(chr(item[0]))}-{re.escape(chr(item[1]))}")
+                elif str(kind) == "CATEGORY" and str(item) == "CATEGORY_DIGIT":
+                    found.add(r"\d")
+                else:
+                    raise ValueError(f"class part {kind} {item}")
+            return found, False
+        if name == "BRANCH":
+            parts = [_first_characters(branch) for branch in value[1]]
+        elif name == "SUBPATTERN":
+            parts = [_first_characters(value[-1])]
+        elif name in ("MAX_REPEAT", "MIN_REPEAT"):
+            first, empty = _first_characters(value[2])
+            parts = [(first, empty or value[0] == 0)]
+        else:
+            raise ValueError(name)
+        for first, _ in parts:
+            found |= first
+        if not any(empty for _, empty in parts):
+            return found, False
+    return found, True
+
+
+def quicker(pattern: re.Pattern) -> re.Pattern:
+    """The same search for a pattern that begins with a word boundary and a group, with the first character checked first."""
+    source = pattern.pattern
+    head = source.find(r"\b(")
+    if not 0 <= head <= 6:
+        return pattern
+    try:
+        found, empty = _first_characters(re._parser.parse(source))
+        if empty or not found:
+            return pattern
+        return re.compile(source[:head + 2] + "(?=[" + "".join(sorted(found)) + "])" + source[head + 2:])
+    except Exception:                       # an unknown construct, or an interpreter without this parser
+        return pattern
+
+
 MATERNAL_WORDS = r"maternal(?:ly)?|mothers?(?:'s?)?|materno|materna|madre"
 PATERNAL_WORDS = r"paternal(?:ly)?|fathers?(?:'s?)?|paterno|paterna|padre"
 PARENT_OF_ORIGIN_WORDS = r"parent[- ]of[- ]origin"
-MATERNAL_ORIGIN = re.compile(rf"(?i)\b(?:{MATERNAL_WORDS})\b")
-PATERNAL_ORIGIN = re.compile(rf"(?i)\b(?:{PATERNAL_WORDS})\b")
-PARENT_ORIGIN = re.compile(
+MATERNAL_ORIGIN = quicker(re.compile(rf"(?i)\b(?:{MATERNAL_WORDS})\b"))
+PATERNAL_ORIGIN = quicker(re.compile(rf"(?i)\b(?:{PATERNAL_WORDS})\b"))
+PARENT_ORIGIN = quicker(re.compile(
     rf"(?i)\b(?:{MATERNAL_WORDS}|{PATERNAL_WORDS}|{PARENT_OF_ORIGIN_WORDS})\b"
-)
+))
 
 
 def record_blocks(text: str, rel: str) -> Iterable[tuple[int, str]]:
@@ -486,6 +540,112 @@ def record_blocks(text: str, rel: str) -> Iterable[tuple[int, str]]:
                     break
         return
     yield from semantic_blocks(text)
+
+
+GRAPH_SLOT = '<script id="graph-data" type="application/json">'
+DISTANCE_RULE = 700          # the span two linked parts may have inside a window cut from a long paragraph
+
+
+def graph_records(text: str) -> list[tuple[int, int]] | None:
+    """Spans (start, end) of every node and edge of a graph embedded as JSON in a generated page, or None.
+
+    2026-12-14 (ADV, B1): a page whose data is one embedded graph has records, and a rule that describes one record is
+    judged over that record at any distance, not over a window that moves when anything earlier in the page changes.
+    None when the page has no such graph or it does not parse in the expected shape: the caller then keeps the windows."""
+    start = text.find(GRAPH_SLOT)
+    if start < 0:
+        return None
+    start += len(GRAPH_SLOT)
+    end = text.find("</script>", start)
+    if end < 0:
+        return None
+    decoder, spans = json.JSONDecoder(), []
+
+    def skip(pos: int) -> int:
+        while pos < end and text[pos] in " \t\r\n":
+            pos += 1
+        return pos
+
+    try:
+        pos = skip(start)
+        if text[pos] != "{":
+            return None
+        pos = skip(pos + 1)
+        while text[pos] != "}":
+            key, pos = decoder.raw_decode(text, pos)
+            pos = skip(pos)
+            if text[pos] != ":":
+                return None
+            pos = skip(pos + 1)
+            opener = text[pos]
+            if key in ("nodes", "edges") and opener in "{[":
+                closer = "}" if opener == "{" else "]"
+                pos = skip(pos + 1)
+                while text[pos] != closer:
+                    first = pos
+                    if opener == "{":
+                        _, pos = decoder.raw_decode(text, pos)            # the node id
+                        pos = skip(pos)
+                        if text[pos] != ":":
+                            return None
+                        pos = skip(pos + 1)
+                    _, pos = decoder.raw_decode(text, pos)
+                    spans.append((first, pos))
+                    pos = skip(pos)
+                    if text[pos] == ",":
+                        pos = skip(pos + 1)
+                    elif text[pos] != closer:
+                        return None
+                pos = skip(pos + 1)
+            else:
+                _, pos = decoder.raw_decode(text, pos)
+            pos = skip(pos)
+            if text[pos] == ",":
+                pos = skip(pos + 1)
+            elif text[pos] != "}":
+                return None
+        if pos >= end or skip(pos + 1) != end:
+            return None
+    except (ValueError, IndexError):
+        return None
+    return spans or None
+
+
+def record_units(text: str, rel: str) -> Iterable[tuple[int, str, int | None]]:
+    """`record_blocks` for the rules that pair two parts of a record, with the distance the pair may have.
+
+    The third item is None when the whole unit is one record or one short paragraph (the parts may be anywhere in it),
+    and DISTANCE_RULE when the unit is a window cut from a long paragraph of a generated page: there the pair counts
+    only when both parts lie within that many characters, wherever the cut falls. Every catch that is certain today
+    (a pair within 700 characters is always inside one window; a short paragraph is judged whole) is kept; what goes is
+    the catch between 701 and 1400 characters that depended on where the page happened to be cut.
+    Records of an embedded graph are units of their own at any length."""
+    if rel.endswith(".jsonl") or Path(rel).suffix.lower() not in PRIVACY_EXTRA_SUFFIXES:
+        for offset, block in record_blocks(text, rel):
+            yield offset, block, None
+        return
+    for first, last in graph_records(text) or ():
+        yield first, text[first:last], None
+    for offset, block in semantic_blocks(text):
+        if len(block) <= EXTRA_WINDOW:
+            yield offset, block, None
+            continue
+        step = EXTRA_WINDOW // 2
+        for start in range(0, len(block), step):
+            yield offset + start, block[start:start + EXTRA_WINDOW], DISTANCE_RULE
+            if start + EXTRA_WINDOW >= len(block):
+                break
+
+
+def within(limit: int, *groups: list[re.Match]) -> tuple[re.Match, ...] | None:
+    """One match from each group, all inside `limit` characters, or None."""
+    if not all(groups):
+        return None
+    for anchor in sorted({m.start() for group in groups for m in group}):
+        picked = [next((m for m in group if m.start() >= anchor and m.end() <= anchor + limit), None) for group in groups]
+        if all(picked):
+            return tuple(picked)
+    return None
 
 
 def attribution_window(text: str, block_offset: int, block: str, rel: str) -> str:
@@ -821,8 +981,105 @@ NEW_LINKAGE_FORMS = (
     r"double heterozyg\w*|(?:stessi|stesse|medesimi|medesime) (?:casi|individui|pazienti|persone|soggetti|bambin[ie])|"
     r"doppia eterozigosi|entrambe le varianti|coesist\w+|portando entramb[ei]"
 )
+# Privacy stage 4.2 (2026-12-07, ADV go from ADV-594): Spanish, German and French forms of the same groups. Each row is
+# (group, strings of which every match holds one, "|"-separated, pattern): the search guards are built from the second column, so a
+# form cannot be added without its guard. They count as added word forms (REVIEW with a study and no reference allele).
+# Negations are NOT translated: in these languages a rule is silenced less, never more. Written without a native
+# speaker; a PASS is not proof that no such sentence exists.
+OTHER_LANGUAGES = (
+    ('maternal', 'madres', r"madres"),
+    ('maternal', 'maternos|maternas|maternel', r"maternos|maternas|maternel(?:le)?s?"),
+    ('maternal', 'mamá', r"mamás?"),
+    ('maternal', 'mutter', r"mutter"),
+    ('maternal', 'mütter', r"mütter(?:n|lich(?:e[mnrs]?|erseits)?)?"),
+    ('maternal', 'maman', r"mamans?"),
+    ('maternal', 'mère', r"mères?"),
+    ('paternal', 'padres', r"padres"),
+    ('paternal', 'paternos|paternas|paternel', r"paternos|paternas|paternel(?:le)?s?"),
+    ('paternal', 'papá', r"papás?"),
+    ('paternal', 'papa', r"papa"),
+    ('paternal', 'vater', r"vaters?"),
+    ('paternal', 'väter', r"väter(?:n|lich(?:e[mnrs]?|erseits)?)?"),
+    ('paternal', 'père', r"pères?"),
+    ('origin', 'origen parental', r"origen parental"),
+    ('origin', 'origine parentale', r"origine parentale"),
+    ('origin', 'elterlich', r"elterliche[rn]? (?:herkunft|ursprungs?)"),
+    ('person', 'probandos', r"probandos"),
+    ('person', 'probanda', r"probandas?"),
+    ('person', 'probanden', r"probanden"),
+    ('person', 'probandin', r"probandin(?:nen)?"),
+    ('person', 'índice', r"(?:paciente|caso)s? índices?"),
+    ('person', 'afectad', r"(?:niñ[oa]|individuo|paciente|sujeto)s? afectad[oa]s?"),
+    ('person', 'nuestr', r"nuestr[oa]s? (?:paciente|niñ[oa])s?"),
+    ('person', 'participante', r"participantes? (?:del|en el) estudio"),
+    ('person', 'derivad|específic|un solo|paciente individual', r"derivad[oa]s? del? paciente|(?:específic[oa]s? del|un solo) paciente|paciente individual"),
+    ('person', 'indexpatient|indexf', r"indexpatient(?:in)?(?:en|innen)?|indexf(?:all|älle)"),
+    ('person', 'betroffen', r"betroffene[nrs]? (?:kind(?:es|er|ern)?|patient(?:in|en)?|person|individuum)"),
+    ('person', 'unser', r"unser(?:e[mnrs]?)? (?:patient(?:in|en)?|kind(?:es)?)"),
+    ('person', 'studienteilnehm', r"studienteilnehmer(?:in|n|innen)?"),
+    ('person', 'patienteneigen|patientenspezifisch', r"patienten(?:eigen|spezifisch)\w*"),
+    ('person', 'cas index', r"cas index"),
+    ('person', 'patient index|patiente index', r"patiente? index"),
+    ('person', 'propositus', r"propositus"),
+    ('person', 'proposant', r"(?:le|la) proposante?"),
+    ('person', 'atteint', r"(?:enfant|patiente?|sujet|individu)s? atteinte?s?"),
+    ('person', 'notre ', r"notre (?:patiente?|enfant)"),
+    ('person', 'étude', r"participante?s? à l['’]étude"),
+    ('person', 'érivé', r"dérivée?s? d[ue] patient(?:e)?"),
+    ('clinical', 'folínico', r"ácido folínico"),
+    ('clinical', 'cetog', r"dieta cetog[ée]nica"),
+    ('clinical', 'historia', r"historias? clínicas?"),
+    ('clinical', 'gimen cl', r"r[ée]gimen clínico"),
+    ('clinical', 'del paciente', r"(?:células|fibroblastos) del paciente"),
+    ('clinical', 'mg por kg', r"mg por kg"),
+    ('clinical', 'folins', r"folinsäure"),
+    ('clinical', 'ketogene di|ketogenen di|ketogener di', r"ketogene[nr]? diät"),
+    ('clinical', 'lamotrigin', r"lamotrigin"),
+    ('clinical', 'krankenakte|patientenakte', r"(?:kranken|patienten)akten?"),
+    ('clinical', 'patientenzellen|des patienten', r"patientenzellen|(?:zellen|fibroblasten) des patienten"),
+    ('clinical', 'mg pro kg', r"mg pro kg"),
+    ('clinical', 'folinique', r"acide folinique"),
+    ('clinical', 'gime c', r"r[ée]gime cétogène"),
+    ('clinical', 'dossier médical|dossier clinique', r"dossier (?:médical|clinique)"),
+    ('clinical', 'du patient', r"(?:cellules|fibroblastes) du patient"),
+    ('clinical', 'mg par kg', r"mg par kg"),
+    ('geography', 'italien', r"italien(?:ne)?s?|italienisch\w*|italiener(?:in|n|innen)?"),
+    ('geography', 'italie', r"italie"),
+    ('linkage', 'heterocig', r"heterocigot[oa]s? compuest[oa]s?|heterocigosis compuesta|doble heterocig\w+"),
+    ('linkage', 'lélic|bialelic', r"bial[ée]lic[oa]s?"),
+    ('linkage', 'en trans', r"en trans"),
+    ('linkage', 'alélica', r"combinación alélica"),
+    ('linkage', 'genotipo compuesto', r"genotipo compuesto"),
+    ('linkage', 'mismo |misma |mismos |mismas ', r"mism[oa]s? (?:caso|individuo|paciente|persona|sujeto|niñ[oa])s?"),
+    ('linkage', 'ambas', r"ambas variantes|(?:porta|portan|portador(?:a)? de) ambas"),
+    ('linkage', 'coexisten', r"coexist(?:en|encia)"),
+    ('linkage', 'kombiniert|doppelt|heterozygoten|heterozygotem|heterozygoter|compound heterozygot|compound-heterozygot', r"(?:kombiniert|doppelt)[- ]heterozygot\w*|compound[- ]heterozygot(?:e[mnrs]?)?"),
+    ('linkage', 'biallelisch', r"biallelisch\w*"),
+    ('linkage', 'beide', r"beiden? varianten|trägt beide"),
+    ('linkage', 'selbe', r"(?:der|die|das)selben? (?:patient\w*|person|fall|individuum|kind)"),
+    ('linkage', 'allelkombination', r"allelkombination"),
+    ('linkage', 'hétérozyg', r"hétérozygot(?:e|ie)s? composites?|double hétérozyg\w+"),
+    ('linkage', 'allélique', r"bialléliques?|combinaison allélique"),
+    ('linkage', 'génotype composite', r"génotype composite"),
+    ('linkage', 'les deux', r"les deux variante?s?|porte(?:nt)? les deux"),
+    ('linkage', 'même', r"(?:le|la) même (?:cas|individu|patiente?|personne|sujet|enfant)"),
+    ('linkage', 'des deux', r"porteu(?:r|se) des deux"),
+)
+
+
+def _also(group: str, forms: str = "") -> str:
+    return "|".join(([forms] if forms else []) + [pattern for name, _, pattern in OTHER_LANGUAGES if name == group])
+
+
+def _literals(*groups: str) -> tuple:
+    return tuple(dict.fromkeys(literal for name, literals, _ in OTHER_LANGUAGES if name in groups for literal in literals.split("|")))
+
+
 REPORT_SEPARATOR = r"\s+(?:id\s*)?"
-NEW_REPORT_SEPARATOR = r"\s*(?:(?:id|n\.|no\.|numero|number)\s*)?[:#]?\s*"
+NEW_REPORT_SEPARATOR = r"\s*(?:(?:id|n\.|no\.|nr\.?|n\.?[°º]|numero|number)\s*)?[:#]?\s*"
+REPORT_WORDS = r"referto|report"
+NEW_REPORT_WORDS = r"informe|befund|bericht|rapport|compte[- ]rendu"
+REPORT_GUARDS = ("report", "referto", "informe", "befund", "bericht", "rapport", "compte")
 
 
 class Words(NamedTuple):
@@ -845,11 +1102,12 @@ GUARDS = {
     "beside": ("folinat", "lamotrigine", "levetiracetam", "mg/kg", "ketogenic", "titration", "clinical r", "patient cell", "cellule", "italy", "italia"),
 }
 WIDENED_GUARDS = {
-    "maternal": GUARDS["maternal"] + ("materni", "materne", "madri", "mamma", "mum", "mom"),
-    "paternal": GUARDS["paternal"] + ("paterni", "paterne", "padri", "papà", "dad"),
-    "person": GUARDS["person"] + ("partecipanti", "individual", "bambin"),
+    "maternal": GUARDS["maternal"] + ("materni", "materne", "madri", "mamma", "mum", "mom") + _literals("maternal"),
+    "paternal": GUARDS["paternal"] + ("paterni", "paterne", "padri", "papà", "dad") + _literals("paternal"),
+    "origin": _literals("origin"),
+    "person": GUARDS["person"] + ("partecipanti", "individual", "bambin") + _literals("person"),
     "beside": GUARDS["beside"] + ("folinic", "folinico", "lamotrigina", "chetogenica", "titolazione", "medical record", "cartella clinica",
-                                  "regime clinico", "patient's cell", "del paziente", "mg per kg", "italian"),
+                                  "regime clinico", "patient's cell", "del paziente", "mg per kg", "italian") + _literals("clinical", "geography"),
 }
 # one of these is part of every added form; the search around it decides ("mum" is also inside "maximum")
 NEW_FORM_LITERALS = (
@@ -861,52 +1119,61 @@ NEW_FORM_LITERALS = (
     "padri", "papà", "dad", "same cases", "same individuals", "same patients", "same persons", "heterozygote", "both variants",
     "co-occur", "cooccur", "co occur", "carrying both", "double heterozyg", "stessi ", "stesse ", "medesimi ", "medesime ", "doppia eterozigosi",
     "entrambe le varianti", "coesist", "portando entramb",
-)
+) + _literals(*dict.fromkeys(name for name, _, _ in OTHER_LANGUAGES))
 
 
 def _words(*alternatives: str) -> re.Pattern:
-    return re.compile(rf"(?i)\b(?:{'|'.join(alternatives)})\b")
+    return quicker(re.compile(rf"(?i)\b(?:{'|'.join(alternatives)})\b"))
 
 
-def _report(separator: str) -> re.Pattern:
-    return re.compile(rf"(?i)\b(?:referto|report){separator}(?<![A-Za-z0-9])((?-i:NG)[-\d]{{5,}})\b")
+def _report(separator: str, report_words: str = REPORT_WORDS) -> re.Pattern:
+    return quicker(re.compile(rf"(?i)\b(?:{report_words}){separator}(?<![A-Za-z0-9])((?-i:NG)[-\d]{{5,}})\b"))
 
 
 OLDER = Words(_report(REPORT_SEPARATOR), _words(PERSON_WORDS), _words(CLINICAL_WORDS), _words(GEOGRAPHY_WORDS), _words(LINKAGE_WORDS),
               MATERNAL_ORIGIN, PATERNAL_ORIGIN, PARENT_ORIGIN, f"{MATERNAL_WORDS}|{PATERNAL_WORDS}", GUARDS)
 WIDENED = Words(
-    _report(NEW_REPORT_SEPARATOR),
-    _words(NEW_PERSON_FORMS, PERSON_WORDS), _words(NEW_CLINICAL_FORMS, CLINICAL_WORDS), _words(NEW_GEOGRAPHY_FORMS, GEOGRAPHY_WORDS),
-    _words(NEW_LINKAGE_FORMS, LINKAGE_WORDS),
-    _words(NEW_MATERNAL_FORMS, MATERNAL_WORDS), _words(NEW_PATERNAL_FORMS, PATERNAL_WORDS),
-    _words(NEW_MATERNAL_FORMS, NEW_PATERNAL_FORMS, MATERNAL_WORDS, PATERNAL_WORDS, PARENT_OF_ORIGIN_WORDS),
-    f"{NEW_MATERNAL_FORMS}|{NEW_PATERNAL_FORMS}|{MATERNAL_WORDS}|{PATERNAL_WORDS}",
+    _report(NEW_REPORT_SEPARATOR, f"{REPORT_WORDS}|{NEW_REPORT_WORDS}"),
+    _words(_also("person", NEW_PERSON_FORMS), PERSON_WORDS), _words(_also("clinical", NEW_CLINICAL_FORMS), CLINICAL_WORDS),
+    _words(_also("geography", NEW_GEOGRAPHY_FORMS), GEOGRAPHY_WORDS),
+    _words(_also("linkage", NEW_LINKAGE_FORMS), LINKAGE_WORDS),
+    _words(_also("maternal", NEW_MATERNAL_FORMS), MATERNAL_WORDS), _words(_also("paternal", NEW_PATERNAL_FORMS), PATERNAL_WORDS),
+    _words(_also("maternal", NEW_MATERNAL_FORMS), _also("paternal", NEW_PATERNAL_FORMS), _also("origin"), MATERNAL_WORDS,
+           PATERNAL_WORDS, PARENT_OF_ORIGIN_WORDS),
+    f"{_also('maternal', NEW_MATERNAL_FORMS)}|{_also('paternal', NEW_PATERNAL_FORMS)}|{_also('origin')}|{MATERNAL_WORDS}|{PATERNAL_WORDS}",
     WIDENED_GUARDS,
 )
 # a file with none of these (and no report identifier written the new way) reads the same under both vocabularies
-ANY_NEW_FORM = _words(NEW_PERSON_FORMS, NEW_CLINICAL_FORMS, NEW_GEOGRAPHY_FORMS, NEW_MATERNAL_FORMS, NEW_PATERNAL_FORMS, NEW_LINKAGE_FORMS)
+ANY_NEW_FORM = _words(NEW_PERSON_FORMS, NEW_CLINICAL_FORMS, NEW_GEOGRAPHY_FORMS, NEW_MATERNAL_FORMS, NEW_PATERNAL_FORMS, NEW_LINKAGE_FORMS,
+                      *(pattern for _, _, pattern in OTHER_LANGUAGES))
 
+# Privacy stage 5.1 (2026-12-07, ADV decision after ADV-596): the cDNA name of the same missense allele was read by no
+# rule. `VARIANT_A_DIGITS`: every match holds one of them, for the searches that skip a text without the allele.
+VARIANT_A_DIGITS = ("230", "689")
 VARIANT_A = re.compile(
     r"(?i)(?:\bQ\s*230\s*P\b|\bp\.\s*\(?Gln\s*230\s*Pro\)?\b|"
-    r"\bGln\s*230\s*Pro\b)"
+    r"\bGln\s*230\s*Pro\b|\bc\.\s*689\s*A\s*>\s*C\b)"
 )
 VARIANT_B = re.compile(
     r"(?i)\bc\.\s*1057\s*[-\N{MINUS SIGN}\N{EN DASH}]\s*2\s*A\s*>\s*G\b"
 )
-CROSS_PARAGRAPH_PAIRING = re.compile(
+CROSS_PARAGRAPH_PAIRING = quicker(re.compile(
     r"(?is)\b(?:"
     r"(?:these|the)\s+two\s+(?:variants?|alleles?)|"
     r"together.{0,120}(?:variants?|alleles?)|"
     r"(?:variants?|alleles?).{0,120}together|"
     r"combin(?:e|es|ed|ing).{0,120}(?:variants?|alleles?)|"
     r"(?:queste|le)\s+due\s+(?:varianti|alleli)|insieme.{0,120}(?:varianti|alleli)|(?:varianti|alleli).{0,120}insieme|"
+    r"(?:estas|las)\s+dos\s+(?:variantes|alelos)|junt[oa]s.{0,120}(?:variantes|alelos)|(?:variantes|alelos).{0,120}junt[oa]s|"
+    r"(?:diese|die)\s+beiden\s+(?:varianten|allele)|zusammen.{0,120}(?:varianten|allele[n]?)|(?:varianten|allele).{0,120}zusammen|"
+    r"(?:ces|les)\s+deux\s+(?:variants?|variantes|allèles)|ensemble.{0,120}(?:variants?|allèles)|(?:variants?|allèles).{0,120}ensemble|"
     r"combin(?:a|ano|ando|ate|ati).{0,120}(?:varianti|alleli)"
     r")\b"
-)
-REFERENCE_GENOTYPE = re.compile(
-    r"(?i)\b(?:reference genotype|genotipo di riferimento|"
+))
+REFERENCE_GENOTYPE = quicker(re.compile(
+    r"(?i)\b(?:reference genotype|genotipo di riferimento|genotipo de referencia|referenzgenotyps?|g[ée]notype de r[ée]f[ée]rence|"
     r"worked[- ]example alleles?)\b"
-)
+))
 REFERENCE_PATTERNS = (VARIANT_A, VARIANT_B, REFERENCE_GENOTYPE)
 
 
@@ -917,7 +1184,7 @@ def holds_a_new_form(text: str, lowered: str, search_all: bool) -> bool:
     for literal in NEW_FORM_LITERALS:
         at = lowered.find(literal)
         while at >= 0:
-            inside = literal in ("mum", "mom", "dad") and at and lowered[at - 1].isalpha()   # "maximum": no search needed
+            inside = literal in ("mum", "mom", "dad", "en trans", "papa") and at and lowered[at - 1].isalpha()   # "maximum", "been transcribed"
             if not inside and ANY_NEW_FORM.search(text, max(0, at - 24), at + len(literal) + 24):
                 return True
             at = lowered.find(literal, at + 1)
@@ -1022,11 +1289,181 @@ def both_vocabularies(text: str, rel: str, may, has, search_all: bool, line_of) 
     older = linkage_findings(text, rel, OLDER, may, has, search_all, line_of)
     found = [(key[1], finding) for key, finding in older]
     lowered = text.lower()
-    if holds_a_new_form(text, lowered, search_all) or (has("NG") and may("report", "referto") and WIDENED.report_id.search(text)):
+    if holds_a_new_form(text, lowered, search_all) or (has("NG") and may(*REPORT_GUARDS) and WIDENED.report_id.search(text)):
         seen = {key for key, _ in older}
         found.extend((key[1], new_form_finding(text, rel, key[1], finding))
                      for key, finding in linkage_findings(text, rel, WIDENED, may, has, search_all, line_of)
                      if key not in seen)
+    return found
+
+
+# Privacy stage 4.3 (2026-12-07, ADV go from ADV-594). A described individual beside a reference allele is listed for a
+# human to read. It NEVER blocks: published case readings must pass. The words are those that point at one person or at
+# named relatives (a child or sibling word, an age, a personal pronoun). BY DESIGN it says nothing about: a person far
+# from any reference allele, one more than 350 characters from it (the distance the parental rule uses), groups
+# ("children", "patients"), sex or family words alone, and animal ages.
+_AGE_NUMBER = r"(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)"
+# Privacy stage 5.3 (2026-12-07, ADV after ADV-596): ages written as words, and person nouns, in four more languages.
+_NUMBER_IT = (r"(?:\d+|uno?|una|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|tredici|quattordici|quindici|"
+              r"sedici|diciassette|diciotto|diciannove|venti|ventiquattro|trenta|trentasei)")
+_NUMBER_ES = (r"(?:\d+|uno?|una|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieciséis|"
+              r"diecisiete|dieciocho|diecinueve|veinte|veinticuatro|treinta)")
+_NUMBER_DE = (r"(?:\d+|eine?[mn]?|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|dreizehn|vierzehn|fünfzehn|"
+              r"sechzehn|siebzehn|achtzehn|neunzehn|zwanzig|vierundzwanzig|dreißig)")
+_NUMBER_FR = (r"(?:\d+|une?|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|dix-sept|"
+              r"dix-huit|dix-neuf|vingt|vingt-quatre|trente)")
+DESCRIBED_INDIVIDUAL = quicker(re.compile(
+    r"(?i)\b(?:son|daughter|brothers?|sisters?|siblings?|twins?|boy|girl|baby|toddler|infant|newborn|child|kid|"
+    r"figli[oa]|fratell[oi]|sorell[ae]|gemell[oiae]|bambin[oa]|neonat[oa]|hij[oa]|herman[oa]s?|niñ[oa]|bebé|"
+    r"(?-i:Sohn|SOHN|Tochter|TOCHTER|Bruder|BRUDER|Brüder|Schwester[n]?|SCHWESTER|Geschwister|GESCHWISTER|Zwilling[e]?|Kind|KIND|"
+    r"Säugling|Mädchen|MÄDCHEN|Junge|JUNGE|Kleinkind(?:es)?|KLEINKIND|Schulkind|SCHULKIND|Schüler(?:in)?|SCHÜLER(?:IN)?|"
+    r"Knabe|KNABE|Jugendliche[rn]?|JUGENDLICHE[RN]?|Neugeborene[rns]?)|"
+    r"ragazz(?:in)?[oaie]|bimb[oaie]|(?:il|la|nostr[oa]|mi[oa]) piccol[oa](?=\s*[,:;.(])|chic[oa]s?|muchach[oa]s?|"
+    r"(?:el|la) pequeñ[oa](?=\s*[,:;.(])|tout[- ]petite?|écoli(?:er|ère)|gamine?|fils|fille|fillette|frères?|sœurs?|soeurs?|jumeaux|jumelles|enfant|nourrisson|garçon|bébé|"
+    r"(?-i:[Hh]e|[Ss]he|him|his|hers|[Hh]er|SHE|HIS|HER)|"
+    rf"(?:{_AGE_NUMBER}[- ](?:year|month|week|day)s?[- ]old|(?:years?|months?|weeks?) old|aged \d+)"
+    r"(?![- ](?:mice|mouse|rats?|animals?|larvae|zebrafish|flies|cultures?|cells?|organoids?))|"
+    r"di \d+ (?:anni|mesi)|(?:anni|mesi) di (?:età|vita)|de \d+ (?:años|meses)|\d+[- ]?(?:jährig|monatig)\w*|âgée? de \d+|"
+    rf"(?:di|ha) {_NUMBER_IT} (?:ann[oi]|mes[ei])|(?:de|tiene) {_NUMBER_ES} (?:años?|mes(?:es)?)|"
+    rf"{_NUMBER_DE} (?:Jahre?|Monate?|Wochen?) alt|{_NUMBER_DE}[- ]?(?:jährig|monatig)\w*|(?:de|a) {_NUMBER_FR} (?:ans?|mois))\b"
+))
+DESCRIBED_REACH = 350
+
+
+# Privacy stage 5.4 (2026-12-07, ADV decision after ADV-596): both reference alleles beside a described individual
+# block, with no linking phrase. A word that names no person stays a REVIEW: a duration ("de 2 años", "zweijährig"), or a
+# family or age word that qualifies cells or animals ("sister clones", "newborn mice").
+_NOT_A_PERSON_FORM = re.compile(r"(?i)(?:di|de|a) |.*(?:jährig|monatig)")
+_NOT_A_PERSON_NEXT = re.compile(
+    r"(?i)[- ](?:mice|mouse|rats?|pups?|animals?|hamster|zebrafish|larvae|cells?|clones?|chromatids?|lines?|cultures?|"
+    r"colony|colonies|strains?|mäuse|maus|ratten?|tiere?|welpen|zellen?|klonen?|zelllinien?|linien?|kulturen?)\b")
+# Stage 6.1 (2026-12-07, ADV after ADV-597): Italian, Spanish and French put the cell or animal noun BEFORE the family or
+# age word. Only these words are excused that way, and only when the noun stands directly before them.
+_FOLLOWS_ITS_NOUN = re.compile(
+    r"(?i)fratell[io]|sorell[ae]|figli[aeo]?|gemell[aeio]|neonat[aeio]|herman[oa]s?|hij[oa]s?|s(?:œ|oe)urs?|frères?|filles?|"
+    r"fils|jumeaux|jumelles")
+_CELL_OR_ANIMAL_BEFORE = re.compile(
+    r"(?i)\b(?:cloni|clone|linee|linea|cellule|cellula|colture|coltura|colonie|colonia|ceppi|ceppo|cromatidi|topi|topo|ratti|"
+    r"ratto|animali|clones?|clon|líneas?|células?|cultivos?|colonias?|cepas?|cromátidas?|ratones|ratón|ratas?|animales|"
+    r"lignées?|cellules?|colonies|souches?|chromatides?|souris|rats?|animaux)\s+$")
+
+
+# Same day, defect found: "son" is also Spanish "are", French "his/its" and a gene symbol, and "he" Spanish "I have".
+# For a BLOCK "son" must read as the English noun, and "he" must not stand before a Spanish participle.
+_SON_AFTER = re.compile(r"(?i)(?:\b(?:the|their|his|her|our|my|your|one|first|second|third|youngest|eldest|oldest|older|"
+                        r"younger|affected|only)|['’]s)\s+$")
+_SON_AFTER_ARTICLE = re.compile(r"(?i)\ban?\s+$")
+_SON_ENDS_A_PHRASE = re.compile(r"(?i)\s*(?:[,.;:()]|$)|\s+(?:with|who|was|is|of|has|had|and|aged|born|carries|carried)\b")
+_SON_THE_GENE = re.compile(r"(?i)\s+(?:protein|gene|mrna|knockdown|splicing)\b")
+_SPANISH_PARTICIPLE = re.compile(r"(?i)\s+\w+(?:ado|ido|isto|echo|uesto)\b")
+
+
+def names_a_person(text: str, word: re.Match) -> bool:
+    """Whether a described-individual match is firm enough to block."""
+    form = word.group()
+    if _NOT_A_PERSON_FORM.match(form) or _NOT_A_PERSON_NEXT.match(text, word.end()):
+        return False
+    if _FOLLOWS_ITS_NOUN.fullmatch(form) and _CELL_OR_ANIMAL_BEFORE.search(text[max(0, word.start() - 24):word.start()]):
+        return False
+    if form.lower() == "he":
+        return not _SPANISH_PARTICIPLE.match(text, word.end())
+    if form.lower() == "son":
+        before = text[max(0, word.start() - 16):word.start()]
+        if _SON_THE_GENE.match(text, word.end()):
+            return False
+        return bool(_SON_AFTER.search(before)
+                    or (_SON_AFTER_ARTICLE.search(before) and _SON_ENDS_A_PHRASE.match(text, word.end())))
+    return True
+
+
+def alleles_beside(text: str, words: dict, one_line_records: bool, line_of) -> int | None:
+    """The first line of a person word that has both reference alleles within reach, or None."""
+    spans = [[m.span() for m in allele.finditer(text)] for allele in (VARIANT_A, VARIANT_B)]
+    if not all(spans):
+        return None
+    for start, word in sorted(words.items()):
+        if not names_a_person(text, word):
+            continue
+        if all(any(low - word.end() <= DESCRIBED_REACH and start - high <= DESCRIBED_REACH
+                   and not (one_line_records and "\n" in text[min(low, start):max(high, word.end())])
+                   for low, high in allele) for allele in spans):
+            return line_of(start)
+    return None
+
+
+def described_individuals(text: str, rel: str, line_of) -> list[Finding]:
+    """One REVIEW per file and code, at its first allele line: with or without a published study named within 700 characters.
+    The message names every other line that holds the allele or the word, so that a landing can tell what is new."""
+    lines: dict[str, dict[int, None]] = {}
+    people: dict[int, re.Match] = {}
+    one_line_records = Path(rel).suffix.lower() in (".jsonl", ".tsv", ".csv")
+    for match in sorted((m for allele in (VARIANT_A, VARIANT_B) for m in allele.finditer(text)), key=re.Match.start):
+        low, high = max(0, match.start() - DESCRIBED_REACH), match.end() + DESCRIBED_REACH
+        if one_line_records:
+            low = max(low, text.rfind("\n", 0, match.start()) + 1)
+            stop = text.find("\n", match.end())
+            high = min(high, len(text) if stop < 0 else stop)
+        words = list(DESCRIBED_INDIVIDUAL.finditer(text, low, high))
+        if not words:
+            continue
+        people.update((word.start(), word) for word in words)
+        attributed = STUDY_IDENTIFIER.search(text, max(0, match.start() - 700), match.end() + 700)
+        code = "DESCRIBED_INDIVIDUAL_ATTRIBUTED" if attributed else "DESCRIBED_INDIVIDUAL_NEAR_ALLELE"
+        named = lines.setdefault(code, {})
+        named[line_of(match.start())] = None
+        named.update(dict.fromkeys(line_of(word.start()) for word in words))
+    found = []
+    pair_line = alleles_beside(text, people, one_line_records, line_of)
+    if pair_line is not None:
+        found.append(Finding("BLOCK", "ALLELE_PAIR_BESIDE_DESCRIBED_INDIVIDUAL", rel, pair_line,
+                             "Both reference alleles stand beside a described individual."))
+    for code, numbers in lines.items():
+        first, *others = numbers
+        more = f" Also line(s) {', '.join(map(str, others))}." if others else ""
+        found.append(Finding("REVIEW", code, rel, first,
+                             "A described individual stands beside a reference allele. Not blocked; read it before publishing." + more))
+    return found
+
+
+# Privacy stage 6.2 to 6.4 (2026-12-07, ADV after ADV-597). These searches can only list: the words are too open or too
+# often innocent to stop a publication.
+LISTED_ONLY = (
+    ("SINGLE_PATIENT_NEAR_ALLELE", "A single patient is mentioned beside a reference allele.", quicker(re.compile(
+        r"(?i)\b(?:an?|one|this|that|the|our|il|la|un|una|une|el|le|ein|eine|der|die|diese[rs]?|questo|questa|este|esta|"
+        r"cette|unsere?|nostr[oa]|nuestr[oa]|notre)\s+(?:(?:young|male|female|affected|index)\s+)?"
+        r"(?:patient(?:in|e)?|paziente|paciente)\b(?![- ](?:\d|derived|specific|based|alleles?|genotypes?|level|class|count|"
+        r"cells?|fibroblasts?|organoids?|ipscs?|samples?|lines?|material|tissue|data|registr|cohort|series|group|"
+        r"organi[sz]ation|advoca|population))"))),
+    # 6.3: the ages that carry a preposition are already read as a described individual, and none of these blocks: a
+    # duration reads the same (measured on ADV-597: four false blocks, no linked sentence gained).
+    ("AGE_NEAR_ALLELE", "A number of months or years stands beside a reference allele.", quicker(re.compile(
+        rf"(?i)\b(?:{_NUMBER_IT} (?:anni|mesi)|{_NUMBER_ES} (?:años|meses)|{_NUMBER_FR} (?:ans|mois)|"
+        rf"{_NUMBER_DE} (?:Jahren?|Monaten?))\b(?!\s+(?:später|lang|zuvor|fa|dopo|más tarde|después|plus tard|après))"))),
+    # 6.4: nouns and chart abbreviations met unlisted. The list is open-ended and ambiguous, so it only lists.
+    ("PERSON_WORD_NEAR_ALLELE", "A word that may name one person stands beside a reference allele.", quicker(re.compile(
+        r"(?i)\b(?:little one|gosses?|demoiselle|bout de chou|chavale?|chiquit[oa]|(?:le petit|la petite)(?=\s*[,:;.(])|"
+        r"(?-i:(?:[Dd]er|[Dd]ie|[Dd]as) Kleine(?=\s*[,:;.(])|Bube[n]?|Jungen|Mama|(?:Pt|Paz|Pac|Pat)\.(?=\s*\d)))"))),
+)
+
+
+def listed_only(text: str, rel: str, line_of) -> list[Finding]:
+    """One REVIEW per file and kind of mention within reach of a reference allele; every line is named."""
+    one_line_records = Path(rel).suffix.lower() in (".jsonl", ".tsv", ".csv")
+    windows = []
+    for match in sorted((m for allele in (VARIANT_A, VARIANT_B) for m in allele.finditer(text)), key=re.Match.start):
+        low, high = max(0, match.start() - DESCRIBED_REACH), match.end() + DESCRIBED_REACH
+        if one_line_records:
+            low = max(low, text.rfind("\n", 0, match.start()) + 1)
+            stop = text.find("\n", match.end())
+            high = min(high, len(text) if stop < 0 else stop)
+        windows.append((low, high))
+    found = []
+    for code, message, pattern in LISTED_ONLY:
+        numbers = dict.fromkeys(line_of(word.start()) for low, high in windows for word in pattern.finditer(text, low, high))
+        if numbers:
+            first, *others = numbers
+            more = f" Also line(s) {', '.join(map(str, others))}." if others else ""
+            found.append(Finding("REVIEW", code, rel, first, f"{message} Not blocked; read it before publishing.{more}"))
     return found
 
 
@@ -1073,15 +1510,20 @@ def new_form_finding(text: str, rel: str, offset: int, finding: Finding, how: st
     return Finding("BLOCK", families[family], finding.path, finding.line, message)
 
 
+# 2026-12-07 (ADV): the block stands, and says how to get past it without asking anyone.
+REWORD_THE_PAIR = (" To fix: describe the model or group at class level (for example 'patient-derived cell models of the "
+                   "genotype class') and take the two allele names away from it.")
+
+
 def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bool, line_of) -> list[tuple[tuple, Finding]]:
     """The rules that link words to each other, over one file. Each finding comes with a key that names its rule and the
     place it was looked at, so that the widened pass can be compared with the older one."""
     found: list[tuple[tuple, Finding]] = []
-    has_230, has_1057 = has("230"), has("1057")                # VARIANT_A, VARIANT_B
+    has_a, has_b = has(*VARIANT_A_DIGITS), has("1057")          # VARIANT_A, VARIANT_B
     has_maternal = may(*words.guards["maternal"])
     has_paternal = may(*words.guards["paternal"])
-    has_parent = has_maternal or has_paternal or may("parent")
-    if has("NG") and may("report", "referto"):
+    has_parent = has_maternal or has_paternal or may("parent", *words.guards.get("origin", ()))
+    if has("NG") and may(*REPORT_GUARDS):
         for match in words.report_id.finditer(text):
             found.append((("report", match.start(1)), Finding(
                 "BLOCK", "REPORT_IDENTIFIER", rel, line_of(match.start()),
@@ -1091,10 +1533,13 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     # "proband" have been removed. A generic disease-level genotype rule
     # beside independent worked examples must remain allowed.
     # both findings of a record need the two variants, or the two parental sides, inside it
-    variants_here, sides_here = has_230 and has_1057, has_maternal and has_paternal
-    for block_offset, block in record_blocks(text, rel) if variants_here or sides_here else ():
+    variants_here, sides_here = has_a and has_b, has_maternal and has_paternal
+    for block_offset, block, limit in record_units(text, rel) if variants_here or sides_here else ():
         relationship = (words.linkage.search(block)
-                        if search_all or (variants_here and "230" in block and "1057" in block) else None)
+                        if search_all or (variants_here and "1057" in block and any(digits in block for digits in VARIANT_A_DIGITS)) else None)
+        if relationship and limit is not None:           # a window of a long paragraph: the three parts must lie close together
+            close = within(limit, list(words.linkage.finditer(block)), list(VARIANT_A.finditer(block)), list(VARIANT_B.finditer(block)))
+            relationship = close[0] if close else None
         if (
             relationship
             and VARIANT_A.search(block)
@@ -1103,9 +1548,12 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
             found.append((("combination", block_offset), Finding(
                 "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel,
                 line_of(block_offset + relationship.start()),
-                "An exact two-variant combination is linked as one genotype/case.")))
+                "An exact two-variant combination is linked as one genotype/case." + REWORD_THE_PAIR)))
         maternal = words.maternal.search(block) if sides_here else None
         paternal = words.paternal.search(block) if maternal else None
+        if maternal and paternal and limit is not None:
+            close = within(limit, list(words.maternal.finditer(block)), list(words.paternal.finditer(block)))
+            maternal, paternal = close if close else (None, None)
         if (
             maternal
             and paternal
@@ -1175,7 +1623,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
                         "record, with no published study to attribute them to.")))
     # Catch a concluding cross-paragraph reassembly only when it uses
     # explicit pairing language such as "these two variants" or "together".
-    for pairing in CROSS_PARAGRAPH_PAIRING.finditer(text) if has_230 and has_1057 else ():
+    for pairing in CROSS_PARAGRAPH_PAIRING.finditer(text) if has_a and has_b else ():
         start = max(0, pairing.start() - 2200)
         end = min(len(text), pairing.end() + 500)
         window = text[start:end]
@@ -1187,13 +1635,14 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
         ):
             found.append((("reassembly", pairing.start()), Finding(
                 "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_of(pairing.start()),
-                "Separated worked examples are explicitly reassembled as one genotype.")))
+                "Separated worked examples are explicitly reassembled as one genotype." + REWORD_THE_PAIR)))
 
     # Parent-of-origin plus an exact variant is itself identifying linkage;
     # it does not require an explicit person noun. Explicit statements that
     # the relationship was removed or decoupled are allowed.
     # both findings need a parental word and, near it, a variant or the reference genotype
-    near = has_230 or has_1057 or may("reference genotype", "genotipo di riferimento", "example allele")
+    near = has_a or has_b or may("reference genotype", "genotipo di riferimento", "genotipo de referencia", "referenzgenotyp",
+                                      "notype de r", "example allele")
     for marker in words.parent.finditer(text) if has_parent and near else ():
         start = max(0, marker.start() - 350)
         end = min(len(text), marker.end() + 350)
@@ -1222,7 +1671,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
     # Semantic/case-linkage checks use local windows, not isolated keywords.
     # a person noun is a finding only beside: both variants; a parental word and one variant; a clinical term; a country
     person_possible = may(*words.guards["person"]) and (
-        (has_230 and has_1057) or (has_parent and (has_230 or has_1057)) or may(*words.guards["beside"]))
+        (has_a and has_b) or (has_parent and (has_a or has_b)) or may(*words.guards["beside"]))
     for marker in words.person.finditer(text) if person_possible else ():
         local_context = text[
             max(0, marker.start() - 120):min(len(text), marker.end() + 120)
@@ -1241,7 +1690,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
         if VARIANT_A.search(window) and VARIANT_B.search(window):
             found.append((("person_combination", marker.start()), Finding(
                 "BLOCK", "REIDENTIFYING_VARIANT_COMBINATION", rel, line_of(marker.start()),
-                "A person/proband is linked to the exact two-variant combination.")))
+                "A person/proband is linked to the exact two-variant combination." + REWORD_THE_PAIR)))
         if words.parent.search(window) and (
             VARIANT_A.search(window) or VARIANT_B.search(window)
         ):
@@ -1269,7 +1718,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "75af70c009dbfde78ae267118687a4fcfad8363e07e4dc47ba17ed87946bce45"
+GUARDS_WRITTEN_FOR = "06c6ed4fa0177ed5f8f3dae25bba112f9f1f895901cb9b72396288325b925ea8"   # 2026-12-14 B1+B2: guards re-read; the pre-checks (has_a, has_b, has_maternal, has_paternal) are unchanged and the new windows only narrow what a guarded match may pair; planted cases: test_the_verdict_on_an_embedded_graph_does_not_move_with_what_precedes_it, test_a_link_inside_one_long_record_is_caught_at_any_distance
 
 
 def scan_source_digest() -> str:
@@ -1279,9 +1728,32 @@ def scan_source_digest() -> str:
     except (OSError, TypeError):
         return ""
     parts += [part.pattern for words in (OLDER, WIDENED) for part in words if isinstance(part, re.Pattern)]
-    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS))]
+    parts += [repr(GUARDS), repr(WIDENED_GUARDS), repr(NEW_FORM_LITERALS), repr(REPORT_GUARDS), *(pattern.pattern for pattern in PLAIN_SEARCHES), repr(PLAIN_CHARACTERS), repr(sorted(LINE_RECORDS)), DESCRIBED_INDIVIDUAL.pattern, repr(DESCRIBED_REACH), repr(VARIANT_A_DIGITS), _NOT_A_PERSON_FORM.pattern, _NOT_A_PERSON_NEXT.pattern, _SON_AFTER.pattern, _SON_AFTER_ARTICLE.pattern, _SON_ENDS_A_PHRASE.pattern, _SON_THE_GENE.pattern, _SPANISH_PARTICIPLE.pattern, _FOLLOWS_ITS_NOUN.pattern, _CELL_OR_ANIMAL_BEFORE.pattern, QUOTED_PARENT_WORD.pattern, WORD_FOR_WORD.pattern, *(pattern.pattern for _, _, pattern in LISTED_ONLY)]
     parts += [pattern.pattern for pattern in (ANY_NEW_FORM, CROSS_PARAGRAPH_PAIRING, *REFERENCE_PATTERNS)]
     return hashlib.sha256("\0".join(parts).encode("utf-8")).hexdigest()
+
+
+# Stage 6.1: a child's word quoted from a word list ("mum" in a table of first words) is a word, not a parent. Only a
+# parent word that stands alone inside double quotes, with a word for "word" nearby, is set aside, and it is listed.
+_QUOTE = r'(?:["«»“”„]|&quot;)'
+QUOTED_PARENT_WORD = re.compile(
+    rf"(?i){_QUOTE}\s?(mamma|mamá|maman|mama|mum|mom|mummy|mommy|papà|papá|papa|dad|daddy|babbo|mami|papi|mutti|vati)\s?{_QUOTE}")
+WORD_FOR_WORD = re.compile(
+    r"(?i)\b(?:words?|parol[ae]|palabras?|mots?|wort(?:es)?|wörtern?|worten?|vocabulary|vocabolario|vocabulario|vocabulaire|"
+    r"wortschatz)\b")
+
+
+def set_aside_quoted_words(text: str) -> tuple[str, list[int]]:
+    """The text with each quoted word-list parent word blanked at the same length, and where those words were."""
+    at = [m.start(1) for m in QUOTED_PARENT_WORD.finditer(text)
+          if WORD_FOR_WORD.search(text, max(0, m.start() - 100), m.end() + 100)]
+    if not at:
+        return text, at
+    pieces = list(text)
+    for start in at:
+        match = QUOTED_PARENT_WORD.search(text, max(0, start - 10))
+        pieces[match.start(1):match.end(1)] = "x" * len(match.group(1))
+    return "".join(pieces), at
 
 
 def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
@@ -1539,10 +2011,16 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                     "A non-placeholder email address remains in public material.",
                 )
             )
-        as_written = both_vocabularies(text, rel, may, has, search_all, functools.partial(line_number, text))
+        heard, quoted = set_aside_quoted_words(text)        # the same length, so every offset still holds
+        as_written = both_vocabularies(heard, rel, may, has, search_all, functools.partial(line_number, text))
         findings.extend(finding for _, finding in as_written)
-        plain, here, there = plain_copy(text, rel)
-        if plain != text:
+        near = [start for start in quoted
+                if any(allele.search(text, max(0, start - DESCRIBED_REACH), start + DESCRIBED_REACH) for allele in (VARIANT_A, VARIANT_B))]
+        if near:
+            findings.append(Finding("REVIEW", "QUOTED_PARENT_WORD_NEAR_ALLELE", rel, line_number(text, near[0]),
+                                    "A quoted word-list parent word stands beside a reference allele. Not blocked."))
+        plain, here, there = plain_copy(heard, rel)
+        if plain != heard:
             plain_lowered = plain.lower()
             plain_all = not guarding or any(char in plain for char in unusual_case)
 
@@ -1562,6 +2040,13 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
                 if item.severity == "BLOCK":
                     item = new_form_finding(plain, rel, offset, item, "with the encodings undone")
                 findings.append(item)
+        if has(*VARIANT_A_DIGITS, "1057"):
+            if plain == heard:
+                read, line_there = text, functools.partial(line_number, text)
+            else:
+                read, line_there = plain, line_in_file
+            findings.extend(described_individuals(read, rel, line_there))
+            findings.extend(listed_only(read, rel, line_there))
         if has("PRIVATE KEY-----"):
             add_matches(
                 findings, root, path, text, "PRIVATE_KEY",
@@ -1598,7 +2083,7 @@ def scan_privacy_and_secrets(root: Path, findings: list[Finding]) -> None:
 
 # bound here, not by name at call time: a test that wraps the scan must not read as a changed scan
 SCAN_PARTS = (scan_privacy_and_secrets, linkage_findings, new_form_finding, holds_a_new_form, record_blocks, semantic_blocks,
-              both_vocabularies, plain_copy)
+              both_vocabularies, plain_copy, described_individuals, alleles_beside, names_a_person, set_aside_quoted_words, listed_only)
 
 
 def scan_links(root: Path, findings: list[Finding]) -> None:
@@ -1939,6 +2424,37 @@ CONCENTRATION_FIGURE = re.compile(
 CONCENTRATION_WORD = re.compile(
     r"(?i:\b(?:(?:low|sub|high)-?)?(?:micro|nano|milli|pico)molar[ei]?\b|µM-type|\bpIC\s?50\b|\bpEC\s?50\b|\bpKi\b)"
 )
+# 2026-12-17 (ADV, after IT's DRUG-EXPOSURE-FIGURES cleanup): the generated view pages carry research prose that can state a dose,
+# a regimen or a drug plasma/serum/brain level. CONCENTRATION_FIGURE above counts every figure and so reads 200 in-vitro potencies;
+# this class names only the two things the repository rule forbids and leaves out in-vitro potency, assay conditions, endogenous
+# values and typographically quoted source text. REVIEW only, like the class above.
+_FIGURE = r"\d[\d.,]*(?:\s?(?:–|-|to)\s?\d[\d.,]*)?"
+_MASS = r"(?:µ|μ|u|m|n|mc)?g"
+_LEVEL_UNIT = (r"(?:(?:µ|μ|u|n|m|p)M\b|(?:µ|μ|u|n|m|p|mc)?g/(?:m[lL]|d[lL]|[lL])\b|mEq/[lL]\b|(?:µ|μ|u|n|m|p)?mol(?:/[lL])?\b|"
+               r"(?i:micromolar|nanomolar|millimolar))")
+DRUG_DOSE = re.compile(
+    rf"(?i:{_FIGURE}\s?{_MASS}\s?/\s?kg\b|{_FIGURE}\s?{_MASS}\s?(?:/|per\s)\s?(?:day|dose)\b|{_FIGURE}\s?{_MASS}\s?(?:once |twice )?daily\b|"
+    rf"{_FIGURE}\s?{_MASS}\s+(?:i\.v\.|i\.p\.|p\.o\.|s\.c\.|intravenous(?:ly)?|intraperitoneal(?:ly)?|orally))")
+DRUG_LEVEL = re.compile(
+    rf"(?i:\b(?:plasma|serum|cmax|total brain|free brain|brain concentration|csf|blood level|trough)\b)[^.;\n]{{0,70}}?{_FIGURE}\s?{_LEVEL_UNIT}")
+_NOT_A_LEVEL = re.compile(r"(?i)IC\s?50|EC\s?50|AC50|\bKi\b|potenc|in[- ]vitro|assay|applied|lactate|homocysteine|methylglyoxal|acetoacetate|endogenous")
+_QUOTED = re.compile(r"“[^”\n]{0,600}”|«[^»\n]{0,600}»")
+
+
+def drug_exposure_hits(text: str) -> list[tuple[int, str]]:
+    """(offset, matched text) of a dose or regimen figure, or a drug plasma/serum/brain level figure, outside typographic quotes."""
+    quoted = [match.span() for match in _QUOTED.finditer(text)]
+    hits = []
+    for rx, guarded in ((DRUG_DOSE, False), (DRUG_LEVEL, True)):
+        for match in rx.finditer(text):
+            if any(low <= match.start() < high for low, high in quoted):
+                continue
+            if guarded and _NOT_A_LEVEL.search(match.group(0)):
+                continue
+            hits.append((match.start(), match.group(0)))
+    return sorted(hits)
+
+
 PUBLIC_DATA_DIR = "disease-models/wwox/research/drug_repurposing"
 ANALYSES_RENDERER = "framework/scripts/repurposing_compound_analyses.py"
 
@@ -1981,6 +2497,24 @@ def scan_public_concentrations(root: Path, findings: list[Finding]) -> None:
             text = visible_text(text)
         for number, line in enumerate(text.split("\n"), 1):
             report(rel, number, line)
+
+    for path in sorted((data / "view").glob("index*.html")):
+        if not in_scope(root, path):
+            continue
+        rel = path.relative_to(root).as_posix()
+        try:
+            text = visible_text(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError) as exc:
+            incomplete(rel, exc)
+            continue
+        hits = drug_exposure_hits(text)
+        if hits:
+            lines = list(dict.fromkeys(text.count("\n", 0, start) + 1 for start, _ in hits))
+            more = f" Also line(s) {', '.join(map(str, lines[1:]))}." if len(lines) > 1 else ""
+            findings.append(Finding(
+                "REVIEW", "DRUG_DOSE_OR_LEVEL_FIGURE", rel, lines[0],
+                f"{len(hits)} dose, regimen or drug plasma/brain-level figure(s) in a generated page, first: {hits[0][1]!r}. "
+                "Not blocked; use qualitative wording (in-vitro potency, endogenous values and quoted source text are not counted)." + more))
 
     register = data / "continuous_compounds/README.md"
     renderer = root / ANALYSES_RENDERER
@@ -2188,18 +2722,29 @@ def _privacy_share(files: list[Path]):
     return scan
 
 
+def privacy_shares(files: list[Path], processes: int) -> list[list[Path]]:
+    """The files in `processes` shares of about the same bytes: the largest first, each to the lightest share."""
+    shares: list[list[Path]] = [[] for _ in range(processes)]
+    load = [0] * processes
+    for size, path in sorted(((path.stat().st_size, path) for path in files), reverse=True):
+        lightest = load.index(min(load))
+        shares[lightest].append(path)
+        load[lightest] += size + 3000                 # a file costs something however small
+    return shares
+
+
 def scan_privacy_split(root: Path, findings: list[Finding], processes: int) -> None:
     """The privacy scan over `processes` shares: the first here, each other in a forked process that fails closed like the side scans."""
     if processes <= 1:
         scan_privacy_and_secrets(root, findings)
         return
-    files = list(iter_privacy_files(root))
+    shares = privacy_shares(list(iter_privacy_files(root)), processes)
     others: list[SideScans] = []
     try:
         for number in range(1, processes):
-            others.append(SideScans(root, (_privacy_share(files[number::processes]),), tag="GATE_PRIVACY_SHARES",
+            others.append(SideScans(root, (_privacy_share(shares[number]),), tag="GATE_PRIVACY_SHARES",
                                     running=f"process {number + 1} of {processes} for the privacy scan; {SERIAL_SIDE_SCANS_ENV}=1 runs it in one"))
-        _privacy_share(files[0::processes])(root, findings)
+        _privacy_share(shares[0])(root, findings)
         for other in others:
             findings.extend(other.result())
     finally:

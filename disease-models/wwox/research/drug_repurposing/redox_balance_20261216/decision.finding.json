@@ -1,0 +1,23 @@
+{
+  "id": "redox-balance-decision",
+  "topics": [
+    "Glutathione",
+    "NADPH",
+    "Glutamate clearance"
+  ],
+  "related": [
+    "compound:acetylcysteine",
+    "compound:gamma_glutamylcysteine",
+    "compound:ubiquinol",
+    "compound:n_acetylcysteine_amide"
+  ],
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "78c762b76a463ad4eb569fe0d363507dd4225254",
+  "line": 27,
+  "context": "Proposed comparison after a documented functional deficit.",
+  "endpoint": "New GSH synthesis, regeneration, extracellular glutamate, ATP recovery and evoked function.",
+  "finding": "If new GSH increases while the reduced fraction and evoked function remain impaired, distinguish recycling and energetic limitations before pursuing greater precursor supply.",
+  "limits": "Untested. Loss and consumption of GSH can change the pools. A GPX1-dependent effect could escape a synthesis-only criterion."
+}

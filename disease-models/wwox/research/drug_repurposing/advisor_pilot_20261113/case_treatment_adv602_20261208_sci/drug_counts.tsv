@@ -1,0 +1,30 @@
+drug	case_rows	publications	benefit_by_name	benefit_in_named_combination	no_benefit_by_name	no_benefit_in_named_combination	adverse	self_contradiction	listed_only	publications_stating_any_benefit
+levetiracetam	24	10	2	2	3	0	0	0	17	3
+vigabatrin	23	11	8	0	2	1	2	0	10	5
+phenobarbital	20	12	3	3	2	1	1	0	10	6
+valproate	18	8	1	2	1	2	0	0	12	2
+topiramate	14	8	1	3	1	2	0	0	7	4
+ketogenic diet	13	8	5	0	3	0	0	0	5	3
+clobazam	12	7	1	1	1	2	0	0	7	2
+cannabidiol	8	3	2	0	2	0	0	0	4	1
+clonazepam	7	4	0	0	3	0	0	0	4	0
+lamotrigine	7	3	0	2	0	0	0	0	5	1
+corticosteroid (oral/unspecified)	7	3	2	0	3	0	0	0	2	2
+carbamazepine	6	4	0	0	0	0	0	0	6	0
+ACTH	5	4	1	0	2	0	0	0	2	1
+phenytoin	4	3	0	0	1	0	0	0	3	0
+zonisamide	4	4	1	0	0	2	0	0	1	1
+lacosamide	3	1	0	0	0	0	0	0	3	0
+midazolam	3	1	0	0	0	0	0	0	3	0
+oxcarbazepine	3	2	0	0	0	0	0	1	2	0
+perampanel	3	2	0	0	0	0	0	0	3	0
+rufinamide	3	2	0	0	1	0	0	0	2	0
+pyridoxine	2	2	0	0	0	2	0	0	0	0
+diazepam	2	1	0	0	0	0	0	0	2	0
+ethosuximide	2	2	0	0	0	0	0	0	2	0
+nitrazepam	2	2	1	0	0	0	1	0	0	1
+brivaracetam	1	1	0	0	0	0	0	0	1	0
+fenfluramine	1	1	0	0	0	0	0	0	1	0
+memantine	0	0	0	0	0	0	0	0	0	0
+clemastine	0	0	0	0	0	0	0	0	0	0
+lithium	0	0	0	0	0	0	0	0	0	0

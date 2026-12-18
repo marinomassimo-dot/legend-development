@@ -112,7 +112,7 @@ last_batch_commit_date: 2026-12-06
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
 target_wm_version: WM_v7.29
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, IT successor 47; ADV-566 follow-up: ten CORPUS placeholder rows of the paper registry closed by record-scoped edit after a ledger check of their complete read receipts). MINOR, WM_v7.29 preserved, no bump; scope in state_history section 4.
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, IT successor 47; ADV-566: one append-only dated line in discovery ledger DL-REPO-001, held since ADV-346). MINOR, WM_v7.29 preserved, no bump; scope in state_history section 4.
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -164,8 +164,8 @@ and a mismatch is `BLOCK_SYSTEM` — reading history you cannot trust is worse t
 
 ```yaml
 fulltext_ledger_path: disease-models/wwox/registries/fulltext_read_receipts.jsonl
-fulltext_ledger_events: 4199
-fulltext_ledger_head: 83db2b9d9bd94800892390b1df4bce28e9a96a79ecb4842857df793339f04502
+fulltext_ledger_events: 4203
+fulltext_ledger_head: d88083c13a94e3ebe247d6abf67e4caf4977f79e1e67a73fba717a5a9b88cf95
 ```
 
 Maintained automatically — `fulltext_receipts.py record` re-anchors after every append.
@@ -213,8 +213,8 @@ to make a suite green — the only way to move it is to have made the change you
 
 ```yaml
 growth_anchor_ledger: framework/state/growth_anchors.jsonl
-growth_anchor_events: 71
-growth_anchor_head: afa490f1606be93a8b412c11601e7341760da38a0444a59edb3f8f1b46b64171
+growth_anchor_events: 70
+growth_anchor_head: e7225f155ac7c0ea74a2e91988d7eda6dd202927734b2c2ae3182bd9d878208a
 ```
 
 ```bash
@@ -262,7 +262,7 @@ baseline below must equal the live count, never preserve historical padding.
 
 ```yaml
 unread_premise_baseline: 0
-unread_premise_measured_on: 2026-12-06
+unread_premise_measured_on: 2026-11-28
 ```
 
 **It is a ratchet, not a wall.** Blocking on the whole legacy backlog would only teach sessions

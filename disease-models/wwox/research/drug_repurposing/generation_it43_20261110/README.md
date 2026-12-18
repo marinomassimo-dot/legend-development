@@ -55,3 +55,33 @@ Limits: names are matched by a normalised string, so a different salt or code na
 Taken from the current weekly scouting table of Harness (`governance/candidates/`), no new search and no dependency. Relevant to this iteration: the lookup retrieval-contract idea (entity, identifier, build and version, count before paging, log of every page) matches what the DGIdb listing rows already carry (source, claim source, cache digest); nothing to install. The ions gap noted by the independent reader is the one implementable defect left: a `non_drug_entity` verdict for inorganic ions in `action_search.qualify()`; it changes IT41/IT42 tables, so it is a separate, dated change with its own battery, not folded into this candidate.
 
 Added after the S10 run: the same listing path over S10 (KEAP1/NFE2L2) returns 857 molecules, none with a typed action: those two symbols are listed for hundreds of compounds by oncology-oriented claim sources, so the listing there is a flood without information. It is not counted in the S1-S8 figures above and is not used for any decision; the typed rows (ChEMBL, GtoPdb) are the 14 molecules of `s10/result_it43.md`.
+
+### 2026-12-17 correction to INV-08
+
+The decision generator now excludes superseded propositions before deriving tiers and pairs. For V19, RA839 retains SCI48 N01 and bardoxolone methyl retains SCI46 D05. Dropping the retired SCI46 D20 leaves a single proposition for bardoxolone methyl. Neither role nor evidence tier changes.
+
+The original SCI46 tables and earlier decisions remain traceable. For current decisions use the registered packages via `hypothesis_package.load_all()`. The [supersession](../comparison_supersessions.tsv) and [wording corrections](../comparison_corrections.tsv) carry the [SCI48 review and dated correction](../nrf2_comparator_sci48_20261112/README.md) to C-K6 and M-K4. The archived and current cells share one source history. The correction creates no new observation.
+
+### Checking a copied edition
+
+The manifest binds each revised package to its complete set of approved supersessions and wording corrections. `revision_sha256` is empty for a package with no edits. File order can change without altering this value. An absent, truncated or changed edit set stops the registered reader. Obtain all three tables from the same commit before retrying. This check assumes a trusted manifest. A separate digest of the distributed archive is needed to verify the whole copy.
+
+When preparing a reviewed revision, calculate each affected digest from the repository root with the command below. Verify the cell changes against the dated source before recording the new digest in `hypothesis_packages.tsv`. Keep the manifest and both tables in one change.
+
+```bash
+PYTHONPATH=framework/scripts python3 -B - <<'PY'
+import hypothesis_package as hp
+
+tables = hp.read_revision_tables()
+for entry in hp.read_manifest():
+    key = entry["package"]
+    digest = hp.revision_digest(key, tables)
+    if digest or entry.get("revision_sha256"):
+        print(key, digest)
+PY
+python3 -B framework/scripts/hypothesis_package.py check
+```
+
+### 2026-12-17 source coverage
+
+When no package establishes a potency pair, a package with several eligible propositions takes precedence over one with zero or one. Replaying all 33 comparisons changes only this description for GYKI 53655, NBQX and sulforaphane. The evidence tiers and roles are unchanged. Where the engine declares a role table it must be readable and supply the compound and role fields. A missing table could otherwise remove a restriction on the role. Check the entire source inventory before using a transferred copy. Equal-priority explanations still follow manifest order.

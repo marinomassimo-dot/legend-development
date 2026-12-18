@@ -93,7 +93,7 @@
       },
       "measured_result_note": "GFAP-positive cells per square millimetre about 470 against 255 (PND 5), 620 against 330, 1100 against 540, 1570 against 850: a roughly constant half from the first age measured; Iba1-positive cells not significantly different at PND 5 (about 50 against 43) and lower at PND 10, 15 and 21 (about 0.7, 0.6 and 0.6 of wild type); GFAP western significantly lower only at PND 15; Iba1 western already lower at PND 5, and the two assays for Iba1 disagree in size at PND 10; no seizure is measured in this paper, which cites earlier work for sound-evoked seizures after PND 16; counts from a cortical subarea containing white matter; at least three males per genotype; t-test at each age with no multiplicity correction reported.",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
-      "receipt": "FTR-20261019-31340538-01"
+      "receipt": "FTR-20260806-31340538-01 (complete read; text locators entries[4], [7]); FTR-20261029-31340538-01 (partial re-read: Figure 5A-E opened at native size, source of the cell counts); FTR-20261019-31340538-01 (partial re-read, Figures 3 to 6 captions only)"
     },
     {
       "id": "DA-J01-005",
@@ -113,7 +113,7 @@
       },
       "measured_result_note": "About 5 in wild type, about 44 in knockout, about 5 treated; the same treatment also removes seizures and restores survival, so the fall in GFAP does not say that seizures or neuronal signalling were the route; the S7 panels cannot be read across one another.",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
-      "receipt": "FTR-20261019-42422765-01"
+      "receipt": "FTR-20260814-42422765-06 (complete read; Supplementary Figure S8 panel I); FTR-20260810-42422765-05 (first visual read of S6 to S8, partial); FTR-20261019-42422765-01 (partial re-read, supplementary captions only)"
     },
     {
       "id": "DA-J01-006",
@@ -233,7 +233,7 @@
       "external_not_wwox_evidence": [
         "Giussani 2025 (PMID 40614647), anakinra in cryptogenic NORSE/FIRES, 14 patients, abstract only",
         "Feng 2025 (PMID 40481521), minocycline in chronic FIRES, three patients, abstract only",
-        "Chen 2026 (PMID 42111266), review of pyroptosis in epilepsy: VX-765 phase II did not meet its primary efficacy endpoint, abstract only",
+        "VX-765, two adult add-on trials in treatment-resistant focal epilepsy, read at registry, EU-register and sponsor-abstract level, no peer-reviewed report: NCT01048255 (60 randomised; safety primary, efficacy secondary and not significant; a post hoc last-treatment plus off-drug window gave 15/48 vs 1/12 responders, p 0.153) and NCT01501383 (55 randomised; two post hoc late-period trend tests, p 0.52 and 0.81; early administrative sponsor stop, no clinical reason stated). Neither establishes efficacy, a delayed effect or futility. Chen 2026 (PMID 42111266, abstract) collapses the two",
         "Galanopoulou 2017 (PMID 28462453), VX-765 without effect in a rat infantile-spasms model, abstract only",
         "Genin 2026 (PMID 41841337), Scn1a+/- mouse: astroglial GFAP rises from disease aggravation (PN20-35) against a presymptomatic earlier time point, abstract only",
         "Bedner 2015 (PMID 25765328), astrocyte uncoupling precedes seizures in a mouse model of temporal-lobe epilepsy, abstract only",
@@ -253,7 +253,7 @@
         "The human organoid shows no reactive programme, and no microglia.",
         "Microglia carry no detectable Wwox (rat); the glial excess is therefore non-cell-autonomous for that cell type; astrocyte-specific deletion was not scored for gliosis.",
         "The same neuron-restricted rescue that lowers GFAP also stops seizures and restores survival: the data cannot assign the fall to a glial route.",
-        "The IL-1-axis precedents are acute or post-infectious and uncontrolled or uninformative for long-term outcome: anakinra in cryptogenic NORSE/FIRES has acute seizure-control reports (up to 73 percent within two weeks in a pooled uncontrolled review of 75 patients) but long-term disability and drug-resistant epilepsy remain common and a 14-patient series shows no demonstrated long-term benefit; minocycline in chronic FIRES (three patients) is uninformative; the VX-765 phase II result is unverifiable at trial level (the registry lists a safety primary outcome and no results; the review says favorable safety and preliminary efficacy), and VX-765 had no effect in a rat infantile-spasms model.",
+        "The IL-1-axis precedents are acute or post-infectious and uncontrolled or uninformative for long-term outcome: anakinra in cryptogenic NORSE/FIRES has acute seizure-control reports (up to 73 percent within two weeks in a pooled uncontrolled review of 75 patients) but long-term disability and drug-resistant epilepsy remain common and a 14-patient series shows no demonstrated long-term benefit; minocycline in chronic FIRES (three patients) is uninformative; the two adult VX-765 trials, read at registry level only, establish neither efficacy, a delayed effect nor futility, and VX-765 had no effect in a rat infantile-spasms model.",
         "Glial direction is context-dependent in the abstracts read: neuronal STAT3 deletion reduced glial activation and damage in neonatal hypoxia-ischaemia (Hristova 2016; astroglia-specific deletion reduced damage and microglial activation) and astrocyte uncoupling preceded seizures in a temporal-lobe-epilepsy model (Bedner 2015), so glial change can be upstream of seizures and a glial lever is not simply less gliosis; the commonly stated protective role of reactive astrocytes was not verified here."
       ],
       "transfer_limits": "Acute or acquired inflammation, immune-mediated syndromes and adult injury models against a congenital neuron-intrinsic loss; mouse and rat against human; null and missense WW-domain alleles against a catalytic-domain missense allele, for which no glial datum exists; chronic adult P47T against the three-week null."
@@ -295,7 +295,7 @@
     "The human organoid shows no reactive programme, and no microglia.",
     "Microglia carry no detectable Wwox (rat); the glial excess is therefore non-cell-autonomous for that cell type; astrocyte-specific deletion was not scored for gliosis.",
     "The same neuron-restricted rescue that lowers GFAP also stops seizures and restores survival: the data cannot assign the fall to a glial route.",
-    "The IL-1-axis precedents are acute or post-infectious and uncontrolled or uninformative for long-term outcome: anakinra in cryptogenic NORSE/FIRES has acute seizure-control reports (up to 73 percent within two weeks in a pooled uncontrolled review of 75 patients) but long-term disability and drug-resistant epilepsy remain common and a 14-patient series shows no demonstrated long-term benefit; minocycline in chronic FIRES (three patients) is uninformative; the VX-765 phase II result is unverifiable at trial level (the registry lists a safety primary outcome and no results; the review says favorable safety and preliminary efficacy), and VX-765 had no effect in a rat infantile-spasms model.",
+    "The IL-1-axis precedents are acute or post-infectious and uncontrolled or uninformative for long-term outcome: anakinra in cryptogenic NORSE/FIRES has acute seizure-control reports (up to 73 percent within two weeks in a pooled uncontrolled review of 75 patients) but long-term disability and drug-resistant epilepsy remain common and a 14-patient series shows no demonstrated long-term benefit; minocycline in chronic FIRES (three patients) is uninformative; the two adult VX-765 trials, read at registry level only, establish neither efficacy, a delayed effect nor futility, and VX-765 had no effect in a rat infantile-spasms model.",
     "Glial direction is context-dependent in the abstracts read: neuronal STAT3 deletion reduced glial activation and damage in neonatal hypoxia-ischaemia (Hristova 2016; astroglia-specific deletion reduced damage and microglial activation) and astrocyte uncoupling preceded seizures in a temporal-lobe-epilepsy model (Bedner 2015), so glial change can be upstream of seizures and a glial lever is not simply less gliosis; the commonly stated protective role of reactive astrocytes was not verified here."
   ],
   "bridge_gaps_exposed": [
@@ -328,10 +328,10 @@
   "abstention_card": {
     "kind": "ABSTENTION",
     "missing_datum": "Glial density and area fraction measured over the days before and after the first recorded spike in the same Wwox-deficient animals, and any glial endpoint after any compound in a Wwox-deficient system; never done.",
-    "search_record": "PubMed 2026-10-29: WWOX[tiab] with astrocyte, microglia, gliosis, neuroinflammation, oligodendrocyte or myelin returned 15 records, all assessed against the registry (manifests exist for the glial rows used); WWOX[tiab] with oxidative, ROS, redox, superoxide, glutathione, NRF2 or ferroptosis returned 26 records (redox thread, not taken). External: anakinra with FIRES/NORSE, VX-765 or caspase-1 inhibitors in epilepsy, minocycline with seizures, astrocyte STAT3 with seizures, adenosine kinase with astrogliosis, glial change preceding seizures in genetic epilepsy. Catalogue: repurposing_search need, target (IL1B, NLRP3, JAK2, TNF, NFKB1, IL1R1, CASP1, CSF1R, IL6R, ADK, GSDMD) and compound (anakinra, canakinumab, dapansutrile, ruxolitinib, baricitinib, minocycline, ibudilast, belnacasan, pexidartinib, MCC950, disulfiram, tocilizumab, fingolimod). Reopening condition: a time course of glial density against first spike in a Wwox-deficient model, or a glial endpoint under any compound.",
+    "search_record": "PubMed 2026-10-29: WWOX[tiab] with astrocyte, microglia, gliosis, neuroinflammation, oligodendrocyte or myelin returned 15 records, all assessed against the registry (manifests exist for the glial rows used); WWOX[tiab] with oxidative, ROS, redox, superoxide, glutathione, NRF2 or ferroptosis returned 26 records (redox thread, not taken). External: anakinra with FIRES/NORSE, VX-765 or caspase-1 inhibitors in epilepsy, minocycline with seizures, astrocyte STAT3 with seizures, adenosine kinase with astrogliosis, glial change preceding seizures in genetic epilepsy. Catalogue: repurposing_search need, target (IL1B, NLRP3, JAK2, TNF, NFKB1, IL1R1, CASP1, CSF1R, IL6R, ADK, GSDMD) and compound (anakinra, canakinumab, dapansutrile, ruxolitinib, baricitinib, minocycline, ibudilast, belnacasan, pexidartinib, MCC950, disulfiram, tocilizumab, fingolimod). Reopening condition: a time course of glial density against first spike in a Wwox-deficient model, or a glial endpoint under any compound. Update 2026-12-17: the EU Clinical Trials Register results page of 2011-004156-19, AES 2011 abstract 3.187 and the ClinicalTrials.gov records of NCT01048255 and NCT01501383 were read; the first two were not part of the 2026-10-29 search.",
     "adjacent_context_not_wwox_evidence": [
       "anakinra and minocycline in cryptogenic NORSE/FIRES, with a pooled uncontrolled review (abstract)",
-      "VX-765 phase II (unverifiable at trial level) and a rat infantile-spasms model (abstract)",
+      "two adult VX-765 phase II trials at registry level, no peer-reviewed report, and a rat infantile-spasms model (abstract)",
       "Scn1a+/- astrocyte remodelling (abstract)",
       "astrocyte uncoupling before seizures (abstract)"
     ],

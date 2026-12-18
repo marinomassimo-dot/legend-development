@@ -6,6 +6,7 @@ import sqlite3
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from annotations import checked, checked_labels, review_inputs, apply_annotations, sample
 from catalog import SCHEMA, update
@@ -52,6 +53,20 @@ class CuratorTest(unittest.TestCase):
 
     def scan(self, extra=()):
         return update(self.db, self.root, "HEAD", extra)
+
+    def test_priority_once_per_version(self):
+        path = "source.md"
+        (self.root / path).write_text("unclassified result " * 12)
+        subprocess.run(["git", "add", path], cwd=self.root, check=True)
+        subprocess.run(["git", "-c", "user.name=Test", "-c", "user.email=test@example.invalid",
+                        "commit", "-qm", "source"], cwd=self.root, check=True)
+        self.scan()
+        queue = {path: "Check source"}
+        first = sample(self.db, self.files, finding_review=queue)[0]
+        self.assertEqual(first["review_reason"], "Check source")
+        (self.files / "test.json").write_text(json.dumps({"reviewed": [first["key"]]}))
+        again = sample(self.db, self.files, finding_review=queue)
+        self.assertNotIn(first["key"], [row["key"] for row in again])
 
     def test_english_annotation_preserves_node_ids_and_source_version(self):
         annotation = dict(
@@ -136,6 +151,60 @@ class CuratorTest(unittest.TestCase):
         _, delta, errors, _ = self.scan([("unmounted", self.root / "unmounted")])
         self.assertTrue(errors)
         self.assertNotIn("ritirate", delta)
+
+    def test_a_worktree_removed_during_the_scan_is_dropped_not_counted_as_errors(self):
+        """2026-12-15: sync_pages.py removed its temporary checkout while the scan was reading it; 14,924 file errors, none on the rerun. A path that was never reachable stays an error."""
+        import catalog
+        work = Path(self.temp.name + "-work")
+        subprocess.run(["git", "-C", str(self.root), "worktree", "add", "--detach", "-q", str(work), "HEAD"], check=True, capture_output=True)
+        self.addCleanup(lambda: subprocess.run(["git", "-C", str(self.root), "worktree", "remove", "--force", str(work)], capture_output=True))
+        (work / "files").mkdir()
+        (work / "files" / "late.jsonl").write_text('{"pmid":"1","result":"x"}\n')
+        real = catalog.scan_dir
+
+        def vanishing(base, start, scope, errors, excluded):
+            if base == work:
+                yield from real(base, start, scope, errors, excluded)
+                errors.append((scope, str(work / "files" / "late.jsonl"), "FileNotFoundError"))      # what the walk reported once the directory was gone
+                subprocess.run(["git", "-C", str(self.root), "worktree", "remove", "--force", str(work)], check=True, capture_output=True)
+                return
+            yield from real(base, start, scope, errors, excluded)
+
+        with patch.object(catalog, "scan_dir", vanishing):
+            _, _, errors, excluded = self.scan()
+        self.assertEqual([e for e in errors if str(work) in e[0] or str(work) in e[1]], [])
+        self.assertEqual(excluded["worktree rimosso durante la scansione"], 1)
+        self.assertEqual(self.db.execute("select count(*) from src where scope like ?", ("lavoro:" + str(work) + "%",)).fetchone()[0], 0)
+        _, _, errors, excluded = self.scan([("unmounted", self.root / "unmounted")])               # a genuinely unreachable scope is still reported
+        self.assertTrue([e for e in errors if e[0] == "unmounted"])
+        self.assertNotIn("worktree rimosso durante la scansione", excluded)
+
+    def test_status_compares_the_installed_public_reader_with_the_source_at_the_revision_it_describes(self):
+        """2026-12-16 (ADV STRATEGY-62): the installed worker has no sibling agent_access.py, and the revision described is not always the checkout. Unknown target is not a mismatch."""
+        from curator import public_reader_status, READER
+        root = self.root
+        def commit(text, message):
+            (root / READER).parent.mkdir(parents=True, exist_ok=True)
+            (root / READER).write_text(text)
+            subprocess.run(["git", "-C", str(root), "add", READER], check=True)
+            subprocess.run(["git", "-C", str(root), "-c", "user.name=Test", "-c", "user.email=test@example.invalid", "commit", "-qm", message], check=True)
+            return subprocess.check_output(["git", "-C", str(root), "rev-parse", "HEAD"], text=True).strip()
+        first = commit("reader one\n", "one")
+        installed = root / "files/graph-curation/bin/public-atlas/agent_access.py"
+        self.assertIsNone(public_reader_status(root, first)["installed"])                    # nothing installed: a known target, no reader
+        self.assertFalse(public_reader_status(root, first)["current"])
+        installed.parent.mkdir(parents=True)
+        installed.write_text("reader one\n")                                                   # no sibling file anywhere: the worker's installed layout
+        self.assertTrue(public_reader_status(root, first)["current"])
+        second = commit("reader two\n", "two")                                                 # the revision described differs from the checkout's older one
+        self.assertTrue(public_reader_status(root, first)["current"])
+        self.assertFalse(public_reader_status(root, second)["current"])
+        installed.write_text("reader two\n")                                                   # a changed installed file
+        self.assertTrue(public_reader_status(root, second)["current"])
+        installed.write_text("reader two, edited\n")
+        self.assertFalse(public_reader_status(root, second)["current"])
+        unknown = public_reader_status(root, "0" * 40)                                         # an unavailable target reads as unknown, separate from a mismatch
+        self.assertIsNone(unknown["current"]); self.assertIsNone(unknown["intended"])
 
     def test_curator_proposals_require_exact_evidence_and_retire_on_source_change(self):
         self.scan()

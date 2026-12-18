@@ -1,0 +1,20 @@
+{
+ "id": "clemastine-post-injury-human-spheroid-comparator",
+ "topics": [
+  "Myelination",
+  "Axonal denominator"
+ ],
+ "related": [
+  "compound:clemastine"
+ ],
+ "classification": "DATA",
+ "reading_depth": "queried_not_full_read",
+ "pmid": "42823475",
+ "source": "axonal_denominator.md",
+ "source_blob": "c7829a347a6c44aeeee83e8a9234d5777d6372e9",
+ "line": 15,
+ "context": "Human iPSC myelinating spheroids with microglia after an acquired lysolecithin lesion; clemastine versus base medium begun 24 hours after lesion removal; 4 to 7 spheroids per arm, two differentiations; Figure 5k source data.",
+ "endpoint": "Percentage of newly generated oligodendrocytes that are myelinating, per spheroid, at 8 weeks during exposure.",
+ "finding": "After the lesion the mean rose from 1.43 to 47.67 percent with clemastine (vehicle arm 0.00 to 9.86); difference of differences +36.38 points, between +14.32 and +46.04 if two differentiations are present in every arm.",
+ "limits": "Spheroids are not independent replicates; no membrane or differentiation identifiers. Share of new oligodendrocytes, not axons served, conduction, persistence or efficacy. No WWOX arm; acquired lesion. GSE303406 has no drug arms and is excluded from drug contrasts."
+}

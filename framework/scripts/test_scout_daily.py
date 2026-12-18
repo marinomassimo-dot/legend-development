@@ -224,6 +224,30 @@ class Bridge(unittest.TestCase):
             self.assertEqual(sd.shared_bridge(self.GENE_ADD, title), [], title)
         self.assertIn("threshold", sd.shared_bridge(self.GENE_ADD, "A vector dose threshold separates rescue from no rescue in a Wwox-null mouse"))
 
+    R11_ROW = ("Shareability and attribution. Reuse source notices, shareable audit and licence reconciliation. Resolve redistribution for the presentation and the whole development repository, "
+               "including historical material; preserve acknowledgements.")
+    R11 = {"id": "reopen:roadmap/R11", "origin": {"surface": "roadmap", "locator": "R11 (alongside)", "priority": R11_ROW}, "gap": R11_ROW[:140]}
+
+    def test_a_single_redistribution_bridge_without_rights_context_is_adjacent_only_on_r11(self):
+        """2026-12-14 (ADV STRATEGY-32). Two synthetic positive controls keep their bridge; physical redistribution is adjacent on R11; another question's biological redistribution is untouched."""
+        for control in ("Package redistribution under MIT license", "Dataset redistribution policy"):
+            self.assertEqual(sd.shared_bridge(self.R11, control), ["redistribution"], control)
+        for title in ("Cyclone-driven sediment redistribution along a barrier coast", "Stress redistribution in honeycomb sandwich panels"):
+            self.assertEqual(sd.shared_bridge(self.R11, title), [], title)
+        self.assertIn("redistribution", sd.shared_bridge(self.R11, "Redistribution of the open source terms of a repository"))        # a rights word beside it, whatever else matches
+        self.assertIn("licence", sd.shared_bridge(self.R11, "Licence reconciliation and redistribution of a notice file"))      # two bridge words: untouched
+        other = {"id": "reopen:work_order/Z", "origin": {"surface": "work_order", "locator": "Z", "priority": "Redistribution of calcium between compartments after treatment"}, "gap": "Redistribution of calcium between compartments"}
+        self.assertEqual(sd.shared_bridge(other, "Biological redistribution of calcium in neurons"), ["redistribution", "calcium"])
+        self.assertIn("redistribution", sd.shared_bridge(other, "Biological redistribution of tracer in tissue"))
+
+    def test_the_roadmap_placement_is_said_apart_from_the_origin_row(self):
+        same = {"roadmap": "R2", "origin": {"surface": "roadmap", "locator": "R2 (first)"}, "question_category": "databases"}
+        self.assertEqual(sd.placement_text(same), "R2")
+        apart = {"roadmap": "R2", "origin": {"surface": "roadmap", "locator": "R11 (alongside)"}, "question_category": "databases"}
+        self.assertIn("deliberately different destination", sd.placement_text(apart)); self.assertIn("asked from roadmap R11", sd.placement_text(apart))
+        self.assertEqual(sd.placement_text({"roadmap": "R9"}), "R9")
+        self.assertEqual(sd.placement_text({"roadmap": "R1/R8", "origin": {"surface": "roadmap", "locator": "R8 (first)"}}), "R1/R8")
+
     ROWS = {"NP4G1": "Peer review (with source data) of the same-laboratory preprint on a primary oligodendroglial role of WWOX under challenge (PPR1124524) the peer review is published",
             "NP4G3": "Oligodendrocyte-lineage census in the Synapsin-Cre deletion before the first spontaneous seizure (about P7 to P8) the census is reported",
             "OBJ": "Ethosuximide effect on the T-type current in knockout slices a recording is reported"}

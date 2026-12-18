@@ -1,0 +1,16 @@
+route	threshold	tolerance	core_guarded	passes	hits
+inhibition	0.15	0.15	0	0	-
+inhibition	0.15	0.25	0	0	-
+inhibition	0.25	0.05	0	0	-
+inhibition	0.25	0.25	0	0	-
+inhibition	0.35	0.15	0	0	-
+axonal	0.15	0.15	6	0	-
+axonal	0.15	0.25	9	0	-
+axonal	0.25	0.05	4	0	-
+axonal	0.25	0.25	8	0	-
+axonal	0.35	0.15	5	0	-
+plasticity	0.15	0.15	1	1	Tadalafil
+plasticity	0.15	0.25	3	2	Ondansetron|Tadalafil
+plasticity	0.25	0.05	0	0	-
+plasticity	0.25	0.25	3	1	Tadalafil
+plasticity	0.35	0.15	1	1	Tadalafil

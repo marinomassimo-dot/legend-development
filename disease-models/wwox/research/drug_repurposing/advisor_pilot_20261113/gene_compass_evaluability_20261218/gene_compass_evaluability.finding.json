@@ -1,0 +1,21 @@
+{
+  "id": "gene-compass-screen-evaluability-20261216",
+  "source": "NOTE_GENE_COMPASS_EVALUABILITY_20261218.md",
+  "source_blob": "a2fd96dfddf3e0f131f51c2ded42615af5ee352a",
+  "line": 5,
+  "topics": [
+    "Gene Compass screen evaluability"
+  ],
+  "related": [],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "context": "LEGEND Gene Compass discovery screen of 16 December 2026 (343 drug or comparator contrasts, three routes, public RNA datasets); counts recomputed from the published tables.",
+  "endpoint": "Number of contrasts able to pass the screen's full rule per route, and number observable and baseline-ready on the late-maturation panel.",
+  "finding": "Of 1,029 route assessments (343 contrasts, three routes), 13 could have passed the full rule: all two-arm inhibitory-recruitment projections, none with a signal. Myelin and activity-linked routes had no evaluable contrast, because their anchors lack enough matched control genes.",
+  "limits": "Counts of dependent comparisons, not drugs. 'No compound qualified' is not a negative for myelin, maturation or activity-linked routes: not evaluable there. Nomination needs no WWOX system on the compound side (simple reading met 4 times in 160 readable assessments, none usable); a recovery claim needs a system with the same block. One positive comparator (Jimpy). No ranking change, no WWOX drug response.",
+  "evidence_sets": [
+    "legend-gene-compass-discovery-20261216-tables"
+  ],
+  "show_limits": true,
+  "version": "2026-12-18.3"
+}

@@ -1,0 +1,23 @@
+unit	paper_pmid	table_and_row	genotype_group	domain_of_missense_allele	survival_class_primary	literal_class	what_is_not_held
+U01	36779245 (PAPER 018)	Table 1, genotype-matched column	Q230P hom	SDR	2 (alive at or past 5 y)	3	development grade only 'profound' cohort-wide; no per-patient seizure course beyond Table 2
+U02	36779245 (PAPER 018)	Table 1, genotype-matched column	Q230P hom	SDR	2 (died at or past 5 y)	3	same
+U03	30356099 (PAPER 117)	Supp Table 1, genotype-matched column	Q230P hom	SDR	censored (alive, under 5 y)	3	later course
+U04	30356099 (PAPER 117)	Supp Table 1, genotype-matched column	Q230P hom	SDR	3 (died before 5 y)	3	family overlap with U02 excluded only by differing death age (not by a paper statement)
+U05	33916893 (PAPER 040)	Table S1, Q230P hom row, 2 cases (Johannsen 2018 row)	Q230P hom	SDR	2 (alive at or past 5 y)	3	primary paper (PMID 29808465) abstract-only, no PMC body; whether the two are siblings not held; counted as one unit
+U06	36779245 (PAPER 018)	Table 1, genotype-matched column	Q230P/null	SDR	censored (alive, under 5 y)	3	-
+U07	30356099 (PAPER 117)	Supp Table 1, genotype-matched column	Q230P/null	SDR	2 (alive at or past 5 y)	3	-
+U08	30356099 (PAPER 117)	Supp Table 1, genotype-matched column	Q230P/missense (K200E;T358I in cis)	SDR	2 (alive at or past 5 y)	3	which cis variant matters is undecided by the source
+U09	36779245 (PAPER 018)	Table 1, genotype-matched column	E17K/null	WW1 start (UniProt WW1 16-49)	2 (died at or past 5 y)	3	overlap with a 2019 report noted in the registry; counted once
+U10	36779245 (PAPER 018)	Table 1, genotype-matched column	E17K/null	WW1 start	censored	3	-
+U11	30356099 (PAPER 117)	Supp Table 1, genotype-matched column	E17K/missense (S304F)	WW1 start; SDR	2 (alive at or past 5 y)	3	-
+U12	30356099 (PAPER 117)	Supp Table 1, genotype-matched column	G137E/null	SDR cofactor-binding site (UniProt 131-137)	3 (died before 5 y)	3	-
+U13	30356099 (PAPER 117)	Supp Table 1, genotype-matched column	G137E/missense (S318L)	SDR	censored	3	-
+U14	30356099 (PAPER 117)	Supp Table 1, genotype-matched column	S318L/null	SDR	censored	3	-
+U15	30356099 (PAPER 117)	Supp Table 1, genotype-matched column	H150P/null	SDR	2 (alive at the 5-y threshold, borderline)	3	exact age vs threshold
+U16	36779245 (PAPER 018)	Table 1, genotype-matched column	A363P/null	SDR	censored	3	-
+U17	33916893 (PAPER 040)	Table S1, L239R hom row (Serin 2018 row; PMID 30094525)	L239R hom	SDR	not classed (age not given)	3	primary report not held beyond abstract; no outcome
+U18	24369382 (PAPER 042) and 33916893 Table S1	Table S1 P47T hom row, 4 siblings, one family	P47T hom	WW1	1 (SCAR12-class)	1	ID grade and ambulation not stated in held text; one family only
+U19	24369382 (PAPER 042) and 33916893 Table S1	Table S1 G372R hom row, 2 siblings, one family	G372R hom	SDR C-terminal part (Mallaret text)	1 (SCAR12-class)	1	protein not measured in Mallaret; one family only
+X1	43135548 (Shah 2026, via RP-061/F237L placement)	class-level read of an existing placement	F237L hom	SDR core	unresolved (adult; seizures from infancy; moderate ID); excluded	excluded	figures and supplement unopened; causality open (first-cousin family)
+X2	39507621 / RP-061 table	class-level read of an existing placement	T12M (homozygosity unconfirmed)	N-terminal, before WW1	excluded (adult, severe course)	excluded	parental genotypes absent
+X3	25411445 (Mignot 2015) via 33916893 Table S1	Table S1 P47R/D16fs row	P47R/null	WW1	censored (alive at 3 and 4 y); excluded	3	genotype not matched to P47T (registry codon-47 boundary)

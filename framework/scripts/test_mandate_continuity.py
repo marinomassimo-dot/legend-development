@@ -143,6 +143,20 @@ class Verdicts(unittest.TestCase):
             finally:
                 mc.ROOT = saved
 
+    def test_a_calendar_wait_unblocks_itself_on_its_day(self) -> None:
+        """IT57: `{"date": ...}` is met from that day (UTC), not before, and never when malformed."""
+        from datetime import datetime, timedelta, timezone
+        today = datetime.now(timezone.utc).date()
+        def v(day):
+            return mc.verdict(record(queue({"OBJ_1": [{"step": "re-check the poster", "status": "BLOCKED", "blocker": "calendar", "unblock_when": {"date": day}}]})))
+        self.assertEqual(v((today + timedelta(days=2)).isoformat())["verdict"], "ALL_BLOCKED")
+        for day in ((today - timedelta(days=1)).isoformat(), today.isoformat()):
+            got = v(day)
+            self.assertEqual(got["verdict"], "CONTINUE")
+            self.assertTrue(any("has arrived" in f for f in got["findings"]))
+        for bad in ("next week", "2026-13-40", ""):
+            self.assertEqual(v(bad)["verdict"], "ALL_BLOCKED", bad)
+
     def test_a_queued_assignment_waits_for_its_dependency_and_a_superseded_one_closes_with_its_reason(self) -> None:
         """HE54: a queued follow-through is a BLOCKED step with unblock_when in the recipient's record; no new state."""
         import tempfile

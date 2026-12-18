@@ -1,0 +1,24 @@
+{
+  "id": "wwox-stop-rna-t12",
+  "source": "WWOX_T12_source.md",
+  "source_blob": "ae8ca9bf1da4d12d3bbeb4552848906b55eefa13",
+  "line": 5,
+  "pmid": "42397075",
+  "topics": [
+    "WWOX stop-bearing RNA"
+  ],
+  "related": [
+    "RP-064"
+  ],
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "context": "Steinberg 2026, Supplementary Fig. 1G–H, LM-iPS induced pluripotent stem cell cDNA.",
+  "endpoint": "PCR fragment sizes and sequencing. Stop identity interpreted from NM_016373.4.",
+  "finding": "WWOX c.864G>A (p.Trp288Ter, UGA) in LM-iPS is detectable in cDNA alongside a separate exon-6-skipped product.",
+  "limits": "Single iPSC line. Qualitative only. No allele-specific quantification, NMD perturbation, neuronal abundance, readthrough or functional benefit. A second locus is not replication of the fibroblast observation. The protein label alone does not specify the stop codon.",
+  "evidence_sets": [
+    "pmid42397075-wwox-rt-pcr"
+  ],
+  "show_limits": true,
+  "version": "2026-12-18.1"
+}

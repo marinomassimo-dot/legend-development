@@ -1,0 +1,21 @@
+{
+  "id": "astro-nac-clearance",
+  "source": "README.md",
+  "source_blob": "f77de0896f5a00ef2b1aa19fa773ec0a18ad3a52",
+  "line": 32,
+  "topics": [
+    "Glutamate clearance",
+    "Slc1a2",
+    "Astrocytes"
+  ],
+  "related": [
+    "compound:acetylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "context": "Mouse GLT-1 upregulation with two interventions outside WWOX.",
+  "endpoint": "Basal and activity-dependent glutamate clearance.",
+  "finding": "Higher GLT-1 protein did not accelerate basal clearance or prevent slowing during activity. One intervention also changed cortical release.",
+  "limits": "Protein levels cannot substitute for measured uptake. No WWOX or NAC-specific clearance inference.",
+  "pmid": "33841104"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "redox-balance-peptide",
+  "topics": [
+    "Glutathione",
+    "Astrocytes",
+    "Oxidative stress"
+  ],
+  "related": [
+    "compound:gamma_glutamylcysteine"
+  ],
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "78c762b76a463ad4eb569fe0d363507dd4225254",
+  "line": 25,
+  "context": "Rat primary neuronal and astrocyte cultures, Figures 1 and 2.",
+  "endpoint": "Redox ratio, isoprostanes and total glutathione after gamma-glutamylcysteine pretreatment.",
+  "finding": "Ratio improved and isoprostanes decreased in both. Total glutathione increased in neurons without a significant increase in astrocytes.",
+  "limits": "Prevention outside WWOX. No direct GPX1 attribution or exclusion of ongoing GSH synthesis.",
+  "pmid": "21159318"
+}

@@ -435,6 +435,74 @@ class SafePushSerialize(unittest.TestCase):
             self.assertEqual(self._remote_main(bare), head, "the regenerated commit, the one gated, is the one published")
             self.assertEqual(len(log.read_text().splitlines()), 2, "one gate run, on the regenerated commit")
 
+    # 2026-12-17 (IT, SAFEPUSH-VIEWFIX): a fake view tool outside the repository. Its three checks say STALE until the file the four regeneration steps write holds "fresh".
+    VIEWTOOL = (
+        "import sys, pathlib\n"
+        "a = sys.argv[1:]\n"
+        "page = pathlib.Path('disease-models/wwox/research/drug_repurposing/view/page.txt')\n"
+        "if a and a[-1] == 'check' or a == ['package', '--check']:\n"
+        "    print('STALE: page differs' if not page.exists() or page.read_text().strip() != 'fresh' else 'fresh')\n"
+        "elif a == ['run']:\n"
+        "    import os\n"
+        "    if os.environ.get('VIEWTOOL_MODE') == 'fail': print('boom'); sys.exit(2)\n"
+        "    page.parent.mkdir(parents=True, exist_ok=True); page.write_text('fresh\\n')\n"
+        "    if os.environ.get('VIEWTOOL_MODE') == 'outside': pathlib.Path('elsewhere.txt').write_text('x\\n')\n"
+        "elif os.environ.get('VIEWTOOL_MODE') == 'still' if False else False: pass\n"
+    )
+
+    def _with_view(self, root: Path, mode: str = "", stale: bool = True) -> dict:
+        tool = root.parent / "viewtool.py"
+        tool.write_text(self.VIEWTOOL, encoding="utf-8")
+        page = root / "disease-models/wwox/research/drug_repurposing/view/page.txt"
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text("old\n" if stale else "fresh\n", encoding="utf-8")
+        subprocess.run(["git", "-C", str(root), "add", "-A"], check=True)
+        subprocess.run(["git", "-C", str(root), "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "view page"], check=True)
+        env = {"LEGEND_SAFE_PUSH_VIEWTOOL": str(tool)}
+        if mode:
+            env["VIEWTOOL_MODE"] = mode
+        return env
+
+    def test_a_view_left_behind_by_the_regeneration_is_regenerated_under_the_lock_and_gated(self) -> None:
+        with TemporaryDirectory() as td:
+            root, bare = self._slow_remote(td)
+            view_env = self._with_view(root)
+            mine = self._commit(root, "mine.txt")
+            log = Path(td) / "gate.log"
+            r = self._run(root, "origin", "main", "--serialize", "--expect-sha", mine, LEGEND_TEST_LOG=str(log), LEGEND_TEST_SLEEP="0", **view_env, **self._with_regen(root, self.REGEN_OK))
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertIn("VIEW REGENERATED under the landing lock", r.stdout)
+            self.assertIn("view regeneration step", r.stdout)
+            head = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+            self.assertEqual(self._remote_main(bare), head, "the commit that holds the regenerated view is the one gated and published")
+            changed = subprocess.run(["git", "-C", str(root), "show", "--name-only", "--format=", "HEAD"], capture_output=True, text=True).stdout.split()
+            self.assertEqual(changed, ["disease-models/wwox/research/drug_repurposing/view/page.txt"], "exactly the regenerated file")
+
+    def test_a_current_view_is_not_regenerated_and_adds_no_commit(self) -> None:
+        with TemporaryDirectory() as td:
+            root, bare = self._slow_remote(td)
+            view_env = self._with_view(root, stale=False)
+            mine = self._commit(root, "mine.txt")
+            r = self._run(root, "origin", "main", "--serialize", "--expect-sha", mine, LEGEND_TEST_LOG=str(Path(td) / "g.log"), LEGEND_TEST_SLEEP="0", **view_env, **self._with_regen(root, self.REGEN_OK))
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertNotIn("VIEW REGENERATED", r.stdout)
+            self.assertNotIn("view regeneration step", r.stdout)
+
+    def test_a_failing_view_regeneration_refuses_with_the_commands_and_leaves_the_tree_as_it_was(self) -> None:
+        for mode, said in (("fail", "exited 2"), ("outside", "not the view's")):
+            with self.subTest(mode=mode), TemporaryDirectory() as td:
+                root, bare = self._slow_remote(td)
+                view_env = self._with_view(root, mode)
+                before = self._remote_main(bare)
+                mine = self._commit(root, "mine.txt")
+                r = self._run(root, "origin", "main", "--serialize", "--expect-sha", mine, LEGEND_TEST_SLEEP="0", **view_env, **self._with_regen(root, self.REGEN_OK))
+                self.assertEqual(r.returncode, 1, r.stdout)
+                self.assertIn(said, r.stderr)
+                self.assertIn("repurposing_view.py run", r.stderr)
+                self.assertIn("Nothing was gated or pushed", r.stderr)
+                self.assertEqual(self._remote_main(bare), before)
+                self.assertEqual(subprocess.run(["git", "-C", str(root), "status", "--porcelain"], capture_output=True, text=True).stdout.strip(), "")
+
     def test_a_failing_regeneration_gates_and_pushes_nothing(self) -> None:
         with TemporaryDirectory() as td:
             root, bare = self._slow_remote(td)
@@ -1156,6 +1224,39 @@ class SafePushParallelChecks(unittest.TestCase):
                     process.communicate()
             self.assertEqual(process.returncode, 143)
             self.assertEqual(self.left_behind(root), [])
+
+
+class SafePushReviewOnAddedLines(unittest.TestCase):
+    """2026-12-07: a REVIEW does not stop a push, so one that names a line the push adds is shown at the landing."""
+
+    DIFF = ("diff --git a/a.md b/a.md\n--- a/a.md\n+++ b/a.md\n@@ -2,0 +3,2 @@\n+x\n+y\n@@ -9 +11 @@\n-o\n+n\n"
+            "diff --git a/gone.md b/gone.md\n--- a/gone.md\n+++ /dev/null\n@@ -1,2 +0,0 @@\n-x\n-y\n"
+            "diff --git a/b c.md b/b c.md\n--- a/b c.md\t\n+++ b/b c.md\t\n@@ -0,0 +1 @@\n+z\n")
+    GATE_OUT = ("VERDICT: PASS\n"
+                "[REVIEW] CODE_ONE a.md:3 — SECRET WORDS of the message.\n"
+                "[REVIEW] CODE_TWO a.md:1 — Text. Also line(s) 4, 40.\n"
+                "[REVIEW] CODE_THREE a.md:20 — Text. Also line(s) 30.\n"
+                "[REVIEW] CODE_FOUR other.md:3 — Text.\n"
+                "[REVIEW] CODE_FIVE b c.md:1 — Text.\n"
+                "[REVIEW] CODE_SIX a.md:0 — A figure of the whole file.\n"
+                "[REVIEW] CODE_SEVEN other.md:0 — A figure of a file not touched.\n")
+
+    def test_only_reviews_that_name_an_added_line_are_shown_without_their_text(self):
+        sp = _load_tool()
+        shown = sp.review_on_added(self.GATE_OUT, self.DIFF)
+        self.assertEqual(shown, ["REVIEW ON ADDED LINES: 4 (of 7 REVIEW lines on the tree); read these before the next push",
+                                 "  CODE_ONE a.md:3", "  CODE_TWO a.md:4", "  CODE_FIVE b c.md:1", "  CODE_SIX a.md (whole file)"])
+        self.assertNotIn("SECRET", "".join(shown))
+
+    def test_the_published_line_carries_the_count_only_when_there_is_one(self):
+        sp = _load_tool()
+        self.assertEqual(sp.review_tail(sp.review_on_added(self.GATE_OUT, self.DIFF)),
+                         "  review_on_added=4 (see REVIEW ON ADDED LINES above)")
+        self.assertEqual(sp.review_tail(sp.review_on_added(self.GATE_OUT, "")), "")
+
+    def test_nothing_added_says_so_in_one_line(self):
+        sp = _load_tool()
+        self.assertEqual(sp.review_on_added(self.GATE_OUT, ""), ["REVIEW ON ADDED LINES: 0 (of 7 REVIEW lines on the tree)"])
 
 
 class SafePushViewCurrency(unittest.TestCase):

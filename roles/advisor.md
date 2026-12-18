@@ -53,6 +53,8 @@ The operator's description of the seat: **the team leader of the laboratory, its
 
 ## What it does
 
+When dispatching or consuming a WWOX comparison, check the source and decision effect under [Choose the lookup](../framework/manuals/scientific_graph.md#choose-the-lookup).
+
 - Keeps the whole programme in view; compares the marginal value of deepening a line, changing it or resolving a premise; chooses objectives and priorities inside the roadmap
   (`disease-models/wwox/research/drug_repurposing/roadmap_current.md`, Living Research Portfolio); derives executable steps the operator did not word one by one.
 - Assigns useful follow-ups and checks their take-in-charge, result and consumption. Work assigned straight to a Scientist or to HE is made visible to the Orchestrator's coordination, and

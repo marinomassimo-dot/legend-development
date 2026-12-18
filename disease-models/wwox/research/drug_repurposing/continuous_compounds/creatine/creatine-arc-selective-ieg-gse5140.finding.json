@@ -1,0 +1,20 @@
+{
+ "id": "creatine-arc-selective-ieg-gse5140",
+ "topics": [
+  "Creatine",
+  "Activity-dependent transcription",
+  "Reference controls"
+ ],
+ "related": [
+  "compound:creatine"
+ ],
+ "classification": "DATA",
+ "reading_depth": "dataset_only",
+ "source": "README.md",
+ "source_blob": "9e5ff10e8b2e2add2df03f8d4bf0eed4f676171e",
+ "line": 25,
+ "context": "GSE5140, public mouse brain arrays, dietary creatine (6) versus untreated (7); no WWOX manipulation; nine pre-existing immediate-early comparators.",
+ "endpoint": "Group difference in log2(1 + median probe intensity) of Arc and Egr1 after subtracting the mean of nine other immediate-early genes within each array.",
+ "finding": "Arc relative to the nine other immediate-early genes is +0.445 (leave-one-array-out +0.335 to +0.535); Egr1 relative to them is -0.002. Eight of the nine comparators rise.",
+ "limits": "Single tissue endpoint, one probe each for Arc and Egr1, panel chosen after the screen, label counts without multiplicity adjustment. Not electrical activity, joint plasticity, energy recovery or WWOX effect; creatine hydration form unresolved."
+}

@@ -86,6 +86,54 @@ def portfolio_rows() -> tuple[list[dict[str, str]], list[str]]:
         return [], [f"portfolio unreadable: {exc}"]
 
 
+PORTFOLIO_FIELD_LIMIT = 16 * 1024 * 1024         # one field of one row; the csv default (131072) was exceeded by a real revision (RP-040 outcome, 131595 characters)
+
+
+def _portfolio_parse(text: str) -> dict[str, dict[str, str]]:
+    """Every row of one TSV version, dates left out. Raises ValueError when the text cannot be read completely."""
+    previous = csv.field_size_limit(PORTFOLIO_FIELD_LIMIT)
+    try:
+        reader = csv.DictReader(io.StringIO(text), delimiter="\t")
+        return {(r.get("id") or "").strip(): {k: (v or "").strip() for k, v in r.items() if k is not None and k != "updated_utc"} for r in reader if any(r.values())}
+    except csv.Error as exc:
+        raise ValueError(str(exc)) from exc
+    finally:
+        csv.field_size_limit(previous)
+
+
+def portfolio_check(expect: list[str] | None = None, against: str = "HEAD", depth: int = 40) -> dict[str, Any]:
+    """Which ids this working copy changes against a revision, and which changed rows are identical to an EARLIER version.
+    2026-12-13: a root copy of the TSV was copied over the worktree's and committed three times; each landing silently restored older rows.
+    Dates are ignored (a date moves only when content does). Read-only; never writes. Run before the commit and, with against=HEAD~1, after it."""
+    path = ROOT / PORTFOLIO_REL
+    if not path.exists():
+        return {"error": "portfolio not present in this checkout"}
+    base_text = _git("show", f"{against}:{PORTFOLIO_REL}", strip=False)
+    if not base_text:
+        return {"error": f"no committed copy of the portfolio at {against}"}
+    try:
+        now, base = _portfolio_parse(path.read_text(encoding="utf-8")), _portfolio_parse(base_text)
+    except ValueError as exc:
+        return {"error": f"revision not readable ({exc}); no comparison was made"}
+    changed = sorted(i for i in set(now) | set(base) if now.get(i) != base.get(i))
+    older: dict[str, dict[str, dict[str, str]]] = {}
+    for rev in _git("log", f"-n{depth}", "--format=%h", against, "--", PORTFOLIO_REL).split()[1:]:
+        text = _git("show", f"{rev}:{PORTFOLIO_REL}", strip=False)
+        if text:
+            try:
+                older[rev] = _portfolio_parse(text)
+            except ValueError as exc:                    # a version that cannot be read is a version that was not compared: never a clean answer
+                return {"error": f"revision {rev} of the history not readable ({exc}); no comparison was made"}
+    stale = {}
+    for ident in changed:
+        if ident in now:
+            hit = next((rev for rev, rows in older.items() if rows.get(ident) == now[ident]), "")
+            if hit:
+                stale[ident] = hit
+    unexpected = sorted(set(changed) - set(expect or [])) if expect is not None else []
+    return {"against": against, "changed": changed, "unexpected": unexpected, "identical_to_earlier_version": stale, "versions_compared": len(older)}
+
+
 def portfolio_snapshot(records: dict[str, dict[str, Any]] | None = None) -> dict[str, Any]:
     """Derive linked execution state and met dependencies; never write a second task status."""
     rows, errors = portfolio_rows()
@@ -1773,6 +1821,9 @@ def waiting_work(campaign: Path, now: dt.datetime | None = None) -> dict[str, An
     return {"minutes_since_host_edit": minutes, "last_host_edit": {"utc": _utc(last) if last else None, "kind": kind}, "waiting_without_resume": bare, "line": line}
 
 
+TICK_EVENTS_SHOWN = 12     # 2026-12-15 (ADV STRATEGY-42): the tick showed the OLDEST 12 of the stored events and said nothing of the rest; it shows the newest 12 and always the total and the omitted count (view only)
+
+
 def tick(campaign: Path) -> dict[str, Any]:
     """The hourly check: mostly mechanical, no model. Verdicts: NONE (nothing new: reuse the previous assessment), EVALUATE (one strategic evaluation is due), and the reasons it is not
     (RUNNING, DISABLED, EXPIRED, BUDGET, DEFERRED). A stalled mandate is reported, not restarted: recovery stays with the mandate watch."""
@@ -1934,7 +1985,8 @@ def tick(campaign: Path) -> dict[str, Any]:
             "queue": {**obs["queue"], "scope": "written executable tasks only; not a statement about the portfolio", "blocked_paths": [{k: w.get(k, "") for k in ("task", "step", "blocker")} for w in obs["waits"]], "portfolio_ready": list(obs["portfolio"].get("actionable") or [])},
             "last_incomplete": state.get("last_incomplete") or {},
             "operator_controls": [f"{c['kind']}: {c['text']}" for c in (active_suspensions(ctl) + [c for c in ctl if c["kind"] in ("URGENT", "INTEGRATION")])[-6:]],
-            "events": obs["events"][:12], "open_mandates": obs["open_mandates"], "waiting_on": [f"{w['task']}: {w['blocker'][:70]}" for w in obs["waits"]][:4] + ([f"... {len(obs['waits'])} in all"] if len(obs["waits"]) > 4 else []),
+            "events": list(reversed(obs["events"]))[:TICK_EVENTS_SHOWN], "events_total": len(obs["events"]), "events_omitted": max(0, len(obs["events"]) - TICK_EVENTS_SHOWN),
+            "events_read": f"newest first; the full list, oldest first, is `pending_events` in {_state_path(campaign)}", "open_mandates": obs["open_mandates"], "waiting_on": [f"{w['task']}: {w['blocker'][:70]}" for w in obs["waits"]][:4] + ([f"... {len(obs['waits'])} in all"] if len(obs["waits"]) > 4 else []),
              "portfolio": {k: obs["portfolio"][k] for k in ("path", "available", "actionable", "errors")},
             "sessions": obs["sessions"], "activity": activity, "digest": digest,
             "recall": recall,
@@ -2977,6 +3029,9 @@ def main(argv: list[str] | None = None) -> int:
     pf = sub.add_parser("portfolio", help="read the permanent work portfolio, or merge one opportunity from a JSON object")
     pf.add_argument("--upsert", metavar="FILE.json", help="patch by stable id; other fields are preserved")
     pf.add_argument("--id", help="read one complete opportunity")
+    pf.add_argument("--check", action="store_true", help="read-only: ids this copy changes against --against (default HEAD) and changed rows identical to an earlier version; exit 1 when an id is outside --expect or a row went back to an earlier version")
+    pf.add_argument("--expect", action="append", default=None, help="id the change is meant to touch (repeat; with --check)")
+    pf.add_argument("--against", default="HEAD", help="revision to compare with (with --check; use HEAD~1 after committing)")
     pf.add_argument("--json", action="store_true", help="read all rows and their derived execution states")
     s = sub.add_parser("seal"); s.add_argument("--campaign", required=True); s.add_argument("--index", required=True); s.add_argument("--text-file", required=True)
     b = sub.add_parser("brief"); b.add_argument("--stage", choices=["A", "B"], required=True); b.add_argument("--campaign", required=True)
@@ -3041,6 +3096,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "snapshot":
         print(json.dumps(snapshot(), indent=2)); return 0
     if args.cmd == "portfolio":
+        if args.check:
+            report = portfolio_check(args.expect, args.against)
+            print(json.dumps(report, indent=1))
+            return 2 if "error" in report else (1 if report["unexpected"] or report["identical_to_earlier_version"] else 0)
         if args.upsert:
             # 2026-11-20 (ADV, HE meeting item): no primary-checkout refusal here. The refusal protects the campaign state (budget, invocations, assignments); `portfolio_update` touches only the portfolio TSV
             # of THIS checkout (ROOT / PORTFOLIO_REL, a file under git) and a lock keyed by that file's own path, so a linked worktree cannot become a second campaign by patching its own copy.
