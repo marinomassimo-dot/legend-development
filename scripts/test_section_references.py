@@ -234,8 +234,19 @@ PERMANENTLY_CENSUSED = ("reviews/",)
 
 
 def markdown_files(root: Path = ROOT) -> list[Path]:
-    """Markdown of *this* checkout only, pruning caches, snapshots and nested checkouts."""
+    """Markdown of *this* checkout only, pruning caches, snapshots and nested checkouts.
+
+    🔴 2026-12-18 (ADV-641): in a repository the population is what the INDEX tracks, not what the disk holds. The disk walk let a gitignored
+    scratch file resolve a bare name: `PREREG` matched `files/coordination/.../prereg.md`, which exists only on the machines where someone
+    made it, so the suite was red in the root checkout and green in a worktree and in CI, and the red pointed at the wrong target. A reader of
+    a clone holds what git tracks (`GATE.tracked_documents` says the same of the documentation guards), so the verdict is now the same in
+    all three places. Outside a repository, or when git cannot answer, the disk walk below stays (fixtures, an archive extraction)."""
     tracked = GATE.tracked_paths(root)
+    if tracked:
+        return sorted(
+            root / entry for entry in tracked
+            if entry.endswith(".md") and not (set(Path(entry).parts) & SKIP_PARTS) and (root / entry).is_file()
+        )
     found: list[Path] = []
     for dirpath, dirnames, filenames in os.walk(root):
         here = Path(dirpath)
@@ -455,6 +466,51 @@ class TheCheckCanActuallyFail(unittest.TestCase):
         everything, _ = unresolved_references(root=root, normative_only=False)
         self.assertEqual(len(gated), 1)
         self.assertEqual(len(everything), 2)
+
+
+class TheVerdictDoesNotDependOnWhatTheDiskHolds(unittest.TestCase):
+    """2026-12-18 (ADV-641). A gitignored scratch file named like a bare reference (`PREREG` -> `files/.../prereg.md`) resolved it in the root checkout only,
+    so the suite was red there and green in a worktree and in CI, and pointed at the wrong target. In a repository the population is the index."""
+
+    def repo(self, ignored: bool = True) -> Path:
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        root = Path(temp.name)
+        for args in (["init", "-q"], ["config", "user.email", "t@example.org"], ["config", "user.name", "t"]):
+            subprocess.run(["git", "-C", str(root)] + args, check=True, capture_output=True)
+        (root / "CLAUDE.md").write_text("# Router\n\nThe pre-registration `PREREG` §4 is linked as a sibling.\n", encoding="utf-8")
+        (root / "files").mkdir()
+        (root / "files" / "prereg.md").write_text("# Scratch\n\n## 1. ONLY ONE\n", encoding="utf-8")
+        if ignored:
+            (root / ".gitignore").write_text("files/\n", encoding="utf-8")
+        subprocess.run(["git", "-C", str(root), "add", "-A"], check=True, capture_output=True)
+        subprocess.run(["git", "-C", str(root), "commit", "-q", "-m", "fixture"], check=True, capture_output=True)
+        return root
+
+    def test_a_gitignored_file_never_resolves_a_bare_reference(self) -> None:
+        root = self.repo(ignored=True)
+        self.assertNotIn("files/prereg.md", {p.relative_to(root).as_posix() for p in markdown_files(root)})
+        self.assertEqual([c for _, c in scan(root) if c], [])
+
+    def test_the_same_file_tracked_does_resolve_it_so_the_check_is_not_blind(self) -> None:
+        root = self.repo(ignored=False)
+        self.assertIn("files/prereg.md", {p.relative_to(root).as_posix() for p in markdown_files(root)})
+        self.assertEqual(len([c for _, c in scan(root) if c]), 1)
+
+    def test_an_untracked_unignored_scratch_file_does_not_move_the_verdict_either(self) -> None:
+        root = self.repo(ignored=True)
+        (root / "NOTES.md").write_text("# Notes\n\n## 1. X\n", encoding="utf-8")
+        before = [c for _, c in scan(root)]
+        (root / "prereg.md").write_text("# Another scratch\n", encoding="utf-8")                 # untracked, not ignored
+        self.assertEqual(before, [c for _, c in scan(root)])
+        self.assertNotIn("prereg.md", {p.relative_to(root).as_posix() for p in markdown_files(root)})
+
+    def test_outside_a_repository_the_disk_is_still_read(self) -> None:
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        root = Path(temp.name)
+        (root / "a.md").write_text("# A\n", encoding="utf-8")
+        self.assertEqual([p.name for p in markdown_files(root)], ["a.md"])
 
 
 class TheCensusedSurfacesAreDeliberate(unittest.TestCase):
