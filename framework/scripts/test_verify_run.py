@@ -179,6 +179,23 @@ class WhatIsKept(Base):
         self.assertIn("prefix", vr.conclude(run_dir)["cleanup"]["reasons"][0])
         self.assertTrue(lookalike.is_dir())
 
+    def test_a_clone_made_by_hand_is_listed_with_the_way_to_make_the_next_one_stamped(self):
+        """2026-12-18 (ADV-654): a hand-made clone has no owner and cannot be stamped afterwards; the listing says how to make the next one so that a reaper can tell it from a live one."""
+        (self.tmp / (vr.PREFIX + "by-hand") / ".git").mkdir(parents=True)
+        out = io.StringIO()
+        with redirect_stdout(out):
+            vr.main(["unrecognised"])
+        self.assertIn("owner file no", out.getvalue())
+        self.assertIn("owned_scratch.py --make", out.getvalue())
+        self.assertIn("verify_run.py run --sha", out.getvalue())
+        empty = io.StringIO()
+        for p in list(self.tmp.iterdir()):
+            import shutil
+            shutil.rmtree(p)
+        with redirect_stdout(empty):
+            vr.main(["unrecognised"])
+        self.assertNotIn("owned_scratch.py --make", empty.getvalue())                  # nothing to say when nothing is unmanaged
+
     def test_a_missing_path_or_an_incomplete_manifest_is_a_diagnosis_not_a_deletion(self):
         bystander = self.tmp / "bystander"
         bystander.mkdir()
