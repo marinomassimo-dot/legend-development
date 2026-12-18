@@ -139,6 +139,7 @@ class ReadingsAndReceipts(unittest.TestCase):
 
     def test_receipts_match_reading_table(self):
         rec = {p.stem for p in (HERE / "receipts").glob("*.json")}
+        self.assertTrue(rec, "no receipt found: two empty sets are equal")   # ADV-662
         used = {r["receipt_prepared"].split("/")[-1][:-5] for r in tsv("reading_depth_it21_p4a.tsv") if r["receipt_prepared"].startswith("receipts/")}
         self.assertEqual(rec, used)
         for p in (HERE / "receipts").glob("*.json"):
@@ -159,9 +160,12 @@ class ReadingsAndReceipts(unittest.TestCase):
 class Privacy(unittest.TestCase):
     def test_no_email_string(self):
         pat = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+        checked = 0
         for p in HERE.rglob("*"):
             if p.is_file() and p.suffix in {".tsv", ".md", ".py", ".json"} and p.name != "test_qualify_p4a_it21.py":
+                checked += 1
                 self.assertFalse(pat.search(p.read_text(errors="ignore")), p.name)
+        self.assertGreater(checked, 5, "the files this check reads are not there: nothing examined would read as 'no address found'")   # ADV-662
 
 
 if __name__ == "__main__":

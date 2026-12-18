@@ -73,6 +73,7 @@ class CorpusIsNotASource(unittest.TestCase):
             + "\nA locator must point into the paper, not into a bibliographic export.")
 
     def test_locator_anchors_never_point_at_a_corpus(self) -> None:
+        self.assertTrue(list(MANIFESTS.glob("PMID*.json")), "no manifest found: an empty glob would read as 'no anchor points at a corpus'")   # ADV-662
         for path in sorted(MANIFESTS.glob("PMID*.json")):
             section = json.loads(path.read_text(encoding="utf-8")).get(
                 "verbatim_locators", {})

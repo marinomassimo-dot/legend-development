@@ -771,6 +771,7 @@ class CommittedManifestsHold(unittest.TestCase):
                 self.assertEqual(errors, [], f"{path.name}: {errors}")
 
     def test_locators_carry_a_findable_anchor(self) -> None:
+        self.assertTrue(list(MANIFESTS.glob("PMID*.json")), "no manifest found: an empty glob would read as 'every anchor is findable'")   # ADV-662
         for path in sorted(MANIFESTS.glob("PMID*.json")):
             section = json.loads(path.read_text(encoding="utf-8"))["verbatim_locators"]
             for entry in section.get("entries", []):

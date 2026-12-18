@@ -316,6 +316,7 @@ class QueueIntegrityTests(unittest.TestCase):
         import re
 
         forbidden = re.compile(r"(?i)@[a-z0-9.-]+\.[a-z]{2,}|sent by|clipboard - pubmed")
+        self.assertTrue(list(REGISTRIES.glob("corpus_seed_*.tsv")), "no seed found: an empty glob would read as 'no personal data'")   # ADV-662
         for seed in REGISTRIES.glob("corpus_seed_*.tsv"):
             found = forbidden.findall(seed.read_text(encoding="utf-8"))
             self.assertFalse(found, f"{seed.name} carries export metadata: {found[:3]}")
