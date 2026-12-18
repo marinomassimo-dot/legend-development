@@ -74,7 +74,7 @@ The [earlier replay](../pioglitazone_20261215/replay.py) imports the shared Gene
 | Marker | Cortex gap → drug shift → residual | Hippocampus gap → drug shift → residual | Reading |
 |---|---|---|---|
 | PVALB | −0.63 → +0.46 → −0.17 | −0.50 → +0.21 → −0.29 | Cortical gain survives pair tests. Marker content does not establish inhibition. |
-| SLC16A7 | −0.79 → +0.53 → −0.27 | −0.46 → −0.06 → −0.52 | Opposing regional movements. Cortical change survives pair tests. |
+| SLC16A7 | −0.79 → +0.53 → −0.27 | −0.46 → −0.06 → −0.52 | Cortical means rise using counts and deposited FPKM. Only counts preserve all pair directions. Hippocampal direction is unresolved (−0.06 by counts, +0.87 by FPKM on the same alignments). |
 | GAMT | −0.03 → −0.43 → −0.46 | −0.73 → +0.31 → −0.42 | Baseline nearly absent in cortex. Hippocampal gain survives pair tests. |
 | NPTX2 | +1.07 → −0.60 → +0.47 | +0.57 → −0.25 → +0.32 | Both closer on means. Check PV recruitment before assigning benefit. |
 | SLC7A11 | −0.13 → +0.58 → +0.45 | −0.20 → +0.56 → +0.35 | Both overshoot and end farther away. Exchange direction remains unresolved. |
