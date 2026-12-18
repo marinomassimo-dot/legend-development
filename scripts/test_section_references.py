@@ -476,7 +476,7 @@ class TheVerdictDoesNotDependOnWhatTheDiskHolds(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         root = Path(temp.name)
-        for args in (["init", "-q"], ["config", "user.email", "t@example.org"], ["config", "user.name", "t"]):
+        for args in (["init", "-q"], ["config", "user.email", "t@example.invalid"], ["config", "user.name", "t"]):
             subprocess.run(["git", "-C", str(root)] + args, check=True, capture_output=True)
         (root / "CLAUDE.md").write_text("# Router\n\nThe pre-registration `PREREG` §4 is linked as a sibling.\n", encoding="utf-8")
         (root / "files").mkdir()
