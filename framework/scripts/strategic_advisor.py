@@ -2913,6 +2913,38 @@ def rome_day(now: dt.datetime) -> str:
     return now.astimezone(ROME).date().isoformat()
 
 
+ADV_ID = re.compile(r"\bADV-\d{3}\b")
+CLAUSE_BREAK = re.compile(r"(?<=[.;:!?])\s+|\s+\|\s+|\n+|\s+[\u2014\u2013]\s+")
+WAIT_CUE = (r"(?:waits?\s+(?:on|for)|waiting\s+(?:on|for)|awaits?|awaiting|pending|blocked\s+(?:on|by)|depends?\s+on|dependent\s+on|unblocked\s+by|needs?|requires?|"
+            r"after|until|once|when|before|if|upon|following)")
+DEP_ID = r"(?:ADV|RP)-\d{3}"            # an assignment, or another portfolio row: a row that waits on a row is not stale because an assignment concluded
+ID_LIST = DEP_ID + r"(?:\s*(?:,|/|and|or|&)\s*" + DEP_ID + r")*"
+WAIT_ATTACHED = re.compile(r"\b" + WAIT_CUE + r"\b(?:\W+\w+){0,6}?\W+(" + ID_LIST + r")", re.I)
+HISTORY_CLAUSE = re.compile(
+    r"\b(?:is|are|was|were|has been|have been)\s+(?:now\s+)?(?:delivered|concluded|executed|done|consumed|landed|closed|answered|superseded|withdrawn)\b"
+    r"|\b(?:delivered|consumed|concluded|executed|landed|closed|answered|completed|done)\s+(?:on\s+|at\s+|by\s+)?(?:\d{4}-\d{2}-\d{2}|\d{1,2}:\d{2}|\()"
+    r"|\b(?:history|historical|earlier text|not resume conditions?|nothing is awaited|already (?:delivered|concluded|executed|done))\b|\b(?:DELIVERED|CONSUMED|CONCLUDED|EXECUTED|DONE)\b")
+
+
+def dependency_ids(row: dict[str, Any]) -> list[str]:
+    """The assignments a portfolio row WAITS ON, as opposed to those it narrates (ADV-636). Convention: the typed resume condition and the linked mandate are where a wait is stated; the prose of
+    `next_action` is history unless a clause says it waits. So (1) ids of `resume_when`, clause by clause, except in a clause that reads as history (a past or dated completion, an uppercase
+    DELIVERED/CONSUMED tag, "history", "Earlier text"); (2) ids of `next_action` only when a wait cue sits within six words before them ("waits on", "awaiting", "until", "once", "after", "when", "if",
+    "needs") and the cue is attached to a list of ids. `mandate_id` is the work that carries the row, not a wait (a waiting row whose mandate concluded still waits for its own condition). A list that
+    also names a portfolio row (`RP-nnn`) keeps that row in the answer: it never counts as concluded, so a row waiting on an assignment AND a row is not listed. No row has to be edited for the tool to read it: a sentence is not moved to be left alone, and a row that states a
+    wait in either form is still read. The reading is a candidate for the owner to look at, never a verdict."""
+    found: set[str] = set()
+    ids = re.compile(r"\b" + DEP_ID + r"\b")
+    for clause in CLAUSE_BREAK.split(row.get("resume_when", "") or ""):
+        found |= {i for m in WAIT_ATTACHED.finditer(clause) for i in ids.findall(m.group(1))}
+        if not HISTORY_CLAUSE.search(clause):
+            found |= set(ids.findall(clause))
+    for clause in CLAUSE_BREAK.split(row.get("next_action", "") or ""):
+        found |= {i for m in WAIT_ATTACHED.finditer(clause) for i in ids.findall(m.group(1))}
+    found.discard(row.get("id", ""))
+    return sorted(found)
+
+
 def reconcile_findings(campaign: Path, now: dt.datetime | None = None) -> list[dict[str, str]]:
     """Candidate incoherences between the portfolio and what happened, for the daily reconciliation. A candidate is a place to look, not a verdict: the owner of the row decides. Read only; never rewrites a row."""
     now = now or _now()
@@ -2928,8 +2960,8 @@ def reconcile_findings(campaign: Path, now: dt.datetime | None = None) -> list[d
             out.append({"id": r["id"], "why": f"{status} row names {', '.join(named)}, all concluded (a DONE step carries each id): close, supersede or update it", "owner": states[named[0]].get("recipient", "ADV")})
         elif status in ("waiting", "parked") and r.get("dependency_met"):
             out.append({"id": r["id"], "why": f"{status} row whose typed resume condition is met ({r['dependency_met'][:80]}): reopen or update it", "owner": "ADV"})
-        elif status in ("waiting", "parked") and named and len(concluded) == len(named):
-            out.append({"id": r["id"], "why": f"{status} row waits on {', '.join(named)}, already concluded: the event happened", "owner": states[named[0]].get("recipient", "ADV")})
+        elif status in ("waiting", "parked") and (waits := dependency_ids(r)) and all("EXECUTED" in states.get(i, {}).get("levels", []) for i in waits):
+            out.append({"id": r["id"], "why": f"{status} row waits on {', '.join(waits)}, already concluded: the event happened", "owner": states[waits[0]].get("recipient", "ADV")})
     # ready rows named by an assignment drafted after the row's last update, and backlog rows named in a recent delivery (commit subject): the two places where a row goes stale without anyone editing it
     named_by: dict[str, list[tuple[str, str]]] = {}
     for e in _events(campaign):

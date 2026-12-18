@@ -450,6 +450,55 @@ class RotationReconcileDream(unittest.TestCase):
         found = {c["id"]: c for c in sa.reconcile_findings(self.campaign, self.NOW)}
         self.assertEqual(list(found), ["RP-001"]); self.assertIn("already concluded", found["RP-001"]["why"]); self.assertEqual(found["RP-001"]["owner"], "Science")
 
+    def concluded(self, *ids):
+        """A task record whose DONE steps carry each id: the tool reads it as EXECUTED."""
+        for i in ids:
+            self.log(id=i, state="DRAFTED", key=f"k-{i}", recipient="Science"); self.log(id=i, state="SENT", to=["SCI"])
+        steps = [{"step": i, "status": "DONE", "evidence": "commit abc"} for i in ids]
+        (self.root / "ledger/tasks/orchestrator/ORCH-SCI-DONE.json").write_text(json.dumps({"TASK_ID": "ORCH-SCI-DONE", "ACTOR_ID": "orchestrator", "AUTHORISED_QUEUE_X": {"OBJ_1": {"order": 1, "steps": steps}}}))
+
+    def listed(self, rows):
+        self.portfolio([{"opportunity": "o", "updated_utc": "2026-11-01T00:00:00Z", **r} for r in rows])
+        return {c["id"]: c["why"] for c in sa.reconcile_findings(self.campaign, self.NOW)}
+
+    def test_a_row_that_narrates_its_history_is_not_read_as_a_wait_and_needs_no_text_moved(self):
+        """ADV-636 (2026-12-18). The sentences are the shapes of RP-008 (before IT moved its history), RP-029 (before and after HE's edit), RP-012 and RP-056, with fixture ids; the rows are not edited to be left alone."""
+        self.concluded("ADV-901", "ADV-902", "ADV-903", "ADV-904", "ADV-905", "ADV-906")
+        found = self.listed([
+            {"id": "RP-001", "status": "waiting", "resume_when": "a new investigation or open-question row names one of these sources, or the operator supplies files",
+             "next_action": "DREAM connection of ADV-901 absorbed and the gene-anchor thread CLOSED: HE's opt-in flag was then tested on two other rows (ADV-902, 2026-11-21): | ADV 2026-11-25 (ADV-903, SCI): done"},
+            {"id": "RP-002", "status": "parked", "next_action": "PARKED HE ITEMS (HE not in the live roster after the restart; resume when the Harness session is live): (a) the measurement; (c) objectives of ADV-901, ADV-902 and ADV-903 in HE's plan record. If approved: pushers set a flag.",
+             "resume_when": "Reopen when the landing suites fall well below the gate time. Earlier text: the decision is reserved; ADV-901, ADV-902 and ADV-903 are concluded and are history, not resume conditions"},
+            {"id": "RP-003", "status": "waiting", "resume_when": "A public series with three ages bracketing onset",
+             "next_action": "ADV-904 and ADV-905 delivered 2026-11-20 (SCI): the answer is UNANSWERABLE at metadata level; the row stays an opportunity for a series with ages bracketing onset"},
+            {"id": "RP-004", "status": "waiting", "resume_when": "after the queued SCI increments; or the operator accepts a re-fetch",
+             "next_action": "P2 done (ADV-906): held signature does NOT load on the axes; the correction is recorded"},
+            {"id": "RP-005", "status": "waiting", "mandate_id": "ADV-901", "resume_when": "an external datum appears"}])
+        self.assertEqual({}, found, "none of these rows waits on an assignment; nothing was edited to make it so")
+
+    def test_a_row_that_states_a_wait_is_still_listed_in_each_form_and_a_mixed_wait_is_not(self):
+        self.concluded("ADV-911", "ADV-912", "ADV-913", "ADV-914", "ADV-915", "ADV-916", "ADV-917")
+        found = self.listed([
+            {"id": "RP-001", "status": "waiting", "resume_when": "ADV-911 delivers"},
+            {"id": "RP-002", "status": "waiting", "resume_when": "after ADV-912, or a new paper"},
+            {"id": "RP-003", "status": "waiting", "next_action": "The step is blocked: this row waits on ADV-913 and ADV-914 before anything else."},
+            {"id": "RP-004", "status": "parked", "next_action": "The delta is HELD at ADV until the ADV-915 addendum is delivered; then IT gets the verified delta."},
+            {"id": "RP-005", "status": "waiting", "next_action": "Reopen when ADV-916 and RP-009 close."},
+            {"id": "RP-006", "status": "waiting", "next_action": "awaiting ADV-917 and ADV-918"},
+            {"id": "RP-007", "status": "waiting", "resume_when": "ADV-912 delivered 2026-11-20 is history; the wait is for a new paper"}])
+        self.assertEqual(["RP-001", "RP-002", "RP-003", "RP-004"], sorted(found), found)
+        self.assertIn("ADV-913, ADV-914", found["RP-003"])
+        self.assertIn("ADV-915", found["RP-004"])
+
+    def test_a_wait_on_an_assignment_not_yet_concluded_is_not_listed_and_the_mandate_link_is_not_a_wait(self):
+        self.concluded("ADV-921")
+        self.log(id="ADV-922", state="DRAFTED", key="open", recipient="Science"); self.log(id="ADV-922", state="SENT", to=["SCI"])
+        found = self.listed([{"id": "RP-001", "status": "waiting", "resume_when": "ADV-921 and ADV-922 deliver"},
+                             {"id": "RP-002", "status": "waiting", "mandate_id": "ADV-921", "resume_when": "an external datum"}])
+        self.assertEqual({}, found)
+        self.assertEqual(["ADV-921", "ADV-922"], sa.dependency_ids({"id": "RP-001", "resume_when": "ADV-921 and ADV-922 deliver"}))
+        self.assertEqual([], sa.dependency_ids({"id": "RP-002", "mandate_id": "ADV-921", "resume_when": "an external datum"}))
+
     def test_reconciliation_also_lists_ready_rows_named_by_a_later_assignment_and_backlog_rows_named_in_a_delivery(self):
         (self.campaign / "assignments").mkdir()
         (self.campaign / "assignments" / "ADV-940.md").write_text("roadmap_link: RP-001 and nothing else\n")
