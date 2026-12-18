@@ -77,3 +77,5 @@ This task measures the raw ChEMBL field as carried by the catalogue. It does not
 ## Sources and terms
 
 The direction task compares labels derived from ChEMBL (EMBL-EBI, CC BY-SA 3.0, release as recorded in the pre-registration) and the IUPHAR/BPS Guide to PHARMACOLOGY (CC BY-SA 4.0, release 2026.3.1). Only identifiers and coarse direction classes are tracked here; the downloaded third-party files stay in the ignored corpus with their digests. Credit lines for the sources are in `ACKNOWLEDGEMENTS.md`.
+
+> **Dated note, 2026-12-18 (ADV-642/643; ADV decision).** The frozen inputs under `freeze_20261101/frozen/` (`selections.tsv`, `units.tsv`) contain a published drug-label plasma-level range and its molar conversion, which this repository no longer reproduces elsewhere. They were **deliberately not altered**: the freeze is anchored by `FREEZE.json` and verified by `test_prospective_eval`, and its integrity takes precedence over the content rule. The hash was not re-anchored. Nothing in this directory's results depends on the figure's presence in the text of those two files being corrected.

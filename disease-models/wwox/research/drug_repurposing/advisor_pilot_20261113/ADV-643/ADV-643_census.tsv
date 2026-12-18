@@ -1,0 +1,61 @@
+file	line	hits	class	what_it_is_no_figures_copied
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/PRODUCER_A_REPORT_AS_DELIVERED_20261120.md	52	1	animal pharmacology	dog serum level or scaled rodent brain level quoted from published animal studies
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/PRODUCER_A_REPORT_AS_DELIVERED_20261120.md	55	2	animal pharmacology	dog serum level or scaled rodent brain level quoted from published animal studies
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/PRODUCER_A_REPORT_AS_DELIVERED_20261120.md	92	1	animal pharmacology	dog serum level or scaled rodent brain level quoted from published animal studies
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/PRODUCER_A_REPORT_AS_DELIVERED_20261120.md	99	1	animal pharmacology	dog serum level or scaled rodent brain level quoted from published animal studies
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/PRODUCER_B_REPORT_AS_DELIVERED_20261120.md	74	1	human exposure	published human serum levels in nursed infants (milk transfer), from a cited study
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/PRODUCER_B_REPORT_AS_DELIVERED_20261120.md	82	1	human exposure	published human serum levels in nursed infants (milk transfer), from a cited study
+disease-models/wwox/analysis/wwox_functional_readout_tractability_20260922.md	358	1	in-vitro concentration	culture-medium antibiotic supplement, our own commentary on a source
+disease-models/wwox/analysis/wwox_nmd_assay_census_20260922.md	419	2	in-vitro concentration	proposed cell-culture arms (translation inhibitors) in an assay design
+commit_candidates/CC-20261027-SCIENTIST-D-LDHREADS-01.md	13	1	human exposure	in-vitro concentration quoted AND, in the same line, the human serum range for children quoted from the paper
+deepdive_manifests/PMID40911604.json	176	1	animal pharmacology	drinking-water concentration for lactating mouse dams (published method)
+deepdive_manifests/PMID40911604.json	177	1	animal pharmacology	drinking-water concentration for lactating mouse dams (published method)
+deepdive_manifests/PMID41118244.json	324	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	331	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	332	2	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	340	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	356	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	372	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	388	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	404	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	420	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	436	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	452	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	468	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	484	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	500	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	516	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	532	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	548	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	564	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	580	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	596	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	612	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	628	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	644	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	660	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+deepdive_manifests/PMID41118244.json	676	1	animal pharmacology	single intracisternal antibody injection in mice (published method), repeated per manifest entry
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/RESULT_ADV122_SCI_20261120.md	37	1	animal pharmacology	dog serum level quoted inside a chain-of-factors assumption
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/chain_factors.tsv	5	1	animal pharmacology	dog serum level quoted inside a chain-of-factors assumption
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv278_wwox_protein_spec_sci_20261125/SPEC_ADV278_WWOX_PROTEIN_UNDER_VALPROATE_SCI_20261125.md	29	1	human exposure	in-vitro treatment targets AND the top total serum level of a paediatric binding model
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/STEP2_TABLE.tsv	6	1	in-vitro concentration	HepG2 cell concentration range of a published oxalate experiment
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/src_07.md	162	1	in-vitro concentration	HepG2 cell concentration range of a published oxalate experiment
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/src_08.md	162	1	in-vitro concentration	HepG2 cell concentration range of a published oxalate experiment
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_D_IT26.txt	65	1	in-vitro concentration	HepG2 cell concentration range of a published oxalate experiment
+drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv276c_six_verify_20261125/VERIFIER_REPORT_AS_DELIVERED_HSU2017_IT_20261125.md	79	1	in-vitro concentration	cell dose series of a published oncology cell-culture figure
+drug_repurposing/continuous_compounds/levacetylleucine/transporter_and_exposure_20261126.md	7	1	human exposure	in-vitro protein-binding concentrations AND, in the same line, a human trial plasma peak
+drug_repurposing/function_pharm_it14_p3_20261101/results/chembl/chembl_activities.tsv	554	1	in-vitro concentration	ChEMBL photostability row, chemistry assay
+drug_repurposing/function_pharm_it14_p3_20261101/results/chembl/chembl_activities.tsv	555	1	in-vitro concentration	ChEMBL photostability row, chemistry assay
+drug_repurposing/function_pharm_it14_p3_20261101/results/chembl/chembl_activities.tsv	556	1	in-vitro concentration	ChEMBL photostability row, chemistry assay
+drug_repurposing/function_pharm_it14_p3_20261101/results/chembl/chembl_activities.tsv	558	1	in-vitro concentration	ChEMBL photostability row, chemistry assay
+drug_repurposing/function_pharm_it14_p3_20261101/results/chembl/chembl_activities.tsv	559	1	in-vitro concentration	ChEMBL photostability row, chemistry assay
+drug_repurposing/ldh_readings_w13_locators_20261027.md	88	1	in-vitro concentration	HepG2 cell concentration range of a published oxalate experiment
+drug_repurposing/qualification_it9_p4b_c_20261030/measures_detail.tsv	3080	1	in-vitro concentration	ChEMBL antifungal row, microbial assay
+drug_repurposing/qualification_it9_p4c_d_20261030/measures_detail.tsv	475	1	in-vitro concentration	ChEMBL antifungal row, microbial assay
+drug_repurposing/qualification_it9_p4c_d_20261030/measures_detail.tsv	476	1	in-vitro concentration	ChEMBL antifungal row, microbial assay
+drug_repurposing/qualification_it9_p4c_d_20261030/measures_detail.tsv	477	1	in-vitro concentration	ChEMBL antifungal row, microbial assay
+drug_repurposing/qualification_it9_p4c_d_20261030/measures_detail.tsv	478	1	in-vitro concentration	ChEMBL antifungal row, microbial assay
+drug_repurposing/sada_ldh_precedent_p2a_20261026.md	61	1	in-vitro concentration	HepG2 cell concentration range of a published oxalate experiment
+drug_repurposing/sada_ldh_precedent_p2a_20261026.md	150	1	human exposure	in-vitro concentration quoted AND, in the same line, the human serum range for children
+locator_audits/2026-10-27_ldh_readings_blind_audit.md	43	1	human exposure	quotes the human serum range for children against an in-vitro concentration
+repurposing_10h_scientist-c_20261021.md	152	1	animal pharmacology	drinking-water concentration for lactating mouse dams (published method)
