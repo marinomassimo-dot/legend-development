@@ -2049,6 +2049,18 @@ def delivery_refusal(campaign: Path, ident: str, state: str, to: list[str], evid
         got = [mw.route(t.strip(), live, ROOT) for t in to]
         if want["status"] == "RESOLVED" and any(g["status"] == "RESOLVED" and g["session_id"] == want["session_id"] for g in got):
             return ""
+        if want["status"] == "AMBIGUOUS":
+            # 2026-12-18 (ADV-646): with several live windows answering to one role the role cannot name ONE session, and refusing made a true delivery unrecordable (ADV-645 reached its window and its row stayed
+            # DRAFTED). The purpose of the check is that SENT is not recorded against a role nobody holds; `--to` naming exactly one live session satisfies it directly. Kept: every name must be live, and the
+            # named session must not be the session of ANOTHER recipient role of the budget (the 2026-11-14 case: a message to HE recorded as a delivery to Science). A session that is not among the sessions
+            # answering to the role is accepted with a warning, because a window revived under another name is a real delivery.
+            ids = {g["session_id"] for g in got if g["status"] == "RESOLVED"}
+            others = {r["session_id"] for role, name in (_budget(campaign).get("recipients") or {}).items() if role != row.get("recipient")
+                      for r in [mw.route(str(name), live, ROOT)] if r["status"] == "RESOLVED"}
+            if len(ids) == 1 and all(g["status"] == "RESOLVED" for g in got) and not ids & others:
+                if not ids & {c["session_id"] for c in want.get("candidates", [])}:
+                    print(f"WARNING: {', '.join(to)} is a live session but not one of those that answer to {row.get('recipient')} = {session!r}; recorded because --to names exactly one live session", file=sys.stderr)
+                return ""
         if want["status"] == "RESOLVED":
             names = ", ".join(f"{g.get('recipient') or t} ({g['status']})" for t, g in zip(to, got))
             return (f"the receipt names {names}; {ident} is for {row.get('recipient')} = session {want['recipient']!r} [{want['session_id'][:8]}]. Send it to that session (one send per recipient) and record that receipt")
