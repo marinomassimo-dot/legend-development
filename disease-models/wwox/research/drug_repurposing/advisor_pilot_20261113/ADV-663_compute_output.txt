@@ -1,0 +1,21 @@
+structure sha256 prefix: ccbc3367c4fe
+variant  res  relSASA  dist_triad_A class        measured / label
+P47T      47    0.286          51.4 PARTIAL      normal abundance, two matrices (Mallaret 2014; Hussain 2023)
+A141T    141    0.000          21.3 BURIED       reduced abundance, blood lysate (Ongen 2026)
+P282A    282    0.058           3.9 ACTIVE_NEAR  no stability defect, transgene, positive control (Zhang 2025)
+G372R    372    0.163          17.8 PARTIAL      barely any signal, organoid (Steinberg 2021)
+Q230P    230    0.000           8.2 ACTIVE_NEAR  not detected, patient fibroblasts (Johannsen 2018)
+P252A    252    0.461          25.7 EXPOSED_FAR  accelerated degradation, lysosome-rescued, transgene (Zhang 2025)
+P47R      47    0.286          51.4 PARTIAL      COMPARATOR ONLY: not one of the six; severe phenotype, never tested at protein level
+
+falsifier 1 (P47T and P47R in different classes): TRIPS -- same residue, same class by construction
+falsifier 2 (P47T and Q230P in different classes): PASSES
+pre-registered verdict: FALSIFIED: report the six rows and stop; no family count is derived
+  cut-offs dist<= 5.0, burial<0.1: P47T PARTIAL vs Q230P BURIED
+  cut-offs dist<= 5.0, burial<0.2: P47T PARTIAL vs Q230P BURIED
+  cut-offs dist<= 8.0, burial<0.1: P47T PARTIAL vs Q230P BURIED
+  cut-offs dist<= 8.0, burial<0.2: P47T PARTIAL vs Q230P BURIED
+  cut-offs dist<=10.0, burial<0.1: P47T PARTIAL vs Q230P ACTIVE_NEAR
+  cut-offs dist<=10.0, burial<0.2: P47T PARTIAL vs Q230P ACTIVE_NEAR
+  cut-offs dist<=12.0, burial<0.1: P47T PARTIAL vs Q230P ACTIVE_NEAR
+  cut-offs dist<=12.0, burial<0.2: P47T PARTIAL vs Q230P ACTIVE_NEAR
