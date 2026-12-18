@@ -1278,6 +1278,32 @@ class Proactive(ProactiveFixture):
             self.assertEqual(sa.main(base + ["--to", "orch-adv004-mandate-reconciliation"]), 0)               # the receipt names the session by its current name: same id, accepted
         self.assertEqual(sa.assignment_states(self.campaign)["ADV-001"]["highest"], "SENT")
 
+    def test_a_named_live_window_is_a_delivery_when_the_role_has_several_windows_and_wrong_or_dead_names_stay_refused(self) -> None:
+        """2026-12-18 (ADV-646): two science windows alive, the budget names the role by 'SCI' (AMBIGUOUS): a send to one of them could not be recorded at all."""
+        os.environ["FAKE_MODE"] = "assign"; sa.evaluate(self.campaign)
+        a, b, he, it, dead, odd = ("%x%x%x%x%x%x%x%x-0000-0000-0000-000000000001" % ((i,) * 8) for i in range(1, 7))
+        live = [{"sessionId": a, "name": "SCI ADV-645 window", "pid": os.getpid(), "status": "busy"},
+                {"sessionId": b, "name": "SCI older window", "pid": os.getpid(), "status": "idle"},
+                {"sessionId": he, "name": "HE", "pid": os.getpid(), "status": "busy"},
+                {"sessionId": it, "name": "IT Orchestrator", "pid": os.getpid(), "status": "idle"},
+                {"sessionId": odd, "name": "window revived as something else", "pid": os.getpid(), "status": "idle"},
+                {"sessionId": dead, "name": "SCI killed window", "state": "working"}]                     # listed, no process: not live
+        budget = json.loads((self.campaign / "budget.json").read_text()); budget["recipients"] = {"Science": "SCI", "Harness": "HE", "Orchestrator": "IT Orchestrator"}
+        (self.campaign / "budget.json").write_text(json.dumps(budget), encoding="utf-8")
+        rid = "msg 5361f893-5cdd-41aa-9bc3-0123456789ab"
+        with patch.object(sa, "_agents", lambda: live), contextlib.redirect_stderr(io.StringIO()) as err:
+            self.assertEqual(sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["SCI ADV-645 window"], rid), "")      # exactly one live window of the role: a delivery
+            self.assertEqual(sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["11111111"], rid), "")                  # by session id prefix
+            self.assertNotIn("WARNING", err.getvalue())                                                                      # it is one of those that answer to the role: no warning
+            self.assertIn("does not resolve", sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["HE"], rid))            # another role's session: still not a delivery to Science
+            self.assertIn("does not resolve", sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["IT Orchestrator"], rid))
+            self.assertIn("does not resolve", sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["SCI killed window"], rid))   # not live
+            self.assertIn("does not resolve", sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["no such session"], rid))
+            self.assertIn("does not resolve", sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["SCI ADV-645 window", "SCI older window"], rid))   # two windows named: which one?
+            self.assertIn("needs --to", sa.delivery_refusal(self.campaign, "ADV-001", "SENT", [], rid))                       # no --to at all
+            self.assertEqual(sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["window revived as something else"], rid), "")   # live, not another role: accepted, with a warning
+            self.assertIn("WARNING", err.getvalue())
+
     def test_a_recipient_role_that_resolves_to_no_live_session_cannot_be_recorded_as_sent(self) -> None:
         os.environ["FAKE_MODE"] = "assign"; sa.evaluate(self.campaign)
         budget = json.loads((self.campaign / "budget.json").read_text()); budget["recipients"]["Science"] = "NOBODY"
