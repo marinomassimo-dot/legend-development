@@ -43,3 +43,21 @@ reading added today changes `rotation` and `status` only and would not shorten t
 each owner editing the row: RP-008 is the Orchestrator's, RP-012 and RP-056 are Science's, RP-029 is
 the Harness's. Recorded here because the attestation note is in an append-only ledger and cannot be
 edited.
+
+## Why those rows keep coming back, and what must not be done about it
+
+HE, correcting RP-029 the same day, found the mechanism: `reconcile` treats **every** assignment id
+written anywhere in `next_action` or `resume_when` as something the row waits on, including ids that
+appear in a sentence explaining the row's history. So any parked or waiting row that narrates its
+own past with ids is listed as an incoherence for as long as those ids stay in its text. RP-029 left
+the list only after the ids were removed from its `next_action`; its reopening condition was kept
+verbatim and the history remains in git.
+
+**That is a remedy for one row, not a rule.** Stripping a row's history to satisfy a heuristic
+trades a true record for a quiet report, and a row's history is often the only place a later reader
+learns why it is parked. The remaining three (RP-008 Orchestrator, RP-012 and RP-056 Science) are
+**not** to be emptied of their history for this reason: their owners correct what is factually stale
+in them, and the heuristic's inability to tell a wait from a history sentence stays an open question
+for the tool. HE judged a row-level marker to be a feature and did not build it, which was the right
+call; it is recorded here so the next host does not mistake silence in the report for correctness in
+the rows.
