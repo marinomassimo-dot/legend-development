@@ -907,6 +907,18 @@ class SafePushLandingSuites(unittest.TestCase):
             self.assertNotIn("test_b.py", line)
             self.assertIn("LANDING SUITES: 2 run, 0 not passing", r.stdout)
 
+    def test_a_slow_suite_the_selection_holds_back_is_named_as_changed_not_run_here(self) -> None:
+        selector = ("SLOW_SUITES = {'framework/scripts/test_slow.py': 400}\n"
+                    "def changes(root, base):\n    return [('M', 'framework/scripts/test_slow.py')]\n"
+                    "def select(changed, root):\n    return sorted(str(p.relative_to(root)) for p in (root / 'suites').glob('*.py'))\n")
+        with TemporaryDirectory() as td:
+            root, bare = self.with_suites(td, {"a_ok.py": "print('ok')\n"}, selector)
+            r = self.publish(root, "--serialize")
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            line = next(l for l in r.stdout.splitlines() if l.startswith("LANDING COVERAGE:"))
+            self.assertIn("1 test file(s) this push adds or edits, 1 not run here: test_slow.py (slow: changed, not run here, run by the gate)", line)
+            self.assertNotIn("run them yourself", line)                                        # nothing for the author to do beyond what the gate does
+
     def test_a_green_selection_is_published(self) -> None:
         with TemporaryDirectory() as td:
             root, bare = self.with_suites(td, {"a_ok.py": "print('ok')\n"})

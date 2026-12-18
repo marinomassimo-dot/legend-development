@@ -580,7 +580,7 @@ def landing_selection(base: str) -> list[str] | None:
 def landing_coverage(base: str, picked: list[str]) -> str:
     """ADV-660 (principle 3a): "N suites run, 0 red" is a statement about the selection, a population smaller than the one the gate and the runner examine. This names both
     denominators: how many suites the battery holds, and which test files this push adds or edits that the selection does not run (measured 2026-12-18: 24 of the 29 test
-    files that eleven commits touched were not among the suites a landing ran; the selector names a changed test file only under disease-models/). Print-only; it refuses nothing."""
+    files that eleven commits touched were not among the suites a landing ran, before the selector named a changed test file anywhere; the slow suites it still holds back are named here). Print-only; it refuses nothing."""
     try:
         selector = _load_selector()
         changed = selector.changes(ROOT, base)
@@ -591,8 +591,12 @@ def landing_coverage(base: str, picked: list[str]) -> str:
     ran = {entry.split()[0] for entry in picked}
     touched = [path for st, path in changed if st != "D" and Path(path).name.startswith("test_") and path.endswith(".py")]
     unrun = [path for path in touched if path not in ran]
+    slow = set(getattr(selector, "SLOW_SUITES", {}))
     line = f"LANDING COVERAGE: {len(picked)} suite(s) run of the {battery} test files the tree holds (the gate runs them all); {len(touched)} test file(s) this push adds or edits, {len(unrun)} not run here"
-    return line + (": " + ", ".join(Path(p).name for p in unrun[:8]) + (" ..." if len(unrun) > 8 else "") + " (run them yourself, or read the gate)" if unrun else "")
+    if not unrun:
+        return line
+    names = ", ".join(Path(p).name + (" (slow: changed, not run here, run by the gate)" if p in slow else "") for p in unrun[:8]) + (" ..." if len(unrun) > 8 else "")
+    return line + ": " + names + ("" if all(p in slow for p in unrun) else " (run them yourself, or read the gate)")
 
 
 LANDING_JOBS = 8   # suites run together in the suite clone (2026-12-06, measured: 85 s against 163 s, 90 against 142, 217 against 462; verdicts identical on four selections, no file left behind)

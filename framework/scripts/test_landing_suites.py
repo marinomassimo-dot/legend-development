@@ -126,6 +126,23 @@ class Selection(unittest.TestCase):
     def test_a_path_no_rule_knows_selects_nothing(self) -> None:
         self.assertEqual(set(), names([("M", "disease-models/wwox/research/x/notes.txt")]))
 
+    def test_a_test_file_changed_anywhere_is_named_itself_except_the_slow_suites_which_are_listed_as_held_back(self) -> None:
+        """ADV-660: 24 of the 29 test files that eleven commits touched on 2026-12-18 were never run by a landing; a changed test file is now run wherever it lives, and the slow ones are said, not silent."""
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for suite in ("framework/scripts/test_new.py", "scripts/test_other.py", *ls.SLOW_SUITES):
+                (root / suite).parent.mkdir(parents=True, exist_ok=True)
+                (root / suite).write_text("", encoding="utf-8")
+            changed = [("A", "framework/scripts/test_new.py"), ("M", "scripts/test_other.py"), ("M", "framework/scripts/test_safe_push.py"), ("D", "scripts/test_gone.py")]
+            got = ls.select(changed, root)
+            self.assertIn("framework/scripts/test_new.py", got)
+            self.assertIn("scripts/test_other.py", got)
+            self.assertNotIn("framework/scripts/test_safe_push.py", got)                 # slow: held back
+            self.assertNotIn("scripts/test_gone.py", got)
+            self.assertEqual(ls.held_back(changed, root), ["framework/scripts/test_safe_push.py"])
+            self.assertEqual(ls.held_back([("D", "framework/scripts/test_safe_push.py")], root), [])
+        self.assertTrue(all((REPO / suite).is_file() for suite in ls.SLOW_SUITES), "a slow suite named here must exist, or the exclusion list silently holds back nothing")
+
     def test_a_suite_added_under_a_research_folder_is_named_itself_and_a_deleted_one_is_not(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
