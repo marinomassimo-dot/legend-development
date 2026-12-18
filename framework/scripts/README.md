@@ -273,6 +273,7 @@ refs or observe clones on other hosts. A missing or
 |---|---|
 | whether each tool's own suite ever drives the tool | `framework/scripts/self_test_coverage.py` |
 | which checks would print the same on an empty population (assertion-free tests, loops over a glob that nothing proves non-empty, sleeps standing for a state, optional comparands), with the denominator of each line; read-only, print-only, candidates to read and never verdicts (ADV-660, principle 3a) | `framework/scripts/empty_population_census.py` |
+| **what the root checkout holds that the branch does not — read this before reverting it**, after host commands wrote there; names the rows a revert would destroy, by id, and says `NOTHING EXAMINED` on a clean checkout instead of printing an empty list | `framework/scripts/root_carry_census.py` |
 | the benchmark input surface — built, proven, frozen | `framework/scripts/benchmark_input_surface.py` |
 | **Benchmark I** — whether targeted claim retrieval reaches the claim a paper changed (I1, deterministic, over the repository's own history) | `framework/scripts/claim_retrieval_bench.py i1` |
 | **Benchmark I · I2** — whether a model finds the affected claim as reliably in the retrieved records as in the whole registry (repeated `claude -p` runs, blind deterministic grading) | `framework/scripts/claim_attention_bench.py grade` |
