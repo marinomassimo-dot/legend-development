@@ -163,11 +163,13 @@ class CommittedResults(unittest.TestCase):
         self.assertIn(self.S["decision"], head)
 
     def test_nothing_is_called_qualified(self):
+        self.assertTrue(list(HERE.rglob("*.tsv")), "no table to read: an empty glob would read as 'nothing is called qualified'")   # ADV-662
         for f in HERE.rglob("*.tsv"):
             t = f.read_text(encoding="utf-8")
             self.assertNotRegex(t, r"\bQUALIFIED_HYPOTHESIS\b(?!\s*0)", f.name) if f.name != "qualification_funnel_p5.tsv" else None
 
     def test_no_email_like_string(self):
+        self.assertTrue(list(RES.glob("*.tsv")) and list(RES.glob("*.json")), "the results this check reads are not there: an empty glob would read as 'no address found'")   # ADV-662
         for f in list(HERE.glob("*.py")) + list(HERE.glob("*.md")) + list(RES.glob("*.tsv")) + list(RES.glob("*.json")):
             self.assertIsNone(re.search(r"[A-Za-z0-9._-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}", f.read_text(encoding="utf-8")), f.name)
 
