@@ -893,6 +893,20 @@ class SafePushLandingSuites(unittest.TestCase):
             self.assertIn("--no-landing-suites", r.stderr)
             self.assertEqual(self._remote_main(bare), before)
 
+    def test_the_landing_says_how_many_of_the_changed_test_files_it_did_not_run(self) -> None:
+        """ADV-660 (principle 3a): '2 run, 0 not passing' is about the selection; the line beside it names the test files this push adds or edits that the selection does not run."""
+        selector = ("def changes(root, base):\n    return [('A', 'framework/scripts/test_new.py'), ('M', 'suites/test_b.py'), ('D', 'scripts/test_gone.py'), ('M', 'README.md')]\n"
+                    "def select(changed, root):\n    return sorted(str(p.relative_to(root)) for p in (root / 'suites').glob('*.py'))\n")
+        with TemporaryDirectory() as td:
+            root, bare = self.with_suites(td, {"a_ok.py": "print('ok')\n", "test_b.py": "print('ok')\n"}, selector)
+            r = self.publish(root, "--serialize")
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            line = next(l for l in r.stdout.splitlines() if l.startswith("LANDING COVERAGE:"))
+            self.assertIn("2 suite(s) run of the", line)
+            self.assertIn("2 test file(s) this push adds or edits, 1 not run here: test_new.py", line)       # the deleted test and the document are not counted; the one the selection runs is not listed
+            self.assertNotIn("test_b.py", line)
+            self.assertIn("LANDING SUITES: 2 run, 0 not passing", r.stdout)
+
     def test_a_green_selection_is_published(self) -> None:
         with TemporaryDirectory() as td:
             root, bare = self.with_suites(td, {"a_ok.py": "print('ok')\n"})
