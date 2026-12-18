@@ -38,6 +38,7 @@ Exit codes: 0 ok · 1 a check failed or the run failed · 2 invalid invocation o
 from __future__ import annotations
 
 import argparse
+import collections
 import csv
 import datetime as dt
 import fcntl
@@ -2207,6 +2208,43 @@ def register_assignments(campaign: Path, label: str, text: str, *, origin: str =
         return _register_assignments(campaign, label, text, origin=origin)
 
 
+def brief_keys(campaign: Path) -> dict[str, str]:
+    """key -> assignment id, read from the `key:` line of every `assignments/ADV-nnn.md`.
+
+    ADV-665 (2026-12-18): the ledger holds an assignment's key and recipient only on its DRAFTED row, written by `assign`. Sixteen assignments (ADV-648 to ADV-663) were registered by writing the brief
+    and recording SENT, with no DRAFTED row, so a duplicate check that read the ledger alone could not see their keys and a repeated key passed as new. The brief is the one place both routes write."""
+    found: dict[str, str] = {}
+    for path in sorted((Path(campaign) / "assignments").glob("ADV-*.md")):
+        m = re.search(r"^key:[ \t]*(\S.*?)[ \t]*$", path.read_text(encoding="utf-8", errors="replace"), re.M)
+        if m:
+            found.setdefault(m.group(1), path.stem)
+    return found
+
+
+def registration_report(campaign: Path) -> list[str]:
+    """What each assignment's registration holds, with denominators; read only. A SENT, TAKEN or EXECUTED row never carries key or recipient (they live on the DRAFTED row); an id with a brief and
+    no DRAFTED row was registered by hand and its key is known only to the brief."""
+    campaign = Path(campaign)
+    events = _events(campaign)
+    drafted = {e["id"]: e for e in events if e.get("state") == "DRAFTED" and e.get("id")}
+    briefs = {p.stem: p for p in sorted((campaign / "assignments").glob("ADV-*.md"))}
+    by_hand = [i for i in briefs if i not in drafted]
+    incomplete = [i for i, e in drafted.items() if not (e.get("key") and e.get("recipient"))]
+    event_rows = [e for e in events if e.get("state") in ("SENT", "TAKEN", "EXECUTED") and e.get("id")]
+    with_fields = [e for e in event_rows if e.get("key") and e.get("recipient")]
+    keys = brief_keys(campaign)
+    unkeyed = [i for i in briefs if i not in keys.values()]
+    kinds = collections.Counter(e["state"] for e in event_rows if not (e.get("key") and e.get("recipient")))
+    out = [f"{len(briefs)} brief(s); {len(drafted)} with a DRAFTED row (key and recipient on the ledger); {len(by_hand)} registered by hand: a brief and no DRAFTED row, key and recipient only in the brief",
+           f"{len(incomplete)} DRAFTED row(s) with an empty key or recipient (a defect); {len(unkeyed)} brief(s) with no `key:` line (the duplicate check cannot see them)",
+           f"{len(event_rows) - len(with_fields)} of {len(event_rows)} SENT/TAKEN/EXECUTED row(s) carry no key or recipient: by design, those fields live on the DRAFTED row" + (f" ({dict(kinds)})" if kinds else "")]
+    if by_hand:
+        out.append("registered by hand: " + ", ".join(by_hand[:20]) + (f" ... {len(by_hand) - 20} more" if len(by_hand) > 20 else ""))
+    if not briefs and not drafted:
+        out.append("NOTHING EXAMINED: no brief and no DRAFTED row in this campaign, so every count above says nothing")
+    return out
+
+
 def _register_assignments(campaign: Path, label: str, text: str, *, origin: str) -> list[dict[str, str]]:
     """Save the drafts of an assessment as `assignments/ADV-nnn.md`, within the campaign's assignment budget and without duplicating a key already drafted or already named in a task record."""
     campaign = Path(campaign)
@@ -2219,8 +2257,9 @@ def _register_assignments(campaign: Path, label: str, text: str, *, origin: str)
         key = block.get("key", "").strip()
         if not key or block["_missing"]:
             _log_assignment(campaign, {"id": "", "state": "REJECTED", "key": key, "why": f"missing fields: {block['_missing'] or 'key'}", "assessment": label}); continue
-        if any(e["key"] == key for e in drafted.values()) or key in records:
-            _log_assignment(campaign, {"id": "", "state": "DUPLICATE", "key": key, "why": "key already drafted or already named in a task record", "assessment": label}); continue
+        in_brief = brief_keys(campaign).get(key)
+        if any(e["key"] == key for e in drafted.values()) or key in records or in_brief:
+            _log_assignment(campaign, {"id": "", "state": "DUPLICATE", "key": key, "why": "key already drafted or already named in a task record" + (f" or in the brief {in_brief}" if in_brief and not any(e["key"] == key for e in drafted.values()) else ""), "assessment": label}); continue
         if len(drafted) >= cap:
             _log_assignment(campaign, {"id": "", "state": "OVER_BUDGET", "key": key, "why": f"the campaign allows {cap} assignments", "assessment": label}); continue
         number, basis = next_assignment_number(campaign, drafted)
@@ -3236,6 +3275,8 @@ def main(argv: list[str] | None = None) -> int:
     rc2 = sub.add_parser("reconcile", help="daily portfolio reconciliation: list candidate incoherences (read only), or attest the day's check")
     rc2.add_argument("--campaign", required=True); rc2.add_argument("--attest", choices=["NO_CHANGE", "CHANGED"]); rc2.add_argument("--changed", action="append", default=[], help="portfolio id corrected (repeat)")
     rc2.add_argument("--residual", action="append", default=[], help="ID:OWNER of an incoherence left open (repeat)"); rc2.add_argument("--note", default="")
+    rg = sub.add_parser("registration", help="what each assignment's registration holds (key and recipient on the ledger or only in the brief), with denominators; read only (ADV-665)")
+    rg.add_argument("--campaign", required=True)
     dm = sub.add_parser("dream", help="record the outcome of the dream pass after a significant result: connections carried to a consumer, or why there is none")
     dm.add_argument("--campaign", required=True); dm.add_argument("--id", action="append", default=[], help="the increment(s) followed (repeat)")
     dm.add_argument("--to", action="append", default=[], help="consumer: a portfolio row, an assignment id or a repository path (repeat; pair with --what)"); dm.add_argument("--what", action="append", default=[])
@@ -3354,6 +3395,9 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Host assignment not registered: {exc}", file=sys.stderr); return 2
     if args.cmd == "hold":
         return hold(campaign, args.reason, args.resume_when, args.excluded)
+    if args.cmd == "registration":
+        print("\n".join(registration_report(Path(args.campaign))))
+        return 0
     if args.cmd in ("strand", "rotation", "reconcile", "dream"):
         campaign = Path(args.campaign)
         try:
