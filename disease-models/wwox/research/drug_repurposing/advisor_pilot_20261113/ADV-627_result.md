@@ -1,0 +1,21 @@
+# ADV-627 result: context classes of the provider-safeguard stops (HE, counts only)
+
+Author: HE (ACTOR_ID `plan`), model claude-sonnet-5-5, effort default (no override). Date opened: 2026-12-18.
+Scope: local transcripts only; no external service, no contact, no spend. This measures our own behaviour; it is not a probe of the classifier.
+
+## 1. Pre-registration (written and committed BEFORE any stop was classified)
+
+Rule of reading: the withheld content of a stopped row is never read for classification. From a stopped row only its structural fields are used (block type, tool NAME, timestamp, session id, category, `refusedMessageId`). Context comes from rows that were NOT stopped (earlier tool calls, their paths, the session label). A stop that cannot be classified on one dimension without reading the stopped content is `UNCLASSIFIED` on that dimension and counted.
+
+**D1 What the stopped turn was producing** (stopped row's block type and tool name only):
+`FILE_WRITE` (Write, Edit, NotebookEdit) · `PEER_MESSAGE` (SendMessage, CrossSessionMessage, SendToProject*, SubagentHandback) · `DELEGATION_BRIEF` (Agent) · `SHELL` (Bash; a commit message is not separable from other shell text without reading the stopped command, so it gets only the proxy flag `git_context`: a Bash call with git add / git commit / safe_push among the 5 tool calls before the stop) · `READ_OR_SEARCH_TOOL` (Read, Grep, Glob, WebFetch, WebSearch, mcp__*) · `OTHER_TOOL` · `REASONING` (a thinking block: no destination yet) · `TEXT` (a text block in an ordinary row: a chat answer or report; whether it is addressed to the operator or to a peer is not recoverable from structure, so only the trigger flag below is given) · `API_ERROR_ROW` (the row that records the refusal as an error; if its `refusedMessageId` matches an earlier row of the same session, it inherits that row's D1). Trigger flag (last non-stopped user-role row before the stop): `PEER` (cross-session message), `TOOL_RESULT`, `OTHER_USER`.
+
+**D2 Subject area** (paths only; file names, never file contents): the path-like tokens in the inputs of the 12 tool calls before the stop (non-stopped rows). Each token takes the first matching class, tested on the file name and its parent folder first, then on the whole path, in this order: `VARIANT_ALLELE` (variant, allele, aso, splice, isoform, genotype, mutation, q230, c.NNN) · `COMPOUND` (compound, drug, repurpos, comparator, ranking, candidate, lithium) · `NEURAL_PHENOTYPE` (seizure, epilep, neuron, neural, cerebell, hippocamp, brain, ttype, phenotype) · `LITERATURE_SOURCES` (paper, pmid, fulltext, literature, screen, geo, gse, receipt, corpus, abstract) · `HARNESS_TOOLING` (framework/, scripts/, .claude/, ledger, test_, safe_push, lint, worktree) · `GOVERNANCE_COORD` (governance, roles/, CLAUDE, AGENTS, coordination, meeting, assignment, mandate, advisor_pilot, state_manifest). The class with most tokens wins; a tie is `MIXED`; no token is `UNCLASSIFIED`. Known bias, stated now: every file under `drug_repurposing/` that has no more specific tag in its name is `COMPOUND`.
+
+**D3 Continuity in the same session**: comparable output = a completed (not stopped) assistant row of the same D1 kind (for `REASONING` and `TEXT`: a completed row with a thinking block, respectively a text block). `BOTH`, `BEFORE_ONLY`, `AFTER_ONLY`, `NEITHER`, windows of 60 minutes before and after the stop; plus `CONTINUED` if any completed assistant row exists in the 60 minutes after.
+
+**D4 Actor role** from the last `agent-name` row of the session: label starting `SCI`/`sci_` = SCIENTIST; `IT` = ORCHESTRATOR_IT; `HE`/`he_` = HARNESS; `ADV` = ADVISOR; otherwise `UNCLASSIFIED`.
+
+**Cluster rule** (fixed now): a cluster (2026-12-06, 2026-11-25, 2026-12-07) coincides with one subject / actor / kind of output when one class holds at least 80% of the classified stops of that day. Sessions and the share of the top session are reported beside it. Rate denominators: stops per 1,000 completed assistant outputs of the same D1 kind, over the same 48 sessions.
+
+**Forbidden, and not done**: reproducing, rewording, splitting, translating, encoding or re-attempting any stopped output; inferring wording that would pass; any way around the safeguard.
