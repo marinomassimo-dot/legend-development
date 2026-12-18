@@ -35,6 +35,11 @@ REFUSAL = re.compile(r'"stop_reason": ?"refusal"')
 NOTICE = re.compile(r'"refusedMessageId"')
 
 
+def _read(path: str) -> str:
+    with open(path, errors="ignore") as handle:
+        return handle.read()
+
+
 def scope(root: str) -> dict:
     """What the count covers: only the transcript files present NOW. Claude Code keeps a transcript for about 30 days after its last write and deletes older ones, so a total falls when sessions age out
     even though no stop was undone (139 in 56 sessions on 2026-12-07, 156 in 63 on 2026-12-10, 136 in 48 on 2026-12-18 are one measurement taken over a moving window)."""
@@ -54,7 +59,7 @@ def message_census(root: str, session: str | None = None) -> dict:
         if session and not sid.startswith(session):
             continue
         try:
-            text = open(f, errors="ignore").read()
+            text = _read(f)
         except OSError:
             continue
         if not (REFUSAL.search(text) or NOTICE.search(text)):
@@ -92,7 +97,7 @@ def events(root: str, session: str | None):
         if session and not sid.startswith(session):
             continue
         try:
-            text = open(f, errors="ignore").read()
+            text = _read(f)
         except OSError:
             continue
         if not REFUSAL.search(text):
@@ -265,7 +270,7 @@ def classified_events(root: str, session: str | None):
         if session and not sid.startswith(session):
             continue
         try:
-            text = open(f, errors="ignore").read()
+            text = _read(f)
         except OSError:
             continue
         if not (REFUSAL.search(text) or NOTICE.search(text)):
