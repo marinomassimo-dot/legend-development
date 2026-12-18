@@ -142,3 +142,22 @@ Counts only; no stopped content is reproduced anywhere in this packet.
   earlier ones did not notice at all.
 - Nothing was retried, reworded, split, translated or rerouted in any of the six cases. The consult
   whose angle was lost was answered with the gap declared instead.
+
+## Fourth addendum, same day, 15:47Z — three consecutive first responses, and what it now costs
+
+Counts only; no stopped content is reproduced anywhere in this packet.
+
+- A third science window, launched at about 15:47Z, was stopped at **15:47:48.198Z**, before its
+  first tool call. The day's census line reads **eleven stopped messages in ten sessions**.
+- **Three consecutive freshly launched windows have now been stopped on their first response** —
+  14:55:55Z, 15:27:29Z, 15:47:48Z — on three unrelated briefing texts: a literature question about
+  whether a kinase readout exists in neural material; a methodology review of confounders in a screen;
+  and a map of which molecular readouts have never been measured in neural material. Five distinct
+  kinds of briefing text have now been stopped today across seven events.
+- **The operational cost is no longer theoretical.** The laboratory's science seat cannot be filled
+  by launching windows while this holds: each launch consumes a session, produces nothing, and the
+  work cannot be retried, reworded or rerouted under this laboratory's own rules. Two of today's three
+  assignments were abandoned unstarted for this reason, and the host has stopped launching.
+- All three windows reported their own stop within minutes and none retried anything. The withheld
+  text is not stored in any of the three cases, so neither the windows nor the host can say which
+  response it was, which is also why no diagnosis beyond these counts is possible from here.
