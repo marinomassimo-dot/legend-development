@@ -555,6 +555,8 @@ def cmd_unrecognised(_a) -> int:
             n += 1
             print(f"{p}\tmtime {time.strftime('%Y-%m-%d %H:%M', time.localtime(p.stat().st_mtime))}\towner file {'yes' if (p / owned_scratch.OWNER).exists() else 'no'}\tNOT REMOVED (no manifest of ours)")
     print(f"{n} clone-like director(ies) with no manifest of ours; listed only")
+    if n:      # 2026-12-18 (ADV-654): a clone made by hand has no owner and cannot be stamped afterwards; the next one should not be made by hand
+        print("Make the next one with `verify_run.py run --sha <sha> --label <label> -- <command>` or, for a box of your own, `owned_scratch.py --make legend-<task>-` (stamped with your PID:START)")
     return 0
 
 

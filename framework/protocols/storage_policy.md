@@ -27,9 +27,15 @@ not on main.
 
 ## Who does what
 
-- **Creators of scratch** (any actor, any window): write to `$CLAUDE_JOB_DIR/tmp` or a path under
-  `/tmp/legend-<task>-<date>`, delete it at task end, never leave a clone for someone else to find.
-  A battery or release check uses the verification-run tool, which removes its own clone.
+- **Creators of scratch** (any actor, any window): write to `$CLAUDE_JOB_DIR/tmp`, or make a box in
+  `/tmp` with `python3 framework/scripts/owned_scratch.py --make legend-<task>-` (it chooses the name
+  and stamps the box with your `PID:START`; clone INTO it, e.g. `$D/clone`, and `--release "$D"` at task
+  end). A directory you name yourself, or a clone made by hand with `git clone ... /tmp/x`, has no owner:
+  no reaper can tell it from a live one, so it is only ever listed (`verify_run.py unrecognised`), never
+  removed by name or age except by a human or by the sweep below 30 GB, and a stamp cannot be added to it
+  afterwards. Never leave a clone for someone else to find.
+  A battery or release check uses the verification-run tool (`verify_run.py run`), which makes a stamped
+  box, removes its own clone and, since 2026-12-18 (ADV-653), concludes the run of a dead owner.
 - **ADV, at every hourly check:** `storage_policy.py report`; at attention level run
   `sweep` (plan) then `sweep --apply`; at preventive level also list class B/C/A candidates for
   the operator; at critical level suspend only non-essential large-data jobs.
