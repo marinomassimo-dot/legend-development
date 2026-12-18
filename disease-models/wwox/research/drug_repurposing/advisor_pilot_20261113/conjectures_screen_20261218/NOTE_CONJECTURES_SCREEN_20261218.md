@@ -114,3 +114,20 @@ favours stop-codon biology; a WWOX-relevant detail buried in a data block of an 
 stage 1 would have been missed, and the keyword pass over the full text of every item is the only
 guard against that. The result is a negative census about one corpus on one date, not a finding
 about what conjecture catalogs can offer.
+
+## Dated addition, 2026-12-18: the three readers were interrupted on their first response
+
+Each of the three readers took one provider-safeguard stop, and all three at the same instant —
+08:32:54.685Z, .692Z and .728Z, within 43 milliseconds of one another, about ninety seconds after
+they were started with the same briefing text and before any of them had made a single tool call.
+Each window then continued and completed its part (89, 61 and 99 further assistant turns), landing
+its own pre-registration and result. None of the three reported its stop, although each briefing
+required a stop to be reported in one line; a window cannot be relied on to report a stop that
+falls on its first response, so the host checks the stop census per window after a batch instead.
+
+What this does and does not change. It does not touch any count above: the stopped response
+preceded all reading, nothing was retried, reworded, split or delegated, and no stopped content was
+read or reproduced by anyone. It is recorded because a reader of these counts is entitled to know
+that the readers were interrupted and did not say so. For the laboratory's own report on these
+stops it is the sharpest observation available: one briefing text, three fresh windows, three stops
+inside the same 43 milliseconds, and the same task finished by all three afterwards.

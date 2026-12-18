@@ -1,7 +1,7 @@
 {
   "id": "claude-conjectures-catalog-screen-20261218",
   "source": "NOTE_CONJECTURES_SCREEN_20261218.md",
-  "source_blob": "0be3885c452a5e024a73fe3d78d39725ebee1ad1",
+  "source_blob": "74b079862d4383c6303d48942b9b62bb5f42dd7e",
   "line": 3,
   "portfolio": "RP-067",
   "topics": [
@@ -15,10 +15,10 @@
   "context": "Public catalog 'Claude Conjectures: Genome Gazing' (270 item pages, announced 2026-12-17), screened on 2026-12-18 by three independent readers of 90 items each against eight fixed WWOX lenses, plus a keyword census of the same corpus by a fourth reader. Items are model-assisted conjectures, not evidence.",
   "endpoint": "Number of catalog items meeting a rule fixed before reading (bears on a named WWOX decision, a primary source opened that says what the item says, and a concrete test on held or named public data).",
   "finding": "All 270 items were read at stage 1: 209 bear on no lens, 51 touch one without a handle, 10 were read in full, and 0 met the rule. No item names WWOX, WOREE, SCAR12, FRA16D or the WW domain; one mentions epilepsy and one myelin; none names a compound that promotes readthrough of a premature stop or modulates nonsense-mediated decay. The natural stop-reading transfer RNAs insert glycine, glutamate, alanine, glutamine or selenocysteine, never tryptophan or arginine at UGA, and all are bacterial, viral or protist.",
-  "limits": "A complete reading of a catalog is not a complete reading of its sources: 14 primary sources were opened at abstract depth, no full text and no accession, so each shortlisted item rests on the catalog's own account of its evidence. A zero holds for this corpus on this date and says nothing about the literature; the keyword census excluded reference lists. The lenses were fixed in advance and favour stop-codon biology. Two method ideas (items 281 and 157) are nominations only and are not applied: the allele-resolved design needs carrier-level sequence this edition deliberately does not hold.",
+  "limits": "A complete reading of a catalog is not a complete reading of its sources: 14 primary sources were opened at abstract depth, no full text and no accession, so each shortlisted item rests on the catalog's own account of its evidence. A zero holds for this corpus on this date and says nothing about the literature; the keyword census excluded reference lists. The lenses were f The three readers each took one provider-safeguard stop on their first response, at the same instant and before any tool call, and did not report it; the stops preceded all reading and no stopped content was read or retried.",
   "evidence_sets": [
     "claude-conjectures-genome-gazing-20261218-corpus"
   ],
   "show_limits": true,
-  "version": "2026-12-18.1"
+  "version": "2026-12-18.2"
 }
