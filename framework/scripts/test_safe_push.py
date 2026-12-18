@@ -1059,6 +1059,38 @@ class SafePushParallelChecks(unittest.TestCase):
     def left_behind(self, root: Path) -> list:
         return sorted(p.name for p in (root.parent / "clones").glob("legend-landing-suites-*"))
 
+    def test_the_suite_clone_folder_carries_its_publishers_identity_so_a_killed_landing_can_be_reaped(self) -> None:
+        """2026-12-18 (ADV-651): the folder is stamped with the PID:START of the publisher while the suites run."""
+        with TemporaryDirectory() as td:
+            suite = ("import os\nhere = os.path.join(os.getcwd(), os.pardir, '.owner')\n"
+                     "open(os.environ['LEGEND_TEST_LOG'], 'w').write(open(here).read().strip() if os.path.exists(here) else 'NO OWNER FILE')\n")
+            root, bare = self.with_suites(td, {"owner.py": suite})
+            r = self.publish(root, "--serialize")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            stamp = (root.parent / "log.txt").read_text()
+            self.assertRegex(stamp, r"^\d+:\d+$", stamp)                                     # PID:START of the safe_push process
+            self.assertEqual(self.left_behind(root), [])
+
+    def test_the_next_landing_removes_the_clone_of_a_publisher_that_was_killed_and_leaves_live_and_unstamped_ones(self) -> None:
+        with TemporaryDirectory() as td:
+            root, bare = self.with_suites(td, {"ok.py": "pass\n"})
+            clones = root.parent / "clones"
+            clones.mkdir(exist_ok=True)
+            gone = subprocess.Popen([sys.executable, "-c", "pass"])
+            gone.wait()
+            dead, live, unstamped = (clones / n for n in ("legend-landing-suites-dead", "legend-landing-suites-live", "legend-landing-suites-old"))
+            for box in (dead, live, unstamped):
+                (box / "repo").mkdir(parents=True)
+                (box / "repo" / "f").write_text("x")
+            (dead / ".owner").write_text(f"{gone.pid}:1\n")                                  # a publisher that no longer exists
+            (live / ".owner").write_text(f"{os.getpid()}:{__import__('process_wait').start_ticks(os.getpid())}\n")   # this test process: alive
+            r = self.publish(root, "--serialize")
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertIn("LANDING CLONES: removed", r.stdout)
+            self.assertFalse(dead.exists())
+            self.assertTrue(live.exists())                                                      # a live publisher's folder is never touched
+            self.assertTrue(unstamped.exists())                                                 # no owner file: not judged here
+
     def test_the_suites_run_in_a_clone_of_the_gated_commit_which_is_removed(self) -> None:
         with TemporaryDirectory() as td:
             suite = self.WHERE + "import subprocess\nopen(os.environ['LEGEND_TEST_LOG'], 'w').write(subprocess.run(['git', 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip())\n"
