@@ -1,0 +1,24 @@
+{
+  "id": "kv3-motor-comparator-kcnc1-aut00206",
+  "source": "NOTE_KV3_MOTOR_COMPARATOR_20261218.md",
+  "source_blob": "a1647935141f9013d9be3736cafeac520791e191",
+  "line": 5,
+  "pmid": "38266642",
+  "topics": [
+    "Kv3 motor performance and seizure timing"
+  ],
+  "related": [
+    "RP-042"
+  ],
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "context": "Feng 2024, Kcnc1 Arg320His mice: single-exposure motor testing with a Kv3 modulator; main text and Table S1 read; comparator for RP-042, not WWOX.",
+  "endpoint": "Rotarod latency and ledge score, group endpoints, treated versus vehicle, mutant versus wild type.",
+  "finding": "A single administration moved group rotarod latency and ledge score of Kcnc1 mutant mice towards wild type, with no concurrent EEG, alertness or trial-level linkage; whether seizure-interrupted trials or practice account for the difference is not resolved.",
+  "limits": "Transfer only; no WWOX measurement, no drug identity for any WWOX programme. Group bars, practice visible, Table S1 df and p-value placement inconsistent with stated group sizes (not repaired). Motor effect not shown independent of seizure control. No clinical inference.",
+  "evidence_sets": [
+    "pmid38266642-feng-kcnc1-aut00206-motor"
+  ],
+  "show_limits": true,
+  "version": "2026-12-18.1"
+}
