@@ -553,8 +553,7 @@ def _red_at_base(base: str, reds: dict[str, set[str]]) -> dict[str, set[str]]:
         shutil.rmtree(holder, ignore_errors=True)
 
 
-def landing_selection(base: str) -> list[str] | None:
-    """The suites the selector names for what `base..HEAD` changes, or None when no selection can be built (said here; it does not refuse)."""
+def _load_selector():
     selector_path = ROOT / "framework" / "scripts" / "landing_suites.py"
     if not selector_path.is_file():
         selector_path = Path(__file__).resolve().parent / "landing_suites.py"
@@ -563,12 +562,37 @@ def landing_selection(base: str) -> list[str] | None:
         spec = importlib.util.spec_from_file_location("landing_suites_for_push", selector_path)
         selector = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(selector)
+        return selector
+    finally:
+        sys.dont_write_bytecode = wrote_bytecode
+
+
+def landing_selection(base: str) -> list[str] | None:
+    """The suites the selector names for what `base..HEAD` changes, or None when no selection can be built (said here; it does not refuse)."""
+    try:
+        selector = _load_selector()
         return selector.select(selector.changes(ROOT, base), ROOT)
     except Exception as exc:   # a selection that cannot be built is said and does not refuse
         print(f"LANDING SUITES not run: {type(exc).__name__}: {str(exc)[:200]} (the push is not refused for this)", flush=True)
         return None
-    finally:
-        sys.dont_write_bytecode = wrote_bytecode
+
+
+def landing_coverage(base: str, picked: list[str]) -> str:
+    """ADV-660 (principle 3a): "N suites run, 0 red" is a statement about the selection, a population smaller than the one the gate and the runner examine. This names both
+    denominators: how many suites the battery holds, and which test files this push adds or edits that the selection does not run (measured 2026-12-18: 24 of the 29 test
+    files that eleven commits touched were not among the suites a landing ran; the selector names a changed test file only under disease-models/). Print-only; it refuses nothing."""
+    try:
+        selector = _load_selector()
+        changed = selector.changes(ROOT, base)
+        battery = len([p for p in run("git", "ls-files", "-z", "--cached", "--others", "--exclude-standard", "*test_*.py").stdout.split("\0")
+                       if p and Path(p).name.startswith("test_") and p.endswith(".py")])
+    except Exception as exc:
+        return f"LANDING COVERAGE not read: {type(exc).__name__}: {str(exc)[:160]}"
+    ran = {entry.split()[0] for entry in picked}
+    touched = [path for st, path in changed if st != "D" and Path(path).name.startswith("test_") and path.endswith(".py")]
+    unrun = [path for path in touched if path not in ran]
+    line = f"LANDING COVERAGE: {len(picked)} suite(s) run of the {battery} test files the tree holds (the gate runs them all); {len(touched)} test file(s) this push adds or edits, {len(unrun)} not run here"
+    return line + (": " + ", ".join(Path(p).name for p in unrun[:8]) + (" ..." if len(unrun) > 8 else "") + " (run them yourself, or read the gate)" if unrun else "")
 
 
 LANDING_JOBS = 8   # suites run together in the suite clone (2026-12-06, measured: 85 s against 163 s, 90 against 142, 217 against 462; verdicts identical on four selections, no file left behind)
@@ -723,6 +747,8 @@ def checks(remote: str, base: str, sha: str, landing: bool, parallel: bool) -> s
 
     if landing:
         picked = landing_selection(base)
+        if picked is not None:
+            print(landing_coverage(base, picked), flush=True)
         refusal, dirty = "", ""
         if picked is not None and parallel and picked:
             clone_from = time.time()
