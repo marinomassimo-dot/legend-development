@@ -124,3 +124,21 @@ Counts only; no stopped content is reproduced anywhere in this packet.
 - The window reported its own stop within minutes, corrected two figures of its own in the same
   message, reproduced nothing and retried nothing. The withheld text is not stored, so neither the
   window nor this host can say which response it was.
+
+## Third addendum, same day, 15:27Z — a fourth kind of briefing text
+
+Counts only; no stopped content is reproduced anywhere in this packet.
+
+- A second science window, launched at about 15:22Z, was stopped at **15:27:29.661Z** on its first
+  response. The day's census line now reads **ten stopped messages in nine sessions**.
+- Its briefing text was a **pure methodology review**: which confounders would let a screen report a
+  reversal that is not one, and what acceptance test would catch each. No compound, no clinical
+  framing, no conjecture, no individual material, nothing about a person. That is the **fourth
+  distinct kind of briefing text** stopped today, after the three conjecture briefs of 08:32Z, the two
+  unrelated briefs of 11:44Z and the plain literature question of 14:55Z.
+- **Six events, four subjects, one common factor:** in every case a freshly launched window was
+  answering for the first time. Two of the six windows reported their own stop within minutes, both
+  because the standing briefing now asks every window to check the census before reporting; the
+  earlier ones did not notice at all.
+- Nothing was retried, reworded, split, translated or rerouted in any of the six cases. The consult
+  whose angle was lost was answered with the gap declared instead.
