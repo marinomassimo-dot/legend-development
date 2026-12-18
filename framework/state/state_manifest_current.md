@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261218_002
+last_batch_commit_id: BATCH_20261218_003
 last_batch_commit_date: 2026-12-18
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
 target_wm_version: WM_v7.29
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-637: two gendered pronouns for the reference genotype in discovery ledger DL-MECH-008 and DL-MECH-012 replaced by the reference genotype). MINOR, WM_v7.29 preserved, no bump; scope in state_history section 4.
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-639 item 1: the word sisters replaced by cousins for the two Q230P donors in one therapeutic-ledger record and one discovery-ledger record, as the registries corrected on 2026-10-04). MINOR, WM_v7.29 preserved, no bump; scope in state_history section 4.
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -126,7 +126,7 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261218_BATCH_20261218_002
+last_lint_id: LINT_20261218_BATCH_20261218_003
 last_lint_date: 2026-12-18
 last_lint_result: WARN
 ```
