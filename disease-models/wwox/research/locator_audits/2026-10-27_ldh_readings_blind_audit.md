@@ -40,7 +40,7 @@ Limit on blindness: the triples came bundled with the producer's propositions an
 | B13 | SUPPORTED | Authors add "reversible inhibitor, for short-term incubation". |
 | L1, L2, L5 | SUPPORTED | |
 | L6, L7, L8 | SUPPORTED | "mice" for rats confirmed; n = 8 vs 40; patent footnote. |
-| L10 | OVERSHOOT (minor) | The quoted "5 to 100 ug/ml" overlaps the 4 to 22 ug/mL serum range at its low end; only the upper part exceeds it. "Exceeds" in the CC and 2.2 should read "extends above". |
+| L10 | OVERSHOOT (minor) | The quoted "5 to 100 ug/ml" overlaps the [numeric range redacted] serum range at its low end; only the upper part exceeds it. "Exceeds" in the CC and 2.2 should read "extends above". |
 | Q1, Q3, Q4, Q5, Q6, Q8 | SUPPORTED | |
 | Q9 | SUPPORTED (quote) / affiliation proposition not in the quote | Biocodex affiliation and funding are in the front matter and Funding statement (verified), not in the quoted sentence. |
 
@@ -68,3 +68,5 @@ Verdict: NEEDS WORDING CHANGE (directionally supported, "more potent" overshoots
 ## Errors versus uncertainty
 Errors: (1) Q7 and CC item 5 "two sources" should be three; (2) note 2.2 "cell-free" for the Yadav assay; (3) note 2.3 "possibly 400 mg/kg/day" is the less natural reading (L4); (4) L10/CC "exceeds" should be "extends above"; (5) potency wording above. None touches a quote or a figure reading.
 Uncertainty (not error): Yadav Fig 1E size; B5 intent; G4 whether the Methods cohort is the Fig 6F cohort; second-hand 2015 report; pixel readings of a 780 px figure (about +/- 3 points).
+
+> Redaction note (2026-12-18, ADV-644): the human serum or plasma level that this file quoted from a cited source is not reproduced in this repository; each occurrence reads «[numeric range redacted]» or «[numeric value redacted]». The in-vitro and animal figures in the file were not changed, and nothing else was edited. Logged in `atlas_review_it_20261217/drug_exposure_figures_correction_20261217.tsv`.
