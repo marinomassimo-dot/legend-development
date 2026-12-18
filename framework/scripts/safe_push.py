@@ -597,19 +597,52 @@ def landing_check(base: str, picked: list[str], where: Path, yield_now=None, job
 REVIEW_LINE = re.compile(r"^\[REVIEW\] (\S+) (.+?):(\d+) — (.*)$")
 
 
+HASH_RUN = re.compile(r"(?<![0-9A-Za-z])[0-9a-f]{16,}(?![0-9A-Za-z])")
+
+
+def hash_only_change(old: str, new: str) -> bool:
+    """True when the two texts of a line differ only in hexadecimal digests of sixteen or more digits (an input hash, a SHA-256, a commit id) and are otherwise
+    identical. A digest is not a word, a figure or a name, so no finding's own text can differ between the two."""
+    return old != new and HASH_RUN.sub("#", old) == HASH_RUN.sub("#", new)
+
+
 def review_on_added(gate_output: str, diff: str) -> list[str]:
     """What the landing says about REVIEWs: those naming a line that `diff` (unified, no context) adds. Code, file and line
     only, never the finding's text. 2026-12-07 (ADV after ADV-596): the landing printed the verdict only, so a REVIEW on a
-    new sentence was seen by nobody."""
+    new sentence was seen by nobody.
+    2026-12-18 (ADV-638, after IT's reading of the REVIEW lines of two landings, where 26 of 27 were chaff): a generated page keeps one very long
+    line (the data blob, a section), and the gate flags the whole line, so a single changed input hash re-raised every code on it. A named line that
+    the diff pairs with a removed line (a hunk that removes and adds the same number of lines) and that differs from it only in hexadecimal digests
+    is counted APART as re-raised: the finding's own text did not change. It is still listed, once per code and file, under its own heading, and the
+    first line carries both numbers; nothing the paired lines do not prove is moved, and a line that is new, unpaired or changed in any word or figure stays in the first list."""
     added: dict[str, set[int]] = {}
+    inert: dict[str, set[int]] = {}                      # added lines whose only change from the paired removed line is a digest
     path = None
+    removed: list[str] = []
+    added_text: list[str] = []
+    first_new = 0
+
+    def close_hunk() -> None:
+        if path and removed and len(removed) == len(added_text):
+            for offset, (old, new) in enumerate(zip(removed, added_text)):
+                if hash_only_change(old, new):
+                    inert.setdefault(path, set()).add(first_new + offset)
+
     for line in diff.splitlines():
         if line.startswith("+++ "):
+            close_hunk(); removed, added_text = [], []
             path = line[6:].rstrip("\t") if line.startswith("+++ b/") else None
         elif path and line.startswith("@@ "):
+            close_hunk(); removed, added_text = [], []
             start, _, count = line.split(" +", 1)[1].split(" ", 1)[0].partition(",")
+            first_new = int(start)
             added.setdefault(path, set()).update(range(int(start), int(start) + int(count or 1)))
-    total, shown = 0, []
+        elif path and line.startswith("-") and not line.startswith("--- "):
+            removed.append(line[1:])
+        elif path and line.startswith("+") and not line.startswith("+++ "):
+            added_text.append(line[1:])
+    close_hunk()
+    total, shown, reraised = 0, [], {}
     for line in gate_output.splitlines():
         found = REVIEW_LINE.match(line)
         if not found:
@@ -619,20 +652,31 @@ def review_on_added(gate_output: str, diff: str) -> list[str]:
         also = re.search(r"Also line\(s\) ([\d, ]+)", message)
         named = {int(first)} | {int(number) for number in re.findall(r"\d+", also.group(1) if also else "")}
         new = sorted(named & added.get(where, set()))
-        if new:
-            shown.append(f"  {code} {where}:{','.join(map(str, new[:20]))}")
+        fresh = [n for n in new if n not in inert.get(where, set())]
+        if fresh:
+            shown.append(f"  {code} {where}:{','.join(map(str, fresh[:20]))}")
+        elif new:
+            reraised.setdefault((code, where), set()).update(new)
         elif first == "0" and added.get(where):          # a finding about the file as a whole
             shown.append(f"  {code} {where} (whole file)")
-    if not shown:
+    note = f"; {len(reraised)} more re-raised by a digest-only change of the same line, listed below" if reraised else ""
+    if not shown and not reraised:
         return [f"REVIEW ON ADDED LINES: 0 (of {total} REVIEW lines on the tree)"]
-    return [f"REVIEW ON ADDED LINES: {len(shown)} (of {total} REVIEW lines on the tree); read these before the next push"] + shown[:40]
+    head = f"REVIEW ON ADDED LINES: {len(shown)} (of {total} REVIEW lines on the tree{note})" + ("; read these before the next push" if shown else "")
+    out = [head] + shown[:40]
+    if reraised:
+        out.append(f"REVIEW RE-RAISED BY A DIGEST-ONLY CHANGE OF THE SAME LINE: {len(reraised)} (the line differs from the one it replaces only in hexadecimal digests; the finding's own text did not change; counted apart, not hidden)")
+        out += [f"  {code} {where}:{','.join(map(str, sorted(lines)[:20]))}" for (code, where), lines in sorted(reraised.items())[:40]]
+    return out
 
 
 def review_tail(said: list[str]) -> str:
     """What the PUBLISHED line adds: the count of REVIEWs on added lines, when not zero. Sessions often keep only that line
     of the landing log (2026-12-07: one of two other publishers saw the block)."""
     count = said[0].split(": ", 1)[1].split(" ", 1)[0] if said else "0"
-    return "" if count == "0" else f"  review_on_added={count} (see REVIEW ON ADDED LINES above)"
+    again = re.search(r"; (\d+) more re-raised", said[0]) if said else None
+    parts = ([f"review_on_added={count}"] if count != "0" else []) + ([f"review_reraised={again.group(1)}"] if again else [])
+    return f"  {' '.join(parts)} (see REVIEW ON ADDED LINES above)" if parts else ""
 
 
 _REVIEW_TAIL = [""]
