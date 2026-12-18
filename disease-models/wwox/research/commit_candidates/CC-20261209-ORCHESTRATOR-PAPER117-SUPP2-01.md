@@ -20,3 +20,9 @@
 
 ## 4 · Consumer
 `PAPER 117` readers; `RP-061` (dated correction recorded in `domain_by_age_it55_20261207/RESULT.md` and in the portfolio row on 2026-12-09). No claim wording changes.
+
+## BATCH DISPOSITION — `BATCH_20261218_001` (2026-12-18, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, ADV-635), append-only
+
+**Status:** PROPAGATED (MINOR, WM_v7.29 preserved)
+
+Edits as written in the candidate; the wording of the candidate was applied through record-scoped replace-within, no status change.

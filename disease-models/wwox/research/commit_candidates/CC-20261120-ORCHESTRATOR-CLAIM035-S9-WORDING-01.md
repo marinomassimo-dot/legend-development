@@ -50,3 +50,9 @@ Check 1: `research/locator_audits/2026-11-20_claim035_wording_it59/AUDIT_REPORT_
 **Status:** PART 2 STAYS PROPOSED (stays queued)
 
 Part 1 was propagated in `BATCH_20261120_001`. Part 2 (rewording of Title, Summary, Clinical meaning and the S9-independence assertion) is class MAJOR under the claim's own D6 ruling and is a reserved item for the operator; the operator's text of 2026-11-24 does not widen that. Nothing to propagate here.
+
+## BATCH DISPOSITION — `BATCH_20261218_001` (2026-12-18, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, ADV-635), append-only
+
+**Status:** PART 2 STAYS PROPOSED (not applied)
+
+Part 1 was propagated earlier (see the dispositions above). Part 2 is class MAJOR and the operator's reserved item; nothing to propagate here, and this batch did not touch it.

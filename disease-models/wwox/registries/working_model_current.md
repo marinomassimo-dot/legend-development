@@ -24,7 +24,7 @@
 
 ## Disease identity
 
-- **Condition:** WWOX loss-of-function developmental and epileptic encephalopathy — WOREE spectrum (severe, biallelic null-dominant) through SCAR12 (milder, hypomorphic) as one genotype–phenotype continuum.
+- **Condition:** WWOX loss-of-function developmental and epileptic encephalopathy — WOREE spectrum (severe, biallelic null-dominant) through SCAR12 (milder, hypomorphic) as one genotype–phenotype continuum. [Dated 2026-12-18, BATCH_20261218_001, ADV lead of 2026-12-09, CC-20261207-ORCHESTRATOR-IT54-CLAIM017-01: mechanism data for a hypomorphic reading are held for one SCAR12 allele only: P47T, protein present in patient fibroblasts and PPPY-peptide binding lost in vitro ([[paper_registry_current#PAPER 042]]); the same paper gives G372R a structural location only (C-terminal part of the dehydrogenase/reductase domain), no functional datum.]
 - **Functional axis:** loss of function is **not necessarily complete**. Residual function is possible and is the variable that tracks severity.
 - **Genotype classes (Gao 2025 framework):** N/N (null/null) · N/M (null/missense) · M/M (missense/missense). N/N carries the highest risk of seizures, hypertonia and respiratory complications; N/M and M/M sit below it — which never authorizes reduced clinical vigilance.
 

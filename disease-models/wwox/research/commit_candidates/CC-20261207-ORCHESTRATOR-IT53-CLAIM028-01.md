@@ -23,3 +23,9 @@ One blind reader (Results and figure legends only, no figure image). Decisive se
 
 ## 5 · Consumer
 The two `CLAIM 028` lines above only. `RP-050` row text is ADV's to update. On landing the translation branch: apply the two edits through `batch_commit.py` with the record-scoped operations, regenerate dependants.
+
+## BATCH DISPOSITION — `BATCH_20261218_001` (2026-12-18, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, ADV-635), append-only
+
+**Status:** PROPAGATED (MINOR, WM_v7.29 preserved)
+
+Edits as written in the candidate; the wording of the candidate was applied through record-scoped replace-within, no status change.

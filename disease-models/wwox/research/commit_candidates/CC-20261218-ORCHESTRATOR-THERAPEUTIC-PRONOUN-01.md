@@ -18,3 +18,9 @@ The Italian original of the line said "nella sua coorte", which is gender-neutra
 
 ## 4 · Consumer
 Readers of `HYP-20260709-01`. No claim wording, no ranking and no view page changes (the line is not copied into a card).
+
+## BATCH DISPOSITION — `BATCH_20261218_001` (2026-12-18, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, ADV-635), append-only
+
+**Status:** PROPAGATED (MINOR, WM_v7.29 preserved)
+
+Edits as written in the candidate; the wording of the candidate was applied through record-scoped replace-within, no status change.

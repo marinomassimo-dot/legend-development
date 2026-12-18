@@ -32,3 +32,9 @@ One blind reader (sonnet, medium). Classification stated in the RESULT: ABNORMAL
 
 ## 4 · Consumer
 The `CLAIM 022` lines above only. Dependants to regenerate on landing: any card or view that copies the `CLAIM 022` sentence (`copied_card_sentences.py --base <old tip>`).
+
+## BATCH DISPOSITION — `BATCH_20261218_001` (2026-12-18, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, ADV-635), append-only
+
+**Status:** PROPAGATED (MINOR, WM_v7.29 preserved)
+
+CLAIM 022 status was not changed (the registry record reads consolidated baseline; the candidate's premise "flagged for review" does not match it; reported to ADV).

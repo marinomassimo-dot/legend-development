@@ -36,3 +36,9 @@
 
 ## 5 · Open point for the next BATCH_COMMIT (ADV, 2026-12-07; not changed by this candidate)
 The `CLAIM 017` `Summary` says the milder phenotypes go with "slower development". Against the severe end the six SCAR12 patients have a less severe delay, so the wording is ambiguous. Decide it when this candidate is applied.
+
+## BATCH DISPOSITION — `BATCH_20261218_001` (2026-12-18, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, ADV-635), append-only
+
+**Status:** PROPAGATED (MINOR, WM_v7.29 preserved)
+
+W1 added as an Evidence boundary line, W2 as a dated note after the Summary (the Summary sentence is kept; the open point on the phrase slower development stays open), W3 on PAPER 007, W4 on the working-model Condition line, label corrections on CLAIM 018 and 019, Claim links on the PAPER records. No status change.

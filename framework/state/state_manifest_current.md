@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261207_002
-last_batch_commit_date: 2026-12-06
+last_batch_commit_id: BATCH_20261218_001
+last_batch_commit_date: 2026-12-18
 last_batch_commit_type: MANUAL
-commit_candidates_propagated: 1
+commit_candidates_propagated: 5
 target_wm_version: WM_v7.29
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, IT successor 47; ADV-566: one append-only dated line in discovery ledger DL-REPO-001, held since ADV-346). MINOR, WM_v7.29 preserved, no bump; scope in state_history section 4.
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-635: BATCH_COMMIT over the seven held candidates; five propagated, two split candidates keep their MAJOR part 2 unapplied). MINOR, WM_v7.29 preserved, no bump; scope in state_history section 4.
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -126,8 +126,8 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261207_BATCH_20261207_002
-last_lint_date: 2026-12-06
+last_lint_id: LINT_20261218_BATCH_20261218_001
+last_lint_date: 2026-12-18
 last_lint_result: WARN
 ```
 
@@ -213,8 +213,8 @@ to make a suite green — the only way to move it is to have made the change you
 
 ```yaml
 growth_anchor_ledger: framework/state/growth_anchors.jsonl
-growth_anchor_events: 70
-growth_anchor_head: e7225f155ac7c0ea74a2e91988d7eda6dd202927734b2c2ae3182bd9d878208a
+growth_anchor_events: 71
+growth_anchor_head: afa490f1606be93a8b412c11601e7341760da38a0444a59edb3f8f1b46b64171
 ```
 
 ```bash
@@ -262,7 +262,7 @@ baseline below must equal the live count, never preserve historical padding.
 
 ```yaml
 unread_premise_baseline: 0
-unread_premise_measured_on: 2026-11-28
+unread_premise_measured_on: 2026-12-18
 ```
 
 **It is a ratchet, not a wall.** Blocking on the whole legacy backlog would only teach sessions
