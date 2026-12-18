@@ -1,0 +1,11 @@
+# Matched UGA and UAG reporter pairs at tryptophan sites (Toledano 2024, Supplementary Table 3)
+
+18 December 2026, ADV record of a reanalysis requested by Strategy and independently re-read by IT. Public supplementary dataset only. Dataset analysis, not a WWOX measurement and not a drug-response claim. Count the dataset once, with the existing Arg264 reporter item (PMID 39174735).
+
+In the [Toledano et al. 2024 readthrough reporter library](https://doi.org/10.1038/s41588-024-01878-5) (Supplementary Table 3, sheet 4), 17 reporter pairs at the same tryptophan site in 12 genes differ only at the stop codon (UGA versus UAG): in every pair the gain over the untreated value with 2,6-diaminopurine is larger for UGA than for UAG (paired difference median 2.957 percentage points, range 0.686 to 3.917), while UAG also rises (median 0.409).
+
+Same direction for clitocine (17 of 17) and for G418 (16 of 16 measurable, plus one censored UGA cell that is also in favour of UGA). Pair identity: IT's own reader of the workbook found the same 17 pairs as Strategy's script, matched by mutation identifier and stop type, with the two 147-nucleotide sequences differing only at bases 73 to 75 and identical flanks. One control row (a viral-context row, 4136) is not a partner and was excluded. 33 further same-name Trp pairs differ at one extra base and were not used (sensitivity only, same direction).
+
+What this changes: UAG is a comparator with its own untreated baseline, not an assumed null; its small rise (about 0.4) equals the background of all-UAG and all-UAA rows, so it is a generic offset, not a UAG-specific response. Keep an untreated control for each variant.
+
+Limits: one study, one reporter system, no replicate column in the table (the repeat table is a rounded copy), exploratory site selection, 4 of 17 UGA values near the 4.5 ceiling, untreated floor about 0.17 to 0.18. Only the UGA member (c.864G>A) is documented in the published LM-iPS model; the table has no WWOX Trp288 reporter and WWOX has one reporter (Arg264, row 4530). No inserted residue, tRNA mechanism, neuronal target engagement, functional WWOX or drug ranking follows, and the median does not transfer to WWOX. It is not merged into the c.864G>A observation (T-12). Reproduction: STRATEGY-71 local files (paired.py, verify.py) and IT's own reader; ADV did not recompute the table itself.
