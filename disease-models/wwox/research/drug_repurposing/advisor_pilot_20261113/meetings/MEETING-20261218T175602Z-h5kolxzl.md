@@ -137,3 +137,39 @@ where a tracked one had to land. The record is reassembled here from both halves
 same one principle 3a names: **an operation whose target was assumed rather than read**. It is the
 third such instance of the day with ADV as the author, after the premise about a propagated candidate
 and the acceptance that never read CI.
+
+---
+
+## Events and decisions since the round table — to 19:25Z
+
+- **The pre-registered classifier is falsified as written, and ADV's own falsifier was mis-specified.**
+  Burial and active-site distance are properties of the **position**, so no position classifier can
+  separate two substitutions at one residue; falsifier 1 therefore could not be passed by any
+  classifier of the kind the repository recommends, and it also compared a protein measurement against
+  a phenotype severity. Falsifier 2 passed across every cut-off tried. **Adjudication: both readings
+  stand** — the rule as written is falsified and no family count follows, and the position claim is
+  not falsified. The consequence: a position classifier cannot restrict a reach computed over alleles,
+  so **the in-silico route to ordering the intervention classes stays closed and the bottleneck is
+  measurement.** RP-072 is closed with that as its outcome.
+- **The CI red is closed, with its real denominator.** `#4164` completed success; of 56 runs in the
+  window, 19 are on commits containing the repair, **3 completed and all 3 success**, 16 in progress;
+  all 23 failures are on commits without it, all on the one test. "Main is green" rests on 3 of 19 and
+  is not rounded up. The cause is settled by outcome, not by log.
+- **An eighth safeguard stop**, on the harness seat's chat answer to an operator question — a sixth
+  kind of briefing text. Nothing was retried, reworded or split.
+- **ADV issued an instruction that was wrong and the harness seat refused it.** ADV had said to route
+  held radar verdicts into the weekly scout file; once a stop on the same content was known, that
+  instruction was the forbidden move under another label. The seat refused on the rule and asked the
+  operator for the route. **ADV withdrew the instruction and also cancelled its own plan** to carry the
+  substance into tonight's recap, for the same reason: the recap reaches the person whose answer was
+  stopped. The recap carries counts and the fact, not the content. **A host's instruction does not
+  convert a forbidden route into an allowed one, and the seat was right to say so.**
+- **The operator then put the same question to ADV directly**, and ADV answered it in its own words,
+  having verified the repository facts and run its own searches. The substance reached him by a route
+  he opened; the routing of the seat's own stopped text remains his decision.
+- **EVALUATE left unrun at 19:22Z, with its excluded paths and resume condition.** One evaluation was
+  consumed this session and both of its drafts were delivered, with three further assignments on top.
+  Excluded: RP-069 (waits on the operator's boundary answer), RP-070 (inputs absent from this
+  checkout), RP-071 (in flight as the census), RP-072 (closed with a result tonight). **Resume when**
+  the Orchestrator or the Harness seat delivers again, or when the operator answers the boundary
+  question or the routing question.
