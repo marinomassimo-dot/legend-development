@@ -2035,6 +2035,16 @@ def delivery_refusal(campaign: Path, ident: str, state: str, to: list[str], evid
         # 2026-11-19 (ADV, three times in two days): a SENT recorded before the send happened. The send's own receipt id (the msg_id that SendMessage returns, a UUID) is the proof that it did.
         return (f"SENT needs the send's own receipt id (the msg_id SendMessage returned, a UUID) in --receipt or inside --evidence: {ident} may not be recorded as sent before the send has happened. "
                 "UNREACHABLE needs none")
+    # 2026-12-18 (ADV-647): one receipt records one delivery. The ledger is what the campaign is steered by, and a receipt recorded twice shows two dispatches where one happened.
+    used = {r.lower() for r in (receipt or []) if RECEIPT_ID.fullmatch(r.strip())} | {r.lower() for r in RECEIPT_ID.findall(evidence or "")}
+    if used:
+        for e in _events(campaign):
+            if e.get("state") != "SENT":
+                continue
+            seen = {r.lower() for r in (e.get("receipt") or []) if isinstance(r, str)} | {r.lower() for r in RECEIPT_ID.findall(str(e.get("evidence") or ""))}
+            if used & seen:
+                return (f"receipt {sorted(used & seen)[0]} already records the SENT of {e.get('id')} (one receipt, one delivery): use the receipt of this send, not another send's. "
+                        f"A second send needs its own receipt; nothing was recorded")
     if not to:
         return (f"SENT needs --to <session> for the real send(s): the receipt, not the text of the message, says who received it. {ident} is for {row.get('recipient')}"
                 + (f" = session {session!r}" if session else ""))
@@ -2049,14 +2059,19 @@ def delivery_refusal(campaign: Path, ident: str, state: str, to: list[str], evid
         got = [mw.route(t.strip(), live, ROOT) for t in to]
         if want["status"] == "RESOLVED" and any(g["status"] == "RESOLVED" and g["session_id"] == want["session_id"] for g in got):
             return ""
-        if want["status"] == "AMBIGUOUS":
+        if want["status"] in ("AMBIGUOUS", "UNRESOLVED"):
             # 2026-12-18 (ADV-646): with several live windows answering to one role the role cannot name ONE session, and refusing made a true delivery unrecordable (ADV-645 reached its window and its row stayed
             # DRAFTED). The purpose of the check is that SENT is not recorded against a role nobody holds; `--to` naming exactly one live session satisfies it directly. Kept: every name must be live, and the
             # named session must not be the session of ANOTHER recipient role of the budget (the 2026-11-14 case: a message to HE recorded as a delivery to Science). A session that is not among the sessions
             # answering to the role is accepted with a warning, because a window revived under another name is a real delivery.
             ids = {g["session_id"] for g in got if g["status"] == "RESOLVED"}
-            others = {r["session_id"] for role, name in (_budget(campaign).get("recipients") or {}).items() if role != row.get("recipient")
-                      for r in [mw.route(str(name), live, ROOT)] if r["status"] == "RESOLVED"}
+            # 2026-12-18 (ADV-647): the live window that caused this defect has a name nobody chose ("WWOX-JNK neural evidence check for RP-004") and the role 'SCI' had NO live window at all (UNRESOLVED, not
+            # AMBIGUOUS), so the same acceptance applies to both; "another role's session" is the budget's other recipients plus the host aliases ADV, HE and IT, whatever the budget lists.
+            own = {str(session).lower(), str(row.get("recipient", "")).lower()}
+            roles = [str(n) for role, n in (_budget(campaign).get("recipients") or {}).items() if role != row.get("recipient")]
+            others = {r["session_id"] for name in roles if name.lower() not in own for r in [mw.route(name, live, ROOT)] if r["status"] == "RESOLVED"}
+            hosts = {"adv", "he", "it"} - {w.split()[0] for w in own if w}                  # a host window starts with its role word ("ADV - CURRENT ...", "HE", "IT Orchestrator - CURRENT ..."), which a token match would confuse with "sci_adv645"
+            others |= {str(x.get("sessionId")) for x in live if str(x.get("name") or "").split(" ")[0].lower() in hosts}
             if len(ids) == 1 and all(g["status"] == "RESOLVED" for g in got) and not ids & others:
                 if not ids & {c["session_id"] for c in want.get("candidates", [])}:
                     print(f"WARNING: {', '.join(to)} is a live session but not one of those that answer to {row.get('recipient')} = {session!r}; recorded because --to names exactly one live session", file=sys.stderr)
