@@ -2229,15 +2229,12 @@
     },
     {
      "step": "2026-12-18 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new); ADV answer on the scout GitHub-leg access (web-search only or an authenticated read-only route); next weekly branch hygiene about 2026-12-24",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "HE recall 2026-12-17",
      "accepted_at": "2026-12-17T03:21:10Z",
-     "blocker": "next recall day; waits for the calendar",
-     "unblock_when": {
-      "date": "2026-12-18"
-     },
-     "updated_at": "2026-12-17T03:21:10Z"
+     "updated_at": "2026-12-18T00:55:28Z",
+     "evidence": "2026-12-18 00:53Z: concentration point 10/4 landed; CI #4053 on the CI #4051 fix 5a1e1fe9 success, #4051 and #4052 red as expected (test_isoforms ZERO_TESTS, fixed); #4054 and #4055 running; scout W51 current"
     },
     {
      "step": "Standing scout rule (ADV 2026-12-17): GitHub leg is web-search only, unauthenticated, no token; every weekly report says 'GitHub API rate-limited; stars and last-commit dates not read; web search only'; revisit only if a scout shows an ADOPT or TRIAL candidate that cannot be judged without repo metadata",
@@ -2247,6 +2244,18 @@
      "accepted_at": "2026-12-17T03:23:52Z",
      "evidence": "recorded; applies to HARNESS-SCOUT-2026-W52 onward",
      "updated_at": "2026-12-17T03:23:52Z"
+    },
+    {
+     "step": "2026-12-19 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new); ADV report on the first real view regeneration step line; next weekly branch hygiene about 2026-12-24; harness scout W52 due 2026-12-21 (GitHub leg web search only, say so in the report)",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "HE recall 2026-12-18",
+     "accepted_at": "2026-12-18T00:55:28Z",
+     "blocker": "next recall day; waits for the calendar",
+     "unblock_when": {
+      "date": "2026-12-19"
+     },
+     "updated_at": "2026-12-18T00:55:28Z"
     }
    ]
   }
@@ -3985,6 +3994,13 @@
    "at": "2026-12-17T03:23:52Z",
    "source": "ADV message 2026-12-17 (W51 scout decision)",
    "step_sha256": "58a2b9afd97b",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-18T00:55:28Z",
+   "source": "HE recall 2026-12-18",
+   "step_sha256": "f6abf12ae802",
    "reopened_block": false,
    "authorised_by": null
   }
