@@ -1,0 +1,75 @@
+ADV-659 modality reach
+
+== SET B (primary, resolved 30): 30 families; second allele unstated in 2; class-only pair in 1
+modality class                                any-allele (lower)       any (upper) both-allele (lower)      both(upper)
+protein-directed, missense only               30/30 (89-100%)          30       15/30 (33-67%)           17
+protein-directed, missense or in-frame        30/30 (89-100%)          30       16/30 (36-70%)           18
+readthrough-reachable (nonsense only)         0/30 (0-11%)             2        0/30 (0-11%)             0
+NMD-modulating (nonsense or frameshift)       3/30 (3-26%)             5        0/30 (0-11%)             0
+RNA-level splice, canonical +-1/+-2           3/30 (3-26%)             5        0/30 (0-11%)             0
+RNA-level splice, non-canonical               0/30 (0-11%)             2        0/30 (0-11%)             0
+start-loss                                    1/30 (1-17%)             3        0/30 (0-11%)             0
+gene addition (allele-agnostic)               30/30 (89-100%)          30       30/30 (89-100%)          30  (by construction; says nothing about delivery or efficacy)
+
+== SET B + ADV-619 non-LoF families (sensitivity; P16 not a DEE family, dropped): 45 families; second allele unstated in 2; class-only pair in 1
+modality class                                any-allele (lower)       any (upper) both-allele (lower)      both(upper)
+protein-directed, missense only               43/45 (85-99%)           43       25/45 (41-69%)           27
+protein-directed, missense or in-frame        43/45 (85-99%)           43       26/45 (43-71%)           28
+readthrough-reachable (nonsense only)         0/45 (0-8%)              2        0/45 (0-8%)              0
+NMD-modulating (nonsense or frameshift)       4/45 (4-21%)             6        0/45 (0-8%)              0
+RNA-level splice, canonical +-1/+-2           3/45 (2-18%)             5        0/45 (0-8%)              0
+RNA-level splice, non-canonical               2/45 (1-15%)             4        2/45 (1-15%)             2
+start-loss                                    1/45 (0-12%)             3        0/45 (0-8%)              0
+gene addition (allele-agnostic)               45/45 (92-100%)          45       45/45 (92-100%)          45  (by construction; says nothing about delivery or efficacy)
+
+== A + B resolved biallelic (72; descriptive, A and B differ in ascertainment): 72 families; second allele unstated in 2; class-only pair in 1
+modality class                                any-allele (lower)       any (upper) both-allele (lower)      both(upper)
+protein-directed, missense only               30/72 (31-53%)           30       15/72 (13-32%)           17
+protein-directed, missense or in-frame        37/72 (40-63%)           37       17/72 (15-35%)           19
+readthrough-reachable (nonsense only)         15/72 (13-32%)           17       7/72 (5-19%)             7
+NMD-modulating (nonsense or frameshift)       24/72 (24-45%)           26       10/72 (8-24%)            10
+RNA-level splice, canonical +-1/+-2           16/72 (14-33%)           18       9/72 (7-22%)             9
+RNA-level splice, non-canonical               0/72 (0-5%)              2        0/72 (0-5%)              0
+start-loss                                    1/72 (0-7%)              3        0/72 (0-5%)              0
+gene addition (allele-agnostic)               72/72 (95-100%)          72       72/72 (95-100%)          72  (by construction; says nothing about delivery or efficacy)
+
+== SET A alone (ADV-616, 42; for comparison): 42 families; second allele unstated in 0; class-only pair in 0
+modality class                                any-allele (lower)       any (upper) both-allele (lower)      both(upper)
+protein-directed, missense only               0/42 (0-8%)              0        0/42 (0-8%)              0
+protein-directed, missense or in-frame        7/42 (8-31%)             7        1/42 (0-12%)             1
+readthrough-reachable (nonsense only)         15/42 (23-51%)           15       7/42 (8-31%)             7
+NMD-modulating (nonsense or frameshift)       21/42 (36-64%)           21       10/42 (13-39%)           10
+RNA-level splice, canonical +-1/+-2           13/42 (19-46%)           13       9/42 (12-36%)            9
+RNA-level splice, non-canonical               0/42 (0-8%)              0        0/42 (0-8%)              0
+start-loss                                    0/42 (0-8%)              0        0/42 (0-8%)              0
+gene addition (allele-agnostic)               42/42 (92-100%)          42       42/42 (92-100%)          42  (by construction; says nothing about delivery or efficacy)
+
+N/M subgroup of set B (one null-like allele + one missense): 12 ['B01', 'B03', 'B05', 'B07', 'B12', 'B19', 'B22', 'B23', 'B24', 'B25', 'B27', 'B30']
+canonical splice + missense: ['B12', 'B25', 'B27']
+MIS/MIS (incl. homozygous): 15
+missense + in-frame deletion: ['B02']
+MIS/UNRES: ['B16', 'B18']
+families with >=1 splice-risk-annotated missense (annotation only; no RNA outcome measured): ['B05', 'B08', 'B09', 'B29'] 4/30 (5-30%)
+
+protein changes carried by more than one family of set B (families, not alleles): [('Gln230Pro', 8), ('Leu239Arg', 5), ('Glu17Lys', 3), ('Ser318Leu', 2), ('Gly137Glu', 2)]
+  (B09 lists three missense alleles for one family: its Gln230Pro membership is not resolved)
+
+== SET B: lineage-collapsed denominator 23 (from 30); lower/upper over the choice of representative per lineage
+modality class                                any (min-max)    both (min-max)  
+protein-directed, missense only               23-23/23       9-12/23
+protein-directed, missense or in-frame        23-23/23       10-13/23
+readthrough-reachable (nonsense only)         0-1/23       0-0/23
+NMD-modulating (nonsense or frameshift)       2-4/23       0-0/23
+RNA-level splice, canonical +-1/+-2           3-4/23       0-0/23
+RNA-level splice, non-canonical               0-1/23       0-0/23
+start-loss                                    1-2/23       0-0/23
+
+== SET B + ADV-619 non-LoF: lineage-collapsed denominator 33 (from 45); lower/upper over the choice of representative per lineage
+modality class                                any (min-max)    both (min-max)  
+protein-directed, missense only               31-31/33       14-17/33
+protein-directed, missense or in-frame        31-31/33       15-18/33
+readthrough-reachable (nonsense only)         0-1/33       0-0/33
+NMD-modulating (nonsense or frameshift)       3-5/33       0-0/33
+RNA-level splice, canonical +-1/+-2           3-4/33       0-0/33
+RNA-level splice, non-canonical               2-3/33       2-2/33
+start-loss                                    1-2/33       0-0/33
