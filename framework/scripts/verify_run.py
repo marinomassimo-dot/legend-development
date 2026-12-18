@@ -23,6 +23,11 @@ repository, SHA, command, supervisor and child identity as PID:START, box path, 
 `clone_state.txt`, any `--keep` artefacts, and `unsaved_changes.tar.gz` when the clone held changes that exist nowhere else. A FAIL keeps the same things: the log,
 the command and the SHA reproduce it; the clone is not kept.
 
+ORPHANS (2026-12-18, ADV-653). A run whose owner is gone (its supervisor and its command, recorded as PID:START, are not running) and that never reached a conclusion is concluded by the next
+`run` or `reap` of ANY session, not only of the one that made it, because the proof of ownership is the recorded process identity and not the session or the actor (HE47 H6 stands: a live owner's
+run, and a run KEPT for a stated reason, are never touched). That includes a supervisor killed while it was cloning (state STARTING, no command started, no log: concluded as interrupted during
+setup). `conclude` makes every removal check below itself. `legend-verify-keep`, the evidence, is never removed by any of this; only the box is.
+
 Removal checks (all must hold, else the directory is KEPT and the reason is written to the manifest and printed — never a failure of the run):
   * the box is a real directory directly inside the temp dir, owned by this user, named legend-verify-*, carrying this run's `.run_id`, and the same inode
     the manifest recorded; a symlink, a stranger or a look-alike is refused;
@@ -277,9 +282,16 @@ def conclude(run_dir: Path, task_record: Path | None = None) -> dict:
     if cl.get("state") == "REMOVED":
         return m
     reasons: list[str] = []
-    if m.get("state") == "RUNNING":
+    if m.get("state") in ("STARTING", "RUNNING"):
         if alive(m.get("supervisor")) or alive(m.get("child")):
             return {**m, "cleanup": {"state": "KEPT", "reasons": ["the run is still alive (supervisor or command)"]}}   # not written: the supervisor owns this manifest
+        if m["state"] == "STARTING":
+            # 2026-12-18 (ADV-653): a supervisor killed while it was cloning (the longest step, about 30 GB) left a manifest that said STARTING for ever, and `conclude` answered "not a finished run" to every
+            # later call. No command was started, so nothing was run in the clone and no log exists: the run is concluded as interrupted during setup, with a log that says so (the checks below need one).
+            m["setup_interrupted"] = True
+            m["verdict_lines"] = ["setup interrupted: the supervisor ended before the command was started"]
+            if not (run_dir / "run.log").is_file():
+                (run_dir / "run.log").write_text("setup interrupted: no command was started in this box\n", encoding="utf-8")
         m["state"], m["finished"] = "INTERRUPTED", now()
         m.setdefault("exit_code", None)
     elif m.get("state") not in ("CONCLUDED", "INTERRUPTED"):
@@ -301,7 +313,7 @@ def conclude(run_dir: Path, task_record: Path | None = None) -> dict:
             reasons.append("exit code not recorded")
         if not source.is_dir():
             reasons.append("source repository not found")
-        elif clone.is_dir():
+        elif clone.is_dir() and not m.get("setup_interrupted"):                  # a clone that was never handed to a command holds nothing of anyone's; the checks on the box itself still apply
             state = git(clone, "status", "--short", "--branch").stdout
             (run_dir / "clone_state.txt").write_text(f"HEAD {git(clone, 'rev-parse', 'HEAD').stdout.strip()}\n{state}", encoding="utf-8")
             u = unsaved(clone, source, m["sha"])
@@ -378,6 +390,8 @@ def cmd_run(a) -> int:
         print("verify_run: no command given after --", file=sys.stderr)
         return 2
     cleanup_previous(os.environ.get("CLAUDE_CODE_SESSION_ID", ""))            # an interrupted earlier run of this session is concluded first
+    for gone in cleanup_orphans():                                              # and so is any run whose owner process has died, of whichever session (2026-12-18, ADV-653)
+        print(f"ORPHAN {gone.get('run_id')} {gone.get('state')} -> clone {(gone.get('cleanup') or {}).get('state')}", flush=True)
     run_id = time.strftime("%Y%m%d-%H%M%S", time.gmtime()) + "-" + uuid.uuid4().hex[:8]
     run_dir = keep_root() / run_id
     run_dir.mkdir(parents=True)
@@ -448,7 +462,7 @@ def finish(run_dir: Path, m: dict, code: int) -> int:
 
 def cleanup_previous(session: str) -> list[dict]:
     """Conclude earlier runs of exactly this session that are finished or whose processes are gone. Others are never touched: two sessions may share an
-    ACTOR_ID, which names a role and not an owner (HE47 H6)."""
+    ACTOR_ID, which names a role and not an owner (HE47 H6). Runs of other sessions whose owner process is gone are `cleanup_orphans`."""
     done = []
     root = keep_root()
     if not root.is_dir() or not session:
@@ -458,6 +472,29 @@ def cleanup_previous(session: str) -> list[dict]:
         if not m or (m.get("cleanup") or {}).get("state") == "REMOVED" or m.get("session") != session:
             continue
         done.append(conclude(run_dir))
+    return done
+
+
+def orphaned(m: dict) -> bool:
+    """A run whose OWNER is gone: its supervisor and its command, both recorded as PID:START, are not running, and it never reached a conclusion (still STARTING or RUNNING, or finished without a `cleanup`).
+
+    2026-12-18 (ADV-653). The owner is a process and the proof is its recorded identity, not the session id and not the actor (HE47 H6: an actor names a role). A run that finished and was KEPT for a stated
+    reason is not an orphan: it has declared why it stays."""
+    if not m.get("run_id") or not m.get("supervisor") or (m.get("cleanup") or {}).get("state") in ("REMOVED", "KEPT"):
+        return False
+    pending = m.get("state") in ("STARTING", "RUNNING") or (m.get("state") in ("CONCLUDED", "INTERRUPTED") and not m.get("cleanup"))
+    return pending and not alive(m.get("supervisor")) and not alive(m.get("child"))
+
+
+def cleanup_orphans() -> list[dict]:
+    """Conclude every orphaned run, whichever session made it. `conclude` makes every removal check itself (a live process in the box, unique data, commits only the clone holds), so this removes
+    nothing a session could still be using."""
+    done = []
+    root = keep_root()
+    for run_dir in sorted(p for p in root.iterdir() if p.is_dir()) if root.is_dir() else []:
+        m = load(run_dir)
+        if m and orphaned(m):
+            done.append(conclude(run_dir))
     return done
 
 
@@ -479,6 +516,8 @@ def cmd_reap(a) -> int:
         print("verify_run: no session id in the environment; pass --session with the exact id of the owner", file=sys.stderr)
         return 2
     results = cleanup_previous(session)
+    seen = {m.get("run_id") for m in results}
+    results += [m for m in cleanup_orphans() if m.get("run_id") not in seen]       # a run whose owner process is gone, of any session
     for m in results:
         cl = m.get("cleanup", {})
         print(f"{m.get('run_id')} {m.get('state')} -> clone {cl.get('state')}" + ("; " + "; ".join(cl.get("reasons", [])) if cl.get("state") == "KEPT" else ""))

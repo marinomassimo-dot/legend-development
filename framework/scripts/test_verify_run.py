@@ -354,5 +354,103 @@ class Interruption(Base):
         self.assertEqual(self.boxes(), [])
 
 
+class Orphans(Base):
+    """2026-12-18 (ADV-653). Two abandoned verification clones (57.8 GB) filled the disk. The reaper was per session and a run killed while it was cloning stayed STARTING for ever. A run whose OWNER process
+    (supervisor and command, recorded as PID:START) is gone is concluded by the next `run` or `reap` of any session; one with a live owner, or kept for a stated reason, is never touched."""
+
+    def dead_identity(self) -> str:
+        gone = subprocess.Popen([PY, "-c", "pass"])
+        gone.wait()
+        return f"{gone.pid}:1"
+
+    def fabricate(self, state: str, supervisor: str, child: str = "", session: str = "session-A", cleanup: dict | None = None) -> tuple[Path, dict]:
+        """A run directory and a stamped box as a supervisor leaves them at `state`, with a partly made clone."""
+        run_id = time.strftime("%Y%m%d-%H%M%S", time.gmtime()) + "-" + os.urandom(4).hex()
+        run_dir = self.keep / run_id
+        run_dir.mkdir(parents=True)
+        box = vr.owned_scratch.make(vr.PREFIX)
+        (box / ".run_id").write_text(run_id + "\n")
+        if state == "STARTING":                                                             # killed while cloning: a directory with part of a clone in it
+            (box / "clone").mkdir()
+            (box / "clone" / "half-made.bin").write_bytes(b"x" * 2048)
+        else:                                                                              # a command was started: the clone is whole, checked out at the SHA
+            sh(box, "git", "clone", "-q", "--no-hardlinks", str(self.src), str(box / "clone"))
+            sh(box / "clone", "git", "checkout", "-q", self.sha)
+        m = {"run_id": run_id, "state": state, "label": "t", "session": session, "actor": "", "mandate": "", "source_repo": str(self.src), "sha": self.sha, "command": ["true"],
+             "supervisor": supervisor, "box": str(box), "box_inode": box.stat().st_ino, "created": vr.now(), "log": str(run_dir / "run.log"), "keep_globs": [], "max_archive_mb": 50,
+             "task_record": "", "host": os.uname().nodename}
+        if child:
+            m["child"] = child
+        if cleanup:
+            m["cleanup"] = cleanup
+        if state != "STARTING":
+            (run_dir / "run.log").write_text("partial output of a command that was killed\n")     # a command was started, so its log exists
+        vr.save(run_dir, m)
+        return run_dir, m
+
+    def reap_as(self, session: str) -> str:
+        os.environ["CLAUDE_CODE_SESSION_ID"] = session
+        out = io.StringIO()
+        with redirect_stdout(out), redirect_stderr(io.StringIO()):
+            vr.main(["reap"])
+        return out.getvalue()
+
+    def test_a_run_killed_while_its_clone_was_being_made_is_concluded_and_removed_by_another_session(self):
+        run_dir, m = self.fabricate("STARTING", self.dead_identity())
+        out = self.reap_as("session-B")
+        got = vr.load(run_dir)
+        self.assertEqual((got["state"], got["cleanup"]["state"]), ("INTERRUPTED", "REMOVED"), out)
+        self.assertTrue(got["setup_interrupted"])
+        self.assertFalse(Path(m["box"]).exists())
+        self.assertIn("setup interrupted", (run_dir / "run.log").read_text())             # the evidence says what happened
+
+    def test_a_run_whose_supervisor_and_command_were_killed_is_concluded_by_another_session(self):
+        run_dir, m = self.fabricate("RUNNING", self.dead_identity(), child=self.dead_identity())
+        self.reap_as("session-B")
+        got = vr.load(run_dir)
+        self.assertEqual((got["state"], got["cleanup"]["state"]), ("INTERRUPTED", "REMOVED"))
+        self.assertFalse(Path(m["box"]).exists())
+
+    def test_a_live_owner_is_never_touched_at_any_stage(self):
+        alive_me = vr.identity(os.getpid())                                                  # this test process is the supervisor
+        for state in ("STARTING", "RUNNING"):
+            run_dir, m = self.fabricate(state, alive_me)
+            self.reap_as("session-B")
+            self.assertTrue(Path(m["box"]).is_dir(), state)
+            self.assertEqual(vr.load(run_dir)["state"], state)
+        run_dir, m = self.fabricate("RUNNING", self.dead_identity(), child=alive_me)       # supervisor gone, the command still running
+        self.reap_as("session-B")
+        self.assertTrue(Path(m["box"]).is_dir())
+
+    def test_a_run_kept_for_a_stated_reason_is_not_an_orphan(self):
+        run_dir, m = self.fabricate("CONCLUDED", self.dead_identity(), cleanup={"state": "KEPT", "reasons": ["unique data under files/"]})
+        self.reap_as("session-B")
+        self.assertTrue(Path(m["box"]).is_dir())
+        self.assertEqual(vr.load(run_dir)["cleanup"]["state"], "KEPT")
+
+    def test_a_dead_owners_box_that_a_process_still_uses_is_kept(self):
+        run_dir, m = self.fabricate("RUNNING", self.dead_identity(), child=self.dead_identity())
+        holder = subprocess.Popen(["sleep", "30"], cwd=m["box"])
+        self.addCleanup(holder.wait)
+        self.addCleanup(holder.terminate)
+        time.sleep(0.2)
+        self.reap_as("session-B")
+        self.assertTrue(Path(m["box"]).is_dir())
+        self.assertIn("in use by process", " ".join(vr.load(run_dir)["cleanup"]["reasons"]))
+
+    def test_the_next_run_of_any_session_concludes_an_orphan_before_it_starts(self):
+        run_dir, m = self.fabricate("STARTING", self.dead_identity(), session="session-C")
+        os.environ["CLAUDE_CODE_SESSION_ID"] = "session-B"
+        rc, out = self.run_cmd("print('ok')")
+        self.assertEqual(rc, 0)
+        self.assertIn(f"ORPHAN {m['run_id']} INTERRUPTED -> clone REMOVED", out)
+        self.assertFalse(Path(m["box"]).exists())
+
+    def test_the_evidence_folder_is_never_removed_by_any_of_it(self):
+        run_dir, m = self.fabricate("STARTING", self.dead_identity())
+        self.reap_as("session-B")
+        self.assertTrue(run_dir.is_dir() and (run_dir / "manifest.json").is_file())          # the manifest and the log stay; only the box goes
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
