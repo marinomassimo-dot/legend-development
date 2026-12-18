@@ -1,5 +1,8 @@
 # `Q230P` REVIVAL — Johannsen 2018 (PMID 29808465) read at full-body depth
 
+> Host note, ADV 2026-12-18: the shorthand `PREREG` was written out as the file name it means, in 5 places, so that the section-reference check can verify these references instead of skipping them. Nothing else was changed, and the targets were read first: §4 ('The consequence, pre-stated so it cannot be retrofitted') and §5.3 ('What was obtained anyway') both exist in that file. Until 2026-12-18 the resolver matched the bare label to whatever file on disk shared its stem, which in one checkout was an untracked scratch file, so these references were skipped in CI and in every worktree and wrongly flagged in the root checkout (ADV-641).
+
+
 > **Discovery-space artefact.** `HYPOTHESIS ≠ CLAIM`. Nothing here is canonical; nothing is propagated.
 > **Not medical advice.** Reasons about a reference WWOX-DEE genotype class, not about any person.
 > **Public edition.** Bibliographic metadata retrieved from **PubMed**.
@@ -37,7 +40,7 @@ which is the only reason the zero was interrogated instead of quoted.
 
 ## 1 · THE FIVE PREREGISTERED PREDICTIONS, SCORED
 
-Scoring rule fixed ex ante in `PREREG` §4: `SUPPORTED` / `REFUTED` / `AMBIGUOUS` / `UNTESTED`,
+Scoring rule fixed ex ante in `PREREG_johannsen2018_methods_20260922.md` §4: `SUPPORTED` / `REFUTED` / `AMBIGUOUS` / `UNTESTED`,
 resolved **against each prediction's own stated falsifier**.
 
 | # | Prediction (persisted wording) | Falsifier (persisted wording) | Score |
@@ -108,7 +111,7 @@ inferred from the anti-goat secondary, stated by the paper). The epitope remains
 
 ### 1.2 · The pre-stated consequence fires
 
-`PREREG` §4, written before the source existed:
+`PREREG_johannsen2018_methods_20260922.md` §4, written before the source existed:
 
 > *"**If P1 ∧ P2 hold:** *protein not detected* **cannot discriminate H3 from H4** in this source.
 > The canonical `MOLECULAR FATE UNRESOLVED` is then not merely cautious but **exactly right**, and it
@@ -124,15 +127,15 @@ written.
 
 ## 2 · TWO INFERENCES THE PRE-REGISTRATION ITSELF MADE, NOW **REFUTED** BY THE SOURCE
 
-`PREREG` §5.3 graded two indexer-assigned MeSH terms as `NEW DETAIL` and drew consequences from
+`PREREG_johannsen2018_methods_20260922.md` §5.3 graded two indexer-assigned MeSH terms as `NEW DETAIL` and drew consequences from
 them. The full text refutes both. Recording this is the obligation §4's scoring rule creates.
 
-| MeSH term | What `PREREG` §5.3 inferred | What the paper shows | Verdict |
+| MeSH term | What `PREREG_johannsen2018_methods_20260922.md` §5.3 inferred | What the paper shows | Verdict |
 |---|---|---|---|
 | **`HEK293 Cells`** | *"implies a **heterologous expression arm** — a second, independent measurement of `Q230P` protein in a non-patient context … it may be where a residual band would be visible if one exists anywhere"* | Fig. 3c legend: *"Model cell lines for pancreatic (PaTu-8988t) and colon (SW620) cancer **as well as HEK293 were employed as positive controls for WWOX protein expression**."* | 🔴 **REFUTED.** HEK293 is a **positive control for endogenous wild-type WWOX**. There is **no transfection, no construct, no `Q230P` expressed in any heterologous cell**. The word `transfect` does not occur |
 | **`RNA Stability`** | *"implies transcript stability was assessed **as such**, not merely level — a finer measurement than 'qRT-PCR normal'"* | `stabilit*` = **0** in the full text. No actinomycin-D chase, no decay curve, no half-life | 🔴 **REFUTED.** The paper measured transcript **amount and length**. Nothing was measured about RNA **stability** |
 
-🎯 **The transferable rule, and it is sharper than the one `PREREG` §5.3 wrote for itself.** That
+🎯 **The transferable rule, and it is sharper than the one `PREREG_johannsen2018_methods_20260922.md` §5.3 wrote for itself.** That
 section correctly bounded MeSH as *"indexer-assigned … a pointer, not a datum."* The bound was right
 and the practice still went wrong: having written the caveat, it then reasoned **from** the pointer
 for two paragraphs and graded the result `NEW DETAIL`. 🔴 **A caveat attached to an inference does
