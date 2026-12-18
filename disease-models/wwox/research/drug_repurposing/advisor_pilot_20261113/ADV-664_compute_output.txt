@@ -1,0 +1,20 @@
+summary sha256 prefix: a02f67244c98
+(denominator) compound signatures 205034; CGS signatures 36720; matched random sets 1000
+  S1: reverse 18629 (9.09% of 205034), mimic 30786 (15.02%); x random 99th pct 14.1 / 24.5; above random max True / True; share of random sets below 1.0 / 1.0
+  S3: reverse 18376 (8.96% of 205034), mimic 31880 (15.55%); x random 99th pct 13.9 / 25.4; above random max True / True; share of random sets below 1.0 / 1.0
+  K1: reverse 22407 (10.93% of 205034), mimic 16739 (8.16%); x random 99th pct 16.9 / 13.3; above random max True / True; share of random sets below 1.0 / 1.0
+  K2: reverse 10619 (5.18% of 205034), mimic 9362 (4.57%); x random 99th pct 8.0 / 7.5; above random max True / True; share of random sets below 1.0 / 1.0
+  N1: reverse 594 (0.29% of 205034), mimic 355 (0.17%); x random 99th pct 0.4 / 0.3; above random max False / False; share of random sets below 0.931 / 0.779
+  N2: reverse 222 (0.11% of 205034), mimic 125 (0.06%); x random 99th pct 0.2 / 0.1; above random max False / False; share of random sets below 0.544 / 0.21
+  N3: reverse 353 (0.17% of 205034), mimic 269 (0.13%); x random 99th pct 0.3 / 0.2; above random max False / False; share of random sets below 0.785 / 0.644
+(a) S3 vs S1 0.9992
+(b) K1 -0.1014 K2 -0.1081 | random matched p5 0.0134 median 0.4815 p95 0.6762
+    N1 0.6283: inside p5-p95
+    N2 0.1938: inside p5-p95
+    N3 0.6899: above p95
+(c) R2 S1 0.4658 K1 0.4244 K2 0.1954 ; PC1 coef -1.981 ; n with covariates 204959
+(d) ten WWOX CGS rows: positive 8 negative 2 -> [('PC3', '96', -1.3), ('PC3', '144', -5.21)]
+    PC3 S1_zM 96h -1.3 144h -5.21 (same sign); K1_zM 96h -2.9 144h 4.13 (K1 changes sign)
+    S1_zM>=3: 4/10 against background 0.2492 of 36720 -> P(X>=4 of 10 | p=0.2492) = 0.22 (descriptive: the ten are not independent draws)
+    S1_zM>=2: 5/10 against background 0.361 -> P(X>=5) = 0.27
+funnel reverse survivors (C5): {'S1': 109, 'S3': 117, 'K1': 306, 'K2': 123} ; random matched median/max [0.0, 0]

@@ -1224,6 +1224,37 @@ class Proactive(ProactiveFixture):
         (self.repo / "ledger/tasks/orchestrator/ORCH-A.json").write_text(json.dumps(_record("ORCH-A", "OPEN", {"x": "kir2-heteromer-composition"})), encoding="utf-8")
         self.assertEqual(sa.register_assignments(self.campaign, "P2", text.replace("kir2-heteromer-composition", "kir2-heteromer-composition")), [])   # already named in a task record
 
+    def block(self, key: str) -> str:
+        fields = {name: f"value of {name}" for name in sa.ASSIGNMENT_FIELDS}
+        fields.update(key=key, recipient="Science")
+        return "### ASSIGNMENT 1\n" + "\n".join(f"{name}: {value}" for name, value in fields.items()) + "\n"
+
+    def test_a_key_that_only_a_hand_registered_brief_holds_is_still_a_duplicate(self) -> None:
+        """ADV-665: ADV-648 to ADV-663 were registered by writing the brief and recording SENT, with no DRAFTED row; a duplicate check that read the ledger alone reported a repeated key as new."""
+        (self.campaign / "assignments").mkdir(exist_ok=True)
+        (self.campaign / "assignments/ADV-900.md").write_text("# ADV-900 (host decision)\n\nRecipient: Science\n\nkey: a-key-only-the-brief-holds\nrecipient: Science\nquestion: q\n", encoding="utf-8")
+        sa._log_assignment(self.campaign, {"id": "ADV-900", "state": "SENT", "evidence": "x", "receipt": ["5361f893-5cdd-41aa-9bc3-0123456789ab"], "to": ["SCI"], "utc": "2026-12-18T10:00:00Z"})
+        self.assertEqual(sa.brief_keys(self.campaign), {"a-key-only-the-brief-holds": "ADV-900"})
+        self.assertEqual(sa.register_assignments(self.campaign, "P1", self.block("a-key-only-the-brief-holds")), [])
+        duplicate = [e for e in sa._events(self.campaign) if e["state"] == "DUPLICATE"][-1]
+        self.assertIn("in the brief ADV-900", duplicate["why"])
+        made = sa.register_assignments(self.campaign, "P1", self.block("a-different-key"))                     # a new key is still registered
+        self.assertEqual([m["key"] for m in made], ["a-different-key"])
+
+    def test_the_registration_report_names_the_hand_registered_ones_and_says_what_a_sent_row_never_carries(self) -> None:
+        (self.campaign / "assignments").mkdir(exist_ok=True)
+        (self.campaign / "assignments/ADV-900.md").write_text("# ADV-900\n\nkey: by-hand\nrecipient: Science\n", encoding="utf-8")
+        sa._log_assignment(self.campaign, {"id": "ADV-900", "state": "SENT", "evidence": "x", "receipt": ["5361f893-5cdd-41aa-9bc3-0123456789ab"], "to": ["SCI"], "utc": "2026-12-18T10:00:00Z"})
+        sa.register_assignments(self.campaign, "P1", self.block("by-assign"))
+        out = "\n".join(sa.registration_report(self.campaign))
+        self.assertIn("2 brief(s); 1 with a DRAFTED row", out)
+        self.assertIn("1 registered by hand", out)
+        self.assertIn("registered by hand: ADV-900", out)
+        self.assertIn("0 DRAFTED row(s) with an empty key or recipient", out)
+        self.assertIn("1 of 1 SENT/TAKEN/EXECUTED row(s) carry no key or recipient: by design", out)
+        empty = self.tmp / "empty-campaign"; empty.mkdir()
+        self.assertIn("NOTHING EXAMINED", "\n".join(sa.registration_report(empty)))                         # an empty campaign does not read as clean
+
     def test_the_evidence_levels_of_an_assignment_stay_apart(self) -> None:
         os.environ["FAKE_MODE"] = "assign"; sa.evaluate(self.campaign)
         self.assertEqual(sa.assignment_states(self.campaign)["ADV-001"]["highest"], "DRAFTED")           # saved is not sent
