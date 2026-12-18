@@ -82,3 +82,18 @@ and the ladder already exists for exactly this.
 2. **The skill is the paused seat's surface.** Nothing here is applied. ADV offered to write the
    pre-registrations for items 1 and 2, which are the half that decides whether the rest is worth
    anything; that offer waits for the operator's word and is not pre-empted.
+
+---
+
+## Precision added 2026-12-18T22:55Z, after the Orchestrator's reading of ADV-664
+
+**Item 1 rests on the repeat test and on nothing else.** Its evidence is **170/362 = 47.0 % and
+115/362 = 31.8 % sign disagreement between exact-repeat pairs** — same identifier, same context, dose,
+time and programme — in the larger library.
+
+**It does not rest, and must not be made to rest, on the level-5 redundancy figure.** `S3` is `S1` with
+the declared composition-marker genes removed, a sensitivity variant of one query set; its 0.9992 says
+that removal changes nothing, **not** that two of the engine's three programmes measure one thing. The
+level-5 run never scored those three programmes, so **no redundancy figure for them exists**, and the
+0.4658 variance share is a different instrument, library and unit from the repeat rate. Fusing the two
+is what made ADV-664 ask for a verdict its sources could not give.
