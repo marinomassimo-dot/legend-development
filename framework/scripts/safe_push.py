@@ -113,6 +113,12 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    import owned_scratch  # noqa: E402  (2026-12-18, ADV-651: a clone folder that carries its owner's PID:START can be reaped by the next run when this process is killed)
+except ImportError:      # a checkout that carries this file without its sibling (a test fixture): the folders are then plain temporary folders, as before
+    owned_scratch = None
+
 # Read once, when the process loads its own code: step 16 compares the file with this after a merge.
 LOADED_SELF = Path(__file__).read_bytes()
 
@@ -379,6 +385,25 @@ def held_card_sentences(base: str, sha: str) -> str:
             "Nothing was gated or pushed.")
 
 SUITE_CLONE_PREFIX = "legend-landing-suites-"
+BASE_CLONE_PREFIX = "legend-landing-base-"
+
+
+def scratch_box(prefix: str) -> Path:
+    """A new temporary folder stamped with this process's PID:START when `owned_scratch` is at hand."""
+    return owned_scratch.make(prefix) if owned_scratch else Path(tempfile.mkdtemp(prefix=prefix))
+
+
+def reap_stale_clones() -> None:
+    """2026-12-18 (ADV-651): the `finally` of a clone runs only when this process ends by itself, by an exception or by SIGTERM (handled below); a landing killed outright (SIGKILL, a reaped gate, a
+    crash) left its clone behind (a 587 MB `legend-landing-suites-*` from 2026-12-17 was still there). Every clone folder is stamped with its creator's PID:START (`owned_scratch`), so the next run removes
+    the folders of dead owners before it makes its own; the folder of a LIVE publisher is never touched, and one with no owner file (older than this stamp) is not judged here. A failure to clean up never
+    stops a landing."""
+    for prefix in (SUITE_CLONE_PREFIX, BASE_CLONE_PREFIX) if owned_scratch else ():
+        try:
+            for box in owned_scratch.reap(prefix):
+                print(f"LANDING CLONES: removed {box}, left by a landing that ended without cleaning up", flush=True)
+        except Exception as exc:  # noqa: BLE001 - cleaning up must never block a landing
+            print(f"LANDING CLONES: could not reap {prefix}*: {type(exc).__name__}: {str(exc)[:120]}", flush=True)
 _CHILDREN: list[subprocess.Popen] = []      # the processes of the checks that run beside the suites, so that a refusal or a signal leaves none of them running
 _STOPPING = threading.Event()
 
@@ -431,7 +456,7 @@ def suite_clone(sha: str, remote: str):
     holder, clone, why = None, None, ""
     try:
         try:
-            holder = Path(tempfile.mkdtemp(prefix=SUITE_CLONE_PREFIX))
+            holder = scratch_box(SUITE_CLONE_PREFIX)
             target = holder / "repo"
             steps = [("git", "clone", "-q", "--shared", "--no-checkout", str(ROOT), str(target))]
             if (ROOT / "files").exists():
@@ -510,7 +535,7 @@ def _run_suite(entry: str, cwd: Path, yield_now=None, again: bool = False) -> tu
 def _red_at_base(base: str, reds: dict[str, set[str]]) -> dict[str, set[str]]:
     """The failing test lines of each of `reds` at `base`, in a throwaway shared clone. An empty set: the suite passes there, does not exist there, or could not be run there, so the push's red is its own."""
     found = {entry: set() for entry in reds}
-    holder = Path(tempfile.mkdtemp(prefix="legend-landing-base-"))
+    holder = scratch_box(BASE_CLONE_PREFIX)
     try:
         clone = holder / "base"
         ready = run("git", "clone", "-q", "--shared", "--no-checkout", str(ROOT), str(clone)).returncode == 0
@@ -781,6 +806,7 @@ def main(argv: list[str]) -> int:
         print(__doc__)
         return 0
     args, expect, serialize, lock_timeout = list(argv[1:]), None, False, None
+    reap_stale_clones()
     if "--serialize" in args:
         serialize = True
         args.remove("--serialize")

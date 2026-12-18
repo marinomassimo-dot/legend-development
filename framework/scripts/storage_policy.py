@@ -17,7 +17,9 @@ scratch and 22 GB of one re-downloadable public dataset. The policy is
 It deletes ONLY class D (scratch): `/tmp/legend-*`, `/tmp/tmp*`, `<jobs>/<id>/tmp` for finished
 jobs, and `files/legend-*.XXXXXX` audit folders. Every target is resolved and must sit directly
 under an allowed root; anything with an open file handle, a process working directory inside it,
-the current job's own directory, or a modification time inside the TTL is skipped. It never
+the current job's own directory, or any file or folder inside it written within the TTL (the newest
+entry inside, not the folder's own date) or a folder stamped by `owned_scratch` whose owner is still
+alive is skipped; `/tmp/legend-verify-keep` (the evidence of verification runs) is never scratch. It never
 touches `files/` evidence, datasets, worktrees, transcripts or anything of another actor.
 """
 
@@ -32,6 +34,9 @@ import sys
 import time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import owned_scratch  # noqa: E402
+
 THRESHOLDS_GB = (("critical", 15), ("preventive", 30), ("attention", 50))
 HOME = Path.home()
 JOBS = HOME / ".claude" / "jobs"
@@ -39,6 +44,7 @@ PROJECTS = HOME / ".claude" / "projects"
 TMP = Path("/tmp")
 SCRATCH_TMP = re.compile(r"^(legend-.*|tmp[0-9A-Za-z_]+|it\d+_.*|headcopy)$")
 FILES_AUDIT = re.compile(r"^legend-.+\.[A-Za-z0-9]{6}$")
+KEPT_EVIDENCE = {"legend-verify-keep"}      # `verify_run.py` keeps the manifests and logs of its runs here, outside the clones, on purpose: it is evidence, never scratch by name or age
 
 
 def repo_root() -> Path:
@@ -86,13 +92,17 @@ def gb(n: int) -> str:
 
 
 def open_paths() -> set[str]:
-    """Resolved paths held open or used as a working directory by any process."""
+    """Resolved paths held by any process: its working directory, its executable, an open file, a mapped file.
+
+    2026-12-18 (ADV-651): the same four things `verify_run.py` checks before it removes a box. A process that runs an interpreter out of a clone, or maps a library from it, holds the clone without a
+    file handle or a working directory in it."""
     held: set[str] = set()
     for p in Path("/proc").glob("[0-9]*"):
-        try:
-            held.add(os.readlink(p / "cwd"))
-        except OSError:
-            pass
+        for link in ("cwd", "exe"):
+            try:
+                held.add(os.readlink(p / link))
+            except OSError:
+                pass
         try:
             for fd in (p / "fd").iterdir():
                 try:
@@ -100,6 +110,13 @@ def open_paths() -> set[str]:
                 except OSError:
                     pass
         except OSError:
+            pass
+        try:
+            for line in (p / "maps").read_text(errors="replace").splitlines():
+                path = line.split(None, 5)[5] if line.count(" ") >= 5 else ""
+                if path.startswith("/"):
+                    held.add(path)
+        except (OSError, IndexError):
             pass
     return held
 
@@ -109,12 +126,38 @@ def in_use(target: Path, held: set[str]) -> bool:
     return any(h == t or h.startswith(t + os.sep) for h in held)
 
 
+def touched_since(path: Path, cutoff: float) -> bool:
+    """True when the folder or anything inside it was written after `cutoff` (stops at the first such entry, so a live folder answers at once).
+
+    2026-12-18 (ADV-651): the age of a folder was the modification time of the FOLDER, which moves only when an entry is added or removed directly in it. A clone that a battery had been writing into
+    for hours looked three days old, and files inside it were minutes old. The newest thing inside is the age."""
+    try:
+        if path.stat().st_mtime >= cutoff:
+            return True
+    except OSError:
+        return False
+    for root, dirs, files in os.walk(path, followlinks=False):
+        for name in files + dirs:
+            try:
+                if os.lstat(os.path.join(root, name)).st_mtime >= cutoff:
+                    return True
+            except OSError:
+                pass
+    return False
+
+
+def owner_is_alive(path: Path) -> bool:
+    """A folder stamped by `owned_scratch` (a verification clone, a landing clone, a candidate tree) whose recorded creator, `PID:START`, is still the live process: not scratch yet, whatever its age
+    and whether or not that process holds a file in it at this moment (a supervisor between two steps holds nothing)."""
+    return (path / owned_scratch.OWNER).is_file() and owned_scratch.owner_alive(path)
+
+
 def candidates(ttl_days: float, own_job: str | None) -> list[tuple[Path, str]]:
     cutoff = time.time() - ttl_days * 86400
     out: list[tuple[Path, str]] = []
     if TMP.is_dir():
         for e in TMP.iterdir():
-            if SCRATCH_TMP.match(e.name) and e.is_dir() and not e.is_symlink():
+            if SCRATCH_TMP.match(e.name) and e.name not in KEPT_EVIDENCE and e.is_dir() and not e.is_symlink():
                 out.append((e, "/tmp scratch"))
     if JOBS.is_dir():
         for j in JOBS.iterdir():
@@ -131,7 +174,7 @@ def candidates(ttl_days: float, own_job: str | None) -> list[tuple[Path, str]]:
     keep = []
     for p, kind in out:
         try:
-            if p.stat().st_mtime < cutoff:
+            if not touched_since(p, cutoff) and not owner_is_alive(p):
                 keep.append((p, kind))
         except OSError:
             pass
