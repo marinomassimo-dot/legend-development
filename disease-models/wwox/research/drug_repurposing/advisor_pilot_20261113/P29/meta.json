@@ -1,0 +1,354 @@
+{
+  "capture": {
+    "assessment_sha256": "abc32a08c0b5691e2a345f34fdbd16827ccef4d743499a398ebd8b041504fbed",
+    "method": "runtime result event of the headless stream (stream-json), saved verbatim",
+    "published": "assessment.md and this file only; the raw stream and the session transcript stay local",
+    "raw_stream": "/tmp/legend-advisor-raw/advisor_pilot_20261113-P29/stream.jsonl",
+    "raw_stream_sha256": "575bb7c6d0a688b2f554231378665845e7e245cc9dbfdd1f47df031713a9c3f5",
+    "source_session_id": "e57951f0-f963-4177-96f9-b516a5f6ec19",
+    "transcribed_by_caller": false,
+    "transcript_cross_check": true
+  },
+  "context": {
+    "brief_chars": 527445
+  },
+  "deliveries": [],
+  "ended_utc": "2026-12-18T18:29:30Z",
+  "label": "P29",
+  "profile": {
+    "agent": "legend-strategic-advisor",
+    "denied": [
+      "Bash",
+      "Write",
+      "Edit",
+      "NotebookEdit",
+      "Agent",
+      "Task",
+      "WebSearch",
+      "SendMessage",
+      "Skill",
+      "Read(**/advisor_sealed/**)"
+    ],
+    "effort_asked": "high",
+    "model_asked": "opus",
+    "permission_mode": "dontAsk",
+    "restricted": false,
+    "tools_flag": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ]
+  },
+  "runtime_readback": {
+    "census": {
+      "changed_mid_run": false,
+      "efforts": {
+        "high": 12
+      },
+      "first_turn_context": 250877,
+      "models": {
+        "claude-opus-5": 12
+      },
+      "peak_context": 336208,
+      "totals": {
+        "cache_creation": 336577,
+        "cache_read": 3185041,
+        "output": 36761
+      },
+      "turns": 12
+    },
+    "final_turn_model": "claude-opus-5",
+    "init_mcp_servers": [],
+    "init_model": "claude-opus-5-5",
+    "init_permission_mode": "dontAsk",
+    "init_tools": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ],
+    "model_usage": {
+      "claude-opus-5": {
+        "cacheCreationEphemeral1hInputTokens": 336577,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 336577,
+        "cacheReadInputTokens": 3185041,
+        "canonicalModel": "claude-opus-5",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 5.877435500000001,
+        "inputTokens": 24,
+        "maxOutputTokens": 64000,
+        "outputTokens": 36761,
+        "provider": "firstParty",
+        "thinkingTokens": 20701,
+        "webSearchRequests": 0
+      },
+      "claude-opus-5-5": {
+        "cacheCreationEphemeral1hInputTokens": 250874,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 250874,
+        "cacheReadInputTokens": 250874,
+        "canonicalModel": "claude-opus-5-5",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 2.0571827999999996,
+        "inputTokens": 4,
+        "maxOutputTokens": 128000,
+        "outputTokens": 0,
+        "provider": "firstParty",
+        "thinkingTokens": 0,
+        "webSearchRequests": 0
+      }
+    },
+    "num_turns": 22,
+    "refusal_fallbacks": [
+      {
+        "apiRefusalCategory": null,
+        "direction": "retry",
+        "fallbackModel": null,
+        "originalModel": null,
+        "scope": "session",
+        "trigger": "refusal"
+      }
+    ],
+    "total_cost_usd": 7.934618299999999,
+    "turn_models": {
+      "claude-opus-5": 12
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 587451,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 587451,
+      "cache_read_input_tokens": 3185041,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 26,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 3213,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 3213,
+          "cache_read_input_tokens": 332993,
+          "input_tokens": 2,
+          "output_tokens": 15543,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 36761,
+      "output_tokens_details": {
+        "thinking_tokens": 20701
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "snapshot_note": "see the brief for the dispatch snapshot",
+  "stage": "P",
+  "started_utc": "2026-12-18T18:20:03Z",
+  "tool_calls": [
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P28/assessment.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\tI have what I need. Writing the assessment.\n2\t\n3\t# ADV Stage P assessment \u2014 2026-12-18T11:17Z\n4\t\n5\t## 1 \u00b7 Principal decision\n6\t\n7\tWhat should the laboratory d"
+    },
+    {
+      "input": {
+        "command": "cd /home/desktop/legend-development && git log --oneline -25",
+        "description": "Recent commits on main"
+      },
+      "is_error": true,
+      "name": "Bash",
+      "result_head": "<tool_use_error>Error: No such tool available: Bash. Bash is disabled for this session, in subagents as well as here.</tool_use_error>"
+    },
+    {
+      "input": {
+        "-n": true,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/research_portfolio.tsv",
+        "pattern": "^RP-064\\t|^RP-071\\t|^RP-069\\t|^RP-070\\t"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "65:[Omitted long matching line]\n70:[Omitted long matching line]\n71:[Omitted long matching line]\n72:[Omitted long matching line]"
+    },
+    {
+      "input": {
+        "pattern": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-6[2-9]*"
+      },
+      "is_error": false,
+      "name": "Glob",
+      "result_head": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-620_families_survivor.tsv\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_2"
+    },
+    {
+      "input": {
+        "head_limit": 20,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox",
+        "pattern": "ADV-631|splice-allele share|splice_allele|splice allele share"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 20 files limit: 20\ndisease-models/wwox/research/drug_repurposing/research_portfolio.tsv\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_202611"
+    },
+    {
+      "input": {
+        "pattern": "disease-models/wwox/research/drug_repurposing/**/*20261218*"
+      },
+      "is_error": false,
+      "name": "Glob",
+      "result_head": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/toledano_uga_uag_20261218/NOTE_TOLEDANO_UGA_UAG_PAIRS_20261218.md\ndisease-models/wwox/resea"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261218T175602Z-h5kolxzl.md",
+        "limit": 120
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# MEETING \u2014 2026-12-18T17:56:02Z\n2\t\n3\tStarted UTC: 2026-12-18T17:56:02Z\n4\tSnapshot SHA: da77f3353266e6297e4a66bdf14e1e00d87a9f18\n5\tCoordination: ADV (directio"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/DELIVERED_RECONCILIATION_20261218.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# Stale DRAFTED assignments reconciled against delivered work (ADV, 2026-12-18)\n2\t\n3\tThe rotation tool lists assignments that are open in another strand from "
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-631.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# ADV-631 (assessment P28, campaign advisor_pilot_20261113)\n2\t\n3\tRecipient: Science\n4\t\n5\tkey: splice-allele-share-of-reachable-ptc-levers\n6\trecipient: Science"
+    },
+    {
+      "input": {
+        "-C": 4,
+        "head_limit": 60,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113",
+        "pattern": "closed to new windows|science seat is closed|first-response stop"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-627_result.md-89-2. **Does any part of our own method invite stops an equally honest me"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-617_result.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# ADV-617 \u2014 Splice alleles among WWOX biallelic loss-of-function families: transcript consequence and rescue routes\n2\t\n3\t**Window:** SCI, bounded, started by "
+    },
+    {
+      "input": {
+        "head_limit": 25,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox",
+        "pattern": "SpliceAI|MaxEntScan|NNSplice|BDGP"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 25 files limit: 25\ndisease-models/wwox/research/drug_repurposing/research_portfolio.tsv\ndisease-models/wwox/research/therapeutic_hypotheses_ledger_current"
+    },
+    {
+      "input": {
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/analysis",
+        "pattern": "606-1G>A|1057-2A>G"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 29 files\ndisease-models/wwox/analysis/mechanism_intervention_map.md\ndisease-models/wwox/analysis/wwox_nmd_assay_census_20260922.md\ndisease-models/wwox/ana"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/analysis/exon9_cryptic_acceptor_test_20260922.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# Adversarial test of the exon-9 cryptic-acceptor adjudication \u2014 `c.1057-2A>G`\n2\t\n3\t**Date:** 2026-09-22 \u00b7 **Actor:** Scientist I \u00b7 **Mode:** adversarial veri"
+    },
+    {
+      "input": {
+        "-C": 2,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/tx001_experiment_decision_packet_20260921.md",
+        "pattern": "exon 10|exon 8\u219210|\\+8 nt|\\+8-nt|superseded|SUPERSEDED"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "35-### B.3 The junction and the amplicons\n36-- **The affected junction** is the intron 8 / exon 9 acceptor. The public worked-example allele of this class is `c"
+    },
+    {
+      "input": {
+        "head_limit": 20,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox",
+        "pattern": "tx001_experiment_decision_packet"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 12 files\ndisease-models/wwox/analysis/wwox_nmd_assay_census_20260922.md\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-617_resul"
+    },
+    {
+      "input": {
+        "pattern": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-61[5-9]*"
+      },
+      "is_error": false,
+      "name": "Glob",
+      "result_head": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-616_families.tsv\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/A"
+    },
+    {
+      "input": {
+        "-C": 2,
+        "head_limit": 40,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-616_result.md",
+        "pattern": "both alleles|allele pair|homozygous|zygosity"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "13-- *Biallelic LoF family:* an independent family whose affected member(s) carry two WWOX alleles each of which is nonsense, frameshift, canonical \u00b11/\u00b12 splice"
+    },
+    {
+      "input": {
+        "head_limit": 15,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/analysis",
+        "pattern": "missense famil|N/M|set B|30 famil|biallelic missense"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 9 files\ndisease-models/wwox/analysis/data/pathograph_export.jsonl\ndisease-models/wwox/analysis/lodz_node_discriminator_20260921.md\ndisease-models/wwox/ana"
+    },
+    {
+      "input": {
+        "-n": true,
+        "head_limit": 25,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/analysis/variant_triage_rescuability.md",
+        "pattern": "missense|rescuab"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "18:## Worked example 1 \u2014 a folding-defective missense \u2192 chaperone lever\n28:*(The two worked examples illustrate the two arms of the triage \u2014 chaperone-amenable "
+    }
+  ]
+}
