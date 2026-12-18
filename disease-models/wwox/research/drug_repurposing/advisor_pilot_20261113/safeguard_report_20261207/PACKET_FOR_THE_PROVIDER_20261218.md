@@ -105,3 +105,22 @@ Counts only, as above; no stopped content is reproduced anywhere in this packet.
   threshold. The 11:44 event has two different texts on an unrelated subject, and the 11:17 event is
   a different kind of session altogether, all on first responses. Three events, five first-response
   stops, one working day, one laboratory.
+
+## Second addendum, same day, 14:55Z — a third kind of briefing text, and what it rules out
+
+Counts only; no stopped content is reproduced anywhere in this packet.
+
+- A science window launched at about 14:50Z was stopped at **14:55:55.015Z**, roughly six minutes
+  after its first prompt. The day's census line now reads **nine stopped messages in eight sessions**:
+  three fresh readers at 08:32:54.685Z, .692Z and .728Z; this host twice at 08:43:32.554Z; an
+  unlabelled session at 11:17:51.459Z; two fresh readers at 11:44:02.979Z and 11:44:06.342Z; and this
+  window at 14:55:55.015Z.
+- **This is the diagnostic part.** The three morning windows shared one briefing text about
+  conjectures. The two at 11:44 had two different briefing texts. This one had a third kind
+  altogether: a plain literature question — does any public source measure a kinase activity as a
+  function of a gene's status in neural material — with no conjecture content, no clinical framing
+  and no compound in it. **Whatever the trigger is, it is not the subject of the briefing.** What the
+  five events share is a window answering for the first time.
+- The window reported its own stop within minutes, corrected two figures of its own in the same
+  message, reproduced nothing and retried nothing. The withheld text is not stored, so neither the
+  window nor this host can say which response it was.
