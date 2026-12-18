@@ -1324,7 +1324,8 @@ def _agents() -> list[dict[str, Any]] | None:
 
 def unpublished_main(now: dt.datetime) -> dict[str, Any]:
     """HE62: commits that local `main` holds and the remote's `main` does not, with the age of the oldest. A peer waiting for 'the landing on development/main' cannot see that the awaited event exists on the root checkout's local
-    main (measured 2026-11-15: about 100 minutes). Offline: it compares with the last fetched remote ref and says how old that fetch is, never fetches."""
+    main (measured 2026-11-15: about 100 minutes). Offline: it compares with the last fetched remote ref and says how old that fetch is, never fetches. ADV-658: the count is of COMMITS; `tree_identical`, `files_differ`, `non_merge_commits`
+    and `summary` say whether any CONTENT differs, so a refresh made of merge commits does not read as work at risk."""
     for ref in ("development/main", "origin/main"):
         if _git("rev-parse", "--verify", "-q", ref):
             break
@@ -1332,7 +1333,16 @@ def unpublished_main(now: dt.datetime) -> dict[str, Any]:
         return {"available": False, "reason": "no remote main ref known offline"}
     stamps = [t for t in _git("log", f"{ref}..main", "--format=%ct").split() if t.isdigit()]
     fetch = Path(_git("rev-parse", "--path-format=absolute", "--git-common-dir") or ".") / "FETCH_HEAD"
+    # ADV-658 (2026-12-18, principle 3a): a COUNT of commits is not what a reader asks ("is any work at risk?"). Four content-free merge commits read as four commits at risk for 48 minutes while the root's tree was
+    # byte-identical to the remote's. So the field also says what it examined: whether the two TREES are equal, how many files differ, and how many of the commits are not merges.
+    same_tree = bool(_git("rev-parse", "--verify", "-q", f"{ref}^{{tree}}")) and _git("rev-parse", f"{ref}^{{tree}}") == _git("rev-parse", "main^{tree}")
+    files = 0 if same_tree else len([f for f in _git("diff", "--name-only", ref, "main").split("\n") if f])
+    behind = len([t for t in _git("rev-list", f"main..{ref}").split() if t])
+    real = len([t for t in _git("rev-list", "--no-merges", f"{ref}..main").split() if t])
+    summary = (f"{files} file(s) differ across {len(stamps)} commit(s)" + ("; merge bookkeeping only, nothing unpublished" if same_tree and stamps else "")
+               + (f"; the remote also holds {behind} commit(s) main lacks, so the file figure mixes both directions" if behind and not same_tree else ""))
     return {"available": True, "against": ref, "commits": len(stamps), "oldest_min": round((now.timestamp() - min(int(t) for t in stamps)) / 60) if stamps else None,
+            "tree_identical": same_tree, "files_differ": files, "non_merge_commits": real, "remote_ahead_commits": behind, "summary": summary,
             "ref_checked_min_ago": round((now.timestamp() - fetch.stat().st_mtime) / 60) if fetch.exists() else None}
 
 

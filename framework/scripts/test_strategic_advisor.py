@@ -2008,6 +2008,39 @@ class ValueContinuity(Continuous):
         finally:
             sa.ROOT = saved
 
+    def test_commits_without_content_are_not_work_at_risk(self) -> None:
+        """ADV-658: four merge-bookkeeping commits on a tree identical to the remote's read as 'commits 4, oldest 48 min'; the field now says no file differs, and still says so when the commits are real."""
+        remote, clone, other = self.tmp / "remote.git", self.tmp / "clone", self.tmp / "other"
+        run = lambda *a, cwd=clone: subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True, text=True)
+        subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(remote)], check=True)
+        for d in (clone, other):
+            subprocess.run(["git", "clone", "-q", str(remote), str(d)], check=True, capture_output=True)
+            run("config", "user.email", "t" + chr(64) + "example.invalid", cwd=d); run("config", "user.name", "t", cwd=d)
+        run("remote", "rename", "origin", "development")
+        (clone / "a").write_text("a", encoding="utf-8"); run("add", "a"); run("commit", "-q", "-m", "a"); run("push", "-q", "development", "main"); run("fetch", "-q", "development")
+        run("commit", "-q", "--allow-empty", "-m", "bookkeeping one"); run("commit", "-q", "--allow-empty", "-m", "bookkeeping two")
+        run("checkout", "-q", "-b", "side"); run("commit", "-q", "--allow-empty", "-m", "side"); run("checkout", "-q", "main"); run("merge", "-q", "--no-ff", "-m", "merge side", "side")
+        saved, now = sa.ROOT, dt.datetime.now(dt.timezone.utc)
+        sa.ROOT = clone
+        try:
+            got = sa.unpublished_main(now)
+            self.assertEqual((got["commits"], got["tree_identical"], got["files_differ"]), (4, True, 0))          # four commits, no content
+            self.assertEqual(got["non_merge_commits"], 3)                                                        # the count of real commits is not the count of files
+            self.assertIn("0 file(s) differ across 4 commit(s)", got["summary"]); self.assertIn("nothing unpublished", got["summary"])
+            (clone / "b").write_text("b", encoding="utf-8"); run("add", "b"); run("commit", "-q", "-m", "real work")
+            got = sa.unpublished_main(now)
+            self.assertEqual((got["tree_identical"], got["files_differ"]), (False, 1))
+            self.assertNotIn("nothing unpublished", got["summary"])
+            run("reset", "-q", "--hard", "HEAD~1")                                                              # back to the bookkeeping-only state
+            run("pull", "-q", "origin", "main", cwd=other)                                                      # the second clone was made before the first push
+            (other / "c").write_text("c", encoding="utf-8"); run("add", "c", cwd=other); run("commit", "-q", "-m", "c", cwd=other)
+            run("push", "-q", "origin", "main", cwd=other); run("fetch", "-q", "development")                   # the remote now holds a commit main lacks
+            got = sa.unpublished_main(now)
+            self.assertEqual((got["tree_identical"], got["remote_ahead_commits"]), (False, 1))
+            self.assertIn("mixes both directions", got["summary"])                                              # the file figure is not read as unpublished work
+        finally:
+            sa.ROOT = saved
+
     def test_the_tick_carries_the_activity_block(self) -> None:
         sa.session_activity_saved = sa.session_activity
         sa.session_activity = lambda now, agents=None, recipients=None: {"available": True, "idle_share": "0/0", "idle_over_half": False, "main_quiet_min": 5}
