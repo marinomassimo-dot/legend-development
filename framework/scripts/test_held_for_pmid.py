@@ -76,6 +76,15 @@ class Held(unittest.TestCase):
         self.assertIn("Western blot of the variant lysates", out)
         self.assertIn("incomplete by nature", out)
 
+    def test_a_reviewer_report_tag_with_no_text_is_a_stub_and_one_with_text_is_not(self) -> None:
+        stub = XML.format(pmid="111", tail="").replace("</article>", '<sub-article id="r1" article-type="reviewer-report"><title-group><article-title>Reviewer Report</article-title></title-group></sub-article></article>')
+        full = XML.format(pmid="112", tail="").replace("</article>", '<sub-article id="r1" article-type="reviewer-report"><body><p>' + "A real review sentence. " * 30 + "</p></body></sub-article></article>")
+        self.put("fulltext/PMID111_a.xml", stub); self.put("fulltext/PMID112_a.xml", full)
+        out = self.cli("--pmid", "111")
+        self.assertIn("holds 15 character(s): STUB", out)
+        self.assertIn("NO review text is held", out)
+        self.assertIn("review text present", self.cli("--pmid", "112"))
+
     def test_a_pmid_that_is_not_digits_is_refused(self) -> None:
         self.assertEqual(h.main(["--pmid", "12ab", "--files", str(self.root)]), 2)
 
