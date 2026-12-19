@@ -1,0 +1,14 @@
+(1) P(X >= 12 of 13) if the baseline fraction drug-resistant is p0
+  p0 = 0.5  ->  0.0017
+  p0 = 0.6  ->  0.0126
+  p0 = 0.7  ->  0.0637
+  p0 = 0.8  ->  0.2336
+  p0 = 0.9  ->  0.6213
+
+(2) children per arm, two-sided alpha 0.05, power 0.80 (assumed response proportions in the two arms; per-arm n includes no allowance for strata or loss)
+  0.40 vs 0.15 -> 47 per arm
+  0.50 vs 0.25 -> 55 per arm
+  0.30 vs 0.15 -> 118 per arm
+  0.25 vs 0.15 -> 248 per arm
+
+not computed: if each of three seizure-type strata were analysed on its own, each would need its own n; a pooled adjusted analysis needs fewer and depends on how the strata differ; a difference-in-differences against a comparator gene adds the variance of the comparator contrast
