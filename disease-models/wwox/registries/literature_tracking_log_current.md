@@ -22574,3 +22574,26 @@ Tre candidati propagati, tutti da **lettura integrale con ricevuta persistita** 
 **Next action:** none — read and registered
 **Evidence depth:** `partial_fulltext_read` — receipt `FTR-20261029-34253921-01`; landing [[paper_registry_current#CORPUS-STUB-194]]
 **Note:** class-level record. Read in part (abstract, Results on restoration, time dependency and local restoration, the Discussion and the tamoxifen/endoxifen Methods; remaining Methods, figures and supplements not read). Re-expression in adult mice after a lifelong deficit restores sociability and social encoding, with within-animal tracking (heterozygous, males only, one circuit). Not medical advice.
+
+## LIT-0845
+**Short title:** Shah 2026 Hum Mutat — three families by exome sequencing; one WWOX missense (p.Phe237Leu), authors' likely-pathogenic call on four ACMG codes with no strength level; no functional datum
+**Authors:** Shah S, Khan SA, Jan S, et al.
+**Year:** 2026
+**Source type:** primary research — three-family exome report, peer reviewed, open access
+**Journal/source:** *Human Mutation* 2026 (humu-26-01001)
+**Identifier type:** PMID / PMC / DOI
+**Identifier value:** PMID 43135548 / PMC13831380 / DOI 10.1155/humu-26-01001
+**Date discovered:** 2026-12-05 (daily PubMed delta census; ADV-560)
+**Date processed:** 2026-12-19 (`FTR-20261219-43135548-01`)
+**Discovery source:** daily PubMed delta census 2026-12-05, intake note ADV-560
+**Status:** processed
+**Status note:** record created by `BATCH_20261219_005`; reading is `partial_fulltext_read`, taken from the receipt, never upgraded.
+**Primary pathway:** none established — one WWOX missense reported clinically
+**Transferability:** T2 — human WWOX disease with stated gaps (see PAPER 573)
+**clinical relevance:** BACKGROUND (single-family report at VUS level). Not medical advice.
+**Claim links:** none
+**Working Model impact:** none
+**Report mentions:** `drug_repurposing/advisor_pilot_20261113/ADV-560/ADV-560_result.md` · `drug_repurposing/advisor_pilot_20261113/ADV-716_result.md` · `drug_repurposing/advisor_pilot_20261113/ADV-719_result.md` · `CC-20261219-IT-SHAH-PAPER-RECORD-01`
+**Next action:** none owed — read in part and registered; not registered as a claim by decision
+**Evidence depth:** `partial_fulltext_read` — receipt `FTR-20261219-43135548-01`; landing [[paper_registry_current#PAPER 573]]
+**Note:** class-level record. Read in part: figures 1, 3A, 3B and 4A inspected; the clinical photographs deliberately not opened (a perimeter choice) and one other-gene map not inspected. No person-level detail is carried.

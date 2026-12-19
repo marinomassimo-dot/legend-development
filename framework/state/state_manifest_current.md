@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261219_004
+last_batch_commit_id: BATCH_20261219_005
 last_batch_commit_date: 2026-12-19
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
 target_wm_version: WM_v7.29
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, starter ADV-715: one candidate filed 2026-12-19, a retraction of an overclaim in three live notes and a pointer that asserts nothing). MINOR, WM_v7.29 preserved; scope in state_history.md section 4.
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, starter ADV-720: one candidate filed 2026-12-19, a PAPER identity record and its literature-log record at partial_fulltext_read). MINOR, WM_v7.29 preserved; scope in state_history.md section 4.
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -126,7 +126,7 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261219_BATCH_20261219_004
+last_lint_id: LINT_20261219_BATCH_20261219_005
 last_lint_date: 2026-12-19
 last_lint_result: WARN
 ```
@@ -213,8 +213,8 @@ to make a suite green — the only way to move it is to have made the change you
 
 ```yaml
 growth_anchor_ledger: framework/state/growth_anchors.jsonl
-growth_anchor_events: 71
-growth_anchor_head: afa490f1606be93a8b412c11601e7341760da38a0444a59edb3f8f1b46b64171
+growth_anchor_events: 72
+growth_anchor_head: bda77117967cff120ea0a28eee56c56174ba7e02c89b367d8118a5684021f0d5
 ```
 
 ```bash
@@ -262,7 +262,7 @@ baseline below must equal the live count, never preserve historical padding.
 
 ```yaml
 unread_premise_baseline: 0
-unread_premise_measured_on: 2026-12-18
+unread_premise_measured_on: 2026-12-19
 ```
 
 **It is a ratchet, not a wall.** Blocking on the whole legacy backlog would only teach sessions
