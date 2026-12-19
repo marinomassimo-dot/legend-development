@@ -1,0 +1,37 @@
+{
+ "distinct_papers_mentioning_wwox": 388,
+ "K_loose": {
+  "papers": 163,
+  "mention_any": 32,
+  "silent": 131
+ },
+ "K_strict": {
+  "papers": 44,
+  "mention_any": 14,
+  "silent": 30
+ },
+ "K_strict_and_wwox_terms_ge_20": {
+  "papers": 35,
+  "mention_any": 9,
+  "silent": 26,
+  "CORE": 8,
+  "OTHER_NA": 5,
+  "CLASS": 0
+ },
+ "strict_papers_with_a_mention": [
+  "PMID24456803",
+  "PMID31618474",
+  "PMID33916893",
+  "PMID33919646",
+  "PMID35573960",
+  "PMID35792847",
+  "PMID36779245",
+  "PMID37095367",
+  "PMID37583270",
+  "PMID39416860",
+  "PMID39507621",
+  "PMID42068099",
+  "PMID42193054",
+  "PMID42394473"
+ ]
+}

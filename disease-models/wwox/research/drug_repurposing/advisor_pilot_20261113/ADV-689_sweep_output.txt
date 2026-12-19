@@ -1,0 +1,1 @@
+{"files": {"all_files": 5217, "text_files_examined": 2445, "text_files_mentioning_wwox": 731, "no_text": 63, "not_searchable_type": 2546, "duplicate_text": 163}, "docs_mentioning_wwox": 731, "windows": 512}
