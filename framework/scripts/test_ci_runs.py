@@ -346,5 +346,50 @@ class QueueDurations(unittest.TestCase):
         self.assertIn("runs still open are not in it", text)
 
 
+
+class QueueLoad(unittest.TestCase):
+    """ADV-694: does a run take longer when more runs are open at its start, from the list in hand."""
+    BASE = ci_runs.parse_time("2026-11-24T00:00:00Z")
+
+    @classmethod
+    def runs(cls, spans):
+        iso = lambda v: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(v))
+        return [gate(i + 1, "completed", iso(cls.BASE + s * 60), "success", updated=iso(cls.BASE + (s + d) * 60)) for i, (s, d) in enumerate(spans)]
+
+    def burst_then_calm(self, slow_when_busy):
+        """40 runs one per 10 min, then 60 runs one per 2 min (busier), 50-minute runs, or 70 when busy and slow_when_busy."""
+        spans = [(10 * i, 50) for i in range(40)]
+        spans += [(400 + 2 * i, 70 if slow_when_busy else 50) for i in range(60)]
+        return self.runs(spans)
+
+    def view(self, runs):
+        return ci_runs.queue_view(runs, self.BASE + 3000 * 60)["durations"]["load"]
+
+    def test_runs_near_the_start_of_the_list_are_not_read_as_started_under_no_load(self):
+        ld = self.view(self.burst_then_calm(False))
+        self.assertEqual(ld["of_successes"], 100)
+        self.assertLess(ld["usable"], 100)                            # the runs that start within one longest-run of the list's beginning are left out
+        self.assertGreaterEqual(ld["min_open_at_start"], 4)           # none is counted as started on an empty queue because its neighbours were cut off
+
+    def test_slower_runs_under_more_open_runs_give_a_higher_high_median(self):
+        ld = self.view(self.burst_then_calm(True))
+        self.assertTrue(ld["enough"])
+        self.assertGreater(ld["high_median"], ld["low_median"])
+
+    def test_equal_durations_under_different_loads_give_equal_medians(self):
+        ld = self.view(self.burst_then_calm(False))
+        self.assertTrue(ld["enough"])
+        self.assertEqual(ld["high_median"], ld["low_median"])
+
+    def test_too_few_usable_runs_say_so_and_print_no_medians(self):
+        lines = ci_runs.render_queue(ci_runs.queue_view(self.runs([(6 * i, 50) for i in range(8)]), self.BASE + 600 * 60))
+        self.assertTrue(any("load: too few usable runs to say" in l for l in lines))
+        self.assertFalse(any("took a median" in l for l in lines))
+
+    def test_the_load_line_names_what_it_cannot_separate_and_the_empty_queue_it_never_saw(self):
+        text = "\n".join(ci_runs.render_queue(ci_runs.queue_view(self.burst_then_calm(True), self.BASE + 3000 * 60)))
+        self.assertIn("an association, not a cause", text)
+        self.assertIn("a run on an idle queue is not measured", text)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
