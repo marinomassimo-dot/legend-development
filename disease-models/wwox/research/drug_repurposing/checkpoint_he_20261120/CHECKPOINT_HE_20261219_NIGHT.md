@@ -24,3 +24,10 @@ ADV-730 (the RP-074 replay), 731, 732, 733 (assignment_flow detector), 734, 737,
 * **Append-only manifests cannot be fixed;** the repair is at the renderer, and it was generic. 
 * **Shell:** `grep` here is ugrep and fails on long patterns; use Python. A per-file precheck (`public_release_gate.py --mode staging --paths ...`) is not a verdict. Landing takes two to three minutes under the lock; verify with the `ls-remote` line it prints.
 * **No dose or concentration figure in a file; LD and HD only.** Describe a published sentence's dose strings, do not copy them.
+
+## Added after ADV-746 (landed c34b09875, accepted by ADV)
+* **Result:** of 1,209 publish runs since 2026-11-02, 37 were cancelled (3.1%, seven days) and 80 failed (6.6%). A cancelled run delayed a commit's visibility by a median 0.52 h and at most 2.11 h; a failed one by up to 24.0 h (median 0.74 h, p90 5.74 h). No commit of the Figure 2 / Figure 3B family sat unpublished for more than 0.6 h. A case for the publish-workflow repair should rest on the 80 failures, not the 37 cancellations.
+* **Open and real, not started:** what the 80 failed publishes were (45 fall on 11-24 to 11-28; causes unread). ADV launches the successor for it; do not start it from a window at high context.
+* **Tool limit:** `ci_runs.py queue` sees only the last 100 runs of all workflows together, so "no run for this commit" from it is not evidence of no run. For run-level history, page the workflow's own run list (`/actions/workflows/publish-shareable-view.yml/runs`, plain GET, `gh` is not installed).
+* **Still inferred:** that a successful run means its deploy step published (the deploy step was not read). Whether ADV's freeze delivered the pointer is unproven: by ancestry run #1206 already contained the ADV-745 commit and the page was looked at only after #1208. Neither claim is established either way.
+
