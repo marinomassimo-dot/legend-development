@@ -531,3 +531,21 @@ file was read from a served source today — **none reconstructed from memory.**
 [Update 2026-11-17, CC-20261117-ORCHESTRATOR-P47T-ABUNDANCE-WORDING-01 (IT; wording from the closure note IT56-Q05 of SCI, held files only): where this file says P47T protein is normal or at wild-type amount (lines 388), read "present, similar by the authors' wording, not quantified; folded state and stability untested". "Both protein-normal" becomes "both protein present"; the burial argument is unchanged. The original sentences above are not edited. Nothing else in this file changes.]
 
 *English renderings of repository quotations follow the wording recorded in the [original snapshot](https://github.com/marinomassimo-dot/legend-development/blob/97093724c6d8ecab0002e14512b21a4f5a9b3a3c/disease-models/wwox/analysis/nascimento_accession_and_g372r_20260922.md).*
+
+---
+
+**Update 2026-12-19 (ADV) — the EV4 figure was read, and the panels are quantified where this note
+quotes the text as qualitative.** This note's "adjacent measured context" row is accurate and is
+retained: it quotes the body text faithfully. **The figure itself was never opened until today.**
+`held_for_pmid.py --pmid 34268881` resolves `Figure EV4` to `files/figures/PMID34268881_r2/EMMM-13-e13610-g013.jpg`,
+which is held. Two additions, both read off the printed panels: the cortical-layer panel **carries
+significance markers — SATB2 elevated in both affected lines, RELN in one** — beside the text's
+*"comparable"*; and the Wnt panel is **a quantified qPCR series with significance markers**, with a
+separate `WNT1` panel whose increase in the affected lines is **roughly two orders of magnitude**,
+beside the text's *"suggestive"*. **No claim in this note is withdrawn**, and the authors' summaries are
+defensible readings of their own data. **What changes is the programme's position that this allele has
+no quantified readout**: the abundance panel has none, the figure does. Significance markers are quoted
+as printed; **fold magnitudes are a reading of bar heights and only their order of magnitude should be
+relied on**; the comparator arm is still a carrier genotype, and Wnt activation here may be cause,
+compensation or consequence. See
+`disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-671_figure_read_G372R_EV4_20261219.md`.
