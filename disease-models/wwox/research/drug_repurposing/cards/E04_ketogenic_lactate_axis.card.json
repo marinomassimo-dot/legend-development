@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "input_sha256": "c71015f7cef35fa95ab4b5018519b2306fe44e5317e5baca31c1f0f9b7557a2c",
+  "input_sha256": "163ba8c61de91688c15a1bbd339ef12343f7d49129de9e666c6b7b4e427f4b93",
   "epistemic_status": "IPOTESI",
   "canonical": false,
   "assessment": "REQUIRES_QUALIFICATION",
@@ -235,7 +235,7 @@
     "abstention_card": {
       "kind": "ABSTENTION",
       "missing_datum": "A bioenergetic flux measurement (oxygen consumption and extracellular acidification) in WWOX-deficient versus isogenic human neural or donor-derived cells; never done in any WWOX human system (HYP-20260709-01, recalibration of 2026-09-21).",
-      "search_record": "Lucas-Clarke 2026 read in full (receipt FTR-20261026-42909904-01): no diet, ketone, PDH or pyruvate arm. Six database sources and ten PubMed abstracts on 2026-10-26 added no WWOX ketone datum. Reopening condition: a flux measurement in a WWOX human system, or the pyruvate rows of MTBLS12344 if released.",
+      "search_record": "Lucas-Clarke 2026 read in full (receipt FTR-20261026-42909904-01): no diet, ketone, PDH or pyruvate arm. Six database sources and ten PubMed abstracts on 2026-10-26 added no WWOX ketone datum. Reopening condition: a flux measurement in a WWOX human system, or per-sample pyruvate values of MTBLS12344 (the held assignment table has no pyruvate row and carries no per-sample values for the experimental samples).",
       "adjacent_context_not_wwox_evidence": [
         "fly lactate rows: up with Wwox reduction plus amyloid, nominally down without amyloid"
       ],

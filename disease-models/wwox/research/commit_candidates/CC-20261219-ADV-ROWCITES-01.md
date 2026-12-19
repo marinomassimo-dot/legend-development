@@ -53,3 +53,9 @@ the same confusion**, and if it does, the citation added here should carry the a
 **This does not widen the change.** The candidate is still one locator in one cell. **But a citation that
 names the paper and not the as-of date would fix the attribution and leave the inference**, and the
 inference is the part that has already misled twice.
+
+## BATCH DISPOSITION — `BATCH_20261219_002` (2026-12-19, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, starter: ADV-704 and the 2026-11-25 selection rule), append-only
+
+**Status:** PROPAGATED (one cell, `f237l_placement_it55_20261207/RESULT.md`)
+
+The cell now names its source, Oliver 2023 (PMID 36779245), and carries the as-of date of that report (received 24 August 2022, published 11 March 2023), as ADV's amendment asked: the source's own words are "the oldest living patient", an age at the report and not a current status. **The "not stated" clause is unchanged** and nothing was added to the row beyond the citation and the date; the original phrase "the oldest living patient on record in the held source" stays. Checked blind against a copy of the held article: the sentence, the age and the three dates. The paper was not named elsewhere in the file, so the form matches the table's other rows only in naming the paper and its PMID. No hash or ack pins this file.

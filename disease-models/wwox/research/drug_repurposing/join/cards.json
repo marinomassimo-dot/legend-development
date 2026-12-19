@@ -42967,7 +42967,7 @@
      "an_abstention_is_a_result": "The candidate stays where HYP-20260709-01 holds it; this card names what would end the abstention.",
      "kind": "ABSTENTION",
      "missing_datum": "A bioenergetic flux measurement (oxygen consumption and extracellular acidification) in WWOX-deficient versus isogenic human neural or donor-derived cells; never done in any WWOX human system (HYP-20260709-01, recalibration of 2026-09-21).",
-     "search_record": "Lucas-Clarke 2026 read in full (receipt FTR-20261026-42909904-01): no diet, ketone, PDH or pyruvate arm. Six database sources and ten PubMed abstracts on 2026-10-26 added no WWOX ketone datum. Reopening condition: a flux measurement in a WWOX human system, or the pyruvate rows of MTBLS12344 if released."
+     "search_record": "Lucas-Clarke 2026 read in full (receipt FTR-20261026-42909904-01): no diet, ketone, PDH or pyruvate arm. Six database sources and ten PubMed abstracts on 2026-10-26 added no WWOX ketone datum. Reopening condition: a flux measurement in a WWOX human system, or per-sample pyruvate values of MTBLS12344 (the held assignment table has no pyruvate row and carries no per-sample values for the experimental samples)."
     },
     "axis": "E / Lucas-Clarke follow-up: ketogenic and lactate axis",
     "bridge_gaps_exposed": [
@@ -44806,7 +44806,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "41b71b9eb8913d1a50c2bcb616885b288253df58b760047ec944793d3ccab7eb",
+   "input_sha256": "9393b392f4e65d2b793ffd1f310ba2e0e5647f713662f99bb8c0f46c1bee05e9",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
