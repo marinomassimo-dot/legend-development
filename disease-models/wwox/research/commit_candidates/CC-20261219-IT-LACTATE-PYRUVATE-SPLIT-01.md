@@ -24,3 +24,9 @@ No biological statement about pyruvate or lactate in the animals; no use of the 
 
 ## Checked and not checked
 Checked by the Orchestrator's own script on the held file: columns, row names, formulas, `reliability`, populated cells per row. Not checked by a blind reader; not re-checked against the other two copies (the first two are byte-identical by hash; the JSON copy has the same 14 rows by count).
+
+## BATCH DISPOSITION — `BATCH_20261219_002` (2026-12-19, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, starter: ADV-704 and the 2026-11-25 selection rule), append-only
+
+**Status:** PROPAGATED (clarification of scope; all three proposals; one variant)
+
+(1) The `U14` caveat sentence rewritten with the split. **Variant:** the candidate named `units.tsv`; that file is rebuilt by `ranking_it8.py run`, and the input is `unit_caveats.tsv` (read at its line 179), so the edit was made there and `units.tsv`, `ranking.json` and the views follow; the candidate's statement that `units.tsv` is the only plain-text source was wrong. (2) `E04` packet `search_record` reworded and the card rebuilt by the bridge. (3) Qualifier on `PAPER 567`, `LIT-0838` and the `PMID42909904.json` reading-gap note (0 of 560 cells). Re-derived blind from copies of the held table: 14 rows, 81 columns, 12 distinct metabolites, `reliability` MSI:1 only, no pyruvate row and no `C3H4O3`, 0 non-empty cells in the 40 experimental columns and in the three abundance columns, 252 in the 18 blank and pooled-QC columns. Ranking order unchanged; views in five languages and the shareable package regenerated.

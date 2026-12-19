@@ -30,3 +30,9 @@ No existing verification of these figures against the primary. The receipts on t
 
 ## Checked and not checked
 Checked by the Orchestrator reading the held text and a second extraction of the same PDF by a different text mode; **not a blind reader**, and not the printed page images (the text layer was read, the Results being plain text). The review's own table (the origin of the recorded figures) was not re-opened in this pass; earlier blind audits of it are cited in `CC-20260909-33916893-01`.
+
+## BATCH DISPOSITION — `BATCH_20261219_002` (2026-12-19, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, starter: ADV-704 and the 2026-11-25 selection rule), append-only
+
+**Status:** PROPAGATED (MINOR, WM_v7.29 preserved; annotation only on a consolidated-baseline claim)
+
+Dated verification note after the old clause in `PMID33916893.json` `multihop.note` (the clause kept as history), the relationship qualifier in `entries[15]`, and the same dated sentence on `CLAIM 019` (record-scoped, one replace-within). No claim wording, status or number changed. Re-derived blind from copies of the held primary: both ages and the onset age, refractoriness, the dietary-therapy attribution (one of the two), zygosity, the cousin relationship, zero occurrences of the word `sister`, and the report dates (received 31 March 2018) all as in the candidate.

@@ -225,7 +225,7 @@
   "reference": {
    "catalogue_records": 44211,
    "co_attested": {
-    "forbidden-name": 3677,
+    "forbidden-name": 3678,
     "forbidden-wording": 24
    },
    "co_attested_wording": [
@@ -562,8 +562,8 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5134400,
-   "sha256": "e08403dda2fb4dafca4f67cc2cb4c279b2d0ab404369a78a0d895fbe36e8afa7"
+   "bytes": 5134698,
+   "sha256": "a00e3e025d658a9995b40bd8a08e22652b706ca42ca88f025e3b17c1b3884c3c"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123260,

@@ -14,7 +14,7 @@ Held human homozygous missense cases reported past childhood:
 |---|---|---|---|---|
 | F237L (this paper) | SDR | adult, third decade | seizure onset 8 months, generalized tonic-clonic; moderate intellectual disability; no imaging or EEG; seizure frequency and treatment response not stated | MATCH |
 | P47T, four affected in one family | WW | 17 to 26 years | childhood-onset cerebellar ataxia with generalized tonic-clonic epilepsy and intellectual disability (grade not stated) | age was missed by the producer, corrected by the check |
-| Q230P, one patient | SDR | 23 y 11 m, alive | alive at 23 y 11 m (the oldest living patient on record in the held source); this patient's own onset, drug response and intellectual grade not stated | MATCH |
+| Q230P, one patient | SDR | 23 y 11 m, alive | alive at 23 y 11 m (the oldest living patient on record in the held source, Oliver 2023, PMID 36779245: "the oldest living patient", as of that report, received 24 August 2022 and published 11 March 2023, so an age at the report and not a current status); this patient's own onset, drug response and intellectual grade not stated | MATCH |
 | T12M, one patient | N-terminal | 40 years | seizures from 4 months, refractory to seven drugs, ventilatory support; homozygosity not confirmed (no parental genotypes) | MATCH |
 | P252A with P282A, one patient | SDR | 35 years | no WWOX-related nervous system disease; died of cancer two years after diagnosis | course corrected by the check |
 
