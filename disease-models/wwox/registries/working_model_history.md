@@ -195,7 +195,7 @@ Research layer: `DL-BIO-001` and `DL-MOL-003` rewritten where the audits demande
 
 **Kept:** `CLAIM 035` stays `in observation`; the D6 usage constraint is unchanged and neither horn is declared resolved; the Evidence boundary B1 to B6 is not rewritten.
 
-**Why MAJOR:** the claim's own D6 ruling classes a narrowing of the S9-independence assertion MAJOR, and the fail-closed rule for a doubtful classification lands in the same place (ADV, 2026-12-19). **Mirror was not a precondition** (role contract amended 2026-09-05, §21e); the packet for the ex-post review is `advisor_pilot_20261113/ADV-723_result.md` with its verifier reports.
+**Why MAJOR:** the claim's own D6 ruling classes a narrowing of the S9-independence assertion MAJOR, and the fail-closed rule for a doubtful classification lands in the same place (ADV, 2026-12-19). **Mirror was not a precondition** (role contract amended 2026-09-05, §21e), **but an ex-post consultation is OWED and recorded against RP-022** (not waived; no Mirror session was live); the packet for it is `advisor_pilot_20261113/ADV-723_result.md` with its verifier reports, `ADV-723_followers.tsv` and `ADV-727_result.md`. A finding is a new task for the author, never a hold on the landed change.
 
 ## BATCH_20260927_004 — WM_v6.1 → **WM_v7.0_2026-09-27** (MAJOR)
 
