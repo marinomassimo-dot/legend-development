@@ -85,6 +85,57 @@ class Held(unittest.TestCase):
         self.assertIn("NO review text is held", out)
         self.assertIn("review text present", self.cli("--pmid", "112"))
 
+    def acc(self, *args: str) -> str:
+        buffer = io.StringIO()
+        with redirect_stdout(buffer):
+            self.assertEqual(h.main([*args, "--files", str(self.root)]), 0)
+        return buffer.getvalue()
+
+    def test_an_accession_matches_as_a_whole_identifier_only(self) -> None:
+        (self.root / "geo" / "GSE12_raw").mkdir(parents=True)
+        for rel in ("geo/GSE12_raw/GSE12_matrix.tsv.gz", "geo/GSE123_other.tsv", "geo/xGSE12_note.txt", "geo/s_gse12.txt"):
+            self.put(rel)
+        out = self.acc("--accession", "GSE12")
+        self.assertIn("geo/GSE12_raw/GSE12_matrix.tsv.gz", out)
+        self.assertIn("s_gse12.txt", out)                                 # case-insensitive, an underscore before is a boundary
+        self.assertNotIn("GSE123_other", out)                              # a longer number is another dataset
+        self.assertNotIn("xGSE12_note", out)                               # a letter before it is another identifier
+
+    def test_accession_classes_links_add_no_bytes_and_same_names_in_several_places_are_listed(self) -> None:
+        import os
+        (self.root / "geo" / "GSE9").mkdir(parents=True); (self.root / "loop_a").mkdir(); (self.root / "loop_b").mkdir()
+        self.put("geo/GSE9/GSE9_matrix.mtx.gz", "x" * 100); self.put("geo/GSE9/README_GSE9.txt", "r"); self.put("geo/GSE9/GSE9_biosamples.xml", "<a/>")
+        self.put("loop_a/GSE9_table.tsv", "t" * 10); self.put("loop_b/GSE9_table.tsv", "t" * 10)
+        os.symlink(self.root / "geo/GSE9/GSE9_matrix.mtx.gz", self.root / "loop_a/GSE9_link.mtx.gz")
+        out = self.acc("--accession", "GSE9")
+        self.assertIn("DATA 3", out)                                       # the matrix and the two tables
+        self.assertIn("METADATA 2", out)                                   # the README and the biosamples XML are the dataset's record, not a paper
+        self.assertIn("LINK 1", out)
+        self.assertIn("(link; target 100 B) -> ", out)
+        self.assertIn("B of files (links add none)", out)
+        self.assertNotIn("230 B of files", out)                            # 100 + 1 + 4 + 10 + 10 = 125; the link's target is not counted a second time
+        self.assertIn("125 B of files", out)
+        self.assertIn("GSE9_table.tsv: 2 copies", out)
+        self.assertIn("content NOT compared", out)
+
+    def test_an_accession_listing_is_capped_and_the_rest_is_counted_not_dropped(self) -> None:
+        (self.root / "geo").mkdir(exist_ok=True)
+        for i in range(7):
+            self.put(f"geo/GSE5_part{i}.tsv")
+        out = self.acc("--accession", "GSE5", "--limit", "3")
+        self.assertIn("DATA 7", out)
+        self.assertIn("... 4 more in this class", out)
+
+    def test_no_accession_match_says_nothing_examined_and_says_what_absence_means(self) -> None:
+        out = self.acc("--accession", "MTBLS777")
+        self.assertIn("NOTHING EXAMINED", out)
+        self.assertIn("not that the data are not held", out)
+
+    def test_a_string_that_is_not_an_accession_is_refused(self) -> None:
+        self.assertEqual(h.main(["--accession", "hello world", "--files", str(self.root)]), 2)
+        self.assertEqual(h.main(["--accession", "GSE", "--files", str(self.root)]), 2)
+
+
     def test_a_pmid_that_is_not_digits_is_refused(self) -> None:
         self.assertEqual(h.main(["--pmid", "12ab", "--files", str(self.root)]), 2)
 
