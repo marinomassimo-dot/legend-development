@@ -1,0 +1,11 @@
+C1 alias 1
+C1 not flagged 27
+C1 same-group token 26
+C1t alias 1
+C1t not flagged 8
+C1t same-group token 12
+C2 same-group token 1
+C3 alias 2
+C3 not flagged 3
+C4 alias 1
+C4 not flagged 6
