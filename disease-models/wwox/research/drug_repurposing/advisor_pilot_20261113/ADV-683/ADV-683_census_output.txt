@@ -1,0 +1,20 @@
+as of 2026-12-19 08:45Z; directory disease-models/wwox/research/commit_candidates: 487 .md files, 485 candidates by stem, 2 not candidates (PROPOSAL-20260810-EVIDENCE-PAIR-RATCHET.md, PROPOSAL-20260826-LOCATOR-TO-CLAIM-PROPAGATION.md)
+staging/ present: False
+closed by own record: 478 {'header status': 17, 'disposition block': 461}
+pending: 7 {'disposition block': 3, 'no lifecycle record': 4} | unreadable dispositions: 0 | closed only by a mention in the manifest: 0
+
+UNAPPLIED, oldest first (age = since the file was first committed):
+  CC-20261120-ORCHESTRATOR-CLAIM035-S9-WORDING-01
+     age 29 d 6 h | MAJOR part: yes | disposition blocks 3 | last: **Status:** PART 2 STAYS PROPOSED (not applied)
+  CC-20261120-ORCHESTRATOR-WM103-DOSE-WORDING-01
+     age 28 d 14 h | MAJOR part: yes | disposition blocks 3 | last: **Status:** PART 2 STAYS PROPOSED (not applied)
+  CC-20261125-ORCHESTRATOR-ADV238-P47T-TWO-ANIMALS-01
+     age 24 d 7 h | MAJOR part: no | disposition blocks 1 | last: **Status:** STAYS PROPOSED (stays queued). Nothing of it is propagated by this b
+  CC-20261125-ORCHESTRATOR-ADV280-281-WORDING-01
+     age 23 d 12 h | MAJOR part: no | disposition blocks 0 | last: no disposition block
+  CC-20261219-ADV-TX003FAM3-01
+     age 0 d 3 h | MAJOR part: no | disposition blocks 0 | last: no disposition block
+  CC-20261219-ADV-CARDRECEIPT-01
+     age 0 d 1 h | MAJOR part: no | disposition blocks 0 | last: no disposition block
+  CC-20261219-ADV-KDPMID-01
+     age 0 d 0 h | MAJOR part: no | disposition blocks 0 | last: no disposition block
