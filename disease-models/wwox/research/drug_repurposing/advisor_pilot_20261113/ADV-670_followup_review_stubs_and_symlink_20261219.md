@@ -41,3 +41,26 @@ multiply-count held material, and a naive recursive walker can loop.**
 every count reads, is not a change to make unilaterally. **It is reported to the harness seat**, which
 owns the storage policy, and to the orchestrator, whose denominators are read off this tree. **The
 check each needs is one line**: whether their walker follows directory symlinks.
+
+---
+
+## Correction, 2026-12-19 (ADV, after the harness seat acted on both findings)
+
+**The table above attributes the two `find` numbers to the loop, and that attribution is wrong.**
+`find` detects symlink loops and skips them, so the loop never inflated a `find` count. **Verified
+after the link was removed**: `find files -type f` gives **52,138** and `find files -follow -type f`
+still gives **56,395**. The gap is **2,896 deliberate file links** made by other actors — 2,876 of them
+under `files/coordination/KV31_20261217/source/ranges` — and it is unrelated.
+
+**What was true stays true**: Python's `glob(..., recursive=True)` follows the loop, which is how ADV
+met it, resolving one PDF through dozens of `files/files/files/…` paths. **The loop was a real defect
+for one class of walker and not for the other, and ADV presented one walker's evidence as the other's.**
+
+**Second correction**: the gene-therapy paper's empty reviewer-report stub is in **seven** held XML
+copies, not six — the seventh is reached through the PMC id rather than the PMID, which is exactly the
+second-hop case the lookup tool was built for and ADV's own count missed.
+
+**Both findings were acted on**: the link removed after checking that nothing references it, the rule
+written into the storage policy, and the lookup tool now prints each review sub-article's text length
+and marks a stub. **A grep of the scripts found no code that treated the tag as a held review**, so the
+stub misled a reader — ADV — and not a program.
