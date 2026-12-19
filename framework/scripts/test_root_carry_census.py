@@ -72,6 +72,18 @@ class RootCarryCensus(unittest.TestCase):
             self.assertIn("only in the root, lost by a revert: RP-3", text)
             self.assertNotIn("RP-1", text.split("differing content:")[1].split("\n")[0])
 
+    def test_an_edit_that_replaces_a_line_is_not_reported_as_zero_lines(self):
+        """A net figure reads "+0 line(s)" for one line replaced by another, which is exactly the change a revert destroys."""
+        with tempfile.TemporaryDirectory() as td:
+            repo = _repo(Path(td))
+            p = repo / "notes.md"
+            p.write_text("one\ntwo\n")
+            _run(repo, "add", "-A")
+            _run(repo, "commit", "-qm", "notes")
+            p.write_text("one\nTWO\n")
+            _, lines = rcc.census(repo, ref="HEAD")
+            self.assertIn("1 line(s) here and not on HEAD, 1 line(s) on HEAD and not here", "\n".join(lines))
+
     def test_a_jsonl_ledger_distinguishes_two_states_of_one_id(self):
         with tempfile.TemporaryDirectory() as td:
             repo = _repo(Path(td))

@@ -15,10 +15,16 @@ What `run` does, per path the primary shows as modified or untracked (the whole 
   * an id-keyed TSV (first header cell `id`, one record per line) is carried BY ID, never by line: a row the primary changed is added when the id is absent, replaced in place when the
     worktree still holds the base row, already there when identical, and a CONFLICT when the worktree's row differs from both (both sides edited that id): nothing is written to the file,
     the ids are named, exit 1; after the carry no id may occur twice in the worktree file (ADV-671/2026-12-19: a line-wise carry made two RP-062 rows);
-  * modified by additions only (the shape of every ledger the host appends to): the added lines the worktree lacks are appended, in order; a line already there is not added twice;
-  * modified in any other way (an edit or a deletion): the primary's diff is applied to the worktree with `git apply --3way`; a refusal leaves the path alone and names it;
-  * VERIFY: every line the primary holds that its own HEAD does not (or the whole file when untracked) is present in the worktree file. Only then is the primary reverted for that path
-    (`git checkout HEAD -- <path>`, or removing the one untracked file). Never `reset --hard`, never `clean`, never a path outside the plan.
+  * any other modified path, in this order (weekly delta 2026-12-19: the earlier rule looked only at added lines, so a deletion, an edit to a line that exists elsewhere and a binary
+    change all read as "already there" and were reverted, and an appended block lost every line that repeats an earlier one):
+      - the worktree already holds the primary's bytes: nothing to do;
+      - the worktree still holds the primary's base version: the primary's file is copied exactly (edits, deletions, insertions in place, repeated lines, binary);
+      - both sides changed the file: a three-way merge in memory (`git merge-file`); a clean merge is written, nothing is written otherwise;
+      - the merge conflicts and the primary only appended lines that are each unique in its file (the shape of every ledger the host appends to, appended on both sides): the lines
+        the worktree lacks are appended, in order, none twice; any other conflict is a CONFLICT, named, nothing written;
+  * VERIFY, by count and not by presence: the worktree holds the primary's bytes, or every line the primary added occurs in the worktree at least as often as in the primary's file and
+    every line the primary removed occurs no more often than there. Only then is the primary reverted for that path (`git checkout HEAD -- <path>`, or removing the one untracked
+    file). Never `reset --hard`, never `clean`, never a path outside the plan.
 It does not commit, push or touch the worktree's index: landing stays with `safe_push.py`. A path that did not verify stays in the primary, is named, and the exit code is 1.
 """
 from __future__ import annotations
@@ -26,6 +32,8 @@ from __future__ import annotations
 import argparse
 import subprocess
 import sys
+import tempfile
+from collections import Counter
 from pathlib import Path
 
 
@@ -64,6 +72,53 @@ def added_lines(root: Path, kind: str, path: str) -> tuple[list[str], bool]:
     plus = [line[1:] for line in diff if line.startswith("+") and not line.startswith("+++")]
     minus = [line for line in diff if line.startswith("-") and not line.startswith("---")]
     return plus, not minus
+
+
+def removed_lines(root: Path, kind: str, path: str) -> list[str]:
+    """The lines the primary's HEAD holds that the primary no longer does (empty for an untracked file)."""
+    if kind == "UNTRACKED":
+        return []
+    diff = git(root, "diff", "HEAD", "--unified=0", "--", path).stdout.splitlines()
+    return [line[1:] for line in diff if line.startswith("-") and not line.startswith("---")]
+
+
+def head_bytes(root: Path, path: str) -> bytes | None:
+    done = subprocess.run(["git", "-C", str(root), "show", f"HEAD:{path}"], capture_output=True)
+    return done.stdout if done.returncode == 0 else None
+
+
+def unverified(root: Path, worktree: Path, kind: str, path: str) -> str:
+    """Why the primary's change is NOT in the worktree, or "" when it is. By count, never by presence: a line that also occurs elsewhere must not stand in for the one that was added."""
+    src, dst = root / path, worktree / path
+    if not dst.is_file():
+        return "the worktree has no such file"
+    if dst.read_bytes() == src.read_bytes():
+        return ""
+    if kind == "UNTRACKED":
+        return "the worktree's file differs from the primary's"
+    if b"\0" in src.read_bytes():
+        return "a binary file whose bytes differ from the primary's"
+    plus, _ = added_lines(root, kind, path)
+    minus = removed_lines(root, kind, path)
+    here = Counter(src.read_text(encoding="utf-8", errors="replace").splitlines())
+    there = Counter(dst.read_text(encoding="utf-8", errors="replace").splitlines())
+    short = [line for line in dict.fromkeys(plus) if line.strip() and there[line] < here[line]]
+    extra = [line for line in dict.fromkeys(minus) if line.strip() and there[line] > here[line]]
+    if short or extra:
+        return f"{len(short)} added line(s) occur less often in the worktree than in the primary, {len(extra)} removed line(s) are still there"
+    return ""
+
+
+def merged(root: Path, worktree: Path, path: str) -> tuple[int, bytes]:
+    """(conflicts, result) of a three-way merge of the worktree's file with the primary's change, in memory: nothing is written. conflicts < 0: the merge could not run."""
+    base = head_bytes(root, path)
+    if base is None:
+        return -1, b""
+    with tempfile.TemporaryDirectory(prefix="root-carry-merge-") as tmp:
+        ours, old, theirs = Path(tmp) / "worktree", Path(tmp) / "base", Path(tmp) / "primary"
+        ours.write_bytes((worktree / path).read_bytes()); old.write_bytes(base); theirs.write_bytes((root / path).read_bytes())
+        done = subprocess.run(["git", "merge-file", "-p", str(ours), str(old), str(theirs)], capture_output=True)
+    return (done.returncode if 0 <= done.returncode < 128 else -1), done.stdout
 
 
 def present(worktree: Path, path: str, lines: list[str]) -> list[str]:
@@ -174,17 +229,32 @@ def carry_one(root: Path, worktree: Path, kind: str, path: str) -> tuple[str, st
     keyed = keyed_plan(root, worktree, path)
     if keyed is not None:
         return carry_keyed(root, worktree, path, keyed)         # an id-keyed table is carried by id: a changed row is not a new line
-    missing = present(worktree, path, plus)
-    if not missing:
-        return "ALREADY", f"the {len(plus)} added line(s) are in the worktree"
-    if additions_only:
-        body = dst.read_text(encoding="utf-8", errors="replace") if dst.is_file() else ""
-        dst.parent.mkdir(parents=True, exist_ok=True)
+    if not dst.is_file():
+        return "LEFT", "the worktree has no such file (deleted or moved on its branch): not carried automatically"
+    mine, theirs, base = dst.read_bytes(), src.read_bytes(), head_bytes(root, path)
+    if mine == theirs:
+        return "ALREADY", "the worktree holds the primary's bytes"
+    if base is not None and mine == base:
+        dst.write_bytes(theirs)                                 # the worktree did not move on this path: the exact file, not a reconstruction from its added lines
+        return "CARRIED", f"copied exactly ({len(plus)} line(s) added, {len(removed_lines(root, kind, path))} removed)"
+    if b"\0" in theirs or b"\0" in mine:
+        return "LEFT", "CONFLICT: a binary file changed on both sides"
+    conflicts, result = merged(root, worktree, path)
+    if conflicts == 0:
+        if result == mine:
+            return "ALREADY", "the worktree already holds the primary's change (three-way merge changes nothing)"
+        dst.write_bytes(result)
+        return "CARRIED", "merged three-way, no conflict"
+    text = theirs.decode("utf-8", errors="replace").splitlines()
+    ledger_shaped = additions_only and plus and all(line.strip() and text.count(line) == 1 for line in plus)
+    if conflicts > 0 and ledger_shaped:                         # both sides appended to one ledger: its lines are unique, so presence is identity
+        missing = present(worktree, path, plus)
+        if not missing:
+            return "ALREADY", f"the {len(plus)} added line(s) are in the worktree"
+        body = mine.decode("utf-8", errors="replace")
         dst.write_text(body + ("" if not body or body.endswith("\n") else "\n") + "\n".join(missing) + "\n", encoding="utf-8")
         return "CARRIED", f"{len(missing)} line(s) appended"
-    patch = git(root, "diff", "HEAD", "--", path).stdout
-    done = subprocess.run(["git", "-C", str(worktree), "apply", "--3way", "--whitespace=nowarn", "-"], input=patch, capture_output=True, text=True)
-    return ("CARRIED", "diff applied with --3way") if done.returncode == 0 else ("LEFT", "diff refused: " + (done.stderr.strip().splitlines() or ["?"])[0][:120])
+    return "LEFT", ("CONFLICT: both sides changed the same lines (nothing written to this file)" if conflicts > 0 else "the three-way merge could not run (nothing written to this file)")
 
 
 def plan(root: Path, worktree: Path, only: str | None) -> list[str]:
@@ -200,7 +270,7 @@ def plan(root: Path, worktree: Path, only: str | None) -> list[str]:
             out.append(f"  MODIFIED  {path}  (id-keyed table, carried by id: {len(keyed['add'])} to add, {len(keyed['replace'])} to replace, {len(keyed['already'])} already there, "
                        f"{len(keyed['conflict'])} CONFLICT{': ' + ', '.join(keyed['conflict'][:6]) if keyed['conflict'] else ''}, {len(keyed['deleted'])} deleted in the primary)")
             continue
-        what = "deletion: not carried" if kind == "DELETED" else (f"{len(plus)} line(s), {len(missing)} not yet in the worktree" + ("" if additions_only else "; edits or deletions: diff applied with --3way"))
+        what = "deletion: not carried" if kind == "DELETED" else (f"{len(plus)} line(s), {len(missing)} not yet in the worktree" + ("" if additions_only else f"; {len(removed_lines(root, kind, path))} line(s) removed or edited: exact copy or three-way merge"))
         out.append(f"  {kind:<9} {path}  ({what})")
     return out
 
@@ -214,11 +284,10 @@ def run(root: Path, worktree: Path, only: str | None) -> tuple[int, list[str]]:
     for kind, path in rows:
         outcome, detail = carry_one(root, worktree, kind, path)
         if outcome in ("CARRIED", "ALREADY"):
-            plus, _ = added_lines(root, kind, path)
-            gap = present(worktree, path, plus) if kind != "UNTRACKED" else ([] if (worktree / path).is_file() and (worktree / path).read_bytes() == (root / path).read_bytes() else ["file differs"])
+            gap = unverified(root, worktree, kind, path)
             dup = duplicate_ids(worktree, path)
             if gap:
-                outcome, detail = "LEFT", f"NOT VERIFIED: {len(gap)} line(s) the primary holds are not in the worktree after the carry"
+                outcome, detail = "LEFT", f"NOT VERIFIED: {gap} (read the worktree's file too: the carry may have written to it)"
             if dup:
                 outcome, detail = "LEFT", f"NOT VERIFIED: id(s) {', '.join(dup[:8])} occur more than once in the worktree after the carry"
         if outcome == "LEFT":
