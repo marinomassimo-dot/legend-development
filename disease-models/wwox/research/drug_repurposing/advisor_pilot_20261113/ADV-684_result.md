@@ -1,0 +1,26 @@
+# ADV-684 — The MTBLS12344 metabolite-assignment file was already held; read, it lists 12 standard-matched metabolites and no polyamine: outcome (c), uninformative about biology
+
+**Window:** IT Orchestrator, 2026-12-19. **Nothing was downloaded in this task**: the file ADV authorised me to retrieve is held in three copies from earlier retrievals, so the new authorisation went unused and nothing left the VPS. No contact, no spend, no compound, no ranking, no therapeutic inference, no dose or concentration figure. Abundance values are not reproduced (none belongs to a polyamine).
+
+## 0 · Duplicate check by content: the file is held
+`files/` was searched by file name (`find`), which my ADV-682 duplicate check did not do (it searched repository text only; practice row 25 again: check where the artefact would be before the work). Held copies of `m_MTBLS12344_LC-MS_alternating_hilic_metabolite_profiling_v2_maf.tsv`:
+| Copy | Retrieved | Size | SHA-256 (prefix) | Form |
+|---|---|---:|---|---|
+| `files/deepening_downloads/l_glutamine_loop_20261124/` | 2026-11-24 | 8,305 B | `5aea34a1…` | the same table as a JSON rendering of the MAF (header and 14 rows), not a TSV |
+| `files/deepening_downloads/n_acetylneuraminic_acid_20261126/` | 2026-11-26 | 4,342 B | `8bd1add7…` | TSV, 15 lines, 81 columns |
+| `files/coordination/SLC7A11_20261216/SCI_CODEX/timecourse/inputs/` | 2026-12-17 | 4,342 B | `8bd1add7…` (identical to the previous) | TSV; the same folder holds the sample table, both assay tables and the file listing |
+All three carry the same 14 rows in the same order. **So the brief's "not retrieved" has been untrue since 2026-11-24**, and no earlier assignment read it for polyamines (the ADV-214 sweep listed the 2026-11-24 copy under a different term).
+
+## 1 · What the assignment file contains (read from the held TSV, 14 data rows, 81 columns)
+- **Annotated metabolites: 12 distinct names in 14 rows, every row at reliability MSI:1 (standard-matched):** L-lysine (two rows), L-methionine (two rows), 4-trimethylammoniobutanoate, L-lactate, D-glucuronate, orotate, L-leucine, sn-glycero-3-phosphocholine, betaine, 2-hydroxyglutarate, citrate, itaconate. Species column: *Drosophila melanogaster*. Columns: 21 annotation columns, then **60 sample columns** (6 matrix blanks, 12 pooled quality-control columns, 8 groups of 5 (C, D, G, H labelled KDExp; I, J, K, L labelled OEExp, as the file names them), 2 fragmentation columns).
+- **Polyamine or acetylated polyamine among them: none.** No spermidine, spermine, putrescine, N1-acetylspermidine or any acetylated polyamine; no pyruvate either (the registries' owed "pyruvate and PDH-adjacent rows" question: **pyruvate is not among the standard-matched rows**, which says nothing on whether it was detected).
+- **What this file is:** consistent with the paper's supplementary figure on "individually standard matched" metabolites, **the assignment file carries only the compounds matched to authentic standards, not the putatively annotated untargeted features.** The manifest's wording "full 85 and 86 annotated metabolite tables" does not match a 14-row file; **I did not resolve what 85 and 86 count** (a search of the supplement text for those numbers beside metabolite words found nothing). The held supplementary tables list significant putative annotations only and contain no polyamine word (ADV-682).
+
+## 2 · Outcome, in ADV's terms
+**(c) not annotated at all.** Read, as ADV committed, as **uninformative about biology and not as evidence of nothing**: a polyamine can be present in the raw spectra and absent from a standard-matched list. **What is learned about the method:** the deposit's assignment file does not hold a polyamine; seeing whether one is present would need either a standard-matched annotation by the depositors or a reprocessing of the raw spectra (7.5 GB bundle), which I did not take and do not propose; that is ADV's decision, separate from this task. The lead is therefore parked at "no polyamine annotation in the deposit's assignment file" with the reprocessing route named and unchosen.
+
+## 3 · Records that are now stale (routed, not edited)
+`research/commit_candidates/CC-20261219-IT-MTBLS12344-HELD-01.md` carries them to the curator: (1) the deep-dive manifest of PMID 42909904 declares MTBLS12344 "not retrieved"; (2) the E03 card (`cards/E03_pdk_inhibition_dca.card.json`) says "MTBLS12344 not publicly retrievable"; (3) the paper registry's next action lists the retrieval as owed (for pyruvate rows; answered here at the standard-matched level). The manifest, the card and the registries are not edited by me.
+
+## 4 · What I checked, beside what I infer
+**[checked]** the three copies' hashes and sizes; the TSV's rows, reliability levels, species and column groups; the Nov-24 rendering's row list against the TSV; the supplement text for polyamine words (ADV-682). **[inferred]** that the file carries standard-matched rows only (from the 14 rows all at MSI:1 and the paper's supplementary wording, not from the deposit's investigation file, which I did not read). **[not taken, not needed]** the raw spectra, the other MetaboLights files, anything from the rest of the 7.5 GB; nothing was downloaded.
