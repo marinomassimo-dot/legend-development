@@ -41,3 +41,13 @@ The measurement names **lysosome-dependent, proteasome-independent, 3-MA-insensi
 
 ## 5 · What I checked, beside what I infer
 **[checked]** the five records in section 0 (read at the cited passages); TX-003 and TX-004 rows in the current file; the hypotheses-ledger line; the term counts in section 3 (script run over the held texts, positive control fired). **[taken from others, not re-read by me]** the figure facts from ADV-669. **[inferred]** that the TX-003 family-3 examples are stale against N-11 and N-12 (the current file is read as of today; the commit history of those lines was not traced); that P282A has no route to name (from the paper's own finding of no degradation, not from a separate search).
+
+## 6 · Addendum (2026-12-19, after ADV's adjudication): the supplement text, searched
+ADV named the limit that supplements and figures were not searched. The supplement half of it, searched with the same term list (adding no new term). **Population: every file held under `files/supplement` and in the paper's `_assets` or supplement folder for the four searchable sources; text-readable means PDF, text, Word or Excel.**
+| Source | Files held | Text-readable | Route terms |
+|---|---:|---:|---|
+| Mallaret 2014 (PMID 24369382) | 0 | 0 | nothing to search |
+| Johannsen 2018 (PMID 29808465) | 0 | 0 | nothing to search |
+| Hussain 2023 (PMID 36828035) | 9 | 0 (all images) | cannot be searched without reading images |
+| Steinberg 2021 (PMID 34268881) | 43 | 19 (2 Word, 10 Excel, 4 PDF, 3 text) | hits in 3 files, **all gene names or gene-set labels in differential-expression tables** (a proteasome-assembly gene, an autophagy-associated gene, a lysosomal membrane protein family member); **no route experiment** |
+So the supplement half of the limit shrinks but does not close: for two sources there is no supplement held at all, for one it is images only (a reader's job, not a search's), and for one the readable supplements carry no route experiment. The figure half of the limit is unchanged.
