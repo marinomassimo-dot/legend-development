@@ -2,15 +2,15 @@
 """ADV-689: what does the HELD clinical record say about sodium-channel antiseizure medicines in the WWOX-DEE genotype class?  AGGREGATE COUNTS ONLY in the repository; mention windows stay in scratch.
 Perimeter (as ADV-668/679): files/fulltext and files/supplement, text files and PDFs (pdftotext), unique text only.
 A document is a CANDIDATE CLINICAL SOURCE when it mentions WWOX/WOREE/SCAR12 and carries clinical-report features; two definitions are reported side by side because the denominator depends on it:
-  K_strict = WWOX-term >= 5 and patient-term >= 10 and genotype notation (c./p.) >= 3 and seizure term >= 5
-  K_loose  = WWOX-term >= 1 and patient-term >= 3 and seizure term >= 1
+  K_strict = WWOX-term >= 5 and report-term >= 10 and genotype notation (c./p.) >= 3 and seizure term >= 5
+  K_loose  = WWOX-term >= 1 and report-term >= 3 and seizure term >= 1
 Drug groups: CORE (carbamazepine, oxcarbazepine, lamotrigine), OTHER_NA (phenytoin, fosphenytoin, lacosamide, rufinamide, eslicarbazepine, cenobamate, mexiletine, lidocaine, relutrigine), MIXED (zonisamide, topiramate, valproate), CLASS (the phrase sodium channel blocker/inhibitor/antagonist, 'sodium-channel').
 Usage: python3 -I ADV-689_sweep.py <primary root with files/> <out prefix (scratch)>"""
 import os, re, sys, json, subprocess, collections, html, hashlib
 ROOT, OUT = sys.argv[1], sys.argv[2]
 DIRS = ['files/fulltext', 'files/supplement']; TEXT = {'.xml', '.txt', '.html', '.htm', '.md', '.tsv', '.csv'}
 W = re.compile(r'WWOX|Wwox|WOX1|WOX-1|\bWOREE\b|\bSCAR12\b', re.I)
-PAT = re.compile(r'\b(patient|proband|individual|child|children|case|sibling|infant|subject)s?\b', re.I)
+PAT = re.compile(r'\b(patient|individual|child|children|case|sibling|infant)s?\b', re.I)
 GENO = re.compile(r'\bc\.\s?[\d*-]+[\dACGT_+\-]*\s?(?:[ACGT]>[ACGT]|del|dup|ins|delins)?|\bp\.\(?[A-Z][a-z]{2}\d+', 0)
 SZ = re.compile(r'seizure|epilep|spasm|convuls|encephalopath', re.I)
 G = {
