@@ -12,7 +12,7 @@
  },
  "candidate": {
   "id": "P6-K-01",
-  "name": "HIF axis lowering (genetic HIF1A and EPAS1 knockdown; PX-478-class lever) in the glycolytic shift, with a prolyl-hydroxylase 'mimic' as the direction control: a mechanism experiment, not a treatment"
+  "name": "HIF axis lowering (genetic HIF1A and EPAS1 knockdown; PX-478-class lever) in the glycolytic shift, with a prolyl-hydroxylase inhibitor as a conditional arm (the disease direction is not established): a mechanism experiment, not a treatment"
  },
  "disease_assertions": [
   {
