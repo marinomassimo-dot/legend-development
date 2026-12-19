@@ -115,8 +115,14 @@ class Held(unittest.TestCase):
         self.assertIn("B of files (links add none)", out)
         self.assertNotIn("230 B of files", out)                            # 100 + 1 + 4 + 10 + 10 = 125; the link's target is not counted a second time
         self.assertIn("125 B of files", out)
-        self.assertIn("GSE9_table.tsv: 2 copies", out)
+        self.assertIn("GSE9_table.tsv: 2 copies, same size", out)
         self.assertIn("content NOT compared", out)
+
+    def test_copies_with_one_name_and_different_sizes_say_they_are_not_the_same_file(self) -> None:
+        (self.root / "a").mkdir(); (self.root / "b").mkdir()
+        self.put("a/MTBLS5_maf.tsv", "x" * 50); self.put("b/MTBLS5_maf.tsv", "x" * 80)
+        out = self.acc("--accession", "MTBLS5")
+        self.assertIn("MTBLS5_maf.tsv: 2 copies, SIZES DIFFER (50 / 80 B): not the same file", out)
 
     def test_an_accession_listing_is_capped_and_the_rest_is_counted_not_dropped(self) -> None:
         (self.root / "geo").mkdir(exist_ok=True)
