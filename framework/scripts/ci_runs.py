@@ -248,6 +248,34 @@ def duration_summary(mine: list[dict]) -> dict:
     return summary
 
 
+def load_split(mine: list[dict], now: float) -> dict:
+    """Does a run take longer when more runs are open at its start? Answered from the same list, by interval overlap (a run is open from `created_at` to `updated_at`, an open run until now).
+    Only successes whose neighbours are ALL in the list are used: a run that started less than the longest completed run after the list's first run may have been overlapped by runs the
+    list no longer holds, which would make early runs look as if they started under no load. The split is at the median of the runs open at start, low = at most the median.
+    Fewer than 12 usable runs, or fewer than 4 on a side, is "too few to say", not a number. It is an association: queue depth and duration both rise with a burst of pushes."""
+    spans = []
+    for r in mine:
+        start = parse_time(r.get("created_at"))
+        end = parse_time(r.get("updated_at")) if r.get("status") == "completed" else now
+        if start is not None and end is not None and end >= start:
+            spans.append((r.get("run_number"), start, end, r.get("status") == "completed" and r.get("conclusion") == "success"))
+    done = [x for x in spans if x[3]]
+    if not done:
+        return {"usable": 0, "enough": False}
+    first, longest = min(x[1] for x in spans), max(x[2] - x[1] for x in done)
+    usable = [(sum(1 for m, a, b, _ in spans if m != n and a <= s < b), e - s) for n, s, e, _ in done if s >= first + longest]
+    out: dict = {"usable": len(usable), "of_successes": len(done), "enough": False}
+    if len(usable) < 12:
+        return out
+    opens = sorted(o for o, _ in usable)
+    cut = opens[len(opens) // 2]
+    low, high = sorted(d for o, d in usable if o <= cut), sorted(d for o, d in usable if o > cut)
+    out.update({"min_open_at_start": opens[0], "max_open_at_start": opens[-1], "cut": cut, "low_n": len(low), "high_n": len(high)})
+    if len(low) >= 4 and len(high) >= 4:
+        out.update({"enough": True, "low_median": quantile(low, .5), "high_median": quantile(high, .5)})
+    return out
+
+
 def queue_view(runs: list[dict], now: float, workflow: str = GATE) -> dict:
     """The open runs of one workflow from ONE list of runs, oldest first (position 1 is the oldest), and what the list says about how runs end.
     A run is open while it is in progress, queued, waiting or pending; its age runs from `created_at` (the push), because a queued run waits too. `window` counts the
@@ -264,6 +292,7 @@ def queue_view(runs: list[dict], now: float, workflow: str = GATE) -> dict:
     times = [parse_time(r.get("created_at")) for r in mine]
     times = [x for x in times if x is not None]
     durations = duration_summary(mine)
+    durations["load"] = load_split(mine, now)
     for row in rows:                                  # where an open run's age falls among the runs that ended well; never a verdict
         row["longer_than"] = sum(1 for d in durations["success_seconds"] if d <= row["age_seconds"]) if row["age_seconds"] is not None else None
     return {"workflow": workflow, "durations": durations, "open": len(rows), "in_progress": sum(1 for r in rows if r["status"] == "in_progress"),
@@ -290,11 +319,18 @@ def render_queue(view: dict) -> list[str]:
                      f"p75 {human_age(d['p75'])}, p90 {human_age(d['p90'])}, max {human_age(d['max'])}")
     else:
         lines.append("  duration: no successful completed run in this list, so no distribution (not zero)")
+    ld = d.get("load") or {}
+    if ld.get("enough"):
+        lines.append(f"  load: of the {ld['usable']} successes whose neighbours are all in this list, the {ld['high_n']} that started with more than {ld['cut']} other runs open took a median {human_age(ld['high_median'])}, "
+                     f"the {ld['low_n']} with {ld['cut']} or fewer a median {human_age(ld['low_median'])}; none started with fewer than {ld['min_open_at_start']} open, so a run on an idle queue is not measured; "
+                     "an association, not a cause (queue depth and duration both rise with a burst of pushes).")
+    elif n:
+        lines.append(f"  load: too few usable runs to say whether more open runs lengthen a run ({ld.get('usable', 0)} whose neighbours are all in this list; at least 12, and 4 on each side of the median, are needed).")
     if d.get("other_seconds"):
         lines.append("  ended otherwise, listed apart: " + "; ".join(f"{k} {len(v)} ({', '.join(human_age(x) for x in v[:6])}{', ...' if len(v) > 6 else ''})" for k, v in d["other_seconds"].items()))
     if d.get("unusable"):
         lines.append(f"  {d['unusable']} completed run(s) without usable timestamps are not in it")
-    lines.append("  LIMITS: this is a bracket from one list of at most 100 runs of every workflow, not a calibrated threshold; durations also depend on how many runs were open at once, which this list does not hold per run; runs still open are not in it (a run that never ends cannot lengthen it); a position is a rank among past successes, not a verdict that a run is stuck.")
+    lines.append("  LIMITS: this is a bracket from one list of at most 100 runs of every workflow, not a calibrated threshold; durations may depend on how many runs were open at once (see the load line); runs still open are not in it (a run that never ends cannot lengthen it); a position is a rank among past successes, not a verdict that a run is stuck.")
     lines.append(f"  window: {view['window_runs']} runs of this workflow over {human_age(view['window_span_seconds'])} (one list of at most 100 runs of every workflow); completed: {done}")
     return lines
 
