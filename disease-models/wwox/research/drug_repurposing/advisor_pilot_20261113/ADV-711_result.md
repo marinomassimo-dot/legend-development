@@ -1,0 +1,53 @@
+# ADV-711 — the 29-day WM103 check re-run, the withdrawal question, and CLAIM 035's notes
+
+Orchestrator, 2026-12-19. Duplicate check: ADV-706/708 results and the three batches of today did not re-run the WM103 check or answer the withdrawal question. Nothing applied by this assignment (no batch, no edit of the working model, CLAIM 011, CLAIM 035 or BLOCK 2); the two corrections of my own earlier notes (patch location) are in `ADV-708_result.md` and the ADV238 candidate.
+
+## 1 · The check re-run (one fresh `legend-delegate`, sonnet, effort high; one delegate)
+Self-contained packet of copies (article text, supplement, figure images, the second paper's text) and a written rule to open nothing outside it; no author, no conclusions, no mark of which statements had been repaired. The sixteen statements of check 1, the four of check 2 and **the three Part 2 passages as wholes** were put to it. Its Write tool refused the report file, so the report came back as text and is held with the packet in job tmp (copies of third-party material, not committed). Figure values were read by the verifier with stated tolerances (survival about 2 days and 3 points; weight 0.2 g; glucose 3 mg/dL; clasping 0.15). It says it opened only packet files.
+
+| Part | Result |
+|---|---|
+| A, sixteen statements | **15 SUPPORTED** (five with a qualifier below), **1 not verifiable** from the packet (the second paper's figure was not in it; T14 stays what it was) |
+| B, R1 to R4 | R1, R2 SUPPORTED; **R3** supported as an attributed report of the authors' wording and OVERSHOOT as a bare claim ("partly corrects P20 glucose"); **R4 false as a premise** (see below; it was my own probe row in check 2 and feeds no sentence) |
+| C, the three Part 2 passages | **P1 SUPPORTED with one flag; P2 SUPPORTED with scope corrections; P3 OVERSHOOT** |
+
+What the re-run adds, with its readings (the verifier's, not mine unless stated):
+* **The word "threshold" occurs 0 times** in the article, its supplement and its PDF (T1). The paper writes "dose-dependent", "dose-response", "dose-responsive", "graded improvement", "therapeutic window".
+* **Fig 3B**: untreated knockout ends at about 17 days (median about 14); low dose last death at about 77 days (median about 47), none alive after; high dose plateau about 77%; control-injected wild type about 72% from about 125 days. The low dose is about 40 to 50% alive at day 60 (the curve steps at about day 60). **Qualifier: "no adult survival" is not a defined phrase; the authors' own wording is "did not survive to P90"; the verifier suggests "no survival beyond about P77".**
+* **P20 glucose panel**: plots wild type, low dose and high dose only; **the low dose is significantly below both wild type and high dose**, so no "intermediate improvement" can be read from the panel; it is the authors' sentence only (R1, R2).
+* **Weight and clasping**: intermediate on the panels (P10 weight is only about 0.4 g above knockout, and the weight panel carries no statistics).
+* **P2, scope of "two doses"**: the paper's Figure 2 adds two further doses of a vector without the post-transcriptional element, followed only to P40: the lower of them is reported as insufficient to rescue lethality, the higher as rescuing lethality and normalising growth and glucose. So "two dose points" is true of the Figure 3 series and not of the paper; and "an inference that it would give nothing is not supported" must be scoped to the Figure 3 low dose, since at the Figure 2 lower dose the authors report no rescue of lethality.
+* **P3 OVERSHOOT ("intermediate on the other families measured")**: gliosis was quantified for the low dose only against wild type and high dose, **the low dose is above wild type** (Iba1 about 16 against 9; GFAP about 3.0 against 1.7, significant) and above the high dose, not intermediate; P20 glucose and myelination are the authors' wording, with no readable panel for the low dose (myelination: images only, no knockout column); no low-dose arm exists for the spike-wave rate, behaviour or fertility.
+* **T16**: the figure S8B legend gives follow-up "till P300", not about one year; "no after-onset arm" is "not explored", not a tested negative.
+* **R4**: the untreated-knockout glucose baseline can be read in several places (Fig 1 at P14, Fig 2D, Fig S8D legend), not only at P10: my check-2 probe premise was false in a second way; it feeds nothing.
+
+### What this does to the text that is live now
+Part 1 notes (additive, live since 2026-11-20) were read against this:
+* **Note after line 251**: "the arm is intermediate on the other families measured" is **an OVERSHOOT in live text** (gliosis, P20 glucose, myelination as above). It is mine.
+* **Note after line 148**: "no adult survival" and "with two doses" carry the same scope problems (undefined "adult"; Figure 2).
+* **Note after line 103**: "intermediate on weight, clasping and survival to P60" holds; "two dose points" has the Figure 2 scope.
+* The old sentences' P20 glucose clause ("at P20 the low dose had not corrected hypoglycaemia") is **supported by the panel** (the low dose is significantly below wild type); not everything in the old wording is unsupported.
+
+I did **not** repair these (no ruling to touch a live current file today; a narrowing of my own note is still a batch). The verifier's replacement wordings are in its report and are quoted by passage in section 4 below for whoever decides.
+
+## 2 · Is withdrawal available without a replacement?
+**As a form, yes; as a free move, I cannot say it is, and the reason is not the word.**
+1. **The word is the wrong unit.** That the paper never writes "threshold" is true (T1) and is not itself the defect: an analysis may use a word its source does not. The defects of the old lines are three different things: **numbers** (about 90 and about 80 against about 77 and about 77), **a shape asserted from two points** ("not a graded continuum"), and **a rule of inference** (line 148). Only the second is a withdrawal candidate; the first is a correction toward the source (the Part 1 notes already state it) and the third replaces a guardrail.
+2. **What would dangle.** Line 148 ("dose calibration means clearing a threshold") and line 251 ("with the threshold qualification above") are written as consequences of line 103; the dose-ceiling note (line 152) calls "the dose reasoning above" a floor. Withdrawing line 103 alone leaves them pointing at nothing; withdrawing all three **removes a red guardrail against the inference "a lower dose would still help" without replacing it**. That is less asserted, and it is also a block lifted.
+3. **The record it would follow already hedges.** `CLAIM 011` carries the adjudication of 2026-10-21: the step on survival is read as strengthened and not established (a step and a steep continuum indistinguishable; card `C01` states the same). So the working-model headline is **stronger than the adjudicated claim it points at**; a withdrawal moves the working model **toward** the claim and **below** it (a step is the claim's reading, a withdrawn headline is not).
+4. **What it would still diverge from.** The mirror row 011 of BLOCK 2 still carries the pre-adjudication flag headline ("a threshold between the two doses"), and the weight leg of the adjudication ("false of weight") disagrees with the verifier's reading of the weight panel (intermediate, no statistics shown). Neither is touched by a three-sentence withdrawal; both belong to the coordinated piece that is not drafted.
+5. **On the consultation question**: on the letter of the rule ("Mirror on any non-zero scientific delta"), a removal changes what the working model asserts, so I read it as non-zero too. I do not self-certify an exemption for a removal, for the reason ADV gave for CLAIM 035. **Whether a withdrawal that asserts less is outside the rule is a reading for ADV.** The nearest thing available without a ruling is what is already live: the Part 1 notes withdraw the sentences by annotation, beside each one. What is missing is only that the notes themselves carry the overshoots of section 1.
+
+## 3 · CLAIM 035: are the Part 1 notes live beside the old sentences? **No, not symmetrically.**
+* In WM103 each of the three notes sits **directly after** the sentence it qualifies.
+* In CLAIM 035 the Part 1 content is one **Evidence boundary** field (B1 to B6, the D6 use constraint unchanged). In the record it begins about 3,900 characters in, after the Source, Wikilinks and Impact fields, in a record of about 10,200 characters. The **Title (the first line) and the Summary (starting about 900 characters in) still assert** the S9-independence and carry no marker; the Status line reads only "in observation". The Clinical-meaning warning (about 2,800 characters in) is unmarked as well.
+* **Beyond the record**: the S9-independence assertion stands in 14 analysis files (26 lines), two lines of the working model, one line of the discovery ledger, the needs file and the generated pages, and **none of them carries or points at the Evidence boundary field**. The needs row is the live example (ADV-712).
+* So a reader of CLAIM 035's Title or Summary, or of any of those followers, **is not warned**; a reader of the working-model lines 103, 148 and 251 is. ADV's "I will not assume the two are symmetric" is right: they are not. What would make CLAIM 035 symmetric without Part 2 is a pointer beside the Title and the Summary, which is an edit of CLAIM 035 and outside this assignment's perimeter.
+
+## 4 · The verifier's wording, by passage (for whoever decides; not applied)
+* **P1**: replace "no adult survival" by "no survival beyond about P77 (the authors: did not survive to P90)".
+* **P2**: scope "two dose points" to the Figure 3 series and note the two Figure 2 doses of the vector without the post-transcriptional element, followed only to P40; scope "an inference that it would give nothing is not supported" to the Figure 3 low dose.
+* **P3**: replace "intermediate on the other families measured" by: no survival beyond about P77; between knockout and high dose on weight (P10, P15), clasping (P18) and survival to P60; for P20 glucose and myelination the intermediate position is the authors' statement and cannot be read from a panel; for gliosis the low dose was quantified only against wild type and high dose (above wild type); no low-dose arm for spike-wave, behaviour or fertility.
+
+## 5 · What I did not do
+No batch; no repair of the live notes; no CLAIM 011, BLOCK 2 or CLAIM 035 edit; the two Part 2 candidates stay PROPOSED and unmodified; the Part 2 wording as drafted is **not** to be applied as it stands (P3 overshoots; P2 and P1 need the scope words above), whatever is ruled on consultation.
