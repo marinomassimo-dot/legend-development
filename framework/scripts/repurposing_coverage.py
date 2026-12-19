@@ -402,6 +402,31 @@ def action_contexts(assocs: list[dict]) -> list[dict]:
     return out
 
 
+PAPER_IN_SOURCE = re.compile(r"PMID\s?(\d{6,8})")
+PAPER_IN_RECEIPT = re.compile(r"FTR-\d{8}-(\d{6,8})-\d+")
+
+
+def assertion_paper_ids(a: dict) -> set[str]:
+    """The PMIDs an assertion names in its own `source` text or its `receipt` id (`FTR-<date>-<PMID>-<n>`); empty when it names none, which is not the same as one paper.
+    Papers only, from text the card already holds: no author list, no institution (ADV-678)."""
+    return set(PAPER_IN_SOURCE.findall(a.get("source") or "")) | set(PAPER_IN_RECEIPT.findall(a.get("receipt") or ""))
+
+
+def paper_counts(assertions: list[dict], pertinent_ids: list[str]) -> dict:
+    """How many distinct papers the listed pertinent assertions rest on, and how many assertions each paper carries. An assertion that names no paper is counted apart, so the
+    paper count is never read as complete when it is not."""
+    by_id = {a["id"]: a for a in assertions}
+    per_paper: dict[str, int] = {}
+    unnamed = 0
+    for aid in pertinent_ids:
+        papers = assertion_paper_ids(by_id.get(aid, {}))
+        if not papers:
+            unnamed += 1
+        for pm in papers:
+            per_paper[pm] = per_paper.get(pm, 0) + 1
+    return {"distinct_papers": len(per_paper), "assertions_per_paper": dict(sorted(per_paper.items(), key=lambda kv: (-kv[1], kv[0]))), "assertions_naming_no_paper": unnamed}
+
+
 def distinct_assertions(contexts: list[dict]) -> int:
     """How many DISTINCT assertions the listed contexts rest on. Two rows that are one source's record and another
     source's copy of it are one. Not a quality score and not independence: two unrelated sources may still share a
@@ -584,6 +609,10 @@ def make_priorities(rows, cells, need_by, cards, card_rows, need_cards, eff, har
                                                   "signs_vs_wild_type_only_not_a_disease_model_effect": L3["signs_direct_genotype_comparison_vs_wild_type_only"],
                                                   "signs_effect_in_wild_type_or_carrier_arm": L3["signs_effect_in_wild_type_or_carrier_arms"],
                                                   "reading_depths_in_cards": dict(collections.Counter(a["reading_depth"] for a in sel)),
+                                                  **paper_counts(sel, L3["assertion_ids"]),
+                                                  "paper_count_scope": "papers named in the assertions' own source text or receipt id; an assertion naming none is counted apart. Several assertions on one paper are one paper; "
+                                                                      "two papers are not shown independent by this count. AUTHOR OVERLAP / SAME GROUP IS NOT COUNTED: the held author lists live in files/ (not in the repository, so a regeneration "
+                                                                      "could not reproduce them) and no institution check is made; whether papers share a laboratory stays in the card's own words",
                                                   "note": "shared sources are not independent confirmations; nothing is pooled; harm and benefit stay separate"},
                 "counter_evidence": {"need_counter_evidence_items": len(need["counter_evidence"]), "intervention_signs_harm": L3["safety_signals_kept_apart"],
                                      "intervention_measured_null": (L3["signs_wwox_system_readouts"].get("null", 0) + L3["signs_case_reports"].get("null", 0))},

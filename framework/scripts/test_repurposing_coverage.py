@@ -961,5 +961,39 @@ class LoopPropagationIT8P5(unittest.TestCase):
         self.assertEqual(res["summary"]["needs"]["per_need"][nid]["wwox_system_observations"], before + 1)
 
 
+class PaperCounts(unittest.TestCase):
+    """ADV-678: assertions are not papers. The row says how many distinct papers its pertinent assertions rest on, and how many name none."""
+
+    A = [{"id": "a1", "source": "Obeid 2026 (PAPER 011; PMID 42422765; same laboratory)", "receipt": "FTR-20260814-42422765-06"},
+         {"id": "a2", "source": "Obeid 2026 (PMID 42422765)", "receipt": None},
+         {"id": "a3", "source": "an earlier vector paper", "receipt": "FTR-20260101-33333333-01"},
+         {"id": "a4", "source": "a review, no identifier", "receipt": None},
+         {"id": "a5", "source": "PMID 99999999", "receipt": None}]
+
+    def test_several_assertions_on_one_paper_are_one_paper(self) -> None:
+        got = cov.paper_counts(self.A, ["a1", "a2"])
+        self.assertEqual((got["distinct_papers"], got["assertions_per_paper"], got["assertions_naming_no_paper"]), (1, {"42422765": 2}, 0))
+
+    def test_an_assertion_naming_no_paper_is_counted_apart_and_never_as_a_paper(self) -> None:
+        got = cov.paper_counts(self.A, ["a1", "a3", "a4"])
+        self.assertEqual((got["distinct_papers"], got["assertions_naming_no_paper"]), (2, 1))       # the receipt id names a paper too; a4 names none
+
+    def test_only_the_pertinent_assertions_are_counted_not_every_assertion_on_the_cards(self) -> None:
+        self.assertEqual(cov.paper_counts(self.A, ["a1"])["distinct_papers"], 1)                    # a5's paper is on the card but not pertinent here
+
+    def test_the_committed_aav9_endpoint_families_rows_read_assertions_on_one_paper_and_say_group_is_not_counted(self) -> None:
+        d = json.loads((cov.COVERAGE / "priorities.json").read_text(encoding="utf-8"))
+        rows = [r for r in d["priorities"] if r["row_id"] == "INT:C04_aav9_endpoint_families"]
+        self.assertGreaterEqual(len(rows), 1, "the row this test is about is not in the committed file: the test examined nothing")
+        seen = {(r["criteria"]["evidence_quality_independence"]["listed_pertinent_assertions"], r["criteria"]["evidence_quality_independence"]["distinct_papers"]) for r in rows}
+        self.assertIn((7, 1), seen)                                                                  # seven assertions, one paper (ADV-677: 10 of 13 decisive assertions sit on it)
+        self.assertEqual({papers for _, papers in seen}, {1})
+        for r in rows:
+            eq = r["criteria"]["evidence_quality_independence"]
+            self.assertEqual(eq["assertions_naming_no_paper"], 0)
+            self.assertIn("AUTHOR OVERLAP / SAME GROUP IS NOT COUNTED", eq["paper_count_scope"])
+            self.assertNotIn("distinct_groups", eq)                                                  # no group count is published: author lists are not in the repository
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
