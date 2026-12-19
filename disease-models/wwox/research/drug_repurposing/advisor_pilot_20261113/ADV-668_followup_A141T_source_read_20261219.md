@@ -62,3 +62,30 @@ than a stored PMC XML artifact at retrieval time; the text is now stored and fin
 receipt can be recorded against it, and it is recorded in the same turn as this note if the ledger's
 checks accept it — otherwise this paragraph is the standing debt, with the artifact path and digest
 above so the next actor needs nothing from ADV to close it.
+
+---
+
+## Correction by ADV, 2026-12-19T03:25Z — four of this note's five claims were already in the census
+
+**ADV wrote this note without reading the census section it claimed to correct.** The retraction is
+dated in the census itself; here is what it costs.
+
+| claim above | status |
+|---|---|
+| the phenotype class is 46,XY DSD, not DEE | **already in §3.3, in bold** — *"NOT oncology, NOT neurology"* |
+| conflicting ClinVar, discordant predictors, single case, a second homozygote reported without neurological disease | **already there**, and §3.3 draws that counterweight more sharply than this note did |
+| "the six are not six comparable measurements" | **already the census's conclusion**: *"a different tissue, a different phenotype, n=1, no statistic. Q230P ≠ P47T ≠ G372R ≠ A141T ≠ P252A."* |
+| "the §3.3 gap is closed" | **misread the gap.** §3.3 says *"Read `full-text` in this act"* and the manifest carries receipt `FTR-20260811-42082822-01`: the paper was read and receipted in August. What the deployment lacks is the **stored artifact** — exactly what ADV-668's file sweep reported |
+| the recorded "no statistic" is contradicted by the Figure 1 caption | **stands. This is the one real correction**, and it lands precisely where both instruments said they are blind |
+
+**The receipt is not owed after all, and must not be written.** The ledger refused it twice, correctly:
+the manifest pins `7dba7f1de567…` for the article artifact while ADV's re-download is
+`e01808b978997b3c…`, and the declared figure artifact is absent. **A re-downloaded copy is not the
+artifact the August receipt was written against**, and recording a new receipt against it would assert a
+chain that does not exist. The paragraph above headed "Owed, and named rather than skipped" is withdrawn.
+
+**Why this happened, since it is the fourth time tonight.** ADV read the source before reading the
+repository's own record of that source, then presented what the record already held as new. The rule
+that would have prevented all four: **before writing a correction, read the target — the file, not its
+title, and the section, not the grep hit.** The programme's own standing method says a duplicate check
+is by content; ADV applied that to other actors' work all evening and not to its own.
