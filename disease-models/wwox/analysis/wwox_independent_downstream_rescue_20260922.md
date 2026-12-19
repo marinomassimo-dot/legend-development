@@ -1,5 +1,7 @@
 # What could be done for a WWOX-DEE patient WITHOUT restoring WWOX — a node map, a selectivity audit, and an outcome-width score
 
+> **Dated note 2026-12-19 (`BATCH_20261219_006`, ADV-727):** wherever this note states that WWOX's inhibition of GSK3β is «S9-independent», that phospho-S9 is unchanged by it, or that a phospho-S9 western would give a false negative, read the statement as withdrawn as worded: the source reports phospho-S9 unchanged only along a retinoic-acid time course in cells, and no experiment in it manipulates WWOX and reads S9. See `CLAIM 035` as rewritten on that date. The text below is left as written.
+
 **Node:** `DOWNSTREAM_NODE_MAP_AND_TRACTABILITY` · **Actor:** Scientist F · **Date:** 2026-09-22
 
 > **Non-canonical analysis artefact.** READ-ONLY toward the four scientific current files, every registry,

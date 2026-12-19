@@ -1,6 +1,6 @@
 {
-  "frozen_at": "2026-12-07T09:53:33Z",
-  "git_head_at_freeze": "02401647801d505d5457bd65fb6dd119e41d3eca",
+  "frozen_at": "2026-12-19T18:45:21Z",
+  "git_head_at_freeze": "657ebc2c46c14b15087939c0ad1f015dbf512793",
   "git_verification_policy": "baseline bytes must match HEAD; every declared input and output must match git_head_at_freeze:path via git cat-file; freeze commit must be an ancestor of HEAD",
   "inputs": {
     "authored_assertions": {
@@ -22,16 +22,16 @@
     "claim_registry": {
       "path": "disease-models/wwox/registries/claim_registry_current.md",
       "scope_block_sha256": {
-        "CLAIM 016": "e0029bee905b65700d06482842a43e65d27058deb5333d532768f5a6499cdd18",
+        "CLAIM 016": "d83cf337f123f6eb6610a763c9ede501eb2281048f2e4706eb5ff29c59016ca6",
         "CLAIM 024": "1e707c8326f7d0b1e0ced207ad1f55d470e82cf50c41605345bf40cd55e5d433",
-        "CLAIM 035": "8d119943c21ff5a75f7916bf366929fec8d09eb0e8abbf1cac42c6f6b44c0cc9"
+        "CLAIM 035": "be0f219beba92acdd45ed59f342f7eab3361f6b11388f7917937f04fd5020468"
       },
       "scope_blocks": [
         "CLAIM 016",
         "CLAIM 024",
         "CLAIM 035"
       ],
-      "scope_sha256": "b9048ab4360364cb852c44b3a9858b8e3e89f0146099aed4287aa43bf54cc077",
+      "scope_sha256": "9915315b9d4f2cb1d35bea21c58a3c007cb3d1f2615ff2b06c7c97503055bff3",
       "verification_policy": "sealed_scope"
     },
     "derivation_script": {
@@ -113,9 +113,9 @@
   "output": {
     "path": "disease-models/wwox/analysis/data/dismech_sidecar_016_024_035.jsonl",
     "records": 49,
-    "sha256": "4f1362052f39d9f03e5140c8ee46d43d8100130baccf25e66adeea2f59213dc0"
+    "sha256": "234c9ee79a49d243af39588d4b886a55701319b0bc38f2315db4130718fd8c85"
   },
-  "revision": "rev.22 (2026-12-07 English translation: BATCH_20261206_008/010/011 translated CLAIM 016/024/035 and PAPER 055/056; BATCH_20261206_021 added three field-label aliases to the derivation script and regenerated the sidecar, where only 14 raw_registry_span and 10 claim_source_field strings differ; translation fidelity rests on the translation batches' own checks)",
+  "revision": "rev.23 (2026-12-19: BATCH_20261219_006, MAJOR WM_v8.0, ADV-727 applying the ADV-723 proposal: CLAIM 035 Title, Summary and Clinical meaning stop asserting S9-independence, which the source does not contain, and one CLAIM 016 sentence carried the same assertion; the sidecar was regenerated with its own tool, three records differ (raw_registry_span strings of the records that quote those spans); sealed bytes were committed first at 657ebc2c4; absorbed drift: CLAIM 016, CLAIM 035)",
   "revision_history": [
     {
       "frozen_at": "2026-09-28T03:13:48Z",
@@ -140,9 +140,15 @@
       "git_head_at_freeze": "9f1e2d7b528259e2070bbd7b0f3e55f6e0e35a8c",
       "revision": "rev.21 (BATCH_20261128_004, 2026-11-28): CLAIM 016 additive dated clause of that batch; also absorbs two earlier committed batch drifts found at re-seal and traced before absorbing: CLAIM 035 (BATCH_20261120_001, additive evidence-boundary field) and PAPER 019 (BATCH_20261019_012 stale locator total; BATCH_20261019_027 reading update)",
       "revision_ordinal": 21
+    },
+    {
+      "frozen_at": "2026-12-07T09:53:33Z",
+      "git_head_at_freeze": "02401647801d505d5457bd65fb6dd119e41d3eca",
+      "revision": "rev.22 (2026-12-07 English translation: BATCH_20261206_008/010/011 translated CLAIM 016/024/035 and PAPER 055/056; BATCH_20261206_021 added three field-label aliases to the derivation script and regenerated the sidecar, where only 14 raw_registry_span and 10 claim_source_field strings differ; translation fidelity rests on the translation batches' own checks)",
+      "revision_ordinal": 22
     }
   ],
-  "revision_ordinal": 22,
+  "revision_ordinal": 23,
   "window": {
     "before_phase5_pr": "Run assert_exportable(). It supersedes the manual re-verification this field used to describe: it reports per-block drift and refuses to export over anything unacknowledged. The risk it protects against is unchanged \u2014 shipping a contribution derived from superseded claims.",
     "closed_on": "2026-08-06",
