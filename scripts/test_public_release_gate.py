@@ -321,6 +321,23 @@ class GateTests(unittest.TestCase):
     def homonym() -> str:
         return "".join(map(chr, (77, 97, 115, 115, 105, 109, 111))).lower()
 
+    def test_a_case_linkage_block_names_the_person_word_and_never_the_term_it_was_paired_with(self) -> None:
+        """ADV-695: the block names the person word (so a search word list can be trimmed by one noun, not by guesswork) and never the clinical or place term, which can be a dose or a country from a real sentence."""
+        for text, person, forbidden in (("A proband and lamotrigine appear.\n", "proband", ("lamotrigine",)),
+                                        ("A proband on 5 mg/kg.\n", "proband", ("5 mg",)),
+                                        ("The index patient seen in Italy.\n", "patient", ("Italy",))):
+            root = self.make_repo()
+            (root / "c.md").write_text(text, encoding="utf-8")
+            findings: list = []
+            GATE.scan_privacy_and_secrets(root, findings)
+            messages = [f.message for f in findings if f.severity == "BLOCK" and f.code in ("CLINICAL_CASE_LINKAGE", "GEOGRAPHIC_CASE_LINKAGE")]
+            self.assertTrue(messages, text)
+            for message in messages:
+                tail = message.lower().partition("person word:")[2]
+                self.assertIn(person, tail, message)
+                for term in forbidden:
+                    self.assertNotIn(term.lower(), message.lower())
+
     def test_search_guards_are_in_force(self) -> None:
         """A changed scan is searched in full, so a stale digest costs minutes and loses nothing. This says so."""
         self.assertEqual(

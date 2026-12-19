@@ -1699,9 +1699,12 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
                 "Parent-of-origin is linked to a person and a specific variant.")))
         # only the old substring negation would have silenced this one: see the function's docstring
         surfaced = person_context_is_explicitly_negated(local_context, whole_word=False)
+        # 2026-12-19 (ADV-695): the message names the PERSON word the rule matched (a word of the gate's own list), never the clinical or place term it was paired with: that
+        # one can be a dose or a country taken from a real sentence and would be copied into a public CI log. Three blocked search word lists in one day had to guess which noun.
+        person_word = re.sub(r"\s+", " ", marker.group(0)).strip()[:40]
         for rule, kind, message in (
-            (words.clinical, "CLINICAL_CASE", "Clinical regimen/sample detail is linked to a person/proband."),
-            (words.geography, "GEOGRAPHIC_CASE", "Geography is linked to a person/proband context."),
+            (words.clinical, "CLINICAL_CASE", f"Clinical regimen/sample detail is linked to a person/proband. Person word: {person_word!r}."),
+            (words.geography, "GEOGRAPHIC_CASE", f"Geography is linked to a person/proband context. Person word: {person_word!r}."),
         ):
             if not rule.search(window):
                 continue
@@ -1718,7 +1721,7 @@ def linkage_findings(text: str, rel: str, words: Words, may, has, search_all: bo
 
 # The search guards inside `scan_privacy_and_secrets` skip a search for a file that cannot match it. They were written
 # for ONE version of the scan: this is its digest. Any other version is searched in full (slower, never blind).
-GUARDS_WRITTEN_FOR = "06c6ed4fa0177ed5f8f3dae25bba112f9f1f895901cb9b72396288325b925ea8"   # 2026-12-14 B1+B2: guards re-read; the pre-checks (has_a, has_b, has_maternal, has_paternal) are unchanged and the new windows only narrow what a guarded match may pair; planted cases: test_the_verdict_on_an_embedded_graph_does_not_move_with_what_precedes_it, test_a_link_inside_one_long_record_is_caught_at_any_distance
+GUARDS_WRITTEN_FOR = "0028757437edb19b35905c5877986ea1a0cd29ccf12522ca9c17770cba174ce5"   # 2026-12-19 ADV-695: guards re-read; the only change is message text (the CLINICAL_CASE and GEOGRAPHIC_CASE messages append the matched PERSON word); no pre-check, pattern, window or finding key moved; planted cases: test_a_case_linkage_block_names_the_person_word_and_never_the_term_it_was_paired_with. Before it: 2026-12-14 B1+B2: guards re-read; the pre-checks (has_a, has_b, has_maternal, has_paternal) are unchanged and the new windows only narrow what a guarded match may pair
 
 
 def scan_source_digest() -> str:
