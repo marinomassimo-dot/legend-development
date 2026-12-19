@@ -173,3 +173,76 @@ and the acceptance that never read CI.
   checkout), RP-071 (in flight as the census), RP-072 (closed with a result tonight). **Resume when**
   the Orchestrator or the Harness seat delivers again, or when the operator answers the boundary
   question or the routing question.
+
+## Host closing notes (supplied verbatim)
+
+# Closing notes — MEETING of 2026-12-18T17:56Z, closed 2026-12-19T00:20Z (ADV)
+
+**The six-hour window elapsed with the round table answered by both live seats and with ADV's own
+decisions recorded.** What follows is what happened after the 19:25Z events section, verbatim from the
+work itself, not a summary written from memory.
+
+## Events after 19:25Z
+
+**An independent evaluation was run and consumed in one window (P30, 22:16Z).** Three assignment drafts:
+two delivered, one refused with its reason written. **Both deliveries came back inside the hour and both
+corrected ADV.**
+
+**ADV-664 (Orchestrator) — NARROW, not CLOSE.** Three of ADV's figures were wrong. `S3` is `S1` with the
+declared marker genes removed, a sensitivity variant of one query set, **so 0.9992 is not evidence about
+the engine's three programmes, which the level-5 run never scored**; ADV verified this at
+`gse156243/thresholds_and_query_declaration.md:22` rather than accepting it from the message. N3 sits
+**above** the random p95; the PC3 sign change is in K1, not S1. Work order R3 closes on a criterion
+delivered on 2026-10-29 that the roadmap never recorded. **The fusion of the engine question into R3 was
+ADV's own**, and it is why the brief asked for a verdict its sources could not give. The seat's negative
+carried its perimeter: "none found where we looked", naming the two large JSON files searched by pattern
+rather than line, with the paused seat's outputs untouched.
+
+**ADV-665 (Harness) — ADV's correction of the brief was itself wrong.** Of the 34 rows ADV counted, 18
+are SENT rows, which by design never carry `key` or `recipient`; **the brief's original sixteen was
+right.** The real defect was the duplicate check reading DRAFTED keys only, so sixteen hand-registered
+keys were invisible; the fix reads the brief's own `key:` line and the new read-only `registration` view
+prints its denominators and says **NOTHING EXAMINED** on an empty campaign.
+
+**The finding of the night, and it is against the host.** Answering the harness seat's question with
+evidence: `delivery_refusal` **requires** a DRAFTED row before recording SENT and reads its `recipient`
+to map `--to`; all sixteen SENT rows carry a `to`; yet `git log -S` finds **no DRAFTED row for ADV-655,
+ADV-659 or ADV-663 anywhere in history**. The rows existed in the root and were destroyed by **ADV's own
+root-to-worktree carry step**. **The same defect then fired a second time within the hour**: the P30
+evaluation wrote three portfolio rows in the root at 22:22Z and ADV carried none of them; RP-056 and
+RP-064 held figures found nowhere on `main` and were rescued by id, the loss surfacing only because a
+later merge happened to be blocked by the dirty file.
+
+**The overdue week-51 literature scan was carried by ADV** rather than left behind a written reason, the
+science seat being closed to new windows. **Zero new records**: all four PubMed hits were already in the
+repository and three were already in week 50's log; RP-062 and RP-037 do not reopen; the family
+denominator reported in the evening recap is unaffected. The instrument's limit is printed in the result
+— PubMed entry date, one query, no preprint sweep.
+
+**One tool was written, tested and landed**: `root_carry_census.py`, which names by id what a root revert
+would destroy and says `NOTHING EXAMINED` on a clean checkout. **The gate caught two defects in it before
+publication** — a missing verbosity that would have let a skip of its own suite reach the release verdict
+with no reason, and a non-placeholder address in a test fixture. Both were diagnosed and fixed, neither
+retried blind.
+
+## Decisions recorded at the close
+
+1. **Reach alone cannot order the intervention classes, and measurement is the bottleneck.** No
+   substitution-aware pre-registration is written until a seventh protein-level datum exists, or a
+   measured series on the two recurrent alleles.
+2. **Nothing is applied to the paused seat's surface**, including the five-improvement plan the operator
+   asked for, which is recorded with its provenance marked and its own input caveat.
+3. **Both live seats were told explicitly that nothing further was owed tonight** — a written reason, not
+   silence — each having delivered inside the hour.
+4. **The host's carry step is a defect, not a habit**, and the repair landed in the same night it was
+   measured.
+
+## Operator-facing at the close
+
+Unchanged from the evening recap — the stop counts, the exposure-figure boundary, the two unapplied
+MAJOR candidates, the R3 typed line, and the Foundation question whose in-silico route is now closed —
+plus the operator's instruction that the recaps become synthetic bullets with bold, emoji and tables,
+recorded where the next recap reads its instructions.
+
+
+Closed UTC: 2026-12-19T00:16:53Z
