@@ -20,7 +20,7 @@ U13	class of molecules	class or mechanism level (card-level assertions and unnam
 U14	class of molecules	Sodium Dichloroacetate	molecule	no	0		no WWOX-system assertion attributed to this member; 15 outside-WWOX assertion(s) attributed				15
 U14	class of molecules	tool compound(s) or precedent named in card E03_pdk_inhibition_dca	tool_compound	no	0		no WWOX-system assertion attributed to this member; 1 outside-WWOX assertion(s) attributed				1
 U14	class of molecules	class or mechanism level (card-level assertions and unnamed members)	class_level	no	0		no WWOX-system assertion attributed to this member				0
-U15	diet	Ketogenic diet (complex dietary intervention)	diet	yes	2	1 benefit, 1 null	clinician-reported seizure control on the ketogenic diet: no_change	35573960	complete_fulltext_read	A-KD-1; A-KD-4	2
+U15	diet	Ketogenic diet (complex dietary intervention)	diet	yes	2	1 benefit, 1 null	clinician-reported seizure control on the ketogenic diet: no_change	35573960; 36537114	complete_fulltext_read	A-KD-1; A-KD-4	2
 U16	molecule	Cannabidiol	molecule	no	0		no WWOX-system assertion attributed to this member				0
 U17	molecule	Ethosuximide	molecule	yes	1	1 benefit	PTZ-provoked behavioural seizure score, late phase of the hour (graphical reading): decrease	32000863	complete_fulltext_read	A-ETX-1	0
 U17	molecule	tool compound(s) or precedent named in card EB-ETX-01	tool_compound	no	0		no WWOX-system assertion attributed to this member; 1 outside-WWOX assertion(s) attributed				1

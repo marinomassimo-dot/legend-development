@@ -29,7 +29,7 @@
       "target_id": "seizure_burden",
       "endpoint": "clinician-reported seizure control",
       "direction": "DECREASE",
-      "source": "Chong 2023 case series as carried by CLAIM 042 (previously blind-audited reading, scientist-b)",
+      "source": "Chong 2023 (PMID 36537114) case series as carried by CLAIM 042 (previously blind-audited reading, scientist-b)",
       "locator": "CLAIM 042 Summary: «the institution of a ketogenic diet in patients 1, 2, and 4 notably improved seizure control»; Table 1 marks the three «Responded to ketogenic diet»",
       "epistemic_status": "DATO",
       "reading_depth": "partial_fulltext_read",

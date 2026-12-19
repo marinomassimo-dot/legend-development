@@ -14,7 +14,7 @@
   "disease-models/wwox/research/commit_candidates/CC-20261026-SCIENTIST-A-LUCASCLARKE-01.md"
  ],
  "coverage_status": "complete_fulltext_read",
- "declared_reading_gap": "No gap in the article text, the eight main figures, the eight supplementary figures, the supplementary methods or the seven supplementary tables read here. Not retrieved: the MetaboLights deposit MTBLS12344 (full 85 and 86 annotated metabolite tables, including any pyruvate row) and the ArrayExpress deposits E-MTAB-14948 and E-MTAB-14949; the supplementary tables carry only the significant metabolites, so whether pyruvate was tested is not established from the supplement. Table 2 (sleep correlation matrix) was read only for presence, not row by row.",
+ "declared_reading_gap": "No gap in the article text, the eight main figures, the eight supplementary figures, the supplementary methods or the seven supplementary tables read here. Not retrieved: the MetaboLights deposit MTBLS12344 (full 85 and 86 annotated metabolite tables, including any pyruvate row) [holdings note (2026-12-19, BATCH_20261219_001, CC-20261219-IT-MTBLS12344-HELD-01): the study's metabolite assignment file has been on disk since 2026-11-24 (14 rows, 12 distinct metabolites, identification level MSI:1 in all rows, no pyruvate row, no polyamine row); it is a different object from the full 85 and 86 annotated tables named here, and the raw-spectra bundle was not retrieved] and the ArrayExpress deposits E-MTAB-14948 and E-MTAB-14949; the supplementary tables carry only the significant metabolites, so whether pyruvate was tested is not established from the supplement. Table 2 (sleep correlation matrix) was read only for presence, not row by row.",
  "skills_considered": [
   {
    "skill": "legend-deepdive",

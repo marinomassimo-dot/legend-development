@@ -243,6 +243,8 @@ Exception to periodic BATCH_COMMIT. Admissible only for:
 
 Triple trigger — first to fire wins: **weekly** · **threshold (≥5 candidates)** · **manual**. Gated: trigger → automatic LINT → if PASS/WARN proceed; if BLOCK resolve first.
 
+**Who starts it (existing authority, none created):** the weekly and threshold triggers are conditions that `growth_anchors.py check` reports and nothing fires, so a batch begins when the Orchestrator starts it — it decides "whether a candidate is ready" and `CANONICAL_BATCH_COMMIT` under gates 0–5 (`roles/orchestrator.md`; §21d), on `main` as §21e leaves writable — usually on an ADV host assignment recorded as `MANUAL` with that assignment named as the starter, and crossing the threshold means only that the next batch propagates the candidates or records why not.
+
 ---
 
 ## 18. PARALLEL LEGEND

@@ -183,7 +183,7 @@
       "endpoint": "proportion of animals alive over time",
       "direction": "INCREASE",
       "source": "Obeid 2026 (PAPER 011, CLAIM 011; PMID 42422765; same laboratory as the 2021 vector paper; Wwox-null mouse, neuron-directed AAV9, WPRE-free dose study)",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[40], [46], [11]; Figure 3B",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[40], [46], [11]; Figure 3B; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [40] (Figure 3 panel B, artefact on disk) and by receipt FTR-20260810-42422765-03.",
       "epistemic_status": "DATO",
       "reading_depth": "complete_fulltext_read",
       "context": {
@@ -203,7 +203,7 @@
       "endpoint": "body weight series from birth",
       "direction": "INCREASE",
       "source": "Obeid 2026 (PAPER 011, CLAIM 011; PMID 42422765; same laboratory as the 2021 vector paper; Wwox-null mouse, neuron-directed AAV9, WPRE-free dose study)",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[41]; Figure 3C and 3D",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[41]; Figure 3C and 3D; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panels are named by manifest entry [41] (Figure 3 panels C and D, artefact on disk); receipt FTR-20261021-42422765-01 names them only inside a range of Figure 3 panels.",
       "epistemic_status": "DATO",
       "reading_depth": "complete_fulltext_read",
       "context": {
@@ -223,7 +223,7 @@
       "endpoint": "body weight series from birth",
       "direction": "INCREASE",
       "source": "Obeid 2026 (PAPER 011, CLAIM 011; PMID 42422765; same laboratory as the 2021 vector paper; Wwox-null mouse, neuron-directed AAV9, WPRE-free dose study)",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[41]; Figure 3C and 3D",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[41]; Figure 3C and 3D; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panels are named by manifest entry [41] (Figure 3 panels C and D, artefact on disk); receipt FTR-20261021-42422765-01 names them only inside a range of Figure 3 panels.",
       "epistemic_status": "DATO",
       "reading_depth": "complete_fulltext_read",
       "context": {
@@ -243,7 +243,7 @@
       "endpoint": "blood glucose at postnatal day 10",
       "direction": "NO_CHANGE",
       "source": "Obeid 2026 (PAPER 011, CLAIM 011; PMID 42422765; same laboratory as the 2021 vector paper; Wwox-null mouse, neuron-directed AAV9, WPRE-free dose study)",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[36], [37]; Figure 3E",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[36], [37]; Figure 3E; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the manifest entry [37] names Figure 3 panels E to H together (artefact on disk), so the letter E comes from this card's own annotation; no receipt names panel E alone.",
       "epistemic_status": "DATO",
       "reading_depth": "complete_fulltext_read",
       "context": {
@@ -263,7 +263,7 @@
       "endpoint": "blood glucose at postnatal day 10",
       "direction": "NO_CHANGE",
       "source": "Obeid 2026 (PAPER 011, CLAIM 011; PMID 42422765; same laboratory as the 2021 vector paper; Wwox-null mouse, neuron-directed AAV9, WPRE-free dose study)",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[36], [37]; Figure 3E",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[36], [37]; Figure 3E; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the manifest entry [37] names Figure 3 panels E to H together (artefact on disk), so the letter E comes from this card's own annotation; no receipt names panel E alone.",
       "epistemic_status": "DATO",
       "reading_depth": "complete_fulltext_read",
       "context": {
@@ -323,7 +323,7 @@
       "endpoint": "composite motor score (higher is worse)",
       "direction": "DECREASE",
       "source": "Obeid 2026 (PAPER 011, CLAIM 011; PMID 42422765; same laboratory as the 2021 vector paper; Wwox-null mouse, neuron-directed AAV9, WPRE-free dose study)",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[27]; Supplementary Figure S4",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[27]; Supplementary Figure S4; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [27] (Supplementary Figure S4 panels A to E, artefact on disk) and by receipt FTR-20260928-42422765-10.",
       "epistemic_status": "DATO",
       "reading_depth": "complete_fulltext_read",
       "context": {
@@ -343,7 +343,7 @@
       "endpoint": "composite motor score (higher is worse)",
       "direction": "DECREASE",
       "source": "Obeid 2026 (PAPER 011, CLAIM 011; PMID 42422765; same laboratory as the 2021 vector paper; Wwox-null mouse, neuron-directed AAV9, WPRE-free dose study)",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[27]; Supplementary Figure S4",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[27]; Supplementary Figure S4; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [27] (Supplementary Figure S4 panels A to E, artefact on disk) and by receipt FTR-20260928-42422765-10.",
       "epistemic_status": "DATO",
       "reading_depth": "complete_fulltext_read",
       "context": {
@@ -363,7 +363,7 @@
       "endpoint": "GFAP-positive cells in the timing experiment",
       "direction": "DECREASE",
       "source": "Obeid 2026 (PAPER 011, CLAIM 011; PMID 42422765; same laboratory as the 2021 vector paper; Wwox-null mouse, neuron-directed AAV9, WPRE-free dose study)",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[9], [10]; Supplementary Figure S8I",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[9], [10]; Supplementary Figure S8I; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [9] (Supplementary Figure S8 panel I, artefact on disk) and by receipt FTR-20260810-42422765-05.",
       "epistemic_status": "DATO",
       "reading_depth": "complete_fulltext_read",
       "context": {

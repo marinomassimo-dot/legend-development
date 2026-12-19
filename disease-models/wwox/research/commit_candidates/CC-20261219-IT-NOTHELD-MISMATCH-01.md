@@ -16,3 +16,9 @@ Held-since dates are file modification times in `files/`. "Written" is the date 
 ## Limits
 
 Name-based test (a path must carry the identifier); phrase list not exhaustive; 183 snapshot candidates unread; PMC6990504 (video) and PMID 18460020 (which figure) undetermined. A named file is not proof it is the denied object.
+
+## BATCH DISPOSITION — `BATCH_20261219_001` (2026-12-19, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, starter: ADV-698 and the 2026-11-25 selection rule), append-only
+
+**Status:** PROPAGATED (proposal 2 applied for two of three records; see below)
+
+Blind re-derivation of the held facts (all 12 objects held; every statement true when written, except the 2026-12-03 sentence on PMID 33914858 and, on blame date, `PMID24932569.json` line 721). Applied: (1) a holdings note beside the delivered documents, `advisor_pilot_20261113/ADV-698_holdings_note_PMID33914858.md` (the seven copies are delivered or frozen inputs and stay as written); (2) notes on `PAPER 177` and `PAPER 179` (reading depth not decided here); (3) notes on `DL-BIO-095`, `DL-METH-098`, `DL-MECH-011`; (4) notes in the four deep-dive manifests; (5) done through `CC-20261219-IT-MTBLS12344-HELD-01`. **Not applied:** `PAPER 204` (PMID 33958783): the record already carries a Reading update of 2026-10-20 that supersedes the sentence; (6) the delivered report keeps its sentence. Limit stated by the blind reader: file times can be bulk-copy times, so "held since" is an upper bound on the date, and for PMID 33914858 it is unresolved whether the sentence meant the retrieval route or the holdings.

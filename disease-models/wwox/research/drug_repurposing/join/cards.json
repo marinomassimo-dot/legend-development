@@ -3336,7 +3336,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-LI-001",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID32000863.json verbatim_locators.entries[0], [5], [22], [27]; Figure 7d lower (null) panel",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID32000863.json verbatim_locators.entries[0], [5], [22], [27]; Figure 7d lower (null) panel; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [27] (Figure 7d lower panel, artefact on disk); no receipt names the lower panel (receipts name panel d, which stacks three).",
       "measured_result_note": "Null panel: PTZ-alone N = 6 against PTZ plus lithium N = 7; a significance bracket is printed (entry 22: each of the three genotype panels carries its own four-star bracket). The paper states this null-only result in its text (entry 5) and never states the other two panels. The PTZ-alone null group of this experiment differs in late values from the PTZ-alone null group of the ethosuximide experiment (Figure 7b) by a comparable order to the ethosuximide effect (entry 27); whether the two control groups are separate cohorts is not stated.",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260804-32000863-01",
@@ -3680,7 +3680,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "cf8fb01ad3a0a07c89e8439da22e64783e6c62666185ecfda73fd68d87b996f2",
+   "input_sha256": "877fc4e2d23a517fd43c8a64f8fcd5692ed2f3bfa57db34e502efa9422e9a237",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -15552,7 +15552,7 @@
     "no_new_reading": "No paper was newly read in full for these cards. The Lucas-Clarke reading is scientist-a's (receipt FTR-20261026-42909904-01); the compound statements are abstract-level PubMed reads and registry-database retrievals (lucas_clarke_followup_20261026/).",
     "not_known": [
      "Whether PDH activity or pyruvate oxidation is altered in any WWOX-deficient human neural system.",
-     "Whether pyruvate was tested in the fly metabolomics (MTBLS12344 not publicly retrievable).",
+     "Whether pyruvate was tested in the fly metabolomics (MTBLS12344: the study is public and its metabolite assignment file is held, 14 rows, MSI:1, with no pyruvate row; a missing row in that list does not establish that pyruvate was not detected).",
      "Whether the Ldh rise diverts pyruvate from oxidation at all.",
      "Whether any organoid transcript difference or null on this card (deposit GSE156243) is independent of the CRISPR clone and of the batch: the sequenced knockout organoids are four of ONE clone (1B, from edit-spanning reads, ADV-244, SCI, 2026-11-25), the other clone (A2) was not sequenced, the comparator is two organoids of the parental line (the authors removed two of four wild-type libraries, one for failed quality control and one for not clustering), and the organoids appear to come from one batch (the authors' Methods: organoids from the same batch were used for all analyses unless stated otherwise; their reply to reviewers speaks of the batch of the RNA-seq; not stated as a measured fact for these six libraries), so a difference here is not shown to be a property of the knockout rather than of the clone or the batch. [IT 2026-11-25, ADV-244]"
     ],
@@ -16331,7 +16331,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "7d7876f0ef672f1fd3d452fdecc76f37e44629ca9512734e87803faef79d2296",
+   "input_sha256": "8db4369d0be09f40e508c8fff2f893ea2dfc4d339964b1fbafead54fd5c0e125",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -39279,7 +39279,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-AAV-SURV-LD",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[40], [46], [11]; Figure 3B",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[40], [46], [11]; Figure 3B; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [40] (Figure 3 panel B, artefact on disk) and by receipt FTR-20260810-42422765-03.",
       "measured_result_note": "Low-dose arm (n = 20): a staircase decline, median about day 48, extinct at about day 77; low dose postpones death and does not produce animals that reach three months (entry 11). A sign comparison alone would read this as the same direction as the high dose; it is a postponement, not a rescue. Repaired adverse audit on entry 40, not re-judged.",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260814-42422765-06",
@@ -39299,7 +39299,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-AAV-WT-HD",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[41]; Figure 3C and 3D",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[41]; Figure 3C and 3D; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panels are named by manifest entry [41] (Figure 3 panels C and D, artefact on disk); receipt FTR-20261021-42422765-01 names them only inside a range of Figure 3 panels.",
       "measured_result_note": "High dose about 15.6 g at day 30 against wild type about 17.5; no significance marker is printed on panel C at all. The two doses are superimposed at day 30 only; the low dose lags from P15 to P25.",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260814-42422765-06",
@@ -39319,7 +39319,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-AAV-WT-LD",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[41]; Figure 3C and 3D",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[41]; Figure 3C and 3D; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panels are named by manifest entry [41] (Figure 3 panels C and D, artefact on disk); receipt FTR-20261021-42422765-01 names them only inside a range of Figure 3 panels.",
       "measured_result_note": "Low dose about 15.3 g at day 30, equal to the high dose at P30 ONLY; the low-dose arm sits below the high-dose arm from P15 to P25 (about 9.5 against 12.5 g at P25; entry 41 withdrew any 'not dose-graded at any age'). The comparison is survivor-conditioned on the low-dose side (about 79 percent alive at day 30 against 100 percent), so any equality is between unequal denominators. The low-dose series is truncated at about day 60 without a stated cause. Repaired adverse audit on entry 41, not re-judged.",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260814-42422765-06",
@@ -39339,7 +39339,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-AAV-GLU10-HD",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[36], [37]; Figure 3E",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[36], [37]; Figure 3E; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the manifest entry [37] names Figure 3 panels E to H together (artefact on disk), so the letter E comes from this card's own annotation; no receipt names panel E alone.",
       "measured_result_note": "High dose about 113: not significant against wild type and not significant against the untreated knockout. The text says both doses partially corrected hypoglycaemia; the panel qualifies the text (entries 36, 37). [IT 2026-11-25, ADV-281: Fig 3E, postnatal day 10, Student t tests without multiplicity correction; the reference-item knockout arm (about 95 milligrams per decilitre) differs from wild type (about 129 milligrams per decilitre) at one star only; about 11 high-dose and 8 knockout points counted on the plot (no n in the legend): 'not significant against the untreated knockout' is not evidence of no effect.]",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260814-42422765-06",
@@ -39359,7 +39359,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-AAV-GLU10-LD",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[36], [37]; Figure 3E",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[36], [37]; Figure 3E; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the manifest entry [37] names Figure 3 panels E to H together (artefact on disk), so the letter E comes from this card's own annotation; no receipt names panel E alone.",
       "measured_result_note": "Low dose about 105: not significant against wild type and not significant against the untreated knockout. [IT 2026-11-25, ADV-281: Fig 3E; about 7 low-dose and 8 knockout points counted on the plot (no n in the legend); in Fig 3C (no statistics, no n) the low-dose mean weight at day 10 is about 4.8 g against about 4.4 g for the untreated knockout, and the low-dose curve is already above the knockout curve at day 5 (about 3.5 against 2.3 g) and day 15 (about 6.4 against 4.7 g), read by eye; the text reports partial low-dose improvement of hindlimb clasping at P18 and an intermediate glucose improvement at P20, while low-dose WWOX expression is shown in the main figures at P30; so the day-10 null is a single time point at which the low dose has only begun to separate from the knockout, and it is not evidence of no effect.]",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260814-42422765-06",
@@ -39419,7 +39419,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-AAV-MOTOR-HD",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[27]; Supplementary Figure S4",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[27]; Supplementary Figure S4; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [27] (Supplementary Figure S4 panels A to E, artefact on disk) and by receipt FTR-20260928-42422765-10.",
       "measured_result_note": "High dose about 0.3, not significantly different from wild type; the clearest graded dose-response of the study and it sits in a supplement.",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260814-42422765-06",
@@ -39439,7 +39439,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-AAV-MOTOR-LD",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[27]; Supplementary Figure S4",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[27]; Supplementary Figure S4; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [27] (Supplementary Figure S4 panels A to E, artefact on disk) and by receipt FTR-20260928-42422765-10.",
       "measured_result_note": "Low dose about 1.8: genuinely intermediate between knockout and high dose, three stars between low and high dose.",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260814-42422765-06",
@@ -39459,7 +39459,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-AAV-GFAP-P5HD",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[9], [10]; Supplementary Figure S8I",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42422765.json verbatim_locators.entries[9], [10]; Supplementary Figure S8I; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [9] (Supplementary Figure S8 panel I, artefact on disk) and by receipt FTR-20260810-42422765-05.",
       "measured_result_note": "High dose injected at postnatal day 5: about 5 against knockout about 44, not different from wild type. A different experiment from the dose study: it varies timing at one dose and supplies no low-dose arm. The high-dose identity of the arm rests on the supplement caption (the timing experiment, entry 10, concerns survival, weight and glucose panels S8A-D, not this panel). A glial change after a neuronal rescue does not identify a glial target.",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260814-42422765-06",
@@ -39855,7 +39855,7 @@
      "time_to_benefit": "UNKNOWN in humans. In the null mouse the discharge effect was recorded over one week starting about two weeks after birth."
     }
    },
-   "input_sha256": "1a71cc4a4d3e4a9ca12f7c65d036e30864be22bede77c7526a1f622977c9c7f1",
+   "input_sha256": "aacbf783c604cd4f44484f903e8e6b700a618a523bec4b6ec2fd7f58766662cd",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -42316,7 +42316,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_EXPERIMENT_IN_DEE_SYSTEM",
       "id": "DR-LI-001",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID32000863.json verbatim_locators.entries[0], [5], [22], [27]; Figure 7d lower (null) panel",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID32000863.json verbatim_locators.entries[0], [5], [22], [27]; Figure 7d lower (null) panel; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [27] (Figure 7d lower panel, artefact on disk); no receipt names the lower panel (receipts name panel d, which stacks three).",
       "measured_result_note": "Null panel: PTZ-alone N = 6 against PTZ plus lithium N = 7; a significance bracket is printed (entry 22: each of the three genotype panels carries its own four-star bracket). The paper states this null-only result in its text (entry 5) and never states the other two panels. The PTZ-alone null group of this experiment differs in late values from the PTZ-alone null group of the ethosuximide experiment (Figure 7b) by a comparable order to the ethosuximide effect (entry 27); whether the two control groups are separate cohorts is not stated.",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20260804-32000863-01",
@@ -42667,7 +42667,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "9b0186d7b998310513badba79ff2dc8ba31a6c51c4bb3101625c463e793897c6",
+   "input_sha256": "58458ec610b59762b7dd14f814c6d3fd1cbf83a2f4ee46657b0dd8d524ed9817",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -43170,7 +43170,7 @@
       "note": "Uncontrolled, unblinded, retrospective; the denominator of children placed on the diet is not stated, so three of five is a count of responders against cohort size and not a response rate; no count, score, latency or duration on the delivered surface.",
       "reading_depth": "partial_fulltext_read",
       "shared_origin": "one case series; the text says two of the five patients were previously published; Table 1's last row attributes variants (not individuals) to earlier reports for four patients, so reading patients 2 and 4 as the two is an inference from the table (the registry's own qualifier on CLAIM 042: the row reports whether a variant was reported elsewhere, so it names candidates while the three-new/two-published split is the text's)",
-      "source": "Chong 2023 case series as carried by CLAIM 042 (previously blind-audited reading, scientist-b)",
+      "source": "Chong 2023 (PMID 36537114) case series as carried by CLAIM 042 (previously blind-audited reading, scientist-b)",
       "target_id": "seizure_burden"
      },
      {
@@ -43308,7 +43308,7 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "b9e372ab4214cf56",
+     "digest": "add5961e9b173d0d",
      "locators": 1116,
      "origin_id": "R-05",
      "papers": 53,
@@ -44191,7 +44191,9 @@
        "receipt_events": 6,
        "receipt_id": "FTR-20260726-36537114-01",
        "repair_unverified": 3,
-       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "scope_basis": [
+        "A-KD-1"
+       ],
        "unaudited_contradictions": 0
       },
       {
@@ -44804,7 +44806,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "74ecc60314ee4ce00fa8521f01fb28778b8a3e84e31819964d3c6d89667926ea",
+   "input_sha256": "41b71b9eb8913d1a50c2bcb616885b288253df58b760047ec944793d3ccab7eb",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -44830,7 +44832,7 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "b9e372ab4214cf56",
+    "digest": "add5961e9b173d0d",
     "locators": 1116,
     "origin_id": "R-05",
     "papers": 53,
@@ -45713,7 +45715,9 @@
       "receipt_events": 6,
       "receipt_id": "FTR-20260726-36537114-01",
       "repair_unverified": 3,
-      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "scope_basis": [
+       "A-KD-1"
+      ],
       "unaudited_contradictions": 0
      },
      {
@@ -58364,7 +58368,7 @@
       "epistemic_status": "DATO",
       "evidence_scope": "WWOX_BIOLOGY_OTHER_CONTEXT",
       "id": "DR-E02-GEN-001",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42909904.json verbatim_locators.entries[51], [53], [54], [55], [56]; Fig 5E",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID42909904.json verbatim_locators.entries[51], [53], [54], [55], [56]; Fig 5E; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [53] (Figure 5E, artefact on disk); no receipt names panel 5E (receipts name panels 5A to 5C and the legend).",
       "measured_result_note": "Partial rescue to or above the control line at day 28; once; no Ldh-alone arm; Wwox mRNA not reported in the double-RNAi line; lactate not measured in it; lifespan and amyloid load not tested; the authors cite Ldh knockdown as detrimental in other fly amyloid models.",
       "reading_depth": "complete_fulltext_read",
       "receipt": "FTR-20261026-42909904-01",
@@ -59075,7 +59079,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "a6fd616225a77e4427753a7856579155da2883d411b293a06252ab62cb498785",
+   "input_sha256": "132f2bb540b0853228f06900b731a45c0eac3d5de2976b65ca6bcc45437dc6c2",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",

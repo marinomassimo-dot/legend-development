@@ -165,7 +165,7 @@
    "endpoint": "climbing height at days 14, 21 and 28",
    "direction": "INCREASE",
    "source": "PAPER 567 (published Lucas-Clarke 2026 article; Drosophila Alzheimer's-amyloid model; NOT WWOX EVIDENCE: a fly amyloid model, not WWOX-DEE); GENETIC perturbation of the target, not a compound",
-   "locator": "disease-models/wwox/research/deepdive_manifests/PMID42909904.json verbatim_locators.entries[51], [53], [54], [55], [56]; Fig 5E",
+   "locator": "disease-models/wwox/research/deepdive_manifests/PMID42909904.json verbatim_locators.entries[51], [53], [54], [55], [56]; Fig 5E; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [53] (Figure 5E, artefact on disk); no receipt names panel 5E (receipts name panels 5A to 5C and the legend).",
    "epistemic_status": "DATO",
    "reading_depth": "complete_fulltext_read",
    "context": {
