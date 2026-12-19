@@ -1,0 +1,21 @@
+== pass 1 (ADV-685_census.py)
+{
+ "record_files_scanned": 18072,
+ "lines_with_a_non_holding_phrase": 5986,
+ "phrase_lines_without_identifier": 4417,
+ "phrase_lines_with_identifier": 1569,
+ "files_under_files_dir": 56478,
+ "claim_id_pairs": 2656,
+ "distinct_ids": 1247,
+ "distinct_ids_named_by_a_file": 411,
+ "distinct_records_with_a_claim": 1039
+}
+pairs by id kind and named? {('PMID', False): 597, ('PMID', True): 903, ('PMC', False): 402, ('DOI', False): 227, ('DOI', True): 49, ('PMC', True): 169, ('GEO', True): 121, ('AE', True): 130, ('AE', False): 7, ('MTBLS', True): 20, ('GEO', False): 29, ('SRA', True): 2}
+== pass 2 (ADV-685_attribute.py)
+{
+ "attributed_phrases": 1302,
+ "dated_access_attempt_statements_excluded": 470,
+ "phrase_with_no_identifier_within_200_chars": 561,
+ "distinct_record_line_id_class": 797,
+ "with_a_held_file_of_the_denied_class": 228
+}
