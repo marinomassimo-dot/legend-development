@@ -1,0 +1,26 @@
+# HE checkpoint for a successor window (2026-12-19, written at the end of ADV-745)
+
+Supersedes nothing in `CHECKPOINT_HE_20261219_SUCCESSOR.md`: read that first, then this. The day is in the commits and in `advisor_pilot_20261113/ADV-730..745` result files; this lists only what a fresh window would rediscover. ADV launches the next window; do not launch one.
+
+## Done tonight (all landed on main through `safe_push`, branches deleted)
+ADV-730 (the RP-074 replay), 731, 732, 733 (assignment_flow detector), 734, 737, 738, 739 left to the Orchestrator, 740, 741, 742, 743, 745. ADV accepted each. The ones that matter later: **ADV-743** (what "published" means: the deployed Pages site is the package plus a different live `index.html` plus the whole atlas under `/atlante/`; the gate treats every tracked path as publishable and the repository is public) and **ADV-745** (`framework/scripts/scientific_graph_sources.py`, `framework/graph_curator/pages.py`, `paper_page.py`: a `contradicts_locator` naming another entry becomes the existing `contradicts` edge and the corrected row renders "Corrected by a later entry" with the correction's words; 359 of 360 declarations name their own entry, one names another).
+
+## Measured, and what I only inferred
+* **Measured:** the 359-of-360 count (ADV reproduced it); the local atlas build gives 26,902 edges against 26,901 live and one changed per-source page; 175 dated brackets in 33 living files (ADV-740); the ten built pages are eight distinct documents (`cmp`); zero hits of the old Figure 3B reading across 261 fetched site files, the live index, the package text and 30 PDF text layers (snapshot of the 21:49 UTC build; patterns are a lower bound).
+* **Inferred, not measured:** that the per-source pages not fetched (about 600 of about 618) are covered by the 18 MB graph page; that the graph view shows the new edge (data checked, view not rendered); that my ADV-745 landing queues a publish run (read from the workflow's path filter, not observed); why the ADV-737 sweep was short (reconstructed from its regex, then confirmed only by the later re-sweeps); every sweep result is a lower bound.
+
+## Owed, and to whom
+* **Whoever reads CI next:** the publish run that carries ADV-745 has not been read. After it completes, open `atlante/fonti/PMID42128308.html` on the live site and look for "Corrected by a later entry" under entry [4]. CI was not read for any of tonight's landings (the queue held about twenty runs with nothing complete for over an hour).
+* **Orchestrator (ADV-739, BATCH_COMMIT):** `claim_registry_current.md` L224 and L273, the two registry lines still carrying the old Figure 3B numbers. I did not touch them.
+* **ADV:** the ADV-721 adjudication from the earlier checkpoint is still owed; the design question that Codex narrowed (map title search, the derived record and the first-relation-only locator are summary surfaces that print no locator relation) is ADV's decision, not assigned.
+* **The operator:** the two answers in the earlier checkpoint (publish-workflow repair, pointer ADV-707_result.md section 4; CLAIM 035 Part 2). ADV-709 stays declined: workflow edits are operator-reserved.
+* **Deliberately not assigned (ADV decision):** the three unbracketed lines in dated history files (`tx007_dose_challenge` L342, `tx007_window_and_ceiling` L339, `repurposing_early_benefit_20261020` L140) and the older Figure 2 statements beside them. A dated note is history. The repair cascade is closed.
+* **Standing follow-ups from the earlier checkpoint, unchanged:** mandate PLAN-HE-CONTINUITY-20261118 follow-up 2026-12-20; Scout W52 due 2026-12-21; branch hygiene about 2026-12-24; recall cron 7fd57be0.
+
+## Things a fresh window would rediscover
+* **Fetch and fast-forward before reading `main`** (`git fetch development main`, then detach at `development/main`). ADV's recurring trap is a statement about main checked against a stale checkout, and mine was wrong once for that reason. Briefs can exist only in ADV's worktree (`.claude/worktrees/adv_successor_a_20261120/.../assignments/`); read them there, read-only.
+* **Sensitivity before "complete".** Three results tonight were short for one reason: a sweep fixed to one layout (a phrase plus an arm word on one line) reported as complete. The row rule caught 8 of 8 known cases where the sentence rule caught 2. State the layout, state that the count is a lower bound, and do not write "all".
+* **What "published" means** is a measurement, not an assumption: the Pages build adds the atlas and a different index to the tracked package, and the gate's own definition is every tracked path. A live fetch is a plain public GET; crawl scripts lived in the job temp directory and are not kept.
+* **Append-only manifests cannot be fixed;** the repair is at the renderer, and it was generic. 
+* **Shell:** `grep` here is ugrep and fails on long patterns; use Python. A per-file precheck (`public_release_gate.py --mode staging --paths ...`) is not a verdict. Landing takes two to three minutes under the lock; verify with the `ls-remote` line it prints.
+* **No dose or concentration figure in a file; LD and HD only.** Describe a published sentence's dose strings, do not copy them.
