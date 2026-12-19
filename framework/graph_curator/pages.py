@@ -123,6 +123,7 @@ def evidence_files(out, graph):
     by_paper = defaultdict(list)
     analyses = defaultdict(list)
     contrasts = defaultdict(list)
+    corrections = defaultdict(list)
     for a, b, kind, basis, note in graph["edges"]:
         if kind == "analysis linked to study":
             result = graph["nodes"][a]
@@ -135,6 +136,9 @@ def evidence_files(out, graph):
             })
         if kind == "located in paper":
             by_paper[b].append(a)
+        if kind == "contradicts" and note and a != b:
+            # a later entry declares, in its own words, that it corrects this one
+            corrections[b].append({"id": a, "anchor": graph["nodes"][a]["anchor"], "words": note})
         if kind in ("contradicts", "qualifies"):
             edge = {
                 "from": a,
@@ -160,7 +164,8 @@ def evidence_files(out, graph):
         number = paper["id"].split(":")[1]
         exported.append(number)
         locators = [
-            locate(graph["nodes"][node], source_url(graph["nodes"][node]), publisher_sources.get(node))
+            locate(graph["nodes"][node], source_url(graph["nodes"][node]), publisher_sources.get(node),
+                   corrections.get(node))
             for node in dict.fromkeys(by_paper[paper["id"]])
         ]
         details = "fonti/PMID" + number + "-passaggi.json"

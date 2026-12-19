@@ -232,6 +232,27 @@ class ScientistGraphTest(unittest.TestCase):
         self.assertEqual((route["relation"], route["direction"], route["basis"]), ("qualifies", "in", path + "|entries[1]"))
         self.assertFalse(atlas.walk(graph, a, b, 0, 2)["found"])
 
+    def test_a_correction_declared_at_another_entry_points_at_the_corrected_one(self):
+        """ADV-745: entry 4 of one manifest was withdrawn by a later append-only entry and nothing pointed at it.
+
+        A `contradicts_locator` naming ANOTHER entry becomes the existing "contradicts" edge, carrying the
+        declared words; one naming the entry itself is that entry's own revision note and makes no edge.
+        """
+        g = src.Graph()
+        path = src.RESEARCH + "deepdive_manifests/PMID12345678.json"
+        words = "The statement in entry 0 is withdrawn."
+        data = {"pmid": "12345678", "verbatim_locators": {"entries": [
+            {"proposition": "old statement", "snippet": "first", "anchor": "results"},
+            {"proposition": "own revision", "snippet": "second", "anchor": "panel B",
+             "contradicts_locator": {"manifest": path, "entry": 1, "what_changed": "re-read"}},
+            {"proposition": "correction", "snippet": "third", "anchor": "later",
+             "contradicts_locator": {"manifest": path, "entry": 0, "what_changed": words}}]}}
+        src.manifest(g, path, json.dumps(data))
+        g.finish()
+        ids = [g.aliases[path + "|entries[" + str(i) + "]"] for i in range(3)]
+        found = [e for e in g.edges if e[2] == "contradicts"]
+        self.assertEqual([(a, b, note) for a, b, _, _, note in found], [(ids[2], ids[0], words)])
+
     def test_evidence_identity_and_cross_reference_have_different_edges(self):
         g = src.Graph()
         data = {"kind": "claim_node", "id": "CLAIM 001", "evidential_papers": ["PAPER 001"],

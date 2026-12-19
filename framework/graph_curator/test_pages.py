@@ -424,6 +424,22 @@ class PublicAtlasTest(unittest.TestCase):
         self.assertIn('href="https://example.org/supplement">Supplementary Fig. S7G</a>', article)
         self.assertEqual(evidence["source"]["record"], "fonti/PMID42397075.html#" + locator_id)
 
+    def test_a_corrected_entry_carries_the_words_of_its_correction(self):
+        """ADV-745: a reader who stops at the withdrawn entry must still learn it was withdrawn."""
+        old = {"id": "PMID:1:old", "anchor": "entries[4]", "label": "no treated arm survives", "details": {"surface": "body"}}
+        new = {"id": "PMID:1:new", "anchor": "entries[25]", "label": "CORRECTION OF entries[4]", "details": {"surface": "body"}}
+        words = "The statement is withdrawn: the held text reports rescue at the higher dose."
+        rows = [locate(old, "atlante-wwox.html#old", None, [{"id": "PMID:1:new", "anchor": "entries[25]", "words": words}]),
+                locate(new, "atlante-wwox.html#new")]
+        self.assertEqual(rows[0]["corrected_by"][0]["words"], words)
+        self.assertNotIn("corrected_by", rows[1])
+        article = paper_page("1", rows, "https://pubmed.ncbi.nlm.nih.gov/1/")
+        before, after = article.split('id="PMID:1:new"')
+        self.assertIn("Corrected by a later entry (entries[25])", before)
+        self.assertIn(words, before)
+        self.assertIn('href="#PMID:1:new">Read the correction', before)
+        self.assertEqual(article.count("Corrected by a later entry"), 1)
+
     def test_compact_mode_reads_the_same_edition_and_goal_values(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

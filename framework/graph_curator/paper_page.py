@@ -27,7 +27,7 @@ STATUS = {
 }
 
 
-def locate(node, record, publisher_source=None):
+def locate(node, record, publisher_source=None, corrected_by=None):
     fields = node["details"]
     tag = str(fields.get("found_or_sought", "")).strip()
     match = re.match(r"^(found|sought)\b", tag, re.I)
@@ -46,6 +46,8 @@ def locate(node, record, publisher_source=None):
     }
     if publisher_source:
         result["publisher_source"] = publisher_source
+    if corrected_by:
+        result["corrected_by"] = corrected_by
     return result
 
 
@@ -91,6 +93,11 @@ def page(number, rows, url, derived=()):
                 '</p><p><a href="' + e(publisher["url"]) + '">' + e(publisher["label"]) + "</a>"
                 if publisher else ""
             )
+            notice = "".join(
+                '<p class="corrected"><strong>Corrected by a later entry (' + e(c["anchor"]) + "):</strong> "
+                + e(c["words"]) + ' <a href="#' + e(c["id"]) + '">Read the correction</a></p>'
+                for c in item.get("corrected_by", [])
+            )
             entries.append(
                 '<li' + fragment + '><a href="../'
                 + e(item["record"])
@@ -101,7 +108,9 @@ def page(number, rows, url, derived=()):
                 + "<p>"
                 + e(item["finding"])
                 + primary
-                + "</p></li>"
+                + "</p>"
+                + notice
+                + "</li>"
             )
         parts.append(
             "<details><summary>"
@@ -113,7 +122,7 @@ def page(number, rows, url, derived=()):
     total = summarize(rows)["reading_status"]
     counts = " · ".join(e(STATUS[k]) + ": " + str(v) for k, v in total.items())
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMID {e(number)} · LEGEND Atlas</title>
-<style>body{{max-width:860px;margin:2rem auto;padding:0 1rem;background:#f6f7f3;color:#172e28;font:16px/1.5 system-ui}}a{{color:#135e4b}}h1,h2{{font-family:Georgia,serif;font-weight:500}}summary{{cursor:pointer;font-weight:600}}details{{padding:.75rem;background:white;border:1px solid #c3d5cb;margin:.5rem 0;border-radius:4px}}li{{padding:.5rem 0;overflow-wrap:anywhere}}li p{{margin:.25rem 0}}li:target{{background:#e2eee7;outline:2px solid #135e4b}}</style>
+<style>body{{max-width:860px;margin:2rem auto;padding:0 1rem;background:#f6f7f3;color:#172e28;font:16px/1.5 system-ui}}a{{color:#135e4b}}h1,h2{{font-family:Georgia,serif;font-weight:500}}summary{{cursor:pointer;font-weight:600}}.corrected{{border-left:4px solid #a4341e;padding:.4rem .7rem;background:#fff4ef}}details{{padding:.75rem;background:white;border:1px solid #c3d5cb;margin:.5rem 0;border-radius:4px}}li{{padding:.5rem 0;overflow-wrap:anywhere}}li p{{margin:.25rem 0}}li:target{{background:#e2eee7;outline:2px solid #135e4b}}</style>
 <a href="../">LEGEND Atlas</a><main><h1>Study PMID {e(number)}</h1><p><a href="{e(url)}">Open the study on PubMed</a> · <a href="../atlante-wwox.html#PMID%3A{e(number)}">Open the graph node</a></p>
 {findings}<h2>Recorded passages ({len(rows)})</h2><p>{counts}</p><p>The status reflects how the lab recorded the passage. Consult the cited model, conditions, and panel to establish the experimental result.</p>{"".join(parts)}</main>
 <script>
