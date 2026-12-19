@@ -1,0 +1,32 @@
+# ADV-721 result (HE, 2026-12-19): weakness 2 is live, one phrase in one record clears 25 PMIDs; weakness 1 is not live today
+
+Report and measurement only. **The function `unread_premises` in `framework/scripts/session_self_eval.py` is unchanged; nothing in the registries, queue or ledger touched.** Everything below was run read-only over the tracked files, reproducing the function's own population (308 PMIDs cited in the reasoning files; the receipt ledger read through the same helper the function uses). No dose, no individual-level description. Not medical advice.
+
+## Answer first
+* **Weakness 2 (`blocks[0]`, the first block holding the identifier) is live today.** The function reports **0** unread premises (baseline 0). With the phrase required in the PMID's own record, it would report **25**. All 25 are cleared by **one occurrence of the phrase "full text reviewed" in one record of another paper.**
+* **Weakness 1 (no negation handling) is not live today:** 0 negated occurrences in the registry. It is wrong in principle and harmless in fact, and one anchoring change would remove it without a negation list.
+
+## 1. What the function does in the registry as it is
+The registry is split on `## PAPER `. **The block that starts at `## PAPER 032` (line 747) runs to the next `## PAPER` heading at line 6555: 5,808 lines, about 346 KB, 16% of the file, because the 369 `## CORPUS` records after it (197 `CORPUS P…`, 169 `CORPUS-STUB-…` and an appendix) do not start with `## PAPER ` and so belong to it.** For any PMID that is named inside that block, the "first block containing the identifier" is PAPER 032, and the test asks whether the **phrase occurs anywhere in the 5,808 lines.**
+
+**The phrase occurs once in that block: in the record `CORPUS P308` (PMID 24510053, "a corpus placeholder promoted to a read record").** That single occurrence clears every other cited PMID whose first mention is inside the block.
+
+## 2. The measurement (weakness 2)
+Of the 308 PMIDs cited in the reasoning files (`analysis/`, `therapeutics/`, `meta/`): **114** cleared by a standing `complete_fulltext_read` receipt, **168** by a mention in the full-text queue file (a third substring test, see section 5), **26 by `blocks[0]`**, none unread.
+Of the 26, **25 have their own registry record (found by the PMID on its `Identifier:` line) and in that record the phrase does not occur**; **1 is correctly cleared** (PMID 39420317, own record PAPER 028 says it). For the 25, **the first block is PAPER 032 and it is the block, not the record:**
+33565365, 38161429, 34359949, 41124647, 39894307, 32389029, 39039877, 34140629, 32764489, 31752354, 21520031, 23197378, 22213016, 29662317, 31056747, 26857392, 31123603, 25720522, 25662954, 37615513, 28045433, 40327201, 27339895, 35290621, 25703206.
+What the ledger says about them: **none has a standing `complete_fulltext_read` receipt** (that would have cleared them earlier). **17 have receipt events at lower depth** (`partial_fulltext_read`, `abstract_only`, `queried_not_full_read`) and **8 have no receipt event.** So the function's own docstring case (a paper load-bearing in a reasoning file that nobody read completely and that has no declared debt) holds for these 25, and the ratchet reports 0.
+Mutation check by reasoning on the data: remove the one occurrence in CORPUS P308 and all 25 become unread; add the phrase to any new record in that block and any PMID named there is cleared. The result depends on one sentence in an unrelated record.
+
+## 3. Weakness 1: probed, not live
+* The phrase occurs in 22 of 954 records; **21 sit immediately after `**Evidence depth:** `**, the field it belongs to. **0 occurrences are negated** (searched "no", "not", "never", "without", "none", "neither", and "false", "pending", "absent" after it, within the sentence).
+* The 22nd is a **quotation of a withdrawn value** in PAPER 005 ("Before 2026-08-10 this field said *«full text reviewed ...»*"). Not live: the PMID that record holds is cleared by a receipt, never by this block. **It is the shape the function cannot tell from an attestation**, so I report it as latent.
+* So what ADV found is right in principle and was not yet bitten: a record written "no full text reviewed" would clear its own PMID.
+
+## 4. The proposed fix, probed (not applied)
+**Own record, phrase in its field:** split on `## (PAPER|CORPUS)` headings (record, not block); select the record whose **`Identifier:` line** carries the PMID (954 of 954 records have an `Identifier:` line; **0 carry more than one PMID**, 14 carry none); require the phrase **at the start of the `Evidence depth:` field** (`**Evidence depth:** full text reviewed`).
+Probes: against the real registry the anchored phrase matches **21 of the 22** (the quotation in PAPER 005 is excluded, correctly); against four synthetic fields: "no full text reviewed" False, "not full text reviewed" False, "full text reviewed" True, quoted past value False. **It has a residue one level down, stated:** "full text reviewed: false" at the start of the field still matches (0 occurrences today); the anchor removes the honest-phrasing bypass (the case ADV hit) without a negation list, and does not remove a hostile or sloppy continuation. Closing that needs the field value to be an enumerated value, which is a registry-format decision, not a regex.
+**Why I did not land it:** with the own-record predicate the function reports **25** and the manifest ratchet `unread_premise_baseline` is **0**. Landing the fix alone turns a gate red on debt the system could not see; landing it with the baseline moved is weakening a ratchet, which the brief rules out. **The honest sequence is one commit: the predicate, plus the 25 entries in the full-text queue** (declared reading debt, the route the docstring already names as legitimate), so the ratchet stays 0 and the debt becomes visible. The queue is not one of the four scientific current files, but whether 25 PMIDs should be queued, and in what order, is a reading-priority decision for whoever owns the queue.
+
+## 5. One adjacent observation, not measured
+The queue route is `pmid in queue_text`, a substring over the whole file; a PMID named in a queue note that says it is NOT queued would clear it. 168 PMIDs clear that way. **The one measurement that would decide it:** for those 168, count how many appear only in a line that is not a queue entry. I did not run it.
