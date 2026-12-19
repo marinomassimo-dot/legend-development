@@ -34,9 +34,9 @@ annotations is reported below whatever it happens to be.
 | Nodes carrying a biological scale | 0 |
 | Deep-dive manifests read | 600 |
 | …of which bound to at least one claim | 97 |
-| Propositions scanned | 9722 |
-| …carrying a relational connective | 2047 |
-| …locator-backed candidates | 2007 |
+| Propositions scanned | 9723 |
+| …carrying a relational connective | 2048 |
+| …locator-backed candidates | 2008 |
 | …locator-backed and bound to a claim | 453 |
 
 The scanned population is three declared surfaces and no others: every claim
@@ -60,7 +60,7 @@ regex sweep of one would produce fragments wearing an extraction's authority.
 | CLAIM 008 | WOREE and SCAR12 form a genotype-phenotype spectrum | consolidated baseline | DATO | Clinical spectrum / genotype-phenotype | NOT_ANNOTATED | 0 | 3 |
 | CLAIM 009 | WWOX deficiency plausibly alters mitochondrial quality control, redox and energy efficiency | in observation | INFERENZA | P5 — metabolism / mitochondria / redox / | NOT_ANNOTATED | 7 | 12 |
 | CLAIM 010 | Mitophagy may be more relevant than senolytics for WWOX-related mitochondrial dysfunction | background only | IPOTESI | P5 — metabolism / mitochondria / mitopha | NOT_ANNOTATED | 0 | 0 |
-| CLAIM 011 | AAV9-hSynI-hWWOX in Wwox-null murine model: durable survival rescue at the high dose only; dose- | flagged for review | DATO preclinico (full text reviewed) | P7 — gene therapy readiness; P4 — myelin | NOT_ANNOTATED | 11 | 1 |
+| CLAIM 011 | AAV9-hSynI-hWWOX in Wwox-null murine model: durable survival rescue at the high dose only; dose- | in observation | DATO preclinico (full text reviewed) | P7 — gene therapy readiness; P4 — myelin | NOT_ANNOTATED | 11 | 1 |
 | CLAIM 012 | Severe neonatal-fatal WWOX phenotype with initially normal MRI: genotype-severity heterogeneity | consolidated baseline | DATO descrittivo (full text reviewed) | clinical spectrum / genotype-phenotype | NOT_ANNOTATED | 0 | 1 |
 | CLAIM 013 | In WWOX-DEE, biallelic null/null genotypes associated with a higher risk of seizures, hypertonia | in observation | DATO with declared methodological limits | Clinical spectrum / genotype-phenotype / | NOT_ANNOTATED | 0 | 2 |
 | CLAIM 014 | WWOX loss perturbs prenatal cortical development, neuronal migration and cortical maturation acr | consolidated baseline | DATO | P3 — neurodevelopment / migration / cort | NOT_ANNOTATED | 0 | 3 |
@@ -322,14 +322,14 @@ each side is a reading, and every record carries `endpoints_resolved: false`.
 | Source | Candidates |
 |---|---|
 | claim_title | 21 |
-| locator_proposition | 2007 |
+| locator_proposition | 2008 |
 | working_model_mirror_title | 19 |
 
 | Connective class (lexical) | Candidates |
 |---|---|
 | AMBIGUOUS_LEXICAL_FORM | 1472 |
 | ARROW | 18 |
-| ASSOCIATIVE | 90 |
+| ASSOCIATIVE | 91 |
 | CAUSAL | 363 |
 | DEPENDENCY | 104 |
 
@@ -378,6 +378,6 @@ carried no connective from the lexicon.
 ## Provenance
 
 Derived from 603 input files; digest
-`b56a5903af8e0baf`. Sources: the claim, paper and
+`7763587ba1c2ac31`. Sources: the claim, paper and
 working-model registries, and every deep-dive work manifest.
 

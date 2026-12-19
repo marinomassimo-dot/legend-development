@@ -70,3 +70,6 @@ Part 1 was propagated in `BATCH_20261120_002`. Part 2 (rewording of the three wo
 **Status:** PART 2 STAYS PROPOSED (not applied)
 
 Part 1 was propagated earlier (see the dispositions above). Part 2 is class MAJOR and the operator's reserved item; nothing to propagate here, and this batch did not touch it.
+
+## BATCH DISPOSITION (2026-12-19, `BATCH_20261219_007`)
+**Status:** PART 2 SUPERSEDED by `CC-20261219-IT-ADV729-DOSE-FAMILY-01` (propagated in `BATCH_20261219_007`, MINOR, `WM_v8.1`): the rewording of the three working-model sentences, the `CLAIM 011` Status move and the mirror row 011 were applied there from the text drafted in ADV-723 and repaired in ADV-726, not from the Part 2 drafted here. Part 2 is not to be applied. Part 1 stays as propagated.

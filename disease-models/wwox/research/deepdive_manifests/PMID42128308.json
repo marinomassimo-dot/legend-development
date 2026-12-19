@@ -90,6 +90,12 @@
    "path": "files/fulltext/PMID42128308_Aqeilan2026_assets/fig4_overview_p4_300ppi.jpeg",
    "sha256": "91f71b6c19b8324a61a113585a65f18270aca0412308c231180f09475ceb166d",
    "kind": "figure"
+  },
+  {
+   "path": "files/fulltext/PMID42422765_Obeid2026_PMC_2026-09-27.xml",
+   "sha256": "7bea83346b708e541d2c432e5da4029f69673e1abc3c6fe70926ad0e3ec2eef2",
+   "kind": "article_text",
+   "note": "Held text of PMID 42422765 (its own manifest declares the same bytes); declared here for the correcting entry 25 only, 2026-12-19 (BATCH_20261219_007, ADV-729)."
   }
  ],
  "verbatim_locators": {
@@ -328,6 +334,26 @@
     "anchor": "Section 10.4; the DOIs are in the reference list entries for Steinberg et al. 2024 and Obeid et al. 2026",
     "panel_text_relation": "text_only",
     "found_or_sought": "sought — I enumerated the bibliography expecting a harvest of new targets and found instead that two of its citations point at earlier versions of papers I had just closed"
+   },
+   {
+    "proposition": "CORRECTION OF entries[4] (APPEND-ONLY; entries[4] stays as written, as history). entries[4] states that in PMID 42422765 'no treated arm survives' at the two Figure 2 doses. That is withdrawn. The held text of PMID 42422765 reports, for its Figure 2, that exclusion of WPRE at the lower dose was insufficient to rescue lethality in KO mice, that the WPRE-containing vector at the same dose gave survival comparable to WT, and that increasing the WPRE-lacking vector to the higher dose was associated with improved outcomes including rescue of lethality; the paper's own persisted manifest (PMID42422765.json, entries L593 and L608) has carried that correction since 2026-10-23. The Figure 2B arms are plotted only to about day 25 to 31 (that manifest), so they bear on durability not at all; the statement in entries[4] that survival 'has a threshold' between the two long-term doses concerns the two Figure 3 arms only, and two long-term arms cannot locate a threshold or tell it from a steep gradient (CLAIM 011, now in observation). Blind text-only audit of the withdrawn clause, one auditor, who was not given the replacement wording: UNSUPPORTED (the text contradicts it; the auditor also confused which arms are lower, so the verdict is read only for the clause, and the dose bracketing is taken from the paper's manifest).",
+    "snippet": "Increasing the dose of the WPRE-lacking vector to",
+    "surface": "body",
+    "artifact": "files/fulltext/PMID42422765_Obeid2026_PMC_2026-09-27.xml",
+    "anchor": "Results, section 'Removal of WPRE enables controlled WWOX expression while maintaining therapeutic efficacy', paragraph after the Figure 2B sentence; sentence also read: 'At a dose of ... vg, exclusion of WPRE was insufficient to rescue lethality in KO mice, whereas treatment with WPRE-containing vectors at the same dose resulted in survival rates comparable to WT (Figure 2B)'",
+    "panel_text_relation": "text_only",
+    "found_or_sought": "found — re-read of the held text of PMID 42422765 on 2026-12-19 (ADV-729, part A), prompted by ADV-723/ADV-726 and checked by one blind text-only audit",
+    "contradicts_locator": {
+     "manifest": "disease-models/wwox/research/deepdive_manifests/PMID42128308.json",
+     "entry": 4,
+     "what_changed": "The statement 'no treated arm survives' at the two Figure 2 doses of PMID 42422765 is withdrawn: the held text reports lethality rescue at the higher WPRE-free dose and survival comparable to WT for the WPRE-containing arm at the lower dose; only the lower WPRE-free arm is reported insufficient; the Figure 2 arms are plotted only to about day 25 to 31.",
+     "audit": {
+      "auditors": 1,
+      "verdicts": [
+       "UNSUPPORTED"
+      ]
+     }
+    }
    }
   ]
  }

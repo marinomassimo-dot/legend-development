@@ -520,7 +520,7 @@
     "predictions": "None; no engine, no score.",
     "next_measurement": "An intermediate-level arm, defined as a fraction of the primary's higher level (never in absolute quantity), carried to 300 days with survival, weight, glucose, ECoG and quantified myelin and gliosis with an untreated-knockout arm in the same panel; and an independent replication. IT8 P5 addition (design only): a post-onset arm in patient or isogenic organoids, recording the same organoids at week 7 or 8, giving AAV9-WWOX or an AAV9 vector control at week 10 and re-recording at weeks 12, 16 and 24, severe and milder variant classes side by side, which supplies the missing same-organoid baseline, vector control and persistence.",
     "status": "hypothesis",
-    "status_reason": "Transfer to the reference genotype not established; no replication; several endpoint families are not dose-graded or not quantified.",
+    "status_reason": "Transfer to the reference genotype not established; no replication; several endpoint families have no dose-grading test or are not quantified.",
     "value_added": "Puts the study's other endpoint families into assertion rows, with the comparator actually run, so the join reads them and so a partial or non-graded endpoint is not collapsed into 'rescue'. The prose of P4-C-01 held them only as text.",
     "clinical_census": "Clinical census, ClinicalTrials.gov API v2, 2026-10-20 (disease-models/wwox/research/drug_repurposing/clinical_census_20261020.md): seven separate queries returned no registered WOREE interventional study; the only synonym-driven record is one observational natural-history registry. Carried with the census's own caution: \"A missing hit does not prove that no study exists.\" It answers seven queries against one registry on one date; unregistered, differently worded, non-NLM or later-registered studies are not excluded."
   },
@@ -530,7 +530,7 @@
     "Whether treatment after the earliest postnatal ages helps less, equally or more.",
     "The shape of the dose relation between the two tested vector levels.",
     "Whether the source's result is reproduced by an independent laboratory.",
-    "Whether the endpoints that are not dose-graded (weight, glucose at postnatal day 10 and 30, gliosis, myelination) would separate with an intermediate level.",
+    "Whether the endpoints on which dose-grading is untested or not shown (weight, glucose at postnatal day 10 and 30, gliosis, myelination; an absent test marker means untested, not that the arms are equal) would separate with an intermediate level.",
     "Cognition: no cognitive endpoint is measured anywhere in the study; behaviour at three months has no untreated-null arm by construction.",
     "Whether an oligodendrocyte-directed construct that produces measurable WWOX protein would add to a neuronal one: the MBP-promoter arm produced no benefit and essentially no detectable protein (entry 45; repaired adverse audit), so the question is unanswered, not answered negatively."
   ],
