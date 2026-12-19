@@ -1136,7 +1136,10 @@ class SupersededWordingGoneIT6(unittest.TestCase):
         version = re.search(r"\*\*Version:\*\* (WM_v\S+)", wm).group(1)
         manifest = self.read("framework/state/state_manifest_current.md")
         self.assertIn("working_model_version: " + version.split("_20")[0], manifest)
-        self.assertIn("`BATCH_20261019_028`", wm.split("\n## Disease identity", 1)[0])
+        # The hot header keeps one Last update line and the note of a batch moves to the history file with the next batch (it broke on the first MAJOR bump,
+        # BATCH_20261219_006): the batch must be named in the header or in the history notes, not in the header for ever.
+        notes = self.read("disease-models/wwox/registries/working_model_history.md").split("\n## Changelog", 1)[0]
+        self.assertIn("`BATCH_20261019_028`", wm.split("\n## Disease identity", 1)[0] + notes)
         hist = self.read("disease-models/wwox/registries/working_model_history.md")
         self.assertIn("| **WM_v7.29** |", hist)
         narrative = self.read("disease-models/wwox/disease_model.md")
@@ -1315,7 +1318,10 @@ class RegistriesIT7(unittest.TestCase):
         wm = self.read("disease-models/wwox/registries/working_model_current.md")
         version = re.search(r"\*\*Version:\*\* (WM_v\S+)", wm).group(1)
         self.assertIn("working_model_version: " + version.split("_20")[0], self.read("framework/state/state_manifest_current.md"))
-        self.assertIn("`BATCH_20261019_028`", wm.split("\n## Disease identity", 1)[0])
+        # The hot header keeps one Last update line and the note of a batch moves to the history file with the next batch (it broke on the first MAJOR bump,
+        # BATCH_20261219_006): the batch must be named in the header or in the history notes, not in the header for ever.
+        notes = self.read("disease-models/wwox/registries/working_model_history.md").split("\n## Changelog", 1)[0]
+        self.assertIn("`BATCH_20261019_028`", wm.split("\n## Disease identity", 1)[0] + notes)
 
 
 class LoopPropagationIT7P6(unittest.TestCase):

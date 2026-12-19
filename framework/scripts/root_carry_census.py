@@ -33,6 +33,7 @@ destroy if I reverted the root right now, and which of it is not on the branch?*
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import csv
 import io
 import json
@@ -116,8 +117,9 @@ def _describe(root: Path, kind: str, path: str, ref: str) -> list[str]:
         if not (only_here or differing):
             lines.append("      no row differs — a revert would lose nothing from this file")
         return lines
-    added = len(text.splitlines()) - len(on_ref.splitlines())
-    return [f"  MODIFIED   {path}  ({added:+d} line(s) against {ref})"]
+    # both counts, never their difference: an edit that replaces one line with another is "+0" as a net figure and reads as nothing to carry
+    here, there = Counter(text.splitlines()), Counter(on_ref.splitlines())
+    return [f"  MODIFIED   {path}  ({sum((here - there).values())} line(s) here and not on {ref}, {sum((there - here).values())} line(s) on {ref} and not here)"]
 
 
 def census(root: Path, ref: str = "development/main", path_filter: str | None = None) -> tuple[int, list[str]]:

@@ -21,3 +21,50 @@ Label each statement «measured today» or «inferred, untested». Use `git show
 
 ## Stop condition
 No executable step except the ones above; do not invent work.
+
+---
+
+# Weekly delta intervention, 2026-12-19 (operator mandate, write-authorised) — what was verified, what changed
+
+Reference of the review `c41a4e353`; main re-derived at `50fa31cfe` when the work began (288 commits later) and re-merged before landing. Public edition, class level, no individual datum, no dose.
+
+## 1 · Transfer integrity (root to worktree)
+* **Defect reproduced in the landed correction, and repaired inside it.** `root_carry.py` verified by presence of added lines. Five shapes ended with the primary reverted and exit 0: a deleted line, an edit to a line that occurs elsewhere, a binary change (each "ALREADY", nothing carried), an appended block that repeats earlier lines (arrived without them) and an insertion (moved to the end). Now: exact file when the worktree did not move on the path; three-way merge in memory when it did; a named CONFLICT with nothing written otherwise; verification by count. `git apply --3way` route removed. Five tests added (they fail on the previous tool), one for the census (both counts instead of a net figure). Record: addendum in `advisor_pilot_20261113/ADV-667/ADV-667_result.md`.
+* **Recovered registrations, checked:** portfolio 76 rows, no id twice, no gap; RP-037, RP-056, RP-064 present, and the figures of RP-056 and RP-064 occur in the sources they name; the evening meeting close of 2026-12-18 is in its record. **Nothing back-filled:** the sixteen ids without a `DRAFTED` row (ADV-648 to ADV-663, none later) keep their briefs, and `strategic_advisor.py registration` names them; a row written now would carry a false time.
+* The primary held one row at the time of the check (`ADV-746` SENT, the host's in-flight cycle): not touched.
+
+## 2 · ADV-680 (polyamines and sodium-channel drug response)
+Already delivered and adjudicated (ADV-680, with ADV-682, ADV-684 and ADV-696 behind it): transcripts only, no polyamine measured in any WWOX model, so not measured rather than absent. **Added:** one classified finding, `HYPOTHESIS`, limits shown, conditional on a measurement of acetylated polyamines in a WWOX-loss neural model (`advisor_pilot_20261113/ADV-680_polyamine.finding.json`, RP-048). No compound linked, no ranking input, nothing transferred from another epilepsy model. `continuous_compounds/spermidine` untouched (ADV's curator decision stands).
+
+## 3 · Evidence quality and independence (ADV-675 to ADV-681)
+* The distinct-paper count beside the assertion count reaches the coverage record (1,065 rows carry the fields; 10 have a pertinent assertion) and the ten built pages (no null row). No group count exists, by decision, and the page says author overlap is not counted.
+* **One defect:** the page printed the reading depth as `complete_fulltext_read x15` beside "1 distinct paper": fifteen is the number of assertions of the card at that depth, a different population from the seven pertinent ones, and it read as fifteen reads. The row now says the count is per assertion, not per paper or per read; pages regenerated.
+* The graph keeps one paper node per PMID, the reading depth on each assertion, and declared inputs per finding; no ordering or score in it depends on a number of reads (read in `scientific_graph.py` and `scientific_graph_sources.py`).
+* Figure and panel references: `ADV-676_check.py` re-run on this tree: 13 of 13 driving numbers have their panel named (11 in a cited manifest entry, 9 in a cited receipt, 0 in neither). No new reading task opened.
+
+## 4 · Scientific queue (only what the canonical text supports)
+* **RP-064 active to waiting:** its own text says STRAND CLOSED, no window assigned, with a revival condition. Content unchanged: reach cannot order the classes.
+* **RP-068 active to waiting:** the TBK1 premise is unsourced (part a) and the scoring is blocked on the provider route (part b); no work is in hand.
+* **RP-005:** a dated line in `outcome` (not in `next_action`, which carries a reviewed correction's digest): ADV-286 C1 closed UNRESOLVED on 2026-12-12, sealed predictions unopened; C2's reopening condition stays on RP-043 (re-check 2026-12-21).
+* **RP-048:** pointer to the graph finding. **Unchanged because coherent:** RP-056, RP-070, RP-073 (waiting; RP-073 and the plan carry the ADV-664 NARROW verdict and its premise corrections), ADV-673 on RP-043 (direction agrees, premise not supported: an observation, not a validation of the intervention).
+* **Round 313 of the Codex dynamic ranking:** bytes unchanged since 2026-12-05. A round 314 exists, dated 2026-12-15 (one compound entered; the scores of the other 115 are unchanged). Nothing written there; the Codex seat is paused and was not contacted.
+
+## 5 · Gene Compass
+The SLC16A7 row states the dependence on the quantification method (hippocampal direction unresolved between counts and FPKM); `test_isoforms.py` runs 12 tests as a script. The skill was not edited. ADV-664 is consumed in the plan and on RP-073.
+
+## 6 · Regressions and tests that could pass on nothing
+* Gate runs: 50 in the window read, 38 success, 12 in progress, 0 failed.
+* `empty_population_census.py` on this tree: 3 loops without a population assertion remain, each safe by construction as ADV-662 recorded (the glob includes the test's own file, or the set is asserted just above); 3 optional comparands, optional by design.
+* **Obsolete test assumption, repaired:** two join tests required one batch id in the hot working-model header for ever, so the first MAJOR bump broke them by construction; they now accept the header or the history notes.
+
+## 7 · Branches and worktrees
+* **Removed, nothing lost (each tip an ancestor of main):** the 3 historical remote branches; 109 local branches without a worktree. Names and tips: `weekly_delta_20261219_removed_refs.tsv` (a ref can be recreated from its tip).
+* **UNIQUE, local only, must not be deleted:** the 30 `codex/sci-*` branches are one stack (tip `codex/sci-trigonelline-20261202`, base 2026-11-29) holding **30 compound dossiers whose paths were never on main** (299 paths), contained in no remote ref. Its last commit records the operator's pause of that line. The residual item "delete about 30 local `codex/sci-*` branches" would destroy them. Landing them changes ranking inputs and a paused seat's output: operator decision.
+* ALREADY IN MAIN by content, kept (another seat's refs): 29 `codex/atlas-recovery-*`, `archive/wwox-scientific-graph-20261218`, two `codex/english-*`.
+* SUPERSEDED, kept (main holds a later form of every path; line-level identity not proven for derived files): `task/it40-adv337`, `task/it40-adv337b`, `task/it42-old`, `task/it42b`, `task/it43`, three `task/sci-bk-*`, `task/adv369-rna-brief-sci`, four small `codex/*`.
+* HISTORICAL, no action: `backup/vps-main-2026-09-25` (311 commits, never to be pushed), `codex/meeting-cross-runtime-20261123`. Local only by rule: `runtime/agent-card-local`.
+* In flight, not mine: `codex/external-research-kit`, `codex/scientist-resume-20261215`, `task/adv-746`, `task/he-checkpoint-746`, `task/adv-lean-context`.
+* Worktrees: 20, none removed (disk 63 GB free; the clean detached ones may belong to windows that can still be resumed).
+
+## 8 · Governance
+No rule, gate or lease added. Removed: one transfer route (`git apply --3way`), a net figure that hid edits, a header pin that every future batch would have had to feed.

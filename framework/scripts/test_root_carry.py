@@ -151,6 +151,86 @@ class Carry(unittest.TestCase):
         self.assertEqual((self.wt / "table.tsv").read_text().splitlines(), ["id\ttheme\tstatus", "RP-1\ta\tclosed", "RP-2\tb\topen", "RP-3\tc\topen"])
         self.assertEqual(self.status(), [])
 
+    # --- weekly delta 2026-12-19: five shapes the added-lines rule reverted without carrying, or carried mutilated ---
+
+    def seed(self, name: str, body) -> None:
+        """Commit one more base file to the primary and bring it to the worktree."""
+        (self.root / name).write_bytes(body if isinstance(body, bytes) else body.encode("utf-8"))
+        sh(self.root, "add", "-A"); sh(self.root, "commit", "-q", "-m", "seed " + name)
+        sh(self.wt, "merge", "-q", "main")
+
+    def test_deleted_lines_an_edit_to_a_line_that_occurs_elsewhere_and_a_binary_change_all_arrive_exactly(self) -> None:
+        """Each of the three had zero added lines the worktree lacked, so each read as ALREADY and was reverted: the change was gone on both sides."""
+        self.seed("status.md", "status: open\nx\nstatus: closed\n")
+        self.seed("blob.bin", b"\x00\x01abc")
+        (self.root / "notes.md").write_text("two\n", encoding="utf-8")                                 # a line deleted, nothing added
+        (self.root / "status.md").write_text("status: closed\nx\nstatus: closed\n", encoding="utf-8")  # the new line already occurs further down
+        (self.root / "blob.bin").write_bytes(b"\x00\x01abcdef\x00")
+        code, out = self.run_cli("run")
+        self.assertEqual(code, 0, out)
+        self.assertEqual(out.count("copied exactly"), 3, out)
+        self.assertEqual((self.wt / "notes.md").read_text(), "two\n")
+        self.assertEqual((self.wt / "status.md").read_text(), "status: closed\nx\nstatus: closed\n")
+        self.assertEqual((self.wt / "blob.bin").read_bytes(), b"\x00\x01abcdef\x00")
+        self.assertEqual(self.status(), [])
+
+    def test_an_appended_block_keeps_its_repeated_lines_and_an_insertion_keeps_its_place(self) -> None:
+        """A meeting close repeats the table header of the one before it; the added-lines rule dropped every such line and moved an inserted section to the end."""
+        self.seed("meeting.md", "## Meeting 1\n\n| id | decision |\n|---|---|\n| A | go |\n")
+        block = "## Meeting 1\n\n| id | decision |\n|---|---|\n| A | go |\n\n## Meeting 2\n\n| id | decision |\n|---|---|\n| B | stop |\n"
+        (self.root / "meeting.md").write_text(block, encoding="utf-8")
+        (self.root / "notes.md").write_text("one\none and a half\ntwo\n", encoding="utf-8")
+        code, out = self.run_cli("run")
+        self.assertEqual(code, 0, out)
+        self.assertEqual((self.wt / "meeting.md").read_text(), block)
+        self.assertEqual((self.wt / "notes.md").read_text(), "one\none and a half\ntwo\n")
+
+    def test_a_change_on_both_sides_merges_when_it_can_and_is_a_named_conflict_when_it_cannot(self) -> None:
+        self.seed("doc.md", "# T\n\n## A\na\n\n## M\nm\n\n## Z\nz\n")
+        (self.wt / "doc.md").write_text("# T\n\n## A\na2\n\n## M\nm\n\n## Z\nz\n", encoding="utf-8")        # the branch moved section A
+        (self.root / "doc.md").write_text("# T\n\n## A\na\n\n## M\nm\n\n## Z\nz9\n", encoding="utf-8")      # the primary moved section Z
+        (self.wt / "notes.md").write_text("one\nTWO (branch)\n", encoding="utf-8")
+        (self.root / "notes.md").write_text("one\nTWO (primary)\n", encoding="utf-8")                              # the same line on both sides
+        code, out = self.run_cli("run")
+        self.assertEqual(code, 1, out)
+        self.assertIn("merged three-way, no conflict", out)
+        self.assertEqual((self.wt / "doc.md").read_text(), "# T\n\n## A\na2\n\n## M\nm\n\n## Z\nz9\n")
+        self.assertIn("CONFLICT: both sides changed the same lines", out)
+        self.assertEqual((self.wt / "notes.md").read_text(), "one\nTWO (branch)\n")                 # nothing written, no conflict marker
+        self.assertEqual(self.status(), [" M notes.md"])                                              # and the primary still holds its version
+
+    def test_a_block_appended_where_the_branch_also_appended_is_a_conflict_unless_it_is_a_ledger_of_unique_lines(self) -> None:
+        """The append rule is sound only where a line is an identity. A prose block with blank or repeated lines is left whole in the primary instead of arriving with holes."""
+        self.seed("meeting.md", "## Meeting 1\n| id | decision |\n")
+        with (self.wt / "meeting.md").open("a", encoding="utf-8") as fh:
+            fh.write("## Meeting 2\n| id | decision |\n")
+        with (self.root / "meeting.md").open("a", encoding="utf-8") as fh:
+            fh.write("## Meeting 3\n| id | decision |\n")
+        with (self.wt / "ledger.jsonl").open("a", encoding="utf-8") as fh:
+            fh.write('{"id": "C", "state": "DRAFTED"}\n')
+        with (self.root / "ledger.jsonl").open("a", encoding="utf-8") as fh:
+            fh.write('{"id": "B", "state": "DRAFTED"}\n')
+        code, out = self.run_cli("run")
+        self.assertEqual(code, 1, out)
+        self.assertIn("LEFT      meeting.md: CONFLICT", out)
+        self.assertNotIn("Meeting 3", (self.wt / "meeting.md").read_text())
+        self.assertIn("## Meeting 3", (self.root / "meeting.md").read_text())
+        self.assertEqual((self.wt / "ledger.jsonl").read_text().splitlines()[-2:], ['{"id": "C", "state": "DRAFTED"}', '{"id": "B", "state": "DRAFTED"}'])
+
+    def test_presence_of_a_line_elsewhere_does_not_verify_a_carry(self) -> None:
+        """The verification counts: a carry that claims success while the added line only occurs elsewhere in the file is not reverted."""
+        self.seed("status.md", "status: open\nx\nstatus: closed\n")
+        (self.root / "status.md").write_text("status: closed\nx\nstatus: closed\n", encoding="utf-8")
+        saved = rc.carry_one
+        rc.carry_one = lambda root, worktree, kind, path: ("ALREADY", "claimed")
+        try:
+            code, out = self.run_cli("run")
+        finally:
+            rc.carry_one = saved
+        self.assertEqual(code, 1)
+        self.assertIn("NOT VERIFIED", out)
+        self.assertEqual(self.status(), [" M status.md"])
+
     def test_the_primary_itself_is_not_a_target(self) -> None:
         buffer = io.StringIO()
         with redirect_stdout(buffer):
