@@ -20,6 +20,13 @@ Paths, classes and legend text only: no image is opened, nothing is OCR'd or cap
     python3 framework/scripts/held_for_pmid.py --pmid 39762914 --full        # whole captions, not the first 400 characters
     python3 framework/scripts/held_for_pmid.py --pmid 39762914 --json
     python3 framework/scripts/held_for_pmid.py --pmid 39762914 --files /path/to/files    # a worktree has no files/: the primary's is the default
+
+ACCESSION MODE (ADV-686). `--accession GSE52564` (or `MTBLS…`, `E-MTAB-…`, `PXD…`, `PRJNA…`, `SRR/SRP/SRX…`, `ST…`, `EGAS…`, `MSV…`): every file or folder under `files/` whose path carries the
+accession as a whole identifier (no digit after it, no letter before it), with class and size, counted by class and by the folder it sits in, and the listing capped (`--limit`, default 40
+per class) with the rest counted, never dropped. Classes: DATA (tables, matrices, sequence/raw files), METADATA (README, SHA256SUMS, SOFT, MINiML, IDF/SDRF), ARCHIVE, the paper classes above,
+LINK (a symlink, with where it points), OTHER. Two duplicate checks on 2026-12-19 searched repository text and missed three copies of a file that sat under `files/` by name: this is the
+lookup by name. LIMIT, printed with every answer: a dataset held under a folder or file named by neither the accession nor a PMID is not seen (a paper folder `PMID…_supp/` holding
+the dataset is seen only if you ask by that PMID); absence means "no path carries it", not "not held".
 """
 from __future__ import annotations
 
@@ -58,10 +65,10 @@ def files_root(given: str | None) -> Path:
     return primary / "files"
 
 
-def _bounded(token: str) -> re.Pattern[str]:
-    # whole number: no digit on either side; a number that follows "PMC" is a PMC id, not this PMID
-    lead = "" if token.upper().startswith("PMC") else r"(?<!PMC)"
-    return re.compile(lead + r"(?<![0-9])" + re.escape(token) + r"(?![0-9])", re.I)
+def _bounded(token: str, letters_before_ok: bool = True) -> re.Pattern[str]:
+    # whole number: no digit on either side; a number that follows "PMC" is a PMC id, not this PMID; an accession (letters_before_ok False) also needs no letter before it
+    lead = "" if token.upper().startswith("PMC") or not token[:1].isdigit() else r"(?<!PMC)"
+    return re.compile(lead + r"(?<![0-9])" + ("" if letters_before_ok else r"(?<![A-Za-z])") + re.escape(token) + r"(?![0-9])", re.I)
 
 
 def classify(rel: str) -> str:
@@ -261,13 +268,115 @@ def render(rep: dict) -> str:
     return "\n".join(lines)
 
 
+ACCESSION = re.compile(r"^(?:GSE|GSM|GPL|MTBLS|E-MTAB-|E-GEOD-|E-MEXP-|E-ERAD-|PXD|PRD|PRJNA|PRJEB|PRJDB|SRP|SRR|SRX|SRS|ERP|ERR|ERX|DRP|EGAS|EGAD|MSV|ST|MTBLS)\d{1,12}$", re.I)
+DATA_EXT = {".tsv", ".csv", ".txt", ".xlsx", ".xls", ".mtx", ".h5", ".h5ad", ".loom", ".npz", ".npy", ".rds", ".rdata", ".cel", ".bam", ".cram", ".fastq", ".fq", ".sra", ".parquet", ".json", ".jsonl", ".gctx", ".idat", ".raw", ".mzml", ".mzxml", ".wiff", ".d"}
+METADATA_NAME = re.compile(r"readme|sha256sums|sha512|md5sum|manifest|\.soft|minimal|miniml|\.idf|\.sdrf|series_matrix|filelist|checksums", re.I)
+SUFFIX_CHAIN = re.compile(r"(\.[A-Za-z0-9]+)+$")
+
+
+def classify_accession(rel: str, is_link: bool) -> str:
+    if is_link:
+        return "LINK"
+    name = Path(rel).name.lower()
+    chain = SUFFIX_CHAIN.search(name)
+    exts = chain.group(0).split(".")[1:] if chain else []
+    core = [e for e in exts if e not in ("gz", "bz2", "xz", "zst")]
+    if METADATA_NAME.search(name) and (not core or "." + core[-1] in (".txt", ".md", ".tsv", ".json", ".xml", ".soft", ".idf", ".sdrf", ".html")):
+        return "METADATA"
+    if core and "." + core[-1] in (".xml", ".html", ".htm", ".nxml"):
+        return "METADATA"                                          # an XML or page named by an accession is its record (biosamples, MINiML), not a paper
+    if core and "." + core[-1] in ARCHIVE_EXT - {".gz"} or (exts and exts[-1] in ("tgz",)):
+        return "ARCHIVE"
+    if core and "." + core[-1] in DATA_EXT and not PEER.search(name):
+        return "DATA"
+    if not core and exts and exts[-1] == "gz":
+        return "ARCHIVE"
+    return classify(rel)
+
+
+def report_accession(acc: str, root: Path, limit: int) -> dict:
+    out: dict = {"accession": acc, "files_root": str(root), "files": [], "by_class": {}, "by_folder": {}, "notes": []}
+    if not root.is_dir():
+        out["notes"].append(f"{root} is not a directory: nothing can be held here")
+        return out
+    pat = _bounded(acc, letters_before_ok=False)
+    files = []
+    for base, dirs, names in os.walk(root):                      # followlinks stays False: a directory link is a path, never a second copy of its target
+        for name in names + [d for d in dirs if (Path(base) / d).is_symlink()]:
+            full = Path(base) / name
+            rel = str(full.relative_to(root))
+            if not pat.search(rel):
+                continue
+            link = full.is_symlink()
+            try:
+                size = 0 if link else full.stat().st_size                 # a link adds no bytes of its own: counting its target would count the real file twice
+                target = full.stat().st_size if link and full.exists() else -1
+            except OSError:
+                size, target = -1, -1
+            files.append({"path": rel, "class": classify_accession(rel, link), "bytes": size, "link_to": os.readlink(full) if link else "", "target_bytes": target})
+    files.sort(key=lambda f: (f["class"], f["path"]))
+    out["files"] = files
+    for f in files:
+        c = out["by_class"].setdefault(f["class"], {"files": 0, "bytes": 0}); c["files"] += 1; c["bytes"] += max(f["bytes"], 0)
+        top = "/".join(f["path"].split("/")[:2]) if "/" in f["path"] else "."
+        t = out["by_folder"].setdefault(top, {"files": 0, "bytes": 0}); t["files"] += 1; t["bytes"] += max(f["bytes"], 0)
+    names: dict[str, list[str]] = {}
+    for f in files:
+        if f["class"] != "LINK":
+            names.setdefault(Path(f["path"]).name, []).append(f["path"])
+    out["same_name_in_several_places"] = {n: ps for n, ps in sorted(names.items()) if len(ps) > 1}
+    out["limit"] = limit
+    return out
+
+
+def render_accession(rep: dict) -> str:
+    files, lines = rep["files"], []
+    if not files:
+        lines.append(f"NOTHING EXAMINED: no file or folder under {rep['files_root']} carries {rep['accession']} in its path as a whole identifier.")
+        lines += [f"  {n}" for n in rep["notes"]]
+        lines.append("Absence means no PATH carries it, not that the data are not held: a dataset sitting under a folder named by something else (a PMID, a paper tag) is not seen. Ask by that PMID, or search the repository text for the accession.")
+        return "\n".join(lines)
+    tot = sum(max(f["bytes"], 0) for f in files)
+    lines.append(f"HELD for {rep['accession']}: {len(files)} path(s), {tot:,} B of files (links add none), under {rep['files_root']}: " + ", ".join(f"{k} {v['files']}" for k, v in sorted(rep["by_class"].items())))
+    lines.append("  by folder: " + "; ".join(f"{k} ({v['files']} file(s), {v['bytes']:,} B)" for k, v in sorted(rep["by_folder"].items(), key=lambda kv: -kv[1]["files"])[:8]))
+    last, shown = "", 0
+    for f in files:
+        if f["class"] != last:
+            lines.append(f"  [{f['class']}] {rep['by_class'][f['class']]['files']} file(s), {rep['by_class'][f['class']]['bytes']:,} B")
+            last, shown = f["class"], 0
+        if shown < rep["limit"]:
+            tail = f" -> {f['link_to']}" if f["link_to"] else ""
+            size = f"link; target {f['target_bytes']:,} B" if f["class"] == "LINK" and f["target_bytes"] >= 0 else ("broken link" if f["class"] == "LINK" else f"{f['bytes']:,} B")
+            lines.append(f"    {f['path']}  ({size}){tail}")
+        elif shown == rep["limit"]:
+            lines.append(f"    ... {rep['by_class'][f['class']]['files'] - rep['limit']} more in this class (raise --limit to list them)")
+        shown += 1
+    dup = rep.get("same_name_in_several_places") or {}
+    if dup:
+        lines.append(f"SAME FILE NAME HELD IN SEVERAL PLACES ({len(dup)} name(s); names compared, content NOT compared, links excluded):")
+        for n, ps in list(dup.items())[:rep["limit"]]:
+            lines.append(f"    {n}: {len(ps)} copies in " + "; ".join(sorted({'/'.join(x.split('/')[:-1]) for x in ps})[:4]))
+    lines.append("LIMITS: path match only: a dataset held under a folder or file named by neither this accession nor a PMID is not seen; absence means 'no path carries it', not 'not held'. A symlink is listed as a path with its target, never followed; a class is by file name, nothing was opened.")
+    return "\n".join(lines)
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--pmid", required=True)
+    which = ap.add_mutually_exclusive_group(required=True)
+    which.add_argument("--pmid")
+    which.add_argument("--accession", help="a dataset accession: GSE, GSM, MTBLS, E-MTAB-, PXD, PRJNA, SRR/SRP/SRX, ST, EGAS, MSV ...")
     ap.add_argument("--files", default=None, help="the files/ tree (default: the primary checkout's)")
     ap.add_argument("--full", action="store_true", help="whole captions instead of the first 400 characters")
+    ap.add_argument("--limit", type=int, default=40, help="accession mode: files listed per class (the rest are counted)")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
+    if args.accession is not None:
+        if not ACCESSION.match(args.accession):
+            print(f"REFUSED: {args.accession!r} is not an accession this tool matches (GSE, GSM, GPL, MTBLS, E-MTAB-, E-GEOD-, PXD, PRD, PRJNA, PRJEB, SRP, SRR, SRX, SRS, ERP, EGAS, MSV, ST + digits)", file=sys.stderr)
+            return 2
+        rep = report_accession(args.accession.upper(), files_root(args.files), max(args.limit, 0))
+        print(json.dumps(rep, indent=1) if args.json else render_accession(rep))
+        return 0
     if not re.fullmatch(r"\d{1,9}", args.pmid):
         print(f"REFUSED: {args.pmid!r} is not a PMID (digits only)", file=sys.stderr)
         return 2
