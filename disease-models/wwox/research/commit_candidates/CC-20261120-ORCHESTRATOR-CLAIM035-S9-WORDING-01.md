@@ -56,3 +56,9 @@ Part 1 was propagated in `BATCH_20261120_001`. Part 2 (rewording of Title, Summa
 **Status:** PART 2 STAYS PROPOSED (not applied)
 
 Part 1 was propagated earlier (see the dispositions above). Part 2 is class MAJOR and the operator's reserved item; nothing to propagate here, and this batch did not touch it.
+
+## BATCH DISPOSITION — `BATCH_20261219_006` (2026-12-19, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, ADV-727), append-only
+
+**Status:** PART 2 SUPERSEDED by `CC-20261219-IT-S9-CLAIM035-CORRECTION-01`, propagated in this batch (MAJOR, `WM_v8.0`)
+
+Part 2 (G1 Title, G4 Summary, G6 Clinical meaning) was drafted on 2026-11-20 and never applied. The text was redrafted and blind-verified in ADV-723, classified MAJOR by ADV, and applied in this batch, so this Part 2 is not left to be applied twice. Nothing above this line was rewritten.
