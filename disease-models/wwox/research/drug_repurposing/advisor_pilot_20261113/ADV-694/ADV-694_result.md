@@ -21,3 +21,6 @@ The ranking is fair in the narrow sense that the completions came from the same 
 
 ## 5. Not done
 No per-run percentile within the heavy-load subset (24 runs is too few to rank within halves of 11 and 14), no threshold, no alarm, no jobs-endpoint call.
+
+## Addendum, 2026-12-19 12:55Z: the next read of the same line did not repeat the association
+The load line re-read on a later list (46 successful runs; 32 usable; the median of open-at-start had moved to 14): the 13 runs that started with more than 14 others open took a **median 51 minutes**, the 19 with 14 or fewer **61 minutes**. The sign is the opposite of the 10:55Z read (63 to 66 against 51). Both reads are small, split at a moving median, and overlap in range; the honest summary is that **the data hold no stable effect of load on duration in this regime**, and "about a quarter longer" must not be quoted. What stays true: the bracket is the regime's (the longest run is now 75 minutes, the median 60, the p75 73), no run ever started with fewer than 9 others open, and a single run's duration is not a signal. Nothing failed or was cancelled in 46 runs. The tool prints whichever way a read falls and says "an association, not a cause"; it was built to be re-read, and this is the re-read.
