@@ -1,0 +1,14 @@
+card	assertion	paper	panel_the_number_needs	figure_manifest_entries_naming_it	cited_receipts_naming_it	uncited_sibling_receipts_naming_it	cited_receipts_figures_field
+C01_aav9_wwox	DR-C01-001	42422765	Figure 7E	-	FTR-20261021-42422765-01	-	{"FTR-20260814-42422765-06": "read", "FTR-20261021-42422765-01": "read"}
+C04_aav9_endpoint_families	DR-AAV-SURV-HD	42422765	Figure 3B	manifest[40] panel_qualifies_text artifact_exists=True	FTR-20261021-42422765-01	-	{"FTR-20261021-42422765-01": "read", "FTR-20260814-42422765-06": "read"}
+C04_aav9_endpoint_families	DR-AAV-SURV-LD	42422765	Figure 3B	manifest[40] panel_qualifies_text artifact_exists=True	-	-	{"FTR-20260814-42422765-06": "read"}
+C04_aav9_endpoint_families	DR-AAV-WT-HD	42422765	Figure 3C/3D	manifest[41] panel_only artifact_exists=True	-	-	{"FTR-20260814-42422765-06": "read"}
+C04_aav9_endpoint_families	DR-AAV-WT-LD	42422765	Figure 3C/3D	manifest[41] panel_only artifact_exists=True	-	-	{"FTR-20260814-42422765-06": "read"}
+C04_aav9_endpoint_families	DR-AAV-GLU10-HD	42422765	Figure 3E	manifest[37] panel_qualifies_text artifact_exists=True	-	-	{"FTR-20260814-42422765-06": "read"}
+C04_aav9_endpoint_families	DR-AAV-GLU10-LD	42422765	Figure 3E	manifest[37] panel_qualifies_text artifact_exists=True	-	-	{"FTR-20260814-42422765-06": "read"}
+C04_aav9_endpoint_families	DR-AAV-MOTOR-HD	42422765	Supp. Fig. S4	manifest[27] panel_only artifact_exists=True	-	-	{"FTR-20260814-42422765-06": "read"}
+C04_aav9_endpoint_families	DR-AAV-MOTOR-LD	42422765	Supp. Fig. S4	manifest[27] panel_only artifact_exists=True	-	-	{"FTR-20260814-42422765-06": "read"}
+C04_aav9_endpoint_families	DR-AAV-GFAP-P5HD	42422765	Supp. Fig. S8I	manifest[9] panel_only artifact_exists=True	-	-	{"FTR-20260814-42422765-06": "read"}
+D01_a51	DR-D01-001	42397075	Supp. Fig. 7F	-	FTR-20260810-42397075-04,FTR-20260810-42397075-04	-	{"FTR-20260810-42397075-04": "read"}
+E02_ldh_inhibition	DR-E02-GEN-001	42909904	Figure 5E	manifest[53] panel_only artifact_exists=True	-	-	{"FTR-20261026-42909904-01": "read"}
+G01_lithium_gsk3	DR-LI-001	32000863	Figure 7d lower (null) panel	manifest[22] panel_only artifact_exists=True; manifest[27] panel_only artifact_exists=True	-	-	{"FTR-20260804-32000863-01": "read"}
