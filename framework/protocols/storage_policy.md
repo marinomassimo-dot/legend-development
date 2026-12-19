@@ -55,6 +55,13 @@ not on main.
    (3.8 GB) is the live curator database (reviews, curation counts, updated hourly by the curator).
    Rule until its owner says otherwise: do not delete; the Atlas MCP and the curator read it. If space
    is needed, archive a copy to the Mac, never remove it from the VPS.
+5. DONE 2026-12-19: `files/files`, a symlink to `files/` itself (created 2026-11-13), unlinked (the link, never
+   its target; nothing in `ledger/`, `framework/`, `governance/` or a script named a path through it, 52,138
+   regular files before and after). A recursive `glob` followed it and met one PDF under dozens of
+   `files/files/files/...` paths. Any census that follows directory links multiplies held material:
+   walk with `os.walk(..., followlinks=False)` (as `storage_policy.py` does) or resolve and de-duplicate.
+   Still there and not mine: 2,896 file links under `files/coordination/*/source/ranges/` and a few under
+   `files/geo`, made deliberately by other actors; they are why `find -follow` counts more than `find`.
 4. OPEN: class A archive threshold (60 days untouched) and the Mac folder; transcripts older than 30
    days to the Mac (class E).
 

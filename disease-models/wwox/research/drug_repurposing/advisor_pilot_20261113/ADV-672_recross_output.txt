@@ -1,0 +1,7 @@
+image files 4543 | unattributed 55 | attributed documents 517
+mention: 148 docs; 91 with images; 897 image files (780 of >=30 KB)
+windowed: 60 docs; 43 with images; 471 image files (426 of >=30 KB)
+six: 42 docs; 22 with images; 248 image files (222 of >=30 KB)
+natural: 61 docs; 32 with images; 278 image files (246 of >=30 KB)
+natural_windowed: 15 docs; 8 with images; 88 image files (86 of >=30 KB)
+image files in documents with no substitution mention: 3646

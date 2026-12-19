@@ -113,6 +113,44 @@ class Carry(unittest.TestCase):
         self.assertEqual(self.status(), before)
         self.assertNotIn("B", (self.wt / "ledger.jsonl").read_text())
 
+    def tsv(self, rows: list[str]) -> str:
+        return "\n".join(["id\ttheme\tstatus"] + rows) + "\n"
+
+    def commit_tsv(self, rows: list[str]) -> None:
+        (self.root / "table.tsv").write_text(self.tsv(rows), encoding="utf-8")
+        sh(self.root, "add", "-A"); sh(self.root, "commit", "-q", "-m", "table")
+        sh(self.wt, "reset", "-q", "--hard", "main")                                               # the worktree branch takes the committed table
+
+    def test_an_id_keyed_table_is_carried_by_id_and_a_row_edited_on_both_sides_is_a_conflict_not_a_second_line(self) -> None:
+        self.commit_tsv(["RP-1\ta\topen", "RP-2\tb\topen"])
+        # the primary edits RP-2 and adds RP-3; meanwhile the worktree (main moved on) edited RP-2 differently
+        (self.root / "table.tsv").write_text(self.tsv(["RP-1\ta\topen", "RP-2\tb\tprimary-edit", "RP-3\tc\topen"]), encoding="utf-8")
+        (self.wt / "table.tsv").write_text(self.tsv(["RP-1\ta\topen", "RP-2\tb\tother-edit"]), encoding="utf-8")
+        code, out = self.run_cli("run")
+        self.assertEqual(code, 1, out)
+        self.assertIn("CONFLICT, both sides changed id(s) RP-2", out)
+        wt_ids = [l.split("\t")[0] for l in (self.wt / "table.tsv").read_text().splitlines()[1:]]
+        self.assertEqual(wt_ids, ["RP-1", "RP-2"])                                                # nothing written: no RP-3 either, no second RP-2
+        self.assertIn("primary-edit", (self.root / "table.tsv").read_text())                      # and the primary was not reverted
+
+    def test_an_id_the_primary_sees_as_new_but_main_already_holds_differently_is_a_conflict(self) -> None:
+        """The stale-primary case: the root's HEAD lacks the row, so a line-wise carry sees an addition and appends a second copy."""
+        self.commit_tsv(["RP-1\ta\topen"])
+        (self.root / "table.tsv").write_text(self.tsv(["RP-1\ta\topen", "RP-9\tmine\topen"]), encoding="utf-8")
+        (self.wt / "table.tsv").write_text(self.tsv(["RP-1\ta\topen", "RP-9\ttheirs\topen"]), encoding="utf-8")
+        code, out = self.run_cli("run")
+        self.assertEqual(code, 1, out)
+        self.assertEqual((self.wt / "table.tsv").read_text().count("RP-9"), 1)
+
+    def test_an_id_keyed_table_adds_new_ids_and_replaces_an_untouched_base_row_in_place(self) -> None:
+        self.commit_tsv(["RP-1\ta\topen", "RP-2\tb\topen"])
+        (self.root / "table.tsv").write_text(self.tsv(["RP-1\ta\tclosed", "RP-2\tb\topen", "RP-3\tc\topen"]), encoding="utf-8")
+        code, out = self.run_cli("run")
+        self.assertEqual(code, 0, out)
+        self.assertIn("by id: 1 added, 1 replaced in place", out)
+        self.assertEqual((self.wt / "table.tsv").read_text().splitlines(), ["id\ttheme\tstatus", "RP-1\ta\tclosed", "RP-2\tb\topen", "RP-3\tc\topen"])
+        self.assertEqual(self.status(), [])
+
     def test_the_primary_itself_is_not_a_target(self) -> None:
         buffer = io.StringIO()
         with redirect_stdout(buffer):

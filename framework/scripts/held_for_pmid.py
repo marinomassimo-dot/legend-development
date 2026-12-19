@@ -43,6 +43,8 @@ PEER = re.compile(r"peer[_\- ]?review|reviewer|rebuttal|decision[_\- ]letter|tra
 SUPP = re.compile(r"supp|moesm|mmc\d|media[_\-]\d|additional[_\- ]file|esm\d|_si[_.\-]|assets", re.I)
 # a caption opens "Figure 3." / "Fig. 3:" / "Figure S2 |": the delimiter after the bare number is required, so a running-text reference ("Fig. 1G Upper, lane 9") is not taken for one
 CAPTION_LINE = re.compile(r"^\s*(?:Figure|Fig\.?)\s*(S?\d+)\s*[\.\:\|–—]\s*(\S.*)$")
+REVIEW_KINDS = {"reviewer-report", "editor-report", "decision-letter", "author-comment", "aggregated-review-documents", "referee-report"}
+STUB_CHARS = 200            # a review section shorter than this is a heading, not a review
 MAX_PDF_BYTES = 80 * 1024 * 1024
 
 
@@ -104,7 +106,7 @@ def scan(root: Path, tokens: list[tuple[str, str]]) -> list[dict]:
 
 def identity(xml_path: Path) -> dict:
     """What the XML itself declares: its PMID, PMC id, DOI and the head of its title."""
-    out = {"pmid": "", "pmcid": "", "doi": "", "title": "", "figs": 0}
+    out = {"pmid": "", "pmcid": "", "doi": "", "title": "", "figs": 0, "review_sections": []}
     try:
         root = ET.fromstring(xml_path.read_bytes())
     except (ET.ParseError, OSError):
@@ -125,6 +127,10 @@ def identity(xml_path: Path) -> dict:
             out["title"] = flp._text(el)[:110]
         elif tag == "fig":
             out["figs"] += 1
+        elif tag == "sub-article":                                  # a review-process section: the TAG is not a held review, its text is (ADV-670: "Reviewer Report", 15 characters)
+            kind = (el.get("article-type") or "").lower()
+            if kind in REVIEW_KINDS or "review" in kind:
+                out["review_sections"].append({"type": kind, "chars": len("".join(el.itertext()).strip())})
     return out
 
 
@@ -236,6 +242,10 @@ def render(rep: dict) -> str:
     for path, ident in rep["identities"].items():
         flag = "  **MISMATCH: this XML declares another PMID, it is NOT this paper**" if ident["mismatch"] else ("  (declares no PMID)" if ident["no_pmid_declared"] else "")
         lines.append(f"  IDENTITY {path}: PMID {ident['pmid'] or '-'} · {ident['pmcid'] or '-'} · DOI {ident['doi'] or '-'} · \"{ident['title']}\" · {ident['figs']} fig{flag}")
+    for path, ident in rep["identities"].items():
+        for sec in ident["review_sections"]:
+            verdict = "STUB: a heading only, NO review text is held in this XML" if sec["chars"] < STUB_CHARS else "review text present"
+            lines.append(f"  REVIEW-TAG {path}: <sub-article article-type=\"{sec['type']}\"> holds {sec['chars']} character(s): {verdict}")
     if rep["legends"]:
         lines.append(f"LEGENDS ({len(rep['legends'])}) from {rep['legends_source']}")
         for r in rep["legends"]:
