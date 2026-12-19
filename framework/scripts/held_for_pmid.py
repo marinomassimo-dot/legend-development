@@ -324,7 +324,9 @@ def report_accession(acc: str, root: Path, limit: int) -> dict:
     for f in files:
         if f["class"] != "LINK":
             names.setdefault(Path(f["path"]).name, []).append(f["path"])
+    size_of = {f["path"]: f["bytes"] for f in files}
     out["same_name_in_several_places"] = {n: ps for n, ps in sorted(names.items()) if len(ps) > 1}
+    out["same_name_sizes"] = {n: sorted(size_of[x] for x in ps) for n, ps in out["same_name_in_several_places"].items()}
     out["limit"] = limit
     return out
 
@@ -353,9 +355,11 @@ def render_accession(rep: dict) -> str:
         shown += 1
     dup = rep.get("same_name_in_several_places") or {}
     if dup:
-        lines.append(f"SAME FILE NAME HELD IN SEVERAL PLACES ({len(dup)} name(s); names compared, content NOT compared, links excluded):")
+        lines.append(f"SAME FILE NAME HELD IN SEVERAL PLACES ({len(dup)} name(s); names and sizes compared, content NOT compared: equal sizes do not prove identical files; links excluded):")
         for n, ps in list(dup.items())[:rep["limit"]]:
-            lines.append(f"    {n}: {len(ps)} copies in " + "; ".join(sorted({'/'.join(x.split('/')[:-1]) for x in ps})[:4]))
+            sizes = rep["same_name_sizes"][n]
+            verdict = "same size" if len(set(sizes)) == 1 else "SIZES DIFFER (" + " / ".join(f"{b:,}" for b in sizes) + " B): not the same file"
+            lines.append(f"    {n}: {len(ps)} copies, {verdict}, in " + "; ".join(sorted({'/'.join(x.split('/')[:-1]) for x in ps})[:4]))
     lines.append("LIMITS: path match only: a dataset held under a folder or file named by neither this accession nor a PMID is not seen; absence means 'no path carries it', not 'not held'. A symlink is listed as a path with its target, never followed; a class is by file name, nothing was opened.")
     return "\n".join(lines)
 
