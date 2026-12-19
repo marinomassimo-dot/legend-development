@@ -41,7 +41,7 @@ def packet() -> dict:
             "route_note": "A mechanism experiment about whether the HIF-dependent part of the glycolytic shift is adaptive or harmful: partial benefit at best, and only if the shift is harmful. Not deep recovery. Track B: none.",
             "the_two_dimensions_are_independent": "a card keeps both: a variant-independent lever can be a partial-benefit lever, and a lesion-specific one can aim at deep recovery",
         },
-        "candidate": {"id": "P6-K-01", "name": "HIF axis lowering (genetic HIF1A and EPAS1 knockdown; PX-478-class lever) in the glycolytic shift, with a prolyl-hydroxylase 'mimic' as the direction control: a mechanism experiment, not a treatment"},
+        "candidate": {"id": "P6-K-01", "name": "HIF axis lowering (genetic HIF1A and EPAS1 knockdown; PX-478-class lever) in the glycolytic shift, with a prolyl-hydroxylase inhibitor as a conditional arm (the disease direction is not established): a mechanism experiment, not a treatment"},
         "disease_assertions": [
             {"id": "DA-K01-001", "target_id": "HIF-1alpha protein and HIF target genes", "endpoint": "HIF-1alpha protein (normoxia) and HIF target transcripts; glucose uptake after HIF1A knockdown",
              "direction": "INCREASE", "source": "PMID 25012504 (Abu-Remaileh 2014): Wwox-null mouse embryonic fibroblasts, MCF7 WWOX knockdown, brown fat and muscle of Wwox-null mice; NOT a neural cell type",
