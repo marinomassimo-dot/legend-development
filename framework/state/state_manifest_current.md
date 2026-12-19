@@ -43,7 +43,7 @@ edition: public
 ## 2. DISEASE-MODEL (WORKING-MODEL) VERSION
 
 ```yaml
-working_model_version: WM_v8.0
+working_model_version: WM_v8.1
 working_model_file: disease-models/wwox/registries/working_model_current.md
 narrative_view: disease-models/wwox/disease_model.md
 notes: "Canonical disease-level working model derived from public literature; disease_model.md is its narrative reader-facing view. The private individual-level record is not part of this edition."
@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261219_006
+last_batch_commit_id: BATCH_20261219_007
 last_batch_commit_date: 2026-12-19
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
-target_wm_version: WM_v8.0
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, starter ADV-727: one candidate filed 2026-12-19, the correction of CLAIM 035's S9-independence assertion and its carried copies). MAJOR by ADV's ruling on ADV-723, WM_v7.29 to WM_v8.0; scope in state_history.md section 4.
+target_wm_version: WM_v8.1
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-729: one candidate filed 2026-12-19, the withdrawal of the Figure 2 'no treated arm survives' statement and the dose wording of CLAIM 011 and its carried copies). MINOR by ADV's adjudication of ADV-723, WM_v8.0 to WM_v8.1; scope in state_history.md section 4.
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -126,7 +126,7 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261219_BATCH_20261219_006
+last_lint_id: LINT_20261219_BATCH_20261219_007
 last_lint_date: 2026-12-19
 last_lint_result: WARN
 ```
@@ -164,8 +164,8 @@ and a mismatch is `BLOCK_SYSTEM` — reading history you cannot trust is worse t
 
 ```yaml
 fulltext_ledger_path: disease-models/wwox/registries/fulltext_read_receipts.jsonl
-fulltext_ledger_events: 4206
-fulltext_ledger_head: b19fa124680115d46b84335a7ea20988c0cc4cf49c063d09811b2e05716b7a1f
+fulltext_ledger_events: 4207
+fulltext_ledger_head: 6196667fc9c5c7a90bb1241acfa020b2e311271ef8df1914fed32394e72f27fa
 ```
 
 Maintained automatically — `fulltext_receipts.py record` re-anchors after every append.

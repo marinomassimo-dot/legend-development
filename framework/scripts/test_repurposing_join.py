@@ -1062,7 +1062,8 @@ class SupersededWordingGoneIT6(unittest.TestCase):
         text = self.read("disease-models/wwox/registries/claim_registry_current.md")
         expect = {
             "CLAIM 004": ("consolidated baseline", "PREVENTED or EARLY-WINDOW"),
-            "CLAIM 011": ("flagged for review", "PREVENTED or EARLY-WINDOW"),
+            # BATCH_20261219_007 (ADV-729): the flag was adjudicated; CLAIM 011 moved from "flagged for review" to "in observation".
+            "CLAIM 011": ("in observation", "PREVENTED or EARLY-WINDOW"),
             "CLAIM 040": ("in observation", "PREVENTED or EARLY-WINDOW"),
             "CLAIM 002": ("consolidated baseline", "PREVENTION by construction"),
             "CLAIM 021": ("consolidated baseline", "NEEDS NMDAR activity"),
