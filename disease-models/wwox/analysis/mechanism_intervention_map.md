@@ -691,7 +691,7 @@ cannot be ranked at all until one measurement exists.
 | **BBB_RELEVANCE** | family-dependent, unresolved |
 | **PEDIATRIC_OR_DEVELOPMENTAL_RELEVANCE** | ⭐ this is the **only lever in the portfolio not racing a closing developmental window**: a protein degraded today can be stabilized tomorrow |
 | **REVERSIBILITY_REQUIREMENT** | ✅ fully reversible — REVERS 3 |
-| **KNOWN_MAJOR_SAFETY_CONSTRAINTS** | proteasome inhibitors are unacceptable as chronic paediatric therapy. 🔴 **4-PBA/TUDCA were withdrawn on their stated rationale — wrong compartment** (those are ER/secretory chemical chaperones; WWOX is cytosolic and the route is lysosomal). 🔴 **An HSP70 co-inducer such as arimoclomol could *accelerate* destruction** — HSC70 does not rescue, it delivers to the lysosome |
+| **KNOWN_MAJOR_SAFETY_CONSTRAINTS** | proteasome inhibitors are unacceptable as chronic paediatric therapy. 🔴 **4-PBA/TUDCA were withdrawn on their stated rationale — wrong compartment** (those are ER/secretory chemical chaperones; WWOX is cytosolic and the route is lysosomal; measured only for `P252A`, `Q230P` not tested, `DEC-2`). 🔴 **An HSP70 co-inducer such as arimoclomol could *accelerate* destruction** — HSC70 does not rescue, it delivers to the lysosome |
 | **EXPECTED_DIRECTION_OF_EFFECT** | **soluble, correctly localized, functional** WWOX. Abundance alone is not success |
 | **MAIN_TRANSLATIONAL_RISK** | 🔴 **"stable but inert"** — and here it has an identified victim function: the ERLIQ 402–406 degron contains L404, required for the demonstrated GSK3β inhibition. Stability in WWOX **is bought with occlusion** |
 | **DECISIVE_PRECLINICAL_TEST** | the ordered sequence, each step informative alone: (1) WB + qRT-PCR on variant-carrying cells vs control; (2) **nascent synthesis + pulse-chase** with soluble/insoluble fractionation, to separate production from disappearance; (3) orthogonal turnover probes (proteasomal and lysosomal arms with viability) — HSC70/LAMP1 are associative, **LAMP2A-dependence is what CMA requires**; (4) only then a mini-screen; (5) promote a hit only if **≥2 orthogonal readouts beyond abundance** recover, including **subcellular localization** and partner binding |
@@ -1061,7 +1061,7 @@ these readings are `partial_fulltext_read` and **staged, not yet recorded**.*
 ### N-11 — 4-PBA / TUDCA on the ER-chaperone rationale → **wrong compartment**
 **Source ids:** DIS-004, DL-MECH-036, DL-MECH-037.
 **Failure mode:** *derived from a textbook default.* "Misfolded protein → ERAD → chemical chaperone"
-is true **only for ER/secretory proteins**. WWOX is cytosolic; the route is lysosomal. The rationale
+is true **only for ER/secretory proteins**. WWOX is cytosolic; the route is lysosomal *(qualifier added 2026-12-19, `BATCH_20261219_001`: the route measured is lysosome-dependent, proteasome-independent, HSC70-associated, for `P252A`, a different allele, overexpressed in thyroid-carcinoma lines; `Q230P` was not tested; `DEC-2`)*. The rationale
 is dead, **the molecule is not**: 4-PBA is also an HDAC inhibitor and could act as an HSP co-inducer —
 **a different mechanism**, to be re-evaluated on that basis only if the lysosomal arm is confirmed.
 

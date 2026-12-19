@@ -718,7 +718,7 @@
     "found_or_sought": "found"
    },
    {
-    "proposition": "RESTATEMENT of ref 49 (hypomorph, PMID 17823927): shorter lifespan with p=0.02. NOT verified against that primary in this reading — ref 49 was not acquired, and the statement is carried as a restatement whose source this reading did not open.",
+    "proposition": "RESTATEMENT of ref 49 (hypomorph, PMID 17823927): shorter lifespan with p=0.02. NOT verified against that primary in this reading — ref 49 was not acquired, and the statement is carried as a restatement whose source this reading did not open. [Holdings note (2026-12-19, BATCH_20261219_001, CC-20261219-IT-NOTHELD-MISMATCH-01): the primary for ref 49, PMID 17823927, has been on disk since 2026-09-14 and the ledger records a complete full-text read (FTR-20260914-17823927-01), so the words 'was not acquired' were already false when this line was committed on 2026-09-26; the restatement itself is unchanged and is not re-checked against the primary here.]",
     "snippet": "mice were viable but had a significantly shorter lifespan than their wild type (WT) counterparts (p=0.02)",
     "surface": "body",
     "artifact": "files/fulltext/PMID24932569_Aldaz2014_efetch.xml",

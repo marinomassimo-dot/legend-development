@@ -18,12 +18,12 @@
    },
    "^\\.cur\\.(needs|threads|groups|gaps|goals|tracks|scopes|group_note|meta|evidence_graph|work_order|selection|hypotheses|predictive|contexts|ranking)(\\.|\\[\\]|$)": {
     "class": "OWN",
-    "values": 12682,
+    "values": 12684,
     "why": "needs, threads, positions, evidence graph, work order and the IT7 selection, comparison, predictive-test and context sections: own text or counts computed from own census files"
    },
    "^\\.cur\\.cands\\[\\]\\.": {
     "class": "OWN",
-    "values": 6324,
+    "values": 6325,
     "why": "card text and computed positions (provenance of the prose: see text audit)"
    },
    "^\\.cur\\.cands\\[\\]\\.(pmids\\[\\]\\.(id|role)|dois\\[\\])$": {
@@ -88,7 +88,7 @@
    },
    "^\\.cur\\.ranking\\.units\\[\\]\\.(pmids\\[\\]|views\\.(broad|partial)\\.evidence\\.pmids\\[\\])$": {
     "class": "BIBLIO",
-    "values": 260,
+    "values": 261,
     "why": "PMID of a cited work (ranking)"
    },
    "^\\.excluded_detail\\[\\]\\.(id|name|src)$": {
@@ -225,7 +225,7 @@
   "reference": {
    "catalogue_records": 44211,
    "co_attested": {
-    "forbidden-name": 3676,
+    "forbidden-name": 3677,
     "forbidden-wording": 24
    },
    "co_attested_wording": [
@@ -470,10 +470,10 @@
   "view_schema": "legend.wwox.repurposing_view/2"
  },
  "embedded_field_classes": {
-  "BIBLIO": 2548,
+  "BIBLIO": 2549,
   "COUNT": 12405,
   "ID": 4861,
-  "OWN": 90112,
+  "OWN": 90115,
   "ROWNAME": 2408,
   "SRC_A": 186,
   "SRC_META": 261,
@@ -562,8 +562,8 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5134230,
-   "sha256": "0aaf8e35400155422f4d71328e754e9b05178237cd654cf2e7b96d751d1fcfb7"
+   "bytes": 5134400,
+   "sha256": "e08403dda2fb4dafca4f67cc2cb4c279b2d0ab404369a78a0d895fbe36e8afa7"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123260,

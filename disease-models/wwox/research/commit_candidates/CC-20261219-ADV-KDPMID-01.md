@@ -42,3 +42,9 @@ input.
 exact name. A rename regenerates the coverage record, every view page and the shareable package **for
 wording the `paper_count_scope` sentence already carries in full.** The harness seat weighed that and
 stopped; ADV agrees and records the reason so nobody re-opens it as an oversight.
+
+## BATCH DISPOSITION — `BATCH_20261219_001` (2026-12-19, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, starter: ADV-698 and the 2026-11-25 selection rule), append-only
+
+**Status:** PROPAGATED (one source string)
+
+`A-KD-1` on `EB-KD-01` now reads "Chong 2023 (PMID 36537114) case series as carried by CLAIM 042", the form `EB-VGB-01` uses; the blind reader confirmed PMID 36537114 as Chong SC, 2023, "Expansion of the clinical and molecular spectrum of WWOX-related epileptic encephalopathy" (PubMed types: Journal Article; Research Support, N.I.H., Extramural; the title does not say "case series", which is the cards' own descriptor). Coverage now reads `distinct_papers` 2 and `assertions_naming_no_paper` 0 for the row, as predicted. **The two cautions travel here**: the two papers on that row are not two independent observations (the `EB-VGB-01` note says the same patient may also appear on the diet card; `paper_count_scope` does not cover a shared patient), and the counter was not taught to infer a PMID from an author-year string. `assertions_naming_no_paper` was not renamed. The edit owed the view trio and the ranking: done, in that order (the diet unit keeps position 6 in group G3).

@@ -63,7 +63,7 @@
       "endpoint": "behavioural seizure stage after one provoking injection, preweaning mice",
       "direction": "DECREASE",
       "source": "Cheng 2020 (PAPER 019, CLAIM 016; PMID 32000863; one laboratory; Wwox-null mouse, preweaning); the intervention is lithium chloride pretreatment",
-      "locator": "disease-models/wwox/research/deepdive_manifests/PMID32000863.json verbatim_locators.entries[0], [5], [22], [27]; Figure 7d lower (null) panel",
+      "locator": "disease-models/wwox/research/deepdive_manifests/PMID32000863.json verbatim_locators.entries[0], [5], [22], [27]; Figure 7d lower (null) panel; Panel attestation (2026-12-19, `CC-20261219-ADV-CARDRECEIPT-01`): the receipt field cites the paper-level supplementary read, which does not name this panel; the panel is named by manifest entry [27] (Figure 7d lower panel, artefact on disk); no receipt names the lower panel (receipts name panel d, which stacks three).",
       "epistemic_status": "DATO",
       "reading_depth": "complete_fulltext_read",
       "context": {

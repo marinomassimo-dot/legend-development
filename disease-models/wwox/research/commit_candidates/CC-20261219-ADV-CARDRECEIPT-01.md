@@ -38,3 +38,9 @@ Three cautions from the same delivery, kept verbatim in substance:
 
 **Independent re-verification by a second reader is a different job and is deliberately not proposed
 here**: on these plots a one-point difference changes no decision the programme has named.
+
+## BATCH DISPOSITION — `BATCH_20261219_001` (2026-12-19, ACTOR_ID `orchestrator`, MANUAL, mandate IT59, starter: ADV-698 and the 2026-11-25 selection rule), append-only
+
+**Status:** PROPAGATED (variant stated; no number, status or ranking position changed)
+
+The 10 driving assertions whose cited receipt does not name the panel (8 of the 9 `C04`, `E02`, `G01`) now carry, in the `locator` of their card and packet, the manifest entry that names the panel (artefact on disk in every case) and, where one exists, the receipt that names it. **Variant:** the `receipt` field was not repointed, because the join and the card checker read it as one receipt id (`receipt_in_ledger`), so a second value would be read as an unknown id; the pointer sits in the locator beside it. A blind reader re-derived the same ten and the same manifest entries; where only a range of panels is named (`C04` `GLU10`, `WT`) or no receipt names it (`E02`, `G01`) the note says so. The three cautions of the candidate are unchanged: "attested" means located and read off a plot, not measured to the printed digit. Cards rebuilt by the bridge; coverage, join, ranking (order unchanged), the view in five languages and the shareable package regenerated.
