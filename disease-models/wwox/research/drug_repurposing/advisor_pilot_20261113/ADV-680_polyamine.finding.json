@@ -1,0 +1,28 @@
+{
+  "id": "wwox-polyamine-acetylation-drug-response-hypothesis",
+  "source": "ADV-680_result.md",
+  "source_blob": "8603d068b1b0ce2433bcb43f28ba66db551ad671",
+  "line": 6,
+  "portfolio": "RP-048",
+  "topics": [
+    "Polyamine metabolism",
+    "Sodium-channel antiseizure drug response"
+  ],
+  "related": [
+    "RP-048"
+  ],
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "context": "Held record only (1,381 held documents, 14,630 repository text files; registries read by tool, not searched for polyamine terms). Four WWOX-loss expression sets: mouse cortex, mouse hippocampus, human organoid, and a silenced human neural progenitor set with one measurement per arm.",
+  "endpoint": "Gene-level RNA contrast, loss over control, for the enzymes that acetylate and back-convert polyamines (SAT1, PAOX, SMOX, SMS). No metabolite, protein, enzyme-activity or drug-response measurement.",
+  "finding": "Conditional hypothesis, not a result: if WWOX loss raises acetylated polyamines in neural tissue, the response to sodium-channel antiseizure drugs could differ in this genotype class. The held record holds the enzyme transcripts only: SAT1 higher and PAOX lower or flat in four WWOX-loss sets. No polyamine has been measured in any WWOX model.",
+  "limits": "Not measured, which is weaker than a measured absence. Shifts are small, one set has no replicate and one SAT1 range crosses zero; RNA shows neither metabolite level nor activity. The one held WWOX-SAT1 paper (abstract depth, a cancer line under a drug) has the opposite sign. The polyamine effect on the drug-channel interaction comes from a deposit outside WWOX and is not transferred to it. No compound, ranking or therapeutic statement follows. Testable only by measuring acetylated polyamines in a WWOX-loss neural model.",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids",
+    "gse126075-hnpc-shwwox-cage"
+  ],
+  "show_limits": true,
+  "version": "2026-12-19.1"
+}
