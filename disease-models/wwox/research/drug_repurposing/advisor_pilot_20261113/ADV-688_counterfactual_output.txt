@@ -1,0 +1,48 @@
+reproduce general: stored ['U07', 'U17', 'U24', 'U21', 'U10', 'U15', 'U20', 'U25'] | rule ['U07', 'U17', 'U24', 'U21', 'U10', 'U15', 'U20', 'U25'] | EQUAL
+reproduce partial: stored ['U17', 'U24', 'U21', 'U10', 'U07', 'U15', 'U20', 'U25'] | rule ['U17', 'U24', 'U21', 'U10', 'U07', 'U15', 'U20', 'U25'] | EQUAL
+reproduce broad: stored ['U07'] | rule ['U07'] | EQUAL
+general  count=unit  rule=C  top1 SAME | order: U07[1] > U17[1] > U24[1] > U21[1] > U10[1] > U15[None] > U20[2] > U25[0] | no change
+general  count=unit  rule=T  top1 SAME | order: U07[1] > U17[1] > U24[1] > U21[1] > U20[2] > U10[1] > U15[None] > U25[0] | moved: [('U20', 7, 5), ('U10', 5, 6), ('U15', 6, 7)]
+general  count=unit  rule=D  top1 SAME | order: U07[1] > U17[1] > U15[None] > U24[1] > U20[2] > U21[1] > U10[1] > U25[0] | moved: [('U15', 6, 3), ('U24', 3, 4), ('U20', 7, 5), ('U21', 4, 6), ('U10', 5, 7)]
+general  count=unit  rule=D2 top1 SAME | order: U07[1] > U17[1] > U24[1] > U20[2] > U21[1] > U10[1] > U25[0] > U15[None] | moved: [('U20', 7, 4), ('U21', 4, 5), ('U10', 5, 6), ('U25', 8, 7), ('U15', 6, 8)]
+general  count=cover rule=C  top1 SAME | order: U07[1] > U17[1] > U24[1] > U21[1] > U10[1] > U15[1] > U20[5] > U25[0] | no change
+general  count=cover rule=T  top1 SAME | order: U07[1] > U17[1] > U24[1] > U21[1] > U20[5] > U10[1] > U15[1] > U25[0] | moved: [('U20', 7, 5), ('U10', 5, 6), ('U15', 6, 7)]
+general  count=cover rule=D  top1 SAME | order: U07[1] > U17[1] > U24[1] > U20[5] > U21[1] > U10[1] > U25[0] > U15[1] | moved: [('U20', 7, 4), ('U21', 4, 5), ('U10', 5, 6), ('U25', 8, 7), ('U15', 6, 8)]
+general  count=cover rule=D2 top1 SAME | order: U07[1] > U17[1] > U24[1] > U20[5] > U21[1] > U10[1] > U25[0] > U15[1] | moved: [('U20', 7, 4), ('U21', 4, 5), ('U10', 5, 6), ('U25', 8, 7), ('U15', 6, 8)]
+partial  count=unit  rule=C  top1 SAME | order: U17[1] > U24[1] > U21[1] > U10[1] > U07[1] > U15[None] > U20[2] > U25[0] | no change
+partial  count=unit  rule=T  top1 SAME | order: U17[1] > U24[1] > U21[1] > U20[2] > U10[1] > U07[1] > U15[None] > U25[0] | moved: [('U20', 7, 4), ('U10', 4, 5), ('U07', 5, 6), ('U15', 6, 7)]
+partial  count=unit  rule=D  top1 SAME | order: U17[1] > U15[None] > U24[1] > U20[2] > U21[1] > U10[1] > U07[1] > U25[0] | moved: [('U15', 6, 2), ('U24', 2, 3), ('U20', 7, 4), ('U21', 3, 5), ('U10', 4, 6), ('U07', 5, 7)]
+partial  count=unit  rule=D2 top1 SAME | order: U17[1] > U24[1] > U20[2] > U21[1] > U10[1] > U07[1] > U25[0] > U15[None] | moved: [('U20', 7, 3), ('U21', 3, 4), ('U10', 4, 5), ('U07', 5, 6), ('U25', 8, 7), ('U15', 6, 8)]
+partial  count=cover rule=C  top1 SAME | order: U17[1] > U24[1] > U21[1] > U10[1] > U07[1] > U15[1] > U20[5] > U25[0] | no change
+partial  count=cover rule=T  top1 SAME | order: U17[1] > U24[1] > U21[1] > U20[5] > U10[1] > U07[1] > U15[1] > U25[0] | moved: [('U20', 7, 4), ('U10', 4, 5), ('U07', 5, 6), ('U15', 6, 7)]
+partial  count=cover rule=D  top1 SAME | order: U17[1] > U24[1] > U20[5] > U21[1] > U10[1] > U07[1] > U25[0] > U15[1] | moved: [('U20', 7, 3), ('U21', 3, 4), ('U10', 4, 5), ('U07', 5, 6), ('U25', 8, 7), ('U15', 6, 8)]
+partial  count=cover rule=D2 top1 SAME | order: U17[1] > U24[1] > U20[5] > U21[1] > U10[1] > U07[1] > U25[0] > U15[1] | moved: [('U20', 7, 3), ('U21', 3, 4), ('U10', 4, 5), ('U07', 5, 6), ('U25', 8, 7), ('U15', 6, 8)]
+broad    count=unit  rule=C  top1 SAME | order: U07[1] | no change
+broad    count=unit  rule=T  top1 SAME | order: U07[1] | no change
+broad    count=unit  rule=D  top1 SAME | order: U07[1] | no change
+broad    count=unit  rule=D2 top1 SAME | order: U07[1] | no change
+broad    count=cover rule=C  top1 SAME | order: U07[1] | no change
+broad    count=cover rule=T  top1 SAME | order: U07[1] | no change
+broad    count=cover rule=D  top1 SAME | order: U07[1] | no change
+broad    count=cover rule=D2 top1 SAME | order: U07[1] | no change
+
+current orders:
+general U07:G1:AAV9-delivered human WWOX > U17:G2b:Ethosuximide > U24:G2b:Lithium > U21:G2b:d-APV > U10:G3:A51, a multi-kinase inhibi > U15:G3:Ketogenic diet > U20:G3:Vigabatrin and GABA-aminot > U25:G4a:Apinocaltamide
+partial U17:G2b:Ethosuximide > U24:G2b:Lithium > U21:G2b:d-APV > U10:G3:A51, a multi-kinase inhibi > U07:G3:AAV9-delivered human WWOX > U15:G3:Ketogenic diet > U20:G3:Vigabatrin and GABA-aminot > U25:G4a:Apinocaltamide
+broad U07:G1:AAV9-delivered human WWOX
+
+counts per unit (unit | cover | cover rows naming no paper):
+U07 1 1 0
+U10 1 1 0
+U15 None 1 1
+U17 1 1 0
+U20 2 5 0
+U21 1 1 0
+U24 1 1 0
+U25 0 0 0
+
+units: 69 rows; 37 carry a group; of those 7 have a result in a WWOX system, 6 with a computable paper count, 1 not computable, 30 have no result (count not applicable)
+selection views: 17 listed positions over 8 units; with a computable count: 13; no result: 2; not computable: 2
+coverage record: 1065 rows; 10 carry a pertinent assertion (scored); 1055 cannot be scored; its own text: ranking = 'none: no score, no ordering by evidence volume'
+
+coverage count, union over the units with a result: 9 distinct papers behind 7 units; papers behind more than one unit: 32000863->['U17', 'U24'], 35573960->['U15', 'U20']
