@@ -672,6 +672,16 @@ class AssignmentFlow(unittest.TestCase):
         self.assertEqual(r["flag"], "")
         self.assertIn("TAKEN 09:20Z (+15 min", sa.flow_line(r))
 
+    def test_a_recipients_commit_that_opens_with_the_id_is_output_but_the_send_and_the_hosts_adjudication_are_not(self):
+        """ADV-733: 98 rows in 72 h, 22 flagged SENT, NOT TAKEN with a result already landed, because the skip read every subject opening with ADV as the presidio's."""
+        self.event("ADV-785", "DRAFTED", "09:00", recipient="Orchestrator"); self.event("ADV-785", "SENT", "09:05")
+        self.commit("ADV-785: the question, filed and sent", "09:06", files=["camp/assignments/ADV-785.md"])        # the send: adds the assignment file
+        self.commit("ADV-785 adjudicated: the host reads the result", "09:10")                                       # the host's, before any output
+        self.assertIsNone(self.flow()["ADV-785"]["output_utc"])
+        self.commit("ADV-785: the answer, with the counts", "09:40", files=["camp/ADV-785_result.md"])             # the recipient's own commit opens with the id
+        r = self.flow()["ADV-785"]
+        self.assertTrue(r["output_utc"].startswith("2026-11-20T09:40")); self.assertEqual(r["flag"], "")
+
     def test_a_send_nobody_took_is_flagged_after_30_minutes_and_a_take_with_no_output_after_3_hours(self):
         self.event("ADV-778", "DRAFTED", "11:00", recipient="Harness"); self.event("ADV-778", "SENT", "11:20")      # 40 minutes ago, no record, no commit
         self.event("ADV-779", "DRAFTED", "07:00", recipient="Science"); self.event("ADV-779", "SENT", "07:05")      # taken at 07:30, silent for 4.5 hours

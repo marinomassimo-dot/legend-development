@@ -1,0 +1,16 @@
+now 2026-12-19T20:38:36Z  ref main  SENT rows in window: 98  flagged now: 3
+rows with taken_utc set: 0 of 98
+rows with output_utc set (detector): 89 of 98
+
+FLAGGED NOW (id recipient age | detector output | evidence in the repository after the send):
+ADV-709 Harne  365min | none | NOTHING NAMING THE ID AFTER THE SEND
+ADV-724 Harne  150min | none | adjudication@18:13(ADV-prefixed subject)
+ADV-725 Orche  150min | none | adjudication@18:13(ADV-prefixed subject)
+
+FLAGGED NOW with a result file or a commit naming the id made by a session OTHER than the one that filed the assignment: 0 of 3: 
+flagged, evidence only from the sending session (adjudication or its own work): 2: ADV-724 ADV-725
+flagged with nothing naming the id after the send: 1: ADV-709
+
+FLAGGED NOW with any commit/result/adjudication after the send: 2 of 3
+REPLAY: rows whose flag was ever printed: 14 of 98; of them printed while a result or commit by a session other than the sender already existed: 0
+flagged minutes 9160; minutes flagged after that first other-session output existed 0

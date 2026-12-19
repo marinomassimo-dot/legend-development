@@ -2749,7 +2749,7 @@ def _stamp(text: Any) -> dt.datetime | None:
 def assignment_flow(campaign: Path, now: dt.datetime | None = None, ref: str | None = None, window_h: int = FLOW_WINDOW_H) -> list[dict[str, Any]]:
     """2026-11-20 (ADV, 'Reliable autonomy'): 'message sent' proves neither take-in-charge, start nor consumption. One row per assignment SENT in the last `window_h` hours: SENT (the receipt event) -> TAKEN (a record of a
     RECIPIENT, not of the presidio, names the exact id in a step, with that step's accepted or updated time) -> FIRST OUTPUT (the earliest commit subject on the observed ref, or file added under the repository, naming the id
-    after the send). Only subjects, file names and record text are read for the exact token; nothing is matched fuzzily. A reply message leaves no durable trace and is not seen. Flags: 'SENT, NOT TAKEN after N min' (30)
+    after the send; a commit subject that opens with the id counts when it is not the commit that files the assignment or a host commit that adjudicates, delivers or withdraws it, 2026-12-19, ADV-733). Only subjects, file names and record text are read for the exact token; nothing is matched fuzzily. A reply message leaves no durable trace and is not seen. Flags: 'SENT, NOT TAKEN after N min' (30)
     and 'TAKEN, no output after N h' (3 by default; a DRAFTED row may carry `expect_hours`; not raised once a recipient record holds a DONE step with the id). The ids are the tokens; an id that appears in a recipient record before the send (a carried-over mention) does not count as TAKEN."""
     now = now or _now()
     events = _events(campaign)
@@ -2797,12 +2797,16 @@ def assignment_flow(campaign: Path, now: dt.datetime | None = None, ref: str | N
         when, _, rest = head.partition("\t")
         sha, _, subject = rest.partition("\t")
         at = _stamp(when)
-        if re.match(r"\s*ADV\b", subject):
+        if re.match(r"\s*ADV\b(?![-_ ]?\d)", subject):
             continue          # the presidio's own commits (registering and sending an assignment) are the SEND, not the recipient's output
-        names = [ln.split("\t", 1)[1] for ln in body.splitlines() if ln.startswith("A\t") and "\t" in ln and "/assignments/" not in ln and "/meetings/" not in ln]
+        added = [ln.split("\t", 1)[1] for ln in body.splitlines() if ln.startswith("A\t") and "\t" in ln]
+        names = [n for n in added if "/assignments/" not in n and "/meetings/" not in n]
+        host_adjudication = bool(re.match(r"\s*ADV[-_ ]?\d+\b[^:]*\b(adjudicat|delivered to|withdr)", subject, re.I))      # 2026-12-19 (ADV-733): a recipient's own commit may open with the id ("ADV-685: result"); the host's adjudication, delivery message or withdrawal is not the recipient's output
         for i, row in rows.items():
             if at is None or at < _stamp(row["sent_utc"]):
                 continue
+            if host_adjudication or any(re.search(r"/assignments/" + re.escape(i) + r"\.", n) for n in added):
+                continue      # the commit that files this assignment (the send) and the host's adjudication of it
             what = subject if rx[i].search(subject) else next((n for n in names if rx[i].search(n)), None)
             if what and (row["output_utc"] is None or at < _stamp(row["output_utc"])):
                 row["output_utc"], row["output"] = _utc(at), f"{sha} {what[:90]}"
