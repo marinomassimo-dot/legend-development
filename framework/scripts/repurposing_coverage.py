@@ -603,7 +603,7 @@ def make_priorities(rows, cells, need_by, cards, card_rows, need_cards, eff, har
             "certainty_qualifiers": qual,
             "criteria": {
                 "wwox_relevance": {"need_evidence_scopes": need["evidence_scope"], "n_wwox_system_observations_in_need": sum(1 for o in need["observed"] if o["evidence_scope"] == "WWOX_EXPERIMENT_IN_DEE_SYSTEM"),
-                                   "intervention_L3_state": L3["state"]},
+                                   "intervention_L3_state": L3["state"], "intervention_assertion_scopes": L3["by_scope"]},
                 "direction_mechanism": {"L2": L2.get("state"), "targets": L1.get("targets", []), "link_sources": L1.get("link_sources", [])},
                 "evidence_quality_independence": {"listed_pertinent_assertions": len(L3["assertion_ids"]), "signs": {"wwox_system": L3["signs_wwox_system_readouts"], "case_reports": L3["signs_case_reports"]},
                                                   "signs_vs_wild_type_only_not_a_disease_model_effect": L3["signs_direct_genotype_comparison_vs_wild_type_only"],
