@@ -27,7 +27,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 GATE_PATH = HERE / "public_release_gate.py"
 BASE_PATH = HERE / "test_public_release_gate.py"
-BASE_SUITE_SIZE = 141         # 2026-12-17: +3 drug dose and level figure tests (DrugExposureFigureTests); previously: 2026-12-07: +1 rewording hint, +1 more person words, +1 bare ages, +1 single patient, +2 false blocks, +1 allele pair blocks, +1 words in four languages, +1 review lines, +2 speed step, +1 cDNA allele name, +1 guard coverage, +3 described individual, +2 es/de/fr forms, +5 second reading of encoded text, +3 README-scan, +2 negation, +4 privacy stage 3, +10 added word forms, +3 concentration check; all pass through the differential; 2026-12-14: +4 B1+B2 windows (graph by record, long record, graph that does not parse, long paragraph distance)
+BASE_SUITE_SIZE = 142         # 2026-12-19: +1 the case-linkage block names the person word and never the paired term (ADV-695); previously 141 at 2026-12-17 (2026-12-17: +3 drug dose and level figure tests (DrugExposureFigureTests); previously: 2026-12-07: +1 rewording hint, +1 more person words, +1 bare ages, +1 single patient, +2 false blocks, +1 allele pair blocks, +1 words in four languages, +1 review lines, +2 speed step, +1 cDNA allele name, +1 guard coverage, +3 described individual, +2 es/de/fr forms, +5 second reading of encoded text, +3 README-scan, +2 negation, +4 privacy stage 3, +10 added word forms, +3 concentration check; all pass through the differential; 2026-12-14: +4 B1+B2 windows (graph by record, long record, graph that does not parse, long paragraph distance)
 if len(sys.argv) > 1 and sys.argv[1] in ("-h", "--help"):
     print(__doc__)
     sys.exit(0)
