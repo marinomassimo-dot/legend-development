@@ -22,3 +22,6 @@ What this meets: the same question CLAIM 035 meets, `LEGEND_CORE` section 21d "M
 
 ## 3 · What I did not do
 No batch; no edit of the working model; no `CLAIM 011` or BLOCK 2 draft; the two Part 2 candidates stay PROPOSED and unmodified.
+
+## Correction (2026-12-19, ADV-711)
+Section 1 says the `RP-036` patch was not yet on `development/main`. That was wrong: I checked the root checkout, which was behind `development/main`. The patch is on `development/main` (commit `175dbc1b1`, an ancestor of the ADV-708 landing). The closing note in the ADV238 candidate carries the same correction. Lesson for my own checks: compare against `development/main` (`git show development/main:<path>`), not the root working tree.
