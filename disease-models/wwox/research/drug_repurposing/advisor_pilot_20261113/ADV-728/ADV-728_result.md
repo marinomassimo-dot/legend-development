@@ -29,6 +29,8 @@ Also false and already queued: the working-model notes at L103 and L148 saying t
 3. **L271 (premise tag: "every dose statement ... concerns clearing a threshold") and L272 (extension: "fixes the FLOOR", "the minimum effective dose is known")**: pointer plus the premise-tag revival rule (CONTRIBUTING rule 3). Copies in the working model: L152 and L255.
 **Status: L223** ("flagged for review"; ADV ruled the move to "in observation").
 
+> **Dated correction 2026-12-19 (ADV-734, HE).** Of the 24 line targets of "Superseded but not false" in section 3, three assert something the held text of PMID 42422765 contradicts and move to false: the second_pass DOSAGE row (L584, now L586), canonical_impact L40 ("threshold real across four doses") and the first clause of working-model L148 ("below HD survival is not rescued at all"). All three were already corrected by ADV-729; the superseded group is 21 lines, and the 85-living count is unchanged. Detail: ADV-734_result.md.
+
 ## 4. Paraphrase classes a stem list misses (each with the evidence)
 1. **Numbers without the stem:** "dead by about day ninety", "reaches zero", plateau percentages (family 5): hits in the working model, the crosswalk, three analysis notes, a scaffold, a dossier, learning documents.
 2. **Verdict tokens in tables:** NO_RESCUE, NOT_RESCUED, `RESCUE` cells (the false statement lives here in three notes).
