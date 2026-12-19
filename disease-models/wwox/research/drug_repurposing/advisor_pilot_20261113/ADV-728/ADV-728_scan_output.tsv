@@ -1,0 +1,663 @@
+path	class	family	assert	corr	assert_lines	corr_lines
+disease-models/wwox/analysis/blunt_instrument_claim_audit_20260920.md	E_history_or_dated	F1_shape	1	1	229	233
+disease-models/wwox/analysis/blunt_instrument_claim_audit_20260920.md	E_history_or_dated	F6_localize	1	0	229	
+disease-models/wwox/analysis/canonical_impact_and_negative_audit.md	B_live_reasoning	F1_shape	1	0	40	
+disease-models/wwox/analysis/cerebellar_discrimination_experiments_20260922.md	E_history_or_dated	F1_shape	0	1		413
+disease-models/wwox/analysis/data/pathograph_export.jsonl	C_derived	F1_shape	5	4	12,1843,1843,2139,2139	1956,1956,1964,1964
+disease-models/wwox/analysis/denominator_audit_therapeutic_portfolio_20260922.md	E_history_or_dated	F1_shape	7	0	73,73,166,188,192,195,232	
+disease-models/wwox/analysis/denominator_audit_therapeutic_portfolio_20260922.md	E_history_or_dated	F3_outcome	1	0	73	
+disease-models/wwox/analysis/denominator_audit_therapeutic_portfolio_20260922.md	E_history_or_dated	F7_dosestring_outcome	1	0	73	
+disease-models/wwox/analysis/discovery_survival_expression_mismatch_20260922.md	E_history_or_dated	F1_shape	4	0	44,65,67,97	
+disease-models/wwox/analysis/discovery_survival_expression_mismatch_20260922.md	E_history_or_dated	F4_floor	1	0	52	
+disease-models/wwox/analysis/dismech_legend_evidence_crosswalk_v2.md	B_live_reasoning	F1_shape	2	0	563,563	
+disease-models/wwox/analysis/dismech_legend_evidence_crosswalk_v2.md	B_live_reasoning	F3_outcome	1	0	781	
+disease-models/wwox/analysis/dismech_legend_evidence_crosswalk_v2.md	B_live_reasoning	F5_numbers	2	0	563,563	
+disease-models/wwox/analysis/downstream_wwox_independent_rescue_census_20260921.md	E_history_or_dated	F1_shape	2	0	430,648	
+disease-models/wwox/analysis/downstream_wwox_independent_rescue_census_20260921.md	E_history_or_dated	F4_floor	1	1	620	280
+disease-models/wwox/analysis/hypomorph_threshold_premise_audit_20260921.md	E_history_or_dated	F1_shape	9	2	140,146,148,160,166,177,178,179,198	160,165
+disease-models/wwox/analysis/hypomorph_threshold_premise_audit_20260921.md	E_history_or_dated	F4_floor	0	1		163
+disease-models/wwox/analysis/mechanism_intervention_map.md	B_live_reasoning	F1_shape	5	4	188,188,208,214,474	195,195,473,473
+disease-models/wwox/analysis/mechanism_intervention_map.md	B_live_reasoning	F2_guardrail	0	3		198,473,473
+disease-models/wwox/analysis/mechanism_intervention_map.md	B_live_reasoning	F4_floor	1	0	219	
+disease-models/wwox/analysis/mechanism_intervention_map.md	B_live_reasoning	F5_numbers	0	2		196,197
+disease-models/wwox/analysis/mechanism_intervention_map.md	B_live_reasoning	F6_localize	3	1	188,474,474	473
+disease-models/wwox/analysis/orchestration_reviews/2026-08-10.md	E_history_or_dated	F1_shape	1	0	922	
+disease-models/wwox/analysis/orchestration_reviews/2026-09-09_audit_31_excluded.md	E_history_or_dated	F1_shape	0	1		80
+disease-models/wwox/analysis/purkinje_cheapest_path_and_community_followup_20260922.md	E_history_or_dated	F4_floor	2	0	110,110	
+disease-models/wwox/analysis/purkinje_existing_asset_ceiling_20260922.md	E_history_or_dated	F4_floor	0	1		243
+disease-models/wwox/analysis/purkinje_existing_material_experiment_20260922.md	E_history_or_dated	F1_shape	1	0	525	
+disease-models/wwox/analysis/q230p_minimum_discriminator_20260922.md	E_history_or_dated	F4_floor	3	0	109,392,392	
+disease-models/wwox/analysis/q230p_spt_executability_and_exon7_20260923.md	E_history_or_dated	F4_floor	1	0	195	
+disease-models/wwox/analysis/seizure_ascertainment_census_20260922.md	E_history_or_dated	F4_floor	7	0	139,237,242,243,244,245,246	
+disease-models/wwox/analysis/therapeutic_canonical_repair_package.md	B_live_reasoning	F1_shape	1	0	333	
+disease-models/wwox/analysis/therapeutic_canonical_repair_package.md	B_live_reasoning	F3_outcome	2	0	333,337	
+disease-models/wwox/analysis/therapeutic_canonical_repair_package.md	B_live_reasoning	F5_numbers	1	0	333	
+disease-models/wwox/analysis/therapeutic_canonical_repair_package.md	B_live_reasoning	F7_dosestring_outcome	1	0	333	
+disease-models/wwox/analysis/therapeutic_repair_candidates.md	B_live_reasoning	F1_shape	1	0	257	
+disease-models/wwox/analysis/therapeutic_repair_candidates.md	B_live_reasoning	F3_outcome	1	0	257	
+disease-models/wwox/analysis/therapeutic_repair_candidates.md	B_live_reasoning	F5_numbers	1	0	257	
+disease-models/wwox/analysis/therapeutic_repair_candidates.md	B_live_reasoning	F7_dosestring_outcome	1	0	257	
+disease-models/wwox/analysis/therapeutic_routing_and_endpoint_hardening.md	B_live_reasoning	F1_shape	2	3	124,830	826,827,827
+disease-models/wwox/analysis/therapeutic_routing_and_endpoint_hardening.md	B_live_reasoning	F2_guardrail	0	1		827
+disease-models/wwox/analysis/therapeutic_routing_and_endpoint_hardening.md	B_live_reasoning	F3_outcome	1	0	122	
+disease-models/wwox/analysis/therapeutic_routing_and_endpoint_hardening.md	B_live_reasoning	F6_localize	0	3		827,827,827
+disease-models/wwox/analysis/therapeutic_translation_second_pass.md	B_live_reasoning	F1_shape	3	0	542,786,851	
+disease-models/wwox/analysis/therapeutic_translation_second_pass.md	B_live_reasoning	F3_outcome	1	0	542	
+disease-models/wwox/analysis/therapeutic_translation_second_pass.md	B_live_reasoning	F5_numbers	1	0	542	
+disease-models/wwox/analysis/therapeutic_translation_second_pass.md	B_live_reasoning	F7_dosestring_outcome	1	0	542	
+disease-models/wwox/analysis/tx007_animal_flow_survival_validity_20260922.md	E_history_or_dated	F1_shape	4	1	587,587,602,664	665
+disease-models/wwox/analysis/tx007_animal_flow_survival_validity_20260922.md	E_history_or_dated	F2_guardrail	2	0	586,586	
+disease-models/wwox/analysis/tx007_animal_flow_survival_validity_20260922.md	E_history_or_dated	F4_floor	3	0	218,222,729	
+disease-models/wwox/analysis/tx007_animal_flow_survival_validity_20260922.md	E_history_or_dated	F6_localize	2	1	586,587	664
+disease-models/wwox/analysis/tx007_dose_challenge_20260922.md	E_history_or_dated	F1_shape	7	0	83,88,93,113,187,203,255	
+disease-models/wwox/analysis/tx007_dose_challenge_20260922.md	E_history_or_dated	F2_guardrail	1	0	118	
+disease-models/wwox/analysis/tx007_dose_challenge_20260922.md	E_history_or_dated	F5_numbers	2	0	113,113	
+disease-models/wwox/analysis/tx007_dose_challenge_20260922.md	E_history_or_dated	F6_localize	2	0	203,463	
+disease-models/wwox/analysis/tx007_dose_unit_forensics_20260922.md	E_history_or_dated	F1_shape	3	0	87,311,327	
+disease-models/wwox/analysis/tx007_dose_unit_forensics_20260922.md	E_history_or_dated	F6_localize	1	0	87	
+disease-models/wwox/analysis/tx007_genotype_class_ceiling_20260921.md	E_history_or_dated	F1_shape	7	2	203,229,258,266,284,297,338	219,268
+disease-models/wwox/analysis/tx007_genotype_class_ceiling_20260921.md	E_history_or_dated	F2_guardrail	4	2	190,195,285,286	238,268
+disease-models/wwox/analysis/tx007_genotype_class_ceiling_20260921.md	E_history_or_dated	F3_outcome	0	1		222
+disease-models/wwox/analysis/tx007_genotype_class_ceiling_20260921.md	E_history_or_dated	F4_floor	4	2	241,266,336,343	217,219
+disease-models/wwox/analysis/tx007_genotype_class_ceiling_20260921.md	E_history_or_dated	F5_numbers	0	3		222,223,235
+disease-models/wwox/analysis/tx007_genotype_class_ceiling_20260921.md	E_history_or_dated	F7_dosestring_outcome	0	1		222
+disease-models/wwox/analysis/tx007_per_arm_delivery_reconstruction_20260922.md	E_history_or_dated	F1_shape	3	0	279,343,453	
+disease-models/wwox/analysis/tx007_per_arm_delivery_reconstruction_20260922.md	E_history_or_dated	F6_localize	1	0	343	
+disease-models/wwox/analysis/tx007_purkinje_frontier_20260922.md	E_history_or_dated	F1_shape	3	0	169,281,283	
+disease-models/wwox/analysis/tx007_purkinje_frontier_20260922.md	E_history_or_dated	F4_floor	1	0	116	
+disease-models/wwox/analysis/tx007_regional_wwox_forebrain_cerebellum_20260922.md	E_history_or_dated	F2_guardrail	1	0	359	
+disease-models/wwox/analysis/tx007_saturation_hypothesis_20260922.md	E_history_or_dated	F1_shape	2	0	107,107	
+disease-models/wwox/analysis/tx007_saturation_hypothesis_20260922.md	E_history_or_dated	F6_localize	1	0	123	
+disease-models/wwox/analysis/tx007_window_and_ceiling_20260921.md	E_history_or_dated	F1_shape	3	0	114,122,122	
+disease-models/wwox/analysis/tx007_window_and_ceiling_20260921.md	E_history_or_dated	F2_guardrail	4	0	122,240,339,339	
+disease-models/wwox/analysis/tx007_window_and_ceiling_20260921.md	E_history_or_dated	F3_outcome	2	0	122,339	
+disease-models/wwox/analysis/tx007_window_and_ceiling_20260921.md	E_history_or_dated	F5_numbers	3	2	119,120,339	94,94
+disease-models/wwox/analysis/wwox_heterozygote_phenotype_audit_20260920.md	E_history_or_dated	F1_shape	3	0	324,330,333	
+disease-models/wwox/registries/claim_registry_current.md	A_registries	F1_shape	8	2	126,224,224,224,224,224,224,271	231,248
+disease-models/wwox/registries/claim_registry_current.md	A_registries	F2_guardrail	0	1		249
+disease-models/wwox/registries/claim_registry_current.md	A_registries	F3_outcome	0	4		251,264,264,264
+disease-models/wwox/registries/claim_registry_current.md	A_registries	F4_floor	3	0	271,271,837	
+disease-models/wwox/registries/claim_registry_current.md	A_registries	F5_numbers	2	1	224,224	271
+disease-models/wwox/registries/claim_registry_current.md	A_registries	F6_localize	3	0	224,224,256	
+disease-models/wwox/registries/claim_registry_current.md	A_registries	F7_dosestring_outcome	0	1		251
+disease-models/wwox/registries/paper_registry_current.md	A_registries	F1_shape	0	1		7121
+disease-models/wwox/registries/paper_registry_current.md	A_registries	F2_guardrail	0	1		296
+disease-models/wwox/registries/paper_registry_current.md	A_registries	F3_outcome	0	1		116
+disease-models/wwox/registries/paper_registry_current.md	A_registries	F4_floor	1	0	476	
+disease-models/wwox/registries/working_model_current.md	A_registries	F1_shape	5	4	103,148,148,179,251	103,103,103,148
+disease-models/wwox/registries/working_model_current.md	A_registries	F2_guardrail	2	2	7,249	148,148
+disease-models/wwox/registries/working_model_current.md	A_registries	F3_outcome	2	2	251,251	148,148
+disease-models/wwox/registries/working_model_current.md	A_registries	F4_floor	4	0	152,152,208,255	
+disease-models/wwox/registries/working_model_current.md	A_registries	F5_numbers	0	3		103,103,103
+disease-models/wwox/registries/working_model_current.md	A_registries	F7_dosestring_outcome	0	1		148
+disease-models/wwox/registries/working_model_history.md	E_history_or_dated	F1_shape	2	0	109,158	
+disease-models/wwox/registries/working_model_history.md	E_history_or_dated	F2_guardrail	1	0	10	
+disease-models/wwox/registries/working_model_history.md	E_history_or_dated	F4_floor	5	2	88,107,154,154,197	97,136
+disease-models/wwox/research/commit_candidates/CC-20260825-ADVERSARIAL-FALSIFICATION-01.md	E_history_or_dated	F1_shape	8	0	178,178,179,185,731,732,797,801	
+disease-models/wwox/research/commit_candidates/CC-20260825-ADVERSARIAL-FALSIFICATION-01.md	E_history_or_dated	F2_guardrail	1	0	800	
+disease-models/wwox/research/commit_candidates/CC-20260825-ADVERSARIAL-FALSIFICATION-01.md	E_history_or_dated	F3_outcome	1	0	179	
+disease-models/wwox/research/commit_candidates/CC-20260825-ADVERSARIAL-FALSIFICATION-01.md	E_history_or_dated	F4_floor	1	0	733	
+disease-models/wwox/research/commit_candidates/CC-20260825-ADVERSARIAL-FALSIFICATION-01.md	E_history_or_dated	F6_localize	1	0	801	
+disease-models/wwox/research/commit_candidates/CC-20260826-AAV9-ENDPOINT-SPLIT-01.md	E_history_or_dated	F1_shape	2	1	114,225	357
+disease-models/wwox/research/commit_candidates/CC-20260826-AAV9-ENDPOINT-SPLIT-01.md	E_history_or_dated	F3_outcome	3	0	114,118,373	
+disease-models/wwox/research/commit_candidates/CC-20260826-CLAIM032-01.md	E_history_or_dated	F1_shape	6	0	160,161,168,169,178,200	
+disease-models/wwox/research/commit_candidates/CC-20260826-CLAIM032-01.md	E_history_or_dated	F3_outcome	1	0	169	
+disease-models/wwox/research/commit_candidates/CC-20260826-CLAIM032-01.md	E_history_or_dated	F7_dosestring_outcome	1	0	169	
+disease-models/wwox/research/commit_candidates/CC-20260826-CLAIM037-01.md	E_history_or_dated	F4_floor	3	0	193,209,300	
+disease-models/wwox/research/commit_candidates/CC-20260826-CROSS-CLAIM-CENSUS-01.md	E_history_or_dated	F1_shape	3	1	102,123,124	82
+disease-models/wwox/research/commit_candidates/CC-20260826-CROSS-CLAIM-CENSUS-01.md	E_history_or_dated	F3_outcome	2	0	140,141	
+disease-models/wwox/research/commit_candidates/CC-20260826-CROSS-CLAIM-CENSUS-01.md	E_history_or_dated	F4_floor	1	0	109	
+disease-models/wwox/research/commit_candidates/CC-20260826-CROSS-CLAIM-CENSUS-01.md	E_history_or_dated	F5_numbers	1	0	103	
+disease-models/wwox/research/commit_candidates/CC-20260826-CROSS-CLAIM-CENSUS-02.md	E_history_or_dated	F1_shape	1	0	159	
+disease-models/wwox/research/commit_candidates/CC-20260826-DOSE-ADJUDICATION-01.md	E_history_or_dated	F1_shape	7	0	10,195,196,241,269,272,272	
+disease-models/wwox/research/commit_candidates/CC-20260826-DOSE-ADJUDICATION-01.md	E_history_or_dated	F5_numbers	1	0	106	
+disease-models/wwox/research/commit_candidates/CC-20260826-DOSE-ADJUDICATION-01.md	E_history_or_dated	F6_localize	1	0	198	
+disease-models/wwox/research/commit_candidates/CC-20260826-DOSE-ADJUDICATION-01.md	E_history_or_dated	F7_dosestring_outcome	1	0	121	
+disease-models/wwox/research/commit_candidates/CC-20260826-DOSE-DECISION-TABLE-01.md	E_history_or_dated	F1_shape	4	0	180,182,256,275	
+disease-models/wwox/research/commit_candidates/CC-20260826-DOSE-TRANSFERABLE-QUANTITY-01.md	E_history_or_dated	F1_shape	2	0	146,148	
+disease-models/wwox/research/commit_candidates/CC-20260826-EGABA-ANALYSIS-PLAN-01.md	E_history_or_dated	F4_floor	1	0	78	
+disease-models/wwox/research/commit_candidates/CC-20260826-EGABA-CLOSURE-01.md	E_history_or_dated	F4_floor	1	0	125	
+disease-models/wwox/research/commit_candidates/CC-20260826-EGABA-EXPERIMENT-01.md	E_history_or_dated	F4_floor	1	0	230	
+disease-models/wwox/research/commit_candidates/CC-20260826-FIVECLAIM-HARDENING-01.md	E_history_or_dated	F1_shape	0	1		226
+disease-models/wwox/research/commit_candidates/CC-20260826-FIVECLAIM-HARDENING-01.md	E_history_or_dated	F4_floor	1	0	236	
+disease-models/wwox/research/commit_candidates/CC-20260826-FIVECLAIM-PACKAGE-01.md	E_history_or_dated	F1_shape	1	0	101	
+disease-models/wwox/research/commit_candidates/CC-20260826-FIVECLAIM-PACKAGE-01.md	E_history_or_dated	F4_floor	3	0	123,141,199	
+disease-models/wwox/research/commit_candidates/CC-20260826-PROVENANCE-01.md	E_history_or_dated	F4_floor	1	0	257	
+disease-models/wwox/research/commit_candidates/CC-20260826-REVIEW-INDEX.md	E_history_or_dated	F1_shape	1	0	51	
+disease-models/wwox/research/commit_candidates/CC-20260826-SEIZURE-RECONCILIATION-01.md	E_history_or_dated	F4_floor	8	0	181,194,226,244,283,422,473,473	
+disease-models/wwox/research/commit_candidates/CC-20260826-UPSTREAM-CITATION-FAILURE-01.md	E_history_or_dated	F4_floor	1	0	150	
+disease-models/wwox/research/commit_candidates/CC-20260909-18460020-01.md	E_history_or_dated	F1_shape	1	0	75	
+disease-models/wwox/research/commit_candidates/CC-20260921-CLAIM032-HYPOMORPH-PREMISE-01.md	E_history_or_dated	F1_shape	5	0	49,56,59,65,67	
+disease-models/wwox/research/commit_candidates/CC-20260921-CLAIM032-HYPOMORPH-PREMISE-01.md	E_history_or_dated	F5_numbers	1	0	58	
+disease-models/wwox/research/commit_candidates/CC-20260921-CLAIM032-HYPOMORPH-PREMISE-01.md	E_history_or_dated	F6_localize	1	0	133	
+disease-models/wwox/research/commit_candidates/CC-20260921-CLAIM032-HYPOMORPH-PREMISE-01.md	E_history_or_dated	F7_dosestring_outcome	1	0	57	
+disease-models/wwox/research/commit_candidates/CC-20260921-TX007-CEILING-AND-DOSE-CONTROL-01.md	E_history_or_dated	F1_shape	3	0	45,211,385	
+disease-models/wwox/research/commit_candidates/CC-20260921-TX007-CEILING-AND-DOSE-CONTROL-01.md	E_history_or_dated	F2_guardrail	3	0	382,524,559	
+disease-models/wwox/research/commit_candidates/CC-20260921-TX007-CEILING-AND-DOSE-CONTROL-01.md	E_history_or_dated	F4_floor	8	1	42,44,52,56,211,214,216,383	14
+disease-models/wwox/research/commit_candidates/CC-20260921-TX007-CEILING-AND-DOSE-CONTROL-01.md	E_history_or_dated	F5_numbers	1	0	46	
+disease-models/wwox/research/commit_candidates/CC-20260922-CLAIM011-DOSE-ENDPOINTS-01.md	E_history_or_dated	F1_shape	5	0	21,46,94,98,190	
+disease-models/wwox/research/commit_candidates/CC-20260922-CLAIM011-DOSE-ENDPOINTS-01.md	E_history_or_dated	F5_numbers	1	0	47	
+disease-models/wwox/research/commit_candidates/CC-20260922-TX007-DOSE-CHALLENGE-01.md	E_history_or_dated	F1_shape	3	0	146,151,151	
+disease-models/wwox/research/commit_candidates/CC-20260922-TX007-DOSE-CHALLENGE-01.md	E_history_or_dated	F6_localize	1	0	227	
+disease-models/wwox/research/commit_candidates/CC-20261002-WWOX-DOSE-CEILING-01.md	E_history_or_dated	F1_shape	1	0	78	
+disease-models/wwox/research/commit_candidates/CC-20261002-WWOX-DOSE-CEILING-01.md	E_history_or_dated	F2_guardrail	2	0	41,45	
+disease-models/wwox/research/commit_candidates/CC-20261002-WWOX-DOSE-CEILING-01.md	E_history_or_dated	F3_outcome	1	0	40	
+disease-models/wwox/research/commit_candidates/CC-20261002-WWOX-DOSE-CEILING-01.md	E_history_or_dated	F4_floor	4	0	78,78,91,91	
+disease-models/wwox/research/commit_candidates/CC-20261002-WWOX-DOSE-CEILING-01.md	E_history_or_dated	F5_numbers	1	1	60	78
+disease-models/wwox/research/commit_candidates/CC-20261002-WWOX-DOSE-CEILING-01.md	E_history_or_dated	F7_dosestring_outcome	1	0	40	
+disease-models/wwox/research/commit_candidates/CC-20261019-SCIENTIST-B-G2-FRUCTOSE-01.md	E_history_or_dated	F1_shape	1	0	20	
+disease-models/wwox/research/commit_candidates/CC-20261019-SCIENTIST-C-W4-01.md	E_history_or_dated	F1_shape	2	0	45,45	
+disease-models/wwox/research/commit_candidates/CC-20261021-SCIENTIST-C-CLAIM011-DOSE-ADJUDICATION-01.md	E_history_or_dated	F1_shape	1	3	40	101,145,162
+disease-models/wwox/research/commit_candidates/CC-20261021-SCIENTIST-C-CLAIM011-DOSE-ADJUDICATION-01.md	E_history_or_dated	F2_guardrail	0	2		103,163
+disease-models/wwox/research/commit_candidates/CC-20261021-SCIENTIST-C-CLAIM011-DOSE-ADJUDICATION-01.md	E_history_or_dated	F3_outcome	0	1		165
+disease-models/wwox/research/commit_candidates/CC-20261021-SCIENTIST-C-CLAIM011-DOSE-ADJUDICATION-01.md	E_history_or_dated	F5_numbers	2	0	115,116	
+disease-models/wwox/research/commit_candidates/CC-20261021-SCIENTIST-C-CLAIM011-DOSE-ADJUDICATION-01.md	E_history_or_dated	F6_localize	1	0	170	
+disease-models/wwox/research/commit_candidates/CC-20261021-SCIENTIST-C-CLAIM011-DOSE-ADJUDICATION-01.md	E_history_or_dated	F7_dosestring_outcome	0	2		106,165
+disease-models/wwox/research/commit_candidates/CC-20261029-INTEGRATOR-IT6-REGISTRIES-01.md	E_history_or_dated	F2_guardrail	1	0	16	
+disease-models/wwox/research/commit_candidates/CC-20261029-INTEGRATOR-IT6-REGISTRIES-01.md	E_history_or_dated	F4_floor	1	0	53	
+disease-models/wwox/research/commit_candidates/CC-20261029-INTEGRATOR-IT6-WM-01.md	E_history_or_dated	F1_shape	2	0	36,37	
+disease-models/wwox/research/commit_candidates/CC-20261029-INTEGRATOR-IT6-WM-01.md	E_history_or_dated	F2_guardrail	2	0	9,31	
+disease-models/wwox/research/commit_candidates/CC-20261120-ORCHESTRATOR-WM103-DOSE-WORDING-01.md	E_history_or_dated	F1_shape	3	12	28,29,39	13,22,22,23,27,27,28,29,30,31,38,38
+disease-models/wwox/research/commit_candidates/CC-20261120-ORCHESTRATOR-WM103-DOSE-WORDING-01.md	E_history_or_dated	F2_guardrail	1	4	13	13,29,29,30
+disease-models/wwox/research/commit_candidates/CC-20261120-ORCHESTRATOR-WM103-DOSE-WORDING-01.md	E_history_or_dated	F3_outcome	0	4		23,24,29,31
+disease-models/wwox/research/commit_candidates/CC-20261120-ORCHESTRATOR-WM103-DOSE-WORDING-01.md	E_history_or_dated	F5_numbers	0	3		22,27,27
+disease-models/wwox/research/commit_candidates/CC-20261120-ORCHESTRATOR-WM103-DOSE-WORDING-01.md	E_history_or_dated	F7_dosestring_outcome	0	1		29
+disease-models/wwox/research/commit_candidates/CC-20261128-ORCHESTRATOR-IT42-ADV339-01.md	E_history_or_dated	F3_outcome	1	0	26	
+disease-models/wwox/research/commit_candidates/CC-20261128-ORCHESTRATOR-IT43-ADV339-01.md	E_history_or_dated	F4_floor	1	0	13	
+disease-models/wwox/research/commit_candidates/ops_adv339_it42.json	E_history_or_dated	F3_outcome	4	0	41,42,42,42	
+disease-models/wwox/research/commit_candidates/ops_pmid33914858_it40.json	E_history_or_dated	F3_outcome	0	1		6
+disease-models/wwox/research/deepdive_manifests/PMID25814935.json	G_other	F1_shape	5	0	274,275,282,283,444	
+disease-models/wwox/research/deepdive_manifests/PMID36587184.json	G_other	F1_shape	1	0	253	
+disease-models/wwox/research/deepdive_manifests/PMID37907746.json	G_other	F1_shape	1	0	125	
+disease-models/wwox/research/deepdive_manifests/PMID40659031.json	G_other	F1_shape	1	0	284	
+disease-models/wwox/research/deepdive_manifests/PMID42128308.json	G_other	F1_shape	1	0	142	
+disease-models/wwox/research/deepdive_manifests/PMID42274296.json	G_other	F4_floor	1	0	304	
+disease-models/wwox/research/deepdive_manifests/PMID42395553.json	G_other	F3_outcome	0	1		62
+disease-models/wwox/research/deepdive_manifests/PMID42395553.json	G_other	F4_floor	0	1		62
+disease-models/wwox/research/deepdive_manifests/PMID42395553.json	G_other	F7_dosestring_outcome	0	1		62
+disease-models/wwox/research/deepdive_manifests/PMID42397075.json	G_other	F1_shape	1	0	645	
+disease-models/wwox/research/deepdive_manifests/PMID42397075.json	G_other	F2_guardrail	1	0	552	
+disease-models/wwox/research/deepdive_manifests/PMID42422765.json	G_other	F1_shape	1	2	577	569,868
+disease-models/wwox/research/deepdive_manifests/PMID42422765.json	G_other	F2_guardrail	1	0	749	
+disease-models/wwox/research/discovery_ledger_current.md	G_other	F1_shape	6	0	221,1115,1115,3512,3512,4399	
+disease-models/wwox/research/discovery_ledger_current.md	G_other	F2_guardrail	5	0	217,220,222,231,1002	
+disease-models/wwox/research/discovery_ledger_current.md	G_other	F3_outcome	2	0	762,771	
+disease-models/wwox/research/discovery_ledger_current.md	G_other	F4_floor	1	0	222	
+disease-models/wwox/research/dismissal_ledger_current.md	G_other	F1_shape	1	1	483	484
+disease-models/wwox/research/drug_repurposing/adv135_human_pup_axis_it_20261121/scan_out/sentences.tsv	E_history_or_dated	F1_shape	1	0	61	
+disease-models/wwox/research/drug_repurposing/advance_it8_p5_20261029/loop1_partial_benefit/README.md	E_history_or_dated	F1_shape	0	1		57
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-469/REVIEW_trimethadione.md	E_history_or_dated	F1_shape	3	0	5,5,32	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-483/NEGATIVES_REREAD_20261204.md	E_history_or_dated	F1_shape	1	0	33	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-574/LOG_bare_nets_after.txt	E_history_or_dated	F1_shape	1	1	176	173
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-574/LOG_bare_nets_after.txt	E_history_or_dated	F2_guardrail	1	0	33	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-604_host_decisions_20261208.md	E_history_or_dated	F1_shape	0	1		14
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-708_result.md	E_history_or_dated	F1_shape	0	4		15,15,15,15
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-708_result.md	E_history_or_dated	F2_guardrail	0	2		16,16
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-708_result.md	E_history_or_dated	F3_outcome	1	1	17	15
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-708_result.md	E_history_or_dated	F5_numbers	0	1		15
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-711_result.md	E_history_or_dated	F1_shape	0	4		15,35,36,36
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-711_result.md	E_history_or_dated	F2_guardrail	0	2		15,36
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-711_result.md	E_history_or_dated	F3_outcome	0	1		19
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-711_result.md	E_history_or_dated	F4_floor	1	0	36	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-715_result.md	E_history_or_dated	F1_shape	0	2		9,9
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-723_result.md	E_history_or_dated	F1_shape	5	10	21,28,28,31,32	15,15,16,16,18,18,19,26,26,101
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-723_result.md	E_history_or_dated	F2_guardrail	2	2	28,28	19,19
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-723_result.md	E_history_or_dated	F3_outcome	0	1		98
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-726/ADV-726_result.md	E_history_or_dated	F1_shape	4	4	6,6,16,16	12,14,15,30
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-726/ADV-726_result.md	E_history_or_dated	F2_guardrail	1	0	23	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-726/ADV-726_result.md	E_history_or_dated	F3_outcome	1	0	14	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-726/ADV-726_result.md	E_history_or_dated	F4_floor	1	2	15	15,15
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P28/brief.md	E_history_or_dated	F3_outcome	0	1		255
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P28/brief.md	E_history_or_dated	F4_floor	2	0	246,270	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P29/brief.md	E_history_or_dated	F3_outcome	0	1		252
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P29/brief.md	E_history_or_dated	F4_floor	2	0	243,268	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P30/brief.md	E_history_or_dated	F3_outcome	0	1		252
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P30/brief.md	E_history_or_dated	F4_floor	2	0	243,268	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-120.md	E_history_or_dated	F1_shape	4	0	7,7,7,10	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-136.md	E_history_or_dated	F4_floor	3	0	7,7,12	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-334.md	E_history_or_dated	F4_floor	1	0	13	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-360.md	E_history_or_dated	F1_shape	1	0	7	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-601.md	E_history_or_dated	F4_floor	1	0	7	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-711.md	E_history_or_dated	F2_guardrail	0	1		60
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-723.md	E_history_or_dated	F1_shape	0	2		31,44
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-723.md	E_history_or_dated	F2_guardrail	0	2		7,31
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-726.md	E_history_or_dated	F1_shape	0	2		7,7
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/atlas_eval_20261207/answers/T5_A.md	E_history_or_dated	F1_shape	1	0	12	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/bar_outside_queue_adv605_20261208_sci/RESULT.md	E_history_or_dated	F1_shape	2	0	11,12	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/bar_outside_queue_adv605_20261208_sci/prediction.md	E_history_or_dated	F1_shape	1	1	11	8
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv095_selection_sci_20261119/UNIT_C_BRIDGE_COMPARATIVE_CASE_ADV095_SCI_20261120.md	E_history_or_dated	F1_shape	2	0	6,37	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv097_consumption_it_20261119/CONSUMPTION_RECORD_ADV097_IT_20261119.md	E_history_or_dated	F4_floor	1	0	23	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv121_pilot_power_sci_20261120/compute_power_table.py	E_history_or_dated	F4_floor	1	0	252	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv123_myelin_function_map_sci_20261120/PRODUCER_A_REPORT_AS_DELIVERED_20261120.md	E_history_or_dated	F3_outcome	1	0	144	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv123_myelin_function_map_sci_20261120/RESULT_ADV123_SCI_20261120.md	E_history_or_dated	F1_shape	1	0	50	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv136_survivor_fraction_sci_20261121/RESULT_ADV136_SCI_20261121.md	E_history_or_dated	F4_floor	4	0	6,23,42,42	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv214_gsk3b_tau_held_tables_sci_20261124/RESULT_ADV214_GSK3B_TAU_HELD_TABLES_SCI_20261124.md	E_history_or_dated	F1_shape	1	0	16	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv254_unsourced_leads_sci_20261125/unsourced_leads.tsv	E_history_or_dated	F1_shape	1	0	75	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv254_unsourced_leads_sci_20261125/unsourced_leads.tsv	E_history_or_dated	F2_guardrail	1	0	2	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv278_wwox_protein_spec_sci_20261125/SPEC_ADV278_WWOX_PROTEIN_UNDER_VALPROATE_SCI_20261125.md	E_history_or_dated	F4_floor	3	0	20,20,20	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv279_next_ten_held_partials_sci_20261125/RESULT_ADV279_INC1_SCI_20261125.md	E_history_or_dated	F1_shape	1	0	57	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/BLIND_REPORT_ADV281_SCI_20261125.md	E_history_or_dated	F3_outcome	3	0	60,62,68	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/BLIND_REPORT_ADV281_SCI_20261125.md	E_history_or_dated	F4_floor	1	0	144	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/FIRST_READ_ADV281_SCI_20261125.tsv	E_history_or_dated	F4_floor	1	0	11	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/route_hits_adv281.tsv	E_history_or_dated	F4_floor	1	0	110	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/screen_adv281.py	E_history_or_dated	F3_outcome	1	0	9	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv285_functional_myelination_census_sci_20261125/abstracts_adv285.tsv	E_history_or_dated	F2_guardrail	1	0	775	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/universe_adv287.tsv	E_history_or_dated	F3_outcome	1	0	117	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/RESULT_ADV287_STEP2_SCI_20261125.md	E_history_or_dated	F1_shape	1	0	9	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/eligible_ext.tsv	E_history_or_dated	F4_floor	1	0	76	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv292_next_held_partials_sci_20261126/BLIND_SENTENCES_INC1_SCI_20261126.md	E_history_or_dated	F2_guardrail	1	0	27	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv311_pup_feasibility_sci_20261128/RESULT_ADV311_SCI_20261128.md	E_history_or_dated	F1_shape	1	0	49	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv313_myelin_calibration_sci_20261128/PREREG_ADV313_SCI_20261128.md	E_history_or_dated	F1_shape	1	0	6	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv316_partial_read_depth_sci_20261128/CONSUMER_SENTENCES_STEP2_42395553.txt	E_history_or_dated	F5_numbers	0	1		13
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv322_compound_priority_sci_20261128/RESULT_ADV322_COMPOUND_PRIORITY_NOTE_SCI_20261128.md	E_history_or_dated	F1_shape	1	0	15	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv337_repudi_it_20261128/BLIND_READER_AS_DELIVERED_ADV337_IT39.md	E_history_or_dated	F3_outcome	1	0	35	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv337_repudi_it_20261128/RESULT_ADV337_IT_20261128.md	E_history_or_dated	F3_outcome	1	0	52	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_exclusivity_it_20261128/RESULT_ADV339_part2_IT_20261128.md	E_history_or_dated	F3_outcome	1	1	15	11
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_exclusivity_it_20261128/RESULT_ADV339_part3_IT43_20261128.md	E_history_or_dated	F4_floor	1	0	32	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv341_mdt_dismech_crosscheck_sci_20261129/RESULT_ADV341_SCI_20261129.md	E_history_or_dated	F1_shape	0	1		14
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv341_mdt_dismech_crosscheck_sci_20261129/TABLE_ADV341_DELEGATE_AS_DELIVERED.md	E_history_or_dated	F1_shape	1	0	15	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv349_dismech_reports_06_09_sci_20261129/RESULT_ADV349_SCI_20261129.md	E_history_or_dated	F1_shape	1	0	90	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv361_pilot_caseb_sci_20261202/RESULT_CASEB_DIS38_SCI_20261202.md	E_history_or_dated	F1_shape	1	0	75	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv361_pilot_caseb_sci_20261202/data/epmc_20261202.json	E_history_or_dated	F1_shape	1	0	26	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv361_pilot_caseb_sci_20261202/data/epmc_queries.py	E_history_or_dated	F1_shape	2	0	7,11	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv361_pilot_caseb_sci_20261202/data/epmc_queries2.py	E_history_or_dated	F1_shape	2	0	7,11	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv364_gsk3b_normalisation_sci_20261202/PREDICTIONS_ADV364.md	E_history_or_dated	F4_floor	1	0	22	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv364_gsk3b_normalisation_sci_20261202/RESULT_ADV364_SCI_20261202.md	E_history_or_dated	F1_shape	1	2	43	32,134
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv372_allele_class_gate_table_sci_20261202/TABLE_CELLS_ADV372_GENERATED.md	E_history_or_dated	F4_floor	1	2	59	32,32
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv372_allele_class_gate_table_sci_20261202/receipts/build_table_adv372.py	E_history_or_dated	F4_floor	1	2	66	39,39
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv380_premortem_sci_20261203/DELEGATE_PREMORTEM_ADV380_AS_DELIVERED.md	E_history_or_dated	F1_shape	1	0	73	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv412_gene_replacement_map_sci_20261204/MAP_GENE_REPLACEMENT_ADV412_SCI_20261204.md	E_history_or_dated	F1_shape	0	3		48,48,48
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv412_gene_replacement_map_sci_20261204/MAP_GENE_REPLACEMENT_ADV412_SCI_20261204.md	E_history_or_dated	F4_floor	1	0	59	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv412_gene_replacement_map_sci_20261204/MAP_GENE_REPLACEMENT_ADV412_SCI_20261204.md	E_history_or_dated	F6_localize	0	1		48
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv414_replacement_time_course_brief_sci_20261204/COLLABORATOR_BRIEF_REPLACEMENT_EXPRESSION_TIME_COURSE.md	E_history_or_dated	F4_floor	2	0	7,213	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv414_replacement_time_course_brief_sci_20261204/RESULT_ADV414_SCI_20261204.md	E_history_or_dated	F4_floor	2	0	10,62	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv414_replacement_time_course_brief_sci_20261204/delegate_input/BRIEF.md	E_history_or_dated	F4_floor	2	0	7,208	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv414_replacement_time_course_brief_sci_20261204/own_checks/BRIEF_V1_for_diff.md	E_history_or_dated	F4_floor	2	0	7,208	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv418_joint_plan_v1_1_partner_index_sci_20261204/TABLE_A_RESOURCES_V1_1.tsv	E_history_or_dated	F4_floor	1	0	5	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv423_strategy_allele_matrix_sci_20261204/delegate_blind/INPUT_CITED_LINES.md	E_history_or_dated	F4_floor	1	2	64	37,37
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv426_joint_plan_v1_2_partner_index_v3_sci_20261204/TABLE_A_RESOURCES_V1_2.tsv	E_history_or_dated	F4_floor	1	0	5	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv434_partner_documents_v2_corrections_applied_sci_20261204/TABLE_A_RESOURCES_V1_2_1.tsv	E_history_or_dated	F4_floor	1	0	5	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv435_post_onset_arm_route_addendum_sci_20261204/ADDENDUM_A1_TO_REPLACEMENT_EXPRESSION_TIME_COURSE_BRIEF_POST_ONSET_ARM_AND_ROUTE.md	E_history_or_dated	F4_floor	1	0	19	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv435_post_onset_arm_route_addendum_sci_20261204/PREDICTIONS_ADV435_FIXED_BEFORE_THE_ADDENDUM.md	E_history_or_dated	F4_floor	1	0	15	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv435_post_onset_arm_route_addendum_sci_20261204/delegate_cold_read/INPUT_1_BRIEF.md	E_history_or_dated	F4_floor	2	0	7,213	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv435_post_onset_arm_route_addendum_sci_20261204/delegate_cold_read/INPUT_2_ADDENDUM.md	E_history_or_dated	F4_floor	1	0	17	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv437_abstract_depth_route_sweep_sci_20261204/CENSUS_ADV437.md	E_history_or_dated	F4_floor	1	0	4	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv441_joint_plan_v1_3_partner_index_v3_2_sci_20261204/delegate_blind/INPUT_CITED_LINES.md	E_history_or_dated	F1_shape	2	0	85,85	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv441_joint_plan_v1_3_partner_index_v3_2_sci_20261204/delegate_blind/INPUT_CITED_LINES.md	E_history_or_dated	F4_floor	3	0	85,85,85	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv448_joint_plan_v1_4_partner_index_v3_3_sci_20261204/PARTNER_INDEX_V3_3_20261204.md	E_history_or_dated	F4_floor	1	0	18	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv448_joint_plan_v1_4_partner_index_v3_3_sci_20261204/PARTNER_INDEX_V3_3_20261204_PARTNER_COPY.md	E_history_or_dated	F4_floor	1	0	18	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv448_joint_plan_v1_4_partner_index_v3_3_sci_20261204/delegate_blind/INPUT_INDEX_V3_3.md	E_history_or_dated	F4_floor	1	0	18	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv459_partner_package_self_contained_sci_20261204/partner_package/PARTNER_INDEX_V3_3_20261204.md	E_history_or_dated	F4_floor	1	0	18	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv462_index_v3_4_pup_remainder_sci_20261204/PARTNER_INDEX_V3_4_20261204.md	E_history_or_dated	F4_floor	1	0	18	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv462_index_v3_4_pup_remainder_sci_20261204/PARTNER_INDEX_V3_4_20261204_PARTNER_COPY.md	E_history_or_dated	F4_floor	1	0	18	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv462_index_v3_4_pup_remainder_sci_20261204/partner_package_index/PARTNER_INDEX_V3_4_20261204.md	E_history_or_dated	F4_floor	1	0	18	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv463_joint_plan_v1_5_sci_20261204/delegate_input/1_PARTNER_INDEX_V3_4.md	E_history_or_dated	F4_floor	1	0	18	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/benchmark_card_adv120_sci_20261120/PREREGISTRATION_ADV120_SCI_20261120.md	E_history_or_dated	F1_shape	1	2	4	5,5
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/benchmark_card_adv120_sci_20261120/PREREGISTRATION_ADV120_SCI_20261120.md	E_history_or_dated	F2_guardrail	1	0	25	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/benchmark_card_adv120_sci_20261120/PREREGISTRATION_ADV120_SCI_20261120.md	E_history_or_dated	F3_outcome	0	1		5
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/benchmark_card_adv120_sci_20261120/PREREGISTRATION_ADV120_SCI_20261120.md	E_history_or_dated	F5_numbers	0	1		5
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/benchmark_card_adv120_sci_20261120/RESULT_ADV120_SCI_20261120.md	E_history_or_dated	F1_shape	0	7		9,9,59,59,59,59,59
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261120/CHECKPOINT_SCI_CONTINUATION_20261120_R.md	E_history_or_dated	F1_shape	0	1		16
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261120/CHECKPOINT_SCI_CONTINUATION_20261121_W.md	E_history_or_dated	F4_floor	1	0	15	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261120/CHECKPOINT_V_ADDENDUM_ADV136_ORDER_SCI_20261121.md	E_history_or_dated	F4_floor	1	0	11	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261126/mdt_delegate_brief_template_adv341.md	E_history_or_dated	F1_shape	1	0	11	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/corroboration_independence_sci_20261128/term_sentences.tsv	E_history_or_dated	F1_shape	2	0	34,36	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_adv_20261116/OPERATOR_DECISION_PAGE_20261116.md	E_history_or_dated	F1_shape	0	1		71
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/engine_eval/BASELINE_CONDITION_REPORT_VERBATIM.txt	E_history_or_dated	F1_shape	1	0	21	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/engine_eval/BASELINE_CONDITION_REPORT_VERBATIM.txt	E_history_or_dated	F3_outcome	1	0	15	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/engine_eval/target2/V2_REPORT_VERBATIM.txt	E_history_or_dated	F4_floor	3	0	18,143,147	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/engine_eval/target2/blind_input_Z.md	E_history_or_dated	F1_shape	1	0	140	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/live1/BRIEF_S1.txt	E_history_or_dated	F1_shape	1	0	3	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/live1/BRIEF_S2.txt	E_history_or_dated	F1_shape	1	0	3	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/live1/QUESTION.txt	E_history_or_dated	F1_shape	1	0	1	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/live1/S1_OUTPUT.txt	E_history_or_dated	F1_shape	1	0	1	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/second_target_set/T4/S2_A.txt	E_history_or_dated	F1_shape	2	0	41,42	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/second_target_set/T4/S2_B.txt	E_history_or_dated	F1_shape	2	0	3,13	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/second_target_set/T4/S2_B.txt	E_history_or_dated	F3_outcome	1	0	3	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/third_set/T9/V4_S2_A.txt	E_history_or_dated	F1_shape	0	2		82,83
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/third_set/T9/V4_S2_A.txt	E_history_or_dated	F6_localize	0	1		83
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/DOSSIER_I1_REBOUND_OSCILLATOR_SCI.md	E_history_or_dated	F1_shape	1	0	21	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/TRANSFER_QUALIFICATION_NOTE_SCI_20261117.md	E_history_or_dated	F4_floor	1	0	92	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/generative_engine_funding_adv_20261119/SELECTION_NOTE_V1_ADV_20261119.md	E_history_or_dated	F4_floor	1	2	9	22,22
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/h_glucose_axis_adv074_sci_20261119/R4_READING_REPORT_AS_DELIVERED.md	E_history_or_dated	F3_outcome	2	0	46,46	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/h_glucose_axis_adv074_sci_20261119/R4_READING_REPORT_AS_DELIVERED.md	E_history_or_dated	F5_numbers	2	0	47,149	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/ideas_portfolio.tsv	E_history_or_dated	F1_shape	1	0	20	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/BLIND_PACKET_D_IT26.txt	E_history_or_dated	F4_floor	1	0	19	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_C_IT25.txt	E_history_or_dated	F4_floor	2	0	45,48	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/edits_it25.py	E_history_or_dated	F4_floor	1	0	161	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv051_20261118/BRIEF_A.md	E_history_or_dated	F1_shape	1	0	5	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv051_20261118/RESULT_ADV051_IT_20261118.md	E_history_or_dated	F1_shape	4	0	7,7,8,8	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv051_20261118/RESULT_ADV051_IT_20261118.md	E_history_or_dated	F4_floor	3	0	14,20,20	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv053_20261118/COMPARISON_BY_ENDPOINT_ADV053_IT_20261118.md	E_history_or_dated	F4_floor	2	0	20,20	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv056_20261118/RESULT_ADV056_VIGABATRIN_IT_20261118.md	E_history_or_dated	F4_floor	1	0	58	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv058_20261118/DEVELOPMENT_ENDPOINT_ARM_TEXT_FOR_SCI_IT_20261118.md	E_history_or_dated	F4_floor	1	0	33	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv158_20261121/ADV158_TWO_COMPARISONS_AND_CONSUMER_CHECK_IT_20261121.md	E_history_or_dated	F4_floor	1	0	60	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv266_20261125/dispositions.tsv	E_history_or_dated	F1_shape	0	1		8
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv280_281_238_20261125/SENTENCES_A.md	E_history_or_dated	F2_guardrail	2	0	11,15	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv280_281_238_20261125/SENTENCES_A.md	E_history_or_dated	F3_outcome	1	0	15	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv280_281_238_20261125/edits_it23.py	E_history_or_dated	F2_guardrail	1	0	23	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv280_281_238_20261125/edits_it23.py	E_history_or_dated	F4_floor	1	0	51	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_arm_b_20261116/judge_table_armb.tsv	E_history_or_dated	F1_shape	2	0	3,3	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_batch2_verify_20261125/VERIFIER_REPORT_AS_DELIVERED_BATCH2B_IT_20261125.md	E_history_or_dated	F3_outcome	1	0	88	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_ketamine_lanes_20261117/LANE_C_ALTERNATIVES_IT_20261117.md	E_history_or_dated	F1_shape	2	0	56,56	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_ketamine_lanes_20261117/LANE_C_ALTERNATIVES_IT_20261117.md	E_history_or_dated	F4_floor	1	0	56	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_test_setter_20261116/test_setting.tsv	E_history_or_dated	F1_shape	3	0	10,25,26	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/ketamine_deep_adv_20261117/KDS_LANE_B1_B4_D_SCI_20261117.md	E_history_or_dated	F1_shape	1	0	61	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/ketamine_deep_adv_20261117/KDS_PROGRAMME_ADV_20261117.md	E_history_or_dated	F1_shape	1	0	21	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/ketamine_deep_adv_20261117/KDS_SYNTHESIS_FOR_OPERATOR_ADV_20261117.md	E_history_or_dated	F4_floor	3	0	17,68,97	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/ketamine_deep_adv_20261117/stage3_reviews/PROSECUTION_MEMO_20261117.md	E_history_or_dated	F1_shape	1	0	64	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/mdt_five_case_arms_sci_20261129/ethosuximide/B_producer_dossier.md	E_history_or_dated	F1_shape	8	0	11,15,26,27,64,67,77,104	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/mdt_five_case_arms_sci_20261129/ethosuximide/B_verifier_table.md	E_history_or_dated	F1_shape	1	0	36	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/mdt_five_case_arms_sci_20261129/lithium/B_producer_dossier.md	E_history_or_dated	F4_floor	1	0	27	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/predictive_brainstorm_20261121/CONTRIBUTION_IT_ADV154_20261121.md	E_history_or_dated	F4_floor	1	0	50	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/report_pilot_ketamine_20261123/content/D_negative_and_quantitative.md	E_history_or_dated	F4_floor	1	0	13	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/codex_top10_rerank_20261208_sci/README.md	E_history_or_dated	F4_floor	2	0	9,66	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/codex_top10_rerank_20261208_sci/scorecard.tsv	E_history_or_dated	F2_guardrail	0	1		234
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/codex_top10_rerank_20261208_sci/scorecard.tsv	E_history_or_dated	F4_floor	1	0	238	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/codex_top10_rerank_20261208_sci/scripts/make_scorecard.py	E_history_or_dated	F4_floor	1	0	52	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ganaxolone_inputs_eeg_adv613_20261209_sci/RESULT.md	E_history_or_dated	F1_shape	4	0	144,151,151,151	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/mdt_41_44_ganaxolone_adv612_20261209_sci/RESULT.md	E_history_or_dated	F1_shape	1	0	143	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md	E_history_or_dated	F1_shape	1	0	825	
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md	E_history_or_dated	F4_floor	0	1		680
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/retier_adv604_20261208_sci/RESULT.md	E_history_or_dated	F4_floor	1	0	47	
+disease-models/wwox/research/drug_repurposing/aed_compare_it31_20261107/output/README.md	E_history_or_dated	F4_floor	1	0	8	
+disease-models/wwox/research/drug_repurposing/aed_compare_it31_20261107/verify/audit_p8.md	E_history_or_dated	F4_floor	2	0	39,41	
+disease-models/wwox/research/drug_repurposing/aed_matrix_sci_20261116/build_cells.py	E_history_or_dated	F4_floor	1	0	53	
+disease-models/wwox/research/drug_repurposing/axis_it10_p22_20261031/README.md	E_history_or_dated	F4_floor	1	0	63	
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/map/open_questions_map.tsv	E_history_or_dated	F4_floor	2	0	211,211	
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/r2_restoration_dee/module_inputs.md	E_history_or_dated	F1_shape	0	1		229
+disease-models/wwox/research/drug_repurposing/cards/A01_pba_class.card.json	D_cards_needs	F2_guardrail	1	0	252	
+disease-models/wwox/research/drug_repurposing/cards/A01_pba_class.card.json	D_cards_needs	F4_floor	1	0	434	
+disease-models/wwox/research/drug_repurposing/cards/A01_pba_class.packet.json	D_cards_needs	F2_guardrail	1	0	82	
+disease-models/wwox/research/drug_repurposing/cards/A01_pba_class.packet.json	D_cards_needs	F4_floor	1	0	264	
+disease-models/wwox/research/drug_repurposing/cards/C01_aav9_wwox.card.json	D_cards_needs	F1_shape	2	2	172,187	148,167
+disease-models/wwox/research/drug_repurposing/cards/C01_aav9_wwox.packet.json	D_cards_needs	F1_shape	2	2	108,123	84,103
+disease-models/wwox/research/drug_repurposing/cards/C04_aav9_endpoint_families.card.json	D_cards_needs	F1_shape	1	2	772	731,750
+disease-models/wwox/research/drug_repurposing/cards/C04_aav9_endpoint_families.packet.json	D_cards_needs	F1_shape	1	2	538	497,516
+disease-models/wwox/research/drug_repurposing/cards/F02_myelination_activity_sign.card.json	D_cards_needs	F3_outcome	1	0	187	
+disease-models/wwox/research/drug_repurposing/cards/F02_myelination_activity_sign.packet.json	D_cards_needs	F3_outcome	1	0	151	
+disease-models/wwox/research/drug_repurposing/cards/F04_nmdar_intervention_class.card.json	D_cards_needs	F1_shape	1	0	219	
+disease-models/wwox/research/drug_repurposing/cards/F04_nmdar_intervention_class.packet.json	D_cards_needs	F1_shape	1	0	91	
+disease-models/wwox/research/drug_repurposing/cards/H01_apinocaltamide_ttype.card.json	D_cards_needs	F2_guardrail	2	0	227,264	
+disease-models/wwox/research/drug_repurposing/cards/H01_apinocaltamide_ttype.packet.json	D_cards_needs	F2_guardrail	2	0	162,199	
+disease-models/wwox/research/drug_repurposing/cards/H02_gabaat_inactivator_myelin_exposure.card.json	D_cards_needs	F3_outcome	1	0	1212	
+disease-models/wwox/research/drug_repurposing/cards/H02_gabaat_inactivator_myelin_exposure.packet.json	D_cards_needs	F3_outcome	1	0	909	
+disease-models/wwox/research/drug_repurposing/comparators_it39_20261109/output/comparators.tsv	E_history_or_dated	F4_floor	2	0	2,32	
+disease-models/wwox/research/drug_repurposing/comparison_adv066_20261118/build_packages.py	E_history_or_dated	F1_shape	7	0	65,226,226,245,245,321,321	
+disease-models/wwox/research/drug_repurposing/comparison_adv066_20261118/build_packages.py	E_history_or_dated	F4_floor	7	0	45,45,46,49,204,225,261	
+disease-models/wwox/research/drug_repurposing/comparison_adv066_20261118/inv04_ethosuximide_age_assay/output/decisive.tsv	E_history_or_dated	F4_floor	1	0	3	
+disease-models/wwox/research/drug_repurposing/comparison_adv066_20261118/inv04_ethosuximide_age_assay/output/hypotheses.tsv	E_history_or_dated	F1_shape	1	0	4	
+disease-models/wwox/research/drug_repurposing/comparison_adv066_20261118/inv04_ethosuximide_age_assay/output/hypotheses.tsv	E_history_or_dated	F4_floor	4	0	2,2,2,2	
+disease-models/wwox/research/drug_repurposing/comparison_adv066_20261118/inv09_lithium_gsk3_regimen/output/decisive.tsv	E_history_or_dated	F1_shape	2	0	4,4	
+disease-models/wwox/research/drug_repurposing/comparison_adv066_20261118/inv09_lithium_gsk3_regimen/output/hypotheses.tsv	E_history_or_dated	F1_shape	2	0	2,2	
+disease-models/wwox/research/drug_repurposing/comparison_adv066_20261118/inv09_lithium_gsk3_regimen/output/hypotheses.tsv	E_history_or_dated	F4_floor	1	0	2	
+disease-models/wwox/research/drug_repurposing/continuous_compounds/amiloride/README.md	G_other	F2_guardrail	1	0	19	
+disease-models/wwox/research/drug_repurposing/continuous_compounds/clonazepam/README.md	G_other	F1_shape	2	0	3,12	
+disease-models/wwox/research/drug_repurposing/continuous_compounds/l_theanine/exposure_and_disposition_20261126.md	E_history_or_dated	F1_shape	1	0	3	
+disease-models/wwox/research/drug_repurposing/continuous_compounds/methsuximide/README.md	G_other	F1_shape	2	0	24,24	
+disease-models/wwox/research/drug_repurposing/continuous_compounds/olesoxime/developmental_transfer_and_disposition_20261127.md	E_history_or_dated	F1_shape	1	0	3	
+disease-models/wwox/research/drug_repurposing/cycle_20261123/README.md	E_history_or_dated	F1_shape	1	0	78	
+disease-models/wwox/research/drug_repurposing/ethosuximide_20261123/dismech_comparison_20261127.md	E_history_or_dated	F1_shape	1	0	3	
+disease-models/wwox/research/drug_repurposing/ethosuximide_rebound_20261123/README.md	E_history_or_dated	F1_shape	2	0	3,7	
+disease-models/wwox/research/drug_repurposing/ethosuximide_rebound_20261123/prediction.md	E_history_or_dated	F1_shape	3	0	3,3,3	
+disease-models/wwox/research/drug_repurposing/evaluation_it17_p3_20261101/freeze_20261101/frozen/selections.tsv	E_history_or_dated	F4_floor	0	3		2,10,15
+disease-models/wwox/research/drug_repurposing/functional_it13_p3a_20261031/README.md	E_history_or_dated	F4_floor	1	0	43	
+disease-models/wwox/research/drug_repurposing/functional_it13_p3a_20261031/datasets_q4.tsv	E_history_or_dated	F3_outcome	1	0	2	
+disease-models/wwox/research/drug_repurposing/functional_it13_p3a_20261031/datasets_q4.tsv	E_history_or_dated	F4_floor	1	0	3	
+disease-models/wwox/research/drug_repurposing/ganaxolone_developmental_history_20261123/README.md	E_history_or_dated	F4_floor	1	0	48	
+disease-models/wwox/research/drug_repurposing/generation_adv066_20261118/k2_round/readers/reader_2_INV04_AFTER.md	E_history_or_dated	F4_floor	1	0	1	
+disease-models/wwox/research/drug_repurposing/generation_adv066_20261118/k2_round/readers/reader_3_INV04_AFTER2.md	E_history_or_dated	F4_floor	1	0	1	
+disease-models/wwox/research/drug_repurposing/generation_adv066_20261118/k2_round/views/view_INV04_AFTER2.txt	E_history_or_dated	F4_floor	10	0	8,8,10,10,11,20,21,30,40,40	
+disease-models/wwox/research/drug_repurposing/generation_adv066_20261118/k2_round/views/view_INV09_AFTER2.txt	E_history_or_dated	F1_shape	2	0	127,127	
+disease-models/wwox/research/drug_repurposing/generation_adv066_20261118/k2_round/views/view_INV09_AFTER2.txt	E_history_or_dated	F4_floor	2	0	58,96	
+disease-models/wwox/research/drug_repurposing/generation_adv066_20261118/scoring_adv066.tsv	E_history_or_dated	F4_floor	0	2		3,3
+disease-models/wwox/research/drug_repurposing/generation_adv066_20261118/views/view_INV04_AFTER.txt	E_history_or_dated	F4_floor	10	0	8,8,10,10,11,20,21,30,40,40	
+disease-models/wwox/research/drug_repurposing/generation_adv066_20261118/views/view_INV09_AFTER.txt	E_history_or_dated	F1_shape	2	0	121,121	
+disease-models/wwox/research/drug_repurposing/generation_adv066_20261118/views/view_INV09_AFTER.txt	E_history_or_dated	F4_floor	2	0	58,96	
+disease-models/wwox/research/drug_repurposing/generation_it22_p1_20261103/inputs_it22/seeds.tsv	E_history_or_dated	F1_shape	2	0	92,92	
+disease-models/wwox/research/drug_repurposing/generation_it22_p1_20261103/inputs_it22_hnpc_arm/seeds.tsv	E_history_or_dated	F1_shape	2	0	92,92	
+disease-models/wwox/research/drug_repurposing/generation_it22_p1_20261103/p3_A_redox/proposed_process_ids.tsv	E_history_or_dated	F4_floor	1	0	4	
+disease-models/wwox/research/drug_repurposing/generation_it40_20261109/conditional_decisive_adv066.tsv	E_history_or_dated	F1_shape	2	0	16,16	
+disease-models/wwox/research/drug_repurposing/generation_it40_20261109/conditional_decisive_adv066.tsv	E_history_or_dated	F4_floor	1	0	3	
+disease-models/wwox/research/drug_repurposing/generation_it40_20261109/conditional_proposals_packages_it47.tsv	E_history_or_dated	F4_floor	12	0	36,39,40,40,40,40,40,41,41,42,43,43	
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/NIGHT_20261120_N4_ROUTE_CHECK_IT.md	E_history_or_dated	F1_shape	2	0	6,8	
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/apply_adv072_hooks.py	E_history_or_dated	F3_outcome	2	0	30,33	
+disease-models/wwox/research/drug_repurposing/generation_it9_p1_20261030/build_seeds.py	E_history_or_dated	F1_shape	2	0	308,309	
+disease-models/wwox/research/drug_repurposing/generation_it9_p1_20261030/seeds.tsv	E_history_or_dated	F1_shape	2	0	92,92	
+disease-models/wwox/research/drug_repurposing/glia_maturation_it14_p4_20261101/candidates_it14_p4.tsv	E_history_or_dated	F1_shape	0	1		2
+disease-models/wwox/research/drug_repurposing/gsk3_inv09_20261107/BRIEF.md	E_history_or_dated	F1_shape	1	0	12	
+disease-models/wwox/research/drug_repurposing/gsk3_inv09_20261107/output/README.md	E_history_or_dated	F1_shape	1	0	12	
+disease-models/wwox/research/drug_repurposing/gsk3_inv09_20261107/output/separation.tsv	E_history_or_dated	F1_shape	1	0	6	
+disease-models/wwox/research/drug_repurposing/hif_it10_p21_20261031/alternatives_it10_p21.tsv	E_history_or_dated	F1_shape	1	0	7	
+disease-models/wwox/research/drug_repurposing/hif_it10_p21_20261031/build_tables_it10_p21.py	E_history_or_dated	F1_shape	1	0	72	
+disease-models/wwox/research/drug_repurposing/join/cards.json	C_derived	F1_shape	2	2	39551,39799	39781,39806
+disease-models/wwox/research/drug_repurposing/join/cards.json	C_derived	F2_guardrail	1	0	22375	
+disease-models/wwox/research/drug_repurposing/join/cards.json	C_derived	F3_outcome	1	0	28158	
+disease-models/wwox/research/drug_repurposing/join/cards.json	C_derived	F4_floor	1	0	23921	
+disease-models/wwox/research/drug_repurposing/join/queries.json	C_derived	F1_shape	0	1		42169
+disease-models/wwox/research/drug_repurposing/join/queries.json	C_derived	F6_localize	0	2		42169,42169
+disease-models/wwox/research/drug_repurposing/keap1_nrf2_sci46_20261111/verify/verdicts.tsv	E_history_or_dated	F4_floor	2	0	12,12	
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_a.md	E_history_or_dated	F1_shape	1	0	71	
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_a.md	E_history_or_dated	F2_guardrail	0	1		79
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_b.md	E_history_or_dated	F2_guardrail	0	1		184
+disease-models/wwox/research/drug_repurposing/locator_audits/2026-10-28_it3_needs_independent_verification.md	E_history_or_dated	F1_shape	0	3		55,56,57
+disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/PROPOSAL.md	E_history_or_dated	F1_shape	1	0	205	
+disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/judges/j1_pass1_ethosuximide.tsv	E_history_or_dated	F4_floor	1	0	5	
+disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/judges/j1_pass1_lithium.tsv	E_history_or_dated	F4_floor	1	0	22	
+disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/judges/j1_pass2_ethosuximide.tsv	E_history_or_dated	F1_shape	2	0	10,11	
+disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/judges/j2_pass1_ethosuximide.tsv	E_history_or_dated	F4_floor	0	2		5,7
+disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/judges/j2_pass2_nicotinamide_riboside.tsv	E_history_or_dated	F1_shape	0	1		9
+disease-models/wwox/research/drug_repurposing/memantine_magnesium_20261123/prediction.md	E_history_or_dated	F1_shape	1	0	3	
+disease-models/wwox/research/drug_repurposing/modifiers_it12_p1b_20261031/README.md	E_history_or_dated	F4_floor	1	0	10	
+disease-models/wwox/research/drug_repurposing/modifiers_it12_p1b_20261031/candidates.tsv	E_history_or_dated	F1_shape	1	0	4	
+disease-models/wwox/research/drug_repurposing/modifiers_it12_p1b_20261031/candidates.tsv	E_history_or_dated	F3_outcome	1	0	3	
+disease-models/wwox/research/drug_repurposing/modifiers_it12_p1b_20261031/usability_table.tsv	E_history_or_dated	F3_outcome	1	0	5	
+disease-models/wwox/research/drug_repurposing/myelin_phenotype_first_sci50_20261113/output/levers_notes.md	E_history_or_dated	F3_outcome	1	0	38	
+disease-models/wwox/research/drug_repurposing/myelin_phenotype_first_sci50_20261113/verify/audit.md	E_history_or_dated	F4_floor	0	1		13
+disease-models/wwox/research/drug_repurposing/myelin_phenotype_first_sci50_20261113/verify/verdicts.tsv	E_history_or_dated	F4_floor	1	0	86	
+disease-models/wwox/research/drug_repurposing/needs/needs.json	D_cards_needs	F1_shape	0	2		123,504
+disease-models/wwox/research/drug_repurposing/needs/needs.json	D_cards_needs	F4_floor	1	0	499	
+disease-models/wwox/research/drug_repurposing/nmda_asic_ph_sci45_20261111/output/figure_notes.tsv	E_history_or_dated	F2_guardrail	1	0	8	
+disease-models/wwox/research/drug_repurposing/nmdar_pharmacology_it6_p9_20261029/F04_nmdar_intervention_class.card.json	E_history_or_dated	F1_shape	1	0	219	
+disease-models/wwox/research/drug_repurposing/nmdar_pharmacology_it6_p9_20261029/F04_nmdar_intervention_class.packet.json	E_history_or_dated	F1_shape	1	0	91	
+disease-models/wwox/research/drug_repurposing/nmdar_pharmacology_it6_p9_20261029/proposed_edits.patch	E_history_or_dated	F1_shape	2	0	246,849	
+disease-models/wwox/research/drug_repurposing/np4g2_retrieval_it_20261120/blind_packet_NP4G2.md	E_history_or_dated	F2_guardrail	1	0	21	
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv09_gsk3/chains.tsv	E_history_or_dated	F1_shape	3	0	2,2,6	
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv09_gsk3/extraction.tsv	E_history_or_dated	F1_shape	6	0	2,3,33,41,61,64	
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv09_gsk3/phase1_note.md	E_history_or_dated	F1_shape	2	0	7,7	
+disease-models/wwox/research/drug_repurposing/p1_reconcile_it36_20261108/output/map.tsv	E_history_or_dated	F4_floor	2	0	2,2	
+disease-models/wwox/research/drug_repurposing/pharmacological_comparison_it7_p5_20261029/comparison.tsv	E_history_or_dated	F1_shape	2	0	4,4	
+disease-models/wwox/research/drug_repurposing/priority_review_it6_20261029.md	E_history_or_dated	F1_shape	1	0	125	
+disease-models/wwox/research/drug_repurposing/priority_review_it6_20261029.md	E_history_or_dated	F4_floor	1	0	62	
+disease-models/wwox/research/drug_repurposing/product_it12_p1a_20261031/README.md	E_history_or_dated	F4_floor	2	0	22,28	
+disease-models/wwox/research/drug_repurposing/qualification_it22_p4_20261103/batch2/build_tables_batch2.py	E_history_or_dated	F4_floor	1	0	65	
+disease-models/wwox/research/drug_repurposing/qualification_it22_p4_20261103/batch2/qualification_it22_p4_batch2.tsv	E_history_or_dated	F4_floor	1	0	4	
+disease-models/wwox/research/drug_repurposing/qualification_it22_p6_20261103/tr_agonists/README.md	E_history_or_dated	F1_shape	2	0	115,133	
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/deepened_cases.json	E_history_or_dated	F2_guardrail	0	1		155
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/matching_pilot_cases.json	E_history_or_dated	F1_shape	1	0	239	
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/ranking.json	E_history_or_dated	F1_shape	1	0	8935	
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/ranking.json	E_history_or_dated	F2_guardrail	0	2		245,6929
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/ranking.json	E_history_or_dated	F4_floor	0	1		8626
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/selections.tsv	E_history_or_dated	F4_floor	0	3		2,10,15
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/triggers.tsv	E_history_or_dated	F4_floor	1	0	18	
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/uncarded_items.tsv	E_history_or_dated	F2_guardrail	0	1		15
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/unit_caveats.tsv	E_history_or_dated	F4_floor	0	1		5
+disease-models/wwox/research/drug_repurposing/reconciliation_20261020.md	E_history_or_dated	F1_shape	2	0	265,266	
+disease-models/wwox/research/drug_repurposing/reconciliation_20261020.md	E_history_or_dated	F3_outcome	1	0	265	
+disease-models/wwox/research/drug_repurposing/recoverable_it13_p3b_20261031/search_log_it13_p3b.tsv	E_history_or_dated	F4_floor	1	0	4	
+disease-models/wwox/research/drug_repurposing/recovery_it10_p23_20261031/evidence_locators.tsv	E_history_or_dated	F1_shape	1	0	22	
+disease-models/wwox/research/drug_repurposing/research_portfolio.tsv	G_other	F3_outcome	0	1		55
+disease-models/wwox/research/drug_repurposing/research_portfolio.tsv	G_other	F4_floor	7	0	16,24,38,41,41,41,44	
+disease-models/wwox/research/drug_repurposing/rs_r6_it30_20261106/README.md	E_history_or_dated	F4_floor	1	0	35	
+disease-models/wwox/research/drug_repurposing/rs_r6_it30_20261106/evidence_rs_r6.tsv	E_history_or_dated	F3_outcome	1	0	17	
+disease-models/wwox/research/drug_repurposing/rs_r6_it30_20261106/hypotheses.md	E_history_or_dated	F1_shape	1	0	21	
+disease-models/wwox/research/drug_repurposing/rs_r6_it30_20261106/hypotheses.md	E_history_or_dated	F4_floor	1	0	9	
+disease-models/wwox/research/drug_repurposing/seizure_function_inv10_20261107/output/README.md	E_history_or_dated	F4_floor	1	0	14	
+disease-models/wwox/research/drug_repurposing/simulation_it23_p3_20261103/inputs_q5/seeds_q5.tsv	E_history_or_dated	F1_shape	1	0	16	
+disease-models/wwox/research/drug_repurposing/view/index.de.html	C_derived	F1_shape	10	5	479,479,479,542,542,542,542,542,542,542	542,542,542,542,542
+disease-models/wwox/research/drug_repurposing/view/index.de.html	C_derived	F2_guardrail	2	4	542,542	479,479,542,542
+disease-models/wwox/research/drug_repurposing/view/index.de.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index.de.html	C_derived	F4_floor	3	1	479,542,542	542
+disease-models/wwox/research/drug_repurposing/view/index.en.html	C_derived	F1_shape	10	5	479,479,479,542,542,542,542,542,542,542	542,542,542,542,542
+disease-models/wwox/research/drug_repurposing/view/index.en.html	C_derived	F2_guardrail	2	4	542,542	479,479,542,542
+disease-models/wwox/research/drug_repurposing/view/index.en.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index.en.html	C_derived	F4_floor	3	1	479,542,542	542
+disease-models/wwox/research/drug_repurposing/view/index.es.html	C_derived	F1_shape	9	5	479,479,479,542,542,542,542,542,542	542,542,542,542,542
+disease-models/wwox/research/drug_repurposing/view/index.es.html	C_derived	F2_guardrail	2	4	542,542	479,479,542,542
+disease-models/wwox/research/drug_repurposing/view/index.es.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index.es.html	C_derived	F4_floor	3	1	479,542,542	542
+disease-models/wwox/research/drug_repurposing/view/index.fr.html	C_derived	F1_shape	10	5	479,479,479,542,542,542,542,542,542,542	542,542,542,542,542
+disease-models/wwox/research/drug_repurposing/view/index.fr.html	C_derived	F2_guardrail	2	4	542,542	479,479,542,542
+disease-models/wwox/research/drug_repurposing/view/index.fr.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index.fr.html	C_derived	F4_floor	3	1	479,542,542	542
+disease-models/wwox/research/drug_repurposing/view/index.html	C_derived	F1_shape	10	5	479,479,479,542,542,542,542,542,542,542	542,542,542,542,542
+disease-models/wwox/research/drug_repurposing/view/index.html	C_derived	F2_guardrail	2	4	542,542	479,479,542,542
+disease-models/wwox/research/drug_repurposing/view/index.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index.html	C_derived	F4_floor	3	1	479,542,542	542
+disease-models/wwox/research/drug_repurposing/view/index_shareable.de.html	C_derived	F1_shape	0	3		542,542,542
+disease-models/wwox/research/drug_repurposing/view/index_shareable.de.html	C_derived	F2_guardrail	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.de.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.de.html	C_derived	F4_floor	2	0	479,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.es.html	C_derived	F1_shape	0	3		542,542,542
+disease-models/wwox/research/drug_repurposing/view/index_shareable.es.html	C_derived	F2_guardrail	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.es.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.es.html	C_derived	F4_floor	2	0	479,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.fr.html	C_derived	F1_shape	0	3		542,542,542
+disease-models/wwox/research/drug_repurposing/view/index_shareable.fr.html	C_derived	F2_guardrail	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.fr.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.fr.html	C_derived	F4_floor	2	0	479,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.html	C_derived	F1_shape	0	3		542,542,542
+disease-models/wwox/research/drug_repurposing/view/index_shareable.html	C_derived	F2_guardrail	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/index_shareable.html	C_derived	F4_floor	2	0	479,542	
+disease-models/wwox/research/drug_repurposing/view/shareable_package/index.html	C_derived	F1_shape	0	3		542,542,542
+disease-models/wwox/research/drug_repurposing/view/shareable_package/index.html	C_derived	F2_guardrail	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/shareable_package/index.html	C_derived	F3_outcome	2	0	542,542	
+disease-models/wwox/research/drug_repurposing/view/shareable_package/index.html	C_derived	F4_floor	2	0	479,542	
+disease-models/wwox/research/drug_repurposing/view/work_order.json	C_derived	F1_shape	1	0	124	
+disease-models/wwox/research/drug_repurposing/woree_rescue_reference_scaffold.md	G_other	F1_shape	1	5	10	208,227,277,291,368
+disease-models/wwox/research/drug_repurposing/woree_rescue_reference_scaffold.md	G_other	F2_guardrail	0	1		279
+disease-models/wwox/research/drug_repurposing/woree_rescue_reference_scaffold.md	G_other	F3_outcome	0	1		19
+disease-models/wwox/research/drug_repurposing/woree_rescue_reference_scaffold.md	G_other	F5_numbers	1	2	298	293,293
+disease-models/wwox/research/drug_repurposing/woree_rescue_reference_scaffold.md	G_other	F6_localize	2	0	302,431	
+disease-models/wwox/research/drug_repurposing/woree_rescue_reference_scaffold.md	G_other	F7_dosestring_outcome	0	1		19
+disease-models/wwox/research/drug_repurposing/wwox_function_reference_it6_20261029.md	E_history_or_dated	F1_shape	1	0	88	
+disease-models/wwox/research/drug_repurposing/wwox_function_reference_it6_20261029.md	E_history_or_dated	F4_floor	1	0	65	
+disease-models/wwox/research/full_text_queue_current.md	G_other	F1_shape	1	0	1057	
+disease-models/wwox/research/full_text_queue_current.md	G_other	F4_floor	2	0	3809,8485	
+disease-models/wwox/research/fulltext_dossiers/PMID28749468.md	G_other	F1_shape	1	0	164	
+disease-models/wwox/research/fulltext_dossiers/PMID34747138_locators.md	G_other	F2_guardrail	1	0	103	
+disease-models/wwox/research/fulltext_dossiers/PMID35339181.md	G_other	F1_shape	1	0	42	
+disease-models/wwox/research/fulltext_dossiers/PMID35409089.md	G_other	F4_floor	2	0	66,195	
+disease-models/wwox/research/fulltext_dossiers/PMID36606305.md	G_other	F4_floor	1	0	25	
+disease-models/wwox/research/fulltext_dossiers/PMID37501399.md	G_other	F1_shape	1	0	35	
+disease-models/wwox/research/fulltext_dossiers/PMID37907746.md	G_other	F2_guardrail	1	0	23	
+disease-models/wwox/research/fulltext_dossiers/PMID38397994.md	G_other	F1_shape	1	0	15	
+disease-models/wwox/research/fulltext_dossiers/PMID40659031.md	G_other	F1_shape	3	0	29,40,47	
+disease-models/wwox/research/fulltext_dossiers/PMID42128308_partial_locators.md	G_other	F1_shape	1	0	89	
+disease-models/wwox/research/fulltext_dossiers/PMID42395553.md	G_other	F3_outcome	1	0	170	
+disease-models/wwox/research/fulltext_dossiers/PMID42395553.md	G_other	F4_floor	2	0	169,180	
+disease-models/wwox/research/fulltext_dossiers/PMID42395553.md	G_other	F5_numbers	1	0	176	
+disease-models/wwox/research/fulltext_dossiers/PMID42422765_partial_locators.md	G_other	F1_shape	9	1	157,176,182,195,199,212,214,277,584	590
+disease-models/wwox/research/fulltext_dossiers/PMID42422765_partial_locators.md	G_other	F2_guardrail	1	0	192	
+disease-models/wwox/research/fulltext_dossiers/PMID42422765_partial_locators.md	G_other	F3_outcome	1	0	174	
+disease-models/wwox/research/fulltext_dossiers/PMID42422765_partial_locators.md	G_other	F5_numbers	4	0	170,171,297,298	
+disease-models/wwox/research/fulltext_dossiers/PMID42422765_partial_locators.md	G_other	F6_localize	1	0	194	
+disease-models/wwox/research/intake_wave_20261002_C.md	E_history_or_dated	F3_outcome	1	0	73	
+disease-models/wwox/research/intake_wave_20261002_C.md	E_history_or_dated	F4_floor	2	0	73,82	
+disease-models/wwox/research/intake_wave_20261002_C.md	E_history_or_dated	F5_numbers	1	0	77	
+disease-models/wwox/research/intake_wave_20261002_C.md	E_history_or_dated	F7_dosestring_outcome	1	0	73	
+disease-models/wwox/research/interventions_wave_20261019_scientist-a.md	E_history_or_dated	F1_shape	1	0	40	
+disease-models/wwox/research/locator_audits/2026-09-27_wave2_audit_E.md	E_history_or_dated	F3_outcome	1	0	31	
+disease-models/wwox/research/locator_audits/2026-10-28_it3_roles_artefacts_independent_audit.md	E_history_or_dated	F4_floor	1	1	27	75
+disease-models/wwox/research/locator_audits/2026-10-29_it5_p8_blind_audit.md	E_history_or_dated	F1_shape	1	0	21	
+disease-models/wwox/research/locator_audits/2026-10-29_it6_batch_review.md	E_history_or_dated	F2_guardrail	1	0	149	
+disease-models/wwox/research/locator_audits/2026-10-29_it6_p5_verifier.md	E_history_or_dated	F1_shape	1	0	27	
+disease-models/wwox/research/locator_audits/2026-10-30_it8_p9_verifier.md	E_history_or_dated	F4_floor	0	1		18
+disease-models/wwox/research/locator_audits/2026-11-20_wm103_dose_wording_it59/AUDIT_REPORT_1_AS_DELIVERED.md	E_history_or_dated	F1_shape	0	1		9
+disease-models/wwox/research/locator_audits/2026-11-20_wm103_dose_wording_it59/TRIPLES_FOR_BLIND_CHECK.md	E_history_or_dated	F1_shape	3	0	8,26,26	
+disease-models/wwox/research/locator_audits/2026-11-20_wm103_dose_wording_it59/TRIPLES_FOR_BLIND_CHECK.md	E_history_or_dated	F3_outcome	2	0	26,26	
+disease-models/wwox/research/locator_audits/2026-11-20_wm103_dose_wording_it59/TRIPLES_FOR_BLIND_CHECK.md	E_history_or_dated	F5_numbers	1	0	26	
+disease-models/wwox/research/locator_audits/2026-11-20_wm103_dose_wording_it59/TRIPLES_FOR_BLIND_CHECK.md	E_history_or_dated	F7_dosestring_outcome	1	0	26	
+disease-models/wwox/research/page_adjudications/locator_audit_deep_cards_20261022.md	E_history_or_dated	F1_shape	0	8		53,53,53,53,114,128,130,130
+disease-models/wwox/research/receipt_staging/scientist-b/FTR-20261019-37907746-01.json	E_history_or_dated	F1_shape	1	0	19	
+disease-models/wwox/research/receipt_staging/scientist-c/FTR-20261023-42422765-01.json	E_history_or_dated	F3_outcome	0	1		22
+disease-models/wwox/research/repurposing_10h_scientist-a_cards_20261022.md	E_history_or_dated	F1_shape	0	2		72,72
+disease-models/wwox/research/repurposing_10h_scientist-b_20261021.md	E_history_or_dated	F1_shape	1	0	397	
+disease-models/wwox/research/repurposing_10h_scientist-b_20261021.md	E_history_or_dated	F3_outcome	1	0	332	
+disease-models/wwox/research/repurposing_10h_scientist-c_20261021.md	E_history_or_dated	F1_shape	0	1		231
+disease-models/wwox/research/repurposing_10h_scientist-c_20261022b.md	E_history_or_dated	F1_shape	0	1		70
+disease-models/wwox/research/repurposing_10h_scientist-c_20261022b.md	E_history_or_dated	F6_localize	0	1		70
+disease-models/wwox/research/repurposing_10h_scientist-c_20261022c.md	E_history_or_dated	F1_shape	0	1		88
+disease-models/wwox/research/repurposing_batch_selection_20261024_module.md	E_history_or_dated	F1_shape	1	0	41	
+disease-models/wwox/research/repurposing_batch_selection_20261024_module.md	E_history_or_dated	F6_localize	2	0	41,41	
+disease-models/wwox/research/repurposing_batch_selection_20261025_module.md	E_history_or_dated	F1_shape	1	0	36	
+disease-models/wwox/research/repurposing_batch_selection_20261025_module.md	E_history_or_dated	F6_localize	2	0	36,36	
+disease-models/wwox/research/repurposing_batch_selection_20261026_module.md	E_history_or_dated	F1_shape	1	0	36	
+disease-models/wwox/research/repurposing_batch_selection_20261026_module.md	E_history_or_dated	F6_localize	2	0	36,36	
+disease-models/wwox/research/repurposing_batch_selection_20261027_module.md	E_history_or_dated	F1_shape	1	0	37	
+disease-models/wwox/research/repurposing_batch_selection_20261027_module.md	E_history_or_dated	F6_localize	2	0	37,37	
+disease-models/wwox/research/repurposing_batch_selection_20261028_module.md	E_history_or_dated	F1_shape	1	0	37	
+disease-models/wwox/research/repurposing_batch_selection_20261028_module.md	E_history_or_dated	F6_localize	2	0	37,37	
+disease-models/wwox/research/repurposing_batch_selection_20261029_module.md	E_history_or_dated	F1_shape	1	0	37	
+disease-models/wwox/research/repurposing_batch_selection_20261029_module.md	E_history_or_dated	F6_localize	2	0	37,37	
+disease-models/wwox/research/repurposing_early_benefit_20261020_scientist-b.md	E_history_or_dated	F1_shape	3	0	140,140,196	
+disease-models/wwox/research/repurposing_early_benefit_20261020_scientist-b.md	E_history_or_dated	F3_outcome	4	1	120,140,215,296	200
+disease-models/wwox/research/repurposing_early_benefit_20261020_scientist-b.md	E_history_or_dated	F4_floor	2	0	198,213	
+disease-models/wwox/research/repurposing_early_benefit_20261020_scientist-b.md	E_history_or_dated	F5_numbers	1	0	140	
+disease-models/wwox/research/repurposing_known_roads_20261020_scientist-a.md	E_history_or_dated	F1_shape	2	0	88,88	
+disease-models/wwox/research/repurposing_known_roads_20261020_scientist-a.md	E_history_or_dated	F2_guardrail	1	0	88	
+disease-models/wwox/research/repurposing_known_roads_20261020_scientist-a.md	E_history_or_dated	F3_outcome	1	0	88	
+disease-models/wwox/research/scientific_atlas/laboratory.jsonl	G_other	F1_shape	1	0	34	
+disease-models/wwox/research/session_evaluations/2026-09-28_BATCH_20260928_005.md	E_history_or_dated	F2_guardrail	1	0	87	
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_006.md	E_history_or_dated	F4_floor	1	0	358	
+disease-models/wwox/research/session_evaluations/2026-11-20_sci-t_adv123.md	E_history_or_dated	F1_shape	0	2		14,14
+disease-models/wwox/research/session_evaluations/2026-11-27_methsuximide_scicodex.md	E_history_or_dated	F2_guardrail	1	0	10	
+disease-models/wwox/research/session_evaluations/2026-11-28_adv297_adv300_sci.md	E_history_or_dated	F4_floor	1	0	57	
+disease-models/wwox/research/session_evaluations/2026-11-28_it43_adv339_continuation.md	E_history_or_dated	F4_floor	1	0	19	
+disease-models/wwox/research/session_evaluations/mirror_review_batches_20261003_003_004.md	E_history_or_dated	F4_floor	0	1		91
+disease-models/wwox/research/session_evaluations/self_eval_scientist-a_P4-DEEP_20261022.md	E_history_or_dated	F1_shape	0	1		23
+disease-models/wwox/research/vps_recovery_20260925/residue_q230p_20260922/systemic_rescue_mechanism_and_peripheral_panel_20260922.md	E_history_or_dated	F1_shape	1	0	124	
+disease-models/wwox/research/wave4_scientist-c.md	G_other	F1_shape	1	0	71	
+disease-models/wwox/research/wm_history_split_20260928/census_producer.json	E_history_or_dated	F1_shape	3	0	1425,1446,1451	
+disease-models/wwox/research/wm_history_split_20260928/census_producer.json	E_history_or_dated	F4_floor	4	0	539,1320,1342,2104	
+disease-models/wwox/research/wm_history_split_20260928/census_verifier.json	E_history_or_dated	F1_shape	4	0	1125,1128,1133,1133	
+disease-models/wwox/research/wm_history_split_20260928/census_verifier.json	E_history_or_dated	F4_floor	5	2	999,1029,1724,1736,1740	737,1724
+disease-models/wwox/research/wm_history_split_20260928/history_units.json	E_history_or_dated	F1_shape	2	0	180,378	
+disease-models/wwox/research/wm_history_split_20260928/history_units.json	E_history_or_dated	F4_floor	4	1	158,334,334,730	48
+disease-models/wwox/research/wm_history_split_20260928/ops.json	E_history_or_dated	F1_shape	2	0	5,42	
+disease-models/wwox/research/wm_history_split_20260928/ops.json	E_history_or_dated	F4_floor	4	1	5,42,42,42	5
+disease-models/wwox/therapeutics/therapeutic_strategies_current.md	B_live_reasoning	F4_floor	1	0	95	
+framework/eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/fixtures.json	F_framework_or_tooling	F1_shape	1	0	918	
+framework/eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/i1_posthoc_backlink_mention.json	F_framework_or_tooling	F1_shape	1	0	4211	
+framework/eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/i1_results.json	F_framework_or_tooling	F1_shape	1	0	4236	
+framework/eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/i1_results_after_K1.json	F_framework_or_tooling	F1_shape	1	0	4210	
+framework/eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/i2_runs.jsonl	F_framework_or_tooling	F1_shape	8	11	5,37,66,81,91,104,127,132	5,5,8,22,48,67,91,91,91,123,125
+framework/eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/i2_runs.jsonl	F_framework_or_tooling	F6_localize	1	0	66	
+framework/eval/benchmarks/BENCH-J-RECORD-SCOPED-EDIT/j0_corpus.json	F_framework_or_tooling	F1_shape	1	0	172	
+framework/eval/benchmarks/BENCH-J-RECORD-SCOPED-EDIT/j0_corpus.json	F_framework_or_tooling	F2_guardrail	1	0	90	
+framework/eval/benchmarks/BENCH-J-RECORD-SCOPED-EDIT/labels_spec.json	F_framework_or_tooling	F1_shape	1	0	8	
+framework/scripts/deepdive_manifest.py	F_framework_or_tooling	F1_shape	1	0	120	
+framework/scripts/test_copied_card_sentences.py	F_framework_or_tooling	F1_shape	0	1		22
+framework/scripts/test_scout_daily.py	F_framework_or_tooling	F1_shape	3	0	209,225,225	
+framework/scripts/test_scout_daily.py	F_framework_or_tooling	F3_outcome	1	0	225	
+framework/state/state_history.md	E_history_or_dated	F1_shape	5	0	329,329,336,337,438	
+framework/state/state_history.md	E_history_or_dated	F4_floor	1	0	238	
+learning/mirror/SCIENTIST_OPERATING_PRACTICE_DISCOVERY_SCIB_v1.md	G_other	F1_shape	1	0	830	
+learning/scientist/BENCHMARK_ELIGIBILITY_AND_BLIND_DESIGN_SCIC_v1.md	G_other	F1_shape	1	0	573	
+learning/scientist/PILOT_PMID32000863_GSK3B_LITHIUM_ADJUDICATION_LETTORE_v1.md	G_other	F1_shape	1	0	621	
+learning/scientist/SCIENTIST_OPERATING_PRACTICE_v1.md	G_other	F1_shape	3	0	358,360,551	
+learning/scientist/SCIENTIST_OPERATING_PRACTICE_v1.md	G_other	F2_guardrail	1	0	580	
+learning/scientist/SCIENTIST_OPERATING_PRACTICE_v1.md	G_other	F5_numbers	2	0	357,357	
+learning/scientist/SCIENTIST_OPERATING_PRACTICE_v1.md	G_other	F6_localize	1	0	551	
+ledger/tasks/advisor/ORCH-ADV-FOLLOWTHROUGH-20261114.json	E_history_or_dated	F4_floor	1	0	714	
+ledger/tasks/plan/PLAN-REPURPOSING-INTEGRATION-20261020.json	E_history_or_dated	F1_shape	1	1	91	172
+ledger/tasks/scientist-c/REPURP-P3-RESCUEREF-C-20261021.json	E_history_or_dated	F1_shape	2	0	10,44	
+ledger/tasks/scientist-c/REPURP-P3-RESCUEREF-C-20261021.json	E_history_or_dated	F5_numbers	1	0	62	
+reviews/mirror/DECISION-MINIMIZATION-AND-RECORD-SCOPE-SPEC-001.md	E_history_or_dated	F1_shape	1	0	198	
+reviews/mirror/REV-AUTONOMOUS-QUEUE-M1-M7-MIRROR-001.md	E_history_or_dated	F1_shape	1	0	457	
+reviews/scientist-b/HANDOFF_CLAIM011_PLAN_ORCH.md	E_history_or_dated	F1_shape	6	0	50,75,80,81,88,88	
+reviews/scientist-b/HANDOFF_CLAIM011_PLAN_ORCH.md	E_history_or_dated	F3_outcome	1	0	48	
+reviews/scientist-b/PILOT_PMID32000863_ADDENDUM_SCIB_v1.md	E_history_or_dated	F1_shape	0	1		46
+reviews/scientist-b/PILOT_PMID32000863_GSK3B_LITHIUM_ADJUDICATION_SCIB_v1.md	E_history_or_dated	F1_shape	1	0	206	
+reviews/scientist-b/SCIENTIST_OPERATING_PRACTICE_DISCOVERY_SCIB_v1.md	E_history_or_dated	F1_shape	0	2		376,683
