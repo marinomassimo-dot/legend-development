@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "pmid": 43135548,
+  "doi": "10.1155/humu-26-01001",
+  "receipt": "FTR-20261219-43135548-01",
+  "context_policy": "SOURCE_FIRST",
+  "landing": [
+    "disease-models/wwox/research/fulltext_dossiers/PMID43135548.md",
+    "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-719_result.md"
+  ],
+  "skills_considered": [
+    {
+      "skill": "find-fulltext",
+      "used": false,
+      "reason": "The three files were already held in the shared checkout (ADV named the paths); nothing was fetched."
+    },
+    {
+      "skill": "legend-study-intake-triage",
+      "used": false,
+      "reason": "The paper was already identified by PMID, DOI and PMC id in ADV-560, ADV-619 and ADV-716; no list to triage."
+    },
+    {
+      "skill": "legend-deepdive",
+      "used": true
+    },
+    {
+      "skill": "legend-discovery",
+      "used": false,
+      "reason": "Question was a reading step (criteria table, panels, receipt), not a discovery."
+    },
+    {
+      "skill": "legend-hypothesis-forge",
+      "used": false,
+      "reason": "No therapy or mechanism test in the source."
+    },
+    {
+      "skill": "legend-safety-triage",
+      "used": false,
+      "reason": "No compound proposed."
+    },
+    {
+      "skill": "legend-commit",
+      "used": false,
+      "reason": "The orchestrator does not touch the four current files in this step; no PAPER record or claim is registered here."
+    },
+    {
+      "skill": "legend-locator-audit",
+      "used": false,
+      "reason": "No baseline claim is narrowed or reversed by this reading."
+    }
+  ],
+  "group_assessment": {
+    "total_publications": 0,
+    "publications_on_gene": 0,
+    "research_type": "descriptive_clinical",
+    "is_primary_group_for_disease": false,
+    "weighting": "Not measured in this step: no author or group query was run (ADV-719 asked for the supplement, the panels and the receipt). A university genetics department reporting three families by exome sequencing with automated classification; no functional work in the paper."
+  },
+  "field_density": {
+    "queries": [
+      {
+        "query": "WWOX AND (Phe237Leu OR F237L)",
+        "count": 1,
+        "source": "PubMed search 2026-12-19 (the one hit is this paper)"
+      },
+      {
+        "query": "WWOX[Title/Abstract] AND missense[Title/Abstract] AND epilep*[Title/Abstract]",
+        "count": 10,
+        "source": "PubMed search 2026-12-19"
+      }
+    ],
+    "note": "No group-level query was run. The paper's own Figure 4A counts 45 ClinVar pathogenic or likely pathogenic variants in the gene, 9 of them missense."
+  },
+  "multihop": {
+    "references_enumerated": 36,
+    "gene_direct_refs_in_source": [
+      "4",
+      "13",
+      "14",
+      "33",
+      "34",
+      "35"
+    ],
+    "resolved": [],
+    "queued": [
+      {
+        "reference_number": 4,
+        "queue": "not queued by this actor: no PMID was resolved for it in this step; the reference was not opened; its author name occurs in the registries (name match only); the debt is recorded here so it stays visible",
+        "reason": "Gene-direct WWOX patient report cited by the source."
+      },
+      {
+        "reference_number": 13,
+        "queue": "not queued by this actor: no PMID was resolved for it in this step; the reference was not opened; its author name occurs in the registries (name match only); the debt is recorded here so it stays visible",
+        "reason": "Gene-direct WWOX patient report cited by the source."
+      },
+      {
+        "reference_number": 14,
+        "queue": "not queued by this actor: no PMID was resolved for it in this step; the reference was not opened; its author name occurs in the registries (name match only); the debt is recorded here so it stays visible",
+        "reason": "Gene-direct WWOX patient report cited by the source."
+      },
+      {
+        "reference_number": 33,
+        "queue": "not queued by this actor: no PMID was resolved for it in this step; the reference was not opened; its author name occurs in the registries (name match only); the debt is recorded here so it stays visible",
+        "reason": "Gene-direct WWOX patient report cited by the source."
+      },
+      {
+        "reference_number": 34,
+        "queue": "not queued by this actor: no PMID was resolved for it in this step; the reference was not opened; its author name occurs in the registries (name match only); the debt is recorded here so it stays visible",
+        "reason": "Gene-direct WWOX patient report cited by the source."
+      },
+      {
+        "reference_number": 35,
+        "queue": "not queued by this actor: no PMID was resolved for it in this step; the reference was not opened; its author name occurs in the registries (name match only); the debt is recorded here so it stays visible",
+        "reason": "Gene-direct WWOX patient report cited by the source."
+      }
+    ],
+    "note": "All 36 references enumerated from the derived text. Six are WWOX patient reports (refs 4, 13, 14, 33, 34, 35); each author name occurs in the paper registry and the literature log (name match only, not a PMID check); none was opened here. Refs 9 to 12 are WWOX reviews and background papers."
+  },
+  "corpus_crossquery": {
+    "query": "git grep for the PMID and PMC id across the registries and the receipt ledger, 2026-12-19; ledger count by the receipt tool",
+    "hits": 0,
+    "note": "No registry record and no receipt named the paper before this reading; the paper appears in the capability-scout log as a radar detection only."
+  },
+  "retraction_check": {
+    "checked": true,
+    "result": "Checked 2026-12-19 through PubMed article metadata (PMID 43135548, DOI 10.1155/humu-26-01001): publication type Journal Article only; no retraction, erratum, expression-of-concern or comment link is listed in the returned metadata. Metadata-level check, not a notice search."
+  },
+  "source_artifacts": [
+    {
+      "path": "files/fulltext/PMID43135548_Shah2026_PMC13831380.pdf",
+      "sha256": "9cd3663cab76bbda6d0bbf6e60f834a2f957958fcf1d545e561669be0e4585d8",
+      "kind": "article_binary",
+      "note": "Eleven-page PDF, open access, copied from the shared checkout's strategy folder (same SHA-256 as the original); figures 1, 3, 4 inspected as pages or extracted images; Figure 2 (clinical photographs) deliberately not opened.",
+      "acquisition_recipe": {
+        "no_recipe": "The PDF was already held in the shared checkout when this reading began; the route by which the file was originally obtained is not recorded in what this step was given, so no re-acquisition route can be shown."
+      }
+    },
+    {
+      "path": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+      "sha256": "90356e4c84f30a4ecffbf91bd52e4c601fa55ebb61622cee4c208571c5ee9177",
+      "kind": "article_text",
+      "note": "DERIVED text layer by pdftotext -raw -nopgbrk; two-column layout, line-end hyphenation kept; locators match this surface.",
+      "acquisition_recipe": {
+        "resolved_url": "local derivation",
+        "http_method": "NONE",
+        "tier": "local_pdftotext_raw_nopgbrk",
+        "user_agent_policy": "none",
+        "acquired_on": "2026-12-19",
+        "derived": true,
+        "result_sha256": "90356e4c84f30a4ecffbf91bd52e4c601fa55ebb61622cee4c208571c5ee9177",
+        "derived_from": "files/fulltext/PMID43135548_Shah2026_PMC13831380.pdf",
+        "extractor": {
+          "name": "pdftotext (poppler)",
+          "version": "24.02.0",
+          "call": "pdftotext -raw -nopgbrk files/fulltext/PMID43135548_Shah2026_PMC13831380.pdf files/fulltext/PMID43135548_Shah2026_PMC13831380.txt"
+        }
+      }
+    },
+    {
+      "path": "files/fulltext/PMID43135548_Shah2026_PMC13831380.xml",
+      "sha256": "10a3f017ef91f99ea380b5d987efecf7561d7d50c2c533628de3a34eb748615d",
+      "kind": "article_binary",
+      "note": "PMC XML (127,864 bytes), same bytes as the file ADV-560 recorded; not used for the quotes here (figure files are not in it).",
+      "acquisition_recipe": {
+        "no_recipe": "Already held in the shared checkout when this reading began; the route by which the file was originally obtained is not recorded in what this step was given."
+      }
+    },
+    {
+      "path": "files/fulltext/PMID43135548_Shah2026_PMC13831380_supp1.docx",
+      "sha256": "18fca7648720d276c3b5ee6765b83d915f2e3ac0891b9def0a21f4b211a399e5",
+      "kind": "supplement_binary",
+      "note": "Supplementary table 1 (one table of 19 genes); copied from the radar cache folder.",
+      "acquisition_recipe": {
+        "no_recipe": "Already held in the shared checkout when this reading began; the route by which the file was originally obtained is not recorded in what this step was given."
+      }
+    }
+  ],
+  "verbatim_locators": {
+    "waived": false,
+    "source_fulltext_indexed": true,
+    "source_fulltext_indexed_evidence": "PubMed article metadata for PMID 43135548 on 2026-12-19 lists PMC id PMC13831380; the PMC XML (127,864 bytes) is held and its SHA-256 matches the digest recorded on 2026-12-05.",
+    "entries": [
+      {
+        "proposition": "The authors classify the variant likely pathogenic on four ACMG criteria codes (PM2, PP1, PP3, PP4) and state no strength level for any code.",
+        "snippet": "The variant was classified as likely pathogenic based on the ACMG criteria (PM2, PP1, PP3, PP4) (Table 1).",
+        "anchor": "Results, family-A section",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "Variants with a minor allele frequency above 5% were filtered out with gnomAD and one other population resource, citing ACMG rule BA1.",
+        "snippet": "Variants with a minor allele frequency (MAF) greater than 5% were excluded using databases such as gnomAD",
+        "anchor": "Methods 2.4, Variant filtration",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "Prioritisation used an automated tool built on ACMG guidelines and the phenotype; classification is not a manual expert panel call in the text.",
+        "snippet": "was used for prioritization of variants based on American College of Medical Genetics and Genomics (ACMG) guidelines",
+        "anchor": "Methods 2.3",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "The authors state that only basic clinical assessments were possible.",
+        "snippet": "only basic clinical assessments were performed",
+        "anchor": "Methods, closing paragraph",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "Population absence is stated for five named resources; gnomAD is named in the filtering step but no gnomAD result is stated for this variant.",
+        "snippet": "The variant was absent from Exome Sequencing Project (ESP), 1000 Genomes Project, Exome Aggregation Consortium (ExAC), Human Gene Mutation Database (HGMD), and Pakistan Genetic Mutation Database (PGMD)",
+        "anchor": "Results, family-A section",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "For a different variant in the same paper a numeric gnomAD allele frequency is given, so the absence of one for this variant is a gap and not a paper-wide convention.",
+        "snippet": "minor allele frequency of 0.00003193 in the gnomAD database",
+        "anchor": "Results, family-C section",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "The only mechanistic sentence is an inference from conservation; the alignment panel shows the marked residue identical in all ten rows.",
+        "snippet": "Phe237 is highly conserved (Figure 3B). This would probably cause the protein to lose its normal shape and function.",
+        "anchor": "Results, family-A section; Figure 3B",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_confirmed_by_panel"
+      },
+      {
+        "proposition": "No protein, RNA, activity, localisation, stability or structure measurement is reported; the authors say in vitro or in vivo work is still required.",
+        "snippet": "in vitro or in vivo studies will be required to confirm the",
+        "anchor": "Limitations",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "The Discussion counts nine missense changes among reported pathogenic or likely pathogenic ClinVar changes in the gene.",
+        "snippet": "Missense variants account for only nine of the reported pathogenic or likely pathogenic changes (Figure 4A)",
+        "anchor": "Discussion",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_confirmed_by_panel"
+      },
+      {
+        "proposition": "The Discussion total of ClinVar variants for the gene is 44, while the panel text of Figure 4A says 45 (23 nonsense, 12 frameshift, 9 missense, 1 in-frame deletion); the difference is the in-frame deletion, which the Discussion does not list.",
+        "snippet": "According to the ClinVar database, a total of 44 variants have been reported in WWOX to date.",
+        "anchor": "Discussion; Figure 4A panel text",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "Table 1 lists a ClinVar accession for the variant while the same table calls it novel.",
+        "snippet": "Present (Accession: VCV001026733.9)",
+        "anchor": "Table 1, row Status in ClinVar",
+        "surface": "table",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "Table 1 row Variant status gives novel for this variant.",
+        "snippet": "Variant status Novel De novo Novel",
+        "anchor": "Table 1, row Variant status",
+        "surface": "table",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "The paper places the SDR domain in the C-terminal part and gives no residue range; the text does not place this residue in a domain.",
+        "snippet": "an extended short-chain dehydrogenase/reductase (SDR) domain in its C-terminal end",
+        "anchor": "Introduction",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "Reads were aligned to GRCh37/hg19; mean target depth is given per family.",
+        "snippet": "were aligned to the GRCh37/hg19 human",
+        "anchor": "Methods 2.3",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "The only supporting information is a gene list.",
+        "snippet": "Supporting Table 1: List of genes involved in DEEs",
+        "anchor": "Supporting Information",
+        "surface": "body",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380.txt",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "The supplementary file is one table of 19 genes with OMIM number, cytogenetic location, disease and inheritance; it holds no variant and no classification criteria. The WWOX row lists OMIM 605131, location 16q23.1-q23.2, DEE 28, AR.",
+        "snippet": "Supplementary table 1. List of gene involved in DEEs",
+        "anchor": "Supplementary table 1, title",
+        "surface": "supplement",
+        "artifact": "files/fulltext/PMID43135548_Shah2026_PMC13831380_supp1.docx",
+        "panel_text_relation": "text_only"
+      },
+      {
+        "proposition": "Figure 3A, first gene column: of the three Sanger traces shown for the variant position, two have mixed peaks and one has a single peak, matching the caption's carrier/carrier/homozygous layout (read from pixels; not a base-call reading).",
+        "snippet": "Fig 3A left column: two mixed-peak traces and one single-peak trace at the arrowed position",
+        "anchor": "Figure 3A, first column, panels a to c",
+        "surface": "figure",
+        "artifact": [
+          "files/fulltext/PMID43135548_Shah2026_PMC13831380.pdf"
+        ],
+        "panel_text_relation": "text_confirmed_by_panel"
+      },
+      {
+        "proposition": "Figure 3B: ten aligned rows; the residue under the arrow is F in all ten; one row has Y replaced by F in the adjacent column; species names are in the page text layer (Homo sapiens, Gorilla gorilla, Pan troglodytes, Nomascus leucogenys, Oryctolagus cuniculus, Ovis aries, Sus scrofa, Panthera leo, Equus asinus, Canis lupus familiaris) and are paired with rows by order only; counting back from the end index 257 gives residue 237 (row 4 ends at 256).",
+        "snippet": "Fig 3B: ten rows, F under the arrow in each row, species by text-layer order",
+        "anchor": "Figure 3B",
+        "surface": "figure",
+        "artifact": [
+          "files/fulltext/PMID43135548_Shah2026_PMC13831380.pdf"
+        ],
+        "panel_text_relation": "text_confirmed_by_panel"
+      },
+      {
+        "proposition": "Figure 4A: ClinVar map of pathogenic and likely pathogenic variants in the gene; the key counts 23 nonsense, 12 frameshift, 9 missense, 1 in-frame deletion (45); the current variant is drawn as an extra missense label under the green band (the colour key is not legible in the text layer, so green as the SDR domain is an inference).",
+        "snippet": "Fig 4A: lollipop map, 10 blue missense labels, current study label under the green band",
+        "anchor": "Figure 4A",
+        "surface": "figure",
+        "artifact": [
+          "files/fulltext/PMID43135548_Shah2026_PMC13831380.pdf"
+        ],
+        "panel_text_relation": "panel_qualifies_text",
+        "qualifies": "entries[9]",
+        "qualifies_needle": "a total of 44 variants have been reported"
+      },
+      {
+        "proposition": "Figure 1A: one affected symbol in the pedigree and genotype labels on three marked participants (two heterozygous, one homozygous); consanguinity is drawn in the third generation.",
+        "snippet": "Fig 1A: one filled symbol; three starred members with labels C/G, G/G, C/G",
+        "anchor": "Figure 1A",
+        "surface": "figure",
+        "artifact": [
+          "files/fulltext/PMID43135548_Shah2026_PMC13831380.pdf"
+        ],
+        "panel_text_relation": "text_confirmed_by_panel"
+      }
+    ]
+  }
+}

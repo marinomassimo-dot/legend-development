@@ -465,7 +465,7 @@
  ],
  "data": {
   "catalogue_generated": "2026-10-31T07:28:37Z",
-  "data_date": "2026-12-13",
+  "data_date": "2026-12-19",
   "dgidb_export": "2024-06-10",
   "view_schema": "legend.wwox.repurposing_view/2"
  },
@@ -543,11 +543,11 @@
   },
   "README.md": {
    "bytes": 4730,
-   "sha256": "476fa2bc4045959fe2fb81aeed13f624480f991724376dc04c5565fdf74b9f9b"
+   "sha256": "a654c44a120880500a7977050de321b06f2ce73b33c6403284bb02bd9b23159f"
   },
   "TEXT_PROVENANCE.json": {
    "bytes": 2286,
-   "sha256": "3e3ba18bf020945de01fa928cb9936598ca8a0b212afe62ecd2adc799ae6c834"
+   "sha256": "90fcbc1fe230634451fba1466f8b5c59e5180676b011858089343a016c0f4c34"
   },
   "class_b/chembl_cc-by-sa-3.0/CREDIT.txt": {
    "bytes": 1726,
@@ -563,7 +563,7 @@
   },
   "index.html": {
    "bytes": 5135396,
-   "sha256": "aa5ecc671348e65c210c5435fd292be85b640bb9dd7b1380a001d783b9ccb5b3"
+   "sha256": "70155ef5e2b5f9fb7b39c47f1f6490d21823b3d7a71683230ca3c856ce7baa8c"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123260,
