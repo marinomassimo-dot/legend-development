@@ -2,7 +2,7 @@
 
 **Actor:** `orchestrator` (IT) · **Task:** ORCH-ROADMAP-IT59-20261119 (ADV-729, adjudicated by ADV; text drafted in ADV-723, repaired by ADV-726, follower list from ADV-728) · **Date:** 2026-12-19
 **Target WM version:** `WM_v8.1` (MINOR increment, WM_v8.0 → WM_v8.1)
-**Status:** PROPOSED, applied in `BATCH_20261219_007` (see the disposition below)
+**Status:** PROPAGATED, applied in `BATCH_20261219_007` (see the disposition below)
 
 > Public, disease-level, de-identified. No individual-level record, no dose, no concentration. Nothing here is medical advice. The vector arms are named LD and HD, as the paper names them.
 
@@ -25,4 +25,4 @@ No claim created or reversed; the absence of a ceiling and the revival trigger o
 `CC-20261120-ORCHESTRATOR-WM103-DOSE-WORDING-01` Part 2 (still PROPOSED): replaced by this candidate, so Part 2 is not left to be applied against the text that has since changed.
 
 ## BATCH DISPOSITION
-**Status:** PROPOSED until the batch lands; this line is updated when `BATCH_20261219_007` is applied.
+**Status:** PROPAGATED in `BATCH_20261219_007` (2026-12-19, MINOR, `WM_v8.1`): operations as listed above; the append-only entries are the manifest entry 25 of PMID 42128308 and the ledger event `FTR-20261219-42422765-01`. Account: `advisor_pilot_20261113/ADV-729_result.md`.
