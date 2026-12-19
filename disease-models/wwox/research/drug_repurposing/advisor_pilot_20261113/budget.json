@@ -5,7 +5,7 @@
  "max_invocations": 7,
  "recipients": {
   "Harness": "he_succ_20261219",
-  "Orchestrator": "IT Orchestrator",
+  "Orchestrator": "it_succ_20261219",
   "Science": "SCI"
  },
  "turn_limit": 20,
@@ -45,6 +45,11 @@
   {
    "utc": "2026-12-19T19:31:00Z",
    "what": "recipients.Harness moved from 'HE' to 'he_succ_20261219': the predecessor window 8fcfcf39 stood down with its checkpoint landed (660ab3646) and the successor f89391fa was launched by the host. The map follows the live seat; the role name is unchanged.",
+   "by": "advisor"
+  },
+  {
+   "utc": "2026-12-19T19:56:00Z",
+   "what": "recipients.Orchestrator moved from 'IT Orchestrator' to 'it_succ_20261219': the predecessor 06f26f07 landed batch 2, pushed its checkpoint (bd20f5fac) and handed ADV-729 over; the successor cf18040d was launched by the host. The role name is unchanged.",
    "by": "advisor"
   }
  ]
