@@ -1,0 +1,20 @@
+held strand contrasts (log2 delta, KO minus control; omission range over single-library omissions)
+  mouse_cortex      GSE158682 SMS    control n=4 KO n=3  mean 20.30 -> 15.96  delta -0.39  omission -0.71 to -0.17
+  mouse_cortex      GSE158682 SAT1   control n=4 KO n=3  mean 37.96 -> 54.17  delta +0.51  omission +0.38 to +0.64
+  mouse_cortex      GSE158682 PAOX   control n=4 KO n=3  mean 4.96 -> 4.90  delta -0.00  omission -0.17 to +0.14
+  mouse_cortex      GSE158682 SMOX   control n=4 KO n=3  mean 50.80 -> 57.64  delta +0.17  omission -0.01 to +0.40
+  human_organoid    GSE156243 SMS    control n=2 KO n=4  mean 104.44 -> 108.17  delta +0.03  omission -0.09 to +0.13
+  human_organoid    GSE156243 SAT1   control n=2 KO n=4  mean 135.35 -> 156.46  delta +0.16  omission +0.04 to +0.35
+  human_organoid    GSE156243 PAOX   control n=2 KO n=4  mean 7.06 -> 6.21  delta -0.16  omission -0.25 to -0.07
+  human_organoid    GSE156243 SMOX   control n=2 KO n=4  mean 62.66 -> 62.31  delta -0.02  omission -0.10 to +0.05
+  mouse_hippocampus GSE158681 SMS    control n=2 KO n=3  mean 74.95 -> 39.27  delta -0.92  omission -1.07 to -0.76
+  mouse_hippocampus GSE158681 SAT1   control n=2 KO n=3  mean 56.82 -> 66.53  delta +0.15  omission -0.13 to +0.42
+  mouse_hippocampus GSE158681 PAOX   control n=2 KO n=3  mean 3.06 -> 1.67  delta -0.61  omission -0.74 to -0.49
+  mouse_hippocampus GSE158681 SMOX   control n=2 KO n=3  mean 71.38 -> 38.51  delta -0.91  omission -1.10 to -0.71
+GSE126075 table: 9427 genes; columns ['hNSC', 'Neurons', 'hNSC_WWOX_del', 'Neurons_WWOX_del']
+  SAT1     hNSC +0.14 (TPM 5.59 -> 6.28)  neurons +0.19 (TPM 2.72 -> 3.24)
+  PAOX     hNSC -0.53 (TPM 3.06 -> 1.81)  neurons -0.60 (TPM 1.77 -> 0.83)
+  SMOX     absent from the table
+  SMS      hNSC +0.15 (TPM 159.84 -> 177.15)  neurons -1.51 (TPM 40.26 -> 13.45)
+  WWOX     hNSC +0.16 (TPM 2.90 -> 3.35)  neurons -1.22 (TPM 2.54 -> 0.52)
+  ATP13A2  absent from the table

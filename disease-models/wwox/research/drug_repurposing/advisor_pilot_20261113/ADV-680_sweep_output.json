@@ -1,0 +1,38 @@
+{
+ "A": {
+  "counts": {
+   "files_listed": 5217,
+   "unique_text_files": 2449,
+   "files_wwox": 732,
+   "files_acet": 10,
+   "files_poly": 84,
+   "no_text_or_unsearchable_type": 2602,
+   "duplicate_text": 166,
+   "distinct_docs": 1381
+  },
+  "levels": {
+   "W1": 4,
+   "W2": 2,
+   "W3": 2,
+   "D2": 0
+  }
+ },
+ "B": {
+  "counts": {
+   "files_listed": 15253,
+   "unique_text_files": 14630,
+   "files_wwox": 8041,
+   "files_acet": 15,
+   "files_poly": 142,
+   "duplicate_text": 333,
+   "no_text_or_unsearchable_type": 290,
+   "distinct_docs": 14630
+  },
+  "levels": {
+   "W1": 13,
+   "W2": 8,
+   "W3": 34,
+   "D2": 9
+  }
+ }
+}
