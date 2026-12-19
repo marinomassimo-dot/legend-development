@@ -18563,3 +18563,25 @@ Purpose: restore the paper↔claim audit trail. These corpus IDs (181–220 batc
 **Next action:** none owed; optionally narrow the RC5 row "construct identity unresolved" to the points that remain (fragment start codon and tag, no protein check) and note in DL-MECH-021 that Fig 2E carries no reagent label.
 **LIT link:** LIT-0318
 **Note:** class-level record; no individual-level detail. Not medical advice.
+
+## PAPER 573
+**Short title:** Shah 2026 Hum Mutat — three Pakistani families by exome sequencing; one WWOX missense (p.Phe237Leu) called likely pathogenic by the authors on four ACMG codes with no strength level stated; no functional datum; figures read in part
+**Full title:** Clinical and Genetic Insights of Developmental and Epileptic Encephalopathies With Intellectual Disability in Three Pakistani Families
+**Authors:** Shah S, Khan SA, Jan S, et al.
+**Year:** 2026 (e-published 2026-12-03)
+**Source type:** primary research — three-family exome report, peer reviewed, open access
+**Journal/source:** *Human Mutation* 2026 (humu-26-01001)
+**Identifier:** PMID 43135548 / PMC13831380 / DOI 10.1155/humu-26-01001
+**Status:** processed
+**Record provenance:** created from receipt `FTR-20261219-43135548-01` (ADV-719, Orchestrator, 2026-12-19) on ADV's ruling (ADV-720) as the PAPER identity record of a paper that held only an intake note before (ADV-560, 2026-12-05, body text through a full-text tool, figures and supplement unopened). Number assigned at integration (BATCH_20261219_005).
+**Evidence depth:** `partial_fulltext_read` (**partial full text**) — receipt `FTR-20261219-43135548-01`; manifest `deepdive_manifests/PMID43135548.json`. **Read from held bytes:** abstract, introduction, methods, results, all tables, discussion, limitations and the whole supplement (one table of 19 genes); figures 1, 3A, 3B and 4A inspected. **Not read:** the clinical photographs (Figure 2) are deliberately not opened and Figure 4B (another gene's map) is not inspected — **the cap on figures is a perimeter choice, not an availability limit**; the 36 references are enumerated and not opened. This record attests what was read; it does not attest a complete read and it declares no review of the whole paper.
+**Primary pathway:** none established — one WWOX missense reported clinically in the SDR region; no pathway work
+**Model/species:** human exome sequencing in three families; one concerns WWOX, the other two concern other genes
+**Genotype/model:** WWOX NM_016373.4 c.711C>G, p.Phe237Leu, reported homozygous (genotype class M/M); the same protein change is held in ClinVar from a second nucleotide change
+**Transferability:** T2 — human WWOX disease, with stated gaps: a single affected person in one first-cousin family, no homozygosity-region or other-candidate filtering described, no protein, transcript, enzymatic or structural datum, and a likely-pathogenic call whose four codes carry no stated strength; no datum transfers to P47T, Q230P, G372R, A141T or P252A
+**clinical relevance:** BACKGROUND (single-family report at VUS level). Not medical advice.
+**Claim links:** none — deliberately not registered as a claim (decision and revival triggers: `analysis/wwox_missense_stability_census_20260922.md`, update of 2026-12-19; reasons in `drug_repurposing/advisor_pilot_20261113/ADV-716_result.md`)
+**Role:** background source for one clinically reported SDR missense; it adds no function, stability or second affected relative; no open row or card is narrowed by it. **Findings of the 2026-12-19 read:** the supplement holds no criteria; no panel carries a functional value (the alignment and the ClinVar map describe context, not effect); the paper's ClinVar key sums to 45 against 44 in its Discussion; a population frequency is stated for a variant of another gene in the paper and none for this one.
+**Next action:** none owed. The reasoning layer refers to this paper in words and not by identifier (stated position in the census update of 2026-12-19).
+**LIT link:** LIT-0845
+**Note:** class-level record; no individual-level detail. Not medical advice.
