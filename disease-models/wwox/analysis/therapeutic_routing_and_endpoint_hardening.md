@@ -1,5 +1,7 @@
 # Therapeutic Routing and Endpoint Hardening — CLAIM 011 first, the behavioural split, and four repairs re-measured
 
+> **Dated note 2026-12-19 (`BATCH_20261219_006`, ADV-727):** wherever this note states that WWOX's inhibition of GSK3β is «S9-independent», that phospho-S9 is unchanged by it, or that a phospho-S9 western would give a false negative, read the statement as withdrawn as worded: the source reports phospho-S9 unchanged only along a retinoic-acid time course in cells, and no experiment in it manipulates WWOX and reads S9. See `CLAIM 035` as rewritten on that date. The text below is left as written.
+
 **The fifth file in the therapeutic chain, and the first one that routes rather than analyses.**
 It answers one question the four before it left open: *given seven commit candidates and a
 `flagged for review` record with a discharged blocker, what moves first, and what must not move

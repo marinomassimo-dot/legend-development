@@ -1,5 +1,7 @@
 # Therapeutic Levers for WWOX / WOREE — "Buying Time"
 
+> **Dated note 2026-12-19 (`BATCH_20261219_006`, ADV-727):** wherever this note states that WWOX's inhibition of GSK3β is «S9-independent», that phospho-S9 is unchanged by it, or that a phospho-S9 western would give a false negative, read the statement as withdrawn as worded: the source reports phospho-S9 unchanged only along a retinoic-acid time course in cells, and no experiment in it manipulates WWOX and reads S9. See `CLAIM 035` as rewritten on that date. The text below is left as written.
+
 **Goal:** reduce WWOX-dependent damage until a definitive therapy, using any actionable lever — even partial.
 **Method:** PubMed sweep (15 queries, 195 unique articles), structured abstract extraction, trial check on ClinicalTrials.gov. Every lever is anchored to a real PMID.
 
