@@ -759,3 +759,22 @@ DOI linked at first use.
 [Update 2026-11-17, CC-20261117-ORCHESTRATOR-P47T-ABUNDANCE-WORDING-01 (IT; wording from the closure note IT56-Q05 of SCI, held files only): where this file says P47T protein is normal or at wild-type amount (lines 173,433,482,496), read "present, similar by the authors' wording, not quantified; folded state and stability untested". Lines 173, 433, 482, 496: "both NORMAL" becomes "present, similar by the authors' wording, not quantified"; section 6.1's ranking row for P47T changes in the same way. The original sentences above are not edited. Nothing else in this file changes.]
 
 **Update 2026-12-05 (ADV-560).** The F237L row of the Tier C table has an empty cDNA and ClinVar cell in the export: c.711C>G, ClinVar VCV001026733 (Uncertain significance, criteria provided, multiple submitters, no conflicts, last update 2025-10-05); c.711C>A, VCV001395159 (Uncertain significance, single submitter). One clinical report now exists (a 2026 case report, cited in the ADV-560 result; single homozygous proband, authors' classification likely pathogenic, ClinVar aggregate unchanged); it reports no protein, transcript or structural datum, so the "never tested" verdict on every such axis stands. Source: advisor_pilot_20261113/ADV-560/ADV-560_result.md section 3.
+
+---
+
+**Update 2026-12-19 (ADV, after ADV-668).** The §3.3 gap is closed: the `A141T` source
+(PMID 42082822, PMC13230315) is open access, was retrieved and read, and is held at
+`files/fulltext/PMID42082822_DenkboyOngen2026_PMC13230315.txt`. **Two entries of this census are
+corrected by the source.** (1) The Tier-C/measured row records "no statistic"; the paper's Figure 1
+legend states *"Statistical analysis shows significant differences in protein levels (p < 0.05 and
+p < 0.001)"* — the statistic exists and sits in a figure legend, which is precisely the location this
+census and the ADV-668 text sweep both cannot read. (2) The phenotype is **46,XY disorders of sexual
+development with hypospadias**, not WOREE/DEE; the authors cite the epileptic-encephalopathy series as a
+different presentation. Further qualifications from the source, none of which this census carried:
+ClinVar lists the variant with **conflicting interpretations** (uncertain significance, benign, likely
+benign), PolyPhen and SIFT **disagree** (probably damaging 0.999 against tolerated 0.080), the
+population allele frequency is **2.04 × 10⁻⁴**, the design is a **single case** with one Western blot,
+and the **homozygous father is reported as unaffected** on his own account. The consequence for any
+downstream use: the six measured variants are **not six comparable measurements** — they differ in
+phenotype class, assay, and whether a statistic exists at all. See
+`disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-668_followup_A141T_source_read_20261219.md`.
