@@ -764,6 +764,27 @@ def measure_unread_premises(root: Path, disease: str) -> list[str]:
     return sorted(session_self_eval.unread_premises(root, disease, receipts))
 
 
+def unread_premise_wording(root: Path, disease: str) -> tuple[dict[str, list[str]], str]:
+    """(identifier -> citing files, the clearing note) for the message only; ({}, "") on failure.
+
+    `measure_unread_premises` keeps the identifiers (that is the ratchet's state and must stay
+    a sorted list). The files were thrown away, so a violation named PMIDs and the reader
+    searched for where they were cited. This is called only when a violation is being worded,
+    never for a measurement, and a failure here must not turn a violation into a traceback.
+    """
+    try:
+        if str(HERE) not in sys.path:
+            sys.path.insert(0, str(HERE))
+        import fulltext_receipts as engine  # noqa: PLC0415
+        import session_self_eval  # noqa: PLC0415
+
+        receipts = session_self_eval.load_receipts(engine.default_ledger_path(root, disease))
+        return (session_self_eval.unread_premises(root, disease, receipts),
+                session_self_eval.RECEIPT_CLEARS_NOTE)
+    except Exception:  # noqa: BLE001 - wording aid only
+        return {}, ""
+
+
 def measure_panel_relation_legacy(root: Path, disease: str) -> list[str]:
     """Manifests with at least one locator that does not say how panel and text stand.
 
@@ -1017,9 +1038,17 @@ def evaluate(root: Path, disease: str) -> tuple[list[str], list[str], dict[str, 
                 f"run `growth_anchors.py tighten` to set the baseline")
             continue
         if new:
+            named = ", ".join(sorted(new))
+            note = ""
+            if key == "unread_premises":
+                files, clears = unread_premise_wording(root, disease)
+                named = ", ".join(
+                    f"{pmid} (cited in {', '.join(files[pmid])})" if files.get(pmid) else pmid
+                    for pmid in sorted(new))
+                note = f" {clears}" if clears else ""
             violations.append(
-                f"RATCHET_VIOLATION: {len(new)} new {label} ({', '.join(sorted(new))}). "
-                f"This ratchet may only fall.")
+                f"RATCHET_VIOLATION: {len(new)} new {label} ({named}). "
+                f"This ratchet may only fall.{note}")
         elif live_set < anchored_set:
             improvements.append(
                 f"RATCHET_IMPROVED: {label} fell {len(anchored_set)} -> {len(live_set)}; "

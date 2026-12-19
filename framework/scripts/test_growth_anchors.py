@@ -133,6 +133,28 @@ class GrowthAnchorTests(unittest.TestCase):
         self.h.live["unread_premises"] = ["111", "222", "333"]
         self.assertEqual(1, self.h.run("check"))
 
+    def test_the_violation_names_the_citing_file_and_keeps_its_token(self) -> None:
+        """The ratchet stores identifiers only; the message must still say where each is cited."""
+        meta = self.h.root / "disease-models/wwox/meta"
+        meta.mkdir(parents=True)
+        (meta / "meta_x_current.md").write_text("The axis holds (PMID 30290271).\n", encoding="utf-8")
+        self.h.live["unread_premises"] = ["111", "222", "30290271"]
+        violations, _improvements, _live = ga.evaluate(self.h.root, "wwox")
+        line = [v for v in violations if v.startswith("RATCHET_VIOLATION: 1 new unread premises")]
+        self.assertEqual(1, len(line), violations)
+        self.assertIn("30290271 (cited in meta_x_current.md)", line[0])
+        self.assertIn("a partial_fulltext_read or abstract_only receipt does not", line[0])
+        self.assertTrue(line[0].endswith("does not."), line[0])
+
+    def test_an_identifier_with_no_file_is_still_named_and_other_ratchets_are_unchanged(self) -> None:
+        self.h.live["unread_premises"] = ["111", "222", "999"]
+        self.h.live["registry_only_fulltext"] = ["PAPER 001", "PAPER 002", "PAPER 003"]
+        violations, _i, _l = ga.evaluate(self.h.root, "wwox")
+        mine = [v for v in violations if "unread premises" in v][0]
+        self.assertTrue(mine.startswith("RATCHET_VIOLATION: 1 new unread premises (999). This ratchet may only fall."), mine)
+        other = [v for v in violations if "registry" in v.lower() and "RATCHET_VIOLATION" in v][0]
+        self.assertTrue(other.endswith("This ratchet may only fall."), other)
+
     def test_new_registry_only_declaration_is_a_violation(self) -> None:
         self.h.live["registry_only_fulltext"] = ["PAPER 001", "PAPER 002", "PAPER 003"]
         self.assertEqual(1, self.h.run("check"))
