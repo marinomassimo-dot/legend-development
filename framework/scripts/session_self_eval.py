@@ -106,6 +106,29 @@ def unread_premises(root: Path, disease: str, receipts: list[dict]) -> dict[str,
     return unread
 
 
+# Said in both messages that report an unread premise (this file and growth_anchors.py), so the
+# two cannot drift. It states only what holds whatever route clears a citation: a receipt clears
+# at one depth, and two actors believed otherwise on 2026-12-19. It deliberately says nothing
+# about the registry and queue routes, whose predicates are measured in ADV-721.
+RECEIPT_CLEARS_NOTE = (
+    "A receipt clears a citation only at depth complete_fulltext_read; a partial_fulltext_read "
+    "or abstract_only receipt does not."
+)
+
+
+def describe_unread(unread: dict[str, list[str]], limit: int = 6) -> str:
+    """`PMID 123 (a.md, b.md); ...` for the first `limit` identifiers, with the remainder counted.
+
+    The mapping identifier -> citing files was computed and then dropped by every message that
+    reports an unread premise, so a block named a number and left the reader to search for it.
+    """
+    items = [f"PMID {pmid} ({', '.join(files)})" for pmid, files in sorted(unread.items())]
+    shown = "; ".join(items[:limit])
+    if len(items) > limit:
+        shown += f"; +{len(items) - limit} more, one per line above"
+    return shown
+
+
 def load_receipts(ledger: Path) -> list[dict]:
     """Every event, invalidated ones included. History is history."""
     if not ledger.exists():
@@ -270,7 +293,8 @@ def main() -> int:
         failures.append(
             f"UNREAD_PREMISE: {len(unread)} reasoning-layer citations lack any read receipt, "
             f"registry full-text declaration or queue entry — above the baseline of {baseline}. "
-            "A conclusion may not start leaning on a paper nobody opened."
+            "A conclusion may not start leaning on a paper nobody opened. "
+            f"Cited now: {describe_unread(unread)}. {RECEIPT_CLEARS_NOTE}"
         )
     for pmid, files in sorted(unread.items()):
         print(f"  [UNREAD PREMISE] PMID {pmid} cited in {', '.join(files)}")

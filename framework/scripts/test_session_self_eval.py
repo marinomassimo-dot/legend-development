@@ -332,6 +332,26 @@ class UnreadPremiseRatchet(unittest.TestCase):
             self.assertEqual(1, result.returncode, result.stdout)
             self.assertIn("UNREAD_PREMISE", result.stdout)
 
+    def test_the_block_names_the_citing_file_beside_each_identifier(self) -> None:
+        """The mapping identifier -> files was computed and then dropped from the message."""
+        meta = "Therefore the axis holds (PMID 30290271, PMID 31340538)."
+        with tempfile.TemporaryDirectory() as tmp:
+            result = run(self._ws(tmp, meta, baseline=1))
+            block = [line for line in result.stdout.splitlines() if "[BLOCK_BATCH_COMMIT] UNREAD_PREMISE" in line]
+            self.assertEqual(1, len(block), result.stdout)
+            self.assertIn("PMID 30290271 (meta_test_current.md)", block[0])
+            self.assertIn("PMID 31340538 (meta_test_current.md)", block[0])
+            self.assertIn("a partial_fulltext_read or abstract_only receipt does not", block[0])
+            self.assertTrue(block[0].startswith("  [BLOCK_BATCH_COMMIT] UNREAD_PREMISE: 2 reasoning-layer citations lack any read receipt"))
+
+    def test_a_long_list_is_capped_and_says_how_many_more(self) -> None:
+        meta = " ".join(f"(PMID {30290000 + n})" for n in range(9))
+        with tempfile.TemporaryDirectory() as tmp:
+            result = run(self._ws(tmp, meta, baseline=0))
+            block = [line for line in result.stdout.splitlines() if "[BLOCK_BATCH_COMMIT] UNREAD_PREMISE" in line][0]
+            self.assertIn("+3 more, one per line above", block)
+            self.assertEqual(9, result.stdout.count("[UNREAD PREMISE] PMID "))
+
     def test_declared_reading_debt_clears_the_citation(self) -> None:
         """Declared debt is legitimate work in progress; silence is not."""
         meta = "Therefore the axis holds (PMID 30290271)."
