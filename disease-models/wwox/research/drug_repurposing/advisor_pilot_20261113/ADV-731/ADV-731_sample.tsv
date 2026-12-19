@@ -1,0 +1,57 @@
+id	commit	date_utc	class	first_written	statement_marked_after	note
+S1	5463ba37b	2026-11-13T08:15	AT	at the statement	same commit or earlier	blind-verifier findings applied to persisted package
+S2	71cc411e6	2026-11-13T15:32	AT	at the statement	same commit or earlier	blind-verifier findings applied; dated update to the earlier package
+S3	30964c82c	2026-11-13T17:57	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S4	30fe66d71	2026-11-13T21:24	AT	at the statement	same commit or earlier	contradictory limit sentence in a package README
+S5	17fd1bcda	2026-11-14T00:36	AT	at the statement	same commit or earlier	identity qualification of one card packet
+S6	8d02f0888	2026-11-14T11:24	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S7	99a1cc660	2026-11-14T12:11	OUTSIDE	round or task record	about 2 h for one of two targets; the other never	
+S8	66c2057c0	2026-11-14T12:15	AT	at the statement	same commit or earlier	owner confirmation table rows
+S9	7f57870ad	2026-11-14T22:27	AT	at the statement	same commit or earlier	one portfolio row after a premise check
+S10	87a18b195	2026-11-15T03:07	AT	at the statement	same commit or earlier	channel species wording, dated section in the package
+S11	42905f5ad	2026-11-15T07:42	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S12	b408d5b17	2026-11-15T08:42	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S13	43553cb1c	2026-11-15T11:42	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S14	cb26c38b9	2026-11-15T12:37	AT	at the statement	same commit or earlier	open-question map rows narrowed
+S15	d7bb2c260	2026-11-15T13:46	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S16	58a3a06b5	2026-11-15T17:12	OUTSIDE	result file	12 min	
+S17	64f8c91d8	2026-11-15T18:34	OUTSIDE	result file	6 min	
+S18	5afc7a007	2026-11-15T21:36	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S19	d563bed1e	2026-11-16T07:57	OUTSIDE	result file	1 min	
+S20	a07300ea5	2026-11-16T08:17	DUPLICATE			same correction as S19
+S21	f8d588f4d	2026-11-16T11:48	OUTSIDE	result file	5 min	
+S22	eec5d3e1e	2026-11-16T18:33	AT	at the statement	same commit or earlier	tier correction of merged cells
+S23	ca0578585	2026-11-16T21:29	AT	at the statement	same commit or earlier	model-line variant in the human series, appended section
+S24	8843c853e	2026-11-16T22:21	AT	at the statement	same commit or earlier	arm expectation table
+S25	a9b7ec6f6	2026-11-17T06:53	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S26	b839f3092	2026-11-17T07:23	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S27	075ca3906	2026-11-17T08:28	AT	at the statement	same commit or earlier	dated line in the package README
+S28	9e0b05a1d	2026-11-17T11:31	AT	at the statement	same commit or earlier	dated lines in the dossiers
+S29	65580e58c	2026-11-17T13:30	AT	at the statement	same commit or earlier	one portfolio row
+S30	16b82931d	2026-11-17T21:47	AT	at the statement	same commit or earlier	map reconciliation table and README
+S31	72666488e	2026-11-17T21:56	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S32	edb5b662e	2026-11-17T22:12	AT	at the statement	same commit or earlier	dated correction in the result file holding it
+S33	f5d88a378	2026-11-17T23:06	AT	at the statement	same commit or earlier	dated lines after blind verification
+S34	582270d83	2026-11-17T23:49	AT	at the statement	same commit or earlier	dated lines on lane reports
+S35	82ccffa91	2026-11-18T05:25	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S36	0b2e660ab	2026-11-18T10:28	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S37	91be76ebc	2026-11-18T11:43	AT	at the statement	same commit or earlier	interaction factor in an experiment brief
+S38	d428120c0	2026-11-18T12:44	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S39	9e68fc5e2	2026-11-18T20:46	AT	at the statement	same commit or earlier	study mortality statement, producer note
+S40	916360e37	2026-11-18T21:26	DUPLICATE			same correction as S39
+S41	d8b2ad473	2026-11-18T22:29	AT	at the statement	same commit or earlier	transfer ledger rows
+S42	4900ef6b2	2026-11-19T00:23	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S43	ee570667b	2026-11-19T01:56	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S44	4379e87c5	2026-11-19T08:42	AT	at the statement	same commit or earlier	dated line: a source held and read
+S45	89c850c2f	2026-11-19T08:54	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S46	c3eb33041	2026-11-19T09:49	DUPLICATE			same correction as S44
+S47	a27bafc87	2026-11-19T11:10	OUTSIDE	queued candidate list	17 days for ten rows; rest not checked	
+S48	d61c45de7	2026-11-19T11:36	DUPLICATE			same correction as S47
+S49	352f952a9	2026-11-19T12:07	OUTSIDE	result file	74 min	
+S50	64c88f15d	2026-11-19T12:37	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S51	dae8a33be	2026-11-19T13:23	AT	at the statement	same commit or earlier	blocker line: sources already read
+S52	e73b1eaf3	2026-11-19T16:26	OUTSIDE	result file	3 h 06 min	
+S53	5dbeabcda	2026-11-19T16:41	OUTSIDE	result file	2 h 16 min	
+S54	6822f0dc3	2026-11-19T19:39	AT	at the statement	same commit or earlier	dossier rows after a blind check
+S55	2962de440	2026-11-19T19:53	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
+S56	c8f40253b	2026-11-19T23:25	NONE			no qualifying correction: process, code, operating count, redaction, derived file or decision
