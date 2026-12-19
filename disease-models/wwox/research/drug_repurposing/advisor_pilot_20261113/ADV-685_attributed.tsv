@@ -1,0 +1,798 @@
+record	line	shape	id_kind	id	denied_class	files_naming_id	held_classes	candidate
+disease-models/wwox/analysis/AUTONOMOUS_SESSION_STATE.md	1055	not_accessible	PMID	28123895	fulltext	0		0
+disease-models/wwox/analysis/acquisition_wave_20260922.md	511	not_accessible	PMID	41776383	fulltext	0		0
+disease-models/wwox/analysis/amygdala_expression_lesion_node_20260922.md	50	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/analysis/c517_minus3_rna_rescue_handle_20260921.md	167	not_accessible	PMID	30853297	fulltext	14	data+figure+fulltext	1
+disease-models/wwox/analysis/c517_minus3_rna_rescue_handle_20260921.md	168	not_retrieved	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/analysis/cerebellum_layer_localisation_20260922.md	37	not_retrieved	PMID	17291468	fulltext	0		0
+disease-models/wwox/analysis/chang_aldaz_contradiction_packet_20260920.md	39	not_retrieved	PMC	PMC102332	fulltext	0		0
+disease-models/wwox/analysis/earliest_lesion_developmental_timeline_20260921.md	371	not_retrieved	PMID	42397075	data	45	data+figure+fulltext+other	1
+disease-models/wwox/analysis/ft090_citation_fidelity_20260921.md	324	not_retrieved	PMID	25416187	fulltext	1	fulltext	1
+disease-models/wwox/analysis/ft116_cohort_triage_20260921.md	90	not_retrieved	DOI	10.3390/ijms22084202	fulltext	0		0
+disease-models/wwox/analysis/georgakilas2014_cfs_chapter_audit_20260921.md	293	not_accessible	PMID	27551470	fulltext	5	figure+fulltext	1
+disease-models/wwox/analysis/leppa2016_wwox_cnv_audit_20260920.md	398	no_fulltext	PMC	PMC5011063	fulltext	0		0
+disease-models/wwox/analysis/missense_splice_reclassification_risk_20260921.md	27	not_retrieved	PMID	39039877	fulltext	0		0
+disease-models/wwox/analysis/nascimento_accession_and_g372r_20260922.md	523	not_retrieved	DOI	10.1101/2022.03.19.484996`	fulltext	0		0
+disease-models/wwox/analysis/next_node_scout_20260921_orchestrator.md	175	not_retrieved	DOI	10.3390/ijms27156740	fulltext	0		0
+disease-models/wwox/analysis/next_node_scout_20260921_orchestrator.md	252	not_retrieved	PMC	PMC5611727	fulltext	0		0
+disease-models/wwox/analysis/next_node_scout_20260921_orchestrator.md	253	not_retrieved	PMC	PMC12697008	fulltext	0		0
+disease-models/wwox/analysis/next_node_scout_20260921_orchestrator.md	256	not_retrieved	PMC	PMC13467099	fulltext	0		0
+disease-models/wwox/analysis/peripheral_phenotype_denominator_audit_20260922.md	580	not_retrieved	PMID	19936220	fulltext	2	fulltext	1
+disease-models/wwox/analysis/postdiagnosis_window_evidence_20260922.md	26	not_retrieved	PMID	23583307	fulltext	1	fulltext	1
+disease-models/wwox/analysis/postdiagnosis_window_evidence_20260922.md	514	not_retrieved	DOI	10.1212/WNL.0000000000213883	fulltext	1	other	0
+disease-models/wwox/analysis/postdiagnosis_window_evidence_20260922.md	515	not_retrieved	DOI	10.1016/j.omta.2026.201791	fulltext	1	other	0
+disease-models/wwox/analysis/postdiagnosis_window_evidence_20260922.md	516	not_retrieved	DOI	10.3390/ijms20143596	fulltext	1	other	0
+disease-models/wwox/analysis/postdiagnosis_window_evidence_20260922.md	517	not_retrieved	DOI	10.1684/epd.2018.1005	fulltext	0		0
+disease-models/wwox/analysis/purkinje_cerebellar_celltype_wwox_census_20260922.md	294	not_accessible	PMID	15026124	fulltext	0		0
+disease-models/wwox/analysis/purkinje_cerebellar_celltype_wwox_census_20260922.md	730	not_accessible	PMID	15026124	fulltext	0		0
+disease-models/wwox/analysis/q230p_structural_mechanism_20260922.md	752	not_accessible	PMID	35716775	fulltext	0		0
+disease-models/wwox/analysis/q230p_true_frontier_20260922.md	126	not_retrieved	PMID	41124647	supplement	23	data+figure+fulltext+other+supplement	1
+disease-models/wwox/analysis/q230p_true_frontier_20260922.md	142	not_accessible	PMID	35716775	fulltext	0		0
+disease-models/wwox/analysis/resilience_node_20260922.md	461	not_retrieved	PMID	33914858	fulltext	20	data+fulltext+other+supplement	1
+disease-models/wwox/analysis/resilience_node_20260922.md	463	not_retrieved	PMID	23765596	fulltext	0		0
+disease-models/wwox/analysis/route_recovery_wave2_20260923.md	127	not_accessible	DOI	10.1111/j.1471-4159.2010.06581.x`	fulltext	0		0
+disease-models/wwox/analysis/seizure_ascertainment_census_20260922.md	104	not_accessible	PMC	PMC3914474	data	0		0
+disease-models/wwox/analysis/seizure_ascertainment_census_20260922.md	318	not_accessible	PMID	24369382	data	27	figure+fulltext+other+supplement	0
+disease-models/wwox/analysis/superior_node_search_20260922.md	40	not_accessible	PMID	19500159	fulltext	5	fulltext+other	1
+disease-models/wwox/analysis/woree_therapeutic_class_census_20260921.md	363	not_accessible	PMID	30356099	supplement	13	figure+fulltext+supplement	1
+disease-models/wwox/analysis/wwox_activity_sensor_census_20260921.md	177	not_retrieved	DOI	10.3892/ijmm.2014.1824	fulltext	0		0
+disease-models/wwox/analysis/wwox_activity_sensor_census_20260921.md	195	not_retrieved	DOI	10.18632/oncotarget.13268	fulltext	0		0
+disease-models/wwox/analysis/wwox_expression_boost_census_20260922.md	189	not_accessible	DOI	10.1016/j.canlet.2021.05.010	fulltext	0		0
+disease-models/wwox/analysis/wwox_mtor_autophagy_axis_census_20260921.md	31	not_accessible	PMC	PMC6965410	fulltext	0		0
+disease-models/wwox/analysis/wwox_mtor_autophagy_axis_census_20260921.md	32	not_accessible	PMC	PMC11071800	fulltext	1	fulltext	1
+disease-models/wwox/analysis/wwox_mtor_autophagy_axis_census_20260921.md	170	not_retrieved	PMID	24008736	fulltext	24	figure+fulltext+other+supplement	1
+disease-models/wwox/analysis/wwox_myelin_oligodendrocyte_census_20260921.md	119	not_accessible	PMC	PMC4144810	fulltext	0		0
+disease-models/wwox/analysis/wwox_myelin_oligodendrocyte_census_20260921.md	154	not_accessible	PMC	PMC4144810	fulltext	0		0
+disease-models/wwox/analysis/wwox_subfield_celltype_expression_20260922.md	143	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/analysis/wwox_subfield_celltype_expression_20260922.md	787	not_retrieved	DOI	10.1111/j.1601-183X.2009.00502.x	fulltext	1	other	0
+disease-models/wwox/registries/claim_registry_current.md	471	not_retrieved	PMID	25716914	fulltext	0		0
+disease-models/wwox/registries/claim_registry_current.md	768	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/registries/claim_registry_current.md	796	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/registries/literature_tracking_log_current.md	14091	not_retrieved	PMID	40937943	supplement	1	fulltext	0
+disease-models/wwox/registries/literature_tracking_log_current.md	15183	not_accessible	PMID	38407561	fulltext	1	other	0
+disease-models/wwox/registries/literature_tracking_log_current.md	22423	not_retrieved	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/registries/paper_registry_current.md	6267	not_retrieved	PMID	40349107	supplement	1	fulltext	0
+disease-models/wwox/registries/paper_registry_current.md	6288	not_retrieved	PMID	39847501	supplement	2	figure+fulltext	0
+disease-models/wwox/registries/paper_registry_current.md	6309	not_retrieved	PMID	40263630	supplement	1	fulltext	0
+disease-models/wwox/registries/paper_registry_current.md	6330	not_retrieved	PMID	42181696	supplement	1	fulltext	0
+disease-models/wwox/registries/paper_registry_current.md	6589	not_accessible	PMID	29808465	fulltext	6	figure+fulltext+other	1
+disease-models/wwox/registries/paper_registry_current.md	7191	not_accessible	PMID	17360458	figure	5	figure+fulltext	1
+disease-models/wwox/registries/paper_registry_current.md	9132	not_retrieved	PMID	32176372	fulltext	0		0
+disease-models/wwox/registries/paper_registry_current.md	9240	not_retrieved	PMID	41966056	supplement	10	figure+fulltext+supplement	1
+disease-models/wwox/registries/paper_registry_current.md	9280	not_retrieved	PMID	41257285	supplement	24	figure+fulltext+supplement	1
+disease-models/wwox/registries/paper_registry_current.md	9300	not_retrieved	PMID	41948127	supplement	2	figure+fulltext	0
+disease-models/wwox/registries/paper_registry_current.md	9320	not_retrieved	PMID	42205472	supplement	1	fulltext	0
+disease-models/wwox/registries/paper_registry_current.md	9781	not_retrieved	PMID	40937943	supplement	1	fulltext	0
+disease-models/wwox/registries/paper_registry_current.md	9802	not_retrieved	PMID	33958783	supplement	18	figure+fulltext+other+supplement	1
+disease-models/wwox/registries/paper_registry_current.md	18087	not_retrieved	MTBLS	MTBLS12344	supplement	10	data+other	0
+disease-models/wwox/registries/paper_registry_current.md	18097	not_retrieved	MTBLS	MTBLS12344	supplement	10	data+other	0
+disease-models/wwox/registries/paper_registry_current.md	18110	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/registries/paper_registry_current.md	18190	not_accessible	DOI	10.1002/ajmg.a.63575	fulltext	0		0
+disease-models/wwox/registries/working_model_current.md	41	not_accessible	PMID	38407561	fulltext	1	other	0
+disease-models/wwox/research/acquisition_A9_packet_20260921.md	292	not_retrieved	PMC	PMC4981022	fulltext	1	supplement	0
+disease-models/wwox/research/acquisition_A9_packet_20260921.md	293	not_retrieved	PMC	PMC5651433	fulltext	1	supplement	0
+disease-models/wwox/research/capability_scout_log.md	908	not_accessible	PMID	38407561	supplement	1	other	0
+disease-models/wwox/research/commit_candidates/CC-20260811-WWOX-MOUSE-SERIES-01.md	35	not_accessible	PMID	17360458	figure	5	figure+fulltext	1
+disease-models/wwox/research/commit_candidates/CC-20260826-CLAIM003-01.md	145	not_retrieved	PMID	33914858	supplement	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/commit_candidates/CC-20260826-PROVENANCE-01.md	26	not_accessible	PMC	PMC10835625	fulltext	3	fulltext	1
+disease-models/wwox/research/commit_candidates/CC-20260922-CLAIM005-CHAIN-NAMING-01.md	246	not_accessible	PMID	30370248	fulltext	1	fulltext	1
+disease-models/wwox/research/commit_candidates/CC-20260922-POSTDIAGNOSIS-WINDOW-01.md	219	not_retrieved	PMID	36779245	supplement	34	figure+fulltext+other+supplement	1
+disease-models/wwox/research/commit_candidates/CC-20260928-MIRROR003-REPAIRS-01.md	404	not_retrieved	PMID	42589397	supplement	10	figure+fulltext+other+supplement	1
+disease-models/wwox/research/commit_candidates/CC-20261003W5-B-REGISTRY-01.md	43	not_retrieved	PMID	32176372	fulltext	0		0
+disease-models/wwox/research/commit_candidates/CC-20261003W5-C-REGISTRY-01.md	54	not_retrieved	PMID	41966056	supplement	10	figure+fulltext+supplement	1
+disease-models/wwox/research/commit_candidates/CC-20261003W5-C-REGISTRY-01.md	104	not_retrieved	PMID	41257285	supplement	24	figure+fulltext+supplement	1
+disease-models/wwox/research/commit_candidates/CC-20261003W5-C-REGISTRY-01.md	129	not_retrieved	PMID	41948127	supplement	2	figure+fulltext	0
+disease-models/wwox/research/commit_candidates/CC-20261003W5-C-REGISTRY-01.md	154	not_retrieved	PMID	42205472	supplement	1	fulltext	0
+disease-models/wwox/research/commit_candidates/CC-20261003W6-C-REGISTRY-01.md	54	not_retrieved	PMID	40301740	fulltext	7	figure+fulltext+supplement	1
+disease-models/wwox/research/commit_candidates/CC-20261004W11-B-ISODISOMY-01.md	18	not_accessible	PMID	40183601	fulltext	11	data+figure+fulltext+other+supplement	1
+disease-models/wwox/research/commit_candidates/CC-20261004W12-A-Q230P-01.md	61	not_accessible	PMID	29808465	fulltext	6	figure+fulltext+other	1
+disease-models/wwox/research/commit_candidates/CC-20261004W12-A-Q230P-01.md	62	not_accessible	PMID	29808465	figure	6	figure+fulltext+other	1
+disease-models/wwox/research/commit_candidates/CC-20261004W7-A-REGISTRY-01.md	55	not_retrieved	PMID	40937943	supplement	1	fulltext	0
+disease-models/wwox/research/commit_candidates/CC-20261004W7-A-REGISTRY-01.md	60	not_retrieved	PMID	33958783	supplement	18	figure+fulltext+other+supplement	1
+disease-models/wwox/research/commit_candidates/CC-20261004W9-B-REGISTRY-01.md	54	not_accessible	PMID	28001369	supplement	0		0
+disease-models/wwox/research/commit_candidates/CC-20261004W9-B-VPA-DIRECTION-01.md	37	not_accessible	PMID	28001369	fulltext	0		0
+disease-models/wwox/research/commit_candidates/CC-20261004w7-C1-REGISTRY-01.md	49	not_retrieved	PMID	42170349	fulltext	2	figure+fulltext	1
+disease-models/wwox/research/commit_candidates/CC-20261026-SCIENTIST-A-LUCASCLARKE-01.md	20	not_retrieved	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/commit_candidates/CC-20261026-SCIENTIST-B-SADA-LDH-01.md	7	not_retrieved	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/commit_candidates/CC-20261027-SCIENTIST-D-LINCS-IT2-01.md	17	not_retrieved	GEO	GSE92742	data	21	data+other	1
+disease-models/wwox/research/commit_candidates/CC-20261125-ORCHESTRATOR-ADV261-CLAIM-UNITS-01.md	48	not_retrieved	PMID	34214506	fulltext	1	fulltext	1
+disease-models/wwox/research/commit_candidates/CC-20261125-ORCHESTRATOR-ADV273-INDEPENDENCE-01.md	12	not_retrieved	PMID	18460020	figure	27	figure+fulltext+other	1
+disease-models/wwox/research/commit_candidates/CC-20261125-ORCHESTRATOR-ADV273-INDEPENDENCE-01.md	18	not_retrieved	PMID	18460020	supplement	27	figure+fulltext+other	0
+disease-models/wwox/research/commit_candidates/CC-20261128-ORCHESTRATOR-IT44-CORROBORATION-01.md	17	not_retrieved	PMID	19500159	fulltext	5	fulltext+other	1
+disease-models/wwox/research/commit_candidates/CC-20261219-IT-MTBLS12344-HELD-01.md	9	not_retrieved	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/commit_candidates/CC-20261219-IT-MTBLS12344-HELD-01.md	10	not_accessible	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/commit_candidates/ops_corroboration_it44.json	36	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/research/commit_candidates/ops_corroboration_it44.json	42	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/research/debts_wave_20261019_scientist-d.md	258	not_accessible	PMID	24008736	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/deepdive_manifests/PMID15064722.json	743	not_accessible	PMC	PMC4143251	fulltext	0		0
+disease-models/wwox/research/deepdive_manifests/PMID24932569.json	721	not_retrieved	PMID	17823927	fulltext	15	figure+fulltext	1
+disease-models/wwox/research/deepdive_manifests/PMID25051421.json	11	not_retrieved	GEO	GSE51481	supplement	2	data+other	0
+disease-models/wwox/research/deepdive_manifests/PMID25331887.json	737	not_accessible	PMC	PMC4226089	supplement	0		0
+disease-models/wwox/research/deepdive_manifests/PMID25595186.json	143	not_accessible	PMC	PMC4935231	figure	0		0
+disease-models/wwox/research/deepdive_manifests/PMID27551470.json	308	not_retrieved	PMID	18000379	fulltext	0		0
+disease-models/wwox/research/deepdive_manifests/PMID27551470.json	364	not_retrieved	PMID	25416187	fulltext	1	fulltext	1
+disease-models/wwox/research/deepdive_manifests/PMID31618474.json	88	not_retrieved	PMID	32176372	fulltext	0		0
+disease-models/wwox/research/deepdive_manifests/PMID32000863.json	434	not_retrieved	PMC	PMC6990504	fulltext	3	fulltext+supplement	1
+disease-models/wwox/research/deepdive_manifests/PMID33916893.json	180	not_accessible	PMID	30356099	fulltext	13	figure+fulltext+supplement	1
+disease-models/wwox/research/deepdive_manifests/PMID37519886.json	185	no_fulltext	PMID	30619736	fulltext	34	figure+fulltext+other+supplement	1
+disease-models/wwox/research/deepdive_manifests/PMID39416860.json	57	no_fulltext	PMC	PMC11479972	fulltext	1	supplement	0
+disease-models/wwox/research/deepdive_manifests/PMID40875931.json	91	no_fulltext	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/deepdive_manifests/PMID42909904.json	17	not_retrieved	MTBLS	MTBLS12344	supplement	10	data+other	0
+disease-models/wwox/research/discovery_ledger_current.md	239	not_retrieved	PMID	36779245	supplement	34	figure+fulltext+other+supplement	1
+disease-models/wwox/research/discovery_ledger_current.md	634	not_accessible	PMC	PMC6678113	fulltext	4	fulltext+supplement	1
+disease-models/wwox/research/discovery_ledger_current.md	646	not_accessible	DOI	10.1111/j.1601-183X.2009.00502.x	fulltext	1	other	0
+disease-models/wwox/research/discovery_ledger_current.md	1696	not_accessible	PMID	20067585	fulltext	0		0
+disease-models/wwox/research/discovery_ledger_current.md	3466	not_retrieved	PMID	18674750	supplement	32	figure+fulltext+supplement	1
+disease-models/wwox/research/discovery_ledger_current.md	3485	not_retrieved	PMID	20530675	supplement	14	figure+fulltext+supplement	1
+disease-models/wwox/research/discovery_ledger_current.md	3800	not_accessible	PMID	28001369	fulltext	0		0
+disease-models/wwox/research/discovery_ledger_current.md	3801	not_retrieved	PMID	18460020	figure	27	figure+fulltext+other	1
+disease-models/wwox/research/discovery_ledger_current.md	4657	not_retrieved	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/dream4_20261108/DELTA_FOR_IT39.md	14	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/README.md	116	not_retrieved	GEO	GSE92742	data	21	data+other	1
+disease-models/wwox/research/drug_repurposing/README.md	349	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/ack1_probes_it13_p15_20261031/README.md	16	no_fulltext	PMID	39639371	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/adv135_human_pup_axis_it_20261121/scan_out/sentences.tsv	66	not_retrieved	PMID	41124647	fulltext	23	data+figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/adv137_preonset_other_models_it_20261121/PRODUCER_REPORT_ADV137_AS_DELIVERED.md	44	no_fulltext	PMID	42686079	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-471/REVIEW_lonafarnib.md	28	not_retrieved	PMC	PMC7961212	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-471/REVIEW_prazosin.md	58	not_retrieved	GEO	GSE158684	data	33	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-471_result.md	38	not_retrieved	GEO	GSE156243	supplement	18	data+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-483/negatives_inventory.tsv	9	not_retrieved	PMC	PMC7532172	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-490/PREDICTIONS_before_build.md	9	not_retrieved	PMID	25650666	fulltext	19	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-532/rendered_cards/rufinamide.txt	4	no_fulltext	PMID	40959935	figure	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-537/ADV-537_result.md	114	not_accessible	PMC	PMC3945336	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-541/ADV-541_result.md	100	not_accessible	PMC	PMC7189099	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-542/ADV-542_result.md	58	no_fulltext	PMID	32123009	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-548/ADV-548_result.md	62	not_accessible	PMID	25213568	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-554/ADV-554_result.md	79	no_fulltext	PMC	PMC6608323	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-616_result.md	177	not_retrieved	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-617_result.md	45	no_fulltext	DOI	10.1080/15257770.2026.2624447	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-626_result.md	89	no_fulltext	PMID	38181075	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-670_result.md	20	not_retrieved	PMID	42770556	supplement	2	figure+fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-682_result.md	7	not_retrieved	PMID	42909904	data	13	fulltext+other+supplement	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-684_result.md	23	not_retrieved	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P28/brief.md	239	not_retrieved	PMID	24065886	figure	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P28/brief.md	244	not_retrieved	GEO	GSE292221	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P28/brief.md	260	not_retrieved	PMID	18974271	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P29/brief.md	236	not_retrieved	PMID	24065886	figure	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P29/brief.md	241	not_retrieved	GEO	GSE292221	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P29/brief.md	258	not_retrieved	PMID	18974271	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P30/brief.md	236	not_retrieved	PMID	24065886	figure	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P30/brief.md	241	not_retrieved	GEO	GSE292221	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P30/brief.md	258	not_retrieved	PMID	18974271	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/allele_interface_adv610_20261209_sci/units_table_adv610.tsv	6	not_retrieved	PMID	29808465	fulltext	6	figure+fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/allele_interface_adv610_20261209_sci/units_table_adv610.tsv	18	not_retrieved	PMID	30094525	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-142.md	7	not_accessible	AE	E-MTAB-14792	supplement	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-184.md	7	no_fulltext	PMC	PMC13700501	fulltext	1	supplement	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-195.md	7	not_accessible	PMID	38544375	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-257.md	19	not_accessible	PMID	25421123	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-260.md	7	not_accessible	PMID	25421123	figure	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-270.md	19	not_retrieved	PMID	25012504	figure	7	figure+fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-285.md	7	not_accessible	PMID	42485389	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-289.md	7	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-346.md	7	not_retrieved	PMID	9698055	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-348.md	7	no_fulltext	PMC	PMC13075606	fulltext	3	fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-350.md	7	not_retrieved	PMID	26791223	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-351.md	7	not_retrieved	PMID	42422765	fulltext	48	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-355.md	7	not_retrieved	PMID	32822519	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-682.md	31	not_retrieved	PMID	42909904	fulltext	13	fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-684.md	9	not_retrieved	PMID	42909904	data	13	fulltext+other+supplement	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-684.md	71	not_accessible	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/atlas_eval_20261207/answers/T3_B.md	4	no_fulltext	DOI	10.1523/JNEUROSCI.2397-21.2022	figure	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/atlas_eval_20261207/answers/T3_B.md	8	not_accessible	PMID	28680963	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/bar_outside_queue_adv605_20261208_sci/RESULT.md	40	not_retrieved	PMID	36537114	fulltext	2	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv091_pilot_dossier_hindcast_sci_20261119/README.md	27	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv095_selection_sci_20261119/OL_CLASS_AGENT_UNIT_PRODUCER_REPORT_AS_DELIVERED_20261119.md	84	not_retrieved	PMID	40549098	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv095_selection_sci_20261119/UNIT_B_PRODUCER_REPORT_AS_DELIVERED_20261119.md	81	not_retrieved	PMID	8710892	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv099_neuron_discovery_sci_20261120/NEURON_DISCOVERY_RESULT_ADV099_SCI_20261120.md	41	not_retrieved	PMC	PMC6300487	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv119_claim_verification_sci_20261120/VERIFIER_REPORT_AS_DELIVERED_ADV119_20261120.md	65	no_fulltext	PMID	7271442	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/PRODUCER_D_REPORT_AS_DELIVERED_20261120.md	59	not_retrieved	PMID	21060791	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv122_ethosuximide_ontogeny_prior_sci_20261120/VERIFIER_REPORT_AS_DELIVERED_20261120.md	49	not_retrieved	PMC	PMC2683655	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv123_myelin_function_map_sci_20261120/PRODUCER_B_REPORT_AS_DELIVERED_20261120.md	29	no_fulltext	DOI	10.64898/2026.05.21.726878	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv123_myelin_function_map_sci_20261120/PRODUCER_B_REPORT_AS_DELIVERED_20261120.md	46	not_retrieved	PMC	PMC11623285	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv138_sardi2006_it_20261121/ROUTE_RESULT_ADV138_IT_20261121.md	1	not_retrieved	PMID	17018285	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv140_aqeilan_fig6_sci_20261121/PREREGISTRATION_ADV140_AQEILAN_FIG6_SCI_20261121.md	24	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv140_aqeilan_fig6_sci_20261121/RESULT_ADV140_AQEILAN_FIG6_SCI_20261121.md	88	not_accessible	AE	E-MTAB-14792	supplement	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv140_aqeilan_fig6_sci_20261121/RESULT_ADV140_AQEILAN_FIG6_SCI_20261121.md	109	not_retrieved	AE	E-MTAB-14792	supplement	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv142_baseline_five_metric_sci_20261121/RESULT_ADV142_BASELINE_FIVE_METRIC_SCI_20261121.md	72	not_retrieved	AE	E-MTAB-14792	supplement	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv146_fig5g_ionchannel_sci_20261121/RESULT_FIG5G_IONCHANNEL_SCI_20261121.md	45	not_accessible	AE	E-MTAB-14792	supplement	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv148_residual_conflicts_sci_20261121/RESULT_ADV148_RESIDUAL_CONFLICTS_SCI_20261121.md	42	not_retrieved	PMID	32000863	supplement	20	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv157b_sze2004_route_sci_20261121/ROUTE_RESULT_SZE2004_AND_PIVOT_SCI_20261121.md	4	no_fulltext	DOI	10.1074/jbc.M401399200	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv161_sterol_specificity_sci_20261121/RESULT_ADV161_STEROL_SPECIFICITY_SCI_20261121.md	14	not_retrieved	GEO	GSE271421	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv162_neurodev_resource_sci_20261121/RESULT_ADV162_NEURODEV_SCI_20261121.md	8	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv194_mccrimmon_scn8a_olm_sst_identifiability_sci_20261123/PREREG_ADV194_SCI_20261123.md	11	not_retrieved	GEO	GSE281622	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv195_e512k_organoid_route_sci_20261123/RESULT_ADV195_E512K_ORGANOID_ROUTE_SCI_20261123.md	32	not_accessible	PMID	40540154	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv222_held_data_sections_batch_sci_20261124/RESULT_ADV222_HELD_DATA_SECTIONS_SCI_20261124.md	50	not_retrieved	GEO	GSE113751	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv239_influence_audit_sci_20261125/RESULT_ADV239_INFLUENCE_AUDIT_SCI_20261125.md	80	not_retrieved	GEO	GSE292221	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv239_influence_audit_sci_20261125/RESULT_ADV239_INFLUENCE_AUDIT_SCI_20261125.md	85	not_retrieved	GEO	GSE165371	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv239_influence_audit_sci_20261125/RESULT_ADV239_INFLUENCE_AUDIT_SCI_20261125.md	86	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv269_held_partials_sci_20261125/RECEIPT_ADV269_25779665_SCI_20261125.json	20	not_retrieved	PMID	25779665	supplement	12	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv278_wwox_protein_spec_sci_20261125/SPEC_ADV278_WWOX_PROTEIN_UNDER_VALPROATE_SCI_20261125.md	31	not_retrieved	GEO	GSE241903	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/BLIND_REPORT_ADV281_SCI_20261125.md	95	no_fulltext	PMID	40165594	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV281_SCI_20261125.md	75	no_fulltext	PMID	40165594	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV281_SCI_20261125.md	83	not_accessible	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/FILES_VIEWED_ADV281_INC1_2_SCI_20261125.tsv	17	no_fulltext	PMID	40165594	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/RESULT_ADV281_SCI_20261125.md	67	not_retrieved	PMID	27211851	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/route_hits_adv281.tsv	73	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/route_hits_adv281.tsv	111	not_accessible	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/route_hits_adv281.tsv	120	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv281_null_note_control_audit_sci_20261125/screen_adv281.tsv	73	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_inc46_consumers_it_20261126/VERIFIER_REPORT_AS_DELIVERED_A_IT28.txt	25	not_accessible	PMID	30290271	figure	7	fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC3_SCI_20261125.md	121	not_retrieved	PMID	34021541	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC4_SCI_20261126.md	31	not_retrieved	PMID	37319242	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC4_SCI_20261126.md	60	not_retrieved	PMID	37319242	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC4_SCI_20261126.md	74	not_retrieved	PMID	37319242	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC4_SCI_20261126.md	114	no_fulltext	PMID	42771346	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC5_SCI_20261126.md	16	no_fulltext	PMID	42179084	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC5_SCI_20261126.md	56	no_fulltext	PMID	1940119	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC5_SCI_20261126.md	57	no_fulltext	PMID	2767014	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC5_SCI_20261126.md	70	no_fulltext	PMID	2757909	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC5_SCI_20261126.md	83	no_fulltext	PMID	31349008	fulltext	4	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC5_SCI_20261126.md	84	no_fulltext	PMID	35980256	fulltext	4	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC5_SCI_20261126.md	97	no_fulltext	PMID	19054414	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC6_SCI_20261126.md	16	no_fulltext	PMID	16651305	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC6_SCI_20261126.md	29	no_fulltext	PMID	29913407	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC6_SCI_20261126.md	42	no_fulltext	PMID	29913407	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC6_SCI_20261126.md	55	no_fulltext	PMID	29913407	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/BLIND_SENTENCES_ADV282_INC6_SCI_20261126.md	68	no_fulltext	PMID	16765624	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/FILES_VIEWED_ADV282_INC4_6_SCI_20261126.tsv	5	not_retrieved	PMID	37319242	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/FIRST_READ_ADV282_INC2_SCI_20261125.tsv	7	not_retrieved	PMID	30290271	figure	7	fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/FIRST_READ_ADV282_INC3_SCI_20261125.tsv	9	not_retrieved	PMID	34021541	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/FIRST_READ_ADV282_INC4_SCI_20261126.tsv	5	not_retrieved	PMID	39041895	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/FIRST_READ_ADV282_INC5_SCI_20261126.tsv	8	not_retrieved	PMC	PMC13701765	fulltext	2	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/PREREG_ADV282_INC3_SCI_20261125.md	7	not_retrieved	PMID	39507621	fulltext	10	figure+fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/PREREG_ADV282_INC4_SCI_20261126.md	7	not_retrieved	PMID	30266908	supplement	15	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/PREREG_ADV282_INC4_SCI_20261126.md	7	not_retrieved	PMID	42771346	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv282_null_note_control_audit_sci_20261125/PREREG_ADV282_INC5_SCI_20261126.md	27	not_retrieved	PMC	PMC13701765	fulltext	2	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv283_pdk_isoform_second_dataset_sci_20261125/PREREG_ADV283_SCI_20261125.md	25	not_retrieved	GEO	GSE215425	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv283_pdk_isoform_second_dataset_sci_20261125/RESULT_ADV283_SCI_20261125.md	23	not_retrieved	GEO	GSE215425	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv283_pdk_isoform_second_dataset_sci_20261125/RESULT_ADV283_SCI_20261125.md	52	not_retrieved	GEO	GSE215425	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv286_c3_it30_20261128/RESULT_C3_IT30_20261128.md	14	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/BLIND_REPORT_ADV287_SCI_20261125.md	69	not_retrieved	PMID	37319242	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/PRODUCER_NOTE.md	13	not_retrieved	PMC	PMC6475100	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/PRODUCER_NOTE.md	16	not_retrieved	PMC	PMC4027860	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/PRODUCER_NOTE.md	25	not_retrieved	PMID	19054414	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/STEP1_TABLE_ADV287.tsv	6	not_retrieved	PMID	19054414	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/STEP1_TABLE_ADV287.tsv	7	not_retrieved	PMID	42735667	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/STEP1_TABLE_ADV287.tsv	12	not_retrieved	PMC	PMC6475100	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/STEP1_TABLE_ADV287.tsv	12	not_retrieved	PMC	PMC6475100	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/STEP1_TABLE_ADV287.tsv	15	not_retrieved	PMID	37319242	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/STEP1_TABLE_ADV287.tsv	20	not_retrieved	PMID	40614647	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/src_06.md	4	not_retrieved	PMID	42735667	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/src_10.md	5	not_retrieved	PMC	PMC6858497	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/src_11.md	9	not_retrieved	PMC	PMC6475100	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/src_14.md	4	not_retrieved	PMID	37319242	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/src_15.md	4	not_retrieved	PMID	36779245	fulltext	34	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_card_statements_sci_20261125/producer/src_19.md	7	not_retrieved	PMID	38430119	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/RESULT_ADV287_STEP2_SCI_20261125.md	29	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/PRODUCER_NOTE.md	28	not_retrieved	AE	E-MTAB-14792	supplement	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/PRODUCER_NOTE.md	28	no_fulltext	PMID	18783433	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/STEP2_TABLE.tsv	8	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/STEP2_TABLE.tsv	14	no_fulltext	PMID	18783433	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/src_07.md	134	not_retrieved	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/src_08.md	134	not_retrieved	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/src_10.md	104	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/src_11.md	7	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/src_12.md	8	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287_step2_marked_statements_sci_20261125/producer/src_18.md	8	no_fulltext	PMID	18783433	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_consumers_it_20261126/BLIND_PACKET_H_287EXT_IT28.txt	10	not_retrieved	PMID	19054414	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_consumers_it_20261126/BLIND_PACKET_H_287EXT_IT28.txt	12	not_retrieved	PMID	19054414	figure	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_consumers_it_20261126/BLIND_PACKET_M_287EXT_IT28.txt	10	not_retrieved	PMID	32674144	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_consumers_it_20261126/BLIND_PACKET_R_287EXT_IT28.txt	28	not_retrieved	PMID	39041895	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_consumers_it_20261126/VERIFIER_REPORT_AS_DELIVERED_H_287EXT_IT28.txt	7	not_accessible	PMID	19054414	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_consumers_it_20261126/VERIFIER_REPORT_AS_DELIVERED_H_287EXT_IT28.txt	23	not_retrieved	PMID	19054414	figure	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/PACKET_R.md	20	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/RESULT_ADV287EXT_SCI_20261126.md	22	not_retrieved	PMID	19054414	figure	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/RESULT_ADV287EXT_SCI_20261126.md	32	not_retrieved	PMID	42837646	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/RESULT_ADV287EXT_SCI_20261126.md	32	not_retrieved	PMID	25449033	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/list_ext.tsv	49	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/list_ext.tsv	61	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/BLIND_REPORT_H02_SCI_20261126.md	10	not_retrieved	PMC	PMC2665303	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/BLIND_REPORT_H02_SCI_20261126.md	22	not_retrieved	PMID	36601084	supplement	2	fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/BLIND_REPORT_H02_SCI_20261126.md	41	not_retrieved	PMID	19194884	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/BLIND_REPORT_H02_SCI_20261126.md	45	not_retrieved	PMID	35183975	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/BLIND_REPORT_H02_SCI_20261126.md	71	not_retrieved	PMID	35183975	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/BLIND_REPORT_R_SCI_20261126.md	43	not_retrieved	PMID	42837646	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/BLIND_REPORT_R_SCI_20261126.md	66	not_retrieved	PMID	25449033	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/BLIND_REPORT_R_SCI_20261126.md	98	not_retrieved	PMID	25449033	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/FIRST_READ_REPORT_H02_SCI_20261126.md	24	not_retrieved	PMID	19194884	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/FIRST_READ_REPORT_H02_SCI_20261126.md	78	not_retrieved	PMID	40670421	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/FIRST_READ_REPORT_R_SCI_20261126.md	29	not_retrieved	PMC	PMC11264351	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/FIRST_READ_REPORT_R_SCI_20261126.md	44	not_retrieved	PMID	42837646	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/FIRST_READ_REPORT_R_SCI_20261126.md	53	not_retrieved	PMC	PMC11264351	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/reports/FIRST_READ_REPORT_R_SCI_20261126.md	66	not_retrieved	PMID	33279441	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv287ext_h02_a01_second20_sci_20261126/sample_final.tsv	42	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv289_breton_s3c_dapv_block_sci_20261125/RESULT_ADV289_SCI_20261125.md	54	not_retrieved	PMID	34634460	fulltext	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv290_breton_supplement_premise_sci_20261125/PREREG_ADV290_SCI_20261125.md	15	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv294_card_negatives_it_20261126/SEARCH_NOTES_ADV294.md	8	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv294_card_negatives_it_20261126/SELECTION_AND_QUERIES_ADV294.md	17	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv294_card_negatives_it_20261126/universe_adv294.tsv	3	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv294_card_negatives_it_20261126/universe_adv294.tsv	13	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/BLIND_PACKET_B2R2_33704440_ADV295_SCI_20261126.md	3	not_retrieved	PMID	33704440	fulltext	11	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/BLIND_PACKET_B2R3_35079122_ADV295_SCI_20261128.md	3	not_retrieved	PMID	35079122	fulltext	8	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/BLIND_PACKET_REC1_2_ADV295_SCI_20261126.md	11	not_retrieved	PMID	42807679	supplement	7	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/BLIND_PACKET_REC5_ADV295_SCI_20261126.md	30	not_retrieved	PMID	41210171	supplement	4	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/BLIND_READER_REPORT_B2R2_33704440_ADV295_SCI_20261128.md	9	not_retrieved	PMID	40825030	fulltext	57	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/BLIND_READER_REPORT_B2R2_33704440_ADV295_SCI_20261128.md	76	not_retrieved	PMID	40825030	fulltext	57	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/BLIND_READER_REPORT_B2R3_35079122_ADV295_SCI_20261128.md	11	not_retrieved	PMID	40834072	fulltext	40	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/BLIND_READER_REPORT_B2R3_35079122_ADV295_SCI_20261128.md	20	not_retrieved	PMID	40834072	fulltext	40	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/FIRST_READER_REPORT_B2R3_35079122_ADV295_SCI_20261128.md	23	not_retrieved	PMID	40834072	fulltext	40	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/FIRST_READER_REPORT_REC4_ADV295_SCI_20261126.md	74	not_retrieved	PMID	32142409	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/FIRST_READER_REPORT_REC4_ADV295_SCI_20261126.md	85	not_retrieved	PMID	32142409	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/PREREG_ADV295_SCI_20261126.md	9	not_retrieved	PMID	42807679	figure	7	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/PREREG_ADV295_SCI_20261126.md	10	not_retrieved	PMID	41254692	supplement	5	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv295_one_consumer_batch_sci_20261126/RESULT_B2R2_33704440_ADV295_SCI_20261128.md	17	not_retrieved	PMID	40825030	fulltext	57	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv316_partial_read_depth_sci_20261128/BLIND_READ_27339895_ADV316_STEP2_DELEGATE.md	3	not_retrieved	PMC	PMC5016130	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv316_partial_read_depth_sci_20261128/BLIND_READ_27339895_ADV316_STEP2_DELEGATE.md	5	not_retrieved	PMID	27339895	supplement	12	figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv316_partial_read_depth_sci_20261128/SENTENCES_TO_IT32_ADV316_STEP2_SCI_20261128.md	5	not_retrieved	PMID	27339895	supplement	12	figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv319_eif2b_s540e_sci_20261128/RESULT_ADV319_EIF2B_S540E_SCI_20261128.md	3	no_fulltext	DOI	10.1101/2025.11.03.686297	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv327_lithium_wt_developing_brain_sci_20261128/RESULT_ADV327_LITHIUM_WT_DEVELOPING_BRAIN_SCI.md	40	not_retrieved	PMID	23533250	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv327_lithium_wt_developing_brain_sci_20261128/SECOND_READER_PHASE_A2_ABSTRACT_ONLY.tsv	2	not_accessible	DOI	10.1093/bja/aet057	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv328_metabolic_confound_conditional_alleles_it_20261128/RESULT_ADV328_IT_20261128.md	6	not_retrieved	PMID	34747138	supplement	20	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv333_cross_it_20261128/PREREG_ADV333_IT_20261128.md	8	not_accessible	PMID	19936220	data	2	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv335_antibody_it_20261128/RESULT_ADV335_IT_20261128.md	17	not_retrieved	PMID	22193544	figure	19	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv335_antibody_it_20261128/RESULT_ADV335_IT_20261128.md	18	not_retrieved	PMID	19500159	fulltext	5	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv335_antibody_it_20261128/RESULT_ADV335_IT_20261128.md	40	not_retrieved	PMID	22193544	supplement	19	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv335_antibody_it_20261128/RESULT_ADV335_IT_20261128.md	51	not_retrieved	PMC	PMC3354054	figure	3	other+supplement	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv335_antibody_it_20261128/RESULT_ADV335_IT_20261128.md	52	not_retrieved	PMID	22193544	figure	19	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_exclusivity_it_20261128/RESULT_ADV339_part3_IT43_20261128.md	20	not_retrieved	PMID	30290271	supplement	7	fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_exclusivity_it_20261128/second_reader_tables/it_first_reader_H_digest.md	5	not_retrieved	PMID	19936220	supplement	2	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_exclusivity_it_20261128/second_reader_tables/packet_HE.md	34	not_retrieved	PMC	PMC7104842	supplement	3	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv341_mdt_dismech_crosscheck_sci_20261129/TABLE_ADV341_DELEGATE_AS_DELIVERED.md	21	not_retrieved	PMID	36779245	fulltext	34	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv343_mdt05_crosscheck_sci_20261129/TABLE_ADV343_DELEGATE_AS_DELIVERED.md	112	not_retrieved	DOI	10.1097/00019052-200106000-00005	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/TABLE_ADV348_DELEGATE_AS_DELIVERED.md	32	no_fulltext	DOI	10.1523/JNEUROSCI.1702-08.2008.	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/TABLE_ADV348_DELEGATE_AS_DELIVERED.md	46	not_accessible	PMID	9872743	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv348_memantine_crosscheck_sci_20261129/TABLE_ADV348_DELEGATE_AS_DELIVERED.md	126	no_fulltext	PMC	PMC3282022	fulltext	2	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv349_dismech_reports_06_09_sci_20261129/TABLE_D1_ADV349_AS_DELIVERED.md	35	not_accessible	DOI	10.1016/j.trsl.2019.12.006	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv349_dismech_reports_06_09_sci_20261129/TABLE_D2_ADV349_AS_DELIVERED.md	20	no_fulltext	PMC	PMC3758549	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv350_dismech_mdt10_sci_20261129/RESULT_ADV350_SCI_20261129.md	21	not_retrieved	DOI	10.1007/s11064-025-04621-6	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv350_dismech_mdt10_sci_20261129/RESULT_ADV350_SCI_20261129.md	22	not_retrieved	PMC	PMC4719024	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv350_dismech_mdt10_sci_20261129/TABLE_D3_ADV350_AS_DELIVERED.md	13	no_fulltext	PMC	PMC4719024	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv351_dismech_mdt11_sci_20261129/RESULT_ADV351_SCI_20261129.md	123	not_retrieved	GEO	GSE158681	data	11	data+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv355_dismech_mdt17_sci_20261201/DELEGATE_A_TABLE_AS_DELIVERED.md	94	no_fulltext	PMC	PMC3403747	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv355_dismech_mdt17_sci_20261201/DELEGATE_A_TABLE_AS_DELIVERED.md	142	no_fulltext	PMC	PMC3403747	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv356_mdt15_sci_20261201/TABLE_D1_ADV356_AS_DELIVERED.md	40	not_accessible	DOI	10.1093/brain/awag239	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv356_mdt15_sci_20261201/TABLE_D1_ADV356_AS_DELIVERED.md	109	not_accessible	PMC	PMC8855457	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv358_q230p_proteostasis_sci_20261201/RESULT_ADV358_SCI_20261201.md	49	not_retrieved	PMC	PMC13650094	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv359_mdt19_sdr_partners_sci_20261202/CHECKPOINT_SCI_ADV359_20261202_BT.md	9	not_accessible	PMID	19465938	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv359_mdt19_sdr_partners_sci_20261202/RESULT_ADV359_SCI_20261202.md	42	not_retrieved	PMID	19465938	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv359_mdt19_sdr_partners_sci_20261202/RESULT_ADV359_SCI_20261202.md	52	not_retrieved	DOI	10.1038/cdd.2011.188	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv359_mdt19_sdr_partners_sci_20261202/RESULT_ADV359_SCI_20261202.md	84	not_accessible	PMC	PMC3979411	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv359_mdt19_sdr_partners_sci_20261202/RESULT_ADV359_SCI_20261202.md	203	not_accessible	PMID	19465938	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv360_mdt20_glun2b_pv_myelination_sci_20261202/DELEGATE_TABLE_ADV360_AS_DELIVERED.md	149	not_retrieved	PMC	PMC2230772	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv361_pilot_caseb_sci_20261202/RESULT_CASEB_DIS38_SCI_20261202.md	68	not_accessible	PMID	42721537	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv363_q230p_chaperones_sci_20261202/RESULT_ADV363_SCI_20261202.md	161	not_accessible	PMID	21476439	fulltext	7	figure+fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv363_q230p_chaperones_sci_20261202/TABLE_D1_ADV363_AS_DELIVERED.md	15	no_fulltext	PMC	PMC7413859	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv363_q230p_chaperones_sci_20261202/TABLE_D1_ADV363_AS_DELIVERED.md	48	not_accessible	PMID	17935162	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv368_three_computation_steps_sci_20261202/RESULT_ADV368_SCI_20261202.md	8	no_fulltext	PMID	11058590	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv371_reading_batch_sci_20261202/RESULT_ADV371_SCI_20261202.md	9	not_retrieved	PMID	24065886	figure	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv371_reading_batch_sci_20261202/RESULT_ADV371_SCI_20261202.md	50	no_fulltext	PMID	33276084	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv371_reading_batch_sci_20261202/receipts/receipt_24065886.json	10	not_retrieved	PMID	42536722	figure	30	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv375_synthesis_addendum_sci_20261202/ADDENDUM_ADV375_SCI_20261202.md	34	no_fulltext	PMID	11058590	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv378_olig1cre_precedent_sci_20261203/delegate_scan/models.tsv	13	not_retrieved	PMID	33276084	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv380_premortem_sci_20261203/RESULT_ADV380_SCI_20261203.md	98	not_retrieved	PMID	29859120	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv383_perampanel_ampa_oligodendrocyte_sci_20261203/DELEGATE_TABLE_ADV383_AS_DELIVERED.md	70	no_fulltext	PMC	PMC6773002	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv386_perampanel_myelin_reads_design_sci_20261203/DELEGATE_TABLE_ADV386_SEARCH.md	122	no_fulltext	PMC	PMC8221590	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv387_grin2d_pair_sci_20261203/RESULT_ADV387_SCI_20261203.md	12	not_accessible	DOI	10.1093/brain/awag398	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv388_jci_opc_gs_sci_20261203/RESULT_ADV388_SCI_20261203.md	24	not_retrieved	DOI	10.1172/JCI210342`	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv389_spout1_gabrg2_sci_20261203/RESULT_ADV389_SCI_20261203.md	16	not_retrieved	PMID	38731820	data	10	figure+fulltext+supplement	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv389_spout1_gabrg2_sci_20261203/SEARCH_LOG_ADV389.tsv	2	not_retrieved	PMC	PMC13796651	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv389_spout1_gabrg2_sci_20261203/SEARCH_LOG_ADV389.tsv	3	not_retrieved	PMID	38731820	fulltext	10	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv390_pup_cohort_brief_sci_20261203/COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	197	not_accessible	PMID	33914858	supplement	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv390_pup_cohort_brief_sci_20261203/COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL_PARTNER_COPY.md	197	not_accessible	PMID	33914858	supplement	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv401_outcome_decision_map_sci_20261203/CITED_LINES.md	516	no_fulltext	PMID	11058590	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv401_outcome_decision_map_sci_20261203/delegate_blind/INPUT_CITED_LINES.md	474	no_fulltext	PMID	11058590	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv404_map_second_reader_sci_20261203/CITED_LINES_CURRENT.md	516	no_fulltext	PMID	11058590	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv404_map_second_reader_sci_20261203/CITED_LINES_V11.md	558	no_fulltext	PMID	11058590	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv404_map_second_reader_sci_20261203/delegate_blind/INPUT_CITED_LINES.md	516	no_fulltext	PMID	11058590	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv404_map_second_reader_sci_20261203/relocate_output.txt	62	not_retrieved	PMID	29859120	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv406_joint_resource_plan_decision_sheet_sci_20261203/delegate_blind/CITED_LINES_AFTER_REPAIR.md	82	not_accessible	PMID	33914858	supplement	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv406_joint_resource_plan_decision_sheet_sci_20261203/delegate_blind/input/CITED_LINES.md	82	not_accessible	PMID	33914858	supplement	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv414_replacement_time_course_brief_sci_20261204/RESULT_ADV414_SCI_20261204.md	56	not_retrieved	PMC	PMC11489525	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/MAP_ADV427.md	8	not_retrieved	PMC	PMC12208195	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/MAP_ADV427_AS_GIVEN_TO_READER.md	8	not_retrieved	PMC	PMC12208195	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/QUERIES_ADV427.tsv	14	not_retrieved	PMC	PMC12208195	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/RESULT_ADV427_SCI_20261204.md	12	not_retrieved	PMID	40539845	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/SOURCE_LINES_ADV427.md	14	not_retrieved	DOI	10.1242/dmm.052275	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/SOURCE_LINES_ADV427.md	14	not_retrieved	PMC	PMC12208195	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/SOURCE_LINES_ADV427.md	34	not_retrieved	PMC	PMC8175701	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/SOURCE_LINES_ADV427.md	67	not_retrieved	PMC	PMC5648102	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/SOURCE_LINES_ADV427_AS_GIVEN_TO_READER.md	13	not_retrieved	DOI	10.1242/dmm.052275	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/SOURCE_LINES_ADV427_AS_GIVEN_TO_READER.md	13	not_retrieved	PMC	PMC12208195	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/SOURCE_LINES_ADV427_AS_GIVEN_TO_READER.md	31	not_retrieved	PMC	PMC8175701	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv427_zebrafish_wwox_fast_model_map_sci_20261204/SOURCE_LINES_ADV427_AS_GIVEN_TO_READER.md	63	not_retrieved	PMC	PMC5648102	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv429_sterol_reach_rival_sci_20261204/delegate_blind/INPUT_RESULT_AS_READ.md	26	no_fulltext	PMC	PMC2654736	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv432_human_gene_replacement_precedents_sci_20261204/MAP_HUMAN_PRECEDENTS_ADV432.md	23	not_retrieved	PMID	37165777	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv432_human_gene_replacement_precedents_sci_20261204/delegate_blind/INPUT_MAP.md	23	not_retrieved	PMID	37165777	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv432_human_gene_replacement_precedents_sci_20261204/delegate_blind/SOURCE_LINES_ADV432.md	99	not_retrieved	PMID	41314141	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv433_fish_side_arm_discriminating_power_sci_20261204/RESULT_ADV433_SCI_20261204.md	42	no_fulltext	PMC	PMC8221590	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv435_post_onset_arm_route_addendum_sci_20261204/ADDENDUM_A1_TO_REPLACEMENT_EXPRESSION_TIME_COURSE_BRIEF_POST_ONSET_ARM_AND_ROUTE.md	166	not_accessible	PMID	32000863	fulltext	20	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv435_post_onset_arm_route_addendum_sci_20261204/delegate_cold_read/INPUT_2_ADDENDUM.md	160	not_accessible	PMID	32000863	fulltext	20	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv437_abstract_depth_route_sweep_sci_20261204/RESULT_ADV437_SCI_20261204.md	77	no_fulltext	PMID	37564376	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv459_partner_package_self_contained_sci_20261204/partner_package/COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	197	not_accessible	PMID	33914858	supplement	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv465_package_final_assembly_sci_20261204/partner_package_v2/COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	197	not_accessible	PMID	33914858	supplement	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv561_pv_axis_measured_inventory_sci_20261206/RESULT_ADV561_SCI_20261206.md	49	not_retrieved	PMID	30290271	figure	7	fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv562_pv_premises_consumer_sci_20261206/RESULT_ADV562_PV_PREMISES_CONSUMER_SCI_20261206.md	23	not_retrieved	PMID	34766906	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv565_na_blocker_fs_vs_pyr_sci_20261206/RESULT_ADV565_NA_BLOCKER_FS_VS_PYR_SCI_20261206.md	69	not_retrieved	PMC	PMC6608323	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261119/CHECKPOINT_SCI_CONTINUATION_20261119_H.md	21	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261120/CHECKPOINT_SCI_CONTINUATION_20261125_AG.md	27	not_retrieved	DOI	10.1002/ajmg.a.63074	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261120/CHECKPOINT_SCI_CONTINUATION_20261125_AP.md	14	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261126/CHECKPOINT_SCI_CONTINUATION_20261128_BE.md	19	not_retrieved	PMID	37479154	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261126/CHECKPOINT_SCI_CONTINUATION_20261128_BF.md	19	not_retrieved	PMID	37364629	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261126/CHECKPOINT_SCI_CONTINUATION_20261128_BH.md	16	not_retrieved	PMID	40024338	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261126/CHECKPOINT_SCI_CONTINUATION_20261128_BH.md	21	not_retrieved	PMID	37364629	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/claim002_unit_audit_sci_20261119/BRIEF_AS_DISPATCHED.md	9	not_retrieved	PMID	34268881	supplement	74	data+figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/claim002_unit_audit_sci_20261119/BRIEF_AS_DISPATCHED.md	11	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/claim002_unit_audit_sci_20261119/CLAIM002_UNIT_AUDIT_VERDICT_SCI_20261119.md	47	not_retrieved	PMID	42128308	supplement	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/claim021_wording_audit_sci_20261119/BRIEF_AS_DISPATCHED.md	11	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/claim021_wording_audit_sci_20261119/CLAIM021_WORDING_AUDIT_VERDICT_SCI_20261119.md	47	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/claims_n_independence_sci_20261125/PREREG_AMENDMENT_3_ADV261_SCI_20261125.md	6	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/claims_n_independence_sci_20261125/claim_units_increment2.tsv	9	not_retrieved	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/claims_n_independence_sci_20261125/claim_units_increment2.tsv	15	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/claims_n_independence_sci_20261125/claim_units_increment2.tsv	21	not_retrieved	PMID	34214506	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/corroboration_independence_it_20261128/RESULT_CORROBORATION_BATCH_IT44_20261128.md	19	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/corroboration_independence_it_20261128/RESULT_CORROBORATION_BATCH_IT44_20261128.md	50	not_retrieved	PMID	18974271	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/corroboration_independence_sci_20261128/SECOND_READING.md	41	not_retrieved	PMID	19500159	fulltext	5	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_adv_20261116/IDEAS_ORDER_DREAM5_ADV.md	14	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_adv_20261116/OPERATOR_DECISION_PAGE_20261116.md	14	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_attacks_it_20261116/ATTACK_I13_IT.md	11	not_retrieved	GEO	GSE158681	data	11	data+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/I4_METABOLIC_ADENOSINE_DOSSIER.md	36	not_retrieved	GEO	GSE158684	data	33	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/P4_MISSENSE_LITERATURE_TABLE_SCI.md	22	not_retrieved	DOI	10.1038/s41436-018-0339-3	figure	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/P4_MISSENSE_LITERATURE_TABLE_SCI.md	23	not_retrieved	PMID	41265451	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/P4_MISSENSE_LITERATURE_TABLE_SCI.md	27	not_retrieved	DOI	10.3389/fped.2024.1453778	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/P4_MISSENSE_LITERATURE_TABLE_SCI.md	30	not_retrieved	DOI	10.1111/jpc.70401	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/P4_MISSENSE_LITERATURE_TABLE_SCI.md	32	not_retrieved	DOI	10.7759/cureus.25003	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/PREDICTIONS_GSE229210_WNT_FROZEN_BEFORE_TABLE_SCI_20261117.md	5	not_retrieved	GEO	GSE229210	data	3	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/TRANSFER_QUALIFICATION_SCI_20261117.tsv	82	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/TRANSFER_QUALIFICATION_SCI_20261117.tsv	83	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_sci_20261116/TRANSFER_QUALIFICATION_SCI_20261117.tsv	85	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/generative_engine_funding_adv_20261119/it_adv092_20261119/opportunities.tsv	4	not_retrieved	PMID	9698055	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/gsk3_shared_premise_sci_20261120/GSK3_OPC_DIFFERENTIATION_DIRECTION_READING_SCI_20261120.md	22	not_retrieved	PMID	25080600	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/BLIND_PACKET_A_IT25.txt	47	not_retrieved	PMID	37319242	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/BLIND_PACKET_A_IT25.txt	55	not_retrieved	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/BLIND_PACKET_C_IT25.txt	46	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_A_IT25.txt	16	not_retrieved	PMID	39641935	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_A_IT25.txt	17	no_fulltext	PMID	40527948	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_A_IT25.txt	19	not_retrieved	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_A_IT25.txt	22	not_retrieved	PMID	37319242	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_A_IT25.txt	23	not_retrieved	PMID	36779245	supplement	34	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_A_IT25.txt	24	not_retrieved	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_A_IT25.txt	114	not_retrieved	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_A_IT25.txt	135	not_retrieved	PMID	39641935	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it25_queue_20261125/VERIFIER_REPORT_AS_DELIVERED_B_IT25.txt	24	not_retrieved	PMID	34021541	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv016_20261116/pharmacology_dossiers_20261116/sources.tsv	27	not_accessible	DOI	10.1097/01.fjc.0000154374.88283.15	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv053_20261118/COMPARISON_BY_ENDPOINT_ADV053_IT_20261118.md	96	not_retrieved	PMID	36828035	fulltext	35	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv211_20261124/RECEIPT_ADV211_LEHNHOFF_IT_20261124.json	19	not_accessible	DOI	10.1016/j.neuropharm.2018.10.004	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv215_20261124/TRIAGE_ADV215_IT_20261124.tsv	8	not_retrieved	PMC	PMC13746421	fulltext	1	supplement	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv218_20261124/PREREG_ADV218_IT_20261124.md	11	not_accessible	PMID	36621327	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv218_20261124/RECEIPT_ADV218_25051421_IT_20261124.json	21	not_retrieved	GEO	GSE51481	supplement	2	data+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv218_20261124/RESULT_ADV218_IT_20261124.md	54	not_retrieved	GEO	GSE51481	data	2	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv257_20261125/RESULT_ADV257_IT_20261125.md	9	not_accessible	PMID	25421123	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv273_20261125/RESULT_ADV273_IT_20261125.md	20	not_retrieved	PMID	28001369	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv273_20261125/search_log.tsv	5	not_retrieved	PMID	18460020	supplement	27	figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv279_verify_20261125/BLIND_STATEMENTS_VPA_IT_20261125.md	18	not_retrieved	PMID	18460020	supplement	27	figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv279_verify_20261125/BLIND_STATEMENTS_VPA_IT_20261125.md	19	not_retrieved	PMID	18460020	figure	27	figure+fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_batch1_verify_20261125/VERIFIER_REPORT_AS_DELIVERED_BATCH1_IT_20261125.md	47	not_retrieved	PMID	26857392	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_batch2_verify_20261125/VERIFIER_REPORT_AS_DELIVERED_BATCH2C_IT_20261125.md	93	not_retrieved	PMID	36498839	figure	42	data+figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_batch2_verify_20261125/statements_batch2c.tsv	3	not_retrieved	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_batch2_verify_20261125/statements_batch2c.tsv	6	not_retrieved	PMID	42422765	supplement	48	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_batch2_verify_20261125/statements_batch2e.tsv	7	not_retrieved	PMID	28151481	figure	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_claim022_20261207/LEAD_VALDUGA_25716914_IT_20261207.md	3	no_fulltext	PMID	25716914	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_dataset_search_20261117/WWOX_NEURAL_DATASET_SEARCH_IT_20261117.md	17	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_extractor_20261116/RELEASE.md	12	not_retrieved	PMID	40126049	supplement	4	fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_extractor_20261116/RELEASE.md	12	no_fulltext	PMID	38407561	supplement	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_hdac_second_platform_20261125/PREREG_HDAC_SECOND_PLATFORM_IT_20261125.md	5	not_retrieved	PMID	28001369	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_hdac_second_platform_20261125/RESULT_HDAC_SECOND_PLATFORM_IT_20261125.md	24	not_retrieved	PMID	28001369	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_ketamine_20261117/KETAMINE_STATEMENT_FOR_OPERATOR_IT_20261117.md	3	not_retrieved	PMID	40186980	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_ketamine_lanes_20261117/p1_memantine/SOURCES.tsv	15	no_fulltext	PMID	34074563	fulltext	5	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_ketamine_lanes_20261117/p2_ketamine_series/SOURCES.tsv	18	not_retrieved	PMID	38881333	fulltext	4	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_ketamine_lanes_20261117/p4_harms/HARMS_TABLE.tsv	39	not_accessible	PMID	42997969	fulltext	2	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_leap_judge_20261116/judge_table_run2.tsv	5	not_retrieved	GEO	GSE150123	data	68	data+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_map_negatives_residual_20261125/RESULT_MAP_NEGATIVES_RESIDUAL_IT_20261125.md	13	not_retrieved	PMID	36278433	fulltext	27	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_q02_origin_20261117/human_access.tsv	2	not_retrieved	DOI	10.1111/j.1601-183x.2009.00502.x	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_q02_origin_20261117/human_access.tsv	4	not_retrieved	DOI	10.1101/2024.12.22.630016	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_rp008_lens_selection_20261117/RP008_LENS_SELECTION_IT_20261117.md	3	no_fulltext	PMID	42397075	fulltext	45	data+figure+fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/ketamine_deep_adv_20261117/verify_it_lanes_20261117/VERIFY_PACKAGE_IT_C.md	34	not_accessible	DOI	10.1002/epd2.70451	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/ketamine_deep_adv_20261117/verify_it_lanes_20261117/VERIFY_RESULT_IT_A.md	8	not_retrieved	PMID	36256600	fulltext	6	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/materials_test2_sci_20261119/inputs_arm_M/needs_two_entries_verbatim.json	395	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/mdt_five_case_arms_sci_20261129/lithium/Aprime_producer_dossier.md	108	no_fulltext	PMID	29102713	fulltext	2	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/mdt_five_case_arms_sci_20261129/lithium/Aprime_verifier_table.md	5	not_retrieved	PMC	PMC8095719	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/mdt_five_case_arms_sci_20261129/nicotinamide_riboside/Aprime_verifier_table.md	32	not_retrieved	PMID	33248200	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/mdt_five_case_arms_sci_20261129/nicotinamide_riboside/Aprime_verifier_table.md	52	not_retrieved	DOI	10.2903/j.efsa.2019.5775	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/mdt_five_case_arms_sci_20261129/oxcarbazepine/Aprime_producer_dossier.md	62	not_accessible	PMID	35715422	fulltext	4	figure+fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/mdt_five_case_arms_sci_20261129/perampanel/B_producer_dossier.md	141	not_retrieved	DOI	10.1002/acn3.51030	figure	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/r1_conduction_endpoint_sci_20261119/R1_EXTRACTION_REPORT_AS_DELIVERED.md	9	not_retrieved	PMID	34747138	figure	20	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/r1_conduction_endpoint_sci_20261119/R1_EXTRACTION_REPORT_AS_DELIVERED.md	11	no_fulltext	PMID	19500159	fulltext	5	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/regional_reach_neonatal_aav9_sci_20261121/BLIND_VERIFIER_REPORT_REGIONAL_REACH_SCI_20261121.md	13	no_fulltext	PMC	PMC11489525	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/route2_baricitinib_arms_sci_20261128/PREREG_ROUTE2_SCI_20261128.md	8	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/route2_baricitinib_arms_sci_20261128/RESULT_ROUTE2_SCI_20261128.md	23	not_retrieved	PMID	17803050	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/sci_adv027_map_reconciliation_20261117/MAP_RECONCILIATION_82_SCI_20261117.tsv	72	not_accessible	PMID	41701551	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/ttype_compound_comparison_sci_20261120/TTYPE_COMPOUND_COMPARISON_BATCH11_SCI_20261120.md	21	not_retrieved	PMID	20682849	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/wo23_wo12_adv112_sci_20261120/ADV112_WO23_WO12_SCI_20261120.md	37	not_retrieved	PMID	7901753	fulltext	3	fulltext	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/discovery_reads_adv607_20261209_sci/RESULT.md	31	not_retrieved	PMID	26523646	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ganaxolone_inputs_eeg_adv613_20261209_sci/RESULT.md	96	not_retrieved	PMID	42422765	fulltext	48	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/mdt_41_44_ganaxolone_adv612_20261209_sci/RESULT.md	65	not_retrieved	PMID	11104502	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/mdt_41_44_ganaxolone_adv612_20261209_sci/RESULT.md	183	not_retrieved	PMID	37950390	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md	121	not_retrieved	GEO	GSE292221	data	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md	319	not_accessible	PMID	42309338	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md	517	not_retrieved	PMID	604418	figure	0		0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md	523	not_retrieved	AE	E-MTAB-14792	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md	544	not_retrieved	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/ampa_comparison_it41_20261109/verify/audit.md	151	no_fulltext	PMC	PMC11563869	supplement	0		0
+disease-models/wwox/research/drug_repurposing/axis_it10_p22_20261031/README.md	73	not_retrieved	PMID	33914858	fulltext	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/batch_it28_p3_hdac5_20261105/A_edge_origin/README.md	5	no_fulltext	PMID	22991226	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_it28_p3_hdac5_20261105/A_edge_origin/receipts/FTR-20261105-22991226-04.json	32	not_retrieved	PMID	22991226	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_it28_p3_hdac5_20261105/C_pharmacology/hdac5_pharmacology_it28p3c.tsv	13	not_accessible	PMID	25637120	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_it28_p4_isr_role_20261105/A_glia_myelin/README.md	5	not_accessible	PMID	17273557	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a1_wwox_reports/README.md	230	not_accessible	PMID	42721537	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/README.md	155	not_accessible	PMID	31418851	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	2	not_accessible	PMID	15541450	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	3	not_accessible	PMID	16239177	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	4	not_accessible	PMID	16239177	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	8	not_accessible	PMID	27838190	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	9	not_accessible	PMID	30236380	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	10	not_accessible	PMID	30236380	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	11	not_accessible	PMID	30236380	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	24	not_accessible	PMID	17201726	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	31	not_accessible	PMID	19369101	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	43	not_accessible	PMID	37099824	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/evidence_a2.tsv	44	not_accessible	PMID	25880994	data	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/module_inputs.md	58	not_accessible	PMID	31418851	data	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/receipts/FTR-20261105-15541450-22.json	32	not_accessible	PMID	15541450	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/receipts/FTR-20261105-16239177-22.json	34	not_accessible	PMID	16239177	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/receipts/FTR-20261105-17201726-22.json	32	not_accessible	PMID	17201726	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/receipts/FTR-20261105-19369101-22.json	32	not_accessible	PMID	19369101	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/receipts/FTR-20261105-25880994-22.json	32	not_accessible	PMID	25880994	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/receipts/FTR-20261105-27838190-22.json	33	not_accessible	PMID	27838190	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/receipts/FTR-20261105-30236380-22.json	35	not_accessible	PMID	30236380	fulltext	2	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/a2_baseline/receipts/FTR-20261105-37099824-22.json	32	not_accessible	PMID	37099824	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/b1_whitematter/evidence_b1.tsv	35	not_retrieved	PMID	34617595	supplement	1	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/b1_whitematter/queries.tsv	22	not_accessible	PMID	42470358	fulltext	2	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/map/open_questions_map.tsv	34	not_retrieved	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/map/open_questions_map.tsv	45	not_retrieved	PMID	36257459	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/map/open_questions_map.tsv	155	no_fulltext	DOI	10.1101/2025.11.03.686297:	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/map/open_questions_map.tsv	169	not_accessible	PMID	41701551	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/map/open_questions_map.tsv	214	not_retrieved	PMID	17018285	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/audit_R1/audit_R1.tsv	43	no_fulltext	PMID	18389497	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/audit_R1/audit_R1.tsv	44	no_fulltext	PMID	18389497	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/audit_R1/audit_R1.tsv	45	no_fulltext	PMID	18389497	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/audit_R1/audit_R1.tsv	46	no_fulltext	PMID	18389497	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/audit_R1/audit_R1.tsv	47	no_fulltext	PMID	18389497	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/audit_R1/audit_R1.tsv	49	no_fulltext	PMID	18495876	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/audit_R2b/audit_R2b.tsv	19	not_retrieved	PMC	PMC5837386	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/audit_R2b/audit_R2b.tsv	20	not_retrieved	PMC	PMC5837386	figure	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/review_B/review_B.md	57	not_accessible	PMID	39008349	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/review_B/review_B.tsv	8	not_retrieved	PMID	42470358	supplement	2	fulltext+other	0
+disease-models/wwox/research/drug_repurposing/cards/B01_amlexanox.card.json	192	not_retrieved	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/cards/B01_amlexanox.packet.json	130	not_retrieved	PMID	40875931	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/cards/E02_ldh_inhibition.card.json	339	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/cards/E02_ldh_inhibition.card.json	445	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/cards/E02_ldh_inhibition.packet.json	226	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/cards/E02_ldh_inhibition.packet.json	332	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/cards/E03_pdk_inhibition_dca.card.json	240	not_accessible	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/cards/E03_pdk_inhibition_dca.packet.json	189	not_accessible	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/cards/F04_nmdar_intervention_class.card.json	324	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/cards/F04_nmdar_intervention_class.packet.json	196	not_retrieved	PMID	40994429	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/cards/H02_gabaat_inactivator_myelin_exposure.card.json	474	not_retrieved	PMID	19054414	figure	1	other	0
+disease-models/wwox/research/drug_repurposing/cards/H02_gabaat_inactivator_myelin_exposure.packet.json	171	not_retrieved	PMID	19054414	figure	1	other	0
+disease-models/wwox/research/drug_repurposing/cards/M01_neurogenic_output_myc_window.card.json	605	not_accessible	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/cards/M01_neurogenic_output_myc_window.packet.json	498	not_accessible	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/closed_loop_it5_p9_20261029/README.md	60	not_accessible	PMID	29913407	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/complex_i_ldh_pdh_it3_20261027.md	11	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/context_differences_it7_p4_20261029/README.md	99	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/context_it30_20261105/VERIFY_DELTAS_R.md	5	not_accessible	PMC	PMC3536818	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/context_it30_20261105/VERIFY_DELTAS_R.md	92	no_fulltext	PMC	PMC3536818	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/continuous_compounds/levocarnitine/reviewed_delta_20261205.md	14	no_fulltext	DOI	10.1128/MCB.00037-20	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/continuous_compounds/nalfurafine/pretest.md	11	no_fulltext	DOI	10.1002/glia.24583	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/continuous_compounds/relutrigine/state_selectivity_and_disposition_20261127.md	17	not_accessible	DOI	10.1111/epi.17149	supplement	0		0
+disease-models/wwox/research/drug_repurposing/continuous_compounds/roflumilast/pretest.md	11	no_fulltext	DOI	10.1007/s11307-018-1168-0	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/continuous_compounds/rufinamide/transfer.md	5	not_accessible	PMC	PMC10529833	supplement	0		0
+disease-models/wwox/research/drug_repurposing/continuous_compounds/sodium_benzoate/central_exposure_and_disposition_20261126.md	19	not_accessible	DOI	10.1248/jhs.45.391	supplement	0		0
+disease-models/wwox/research/drug_repurposing/continuous_compounds/tudca/exposure_and_disposition_20261126.md	29	not_accessible	PMID	12183720	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/cycle_it29_p10_20261105/p10_G/receipts/FTR-20261105-29472387-08.json	36	not_retrieved	PMC	PMC5881490	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/diagnosis_it22_p6_20261103/reverse/README.md	7	no_fulltext	DOI	10.1016/j.jaad.2018.10.037	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/functional_it13_p3a_20261031/README.md	133	not_retrieved	PMID	34634460	fulltext	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/functional_it13_p3a_20261031/datasets_q4.tsv	6	not_accessible	AE	E-MTAB-14792	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/gabaa_subtype_adv004_20261114/verify/queries_verifier.tsv	14	not_accessible	PMC	PMC3656601	figure	0		0
+disease-models/wwox/research/drug_repurposing/gabaa_subtype_adv004_20261114/verify/receipts/FTR-20261114-21237147-60.json	33	not_retrieved	PMC	PMC3656601	figure	0		0
+disease-models/wwox/research/drug_repurposing/generation_it22_p1_20261103/p3_B_cellpop/proposed_seed_rows.tsv	8	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/generation_it22_p1_20261103/p3_D_sweep/README.md	17	not_accessible	PMID	25012504	supplement	7	figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261120_2.md	37	not_retrieved	PMID	22315091	figure	0		0
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261121_4.md	15	not_retrieved	PMID	17018285	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261125_13.md	9	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261125_8.md	40	not_retrieved	PMID	28151481	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261128_11.md	9	not_accessible	PMID	31829254	data	22	figure+fulltext+supplement	0
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261128_13.md	12	not_retrieved	PMID	19500159	fulltext	5	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261128_14.md	7	not_retrieved	PMID	22193544	figure	19	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261128_16.md	22	not_retrieved	PMC	PMC8649866	supplement	4	fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261128_9.md	16	not_retrieved	PMID	34747138	supplement	20	figure+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/generation_it9_p1_20261030/CORRECTION_NOTE_IT11_20261031.md	5	not_accessible	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/glia_maturation_it14_p4_20261101/candidates_it14_p4.tsv	3	not_retrieved	PMID	24107995	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/gse156243/lincs_it3_local_level5_20261027.md	83	not_retrieved	GEO	GSE70138	data	4	data	1
+disease-models/wwox/research/drug_repurposing/gse156243/lincs_iteration2_interpretation_20261027.md	106	not_retrieved	GEO	GSE92742	data	21	data+other	1
+disease-models/wwox/research/drug_repurposing/hif_it10_p21_20261031/alternatives_it10_p21.tsv	5	not_retrieved	PMID	36655171	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/hif_it10_p21_20261031/alternatives_it10_p21.tsv	8	not_retrieved	PMID	26500770	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/hif_it10_p21_20261031/alternatives_it10_p21.tsv	10	not_retrieved	PMID	31727677	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/ih_rin_juvenile_l23_it_20261121/output/candidates.tsv	9	not_accessible	PMID	27464853	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/ih_rin_juvenile_l23_it_20261121/output/candidates.tsv	13	not_accessible	PMID	22748148	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/ih_rin_juvenile_l23_it_20261121/output/candidates.tsv	14	not_accessible	PMID	27464853	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/ih_rin_juvenile_l23_it_20261121/output/candidates.tsv	15	not_accessible	PMID	18775844	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/isrib_discrim_20261108/output/queries.tsv	7	no_fulltext	PMC	PMC2258763	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/it44_k2p_primary_it55_20261115/README.md	11	not_accessible	PMID	16075240	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/it44_k2p_primary_it55_20261115/README.md	53	not_accessible	PMC	PMC1170177	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/it45_ph_series_it55_20261115/README.md	65	not_accessible	PMC	PMC6725198	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/it48q01_forward_citations_it_20261121/output/SEARCH_RECORD.md	58	not_accessible	PMID	9209118	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/join/cards.json	15555	not_accessible	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/join/cards.json	58429	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/join/cards.json	58823	not_accessible	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/kir2_drugname_sci49_20261112/output/compounds.tsv	14	not_retrieved	DOI	10.1093/cvr/cvt103	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_b.md	94	not_accessible	PMID	31539780	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_b.md	105	not_accessible	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_b.md	195	no_fulltext	PMID	34831305	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_c.md	10	not_retrieved	MTBLS	MTBLS12344	supplement	10	data+other	0
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_c.md	83	not_retrieved	DOI	10.1016/j.ymgme.2013.03.019	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/licence_corrections_it8_20261029.md	51	no_fulltext	PMID	17803050	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/lucas_clarke_followup_20261026/README.md	12	not_accessible	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/drug_repurposing/lucas_clarke_followup_20261026/compounds_and_sources.md	35	not_retrieved	PMID	42153306	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/lucas_clarke_followup_20261026/mtbls12344.md	23	not_retrieved	AE	E-MTAB-14949	data	2	other	0
+disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/RESULT_ADV346_HE_20261129.md	10	not_retrieved	PMID	9698055	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/membrane_hypotheses_20261108/output/queries.tsv	13	no_fulltext	PMC	PMC6762632	data	0		0
+disease-models/wwox/research/drug_repurposing/myelin_phenotype_first_sci50_20261113/verify/verdicts.tsv	29	no_fulltext	PMID	33914858	fulltext	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/myelin_phenotype_first_sci50_20261113/verify/verdicts.tsv	30	no_fulltext	PMID	33914858	fulltext	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/myelin_phenotype_first_sci50_20261113/verify/verdicts.tsv	31	no_fulltext	PMID	33914858	fulltext	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/myelin_phenotype_first_sci50_20261113/verify/verdicts.tsv	32	no_fulltext	PMID	33914858	fulltext	20	data+fulltext+other+supplement	1
+disease-models/wwox/research/drug_repurposing/myelin_premises_20261108/output/feasibility.tsv	2	not_retrieved	GEO	GSE158682	fulltext	9	data+other+supplement	0
+disease-models/wwox/research/drug_repurposing/myelin_premises_20261108/verify/items.md	190	not_retrieved	GEO	GSE158682	fulltext	9	data+other+supplement	0
+disease-models/wwox/research/drug_repurposing/nb1_myc_20261107/output/receipts/FTR-20261107-19959663-60.json	33	not_retrieved	PMID	19959663	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/nb1_myc_20261107/output/receipts/FTR-20261107-30622118-60.json	33	no_fulltext	PMID	30622118	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/nb1_myc_20261107/verify/audit_nb1.md	6	not_retrieved	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	1723	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	2272	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	2596	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	2934	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	3683	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	3833	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	4952	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	5314	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	5869	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/needs/needs.json	6299	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/network_comparison_it7_p3_20261029/PRE_REGISTRATION.md	53	not_retrieved	GEO	GSE70138	data	4	data	1
+disease-models/wwox/research/drug_repurposing/network_comparison_it7_p3_20261029/inputs/systems.tsv	15	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/nmda_asic_ph_sci45_20261111/output/native_evidence.tsv	12	no_fulltext	PMID	1692970	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/nmda_composition_discrim_20261109/output/decisive.tsv	9	not_accessible	DOI	10.7554/eLife.40316	figure	0		0
+disease-models/wwox/research/drug_repurposing/np4g2_retrieval_it_20261120/RESULT_NP4G2_RETRIEVAL_IT_20261120.md	16	not_retrieved	PMID	15026124	data	0		0
+disease-models/wwox/research/drug_repurposing/nrf2_inv08_20261107/output/receipts/FTR-20261107-39894307-98.json	32	no_fulltext	PMID	39894307	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/nrf2_inv08_20261107/verify/audit_r.md	6	not_retrieved	PMC	PMC3422007	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/nrf2_it11_p23_20261031/premises_verified.tsv	17	not_accessible	PMC	PMC4855599	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv03_04_ttype/decisive.tsv	14	not_accessible	PMID	30356099	fulltext	13	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv03_04_ttype/reconcile.tsv	11	not_accessible	PMID	30356099	fulltext	13	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv05_nmda/extraction.tsv	32	not_accessible	PMID	15717010	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv05_nmda/queries.tsv	9	no_fulltext	PMC	PMC12677382	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv05_nmda/reconcile.tsv	11	not_accessible	PMID	40994429	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv05_nmda/reconcile.tsv	25	not_accessible	PMID	20720132	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv08_nrf2/verify/audit.md	15	not_accessible	PMC	PMC5290975	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv09_gsk3/queries.tsv	4	no_fulltext	PMID	25345501	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/p1_reconcile_it36_20261108/output/map.tsv	5	not_retrieved	PMID	41489546	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/pdh_pdk_sci44_20261110/output/receipts/FTR-20261110-26523646-96.json	34	not_retrieved	PMC	PMC7116867	supplement	0		0
+disease-models/wwox/research/drug_repurposing/ph_k2p_sci45_20261111/output/figure_notes.tsv	13	not_accessible	PMID	17541788	figure	0		0
+disease-models/wwox/research/drug_repurposing/pharmacological_qualification_it8_p3_20261029/README.md	71	no_fulltext	PMID	25449033	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/priority_review_it6_20261029.md	131	not_retrieved	GEO	GSE126075	data	9	data+other	1
+disease-models/wwox/research/drug_repurposing/qualification_it22_p6_20261103/tr_agonists/README.md	141	not_retrieved	PMID	11412031	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/qualification_it9_p4b_c_20261030/candidates/P3-10_harmine.md	8	not_retrieved	PMID	39742937	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/qualification_it9_p4b_c_20261030/candidates/P3-11_pomalidomide.md	8	not_retrieved	PMID	30262659	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/qualification_it9_p4b_c_20261030/candidates/P3-13_pinometostat.md	7	not_retrieved	PMID	29724899	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/qualification_it9_p4b_c_20261030/candidates/P3-20_AT9283_artefact_control.md	7	not_retrieved	PMID	28177130	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/qualification_it9_p4c_d_20261030/candidates/P4CD-01_apabetalone.md	17	not_retrieved	PMC	PMC9124358	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/question_it11_p22_20261031/M01_neurogenic_output_myc_window.packet.json	196	not_accessible	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/question_it11_p22_20261031/M01_neurogenic_output_myc_window.packet.json	496	not_accessible	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/drug_repurposing/reconciliation_20261020.md	209	not_retrieved	GEO	GSE156243	supplement	18	data+other	0
+disease-models/wwox/research/drug_repurposing/rescue_window_it6_20261029.md	253	not_retrieved	PMID	19936220	fulltext	2	fulltext	1
+disease-models/wwox/research/drug_repurposing/research_portfolio.tsv	13	not_retrieved	GEO	GSE292221	data	0		0
+disease-models/wwox/research/drug_repurposing/research_portfolio.tsv	25	not_retrieved	PMID	24065886	figure	0		0
+disease-models/wwox/research/drug_repurposing/research_portfolio.tsv	40	not_retrieved	GEO	GSE292221	data	0		0
+disease-models/wwox/research/drug_repurposing/research_portfolio.tsv	44	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/research_portfolio.tsv	52	not_retrieved	PMID	18974271	fulltext	1	fulltext	1
+disease-models/wwox/research/drug_repurposing/ro25_6981_sci44_20261110/output/decisive.tsv	13	not_accessible	DOI	10.1152/jn.01069.2009	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/roadmap_v4_r14_20261020.md	619	not_retrieved	DOI	10.3390/brainsci16030323	data	0		0
+disease-models/wwox/research/drug_repurposing/sada_ldh_precedent_p2a_20261026.md	12	not_retrieved	PMID	25792327	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/sada_ldh_precedent_p2a_20261026.md	136	no_fulltext	PMID	39769031	supplement	13	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/scout_it7_20261029.md	61	not_accessible	DOI	10.1021/acs.jcim.6c01275	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/scout_log_r20_20261020.md	200	no_fulltext	DOI	10.5281/zenodo.18372315.	data	0		0
+disease-models/wwox/research/drug_repurposing/signature_it23_20261103/assets.tsv	4	not_retrieved	GEO	GSE92742	data	21	data+other	1
+disease-models/wwox/research/drug_repurposing/source_check_it24_p1_20261104/README.md	42	not_accessible	PMID	12730675	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it24_p1_20261104/README.md	44	not_accessible	PMID	17868033	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it25_a2_20261104/receipts/FTR-20261104-14617782-02.json	32	not_retrieved	PMID	14617782	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it25_a2_20261104/receipts/FTR-20261104-18000394-02.json	32	not_retrieved	PMID	18000394	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it25_a2_20261104/receipts/FTR-20261104-20571069-02.json	32	not_retrieved	PMID	20571069	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it25_a2_20261104/receipts/FTR-20261104-22369928-02.json	32	not_retrieved	PMID	22369928	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it26_20261104/README.md	49	not_accessible	PMID	27644332	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it26_20261104/receipts/FTR-20261104-22369928-03.json	32	not_retrieved	PMID	22369928	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it26_20261104/receipts/FTR-20261104-24166903-03.json	32	not_retrieved	PMID	24166903	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it26_20261104/receipts/FTR-20261104-24446259-03.json	32	not_retrieved	PMID	24446259	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it26_20261104/receipts/FTR-20261104-25193991-03.json	32	not_retrieved	PMID	25193991	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it26_20261104/receipts/FTR-20261104-25637314-03.json	32	not_retrieved	PMID	25637314	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it26_20261104/receipts/FTR-20261104-27903677-03.json	32	not_retrieved	PMID	27903677	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/source_check_it26_20261104/receipts/FTR-20261104-28645941-03.json	32	not_retrieved	PMID	28645941	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/staleness_presidio006_it55_20261115/staleness.tsv	29	not_accessible	PMID	41701551	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/subnetwork_it7_p1_20261029/README.md	35	not_retrieved	GEO	GSE158681	data	11	data+other+supplement	1
+disease-models/wwox/research/drug_repurposing/subnetwork_it7_p1_20261029/README.md	40	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/subnetwork_it7_p1_20261029/systems.tsv	15	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/target_first_it15_qb_gsk3_20261101/README.md	34	no_fulltext	PMID	22102280	data	1	other	0
+disease-models/wwox/research/drug_repurposing/target_first_it15_qb_gsk3_20261101/identity_qb.tsv	7	not_retrieved	PMID	29846250	data	0		0
+disease-models/wwox/research/drug_repurposing/target_first_it15_qb_gsk3_20261101/perimeter_log.tsv	255	no_fulltext	PMID	22102280	fulltext	1	other	0
+disease-models/wwox/research/drug_repurposing/ttype_20261107/output/README.md	11	not_retrieved	PMID	41489546	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/ttype_20261107/output/probes.tsv	4	not_retrieved	PMID	41489546	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/ttype_20261107/output/probes.tsv	5	not_retrieved	PMID	38605177	supplement	1	fulltext	0
+disease-models/wwox/research/drug_repurposing/ttype_20261107/output/queries.tsv	10	no_fulltext	DOI	10.1016/j.nbd.2026.107482	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/verify_it15_qa_20261101/verdicts_qa.tsv	10	not_accessible	PMID	21722211	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/verify_it15_qb_20261101/README.md	43	not_retrieved	PMID	37316860	fulltext	0		0
+disease-models/wwox/research/drug_repurposing/wo11_mierau_it55_20261115/README.md	25	not_accessible	PMC	PMC524435	fulltext	4	fulltext+other	1
+disease-models/wwox/research/drug_repurposing/wwox_data_census_it6_20261029.md	90	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/drug_repurposing/wwox_data_it24_p4_20261104/opportunities.tsv	12	not_retrieved	PMID	21075834	fulltext	9	figure+fulltext+supplement	1
+disease-models/wwox/research/drug_repurposing/wwox_marginal_value_it8_p4_20261029/README.md	87	not_accessible	AE	E-MTAB-14792	data	1	other	0
+disease-models/wwox/research/full_text_queue_current.md	2480	not_retrieved	PMC	PMC8350905	fulltext	4	fulltext+supplement	1
+disease-models/wwox/research/full_text_queue_current.md	3732	not_retrieved	PMC	PMC5386674	fulltext	1	supplement	0
+disease-models/wwox/research/full_text_queue_current.md	6525	not_retrieved	PMC	PMC2077812	fulltext	0		0
+disease-models/wwox/research/full_text_queue_current.md	8328	not_retrieved	PMID	41404412	fulltext	11	figure+fulltext+supplement	1
+disease-models/wwox/research/fulltext_dossiers/PMID27551470.md	115	not_retrieved	PMID	18000379	fulltext	0		0
+disease-models/wwox/research/fulltext_dossiers/PMID30370248.md	175	not_accessible	PMID	24369382	fulltext	27	figure+fulltext+other+supplement	1
+disease-models/wwox/research/fulltext_dossiers/PMID31618474.md	8	not_retrieved	PMID	32176372	fulltext	0		0
+disease-models/wwox/research/fulltext_dossiers/PMID33916893.md	261	not_accessible	PMID	29808465	fulltext	6	figure+fulltext+other	1
+disease-models/wwox/research/fulltext_dossiers/PMID35339181.md	4	not_retrieved	PMID	35339181	supplement	9	figure+fulltext+other+supplement	1
+disease-models/wwox/research/fulltext_dossiers/PMID42260675.md	4	not_retrieved	PMID	42260675	supplement	9	figure+fulltext+supplement	1
+disease-models/wwox/research/fulltext_dossiers/PMID42909904.md	29	not_retrieved	MTBLS	MTBLS12344	data	10	data+other	1
+disease-models/wwox/research/intake_wave_20261004w11_A.md	49	not_accessible	PMID	10786676	fulltext	0		0
+disease-models/wwox/research/intake_wave_20261004w11_A.md	110	not_accessible	PMID	10786676	fulltext	0		0
+disease-models/wwox/research/intake_wave_20261004w11_B.md	16	not_accessible	PMID	39101447	fulltext	9	figure+fulltext	1
+disease-models/wwox/research/intake_wave_20261004w11_C.md	32	not_retrieved	PMID	42436860	data	3	figure+fulltext	0
+disease-models/wwox/research/intake_wave_20261004w11_C.md	45	not_retrieved	PMID	42538560	supplement	3	figure+fulltext	0
+disease-models/wwox/research/intake_wave_20261004w13_A.md	155	not_retrieved	PMID	17679088	supplement	10	figure+fulltext+supplement	1
+disease-models/wwox/research/intake_wave_20261004w13_C.md	144	not_accessible	PMID	28001369	fulltext	0		0
+disease-models/wwox/research/intake_wave_20261004w7_C1.md	53	not_retrieved	PMID	42170349	fulltext	2	figure+fulltext	1
+disease-models/wwox/research/intake_wave_20261004w9_B.md	20	not_accessible	PMID	28001369	supplement	0		0
+disease-models/wwox/research/lead_staging/plan/lead_dream2_myc.json	9	not_retrieved	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/lead_staging/scientist-c/lead_r03_experiment.json	6	no_fulltext	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/locator_audits/2026-10-27_hypcurrent_independent_verification.md	7	not_accessible	PMID	25012504	fulltext	7	figure+fulltext+other	1
+disease-models/wwox/research/locator_audits/2026-10-29_it7_p1_verifier.md	89	not_retrieved	GEO	GSE215425	data	10	data+other	1
+disease-models/wwox/research/locator_audits/2026-11-19_claim002_wording_it59/BRIEF_2_AS_DISPATCHED.md	7	not_retrieved	PMID	34268881	supplement	74	data+figure+fulltext+other+supplement	1
+disease-models/wwox/research/locator_audits/2026-11-19_claim002_wording_it59/BRIEF_AS_DISPATCHED.md	7	not_retrieved	PMID	34268881	supplement	74	data+figure+fulltext+other+supplement	1
+disease-models/wwox/research/locator_audits/2026-11-19_claim021_wording_it59/BRIEF_2_AS_DISPATCHED.md	7	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/locator_audits/2026-11-19_claim021_wording_it59/BRIEF_AS_DISPATCHED.md	7	not_retrieved	PMID	34634460	supplement	24	figure+fulltext+other+supplement	1
+disease-models/wwox/research/metabolic_batch_selection_20261019.md	159	not_accessible	PMID	39894307	fulltext	0		0
+disease-models/wwox/research/module_batch_selection_scientist-c_20261023.md	135	not_retrieved	PMID	34268881	supplement	74	data+figure+fulltext+other+supplement	1
+disease-models/wwox/research/operator_pdf_wishlist_20261021.md	26	not_accessible	DOI	10.1111/j.1471-4159.2010.06581.x	fulltext	0		0
+disease-models/wwox/research/page_adjudications/locator_audit_R3_repairs_R3b_20261022.md	201	not_retrieved	PMID	28434841	supplement	1	fulltext	0
+disease-models/wwox/research/page_adjudications/locator_audit_R3_repairs_R3b_20261022.md	205	not_retrieved	PMID	28434841	supplement	1	fulltext	0
+disease-models/wwox/research/receipt_staging/adv004/FTR-20261114-21237147-60.json	33	not_retrieved	PMC	PMC3656601	figure	0		0
+disease-models/wwox/research/receipt_staging/inv08/FTR-20261107-39894307-98.json	32	no_fulltext	PMID	39894307	fulltext	0		0
+disease-models/wwox/research/receipt_staging/nb1sci/FTR-20261107-19959663-60.json	33	not_retrieved	PMID	19959663	fulltext	0		0
+disease-models/wwox/research/receipt_staging/nb1sci/FTR-20261107-30622118-60.json	33	no_fulltext	PMID	30622118	fulltext	0		0
+disease-models/wwox/research/receipt_staging/sci44/FTR-20261110-26523646-96.json	34	not_retrieved	PMC	PMC7116867	supplement	0		0
+disease-models/wwox/research/receipt_staging/scibatch/FTR-20261105-15541450-22.json	32	not_accessible	PMID	15541450	fulltext	2	other	0
+disease-models/wwox/research/receipt_staging/scibatch/FTR-20261105-16239177-22.json	34	not_accessible	PMID	16239177	fulltext	1	other	0
+disease-models/wwox/research/receipt_staging/scibatch/FTR-20261105-17201726-22.json	32	not_accessible	PMID	17201726	fulltext	0		0
+disease-models/wwox/research/receipt_staging/scibatch/FTR-20261105-19369101-22.json	32	not_accessible	PMID	19369101	fulltext	0		0
+disease-models/wwox/research/receipt_staging/scibatch/FTR-20261105-25880994-22.json	32	not_accessible	PMID	25880994	fulltext	0		0
+disease-models/wwox/research/receipt_staging/scibatch/FTR-20261105-27838190-22.json	33	not_accessible	PMID	27838190	fulltext	2	other	0
+disease-models/wwox/research/receipt_staging/scibatch/FTR-20261105-30236380-22.json	35	not_accessible	PMID	30236380	fulltext	2	other	0
+disease-models/wwox/research/receipt_staging/scibatch/FTR-20261105-37099824-22.json	32	not_accessible	PMID	37099824	fulltext	0		0
+disease-models/wwox/research/receipt_staging/scientist-c/FTR-20261028-31543760-06.json	11	not_retrieved	GEO	GSE126075	data	9	data+other	1
+disease-models/wwox/research/receipt_staging/scientist-d/FTR-20261019-25686832-01.json	10	not_retrieved	PMC	PMC4414150	supplement	1	supplement	1
+disease-models/wwox/research/repurposing_10h_scientist-b_20261021.md	263	not_accessible	PMC	PMC7163953	fulltext	0		0
+disease-models/wwox/research/repurposing_early_benefit_20261020_scientist-b.md	128	not_accessible	DOI	10.1002/ajmg.a.63074	figure	0		0
+disease-models/wwox/research/session_evaluations/2026-09-28_BATCH_20260928_003_mirror_review.md	151	not_retrieved	PMID	19936220	fulltext	2	fulltext	1
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_001.md	370	not_retrieved	PMID	41404412	fulltext	11	figure+fulltext+supplement	1
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_003.md	157	not_accessible	PMID	28001369	fulltext	0		0
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_003.md	311	not_accessible	PMID	28001369	fulltext	0		0
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_004.md	363	not_accessible	PMID	10786676	fulltext	0		0
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_005.md	338	not_accessible	PMID	42397075	supplement	45	data+figure+fulltext+other	0
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_005.md	397	not_accessible	PMID	38407561	fulltext	1	other	0
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_005.md	399	not_accessible	PMID	10786676	fulltext	0		0
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_006.md	428	not_accessible	PMID	10786676	fulltext	0		0
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_007.md	460	not_accessible	PMID	10786676	fulltext	0		0
+disease-models/wwox/research/session_evaluations/2026-11-01_it15_orchestrator.md	3	no_fulltext	PMID	42941930	fulltext	15	data+figure+fulltext+supplement	1
+disease-models/wwox/research/session_evaluations/2026-11-21_sci-x_adv139_adv140_s540e.md	13	not_retrieved	AE	E-MTAB-14792	supplement	1	other	0
+disease-models/wwox/research/session_evaluations/self_eval_orchestrator_it38_20261128.md	58	not_retrieved	PMID	22193544	figure	19	figure+fulltext+other+supplement	1
+disease-models/wwox/research/session_evaluations/self_eval_sci_am_ADV282_20261125.md	14	not_retrieved	GEO	GSE150123	data	68	data+other	1
+disease-models/wwox/research/session_evaluations/self_eval_scientist-a_LUCASCLARKE_20261026.md	17	not_retrieved	MTBLS	MTBLS12344	supplement	10	data+other	0
+disease-models/wwox/research/vps_recovery_20260925/residue_q230p_20260922/q230p_nascent_synthesis_discriminator_20260922.md	636	not_retrieved	PMID	29808465	fulltext	6	figure+fulltext+other	1
+disease-models/wwox/research/wave4_batch_selection_20261019.md	121	not_accessible	PMC	PMC10047402	fulltext	0		0
