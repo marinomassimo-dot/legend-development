@@ -4,7 +4,7 @@
  "max_assignments": 9,
  "max_invocations": 7,
  "recipients": {
-  "Harness": "HE",
+  "Harness": "he_succ_20261219",
   "Orchestrator": "IT Orchestrator",
   "Science": "SCI"
  },
@@ -41,6 +41,11 @@
    "expires_utc_unchanged": "2026-11-14T18:22:36Z",
    "no_external_spend": true,
    "note": "Totals include everything already used. No new campaign, no activate, no counter reset, no renewal of the original expiry; turn limit per invocation unchanged, no automatic escalation of effort. Of the nine assignments, two are given by the operator directly to HE and IT (not Advisor drafts, so they do not appear in assignments.jsonl and are not counted by the code); the technical counter counts only drafts produced by the Advisor, so the code now allows up to three more drafts while the operator authorises at most ONE further Advisor draft (six drafted so far, seven at most). The residual is respected procedurally; nothing was added to make operator-given assignments look like Advisor proposals."
+  },
+  {
+   "utc": "2026-12-19T19:31:00Z",
+   "what": "recipients.Harness moved from 'HE' to 'he_succ_20261219': the predecessor window 8fcfcf39 stood down with its checkpoint landed (660ab3646) and the successor f89391fa was launched by the host. The map follows the live seat; the role name is unchanged.",
+   "by": "advisor"
   }
  ]
 }
