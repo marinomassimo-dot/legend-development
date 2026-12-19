@@ -1,0 +1,61 @@
+doc	tier	by_name	by_marker	jats_types	wwox_in_doc	substitution_mention	natural	six	file
+PMC10287156	1	0	0	decision-letter;editor-report;reply	0	0	0	0	files/fulltext/it48q01_it_20261117/PMC10287156.xml
+PMC10942629	1	0	0	author-comment;editor-report;referee-report	0	0	0	0	files/fulltext/it48q01_it_20261117/PMC10942629.xml
+PMC12798858	1	0	0	aggregated-review-documents;author-comment;editor-report	0	0	0	0	files/fulltext/it48q01_it_20261117/PMC12798858.xml
+PMC5903864	1	0	0	decision-letter;reply	0	0	0	0	files/fulltext/it48q01_it_20261117/PMC5903864.xml
+PMC6010341	1	0	0	decision-letter;reply	0	0	0	0	files/fulltext/it48q01_it_20261117/PMC6010341.xml
+PMC6938399	1	0	0	decision-letter;reply	0	0	0	0	files/fulltext/it48q01_it_20261117/PMC6938399.xml
+PMC6984822	1	0	0	decision-letter;reply	0	0	0	0	files/fulltext/it48q01_it_20261117/PMC6984822.xml
+PMC8294852	1	0	0	decision-letter;reply	0	0	0	0	files/fulltext/it48q01_it_20261117/PMC8294852.xml
+PMC8649866	1	0	0	reviewer-report	1	0	0	0	files/fulltext/origin_it_20261117/PMC8649866_epmc.xml
+PMC9197391	1	0	0	decision-letter;editor-report;reply	0	0	0	0	files/fulltext/it48q01_it_20261117/PMC9197391.xml
+PMID27008179	2	0	0	reply	0	0	0	0	files/fulltext/PMID27008179_PMC4889328_efetch_20261128.xml
+PMID28447936	2	0	0	reply	0	0	0	0	files/fulltext/PMID28447936_ADV272_PMC5429092_epmc_20261125.xml
+PMID29449567	1	0	1		0	0	0	0	files/supplement/PMID29449567/41467_2018_3106_MOESM2_ESM.pdf
+PMID30202070	1	0	1		0	0	0	0	files/supplement/PMID30202070_r2/41467_2018_6115_MOESM2_ESM.pdf
+PMID30266908	1	0	1		0	0	0	0	files/supplement/PMID30266908/41467_2018_6507_MOESM2_ESM.pdf
+PMID32142409	1	0	0	decision-letter;reply	0	0	0	0	files/fulltext/PMID32142409_ADV272_PMC7077990_epmc_20261125.xml
+PMID32719346	1	0	1		0	0	0	0	files/supplement/PMID32719346_r2/41467_2020_17560_MOESM2_ESM.docx
+PMID33711029	1	0	0	aggregated-review-documents;author-comment;editor-report	0	0	0	0	files/fulltext/adv065b_20261118/PMID33711029_PMC7954344_efetch_pmc.xml
+PMID33914734	1	0	0	aggregated-review-documents;author-comment;editor-report	0	0	0	0	files/fulltext/PMID33914734_ASPA_C152W_PMC8084241_epmc_2026-10-29.xml
+PMID33914734	1	0	0	aggregated-review-documents;author-comment;editor-report	0	0	0	0	files/fulltext/PMID33914734_Gersing2021_PMC8084241.xml
+PMID33914734	1	0	1		0	0	0	0	files/supplement/PMID33914734/pgen.1009539.s010.docx
+PMID34268881	1	0	1		1	1	1	1	files/fulltext/PMID34268881_assets/EMMM-13-e13610-s007.pdf
+PMID34268881	1	0	1		1	1	1	1	files/fulltext/PMID34268881_assets/EMMM-13-e13610-s007_review_derived.txt
+PMID34268881	1	0	1		1	1	1	1	files/fulltext/PMID34268881_assets/PMID34268881_assets/EMMM-13-e13610-s007.pdf
+PMID34268881	1	0	1		1	1	1	1	files/supplement/PMID34268881_r2/EMMM-13-e13610-s007.pdf
+PMID34358226	1	0	0	aggregated-review-documents;author-comment;editor-report	0	0	0	0	files/fulltext/PMID34358226_Warburg2021_PMC_r2.xml
+PMID34358226	1	0	1		0	0	0	0	files/fulltext/PMID34358226_supp/x/pone.0252282.s012.docx
+PMID34358226	1	0	1		0	0	0	0	files/supplement/PMID34358226_r2/pone.0252282.s012.docx
+PMID34747138	1	0	0	reviewer-report	1	0	0	0	files/fulltext/PMID34747138_Repudi2021_PMC.xml
+PMID34747138	1	0	0	reviewer-report	1	0	0	0	files/fulltext/PMID34747138_Repudi2021_PMC_r2.xml
+PMID34747138	1	0	0	reviewer-report	1	0	0	0	files/fulltext/adv065c_20261118/PMID34747138_PMC8649866_efetch_pmc.xml
+PMID34747138	1	0	0	reviewer-report	1	0	0	0	files/fulltext/ketamine_kds_it_20261117/p2_ketamine_series/PMID34747138_Repudi2021_EPMCxml.xml
+PMID34747138	1	0	0	reviewer-report	1	0	0	0	files/fulltext/ketamine_kds_it_20261117/p6_metabolic_ocular/PMID34747138_Repudi2021_epmcfulltextxml.xml
+PMID34747138	1	0	0	reviewer-report	1	0	0	0	files/fulltext/pv_rp019_it_20261118/PMID34747138_Repudi2021gt_europepmc_fullTextXML.xml
+PMID34747138	1	0	1		1	0	0	0	files/supplement/PMID34747138_r2/EMMM-13-e14599-s002.pdf
+PMID35076395	1	0	0	decision-letter;editor-report;reply	0	0	0	0	files/fulltext/wo32_lit_20261118/PMID35076395_PMC8853665_epmc.xml
+PMID36278433	1	0	0	reviewer-report	0	0	0	0	files/fulltext/PMID36278433_Guyon2022_EPMC_20261027.xml
+PMID36278433	1	0	0	reviewer-report	0	0	0	0	files/fulltext/PMID36278433_Guyon2022_PMC_r2.xml
+PMID36278433	1	0	1		0	0	0	0	files/supplement/PMID36278433_r2/EMMM-14-e15343-s005.pdf
+PMID37045569	1	0	1		0	0	0	0	files/supplement/PMID37045569_r2/bmjopen-2022-068546.draft_revisions.pdf
+PMID37045569	1	1	1		0	0	0	0	files/supplement/PMID37045569_r2/bmjopen-2022-068546.reviewer_comments.pdf
+PMID37319242	1	0	0	aggregated-review-documents;author-comment;editor-report	0	0	0	0	files/fulltext/PMID37319242_Gupta2023_PMC10270616_epmc_2026-10-29.xml
+PMID38206902	1	0	0	aggregated-review-documents;author-comment;editor-report	0	0	0	0	files/fulltext/PMID38206902_June2024_PMC.xml
+PMID38378758	1	0	1		0	0	0	0	files/supplement/PMID38378758/41467_2024_45829_MOESM2_ESM.pdf
+PMID38509072	1	0	1		0	0	0	0	files/supplement/PMID38509072_r2/41467_2024_46703_MOESM2_ESM.pdf
+PMID38740822	1	0	1		0	0	0	0	files/supplement/PMID38740822/41467_2024_48481_MOESM2_ESM.pdf
+PMID39013852	1	0	1		0	1	0	0	files/supplement/PMID39013852_r2/41467_2024_49982_MOESM2_ESM.pdf
+PMID39358605	1	0	1		0	0	0	0	files/supplement/PMID39358605/44321_2024_148_MOESM2_ESM.pdf
+PMID39505840	1	0	1		0	0	0	0	files/supplement/PMID39505840_41467_2024_53430_MOESM3_ESM.pdf
+PMID39505840	1	0	1		0	0	0	0	files/supplement/PMID39505840_r2/41467_2024_53430_MOESM3_ESM.pdf
+PMID40997116	1	0	0	aggregated-review-documents;author-comment;editor-report	0	0	0	0	files/fulltext/PMID40997116_Ziegler2025_PMC.xml
+PMID40997116	1	0	1		0	0	0	0	files/fulltext/PMID40997116_Ziegler2025_supplement/pgen.1011880.s010.docx
+PMID40997116	1	0	1		0	0	0	0	files/fulltext/PMID40997116_Ziegler2025_supplement/pgen.1011880.s011.docx
+PMID41423560	1	0	1		0	0	0	0	files/supplement/PMID41423560_r2/41467_2025_67930_MOESM6_ESM.pdf
+PMID42434280	1	0	0	reviewer-report	1	0	0	0	files/fulltext/PMID42434280_Ganapathy2026_PMC.xml
+PMID42587153	1	0	1		0	0	0	0	files/supplement/PMID42587153_r2/41586_2026_10916_MOESM6_ESM.pdf
+PMID42587157	1	0	1		0	0	0	0	files/supplement/PMID42587157/41586_2026_10907_MOESM5_ESM.pdf
+PMID42770556	1	0	1	author-comment;editor-report;referee-report	1	0	0	0	files/fulltext/PMID42770556_Lima2026_PMC.xml
+UNKEYED	1	1	1		0	0	0	0	files/fulltext/DOI_10.1038_s44321-026-00558-7_peer_review.pdf
+UNKEYED	1	0	1		0	0	0	0	files/supplement/DOI10.1038_s42003-026-10958-7/m1.pdf
