@@ -1,5 +1,7 @@
 # SCIENTIST_CHANG_NS_WWOX_NEUROPROTEOSTASIS_AND_PEPTIDE_INTERVENTION — Wave 1
 
+> **Dated note 2026-12-19 (`BATCH_20261219_006`, ADV-727):** wherever this note states that WWOX's inhibition of GSK3β is «S9-independent», that phospho-S9 is unchanged by it, or that a phospho-S9 western would give a false negative, read the statement as withdrawn as worded: the source reports phospho-S9 unchanged only along a retinoic-acid time course in cells, and no experiment in it manipulates WWOX and reads S9. See `CLAIM 035` as rewritten on that date. The text below is left as written.
+
 **Date:** 2026-09-20 · **Papers processed:** 8 (6 receipted this wave, 2 read at abstract depth from
 metadata) · **Receipts:** `FTR-20260920-{26355344,27551439,29067327,31752354,36498839,41677633}-01`,
 chain verified at 162. Non-canonical analysis file. No canonical file edited, no gate created.

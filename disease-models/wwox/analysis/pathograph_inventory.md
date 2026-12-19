@@ -27,7 +27,7 @@ annotations is reported below whatever it happens to be.
 | Measure | Count |
 |---|---|
 | Claim nodes | 47 |
-| Claim→claim wikilink occurrences | 105 |
+| Claim→claim wikilink occurrences | 106 |
 | …distinct directed links | 73 |
 | …undirected edges they collapse into | 46 |
 | Edges carrying a declared relation type | 0 |
@@ -65,7 +65,7 @@ regex sweep of one would produce fragments wearing an extraction's authority.
 | CLAIM 013 | In WWOX-DEE, biallelic null/null genotypes associated with a higher risk of seizures, hypertonia | in observation | DATO with declared methodological limits | Clinical spectrum / genotype-phenotype / | NOT_ANNOTATED | 0 | 2 |
 | CLAIM 014 | WWOX loss perturbs prenatal cortical development, neuronal migration and cortical maturation acr | consolidated baseline | DATO | P3 — neurodevelopment / migration / cort | NOT_ANNOTATED | 0 | 3 |
 | CLAIM 015 | Part of WWOX-related epileptic encephalopathy likely arises on a structurally misassembled prena | consolidated baseline | INFERENZA strongly supported | P3 / P1 / P4 | NOT_ANNOTATED | 0 | 3 |
-| CLAIM 016 | GSK3β hyperactivation may contribute to seizure susceptibility in WWOX deficiency | in observation | DATO densitometric NOT_TESTED (murine) — | emerging node — GSK3β / seizure suscepti | NOT_ANNOTATED | 17 | 2 |
+| CLAIM 016 | GSK3β hyperactivation may contribute to seizure susceptibility in WWOX deficiency | in observation | DATO densitometric NOT_TESTED (murine) — | emerging node — GSK3β / seizure suscepti | NOT_ANNOTATED | 18 | 2 |
 | CLAIM 017 | WWOX-related human disease spans a spectrum from severe WOREE/WWOX-DEE to milder SCAR12-like phe | consolidated baseline | DATO | human spectrum / genotype-phenotype | NOT_ANNOTATED | 1 | 7 |
 | CLAIM 018 | The exon 6 splice-site variant c.517-2A>G is pathogenic and causes exon 6 skipping in humans | consolidated baseline | DATO | genotype / splicing / pathogenicity | NOT_ANNOTATED | 0 | 2 |
 | CLAIM 019 | Q230P is pathogenic in severe human compound context and must not be treated as a benign or weak | consolidated baseline | DATO (functional endpoint: normal mRNA + | genotype / compound-context interpretati | NOT_ANNOTATED | 8 | 4 |
@@ -84,7 +84,7 @@ regex sweep of one would produce fragments wearing an extraction's authority.
 | CLAIM 032 | One copy of WWOX preserves some observed endpoints, but does not define a CNS therapeutic thresh | in observation | DATO (specific endpoints in mouse, rat a | P7 — gene therapy readiness / dose-thres | NOT_ANNOTATED | 10 | 21 |
 | CLAIM 033 | Biallelic null WWOX carries higher mortality than genotypes with at least one missense — but the | in observation | DATO (cohort statistic) + IPOTESI (the a | genotype-phenotype / prognosis | NOT_ANNOTATED | 13 | 7 |
 | CLAIM 034 | In a post-mitotic excitable neuron under metabolic stress, WWOX up-regulation is pro-oxidant — r | in observation | DATO (sistema fotorecettoriale) + ESPANS | P5 — metabolism / redox · secondario P1  | NOT_ANNOTATED | 6 | 2 |
-| CLAIM 035 | WWOX is a direct, residue-mapped inhibitor of GSK3β through an Axin-like docking motif in the SD | in observation | DATO (biochemistry, five orthogonal assa | P1 neurodevelopment / GSK3β–Tau–microtub | NOT_ANNOTATED | 9 | 1 |
+| CLAIM 035 | WWOX is a direct, residue-mapped inhibitor of GSK3β through an Axin-like docking motif in the SD | in observation | DATO (biochemistry, five orthogonal assa | P1 neurodevelopment / GSK3β–Tau–microtub | NOT_ANNOTATED | 10 | 1 |
 | CLAIM 036 | A systemic constitutive Wwox-null mouse at P18 is metabolically decompensated, so any brain phen | in observation | DATO (the measurements) + INFERENZA (the | P5 — metabolismo / rene; confondente tra | NOT_ANNOTATED | 7 | 4 |
 | CLAIM 037 | Seizure-related phenotypes in WWOX rodent models are documented in the rat `lde/lde` (audiogenic | in observation | DATO | P2 — eccitabilità / epilettogenesi | NOT_ANNOTATED | 19 | 3 |
 | CLAIM 038 | Elevated BUN recurs across Wwox rodent models — and creatinine is elevated in the rat, the only  | in observation | DATO (le misure) + IPOTESI (entrambe le  | P5 — metabolismo / rene | NOT_ANNOTATED | 7 | 3 |
@@ -125,7 +125,7 @@ regex sweep of one would produce fragments wearing an extraction's authority.
 | CLAIM 011 <-> CLAIM 037 | yes | Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
 | CLAIM 011 <-> CLAIM 040 | yes | Summary, Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 011 |
 | CLAIM 016 <-> CLAIM 033 | **one-way** | Direction note (INFERENZA, cuts both ways) | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
-| CLAIM 016 <-> CLAIM 035 | yes | Mechanism added (BATCH_20260726_001), Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 056 |
+| CLAIM 016 <-> CLAIM 035 | yes | Mechanism added (BATCH_20260726_001), Summary | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | PAPER 056 |
 | CLAIM 016 <-> CLAIM 037 | yes | Clinical meaning, Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
 | CLAIM 016 <-> CLAIM 039 | **one-way** | Evidence boundary | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
 | CLAIM 016 <-> CLAIM 040 | yes | Clinical meaning, Wikilinks | UNTYPED | NO_DECLARED_RELATION_ANNOTATION | — |
@@ -378,6 +378,6 @@ carried no connective from the lexicon.
 ## Provenance
 
 Derived from 603 input files; digest
-`b3609db8620ca94d`. Sources: the claim, paper and
+`3f1a7a1132509947`. Sources: the claim, paper and
 working-model registries, and every deep-dive work manifest.
 
