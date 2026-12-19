@@ -1,0 +1,8 @@
+Population: 30 card files (their 30 packet files repeat them), 257 assertions, 30 cards with at least one assertion
+Receipts: 4205 events in fulltext_read_receipts.jsonl
+[all assertions] n=257 cards=30 | receipt cited on assertion, best figures status: {'read': 91, 'NO_ID': 127, 'captions_only': 18, 'not_read': 21} | any receipt on any cited paper: {'read': 130, 'captions_only': 26, 'NONE': 58, 'NO_PMID': 12, 'not_read': 26, 'unavailable': 5}
+[quantitative (digit in measured_result_note)] n=158 cards=21 | receipt cited on assertion, best figures status: {'read': 73, 'NO_ID': 79, 'captions_only': 6} | any receipt on any cited paper: {'read': 100, 'captions_only': 14, 'NONE': 33, 'not_read': 5, 'NO_PMID': 5, 'unavailable': 1}
+[figure-located] n=83 cards=20 | receipt cited on assertion, best figures status: {'read': 55, 'captions_only': 7, 'NO_ID': 21} | any receipt on any cited paper: {'read': 79, 'NONE': 2, 'NO_PMID': 2}
+[driving (decisive proxy)] n=13 cards=5 | receipt cited on assertion, best figures status: {'read': 13} | any receipt on any cited paper: {'read': 13}
+[driving AND quantitative] n=12 cards=4 | receipt cited on assertion, best figures status: {'read': 12} | any receipt on any cited paper: {'read': 12}
+[quantitative AND figure-located] n=68 cards=17 | receipt cited on assertion, best figures status: {'read': 49, 'captions_only': 2, 'NO_ID': 17} | any receipt on any cited paper: {'read': 65, 'NONE': 2, 'NO_PMID': 1}
