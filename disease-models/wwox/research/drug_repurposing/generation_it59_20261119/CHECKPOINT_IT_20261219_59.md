@@ -23,3 +23,8 @@ ADV-734 is the Harness seat's. ADV-740 and the six-record extension are the Harn
 * A link inside an `advisor_pilot_*/ADV-NNN_result.md` to `commit_candidates/` is `../../commit_candidates/`; the gate blocks a wrong depth (BROKEN_MARKDOWN_LINK).
 * Editing a card text: rebuild the card from the packet with `repurposing_bridge.build_card`, then regenerate the chain.
 * Perimeter that held all day: no figure and no Figure 4B opened, no dose figure in any written line, no outside contact.
+
+## Update after ADV-744 (landed `1feea89cb`, `BATCH_20261219_010`, `WM_v8.4`)
+* Item 2 above is **superseded**: there is no live 77-versus-79 spread. The manifest entry's second correction (2026-10-24) gives about day 77; day 79 survives only as history inside the entry. The hedge is removed from `CLAIM 011` and eleven analysis-note brackets; the `CLAIM 011` adjudication block (dated 2026-10-21) still says about day 79 and was deliberately not edited (the brief limited the work to the clause); its bracket says so. Account: `ADV-744_result.md`.
+* Still inferred: that the first correction's day 79 is history rests on the order and wording of the entry's own field; no panel opened.
+* CI of `7abd0662c`, `07de6f239`, `0c3a0ca29`, `4245334cc`: gate runs `in_progress` when last read; view-publish success except `4245334cc` (cancelled, probably superseded by a later push; unconfirmed).
