@@ -19,7 +19,29 @@ The brief asked me to quote and stop if the coverage record or the census alread
 
 ## Method
 
-`ADV-689_sweep.py` over `files/fulltext` and `files/supplement` (text and PDF, unique text only: 2,445 distinct texts; **731 files = 388 distinct papers mention WWOX**). Two definitions of a clinical-report source, reported side by side because the denominator depends on them: **strict** (at least 5 WWOX terms, 10 patient terms, 3 genotype notations, 5 seizure terms: 44 papers) and **loose** (1 WWOX term, 3 patient terms, 1 seizure term: 163 papers). The report-term list is patient, individual, child, children, case, sibling, infant: **seven nouns, so the column `n_patient_terms` counts seven, not the nine of the first run**. The two removed were `proband` and `subject`. The publication gate flagged the word-list line (a false positive: no data about anyone); only `proband` was the gate's noun, and `subject` went as well because the block names a line, not a word. The harness seat measured the effect on the column (ADV-690): 20,601 to 19,653 across 248 of 731 documents, `proband` 350 of the 948 and `subject` 598; ten documents crossed a threshold of the combined rule, all ten from `subject`, and none changed classification because other conditions of the rule decided them. **My re-run showed every denominator and the 14-paper set identical, which is true and insufficient: it cannot show that the instrument itself narrowed, and it did.** The same statement stands beside the table in `ADV-689_docs_NOTE.md` (the structured-data suite refuses comment lines inside a TSV). The column name is kept (imprecise, not false; a rename would make the published output copies incomparable); `subject` is not restored. Terms: core = carbamazepine, oxcarbazepine, lamotrigine (and abbreviations, brands); other = phenytoin, fosphenytoin, lacosamide, rufinamide, eslicarbazepine, cenobamate, mexiletine, lidocaine, relutrigine; class = the phrase "sodium channel blocker/inhibitor/…". Mixed-mechanism drugs (valproate, topiramate, zonisamide) are counted but not treated as sodium-channel blockers here. `ADV-689_aggregate.py` turns the per-file counts (`ADV-689_docs.tsv`: paths and numbers, no text) into distinct papers; copies of one paper under other names were mapped (three cases, listed in the script). **I read the windows of 300 characters around each term for the 14 strict papers with a mention** (mention windows stay in scratch, no third-party text in the repository).
+`ADV-689_sweep.py` over `files/fulltext` and `files/supplement` (text and PDF, unique text only: 2,445 distinct texts; **731 files = 388 distinct papers mention WWOX**). Two definitions of a clinical-report source, reported side by side because the denominator depends on them: **strict** (at least 5 WWOX terms, 10 patient terms, 3 genotype notations, 5 seizure terms: 44 papers) and **loose** (1 WWOX term, 3 patient terms, 1 seizure term: 163 papers).
+
+The report-term list is patient, individual, child, children, case, sibling, infant: **seven nouns, so the column `n_patient_terms` counts seven, not the nine of the first run**.
+
+The two removed were `proband` and `subject`.
+
+The publication gate flagged the word-list line (a false positive: no data about anyone); only `proband` was the gate's noun, and `subject` went as well because the block names a line, not a word.
+
+The harness seat measured the effect on the column (ADV-690): 20,601 to 19,653 across 248 of 731 documents (a drop of 948).
+
+Split of that drop by removed noun: `proband` 350, `subject` 598.
+
+Ten documents crossed a threshold of the combined rule, all ten from `subject`; none changed label, because other conditions of the rule decided them.
+
+**My re-run showed every denominator and the 14-paper set identical, which is true and insufficient: it cannot show that the instrument itself narrowed, and it did.** The same statement stands beside the table in `ADV-689_docs_NOTE.md` (the structured-data suite refuses comment lines inside a TSV).
+
+The column name is kept (imprecise, not false; a rename would make the published output copies incomparable); `subject` is not restored.
+
+Terms: core = carbamazepine, oxcarbazepine, lamotrigine (and abbreviations, brands); other = phenytoin, fosphenytoin, lacosamide, rufinamide, eslicarbazepine, cenobamate, mexiletine, lidocaine, relutrigine; class = the phrase "sodium channel blocker/inhibitor/…".
+
+Mixed-mechanism drugs (valproate, topiramate, zonisamide) are counted but not treated as sodium-channel blockers here. `ADV-689_aggregate.py` turns the per-file counts (`ADV-689_docs.tsv`: paths and numbers, no text) into distinct papers; copies of one paper under other names were mapped (three cases, listed in the script).
+
+**I read the windows of 300 characters around each term for the 14 strict papers with a mention** (mention windows stay in scratch, no third-party text in the repository).
 
 ## Denominators
 
