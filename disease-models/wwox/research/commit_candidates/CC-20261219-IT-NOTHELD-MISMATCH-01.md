@@ -1,0 +1,18 @@
+# CC-20261219-IT-NOTHELD-MISMATCH-01 — holdings sentences that are no longer true
+
+**Class:** ORDINARY. **target_wm_version:** none (no model claim changes; these are holdings statements). **Source:** `research/drug_repurposing/advisor_pilot_20261113/ADV-685_result.md`, `ADV-685_attributed.tsv`, scripts `ADV-685_census.py` and `ADV-685_attribute.py` (IT Orchestrator, 2026-12-19). Population: 797 distinct (record, line, identifier, denied kind) claims found in 18,072 record files; 228 had a held file of the denied kind named by the identifier; 19 of those sit in living records and were read by hand; 10 are real, 3 are already routed, 4 are false positives and 2 undetermined. Not medical advice. This candidate edits no status, rank or claim.
+
+Held-since dates are file modification times in `files/`. "Written" is the date of the record line (git blame, or the receipt date where an older receipt was copied).
+
+## Proposals (append-only dated correction notes; the sentence itself stays as history)
+
+1. **PMID 33914858 (Repudi 2021).** The 2026-12-03 pup-brief cited-lines file and the collaborator brief say the full text "was not retrievable by the programme" and list the Methods, legends and supplement as needs. Held since 2026-10-03: operator-supplied PDF and text (`files/fulltext/PMID33914858_Repudi2021_Brain_operator_supplied.*`, copy 2026-11-18) and the supplement bundle (`…_operator_supplied_supplement/`). **Leave** paper-registry line 120 (artefact debt: the publisher HTML named by receipt FTR-20260923-33914858-01 and its five supplements are absent by SHA-256; the operator copy is a different object).
+2. **Paper registry**, evidence-depth lines for PMID 41966056 (line 9240), PMID 41257285 (line 9280), PMID 33958783 (line 9802): "supplementary … not fetched". Held: `files/supplement/PMID41966056/`, `…41257285/` since 2026-10-04; `…33958783/` since 2026-10-20. Whether the registry depth should change is a reading question; the proposal is only to note that the supplement is on disk.
+3. **Discovery ledger**, entries for PMID 18674750 (line 3466) and PMID 20530675 (line 3485): "supplementary not retrieved" (receipts of 2026-08-11 and 08-14); `PMID18674750_Lee2008_supplement.*` and `PMID20530675_Kurek2010_supplement1.*` held since 2026-09-09. Entry on PMID 36779245 (line 239, 2026-09-27): supplementary tables "not on disk"; `files/supplement/PMID36779245/EPI-64-1351-s001.docx` and `-s002.xlsx` held since 2026-09-29.
+4. **Deep-dive manifests**: `PMID24932569.json` line 721 (2026-09-26: ref 49 = PMID 17823927 "not acquired"; held since 2026-09-14, so false at writing); `PMID27551470.json` line 364 (Tabarki 2015, PMID 25416187 "not held at any depth"; a Wayback copy of the PMC page held since 2026-10-19); `PMID33916893.json` line 180 (Johannsen 2018, PMID 29808465, abstract only; PDF held 2026-09-28, full text read under FTR-20261004-29808465-03); `PMID37519886.json` line 185 (Hussain 2018, PMID 30619736 "no full-text receipt"; files held 2026-09-13; the receipts ledger names this PMID in 4 lines, which I did not read).
+5. **MTBLS12344** (E03 card ×2, the literature log line, paper-registry next action): already in `CC-20261219-IT-MTBLS12344-HELD-01`; not repeated.
+6. **Delivered report, not to be edited:** `R1_EXTRACTION_REPORT_AS_DELIVERED.md` (2026-11-19) "no figure images held" for PMID 34747138; `files/figures/PMID34747138_r2/` holds them since 2026-10-19. Carry the note if the report is reused.
+
+## Limits
+
+Name-based test (a path must carry the identifier); phrase list not exhaustive; 183 snapshot candidates unread; PMC6990504 (video) and PMID 18460020 (which figure) undetermined. A named file is not proof it is the denied object.
