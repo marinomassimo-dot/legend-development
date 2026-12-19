@@ -36,6 +36,8 @@ So "outside" is mostly by design: a reader who must not edit the owner's record 
 
 S7 failed in another way: the correction named two targets, and the `CF23` row of `measurement_reconciliation_adv006_20261114/output/conflicts.tsv` still says SCI47 gives no reason, 35 days later. No search was needed; the correction's own list was not finished.
 
+*Dated correction (HE, 2026-12-19, ADV-732): "still says" is true of the `CF23` row only. The correction had reached the package README (Update 2026-11-14) and the generator's owner note the same day; only the row, and its verbatim copy in the design-step table, lacked it. The row was dated on 2026-12-19.*
+
 **For comparison, AT corrections** (seen while tracing, not searched exhaustively): S39, a study statement, had hand-written followers in arm notes, two comparison results and a map row, repaired 31 minutes later by the integrator on reading the delivery that carried the correction; S5 left generated views stale, caught by CI.
 
 ## 4. Instruments
