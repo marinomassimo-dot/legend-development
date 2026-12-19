@@ -224,7 +224,7 @@ zero — while **HD = 2.63 × 10¹¹ vg plateaus at ~80 % to day 300**, and at P
 hypoglycaemia. The paper's own words, read in-act, are consistent and softer: *"LD treatment modestly, though
 significantly, extended lifespan relative to untreated-null controls … whereas HD treatment produced a marked"*
 benefit. **Significant extension is not rescue**, and `CLAIM 011`'s existing flag — that *"dose-dependent"*
-describes a continuum the panel refuses — stands.
+describes a continuum the panel refuses — stands. [2026-12-19, ADV-738, HE: this bracket checks the two figures of this paragraph only, «~90 days» and «~80 %»; it does not re-adjudicate the threshold wording, which the dose wording of that batch governs. They are not what the panel measures: the LD arm is a staircase decline, not a plateau and not a single drop, from about 90 percent alive at about day 18 through about 50 percent at about day 48 to 0 percent at about day 77 (median about day 48), and the HD arm holds 100 percent to about day 50 and plateaus at 76 to 77 percent, at or marginally above the wild-type plateau of 71 to 72 percent. The manifest disagrees with itself by two days on the LD extinction: its proposition says about day 77, its own correction note says about day 79 reproduced; both are stated and neither is chosen. Source: `PMID42422765.json` verbatim_locators entry 40, Figure 3B read at native resolution against its printed axes and audited twice (a measured reading, not a number stated in the paper's text). The paragraph stays as written, as history.]
 
 ### 5.2 🔴 The threshold has no measured expression difference behind it
 
