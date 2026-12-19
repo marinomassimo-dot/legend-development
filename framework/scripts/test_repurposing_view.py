@@ -79,6 +79,18 @@ class RealData(unittest.TestCase):
         self.assertEqual(got, len(self.pr["priorities"]))
         self.assertEqual(len(self.P["pairs"]), len(self.cm["cells"]))
 
+    def test_the_evidence_quality_row_reads_the_numbers_the_coverage_writes_not_null(self):
+        """ADV-678: the view read keys the coverage does not write, so all 1,065 rows embedded evq [null, null, {}] and the page showed no number. The built page must carry them."""
+        evq = [p["p"]["cr"]["evq"] for p in self.P["pairs"] if "p" in p]
+        self.assertEqual(len(evq), len(self.pr["priorities"]))
+        self.assertTrue(all(e[0] is not None and e[1] is not None for e in evq), "a row embeds a null evidence count")
+        eqs = [r["criteria"]["evidence_quality_independence"] for r in self.pr["priorities"]]
+        self.assertEqual(sum(e[0] for e in evq), sum(q["listed_pertinent_assertions"] for q in eqs))
+        self.assertEqual(sum(e[1] for e in evq), sum(q["distinct_papers"] for q in eqs))
+        self.assertIn((7, 1), {(e[0], e[1]) for e in evq})                   # the AAV9 endpoint-families row: seven assertions, one paper
+        self.assertGreater(sum(e[0] for e in evq), 0, "no row has an assertion: the test examined nothing")
+        self.assertIn("author overlap is not counted", self.page)
+
     def test_needs_panel_matches_data(self):
         self.assertEqual(len(self.P["needs"]), 24)
         per = self.sm["needs"]["per_need"]

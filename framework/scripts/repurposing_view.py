@@ -2693,8 +2693,8 @@ def build_payload(dr: Path = DEFAULT_DR, source: str = "full", with_ranking: boo
         return {
             "wwox": [wr.get("n_wwox_system_observations_in_need"), wr.get("need_evidence_scopes") or [], wr.get("intervention_assertion_scopes") or {}],
             "dir": [dm.get("L2"), dm.get("link_sources") or [], dm.get("targets") or []],
-            "evq": [eq.get("card_assertions"), eq.get("distinct_source_strings"), eq.get("reading_depths") or {}],
-            "ctr": [ce.get("intervention_measured_null_assertions"), ce.get("need_counter_evidence_items")],
+            "evq": [eq.get("listed_pertinent_assertions"), eq.get("distinct_papers"), eq.get("reading_depths_in_cards") or {}, eq.get("assertions_naming_no_paper")],
+            "ctr": [ce.get("intervention_measured_null"), ce.get("need_counter_evidence_items")],
             "tra": [tr.get("scopes") or [], tr.get("species_of_assertions") or []],
             "pha": [(cr.get("pharmacology_safety_info") or {}).get("safety_assessment"), [] if shareable else ((cr.get("pharmacology_safety_info") or {}).get("status_class") or [])],
             "pot": cr.get("potency_and_assay_context"),
@@ -3240,7 +3240,7 @@ function critHtml(p){
  function row(k,v){h+='<dt>'+k+'</dt><dd>'+v+'</dd>';}
  row('WWOX relevance',esc(c.wwox[0])+' WWOX-system observation(s) in the need; need scopes: '+esc(c.wwox[1].join(', ')||'none')+'; intervention assertion scopes: '+(scopes(c.wwox[2])||'none'));
  row('Direction / mechanism','L2 '+esc(lbl(c.dir[0]))+'; sources: '+esc(c.dir[1].join(', ')||'none')+'; targets: '+esc(c.dir[2].join(', ')||'none'));
- row('Evidence quality and independence',esc(c.evq[0])+' card assertion(s), '+esc(c.evq[1])+' distinct source string(s); reading depth: '+(scopes(c.evq[2])||'none')+'. Shared sources are not independent confirmations.');
+ row('Evidence quality and independence',esc(c.evq[0])+' pertinent assertion(s) on '+esc(c.evq[1])+' distinct paper(s)'+(c.evq[3]?' ('+esc(c.evq[3])+' naming no paper)':'')+'; reading depth: '+(scopes(c.evq[2])||'none')+'. Shared sources are not independent confirmations; author overlap is not counted, so these papers may still come from one laboratory.');
  row('Counter-evidence',esc(c.ctr[0])+' measured-null assertion(s) for this intervention; '+esc(c.ctr[1])+' counter-evidence item(s) on the need (text in the need panel)');
  if(p.l2&&p.l2[4]&&p.l2[4].length)row('Certainty qualifiers of the role rows',esc(p.l2[4].map(function(i){return STR[i];}).join(' | ')));
  if(p.l3&&p.l3[7])row('Enzyme or cell-free assays (not readouts)',esc(p.l3[7]));
