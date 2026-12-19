@@ -1,0 +1,232 @@
+path	class	strong_form_hits	all_form_hits	action
+disease-models/wwox/registries/claim_registry_current.md	A_registries	10	25	MOVES in batch 2: CLAIM 035 Title, Summary, Clinical meaning, Reading note and D6 dated line; CLAIM 016 one sentence; other hits are the hedged Evidence-boundary blocks (leave)
+disease-models/wwox/registries/paper_registry_current.md	A_registries	0	4	weak forms only (source wording about the blot); sealed_scope PAPER 056; not opened by this search; owner of the batch to read
+disease-models/wwox/registries/working_model_current.md	A_registries	2	6	MOVES in batch 2: BLOCK 1 measurement-warning sentence and BLOCK 2 mirror row 035; other hits are the D6 notes (leave)
+disease-models/wwox/registries/working_model_history.md	A_registries	1	5	HISTORY, untouched
+disease-models/wwox/analysis/blunt_instrument_claim_audit_20260920.md	B_analysis	0	1	second-form only (false-negative wording, not the stem): MOVES as a dated line if the sentence relies on the S9 premise; owner to read
+disease-models/wwox/analysis/chang_ncku_wave1_20260920.md	B_analysis	0	3	second-form only (false-negative wording, not the stem): MOVES as a dated line if the sentence relies on the S9 premise; owner to read
+disease-models/wwox/analysis/dismech_axis3_blind_reviewer_prompt.md	B_analysis	0	4	DO NOT TOUCH: DisMech protocol document (blind-review or export specification)
+disease-models/wwox/analysis/dismech_axis3_blind_reviewer_prompt_round2.md	B_analysis	0	4	DO NOT TOUCH: DisMech protocol document (blind-review or export specification)
+disease-models/wwox/analysis/dismech_axis3_review_result.md	B_analysis	0	2	DO NOT TOUCH: DisMech protocol document (blind-review or export specification)
+disease-models/wwox/analysis/dismech_axis3_review_sheet.md	B_analysis	0	3	DO NOT TOUCH: DisMech protocol document (blind-review or export specification)
+disease-models/wwox/analysis/dismech_axis3_review_sheet_blinded.md	B_analysis	0	4	DO NOT TOUCH: DisMech protocol document (blind-review or export specification)
+disease-models/wwox/analysis/dismech_export_spec.md	B_analysis	0	3	DO NOT TOUCH: DisMech protocol document (blind-review or export specification)
+disease-models/wwox/analysis/dismech_legend_evidence_crosswalk_v2.md	B_analysis	3	3	DO NOT TOUCH: documents the sealed Phase-2 protocol
+disease-models/wwox/analysis/dismech_sidecar_phase2.md	B_analysis	1	4	DO NOT TOUCH: documents the sealed Phase-2 protocol
+disease-models/wwox/analysis/mechanism_intervention_map.md	B_analysis	4	6	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/q230p_true_frontier_20260922.md	B_analysis	1	2	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/sdr_missense_readout_assessment_20260920.md	B_analysis	1	2	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/superior_node_search_20260922.md	B_analysis	0	1	second-form only (false-negative wording, not the stem): MOVES as a dated line if the sentence relies on the S9 premise; owner to read
+disease-models/wwox/analysis/therapeutic_canonical_repair_package.md	B_analysis	3	6	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/therapeutic_overclaim_closure.md	B_analysis	1	2	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/therapeutic_repair_candidates.md	B_analysis	4	8	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/therapeutic_routing_and_endpoint_hardening.md	B_analysis	4	13	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/therapeutic_translation_second_pass.md	B_analysis	7	13	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/therapy_levers.md	B_analysis	1	2	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/wwox_engagement_partner_adjudication_20260922.md	B_analysis	0	1	second-form only (false-negative wording, not the stem): MOVES as a dated line if the sentence relies on the S9 premise; owner to read
+disease-models/wwox/analysis/wwox_functional_readout_tractability_20260922.md	B_analysis	1	2	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/wwox_independent_downstream_rescue_20260922.md	B_analysis	3	3	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/wwox_sdr_function_per_molecule_census_20260921.md	B_analysis	1	1	MOVES in batch 2 as a dated line at the assertion (live reasoning note)
+disease-models/wwox/analysis/data/dismech_authored_assertions.json	C_sealed_or_derived_data	1	5	SEALED protocol artefact: untouched
+disease-models/wwox/analysis/data/dismech_canonicalisation_v1.json	C_sealed_or_derived_data	0	1	SEALED protocol artefact: untouched
+disease-models/wwox/analysis/data/dismech_independent_comparison_rev12.json	C_sealed_or_derived_data	0	3	SEALED protocol artefact: untouched
+disease-models/wwox/analysis/data/dismech_second_derivation_authored_016_024_035.jsonl	C_sealed_or_derived_data	4	20	SEALED protocol artefact: untouched
+disease-models/wwox/analysis/data/dismech_second_derivation_realigned_016_024_035.jsonl	C_sealed_or_derived_data	4	20	SEALED protocol artefact: untouched
+disease-models/wwox/analysis/data/dismech_second_derivation_reconciled_016_024_035.jsonl	C_sealed_or_derived_data	4	20	SEALED protocol artefact: untouched
+disease-models/wwox/analysis/data/dismech_sidecar_016_024_035.jsonl	C_sealed_or_derived_data	3	10	SEALED: regenerate with derive_dismech_sidecar.py then re-seal (batch 2, own commit order)
+disease-models/wwox/analysis/data/pathograph_export.jsonl	C_sealed_or_derived_data	7	7	DERIVED: regenerate with pathograph.py after the registry change
+disease-models/wwox/research/commit_candidates/CC-20260826-GSK3B-S9-AXIS-01.md	D_candidates	6	27	RECORD of what was drafted: untouched
+disease-models/wwox/research/commit_candidates/CC-20260928-MIRROR004-REPAIRS-01.md	D_candidates	0	8	RECORD of what was drafted: untouched
+disease-models/wwox/research/commit_candidates/CC-20260928-MIRROR005-REPAIRS-01.md	D_candidates	1	11	RECORD of what was drafted: untouched
+disease-models/wwox/research/commit_candidates/CC-20260928-WM-HISTORY-SPLIT-01.md	D_candidates	0	6	RECORD of what was drafted: untouched
+disease-models/wwox/research/commit_candidates/CC-20261120-ORCHESTRATOR-CLAIM035-S9-WORDING-01.md	D_candidates	13	23	RECORD of what was drafted: untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-705_result.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-706_result.md	E_work_records	3	4	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-710/ADV-710_result.md	E_work_records	8	12	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-711_result.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-712_result.md	E_work_records	7	10	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-713/ADV-713_result.md	E_work_records	3	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-717/ADV-717_result.md	E_work_records	9	9	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P28/brief.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P29/brief.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P30/brief.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-214.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-334.md	E_work_records	0	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-390.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-710.md	E_work_records	4	5	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-711.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-712.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-717.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/atlas_eval_20261207/answers/GRADES_T6_T3.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/atlas_eval_20261207/answers/T6_A.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/atlas_eval_20261207/answers/T6_B.md	E_work_records	3	4	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv047_he_20261118/ADV047_PART1_PART2_HE_20261118.md	E_work_records	0	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv097_consumption_it_20261119/CONSUMPTION_RECORD_ADV097_IT_20261119.md	E_work_records	8	9	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv100_interactome_second_system_sci_20261120/INTERACTOME_AND_SECOND_SYSTEM_RESULT_SCI_20261120.md	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv100_interactome_second_system_sci_20261120/VERIFIER_BRIEF_GSK3B_PARTNER_ROW_SCI_20261120.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv100_interactome_second_system_sci_20261120/VERIFIER_REPORT_GSK3B_AS_DELIVERED_20261120.md	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv213_unmapped_phenotypes_sci_20261124/RESULT_ADV213_UNMAPPED_PHENOTYPES_SCI_20261124.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv214_gsk3b_tau_held_tables_sci_20261124/PREREG_ADV214_SCI_20261124.md	E_work_records	0	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv214_gsk3b_tau_held_tables_sci_20261124/RESULT_ADV214_GSK3B_TAU_HELD_TABLES_SCI_20261124.md	E_work_records	1	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv300_302_consumers_it29_20261128/ops_claim016_it29.json	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv300_catalogued_triage_open_sci_20261128/BLIND_CHECK_A_REPORT_ADV300_SCI_20261128.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv325_gsk3_phosphosite_census_sci_20261128/RESULT_ADV325_FINAL_GSK3_PHOSPHOSITE_CENSUS_SCI_20261128.md	E_work_records	0	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv325_gsk3_phosphosite_census_sci_20261128/SECOND_READER_ADV325_SCI_20261128.md	E_work_records	0	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv327_lithium_wt_developing_brain_sci_20261128/CANDIDATES_PRODUCER.tsv	E_work_records	0	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_exclusivity_it_20261128/second_reader_tables/it_first_reader_S_digest.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_exclusivity_it_20261128/second_reader_tables/packet_SCI.md	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_exclusivity_it_20261128/second_reader_tables/sci_table_20261128.tsv	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv339_sci_second_reader_20261128/sci_table.tsv	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv341_mdt_dismech_crosscheck_sci_20261129/TABLE_ADV341_DELEGATE_AS_DELIVERED.md	E_work_records	0	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv355_dismech_mdt17_sci_20261201/DELEGATE_A_TABLE_AS_DELIVERED.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv355_dismech_mdt17_sci_20261201/RESULT_ADV355_SCI_20261201.md	E_work_records	4	4	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv359_mdt19_sdr_partners_sci_20261202/RESULT_ADV359_SCI_20261202.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv364_gsk3b_normalisation_sci_20261202/PREDICTIONS_ADV364.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv364_gsk3b_normalisation_sci_20261202/RESULT_ADV364_SCI_20261202.md	E_work_records	3	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv365_cumulative_synthesis_sci_20261202/DELEGATE_TABLE_ADV365_AS_DELIVERED.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv365_cumulative_synthesis_sci_20261202/SYNTHESIS_ADV365_SCI_20261202.md	E_work_records	3	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv380_premortem_sci_20261203/DELEGATE_PREMORTEM_ADV380_AS_DELIVERED.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv380_premortem_sci_20261203/MY_LIST_BEFORE_READING_THE_DELEGATE.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv380_premortem_sci_20261203/RESULT_ADV380_SCI_20261203.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv381_forecasts_ranks_1_3_sci_20261203/FORECASTS_ADV381_SCI_20261203.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv390_pup_cohort_brief_sci_20261203/COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv390_pup_cohort_brief_sci_20261203/COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL_PARTNER_COPY.md	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv390_pup_cohort_brief_sci_20261203/PREDICTIONS_ADV390_FIXED_BEFORE_COMPUTING.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv395_pup_brief_cold_read_sci_20261203/delegate_input/BRIEF.md	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv401_outcome_decision_map_sci_20261203/CITED_LINES.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv401_outcome_decision_map_sci_20261203/delegate_blind/INPUT_CITED_LINES.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv404_map_second_reader_sci_20261203/CITED_LINES_CURRENT.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv404_map_second_reader_sci_20261203/CITED_LINES_V11.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv404_map_second_reader_sci_20261203/delegate_blind/INPUT_CITED_LINES.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv423_strategy_allele_matrix_sci_20261204/MATRIX_STRATEGY_BY_ALLELE_CLASS_ADV423.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv423_strategy_allele_matrix_sci_20261204/delegate_blind/INPUT_CITED_LINES.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv423_strategy_allele_matrix_sci_20261204/delegate_blind/INPUT_MATRIX_AS_READ.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv423_strategy_allele_matrix_sci_20261204/delegate_blind/OUTPUT_READER.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv429_sterol_reach_rival_sci_20261204/delegate_blind/INPUT_CITED_LINES.md	E_work_records	0	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv459_partner_package_self_contained_sci_20261204/partner_package/COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv465_package_final_assembly_sci_20261204/partner_package_v2/COLLABORATOR_BRIEF_WWOX_PRESEIZURE_PUP_PANEL.md	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261120/CHECKPOINT_SCI_CONTINUATION_20261120_J.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/checkpoint_sci_20261120/CHECKPOINT_SCI_CONTINUATION_20261120_K.md	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/corroboration_independence_sci_20261128/term_sentences.tsv	E_work_records	8	14	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/engine_eval/target2/V1_REPORT_VERBATIM.txt	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/engine_eval/target2/V2_REPORT_VERBATIM.txt	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/deepening_he_20261116/engine_eval/target3/V1_REPORT_VERBATIM.txt	E_work_records	1	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/g_read_not_carried_audit_sci_20261119/G_AUDIT_AS_DELIVERED.md	E_work_records	0	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/gsk3_shared_premise_sci_20261120/GSK3_VS_OLIGODENDROCYTE_CLASS_ONE_UNIT_NOTE_SCI_20261120.md	E_work_records	1	3	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/gsk3_shared_premise_sci_20261120/UNIT_C_PRIORITY_EXPERIMENTS_V2_2_GSK3_PREMISE_PANEL_SCI_20261120.md	E_work_records	2	5	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_adv566_20261206/english_translation_20261206/HEADING_MAP_20261207.json	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/missing_observation_shortlist_sci_20261129/SHORTLIST_SCI_20261129.md	E_work_records	2	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/quote_number_scan_it_20261119/scan_items_it_20261119.tsv	E_work_records	3	11	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/rp037_stop_codon_levers_sci_20261121/PRODUCER1_REPORT_AS_DELIVERED_RP037_SCI_20261121.md	E_work_records	0	1	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/v3_one_page_sci_20261120/BROAD_PRIORITY_EXPERIMENT_V3_ONE_PAGE_SCI_20261120.md	E_work_records	0	2	HISTORY (dated record of what was said then): untouched
+disease-models/wwox/research/deepdive_manifests/PMID22193544.json	F_research_other	0	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/discovery_ledger_current.md	F_research_other	1	3	MOVES in batch 2: DL-MECH-064 (heading and body assert it); add a dated line, heading text is an anchor
+disease-models/wwox/research/drug_repurposing/README.md	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/batch_sci_20261105/map/open_questions_map.tsv	F_research_other	2	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/cards/D02_wnt_tankyrase.card.json	F_research_other	0	2	already hedged (ADV-712 / card withdrawal); no change
+disease-models/wwox/research/drug_repurposing/cards/D02_wnt_tankyrase.packet.json	F_research_other	0	2	already hedged (ADV-712 / card withdrawal); no change
+disease-models/wwox/research/drug_repurposing/cards/G01_lithium_gsk3.card.json	F_research_other	2	6	already hedged (ADV-712 / card withdrawal); no change
+disease-models/wwox/research/drug_repurposing/cards/G01_lithium_gsk3.packet.json	F_research_other	2	6	already hedged (ADV-712 / card withdrawal); no change
+disease-models/wwox/research/drug_repurposing/comparators_it39_20261109/output/comparators.tsv	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it22_p1_20261103/inputs_it22/questions.tsv	F_research_other	2	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it22_p1_20261103/inputs_it22/seeds.tsv	F_research_other	1	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it22_p1_20261103/inputs_it22_hnpc_arm/questions.tsv	F_research_other	2	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it22_p1_20261103/inputs_it22_hnpc_arm/seeds.tsv	F_research_other	1	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it44_20261110/eval_summary_it44.md	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it47_20261112/p4_gsk3/verify/decisive_propositions.tsv	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261120_2.md	F_research_other	2	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/CHECKPOINT_IT_20261124_1_ADDENDUM.md	F_research_other	1	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/apply_adv095_unit_a_open_questions_it_20261119.py	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/apply_adv100_it_20261120.py	F_research_other	1	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/apply_fifth_open_questions_it_20261120.py	F_research_other	1	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it59_20261119/packet_change_gsk3_it_20261120.py	F_research_other	3	7	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it9_p1_20261030/build_questions.py	F_research_other	2	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it9_p1_20261030/build_seeds.py	F_research_other	2	4	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it9_p1_20261030/questions.tsv	F_research_other	2	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/generation_it9_p1_20261030/seeds.tsv	F_research_other	1	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/gsk3_eif2b_20261107/output/README.md	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/gsk3_eif2b_20261107/output/chain.tsv	F_research_other	2	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/gsk3_eif2b_20261107/output/evidence.tsv	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/gsk3_inv09_20261107/output/evidence.tsv	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/gsk3_inv09_20261107/output/experiment.tsv	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/gsk3_inv09_20261107/output/probes.tsv	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/join/cards.json	F_research_other	4	14	DERIVED: regenerate with repurposing_join.py, then views
+disease-models/wwox/research/drug_repurposing/join/queries.json	F_research_other	2	2	DERIVED: regenerate with repurposing_join.py, then views
+disease-models/wwox/research/drug_repurposing/keap1_nrf2_sci46_20261111/S0_S1_before_search.md	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/keap1_nrf2_sci46_20261111/output/knockdown_arms.tsv	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_b.md	F_research_other	1	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/knowledge_contribution_trial_20261027/answer_c.md	F_research_other	2	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/mdt_phase1_he_20261129/judges/j1_pass1_lithium.tsv	F_research_other	1	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/needs/needs.json	F_research_other	2	6	already hedged (ADV-712 / card withdrawal); no change
+disease-models/wwox/research/drug_repurposing/nrf2_inv08_20261107/output/README.md	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/nrf2_inv08_20261107/output/wwox_table.tsv	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/openscientist_retest_20261108/inv08_nrf2/verify/items.md	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/p1_reconcile_it36_20261108/output/map.tsv	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/deepened_cases.json	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/ranking_it8_p9_20261029/ranking.json	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/research_portfolio.tsv	F_research_other	1	1	"different sense (""S9-independent substrate"" as a readout design); no change"
+disease-models/wwox/research/drug_repurposing/target_first_it15_qb_gsk3_20261101/PRE_REGISTRATION.md	F_research_other	1	5	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/target_first_it15_qb_gsk3_20261101/chain_qb.tsv	F_research_other	2	4	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/verify_it15_qb_20261101/README.md	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/drug_repurposing/view/index.de.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/view/index.en.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/view/index.es.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/view/index.fr.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/view/index.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/view/index_shareable.de.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/view/index_shareable.es.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/view/index_shareable.fr.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/view/index_shareable.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/view/shareable_package/index.html	F_research_other	6	20	DERIVED views: already hedged (ADV-712); regenerate after join
+disease-models/wwox/research/drug_repurposing/wwox_marginal_value_it8_p4_20261029/wwox_inputs_classified.tsv	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-09-27_wave2_audit_C.md	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-10-27_cardlink_independent_verification.md	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_claim035_wording_it59/AUDIT_PACKET.md	F_research_other	1	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_claim035_wording_it59/AUDIT_PACKET_2.md	F_research_other	1	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_claim035_wording_it59/AUDIT_REPORT_1_AS_DELIVERED.md	F_research_other	1	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_claim035_wording_it59/AUDIT_REPORT_2_AS_DELIVERED.md	F_research_other	2	4	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_packet_gsk3_it59/AUDIT_PACKET.md	F_research_other	2	4	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_packet_gsk3_it59/AUDIT_PACKET_2.md	F_research_other	2	6	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_packet_gsk3_it59/AUDIT_REPORT_1_AS_DELIVERED.md	F_research_other	1	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_packet_gsk3_it59/AUDIT_REPORT_2_AS_DELIVERED.md	F_research_other	1	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_repaired_sentences_it59/AUDIT_PACKET.md	F_research_other	2	6	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_repaired_sentences_it59/AUDIT_REPORT_AS_DELIVERED.md	F_research_other	1	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/locator_audits/2026-11-20_repaired_sentences_it59/SPEC.json	F_research_other	2	6	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/mirror_review_BATCH_20261019_006_and_harness.md	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/repurposing_10h_scientist-b_20261021.md	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/session_evaluations/2026-07-26_PMID22193544.md	F_research_other	1	4	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/session_evaluations/2026-09-27_BATCH_20260927_004_mirror_review.md	F_research_other	0	4	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/session_evaluations/2026-09-28_BATCH_20260928_004.md	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/session_evaluations/2026-09-28_BATCH_20260928_006.md	F_research_other	1	11	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_002.md	F_research_other	0	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/session_evaluations/2026-10-04_BATCH_20261004_004.md	F_research_other	3	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/session_evaluations/mirror_review_batches_20261004_002_003.md	F_research_other	2	3	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/wm_history_split_20260928/census_producer.json	F_research_other	1	1	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/wm_history_split_20260928/census_verifier.json	F_research_other	0	2	HISTORY (dated output of a past package): untouched
+disease-models/wwox/research/wm_history_split_20260928/promotion_verdicts.json	F_research_other	0	8	HISTORY (dated output of a past package): untouched
+framework/eval/benchmarks/BENCH-I-CLAIM-RETRIEVAL/i2_runs.jsonl	G_other	9	14	HISTORY (dated record of what was said then): untouched
+framework/protocols/prompt_batch_commit.md	G_other	1	2	HISTORY (dated record of what was said then): untouched
+framework/scripts/README.md	G_other	3	4	HISTORY (dated record of what was said then): untouched
+framework/scripts/test_aed_matrix.py	G_other	0	1	HISTORY (dated record of what was said then): untouched
+framework/state/state_history.md	G_other	1	3	HISTORY (dated record of what was said then): untouched
+learning/plan/PATHOGRAPH-TRANSPORT-CONSOLIDATION-001.md	G_other	1	1	HISTORY (dated record of what was said then): untouched
+learning/scientist/FINAL_SCIENTIFIC_SYNTHESIS_PMID32000863_v1.md	G_other	3	6	HISTORY (dated record of what was said then): untouched
+learning/scientist/HANDOFF_LETTORE_TEAM_PHASE1.md	G_other	2	2	HISTORY (dated record of what was said then): untouched
+learning/scientist/HARD_CASE_MINING_BENCHMARK_CANDIDATES_SCIC_v1.md	G_other	3	5	HISTORY (dated record of what was said then): untouched
+learning/scientist/HOSTILE_REVIEW_RECUSED_PROPOSITIONS_SCIC_v1.md	G_other	1	5	HISTORY (dated record of what was said then): untouched
+learning/scientist/PHASE1_PMID32000863_SCIC_FIRSTPASS_v1.md	G_other	3	5	HISTORY (dated record of what was said then): untouched
+learning/scientist/PHASE2_CROSS_REVIEW_LETTORE_v1.md	G_other	2	3	HISTORY (dated record of what was said then): untouched
+learning/scientist/PHASE2_CROSS_REVIEW_SCIC_v1.md	G_other	1	1	HISTORY (dated record of what was said then): untouched
+learning/scientist/PILOT_PMID32000863_GSK3B_LITHIUM_ADJUDICATION_LETTORE_v1.md	G_other	1	1	HISTORY (dated record of what was said then): untouched
+learning/scientist/SCHEMA_GAPS_PER_EDGE_OUTPUT_SCIC_v1.md	G_other	0	2	HISTORY (dated record of what was said then): untouched
+learning/scientist/SCIENTIST_TEAM_RECONCILIATION_PMID32000863_v1.md	G_other	4	6	HISTORY (dated record of what was said then): untouched
+learning/scientist/TEAM_PHASE1_LETTORE_02_EDGE_CLAIM016_CLAIM035.md	G_other	8	13	HISTORY (dated record of what was said then): untouched
+ledger/tasks/orchestrator/ORCH-ROADMAP-IT21-20261103.json	G_other	0	1	HISTORY (dated record of what was said then): untouched
+ledger/tasks/orchestrator/ORCH-ROADMAP-IT43-20261110.json	G_other	0	1	HISTORY (dated record of what was said then): untouched
+ledger/tasks/orchestrator/ORCH-SCI-ADV065-DEEPEN-20261118.json	G_other	1	1	HISTORY (dated record of what was said then): untouched
+reviews/scientist-b/HANDOFF_SCIB_TEAM_PILOT.md	G_other	0	1	HISTORY (dated record of what was said then): untouched
+reviews/scientist-b/HOSTILE_SCIENTIFIC_REVIEW_PMID32000863_v1.md	G_other	4	13	HISTORY (dated record of what was said then): untouched
+reviews/scientist-b/PHASE1_PATHOGRAPH_EDGE_ADJUDICATION_SCIB_v1.md	G_other	3	8	HISTORY (dated record of what was said then): untouched
+reviews/scientist-b/PHASE2_CROSS_REVIEW_SCIB_v1.md	G_other	0	2	HISTORY (dated record of what was said then): untouched
+reviews/scientist-b/PHASE3_REVISED_SYNTHESIS_SCIB_v1.md	G_other	3	8	HISTORY (dated record of what was said then): untouched
+reviews/scientist-b/PILOT_PMID32000863_GSK3B_LITHIUM_ADJUDICATION_SCIB_v1.md	G_other	0	1	HISTORY (dated record of what was said then): untouched
