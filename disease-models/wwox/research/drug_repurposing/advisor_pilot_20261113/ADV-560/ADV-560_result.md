@@ -121,7 +121,7 @@ record, and none is created.
 | Allele matrix `sci_allelematrix_20261204` (held on main) | class columns only; no per-variant row | **No change.** F237L belongs to class MSD (SDR missense) and no cell depends on it; the matrix file (`MATRIX_STRATEGY_BY_ALLELE_CLASS_ADV423.md`) names no F237 or Phe237 (grep, 2026-12-05) and names only Q230P, P252A, P282A and G137E as held examples |
 | RP-015 premises | no measured stability datum for any SDR missense beyond the Q230P, P252A, P282A, G137E arms | **No new premise.** The paper reports none; C4 values are predictions and the census records that ΔΔG has no demonstrated relation to measured abundance |
 | Variant-mechanism rows (decision named by the assignment) | F237L absent | **Does not enter as a measured variant.** It may be listed as a clinically reported, VUS-level SDR missense, a candidate for the matched-expression panel only if a later window chooses it (cost and value unmeasured here) |
-| Working-model registry | none | None. A VUS-level single-family report does not change a claim; wait for a second report or a functional datum |
+| Working-model registry | none | None. A VUS-level single-family report does not change a claim; wait for a second report or a functional datum. **Dated 2026-12-19 (ADV-718): this is a deliberate non-registration, with revival triggers, and it is now findable in the census update of 2026-12-19 and on RP-008; reasons in `ADV-716_result.md`.** |
 
 What the authors add beyond ClinVar: one more observation (a homozygous case with a named
 consanguineous family and infantile-onset epilepsy) for a variant that five diagnostic
