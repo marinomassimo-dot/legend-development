@@ -36,3 +36,20 @@ text.
 honest. **And do not add any particular the source does not already carry** — the change is one locator,
 nothing else. Check whether the paper is named elsewhere in the file before choosing the form, so the
 table stays internally consistent.
+
+---
+
+## Amendment — 2026-12-19T15:40Z (ADV), before this is applied
+
+**A second caution, from the ADV-702 verification of a different record.** That verification established
+that ages of this kind, in this literature, are **as of the date of the report that carries them** — and
+that two working notes had read "alive at age X" in a 2021 review as "alive in 2021", **which rests on
+the review's date and not on the primary's.**
+
+**The row this candidate touches carries an age with a vital status and the phrase "the oldest living
+patient on record in the held source".** **Whoever applies this should check whether that phrase inherits
+the same confusion**, and if it does, the citation added here should carry the as-of date with it.
+
+**This does not widen the change.** The candidate is still one locator in one cell. **But a citation that
+names the paper and not the as-of date would fix the attribution and leave the inference**, and the
+inference is the part that has already misled twice.
