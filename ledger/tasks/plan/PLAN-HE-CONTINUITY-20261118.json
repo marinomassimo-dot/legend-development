@@ -2247,15 +2247,24 @@
     },
     {
      "step": "2026-12-19 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new); ADV report on the first real view regeneration step line; next weekly branch hygiene about 2026-12-24; harness scout W52 due 2026-12-21 (GitHub leg web search only, say so in the report)",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "HE recall 2026-12-18",
      "accepted_at": "2026-12-18T00:55:28Z",
+     "updated_at": "2026-12-19T00:58:31Z",
+     "evidence": "2026-12-19 recall 00:53Z: concentration point 10 figures / 4 lines on main 54bf1a414, landed 5cc8c5355 (gate PASS, ls-remote verified); CI of the gate runs after the repair 6d5b86d8: 30 completed, 30 success, 1 open (#4194), the 23 failures of 2026-12-18 are all on commits without the repair and all the one storage-policy test; #4188 (b0963bfd) success; scout W51 TRIAGED, W52 due 2026-12-21 (web-search only); branch hygiene next about 2026-12-24"
+    },
+    {
+     "step": "2026-12-20 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new, and read the next completed runs for a failure different from any already known); ADV report on the first real view regeneration step line; next weekly branch hygiene about 2026-12-24; harness scout W52 due 2026-12-21 (GitHub leg web search only, say so in the report; the Gene Compass radar rows are held for the operator's routing, never written into the file without it)",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "HE recall 2026-12-19",
+     "accepted_at": "2026-12-19T00:58:31Z",
      "blocker": "next recall day; waits for the calendar",
      "unblock_when": {
-      "date": "2026-12-19"
+      "date": "2026-12-20"
      },
-     "updated_at": "2026-12-18T00:55:28Z"
+     "updated_at": "2026-12-19T00:58:31Z"
     }
    ]
   }
@@ -4001,6 +4010,13 @@
    "at": "2026-12-18T00:55:28Z",
    "source": "HE recall 2026-12-18",
    "step_sha256": "f6abf12ae802",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-19T00:58:31Z",
+   "source": "HE recall 2026-12-19",
+   "step_sha256": "c8d712bf4606",
    "reopened_block": false,
    "authorised_by": null
   }
