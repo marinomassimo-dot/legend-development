@@ -1,6 +1,6 @@
 # ADV-729 — result: the Figure 2 statement withdrawn and the dose wording applied (`BATCH_20261219_007`, MINOR, WM_v8.0 → WM_v8.1)
 
-Actor `orchestrator` (IT 59 successor), 2026-12-19. Candidate: [`CC-20261219-IT-ADV729-DOSE-FAMILY-01`](../../../commit_candidates/CC-20261219-IT-ADV729-DOSE-FAMILY-01.md). Text from ADV-723 §§2-4, repaired by ADV-726, followers from ADV-728. No fetch, no outside contact, no clinical photograph and no Figure 4B opened, no dose figure in anything written, SCI_CODEX material untouched.
+Actor `orchestrator` (IT 59 successor), 2026-12-19. Candidate: [`CC-20261219-IT-ADV729-DOSE-FAMILY-01`](../../commit_candidates/CC-20261219-IT-ADV729-DOSE-FAMILY-01.md). Text from ADV-723 §§2-4, repaired by ADV-726, followers from ADV-728. No fetch, no outside contact, no clinical photograph and no Figure 4B opened, no dose figure in anything written, SCI_CODEX material untouched.
 
 ## 1 · Part A — the false statement of the source (landed first, its own commit)
 
