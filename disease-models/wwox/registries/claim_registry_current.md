@@ -730,6 +730,7 @@ Unit statements, check 2026-11-25 (ADV-261, ADV-247, blind check batch 2, `BATCH
 
 ## CLAIM 035
 **Title:** WWOX is a direct, residue-mapped inhibitor of GSK3β through an Axin-like docking motif in the SDR domain (388–407 / L404); the inhibition is S9-independent and its neuronal output requires Tau
+**Reading note (2026-12-19, `CC-20261219-IT-WM103-NOTES-NARROWED-01`, ADV-715):** read the Evidence boundary field of this record (notes B1 to B6, added 2026-11-20) before citing the Title, the Summary or the Clinical meaning.
 **Status:** in observation
 **Type:** DATO (biochemistry, five orthogonal assays, one point mutation) + INFERENZA (transfer to the human neuron and to WWOX-DEE)
 **Pathway:** P1 neurodevelopment / GSK3β–Tau–microtubules; SDR domain function

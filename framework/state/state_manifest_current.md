@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261219_003
+last_batch_commit_id: BATCH_20261219_004
 last_batch_commit_date: 2026-12-19
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
 target_wm_version: WM_v7.29
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, starter ADV-706: one candidate filed 2026-11-25, unparked because it needs no decision). MINOR, WM_v7.29 preserved; scope in state_history.md section 4.
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, starter ADV-715: one candidate filed 2026-12-19, a retraction of an overclaim in three live notes and a pointer that asserts nothing). MINOR, WM_v7.29 preserved; scope in state_history.md section 4.
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -126,7 +126,7 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261219_BATCH_20261219_003
+last_lint_id: LINT_20261219_BATCH_20261219_004
 last_lint_date: 2026-12-19
 last_lint_result: WARN
 ```
