@@ -90,6 +90,8 @@ class RealData(unittest.TestCase):
         self.assertIn((7, 1), {(e[0], e[1]) for e in evq})                   # the AAV9 endpoint-families row: seven assertions, one paper
         self.assertGreater(sum(e[0] for e in evq), 0, "no row has an assertion: the test examined nothing")
         self.assertIn("author overlap is not counted", self.page)
+        # weekly delta 2026-12-19: "complete_fulltext_read x15" beside "1 distinct paper" read as fifteen reads; the count is per assertion of the card and the page says so
+        self.assertIn("one count per assertion and not per paper or per read", self.page)
 
     def test_needs_panel_matches_data(self):
         self.assertEqual(len(self.P["needs"]), 24)

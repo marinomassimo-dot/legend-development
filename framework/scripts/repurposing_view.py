@@ -3240,7 +3240,7 @@ function critHtml(p){
  function row(k,v){h+='<dt>'+k+'</dt><dd>'+v+'</dd>';}
  row('WWOX relevance',esc(c.wwox[0])+' WWOX-system observation(s) in the need; need scopes: '+esc(c.wwox[1].join(', ')||'none')+'; intervention assertion scopes: '+(scopes(c.wwox[2])||'none'));
  row('Direction / mechanism','L2 '+esc(lbl(c.dir[0]))+'; sources: '+esc(c.dir[1].join(', ')||'none')+'; targets: '+esc(c.dir[2].join(', ')||'none'));
- row('Evidence quality and independence',esc(c.evq[0])+' pertinent assertion(s) on '+esc(c.evq[1])+' distinct paper(s)'+(c.evq[3]?' ('+esc(c.evq[3])+' naming no paper)':'')+'; reading depth: '+(scopes(c.evq[2])||'none')+'. Shared sources are not independent confirmations; author overlap is not counted, so these papers may still come from one laboratory.');
+ row('Evidence quality and independence',esc(c.evq[0])+' pertinent assertion(s) on '+esc(c.evq[1])+' distinct paper(s)'+(c.evq[3]?' ('+esc(c.evq[3])+' naming no paper)':'')+'; reading depth of every assertion in the card(s), one count per assertion and not per paper or per read: '+(scopes(c.evq[2])||'none')+'. Shared sources are not independent confirmations; author overlap is not counted, so these papers may still come from one laboratory.');
  row('Counter-evidence',esc(c.ctr[0])+' measured-null assertion(s) for this intervention; '+esc(c.ctr[1])+' counter-evidence item(s) on the need (text in the need panel)');
  if(p.l2&&p.l2[4]&&p.l2[4].length)row('Certainty qualifiers of the role rows',esc(p.l2[4].map(function(i){return STR[i];}).join(' | ')));
  if(p.l3&&p.l3[7])row('Enzyme or cell-free assays (not readouts)',esc(p.l3[7]));
