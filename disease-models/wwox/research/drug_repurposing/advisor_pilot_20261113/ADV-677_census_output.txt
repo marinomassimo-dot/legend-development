@@ -1,0 +1,14 @@
+Population: the 5 cards holding a driving assertion (13 driving assertions, ADV-675); decisive paper per card from the driving assertions' own sources
+C01_aav9_wwox: decisive paper PMID 42422765; 1 driving of 2 assertions; 2 on that paper, 0 on other sources (statuses {}); other PMIDs cited: 0
+C04_aav9_endpoint_families: decisive paper PMID 42422765; 9 driving of 22 assertions; 22 on that paper, 0 on other sources (statuses {}); other PMIDs cited: 0
+D01_a51: decisive paper PMID 42397075; 1 driving of 3 assertions; 3 on that paper, 0 on other sources (statuses {}); other PMIDs cited: 0
+E02_ldh_inhibition: decisive paper PMID 42909904; 1 driving of 15 assertions; 5 on that paper, 10 on other sources (statuses {'-': 3, 'UNRESOLVED': 7}); other PMIDs cited: 9
+G01_lithium_gsk3: decisive paper PMID 32000863; 1 driving of 5 assertions; 5 on that paper, 0 on other sources (statuses {}); other PMIDs cited: 0
+Distinct decisive papers across the 5 cards: 4 ['32000863', '42397075', '42422765', '42909904']
+Same paper cited by two cards: ['42422765']
+Shared authors between papers (surname equal, and first initial equal where both are recorded; the JATS given-names of one paper were not parsed, so an empty initial matches any):
+  34268881 and 42397075: ['Aqeilan', 'Kustanovich', 'Steinberg', 'Stern']
+  34268881 and 42422765: ['Abudiab', 'Aqeilan', 'Repudi']
+  42397075 and 42422765: ['Aqeilan']
+Pairs of decisive papers with NO shared author: [('32000863', '42397075'), ('32000863', '42422765'), ('32000863', '42909904'), ('42397075', '42909904'), ('42422765', '42909904')]
+Pairs of decisive papers WITH a shared author: [('42397075', '42422765')]

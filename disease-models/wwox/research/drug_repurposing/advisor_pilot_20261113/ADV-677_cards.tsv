@@ -1,0 +1,6 @@
+card	paper_carrying_decisive_numbers	assertions	driving	assertions_on_that_paper	assertions_on_other_sources	status_of_those_other_assertions	other_pmids_cited	card_states_about_replication
+C01_aav9_wwox	42422765	2	1	2	0	{}	-	One laboratory; no replication; support is intra-study.
+C04_aav9_endpoint_families	42422765	22	9	22	0	{}	-	One laboratory; no replication; support is intra-study.
+D01_a51	42397075	3	1	3	0	{}	-	No replication of the organoid work is recorded in the selected papers.
+E02_ldh_inhibition	42909904	15	1	5	10	{"-": 3, "UNRESOLVED": 7}	25792327,31539780,34268881,36278433,38443647,39769031,41380592,41570991,42035940	No independent replication of any fly row is held; the organoid rows are one laboratory's deposit.
+G01_lithium_gsk3	32000863	5	1	5	0	{}	-	One laboratory, one experiment; no replication.
