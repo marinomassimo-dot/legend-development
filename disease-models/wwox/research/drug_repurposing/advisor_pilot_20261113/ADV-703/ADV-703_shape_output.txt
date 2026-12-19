@@ -1,0 +1,21 @@
+REVIEW findings 292 in 215 files (the gate gives one per file and code)
+by code: [('DESCRIBED_INDIVIDUAL_NEAR_ALLELE', 105), ('SINGLE_PATIENT_NEAR_ALLELE', 75), ('DESCRIBED_INDIVIDUAL_ATTRIBUTED', 46), ('PARENT_OF_ORIGIN_ATTRIBUTED', 40), ('CLINICAL_CASE_ATTRIBUTED', 10), ('AGE_NEAR_ALLELE', 5), ('CLINICAL_CASE_CELL_SYSTEM', 4), ('CONCENTRATION_FIGURE', 4), ('GEOGRAPHIC_CASE_ATTRIBUTED', 2), ('PUBLIC_BIBLIOGRAPHIC_AUTHOR', 1)]
+by file class: [('advisor_pilot results', 70), ('drug_repurposing (other)', 69), ('research (other)', 61), ('wwox (other)', 47), ('commit_candidates', 21), ('wwox registries/state', 19), ('framework/eval', 3), ('framework (other)', 1), ('framework/state', 1)]
+by extension: [('.md', 195), ('.tsv', 29), ('.json', 24), ('.html', 22), ('.jsonl', 14), ('.txt', 6), ('.py', 2)]
+near-allele family 185 in 151 files, by what the flagged line holds:
+    83 the person word only
+    44 a generated page or data blob (the whole blob is the line)
+    41 one of age/onset, relation, treatment
+    10 an age or onset AND a relation or treatment on the line
+     7 negated (not a patient ...)
+pointers to the lines with two kinds of detail (path:line, nothing quoted):
+  disease-models/wwox/analysis/ft117_pmid30853297_read_20260921.md:21
+  disease-models/wwox/research/deepdive_manifests/PMID33916893.json:367
+  disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/adv413_endpoints_age_windows_sci_20261204/RESULT_ADV413_SCI_20261204.md:54
+  disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/g_read_not_carried_audit_sci_20261119/G_AUDIT_AS_DELIVERED.md:68
+  disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_i2_semiology_20261116/extraction_v1/children.tsv:3
+  disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/brainstorm_20261116/it_i2_semiology_20261116/extraction_v1/exposures.tsv:58
+  disease-models/wwox/research/drug_repurposing/batch_sci_20261105/verify/review_A/review_A.tsv:8
+  disease-models/wwox/research/drug_repurposing/generation_it59_20261119/f237l_placement_it55_20261207/RESULT.md:17
+  disease-models/wwox/research/fulltext_dossiers/PMID35792847.md:24
+  disease-models/wwox/research/fulltext_dossiers/PMID35792847.md:55
