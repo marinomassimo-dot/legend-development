@@ -1,0 +1,24 @@
+# ADV-717 result (HE, 2026-12-19): the condition half-fired; the proposal as stated does not survive it, a narrower reading does not yet justify a tool
+
+Report only. **Nothing built, committed as a tool or edited except the §13 count.** Measurements ran in a scratch shell over tracked files. No dose, no individual-level description. Not medical advice.
+
+## 1. Did my own condition fire?
+The condition I wrote: **two corrections** whose followers were found by someone else after landing, **and** a design with the fourth exclusion tested for recall on a paraphrased follower. Honest count today:
+* **Corrections: still one** (the withdrawal of "S9-independent inhibition" on 2026-11-20). The adverb "S9-independently" is a **second follower form of the same correction**, found by the orchestrator after my inventory, not a second correction. So the first half has fired for **followers (two forms, two finders)**, not for **corrections (one)**. I am updating the §13 count to say exactly that, without calling the condition met.
+* **Design:** the orchestrator's proposal exists. It fails my recall test in the form stated (section 2) and passes only through an accident of this card (section 3).
+
+## 2. Question 1: does the proposal inherit the recall hole? Yes, as stated
+The needs row at its pre-repair state (the commit before ADV-712): literal "S9-independent inhibition" **0 hits**; "S9-independent docking" 1; "S9-independently" 1. A check that searches the withdrawn phrase literally (the one the card quotes in its withdrawal sentence, "S9-independent inhibition") finds **none of the two known followers.** The withdrawal named the noun "inhibition"; one follower used "docking", the other an adverb.
+
+## 3. Why the orchestrator's measured benefit is nevertheless real, and why it is luck
+The 2026-11-20 commit that wrote the withdrawal into the card **quoted two phrases**: the long one and, a sentence earlier, the bare "S9-independent" ("the phrase 'S9-independent' occurs nowhere in its text"). Both of the known follower forms contain the bare phrase as a substring. So a check that tests **every quoted phrase in a withdrawal sentence, as a substring**, would have flagged the needs row on 2026-11-20. **That is a property of how this card was written, not of the check:** had the author quoted only the long form (the more natural withdrawal), the check is silent. The benefit is real for this case and is not a measure of the design.
+
+## 4. Question 2: if it stems, does it fall back into the 58? Depends on scope, and scope is what makes it reading-sized
+* **Free stem over the repository: yes.** In a crude extraction of the quoted phrases on withdrawal lines in registries, cards, needs and analysis (770 distinct, 400 tested; JSON noise is included, so read the figure as order of magnitude), **300 of 400 have a first word on more than 100 lines.** Not usable.
+* **Stem restricted to the files that feed a published page** (needs, cards, join; the pages are generated from them): for this case, occurrences of "S9-independen*" now: **11 in 5 files: 9 sit inside a withdrawal sentence, 2 are in `join/queries.json` origin titles that faithfully copy CLAIM 035's Title as it stands.** At the pre-repair commit the same scope would have shown **4 candidates: 2 true stale followers (needs row, both forms), 2 faithful copies.** That is reading-sized (a person reads four lines), and shows the new problem: **the two faithful copies would stay red until CLAIM 035 Part 2 lands**, possibly for weeks. A check that cannot be made green for a legitimate reason is ignored (ADV's own finding of today); as an advisory line it is tolerable.
+
+## 5. Denominator
+Cards and needs: 16 files carry a withdrawal word; the lines that quote a phrase beside it are **7 of 25.** Cases the design could ever act on are therefore few, and one of them has just been worked by hand. **One more measurement would decide it** (named, not run): replay the design over the earlier withdrawals in cards and needs (the 7 quoted-phrase lines) and count how many had a follower in the publishing chain that someone later found. If the answer is zero or one besides this case, the design has fired on a single event.
+
+## 6. Answer
+**The proposal as stated inherits the hole (0 of 2 known follower forms); its benefit on 2026-11-20 came from a second quoted phrase.** The reading that works is narrower: substring match of every quoted phrase of a withdrawal sentence, **only in the files that feed a published page**, **advisory** (never red), with the faithful copies listed as such. I do not recommend building it on one case; the count in the §13 row now says: one correction, two follower forms, design not yet passing the recall test, and names the replay above as the measurement that would decide. The habit row and 4.2.1 item 7 already cover the hand version, and the adverb is the case for their wording "stem and paraphrases, including other word forms".
