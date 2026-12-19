@@ -1,0 +1,9 @@
+files scanned 5217 | review-bearing files tier1 58 tier2 2
+documents tier1 38 (incl UNKEYED) | tier2-only 2
+tier1 documents mentioning WWOX 5 | with a substitution mention 2 | natural 1 | six 1
+by rule (tier1 files): name 2 marker 30 jats 29
+documents with a PDF 359 | unkeyed PDFs 30
+  held only as PDF (no xml/html/txt/docx form): 15 | of which WWOX-mentioning 11
+  PDF documents with no standalone image and >=1 embedded image >=200 px: 228 | WWOX-mentioning 98
+  same, held only as PDF: 12 | WWOX-mentioning 10
+  WWOX-mentioning PDF documents: 175 | of those with substitution mention 66 | six 19
