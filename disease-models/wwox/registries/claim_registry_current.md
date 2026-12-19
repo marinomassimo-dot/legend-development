@@ -250,7 +250,7 @@ Unit statements, check 2026-11-25 (ADV-261, ADV-247, blind check batch 2, `BATCH
 > intermediate behaviour. The step reading is **strengthened, not established**, by four dose
 > levels across two figures (Fig 2B's 4 × 10¹⁰ and 8 × 10¹⁰ hSynI/WPRE-free arms, no survivors;
 > then 1.23 × 10¹¹ and 2.63 × 10¹¹) — **different cohorts in different experiments**, with the
-> text-versus-panel discrepancy at 8 × 10¹⁰ still unresolved in favour of the text. 🟢 **Nothing in
+> text-versus-panel discrepancy at 8 × 10¹⁰ still unresolved in favour of the text. [Corrected 2026-12-19, `BATCH_20261219_007`, ADV-729: «no survivors» for the two Figure 2 arms is withdrawn: the held text reports the lower of the two Figure 2 doses insufficient to rescue lethality and the higher «associated with improved outcomes, including rescue of lethality», and the paper's own manifest (`PMID42422765.json` L593 and L608) has carried that correction since 2026-10-23; both arms are plotted only to about day 25 and day 27, so they say nothing on durability. The «strengthened» of the sentence above rested on that reading and is withdrawn with it: the step reading is not established, and the two Figure 2 arms are too briefly plotted to bear on it either way; the text-versus-panel discrepancy named here is closed in the text's favour. The sentence stays as written, as history.] 🟢 **Nothing in
 > this adjudication depends on the unit ambiguity**, and the `PREMISE_TAG` on the dose ceiling,
 > the configuration boundary and the `REVIVAL_TRIGGER` are unchanged and re-affirmed: an
 > **intermediate-dose arm, defined as a fraction of the primary's HD**, remains the single most
