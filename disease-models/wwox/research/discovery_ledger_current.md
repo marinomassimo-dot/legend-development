@@ -3510,7 +3510,7 @@ WWOX absent or reduced in **58%** of 83 samples from 51 patients against 12 cont
 - **What it is NOT.** It is not a toxicity finding: no endpoint here measures damage, and an overshoot of a marker is not a phenotype. It does not touch electrophysiology — the firing **is** normalized (`P = 0.7681`, parents vs rescued patient organoids), and the audit was explicit that nothing in this series concerns firing or Ca²⁺.
 - **`PREMISE: DEFAULT_FROM_TEXTBOOK`** on the never-written assumption that *more restored WWOX is monotonically better*. It is a research target, not a foundation.
 - **REVIVAL_TRIGGER:** a **titrated** rescue series, with the wild-type comparator drawn **at every dose** and at least one cortical patterning endpoint. It would falsify the non-monotonicity, or measure it.
-- **Interconnections:** [[claim_registry_current#CLAIM 002]] (candidate `CC-20260909-34268881-01`) · [[claim_registry_current#CLAIM 032]] (lower threshold — this one is the upper) · [[claim_registry_current#CLAIM 011]] (threshold against dose-response continuum, same form of error) · `PMID 42422765` Fig S8 (comparison never drawn).
+- **Interconnections:** [[claim_registry_current#CLAIM 002]] (candidate `CC-20260909-34268881-01`) · [[claim_registry_current#CLAIM 032]] (lower threshold — this one is the upper) · [[claim_registry_current#CLAIM 011]] (threshold against dose-response continuum, same form of error) · `PMID 42422765` Fig S8 (comparison never drawn). [2026-12-19, `BATCH_20261219_007`, ADV-729: «threshold against dose-response continuum» is superseded: two long-term arms cannot tell a threshold from a steep gradient; CLAIM 011 is now in observation.]
 
 #### Two adjacent negatives, anchored because nobody had anchored them
 
