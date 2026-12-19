@@ -3,6 +3,14 @@
 State as of 2026-11-16 08:0xZ (programme started 07:10Z; closing synthesis not before 15:10Z). Mechanism matching only: no dose, no recommendation to use any agent; BLOCK-1 not yet applied to any agent.
 
 ## Item 3, antiseizure agents: what the matrix says and does not say
+
+> **[Dated correction, 2026-12-19T19:57:59Z, ADV — ADV-731 found this draft still asserting two sentences the blind audit of 2026-11-16 withdrew (`f8d588f4d`, which corrected `CLOSING_SYNTHESIS.md` A2 and A3 but not this draft; the audit was of one named document, so nobody looked here for 33 days).]**
+>
+> **Withdrawn, first bullet below:** «every scoring thread comes from ONE origin» and «the only independent origin on the inhibition axis is Aldaz 2019 (hippocampal PV+ loss)». **What holds instead:** the five-way tie is produced by one origin only in the sense that **the three threads carrying the top set** (T1 NMDAR-dependent bursts, T2 reduced inhibition, T13 intrinsic excitability) all come from Breton 2021; **other threads in the matrix do come from other sources** (Cheng 2020, Mierau 2004, Steinberg, a PV marker) and simply do not drive the top set.
+>
+> **Withdrawn, second bullet below:** «The only agent with a WWOX experiment is ethosuximide». **What holds instead:** **two** agents had a WWOX experiment (PTZ-provoked seizure score in Wwox-null pups); ethosuximide is the one whose WWOX specificity is not shown, for the reasons the bullet gives.
+>
+> The bullets below are left as written and dated 2026-11-16: this is a running synthesis, not a current file, and a dated record is not rewritten. Read this box first.
 * Classes, seizure endpoint, P13-P15 (frozen at f5b71a3f4345, rule.json sha256 679a6089..., 244 cells, 16 threads): a five-way top tie at 9 (NMDAR pore blockers, GABA-A positive modulators other than benzodiazepines, benzodiazepines, sodium-channel blockers, valproate-type). With the single origin collapsed the top set is three classes (NMDAR pore blockers, GABA-A PAM, benzodiazepines). Informativeness 0.67 (weak) and 0.80.
 * Why it is weak, and the result in itself: every scoring thread comes from ONE origin (Breton 2021, neocortical bursts, absent in hippocampus). The origin hunt (SCI, 12 of 12 quotes checked) found NO independent origin for T1, T2, T13; the only independent origin on the inhibition axis is Aldaz 2019 (hippocampal PV+ loss), a different region. The GABA-axis conclusion is region-confounded as well as single-origin.
 * A specific agent: NOT supported. No cell discriminates two agents inside a class, the generator therefore prints no agent ranking. The only agent with a WWOX experiment is ethosuximide and its WWOX specificity is not shown (no drug-by-genotype test; the extraction cannot exclude a proportional effect; lithium acts in all genotypes).
