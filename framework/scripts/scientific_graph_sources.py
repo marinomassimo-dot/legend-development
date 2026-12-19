@@ -211,6 +211,17 @@ def manifest(g, path, body):
         for relation in ("contradicts", "qualifies"):
             if entry.get(relation):
                 g.link(nid, path + "|" + str(entry[relation]), relation, path + "|" + pointer)
+        # A `contradicts_locator` that names ANOTHER entry is a correction of that entry: the same
+        # "contradicts" relation, carrying the declared words, so the corrected entry can point to it
+        # wherever edges are shown. A declaration that names the entry itself is that entry's own
+        # revision note (359 of the 360 in the corpus on 2026-12-19) and is not a pointer to anything.
+        declared = entry.get("contradicts_locator")
+        if isinstance(declared, dict) and isinstance(declared.get("entry"), int) \
+                and not isinstance(declared["entry"], bool):
+            where = declared.get("manifest")
+            target = (where if isinstance(where, str) and where else path) + "|entries[" + str(declared["entry"]) + "]"
+            if target != path + "|" + pointer:
+                g.link(nid, target, "contradicts", path + "|" + pointer, compact(declared.get("what_changed", "")))
 
 
 def assertion_locators(locator):

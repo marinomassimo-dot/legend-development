@@ -2,9 +2,11 @@
 
 ## WWOX loss-of-function (WOREE / WWOX-DEE) — disease-level working model
 
-**Version:** WM_v8.3_2026-12-19
+**Version:** WM_v8.4_2026-12-19
 **Date baseline:** 2026-03-28
-**Last update:** 2026-12-19 — `BATCH_20261219_009` (**MINOR** — MANUAL, ACTOR_ID `orchestrator`, task ORCH-ROADMAP-IT59-20261119, ADV-739, second line; text-only, §21d; Mirror not a precondition, role contract amended 2026-09-05): one candidate propagated (`CC-20261219-IT-ADV739-CLAIM011-L273-01`). `CLAIM 011` PREMISE_TAG paragraph: a dated bracket after «~80% survival to 300 days at the high dose» gives the measured plateau of the paper's manifest (76 to 77% against 71 to 72% for the wild-type control). No claim created or reversed, no Status changed. Full account and the previous notes: [`working_model_history.md`](working_model_history.md).
+**Last update:** 2026-12-19 — `BATCH_20261219_010` (**MINOR** — MANUAL, ACTOR_ID `orchestrator`, task ORCH-ROADMAP-IT59-20261119, ADV-744; text-only, §21d; Mirror not a precondition, role contract amended 2026-09-05): one candidate propagated (`CC-20261219-IT-ADV744-HEDGE-01`). The clause «about day 77 or about day 79, neither chosen» that `BATCH_20261219_008` put into the `CLAIM 011` flag paragraph is removed: the manifest entry's own second correction of 2026-10-24 replaced day 79 with day 77, so there is no live spread; the bracket now states about day 77 and notes that the adjudication block below, dated 2026-10-21, predates that correction. The same clause is removed from eleven dated brackets in the analysis notes. No claim created or reversed, no Status changed. Full account and the previous notes: [`working_model_history.md`](working_model_history.md).
+
+**Previous update:** 2026-12-19 — `BATCH_20261219_009` (**MINOR**, `WM_v8.3`): `CLAIM 011` PREMISE_TAG paragraph carries the measured survival plateau beside the old figure. The full note is in [`working_model_history.md`](working_model_history.md).
 
 **Previous update:** 2026-12-19 — `BATCH_20261219_008` (**MINOR**, `WM_v8.2`): `CLAIM 011` flag paragraph carries the measured Figure 3B survival values beside the old figures. The full note is in [`working_model_history.md`](working_model_history.md).
 
