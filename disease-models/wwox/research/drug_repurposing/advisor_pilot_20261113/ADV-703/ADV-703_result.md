@@ -43,3 +43,6 @@ The sample of 16 had the same make-up: description of a **published** case or pa
 
 ## Verdict, one line
 The set is dominated by one known limit (a published case or pair described beside the reference allele, with or without the paper in reach) plus generated blobs and method sentences; it needs nothing, and ten lines in nine files are the only ones worth a human reading.
+
+## Addendum, 2026-12-19 (after ADV's read of the ten lines): the unattributed share is overstated
+Table rows keyed by a **bare PMID** (digits without the string `PMID`) are attributed to a paper by their row key, but neither the gate's study-identifier test nor my line-feature pattern sees them, so such rows count as "no study named nearby" in the 185. The 185 is therefore an upper bound on the unattributed share, and a re-run should expect it. Of the ten lines, ADV read all ten: nine carry their source (four by the file name, two by a citation inside the row, one by an evidence-reference column, one by the bare PMID in the row's first column); one names no source and became a citation-defect candidate. This is a reporting limit, not a sensitivity one: the gate's listing is unchanged and the stated counts stand as counts of what the tests could see.
