@@ -794,3 +794,20 @@ manifest pins **`7dba7f1de567…`**, and the declared figure artifact
 `FULLTEXT_READ_RECEIPT` therefore cannot and should not be recorded**: the ledger refused it, correctly,
 because a re-downloaded copy is not the artifact the August receipt was written against. See
 `disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-668_followup_A141T_source_read_20261219.md`.
+
+---
+
+**Update 2026-12-19 (ADV, second update of this date) — `G372R`: the evidence was contested at review,
+and the challenge is held here.** This census records the `G372R` entry as qualitative, with no
+densitometry and a comparator arm that is itself a carrier genotype, and notes that the iPSC
+corroboration sits in an Appendix figure PMC does not distribute. **The journal's peer-review file IS
+held** — `files/supplement/PMID34268881_r2/EMMM-13-e13610-s007.pdf` — and a reviewer there objects on
+three grounds this census does not carry: the blot **lacks a wild-type comparator**, the **image quality
+of the affected samples** is called insufficient, and the reviewer reads an **internal contradiction**
+between the expression ordering and the phenotype conclusions. **The authors answered and disagreed, and
+the paper was published after the exchange**; this is a contested measurement, not a withdrawn one, and
+no claim here is retracted on its account. Checked before writing: `"wt iPSC"` and `"bad quality"`
+appear nowhere else in this repository. **Peer-review files are a source class the programme's
+instruments do not reach** — PDFs, so an image sweep skips them; rarely naming a variant near a
+measurement, so a proximity window misses them. See
+`disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-669_peer_review_file_G372R_20261219.md`.
