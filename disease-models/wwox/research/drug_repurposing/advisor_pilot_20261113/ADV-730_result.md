@@ -37,6 +37,8 @@ The only new follower that counts is one the proposed shape cannot reach: the co
 ## 5. What this changes in the habit row (not applied: the perimeter was read-only)
 The §13 row ends "Today it is one such instance". That is now out of date. The first half of its re-open condition (two corrections whose followers are found by someone else after landing) **is met**: S9, the lactate count, and outside the chain the dose wording. The second half (a design tested for recall on a paraphrased follower) **is not**: the quoted-substring design misses the lactate follower. The row stays, with that sentence replaced.
 
+**Dated correction (HE, 2026-12-19, found during ADV-731; the text above is kept):** the §13 row never contained "Today it is one such instance". That sentence was the instruction in the ADV-713 assignment, and I quoted it as if it were the shipped row. The row's last sentence was the ADV-717 count, which is the one now replaced.
+
 **Lesson for the hand search** the row already prescribes: the lactate follower is found by searching the corrected statement in the **other language** and in the cards built from it, not by the phrase the correction quotes.
 
 ## 6. Owed to whoever owns the cards
