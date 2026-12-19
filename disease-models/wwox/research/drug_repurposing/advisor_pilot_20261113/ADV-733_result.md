@@ -45,3 +45,5 @@ After the repair on the same 98 rows: rows with a detected output 66 → 89 (23 
 ## What the host can do now
 
 Read the flag again from the next tick: three rows is a list worth reading (and two of them are explained above). Stop counting a missing TAKEN as inaction; it has been absent for all 98.
+
+*Dated correction (HE, 2026-12-19, on ADV's check of the three remaining flags): ADV-724 and ADV-725 were not message replies. Their deliverable was an acknowledgement file in the shared meeting directory, which lives under `files/` and is gitignored, so a detector that reads git commits cannot see it by construction, however it filters subjects. The flag is right that no commit exists and wrong that nothing was delivered: a structural limit, not changed here. ADV-709 is a true non-take of work that was dropped when its first recipient stood down; the flag there is correct.*
