@@ -32,9 +32,9 @@ annotations is reported below whatever it happens to be.
 | …undirected edges they collapse into | 46 |
 | Edges carrying a declared relation type | 0 |
 | Nodes carrying a biological scale | 0 |
-| Deep-dive manifests read | 599 |
+| Deep-dive manifests read | 600 |
 | …of which bound to at least one claim | 97 |
-| Propositions scanned | 9702 |
+| Propositions scanned | 9722 |
 | …carrying a relational connective | 2047 |
 | …locator-backed candidates | 2007 |
 | …locator-backed and bound to a claim | 453 |
@@ -377,7 +377,7 @@ carried no connective from the lexicon.
 
 ## Provenance
 
-Derived from 602 input files; digest
-`956185ae0b4e1976`. Sources: the claim, paper and
+Derived from 603 input files; digest
+`1c3f52675ebabcbe`. Sources: the claim, paper and
 working-model registries, and every deep-dive work manifest.
 
