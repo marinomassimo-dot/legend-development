@@ -236,9 +236,12 @@ class SharedRead(unittest.TestCase):
 NOW = ci_runs.parse_time("2026-11-24T22:00:00Z")
 
 
-def gate(n, status, created, conclusion=None, name="Public release gate", branch="main"):
-    return {"run_number": n, "name": name, "status": status, "conclusion": conclusion, "head_sha": f"{n:08x}" + "0" * 32,
-            "head_branch": branch, "event": "push", "created_at": created}
+def gate(n, status, created, conclusion=None, name="Public release gate", branch="main", updated=None):
+    run = {"run_number": n, "name": name, "status": status, "conclusion": conclusion, "head_sha": f"{n:08x}" + "0" * 32,
+           "head_branch": branch, "event": "push", "created_at": created}
+    if updated:
+        run["updated_at"] = updated
+    return run
 
 
 class Queue(unittest.TestCase):
@@ -297,6 +300,50 @@ class Queue(unittest.TestCase):
         self.assertIn("rate limit", err.getvalue())
         with mock.patch.object(ci_runs, "slug", return_value="o/r"), mock.patch.object(ci_runs, "fetch_recent", side_effect=OSError("down")), contextlib.redirect_stderr(err):
             self.assertEqual(ci_runs.main(["queue"]), 2)
+
+
+
+class QueueDurations(unittest.TestCase):
+    """ADV-692: how long completed runs took, so an open run's age can be placed among them instead of against a quoted number."""
+    @staticmethod
+    def runs(minutes, extra=()):
+        out = [gate(100 + i, "completed", "2026-11-24T10:00:00Z", "success", updated=f"2026-11-24T{10 + m // 60:02d}:{m % 60:02d}:00Z") for i, m in enumerate(minutes)]
+        return out + list(extra)
+
+    def test_successful_durations_give_the_bracket_from_the_push_to_the_last_update(self):
+        d = ci_runs.queue_view(self.runs([40, 50, 60, 70, 80]), NOW)["durations"]
+        self.assertEqual((d["success_runs"], d["min"], d["median"], d["max"]), (5, 2400.0, 3600.0, 4800.0))
+        self.assertEqual(d["p25"], 3000.0)
+
+    def test_a_cancelled_or_failed_run_is_listed_apart_and_never_shortens_the_bracket(self):
+        extra = [gate(1, "completed", "2026-11-24T10:00:00Z", "cancelled", updated="2026-11-24T10:01:00Z"),
+                 gate(2, "completed", "2026-11-24T10:00:00Z", "failure", updated="2026-11-24T11:30:00Z")]
+        d = ci_runs.queue_view(self.runs([60, 60, 60], extra), NOW)["durations"]
+        self.assertEqual((d["min"], d["max"]), (3600.0, 3600.0))
+        self.assertEqual(d["other_seconds"], {"cancelled": [60.0], "failure": [5400.0]})
+
+    def test_an_open_run_is_placed_among_the_successes_not_judged(self):
+        open_run = gate(200, "in_progress", "2026-11-24T20:45:00Z")                      # 75 minutes old at NOW (22:00)
+        view = ci_runs.queue_view(self.runs([40, 50, 60, 70, 80], [open_run]), NOW)
+        self.assertEqual(view["rows"][0]["longer_than"], 4)                               # 75 min: past 40, 50, 60, 70 and not past 80
+        line = ci_runs.render_queue(view)[1]
+        self.assertIn("(longer than 4 of 5 successful runs)", line)
+        self.assertNotIn("stuck", "\n".join(ci_runs.render_queue(view)).split("LIMITS")[0])
+        older = gate(201, "in_progress", "2026-11-24T19:00:00Z")                         # 3 h old: longer than every success
+        self.assertIn("longer than all 5 successful runs, whose longest took 1h20m", ci_runs.render_queue(ci_runs.queue_view(self.runs([40, 50, 60, 70, 80], [older]), NOW))[1])
+
+    def test_no_successful_run_says_so_instead_of_printing_zeros(self):
+        lines = ci_runs.render_queue(ci_runs.queue_view([gate(9, "completed", "2026-11-24T19:00:00Z", "failure", updated="2026-11-24T19:30:00Z")], NOW))
+        self.assertTrue(any("no successful completed run in this list, so no distribution (not zero)" in l for l in lines))
+
+    def test_a_completed_run_without_timestamps_is_counted_not_guessed(self):
+        view = ci_runs.queue_view([gate(9, "completed", "2026-11-24T19:00:00Z", "success")], NOW)
+        self.assertEqual((view["durations"]["success_runs"], view["durations"]["unusable"]), (0, 1))
+
+    def test_the_limits_ride_with_every_printout(self):
+        text = "\n".join(ci_runs.render_queue(ci_runs.queue_view(self.runs([50, 60]), NOW)))
+        self.assertIn("not a calibrated threshold", text)
+        self.assertIn("runs still open are not in it", text)
 
 
 if __name__ == "__main__":
