@@ -12,7 +12,10 @@ reverts a path only after checking that what the primary held is in the worktree
 
 What `run` does, per path the primary shows as modified or untracked (the whole checkout unless `--path` narrows it):
   * untracked: copied to the worktree when absent there; already identical there counts as carried; a different file there is a CONFLICT and nothing is touched;
-  * modified by additions only (the shape of every ledger and table the host appends to): the added lines the worktree lacks are appended, in order; a line already there is not added twice;
+  * an id-keyed TSV (first header cell `id`, one record per line) is carried BY ID, never by line: a row the primary changed is added when the id is absent, replaced in place when the
+    worktree still holds the base row, already there when identical, and a CONFLICT when the worktree's row differs from both (both sides edited that id): nothing is written to the file,
+    the ids are named, exit 1; after the carry no id may occur twice in the worktree file (ADV-671/2026-12-19: a line-wise carry made two RP-062 rows);
+  * modified by additions only (the shape of every ledger the host appends to): the added lines the worktree lacks are appended, in order; a line already there is not added twice;
   * modified in any other way (an edit or a deletion): the primary's diff is applied to the worktree with `git apply --3way`; a refusal leaves the path alone and names it;
   * VERIFY: every line the primary holds that its own HEAD does not (or the whole file when untracked) is present in the worktree file. Only then is the primary reverted for that path
     (`git checkout HEAD -- <path>`, or removing the one untracked file). Never `reset --hard`, never `clean`, never a path outside the plan.
@@ -69,6 +72,93 @@ def present(worktree: Path, path: str, lines: list[str]) -> list[str]:
     return [line for line in lines if line.strip() and line not in have]
 
 
+def _keyed_lines(text: str) -> dict[str, str] | None:
+    """id -> line for a TSV whose header's first cell is `id` and whose records are one per line; None when the file is not of that shape."""
+    lines = text.split("\n")
+    if lines and lines[-1] == "":
+        lines = lines[:-1]
+    if not lines or lines[0].split("\t")[0] != "id":
+        return None
+    out: dict[str, str] = {}
+    for line in lines[1:]:
+        key = line.split("\t")[0]
+        if key in out or not key or line.count("\"") % 2:   # a repeated id, an empty id, or an unbalanced quote (a record that spans lines)
+            return None
+        out[key] = line
+    return out
+
+
+def keyed_plan(root: Path, worktree: Path, path: str) -> dict | None:
+    """For an id-keyed TSV: what the primary changed, by id, against what the worktree holds. None when the path is not an id-keyed TSV in the primary."""
+    if not path.endswith(".tsv") or not (root / path).is_file():
+        return None
+    now = _keyed_lines((root / path).read_text(encoding="utf-8", errors="replace"))
+    if now is None:
+        return None
+    head_text = git(root, "show", f"HEAD:{path}").stdout
+    head = _keyed_lines(head_text) if head_text else {}
+    if head is None:
+        return None
+    wt_text = (worktree / path).read_text(encoding="utf-8", errors="replace") if (worktree / path).is_file() else ""
+    wt = _keyed_lines(wt_text) if wt_text else {}
+    if wt is None:
+        return {"error": "the worktree's copy has a repeated or empty id, or records that span lines: not carried by id"}
+    plan = {"add": [], "replace": [], "already": [], "conflict": [], "deleted": [k for k in head if k not in now]}
+    for key, line in now.items():
+        if head.get(key) == line:
+            continue                                            # not changed in the primary
+        if key not in wt:
+            plan["add"].append(key)
+        elif wt[key] == line:
+            plan["already"].append(key)
+        elif key in head and wt[key] == head[key]:
+            plan["replace"].append(key)
+        else:
+            plan["conflict"].append(key)                        # the worktree's row differs from both the primary's and its base: both sides edited this id
+    plan["now"], plan["wt_lines"] = now, wt_text
+    return plan
+
+
+def carry_keyed(root: Path, worktree: Path, path: str, plan: dict) -> tuple[str, str]:
+    if "error" in plan:
+        return "LEFT", plan["error"]
+    if plan["conflict"] or plan["deleted"]:
+        why = []
+        if plan["conflict"]:
+            why.append("CONFLICT, both sides changed id(s) " + ", ".join(plan["conflict"][:8]))
+        if plan["deleted"]:
+            why.append("row(s) deleted in the primary: " + ", ".join(plan["deleted"][:8]))
+        return "LEFT", "; ".join(why) + " (nothing written to this file)"
+    if not plan["add"] and not plan["replace"]:
+        return "ALREADY", f"every changed id is already in the worktree ({len(plan['already'])})"
+    dst = worktree / path
+    lines = plan["wt_lines"].split("\n")
+    if lines and lines[-1] == "":
+        lines = lines[:-1]
+    for key in plan["replace"]:
+        lines = [plan["now"][key] if ln.split("\t")[0] == key else ln for ln in lines]
+    lines += [plan["now"][key] for key in plan["add"]]
+    dst.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return "CARRIED", f"by id: {len(plan['add'])} added, {len(plan['replace'])} replaced in place"
+
+
+def duplicate_ids(worktree: Path, path: str) -> list[str]:
+    """Ids that occur more than once in a worktree TSV keyed by `id` (the failure this carry must never create)."""
+    f = worktree / path
+    if not path.endswith(".tsv") or not f.is_file():
+        return []
+    rows = f.read_text(encoding="utf-8", errors="replace").split("\n")
+    if not rows or rows[0].split("\t")[0] != "id":
+        return []
+    seen, dup = set(), []
+    for line in rows[1:]:
+        key = line.split("\t")[0]
+        if key and key in seen and key not in dup:
+            dup.append(key)
+        seen.add(key)
+    return dup
+
+
 def carry_one(root: Path, worktree: Path, kind: str, path: str) -> tuple[str, str]:
     """(outcome, detail): CARRIED, ALREADY or LEFT with the reason. Writes only inside the worktree."""
     plus, additions_only = added_lines(root, kind, path)
@@ -81,6 +171,9 @@ def carry_one(root: Path, worktree: Path, kind: str, path: str) -> tuple[str, st
         dst.parent.mkdir(parents=True, exist_ok=True)
         dst.write_bytes(src.read_bytes())
         return "CARRIED", f"copied ({len(plus)} line(s))"
+    keyed = keyed_plan(root, worktree, path)
+    if keyed is not None:
+        return carry_keyed(root, worktree, path, keyed)         # an id-keyed table is carried by id: a changed row is not a new line
     missing = present(worktree, path, plus)
     if not missing:
         return "ALREADY", f"the {len(plus)} added line(s) are in the worktree"
@@ -102,6 +195,11 @@ def plan(root: Path, worktree: Path, only: str | None) -> list[str]:
     for kind, path in rows:
         plus, additions_only = added_lines(root, kind, path)
         missing = present(worktree, path, plus)
+        keyed = keyed_plan(root, worktree, path) if kind == "MODIFIED" else None
+        if keyed is not None and "error" not in keyed:
+            out.append(f"  MODIFIED  {path}  (id-keyed table, carried by id: {len(keyed['add'])} to add, {len(keyed['replace'])} to replace, {len(keyed['already'])} already there, "
+                       f"{len(keyed['conflict'])} CONFLICT{': ' + ', '.join(keyed['conflict'][:6]) if keyed['conflict'] else ''}, {len(keyed['deleted'])} deleted in the primary)")
+            continue
         what = "deletion: not carried" if kind == "DELETED" else (f"{len(plus)} line(s), {len(missing)} not yet in the worktree" + ("" if additions_only else "; edits or deletions: diff applied with --3way"))
         out.append(f"  {kind:<9} {path}  ({what})")
     return out
@@ -118,8 +216,11 @@ def run(root: Path, worktree: Path, only: str | None) -> tuple[int, list[str]]:
         if outcome in ("CARRIED", "ALREADY"):
             plus, _ = added_lines(root, kind, path)
             gap = present(worktree, path, plus) if kind != "UNTRACKED" else ([] if (worktree / path).is_file() and (worktree / path).read_bytes() == (root / path).read_bytes() else ["file differs"])
+            dup = duplicate_ids(worktree, path)
             if gap:
                 outcome, detail = "LEFT", f"NOT VERIFIED: {len(gap)} line(s) the primary holds are not in the worktree after the carry"
+            if dup:
+                outcome, detail = "LEFT", f"NOT VERIFIED: id(s) {', '.join(dup[:8])} occur more than once in the worktree after the carry"
         if outcome == "LEFT":
             left += 1
             report.append(f"  LEFT      {path}: {detail}")
