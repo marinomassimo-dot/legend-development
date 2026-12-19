@@ -1,0 +1,58 @@
+accession	organism	technology	found_by_query
+MTBLS121	Mus musculus	mass spectrometry	Q10
+MTBLS180	Drosophila melanogaster	mass spectrometry	Q10
+MTBLS379	Apis cerana	mass spectrometry	Q10
+MTBLS487	Mus musculus	mass spectrometry	Q10
+MTBLS730	Homo sapiens	mass spectrometry	Q10
+MTBLS763	Gallus gallus	mass spectrometry	Q10
+MTBLS1432	Mus musculus	mass spectrometry	Q07
+MTBLS1558	Homo sapiens	mass spectrometry	Q07
+MTBLS2104	blank	mass spectrometry	Q10
+MTBLS2400	Homo sapiens	mass spectrometry	Q07
+MTBLS2688	Rattus norvegicus	mass spectrometry	Q07
+MTBLS2806	Homo sapiens	mass spectrometry	Q10
+MTBLS3318	Drosophila melanogaster	mass spectrometry	Q10
+MTBLS3786	Mus musculus	mass spectrometry	Q10
+MTBLS3943	Rattus norvegicus	mass spectrometry	Q10
+MTBLS4894	Mus musculus	mass spectrometry	Q10
+MTBLS4932	Rattus norvegicus	mass spectrometry	Q10
+MTBLS5017	Strongylocentrotus purpuratus	mass spectrometry	Q10
+MTBLS6053	Canis lupus familiaris	NMR spectroscopy assay	Q07
+MTBLS6267	diets	mass spectrometry	Q10
+MTBLS7381	Culture Media	mass spectrometry assay	Q10
+MTBLS7533	Mus musculus	mass spectrometry	Q10
+MTBLS7560	Homo sapiens	mass spectrometry	Q10
+MTBLS8183	Homo sapiens	mass spectrometry	Q10
+MTBLS8856	Homo sapiens	mass spectrometry	Q07
+MTBLS8865	Mus musculus	mass spectrometry	Q07
+MTBLS10141	Mus musculus	mass spectrometry assay	Q10
+MTBLS10263	Homo sapiens	mass spectrometry	Q10
+MTBLS10915	Canis lupus familiaris	mass spectrometry	Q07
+MTBLS11656	Homo sapiens	mass spectrometry assay	Q10
+MTBLS11752	Mus musculus	mass spectrometry	Q10
+MTBLS11764	Rattus norvegicus	mass spectrometry assay	Q10
+MTBLS11941	Mus musculus	mass spectrometry	Q10
+MTBLS12344	Drosophila melanogaster	mass spectrometry assay	Q01
+MTBLS12506	Mus musculus	mass spectrometry assay	Q10
+MTBLS12699	Mus musculus	mass spectrometry	Q10
+MTBLS13013	Mus musculus	mass spectrometry	Q10
+MTBLS13028	Mus musculus	mass spectrometry	Q10
+MTBLS13086	Mus musculus	mass spectrometry	Q07
+MTBLS13212	Mus_musculus	mass spectrometry assay	Q10
+MTBLS13269	Homo sapiens	mass spectrometry	Q10
+MTBLS13477	Mus musculus	mass spectrometry assay	Q10
+MTBLS13891	Mus musculus	mass spectrometry assay	Q10
+MTBLS13927	Macaca fascicularis	mass spectrometry assay	Q10
+MTBLS14319	Mus musculus	mass spectrometry assay	Q07
+MTBLS14404	Mus musculus	mass spectrometry assay	Q10
+MTBLS14628	Mus musculus	mass spectrometry assay	Q10
+MTBLS15045	blank	mass spectrometry assay	Q10
+MTBLS15072	Mus musculus	mass spectrometry assay	Q10
+MTBLS15265	Mus musculus	mass spectrometry assay	Q10
+MTBLS15525	Mus musculus	mass spectrometry assay	Q10
+MTBLS15761	Mus musculus	mass spectrometry assay	Q10
+MTBLS15767	Rattus norvegicus	mass spectrometry assay	Q10
+MTBLS16384	Mus musculus	mass spectrometry assay	Q10
+MTBLS16426	Homo sapiens	mass spectrometry assay	Q10
+MTBLS16475	Rattus norvegicus	mass spectrometry assay	Q10
+MTBLS16562	Akkermansia muciniphila	mass spectrometry assay	Q10

@@ -1,0 +1,14 @@
+Q01 WWOX (all fields): hitCount 1, entries returned 1
+Q02 metabolite_name spermidine: hitCount 458, entries returned 100
+Q03 metabolite_name acetylspermidine (any form): hitCount 128, entries returned 100
+Q04 metabolite_name spermine: hitCount 230, entries returned 100
+Q05 metabolite_name putrescine: hitCount 264, entries returned 100
+Q06 polyamine (all fields): hitCount 59, entries returned 59
+Q07 epilepsy or seizure (all fields): hitCount 12, entries returned 12
+Q08 spermidine AND epilepsy/seizure: hitCount 0, entries returned 0
+Q09 any polyamine name AND epilepsy/seizure: hitCount 0, entries returned 0
+Q10 any polyamine name AND brain-like tissue: hitCount 46, entries returned 46
+Q11 MTBLS12344 AND spermidine in metabolite names: hitCount 0, entries returned 0
+Q12 MTBLS12344 AND any polyamine name: hitCount 0, entries returned 0
+Q13 MTBLS12344 AND lactate in metabolite names (control: does the field index this study?): hitCount 0, entries returned 0
+Q14 control: metabolite_name lactate (any study): hitCount 312, entries returned 100
