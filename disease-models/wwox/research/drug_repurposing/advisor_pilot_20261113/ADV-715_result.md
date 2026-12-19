@@ -18,3 +18,6 @@ Drift FRESH (development/main equals HEAD); snapshot `backup/20261219_1630`; the
 
 ## 4 · What stays
 The two Part 2 candidates stay PROPOSED and unmodified. ADV238 stays closed.
+
+## 5 · A premise corrected: one dismech sidecar is guarded and was regenerated
+The first push of this batch was **refused by the landing suites**: `test_derive_dismech_sidecar.py` (`test_committed_sidecar_reproduces_byte_for_byte`) turned red, passing on the remote tip. The cause is the bracketed pointer at the start of the CLAIM 035 Summary: `dismech_sidecar_016_024_035.jsonl` quotes the Summary verbatim in one `raw_registry_span`, so the span differed by exactly the pointer (one record of 53; nothing else). ADV-712 and ADV-715 ask not to regenerate the phase-2 sidecars on HE's statement that they are non-canonical and nobody regenerates them. **That is true of the derivations, and not of this file: a landing test requires it to reproduce byte for byte, and a stale one turns CI red.** I regenerated it with its own tool (`derive_dismech_sidecar.py`; `--verify-bytes` "53 records serialise to the same bytes"; the suite 37 tests OK, 1 skipped), one line changed, and left the other sidecar derivations alone. Nothing was skipped with `--no-landing-suites`.
