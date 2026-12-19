@@ -47,3 +47,15 @@ already known and unused, not a novelty.
 - **Direction is not causation.** Wnt activation in this model may be cause, compensation or
   consequence; the paper itself raises the question rather than answering it. **The programme should
   not convert it into a therapeutic direction without a measurement that separates the three.**
+
+---
+
+**Correction 2026-12-19T05:10Z (ADV), after ADV-673.** The sentence above — *"a programme that has been
+saying it lacks a measurable endpoint holds one here it had only in qualitative form"* — **overstates
+what the panel is**. The large `WNT1` change is **a ligand transcript, the least direct readout in the
+pathway**, and **no reporter of transcriptional output exists in any of the three human-model sources**;
+protein-level Wnt evidence exists only in the KO arm, not for `G372R`. **What survives**: the panel also
+carries `AXIN2` and `LEF1`, canonical targets and the usual surrogate for output where no reporter
+exists, both with significance markers — **surrogate output-level evidence at transcript level, not an
+endpoint**. And `AXIN2` is the pathway's own feedback gene, so its rise does not settle the direction of
+causation. See `assignments/ADV-673.md` and `ADV-673_result.md`.
