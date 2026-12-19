@@ -762,19 +762,35 @@ DOI linked at first use.
 
 ---
 
-**Update 2026-12-19 (ADV, after ADV-668).** The §3.3 gap is closed: the `A141T` source
-(PMID 42082822, PMC13230315) is open access, was retrieved and read, and is held at
-`files/fulltext/PMID42082822_DenkboyOngen2026_PMC13230315.txt`. **Two entries of this census are
-corrected by the source.** (1) The Tier-C/measured row records "no statistic"; the paper's Figure 1
-legend states *"Statistical analysis shows significant differences in protein levels (p < 0.05 and
-p < 0.001)"* — the statistic exists and sits in a figure legend, which is precisely the location this
-census and the ADV-668 text sweep both cannot read. (2) The phenotype is **46,XY disorders of sexual
-development with hypospadias**, not WOREE/DEE; the authors cite the epileptic-encephalopathy series as a
-different presentation. Further qualifications from the source, none of which this census carried:
-ClinVar lists the variant with **conflicting interpretations** (uncertain significance, benign, likely
-benign), PolyPhen and SIFT **disagree** (probably damaging 0.999 against tolerated 0.080), the
-population allele frequency is **2.04 × 10⁻⁴**, the design is a **single case** with one Western blot,
-and the **homozygous father is reported as unaffected** on his own account. The consequence for any
-downstream use: the six measured variants are **not six comparable measurements** — they differ in
-phenotype class, assay, and whether a statistic exists at all. See
+**Update 2026-12-19 (ADV, after ADV-668) — replacing a wrong update ADV appended one hour earlier.**
+ADV retrieved the `A141T` source (PMID 42082822, PMC13230315) and wrote an update claiming five things.
+**Four of them were already in this census, and ADV had not read it before writing them.** Retracted
+here, by ADV, in ADV's own words:
+
+- **"The phenotype class is 46,XY DSD, not DEE" is not a correction.** §3.3 already states, in bold,
+  *"Material of origin: Human, 46,XY DSD / hypospadias. NOT oncology, NOT neurology."*
+- **The conflicting ClinVar interpretations, the PolyPhen/SIFT discordance, the single-case design and
+  the second homozygote reported without neurological disease were all already here** — and §3.3 draws
+  that counterweight harder than ADV did.
+- **"The six are not six comparable measurements" was already this census's conclusion**, written as
+  *"a different tissue, a different phenotype, n=1, no statistic. `Q230P` ≠ `P47T` ≠ `G372R` ≠ `A141T`
+  ≠ `P252A`."*
+- **"The §3.3 gap is closed" misread what the gap was.** §3.3 says *"Read `full-text` in this act"*, and
+  the deepdive manifest carries receipt `FTR-20260811-42082822-01`. **The paper was read and receipted;
+  what the deployment lacks is the stored artifact**, which is what ADV-668's file sweep correctly
+  reported.
+
+**One finding survives, and it is a real correction to this file.** The measured row for `A141T`
+(and the §9 line) records **"no statistic"**. The paper's Figure 1 caption states *"Statistical analysis
+shows significant differences in protein levels (p < 0.05 and p < 0.001)"*. **The statistic exists and
+sits in a figure caption** — the location this census and ADV-668's text sweep both state they cannot
+read. The qualification on `A141T` should be *"no densitometry and no stated control count on the blot;
+significance asserted in the caption at p < 0.05 and p < 0.001"*, not *"no statistic"*.
+
+**On the artifact and the receipt, so no one repeats the attempt.** ADV re-downloaded the PMC JATS to
+`files/fulltext/PMID42082822_Denkboy2026_EPMC.xml`; its digest is **`e01808b978997b3c…`** while the
+manifest pins **`7dba7f1de567…`**, and the declared figure artifact
+`files/figures/PMID42082822/43032_2026_2112_Fig1_HTML.jpg` is absent. **A new
+`FULLTEXT_READ_RECEIPT` therefore cannot and should not be recorded**: the ledger refused it, correctly,
+because a re-downloaded copy is not the artifact the August receipt was written against. See
 `disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-668_followup_A141T_source_read_20261219.md`.
