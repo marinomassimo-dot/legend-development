@@ -1,0 +1,35 @@
+{
+  "id": "flavin-reserve-context",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "reserve.md",
+  "source_blob": "5261a2ae392a0408f5b273d2788ac4dbfd5300d6",
+  "line": 23,
+  "topics": [
+    "Ckmt1",
+    "Gamt",
+    "Gpd2",
+    "Hippocampus",
+    "Creatine kinase"
+  ],
+  "related": [
+    "finding:flavin-reserve-supply",
+    "finding:flavin-reserve-cells",
+    "finding:flavin-reserve-transfer",
+    "finding:flavin-gpd2-question"
+  ],
+  "context": "Repudi et al. P17 mouse bulk RNA, PMID 33914858. Same tissue groups as GSE158681 and GSE158682.",
+  "endpoint": "Supplementary Files 012 and 013. Published combined estimates and within-group log2(1 + normalized count) checks.",
+  "finding": "Ckmt1 is lower in all three hippocampal comparisons. The adjusted P of 0.0202 belongs to three models combined. Cortical Ckmt1 reverses versus TPM. Hippocampal Gpd2 changes direction between neuronal and Nestin deletion.",
+  "limits": "The neuronal hippocampal samples recur. No independent replication, cell-specific statistical test, protein, activity, energetic reserve or therapeutic result.",
+  "attribution": "LEGEND Strategy Lead and IT",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

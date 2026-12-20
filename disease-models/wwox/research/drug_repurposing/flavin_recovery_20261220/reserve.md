@@ -20,6 +20,21 @@ GATM supplies guanidinoacetate (GAA), GAMT converts GAA to creatine and SLC6A8 s
 
 Relative to a five-gene neuronal panel, human GAMT, CKMT1 and CKB shift to +0.016, +0.106 and +0.048. With a second, synapse-enriched panel they remain −0.309, −0.219 and −0.277. Neither reference measures equal maturation. Mouse cortical Ckmt1 crosses zero under a single omission. The hippocampal comparison is more consistent within these data.
 
+**Supplement check.** [Repudi et al., PMID 33914858, supplementary workbooks](https://doi.org/10.1093/brain/awab174) reuse the mouse groups above. File012 row 10858 combines neuronal deletion cortex and hippocampus (6 vs 6 total), with a single Ckmt1 log₂ fold change of −0.12 and adjusted P = 0.764. File013 row 2524 combines three hippocampal deletion models (7 vs 7 total), with −0.44 and adjusted P = 0.0202. Neither statistic estimates neuronal deletion hippocampus alone. The neuronal deletion hippocampus columns recur across both workbooks. Do not count the workbooks as replications.
+
+Recomputing mean log₂(1 + normalized count) differences within the tissue and genotype labels in columns O–Z of File012 and O–AB of File013 gives the following descriptive check. These are separate from the fitted statistics and from TPM. Compare directions within a column definition.
+
+| Transcript and workbook rows | File012 neuronal cortex | File012 neuronal hippocampus | File013 neuronal hippocampus | File013 Nestin hippocampus | File013 null hippocampus |
+|---|---:|---:|---:|---:|---:|
+| Gamt, 114 / 161 | −0.819 | −1.154 | −1.133 | −1.481 | −0.946 |
+| Gatm, 8148 / 7323 | −0.692 | +0.108 | +0.130 | −1.170 | −0.101 |
+| Slc6a8, 11107 / 5928 | −0.157 | −0.055 | −0.032 | −0.601 | −0.174 |
+| Ckmt1, 10858 / 2524 | +0.143 | −0.520 | −0.497 | −0.559 | −0.334 |
+| Ckb, 11879 / 6498 | −0.058 | −0.207 | −0.184 | −0.409 | −0.196 |
+| Gpd2, 2177 / 15960 | −0.547 | −0.426 | −0.403 | +0.307 | −0.032 |
+
+Cortical Ckmt1 and neuronal hippocampal Gatm reverse compared with TPM. The hippocampal Ckmt1 decrease survives this comparison across models. Hippocampal Gpd2 differs by deletion model. Its pooled File013 estimate (−0.03, adjusted P = 0.929) cannot settle a neuronal effect. These data nominate the hippocampus for a functional check. They provide no CK protein or reserve measurement.
+
 **Two loci, one protein.** [CKMT1A](https://www.ncbi.nlm.nih.gov/gene/548596) and [CKMT1B](https://www.ncbi.nlm.nih.gov/gene/1159) encode the same ubiquitous mitochondrial creatine kinase. Sum the human abundance estimates before transformation. The mouse comparison uses Ckmt1. Across four full coding models in [Ensembl release 99](https://ftp.ensembl.org/pub/release-99/fasta/homo_sapiens/cdna/), 417 residues match and the coding sequences differ only at bases 1056 and 1086. Of 1,166 possible fully coding 86-base windows, 116 cover at least one difference, 56 both. This geometry cannot estimate actual assignment rates. Ends can carry additional information.
 
 In [six single-end runs](https://www.ebi.ac.uk/ena/browser/view/PRJNA657175), a separate read check used pairs of transcriptome-discriminating 31-mers at least eight starts apart on either orientation. The KO shift in mean within-library log₂(A/B) was −0.197 for coding support and +0.189 for 3′ untranslated support. Both coding hits may depend on one base. Transcript ends, annotation and coverage can affect allocation. Counting A and B separately would overstate replication. This sensitivity reuses the same six libraries. The submitted estimates and the coding-window calculation below are sufficient to retain only a family-level interpretation.
