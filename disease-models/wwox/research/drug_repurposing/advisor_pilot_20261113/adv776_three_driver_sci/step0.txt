@@ -1,0 +1,9 @@
+file GSE158681_Wwox_mutant_Hippo_RNA_TPM_Table.txt.gz sha256 52ff4f078fc3d760
+header columns: 17 | non-library columns: ['Name', 'Length', 'EffectiveLength']
+library columns: 14
+  group prefix 'S_Ctrl': n=2  columns(1-based position,name)=[(4, 'S_Ctrl_1'), (5, 'S_Ctrl_2')]
+  group prefix 'S_KO': n=3  columns(1-based position,name)=[(6, 'S_KO_1'), (7, 'S_KO_2'), (8, 'S_KO_3')]
+  group prefix 'N_Ctrl': n=2  columns(1-based position,name)=[(9, 'N_Ctrl_1'), (10, 'N_Ctrl_2')]
+  group prefix 'N_KO': n=2  columns(1-based position,name)=[(11, 'N_KO_1'), (12, 'N_KO_2')]
+  group prefix 'KO': n=2  columns(1-based position,name)=[(13, 'KO_1'), (14, 'KO_2')]
+  group prefix 'WT': n=3  columns(1-based position,name)=[(15, 'WT_1'), (16, 'WT_2'), (17, 'WT_3')]
