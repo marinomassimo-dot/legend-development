@@ -1,0 +1,29 @@
+{
+  "id": "flavin-axon-onset",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "energy.md",
+  "source_blob": "8b79c991c29b15c4a3eb8afe827771b2c95eaff0",
+  "line": 33,
+  "topics": [
+    "Riboflavin",
+    "Energy recovery",
+    "Axonal function",
+    "Lactate"
+  ],
+  "related": [
+    "finding:flavin-axon-load",
+    "finding:flavin-terminal-recovery"
+  ],
+  "context": "Trevisiol et al., ex vivo adult mouse optic nerves.",
+  "endpoint": "Recovery onset on reperfusion after glucose deprivation.",
+  "finding": "CAP recovered detectably at 3.13 minutes on average vs 12.62 for ATP reporter in four nerves. The mean lag after mitochondrial blockade alone was 0.60 minutes.",
+  "limits": "Baseline-dependent thresholds. Surface axon sampling differs from whole-nerve recording. No inference of absent energy cost, normal ATP, WWOX response or flavin rescue.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "trevisiol-elife24241-fig3"
+  ],
+  "show_limits": true,
+  "pmid": "28414271"
+}

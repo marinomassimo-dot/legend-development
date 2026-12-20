@@ -1,0 +1,30 @@
+{
+  "id": "flavin-axon-load",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "energy.md",
+  "source_blob": "8b79c991c29b15c4a3eb8afe827771b2c95eaff0",
+  "line": 23,
+  "topics": [
+    "Riboflavin",
+    "Energy recovery",
+    "Axonal function",
+    "Lactate"
+  ],
+  "related": [
+    "compound:sodium_lactate",
+    "compound:sodium_pyruvate",
+    "finding:flavin-terminal-recovery"
+  ],
+  "context": "Trevisiol et al., ex vivo adult mouse optic nerves.",
+  "endpoint": "CAP and ATP sensor at 100 Hz, lactate replacing glucose.",
+  "finding": "CAP was 2.26 points higher and ATP reporter 12.63 lower. Both directions persist after omitting one nerve per arm. The tension largely disappears at 16 Hz.",
+  "limits": "3 vs 5 nerves. Repeated frequencies. Whole nerve and optical field differ. Substrate replacement, not a combination or a post-train outcome. No WWOX or flavin endpoint.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "trevisiol-elife24241-fig5"
+  ],
+  "show_limits": true,
+  "pmid": "28414271"
+}

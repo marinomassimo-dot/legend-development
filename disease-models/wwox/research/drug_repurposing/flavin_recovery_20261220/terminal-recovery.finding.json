@@ -1,0 +1,29 @@
+{
+  "id": "flavin-terminal-recovery",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "energy.md",
+  "source_blob": "8b79c991c29b15c4a3eb8afe827771b2c95eaff0",
+  "line": 7,
+  "topics": [
+    "Riboflavin",
+    "Energy recovery",
+    "PGK1",
+    "Synaptic function"
+  ],
+  "related": [
+    "compound:terazosin",
+    "finding:flavin-organoid-entry"
+  ],
+  "context": "Kokotos et al., primary hippocampal neurons under severe glucose restriction. Terazosin 17, control 12, PGK1 overexpression 10 selected recordings.",
+  "endpoint": "Presynaptic ATP reporter during and after a commanded 600-pulse train, paired by recording.",
+  "finding": "Of the 20.42 point drug advantage after 50 s, 15.00 were present at train end. Mean incremental advantage over 50 frames was 4.91 points, 3.63 first half and 6.20 second.",
+  "limits": "Only 7/17 treated cells overlap controls on resting sensor range. Selection, initial deficits, delivered work and preparation clustering limit interpretation. Recovery rate, juvenile exposure and WWOX flavin conversion are unresolved.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "kokotos-zenodo11122117-fig2"
+  ],
+  "show_limits": true,
+  "pmid": "39167658"
+}
