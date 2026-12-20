@@ -1,0 +1,29 @@
+{
+  "id": "flavin-asc-oxygen",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "gpd2_ascorbate.md",
+  "source_blob": "edca39fa99f5abb44d1f74faa71ba52aa70d0f4b",
+  "line": 30,
+  "topics": [
+    "GPD2",
+    "Ascorbate"
+  ],
+  "related": [
+    "finding:flavin-gpd2-ascorbate",
+    "compound:ascorbic_acid",
+    "finding:flavin-gpd2-question"
+  ],
+  "context": "Dixit et al. Fig. 3A, isolated wild-type mouse cortical mitochondria.",
+  "endpoint": "Oxygen consumption before and after added substrates.",
+  "finding": "The ascorbate gap was already about 55 pmol/s/mg before glutamate and about 59 after ADP. The final oxygen difference cannot be assigned to GPD2.",
+  "limits": "Approximate graph readings. No glycerol 3-phosphate challenge or paired raw data for the incremental comparison. No WWOX model or ATP gain established.",
+  "attribution": "LEGEND Strategy Lead with SCI_CODEX, Kepler and laboratory review",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "pmid28863942-fig3a"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-078",
+  "pmid": "28863942"
+}
