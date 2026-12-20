@@ -1,0 +1,32 @@
+{
+  "id": "flavin-use-assembly",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle_transfer.md",
+  "source_blob": "30465fffc4fd5f426629ea73d81a592314a85f76",
+  "line": 29,
+  "topics": [
+    "SDHAF4",
+    "SDHA",
+    "Complex II",
+    "FAD",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:flavin-use",
+    "finding:flavin-use-class",
+    "finding:flavin-use-capacity"
+  ],
+  "context": "GSE158681 P17 hippocampus. Two conditional Wwox deletions and a constitutive null. All mapped transcripts.",
+  "endpoint": "Difference in mean log2 SDHAF4 to SDHA RNA ratio.",
+  "finding": "Syn1 −0.869 and Nestin −0.917 retain their direction omitting one library per arm. Constitutive null +0.097. An assembly limitation could coexist with adequate flavination.",
+  "limits": "Conditional models have two or three libraries per group. The pattern weakens in pooled nuclei. Neither SDHA flavination nor native complex assembly was measured. Separate the assembly hypothesis from cofactor supply.",
+  "attribution": "LEGEND SCI_CODEX and Strategy Lead",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus"
+  ],
+  "show_limits": true
+}

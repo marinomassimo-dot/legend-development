@@ -1,0 +1,45 @@
+{
+  "id": "flavin-use",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "cofactor.md",
+  "source_blob": "1cf3e090044cc322b2e729ef8b72b8e4252a0cc3",
+  "line": 5,
+  "topics": [
+    "Riboflavin",
+    "FAD",
+    "FMN",
+    "ATP",
+    "Flavoproteins",
+    "GPD2",
+    "SDHA"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-formation",
+    "finding:flavin-decision",
+    "finding:flavin-use-region",
+    "finding:flavin-use-assembly",
+    "finding:flavin-use-external",
+    "finding:flavin-use-capacity",
+    "finding:flavin-use-class"
+  ],
+  "context": "WWOX neural models and external mechanistic challenges. Targeted review and public data.",
+  "endpoint": "New FAD formation, allocation of surviving label, occupancy, catalytic rate and achieved neural work.",
+  "finding": "The fraction of neuronal FAD in active enzymes remains unidentified. Compare GPD2 protein, loading and capacity with SDHA flavination, native complex II and recovery after comparable work.",
+  "limits": "A bound cofactor can turn over repeatedly. No calibrated prediction of FAD utilization, B2 benefit or a combination response follows from these RNA or pool comparisons.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus",
+    "gse158684-syn1-p17-hippocampus",
+    "gse215425-p47t-regions",
+    "pmid35727412-slc25a32-muscle",
+    "pmid35999055-rat-hippocampal-cultures"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "flavin-use-ions",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle_transfer.md",
+  "source_blob": "30465fffc4fd5f426629ea73d81a592314a85f76",
+  "line": 43,
+  "topics": [
+    "GPD2",
+    "Glycerol phosphate",
+    "FAD",
+    "Metabolomics"
+  ],
+  "related": [
+    "finding:flavin-ms-support",
+    "finding:flavin-use-capacity"
+  ],
+  "context": "MTBLS12344 fly head negative-ion files, 12 pooled QC, 40 study and six blank acquisitions.",
+  "endpoint": "QC-selected mass windows at m/z 171.006399 and 168.990748.",
+  "finding": "Both masses show repeat scan support in all study and pooled QC files. Each also has full QC support in a disjoint window. Identity and metabolic flux remain unresolved.",
+  "limits": "Windows selected for support. Triose phosphate and glycerol phosphate isomers need separation. No genotype effect, brain assignment, metabolite attribution or enzymatic rate estimated.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "mtbls12344-wwox-fly-heads"
+  ],
+  "show_limits": true,
+  "pmid": "42909904"
+}
