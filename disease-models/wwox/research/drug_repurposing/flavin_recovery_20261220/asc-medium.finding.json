@@ -1,0 +1,29 @@
+{
+  "id": "flavin-asc-medium",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "gpd2_ascorbate.md",
+  "source_blob": "edca39fa99f5abb44d1f74faa71ba52aa70d0f4b",
+  "line": 38,
+  "topics": [
+    "GPD2",
+    "Ascorbate"
+  ],
+  "related": [
+    "finding:flavin-gpd2-ascorbate",
+    "compound:ascorbic_acid",
+    "finding:flavin-gpd2-fuel"
+  ],
+  "context": "WWOX cerebral organoid maturation protocol, Steinberg et al.",
+  "endpoint": "Ascorbate exposure common to both conditions.",
+  "finding": "The maturation medium supplied 400 µM vitamin C from day 16, with exchanges every 2–4 days.",
+  "limits": "Nominal culture concentration. No controlled ascorbate contrast, time profile of reduced ascorbate, enzyme exposure or GPD2 activity follows.",
+  "attribution": "LEGEND Strategy Lead with SCI_CODEX, Kepler and laboratory review",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-078",
+  "pmid": "34268881"
+}
