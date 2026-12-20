@@ -11,7 +11,9 @@ import hashlib
 import io
 import json
 import re
+import shutil
 import sqlite3
+import tempfile
 from pathlib import Path
 
 from portal import atomic
@@ -53,14 +55,85 @@ def checked_tsv(path, fields):
 
 RANK_TEXT_FIELDS = ("category", "fit", "barrier", "advancement", "decision", "qualification_basis")
 RANK_ENGLISH = "rank_notes_en.json"
+LABORATORY_ENGLISH = "laboratory_notes_en.json"
+ANNOTATIONS_ENGLISH = "annotations_en.json"
+EMPTY_DIGEST = hashlib.sha256(b"").hexdigest()
 
 
-def english_ranking(raw, directory):
+class Reviewed(dict):
+    """A reviewed-translation table keyed by the SHA-256 of its source text.
+
+    A key whose source text was reworded no longer matches any row, and a plain
+    ``dict.get`` then hands back the untranslated source without a word: the
+    correction stops being applied while the record still says it was made.
+    This table remembers which digests the build looked up, so that an orphan
+    (a key no current source row asked for) can be named and refused, and the
+    untranslated rows can be counted.
+    """
+
+    def __init__(self, table, name):
+        super().__init__(table)
+        self.name = name
+        self.asked = set()
+        # Digests of source texts that exist but are not published this round (for example a
+        # review whose stamp is stale). A key matching one is dormant, not orphaned: the
+        # correction is waiting for its row, and the source text it was written for is intact.
+        self.held = set()
+
+    def get(self, digest, default=None):
+        self.asked.add(digest)
+        return super().get(digest, default)
+
+    def orphans(self):
+        return sorted(key for key in self if key not in self.asked and key not in self.held)
+
+    def dormant(self):
+        return sorted(key for key in self if key not in self.asked and key in self.held)
+
+    def untranslated(self):
+        return sorted(self.asked - set(self) - {EMPTY_DIGEST})
+
+    def counts(self):
+        return dict(
+            keys=len(self),
+            applied=len(self.asked & set(self)),
+            orphans=len(self.orphans()),
+            dormant=len(self.dormant()),
+            untranslated=len(self.untranslated()),
+        )
+
+
+def translation_report(audits):
+    """Counts per translated table (rank fields are reported one by one)."""
+    return {name: table.counts() for name, table in sorted(audits.items())}
+
+
+def require_current_translations(audits):
+    """Refuse the build while any reviewed key matches no current source text."""
+    lines = []
+    for name, table in sorted(audits.items()):
+        for key in table.orphans():
+            lines.append(f"  {name}: {key[:16]} -> {str(table[key])[:90]!r}")
+    if lines:
+        raise ValueError(
+            f"{len(lines)} reviewed translation key(s) match no current source text, so the "
+            "correction is no longer applied and the published surface would fall back to the "
+            "untranslated source. Re-key each one to the reworded source (its SHA-256) or retire "
+            "it:\n" + "\n".join(lines)
+        )
+
+
+def english_ranking(raw, directory, audits=None):
     """Project reviewed English wording onto an immutable source snapshot."""
     path = directory / RANK_ENGLISH
     if not path.is_file():
         return raw
-    translations = json.loads(path.read_text(encoding="utf-8"))
+    translations = {
+        field: Reviewed(table, f"{RANK_ENGLISH}:{field}")
+        for field, table in json.loads(path.read_text(encoding="utf-8")).items()
+    }
+    if audits is not None:
+        audits.update((table.name, table) for table in translations.values())
     output = io.StringIO()
     writer = csv.DictWriter(output, RANK_FIELDS, delimiter="\t", lineterminator="\n")
     writer.writeheader()
@@ -80,13 +153,19 @@ def english_laboratory_note(note, translations):
     return title + separator + body
 
 
-def export(root, output):
-    translations_file = output / "laboratory_notes_en.json"
-    laboratory_translations = (
-        json.loads(translations_file.read_text(encoding="utf-8"))
-        if translations_file.is_file()
-        else {}
+def reviewed_file(path, audits):
+    table = Reviewed(
+        json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}, path.name
     )
+    audits[table.name] = table
+    return table
+
+
+def export(root, output, audits=None, strict=True):
+    """Write the scientific index; ``strict`` refuses a stale reviewed-translation key
+    before anything is written. ``audits`` receives each table that was consulted."""
+    audits = {} if audits is None else audits
+    laboratory_translations = reviewed_file(output / LABORATORY_ENGLISH, audits)
     bundles = sorted((root / LOOP).glob("wooree_sab_ranking_dinamico_*"), reverse=True)
     for bundle in bundles:
         rounds = [
@@ -101,7 +180,7 @@ def export(root, output):
     n = max(rounds)
     ranking = bundle / f"snapshot_{n}.tsv"
     catalogue = bundle / f"catalogo_{n}.tsv"
-    scores = english_ranking(checked_tsv(ranking, RANK_FIELDS), output)
+    scores = english_ranking(checked_tsv(ranking, RANK_FIELDS), output, audits)
     associations = checked_tsv(
         catalogue, ["origine", "file", "composto iniziale associato", "stato indice"]
     )
@@ -167,13 +246,18 @@ def export(root, output):
             records.append([group, label, mode, refs, note, version])
         from shared_annotations import exportable
 
-        annotations_file = output / "annotations_en.json"
-        annotation_translations = (
-            json.loads(annotations_file.read_text(encoding="utf-8"))
-            if annotations_file.is_file()
-            else {}
-        )
+        annotation_translations = reviewed_file(output / ANNOTATIONS_ENGLISH, audits)
         annotations = exportable(root, db, annotation_translations)
+        from annotations import reviews
+
+        annotation_translations.held = {
+            hashlib.sha256(edge[field].encode()).hexdigest()
+            for audit in reviews(root / "files/graph-curation/output/reviews")
+            for edge in audit.get("edges", [])
+            for field in ("subject", "relation", "object")
+        }
+    if strict:
+        require_current_translations(audits)
     output.mkdir(parents=True, exist_ok=True)
     for name, raw in ((ranking.name, scores), (catalogue.name, associations)):
         atomic(output / name, raw)
@@ -207,9 +291,36 @@ def export(root, output):
     return len(records)
 
 
+def audit_translations(root, output):
+    """Read-only: build into a scratch folder and report which reviewed keys are orphaned or
+    untranslated. ``output`` is only read; nothing is written there."""
+    audits = {}
+    with tempfile.TemporaryDirectory(prefix="legend-translation-audit-") as scratch:
+        for name in (RANK_ENGLISH, LABORATORY_ENGLISH, ANNOTATIONS_ENGLISH):
+            if (output / name).is_file():
+                shutil.copy(output / name, Path(scratch) / name)
+        export(root, Path(scratch), audits, strict=False)
+    return audits
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("laboratory", type=Path)
     p.add_argument("output", type=Path)
+    p.add_argument(
+        "--audit",
+        action="store_true",
+        help="read-only: count orphaned and untranslated reviewed keys; exit 1 on an orphan",
+    )
     a = p.parse_args()
-    print(export(a.laboratory.resolve(), a.output), "scientific catalogue records")
+    if a.audit:
+        found = audit_translations(a.laboratory.resolve(), a.output)
+        for name, count in translation_report(found).items():
+            print(name, count)
+        try:
+            require_current_translations(found)
+        except ValueError as error:
+            raise SystemExit(str(error))
+        print("every reviewed translation key matches a current source text")
+    else:
+        print(export(a.laboratory.resolve(), a.output), "scientific catalogue records")
