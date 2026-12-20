@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import datetime as dt
 import contextlib
+import importlib.util
 import io
 import json
 import re
@@ -855,6 +856,40 @@ class DirectionBeforeStatus(Base):
         for p in reversed(self.patches):
             p.stop()
         super().tearDown()
+
+    def test_the_saved_brief_passes_the_real_link_scan_from_the_attempt_folder(self) -> None:
+        """ADV-755: roadmap links are written relative to the roadmap, and the brief is saved two folders away."""
+        base = self.repo / "disease-models/wwox/research/drug_repurposing"
+        (base / "continuous_compounds").mkdir()
+        (base / "continuous_compounds/README.md").write_text("# Queue\n", encoding="utf-8")
+        line = "[live queue](continuous_compounds/README.md#queue) [rule](#scientific-selection) [web](https://example.invalid/a.md)"
+        sa.ROADMAP.write_text(f"x\n{sa.ROADMAP_BEGIN}\n{line}\nINTEGRATION: selection - apply the [continuation brief](continuous_compounds/README.md).\n{sa.ROADMAP_END}\n", encoding="utf-8")
+        self.campaign.mkdir(exist_ok=True)
+        (self.campaign / sa.CONTINUOUS).write_text(json.dumps({"authorised_utc": "2026-11-14T00:00:00Z"}), encoding="utf-8")
+        controls = sa.operator_controls()
+        canonical = sa.ROADMAP.read_bytes()
+        # a source with no known base: its pointer is kept as written
+        with patch.object(sa, "scout_briefing", return_value="see [a finding](../nowhere/missing.md)"):
+            brief = sa.build_brief_p(self.campaign, self.obs)
+        saved = self.repo / "campaign/P1/brief.md"
+        saved.parent.mkdir(parents=True)
+        saved.write_text(brief, encoding="utf-8")
+        gate_path = Path(__file__).resolve().parents[2] / "scripts/public_release_gate.py"
+        spec = importlib.util.spec_from_file_location("gate_for_brief_links", gate_path)
+        gate = importlib.util.module_from_spec(spec)
+        sys.modules[spec.name] = gate
+        self.addCleanup(sys.modules.pop, spec.name, None)
+        spec.loader.exec_module(gate)
+        findings: list = []
+        gate.scan_links(self.repo, findings)
+        self.assertEqual([], [f for f in findings if "brief.md" in str(f)])
+        target = "disease-models/wwox/research/drug_repurposing/continuous_compounds/README.md"
+        self.assertIn(f"live queue (file: {target}#queue)", brief)
+        self.assertEqual(brief.count(f"continuation brief (file: {target})"), 2)     # the roadmap section and the control line quoted by the operating mode
+        self.assertIn("[rule](#scientific-selection)", brief)
+        self.assertIn("[web](https://example.invalid/a.md)", brief)
+        self.assertIn("a finding (link target as written: ../nowhere/missing.md)", brief)
+        self.assertEqual((sa.ROADMAP.read_bytes(), sa.operator_controls()), (canonical, controls))
 
     def test_source_map_precedes_operational_wait_and_previous_assessment_without_hiding_them(self) -> None:
         prior = self.campaign / "P7/assessment.md"

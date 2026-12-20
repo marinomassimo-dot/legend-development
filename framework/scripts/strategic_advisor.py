@@ -1118,6 +1118,28 @@ def roadmap_text() -> str:
     return ""
 
 
+MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")     # the publication gate's own link pattern (`public_release_gate.scan_links`)
+
+
+def unlink(text: str, base: Path | None = None) -> str:
+    """Write the relative links of quoted text as plain pointers: a brief is saved folders away from its sources, where a copied target breaks and blocks the push (ADV-755).
+    With `base`, the quoted file's folder, an existing target is named from the repository root; otherwise it is kept as written. Anchors and URLs stay links. Display only."""
+    def pointer(match: re.Match[str]) -> str:
+        label, target = match.group(1), match.group(2).strip()
+        if not target or target.startswith(("#", "mailto:")) or "://" in target:
+            return match.group(0)
+        path, mark, fragment = target.partition("#")
+        if base is not None:
+            found, root = (base / path).resolve(), ROOT.resolve()
+            if found.exists() and found.is_relative_to(root):
+                return f"{label} (file: {found.relative_to(root).as_posix()}{mark}{fragment})"
+        return f"{label} (link target as written: {target})"
+
+    while (rewritten := MARKDOWN_LINK.sub(pointer, text)) != text:      # an image inside a link needs a second pass
+        text = rewritten
+    return text
+
+
 def _state_path(campaign: Path) -> Path:
     return STATE_DIR / Path(campaign).name / "state.json"
 
@@ -2450,7 +2472,7 @@ def operating_mode_text(campaign: Path) -> str:
     if not cont:
         return "## Operating mode\nbounded pilot: the limits above are the rule.\n\n" + followthrough_text()
     week = weekly_state(campaign)
-    ctl = [f"{c['kind']}: {c['text']}" for c in operator_controls()][-8:]
+    ctl = [f"{c['kind']}: {unlink(c['text'], ROADMAP.parent)}" for c in operator_controls()][-8:]
     return ("## Operating mode\ncontinuous: the operator authorised the Advisor to continue inside the roadmap, the existing boundaries and the available resources (authorisation of "
             f"{cont['authorised_utc']}; the pilot's totals and expiry above are history). An assignment that ends does not end the presidio. Select and prepare useful work from the standing roadmap; operator silence and a future review are not dependencies. "
             "A supported whole-portfolio constraint can justify waiting; no active-work quota applies. Radar and scouting items are opportunities to compare with the current thread, the other open questions, the promising comparisons, "
@@ -2561,7 +2583,7 @@ def build_brief_p(campaign: Path, obs: dict[str, Any]) -> str:
     snap = snapshot()
     activity = obs.get("activity") or session_activity(_now())
     parts = ["# Strategic Advisor brief — Stage P (proactive evaluation)", "", "## Snapshot", render_snapshot(snap), "",
-             "## Operator roadmap (authoritative; operator instructions prevail over any automatic plan)", roadmap_text() or "(no roadmap section found: say so, and propose nothing beyond keeping the plan)", "",
+             "## Operator roadmap (authoritative; operator instructions prevail over any automatic plan)", unlink(roadmap_text(), ROADMAP.parent) or "(no roadmap section found: say so, and propose nothing beyond keeping the plan)", "",
              "## Campaign limits", json.dumps({k: v for k, v in _budget(campaign).items() if k in ("expires_utc", "max_invocations", "max_assignments", "turn_limit")}), "",
              operating_mode_text(campaign), "",
              laboratory_ownership_text(), "",
@@ -2590,7 +2612,7 @@ def build_brief_p(campaign: Path, obs: dict[str, Any]) -> str:
              "Finish with `## Outcome`, four `field: value` lines: `outcome:` one of " + ", ".join(OUTCOMES) + "; `excluded:` (for a wait: the relevant alternatives you left out, each with why); `reason:`; "
              "`resume_when:` event | record:<TASK_ID>=<STATE> | path:<file>[~<text>] | after:<UTC>; it is read only for a wait (write `event` for any other outcome), and `record:` only with an id that already exists in the records "
              "(an id the recipient has not created yet is read as `event`). The tick reads this block and nothing else of your decision: without it the wait is not motivated and one more evaluation is asked for.", ""]
-    return "\n".join(parts)
+    return unlink("\n".join(parts))      # portfolio, scouting and earlier outcomes: no single base, so no rebasing
 
 
 def incomplete_run(campaign: Path, label: str) -> str:
