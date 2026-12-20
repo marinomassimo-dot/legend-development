@@ -4,7 +4,7 @@
  "max_assignments": 9,
  "max_invocations": 7,
  "recipients": {
-  "Harness": "he_succ_20261219",
+  "Harness": "he_succ_b_20261220",
   "Orchestrator": "it_succ_20261219",
   "Science": "SCI"
  },
