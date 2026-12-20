@@ -1,0 +1,30 @@
+{
+  "id": "flavin-ms-control",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "exposure.md",
+  "source_blob": "49331f8e24430b3fe23a4554f44e44959e5d0937",
+  "line": 23,
+  "topics": [
+    "Riboflavin",
+    "FMN",
+    "FAD",
+    "Assay controls"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-external",
+    "finding:flavin-organoid-entry"
+  ],
+  "context": "Analytical standards in an LC–MS study outside WWOX.",
+  "endpoint": "Sections 3.2 and 3.3, Results describing Fig. 5L-b.",
+  "finding": "FAD generated an FMN signal in the ion source under the published conditions. Shared labelling may persist through fragmentation.",
+  "limits": "Check separation, recovery and the relevant matrix. No evidence of neural flavin concentrations or rates in WWOX.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "cfmn-pmid41594715"
+  ],
+  "show_limits": true,
+  "pmid": "41594715"
+}

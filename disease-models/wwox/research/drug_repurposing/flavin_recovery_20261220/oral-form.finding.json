@@ -1,0 +1,29 @@
+{
+  "id": "flavin-oral-form",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "exposure.md",
+  "source_blob": "49331f8e24430b3fe23a4554f44e44959e5d0937",
+  "line": 7,
+  "topics": [
+    "Riboflavin",
+    "FMN",
+    "Flavin uptake",
+    "Bioavailability"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-external"
+  ],
+  "context": "Human oral comparison, outside WWOX. Publisher abstract.",
+  "endpoint": "Urinary recovery after equimolar solutions of free vitamin and riboflavin phosphate.",
+  "finding": "The report describes similar urinary recovery for both forms. Meal context affected absorption.",
+  "limits": "Urinary recovery cannot establish intact FMN transport, equivalence in the brain or an RFK bypass. No WOREE formulation conclusion.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "jusko-levy-pmid6030496"
+  ],
+  "show_limits": true,
+  "pmid": "6030496"
+}

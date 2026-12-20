@@ -1,0 +1,29 @@
+{
+  "id": "flavin-light",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "exposure.md",
+  "source_blob": "49331f8e24430b3fe23a4554f44e44959e5d0937",
+  "line": 19,
+  "topics": [
+    "Riboflavin",
+    "Oxidative stress",
+    "Assay controls"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "compound:sodium_pyruvate",
+    "finding:flavin-amide"
+  ],
+  "context": "Oligodendrocyte precursors and illuminated medium outside WWOX.",
+  "endpoint": "Stockley et al. Fig. 2A–D, viability after prior medium illumination and in a separate riboflavin add-back comparison.",
+  "finding": "Illumination of medium alone could induce toxicity. Restoring riboflavin to a modified formulation restored much of the light-dependent loss of viability.",
+  "limits": "Check cell-free medium and a light-protected electrical readout. No evidence that this explains any specific WWOX or motor neuron result.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "stockley-pmid28405003"
+  ],
+  "show_limits": true,
+  "pmid": "28405003"
+}
