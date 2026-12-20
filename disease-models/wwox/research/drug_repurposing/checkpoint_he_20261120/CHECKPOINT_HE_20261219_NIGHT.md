@@ -50,3 +50,11 @@ ADV-730 (the RP-074 replay), 731, 732, 733 (assignment_flow detector), 734, 737,
 * **Rule for any seat reading the portfolio:** the text brief carries no condition; use `strategic_advisor.py portfolio --id <RP-id>` or `--json`, or open the row.
 * **Inferred:** only `framework/` was searched for other prints of `resume_when`; scripts printing portfolio rows under other names were not read.
 
+## Added after ADV-754 (landed ee5ab242f, accepted and re-verified by ADV from its own seat)
+* **The unlanded `codex/sci-*` stack is held in one standalone bundle outside the repository:** `/home/desktop/legend-codex-sci-stack-2026-12-20.bundle` (250,997,360 bytes, SHA-256 `ad4497939a8625d848317f9c78cffdb947d096250920ff2f84a8adaeff13636a`, sidecar `.sha256` beside it). Complete history, 30 refs, all ancestors of the tip `codex/sci-trigonelline-20261202`. Verified by clone: tip equal, 30 refs equal, 19,298 tree entries equal, 299 of 299 never-on-main paths blob-identical. 299 = paths never in main's history; 307 = paths that differ from main. Restore: `git clone <bundle> <dir>` or `git fetch <bundle> 'refs/heads/codex/sci-*:refs/heads/codex/sci-*'`.
+* **Nothing was landed, deleted or moved; the 30 live branches are still there. Do not delete the bundle** (it is outside `files/`, so the storage sweep does not see it).
+* **Still open, operator's:** it is two places on one disk. Off-machine needs the operator to rsync that one file to the Mac and compare the SHA-256 (storage-policy pattern); ADV puts it in the 21:00 recap, not an interruption. That nothing on the Mac already holds the stack is an inference, not a finding, from here.
+* **Route refused, on purpose:** a backup ref on the public `development` remote (cannot be un-published; landing is the operator's). The per-file scans on the 299 paths gave PRECHECK PASS, 0 blocks: a pre-check, not a gate verdict.
+* **Step 86 of `ORCH-ROADMAP-IT59-20261119.json`** carries the dated sentence; the landing-or-keeping decision stays the operator's.
+* **Not mine tonight:** the assessment generator copies portfolio `sources` link targets verbatim into `P31/brief.md`-style dossiers, so they break from the assessment directory. ADV is drafting it as a brief for a seat with room; I did not touch it.
+
