@@ -1,0 +1,28 @@
+{
+  "id": "flavin-release",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "exposure.md",
+  "source_blob": "49331f8e24430b3fe23a4554f44e44959e5d0937",
+  "line": 9,
+  "topics": [
+    "Riboflavin",
+    "Bioavailability",
+    "Flavin uptake"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-oral-form"
+  ],
+  "context": "Human formulation comparison, three products under the same meal condition.",
+  "endpoint": "Systemic availability of riboflavin with a change in release characteristics.",
+  "finding": "The authors report higher availability with one experimental gastroretentive form relative to immediate release.",
+  "limits": "Abstract only. Peripheral exposure. No neural flux or function, pediatric inference or WWOX comparison.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "kagan-pmid16806558"
+  ],
+  "show_limits": true,
+  "pmid": "16806558"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "flavin-pyridoxine-control",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "processing.md",
+  "source_blob": "9554af5217925cfc7b27cc7bddc2dc5cb99b61bf",
+  "line": 35,
+  "topics": [
+    "Riboflavin",
+    "ALPL",
+    "Vitamin B6",
+    "GABA",
+    "PNPO",
+    "PDXK"
+  ],
+  "related": [
+    "finding:flavin-vascular",
+    "compound:pyridoxine",
+    "compound:riboflavin"
+  ],
+  "context": "Independent mouse Alpl series, P7 whole brain.",
+  "endpoint": "Cruz et al. Table 1. GABA by NMR in wild type, heterozygous and null mice.",
+  "finding": "GABA means 1,169, 1,165 and 702 nmol/g in 11, 12 and 9 mice. The heterozygote group is close to wild type.",
+  "limits": "No equivalence test or PLP concentration. A partial RNA change in WWOX cannot be assigned the consequences of a null genotype. No supplement response inferred.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "cruz-p7-alpl-pmid28072448"
+  ],
+  "show_limits": true,
+  "pmid": "28072448"
+}

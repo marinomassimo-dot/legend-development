@@ -1,0 +1,30 @@
+{
+  "id": "flavin-fuel-class",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "energy.md",
+  "source_blob": "8b79c991c29b15c4a3eb8afe827771b2c95eaff0",
+  "line": 37,
+  "topics": [
+    "Riboflavin",
+    "Energy recovery",
+    "Lactate",
+    "Inhibitory neurons"
+  ],
+  "related": [
+    "compound:sodium_lactate",
+    "compound:sodium_pyruvate",
+    "finding:flavin-axon-load"
+  ],
+  "context": "Bredvik et al., preprint. Rat neurons, 600 commanded stimuli.",
+  "endpoint": "30 s ATP-reporter recovery with lactate plus pyruvate vs beta-hydroxybutyrate.",
+  "finding": "Inhibitory means 6.949% vs 1.463% (6 vs 9 cells), excitatory 1.736% vs 2.554% (6 vs 12).",
+  "limits": "No formal interaction or proof of matched work. Denominators differ between traces and summaries. The fuel comparison cannot identify a single component, a dietary response, a specific isomer benefit or an effect on WWOX or flavins.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "bredvik-38895313-fig2"
+  ],
+  "show_limits": true,
+  "pmid": "38895313"
+}

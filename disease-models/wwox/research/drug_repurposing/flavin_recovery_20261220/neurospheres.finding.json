@@ -1,0 +1,29 @@
+{
+  "id": "flavin-neurospheres",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "processing.md",
+  "source_blob": "9554af5217925cfc7b27cc7bddc2dc5cb99b61bf",
+  "line": 13,
+  "topics": [
+    "Riboflavin",
+    "ALPL",
+    "WWOX",
+    "Maturation"
+  ],
+  "related": [
+    "finding:flavin-external",
+    "compound:riboflavin"
+  ],
+  "context": "Cultured hippocampal neural progenitors derived from newborn Wwox-null and wild-type mice.",
+  "endpoint": "Hussain et al. Table 1 and supplementary Table 2, Sheet1 row 232.",
+  "finding": "Alpl log2 fold change −1.5654, reported FDR 0.0000104 in the selected table of 283 genes.",
+  "limits": "Selected list. No enzyme activity, substrate handling or event timing in the intact brain. Unlisted genes are unresolved.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "hussain-newborn-neurospheres-pmid30290271"
+  ],
+  "show_limits": true,
+  "pmid": "30290271"
+}

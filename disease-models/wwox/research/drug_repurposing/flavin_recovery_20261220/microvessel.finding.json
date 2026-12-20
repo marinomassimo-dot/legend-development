@@ -1,0 +1,30 @@
+{
+  "id": "flavin-microvessel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "processing.md",
+  "source_blob": "9554af5217925cfc7b27cc7bddc2dc5cb99b61bf",
+  "line": 31,
+  "topics": [
+    "Riboflavin",
+    "ALPL",
+    "NT5E",
+    "Blood brain barrier"
+  ],
+  "related": [
+    "finding:flavin-external",
+    "finding:flavin-vascular",
+    "compound:riboflavin"
+  ],
+  "context": "Human brain microvessel extracts from a reference cohort outside WWOX.",
+  "endpoint": "Zhou et al. supplementary workbook 3 sheet 2 columns IR and EHL.",
+  "finding": "ALPL and NT5E protein values are positive in all 34 entries, including the 17 developmental samples.",
+  "limits": "Mixed cell types. Does not resolve sidedness, co-expression, enzyme function or net transport in WWOX.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "zhou-human-microvessels-pmid41449219"
+  ],
+  "show_limits": true,
+  "pmid": "41449219"
+}

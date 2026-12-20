@@ -1,0 +1,30 @@
+{
+  "id": "flavin-purinergic",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "processing.md",
+  "source_blob": "9554af5217925cfc7b27cc7bddc2dc5cb99b61bf",
+  "line": 37,
+  "topics": [
+    "Riboflavin",
+    "ALPL",
+    "ATP",
+    "Purinergic signalling"
+  ],
+  "related": [
+    "finding:flavin-vascular",
+    "finding:flavin-external",
+    "compound:pyridoxine"
+  ],
+  "context": "Alpl heterozygous mice outside WWOX.",
+  "endpoint": "CSF ATP abundance and pannexin-1 protein, Figs. 2B and 5C.",
+  "finding": "CSF ATP was reported at 57% of wild type together with lower pannexin-1. Altered release can complicate interpretation of extracellular substrate breakdown.",
+  "limits": "Distinct model from complete deletion. Extracellular ATP does not estimate cytosolic MgATP available to RFK or FLAD1.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "alpl-heterozygotes-pmid29551976"
+  ],
+  "show_limits": true,
+  "pmid": "29551976"
+}

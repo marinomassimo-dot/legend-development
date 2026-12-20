@@ -1,0 +1,31 @@
+{
+  "id": "flavin-partner-controls",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "partners.md",
+  "source_blob": "37574aaec1006bf673032589f4cb2e6ee4d6aea2",
+  "line": 23,
+  "topics": [
+    "Riboflavin",
+    "Oxidative stress",
+    "Glutathione",
+    "Maturation"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "compound:vatiquinone",
+    "compound:idebenone",
+    "finding:flavin-amide"
+  ],
+  "context": "Human SLC52A2-deficient iPSC-derived motor neurons. Two line backgrounds shared with the companion experiment.",
+  "endpoint": "LEGEND estimates from published bar heights. Neurite length of the combination compared with each single agent separately.",
+  "finding": "The EPI-743 pair is above B2 in both lines but below EPI-743 alone by about 14 µm in one. In the first line the idebenone pair is about 40 µm below idebenone alone.",
+  "limits": "Exploratory digitization. Different treatment schedules, no pairwise interaction estimate with uncertainty, no WWOX or flavin endpoint. CoQ10 here was ubiquinone. Do not equate this with ubiquinol.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "rtd-two-slc52a2-motor-neuron-lines"
+  ],
+  "show_limits": true,
+  "pmid": "33036493"
+}

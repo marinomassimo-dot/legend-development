@@ -1,0 +1,29 @@
+{
+  "id": "flavin-nuclei",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "processing.md",
+  "source_blob": "9554af5217925cfc7b27cc7bddc2dc5cb99b61bf",
+  "line": 27,
+  "topics": [
+    "Riboflavin",
+    "ALPL",
+    "WWOX",
+    "Vascular markers"
+  ],
+  "related": [
+    "finding:flavin-vascular",
+    "finding:flavin-external"
+  ],
+  "context": "GSE158684 P17 hippocampus, neuronal deletion, one aggregate per arm.",
+  "endpoint": "Alpl detection across nuclei retaining at least 500 UMIs.",
+  "finding": "28 and 11 Alpl UMIs across 3,182 and 2,920 nuclei, only one and zero in cells detecting at least two of eight vascular markers.",
+  "limits": "Too sparse for cellular attribution. The two pools cannot establish animal variability or absence of expression.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "flavin-vascular",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "processing.md",
+  "source_blob": "9554af5217925cfc7b27cc7bddc2dc5cb99b61bf",
+  "line": 15,
+  "topics": [
+    "Riboflavin",
+    "ALPL",
+    "WWOX",
+    "Vascular markers",
+    "Maturation"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-external",
+    "finding:flavin-neurospheres",
+    "finding:flavin-organoid-entry"
+  ],
+  "context": "P17 Wwox neuronal deletion, cortex and hippocampus, with Nestin and global hippocampal comparisons. Human organoids share the original entry dataset.",
+  "endpoint": "RNA shift relative to eight endothelial-associated genes and alternate panels.",
+  "finding": "Cortex Alpl −0.888 log2(1 + TPM), −0.518 relative to the main panel, but −0.033 relative to two venous markers. Syn hippocampus −0.452 relative to the main panel, crossing zero on omission. Human organoid ALPL −0.093 before adjustment.",
+  "limits": "Composition, maturation, injury and cell-state differences remain possible. Marker shifts do not identify per-cell activity, and the organoid denominator is particularly misleading.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

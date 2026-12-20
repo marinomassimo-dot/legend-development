@@ -1,0 +1,32 @@
+{
+  "id": "flavin-injury",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "injury.md",
+  "source_blob": "5d1c8da2e7861157fbfc082831a57d5c4150631a",
+  "line": 16,
+  "topics": [
+    "ALPL",
+    "Riboflavin",
+    "Vascular markers",
+    "NT5E",
+    "Injury"
+  ],
+  "related": [
+    "finding:flavin-vascular",
+    "finding:flavin-external",
+    "finding:flavin-neurospheres",
+    "compound:riboflavin"
+  ],
+  "context": "GSE95401 mouse endothelial-enriched RNA in kainate, autoimmune inflammation, ischemia and focal injury, outside WWOX.",
+  "endpoint": "Mean log2(1 + workbook value) relative to eight endothelial markers, with omission and venous-marker checks.",
+  "finding": "Alpl falls in all four acute settings and Nt5e rises. Relative Alpl after kainate is −1.526 at three hours, −1.337 at 48 hours and +0.111 at one month. The latter crosses zero on omission.",
+  "limits": "Injury can produce the early direction. Cell fractions and tissue sources differ from WWOX. Selected seizure grade, shared controls and low Nt5e baseline. No estimate of WWOX mediation, enzyme activity or flavin flux.",
+  "attribution": "LEGEND Strategy Lead and Kepler, secondary analysis of Munji et al.",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse95401-vascular-injuries"
+  ],
+  "show_limits": true,
+  "pmid": "31611708"
+}
