@@ -175,6 +175,14 @@ class GrowthSamples(unittest.TestCase):
         base_t, rows = sp.growth({"codex/visualizations": 3 * 10**9, "free": 1}, {now - 3600: {"free": 1}}, now)
         self.assertEqual({k: d for k, d, _ in rows}["codex/visualizations"], 3 * 10**9)
 
+    def test_a_large_write_ahead_log_is_named_as_a_transient(self):
+        out = self.repo / "files" / "graph-curation" / "output"
+        out.mkdir()
+        self.blob(out / "catalog.sqlite-wal", 3)
+        self.blob(out / "catalog.sqlite", 3)
+        self.assertEqual([name for _, name in sp.transient_files(self.repo, 1_000_000)], ["output/catalog.sqlite-wal"])
+        self.assertEqual(sp.transient_files(self.repo, 100_000_000), [])
+
     def test_report_records_one_sample_unless_told_not_to_and_deletes_nothing(self):
         (self.tmp / "gc-novel.x").mkdir()                                  # a /tmp folder outside the sweep's name filter
         self.blob(self.tmp / "gc-novel.x" / "a.bin", 120)
