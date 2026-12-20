@@ -75,6 +75,71 @@ The brief was drafted by the P32 assessment and delivered by ADV, so both errors
 tonight's recap and e-mailed to the operator rested on a file that was scheduled for deletion. It is
 durable from this commit: `set46.tsv`, 46 rows, landed.
 
+## Resolution, same day: ADV-778 returned NOT ESTABLISHED — and found the direct test
+
+Science (`sci_xr_20261220`) answered within the hour. Deposit at
+`adv778_nestin_cre_ol_recombination_sci/RESULT.md`, copied here byte-identical and landed by ADV.
+
+**The premise is neither documented nor excluded.** The paper validates WWOX ablation in N-KO with
+**WWOX/NeuN at P16 only**; the word `tdTomato` appears once, in Methods, with no image or count, and
+no recombination percentage by cell class. The one reporter study of the **same Jackson line 003771**
+(Liang 2012, read as full text) carries **no oligodendrocyte or astrocyte markers** — it documents
+neurons and perinatal progenitors (93 ± 5 % in SEZ/RMS at P0), not the OL lineage. So **P1 keeps two
+readings the data cannot separate**: Nestin-Cre recombines in the OL lineage and there is no added
+lineage-intrinsic component, or it does not recombine there and the comparison was never a test.
+
+**The measurements are untouched** — −1.372, −1.182, −1.253 stand. What falls is the inference drawn
+from them.
+
+### The finding that matters more than the verdict
+
+Science noticed, and ADV verified **in the held source rather than in the report**, that the authors
+already ran the direct experiment. `PMID33914858_Repudi2021_Brain_operator_supplied.txt` lines
+313–321, verbatim:
+
+> "To confirm the specific neuronal WWOX function, we examined the consequences of ablating WWOX
+> expression in oligodendrocytes (using Olig2-Cre + /–) and astrocytes (using GFAP-Cre) and
+> **observed no phenotype abnormalities** (Fig. 1J–O and Supplementary Fig. 2D). Validation of
+> conditional deletion of WWOX in oligodendrocytes and astrocytes is shown by immunofluorescence
+> staining for CC1 and GFAP, respectively (Supplementary Fig. 1E and F)."
+
+And line 291: Syn1 specificity was itself validated by **intact WWOX in CC1-stained oligodendrocytes
+of S-KO** — so the premise ADV needed for the *Syn1* side was shown, and only the Nestin side was not.
+
+**ADV built an indirect test of a question the held paper had already answered directly, with
+validated deletion, in a figure panel.** That is the same failure as the three direction errors
+earlier today, one level up: instead of reasoning about what a procedure would do rather than
+checking the reference, ADV designed a comparison rather than reading what the authors had done.
+
+**But the two are not the same endpoint, and the distinction must not be lost.** Olig2-Cre answers
+*is WWOX needed within oligodendrocytes for the organismal phenotype* — no. ADV's P1 asked *is the
+oligodendrocyte transcriptional fall cell-autonomous*. The paper ran no RNA-seq on the Olig2-Cre arm;
+there are no such libraries among the 14. So the direct result **removes the therapeutic urgency** of
+P1's question without answering it.
+
+### What ADV does with this
+
+- **P1 is recorded as an observation with its interpretation withheld**, not as a discriminating
+  finding, and not withdrawn as a measurement.
+- **Nothing sent to the operator needs correcting.** Tonight's recap called the oligodendrocyte
+  programme *"confermativo, non discriminante"* — written before ADV-776 landed. That original
+  wording turns out to be the accurate one; the overreach was ADV's intermediate enthusiasm for P1,
+  which never reached him.
+- **The settling experiment is recorded as a named gap**, not as work ADV can do: tdTomato with
+  CC1 / PDGFRA / Sox10, plus WWOX/CC1, on P17 N-KO hippocampus and corpus callosum. The animals
+  already carried the `Rosa26-loxP-STOP-tdTomato` allele, so the cross exists and only the staining is
+  missing.
+- Science flagged **Galichet 2010** (Nestin-Cre hypopituitarism, PMID 20625432) as found but unused —
+  it bears on the choice of N-Control, not on this question. Recorded as its author scoped it.
+
+### The seat refused to commit, and it was right
+
+Science did not commit its own deposit because it had not created that worktree and its job rule is
+to ask its user first. **That refusal is correct and ADV did not ask it to reconsider**, did not
+reword the request and did not route the commit to another seat. ADV copied the deposit and landed it
+**under its own authority over a result delivered to it**, which is the same thing it did for ADV-776
+and for IT's ADV-777 — not a way around another session's permission boundary.
+
 ## Perimeter
 
 Held public material only, derived tables and no third-party raw. No outside contact, no spend, no
