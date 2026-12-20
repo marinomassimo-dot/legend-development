@@ -1,0 +1,31 @@
+{
+  "id": "flavin-feedback",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "competition.md",
+  "source_blob": "edbea1968e56ab3b9764ce1961beedf00b29e71f",
+  "line": 24,
+  "topics": [
+    "Riboflavin",
+    "RFK",
+    "FMN",
+    "Product inhibition"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-competition",
+    "finding:flavin-external",
+    "finding:flavin-ms-control"
+  ],
+  "context": "Separate human RFK competition curves with illustrative substrate and product values.",
+  "endpoint": "Algebraic alternatives to an ATP-mediated decrease at the same fractional rate change.",
+  "finding": "With both flavin inputs initially at their assay constants, a 0.708 Ki rise in accessible FMN or a fall of free riboflavin to 73.86% of baseline could each mimic the illustrative 19.09% decrease on a separate rate curve.",
+  "limits": "Dimensionless examples. No demonstration of elevated free FMN, WWOX-related feedback or physiological interaction between curves. Total FMN cannot substitute for free product.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "human-rfk-pmid32649804"
+  ],
+  "show_limits": true,
+  "pmid": "32649804"
+}

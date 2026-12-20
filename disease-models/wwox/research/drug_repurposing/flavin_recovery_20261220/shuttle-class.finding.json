@@ -1,0 +1,31 @@
+{
+  "id": "flavin-shuttle-class",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle.md",
+  "source_blob": "87f5f9fbdc8f9b2ed5887d304458b228553c6392",
+  "line": 23,
+  "topics": [
+    "GPD2",
+    "Inhibitory neurons",
+    "FAD",
+    "Astrocytes",
+    "Maturation"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-shuttle",
+    "finding:flavin-nuclei"
+  ],
+  "context": "P17 Syn1 Wwox deletion, hippocampus, GSE158684. One nuclear matrix per arm.",
+  "endpoint": "Gpd2 relative to six malate–aspartate components. Change in log2(1 + weighted mean CPM).",
+  "finding": "In inhibitory nuclei, requiring two detectable class markers changes the relative estimate from −0.295 to +0.491. Gpd2 alone also reverses. Excitatory and astrocyte contrasts stay negative under the same restriction.",
+  "limits": "Different selected populations. Only 31 and 47 Gpd2 counts in the stricter inhibitory sets. Only one MAS component meets the 20-count threshold on both sides in the stricter astrocyte sets. No inference across animals or assignment to PV cells.",
+  "attribution": "LEGEND Strategy Lead and SCI_CODEX",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}
