@@ -14,7 +14,7 @@
   "related": [
     "finding:flavin-use-capacity",
     "finding:flavin-gpd2-t4",
-    "finding:flavin-gpd2-protein"
+    "finding:flavin-gpd2-isoform-rna"
   ],
   "context": "GSE110256, DIV21 mouse cortex, 218 exposures and nine common vehicles.",
   "endpoint": "GPD2 RNA projection with partner, stress, activity and preservation constraints.",

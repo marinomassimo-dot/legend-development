@@ -1,5 +1,5 @@
 {
-  "id": "flavin-gpd2-protein",
+  "id": "flavin-gpd2-isoform-rna",
   "classification": "DATA",
   "reading_depth": "dataset_only",
   "source": "gpd2_pharmacology.md",
@@ -16,7 +16,7 @@
     "finding:flavin-gpd2-screen",
     "finding:flavin-gpd2-question"
   ],
-  "context": "GSE158681 and GSE158682 P17 Wwox mouse models, Ensembl 92, mouse Q8BPT6.",
+  "context": "Transcript data only, no protein measurement. GSE158681 and GSE158682 P17 Wwox mouse models, Ensembl 92, mouse Q8BPT6. Renamed 2026-12-20 from flavin-gpd2-protein, which named a data type the node does not hold.",
   "endpoint": "Coding models containing the complete reference sequence compared with all Immp2l models.",
   "finding": "In Syn cortex total Immp2l is +0.056 versus −0.676 for RNA matching the reference protein sequence. The same restriction reduces the Syn hippocampal fall from −2.204 to −0.515.",
   "limits": "Reads may be shared. Processing and activity are unmeasured. Alternative forms may be functional. The reference group in global null hippocampus is +0.049.",
