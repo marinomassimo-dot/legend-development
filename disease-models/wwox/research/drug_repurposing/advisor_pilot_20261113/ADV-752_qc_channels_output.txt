@@ -1,0 +1,129 @@
+SAMPLE GROUPS IN THE HELD RAW FOLDER (positive mode only): {'blank': 6, 'pool': 12, 'KDExp': 20} | MAF header groups: Matrix_Blank 6, Pool 12, KDExp 20, OEExp 20, FRAG 2 (OEExp and FRAG raw files not held)
+
+CRITERION (named): a pooled QC is ADEQUATE for a channel when, within +-TOL s of one common retention time, (1) its extracted-ion apex lies there, (2) the apex belongs to a run of >=MINSCANS consecutive scans with signal, and (3) apex >= SNR x the highest blank signal inside the same window. The common time is chosen to give the channel its BEST possible count ("at best"). Positive control: five standard-matched metabolites of the MAF (REF rows) must score 12/12 or the criterion is too strict.
+
+--- ppm=5 tol=+-5s minscans>=5 apex>=3x blank ---
+  AcSpd [M+H]+       adequate pooled QCs at best:  0/12
+  AcSpd [M+Na]+      adequate pooled QCs at best:  0/12
+  AcSpd [M+2H]2+     adequate pooled QCs at best:  0/12
+  AcSpd [M+H-NH3]+   adequate pooled QCs at best:  0/12
+  REF Lys            adequate pooled QCs at best: 12/12  (common RT 1090s)
+  REF betaine        adequate pooled QCs at best: 12/12  (common RT 657s)
+  REF Leu            adequate pooled QCs at best:  9/12  (common RT 605s)
+  REF Met            adequate pooled QCs at best: 12/12  (common RT 616s)
+  REF TMAB           adequate pooled QCs at best: 12/12  (common RT 673s)
+
+--- ppm=5 tol=+-15s minscans>=5 apex>=3x blank ---
+  AcSpd [M+H]+       adequate pooled QCs at best:  0/12
+  AcSpd [M+Na]+      adequate pooled QCs at best:  0/12
+  AcSpd [M+2H]2+     adequate pooled QCs at best:  0/12
+  AcSpd [M+H-NH3]+   adequate pooled QCs at best:  0/12
+  REF Lys            adequate pooled QCs at best: 12/12  (common RT 1080s)
+  REF betaine        adequate pooled QCs at best: 12/12  (common RT 647s)
+  REF Leu            adequate pooled QCs at best: 12/12  (common RT 595s)
+  REF Met            adequate pooled QCs at best: 12/12  (common RT 606s)
+  REF TMAB           adequate pooled QCs at best: 12/12  (common RT 663s)
+
+--- ppm=5 tol=+-15s minscans>=3 apex>=3x blank ---
+  AcSpd [M+H]+       adequate pooled QCs at best:  0/12
+  AcSpd [M+Na]+      adequate pooled QCs at best:  0/12
+  AcSpd [M+2H]2+     adequate pooled QCs at best:  0/12
+  AcSpd [M+H-NH3]+   adequate pooled QCs at best:  0/12
+  REF Lys            adequate pooled QCs at best: 12/12  (common RT 1080s)
+  REF betaine        adequate pooled QCs at best: 12/12  (common RT 647s)
+  REF Leu            adequate pooled QCs at best: 12/12  (common RT 595s)
+  REF Met            adequate pooled QCs at best: 12/12  (common RT 606s)
+  REF TMAB           adequate pooled QCs at best: 12/12  (common RT 663s)
+
+--- ppm=5 tol=+-15s minscans>=1 apex>=1x blank ---
+  AcSpd [M+H]+       adequate pooled QCs at best:  3/12  (common RT 754s)
+  AcSpd [M+Na]+      adequate pooled QCs at best:  5/12  (common RT 200s)
+  AcSpd [M+2H]2+     adequate pooled QCs at best:  0/12
+  AcSpd [M+H-NH3]+   adequate pooled QCs at best:  9/12  (common RT 233s)
+  REF Lys            adequate pooled QCs at best: 12/12  (common RT 1080s)
+  REF betaine        adequate pooled QCs at best: 12/12  (common RT 647s)
+  REF Leu            adequate pooled QCs at best: 12/12  (common RT 595s)
+  REF Met            adequate pooled QCs at best: 12/12  (common RT 606s)
+  REF TMAB           adequate pooled QCs at best: 12/12  (common RT 663s)
+
+--- ppm=5 tol=+-30s minscans>=5 apex>=3x blank ---
+  AcSpd [M+H]+       adequate pooled QCs at best:  0/12
+  AcSpd [M+Na]+      adequate pooled QCs at best:  0/12
+  AcSpd [M+2H]2+     adequate pooled QCs at best:  0/12
+  AcSpd [M+H-NH3]+   adequate pooled QCs at best:  0/12
+  REF Lys            adequate pooled QCs at best: 12/12  (common RT 1065s)
+  REF betaine        adequate pooled QCs at best: 12/12  (common RT 632s)
+  REF Leu            adequate pooled QCs at best: 12/12  (common RT 580s)
+  REF Met            adequate pooled QCs at best: 12/12  (common RT 591s)
+  REF TMAB           adequate pooled QCs at best: 12/12  (common RT 648s)
+
+--- ppm=10 tol=+-5s minscans>=5 apex>=3x blank ---
+  AcSpd [M+H]+       adequate pooled QCs at best:  0/12
+  AcSpd [M+Na]+      adequate pooled QCs at best:  0/12
+  AcSpd [M+2H]2+     adequate pooled QCs at best:  0/12
+  AcSpd [M+H-NH3]+   adequate pooled QCs at best:  0/12
+  REF Lys            adequate pooled QCs at best: 12/12  (common RT 1090s)
+  REF betaine        adequate pooled QCs at best: 12/12  (common RT 657s)
+  REF Leu            adequate pooled QCs at best:  9/12  (common RT 605s)
+  REF Met            adequate pooled QCs at best: 12/12  (common RT 616s)
+  REF TMAB           adequate pooled QCs at best: 12/12  (common RT 673s)
+
+--- ppm=10 tol=+-15s minscans>=5 apex>=3x blank ---
+  AcSpd [M+H]+       adequate pooled QCs at best:  0/12
+  AcSpd [M+Na]+      adequate pooled QCs at best:  0/12
+  AcSpd [M+2H]2+     adequate pooled QCs at best:  0/12
+  AcSpd [M+H-NH3]+   adequate pooled QCs at best:  0/12
+  REF Lys            adequate pooled QCs at best: 12/12  (common RT 1080s)
+  REF betaine        adequate pooled QCs at best: 12/12  (common RT 647s)
+  REF Leu            adequate pooled QCs at best: 12/12  (common RT 595s)
+  REF Met            adequate pooled QCs at best: 12/12  (common RT 606s)
+  REF TMAB           adequate pooled QCs at best: 12/12  (common RT 663s)
+
+--- ppm=10 tol=+-30s minscans>=5 apex>=3x blank ---
+  AcSpd [M+H]+       adequate pooled QCs at best:  0/12
+  AcSpd [M+Na]+      adequate pooled QCs at best:  0/12
+  AcSpd [M+2H]2+     adequate pooled QCs at best:  0/12
+  AcSpd [M+H-NH3]+   adequate pooled QCs at best:  0/12
+  REF Lys            adequate pooled QCs at best: 12/12  (common RT 1065s)
+  REF betaine        adequate pooled QCs at best: 12/12  (common RT 632s)
+  REF Leu            adequate pooled QCs at best: 12/12  (common RT 580s)
+  REF Met            adequate pooled QCs at best: 12/12  (common RT 591s)
+  REF TMAB           adequate pooled QCs at best: 12/12  (common RT 648s)
+
+--- per-pool apex of AcSpd [M+H]+ (5 ppm): RT s, apex intensity, run length (scans with signal around the apex), blank max in file ---
+  pooled_10      767.4  7.40e+03  run=1  nonzero scans in file=47
+  pooled_11      711.5  1.08e+04  run=1  nonzero scans in file=12
+  pooled_12      750.3  6.74e+04  run=2  nonzero scans in file=368
+  pooled_2_04    796.4  8.38e+03  run=1  nonzero scans in file=57
+  pooled_2_05    776.3  7.84e+03  run=1  nonzero scans in file=32
+  pooled_2_06    824.1  4.99e+03  run=1  nonzero scans in file=22
+  pooled_2_07    804.0  4.15e+03  run=1  nonzero scans in file=19
+  pooled_2_08    760.4  9.94e+03  run=1  nonzero scans in file=18
+  pooled_2_09    843.0  3.51e+03  run=1  nonzero scans in file=15
+  pooled_7       848.2  2.40e+03  run=1  nonzero scans in file=7
+  pooled_8       803.5  5.44e+03  run=1  nonzero scans in file=15
+  pooled_9       636.7  6.84e+03  run=1  nonzero scans in file=42
+  highest blank apex (any time, 6 blanks): 1.24e+04
+
+--- KDExp sample files (20) for the same primary channel: apex RT spread, scans with signal (no group comparison made) ---
+  apex RT min/median/max 271.8 781.2 1336.2
+  files where the channel has any signal: 20 of 20
+
+--- mass accuracy of the references in pools (ppm of apex scan, 10-ppm extraction) ---
+  REF Lys      median -0.0 ppm, range -0.2 to +0.1
+  REF betaine  median -0.3 ppm, range -0.4 to -0.3
+  REF Leu      median +0.3 ppm, range +0.2 to +0.3
+  REF Met      median -0.0 ppm, range -0.1 to -0.0
+  REF TMAB     median +0.2 ppm, range -0.3 to +0.8
+
+--- APEX POSITION ONLY (no shape, no blank condition): pooled QCs whose apex lies within +-TOL s of the best common time, AcSpd [M+H]+ and the reference Lys, 5 ppm ---
+  AcSpd [M+H]+   tol=+- 5s :  3/12 (common RT 801s)
+  AcSpd [M+H]+   tol=+-15s :  4/12 (common RT 811s)
+  AcSpd [M+H]+   tol=+-30s :  7/12 (common RT 780s)
+  AcSpd [M+H]+   tol=+-45s :  9/12 (common RT 805s)
+  AcSpd [M+H]+   tol=+-60s : 10/12 (common RT 810s)
+  REF Lys        tol=+- 5s : 12/12 (common RT 1096s)
+  REF Lys        tol=+-15s : 12/12 (common RT 1106s)
+  REF Lys        tol=+-30s : 12/12 (common RT 1121s)
+  REF Lys        tol=+-45s : 12/12 (common RT 1136s)
+  REF Lys        tol=+-60s : 12/12 (common RT 1151s)
