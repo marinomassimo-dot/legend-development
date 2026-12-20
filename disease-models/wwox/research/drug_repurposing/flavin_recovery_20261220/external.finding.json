@@ -1,0 +1,31 @@
+{
+  "id": "flavin-external",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "processing.md",
+  "source_blob": "9554af5217925cfc7b27cc7bddc2dc5cb99b61bf",
+  "line": 7,
+  "topics": [
+    "Riboflavin",
+    "ALPL",
+    "NT5E",
+    "Flavin uptake",
+    "FMN",
+    "FAD"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-organoid-entry"
+  ],
+  "context": "Human neuroblastoma cells with defective GPI anchoring versus genetic rescue after vitamin depletion, outside WWOX.",
+  "endpoint": "Figs. 1, 4 and 5. Use of extracellular FAD, FMN or free riboflavin.",
+  "finding": "Extracellular CD73 and alkaline phosphatase can release riboflavin from cofactors. Cellular total vitamin differed more under FAD or FMN than free riboflavin. Oxygen consumption differed with FAD.",
+  "limits": "Many GPI-anchored proteins affected. Follow plot axes for Fig. 4D–E. No demonstration of oral bioavailability, brain delivery, RFK bypass or WWOX impairment.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "pig-t-neuroblastoma-pmid36309091"
+  ],
+  "show_limits": true,
+  "pmid": "36309091"
+}

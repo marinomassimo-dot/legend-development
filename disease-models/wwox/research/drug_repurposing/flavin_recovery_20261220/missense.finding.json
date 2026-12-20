@@ -1,0 +1,30 @@
+{
+  "id": "flavin-missense",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "processing.md",
+  "source_blob": "9554af5217925cfc7b27cc7bddc2dc5cb99b61bf",
+  "line": 29,
+  "topics": [
+    "Riboflavin",
+    "ALPL",
+    "P47T",
+    "WWOX",
+    "Vascular markers"
+  ],
+  "related": [
+    "finding:flavin-vascular",
+    "finding:flavin-external"
+  ],
+  "context": "GSE215425, separate P47T mouse model, deposited library labels.",
+  "endpoint": "Hippocampal Alpl signal relative to the same vascular references in five libraries per group.",
+  "finding": "Alpl −0.338 on the shifted log scale and −0.475 relative to the endothelial panel. The latter remains lower with equal sex weighting and alternate panels. The relative cerebellar shift is −0.012.",
+  "limits": "Regions may share animals. No enzyme or flux measurement. No extrapolation across allele, region or developmental time.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "pmid": "36828035"
+}
