@@ -2,7 +2,7 @@
 
 LEGEND secondary analyses · 20 December 2026 · Research hypotheses and reproducible comparisons
 
-**Decision.** Establish whether deficient neural preparations form less FMN or FAD at comparable intracellular riboflavin exposure and comparable evoked work. The public data reviewed here do not establish that deficit or identify an effective adjunct in WOREE. Two specific experimental comparisons remain useful. First establish whether the same neural preparation has [impaired energy transfer](reserve.md) or a redox limitation. Creatine could help test the former and N-acetylcysteine amide (NACA) the latter. Neither limitation is established for WOREE by this analysis.
+**Decision.** Establish whether deficient neural preparations form less FMN or FAD at comparable intracellular riboflavin exposure and comparable evoked work. The public data reviewed here do not establish that deficit or identify an effective adjunct in WOREE. [Creatine](reserve.md) could probe a buffering limitation if slow recovery is first documented at comparable work. The [hippocampal deprivation data](buffer.md) come from another model. We found no direct PCr pool or creatine kinase protein measurement establishing such a deficit in WWOX neural systems. N-acetylcysteine amide (NACA) could separately probe a redox limitation if demonstrated in the same system.
 
 ## What WWOX data establish
 
