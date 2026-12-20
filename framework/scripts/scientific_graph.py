@@ -484,6 +484,16 @@ def correction_pointers(details):
     return out
 
 
+EXCERPT_MARK = "… [excerpt]"
+# The field that decides when the work is due. `outcome` keeps its own preview and offset pointers (correction_pointers), so it is not restored here.
+PORTFOLIO_CONDITION_FIELDS = ("resume_when",)
+
+
+def portfolio_row(root, commit, node):
+    raw = subprocess.check_output(["git", "show", commit + ":" + source.PORTFOLIO], cwd=root)
+    return next((r for r in csv.DictReader(io.StringIO(raw.decode()), delimiter="\t") if r["id"] == node), None)
+
+
 def brief_rows(graph):
     """Navigation only. Preserve complete limits on findings, keep large fields out of previews."""
     links = link_index(graph)
@@ -500,7 +510,7 @@ def brief_rows(graph):
 
     def short(value, length):
         value = source.compact(value)
-        return value if len(value) <= length else value[:length] + "… [excerpt]"
+        return value if len(value) <= length else value[:length] + EXCERPT_MARK
 
     for key, n in nodes.items():
         d = n["details"]
@@ -600,11 +610,18 @@ def brief(root, rev, node, limit, notes=()):
             result = read_brief_index(common.parent / BRIEF_INDEX, signature, node)
     if result is None:
         result = prepare_briefs(root, graph_at(root, commit), node)
+    if result["found"] and result["kind"] == "research portfolio":
+        # The stored brief cuts a long field; the condition that schedules the work is restored from the row at this commit.
+        clipped = [f for f in PORTFOLIO_CONDITION_FIELDS if str(result.get(f, "")).endswith(EXCERPT_MARK)]
+        row = portfolio_row(root, commit, node) if clipped else None
+        if row:
+            for field in clipped:
+                result[field] = source.compact(row[field])
+            result["restored_in_full"] = clipped
     if notes:
         if not result["found"] or result["kind"] != "research portfolio":
             raise ValueError("Select a portfolio node to read dated notes")
-        raw = subprocess.check_output(["git", "show", commit + ":" + source.PORTFOLIO], cwd=root)
-        row = next(r for r in csv.DictReader(io.StringIO(raw.decode()), delimiter="\t") if r["id"] == node)
+        row = portfolio_row(root, commit, node)
         excerpts = list(review_notes(row.get("next_action") or ""))
         result["selected_notes"] = [note for ref, note in excerpts if ref in notes]
         result["missing_notes"] = sorted(set(notes) - {ref for ref, _ in excerpts})
