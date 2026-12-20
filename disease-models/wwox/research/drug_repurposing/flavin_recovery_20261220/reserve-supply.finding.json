@@ -1,0 +1,36 @@
+{
+  "id": "flavin-reserve-supply",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "reserve.md",
+  "source_blob": "6c286d1cf5e16c289b949bef1720f13c45e02cdd",
+  "line": 9,
+  "topics": [
+    "GAMT",
+    "GATM",
+    "SLC6A8",
+    "Creatine",
+    "CKB",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:flavin-creatine-wwox",
+    "finding:flavin-reserve-paralogs",
+    "finding:flavin-reserve-cells",
+    "compound:creatine"
+  ],
+  "context": "Week-15 WiBR3 cerebral organoids and four P17 mouse comparisons. Same series as prior creatine work.",
+  "endpoint": "WWOX loss minus control log2(1 + abundance) and reference sensitivity.",
+  "finding": "GAMT falls in all five contexts. Human GATM and SLC6A8 rise while mouse signals fall. Human GAMT, CKMT1 and CKB shift to near zero or above against a neuronal panel but stay negative against a synapse-enriched panel.",
+  "limits": "One human background, small groups, maturation and cellular composition unresolved. RNA does not establish a creatine shortage, CK activity or impaired sustained firing.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler with ADV and HE review",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus"
+  ],
+  "show_limits": true
+}

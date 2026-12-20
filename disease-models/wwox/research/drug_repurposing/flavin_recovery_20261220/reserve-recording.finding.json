@@ -1,0 +1,29 @@
+{
+  "id": "flavin-reserve-recording",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "reserve.md",
+  "source_blob": "6c286d1cf5e16c289b949bef1720f13c45e02cdd",
+  "line": 40,
+  "topics": [
+    "WWOX",
+    "Phosphocreatine",
+    "Cell-attached recordings",
+    "Recruitment"
+  ],
+  "related": [
+    "finding:flavin-reserve-transfer",
+    "finding:flavin-creatine-work"
+  ],
+  "context": "PMID 34747138, Wwox-null and comparator mouse cortex, P18–21.",
+  "endpoint": "Figure 3A–B and methods, spontaneous cell-attached recordings.",
+  "finding": "Recording began after detection of a spike. PCr was present in the pipette solution. The stated configuration does not demonstrate cytosolic dialysis or replacement of PCr.",
+  "limits": "Cannot infer resting endogenous PCr, prevalence of silent cells, equivalent initial recruitment or response persistence from spontaneous firing.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler with ADV and HE review",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "pmid34747138-cortical-recordings"
+  ],
+  "show_limits": true,
+  "pmid": "34747138"
+}

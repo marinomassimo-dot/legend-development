@@ -1,0 +1,31 @@
+{
+  "id": "flavin-reserve-cells",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "reserve.md",
+  "source_blob": "6c286d1cf5e16c289b949bef1720f13c45e02cdd",
+  "line": 27,
+  "topics": [
+    "Ckmt1",
+    "Ckb",
+    "Phosphocreatine",
+    "Excitatory neurons",
+    "Gamt"
+  ],
+  "related": [
+    "finding:flavin-reserve-supply",
+    "finding:flavin-reserve-paralogs",
+    "finding:flavin-reserve-transfer",
+    "finding:flavin-gpd2-question"
+  ],
+  "context": "GSE158684, P17 neuronal Wwox deletion, hippocampus. Marker-assigned nuclei. One aggregate per arm.",
+  "endpoint": "Knockout minus reference log2(1 + weighted mean CPM). Four sensitivity settings.",
+  "finding": "Excitatory Ckmt1 falls (−0.309 to −0.145) and Ckb rises (+0.310 to +0.369). With two markers required, Ckmt1 sits just 0.024 below its matched background median. Inhibitory Ckmt1 changes sign.",
+  "limits": "Tissue Ckb falls. No independent animal variance, CK protein, activity, spatial transfer or PCr measurement. Subtypes and changes in nuclear RNA could explain the pattern.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler with ADV and HE review",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}
