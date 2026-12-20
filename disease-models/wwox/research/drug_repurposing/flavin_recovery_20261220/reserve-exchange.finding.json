@@ -1,0 +1,28 @@
+{
+  "id": "flavin-reserve-exchange",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "reserve.md",
+  "source_blob": "6c286d1cf5e16c289b949bef1720f13c45e02cdd",
+  "line": 45,
+  "topics": [
+    "Creatine kinase",
+    "Phosphocreatine",
+    "Phosphorus spectroscopy"
+  ],
+  "related": [
+    "finding:flavin-reserve-transfer",
+    "finding:flavin-creatine-ratio"
+  ],
+  "context": "Healthy human visual cortex, nine adults, repeated rest and activity blocks. Transfer evidence only.",
+  "endpoint": "PMID 28303591, Fig. 5 and Table 3. Forward CK rate constant and PCr.",
+  "finding": "Mean forward constants were 0.35, 0.43, 0.37 and 0.41 per second. The study did not detect a significant PCr change across activation states.",
+  "limits": "Exchange does not resolve net ATP production, single terminals or sequential response fidelity. No WWOX comparison or evidence of equivalent concentrations.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler with ADV and HE review",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "pmid28303591-visual-ck"
+  ],
+  "show_limits": true,
+  "pmid": "28303591"
+}
