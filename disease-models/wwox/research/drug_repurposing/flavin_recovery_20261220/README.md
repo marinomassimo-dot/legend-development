@@ -2,7 +2,7 @@
 
 LEGEND secondary analyses · 20 December 2026 · Research hypotheses and reproducible comparisons
 
-**Decision.** Establish whether deficient neural preparations form less FMN or FAD at comparable intracellular riboflavin exposure and comparable evoked work. The public data reviewed here do not establish that deficit or identify an effective adjunct in WOREE. Two specific experimental comparisons remain useful. Creatine can probe a documented loss of energy reserve. N-acetylcysteine amide (NACA) can probe a documented redox limitation. Their rationales and evidence differ.
+**Decision.** Establish whether deficient neural preparations form less FMN or FAD at comparable intracellular riboflavin exposure and comparable evoked work. The public data reviewed here do not establish that deficit or identify an effective adjunct in WOREE. Two specific experimental comparisons remain useful. First establish whether the same neural preparation has [impaired energy transfer](reserve.md) or a redox limitation. Creatine could help test the former and N-acetylcysteine amide (NACA) the latter. Neither limitation is established for WOREE by this analysis.
 
 ## What WWOX data establish
 
@@ -24,7 +24,7 @@ An energy-mediated limitation becomes more plausible if the formation difference
 | If the measured limitation is… | Useful experimental contrast | Evidence that would change the interpretation |
 |---|---|---|
 | Low intracellular free B2 | [Free vitamin and phosphorylated precursors](processing.md), with exposure over time | A difference confined to phosphorylated precursors would implicate extracellular handling. [Formulation and absorption data](exposure.md) do not show that oral FMN or FAD bypasses neural conversion. [Injury controls](injury.md) weaken attribution of ALPL changes to WWOX alone. |
-| Slow recovery of energy reserve | [Creatine](buffer.md) with and without added B2. Separate buffering from a possible change in [GPD2 and cofactor use](creatine_shuttle.md). | Measure phosphocreatine, ATP and ADP before the next stimulus. A smaller dip with fewer spikes could reflect reduced demand. [Terazosin, lactate and pyruvate](energy.md) provide controls for the distinction between preservation, recovery and electrical output. |
+| If energy recovery is slow at comparable work | [Creatine](buffer.md) with and without added B2. Separate buffering from a possible change in [GPD2 and cofactor use](creatine_shuttle.md). | Measure phosphocreatine, ATP and ADP before the next stimulus. A smaller dip with fewer spikes could reflect reduced demand. [Terazosin, lactate and pyruvate](energy.md) provide controls for the distinction between preservation, recovery and electrical output. |
 | Redox stress during otherwise comparable work | [NACA and B2](partners.md), with ordinary NAC kept separate | In two SLC52A2-deficient motor neuron lines the combination exceeded the better single agent by about 17 and 16 µm in neurite length. This is a different disease, a structural endpoint and an amide reagent. Check [light and medium effects](exposure.md) and require a functional response. |
 | Impaired glutathione supply or regeneration | [Cysteine supply, γ-glutamylcysteine and recycling](../redox_balance_20261216/README.md) | Distinguish new GSH synthesis from FAD-dependent glutathione reductase activity and NADPH availability. Track extracellular glutamate alongside recovery. Ordinary NAC, an intact dipeptide and NACA answer different questions. |
 
