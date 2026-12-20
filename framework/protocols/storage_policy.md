@@ -36,7 +36,17 @@ not on main.
   afterwards. Never leave a clone for someone else to find.
   A battery or release check uses the verification-run tool (`verify_run.py run`), which makes a stamped
   box, removes its own clone and, since 2026-12-18 (ADV-653), concludes the run of a dead owner.
-- **ADV, at every hourly check:** `storage_policy.py report`; at attention level run
+- **Growth, not a snapshot (ADV-771, 2026-12-20).** Every `report` appends one size sample per place to
+  `files/storage_samples.tsv` (git-ignored, append-only, about 3 KB a run) and prints the net change per hour
+  against the latest earlier run that is 0.5 to 36 hours old; `report --no-record` reads without writing. Sizes
+  are allocated bytes with each hard link counted once, so they match `df`; growth is the change in size
+  between two samples, never the bytes of files written (a 5.9 GB database rewritten in place is not growth).
+  The places are `files/<top folder>`, `worktrees`, `jobs`, `transcripts`, `codex/<top folder>` and `tmp`, plus
+  `free` and `unaccounted` (disk used minus every place). The report also names what the sweep cannot see: `/tmp`
+  entries outside its name filter (for example `gc-*`, `wo-rna.*`) and class D scratch idle over an hour but held by
+  the 2-day TTL. These two are reported as limits and the sweep's selection is unchanged: widening what it may
+  delete is a decision for the owner of those folders, not a side effect of measuring.
+- **ADV, at every hourly check:** `storage_policy.py report` (this records the sample); at attention level run
   `sweep` (plan) then `sweep --apply`; at preventive level also list class B/C/A candidates for
   the operator; at critical level suspend only non-essential large-data jobs.
 - **Operator, on the Mac:** pulls class A and E archives. Command pattern (the host is the

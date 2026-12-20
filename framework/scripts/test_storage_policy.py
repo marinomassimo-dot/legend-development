@@ -104,5 +104,90 @@ class SweepCandidates(unittest.TestCase):
         self.assertIn("legend-verify-exe", self.names())            # old by date, so a candidate; `in_use` is the second gate, applied by `sweep`
 
 
+class GrowthSamples(unittest.TestCase):
+    """ADV-771 (2026-12-20): growth is the change in size between two recorded samples, not a snapshot and not the bytes of files written."""
+
+    def setUp(self) -> None:
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        base = Path(temp.name)
+        self.repo, self.tmp, self.jobs, self.codex = base / "repo", base / "tmp", base / "jobs", base / "codex"
+        for d in (self.repo / "files" / "graph-curation", self.repo / "files" / "fulltext", self.repo / ".claude" / "worktrees", self.tmp, self.jobs, self.codex / "visualizations"):
+            d.mkdir(parents=True)
+        self.samples = base / "samples.tsv"
+        patch.object(sp, "TMP", self.tmp).start()
+        patch.object(sp, "JOBS", self.jobs).start()
+        patch.object(sp, "PROJECTS", base / "no-projects").start()
+        patch.object(sp, "CODEX", self.codex).start()
+        patch.object(sp, "repo_root", lambda: self.repo).start()
+        patch.dict(os.environ, {"LEGEND_STORAGE_SAMPLES": str(self.samples)}).start()
+        self.addCleanup(patch.stopall)
+
+    def blob(self, path: Path, mb: float) -> None:
+        path.write_bytes(os.urandom(int(mb * 1024 * 1024)))
+
+    def test_a_hard_link_is_counted_once_and_a_symlink_not_at_all(self):
+        self.blob(self.repo / "files" / "fulltext" / "a.bin", 2)
+        os.link(self.repo / "files" / "fulltext" / "a.bin", self.tmp / "clone.bin")
+        os.symlink(self.repo / "files" / "fulltext" / "a.bin", self.tmp / "link.bin")
+        sizes = sp.measure(self.repo, str(self.repo))
+        self.assertGreaterEqual(sizes["files/fulltext"], 2 * 1024 * 1024)
+        self.assertEqual(sizes["tmp"], 0, "the second name of a file already counted, and a symlink, add nothing")
+
+    def test_rewriting_a_file_in_place_is_not_growth_but_adding_bytes_is(self):
+        db = self.repo / "files" / "graph-curation" / "catalog.sqlite"
+        self.blob(db, 3)
+        first = sp.measure(self.repo, str(self.repo))
+        self.blob(db, 3)                                   # same size, new bytes, new mtime: "written", not grown
+        os.utime(db, (time.time() + 60, time.time() + 60))
+        second = sp.measure(self.repo, str(self.repo))
+        self.assertEqual(first["files/graph-curation"], second["files/graph-curation"])
+        self.blob(self.repo / "files" / "graph-curation" / "new.bin", 1)
+        third = sp.measure(self.repo, str(self.repo))
+        self.assertEqual(third["files/graph-curation"] - second["files/graph-curation"], 1024 * 1024)
+
+    def test_samples_are_append_only_and_growth_uses_the_run_at_least_half_an_hour_old(self):
+        now = 1_800_000_000.0
+        sp.record({"worktrees": 1_000, "free": 50_000_000_000}, now - 7200, self.samples)
+        sp.record({"worktrees": 1_000 + 2 * 10**9, "free": 46_000_000_000}, now - 600, self.samples)   # too recent to be the baseline
+        text = self.samples.read_text()
+        self.assertEqual(text.count("utc\tplace\tbytes"), 1)
+        self.assertEqual(text.count("\n"), 5)
+        before = text
+        sp.record({"worktrees": 5}, now, self.samples)
+        self.assertTrue(self.samples.read_text().startswith(before), "an earlier sample is never rewritten")
+        runs = sp.load_samples(self.samples)
+        base_t, rows = sp.growth({"worktrees": 1_000 + 4 * 10**9, "free": 42_000_000_000}, runs, now)
+        self.assertEqual(base_t, now - 7200)
+        by = {k: (d, r) for k, d, r in rows}
+        self.assertEqual(by["worktrees"][0], 4 * 10**9)
+        self.assertAlmostEqual(by["worktrees"][1], 2 * 10**9)         # 4 GB over 2 h
+        self.assertAlmostEqual(by["free"][1], -4 * 10**9)             # 8 GB over 2 h
+
+    def test_no_baseline_is_said_not_estimated(self):
+        now = 1_800_000_000.0
+        self.assertIsNone(sp.growth({"free": 1}, {}, now))
+        runs = {now - 60: {"free": 1}, now - 40 * 3600: {"free": 2}}   # one too recent, one beyond the horizon
+        self.assertIsNone(sp.growth({"free": 1}, runs, now))
+
+    def test_a_place_with_no_earlier_row_is_reported_as_new(self):
+        now = 1_800_000_000.0
+        base_t, rows = sp.growth({"codex/visualizations": 3 * 10**9, "free": 1}, {now - 3600: {"free": 1}}, now)
+        self.assertEqual({k: d for k, d, _ in rows}["codex/visualizations"], 3 * 10**9)
+
+    def test_report_records_one_sample_unless_told_not_to_and_deletes_nothing(self):
+        (self.tmp / "gc-novel.x").mkdir()                                  # a /tmp folder outside the sweep's name filter
+        self.blob(self.tmp / "gc-novel.x" / "a.bin", 120)
+        self.blob(self.codex / "visualizations" / "run.bin", 1)
+        self.assertEqual(sp.cmd_report(type("A", (), {"no_record": True})()), 0)
+        self.assertFalse(self.samples.exists())
+        self.assertEqual(sp.cmd_report(type("A", (), {"no_record": False})()), 0)
+        runs = sp.load_samples(self.samples)
+        self.assertEqual(len(runs), 1)
+        self.assertIn("codex/visualizations", next(iter(runs.values())))
+        self.assertTrue((self.tmp / "gc-novel.x" / "a.bin").exists())
+        self.assertEqual([n for _, n in sp.unswept_tmp(100_000_000)], ["gc-novel.x"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
