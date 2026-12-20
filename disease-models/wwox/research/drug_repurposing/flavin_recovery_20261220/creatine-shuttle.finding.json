@@ -1,0 +1,33 @@
+{
+  "id": "flavin-creatine-shuttle",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "creatine_shuttle.md",
+  "source_blob": "2689d1afcb6c00d73faa3732a6cc828bbcfd6c0e",
+  "line": 7,
+  "topics": [
+    "Creatine",
+    "GPD2",
+    "FAD",
+    "Riboflavin",
+    "Energy recovery"
+  ],
+  "related": [
+    "compound:creatine",
+    "compound:riboflavin",
+    "finding:flavin-shuttle",
+    "finding:flavin-creatine-work",
+    "finding:flavin-decision",
+    "finding:creatine-arc-selective-ieg-gse5140"
+  ],
+  "context": "GSE5140, wild-type mouse hemisphere after prolonged dietary creatine. Six exposed and seven controls.",
+  "endpoint": "Exposed minus control mean log2(1 + median submitted probe intensity). Same malate–aspartate panel as in WWOX.",
+  "finding": "Gpd1 +0.288, Gpd2 +0.249 and Gpd2 relative to the six-gene panel +0.263. Rfk −0.041 and Flad1 −0.016. Check enzyme use alongside buffering if energy recovery changes.",
+  "limits": "Post-selection. Two of four Gpd2 probe sets give very small changes. No direct flux, activity, protein loading, WWOX intervention or B2 arm. The opposite bulk direction across studies cannot establish reversal.",
+  "attribution": "LEGEND SCI_CODEX and Strategy Lead",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse5140-mouse-creatine-hemisphere"
+  ],
+  "show_limits": true
+}
