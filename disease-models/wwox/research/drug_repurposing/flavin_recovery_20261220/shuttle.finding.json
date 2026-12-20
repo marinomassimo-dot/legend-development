@@ -1,0 +1,35 @@
+{
+  "id": "flavin-shuttle",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle.md",
+  "source_blob": "87f5f9fbdc8f9b2ed5887d304458b228553c6392",
+  "line": 9,
+  "topics": [
+    "GPD2",
+    "FAD",
+    "Riboflavin",
+    "Malate-aspartate shuttle",
+    "Mitochondria"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-organoid-entry",
+    "finding:flavin-creatine-wwox",
+    "finding:flavin-shuttle-class"
+  ],
+  "context": "Human WWOX knockout cerebral organoids and four P17 mouse Wwox contrasts. Untreated bulk RNA.",
+  "endpoint": "GPD2 change minus the mean shift of six malate–aspartate shuttle genes in log2(1 + normalized RNA).",
+  "finding": "Relative shifts are −0.547 in organoids, −0.653 and −0.508 in Syn1 cortex and hippocampus. Each survives any one library plus one marker omission. Nestin and global null hippocampus give +0.100 and +0.040.",
+  "limits": "Exploratory. The human contrast against neuronal markers can reverse under joint omissions. No direct enzyme activity, cofactor loading, energetic reserve or drug response. Distinct models and reused libraries.",
+  "attribution": "LEGEND Strategy Lead and SCI_CODEX",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus"
+  ],
+  "show_limits": true
+}
