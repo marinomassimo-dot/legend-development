@@ -1,0 +1,30 @@
+{
+  "id": "flavin-rebound",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "timing.md",
+  "source_blob": "e7c6709f0d3c511679ba614a211be0ad2da78ad3",
+  "line": 18,
+  "topics": [
+    "ATP",
+    "Energy recovery",
+    "Terazosin"
+  ],
+  "related": [
+    "compound:terazosin",
+    "finding:flavin-terminal-recovery",
+    "finding:flavin-timing",
+    "finding:flavin-creatine-work"
+  ],
+  "context": "Primary hippocampal recordings with limited glucose, outside WWOX. Same Zenodo data as the continuous recovery comparison.",
+  "endpoint": "Paired ATP reporter threshold crossings from train end to 50 seconds later.",
+  "finding": "At 90% of initial signal, 8/17 exposed and 0/12 control recordings are already above threshold at train end. Three rise and one falls across it with terazosin. Two rise and none fall in control.",
+  "limits": "Illustrative cutoff with sensitivity across thresholds. Net counts in unequal groups do not estimate a recovery rate. No link to WWOX conversion or equal achieved work.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "kokotos-zenodo11122117-fig2"
+  ],
+  "show_limits": true,
+  "pmid": "39167658"
+}
