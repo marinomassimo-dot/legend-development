@@ -1,0 +1,4 @@
+group	n	gpd2_min	gpd2_median	gpd2_max	positive	positive_with_gpd1_floor	positive_activity_ok	best_same_vehicle_n	best_any_vehicle_n	best_same_cortex_n	best_any_cortex_n
+all	218	-0.434157	-0.049292	0.205543	62	27	12	2	67	40	153
+thyroid	2	0.172356	0.18895	0.205543	2	0	0	6	67	48	153
+fibrates	5	-0.175128	-0.134503	0.097141	1	0	0	12	100	43	175

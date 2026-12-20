@@ -1,0 +1,29 @@
+{
+  "id": "flavin-gpd2-screen",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gpd2_methods.md",
+  "source_blob": "d856a9a7a268b220aa926be695b65c8f8bd39e88",
+  "line": 11,
+  "topics": [
+    "GPD2",
+    "GPD1",
+    "Gene Compass",
+    "Malate-aspartate shuttle"
+  ],
+  "related": [
+    "finding:flavin-use-capacity",
+    "finding:flavin-gpd2-t4",
+    "finding:flavin-gpd2-protein"
+  ],
+  "context": "GSE110256, DIV21 mouse cortex, 218 exposures and nine common vehicles.",
+  "endpoint": "GPD2 RNA projection with partner, stress, activity and preservation constraints.",
+  "finding": "62 exposures have positive GPD2 shifts. None reaches +0.25 or passes the relaxed joint rule. The T3 and T4 profiles give the largest increases but GPD1 falls in both.",
+  "limits": "One exposure per compound. Early response flags change with the reference. No direct ascorbate, riboflavin, creatine or ubiquinol profile here. No mutant intervention or enzyme activity.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse110256-mouse-cortical-cultures"
+  ],
+  "show_limits": true
+}

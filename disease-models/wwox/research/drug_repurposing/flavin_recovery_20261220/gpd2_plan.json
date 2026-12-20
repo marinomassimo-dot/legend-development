@@ -1,0 +1,62 @@
+{
+  "version": "2.0",
+  "context": "GPD2 RNA projection only, external mixed mouse cortical cultures",
+  "programs": {
+    "gpd2": {
+      "up": [
+        "GPD2"
+      ],
+      "down": [],
+      "support": [
+        "GPD1",
+        "SDHA",
+        "RFK",
+        "FLAD1"
+      ],
+      "background": [
+        "GOT1",
+        "GOT2",
+        "MDH1",
+        "MDH2",
+        "SLC25A11",
+        "SLC25A12"
+      ],
+      "aggregation": "median"
+    }
+  },
+  "preserve": [
+    "HSPB6",
+    "NPY",
+    "NPTX2",
+    "SLC2A4"
+  ],
+  "watch": [
+    "GPNMB",
+    "SLC7A11",
+    "KCNJ10",
+    "SLC1A2"
+  ],
+  "stress": [
+    "ASNS",
+    "ATF3",
+    "ATF4",
+    "CHAC1",
+    "DDIT3",
+    "PPP1R15A",
+    "SLC7A11",
+    "TRIB3"
+  ],
+  "energy": [
+    "NDUFS1",
+    "NDUFS2",
+    "NDUFV1",
+    "SDHA",
+    "SDHB",
+    "UQCRC1",
+    "UQCRC2",
+    "COX4I1",
+    "COX5A",
+    "ATP5A1",
+    "ATP5B"
+  ]
+}

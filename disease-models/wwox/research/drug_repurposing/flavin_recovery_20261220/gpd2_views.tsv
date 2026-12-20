@@ -1,0 +1,5 @@
+view	n	above_015	above_025	joint_pass	max_GPD2	high_and_low_GPD1	high_and_low_ARC_EGR1
+primary	218	2	0	0	0.205543	2	2
+ratio	218	1	0	0	0.174594	1	1
+omit	1962	18	0	0	0.207556	18	18
+block	174	20	1	0	0.25991	18	14
