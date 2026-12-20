@@ -183,6 +183,29 @@ class GrowthSamples(unittest.TestCase):
         self.assertEqual([name for _, name in sp.transient_files(self.repo, 1_000_000)], ["output/catalog.sqlite-wal"])
         self.assertEqual(sp.transient_files(self.repo, 100_000_000), [])
 
+    def test_the_growth_line_separates_a_write_ahead_log_from_the_trend(self):
+        out = self.repo / "files" / "graph-curation" / "output"
+        out.mkdir()
+        self.blob(out / "catalog.sqlite-wal", 4)
+        sizes = sp.measure(self.repo, str(self.repo))
+        self.assertGreaterEqual(sizes["transient"], 4 * 1024 * 1024)
+        self.assertLessEqual(sizes["transient"], sizes["files/graph-curation"], "the transient is inside the places, never added to them")
+        now = 1_800_000_000.0
+        before = {"files/graph-curation": 10**9, "free": 50 * 10**9, "unaccounted": 0, "transient": 0}
+        after = {"files/graph-curation": 10**9 + 4 * 10**9, "free": 46 * 10**9, "unaccounted": 0, "transient": 4 * 10**9}
+        import contextlib, io
+        buffer = io.StringIO()
+        with contextlib.redirect_stdout(buffer):
+            sp.print_growth(after, {now - 7200: before}, now)
+        text = buffer.getvalue()
+        self.assertIn("write-ahead logs/journals: +4.00 GB", text)
+        self.assertIn("held constant +0.00 GB", text)
+        self.assertNotIn("at this rate", text, "free space is flat once the transient is held constant, so no line is projected")
+        buffer = io.StringIO()
+        with contextlib.redirect_stdout(buffer):
+            sp.print_growth(after, {now - 7200: {k: v for k, v in before.items() if k != "transient"}}, now)
+        self.assertIn("predates the transient column", buffer.getvalue())
+
     def test_report_records_one_sample_unless_told_not_to_and_deletes_nothing(self):
         (self.tmp / "gc-novel.x").mkdir()                                  # a /tmp folder outside the sweep's name filter
         self.blob(self.tmp / "gc-novel.x" / "a.bin", 120)

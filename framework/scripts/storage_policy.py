@@ -33,7 +33,8 @@ from a wrong number:
     place is "written" and has grown by nothing; a tool that reported the former as growth would be worse than none.
   * Net, not gross: a folder deleted between two samples offsets one created. Deletions are visible here, unlike in a ctime search.
 Places are fixed names (`files/<top folder>`, `worktrees`, `jobs`, `transcripts`, `codex/<top folder>`, `tmp`), plus `free` and
-`unaccounted` (disk used minus every place), so growth outside the places still shows up. Counting a place never deletes anything.
+`unaccounted` (disk used minus every place), so growth outside the places still shows up; `transient` (SQLite write-ahead logs and
+journals over 1 MB, already inside the places) lets the growth line say how much of a change a checkpoint will take back. Counting a place never deletes anything.
 """
 
 from __future__ import annotations
@@ -283,6 +284,7 @@ def measure(root: Path, path: str = "/") -> dict[str, int]:
     u = shutil.disk_usage(path)
     sizes["unaccounted"] = max(u.total - u.free - sum(sizes.values()), 0)
     sizes["free"] = u.free
+    sizes["transient"] = sum(n for n, _ in transient_files(root, 1_000_000))      # a SUBSET of the places above (write-ahead logs and journals), kept so growth can be read with and without it
     return sizes
 
 
@@ -369,12 +371,19 @@ def print_growth(current: dict[str, int], runs: dict[float, dict[str, int]], now
     hours = (now - base_t) / 3600
     print(f"growth since {time.strftime('%m-%d %H:%M', time.gmtime(base_t))} UTC ({hours:.1f} h; net size change, not bytes written):")
     for key, delta, rate in sorted(rows, key=lambda r: -abs(r[1])):
-        if key in ("free", "unaccounted") or abs(delta) < 50_000_000:
+        if key in ("free", "unaccounted", "transient") or abs(delta) < 50_000_000:
             continue
         print(f"  {delta / 1e9:+7.2f} GB  {rate / 1e9:+6.2f} GB/h  [{CLASS_OF.get(key, '-'):>2}] {key}")
     by = {k: (d, r) for k, d, r in rows}
     print(f"  free space {by['free'][0] / 1e9:+.2f} GB ({by['free'][1] / 1e9:+.2f} GB/h); places outside the counted ones {by['unaccounted'][0] / 1e9:+.2f} GB")
-    fall = -by["free"][1] / 1e9
+    if "transient" in runs[base_t]:
+        moved = by["transient"][0]
+        steady = by["free"][0] + moved                       # free space with the write-ahead logs/journals held at their earlier size
+        print(f"  of which write-ahead logs/journals: {moved / 1e9:+.2f} GB (a checkpoint takes it back); free space with them held constant {steady / 1e9:+.2f} GB ({steady / 1e9 / hours:+.2f} GB/h)")
+        fall = -steady / 1e9 / hours
+    else:
+        print("  (the baseline sample predates the transient column, so no adjustment is possible against it)")
+        fall = -by["free"][1] / 1e9
     if fall > 0.05:
         left = current["free"] / 1e9
         for name, limit in reversed(THRESHOLDS_GB):
@@ -388,9 +397,9 @@ def cmd_report(a) -> int:
     sizes = measure(root)
     earlier = load_samples()
     f = sizes["free"] / 1e9
-    print(f"free {f:.1f} GB on / -> {level(f)}  (attention <50, preventive <30, critical <15)")
+    print(f"free {f:.1f} GB on / -> {level(f)}  (attention <50, preventive <30, critical <15; GB = 10^9 bytes, so df -BG shows {f / 1.073741824:.1f} GiB)")
     print("allocated size, hard links once (matches df, not du --apparent-size):")
-    for key, n in sorted(((k, v) for k, v in sizes.items() if k != "free" and v >= 50_000_000), key=lambda kv: -kv[1]):
+    for key, n in sorted(((k, v) for k, v in sizes.items() if k not in ("free", "transient") and v >= 50_000_000), key=lambda kv: -kv[1]):
         print(f"{gb(n)}  [{CLASS_OF.get(key, '-'):>2}] {key}")
     cands = candidates(2, os.environ.get("CLAUDE_JOB_DIR", "").rstrip("/").split("/")[-1] or None)
     held = open_paths()
