@@ -232,6 +232,15 @@ def tracked_documents(root: Path, suffix: str = ".md") -> list[Path]:
     )
 
 
+# 🔴 2026-12-20. Every directory directly under `.claude/worktrees/` is another checkout by this repository's own convention
+# (the path is gitignored and `EnterWorktree` creates them there). One of them, `sci_ap_20261125`, had no `.git` marker (a copy
+# left after a worktree was dropped), so the marker test above called it part of this checkout: the whole suite saw a second
+# copy of every registry ("resolves to 2 files", 91 source files) in the live root and in no clean clone. That is why the
+# landing gate was red only when it ran from the root checkout. The convention is a second route to the same answer, and it
+# keeps the guard: a directory under that path that this repository tracks files inside is never pruned.
+WORKTREES_DIR = Path(".claude") / "worktrees"
+
+
 def is_nested_checkout(path: Path, root: Path, tracked: frozenset[str] | None) -> bool:
     """A directory that is a checkout of a DIFFERENT repository than `root`.
 
@@ -278,7 +287,8 @@ def is_nested_checkout(path: Path, root: Path, tracked: frozenset[str] | None) -
     an unanswered question is how the original defect lost 35 documents. Uncertainty resolves
     towards scanning more, which is noisy and visible, and never towards scanning less.
     """
-    if not (path / ".git").exists():
+    marker = (path / ".git").exists()
+    if not marker and path.parent != root / WORKTREES_DIR:
         return False
     if tracked is None:
         return False

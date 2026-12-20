@@ -35,6 +35,13 @@ _SPEC.loader.exec_module(GATE)
 # it makes every canonical record resolve to two files and every relative link inside the copy
 # dangle — i.e. obeying the protocol failed this test. A check that punishes the mandatory
 # backup teaches sessions to skip it, so the copies are excluded by name.
+# 🔴 2026-12-20. `files/` at the repository root is the git-ignored private store (full texts, coordination between actors,
+# SCI_CODEX origin documents that are immutable here) and is never part of a checkout or a publication. It exists in the live
+# root and in no clean clone, so a suite that audited it was green in the clone and red in place: the landing gate refused
+# every push made from the root while the same commit passed at its own SHA. A link inside it (`README.md#L9`, a heading that
+# an origin document never had) is not a defect of this repository and cannot be repaired from here. Everything tracked, and
+# everything untracked outside `files/`, is still audited.
+PRIVATE_STORE = "files"
 SKIP_PARTS = {".git", "__pycache__", ".venv", "venv", "node_modules", "backup"}
 MARKDOWN_LINK = re.compile(r"(?<!!)\[[^\]]*]\(([^)]+)\)")
 WIKILINK = re.compile(r"\[\[([^\]]+)]]")
@@ -99,6 +106,7 @@ def markdown_files(root: Path = ROOT) -> list[Path]:
         here = Path(dirpath)
         dirnames[:] = [name for name in dirnames
                        if name not in SKIP_PARTS
+                       and not (here == root and name == PRIVATE_STORE)
                        and not GATE.is_nested_checkout(here / name, root, tracked)]
         found.extend(here / name for name in filenames if name.endswith(".md"))
     return sorted(found)
@@ -182,6 +190,17 @@ class LinkTargetTests(unittest.TestCase):
         return list(
             dict.fromkeys(self.by_name.get(key, []) + self.by_name.get(stem, []))
         )
+
+    def test_the_private_store_is_not_part_of_the_population_but_other_untracked_documents_are(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            box = Path(temp)
+            for name in ("files/coordination", "docs", ".claude/worktrees/left_behind"):
+                (box / name).mkdir(parents=True)
+            (box / "files/coordination/origin.md").write_text("[x](other.md#L9)\n")
+            (box / "docs/new.md").write_text("# New\n")
+            (box / ".claude/worktrees/left_behind/copy.md").write_text("# Copy\n")
+            seen = {path.relative_to(box).as_posix() for path in markdown_files(box)}
+        self.assertEqual(seen, {"docs/new.md"})
 
     def test_markdown_fragments_resolve_to_headings(self) -> None:
         problems = []
