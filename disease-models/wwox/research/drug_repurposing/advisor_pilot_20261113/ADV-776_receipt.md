@@ -132,6 +132,38 @@ P1's question without answering it.
 - Science flagged **Galichet 2010** (Nestin-Cre hypopituitarism, PMID 20625432) as found but unused —
   it bears on the choice of N-Control, not on this question. Recorded as its author scoped it.
 
+### Science pushed back, was right, and the source held more than either of us had quoted
+
+Science contested ADV's separation of the endpoints: **O-KO is not silent on P1.** If the fall were
+cell-autonomous, MBP loss at P17 in O-KO would be a natural prediction, and the paper reports *"no
+major changes"*. It proposed recording that as **"O-KO MBP result points away from cell-autonomy,
+unquantified"** rather than as an answer — one marker, read qualitatively, no `n` in the text, one
+age, CC1 validation only at P18, no recombination fraction. **Accepted as stated.** ADV's "removes
+the urgency without answering" was too clean a separation.
+
+**And checking it in the source turned up the experiment neither of us had cited.** Lines 551–556,
+verbatim:
+
+> "To test whether a **non-cell autonomous** function of neuronal WWOX regulates the differentiation
+> of OPCs to matured oligodendrocytes in vitro, we performed a **co-culture assay of wild-type OPCs
+> with DRG neurons** isolated either from wild-type or *Wwox*-null mice (Fig. 6A). Remarkably, OPCs
+> that were cultured with *Wwox*-null DRGs displayed **significantly reduced differentiation**"
+
+with Fig. 6D reporting *"an increased number of pre-myelinating oligodendrocytes … likely suggesting a
+compensatory effect"*, and the section's own conclusion: *"neuronal WWOX ablation results in
+hypomyelination, likely a result of impaired differentiation of OPCs into mature oligodendrocytes."*
+
+**The OPCs are wild-type.** An effect on wild-type OPCs driven by *Wwox*-null neurons cannot be
+cell-autonomous in the oligodendrocyte lineage. So the paper **tests non-cell-autonomy directly,
+quantifies it, and names it in those words** — the conclusion ADV spent two assignments re-deriving
+indirectly, from an unshown premise, is stated in the paper ADV has held all day.
+
+**The honest reckoning.** P1 was not worthless in principle: the co-culture is **in vitro** and uses
+**DRG**, peripheral neurons, not hippocampus, so an in-vivo cross-geometry test would have added
+something real. But it would have been **confirmation of a published conclusion**, and ADV framed and
+pursued it as a discovery. The lesson is one level above today's three direction errors and above the
+figure-panel miss: **before designing a discriminating test, read what the paper already concluded.**
+
 ### The seat refused to commit, and it was right
 
 Science did not commit its own deposit because it had not created that worktree and its job rule is
