@@ -1,0 +1,36 @@
+{
+  "id": "flavin-competition",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "competition.md",
+  "source_blob": "edbea1968e56ab3b9764ce1961beedf00b29e71f",
+  "line": 7,
+  "topics": [
+    "Riboflavin",
+    "RFK",
+    "ATP",
+    "ADP",
+    "FMN",
+    "FLAD1"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "compound:creatine",
+    "finding:flavin-creatine-work",
+    "finding:flavin-organoid-entry",
+    "finding:flavin-ms-control"
+  ],
+  "context": "Independent synthetic sensitivities using human enzyme constants. The presynaptic starting scale is external to WWOX.",
+  "endpoint": "Fractional change in the apparent ATP-dependent RFK rate term across explicit ADP assumptions.",
+  "finding": "Halving the illustrative millimolar ATP input reduces the term by 2.05% if ADP competition is ignored or by 19.09% if ADP rises from 50 to 200 µM. If confined to five seconds per minute, the latter mean effect is 1.59% under uniform demand.",
+  "limits": "No measured WWOX ATP, ADP or cofactor formation. Energy duration, local accessibility, cofactor demand and other substrates are unresolved. Do not combine isolated enzyme terms into a flux prediction.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "human-rfk-pmid32649804",
+    "olsen-flad1-pmid27259049",
+    "presynaptic-atp-pmc3955179"
+  ],
+  "show_limits": true,
+  "pmid": "32649804"
+}
