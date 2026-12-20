@@ -1,0 +1,267 @@
+{
+  "capture": {
+    "assessment_sha256": "59a9400aa3a4d01186c92bb829a5f6460f38ed287e479ed03fd546dffa503c24",
+    "method": "runtime result event of the headless stream (stream-json), saved verbatim",
+    "published": "assessment.md and this file only; the raw stream and the session transcript stay local",
+    "raw_stream": "/tmp/legend-advisor-raw/advisor_pilot_20261113-P31/stream.jsonl",
+    "raw_stream_sha256": "9088ff64f9e7fdca02fcac46447b78046978061d689aa92408254fc587a5d2df",
+    "source_session_id": "6f15dafb-3a7d-4df6-9645-206213868c68",
+    "transcribed_by_caller": false,
+    "transcript_cross_check": true
+  },
+  "context": {
+    "brief_chars": 564939
+  },
+  "deliveries": [],
+  "ended_utc": "2026-12-20T03:29:56Z",
+  "label": "P31",
+  "profile": {
+    "agent": "legend-strategic-advisor",
+    "denied": [
+      "Bash",
+      "Write",
+      "Edit",
+      "NotebookEdit",
+      "Agent",
+      "Task",
+      "WebSearch",
+      "SendMessage",
+      "Skill",
+      "Read(**/advisor_sealed/**)"
+    ],
+    "effort_asked": "high",
+    "model_asked": "sonnet",
+    "permission_mode": "dontAsk",
+    "restricted": false,
+    "tools_flag": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ]
+  },
+  "runtime_readback": {
+    "census": {
+      "changed_mid_run": false,
+      "efforts": {
+        "high": 9
+      },
+      "first_turn_context": 268098,
+      "models": {
+        "claude-sonnet-5-5": 9
+      },
+      "peak_context": 293054,
+      "totals": {
+        "cache_creation": 293052,
+        "cache_read": 2270446,
+        "output": 10598
+      },
+      "turns": 9
+    },
+    "final_turn_model": "claude-sonnet-5-5",
+    "init_mcp_servers": [],
+    "init_model": "claude-sonnet-5-5",
+    "init_permission_mode": "dontAsk",
+    "init_tools": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ],
+    "model_usage": {
+      "claude-sonnet-5-5": {
+        "cacheCreationEphemeral1hInputTokens": 829242,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 829242,
+        "cacheReadInputTokens": 2270446,
+        "canonicalModel": "claude-sonnet-5-5",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 3.6500366,
+        "inputTokens": 22,
+        "maxOutputTokens": 128000,
+        "outputTokens": 10598,
+        "provider": "firstParty",
+        "thinkingTokens": 3998,
+        "webSearchRequests": 0
+      }
+    },
+    "num_turns": 15,
+    "refusal_fallbacks": [],
+    "total_cost_usd": 3.6500366,
+    "turn_models": {
+      "claude-sonnet-5-5": 9
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 561147,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 561147,
+      "cache_read_input_tokens": 2270446,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 20,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 1906,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 1906,
+          "cache_read_input_tokens": 291146,
+          "input_tokens": 2,
+          "output_tokens": 6058,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 10598,
+      "output_tokens_details": {
+        "thinking_tokens": 3998
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "snapshot_note": "see the brief for the dispatch snapshot",
+  "stage": "P",
+  "started_utc": "2026-12-20T03:28:23Z",
+  "tool_calls": [
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P30/assessment.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\tI have enough. The held `lincs_it3` summary turns out to carry unconsumed structural limits that bear directly on roadmap R3 \u2014 a stronger and cheaper finding "
+    },
+    {
+      "input": {
+        "pattern": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-75*"
+      },
+      "is_error": false,
+      "name": "Glob",
+      "result_head": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-750_result.md\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-752_result.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# ADV-752 \u2014 result: the acetylspermidine channels of the held MTBLS12344 do not behave as an adequate measurement; my count is 0 of 12, not 7 of 12\n2\t\n3\tActor"
+    },
+    {
+      "input": {
+        "head_limit": 12,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/continuous_compounds/README.md",
+        "pattern": "2026-12-(19|20)"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "No matches found"
+    },
+    {
+      "input": {
+        "glob": "ADV-72[2-9]*,ADV-75*,*host*",
+        "head_limit": 10,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113",
+        "pattern": "RP-075|ADV-721"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 1 file\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-722.md"
+    },
+    {
+      "input": {
+        "pattern": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-75*host*"
+      },
+      "is_error": false,
+      "name": "Glob",
+      "result_head": "No files found"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/continuous_compounds/README.md",
+        "limit": 60
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# Continuous WWOX loss-of-function compound programme\n2\t\n3\tThis is the SCI_CODEX work queue for the operator's continuous mandate of 23 November 2026. It impl"
+    },
+    {
+      "input": {
+        "-C": 2,
+        "glob": "ADV-6[89]*",
+        "head_limit": 20,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113",
+        "pattern": "2026-12-24"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-691_result.md-11-## Step 0 (both perimeters)\ndisease-models/wwox/research/drug_repurpos"
+    },
+    {
+      "input": {
+        "glob": "**/ADV-7[0-5]*.md",
+        "head_limit": 10,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing",
+        "pattern": "non-channel|baseline fraction|drug-resistant among"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "No files found"
+    },
+    {
+      "input": {
+        "head_limit": 10,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113",
+        "pattern": "neither measures nor excludes|No polyamine has been measured in any WWOX model"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 3 files\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-752_result.md\ndisease-models/wwox/research/drug_repurposing/advisor_pilot"
+    },
+    {
+      "input": {
+        "-o": true,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-680_polyamine.finding.json",
+        "pattern": "neither measures nor excludes|No polyamine has been measured in any WWOX model|mammalian or human"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "18:mammalian or human\n18:neither measures nor excludes"
+    },
+    {
+      "input": {
+        "-o": true,
+        "context": 0,
+        "head_limit": 3,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/ledger/tasks/orchestrator/ORCH-ROADMAP-IT59-20261119.json",
+        "pattern": "codex/sci-trigonelline-20261202"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "794:codex/sci-trigonelline-20261202"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/.claude/projects/-home-desktop-legend-development/memory/codex-sci-stack-holds-unlanded-dossiers.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t---\n2\tname: codex-sci-stack-holds-unlanded-dossiers\n3\tdescription: the ~30 local codex/sci-* branches are one stack with 30 compound dossiers never on main an"
+    }
+  ]
+}
