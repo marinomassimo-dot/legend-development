@@ -426,6 +426,23 @@ class ThePredicateRequiresTheRepositoryItIsPruningFor(unittest.TestCase):
                          "not a repository is an empty claim, not an unanswered question")
         self.assertTrue(GATE.is_nested_checkout(nested, box, tracked))
 
+    def test_a_directory_under_the_worktrees_folder_prunes_even_without_its_git_marker(self):
+        """2026-12-20: `.claude/worktrees/sci_ap_20261125` was a full copy of the repository with no `.git`, and the
+        suite found every registry twice in the live root while a clean clone, which holds no worktrees, passed."""
+        box = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, box, True)
+        stray = box / ".claude" / "worktrees" / "left_behind"
+        stray.mkdir(parents=True)
+        (stray / "paper_registry_current.md").write_text("PAPER 001\n")
+        elsewhere = box / "disease-models"
+        elsewhere.mkdir()
+        self.assertFalse((stray / ".git").exists(), "fixture must be a copy with no marker")
+        self.assertTrue(GATE.is_nested_checkout(stray, box, frozenset()))
+        self.assertFalse(GATE.is_nested_checkout(elsewhere, box, frozenset()), "only the worktrees folder gets this rule")
+        self.assertFalse(GATE.is_nested_checkout(stray, box, None), "an unanswered question still never prunes")
+        tracked = frozenset({".claude/worktrees/left_behind/paper_registry_current.md"})
+        self.assertFalse(GATE.is_nested_checkout(stray, box, tracked), "a tracked tree is never pruned")
+
     def test_an_unreadable_index_never_prunes(self):
         """🔴 The first version of this test passed against the code it was written to refute.
 
