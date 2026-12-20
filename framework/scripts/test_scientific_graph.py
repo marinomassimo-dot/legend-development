@@ -351,6 +351,31 @@ class ScientistGraphTest(unittest.TestCase):
             with patch.object(atlas.tempfile, "TemporaryDirectory", side_effect=PermissionError):
                 self.assertEqual(atlas.prepare_briefs(root, graph, "root"), row)
 
+    def test_a_clipped_waiting_condition_is_restored_from_the_row_at_the_commit(self):
+        long_condition = "wait for the table " + "x" * 280 + " Re-check 2026-12-21: a date to look, not a delivery date"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            def git(*args):
+                subprocess.run(["git", "-c", "user.name=Tester", "-c", "user.email=t@example.invalid",
+                                *args], cwd=root, check=True)
+            git("init", "-q")
+            row = root / src.PORTFOLIO
+            row.parent.mkdir(parents=True)
+            row.write_text("id\topportunity\tstatus\tdecision\tresume_when\tnext_action\n"
+                           "RP-002\tcase\twaiting\tshort\t" + long_condition + "\tn\n"
+                           "RP-003\tcase\twaiting\tshort\tshort condition 2026-12-21\tn\n")
+            git("add", src.PORTFOLIO)
+            git("commit", "-qm", "record")
+            stored = atlas.prepare_briefs(root, atlas.graph_at(root, "HEAD"), "RP-002")
+            self.assertTrue(stored["resume_when"].endswith(atlas.EXCERPT_MARK))
+            self.assertNotIn("2026-12-21", stored["resume_when"])
+            full = atlas.brief(root, "HEAD", "RP-002", 2)
+            self.assertEqual(full["resume_when"], long_condition)
+            self.assertEqual(full["restored_in_full"], ["resume_when"])
+            whole = atlas.brief(root, "HEAD", "RP-003", 2)
+            self.assertEqual(whole["resume_when"], "short condition 2026-12-21")
+            self.assertNotIn("restored_in_full", whole)
+
     def test_notes_respect_revision_and_ignore_bare_mentions(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
