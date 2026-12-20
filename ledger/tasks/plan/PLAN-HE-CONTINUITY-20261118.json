@@ -2256,15 +2256,24 @@
     },
     {
      "step": "2026-12-20 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new, and read the next completed runs for a failure different from any already known); ADV report on the first real view regeneration step line; next weekly branch hygiene about 2026-12-24; harness scout W52 due 2026-12-21 (GitHub leg web search only, say so in the report; the Gene Compass radar rows are held for the operator's routing, never written into the file without it)",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "HE recall 2026-12-19",
      "accepted_at": "2026-12-19T00:58:31Z",
+     "updated_at": "2026-12-20T00:55:37Z",
+     "evidence": "2026-12-20 recall 00:53Z: concentration point 10 figures / 4 lines on main 7cb1a2e8d (gate run via nohup, report json read); CI success for 3690032b (#4364), 2f81d641 (#4367), 660ab364 (#4368), none red; disk 47 GB free (attention under 50: /tmp holds 17.9 GB of other sessions' scratch, files/ 42.6 GB, nothing of mine sweepable; reported to the operator); ADV stood HE down after ADV-728 and the successor checkpoint CHECKPOINT_HE_20261219_SUCCESSOR.md; no ADV assignment open; branch hygiene still due about 2026-12-24, scout W52 due 2026-12-21"
+    },
+    {
+     "step": "2026-12-21 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new); harness scout W52 due 2026-12-21 (GitHub leg web search only, say so in the report); next weekly branch hygiene about 2026-12-24; disk under 50 GB: report, and sweep only what storage_policy.py lists; the successor window takes RP-074 and the two operator answers if they arrive",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "HE recall 2026-12-20",
+     "accepted_at": "2026-12-20T00:55:37Z",
      "blocker": "next recall day; waits for the calendar",
      "unblock_when": {
-      "date": "2026-12-20"
+      "date": "2026-12-21"
      },
-     "updated_at": "2026-12-19T00:58:31Z"
+     "updated_at": "2026-12-20T00:55:37Z"
     }
    ]
   }
@@ -4017,6 +4026,13 @@
    "at": "2026-12-19T00:58:31Z",
    "source": "HE recall 2026-12-19",
    "step_sha256": "c8d712bf4606",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-20T00:55:37Z",
+   "source": "HE recall 2026-12-20",
+   "step_sha256": "3f74ed416380",
    "reopened_block": false,
    "authorised_by": null
   }
