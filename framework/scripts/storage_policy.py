@@ -9,7 +9,8 @@ the disk stood at 20 GB free with 28 GB of finished battery clones in /tmp, abou
 scratch and 22 GB of one re-downloadable public dataset. The policy is
 `framework/protocols/storage_policy.md`; this tool reports against it and sweeps ONE class.
 
-    python3 framework/scripts/storage_policy.py report
+    python3 framework/scripts/storage_policy.py report                # snapshot + growth since the earlier samples; records one sample
+    python3 framework/scripts/storage_policy.py report --no-record    # the same, writing nothing
     python3 framework/scripts/storage_policy.py sweep                # plan only
     python3 framework/scripts/storage_policy.py sweep --apply        # delete class D scratch
     python3 framework/scripts/storage_policy.py sweep --ttl-days 1 --apply
@@ -21,6 +22,18 @@ the current job's own directory, or any file or folder inside it written within 
 entry inside, not the folder's own date) or a folder stamped by `owned_scratch` whose owner is still
 alive is skipped; `/tmp/legend-verify-keep` (the evidence of verification runs) is never scratch. It never
 touches `files/` evidence, datasets, worktrees, transcripts or anything of another actor.
+
+GROWTH (ADV-771, 2026-12-20). A snapshot cannot say which directory is growing. Every `report` therefore appends one timestamped
+size sample per place to `files/storage_samples.tsv` (git-ignored, append-only, one `utc<TAB>place<TAB>bytes` line per place) and
+prints the net change per hour against the latest earlier run that is at least 30 minutes old. Three method rules, each learned
+from a wrong number:
+  * Sizes are ALLOCATED bytes (`st_blocks`), each hard-linked file counted once per run, symlinks not followed. `du` and the old
+    apparent-size walk counted every hard link, so a clone full of them showed twice its cost on disk.
+  * Growth is the CHANGE IN SIZE between two samples, never the bytes of files written in a window. A 5.9 GB SQLite rewritten in
+    place is "written" and has grown by nothing; a tool that reported the former as growth would be worse than none.
+  * Net, not gross: a folder deleted between two samples offsets one created. Deletions are visible here, unlike in a ctime search.
+Places are fixed names (`files/<top folder>`, `worktrees`, `jobs`, `transcripts`, `codex/<top folder>`, `tmp`), plus `free` and
+`unaccounted` (disk used minus every place), so growth outside the places still shows up. Counting a place never deletes anything.
 """
 
 from __future__ import annotations
@@ -39,11 +52,19 @@ import owned_scratch  # noqa: E402
 
 THRESHOLDS_GB = (("critical", 15), ("preventive", 30), ("attention", 50))
 HOME = Path.home()
+CODEX = HOME / ".codex"
 JOBS = HOME / ".claude" / "jobs"
 PROJECTS = HOME / ".claude" / "projects"
 TMP = Path("/tmp")
 SCRATCH_TMP = re.compile(r"^(legend-.*|tmp[0-9A-Za-z_]+|it\d+_.*|headcopy)$")
 FILES_AUDIT = re.compile(r"^legend-.+\.[A-Za-z0-9]{6}$")
+MIN_GAP_S = 1800                # an earlier sample must be this old to serve as the growth baseline (back-to-back runs only measure noise)
+HORIZON_S = 36 * 3600           # and no older than this, or "per hour" describes a different disk
+CLASS_OF = {                    # policy classes (storage_policy.md); unlisted places print "-"
+    "files/fulltext": "A", "files/supplement": "A", "files/supplements": "A", "files/figures": "A", "files/deepening_downloads": "A",
+    "files/geo": "B", "files/graph-curation": "F", "files/scientific_graph_cache": "C", "files/figure_renders": "C", "files/page_renders": "C",
+    "jobs": "D+", "transcripts": "E", "tmp": "D+", "worktrees": "-",
+}
 KEPT_EVIDENCE = {"legend-verify-keep"}      # `verify_run.py` keeps the manifests and logs of its runs here, outside the clones, on purpose: it is evidence, never scratch by name or age
 
 
@@ -195,31 +216,184 @@ def _chmod_rm(func, path, _exc):
         pass
 
 
-def cmd_report(_a) -> int:
-    f = free_gb()
-    print(f"free {f:.1f} GB on / -> {level(f)}  (attention <50, preventive <30, critical <15)")
-    root = repo_root()
-    rows = []
-    for label, p in (
-        ("files/ (git-ignored evidence + data)", root / "files"),
-        ("jobs (all)", JOBS),
-        ("transcripts (~/.claude/projects)", PROJECTS),
-        ("worktrees", root / ".claude" / "worktrees"),
-        ("/tmp", TMP),
-    ):
-        rows.append((du(p), label))
-    for n, label in sorted(rows, reverse=True):
-        print(f"{gb(n)}  {label}")
-    cands = candidates(2, os.environ.get("CLAUDE_JOB_DIR", "").rstrip("/").split("/")[-1] or None)
-    held = open_paths()
-    sw = sum(du(p) for p, _ in cands if not in_use(p, held))
-    print(f"{gb(sw)}  sweepable class D scratch now (ttl 2 d, not in use)")
+def samples_path() -> Path:
+    return Path(os.environ.get("LEGEND_STORAGE_SAMPLES") or repo_root() / "files" / "storage_samples.tsv")
+
+
+def counted(st: os.stat_result, seen: set[tuple[int, int]]) -> int:
+    """Allocated bytes of one regular file; a file with several links is counted the first time it is met only."""
+    if not stat.S_ISREG(st.st_mode):
+        return 0
+    if st.st_nlink > 1:
+        key = (st.st_dev, st.st_ino)
+        if key in seen:
+            return 0
+        seen.add(key)
+    return st.st_blocks * 512
+
+
+def footprint(path: Path, seen: set[tuple[int, int]]) -> int:
+    try:
+        top = os.lstat(path)
+    except OSError:
+        return 0
+    if not stat.S_ISDIR(top.st_mode):
+        return counted(top, seen)
+    total = 0
+    for root, _dirs, names in os.walk(path, followlinks=False):
+        for name in names:
+            try:
+                total += counted(os.lstat(os.path.join(root, name)), seen)
+            except OSError:
+                pass
+    return total
+
+
+def places(root: Path) -> list[tuple[str, list[Path]]]:
+    """The fixed, ordered places a sample covers. The order is part of the method: a file hard-linked between two places belongs to the first."""
+    out: list[tuple[str, list[Path]]] = []
     files = root / "files"
     if files.is_dir():
-        print("largest under files/:")
-        sub = sorted(((du(e), e.name) for e in files.iterdir() if e.is_dir() and not e.is_symlink()), reverse=True)[:6]
-        for n, name in sub:
+        loose = []
+        for e in sorted(files.iterdir()):
+            if e.is_dir() and not e.is_symlink():
+                out.append((f"files/{e.name}", [e]))
+            else:
+                loose.append(e)
+        out.append(("files/(loose files)", loose))
+    out.append(("worktrees", [root / ".claude" / "worktrees"]))
+    out.append(("jobs", [JOBS]))
+    out.append(("transcripts", [PROJECTS]))
+    if CODEX.is_dir():
+        loose = []
+        for e in sorted(CODEX.iterdir()):
+            if e.is_dir() and not e.is_symlink():
+                out.append((f"codex/{e.name}", [e]))
+            else:
+                loose.append(e)
+        out.append(("codex/(loose files)", loose))
+    out.append(("tmp", [TMP]))
+    return out
+
+
+def measure(root: Path, path: str = "/") -> dict[str, int]:
+    """Allocated bytes per place, with hard links counted once across the whole run, plus `free` and `unaccounted` (disk used minus every place)."""
+    seen: set[tuple[int, int]] = set()
+    sizes = {key: sum(footprint(p, seen) for p in paths) for key, paths in places(root)}
+    u = shutil.disk_usage(path)
+    sizes["unaccounted"] = max(u.total - u.free - sum(sizes.values()), 0)
+    sizes["free"] = u.free
+    return sizes
+
+
+def record(sizes: dict[str, int], now: float, target: Path | None = None) -> Path:
+    """Append one sample (one line per place, one write) to the append-only file; nothing already there is read back or rewritten."""
+    path = target or samples_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    stamp = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now))
+    lines = "".join(f"{stamp}\t{key}\t{n}\n" for key, n in sizes.items())
+    with open(path, "a", encoding="utf-8") as f:
+        if f.tell() == 0:
+            lines = "utc\tplace\tbytes\n" + lines
+        f.write(lines)
+    return path
+
+
+def load_samples(target: Path | None = None) -> dict[float, dict[str, int]]:
+    """Samples grouped by run (the shared timestamp); unreadable lines are skipped, never fatal."""
+    path = target or samples_path()
+    runs: dict[float, dict[str, int]] = {}
+    if not path.is_file():
+        return runs
+    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        parts = line.split("\t")
+        if len(parts) != 3 or parts[0] == "utc":
+            continue
+        try:
+            t = time.mktime(time.strptime(parts[0], "%Y-%m-%dT%H:%M:%SZ")) - time.timezone
+            runs.setdefault(t, {})[parts[1]] = int(parts[2])
+        except ValueError:
+            continue
+    return runs
+
+
+def growth(current: dict[str, int], runs: dict[float, dict[str, int]], now: float) -> tuple[float, list[tuple[str, int, float]]] | None:
+    """Net change per place since the latest run that is at least MIN_GAP_S old and at most HORIZON_S old, as (baseline time, [(place, delta bytes, bytes per hour)]).
+    A place with no baseline row is reported as new (delta = its whole size). None when no run qualifies."""
+    usable = [t for t in runs if now - HORIZON_S <= t <= now - MIN_GAP_S]
+    if not usable:
+        return None
+    base_t = max(usable)
+    hours = (now - base_t) / 3600
+    base = runs[base_t]
+    rows = [(key, n - base.get(key, 0), (n - base.get(key, 0)) / hours) for key, n in current.items()]
+    return base_t, rows
+
+
+def unswept_tmp(min_bytes: int = 100_000_000) -> list[tuple[int, str]]:
+    """Large /tmp entries the sweep's name filter cannot see (reported, never selected)."""
+    out = []
+    if TMP.is_dir():
+        seen: set[tuple[int, int]] = set()
+        for e in TMP.iterdir():
+            if e.is_dir() and not e.is_symlink() and not SCRATCH_TMP.match(e.name) and e.name not in KEPT_EVIDENCE:
+                n = footprint(e, seen)
+                if n >= min_bytes:
+                    out.append((n, e.name))
+    return sorted(out, reverse=True)
+
+
+def print_growth(current: dict[str, int], runs: dict[float, dict[str, int]], now: float) -> None:
+    g = growth(current, runs, now)
+    if g is None:
+        print("growth: no earlier sample 0.5-36 h old yet; this run is the first point (run `report` again later)")
+        return
+    base_t, rows = g
+    hours = (now - base_t) / 3600
+    print(f"growth since {time.strftime('%m-%d %H:%M', time.gmtime(base_t))} UTC ({hours:.1f} h; net size change, not bytes written):")
+    for key, delta, rate in sorted(rows, key=lambda r: -abs(r[1])):
+        if key in ("free", "unaccounted") or abs(delta) < 50_000_000:
+            continue
+        print(f"  {delta / 1e9:+7.2f} GB  {rate / 1e9:+6.2f} GB/h  [{CLASS_OF.get(key, '-'):>2}] {key}")
+    by = {k: (d, r) for k, d, r in rows}
+    print(f"  free space {by['free'][0] / 1e9:+.2f} GB ({by['free'][1] / 1e9:+.2f} GB/h); places outside the counted ones {by['unaccounted'][0] / 1e9:+.2f} GB")
+    fall = -by["free"][1] / 1e9
+    if fall > 0.05:
+        left = current["free"] / 1e9
+        for name, limit in reversed(THRESHOLDS_GB):
+            if left > limit:
+                print(f"  at this rate: {name} line ({limit} GB) in {(left - limit) / fall:.1f} h")
+
+
+def cmd_report(a) -> int:
+    root = repo_root()
+    now = time.time()
+    sizes = measure(root)
+    earlier = load_samples()
+    f = sizes["free"] / 1e9
+    print(f"free {f:.1f} GB on / -> {level(f)}  (attention <50, preventive <30, critical <15)")
+    print("allocated size, hard links once (matches df, not du --apparent-size):")
+    for key, n in sorted(((k, v) for k, v in sizes.items() if k != "free" and v >= 50_000_000), key=lambda kv: -kv[1]):
+        print(f"{gb(n)}  [{CLASS_OF.get(key, '-'):>2}] {key}")
+    cands = candidates(2, os.environ.get("CLAUDE_JOB_DIR", "").rstrip("/").split("/")[-1] or None)
+    held = open_paths()
+    seen: set[tuple[int, int]] = set()
+    sw = sum(footprint(p, seen) for p, _ in cands if not in_use(p, held))
+    print(f"{gb(sw)}  sweepable class D scratch now (ttl 2 d, not in use)")
+    ttl_held = [(p, k) for p, k in candidates(1 / 24, os.environ.get("CLAUDE_JOB_DIR", "").rstrip("/").split("/")[-1] or None) if not in_use(p, held)]
+    cutoff_names = {p for p, _ in cands}
+    waiting = sum(footprint(p, seen) for p, _ in ttl_held if p not in cutoff_names)
+    print(f"{gb(waiting)}  class D scratch idle over 1 h but held back by the 2-day TTL (not in use; swept later, or by hand below 30 GB)")
+    blind = unswept_tmp()
+    if blind:
+        print("/tmp entries outside the sweep's name filter (reported, never swept):")
+        for n, name in blind[:6]:
             print(f"  {gb(n)}  {name}")
+    print_growth(sizes, earlier, now)
+    if a.no_record:
+        print("sample not recorded (--no-record)")
+    else:
+        print(f"sample recorded: {record(sizes, now)}")
     return 0
 
 
@@ -246,7 +420,9 @@ def cmd_sweep(a) -> int:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("report").set_defaults(fn=cmd_report)
+    r = sub.add_parser("report")
+    r.add_argument("--no-record", action="store_true", help="print the snapshot and growth, append no sample")
+    r.set_defaults(fn=cmd_report)
     s = sub.add_parser("sweep")
     s.add_argument("--ttl-days", type=float, default=2.0)
     s.add_argument("--apply", action="store_true")
