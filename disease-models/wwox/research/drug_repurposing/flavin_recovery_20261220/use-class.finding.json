@@ -1,0 +1,32 @@
+{
+  "id": "flavin-use-class",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle_transfer.md",
+  "source_blob": "30465fffc4fd5f426629ea73d81a592314a85f76",
+  "line": 31,
+  "topics": [
+    "GPD2",
+    "SDHA",
+    "SDHAF4",
+    "FAD",
+    "Inhibitory neurons",
+    "Excitatory neurons"
+  ],
+  "related": [
+    "finding:flavin-use-assembly",
+    "finding:flavin-shuttle-class",
+    "finding:flavin-use-capacity"
+  ],
+  "context": "GSE158684 P17 mouse hippocampus, Syn1 deletion. One nuclear matrix per arm.",
+  "endpoint": "Gpd2 relative to Sdha in weighted log2(1 + CPM). Primary and two-marker definitions.",
+  "finding": "Excitatory nuclei −0.188 and −0.258. Inhibitory nuclei +0.189 and +0.717. Excitatory Sdhaf4 relative to Sdha moves from −0.070 to +0.054 under stricter selection.",
+  "limits": "Sparse counts, different selected populations and no animal replication. Do not assign inhibitory gain or PV loss. A whole-tissue deficit need not occur within each neural class.",
+  "attribution": "LEGEND Strategy Lead and SCI_CODEX",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

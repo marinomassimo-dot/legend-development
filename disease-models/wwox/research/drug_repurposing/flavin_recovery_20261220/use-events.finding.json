@@ -1,0 +1,30 @@
+{
+  "id": "flavin-use-events",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle_transfer.md",
+  "source_blob": "30465fffc4fd5f426629ea73d81a592314a85f76",
+  "line": 37,
+  "topics": [
+    "GPD2",
+    "SCN1A",
+    "Seizure history",
+    "FAD",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:flavin-use-reconstitution",
+    "finding:flavin-use-capacity"
+  ],
+  "context": "GSE112627 F1 P24 Scn1a heterozygous mouse hippocampus. Three pools with recent observed convulsions vs two without observed events.",
+  "endpoint": "Gpd2 relative to six MAS genes after log2(1 + abundance).",
+  "finding": "Recent versus unobserved −0.242 by deposited counts and −0.240 by reconstructed CPM. Pooling both mutant groups gives +0.030 versus WT on the deposited scale.",
+  "limits": "Secondary state check. Very small numbers with overlap. Video does not rule out electrographic events. Severity or injury could influence both measurements. P24 129 excluded. No WWOX seizure attribution.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse112627-scn1a-f1-p24-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "30347190"
+}

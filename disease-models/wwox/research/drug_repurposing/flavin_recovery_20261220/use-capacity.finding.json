@@ -1,0 +1,36 @@
+{
+  "id": "flavin-use-capacity",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "cofactor.md",
+  "source_blob": "1cf3e090044cc322b2e729ef8b72b8e4252a0cc3",
+  "line": 21,
+  "topics": [
+    "GPD2",
+    "FAD",
+    "SDHA",
+    "Mitochondrial respiration",
+    "ATP recovery"
+  ],
+  "related": [
+    "finding:flavin-use",
+    "finding:flavin-shuttle",
+    "finding:flavin-creatine-shuttle",
+    "finding:flavin-use-reconstitution",
+    "finding:flavin-use-events",
+    "finding:flavin-use-ions"
+  ],
+  "context": "Hypothesis for selected cortical WWOX models, conditional on translation of a tissue RNA signal.",
+  "endpoint": "Glycerol-3-phosphate oxidation relative to succinate oxidation, with separate absolute rates.",
+  "finding": "Predict a larger loss of GPD2-supported capacity than succinate-supported capacity in selected cortex. A deficit confined to enzyme amount should spare activity per remaining loaded molecule.",
+  "limits": "Unconfirmed. Equal capacity at matched maturity and demand would weaken this. Shared electron acceptance or low complex II assembly can obscure a ratio. Rat dependence arose during combined interference with two alternative pathways.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex",
+    "gse215425-p47t-regions",
+    "pmid35999055-rat-hippocampal-cultures"
+  ],
+  "show_limits": true,
+  "pmid": "35999055"
+}

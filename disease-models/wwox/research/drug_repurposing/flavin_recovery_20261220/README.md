@@ -35,3 +35,7 @@ Use an adequate common basal medium. Compare control, added B2, a single mechani
 Measure input and achieved physiological output separately, including the response to a second challenge. Match age and assess maturation, viable mass, spontaneous activity and response fidelity. Compare [new product per available precursor](formation.md), absolute product, client enzyme activity and recovery together. If a partner improves function while conversion is unchanged, retain the functional lead and drop the proposed B2 mechanism. If ATP rises while evoked work falls, the comparison has not demonstrated improved energy supply.
 
 All input studies and controls are linked in the individual notes. Tables contain aggregate observations or explicit model examples. Repeated analyses of a dataset, alternative normalizations and multiple panels share evidence. No clinical regimen or ranking change follows from these analyses.
+
+## FAD use after formation
+
+[Distinguishing enzyme loading, catalytic capacity and neural recovery](cofactor.md) · [Regional and seizure-state checks, complex II and replay](shuttle_transfer.md). The new comparisons leave absolute neuronal utilization unresolved.
