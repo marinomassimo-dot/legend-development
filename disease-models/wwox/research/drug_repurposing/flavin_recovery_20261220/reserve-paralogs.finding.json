@@ -1,0 +1,29 @@
+{
+  "id": "flavin-reserve-paralogs",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "reserve.md",
+  "source_blob": "6c286d1cf5e16c289b949bef1720f13c45e02cdd",
+  "line": 23,
+  "topics": [
+    "CKMT1A",
+    "CKMT1B",
+    "CKMT1",
+    "Creatine kinase",
+    "Read assignment"
+  ],
+  "related": [
+    "finding:flavin-reserve-supply",
+    "finding:flavin-reserve-cells"
+  ],
+  "context": "GSE156243, six 86-base single-end runs. Four Ensembl 99 coding models.",
+  "endpoint": "Sequence discriminability and shift in mean within-library log2(CKMT1A/CKMT1B).",
+  "finding": "Identical 417-residue products. Only 116 of 1,166 possible fully coding starts span a locus difference. Coding and 3-prime untranslated read support give opposite contrast signs. Use one combined signal.",
+  "limits": "The fraction is sequence geometry. Actual allocation depends on coverage, ends, reference and library bias. These are the same six organoid libraries, not extra evidence.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler with ADV and HE review",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true
+}

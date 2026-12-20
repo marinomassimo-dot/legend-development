@@ -43,3 +43,7 @@ All input studies and controls are linked in the individual notes. Tables contai
 ## GPD2 pharmacology
 
 [Compounds, competing explanations and combinations](gpd2_pharmacology.md) · [Gene Compass extension, transcript sensitivity and replay](gpd2_methods.md). The ascorbate observation concerns animal brain enzyme preparations. No WWOX combination benefit has been established.
+
+## Creatine and sustained responses
+
+[Resting exchange, first response and subsequent work](reserve.md) · [Bulk](reserve_bulk.tsv) · [Cell classes](reserve_nuclei.tsv). The proposed functional connection remains a hypothesis. The two human CKMT1 loci contribute one protein signal.
