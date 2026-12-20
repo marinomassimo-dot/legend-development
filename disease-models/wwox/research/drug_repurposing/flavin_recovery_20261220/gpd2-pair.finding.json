@@ -1,0 +1,31 @@
+{
+  "id": "flavin-gpd2-pair",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "gpd2_pharmacology.md",
+  "source_blob": "a0732b1d96a263e2da071b4b29b903d4e532a513",
+  "line": 26,
+  "topics": [
+    "GPD2",
+    "Riboflavin",
+    "Ascorbate",
+    "Neurite length"
+  ],
+  "related": [
+    "compound:ascorbic_acid",
+    "compound:riboflavin",
+    "finding:flavin-partner-controls",
+    "finding:flavin-gpd2-ascorbate"
+  ],
+  "context": "Human motor neurons with riboflavin transporter deficiency. Same Fig. 3 as the existing partner comparison.",
+  "endpoint": "Additional ascorbate plus B2 versus B2 alone.",
+  "finding": "Both lines have shorter plotted neurites with the pair. The differentiation medium already contained ascorbate from day 25.",
+  "limits": "Different disorder. No direct statistical interaction test. No evidence of antagonism, benefit, GPD2 activity or response in WWOX.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "rtd-two-slc52a2-motor-neuron-lines"
+  ],
+  "show_limits": true,
+  "pmid": "33036493"
+}

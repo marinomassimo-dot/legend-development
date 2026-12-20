@@ -1,0 +1,27 @@
+{
+  "id": "flavin-gpd2-t4",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gpd2_methods.md",
+  "source_blob": "d856a9a7a268b220aa926be695b65c8f8bd39e88",
+  "line": 26,
+  "topics": [
+    "GPD2",
+    "GPD1",
+    "Thyroxine",
+    "Neuronal composition"
+  ],
+  "related": [
+    "finding:flavin-gpd2-screen"
+  ],
+  "context": "GSE247339, mouse brain injury. Cortex and hippocampus, 41 libraries overall.",
+  "endpoint": "Hippocampal T4 vs injured vehicle log2(1 + CPM) for Gpd2.",
+  "finding": "Day 7 all cells +0.742 and two-marker subset +0.299. Day 21 all cells −0.463 after exclusion of discordant records. The late sign survives alternative labels.",
+  "limits": "Day 7 neuronal proxy changes sign on one omission. Sparse subsets. Day 21 has metadata conflicts. Separate cohorts, no WWOX intervention.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse247339-injured-mouse-brain"
+  ],
+  "show_limits": true
+}

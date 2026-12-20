@@ -1,0 +1,31 @@
+{
+  "id": "flavin-gpd2-fuel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gpd2_pharmacology.md",
+  "source_blob": "a0732b1d96a263e2da071b4b29b903d4e532a513",
+  "line": 28,
+  "topics": [
+    "GPD2",
+    "SLC23A2",
+    "SLC16A7",
+    "Ascorbate",
+    "Lactate"
+  ],
+  "related": [
+    "compound:ascorbic_acid",
+    "finding:flavin-gpd2-ascorbate",
+    "finding:flavin-shuttle-class",
+    "finding:flavin-gpd2-question"
+  ],
+  "context": "GSE158684, P17 hippocampal excitatory nucleus proxy after neuronal Wwox deletion.",
+  "endpoint": "Depth and marker weighted log2(1 + mean CPM) deltas.",
+  "finding": "Slc16a7 −0.778, Slc23a2 −0.230 and Gpd2 −0.163. The larger Slc16a7 decrease survives the marker and depth variants.",
+  "limits": "One aggregate per arm. Cell states can differ. No transport, redox, fuel use or causal test. The human organoid SLC23A2 direction opposes mouse cortex.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

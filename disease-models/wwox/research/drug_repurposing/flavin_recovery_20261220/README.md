@@ -39,3 +39,7 @@ All input studies and controls are linked in the individual notes. Tables contai
 ## FAD use after formation
 
 [Distinguishing enzyme loading, catalytic capacity and neural recovery](cofactor.md) · [Regional and seizure-state checks, complex II and replay](shuttle_transfer.md). The new comparisons leave absolute neuronal utilization unresolved.
+
+## GPD2 pharmacology
+
+[Compounds, competing explanations and combinations](gpd2_pharmacology.md) · [Gene Compass extension, transcript sensitivity and replay](gpd2_methods.md). The ascorbate observation concerns animal brain enzyme preparations. No WWOX combination benefit has been established.

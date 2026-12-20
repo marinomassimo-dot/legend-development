@@ -1,0 +1,30 @@
+{
+  "id": "flavin-gpd2-quinone",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "gpd2_pharmacology.md",
+  "source_blob": "a0732b1d96a263e2da071b4b29b903d4e532a513",
+  "line": 24,
+  "topics": [
+    "GPD2",
+    "Ubiquinone",
+    "Ubiquinol",
+    "Complex III"
+  ],
+  "related": [
+    "compound:ubiquinol",
+    "finding:redox4-coq4",
+    "finding:flavin-gpd2-question"
+  ],
+  "context": "Pig brain GPD2 with bovine complex III, Table 3.",
+  "endpoint": "Cytochrome c reduction, within-row ratio to no added ubiquinone.",
+  "finding": "First ubiquinone addition increases the coupled rate 7.86 and 9.69 fold. Doubling that addition reduces the rates relative to the first addition by 24% and 10%.",
+  "limits": "Reconstituted chain with uncertain incorporation. Two conditions, no sampling errors. Reduced ubiquinol needs reoxidation to accept electrons. No oral, neural or WWOX effect established.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "pmid6272693-reconstitution"
+  ],
+  "show_limits": true,
+  "pmid": "6272693"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "flavin-gpd2-question",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "gpd2_pharmacology.md",
+  "source_blob": "a0732b1d96a263e2da071b4b29b903d4e532a513",
+  "line": 5,
+  "topics": [
+    "GPD2",
+    "Riboflavin",
+    "Creatine",
+    "Ascorbate",
+    "Ubiquinol",
+    "ATP recovery"
+  ],
+  "related": [
+    "finding:flavin-use-capacity",
+    "finding:flavin-gpd2-ascorbate",
+    "finding:flavin-gpd2-protein",
+    "finding:flavin-gpd2-fuel",
+    "finding:flavin-creatine-shuttle",
+    "finding:flavin-gpd2-quinone",
+    "compound:creatine",
+    "compound:riboflavin",
+    "compound:ubiquinol"
+  ],
+  "context": "Research comparison in WWOX-deficient neural systems.",
+  "endpoint": "GPD2-dependent transfer, phosphocreatine and recovery at matched initial recruitment.",
+  "finding": "Test ascorbate at native availability and compare creatine buffering separately. Test B2 where loading is low and oxidized Q versus ubiquinol only for a demonstrated acceptor limitation.",
+  "limits": "Conditional hypothesis. Normal transfer at matched workload would lower priority. A change confined to fuel choice or reduced recruitment cannot establish enzyme rescue. No validated combination.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex",
+    "pmid9344851-brain-enzyme",
+    "gse5140-mouse-creatine-hemisphere",
+    "pmid6272693-reconstitution"
+  ],
+  "show_limits": true
+}

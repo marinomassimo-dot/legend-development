@@ -1,0 +1,31 @@
+{
+  "id": "flavin-gpd2-ascorbate",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "gpd2_pharmacology.md",
+  "source_blob": "a0732b1d96a263e2da071b4b29b903d4e532a513",
+  "line": 21,
+  "topics": [
+    "GPD2",
+    "Ascorbate",
+    "FAD"
+  ],
+  "related": [
+    "compound:ascorbic_acid",
+    "finding:flavin-gpd2-fuel",
+    "finding:flavin-gpd2-pair",
+    "finding:flavin-gpd2-question"
+  ],
+  "context": "Guinea pig and pig brain mitochondrial biochemistry, PMIDs 9344851 and 11060297.",
+  "endpoint": "Stimulation of mitochondrial glycerol-3-phosphate dehydrogenase by ascorbate.",
+  "finding": "The response diminished at higher concentrations in guinea pig preparations. Pig brain mitochondria showed 2.2-fold stimulation and purified enzyme +56% with ascorbate alone.",
+  "limits": "Targeted abstracts. Shared investigator. No selective binding claim. Washed preparations may lose ascorbate. Free concentration at the neuronal membrane, WWOX response and functional gain are unknown.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "pmid9344851-brain-enzyme",
+    "pmid11060297-brain-enzyme"
+  ],
+  "show_limits": true,
+  "pmid": "9344851"
+}

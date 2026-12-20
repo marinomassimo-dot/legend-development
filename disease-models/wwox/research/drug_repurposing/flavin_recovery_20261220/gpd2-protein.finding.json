@@ -1,0 +1,32 @@
+{
+  "id": "flavin-gpd2-protein",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gpd2_pharmacology.md",
+  "source_blob": "a0732b1d96a263e2da071b4b29b903d4e532a513",
+  "line": 15,
+  "topics": [
+    "GPD2",
+    "IMMP2L",
+    "CYC1",
+    "Protein processing"
+  ],
+  "related": [
+    "finding:flavin-use-capacity",
+    "finding:flavin-gpd2-screen",
+    "finding:flavin-gpd2-question"
+  ],
+  "context": "GSE158681 and GSE158682 P17 Wwox mouse models, Ensembl 92, mouse Q8BPT6.",
+  "endpoint": "Coding models containing the complete reference sequence compared with all Immp2l models.",
+  "finding": "In Syn cortex total Immp2l is +0.056 versus −0.676 for RNA matching the reference protein sequence. The same restriction reduces the Syn hippocampal fall from −2.204 to −0.515.",
+  "limits": "Reads may be shared. Processing and activity are unmeasured. Alternative forms may be functional. The reference group in global null hippocampus is +0.049.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus"
+  ],
+  "show_limits": true
+}
