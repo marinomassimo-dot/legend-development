@@ -1,0 +1,31 @@
+{
+  "id": "flavin-creatine-work",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "buffer.md",
+  "source_blob": "f7c1191563ee86e4cd586d978ed7bebf6111540e",
+  "line": 7,
+  "topics": [
+    "Creatine",
+    "Energy recovery",
+    "Evoked function",
+    "ATP"
+  ],
+  "related": [
+    "compound:creatine",
+    "compound:riboflavin",
+    "finding:flavin-axon-load",
+    "finding:flavin-terminal-recovery"
+  ],
+  "context": "Mouse somatosensory cortex outside WWOX. All 51 pyramidal recordings in the two published groups combined.",
+  "endpoint": "Fig. 7F,G source data. Mean spikes over 20 positive current levels. Same input versus threshold-relative comparisons.",
+  "finding": "8.92 spikes before exposure, 8.30 during creatine and 9.03 after wash. Lower mean during exposure at every positive level. Threshold adjustment attenuates the shift. Sixteen responsive cells account for most of it.",
+  "limits": "Selected response subgroups. Repeated current levels, no animal mapping. Whole-cell pipettes contained ATP. Fewer spikes may reduce demand. No direct energy, seizure or WWOX inference.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "bian-creatine-figure7-pmid38126335"
+  ],
+  "show_limits": true,
+  "pmid": "38126335"
+}

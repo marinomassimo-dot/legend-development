@@ -1,0 +1,32 @@
+{
+  "id": "flavin-creatine-reserve",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "buffer.md",
+  "source_blob": "f7c1191563ee86e4cd586d978ed7bebf6111540e",
+  "line": 30,
+  "topics": [
+    "Creatine",
+    "Energy recovery",
+    "Evoked function",
+    "Adenosine",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "compound:creatine",
+    "compound:riboflavin",
+    "finding:flavin-creatine-work",
+    "compound:d_ribose"
+  ],
+  "context": "Rat hippocampal slices during severe oxygen and glucose deprivation. Warwick thesis and later article treated together.",
+  "endpoint": "Thesis pp. 165–173, recovery of the evoked field response, delay to volley loss and activity during the insult. Later paper abstract used for direction.",
+  "finding": "One-hour recovery means were 21% in control, 27% under ribose with adenine, 92% with creatine and 94% with all three. Precursors raising ATP did not reproduce creatine recovery.",
+  "limits": "Reperfusion began at loss of presynaptic volley. Unequal durations, small groups, epileptiform activity reported during deprivation without comparative incidence. No B2 conversion evidence.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "zur-nedden-hippocampal-deprivation"
+  ],
+  "show_limits": true,
+  "pmid": "23937448"
+}

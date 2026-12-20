@@ -1,0 +1,33 @@
+{
+  "id": "flavin-creatine-wwox",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "buffer.md",
+  "source_blob": "f7c1191563ee86e4cd586d978ed7bebf6111540e",
+  "line": 45,
+  "topics": [
+    "Creatine",
+    "Energy recovery",
+    "WWOX",
+    "SLC6A8",
+    "CKB"
+  ],
+  "related": [
+    "compound:creatine",
+    "compound:riboflavin",
+    "finding:flavin-creatine-work",
+    "finding:flavin-organoid-entry"
+  ],
+  "context": "WWOX week-15 organoids and two P17 Syn mouse tissues. Same inputs as the existing creatine analysis.",
+  "endpoint": "Creatine kinase and transporter RNA sensitivity to context and normalization.",
+  "finding": "Human CKB shifts −0.359 in log2(1 + CPM) but +0.048 relative to the neuronal reference. SLC6A8 shifts +0.353 before adjustment. Both transcripts decline in mouse neuronal deletion cortex and hippocampus.",
+  "limits": "Reference genes can shift with differentiation. RNA cannot establish low brain creatine, access, buffering rate or B2 response.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus"
+  ],
+  "show_limits": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "flavin-creatine-ratio",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "buffer.md",
+  "source_blob": "f7c1191563ee86e4cd586d978ed7bebf6111540e",
+  "line": 43,
+  "topics": [
+    "Creatine",
+    "Energy recovery",
+    "ATP",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "compound:creatine",
+    "finding:flavin-creatine-work"
+  ],
+  "context": "Human brain spectroscopy after creatine in healthy adults, outside WWOX.",
+  "endpoint": "Resting phosphocreatine to ATP ratio and its denominator.",
+  "finding": "The ratio rose from 0.80 to 0.85 mainly because ATP decreased.",
+  "limits": "Abstract only. A higher ratio cannot demonstrate ATP recovery. No matched neural workload or cofactor formation measurement.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "pan-takahashi-pmid17185404"
+  ],
+  "show_limits": true,
+  "pmid": "17185404"
+}
