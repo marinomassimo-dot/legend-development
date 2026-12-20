@@ -112,6 +112,13 @@ class Tables(unittest.TestCase):
         self.assertIn("the operator answers", lines[1])
         self.assertEqual(data["oldest_waiting"], "RP-1")
 
+    def test_a_long_resume_when_is_printed_whole_never_cut(self):
+        long_condition = "wait for the table " + "x" * 300 + " Re-check 2026-12-21: a date to look, not a delivery date"
+        text = self.PORTFOLIO.replace("the operator answers", long_condition)
+        with tempfile.TemporaryDirectory() as tmp:
+            lines, _ = dr.portfolio_block(tree(tmp, {dr.PORTFOLIO: text}))
+        self.assertTrue(lines[1].endswith(long_condition))
+
     def test_a_missing_file_is_named(self):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertIn("not readable", dr.questions_block(Path(tmp))[0][0])

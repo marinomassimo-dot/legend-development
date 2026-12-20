@@ -247,8 +247,9 @@ def portfolio_block(root: Path) -> tuple[list[str], dict]:
     data = {"rows": len(rows), "status": dict(status)}
     if waiting:
         oldest = waiting[0]
+        # Whole: the condition decides when the work is due, and a cut one (RP-042 lost all four re-check dates at 270 characters) is mistaken for the condition.
         lines.append(f"  oldest waiting: {oldest['id']} since {oldest.get('updated_utc', '?')}, resume_when: "
-                     f"{(oldest.get('resume_when') or '(none)')[:110]}")
+                     f"{' '.join((oldest.get('resume_when') or '(none)').split())}")
         data["oldest_waiting"] = oldest["id"]
     return lines, data
 
