@@ -6,7 +6,7 @@
   "recipients": {
     "Harness": "he_succ_b_20261220",
     "Orchestrator": "it_succ_20261220",
-    "Science": "sci_pcr2012_20261220"
+    "Science": "sci_ascorb_a_20261220"
   },
   "turn_limit": 20,
   "amendments": [
