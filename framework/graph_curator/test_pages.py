@@ -17,7 +17,16 @@ from map_assets import bucket, publish as publish_map, record as map_record
 from pages import index_sources, write_json, evidence_files, research_context
 from rank_history import collect
 from paper_page import locate, page as paper_page, summarize
-from published_inputs import RANK_ENGLISH, RANK_FIELDS, RANK_TEXT_FIELDS, english_ranking
+from published_inputs import (
+    RANK_ENGLISH,
+    RANK_FIELDS,
+    RANK_TEXT_FIELDS,
+    Reviewed,
+    audit_translations,
+    english_ranking,
+    require_current_translations,
+    translation_report,
+)
 from shared_annotations import project
 
 
@@ -158,6 +167,79 @@ class PublicAtlasTest(unittest.TestCase):
             projected = english_ranking(out.getvalue().encode(), root)
             self.assertEqual(read_row(projected), {**source, "barrier": "Reviewed wording"})
             self.assertEqual(english_ranking(projected, root), projected)
+
+    def ranking_with(self, **cells):
+        source = dict.fromkeys(RANK_FIELDS, "")
+        source.update(cells)
+        out = io.StringIO()
+        writer = csv.DictWriter(out, RANK_FIELDS, delimiter="\t", lineterminator="\n")
+        writer.writeheader()
+        writer.writerow(source)
+        return out.getvalue().encode()
+
+    def reviewed_rank_notes(self, root, **by_field):
+        translations = {field: {} for field in RANK_TEXT_FIELDS}
+        for field, (source, english) in by_field.items():
+            translations[field][hashlib.sha256(source.encode()).hexdigest()] = english
+        (root / RANK_ENGLISH).write_text(json.dumps(translations))
+
+    def test_a_correction_whose_source_was_reworded_is_counted_and_refused(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            self.reviewed_rank_notes(root, barrier=("Original wording", "Corrected wording"))
+            audits = {}
+            kept = english_ranking(self.ranking_with(barrier="Original wording"), root, audits)
+            self.assertIn(b"Corrected wording", kept)
+            self.assertEqual(translation_report(audits)[RANK_ENGLISH + ":barrier"],
+                             dict(keys=1, applied=1, orphans=0, dormant=0, untranslated=0))
+            require_current_translations(audits)
+            # The origin is reworded: the same correction is silently not applied, so the
+            # build must now name it rather than fall back to the untranslated source.
+            audits = {}
+            fell_back = english_ranking(self.ranking_with(barrier="Reworded origin"), root, audits)
+            self.assertIn(b"Reworded origin", fell_back)
+            self.assertNotIn(b"Corrected wording", fell_back)
+            self.assertEqual(translation_report(audits)[RANK_ENGLISH + ":barrier"],
+                             dict(keys=1, applied=0, orphans=1, dormant=0, untranslated=1))
+            with self.assertRaises(ValueError) as refused:
+                require_current_translations(audits)
+            message = str(refused.exception)
+            self.assertIn("match no current source text", message)
+            self.assertIn(RANK_ENGLISH + ":barrier", message)
+            self.assertIn("Corrected wording", message)
+
+    def test_empty_cells_are_not_untranslated_and_each_field_is_counted_alone(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            self.reviewed_rank_notes(root, fit=("Present", "Reviewed"))
+            audits = {}
+            english_ranking(self.ranking_with(fit="Present", decision="Not yet reviewed"), root, audits)
+            report = translation_report(audits)
+            self.assertEqual(report[RANK_ENGLISH + ":decision"]["untranslated"], 1)
+            self.assertEqual(report[RANK_ENGLISH + ":category"]["untranslated"], 0)
+            self.assertEqual(report[RANK_ENGLISH + ":fit"]["applied"], 1)
+
+    def test_a_key_for_a_source_that_exists_but_is_not_published_is_dormant_not_refused(self):
+        table = Reviewed({"a" * 64: "Held for a later round", "b" * 64: "Gone"}, "annotations_en.json")
+        table.held = {"a" * 64}
+        self.assertEqual((table.dormant(), table.orphans()), (["a" * 64], ["b" * 64]))
+        with self.assertRaises(ValueError):
+            require_current_translations({table.name: table})
+        table.held.add("b" * 64)
+        require_current_translations({table.name: table})
+
+    def test_the_held_origin_has_no_orphaned_reviewed_key(self):
+        root = Path(__file__).resolve().parents[2]
+        atlas = root / "disease-models/wwox/research/scientific_atlas"
+        if not (root / "files/graph-curation/output/catalog.sqlite").is_file() or not list(
+            (root / "files/coordination/adv-codex-loop").glob("wooree_sab_ranking_dinamico_*/snapshot_*.tsv")
+        ):
+            self.skipTest("the SCI_CODEX origin and the curator catalogue are not held in this checkout")
+        found = audit_translations(root, atlas)
+        self.assertEqual({name for name in found if name.startswith(RANK_ENGLISH)},
+                         {RANK_ENGLISH + ":" + f for f in RANK_TEXT_FIELDS})
+        require_current_translations(found)
+
 
     def dropped(self, words: tuple) -> list:
         notes = [("integrato", f"n{i}.md", "testo", (), f"The {word} copy.", "") for i, word in enumerate(words)]
