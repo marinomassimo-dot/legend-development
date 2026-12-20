@@ -79,7 +79,7 @@ D_ISR_KO = d("DA-GSE-ISR-003", "ATF4 / integrated-stress-response canonical targ
              "set-level transcript shift, knockout minus wild type", "DECREASE", GSE,
              "disease-models/wwox/research/drug_repurposing/gse156243/prediction_isr_ldh_chain_20261026.md, RESULT table", "INFERENZA",
              "queried_not_full_read", ORG,
-             "Mean shift lower than 10,000 random same-size sets (P 0.0005); the gene-level direction of three genes had been seen before the sets were fixed; "
+             "In 10,000 random 12-gene sets drawn from 19,694 expressed genes, four had a mean shift at or below the observed -0.288 log2 (add-one empirical lower tail 0.0005), comparing gene sets within the same six libraries; the gene-level direction of three genes had been seen before the sets were fixed; "
              "nine set tests across two analyses, none corrected for multiplicity; six libraries, genotype and composition confounded. Transcripts cannot see "
              "eIF2 alpha phosphorylation or ATF4 protein. EXPLORATORY NEGATIVE for the transcript signature without amyloid; not evidence that the ISR is normal.")
 D_LDH_AB = d("DA-LC-LDH-001", "fly Ldh transcript", "Ldh log2 fold-change in head RNA-seq", "INCREASE", PAPER,
