@@ -1,0 +1,30 @@
+{
+  "id": "flavin-organoid-entry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "organoid.md",
+  "source_blob": "5be0f733308457916cf1f8b681ee290908380248",
+  "line": 5,
+  "topics": [
+    "Riboflavin",
+    "RFK",
+    "FLAD1",
+    "Reference controls",
+    "Maturation"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:redox-balance-recycling"
+  ],
+  "context": "GSE156243, week-15 WiBR3 cerebral organoids, four WWOX knockout and two control libraries.",
+  "endpoint": "Knockout minus reference mean log2 expression relative to library size and to a five-gene neuronal panel.",
+  "finding": "SLC52A2, RFK and FLAD1 shift by −0.460, −0.484 and −0.248 per library. Relative to the neuronal panel the shifts are −0.052, −0.076 and +0.160. FLAD1/RFK rises under each library omission.",
+  "limits": "One background. Omitting RBFOX3 reverses both upstream relative estimates. Markers do not establish matched cell abundance, maturation or workload. No measure of ATP, uptake, FMN or FAD formation, client activity or response.",
+  "attribution": "LEGEND Strategy Lead and Kepler, secondary analysis of Steinberg et al.",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}
