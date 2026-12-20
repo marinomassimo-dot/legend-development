@@ -343,6 +343,23 @@ def unswept_tmp(min_bytes: int = 100_000_000) -> list[tuple[int, str]]:
     return sorted(out, reverse=True)
 
 
+TRANSIENT = re.compile(r"-(wal|journal)$")
+
+
+def transient_files(root: Path, min_bytes: int = 100_000_000) -> list[tuple[int, str]]:
+    """SQLite write-ahead logs and journals that are large right now. They are real disk use that a checkpoint collapses, so a growth
+    figure that includes one is a transient, not a trend: the report names them beside the growth rather than leaving them inside it."""
+    out = []
+    for base in (root / "files" / "graph-curation" / "output", CODEX):
+        try:
+            for e in base.iterdir():
+                if TRANSIENT.search(e.name) and e.is_file() and not e.is_symlink() and e.stat().st_blocks * 512 >= min_bytes:
+                    out.append((e.stat().st_blocks * 512, f"{base.name}/{e.name}"))
+        except OSError:
+            pass
+    return sorted(out, reverse=True)
+
+
 def print_growth(current: dict[str, int], runs: dict[float, dict[str, int]], now: float) -> None:
     g = growth(current, runs, now)
     if g is None:
@@ -390,6 +407,8 @@ def cmd_report(a) -> int:
         for n, name in blind[:6]:
             print(f"  {gb(n)}  {name}")
     print_growth(sizes, earlier, now)
+    for n, name in transient_files(root):
+        print(f"  note: {gb(n)}  {name} is a write-ahead log or journal; it shrinks at a checkpoint, so a rise that is mostly this is a transient, not a trend")
     if a.no_record:
         print("sample not recorded (--no-record)")
     else:

@@ -16,7 +16,7 @@
   "related": [
     "finding:flavin-use-capacity",
     "finding:flavin-gpd2-ascorbate",
-    "finding:flavin-gpd2-protein",
+    "finding:flavin-gpd2-isoform-rna",
     "finding:flavin-gpd2-fuel",
     "finding:flavin-creatine-shuttle",
     "finding:flavin-gpd2-quinone",
