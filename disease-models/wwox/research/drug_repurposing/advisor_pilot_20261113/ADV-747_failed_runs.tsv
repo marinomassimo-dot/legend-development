@@ -1,0 +1,81 @@
+run_number	run_id	created_utc	sha	workflow_era	failed_job	failed_step	class
+1	41425555798	2026-11-02 10:02	330eafde	before 11-22	deploy	configure-pages	configure_pages
+77	44895222811	2026-11-21 10:37	6b7a1f2d	before 11-22	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+86	45077621209	2026-11-22 22:25	37ec6aeb	from 11-22	deploy	deploy-pages	no_artifact
+91	45286710932	2026-11-23 23:12	e8c4f118	from 11-22	deploy	deploy-pages	no_artifact
+92	45296510054	2026-11-24 00:21	bdf1b3e9	from 11-22	deploy	deploy-pages	no_artifact
+93	45307662801	2026-11-24 01:47	f14834b6	from 11-22	deploy	deploy-pages	no_artifact
+94	45310012382	2026-11-24 02:07	ad96e189	from 11-22	deploy	deploy-pages	no_artifact
+95	45343951255	2026-11-24 06:54	68455aee	from 11-22	deploy	deploy-pages	no_artifact
+96	45345222788	2026-11-24 07:04	43e0c0cc	from 11-22	deploy	deploy-pages	no_artifact
+99	45351792336	2026-11-24 07:55	13f13484	from 11-22	deploy	deploy-pages	no_artifact
+100	45358968105	2026-11-24 08:45	5f981ca8	from 11-22	deploy	deploy-pages	no_artifact
+101	45360973836	2026-11-24 08:59	40a2fab2	from 11-22	deploy	deploy-pages	no_artifact
+106	45400109178	2026-11-24 13:07	90ec51ba	from 11-22	deploy	deploy-pages	no_artifact
+107	45511446527	2026-11-24 23:36	67116832	from 11-22	deploy	deploy-pages	no_artifact
+110	45519213612	2026-11-25 00:35	b560d55d	from 11-22	deploy	deploy-pages	no_artifact
+112	45534477626	2026-11-25 02:39	350c9fe7	from 11-22	deploy	deploy-pages	no_artifact
+115	45539859584	2026-11-25 03:25	1c6e8abf	from 11-22	deploy	deploy-pages	no_artifact
+116	45542010282	2026-11-25 03:44	f0daa021	from 11-22	deploy	deploy-pages	no_artifact
+118	45555378080	2026-11-25 05:42	d93f2953	from 11-22	deploy	deploy-pages	no_artifact
+119	45566639854	2026-11-25 07:14	40a78e0b	from 11-22	deploy	deploy-pages	no_artifact
+120	45589451024	2026-11-25 09:51	d5dcab27	from 11-22	deploy	deploy-pages	no_artifact
+121	45608150272	2026-11-25 11:50	0e4db0dc	from 11-22	deploy	deploy-pages	no_artifact
+125	45673210521	2026-11-25 18:15	8e5c17ba	from 11-22	deploy	deploy-pages	no_artifact
+129	45709923525	2026-11-25 22:03	b29ec350	from 11-22	deploy	deploy-pages	no_artifact
+130	45714735548	2026-11-25 22:36	a6d534d4	from 11-22	deploy	deploy-pages	no_artifact
+131	45722886761	2026-11-25 23:38	e26debb5	from 11-22	deploy	deploy-pages	no_artifact
+132	45732800845	2026-11-26 01:00	49b7ac71	from 11-22	deploy	deploy-pages	no_artifact
+138	45852148620	2026-11-26 15:44	933a5205	from 11-22	deploy	deploy-pages	no_artifact
+147	45900761008	2026-11-26 21:49	10dc17ef	from 11-26	deploy	deploy-pages	no_artifact
+214	46013418743	2026-11-27 14:09	0d713ca6	from 11-26	deploy	deploy-pages	no_artifact
+218	46023447923	2026-11-27 15:16	467fcb1a	from 11-26	deploy	deploy-pages	no_artifact
+219	46026004624	2026-11-27 15:33	6583db67	from 11-26	deploy	deploy-pages	no_artifact
+220	46027486146	2026-11-27 15:43	7113b8fb	from 11-26	deploy	deploy-pages	no_artifact
+233	46055169864	2026-11-27 19:13	18763be7	from 11-26	deploy	deploy-pages	no_artifact
+240	46068257246	2026-11-27 21:07	cab6bd45	from 11-26	deploy	Build the audited Pages publication	build_step
+241	46070258102	2026-11-27 21:25	f5fd904e	from 11-26	deploy	Build the audited Pages publication	build_step
+242	46072163073	2026-11-27 21:43	4e7083a2	from 11-26	deploy	Build the audited Pages publication	build_step
+243	46073969139	2026-11-27 22:01	badb2340	from 11-26	deploy	Build the audited Pages publication	build_step
+244	46076183325	2026-11-27 22:21	77f5994f	from 11-26	deploy	Build the audited Pages publication	build_step
+245	46077705312	2026-11-27 22:36	5a395e7a	from 11-26	deploy	Build the audited Pages publication	build_step
+246	46079233407	2026-11-27 22:52	51149c74	from 11-26	deploy	Build the audited Pages publication	build_step
+247	46081226001	2026-11-27 23:13	dad46694	from 11-26	deploy	Build the audited Pages publication	build_step
+248	46082622614	2026-11-27 23:27	4f85f2be	from 11-26	deploy	Build the audited Pages publication	build_step
+254	46092078111	2026-11-28 01:14	c094dd51	from 11-26	deploy	deploy-pages	no_artifact
+260	46103122717	2026-11-28 03:29	3ffcb762	from 11-26	deploy	deploy-pages	no_artifact
+291	46150854540	2026-11-28 13:41	80f76390	from 11-26	deploy	deploy-pages	no_artifact
+301	46165319871	2026-11-28 16:28	d9a51f3d	from 11-26	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+306	46172088697	2026-11-28 17:44	6cf5a010	from 11-26	deploy	deploy-pages	no_artifact
+307	46173060838	2026-11-28 17:55	f0d03ecc	from 11-26	deploy	deploy-pages	no_artifact
+337	46533578803	2026-11-30 23:06	3b569ac6	from 11-26	deploy	deploy-pages	no_artifact
+345	47182082686	2026-12-03 19:10	59ef0795	from 11-26	deploy	deploy-pages	no_artifact
+346	47402389621	2026-12-04 18:52	514eef6b	from 11-26	deploy	deploy-pages	no_artifact
+348	47409487173	2026-12-04 19:33	0c263708	from 11-26	deploy	deploy-pages	no_artifact
+350	47449272695	2026-12-04 23:45	b6a4b5ca	from 11-26	deploy	deploy-pages	try_again_later
+356	47456790997	2026-12-05 00:46	289e610f	from 11-26	deploy	deploy-pages	no_artifact
+374	47479151825	2026-12-05 04:31	40740afd	from 11-26	deploy	deploy-pages	no_artifact
+375	47479759194	2026-12-05 04:38	c90129b3	from 11-26	deploy	deploy-pages	no_artifact
+379	47488006107	2026-12-05 06:15	2bcdbe10	from 11-26	deploy	deploy-pages	try_again_later
+382	47496044058	2026-12-05 07:50	c38d03c1	from 11-26	deploy	deploy-pages	no_artifact
+390	47513676184	2026-12-05 11:17	9007e659	from 11-26	deploy	deploy-pages	no_artifact
+391	47515016269	2026-12-05 11:32	877aeea7	from 11-26	deploy	deploy-pages	try_again_later
+392	47516291067	2026-12-05 11:47	f2662744	from 11-26	deploy	deploy-pages	no_artifact
+408	47594777098	2026-12-06 01:46	4bda10d2	from 12-05	deploy	deploy-pages	try_again_later
+417	47614887572	2026-12-06 05:49	08b96da3	from 12-05	deploy	deploy-pages	no_artifact
+418	47619369707	2026-12-06 06:43	c956c957	from 12-05	deploy	deploy-pages	try_again_later
+716	49152813258	2026-12-13 19:22	c04823ab	from 12-06	deploy	deploy-pages	timeout
+723	49158235516	2026-12-13 20:14	0a45dbb0	from 12-06	deploy	deploy-pages	try_again_later
+724	49158469210	2026-12-13 20:16	c8ae4cbd	from 12-06	deploy	deploy-pages	try_again_later
+727	49170823802	2026-12-13 22:11	565b6c6c	from 12-06	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+755	49407504064	2026-12-14 22:20	1c7f1778	from 12-06	verify	Build the audited Pages publication	build_step
+756	49413896861	2026-12-14 22:55	94ffe100	from 12-06	verify	Build the audited Pages publication	build_step
+790	49620950333	2026-12-15 18:56	e00d7854	from 12-06	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+802	49700008376	2026-12-16 02:16	0b178176	from 12-06	verify	Build the audited Pages publication	build_step
+846	49979614326	2026-12-17 04:56	9fd69a63	from 12-06	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+877	50247135075	2026-12-18 07:19	8f5dccca	from 12-06	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+952	50339057660	2026-12-18 16:32	13ca4abf	from 12-06	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+1104	50496502220	2026-12-19 14:03	facf090d	from 12-06	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+1139	50517330529	2026-12-19 17:27	3535e44f	from 12-06	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+1160	50531731819	2026-12-19 19:46	2f175464	from 12-06	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
+1189	50542887722	2026-12-19 21:37	1d36aaa9	from 12-06	smoke	smoke step 3 (live index, indice.json, robots)	smoke_step3
