@@ -1,0 +1,43 @@
+{
+  "id": "flavin-decision",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "4b589b64bdc1cf66b0c78bad68be712dec2a6414",
+  "line": 5,
+  "topics": [
+    "Riboflavin",
+    "Energy recovery",
+    "Redox",
+    "FMN",
+    "FAD"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "compound:creatine",
+    "compound:n_acetylcysteine_amide",
+    "finding:flavin-organoid-entry",
+    "finding:flavin-shuttle",
+    "finding:flavin-formation",
+    "finding:flavin-brain-atp",
+    "finding:flavin-amide",
+    "finding:flavin-creatine-work",
+    "finding:redox-balance-recycling"
+  ],
+  "context": "WWOX neural models. Integrated interpretation of repeated public analyses and cross-model controls.",
+  "endpoint": "Conditions under which a partner might improve riboflavin conversion and neural function.",
+  "finding": "No established reduction in new FMN or FAD formation at equal exposure and work. Creatine could test a measured buffering deficit. NACA could test a measured redox deficit. Preserve the separate functional endpoint.",
+  "limits": "Research hypotheses only. Neither partner has established a WWOX response. Lower evoked work can spare ATP. Structural effects in another disease cannot substitute for functional recovery. This synthesis adds no replication.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-syn1-p17-hippocampus",
+    "mtbls12344-wwox-fly-heads",
+    "fly-brain-atp-pmid42909904",
+    "rtd-two-slc52a2-motor-neuron-lines",
+    "bian-creatine-figure7-pmid38126335"
+  ],
+  "show_limits": true
+}

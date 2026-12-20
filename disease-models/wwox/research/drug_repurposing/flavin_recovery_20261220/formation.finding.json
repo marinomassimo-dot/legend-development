@@ -1,0 +1,31 @@
+{
+  "id": "flavin-formation",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "formation.md",
+  "source_blob": "0a7f14f77367b725c340913b3b92f3af1089246c",
+  "line": 27,
+  "topics": [
+    "Riboflavin",
+    "FMN",
+    "FAD",
+    "Flavoproteins"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-ms-control",
+    "finding:flavin-shuttle",
+    "finding:flavin-ms-support"
+  ],
+  "context": "Adult rat brain, hormone perturbation outside WWOX. Abstract only.",
+  "endpoint": "Labelled riboflavin in measured FAD and covalently attached FAD.",
+  "finding": "Incorporation into measured FAD decreased while incorporation into covalently attached FAD increased.",
+  "limits": "Redistribution can mimic less synthesis. These data cannot quantify the synthesis rate or establish any WWOX mechanism. Tight noncovalent binding is a distinct phenomenon.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "rat-brain-flavin-pmid3966919"
+  ],
+  "show_limits": true,
+  "pmid": "3966919"
+}

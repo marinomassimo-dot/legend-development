@@ -1,0 +1,31 @@
+{
+  "id": "flavin-use-reconstitution",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle_transfer.md",
+  "source_blob": "30465fffc4fd5f426629ea73d81a592314a85f76",
+  "line": 35,
+  "topics": [
+    "GPD2",
+    "SCN1A",
+    "FAD",
+    "Malate-aspartate shuttle",
+    "Epilepsy"
+  ],
+  "related": [
+    "finding:flavin-use-capacity",
+    "finding:flavin-use-region",
+    "finding:flavin-use-events"
+  ],
+  "context": "GSE171191 mouse hippocampus and cortex. Four libraries per arm except reconstituted cortex with three.",
+  "endpoint": "Gpd2 relative to six MAS genes in log2(1 + normalized counts).",
+  "finding": "Hippocampal Scn1a heterozygote vs WT −0.270, reconstituted vs heterozygote +0.458, reconstituted vs WT +0.187. Cortex −0.201, +0.192 and −0.009 respectively.",
+  "limits": "Different genetic epilepsy. Independent group observations do not track the same cell. Maturation, tissue composition and seizure exposure can change. Does not demonstrate GPD2 causality, FAD limitation or a B2 response.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse171191-scn1a-brain"
+  ],
+  "show_limits": true,
+  "pmid": "35013317"
+}

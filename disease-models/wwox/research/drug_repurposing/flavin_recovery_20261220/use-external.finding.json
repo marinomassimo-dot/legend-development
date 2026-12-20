@@ -1,0 +1,30 @@
+{
+  "id": "flavin-use-external",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "cofactor.md",
+  "source_blob": "1cf3e090044cc322b2e729ef8b72b8e4252a0cc3",
+  "line": 46,
+  "topics": [
+    "FAD",
+    "SLC25A32",
+    "Flavoproteins",
+    "Protein abundance"
+  ],
+  "related": [
+    "finding:flavin-use",
+    "finding:flavin-formation",
+    "finding:flavin-use-capacity"
+  ],
+  "context": "Slc25a32 K235R homozygous mouse skeletal muscle, Figs. 5A and 7. External mechanistic control.",
+  "endpoint": "Digitized aggregate mitochondrial FAD and separate activity ratios to WT in matched assay conditions.",
+  "finding": "Mitochondrial FAD near half WT. With FAD added in vitro, SBCAD activity is near matched WT, SCAD about 0.18 and MCAD about 0.12. Protein amounts differ sharply.",
+  "limits": "Different biological assays and uncertain figure estimates. The added cofactor comparison cannot determine occupancy, neuronal response or effective delivery in WWOX.",
+  "attribution": "LEGEND Kepler and Strategy Lead",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "pmid35727412-slc25a32-muscle"
+  ],
+  "show_limits": true,
+  "pmid": "35727412"
+}

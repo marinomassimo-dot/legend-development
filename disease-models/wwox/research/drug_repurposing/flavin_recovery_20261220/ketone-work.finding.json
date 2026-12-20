@@ -1,0 +1,29 @@
+{
+  "id": "flavin-ketone-work",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing.md",
+  "source_blob": "e7c6709f0d3c511679ba614a211be0ad2da78ad3",
+  "line": 27,
+  "topics": [
+    "Ketones",
+    "Energy recovery",
+    "Excitability"
+  ],
+  "related": [
+    "finding:flavin-fuel-class",
+    "finding:flavin-creatine-work",
+    "finding:flavin-rebound"
+  ],
+  "context": "Mouse dentate granule cells outside WWOX. Acute β-hydroxybutyrate exposure.",
+  "endpoint": "Evoked spikes in separate potassium channel blocker experiments. Figs. 4C–D and 6C–E.",
+  "finding": "Mean count decreased from 69.8 to 59.9 during ATP-sensitive channel blockade. Under GIRK blockade, 61.1 to 58.5 showed no detected change.",
+  "limits": "No direct interaction test inferred. ATP-containing pipette, no concurrent endogenous energy or flavin flux measurement. A smaller response can change demand at fixed input. No dietary or WWOX inference.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "ketone-girk-pmid42574076"
+  ],
+  "show_limits": true,
+  "pmid": "42574076"
+}

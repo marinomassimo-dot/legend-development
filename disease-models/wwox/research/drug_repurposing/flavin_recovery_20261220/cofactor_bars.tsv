@@ -1,0 +1,11 @@
+figure	endpoint	zero	wt_tip	mutant_tip	ratio	pixel_low	pixel_high
+5A	mitochondrial_FAD	190	114	152	0.500	0.455	0.547
+7A	SBCAD_no_addition	215	182	208	0.212	0.118	0.312
+7D	SCAD_no_addition	215	167	212	0.062	0.000	0.128
+7E	MCAD_no_addition	498	446	493	0.096	0.038	0.157
+7A	SBCAD_added	176	116	110	1.100	1.032	1.175
+7D	SCAD_added	215	95	194	0.175	0.149	0.202
+7E	MCAD_added	498	393	485	0.124	0.094	0.154
+7H	SBCAD_protein	782	688	694	0.936	0.895	0.978
+7H	SCAD_protein	782	688	762	0.213	0.179	0.247
+7H	MCAD_protein	782	688	740	0.447	0.411	0.484

@@ -1,0 +1,31 @@
+{
+  "id": "flavin-ms-support",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "formation.md",
+  "source_blob": "0a7f14f77367b725c340913b3b92f3af1089246c",
+  "line": 7,
+  "topics": [
+    "Riboflavin",
+    "FMN",
+    "FAD",
+    "Metabolomics"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-ms-control",
+    "finding:flavin-formation",
+    "finding:flavin-shuttle"
+  ],
+  "context": "MTBLS12344 fly heads, negative mode. All groups combined. A detection check across 58 public files.",
+  "endpoint": "Any 20 s interval with at least three MS1 scans near the singly deprotonated candidate mass.",
+  "finding": "At 5 ppm FMN has support in 0/12 QC and 1/40 study files even after searching the full run. FAD has 12/12 and 29/40. ADP has 12/12 and 40/40. No blanks meet the rule.",
+  "limits": "Coverage only. Signals are putative, other ions remain possible and FAD can fragment. No evidence that FMN is depleted. No genotype contrast or flux estimate. Fly head samples differ from the brain ATP material.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "mtbls12344-wwox-fly-heads"
+  ],
+  "show_limits": true,
+  "pmid": "42909904"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "flavin-use-region",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle_transfer.md",
+  "source_blob": "30465fffc4fd5f426629ea73d81a592314a85f76",
+  "line": 23,
+  "topics": [
+    "GPD2",
+    "FAD",
+    "P47T",
+    "Malate-aspartate shuttle",
+    "Regional variation"
+  ],
+  "related": [
+    "finding:flavin-shuttle",
+    "finding:flavin-missense",
+    "finding:flavin-use",
+    "finding:flavin-use-class",
+    "finding:flavin-use-reconstitution"
+  ],
+  "context": "GSE215425 adult mouse Wwox P47T, 37 libraries across four regions. Deposited counts and labels.",
+  "endpoint": "Mutant minus WT log2(1 + CPM) for Gpd2 minus the mean shift of six malate–aspartate genes.",
+  "finding": "Parietal cortex −0.324, hippocampus −0.251, prefrontal cortex −0.026 and cerebellum +0.039. Only parietal cortex stays below −0.20 after every omission of one library per arm, also with equal sex weighting.",
+  "limits": "Exploratory band. A separate allele and age. Regions and omissions are dependent. Bulk abundance cannot establish an effect in neurons or a change in enzyme activity.",
+  "attribution": "LEGEND",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "pmid": "36828035"
+}

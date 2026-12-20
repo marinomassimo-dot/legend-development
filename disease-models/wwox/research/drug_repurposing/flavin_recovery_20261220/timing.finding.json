@@ -1,0 +1,32 @@
+{
+  "id": "flavin-timing",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing.md",
+  "source_blob": "e7c6709f0d3c511679ba614a211be0ad2da78ad3",
+  "line": 7,
+  "topics": [
+    "Riboflavin",
+    "RFK",
+    "ATP",
+    "ADP",
+    "Recovery"
+  ],
+  "related": [
+    "compound:riboflavin",
+    "finding:flavin-competition",
+    "finding:flavin-formation",
+    "finding:flavin-rebound"
+  ],
+  "context": "Constructed example with identical nucleotide states and integrated precursor opportunity. Isolated human RFK term.",
+  "endpoint": "Effect of reversing the order of two energy states when 80% of precursor opportunity is early.",
+  "finding": "Predicted lower-first to higher-first ratios are 0.908 and 0.744 for the two state contrasts. Both are exactly 1 under equal weighting.",
+  "limits": "Illustrative states, low tracer approximation. No known WWOX nucleotide histories, patient measurements or scheduling inference.",
+  "attribution": "LEGEND Strategy Lead, SCI_CODEX and Kepler",
+  "version": "2026-12-20",
+  "evidence_sets": [
+    "human-rfk-pmid32649804"
+  ],
+  "show_limits": true,
+  "pmid": "32649804"
+}
