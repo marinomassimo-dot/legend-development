@@ -1,0 +1,260 @@
+{
+ "B1_per_class_pooled_CPM_and_log2_KO_over_ctrl": {
+  "exc": {
+   "Plp1": {
+    "ctrl": 61.2,
+    "ko": 38.6,
+    "log2": -0.67
+   },
+   "Mbp": {
+    "ctrl": 213.8,
+    "ko": 77.1,
+    "log2": -1.47
+   },
+   "Mobp": {
+    "ctrl": 34.7,
+    "ko": 13.0,
+    "log2": -1.42
+   },
+   "Cnp": {
+    "ctrl": 20.9,
+    "ko": 12.2,
+    "log2": -0.78
+   }
+  },
+  "inh": {
+   "Plp1": {
+    "ctrl": 61.8,
+    "ko": 25.6,
+    "log2": -1.27
+   },
+   "Mbp": {
+    "ctrl": 195.6,
+    "ko": 48.5,
+    "log2": -2.01
+   },
+   "Mobp": {
+    "ctrl": 38.1,
+    "ko": 9.1,
+    "log2": -2.07
+   },
+   "Cnp": {
+    "ctrl": 18.8,
+    "ko": 16.0,
+    "log2": -0.23
+   }
+  },
+  "astro": {
+   "Plp1": {
+    "ctrl": 227.2,
+    "ko": 65.1,
+    "log2": -1.8
+   },
+   "Mbp": {
+    "ctrl": 707.6,
+    "ko": 118.6,
+    "log2": -2.58
+   },
+   "Mobp": {
+    "ctrl": 168.3,
+    "ko": 27.3,
+    "log2": -2.62
+   },
+   "Cnp": {
+    "ctrl": 54.7,
+    "ko": 24.4,
+    "log2": -1.17
+   }
+  },
+  "microglia": {
+   "Plp1": {
+    "ctrl": 243.6,
+    "ko": 221.0,
+    "log2": -0.14
+   },
+   "Mbp": {
+    "ctrl": 783.0,
+    "ko": 369.5,
+    "log2": -1.08
+   },
+   "Mobp": {
+    "ctrl": 153.1,
+    "ko": 86.3,
+    "log2": -0.83
+   },
+   "Cnp": {
+    "ctrl": 55.7,
+    "ko": 62.2,
+    "log2": 0.16
+   }
+  },
+  "OPC": {
+   "Plp1": {
+    "ctrl": 134.0,
+    "ko": 52.1,
+    "log2": -1.36
+   },
+   "Mbp": {
+    "ctrl": 402.1,
+    "ko": 105.7,
+    "log2": -1.93
+   },
+   "Mobp": {
+    "ctrl": 79.1,
+    "ko": 15.8,
+    "log2": -2.33
+   },
+   "Cnp": {
+    "ctrl": 34.1,
+    "ko": 21.3,
+    "log2": -0.68
+   }
+  },
+  "COP": {
+   "Plp1": {
+    "ctrl": 1050.8,
+    "ko": 411.1,
+    "log2": -1.35
+   },
+   "Mbp": {
+    "ctrl": 1730.8,
+    "ko": 287.8,
+    "log2": -2.59
+   },
+   "Mobp": {
+    "ctrl": 356.6,
+    "ko": 15.4,
+    "log2": -4.53
+   },
+   "Cnp": {
+    "ctrl": 218.7,
+    "ko": 92.5,
+    "log2": -1.24
+   }
+  },
+  "NFOL": {
+   "Plp1": {
+    "ctrl": 1860.9,
+    "ko": 844.5,
+    "log2": -1.14
+   },
+   "Mbp": {
+    "ctrl": 3439.3,
+    "ko": 1157.6,
+    "log2": -1.57
+   },
+   "Mobp": {
+    "ctrl": 432.0,
+    "ko": 46.0,
+    "log2": -3.23
+   },
+   "Cnp": {
+    "ctrl": 249.8,
+    "ko": 175.2,
+    "log2": -0.51
+   }
+  },
+  "MFOL": {
+   "Plp1": {
+    "ctrl": 5006.8,
+    "ko": 4663.9,
+    "log2": -0.1
+   },
+   "Mbp": {
+    "ctrl": 6062.3,
+    "ko": 6050.1,
+    "log2": -0.0
+   },
+   "Mobp": {
+    "ctrl": 3102.4,
+    "ko": 1940.7,
+    "log2": -0.68
+   },
+   "Cnp": {
+    "ctrl": 273.7,
+    "ko": 308.5,
+    "log2": 0.17
+   }
+  },
+  "MOL": {
+   "Plp1": {
+    "ctrl": 3163.6,
+    "ko": 453.7,
+    "log2": -2.8
+   },
+   "Mbp": {
+    "ctrl": 3701.8,
+    "ko": 618.7,
+    "log2": -2.58
+   },
+   "Mobp": {
+    "ctrl": 1730.9,
+    "ko": 222.1,
+    "log2": -2.96
+   },
+   "Cnp": {
+    "ctrl": 209.7,
+    "ko": 47.6,
+    "log2": -2.14
+   }
+  }
+ },
+ "B2_joint_zero_MOL_nuclei": {
+  "ctrl": {
+   "n": 119,
+   "zero_all_three": 12,
+   "fraction": 0.101
+  },
+  "ko": {
+   "n": 94,
+   "zero_all_three": 56,
+   "fraction": 0.596
+  }
+ },
+ "B3_classifier_confidence_MOL_nuclei": {
+  "ctrl": {
+   "MOL_score_median": 0.919,
+   "IQR": [
+    0.532,
+    1.113
+   ],
+   "margin_over_best_other_median": 0.197,
+   "margin_IQR": [
+    0.075,
+    0.377
+   ],
+   "best_other_class_counts": {
+    "exc": 22,
+    "inh": 6,
+    "astro": 8,
+    "microglia": 3,
+    "OPC": 9,
+    "COP": 1,
+    "NFOL": 7,
+    "MFOL": 63
+   }
+  },
+  "ko": {
+   "MOL_score_median": 0.539,
+   "IQR": [
+    0.503,
+    0.618
+   ],
+   "margin_over_best_other_median": 0.148,
+   "margin_IQR": [
+    0.085,
+    0.221
+   ],
+   "best_other_class_counts": {
+    "exc": 17,
+    "inh": 7,
+    "astro": 29,
+    "microglia": 3,
+    "OPC": 13,
+    "COP": 3,
+    "NFOL": 16,
+    "MFOL": 6
+   }
+  }
+ }
+}

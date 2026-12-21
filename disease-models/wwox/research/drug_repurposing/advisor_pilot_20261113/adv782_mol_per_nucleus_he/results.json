@@ -1,0 +1,722 @@
+{
+ "class_sizes": {
+  "ctrl": {
+   "exc": 1596,
+   "inh": 246,
+   "astro": 417,
+   "microglia": 167,
+   "OPC": 242,
+   "COP": 63,
+   "NFOL": 121,
+   "MFOL": 186,
+   "MOL": 119
+  },
+  "ko": {
+   "exc": 1262,
+   "inh": 293,
+   "astro": 479,
+   "microglia": 171,
+   "OPC": 352,
+   "COP": 78,
+   "NFOL": 95,
+   "MFOL": 49,
+   "MOL": 94
+  }
+ },
+ "MOL_depth": {
+  "ctrl": {
+   "median": 2442.0,
+   "IQR": [
+    1781.5,
+    3557.5
+   ],
+   "min": 549,
+   "max": 33834
+  },
+  "ko": {
+   "median": 2451.0,
+   "IQR": [
+    1620.5,
+    4488.5
+   ],
+   "min": 551,
+   "max": 20564
+  }
+ },
+ "genes": {
+  "Plp1": {
+   "ko": {
+    "n": 94,
+    "UMI_total": 143,
+    "nuclei_zero_UMI": 73,
+    "fraction_nonzero": 0.2234,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     0.0
+    ],
+    "UMI_max": 44,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     0.0
+    ],
+    "pooled_CPM": 453.7
+   },
+   "ctrl": {
+    "n": 119,
+    "UMI_total": 1252,
+    "nuclei_zero_UMI": 36,
+    "fraction_nonzero": 0.6975,
+    "UMI_median": 10.0,
+    "UMI_IQR": [
+     0.0,
+     18.0
+    ],
+    "UMI_max": 50,
+    "CPM_median": 3625.8,
+    "CPM_IQR": [
+     0.0,
+     6567.0
+    ],
+    "pooled_CPM": 3163.6
+   },
+   "pooled_log2_KO_over_ctrl": {
+    "point": -2.802,
+    "CI95": [
+     -4.559,
+     -1.778
+    ]
+   },
+   "P_KO_greater_than_ctrl": {
+    "point": 0.227,
+    "CI95": [
+     0.168,
+     0.291
+    ]
+   },
+   "depth_stratified_log2": {
+    "point": -2.856,
+    "strata_nuclei_ko_ctrl": {
+     "0": [
+      14,
+      5
+     ],
+     "1": [
+      19,
+      35
+     ],
+     "2": [
+      33,
+      54
+     ],
+     "3": [
+      23,
+      20
+     ],
+     "4": [
+      4,
+      4
+     ]
+    }
+   },
+   "ambient_in_excitatory_nuclei": {
+    "ko_CPM": 38.6,
+    "ctrl_CPM": 61.2,
+    "log2_KO_over_ctrl": -0.666
+   },
+   "MOL_over_ambient_log2_ratio_of_ratios": -2.136
+  },
+  "Mbp": {
+   "ko": {
+    "n": 94,
+    "UMI_total": 195,
+    "nuclei_zero_UMI": 64,
+    "fraction_nonzero": 0.3191,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     1.0
+    ],
+    "UMI_max": 71,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     236.8
+    ],
+    "pooled_CPM": 618.7
+   },
+   "ctrl": {
+    "n": 119,
+    "UMI_total": 1465,
+    "nuclei_zero_UMI": 18,
+    "fraction_nonzero": 0.8487,
+    "UMI_median": 10.0,
+    "UMI_IQR": [
+     1.0,
+     20.0
+    ],
+    "UMI_max": 68,
+    "CPM_median": 3863.1,
+    "CPM_IQR": [
+     603.9,
+     7042.4
+    ],
+    "pooled_CPM": 3701.8
+   },
+   "pooled_log2_KO_over_ctrl": {
+    "point": -2.581,
+    "CI95": [
+     -4.324,
+     -1.551
+    ]
+   },
+   "P_KO_greater_than_ctrl": {
+    "point": 0.162,
+    "CI95": [
+     0.111,
+     0.219
+    ]
+   },
+   "depth_stratified_log2": {
+    "point": -2.489,
+    "strata_nuclei_ko_ctrl": {
+     "0": [
+      14,
+      5
+     ],
+     "1": [
+      19,
+      35
+     ],
+     "2": [
+      33,
+      54
+     ],
+     "3": [
+      23,
+      20
+     ],
+     "4": [
+      4,
+      4
+     ]
+    }
+   },
+   "ambient_in_excitatory_nuclei": {
+    "ko_CPM": 77.1,
+    "ctrl_CPM": 213.8,
+    "log2_KO_over_ctrl": -1.471
+   },
+   "MOL_over_ambient_log2_ratio_of_ratios": -1.11
+  },
+  "Mobp": {
+   "ko": {
+    "n": 94,
+    "UMI_total": 70,
+    "nuclei_zero_UMI": 87,
+    "fraction_nonzero": 0.0745,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     0.0
+    ],
+    "UMI_max": 23,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     0.0
+    ],
+    "pooled_CPM": 222.1
+   },
+   "ctrl": {
+    "n": 119,
+    "UMI_total": 685,
+    "nuclei_zero_UMI": 44,
+    "fraction_nonzero": 0.6303,
+    "UMI_median": 4.0,
+    "UMI_IQR": [
+     0.0,
+     10.0
+    ],
+    "UMI_max": 35,
+    "CPM_median": 1515.2,
+    "CPM_IQR": [
+     0.0,
+     3461.9
+    ],
+    "pooled_CPM": 1730.9
+   },
+   "pooled_log2_KO_over_ctrl": {
+    "point": -2.962,
+    "CI95": [
+     -5.542,
+     -1.795
+    ]
+   },
+   "P_KO_greater_than_ctrl": {
+    "point": 0.221,
+    "CI95": [
+     0.172,
+     0.274
+    ]
+   },
+   "depth_stratified_log2": {
+    "point": -2.809,
+    "strata_nuclei_ko_ctrl": {
+     "0": [
+      14,
+      5
+     ],
+     "1": [
+      19,
+      35
+     ],
+     "2": [
+      33,
+      54
+     ],
+     "3": [
+      23,
+      20
+     ],
+     "4": [
+      4,
+      4
+     ]
+    }
+   },
+   "ambient_in_excitatory_nuclei": {
+    "ko_CPM": 13.0,
+    "ctrl_CPM": 34.7,
+    "log2_KO_over_ctrl": -1.424
+   },
+   "MOL_over_ambient_log2_ratio_of_ratios": -1.538
+  },
+  "Cnp": {
+   "ko": {
+    "n": 94,
+    "UMI_total": 15,
+    "nuclei_zero_UMI": 82,
+    "fraction_nonzero": 0.1277,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     0.0
+    ],
+    "UMI_max": 4,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     0.0
+    ],
+    "pooled_CPM": 47.6
+   },
+   "ctrl": {
+    "n": 119,
+    "UMI_total": 83,
+    "nuclei_zero_UMI": 73,
+    "fraction_nonzero": 0.3866,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     1.0
+    ],
+    "UMI_max": 10,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     424.2
+    ],
+    "pooled_CPM": 209.7
+   },
+   "pooled_log2_KO_over_ctrl": {
+    "point": -2.14,
+    "CI95": [
+     -3.407,
+     -1.182
+    ]
+   },
+   "P_KO_greater_than_ctrl": {
+    "point": 0.364,
+    "CI95": [
+     0.311,
+     0.42
+    ]
+   },
+   "depth_stratified_log2": {
+    "point": -2.155,
+    "strata_nuclei_ko_ctrl": {
+     "0": [
+      14,
+      5
+     ],
+     "1": [
+      19,
+      35
+     ],
+     "2": [
+      33,
+      54
+     ],
+     "3": [
+      23,
+      20
+     ],
+     "4": [
+      4,
+      4
+     ]
+    }
+   },
+   "ambient_in_excitatory_nuclei": {
+    "ko_CPM": 12.2,
+    "ctrl_CPM": 20.9,
+    "log2_KO_over_ctrl": -0.781
+   },
+   "MOL_over_ambient_log2_ratio_of_ratios": -1.358
+  },
+  "Bcas1": {
+   "ko": {
+    "n": 94,
+    "UMI_total": 16,
+    "nuclei_zero_UMI": 87,
+    "fraction_nonzero": 0.0745,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     0.0
+    ],
+    "UMI_max": 4,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     0.0
+    ],
+    "pooled_CPM": 50.8
+   },
+   "ctrl": {
+    "n": 119,
+    "UMI_total": 148,
+    "nuclei_zero_UMI": 63,
+    "fraction_nonzero": 0.4706,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     2.0
+    ],
+    "UMI_max": 13,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     741.8
+    ],
+    "pooled_CPM": 374.0
+   },
+   "pooled_log2_KO_over_ctrl": {
+    "point": -2.881,
+    "CI95": [
+     -4.783,
+     -1.827
+    ]
+   },
+   "P_KO_greater_than_ctrl": {
+    "point": 0.3,
+    "CI95": [
+     0.246,
+     0.355
+    ]
+   },
+   "depth_stratified_log2": {
+    "point": -2.269,
+    "strata_nuclei_ko_ctrl": {
+     "0": [
+      14,
+      5
+     ],
+     "1": [
+      19,
+      35
+     ],
+     "2": [
+      33,
+      54
+     ],
+     "3": [
+      23,
+      20
+     ],
+     "4": [
+      4,
+      4
+     ]
+    }
+   },
+   "ambient_in_excitatory_nuclei": {
+    "ko_CPM": 6.8,
+    "ctrl_CPM": 7.9,
+    "log2_KO_over_ctrl": -0.227
+   },
+   "MOL_over_ambient_log2_ratio_of_ratios": -2.654
+  },
+  "Enpp6": {
+   "ko": {
+    "n": 94,
+    "UMI_total": 3,
+    "nuclei_zero_UMI": 91,
+    "fraction_nonzero": 0.0319,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     0.0
+    ],
+    "UMI_max": 1,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     0.0
+    ],
+    "pooled_CPM": 9.5
+   },
+   "ctrl": {
+    "n": 119,
+    "UMI_total": 42,
+    "nuclei_zero_UMI": 94,
+    "fraction_nonzero": 0.2101,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     0.0
+    ],
+    "UMI_max": 7,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     0.0
+    ],
+    "pooled_CPM": 106.1
+   },
+   "pooled_log2_KO_over_ctrl": {
+    "point": -3.479,
+    "CI95": [
+     NaN,
+     -2.03
+    ]
+   },
+   "P_KO_greater_than_ctrl": {
+    "point": 0.41,
+    "CI95": [
+     0.371,
+     0.449
+    ]
+   },
+   "depth_stratified_log2": {
+    "point": -3.077,
+    "strata_nuclei_ko_ctrl": {
+     "0": [
+      14,
+      5
+     ],
+     "1": [
+      19,
+      35
+     ],
+     "2": [
+      33,
+      54
+     ],
+     "3": [
+      23,
+      20
+     ],
+     "4": [
+      4,
+      4
+     ]
+    }
+   },
+   "ambient_in_excitatory_nuclei": {
+    "ko_CPM": 1.9,
+    "ctrl_CPM": 2.0,
+    "log2_KO_over_ctrl": -0.064
+   },
+   "MOL_over_ambient_log2_ratio_of_ratios": -3.415
+  },
+  "Mal": {
+   "ko": {
+    "n": 94,
+    "UMI_total": 31,
+    "nuclei_zero_UMI": 83,
+    "fraction_nonzero": 0.117,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     0.0
+    ],
+    "UMI_max": 7,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     0.0
+    ],
+    "pooled_CPM": 98.4
+   },
+   "ctrl": {
+    "n": 119,
+    "UMI_total": 129,
+    "nuclei_zero_UMI": 69,
+    "fraction_nonzero": 0.4202,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     2.0
+    ],
+    "UMI_max": 10,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     671.8
+    ],
+    "pooled_CPM": 326.0
+   },
+   "pooled_log2_KO_over_ctrl": {
+    "point": -1.729,
+    "CI95": [
+     -3.17,
+     -0.782
+    ]
+   },
+   "P_KO_greater_than_ctrl": {
+    "point": 0.339,
+    "CI95": [
+     0.284,
+     0.394
+    ]
+   },
+   "depth_stratified_log2": {
+    "point": -2.401,
+    "strata_nuclei_ko_ctrl": {
+     "0": [
+      14,
+      5
+     ],
+     "1": [
+      19,
+      35
+     ],
+     "2": [
+      33,
+      54
+     ],
+     "3": [
+      23,
+      20
+     ],
+     "4": [
+      4,
+      4
+     ]
+    }
+   },
+   "ambient_in_excitatory_nuclei": {
+    "ko_CPM": 2.1,
+    "ctrl_CPM": 8.7,
+    "log2_KO_over_ctrl": -2.037
+   },
+   "MOL_over_ambient_log2_ratio_of_ratios": 0.309
+  },
+  "Mog": {
+   "ko": {
+    "n": 94,
+    "UMI_total": 41,
+    "nuclei_zero_UMI": 86,
+    "fraction_nonzero": 0.0851,
+    "UMI_median": 0.0,
+    "UMI_IQR": [
+     0.0,
+     0.0
+    ],
+    "UMI_max": 12,
+    "CPM_median": 0.0,
+    "CPM_IQR": [
+     0.0,
+     0.0
+    ],
+    "pooled_CPM": 130.1
+   },
+   "ctrl": {
+    "n": 119,
+    "UMI_total": 375,
+    "nuclei_zero_UMI": 52,
+    "fraction_nonzero": 0.563,
+    "UMI_median": 2.0,
+    "UMI_IQR": [
+     0.0,
+     5.0
+    ],
+    "UMI_max": 22,
+    "CPM_median": 864.4,
+    "CPM_IQR": [
+     0.0,
+     1995.2
+    ],
+    "pooled_CPM": 947.6
+   },
+   "pooled_log2_KO_over_ctrl": {
+    "point": -2.865,
+    "CI95": [
+     -4.906,
+     -1.79
+    ]
+   },
+   "P_KO_greater_than_ctrl": {
+    "point": 0.258,
+    "CI95": [
+     0.206,
+     0.311
+    ]
+   },
+   "depth_stratified_log2": {
+    "point": -2.645,
+    "strata_nuclei_ko_ctrl": {
+     "0": [
+      14,
+      5
+     ],
+     "1": [
+      19,
+      35
+     ],
+     "2": [
+      33,
+      54
+     ],
+     "3": [
+      23,
+      20
+     ],
+     "4": [
+      4,
+      4
+     ]
+    }
+   },
+   "ambient_in_excitatory_nuclei": {
+    "ko_CPM": 5.6,
+    "ctrl_CPM": 7.4,
+    "log2_KO_over_ctrl": -0.407
+   },
+   "MOL_over_ambient_log2_ratio_of_ratios": -2.457
+  }
+ },
+ "reading": {
+  "genes_with_CI_upper_below_zero": 3,
+  "all_CI_inside_pm_log2_1.5": false,
+  "verdict": "graded maturation defect favoured",
+  "CI_widths": {
+   "Plp1": 2.781,
+   "Mbp": 2.773,
+   "Mobp": 3.747
+  }
+ }
+}
