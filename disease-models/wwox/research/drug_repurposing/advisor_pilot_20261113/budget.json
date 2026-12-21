@@ -6,7 +6,7 @@
  "recipients": {
   "Harness": "HE - CURRENT 8fcfcf39",
   "Orchestrator": "it_succ_20261221",
-  "Science": "sci_xr_20261220"
+  "Science": "sci_sens_20261221"
  },
  "turn_limit": 20,
  "amendments": [
@@ -73,6 +73,16 @@
     "Science": "sci_xr_20261220"
    },
    "reason": "Second lag of this map in one evening, and this one was on a handover ADV made itself. IT Orchestrator - CURRENT 06f26f07 stood down at ~301k after landing its checkpoint at 3d18e454c; the ADV host launched its successor it_succ_20261221 (session fa1e1c97) from the root with git worktree add --detach plus claude --bg. deliver REFUSED ADV-792 because the map still named the predecessor. OBSERVATION WORTH A FIX SOMEDAY, NOT FIXED HERE: the launch does not rebind the map, so every handover leaves the record pointing at a seat that has gone, and the tick's roles field - the one that reports per-seat state - goes with it. That is the same mechanism behind the three activity-block anomalies ADV recorded as unexplained earlier today. It belongs to the Harness seat, not to a hand edit each time."
+  },
+  {
+   "changed_utc": "2026-12-21T22:5xZ",
+   "by": "advisor",
+   "from": {
+    "Harness": "HE - CURRENT 8fcfcf39",
+    "Orchestrator": "it_succ_20261221",
+    "Science": "sci_xr_20261220"
+   },
+   "reason": "Science had been UNRESOLVED all evening (bound to sci_xr_20261220, offline on Remote Control). The ADV host launched sci_sens_20261221 (session f1507b6e) from the root for ADV-794. Third rebind of this map today, all three because a launch or a stand-down does not touch it."
   }
  ]
 }
