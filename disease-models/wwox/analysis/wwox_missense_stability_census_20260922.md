@@ -874,18 +874,28 @@ figure image itself was not opened.
    midpoint shift ⇒ pathogenicity is not a folding effect" needs a minimum detectable shift, and
    ADV-794 found **no published urea-midpoint or ΔG resolution for a ~75-residue two-domain
    tryptophan-fluorescence construct at all**. The nearest published figure is *same-protein*
-   precision on a *single* domain: Edgell 2003 (PMID 12809515), ΔG SD ±0.040 kcal/mol on repeat
+   precision on a *single* domain: Edgell 2003, ΔG SD ±0.040 kcal/mol on repeat
    measurements of one preparation and ±0.051 across preparations, against a field error range the
    paper gives as 0.1–0.6 kcal/mol — on eglin c, by robotics, with the denaturant unnamed in the
    abstract (MeSH indexes guanidine). **That is context for plausible noise, not a number to plan
    with**, and the Science seat said so.
 4. The smallest difference between **two** proteins that a published study treated as real was **not
    found**, and neither was any threshold called biologically meaningful. The nearest items are
-   Potapov 2009 (PMID 19561092, r = 0.86 across 2,156 mutations, no kcal/mol cutoff) and Nisthal 2019
-   (PMID 31371509, 56-residue protein G, no threshold in the abstract, PMC served no full text).
+   Potapov 2009 (r = 0.86 across 2,156 mutations, no kcal/mol cutoff) and Nisthal 2019
+   (56-residue protein G, no threshold in the abstract, PMC served no full text).
    The seat recorded its own search as **thin** — PubMed ANDs every expanded term, so several long
    queries returned zero, and replicate SDs sit in Methods that `[All Fields]` under-indexes. **That
    is not proof that no study states one.**
+
+> **Why these three papers are named by author and year and not by PMID** (appended 2026-12-22, ADV).
+> The first version of this block carried their accession numbers. That raised `UNREAD_PREMISE` and a
+> `RATCHET_VIOLATION`, because a reasoning-layer file may not cite a paper this project has not read:
+> the three were reached at abstract depth inside ADV-794 and none has a read receipt. **The rule is to
+> remove the reference, never to add a receipt to clear the block** — a receipt asserts a read that did
+> not happen. The accession numbers are recorded where they belong, in that assignment's result note
+> under `advisor_pilot_20261113/`, which is campaign correspondence rather than a reasoning premise.
+> **The block was introduced by ADV in `ebac42bc1` and found by the integrator, not by ADV**, which is
+> the second time in a day that a rule ADV holds a written lesson about was broken by ADV.
 
 **Where §3.4's own wording should be read with care.** It describes the experiment as "urea
 denaturation experiments" because the paper does. A reader planning an assay needs "native versus

@@ -6,7 +6,7 @@
  "recipients": {
   "Harness": "HE - CURRENT 8fcfcf39",
   "Orchestrator": "it_succ_20261221",
-  "Science": "sci_sens_20261221"
+  "Science": "sci_dsc_20261222"
  },
  "turn_limit": 20,
  "amendments": [
@@ -83,6 +83,14 @@
     "Science": "sci_xr_20261220"
    },
    "reason": "Science had been UNRESOLVED all evening (bound to sci_xr_20261220, offline on Remote Control). The ADV host launched sci_sens_20261221 (session f1507b6e) from the root for ADV-794. Third rebind of this map today, all three because a launch or a stand-down does not touch it."
+  },
+  {
+   "changed_utc": "2026-12-21T23:57:01Z",
+   "by": "ADV host a5e6f2ad",
+   "role": "Science",
+   "from": "sci_sens_20261221",
+   "to": "sci_dsc_20261222",
+   "reason": "Fourth rebind in one evening. The previous Science window stood down with short context; ADV launched sci_dsc_20261222 (session b8c09aec) for ADV-801 and the map still named the retired window, so deliver REFUSED a real send. Exactly the defect ADV-796 judged: a launch does not touch the map, and HE ruled that it should not - the hand edit plus this row IS the audit trail."
   }
  ]
 }
