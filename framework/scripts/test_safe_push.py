@@ -440,9 +440,9 @@ class SafePushSerialize(unittest.TestCase):
         "import sys, pathlib\n"
         "a = sys.argv[1:]\n"
         "page = pathlib.Path('disease-models/wwox/research/drug_repurposing/view/page.txt')\n"
-        "if a and a[-1] == 'check' or a == ['package', '--check']:\n"
+        "if a == ['check', '--lang', 'all'] or a == ['package', '--check']:\n"
         "    print('STALE: page differs' if not page.exists() or page.read_text().strip() != 'fresh' else 'fresh')\n"
-        "elif a == ['run']:\n"
+        "elif a == ['run', '--lang', 'all']:\n"
         "    import os\n"
         "    if os.environ.get('VIEWTOOL_MODE') == 'fail': print('boom'); sys.exit(2)\n"
         "    page.parent.mkdir(parents=True, exist_ok=True); page.write_text('fresh\\n')\n"
@@ -752,8 +752,11 @@ class SafePushSerialize(unittest.TestCase):
 
 
 VIEW_STUB_CURRENT = "import sys\nprint('view is current (stub)')\nsys.exit(0)\n"
-VIEW_STUB_STALE_VIEW = ("import sys\nif sys.argv[1:] == ['check']:\n    print('STALE: view/index.html differs from a fresh full build (it); run: python3 -B framework/scripts/repurposing_view.py run')\n    sys.exit(1)\n"
+VIEW_STUB_STALE_VIEW = ("import sys\nif sys.argv[1:] == ['check', '--lang', 'all']:\n    print('STALE: view/index.html differs from a fresh full build (it); run: python3 -B framework/scripts/repurposing_view.py run')\n    sys.exit(1)\n"
                         "print('inventory current (stub)')\nsys.exit(0)\n")
+# 2026-12-21 (ADV-791): stale only in the other languages. The English check passes; the check that names every language fails, as the six fr/es/de pages did on 2026-12-20.
+VIEW_STUB_STALE_OTHER_LANGUAGES = ("import sys\nif sys.argv[1:] == ['check', '--lang', 'all']:\n    print('STALE: view/index.fr.html differs from a fresh full build (fr); run: python3 -B framework/scripts/repurposing_view.py run --lang all')\n    sys.exit(1)\n"
+                                   "print('view is current (stub)')\nsys.exit(0)\n")
 VIEW_STUB_STALE_PACKAGE = ("import sys\nif sys.argv[1:] == ['package', '--check']:\n    print('STALE: index.html')\n    print('STALE: manifest.json')\n    print('package differs: run python3 -B framework/scripts/repurposing_view.py package')\n    sys.exit(1)\n"
                            "print('view is current (stub)')\nsys.exit(0)\n")
 VIEW_STUB_STALE_INVENTORY = ("import sys\nif sys.argv[1:3] == ['i18n', '--what']:\n    print('inventory STALE: view/i18n/content_source.json differs from a fresh collection')\n    sys.exit(0)\n"
@@ -1386,6 +1389,17 @@ class SafePushViewCurrency(unittest.TestCase):
         subprocess.run(["git", "-C", str(root), "commit", "-qm", "view stub"], check=True)
         return root, bare
 
+    def test_a_view_stale_only_in_the_other_languages_refuses_and_the_default_check_would_have_passed(self) -> None:
+        with TemporaryDirectory() as td:
+            root, bare = self._with_view_stub(td, VIEW_STUB_STALE_OTHER_LANGUAGES)
+            before = self._remote_main(bare)
+            r = self._run(root)
+            self.assertEqual(r.returncode, 1, r.stderr)
+            self.assertIn("a committed derived view is behind its sources", r.stderr)
+            self.assertIn("index.fr.html", r.stderr)
+            self.assertIn("repurposing_view.py run --lang all", r.stderr)
+            self.assertEqual(self._remote_main(bare), before)
+
     def test_a_stale_view_refuses_before_the_gate_and_names_the_regeneration_commands(self) -> None:
         with TemporaryDirectory() as td:
             root, bare = self._with_view_stub(td, VIEW_STUB_STALE_VIEW)
@@ -1421,7 +1435,7 @@ class SafePushViewCurrency(unittest.TestCase):
             root, bare = self._with_view_stub(td, stub)
             r = self._run(root)
             self.assertEqual(r.returncode, 0, r.stderr)
-            self.assertEqual(log.read_text().splitlines(), ["check", "i18n --what check", "package --check"])
+            self.assertEqual(log.read_text().splitlines(), ["check --lang all", "i18n --what check", "package --check"])
 
     def test_a_stale_i18n_inventory_refuses_even_though_the_tool_exits_zero(self) -> None:
         with TemporaryDirectory() as td:
@@ -1460,7 +1474,7 @@ class SafePushViewCurrency(unittest.TestCase):
                 subprocess.run(["git", "-C", str(clone), *cmd], check=True)   # origin is the scratch remote BEFORE anything can be pushed
             gate = Path(td) / "gate_pass.py"
             gate.write_text(GATE_PASS, encoding="utf-8")
-            for cmd in (["run"], ["run", "--source", "shareable"], ["package"], ["i18n", "--what", "collect"]):
+            for cmd in (["run", "--lang", "all"], ["run", "--source", "shareable", "--lang", "all"], ["package"], ["i18n", "--what", "collect"]):
                 done = subprocess.run([sys.executable, "-B", "framework/scripts/repurposing_view.py", *cmd], cwd=clone, capture_output=True, text=True)
                 self.assertEqual(done.returncode, 0, done.stdout[-300:] + done.stderr[-300:])
             subprocess.run(["git", "-C", str(clone), "add", "-A"], check=True)
