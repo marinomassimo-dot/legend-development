@@ -73,3 +73,7 @@ Part 1 was propagated earlier (see the dispositions above). Part 2 is class MAJO
 
 ## BATCH DISPOSITION (2026-12-19, `BATCH_20261219_007`)
 **Status:** PART 2 SUPERSEDED by `CC-20261219-IT-ADV729-DOSE-FAMILY-01` (propagated in `BATCH_20261219_007`, MINOR, `WM_v8.1`): the rewording of the three working-model sentences, the `CLAIM 011` Status move and the mirror row 011 were applied there from the text drafted in ADV-723 and repaired in ADV-726, not from the Part 2 drafted here. Part 2 is not to be applied. Part 1 stays as propagated.
+
+## BATCH DISPOSITION — closing record in the form the anchor counter reads (2026-12-21, ACTOR_ID `orchestrator`, no batch), append-only
+
+**Status:** CLOSED. Part 1 was propagated in `BATCH_20261120_002`. Part 2 was superseded by `CC-20261219-IT-ADV729-DOSE-FAMILY-01`, propagated in `BATCH_20261219_007` (see the disposition above, whose status began with «PART 2»). Nothing of this candidate is left to apply. This block propagates nothing and rewrites nothing above it. It restates a closure that was already recorded, because `growth_anchors.py` reads only the last `## BATCH DISPOSITION` heading and a status that begins with a closing word, and the earlier record did not have that shape, so the candidate was still counted as open on 2026-12-21.
