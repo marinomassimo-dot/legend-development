@@ -62,6 +62,7 @@ remote name and walk the whole push workflow (2026-09-24; nothing was published)
      `disease-models/wwox/research/drug_repurposing/view/` that differ are committed (`VIEW REGENERATED ... a -> b`, `view regeneration step Ns`); the gate then judges that commit. A failing step, a change
      outside that directory or a view still stale afterwards restores the tree and refuses with the same words and the VIEW_FIX chain as above: a half-regenerated view is never committed or pushed.
      A current view costs nothing (one check, about 12 s).
+     2026-12-21 (ADV-791): the check and the two page builds name every language (`--lang all`); the default stopped at the English pages and six fr/es/de pages stayed a day behind on main with the gate green. Measured: the check 5 s to 20 s, hidden inside the parallel wall (views 70 s against gate 122 s on a recent landing), a rebuild when stale +13 s.
 
   12. Free space is checked at the START and again just before the gate (2026-11-24, ADV-207): `/` was 100% full (219 MB free) and a landing died midway with 'No space left on device'. The tool refuses,
      before any lock, gate or merge, when the directory the gate builds a clone in (tempfile's: TMPDIR, else /tmp) or the repository's own filesystem has less than MIN_FREE_GB free (1.5 GB, step 18; 2 GB until 2026-11-28), names the number and
@@ -130,13 +131,15 @@ GATE = Path(os.environ.get("LEGEND_SAFE_PUSH_GATE", ROOT / "scripts" / "public_r
 REGEN = Path(os.environ.get("LEGEND_SAFE_PUSH_REGEN", ROOT / "framework" / "scripts" / "candidate_tree_freshness.py"))
 COPIES = Path(os.environ.get("LEGEND_SAFE_PUSH_COPIES", ROOT / "framework" / "scripts" / "copied_card_sentences.py"))
 VIEWTOOL = Path(os.environ.get("LEGEND_SAFE_PUSH_VIEWTOOL", ROOT / "framework" / "scripts" / "repurposing_view.py"))
-VIEW_FIX = ("python3 -B framework/scripts/repurposing_view.py run && python3 -B framework/scripts/repurposing_view.py run --source shareable && "
+VIEW_FIX = ("python3 -B framework/scripts/repurposing_view.py run --lang all && python3 -B framework/scripts/repurposing_view.py run --source shareable --lang all && "
             "python3 -B framework/scripts/repurposing_view.py package && python3 -B framework/scripts/repurposing_view.py i18n --what collect")
 
 
 # 2026-12-17 (IT, order SAFEPUSH-VIEWFIX): the same four steps as VIEW_FIX, in the same order, as argument lists for the view tool, so that a landing whose regenerated derived surfaces left the view behind
 # completes in one pass instead of being refused. Everything it may write lives under this directory; a change anywhere else is not the view's and ends the landing.
-VIEW_STEPS = (["run"], ["run", "--source", "shareable"], ["package"], ["i18n", "--what", "collect"])
+# 2026-12-21 (ADV-791, after the E01 card change of 2026-12-20): the two page builds name every language (`--lang all`), as the check does. Without it the check and the regeneration both stopped at the
+# English pages and the six fr/es/de pages stayed a day behind on main with the landing gate green (the lesson "run --lang all" had been written at IT45 and had no mechanical home).
+VIEW_STEPS = (["run", "--lang", "all"], ["run", "--source", "shareable", "--lang", "all"], ["package"], ["i18n", "--what", "collect"])
 VIEW_DIR = "disease-models/wwox/research/drug_repurposing/view/"
 
 
@@ -235,7 +238,7 @@ def stale_derived_views(runner=None) -> str:
     """'' when the committed repurposing views and the i18n inventory are current (or the repository has no such tool); otherwise the tool's own words. Read-only: neither check writes."""
     if not VIEWTOOL.is_file():
         return ""
-    for args in (["check"], ["i18n", "--what", "check"], ["package", "--check"]):
+    for args in (["check", "--lang", "all"], ["i18n", "--what", "check"], ["package", "--check"]):   # --lang all: the default check reads the English pages only (ADV-791)
         r = (runner or run)(sys.executable, "-B", str(VIEWTOOL), *args)
         words = [l.strip() for l in (r.stdout + r.stderr).splitlines() if "STALE" in l]
         if r.returncode != 0 or words:
