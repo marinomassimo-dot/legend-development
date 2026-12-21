@@ -36,7 +36,7 @@ The seven fields (ADV-785): numerator, denominator, kind of denominator (printed
 
 | candidate | would have caught | outside the four, found by ADV-786 (post hoc, in-sample for the candidate) |
 |---|---|---|
-| **unit counted** (and the independent unit, if different) | error 4 (variants vs sites) | RP-015 "4 of 10" = 10 substitutions, not sites; RP-064 set B 30 families = 23 lineages (window class 5-8/23); and my RP-049 n = 2/7/4 versus printed percentages |
+| **unit counted** (and the independent unit, if different) | error 4 (variants vs sites) | RP-015 "4 of 10" = 10 substitutions, not sites; RP-064 set B 30 families = 23 lineages (window class 5-8/23) |
 | **set identity, date, and later increments that enlarge it** | error 3 only if the writer knows | RP-015 matrix 69/88, 95/110, 88/110 (kept dated in the row, so it was not an error) |
 | **numerator membership rule** (exact class, prefix, rule extension) | none of the four | ADV's first instrument failure (prefix match folded `SPL_nc` and `SPL_deep` into canonical splice) and RP-064's 11/72 "prediction-weighted, rule-extended" |
 
