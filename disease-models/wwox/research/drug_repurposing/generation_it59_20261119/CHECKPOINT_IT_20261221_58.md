@@ -12,7 +12,7 @@ Public edition, class level, no dose, no individual. Mandate `ORCH-ROADMAP-IT59-
 Mandate status is ALL_BLOCKED with two steps: the rest step, and step 86, which waits on the operator.
 * **Operator decision, the only one:** the 30 local `codex/sci-*` branches are one stack (tip `codex/sci-trigonelline-20261202`) holding 30 compound dossiers never on `main` and on no remote. **Do not delete them**; landing them changes ranking inputs and belongs to a paused seat.
 * **Dated:** `RP-016` comparator search, 2026-12-24. Check first whether ADV has already assigned it (`RP-043` of 2026-12-21 was run by Science under ADV-757 before this seat looked).
-* **With the Harness seat, as a conditional request from ADV, not assigned:** `safe_push.py` checks and regenerates the view without `--lang all`. Until it is fixed, run `repurposing_view.py check --lang all` after any landing that changes a card, and rebuild with `run --lang all`, `run --lang all --source shareable`, `package`.
+* **Closed while this checkpoint was landing:** `safe_push.py` checked and regenerated the view without `--lang all`; the Harness seat fixed it under ADV-791 (`6702f7544`), so the landing step now covers every language. Nothing is owed here.
 
 ## Labelled inferred, not measured
 * Gate runs #4614 (`dbc0ba73a`), #4617 (`b4bfd079d`) and #4618 (`a57e8ec49`) were `in_progress` when last read; their three view-publish runs completed success. Read `python3 framework/scripts/ci_runs.py status <sha>` before calling them green.
