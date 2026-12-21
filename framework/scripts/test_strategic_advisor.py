@@ -245,6 +245,25 @@ class RecipientsView(unittest.TestCase):
         self.assertEqual((sci["state"], sci["session"], sci["surplus"]), ("RESOLVED", self.SID["SCI_NEW"][:8], [self.SID["SCI_OLD"][:8]]))
         self.assertEqual(set(view["roles"]), {"Harness", "Orchestrator", "Science"})                  # the dormant operator chat is not a recipient
 
+    def test_a_map_name_that_is_not_live_reads_through_the_role_alias_and_a_healthy_map_is_not_flagged(self):
+        """2026-12-21 (ADV-796): after a launch or a stand-down the map named sessions that were offline while the seats ran under other names, and the view reported live seats as absent."""
+        stale = {"Harness": "he_succ_b_20261220", "Orchestrator": "it_succ_20261220", "Science": "sci_xr_20261220"}
+        view = sa.recipients_view(self.agents(sci_both=False), stale, self.NOW)
+        for role in stale:
+            self.assertEqual(view["roles"][role]["state"], "RESOLVED", role)
+            self.assertIn("role alias", view["roles"][role]["map_stale"])
+        self.assertEqual(view["roles"]["Harness"]["session"], self.SID["HE"][:8])
+        healthy = sa.recipients_view(self.agents(sci_both=False), self.RECIP, self.NOW)
+        self.assertFalse(any("map_stale" in row for row in healthy["roles"].values()))
+        self.assertEqual(sa.stale_map_line(healthy), "")
+        self.assertIn("RECIPIENTS MAP STALE", sa.stale_map_line(view))
+        self.assertIn("Science (", sa.stale_map_line(view))
+        # a role with no live window at all stays absent: the alias fallback invents nothing
+        self.assertEqual(sa.recipients_view([], stale, self.NOW)["roles"]["Science"]["state"], "UNRESOLVED")
+        # several live windows answering to the alias stay AMBIGUOUS: the fallback never chooses
+        two = sa.recipients_view(self.agents(sci_both=True), stale, self.NOW)
+        self.assertNotEqual(two["roles"]["Science"]["state"], "RESOLVED")
+
     def test_idle_minutes_and_the_all_idle_figure(self):
         view = sa.recipients_view(self.agents(sci_both=False), self.RECIP, self.NOW)
         self.assertEqual((view["roles"]["Harness"]["idle_min"], view["roles"]["Orchestrator"]["idle_min"], view["roles"]["Science"]["idle_min"]), (None, 75, 80))
@@ -1379,6 +1398,21 @@ class Proactive(ProactiveFixture):
             self.assertIn("needs --to", sa.delivery_refusal(self.campaign, "ADV-001", "SENT", [], rid))                       # no --to at all
             self.assertEqual(sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["window revived as something else"], rid), "")   # live, not another role: accepted, with a warning
             self.assertIn("WARNING", err.getvalue())
+
+    def test_the_current_window_of_the_recipients_own_role_is_not_another_roles_session_when_the_map_name_is_offline(self) -> None:
+        """2026-12-21 (ADV-796): the map named 'he_succ_b_20261220' (offline) for Harness and deliver refused a send to 'HE - CURRENT 8fcfcf39' because that window's first word is a host alias, so it was
+        counted as ANOTHER role's session. The recipient role's own alias is not another role."""
+        he, it = "8fcfcf39-0000-0000-0000-000000000003", "06f26f07-0000-0000-0000-000000000004"
+        live = [{"sessionId": he, "name": "HE - CURRENT 8fcfcf39", "pid": os.getpid(), "status": "busy"},
+                {"sessionId": it, "name": "IT Orchestrator - CURRENT 06f26f07", "pid": os.getpid(), "status": "idle"}]
+        os.environ["FAKE_MODE"] = "assign"; sa.evaluate(self.campaign)
+        budget = json.loads((self.campaign / "budget.json").read_text()); budget["recipients"] = {"Science": "SCI", "Harness": "he_succ_b_20261220", "Orchestrator": "IT Orchestrator - CURRENT 06f26f07"}
+        (self.campaign / "budget.json").write_text(json.dumps(budget), encoding="utf-8")
+        rid = "1f49dea6-3542-4abd-bae9-558dc9459743"
+        row = {"id": "ADV-001", "state": "DRAFTED", "recipient": "Harness"}
+        with patch.object(sa, "_agents", lambda: live), patch.object(sa, "_events", lambda c: [row]), contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["HE - CURRENT 8fcfcf39"], rid), "")              # the role's own live window: a delivery
+            self.assertIn("does not resolve", sa.delivery_refusal(self.campaign, "ADV-001", "SENT", ["IT Orchestrator - CURRENT 06f26f07"], rid))   # another role's window: still refused
 
     def test_a_window_named_after_its_task_is_a_delivery_when_no_window_answers_to_the_role_and_the_refusals_stay(self) -> None:
         """2026-12-18 (ADV-647): the live case. The window ADV-645 reached is called 'WWOX-JNK neural evidence check for RP-004' (a name nobody chose), and no live session answers to the role 'SCI',

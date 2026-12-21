@@ -1411,6 +1411,11 @@ def context_flags(view: dict[str, Any]) -> list[str]:
     return out
 
 
+# 2026-12-21 (ADV-796, HE): the host alias of each campaign recipient role, as `mandate_watch.route` knows it. A seat launch or stand-down does not write the budget's `recipients` map (it is the host's own
+# record, edited by hand with a `recipients_history` row), so the readers below never trust a map name that is not live without asking what the role alias says. Read-only: nothing here writes the map.
+ROLE_ALIAS = {"harness": "HE", "orchestrator": "IT", "science": "SCI"}
+
+
 def recipients_view(agents: list[dict[str, Any]], recipients: dict[str, str] | None, now: dt.datetime) -> dict[str, Any]:
     """The pilot's recipients (budget `recipients`: role -> session name) read as LIVE sessions, not as names. 2026-11-19 (ADV): the share above counts every session of the repository, so dormant
     operator chats made 'over half idle' true while every actual recipient was busy, and two sessions named SCI during a restart overlap collapsed into one row. Here each role resolves through
@@ -1422,6 +1427,16 @@ def recipients_view(agents: list[dict[str, Any]], recipients: dict[str, str] | N
     for role, name in sorted((recipients or {}).items()):
         res = mw.route(name, live, ROOT)
         row: dict[str, Any] = {"name": name, "state": res["status"]}
+        alias = ROLE_ALIAS.get(str(role).lower())
+        if alias:                                          # ADV-796: a map name that is not live reported a live seat as absent three times on 2026-12-21
+            via = mw.route(alias, live, ROOT)
+            if res["status"] == "UNRESOLVED" and via["status"] == "RESOLVED":
+                row["map_stale"] = f"the map names {name!r}, which is not live; the role alias {alias} resolves to exactly one live session"
+                res = via
+                row["state"] = "RESOLVED"
+            elif (res["status"] == "RESOLVED" and via["status"] == "RESOLVED" and via["session_id"] != res["session_id"]
+                  and res["session_id"] in {x.get("session_id") for x in via.get("surplus_name_matches", [])}):
+                row["map_stale"] = f"the map names {name!r}, a live window that is not the host of the role's record; the role alias {alias} resolves to {str(via['session_id'])[:8]}"
         if res["status"] == "RESOLVED":
             sid = res["session_id"]
             agent = next((a for a in live if a.get("sessionId") == sid), {})
@@ -1440,6 +1455,12 @@ def recipients_view(agents: list[dict[str, Any]], recipients: dict[str, str] | N
     reach = [r for r in out.values() if r["state"] == "RESOLVED"]
     idle = [r["idle_min"] for r in reach if r["idle_min"] is not None]
     return {"roles": out, "recipients_all_idle_min": min(idle) if reach and len(idle) == len(reach) else None}
+
+
+def stale_map_line(view: dict[str, Any]) -> str:
+    """'' when every recipient row is read as the map names it; otherwise one clause naming each role whose map entry is not the live host (ADV-796). A fact for the host, who edits the map by hand."""
+    rows = [f"{role} ({row['map_stale']})" for role, row in sorted((view.get("roles") or {}).items()) if row.get("map_stale")]
+    return ("; RECIPIENTS MAP STALE (the host edits budget.json, with a recipients_history row; nothing is rebound here): " + "; ".join(rows)) if rows else ""
 
 
 def idle_without_blocker(view: dict[str, Any], waits: list[dict[str, str]]) -> list[str]:
@@ -1956,6 +1977,7 @@ def tick(campaign: Path) -> dict[str, Any]:
         why += "; ACTIVITY UNAVAILABLE: the runtime's session listing could not be read (claude not found or `claude agents --json` failed), so the idle rule cannot be applied from this tick"
     if named:
         why += "; IDLE WITHOUT A BLOCKER THAT NAMES IT: " + "; ".join(named)         # facts about the recipients, not a verdict on useful work
+    why += stale_map_line(recipients)
     research_continuity = ""
     roles = recipients.get("roles") or {}
     if (cont and verdict in ("NONE", "DEFERRED") and activity.get("available") and roles
@@ -2103,7 +2125,7 @@ def delivery_refusal(campaign: Path, ident: str, state: str, to: list[str], evid
             own = {str(session).lower(), str(row.get("recipient", "")).lower()}
             roles = [str(n) for role, n in (_budget(campaign).get("recipients") or {}).items() if role != row.get("recipient")]
             others = {r["session_id"] for name in roles if name.lower() not in own for r in [mw.route(name, live, ROOT)] if r["status"] == "RESOLVED"}
-            hosts = {"adv", "he", "it"} - {w.split()[0] for w in own if w}                  # a host window starts with its role word ("ADV - CURRENT ...", "HE", "IT Orchestrator - CURRENT ..."), which a token match would confuse with "sci_adv645"
+            hosts = {"adv", "he", "it"} - {w.split()[0] for w in own if w} - {a.lower() for r_, a in ROLE_ALIAS.items() if r_ == str(row.get("recipient", "")).lower()}                  # a host window starts with its role word ("ADV - CURRENT ...", "HE", "IT Orchestrator - CURRENT ..."), which a token match would confuse with "sci_adv645"
             others |= {str(x.get("sessionId")) for x in live if str(x.get("name") or "").split(" ")[0].lower() in hosts}
             if len(ids) == 1 and all(g["status"] == "RESOLVED" for g in got) and not ids & others:
                 if not ids & {c["session_id"] for c in want.get("candidates", [])}:
