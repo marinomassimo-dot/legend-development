@@ -1,0 +1,299 @@
+{
+  "capture": {
+    "assessment_sha256": "63fd0e6f87685e9bb6deaefa8cb6a2f1d047db25eb5668438559e8b57e07d6c2",
+    "method": "runtime result event of the headless stream (stream-json), saved verbatim",
+    "published": "assessment.md and this file only; the raw stream and the session transcript stay local",
+    "raw_stream": "/tmp/legend-advisor-raw/advisor_pilot_20261113-P33/stream.jsonl",
+    "raw_stream_sha256": "48644adfe9ac8cd5570579a08f50ba4d66aa004972452962d00a1e26ba4dd54f",
+    "source_session_id": "190a424c-f0b4-4ea4-b63d-7b87a6d76f05",
+    "transcribed_by_caller": false,
+    "transcript_cross_check": true
+  },
+  "context": {
+    "brief_chars": 591450
+  },
+  "deliveries": [],
+  "ended_utc": "2026-12-21T00:36:38Z",
+  "label": "P33",
+  "profile": {
+    "agent": "legend-strategic-advisor",
+    "denied": [
+      "Bash",
+      "Write",
+      "Edit",
+      "NotebookEdit",
+      "Agent",
+      "Task",
+      "WebSearch",
+      "SendMessage",
+      "Skill",
+      "Read(**/advisor_sealed/**)"
+    ],
+    "effort_asked": "high",
+    "model_asked": "opus",
+    "permission_mode": "dontAsk",
+    "restricted": false,
+    "tools_flag": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ]
+  },
+  "runtime_readback": {
+    "census": {
+      "changed_mid_run": false,
+      "efforts": {
+        "high": 9
+      },
+      "first_turn_context": 279418,
+      "models": {
+        "claude-opus-5": 9
+      },
+      "peak_context": 329362,
+      "totals": {
+        "cache_creation": 329731,
+        "cache_read": 2427646,
+        "output": 30147
+      },
+      "turns": 9
+    },
+    "final_turn_model": "claude-opus-5",
+    "init_mcp_servers": [],
+    "init_model": "claude-opus-5-5",
+    "init_permission_mode": "dontAsk",
+    "init_tools": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ],
+    "model_usage": {
+      "claude-opus-5": {
+        "cacheCreationEphemeral1hInputTokens": 329731,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 329731,
+        "cacheReadInputTokens": 2427646,
+        "canonicalModel": "claude-opus-5",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 5.264898,
+        "inputTokens": 18,
+        "maxOutputTokens": 64000,
+        "outputTokens": 30147,
+        "provider": "firstParty",
+        "thinkingTokens": 15695,
+        "webSearchRequests": 0
+      },
+      "claude-opus-5-5": {
+        "cacheCreationEphemeral1hInputTokens": 279416,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 279416,
+        "cacheReadInputTokens": 279416,
+        "canonicalModel": "claude-opus-5-5",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 2.2912272,
+        "inputTokens": 4,
+        "maxOutputTokens": 128000,
+        "outputTokens": 0,
+        "provider": "firstParty",
+        "thinkingTokens": 0,
+        "webSearchRequests": 0
+      }
+    },
+    "num_turns": 17,
+    "refusal_fallbacks": [
+      {
+        "apiRefusalCategory": null,
+        "direction": "retry",
+        "fallbackModel": null,
+        "originalModel": null,
+        "scope": "session",
+        "trigger": "refusal"
+      }
+    ],
+    "total_cost_usd": 7.5561251999999985,
+    "turn_models": {
+      "claude-opus-5": 9
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 609147,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 609147,
+      "cache_read_input_tokens": 2427646,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 20,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 5472,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 5472,
+          "cache_read_input_tokens": 323888,
+          "input_tokens": 2,
+          "output_tokens": 19537,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 30147,
+      "output_tokens_details": {
+        "thinking_tokens": 15695
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "snapshot_note": "see the brief for the dispatch snapshot",
+  "stage": "P",
+  "started_utc": "2026-12-21T00:28:57Z",
+  "tool_calls": [
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/P32/assessment.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t## 1 \u00b7 Principal decision\n2\t\n3\tWhether the programme's per-cell/compartment bottleneck is genuinely structural in the public record \u2014 the conclusion the last "
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/adv757_recheck_rp042_043_045_sci/RESULT.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# ADV-757 result: the 2026-12-21 look at RP-042, RP-043 and RP-045\n2\t\n3\tSeat: Science (sci_xr_20261220). Looked 2026-12-20 about 23:00 to 23:20 UTC, which is "
+    },
+    {
+      "input": {
+        "pattern": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-77*"
+      },
+      "is_error": false,
+      "name": "Glob",
+      "result_head": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-777_result.md\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-776_receipt.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# ADV-776 \u00b7 receipt and disposition\n2\t\n3\t**Delivered** 2026-12-20 by Science (`sci_xr_20261220`), brief `assignments/ADV-776.md`, sent\n4\t21:01Z with msg_id `2"
+    },
+    {
+      "input": {
+        "-n": true,
+        "head_limit": 40,
+        "output_mode": "content",
+        "pattern": "top132_grp|set46|132 genes|132 rows"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-776_receipt.md:71:   Science seat's **job temp** (`top132_grp.json`, `grp == \"OL\"`) \u2014 a"
+    },
+    {
+      "input": {
+        "head_limit": 25,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing",
+        "pattern": "transsulfuration|cysteine"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 25 files limit: 25\ndisease-models/wwox/research/drug_repurposing/research_portfolio.tsv\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_202611"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-779.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# ADV-779 (host decision (not an independent assessment), campaign advisor_pilot_20261113)\n2\t\n3\tRecipient: Orchestrator\n4\t\n5\tkey: is-transsulfuration-an-avail"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/adv776_three_driver_sci/RESULT.md",
+        "limit": 50,
+        "offset": 20
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "20\t| N_Ctrl | 2 | 9 N_Ctrl_1, 10 N_Ctrl_2 | Nestin control |\n21\t| N_KO | 2 | 11 N_KO_1, 12 N_KO_2 | Nestin mutant |\n22\t| KO | 2 | 13 KO_1, 14 KO_2 | global null"
+    },
+    {
+      "input": {
+        "head_limit": 10,
+        "output_mode": "files_with_matches",
+        "pattern": "FILE013-UNBIASED-RANKING"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 4 files\ndisease-models/wwox/research/drug_repurposing/research_portfolio.tsv\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/adv776_t"
+    },
+    {
+      "input": {
+        "-n": true,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/research_portfolio.tsv",
+        "pattern": "^RP-080|^RP-079"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "80:[Omitted long matching line]\n81:[Omitted long matching line]"
+    },
+    {
+      "input": {
+        "pattern": "**/FILE013*"
+      },
+      "is_error": false,
+      "name": "Glob",
+      "result_head": "files/coordination/adv-codex-loop/meeting/FILE013-UNBIASED-RANKING.md"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-774.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# ADV-774 (host decision (not an independent assessment), campaign advisor_pilot_20261113)\n2\t\n3\tRecipient: Science\n4\t\n5\tkey: what-does-file013-actually-say-un"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/files/coordination/adv-codex-loop/meeting/FILE013-UNBIASED-RANKING.md"
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# ADV-774 \u2014 what File013 says, ranked by padj, before any compound\n2\t\n3\tSeat: Science (`scientist`). Date: 2026-12-20. Perimeter READ_ONLY_PUBLIC; no tracked "
+    },
+    {
+      "input": {
+        "-n": true,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/.gitignore",
+        "pattern": "coordination|^files/"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "7:files/"
+    },
+    {
+      "input": {
+        "-n": true,
+        "head_limit": 20,
+        "output_mode": "content",
+        "pattern": "composition-expected|composition-adjusted|lineage-matched|expected from composition|composition prediction|predicted bulk"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-548/cards_as_rendered.txt:18:[What would move it forward] Reopen for stage- and lineage"
+    }
+  ]
+}
