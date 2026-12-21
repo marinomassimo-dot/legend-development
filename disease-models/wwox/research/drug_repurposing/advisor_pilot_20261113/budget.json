@@ -5,7 +5,7 @@
  "max_invocations": 7,
  "recipients": {
   "Harness": "HE - CURRENT 8fcfcf39",
-  "Orchestrator": "IT Orchestrator - CURRENT 06f26f07",
+  "Orchestrator": "it_succ_20261221",
   "Science": "sci_xr_20261220"
  },
  "turn_limit": 20,
@@ -63,6 +63,16 @@
     "Science": "sci_xr_20261220"
    },
    "reason": "All three bound sessions were offline: he_succ_b_20261220, it_succ_20261220 and sci_xr_20261220. Two live seats exist under different names (HE - CURRENT 8fcfcf39 and IT Orchestrator - CURRENT 06f26f07) and deliver REFUSED ADV-791 because the map named a session with no live binding. This also explains three activity-block anomalies ADV recorded as unexplained on 2026-12-21: the block reads this map, so it was reporting on sessions that had ended. Science keeps its offline binding because no live Science session exists; that is reachability, not a wrong name."
+  },
+  {
+   "changed_utc": "2026-12-21T21:55:00Z",
+   "by": "advisor",
+   "from": {
+    "Harness": "HE - CURRENT 8fcfcf39",
+    "Orchestrator": "IT Orchestrator - CURRENT 06f26f07",
+    "Science": "sci_xr_20261220"
+   },
+   "reason": "Second lag of this map in one evening, and this one was on a handover ADV made itself. IT Orchestrator - CURRENT 06f26f07 stood down at ~301k after landing its checkpoint at 3d18e454c; the ADV host launched its successor it_succ_20261221 (session fa1e1c97) from the root with git worktree add --detach plus claude --bg. deliver REFUSED ADV-792 because the map still named the predecessor. OBSERVATION WORTH A FIX SOMEDAY, NOT FIXED HERE: the launch does not rebind the map, so every handover leaves the record pointing at a seat that has gone, and the tick's roles field - the one that reports per-seat state - goes with it. That is the same mechanism behind the three activity-block anomalies ADV recorded as unexplained earlier today. It belongs to the Harness seat, not to a hand edit each time."
   }
  ]
 }
