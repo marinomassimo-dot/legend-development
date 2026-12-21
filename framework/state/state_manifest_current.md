@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261219_010
-last_batch_commit_date: 2026-12-19
+last_batch_commit_id: BATCH_20261221_001
+last_batch_commit_date: 2026-12-21
 last_batch_commit_type: MANUAL
-commit_candidates_propagated: 1
+commit_candidates_propagated: 2
 target_wm_version: WM_v8.4
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-744: one candidate filed 2026-12-19, removal of the false 77-or-79 hedge from the CLAIM 011 flag paragraph and eleven analysis-note brackets). MINOR, text-only, WM_v8.3 to WM_v8.4; scope in state_history.md section 4.
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119: three candidates filed by ADV on 2026-12-20, below the threshold of five once three already-closed candidates were counted as closed; taken as an ordinary batch because two of them correct a current ledger). No version bump, WM_v8.4 preserved: two dated append-only correction lines in discovery_ledger_current.md, no working-model, claim, paper or literature record changed;
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -126,8 +126,8 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261219_BATCH_20261219_010
-last_lint_date: 2026-12-19
+last_lint_id: LINT_20261221_BATCH_20261221_001
+last_lint_date: 2026-12-21
 last_lint_result: WARN
 ```
 

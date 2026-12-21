@@ -31,3 +31,9 @@ Replace the clause only, leaving the rest of the causal statement exactly as wri
 * `lead_staging/scientist-c/lead_isr_signed_readout_gap.json` — a staged exploratory lead, not a current claim surface. **Left as written.**
 * `brainstorm_20261116/it_adv263_20261125/sample_classified.tsv` — a sample of a past classification run. **Left as written.**
 * No built page carries the clause; the check was run and returned nothing. The reason this candidate exists at all is that **a tracked path is published by the gate's own definition**, which is the lesson of 2026-12-19, not that a reader will meet it in a rendered page.
+
+## BATCH DISPOSITION — `BATCH_20261221_001` (2026-12-21, ACTOR_ID `orchestrator`, MANUAL, mandate IT59), append-only
+
+**Status:** PROPAGATED, in a different form from the one proposed.
+
+The candidate asked to replace the clause inside the Causal statement of `DL-MECH-173`. The ledger is append-only and every earlier update of that record says the Causal statement is not edited, so the repair went in as one dated correction line at the end of the record, which quotes the old clause and gives the proposed wording whole. Check before propagation: with 10,000 draws an add-one lower tail of 0.0005 is (4+1)/10,001 and no other count rounds to it (3 gives 0.0004, 5 gives 0.0006); the upper tail of 0.9996 in the source table `gse156243/prediction_isr_ldh_chain_20261026.md` is the same count from the other side. I did not re-run the draw. The staged lead file and the sample table named in section 5 were left as written. Nothing above this line was rewritten.

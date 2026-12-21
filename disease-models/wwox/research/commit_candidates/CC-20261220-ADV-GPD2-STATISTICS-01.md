@@ -72,3 +72,9 @@ here is medical advice.
 **Verifier's first check.** Recompute 2/35, 4/35, 1/15 and 1/10 from the grids before reading
 anything else: ADV published a hand-rolled tail earlier this month that inverted its own conclusion,
 and these four values are the whole basis of section 1.
+
+## BATCH DISPOSITION — `BATCH_20261221_001` (2026-12-21, ACTOR_ID `orchestrator`, MANUAL, mandate IT59), append-only
+
+**Status:** NOT INTEGRATED. Not a `BATCH_COMMIT` item as written.
+
+GPD2 occurs in none of the current scientific files, so there is no record to append to, and creating a new ledger entry is a different act from the one this candidate declares (the author agreed on 2026-12-21). Sections 1 and 2 (the permutation floors, and the File 012 value beside the File 013 value already carried) belong in the working package where GPD2 lives, `drug_repurposing/flavin_recovery_20261220/`, by the ordinary route and under its owner; the routing is the author's. Sections 3 and 4 name sources nobody here has opened (a protein figure at abstract or table depth, a mammary array, a fly gene identity) and are propagated nowhere by this batch. No number of this candidate was re-derived by the integrator. Nothing above this line was rewritten.

@@ -68,3 +68,30 @@ The SLC16A7 row states the dependence on the quantification method (hippocampal 
 
 ## 8 · Governance
 No rule, gate or lease added. Removed: one transfer route (`git apply --3way`), a net figure that hid edits, a header pin that every future batch would have had to feed.
+
+## BATCH COMMIT REPORT — `BATCH_20261221_001` (2026-12-21, IT, ACTOR_ID `orchestrator`)
+
+**Why a batch at three.** `growth_anchors.py check` raised a backlog of six at the trigger of five, and the host recorded on `RP-081` that only a successor launch could clear it. Three of the six were already closed on 2026-12-19 in a shape the counter does not read (two statuses beginning «PART 2 SUPERSEDED», one «CLOSING DISPOSITION» heading); each gained an append-only closing block (commit `dbc0ba73a`). The three left were the host's of 2026-12-20. Three is under the trigger; the batch ran anyway because two of them correct a current ledger, one of them the stated basis of a therapeutic hypothesis.
+
+### Summary
+- Type: MANUAL. WM version: `WM_v8.4`, preserved (no working-model, claim, paper or literature record changed).
+- Candidates: 2 propagated, 0 superseded, 0 deferred, 1 not integrated.
+- Pre-flight LINT: WARN, 0 BLOCK. Post-propagation LINT: identical output. Receipt chain OK (4,207). `growth_anchors.py check` PASS, backlog empty.
+- Snapshot `backup/20261221_1956`; pre-batch commit `27a3ff1b2daa8d86a6e0e70cbbfa8c10e8418e44`. The ledger is outside the snapshot by design; its route was the base-qualified `git checkout`.
+
+### Files modified
+- `disease-models/wwox/research/discovery_ledger_current.md`: 2 lines added, 0 removed (`git diff --numstat`), one at the end of `DL-MECH-173`, one at the end of `DL-BIO-009`.
+- `framework/state/state_manifest_current.md` (section 4 fields and the LINT id), `framework/state/state_history.md` (scope and candidates, top of the chronicle), the three candidates (their disposition blocks).
+
+### Files unchanged
+- The four registries, `working_model_history.md`, the therapeutic hypotheses ledger, every card, packet, ranking and view file. The pathograph was regenerated and came out byte-identical.
+
+### Key changes
+1. **`DL-MECH-173`.** The Causal statement's «is lower than 10,000 random sets» read as none below; four were at or below. Dated line, the Causal statement not edited. Measured today: only a count of 4 gives an add-one tail of 0.0005 on 10,000 draws, and the source table's upper tail of 0.9996 agrees. Not measured today: the draw itself was not re-run (the earlier re-measurement is ADV-756's).
+2. **`DL-BIO-009`, consequence 2.** «the neuronal bioenergetic deficit documented in organoids and MEF» is withdrawn as a basis of `HYP-20260709-01`; the hypothesis and its recalibration stand. An independent reader (sources only, eight statements) found: the resting potential is in Repudi 2021 *Brain* Fig 7B, n = 3 against n = 4, internal solution not stated, read by the paper as delayed development; no bioenergetic quantity measured in a WWOX-deficient organoid in either organoid paper; the only organoid item touching energy metabolism is Steinberg 2021's transcript-level enrichment call (2 against 4 samples, whole organoid, its figure not held); the measured deficit of Abu-Remaileh 2014 is in mouse embryonic fibroblasts and that paper measures no neural tissue. The proposed line was narrowed in three places from those verdicts (see the candidate's disposition). Not read by the verifier: figure images, the Steinberg appendix and the Abu-Remaileh supplement.
+
+### Not integrated
+- `CC-20261220-ADV-GPD2-STATISTICS-01`: GPD2 is in no current scientific file, so there is nothing to append to; sections 1 and 2 belong in `flavin_recovery_20261220/` by the ordinary route (the host routes them), sections 3 and 4 name unopened sources. No number of it was re-derived here.
+
+### Recommended next action
+- One, and it is the host's: route sections 1 and 2 of the GPD2 candidate to the owner of the flavin package.
