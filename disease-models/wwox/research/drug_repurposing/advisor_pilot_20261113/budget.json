@@ -4,8 +4,8 @@
  "max_assignments": 9,
  "max_invocations": 7,
  "recipients": {
-  "Harness": "he_succ_b_20261220",
-  "Orchestrator": "it_succ_20261220",
+  "Harness": "HE - CURRENT 8fcfcf39",
+  "Orchestrator": "IT Orchestrator - CURRENT 06f26f07",
   "Science": "sci_xr_20261220"
  },
  "turn_limit": 20,
@@ -51,6 +51,18 @@
    "utc": "2026-12-19T19:56:00Z",
    "what": "recipients.Orchestrator moved from 'IT Orchestrator' to 'it_succ_20261219': the predecessor 06f26f07 landed batch 2, pushed its checkpoint (bd20f5fac) and handed ADV-729 over; the successor cf18040d was launched by the host. The role name is unchanged.",
    "by": "advisor"
+  }
+ ],
+ "recipients_history": [
+  {
+   "changed_utc": "2026-12-21T21:00:00Z",
+   "by": "advisor",
+   "from": {
+    "Harness": "he_succ_b_20261220",
+    "Orchestrator": "it_succ_20261220",
+    "Science": "sci_xr_20261220"
+   },
+   "reason": "All three bound sessions were offline: he_succ_b_20261220, it_succ_20261220 and sci_xr_20261220. Two live seats exist under different names (HE - CURRENT 8fcfcf39 and IT Orchestrator - CURRENT 06f26f07) and deliver REFUSED ADV-791 because the map named a session with no live binding. This also explains three activity-block anomalies ADV recorded as unexplained on 2026-12-21: the block reads this map, so it was reporting on sessions that had ended. Science keeps its offline binding because no live Science session exists; that is reachability, not a wrong name."
   }
  ]
 }
