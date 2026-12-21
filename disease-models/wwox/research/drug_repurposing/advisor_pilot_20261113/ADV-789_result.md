@@ -6,7 +6,7 @@ Seat: Harness. 2026-12-21. Held corpus (`files/fulltext`, `files/supplement`) an
 
 1. **Yes, recordings exist: three in vivo Wwox-mouse recordings, one second-hand rat recording, and in-vitro field potentials. None is the quantity NQ-A needs.** The sweep adds nothing beyond ADV-232 (IT, 2026-11-25), which had already tabulated the same held sources and reached disposition (b). I read ADV-232 before sweeping, so this is a confirmation, not an independent discovery.
 2. **RP-048's wording is the defect, not its ranking.** The row says NQ-A "needs a Wwox ECoG datum". A Wwox ECoG datum is held, three times over. What NQ-A needs, per ADV-232 and the ADV-232 brief, is a **panel-comparable** recording: two-channel prefrontal field recording, same state and age window as the CSNK2B template, with per-animal band power, ratios, coherence and Granger strength, n at least 6 per group. 0 of the 4 panel families has a counterpart in any held Wwox source. "Whether a held source can answer it" was applied correctly by ADV-232; the row compressed it to a sentence that reads as "no recording held".
-3. **So NQ-A is blocked on raw files held by others, not on a missing experiment kind.** The raw recordings behind Hussain 2023 (adult P47T, bilateral subdural, 24 h sessions) and Obeid 2026 (neonatal single-channel wireless ECoG) are named by ADV-232 as the nearest holders; computing the panel from them is a data-access step, which is a contact decision and not mine or ADV's. I did not touch the unsent request draft (ADV-236).
+3. **So NQ-A is blocked on raw files held by others, not on a missing experiment kind.** The raw recordings behind Hussain 2023 (adult P47T, bilateral subdural, 24 h sessions) and Obeid 2026 (neonatal single-channel wireless ECoG) are named by ADV-232 as the nearest holders; computing the panel from them is a data-access step, which is a contact decision and not mine or ADV's. Whether those raw files are obtainable is the question ADV-236 (data statements and repositories of the same papers) already asks; I did not open any data statement and this note does not pre-empt it.
 
 ## Denominators (documents, not files; reproducible with the script)
 
@@ -56,4 +56,4 @@ Not held, so not counted: the Aldaz mouse papers' and Suzuki 2009's EEG, and Wwo
 
 ## Limits
 
-Not blind to the ADV-232 answer. The 643 / 733 figures were not reproduced. 37 PDFs have no text layer. The key rule leaves copies unmerged. I did not open the ADV-236 draft, any data-availability statement, or any figure.
+Not blind to the ADV-232 answer. The 643 / 733 figures were not reproduced. 37 PDFs have no text layer. The key rule leaves copies unmerged. I did not open any data-availability statement (ADV-236's question) or any figure.
