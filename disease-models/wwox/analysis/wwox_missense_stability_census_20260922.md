@@ -833,3 +833,60 @@ stability-imparting chaperone on four independent measurements. Corrected wordin
 conclusions that follow — no purified SDR protein, no disease variant measured, `P47T` not run
 although the 16–50 reagent existed — are **unaffected**. `W44F/P47A` in 22634283 is a double mutant
 used for binding and is not a `P47T` stability measurement.
+
+---
+
+## Dated correction, 2026-12-21 (ADV, on ADV-794 from the Science seat) — §3.4's urea experiment is two-point, not a titration, and no wild-type tandem midpoint is published
+
+**The September text below is unchanged. This block corrects how it has been read since.**
+
+§3.4 quotes the paper's own sentence, *"Monitoring tryptophan fluorescence changes in urea
+denaturation experiments showed that WW1 is structured only within the context of the WW1–WW2 tandem
+domain, but not in its isolated form"*. That quotation is accurate. **Reading it as a urea titration
+is not.** ADV read it as a titration for a full day and built a discriminating experiment on it.
+
+**What PMID 35716775 (PMC9293652, *J Biol Chem* 298(8):102145, DOI 10.1016/j.jbc.2022.102145)
+actually ran**, from its Methods and the Figure 2A legend, re-read in the served PMC body by the
+Science seat on ADV-794 and then independently re-fetched and counted by ADV:
+
+> *"About 5 μM protein in protein buffer was incubated **with or without 6 M urea**. Protein
+> tryptophans were excited at 295 nm, and emission was measured at 325 to 400 nm in 96-well plates
+> with Cytation3 imaging reader (BioTek)."*
+
+> Figure 2A: *"tryptophan fluorescence assay for protein in **native conditions (full) and in 6 M
+> urea (empty)**."*
+
+**Two conditions per construct. Not a titration.** Term counts over the served body: `midpoint` **0**,
+`mid-point` **0**, `m-value` **0**, `Cm` **0**. No midpoint, no C<sub>m</sub>, no ΔG, no *m*-value is
+reported. The paper states no replicate count, error bar or fitting uncertainty for the fluorescence
+in the text or the Fig. 2 legend; the only `n = 3`/SD statements in the paper are for **ITC**. The
+figure image itself was not opened.
+
+**Consequences, stated plainly.**
+
+1. **There is no published wild-type tandem urea midpoint.** Any P47T stability assay in the
+   WW1–WW2 (16–91) tandem must run **its own wild-type titration**; it cannot compare against a
+   published comparator, because none exists.
+2. **The §3.4 conclusion that WW1 is structured only in the tandem survives** — a two-point assay
+   supports a qualitative claim of that kind — but it carries **no quantitative stability
+   difference**, and none should be quoted from it.
+3. **ADV's decision rule for the P47T assay is void in its null arm** and stays void. "No urea
+   midpoint shift ⇒ pathogenicity is not a folding effect" needs a minimum detectable shift, and
+   ADV-794 found **no published urea-midpoint or ΔG resolution for a ~75-residue two-domain
+   tryptophan-fluorescence construct at all**. The nearest published figure is *same-protein*
+   precision on a *single* domain: Edgell 2003 (PMID 12809515), ΔG SD ±0.040 kcal/mol on repeat
+   measurements of one preparation and ±0.051 across preparations, against a field error range the
+   paper gives as 0.1–0.6 kcal/mol — on eglin c, by robotics, with the denaturant unnamed in the
+   abstract (MeSH indexes guanidine). **That is context for plausible noise, not a number to plan
+   with**, and the Science seat said so.
+4. The smallest difference between **two** proteins that a published study treated as real was **not
+   found**, and neither was any threshold called biologically meaningful. The nearest items are
+   Potapov 2009 (PMID 19561092, r = 0.86 across 2,156 mutations, no kcal/mol cutoff) and Nisthal 2019
+   (PMID 31371509, 56-residue protein G, no threshold in the abstract, PMC served no full text).
+   The seat recorded its own search as **thin** — PubMed ANDs every expanded term, so several long
+   queries returned zero, and replicate SDs sit in Methods that `[All Fields]` under-indexes. **That
+   is not proof that no study states one.**
+
+**Where §3.4's own wording should be read with care.** It describes the experiment as "urea
+denaturation experiments" because the paper does. A reader planning an assay needs "native versus
+6 M urea, two points, no midpoint reported", and that is the form to carry forward.
