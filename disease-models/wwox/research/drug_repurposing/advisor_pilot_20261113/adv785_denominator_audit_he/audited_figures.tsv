@@ -1,0 +1,26 @@
+n	row	figure	role	source_and_depth	denominator_status	definition_status	load_bearing	checked	paste
+1	RP-016	12 of 13 drug-resistant	comparison target of the baseline stop	Oliver 2023 text + Table 3, full text held	STATED	none (T3)	Y	"13 and ""all except Patient 5"" read in held XML"	P2
+2	RP-016	97% of 62 published cases	secondary comparison	Oliver 2023 Table 3	DERIVED (percent only; 60/62 by arithmetic)	none	N	arithmetic	P2
+3	RP-016	0.25 floor = 7/28	lower end of the T3 range	PMID 42247924 abstract (via ADV-753)	NEITHER (7 labelled; 28 children, 24 with DEE; label denominator not printed)	T3	Y	ADV-753 RESULT read; 7/24 = 0.29	P1
+4	RP-016	0.714 = 10/14	usable T3 value	PMID 38045990 abstract (via ADV-753)	STATED	T3	Y	arithmetic	P1
+5	RP-016	0.778 = 7/9	usable T3 value	PMID 38958060 abstract (via ADV-753)	DERIVED (77.8% and 82% of 11 printed; 7/9 not)	T3	Y	arithmetic	P1
+6	RP-016	0.82 (82.35%) AFG2A	the only value at or above the 0.8 stop line	PMID 41933351 abstract (via ADV-753)	NEITHER (n for the label not in abstract; fits 14/17, 28/34, 42/51)	T3	Y	arithmetic only	P1
+7	RP-016	0.571 ALG13	second value below 0.6	PMID 42418860 abstract (via ADV-753)	NEITHER (n not in abstract; fits 4/7, 8/14 ...)	T3	Y	arithmetic only	P1
+8	RP-016	"""approximately one-third"" SYNGAP1 children"	below 0.6 side	PMID 41914539 abstract (via ADV-753)	NEITHER (words, no n)	T3	N	none	P1
+9	RP-016	six T3 values range 0.25 to 0.82, crossing both lines	the sentence the stop verdict is written in	row text	DERIVED from 3-8; on the pre-registered usable set (n printed) the range is 0.25-0.778 and crosses 0.6 only	T3	Y	set operation on 3-8 against PREREGISTRATION item 3	P1
+10	RP-016/RP-048	P(>=12 of 13) at baseline .5/.6/.7/.8/.9 = .0017/.013/.064/.23/.62	how far 12 of 13 sits from a baseline	IT computed, ADV reproduced	DERIVED (13 as independent draws)	n/a	Y	re-derived exactly; no ascertainment model	P2
+11	RP-016	about 47 per arm at assumed 0.40 vs 0.15	why the class contrast is called untestable	programme sizing	"ASSUMED (inputs are not from a source, row says ""assumed"")"	n/a	Y	re-derived 46.2	-
+12	RP-048/016	26 of 35 sources have no term (74%)	"""too thin to tabulate"""	ADV-689 census	DERIVED	n/a	N	26/35 = 0.743; set not re-derived	-
+13	RP-049	"33/33 not walking, 33/33 not speaking; ""no range"""	floor: milestone endpoints cannot show change	Piard 2019 S4 via ADV-413 table (full text/xlsx held)	STATED, but for the WOREE stratum only	n/a	Y	ADV-413 table: same S4 prints SCAR12 0/4 and 1/4; Oliver 11/13 nonverbal, 2 single word	P3
+14	RP-049	n = 2/7/4 missense/null/mixed (13)	how thin the missense column is	per-patient tables via ADV-413	DERIVED; Oliver Table 3 prints 50/33/17 which are not whole fractions of 13 (6.5, 4.3, 2.2), they fit 12 (6/4/2)	n/a	Y	held Table 3 read; per-patient count not re-counted	P4
+15	RP-049	0 of 30 cells; 12 + 15 + 3	why class-resolved outcomes cannot be tabulated	ADV-413 RESULT	DERIVED	n/a	Y	12+15+3 = 30; cells not re-audited	-
+16	RP-064	survivor shares 6/18, 1/9, 12/37, 13/46; ratio 0.85 vs 2.0; 28 of 45 N censored; 102 families, 64 known	NOT SUPPORTED verdict	ADV-620 RESULT	DERIVED (flag rule fixed before tabulation; denominators are a construct, labelled)	construct	Y	arithmetic; 28/45 and 64 known matched to ADV-620 lines 72 and rows	-
+17	RP-064	pre-fixed bar 5 of 9 flips; floor 9/56	decision bar	ADV-622	DERIVED; bar unreachable by construction (ADV corrected it)	construct	Y	9/56 not re-derived	-
+18	RP-064/RP-017	42 LoF/LoF families as denominator; 13/42, 11/42 shares	reopen rule (>=20 families, >=15%, >=6)	ADV-616	DERIVED (table in repo, 42 rows; set B hand-counted +-2)	construct	Y	row count 42 confirmed	-
+19	RP-045	about 15 positives, SE 0.07, gap under 0.15 not visible	"""expected result a tie"""	programme power note	DERIVED/ASSUMED (0.15 is a planning value)	n/a	Y	SE re-derived 0.076-0.078; 15 not re-derived	P5
+20	RP-059	51 baseline events at 2.29/min (22 min) or 0.84/min (61 min)	slice sizing	Breton 2021 via INV-05 audit	STATED twice, not reconciled by the source (2.29 = 60/26.2 s, a median-interval conversion)	n/a	Y	22.3 and 60.7 min re-derived; 51 not re-derived	P6
+21	RP-080	132 genes padj<1e-6; 46 OL; 45 fall	basis of the compound rows	File013 extract in job tmp 855f793c	DERIVED; grouping cited by no tracked path	n/a	Y	"132/46/45 re-derived; ""46 of 46 in File012"" not"	P7
+22	RP-037	below 50 percent of WT	resume trigger	row text	n/a (magnitude, no denominator)	n/a	Y	none	-
+23	RP-012	+8 percent at PWK 7; 0 of 10 transcripts	pre-registered call	row text	NOT_RECHECKED	n/a	Y	none	-
+24	RP-015	26 calibrators (24 COL4A5); 11 below 0.2; 6 aberrant	why P1 stays unmeasured	ADV-368	NOT_RECHECKED (composition stated in row)	n/a	Y	none	-
+25	RP-063	rule needed 3; 1 to 2 groups	underpowered call	ADV-610	DERIVED (a rule parameter, not a rate)	n/a	N	none	-
