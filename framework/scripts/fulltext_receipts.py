@@ -1646,6 +1646,8 @@ def require_work_manifest(
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"cannot read work manifest for source binding: {exc}")
         else:
+            for line in figure_coverage_lines(work):
+                print(f"  {line}", file=sys.stderr)
             source = str(receipt.get("source_locator") or "")
             digest = str(receipt.get("source_fingerprint") or "")
             declared = {
@@ -1671,6 +1673,40 @@ LEDGER_STAMPED_GENERATORS = (
     "disease-models/{disease}/research/drug_repurposing/ranking_it8_p9_20261029/ranking_it8.py",
 )
 STAMP_CHECK_TIMEOUT = 120.0
+
+
+def figure_coverage(work: dict) -> tuple[int, int, list[str]]:
+    """(figure artifacts fingerprinted, those a locator entry names, the paths of the rest) for one work manifest.
+
+    ADV-799, 2026-12-21: a receipt's prose said "24 of 24 panels inspected" while four of the nine fingerprinted
+    figures were named by no locator, and the decisive panel sat in one of the five. Panels are not enumerated
+    anywhere in the schema, so a panel count has no denominator in the record and nothing can verify it; the
+    figure artifact IS enumerated, so this much is derivable without judging whether anyone looked at a picture.
+    """
+    figures = [str(item.get("path")) for item in (work.get("source_artifacts") or [])
+               if isinstance(item, dict) and item.get("kind") == "figure"]
+    entries = (work.get("verbatim_locators") or {}).get("entries") or []
+    named = {str(entry.get("artifact")) for entry in entries if isinstance(entry, dict)}
+    unnamed = [path for path in figures if path not in named]
+    return len(figures), len(figures) - len(unnamed), unnamed
+
+
+def figure_coverage_lines(work: dict) -> list[str]:
+    """What the record prints beside any prose claim of coverage: the derived figure count, never a refusal.
+
+    A fingerprinted figure that no locator names is not an error — it may bear on nothing — so this reports and
+    does not refuse. What it removes is the silence: the number that IS derivable is printed every time, next to
+    the declaration that is not. A manifest with no figure artifact says nothing.
+    """
+    declared, named, unnamed = figure_coverage(work)
+    if not declared:
+        return []
+    lines = [f"[FIGURE COVERAGE, derived] {named} of {declared} fingerprinted figure artifact(s) are named by a "
+             "locator entry. Panels are not enumerated by this schema: a panel count in prose is a declaration "
+             "and nothing here verifies it."]
+    if unnamed:
+        lines.append("[FIGURE COVERAGE, derived] named by no locator: " + ", ".join(Path(p).name for p in unnamed))
+    return lines
 
 
 def stale_stamped_surfaces(root: Path, disease: str, *, generators: Optional[dict] = None,

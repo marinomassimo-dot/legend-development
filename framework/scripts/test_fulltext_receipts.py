@@ -1720,6 +1720,42 @@ class TheCommandLineIsWhatActorsRun(unittest.TestCase):
         self.assertEqual(0, result.returncode, result.stderr)
         self.assertRegex(result.stdout, r"OK: \d+ chained receipt\(s\), tail anchored")
 
+class ARecordPrintsTheFigureCoverageItCanDerive(unittest.TestCase):
+    """ADV-799, 2026-12-21: a receipt's prose claimed every panel inspected while five of the nine fingerprinted
+    figures were named by no locator, and the decisive panel sat in one of the five. The count that is derivable is
+    the figure artifact, not the panel; it is reported, never refused, because a figure may bear on nothing."""
+
+    WORK = {
+        "source_artifacts": [
+            {"path": "files/fulltext/a.html", "kind": "article_text"},
+            {"path": "files/figures/P/f1.jpg", "kind": "figure"},
+            {"path": "files/figures/P/f2.jpg", "kind": "figure"},
+            {"path": "files/figures/P/f3.jpg", "kind": "figure"},
+        ],
+        "verbatim_locators": {"entries": [
+            {"surface": "body", "artifact": "files/fulltext/a.html"},
+            {"surface": "figure", "artifact": "files/figures/P/f2.jpg"},
+        ]},
+    }
+
+    def test_the_derived_count_names_the_figures_no_locator_reaches(self) -> None:
+        self.assertEqual(receipts.figure_coverage(self.WORK),
+                         (3, 1, ["files/figures/P/f1.jpg", "files/figures/P/f3.jpg"]))
+        lines = receipts.figure_coverage_lines(self.WORK)
+        self.assertIn("1 of 3 fingerprinted figure artifact(s)", lines[0])
+        self.assertIn("a panel count in prose is a declaration", lines[0])
+        self.assertIn("f1.jpg, f3.jpg", lines[1])
+        self.assertNotIn("f2.jpg", lines[1])              # the one a locator names is not reported as a gap
+
+    def test_full_coverage_and_no_figures_say_the_minimum(self) -> None:
+        whole = {"source_artifacts": self.WORK["source_artifacts"],
+                 "verbatim_locators": {"entries": [{"artifact": item["path"]} for item in self.WORK["source_artifacts"]]}}
+        self.assertEqual(receipts.figure_coverage(whole), (3, 3, []))
+        self.assertEqual(len(receipts.figure_coverage_lines(whole)), 1)     # the count, and no gap line
+        self.assertEqual(receipts.figure_coverage_lines({"source_artifacts": [{"path": "a", "kind": "article_text"}]}), [])
+        self.assertEqual(receipts.figure_coverage_lines({}), [])            # a manifest without the fields says nothing
+
+
 class ARecordSaysWhichStampedSurfaceItStaled(unittest.TestCase):
     """HE63: release run #817 was red because `record` left ranking.json one receipt behind, and nothing said so.
 
