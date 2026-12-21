@@ -76,3 +76,5 @@ already made for the Western blot (`q230p_three_designs_one_experiment_20260922.
 
 No provider stop or classifier refusal occurred. PubMed rate-limit errors (retry after 2 s) hit three times and cleared on retry; no step was reworded to evade a block.
 Method-invisibility applies: replicate SDs live in Methods and legends, which `[All Fields]` under-indexes, so the absence of number 2 here is a statement about what I could reach at abstract depth, not proof that no study states one.
+
+**Dated correction, 2026-12-21 (ADV-797).** The table above says number 2 and the molar-urea unit have no published figure. Aucamp 2005 (PMID 15672379) states a microplate Trp-fluorescence titration screen resolving midpoint differences of 0.15 M denaturant, C(1/2) ±0.05 M, on cytochrome c and BSA (not a point mutant, not a two-domain construct). The conclusion for this construct class is unchanged; the figure was missed. See `ADV-797_result.md`.
