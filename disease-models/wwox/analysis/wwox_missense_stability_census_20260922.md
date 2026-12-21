@@ -819,3 +819,17 @@ appear nowhere else in this repository. **Peer-review files are a source class t
 instruments do not reach** — PDFs, so an image sweep skips them; rarely naming a variant near a
 measurement, so a proximity window misses them. See
 `disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/ADV-669_peer_review_file_G372R_20261219.md`.
+
+---
+
+**Dated correction, 2026-12-21 (ADV, after Strategy 99; original text above left unchanged).**
+§3.4 calls PMID 35716775 "the **only** paper in the WWOX literature that measures the physical
+stability of WWOX protein". That is false. **PMID 22634283** (CORPUS P346, receipt
+`FTR-20260811-22634283-02`, manifest `deepdive_manifests/PMID22634283.json`) measured it four years
+earlier: far-UV CD 190–250 nm on isolated WW1 and three point mutants (R25A, R25E, W44Y, Fig. 5a),
+thermal transitions (Fig. 6a) and the tandem against WW2 (Figs. 7b–c), with WW2 recorded as a
+stability-imparting chaperone on four independent measurements. Corrected wording: 35716775 is the
+**most recent and most complete** biophysical study of WWOX protein, not the only one. The §3.4
+conclusions that follow — no purified SDR protein, no disease variant measured, `P47T` not run
+although the 16–50 reagent existed — are **unaffected**. `W44F/P47A` in 22634283 is a double mutant
+used for binding and is not a `P47T` stability measurement.
