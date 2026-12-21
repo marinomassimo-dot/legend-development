@@ -1,0 +1,15 @@
+{
+ "files": {
+  "all_files": 5221,
+  "text_files": 2804,
+  "no_text": 67,
+  "duplicate_text": 206
+ },
+ "distinct_docs": 1388,
+ "rec_docs": 391,
+ "wwox_docs": 424,
+ "both_ww>=1": 99,
+ "both_ww>=5": 81,
+ "both_ww>=15": 64,
+ "candidate_docs(ww>=5 + recording sentence)": 37
+}
