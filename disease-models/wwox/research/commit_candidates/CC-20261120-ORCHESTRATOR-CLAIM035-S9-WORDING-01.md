@@ -62,3 +62,7 @@ Part 1 was propagated earlier (see the dispositions above). Part 2 is class MAJO
 **Status:** PART 2 SUPERSEDED by `CC-20261219-IT-S9-CLAIM035-CORRECTION-01`, propagated in this batch (MAJOR, `WM_v8.0`)
 
 Part 2 (G1 Title, G4 Summary, G6 Clinical meaning) was drafted on 2026-11-20 and never applied. The text was redrafted and blind-verified in ADV-723, classified MAJOR by ADV, and applied in this batch, so this Part 2 is not left to be applied twice. Nothing above this line was rewritten.
+
+## BATCH DISPOSITION — closing record in the form the anchor counter reads (2026-12-21, ACTOR_ID `orchestrator`, no batch), append-only
+
+**Status:** CLOSED. Part 1 was propagated in `BATCH_20261120_001`. Part 2 was superseded by `CC-20261219-IT-S9-CLAIM035-CORRECTION-01`, propagated in `BATCH_20261219_006` (see the disposition above, whose status began with «PART 2»). Nothing of this candidate is left to apply. This block propagates nothing and rewrites nothing above it. It restates a closure that was already recorded, because `growth_anchors.py` reads only the last `## BATCH DISPOSITION` heading and a status that begins with a closing word, and the earlier record did not have that shape, so the candidate was still counted as open on 2026-12-21.
