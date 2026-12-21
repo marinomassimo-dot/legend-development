@@ -1,0 +1,6 @@
+library	mt_share_of_TPM	log2_s_primary	s_primary	log2_s_without_mt	log2_s_all_positive	log2_s_trimmed_middle50	published_log2_vs_TPM
+S_Ctrl_1	0.1346	0.289	1.2220	0.290	0.314	0.293	-0.305
+S_Ctrl_2	0.1484	0.202	1.1500	0.202	0.191	0.203	-0.216
+S_KO_1	0.2541	-0.179	0.8836	-0.179	-0.258	-0.181	0.267
+S_KO_2	0.3301	-0.471	0.7216	-0.472	-0.397	-0.471	0.415
+S_KO_3	0.1580	0.158	1.1161	0.159	0.151	0.156	-0.160

@@ -1,0 +1,362 @@
+{
+ "Klf10": {
+  "exc": {
+   "ctrl_CPM": 11.7,
+   "ko_CPM": 10.3,
+   "UMI_ctrl": 145,
+   "UMI_ko": 107
+  },
+  "inh": {
+   "ctrl_CPM": 1.2,
+   "ko_CPM": 8.0,
+   "UMI_ctrl": 2,
+   "UMI_ko": 15
+  },
+  "astro": {
+   "ctrl_CPM": 8.2,
+   "ko_CPM": 10.5,
+   "UMI_ctrl": 12,
+   "UMI_ko": 18
+  },
+  "microglia": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 13.8,
+   "UMI_ctrl": 0,
+   "UMI_ko": 4
+  },
+  "OPC": {
+   "ctrl_CPM": 8.8,
+   "ko_CPM": 11.8,
+   "UMI_ctrl": 8,
+   "UMI_ko": 15
+  },
+  "COP": {
+   "ctrl_CPM": 4.8,
+   "ko_CPM": 10.3,
+   "UMI_ctrl": 1,
+   "UMI_ko": 2
+  },
+  "NFOL": {
+   "ctrl_CPM": 7.0,
+   "ko_CPM": 5.7,
+   "UMI_ctrl": 3,
+   "UMI_ko": 2
+  },
+  "MFOL": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 4.5,
+   "UMI_ctrl": 0,
+   "UMI_ko": 1
+  },
+  "MOL": {
+   "ctrl_CPM": 7.6,
+   "ko_CPM": 6.3,
+   "UMI_ctrl": 3,
+   "UMI_ko": 2
+  },
+  "ALL_assigned": {
+   "ctrl_CPM": 9.4,
+   "ko_CPM": 10.0
+  }
+ },
+ "Gm29013": {
+  "exc": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 0,
+   "UMI_ko": 0
+  },
+  "inh": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 0,
+   "UMI_ko": 0
+  },
+  "astro": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 0,
+   "UMI_ko": 0
+  },
+  "microglia": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 0,
+   "UMI_ko": 0
+  },
+  "OPC": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 0,
+   "UMI_ko": 0
+  },
+  "COP": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 0,
+   "UMI_ko": 0
+  },
+  "NFOL": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 0,
+   "UMI_ko": 0
+  },
+  "MFOL": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 0,
+   "UMI_ko": 0
+  },
+  "MOL": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 0,
+   "UMI_ko": 0
+  },
+  "ALL_assigned": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 0.0
+  }
+ },
+ "Fos": {
+  "exc": {
+   "ctrl_CPM": 2.7,
+   "ko_CPM": 0.7,
+   "UMI_ctrl": 33,
+   "UMI_ko": 7
+  },
+  "inh": {
+   "ctrl_CPM": 4.2,
+   "ko_CPM": 2.7,
+   "UMI_ctrl": 7,
+   "UMI_ko": 5
+  },
+  "astro": {
+   "ctrl_CPM": 2.1,
+   "ko_CPM": 2.3,
+   "UMI_ctrl": 3,
+   "UMI_ko": 4
+  },
+  "microglia": {
+   "ctrl_CPM": 7.0,
+   "ko_CPM": 6.9,
+   "UMI_ctrl": 2,
+   "UMI_ko": 2
+  },
+  "OPC": {
+   "ctrl_CPM": 2.2,
+   "ko_CPM": 3.2,
+   "UMI_ctrl": 2,
+   "UMI_ko": 4
+  },
+  "COP": {
+   "ctrl_CPM": 4.8,
+   "ko_CPM": 5.1,
+   "UMI_ctrl": 1,
+   "UMI_ko": 1
+  },
+  "NFOL": {
+   "ctrl_CPM": 4.7,
+   "ko_CPM": 2.9,
+   "UMI_ctrl": 2,
+   "UMI_ko": 1
+  },
+  "MFOL": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 4.5,
+   "UMI_ctrl": 0,
+   "UMI_ko": 1
+  },
+  "MOL": {
+   "ctrl_CPM": 5.1,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 2,
+   "UMI_ko": 0
+  },
+  "ALL_assigned": {
+   "ctrl_CPM": 2.8,
+   "ko_CPM": 1.5
+  }
+ },
+ "Jun": {
+  "exc": {
+   "ctrl_CPM": 22.4,
+   "ko_CPM": 13.2,
+   "UMI_ctrl": 277,
+   "UMI_ko": 137
+  },
+  "inh": {
+   "ctrl_CPM": 12.1,
+   "ko_CPM": 5.9,
+   "UMI_ctrl": 20,
+   "UMI_ko": 11
+  },
+  "astro": {
+   "ctrl_CPM": 38.3,
+   "ko_CPM": 22.1,
+   "UMI_ctrl": 56,
+   "UMI_ko": 38
+  },
+  "microglia": {
+   "ctrl_CPM": 38.3,
+   "ko_CPM": 27.6,
+   "UMI_ctrl": 11,
+   "UMI_ko": 8
+  },
+  "OPC": {
+   "ctrl_CPM": 28.6,
+   "ko_CPM": 15.8,
+   "UMI_ctrl": 26,
+   "UMI_ko": 20
+  },
+  "COP": {
+   "ctrl_CPM": 47.5,
+   "ko_CPM": 25.7,
+   "UMI_ctrl": 10,
+   "UMI_ko": 5
+  },
+  "NFOL": {
+   "ctrl_CPM": 42.0,
+   "ko_CPM": 54.6,
+   "UMI_ctrl": 18,
+   "UMI_ko": 19
+  },
+  "MFOL": {
+   "ctrl_CPM": 34.9,
+   "ko_CPM": 40.2,
+   "UMI_ctrl": 25,
+   "UMI_ko": 9
+  },
+  "MOL": {
+   "ctrl_CPM": 32.8,
+   "ko_CPM": 34.9,
+   "UMI_ctrl": 13,
+   "UMI_ko": 11
+  },
+  "ALL_assigned": {
+   "ctrl_CPM": 24.7,
+   "ko_CPM": 15.6
+  }
+ },
+ "Egr1": {
+  "exc": {
+   "ctrl_CPM": 11.6,
+   "ko_CPM": 4.8,
+   "UMI_ctrl": 144,
+   "UMI_ko": 50
+  },
+  "inh": {
+   "ctrl_CPM": 7.3,
+   "ko_CPM": 3.7,
+   "UMI_ctrl": 12,
+   "UMI_ko": 7
+  },
+  "astro": {
+   "ctrl_CPM": 8.2,
+   "ko_CPM": 9.9,
+   "UMI_ctrl": 12,
+   "UMI_ko": 17
+  },
+  "microglia": {
+   "ctrl_CPM": 10.4,
+   "ko_CPM": 34.5,
+   "UMI_ctrl": 3,
+   "UMI_ko": 10
+  },
+  "OPC": {
+   "ctrl_CPM": 6.6,
+   "ko_CPM": 11.0,
+   "UMI_ctrl": 6,
+   "UMI_ko": 14
+  },
+  "COP": {
+   "ctrl_CPM": 0.0,
+   "ko_CPM": 10.3,
+   "UMI_ctrl": 0,
+   "UMI_ko": 2
+  },
+  "NFOL": {
+   "ctrl_CPM": 4.7,
+   "ko_CPM": 14.4,
+   "UMI_ctrl": 2,
+   "UMI_ko": 5
+  },
+  "MFOL": {
+   "ctrl_CPM": 8.4,
+   "ko_CPM": 0.0,
+   "UMI_ctrl": 6,
+   "UMI_ko": 0
+  },
+  "MOL": {
+   "ctrl_CPM": 7.6,
+   "ko_CPM": 9.5,
+   "UMI_ctrl": 3,
+   "UMI_ko": 3
+  },
+  "ALL_assigned": {
+   "ctrl_CPM": 10.2,
+   "ko_CPM": 6.5
+  }
+ },
+ "Actb": {
+  "exc": {
+   "ctrl_CPM": 158.5,
+   "ko_CPM": 172.4,
+   "UMI_ctrl": 1962,
+   "UMI_ko": 1784
+  },
+  "inh": {
+   "ctrl_CPM": 150.1,
+   "ko_CPM": 210.6,
+   "UMI_ctrl": 248,
+   "UMI_ko": 395
+  },
+  "astro": {
+   "ctrl_CPM": 307.9,
+   "ko_CPM": 379.5,
+   "UMI_ctrl": 450,
+   "UMI_ko": 653
+  },
+  "microglia": {
+   "ctrl_CPM": 522.0,
+   "ko_CPM": 735.5,
+   "UMI_ctrl": 150,
+   "UMI_ko": 213
+  },
+  "OPC": {
+   "ctrl_CPM": 181.3,
+   "ko_CPM": 350.3,
+   "UMI_ctrl": 165,
+   "UMI_ko": 444
+  },
+  "COP": {
+   "ctrl_CPM": 313.8,
+   "ko_CPM": 452.2,
+   "UMI_ctrl": 66,
+   "UMI_ko": 88
+  },
+  "NFOL": {
+   "ctrl_CPM": 371.3,
+   "ko_CPM": 652.1,
+   "UMI_ctrl": 159,
+   "UMI_ko": 227
+  },
+  "MFOL": {
+   "ctrl_CPM": 303.0,
+   "ko_CPM": 429.3,
+   "UMI_ctrl": 217,
+   "UMI_ko": 96
+  },
+  "MOL": {
+   "ctrl_CPM": 459.9,
+   "ko_CPM": 640.9,
+   "UMI_ctrl": 182,
+   "UMI_ko": 202
+  },
+  "ALL_assigned": {
+   "ctrl_CPM": 195.2,
+   "ko_CPM": 247.4
+  }
+ }
+}
