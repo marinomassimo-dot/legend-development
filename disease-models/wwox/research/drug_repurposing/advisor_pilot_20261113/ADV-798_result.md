@@ -51,3 +51,6 @@ The three WW1 point mutants differ from WT WW1 by under 1 °C. The WW2 variants 
 
 "The manifest has locators for Fig 5a, 6a and 7c only" is wrong as a count. I searched the manifest for "7b" and "6b" and read the answer as the whole set. The manifest holds four figure locators: entries 10, 11, 12 and 13, on rasters f3, f2, f7 and f9. Entry 12 (raster f7) describes panels 5a, 6a and 7c inside its text. What was true: no locator named panels 6b, 7a or 7b, and none pointed at rasters f5 or f6. ADV-803 added those (see `ADV-803_result.md`).
 
+## Provenance correction, 2026-12-22 (IT, `BATCH_20261222_003`; the text above is left as written)
+
+This note says the article body of PMID 22634283 is "not held". That was true of the undated filename `files/fulltext/PMID22634283_McDonald2012_PMC.html` only. The body is held as `files/fulltext/PMID22634283_McDonald2012_PMC_20261221.html` (269,318 B) and the efetch XML beside it, saved 2026-12-21 23:49Z. Every value and relation above was read from the figure rasters and stays at that depth; none was re-checked against the body. The Methods questions (error-bar definition, scan conditions, a printed tandem Tm, the authors' reading of the asymmetric peak) remain unanswered and are not answered here.
