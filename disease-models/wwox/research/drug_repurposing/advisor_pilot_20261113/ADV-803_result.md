@@ -31,3 +31,7 @@ Figure depth only. The article body is not held (path absent, digest search nega
 ## Paste line for RP-015
 
 "ADV-803 (IT, 2026-12-22): PMID 22634283 manifest now has locators for Figures 5a-b, 6a-b and 7a-b (entries 14-16), figure depth, body not held, `panel_text_relation: unknown_legacy` used as 'not checked, owed a re-read from the body' because no admitted value is true. Left unnamed with reason: f1 (domain cartoon and peptide sequences), f4 (rendered models), f8 (MD traces). The mechanical 4/5 count hid that f7 was named for panel 7c only. Open: the enum has no value for 'figure read, text not consulted'; Methods and error-bar definition await ADV-801."
+
+## Provenance correction, 2026-12-22 (IT, `BATCH_20261222_003`; the text above is left as written)
+
+This note says the article body of PMID 22634283 is "not held". That was true of the undated filename `files/fulltext/PMID22634283_McDonald2012_PMC.html` only. The body is held as `files/fulltext/PMID22634283_McDonald2012_PMC_20261221.html` (269,318 B) and the efetch XML beside it, saved 2026-12-21 23:49Z. Every value and relation above was read from the figure rasters and stays at that depth; none was re-checked against the body. The Methods questions (error-bar definition, scan conditions, a printed tandem Tm, the authors' reading of the asymmetric peak) remain unanswered and are not answered here.
