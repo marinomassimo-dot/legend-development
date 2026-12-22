@@ -112,6 +112,21 @@ Ledger: `disease-models/wwox/registries/fulltext_read_receipts.jsonl`. Queue: `d
 
 Cap: ledger and status lines only; I opened none of the papers and did not check the eight open references in FT-175/176.
 
+## CLAIM 037 follow-up: Mallaret 2014 read (ADV redirect, 2026-12-22)
+
+Read: `files/fulltext/PMID24369382_Mallaret2014_PMCreader.html`, tags stripped, U+2010/U+2013 folded (47,018 characters; whole text searched, the mouse section ("Conditional knock-out mouse model") read in full). Not a receipted complete read; no receipt written, no ledger edit.
+
+**What the paper reports for the mouse:** spontaneous seizures from about 2 weeks; at day 16, 3 of 8 knock-out mice had audiogenic tonic-clonic seizures (11-14 kHz tone, 5-10 min); at day 20 all 4 survivors seized at 14 kHz; "Other stimuli such as animal handling also induced seizures on some occasions"; balance disturbance, no pathological clasping; death before 4 weeks; no wild-type seizures at either frequency (n = 8). The mouse is described as the Ludes-Meyers 2009 model (the Aldaz allele).
+**Checked against CLAIM 037's Title:** "behavioural, unscored, no EEG, one laboratory, wild-type comparator 0/8; handling also provoked seizures" matches the text of the paper on each point. The Title is right.
+**What it does not report:** any brain histology or imaging of the mouse. Case-sensitive counts over the whole text: hippocamp 0, amygdal 0, histolog 0, neuropatholog 0, Nissl 0, gliosis 0, neuronal loss 0. "vacuol" occurs once, in the introduction, about a **patient's muscle biopsy** (sarco-tubular system), not brain.
+
+**Consequence for the 037 tension.**
+1. The universal "the murine literature lacks [a structural substrate]" **holds for this paper**: the one mouse paper that documents the seizures gives none. It is **not established for the murine literature as a whole**: I did not search the other mouse papers, and CLAIM 003 (Repudi 2021, PMID 33914858) records a structural brain phenotype (hypomyelination) in conditional Wwox mice, which is not seizure-linked but is a structural brain finding. So the head sentence is true only if "substrate" means a lesion tied to seizures, which the head does not say.
+2. ADV's reading was that asset and limit cannot both be right. I read it more narrowly: both can be true of the same observation (the rat has a structural correlate the mouse paper lacks; the correlate has no counterpart in human epilepsy). What is wrong in CL:786 is that it uses the first fact as a reason to call the model a candidate, without the second. The candidate text in the Item 3 section above puts the transfer limit in the same sentence; I keep it. One small edit to it for accuracy: replace "the structural substrate that the murine literature lacks" in the old text by the dated fact, e.g. "(the mouse report, PMID 24369382, gives no brain histology)".
+
+**Revised candidate for CL:786, replacing the one above:**
+`**Clinical meaning:** No pharmacological implication. The model is a candidate for **paediatric epilepsy** by timing of onset (16-63 postnatal days). Its anatomical correlate (extracellular vacuoles in CA1 and amygdala) has no counterpart in human epilepsy or in other animal models, which limits the transfer (see Evidence boundary); the mouse report of the same seizures (PMID 24369382) gives no brain histology. **This is not medical advice.**`
+
 ## Paste line for RP-015
 
 `SCI-C (2026-12-22): ADV-823 head rewrites read against the registry. CL:697 (CLAIM 033) stands, but write "non-measurement, not a refutation" for (6), not "does not replicate". CL:316-323 (CLAIM 014) stands and is wider: one collaboration, one deposit, prenatal part rests on one fetus (PMID 32581702). CL:74/75 (CLAIM 003) does NOT stand as a defect: the registry kept Status twice in CL:84 after writing the inference sentence. CL:761/773 already applied. New: PAPER 057 line 6887 says FRT-flanked neo; held Ludes-Meyers text has no FRT.`
