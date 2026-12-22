@@ -1,118 +1,127 @@
 {
-  "activated_utc": "2026-11-13T18:22:36Z",
-  "expires_utc": "2026-11-14T18:22:36Z",
-  "max_assignments": 9,
-  "max_invocations": 7,
-  "recipients": {
+ "activated_utc": "2026-11-13T18:22:36Z",
+ "expires_utc": "2026-11-14T18:22:36Z",
+ "max_assignments": 9,
+ "max_invocations": 7,
+ "recipients": {
+  "Harness": "he_succ_c_20261222",
+  "Orchestrator": "it_succ_60_20261222",
+  "Science": "sci_succ_c_20261222"
+ },
+ "turn_limit": 20,
+ "amendments": [
+  {
+   "utc": "2026-11-13T23:33:00Z",
+   "source": "operator instruction to the ADV session (bounded night mission), recorded in the Operator roadmap section of roadmap_current.md",
+   "max_invocations": 5,
+   "max_assignments": 6,
+   "turn_limit": 20,
+   "used_before_amendment": {
+    "invocations": 2,
+    "assignments_drafted": 3
+   },
+   "autonomy_window_utc": [
+    "2026-11-13T23:33:00Z",
+    "2026-11-14T09:33:00Z"
+   ],
+   "expires_utc_unchanged": "2026-11-14T18:22:36Z",
+   "no_external_spend": true,
+   "note": "Totals include everything already used and any failed attempt. No new campaign, no activate, no counter reset, no renewal of the original expiry. The 3/3 evidence of the first period is historical. The ten-hour window is procedural; the code enforces only the totals and the expiry."
+  },
+  {
+   "utc": "2026-11-14T07:58:00Z",
+   "source": "operator instruction to the ADV session (generative capacity follow-through), recorded in the Operator roadmap section of roadmap_current.md",
+   "max_invocations": 7,
+   "max_assignments": 9,
+   "turn_limit": 20,
+   "used_before_amendment": {
+    "invocations": 5,
+    "assignments_drafted": 6
+   },
+   "expires_utc_unchanged": "2026-11-14T18:22:36Z",
+   "no_external_spend": true,
+   "note": "Totals include everything already used. No new campaign, no activate, no counter reset, no renewal of the original expiry; turn limit per invocation unchanged, no automatic escalation of effort. Of the nine assignments, two are given by the operator directly to HE and IT (not Advisor drafts, so they do not appear in assignments.jsonl and are not counted by the code); the technical counter counts only drafts produced by the Advisor, so the code now allows up to three more drafts while the operator authorises at most ONE further Advisor draft (six drafted so far, seven at most). The residual is respected procedurally; nothing was added to make operator-given assignments look like Advisor proposals."
+  },
+  {
+   "utc": "2026-12-19T19:31:00Z",
+   "what": "recipients.Harness moved from 'HE' to 'he_succ_20261219': the predecessor window 8fcfcf39 stood down with its checkpoint landed (660ab3646) and the successor f89391fa was launched by the host. The map follows the live seat; the role name is unchanged.",
+   "by": "advisor"
+  },
+  {
+   "utc": "2026-12-19T19:56:00Z",
+   "what": "recipients.Orchestrator moved from 'IT Orchestrator' to 'it_succ_20261219': the predecessor 06f26f07 landed batch 2, pushed its checkpoint (bd20f5fac) and handed ADV-729 over; the successor cf18040d was launched by the host. The role name is unchanged.",
+   "by": "advisor"
+  }
+ ],
+ "recipients_history": [
+  {
+   "changed_utc": "2026-12-21T21:00:00Z",
+   "by": "advisor",
+   "from": {
+    "Harness": "he_succ_b_20261220",
+    "Orchestrator": "it_succ_20261220",
+    "Science": "sci_xr_20261220"
+   },
+   "reason": "All three bound sessions were offline: he_succ_b_20261220, it_succ_20261220 and sci_xr_20261220. Two live seats exist under different names (HE - CURRENT 8fcfcf39 and IT Orchestrator - CURRENT 06f26f07) and deliver REFUSED ADV-791 because the map named a session with no live binding. This also explains three activity-block anomalies ADV recorded as unexplained on 2026-12-21: the block reads this map, so it was reporting on sessions that had ended. Science keeps its offline binding because no live Science session exists; that is reachability, not a wrong name."
+  },
+  {
+   "changed_utc": "2026-12-21T21:55:00Z",
+   "by": "advisor",
+   "from": {
+    "Harness": "HE - CURRENT 8fcfcf39",
+    "Orchestrator": "IT Orchestrator - CURRENT 06f26f07",
+    "Science": "sci_xr_20261220"
+   },
+   "reason": "Second lag of this map in one evening, and this one was on a handover ADV made itself. IT Orchestrator - CURRENT 06f26f07 stood down at ~301k after landing its checkpoint at 3d18e454c; the ADV host launched its successor it_succ_20261221 (session fa1e1c97) from the root with git worktree add --detach plus claude --bg. deliver REFUSED ADV-792 because the map still named the predecessor. OBSERVATION WORTH A FIX SOMEDAY, NOT FIXED HERE: the launch does not rebind the map, so every handover leaves the record pointing at a seat that has gone, and the tick's roles field - the one that reports per-seat state - goes with it. That is the same mechanism behind the three activity-block anomalies ADV recorded as unexplained earlier today. It belongs to the Harness seat, not to a hand edit each time."
+  },
+  {
+   "changed_utc": "2026-12-21T22:5xZ",
+   "by": "advisor",
+   "from": {
+    "Harness": "HE - CURRENT 8fcfcf39",
+    "Orchestrator": "it_succ_20261221",
+    "Science": "sci_xr_20261220"
+   },
+   "reason": "Science had been UNRESOLVED all evening (bound to sci_xr_20261220, offline on Remote Control). The ADV host launched sci_sens_20261221 (session f1507b6e) from the root for ADV-794. Third rebind of this map today, all three because a launch or a stand-down does not touch it."
+  },
+  {
+   "changed_utc": "2026-12-21T23:57:01Z",
+   "by": "ADV host a5e6f2ad",
+   "role": "Science",
+   "from": "sci_sens_20261221",
+   "to": "sci_dsc_20261222",
+   "reason": "Fourth rebind in one evening. The previous Science window stood down with short context; ADV launched sci_dsc_20261222 (session b8c09aec) for ADV-801 and the map still named the retired window, so deliver REFUSED a real send. Exactly the defect ADV-796 judged: a launch does not touch the map, and HE ruled that it should not - the hand edit plus this row IS the audit trail."
+  },
+  {
+   "changed_utc": "2026-12-22T02:08:28Z",
+   "by": "ADV host a5e6f2ad",
+   "role": "Harness",
+   "from": "HE - CURRENT 8fcfcf39",
+   "to": "he_succ_c_20261222",
+   "reason": "Fifth rebind, REDONE: the predecessor reached 293,965 tokens and confirmed a stopping point with nothing in flight, and ADV launched he_succ_c_20261222 (session 2daf99b7) at 02:3xZ. The first attempt at this row was LOST by ADVs own carry step between root and worktree - the host-carry-step-drops-ledger-rows defect, now with a second instance - and was caught only because the tick still reported the retired seat as Harness. Capture by field and verify before commit, never by assuming the copy went."
+  },
+  {
+   "at": "2026-12-22T04:21:48Z",
+   "from": {
+    "Harness": "he_succ_c_20261222",
+    "Orchestrator": "it_succ_20261221",
+    "Science": "sci_dsc_20261222"
+   },
+   "to": {
     "Harness": "he_succ_c_20261222",
     "Orchestrator": "it_succ_60_20261222",
     "Science": "sci_succ_20261222"
+   },
+   "why": "IT and SCI stood down after checkpointing; successors launched by the ADV host (it_succ_60_20261222 pid-name 3315d301, sci_succ_20261222 pid-name 4f181575)"
   },
-  "turn_limit": 20,
-  "amendments": [
-    {
-      "utc": "2026-11-13T23:33:00Z",
-      "source": "operator instruction to the ADV session (bounded night mission), recorded in the Operator roadmap section of roadmap_current.md",
-      "max_invocations": 5,
-      "max_assignments": 6,
-      "turn_limit": 20,
-      "used_before_amendment": {
-        "invocations": 2,
-        "assignments_drafted": 3
-      },
-      "autonomy_window_utc": [
-        "2026-11-13T23:33:00Z",
-        "2026-11-14T09:33:00Z"
-      ],
-      "expires_utc_unchanged": "2026-11-14T18:22:36Z",
-      "no_external_spend": true,
-      "note": "Totals include everything already used and any failed attempt. No new campaign, no activate, no counter reset, no renewal of the original expiry. The 3/3 evidence of the first period is historical. The ten-hour window is procedural; the code enforces only the totals and the expiry."
-    },
-    {
-      "utc": "2026-11-14T07:58:00Z",
-      "source": "operator instruction to the ADV session (generative capacity follow-through), recorded in the Operator roadmap section of roadmap_current.md",
-      "max_invocations": 7,
-      "max_assignments": 9,
-      "turn_limit": 20,
-      "used_before_amendment": {
-        "invocations": 5,
-        "assignments_drafted": 6
-      },
-      "expires_utc_unchanged": "2026-11-14T18:22:36Z",
-      "no_external_spend": true,
-      "note": "Totals include everything already used. No new campaign, no activate, no counter reset, no renewal of the original expiry; turn limit per invocation unchanged, no automatic escalation of effort. Of the nine assignments, two are given by the operator directly to HE and IT (not Advisor drafts, so they do not appear in assignments.jsonl and are not counted by the code); the technical counter counts only drafts produced by the Advisor, so the code now allows up to three more drafts while the operator authorises at most ONE further Advisor draft (six drafted so far, seven at most). The residual is respected procedurally; nothing was added to make operator-given assignments look like Advisor proposals."
-    },
-    {
-      "utc": "2026-12-19T19:31:00Z",
-      "what": "recipients.Harness moved from 'HE' to 'he_succ_20261219': the predecessor window 8fcfcf39 stood down with its checkpoint landed (660ab3646) and the successor f89391fa was launched by the host. The map follows the live seat; the role name is unchanged.",
-      "by": "advisor"
-    },
-    {
-      "utc": "2026-12-19T19:56:00Z",
-      "what": "recipients.Orchestrator moved from 'IT Orchestrator' to 'it_succ_20261219': the predecessor 06f26f07 landed batch 2, pushed its checkpoint (bd20f5fac) and handed ADV-729 over; the successor cf18040d was launched by the host. The role name is unchanged.",
-      "by": "advisor"
-    }
-  ],
-  "recipients_history": [
-    {
-      "changed_utc": "2026-12-21T21:00:00Z",
-      "by": "advisor",
-      "from": {
-        "Harness": "he_succ_b_20261220",
-        "Orchestrator": "it_succ_20261220",
-        "Science": "sci_xr_20261220"
-      },
-      "reason": "All three bound sessions were offline: he_succ_b_20261220, it_succ_20261220 and sci_xr_20261220. Two live seats exist under different names (HE - CURRENT 8fcfcf39 and IT Orchestrator - CURRENT 06f26f07) and deliver REFUSED ADV-791 because the map named a session with no live binding. This also explains three activity-block anomalies ADV recorded as unexplained on 2026-12-21: the block reads this map, so it was reporting on sessions that had ended. Science keeps its offline binding because no live Science session exists; that is reachability, not a wrong name."
-    },
-    {
-      "changed_utc": "2026-12-21T21:55:00Z",
-      "by": "advisor",
-      "from": {
-        "Harness": "HE - CURRENT 8fcfcf39",
-        "Orchestrator": "IT Orchestrator - CURRENT 06f26f07",
-        "Science": "sci_xr_20261220"
-      },
-      "reason": "Second lag of this map in one evening, and this one was on a handover ADV made itself. IT Orchestrator - CURRENT 06f26f07 stood down at ~301k after landing its checkpoint at 3d18e454c; the ADV host launched its successor it_succ_20261221 (session fa1e1c97) from the root with git worktree add --detach plus claude --bg. deliver REFUSED ADV-792 because the map still named the predecessor. OBSERVATION WORTH A FIX SOMEDAY, NOT FIXED HERE: the launch does not rebind the map, so every handover leaves the record pointing at a seat that has gone, and the tick's roles field - the one that reports per-seat state - goes with it. That is the same mechanism behind the three activity-block anomalies ADV recorded as unexplained earlier today. It belongs to the Harness seat, not to a hand edit each time."
-    },
-    {
-      "changed_utc": "2026-12-21T22:5xZ",
-      "by": "advisor",
-      "from": {
-        "Harness": "HE - CURRENT 8fcfcf39",
-        "Orchestrator": "it_succ_20261221",
-        "Science": "sci_xr_20261220"
-      },
-      "reason": "Science had been UNRESOLVED all evening (bound to sci_xr_20261220, offline on Remote Control). The ADV host launched sci_sens_20261221 (session f1507b6e) from the root for ADV-794. Third rebind of this map today, all three because a launch or a stand-down does not touch it."
-    },
-    {
-      "changed_utc": "2026-12-21T23:57:01Z",
-      "by": "ADV host a5e6f2ad",
-      "role": "Science",
-      "from": "sci_sens_20261221",
-      "to": "sci_dsc_20261222",
-      "reason": "Fourth rebind in one evening. The previous Science window stood down with short context; ADV launched sci_dsc_20261222 (session b8c09aec) for ADV-801 and the map still named the retired window, so deliver REFUSED a real send. Exactly the defect ADV-796 judged: a launch does not touch the map, and HE ruled that it should not - the hand edit plus this row IS the audit trail."
-    },
-    {
-      "changed_utc": "2026-12-22T02:08:28Z",
-      "by": "ADV host a5e6f2ad",
-      "role": "Harness",
-      "from": "HE - CURRENT 8fcfcf39",
-      "to": "he_succ_c_20261222",
-      "reason": "Fifth rebind, REDONE: the predecessor reached 293,965 tokens and confirmed a stopping point with nothing in flight, and ADV launched he_succ_c_20261222 (session 2daf99b7) at 02:3xZ. The first attempt at this row was LOST by ADVs own carry step between root and worktree - the host-carry-step-drops-ledger-rows defect, now with a second instance - and was caught only because the tick still reported the retired seat as Harness. Capture by field and verify before commit, never by assuming the copy went."
-    },
-    {
-      "at": "2026-12-22T04:21:48Z",
-      "from": {
-        "Harness": "he_succ_c_20261222",
-        "Orchestrator": "it_succ_20261221",
-        "Science": "sci_dsc_20261222"
-      },
-      "to": {
-        "Harness": "he_succ_c_20261222",
-        "Orchestrator": "it_succ_60_20261222",
-        "Science": "sci_succ_20261222"
-      },
-      "why": "IT and SCI stood down after checkpointing; successors launched by the ADV host (it_succ_60_20261222 pid-name 3315d301, sci_succ_20261222 pid-name 4f181575)"
-    }
-  ]
+  {
+   "at": "2026-12-22T05:45:19Z",
+   "recipients": {
+    "Harness": "he_succ_c_20261222",
+    "Orchestrator": "it_succ_60_20261222",
+    "Science": "sci_succ_20261222"
+   },
+   "reason": "Science successor launched at its own request after four delivered results; predecessor sci_succ_20261222 handed over at the context threshold."
+  }
+ ]
 }
