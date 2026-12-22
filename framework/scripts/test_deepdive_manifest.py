@@ -945,9 +945,28 @@ class PanelTextRelationBites(unittest.TestCase):
             with self.subTest(value=value):
                 manifest = schema_v2()
                 manifest["verbatim_locators"]["entries"][0]["panel_text_relation"] = value
+                if value == "text_not_consulted":
+                    manifest["verbatim_locators"]["entries"][0]["surface"] = "figure"
                 errors, _ = gate.validate(manifest, require_current_schema=True)
                 self.assertEqual(
                     [item for item in errors if "panel_text_relation" in item], [])
+
+    def test_text_not_consulted_is_accepted_on_a_figure_and_warned(self) -> None:
+        manifest = self._two_entries(panel_text_relation="text_not_consulted")
+        warnings: list[str] = []
+        errors, _ = gate.validate(
+            manifest, require_current_schema=True, warnings=warnings)
+        self.assertEqual([item for item in errors if "panel_text_relation" in item], [])
+        self.assertEqual(
+            len([item for item in warnings if "text_not_consulted" in item]), 1)
+
+    def test_text_not_consulted_on_a_text_locator_is_a_block(self) -> None:
+        manifest = schema_v2()
+        entry = manifest["verbatim_locators"]["entries"][0]
+        entry["surface"] = "body"
+        entry["panel_text_relation"] = "text_not_consulted"
+        errors, _ = gate.validate(manifest, require_current_schema=True)
+        self.assertTrue(any("needs `surface: figure`" in item for item in errors))
 
     def test_a_contradiction_without_a_pointer_is_a_block(self) -> None:
         manifest = self._two_entries()
