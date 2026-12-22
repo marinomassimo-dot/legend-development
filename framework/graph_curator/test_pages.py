@@ -556,6 +556,13 @@ class PublicAtlasTest(unittest.TestCase):
             )
             self.assertEqual(len(history["sources"]), 4)
 
+    def test_every_locator_code_has_a_reader_label(self):
+        import deepdive_manifest
+        import paper_page
+
+        self.assertEqual(set(paper_page.PANEL), deepdive_manifest.PANEL_TEXT_RELATIONS)
+        self.assertEqual(set(paper_page.SURFACES), deepdive_manifest.LOCATOR_SURFACES)
+
     def test_locator_distinguishes_a_sought_measure_from_an_observation(self):
         node = {
             "anchor": "Fig. 5",

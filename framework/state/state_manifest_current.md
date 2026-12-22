@@ -279,7 +279,8 @@ The incidents behind the field and behind `panel_qualifies_text` are in
 
 So each schema-v2 locator declares `panel_text_relation`: `text_only` · `panel_only` ·
 `text_confirmed_by_panel` · `text_contradicted_by_panel` · `panel_qualifies_text` ·
-`unknown_legacy`. The two **coupled** relations must name the locator they bear on, as
+`text_not_consulted` (a `figure` locator whose text was not compared; warned until it is) ·
+`unknown_legacy` (readings that predate the field, never a new one). The two **coupled** relations must name the locator they bear on, as
 `contradicts: "entries[N]"` and `qualifies: "entries[N]"`, and that pointer is a `BLOCK` when
 missing — an unpointed assertion about another locator is prose in a JSON field that no reader
 can trace and no command can check.
