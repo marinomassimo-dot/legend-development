@@ -46,3 +46,8 @@ The three WW1 point mutants differ from WT WW1 by under 1 °C. The WW2 variants 
 * Figure depth only. Methods, legends, replicate structure, T<sub>m</sub> definitions and concentrations are not held; none was inferred.
 * Values are read off axes (±0.5 °C). Quote the paper only after the body is read.
 * I did not establish what the point mutants were designed to test, nor whether P47T lies in the construct this paper used.
+
+## Correction, 2026-12-22 (IT, on ADV-803; the text above is left as written)
+
+"The manifest has locators for Fig 5a, 6a and 7c only" is wrong as a count. I searched the manifest for "7b" and "6b" and read the answer as the whole set. The manifest holds four figure locators: entries 10, 11, 12 and 13, on rasters f3, f2, f7 and f9. Entry 12 (raster f7) describes panels 5a, 6a and 7c inside its text. What was true: no locator named panels 6b, 7a or 7b, and none pointed at rasters f5 or f6. ADV-803 added those (see `ADV-803_result.md`).
+

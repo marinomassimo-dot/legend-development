@@ -34,7 +34,7 @@ annotations is reported below whatever it happens to be.
 | Nodes carrying a biological scale | 0 |
 | Deep-dive manifests read | 600 |
 | …of which bound to at least one claim | 97 |
-| Propositions scanned | 9723 |
+| Propositions scanned | 9726 |
 | …carrying a relational connective | 2048 |
 | …locator-backed candidates | 2008 |
 | …locator-backed and bound to a claim | 453 |
@@ -378,6 +378,6 @@ carried no connective from the lexicon.
 ## Provenance
 
 Derived from 603 input files; digest
-`19863debcec79a9b`. Sources: the claim, paper and
+`eb6615bd8a263fb8`. Sources: the claim, paper and
 working-model registries, and every deep-dive work manifest.
 
