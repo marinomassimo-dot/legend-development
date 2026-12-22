@@ -28,7 +28,7 @@
    },
    "^\\.cur\\.cands\\[\\]\\.(pmids\\[\\]\\.(id|role)|dois\\[\\])$": {
     "class": "BIBLIO",
-    "values": 553,
+    "values": 551,
     "why": "PMID / DOI of a cited work"
    },
    "^\\.cur\\.cands\\[\\]\\.access\\[\\]$": {
@@ -53,7 +53,7 @@
    },
    "^\\.cur\\.cands\\[\\]\\.pmids\\[\\]\\.(title|journal|year)$": {
     "class": "BIBLIO",
-    "values": 822,
+    "values": 819,
     "why": "title, journal, year of a cited work (bibliographic facts)"
    },
    "^\\.cur\\.evidence_graph\\.chains\\[\\]\\.(nodes\\[\\]\\.pmids\\[\\]|edges\\[\\]\\.src\\.id)$": {
@@ -203,7 +203,7 @@
    "DOI": 5,
    "HGNC": 12,
    "NCT": 0,
-   "PMID": 164
+   "PMID": 163
   },
   "links": {
    "distinct_hrefs": 267,
@@ -470,7 +470,7 @@
   "view_schema": "legend.wwox.repurposing_view/2"
  },
  "embedded_field_classes": {
-  "BIBLIO": 2554,
+  "BIBLIO": 2549,
   "COUNT": 12405,
   "ID": 4861,
   "OWN": 90115,
@@ -539,7 +539,7 @@
   },
   "NOTICE.md": {
    "bytes": 13722,
-   "sha256": "a399bd7d376d19e718ae374deb1642ddbb654cfa7f39b3732e592f1eaa9c602b"
+   "sha256": "0433ed0e776813ce43c7ebd5fac84c065baeaddaf52d9f95cad02bcae59fc237"
   },
   "README.md": {
    "bytes": 4730,
@@ -562,8 +562,8 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5139053,
-   "sha256": "25152f1f3a41ab49888d7a92610b1bf35c3b157b6d31b31595c7bbb0d5aff74c"
+   "bytes": 5138893,
+   "sha256": "575fa2465b853888ce303fe6e0ccc4a09603c9f2fab2c27dc11116def80f6346"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123260,
