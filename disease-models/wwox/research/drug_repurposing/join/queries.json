@@ -2310,7 +2310,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "c2b7c96eb85f5e35",
+  "digest": "933e550fc6fd2785",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-002"
@@ -2327,7 +2327,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-003",
-  "origin_line": 529,
+  "origin_line": 531,
   "origin_title": "DL-BIO-003 — Region-specific qPCR assay exon 8–9 vs core (exons 4–6): direct measurement of the effect of the acceptor-site allele",
   "papers_named": [],
   "pmids": [
@@ -2379,7 +2379,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "75af1e03f14b536d",
+  "digest": "5deede4289b64a33",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-001",
@@ -2399,7 +2399,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-004",
-  "origin_line": 538,
+  "origin_line": 540,
   "origin_title": "DL-BIO-004 — pTyr33-WWOX as a readout of functional state, with a downstream aggregate battery",
   "papers_named": [],
   "pmids": [
@@ -2409,6 +2409,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -2474,6 +2475,9 @@
     "DL-MECH-019"
    ],
    "22193544": [
+    "DL-MECH-019"
+   ],
+   "22634283": [
     "DL-MECH-019"
    ],
    "24308844": [
@@ -2628,7 +2632,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "258cdcb5a96f502b",
+  "digest": "4b9525fd01a29714",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -2639,7 +2643,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-005",
-  "origin_line": 414,
+  "origin_line": 416,
   "origin_title": "DL-BIO-005 — Pannello funzionale WWOX–HIF1α/GLUT1/PKM2 + alanina",
   "papers_named": [],
   "pmids": [
@@ -2658,7 +2662,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "0adfc55c1e80794d",
+  "digest": "1f7c31ad8b3e6aea",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -2669,7 +2673,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-006",
-  "origin_line": 421,
+  "origin_line": 423,
   "origin_title": "DL-BIO-006 — circRNA KIRKOS + exosomal WWOX mRNA as a liquid readout of the locus",
   "papers_named": [],
   "pmids": [
@@ -2686,7 +2690,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "56a6b5973dd6abb9",
+  "digest": "bfaef6847b2b8c47",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-020"
@@ -2703,7 +2707,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-007",
-  "origin_line": 682,
+  "origin_line": 684,
   "origin_title": "DL-BIO-007 — Serum lactate, glycaemia and insulin as in vivo metabolic biomarkers of WWOX deficiency",
   "papers_named": [],
   "pmids": [
@@ -2713,6 +2717,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -2774,6 +2779,9 @@
     "DL-MECH-020"
    ],
    "22193544": [
+    "DL-MECH-020"
+   ],
+   "22634283": [
     "DL-MECH-020"
    ],
    "24308844": [
@@ -2912,7 +2920,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "3cd827c6e0810b1e",
+  "digest": "7711ef873cfa4e51",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-005",
@@ -2937,7 +2945,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-008",
-  "origin_line": 828,
+  "origin_line": 830,
   "origin_title": "⚠️ DL-BIO-008 — Lactate contradiction: high in mouse serum, **\"extremely low\" in human brain MRS**",
   "papers_named": [
    "PAPER 567"
@@ -2949,6 +2957,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -3019,6 +3028,10 @@
     "DL-MECH-034"
    ],
    "22193544": [
+    "DL-BIO-007",
+    "DL-MECH-034"
+   ],
+   "22634283": [
     "DL-BIO-007",
     "DL-MECH-034"
    ],
@@ -3203,7 +3216,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "b204601dfa5041d3",
+  "digest": "406b752327789ae1",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-005",
@@ -3223,7 +3236,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-009",
-  "origin_line": 978,
+  "origin_line": 980,
   "origin_title": "DL-BIO-009 — Human metabolism in WWOX deficiency is, as far as measured, **normal**. The mouse model does not transfer.",
   "papers_named": [],
   "pmids": [
@@ -3341,7 +3354,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "37c19681461661fc",
+  "digest": "2a38294a76eb40b6",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-017"
@@ -3358,7 +3371,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-011",
-  "origin_line": 1612,
+  "origin_line": 1615,
   "origin_title": "DL-BIO-011 — Multivalent PPxY panel as a proximal endpoint of WWOX functional rescue",
   "papers_named": [],
   "pmids": [
@@ -3368,6 +3381,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -3582,7 +3596,7 @@
   "claims_named": [
    "CLAIM 030"
   ],
-  "digest": "b271aa3149d6803e",
+  "digest": "653999728a726098",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-001",
@@ -3607,7 +3621,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-012",
-  "origin_line": 1838,
+  "origin_line": 1842,
   "origin_title": "DL-BIO-012 — GSK3β pull-down as a **readout of SDR fold integrity** for missense alleles",
   "papers_named": [],
   "pmids": [
@@ -3621,6 +3635,7 @@
    "21212533",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -3706,6 +3721,10 @@
    ],
    "21476439": [
     "DL-BIO-001",
+    "DL-MECH-019",
+    "DL-MECH-064"
+   ],
+   "22634283": [
     "DL-MECH-019",
     "DL-MECH-064"
    ],
@@ -3942,7 +3961,7 @@
    "CLAIM 017",
    "CLAIM 030"
   ],
-  "digest": "2e5a91756ca9cc24",
+  "digest": "e97e2fc7e8e68bc5",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-066",
@@ -3966,7 +3985,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-013",
-  "origin_line": 1830,
+  "origin_line": 1834,
   "origin_title": "DL-BIO-013 — The **β1:β2** splicing ratio of GSK3B as a candidate genetic modifier of severity",
   "papers_named": [],
   "pmids": [
@@ -3980,6 +3999,7 @@
    "21212533",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -4069,6 +4089,10 @@
     "DL-MECH-067"
    ],
    "22193544": [
+    "DL-MECH-066",
+    "DL-MECH-067"
+   ],
+   "22634283": [
     "DL-MECH-066",
     "DL-MECH-067"
    ],
@@ -4312,7 +4336,7 @@
    "CLAIM 007",
    "CLAIM 030"
   ],
-  "digest": "75d202397b218fbc",
+  "digest": "31f9768df4ecc709",
   "kind": "lead",
   "leads_named": [
    "DL-THER-089"
@@ -4335,7 +4359,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-085",
-  "origin_line": 2463,
+  "origin_line": 2467,
   "origin_title": "DL-BIO-085 — WWOX protein abundance is not a readout of WWOX function, and the two measures that close the matter come from opposite sides",
   "papers_named": [],
   "pmids": [
@@ -4509,7 +4533,7 @@
   "claims_named": [
    "CLAIM 030"
   ],
-  "digest": "e4c922c0c5d42d49",
+  "digest": "7812ac4166f41abb",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-001",
@@ -4571,7 +4595,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-090",
-  "origin_line": 2544,
+  "origin_line": 2548,
   "origin_title": "DL-BIO-090 — \"Missense\" is not a functional class: the premise under the hypomorph/ASO track must be rewritten, not defended with a counterexample",
   "papers_named": [],
   "pmids": [
@@ -4586,6 +4610,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -4696,6 +4721,9 @@
    ],
    "22193544": [
     "DL-META-091"
+   ],
+   "22634283": [
+    "DL-MECH-017"
    ],
    "24308844": [
     "DL-MECH-017",
@@ -4963,7 +4991,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "77a2420d80d8b217",
+  "digest": "1eb3e037e2f2ef56",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-107",
@@ -4983,7 +5011,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIO-095",
-  "origin_line": 3464,
+  "origin_line": 3468,
   "origin_title": "DL-BIO-095 — **The first quantitative human WWOX phenotype outside cancer and outside neurodevelopment — and it is dominant, small, and non-coding**",
   "papers_named": [],
   "pmids": [
@@ -5002,6 +5030,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "23435430",
    "24308844",
    "24369382",
@@ -5126,6 +5155,9 @@
     "DL-METH-094"
    ],
    "22193544": [
+    "DL-METH-094"
+   ],
+   "22634283": [
     "DL-METH-094"
    ],
    "23435430": [
@@ -5387,7 +5419,7 @@
    "CLAIM 009",
    "CLAIM 025"
   ],
-  "digest": "7d057176cbe55584",
+  "digest": "b747fa0f1de9179a",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -5408,7 +5440,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-BIOM-014",
-  "origin_line": 3521,
+  "origin_line": 3525,
   "origin_title": "DL-BIOM-014 — **The set of glycolytic genes reported for WWOX loss is not fixed: it changes between two contexts of the same tissue, and the lead gene is the one that falls**",
   "papers_named": [
    "PAPER 061",
@@ -7436,7 +7468,7 @@
   "claims_named": [
    "CLAIM 007"
   ],
-  "digest": "ee9a6a4b43515af3",
+  "digest": "482bccc93db5678f",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-033"
@@ -7465,6 +7497,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -7895,7 +7928,7 @@
   "claims_named": [
    "CLAIM 030"
   ],
-  "digest": "1555f73be3c615bf",
+  "digest": "9e9acd6c29d7ee56",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-001",
@@ -7919,7 +7952,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-019",
-  "origin_line": 474,
+  "origin_line": 476,
   "origin_title": "DL-MECH-019 — Q230 falls in the SDR domain that mediates binding to tau/GSK3β/TPC6AΔ: intact catalysis ≠ preserved function",
   "papers_named": [
    "PAPER 056"
@@ -7931,6 +7964,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -7993,6 +8027,9 @@
    ],
    "21476439": [
     "DL-BIO-001"
+   ],
+   "22634283": [
+    "DL-MECH-017"
    ],
    "24308844": [
     "DL-MECH-017"
@@ -8139,7 +8176,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "305f8c5852302877",
+  "digest": "6b0c1d7be27b3cf5",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-021",
@@ -8163,7 +8200,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-020",
-  "origin_line": 492,
+  "origin_line": 494,
   "origin_title": "DL-MECH-020 — WWOX loss induces a Warburg-like phenotype via HIF1α: a WWOX-specific mechanistic rationale for the ketogenic diet",
   "papers_named": [
    "PAPER 022",
@@ -8176,6 +8213,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -8237,6 +8275,9 @@
     "DL-MECH-095"
    ],
    "22193544": [
+    "DL-MECH-095"
+   ],
+   "22634283": [
     "DL-MECH-095"
    ],
    "24308844": [
@@ -8358,7 +8399,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "77778bc5bcda812b",
+  "digest": "893fe62c3ee94242",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-020"
@@ -8375,7 +8416,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-021",
-  "origin_line": 559,
+  "origin_line": 561,
   "origin_title": "DL-MECH-021 — Loss of wwox alters Ca²⁺ dynamics in vivo; rescue succeeds with the SDR/ADH domain alone",
   "papers_named": [],
   "pmids": [
@@ -8385,6 +8426,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -8446,6 +8488,9 @@
     "DL-MECH-020"
    ],
    "22193544": [
+    "DL-MECH-020"
+   ],
+   "22634283": [
     "DL-MECH-020"
    ],
    "24308844": [
@@ -8588,7 +8633,7 @@
    "CLAIM 019",
    "CLAIM 039"
   ],
-  "digest": "3da7699bf5035972",
+  "digest": "2d35d1d57f393e89",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-002",
@@ -8616,7 +8661,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-022",
-  "origin_line": 582,
+  "origin_line": 584,
   "origin_title": "DL-MECH-022 — Genotype-phenotype positioning: the reference genotype lies between the pure null (WOREE) and the hypomorph (SCAR12)",
   "papers_named": [
    "PAPER 042",
@@ -8711,7 +8756,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "21fa505ebbc57acd",
+  "digest": "38af8c26b7f96f5b",
   "kind": "lead",
   "leads_named": [
    "DL-METH-114",
@@ -8733,7 +8778,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-023",
-  "origin_line": 428,
+  "origin_line": 430,
   "origin_title": "DL-MECH-023 — WWOX steers adaptive-vs-terminal UPR under ER stress ⚠️ (qualified 2026-10-03, CC-20261003-C-APOPTOSIS-DIRECTION-01: Figures 5c-5e of Janczar 2017, which carry the IRE-1 thesis, bear no significance marker, and the absolute viability increase produced by KIRA6 is the same in the WWOX-p",
   "papers_named": [
    "PAPER 567"
@@ -8745,6 +8790,7 @@
    "17823927",
    "21476439",
    "22193544",
+   "22634283",
    "24369382",
    "24456803",
    "24932569",
@@ -8805,6 +8851,9 @@
     "DL-METH-114"
    ],
    "22193544": [
+    "DL-METH-114"
+   ],
+   "22634283": [
     "DL-METH-114"
    ],
    "24369382": [
@@ -8946,7 +8995,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "741ac2f4b9f4db47",
+  "digest": "b88ec7c7136fe45e",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -8957,7 +9006,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-024",
-  "origin_line": 437,
+  "origin_line": 439,
   "origin_title": "DL-MECH-024 — WWOX–BRCA1/WW1 regulates end-resection and DSB repair pathway choice",
   "papers_named": [],
   "pmids": [
@@ -8979,7 +9028,7 @@
   "claims_named": [
    "CLAIM 025"
   ],
-  "digest": "c4096473e5a59906",
+  "digest": "7d0a5b26caba0274",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -8994,7 +9043,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-025",
-  "origin_line": 445,
+  "origin_line": 447,
   "origin_title": "DL-MECH-025 — Retraction-dependency cluster WWOX/HIF/Met in bone metastases",
   "papers_named": [],
   "pmids": [
@@ -9035,7 +9084,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "558c9bf8f60a2a41",
+  "digest": "86f6ed770f9e8f36",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-002",
@@ -9058,7 +9107,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-026",
-  "origin_line": 644,
+  "origin_line": 646,
   "origin_title": "DL-MECH-026 — The *lde* rat is the animal proxy of the acceptor-site allele of the reference genotype: exon 9 lesion → absent protein + audiogenic epilepsy in 95%",
   "papers_named": [],
   "pmids": [
@@ -9068,6 +9117,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -9127,6 +9177,9 @@
     "DL-BIO-003"
    ],
    "22193544": [
+    "DL-MECH-021"
+   ],
+   "22634283": [
     "DL-MECH-021"
    ],
    "24308844": [
@@ -9273,7 +9326,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "a7dfe4ad4b98a256",
+  "digest": "0c3efd5d9dec0b2c",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-022",
@@ -9293,7 +9346,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-027",
-  "origin_line": 655,
+  "origin_line": 657,
   "origin_title": "DL-MECH-027 — In *lde*: hypomyelination with reduced mature oligodendrocytes (PND 15-21) and **unchanged neuron number but reduced neurite outgrowth (MAP2)**. The substrate is rescuable (hypothesis; no rescue tested; PND 5-21)",
   "papers_named": [],
   "pmids": [
@@ -9307,6 +9360,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24369382",
    "24456803",
    "24520212",
@@ -9399,6 +9453,9 @@
     "DL-MECH-071"
    ],
    "22574198": [
+    "DL-MECH-071"
+   ],
+   "22634283": [
     "DL-MECH-071"
    ],
    "24369382": [
@@ -9594,7 +9651,7 @@
   "claims_named": [
    "CLAIM 019"
   ],
-  "digest": "de8b7136a81b69f4",
+  "digest": "95985a26bb81f032",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-019",
@@ -9618,7 +9675,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-028",
-  "origin_line": 673,
+  "origin_line": 675,
   "origin_title": "DL-MECH-028 — WWOX binds HIF1α via **WW1**, not via SDR: the metabolic axis may be partially preserved in Q230P",
   "papers_named": [
    "PAPER 007"
@@ -9630,6 +9687,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -9695,6 +9753,9 @@
     "DL-MECH-022"
    ],
    "22193544": [
+    "DL-MECH-019"
+   ],
+   "22634283": [
     "DL-MECH-019"
    ],
    "24308844": [
@@ -9864,7 +9925,7 @@
   "claims_named": [
    "CLAIM 019"
   ],
-  "digest": "d7fc409f7894c34b",
+  "digest": "507e1df15479b0fc",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-001",
@@ -9892,7 +9953,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-029",
-  "origin_line": 715,
+  "origin_line": 717,
   "origin_title": "🔴 DL-MECH-029 — Q230P: normal transcript, **protein not detected**; translational versus degradative cause unresolved",
   "papers_named": [],
   "pmids": [
@@ -9902,6 +9963,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -9968,6 +10030,9 @@
     "DL-MECH-019"
    ],
    "22193544": [
+    "DL-MECH-019"
+   ],
+   "22634283": [
     "DL-MECH-019"
    ],
    "24308844": [
@@ -10133,7 +10198,7 @@
   "claims_named": [
    "CLAIM 019"
   ],
-  "digest": "1d11ea1ec60c1eac",
+  "digest": "f01fe329a14bc878",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-022",
@@ -10157,7 +10222,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-030",
-  "origin_line": 741,
+  "origin_line": 743,
   "origin_title": "DL-MECH-030 — Genotype and mortality in WWOX-DEE: the most direct prognostic data that exist for the reference genotype (and its limits)",
   "papers_named": [
    "PAPER 018"
@@ -10169,6 +10234,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -10234,6 +10300,9 @@
     "DL-MECH-029"
    ],
    "22193544": [
+    "DL-MECH-029"
+   ],
+   "22634283": [
     "DL-MECH-029"
    ],
    "24308844": [
@@ -10392,7 +10461,7 @@
   "claims_named": [
    "CLAIM 011"
   ],
-  "digest": "90bd082a21bd1def",
+  "digest": "82bc0f8230244dcd",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-027"
@@ -10411,7 +10480,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-031",
-  "origin_line": 759,
+  "origin_line": 761,
   "origin_title": "DL-MECH-031 — WWOX hypomyelination is **secondary to the neuron**, not a cell-autonomous oligodendrocyte defect. And the gene therapy window is neonatal",
   "papers_named": [],
   "pmids": [
@@ -10425,6 +10494,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24369382",
    "24456803",
    "24520212",
@@ -10516,6 +10586,9 @@
     "DL-MECH-027"
    ],
    "22574198": [
+    "DL-MECH-027"
+   ],
+   "22634283": [
     "DL-MECH-027"
    ],
    "24369382": [
@@ -10707,7 +10780,7 @@
   "claims_named": [
    "CLAIM 035"
   ],
-  "digest": "bee8ea9a8bde1a7f",
+  "digest": "ec3f25d0b4222e72",
   "kind": "lead",
   "leads_named": [
    "DL-MOL-001"
@@ -10728,7 +10801,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-032",
-  "origin_line": 400,
+  "origin_line": 402,
   "origin_title": "DL-MECH-032 — WWOX is a GSK-3β-binding protein via a GID motif (golden needle from a \"noise\" paper on SARS-CoV-2)",
   "papers_named": [
    "PAPER 056"
@@ -10767,7 +10840,7 @@
    "CLAIM 019",
    "CLAIM 030"
   ],
-  "digest": "969b84200a398382",
+  "digest": "7ef976e44dbd9a44",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-026",
@@ -10798,7 +10871,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-033",
-  "origin_line": 787,
+  "origin_line": 789,
   "origin_title": "⭐ DL-MECH-033 — The WWOX allelic series: **protein quantity does not predict severity. Residual function matters.**",
   "papers_named": [
    "PAPER 098"
@@ -10810,6 +10883,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -10874,6 +10948,10 @@
     "DL-MECH-026"
    ],
    "22193544": [
+    "DL-MECH-026",
+    "DL-MECH-037"
+   ],
+   "22634283": [
     "DL-MECH-026",
     "DL-MECH-037"
    ],
@@ -11014,7 +11092,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "744b79cd75a0f505",
+  "digest": "0f294c7a4589a43f",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-008",
@@ -11034,7 +11112,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-034",
-  "origin_line": 816,
+  "origin_line": 818,
   "origin_title": "🎯 DL-MECH-034 — The Warburg phenotype is confirmed **in human neural tissue**: it closes the gap that weakened the ketogenic hypothesis",
   "papers_named": [],
   "pmids": [
@@ -11044,6 +11122,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -11109,6 +11188,9 @@
     "DL-MECH-020"
    ],
    "22193544": [
+    "DL-MECH-020"
+   ],
+   "22634283": [
     "DL-MECH-020"
    ],
    "24308844": [
@@ -11262,7 +11344,7 @@
   "claims_named": [
    "CLAIM 001"
   ],
-  "digest": "a5b03112298ac6ee",
+  "digest": "bb616f750283f20b",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -11277,7 +11359,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-035",
-  "origin_line": 840,
+  "origin_line": 842,
   "origin_title": "DL-MECH-035 — Depolarizing GABA in WWOX-KO organoids: why standard antiseizure drugs underperform",
   "papers_named": [],
   "pmids": [
@@ -11335,7 +11417,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "538a3110d898ea2f",
+  "digest": "9f2fad9872b8292d",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -11346,7 +11428,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-036",
-  "origin_line": 858,
+  "origin_line": 860,
   "origin_title": "DL-MECH-036 — Known and druggable WWOX degradation pathways (but probably not the right ones)",
   "papers_named": [],
   "pmids": [
@@ -11364,7 +11446,7 @@
    "CLAIM 019",
    "CLAIM 030"
   ],
-  "digest": "5962c0e4acf8dac3",
+  "digest": "5072a1f827d2bf70",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-026",
@@ -11391,7 +11473,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-037",
-  "origin_line": 879,
+  "origin_line": 881,
   "origin_title": "⭐ DL-MECH-037 — Q230P is **the only one of the three variants to be a core-folding lesion**. ΔΔG did not say so; burial did.",
   "papers_named": [],
   "pmids": [
@@ -11401,6 +11483,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -11472,6 +11555,9 @@
     "DL-MOL-010"
    ],
    "22193544": [
+    "DL-MECH-029"
+   ],
+   "22634283": [
     "DL-MECH-029"
    ],
    "24456803": [
@@ -11668,7 +11754,7 @@
   "claims_named": [
    "CLAIM 001"
   ],
-  "digest": "2e7cf059c5494bb4",
+  "digest": "86745223783c86f3",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-035"
@@ -11687,7 +11773,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-038",
-  "origin_line": 926,
+  "origin_line": 928,
   "origin_title": "🔴 DL-MECH-038 — Vigabatrin **worked** in two WWOX-null children. The depolarizing-GABA rationale does not predict clinical response.",
   "papers_named": [],
   "pmids": [
@@ -11754,7 +11840,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "6cd7943f4029111f",
+  "digest": "4fd3ec7b75f65872",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-030"
@@ -11771,7 +11857,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-039",
-  "origin_line": 939,
+  "origin_line": 941,
   "origin_title": "🔴 DL-MECH-039 — It is a **DEE, not an EE**: controlling seizures does not rescue development. And this touches the very logic of \"buying time\".",
   "papers_named": [],
   "pmids": [
@@ -11781,6 +11867,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -11846,6 +11933,9 @@
     "DL-MECH-030"
    ],
    "22193544": [
+    "DL-MECH-030"
+   ],
+   "22634283": [
     "DL-MECH-030"
    ],
    "24308844": [
@@ -11996,7 +12086,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "6a8f54749e4886a3",
+  "digest": "c7af16460af2d84e",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-034",
@@ -12016,7 +12106,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-040",
-  "origin_line": 950,
+  "origin_line": 952,
   "origin_title": "🟢 DL-MECH-040 — An **intermediate phenotype** exists, and is documented precisely in the genotypic class of the reference genotype (null + missense)",
   "papers_named": [],
   "pmids": [
@@ -12026,6 +12116,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -12096,6 +12187,9 @@
     "DL-MECH-037"
    ],
    "22193544": [
+    "DL-MECH-037"
+   ],
+   "22634283": [
     "DL-MECH-037"
    ],
    "24308844": [
@@ -12274,7 +12368,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "7ab5c3dfbb6fa44c",
+  "digest": "e96c025eb72daaa1",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-042"
@@ -12291,7 +12385,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-041",
-  "origin_line": 959,
+  "origin_line": 961,
   "origin_title": "DL-MECH-041 — Polymicrogyria: WWOX also touches **neuronal migration** (and a recent review denies it)",
   "papers_named": [],
   "pmids": [
@@ -12311,7 +12405,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "05596d6d1e1cf2ff",
+  "digest": "951710522c911ee7",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -12322,7 +12416,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-042",
-  "origin_line": 966,
+  "origin_line": 968,
   "origin_title": "DL-MECH-042 — The WOREE neuroimaging picture: what is constant, what progresses, what we cannot measure",
   "papers_named": [],
   "pmids": [
@@ -12339,7 +12433,7 @@
   "claims_named": [
    "CLAIM 030"
   ],
-  "digest": "a7579fa296c4f1d1",
+  "digest": "b1c1861646e4fcac",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-034"
@@ -12358,7 +12452,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-043",
-  "origin_line": 1020,
+  "origin_line": 1023,
   "origin_title": "DL-MECH-043 — `null` vs `missense` classifies the **variant syntax**, not the **residual function of the protein**",
   "papers_named": [],
   "pmids": [
@@ -12368,6 +12462,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -12433,6 +12528,9 @@
     "DL-MECH-034"
    ],
    "22193544": [
+    "DL-MECH-034"
+   ],
+   "22634283": [
     "DL-MECH-034"
    ],
    "24308844": [
@@ -12586,7 +12684,7 @@
   "claims_named": [
    "CLAIM 019"
   ],
-  "digest": "a0b3e9793182bab5",
+  "digest": "ac8ac65f718c2660",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-002",
@@ -12608,7 +12706,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-044",
-  "origin_line": 1033,
+  "origin_line": 1036,
   "origin_title": "DL-MECH-044 — The case of the reference genotype is **doubly off-scale** with respect to the classification",
   "papers_named": [],
   "pmids": [
@@ -12696,7 +12794,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "8bcec78e6f6b642f",
+  "digest": "4a39622897a1b992",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-003",
@@ -12716,7 +12814,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-045",
-  "origin_line": 1054,
+  "origin_line": 1057,
   "origin_title": "🔴 DL-MECH-045 — Exon 9 is **the last exon**: the acceptor-site allele of the reference genotype is not a \"silent null\", but probably produces an **unstable truncated protein**",
   "papers_named": [],
   "pmids": [
@@ -12730,6 +12828,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24369382",
    "24456803",
    "24520212",
@@ -12822,6 +12921,9 @@
     "DL-MECH-027"
    ],
    "22574198": [
+    "DL-MECH-027"
+   ],
+   "22634283": [
     "DL-MECH-027"
    ],
    "24369382": [
@@ -13021,7 +13123,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "99de110d8ebe2066",
+  "digest": "015ff644952d3b4d",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-039",
@@ -13045,7 +13147,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-046",
-  "origin_line": 1102,
+  "origin_line": 1105,
   "origin_title": "🥇 DL-MECH-046 — **WWOX haploinsufficiency is not deleterious.** The target is not 100%: it is much less.",
   "papers_named": [
    "PAPER 098",
@@ -13062,6 +13164,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -13158,6 +13261,9 @@
    ],
    "22574198": [
     "PAPER 107"
+   ],
+   "22634283": [
+    "DL-MECH-039"
    ],
    "24308844": [
     "DL-MECH-039"
@@ -13390,7 +13496,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "30e2751ee3bd0117",
+  "digest": "0ab757a71f15f40f",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -13401,7 +13507,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-047",
-  "origin_line": 1143,
+  "origin_line": 1146,
   "origin_title": "DL-MECH-047 — P252A shows HSC70-associated lysosomal degradation; **CMA and transfer to Q230P not demonstrated**",
   "papers_named": [],
   "pmids": [
@@ -13421,7 +13527,7 @@
   "claims_named": [
    "CLAIM 019"
   ],
-  "digest": "a8d7ce0435d2871b",
+  "digest": "814ad099c81178ca",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-047"
@@ -13442,7 +13548,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-048",
-  "origin_line": 1178,
+  "origin_line": 1181,
   "origin_title": "DL-MECH-048 — **SUPERSEDED:** possible ACK1/ITCH/HSC70 convergence, not a cascade assigned to Q230P",
   "papers_named": [
    "PAPER 030"
@@ -13494,7 +13600,7 @@
    "CLAIM 019",
    "CLAIM 030"
   ],
-  "digest": "6fdd7dface8e66c2",
+  "digest": "012d28a2a145327f",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-017",
@@ -13518,7 +13624,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-049",
-  "origin_line": 1222,
+  "origin_line": 1225,
   "origin_title": "DL-MECH-049 — In WWOX **stability and function may be in STRUCTURAL TENSION**: WW2 stabilizes WW1 (earlier work) and in the ligand-free MD partly covers its groove (Fig 9, simulation not experimentally verified); the measured affinity for eight PPXY peptides is higher with WW2 present. Hypothetical ",
   "papers_named": [],
   "pmids": [
@@ -13528,6 +13634,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -13593,6 +13700,9 @@
     "DL-MECH-017"
    ],
    "22193544": [
+    "DL-MECH-017"
+   ],
+   "22634283": [
     "DL-MECH-017"
    ],
    "24308844": [
@@ -13747,7 +13857,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "6b74a53696e795c3",
+  "digest": "8dac9190cf0128f5",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-047"
@@ -13764,7 +13874,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-050",
-  "origin_line": 1268,
+  "origin_line": 1271,
   "origin_title": "DL-MECH-050 — The KFERQ-like motif of WWOX is **CRYPTIC**, and **Q230 packs directly against it (3.9 Å)**. Proximity prioritizes the dynamic test, but does not predict its outcome.",
   "papers_named": [],
   "pmids": [
@@ -13787,7 +13897,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "018aa2593d93b123",
+  "digest": "d384f889da234419",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-050"
@@ -13804,7 +13914,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-051",
-  "origin_line": 1315,
+  "origin_line": 1318,
   "origin_title": "DL-MECH-051 — ⚠️ **SUPERSEDED:** the two-pathway model and catalytic C299R do not pass the structural audit",
   "papers_named": [],
   "pmids": [
@@ -13824,7 +13934,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "7f60b07729437ef4",
+  "digest": "36b5902d76ea28f8",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -13835,7 +13945,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-052",
-  "origin_line": 1362,
+  "origin_line": 1365,
   "origin_title": "DL-MECH-052 — **WEAKENED:** helix packing/degron hypothesis, not a Q230P mechanistic chain",
   "papers_named": [],
   "pmids": [],
@@ -13852,7 +13962,7 @@
    "CLAIM 019",
    "CLAIM 033"
   ],
-  "digest": "17a6f86a362bcc32",
+  "digest": "9e301e846a66b859",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-045"
@@ -13875,7 +13985,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-053",
-  "origin_line": 1409,
+  "origin_line": 1412,
   "origin_title": "DL-MECH-053 — A correct exon-level call may hide a different allelic WWOX architecture",
   "papers_named": [
    "PAPER 134"
@@ -13891,6 +14001,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24369382",
    "24456803",
    "24520212",
@@ -13986,6 +14097,9 @@
     "DL-MECH-045"
    ],
    "22574198": [
+    "DL-MECH-045"
+   ],
+   "22634283": [
     "DL-MECH-045"
    ],
    "24369382": [
@@ -14197,7 +14311,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "2ca60996fb560740",
+  "digest": "a211eb982f951b2f",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -14208,7 +14322,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-054",
-  "origin_line": 1432,
+  "origin_line": 1435,
   "origin_title": "DL-MECH-054 — High WWOX expression alone does not identify a beneficial functional state",
   "papers_named": [],
   "pmids": [
@@ -14224,7 +14338,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "c8a0632f29eb2291",
+  "digest": "c2522fc5d67162fe",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -14235,7 +14349,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-055",
-  "origin_line": 1453,
+  "origin_line": 1456,
   "origin_title": "DL-MECH-055 — LINC01137/miR-186/WWOX is a predicted circuit, not a demonstrated causal axis",
   "papers_named": [],
   "pmids": [
@@ -14251,7 +14365,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "9260d9f78a0aa9de",
+  "digest": "174fcd1695b56493",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -14262,7 +14376,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-056",
-  "origin_line": 1472,
+  "origin_line": 1475,
   "origin_title": "DL-MECH-056 — A nominal SNP association is not yet WWOX function nor clinical prediction",
   "papers_named": [],
   "pmids": [
@@ -14280,7 +14394,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "8203085fa18a53b4",
+  "digest": "c375bf34d85321b3",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -14291,7 +14405,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-057",
-  "origin_line": 1490,
+  "origin_line": 1493,
   "origin_title": "DL-MECH-057 — Predizione terapeutica richiede interazione trattamento×genotipo",
   "papers_named": [],
   "pmids": [
@@ -14306,7 +14420,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "c9f2e012f22f8f76",
+  "digest": "2a10a2949c4c5727",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -14317,7 +14431,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-058",
-  "origin_line": 1508,
+  "origin_line": 1511,
   "origin_title": "DL-MECH-058 — pY33→pS14 is a state model, not a demonstrated molecular switch",
   "papers_named": [],
   "pmids": [
@@ -14334,7 +14448,7 @@
   "claims_named": [
    "CLAIM 031"
   ],
-  "digest": "66dada8da6462fce",
+  "digest": "53c74bfbf4062e30",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -14351,7 +14465,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-059",
-  "origin_line": 1526,
+  "origin_line": 1529,
   "origin_title": "DL-MECH-059 — A dual diagnosis prevents WWOX-specific attributions",
   "papers_named": [
    "PAPER 173"
@@ -14389,7 +14503,7 @@
   "claims_named": [
    "CLAIM 031"
   ],
-  "digest": "75a5484c1eaf2fa7",
+  "digest": "ec29bd76e632c107",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -14404,7 +14518,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-060",
-  "origin_line": 1546,
+  "origin_line": 1549,
   "origin_title": "DL-MECH-060 — The composition of genetic positives is neither diagnostic yield nor prevalence",
   "papers_named": [],
   "pmids": [
@@ -14440,7 +14554,7 @@
    "CLAIM 009",
    "CLAIM 028"
   ],
-  "digest": "9bed495a8b9c3379",
+  "digest": "a76d90e74ee2cc43",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -14457,7 +14571,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-061",
-  "origin_line": 1566,
+  "origin_line": 1569,
   "origin_title": "DL-MECH-061 — Ca²⁺→calpain as a regulator of WWOX ABUNDANCE in an excitable neuron (NOT as a degradation pathway)",
   "papers_named": [],
   "pmids": [
@@ -14524,7 +14638,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "26be11fd3ba7d8b8",
+  "digest": "71af834b1f37ec30",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-061"
@@ -14541,7 +14655,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-062",
-  "origin_line": 1586,
+  "origin_line": 1589,
   "origin_title": "DL-MECH-062 — Neuroligin-3 in the same calpain-sensitive proteomic set",
   "papers_named": [],
   "pmids": [
@@ -14608,7 +14722,7 @@
    "CLAIM 024",
    "CLAIM 028"
   ],
-  "digest": "180b51de73b017c8",
+  "digest": "f8844facf609562a",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-011"
@@ -14629,7 +14743,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-063",
-  "origin_line": 1625,
+  "origin_line": 1629,
   "origin_title": "DL-MECH-063 — Partner topology is part of the functional state of WWOX",
   "papers_named": [],
   "pmids": [
@@ -14640,6 +14754,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -14712,6 +14827,9 @@
    ],
    "22193544": [
     "CLAIM 028"
+   ],
+   "22634283": [
+    "DL-BIO-011"
    ],
    "24369382": [
     "DL-BIO-011"
@@ -14872,7 +14990,7 @@
    "CLAIM 030",
    "CLAIM 035"
   ],
-  "digest": "95230d41a228340a",
+  "digest": "8272220beadb8dcc",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-012",
@@ -14906,7 +15024,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-064",
-  "origin_line": 1662,
+  "origin_line": 1666,
   "origin_title": "DL-MECH-064 — WWOX is a direct inhibitor of GSK3β via an Axin-like motif 388–407/L404, **S9-independent**, with Tau as effector",
   "papers_named": [],
   "pmids": [
@@ -14920,6 +15038,7 @@
    "21212533",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -15000,6 +15119,9 @@
     "DL-MECH-066"
    ],
    "21476439": [
+    "DL-MECH-019"
+   ],
+   "22634283": [
     "DL-MECH-019"
    ],
    "24308844": [
@@ -15183,7 +15305,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "d1cdc86e1bf4c775",
+  "digest": "2d182288017b3956",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-019",
@@ -15203,7 +15325,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-065",
-  "origin_line": 1675,
+  "origin_line": 1679,
   "origin_title": "DL-MECH-065 — The ERLIQ degron and GSK3β function may be **the same conformational event**",
   "papers_named": [],
   "pmids": [
@@ -15217,6 +15339,7 @@
    "21212533",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -15301,6 +15424,10 @@
     "DL-MECH-064"
    ],
    "21476439": [
+    "DL-MECH-019",
+    "DL-MECH-064"
+   ],
+   "22634283": [
     "DL-MECH-019",
     "DL-MECH-064"
    ],
@@ -15518,7 +15645,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "a9c83497312ce62b",
+  "digest": "df28c8308d367e9f",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-064"
@@ -15535,7 +15662,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-066",
-  "origin_line": 1686,
+  "origin_line": 1690,
   "origin_title": "DL-MECH-066 — The neuron-specific **GSK3β2 isoform** may resolve the historical GSK3β↔neurite contradiction (and changes the reading of lithium)",
   "papers_named": [],
   "pmids": [
@@ -15549,6 +15676,7 @@
    "21212533",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -15620,6 +15748,9 @@
     "DL-MECH-064"
    ],
    "21476439": [
+    "DL-MECH-064"
+   ],
+   "22634283": [
     "DL-MECH-064"
    ],
    "24308844": [
@@ -15790,7 +15921,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "3eb70ff3327074ed",
+  "digest": "76337bb59da944f4",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-064",
@@ -15810,7 +15941,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-067",
-  "origin_line": 1754,
+  "origin_line": 1758,
   "origin_title": "DL-MECH-067 — 🔑 WWOX binds **the Axin site**, and is therefore the class of inhibitor that the literature recommends for **sparing** the neuronal isoform",
   "papers_named": [],
   "pmids": [
@@ -15824,6 +15955,7 @@
    "21212533",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -15908,6 +16040,10 @@
     "DL-MECH-066"
    ],
    "21476439": [
+    "DL-MECH-064",
+    "DL-MECH-066"
+   ],
+   "22634283": [
     "DL-MECH-064",
     "DL-MECH-066"
    ],
@@ -16135,7 +16271,7 @@
   "claims_named": [
    "CLAIM 016"
   ],
-  "digest": "24e837a236c8bcba",
+  "digest": "9b3221578ab7bae2",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-013",
@@ -16163,7 +16299,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-068",
-  "origin_line": 1766,
+  "origin_line": 1770,
   "origin_title": "DL-MECH-068 — 🔑 **tau is a DISFAVOURED substrate for β2**, and the discriminator is the C-terminal tail: an ATP-competitive inhibitor **cannot** separate the isoforms, an Axin-site ligand can",
   "papers_named": [],
   "pmids": [
@@ -16177,6 +16313,7 @@
    "21212533",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -16276,6 +16413,11 @@
    ],
    "22193544": [
     "CLAIM 016",
+    "DL-MECH-064",
+    "DL-MECH-066",
+    "DL-MECH-067"
+   ],
+   "22634283": [
     "DL-MECH-064",
     "DL-MECH-066",
     "DL-MECH-067"
@@ -16567,7 +16709,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "4b2186bb473e1e72",
+  "digest": "0a67759a3e4dbb95",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-002",
@@ -16593,7 +16735,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-069",
-  "origin_line": 1867,
+  "origin_line": 1871,
   "origin_title": "DL-MECH-069 — 🔑 NMD efficiency may be **WWOX-dependent**, and this touches both the acceptor-site allele and the experiment designed to characterize it",
   "papers_named": [],
   "pmids": [
@@ -16607,6 +16749,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24369382",
    "24456803",
    "24520212",
@@ -16703,6 +16846,9 @@
     "DL-MECH-045"
    ],
    "22574198": [
+    "DL-MECH-045"
+   ],
+   "22634283": [
     "DL-MECH-045"
    ],
    "24369382": [
@@ -16910,7 +17056,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "ee2b9e30942b7b1e",
+  "digest": "d6f8bf232024b4f4",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-054",
@@ -16930,7 +17076,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-069b",
-  "origin_line": 1885,
+  "origin_line": 1889,
   "origin_title": "DL-MECH-069b — The WWOX 3′UTR is a regulated element, and therefore a **design choice** in any therapeutic cassette",
   "papers_named": [],
   "pmids": [
@@ -16944,6 +17090,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24369382",
    "24456803",
    "24520212",
@@ -17039,6 +17186,9 @@
     "DL-MECH-069"
    ],
    "22574198": [
+    "DL-MECH-069"
+   ],
+   "22634283": [
     "DL-MECH-069"
    ],
    "24369382": [
@@ -17248,7 +17398,7 @@
    "CLAIM 005",
    "CLAIM 026"
   ],
-  "digest": "dcd3ff36d0cb5a76",
+  "digest": "a1117e40308dd732",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-010",
@@ -17282,7 +17432,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-070",
-  "origin_line": 1900,
+  "origin_line": 1904,
   "origin_title": "DL-MECH-070 — The WWOX–lipid/trafficking–myelin bridge is a plausible synthesis, not a demonstrated causal chain",
   "papers_named": [],
   "pmids": [
@@ -17302,6 +17452,7 @@
    "21964341",
    "22193544",
    "22574198",
+   "22634283",
    "23030478",
    "23583307",
    "24369382",
@@ -17443,6 +17594,9 @@
     "DL-MECH-031"
    ],
    "22574198": [
+    "DL-MECH-031"
+   ],
+   "22634283": [
     "DL-MECH-031"
    ],
    "23030478": [
@@ -17765,7 +17919,7 @@
    "CLAIM 015",
    "CLAIM 032"
   ],
-  "digest": "26c5430879cfd9e9",
+  "digest": "603fb762fd3d61bd",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-026",
@@ -17794,7 +17948,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-071",
-  "origin_line": 1936,
+  "origin_line": 1940,
   "origin_title": "DL-MECH-071 — The *lde* rat separates neuronal number from neurite/myelin maturation, but does not demonstrate prenatality, glial autonomy or reversibility",
   "papers_named": [],
   "pmids": [
@@ -17808,6 +17962,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -17898,6 +18053,9 @@
    ],
    "22574198": [
     "CLAIM 032"
+   ],
+   "22634283": [
+    "DL-MECH-026"
    ],
    "24308844": [
     "DL-MECH-026"
@@ -18129,7 +18287,7 @@
   "claims_named": [
    "CLAIM 005"
   ],
-  "digest": "5112259d25d93163",
+  "digest": "4b0e2db4077ebc4b",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-073",
@@ -18153,7 +18311,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-072",
-  "origin_line": 1976,
+  "origin_line": 1980,
   "origin_title": "DL-MECH-072 — The murine KO defines pan-hippocampal PV vulnerability and regional NPY, with glial reactivity, but does not measure GABA, E/I, interneuron death or inflammation→seizure causality",
   "papers_named": [
    "PAPER 006"
@@ -18230,7 +18388,7 @@
   "claims_named": [
    "CLAIM 005"
   ],
-  "digest": "bfe674981b18215c",
+  "digest": "dfd56adc1fac8449",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-072",
@@ -18252,7 +18410,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-073",
-  "origin_line": 2040,
+  "origin_line": 2044,
   "origin_title": "DL-MECH-073 — The \"epileptogenesis\" chain of the murine KO does not end in a mouse: it passes through PMID 19936220 and lands in the *lde* rat",
   "papers_named": [],
   "pmids": [
@@ -18328,7 +18486,7 @@
   "claims_named": [
    "CLAIM 005"
   ],
-  "digest": "e9fb0f596ea54933",
+  "digest": "f5e4d16bb3abd9bc",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-072",
@@ -18350,7 +18508,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-074",
-  "origin_line": 2083,
+  "origin_line": 2087,
   "origin_title": "DL-MECH-074 — The systemic Wwox null at 2–3 weeks is a metabolically decompensated animal: the confounder is not plausible, it is measured",
   "papers_named": [],
   "pmids": [
@@ -18453,7 +18611,7 @@
    "CLAIM 005",
    "CLAIM 037"
   ],
-  "digest": "df5c98a9ac0fc682",
+  "digest": "ebae334c78512b6a",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-072",
@@ -18482,7 +18640,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-075",
-  "origin_line": 2126,
+  "origin_line": 2130,
   "origin_title": "DL-MECH-075 — The chain does not end in absence of proof: it ends in contrary proof. The terminal source declares that Wwox-null mice do NOT have epilepsy",
   "papers_named": [
    "PAPER 042"
@@ -18576,7 +18734,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "cba60b7b32054c32",
+  "digest": "b3399bcfbe448a7c",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-073",
@@ -18605,7 +18763,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-076",
-  "origin_line": 2192,
+  "origin_line": 2196,
   "origin_title": "DL-MECH-076 — \"Clearly excluded\": the exclusion of a systemic metabolic cause in the rat rests on an unread source whose abstract partly contradicts it",
   "papers_named": [],
   "pmids": [
@@ -18705,7 +18863,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "2e85485da68ecff3",
+  "digest": "06ba9e117fe5416b",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-074",
@@ -18728,7 +18886,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-077",
-  "origin_line": 2234,
+  "origin_line": 2238,
   "origin_title": "DL-MECH-077 — The rat is uraemic without being hypoglycaemic: the confounder is not excluded, it is displaced — and the authors offer an explanation that nobody has ever tested",
   "papers_named": [],
   "pmids": [
@@ -18820,7 +18978,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "bc554885230c251f",
+  "digest": "15fd16f64de424b6",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-075",
@@ -18843,7 +19001,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-078",
-  "origin_line": 2277,
+  "origin_line": 2281,
   "origin_title": "DL-MECH-078 — An abstract that overstates its own body, and the citation that leaned on it: *lde* dwarfism is NOT explained by GH",
   "papers_named": [],
   "pmids": [
@@ -18944,7 +19102,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "a705fbf9f1b8ee5d",
+  "digest": "897dc8d2956c5c68",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-048",
@@ -18964,7 +19122,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-083",
-  "origin_line": 2357,
+  "origin_line": 2361,
   "origin_title": "DL-MECH-083 — **The K63 chain on WWOX-K274 stabilizes it: the default that had bitten us, measured in reverse on the gene itself**",
   "papers_named": [],
   "pmids": [
@@ -19116,7 +19274,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "94cbbbb9e79b559d",
+  "digest": "80fceaf5c3737f2c",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-087"
@@ -19133,7 +19291,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-086",
-  "origin_line": 2485,
+  "origin_line": 2489,
   "origin_title": "DL-MECH-086 — The review says \"restored\" where its own primary shows ten times the wild type, and the parenthesis that would falsify it is not drawn",
   "papers_named": [],
   "pmids": [
@@ -19148,7 +19306,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "33c16eedf3720495",
+  "digest": "1b315a7e2285804b",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-090",
@@ -19168,7 +19326,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-092",
-  "origin_line": 2889,
+  "origin_line": 2893,
   "origin_title": "🔴 DL-MECH-092 — `p.R264Ter` is not a null until someone measures: it truncates **after** the MTS and **before** the catalytic site",
   "papers_named": [],
   "pmids": [
@@ -19183,6 +19341,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -19301,6 +19460,10 @@
     "DL-META-091"
    ],
    "22193544": [
+    "DL-META-091"
+   ],
+   "22634283": [
+    "DL-BIO-090",
     "DL-META-091"
    ],
    "24308844": [
@@ -19581,7 +19744,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "16b643561284e2ca",
+  "digest": "29a0426fc5fe91f7",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-008",
@@ -19610,7 +19773,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-094",
-  "origin_line": 2947,
+  "origin_line": 2951,
   "origin_title": "🔴 DL-MECH-094 — The organoid \"Warburg\" signature is confounded with the differentiation defect that the paper itself declares in the figure title",
   "papers_named": [],
   "pmids": [
@@ -19625,6 +19788,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -19740,6 +19904,9 @@
     "DL-META-091"
    ],
    "22193544": [
+    "DL-META-091"
+   ],
+   "22634283": [
     "DL-META-091"
    ],
    "24308844": [
@@ -20052,7 +20219,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "9478cc5e711ac341",
+  "digest": "009e0651a408091e",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-007",
@@ -20078,7 +20245,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-095",
-  "origin_line": 3339,
+  "origin_line": 3343,
   "origin_title": "🔴 DL-MECH-095 — Abu-Remaileh 2014 holds on the WWOX–HIF1α axis, but digoxin had been told more strongly than its panels support",
   "papers_named": [],
   "pmids": [
@@ -20088,6 +20255,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -20152,6 +20320,9 @@
     "DL-MECH-028"
    ],
    "22193544": [
+    "DL-MECH-028"
+   ],
+   "22634283": [
     "DL-MECH-028"
    ],
    "24308844": [
@@ -20311,7 +20482,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "e058c97bf218c58b",
+  "digest": "2f92a79b16fb40fe",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-094"
@@ -20328,7 +20499,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-096",
-  "origin_line": 3206,
+  "origin_line": 3210,
   "origin_title": "🔴 DL-MECH-096 — `RUNX2` downstream of `WWOX` does not have *one* sign: it has one per preparation, and it is a constraint for Track C",
   "papers_named": [],
   "pmids": [
@@ -20343,6 +20514,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -20448,6 +20620,9 @@
     "DL-MECH-094"
    ],
    "22193544": [
+    "DL-MECH-094"
+   ],
+   "22634283": [
     "DL-MECH-094"
    ],
    "24308844": [
@@ -20686,7 +20861,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "8e358869eb3bc822",
+  "digest": "b6b142100e6f6414",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-034",
@@ -20708,7 +20883,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-098",
-  "origin_line": 3355,
+  "origin_line": 3359,
   "origin_title": "🔴 DL-MECH-098 — Steinberg 2021 supports the organoid model, and demonstrates neither depolarizing GABA nor a metabolic programme separate from maturation",
   "papers_named": [
    "PAPER 039"
@@ -20725,6 +20900,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -20833,6 +21009,9 @@
     "DL-MECH-094"
    ],
    "22193544": [
+    "DL-MECH-094"
+   ],
+   "22634283": [
     "DL-MECH-094"
    ],
    "24308844": [
@@ -21085,7 +21264,7 @@
   "claims_named": [
    "CLAIM 036"
   ],
-  "digest": "3b94fd84cbc4e117",
+  "digest": "26b1e3f359aa5719",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -21100,7 +21279,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-099",
-  "origin_line": 3401,
+  "origin_line": 3405,
   "origin_title": "🔴 DL-MECH-099 — A conditional allele is not a conditional phenotype: EIIA-Cre recreates the systemic crisis of the null",
   "papers_named": [],
   "pmids": [
@@ -21148,7 +21327,7 @@
   "claims_named": [
    "CLAIM 036"
   ],
-  "digest": "220063801d76843f",
+  "digest": "ace7edfdb740d3f3",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -21163,7 +21342,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-100",
-  "origin_line": 3410,
+  "origin_line": 3414,
   "origin_title": "🔴 DL-MECH-100 — The steroid phenotype of the null has at least four compatible causes, and the paper does not separate them",
   "papers_named": [],
   "pmids": [
@@ -21210,7 +21389,7 @@
   "claims_named": [
    "CLAIM 032"
   ],
-  "digest": "682ac18060673e43",
+  "digest": "f39f1376612c0e85",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -21225,7 +21404,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-101",
-  "origin_line": 3420,
+  "origin_line": 3424,
   "origin_title": "🔴 DL-MECH-101 — Physiologically silent heterozygote and NMBA susceptibility are not opposite statements",
   "papers_named": [],
   "pmids": [
@@ -21337,7 +21516,7 @@
    "CLAIM 032",
    "CLAIM 036"
   ],
-  "digest": "1808f03c6e4ef365",
+  "digest": "c132411f9ef7e4e2",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -21354,7 +21533,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-102",
-  "origin_line": 3430,
+  "origin_line": 3434,
   "origin_title": "🔴 DL-MECH-102 — The 4/13 that grounds the Wwox-null osteosarcoma is morphological and remains in conflict with the multimodal 0/9",
   "papers_named": [],
   "pmids": [
@@ -21491,7 +21670,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "121eaad0d231fa49",
+  "digest": "88efd25737b8b098",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -21502,7 +21681,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-103",
-  "origin_line": 3372,
+  "origin_line": 3376,
   "origin_title": "🔴 DL-MECH-103 — Abu-Odeh 2016 supports the DDR competence of WWOX, but the ATM–ITCH–K63–ATR chain is not all demonstrated in the same paper",
   "papers_named": [],
   "pmids": [
@@ -21521,7 +21700,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "87f722aa19fef083",
+  "digest": "422739911aed8bad",
   "kind": "lead",
   "leads_named": [
    "DL-THER-095"
@@ -21538,7 +21717,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-104",
-  "origin_line": 3389,
+  "origin_line": 3393,
   "origin_title": "🔴 DL-MECH-104 — Salah 2013 stabilizes **ΔNp63α**, not WWOX: the inherited ITCH attribution had inverted the object",
   "papers_named": [],
   "pmids": [
@@ -21555,6 +21734,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "23370280",
    "23435430",
    "24308844",
@@ -21672,6 +21852,9 @@
     "DL-THER-095"
    ],
    "22193544": [
+    "DL-THER-095"
+   ],
+   "22634283": [
     "DL-THER-095"
    ],
    "23435430": [
@@ -21915,7 +22098,7 @@
   "claims_named": [
    "CLAIM 019"
   ],
-  "digest": "5670fe6616f5ea4a",
+  "digest": "47c780d63a7949d3",
   "kind": "lead",
   "leads_named": [
    "DL-METH-094",
@@ -21937,7 +22120,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-106",
-  "origin_line": 3541,
+  "origin_line": 3545,
   "origin_title": "DL-MECH-106 — **In SAOS-2 WWOX mRNA sits at ~45% of normal while WWOX protein is barely detectable: an mRNA-preserved / protein-lost signature the paper never connects to its own discussion of degradation**",
   "papers_named": [],
   "pmids": [
@@ -21955,6 +22138,7 @@
    "21115974",
    "21476439",
    "22193544",
+   "22634283",
    "23435430",
    "24308844",
    "24369382",
@@ -22067,6 +22251,9 @@
     "DL-METH-094"
    ],
    "22193544": [
+    "DL-METH-094"
+   ],
+   "22634283": [
     "DL-METH-094"
    ],
    "23435430": [
@@ -22323,7 +22510,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "6d4ac61dc9d9b816",
+  "digest": "d5800ce9b946d566",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -22334,7 +22521,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-107",
-  "origin_line": 3572,
+  "origin_line": 3576,
   "origin_title": "DL-MECH-107 — **WWOX has a regulatory architecture in intron 8, and after 68 deep dives this corpus has opened it exactly once**",
   "papers_named": [],
   "pmids": [
@@ -22355,7 +22542,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "247dfc743294df22",
+  "digest": "0b9b41e62fc5418e",
   "kind": "lead",
   "leads_named": [
    "DL-METH-108"
@@ -22372,7 +22559,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-111",
-  "origin_line": 3623,
+  "origin_line": 3627,
   "origin_title": "DL-MECH-111 — **A Tier C minireview defines ubiquitination as a route to the proteasome, cites ACK1, and thereby hands `DIS-001` the primary provenance it lacked — while itself remaining an instance of the false premise that had closed it**",
   "papers_named": [],
   "pmids": [
@@ -22399,7 +22586,7 @@
    "CLAIM 007",
    "CLAIM 024"
   ],
-  "digest": "07f748b32d97c7a1",
+  "digest": "176030d2d2a14010",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-111"
@@ -22422,7 +22609,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-113",
-  "origin_line": 3651,
+  "origin_line": 3655,
   "origin_title": "DL-MECH-113 — **WWOX → Smad4 at the protein level withstands hostile densitometry; the \"post-transcriptional\" mechanism attached to it rests entirely on a \"data not shown\"**",
   "papers_named": [],
   "pmids": [
@@ -22484,7 +22671,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "8c158e73d7be9260",
+  "digest": "35e42577b3775277",
   "kind": "lead",
   "leads_named": [
    "DL-METH-120"
@@ -22503,7 +22690,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-114",
-  "origin_line": 3808,
+  "origin_line": 3812,
   "origin_title": "DL-MECH-114 — A muscle-restricted AAV9 given into CSF reached the dorsal root ganglion as genomes only: no transgene RNA, no reported DRG lesion in mouse; the macaque DRG-specific grading is not printed in the paper or its supplement",
   "papers_named": [
    "PAPER 216"
@@ -22578,7 +22765,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "e12a76374e4abe99",
+  "digest": "5c78a19a66aa26f8",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-116"
@@ -22597,7 +22784,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-115",
-  "origin_line": 3852,
+  "origin_line": 3856,
   "origin_title": "DL-MECH-115 — The SDR region of WWOX carries a measured protein-binding determinant, from a laboratory independent of the three that built the corpus's WWOX enzymology",
   "papers_named": [
    "PAPER 245"
@@ -22655,7 +22842,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "f37f69c891c2979b",
+  "digest": "d6bdc9d584d4283f",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-001",
@@ -22675,7 +22862,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-116",
-  "origin_line": 3864,
+  "origin_line": 3868,
   "origin_title": "DL-MECH-116 — Assay specification for any future WWOX domain-binding measurement (method-only lead; no WWOX datum)",
   "papers_named": [],
   "pmids": [
@@ -22735,7 +22922,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "084b6ca6626ca11d",
+  "digest": "9b614ad7cb0b34e0",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -22752,7 +22939,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-117",
-  "origin_line": 3878,
+  "origin_line": 3882,
   "origin_title": "DL-MECH-117 — Where WWOX and HIF1A transcripts are uncorrelated, the WWOX/HIF1A ratio's correlations with HIF1A-induced genes are carried by HIF1A, not by WWOX",
   "papers_named": [
    "PAPER 262",
@@ -22781,7 +22968,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "8df34f2999485e6f",
+  "digest": "69045bcae8b9ed8a",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -22798,7 +22985,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-118",
-  "origin_line": 3888,
+  "origin_line": 3892,
   "origin_title": "DL-MECH-118 — The effect-allele convention at rs17797882 conflicts between the Han Chinese and the Japanese reports, and the Japanese older-control odds ratios fall below 1",
   "papers_named": [
    "PAPER 263",
@@ -22825,7 +23012,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "f58b5672bfbc8aa0",
+  "digest": "edf3e680c3f61b40",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -22844,7 +23031,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-119",
-  "origin_line": 3898,
+  "origin_line": 3902,
   "origin_title": "DL-MECH-119 — A citation chain ends in an unreproduced datum: 'WWOX is related to HOMA-beta' rests on one nominal control-only coefficient",
   "papers_named": [
    "PAPER 263",
@@ -22877,7 +23064,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "6645f3fea60ffb92",
+  "digest": "61647ad2da10f7c0",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -22892,7 +23079,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-120",
-  "origin_line": 3908,
+  "origin_line": 3912,
   "origin_title": "DL-MECH-120 — The sign of the metabolic target in WWOX loss must be fixed by a brain measurement before any dietary rationale is chosen",
   "papers_named": [
    "PAPER 273"
@@ -22912,7 +23099,7 @@
   "claims_named": [
    "CLAIM 042"
   ],
-  "digest": "5e761be4e01c5657",
+  "digest": "48835c2098d65c1b",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -22931,7 +23118,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-121",
-  "origin_line": 3918,
+  "origin_line": 3922,
   "origin_title": "DL-MECH-121 — A ketogenic-diet response does not identify the mechanism of a lesion",
   "papers_named": [
    "PAPER 268",
@@ -22964,7 +23151,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "06f02a548c8bd387",
+  "digest": "cbad9843097cb529",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -22979,7 +23166,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-122",
-  "origin_line": 3928,
+  "origin_line": 3932,
   "origin_title": "DL-MECH-122 — Timing reverses the sign of a HIF1A intervention in hypoxic brain",
   "papers_named": [
    "PAPER 275"
@@ -23001,7 +23188,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "e3cfd9c871cb81c3",
+  "digest": "28087737998ea66b",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23016,7 +23203,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-123",
-  "origin_line": 3938,
+  "origin_line": 3942,
   "origin_title": "DL-MECH-123 — Brain lactate in P7 pups of fructose-fed dams is about 2.5-fold higher after a fructose injection, so a lactate difference in a Wwox-null brain is not by itself a HIF1A-driven glycolytic shift",
   "papers_named": [
    "PAPER 276"
@@ -23039,7 +23226,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "03307807851c7111",
+  "digest": "4e87d57da916ad50",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23056,7 +23243,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-124",
-  "origin_line": 3948,
+  "origin_line": 3952,
   "origin_title": "DL-MECH-124 — Two microglial fructose routes disagree: hexokinase to F6P in neonatal hypo-phagocytic microglia against KHK to NOX4-ROS shown in pup-derived primary microglia and BV2 cells, with an adult-mouse hippocampal knockdown that is not microglia-specific",
   "papers_named": [
    "PAPER 276",
@@ -23087,7 +23274,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "dff55589ac854a6e",
+  "digest": "8476e53d1cc877a0",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23102,7 +23289,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-125",
-  "origin_line": 3958,
+  "origin_line": 3962,
   "origin_title": "DL-MECH-125 — PUFA-triglyceride and lipid-droplet bridge: if WWOX deficiency limits oxidative phosphorylation even mildly, a lipid-droplet and PUFA-TG signature with higher GPX4 would follow",
   "papers_named": [
    "PAPER 283"
@@ -23127,7 +23314,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "36e85bbd9875f92a",
+  "digest": "d335aa034eebe8c1",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23142,7 +23329,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-126",
-  "origin_line": 3968,
+  "origin_line": 3972,
   "origin_title": "DL-MECH-126 — Replication-stress hypomorph dose: chronic low-dose replication stress lowers WWOX transcript by about 40 percent in a dividing non-cancer human cell type",
   "papers_named": [
    "PAPER 280"
@@ -23167,7 +23354,7 @@
   "claims_named": [
    "CLAIM 029"
   ],
-  "digest": "7da72a3127fdd37d",
+  "digest": "d68fb43e5d01dc7d",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23184,7 +23371,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-127",
-  "origin_line": 3978,
+  "origin_line": 3982,
   "origin_title": "DL-MECH-127 — Junction microhomology of human WWOX copy-number alleles scored against a chance model, with PARK2 as comparator",
   "papers_named": [
    "PAPER 288"
@@ -23225,7 +23412,7 @@
   "claims_named": [
    "CLAIM 010"
   ],
-  "digest": "f2bdc5d7b14b1570",
+  "digest": "30e847ab9cfb6cef",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23243,7 +23430,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-128",
-  "origin_line": 3988,
+  "origin_line": 3992,
   "origin_title": "DL-MECH-128 — BNIP3 and BNIP3L under WWOX loss: transcript plus LC3/TOMM20 colocalisation in the WWOX-deficient lines",
   "papers_named": [
    "PAPER 289"
@@ -23269,7 +23456,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "b07750d09a1e0d7f",
+  "digest": "15459d7667e27c5e",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23284,7 +23471,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-129",
-  "origin_line": 3998,
+  "origin_line": 4002,
   "origin_title": "DL-MECH-129 — Iron observables in WWOX case reports: scan reports already in the repository for ferritin, haemoglobin or susceptibility imaging; record 'none stated' per report",
   "papers_named": [
    "PAPER 290"
@@ -23306,7 +23493,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "aa202b968dda3052",
+  "digest": "e6cb6f3f92cce7d7",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23321,7 +23508,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-130",
-  "origin_line": 4008,
+  "origin_line": 4012,
   "origin_title": "DL-MECH-130 — MAM terms against the WWOX interactome: look up the seven tether and channel proteins in the interactome paper already receipted",
   "papers_named": [
    "PAPER 285"
@@ -23344,7 +23531,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "790466fb17fa3c9f",
+  "digest": "b2fd6b0e80622998",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23359,7 +23546,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-131",
-  "origin_line": 4018,
+  "origin_line": 4022,
   "origin_title": "DL-MECH-131 — Total WWOX beside pTyr33-WWOX with an inactive-peptide arm would separate peptide inhibition from WWOX consumption",
   "papers_named": [
    "PAPER 097"
@@ -23381,7 +23568,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "ee5dba369da4c923",
+  "digest": "8872d8000cbdb56d",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23396,7 +23583,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-132",
-  "origin_line": 4028,
+  "origin_line": 4032,
   "origin_title": "DL-MECH-132 — Wwox-null brain HO-1, ferritin or labile iron under a registry-held HIF1A rise, independently of seizure-driven accumulation",
   "papers_named": [
    "PAPER 279"
@@ -23419,7 +23606,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "e182b6ba03ad0660",
+  "digest": "b2fa7c935d8108d2",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23438,7 +23625,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-133",
-  "origin_line": 4038,
+  "origin_line": 4042,
   "origin_title": "DL-MECH-133 — Retrieve the WWOX VABAM anchor and read its treatment histories for co-administered hormonal therapy",
   "papers_named": [
    "PAPER 003",
@@ -23471,7 +23658,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "4fc9d7afe06a9cc9",
+  "digest": "b199aecaa90a4b23",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23488,7 +23675,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-134",
-  "origin_line": 4048,
+  "origin_line": 4052,
   "origin_title": "DL-MECH-134 — ACTH-responsiveness and neurosteroid readouts (adrenal and brain DHEA, androstenedione, pregnenolone) in Wwox-null mice",
   "papers_named": [
    "PAPER 076",
@@ -23516,7 +23703,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "43d0d7b641fc6f3c",
+  "digest": "d583be20736a6202",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23537,7 +23724,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-135",
-  "origin_line": 4058,
+  "origin_line": 4062,
   "origin_title": "DL-MECH-135 — A single CSF monoamine panel (HVA, 5-HIAA, ratio, pterins, 3-O-methyldopa) with event EEG in a WWOX child with hypokinetic-rigid features, logged with drug and seizure state",
   "papers_named": [
    "PAPER 145",
@@ -23577,7 +23764,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "901d8ce4fcf5c148",
+  "digest": "fe7ea7627176791d",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23600,7 +23787,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-136",
-  "origin_line": 4102,
+  "origin_line": 4106,
   "origin_title": "DL-MECH-136 — The class label \"adrenergic\" has no direction: across five readings the same receptor family is beneficial, harmful or both",
   "papers_named": [
    "PAPER 311",
@@ -23643,7 +23830,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "bf9584d7ea6ec3c7",
+  "digest": "4bd9b262c12e98fb",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23658,7 +23845,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-137",
-  "origin_line": 4112,
+  "origin_line": 4116,
   "origin_title": "DL-MECH-137 — A post-injury alpha-adrenergic effect on lactate and glucose exists in a developing-brain model; it is the only measured adrenergic effect on a metabolic readout in this wave",
   "papers_named": [
    "PAPER 314"
@@ -23680,7 +23867,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "95afedb9088dcab1",
+  "digest": "5041d8b57cb84104",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23695,7 +23882,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-138",
-  "origin_line": 4122,
+  "origin_line": 4126,
   "origin_title": "DL-MECH-138 — A Wwox-null monoamine measurement (CSF or brain HVA, MHPG, 5-HIAA, 3-OMD) would be the cheapest first adrenergic datum",
   "papers_named": [
    "PAPER 299"
@@ -23721,7 +23908,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "c1fe10084eb7a335",
+  "digest": "cdd04945814cfc46",
   "kind": "lead",
   "leads_named": [
    "DL-METH-125"
@@ -23744,7 +23931,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-139",
-  "origin_line": 4132,
+  "origin_line": 4136,
   "origin_title": "DL-MECH-139 — A resuscitation or metabolic surrogate can move without the patient-relevant outcome: any adrenergic hypothesis for WWOX must name its outcome first",
   "papers_named": [
    "PAPER 316",
@@ -23777,7 +23964,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "fd6bdb6e0cccdcdf",
+  "digest": "ddfca02348ee6896",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23796,7 +23983,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-140",
-  "origin_line": 4152,
+  "origin_line": 4156,
   "origin_title": "DL-MECH-140 — The measurement panel a WWOX hypoglycaemia or movement-disorder case would need: glucose with insulin, glucagon, epinephrine, growth hormone, cortisol, free fatty acids and ketones at one time point, and CSF HVA, 5-HIAA, MHPG and 3-OMD with age-matched ranges",
   "papers_named": [
    "PAPER 299",
@@ -23832,7 +24019,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "3f28d56d58b2bd9e",
+  "digest": "94b60afb1a08061a",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23849,7 +24036,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-141",
-  "origin_line": 4162,
+  "origin_line": 4166,
   "origin_title": "DL-MECH-141 — Counter-regulation versus energy failure in the Wwox-null mouse cannot be separated with a glucose value alone",
   "papers_named": [
    "PAPER 005",
@@ -23875,7 +24062,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "dfa9c42125adc8ea",
+  "digest": "1966170e4ee36bb6",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23890,7 +24077,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-142",
-  "origin_line": 4172,
+  "origin_line": 4176,
   "origin_title": "DL-MECH-142 — Blood-pressure or autonomic data in WWOX-DEE cohorts are an open question; a gene-level association in one ancestry group is a reason to ask, not an answer",
   "papers_named": [
    "PAPER 324"
@@ -23914,7 +24101,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "961f9ca6465a3cb5",
+  "digest": "bc1635bec0b3c460",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23929,7 +24116,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-143",
-  "origin_line": 4182,
+  "origin_line": 4186,
   "origin_title": "DL-MECH-143 — WWOX case-report oximetry scan: reports already in the repository can be scanned for overnight oximetry, polysomnography or breathing-pattern statements, recording \"none stated\" per report",
   "papers_named": [
    "PAPER 015"
@@ -23951,7 +24138,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "334d1ef581bf7325",
+  "digest": "431f73e4eec58c50",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -23966,7 +24153,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-144",
-  "origin_line": 4192,
+  "origin_line": 4196,
   "origin_title": "DL-MECH-144 — Incubator-oxygen control for WWOX-null oligodendrocyte cultures: culture at 2 versus 20 percent oxygen",
   "papers_named": [
    "PAPER 336"
@@ -23989,7 +24176,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "762ed2acdbb71a67",
+  "digest": "a35eee02b7d6069f",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24006,7 +24193,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-145",
-  "origin_line": 4202,
+  "origin_line": 4206,
   "origin_title": "DL-MECH-145 — Tissue oxygen in a WWOX-null brain: the hyperoxia rationale of hypoxia therapy needs a measured tissue oxygen or iron-sulfur protein proxy",
   "papers_named": [
    "PAPER 325",
@@ -24034,7 +24221,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "d8b7e3c3c3b37cd7",
+  "digest": "0b326e404e842aed",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24049,7 +24236,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-146",
-  "origin_line": 4212,
+  "origin_line": 4216,
   "origin_title": "DL-MECH-146 — Task fNIRS feasibility: cortical oxygenation by fNIRS is feasible at a patient conference in older, higher-functioning patients, but its own headline conflicts with its figures, so it is a feasibility datum and not a biomarker",
   "papers_named": [
    "PAPER 333"
@@ -24070,7 +24257,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "b475e41879a30da1",
+  "digest": "9a305c7b8074ff3b",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24085,7 +24272,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-147",
-  "origin_line": 4222,
+  "origin_line": 4226,
   "origin_title": "DL-MECH-147 — Neonatal oxygen-window caution: the only trial-derived numbers in the oxygen group are preterm saturation targets, and they do not apply to a genetic encephalopathy without a stated gap",
   "papers_named": [
    "PAPER 334"
@@ -24106,7 +24293,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "45c1dc63417d444c",
+  "digest": "35d038e5008fb47d",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24125,7 +24312,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-148",
-  "origin_line": 4232,
+  "origin_line": 4236,
   "origin_title": "DL-MECH-148 — A fasting seizure-threshold experiment in a Wwox-deficient mouse, prediction fixed before data",
   "papers_named": [
    "PAPER 148",
@@ -24158,7 +24345,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "88ea328db1b6ab40",
+  "digest": "9a878db38f360d67",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24169,7 +24356,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-149",
-  "origin_line": 4242,
+  "origin_line": 4246,
   "origin_title": "DL-MECH-149 — Resolve the cell-versus-organism polarity of nutrient stress in WWOX loss: a glucose-withdrawal experiment in Wwox-null neurons",
   "papers_named": [],
   "pmids": [],
@@ -24184,7 +24371,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "0d61a12e677da284",
+  "digest": "f87183dc1343d33a",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24195,7 +24382,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-150",
-  "origin_line": 4252,
+  "origin_line": 4256,
   "origin_title": "DL-MECH-150 — pWWOX and mitochondrial readouts in a WWOX-deficient neuron exposed to 10 and 25 mM glucose, with a genetic control for the peptide",
   "papers_named": [],
   "pmids": [],
@@ -24208,7 +24395,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "056de25d965acb91",
+  "digest": "4f1093e16050111b",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24223,7 +24410,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-151",
-  "origin_line": 4264,
+  "origin_line": 4268,
   "origin_title": "DL-MECH-151 — Normalised redox readout in WWOX-depleted human neural progenitors: repeat resazurin with cell-number or protein normalisation plus a second mitochondrial readout in the same knockdown cells",
   "papers_named": [
    "PAPER 022"
@@ -24246,7 +24433,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "6672268ae2a645ce",
+  "digest": "9ad71da6edeb23b1",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24261,7 +24448,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-152",
-  "origin_line": 4274,
+  "origin_line": 4278,
   "origin_title": "DL-MECH-152 — Weight-matched or pair-fed controls for the Wwox-null fat and temperature phenotype: compare subcutaneous fat, FABP4 and core temperature in null pups against weight-matched wild-type pups or pair-fed littermates",
   "papers_named": [
    "PAPER 129"
@@ -24283,7 +24470,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "f4cca8ef9ee55629",
+  "digest": "546fc29b224ad362",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24300,7 +24487,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-153",
-  "origin_line": 4284,
+  "origin_line": 4288,
   "origin_title": "DL-MECH-153 — Direction of the G6PD and NFE2L2 contribution in the hNPC data against the mouse fibroblast redox heatmap: obtain the fold changes behind Supplementary Table 1 and compare with the early-passage Wwox-null redox set",
   "papers_named": [
    "PAPER 022",
@@ -24331,7 +24518,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "2e06f84f05979d35",
+  "digest": "9c95b92128aa4c18",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24346,7 +24533,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-154",
-  "origin_line": 4294,
+  "origin_line": 4298,
   "origin_title": "DL-MECH-154 — ROS re-measurement under NAC in Wwox-null fibroblasts: DHE flow in NAC-treated null MEFs and p53 sequencing in NAC-treated clones",
   "papers_named": [
    "PAPER 130"
@@ -24371,7 +24558,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "1e0bd31adcf06a0b",
+  "digest": "cb05efaecaa4d75a",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24386,7 +24573,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-155",
-  "origin_line": 4304,
+  "origin_line": 4308,
   "origin_title": "DL-MECH-155 — Serum-replete glucose uptake in WWOX-depleted cells: repeat the 2-deoxyglucose assay in the four oxygen and glucose conditions with and without serum and with a dose series of WWOX depletion",
   "papers_named": [
    "PAPER 023"
@@ -24408,7 +24595,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "d7d74aacda888d16",
+  "digest": "c03056e2e4b4ab07",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24425,7 +24612,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-156",
-  "origin_line": 4314,
+  "origin_line": 4318,
   "origin_title": "DL-MECH-156 — Antibody specificity for the pS14 model: blot the laboratory-made phospho-site antibodies on a WWOX-null lysate",
   "papers_named": [
    "PAPER 359",
@@ -24452,7 +24639,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "35b69aa50f7880b4",
+  "digest": "b05367a5e08fdd4a",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24467,7 +24654,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-157",
-  "origin_line": 4324,
+  "origin_line": 4328,
   "origin_title": "DL-MECH-157 — Drosophila-style enhancement in mammalian cells: test whether WWOX-null cells are more sensitive to a respiratory-chain inhibitor than matched controls at equal passage",
   "papers_named": [
    "PAPER 363"
@@ -24485,7 +24672,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "7dcc95506952d521",
+  "digest": "b690d8316c089b85",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24500,7 +24687,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-158",
-  "origin_line": 4334,
+  "origin_line": 4338,
   "origin_title": "DL-MECH-158 — eQTL allele orientation: resolve whether the GTEx \"Alt\" allele of rs12918952 is the rare A allele of the Taiwanese series",
   "papers_named": [
    "PAPER 360"
@@ -24521,7 +24708,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "ff4eca4ccbe59bd2",
+  "digest": "c3e6148ab7c45210",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24538,7 +24725,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-159",
-  "origin_line": 4344,
+  "origin_line": 4348,
   "origin_title": "DL-MECH-159 — Mitochondrial purity controls for WWOX fractions: re-run the MOLT-4 and Jurkat fractionations with a mitochondrial matrix and a cytosolic marker row and a protease-protection step",
   "papers_named": [
    "PAPER 361",
@@ -24566,7 +24753,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "634c79fc2621ab29",
+  "digest": "55d85dfc7ac22fcb",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24577,7 +24764,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-160",
-  "origin_line": 4354,
+  "origin_line": 4358,
   "origin_title": "DL-MECH-160 — Flux control for the Wwox MEF LC3 arm: LC3-II in Wwox +/+, +/- and -/- fibroblasts with and without a lysosomal inhibitor, three biological replicates",
   "papers_named": [],
   "pmids": [],
@@ -24591,7 +24778,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "30b2b798d4f16e50",
+  "digest": "6418db321fc0f3d6",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24608,7 +24795,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-161",
-  "origin_line": 4364,
+  "origin_line": 4368,
   "origin_title": "DL-MECH-161 — Same-tissue test of the Kozak variant: measure WWOX mRNA and protein by rs11545028 genotype in one tissue type with the allele frequency known",
   "papers_named": [
    "PAPER 368",
@@ -24635,7 +24822,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "1551860e06860b4a",
+  "digest": "0b6009540c2b2227",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24650,7 +24837,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-162",
-  "origin_line": 4374,
+  "origin_line": 4378,
   "origin_title": "DL-MECH-162 — Heterozygous Wwox tumour incidence in an untreated cohort with the same strain and a stated onset age, before any peptide effect is cited",
   "papers_named": [
    "PAPER 366"
@@ -24673,7 +24860,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "c24af49fe4753d4d",
+  "digest": "6d158229351112ec",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24688,7 +24875,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-163",
-  "origin_line": 4384,
+  "origin_line": 4388,
   "origin_title": "DL-MECH-163 — WWOX expression against alkylator sensitivity in the NCI-60 panel: test the weak negative correlation per cell line against copy number and methylation",
   "papers_named": [
    "PAPER 414"
@@ -24712,7 +24899,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "d61103490aefe20e",
+  "digest": "bc30a311e3ac78bb",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24727,7 +24914,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-164",
-  "origin_line": 4394,
+  "origin_line": 4398,
   "origin_title": "DL-MECH-164 — Count WWOX loss properly in the NASH-associated hepatocellular carcinoma series: per-case loss percentages at a stated threshold",
   "papers_named": [
    "PAPER 412"
@@ -24750,7 +24937,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "fd86ba7922408f48",
+  "digest": "a2997be0f6e955d2",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24765,7 +24952,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-165",
-  "origin_line": 4404,
+  "origin_line": 4408,
   "origin_title": "DL-MECH-165 — Temperature as an in vivo variable in Wwox-null pups: core temperature against body weight in weight-matched controls",
   "papers_named": [
    "PAPER 411"
@@ -24786,7 +24973,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "8af0f6aba427aa01",
+  "digest": "91821ba82fcbec57",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24803,7 +24990,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-166",
-  "origin_line": 4414,
+  "origin_line": 4418,
   "origin_title": "DL-MECH-166 — Share of WWOX among early-infantile epileptic encephalopathy: about 4 percent of an unselected-by-gene series",
   "papers_named": [
    "PAPER 117",
@@ -24830,7 +25017,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "c63f0a925e810de0",
+  "digest": "33a036f4c75ad323",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24845,7 +25032,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-167",
-  "origin_line": 4424,
+  "origin_line": 4428,
   "origin_title": "DL-MECH-167 — An intragenic WWOX deletion can be missed by exome-based testing and found by array",
   "papers_named": [
    "PAPER 425"
@@ -24867,7 +25054,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "e321bdb30164303e",
+  "digest": "21141633dd301fd5",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24882,7 +25069,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-168",
-  "origin_line": 4434,
+  "origin_line": 4438,
   "origin_title": "DL-MECH-168 — A normal neuroimaging entry is listed for one early-onset WWOX case in one series (a single table entry)",
   "papers_named": [
    "PAPER 425"
@@ -24904,7 +25091,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "89deddc53aac55e2",
+  "digest": "36844855866ea6f9",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -24931,7 +25118,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-169",
-  "origin_line": 4444,
+  "origin_line": 4448,
   "origin_title": "DL-MECH-169 — No WWOX-null amino-acid, folate, carnitine or bile-acid measurement exists: the measurement that would turn a substitute axis into evidence",
   "papers_named": [
    "PAPER 416",
@@ -24986,7 +25173,7 @@
   "claims_named": [
    "CLAIM 016"
   ],
-  "digest": "b69e4811b4ed8ae2",
+  "digest": "0c172353c3077939",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-171",
@@ -25008,7 +25195,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-170",
-  "origin_line": 4456,
+  "origin_line": 4460,
   "origin_title": "DL-MECH-170 — Ethosuximide suppressed a provoked seizure genotype-specifically in the one assay that ran all three Wwox genotypes, and no follow-up exists",
   "papers_named": [],
   "pmids": [
@@ -25061,7 +25248,7 @@
   "claims_named": [
    "CLAIM 016"
   ],
-  "digest": "cb1616275b868f37",
+  "digest": "ec54ae63ef5bb111",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-170"
@@ -25080,7 +25267,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-171",
-  "origin_line": 4482,
+  "origin_line": 4486,
   "origin_title": "DL-MECH-171 — Wwox-null and neuronal-deletion hippocampus at P17 shows LOWER T-type transcripts (Cacna1i in all four comparisons; Cacna1h not consistently) [corrected 2026-10-22 from «LOWER T-type transcripts (Cacna1h, Cacna1i), not higher» by `BATCH_20261019_012` on the strength of the blind table ",
   "papers_named": [],
   "pmids": [
@@ -25192,7 +25379,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "2932215f32669b46",
+  "digest": "13039096dd8bc519",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-170"
@@ -25209,7 +25396,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-172",
-  "origin_line": 4495,
+  "origin_line": 4499,
   "origin_title": "DL-MECH-172 — A direct genotype-by-treatment test of a T-type blocker exists in one mouse mutant and runs opposite to the DL-MECH-170 direction: trimethadione's effect was much weaker in the hyperexcitable mutant [corrected 2026-10-22 from «trimethadione lost its effect in the hyperexcitable mutant»",
   "papers_named": [],
   "pmids": [
@@ -25313,7 +25500,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "0ec0ab8e7a73af31",
+  "digest": "0273ad4763455ca8",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -25334,7 +25521,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-173",
-  "origin_line": 4509,
+  "origin_line": 4513,
   "origin_title": "DL-MECH-173 — Integrated stress response in WWOX loss: the fly Atf4 rise needs amyloid and the one human knockout transcriptome shows the ATF4/ISR target set LOWER than chance, so no signed human ISR readout exists (NOT WWOX-DEE evidence for the fly part)",
   "papers_named": [
    "PAPER 022",
@@ -25376,7 +25563,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "56d49642da348a32",
+  "digest": "ebb5bb8541fa50a7",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -25387,7 +25574,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-174",
-  "origin_line": 4543,
+  "origin_line": 4548,
   "origin_title": "DL-MECH-174 — A six-gene glycolysis and lactate module built in two human WWOX-loss transcript systems does not transfer conclusively to the P47T mouse deposit, and a bounded network comparison found no added value for a signed network or for four duplicate HIF1A edges labelled 'WWOX-enriched' in IT",
   "papers_named": [],
   "pmids": [],
@@ -25404,7 +25591,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "7b2d7eff122c63b2",
+  "digest": "b81bb4bbc7bd3430",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-173"
@@ -25421,7 +25608,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-175",
-  "origin_line": 4557,
+  "origin_line": 4562,
   "origin_title": "DL-MECH-175 — The sign of a mitochondrial-origin integrated stress response depends on the lesion: AFG3L2 evidence points to protective, PARS2 evidence to harmful, and neither fixes a prior for WWOX (EXPLORATORY, OTHER_DISEASE_PRECEDENT)",
   "papers_named": [],
   "pmids": [
@@ -25461,7 +25648,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "a6e34de5bb1363aa",
+  "digest": "e7910b9c7fc9b177",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-173"
@@ -25478,7 +25665,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-176",
-  "origin_line": 4569,
+  "origin_line": 4574,
   "origin_title": "DL-MECH-176 — ATF4 protein and phospho-eIF2a rise within minutes of mGluR activation in neurons without a change in ATF4 mRNA, so a raised ATF4 protein in a hyperexcitable WWOX system needs an activity-silencing control (EXPLORATORY, OTHER_DISEASE_PRECEDENT)",
   "papers_named": [],
   "pmids": [
@@ -25516,7 +25703,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "6d31247b2becd924",
+  "digest": "8afe495a7923c31e",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-173"
@@ -25533,7 +25720,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-177",
-  "origin_line": 4581,
+  "origin_line": 4586,
   "origin_title": "DL-MECH-177 — Post-onset restoration of circuit and behaviour endpoints is shown for Shank3 (same gene, within-animal) and Meis2 (a different gene, bypass) but not for Csnk2b, which supports an endpoint-class hypothesis for WWOX, not a finding (EXPLORATORY, OTHER_DISEASE_PRECEDENT)",
   "papers_named": [],
   "pmids": [
@@ -25569,7 +25756,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "fb470f33ecea3ed4",
+  "digest": "8161c2f260626bbb",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -25580,7 +25767,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-178",
-  "origin_line": 4639,
+  "origin_line": 4644,
   "origin_title": "DL-MECH-178 — HIF axis in the WWOX-deficient glycolytic shift: a mechanism experiment, not a treatment; step 0 is the missing measurement of HIF-1 alpha and HIF-2 alpha protein by compartment and oxygen condition in WWOX-deficient versus corrected neural cells",
   "papers_named": [],
   "pmids": [],
@@ -25596,7 +25783,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "40f46a42efda21d5",
+  "digest": "a9e9ac23cd0ee073",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -25607,7 +25794,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-179",
-  "origin_line": 4651,
+  "origin_line": 4656,
   "origin_title": "DL-MECH-179 — MYC level versus MYC occupancy at early-neuron genes across the knockout, SCAR12-class and corrected organoid lines: a readout that separates a MYC driver from a disengaged MYC level (cross-line contrast, no compound)",
   "papers_named": [],
   "pmids": [
@@ -25624,7 +25811,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "dc529bb317ea9ad9",
+  "digest": "d4bd35e17db86e55",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -25635,7 +25822,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-180",
-  "origin_line": 4661,
+  "origin_line": 4666,
   "origin_title": "DL-MECH-180 — One measurement set in the existing Wwox-null / neuronal-rescue mouse cohort that separates an endocrine IGF-1 deficit from growth failure secondary to seizures, feeding or metabolic derangement, and from a tissue-autonomous effect: serum IGF-1 and GH read against weight-matched contro",
   "papers_named": [],
   "pmids": [
@@ -25654,7 +25841,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "327ea3b3741fed92",
+  "digest": "fa581fe79f02bc37",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -25665,7 +25852,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-181",
-  "origin_line": 4671,
+  "origin_line": 4676,
   "origin_title": "DL-MECH-181 — Composition-graded versus allele-general signatures across axes in WWOX-deficient human organoids: within-radial-glia contrasts across knockout, SCAR12-class and WOREE-class lines separate a signature that scales with the progenitor fraction from one that does not",
   "papers_named": [],
   "pmids": [
@@ -25683,7 +25870,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "f4d780cac4bc250b",
+  "digest": "7b71710dc65076ec",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -25694,7 +25881,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MECH-182",
-  "origin_line": 4681,
+  "origin_line": 4686,
   "origin_title": "DL-MECH-182 — A guanidine-hydrazone compound class (Sephin1, guanabenz) as a possible second class of ifenprodil-site GluN2B modulators: a second, ISR-independent action that is established in neurons and a subunit action that is not",
   "papers_named": [],
   "pmids": [
@@ -25715,7 +25902,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "7355ef0778462c9d",
+  "digest": "691470ee2fc3705a",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -25726,7 +25913,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-META-088",
-  "origin_line": 2511,
+  "origin_line": 2515,
   "origin_title": "DL-META-088 — Two non-refereed sources, the same status, two different treatments two pages apart",
   "papers_named": [],
   "pmids": [
@@ -25745,7 +25932,7 @@
   "claims_named": [
    "CLAIM 019"
   ],
-  "digest": "cca1d00fc5ec9797",
+  "digest": "93be8b7104714e5d",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-085",
@@ -25776,7 +25963,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-META-091",
-  "origin_line": 2761,
+  "origin_line": 2765,
   "origin_title": "🔴 DL-META-091 — Johannsen 2018 was never read, and the model rests on it 21 times",
   "papers_named": [],
   "pmids": [
@@ -25791,6 +25978,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -25913,6 +26101,11 @@
     "DL-MECH-037"
    ],
    "22193544": [
+    "DL-MECH-029",
+    "DL-MECH-037"
+   ],
+   "22634283": [
+    "DL-BIO-090",
     "DL-MECH-029",
     "DL-MECH-037"
    ],
@@ -26251,7 +26444,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "4e3bd0dafcef30eb",
+  "digest": "c16496d65cf5acae",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-085"
@@ -26268,7 +26461,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-META-093",
-  "origin_line": 2920,
+  "origin_line": 2924,
   "origin_title": "DL-META-093 — Three ways in which a paper's summary is not its data, all three in the same article",
   "papers_named": [],
   "pmids": [
@@ -26444,7 +26637,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "ea86babf5b993e10",
+  "digest": "91748e4bd33c3e4f",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -26455,7 +26648,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-META-097",
-  "origin_line": 3253,
+  "origin_line": 3257,
   "origin_title": "🔴 DL-META-097 — The heterozygote is silent at the organism level and halved at the tissue level, **in the same paper**: \"unaffected carrier\" is a statement about the instrument",
   "papers_named": [],
   "pmids": [
@@ -26469,7 +26662,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "22c37cf7f4560ccc",
+  "digest": "b15d97241653ca03",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -26480,7 +26673,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-META-098",
-  "origin_line": 3292,
+  "origin_line": 3296,
   "origin_title": "🔴 DL-META-098 — A null without a named test that supports an entire phenotype, and the legend that inverts the genotypes",
   "papers_named": [],
   "pmids": [
@@ -26494,7 +26687,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "81979aa8f1eddda7",
+  "digest": "92f295e24e3a960d",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-078"
@@ -26511,7 +26704,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-079",
-  "origin_line": 2309,
+  "origin_line": 2313,
   "origin_title": "DL-METH-079 — A **title** that states the opposite of its own paper, and travels further than any other surface",
   "papers_named": [],
   "pmids": [
@@ -26592,7 +26785,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "eb38ebaefad5d7d2",
+  "digest": "d47e5a446f6b37bd",
   "kind": "lead",
   "leads_named": [
    "DL-METH-079"
@@ -26609,7 +26802,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-081",
-  "origin_line": 2331,
+  "origin_line": 2335,
   "origin_title": "DL-METH-081 — **Title surfaces get inverted, the science does not**: second consecutive occurrence, and now it is a class",
   "papers_named": [],
   "pmids": [
@@ -26696,7 +26889,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "f9a91758cd3a56c2",
+  "digest": "58bf99ae88bd92f1",
   "kind": "lead",
   "leads_named": [
    "DL-METH-079",
@@ -26716,7 +26909,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-082",
-  "origin_line": 2343,
+  "origin_line": 2347,
   "origin_title": "DL-METH-082 — **A pair is a contradiction only if the panel that falsifies it is the one the sentence cites**",
   "papers_named": [],
   "pmids": [
@@ -26819,7 +27012,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "4ff3e4f1cea1a3d5",
+  "digest": "3fd1537b38b0b24d",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-083",
@@ -26849,7 +27042,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-084",
-  "origin_line": 2379,
+  "origin_line": 2383,
   "origin_title": "DL-METH-084 — **Two papers from the same laboratory contradict each other on the direction of HDR, say so in print, and the published explanation is incomplete**",
   "papers_named": [],
   "pmids": [
@@ -27016,7 +27209,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "a64c37e4b1f687f3",
+  "digest": "8dc0d2d10bce21f9",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-096",
@@ -27049,7 +27242,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-093",
-  "origin_line": 3172,
+  "origin_line": 3176,
   "origin_title": "DL-METH-093 — **The three-link chain: the claim is firmest where provenance is thinnest, and it crosses different laboratories**",
   "papers_named": [],
   "pmids": [
@@ -27064,6 +27257,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "23435430",
    "24308844",
    "24369382",
@@ -27187,6 +27381,10 @@
     "DL-METH-097"
    ],
    "22193544": [
+    "DL-MECH-096",
+    "DL-METH-097"
+   ],
+   "22634283": [
     "DL-MECH-096",
     "DL-METH-097"
    ],
@@ -27492,7 +27690,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "24691922e6bc6897",
+  "digest": "00be7a2c06253f01",
   "kind": "lead",
   "leads_named": [
    "DL-METH-084",
@@ -27519,7 +27717,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-094",
-  "origin_line": 3440,
+  "origin_line": 3444,
   "origin_title": "DL-METH-094 — **Authorship is not a sufficient condition of erosion: the evidence is internal to a single paper. On the model figure it remains a hypothesis replicated twice**",
   "papers_named": [],
   "pmids": [
@@ -27534,6 +27732,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "23435430",
    "24308844",
    "24369382",
@@ -27652,6 +27851,9 @@
     "DL-METH-093"
    ],
    "22193544": [
+    "DL-METH-093"
+   ],
+   "22634283": [
     "DL-METH-093"
    ],
    "23435430": [
@@ -27916,7 +28118,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "f80c7415d1e2cfb9",
+  "digest": "6a73bbb799dcf68e",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-083",
@@ -27936,7 +28138,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-096",
-  "origin_line": 2634,
+  "origin_line": 2638,
   "origin_title": "DL-METH-096 — **An author's commentary on their own paper is not a summary: the epistemic mode degrades, and asymmetrically**",
   "papers_named": [],
   "pmids": [
@@ -28101,7 +28303,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "c90caf128902be9f",
+  "digest": "30d4ee2e71ebaafd",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-092",
@@ -28128,7 +28330,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-097",
-  "origin_line": 2648,
+  "origin_line": 2652,
   "origin_title": "DL-METH-097 — **In nine surfaces out of thirty-four the captions sit OUTSIDE the `<body>`, and whoever reads with the `<body>` never sees them**",
   "papers_named": [],
   "pmids": [
@@ -28143,6 +28345,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -28256,6 +28459,10 @@
     "DL-META-091"
    ],
    "22193544": [
+    "DL-MECH-092",
+    "DL-META-091"
+   ],
+   "22634283": [
     "DL-MECH-092",
     "DL-META-091"
    ],
@@ -28543,7 +28750,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "2f0b895a491f7adb",
+  "digest": "6932ebdecd9ed1f6",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-106",
@@ -28567,7 +28774,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-098",
-  "origin_line": 3483,
+  "origin_line": 3487,
   "origin_title": "DL-METH-098 — **Not only the mode: also the AMPLITUDE. A figure title generalizes to \"in osteosarcoma\" what the paper itself declares not evident in humans**",
   "papers_named": [],
   "pmids": [
@@ -28585,6 +28792,7 @@
    "21115974",
    "21476439",
    "22193544",
+   "22634283",
    "23435430",
    "24308844",
    "24369382",
@@ -28703,6 +28911,9 @@
     "DL-METH-094"
    ],
    "22193544": [
+    "DL-METH-094"
+   ],
+   "22634283": [
     "DL-METH-094"
    ],
    "23435430": [
@@ -28951,7 +29162,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "a45eef1f8773a76f",
+  "digest": "709cfcb7f220054c",
   "kind": "lead",
   "leads_named": [
    "DL-METH-094"
@@ -28968,7 +29179,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-107",
-  "origin_line": 3554,
+  "origin_line": 3558,
   "origin_title": "DL-METH-107 — a scope failure that modality screens cannot catch, plus the supplement rule it demonstrates",
   "papers_named": [],
   "pmids": [
@@ -28984,6 +29195,7 @@
    "20530675",
    "21476439",
    "22193544",
+   "22634283",
    "23435430",
    "24308844",
    "24369382",
@@ -29096,6 +29308,9 @@
     "DL-METH-094"
    ],
    "22193544": [
+    "DL-METH-094"
+   ],
+   "22634283": [
     "DL-METH-094"
    ],
    "23435430": [
@@ -29344,7 +29559,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "800d5f8f31406f80",
+  "digest": "d95d3b9079b73601",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -29355,7 +29570,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-108",
-  "origin_line": 3585,
+  "origin_line": 3589,
   "origin_title": "DL-METH-108 — **An Elsevier PDF text layer substitutes `¼` for `=` and the digit `3` for `×`, and only its control characters stand between it and a surface that would verify quotes nobody wrote**",
   "papers_named": [],
   "pmids": [
@@ -29372,7 +29587,7 @@
   "claims_named": [
    "CLAIM 023"
   ],
-  "digest": "016fa587ca5b9bba",
+  "digest": "ec69f480a186e810",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-106",
@@ -29394,7 +29609,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-109",
-  "origin_line": 3596,
+  "origin_line": 3600,
   "origin_title": "DL-METH-109 — **The clinical data are there, the driver is never measured, and the only viral transcript measured sits in a supplementary figure that the text never cites**",
   "papers_named": [],
   "pmids": [
@@ -29414,6 +29629,7 @@
    "21115974",
    "21476439",
    "22193544",
+   "22634283",
    "23435430",
    "24308844",
    "24369382",
@@ -29544,6 +29760,9 @@
     "DL-MECH-106"
    ],
    "22193544": [
+    "DL-MECH-106"
+   ],
+   "22634283": [
     "DL-MECH-106"
    ],
    "23435430": [
@@ -29808,7 +30027,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "6e539f524b390625",
+  "digest": "ec3ec62dede52171",
   "kind": "lead",
   "leads_named": [
    "DL-METH-108"
@@ -29825,7 +30044,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-110",
-  "origin_line": 3610,
+  "origin_line": 3614,
   "origin_title": "DL-METH-110 — **An open-access archive can distribute figures at 532 px and at the same time deposit their 4× streams in its own rendering PDF: \"native\" resolution is a property of the route, not of the article**",
   "papers_named": [],
   "pmids": [
@@ -29846,7 +30065,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "755f6766c1616779",
+  "digest": "be484d2f73f54abd",
   "kind": "lead",
   "leads_named": [
    "DL-METH-108",
@@ -29866,7 +30085,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-112",
-  "origin_line": 3638,
+  "origin_line": 3642,
   "origin_title": "DL-METH-112 — **A caption announces the histology of the experiment's tumours and shows two panels that are **both** control arms: the experimental arm occupies zero pixels, and the absence is visible only by opening the image**",
   "papers_named": [],
   "pmids": [
@@ -29891,7 +30110,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "bf2ee8cbd47d9876",
+  "digest": "740ea3a47aa59cba",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-021"
@@ -29908,7 +30127,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-114",
-  "origin_line": 3665,
+  "origin_line": 3669,
   "origin_title": "DL-METH-114 — Which WWOX-loss endpoints are rescue READOUTS, and which are descriptions of the defect",
   "papers_named": [],
   "pmids": [
@@ -29918,6 +30137,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -29982,6 +30202,9 @@
     "DL-MECH-021"
    ],
    "22193544": [
+    "DL-MECH-021"
+   ],
+   "22634283": [
     "DL-MECH-021"
    ],
    "24308844": [
@@ -30118,7 +30341,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "5377d89e484a22e1",
+  "digest": "a2bf42cdf8b4df5f",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-098",
@@ -30140,7 +30363,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-116",
-  "origin_line": 3686,
+  "origin_line": 3690,
   "origin_title": "DL-METH-116 — Six text-versus-panel disagreements in Steinberg 2021, and what they change for those who cite it",
   "papers_named": [
    "PAPER 039"
@@ -30160,6 +30383,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -30295,6 +30519,9 @@
    ],
    "22574198": [
     "DL-THER-105"
+   ],
+   "22634283": [
+    "DL-MECH-098"
    ],
    "24308844": [
     "DL-MECH-098"
@@ -30581,7 +30808,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "07ac93004b154903",
+  "digest": "82a32ee91e45ff24",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -30606,7 +30833,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-117",
-  "origin_line": 3699,
+  "origin_line": 3703,
   "origin_title": "DL-METH-117 — A CSF-route dose carried without its scalar is not a dose, and no published scalar yet converts an adult or primate dose to an infant one",
   "papers_named": [
    "PAPER 177",
@@ -30648,7 +30875,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "c177f89f645d6779",
+  "digest": "8fe4cfcc695cbcc8",
   "kind": "lead",
   "leads_named": [
    "DL-METH-120",
@@ -30682,7 +30909,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-118",
-  "origin_line": 3720,
+  "origin_line": 3724,
   "origin_title": "DL-METH-118 — A primate dorsal-root-ganglion finding without a concurrent-control incidence is not an attribution",
   "papers_named": [
    "PAPER 178",
@@ -30750,7 +30977,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "26e81e82d90a15b6",
+  "digest": "d6a24fccb194b739",
   "kind": "lead",
   "leads_named": [
    "DL-METH-116"
@@ -30775,7 +31002,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-119",
-  "origin_line": 3742,
+  "origin_line": 3746,
   "origin_title": "DL-METH-119 — A carried quantity is not verified until it has been read in the form the publisher rendered it",
   "papers_named": [
    "PAPER 177",
@@ -30798,6 +31025,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -30934,6 +31162,9 @@
     "DL-METH-116"
    ],
    "22574198": [
+    "DL-METH-116"
+   ],
+   "22634283": [
     "DL-METH-116"
    ],
    "24308844": [
@@ -31228,7 +31459,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "b7669343b2abfa63",
+  "digest": "4423567f6a556541",
   "kind": "lead",
   "leads_named": [
    "DL-METH-118",
@@ -31254,7 +31485,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-120",
-  "origin_line": 3776,
+  "origin_line": 3780,
   "origin_title": "DL-METH-120 — A nonclinical tolerability statement is not readable without its Methods: read the immunosuppression regimen before carrying the safety sentence",
   "papers_named": [
    "PAPER 184",
@@ -31322,7 +31553,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "1be60333e31ea86d",
+  "digest": "7af07fcace90bdfe",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -31337,7 +31568,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-121",
-  "origin_line": 3828,
+  "origin_line": 3832,
   "origin_title": "DL-METH-121 — A dorsal-root-ganglion imaging endpoint exists only for storage enlargement; whether it could register vector-associated DRG degeneration is untested",
   "papers_named": [
    "PAPER 215"
@@ -31357,7 +31588,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "a7cda2dc90a31f98",
+  "digest": "201140b02ea07e26",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -31374,7 +31605,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-122",
-  "origin_line": 4068,
+  "origin_line": 4072,
   "origin_title": "DL-METH-122 — Method: canonical splice-site alleles are classified likely pathogenic on predicted loss of function without an RNA study in the two SLC18A2 case reports; the same evidential step exists for a WWOX canonical splice-acceptor allele",
   "papers_named": [
    "PAPER 306",
@@ -31402,7 +31633,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "e53c0c0ec7020334",
+  "digest": "71fd204a53fea597",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -31419,7 +31650,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-123",
-  "origin_line": 4078,
+  "origin_line": 4082,
   "origin_title": "DL-METH-123 — Method note for question 1 of the metabolic batch: species to read if a Wwox-null or P47T brain lipidomics is ever run",
   "papers_named": [
    "PAPER 252",
@@ -31450,7 +31681,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "1b8c90bcb57fe1ab",
+  "digest": "296d7eb3bccb7e58",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -31465,7 +31696,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-124",
-  "origin_line": 4088,
+  "origin_line": 4092,
   "origin_title": "DL-METH-124 — Method note: if brain sterol is ever measured in Wwox-null or P47T brain, a post-lanosterol profile by GC- or LC-MS; plasma cholesterol is not a proxy",
   "papers_named": [
    "PAPER 258"
@@ -31487,7 +31718,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "c55c8a9d5b7d9ea8",
+  "digest": "7cc0f7335fddd785",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -31502,7 +31733,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-METH-125",
-  "origin_line": 4142,
+  "origin_line": 4146,
   "origin_title": "DL-METH-125 — Method rule: an epinephrine arm needs an epinephrine-alone control and a time-matched disease-only control before a respiratory or lactate change is read as a drug effect",
   "papers_named": [
    "PAPER 318"
@@ -32181,7 +32412,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "a02604745c0aa6cb",
+  "digest": "21e9d19693110dab",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -32196,7 +32427,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MOL-007",
-  "origin_line": 388,
+  "origin_line": 390,
   "origin_title": "DL-MOL-007 — Systematic failure of symptomatic ASMs in severe WOREE → priority to disease-modifying levers",
   "papers_named": [
    "PAPER 133"
@@ -32213,7 +32444,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "2a0ec455cecb4de8",
+  "digest": "4deb3b730a766482",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -32224,7 +32455,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MOL-008",
-  "origin_line": 606,
+  "origin_line": 608,
   "origin_title": "DL-MOL-008 — pTyr33-WWOX peptide: a \"restoration\" candidate already tested in vivo in a neurological model",
   "papers_named": [],
   "pmids": [
@@ -32240,7 +32471,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "4a70ada8624cf53a",
+  "digest": "b77126bdc6a9950d",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -32251,7 +32482,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MOL-009",
-  "origin_line": 693,
+  "origin_line": 695,
   "origin_title": "DL-MOL-009 — Digoxin reverses the Wwox-dependent metabolic phenotype in vivo. An approved drug — and for exactly that reason dangerous",
   "papers_named": [],
   "pmids": [
@@ -32265,7 +32496,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "84c2b80303602f8f",
+  "digest": "df9f2829e0afe69a",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-033"
@@ -32282,7 +32513,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MOL-010",
-  "origin_line": 849,
+  "origin_line": 851,
   "origin_title": "DL-MOL-010 — The bench to test HYP-08 already exists. Only one reagent is missing, and the reference genotype has it.",
   "papers_named": [],
   "pmids": [
@@ -32292,6 +32523,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -32356,6 +32588,9 @@
     "DL-MECH-033"
    ],
    "22193544": [
+    "DL-MECH-033"
+   ],
+   "22634283": [
     "DL-MECH-033"
    ],
    "24308844": [
@@ -32503,7 +32738,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "d539e960468cd221",
+  "digest": "c89f45b79a35a3f1",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-003",
@@ -32526,7 +32761,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MOL-011",
-  "origin_line": 1069,
+  "origin_line": 1072,
   "origin_title": "🔴 DL-MOL-011 — An ASO **cannot restore a destroyed canonical acceptor site**. `TX-001` must be reclassified; the correct lever is editing.",
   "papers_named": [],
   "pmids": [
@@ -32540,6 +32775,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -32640,6 +32876,9 @@
    ],
    "22574198": [
     "DL-MECH-045",
+    "DL-MOL-013"
+   ],
+   "22634283": [
     "DL-MOL-013"
    ],
    "24308844": [
@@ -32865,7 +33104,7 @@
   "claims_named": [
    "CLAIM 019"
   ],
-  "digest": "ae503376e70fc2bd",
+  "digest": "85fd06129cb01740",
   "kind": "lead",
   "leads_named": [
    "DL-MOL-010"
@@ -32884,7 +33123,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MOL-012",
-  "origin_line": 1084,
+  "origin_line": 1087,
   "origin_title": "🟢 DL-MOL-012 — **Q230P is a recurrent hotspot (8 cases)**: a solution \"for the reference genotype\" is a solution for a sub-population",
   "papers_named": [],
   "pmids": [
@@ -32894,6 +33133,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -32958,6 +33198,9 @@
     "DL-MOL-010"
    ],
    "22193544": [
+    "DL-MOL-010"
+   ],
+   "22634283": [
     "DL-MOL-010"
    ],
    "24308844": [
@@ -33111,7 +33354,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "68c9b0a3b2fdce76",
+  "digest": "f51107c462b8b8bf",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-046",
@@ -33131,7 +33374,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-MOL-013",
-  "origin_line": 1120,
+  "origin_line": 1123,
   "origin_title": "DL-MOL-013 — VERDICT on the ASO thesis: **it holds**, with an RNA route I had not considered",
   "papers_named": [],
   "pmids": [
@@ -33145,6 +33388,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -33246,6 +33490,9 @@
     "DL-MECH-046"
    ],
    "22574198": [
+    "DL-MECH-046"
+   ],
+   "22634283": [
     "DL-MECH-046"
    ],
    "24308844": [
@@ -33763,7 +34010,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "684aa5255dc2756a",
+  "digest": "6a78358eb685bb76",
   "kind": "lead",
   "leads_named": [
    "DL-REPO-001",
@@ -33785,7 +34032,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-REPO-003",
-  "origin_line": 3791,
+  "origin_line": 3795,
   "origin_title": "DL-REPO-003 — A curated database says valproate LOWERS WWOX expression in Homo sapiens (cell or tissue type not given; per the deposited sheet), and the paper that carries the row states the opposite: the direction is a reading debt, not a lead",
   "papers_named": [
    "PAPER 222"
@@ -33987,7 +34234,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "72a82fed44de1d9d",
+  "digest": "b9ba632593878613",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-008",
@@ -34011,7 +34258,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-REPO-004",
-  "origin_line": 4524,
+  "origin_line": 4529,
   "origin_title": "DL-REPO-004 — LDH lowering rescued fly locomotion once in the amyloid-plus-Wwox-reduction genotype; the approved paediatric epilepsy drug usually linked to LDH inhibits it only weakly in the retrieved measurements (NOT WWOX-DEE evidence)",
   "papers_named": [
    "PAPER 567",
@@ -34024,6 +34271,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -34092,6 +34340,9 @@
     "DL-BIO-008"
    ],
    "22193544": [
+    "DL-BIO-008"
+   ],
+   "22634283": [
     "DL-BIO-008"
    ],
    "24308844": [
@@ -34261,7 +34512,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "688960b6152e25c7",
+  "digest": "c29acd8d6a53a968",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-173",
@@ -34282,7 +34533,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-REPO-005",
-  "origin_line": 4592,
+  "origin_line": 4597,
   "origin_title": "DL-REPO-005 — IT9 P1 question set: seven questions and 131 seed rows of WWOX observations are now the input of candidate generation, and the six IT7 readout genes are seeds under an evaluation guard (EXPLORATORY, COMPUTATIONAL_RESULT, research material)",
   "papers_named": [],
   "pmids": [
@@ -34322,7 +34573,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "dc1f99e9053cf5e0",
+  "digest": "4dbbda162279af16",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-174"
@@ -34339,7 +34590,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-REPO-006",
-  "origin_line": 4604,
+  "origin_line": 4609,
   "origin_title": "DL-REPO-006 — IT9 P2 method note: WWOX-loss seeds enter a signed-propagation engine and move scores with exact attribution, and the provenance-repaired version types edges by record mode, resolves targets by identifier and flags prodrugs, with no truth to test against (EXPLORATORY, COMPUTATIONAL_RES",
   "papers_named": [],
   "pmids": [],
@@ -34356,7 +34607,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "1aac033d22993362",
+  "digest": "a567cf4dc619b4aa",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-174"
@@ -34373,7 +34624,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-REPO-007",
-  "origin_line": 4615,
+  "origin_line": 4620,
   "origin_title": "DL-REPO-007 — IT9 P3 funnel note: 'resolved to usable' is an intersection of 4,038 families and not a nested count, 12,560 of 40,268 families were examined, and two coding limits (a PDK1 alias and a missing molecular-glue action type) produce wrong proposals (EXPLORATORY, COMPUTATIONAL_RESULT, resea",
   "papers_named": [],
   "pmids": [],
@@ -34390,7 +34641,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "0f6806285ffea996",
+  "digest": "65c8504d2a17af90",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-072",
@@ -34411,7 +34662,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-REPO-008",
-  "origin_line": 4626,
+  "origin_line": 4631,
   "origin_title": "DL-REPO-008 — IT9 P4 cross-cutting lesson: generated proposals fail in five ways that a mode or identity filter does not all see, and the Q6 MYC seed is weak for direction only (EXPLORATORY, COMPUTATIONAL_RESULT, research material)",
   "papers_named": [],
   "pmids": [
@@ -34491,7 +34742,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "4564a6940545a60b",
+  "digest": "3b01792722ca54c2",
   "kind": "lead",
   "leads_named": [
    "DL-METH-079"
@@ -34508,7 +34759,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-THER-080",
-  "origin_line": 2320,
+  "origin_line": 2324,
   "origin_title": "DL-THER-080 — Simvastatin→MCM7 in *Wwox/Trp53*-null osteosarcoma: a repurposing seed, with its limits attached",
   "papers_named": [],
   "pmids": [
@@ -34597,7 +34848,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "8ec7f8e7e8fc94fd",
+  "digest": "4f7a324fc091a62d",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-086"
@@ -34614,7 +34865,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-THER-087",
-  "origin_line": 2495,
+  "origin_line": 2499,
   "origin_title": "DL-THER-087 — The WPRE loop closes inside a single document, and neither end cites the other",
   "papers_named": [],
   "pmids": [
@@ -34632,7 +34883,7 @@
   "claims_named": [
    "CLAIM 003"
   ],
-  "digest": "9710a4f56411b3d7",
+  "digest": "0ce27573096ffbf6",
   "kind": "lead",
   "leads_named": [
    "DL-MECH-078",
@@ -34661,7 +34912,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-THER-089",
-  "origin_line": 2411,
+  "origin_line": 2415,
   "origin_title": "DL-THER-089 — A51, first pharmacological intervention on a WWOX-deficient human neural model: it recovers progenitors and not layer neurons",
   "papers_named": [],
   "pmids": [
@@ -34824,7 +35075,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "2a370266b80ba2ba",
+  "digest": "dcff108311fdc2e8",
   "kind": "lead",
   "leads_named": [
    "DL-BIO-001",
@@ -34862,7 +35113,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-THER-095",
-  "origin_line": 3020,
+  "origin_line": 3024,
   "origin_title": "🔴 DL-THER-095 — ITCH **raises** WWOX abundance, and no canonical file says so: `DIS-003` has a downstream handle it never named",
   "papers_named": [],
   "pmids": [
@@ -34879,6 +35130,7 @@
    "19936220",
    "21476439",
    "22193544",
+   "22634283",
    "23370280",
    "23435430",
    "24308844",
@@ -34995,6 +35247,9 @@
     "DL-META-091"
    ],
    "22193544": [
+    "DL-META-091"
+   ],
+   "22634283": [
     "DL-META-091"
    ],
    "23435430": [
@@ -35297,7 +35552,7 @@
    "CLAIM 011",
    "CLAIM 032"
   ],
-  "digest": "09652d8692cc9a07",
+  "digest": "73354517152de9f1",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -35316,7 +35571,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-THER-105",
-  "origin_line": 3502,
+  "origin_line": 3506,
   "origin_title": "DL-THER-105 — **WWOX rescue is not monotonic across all endpoints: it normalizes two cortical layer markers out of three and EXCEEDS wild type on the third**",
   "papers_named": [],
   "pmids": [
@@ -35457,7 +35712,7 @@
   "claims_named": [
    "CLAIM 001"
   ],
-  "digest": "fbd653f7a574a8a9",
+  "digest": "ae048c3afb40c36a",
   "kind": "lead",
   "leads_named": [
    "DL-METH-107"
@@ -35478,7 +35733,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-THER-106",
-  "origin_line": 3560,
+  "origin_line": 3564,
   "origin_title": "DL-THER-106 — **A responder subset to antiepileptic therapy exists in the published WOREE cohort, is visible only in the supplement, and the review's running text states the opposite as a flat negative**",
   "papers_named": [
    "PAPER 040"
@@ -35496,6 +35751,7 @@
    "20530675",
    "21476439",
    "22193544",
+   "22634283",
    "23435430",
    "24308844",
    "24369382",
@@ -35620,6 +35876,9 @@
     "DL-METH-107"
    ],
    "22193544": [
+    "DL-METH-107"
+   ],
+   "22634283": [
     "DL-METH-107"
    ],
    "23435430": [
@@ -35890,7 +36149,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "3deb6afabe91e694",
+  "digest": "3784e601ff9f041f",
   "kind": "lead",
   "leads_named": [],
   "linkage": {
@@ -35901,7 +36160,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-THER-115",
-  "origin_line": 3675,
+  "origin_line": 3679,
   "origin_title": "DL-THER-115 — Three organisms, one direction: WWOX restoration RAISES apoptotic sensitivity under stress",
   "papers_named": [],
   "pmids": [
@@ -35923,7 +36182,7 @@
  {
   "axis": "all",
   "claims_named": [],
-  "digest": "e23b05ae2a10575e",
+  "digest": "644a73b512504b20",
   "kind": "lead",
   "leads_named": [
    "DL-METH-118",
@@ -35959,7 +36218,7 @@
   },
   "origin_file": "disease-models/wwox/research/discovery_ledger_current.md",
   "origin_id": "DL-THER-116",
-  "origin_line": 3762,
+  "origin_line": 3766,
   "origin_title": "DL-THER-116 — Two endpoints, two dials: a CSF-route AAV programme may be able to treat the ganglion infiltrate and the ganglion neuron loss as separately controllable",
   "papers_named": [
    "PAPER 183",
@@ -36029,7 +36288,7 @@
    "EB-MTOR-AX-01"
   ],
   "decisive_test": "a protein-level mTORC1 readout (pS6, p4E-BP1) in a WWOX-deficient neuronal",
-  "digest": "e14224930b6a9a53",
+  "digest": "a861fea0088a46f5",
   "intervention": "*`INSUFFICIENT` — mai misurato a livello proteico in alcun sistema WWOX.* The reflex move in genetic DEE, imported from TSC.",
   "kind": "mechanism_record",
   "leads_named": [
@@ -36064,6 +36323,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24008736",
    "24308844",
    "24369382",
@@ -36132,6 +36392,9 @@
     "DL-MECH-034"
    ],
    "22193544": [
+    "DL-MECH-034"
+   ],
+   "22634283": [
     "DL-MECH-034"
    ],
    "24308844": [
@@ -36512,7 +36775,7 @@
    "C03_crispra_boost"
   ],
   "decisive_test": "evidence that a compound-heterozygous transcript behaves differently from the",
-  "digest": "fcda8185861e08c7",
+  "digest": "4f24b2bc477c5648",
   "intervention": "*the target is not the bottleneck.* Normal transcript with protein not detected",
   "kind": "mechanism_record",
   "leads_named": [
@@ -36551,6 +36814,7 @@
    "21964341",
    "22193544",
    "22574198",
+   "22634283",
    "23030478",
    "23583307",
    "24369382",
@@ -36667,6 +36931,9 @@
     "DL-MECH-069"
    ],
    "22574198": [
+    "DL-MECH-069"
+   ],
+   "22634283": [
     "DL-MECH-069"
    ],
    "23030478": [
@@ -36933,7 +37200,7 @@
   "claims_named": [],
   "curated_cards": [],
   "decisive_test": "Seahorse/fluxomics showing a real bioenergetic shift in donor-derived cells.",
-  "digest": "b431a983854c56a2",
+  "digest": "1e39c4a71ee2df96",
   "intervention": "*corrects/reports a biomarker, not the mechanism* — inverted: here the biomarker",
   "kind": "mechanism_record",
   "leads_named": [
@@ -36977,6 +37244,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -37045,6 +37313,9 @@
     "DL-BIO-008"
    ],
    "22193544": [
+    "DL-BIO-008"
+   ],
+   "22634283": [
     "DL-BIO-008"
    ],
    "24308844": [
@@ -37274,7 +37545,7 @@
    "I01_pdk_inhibition_dca_premise_seizure_glycaemia"
   ],
   "decisive_test": "UNKNOWN",
-  "digest": "5f681854b7acb108",
+  "digest": "5a421ff7f00b8e20",
   "intervention": "*two-hop inference* + *a safety margin that has never been measured in this",
   "kind": "mechanism_record",
   "leads_named": [
@@ -37309,6 +37580,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "23611579",
    "24308844",
    "24369382",
@@ -37372,6 +37644,9 @@
     "DL-MECH-020"
    ],
    "22193544": [
+    "DL-MECH-020"
+   ],
+   "22634283": [
     "DL-MECH-020"
    ],
    "23611579": [
@@ -37592,7 +37867,7 @@
    "C02_splice_aso"
   ],
   "decisive_test": "UNKNOWN",
-  "digest": "640164dfa86dd82a",
+  "digest": "59e3e67df37dcef3",
   "intervention": "*derived from a mechanism that does not do what the design needs.* SSOs **mask**",
   "kind": "mechanism_record",
   "leads_named": [
@@ -37624,6 +37899,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -37720,6 +37996,9 @@
     "DL-MOL-011"
    ],
    "22574198": [
+    "DL-MOL-011"
+   ],
+   "22634283": [
     "DL-MOL-011"
    ],
    "24308844": [
@@ -37936,7 +38215,7 @@
    "A01_pba_class"
   ],
   "decisive_test": "UNKNOWN",
-  "digest": "80c11a5e794474fc",
+  "digest": "213f6afde6215dea",
   "intervention": "*derived from a textbook default.* \"Misfolded protein → ERAD → chemical chaperone\"",
   "kind": "mechanism_record",
   "leads_named": [
@@ -37971,6 +38250,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -38036,6 +38316,9 @@
     "DL-MECH-037"
    ],
    "22193544": [
+    "DL-MECH-037"
+   ],
+   "22634283": [
     "DL-MECH-037"
    ],
    "24308844": [
@@ -38272,7 +38555,7 @@
    "F02_myelination_activity_sign"
   ],
   "decisive_test": "UNKNOWN",
-  "digest": "f7d152f428c67aff",
+  "digest": "f1b1bebb19570c9a",
   "intervention": "*the target is not causally downstream of WWOX in the cell being targeted* +",
   "kind": "mechanism_record",
   "leads_named": [
@@ -38306,6 +38589,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24369382",
    "24456803",
    "24520212",
@@ -38400,6 +38684,9 @@
     "DL-MECH-031"
    ],
    "22574198": [
+    "DL-MECH-031"
+   ],
+   "22634283": [
     "DL-MECH-031"
    ],
    "24369382": [
@@ -38691,7 +38978,7 @@
   ],
   "curated_cards": [],
   "decisive_test": "such a case, reported with a developmental",
-  "digest": "52e7242eb8fe4e01",
+  "digest": "d98c627a9fcb4c7e",
   "intervention": "*corrects a biomarker (seizures) but not the mechanism (development)*. **Quoted",
   "kind": "mechanism_record",
   "leads_named": [
@@ -38727,6 +39014,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -38797,6 +39085,9 @@
     "DL-MECH-039"
    ],
    "22193544": [
+    "DL-MECH-039"
+   ],
+   "22634283": [
     "DL-MECH-039"
    ],
    "24308844": [
@@ -39017,7 +39308,7 @@
   ],
   "curated_cards": [],
   "decisive_test": "UNKNOWN",
-  "digest": "360ef67d94c82f3f",
+  "digest": "ca515f59c3f5e12e",
   "intervention": "*importing a disease's dominant modality because the pathway diagram looks like that disease, without checking which way the arrow points.* CHAIN C reads like a tauopathy — WWOX loss → GSK3β de-repressed → pTau S396/S404 up (`CLAIM 035`, `DL-MECH-019`) — and tauopathy's dominant modality is **tau-lowering**. In the only system where the question was asked, tau-lowering **removes the benefit of bot",
   "kind": "mechanism_record",
   "leads_named": [
@@ -39060,6 +39351,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -39168,6 +39460,9 @@
    ],
    "22574198": [
     "DL-MECH-069"
+   ],
+   "22634283": [
+    "DL-MECH-019"
    ],
    "24308844": [
     "DL-MECH-019"
@@ -42412,7 +42707,7 @@
    "EB-KD-01"
   ],
   "decisive_test": "**Seahorse OCR/ECAR on donor-derived fibroblasts/LCL vs control** — a general bioenergetic screen, NOT PDH-specific and not the only possible falsifier (correction 2026-10-27: add PDH activity in a phosphorylation-preserving lysate, phospho-PDHA1, 13C-glucose/ketone tracing, pyruvate/lactate ratio, NADH/NAD+). Second test: Seahorse on the existing WWOX-KO organoids (human neural, but a different m",
-  "digest": "4c0bfa7b61abf17f",
+  "digest": "065b988c32ffa80e",
   "intervention": "ketogenic diet",
   "kind": "mechanism_record",
   "leads_named": [
@@ -42444,6 +42739,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -42509,6 +42805,9 @@
     "DL-MECH-020"
    ],
    "22193544": [
+    "DL-MECH-020"
+   ],
+   "22634283": [
     "DL-MECH-020"
    ],
    "24308844": [
@@ -42961,7 +43260,7 @@
   "claims_named": [],
   "curated_cards": [],
   "decisive_test": "**first**, characterize the real transcript: junction-spanning RT-PCR ± NMD block, amplicon sequencing, long-read if multiple isoforms appear. **No editing-vs-anything choice may precede this.** Then: PAM availability and bystander-cytosine survey at the locus",
-  "digest": "2e82112f30e3cd69",
+  "digest": "ffac5b21861172e8",
   "intervention": "cytosine base editor (C→T on the antisense strand) or prime editor",
   "kind": "mechanism_record",
   "leads_named": [
@@ -42996,6 +43295,7 @@
    "21476439",
    "22193544",
    "22574198",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -43097,6 +43397,9 @@
     "DL-MOL-013"
    ],
    "22574198": [
+    "DL-MOL-013"
+   ],
+   "22634283": [
     "DL-MOL-013"
    ],
    "24308844": [
@@ -43360,7 +43663,7 @@
   ],
   "curated_cards": [],
   "decisive_test": "the ordered sequence, each step informative alone: (1) WB + qRT-PCR on variant-carrying cells vs control; (2) **nascent synthesis + pulse-chase** with soluble/insoluble fractionation, to separate production from disappearance; (3) orthogonal turnover probes (proteasomal and lysosomal arms with viability) — HSC70/LAMP1 are associative, **LAMP2A-dependence is what CMA requires**; (4) only then a min",
-  "digest": "da2763bd0dd915b5",
+  "digest": "dd2729b907b72821",
   "intervention": "conditional; **no molecule is design-ready**. Three families: site-specific pharmacological chaperone · kinetic stabilizer · indirect proteostasis regulator",
   "kind": "mechanism_record",
   "leads_named": [
@@ -43396,6 +43699,7 @@
    "19500159",
    "21476439",
    "22193544",
+   "22634283",
    "24308844",
    "24369382",
    "24456803",
@@ -43461,6 +43765,9 @@
     "DL-MECH-037"
    ],
    "22193544": [
+    "DL-MECH-037"
+   ],
+   "22634283": [
     "DL-MECH-037"
    ],
    "24308844": [

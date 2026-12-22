@@ -197,7 +197,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 34,
+     "complete_reads": 35,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -205,10 +205,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "607d4496f3f2685b",
-     "locators": 1104,
+     "digest": "2c05f89c44a21dfc",
+     "locators": 1121,
      "origin_id": "N-01",
-     "papers": 56,
+     "papers": 57,
      "query_id": "Q-N-01",
      "rows": [
       {
@@ -358,6 +358,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 7,
        "receipt_id": "FTR-20260726-22193544-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -1625,7 +1644,7 @@
     "route": "BENEFICIO_PRECOCE",
     "schema_version": 1
    },
-   "input_sha256": "8fcdd92e31d77dee438598a8b490defb0111ea236df6c692373177ba1d8d5a1d",
+   "input_sha256": "51cd72fc91e2a879d8a75903d8b3ce1e1c632e3ffe38f66bf288ebcccf06a18b",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -1646,7 +1665,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 34,
+    "complete_reads": 35,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -1654,10 +1673,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "607d4496f3f2685b",
-    "locators": 1104,
+    "digest": "2c05f89c44a21dfc",
+    "locators": 1121,
     "origin_id": "N-01",
-    "papers": 56,
+    "papers": 57,
     "query_id": "Q-N-01",
     "rows": [
      {
@@ -1807,6 +1826,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 7,
       "receipt_id": "FTR-20260726-22193544-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -3025,7 +3063,7 @@
     "NO_MATCH_FOUND is information not available for those queries and that coverage: it is not proof the label is absent, not DRUG_HAS_NO_LABEL, not biological counterevidence and not a reason to drop the candidate."
    ],
    "measure_next": {
-    "dependence": "56_PAPERS_34_COMPLETE",
+    "dependence": "57_PAPERS_35_COMPLETE",
     "experiment_sketch": "one experiment holding target and endpoint fixed while the context dimension that is UNKNOWN is the only thing that varies",
     "external_hits": 1,
     "measurement": "the endpoint the rows disagree on, measured in one system that carries both contexts; UNKNOWN context dimensions are what keeps the comparison UNRESOLVED",
@@ -5536,7 +5574,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 52,
+     "complete_reads": 53,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -5544,10 +5582,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "29373c2cc06fcfb8",
-     "locators": 1705,
+     "digest": "14de8f58948160ec",
+     "locators": 1722,
      "origin_id": "N-05",
-     "papers": 90,
+     "papers": 91,
      "query_id": "Q-N-05",
      "rows": [
       {
@@ -5811,6 +5849,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 1,
        "receipt_id": "FTR-20260914-22574198-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -7722,7 +7779,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "bdb722bfd000eeb8eb8d3762c1d395232dc9f5bb845ca2b1bbdab9997209b632",
+   "input_sha256": "22302f71719f97a81fa4337ceb16c05ade257f7cdd8b6e43d407814a696bc170",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -7740,7 +7797,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 52,
+    "complete_reads": 53,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -7748,10 +7805,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "29373c2cc06fcfb8",
-    "locators": 1705,
+    "digest": "14de8f58948160ec",
+    "locators": 1722,
     "origin_id": "N-05",
-    "papers": 90,
+    "papers": 91,
     "query_id": "Q-N-05",
     "rows": [
      {
@@ -8015,6 +8072,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 1,
       "receipt_id": "FTR-20260914-22574198-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -10037,7 +10113,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 33,
+     "complete_reads": 34,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -10045,10 +10121,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "4917999e15693cc9",
-     "locators": 1104,
+     "digest": "72978bf900696b3a",
+     "locators": 1121,
      "origin_id": "N-06",
-     "papers": 56,
+     "papers": 57,
      "query_id": "Q-N-06",
      "rows": [
       {
@@ -10198,6 +10274,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 7,
        "receipt_id": "FTR-20260726-22193544-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -11462,12 +11557,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "*corrects/reports a biomarker, not the mechanism* — inverted: here the biomarker",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:859; evidence table digest 4917999e15693cc9"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:859; evidence table digest 72978bf900696b3a"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "e8a36eaf39257c3c54ac1a5e7d3098530448b8bd548a04f874a70ffa87a2c57f",
+   "input_sha256": "6f392f0fb9502b2b8625e297edd6d1d8184727813b4936cf0f4607f07a5e2f26",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -11485,7 +11580,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 33,
+    "complete_reads": 34,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -11493,10 +11588,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "4917999e15693cc9",
-    "locators": 1104,
+    "digest": "72978bf900696b3a",
+    "locators": 1121,
     "origin_id": "N-06",
-    "papers": 56,
+    "papers": 57,
     "query_id": "Q-N-06",
     "rows": [
      {
@@ -11646,6 +11741,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 7,
       "receipt_id": "FTR-20260726-22193544-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -14289,7 +14403,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 31,
+     "complete_reads": 32,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -14297,10 +14411,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "881aefeb24459bce",
-     "locators": 1051,
+     "digest": "838d31e0f8650230",
+     "locators": 1068,
      "origin_id": "N-08",
-     "papers": 51,
+     "papers": 52,
      "query_id": "Q-N-08",
      "rows": [
       {
@@ -14450,6 +14564,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 7,
        "receipt_id": "FTR-20260726-22193544-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -16351,7 +16484,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "8db4369d0be09f40e508c8fff2f893ea2dfc4d339964b1fbafead54fd5c0e125",
+   "input_sha256": "88059379c83c8247b5b3be190ce841ab4808ed106357f24d2595a3d708a325f0",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -16369,7 +16502,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 31,
+    "complete_reads": 32,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -16377,10 +16510,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "881aefeb24459bce",
-    "locators": 1051,
+    "digest": "838d31e0f8650230",
+    "locators": 1068,
     "origin_id": "N-08",
-    "papers": 51,
+    "papers": 52,
     "query_id": "Q-N-08",
     "rows": [
      {
@@ -16530,6 +16663,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 7,
       "receipt_id": "FTR-20260726-22193544-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -17649,7 +17801,7 @@
     "No pharmacological-label search was run: the label is unknown here, which is not NO_MATCH_FOUND and not an absent label."
    ],
    "measure_next": {
-    "dependence": "51_PAPERS_31_COMPLETE",
+    "dependence": "52_PAPERS_32_COMPLETE",
     "experiment_sketch": "one experiment holding target and endpoint fixed while the context dimension that is UNKNOWN is the only thing that varies",
     "external_hits": 1,
     "measurement": "the endpoint the rows disagree on, measured in one system that carries both contexts; UNKNOWN context dimensions are what keeps the comparison UNRESOLVED",
@@ -18318,7 +18470,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 46,
+     "complete_reads": 47,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -18326,10 +18478,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "05717dd7fd97e212",
-     "locators": 1512,
+     "digest": "61bc07f5ef78649d",
+     "locators": 1529,
      "origin_id": "N-10",
-     "papers": 76,
+     "papers": 77,
      "query_id": "Q-N-10",
      "rows": [
       {
@@ -18555,6 +18707,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 1,
        "receipt_id": "FTR-20260914-22574198-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -20203,7 +20374,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "84d257865422fa4d68cc1906564badcdead7088a7189b8552af5ae11d56a3145",
+   "input_sha256": "1c371cf774ad3a82934561f40d2a655a72b6304086577e8f0a6531907a20a20d",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -20221,7 +20392,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 46,
+    "complete_reads": 47,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -20229,10 +20400,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "05717dd7fd97e212",
-    "locators": 1512,
+    "digest": "61bc07f5ef78649d",
+    "locators": 1529,
     "origin_id": "N-10",
-    "papers": 76,
+    "papers": 77,
     "query_id": "Q-N-10",
     "rows": [
      {
@@ -20458,6 +20629,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 1,
       "receipt_id": "FTR-20260914-22574198-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -22628,7 +22818,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 31,
+     "complete_reads": 32,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -22636,10 +22826,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "0bb4fe27cc2bb8d3",
-     "locators": 1078,
+     "digest": "099e0b875ac824ed",
+     "locators": 1095,
      "origin_id": "N-11",
-     "papers": 53,
+     "papers": 54,
      "query_id": "Q-N-11",
      "rows": [
       {
@@ -22789,6 +22979,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 7,
        "receipt_id": "FTR-20260726-22193544-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -24017,7 +24226,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "0d756c2d5aa2cbfa89d68c22fdf11d1c0054f6f546bcd35999d169fbcdf0d137",
+   "input_sha256": "3901dc513608d94fa44f1a497fc645696a9c1ca551fafddcacef8b2924bf6b7d",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -24038,7 +24247,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 31,
+    "complete_reads": 32,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -24046,10 +24255,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "0bb4fe27cc2bb8d3",
-    "locators": 1078,
+    "digest": "099e0b875ac824ed",
+    "locators": 1095,
     "origin_id": "N-11",
-    "papers": 53,
+    "papers": 54,
     "query_id": "Q-N-11",
     "rows": [
      {
@@ -24199,6 +24408,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 7,
       "receipt_id": "FTR-20260726-22193544-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -25330,7 +25558,7 @@
     "NO_MATCH_FOUND is information not available for those queries and that coverage: it is not proof the label is absent, not DRUG_HAS_NO_LABEL, not biological counterevidence and not a reason to drop the candidate."
    ],
    "measure_next": {
-    "dependence": "53_PAPERS_31_COMPLETE",
+    "dependence": "54_PAPERS_32_COMPLETE",
     "experiment_sketch": "one experiment holding target and endpoint fixed while the context dimension that is UNKNOWN is the only thing that varies",
     "external_hits": 0,
     "measurement": "the endpoint the rows disagree on, measured in one system that carries both contexts; UNKNOWN context dimensions are what keeps the comparison UNRESOLVED",
@@ -26191,7 +26419,7 @@
      "an_abstention_is_a_result": "N-13 stays deprioritised; the added content is the unresolved sign and the image-level qualification.",
      "kind": "ABSTENTION",
      "missing_datum": "A quantified myelin endpoint in a Wwox-deficient system after any pro-myelinating compound or any chronic activity manipulation; never done.",
-     "search_record": "PubMed 2026-10-27: WWOX with oligodendrocyte and remyelination returned nothing; WWOX with myelin returned nine records, none a pro-myelinating drug arm; Knowles 2022 found by a targeted query. Reopening condition: a Wwox-system myelin result under activity or compound manipulation, or evidence of a cell-autonomous oligodendroglial WWOX function (the residual gap the neuronal rescue left, which the authors attribute to it as their hypothesis)."
+     "search_record": "PubMed 2026-10-27: WWOX with oligodendrocyte and remyelination returned nothing; WWOX with myelin returned nine records, none a pro-myelinating drug arm; Knowles 2022 found by a targeted query. Reopening condition: a Wwox-system myelin result under activity or compound manipulation, or evidence of a cell-autonomous oligodendroglial WWOX function (the residual gap the neuronal rescue left, which the authors attribute to it as their hypothesis). Qualification: the PubMed absence covers indexed records only. An unrefereed bioRxiv preprint on oligodendroglial deletion and remyelination (PAPER 157, no PMID, held and read in part since 2026-10-03) is not indexed there, so evidence of an oligodendroglial function is reported once, at IPOTESI, and the reopening condition is not discharged at refereed level. [IT 2026-12-22, ADV-814]"
     },
     "axis": "F / W2 therapeutic: myelination as broad functional recovery",
     "bridge_gaps_exposed": [
@@ -26314,7 +26542,7 @@
     ],
     "drug_assertions": [],
     "evidence_against": [
-     "Oligodendrocyte-lineage deletion shows no anomaly while neuronal deletion reproduces it.",
+     "Oligodendrocyte-lineage deletion shows no anomaly in the unchallenged young mouse (one unquantified MBP observation at P17 in the 2021 paper, whose authors say they cannot exclude a cell-autonomous function; counts and MBP at 2 to 3 months in a later unrefereed preprint from the same laboratory, which also reports subtle baseline differences: crossing g-ratio lines and lower cerebellar MBP) while neuronal deletion reproduces the hypomyelination. This is a baseline negative and says nothing about ageing or remyelination stress. [IT 2026-12-22, ADV-814]",
      "The oligodendrocyte-promoter AAV arm gave no detectable protein, so it neither supports nor refutes oligodendroglial relevance.",
      "In a seizure network, activity drives maladaptive myelination in the other-disease precedent: suppressing activity may lower or raise myelin depending on the system; the sign here is unmeasured.",
      "Oligodendroglial NMDA receptors support axonal energy metabolism in the other-disease precedent, so chronic NMDAR block (F01) has a myelin-side cost that is unmeasured.",
@@ -26358,7 +26586,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 49,
+     "complete_reads": 50,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -26366,10 +26594,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "b38bad1be9917925",
-     "locators": 1552,
+     "digest": "53efd4346792eeda",
+     "locators": 1569,
      "origin_id": "N-13",
-     "papers": 74,
+     "papers": 75,
      "query_id": "Q-N-13",
      "rows": [
       {
@@ -26595,6 +26823,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 1,
        "receipt_id": "FTR-20260914-22574198-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -28174,7 +28421,7 @@
      "Whether activity raises or lowers myelin in the Wwox-deficient brain.",
      "Whether any pro-myelinating agent acts on Wwox-deficient oligodendrocytes.",
      "The quantified MBP or g-ratio after neuronal AAV rescue.",
-     "Whether an oligodendroglial WWOX function exists under remyelination stress.",
+     "Whether an oligodendroglial WWOX function exists under remyelination stress or in ageing. Reported once, in an unrefereed preprint from one laboratory (PAPER 157, bioRxiv, no PMID). Its remyelination endpoints in the main figure (MBP, electron microscopy, CC1 and PDGFR-alpha counts) are quantified, but on N = 2 to 3 mice per group with tests on sections, one recovery time point, no stated blinding and no functional endpoint; the supplementary images are qualitative; and the text's myelinated axons per field (59.1 against 36.1) does not match the bar heights (SCI ADV-815 reading from the held PDF, not re-opened by IT). The 18-month difference in myelinated axons per field is P = 0.0044. The review (Aqeilan 2026; manifest 42128308) cites the preprint in four Table 1 rows without calling it a preprint (manifest verbatim_locators entries[8] and [23]), and its gloss that other cell types compensate at baseline is not tested in the preprint. Toxic demyelination in the adult mouse is not the developmental problem. [IT 2026-12-22, ADV-814]",
      "SCI 2026-11-19 (R1, advisor_pilot_20261113/brainstorm_20261116/r1_conduction_endpoint_sci_20261119/R1_CONDUCTION_ENDPOINT_NOTE_SCI_20261119.md; mapped by IT): conduction in the Wwox-null brain was measured once (neuron-targeted deletion, acute slices P13 to P17, 8 slices from 5 animals against 8 from 6, graph-read N1 latency about 2.5 against 3.2 ms, N1/N2 ratio changed, Synapsin-Cre only, no rescue, no velocity, a control n identical to another experiment's n, Methods without a callosal protocol): a candidate readout that needs re-measurement with a rescue arm and animal-level statistics. Structural endpoints with demonstrated neuronal rescue exist (EM myelinated axons, CNP, MBP, CC1; g-ratio with a residual difference) and are the usable ones for an arm on this card.",
      "Brain exposure of clemastine or of a thyromimetic in a Wwox-deficient pup, or in any neonatal or juvenile mouse: unknown (a total plasma value in the neonatal mouse was found for clemastine; none was found for the thyromimetics by the routes read, where papers on juvenile tiratricol dosing in Mct8-deficient mice exist with numbers not read; no neonatal brain concentration was found for either class) [IT59 2026-11-20 unit B packet change].",
      "Brain exposure of benztropine, miconazole, clobetasol or bexarotene in a neonatal or juvenile mouse: not found by the routes read (a mouse brain quantification method exists for bexarotene, numbers not read) [IT59 2026-11-20 third packet change].",
@@ -28184,7 +28431,7 @@
      "clinical_census": "Clinical census, ClinicalTrials.gov API v2, 2026-10-20 (drug_repurposing/clinical_census_20261020.md): seven queries returned no registered WOREE interventional study; it answers seven queries against one registry on one date and a missing hit does not prove that no study exists. Not re-run for this card.",
      "evidence_for_and_against": {
       "against": [
-       "Oligodendrocyte-lineage deletion shows no anomaly while neuronal deletion reproduces it.",
+       "Oligodendrocyte-lineage deletion shows no anomaly in the unchallenged young mouse (one unquantified MBP observation at P17 in the 2021 paper, whose authors say they cannot exclude a cell-autonomous function; counts and MBP at 2 to 3 months in a later unrefereed preprint from the same laboratory, which also reports subtle baseline differences: crossing g-ratio lines and lower cerebellar MBP) while neuronal deletion reproduces the hypomyelination. This is a baseline negative and says nothing about ageing or remyelination stress. [IT 2026-12-22, ADV-814]",
        "The oligodendrocyte-promoter AAV arm gave no detectable protein, so it neither supports nor refutes oligodendroglial relevance.",
        "In a seizure network, activity drives maladaptive myelination in the other-disease precedent: suppressing activity may lower or raise myelin depending on the system; the sign here is unmeasured.",
        "Oligodendroglial NMDA receptors support axonal energy metabolism in the other-disease precedent, so chronic NMDAR block (F01) has a myelin-side cost that is unmeasured.",
@@ -28193,13 +28440,13 @@
       "for": [
        "Myelin is reduced in the knockout and activity-dependent myelination exists in other systems."
       ],
-      "transfer_limits": "Absence-seizure and healthy-brain systems; adult versus neonatal; no Wwox arm."
+      "transfer_limits": "Absence-seizure and healthy-brain systems; adult versus neonatal; no Wwox arm; the oligodendroglial arms were tested unchallenged and young, and the one challenge result (toxic demyelination in the adult mouse) is an unrefereed preprint from one laboratory. [IT 2026-12-22, ADV-814]"
      },
      "expected_contribution": "UNKNOWN.",
      "identity": "Pro-myelinating agents (muscarinic-antagonist class such as clemastine and benztropine, thyroid-hormone and antipsychotic routes) and, as a separate question, activity manipulation as a myelin lever. [ADV-001] For clemastine and benztropine two routes are documented (M1 genetics in culture; EBP inhibition with zymostenol accumulation in mouse OPC sterol profiling) and their attribution is unsettled; tamoxifen has documented EBP inhibition and quetiapine one main-text report of it; EBP is unmeasured for the other antimuscarinics named. A profile of the pathway intermediates per compound before target attribution is a design position (INFERENZA), not a result. This does not say that EBP explains the muscarinic route, that unmeasured compounds act through EBP, or that M1 is irrelevant (ebp_reannotation_adv001_20261113).",
-     "indication_and_transfer": "Only IF the Wwox-deficient oligodendrocyte lineage is itself the limiting compartment, which the neuron-versus-oligodendrocyte genetic arms argue against. Transfer unmeasured.",
+     "indication_and_transfer": "Only IF the Wwox-deficient oligodendrocyte lineage is itself the limiting compartment. For the developmental hypomyelination the neuron-versus-oligodendrocyte genetic arms argue against it, and an unrefereed preprint from the same laboratory agrees at 2 to 3 months. That exclusion is scoped to the unchallenged young mouse: the same preprint (one laboratory, N = 2 to 3 mice per group, PAPER 157) reports fewer myelinated axons at 18 months and a lower remyelination readout after toxic demyelination in the lineage-deleted mouse, so an oligodendroglial requirement under ageing or remyelination stress is open, not excluded. Transfer unmeasured; toxic demyelination in the adult mouse is not the developmental problem. [IT 2026-12-22, ADV-814]",
      "mechanism": "Target (if pursued): oligodendrocyte differentiation or the axon-oligodendrocyte activity signal. Direction wanted: more compact myelin. The causal compartment is neuronal, so a drug acting on oligodendrocytes alone is not expected to reach the cause.",
-     "next_measurement": "Wet-lab, not done: Wwox-null (or conditional neuronal) mice or co-cultures; arms: vehicle, chronic activity suppression, activity-raising manipulation, one pro-myelinating agent; controls: wild type with the same arms, neuronal-restoration positive control; endpoints: quantified MBP and g-ratio by electron microscopy, oligodendrocyte counts; discriminating result: the direction of the myelin change under suppression versus under activity.",
+     "next_measurement": "Wet-lab, not done: Wwox-null (or conditional neuronal) mice or co-cultures; arms: vehicle, chronic activity suppression, activity-raising manipulation, one pro-myelinating agent; controls: wild type with the same arms, neuronal-restoration positive control; endpoints: quantified MBP and g-ratio by electron microscopy, oligodendrocyte counts; discriminating result: the direction of the myelin change under suppression versus under activity. Compartment caveat: an arm that asks whether the oligodendroglial compartment matters needs an ageing or remyelination-challenge condition besides the unchallenged one, because unchallenged lineage deletion in the young mouse gives no difference in the held preprint's counts and MBP, so a null there does not exclude a stress-dependent function. The arms above (neuronal axis, developmental window) do not need it. Toxic demyelination in the adult mouse probes the compartment, not the disease. [IT 2026-12-22, ADV-814]",
      "novelty_for_woree": "N-13 stands. New: the earlier record (DL-MECH-031 point 2) proposed that reducing seizure load might itself improve myelination because myelination is activity-dependent. The best-matched non-WWOX datum points the other way for a seizing network: Knowles 2022, Nat Neurosci (PMID 35501379, abstract read; absence-seizure models, not WWOX) reports that seizure-driven activity increases oligodendrogenesis and myelination in the seizure network, is prevented by seizure suppression, and that blocking activity-dependent myelination lowers seizure burden. The Wwox-null brain is hypomyelinated despite bursting, so neither simple sign is established. Also found: the 'near-complete MBP rescue' of the neuronal AAV is image-only (DA-W2-011).",
      "paediatrics_and_interactions": "Not assessed.",
      "pathway_and_objective": "BENEFICIO_PRECOCE if ever; broad recovery needs the developmental endpoint.",
@@ -28208,7 +28455,8 @@
      "question_history": [
       "map N-13",
       "DL-MECH-031",
-      "mandate 2026-10-27 (W2)"
+      "mandate 2026-10-27 (W2)",
+      "ADV-814 (2026-12-22)"
      ],
      "scope_of_checks": {
       "card_inferences_owed_audit": "Every statement marked INFERENZA, and every card-level synthesis, is owed a blind audit by someone other than the producer.",
@@ -28227,7 +28475,9 @@
        "N-15",
        "HYP-20260709-07",
        "PMID 42422765 manifest",
-       "PMID 33914858 manifest"
+       "PMID 33914858 manifest",
+       "PAPER 157 (Abudiab 2025 bioRxiv preprint, not refereed; dossier PPR1124524)",
+       "review manifest 42128308 entries[8] and [23] (Aqeilan 2026)"
       ]
      },
      "state_of_known_roads": "map N-13, DL-MECH-031, HYP-20260709-07, N-15.",
@@ -28248,7 +28498,7 @@
      "temporal_or_model_limit": "Mouse, early postnatal window; the AAV rescue works to the earliest days tested and later ages were not testable in the null."
     },
     "p4_roadmap_fields": {
-     "indication_and_transfer": "Only IF the Wwox-deficient oligodendrocyte lineage is itself the limiting compartment, which the neuron-versus-oligodendrocyte genetic arms argue against. Transfer unmeasured.",
+     "indication_and_transfer": "Only IF the Wwox-deficient oligodendrocyte lineage is itself the limiting compartment. For the developmental hypomyelination the neuron-versus-oligodendrocyte genetic arms argue against it, and an unrefereed preprint from the same laboratory agrees at 2 to 3 months. That exclusion is scoped to the unchallenged young mouse: the same preprint (one laboratory, N = 2 to 3 mice per group, PAPER 157) reports fewer myelinated axons at 18 months and a lower remyelination readout after toxic demyelination in the lineage-deleted mouse, so an oligodendroglial requirement under ageing or remyelination stress is open, not excluded. Transfer unmeasured; toxic demyelination in the adult mouse is not the developmental problem. [IT 2026-12-22, ADV-814]",
      "verification_scope": "{\"support_and_replication\": \"One laboratory for every WWOX row used here; no independent replication.\", \"formal_checks\": \"Breton rows carry verbatim locators in the manifest (receipt FTR-20260810-34634460-02); the n values of the d-APV arm and the mEPSC text were re-read first-hand from the shared full-text XML on 2026-10-27 without a new receipt. GRIN and rat rows are at the reading depth stated per row.\", \"card_inferences_owed_audit\": \"Every statement marked INFERENZA, and every card-level synthesis, is owed a blind audit by someone other than the producer.\"}"
     },
     "route": "BENEFICIO_PRECOCE",
@@ -28273,7 +28523,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "c4b41c2e527e86e8d5466d0c3dbcdadf05a2a0d621419ad10deb02291d883de9",
+   "input_sha256": "f12fcd3035930e6bb61c2d47c69b5768e3ce48dc3d5deb65b4e70c84a7eaafb8",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -28291,7 +28541,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 49,
+    "complete_reads": 50,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -28299,10 +28549,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "b38bad1be9917925",
-    "locators": 1552,
+    "digest": "53efd4346792eeda",
+    "locators": 1569,
     "origin_id": "N-13",
-    "papers": 74,
+    "papers": 75,
     "query_id": "Q-N-13",
     "rows": [
      {
@@ -28528,6 +28778,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 1,
       "receipt_id": "FTR-20260914-22574198-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -30869,7 +31138,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 34,
+     "complete_reads": 35,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -30877,10 +31146,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "cc5b3ed656b47aa0",
-     "locators": 1177,
+     "digest": "bf327f378ec60d1d",
+     "locators": 1194,
      "origin_id": "N-15",
-     "papers": 58,
+     "papers": 59,
      "query_id": "Q-N-15",
      "rows": [
       {
@@ -31030,6 +31299,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 7,
        "receipt_id": "FTR-20260726-22193544-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -32332,12 +32620,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "*corrects a biomarker (seizures) but not the mechanism (development)*. **Quoted",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:1155; evidence table digest cc5b3ed656b47aa0"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:1155; evidence table digest bf327f378ec60d1d"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "bf35970cf236855f0110cbeb125b79473faa8a40cac15c59577aa850310b7192",
+   "input_sha256": "5b64bcfb412a04718ca6dff3628d36b4e5d1fdbb4df57907e2fc8e7b23be1308",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -32355,7 +32643,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 34,
+    "complete_reads": 35,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -32363,10 +32651,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "cc5b3ed656b47aa0",
-    "locators": 1177,
+    "digest": "bf327f378ec60d1d",
+    "locators": 1194,
     "origin_id": "N-15",
-    "papers": 58,
+    "papers": 59,
     "query_id": "Q-N-15",
     "rows": [
      {
@@ -32516,6 +32804,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 7,
       "receipt_id": "FTR-20260726-22193544-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -34410,7 +34717,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 51,
+     "complete_reads": 52,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -34418,10 +34725,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "7a894a8891879565",
-     "locators": 1648,
+     "digest": "9dcda13d16b8f36f",
+     "locators": 1665,
      "origin_id": "N-17",
-     "papers": 83,
+     "papers": 84,
      "query_id": "Q-N-17",
      "rows": [
       {
@@ -34685,6 +34992,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 1,
        "receipt_id": "FTR-20260914-22574198-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -36381,12 +36707,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "*importing a disease's dominant modality because the pathway diagram looks like that disease, without checking which way the arrow points.* CHAIN C reads like a tauopathy — WWOX loss → GSK3β de-repressed → pTau S396/S404 up (`CLAIM 035`, `DL-MECH-019`) — and tauopathy's dominant modality is **tau-lowering**. In the only system where the question was asked, tau-lowering **removes the benefit of bot",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:1208; evidence table digest 7a894a8891879565"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:1208; evidence table digest 9dcda13d16b8f36f"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "fb3f60cb033c0553e0cb5dd26e70348bccab68af44d771ad21c815bfe249e833",
+   "input_sha256": "41fab2c82164549ec27da17efc69568023a8cbc8d84fac09357d8f226ed15e61",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -36407,7 +36733,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 51,
+    "complete_reads": 52,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -36415,10 +36741,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "7a894a8891879565",
-    "locators": 1648,
+    "digest": "9dcda13d16b8f36f",
+    "locators": 1665,
     "origin_id": "N-17",
-    "papers": 83,
+    "papers": 84,
     "query_id": "Q-N-17",
     "rows": [
      {
@@ -36682,6 +37008,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 1,
       "receipt_id": "FTR-20260914-22574198-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -43330,7 +43675,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 33,
+     "complete_reads": 34,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -43338,10 +43683,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "add5961e9b173d0d",
-     "locators": 1116,
+     "digest": "a65d47fd67a40e2e",
+     "locators": 1133,
      "origin_id": "R-05",
-     "papers": 53,
+     "papers": 54,
      "query_id": "Q-R-05",
      "rows": [
       {
@@ -43491,6 +43836,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 7,
        "receipt_id": "FTR-20260726-22193544-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -44836,7 +45200,7 @@
      "time_to_benefit": "UNKNOWN"
     }
    },
-   "input_sha256": "9393b392f4e65d2b793ffd1f310ba2e0e5647f713662f99bb8c0f46c1bee05e9",
+   "input_sha256": "0358732f6eee343bd0d4ad2a17f6d7cc46a2bc8d3fb814dd905066b21c6039e8",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -44854,7 +45218,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 33,
+    "complete_reads": 34,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -44862,10 +45226,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "add5961e9b173d0d",
-    "locators": 1116,
+    "digest": "a65d47fd67a40e2e",
+    "locators": 1133,
     "origin_id": "R-05",
-    "papers": 53,
+    "papers": 54,
     "query_id": "Q-R-05",
     "rows": [
      {
@@ -45015,6 +45379,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 7,
       "receipt_id": "FTR-20260726-22193544-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -46168,7 +46551,7 @@
     "No pharmacological-label search was run: the label is unknown here, which is not NO_MATCH_FOUND and not an absent label."
    ],
    "measure_next": {
-    "dependence": "53_PAPERS_33_COMPLETE",
+    "dependence": "54_PAPERS_34_COMPLETE",
     "experiment_sketch": "one experiment holding target and endpoint fixed while the context dimension that is UNKNOWN is the only thing that varies",
     "external_hits": 0,
     "measurement": "the endpoint the rows disagree on, measured in one system that carries both contexts; UNKNOWN context dimensions are what keeps the comparison UNRESOLVED",
@@ -49821,7 +50204,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 46,
+     "complete_reads": 47,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -49829,10 +50212,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "befbb3b0ca598717",
-     "locators": 1512,
+     "digest": "16e64f432b4dc8b6",
+     "locators": 1529,
      "origin_id": "R-08",
-     "papers": 76,
+     "papers": 77,
      "query_id": "Q-R-08",
      "rows": [
       {
@@ -50058,6 +50441,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 1,
        "receipt_id": "FTR-20260914-22574198-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -51652,12 +52054,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "cytosine base editor (C→T on the antisense strand) or prime editor",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:655; evidence table digest befbb3b0ca598717"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:655; evidence table digest 16e64f432b4dc8b6"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "e362d757f905390f96407327df197ab09a6bd2de99bc86fd813e276ea80aec7a",
+   "input_sha256": "ee582290ee9e2e9b613fa94c479f245872670b44cf72eddf2c190a212b13619a",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "UNKNOWN",
@@ -51675,7 +52077,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 46,
+    "complete_reads": 47,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -51683,10 +52085,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "befbb3b0ca598717",
-    "locators": 1512,
+    "digest": "16e64f432b4dc8b6",
+    "locators": 1529,
     "origin_id": "R-08",
-    "papers": 76,
+    "papers": 77,
     "query_id": "Q-R-08",
     "rows": [
      {
@@ -51912,6 +52314,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 1,
       "receipt_id": "FTR-20260914-22574198-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -53738,7 +54159,7 @@
     },
     "legend_evidence": {
      "abstention": null,
-     "complete_reads": 31,
+     "complete_reads": 32,
      "depths": [
       "NO_RECEIPT",
       "abstract_only",
@@ -53746,10 +54167,10 @@
       "partial_fulltext_read",
       "queried_not_full_read"
      ],
-     "digest": "22b6308d6ceb569d",
-     "locators": 1062,
+     "digest": "ed54f8107e66dc89",
+     "locators": 1079,
      "origin_id": "R-09",
-     "papers": 52,
+     "papers": 53,
      "query_id": "Q-R-09",
      "rows": [
       {
@@ -53899,6 +54320,25 @@
        "reading_depth": "complete_fulltext_read",
        "receipt_events": 7,
        "receipt_id": "FTR-20260726-22193544-01",
+       "repair_unverified": 0,
+       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+       "unaudited_contradictions": 0
+      },
+      {
+       "adjudication_files": [],
+       "audit_status": "UNAUDITED",
+       "audited_entries": 0,
+       "contradiction_verdicts": [],
+       "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+       "evidence_scope": [
+        "UNQUALIFIED"
+       ],
+       "locator_count": 17,
+       "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+       "pmid": "22634283",
+       "reading_depth": "complete_fulltext_read",
+       "receipt_events": 2,
+       "receipt_id": "FTR-20260811-22634283-02",
        "repair_unverified": 0,
        "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
        "unaudited_contradictions": 0
@@ -55016,12 +55456,12 @@
     },
     "p4_roadmap_fields": {
      "indication_and_transfer": "conditional; **no molecule is design-ready**. Three families: site-specific pharmacological chaperone · kinetic stabilizer · indirect proteostasis regulator",
-     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:681; evidence table digest 22b6308d6ceb569d"
+     "verification_scope": "derived by repurposing_join.py from disease-models/wwox/analysis/mechanism_intervention_map.md:681; evidence table digest ed54f8107e66dc89"
     },
     "route": "UNQUALIFIED",
     "schema_version": 1
    },
-   "input_sha256": "53c5c01398839fc4e6ecfce5ad2f50af3af6b105ce98c4883456c228617d568c",
+   "input_sha256": "21a6e3f790859afbdaf821350eef5f8d9f3316a3e12e20d700deec05179a6cf0",
    "label_lookup": {
     "active_ingredient": "UNKNOWN",
     "client_version": "framework/adapters/openfda.py",
@@ -55042,7 +55482,7 @@
    },
    "legend_evidence": {
     "abstention": null,
-    "complete_reads": 31,
+    "complete_reads": 32,
     "depths": [
      "NO_RECEIPT",
      "abstract_only",
@@ -55050,10 +55490,10 @@
      "partial_fulltext_read",
      "queried_not_full_read"
     ],
-    "digest": "22b6308d6ceb569d",
-    "locators": 1062,
+    "digest": "ed54f8107e66dc89",
+    "locators": 1079,
     "origin_id": "R-09",
-    "papers": 52,
+    "papers": 53,
     "query_id": "Q-R-09",
     "rows": [
      {
@@ -55203,6 +55643,25 @@
       "reading_depth": "complete_fulltext_read",
       "receipt_events": 7,
       "receipt_id": "FTR-20260726-22193544-01",
+      "repair_unverified": 0,
+      "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+      "unaudited_contradictions": 0
+     },
+     {
+      "adjudication_files": [],
+      "audit_status": "UNAUDITED",
+      "audited_entries": 0,
+      "contradiction_verdicts": [],
+      "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+      "evidence_scope": [
+       "UNQUALIFIED"
+      ],
+      "locator_count": 17,
+      "manifest": "disease-models/wwox/research/deepdive_manifests/PMID22634283.json",
+      "pmid": "22634283",
+      "reading_depth": "complete_fulltext_read",
+      "receipt_events": 2,
+      "receipt_id": "FTR-20260811-22634283-02",
       "repair_unverified": 0,
       "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
       "unaudited_contradictions": 0
@@ -56309,7 +56768,7 @@
     "NO_MATCH_FOUND is information not available for those queries and that coverage: it is not proof the label is absent, not DRUG_HAS_NO_LABEL, not biological counterevidence and not a reason to drop the candidate."
    ],
    "measure_next": {
-    "dependence": "52_PAPERS_31_COMPLETE",
+    "dependence": "53_PAPERS_32_COMPLETE",
     "experiment_sketch": "one experiment holding target and endpoint fixed while the context dimension that is UNKNOWN is the only thing that varies",
     "external_hits": 2,
     "measurement": "the endpoint the rows disagree on, measured in one system that carries both contexts; UNKNOWN context dimensions are what keeps the comparison UNRESOLVED",
