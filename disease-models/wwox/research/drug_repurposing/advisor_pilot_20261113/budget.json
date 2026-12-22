@@ -4,7 +4,7 @@
  "max_assignments": 9,
  "max_invocations": 7,
  "recipients": {
-  "Harness": "HE - CURRENT 8fcfcf39",
+  "Harness": "he_succ_c_20261222",
   "Orchestrator": "it_succ_20261221",
   "Science": "sci_dsc_20261222"
  },
@@ -91,6 +91,14 @@
    "from": "sci_sens_20261221",
    "to": "sci_dsc_20261222",
    "reason": "Fourth rebind in one evening. The previous Science window stood down with short context; ADV launched sci_dsc_20261222 (session b8c09aec) for ADV-801 and the map still named the retired window, so deliver REFUSED a real send. Exactly the defect ADV-796 judged: a launch does not touch the map, and HE ruled that it should not - the hand edit plus this row IS the audit trail."
+  },
+  {
+   "changed_utc": "2026-12-22T02:08:28Z",
+   "by": "ADV host a5e6f2ad",
+   "role": "Harness",
+   "from": "HE - CURRENT 8fcfcf39",
+   "to": "he_succ_c_20261222",
+   "reason": "Fifth rebind, REDONE: the predecessor reached 293,965 tokens and confirmed a stopping point with nothing in flight, and ADV launched he_succ_c_20261222 (session 2daf99b7) at 02:3xZ. The first attempt at this row was LOST by ADVs own carry step between root and worktree - the host-carry-step-drops-ledger-rows defect, now with a second instance - and was caught only because the tick still reported the retired seat as Harness. Capture by field and verify before commit, never by assuming the copy went."
   }
  ]
 }
