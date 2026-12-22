@@ -25,6 +25,7 @@ import json
 import os
 import re
 import stat
+import subprocess
 import sys
 import tempfile
 from datetime import datetime, timezone
@@ -1709,6 +1710,59 @@ def figure_coverage_lines(work: dict) -> list[str]:
     return lines
 
 
+_BASIS_ARTIFACT = re.compile(r"(files/[^\s|]+) sha256 ([a-f0-9]{64})")
+
+
+def source_bytes_lines(matches: list[dict[str, Any]], roots: list[Path]) -> list[str]:
+    """Whether the bytes each receipt fingerprinted are at the path it names. Print only, refuses nothing.
+
+    ADV-808, 2026-12-22: a complete read named a PDF and a supplement and neither path existed. `files/` is
+    gitignored, so no branch carries it, and nothing said so when the receipt was consulted. A missing file is
+    not an error here: it may be archived, or saved under another name, which only a SHA-256 search settles.
+    Covers `source_fingerprint` and any `files/... sha256 <hex>` in `evidence_basis`.
+    """
+    lines: list[str] = []
+    seen: set[str] = set()
+    for item in matches:
+        named = []
+        locator = str(item.get("source_locator") or "")
+        digest = str(item.get("source_fingerprint") or "").removeprefix("sha256:")
+        if digest:
+            found = re.search(r"files/[^\s|]+", locator)
+            named.append((found.group(0) if found else "", digest))
+        else:
+            lines.append(f"[SOURCE BYTES, derived] {item['event_id']}: no fingerprint, nothing to compare")
+        for text in item.get("evidence_basis") or []:
+            named.extend(_BASIS_ARTIFACT.findall(str(text)))
+        for path, digest in named:
+            if digest in seen:
+                continue
+            seen.add(digest)
+            present = [root / path for root in roots if path and (root / path).is_file()]
+            if not path:
+                state = "the receipt names no files/ path, so no file is compared"
+            elif any(hashlib.sha256(file.read_bytes()).hexdigest() == digest for file in present):
+                state = f"held at {path}"
+            elif present:
+                state = f"OTHER BYTES at {path}"
+            else:
+                state = f"NOT at {path}; search files/ by SHA-256 before calling it lost"
+            lines.append(f"[SOURCE BYTES, derived] {item['event_id']} {digest[:12]}: {state}")
+    return lines
+
+
+def evidence_roots(root: Path, artifact_workspace: str) -> list[Path]:
+    """Where `files/` may be: the named artifact workspace, else this tree and the shared checkout behind it."""
+    if artifact_workspace:
+        return [Path(artifact_workspace).resolve()]
+    roots = [root.resolve()]
+    done = subprocess.run(["git", "-C", str(root), "rev-parse", "--path-format=absolute", "--git-common-dir"],
+                          capture_output=True, text=True)
+    if done.returncode == 0:
+        roots.append(Path(done.stdout.strip()).parent)
+    return roots
+
+
 def stale_stamped_surfaces(root: Path, disease: str, *, generators: Optional[dict] = None,
                            timeout: float = STAMP_CHECK_TIMEOUT) -> list[str]:
     """Lines naming each ledger-stamped surface the record just staled, with the command; nothing is regenerated.
@@ -1889,6 +1943,13 @@ def main() -> int:
                   f"{registries / 'coverage_report.md'}   # what else the commit stales")
             context = _authoritative_context(ledger)
             if context is not None:
+                # ADV-808: the write-time check above is satisfied by a copy under the recording tree, which may
+                # be a linked worktree. Say what the shared checkout holds; the receipt stands either way.
+                shared = evidence_roots(context[0], args.artifact_workspace)[-1]
+                lines = source_bytes_lines([persisted], [shared])
+                if any("NOT at " in line or "OTHER BYTES" in line for line in lines):
+                    print(f"SOURCE NOT IN THE SHARED CHECKOUT ({shared}): copy it there; "
+                          "a worktree's files/ is deleted with the worktree.", *lines, sep="\n", file=sys.stderr)
                 try:
                     for line in stale_stamped_surfaces(context[0], context[1]):
                         print(line)
@@ -1968,6 +2029,9 @@ def main() -> int:
                    if same_study(item, pmid, doi)]
         matches.sort(key=lambda item: DEPTHS[item["evidence_depth"]], reverse=True)
         print(json.dumps(matches, indent=2, ensure_ascii=False))
+        # stderr, so the JSON on stdout stays parseable.
+        for line in source_bytes_lines(matches, evidence_roots(Path(args.root), args.artifact_workspace)):
+            print(line, file=sys.stderr)
         return 0 if any(item["evidence_depth"] == "complete_fulltext_read" for item in matches) else 1
     except (OSError, ValueError, json.JSONDecodeError) as error:
         print(f"ERROR: {error}", file=sys.stderr)
