@@ -80,7 +80,7 @@ Limit: this is the epmc text layer. Figures and supplement were not searched (a 
 
 ## Coverage and cap
 
-Read in full: CLAIM 003 evidence boundary paragraph (CL:84); CLAIM 014 CL:316-327; CLAIM 033 head, reservations (1)-(6) (CL:688-706); CL:761-773 notes. Searched: claim registry for "Four reservations" (1 hit), "flox" (5 lines); repository for "Four reservations" (1 follower, dated). **Not done:** 30 of the 34 structure-only claims (4 read, see Item 3), the figure/supplement check for FRT, any rate across claims.
+Read in full: CLAIM 003 evidence boundary paragraph (CL:84); CLAIM 014 CL:316-327; CLAIM 033 head, reservations (1)-(6) (CL:688-706); CL:761-773 notes. Searched: claim registry for "Four reservations" (1 hit), "flox" (5 lines); repository for "Four reservations" (1 follower, dated). **Not done:** item 5 papers themselves (ledger and bytes only), 30 of the 34 structure-only claims (4 read, see Item 3), the figure/supplement check for FRT, any rate across claims.
 
 ## Item 3 (34 structure-only claims), capped: 4 read, 29 not
 
@@ -98,6 +98,34 @@ Selection rule (mine, stated so it can be challenged): rank the structure-only c
 Before applying: someone should read Mallaret 2014 (PMID 24369382, held under `files/fulltext/PMID24369382_Mallaret2014_PMCreader.html`) for any structural finding in the mouse, because the phrase "murine literature lacks" is only as good as that read. I did not do it.
 
 **What this adds to ADV-823's count.** Claims compared in detail: 13 + 4 = 17 of 47. Real head/body defects found in the 4 new ones: 0 confirmed, 1 tension. Still no rate. The kind-A risk ADV-823 named (head not moved after a later trigger) is real but was **avoided** in 038 and **absent** in 019 and 030; do not read "3 of 4 clean" as a base rate.
+
+## Item 5 (FT-022, FT-068, FT-122, FT-175, FT-176) — opened, ledger and bytes checked
+
+Ledger: `disease-models/wwox/registries/fulltext_read_receipts.jsonl`. Queue: `disease-models/wwox/research/full_text_queue_current.md`. Bytes searched from the root checkout `/home/desktop/legend-development/files`.
+
+| Entry | Result |
+|---|---|
+| **FT-022** (PMID 20067585, Castano 2010) | **No contradiction.** One receipt exists for this PMID: `FTR-20260726-20067585-01`, `abstract_only`, coverage `unavailable`. The "two complete receipts that day" (ADV-822) belong to the parent paper in the entry's Surface line, PMID 22193544 (Wang 2012): `-01` complete, `-02` and `-03` metadata and output-path corrections of `-01`. "PAYWALLED — remains OPEN" means the question is open, not open access. No file by PMID or author name under `files/`; `evidence_presence.py --pmid 20067585` from the root: no manifest declares it. The entry stands as written. |
+| **FT-068** (PMIDs 18487609, 17360458) | **Status line is stale against the ledger, and the receipted bytes are not on this machine.** Heading says "this corpus has not read"; status `open`. The ledger has `complete_fulltext_read` for both on 2026-08-11 (`FTR-20260811-18487609-01`, `FTR-20260811-17360458-01`). Their fingerprints (`4e8d70ea...`, `89b96fef...`) and locators (`files/fulltext/PMID18487609_Aqeilan2008_PMC.html`, `files/fulltext/PMID17360458_Aqeilan2007_PMC.html`) match **no file I could find**: no file of those names; SHA-256 search over `files/fulltext` (all files under 80 MB, 1,291 entries) and the rest of `files/` (files under 30 MB) found neither hash. What is on disk differs: `PMID18487609_Aqeilan2008_PMC2490770_page_20261128.html` (212 KB, 87,886 text characters, no Results/Methods/Discussion heading in a case-sensitive count; matches the entry's own warning that a PMC page can lack the body) and `PMID17360458_Aqeilan2007.pdf` (the 08-11 receipt classifies that PDF UNTRUSTWORTHY). `files/ARCHIVE_INDEX.tsv` does not exist, so the storage-policy stub that would show a Mac archive is absent. **Not established:** that the 08-11 reads did not happen (the Mac may hold the bytes; files over the size caps were not hashed). **Established:** the complete reads cannot be re-verified from this machine, and FT-068's status line contradicts them. Same family as item 4 (a manifest naming bytes that are not where it says). Route: HE or Orchestrator, provenance check; I did not touch the ledger. |
+| **FT-122** (PMIDs 36779245, 29808465) | Headline ("one open-access supplementary file closes the central arithmetic") is **superseded by its own later note**: Table S1 was obtained 2026-09-23 (`FTR-20260923-36779245-04`) and holds no age, outcome or date of death; CLAIM 033's body says the same and names a data request as the open way. The entry corrects itself in its body; the heading still reads as if the file would close it. Cosmetic, not a wrong premise in a claim. |
+| **FT-175** (PMID 39868255), **FT-176** (PMID 35409089) | Not stale. Both are about the references the parent read leaves open; the parents have complete receipts (`FTR-20260913-35409089-01`; `FTR-20260913-39868255-01`) and the entries say so. Status `open` is about the references. Not read further. |
+
+Cap: ledger and status lines only; I opened none of the papers and did not check the eight open references in FT-175/176.
+
+## CLAIM 037 follow-up: Mallaret 2014 read (ADV redirect, 2026-12-22)
+
+Read: `files/fulltext/PMID24369382_Mallaret2014_PMCreader.html`, tags stripped, U+2010/U+2013 folded (47,018 characters; whole text searched, the mouse section ("Conditional knock-out mouse model") read in full). Not a receipted complete read; no receipt written, no ledger edit.
+
+**What the paper reports for the mouse:** spontaneous seizures from about 2 weeks; at day 16, 3 of 8 knock-out mice had audiogenic tonic-clonic seizures (11-14 kHz tone, 5-10 min); at day 20 all 4 survivors seized at 14 kHz; "Other stimuli such as animal handling also induced seizures on some occasions"; balance disturbance, no pathological clasping; death before 4 weeks; no wild-type seizures at either frequency (n = 8). The mouse is described as the Ludes-Meyers 2009 model (the Aldaz allele).
+**Checked against CLAIM 037's Title:** "behavioural, unscored, no EEG, one laboratory, wild-type comparator 0/8; handling also provoked seizures" matches the text of the paper on each point. The Title is right.
+**What it does not report:** any brain histology or imaging of the mouse. Case-sensitive counts over the whole text: hippocamp 0, amygdal 0, histolog 0, neuropatholog 0, Nissl 0, gliosis 0, neuronal loss 0. "vacuol" occurs once, in the introduction, about a **patient's muscle biopsy** (sarco-tubular system), not brain.
+
+**Consequence for the 037 tension.**
+1. The universal "the murine literature lacks [a structural substrate]" **holds for this paper**: the one mouse paper that documents the seizures gives none. It is **not established for the murine literature as a whole**: I did not search the other mouse papers, and CLAIM 003 (Repudi 2021, PMID 33914858) records a structural brain phenotype (hypomyelination) in conditional Wwox mice, which is not seizure-linked but is a structural brain finding. So the head sentence is true only if "substrate" means a lesion tied to seizures, which the head does not say.
+2. ADV's reading was that asset and limit cannot both be right. I read it more narrowly: both can be true of the same observation (the rat has a structural correlate the mouse paper lacks; the correlate has no counterpart in human epilepsy). What is wrong in CL:786 is that it uses the first fact as a reason to call the model a candidate, without the second. The candidate text in the Item 3 section above puts the transfer limit in the same sentence; I keep it. One small edit to it for accuracy: replace "the structural substrate that the murine literature lacks" in the old text by the dated fact, e.g. "(the mouse report, PMID 24369382, gives no brain histology)".
+
+**Revised candidate for CL:786, replacing the one above:**
+`**Clinical meaning:** No pharmacological implication. The model is a candidate for **paediatric epilepsy** by timing of onset (16-63 postnatal days). Its anatomical correlate (extracellular vacuoles in CA1 and amygdala) has no counterpart in human epilepsy or in other animal models, which limits the transfer (see Evidence boundary); the mouse report of the same seizures (PMID 24369382) gives no brain histology. **This is not medical advice.**`
 
 ## Paste line for RP-015
 
