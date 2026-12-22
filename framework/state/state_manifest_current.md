@@ -107,12 +107,12 @@ Commit candidates must declare their intended `target_wm_version`.
 ## 4. LAST BATCH_COMMIT
 
 ```yaml
-last_batch_commit_id: BATCH_20261222_003
+last_batch_commit_id: BATCH_20261222_004
 last_batch_commit_date: 2026-12-22
 last_batch_commit_type: MANUAL
 commit_candidates_propagated: 1
 target_wm_version: WM_v8.4
-trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, provenance correction after ADV-810: one candidate, the statement that the body of PMID 22634283 is not held corrected to a dated copy held and not consulted; CORPUS P346 wording, manifest caveats, dated sentences in five reasoning-layer files). MINOR, text-only, no version bump, WM_v8.4 preserved. PREVIOUS (BATCH_20261222_002): MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-810: one candidate, the SEC–MALS readout of PMID 35716775 written into DL-BIO-011 of discovery_ledger_current.md as a dated append-only addendum, with its three limits). MINOR, text-only, no version bump, WM_v8.4 preserved. PREVIOUS (BATCH_20261222_001): MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-803: one candidate, the locator count of the PMID 22634283 manifest in CORPUS P346, 14 to 17, after the manifest landing in 3aa0a059f turned release gate #4657 red on test_locator_count_crosscheck). MINOR, text-only, no version bump, WM_v8.4 preserved. PREVIOUS (BATCH_20261221_001): MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119: three candidates filed by ADV on 2026-12-20, below the threshold of five once three already-closed candidates were counted as closed; taken as an ordinary batch because two of them correct a current ledger). No version bump, WM_v8.4 preserved: two dated append-only correction lines in discovery_ledger_current.md, no working-model, claim, paper or literature record changed;
+trigger: MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-820 with ADV-819 and ADV-821: one candidate, dated pointers that leave every superseded sentence in place: the P282A control attribution in FT-151 (Cheng 2016 and Lee 2017 for the 18 homozygotes, Yang 2018 for the OR 1.36; GG 10 of Cheng stays unchecked), the DL-MECH-047 corollary against its own 2026-10-03 correction (the SDR boundary is not resolved), the stale headings of FT-067, FT-072 and FT-108 and the journal and DOI of FT-072, and two claim tags narrowed in CLAIM 032 and CLAIM 036). MINOR, text-only, no version bump, WM_v8.4 preserved. PREVIOUS (BATCH_20261222_003): MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, provenance correction after ADV-810: one candidate, the statement that the body of PMID 22634283 is not held corrected to a dated copy held and not consulted; CORPUS P346 wording, manifest caveats, dated sentences in five reasoning-layer files). MINOR, text-only, no version bump, WM_v8.4 preserved. PREVIOUS (BATCH_20261222_002): MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-810: one candidate, the SEC–MALS readout of PMID 35716775 written into DL-BIO-011 of discovery_ledger_current.md as a dated append-only addendum, with its three limits). MINOR, text-only, no version bump, WM_v8.4 preserved. PREVIOUS (BATCH_20261222_001): MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119, ADV-803: one candidate, the locator count of the PMID 22634283 manifest in CORPUS P346, 14 to 17, after the manifest landing in 3aa0a059f turned release gate #4657 red on test_locator_count_crosscheck). MINOR, text-only, no version bump, WM_v8.4 preserved. PREVIOUS (BATCH_20261221_001): MANUAL (ACTOR_ID orchestrator, mandate ORCH-ROADMAP-IT59-20261119: three candidates filed by ADV on 2026-12-20, below the threshold of five once three already-closed candidates were counted as closed; taken as an ordinary batch because two of them correct a current ledger). No version bump, WM_v8.4 preserved: two dated append-only correction lines in discovery_ledger_current.md, no working-model, claim, paper or literature record changed;
 ```
 
 Every batch's scope — the candidates it propagated, newest first back to `BATCH_20260810_001`,
@@ -126,7 +126,7 @@ with the keys written beside each and the notes on `BATCH_20260806_002` — is i
 
 ```yaml
 last_lint_type: LINT_AUTOMATIC
-last_lint_id: LINT_20261222_BATCH_20261222_003
+last_lint_id: LINT_20261222_BATCH_20261222_004
 last_lint_date: 2026-12-22
 last_lint_result: WARN
 ```

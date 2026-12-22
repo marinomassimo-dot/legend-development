@@ -2708,6 +2708,8 @@ the only other source that the state cites for that fact.
 
 ## FT-067 — Abu-Odeh 2016, ATR checkpoint: ⬜ NOT READ, preflight complete, ready to open
 
+🔴 **THIS HEADING IS SUPERSEDED — see this entry's own «READ IN FULL on 2026-08-11» and «Status update 2026-08-14 — READ AND CLOSED».** The ledger holds three complete reads of PMID 26675548, none invalidated: `FTR-20260811-26675548-01`, `FTR-20260814-26675548-01` and `FTR-20260814-26675548-02`. The «Current status: not read. Zero receipts on all six branches» line below describes the day the entry was opened. *(Pointer added by `BATCH_20261222_004`, `CC-20261222-IT-P282A-QUEUE-REPAIRS-01`, 2026-12-22. The heading and the text below are kept verbatim.)*
+
 > **Renumbered from `FT-061` at the merge of 2026-08-11.** It collided with an incoming entry, and
 > neither of the two is named by a chained receipt — so the chain did not decide.
 > What decided was the **count of movable references**: the incoming entry had **five**
@@ -3660,6 +3662,8 @@ closed and one remains**:
 ---
 
 ## FT-072 — The supplement that contains the refutation, and the two hops on which Kurek rests without measuring them
+
+🔴 **THE «Current status: ⬜ open» AND THE «Next action: retrieve the supplement (Table S8 first)» BELOW ARE SUPERSEDED.** The supplement was read: `FTR-20260909-20530675-03` is the complete full-text read with `supplementary: read` and `figures: read` (it corrects `FTR-20260909-20530675-02` and supersedes the partial read `FTR-20260814-20530675-01` named below); the Table S8 result is held by `DL-METH-107`, and `deepdive_manifests/PMID20530675.json` has locators on Supplemental Table 8 and on Figure 4. **Still open, as far as this pointer could check:** the two hops (references 7 and 8) — no locator in the manifest resolves either (locator 1 mentions reference 7 only for its ~30% incidence). 🔴 **IDENTITY CORRECTED: the journal and the DOI named in the «Papers» line below are wrong.** The paper is *Cancer Research* 2010;70(13):5577-86, DOI 10.1158/0008-5472.CAN-09-4602, as `paper_registry_current.md` has it; `10.1038/onc.2010.222` is an *Oncogene* DOI of a different paper, and the correcting receipts `FTR-20260909-20530675-02` and `-03` say so. PMID 20530675 and PMC3037996 stand. *(Pointer added by `BATCH_20261222_004`, `CC-20261222-IT-P282A-QUEUE-REPAIRS-01`, 2026-12-22. The heading and the text below are kept verbatim.)*
 
 **Papers:** PMID 20530675 / DOI 10.1038/onc.2010.222 — Kurek KC *et al.*, *Oncogene* 2010,
 PMC3037996 — *Frequent attenuation of the WWOX tumor suppressor in osteosarcoma*. **Read**
@@ -5033,6 +5037,8 @@ also whether the cohort gives a WWOX denominator out of 129 DEE — useful for c
 ---
 
 ## FT-108 — PMID 19484134 · the **mechanistic** paper on C1q→WWOX, open access, never read
+
+🔴 **THIS HEADING IS SUPERSEDED — see «Next action: DISCHARGED 2026-09-21» and «Follow-up 2026-10-20» of this entry.** Receipts: `FTR-20260921-19484134-01` (partial full text) and `FTR-20261019-19484134-01` (complete full text read, 2026-10-20). *(Pointer added by `BATCH_20261222_004`, `CC-20261222-IT-P282A-QUEUE-REPAIRS-01`, 2026-12-22. The heading and the text below are kept verbatim.)*
 
 **Paper:** PMID 19484134 — **Hong Q**, Sze C-I, Lin S-R, … Hsu L-J, Chang N-S 2009, *PLoS One* 4(6):e5755 · PMCID `PMC2685983` · DOI 10.1371/journal.pone.0005755 · CC BY 4.0
 **Registry:** esiste come [[paper_registry_current#CORPUS P330]], `Status: screened — corpus placeholder`, **nessun deep-dive**.
@@ -7047,6 +7053,8 @@ suppressors** (VHL/BRCA1/MSH2) — and the only ranked route whose **compartment
 **`30013442`, and the other case–control cohorts**, supply the `rs3764340` **genotype counts** that
 resolved the `P282A` control question: **18 homozygotes enrolled as healthy adult cancer-free
 controls**, with the meta-analysis **homozygous model null** (GG vs CC OR 1.36, CI 0.90–2.04).
+
+🔴 **ATTRIBUTION SUPERSEDED — the count of 18 and the odds ratio above are not Su 2018.** By `analysis/q230p_therapeutic_mechanism_expansion_20260922.md` (§2.2 and §10.4) the 18 homozygotes are **Cheng 2016, PMID 27655721 (controls N = 1199, GG 10)** plus **Lee 2017, PMID 28426730 (controls N = 708, GG 8)**; Su 2018 (`30013442`, controls n = 316) is credited there only with a Hardy-Weinberg sentence; and the **homozygous-model OR 1.36 (0.90–2.04, P = 0.392) is the meta-analysis of Yang 2018, PMID 29662317**. None of those three papers is in this entry's paper list. **Checked:** the Lee 2017 control column reads CC 594, CG 106, GG 8 (708 controls) in `files/fulltext/PMID28426730_Lee2017_plos.pdf`, and Yang 2018 reads «GG vs CC: OR=1.36, 95% CI: 0.90-2.04, P=0.392» in `files/fulltext/PMID29662317_PMC5892619_efetch_20261128.xml` — both by the Science seat (ADV-816) and again by the Orchestrator on 2026-12-22, in the root checkout's `files/` (a worktree carries no `files/`, so `evidence_presence.py` run from a worktree reports them absent). **Not checked:** the GG 10 of Cheng 2016 stays unchecked, because Cheng 2016 (PMID 27655721) and Su 2018 (PMID 30013442) are not held — searched by PMID in the root `files/fulltext/`. Provenance: the same wording is in `ADV-812_result.md` («30013442 genotype counts for the P282A control»), so the inheritance is in the campaign record. *(Pointer added by `BATCH_20261222_004`, `CC-20261222-IT-P282A-QUEUE-REPAIRS-01`, 2026-12-22. The heading and the text below are kept verbatim.)*
 ⚠️ **`21340167`, `22579964` and `9707624` are all `MODEL`-only or REVERSE-direction** (a native
 proline **removed**, rather than one introduced) — they bound the proline argument and must not be
 read as supporting it.
