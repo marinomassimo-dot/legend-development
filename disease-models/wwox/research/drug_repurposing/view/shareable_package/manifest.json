@@ -28,7 +28,7 @@
    },
    "^\\.cur\\.cands\\[\\]\\.(pmids\\[\\]\\.(id|role)|dois\\[\\])$": {
     "class": "BIBLIO",
-    "values": 551,
+    "values": 553,
     "why": "PMID / DOI of a cited work"
    },
    "^\\.cur\\.cands\\[\\]\\.access\\[\\]$": {
@@ -53,7 +53,7 @@
    },
    "^\\.cur\\.cands\\[\\]\\.pmids\\[\\]\\.(title|journal|year)$": {
     "class": "BIBLIO",
-    "values": 819,
+    "values": 822,
     "why": "title, journal, year of a cited work (bibliographic facts)"
    },
    "^\\.cur\\.evidence_graph\\.chains\\[\\]\\.(nodes\\[\\]\\.pmids\\[\\]|edges\\[\\]\\.src\\.id)$": {
@@ -203,7 +203,7 @@
    "DOI": 5,
    "HGNC": 12,
    "NCT": 0,
-   "PMID": 163
+   "PMID": 164
   },
   "links": {
    "distinct_hrefs": 267,
@@ -225,7 +225,7 @@
   "reference": {
    "catalogue_records": 44211,
    "co_attested": {
-    "forbidden-name": 3686,
+    "forbidden-name": 3694,
     "forbidden-wording": 24
    },
    "co_attested_wording": [
@@ -250,7 +250,7 @@
    "forbidden_names": 126038,
    "forbidden_wordings": 2888,
    "pair_unmarked_attested_or_unchecked": {
-    "count": 159,
+    "count": 160,
     "names": [
      "act 709478",
      "amlexanox",
@@ -266,7 +266,7 @@
      "px 478",
      "sulfopin"
     ],
-    "unchecked_without_corpus": 159
+    "unchecked_without_corpus": 160
    },
    "suppressed_by_exemption": {
     "category labels of catalogue-wide counts": 1,
@@ -470,7 +470,7 @@
   "view_schema": "legend.wwox.repurposing_view/2"
  },
  "embedded_field_classes": {
-  "BIBLIO": 2549,
+  "BIBLIO": 2554,
   "COUNT": 12405,
   "ID": 4861,
   "OWN": 90115,
@@ -539,7 +539,7 @@
   },
   "NOTICE.md": {
    "bytes": 13722,
-   "sha256": "0433ed0e776813ce43c7ebd5fac84c065baeaddaf52d9f95cad02bcae59fc237"
+   "sha256": "a399bd7d376d19e718ae374deb1642ddbb654cfa7f39b3732e592f1eaa9c602b"
   },
   "README.md": {
    "bytes": 4730,
@@ -547,7 +547,7 @@
   },
   "TEXT_PROVENANCE.json": {
    "bytes": 2286,
-   "sha256": "90fcbc1fe230634451fba1466f8b5c59e5180676b011858089343a016c0f4c34"
+   "sha256": "6234d94349a2e3f0e310aedadf9da71de7b78c178f065cd718d56cf7e4bb3045"
   },
   "class_b/chembl_cc-by-sa-3.0/CREDIT.txt": {
    "bytes": 1726,
@@ -562,8 +562,8 @@
    "sha256": "1aaeafb9a68df269e135be5c0ef90fa37ee5deeaf7f6a28dfd9c8a37ada82f38"
   },
   "index.html": {
-   "bytes": 5135684,
-   "sha256": "e3279ae44964a2f7f243b9aa8b782739196d10d1d6e32a9aade63d7140d9cee8"
+   "bytes": 5139053,
+   "sha256": "25152f1f3a41ab49888d7a92610b1bf35c3b157b6d31b31595c7bbb0d5aff74c"
   },
   "reports/acetoacetate.pdf": {
    "bytes": 123260,
