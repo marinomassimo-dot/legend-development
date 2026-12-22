@@ -6884,7 +6884,7 @@ Purpose: restore the paper↔claim audit trail. These corpus IDs (181–220 batc
 **Integrity status:** clean — nessuna ritrattazione, expression of concern o correzione su PubMed o Europe PMC al 2026-08-06
 **Primary pathway:** P5 — metabolismo / rene
 **Secondary pathway:** reagente condizionale; ematopoiesi; osso
-**Model/species:** mouse; `Wwox^flox` allele (exon 1 floxed, pgk-neo cassette retained and flanked by FRT sites) and systemic null `Wwox^ΔCre/ΔCre` generated with **EIIA-Cre** (Jackson 003724)
+**Model/species:** mouse; `Wwox^flox` allele (exon 1 floxed, pgk-neo cassette retained [IT 2026-12-22, from SCI-C: «flanked by FRT sites» is not in the held text of this paper (0 FRT or Flp tokens in `PMID19936220_LudesMeyers2009_PMC2777388_epmc.xml`; figures and supplement not searched); an FRT-flanked cassette is described for the Abdeen 2013 construct (PMID 23254685; 9 FRT/Flp hits in its held XML, searched by the Science seat), a different floxed allele]) and systemic null `Wwox^ΔCre/ΔCre` generated with **EIIA-Cre** (Jackson 003724)
 **Genotype/model:** nessun allele WWOX-DEE. **Driver Cre diverso** da PMID 30290271, che usa BK5-Cre: allele floxed condiviso, knockout diverso.
 **Transferability:** T3 — null sistemico murino, fenotipizzazione motivata dall'oncologia. Ciò che trasferisce è **metodologico**, non fenotipico.
 **clinical relevance:** INDIRECT
