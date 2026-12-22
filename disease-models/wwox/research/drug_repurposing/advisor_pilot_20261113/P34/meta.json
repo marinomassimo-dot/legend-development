@@ -1,0 +1,321 @@
+{
+  "capture": {
+    "assessment_sha256": "efe1a1b7adf5c758fd960fc7cd71683c3d9afb4be78d8b40290e18e8dab66c69",
+    "method": "runtime result event of the headless stream (stream-json), saved verbatim",
+    "published": "assessment.md and this file only; the raw stream and the session transcript stay local",
+    "raw_stream": "/tmp/legend-advisor-raw/advisor_pilot_20261113-P34/stream.jsonl",
+    "raw_stream_sha256": "831c9abba2dbc57b1e5f50a125400de67e55c4709d902d823ce40e8a65dbe4e7",
+    "source_session_id": "0e5b6b07-dddd-4087-9e04-405557999ba8",
+    "transcribed_by_caller": false,
+    "transcript_cross_check": true
+  },
+  "context": {
+    "brief_chars": 771413
+  },
+  "deliveries": [],
+  "ended_utc": "2026-12-22T04:13:02Z",
+  "label": "P34",
+  "profile": {
+    "agent": "legend-strategic-advisor",
+    "denied": [
+      "Bash",
+      "Write",
+      "Edit",
+      "NotebookEdit",
+      "Agent",
+      "Task",
+      "WebSearch",
+      "SendMessage",
+      "Skill",
+      "Read(**/advisor_sealed/**)"
+    ],
+    "effort_asked": "high",
+    "model_asked": "opus",
+    "permission_mode": "dontAsk",
+    "restricted": false,
+    "tools_flag": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ]
+  },
+  "runtime_readback": {
+    "census": {
+      "changed_mid_run": false,
+      "efforts": {
+        "high": 11
+      },
+      "first_turn_context": 354429,
+      "models": {
+        "claude-opus-5": 11
+      },
+      "peak_context": 361889,
+      "totals": {
+        "cache_creation": 408074,
+        "cache_read": 1010646,
+        "output": 19328
+      },
+      "turns": 11
+    },
+    "final_turn_model": "claude-opus-5",
+    "init_mcp_servers": [],
+    "init_model": "claude-opus-5-6",
+    "init_permission_mode": "dontAsk",
+    "init_tools": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ],
+    "model_usage": {
+      "claude-opus-5": {
+        "cacheCreationEphemeral1hInputTokens": 408074,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 408074,
+        "cacheReadInputTokens": 1370787,
+        "canonicalModel": "claude-opus-5",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 5.450278499999998,
+        "inputTokens": 3499,
+        "maxOutputTokens": 64000,
+        "outputTokens": 26666,
+        "provider": "firstParty",
+        "thinkingTokens": 10111,
+        "webSearchRequests": 0
+      },
+      "claude-opus-5-6": {
+        "cacheCreationEphemeral1hInputTokens": 354426,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationInputTokens": 354426,
+        "cacheReadInputTokens": 354426,
+        "canonicalModel": "claude-opus-5-6",
+        "contextWindow": 1000000,
+        "costBasis": "list",
+        "costUSD": 2.9063092,
+        "inputTokens": 4,
+        "maxOutputTokens": 128000,
+        "outputTokens": 0,
+        "provider": "firstParty",
+        "thinkingTokens": 0,
+        "webSearchRequests": 0
+      }
+    },
+    "num_turns": 18,
+    "refusal_fallbacks": [
+      {
+        "apiRefusalCategory": null,
+        "direction": "retry",
+        "fallbackModel": null,
+        "originalModel": null,
+        "scope": "session",
+        "trigger": "refusal"
+      }
+    ],
+    "total_cost_usd": 8.356587699999999,
+    "turn_models": {
+      "claude-opus-5": 11
+    },
+    "usage": {
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 762500,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "cache_creation_input_tokens": 762500,
+      "cache_read_input_tokens": 1010646,
+      "fallback_credit": null,
+      "inference_geo": "global",
+      "input_tokens": 24,
+      "iterations": [
+        {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 4190,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 4190,
+          "cache_read_input_tokens": 48080,
+          "input_tokens": 2,
+          "output_tokens": 7490,
+          "type": "message"
+        }
+      ],
+      "output_tokens": 19328,
+      "output_tokens_details": {
+        "thinking_tokens": 10111
+      },
+      "server_tool_use": {
+        "web_fetch_requests": 0,
+        "web_search_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard"
+    }
+  },
+  "snapshot_note": "see the brief for the dispatch snapshot",
+  "stage": "P",
+  "started_utc": "2026-12-22T04:06:25Z",
+  "tool_calls": [
+    {
+      "input": {
+        "head_limit": 40,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox",
+        "pattern": "clemastine"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 40 files limit: 40\ndisease-models/wwox/research/drug_repurposing/research_portfolio.tsv\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_202611"
+    },
+    {
+      "input": {
+        "head_limit": 40,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox",
+        "pattern": "non-cell-autonomous|non cell autonomous"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 40 files limit: 40\ndisease-models/wwox/research/drug_repurposing/research_portfolio.tsv\ndisease-models/wwox/research/discovery_ledger_current.md\ndisease-m"
+    },
+    {
+      "input": {
+        "-n": true,
+        "head_limit": 40,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/cards/F02_myelination_activity_sign.card.json",
+        "pattern": "clemastine|differentiation|OPC"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "127:[Omitted long matching line]\n133:      \"mechanism\": \"Target (if pursued): oligodendrocyte differentiation or the axon-oligodendrocyte activity signal. Direc"
+    },
+    {
+      "input": {
+        "head_limit": 30,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox",
+        "pattern": "precursors accumulate|accumulation of OPC|differentiation block|blockade in lineage progression|lineage progression"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 30 files limit: 30\ndisease-models/wwox/research/drug_repurposing/research_portfolio.tsv\ndisease-models/wwox/analysis/data/pathograph_export.jsonl\ndisease-"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/cards/F02_myelination_activity_sign.card.json",
+        "limit": 80,
+        "offset": 120
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "120\t        \"target_expression\": \"Oligodendrocyte-lineage markers SOX10 and OLIG1 are below 1 CPM in all six libraries of the week-15 organoid (4 knockout, 2 co"
+    },
+    {
+      "input": {
+        "head_limit": 30,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox",
+        "pattern": "Abudiab"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 30 files limit: 30\ndisease-models/wwox/research/drug_repurposing/research_portfolio.tsv\ndisease-models/wwox/research/discovery_ledger_current.md\ndisease-m"
+    },
+    {
+      "input": {
+        "-n": true,
+        "head_limit": 20,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/cards",
+        "pattern": "cuprizone"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "No matches found"
+    },
+    {
+      "input": {
+        "-n": true,
+        "head_limit": 25,
+        "output_mode": "content",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/deepdive_manifests/PMID42128308.json",
+        "pattern": "cuprizone|CC1|remyelinat|Olig2-Cre|conditional"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "186:[Omitted long matching line]\n190:    \"anchor\": \"Table 1, row 'Conditional deletion of Wwox in oligodendroglia (Olig2-Cre; O-KO)', column 'Main phenotypes'\","
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/deepdive_manifests/PMID42128308.json",
+        "limit": 16,
+        "offset": 180
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "180\t    \"artifact\": \"files/fulltext/PMID42128308_Aqeilan2026_fitz.txt\",\n181\t    \"anchor\": \"Section 10.1, the paragraph on Hussain et al. 2023 (P47T knock-in)\",\n"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/deepdive_manifests/PMID42128308.json",
+        "limit": 16,
+        "offset": 315
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "315\t    \"artifact\": \"files/fulltext/PMID42128308_Aqeilan2026_fitz.txt\",\n316\t    \"anchor\": \"Section 11, the translational-hurdles paragraph\",\n317\t    \"panel_text"
+    },
+    {
+      "input": {
+        "head_limit": 30,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing",
+        "pattern": "42128308"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 30 files limit: 30\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/meetings/MEETING-20261121T113510Z-83lyojx8.md\ndisease-models/wwox/"
+    },
+    {
+      "input": {
+        "head_limit": 40,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/cards",
+        "pattern": "42128308"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "No files found"
+    },
+    {
+      "input": {
+        "head_limit": 40,
+        "output_mode": "files_with_matches",
+        "path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments",
+        "pattern": "F02"
+      },
+      "is_error": false,
+      "name": "Grep",
+      "result_head": "Found 9 files\ndisease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-293.md\ndisease-models/wwox/research/drug_repurposing/advisor_"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/assignments/ADV-745.md",
+        "limit": 40
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\t# ADV-745 (host decision (not an independent assessment), campaign advisor_pilot_20261113)\n2\t\n3\tRecipient: Harness\n4\t\n5\tkey: put-the-pointer-beside-entry-4-wh"
+    },
+    {
+      "input": {
+        "file_path": "/home/desktop/legend-development/disease-models/wwox/research/drug_repurposing/research_portfolio.tsv",
+        "limit": 1
+      },
+      "is_error": false,
+      "name": "Read",
+      "result_head": "1\tid\ttheme\topportunity\tdecision\tpriority\twhy_now\tnext_action\tstatus\tsources\tmandate_id\tresume_when\toutcome\tupdated_utc"
+    }
+  ]
+}
