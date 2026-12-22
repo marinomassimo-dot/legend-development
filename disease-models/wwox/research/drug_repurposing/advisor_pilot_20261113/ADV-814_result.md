@@ -32,3 +32,5 @@ Content search of all 30 packets (regex over Cre / conditional / lineage / astro
 - The preprint's strength is not settled by this edit; one laboratory, N = 2 to 3 mice, tests on sections, one recovery time point, no stated blinding, no functional endpoint (SCI ADV-815).
 - `join/` drift on main is pre-existing and unowned: reported to ADV.
 - A re-run of `w2_therapeutic_it2_20261027/build_cards.py` would overwrite the F02 edit; README note added.
+
+**Update 2026-12-22 (landing of `fe6e6d911`):** the two lines above about `join/` are obsolete. The landing gate refused the first push (`COPIED_CARD_SENTENCES`: `join/cards.json` still held six replaced F02 sentences), so `join`, coverage, ranking, the views and the package were rebuilt in the gate's order and `join check` now matches an offline run. The drift is gone from `main`; nothing is owed on it. A card edit owes the whole chain, not only the view.
