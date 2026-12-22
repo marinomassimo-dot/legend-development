@@ -1621,6 +1621,26 @@ class TheCommandLineIsWhatActorsRun(unittest.TestCase):
         self.assertEqual(0, self.cli("status", "--pmid", "42193054").returncode)
         self.assertEqual(1, self.cli("status", "--pmid", "99999999").returncode)
 
+    def test_status_says_whether_the_named_bytes_are_there(self) -> None:
+        root = Path(self.temporary.name)
+        (root / "files").mkdir(exist_ok=True)
+        (root / "files" / "held.xml").write_bytes(b"read")
+        (root / "files" / "changed.pdf").write_bytes(b"rewritten")
+        held = receipts.hashlib.sha256(b"read").hexdigest()
+        gone = receipts.hashlib.sha256(b"gone").hexdigest()
+        other = receipts.hashlib.sha256(b"original").hexdigest()
+        lines = receipts.source_bytes_lines([
+            {"event_id": "A", "source_locator": "PMC1 | files/held.xml", "source_fingerprint": held,
+             "evidence_basis": [f"supplement read: files/absent.pdf sha256 {gone}",
+                                f"figure files/changed.pdf sha256 {other}"]},
+            {"event_id": "B", "source_locator": "https://example.org/a", "source_fingerprint": None,
+             "evidence_basis": ["abstract"]},
+        ], [root])
+        self.assertIn("held at files/held.xml", lines[0])
+        self.assertIn("NOT at files/absent.pdf", lines[1])
+        self.assertIn("OTHER BYTES at files/changed.pdf", lines[2])
+        self.assertIn("B: no fingerprint", lines[3])
+
     def test_a_refused_record_says_why_on_stderr_and_exits_non_zero(self) -> None:
         """'The gate said no' is not a finding; 'the gate said no because X' is."""
         bad = self.write_receipt("01", coverage={key: "not_read" for key in receipts.COVERAGE_KEYS})
