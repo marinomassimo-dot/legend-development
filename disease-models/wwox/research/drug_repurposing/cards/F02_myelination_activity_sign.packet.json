@@ -89,7 +89,7 @@
   },
   "p4_card": {
     "identity": "Pro-myelinating agents (muscarinic-antagonist class such as clemastine and benztropine, thyroid-hormone and antipsychotic routes) and, as a separate question, activity manipulation as a myelin lever. [ADV-001] For clemastine and benztropine two routes are documented (M1 genetics in culture; EBP inhibition with zymostenol accumulation in mouse OPC sterol profiling) and their attribution is unsettled; tamoxifen has documented EBP inhibition and quetiapine one main-text report of it; EBP is unmeasured for the other antimuscarinics named. A profile of the pathway intermediates per compound before target attribution is a design position (INFERENZA), not a result. This does not say that EBP explains the muscarinic route, that unmeasured compounds act through EBP, or that M1 is irrelevant (ebp_reannotation_adv001_20261113).",
-    "indication_and_transfer": "Only IF the Wwox-deficient oligodendrocyte lineage is itself the limiting compartment, which the neuron-versus-oligodendrocyte genetic arms argue against. Transfer unmeasured.",
+    "indication_and_transfer": "Only IF the Wwox-deficient oligodendrocyte lineage is itself the limiting compartment. For the developmental hypomyelination the neuron-versus-oligodendrocyte genetic arms argue against it, and an unrefereed preprint from the same laboratory agrees at 2 to 3 months. That exclusion is scoped to the unchallenged young mouse: the same preprint (one laboratory, N = 2 to 3 mice per group, PAPER 157) reports fewer myelinated axons at 18 months and a lower remyelination readout after toxic demyelination in the lineage-deleted mouse, so an oligodendroglial requirement under ageing or remyelination stress is open, not excluded. Transfer unmeasured; toxic demyelination in the adult mouse is not the developmental problem. [IT 2026-12-22, ADV-814]",
     "novelty_for_woree": "N-13 stands. New: the earlier record (DL-MECH-031 point 2) proposed that reducing seizure load might itself improve myelination because myelination is activity-dependent. The best-matched non-WWOX datum points the other way for a seizing network: Knowles 2022, Nat Neurosci (PMID 35501379, abstract read; absence-seizure models, not WWOX) reports that seizure-driven activity increases oligodendrogenesis and myelination in the seizure network, is prevented by seizure suppression, and that blocking activity-dependent myelination lowers seizure burden. The Wwox-null brain is hypomyelinated despite bursting, so neither simple sign is established. Also found: the 'near-complete MBP rescue' of the neuronal AAV is image-only (DA-W2-011).",
     "state_of_known_roads": "map N-13, DL-MECH-031, HYP-20260709-07, N-15.",
     "pathway_and_objective": "BENEFICIO_PRECOCE if ever; broad recovery needs the developmental endpoint.",
@@ -103,7 +103,9 @@
         "N-15",
         "HYP-20260709-07",
         "PMID 42422765 manifest",
-        "PMID 33914858 manifest"
+        "PMID 33914858 manifest",
+        "PAPER 157 (Abudiab 2025 bioRxiv preprint, not refereed; dossier PPR1124524)",
+        "review manifest 42128308 entries[8] and [23] (Aqeilan 2026)"
       ],
       "external_not_wwox_evidence": [
         "Knowles 2022 Nat Neurosci (PMID 35501379), abstract only",
@@ -115,13 +117,13 @@
         "Myelin is reduced in the knockout and activity-dependent myelination exists in other systems."
       ],
       "against": [
-        "Oligodendrocyte-lineage deletion shows no anomaly while neuronal deletion reproduces it.",
+        "Oligodendrocyte-lineage deletion shows no anomaly in the unchallenged young mouse (one unquantified MBP observation at P17 in the 2021 paper, whose authors say they cannot exclude a cell-autonomous function; counts and MBP at 2 to 3 months in a later unrefereed preprint from the same laboratory, which also reports subtle baseline differences: crossing g-ratio lines and lower cerebellar MBP) while neuronal deletion reproduces the hypomyelination. This is a baseline negative and says nothing about ageing or remyelination stress. [IT 2026-12-22, ADV-814]",
         "The oligodendrocyte-promoter AAV arm gave no detectable protein, so it neither supports nor refutes oligodendroglial relevance.",
         "In a seizure network, activity drives maladaptive myelination in the other-disease precedent: suppressing activity may lower or raise myelin depending on the system; the sign here is unmeasured.",
         "Oligodendroglial NMDA receptors support axonal energy metabolism in the other-disease precedent, so chronic NMDAR block (F01) has a myelin-side cost that is unmeasured.",
         "The myelin window closes early."
       ],
-      "transfer_limits": "Absence-seizure and healthy-brain systems; adult versus neonatal; no Wwox arm."
+      "transfer_limits": "Absence-seizure and healthy-brain systems; adult versus neonatal; no Wwox arm; the oligodendroglial arms were tested unchallenged and young, and the one challenge result (toxic demyelination in the adult mouse) is an unrefereed preprint from one laboratory. [IT 2026-12-22, ADV-814]"
     },
     "time_to_access": "UNKNOWN.",
     "time_to_benefit": "UNKNOWN.",
@@ -135,10 +137,11 @@
     "question_history": [
       "map N-13",
       "DL-MECH-031",
-      "mandate 2026-10-27 (W2)"
+      "mandate 2026-10-27 (W2)",
+      "ADV-814 (2026-12-22)"
     ],
     "predictions": "Registered: if hypomyelination is driven by loss of an axonal signal, an oligodendrocyte-directed compound leaves it unchanged in Wwox-deficient neurons and corrects it only after neuronal restoration; if activity raises myelin in this genotype, chronic suppression lowers MBP; if activity suppression helps, MBP rises. The three outcomes are separable by one chronic-suppression arm and one activity-raising arm against vehicle.",
-    "next_measurement": "Wet-lab, not done: Wwox-null (or conditional neuronal) mice or co-cultures; arms: vehicle, chronic activity suppression, activity-raising manipulation, one pro-myelinating agent; controls: wild type with the same arms, neuronal-restoration positive control; endpoints: quantified MBP and g-ratio by electron microscopy, oligodendrocyte counts; discriminating result: the direction of the myelin change under suppression versus under activity.",
+    "next_measurement": "Wet-lab, not done: Wwox-null (or conditional neuronal) mice or co-cultures; arms: vehicle, chronic activity suppression, activity-raising manipulation, one pro-myelinating agent; controls: wild type with the same arms, neuronal-restoration positive control; endpoints: quantified MBP and g-ratio by electron microscopy, oligodendrocyte counts; discriminating result: the direction of the myelin change under suppression versus under activity. Compartment caveat: an arm that asks whether the oligodendroglial compartment matters needs an ageing or remyelination-challenge condition besides the unchallenged one, because unchallenged lineage deletion in the young mouse gives no difference in the held preprint's counts and MBP, so a null there does not exclude a stress-dependent function. The arms above (neuronal axis, developmental window) do not need it. Toxic demyelination in the adult mouse probes the compartment, not the disease. [IT 2026-12-22, ADV-814]",
     "status": "abstention",
     "value_added": "Records that the seizure-load-improves-myelin inference was an assumption with a counter-precedent, and that the neuronal rescue's myelin evidence is image-level.",
     "clinical_census": "Clinical census, ClinicalTrials.gov API v2, 2026-10-20 (drug_repurposing/clinical_census_20261020.md): seven queries returned no registered WOREE interventional study; it answers seven queries against one registry on one date and a missing hit does not prove that no study exists. Not re-run for this card."
@@ -147,14 +150,14 @@
     "Whether activity raises or lowers myelin in the Wwox-deficient brain.",
     "Whether any pro-myelinating agent acts on Wwox-deficient oligodendrocytes.",
     "The quantified MBP or g-ratio after neuronal AAV rescue.",
-    "Whether an oligodendroglial WWOX function exists under remyelination stress.",
+    "Whether an oligodendroglial WWOX function exists under remyelination stress or in ageing. Reported once, in an unrefereed preprint from one laboratory (PAPER 157, bioRxiv, no PMID). Its remyelination endpoints in the main figure (MBP, electron microscopy, CC1 and PDGFR-alpha counts) are quantified, but on N = 2 to 3 mice per group with tests on sections, one recovery time point, no stated blinding and no functional endpoint; the supplementary images are qualitative; and the text's myelinated axons per field (59.1 against 36.1) does not match the bar heights (SCI ADV-815 reading from the held PDF, not re-opened by IT). The 18-month difference in myelinated axons per field is P = 0.0044. The review (Aqeilan 2026; manifest 42128308) cites the preprint in four Table 1 rows without calling it a preprint (manifest verbatim_locators entries[8] and [23]), and its gloss that other cell types compensate at baseline is not tested in the preprint. Toxic demyelination in the adult mouse is not the developmental problem. [IT 2026-12-22, ADV-814]",
     "SCI 2026-11-19 (R1, advisor_pilot_20261113/brainstorm_20261116/r1_conduction_endpoint_sci_20261119/R1_CONDUCTION_ENDPOINT_NOTE_SCI_20261119.md; mapped by IT): conduction in the Wwox-null brain was measured once (neuron-targeted deletion, acute slices P13 to P17, 8 slices from 5 animals against 8 from 6, graph-read N1 latency about 2.5 against 3.2 ms, N1/N2 ratio changed, Synapsin-Cre only, no rescue, no velocity, a control n identical to another experiment's n, Methods without a callosal protocol): a candidate readout that needs re-measurement with a rescue arm and animal-level statistics. Structural endpoints with demonstrated neuronal rescue exist (EM myelinated axons, CNP, MBP, CC1; g-ratio with a residual difference) and are the usable ones for an arm on this card.",
     "Brain exposure of clemastine or of a thyromimetic in a Wwox-deficient pup, or in any neonatal or juvenile mouse: unknown (a total plasma value in the neonatal mouse was found for clemastine; none was found for the thyromimetics by the routes read, where papers on juvenile tiratricol dosing in Mct8-deficient mice exist with numbers not read; no neonatal brain concentration was found for either class) [IT59 2026-11-20 unit B packet change].",
     "Brain exposure of benztropine, miconazole, clobetasol or bexarotene in a neonatal or juvenile mouse: not found by the routes read (a mouse brain quantification method exists for bexarotene, numbers not read) [IT59 2026-11-20 third packet change].",
     "Whether any organoid transcript difference or null on this card (deposit GSE156243) is independent of the CRISPR clone and of the batch: the sequenced knockout organoids are four of ONE clone (1B, from edit-spanning reads, ADV-244, SCI, 2026-11-25), the other clone (A2) was not sequenced, the comparator is two organoids of the parental line (the authors removed two of four wild-type libraries, one for failed quality control and one for not clustering), and the organoids appear to come from one batch (the authors' Methods: organoids from the same batch were used for all analyses unless stated otherwise; their reply to reviewers speaks of the batch of the RNA-seq; not stated as a measured fact for these six libraries), so a difference here is not shown to be a property of the knockout rather than of the clone or the batch. [IT 2026-11-25, ADV-244]"
   ],
   "evidence_against": [
-    "Oligodendrocyte-lineage deletion shows no anomaly while neuronal deletion reproduces it.",
+    "Oligodendrocyte-lineage deletion shows no anomaly in the unchallenged young mouse (one unquantified MBP observation at P17 in the 2021 paper, whose authors say they cannot exclude a cell-autonomous function; counts and MBP at 2 to 3 months in a later unrefereed preprint from the same laboratory, which also reports subtle baseline differences: crossing g-ratio lines and lower cerebellar MBP) while neuronal deletion reproduces the hypomyelination. This is a baseline negative and says nothing about ageing or remyelination stress. [IT 2026-12-22, ADV-814]",
     "The oligodendrocyte-promoter AAV arm gave no detectable protein, so it neither supports nor refutes oligodendroglial relevance.",
     "In a seizure network, activity drives maladaptive myelination in the other-disease precedent: suppressing activity may lower or raise myelin depending on the system; the sign here is unmeasured.",
     "Oligodendroglial NMDA receptors support axonal energy metabolism in the other-disease precedent, so chronic NMDAR block (F01) has a myelin-side cost that is unmeasured.",
@@ -173,7 +176,7 @@
     "functional_rescue": "UNKNOWN"
   },
   "p4_roadmap_fields": {
-    "indication_and_transfer": "Only IF the Wwox-deficient oligodendrocyte lineage is itself the limiting compartment, which the neuron-versus-oligodendrocyte genetic arms argue against. Transfer unmeasured.",
+    "indication_and_transfer": "Only IF the Wwox-deficient oligodendrocyte lineage is itself the limiting compartment. For the developmental hypomyelination the neuron-versus-oligodendrocyte genetic arms argue against it, and an unrefereed preprint from the same laboratory agrees at 2 to 3 months. That exclusion is scoped to the unchallenged young mouse: the same preprint (one laboratory, N = 2 to 3 mice per group, PAPER 157) reports fewer myelinated axons at 18 months and a lower remyelination readout after toxic demyelination in the lineage-deleted mouse, so an oligodendroglial requirement under ageing or remyelination stress is open, not excluded. Transfer unmeasured; toxic demyelination in the adult mouse is not the developmental problem. [IT 2026-12-22, ADV-814]",
     "verification_scope": "{\"support_and_replication\": \"One laboratory for every WWOX row used here; no independent replication.\", \"formal_checks\": \"Breton rows carry verbatim locators in the manifest (receipt FTR-20260810-34634460-02); the n values of the d-APV arm and the mEPSC text were re-read first-hand from the shared full-text XML on 2026-10-27 without a new receipt. GRIN and rat rows are at the reading depth stated per row.\", \"card_inferences_owed_audit\": \"Every statement marked INFERENZA, and every card-level synthesis, is owed a blind audit by someone other than the producer.\"}"
   },
   "label_lookup": {
@@ -190,7 +193,7 @@
   "abstention_card": {
     "kind": "ABSTENTION",
     "missing_datum": "A quantified myelin endpoint in a Wwox-deficient system after any pro-myelinating compound or any chronic activity manipulation; never done.",
-    "search_record": "PubMed 2026-10-27: WWOX with oligodendrocyte and remyelination returned nothing; WWOX with myelin returned nine records, none a pro-myelinating drug arm; Knowles 2022 found by a targeted query. Reopening condition: a Wwox-system myelin result under activity or compound manipulation, or evidence of a cell-autonomous oligodendroglial WWOX function (the residual gap the neuronal rescue left, which the authors attribute to it as their hypothesis).",
+    "search_record": "PubMed 2026-10-27: WWOX with oligodendrocyte and remyelination returned nothing; WWOX with myelin returned nine records, none a pro-myelinating drug arm; Knowles 2022 found by a targeted query. Reopening condition: a Wwox-system myelin result under activity or compound manipulation, or evidence of a cell-autonomous oligodendroglial WWOX function (the residual gap the neuronal rescue left, which the authors attribute to it as their hypothesis). Qualification: the PubMed absence covers indexed records only. An unrefereed bioRxiv preprint on oligodendroglial deletion and remyelination (PAPER 157, no PMID, held and read in part since 2026-10-03) is not indexed there, so evidence of an oligodendroglial function is reported once, at IPOTESI, and the reopening condition is not discharged at refereed level. [IT 2026-12-22, ADV-814]",
     "adjacent_context_not_wwox_evidence": [
       "activity-dependent maladaptive myelination in absence-seizure models (Knowles 2022, abstract)"
     ],

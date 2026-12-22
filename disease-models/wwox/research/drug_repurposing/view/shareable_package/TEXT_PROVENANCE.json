@@ -8,15 +8,15 @@
  ],
  "bibliographic_title_runs": 236,
  "corpus_by_extension": {
-  "html": 152,
+  "html": 153,
   "json": 558,
   "md": 1,
-  "pdf": 239,
+  "pdf": 240,
   "txt": 583,
-  "xml": 1185
+  "xml": 1186
  },
- "corpus_files": 2718,
- "corpus_words": 26359543,
+ "corpus_files": 2721,
+ "corpus_words": 26386125,
  "failures": 0,
  "method": "every string of the shareable data object against the third-party texts held locally (full texts, abstracts, openFDA label JSON), longest verbatim run in words (shingle 7); limits: unquoted phrase <= 25 words, marked quotation <= 12 words, or <= 30 words with an attribution phrase",
  "not_covered": "third-party texts not held locally; label sections that were not fetched",
