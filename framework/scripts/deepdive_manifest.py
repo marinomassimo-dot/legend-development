@@ -107,6 +107,7 @@ RENDERED_TEXT_SURFACE = "rendered_text"
 POINTER_TARGET_SURFACES = TEXT_SURFACES | {RENDERED_TEXT_SURFACE}
 # Surfaces that are attested by looking rather than matched as a string.
 PIXEL_ATTESTED_SURFACES = {"figure", RENDERED_TEXT_SURFACE}
+TEXT_NOT_CONSULTED = "text_not_consulted"
 # 🔴 How the running text and the printed panel stand to each other, per locator.
 #
 # `surface` above records which surface a quote came FROM. It cannot record what this field
@@ -147,6 +148,12 @@ PANEL_TEXT_RELATIONS = {
     # "Incomplete is not false" is the shortest statement of the relation.
     "panel_qualifies_text",         # the panel bears on it and does neither — see COUPLING below
     "unknown_legacy",               # captured before this field existed; owed a re-read, not a guess
+    # 🔴 Added 2026-12-22 (ADV-803). A panel was read and the running text, legend and Methods
+    # were not consulted for that locator, so the relation is unknown today, not historically.
+    # `panel_only` denies a text relation that may exist, `unknown_legacy` says the reading
+    # predates the field, and omitting the key raises the coverage ratchet. Accepted only on a
+    # `figure` locator (below) and warned on every validation: it states a comparison still owed.
+    TEXT_NOT_CONSULTED,
 }
 # 🔴 COUPLING. `text_contradicted_by_panel` and `panel_qualifies_text` are both assertions
 # about ANOTHER locator, so both have to name it. Without the pointer the claim is
@@ -2140,6 +2147,17 @@ def validate(
                     errors.append(
                         f"verbatim_locators.entries[{position}].panel_text_relation: must be "
                         f"one of {sorted(PANEL_TEXT_RELATIONS)}")
+                elif relation == TEXT_NOT_CONSULTED:
+                    if surface != "figure":
+                        errors.append(
+                            f"verbatim_locators.entries[{position}].panel_text_relation: "
+                            f"`{TEXT_NOT_CONSULTED}` is a panel read without the text, so it "
+                            "needs `surface: figure`")
+                    elif warnings is not None:
+                        warnings.append(
+                            f"verbatim_locators.entries[{position}].panel_text_relation: "
+                            f"`{TEXT_NOT_CONSULTED}`; compare the panel with the text and "
+                            "record the relation")
                 # Both coupled relations are checked by one block, because they differ only in
                 # the words: each asserts something about another locator, so each must name
                 # it, and each owes the same needle for the same reason. Two copies of this

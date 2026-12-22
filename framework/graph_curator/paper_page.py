@@ -11,13 +11,16 @@ SURFACES = {
     "table": "Table",
     "supplement": "Supplement",
     "abstract": "Abstract",
+    "rendered_text": "Text read from the rendered page",
 }
 PANEL = {
     "text_only": "Text only",
     "panel_only": "Panel only",
     "text_confirmed_by_panel": "The panel confirms the text",
     "panel_qualifies_text": "The panel qualifies the text",
-    "panel_contradicts_text": "The panel contradicts the text",
+    "text_contradicted_by_panel": "The panel contradicts the text",
+    "text_not_consulted": "Panel read; text not yet compared",
+    "unknown_legacy": "Text and panel relation not recorded",
 }
 STATUS = {
     "found": "Marked as found",
