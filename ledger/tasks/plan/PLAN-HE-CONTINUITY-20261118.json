@@ -2274,15 +2274,24 @@
     },
     {
      "step": "2026-12-22 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new); disk under 30 GB: report first, then sweep only what storage_policy.py lists; next weekly branch hygiene about 2026-12-24; scout W53 due 2026-12-28; the successor window takes RP-074 and the two operator answers if they arrive",
-     "status": "BLOCKED",
+     "status": "DONE",
      "owner": "plan",
      "source": "HE recall 2026-12-21",
      "accepted_at": "2026-12-21T00:58:57Z",
+     "updated_at": "2026-12-22T00:55:24Z",
+     "evidence": "2026-12-22 recall 00:53Z: concentration point 10 figures / 4 lines on main 52de0a012 (gate via nohup, log read); CI RED FOUND AND DIAGNOSED, not mine: runs #4642 (1f52f676), #4647 (a9174010), #4649 (1c671a2d) and probably #4650 (ce09ca98) all fail the same two tests of test_session_self_eval.py (UNREAD PREMISE PMID 12809515 cited in analysis/wwox_missense_stability_census_20260922.md, and the padded-baseline test); ADV introduced the citation at ebac42bc1 and repaired it itself at 9ef7329ca 23:58:53Z, five minutes after my ce09ca980 landed, so my two landings in the window carried it; current main 52de0a012 is clean and local session_self_eval.py gives VERDICT PASS with unread_premises 0/0; the landing suite selection does not include the slow self-eval suite, which is why no landing gate caught it; ADV-791, ADV-790, ADV-796, ADV-799 and the XR-SLC7-2112 return all delivered and accepted; disk 34 GB free and falling about 3 GB per 6 h, class D sweepable 0.0 GB"
+    },
+    {
+     "step": "2026-12-23 follow-up: one concentration point per recall day until ADV says stop; CI of the newest main push (any red is new; the 2026-12-21 red was ADV's unread-premise citation, repaired at 9ef7329ca, and is not to be re-reported as new); disk under 30 GB: report first, then sweep only what storage_policy.py lists; weekly branch hygiene about 2026-12-24; scout W53 due 2026-12-28",
+     "status": "BLOCKED",
+     "owner": "plan",
+     "source": "HE recall 2026-12-22",
+     "accepted_at": "2026-12-22T00:55:24Z",
      "blocker": "next recall day; waits for the calendar",
      "unblock_when": {
-      "date": "2026-12-22"
+      "date": "2026-12-23"
      },
-     "updated_at": "2026-12-21T00:58:57Z"
+     "updated_at": "2026-12-22T00:55:25Z"
     }
    ]
   }
@@ -4049,6 +4058,13 @@
    "at": "2026-12-21T00:58:57Z",
    "source": "HE recall 2026-12-21",
    "step_sha256": "c82ae552c1fe",
+   "reopened_block": false,
+   "authorised_by": null
+  },
+  {
+   "at": "2026-12-22T00:55:24Z",
+   "source": "HE recall 2026-12-22",
+   "step_sha256": "29cd9802c569",
    "reopened_block": false,
    "authorised_by": null
   }
