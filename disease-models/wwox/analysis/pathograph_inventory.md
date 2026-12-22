@@ -378,6 +378,6 @@ carried no connective from the lexicon.
 ## Provenance
 
 Derived from 603 input files; digest
-`eb6615bd8a263fb8`. Sources: the claim, paper and
+`e36c472c8843e19c`. Sources: the claim, paper and
 working-model registries, and every deep-dive work manifest.
 
