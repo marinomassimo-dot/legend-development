@@ -24,6 +24,10 @@ the git index by the suite below, every time it runs.
 > caveat two lines below it, it cannot tell an `identity` match from an incidental `mention`,
 > and it names no commit. See § 1.
 
+A term with a hyphen is written with more than one dash character, so a plain search misses files.
+`registry_records.py get --theme` treats them as one. With `git grep`, write the joint as `\W{1,3}`:
+`git grep -n -P 'SEC\W{1,3}MALS'`.
+
 Every path below is checked to exist, and every tool is checked to be routed from exactly one
 section, by [`../../scripts/test_tool_routing.py`](../../scripts/test_tool_routing.py) — two rows
 inside one section are fine, two sections leave a reader unable to tell which place is current.

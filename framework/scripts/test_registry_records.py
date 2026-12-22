@@ -677,6 +677,18 @@ class TheAnswerNamesTheTreeItWasReadFrom(unittest.TestCase):
         self.assertRegex(index["repository"]["commit"], r"^[0-9a-f]{40}$")
 
 
+class OneDashMatchesAnother(unittest.TestCase):
+    """ADV-811: `case-control` and `case\u2013control` returned different record sets."""
+
+    def test_a_term_matches_whichever_dash_the_record_used(self) -> None:
+        for written in ("SEC-MALS", "SEC\u2010MALS", "SEC\u2011MALS", "SEC\u2013MALS", "SEC\u2212MALS"):
+            for asked in ("sec-mals", "sec\u2013mals"):
+                self.assertTrue(rr.terms_hit(f"a {written} run", [asked], "all"), (written, asked))
+
+    def test_an_em_dash_is_punctuation_and_stays_apart(self) -> None:
+        self.assertFalse(rr.terms_hit("the SEC\u2014MALS was not run", ["sec-mals"], "all"))
+
+
 class AFieldFilterReportsItsDenominator(unittest.TestCase):
     """🔴 THE FIELD VALUES IN THIS CORPUS ARE FREE PROSE, AND THAT IS THE WHOLE DESIGN PROBLEM.
 
