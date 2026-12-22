@@ -4919,14 +4919,14 @@
  },
  {
   "abstention": null,
-  "complete_reads": 9,
+  "complete_reads": 10,
   "depths": [
    "complete_fulltext_read"
   ],
-  "digest": "b091f33c081b7e83",
-  "locators": 181,
+  "digest": "6ddf78993fb30ca5",
+  "locators": 232,
   "origin_id": "CLAIM 036",
-  "papers": 9,
+  "papers": 10,
   "query_id": "Q-CLAIM036",
   "rows": [
    {
@@ -5096,6 +5096,27 @@
     "reading_depth": "complete_fulltext_read",
     "receipt_events": 8,
     "receipt_id": "FTR-20260806-30290271-01",
+    "repair_unverified": 0,
+    "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+    "unaudited_contradictions": 0
+   },
+   {
+    "adjudication_files": [
+     "disease-models/wwox/research/page_adjudications/locator_audit_narrowed_entries_20261024.md"
+    ],
+    "audit_status": "AUDIT_FILE_PRESENT",
+    "audited_entries": 0,
+    "contradiction_verdicts": [],
+    "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+    "evidence_scope": [
+     "UNQUALIFIED"
+    ],
+    "locator_count": 51,
+    "manifest": "disease-models/wwox/research/deepdive_manifests/PMID33914858.json",
+    "pmid": "33914858",
+    "reading_depth": "complete_fulltext_read",
+    "receipt_events": 29,
+    "receipt_id": "FTR-20261128-33914858-41",
     "repair_unverified": 0,
     "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
     "unaudited_contradictions": 0
@@ -95075,14 +95096,14 @@
  },
  {
   "abstention": null,
-  "complete_reads": 9,
+  "complete_reads": 10,
   "depths": [
    "complete_fulltext_read"
   ],
-  "digest": "7313ec273fe16c4a",
-  "locators": 181,
+  "digest": "e1847b777e2483f3",
+  "locators": 232,
   "origin_id": "DL-MECH-099",
-  "papers": 9,
+  "papers": 10,
   "query_id": "Q-DL-MECH-099",
   "rows": [
    {
@@ -95255,20 +95276,41 @@
     "repair_unverified": 0,
     "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
     "unaudited_contradictions": 0
+   },
+   {
+    "adjudication_files": [
+     "disease-models/wwox/research/page_adjudications/locator_audit_narrowed_entries_20261024.md"
+    ],
+    "audit_status": "AUDIT_FILE_PRESENT",
+    "audited_entries": 0,
+    "contradiction_verdicts": [],
+    "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+    "evidence_scope": [
+     "UNQUALIFIED"
+    ],
+    "locator_count": 51,
+    "manifest": "disease-models/wwox/research/deepdive_manifests/PMID33914858.json",
+    "pmid": "33914858",
+    "reading_depth": "complete_fulltext_read",
+    "receipt_events": 29,
+    "receipt_id": "FTR-20261128-33914858-41",
+    "repair_unverified": 0,
+    "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+    "unaudited_contradictions": 0
    }
   ],
   "unaudited_contradictions": 0
  },
  {
   "abstention": null,
-  "complete_reads": 9,
+  "complete_reads": 10,
   "depths": [
    "complete_fulltext_read"
   ],
-  "digest": "3a4a0001b3fb1cc0",
-  "locators": 181,
+  "digest": "dc728ff719f76bb0",
+  "locators": 232,
   "origin_id": "DL-MECH-100",
-  "papers": 9,
+  "papers": 10,
   "query_id": "Q-DL-MECH-100",
   "rows": [
    {
@@ -95438,6 +95480,27 @@
     "reading_depth": "complete_fulltext_read",
     "receipt_events": 8,
     "receipt_id": "FTR-20260806-30290271-01",
+    "repair_unverified": 0,
+    "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+    "unaudited_contradictions": 0
+   },
+   {
+    "adjudication_files": [
+     "disease-models/wwox/research/page_adjudications/locator_audit_narrowed_entries_20261024.md"
+    ],
+    "audit_status": "AUDIT_FILE_PRESENT",
+    "audited_entries": 0,
+    "contradiction_verdicts": [],
+    "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+    "evidence_scope": [
+     "UNQUALIFIED"
+    ],
+    "locator_count": 51,
+    "manifest": "disease-models/wwox/research/deepdive_manifests/PMID33914858.json",
+    "pmid": "33914858",
+    "reading_depth": "complete_fulltext_read",
+    "receipt_events": 29,
+    "receipt_id": "FTR-20261128-33914858-41",
     "repair_unverified": 0,
     "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
     "unaudited_contradictions": 0
@@ -96093,15 +96156,15 @@
  },
  {
   "abstention": null,
-  "complete_reads": 27,
+  "complete_reads": 28,
   "depths": [
    "complete_fulltext_read",
    "partial_fulltext_read"
   ],
-  "digest": "53395d59599ee873",
-  "locators": 716,
+  "digest": "e6c6a050c8aeea17",
+  "locators": 767,
   "origin_id": "DL-MECH-102",
-  "papers": 32,
+  "papers": 33,
   "query_id": "Q-DL-MECH-102",
   "rows": [
    {
@@ -96640,6 +96703,27 @@
     "reading_depth": "partial_fulltext_read",
     "receipt_events": 1,
     "receipt_id": "FTR-20261003-32389029-01",
+    "repair_unverified": 0,
+    "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
+    "unaudited_contradictions": 0
+   },
+   {
+    "adjudication_files": [
+     "disease-models/wwox/research/page_adjudications/locator_audit_narrowed_entries_20261024.md"
+    ],
+    "audit_status": "AUDIT_FILE_PRESENT",
+    "audited_entries": 0,
+    "contradiction_verdicts": [],
+    "evidence_label": "READING DOCUMENTED (receipt in this repository); applicability to WWOX-DEE not implied",
+    "evidence_scope": [
+     "UNQUALIFIED"
+    ],
+    "locator_count": 51,
+    "manifest": "disease-models/wwox/research/deepdive_manifests/PMID33914858.json",
+    "pmid": "33914858",
+    "reading_depth": "complete_fulltext_read",
+    "receipt_events": 29,
+    "receipt_id": "FTR-20261128-33914858-41",
     "repair_unverified": 0,
     "scope_basis": "no curated assertion cites this reading; the system it studied is not qualified here",
     "unaudited_contradictions": 0
