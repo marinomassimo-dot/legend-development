@@ -37,7 +37,7 @@ copy, and "unaccounted" moves the opposite way each time. `output/nav` is 12.1 G
 the first deletions are due now and the directory should plateau near 12 GB. I have not watched it plateau.
 
 **Tonight's chain is not the cause.** `nav` grows 1.1–2.4 GB/day while commits on `main` per day ran 56, 75, 255, 523, 222, 136 (12-16 … 12-21), with no correlation. The join, ranking and
-view outputs live in the tracked tree, so they are in the worktree sizes, and a worktree at the start and now is the same size, 0.61 GB.
+view outputs live in the tracked tree, so they are in the worktree sizes. Worktrees created days apart measure 0.59–0.68 GB (`du -s`; the newest are 0.61–0.63), so a checkout is not growing with the chain; I did not measure one worktree over time.
 
 ## The "10.2 GB" is a horizon, not a disk problem
 
