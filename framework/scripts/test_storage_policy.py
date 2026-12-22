@@ -6,7 +6,10 @@ for hours looked three days old, and it knew nothing of an owner that holds a fo
 """
 from __future__ import annotations
 
+import contextlib
+import io
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -218,6 +221,27 @@ class GrowthSamples(unittest.TestCase):
         self.assertIn("codex/visualizations", next(iter(runs.values())))
         self.assertTrue((self.tmp / "gc-novel.x" / "a.bin").exists())
         self.assertEqual([n for _, n in sp.unswept_tmp(100_000_000)], ["gc-novel.x"])
+
+    def test_the_held_back_line_gives_the_one_day_figure_and_says_it_is_not_recoverable(self):
+        """ADV-826: 10.2 GB was computed at one hour and read as recoverable; at the 2-day TTL it was 0 and at 1 day 1.2 GB."""
+        def scratch(job: str, hours_old: float, mb: int) -> None:
+            box = self.jobs / job / "tmp"
+            box.mkdir(parents=True)
+            self.blob(box / "a.bin", mb)
+            stamp = time.time() - hours_old * 3600
+            os.utime(box / "a.bin", (stamp, stamp))
+            os.utime(box, (stamp, stamp))
+        scratch("aaaa0001", 3, 300)                                      # idle 3 h: the one-hour set only
+        scratch("bbbb0002", 30, 100)                                     # idle 30 h: also in the one-day set
+        buffer = io.StringIO()
+        with contextlib.redirect_stdout(buffer):
+            sp.cmd_report(type("A", (), {"no_record": True})())
+        line = next(l for l in buffer.getvalue().splitlines() if "idle over 1 h" in l)
+        self.assertIn("NOT sweepable at the 2-day TTL", line)
+        self.assertIn("Not a recoverable amount", line)
+        held, day = (float(x) for x in re.findall(r"(\d+\.\d) GB", line)[:2])
+        self.assertGreater(held, day)                                     # 0.4 GB at one hour, 0.1 GB at one day
+        self.assertGreater(day, 0.0)
 
 
 if __name__ == "__main__":

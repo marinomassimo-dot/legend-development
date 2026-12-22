@@ -409,7 +409,11 @@ def cmd_report(a) -> int:
     ttl_held = [(p, k) for p, k in candidates(1 / 24, os.environ.get("CLAUDE_JOB_DIR", "").rstrip("/").split("/")[-1] or None) if not in_use(p, held)]
     cutoff_names = {p for p, _ in cands}
     waiting = sum(footprint(p, seen) for p, _ in ttl_held if p not in cutoff_names)
-    print(f"{gb(waiting)}  class D scratch idle over 1 h but held back by the 2-day TTL (not in use; swept later, or by hand below 30 GB)")
+    own = os.environ.get("CLAUDE_JOB_DIR", "").rstrip("/").split("/")[-1] or None
+    one_day = sum(footprint(p, seen) for p, _ in candidates(1, own) if not in_use(p, held) and p not in cutoff_names)
+    # ADV-826/828: this line was read as a recoverable amount. It is the set at a ONE-HOUR horizon; at the 2-day TTL none of it is
+    # sweepable (the line above), and at 1 day only `one_day` of it is, the rest being scratch another session wrote today.
+    print(f"{gb(waiting)}  class D scratch idle over 1 h, NOT sweepable at the 2-day TTL; {gb(one_day)} of it idle over 1 day (`sweep --ttl-days 1`). Not a recoverable amount: the rest is other sessions' scratch from the last day")
     blind = unswept_tmp()
     if blind:
         print("/tmp entries outside the sweep's name filter (reported, never swept):")
