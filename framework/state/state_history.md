@@ -24,6 +24,8 @@ the repeated `prev_batch_commit_id` and the `target_wm_version` / `last_wm_updat
 `BATCH_20260909_001` — and none of them is a current value.
 
 ```yaml
+batch_20261222_007_scope: "No version bump, WM_v8.4 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59. CLAIM 046 absence sentence kept, with a dated bracket naming the missed Italian plural of CLAIM 035; CLAIM 023 Summary carries the overexpression clause. Status and Title of every claim unchanged."
+batch_20261222_007_candidates: "CC-20261222-IT-CLAIM046-SEARCH-STRINGS-01 (propagated)"
 batch_20261222_006_scope: "No version bump, WM_v8.4 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59. CLAIM 037 Clinical meaning restated to its body (transfer limit in the head; mouse report gives no brain histology); FT-068 stale heading pointed to its two complete receipts. Receipt ledger not edited."
 batch_20261222_006_candidates: "CC-20261222-IT-CLAIM037-FT068-01 (propagated)"
 batch_20261222_005_scope: "No version bump, WM_v8.4 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59. SCI-C hand-over of the ADV-823 head rewrites: CLAIM 033 head says six reservations (the body had six); CLAIM 014 Summary carries one collaboration, one deposit n = 1 per arm and the one-fetus prenatal part, and its Clinical meaning says Supports with the limits; PAPER 057 FRT statement restated to what the held text says. CLAIM 003 Status not lowered. Status and Type of every claim unchanged."
