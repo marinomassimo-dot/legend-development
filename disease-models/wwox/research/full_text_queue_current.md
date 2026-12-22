@@ -2135,6 +2135,8 @@ directly touch two locators already written — then Fig 8 re-derived, then the 
 
 ## FT-068 — The two founding KO papers that the commentary invokes and this corpus has not read
 
+> **SUPERSEDED — see the pointer of 2026-12-22 (IT, from SCI-C).** The heading and the open status below are stale: the ledger holds a `complete_fulltext_read` for each paper, `FTR-20260811-18487609-01` (PMID 18487609, fingerprint `4e8d70ea…`, locator `files/fulltext/PMID18487609_Aqeilan2008_PMC.html`) and `FTR-20260811-17360458-01` (PMID 17360458, fingerprint `89b96fef…`). **The receipted bytes are not on this machine**: the files held now are `PMID18487609_Aqeilan2008_PMC2490770_page_20261128.html` (sha256 `05a56b17…`) and `PMID17360458_Aqeilan2007.pdf` (sha256 `6c786381…`), neither matching a receipt fingerprint (SCI-C also searched every file by hash and found neither). No re-receipt is written for a re-downloaded copy, and the receipt ledger is not edited. The text below is kept verbatim.
+
 > **Renumbered twice on 2026-08-11: `057 → 063 → 068`.** The first time because
 > `FTR-20260810-29808465-01` and `FTR-20260810-34634460-02` name `057`; the second because
 > **three receipts carry `outputs: […#FT-063]`**, a link that the LINT verifies. This
