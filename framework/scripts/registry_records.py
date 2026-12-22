@@ -424,6 +424,16 @@ def parse_constraint(raw: str) -> tuple[str, str]:
     return name.strip(), value.strip()
 
 
+# ADV-811, 2026-12-22: one term is written with several dash characters (U+2010 copied from a PDF, U+2013 in a
+# pair or a range) and a literal match returned a different record set for each spelling. Matching folds them;
+# the record text that is returned is untouched. The em dash is punctuation, not a joiner, and is not folded.
+_DASHES = str.maketrans(dict.fromkeys("\u2010\u2011\u2012\u2013\u2212", "-"))
+
+
+def _fold(value: str) -> str:
+    return value.lower().translate(_DASHES)
+
+
 def matches_constraints(record: Record, constraints: list[tuple[str, str]]) -> bool:
     """All constraints, case-insensitive substring, over the record's DECLARED fields only.
 
@@ -442,7 +452,7 @@ def matches_constraints(record: Record, constraints: list[tuple[str, str]]) -> b
         return True
     declared = record.fields()
     for name, value in constraints:
-        if not any(field_name.lower() == name.lower() and value.lower() in field_value.lower()
+        if not any(field_name.lower() == name.lower() and _fold(value) in _fold(field_value)
                    for field_name, field_value in declared):
             return False
     return True
@@ -607,9 +617,9 @@ def load_all(root: Path, disease: str, stems: Iterable[str]) -> dict[str, list[R
 
 
 def terms_hit(text: str, terms: list[str], mode: str) -> bool:
-    """Literal, case-insensitive, and nothing else: no stemming, no synonyms, no ranking."""
-    lowered = text.lower()
-    found = [term.lower() in lowered for term in terms]
+    """Literal, case-insensitive, any dash for any dash, and nothing else: no stemming, synonyms or ranking."""
+    folded = _fold(text)
+    found = [_fold(term) in folded for term in terms]
     return any(found) if mode == "any" else all(found)
 
 
@@ -743,7 +753,7 @@ def select(root: Path, disease: str, *, pmid: str = "", doi: str = "", record_id
                     if field_name.lower() != name.lower():
                         continue
                     declaring += 1
-                    if value.lower() in field_value.lower():
+                    if _fold(value) in _fold(field_value):
                         matched += 1
                         values[field_value] = values.get(field_value, 0) + 1
                     break
@@ -778,7 +788,7 @@ def select(root: Path, disease: str, *, pmid: str = "", doi: str = "", record_id
             "term": term, "match": match,
             "records_containing": sum(1 for records in searched.values() for record in records
                                       if record.kind == "record"
-                                      and term.lower() in record.text.lower()),
+                                      and _fold(term) in _fold(record.text)),
             "records_searched": sum(1 for records in searched.values() for record in records
                                     if record.kind == "record")})
 
@@ -1054,7 +1064,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--doi", default="")
     parser.add_argument("--id", dest="record_id", default="")
     parser.add_argument("--theme", action="append", default=[],
-                        help="literal, case-insensitive term; repeatable (see --match)")
+                        help="literal, case-insensitive term, any dash matches any dash; repeatable (see --match)")
     parser.add_argument("--match", choices=("all", "any"), default="all",
                         help="with several --theme terms: every term (all) or at least one (any)")
     parser.add_argument("--field", action="append", default=[], metavar="NAME=VALUE",
