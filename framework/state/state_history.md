@@ -24,6 +24,8 @@ the repeated `prev_batch_commit_id` and the `target_wm_version` / `last_wm_updat
 `BATCH_20260909_001` — and none of them is a current value.
 
 ```yaml
+batch_20261222_008_scope: "No version bump, WM_v8.4 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59. Dated brackets in the discovery, dismissal and therapeutic hypotheses ledgers: 1.3 Å corrected to 4.9 Å at DL:1356, demonstrated read as overexpression assay (DL:1257, D-04, D-39, dismissal :540), the HYP-08 heading and paragraphs narrowed, two Honest-limits bullets. SDR boundary stated as unsettled. No op on the four current files."
+batch_20261222_008_candidates: "CC-20261222-IT-P282A-INERT-CARRIERS-01 (propagated)"
 batch_20261222_007_scope: "No version bump, WM_v8.4 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59. CLAIM 046 absence sentence kept, with a dated bracket naming the missed Italian plural of CLAIM 035; CLAIM 023 Summary carries the overexpression clause. Status and Title of every claim unchanged."
 batch_20261222_007_candidates: "CC-20261222-IT-CLAIM046-SEARCH-STRINGS-01 (propagated)"
 batch_20261222_006_scope: "No version bump, WM_v8.4 preserved, MANUAL trigger, ACTOR_ID orchestrator, mandate IT59. CLAIM 037 Clinical meaning restated to its body (transfer limit in the head; mouse report gives no brain histology); FT-068 stale heading pointed to its two complete receipts. Receipt ledger not edited."

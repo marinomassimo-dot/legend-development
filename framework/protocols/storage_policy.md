@@ -25,6 +25,26 @@ Worktrees: remove at landing (LEGEND_CORE 21e item 3); a worktree clean, on main
 40 hours goes at the next check. Never a live window's, never SCI_CODEX's, never one with commits
 not on main.
 
+**A superseded seat's worktree goes when its successor starts, not 40 hours later** (ADV, 2026-12-22).
+The host that launches a successor removes the predecessor's worktree in the same turn, once it is
+clean and its HEAD is an ancestor of `development/main`; if it is dirty or unmerged, the host says so
+and leaves it. Reason, measured on ADV-826: **a worktree costs about 0.62 GB and nothing removed one
+when a seat ended** — eight launches between 2026-12-20T13:36 and 2026-12-22T07:44 accounted for
++5.18 GB of the 11.64 GB of free space lost, and worktrees were the *whole* 3-hour slope
+(free −1.96 GB, worktrees +1.90 GB). The two rules above could not catch this: "remove at landing"
+does not fire when the seat is replaced rather than finished, and at four successor launches in one
+night the 40-hour idle test is slower than the cadence it has to keep up with. Removing the three
+worktrees of seats superseded that night recovered 3.1 GB and took the disk from 30.4 GB, inside the
+preventive band, back to 33.5 GB. Neither the build chain nor the landing count is implicated:
+`files/graph-curation/output/nav` grows 1.1–2.4 GB/day *regardless of commits on main*, is
+content-addressed, and is pruned after 7 days (`portal.py:143-147`).
+
+Two instrument notes from the same measurement, both of which have produced wrong figures here:
+`storage_samples.tsv` is at `files/storage_samples.tsv` and **not** under `files/coordination`; and
+the report's "sweepable, held back by the 2-day TTL" line is computed at a **one-hour** horizon
+(`storage_policy.py:409`) while its label says two days (`:412`) — at 1 day the same set is 1.2 GB and
+at 2 days it is 0, so that figure is a horizon artefact and never a recoverable amount.
+
 ## Who does what
 
 - **Creators of scratch** (any actor, any window): write to `$CLAUDE_JOB_DIR/tmp`, or make a box in
