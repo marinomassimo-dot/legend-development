@@ -61,6 +61,7 @@ sign comparison inside an engineered-null mouse on one endpoint; its packet carr
 - The cards were rebuilt after that bridge change; `translation` (including `access` = time to
   access and `time_to_benefit`) is now filled from the packet, and `p4_roadmap_fields` carries the
   two roadmap rows the bridge validates.
+- **Cell type of action (IT, 2026-12-22, from SCI-C ADV-827).** For a class-A candidate (one that restores WWOX), record in `cellular_context` whether it reaches post-mitotic neurons; reaching oligodendrocytes is not a criterion, because the held mouse data put the myelin deficit downstream of the neuron (DL-MECH-031; HYP-07 parked on that logic on 2026-07-09). A class-B candidate (it acts on glia or oligodendrocytes) is judged on whether the downstream state drives the phenotype, not on cell type. No new field: `cellular_context` exists on all 30 cards, and 8 of them are fully UNKNOWN (A03, A04, A05, B02, C02, C03, D02, E04). Counts, if quoted: `cards/` holds 30 cards (62 files with packets, this README and `check_cards.py`), and 11 cards name oligodendro (22 files), not «22 of 62 cards».
 - A null written in a note (whatever the row's `direction`; many nulls are side arms of an `INCREASE` or
   `DECREASE` row) names the activity or engagement check **matched to the null's own compound, dose, exposure
   and system**, or says that none was found in the held source, with the search date. No separate

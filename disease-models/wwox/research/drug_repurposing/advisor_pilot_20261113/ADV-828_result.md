@@ -15,7 +15,7 @@ Measured with the tool's own `footprint()` (allocated bytes, hard links once), a
 
 | GB | Where |
 |---|---|
-| 5.30 | `/var` (4.4 of it `/var/lib/snapd`) |
+| 5.30 | `/var` (4.6 of it `/var/lib/snapd`, from `du` in MiB converted) |
 | 3.19 + 0.07 | `/usr`, `/opt` |
 | 4.30 | `/swapfile` (4 GiB; 1.2 GiB used) |
 | 4.28 | `~/.vscode-server` |
@@ -33,7 +33,7 @@ not read the partition size (`dumpe2fs` needs root), so that rejection rests on 
 `sudo du -x -d2 / | sort -rn | head -25`.
 
 Nothing in the named part is a hole in the campaign's figures: every line is outside the places the policy classifies, and none is
-LEGEND data. The largest that could grow is `~/.vscode-server` (4.3 GB) and `/var/lib/snapd` (4.4 GB).
+LEGEND data. The largest that could grow is `~/.vscode-server` (4.3 GB) and `/var/lib/snapd` (4.6 GB).
 
 ## The two smaller instrument defects
 

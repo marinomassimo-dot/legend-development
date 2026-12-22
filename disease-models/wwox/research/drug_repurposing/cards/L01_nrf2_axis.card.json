@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "input_sha256": "f1dd1575e5daf2610a696b87ec6acffa3aacb0ca9beaf37f1ee1c5822767fc5a",
+  "input_sha256": "b5c7ff95a2cab9e30b8f5b2460705a24c93d69a859b36dd0441a611ce93f01b9",
   "epistemic_status": "IPOTESI",
   "canonical": false,
   "assessment": "REQUIRES_QUALIFICATION",
@@ -67,7 +67,7 @@
       "target_expression": "NFE2L2 adult HPA: astrocytes 153, CNS macrophage 260, microglia 197 (cell-type table), neurons 30-51 nCPM; KEAP1 7-28 nCPM (IT9 P4c-D file). Adult atlas only.",
       "cells_tissue_stage": "WWOX-deficient neural cells: not measured at protein level.",
       "coverage": "UNKNOWN.",
-      "limits": "Transcripts are not NRF2 activity; cytokine transcripts are not protein; macrophage precedent is not microglial."
+      "limits": "Transcripts are not NRF2 activity; cytokine transcripts are not protein; macrophage precedent is not microglial. [IT 2026-12-22, from SCI-C ADV-827] In the held mouse data glial reactivity falls with neuronal restoration (Obeid 2026, PMID 42422765; the J01 packet carries the locators), so a glia-acting agent treats a downstream state; whether that state drives the phenotype is not shown. See J01."
     }
   },
   "input": {
@@ -288,7 +288,7 @@
         "target_expression": "NFE2L2 adult HPA: astrocytes 153, CNS macrophage 260, microglia 197 (cell-type table), neurons 30-51 nCPM; KEAP1 7-28 nCPM (IT9 P4c-D file). Adult atlas only.",
         "cells_tissue_stage": "WWOX-deficient neural cells: not measured at protein level.",
         "coverage": "UNKNOWN.",
-        "limits": "Transcripts are not NRF2 activity; cytokine transcripts are not protein; macrophage precedent is not microglial."
+        "limits": "Transcripts are not NRF2 activity; cytokine transcripts are not protein; macrophage precedent is not microglial. [IT 2026-12-22, from SCI-C ADV-827] In the held mouse data glial reactivity falls with neuronal restoration (Obeid 2026, PMID 42422765; the J01 packet carries the locators), so a glia-acting agent treats a downstream state; whether that state drives the phenotype is not shown. See J01."
       }
     },
     "p4_card": {

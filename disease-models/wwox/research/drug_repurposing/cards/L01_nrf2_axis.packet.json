@@ -216,7 +216,7 @@
       "target_expression": "NFE2L2 adult HPA: astrocytes 153, CNS macrophage 260, microglia 197 (cell-type table), neurons 30-51 nCPM; KEAP1 7-28 nCPM (IT9 P4c-D file). Adult atlas only.",
       "cells_tissue_stage": "WWOX-deficient neural cells: not measured at protein level.",
       "coverage": "UNKNOWN.",
-      "limits": "Transcripts are not NRF2 activity; cytokine transcripts are not protein; macrophage precedent is not microglial."
+      "limits": "Transcripts are not NRF2 activity; cytokine transcripts are not protein; macrophage precedent is not microglial. [IT 2026-12-22, from SCI-C ADV-827] In the held mouse data glial reactivity falls with neuronal restoration (Obeid 2026, PMID 42422765; the J01 packet carries the locators), so a glia-acting agent treats a downstream state; whether that state drives the phenotype is not shown. See J01."
     }
   },
   "p4_card": {
