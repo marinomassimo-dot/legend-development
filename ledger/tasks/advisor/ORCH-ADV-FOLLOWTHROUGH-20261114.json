@@ -2,9 +2,20 @@
  "_schema": "orchestrator-task-v1",
  "OWNER": "advisor",
  "ACTOR_ID": "advisor",
- "ACTOR_HISTORY": [{"actor": "orchestrator", "from": "2026-11-14T07:55:00Z", "until": "2026-11-18T22:23:49Z", "note": "operator decision 2026-11-18, DEC-20261118-ADVISOR-ACTOR: the ADV host is ACTOR_ID advisor; same record, same TASK_ID, same session binding and recall; events and entries written as orchestrator stay orchestrator; the file moved from ledger/tasks/orchestrator/ (pointer left there)"}],
+ "ACTOR_HISTORY": [
+  {
+   "actor": "orchestrator",
+   "from": "2026-11-14T07:55:00Z",
+   "until": "2026-11-18T22:23:49Z",
+   "note": "operator decision 2026-11-18, DEC-20261118-ADVISOR-ACTOR: the ADV host is ACTOR_ID advisor; same record, same TASK_ID, same session binding and recall; events and entries written as orchestrator stay orchestrator; the file moved from ledger/tasks/orchestrator/ (pointer left there)"
+  }
+ ],
  "PRIORITY": "P0",
- "RECALL": {"mark": "Proactive Strategic Advisor pilot, hourly mechanical check", "command": "python3 framework/scripts/strategic_advisor.py recall --campaign disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113", "renew_days": 6},
+ "RECALL": {
+  "mark": "Proactive Strategic Advisor pilot, hourly mechanical check",
+  "command": "python3 framework/scripts/strategic_advisor.py recall --campaign disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113",
+  "renew_days": 6
+ },
  "TASK_ID": "ORCH-ADV-FOLLOWTHROUGH-20261114",
  "START_UTC": "2026-11-14T07:55:00Z",
  "SESSION_NAME": "ADV — Strategic Advisor",
@@ -425,7 +436,37 @@
    "how_to_revert": "end-continuous or a PAUSE/STOP line in the roadmap section"
   }
  ],
- "STOP_LOG": [],
+ "STOP_LOG": [
+  {
+   "stop_id": "OPERATOR-SUSPEND-20261222",
+   "at_utc": "2026-12-22T16:38:46Z",
+   "at_local": "2026-12-22 ~08:30 Europe/Rome",
+   "kind": "OPERATOR_SUSPENSION",
+   "raised_by": "operator (direct instruction, twice)",
+   "instruction_verbatim": [
+    "Come finite i task in esecuzione fermatevi, voglio cambiare o m8delli a tutti",
+    "Si metti false e sospendi poi le attivita del laboratorio fino a mio comando RIPARTI"
+   ],
+   "effect": "The laboratory is SUSPENDED. No work is to be selected, assigned, launched or resumed.",
+   "release_condition": "The operator's literal command RIPARTI. Nothing else lifts it - not this mandate's hourly watcher, not a recall, not a successor launch, not an actor's own judgement that work remains authorised.",
+   "why_this_entry_exists": "The mandate watcher fired after the suspension and instructed the host to resume, choose the next authorised step and re-create the recall cron. That trigger is automated and carries no operator authority; the operator's own later instruction overrides it. The host did not resume, did not select work and did not create a cron. This entry exists so the next watcher firing, and any successor reading the record, sees the suspension rather than the open queue.",
+   "actions_taken": [
+    "All four session-only cron triggers cancelled (evening recap e9289a30, hourly check 9ca9e24f, two-hourly direction round aa2992f6, proactive pilot 9106be02). CronList reports no scheduled jobs.",
+    "switchModelsOnFlag set to false in the operator's global settings, on his instruction. Its behaviour was NOT verified - the flag name was the only evidence.",
+    "All four windows stood down and individually confirmed nothing uncommitted or unlanded.",
+    "Full context recorded in disease-models/wwox/research/drug_repurposing/advisor_pilot_20261113/SUSPENSION_20261222_UNTIL_RIPARTI.md, including three of the four cron texts verbatim so they need not be reinvented."
+   ],
+   "state_at_suspension": {
+    "remote_tip": "805c6c292",
+    "root_and_adv_worktree": "behind 0, dirty 0",
+    "batch_commits": "BATCH_20261222_001 to _008, none partial, every gate PASS",
+    "receipt_ledger": "OK, 4207 chained, tail anchored",
+    "disk_free_gb": 33.4,
+    "mandate_jobs_running": "none (mandate_watch.py job list returned nothing)"
+   },
+   "authorised_work_remaining": "Yes - the record still carries 8 executable steps and the mandate is NOT released. It is suspended, not finished. Do not treat this entry as a closure."
+  }
+ ],
  "TRIAL_24H": {
   "what": "Operator-authorised 24-hour trial of continuous autonomy, on the existing campaign advisor_pilot_20261113, the current roadmap and the authorisations already recorded; the end of the window closes the observation, it does not revoke the continuous mode; later operator instructions and the existing boundaries prevail",
   "started_utc": "2026-11-14T15:29:29Z",
@@ -778,5 +819,73 @@
    "2026-11-17 07:4xZ (per path, nothing blocks the other paths): ONE QUESTION to the ArrayExpress/BioStudies archive (or the authors of Steinberg et al., Brain 2026): the release status of E-MTAB-14792, the single-cell data of the human WWOX organoid paper; the record exists and answers not accessible while the article is public since 2026-07-03; the draft (ebi_access_request_E-MTAB-14792_draft.md) has been unsent since 2026-10-25 and was found again by the dream helper; it would give per-class transcripts in human Wwox-null neurons (the transcript-level cells of the value-of-information ranking) with no laboratory and no spend; item 8 of the operator decision page"
   ]
  },
- "DAILY_RECONCILIATION": [{"day_europe_rome": "2026-11-20", "done_utc": "2026-11-20T12:25Z", "kind": "substantive changes plus residuals", "checked": "assigned rows against mandates and deliveries; waiting rows against events that happened; ready rows against later assignment keys; backlog rows against results delivered today", "changed": ["RP-019 backlog -> parked (consumed by ADV-085 and the 2026-11-20 addendum; revival trigger stated)", "RP-024 waiting -> parked (NMDAR order not decidable on held data; slice experiment recorded as design)", "RP-018 waiting (ISR sign consumed by ADV-095 unit A; protein level only)", "RP-033 added and closed the same day (ADV-105 delivered: readout yes, arm not supported)", "RP-005 assigned: ADV-106 (IT), first true prospective test of the generative path"], "unchanged_kept_historical_date": "all other rows", "residual_inconsistencies": [{"row": "RP-003", "issue": "READY row whose latest note is 2026-11-17; the open-question selection was overtaken by later assignments", "owner": "advisor"}, {"row": "RP-010", "issue": "READY; tool-use measurement not assigned since 2026-11-17", "owner": "plan"}, {"row": "RP-013", "issue": "backlog dashboard row; the shareable view work of today may have touched it", "owner": "plan"}, {"row": "RP-021", "issue": "waiting although the trial was delivered (HE e16c42b70)", "owner": "plan"}, {"row": "RP-029", "issue": "waiting; ADV-057 delivered by HE", "owner": "plan"}, {"row": "RP-016", "issue": "READY with no queue; folded into the matching matrix", "owner": "advisor"}], "not_checked": "the remaining rows; no article reread and no closed analysis rerun", "rotation": "due (three consecutive increments on the consequence axes: ADV-101, ADV-104, ADV-105); executed as ADV-106 (IT), sent and receipt recorded", "dream": "ADV-105 significant result: connections to RP-023 (Ldha/Ldhb step) and to the T-type harm cell asked of SCI in one paragraph; contrary results kept (DCA phase III motor endpoint not met; Glut1 transport failure argued against by the null's high uptake and lactate)"}, {"day_europe_rome": "2026-11-20", "done_utc": "2026-11-20T17:20Z", "kind": "re-attestation after the operator integration (rotation inputs, residuals, DREAM destination)", "checked": "residual candidates of the reconcile output against the rows, the deliveries and the consumers; owners' own row corrections", "changed": ["RP-012 assigned -> waiting (ADV-115 and ADV-116 delivered)", "RP-003 ready -> waiting (consumed by ADV-111 and ADV-112 to ADV-114)", "RP-016 ready -> waiting (addressed in design; laboratory question remains)", "RP-024 absorbs the ADV-110 DREAM link: proposed, used (slice panel line db592fc8c; IT WO-18), benefit not observed", "RP-010 parked and RP-021 done (HE, earlier); RP-029 and RP-013 reconciled by HE (ad44eb690)"], "unchanged_kept_historical_date": "RP-005 and RP-019 (concluded assignments named as history; content valid)", "residual_inconsistencies": [], "residual_note": "RP-029 waits on the operator's item 9 (valid wait); RP-013 backlog unchanged (valid); no residual incoherence is known", "rotation": "strand lines recorded for ADV-115 and ADV-116 (consequence-axes); ADV-118 relabelled to the bridge candidate group (my earlier narrower label withdrawn); ADV-119 counts with ADV-118; the trailing run in the candidate group is 2 distinct increments; the next exploration was chosen outside the group for marginal utility (ADV-120, the AAV9 benchmark bar card)", "dream": "ADV-110 -> RP-024 reconciled; ADV-116 and ADV-119 lines recorded; no improvement is attributed to DREAM: association proposed and used, benefit not yet observed"}]
+ "DAILY_RECONCILIATION": [
+  {
+   "day_europe_rome": "2026-11-20",
+   "done_utc": "2026-11-20T12:25Z",
+   "kind": "substantive changes plus residuals",
+   "checked": "assigned rows against mandates and deliveries; waiting rows against events that happened; ready rows against later assignment keys; backlog rows against results delivered today",
+   "changed": [
+    "RP-019 backlog -> parked (consumed by ADV-085 and the 2026-11-20 addendum; revival trigger stated)",
+    "RP-024 waiting -> parked (NMDAR order not decidable on held data; slice experiment recorded as design)",
+    "RP-018 waiting (ISR sign consumed by ADV-095 unit A; protein level only)",
+    "RP-033 added and closed the same day (ADV-105 delivered: readout yes, arm not supported)",
+    "RP-005 assigned: ADV-106 (IT), first true prospective test of the generative path"
+   ],
+   "unchanged_kept_historical_date": "all other rows",
+   "residual_inconsistencies": [
+    {
+     "row": "RP-003",
+     "issue": "READY row whose latest note is 2026-11-17; the open-question selection was overtaken by later assignments",
+     "owner": "advisor"
+    },
+    {
+     "row": "RP-010",
+     "issue": "READY; tool-use measurement not assigned since 2026-11-17",
+     "owner": "plan"
+    },
+    {
+     "row": "RP-013",
+     "issue": "backlog dashboard row; the shareable view work of today may have touched it",
+     "owner": "plan"
+    },
+    {
+     "row": "RP-021",
+     "issue": "waiting although the trial was delivered (HE e16c42b70)",
+     "owner": "plan"
+    },
+    {
+     "row": "RP-029",
+     "issue": "waiting; ADV-057 delivered by HE",
+     "owner": "plan"
+    },
+    {
+     "row": "RP-016",
+     "issue": "READY with no queue; folded into the matching matrix",
+     "owner": "advisor"
+    }
+   ],
+   "not_checked": "the remaining rows; no article reread and no closed analysis rerun",
+   "rotation": "due (three consecutive increments on the consequence axes: ADV-101, ADV-104, ADV-105); executed as ADV-106 (IT), sent and receipt recorded",
+   "dream": "ADV-105 significant result: connections to RP-023 (Ldha/Ldhb step) and to the T-type harm cell asked of SCI in one paragraph; contrary results kept (DCA phase III motor endpoint not met; Glut1 transport failure argued against by the null's high uptake and lactate)"
+  },
+  {
+   "day_europe_rome": "2026-11-20",
+   "done_utc": "2026-11-20T17:20Z",
+   "kind": "re-attestation after the operator integration (rotation inputs, residuals, DREAM destination)",
+   "checked": "residual candidates of the reconcile output against the rows, the deliveries and the consumers; owners' own row corrections",
+   "changed": [
+    "RP-012 assigned -> waiting (ADV-115 and ADV-116 delivered)",
+    "RP-003 ready -> waiting (consumed by ADV-111 and ADV-112 to ADV-114)",
+    "RP-016 ready -> waiting (addressed in design; laboratory question remains)",
+    "RP-024 absorbs the ADV-110 DREAM link: proposed, used (slice panel line db592fc8c; IT WO-18), benefit not observed",
+    "RP-010 parked and RP-021 done (HE, earlier); RP-029 and RP-013 reconciled by HE (ad44eb690)"
+   ],
+   "unchanged_kept_historical_date": "RP-005 and RP-019 (concluded assignments named as history; content valid)",
+   "residual_inconsistencies": [],
+   "residual_note": "RP-029 waits on the operator's item 9 (valid wait); RP-013 backlog unchanged (valid); no residual incoherence is known",
+   "rotation": "strand lines recorded for ADV-115 and ADV-116 (consequence-axes); ADV-118 relabelled to the bridge candidate group (my earlier narrower label withdrawn); ADV-119 counts with ADV-118; the trailing run in the candidate group is 2 distinct increments; the next exploration was chosen outside the group for marginal utility (ADV-120, the AAV9 benchmark bar card)",
+   "dream": "ADV-110 -> RP-024 reconciled; ADV-116 and ADV-119 lines recorded; no improvement is attributed to DREAM: association proposed and used, benefit not yet observed"
+  }
+ ]
 }
