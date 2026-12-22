@@ -80,7 +80,24 @@ Limit: this is the epmc text layer. Figures and supplement were not searched (a 
 
 ## Coverage and cap
 
-Read in full: CLAIM 003 evidence boundary paragraph (CL:84); CLAIM 014 CL:316-327; CLAIM 033 head, reservations (1)-(6) (CL:688-706); CL:761-773 notes. Searched: claim registry for "Four reservations" (1 hit), "flox" (5 lines); repository for "Four reservations" (1 follower, dated). **Not done:** the 34 structure-only claims (item 3 of the hand-over), the figure/supplement check for FRT, any rate across claims.
+Read in full: CLAIM 003 evidence boundary paragraph (CL:84); CLAIM 014 CL:316-327; CLAIM 033 head, reservations (1)-(6) (CL:688-706); CL:761-773 notes. Searched: claim registry for "Four reservations" (1 hit), "flox" (5 lines); repository for "Four reservations" (1 follower, dated). **Not done:** 30 of the 34 structure-only claims (4 read, see Item 3), the figure/supplement check for FRT, any rate across claims.
+
+## Item 3 (34 structure-only claims), capped: 4 read, 29 not
+
+Selection rule (mine, stated so it can be challenged): rank the structure-only claims by the number of later-paragraph correction markers (regex: corrected, superseded, withdrawn, does not hold, no longer, overturn, false, stale, not replicat, narrow, REVIVAL_TRIGGER) outside the head fields. Top of the list: CLAIM 030 (13), 005 (12), 038 (7), 037 (6), 019 (4). CLAIM 005 was skipped: ADV-823 already lists it as declared-design. **Read head against body: 019, 030, 037, 038.** Not read: the other 29 (001, 004-010, 012, 013, 015, 017, 018, 020, 022-028, 031, 034, 039-041, 044, 046, 047). No rate is given; four claims chosen by a marker count are not a sample.
+
+| Claim | CL line | Result |
+|---|---|---|
+| 019 | 405 | No head/body defect. Title and Summary say "severe, not benign by default"; the body adds the functional datum (transcript comparable to controls, protein not detected, cause not resolved) and the Type line already carries it. |
+| 030 | 623 | No head/body defect on the axes read. The head already hedges "not detected is not absent" and cross-references CLAIM 019. The body corrects its own Q230P-pair reading three times (2026-09-28); none reaches the Title. Not read: the full CL:636 paragraph past the first four corrections. |
+| 038 | 794 | No defect. Title was narrowed in the same batch that withdrew the creatinine recurrence (CL:804 says so); Summary carries the unit warning. A worked example of the head being updated after a trigger. |
+| 037 | 777 | **One tension, not confirmed as a defect.** Clinical meaning (CL:786): "The model is a candidate for paediatric epilepsy by timing of onset ... and has the structural substrate that the murine literature lacks." Body (CL:787): "The vacuolisation **has no counterpart** in human epilepsy or in other animal models, which limits the transfer." The head presents the same feature as an asset, the body as a limit. Also an absence universal ("the murine literature lacks") that I did not search, and the body was revised on 2026-09-27 (`BATCH_20260927_002`) when the mouse audiogenic phenotype turned up. |
+
+**Candidate text for CL:786 (only if the Orchestrator accepts the tension):**
+`**Clinical meaning:** No pharmacological implication. The model is a candidate for **paediatric epilepsy** by timing of onset (16-63 postnatal days). Its anatomical substrate (extracellular vacuoles in CA1 and amygdala) has no counterpart in human epilepsy or in other animal models, which limits the transfer (see Evidence boundary). **This is not medical advice.**`
+Before applying: someone should read Mallaret 2014 (PMID 24369382, held under `files/fulltext/PMID24369382_Mallaret2014_PMCreader.html`) for any structural finding in the mouse, because the phrase "murine literature lacks" is only as good as that read. I did not do it.
+
+**What this adds to ADV-823's count.** Claims compared in detail: 13 + 4 = 17 of 47. Real head/body defects found in the 4 new ones: 0 confirmed, 1 tension. Still no rate. The kind-A risk ADV-823 named (head not moved after a later trigger) is real but was **avoided** in 038 and **absent** in 019 and 030; do not read "3 of 4 clean" as a base rate.
 
 ## Paste line for RP-015
 
