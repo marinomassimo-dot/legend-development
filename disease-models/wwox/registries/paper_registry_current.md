@@ -5141,7 +5141,7 @@ CORPUS P264 is **not created** — paper PMID 39101447 is already integrated as 
 **Identifier:** PMID 22634283 / PMC3412936 / DOI 10.1016/j.jmb.2012.05.015
 **Tier (FASE 1):** C
 **Status:** read — corpus placeholder, not promoted (`CC-20260914-PLACEHOLDER-READS-01`, `BATCH_20260926_ALDAZ_R2`); see `Evidence depth`
-**Evidence depth:** complete_fulltext_read — `FTR-20260811-22634283-02`; manifest `deepdive_manifests/PMID22634283.json` (17 locators, schema v2, strict PASS, 0 gaps; 3 figure locators added 2026-12-22, `BATCH_20261222_001`, ADV-803, figure depth, article body not held); declaration reconciled from the ledger by `CC-20260920-REGISTRY-LEDGER-DEPTH-01` (BATCH_20260920_001) — the reading is the receipt's, not this batch's
+**Evidence depth:** complete_fulltext_read — `FTR-20260811-22634283-02`; manifest `deepdive_manifests/PMID22634283.json` (17 locators, schema v2, strict PASS, 0 gaps; 3 figure locators added 2026-12-22, `BATCH_20261222_001`, ADV-803, figure depth; the article body is held only as a dated copy, `PMID22634283_McDonald2012_PMC_20261221.html`, and was not consulted by those locators); declaration reconciled from the ledger by `CC-20260920-REGISTRY-LEDGER-DEPTH-01` (BATCH_20260920_001) — the reading is the receipt's, not this batch's
 **LIT link:** LIT-0346
 **Primary pathway:** oncology / tumor suppressor biology
 **Model/species:** not assessed in triage
