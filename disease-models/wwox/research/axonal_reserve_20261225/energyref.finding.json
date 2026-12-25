@@ -1,0 +1,35 @@
+{
+  "id": "axon-energyref",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "source_blob": "455d280e48b1aa2121468d21ce8e2bbb8992a0ee",
+  "line": 13,
+  "topics": [
+    "SLC25A51",
+    "NADK2",
+    "SARM1",
+    "NMNAT2",
+    "CKB",
+    "MPC1",
+    "SLC6A8"
+  ],
+  "related": [
+    "finding:axon-state",
+    "finding:axon-early",
+    "finding:axon-reserve",
+    "finding:axon-import",
+    "finding:axon-refill"
+  ],
+  "context": "Human bulk organoids, four KO and two WT.",
+  "endpoint": "Change of denominator.",
+  "finding": "NMNAT2 shifts from 0.588 to 0.865 relative to four neuronal markers. NADK2 shifts from 0.677 to 1.002. CKB and SLC25A51 change direction.",
+  "limits": "Sensitivity to reference choice. Neither estimates flux or within-cell abundance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

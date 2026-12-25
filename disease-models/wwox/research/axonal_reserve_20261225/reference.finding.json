@@ -1,0 +1,31 @@
+{
+  "id": "axon-reference",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "source_blob": "455d280e48b1aa2121468d21ce8e2bbb8992a0ee",
+  "line": 29,
+  "topics": [
+    "NPY",
+    "NMNAT2",
+    "GAD1",
+    "GAD2",
+    "SST"
+  ],
+  "related": [
+    "finding:axon-state",
+    "finding:axon-early",
+    "finding:axon-surround"
+  ],
+  "context": "Independent human organoid reference, two months, matched by organoid and UMI decile.",
+  "endpoint": "NPY detection by class.",
+  "finding": "Ganglionic eminence progenitors have 29.91% NPY detection versus 10.62% in MGE/CGE inhibitory cells. GAD and SST move oppositely.",
+  "limits": "Reference only. Organoids can share a line. No direct WWOX manipulation or longitudinal transition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "kanton-2month-browser"
+  ],
+  "show_limits": true,
+  "pmid": "31619793"
+}

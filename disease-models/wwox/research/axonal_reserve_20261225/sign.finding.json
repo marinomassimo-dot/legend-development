@@ -1,0 +1,31 @@
+{
+  "id": "axon-sign",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "transition.md",
+  "source_blob": "455d280e48b1aa2121468d21ce8e2bbb8992a0ee",
+  "line": 69,
+  "topics": [
+    "NPY",
+    "NPY2R",
+    "GABA",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:axon-circuit",
+    "finding:axon-time",
+    "finding:axon-recruitment"
+  ],
+  "context": "Rat dentate tissue and independent reticular thalamus physiology.",
+  "endpoint": "Which neuron receives the peptide signal?",
+  "finding": "Blocking Y2 increased recurrent mossy-fibre excitation. Y1-sensitive hyperpolarization can instead affect inhibitory cells.",
+  "limits": "Different assays and regions. No WOREE direction or exposure established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "y2-15716408",
+    "y1-14573544"
+  ],
+  "show_limits": true,
+  "pmid": "15716408"
+}

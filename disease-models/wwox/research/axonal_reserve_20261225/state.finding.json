@@ -1,0 +1,33 @@
+{
+  "id": "axon-state",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "source_blob": "455d280e48b1aa2121468d21ce8e2bbb8992a0ee",
+  "line": 44,
+  "topics": [
+    "WWOX",
+    "NPY",
+    "NMNAT2",
+    "POU3F4",
+    "SARM1"
+  ],
+  "related": [
+    "finding:axon-early",
+    "finding:axon-reference",
+    "finding:axon-energyref",
+    "finding:axon-circuit"
+  ],
+  "context": "Human bulk KO and external reference with three progenitor versus neuronal comparisons.",
+  "endpoint": "Does one state transition explain NPY and NMNAT2?",
+  "finding": "The neuronal classes show less NPY detection but more NMNAT2. Both bulk abundances fall in WWOX KO. One class shift misses a sign.",
+  "limits": "More complex mixtures remain possible. Detection and abundance cannot be compared quantitatively.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "kanton-2month-browser",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "31619793"
+}

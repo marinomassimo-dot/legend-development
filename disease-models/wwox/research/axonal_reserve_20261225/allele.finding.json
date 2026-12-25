@@ -1,0 +1,30 @@
+{
+  "id": "axon-allele",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "source_blob": "455d280e48b1aa2121468d21ce8e2bbb8992a0ee",
+  "line": 48,
+  "topics": [
+    "WWOX",
+    "NPY",
+    "PVALB",
+    "NPY2R"
+  ],
+  "related": [
+    "finding:axon-contrastpv",
+    "finding:axon-time",
+    "finding:axon-early"
+  ],
+  "context": "P47T homozygotes versus WT, adult hippocampus, five libraries each.",
+  "endpoint": "Npy and Pvalb.",
+  "finding": "Npy is 3.47, Pvalb 0.99 and Npy2r 0.61. Higher bulk Npy can occur without a marked Pvalb decrease.",
+  "limits": "Different allele and stage. Repeated animal tags across regions. No longitudinal inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "pmid": "36828035"
+}

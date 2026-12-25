@@ -1,0 +1,31 @@
+{
+  "id": "axon-early",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "source_blob": "455d280e48b1aa2121468d21ce8e2bbb8992a0ee",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "NPY",
+    "POU3F4",
+    "GABA"
+  ],
+  "related": [
+    "finding:axon-pvbackground",
+    "finding:axon-contrastpv",
+    "finding:axon-state",
+    "finding:axon-surround"
+  ],
+  "context": "Week-15 human organoids on one WiBR3 background, four KO and two WT bulk libraries.",
+  "endpoint": "NPY KO/WT and omission sensitivity.",
+  "finding": "NPY is 0.0131 after size adjustment and 0.0092–0.0220 when omitting one library. One of 3,097 other genes with comparable WT means is as low.",
+  "limits": "Post hoc. Only two retained control libraries. No independent background or cell assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

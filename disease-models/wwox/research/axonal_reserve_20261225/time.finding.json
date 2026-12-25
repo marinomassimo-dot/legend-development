@@ -1,0 +1,33 @@
+{
+  "id": "axon-time",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "source_blob": "455d280e48b1aa2121468d21ce8e2bbb8992a0ee",
+  "line": 50,
+  "topics": [
+    "NPY",
+    "NPY2R",
+    "PVALB",
+    "SARM1",
+    "SLC25A51"
+  ],
+  "related": [
+    "finding:axon-allele",
+    "finding:axon-contrastpv",
+    "finding:axon-timeck",
+    "finding:axon-recruitment"
+  ],
+  "context": "Two separate acquired epilepsy series in mice, CA1 hours and hippocampus days.",
+  "endpoint": "Time-matched treated/control RNA.",
+  "finding": "Both show higher Npy and lower Pvalb. CA1 Npy2r switches from 0.24 at 12 h to 2.72 at 72 h. Sarm1 is lower at each sampled contrast.",
+  "limits": "Neither carries engineered Wwox loss. Cell composition and injury remain confounded.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse241219-ca1-time",
+    "gse319769-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "38092829"
+}

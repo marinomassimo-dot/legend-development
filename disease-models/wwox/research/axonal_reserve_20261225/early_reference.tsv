@@ -1,0 +1,7 @@
+factor	match	other_genes	as_low	all_ko_zero
+1.5	mean	1806	1	0
+1.5	both	1795	1	0
+2	mean	3097	1	0
+2	both	3065	1	0
+4	mean	6566	1	0
+4	both	6493	1	0

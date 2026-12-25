@@ -1,0 +1,457 @@
+class	n	organoids	measure	detected	fraction
+Cortical IPs	6407	20	NPY	197	0.030748
+Cortical IPs	6407	20	GAD1	55	0.008584
+Cortical IPs	6407	20	GAD2	90	0.014047
+Cortical IPs	6407	20	SLC32A1	54	0.008428
+Cortical IPs	6407	20	SST	73	0.011394
+Cortical IPs	6407	20	PVALB	3	0.000468
+Cortical IPs	6407	20	DLX1	95	0.014828
+Cortical IPs	6407	20	DLX2	186	0.029031
+Cortical IPs	6407	20	LHX6	6	0.000936
+Cortical IPs	6407	20	FOXG1	3919	0.611675
+Cortical IPs	6407	20	POU3F4	915	0.142813
+Cortical IPs	6407	20	MKI67	932	0.145466
+Cortical IPs	6407	20	NPY1R	16	0.002497
+Cortical IPs	6407	20	NPY5R	7	0.001093
+Cortical IPs	6407	20	WWOX	387	0.060403
+Cortical IPs	6407	20	NMNAT2	633	0.098798
+Cortical IPs	6407	20	SARM1	498	0.077727
+Cortical IPs	6407	20	SLC25A51	215	0.033557
+Cortical IPs	6407	20	NAMPT	929	0.144998
+Cortical IPs	6407	20	NADK2	329	0.05135
+Cortical IPs	6407	20	SIRT3	355	0.055408
+Cortical IPs	6407	20	MPC1	2083	0.325113
+Cortical IPs	6407	20	CKB	6351	0.99126
+Cortical IPs	6407	20	SLC6A8	460	0.071796
+Cortical IPs	6407	20	SLC16A7	266	0.041517
+Cortical IPs	6407	20	SYN1	352	0.05494
+Cortical IPs	6407	20	SYT1	4572	0.713595
+Cortical IPs	6407	20	SNAP25	1683	0.262681
+Cortical IPs	6407	20	MAP2	4871	0.760262
+Cortical IPs	6407	20	NPTX2	586	0.091462
+Cortical IPs	6407	20	GPHN	583	0.090994
+Cortical IPs	6407	20	SLC7A11	66	0.010301
+Cortical IPs	6407	20	NMRK1	158	0.024661
+Cortical IPs	6407	20	GSS	843	0.131575
+Cortical IPs	6407	20	SLC1A1	36	0.005619
+Cortical IPs	6407	20	SLC17A7	1606	0.250663
+Cortical IPs	6407	20	GAD_any	131	0.020446
+Cortical IPs	6407	20	NPY_dividing	39	0.006087
+Cortical NPCs	9104	20	NPY	569	0.0625
+Cortical NPCs	9104	20	GAD1	39	0.004284
+Cortical NPCs	9104	20	GAD2	82	0.009007
+Cortical NPCs	9104	20	SLC32A1	41	0.004504
+Cortical NPCs	9104	20	SST	107	0.011753
+Cortical NPCs	9104	20	PVALB	6	0.000659
+Cortical NPCs	9104	20	DLX1	130	0.014279
+Cortical NPCs	9104	20	DLX2	195	0.021419
+Cortical NPCs	9104	20	LHX6	3	0.00033
+Cortical NPCs	9104	20	FOXG1	6061	0.665751
+Cortical NPCs	9104	20	POU3F4	1431	0.157184
+Cortical NPCs	9104	20	MKI67	3096	0.34007
+Cortical NPCs	9104	20	NPY1R	6	0.000659
+Cortical NPCs	9104	20	NPY5R	10	0.001098
+Cortical NPCs	9104	20	WWOX	891	0.097869
+Cortical NPCs	9104	20	NMNAT2	99	0.010874
+Cortical NPCs	9104	20	SARM1	492	0.054042
+Cortical NPCs	9104	20	SLC25A51	244	0.026801
+Cortical NPCs	9104	20	NAMPT	1778	0.195299
+Cortical NPCs	9104	20	NADK2	793	0.087105
+Cortical NPCs	9104	20	SIRT3	803	0.088203
+Cortical NPCs	9104	20	MPC1	3383	0.371595
+Cortical NPCs	9104	20	CKB	9097	0.999231
+Cortical NPCs	9104	20	SLC6A8	532	0.058436
+Cortical NPCs	9104	20	SLC16A7	362	0.039763
+Cortical NPCs	9104	20	SYN1	40	0.004394
+Cortical NPCs	9104	20	SYT1	3600	0.395431
+Cortical NPCs	9104	20	SNAP25	498	0.054701
+Cortical NPCs	9104	20	MAP2	4044	0.4442
+Cortical NPCs	9104	20	NPTX2	82	0.009007
+Cortical NPCs	9104	20	GPHN	822	0.09029
+Cortical NPCs	9104	20	SLC7A11	190	0.02087
+Cortical NPCs	9104	20	NMRK1	290	0.031854
+Cortical NPCs	9104	20	GSS	1887	0.207272
+Cortical NPCs	9104	20	SLC1A1	21	0.002307
+Cortical NPCs	9104	20	SLC17A7	78	0.008568
+Cortical NPCs	9104	20	GAD_any	121	0.013291
+Cortical NPCs	9104	20	NPY_dividing	177	0.019442
+Cortical excitatory neurons	12148	20	NPY	91	0.007491
+Cortical excitatory neurons	12148	20	GAD1	81	0.006668
+Cortical excitatory neurons	12148	20	GAD2	151	0.01243
+Cortical excitatory neurons	12148	20	SLC32A1	105	0.008643
+Cortical excitatory neurons	12148	20	SST	200	0.016464
+Cortical excitatory neurons	12148	20	PVALB	10	0.000823
+Cortical excitatory neurons	12148	20	DLX1	106	0.008726
+Cortical excitatory neurons	12148	20	DLX2	252	0.020744
+Cortical excitatory neurons	12148	20	LHX6	11	0.000905
+Cortical excitatory neurons	12148	20	FOXG1	9397	0.773543
+Cortical excitatory neurons	12148	20	POU3F4	313	0.025766
+Cortical excitatory neurons	12148	20	MKI67	135	0.011113
+Cortical excitatory neurons	12148	20	NPY1R	103	0.008479
+Cortical excitatory neurons	12148	20	NPY5R	12	0.000988
+Cortical excitatory neurons	12148	20	WWOX	825	0.067912
+Cortical excitatory neurons	12148	20	NMNAT2	3765	0.309928
+Cortical excitatory neurons	12148	20	SARM1	883	0.072687
+Cortical excitatory neurons	12148	20	SLC25A51	464	0.038196
+Cortical excitatory neurons	12148	20	NAMPT	2011	0.165542
+Cortical excitatory neurons	12148	20	NADK2	1026	0.084458
+Cortical excitatory neurons	12148	20	SIRT3	882	0.072605
+Cortical excitatory neurons	12148	20	MPC1	6009	0.494649
+Cortical excitatory neurons	12148	20	CKB	12048	0.991768
+Cortical excitatory neurons	12148	20	SLC6A8	880	0.07244
+Cortical excitatory neurons	12148	20	SLC16A7	869	0.071534
+Cortical excitatory neurons	12148	20	SYN1	2563	0.210981
+Cortical excitatory neurons	12148	20	SYT1	11949	0.983619
+Cortical excitatory neurons	12148	20	SNAP25	9077	0.747201
+Cortical excitatory neurons	12148	20	MAP2	10681	0.879239
+Cortical excitatory neurons	12148	20	NPTX2	661	0.054412
+Cortical excitatory neurons	12148	20	GPHN	1999	0.164554
+Cortical excitatory neurons	12148	20	SLC7A11	75	0.006174
+Cortical excitatory neurons	12148	20	NMRK1	926	0.076227
+Cortical excitatory neurons	12148	20	GSS	2983	0.245555
+Cortical excitatory neurons	12148	20	SLC1A1	392	0.032269
+Cortical excitatory neurons	12148	20	SLC17A7	6531	0.537619
+Cortical excitatory neurons	12148	20	GAD_any	218	0.017945
+Cortical excitatory neurons	12148	20	NPY_dividing	1	8.2e-05
+Diencephalon excitatory neurons	923	4	NPY	5	0.005417
+Diencephalon excitatory neurons	923	4	GAD1	8	0.008667
+Diencephalon excitatory neurons	923	4	GAD2	6	0.006501
+Diencephalon excitatory neurons	923	4	SLC32A1	8	0.008667
+Diencephalon excitatory neurons	923	4	SST	37	0.040087
+Diencephalon excitatory neurons	923	4	PVALB	0	0.0
+Diencephalon excitatory neurons	923	4	DLX1	2	0.002167
+Diencephalon excitatory neurons	923	4	DLX2	2	0.002167
+Diencephalon excitatory neurons	923	4	LHX6	0	0.0
+Diencephalon excitatory neurons	923	4	FOXG1	27	0.029252
+Diencephalon excitatory neurons	923	4	POU3F4	175	0.189599
+Diencephalon excitatory neurons	923	4	MKI67	14	0.015168
+Diencephalon excitatory neurons	923	4	NPY1R	9	0.009751
+Diencephalon excitatory neurons	923	4	NPY5R	5	0.005417
+Diencephalon excitatory neurons	923	4	WWOX	68	0.073673
+Diencephalon excitatory neurons	923	4	NMNAT2	243	0.263272
+Diencephalon excitatory neurons	923	4	SARM1	51	0.055255
+Diencephalon excitatory neurons	923	4	SLC25A51	40	0.043337
+Diencephalon excitatory neurons	923	4	NAMPT	251	0.271939
+Diencephalon excitatory neurons	923	4	NADK2	103	0.111593
+Diencephalon excitatory neurons	923	4	SIRT3	93	0.100758
+Diencephalon excitatory neurons	923	4	MPC1	250	0.270856
+Diencephalon excitatory neurons	923	4	CKB	914	0.990249
+Diencephalon excitatory neurons	923	4	SLC6A8	97	0.105092
+Diencephalon excitatory neurons	923	4	SLC16A7	25	0.027086
+Diencephalon excitatory neurons	923	4	SYN1	176	0.190683
+Diencephalon excitatory neurons	923	4	SYT1	841	0.911159
+Diencephalon excitatory neurons	923	4	SNAP25	461	0.499458
+Diencephalon excitatory neurons	923	4	MAP2	682	0.738895
+Diencephalon excitatory neurons	923	4	NPTX2	131	0.141928
+Diencephalon excitatory neurons	923	4	GPHN	132	0.143012
+Diencephalon excitatory neurons	923	4	SLC7A11	12	0.013001
+Diencephalon excitatory neurons	923	4	NMRK1	103	0.111593
+Diencephalon excitatory neurons	923	4	GSS	153	0.165764
+Diencephalon excitatory neurons	923	4	SLC1A1	36	0.039003
+Diencephalon excitatory neurons	923	4	SLC17A7	33	0.035753
+Diencephalon excitatory neurons	923	4	GAD_any	12	0.013001
+Diencephalon excitatory neurons	923	4	NPY_dividing	2	0.002167
+Diencephalon inhibitory neurons (CR cells)	600	16	NPY	6	0.01
+Diencephalon inhibitory neurons (CR cells)	600	16	GAD1	11	0.018333
+Diencephalon inhibitory neurons (CR cells)	600	16	GAD2	7	0.011667
+Diencephalon inhibitory neurons (CR cells)	600	16	SLC32A1	2	0.003333
+Diencephalon inhibitory neurons (CR cells)	600	16	SST	9	0.015
+Diencephalon inhibitory neurons (CR cells)	600	16	PVALB	2	0.003333
+Diencephalon inhibitory neurons (CR cells)	600	16	DLX1	4	0.006667
+Diencephalon inhibitory neurons (CR cells)	600	16	DLX2	17	0.028333
+Diencephalon inhibitory neurons (CR cells)	600	16	LHX6	0	0.0
+Diencephalon inhibitory neurons (CR cells)	600	16	FOXG1	28	0.046667
+Diencephalon inhibitory neurons (CR cells)	600	16	POU3F4	2	0.003333
+Diencephalon inhibitory neurons (CR cells)	600	16	MKI67	3	0.005
+Diencephalon inhibitory neurons (CR cells)	600	16	NPY1R	4	0.006667
+Diencephalon inhibitory neurons (CR cells)	600	16	NPY5R	2	0.003333
+Diencephalon inhibitory neurons (CR cells)	600	16	WWOX	42	0.07
+Diencephalon inhibitory neurons (CR cells)	600	16	NMNAT2	162	0.27
+Diencephalon inhibitory neurons (CR cells)	600	16	SARM1	74	0.123333
+Diencephalon inhibitory neurons (CR cells)	600	16	SLC25A51	15	0.025
+Diencephalon inhibitory neurons (CR cells)	600	16	NAMPT	76	0.126667
+Diencephalon inhibitory neurons (CR cells)	600	16	NADK2	49	0.081667
+Diencephalon inhibitory neurons (CR cells)	600	16	SIRT3	41	0.068333
+Diencephalon inhibitory neurons (CR cells)	600	16	MPC1	278	0.463333
+Diencephalon inhibitory neurons (CR cells)	600	16	CKB	586	0.976667
+Diencephalon inhibitory neurons (CR cells)	600	16	SLC6A8	50	0.083333
+Diencephalon inhibitory neurons (CR cells)	600	16	SLC16A7	82	0.136667
+Diencephalon inhibitory neurons (CR cells)	600	16	SYN1	126	0.21
+Diencephalon inhibitory neurons (CR cells)	600	16	SYT1	545	0.908333
+Diencephalon inhibitory neurons (CR cells)	600	16	SNAP25	481	0.801667
+Diencephalon inhibitory neurons (CR cells)	600	16	MAP2	511	0.851667
+Diencephalon inhibitory neurons (CR cells)	600	16	NPTX2	90	0.15
+Diencephalon inhibitory neurons (CR cells)	600	16	GPHN	104	0.173333
+Diencephalon inhibitory neurons (CR cells)	600	16	SLC7A11	5	0.008333
+Diencephalon inhibitory neurons (CR cells)	600	16	NMRK1	44	0.073333
+Diencephalon inhibitory neurons (CR cells)	600	16	GSS	109	0.181667
+Diencephalon inhibitory neurons (CR cells)	600	16	SLC1A1	11	0.018333
+Diencephalon inhibitory neurons (CR cells)	600	16	SLC17A7	35	0.058333
+Diencephalon inhibitory neurons (CR cells)	600	16	GAD_any	17	0.028333
+Diencephalon inhibitory neurons (CR cells)	600	16	NPY_dividing	0	0.0
+GE NPCs	3574	14	NPY	1232	0.344712
+GE NPCs	3574	14	GAD1	291	0.081421
+GE NPCs	3574	14	GAD2	1277	0.357303
+GE NPCs	3574	14	SLC32A1	350	0.097929
+GE NPCs	3574	14	SST	178	0.049804
+GE NPCs	3574	14	PVALB	5	0.001399
+GE NPCs	3574	14	DLX1	2384	0.66704
+GE NPCs	3574	14	DLX2	2682	0.75042
+GE NPCs	3574	14	LHX6	16	0.004477
+GE NPCs	3574	14	FOXG1	2284	0.63906
+GE NPCs	3574	14	POU3F4	376	0.105204
+GE NPCs	3574	14	MKI67	1651	0.461947
+GE NPCs	3574	14	NPY1R	4	0.001119
+GE NPCs	3574	14	NPY5R	0	0.0
+GE NPCs	3574	14	WWOX	344	0.096251
+GE NPCs	3574	14	NMNAT2	40	0.011192
+GE NPCs	3574	14	SARM1	224	0.062675
+GE NPCs	3574	14	SLC25A51	137	0.038332
+GE NPCs	3574	14	NAMPT	569	0.159205
+GE NPCs	3574	14	NADK2	386	0.108002
+GE NPCs	3574	14	SIRT3	379	0.106044
+GE NPCs	3574	14	MPC1	1856	0.519306
+GE NPCs	3574	14	CKB	3554	0.994404
+GE NPCs	3574	14	SLC6A8	203	0.056799
+GE NPCs	3574	14	SLC16A7	125	0.034975
+GE NPCs	3574	14	SYN1	43	0.012031
+GE NPCs	3574	14	SYT1	494	0.13822
+GE NPCs	3574	14	SNAP25	429	0.120034
+GE NPCs	3574	14	MAP2	2042	0.571349
+GE NPCs	3574	14	NPTX2	54	0.015109
+GE NPCs	3574	14	GPHN	319	0.089256
+GE NPCs	3574	14	SLC7A11	141	0.039452
+GE NPCs	3574	14	NMRK1	70	0.019586
+GE NPCs	3574	14	GSS	826	0.231114
+GE NPCs	3574	14	SLC1A1	6	0.001679
+GE NPCs	3574	14	SLC17A7	20	0.005596
+GE NPCs	3574	14	GAD_any	1340	0.37493
+GE NPCs	3574	14	NPY_dividing	628	0.175713
+LGE inhibitory neurons	3081	14	NPY	45	0.014606
+LGE inhibitory neurons	3081	14	GAD1	706	0.229146
+LGE inhibitory neurons	3081	14	GAD2	956	0.310289
+LGE inhibitory neurons	3081	14	SLC32A1	1131	0.367089
+LGE inhibitory neurons	3081	14	SST	146	0.047387
+LGE inhibitory neurons	3081	14	PVALB	3	0.000974
+LGE inhibitory neurons	3081	14	DLX1	663	0.21519
+LGE inhibitory neurons	3081	14	DLX2	885	0.287244
+LGE inhibitory neurons	3081	14	LHX6	44	0.014281
+LGE inhibitory neurons	3081	14	FOXG1	1471	0.477442
+LGE inhibitory neurons	3081	14	POU3F4	270	0.087634
+LGE inhibitory neurons	3081	14	MKI67	25	0.008114
+LGE inhibitory neurons	3081	14	NPY1R	84	0.027264
+LGE inhibitory neurons	3081	14	NPY5R	21	0.006816
+LGE inhibitory neurons	3081	14	WWOX	151	0.04901
+LGE inhibitory neurons	3081	14	NMNAT2	649	0.210646
+LGE inhibitory neurons	3081	14	SARM1	146	0.047387
+LGE inhibitory neurons	3081	14	SLC25A51	92	0.02986
+LGE inhibitory neurons	3081	14	NAMPT	358	0.116196
+LGE inhibitory neurons	3081	14	NADK2	241	0.078221
+LGE inhibitory neurons	3081	14	SIRT3	227	0.073677
+LGE inhibitory neurons	3081	14	MPC1	1211	0.393054
+LGE inhibitory neurons	3081	14	CKB	2506	0.813372
+LGE inhibitory neurons	3081	14	SLC6A8	151	0.04901
+LGE inhibitory neurons	3081	14	SLC16A7	147	0.047712
+LGE inhibitory neurons	3081	14	SYN1	350	0.113599
+LGE inhibitory neurons	3081	14	SYT1	2241	0.727361
+LGE inhibitory neurons	3081	14	SNAP25	1345	0.436547
+LGE inhibitory neurons	3081	14	MAP2	2424	0.786758
+LGE inhibitory neurons	3081	14	NPTX2	15	0.004869
+LGE inhibitory neurons	3081	14	GPHN	430	0.139565
+LGE inhibitory neurons	3081	14	SLC7A11	6	0.001947
+LGE inhibitory neurons	3081	14	NMRK1	87	0.028238
+LGE inhibitory neurons	3081	14	GSS	417	0.135346
+LGE inhibitory neurons	3081	14	SLC1A1	87	0.028238
+LGE inhibitory neurons	3081	14	SLC17A7	22	0.007141
+LGE inhibitory neurons	3081	14	GAD_any	1413	0.458617
+LGE inhibitory neurons	3081	14	NPY_dividing	4	0.001298
+MGE/CGE inhibitory neurons	6587	16	NPY	489	0.074237
+MGE/CGE inhibitory neurons	6587	16	GAD1	2480	0.376499
+MGE/CGE inhibitory neurons	6587	16	GAD2	3493	0.530287
+MGE/CGE inhibitory neurons	6587	16	SLC32A1	3144	0.477304
+MGE/CGE inhibitory neurons	6587	16	SST	1049	0.159253
+MGE/CGE inhibitory neurons	6587	16	PVALB	6	0.000911
+MGE/CGE inhibitory neurons	6587	16	DLX1	3574	0.542584
+MGE/CGE inhibitory neurons	6587	16	DLX2	4683	0.710946
+MGE/CGE inhibitory neurons	6587	16	LHX6	326	0.049491
+MGE/CGE inhibitory neurons	6587	16	FOXG1	3566	0.541369
+MGE/CGE inhibitory neurons	6587	16	POU3F4	877	0.133141
+MGE/CGE inhibitory neurons	6587	16	MKI67	118	0.017914
+MGE/CGE inhibitory neurons	6587	16	NPY1R	193	0.0293
+MGE/CGE inhibitory neurons	6587	16	NPY5R	12	0.001822
+MGE/CGE inhibitory neurons	6587	16	WWOX	233	0.035373
+MGE/CGE inhibitory neurons	6587	16	NMNAT2	1078	0.163656
+MGE/CGE inhibitory neurons	6587	16	SARM1	278	0.042204
+MGE/CGE inhibitory neurons	6587	16	SLC25A51	132	0.020039
+MGE/CGE inhibitory neurons	6587	16	NAMPT	693	0.105207
+MGE/CGE inhibitory neurons	6587	16	NADK2	312	0.047366
+MGE/CGE inhibitory neurons	6587	16	SIRT3	313	0.047518
+MGE/CGE inhibitory neurons	6587	16	MPC1	1962	0.297859
+MGE/CGE inhibitory neurons	6587	16	CKB	6079	0.922878
+MGE/CGE inhibitory neurons	6587	16	SLC6A8	287	0.043571
+MGE/CGE inhibitory neurons	6587	16	SLC16A7	214	0.032488
+MGE/CGE inhibitory neurons	6587	16	SYN1	543	0.082435
+MGE/CGE inhibitory neurons	6587	16	SYT1	4191	0.636253
+MGE/CGE inhibitory neurons	6587	16	SNAP25	2431	0.36906
+MGE/CGE inhibitory neurons	6587	16	MAP2	4724	0.71717
+MGE/CGE inhibitory neurons	6587	16	NPTX2	106	0.016092
+MGE/CGE inhibitory neurons	6587	16	GPHN	688	0.104448
+MGE/CGE inhibitory neurons	6587	16	SLC7A11	18	0.002733
+MGE/CGE inhibitory neurons	6587	16	NMRK1	122	0.018521
+MGE/CGE inhibitory neurons	6587	16	GSS	584	0.088659
+MGE/CGE inhibitory neurons	6587	16	SLC1A1	79	0.011993
+MGE/CGE inhibitory neurons	6587	16	SLC17A7	34	0.005162
+MGE/CGE inhibitory neurons	6587	16	GAD_any	4660	0.707454
+MGE/CGE inhibitory neurons	6587	16	NPY_dividing	27	0.004099
+Mesen/rhombencephalon excitatory neurons	2237	20	NPY	23	0.010282
+Mesen/rhombencephalon excitatory neurons	2237	20	GAD1	322	0.143943
+Mesen/rhombencephalon excitatory neurons	2237	20	GAD2	276	0.12338
+Mesen/rhombencephalon excitatory neurons	2237	20	SLC32A1	264	0.118015
+Mesen/rhombencephalon excitatory neurons	2237	20	SST	127	0.056772
+Mesen/rhombencephalon excitatory neurons	2237	20	PVALB	9	0.004023
+Mesen/rhombencephalon excitatory neurons	2237	20	DLX1	35	0.015646
+Mesen/rhombencephalon excitatory neurons	2237	20	DLX2	83	0.037103
+Mesen/rhombencephalon excitatory neurons	2237	20	LHX6	2	0.000894
+Mesen/rhombencephalon excitatory neurons	2237	20	FOXG1	97	0.043362
+Mesen/rhombencephalon excitatory neurons	2237	20	POU3F4	405	0.181046
+Mesen/rhombencephalon excitatory neurons	2237	20	MKI67	22	0.009835
+Mesen/rhombencephalon excitatory neurons	2237	20	NPY1R	32	0.014305
+Mesen/rhombencephalon excitatory neurons	2237	20	NPY5R	9	0.004023
+Mesen/rhombencephalon excitatory neurons	2237	20	WWOX	123	0.054984
+Mesen/rhombencephalon excitatory neurons	2237	20	NMNAT2	453	0.202503
+Mesen/rhombencephalon excitatory neurons	2237	20	SARM1	122	0.054537
+Mesen/rhombencephalon excitatory neurons	2237	20	SLC25A51	69	0.030845
+Mesen/rhombencephalon excitatory neurons	2237	20	NAMPT	313	0.13992
+Mesen/rhombencephalon excitatory neurons	2237	20	NADK2	155	0.069289
+Mesen/rhombencephalon excitatory neurons	2237	20	SIRT3	157	0.070183
+Mesen/rhombencephalon excitatory neurons	2237	20	MPC1	687	0.307108
+Mesen/rhombencephalon excitatory neurons	2237	20	CKB	2088	0.933393
+Mesen/rhombencephalon excitatory neurons	2237	20	SLC6A8	149	0.066607
+Mesen/rhombencephalon excitatory neurons	2237	20	SLC16A7	105	0.046938
+Mesen/rhombencephalon excitatory neurons	2237	20	SYN1	398	0.177917
+Mesen/rhombencephalon excitatory neurons	2237	20	SYT1	1909	0.853375
+Mesen/rhombencephalon excitatory neurons	2237	20	SNAP25	1145	0.511846
+Mesen/rhombencephalon excitatory neurons	2237	20	MAP2	1767	0.789897
+Mesen/rhombencephalon excitatory neurons	2237	20	NPTX2	335	0.149754
+Mesen/rhombencephalon excitatory neurons	2237	20	GPHN	340	0.151989
+Mesen/rhombencephalon excitatory neurons	2237	20	SLC7A11	30	0.013411
+Mesen/rhombencephalon excitatory neurons	2237	20	NMRK1	106	0.047385
+Mesen/rhombencephalon excitatory neurons	2237	20	GSS	231	0.103263
+Mesen/rhombencephalon excitatory neurons	2237	20	SLC1A1	35	0.015646
+Mesen/rhombencephalon excitatory neurons	2237	20	SLC17A7	62	0.027716
+Mesen/rhombencephalon excitatory neurons	2237	20	GAD_any	472	0.210997
+Mesen/rhombencephalon excitatory neurons	2237	20	NPY_dividing	0	0.0
+Mesen/rhombencephalon inhibitory neurons	458	5	NPY	1	0.002183
+Mesen/rhombencephalon inhibitory neurons	458	5	GAD1	282	0.615721
+Mesen/rhombencephalon inhibitory neurons	458	5	GAD2	324	0.707424
+Mesen/rhombencephalon inhibitory neurons	458	5	SLC32A1	256	0.558952
+Mesen/rhombencephalon inhibitory neurons	458	5	SST	10	0.021834
+Mesen/rhombencephalon inhibitory neurons	458	5	PVALB	0	0.0
+Mesen/rhombencephalon inhibitory neurons	458	5	DLX1	3	0.00655
+Mesen/rhombencephalon inhibitory neurons	458	5	DLX2	7	0.015284
+Mesen/rhombencephalon inhibitory neurons	458	5	LHX6	1	0.002183
+Mesen/rhombencephalon inhibitory neurons	458	5	FOXG1	9	0.019651
+Mesen/rhombencephalon inhibitory neurons	458	5	POU3F4	43	0.093886
+Mesen/rhombencephalon inhibitory neurons	458	5	MKI67	1	0.002183
+Mesen/rhombencephalon inhibitory neurons	458	5	NPY1R	5	0.010917
+Mesen/rhombencephalon inhibitory neurons	458	5	NPY5R	1	0.002183
+Mesen/rhombencephalon inhibitory neurons	458	5	WWOX	15	0.032751
+Mesen/rhombencephalon inhibitory neurons	458	5	NMNAT2	18	0.039301
+Mesen/rhombencephalon inhibitory neurons	458	5	SARM1	17	0.037118
+Mesen/rhombencephalon inhibitory neurons	458	5	SLC25A51	6	0.0131
+Mesen/rhombencephalon inhibitory neurons	458	5	NAMPT	32	0.069869
+Mesen/rhombencephalon inhibitory neurons	458	5	NADK2	16	0.034934
+Mesen/rhombencephalon inhibitory neurons	458	5	SIRT3	33	0.072052
+Mesen/rhombencephalon inhibitory neurons	458	5	MPC1	91	0.19869
+Mesen/rhombencephalon inhibitory neurons	458	5	CKB	409	0.893013
+Mesen/rhombencephalon inhibitory neurons	458	5	SLC6A8	20	0.043668
+Mesen/rhombencephalon inhibitory neurons	458	5	SLC16A7	4	0.008734
+Mesen/rhombencephalon inhibitory neurons	458	5	SYN1	23	0.050218
+Mesen/rhombencephalon inhibitory neurons	458	5	SYT1	339	0.740175
+Mesen/rhombencephalon inhibitory neurons	458	5	SNAP25	141	0.30786
+Mesen/rhombencephalon inhibitory neurons	458	5	MAP2	306	0.668122
+Mesen/rhombencephalon inhibitory neurons	458	5	NPTX2	5	0.010917
+Mesen/rhombencephalon inhibitory neurons	458	5	GPHN	64	0.139738
+Mesen/rhombencephalon inhibitory neurons	458	5	SLC7A11	5	0.010917
+Mesen/rhombencephalon inhibitory neurons	458	5	NMRK1	2	0.004367
+Mesen/rhombencephalon inhibitory neurons	458	5	GSS	26	0.056769
+Mesen/rhombencephalon inhibitory neurons	458	5	SLC1A1	1	0.002183
+Mesen/rhombencephalon inhibitory neurons	458	5	SLC17A7	0	0.0
+Mesen/rhombencephalon inhibitory neurons	458	5	GAD_any	405	0.884279
+Mesen/rhombencephalon inhibitory neurons	458	5	NPY_dividing	0	0.0
+Non-telencephalon NPCs	1857	20	NPY	58	0.031233
+Non-telencephalon NPCs	1857	20	GAD1	21	0.011309
+Non-telencephalon NPCs	1857	20	GAD2	40	0.02154
+Non-telencephalon NPCs	1857	20	SLC32A1	19	0.010232
+Non-telencephalon NPCs	1857	20	SST	58	0.031233
+Non-telencephalon NPCs	1857	20	PVALB	29	0.015617
+Non-telencephalon NPCs	1857	20	DLX1	26	0.014001
+Non-telencephalon NPCs	1857	20	DLX2	48	0.025848
+Non-telencephalon NPCs	1857	20	LHX6	1	0.000539
+Non-telencephalon NPCs	1857	20	FOXG1	74	0.039849
+Non-telencephalon NPCs	1857	20	POU3F4	445	0.239634
+Non-telencephalon NPCs	1857	20	MKI67	589	0.317178
+Non-telencephalon NPCs	1857	20	NPY1R	21	0.011309
+Non-telencephalon NPCs	1857	20	NPY5R	8	0.004308
+Non-telencephalon NPCs	1857	20	WWOX	213	0.114701
+Non-telencephalon NPCs	1857	20	NMNAT2	63	0.033926
+Non-telencephalon NPCs	1857	20	SARM1	122	0.065697
+Non-telencephalon NPCs	1857	20	SLC25A51	96	0.051696
+Non-telencephalon NPCs	1857	20	NAMPT	435	0.234249
+Non-telencephalon NPCs	1857	20	NADK2	261	0.140549
+Non-telencephalon NPCs	1857	20	SIRT3	240	0.129241
+Non-telencephalon NPCs	1857	20	MPC1	788	0.42434
+Non-telencephalon NPCs	1857	20	CKB	1738	0.935918
+Non-telencephalon NPCs	1857	20	SLC6A8	205	0.110393
+Non-telencephalon NPCs	1857	20	SLC16A7	20	0.01077
+Non-telencephalon NPCs	1857	20	SYN1	22	0.011847
+Non-telencephalon NPCs	1857	20	SYT1	933	0.502423
+Non-telencephalon NPCs	1857	20	SNAP25	145	0.078083
+Non-telencephalon NPCs	1857	20	MAP2	949	0.511039
+Non-telencephalon NPCs	1857	20	NPTX2	233	0.125471
+Non-telencephalon NPCs	1857	20	GPHN	191	0.102854
+Non-telencephalon NPCs	1857	20	SLC7A11	156	0.084006
+Non-telencephalon NPCs	1857	20	NMRK1	64	0.034464
+Non-telencephalon NPCs	1857	20	GSS	486	0.261712
+Non-telencephalon NPCs	1857	20	SLC1A1	3	0.001616
+Non-telencephalon NPCs	1857	20	SLC17A7	13	0.007001
+Non-telencephalon NPCs	1857	20	GAD_any	60	0.03231
+Non-telencephalon NPCs	1857	20	NPY_dividing	18	0.009693
+Unknown	2177	20	NPY	128	0.058797
+Unknown	2177	20	GAD1	294	0.135048
+Unknown	2177	20	GAD2	278	0.127699
+Unknown	2177	20	SLC32A1	292	0.13413
+Unknown	2177	20	SST	171	0.078548
+Unknown	2177	20	PVALB	27	0.012402
+Unknown	2177	20	DLX1	306	0.14056
+Unknown	2177	20	DLX2	488	0.224162
+Unknown	2177	20	LHX6	22	0.010106
+Unknown	2177	20	FOXG1	776	0.356454
+Unknown	2177	20	POU3F4	195	0.089573
+Unknown	2177	20	MKI67	199	0.09141
+Unknown	2177	20	NPY1R	25	0.011484
+Unknown	2177	20	NPY5R	5	0.002297
+Unknown	2177	20	WWOX	146	0.067065
+Unknown	2177	20	NMNAT2	224	0.102894
+Unknown	2177	20	SARM1	122	0.05604
+Unknown	2177	20	SLC25A51	55	0.025264
+Unknown	2177	20	NAMPT	311	0.142857
+Unknown	2177	20	NADK2	195	0.089573
+Unknown	2177	20	SIRT3	178	0.081764
+Unknown	2177	20	MPC1	846	0.388608
+Unknown	2177	20	CKB	1924	0.883785
+Unknown	2177	20	SLC6A8	148	0.067983
+Unknown	2177	20	SLC16A7	91	0.041801
+Unknown	2177	20	SYN1	220	0.101056
+Unknown	2177	20	SYT1	1174	0.539274
+Unknown	2177	20	SNAP25	684	0.314194
+Unknown	2177	20	MAP2	1178	0.541112
+Unknown	2177	20	NPTX2	109	0.050069
+Unknown	2177	20	GPHN	219	0.100597
+Unknown	2177	20	SLC7A11	52	0.023886
+Unknown	2177	20	NMRK1	84	0.038585
+Unknown	2177	20	GSS	309	0.141938
+Unknown	2177	20	SLC1A1	32	0.014699
+Unknown	2177	20	SLC17A7	53	0.024345
+Unknown	2177	20	GAD_any	466	0.214056
+Unknown	2177	20	NPY_dividing	23	0.010565

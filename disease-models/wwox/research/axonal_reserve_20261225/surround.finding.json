@@ -1,0 +1,33 @@
+{
+  "id": "axon-surround",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "source_blob": "455d280e48b1aa2121468d21ce8e2bbb8992a0ee",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "NPY",
+    "GAD1",
+    "GAD2",
+    "SST",
+    "SLC32A1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:axon-early",
+    "finding:axon-state",
+    "finding:axon-recruitment"
+  ],
+  "context": "Same six human organoid libraries.",
+  "endpoint": "Inhibitory lineage markers.",
+  "finding": "GAD1, GAD2, SST and SLC32A1 are higher despite very low NPY. Uniform loss of these markers fits poorly.",
+  "limits": "Small WT counts. Bulk markers cannot identify a mature inhibitory population or establish firing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

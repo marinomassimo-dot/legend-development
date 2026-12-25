@@ -95,3 +95,5 @@ done
 ## Additional circuit checks
 
 [Inhibitory function under load](inhibition.md) compares PV labelling, Npy expression and a matched functional counterexample. Loss of Sarm1 can protect structure while an evoked response worsens in a peripheral model with impaired glial metabolism.
+
+[Stage and reserve](transition.md) compares human and mouse WWOX models with developmental and seizure controls. It asks which changes could reflect the relative abundance of neural populations.

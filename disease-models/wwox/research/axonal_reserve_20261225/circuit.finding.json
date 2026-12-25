@@ -1,0 +1,38 @@
+{
+  "id": "axon-circuit",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "transition.md",
+  "source_blob": "455d280e48b1aa2121468d21ce8e2bbb8992a0ee",
+  "line": 71,
+  "topics": [
+    "WWOX",
+    "NPY",
+    "NMNAT2",
+    "SARM1",
+    "NAD+",
+    "GABA"
+  ],
+  "related": [
+    "finding:axon-state",
+    "finding:axon-energyref",
+    "finding:axon-propagation",
+    "finding:axon-choose",
+    "finding:axon-sign"
+  ],
+  "context": "Potential axonal NAD loss in a specified inhibitory population.",
+  "endpoint": "What justifies a SARM1 probe?",
+  "finding": "Require evidence of local SARM1-dependent NAD cleavage. Test impulse arrival and late inhibitory charge per arrival separately.",
+  "limits": "If the signal follows cell proportions only, discard the proposed cell-intrinsic link. No intervention result in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "kanton-2month-browser",
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}
