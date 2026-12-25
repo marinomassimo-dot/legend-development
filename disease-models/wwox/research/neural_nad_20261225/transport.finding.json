@@ -1,0 +1,29 @@
+{
+  "id": "nadpath-transport",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 37,
+  "topics": [
+    "SLC25A51",
+    "NAD+",
+    "Nicotinamide riboside"
+  ],
+  "related": [
+    "finding:nadpath-regional",
+    "finding:nadpath-coupling",
+    "finding:nadpath-enzyme"
+  ],
+  "context": "Non-neural cellular system, Fig. 3e.",
+  "endpoint": "Free mitochondrial NAD after NR.",
+  "finding": "The mitochondrial response to NR depended on SLC25A51.",
+  "limits": "No WWOX neural transfer demonstrated. Verify cytosolic availability before assigning a transport deficit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "slc25a51-32906142"
+  ],
+  "show_limits": true,
+  "pmid": "32906142"
+}

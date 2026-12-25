@@ -1,0 +1,41 @@
+{
+  "id": "nadpath-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 53,
+  "topics": [
+    "WOREE",
+    "Nicotinamide riboside",
+    "Creatine",
+    "Pyruvate",
+    "Phosphocreatine",
+    "NAD+"
+  ],
+  "related": [
+    "finding:nadpath-distal",
+    "finding:nadpath-fuel",
+    "finding:nadpath-buffer",
+    "finding:nadpath-carbon",
+    "finding:nadpath-coupling",
+    "finding:repair-choice"
+  ],
+  "context": "Proposed WWOX comparisons, conditional on distal precursor response.",
+  "endpoint": "Initial reserve versus recovery after equivalent work.",
+  "finding": "Consider NR plus pyruvate for delayed recovery with demonstrated substrate use, or NR plus creatine for low reserve with verified loading. Require increments over both single agents.",
+  "limits": "No established combination effect. Stop if distal NAD or repair worsens or reduced work explains apparent recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus",
+    "nmnat2-sarm1-39352636",
+    "axonal-creatine-22521466",
+    "pyruvate-16736046"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

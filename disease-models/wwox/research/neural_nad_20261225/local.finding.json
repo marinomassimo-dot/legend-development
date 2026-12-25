@@ -1,0 +1,31 @@
+{
+  "id": "nadpath-local",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 61,
+  "topics": [
+    "NMNAT2",
+    "Glycolysis",
+    "Pyruvate",
+    "Axonal NAD"
+  ],
+  "related": [
+    "finding:nadpath-carbon",
+    "finding:nadpath-coupling",
+    "finding:repair-synapse",
+    "finding:nadpath-distal"
+  ],
+  "context": "External NMNAT2-deficient cortical neurons, Fig. 6.",
+  "endpoint": "Axonal cargo transport during glycolysis blockade.",
+  "finding": "Methyl-pyruvate failed to preserve NAD-associated transport rescue when glycolysis was blocked. Test local energy directly.",
+  "limits": "Distinct derivative and endpoint. Cannot exclude a benefit with glucose available.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "nmnat2-38282024"
+  ],
+  "show_limits": true,
+  "pmid": "38282024"
+}

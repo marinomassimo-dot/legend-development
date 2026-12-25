@@ -1,0 +1,35 @@
+{
+  "id": "nadpath-regional",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 33,
+  "topics": [
+    "WOREE",
+    "SIRT3",
+    "SLC25A51",
+    "NAD+"
+  ],
+  "related": [
+    "finding:coq-matrix",
+    "finding:nadpath-specificity",
+    "finding:nadpath-transport",
+    "finding:nadpath-enzyme"
+  ],
+  "context": "Syn P17 coding tissue, with human sensitivity.",
+  "endpoint": "Regional dissociation of Slc25a51 and Sirt3.",
+  "finding": "Hippocampus 1.016 and 0.646, cortex 0.804 and 0.934 respectively. Check transporter and enzyme separately.",
+  "limits": "No general two-step RNA deficit. No measurements of matrix NAD or SIRT3 activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids",
+    "gse126075-h9"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

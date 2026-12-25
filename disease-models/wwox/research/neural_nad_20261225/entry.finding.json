@@ -1,0 +1,33 @@
+{
+  "id": "nadpath-entry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 9,
+  "topics": [
+    "WOREE",
+    "NMRK1",
+    "NAMPT",
+    "NMNAT2",
+    "SARM1",
+    "NAD+"
+  ],
+  "related": [
+    "finding:repair-choice",
+    "finding:nadpath-nuclei",
+    "finding:nadpath-route",
+    "finding:nadpath-distal"
+  ],
+  "context": "Week-15 WWOX organoids, four KO and two WT.",
+  "endpoint": "Within-library ratios relative to control.",
+  "finding": "NMRK1/NAMPT 1.484, NMNAT2/NMRK1 0.531 and SARM1/NMNAT2 1.845. NMNAT2 relative to neuronal markers 0.880.",
+  "limits": "Shared terms and one human background. Neither NAD synthesis nor SARM1 activation was measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

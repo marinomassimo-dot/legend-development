@@ -1,0 +1,32 @@
+{
+  "id": "nadpath-coupling",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 39,
+  "topics": [
+    "SLC25A51",
+    "SARM1",
+    "Axonal NAD",
+    "Glycolysis",
+    "NAD+"
+  ],
+  "related": [
+    "finding:nadpath-distal",
+    "finding:nadpath-transport",
+    "finding:nadpath-regional",
+    "finding:repair-matrix"
+  ],
+  "context": "Preprint abstract, external active SARM1 model.",
+  "endpoint": "Possible coupling of mitochondrial import to cytosolic recovery.",
+  "finding": "Enhanced import might preserve glycolytic function during ongoing SARM1 activity. Test whether a functional gain survives loss of SIRT3.",
+  "limits": "Abstract only. No demonstrated SIRT3 independence or WWOX transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-preprint-42926506"
+  ],
+  "show_limits": true,
+  "pmid": "42926506"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "nadpath-carbon",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 59,
+  "topics": [
+    "Pyruvate",
+    "Phosphocreatine",
+    "PARP1"
+  ],
+  "related": [
+    "finding:nadpath-fuel",
+    "finding:nadpath-local",
+    "finding:nadpath-decision"
+  ],
+  "context": "Neonatal cortical slices after oxidative injury, Fig. 6.",
+  "endpoint": "PCr signal at four hours of recovery.",
+  "finding": "Glucose plus pyruvate 0.144 versus glucose 0.078.",
+  "limits": "Extra substrate and survival differences. No rate, NR combination or WWOX evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pyruvate-16736046"
+  ],
+  "show_limits": true,
+  "pmid": "16736046"
+}

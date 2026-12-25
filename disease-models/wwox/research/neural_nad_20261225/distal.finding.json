@@ -1,0 +1,31 @@
+{
+  "id": "nadpath-distal",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 17,
+  "topics": [
+    "Nicotinamide riboside",
+    "NMNAT2",
+    "SARM1",
+    "Axonal NAD"
+  ],
+  "related": [
+    "finding:nadpath-entry",
+    "finding:nadpath-nuclei",
+    "finding:nadpath-coupling",
+    "finding:nadpath-decision"
+  ],
+  "context": "External sympathetic mouse cultures with very low NMNAT2, Figs. 3–5.",
+  "endpoint": "Compartment response to NR and Sarm1 loss.",
+  "finding": "NAD rose in cell bodies but fell in neurites. Whole cultures obscured the difference. Sarm1 loss reversed the adverse biochemical response.",
+  "limits": "No demonstrated morphological deterioration. Transfer to WWOX neurons remains open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "nmnat2-sarm1-39352636"
+  ],
+  "show_limits": true,
+  "pmid": "39352636"
+}

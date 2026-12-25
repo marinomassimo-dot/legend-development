@@ -1,0 +1,33 @@
+{
+  "id": "nadpath-nuclei",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "NMRK1",
+    "NAMPT",
+    "NMNAT2",
+    "SARM1"
+  ],
+  "related": [
+    "finding:nadpath-entry",
+    "finding:nadpath-distal",
+    "finding:repair-transfer"
+  ],
+  "context": "P17 Syn hippocampal excitatory nuclei.",
+  "endpoint": "Depth, marker and developmental state matching.",
+  "finding": "Nampt 0.750, Nmrk1 0.692, Nmnat2 0.746 and Sarm1 0.664. The human bulk imbalance does not recur in the same direction.",
+  "limits": "One nuclear pool per arm. Peripheral axon results cannot be inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

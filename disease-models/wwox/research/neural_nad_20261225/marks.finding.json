@@ -1,0 +1,35 @@
+{
+  "id": "nadpath-marks",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 47,
+  "topics": [
+    "ARH3",
+    "ADPRHL2",
+    "PARG",
+    "DNA repair",
+    "PARP1"
+  ],
+  "related": [
+    "finding:repair-foci",
+    "finding:nadpath-balance",
+    "finding:repair-survival"
+  ],
+  "context": "ARH3-defective cell study Figs. 1–3 and WWOX expression checks.",
+  "endpoint": "Mono-ADP-ribose persistence versus physical repair.",
+  "finding": "Marks persisted despite normal single-strand break resolution in the external system. WWOX organoid ADPRHL2 0.692 becomes 1.023 against neuronal markers.",
+  "limits": "Different assay from γH2AX. Separate residual lesions, polymer decay and terminal marks. No ARH3 deficiency assigned.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "arh3-32636369",
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "32636369"
+}

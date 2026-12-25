@@ -1,0 +1,32 @@
+{
+  "id": "nadpath-specificity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 35,
+  "topics": [
+    "SIRT3",
+    "WWOX",
+    "P47T",
+    "SIRT5"
+  ],
+  "related": [
+    "finding:nadpath-regional",
+    "finding:nadpath-transport"
+  ],
+  "context": "Mouse P47T partial loss and separate P17 neural loss.",
+  "endpoint": "Regional and paralog sensitivity.",
+  "finding": "Sirt3 relative to mitochondrial markers is 0.868, 0.843 and 0.851 in forebrain regions versus 1.255 in cerebellum. Sirt4 and Sirt5 are also lower in pooled Syn excitatory nuclei.",
+  "limits": "Repeated regional tags and small sex strata. Partial loss differs from WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse215425-p47t-regions",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "36828035"
+}

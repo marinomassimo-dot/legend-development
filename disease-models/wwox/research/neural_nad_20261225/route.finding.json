@@ -1,0 +1,32 @@
+{
+  "id": "nadpath-route",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 13,
+  "topics": [
+    "Nicotinamide riboside",
+    "Nicotinamide mononucleotide",
+    "NMRK1",
+    "NAMPT",
+    "NAD+"
+  ],
+  "related": [
+    "finding:nadpath-entry",
+    "finding:nadpath-nmn",
+    "finding:nadpath-distal"
+  ],
+  "context": "Non-WWOX human iPSC neurons Fig. 6 and mouse cortical neurons.",
+  "endpoint": "NAMPT dependence and extracellular conversion.",
+  "finding": "NR can support NAD under NAMPT inhibition. NMN protection can require extracellular dephosphorylation. Compare precursor tracing and kinase dependence.",
+  "limits": "A common endpoint cannot demonstrate intact NMN uptake. No WWOX response measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "ipsc-29874584",
+    "cortical-28842432"
+  ],
+  "show_limits": true,
+  "pmid": "29874584"
+}

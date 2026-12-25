@@ -1,0 +1,35 @@
+{
+  "id": "nadpath-balance",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 45,
+  "topics": [
+    "PARP1",
+    "PARG",
+    "XRCC1",
+    "DNA repair"
+  ],
+  "related": [
+    "finding:repair-par",
+    "finding:nadpath-marks",
+    "finding:repair-xrcc1",
+    "finding:repair-mecp2"
+  ],
+  "context": "Organoids and P47T hippocampus.",
+  "endpoint": "PARP1 relative to repair and proliferation transcripts.",
+  "finding": "Hippocampal PARP1/XRCC1 1.182 with XRCC1 0.870 and PARP1 1.029. Organoid PARP1/PCNA 0.940. A common ratio can reflect different components.",
+  "limits": "No enzyme inference or support for blanket inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse215425-p47t-regions",
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "36828035"
+}

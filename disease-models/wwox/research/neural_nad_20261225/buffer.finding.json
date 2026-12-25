@@ -1,0 +1,29 @@
+{
+  "id": "nadpath-buffer",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 63,
+  "topics": [
+    "Creatine",
+    "Axonal NAD",
+    "ATP recovery"
+  ],
+  "related": [
+    "finding:nadpath-fuel",
+    "finding:nadpath-carbon",
+    "finding:nadpath-decision"
+  ],
+  "context": "External cortical axons, Figs. 4 and 6.",
+  "endpoint": "Timing of creatine versus structural survival.",
+  "finding": "Preloading increased intact axons 2.6-fold at 24 hours after depletion. Post-treatment failed.",
+  "limits": "No PCr recovery kinetics or tested NR increment. Control for changes in excitability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "axonal-creatine-22521466"
+  ],
+  "show_limits": true,
+  "pmid": "22521466"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nadpath-fuel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 55,
+  "topics": [
+    "WOREE",
+    "SLC16A7",
+    "MPC1",
+    "SLC6A8",
+    "CKB",
+    "Creatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:nadpath-decision",
+    "finding:nadpath-buffer",
+    "finding:nadpath-carbon",
+    "finding:lipid-reserve"
+  ],
+  "context": "P17 matched excitatory hippocampal nuclei.",
+  "endpoint": "Transport and energy buffer transcript contrasts.",
+  "finding": "Slc16a7 0.575, Mpc1 0.618, Slc6a8 1.408 and Ckb 1.417. Signs persist in stricter matching and both Prox1 detection strata.",
+  "limits": "Tissue Mpc1 and Slc6a8 differ in direction. No inference of uptake, reserve size or functional superiority.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

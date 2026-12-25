@@ -1,0 +1,32 @@
+{
+  "id": "nadpath-nmn",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 15,
+  "topics": [
+    "SLC12A8",
+    "Nicotinamide mononucleotide",
+    "NT5E"
+  ],
+  "related": [
+    "finding:nadpath-route",
+    "finding:nadpath-nuclei"
+  ],
+  "context": "Mouse sleep study Figs. 3–5 compared with WWOX RNA.",
+  "endpoint": "Circuit response versus intact precursor entry.",
+  "finding": "Slc12a8 loss attenuated an NMN-related EEG response. Human organoid SLC12A8 0.653 becomes 0.966 relative to neuronal markers.",
+  "limits": "No proof of intact uptake in cortical neurons, inhibitory benefit or seizure control.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sum-42170103",
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "42170103"
+}

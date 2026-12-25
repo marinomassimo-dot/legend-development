@@ -1,0 +1,30 @@
+{
+  "id": "nadpath-enzyme",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "a405e211fe2c32da0903296c572e54dbeb8bf8f5",
+  "line": 37,
+  "topics": [
+    "SIRT3",
+    "Nicotinamide riboside",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:nadpath-regional",
+    "finding:nadpath-transport",
+    "finding:repair-synapse"
+  ],
+  "context": "Mouse cochlea Fig. 6 and external hepatic cells Fig. 4.",
+  "endpoint": "Delayed neurite protection versus target acetylation.",
+  "finding": "Sirt3 loss removed delayed NR-associated protection in the noise paradigm. Early protection was partly preserved. Test enzyme dependence separately from NAD entry.",
+  "limits": "Systemic deletion and different tissues. No necessity established in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "cochlea-25470550",
+    "liver-35932995"
+  ],
+  "show_limits": true,
+  "pmid": "25470550"
+}
