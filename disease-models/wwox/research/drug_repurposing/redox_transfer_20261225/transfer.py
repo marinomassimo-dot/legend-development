@@ -1,4 +1,5 @@
 """Public cross-check. Run from the LEGEND root. Positive group-level ratios only."""
+import argparse
 import csv
 import gzip
 import hashlib
@@ -118,6 +119,11 @@ def h9():
 
 
 if __name__ == "__main__":
+    argparse.ArgumentParser(
+        description="Read GSE215425 and GSE126075 under files/ from the working directory. "
+                    "Write regional and human RNA sensitivity tables beside this script.",
+        epilog="See README.md and inputs.tsv for public sources, paths and checksums."
+    ).parse_args()
     p47t()
     h9()
     write("inputs.tsv", "file sha256", hashes)
