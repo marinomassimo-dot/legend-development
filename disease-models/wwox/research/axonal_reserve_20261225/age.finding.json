@@ -1,0 +1,30 @@
+{
+  "id": "axon-age",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "specificity.md",
+  "source_blob": "f65783421f3e0152c24a23149634a38da77cd07a",
+  "line": 26,
+  "topics": [
+    "WWOX",
+    "NADK2",
+    "CKB",
+    "Neurodevelopment"
+  ],
+  "related": [
+    "finding:axon-weight",
+    "finding:axon-local",
+    "finding:axon-context"
+  ],
+  "context": "Postnatal hippocampal comparison by separate litters.",
+  "endpoint": "Age dependence of the relative expression contrast.",
+  "finding": "Ckb/Nadk2 against non-targeting controls is 3.04 at P37 and 1.23 at P42. Only about seven weighted Nadk2 UMIs in the early Wwox arm.",
+  "limits": "Litter and age confounded. Sparse denominator. No trajectory or intervention window established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

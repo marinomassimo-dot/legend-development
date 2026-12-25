@@ -1,0 +1,31 @@
+{
+  "id": "axon-weight",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "specificity.md",
+  "source_blob": "f65783421f3e0152c24a23149634a38da77cd07a",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "CKB",
+    "NADK2",
+    "NADK"
+  ],
+  "related": [
+    "finding:axon-peers",
+    "finding:axon-age",
+    "finding:axon-swaps",
+    "finding:axon-components"
+  ],
+  "context": "Same 840 comparison targets and Wwox nuclei.",
+  "endpoint": "Per-nucleus vs pooled or detection-weighted Ckb/Nadk2.",
+  "finding": "Against non-targeting controls the ratio falls from 1.609 to 1.283 when counts are pooled. Then 34 other targets reach both benchmarks, 23 using detection.",
+  "limits": "Low denominator counts. Only one family of observations. No enzyme inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

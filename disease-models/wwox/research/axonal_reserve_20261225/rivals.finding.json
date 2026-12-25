@@ -1,0 +1,35 @@
+{
+  "id": "axon-rivals",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "specificity.md",
+  "source_blob": "f65783421f3e0152c24a23149634a38da77cd07a",
+  "line": 30,
+  "topics": [
+    "MPC1",
+    "MECR",
+    "PDHA1",
+    "KCC2",
+    "ATP1A3",
+    "CKB",
+    "NADK2"
+  ],
+  "related": [
+    "finding:axon-peers",
+    "finding:axon-weight",
+    "finding:axon-chloride",
+    "finding:axon-refill",
+    "finding:axon-lipoyl"
+  ],
+  "context": "Five energy and three ion-handling perturbations in the same postnatal screen.",
+  "endpoint": "Ability to recover the Wwox-associated transcript contrast.",
+  "finding": "No consistent reproduction. Mpc1 raised the ratio with lower Ckb. Slc12a5 increased both components.",
+  "limits": "No direct perturbation of Sarm1, Slc25a51 or Nadk2 in this comparison. Assignment does not establish protein loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

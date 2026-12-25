@@ -1,0 +1,31 @@
+{
+  "id": "axon-peers",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "specificity.md",
+  "source_blob": "f65783421f3e0152c24a23149634a38da77cd07a",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "NADK2",
+    "CKB",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:axon-components",
+    "finding:axon-swaps",
+    "finding:axon-weight",
+    "finding:axon-rivals"
+  ],
+  "context": "Hippocampal glutamatergic nuclei in a public postnatal mosaic preprint.",
+  "endpoint": "Targets with weight 75 to 125, eight litters.",
+  "finding": "Six of 840 other labels reach both Wwox Ckb/Nadk2 contrasts with per-nucleus scaling. The count becomes 18 of 1627 with a wider support window.",
+  "limits": "Post hoc. Shared controls and variable guide activity. These counts are descriptive, not significance levels.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}
