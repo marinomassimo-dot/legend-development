@@ -1,0 +1,35 @@
+{
+  "id": "coq-nadk",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 29,
+  "topics": [
+    "NADK",
+    "PGD",
+    "GSR",
+    "NADPH",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:coq-matrix",
+    "finding:lipid-gsh"
+  ],
+  "context": "Four P17 mouse tissue contrasts and pooled hippocampal nuclei.",
+  "endpoint": "NADP supply and glutathione recycling transcripts.",
+  "finding": "Lower coding Nadk on every omission. Higher bulk Pgd and Gsr contrast with state-matched excitatory ratios 0.853 and 0.931.",
+  "limits": "No inference of compartment-specific NADPH availability or GSH turnover.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "33914858"
+}

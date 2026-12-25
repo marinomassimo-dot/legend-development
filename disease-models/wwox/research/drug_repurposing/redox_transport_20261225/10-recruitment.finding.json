@@ -1,0 +1,31 @@
+{
+  "id": "coq-recruitment",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 43,
+  "topics": [
+    "NADPH",
+    "NMT2",
+    "FSP1",
+    "NADH"
+  ],
+  "related": [
+    "finding:coq-binding",
+    "finding:coq-surface"
+  ],
+  "context": "Excitotoxicity models and a species-specific inhibitor comparison.",
+  "endpoint": "Membrane recruitment versus donation.",
+  "finding": "Exogenous NADPH supported NMT2-dependent targeting. The activity assay used NADH and CoQ1.",
+  "limits": "iFSP1 alone cannot establish dependence on murine FSP1. Require orthogonal validation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pmid38705094-nmt2",
+    "pmid37957306-species"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "38705094"
+}

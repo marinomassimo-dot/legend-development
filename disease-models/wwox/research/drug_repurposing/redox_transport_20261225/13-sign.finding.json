@@ -1,0 +1,33 @@
+{
+  "id": "coq-sign",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 49,
+  "topics": [
+    "CYB5R1",
+    "CYB5R3",
+    "CoQ",
+    "Lipid peroxidation"
+  ],
+  "related": [
+    "finding:coq-prefix",
+    "finding:coq-vascular",
+    "finding:coq-human"
+  ],
+  "context": "Endothelial preprint, separate peroxide model and liver membrane work. Abstract level.",
+  "endpoint": "Alternative quinone reduction versus peroxide generation.",
+  "finding": "Compare peroxide and CoQ reduction together. The sign of CYB5R1 may depend on available CoQ and redox coupling.",
+  "limits": "Preprint and distinct experimental settings. No inference of neuronal compensation or injury.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pmid41256004-endothelium",
+    "pmid33321093-peroxide",
+    "pmid9266501-liposomes"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "41256004"
+}

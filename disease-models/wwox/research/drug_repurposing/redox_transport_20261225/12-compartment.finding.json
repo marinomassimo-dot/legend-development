@@ -1,0 +1,32 @@
+{
+  "id": "coq-compartment",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 47,
+  "topics": [
+    "SIRT3",
+    "IDH2",
+    "NADPH",
+    "FSP1"
+  ],
+  "related": [
+    "finding:coq-matrix",
+    "finding:coq-recruitment",
+    "finding:coq-nadk"
+  ],
+  "context": "Mouse neocortex under dietary stress and a separate cellular flux comparison.",
+  "endpoint": "SIRT3 dependence of mitochondrial reducing capacity.",
+  "finding": "A matrix IDH2 response can coexist with separately regulated cytosolic NADPH. Reduced oxidant demand could spare membrane CoQ.",
+  "limits": "A transfer route and a direct action on FSP1 remain unverified in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pmid21094524-matrix",
+    "pmid36973440-compartments"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-077",
+  "pmid": "21094524"
+}

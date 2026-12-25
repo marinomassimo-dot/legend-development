@@ -1,0 +1,29 @@
+{
+  "id": "coq-binding",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 39,
+  "topics": [
+    "FSP1",
+    "NADPH",
+    "NADH"
+  ],
+  "related": [
+    "finding:lipid-fad"
+  ],
+  "context": "Purified FSP1 assays and an external cell model.",
+  "endpoint": "Binding versus catalytic preference.",
+  "finding": "Stronger NADPH binding in one assay can coexist with similar NADH and NADPH kinetics using CoQ1 in another.",
+  "limits": "Neither measurement identifies the limiting donor for native CoQ in neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pmid37739943-coq1",
+    "pmid37739993-binding"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "37739993"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "coq-surface",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 41,
+  "topics": [
+    "ALDH7A1",
+    "NADH",
+    "FSP1",
+    "Ubiquinol"
+  ],
+  "related": [
+    "finding:coq-binding",
+    "finding:coq-donor-local",
+    "finding:lipid-recycling"
+  ],
+  "context": "Liposomal reconstitution, cell studies and a distinct model of lipid droplets.",
+  "endpoint": "Local donor availability versus quinone supply.",
+  "finding": "ALDH7A1 can generate membrane NADH and recruit FSP1. Bulk cytosolic NADH may miss the limiting pool.",
+  "limits": "Aldehyde clearance also changes injury. No WWOX neuronal flux has been measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pmid40233740-membrane",
+    "pmid39829838-droplets"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "40233740"
+}

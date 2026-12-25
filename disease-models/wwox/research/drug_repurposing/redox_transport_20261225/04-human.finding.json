@@ -1,0 +1,32 @@
+{
+  "id": "coq-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 23,
+  "topics": [
+    "SIRT3",
+    "ALDH7A1",
+    "FSP1",
+    "CYB5R1",
+    "CYB5R3"
+  ],
+  "related": [
+    "finding:coq-donor-local",
+    "finding:coq-matrix",
+    "finding:lipid-human"
+  ],
+  "context": "GSE156243 organoids, four KO and two WT libraries from one line.",
+  "endpoint": "Centred human RNA ratios.",
+  "finding": "AIFM2 1.024, ALDH7A1 1.321, SIRT3 0.954, CYB5R3 0.873 and CYB5R1 0.910. The joint mouse pattern does not generalize to this assay.",
+  "limits": "Same organoids as prior work. Cell composition and developmental stage unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "34268881"
+}

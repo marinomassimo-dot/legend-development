@@ -1,0 +1,33 @@
+{
+  "id": "coq-gsh",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 45,
+  "topics": [
+    "FSP1",
+    "GPX4",
+    "Glutathione",
+    "FAD",
+    "Ubiquinol"
+  ],
+  "related": [
+    "finding:lipid-gsh",
+    "finding:lipid-fad",
+    "finding:coq-surface"
+  ],
+  "context": "External GPX4-deficient settings. The GSH study was checked at abstract level.",
+  "endpoint": "FAD dependence of GSH-supported reduction.",
+  "finding": "FSP1-supported GSH-dependent ubiquinol formation may persist independently of FAD for this reaction.",
+  "limits": "FAD can still affect the amount of FSP1. No transfer to intact WWOX neurons or NAC response is established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pmid42838049-gsh-fsp1",
+    "pmid41826758-fad-fsp1"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "42838049"
+}
