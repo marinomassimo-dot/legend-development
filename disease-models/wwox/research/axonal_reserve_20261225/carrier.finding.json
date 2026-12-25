@@ -1,0 +1,31 @@
+{
+  "id": "axon-carrier",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 48,
+  "topics": [
+    "SLC25A51",
+    "SLC25A52",
+    "NAD+",
+    "Nicotinamide riboside"
+  ],
+  "related": [
+    "finding:nadpath-transport",
+    "finding:axon-mosaic",
+    "finding:axon-force",
+    "finding:axon-indirect"
+  ],
+  "context": "Yeast double loss and HeLa, Figs. 3–4.",
+  "endpoint": "Labelled uptake and dependency of NR response.",
+  "finding": "Human SLC25A51 and SLC25A52 rescued uptake at 12.1 and 4.3 pmol/min respectively in yeast mitochondria.",
+  "limits": "No direct NR activation of the carrier demonstrated. Neuronal compensation unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "slc25a51-32906142"
+  ],
+  "show_limits": true,
+  "pmid": "32906142"
+}

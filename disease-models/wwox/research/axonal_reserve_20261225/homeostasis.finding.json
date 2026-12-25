@@ -1,0 +1,31 @@
+{
+  "id": "axon-homeostasis",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 44,
+  "topics": [
+    "SARM1",
+    "DSRM-3716",
+    "GRIA1",
+    "Synaptic downscaling"
+  ],
+  "related": [
+    "finding:axon-delay",
+    "finding:axon-risk",
+    "finding:axon-choose"
+  ],
+  "context": "Hippocampal cultures, Figs. 1A and 5, plus independent knockdown.",
+  "endpoint": "Cost of suppressing a physiological adaptation.",
+  "finding": "Test surface GluA1 downscaling and pathological recruitment while assessing recovery.",
+  "limits": "Stimulated reference was taken from another panel. No concurrent interaction or direct seizure effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-42913314",
+    "sarm1-24744698"
+  ],
+  "show_limits": true,
+  "pmid": "42913314"
+}

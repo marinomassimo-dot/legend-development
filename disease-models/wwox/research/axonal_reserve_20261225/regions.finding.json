@@ -1,0 +1,33 @@
+{
+  "id": "axon-regions",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 32,
+  "topics": [
+    "WWOX",
+    "NADK2",
+    "NADPH",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:axon-kinase",
+    "finding:nadpath-regional"
+  ],
+  "context": "Prior P17 pools, P47T tissues and WWOX organoids.",
+  "endpoint": "NADK2 RNA sensitivity to region and neuronal composition.",
+  "finding": "P17 excitatory nuclei 0.791. Syn cortex coding 1.658. Human organoid 0.676 becomes 0.999 after referencing neuronal markers.",
+  "limits": "Opposite tissue direction and shared samples. No human cell-specific confirmation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus",
+    "gse215425-p47t-regions",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

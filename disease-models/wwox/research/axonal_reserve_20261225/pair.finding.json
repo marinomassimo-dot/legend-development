@@ -1,0 +1,29 @@
+{
+  "id": "axon-pair",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 60,
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "Axonal recovery"
+  ],
+  "related": [
+    "finding:axon-nam",
+    "finding:axon-choose",
+    "finding:nadpath-carbon"
+  ],
+  "context": "Mouse glaucoma, supplementary Fig. S7.",
+  "endpoint": "Visual estimates of moderate or severe optic nerve damage.",
+  "finding": "Approximately 70% in disease, 50% pyruvate, 43–44% NAM and 30% combined. Multiplicative expectation about 31%.",
+  "limits": "Anatomical comparison. No established functional superiority over both singles, NR evidence or WWOX efficacy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "glaucoma-33318177"
+  ],
+  "show_limits": true,
+  "pmid": "33318177"
+}

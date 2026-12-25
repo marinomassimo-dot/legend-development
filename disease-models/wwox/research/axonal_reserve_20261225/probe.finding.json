@@ -1,0 +1,32 @@
+{
+  "id": "axon-probe",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 38,
+  "topics": [
+    "SARM1",
+    "MY-9B",
+    "MY-9A",
+    "WX-02-37",
+    "WX-02-17",
+    "EV-99"
+  ],
+  "related": [
+    "finding:axon-marker",
+    "finding:axon-delay",
+    "finding:axon-risk"
+  ],
+  "context": "Rat sensory neurites under vincristine, Figs. 4–5 and S19.",
+  "endpoint": "Stereochemical pairs and target specificity.",
+  "finding": "MY-9B and WX-02-37 protected neurites with half-maximal responses near 300 nM. Controls were about tenfold weaker.",
+  "limits": "Shared chemistry. Prevention in sensory neurons. No established rescue after activation in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-c311-35994671"
+  ],
+  "show_limits": true,
+  "pmid": "35994671"
+}

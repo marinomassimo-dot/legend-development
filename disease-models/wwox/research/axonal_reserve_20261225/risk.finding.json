@@ -1,0 +1,30 @@
+{
+  "id": "axon-risk",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 42,
+  "topics": [
+    "SARM1",
+    "RO-7529",
+    "EV-99",
+    "Base exchange"
+  ],
+  "related": [
+    "finding:axon-probe",
+    "finding:axon-homeostasis",
+    "finding:axon-choose"
+  ],
+  "context": "Mouse inflammation model with complementary cell comparisons, Figs. 1–2.",
+  "endpoint": "Direction at different exposures.",
+  "finding": "Low exposure to RO-7529 worsened early outcomes. Partial engagement warrants a separate safety check in research models.",
+  "limits": "Class and context dependent. No assignment to all allosteric molecules or pediatric WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-42380289"
+  ],
+  "show_limits": true,
+  "pmid": "42380289"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "axon-antagonism",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 58,
+  "topics": [
+    "SARM1",
+    "Nicotinic acid riboside",
+    "Nicotinamide riboside",
+    "NaMN",
+    "NMN"
+  ],
+  "related": [
+    "finding:axon-nam",
+    "finding:axon-probe",
+    "finding:nadpath-distal"
+  ],
+  "context": "Axotomy and allosteric competition, Figs. 2, 4 and 5.",
+  "endpoint": "Adding NR to NaR plus FK866.",
+  "finding": "NR abolished protection in this context. NMN shifted the half-inhibitory concentration of NaMN from 93 to 147 micromolar.",
+  "limits": "Cannot infer antagonism with a C311 probe. Distinguish NR and NaR.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-34403688"
+  ],
+  "show_limits": true,
+  "pmid": "34403688"
+}

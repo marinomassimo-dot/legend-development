@@ -1,0 +1,30 @@
+{
+  "id": "axon-kinase",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 30,
+  "topics": [
+    "WWOX",
+    "NADK2",
+    "NADPH",
+    "SLC25A51"
+  ],
+  "related": [
+    "finding:axon-mosaic",
+    "finding:axon-regions",
+    "finding:axon-force"
+  ],
+  "context": "Post hoc hippocampal glutamatergic RNA analysis.",
+  "endpoint": "Wwox to two control groups, litter and sampling checks.",
+  "finding": "Nadk2 0.719 and 0.738. All eight litter contributions lower versus non-targeting. Within-group panel tail 0.846.",
+  "limits": "Only 40 guide-arm UMIs. Exploratory selection, no mitochondrial kinase activity measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

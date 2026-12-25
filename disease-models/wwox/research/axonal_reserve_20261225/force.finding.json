@@ -1,0 +1,30 @@
+{
+  "id": "axon-force",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 50,
+  "topics": [
+    "SLC25A51",
+    "Mitochondrial membrane potential",
+    "ATP",
+    "NAD+"
+  ],
+  "related": [
+    "finding:axon-carrier",
+    "finding:axon-cost",
+    "finding:axon-kinase"
+  ],
+  "context": "Transport and live cell measurements, Figs. 6–7.",
+  "endpoint": "Dissipation versus complex V inhibition.",
+  "finding": "Dissipating potential erased the advantage. Oligomycin slightly raised matrix NAD despite impaired ATP synthesis.",
+  "limits": "Mechanistic controls. Check potential and ATP independently in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "potential-41270176"
+  ],
+  "show_limits": true,
+  "pmid": "41270176"
+}

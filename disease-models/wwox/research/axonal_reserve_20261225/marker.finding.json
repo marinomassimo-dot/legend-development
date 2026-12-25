@@ -1,0 +1,30 @@
+{
+  "id": "axon-marker",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 36,
+  "topics": [
+    "SARM1",
+    "cADPR",
+    "CD38",
+    "Axonal NAD"
+  ],
+  "related": [
+    "finding:axon-mosaic",
+    "finding:axon-probe",
+    "finding:nadpath-distal"
+  ],
+  "context": "Mouse brain and injured nerve, Figs. 1–3.",
+  "endpoint": "Dependence of cADPR on SARM1.",
+  "finding": "Basal brain cADPR fell by about 40% with Sarm1 deletion. Induction after nerve section was lost.",
+  "limits": "Residual signal has unspecified source. A bulk change cannot assign neuronal SARM1 activity in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-marker-32087251"
+  ],
+  "show_limits": true,
+  "pmid": "32087251"
+}

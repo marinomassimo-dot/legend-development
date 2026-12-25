@@ -1,0 +1,29 @@
+{
+  "id": "axon-delay",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 40,
+  "topics": [
+    "SARM1",
+    "DSRM-3716",
+    "Axonal recovery"
+  ],
+  "related": [
+    "finding:axon-probe",
+    "finding:axon-homeostasis",
+    "finding:axon-nam"
+  ],
+  "context": "Rodent sensory neurites, Figs. 4 and 7.",
+  "endpoint": "Delayed inhibition, structural outcome.",
+  "finding": "Over 70% protection with a five hour delay after axotomy. After rotenone washout 60% of blebs regressed.",
+  "limits": "Separate paradigms. No demonstration of functional transmission in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-33406435"
+  ],
+  "show_limits": true,
+  "pmid": "33406435"
+}

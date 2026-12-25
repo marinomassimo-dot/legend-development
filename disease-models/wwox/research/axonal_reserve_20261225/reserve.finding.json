@@ -1,0 +1,35 @@
+{
+  "id": "axon-reserve",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 28,
+  "topics": [
+    "WWOX",
+    "Creatine",
+    "SLC6A8",
+    "CKB",
+    "MPC1",
+    "SLC16A7"
+  ],
+  "related": [
+    "finding:axon-mosaic",
+    "finding:nadpath-fuel",
+    "finding:axon-choose"
+  ],
+  "context": "Glutamatergic hippocampal nuclei. Postnatal overlap weight 105.",
+  "endpoint": "Compare prior P17 directions in an independent study family.",
+  "finding": "Slc6a8 1.094 and Ckb 1.199 accompany Slc16a7 1.118 and Mpc1 0.989. Little support for a general inverse pyruvate and creatine response.",
+  "limits": "Different onset, age and genetic context. RNA cannot quantify reserve or uptake.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

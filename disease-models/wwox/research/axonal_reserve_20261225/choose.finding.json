@@ -1,0 +1,38 @@
+{
+  "id": "axon-choose",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 71,
+  "topics": [
+    "WOREE",
+    "SARM1",
+    "SLC25A51",
+    "Nicotinamide",
+    "Creatine",
+    "Phosphocreatine",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:axon-reserve",
+    "finding:axon-probe",
+    "finding:axon-risk",
+    "finding:axon-pair",
+    "finding:axon-cost",
+    "finding:nadpath-decision"
+  ],
+  "context": "Conditional research comparison for developmental models.",
+  "endpoint": "Separate reserve, recovery and excessive consumption.",
+  "finding": "Compare NAM plus pyruvate with both singles for poor refill when utilization is verified. For low reserve with creatine uptake test loading. For catalytic loss test SARM1 dependency first.",
+  "limits": "Require better subsequent responses at preserved work without excess firing, impaired adaptation or repair. No WOREE benefit established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "glaucoma-33318177",
+    "malonate-10727643"
+  ],
+  "show_limits": true,
+  "pmid": "33318177"
+}

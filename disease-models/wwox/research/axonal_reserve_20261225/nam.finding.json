@@ -1,0 +1,30 @@
+{
+  "id": "axon-nam",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 58,
+  "topics": [
+    "Nicotinamide",
+    "SARM1",
+    "ATP recovery",
+    "NAD+"
+  ],
+  "related": [
+    "finding:axon-delay",
+    "finding:axon-pair",
+    "finding:axon-antagonism"
+  ],
+  "context": "Human induced dopaminergic neurons after SARM1 activation, Fig. 4D–E.",
+  "endpoint": "Delayed NAM versus washout alone.",
+  "finding": "Respiration and ATP-linked measures improved with NAM after onset.",
+  "limits": "Precursor identity matters. Activation model distinct from WWOX, no proof of repeated function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-nam-40473123"
+  ],
+  "show_limits": true,
+  "pmid": "40473123"
+}

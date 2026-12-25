@@ -1,0 +1,32 @@
+{
+  "id": "axon-indirect",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 52,
+  "topics": [
+    "SLC25A51",
+    "MOTS-c",
+    "BACH1",
+    "HINT2",
+    "SIRT3"
+  ],
+  "related": [
+    "finding:axon-carrier",
+    "finding:axon-force",
+    "finding:nadpath-enzyme"
+  ],
+  "context": "Placental endothelial S8E–I and liver cell contexts.",
+  "endpoint": "Distinguish substrate, expression and carrier activation.",
+  "finding": "MOTS-c is an indirect comparison with concurrent potential changes. HINT2-dependent SIRT3 activity required the carrier in HepG2.",
+  "limits": "No selective direct activator with verified neuronal transport gain identified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "motsc-42934731",
+    "hint2-40307568"
+  ],
+  "show_limits": true,
+  "pmid": "42934731"
+}

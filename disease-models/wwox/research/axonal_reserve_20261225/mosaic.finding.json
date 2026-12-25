@@ -1,0 +1,33 @@
+{
+  "id": "axon-mosaic",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "WOREE",
+    "SARM1",
+    "NMNAT2",
+    "SLC25A51",
+    "SIRT3"
+  ],
+  "related": [
+    "finding:nadpath-nuclei",
+    "finding:axon-reserve",
+    "finding:axon-kinase",
+    "finding:axon-carrier"
+  ],
+  "context": "Postnatal mouse guide screen, preprint and UCSC. Eight litters.",
+  "endpoint": "Matched Wwox versus non-targeting weighted nuclear expression.",
+  "finding": "Wwox 0.884 and 0.844, Sarm1 1.014 and 1.050, Slc25a51 1.002 and 0.984 in glutamatergic and GABA strata.",
+  "limits": "Mosaic exposure, surviving assigned nuclei. No confirmed protein null or direct NAD measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

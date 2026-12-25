@@ -1,0 +1,32 @@
+{
+  "id": "axon-cost",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "46e5f4b55870f78634c7dbefb30eb20bf5370fc4",
+  "line": 54,
+  "topics": [
+    "SLC25A51",
+    "PARP1",
+    "NAD+",
+    "DNA repair",
+    "SARM1"
+  ],
+  "related": [
+    "finding:axon-force",
+    "finding:nadpath-coupling",
+    "finding:nadpath-marks"
+  ],
+  "context": "U2OS Figs. 1 and 4 versus liver Fig. 3.",
+  "endpoint": "Compartment trade-off after carrier overexpression.",
+  "finding": "Nuclear and cytosolic depletion in U2OS contrasts with no detected cytosolic decrease in mouse liver. Monitor repair and glycolysis.",
+  "limits": "Transfer boundary only. No required competition established in developing neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "nadpartition-37587695",
+    "liver-41266821"
+  ],
+  "show_limits": true,
+  "pmid": "37587695"
+}
