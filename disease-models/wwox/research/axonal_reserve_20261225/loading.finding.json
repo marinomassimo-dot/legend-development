@@ -1,0 +1,33 @@
+{
+  "id": "axon-loading",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 54,
+  "topics": [
+    "Creatine",
+    "SLC6A8",
+    "CKB",
+    "Phosphocreatine",
+    "Axonal recovery"
+  ],
+  "related": [
+    "finding:axon-reserve",
+    "finding:axon-components",
+    "finding:axon-pair",
+    "finding:axon-refill"
+  ],
+  "context": "Embryonic cortical axons after severe energy deprivation.",
+  "endpoint": "Pretreatment vs post-depletion treatment.",
+  "finding": "Pretreatment raised intact axons 2.8-fold at 24 hours. Local pretreatment protected while post-depletion exposure failed.",
+  "limits": "Does not identify post-activity PCr refill. Injury regrowth in a different model is a distinct endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "creatine-22521466",
+    "creatine-32130884"
+  ],
+  "show_limits": true,
+  "pmid": "22521466"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "axon-residual",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 46,
+  "topics": [
+    "EGCG",
+    "NMNAT2",
+    "Nicotinamide",
+    "Rolipram",
+    "Caffeine"
+  ],
+  "related": [
+    "finding:axon-gne",
+    "finding:axon-nam",
+    "finding:axon-traffic"
+  ],
+  "context": "Retinal explants and separate neuronal viability assays.",
+  "endpoint": "Sensitivity to residual enzyme or precursor.",
+  "finding": "EGCG protection diminished in low-Nmnat2 retina. Its NAD effect was sensitive to precursor restriction. Analogs 54 and 55 showed ex vivo protection.",
+  "limits": "The expected 25 percent and observed 10 percent are different. No established efficacy threshold or combination response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "nmnat2-39048544",
+    "nmnat2-28266613"
+  ],
+  "show_limits": true,
+  "pmid": "39048544"
+}

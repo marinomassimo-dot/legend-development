@@ -1,0 +1,32 @@
+{
+  "id": "axon-nuclear",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 52,
+  "topics": [
+    "SLC25A51",
+    "PARP1",
+    "NR",
+    "NAD+",
+    "DNA repair"
+  ],
+  "related": [
+    "finding:axon-cost",
+    "finding:axon-parp",
+    "finding:axon-elam"
+  ],
+  "context": "Developing neuronal Top1 mutant mice and separate neural progenitors.",
+  "endpoint": "Cortical NAD, survival and early motor tasks.",
+  "finding": "NR increased P15 cortical NAD from 92.8 to 155.5 pmol/mg and survival from 18 to 23 days. Earlier motor deficits showed no detected rescue.",
+  "limits": "Different ages. No direct carrier test. PARP inhibition also increased apoptosis in another developmental context.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "top1-32327659",
+    "parp-28095779"
+  ],
+  "show_limits": true,
+  "pmid": "32327659"
+}

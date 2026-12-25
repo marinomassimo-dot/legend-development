@@ -1,0 +1,32 @@
+{
+  "id": "axon-exposure",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "translation.md",
+  "source_blob": "b937f7ee825ca67fe0dc4fc7d236978b68c749d5",
+  "line": 7,
+  "topics": [
+    "SARM1",
+    "NB-4746",
+    "LY3873862",
+    "Base exchange"
+  ],
+  "related": [
+    "finding:axon-nb7",
+    "finding:axon-risk",
+    "finding:axon-nerve",
+    "finding:axon-humanprograms"
+  ],
+  "context": "Chemical mechanism and declining exposure.",
+  "endpoint": "Compound-specific catalytic activity.",
+  "finding": "Check for injury over declining exposure of base-exchange inhibitors. LY3873862 and NB-4746 are discussed in this mechanistic class.",
+  "limits": "A direction reversal with an experimental probe cannot be assigned to a clinical molecule.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-42156967",
+    "sarm1-42380289"
+  ],
+  "show_limits": true,
+  "pmid": "42156967"
+}

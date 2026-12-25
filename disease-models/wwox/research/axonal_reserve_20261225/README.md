@@ -4,7 +4,7 @@
 
 This extends the [precursor and energy analysis](../neural_nad_20261225/README.md) and [DNA repair comparison](../neural_repair_20261225/README.md). Atlas at 0dad7caa linked NR, NMNAT2, SARM1 and mitochondrial NAD. The new comparison uses another experimental family. Links to previous studies reuse those observations once. All mechanisms applied to WOREE below are conditional. Literature checks cover specific methods, results and figures or indicated abstracts.
 
-**Follow-up.** The [primary figure review and RNA cross-check](resilience.md) now go beyond the initial preprint abstract. In a separate NMNAT2 neuropathy model, mitochondrial NAD transport improves a peripheral response despite persistent evidence of SARM1 activity. Protection fails after axotomy. The new analysis also tests the downstream NADK2 alternative.
+**Follow-up.** The [primary figure review and RNA cross-check](resilience.md) now go beyond the initial preprint abstract. In a separate NMNAT2 neuropathy model, mitochondrial NAD transport improves a peripheral response despite persistent evidence of SARM1 activity. Protection fails after axotomy. The new analysis also tests the downstream NADK2 alternative. See the [conditional compound choices and external falsification checks](decisions.md) for the next comparison. The [exposure and chloride check](translation.md) separates adult drug programs from developmental evidence.
 
 ## 1. Independent postnatal perturbation screen
 

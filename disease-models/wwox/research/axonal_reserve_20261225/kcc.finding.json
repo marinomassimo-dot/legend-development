@@ -1,0 +1,31 @@
+{
+  "id": "axon-kcc",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "translation.md",
+  "source_blob": "b937f7ee825ca67fe0dc4fc7d236978b68c749d5",
+  "line": 25,
+  "topics": [
+    "KCC2",
+    "SLC12A5",
+    "CKB",
+    "GABA",
+    "Chloride"
+  ],
+  "related": [
+    "finding:axon-chloride",
+    "finding:axon-compensate",
+    "finding:axon-ppd"
+  ],
+  "context": "Expression system and cortical neuron study, abstract.",
+  "endpoint": "GABA reversal potential alongside local energy.",
+  "finding": "Check whether CKB-related changes in inhibition reflect postsynaptic chloride rather than solely presynaptic work.",
+  "limits": "A broad CK inhibitor cannot isolate neuronal CKB. Pump and potassium effects remain open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "ckb-16336223"
+  ],
+  "show_limits": true,
+  "pmid": "16336223"
+}

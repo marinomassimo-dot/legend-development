@@ -1,0 +1,34 @@
+{
+  "id": "axon-elam",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 50,
+  "topics": [
+    "SLC25A51",
+    "Elamipretide",
+    "SS-31",
+    "Cardiolipin",
+    "ADP"
+  ],
+  "related": [
+    "finding:axon-force",
+    "finding:axon-import",
+    "finding:axon-indirect",
+    "finding:axon-nuclear"
+  ],
+  "context": "Transport system, inflammatory hippocampal challenge and aged muscle.",
+  "endpoint": "Conditional membrane comparison.",
+  "finding": "Elamipretide could help distinguish membrane integrity from carrier-dependent NAD delivery if membrane function is impaired.",
+  "limits": "ANT and potential effects are rivals. No verified direct activation. Require import at matched potential and dependence on carrier function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "cardiolipin-37575034",
+    "ss31-31747905",
+    "ss31-37462785"
+  ],
+  "show_limits": true,
+  "pmid": "37575034"
+}

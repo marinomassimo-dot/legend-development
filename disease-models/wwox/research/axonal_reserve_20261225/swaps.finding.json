@@ -1,0 +1,30 @@
+{
+  "id": "axon-swaps",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 38,
+  "topics": [
+    "WWOX",
+    "CKB",
+    "NADK2",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:axon-components",
+    "finding:axon-local",
+    "finding:axon-context"
+  ],
+  "context": "Eight litters, hippocampal glutamatergic mosaic.",
+  "endpoint": "Within-litter arm exchange, absolute log of pooled contrast.",
+  "finding": "For Ckb/Nadk2 14 of 256 assignments are at least as extreme vs non-targeting controls and 8 vs safe controls.",
+  "limits": "Controls share the Wwox arm. Assumes symmetry. Exploratory and unadjusted, 37 guide Nadk2 UMIs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

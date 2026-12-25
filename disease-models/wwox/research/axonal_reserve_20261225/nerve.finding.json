@@ -1,0 +1,29 @@
+{
+  "id": "axon-nerve",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "translation.md",
+  "source_blob": "b937f7ee825ca67fe0dc4fc7d236978b68c749d5",
+  "line": 5,
+  "topics": [
+    "SARM1",
+    "Axonal recovery",
+    "Action potential"
+  ],
+  "related": [
+    "finding:axon-function",
+    "finding:axon-exposure",
+    "finding:axon-probe"
+  ],
+  "context": "Peripheral toxic insult, mouse tail nerve.",
+  "endpoint": "Protection of evoked amplitude against respective controls.",
+  "finding": "Compound 10 gave estimates of 44.7 percent at day 9 and 23.1 at day 15. Genetic loss gave 80.4 at day 15.",
+  "limits": "Separate pharmacological and genetic comparisons. No cortical work or developmental outcome.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-33964142"
+  ],
+  "show_limits": true,
+  "pmid": "33964142"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "axon-specificity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 26,
+  "topics": [
+    "NADK2",
+    "CKB",
+    "SLC25A51"
+  ],
+  "related": [
+    "finding:axon-reciprocal",
+    "finding:axon-controls"
+  ],
+  "context": "16,167 rows positive in all 24 columns.",
+  "endpoint": "Background within twofold in every control arm.",
+  "finding": "1390 of 2362 NADK2-matched genes followed its four directions. For CKB, 19 of 58 matched directions, none matched all four magnitudes.",
+  "limits": "Post hoc, sparse reference for CKB. No probability or causal specificity inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse343456-shsy5y"
+  ],
+  "show_limits": true,
+  "pmid": "42575457"
+}

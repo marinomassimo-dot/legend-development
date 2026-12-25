@@ -1,0 +1,31 @@
+{
+  "id": "axon-reciprocal",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 11,
+  "topics": [
+    "SLC25A51",
+    "CKB",
+    "NADK2",
+    "SARM1",
+    "MPC1"
+  ],
+  "related": [
+    "finding:axon-controls",
+    "finding:axon-external",
+    "finding:axon-components"
+  ],
+  "context": "SH-SY5Y, two carrier perturbations in two conditions, 24 columns.",
+  "endpoint": "Change in RNA relative to own construct control.",
+  "finding": "CKB 1.395 and 1.429 with reduced carrier, 0.712 and 0.706 with gain. NADK2 0.619 and 0.728 with reduction, 1.756 and 1.935 with gain.",
+  "limits": "Human neuroblastoma. Unequal target changes. Human matrix labels coexist with a mouse mapping statement. No direct WOREE transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse343456-shsy5y"
+  ],
+  "show_limits": true,
+  "pmid": "42575457"
+}

@@ -10,14 +10,14 @@ import mosaic
 from extra_features import EXTRA
 
 
-def feature_columns(directory, keep, depth):
+def feature_columns(directory, keep, depth, extra=EXTRA, manifest="extra.sha256"):
     import numpy as np
-    for line in Path(__file__).with_name('extra.sha256').read_text().splitlines():
+    for line in Path(__file__).with_name(manifest).read_text().splitlines():
         digest, name = line.split()
         if hashlib.sha256((directory/name).read_bytes()).hexdigest() != digest:
             raise ValueError(f'Source version mismatch for {name}')
     index = json.loads((directory/'index.json').read_text())
-    genes = [name for name in EXTRA if name in index]
+    genes = [name for name in extra if name in index]
     columns = []
     for gene in genes:
         b = zlib.decompress((directory/(gene+'.bin')).read_bytes())
@@ -30,7 +30,7 @@ def feature_columns(directory, keep, depth):
     return genes, np.column_stack(columns)
 
 
-def rows(directory):
+def rows(directory, callback=None, extra_genes=EXTRA, manifest="extra.sha256"):
     import numpy as np
     genes, guide, mice, litter, age, depth, kind, batch, counts, masks = mosaic.read(directory)
     meta = json.loads((directory/'dataset.json').read_text())
@@ -48,7 +48,7 @@ def rows(directory):
     assert np.array_equal(x[keep] == tags.index('Wwox'), guide == 0)
     region = field('region_level2')[0][keep]
     subclass = field('predicted_subclass')[0][keep]
-    extra, v = feature_columns(directory, keep, depth)
+    extra, v = feature_columns(directory, keep, depth, extra_genes, manifest)
     names = genes + extra
     y = np.column_stack((counts, v))
     masks['other_glut'] = masks['glut'] & ~masks['hip_glut']
@@ -73,6 +73,8 @@ def rows(directory):
             totals = np.zeros((len(families), 3, len(names)))
             np.add.at(totals, (fid, guide[active]), signal*w[:,None])
             avg = totals.sum(0)/low.sum()
+            if callback is not None:
+                callback(group, tag, names, totals)
             ratio = mosaic.div(avg[0], avg[1])
             vs_safe = mosaic.div(avg[0], avg[2])
             raw = y[active[guide[active]==0]].sum(0)

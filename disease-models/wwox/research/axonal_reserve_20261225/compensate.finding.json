@@ -1,0 +1,30 @@
+{
+  "id": "axon-compensate",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "translation.md",
+  "source_blob": "b937f7ee825ca67fe0dc4fc7d236978b68c749d5",
+  "line": 37,
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "Creatine",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:axon-kcc",
+    "finding:axon-ppd",
+    "finding:axon-loading"
+  ],
+  "context": "Mouse retina with genetic CKB loss.",
+  "endpoint": "CK activity versus flash responses.",
+  "finding": "About 5 percent CK activity remained but flash responses changed little. Mitochondrial CK was 38 percent higher.",
+  "limits": "Compensation and synaptic architecture affect transfer. No evidence of ordinary WWOX recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "retina-20445106"
+  ],
+  "show_limits": true,
+  "pmid": "20445106"
+}

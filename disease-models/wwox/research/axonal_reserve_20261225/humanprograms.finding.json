@@ -1,0 +1,38 @@
+{
+  "id": "axon-humanprograms",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "translation.md",
+  "source_blob": "b937f7ee825ca67fe0dc4fc7d236978b68c749d5",
+  "line": 9,
+  "topics": [
+    "SARM1",
+    "NB-4746",
+    "NB-9402",
+    "LY3873862",
+    "SIR2501",
+    "TNV108"
+  ],
+  "related": [
+    "finding:axon-exposure",
+    "finding:axon-nerve",
+    "finding:axon-homeostasis"
+  ],
+  "context": "Adult records and sponsor disclosures, see dated table and linked primary records.",
+  "endpoint": "Central exposure versus target engagement.",
+  "finding": "NB-4746 has sponsor-reported CSF exposure. Distinguish adult programs, peripheral restriction and compound-specific data.",
+  "limits": "The PMID supplies mechanism context only. Registry, conference and company sources are distinct. No direct pediatric WWOX or central efficacy evidence verified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-42156967",
+    "nura-2026",
+    "nct07369076",
+    "nct05492201",
+    "nct07883590",
+    "sfn-sir2501-2026",
+    "ctis-2025-524258-32-00"
+  ],
+  "show_limits": true,
+  "pmid": "42156967"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "axon-components",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 34,
+  "topics": [
+    "WWOX",
+    "CKB",
+    "NADK2",
+    "NADK",
+    "SLC25A51"
+  ],
+  "related": [
+    "finding:axon-local",
+    "finding:axon-mutant",
+    "finding:axon-reciprocal",
+    "finding:axon-swaps",
+    "finding:axon-reserve"
+  ],
+  "context": "Two Wwox mouse families, excitatory hippocampal nuclei.",
+  "endpoint": "Ckb/Nadk2 versus Ckb/Nadk relative expression.",
+  "finding": "Ratios are 1.726 and 1.704 in pooled P17, compared with 1.609 and 1.180 in matched mosaic. The kinase denominator has a different role in each.",
+  "limits": "Post hoc. No evidence that creatine kinase activity rises or import is limiting.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

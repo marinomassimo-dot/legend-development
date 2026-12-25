@@ -1,0 +1,31 @@
+{
+  "id": "axon-external",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 28,
+  "topics": [
+    "SLC25A51",
+    "CKB",
+    "NADK2",
+    "PARP1"
+  ],
+  "related": [
+    "finding:axon-reciprocal",
+    "finding:axon-controls",
+    "finding:axon-components",
+    "finding:axon-parp"
+  ],
+  "context": "Human 293 cells, public expression series.",
+  "endpoint": "Carrier gain or loss vs parental RNA.",
+  "finding": "Knockout CKB 0.644 and NADK2 1.089. Gain CKB 1.896 and NADK2 0.700. Direction opposite the neuroblastoma result.",
+  "limits": "Three columns per sample prefix. Independence unclear. Detectable carrier RNA despite knockout label. No neuronal outcome.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse255209-293"
+  ],
+  "show_limits": true,
+  "pmid": "39702414"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "axon-context",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 36,
+  "topics": [
+    "WWOX",
+    "Organoids",
+    "CKB",
+    "NADK2"
+  ],
+  "related": [
+    "finding:axon-components",
+    "finding:axon-human",
+    "finding:axon-swaps"
+  ],
+  "context": "Human organoid cultures and mouse RNA contrasts.",
+  "endpoint": "Relative CKB/NADK2.",
+  "finding": "Mixed organoids 1.123 and H9 neuronal columns 0.892. Syn hippocampus 1.064 coding and 0.810 all transcripts.",
+  "limits": "No independent human excitatory cell confirmation. Bulk expression and maturation differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "shi-2026-whole-brain-perturb",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus",
+    "gse126075-h9"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

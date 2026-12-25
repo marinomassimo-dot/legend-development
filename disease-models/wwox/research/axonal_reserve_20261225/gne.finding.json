@@ -1,0 +1,34 @@
+{
+  "id": "axon-gne",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 42,
+  "topics": [
+    "GNE-3511",
+    "DSRM-3716",
+    "NMNAT2",
+    "STMN2",
+    "SARM1",
+    "DLK"
+  ],
+  "related": [
+    "finding:axon-probe",
+    "finding:axon-traffic",
+    "finding:axon-delay",
+    "finding:axon-residual"
+  ],
+  "context": "Sensory neuron toxic injury and separate cortical developmental genetics.",
+  "endpoint": "Simultaneous intervention vs pretreatment.",
+  "finding": "DSRM-3716 protected during challenge. GNE-3511 required pretreatment and preserved two axonal proteins. Use as an upstream comparison.",
+  "limits": "Attribution to NMNAT2 alone fails. Germline DLK loss altered cortical migration. No WOREE efficacy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "dlk-41593160",
+    "dlk-17108173"
+  ],
+  "show_limits": true,
+  "pmid": "41593160"
+}

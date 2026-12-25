@@ -1,0 +1,30 @@
+{
+  "id": "axon-controls",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 24,
+  "topics": [
+    "CKB",
+    "NADK2",
+    "SLC25A51",
+    "Construct controls"
+  ],
+  "related": [
+    "finding:axon-reciprocal",
+    "finding:axon-external",
+    "finding:axon-specificity"
+  ],
+  "context": "Same SH-SY5Y study.",
+  "endpoint": "Overexpression control vs knockdown control.",
+  "finding": "The controls alone give CKB 1.16 and NADK2 0.65 at baseline. Construct or background changes can mimic a response despite robust directions against own controls.",
+  "limits": "The two control types cannot be interchanged. Clonal history and alignment are unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse343456-shsy5y"
+  ],
+  "show_limits": true,
+  "pmid": "42575457"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "axon-mutant",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 30,
+  "topics": [
+    "NADK2",
+    "CKB",
+    "Creatine",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:axon-components",
+    "finding:axon-external",
+    "finding:axon-lipoyl"
+  ],
+  "context": "Nadk2 S330P mouse brain, weeks 5 and 11.",
+  "endpoint": "Mutant to matched WT Ckb RNA.",
+  "finding": "Ckb 0.960 and 1.006 at two ages, 5 vs 4 and 6 vs 5 libraries. Little support for obligatory whole-brain induction.",
+  "limits": "Likely hypomorph with detectable transcript. Tissue cannot rule out local enzyme or response changes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse188592-nmf421"
+  ],
+  "show_limits": true,
+  "pmid": "35796562"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "axon-traffic",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 44,
+  "topics": [
+    "NMNAT2",
+    "SARM1",
+    "Axonal transport",
+    "Glycolysis"
+  ],
+  "related": [
+    "finding:axon-gne",
+    "finding:axon-direction",
+    "finding:axon-delay"
+  ],
+  "context": "Mouse cortical NMNAT2-null neurons.",
+  "endpoint": "Distal APP movement, days 8 and 12 in culture.",
+  "finding": "Earlier stronger SARM1 knockdown protected at day 8. Later weaker knockdown missed day 8 but rescued traffic at day 12.",
+  "limits": "Time and knockdown magnitude covary. Traffic is distinct from repeated neuronal output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "nmnat2-38282024"
+  ],
+  "show_limits": true,
+  "pmid": "38282024"
+}

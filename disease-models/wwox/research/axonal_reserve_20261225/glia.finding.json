@@ -1,0 +1,32 @@
+{
+  "id": "axon-glia",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 48,
+  "topics": [
+    "SARM1",
+    "Astrocytes",
+    "AQP4",
+    "Axonal injury",
+    "GluA1"
+  ],
+  "related": [
+    "finding:axon-homeostasis",
+    "finding:axon-traffic",
+    "finding:axon-probe"
+  ],
+  "context": "Acute astrocyte injury in mice, five per group.",
+  "endpoint": "Swollen axons within six hours.",
+  "finding": "54.0 percent with Sarm1 loss versus 55.5 in heterozygotes. Substantial injury remained.",
+  "limits": "Different injury mechanism, no equivalence claim. Also monitor homeostatic excitatory adaptation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "glia-35202467",
+    "sarm1-42913314"
+  ],
+  "show_limits": true,
+  "pmid": "35202467"
+}

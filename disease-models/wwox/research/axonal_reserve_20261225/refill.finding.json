@@ -1,0 +1,35 @@
+{
+  "id": "axon-refill",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "decisions.md",
+  "source_blob": "ce7285b666bf05430b66cdf5e3963d446f77d9c5",
+  "line": 56,
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "MPC1",
+    "LDH",
+    "PDH",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:axon-loading",
+    "finding:axon-pair",
+    "finding:axon-glycolysis",
+    "finding:axon-lipoyl",
+    "finding:axon-choose"
+  ],
+  "context": "Dentate neurons and separate oxidative challenge.",
+  "endpoint": "NADH compartment response vs actual fuel use.",
+  "finding": "If refill lags, separate cytosolic LDH from PDH-dependent oxidation when comparing NAM with pyruvate against both singles.",
+  "limits": "Mitochondrial NAD(P)H overshoot and cytosolic amplitude can diverge. Control for peroxide scavenging and lower work.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "dentate-33555254",
+    "peroxide-9364052"
+  ],
+  "show_limits": true,
+  "pmid": "33555254"
+}

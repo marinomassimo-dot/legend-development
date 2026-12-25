@@ -1,0 +1,36 @@
+{
+  "id": "axon-chloride",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "translation.md",
+  "source_blob": "b937f7ee825ca67fe0dc4fc7d236978b68c749d5",
+  "line": 35,
+  "topics": [
+    "WWOX",
+    "CKB",
+    "SLC12A5",
+    "SLC12A2",
+    "KCC2",
+    "ATP1A3"
+  ],
+  "related": [
+    "finding:axon-components",
+    "finding:axon-kcc",
+    "finding:axon-loading"
+  ],
+  "context": "Excitatory mouse hippocampal nuclei across two Wwox families.",
+  "endpoint": "Co-directional RNA prediction.",
+  "finding": "Ckb 1.417 and 1.146, Slc12a5 1.053 and 0.921, Slc12a2 0.679 and 1.239 in P17 and mosaic respectively. The shared chloride program prediction fails.",
+  "limits": "Same material as previous matches. No chloride flux, native GABA polarity or benefit inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}
