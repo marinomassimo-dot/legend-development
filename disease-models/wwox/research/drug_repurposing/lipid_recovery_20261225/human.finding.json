@@ -1,0 +1,31 @@
+{
+  "id": "lipid-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 25,
+  "topics": [
+    "FSP1",
+    "Aifm2",
+    "GPX4",
+    "Flad1",
+    "GPD2"
+  ],
+  "related": [
+    "finding:lipid-aifm2",
+    "finding:flavin-organoid-entry"
+  ],
+  "context": "GSE156243, 15-week cerebral organoids, one parental line, two retained WT and four KO libraries.",
+  "endpoint": "Untreated gene-level RNA with a neuronal reference sensitivity.",
+  "finding": "AIFM2 ratio 1.052, single omissions 1.010 to 1.096. GPX4, FLAD1 and GPD2 move from 0.749, 0.842, 0.642 to 0.994, 1.117, 0.852 relative to five neuronal markers.",
+  "limits": "Human bulk does not confirm reduced neuronal FSP1. Cell composition and maturation unresolved. No coding isoform split in this table.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "portfolio": "RP-079"
+}

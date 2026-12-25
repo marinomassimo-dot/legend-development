@@ -1,0 +1,5 @@
+contrasts	reference	genes	lower_each	lower_after_each_omission
+3	all	14762	3635	1560
+3	near_AIFM2	1485	389	176
+4	all	14018	2500	962
+4	near_AIFM2	711	144	59

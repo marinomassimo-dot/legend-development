@@ -1,0 +1,31 @@
+{
+  "id": "lipid-nuclei",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 29,
+  "topics": [
+    "GPD2",
+    "GPX4",
+    "FSP1",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:flavin-shuttle-class",
+    "finding:lipid-aifm2"
+  ],
+  "context": "GSE158684 P17 hippocampus, one aggregate per genotype, compared with GSE158681 Syn1 bulk.",
+  "endpoint": "Excitatory-enriched nuclear CPM with depth and marker matching, then additional state matching.",
+  "finding": "Gpd2 and Gpx4 ratios 1.014 and 1.203 become 0.930 and 1.351 with state matching. Whole-tissue ratios 0.560 and 0.597. Excitatory Aifm2 has just 11 control and 3 loss UMI on common support.",
+  "limits": "Bulk and nuclear estimates differ in compartment and capture. No biological replication among nuclei. FSP1 cellular direction and specific inhibitory effects remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "portfolio": "RP-079"
+}

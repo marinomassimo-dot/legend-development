@@ -1,0 +1,31 @@
+{
+  "id": "lipid-background",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 23,
+  "topics": [
+    "Aifm2",
+    "FSP1",
+    "Transcriptomics"
+  ],
+  "related": [
+    "finding:lipid-aifm2"
+  ],
+  "context": "Same four mouse bulk contrasts. Reference selected after inspection.",
+  "endpoint": "Frequency of consistent direction among genes positive in all libraries.",
+  "finding": "962 of 14,018 other genes also remain lower after each omission across four contrasts. The frequency is 59 of 711 using control expression within a factor of two of Aifm2 in each contrast.",
+  "limits": "These counts assess specificity. They are neither a significance test nor a posterior probability. Reusing the same controls and related genes makes the comparisons dependent.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "portfolio": "RP-079"
+}

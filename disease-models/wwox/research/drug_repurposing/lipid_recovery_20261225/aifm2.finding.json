@@ -1,0 +1,34 @@
+{
+  "id": "lipid-aifm2",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 13,
+  "topics": [
+    "FSP1",
+    "Aifm2",
+    "Riboflavin",
+    "Flad1",
+    "GPX4"
+  ],
+  "related": [
+    "finding:flavin-use-capacity",
+    "compound:riboflavin"
+  ],
+  "context": "P17 mouse hippocampus Syn1, Nestin, global null and Syn1 cortex, control/loss libraries 2/3, 2/2, 3/2 and 4/3.",
+  "endpoint": "FSP1 (Aifm2) coding RNA and four refitted single-omission checks.",
+  "finding": "Centred coding ratios 0.724, 0.512, 0.789 and 0.841 remain below one on every single omission. Syn1 hippocampal all-form ratio 0.871 versus uncentred coding 0.526.",
+  "limits": "One study family. Low TPM, possible shifts in tissue composition and uncertain transcript allocation. Protein, FAD binding and membrane activity remain unmeasured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "portfolio": "RP-079"
+}

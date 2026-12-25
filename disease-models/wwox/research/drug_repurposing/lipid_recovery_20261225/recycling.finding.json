@@ -1,0 +1,42 @@
+{
+  "id": "lipid-recycling",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 39,
+  "topics": [
+    "FSP1",
+    "Riboflavin",
+    "Ubiquinol",
+    "GPX4",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:lipid-fad",
+    "finding:lipid-coq4",
+    "finding:lipid-acsl4",
+    "compound:riboflavin",
+    "compound:ubiquinol",
+    "compound:creatine"
+  ],
+  "context": "Proposed comparison in WWOX-deficient neural systems with preserved initial recruitment.",
+  "endpoint": "Reduced CoQ recovery between bouts and second evoked output at comparable work.",
+  "finding": "Compare riboflavin and ubiquinol with each single and vehicle. Require an incremental second-response gain and redox recovery. Consider creatine only for an additional PCr limitation.",
+  "limits": "An FSP1-independent benefit redirects attribution. A smaller workload or general suppression fails the functional criterion. No validated combination.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-null-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids",
+    "gse158684-syn1-p17-hippocampus",
+    "pmid41826699-riboflavin-fsp1",
+    "pmid41826758-fad-fsp1",
+    "pmid35749365-gpd2"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079"
+}
