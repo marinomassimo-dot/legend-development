@@ -1,0 +1,28 @@
+{
+  "id": "fra16d-distal",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "b1c080a9342ababd13915c96836ed0faa72aafc4",
+  "line": 20,
+  "topics": [
+    "FRA16D",
+    "WOREE",
+    "Structural variants"
+  ],
+  "related": [
+    "finding:fra16d-placement",
+    "finding:fra16d-proximity"
+  ],
+  "context": "Pagnamenta et al., Table 1 and SV results.",
+  "endpoint": "Sequence-defined exon loss.",
+  "finding": "A 219,316 bp deletion spans exons 6–8. The earlier series describes the same variant observation.",
+  "limits": "Count once. No prevalence estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pagnamenta-37946251"
+  ],
+  "show_limits": true,
+  "pmid": "37946251"
+}

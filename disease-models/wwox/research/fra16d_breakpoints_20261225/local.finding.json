@@ -1,0 +1,31 @@
+{
+  "id": "fra16d-local",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "b1c080a9342ababd13915c96836ed0faa72aafc4",
+  "line": 49,
+  "topics": [
+    "FRA16D",
+    "WOREE",
+    "sBLISS",
+    "GSE353843"
+  ],
+  "related": [
+    "finding:fra16d-placement",
+    "finding:fra16d-proximity"
+  ],
+  "context": "Four U2-OS bigWigs, two untreated and two G2/M Aph.",
+  "endpoint": "Paired flank multiplicity compared with exon- and length-matched shifts.",
+  "finding": "Only the 219 kb event is above the shifted mean in both stressed profiles at ±5 kb (1.26× and 1.48×). Both fall below one at ±10 kb.",
+  "limits": "Depth, local detectability and synchronization differ. No replicated signal across scales or HeLa sBLISS.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "ding-gse353843",
+    "dong-37974179",
+    "pagnamenta-37946251"
+  ],
+  "show_limits": true,
+  "pmid": "43237081"
+}

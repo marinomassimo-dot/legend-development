@@ -1,0 +1,27 @@
+{
+  "id": "fra16d-mus81",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "b1c080a9342ababd13915c96836ed0faa72aafc4",
+  "line": 37,
+  "topics": [
+    "FRA16D",
+    "MUS81",
+    "Replication stress"
+  ],
+  "related": [
+    "finding:fra16d-region"
+  ],
+  "context": "Fig. 5 and S1, stable MUS81 loss under aphidicolin.",
+  "endpoint": "Recovered WWOX break density.",
+  "finding": "HeLa-Kyoto showed a decrease (nominal P about 0.000010). U2-OS showed no clear change (P about 0.332). Both retained a cluster.",
+  "limits": "A formal between-line interaction was not demonstrated. Transient perturbations are separate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "ding-erp181270"
+  ],
+  "show_limits": true,
+  "pmid": "43237081"
+}

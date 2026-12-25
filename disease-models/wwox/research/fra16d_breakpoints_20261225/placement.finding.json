@@ -1,0 +1,34 @@
+{
+  "id": "fra16d-placement",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "b1c080a9342ababd13915c96836ed0faa72aafc4",
+  "line": 35,
+  "topics": [
+    "FRA16D",
+    "WOREE",
+    "Structural variants",
+    "ERP181270"
+  ],
+  "related": [
+    "finding:fra16d-region",
+    "finding:fra16d-span",
+    "finding:fra16d-distal",
+    "finding:fra16d-local",
+    "finding:fra16d-complex"
+  ],
+  "context": "Three exon-disrupting variants, two reports, hg38.",
+  "endpoint": "Translation within WWOX preserving width and fully deleted exons.",
+  "finding": "All six ends fall inside the parental intersection. The same holds for 95.94%, 100% and 72.65% of corresponding shifts. Regional overlap has little discriminatory value.",
+  "limits": "Selection control only. Uniform shifts do not estimate mutation rates or resolve ascertainment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "ding-erp181270",
+    "dong-37974179",
+    "pagnamenta-37946251"
+  ],
+  "show_limits": true,
+  "pmid": "43237081"
+}

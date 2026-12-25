@@ -1,0 +1,32 @@
+{
+  "id": "fra16d-proximity",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "b1c080a9342ababd13915c96836ed0faa72aafc4",
+  "line": 55,
+  "topics": [
+    "FRA16D",
+    "WOREE",
+    "Structural variants",
+    "GSE353843"
+  ],
+  "related": [
+    "finding:fra16d-local",
+    "finding:fra16d-distal",
+    "finding:fra16d-span"
+  ],
+  "context": "Two published exon 6–8 deletion spans, post hoc.",
+  "endpoint": "Distal separation and a jointly shifted local window.",
+  "finding": "Distal cuts are 2,779–2,783 bp apart. Local break formation or repair selection could concentrate ends. With 5 kb padding the observed-to-shifted ratios disagree (0.41 and 1.45).",
+  "limits": "The gap was selected after inspection. No established hotspot. Require independent ascertainment with repeat and mapping controls.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "ding-gse353843",
+    "dong-37974179",
+    "pagnamenta-37946251"
+  ],
+  "show_limits": true,
+  "pmid": "43237081"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "fra16d-region",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "b1c080a9342ababd13915c96836ed0faa72aafc4",
+  "line": 25,
+  "topics": [
+    "FRA16D",
+    "WWOX",
+    "Replication stress",
+    "ERP181270"
+  ],
+  "related": [
+    "finding:fra16d-mus81",
+    "finding:fra16d-placement"
+  ],
+  "context": "Ding et al. S4, hg38 chr16, U2-OS, HeLa and HeLa-Kyoto under aphidicolin.",
+  "endpoint": "Overlap of called recurrent DNA break clusters.",
+  "finding": "Four parental profiles share a 672,245 bp region. Seven profiles including knockout conditions share 586,938 bp. Neither untreated Fig. 3 column calls this locus.",
+  "limits": "Broad smoothing. Profiles share study inputs. No direct mapping of inherited junctions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "ding-erp181270"
+  ],
+  "show_limits": true,
+  "pmid": "43237081"
+}

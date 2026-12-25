@@ -1,0 +1,27 @@
+{
+  "id": "fra16d-span",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "b1c080a9342ababd13915c96836ed0faa72aafc4",
+  "line": 19,
+  "topics": [
+    "FRA16D",
+    "WOREE",
+    "Structural variants"
+  ],
+  "related": [
+    "finding:fra16d-placement"
+  ],
+  "context": "Published junctions in Dong et al. Fig. 3.",
+  "endpoint": "Deletion spans from sequenced flanks.",
+  "finding": "A 177,204 bp deletion has four bases of ambiguity. A 53,904 bp deletion carries a 12 bp insertion. The co-occurring intronic deletion is a separate sensitivity control.",
+  "limits": "Shared ascertainment. Paired flanks supersede provisional calls.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "dong-37974179"
+  ],
+  "show_limits": true,
+  "pmid": "37974179"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "fra16d-complex",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "b1c080a9342ababd13915c96836ed0faa72aafc4",
+  "line": 21,
+  "topics": [
+    "FRA16D",
+    "WOREE",
+    "Structural variants"
+  ],
+  "related": [
+    "finding:fra16d-placement"
+  ],
+  "context": "Colin et al., Table 1, exon 5 complex rearrangement.",
+  "endpoint": "Outer bounds lifted in one forward chain block against Ding S4.",
+  "finding": "Both ends fall within only the HeLa Fig. 3 cluster among seven calls. No matched exon 5 shift fits the four-way parental intersection.",
+  "limits": "Internal inversion and junction complexity. Kept outside the simple span comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "ding-erp181270",
+    "colin-36926521"
+  ],
+  "show_limits": true,
+  "pmid": "36926521"
+}
