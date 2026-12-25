@@ -1,0 +1,32 @@
+{
+  "id": "axon-sensor",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 21,
+  "topics": [
+    "FiNad",
+    "ATP",
+    "ADP",
+    "SLC25A51",
+    "NAD+"
+  ],
+  "related": [
+    "finding:axon-product",
+    "finding:axon-label",
+    "finding:axon-force"
+  ],
+  "context": "FiNad sensor development versus targeted neuronal preprint panels.",
+  "endpoint": "Competing ligands in an energy stress paradigm.",
+  "finding": "ATP and ADP competition complicates magnitude estimates. Measure local adenylates and verify biochemically.",
+  "limits": "The fractionation and whole cell assays still support a biological effect. No direct calibration for WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-preprint-42926506",
+    "sensor-32197067"
+  ],
+  "show_limits": true,
+  "pmid": "32197067"
+}

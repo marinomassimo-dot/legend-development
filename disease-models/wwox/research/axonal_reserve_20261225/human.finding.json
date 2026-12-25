@@ -1,0 +1,30 @@
+{
+  "id": "axon-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 33,
+  "topics": [
+    "WWOX",
+    "NADK2",
+    "NADKD1",
+    "Organoids"
+  ],
+  "related": [
+    "finding:axon-local",
+    "finding:axon-downstream"
+  ],
+  "context": "Human H9 neuronal and mixed organoid RNA.",
+  "endpoint": "Legacy NADKD1 symbol, relative RNA.",
+  "finding": "H9 neuronal 0.384 raw becomes 1.074 centered and 1.443 against neural markers. Organoid 0.676 centered becomes 0.999 against neural markers.",
+  "limits": "H9 one merged column per state. Mixture and developmental effects remain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse126075-h9"
+  ],
+  "show_limits": true,
+  "pmid": "31543760"
+}

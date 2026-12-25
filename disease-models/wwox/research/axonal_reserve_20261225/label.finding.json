@@ -1,0 +1,30 @@
+{
+  "id": "axon-label",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 23,
+  "topics": [
+    "Nicotinamide",
+    "NMNAT2",
+    "SLC25A51",
+    "NAD+"
+  ],
+  "related": [
+    "finding:axon-connection",
+    "finding:axon-sensor",
+    "finding:axon-glycolysis"
+  ],
+  "context": "Preprint Fig. 4b and Methods p. 21.",
+  "endpoint": "Retained labelled NAD after a single tracer interval.",
+  "finding": "More labelled NAD can reflect synthesis or altered removal. Measure an early slope, labelled disappearance and precursor enrichment.",
+  "limits": "Synthetic counterexample is not a fitted model. The labelling assay does not test a precursor therapy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-preprint-42926506"
+  ],
+  "show_limits": true,
+  "pmid": "42926506"
+}

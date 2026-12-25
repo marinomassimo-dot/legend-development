@@ -1,0 +1,30 @@
+{
+  "id": "axon-local",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 31,
+  "topics": [
+    "WWOX",
+    "NADK2",
+    "NADK",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:axon-kinase",
+    "finding:axon-human",
+    "finding:axon-downstream"
+  ],
+  "context": "Postnatal mosaic, hippocampal glutamatergic nuclei.",
+  "endpoint": "Subclass and subregion matching within animal against two controls.",
+  "finding": "Nadk2 0.712 vs non-targeting and 0.599 vs safe. Nadk 0.971 and 1.021. Outside hippocampus Nadk2 0.925 and 0.998.",
+  "limits": "Post hoc subset of the same experiment. Weight 100 and only 37 guide-arm Nadk2 UMIs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

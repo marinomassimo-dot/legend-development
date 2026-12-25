@@ -1,0 +1,31 @@
+{
+  "id": "axon-glycolysis",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 25,
+  "topics": [
+    "Glycolysis",
+    "SLC25A51",
+    "SARM1",
+    "Pyruvate",
+    "Lactate"
+  ],
+  "related": [
+    "finding:axon-connection",
+    "finding:axon-pair",
+    "finding:axon-label"
+  ],
+  "context": "Cortical culture glucose tracer, preprint Fig. 3f and ED3h.",
+  "endpoint": "Metabolic response to a carrier perturbation.",
+  "finding": "Labelled lactate and glucose show carrier by stress interactions in a window without supplied pyruvate.",
+  "limits": "Eight wells from two preparations. No test of a pyruvate combination or direct LDH dependence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-preprint-42926506"
+  ],
+  "show_limits": true,
+  "pmid": "42926506"
+}

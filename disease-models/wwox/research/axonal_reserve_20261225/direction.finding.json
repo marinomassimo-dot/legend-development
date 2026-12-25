@@ -1,0 +1,34 @@
+{
+  "id": "axon-direction",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 45,
+  "topics": [
+    "ATP",
+    "NMNAT2",
+    "SARM1",
+    "SLC25A51",
+    "NADP+"
+  ],
+  "related": [
+    "finding:axon-parp",
+    "finding:axon-lipoyl",
+    "finding:axon-function",
+    "finding:axon-choose"
+  ],
+  "context": "Sensory axons and separate enzyme assays.",
+  "endpoint": "Order of energy failure and NAD consumption.",
+  "finding": "Impaired ATP production could lower axonal NMNAT2 before SARM1 amplifies failure. Test transport and local metabolism against direct catalytic inhibition.",
+  "limits": "Biochemical NADP cleavage does not identify a mitochondrial pool. WWOX sequence untested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "energy-31696428",
+    "nadp-35198877",
+    "sarm1-preprint-42926506"
+  ],
+  "show_limits": true,
+  "pmid": "31696428"
+}

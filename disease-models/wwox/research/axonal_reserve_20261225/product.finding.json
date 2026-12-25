@@ -1,0 +1,30 @@
+{
+  "id": "axon-product",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 15,
+  "topics": [
+    "cADPR",
+    "SARM1",
+    "SLC25A51",
+    "Axonal NAD"
+  ],
+  "related": [
+    "finding:axon-function",
+    "finding:axon-marker",
+    "finding:axon-sensor"
+  ],
+  "context": "Mouse sciatic nerve, preprint Fig. 5f and ED5c.",
+  "endpoint": "NAD pool and cADPR concentration.",
+  "finding": "No detected cADPR difference with higher tissue NAD. A lower product to substrate ratio could arise from the denominator alone.",
+  "limits": "No equivalence test or rate measurement. Different levels do not localize the source of preservation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-preprint-42926506"
+  ],
+  "show_limits": true,
+  "pmid": "42926506"
+}

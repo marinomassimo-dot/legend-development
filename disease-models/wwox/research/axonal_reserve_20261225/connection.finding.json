@@ -1,0 +1,33 @@
+{
+  "id": "axon-connection",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 11,
+  "topics": [
+    "SARM1",
+    "SLC25A51",
+    "NMNAT2",
+    "NMNAT3",
+    "Glycolysis"
+  ],
+  "related": [
+    "finding:axon-import",
+    "finding:axon-delay",
+    "finding:axon-label",
+    "finding:axon-direction"
+  ],
+  "context": "Mouse sensory neurons, preprint Fig. 4 and ED4.",
+  "endpoint": "Boundary for preservation under NAD stress.",
+  "finding": "Carrier protection persisted without NMNAT3, weakened with metabolic blockade and failed after axotomy. Test residual NAD synthesis in connected axons.",
+  "limits": "Axotomy alters more than NMNAT2. Distinct from developmental WWOX and separate direct inhibition studies.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-preprint-42926506",
+    "sarm1-33406435"
+  ],
+  "show_limits": true,
+  "pmid": "42926506"
+}

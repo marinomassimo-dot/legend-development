@@ -1,0 +1,31 @@
+{
+  "id": "axon-parp",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 43,
+  "topics": [
+    "SARM1",
+    "PARP1",
+    "DNA repair",
+    "NMN",
+    "NAD+"
+  ],
+  "related": [
+    "finding:axon-direction",
+    "finding:axon-marker",
+    "finding:axon-cost"
+  ],
+  "context": "Genotoxic and separate excitotoxic challenges.",
+  "endpoint": "Early damage and later SARM1-dependent injury.",
+  "finding": "Early damage and PAR persisted with Sarm1 deletion. PARP-dependent NAD loss and increased NMN/NAD preceded later failure.",
+  "limits": "Challenge models. Separate repair and survival, verify function independently of ATP.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "parp-sarm1-41997149"
+  ],
+  "show_limits": true,
+  "pmid": "41997149"
+}

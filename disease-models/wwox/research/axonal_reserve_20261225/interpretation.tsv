@@ -1,0 +1,21 @@
+kind	quantity	value	limit
+illustration	same_input_label_accumulation	2.096	Equal labelled input. Different loss. No fit to the paper.
+illustration	fixed_product_divided_by_larger_pool	0.588	No change in numerator. Denominator becomes 1.7 times as large.
+illustration	both_adenylates_and_NAD_halved	1.0	NAD divided by ATP plus ADP unchanged. No sensor calibration assumed.
+visual	ankle_CMAP_mV_control	1.57	Approximate bar height in PMID 42926506 v1. No individual data.
+visual	ankle_CMAP_mV_carrier	4.187	Approximate bar height in PMID 42926506 v1. No individual data.
+visual	ankle_CMAP_mV_fold_low	2.348	Reading sensitivity only. Fixed baseline. No statistical interval.
+visual	ankle_CMAP_mV_fold_mid	2.667	Reading sensitivity only. Fixed baseline. No statistical interval.
+visual	ankle_CMAP_mV_fold_high	3.053	Reading sensitivity only. Fixed baseline. No statistical interval.
+visual	sciatic_notch_CMAP_mV_control	1.297	Approximate bar height in PMID 42926506 v1. No individual data.
+visual	sciatic_notch_CMAP_mV_carrier	3.315	Approximate bar height in PMID 42926506 v1. No individual data.
+visual	sciatic_notch_CMAP_mV_fold_low	2.2	Reading sensitivity only. Fixed baseline. No statistical interval.
+visual	sciatic_notch_CMAP_mV_fold_mid	2.556	Reading sensitivity only. Fixed baseline. No statistical interval.
+visual	sciatic_notch_CMAP_mV_fold_high	3.0	Reading sensitivity only. Fixed baseline. No statistical interval.
+visual	sciatic_NAD_relative_control	0.987	Approximate bar height in PMID 42926506 v1. No individual data.
+visual	sciatic_NAD_relative_carrier	1.671	Approximate bar height in PMID 42926506 v1. No individual data.
+visual	sciatic_NAD_relative_fold_low	1.588	Reading sensitivity only. Fixed baseline. No statistical interval.
+visual	sciatic_NAD_relative_fold_mid	1.694	Reading sensitivity only. Fixed baseline. No statistical interval.
+visual	sciatic_NAD_relative_fold_high	1.809	Reading sensitivity only. Fixed baseline. No statistical interval.
+visual	cortical_relative_to_own_carrier_baseline	0.563	Approximate stress to vehicle ratio within overexpression. No within-arm inference.
+visual	sensory_relative_to_own_carrier_baseline	0.645	Approximate stress to vehicle ratio within overexpression. No within-arm inference.

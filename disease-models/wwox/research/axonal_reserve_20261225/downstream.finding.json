@@ -1,0 +1,35 @@
+{
+  "id": "axon-downstream",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 35,
+  "topics": [
+    "WWOX",
+    "NADK2",
+    "MECR",
+    "PDH",
+    "mtFAS"
+  ],
+  "related": [
+    "finding:axon-local",
+    "finding:axon-human",
+    "finding:axon-lipoyl"
+  ],
+  "context": "Mouse P17, mosaic and human organoids.",
+  "endpoint": "Four mtFAS genes relative to five mitochondrial markers.",
+  "finding": "P17 matched excitatory nuclei 0.664 against PDH panel 0.981. Tissue 1.053, postnatal hippocampal mosaic 1.050, organoids 0.866 for mtFAS.",
+  "limits": "One nuclear pool per arm. Different compartments, models and maturation. No flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

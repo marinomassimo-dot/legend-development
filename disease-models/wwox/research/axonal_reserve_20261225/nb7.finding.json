@@ -1,0 +1,30 @@
+{
+  "id": "axon-nb7",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 27,
+  "topics": [
+    "SARM1",
+    "NB-7",
+    "Base exchange"
+  ],
+  "related": [
+    "finding:axon-risk",
+    "finding:axon-probe",
+    "finding:axon-import"
+  ],
+  "context": "Preprint ED2b versus human induced neurons Fig. 4e–f.",
+  "endpoint": "ROS comparison and neurite injury at partial exposure.",
+  "finding": "NB-7 is a comparator with evidence of a direction reversal at subcritical exposure.",
+  "limits": "Different models and endpoints. ROS at one exposure cannot establish sustained protection or safety.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-preprint-42926506",
+    "sarm1-42156967"
+  ],
+  "show_limits": true,
+  "pmid": "42156967"
+}

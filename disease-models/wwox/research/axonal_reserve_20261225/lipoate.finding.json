@@ -1,0 +1,31 @@
+{
+  "id": "axon-lipoate",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 39,
+  "topics": [
+    "Lipoate",
+    "DLAT",
+    "DLST",
+    "PDH",
+    "mtFAS"
+  ],
+  "related": [
+    "finding:axon-lipoyl",
+    "finding:axon-downstream"
+  ],
+  "context": "mtFAS-deficient cells versus separate striatal organoid disorder.",
+  "endpoint": "Supplementation and enzyme-specific engagement.",
+  "finding": "More free lipoate failed to restore lipoylation or respiration in the deficient cells. A separate organoid response concerns a different defect.",
+  "limits": "No WOREE response established. Resolve DLAT and DLST separately before extrapolating.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "mtfas-42624371",
+    "organoid-40663606"
+  ],
+  "show_limits": true,
+  "pmid": "42624371"
+}

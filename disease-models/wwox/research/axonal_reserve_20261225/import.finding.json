@@ -1,0 +1,31 @@
+{
+  "id": "axon-import",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "resilience.md",
+  "source_blob": "d1b9fc77d674a2f2d5af6cbcd3e3145a2678af4c",
+  "line": 9,
+  "topics": [
+    "SLC25A51",
+    "SARM1",
+    "NAD+",
+    "Mitochondrial membrane potential"
+  ],
+  "related": [
+    "finding:axon-force",
+    "finding:axon-connection",
+    "finding:axon-function",
+    "finding:nadpath-coupling"
+  ],
+  "context": "Mouse cortical and sensory neuron models, preprint Fig. 2 and ED2.",
+  "endpoint": "Transport function versus abundance.",
+  "finding": "Carrier expression and an alternative transporter protected in the tested assays. K91A failed. Reducing the carrier increased vulnerability under stress.",
+  "limits": "Genetic comparisons. No pharmacological activation or primary WWOX transporter lesion demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sarm1-preprint-42926506"
+  ],
+  "show_limits": true,
+  "pmid": "42926506"
+}
