@@ -3,13 +3,18 @@ import csv
 from collections import defaultdict
 from pathlib import Path
 import statistics
-import sys
+
+import argparse
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('output_dir', type=Path, help='Directory for aggregate TSV files')
+args = parser.parse_args()
+args.output_dir.mkdir(exist_ok=True, parents=True)
 
 groups = defaultdict(dict)
 with Path(__file__).with_name('neural_counts.tsv').open() as f:
     for stage, lib, gene, left, locus, right in list(csv.reader(f, delimiter='\t'))[1:]:
         groups[stage,lib][gene] = 2*int(locus)/(int(left)+int(right))
-with (Path(sys.argv[1])/'flanks.tsv').open('w') as f:
+with (args.output_dir/'flanks.tsv').open('w') as f:
     t = csv.writer(f, delimiter='\t', lineterminator='\n')
     t.writerow('stage library wwox median_controls at_least_wwox total_controls'.split())
     for key, counts in groups.items():

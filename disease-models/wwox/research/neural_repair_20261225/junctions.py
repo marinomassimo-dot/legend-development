@@ -3,9 +3,15 @@ import csv
 import hashlib
 import json
 from pathlib import Path
-import sys
 
-ref = json.loads(Path(sys.argv[1]).read_text())
+import argparse
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('cyto', type=Path, help='UCSC sequence response JSON')
+parser.add_argument('output_dir', type=Path, help='Directory for aggregate TSV files')
+args = parser.parse_args()
+args.output_dir.mkdir(exist_ok=True, parents=True)
+
+ref = json.loads(args.cyto.read_text())
 origin = ref['start']
 dna = ref['dna'].upper()
 assert (ref['genome'], ref['chrom'], origin, ref['end']) == ('hg38', 'chr16', 78099653, 79212667)
@@ -21,7 +27,7 @@ def run(a, b):
         right += 1
     return left, right
 
-with (Path(sys.argv[2])/'junctions.tsv').open('w') as f:
+with (args.output_dir/'junctions.tsv').open('w') as f:
     tab = csv.writer(f, delimiter='\t', lineterminator='\n')
     tab.writerow('event start end left right ambiguous_bp motif shifts_ge shifts_total outcomes_ge outcomes_total'.split())
     for name, a, b in [('del177',78331189,78508393), ('del219',78291860,78511176),

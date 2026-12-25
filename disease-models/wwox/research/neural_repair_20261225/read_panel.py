@@ -1,8 +1,14 @@
 """Read published gene tables via LEGEND's frozen bulk and nuclear readers.
 Run at repository root with the inputs in the adjacent lipid study manifest.
 """
-import csv,importlib.util,sys
+import csv,importlib.util
 from pathlib import Path
+import argparse
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('output_dir', type=Path, help='Directory for aggregate TSV files')
+args = parser.parse_args()
+args.output_dir.mkdir(exist_ok=True, parents=True)
+
 import numpy as np
 here=Path(__file__).resolve().parent
 reader=here.parent/'drug_repurposing/redox_lipid_recovery_20261225/replay.py'
@@ -16,7 +22,7 @@ NAMPT NMRK1 NMNAT1 NMNAT2 NMNAT3 SARM1 CD38 SLC25A51 SIRT1 SIRT3 IDH2 SOD2 MPC1
 PCNA MCM2 MCM3 MCM4 MCM5 MCM6 MCM7 MKI67
 CS MDH2 SDHA TOMM20 VDAC1 SYN1 SNAP25 SYT1 MAP2 AIFM2""".split()
 r.GENES=panel
-out=Path(sys.argv[1]);out.mkdir(exist_ok=True,parents=True)
+out=args.output_dir
 inputs=r.check_inputs()
 write=r.write
 r.HERE=out
