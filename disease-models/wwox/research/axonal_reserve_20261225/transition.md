@@ -82,3 +82,7 @@ python3 -B "$ROOT/transition.py" cache/rhythm out
 ```
 
 [Human table](early.tsv) · [expression-matched background](early_reference.tsv) · [reference classes](cortical.tsv) · [matched comparisons](cortical_match.tsv) · [mouse contrasts](transition.tsv). The human analysis uses the same Salmon release as the other organoid checks. The mouse calculation fixes size factors for library omissions. Ratios within libraries cancel them. No pseudocounts. The mouse table excludes genes with zeros in a contrast and lists unadjusted allocation counts. P47T regions have five WT and five mutant libraries except cerebellum with four and three. The two injury series use all label allocations within time point. The reference browser checks the cached files against a manifest. None of the leave-one ranges are confidence intervals.
+
+### Source index
+
+The human bulk comparison uses [PMID 34268881](https://pubmed.ncbi.nlm.nih.gov/34268881/) and the developmental reference uses [PMID 31619793](https://pubmed.ncbi.nlm.nih.gov/31619793/). Mouse datasets correspond to P47T [PMID 36828035](https://pubmed.ncbi.nlm.nih.gov/36828035/), CA1 [PMID 38092829](https://pubmed.ncbi.nlm.nih.gov/38092829/) and kainate [PMID 42230582](https://pubmed.ncbi.nlm.nih.gov/42230582/). The circuit comparison uses [PMID 15716408](https://pubmed.ncbi.nlm.nih.gov/15716408/) and [PMID 14573544](https://pubmed.ncbi.nlm.nih.gov/14573544/). These are the same studies cited above.

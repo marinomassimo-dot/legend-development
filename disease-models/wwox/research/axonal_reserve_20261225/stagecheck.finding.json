@@ -1,0 +1,33 @@
+{
+  "id": "axon-stagecheck",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "challenge_state.md",
+  "source_blob": "e7f9f724a04c98a7e16032b2c34edf3355939b06",
+  "line": 20,
+  "topics": [
+    "SARM1",
+    "NPY",
+    "NMNAT2",
+    "NADK2",
+    "GABA"
+  ],
+  "related": [
+    "finding:axon-h9",
+    "finding:axon-state",
+    "finding:axon-energyref",
+    "finding:axon-prdm"
+  ],
+  "context": "Age comparison in two H9 organoid libraries per stage.",
+  "endpoint": "Do NPY and NMNAT2 move together with age?",
+  "finding": "NPY and NADK2 are detected more often at five months, NMNAT2 less often. A simple younger-state analogy misses the NMNAT2 direction in WWOX organoids.",
+  "limits": "Cross-sectional detection and bulk RNA abundance cannot be compared quantitatively.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "36202854"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "axon-h9",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "challenge_state.md",
+  "source_blob": "e7f9f724a04c98a7e16032b2c34edf3355939b06",
+  "line": 7,
+  "topics": [
+    "NPY",
+    "GABA",
+    "GAD1",
+    "GAD2"
+  ],
+  "related": [
+    "finding:axon-stagecheck",
+    "finding:axon-state",
+    "finding:axon-early"
+  ],
+  "context": "H9 organoids, two libraries each at one and five months.",
+  "endpoint": "NPY detection in GAD-enriched profiles.",
+  "finding": "4/1169 and 1/796 at one month versus 146/341 and 100/317 at five. The signal persists after matching markers and depth.",
+  "limits": "No WWOX perturbation. Sample and series files overlap. Age and technical effects may coincide.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "36202854"
+}

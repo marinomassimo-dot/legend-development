@@ -1,0 +1,29 @@
+{
+  "id": "axon-visual",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "challenge_state.md",
+  "source_blob": "e7f9f724a04c98a7e16032b2c34edf3355939b06",
+  "line": 30,
+  "topics": [
+    "SARM1",
+    "5-iodoisoquinoline",
+    "Axon"
+  ],
+  "related": [
+    "finding:axon-first",
+    "finding:axon-trains",
+    "finding:axon-probe"
+  ],
+  "context": "Mouse experimental autoimmune encephalomyelitis, abstract.",
+  "endpoint": "Evoked potential versus sensory input.",
+  "finding": "5-iodoisoquinoline was associated with higher visual evoked amplitude and retinal a-wave amplitude.",
+  "limits": "Retinal input and peripheral inflammation could contribute. No direct engagement or repeated inhibitory output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "visual-43109999"
+  ],
+  "show_limits": true,
+  "pmid": "43109999"
+}

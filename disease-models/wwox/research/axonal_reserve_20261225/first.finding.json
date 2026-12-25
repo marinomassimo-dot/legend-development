@@ -1,0 +1,32 @@
+{
+  "id": "axon-first",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "challenge_state.md",
+  "source_blob": "e7f9f724a04c98a7e16032b2c34edf3355939b06",
+  "line": 32,
+  "topics": [
+    "SARM1",
+    "Axon",
+    "GABA",
+    "5-iodoisoquinoline"
+  ],
+  "related": [
+    "finding:axon-trains",
+    "finding:axon-visual",
+    "finding:axon-choose",
+    "finding:axon-propagation"
+  ],
+  "context": "Probe choice under an established SARM1-dependent consumption defect.",
+  "endpoint": "What would establish better endurance?",
+  "finding": "Keep initial amplitude, absolute late output, late/first ratio and the next response. A weaker first response can raise a ratio, and a stronger input can raise an evoked potential.",
+  "limits": "A protected axon remains a separate endpoint. No functional WWOX rescue established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gars-40833344",
+    "visual-43109999"
+  ],
+  "show_limits": true,
+  "pmid": "40833344"
+}

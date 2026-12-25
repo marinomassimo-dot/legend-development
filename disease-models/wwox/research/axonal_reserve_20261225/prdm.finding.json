@@ -1,0 +1,31 @@
+{
+  "id": "axon-prdm",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "challenge_state.md",
+  "source_blob": "e7f9f724a04c98a7e16032b2c34edf3355939b06",
+  "line": 22,
+  "topics": [
+    "NPY",
+    "NMNAT2",
+    "PRDM16",
+    "GAD1",
+    "PAX6"
+  ],
+  "related": [
+    "finding:axon-early",
+    "finding:axon-stagecheck",
+    "finding:axon-reference"
+  ],
+  "context": "Day-32 WiBR3 organoids with another perturbation, three versus three.",
+  "endpoint": "Does a large NPY reduction require WWOX loss?",
+  "finding": "PRDM16 mutant/control NPY is 0.0112 with NMNAT2 near one and lower GAD1 and GAD2. This differs from the WWOX pattern.",
+  "limits": "Shared background, different stage, different perturbation. No independent WWOX replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse239855-prdm16-day32"
+  ],
+  "show_limits": true,
+  "pmid": "38595939"
+}
