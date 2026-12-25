@@ -1,0 +1,31 @@
+{
+  "id": "lipid-astro",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 31,
+  "topics": [
+    "Astrocytes",
+    "Slc7a11",
+    "Glutathione",
+    "Gclc"
+  ],
+  "related": [
+    "finding:astro-nac-joint",
+    "finding:redox4-exchange",
+    "compound:acetylcysteine",
+    "compound:sulforaphane"
+  ],
+  "context": "GSE158684, neuronal Wwox deletion, one hippocampal pool per genotype.",
+  "endpoint": "Joint depth and marker matching in astrocyte-enriched nuclei.",
+  "finding": "Slc7a11 and Gclc ratios of mean normalized counts are 0.395 and 2.756, or 0.327 and 1.489 with stricter selection. Excitatory-enriched Gss ratio 0.628, state matched 0.669.",
+  "limits": "Only 13 control Gclc UMI on strict common support. RNA cannot distinguish glial compensation, cysteine delivery or glutamate export. Untreated tissue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

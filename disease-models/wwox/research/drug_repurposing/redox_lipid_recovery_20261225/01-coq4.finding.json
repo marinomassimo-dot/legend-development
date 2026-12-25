@@ -1,0 +1,31 @@
+{
+  "id": "lipid-coq4",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 9,
+  "topics": [
+    "Coq4",
+    "Ubiquinol",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:redox4-coq4",
+    "finding:flavin-gpd2-quinone",
+    "compound:ubiquinol"
+  ],
+  "context": "GSE158681 P17 hippocampus. Control/loss libraries 2/3 Syn1 and 2/2 Nestin.",
+  "endpoint": "Coq4 transcript biotypes and denominator sensitivity.",
+  "finding": "Retained-intron models account for 90.0% of the Syn1 difference in arithmetic mean TPM. All-form, coding and centred coding geometric ratios are 0.201, 0.826 and 1.138. Nestin centred coding ratio 0.666.",
+  "limits": "The fraction applies only to these deposited estimates. Shared sequence and two controls limit inference. No proof of regulated splicing, CoQ shortage or response to ubiquinol.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "portfolio": "RP-079"
+}

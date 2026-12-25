@@ -1,0 +1,42 @@
+{
+  "id": "lipid-fad",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 37,
+  "topics": [
+    "FSP1",
+    "Flad1",
+    "Riboflavin",
+    "GPX4",
+    "GPD2"
+  ],
+  "related": [
+    "finding:lipid-aifm2",
+    "finding:lipid-human",
+    "finding:lipid-nuclei",
+    "finding:lipid-coq4",
+    "compound:riboflavin"
+  ],
+  "context": "Targeted cellular results outside WWOX and untreated WWOX RNA.",
+  "endpoint": "Disentangling FAD binding, membrane FSP1 activity and mitochondrial protection.",
+  "finding": "Protein stabilization and catalytic function can dissociate. Check initial flavin availability and active membrane FSP1 separately from GPX4 and mitochondrial electron transfer.",
+  "limits": "Biochemical premise transferred from other models. No evidence that FSP1 is limiting in WWOX neurons or that supplying riboflavin changes useful output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-null-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids",
+    "gse158684-syn1-p17-hippocampus",
+    "pmid41826699-riboflavin-fsp1",
+    "pmid41826758-fad-fsp1",
+    "pmid35749365-gpd2"
+  ],
+  "show_limits": true,
+  "pmid": "41826699",
+  "portfolio": "RP-079"
+}

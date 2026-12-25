@@ -1,0 +1,29 @@
+{
+  "id": "lipid-acsl4",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 33,
+  "topics": [
+    "Acsl4",
+    "Oxidative stress",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:lipid-nuclei"
+  ],
+  "context": "WWOX nuclear reanalysis and a separate Acsl4 neural deletion model.",
+  "endpoint": "Parent lipid abundance as a competing explanation for a smaller peroxide signal.",
+  "finding": "Acsl4 ratios are 0.547 to 0.572 in excitatory-enriched nuclear comparisons, versus 1.144 for cortical coding RNA. Interpret oxidized lipids alongside parent species and synaptic function.",
+  "limits": "No neuronal lipidome or isoform-specific protein measured here. Consequences of Acsl4 deletion in another model cannot establish the WWOX mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "pmid42094061-acsl4-mouse"
+  ],
+  "show_limits": true,
+  "pmid": "42094061"
+}

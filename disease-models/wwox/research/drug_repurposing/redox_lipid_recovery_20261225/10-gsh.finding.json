@@ -1,0 +1,33 @@
+{
+  "id": "lipid-gsh",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 41,
+  "topics": [
+    "Glutathione",
+    "Glutamate clearance",
+    "Slc7a11",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:lipid-astro",
+    "finding:astro-nac-contrast",
+    "compound:acetylcysteine",
+    "compound:sulforaphane"
+  ],
+  "context": "Replacement study in rats and untreated WWOX RNA. Proposed neural comparison.",
+  "endpoint": "Incremental glutathione recovery with preserved glutamate handling.",
+  "finding": "Compare NAC and sulforaphane, both singles and vehicle for newly made GSH, extracellular glutamate and sustained inhibition. The rat biochemical result motivates checking both supply and inducible capacity.",
+  "limits": "One replacement paper, not two studies. Repeated library pairs are dependent. Neither a GSH rise nor less firing establishes useful WWOX recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids",
+    "pmid31145451-rat-acquired-epilepsy"
+  ],
+  "show_limits": true,
+  "pmid": "31145451"
+}

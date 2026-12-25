@@ -1,0 +1,33 @@
+{
+  "id": "lipid-reserve",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "8871bdd34b9f3a9ac5b25cc126c2a690006d651f",
+  "line": 43,
+  "topics": [
+    "Creatine",
+    "Phosphocreatine",
+    "Pyruvate",
+    "ATP recovery"
+  ],
+  "related": [
+    "finding:flavin-creatine-reserve",
+    "finding:flavin-fuel-class",
+    "compound:creatine",
+    "compound:sodium_pyruvate"
+  ],
+  "context": "Untreated WWOX organoids and an external high-potassium slice comparison.",
+  "endpoint": "Starting PCr, fractional refill at matched depletion and subsequent transmission.",
+  "finding": "Distinguish a larger initial pool from accelerated refill. Compare creatine and pyruvate against singles at fixed glucose only if both limitations have support.",
+  "limits": "GAMT ratio 0.759 becomes 1.007 relative to neuronal markers. Intact external slices showed similar PCr recovery with three fuels. No matched WWOX recovery measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "pmid12701813-rat-brain-slices"
+  ],
+  "show_limits": true,
+  "pmid": "12701813",
+  "portfolio": "RP-077"
+}
