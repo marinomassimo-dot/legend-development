@@ -1,0 +1,13 @@
+stage	gene	raw	median_centred	marker_centred	marker_min	marker_max
+progenitors	AIFM2	unresolved	NA	NA	NA	NA
+progenitors	FLAD1	2.93019	2.54855	3.342	1.34725	5.94223
+progenitors	GPD2	unresolved	NA	NA	NA	NA
+progenitors	GPX4	1.06577	0.92696	1.21555	0.49002	2.16131
+progenitors	COQ4	1.73853	1.51209	1.98286	0.79934	3.52561
+progenitors	ACSL4	2.43006	2.11356	2.77158	1.1173	4.928
+neurons	AIFM2	unresolved	NA	NA	NA	NA
+neurons	FLAD1	0.80253	2.24647	3.01724	2.12957	4.21622
+neurons	GPD2	unresolved	NA	NA	NA	NA
+neurons	GPX4	0.26225	0.7341	0.98597	0.6959	1.37777
+neurons	COQ4	0.3025	0.84679	1.13732	0.80272	1.58926
+neurons	ACSL4	0.3402	0.95231	1.27905	0.90275	1.78731

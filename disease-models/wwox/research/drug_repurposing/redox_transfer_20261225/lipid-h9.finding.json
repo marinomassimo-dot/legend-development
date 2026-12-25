@@ -1,0 +1,30 @@
+{
+  "id": "lipid-h9",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0ed38020896a58d136297ebc964ee65ee48bfcc7",
+  "line": 17,
+  "topics": [
+    "FLAD1",
+    "Riboflavin",
+    "GPX4",
+    "FSP1"
+  ],
+  "related": [
+    "finding:lipid-human",
+    "finding:lipid-aifm2"
+  ],
+  "context": "GSE126075, human H9-derived neurons with WWOX silencing.",
+  "endpoint": "CAGE neuronal RNA sensitivity to the denominator.",
+  "finding": "FLAD1 ratio 0.803 raw, 2.246 median-centred and 3.017 marker-centred. GPX4 0.262, 0.734 and 0.986.",
+  "limits": "One column per state. AIFM2 and GPD2 unresolved in the merged table. No protein or flux measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse126075-hnpc-shwwox-cage"
+  ],
+  "show_limits": true,
+  "pmid": "31543760",
+  "portfolio": "RP-079"
+}

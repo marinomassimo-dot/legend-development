@@ -1,0 +1,31 @@
+{
+  "id": "lipid-region",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "0ed38020896a58d136297ebc964ee65ee48bfcc7",
+  "line": 9,
+  "topics": [
+    "FSP1",
+    "Aifm2",
+    "P47T",
+    "GPX4",
+    "GPD2"
+  ],
+  "related": [
+    "finding:lipid-aifm2",
+    "finding:flavin-use-region"
+  ],
+  "context": "GSE215425, adult P47T mice, 37 bulk libraries, four regions.",
+  "endpoint": "Aifm2 regional gene counts with equal weighting of M/F title strata.",
+  "finding": "P47T/WT 0.830 parietal and 0.861 prefrontal, each below one on every omission. Hippocampus 0.884 spans one on omission. Cerebellum 1.102 has opposite M/F directions.",
+  "limits": "Repeated tags and limited strata. Gene counts cannot establish a coding effect, specific cell type, FAD shortage or FSP1 activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "pmid": "36828035",
+  "portfolio": "RP-079"
+}
