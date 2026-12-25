@@ -1,0 +1,33 @@
+{
+  "id": "coq-donor-local",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 25,
+  "topics": [
+    "ALDH7A1",
+    "FSP1",
+    "NADH"
+  ],
+  "related": [
+    "finding:lipid-aifm2",
+    "finding:lipid-nuclei"
+  ],
+  "context": "P17 Syn1 hippocampus and cortex with comparison genotypes and one nuclear pool per arm.",
+  "endpoint": "Aldh7a1 RNA relative to controls.",
+  "finding": "Coding ratios 0.446 and 0.524 in Syn1 hippocampus and cortex. Matched excitatory hippocampal nuclei 0.869, strict subset 0.968.",
+  "limits": "Aifm2 nuclear counts are sparse. A deficit in both proteins within one neuron remains unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "33914858"
+}

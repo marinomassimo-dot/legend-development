@@ -1,0 +1,30 @@
+{
+  "id": "coq-vascular",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 35,
+  "topics": [
+    "CYB5R1",
+    "CoQ",
+    "Vascular contribution"
+  ],
+  "related": [
+    "finding:coq-regional",
+    "finding:coq-prefix"
+  ],
+  "context": "Syn1 hippocampal bulk and a separate vascular-marker screen in the same study.",
+  "endpoint": "Coding versus total RNA and nuclear detection.",
+  "finding": "Cyb5r1 4.870 coding versus 1.580 total after centring. Vascular-enriched nuclei yielded zero and one UMI in 54 and 78 nuclei.",
+  "limits": "The cellular origin and the sign of a functional effect remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "33914858"
+}

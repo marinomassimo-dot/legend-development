@@ -1,0 +1,33 @@
+{
+  "id": "coq-gsh-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 59,
+  "topics": [
+    "Glutathione",
+    "FSP1",
+    "GPX4",
+    "SLC7A11"
+  ],
+  "related": [
+    "finding:coq-gsh",
+    "finding:coq-nadk",
+    "finding:lipid-gsh",
+    "compound:acetylcysteine",
+    "compound:sulforaphane"
+  ],
+  "context": "Conditional comparison only if the GSH deficit precedes delayed membrane recovery.",
+  "endpoint": "GSH synthesis and recycling versus FSP1-dependent CoQ regeneration.",
+  "finding": "Test NAC and sulforaphane separately and together. A gain surviving FSP1 loss redirects attribution to independent routes.",
+  "limits": "Keep GPX4, extracellular glutamate, actual spikes and pathological activity visible. No combination benefit established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pmid42838049-gsh-fsp1",
+    "pmid31145451-rat-acquired-epilepsy"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079"
+}

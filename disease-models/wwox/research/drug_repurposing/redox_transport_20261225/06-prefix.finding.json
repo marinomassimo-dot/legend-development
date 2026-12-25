@@ -1,0 +1,32 @@
+{
+  "id": "coq-prefix",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 33,
+  "topics": [
+    "CYB5R3",
+    "NADH",
+    "CoQ"
+  ],
+  "related": [
+    "finding:coq-regional",
+    "finding:coq-human"
+  ],
+  "context": "Mouse release 92 cDNA and P17 tissue TPM.",
+  "endpoint": "CYB5R3 transcript support for a canonical protein prefix.",
+  "finding": "The prefix-positive transcript rises in Syn1 hippocampus but accounts for only 4.8% of the mean TPM increase, compared with 35.7% in cortex.",
+  "limits": "Sequence compatibility cannot assign translation start, protein localization or compensatory electron flow.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "33914858"
+}

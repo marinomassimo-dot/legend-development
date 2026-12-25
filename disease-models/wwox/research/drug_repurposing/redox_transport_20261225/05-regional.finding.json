@@ -1,0 +1,32 @@
+{
+  "id": "coq-regional",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 31,
+  "topics": [
+    "SIRT3",
+    "P47T",
+    "CYB5R1",
+    "CYB5R3",
+    "ALDH7A1"
+  ],
+  "related": [
+    "finding:coq-matrix",
+    "finding:lipid-region",
+    "finding:coq-human"
+  ],
+  "context": "GSE215425 adult mouse Wwox P47T, 37 regional libraries.",
+  "endpoint": "M/F-balanced gene ratios in four regions.",
+  "finding": "Hippocampal Sirt3 0.866 versus cerebellar 1.362. Cyb5r1 and Cyb5r3 higher in all four regions. Parietal Cyb5r1 2.458.",
+  "limits": "Post hoc sampling with repeated labels. Region, age and allele differ from deletion data.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "36828035"
+}

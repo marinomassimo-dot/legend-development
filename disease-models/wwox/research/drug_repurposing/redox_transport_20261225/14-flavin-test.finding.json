@@ -1,0 +1,36 @@
+{
+  "id": "coq-flavin-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 55,
+  "topics": [
+    "FSP1",
+    "Riboflavin",
+    "Ubiquinol",
+    "FAD"
+  ],
+  "related": [
+    "finding:lipid-recycling",
+    "finding:coq-surface",
+    "finding:coq-sign",
+    "finding:coq-gsh",
+    "compound:riboflavin",
+    "compound:ubiquinol",
+    "compound:creatine"
+  ],
+  "context": "Proposed neural comparison with demonstrably low FAD loading or FSP1 stability.",
+  "endpoint": "Membrane CoQ recovery and second output at matched work.",
+  "finding": "Compare B2 and ubiquinol against both singles and vehicle. A B2 effect surviving FSP1 loss redirects attribution.",
+  "limits": "A larger input pool cannot establish faster recycling. Creatine requires a residual PCr deficit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pmid41826758-fad-fsp1",
+    "pmid42838049-gsh-fsp1"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-079",
+  "pmid": "41826758"
+}

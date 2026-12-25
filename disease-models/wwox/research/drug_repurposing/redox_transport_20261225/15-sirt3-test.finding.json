@@ -1,0 +1,35 @@
+{
+  "id": "coq-sirt3-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "README.md",
+  "source_blob": "fb7e63746e0e5ea96e272b3731362d8d0c53de57",
+  "line": 57,
+  "topics": [
+    "SIRT3",
+    "NMN",
+    "IDH2",
+    "NADPH",
+    "FSP1",
+    "NADH"
+  ],
+  "related": [
+    "finding:coq-compartment",
+    "finding:coq-surface",
+    "finding:coq-recruitment",
+    "finding:lipid-reserve"
+  ],
+  "context": "Proposed comparison under matched workload and glucose, informed by separate non-WWOX neural systems.",
+  "endpoint": "SIRT3 and FSP1 dependence of membrane CoQ recovery after NAD repletion.",
+  "finding": "Check NMN engagement in the matrix, then IDH2, donor pools and local CoQ recovery. An output benefit surviving FSP1 loss suggests a parallel pathway.",
+  "limits": "NMN has multiple actions. Joint dependence cannot by itself identify a transferable intermediate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pmid31837320-nmn",
+    "pmid37988067-synapses"
+  ],
+  "show_limits": true,
+  "portfolio": "RP-077",
+  "pmid": "31837320"
+}
