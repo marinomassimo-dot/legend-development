@@ -14,7 +14,7 @@ Restricting to the seven title suffixes shared across regions gave Aifm2 ratios 
 
 ## Human reference check
 
-In [GSE126075](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126075) ([PMID 31543760](https://pubmed.ncbi.nlm.nih.gov/31543760/)), the merged H9-derived CAGE table has one column per state. Neuronal FLAD1 knockdown/control RNA was 0.803 raw, 2.246 against the median gene ratio and 3.017 against four neuronal markers. GPX4 changed from 0.262 to 0.734 and 0.986, respectively. AIFM2 and GPD2 lack exact symbol rows. Low expression, filtering and annotation remain possible. No replicate variance, protein activity or evidence for a neuronal human FSP1 deficit follows.
+In [GSE126075](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126075) ([PMID 31543760](https://pubmed.ncbi.nlm.nih.gov/31543760/)), the merged H9-derived CAGE table has one column per state. After WWOX silencing the neuronal FLAD1 RNA ratio was 0.803 raw, 2.246 against the median gene ratio and 3.017 against four neuronal markers. GPX4 changed from 0.262 to 0.734 and 0.986, respectively. AIFM2 and GPD2 lack exact symbol rows. Low expression, filtering and annotation remain possible. No replicate variance, protein activity or evidence for a neuronal human FSP1 deficit follows.
 
 ## Decision and replay
 
