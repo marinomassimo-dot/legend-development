@@ -1,0 +1,31 @@
+{
+  "id": "axon-pvbackground",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 40,
+  "topics": [
+    "WWOX",
+    "NPY",
+    "PVALB",
+    "Cortex"
+  ],
+  "related": [
+    "finding:axon-pvclass",
+    "finding:axon-withinpv",
+    "finding:axon-contrastpv",
+    "finding:axon-recruitment"
+  ],
+  "context": "Same-screen comparison with matched perturbation coverage.",
+  "endpoint": "Specificity of lower Npy among PV-labelled cortical nuclei.",
+  "finding": "133 of 1098 other targets have an equally or more reduced Npy signal against both controls. The Wwox arm has just 25 detections.",
+  "limits": "Post hoc background, shared controls. A lower mean is not specific to Wwox.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

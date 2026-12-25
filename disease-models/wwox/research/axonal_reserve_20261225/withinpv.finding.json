@@ -1,0 +1,33 @@
+{
+  "id": "axon-withinpv",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 36,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "SARM1",
+    "SLC25A51",
+    "KCNC1",
+    "KCNC2"
+  ],
+  "related": [
+    "finding:axon-pvclass",
+    "finding:axon-pvbackground",
+    "finding:axon-pvdeletion",
+    "finding:axon-propagation"
+  ],
+  "context": "Matched isocortical PV group, weight 95.",
+  "endpoint": "Expression conditional on recovery and annotation.",
+  "finding": "Pvalb ratios 1.011 and 1.014 despite Wwox 0.756 and 0.749. Sarm1 and Slc25a51 both cross unity against non-targeting controls on litter omission.",
+  "limits": "Selection may mask a marker change. No enzymatic or electrical evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

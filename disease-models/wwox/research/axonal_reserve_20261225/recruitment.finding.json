@@ -1,0 +1,30 @@
+{
+  "id": "axon-recruitment",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 44,
+  "topics": [
+    "NPY",
+    "PVALB",
+    "Glutamate",
+    "GABA"
+  ],
+  "related": [
+    "finding:axon-pvbackground",
+    "finding:axon-assignment",
+    "finding:axon-propagation"
+  ],
+  "context": "Distinct juvenile and kindled mouse cohorts, Figs. 3C and 5B.",
+  "endpoint": "Excitatory input to PV versus output from PV.",
+  "finding": "NPY reduced spontaneous excitatory input frequency onto PV cells. Paired inhibitory responses in another cohort showed no clear improvement.",
+  "limits": "Different cohorts and readouts. No NPY long-train benefit established in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "dentate-29375319"
+  ],
+  "show_limits": true,
+  "pmid": "29375319"
+}

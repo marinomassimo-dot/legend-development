@@ -1,0 +1,35 @@
+{
+  "id": "axon-propagation",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "partial_fulltext_read",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 46,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "SARM1",
+    "GABA",
+    "Axon"
+  ],
+  "related": [
+    "finding:axon-dissociation",
+    "finding:axon-current",
+    "finding:axon-choose",
+    "finding:axon-chloride",
+    "finding:axon-recruitment"
+  ],
+  "context": "Test prompted by an independent genetic epilepsy model, Figs. 3 and 7.",
+  "endpoint": "Could protected axons still lose inhibitory function?",
+  "finding": "Distinguish spikes initiated, spikes arriving, charge per successful arrival and charge per command. Preserved structure with more late failures would weaken a function-preserving claim.",
+  "limits": "Neither propagation failure nor a SARM1 rescue has been demonstrated here in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "scn1a-35354025",
+    "cortex-34634460",
+    "glia-42925132"
+  ],
+  "show_limits": true,
+  "pmid": "35354025"
+}

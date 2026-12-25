@@ -1,0 +1,30 @@
+{
+  "id": "axon-assignment",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 30,
+  "topics": [
+    "WWOX",
+    "NPY",
+    "GABA",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:axon-contrastpv",
+    "finding:axon-stain",
+    "finding:axon-recruitment"
+  ],
+  "context": "P17 pooled nuclear profiles.",
+  "endpoint": "Can the tissue Npy increase be assigned to a class?",
+  "finding": "Most raw Npy counts remain outside broad excitatory and inhibitory groups. Inhibitory estimates change direction with stricter selection.",
+  "limits": "One pool per genotype. Few counts and possible ambient RNA.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

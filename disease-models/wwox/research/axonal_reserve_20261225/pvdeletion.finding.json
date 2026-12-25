@@ -1,0 +1,31 @@
+{
+  "id": "axon-pvdeletion",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 9,
+  "topics": [
+    "SARM1",
+    "PVALB",
+    "Interneuron",
+    "Neurodevelopment"
+  ],
+  "related": [
+    "finding:axon-catalysis",
+    "finding:axon-homeostasis",
+    "finding:axon-stain",
+    "finding:axon-pvclass"
+  ],
+  "context": "PV-lineage Sarm1 deletion in male mice, Fig. 4B and S5.",
+  "endpoint": "PV-positive cell density by age.",
+  "finding": "No reported count difference at P14 or P21. Cortical PV-positive profiles were approximately 180 versus 80 per square millimetre at two months.",
+  "limits": "Visual estimates. No independent permanent lineage count or direct test of inhibitory delivery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "pv-loss-35869039"
+  ],
+  "show_limits": true,
+  "pmid": "35869039"
+}

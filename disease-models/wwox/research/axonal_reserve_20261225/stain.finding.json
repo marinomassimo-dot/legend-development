@@ -1,0 +1,31 @@
+{
+  "id": "axon-stain",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 15,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "NPY",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:axon-pvdeletion",
+    "finding:axon-contrastpv",
+    "finding:axon-pvclass",
+    "finding:axon-current"
+  ],
+  "context": "Two-week-old Wwox global knockout mice, Figs. 1 and 2.",
+  "endpoint": "Region-specific marker-positive counts.",
+  "finding": "PV-positive counts were 44% lower across hippocampus. NPY-positive counts were 30% lower in dentate gyrus.",
+  "limits": "Staining does not establish peptide release, permanent cell loss or a SARM1 mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "histology-30290271"
+  ],
+  "show_limits": true,
+  "pmid": "30290271"
+}

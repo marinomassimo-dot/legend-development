@@ -1,0 +1,33 @@
+{
+  "id": "axon-catalysis",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 11,
+  "topics": [
+    "SARM1",
+    "PVALB",
+    "NADase",
+    "GABA"
+  ],
+  "related": [
+    "finding:axon-pvdeletion",
+    "finding:axon-homeostasis",
+    "finding:axon-probe",
+    "finding:axon-delay"
+  ],
+  "context": "Invertebrate GABA axon injury compared with a distinct mouse PV deletion.",
+  "endpoint": "When would a deletion predict a drug effect?",
+  "finding": "A regeneration phenotype depends on the presence of TIR-1 protein despite catalytic inactivation. Compare catalytic inactivation with deletion and a reversible probe in mammalian PV cells.",
+  "limits": "No evidence that the mouse PV phenotype is due to the same mechanism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "tir-37083456",
+    "pv-loss-35869039",
+    "sarm1-42913314"
+  ],
+  "show_limits": true,
+  "pmid": "37083456"
+}

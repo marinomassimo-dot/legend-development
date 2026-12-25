@@ -1,0 +1,31 @@
+{
+  "id": "axon-pvclass",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 34,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GABA",
+    "Cortex"
+  ],
+  "related": [
+    "finding:axon-withinpv",
+    "finding:axon-stain",
+    "finding:axon-mosaic",
+    "finding:axon-pvbackground"
+  ],
+  "context": "Postnatal public mosaic, matched isocortical GABA nuclei.",
+  "endpoint": "PV label fraction on shared support.",
+  "finding": "49.25% under Wwox guides versus 54.92% and 54.30% in controls, weight 199 from 56 mice.",
+  "limits": "Labels depend on expression and sampling. No cell census or congenital knockout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

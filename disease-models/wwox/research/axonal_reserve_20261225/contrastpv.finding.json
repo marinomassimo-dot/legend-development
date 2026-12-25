@@ -1,0 +1,34 @@
+{
+  "id": "axon-contrastpv",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "NPY",
+    "PVALB",
+    "NPY2R",
+    "Hippocampus",
+    "Cortex"
+  ],
+  "related": [
+    "finding:axon-stain",
+    "finding:axon-assignment",
+    "finding:axon-pvclass",
+    "finding:axon-recruitment"
+  ],
+  "context": "P17 protein-coding tissue RNA, one study family.",
+  "endpoint": "Marker and receptor direction across regions.",
+  "finding": "Syn hippocampus shows Npy 7.80 and Pvalb 0.39 relative to controls. Syn Npy2r is 0.76 in hippocampus and 1.93 in cortex.",
+  "limits": "Only two Syn hippocampal controls. Cell composition and injury responses remain plausible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

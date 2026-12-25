@@ -1,0 +1,32 @@
+{
+  "id": "axon-dissociation",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "inhibition.md",
+  "source_blob": "ec9612ba6bd4f27dc26c014231c680b871ce6e0a",
+  "line": 7,
+  "topics": [
+    "SARM1",
+    "Lactate",
+    "LDHA",
+    "LDHB",
+    "Axon"
+  ],
+  "related": [
+    "finding:axon-function",
+    "finding:axon-probe",
+    "finding:axon-choose",
+    "finding:axon-propagation"
+  ],
+  "context": "Schwann cell LDHA/B loss in mice, six months, Fig. 7 and S10F.",
+  "endpoint": "Axon integrity versus compound muscle action potential.",
+  "finding": "Additional Sarm1 deletion reduced degenerating sciatic axon density from about 670 to 240 per square millimetre while evoked amplitude fell from about 2.9 to 2.2 mV.",
+  "limits": "Visual estimates across panels. Composite peripheral response. Genetic double insult, no cortical drug experiment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "glia-42925132"
+  ],
+  "show_limits": true,
+  "pmid": "42925132"
+}
