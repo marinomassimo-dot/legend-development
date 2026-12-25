@@ -1,0 +1,30 @@
+{
+  "id": "repair-xrcc1",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 50,
+  "topics": [
+    "DNA repair",
+    "PARP1",
+    "XRCC1",
+    "NAD+"
+  ],
+  "related": [
+    "finding:repair-par",
+    "finding:repair-mecp2",
+    "finding:repair-choice"
+  ],
+  "context": "External Xrcc1 neural knockout mice, Figs. 1–2 and 4.",
+  "endpoint": "Forebrain NAD and Parp1 genetic dependence.",
+  "finding": "NAD fell about half. Removing one or both Parp1 alleles led to median survival of 79 or 23 weeks. Ku70 loss lacked the same elevated ADP-ribose signal.",
+  "limits": "Distinct lesion model. Genetic and pharmacological effects differ. WWOX transfer open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "xrcc1-33932076"
+  ],
+  "show_limits": true,
+  "pmid": "33932076"
+}

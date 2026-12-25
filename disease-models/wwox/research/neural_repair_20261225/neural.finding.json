@@ -1,0 +1,30 @@
+{
+  "id": "repair-neural",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 26,
+  "topics": [
+    "FRA16D",
+    "WOREE",
+    "Neural progenitors",
+    "sBLISS"
+  ],
+  "related": [
+    "finding:fra16d-mus81",
+    "finding:repair-joins",
+    "finding:repair-foci"
+  ],
+  "context": "Human AF22 differentiation without WWOX perturbation.",
+  "endpoint": "Locus UMI total divided by mean equal-length flanks.",
+  "finding": "6/24 and 5/24 matched genes reach WWOX in early cultures. Later 26/34 and 25/34 in progenitors and 25/38 and 22/38 in neurons reach it.",
+  "limits": "One lineage. Flanks differ in transcription. No proof of a neural junction hotspot.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "af22-sbliss-18530531"
+  ],
+  "show_limits": true,
+  "pmid": "35821502"
+}

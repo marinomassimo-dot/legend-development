@@ -1,0 +1,34 @@
+{
+  "id": "repair-pnkp",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 38,
+  "topics": [
+    "WOREE",
+    "PNKP",
+    "DNA repair",
+    "XRCC1"
+  ],
+  "related": [
+    "finding:repair-checkpoint",
+    "finding:repair-transfer"
+  ],
+  "context": "Bulk and nuclear WWOX RNA.",
+  "endpoint": "Sensitivity to transcript biotype and cell context.",
+  "finding": "P17 cortical Pnkp changes from 0.620 coding to 1.285 across transcripts. Mean nonsense-mediated decay annotation rises from 1.61 to 9.44 TPM. Excitatory hippocampal nuclei give 1.234.",
+  "limits": "Transcript annotation cannot establish degradation, protein level or end processing. One nuclear pool per arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus",
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

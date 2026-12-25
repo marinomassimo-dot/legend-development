@@ -1,0 +1,4 @@
+event	start	end	left	right	ambiguous_bp	motif	shifts_ge	shifts_total	outcomes_ge	outcomes_total
+del177	78331189	78508393	0	4	4	ATTC	2473	131312	453	97600
+del219	78291860	78511176	0	0	0	-	173424	173424	128875	128875
+intronic13_context	78337741	78351001	0	0	0	-	NA	NA	NA	NA

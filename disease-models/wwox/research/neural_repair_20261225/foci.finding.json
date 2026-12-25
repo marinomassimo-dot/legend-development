@@ -1,0 +1,31 @@
+{
+  "id": "repair-foci",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 32,
+  "topics": [
+    "WWOX",
+    "WOREE",
+    "DNA repair",
+    "Radial glia"
+  ],
+  "related": [
+    "finding:repair-neural",
+    "finding:repair-survival",
+    "finding:repair-checkpoint",
+    "finding:repair-par"
+  ],
+  "context": "Week-six human organoids, Fig. 3E–F.",
+  "endpoint": "Ventricular foci per nucleus, WT, KO and WWOX restoration.",
+  "finding": "γH2AX 0.78, 1.50, 0.58. 53BP1 0.62, 1.20, 0.56. Both signals rise with WWOX loss.",
+  "limits": "Three, three and one batches respectively. Signaling does not establish break formation or disappearance rates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "steinberg-organoids-34268881"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

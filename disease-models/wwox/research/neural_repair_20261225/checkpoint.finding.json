@@ -1,0 +1,34 @@
+{
+  "id": "repair-checkpoint",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 36,
+  "topics": [
+    "WOREE",
+    "DNA repair",
+    "ATR",
+    "TOPBP1",
+    "ETAA1"
+  ],
+  "related": [
+    "finding:repair-foci",
+    "finding:repair-pnkp",
+    "finding:fra16d-mus81"
+  ],
+  "context": "Week-15 organoids and P17 mouse bulk RNA.",
+  "endpoint": "Activator transcripts relative to ATR.",
+  "finding": "TOPBP1/ATR 0.621 and ETAA1/ATR 0.735 of control in organoids. Mouse cortex coding TOPBP1/ATR is about 1.42. Test developmental specificity.",
+  "limits": "One human background. Transcript scope matters. No ATR kinase or fork measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

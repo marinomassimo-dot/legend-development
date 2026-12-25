@@ -1,0 +1,29 @@
+{
+  "id": "repair-synapse",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 53,
+  "topics": [
+    "SIRT3",
+    "Pyruvate",
+    "ATP recovery"
+  ],
+  "related": [
+    "finding:repair-matrix",
+    "finding:repair-choice",
+    "finding:lipid-reserve"
+  ],
+  "context": "External neurons, Fig. 4F–I.",
+  "endpoint": "Vesicle reporter retrieval block on lactate plus pyruvate.",
+  "finding": "Control 0.14, Sirt3 knockdown 0.40 and rescue 0.19. Knockdown with glucose gave 0.18.",
+  "limits": "Includes reacidification. No WWOX genotype or direct readout of inhibitory output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "sirt3-synapse-37988067"
+  ],
+  "show_limits": true,
+  "pmid": "37988067"
+}

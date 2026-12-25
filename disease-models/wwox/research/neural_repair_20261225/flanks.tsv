@@ -1,0 +1,7 @@
+stage	library	wwox	median_controls	at_least_wwox	total_controls
+NES	1	1.13071	1.0929	6	24
+NES	2	1.15264	1.09625	5	24
+NPC	1	0.98274	1.0354	26	34
+NPC	2	1.00621	1.05929	25	34
+NEU	1	1.00817	1.03201	25	38
+NEU	2	1.03112	1.03912	22	38

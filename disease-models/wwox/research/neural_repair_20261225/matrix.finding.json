@@ -1,0 +1,31 @@
+{
+  "id": "repair-matrix",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 52,
+  "topics": [
+    "PARP1",
+    "NAD+",
+    "SIRT3",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:repair-transfer",
+    "finding:repair-choice",
+    "finding:repair-synapse",
+    "finding:coq-sirt3-test"
+  ],
+  "context": "External mouse cortical neurons, Figs. 1–3 and 5.",
+  "endpoint": "Cellular versus mitochondrial NAD during excitotoxic stress.",
+  "finding": "Cellular NAD loss spared mitochondrial NAD. In a separate NADase contrast Sirt3 protein increased by 68%. Whole-cell depletion is insufficient for a SIRT3 substrate claim.",
+  "limits": "Different injury. Measure mitochondrial NAD and substrate deacetylation in WWOX neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "nad-nmda-21390294"
+  ],
+  "show_limits": true,
+  "pmid": "21390294"
+}

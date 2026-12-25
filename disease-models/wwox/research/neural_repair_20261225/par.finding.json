@@ -1,0 +1,34 @@
+{
+  "id": "repair-par",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 44,
+  "topics": [
+    "WOREE",
+    "DNA repair",
+    "PARP1",
+    "PARG",
+    "XRCC1",
+    "NAD+"
+  ],
+  "related": [
+    "finding:repair-foci",
+    "finding:repair-transfer",
+    "finding:repair-xrcc1",
+    "finding:repair-mecp2",
+    "finding:repair-choice"
+  ],
+  "context": "WWOX-deficient human cerebral organoids, four KO versus two control libraries.",
+  "endpoint": "PARP1 relative to PARG and XRCC1 RNA.",
+  "finding": "Ratios are 1.535 and 1.573 of control. Separate PAR formation from removal and measure residual breaks before deciding a direction.",
+  "limits": "Shared numerator and tissue. One background, unknown composition and catalytic activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

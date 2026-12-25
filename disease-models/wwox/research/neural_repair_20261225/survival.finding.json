@@ -1,0 +1,29 @@
+{
+  "id": "repair-survival",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 34,
+  "topics": [
+    "WOREE",
+    "DNA repair",
+    "Radial glia",
+    "Cell cycle"
+  ],
+  "related": [
+    "finding:repair-foci",
+    "finding:repair-checkpoint"
+  ],
+  "context": "Week-ten human organoids, EV2D–H.",
+  "endpoint": "Proliferation, apoptosis and damaged proliferating cells.",
+  "finding": "Ki67 positivity among SOX2-positive cells falls while the double-positive damage and cycling readout per SOX2 increases. Retention of damaged cells remains possible.",
+  "limits": "Separate stains. Compare physical lesions over time with phase, initial burden, continuing injury and cell loss accounted for.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "steinberg-organoids-34268881"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

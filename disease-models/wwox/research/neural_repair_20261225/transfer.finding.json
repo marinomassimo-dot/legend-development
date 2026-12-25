@@ -1,0 +1,33 @@
+{
+  "id": "repair-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 46,
+  "topics": [
+    "WOREE",
+    "PARP1",
+    "PARG",
+    "NMNAT2",
+    "SIRT3"
+  ],
+  "related": [
+    "finding:repair-par",
+    "finding:repair-pnkp",
+    "finding:repair-matrix"
+  ],
+  "context": "P17 Syn hippocampus, exploratory RNA.",
+  "endpoint": "Coding bulk and matched excitatory nuclear signals.",
+  "finding": "Bulk coding Parp1 is 0.647 of control. Matched nuclei give Parp1 0.955, Parg 1.024, Xrcc1 1.022, Nmnat2 0.746 and Sirt3 0.780.",
+  "limits": "Same study family. One nuclear pool per arm. No NAD pool, cell autonomy or repair kinetics.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

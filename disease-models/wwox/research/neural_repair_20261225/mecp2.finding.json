@@ -1,0 +1,30 @@
+{
+  "id": "repair-mecp2",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 51,
+  "topics": [
+    "DNA repair",
+    "PARP1",
+    "MECP2",
+    "NAD+"
+  ],
+  "related": [
+    "finding:repair-xrcc1",
+    "finding:repair-par",
+    "finding:repair-choice"
+  ],
+  "context": "External human MECP2-deficient neurons, Figs. 5–6.",
+  "endpoint": "PARP activity and damage after NAD exposure.",
+  "finding": "PARP activity was reduced. Olaparib blocked the improvement in damage markers and senescence associated with NAD.",
+  "limits": "Distinct disease and small well-level comparisons. No selective inference about PARP1 or WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "mecp2-41005313"
+  ],
+  "show_limits": true,
+  "pmid": "41005313"
+}

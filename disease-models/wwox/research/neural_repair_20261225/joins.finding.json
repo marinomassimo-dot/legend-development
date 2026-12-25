@@ -1,0 +1,32 @@
+{
+  "id": "repair-joins",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "README.md",
+  "source_blob": "34aeb586e2021c4f7e8532d8ca576d7a16c60743",
+  "line": 9,
+  "topics": [
+    "WOREE",
+    "FRA16D",
+    "POLQ",
+    "DNA repair"
+  ],
+  "related": [
+    "finding:fra16d-placement",
+    "finding:fra16d-span",
+    "finding:fra16d-distal",
+    "finding:repair-neural"
+  ],
+  "context": "Two published simple exon 6–8 deletions, hg38.",
+  "endpoint": "Equivalent placements of each joined sequence.",
+  "finding": "The 177 kb junction permits four bases of ambiguity versus zero for 219 kb. Only 453 of 97,600 distinct matched 177 kb outcomes permit at least four.",
+  "limits": "Descriptive reference comparison. No measured POLQ dependency or inference about neuronal repair.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-25",
+  "evidence_sets": [
+    "dong-37974179",
+    "pagnamenta-37946251"
+  ],
+  "show_limits": true,
+  "pmid": "37974179"
+}
