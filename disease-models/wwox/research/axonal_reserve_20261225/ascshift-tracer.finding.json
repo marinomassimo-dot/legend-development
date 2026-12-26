@@ -1,0 +1,27 @@
+{
+  "id": "ascshift-tracer",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 15,
+  "topics": [
+    "PGD",
+    "Pentose phosphate pathway"
+  ],
+  "related": [
+    "finding:ascshift-gsh",
+    "finding:ascshift-neuron"
+  ],
+  "context": "Fig. 4 and PPP methods.",
+  "endpoint": "Carbon position and basal contrast.",
+  "finding": "Stated centres imply 48-fold versus the reported 300-fold. Label assignments conflict with conventional C1-minus-C6 reading.",
+  "limits": "The description alone cannot identify how the authors processed raw counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "pmid-41830672"
+  ],
+  "show_limits": true,
+  "pmid": "41830672"
+}

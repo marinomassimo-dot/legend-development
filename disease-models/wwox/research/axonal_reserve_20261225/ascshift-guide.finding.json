@@ -1,0 +1,30 @@
+{
+  "id": "ascshift-guide",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 23,
+  "topics": [
+    "PGD",
+    "SLC2A1",
+    "SLC2A3",
+    "WWOX"
+  ],
+  "related": [
+    "finding:ascshift-neuron",
+    "finding:hiftransfer-guide",
+    "finding:ascshift-region"
+  ],
+  "context": "Hippocampal glutamatergic guide nuclei.",
+  "endpoint": "Alternative uptake references.",
+  "finding": "Pgd relative to Slc2a1 0.560 and 0.625 versus 0.768 and 0.799 relative to Slc2a3.",
+  "limits": "Shared guide nuclei. Only 21 Slc2a1 guide UMIs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

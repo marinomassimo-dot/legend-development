@@ -1,0 +1,28 @@
+{
+  "id": "ascshift-pool",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 11,
+  "topics": [
+    "Dehydroascorbate",
+    "Ascorbic acid"
+  ],
+  "related": [
+    "finding:ascshift-time",
+    "finding:ascshift-export",
+    "finding:ascshift-test"
+  ],
+  "context": "Same study, Figs. 2 and 3.",
+  "endpoint": "Absolute pool sensitivity.",
+  "finding": "At three hours an intracellular total ratio above about 2.31 would invert the absolute AA comparison.",
+  "limits": "Different uptake assay. Total pool ratio at this time unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "pmid-41830672"
+  ],
+  "show_limits": true,
+  "pmid": "41830672"
+}

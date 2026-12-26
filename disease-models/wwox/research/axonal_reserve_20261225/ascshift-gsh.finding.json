@@ -1,0 +1,27 @@
+{
+  "id": "ascshift-gsh",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 13,
+  "topics": [
+    "Dehydroascorbate",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:ascshift-time",
+    "finding:ascshift-tracer"
+  ],
+  "context": "Rat astrocytes, Fig. 5.",
+  "endpoint": "GSH challenge.",
+  "finding": "Opposite responses under high DHA. Fig. 5c suggests roughly 10–15% remaining at 90 minutes in longer culture.",
+  "limits": "Text and time series ambiguous. Mechanism, exposure and synthesis unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "pmid-41830672"
+  ],
+  "show_limits": true,
+  "pmid": "41830672"
+}

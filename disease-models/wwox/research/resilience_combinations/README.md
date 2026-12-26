@@ -108,3 +108,9 @@ Pyruvate plus dichloroacetate enters at joint 6. Its strongest component compari
 [PDH reactivation and the cost of diverting lactate](../axonal_reserve_20261225/pdp.md) · [Assessment](2026-12-26.13.json)
 
 Pyruvate plus dichloroacetate weakens at joint 6. The phosphatase signal differs across models and glial substrate supply may fall. A lower phosphorylation signal alone cannot establish functional benefit.
+
+## 26 December · Review 14
+
+[Vitamin C recycling and intracellular mass balance](../axonal_reserve_20261225/ascshift.md) · [Assessment](2026-12-26.14.json)
+
+Ascorbic acid and tocopherol stay at joint 6. The reduced fraction can reverse direction with time and total pool size. Apparent PGD insufficiency in excitatory nuclei depends on the transport reference.

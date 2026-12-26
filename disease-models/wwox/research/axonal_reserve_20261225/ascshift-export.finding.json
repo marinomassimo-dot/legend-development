@@ -1,0 +1,28 @@
+{
+  "id": "ascshift-export",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 17,
+  "topics": [
+    "Ascorbic acid",
+    "SLC2A1",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:ascshift-test",
+    "finding:ascshift-pool"
+  ],
+  "context": "Inflammatory astrocyte challenge, abstract.",
+  "endpoint": "Reduction and export.",
+  "finding": "Increased recycling in permeabilized cells coexisted with less in intact cells and loss of glutamate-stimulated export.",
+  "limits": "Inflammatory injury context only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "pmid-16198226"
+  ],
+  "show_limits": true,
+  "pmid": "16198226"
+}

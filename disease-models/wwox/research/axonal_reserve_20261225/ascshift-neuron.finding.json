@@ -1,0 +1,33 @@
+{
+  "id": "ascshift-neuron",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 21,
+  "topics": [
+    "WWOX",
+    "PGD",
+    "SLC2A1",
+    "SLC2A3",
+    "SLC23A2",
+    "GSR"
+  ],
+  "related": [
+    "finding:vitamin-ce-transport",
+    "finding:hiftransfer-neuron",
+    "finding:ascshift-guide",
+    "finding:ascshift-organoid"
+  ],
+  "context": "P17 S-KO hippocampal excitatory nuclei.",
+  "endpoint": "Alternative denominators.",
+  "finding": "Pgd and Gsr relative to Slc2a1 were 0.608 and 0.634. Relative to Slc2a3 they were 1.010 and 1.054.",
+  "limits": "Pooled nuclei. Different transporters and substrates.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

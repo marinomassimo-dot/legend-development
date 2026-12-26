@@ -1,0 +1,29 @@
+{
+  "id": "ascshift-organoid",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 25,
+  "topics": [
+    "WWOX",
+    "SLC23A2",
+    "PGD",
+    "SLC2A3"
+  ],
+  "related": [
+    "finding:ascshift-neuron",
+    "finding:hiftransfer-human"
+  ],
+  "context": "WiBR3 mixed organoids.",
+  "endpoint": "Four KO versus two WT libraries.",
+  "finding": "PGD/SLC2A1 0.331 and PGD/SLC2A3 0.377. PGD alone 0.872.",
+  "limits": "Transport genes increase. Cell mixture unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

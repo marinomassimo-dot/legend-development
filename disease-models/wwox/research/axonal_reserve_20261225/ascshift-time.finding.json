@@ -1,0 +1,29 @@
+{
+  "id": "ascshift-time",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 9,
+  "topics": [
+    "Dehydroascorbate",
+    "Ascorbic acid",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:ascshift-pool",
+    "finding:ascshift-gsh",
+    "finding:vitamin-ce-oxidized"
+  ],
+  "context": "Neonatal rat astrocytes in culture, Fig. 3.",
+  "endpoint": "Reduced fraction after DHA.",
+  "finding": "30 versus 15 days in vitro, approximately 50% vs 36% at 30 min then 26% vs 60% at 180 min.",
+  "limits": "Relative fractions. Activation and time in culture covary.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "pmid-41830672"
+  ],
+  "show_limits": true,
+  "pmid": "41830672"
+}

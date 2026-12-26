@@ -1,0 +1,28 @@
+{
+  "id": "ascshift-region",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 27,
+  "topics": [
+    "GSTO2",
+    "Ascorbic acid",
+    "Striatum"
+  ],
+  "related": [
+    "finding:ascshift-guide",
+    "finding:ascshift-test"
+  ],
+  "context": "TrkB loss in a striatal subpopulation, Figs. 5 and 7.",
+  "endpoint": "Regional AA and respiratory function.",
+  "finding": "AA 7.5% lower in striatum but 18% higher in midbrain. Gsto2 reduction improved respiration.",
+  "limits": "No attribution to this enzyme activity alone. Different gene and circuit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "pmid-39468205"
+  ],
+  "show_limits": true,
+  "pmid": "39468205"
+}

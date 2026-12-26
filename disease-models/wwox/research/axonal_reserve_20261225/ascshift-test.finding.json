@@ -1,0 +1,31 @@
+{
+  "id": "ascshift-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "ascshift.md",
+  "source_blob": "65daa904990286a82d66508edff3ee37a5b2db7a",
+  "line": 29,
+  "topics": [
+    "Ascorbic acid",
+    "Alpha-tocopherol",
+    "Glutathione",
+    "NADPH"
+  ],
+  "related": [
+    "finding:ascshift-pool",
+    "finding:ascshift-export",
+    "finding:ascshift-neuron",
+    "finding:vitamin-ce-output"
+  ],
+  "context": "Potential lipid injury comparison.",
+  "endpoint": "AA and DHA mass balance plus repeat output.",
+  "finding": "Resolve export to neurons versus loss. Require preserved glutathione recovery and repeat function beyond both singles.",
+  "limits": "Stress findings from an abstract concern DHA. No WOREE efficacy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.14",
+  "evidence_sets": [
+    "pmid-26497038"
+  ],
+  "show_limits": true,
+  "pmid": "26497038"
+}
