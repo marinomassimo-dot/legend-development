@@ -1,0 +1,27 @@
+{
+  "id": "ribose-human",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "ribose.md",
+  "source_blob": "b7fa2ea9b4db5fe7498c35d2aaa072a0da9436d1",
+  "line": 29,
+  "topics": [
+    "Nicotinamide riboside",
+    "NAD+"
+  ],
+  "related": [
+    "finding:ribose-brain",
+    "finding:ribose-decision"
+  ],
+  "context": "Six healthy adults, Fig. 3C–D.",
+  "endpoint": "Brain NAD.",
+  "finding": "Mean change at week four +39.73%. Time trend P = 0.02, paired comparison P = 0.0577.",
+  "limits": "No route identification or paediatric function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.18",
+  "evidence_sets": [
+    "pmid-41858901"
+  ],
+  "show_limits": true,
+  "pmid": "41858901"
+}

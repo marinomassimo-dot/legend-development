@@ -132,3 +132,9 @@ The mechanistic case strengthens for pyruvate plus sulforaphane at joint 13. Inc
 [RPIA and the possibility of protective adaptation](../axonal_reserve_20261225/pentose.md) · [Assessment](2026-12-26.17.json)
 
 Rpia is lower in two mouse analyses. Human transfer is sensitive to cell state. A fly result makes indiscriminate reversal a poor assumption. No promotion of G6PD activation.
+
+## 26 December · Review 18
+
+[When ribose supply could separate two NAD precursors](../axonal_reserve_20261225/ribose.md) · [Assessment](2026-12-26.18.json)
+
+A bypass is testable in neurons. Label retention, local glycolysis and synthesis at matched workload decide what a higher NAD pool means.

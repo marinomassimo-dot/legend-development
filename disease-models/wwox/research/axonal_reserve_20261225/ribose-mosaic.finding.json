@@ -1,0 +1,31 @@
+{
+  "id": "ribose-mosaic",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ribose.md",
+  "source_blob": "b7fa2ea9b4db5fe7498c35d2aaa072a0da9436d1",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "RPIA",
+    "PRPS1",
+    "NMRK1",
+    "NAMPT"
+  ],
+  "related": [
+    "finding:pentose-region",
+    "finding:ribose-mouse",
+    "finding:ribose-organoid"
+  ],
+  "context": "Postnatal Wwox guide hippocampal excitatory nuclei.",
+  "endpoint": "RNA versus two controls.",
+  "finding": "Nmrk1/Nampt 0.743 and 0.792. Prps2 1.485 and 1.043.",
+  "limits": "Shared guide arm, 16 Prps2 UMIs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.18",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

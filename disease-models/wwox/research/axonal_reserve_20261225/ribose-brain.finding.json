@@ -1,0 +1,28 @@
+{
+  "id": "ribose-brain",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "ribose.md",
+  "source_blob": "b7fa2ea9b4db5fe7498c35d2aaa072a0da9436d1",
+  "line": 27,
+  "topics": [
+    "Nicotinamide riboside",
+    "Nicotinamide",
+    "NAD+"
+  ],
+  "related": [
+    "finding:ribose-entry",
+    "finding:ribose-human"
+  ],
+  "context": "Mouse brain, Fig. 7e.",
+  "endpoint": "Isotope retention.",
+  "finding": "Only M+1 NAD detected after doubly labelled NR or NMN, compatible with NAM recycling.",
+  "limits": "Tissue readout can miss minority routes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.18",
+  "evidence_sets": [
+    "pmid-29685734"
+  ],
+  "show_limits": true,
+  "pmid": "29685734"
+}

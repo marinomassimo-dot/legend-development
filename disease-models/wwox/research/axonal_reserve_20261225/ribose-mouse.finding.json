@@ -1,0 +1,31 @@
+{
+  "id": "ribose-mouse",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ribose.md",
+  "source_blob": "b7fa2ea9b4db5fe7498c35d2aaa072a0da9436d1",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "NAMPT",
+    "NMRK1",
+    "PRPS1",
+    "PRPS2"
+  ],
+  "related": [
+    "finding:pentose-transfer",
+    "finding:nadpath-nuclei",
+    "finding:ribose-mosaic"
+  ],
+  "context": "P17 hippocampal excitatory-enriched nuclei.",
+  "endpoint": "Matched RNA.",
+  "finding": "Prps1 0.744, Prps2 0.538. Nmrk1/Nampt 0.923 versus 1.078 under stricter selection.",
+  "limits": "One pool per group, no precursor flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.18",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

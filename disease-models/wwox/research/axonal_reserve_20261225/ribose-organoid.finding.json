@@ -1,0 +1,31 @@
+{
+  "id": "ribose-organoid",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "ribose.md",
+  "source_blob": "b7fa2ea9b4db5fe7498c35d2aaa072a0da9436d1",
+  "line": 15,
+  "topics": [
+    "WWOX",
+    "PRPS1",
+    "PRPS2",
+    "NMNAT2",
+    "NMRK1"
+  ],
+  "related": [
+    "finding:ribose-mosaic",
+    "finding:nadpath-entry",
+    "finding:pentose-mixture"
+  ],
+  "context": "Week 15 WiBR3 organoids, four versus two.",
+  "endpoint": "CPM fold.",
+  "finding": "RPIA 1.359 with PRPS1 0.994 and PRPS2 1.318. NMNAT2 0.612.",
+  "limits": "Single background, mixed tissue, previously analysed libraries.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.18",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

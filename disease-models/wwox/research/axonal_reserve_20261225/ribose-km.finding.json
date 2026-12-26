@@ -1,0 +1,28 @@
+{
+  "id": "ribose-km",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "ribose.md",
+  "source_blob": "b7fa2ea9b4db5fe7498c35d2aaa072a0da9436d1",
+  "line": 19,
+  "topics": [
+    "PRPP",
+    "NAMPT",
+    "ATP"
+  ],
+  "related": [
+    "finding:ribose-sensitivity",
+    "finding:pentose-test"
+  ],
+  "context": "Human NAMPT, Table 1.",
+  "endpoint": "Apparent PRPP Km.",
+  "finding": "0.63 µM in coupled versus 7.2 and 11.7 µM in uncoupled assays.",
+  "limits": "Distinct biochemical conditions. No neuronal concentrations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.18",
+  "evidence_sets": [
+    "pmid-18823127"
+  ],
+  "show_limits": true,
+  "pmid": "18823127"
+}
