@@ -167,6 +167,8 @@ Each indexed study has a public record at `fonti/PMID<id>.html` with its recorde
 
 `legend_sources(query, scope, limit)` searches the public source index. The page and MCP use the same checksummed records. Results identify a path match or a match to a linked identifier. If a molecule is missing from the rankings, `legend_compound` can surface ADV documents with that molecule in their paths.
 
+For **Neuronal Resilience & Recovery**, use `legend_rankings(goal="combinations", limit=25, offset=0)` or `atlante/combinations.json`. This goal uses the base ordering only. Page through the total to include holds (null rank). Each record includes its assessment, mechanism, limitations, proposed test, references and earlier reviews in `history`. Read the [assessment method](../../disease-models/wwox/research/resilience_combinations/README.md) before interpreting movement.
+
 Open **Score breakdown** on a compound record for six criteria and their plausible ranges. The MCP `legend_compound` accepts `scenarios=true`, and `legend_rankings` accepts `base`, `preclinical mechanism`, or `access and feasibility` for `post-spasm epilepsy` and `development`. The goals retain separate rankings.
 
 Public pages check `revisione.json` on opening and every ten minutes while visible. Reloading preserves the path, search, or node in the address.

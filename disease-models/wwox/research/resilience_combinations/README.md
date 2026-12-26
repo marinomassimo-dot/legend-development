@@ -1,0 +1,34 @@
+# Neuronal Resilience & Recovery
+
+[Open the Atlas review](https://marinomassimo-dot.github.io/legend-development/atlante/#resilience) · [First assessment](2026-12-26.json)
+
+**Question.** Which comparison would most help explain a failure to recover between periods of neuronal activity in WWOX deficiency? This is a research agenda. The ordering cannot estimate benefit, safety or suitability for a child.
+
+## Scope of the first review
+
+We revisited 27 named pairs or triples from the public work on [axonal reserve](../axonal_reserve_20261225/README.md), [substrate use](../axonal_reserve_20261225/fuel.md), [redox supply](../axonal_reserve_20261225/redox_fork.md), [flavin partners](../drug_repurposing/flavin_recovery_20261220/partners.md) and [lipid protection](../drug_repurposing/redox_lipid_recovery_20261225/README.md). The set includes contrary comparisons. It excludes unnamed interventions, background substrates used only as controls and hypothetical permutations without a distinct question. No private records or individual observations were used. This is a curated set, not a systematic review of every possible pairing.
+
+Lookup record · Atlas finding `finding:axon-pair` at revision `aab268990` led to the axonal reserve review and the component contrast in the [mouse optic nerve study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7776900/), supplementary Fig. S7. The graph and the report draw on the same experiment. Count it once.
+
+## How to read the order
+
+Equal positions carry equal experimental priority. The assessment weighs which limitation each component could address, the comparison already available, how far the evidence must transfer, the strongest competing explanation and the value of a result in either direction. No numerical efficacy score is implied.
+
+| First position in group | Reason to investigate or defer |
+| --- | --- |
+| 1 | Two separate questions with informative component comparisons. Nicotinamide plus pyruvate has a structural endpoint in mouse glaucoma. NAC plus sulforaphane has an early glutathione endpoint in rat acquired epilepsy ([Fig. 2A](https://pmc.ncbi.nlm.nih.gov/articles/PMC6598637/)). The seizure follow-up compared the mixture with vehicle only. Neither result establishes synergy or functional recovery in WOREE. |
+| 3 | Resolve a specific competing explanation for slow energy recovery, impaired lipid protection or antioxidant supply. The incremental contribution of the partner to the relevant neuronal outcome remains open. |
+| 6 | A combination has been studied, but exposure, model, component identity or endpoint makes transfer to repeated neuronal work particularly uncertain. |
+| 10 | Establish the limiting step or route of entry before choosing between alternative partners. |
+| 16 | A third component needs to relieve a measured residual limitation after the best pair. |
+| 19 | Narrow mechanism checks with unresolved specificity, dependence or functional trade-offs. |
+| 23 | Overlap between fuels makes attribution especially difficult. Resolve simpler comparisons first. |
+| Hold | Retain adverse or uninformative comparisons with explicit reopening conditions. CoQ10 of unspecified redox state and ubiquinol have different evidence. NAC and its amide NACA are different compounds. |
+
+Measure the first response, late output and the next response separately. Compare against vehicle and each constituent, and against each pair for a triple. Preserve actual spike work, viable cell composition and relevant exposure. A smaller workload can spare energy. A larger metabolite pool can coexist with slow refill. Check extracellular glutamate, inhibitory output and unwanted recruitment where relevant. Favour the simpler explanation if a partner adds no reproducible benefit. An inconclusive contrast stays unresolved.
+
+## Subsequent assessments
+
+Add a complete dated JSON snapshot, keeping identifiers and components fixed. Use competition ranks (1, 1, 3) and a null rank for a hold. Keep prior entries. For each returning combination supply a reason and a change of Strengthened, Weakened, Stable or Unresolved, judged independently of position. Record the evidence that changed the assessment or why it held. New entries receive New after the baseline edition. Each finding identifier must resolve in the public graph. Source links may support only one component or a contrary result.
+
+The dashboard, JSON and read-only ranking tool share the same review. Existing neurodevelopment and post-spasm epilepsy scores remain separate.

@@ -71,6 +71,9 @@
   const expand = byId('expand-combinations'), fields = [query, size, evidence, change];
   for (const trend of new Set(rows.map(r => r.dataset.trend))) change.add(new Option(trend,trend));
   const terms = text => text.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  const labels = rows.map(r => terms(r.querySelector('h3').textContent));
+  const aliases = new Set(rows.flatMap(r =>
+    Array.from(r.querySelector('h3').textContent.matchAll(/\(([A-Z0-9][A-Za-z0-9-]+)\)/g), m => m[1].toLowerCase())));
   const index = rows.map(r => terms([...r.querySelectorAll('h3,.action,.assessment')].map(e=>e.textContent).join(' ')));
   let expanded = false;
   function refresh() {
@@ -79,7 +82,8 @@
     let visible = 0;
     rows.forEach((row,i) => {
       const d = row.dataset;
-      const matches = words.every(w => index[i].some(t => w === 'nac' || w.length < 3 ? t === w : t.includes(w)));
+      const matches = words.every(w => aliases.has(w) ? labels[i].includes(w) :
+        index[i].some(t => w.length < 3 ? t === w : t.includes(w)));
       const state = d.position === 'hold' ? 'hold' : 'active';
       const review = !change.value || [state,d.trend].includes(change.value);
       const preview = d.position !== 'hold' && Number(d.position) <= 5;
