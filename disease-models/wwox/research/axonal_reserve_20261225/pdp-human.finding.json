@@ -1,0 +1,30 @@
+{
+  "id": "pdp-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pdp.md",
+  "source_blob": "bdecb0baceeaa1bb7a0c71079041b29e230c5d47",
+  "line": 17,
+  "topics": [
+    "PDP1",
+    "PDHA1",
+    "PDPR",
+    "WWOX"
+  ],
+  "related": [
+    "finding:pdp-neurons",
+    "finding:pdp-local",
+    "finding:hiftransfer-human"
+  ],
+  "context": "WiBR3 organoids, four KO and two WT.",
+  "endpoint": "PDP1 reference choice.",
+  "finding": "0.462 relative to PDHA1 and 0.929 against four other complex genes. PDHA1 alone 2.023.",
+  "limits": "Single background. Cellular origin unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.13",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "pdp-kinase",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pdp.md",
+  "source_blob": "bdecb0baceeaa1bb7a0c71079041b29e230c5d47",
+  "line": 15,
+  "topics": [
+    "PDP1",
+    "PDK2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:pdp-neurons",
+    "finding:pdp-human",
+    "finding:hiftransfer-guide"
+  ],
+  "context": "Postnatal hippocampal mosaic, two control sets.",
+  "endpoint": "Five depth bins and omissions.",
+  "finding": "Pdp1 0.836 and 0.889 but Pdk2 also lower. Pdp1/Pdk2 about 1.09.",
+  "limits": "Ten depth bins attenuate the Pdp1 difference. No net activity estimate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.13",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pdp-calcium",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pdp.md",
+  "source_blob": "bdecb0baceeaa1bb7a0c71079041b29e230c5d47",
+  "line": 27,
+  "topics": [
+    "MCU",
+    "Calcium",
+    "PDHA1"
+  ],
+  "related": [
+    "finding:pdp-neurons",
+    "finding:pdp-test"
+  ],
+  "context": "MCU-null mouse cortical neurons, Figs. 5 and 6.",
+  "endpoint": "Basal and spare respiration.",
+  "finding": "About threefold PDH phosphorylation with similar baseline respiration and lower spare capacity.",
+  "limits": "Global loss. Activity could still lower phosphorylation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.13",
+  "evidence_sets": [
+    "pmid-27909264"
+  ],
+  "show_limits": true,
+  "pmid": "27909264"
+}

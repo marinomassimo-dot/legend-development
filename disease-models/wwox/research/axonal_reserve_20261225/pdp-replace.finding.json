@@ -1,0 +1,28 @@
+{
+  "id": "pdp-replace",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pdp.md",
+  "source_blob": "bdecb0baceeaa1bb7a0c71079041b29e230c5d47",
+  "line": 31,
+  "topics": [
+    "Pyruvate",
+    "SLC16A7",
+    "Lactate"
+  ],
+  "related": [
+    "finding:pdp-cost",
+    "finding:pdp-test"
+  ],
+  "context": "Rat hippocampus, Fig. 2.",
+  "endpoint": "Memory after transporter knockdown.",
+  "finding": "Pyruvate rescue after MCT1 or MCT4 knockdown failed to extend to MCT2 knockdown.",
+  "limits": "No DCA or Wwox comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.13",
+  "evidence_sets": [
+    "pmid-31286064"
+  ],
+  "show_limits": true,
+  "pmid": "31286064"
+}

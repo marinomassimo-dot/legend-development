@@ -1,0 +1,29 @@
+{
+  "id": "pdp-learning",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pdp.md",
+  "source_blob": "bdecb0baceeaa1bb7a0c71079041b29e230c5d47",
+  "line": 29,
+  "topics": [
+    "Dichloroacetate",
+    "Lactate",
+    "PDHA1"
+  ],
+  "related": [
+    "finding:pdp-cost",
+    "finding:pdp-test",
+    "finding:hiftransfer-seizure"
+  ],
+  "context": "Mouse acquisition versus retrieval, Figs. 2–4.",
+  "endpoint": "PDH phosphorylation and learning.",
+  "finding": "DCA lowered phosphorylation but impaired spatial acquisition with no detected change in swimming speed.",
+  "limits": "Does not identify the mediator. No pyruvate arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.13",
+  "evidence_sets": [
+    "pmid-30809587"
+  ],
+  "show_limits": true,
+  "pmid": "30809587"
+}

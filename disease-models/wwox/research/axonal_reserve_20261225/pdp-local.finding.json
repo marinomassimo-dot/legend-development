@@ -1,0 +1,26 @@
+{
+  "id": "pdp-local",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pdp.md",
+  "source_blob": "bdecb0baceeaa1bb7a0c71079041b29e230c5d47",
+  "line": 19,
+  "topics": [
+    "PDHA1",
+    "PDK3"
+  ],
+  "related": [
+    "finding:pdp-human"
+  ],
+  "context": "Same human organoids.",
+  "endpoint": "Cytoband sensitivity.",
+  "finding": "Median other measured genes in the two bands 0.857 and 0.995 despite higher PDHA1 and PDK3.",
+  "limits": "Post hoc. No conclusion on allelic dosage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.13",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

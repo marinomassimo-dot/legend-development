@@ -102,3 +102,9 @@ Simple glial dilution fails. Developmental profiles and unrestricted mixtures ex
 [Glucose handling and a conditional PDH comparison](../axonal_reserve_20261225/hiftransfer.md) · [Assessment](2026-12-26.12.json)
 
 Pyruvate plus dichloroacetate enters at joint 6. Its strongest component comparison is postischemic histology. Shared glucose signals do not establish PDH inhibition in WOREE. Later ties shift through group size.
+
+## 26 December · Review 13
+
+[PDH reactivation and the cost of diverting lactate](../axonal_reserve_20261225/pdp.md) · [Assessment](2026-12-26.13.json)
+
+Pyruvate plus dichloroacetate weakens at joint 6. The phosphatase signal differs across models and glial substrate supply may fall. A lower phosphorylation signal alone cannot establish functional benefit.

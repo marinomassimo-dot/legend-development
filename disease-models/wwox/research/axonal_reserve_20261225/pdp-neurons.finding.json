@@ -1,0 +1,32 @@
+{
+  "id": "pdp-neurons",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pdp.md",
+  "source_blob": "bdecb0baceeaa1bb7a0c71079041b29e230c5d47",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "PDP1",
+    "PDHA1",
+    "MCU",
+    "MPC1"
+  ],
+  "related": [
+    "finding:hiftransfer-neuron",
+    "finding:pdp-tissue",
+    "finding:pdp-kinase",
+    "finding:pdp-calcium"
+  ],
+  "context": "P17 S-KO hippocampal excitatory nuclei.",
+  "endpoint": "Three gates.",
+  "finding": "Pdp1 0.675–0.719 and 0.559–0.625 relative to four complex genes excluding Pdha1. State-matched Mcu 0.741, Mpc1 0.586.",
+  "limits": "One pool per group. No matrix uptake or enzyme activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.13",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

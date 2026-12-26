@@ -1,0 +1,29 @@
+{
+  "id": "pdp-headroom",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pdp.md",
+  "source_blob": "bdecb0baceeaa1bb7a0c71079041b29e230c5d47",
+  "line": 23,
+  "topics": [
+    "PDP1",
+    "Astrocytes",
+    "PDHA1"
+  ],
+  "related": [
+    "finding:pdp-neurons",
+    "finding:pdp-cost",
+    "finding:pdp-test"
+  ],
+  "context": "Rat cortical lysates, Figs. 2 and 5.",
+  "endpoint": "Recombinant PDP1.",
+  "finding": "PDC activity rose over 300% in astrocytes and about 25% in neurons.",
+  "limits": "In vitro capacity. Different starting activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.13",
+  "evidence_sets": [
+    "pmid-20544852"
+  ],
+  "show_limits": true,
+  "pmid": "20544852"
+}

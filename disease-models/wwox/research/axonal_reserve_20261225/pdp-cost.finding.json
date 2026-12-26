@@ -1,0 +1,29 @@
+{
+  "id": "pdp-cost",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pdp.md",
+  "source_blob": "bdecb0baceeaa1bb7a0c71079041b29e230c5d47",
+  "line": 25,
+  "topics": [
+    "Dichloroacetate",
+    "Lactate",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:pdp-headroom",
+    "finding:pdp-replace",
+    "finding:hiftransfer-risk"
+  ],
+  "context": "Rat cortical cultures, Fig. 4.",
+  "endpoint": "Metabolism and viability.",
+  "finding": "DCA lowered astrocyte lactate production and showed neuronal toxicity in the effective culture range.",
+  "limits": "No transfer of exposure or toxicity magnitude.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.13",
+  "evidence_sets": [
+    "pmid-20544852"
+  ],
+  "show_limits": true,
+  "pmid": "20544852"
+}
