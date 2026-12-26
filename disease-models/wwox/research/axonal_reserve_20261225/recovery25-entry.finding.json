@@ -10,7 +10,7 @@
   ],
   "related": [
     "finding:relay-reserve",
-    "finding:loading"
+    "finding:axon-loading"
   ],
   "context": "Research review 25. Does a low tissue transporter signal extend to PV cells, and does brain exposure imply phosphocreatine loading?",
   "endpoint": "Transporter transfer",
