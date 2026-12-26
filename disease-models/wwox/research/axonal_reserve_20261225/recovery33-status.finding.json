@@ -1,0 +1,28 @@
+{
+  "id": "recovery33-status",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery33.md",
+  "topics": [
+    "Ascorbate",
+    "Vitamin E",
+    "SLC23A2"
+  ],
+  "related": [
+    "finding:vitamin-ce-human",
+    "finding:recovery32-flavin"
+  ],
+  "context": "Research review 33. Can apparently strong joint exposure still be irrelevant when starting stores are adequate?",
+  "endpoint": "Adult joint central exposure",
+  "finding": "In an open adult study, CSF concentrations rose with combined vitamins C and E at one and twelve months.",
+  "limits": "Low starting vitamin C and absence of a vitamin C-only arm restrict transfer. The earlier report is not counted as independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.33",
+  "evidence_sets": [
+    "pmid-22878647"
+  ],
+  "show_limits": true,
+  "pmid": "22878647",
+  "source_blob": "71d7d17a5905fc571b0ad9b2a9f363b4d06992d5",
+  "line": 7
+}

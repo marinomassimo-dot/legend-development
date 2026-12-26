@@ -100,6 +100,13 @@ def validate_delivery(review, rows, version):
                 or item["rank"] != (None if tier == "H" else first.setdefault(tier, i))
                 or not all(item[k].strip() for k in ("reason", "test", "delivery"))):
             raise ValueError(f"Check delivery rank, identity or hold for {key}")
+        if "mechanism_change" in item:
+            band, penalty = item["mechanism_band"], item["delivery_penalty"]
+            if (item["mechanism_change"] != row["change"] or not item["impact"].strip()
+                    or (tier == "H" and (band is not None or penalty is not None))
+                    or (tier != "H" and (band not in (0, 1, 2) or penalty not in (0, 1, 2, 3)
+                                         or "ABCD"[min(3, band + penalty)] != tier))):
+                raise ValueError(f"Check mechanism and delivery reassessment for {key}")
         previous = tier
         for name in item["components"]:
             part = review["components"].get(name, {})
@@ -115,6 +122,13 @@ def validate_delivery(review, rows, version):
 def delivery_details(review, entry):
     blocks = [f'<h4>Delivery assessment · {escape(entry["delivery"])}</h4>',
               f'<p>{escape(entry["reason"])} {escape(entry["test"])}</p>']
+    if entry.get("delivery_history"):
+        blocks.append("<h4>How the research decision affected delivery priority</h4><ul>")
+        for event in reversed(entry["delivery_history"]):
+            before = "New" if event["status"] == "New" else event["prior"] or "Hold"
+            blocks.append(f'<li>Review {event["edition"]} · {escape(event["status"])} · '
+                          f'{before} → {event["rank"] or "Hold"} · {escape(event["impact"])}</li>')
+        blocks.append("</ul>")
     for name in entry["components"]:
         part = review["components"][name]
         blocks.append('<h4>' + ' · '.join(escape(part[k]) for k in ("form", "route", "evidence")) + '</h4>')
@@ -171,7 +185,7 @@ def render(result, nodes):
         tied = "Tied" if rank and ties[rank] > 1 else ""
         past = "".join(
             f'<li>{h["reviewed"]} (review {h["edition"]}) · {h["rank"] or "Hold"} · {h["change"]} — {e(h["assessment"])} '
-            f'{e(h["reason"])}</li>' for h in reversed(row["history"]))
+            f'{e(h["reason"]) if h["reason"] != h["assessment"] else ""}</li>' for h in reversed(row["history"]))
         if past:
             past = '<h4>Earlier reviews</h4><ol>' + past + '</ol>'
         sign = {"Strengthened": "↑ ", "Weakened": "↓ ", "Stable": "→ ", "Unresolved": "? "}.get(trend, "")
@@ -182,6 +196,9 @@ def render(result, nodes):
             badge = (f'<small>Mechanism {rank_text} · Delivery #{other} · {item["tier"]}</small>'
                      if other else '<small>On hold in both orders</small>')
             adjusted = (f'<div class="route"><strong>{e(item["delivery"])}</strong> · {e(item["reason"])}</div>')
+            if item.get("delivery_history"):
+                last = item["delivery_history"][-1]
+                adjusted += f'<small>Delivery review {last["edition"]} · {e(last["impact"])}</small>'
             detail = delivery_details(delivery, item)
         cards.append(f"""
 <article id="combination-{row['id']}" data-size="{len(row['components'])}" data-trend="{trend}"

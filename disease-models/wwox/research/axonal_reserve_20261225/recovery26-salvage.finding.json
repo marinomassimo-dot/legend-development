@@ -1,0 +1,29 @@
+{
+  "id": "recovery26-salvage",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery26.md",
+  "topics": [
+    "NAMPT",
+    "NAD+",
+    "Nicotinamide",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery25-time",
+    "finding:debt-cost"
+  ],
+  "context": "Research review 26. Does preserving energy enable NAD salvage, or could altered disposal explain the same endpoint?",
+  "endpoint": "Energy cost of salvage",
+  "finding": "Purified human NAMPT consumed about one ATP per NMN near 2–2.5 mM ATP and about two at lower ATP in Figure 8B–C.",
+  "limits": "This coupling estimate does not give the total neuronal cost or show that ATP limits salvage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.26",
+  "evidence_sets": [
+    "pmid-18823127"
+  ],
+  "show_limits": true,
+  "pmid": "18823127",
+  "source_blob": "4c98b85c0f4f2599cd3d0aa2c6ebbaf9a1b75ad2",
+  "line": 7
+}

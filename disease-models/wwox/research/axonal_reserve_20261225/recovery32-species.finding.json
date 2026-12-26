@@ -1,0 +1,27 @@
+{
+  "id": "recovery32-species",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery32.md",
+  "topics": [
+    "FSP1",
+    "AIFM2",
+    "Perampanel"
+  ],
+  "related": [
+    "finding:recovery32-inhibitor"
+  ],
+  "context": "Research review 32. Does the species used for inhibition support the attributed mechanism, and would additional ubiquinol improve the result?",
+  "endpoint": "Species-dependent target validation",
+  "finding": "Extended Data Figure 2 reports human FSP1 selectivity for icFSP1 and no corresponding sensitization in Rat1 cells.",
+  "limits": "Rat1 cells do not settle neural biology. Direct rat neural target engagement remains essential.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.32",
+  "evidence_sets": [
+    "pmid-37380771"
+  ],
+  "show_limits": true,
+  "pmid": "37380771",
+  "source_blob": "b779161f025696b1fa2844cc635fd37ab5f88bb6",
+  "line": 9
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery26-disposal",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery26.md",
+  "topics": [
+    "Nicotinamide",
+    "NNMT",
+    "NAD+"
+  ],
+  "related": [
+    "finding:recovery26-salvage",
+    "finding:receiver-nam"
+  ],
+  "context": "Research review 26. Does preserving energy enable NAD salvage, or could altered disposal explain the same endpoint?",
+  "endpoint": "Central availability of parent and product",
+  "finding": "In the adult study 6 of 19 treated participants had a CSF NAM increase and 9 of 19 a methylated NAM increase.",
+  "limits": "Figures 1–2 do not assign conversion to neurons. The two counts may overlap.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.26",
+  "evidence_sets": [
+    "pmid-40069789"
+  ],
+  "show_limits": true,
+  "pmid": "40069789",
+  "source_blob": "4c98b85c0f4f2599cd3d0aa2c6ebbaf9a1b75ad2",
+  "line": 9
+}

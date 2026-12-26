@@ -1,8 +1,18 @@
-# Delivery-adjusted research priorities | Review 24
+# Delivery-adjusted research priorities | Reviews 25–34
+
+## Current decision
+
+The [current order](2026-12-26.34.json) covers all 46 combinations in the [mechanism review](../2026-12-26.34.json). See the [round decisions](../axonal_reserve_20261225/reserve_decisions.tsv) for changes. Galeno checked the added components, proposals and revised exposure evidence. LEGEND applied the same delivery rule to each new mechanism order. Only changes in band affect the delivery tier. Ties can move the displayed number with no new evidence.
+
+- NAC plus creatine joins NAM plus creatine and C plus E in A because the scientific comparison moved up. The NAC and creatine measurements come from different studies. If joint human central evidence is required, only C plus E remains. If the result must also transfer outside low starting status, none remains.
+- D-BHB plus creatine enters B. Verify the form and co-product before assigning oxidation. Perampanel plus ubiquinol remains on hold. Lactate plus pyruvate loses scientific priority while already at the bottom of the active delivery scale. A lower tier would count the same barrier twice.
+- For a discriminating laboratory comparison, compare NAC and NAM over a common creatine preload and verify functional recovery beyond each single. Read the [decision and limits](../axonal_reserve_20261225/recovery34.md).
+
+## Historical reference · Review 24
 
 Read the [source review](../2026-12-26.24.json) alongside the [component evidence, routes, method and ordering](2026-12-26.24.json). Galeno assessed all 44 combinations. Source records describe targeted checks including abstracts and sponsor statements. These are research priorities only. No pair has established effective neuronal exposure or clinical benefit in WOREE.
 
-## What can change the first group
+### What can change the first group
 
 - **Nicotinamide plus creatine** has separate adult central observations. Only six of 19 treated adults showed increased CSF nicotinamide in NEAT. The 8.7% rise in brain total creatine in another study does not measure usable phosphocreatine. If predictable joint exposure is required, move this pair from A to B. [NEAT, Figs. 1–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11895359/) and [creatine MRS, abstract](https://pubmed.ncbi.nlm.nih.gov/10484486/).
 - **Ascorbate plus alpha-tocopherol** has a human joint exposure observation with unusually low baseline vitamin C. If baseline depletion is absent, a one-band downgrade is defensible. The adult study cannot identify the benefit over C alone. The negative study in replete adults measured occipital tissue after intravenous ascorbate, a different route and compartment. [Combined supplementation, abstract](https://pubmed.ncbi.nlm.nih.gov/11461772/) and [replete adults, abstract](https://pubmed.ncbi.nlm.nih.gov/21674654/).

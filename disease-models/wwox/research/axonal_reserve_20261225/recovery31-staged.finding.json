@@ -1,0 +1,28 @@
+{
+  "id": "recovery31-staged",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery31.md",
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery31-steps",
+    "finding:sfn-pair"
+  ],
+  "context": "Research review 31. Does a synthesis deficit coexist with greater recycling capacity, and can timing change the value of induction?",
+  "endpoint": "Induction and substrate timing",
+  "finding": "The corrected rat report supports staged treatment with a glutathione readout and a seizure comparison against vehicle.",
+  "limits": "Neither incremental seizure control over each single nor benefit in WWOX was established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.31",
+  "evidence_sets": [
+    "pmid-31145451"
+  ],
+  "show_limits": true,
+  "pmid": "31145451",
+  "source_blob": "b38f2e00a86a7f15e5845b0b411d8f36099fcca7",
+  "line": 9
+}

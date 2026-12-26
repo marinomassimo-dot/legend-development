@@ -1,0 +1,28 @@
+{
+  "id": "recovery25-time",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery25.md",
+  "topics": [
+    "Creatine",
+    "Pyruvate",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery25-pediatric",
+    "finding:relay-choice"
+  ],
+  "context": "Research review 25. Does a low tissue transporter signal extend to PV cells, and does brain exposure imply phosphocreatine loading?",
+  "endpoint": "Prevention versus rescue",
+  "finding": "Figure 6 reports 2.6 times as many intact axons after local creatine pretreatment. Starting after injury did not reproduce protection.",
+  "limits": "Morphology after injury does not establish rapid PCr refill after ordinary work.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.25",
+  "evidence_sets": [
+    "pmid-22521466"
+  ],
+  "show_limits": true,
+  "pmid": "22521466",
+  "source_blob": "102cff9448dce9c5b6e3db17885f9e6e9d1b3ce6",
+  "line": 13
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery26-methyl",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery26.md",
+  "topics": [
+    "GAMT",
+    "Creatine",
+    "NNMT"
+  ],
+  "related": [
+    "finding:recovery26-disposal",
+    "finding:relay-glia"
+  ],
+  "context": "Research review 26. Does preserving energy enable NAD salvage, or could altered disposal explain the same endpoint?",
+  "endpoint": "Guanidinoacetate as a misleading proxy",
+  "finding": "Figure 5B reports a large fall in brain guanidinoacetate with creatine even in GAMT deficiency.",
+  "limits": "Reduced precursor abundance alone cannot establish methyl sparing via GAMT.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.26",
+  "evidence_sets": [
+    "pmid-42532849"
+  ],
+  "show_limits": true,
+  "pmid": "42532849",
+  "source_blob": "4c98b85c0f4f2599cd3d0aa2c6ebbaf9a1b75ad2",
+  "line": 11
+}

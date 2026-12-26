@@ -1,0 +1,27 @@
+{
+  "id": "recovery28-trigger",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery28.md",
+  "topics": [
+    "GABA",
+    "SLC22A15",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery28-composition"
+  ],
+  "context": "Research review 28. Can glial maturity, export and spatial distribution be distinguished from an interchangeable shortage of fuel?",
+  "endpoint": "Transport versus buffer artefact",
+  "finding": "GABA triggered SLC22A15-dependent release in a heterologous system with an EC50 around 0.8 mM. HEPES could also trigger release in Figures 3–5.",
+  "limits": "Buffer conditions and local concentrations matter. A physiological GABA signal from PV cells driving glial creatine supply remains speculative.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.28",
+  "evidence_sets": [
+    "pmid-39792585"
+  ],
+  "show_limits": true,
+  "pmid": "39792585",
+  "source_blob": "78d14317efd35b1fc926c186f6e50866181e722a",
+  "line": 9
+}

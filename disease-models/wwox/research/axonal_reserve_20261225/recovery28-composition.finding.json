@@ -1,0 +1,30 @@
+{
+  "id": "recovery28-composition",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery28.md",
+  "topics": [
+    "GAMT",
+    "SLC22A15",
+    "GJC2",
+    "SLC16A1"
+  ],
+  "related": [
+    "finding:relay-myelin",
+    "finding:recovery26-methyl"
+  ],
+  "context": "Research review 28. Can glial maturity, export and spatial distribution be distinguished from an interchangeable shortage of fuel?",
+  "endpoint": "Maturation denominator",
+  "finding": "Hippocampal and cortical Gamt ratios of 0.274 and 0.475 become 0.845 and 0.865 against MYRF, MAG and MOG. Relative Slc22a15 reaches 1.692 and 1.928. Relative Slc16a1 rises to 2.597 and 2.015 while Gjc2 falls to 0.481 and 0.537.",
+  "limits": "A common falling denominator can inflate several ratios. Sparse late nuclei cannot determine export.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.28",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "78d14317efd35b1fc926c186f6e50866181e722a",
+  "line": 7
+}

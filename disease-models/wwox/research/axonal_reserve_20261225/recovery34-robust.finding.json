@@ -1,0 +1,29 @@
+{
+  "id": "recovery34-robust",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery34.md",
+  "topics": [
+    "CKMT1",
+    "GCLM",
+    "GCLC",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery27-intersection",
+    "finding:recovery34-strain"
+  ],
+  "context": "Research review 34. Can one test distinguish oxidation-sensitive reserve loss from impaired NAD salvage while preserving useful inhibition?",
+  "endpoint": "Sensitivity without Nnt",
+  "finding": "GCL sum versus NT was 0.728–0.894 and Ckmt1 0.876–0.936 across single-litter omissions. At three and ten depth bands, four of 1,110 and two of 1,101 other targets matched both reductions against both controls.",
+  "limits": "Single-litter robustness does not guarantee separation. The two sign-flip counts for each respective endpoint against the average control were 44 and 30 of 256.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.34",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1bbb8094c85f1aa8e5df8537d7ceee0ae005c05d",
+  "line": 11
+}

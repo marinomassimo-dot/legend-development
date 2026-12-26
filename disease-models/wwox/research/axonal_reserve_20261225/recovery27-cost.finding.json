@@ -1,0 +1,30 @@
+{
+  "id": "recovery27-cost",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery27.md",
+  "topics": [
+    "NAC",
+    "Creatine",
+    "SLC7A11",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery27-intersection",
+    "finding:recovery27-reversible",
+    "finding:coupling-test"
+  ],
+  "context": "Research review 27. Could a redox-sensitive loss of creatine kinase activity link two apparent reserve defects?",
+  "endpoint": "A competing glutamate cost",
+  "finding": "Test whether NAC restores a reversible CK deficit while creatine supplies reserve. Local NAC raised rat hippocampal dialysate glutamate from 0.370 to 0.726 micromolar in Figure 4c.",
+  "limits": "An extracellular glutamate rise or reduced initial work can invalidate apparent functional recovery. This exposure does not predict WOREE risk.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.27",
+  "evidence_sets": [
+    "pmid-21490221"
+  ],
+  "show_limits": true,
+  "pmid": "21490221",
+  "source_blob": "51752487719d474e52edfd5da420360ec1b03eda",
+  "line": 13
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery32-flavin",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery32.md",
+  "topics": [
+    "FLAD1",
+    "AIFM2",
+    "Riboflavin",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery32-species",
+    "finding:cofactor-supply"
+  ],
+  "context": "Research review 32. Does the species used for inhibition support the attributed mechanism, and would additional ubiquinol improve the result?",
+  "endpoint": "Flavin availability versus protein retention",
+  "finding": "PV Flad1 was 1.000/1.068 and Aifm2 1.110/1.099. Matching mitochondrial read fraction changed Aifm2 to 0.969/1.062.",
+  "limits": "The small signal depends on selection. Nuclear abundance does not measure flavin occupancy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.32",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "b779161f025696b1fa2844cc635fd37ab5f88bb6",
+  "line": 11
+}

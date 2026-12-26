@@ -1,0 +1,27 @@
+{
+  "id": "recovery31-access",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery31.md",
+  "topics": [
+    "Sulforaphane",
+    "NAC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery31-staged"
+  ],
+  "context": "Research review 31. Does a synthesis deficit coexist with greater recycling capacity, and can timing change the value of induction?",
+  "endpoint": "Parent versus conjugate",
+  "finding": "Only five of 95 CSF samples had detectable parent sulforaphane in a small hemorrhage setting. SFN-NAC can arise by metabolism.",
+  "limits": "Samples are not independent participants. Detection of a conjugate cannot prove two administered compounds reach neurons together.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.31",
+  "evidence_sets": [
+    "pmid-39028412"
+  ],
+  "show_limits": true,
+  "pmid": "39028412",
+  "source_blob": "b38f2e00a86a7f15e5845b0b411d8f36099fcca7",
+  "line": 11
+}

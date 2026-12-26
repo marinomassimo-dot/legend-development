@@ -1,0 +1,27 @@
+{
+  "id": "recovery27-reversible",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery27.md",
+  "topics": [
+    "Creatine",
+    "Glutathione",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:recovery27-intersection"
+  ],
+  "context": "Research review 27. Could a redox-sensitive loss of creatine kinase activity link two apparent reserve defects?",
+  "endpoint": "A reversible lesion has a boundary",
+  "finding": "Glutathione reactivated isolated creatine kinase after some oxidative modifications. Peroxynitrite inactivation resisted reversal.",
+  "limits": "The preparation does not establish mitochondrial CKMT1 rescue in PV boutons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.27",
+  "evidence_sets": [
+    "pmid-9607305"
+  ],
+  "show_limits": true,
+  "pmid": "9607305",
+  "source_blob": "51752487719d474e52edfd5da420360ec1b03eda",
+  "line": 9
+}

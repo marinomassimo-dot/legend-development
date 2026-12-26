@@ -1,0 +1,27 @@
+{
+  "id": "recovery30-receptor",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery30.md",
+  "topics": [
+    "HCAR2",
+    "Ketones",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery30-bypass"
+  ],
+  "context": "Research review 30. Could a substrate downstream of mitochondrial pyruvate entry improve the next train beyond creatine alone?",
+  "endpoint": "A second route to lower network demand",
+  "finding": "A seizure effect depended on HCAR2 in the mouse comparison in Figure 6.",
+  "limits": "Reduced activity could spare ATP without improving oxidative refill.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.30",
+  "evidence_sets": [
+    "pmid-41305866"
+  ],
+  "show_limits": true,
+  "pmid": "41305866",
+  "source_blob": "70ef194324d7fce6be55d2630b5261469cb56b92",
+  "line": 11
+}

@@ -1,0 +1,34 @@
+{
+  "id": "recovery34-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "recovery34.md",
+  "topics": [
+    "NAC",
+    "Nicotinamide",
+    "Creatine",
+    "Glutathione",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery34-circuit",
+    "finding:recovery26-disposal",
+    "finding:recovery27-cost",
+    "finding:recovery30-receptor",
+    "finding:recovery31-staged",
+    "finding:recovery33-counter"
+  ],
+  "context": "Research review 34. Can one test distinguish oxidation-sensitive reserve loss from impaired NAD salvage while preserving useful inhibition?",
+  "endpoint": "Six conditions separate two explanations",
+  "finding": "Use a shared vehicle, creatine, NAC, NAM, NAC plus creatine and NAM plus creatine. If CK activity is oxidation-sensitive, NAC should restore activity and late function beyond each single. If salvage is limiting, NAM should improve new NAD and late function instead.",
+  "limits": "Either pathway may coexist or fail. The redox premise comes from isolated enzyme work. No comparison here established a therapeutic effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.34",
+  "evidence_sets": [
+    "pmid-9607305"
+  ],
+  "show_limits": true,
+  "pmid": "9607305",
+  "source_blob": "1bbb8094c85f1aa8e5df8537d7ceee0ae005c05d",
+  "line": 15
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery28-network",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery28.md",
+  "topics": [
+    "GJC2",
+    "SLC16A1",
+    "Pyruvate",
+    "Lactate"
+  ],
+  "related": [
+    "finding:recovery28-composition",
+    "finding:relay-glucose"
+  ],
+  "context": "Research review 28. Can glial maturity, export and spatial distribution be distinguished from an interchangeable shortage of fuel?",
+  "endpoint": "Spatial supply in white matter",
+  "finding": "In callosal aglycemia, oligodendroglial glucose support failed in eight of eight Cx47-deficient preparations. Joint transport blockade was more informative than MCT blockade alone in Figures 2 and 4–6.",
+  "limits": "White matter under substrate removal differs from cortical firing with glucose. Cx47 cannot substitute as evidence for neuronal Cx36.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.28",
+  "evidence_sets": [
+    "pmid-29490274"
+  ],
+  "show_limits": true,
+  "pmid": "29490274",
+  "source_blob": "78d14317efd35b1fc926c186f6e50866181e722a",
+  "line": 11
+}

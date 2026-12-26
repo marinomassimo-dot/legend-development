@@ -1,0 +1,28 @@
+{
+  "id": "recovery32-inhibitor",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery32.md",
+  "topics": [
+    "Perampanel",
+    "FSP1",
+    "Ubiquinol"
+  ],
+  "related": [
+    "finding:cofactor-pair",
+    "finding:recovery27-cost"
+  ],
+  "context": "Research review 32. Does the species used for inhibition support the attributed mechanism, and would additional ubiquinol improve the result?",
+  "endpoint": "Missing inhibitor control",
+  "finding": "The rat ischemia design used sham, injury, injury plus perampanel and injury plus perampanel with icFSP1. Methods and Figure 5 lack a corresponding inhibitor-only injury arm.",
+  "limits": "The design cannot separately estimate inhibitor toxicity and interaction. It did not test ubiquinol.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.32",
+  "evidence_sets": [
+    "pmid-41126967"
+  ],
+  "show_limits": true,
+  "pmid": "41126967",
+  "source_blob": "b779161f025696b1fa2844cc635fd37ab5f88bb6",
+  "line": 7
+}

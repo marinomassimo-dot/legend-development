@@ -1,0 +1,31 @@
+{
+  "id": "recovery27-intersection",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery27.md",
+  "topics": [
+    "PVALB",
+    "CKMT1",
+    "GCLC",
+    "GCLM",
+    "NNT"
+  ],
+  "related": [
+    "finding:recovery25-pv",
+    "finding:gclreserve-mosaic",
+    "finding:nnt-screen"
+  ],
+  "context": "Research review 27. Could a redox-sensitive loss of creatine kinase activity link two apparent reserve defects?",
+  "endpoint": "Joint RNA pattern",
+  "finding": "Matched cortical PV Gclc plus Gclm was 0.805 and 0.815, Ckmt1 0.895 and 0.891, Nnt 0.738 and 0.712. Of 1,118 other eligible guides grouped by target, three targets were at least as low on both GCL sum and Ckmt1 against both controls. None also met Nnt.",
+  "limits": "The intersection was chosen after inspection. Shared controls and a wide target panel preclude reading this count as a probability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.27",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "51752487719d474e52edfd5da420360ec1b03eda",
+  "line": 7
+}

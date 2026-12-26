@@ -1,0 +1,28 @@
+{
+  "id": "recovery26-brain",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery26.md",
+  "topics": [
+    "NAMPT",
+    "PVALB",
+    "Nicotinamide"
+  ],
+  "related": [
+    "finding:recovery26-salvage",
+    "finding:recovery25-pv"
+  ],
+  "context": "Research review 26. Does preserving energy enable NAD salvage, or could altered disposal explain the same endpoint?",
+  "endpoint": "Salvage transcript check",
+  "finding": "Cortical PV Nampt was 0.987 and 0.980 against the two controls. No Nnmt guide-arm molecules were recovered on this support.",
+  "limits": "Sparse nuclear detection cannot exclude local metabolism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.26",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4c98b85c0f4f2599cd3d0aa2c6ebbaf9a1b75ad2",
+  "line": 13
+}

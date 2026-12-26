@@ -1,0 +1,28 @@
+{
+  "id": "recovery33-counter",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery33.md",
+  "topics": [
+    "Ascorbate",
+    "Vitamin E",
+    "Lipid peroxidation"
+  ],
+  "related": [
+    "finding:recovery33-status",
+    "finding:recovery32-inhibitor"
+  ],
+  "context": "Research review 33. Can apparently strong joint exposure still be irrelevant when starting stores are adequate?",
+  "endpoint": "Biochemical and functional endpoints can separate",
+  "finding": "In an adult randomized study vitamin E plus C plus alpha-lipoic acid reduced CSF F2-isoprostanes by about 19% while cognitive scores declined faster.",
+  "limits": "A third agent, different disease and endpoint prevent attribution to the pair.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.33",
+  "evidence_sets": [
+    "pmid-22431837"
+  ],
+  "show_limits": true,
+  "pmid": "22431837",
+  "source_blob": "71d7d17a5905fc571b0ad9b2a9f363b4d06992d5",
+  "line": 11
+}

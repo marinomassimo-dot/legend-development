@@ -1,0 +1,30 @@
+{
+  "id": "recovery34-region",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery34.md",
+  "topics": [
+    "NNT",
+    "PVALB",
+    "NADPH",
+    "NADK2"
+  ],
+  "related": [
+    "finding:recovery27-intersection",
+    "finding:recovery31-steps",
+    "finding:nnt-strain"
+  ],
+  "context": "Research review 34. Can one test distinguish oxidation-sensitive reserve loss from impaired NAD salvage while preserving useful inhibition?",
+  "endpoint": "Opposite Nnt direction across neural populations",
+  "finding": "PV Nnt was 0.738/0.712 versus hippocampal excitatory 1.331/1.344. The matched difference in guide effects was −43.90/−48.03 CPM, lower in seven of eight litters. Six and four of 256 litter sign configurations were at least as extreme.",
+  "limits": "Region and lineage both change. Against other cortical inhibitory cells the corresponding counts are 78 and 106. This cannot identify selective PV vulnerability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.34",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1bbb8094c85f1aa8e5df8537d7ceee0ae005c05d",
+  "line": 7
+}

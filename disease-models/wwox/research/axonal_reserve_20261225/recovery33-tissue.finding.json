@@ -1,0 +1,31 @@
+{
+  "id": "recovery33-tissue",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery33.md",
+  "topics": [
+    "SLC23A2",
+    "Ascorbate",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery33-status",
+    "finding:ascshift-neuron"
+  ],
+  "context": "Research review 33. Can apparently strong joint exposure still be irrelevant when starting stores are adequate?",
+  "endpoint": "Transporter direction fails to transfer",
+  "finding": "Slc23a2 relative to neuronal markers was 1.001 in hippocampus and 0.626 in cortex versus 2.410 in organoids. Cortical PV estimates were 1.003/1.023.",
+  "limits": "These contrasts do not diagnose low ascorbate in WWOX neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.33",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "71d7d17a5905fc571b0ad9b2a9f363b4d06992d5",
+  "line": 9
+}

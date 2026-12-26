@@ -1,0 +1,28 @@
+{
+  "id": "recovery34-strain",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery34.md",
+  "topics": [
+    "NNT",
+    "NADPH",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery34-region",
+    "finding:nnt-deletion"
+  ],
+  "context": "Research review 34. Can one test distinguish oxidation-sensitive reserve loss from impaired NAD salvage while preserving useful inhibition?",
+  "endpoint": "An unknown genetic background can break the chain",
+  "finding": "The C57BL/6J Nnt deletion can uncouple an RNA signal from functional protein.",
+  "limits": "The mosaic methods alone cannot resolve the functional allele in every animal. No transhydrogenase activity was measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.34",
+  "evidence_sets": [
+    "pmid-16804088"
+  ],
+  "show_limits": true,
+  "pmid": "16804088",
+  "source_blob": "1bbb8094c85f1aa8e5df8537d7ceee0ae005c05d",
+  "line": 9
+}

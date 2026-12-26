@@ -174,3 +174,63 @@ Add AUT00206 (investigational drug) plus pyruvate on hold as a circuit compariso
 [Glial support, distal energy and effective inhibition](../axonal_reserve_20261225/relay.md) · [Assessment](2026-12-26.24.json)
 
 Two new investigational modulator combinations remain on hold. The [delivery order](delivery/2026-12-26.24.json) applies route and exposure constraints separately from mechanism priority. Read the [sensitivity analysis](delivery/README.md). Only use a sidecar matching the exact edition. Refresh it alongside each subsequent mechanism review.
+
+## 26 December · Review 25
+
+[Can creatine reach a working reserve?](../axonal_reserve_20261225/recovery25.md) · [Mechanism](2026-12-26.25.json) · [Delivery](delivery/2026-12-26.25.json)
+
+Measure intracellular creatine and absolute PCr before assigning failure to refill. If loading fails, additional recovery fuel cannot adjudicate the intended comparison.
+
+## 26 December · Review 26
+
+[What would nicotinamide add to creatine?](../axonal_reserve_20261225/recovery26.md) · [Mechanism](2026-12-26.26.json) · [Delivery](delivery/2026-12-26.26.json)
+
+Prefer this contrast if NAD recovery lags despite measured creatine loading. The [malonate lesion comparison](https://pubmed.ncbi.nlm.nih.gov/10727643/) supports testing the pair beyond creatine alone. It leaves sustained inhibition and superiority to both singles open.
+
+## 26 December · Review 27
+
+[Can thiol recovery preserve the creatine buffer?](../axonal_reserve_20261225/recovery27.md) · [Mechanism](2026-12-26.27.json) · [Delivery](delivery/2026-12-26.27.json)
+
+Move the comparison up for its ability to distinguish thiol-sensitive CK impairment from substrate limitation. Withdraw the promotion if CK activity is preserved, NAC cannot raise new GSH, or the result disappears when actual spike work is matched.
+
+## 26 December · Review 28
+
+[Does local support fail before neuronal uptake?](../axonal_reserve_20261225/recovery28.md) · [Mechanism](2026-12-26.28.json) · [Delivery](delivery/2026-12-26.28.json)
+
+Lower the priority of testing both fuels together as a substitute for glial delivery. Keep them separate as competing controls for pyruvate use. A glial rescue that survives removal of direct contact would reopen a diffusible route.
+
+## 26 December · Review 29
+
+[Two cells, two ionic constraints](../axonal_reserve_20261225/recovery29.md) · [Mechanism](2026-12-26.29.json) · [Delivery](delivery/2026-12-26.29.json)
+
+Keep all three Kv3 comparisons on hold. Test the sign of inhibition before treating increased interneuron firing as success. Measure presynaptic transporter flux and postsynaptic chloride separately.
+
+## 26 December · Review 30
+
+[Can a ketone fuel recharge the buffer?](../axonal_reserve_20261225/recovery30.md) · [Mechanism](2026-12-26.30.json) · [Delivery](delivery/2026-12-26.30.json)
+
+Add D-BHB plus creatine as a conditional substrate comparison. Do not select it from RNA alone. A first-train reduction without faster recovery ends the energy claim.
+
+## 26 December · Review 31
+
+[Does more substrate reach newly made glutathione?](../axonal_reserve_20261225/recovery31.md) · [Mechanism](2026-12-26.31.json) · [Delivery](delivery/2026-12-26.31.json)
+
+A rise in the intermediate with little new glutathione would redirect attention toward the second synthesis step. If new GSH rises but NADPH recovery worsens, check recycling demand before adding another inducer.
+
+## 26 December · Review 32
+
+[Is an apparent FSP1 effect a drug interaction?](../axonal_reserve_20261225/recovery32.md) · [Mechanism](2026-12-26.32.json) · [Delivery](delivery/2026-12-26.32.json)
+
+Add the perampanel pair on hold. A lower injury marker at lower spike output does not answer the recovery question. Preserve the riboflavin comparison as a test of pathway function.
+
+## 26 December · Review 33
+
+[When does paired CSF evidence travel?](../axonal_reserve_20261225/recovery33.md) · [Mechanism](2026-12-26.33.json) · [Delivery](delivery/2026-12-26.33.json)
+
+C plus E has the most direct joint central measurement among the first delivery group. It has no demonstrated advantage over replenishing a single limiting component in WOREE.
+
+## 26 December · Review 34
+
+[Which recovery comparison survives the counterchecks?](../axonal_reserve_20261225/recovery34.md) · [Mechanism](2026-12-26.34.json) · [Delivery](delivery/2026-12-26.34.json)
+
+Start the six-condition comparison only after confirming loading and a late deficit. If first recruitment or chloride fails first, resolve that before assigning an energy mechanism. Keep NAC plus sulforaphane and NAM plus pyruvate first for the distinct questions of inducible synthesis and salvage. Under a strict requirement for joint central exposure outside low baseline states, none of the A comparisons survives. The two rankings answer different research questions.

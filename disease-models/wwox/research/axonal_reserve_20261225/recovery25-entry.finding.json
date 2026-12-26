@@ -1,0 +1,30 @@
+{
+  "id": "recovery25-entry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery25.md",
+  "topics": [
+    "SLC6A8",
+    "Creatine",
+    "PVALB"
+  ],
+  "related": [
+    "finding:relay-reserve",
+    "finding:loading"
+  ],
+  "context": "Research review 25. Does a low tissue transporter signal extend to PV cells, and does brain exposure imply phosphocreatine loading?",
+  "endpoint": "Transporter transfer",
+  "finding": "SLC6A8 relative to four neuronal markers was 0.745 in P17 hippocampus and 0.499 in cortex but 1.840 in human organoids. Single omissions gave 0.592–0.879, 0.425–0.617 and 1.629–2.045.",
+  "limits": "Regional bulk RNA cannot identify uptake. The six organoids represent one line.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.25",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "102cff9448dce9c5b6e3db17885f9e6e9d1b3ce6",
+  "line": 7
+}

@@ -1,0 +1,31 @@
+{
+  "id": "recovery30-capacity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery30.md",
+  "topics": [
+    "BDH1",
+    "OXCT1",
+    "MPC1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery25-pv",
+    "finding:recovery28-network"
+  ],
+  "context": "Research review 30. Could a substrate downstream of mitochondrial pyruvate entry improve the next train beyond creatine alone?",
+  "endpoint": "Cell selection changes the bypass premise",
+  "finding": "PV Bdh1, Oxct1 and Mpc1 ratios were 1.129/1.074, 1.034/1.027 and 0.993/0.970. In P17 cortex Bdh1 and Oxct1 relative to Mpc1 were 0.729 and 0.540. Human organoid values were 1.105 and 0.987.",
+  "limits": "No consistent substrate preference or specific cortical PV pyruvate entry defect follows.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.30",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "70ef194324d7fce6be55d2630b5261469cb56b92",
+  "line": 7
+}

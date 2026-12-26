@@ -1,0 +1,28 @@
+{
+  "id": "recovery27-alternative",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery27.md",
+  "topics": [
+    "NAC",
+    "Creatine",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery27-reversible",
+    "finding:recovery26-salvage"
+  ],
+  "context": "Research review 27. Could a redox-sensitive loss of creatine kinase activity link two apparent reserve defects?",
+  "endpoint": "Tissue protection can spare two pools",
+  "finding": "NAC preserved regional CK activity in a renal injury model.",
+  "limits": "No combination or neuronal mechanism follows. General injury reduction could preserve both ATP and glutathione.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.27",
+  "evidence_sets": [
+    "pmid-18304734"
+  ],
+  "show_limits": true,
+  "pmid": "18304734",
+  "source_blob": "51752487719d474e52edfd5da420360ec1b03eda",
+  "line": 11
+}

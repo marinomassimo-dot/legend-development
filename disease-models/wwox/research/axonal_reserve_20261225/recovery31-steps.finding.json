@@ -1,0 +1,30 @@
+{
+  "id": "recovery31-steps",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery31.md",
+  "topics": [
+    "GCLC",
+    "GCLM",
+    "GSS",
+    "GSR",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery27-intersection",
+    "finding:gclreserve-test"
+  ],
+  "context": "Research review 31. Does a synthesis deficit coexist with greater recycling capacity, and can timing change the value of induction?",
+  "endpoint": "Synthesis and recycling point in different directions",
+  "finding": "PV Gclc was 0.799/0.823, Gclm 0.811/0.806, Gss 0.769/0.728 and Gsr 1.140/1.157. Gss had only 29 guide-arm UMIs.",
+  "limits": "These genes share the same screen. GSR RNA cannot show glutathione recycling flux or NADPH sufficiency.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.31",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "b38f2e00a86a7f15e5845b0b411d8f36099fcca7",
+  "line": 7
+}

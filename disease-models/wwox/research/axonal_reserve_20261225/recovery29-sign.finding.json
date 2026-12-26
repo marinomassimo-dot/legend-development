@@ -1,0 +1,29 @@
+{
+  "id": "recovery29-sign",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery29.md",
+  "topics": [
+    "PVALB",
+    "SLC12A5",
+    "GABA",
+    "AUT00206"
+  ],
+  "related": [
+    "finding:recovery29-chloride",
+    "finding:coupling-timing"
+  ],
+  "context": "Research review 29. Could impaired chloride handling limit both presynaptic creatine loading and the postsynaptic effect of GABA?",
+  "endpoint": "Timing changes the effect of PV recruitment",
+  "finding": "In a mouse ictal model immediate PV activation shortened events by 34.5%. Delayed activation prolonged them by 35.1%. Principal-cell KCC2 prevented the extension in Figures 3 and 5.",
+  "limits": "This is a different circuit challenge. It cannot identify the Baylor compound or establish a WWOX transport defect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.29",
+  "evidence_sets": [
+    "pmid-30874549"
+  ],
+  "show_limits": true,
+  "pmid": "30874549",
+  "source_blob": "5714f7e449419fdd21068235d5639df8fa2e732b",
+  "line": 11
+}

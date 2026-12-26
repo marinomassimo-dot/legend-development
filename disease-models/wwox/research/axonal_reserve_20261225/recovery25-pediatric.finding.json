@@ -1,0 +1,28 @@
+{
+  "id": "recovery25-pediatric",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery25.md",
+  "topics": [
+    "Creatine",
+    "Phosphocreatine",
+    "SLC6A8"
+  ],
+  "related": [
+    "finding:recovery25-pv",
+    "finding:relay-delivery"
+  ],
+  "context": "Research review 25. Does a low tissue transporter signal extend to PV cells, and does brain exposure imply phosphocreatine loading?",
+  "endpoint": "Age and compartment",
+  "finding": "A short comparative loading study detected higher muscle PCr in children but no significant brain PCr increase.",
+  "limits": "An unresolved change over seven days leaves slower accumulation open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.25",
+  "evidence_sets": [
+    "pmid-28572496"
+  ],
+  "show_limits": true,
+  "pmid": "28572496",
+  "source_blob": "102cff9448dce9c5b6e3db17885f9e6e9d1b3ce6",
+  "line": 11
+}

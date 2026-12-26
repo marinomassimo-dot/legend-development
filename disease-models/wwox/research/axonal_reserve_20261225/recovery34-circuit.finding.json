@@ -1,0 +1,32 @@
+{
+  "id": "recovery34-circuit",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "recovery34.md",
+  "topics": [
+    "GJD2",
+    "SARM1",
+    "NMNAT2",
+    "PVALB",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery34-robust",
+    "finding:recovery29-sign",
+    "finding:coupling-test",
+    "finding:receiver-test"
+  ],
+  "context": "Research review 34. Can one test distinguish oxidation-sensitive reserve loss from impaired NAD salvage while preserving useful inhibition?",
+  "endpoint": "Can a circuit rescue mask an axonal deficit?",
+  "finding": "PV Gjd2 was 0.965/0.971, Sarm1 1.138/1.152 and co-detection 0.988/1.022. Check whether a network response improves despite persistent cell-level failure.",
+  "limits": "Co-detection does not establish a Cx36 junction, metabolite passage, SARM1 activity or protection of an uncorrected neuron.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.34",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1bbb8094c85f1aa8e5df8537d7ceee0ae005c05d",
+  "line": 13
+}

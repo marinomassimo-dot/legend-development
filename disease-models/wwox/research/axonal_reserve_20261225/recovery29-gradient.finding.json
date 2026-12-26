@@ -1,0 +1,28 @@
+{
+  "id": "recovery29-gradient",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery29.md",
+  "topics": [
+    "SLC6A8",
+    "Creatine",
+    "SLC12A5"
+  ],
+  "related": [
+    "finding:recovery25-entry",
+    "finding:recovery25-pv"
+  ],
+  "context": "Research review 29. Could impaired chloride handling limit both presynaptic creatine loading and the postsynaptic effect of GABA?",
+  "endpoint": "An equilibrium stress test",
+  "finding": "Using the CRT transport model in Figure 4 at 310 K, the illustrative creatine concentration ceiling falls from 77,953 to 4,609 when intracellular Na and Cl rise from 10 and 5 to 20 and 10 mM and voltage shifts from −75 to −55 mV.",
+  "limits": "Even the −45 mV, 30 and 20 mM case gives 704, above a hypothetical ratio of 500. A fall in driving force alone fails to establish arrested uptake.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.29",
+  "evidence_sets": [
+    "pmid-35837012"
+  ],
+  "show_limits": true,
+  "pmid": "35837012",
+  "source_blob": "5714f7e449419fdd21068235d5639df8fa2e732b",
+  "line": 7
+}

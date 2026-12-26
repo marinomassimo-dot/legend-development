@@ -1,0 +1,28 @@
+{
+  "id": "recovery30-bypass",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery30.md",
+  "topics": [
+    "MPC1",
+    "SLC16A7",
+    "Ketones",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery30-capacity"
+  ],
+  "context": "Research review 30. Could a substrate downstream of mitochondrial pyruvate entry improve the next train beyond creatine alone?",
+  "endpoint": "Mitochondrial bypass with an entry condition",
+  "finding": "Beta-hydroxybutyrate improved bioenergetic and excitability readouts after neuronal Mpc1 loss in Figures 1 and 5.",
+  "limits": "This model changes MPC directly. It does not remove a surface monocarboxylate barrier, test creatine or match human exposures.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.30",
+  "evidence_sets": [
+    "pmid-35188099"
+  ],
+  "show_limits": true,
+  "pmid": "35188099",
+  "source_blob": "70ef194324d7fce6be55d2630b5261469cb56b92",
+  "line": 9
+}

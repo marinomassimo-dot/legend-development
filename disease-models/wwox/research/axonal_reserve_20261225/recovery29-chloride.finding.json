@@ -1,0 +1,31 @@
+{
+  "id": "recovery29-chloride",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery29.md",
+  "topics": [
+    "SLC12A5",
+    "PVALB",
+    "SLC6A8"
+  ],
+  "related": [
+    "finding:recovery29-gradient",
+    "finding:coupling-circuit"
+  ],
+  "context": "Research review 29. Could impaired chloride handling limit both presynaptic creatine loading and the postsynaptic effect of GABA?",
+  "endpoint": "Which cell lost chloride control?",
+  "finding": "Neuronal-marker-relative Slc12a5 was 0.755 and 0.608 in P17 hippocampus and cortex but 2.311 in organoids. Mosaic cortical PV ratios were 1.033 and 1.026.",
+  "limits": "PV RNA cannot reveal chloride in the recipient pyramidal cell.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.29",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "5714f7e449419fdd21068235d5639df8fa2e732b",
+  "line": 9
+}

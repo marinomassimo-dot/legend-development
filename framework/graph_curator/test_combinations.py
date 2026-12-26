@@ -108,7 +108,13 @@ class CombinationReviewTests(unittest.TestCase):
         record = atlas.ranks("resilience", 1, "delivery")["ranking"][0]
         self.assertEqual((record["id"], record["rank"], record["base_rank"]), ("abc", 1, 3))
         self.assertEqual(atlas.ranks("combinations", 1, "access and feasibility", 3)["ranking"][0]["rank"], None)
-        for i, delta in [(0, dict(id="ab")), (1, dict(rank=3)), (0, dict(components=["A","B"])),
+        view["rows"][0].update(mechanism_band=0, delivery_penalty=0, mechanism_change="Baseline",
+                               impact="Same exposure", delivery_history=[
+                                   dict(edition=1, prior=None, rank=1, status="New", impact="Exposure only")])
+        file.write_text(json.dumps(view))
+        self.assertIn("Exposure only", render(read_reviews(self.root, "r", self.nodes), self.nodes))
+        for i, delta in [(0, dict(mechanism_change="Weakened")), (0, dict(delivery_penalty=1)),
+                         (0, dict(id="ab")), (1, dict(rank=3)), (0, dict(components=["A","B"])),
                          (3, dict(rank=4, tier="C")), (0, dict(base_rank=2))]:
             bad = deepcopy(view)
             bad["rows"][i].update(delta)
