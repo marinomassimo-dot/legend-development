@@ -1,0 +1,29 @@
+{
+  "id": "vitamin-ce-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "vitamin-ce.md",
+  "source_blob": "9bf617d2067467002011abe34a62188bd13d7536",
+  "line": 25,
+  "topics": [
+    "SLC23A2",
+    "SLC2A1",
+    "SLC2A3",
+    "Ascorbic acid"
+  ],
+  "related": [
+    "finding:vitamin-ce-transport",
+    "finding:vitamin-ce-human"
+  ],
+  "context": "P17 pooled hippocampal excitatory nuclei, three selections.",
+  "endpoint": "Transporter direction across gates.",
+  "finding": "Slc23a2 0.894–0.916 and Slc2a3 0.796–0.869, but Slc2a1 1.411–1.515.",
+  "limits": "One pool per group, no independent animal replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.05",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

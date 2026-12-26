@@ -1,0 +1,28 @@
+{
+  "id": "vitamin-ce-retention",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "vitamin-ce.md",
+  "source_blob": "9bf617d2067467002011abe34a62188bd13d7536",
+  "line": 11,
+  "topics": [
+    "Ascorbic acid",
+    "Alpha-tocopherol",
+    "Membrane protection"
+  ],
+  "related": [
+    "finding:vitamin-ce-culture",
+    "finding:vitamin-ce-output"
+  ],
+  "context": "Differentiated SH-SY5Y cells, ferricyanide stress, abstract.",
+  "endpoint": "Tocopherol retention and lipid peroxidation.",
+  "finding": "Ascorbate spared alpha-tocopherol and reduced membrane lipid peroxidation.",
+  "limits": "Cannot separate reduced initial oxidation from direct regeneration.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.05",
+  "evidence_sets": [
+    "pmid-12763044"
+  ],
+  "show_limits": true,
+  "pmid": "12763044"
+}

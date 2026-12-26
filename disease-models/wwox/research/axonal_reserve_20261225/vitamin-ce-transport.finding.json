@@ -1,0 +1,30 @@
+{
+  "id": "vitamin-ce-transport",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "vitamin-ce.md",
+  "source_blob": "9bf617d2067467002011abe34a62188bd13d7536",
+  "line": 23,
+  "topics": [
+    "SLC23A2",
+    "SLC2A1",
+    "SLC2A3",
+    "Ascorbic acid",
+    "WWOX"
+  ],
+  "related": [
+    "finding:idh1-local",
+    "finding:vitamin-ce-transfer"
+  ],
+  "context": "Hippocampal glutamatergic guide nuclei and two matched controls.",
+  "endpoint": "Transporter RNA.",
+  "finding": "Slc23a2 1.145 and 1.121 with 301 guide UMIs. Slc2a1 1.460 and 1.358 with 21 UMIs.",
+  "limits": "Shared guide group, sparse Slc2a1, no flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.05",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

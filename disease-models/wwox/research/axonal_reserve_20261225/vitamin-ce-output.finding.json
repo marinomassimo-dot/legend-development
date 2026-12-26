@@ -1,0 +1,28 @@
+{
+  "id": "vitamin-ce-output",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "vitamin-ce.md",
+  "source_blob": "9bf617d2067467002011abe34a62188bd13d7536",
+  "line": 17,
+  "topics": [
+    "Ascorbic acid",
+    "Hippocampus",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:vitamin-ce-single",
+    "finding:pgd-protection"
+  ],
+  "context": "Mouse CA1, acute bath ascorbate, Figs. 1, 2 and 4.",
+  "endpoint": "Absolute evoked response and paired-pulse ratio.",
+  "finding": "First and second responses fell despite no detected change in their ratio. The fibre volley was also smaller.",
+  "limits": "No vitamin E or WWOX arm. No evidence of clinical impairment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.05",
+  "evidence_sets": [
+    "pmid-35276972"
+  ],
+  "show_limits": true,
+  "pmid": "35276972"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "vitamin-ce-oxidized",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "vitamin-ce.md",
+  "source_blob": "9bf617d2067467002011abe34a62188bd13d7536",
+  "line": 19,
+  "topics": [
+    "Dehydroascorbate",
+    "Ascorbic acid",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:vitamin-ce-transport",
+    "finding:vitamin-ce-output"
+  ],
+  "context": "Stressed neuronal cultures, abstract.",
+  "endpoint": "Oxidized vitamin and cell survival.",
+  "finding": "Dehydroascorbate aggravated cell loss. Glial cells mitigated it.",
+  "limits": "Different redox form and model. No evidence for this effect in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.05",
+  "evidence_sets": [
+    "pmid-26497038"
+  ],
+  "show_limits": true,
+  "pmid": "26497038"
+}

@@ -54,3 +54,9 @@ A conditional trimethyl isocitrate plus NAC comparison joins the experimental pr
 [Glial induction and the glutamate trade-off](../axonal_reserve_20261225/sfn.md) · [Assessment](2026-12-26.04.json)
 
 The glial rationale for pyruvate plus sulforaphane strengthens at 12. No direct combination result supports a higher tier. NAC plus sulforaphane remains a leading comparison with unresolved net glutamate exposure. Nuclear NRF2 binding and nascent RNA tracks come from the same study.
+
+## 26 December · Review 5
+
+[Vitamin C, vitamin E and preserved activity](../axonal_reserve_20261225/vitamin-ce.md) · [Assessment](2026-12-26.05.json)
+
+The pair stays at 6. A culture comparison supports the membrane branch, but retaining the paired response ratio can conceal loss of both absolute responses. The earlier riboflavin plus ascorbate comparison remains on hold.

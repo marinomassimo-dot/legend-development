@@ -1,0 +1,28 @@
+{
+  "id": "vitamin-ce-single",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "vitamin-ce.md",
+  "source_blob": "9bf617d2067467002011abe34a62188bd13d7536",
+  "line": 13,
+  "topics": [
+    "Ascorbic acid",
+    "Alpha-tocopherol",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:pgd-protection",
+    "finding:vitamin-ce-output"
+  ],
+  "context": "Rat provoked seizures, prior exposure, Fig. 5A and Results.",
+  "endpoint": "GSH/GSSG and seizure behaviour.",
+  "finding": "Ratios 7.50 with saline, 23.9 with C, 28.3 with E versus 60.8 in controls. No detected improvement in severity or duration.",
+  "limits": "No pair arm. Fig. 4A isoprostane legend gives p=0.13 for the overall comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.05",
+  "evidence_sets": [
+    "pmid-37767398"
+  ],
+  "show_limits": true,
+  "pmid": "37767398"
+}

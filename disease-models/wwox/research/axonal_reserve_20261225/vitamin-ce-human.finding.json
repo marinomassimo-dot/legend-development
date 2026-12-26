@@ -1,0 +1,30 @@
+{
+  "id": "vitamin-ce-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "vitamin-ce.md",
+  "source_blob": "9bf617d2067467002011abe34a62188bd13d7536",
+  "line": 25,
+  "topics": [
+    "SLC23A2",
+    "SLC2A1",
+    "SLC2A3",
+    "TTPA",
+    "Cerebral organoids"
+  ],
+  "related": [
+    "finding:vitamin-ce-transfer",
+    "finding:idh1-human"
+  ],
+  "context": "WiBR3 human organoids KO vs WT, bulk.",
+  "endpoint": "Transporter and carrier RNA.",
+  "finding": "SLC23A2 1.676, SLC2A3 2.313 and SLC2A1 2.633. TTPA depends on the reference.",
+  "limits": "One background. No attribution of glucose or vitamin transport to a cell type.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.05",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}
