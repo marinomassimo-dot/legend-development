@@ -1,0 +1,34 @@
+{
+  "id": "axon-mas",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle.md",
+  "source_blob": "595a0a55ffc985b35161d4e1d37c951b3c009b9e",
+  "line": 9,
+  "topics": [
+    "SLC25A12",
+    "MPC1",
+    "MPC2",
+    "Malate-aspartate shuttle",
+    "WWOX"
+  ],
+  "related": [
+    "finding:axon-salvage",
+    "finding:axon-development",
+    "finding:axon-fuel",
+    "finding:axon-ldh"
+  ],
+  "context": "P17 excitatory-enriched hippocampal nuclei. One pool per genotype.",
+  "endpoint": "Mpc1 relative to Slc25a12 across three selections.",
+  "finding": "Loss/control 0.615–0.720. Only three or four of six shuttle transcripts fall against the mitochondrial reference.",
+  "limits": "Shared nuclei. Tissue MPC1/MPC2 goes the opposite way. No measured transport or capacity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "axon-aralar",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle.md",
+  "source_blob": "595a0a55ffc985b35161d4e1d37c951b3c009b9e",
+  "line": 57,
+  "topics": [
+    "SLC25A12",
+    "Pyruvate",
+    "Malate-aspartate shuttle"
+  ],
+  "related": [
+    "finding:axon-mas",
+    "finding:axon-backup",
+    "finding:axon-entry"
+  ],
+  "context": "Aralar-null cortical mouse neurons. Figs. 3K–L and 5A–B.",
+  "endpoint": "Cytosolic pyruvate response and separate respiratory challenge.",
+  "finding": "NMDA-induced peak pyruvate response fell 44%. Added pyruvate restored carbachol-stimulated respiration.",
+  "limits": "Separate challenges. An upstream supply defect can resemble a mitochondrial response to fuel.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "aralar-35387872"
+  ],
+  "show_limits": true,
+  "pmid": "35387872"
+}

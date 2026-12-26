@@ -1,0 +1,32 @@
+{
+  "id": "axon-poolcheck",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle.md",
+  "source_blob": "595a0a55ffc985b35161d4e1d37c951b3c009b9e",
+  "line": 42,
+  "topics": [
+    "Pyruvate",
+    "Nicotinamide",
+    "NAD+",
+    "NADH",
+    "LDH"
+  ],
+  "related": [
+    "finding:axon-ldhactivity",
+    "finding:axon-pair",
+    "finding:axon-redoxlimit",
+    "finding:axon-parpfuel"
+  ],
+  "context": "Mouse cortical cultures after zinc, Table 2.",
+  "endpoint": "Sum of group means for NAD+ and NADH, nmol per plate.",
+  "finding": "2.19 with zinc, 4.902 with pyruvate and 5.27 with NAM. Simple redistribution of a fixed depleted pool cannot account for this difference.",
+  "limits": "Separate cultures. Cell retention, pool preservation and synthesis remain alternatives. No pair tested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "cortical-zinc-10777777"
+  ],
+  "show_limits": true,
+  "pmid": "10777777"
+}

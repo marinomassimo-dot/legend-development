@@ -101,3 +101,5 @@ done
 [Independent challenges](challenge_state.md) tests age and an alternative genetic perturbation, and checks whether a successful SARM1 injury control predicts recovery during repeated stimulation.
 
 [Raw-read challenge](reads.md) rechecks the six organoid libraries and the apparent advantage of a riboside precursor. [Compound and substrate review](fuel.md) asks whether mitochondrial NAD, SIRT3 and pyruvate use constrain repeat output, and whether CoQ10 adds anything beyond the pair.
+
+[Why pyruvate can help for different reasons](shuttle.md) checks age, LDH subunits, shuttle compensation and the difference between total NAD(H) and redox recycling.

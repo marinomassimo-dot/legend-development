@@ -1,0 +1,28 @@
+{
+  "id": "axon-ldhactivity",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle.md",
+  "source_blob": "595a0a55ffc985b35161d4e1d37c951b3c009b9e",
+  "line": 38,
+  "topics": [
+    "WWOX",
+    "LDH",
+    "Lactate"
+  ],
+  "related": [
+    "finding:axon-ldh",
+    "finding:axon-poolcheck"
+  ],
+  "context": "WWOX loss in a human fibroblast line. Fig. 5c–d.",
+  "endpoint": "Normoxia with high glucose.",
+  "finding": "Higher LDH activity and lactate versus control.",
+  "limits": "Different environment and cell type. No neuronal flux or activity recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "wwox-35328751"
+  ],
+  "show_limits": true,
+  "pmid": "35328751"
+}

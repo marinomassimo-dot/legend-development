@@ -1,0 +1,32 @@
+{
+  "id": "axon-ldh",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle.md",
+  "source_blob": "595a0a55ffc985b35161d4e1d37c951b3c009b9e",
+  "line": 26,
+  "topics": [
+    "WWOX",
+    "LDHB",
+    "LDHA",
+    "NAD+",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:axon-development",
+    "finding:axon-regionalldh",
+    "finding:axon-mas",
+    "finding:axon-reads"
+  ],
+  "context": "One WiBR3 background, four KO and two WT.",
+  "endpoint": "Geometric LDHB/LDHA ratio, KO versus WT.",
+  "finding": "0.777 with single omissions 0.660–0.916. Both subunit signals increase against mitochondrial references.",
+  "limits": "Relative RNA only. No LDH activity or direction of the reversible reaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

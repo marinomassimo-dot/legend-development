@@ -1,0 +1,31 @@
+{
+  "id": "axon-development",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle.md",
+  "source_blob": "595a0a55ffc985b35161d4e1d37c951b3c009b9e",
+  "line": 22,
+  "topics": [
+    "MPC1",
+    "MPC2",
+    "LDHA",
+    "LDHB",
+    "Maturation"
+  ],
+  "related": [
+    "finding:axon-mas",
+    "finding:axon-h9",
+    "finding:axon-ldh"
+  ],
+  "context": "H9 reference organoids, two libraries per age.",
+  "endpoint": "Early versus late, matched identity and depth.",
+  "finding": "MPC1/MPC2 ratios 0.578 in GAD and 0.593 in VGLUT profiles. LDHB/LDHA higher early in each.",
+  "limits": "Age is confounded with processing. Different background from the WWOX comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "36202854"
+}

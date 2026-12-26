@@ -1,0 +1,31 @@
+{
+  "id": "axon-parpfuel",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle.md",
+  "source_blob": "595a0a55ffc985b35161d4e1d37c951b3c009b9e",
+  "line": 55,
+  "topics": [
+    "PARP1",
+    "Pyruvate",
+    "Glycolysis",
+    "NAD+",
+    "ATP"
+  ],
+  "related": [
+    "finding:axon-poolcheck",
+    "finding:axon-fuel",
+    "finding:axon-select"
+  ],
+  "context": "Neurons after PARP activation. Fig. 4C–F.",
+  "endpoint": "Glycolytic rate and energy status after washout.",
+  "finding": "Pyruvate improved ATP without restoring glycolytic rate. NAD+ restored both.",
+  "limits": "Damage paradigm. No axonal NAD localization or repeated output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "parp-neurons-20181594"
+  ],
+  "show_limits": true,
+  "pmid": "20181594"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "axon-regionalldh",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "shuttle.md",
+  "source_blob": "595a0a55ffc985b35161d4e1d37c951b3c009b9e",
+  "line": 28,
+  "topics": [
+    "WWOX",
+    "LDHA",
+    "LDHB",
+    "SLC16A7",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:axon-ldh",
+    "finding:axon-peers",
+    "finding:axon-mosaic"
+  ],
+  "context": "Hippocampal glutamatergic cells. Overlap weight 100 per arm in a mosaic screen.",
+  "endpoint": "Matched Wwox versus non-targeting and safe-targeting.",
+  "finding": "Ldhb/Ldha 0.848 and 0.730. Detection ratios 1.030 and 0.950. Slc16a7 increases by the depth-normalized measure.",
+  "limits": "Post hoc. Uses the same eight litters as the earlier Ckb/Nadk2 comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "axon-backup",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "shuttle.md",
+  "source_blob": "595a0a55ffc985b35161d4e1d37c951b3c009b9e",
+  "line": 57,
+  "topics": [
+    "GPD2",
+    "ATP",
+    "Pyruvate",
+    "Malate-aspartate shuttle"
+  ],
+  "related": [
+    "finding:axon-aralar",
+    "finding:axon-fuel",
+    "finding:axon-redoxlimit"
+  ],
+  "context": "Hippocampal neurons. Figs. 6–7.",
+  "endpoint": "ATP/ADP recovery after stimulation.",
+  "finding": "A glycerol phosphate shuttle contribution becomes apparent when the malate-aspartate shuttle and mitochondrial calcium uptake are blocked together.",
+  "limits": "Pharmacological context includes added pyruvate. No evidence that riboflavin increases this reserve in WWOX deficiency.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "g3ps-neurons-35999055"
+  ],
+  "show_limits": true,
+  "pmid": "35999055"
+}
