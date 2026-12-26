@@ -1,0 +1,32 @@
+{
+  "id": "converge-glia",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 51,
+  "topics": [
+    "Sulforaphane",
+    "Astrocytes",
+    "GCLM",
+    "PGD",
+    "NADK2",
+    "NNT"
+  ],
+  "related": [
+    "finding:sfn-pgd",
+    "finding:converge-baseline",
+    "finding:converge-chip"
+  ],
+  "context": "GSE237422 neonatal cortical astrocytes, two nascent RNA tracks per condition.",
+  "endpoint": "SFN/vehicle with and without cytokines.",
+  "finding": "Nadk2 rises about 1.85-fold in both settings. No consistent doubling of Nadk, Nadk2, Nnt, Prps1/2 or Nampt alongside Pgd and Gclm.",
+  "limits": "Cultured in high glucose. No WWOX or pyruvate arm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

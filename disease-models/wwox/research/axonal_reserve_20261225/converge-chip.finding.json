@@ -1,0 +1,30 @@
+{
+  "id": "converge-chip",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 69,
+  "topics": [
+    "NRF2",
+    "NFE2L2",
+    "NAMPT",
+    "NADK2",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:converge-baseline",
+    "finding:sfn-chip"
+  ],
+  "context": "GSE237423, related glial NRF2 ChIP tracks.",
+  "endpoint": "Two kb around selected start.",
+  "finding": "Nadk2 signal rises 2.06 and 2.22, or 1.30 and 1.26 after reference adjustment. Nampt coverage also rises in both settings.",
+  "limits": "No input-corrected assignment of causal binding or independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

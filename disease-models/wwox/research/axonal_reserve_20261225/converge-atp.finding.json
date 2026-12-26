@@ -1,0 +1,31 @@
+{
+  "id": "converge-atp",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 33,
+  "topics": [
+    "GCLM",
+    "GCLC",
+    "ATP",
+    "NADK",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:converge-kinase",
+    "finding:gclreserve-scenario",
+    "finding:converge-test"
+  ],
+  "context": "Recombinant mouse GCL compared with separate rat astrocyte kinase kinetics.",
+  "endpoint": "Illustrative ATP change from 3 to 1 mM.",
+  "finding": "At fixed GSH the model retains 56% for GCLC, 72% with GCLM and 51% for kinase. Falling GSH can offset GCL feedback inhibition.",
+  "limits": "Different assays and starting rates. Neither ATP trajectory nor assembly measured in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-16081425"
+  ],
+  "show_limits": true,
+  "pmid": "16081425"
+}

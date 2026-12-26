@@ -1,0 +1,30 @@
+{
+  "id": "converge-guide",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 23,
+  "topics": [
+    "RPIA",
+    "GCLM",
+    "WWOX",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:converge-cell",
+    "finding:ribose-mosaic",
+    "finding:converge-matrix"
+  ],
+  "context": "Postnatal mosaic Wwox guides in hippocampal glutamatergic nuclei.",
+  "endpoint": "Guide relative to non-target and safe-target references.",
+  "finding": "Rpia 0.704 and 0.705. Gclm/Gclc 1.263 and 0.994. Joint detection of Rpia and Gclm in 18/101 supported guide nuclei.",
+  "limits": "Guide nuclei shared across both contrasts. No verified complete deletion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

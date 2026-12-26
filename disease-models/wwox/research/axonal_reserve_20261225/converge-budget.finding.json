@@ -1,0 +1,30 @@
+{
+  "id": "converge-budget",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 29,
+  "topics": [
+    "NAD+",
+    "NADPH",
+    "NADK",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:converge-stress",
+    "finding:converge-cost",
+    "finding:converge-test"
+  ],
+  "context": "Same rat astrocyte study, Fig. 3 legend and Results.",
+  "endpoint": "Net pool differences relative to baseline at 15 minutes.",
+  "finding": "NADP(H) gain of 0.94 offsets about half of NAD(H) decline of 1.87 nmol/mg. The net gap is about 23% of initial combined content.",
+  "limits": "Rounded inputs. No isotopic attribution, turnover or compartment resolution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-41137997"
+  ],
+  "show_limits": true,
+  "pmid": "41137997"
+}

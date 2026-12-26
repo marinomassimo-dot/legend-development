@@ -1,0 +1,31 @@
+{
+  "id": "converge-stress",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 27,
+  "topics": [
+    "NAD+",
+    "NADPH",
+    "Glutathione",
+    "Astrocytes",
+    "G6PD"
+  ],
+  "related": [
+    "finding:converge-budget",
+    "finding:converge-kinase",
+    "finding:converge-test"
+  ],
+  "context": "Primary rat astrocytes with peroxide and G6PD inhibition, Fig. 3.",
+  "endpoint": "Whole-cell recovery at 30 minutes.",
+  "finding": "GSH/GSSG recovered while NADPH rose from 0.24 to 0.76 and total NAD(H) remained near 1.5 versus 3.40 nmol/mg at baseline.",
+  "limits": "Use panel i total curve. Strong external stress. No neuronal or WWOX intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-41137997"
+  ],
+  "show_limits": true,
+  "pmid": "41137997"
+}

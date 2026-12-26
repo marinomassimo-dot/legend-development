@@ -1,0 +1,30 @@
+{
+  "id": "converge-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "RPIA",
+    "GCLM",
+    "Organoids"
+  ],
+  "related": [
+    "finding:ribose-organoid",
+    "finding:gclreserve-organoid",
+    "finding:converge-guide"
+  ],
+  "context": "GSE156243, existing WiBR3 summaries.",
+  "endpoint": "Loss/control RNA.",
+  "finding": "RPIA 1.359 with GCLM/GCLC 0.774 challenges direct transfer of the mouse neuronal pattern.",
+  "limits": "Four KO versus two control bulk organoid libraries on one background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

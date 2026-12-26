@@ -1,0 +1,28 @@
+{
+  "id": "converge-delivery",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 87,
+  "topics": [
+    "NADPH",
+    "NAC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:converge-stress",
+    "finding:converge-test"
+  ],
+  "context": "Rat ocular hypertension, abstract.",
+  "endpoint": "Combined NADPH and NAC.",
+  "finding": "Favourable retinal ganglion electrophysiology reported with the pair.",
+  "limits": "No quantitative interaction established here. Brain exposure and intracellular delivery unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-38735082"
+  ],
+  "show_limits": true,
+  "pmid": "38735082"
+}

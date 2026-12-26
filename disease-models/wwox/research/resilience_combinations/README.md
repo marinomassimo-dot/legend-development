@@ -144,3 +144,9 @@ A bypass is testable in neurons. Label retention, local glycolysis and synthesis
 [Which experiment changes the decision?](../axonal_reserve_20261225/endpoint.md) · [Assessment](2026-12-26.19.json)
 
 Cumulative assessment for reviews 3–19. Arrows track the stated research rationale over this series. Two leading comparisons remain tied. A clinical report and its reanalysis share one evidence family. No WOREE efficacy inference.
+
+## 26 December · Review 20
+
+[Can antioxidant recovery hide a debt in NAD metabolism?](../axonal_reserve_20261225/converge.md) · [Assessment](2026-12-26.20.json)
+
+Separate cofactor replacement from antioxidant recycling. NAM plus NAC enters at joint 13 and NADPH plus NAC stays on hold at entry. Later positions shift with group size. The two leading research comparisons remain tied.

@@ -1,0 +1,29 @@
+{
+  "id": "converge-redundancy",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 71,
+  "topics": [
+    "Pyruvate",
+    "Glutathione",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:converge-glia",
+    "finding:converge-warning",
+    "finding:converge-test"
+  ],
+  "context": "Rat cortical cultures, abstract.",
+  "endpoint": "Glutamate toxicity with altered glial support.",
+  "finding": "Pyruvate protection depended on glia, allowing overlap with antioxidant support.",
+  "limits": "No combined SFN intervention or repeated functional endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-20182801"
+  ],
+  "show_limits": true,
+  "pmid": "20182801"
+}

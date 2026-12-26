@@ -1,0 +1,35 @@
+{
+  "id": "converge-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 89,
+  "topics": [
+    "WWOX",
+    "NAD+",
+    "NADPH",
+    "GCLM",
+    "RPIA",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:converge-mixture",
+    "finding:converge-budget",
+    "finding:converge-atp",
+    "finding:converge-reserve",
+    "finding:converge-baseline",
+    "finding:converge-matrix"
+  ],
+  "context": "Proposed WOREE functional comparison motivated by rat glial Fig. 3.",
+  "endpoint": "Between-bout cofactor recovery at comparable activity.",
+  "finding": "Glutathione redox recovery may precede restoration of absolute NAD pools and effective inhibition. Separate synthesis, re-reduction and loss by cell class.",
+  "limits": "Reject NAD debt if pool size and turnover are preserved. No WWOX functional confirmation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-41137997"
+  ],
+  "show_limits": true,
+  "pmid": "41137997"
+}

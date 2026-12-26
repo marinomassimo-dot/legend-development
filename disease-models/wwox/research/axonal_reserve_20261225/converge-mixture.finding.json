@@ -1,0 +1,31 @@
+{
+  "id": "converge-mixture",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 11,
+  "topics": [
+    "RPIA",
+    "GCLM",
+    "GCLC",
+    "Astrocytes",
+    "WWOX"
+  ],
+  "related": [
+    "finding:converge-cell",
+    "finding:gclreserve-glia",
+    "finding:converge-human"
+  ],
+  "context": "Same P17 profiles combined at fixed fractions across genotypes.",
+  "endpoint": "Loss/control at 20% astrocyte contribution.",
+  "finding": "Rpia 0.747 and Gclm/Gclc 0.887 despite neither pure marker profile showing both falls. Higher glial Gclc drives much of the ratio.",
+  "limits": "Arithmetic counterexample. Strict selection removes both falls. No claim about actual tissue fractions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

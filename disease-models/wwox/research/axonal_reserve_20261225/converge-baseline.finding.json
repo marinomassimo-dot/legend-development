@@ -1,0 +1,31 @@
+{
+  "id": "converge-baseline",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 67,
+  "topics": [
+    "Sulforaphane",
+    "NAMPT",
+    "NADK2",
+    "SLC16A1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:converge-glia",
+    "finding:converge-chip",
+    "finding:converge-redundancy"
+  ],
+  "context": "Same astrocyte series, unmasked coverage.",
+  "endpoint": "Cytokine contrast within each treatment.",
+  "finding": "Nampt challenged/unchallenged is 2.95 with vehicle and 1.41 with SFN. Nadk2 is 0.57 in both. Similar treatment folds can conceal different remaining signals.",
+  "limits": "Assumes comparable scales. No protein, net transport or formal interaction test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

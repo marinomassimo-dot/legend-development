@@ -1,0 +1,31 @@
+{
+  "id": "converge-perturb",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 79,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "IDH2",
+    "RPIA",
+    "PGD"
+  ],
+  "related": [
+    "finding:converge-matrix",
+    "finding:nnt-strain",
+    "finding:converge-rival"
+  ],
+  "context": "GSE188592 sagittal brain of Nadk2 S330P mice.",
+  "endpoint": "Week 5 and 11 mean TPM ratios, mutant/WT.",
+  "finding": "Nnt 1.014 and 0.919. Idh2 1.037 and 1.015. No consistent transcriptional increase of Nnt after Nadk2 impairment.",
+  "limits": "Bulk, different ages and cohorts. Verify Nnt genotype before assigning activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "gse188592-nmf421"
+  ],
+  "show_limits": true,
+  "pmid": "35796562"
+}

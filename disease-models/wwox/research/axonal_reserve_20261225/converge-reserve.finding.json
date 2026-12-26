@@ -1,0 +1,29 @@
+{
+  "id": "converge-reserve",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 47,
+  "topics": [
+    "NAMPT",
+    "Neuronal recovery",
+    "NAD+"
+  ],
+  "related": [
+    "finding:converge-cell",
+    "finding:converge-cost",
+    "finding:converge-test"
+  ],
+  "context": "Primary cortical neurons, Fig. 5.",
+  "endpoint": "NAMPT reduction and metabolic reserve.",
+  "finding": "Lower glycolytic reserve and maximal respiration without detected basal oxygen-consumption difference.",
+  "limits": "No significant difference in spare respiratory capacity. No WWOX model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-31553812"
+  ],
+  "show_limits": true,
+  "pmid": "31553812"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "converge-matrix",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 77,
+  "topics": [
+    "WWOX",
+    "NNT",
+    "NADK2",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:nnt-balance",
+    "finding:nnt-empty",
+    "finding:converge-guide",
+    "finding:converge-perturb"
+  ],
+  "context": "Postnatal mosaic hippocampal screen revisited.",
+  "endpoint": "Nnt and Nadk2 within common support.",
+  "finding": "Nnt/Nadk2 1.869 and 2.242 versus two references. Only 23 of 101 supported guide nuclei had both detected.",
+  "limits": "Shared guide nuclei. No matrix NADP pool or recovery kinetics.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

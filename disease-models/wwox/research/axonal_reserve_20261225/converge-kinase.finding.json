@@ -1,0 +1,30 @@
+{
+  "id": "converge-kinase",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 31,
+  "topics": [
+    "NADK",
+    "NADK2",
+    "NADPH",
+    "Nicotinamide"
+  ],
+  "related": [
+    "finding:converge-stress",
+    "finding:converge-atp",
+    "finding:pooltransfer-chemistry"
+  ],
+  "context": "Same primary astrocyte study, Figs. 4–6.",
+  "endpoint": "Kinase perturbation and redox pools.",
+  "finding": "Thionicotinamide prevented expansion of the phosphorylated pool. Nicotinamide did not.",
+  "limits": "Baseline changes and late injury complicate interpretation. No matrix assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-41137997"
+  ],
+  "show_limits": true,
+  "pmid": "41137997"
+}

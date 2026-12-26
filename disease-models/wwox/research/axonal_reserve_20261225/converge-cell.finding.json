@@ -1,0 +1,32 @@
+{
+  "id": "converge-cell",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "RPIA",
+    "GCLM",
+    "PRPS1",
+    "NAMPT"
+  ],
+  "related": [
+    "finding:ribose-mouse",
+    "finding:gclreserve-cell",
+    "finding:converge-mixture",
+    "finding:converge-guide"
+  ],
+  "context": "P17 S-KO hippocampal excitatory nuclei, GSE158684.",
+  "endpoint": "State and depth balanced loss/control RNA.",
+  "finding": "Rpia 0.685, Prps1 0.744 and Nampt 0.702 accompany Gclm/Gclc 1.072. Rpia and Gclm detected together in 33/1181 controls and 14/1083 loss nuclei.",
+  "limits": "One pool per group. No enzyme or flux measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

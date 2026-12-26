@@ -1,0 +1,30 @@
+{
+  "id": "converge-precursors",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 85,
+  "topics": [
+    "Nicotinamide",
+    "NAC",
+    "PARP",
+    "PRPP"
+  ],
+  "related": [
+    "finding:converge-budget",
+    "finding:converge-cost",
+    "finding:converge-test"
+  ],
+  "context": "Mouse hepatic injury, abstract.",
+  "endpoint": "NAM plus NAC after acetaminophen exposure.",
+  "finding": "Combination protected against liver injury markers. NAM was examined as a PARP inhibitor.",
+  "limits": "Mechanism of NAD preservation and neuronal function unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-9013204"
+  ],
+  "show_limits": true,
+  "pmid": "9013204"
+}

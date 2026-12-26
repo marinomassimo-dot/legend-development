@@ -1,0 +1,27 @@
+{
+  "id": "converge-warning",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "converge.md",
+  "source_blob": "554c7f7dae0f007caf6defbbdb83bc296c5b3b78",
+  "line": 73,
+  "topics": [
+    "Sulforaphane",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:converge-redundancy",
+    "finding:converge-test"
+  ],
+  "context": "Valproate context, Fig. 6H–I.",
+  "endpoint": "Weighted mean firing rate.",
+  "finding": "Mouse neurons with both agents remained below baseline at three hours. No detected group difference in human cortical spheroids.",
+  "limits": "Different combination. No direct six-hour increment verified from the plot.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.20",
+  "evidence_sets": [
+    "pmid-40175519"
+  ],
+  "show_limits": true,
+  "pmid": "40175519"
+}
