@@ -1,0 +1,30 @@
+{
+  "id": "gclreserve-cell",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gclreserve.md",
+  "source_blob": "d44ab24a953ca63a0012bb58ca4f05f4de6778f1",
+  "line": 22,
+  "topics": [
+    "GCLM",
+    "GCLC",
+    "Astrocytes",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:astrostate-warning",
+    "finding:gclreserve-tissue",
+    "finding:gclreserve-mosaic"
+  ],
+  "context": "P17 matched hippocampal nuclei.",
+  "endpoint": "Relative subunit change across gates.",
+  "finding": "Excitatory 1.072–1.164 versus astrocyte 0.382, the latter driven by increased Gclc.",
+  "limits": "One pool per group, RNA and cell selection limits.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.08",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

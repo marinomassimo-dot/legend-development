@@ -1,0 +1,30 @@
+{
+  "id": "gclreserve-scenario",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "gclreserve.md",
+  "source_blob": "d44ab24a953ca63a0012bb58ca4f05f4de6778f1",
+  "line": 30,
+  "topics": [
+    "GCLM",
+    "ATP",
+    "Glutathione",
+    "Negative feedback"
+  ],
+  "related": [
+    "finding:gclreserve-mouse",
+    "finding:gclreserve-human",
+    "finding:gclreserve-test"
+  ],
+  "context": "Illustrative mouse enzyme model.",
+  "endpoint": "Retention after ATP and GSH changes.",
+  "finding": "At fixed GSH a large ATP decrease preferentially limits free enzyme. Relief of GSH feedback can reverse the relative change.",
+  "limits": "Scenario only. Absolute flux, bound fractions and concentrations unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.08",
+  "evidence_sets": [
+    "pmid-16081425"
+  ],
+  "show_limits": true,
+  "pmid": "16081425"
+}

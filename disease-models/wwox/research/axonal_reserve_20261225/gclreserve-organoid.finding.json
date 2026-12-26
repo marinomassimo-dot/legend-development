@@ -1,0 +1,28 @@
+{
+  "id": "gclreserve-organoid",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gclreserve.md",
+  "source_blob": "d44ab24a953ca63a0012bb58ca4f05f4de6778f1",
+  "line": 20,
+  "topics": [
+    "GCLM",
+    "GCLC",
+    "Cerebral organoids"
+  ],
+  "related": [
+    "finding:gclreserve-tissue",
+    "finding:gclreserve-cell"
+  ],
+  "context": "WiBR3 organoid bulk KO/WT.",
+  "endpoint": "Modifier relative to catalytic subunit.",
+  "finding": "GCLM/GCLC 0.774 with omissions 0.732–0.828.",
+  "limits": "Gene totals cannot resolve isoforms. Six libraries in one background.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.08",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

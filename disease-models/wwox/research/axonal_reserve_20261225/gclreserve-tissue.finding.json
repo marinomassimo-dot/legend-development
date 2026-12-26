@@ -1,0 +1,32 @@
+{
+  "id": "gclreserve-tissue",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gclreserve.md",
+  "source_blob": "d44ab24a953ca63a0012bb58ca4f05f4de6778f1",
+  "line": 9,
+  "topics": [
+    "GCLM",
+    "GCLC",
+    "Hippocampus",
+    "WWOX"
+  ],
+  "related": [
+    "finding:astrostate-signal",
+    "finding:gclreserve-length",
+    "finding:gclreserve-cell"
+  ],
+  "context": "Three Wwox mouse hippocampal arms.",
+  "endpoint": "Within-library modifier to catalytic RNA contrast.",
+  "finding": "Reference transcript pair folds 0.663, 0.632 and 0.897. Each stayed below one after individual omissions.",
+  "limits": "Small comparisons from one study. No protein or catalytic readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.08",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus",
+    "gse158681-null-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

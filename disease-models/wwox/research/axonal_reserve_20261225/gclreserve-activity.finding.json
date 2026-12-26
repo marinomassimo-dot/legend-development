@@ -1,0 +1,29 @@
+{
+  "id": "gclreserve-activity",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "gclreserve.md",
+  "source_blob": "d44ab24a953ca63a0012bb58ca4f05f4de6778f1",
+  "line": 36,
+  "topics": [
+    "GCLM",
+    "Astrocytes",
+    "Glutamate",
+    "Neuronal activity"
+  ],
+  "related": [
+    "finding:gclreserve-glia",
+    "finding:gclreserve-test"
+  ],
+  "context": "Seven-day co-culture, Figs. 3–5.",
+  "endpoint": "GCLM protein and thiol response.",
+  "finding": "Astrocytic GCLM immunofluorescence rose 34% in neuronal co-culture. Activity blockade affected the thiol response.",
+  "limits": "Activity or state may be upstream. No measure of assembled enzyme.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.08",
+  "evidence_sets": [
+    "pmid-30043519"
+  ],
+  "show_limits": true,
+  "pmid": "30043519"
+}

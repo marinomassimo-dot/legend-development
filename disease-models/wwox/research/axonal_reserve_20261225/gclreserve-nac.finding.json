@@ -1,0 +1,28 @@
+{
+  "id": "gclreserve-nac",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "gclreserve.md",
+  "source_blob": "d44ab24a953ca63a0012bb58ca4f05f4de6778f1",
+  "line": 40,
+  "topics": [
+    "GCLM",
+    "N-acetylcysteine",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:gclreserve-glia",
+    "finding:gclreserve-test"
+  ],
+  "context": "Developing Gclm-null mice, Fig. 1A, Table 1 and Discussion.",
+  "endpoint": "Neurochemical recovery versus brain GSH.",
+  "finding": "Several cortical metabolites normalized under NAC without a detected increase in brain GSH.",
+  "limits": "Basal pool size cannot test flux under load. Different model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.08",
+  "evidence_sets": [
+    "pmid-21945305"
+  ],
+  "show_limits": true,
+  "pmid": "21945305"
+}

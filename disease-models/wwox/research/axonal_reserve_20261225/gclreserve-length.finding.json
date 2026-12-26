@@ -1,0 +1,29 @@
+{
+  "id": "gclreserve-length",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gclreserve.md",
+  "source_blob": "d44ab24a953ca63a0012bb58ca4f05f4de6778f1",
+  "line": 18,
+  "topics": [
+    "GCLM",
+    "GCLC",
+    "Cortex",
+    "WWOX"
+  ],
+  "related": [
+    "finding:gclreserve-tissue",
+    "finding:gclreserve-cell"
+  ],
+  "context": "P17 S-KO cortex.",
+  "endpoint": "Transcript sensitivity.",
+  "finding": "Gclm/Gclc changes from 0.704 for coding annotations to 1.032 for length-compatible models and 1.098 for reference transcripts.",
+  "limits": "A 292-base coding model cannot encode the full 274-residue reference. Length alone cannot establish function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.08",
+  "evidence_sets": [
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

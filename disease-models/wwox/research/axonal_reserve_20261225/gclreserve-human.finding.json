@@ -1,0 +1,29 @@
+{
+  "id": "gclreserve-human",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "gclreserve.md",
+  "source_blob": "d44ab24a953ca63a0012bb58ca4f05f4de6778f1",
+  "line": 28,
+  "topics": [
+    "GCLM",
+    "GCLC",
+    "ATP",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:gclreserve-mouse",
+    "finding:gclreserve-scenario"
+  ],
+  "context": "Recombinant human enzymes, wild-type rows of Tables 1–2.",
+  "endpoint": "Apparent ATP Km.",
+  "finding": "2.68 mM alone versus 0.44 mM with modifier.",
+  "limits": "Different assay, authors flag substrate inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.08",
+  "evidence_sets": [
+    "pmid-21657237"
+  ],
+  "show_limits": true,
+  "pmid": "21657237"
+}

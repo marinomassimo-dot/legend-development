@@ -72,3 +72,9 @@ Keep maturation, acute energy and later output separate. The glial comparison no
 [Glial exchange and pump challenge](../axonal_reserve_20261225/astrostate.md) · [Assessment](2026-12-26.07.json)
 
 Pyruvate plus NAC strengthens as a discriminating comparison. NAC plus ceftriaxone enters on hold. The older epilepsy and development rankings remain separate.
+
+## 26 December · Review 8
+
+[GCL assembly and ATP sensitivity](../axonal_reserve_20261225/gclreserve.md) · [Assessment](2026-12-26.08.json)
+
+The hippocampal RNA pattern survives transcript checks. The cortical and neuronal comparisons do not support generalization. NAC plus sulforaphane strengthens as a mechanistic comparison.

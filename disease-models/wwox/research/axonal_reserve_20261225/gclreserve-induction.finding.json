@@ -1,0 +1,30 @@
+{
+  "id": "gclreserve-induction",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "gclreserve.md",
+  "source_blob": "d44ab24a953ca63a0012bb58ca4f05f4de6778f1",
+  "line": 38,
+  "topics": [
+    "Sulforaphane",
+    "GCLM",
+    "GCLC",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:sfn-state",
+    "finding:gclreserve-test",
+    "finding:gclreserve-cell"
+  ],
+  "context": "Neonatal astrocyte nascent RNA tracks.",
+  "endpoint": "Relative induction of Gclm versus Gclc.",
+  "finding": "Relative response 1.596 without cytokines and 1.572 with cytokines.",
+  "limits": "Same tracks as xCT and Pgd analysis, no assembly or WOREE rescue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.08",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}
