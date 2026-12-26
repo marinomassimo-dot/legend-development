@@ -1,0 +1,33 @@
+{
+  "id": "carbon-glia",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "carbon.md",
+  "source_blob": "912a12726d06c436a25474be793448df55cd0afc",
+  "line": 11,
+  "topics": [
+    "TALDO1",
+    "TKT",
+    "RPIA",
+    "PGD",
+    "Sulforaphane",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:sfn-pgd",
+    "finding:carbon-binding",
+    "finding:carbon-cost",
+    "finding:cofactor-redox"
+  ],
+  "context": "Neonatal mouse astrocytes, GSE237422.",
+  "endpoint": "Masked nascent RNA, without and with cytokines.",
+  "finding": "Taldo1 3.12 and 2.37, Tkt 1.69 and 1.37. Rpia 0.97 and 1.13.",
+  "limits": "Two tracks per group. No WWOX intervention or flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.16",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

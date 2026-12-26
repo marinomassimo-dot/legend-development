@@ -120,3 +120,9 @@ Ascorbic acid and tocopherol stay at joint 6. The reduced fraction can reverse d
 [Two thiamine-dependent routes](../axonal_reserve_20261225/cofactor.md) · [Assessment](2026-12-26.15.json)
 
 Thiamine plus pyruvate enters at joint 13 for a conditional substrate comparison. Thiamine plus biotin enters on hold. Separate cellular production, mitochondrial import and nonoxidative carbon recycling. Later positions shift with group size.
+
+## 26 December · Review 16
+
+[Return of pentose carbon and stress-dependent reserve](../axonal_reserve_20261225/carbon.md) · [Assessment](2026-12-26.16.json)
+
+The mechanistic case strengthens for pyruvate plus sulforaphane at joint 13. Increasing TALDO1 is possible in astrocytes but RPIA emerges as a separate transfer question. Thiamine plus pyruvate remains conditional.

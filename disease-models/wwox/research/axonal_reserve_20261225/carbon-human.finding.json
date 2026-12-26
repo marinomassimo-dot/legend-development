@@ -1,0 +1,29 @@
+{
+  "id": "carbon-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "carbon.md",
+  "source_blob": "912a12726d06c436a25474be793448df55cd0afc",
+  "line": 34,
+  "topics": [
+    "WWOX",
+    "RPIA",
+    "TALDO1",
+    "TKT"
+  ],
+  "related": [
+    "finding:carbon-guide",
+    "finding:cofactor-human"
+  ],
+  "context": "Mixed WiBR3 organoids.",
+  "endpoint": "Four KO versus two control libraries.",
+  "finding": "RPIA 1.359 with all pairwise comparisons higher. Other three rearrangement enzymes lower by CPM.",
+  "limits": "Single background. Cellular origin unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.16",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "carbon-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "carbon.md",
+  "source_blob": "912a12726d06c436a25474be793448df55cd0afc",
+  "line": 44,
+  "topics": [
+    "Pyruvate",
+    "Sulforaphane",
+    "WWOX",
+    "RPIA",
+    "NADPH"
+  ],
+  "related": [
+    "finding:carbon-glia",
+    "finding:carbon-stress",
+    "finding:carbon-oxidant",
+    "finding:carbon-human",
+    "finding:sfn-pair"
+  ],
+  "context": "Cell-specific research comparison.",
+  "endpoint": "Pentose destination and second response.",
+  "finding": "Test whether added pyruvate supports neurons while glial induction restores net antioxidant capacity.",
+  "limits": "Reject if effect ends at RNA, excitation increases or activity is suppressed.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.16",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

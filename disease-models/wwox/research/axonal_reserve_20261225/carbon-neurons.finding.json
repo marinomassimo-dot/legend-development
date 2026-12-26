@@ -1,0 +1,30 @@
+{
+  "id": "carbon-neurons",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "carbon.md",
+  "source_blob": "912a12726d06c436a25474be793448df55cd0afc",
+  "line": 30,
+  "topics": [
+    "WWOX",
+    "TALDO1",
+    "RPIA",
+    "TKT"
+  ],
+  "related": [
+    "finding:carbon-guide",
+    "finding:carbon-glia",
+    "finding:cofactor-p17"
+  ],
+  "context": "P17 S-KO hippocampal excitatory nuclei.",
+  "endpoint": "Three gates.",
+  "finding": "Taldo1 0.946–1.052 and Rpia 0.578–0.685.",
+  "limits": "Single pool per genotype. No localization of the cause.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.16",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

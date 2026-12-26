@@ -1,0 +1,28 @@
+{
+  "id": "carbon-guide",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "carbon.md",
+  "source_blob": "912a12726d06c436a25474be793448df55cd0afc",
+  "line": 32,
+  "topics": [
+    "WWOX",
+    "TALDO1",
+    "RPIA"
+  ],
+  "related": [
+    "finding:carbon-neurons",
+    "finding:carbon-human"
+  ],
+  "context": "Postnatal hippocampal glutamatergic guide nuclei.",
+  "endpoint": "Two control sets.",
+  "finding": "Taldo1 0.963 and 1.028. Rpia 0.704 and 0.705.",
+  "limits": "Post hoc. Same guide nuclei.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.16",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

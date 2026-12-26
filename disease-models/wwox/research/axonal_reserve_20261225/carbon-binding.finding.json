@@ -1,0 +1,28 @@
+{
+  "id": "carbon-binding",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "carbon.md",
+  "source_blob": "912a12726d06c436a25474be793448df55cd0afc",
+  "line": 24,
+  "topics": [
+    "TALDO1",
+    "NFE2L2",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:sfn-chip",
+    "finding:carbon-glia"
+  ],
+  "context": "Same study, GSE237423.",
+  "endpoint": "NRF2 ChIP coverage.",
+  "finding": "Taldo1 at 2 kb 14.76 and 8.61. Lower treated signal still 2.24 times the higher control with cytokines.",
+  "limits": "Window-sensitive and variable control tracks. No causal binding assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.16",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

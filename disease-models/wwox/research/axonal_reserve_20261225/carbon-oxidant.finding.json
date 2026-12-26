@@ -1,0 +1,28 @@
+{
+  "id": "carbon-oxidant",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "carbon.md",
+  "source_blob": "912a12726d06c436a25474be793448df55cd0afc",
+  "line": 42,
+  "topics": [
+    "TKT",
+    "TALDO1",
+    "NADPH oxidase"
+  ],
+  "related": [
+    "finding:carbon-cost",
+    "finding:carbon-test"
+  ],
+  "context": "Neutrophil-like cells, Fig. 3g.",
+  "endpoint": "Oxidative burst.",
+  "finding": "Loss of TKT or TALDO1 attenuated oxidative output.",
+  "limits": "Different lineage and purpose of oxidant production.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.16",
+  "evidence_sets": [
+    "pmid-35347316"
+  ],
+  "show_limits": true,
+  "pmid": "35347316"
+}

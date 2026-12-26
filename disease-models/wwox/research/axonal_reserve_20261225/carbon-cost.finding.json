@@ -1,0 +1,31 @@
+{
+  "id": "carbon-cost",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "carbon.md",
+  "source_blob": "912a12726d06c436a25474be793448df55cd0afc",
+  "line": 26,
+  "topics": [
+    "SLC7A11",
+    "NADPH",
+    "TKT",
+    "RPIA"
+  ],
+  "related": [
+    "finding:sfn-state",
+    "finding:carbon-glia",
+    "finding:carbon-oxidant",
+    "finding:carbon-test"
+  ],
+  "context": "Same study, masked RNA.",
+  "endpoint": "xCT induction relative to four carbon rearrangement enzymes.",
+  "finding": "Relative response 2.75 and 5.60. Test cost of cystine reduction under activity.",
+  "limits": "Expression cannot establish demand or net balance.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.16",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}
