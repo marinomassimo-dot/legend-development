@@ -1,0 +1,27 @@
+{
+  "id": "cofactor-specificity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cofactor.md",
+  "source_blob": "b3d574e7de6eb84470629f33ac2bad1e93c7eaaf",
+  "line": 13,
+  "topics": [
+    "TPK1",
+    "SLC25A19"
+  ],
+  "related": [
+    "finding:cofactor-supply",
+    "finding:cofactor-human"
+  ],
+  "context": "Postnatal mosaic.",
+  "endpoint": "Common support 75–125 with six or more litters.",
+  "finding": "46 of 843 other targets as low on Tpk1 in both comparisons and 25 on Tpk1/Slc25a19.",
+  "limits": "Post hoc. Shared controls and sparse counts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.15",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

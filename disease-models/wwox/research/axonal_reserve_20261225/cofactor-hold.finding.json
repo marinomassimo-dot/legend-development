@@ -1,0 +1,28 @@
+{
+  "id": "cofactor-hold",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "cofactor.md",
+  "source_blob": "b3d574e7de6eb84470629f33ac2bad1e93c7eaaf",
+  "line": 31,
+  "topics": [
+    "Thiamine",
+    "Biotin",
+    "SLC19A3"
+  ],
+  "related": [
+    "finding:cofactor-pair",
+    "finding:cofactor-test"
+  ],
+  "context": "Genetic transporter disorder, open comparison.",
+  "endpoint": "Ten participants per arm, abstract.",
+  "finding": "Crisis recovery two versus three days. No demonstrated longer-term combination advantage on recurrence, dystonia or imaging.",
+  "limits": "Different disorder. No equivalence inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.15",
+  "evidence_sets": [
+    "pmid-26095097"
+  ],
+  "show_limits": true,
+  "pmid": "26095097"
+}

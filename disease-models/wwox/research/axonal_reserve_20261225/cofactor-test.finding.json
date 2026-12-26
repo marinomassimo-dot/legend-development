@@ -1,0 +1,35 @@
+{
+  "id": "cofactor-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "cofactor.md",
+  "source_blob": "b3d574e7de6eb84470629f33ac2bad1e93c7eaaf",
+  "line": 35,
+  "topics": [
+    "Thiamine",
+    "Pyruvate",
+    "SLC25A19",
+    "TKT",
+    "WWOX"
+  ],
+  "related": [
+    "finding:cofactor-supply",
+    "finding:cofactor-p17",
+    "finding:cofactor-human",
+    "finding:cofactor-matrix",
+    "finding:cofactor-hif",
+    "finding:cofactor-redox",
+    "finding:pdp-test"
+  ],
+  "context": "Conditional dual limitation.",
+  "endpoint": "ThDP distribution and functional increment.",
+  "finding": "Only test added pyruvate if cofactor restoration improves oxidation and a substrate limitation remains.",
+  "limits": "Drop for no cellular engagement, pyruvate accumulation or no incremental functional benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.15",
+  "evidence_sets": [
+    "pmid-17035501"
+  ],
+  "show_limits": true,
+  "pmid": "17035501"
+}

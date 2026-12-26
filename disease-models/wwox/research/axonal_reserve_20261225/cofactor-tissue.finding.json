@@ -1,0 +1,29 @@
+{
+  "id": "cofactor-tissue",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cofactor.md",
+  "source_blob": "b3d574e7de6eb84470629f33ac2bad1e93c7eaaf",
+  "line": 17,
+  "topics": [
+    "TKT",
+    "SLC25A19",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:cofactor-p17",
+    "finding:cofactor-human"
+  ],
+  "context": "Syn deletion P17 coding-centred tissue.",
+  "endpoint": "Hippocampus and cortex.",
+  "finding": "Slc25a19 0.776 and 1.008. Tkt 0.714 and 0.906.",
+  "limits": "Shared study family with nuclear data. Tpk1 unavailable in this filter.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.15",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

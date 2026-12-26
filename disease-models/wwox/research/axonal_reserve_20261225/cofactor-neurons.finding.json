@@ -1,0 +1,28 @@
+{
+  "id": "cofactor-neurons",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "cofactor.md",
+  "source_blob": "b3d574e7de6eb84470629f33ac2bad1e93c7eaaf",
+  "line": 25,
+  "topics": [
+    "TPK1",
+    "SLC25A19",
+    "Dendrites"
+  ],
+  "related": [
+    "finding:cofactor-supply",
+    "finding:cofactor-matrix"
+  ],
+  "context": "Hippocampal cultures, Figs. 2 and 3.",
+  "endpoint": "Normalized dendritic length.",
+  "finding": "Tpk1 knockdown 0.62, genetic restoration 1.00. Slc25a19 knockdown also affected growth.",
+  "limits": "Separate model and developmental endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.15",
+  "evidence_sets": [
+    "pmid-28706281"
+  ],
+  "show_limits": true,
+  "pmid": "28706281"
+}

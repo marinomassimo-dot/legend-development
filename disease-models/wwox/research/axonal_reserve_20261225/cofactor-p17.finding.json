@@ -1,0 +1,30 @@
+{
+  "id": "cofactor-p17",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "cofactor.md",
+  "source_blob": "b3d574e7de6eb84470629f33ac2bad1e93c7eaaf",
+  "line": 15,
+  "topics": [
+    "TKT",
+    "SLC25A19",
+    "TPK1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:cofactor-supply",
+    "finding:cofactor-tissue",
+    "finding:pdp-neurons"
+  ],
+  "context": "P17 S-KO hippocampal excitatory nuclei.",
+  "endpoint": "Three gates.",
+  "finding": "Slc25a19 0.659–0.769 and Tkt 0.635–0.778. Tpk1 changes direction across gates.",
+  "limits": "One pool per group. No measured mitochondrial transport.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.15",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

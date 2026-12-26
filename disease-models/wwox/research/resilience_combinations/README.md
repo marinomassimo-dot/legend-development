@@ -114,3 +114,9 @@ Pyruvate plus dichloroacetate weakens at joint 6. The phosphatase signal differs
 [Vitamin C recycling and intracellular mass balance](../axonal_reserve_20261225/ascshift.md) · [Assessment](2026-12-26.14.json)
 
 Ascorbic acid and tocopherol stay at joint 6. The reduced fraction can reverse direction with time and total pool size. Apparent PGD insufficiency in excitatory nuclei depends on the transport reference.
+
+## 26 December · Review 15
+
+[Two thiamine-dependent routes](../axonal_reserve_20261225/cofactor.md) · [Assessment](2026-12-26.15.json)
+
+Thiamine plus pyruvate enters at joint 13 for a conditional substrate comparison. Thiamine plus biotin enters on hold. Separate cellular production, mitochondrial import and nonoxidative carbon recycling. Later positions shift with group size.

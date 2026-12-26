@@ -1,0 +1,30 @@
+{
+  "id": "cofactor-hif",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "cofactor.md",
+  "source_blob": "b3d574e7de6eb84470629f33ac2bad1e93c7eaaf",
+  "line": 29,
+  "topics": [
+    "HIF1A",
+    "Thiamine",
+    "Pyruvate",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:cofactor-test",
+    "finding:hiftransfer-mef",
+    "finding:pdp-cost"
+  ],
+  "context": "Primary mouse astrocytes in thiamine deficiency, abstract.",
+  "endpoint": "Pyruvate accumulation.",
+  "finding": "Reduced PDH activity and accumulated pyruvate linked to HIF stabilization.",
+  "limits": "No WWOX or exogenous pyruvate result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.15",
+  "evidence_sets": [
+    "pmid-30008376"
+  ],
+  "show_limits": true,
+  "pmid": "30008376"
+}
