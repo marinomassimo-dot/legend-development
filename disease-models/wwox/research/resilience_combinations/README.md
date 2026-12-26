@@ -354,3 +354,13 @@ Prioritise a direct receptor response if ATP and transmitter delivery have recov
 [What would change the first comparison now?](../axonal_reserve_20261225/recovery54.md) · [Mechanism](2026-12-26.54.json) · [Delivery](delivery/2026-12-26.54.json)
 
 No change to the order of the 33 active comparisons. The two selenium pairs bring holds to 18. NAC plus sulforaphane and nicotinamide plus pyruvate remain tied for the first mechanistic question. The exposure-adjusted leaders remain nicotinamide plus creatine and vitamins C plus E. No joint benefit in WOREE is established.
+
+## Reading the time of an update
+
+From cycle 55, record the joint decision instant as `method.updated_at` in the corresponding delivery JSON file, using UTC with seconds and a trailing Z. Keep the UTC calendar date in both filenames. Each new pair of files needs a later instant. Archive numbers track the sequence of assessments. The Atlas header uses the commit time independently of these ranking times.
+
+## 2026-12-26T23:28:31Z · Cycle 55
+
+[When antioxidant recovery and inhibitory output diverge](../axonal_reserve_20261225/recovery55.md) · [Mechanism](2026-12-26.55.json) · [Delivery](delivery/2026-12-26.55.json)
+
+Keep the first four-condition redox comparison conditional. Its ability to separate mechanisms survives a weaker prediction of direct benefit. Add NAC plus ascorbate to the lower-priority group with a single-component exit. Rank movement below that tie is arithmetic. No therapy recommendation follows.

@@ -1,0 +1,28 @@
+{
+  "id": "recovery55-regional",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery55.md",
+  "topics": [
+    "GCLM",
+    "Glutathione",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery55-timing",
+    "finding:recovery51-plasticity"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "Bulk GSH can rank regions incorrectly",
+  "finding": "Gclm-null ventral hippocampus had more GSH than dorsal hippocampus, 3.4 versus 2.7 nmol/mg, yet impaired kainate-driven 20–80 Hz power was seen ventrally. CA1 paired-pulse inhibition did not detect the same deficit.",
+  "limits": "Table 2 discussion, Figure 8 and supplement. Six animals for the GSH comparison. Different regions and assays, without a direct within-bouton causal test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "pmid-20164340"
+  ],
+  "show_limits": true,
+  "pmid": "20164340",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 23
+}

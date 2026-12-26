@@ -1,0 +1,28 @@
+{
+  "id": "recovery55-outside",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery55.md",
+  "topics": [
+    "Glutathione",
+    "GABA",
+    "GPX1"
+  ],
+  "related": [
+    "finding:recovery55-drive",
+    "finding:recovery53-tonic"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "Which side of the membrane sees glutathione?",
+  "finding": "Peroxide increased tonic current density from 0.18 to 0.62 pA/pF in hippocampal culture, without a detected change in miniature synaptic currents. Extracellular glutathione prevented potentiation. Pipette glutathione did not.",
+  "limits": "Figures 1–2 and 8–9, Table 1. The compartment and tonic conductance matter. This does not predict the sign of NAC on evoked inhibition in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "pmid-25100596"
+  ],
+  "show_limits": true,
+  "pmid": "25100596",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 13
+}

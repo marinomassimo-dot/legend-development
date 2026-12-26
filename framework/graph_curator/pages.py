@@ -495,7 +495,8 @@ def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_
     review = combinations.read_reviews(root, state["revision"], graph["nodes"])
     write_json(out / "combinations.json", review)
     brief["combinations"] = {"record": "combinations.json", "goal": review["goal"],
-                             "reviewed": review["reviewed"], "count": len(review["ranking"])}
+                             "reviewed": review["reviewed"], "updated_at": review["updated_at"],
+                             "count": len(review["ranking"])}
     if "delivery" in review:
         brief["combinations"]["orders"] = ["base", "delivery"]
     write_json(out / "indice.json", brief)
@@ -661,7 +662,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_
         )
         .replace("ORIENTATION_LINKS", "".join(panels) + gap_html)
         .replace("QUALIFICATIONS", qualifications)
-        .replace("UPDATE_DATE", e(state["checked"][:10]))
+        .replace("UPDATE_DATE", e(combinations.clock_label(state["checked"])))
         .replace("ROUND_NUMBER", str(brief["iteration"]))
         .replace("NODE_COUNT", format(brief["nodes"], ",").replace(",", "."))
         .replace("EDGE_COUNT", format(brief["edges"], ",").replace(",", "."))

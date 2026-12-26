@@ -1,0 +1,29 @@
+{
+  "id": "recovery55-receptor",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery55.md",
+  "topics": [
+    "WWOX",
+    "PGK1",
+    "GABA",
+    "GAPDH"
+  ],
+  "related": [
+    "finding:recovery55-outside",
+    "finding:recovery53-receptor"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "A direct alternative to receptor rundown",
+  "finding": "Wwox-guide excitatory nuclei showed Pgk1 ratios of 0.964 and 0.940 versus non-target and safe-target respectively. The sum of Gabra1, Gabrb3, Gphn and Nlgn2 gave 0.984 and 0.988. In PV nuclei the corresponding four ratios were 1.010, 1.016, 1.016 and 1.012.",
+  "limits": "A small group average can hide opposite changes. Gapdh was unavailable under that symbol. Excitatory Wwox RNA was near control. These measurements do not assay receptor-associated glycolysis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 15
+}

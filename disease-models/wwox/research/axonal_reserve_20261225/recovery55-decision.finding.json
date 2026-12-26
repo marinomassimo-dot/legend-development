@@ -1,0 +1,30 @@
+{
+  "id": "recovery55-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "recovery55.md",
+  "topics": [
+    "SLC23A2",
+    "GCLM",
+    "GPX1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery55-opposite",
+    "finding:recovery55-dual",
+    "finding:recovery55-within"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "A conditional ascorbate comparison",
+  "finding": "PV Slc23a2 was 1.003 and 1.023 relative to the two controls. Lower Gpx1 and Slc23a2 contrasts overlapped in 21 of 45 animals versus 17.89 expected. Excluding cells with at least two admixture markers gave 15 of 36 versus 15 expected.",
+  "limits": "Neither low tissue ascorbate nor an uptake problem is established. The overlap is sensitive to selection. Require low reduced ascorbate persisting after NAC and impaired GSH synthesis responsive to NAC.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 47
+}

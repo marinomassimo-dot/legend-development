@@ -1,8 +1,21 @@
-# Delivery-adjusted research priorities | Reviews 45–54
+# Galeno | Delivery-adjusted research priorities
 
-The [current order](2026-12-26.54.json) and [mechanism review](../2026-12-26.54.json) contain 51 comparisons. Thirty-three remain active. The [decision history](../axonal_reserve_20261225/selenium_decisions.tsv) records the scientific and delivery effects at each review. Two new pairs are on hold.
+[Latest paired orders](https://marinomassimo-dot.github.io/legend-development/atlante/?order=delivery#resilience) · [Dated review log](../README.md)
 
-- Sodium selenite with NAC has peripheral human data in an unrelated condition. Sodium selenite with vitamin E has mouse cardiac data with an injected ester. Neither establishes joint neuronal exposure or a reversible selenium deficit in WOREE. See [review 50](../axonal_reserve_20261225/recovery50.md).
+From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
+
+### Cycle 55 · 2026-12-26 23:28:31 UTC
+
+[Galeno order](2026-12-26.55.json) · [Mechanism order](../2026-12-26.55.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery55.md)
+
+NAC with ascorbate enters C as a low-priority test of two residual limitations. Separate human CNS observations cannot establish joint activity. NAC with sulforaphane remains in B, with weaker evidence for benefit intrinsic to neurons. The low-exposure and cell-type cautions constrain inference in both directions. Counts are 34 active and 18 on hold.
+
+## Historical reference · Reviews 45–54
+
+
+The [review 54 order](2026-12-26.54.json) and [mechanism review](../2026-12-26.54.json) contain 51 comparisons. Thirty-three remain active. The [decision history](../../axonal_reserve_20261225/selenium_decisions.tsv) records the scientific and delivery effects at each review. Two new pairs are on hold.
+
+- Sodium selenite with NAC has peripheral human data in an unrelated condition. Sodium selenite with vitamin E has mouse cardiac data with an injected ester. Neither establishes joint neuronal exposure or a reversible selenium deficit in WOREE. See [review 50](../../axonal_reserve_20261225/recovery50.md).
 - NAC with sulforaphane remains in B. Creatine with pyruvate remains in C. The need for a substrate and the ability to deliver it to an active synapse are separate decisions. The new redox and receptor hypotheses do not change a route classification.
 - Nicotinamide with creatine and vitamins C with E remain tied in A. Requiring joint human central evidence removes the former. Requiring transfer beyond a low baseline also removes the latter. These priorities describe laboratory comparisons only.
 
@@ -11,11 +24,11 @@ The [current order](2026-12-26.54.json) and [mechanism review](../2026-12-26.54.
 
 ### Decision at review 44
 
-The [current order](2026-12-26.44.json) includes the 49 comparisons in the [mechanism review](../2026-12-26.44.json). The [decision history](../axonal_reserve_20261225/bridge_decisions.tsv) shows each targeted change. Galeno reviewed the new compounds, combinations and clinical exposure context. The same rule recomputes all ranks after each decision. A change to a component assessment applies to every row using it. Ties can change a position without changing the level of support.
+The [current order](2026-12-26.44.json) includes the 49 comparisons in the [mechanism review](../2026-12-26.44.json). The [decision history](../../axonal_reserve_20261225/bridge_decisions.tsv) shows each targeted change. Galeno reviewed the new compounds, combinations and clinical exposure context. The same rule recomputes all ranks after each decision. A change to a component assessment applies to every row using it. Ties can change a position without changing the level of support.
 
-- NAC plus creatine moved from A to B in review 35. The reason is weaker evidence for a shared defect in the same animal. The exposure category remains Separate CNS. Improvement in neonatal GSH after IV NAC and separate creatine measurements do not establish joint exposure. See [review 43](../axonal_reserve_20261225/recovery43.md).
+- NAC plus creatine moved from A to B in review 35. The reason is weaker evidence for a shared defect in the same animal. The exposure category remains Separate CNS. Improvement in neonatal GSH after IV NAC and separate creatine measurements do not establish joint exposure. See [review 43](../../axonal_reserve_20261225/recovery43.md).
 - A contains nicotinamide plus creatine and C plus E. Requiring joint central measurements removes the first. Requiring evidence outside a low baseline also removes the second. The first tier is a relative ordering of laboratory questions.
-- Sulforaphane plus creatine enters D. The triple with NAC and the investigational OV350 pair are on hold for separate reasons in the [decision review](../axonal_reserve_20261225/recovery44.md). New information about a route does not erase the need to identify the limiting process.
+- Sulforaphane plus creatine enters D. The triple with NAC and the investigational OV350 pair are on hold for separate reasons in the [decision review](../../axonal_reserve_20261225/recovery44.md). New information about a route does not erase the need to identify the limiting process.
 - Effective exposure, administration feasibility, safety and clinical benefit remain unestablished in WOREE. No administration recommendation is made.
 
 ## Historical reference · Reviews 25–34
@@ -23,11 +36,11 @@ The [current order](2026-12-26.44.json) includes the 49 comparisons in the [mech
 
 ### Decision at review 34
 
-The [current order](2026-12-26.34.json) covers all 46 combinations in the [mechanism review](../2026-12-26.34.json). See the [round decisions](../axonal_reserve_20261225/reserve_decisions.tsv) for changes. Galeno checked the added components, proposals and revised exposure evidence. LEGEND applied the same delivery rule to each new mechanism order. Only changes in band affect the delivery tier. Ties can move the displayed number with no new evidence.
+The [current order](2026-12-26.34.json) covers all 46 combinations in the [mechanism review](../2026-12-26.34.json). See the [round decisions](../../axonal_reserve_20261225/reserve_decisions.tsv) for changes. Galeno checked the added components, proposals and revised exposure evidence. LEGEND applied the same delivery rule to each new mechanism order. Only changes in band affect the delivery tier. Ties can move the displayed number with no new evidence.
 
 - NAC plus creatine joins NAM plus creatine and C plus E in A because the scientific comparison moved up. The NAC and creatine measurements come from different studies. If joint human central evidence is required, only C plus E remains. If the result must also transfer outside low starting status, none remains.
 - D-BHB plus creatine enters B. Verify the form and co-product before assigning oxidation. Perampanel plus ubiquinol remains on hold. Lactate plus pyruvate loses scientific priority while already at the bottom of the active delivery scale. A lower tier would count the same barrier twice.
-- For a discriminating laboratory comparison, compare NAC and NAM over a common creatine preload and verify functional recovery beyond each single. Read the [decision and limits](../axonal_reserve_20261225/recovery34.md).
+- For a discriminating laboratory comparison, compare NAC and NAM over a common creatine preload and verify functional recovery beyond each single. Read the [decision and limits](../../axonal_reserve_20261225/recovery34.md).
 
 ## Historical reference · Review 24
 

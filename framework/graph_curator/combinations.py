@@ -1,6 +1,7 @@
 """Publish the dated combination reviews independently of historical single-agent scores."""
 from collections import Counter
-from datetime import date
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 from html import escape
 import json
 from pathlib import Path
@@ -13,8 +14,23 @@ EVIDENCE = ("Compared with singles", "Mixture studied", "Proposed combination")
 CHANGES = ("Strengthened", "Weakened", "Stable", "Unresolved", "Carried forward")
 
 
+def clock_label(stamp):
+    """Show the instant in Rome and UTC, independent of the build host."""
+    dt = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+    if dt.tzinfo is None:
+        raise ValueError("An Atlas timestamp needs a timezone")
+    local = dt.astimezone(ZoneInfo("Europe/Rome"))
+    utc = dt.astimezone(timezone.utc)
+    return f"{local:%Y-%m-%d %H:%M:%S %Z} · {utc:%Y-%m-%d %H:%M:%S UTC}"
+
+
+def review_label(row):
+    return clock_label(row["updated_at"]) if row.get("updated_at") else row["reviewed"]
+
+
 def read_reviews(root, revision, nodes):
     history, identities, combinations = {}, {}, {}
+    previous_stamp = None
     for edition, file in enumerate(sorted((root / DIRECTORY).glob("*.json"), key=lambda f: f.stem)):
         # The bare date is the first review. Allow ordered updates on the same UTC day.
         day, sep, sequence = file.stem.partition(".")
@@ -22,6 +38,17 @@ def read_reviews(root, revision, nodes):
             raise ValueError(f"Invalid intraday edition: {file.name}")
         reviewed = date.fromisoformat(day).isoformat()
         number = int(sequence or 1)
+        # Both orders are assessed together. Older reviews only recorded the day.
+        sidecar = file.parent / "delivery" / file.name
+        review = json.loads(sidecar.read_text()) if sidecar.exists() else None
+        stamp = review["method"].get("updated_at") if review else None
+        if stamp is not None:
+            instant = datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ")
+            if instant.date().isoformat() != day or (previous_stamp and instant <= previous_stamp):
+                raise ValueError("Check UTC ranking date and sequence")
+            previous_stamp = instant
+        elif previous_stamp or (day, number) >= ("2026-12-26", 55):
+            raise ValueError("Both ranking orders need a shared UTC updated_at")
         rows = json.loads(file.read_text())
         seen = set()
         ranks = Counter(row["rank"] for row in rows)
@@ -59,6 +86,7 @@ def read_reviews(root, revision, nodes):
             row["history"] = list(prior)
             row["reviewed"] = reviewed
             row["edition"] = number
+            row["updated_at"] = stamp
             types = row.get("component_types", [""] * len(parts))
             if not isinstance(types, list) or len(types) != len(parts) or any(
                     not isinstance(t, str) or ("component_types" in row and not t.strip()) for t in types):
@@ -66,7 +94,7 @@ def read_reviews(root, revision, nodes):
             row["label"] = " + ".join(f"{part} ({kind})" if kind else part
                                      for part, kind in zip(parts, types))
             row["record"] = "index.html#combination-" + key
-            prior.append({k: row[k] for k in ("reviewed", "edition", "rank", "assessment", "change", "reason",
+            prior.append({k: row[k] for k in ("reviewed", "updated_at", "edition", "rank", "assessment", "change", "reason",
                                                "evidence", "findings", "papers")})
         if not rows or seen != set(history):
             raise ValueError(f"{file.name}: keep paused combinations with a null rank")
@@ -76,9 +104,8 @@ def read_reviews(root, revision, nodes):
     report = {"revision": revision, "reviewed": reviewed, "edition": number, "goal": GOAL, "ranking": rows,
             "scope": "Experimental comparisons only. Equal ranks share priority. Null ranks are on hold."}
 
-    sidecar = file.parent / "delivery" / file.name
-    if sidecar.exists():
-        review = json.loads(sidecar.read_text())
+    report["updated_at"] = stamp
+    if review:
         validate_delivery(review, rows, file.stem)
         report["delivery"] = review
     return report
@@ -126,7 +153,8 @@ def delivery_details(review, entry):
         blocks.append("<h4>How the research decision affected delivery priority</h4><ul>")
         for event in reversed(entry["delivery_history"]):
             before = "New" if event["status"] == "New" else event["prior"] or "Hold"
-            blocks.append(f'<li>Review {event["edition"]} · {escape(event["status"])} · '
+            when = clock_label(event["updated_at"]) + " · " if event.get("updated_at") else ""
+            blocks.append(f'<li>{when}Review {event["edition"]} · {escape(event["status"])} · '
                           f'{before} → {event["rank"] or "Hold"} · {escape(event["impact"])}</li>')
         blocks.append("</ul>")
     for name in entry["components"]:
@@ -167,8 +195,8 @@ def render(result, nodes):
         method = delivery["method"]
         controls = ('<div class="orders" role="group" aria-label="Research order">'
                     '<button type="button" aria-pressed="true" id="combo-base">Mechanism priority</button>'
-                    '<button type="button" aria-pressed="false" id="combo-delivery">Delivery-adjusted priority</button></div>'
-                    '<p>Compare the original priority with an order that includes absorption, route and evidence of brain exposure. '
+                    '<button type="button" aria-pressed="false" id="combo-delivery">Galeno · Delivery-adjusted priority</button></div>'
+                    '<p>Galeno adjusts mechanism priority for absorption, route and evidence of brain exposure. Both rankings share the review time above. '
                     'Arrows always describe the mechanism review.</p>'
                     '<details class="method"><summary>How delivery changes priority</summary>'
                     + ''.join('<p>'+e(method[k])+'</p>' for k in ("base","rule","delivery","ranking","limitations","sensitivity"))
@@ -184,7 +212,7 @@ def render(result, nodes):
         rank_text = f'#{rank}' if rank else 'Hold'
         tied = "Tied" if rank and ties[rank] > 1 else ""
         past = "".join(
-            f'<li>{h["reviewed"]} (review {h["edition"]}) · {h["rank"] or "Hold"} · {h["change"]} — {e(h["assessment"])} '
+            f'<li>{review_label(h)} (review {h["edition"]}) · {h["rank"] or "Hold"} · {h["change"]} — {e(h["assessment"])} '
             f'{e(h["reason"]) if h["reason"] != h["assessment"] else ""}</li>' for h in reversed(row["history"]))
         if past:
             past = '<h4>Earlier reviews</h4><ol>' + past + '</ol>'
@@ -211,12 +239,12 @@ def render(result, nodes):
 <details><summary>Trade-offs, next test and evidence</summary>
 <p><strong>Residual risks and uncertainties</strong> · {e(row['limit'])}</p>
 <p><strong>What would change the decision?</strong> {e(row['test'])}</p>
-<p><strong>{row['reviewed']} (review {row['edition']}) · {trend}</strong> · {e(row['reason'])}</p>{detail}{past}
+<p><strong>{review_label(row)} (review {row['edition']}) · {trend}</strong> · {e(row['reason'])}</p>{detail}{past}
 <h4>Related Atlas findings and study records</h4>
 <small>Links can describe individual components, different models or contrary findings. Several entries may reuse one study.</small>
 {links(row,nodes)}</details></article>""")
     template = Path(__file__).with_name("combinations.html").read_text()
-    return (template.replace("REVIEWED_ON", result["reviewed"] + " · review " + str(result["edition"]))
+    return (template.replace("REVIEWED_ON", review_label(result) + " · review " + str(result["edition"]))
             .replace("ACTIVE_COUNT", str(len(rows)-ties[None]))
             .replace("HELD_COUNT", str(ties[None]))
             .replace("ORDER_CONTROLS", controls)

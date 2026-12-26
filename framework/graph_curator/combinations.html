@@ -48,7 +48,7 @@
 #resilience .route{margin-top:.65rem;color:#255848;display:none}
 #resilience .adjusted .route{display:block}
 </style>
-<div class="eyebrow">Mechanism-driven compound combinations · REVIEWED_ON</div>
+<div class="eyebrow">Combination rankings · Updated REVIEWED_ON</div>
 <h2 id="combination-heading">Neuronal Resilience &amp; Recovery</h2>
 <p>Which combinations deserve the next laboratory comparison in WWOX deficiency? Priorities reflect the value of testing a mechanism. Clinical benefit and safety in WOREE remain unestablished. Research use only.</p>
 <details class="method"><summary>How to read this ranking · ACTIVE_COUNT ranked · HELD_COUNT on hold</summary>
@@ -103,8 +103,16 @@ ORDER_CONTROLS
   }
   if (byId('combo-delivery')) {
     if (new URLSearchParams(location.search).get('order') === 'delivery') switchOrder('delivery');
-    byId('combo-base').onclick = () => switchOrder('position');
-    byId('combo-delivery').onclick = () => switchOrder('delivery');
+    function selectOrder(key) {
+      switchOrder(key);
+      if (!['http:', 'https:'].includes(location.protocol)) return;
+      const link = new URL(location.href);
+      if (key === 'delivery') link.searchParams.set('order', 'delivery');
+      else link.searchParams.delete('order');
+      history.replaceState(history.state, '', link);
+    }
+    byId('combo-base').onclick = () => selectOrder('position');
+    byId('combo-delivery').onclick = () => selectOrder('delivery');
   }
   function refresh() {
     const words = terms(query.value);

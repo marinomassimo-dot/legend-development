@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from agent_access import Atlas
-from combinations import DIRECTORY, read_reviews, render
+from combinations import DIRECTORY, read_reviews, render, clock_label
 
 
 class CombinationReviewTests(unittest.TestCase):
@@ -85,6 +85,13 @@ class CombinationReviewTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             read_reviews(self.root, "r", self.nodes)
 
+    def test_ranking_times(self):
+        self.assertIn("2026-12-27 00:25:19 CET", clock_label("2026-12-26T23:25:19Z"))
+        self.assertIn("2026-06-02 14:30:00 CEST", clock_label("2026-06-02T12:30:00+00:00"))
+        with self.assertRaises(ValueError):
+            clock_label("2026-06-02T12:30:00")
+        self.assertIsNone(read_reviews(self.root, "r", self.nodes)["updated_at"])
+
     def test_delivery_is_separate_and_matches_source(self):
         folder = self.folder / "delivery"
         folder.mkdir()
@@ -102,6 +109,20 @@ class CombinationReviewTests(unittest.TestCase):
         file.write_text(json.dumps(view))
         result = read_reviews(self.root, "r", self.nodes)
         self.assertIn("combo-delivery", render(result, self.nodes))
+        stamp = "2026-01-01T22:17:23Z"
+        view["method"]["updated_at"] = stamp
+        file.write_text(json.dumps(view))
+        result = read_reviews(self.root, "r", self.nodes)
+        self.assertEqual(result["updated_at"], stamp)
+        self.assertIn("Galeno", render(result, self.nodes))
+        self.assertIn("23:17:23 CET", render(result, self.nodes))
+        for bad in ["2026-01-02T22:17:23Z", "2026-01-01"]:
+            view["method"]["updated_at"] = bad
+            file.write_text(json.dumps(view))
+            with self.assertRaises(ValueError):
+                read_reviews(self.root, "r", self.nodes)
+        view["method"]["updated_at"] = stamp
+        file.write_text(json.dumps(view))
         (self.root / "combinations.json").write_text(json.dumps(result))
         atlas = Atlas(self.root)
         self.assertEqual(atlas.ranks("combinations", 1)["ranking"][0]["id"], "ab")

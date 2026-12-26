@@ -1,0 +1,28 @@
+{
+  "id": "recovery55-joint",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery55.md",
+  "topics": [
+    "NAC",
+    "Ascorbic acid",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery55-dual",
+    "finding:recovery55-scale"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "Evidence against assuming a joint gain",
+  "finding": "A four-arm adult chronic bronchitis trial with 100 participants compared NAC, vitamin C, both and placebo for three months. It found no clear leukocyte GSH or oxidant advantage supporting the combination.",
+  "limits": "Abstract, peripheral inflammatory cells. It neither tests neuronal uptake nor rules out a benefit under a specific dual limitation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "pmid-15761783"
+  ],
+  "show_limits": true,
+  "pmid": "15761783",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 43
+}

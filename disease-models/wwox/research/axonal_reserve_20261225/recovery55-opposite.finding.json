@@ -1,0 +1,28 @@
+{
+  "id": "recovery55-opposite",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery55.md",
+  "topics": [
+    "Ascorbic acid",
+    "NAC",
+    "Lipid peroxidation"
+  ],
+  "related": [
+    "finding:recovery55-joint",
+    "finding:recovery55-lipid"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "Peripheral oxidative markers can worsen",
+  "finding": "After exercise-induced muscle injury the NAC and vitamin C combination increased lipid hydroperoxides and an isoprostane relative to placebo at day two.",
+  "limits": "Abstract. Different tissue, inflammatory state and exposure. No single-component arms. The finding is a warning against guaranteed additivity, without establishing brain harm.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "pmid-11557312"
+  ],
+  "show_limits": true,
+  "pmid": "11557312",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 45
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery55-scale",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery55.md",
+  "topics": [
+    "Sulforaphane",
+    "Exposure",
+    "NAC"
+  ],
+  "related": [
+    "finding:recovery55-sfn",
+    "finding:recovery54-redox"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "The exposure bridge is weak",
+  "finding": "Ten micromolar in the culture corresponds to about 1773 ng/mL. Adult SFX-01 blood parent peaks of 3.86–9.03 ng/mL imply an approximately 196–459 fold concentration gap.",
+  "limits": "Table 4 and results. Conversion uses 177.29 g/mol. Parent peaks, conjugates and sustained culture exposure are different quantities. This comparison predicts neither a human benefit nor an adverse effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "pmid-39520658"
+  ],
+  "show_limits": true,
+  "pmid": "39520658",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 39
+}

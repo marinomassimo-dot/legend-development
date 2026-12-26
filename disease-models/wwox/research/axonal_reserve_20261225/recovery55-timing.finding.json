@@ -1,0 +1,29 @@
+{
+  "id": "recovery55-timing",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery55.md",
+  "topics": [
+    "GCLM",
+    "NAC",
+    "PVALB",
+    "Perineuronal nets"
+  ],
+  "related": [
+    "finding:recovery55-within",
+    "finding:recovery47-timing"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "Metabolic improvement can be transient or incomplete",
+  "finding": "In oxidatively challenged Gclm-null mice, early NAC restored PV and net measures at day 40 but did not fully maintain them at day 90. NAC followed by environmental enrichment restored sustained induced oscillations in anterior cingulate slices.",
+  "limits": "Figures 1–2 and oscillation results. A developmental intervention in a different model cannot establish a second pharmacological component or identify GPX1 mediation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "pmid-34080015"
+  ],
+  "show_limits": true,
+  "pmid": "34080015",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 21
+}

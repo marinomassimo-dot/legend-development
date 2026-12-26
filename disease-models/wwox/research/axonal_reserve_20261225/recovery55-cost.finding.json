@@ -1,0 +1,28 @@
+{
+  "id": "recovery55-cost",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery55.md",
+  "topics": [
+    "ACSL4",
+    "Synaptic plasticity",
+    "Lipid remodelling"
+  ],
+  "related": [
+    "finding:recovery55-reflow",
+    "finding:recovery51-plasticity"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "A potential cost at developing excitatory synapses",
+  "finding": "Early hippocampal neuronal Acsl4 deletion lowered miniature excitatory frequency from roughly 1.3 to 0.4 Hz and potentiation from roughly 82% to 17%. Long-term depression was spared.",
+  "limits": "Preprint, Figures 4 and 6 and extended data. Graph estimates. Eighteen cells from four mice per group for miniature responses, five slices from five mice per group for potentiation. Different knockout and timing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "pmid-42094061"
+  ],
+  "show_limits": true,
+  "pmid": "42094061",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 31
+}

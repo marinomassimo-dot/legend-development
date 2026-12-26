@@ -1,0 +1,29 @@
+{
+  "id": "recovery55-within",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery55.md",
+  "topics": [
+    "GCLM",
+    "GCLC",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery47-subunits",
+    "finding:recovery47-matched"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "Group averages do not establish coupling",
+  "finding": "Within the 45 supported mice, the Wwox-guide PV contrast was lower than the two-control mean in 31 for summed GCL and 35 for Gpx1. Both were lower in 24, compared with 24.11 from randomly aligned signs. Gclm alone overlapped in 21 versus 22.56.",
+  "limits": "The same screen contributed to earlier reviews. These are weighted nuclear RNA contrasts with shared controls. A sign benchmark cannot exclude biochemical dependence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 19
+}

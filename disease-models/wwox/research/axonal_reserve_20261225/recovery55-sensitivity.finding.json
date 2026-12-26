@@ -1,0 +1,29 @@
+{
+  "id": "recovery55-sensitivity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery55.md",
+  "topics": [
+    "WWOX",
+    "ACSL4",
+    "LPCAT3",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery49-remodel",
+    "finding:recovery55-within"
+  ],
+  "context": "Research review 55. Does a low Gpx1 signal justify pairing antioxidants if local energy use, membrane composition or the response to GABA changes independently?",
+  "endpoint": "The LPCAT3 signal depends on nucleus selection",
+  "finding": "The PV Lpcat3 ratios of 0.646 and 0.586 became 1.219 and 0.902 after excluding nuclei with any of eight markers. The estimate fell from 12 to five guide molecules. The original Gpx1 and Lpcat3 overlap was 28 of 45 versus 28.78 expected.",
+  "limits": "The stricter analysis has weight 24 per arm. Neither estimate establishes adaptive remodelling. The two signals need separate protein and lipid checks.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.55",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "425f6ff00bc5e2f8b7a72ff3a0614016e112a546",
+  "line": 27
+}
