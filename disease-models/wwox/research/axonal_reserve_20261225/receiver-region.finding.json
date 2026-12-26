@@ -1,0 +1,32 @@
+{
+  "id": "receiver-region",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 42,
+  "topics": [
+    "GJD2",
+    "KCNC1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:receiver-early",
+    "finding:receiver-human",
+    "finding:receiver-electrical"
+  ],
+  "context": "P17 S-KO tissue from GSE158681 and GSE158682.",
+  "endpoint": "Geometric coding RNA ratios.",
+  "finding": "Gjd2 was 0.594 in hippocampus and 1.025 in cortex. Kcnc1 was 0.574 and 0.619 respectively.",
+  "limits": "Tissue composition and common developmental shifts remain possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-null-p17-hippocampus",
+    "gse158681-nestin-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

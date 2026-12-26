@@ -156,3 +156,9 @@ Separate cofactor replacement from antioxidant recycling. NAM plus NAC enters at
 [Does antioxidant recovery compete with useful activity?](../axonal_reserve_20261225/debt.md) · [Assessment](2026-12-26.21.json)
 
 Keep the two leading comparisons tied. Prioritise NAM plus pyruvate over NAM plus NAC for delayed energy recovery. Hold NAM plus SFN and the proposed triple until each contribution can be distinguished. Tied group changes can shift later positions.
+
+## 26 December · Review 22
+
+[Can a neuron benefit when its neighbour recovers WWOX?](../axonal_reserve_20261225/receiver.md) · [Assessment](2026-12-26.22.json)
+
+Keep the energy and redox comparisons tied. Weaken the proposed kinase rationale for the triple. Add pyruvate plus NB-4746 (investigational drug) on hold. Separate electrical coordination from transfer of metabolites. [Delivery review](../axonal_reserve_20261225/receiver_pk.md)

@@ -1,0 +1,28 @@
+{
+  "id": "receiver-early",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 40,
+  "topics": [
+    "GJD2",
+    "WWOX",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:receiver-region",
+    "finding:receiver-pv"
+  ],
+  "context": "GSE158684 one P17 pool per arm.",
+  "endpoint": "Gjd2 detection and selection.",
+  "finding": "Seven of 74 inhibitory control nuclei versus zero of 58 S-KO. Two mutant positives under a more permissive definition.",
+  "limits": "Sparse counts. No inference of absent channels.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

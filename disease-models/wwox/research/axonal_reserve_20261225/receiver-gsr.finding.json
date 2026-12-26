@@ -1,0 +1,29 @@
+{
+  "id": "receiver-gsr",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 69,
+  "topics": [
+    "GSR",
+    "Glutathione",
+    "Sulforaphane",
+    "NADPH"
+  ],
+  "related": [
+    "finding:receiver-supply",
+    "finding:debt-glia"
+  ],
+  "context": "Rat striatal challenge, abstract.",
+  "endpoint": "Timing of glutathione and reductase changes.",
+  "finding": "GSH increase at four hours preceded the reported GSR increase at 24 hours.",
+  "limits": "Different time points cannot establish mediation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-24814729"
+  ],
+  "show_limits": true,
+  "pmid": "24814729"
+}

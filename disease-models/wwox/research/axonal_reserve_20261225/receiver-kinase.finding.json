@@ -1,0 +1,28 @@
+{
+  "id": "receiver-kinase",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 65,
+  "topics": [
+    "NADK2",
+    "SIRT3",
+    "NADPH"
+  ],
+  "related": [
+    "finding:debt-kinase",
+    "finding:receiver-idh"
+  ],
+  "context": "NADK2-deficient mouse liver, Fig. 5F–G.",
+  "endpoint": "Reverse association.",
+  "finding": "Loss of mitochondrial NAD kinase was accompanied by reduced SIRT3 protein.",
+  "limits": "No direct deacetylase assignment or neural causality.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-35944895"
+  ],
+  "show_limits": true,
+  "pmid": "35944895"
+}

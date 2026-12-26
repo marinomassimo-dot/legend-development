@@ -1,0 +1,28 @@
+{
+  "id": "receiver-nam",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver_pk.md",
+  "source_blob": "03a19cc8a6b5702a200ab811f0d16e55398c2eee",
+  "line": 9,
+  "topics": [
+    "Nicotinamide",
+    "NAD+",
+    "NAMPT"
+  ],
+  "related": [
+    "finding:receiver-damage",
+    "finding:receiver-pyr"
+  ],
+  "context": "Adult NEAT PK, Figs. 1 and 3.",
+  "endpoint": "Oral nicotinamide and CSF.",
+  "finding": "Measurable CSF increase in six of 19 treated adults.",
+  "limits": "No axonal salvage or WOREE exposure measure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-40069789"
+  ],
+  "show_limits": true,
+  "pmid": "40069789"
+}

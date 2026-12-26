@@ -1,0 +1,28 @@
+{
+  "id": "receiver-null",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 38,
+  "topics": [
+    "GJD2",
+    "SARM1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:receiver-pv",
+    "finding:receiver-test"
+  ],
+  "context": "Same mosaic, matched margins.",
+  "endpoint": "Expected joint detection.",
+  "finding": "Non-targeting Pvalb joint detection 39.2% versus 39.1% from conditional margins. Little support for a special co-expression programme.",
+  "limits": "Sparse guide strata can make expected overlaps deterministic. No equivalence test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

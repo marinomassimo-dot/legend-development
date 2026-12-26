@@ -1,0 +1,31 @@
+{
+  "id": "receiver-supply",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 71,
+  "topics": [
+    "GSR",
+    "G6PD",
+    "PGD",
+    "NADPH",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:receiver-gsr",
+    "finding:receiver-idh",
+    "finding:debt-glia"
+  ],
+  "context": "Same GSE237422 neonatal astrocytes.",
+  "endpoint": "Relative induction versus two NADPH sources.",
+  "finding": "Relative Gsr induction against G6pdx increased from 1.26 to 1.71 with cytokines. Against Pgd the values were 0.77 and 1.06.",
+  "limits": "Two tracks per group. The contrasts measure transcription, not cofactor flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "receiver-specific",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 63,
+  "topics": [
+    "SARM1",
+    "Axons",
+    "NB-7"
+  ],
+  "related": [
+    "finding:receiver-damage",
+    "finding:receiver-order"
+  ],
+  "context": "Human induced neurons, Vacor model, Fig. 4e–f.",
+  "endpoint": "Neurite response at low exposure.",
+  "finding": "NB-7 and compound 14 accelerated degeneration at subcritical exposure.",
+  "limits": "Different molecules from NB-4746. Require compound-specific checks.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-42156967"
+  ],
+  "show_limits": true,
+  "pmid": "42156967"
+}

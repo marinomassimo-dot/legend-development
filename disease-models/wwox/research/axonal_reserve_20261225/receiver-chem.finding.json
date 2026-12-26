@@ -1,0 +1,28 @@
+{
+  "id": "receiver-chem",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver_pk.md",
+  "source_blob": "03a19cc8a6b5702a200ab811f0d16e55398c2eee",
+  "line": 16,
+  "topics": [
+    "Sulforaphane",
+    "NAC"
+  ],
+  "related": [
+    "finding:receiver-sfn",
+    "finding:receiver-nac",
+    "finding:debt-schedule"
+  ],
+  "context": "Hepatic cell line, Fig. 2A and S2.",
+  "endpoint": "SFN-associated radiolabel uptake.",
+  "finding": "About eightfold lower after NAC pretreatment in a 500-to-one molar comparison.",
+  "limits": "No inference of clinical antagonism. Compare exposure sequences.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-20541518"
+  ],
+  "show_limits": true,
+  "pmid": "20541518"
+}

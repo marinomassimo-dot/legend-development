@@ -1,0 +1,30 @@
+{
+  "id": "receiver-classes",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 34,
+  "topics": [
+    "GJD2",
+    "SARM1",
+    "Interneurons",
+    "WWOX"
+  ],
+  "related": [
+    "finding:receiver-pv",
+    "finding:receiver-null",
+    "finding:debt-mosaic"
+  ],
+  "context": "Postnatal mosaic isocortex, non-targeting controls.",
+  "endpoint": "Gjd2 and Sarm1 joint nuclear detection.",
+  "finding": "GABA 29.78% versus glutamatergic 1.42% after overlap weighting. Similar separation with safe-targeting controls.",
+  "limits": "Cell-class localisation only. Nuclear RNA cannot establish cell contact.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "receiver-damage",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 61,
+  "topics": [
+    "PARP1",
+    "SARM1",
+    "DNA repair",
+    "NMN",
+    "NAD+"
+  ],
+  "related": [
+    "finding:debt-serial",
+    "finding:receiver-test",
+    "finding:receiver-specific"
+  ],
+  "context": "Genotoxic challenge, Figs. 1–4 and S2.",
+  "endpoint": "Relative cleavage signal and preserved early PAR.",
+  "finding": "Sarm1 loss preserved early damage and PAR signals despite protection. Downstream inhibition merits a repair comparison.",
+  "limits": "Common NAD denominator. Successful DNA repair has not been demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "parp-sarm1-41997149"
+  ],
+  "show_limits": true,
+  "pmid": "41997149"
+}

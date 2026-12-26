@@ -1,0 +1,27 @@
+{
+  "id": "receiver-nac",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver_pk.md",
+  "source_blob": "03a19cc8a6b5702a200ab811f0d16e55398c2eee",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:receiver-sfn",
+    "finding:receiver-chem"
+  ],
+  "context": "Separate repeated oral adult study, Fig. 5.",
+  "endpoint": "Brain GSH.",
+  "finding": "No significant increase detected in brain GSH.",
+  "limits": "No neuronal synthesis flux or WOREE comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-28940353"
+  ],
+  "show_limits": true,
+  "pmid": "28940353"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "receiver-idh",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 67,
+  "topics": [
+    "IDH2",
+    "SIRT3",
+    "NADPH",
+    "NADK2"
+  ],
+  "related": [
+    "finding:receiver-kinase",
+    "finding:debt-kinase",
+    "finding:receiver-supply"
+  ],
+  "context": "Biochemical K413 comparison, Fig. 2.",
+  "endpoint": "Enzyme reactivation.",
+  "finding": "SIRT3 with NAD restored acetylated IDH2 activity. Separate NADPH reduction from formation of the NADP pool.",
+  "limits": "No direct WWOX or neuronal substrate sufficiency test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-22416140"
+  ],
+  "show_limits": true,
+  "pmid": "22416140"
+}

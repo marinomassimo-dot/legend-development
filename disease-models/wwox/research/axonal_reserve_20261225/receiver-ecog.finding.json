@@ -1,0 +1,28 @@
+{
+  "id": "receiver-ecog",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 22,
+  "topics": [
+    "WWOX",
+    "Gene therapy",
+    "Seizures"
+  ],
+  "related": [
+    "finding:receiver-cortex",
+    "finding:receiver-bound"
+  ],
+  "context": "High-dose rescue in Wwox-null mice, Fig. 7E and separate S3C.",
+  "endpoint": "Spike-wave discharges.",
+  "finding": "Reduced discharges after neuronal rescue, five pups per group.",
+  "limits": "The expression contrast does not assign transgene status to recorded recipients.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-42422765"
+  ],
+  "show_limits": true,
+  "pmid": "42422765"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "receiver-exchange",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 26,
+  "topics": [
+    "GJD2",
+    "SARM1",
+    "Axons",
+    "NAD+",
+    "NMN"
+  ],
+  "related": [
+    "finding:debt-neighbour",
+    "finding:receiver-harm",
+    "finding:receiver-test"
+  ],
+  "context": "Sensory cultures, Figs. 3–4.",
+  "endpoint": "Tracer movement and 24-hour degeneration.",
+  "finding": "PAD11 transfer and delayed degeneration with an intact neighbour support communication. Index about 0.40 versus 0.79 for single versus double injury.",
+  "limits": "Tracer movement does not identify native cargo, flux direction or useful electrical output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-39809779"
+  ],
+  "show_limits": true,
+  "pmid": "39809779"
+}

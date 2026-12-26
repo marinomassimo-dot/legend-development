@@ -1,0 +1,33 @@
+{
+  "id": "receiver-order",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 77,
+  "topics": [
+    "Pyruvate",
+    "NB-4746",
+    "SARM1",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:receiver-specific",
+    "finding:receiver-damage",
+    "finding:receiver-test",
+    "finding:debt-order",
+    "finding:receiver-pyr"
+  ],
+  "context": "Proposed response to distinct early and late failure.",
+  "endpoint": "Increment over each single at comparable work.",
+  "finding": "Hold pyruvate plus investigational NB-4746 pending substrate use, pathological SARM1 activity and intact repair.",
+  "limits": "No pair data. PMID 41997149 concerns other interventions. Human CSF information is from sponsor reporting only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "parp-sarm1-41997149",
+    "nb-4746-sponsor-20240917"
+  ],
+  "show_limits": true,
+  "pmid": "41997149"
+}

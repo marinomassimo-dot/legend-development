@@ -1,0 +1,28 @@
+{
+  "id": "receiver-electrical",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 28,
+  "topics": [
+    "GJD2",
+    "Interneurons",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:receiver-exchange",
+    "finding:receiver-test"
+  ],
+  "context": "Cortical mouse interneurons, abstract.",
+  "endpoint": "Rhythmic inhibitory synchrony.",
+  "finding": "Cx36 loss reduced synchrony and its spatial extent.",
+  "limits": "A timing change can influence surrounding neurons without metabolite sharing. No WWOX contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-11516403"
+  ],
+  "show_limits": true,
+  "pmid": "11516403"
+}

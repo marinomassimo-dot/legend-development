@@ -1,0 +1,28 @@
+{
+  "id": "receiver-rival",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "receiver.md",
+  "source_blob": "86256440f37fc50a05ab3be8ba5ed7aaac97f05d",
+  "line": 20,
+  "topics": [
+    "WWOX",
+    "Interneurons",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:receiver-bound",
+    "finding:receiver-test"
+  ],
+  "context": "Counterexample using the reported approximate sixfold KO mean.",
+  "endpoint": "Sensitivity to pre-existing heterogeneity.",
+  "finding": "At 65% positivity, correcting cells previously averaging 8.69 times WT while the others already average WT could explain both means.",
+  "limits": "Illustrative only. No longitudinal baseline by recipient.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.22",
+  "evidence_sets": [
+    "pmid-34747138"
+  ],
+  "show_limits": true,
+  "pmid": "34747138"
+}
