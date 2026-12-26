@@ -1,0 +1,29 @@
+{
+  "id": "pooltransfer-fixed",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 11,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:pooltransfer-target",
+    "finding:pooltransfer-age",
+    "finding:nrfwindow-spheroid"
+  ],
+  "context": "Human spheroids without WWOX perturbation.",
+  "endpoint": "Three HepaCAM versus Thy1 comparisons.",
+  "finding": "NNT/NADK2 median profile ratios 0.174, 0.262 and 0.326. More of these glia alone moves the ratio down.",
+  "limits": "Different model. One library in one arm per window.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "gse99951-ipsc-cortical-spheroids"
+  ],
+  "show_limits": true,
+  "pmid": "28817799"
+}

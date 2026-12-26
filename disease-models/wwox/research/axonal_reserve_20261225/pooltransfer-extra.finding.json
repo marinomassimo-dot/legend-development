@@ -1,0 +1,29 @@
+{
+  "id": "pooltransfer-extra",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 30,
+  "topics": [
+    "CKB",
+    "PYCR1",
+    "NADK2"
+  ],
+  "related": [
+    "finding:pooltransfer-joint",
+    "finding:pooltransfer-test"
+  ],
+  "context": "Same illustrative fit and a refit.",
+  "endpoint": "Additional RNA folds.",
+  "finding": "The example misses CKB and PYCR1. Refitting the ten genes excludes factor 1.10 but allows 1.20.",
+  "limits": "Post hoc gene choice. No independent validation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse99951-ipsc-cortical-spheroids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

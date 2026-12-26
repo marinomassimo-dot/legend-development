@@ -1,0 +1,29 @@
+{
+  "id": "pooltransfer-carrier",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 34,
+  "topics": [
+    "SLC25A51",
+    "NNT",
+    "NADK2"
+  ],
+  "related": [
+    "finding:axon-reciprocal",
+    "finding:pooltransfer-target",
+    "finding:pooltransfer-test"
+  ],
+  "context": "Human SH-SY5Y knockdown and overexpression.",
+  "endpoint": "NNT/NADK2 ratio response.",
+  "finding": "0.994 and 1.053 at baseline, 1.205 and 0.644 with MPP+. Control to control ratio 1.253 under stress.",
+  "limits": "Transformed cells. Different construct controls and large overexpression.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "gse343456-shsy5y"
+  ],
+  "show_limits": true,
+  "pmid": "42575457"
+}

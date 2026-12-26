@@ -1,0 +1,31 @@
+{
+  "id": "pooltransfer-joint",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 19,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "SLC2A1",
+    "Cell composition"
+  ],
+  "related": [
+    "finding:pooltransfer-bound",
+    "finding:pooltransfer-extra",
+    "finding:pooltransfer-test"
+  ],
+  "context": "Eight RNA folds compared with 22 profiles.",
+  "endpoint": "Positive mixture feasibility at equal total weight.",
+  "finding": "A factor 1.10 fit exists with arbitrary line weights. Equalizing line shares excludes even a 1.20 fit.",
+  "limits": "One 1.10 example relies on a large change in source weights, incompatible with a literal single-line explanation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse99951-ipsc-cortical-spheroids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

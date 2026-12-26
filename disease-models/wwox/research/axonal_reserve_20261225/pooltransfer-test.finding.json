@@ -1,0 +1,31 @@
+{
+  "id": "pooltransfer-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 40,
+  "topics": [
+    "NADK2",
+    "Pyruvate",
+    "Nicotinamide",
+    "DLAT"
+  ],
+  "related": [
+    "finding:pooltransfer-target",
+    "finding:pooltransfer-chemistry",
+    "finding:pooltransfer-carrier",
+    "finding:nnt-pool"
+  ],
+  "context": "WOREE comparison.",
+  "endpoint": "Compartment and functional rescue.",
+  "finding": "Distinguish NAD entry, phosphorylation and reduction, then PDH regulation and lipoylation.",
+  "limits": "A benefit on any one measure can coexist with poor response to repeated demand.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

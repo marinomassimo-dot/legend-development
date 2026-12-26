@@ -1,0 +1,28 @@
+{
+  "id": "pooltransfer-fate",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 36,
+  "topics": [
+    "NADK2",
+    "Proline",
+    "NADPH"
+  ],
+  "related": [
+    "finding:pooltransfer-chemistry",
+    "finding:pooltransfer-extra"
+  ],
+  "context": "Human neurons exposed to tau, Figs. 1 and 2.",
+  "endpoint": "Proline and collagen response.",
+  "finding": "NADK2 dependence extends to anabolic use of reducing power.",
+  "limits": "Distinct injury context. No WWOX attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "pmid-42304136"
+  ],
+  "show_limits": true,
+  "pmid": "42304136"
+}

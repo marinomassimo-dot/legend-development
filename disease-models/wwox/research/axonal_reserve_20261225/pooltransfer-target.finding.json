@@ -1,0 +1,30 @@
+{
+  "id": "pooltransfer-target",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 9,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "SLC25A51",
+    "WWOX"
+  ],
+  "related": [
+    "finding:nnt-human",
+    "finding:pooltransfer-fixed",
+    "finding:pooltransfer-carrier"
+  ],
+  "context": "Week 15 WWOX KO organoids versus controls.",
+  "endpoint": "Geometric CPM fold.",
+  "finding": "SLC25A51 0.973, SLC2A1 2.633 and NADK2 0.694. Four synaptic and neuronal markers 0.695.",
+  "limits": "Mixed organoids. No mitochondrial uptake measurements.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

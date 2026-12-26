@@ -1,0 +1,30 @@
+{
+  "id": "pooltransfer-chemistry",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 36,
+  "topics": [
+    "NADK2",
+    "NNT",
+    "Pyruvate",
+    "Lipoylation"
+  ],
+  "related": [
+    "finding:axon-lipoyl",
+    "finding:pooltransfer-test",
+    "finding:nnt-pool"
+  ],
+  "context": "Non-neural knockout, Fig. 3.",
+  "endpoint": "Restoration of lipoylation.",
+  "finding": "Mitochondrial NAD kinase restored lipoylation. NAC and lipoic acid failed. NNT loss did not reproduce the defect.",
+  "limits": "No proof of low lipoylation in WWOX neurons.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "pmid-40258949"
+  ],
+  "show_limits": true,
+  "pmid": "40258949"
+}

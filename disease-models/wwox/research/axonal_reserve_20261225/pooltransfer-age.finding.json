@@ -1,0 +1,30 @@
+{
+  "id": "pooltransfer-age",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 13,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "PGD",
+    "SLC2A1"
+  ],
+  "related": [
+    "finding:pooltransfer-target",
+    "finding:nrfwindow-age",
+    "finding:pooltransfer-fixed"
+  ],
+  "context": "H9 neuronal gates from four libraries.",
+  "endpoint": "One month over five months.",
+  "finding": "NNT/NADK2 4.215 in GAD and 2.666 in VGLUT. NNT lower and PGD higher, opposite the WWOX organoid contrast.",
+  "limits": "Rare early NADK2 detections. GAD NNT changes direction under exclusions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "36202854"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "pooltransfer-bound",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 17,
+  "topics": [
+    "SLC2A1",
+    "NADK2",
+    "Cell composition"
+  ],
+  "related": [
+    "finding:pooltransfer-target",
+    "finding:pooltransfer-joint"
+  ],
+  "context": "WWOX organoid contrast compared with unrelated spheroid references.",
+  "endpoint": "SLC2A1/NADK2 fold under arbitrary mixture.",
+  "finding": "Observed 3.792 exceeds six-median upper bound 2.344 but fits the individual-profile range.",
+  "limits": "The bound assumes fixed reference abundances and positive denominators.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse99951-ipsc-cortical-spheroids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

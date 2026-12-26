@@ -1,0 +1,28 @@
+{
+  "id": "pooltransfer-neural",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pooltransfer.md",
+  "source_blob": "7cefae9a12ecbda68b07021227127f17d3dc5c18",
+  "line": 38,
+  "topics": [
+    "NADK2",
+    "Cerebellum",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:pooltransfer-test",
+    "finding:nnt-empty"
+  ],
+  "context": "Mouse Nadk2 deficiency, Fig. 3E to H.",
+  "endpoint": "Regional histology.",
+  "finding": "Progressive Purkinje loss. No widespread degeneration observed in a limited hippocampal and cortical survey.",
+  "limits": "Survey cannot exclude functional deficits.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.11",
+  "evidence_sets": [
+    "pmid-35796562"
+  ],
+  "show_limits": true,
+  "pmid": "35796562"
+}

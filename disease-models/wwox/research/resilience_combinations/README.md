@@ -90,3 +90,9 @@ Weaken the concurrent interpretation while retaining the staged comparison. Keep
 [Pool size versus reducing power](../axonal_reserve_20261225/nnt.md) · [Assessment](2026-12-26.10.json)
 
 Nnt relative to Nadk2 rises in a postnatal hippocampal mosaic and mixed human organoids. P17 nuclei cannot resolve Nnt. A fuel comparison now needs both absolute pool and functional recovery.
+
+## 26 December · Review 11
+
+[Challenge the carrier and cell mixture explanations](../axonal_reserve_20261225/pooltransfer.md) · [Assessment](2026-12-26.11.json)
+
+Simple glial dilution fails. Developmental profiles and unrestricted mixtures explain parts of the pattern. Carrier perturbation alone fails to reconstruct the baseline ratio. Keep functional measurements decisive.
