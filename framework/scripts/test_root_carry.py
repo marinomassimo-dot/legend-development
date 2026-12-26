@@ -217,6 +217,42 @@ class Carry(unittest.TestCase):
         self.assertIn("## Meeting 3", (self.root / "meeting.md").read_text())
         self.assertEqual((self.wt / "ledger.jsonl").read_text().splitlines()[-2:], ['{"id": "C", "state": "DRAFTED"}', '{"id": "B", "state": "DRAFTED"}'])
 
+    def test_edit_against_removed_id_or_changed_schema_cannot_resurrect_a_record(self) -> None:
+        self.commit_tsv(["RP-1\ta\topen", "RP-2\tb\topen"])
+        edited = self.tsv(["RP-1\ta\tclosed", "RP-2\tb\topen"])
+        for target in (self.tsv(["RP-2\tb\topen"]), self.tsv(["RP-1\ta\topen"]).replace("theme", "source")):
+            with self.subTest(target=target):
+                (self.root / "table.tsv").write_text(edited)
+                (self.wt / "table.tsv").write_text(target)
+                code, out = self.run_cli("run")
+                self.assertEqual(code, 1, out)
+                self.assertEqual((self.wt / "table.tsv").read_text(), target)
+                self.assertEqual((self.root / "table.tsv").read_text(), edited)
+
+    def test_equal_counts_do_not_verify_a_reordered_table(self) -> None:
+        self.commit_tsv(["RP-1\ta\topen", "RP-2\tb\topen"])
+        edited = self.tsv(["RP-2\tb\topen", "RP-1\ta\topen"])
+        (self.root / "table.tsv").write_text(edited)
+        code, out = self.run_cli("run")
+        self.assertEqual(code, 1, out)
+        self.assertEqual((self.root / "table.tsv").read_text(), edited)
+
+    def test_unique_lines_cannot_resolve_overlapping_insertions_or_competing_event_histories(self) -> None:
+        for path, left, right in (
+            ("notes.md", "one\nopen\ntwo\n", "one\nclosed\ntwo\n"),
+            ("ledger.jsonl", '{"id": "B", "state": "OPEN"}\n', '{"id": "B", "state": "CLOSED"}\n'),
+        ):
+            with self.subTest(path=path):
+                if path.endswith(".jsonl"):
+                    base = (self.root / path).read_text()
+                    left, right = base + left, base + right
+                (self.root / path).write_text(left)
+                (self.wt / path).write_text(right)
+                code, out = self.run_cli("run", "--path", path)
+                self.assertEqual(code, 1, out)
+                self.assertEqual((self.root / path).read_text(), left)
+                self.assertEqual((self.wt / path).read_text(), right)
+
     def test_presence_of_a_line_elsewhere_does_not_verify_a_carry(self) -> None:
         """The verification counts: a carry that claims success while the added line only occurs elsewhere in the file is not reverted."""
         self.seed("status.md", "status: open\nx\nstatus: closed\n")

@@ -12,16 +12,14 @@ reverts a path only after checking that what the primary held is in the worktree
 
 What `run` does, per path the primary shows as modified or untracked (the whole checkout unless `--path` narrows it):
   * untracked: copied to the worktree when absent there; already identical there counts as carried; a different file there is a CONFLICT and nothing is touched;
-  * an id-keyed TSV (first header cell `id`, one record per line) is carried BY ID, never by line: a row the primary changed is added when the id is absent, replaced in place when the
-    worktree still holds the base row, already there when identical, and a CONFLICT when the worktree's row differs from both (both sides edited that id): nothing is written to the file,
-    the ids are named, exit 1; after the carry no id may occur twice in the worktree file (ADV-671/2026-12-19: a line-wise carry made two RP-062 rows);
+  * id-keyed TSVs: append new ids and replace unchanged base rows in place. Leave incompatible headers, deleted rows and
+    conflicting edits for review. Check for duplicate ids before reverting the primary.
   * any other modified path, in this order (weekly delta 2026-12-19: the earlier rule looked only at added lines, so a deletion, an edit to a line that exists elsewhere and a binary
     change all read as "already there" and were reverted, and an appended block lost every line that repeats an earlier one):
       - the worktree already holds the primary's bytes: nothing to do;
       - the worktree still holds the primary's base version: the primary's file is copied exactly (edits, deletions, insertions in place, repeated lines, binary);
       - both sides changed the file: a three-way merge in memory (`git merge-file`); a clean merge is written, nothing is written otherwise;
-      - the merge conflicts and the primary only appended lines that are each unique in its file (the shape of every ledger the host appends to, appended on both sides): the lines
-        the worktree lacks are appended, in order, none twice; any other conflict is a CONFLICT, named, nothing written;
+      - conflicting appends can combine only for JSONL event logs with compatible per-id histories. Other conflicts stay in the primary.
   * VERIFY, by count and not by presence: the worktree holds the primary's bytes, or every line the primary added occurs in the worktree at least as often as in the primary's file and
     every line the primary removed occurs no more often than there. Only then is the primary reverted for that path (`git checkout HEAD -- <path>`, or removing the one untracked
     file). Never `reset --hard`, never `clean`, never a path outside the plan.
@@ -30,6 +28,7 @@ It does not commit, push or touch the worktree's index: landing stays with `safe
 from __future__ import annotations
 
 import argparse
+import json
 import subprocess
 import sys
 import tempfile
@@ -147,15 +146,18 @@ def keyed_plan(root: Path, worktree: Path, path: str) -> dict | None:
     """For an id-keyed TSV: what the primary changed, by id, against what the worktree holds. None when the path is not an id-keyed TSV in the primary."""
     if not path.endswith(".tsv") or not (root / path).is_file():
         return None
-    now = _keyed_lines((root / path).read_text(encoding="utf-8", errors="replace"))
-    if now is None:
-        return None
+    primary_text = (root / path).read_text(encoding="utf-8", errors="replace")
+    now = _keyed_lines(primary_text)
     head_text = git(root, "show", f"HEAD:{path}").stdout
     head = _keyed_lines(head_text) if head_text else {}
-    if head is None:
+    if now is None and head is None:
         return None
-    wt_text = (worktree / path).read_text(encoding="utf-8", errors="replace") if (worktree / path).is_file() else ""
-    wt = _keyed_lines(wt_text) if wt_text else {}
+    if now is None or head is None or not (worktree / path).is_file():
+        return {"error": "CONFLICT: missing table or invalid id-keyed rows"}
+    wt_text = (worktree / path).read_text(encoding="utf-8", errors="replace")
+    if not (head_text.partition("\n")[0] == primary_text.partition("\n")[0] == wt_text.partition("\n")[0]):
+        return {"error": "CONFLICT: id-keyed table headers differ"}
+    wt = _keyed_lines(wt_text)
     if wt is None:
         return {"error": "the worktree's copy has a repeated or empty id, or records that span lines: not carried by id"}
     plan = {"add": [], "replace": [], "already": [], "conflict": [], "deleted": [k for k in head if k not in now]}
@@ -163,7 +165,7 @@ def keyed_plan(root: Path, worktree: Path, path: str) -> dict | None:
         if head.get(key) == line:
             continue                                            # not changed in the primary
         if key not in wt:
-            plan["add"].append(key)
+            plan["conflict" if key in head else "add"].append(key)
         elif wt[key] == line:
             plan["already"].append(key)
         elif key in head and wt[key] == head[key]:
@@ -185,6 +187,8 @@ def carry_keyed(root: Path, worktree: Path, path: str, plan: dict) -> tuple[str,
             why.append("row(s) deleted in the primary: " + ", ".join(plan["deleted"][:8]))
         return "LEFT", "; ".join(why) + " (nothing written to this file)"
     if not plan["add"] and not plan["replace"]:
+        if not plan["already"] and (root / path).read_bytes() != (worktree / path).read_bytes():
+            return "LEFT", "table order or formatting changed without a row edit"
         return "ALREADY", f"every changed id is already in the worktree ({len(plan['already'])})"
     dst = worktree / path
     lines = plan["wt_lines"].split("\n")
@@ -214,9 +218,33 @@ def duplicate_ids(worktree: Path, path: str) -> list[str]:
     return dup
 
 
+def compatible_append(base: bytes, mine: bytes, theirs: bytes) -> bytes | None:
+    """Combine append-only JSONL tails when each shared id has a common event prefix."""
+    if not (mine.startswith(base) and theirs.startswith(base)) or (base and not base.endswith(b"\n")):
+        return None
+    histories = {}
+    pending = []
+    try:
+        for tail, incoming in ((mine[len(base):], False), (theirs[len(base):], True)):
+            for line in tail.splitlines(keepends=True):
+                key = json.loads(line)["id"]
+                if not isinstance(key, str) or not key or not line.endswith(b"\n"):
+                    return None
+                if not incoming:
+                    histories.setdefault(key, []).append(line)
+                elif histories.get(key):
+                    if histories[key].pop(0) != line:
+                        return None
+                else:
+                    pending.append(line)
+    except (ValueError, KeyError, TypeError):
+        return None
+    return b"".join(pending)
+
+
 def carry_one(root: Path, worktree: Path, kind: str, path: str) -> tuple[str, str]:
     """(outcome, detail): CARRIED, ALREADY or LEFT with the reason. Writes only inside the worktree."""
-    plus, additions_only = added_lines(root, kind, path)
+    plus, _ = added_lines(root, kind, path)
     src, dst = root / path, worktree / path
     if kind == "DELETED":
         return "LEFT", "deleted in the primary: not carried automatically"
@@ -245,15 +273,13 @@ def carry_one(root: Path, worktree: Path, kind: str, path: str) -> tuple[str, st
             return "ALREADY", "the worktree already holds the primary's change (three-way merge changes nothing)"
         dst.write_bytes(result)
         return "CARRIED", "merged three-way, no conflict"
-    text = theirs.decode("utf-8", errors="replace").splitlines()
-    ledger_shaped = additions_only and plus and all(line.strip() and text.count(line) == 1 for line in plus)
-    if conflicts > 0 and ledger_shaped:                         # both sides appended to one ledger: its lines are unique, so presence is identity
-        missing = present(worktree, path, plus)
-        if not missing:
-            return "ALREADY", f"the {len(plus)} added line(s) are in the worktree"
-        body = mine.decode("utf-8", errors="replace")
-        dst.write_text(body + ("" if not body or body.endswith("\n") else "\n") + "\n".join(missing) + "\n", encoding="utf-8")
-        return "CARRIED", f"{len(missing)} line(s) appended"
+    if conflicts > 0 and path.endswith(".jsonl") and base is not None:
+        tail = compatible_append(base, mine, theirs)
+        if tail == b"":
+            return "ALREADY", "the worktree holds the appended events"
+        if tail:
+            dst.write_bytes(mine + tail)
+            return "CARRIED", f"{len(tail.splitlines())} event(s) appended"
     return "LEFT", ("CONFLICT: both sides changed the same lines (nothing written to this file)" if conflicts > 0 else "the three-way merge could not run (nothing written to this file)")
 
 
