@@ -1,0 +1,31 @@
+{
+  "id": "hiftransfer-guide",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 21,
+  "topics": [
+    "Hippocampus",
+    "SLC2A1",
+    "LDHA",
+    "PDK1",
+    "PDK2"
+  ],
+  "related": [
+    "finding:hiftransfer-neuron",
+    "finding:hiftransfer-human",
+    "finding:pgd-regional"
+  ],
+  "context": "Hippocampal glutamatergic cells in the postnatal mosaic.",
+  "endpoint": "Two control arms.",
+  "finding": "Slc2a1 and Ldha higher even after single-litter omissions. Pdk1 0.885 and 0.926. Pdk2 also lower.",
+  "limits": "Hk2 undetected in the matched guide subset. No coordinated PDK rise demonstrated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

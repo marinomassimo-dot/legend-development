@@ -1,0 +1,27 @@
+{
+  "id": "hiftransfer-tissue",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 13,
+  "topics": [
+    "WWOX",
+    "NADPH"
+  ],
+  "related": [
+    "finding:hiftransfer-mef",
+    "finding:nnt-pool"
+  ],
+  "context": "Fig. 2E and assay methods.",
+  "endpoint": "Tissue attribution.",
+  "finding": "The graphic labels MEFs while the caption and NADPH assay specify liver. Upward direction.",
+  "limits": "No assignment of the plotted magnitude to neurons or MEFs.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "pmid-25012504"
+  ],
+  "show_limits": true,
+  "pmid": "25012504"
+}

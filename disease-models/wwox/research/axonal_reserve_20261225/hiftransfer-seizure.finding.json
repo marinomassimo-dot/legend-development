@@ -1,0 +1,30 @@
+{
+  "id": "hiftransfer-seizure",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 25,
+  "topics": [
+    "Dichloroacetate",
+    "Pyruvate",
+    "PDK2",
+    "ATP"
+  ],
+  "related": [
+    "finding:hiftransfer-ischemia",
+    "finding:hiftransfer-risk",
+    "finding:hiftransfer-test"
+  ],
+  "context": "Rat pilocarpine injury, Figs. 3, 6 and 7.",
+  "endpoint": "Combination and vehicle.",
+  "finding": "Ser293 phospho-PDH signal down 30.8% and adhesive removal faster by 38.7 seconds at day 7. ATP partly recovered.",
+  "limits": "No single components for ATP or behaviour. No matched-output comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "pmid36432491-rat-seizure"
+  ],
+  "show_limits": true,
+  "pmid": "36432491"
+}

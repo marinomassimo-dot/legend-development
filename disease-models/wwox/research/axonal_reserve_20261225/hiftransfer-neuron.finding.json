@@ -1,0 +1,31 @@
+{
+  "id": "hiftransfer-neuron",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 17,
+  "topics": [
+    "WWOX",
+    "HIF1A",
+    "SLC2A1",
+    "LDHA",
+    "PDK1"
+  ],
+  "related": [
+    "finding:hiftransfer-mef",
+    "finding:hiftransfer-guide",
+    "finding:hiftransfer-human"
+  ],
+  "context": "P17 S-KO hippocampal excitatory nuclei.",
+  "endpoint": "Three alternative gates.",
+  "finding": "All four genes higher. State-matched Slc2a1 1.443, Ldha 1.349, Pdk1 1.120, Hk2 1.573.",
+  "limits": "Only 8 and 13 Hk2 UMIs and one pool per arm. No HIF activity readout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

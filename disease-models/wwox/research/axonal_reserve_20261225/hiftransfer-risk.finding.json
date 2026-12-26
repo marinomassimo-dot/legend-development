@@ -1,0 +1,28 @@
+{
+  "id": "hiftransfer-risk",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 29,
+  "topics": [
+    "Dichloroacetate",
+    "PDK2",
+    "Epilepsy"
+  ],
+  "related": [
+    "finding:hiftransfer-seizure",
+    "finding:hiftransfer-scope"
+  ],
+  "context": "Mouse seizure tests, single agent.",
+  "endpoint": "Acute and chronic models.",
+  "finding": "Slight proconvulsant effect in the 6 Hz test. Partial PDH activity improvement in a separate chronic comparison.",
+  "limits": "Different models and phosphosite. No pair result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "pmid-29913407"
+  ],
+  "show_limits": true,
+  "pmid": "29913407"
+}

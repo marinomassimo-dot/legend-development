@@ -1,0 +1,31 @@
+{
+  "id": "hiftransfer-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "SLC2A1",
+    "LDHA",
+    "PDK1",
+    "PDHA1"
+  ],
+  "related": [
+    "finding:pooltransfer-target",
+    "finding:hiftransfer-neuron",
+    "finding:hiftransfer-test"
+  ],
+  "context": "Week 15 organoids.",
+  "endpoint": "Four genes and PDH context.",
+  "finding": "SLC2A1, LDHA and HK2 higher, PDK1 0.778 or 1.119 against neuronal markers. PDHA1 2.023 by CPM.",
+  "limits": "Mixed organoids. Expression cannot assign inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

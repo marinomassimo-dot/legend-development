@@ -1,0 +1,27 @@
+{
+  "id": "hiftransfer-assay",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 11,
+  "topics": [
+    "SLC2A1",
+    "Glucose"
+  ],
+  "related": [
+    "finding:hiftransfer-mef",
+    "finding:hiftransfer-human"
+  ],
+  "context": "Mouse myeloma model, Fig. 1.",
+  "endpoint": "Tracer specificity.",
+  "finding": "Labelled glucose accumulation fell about 80% with GLUT1 perturbation while 2-NBDG entry showed no detectable change.",
+  "limits": "Different cell system. Require direct glucose handling measurements.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "pmid-36001583"
+  ],
+  "show_limits": true,
+  "pmid": "36001583"
+}

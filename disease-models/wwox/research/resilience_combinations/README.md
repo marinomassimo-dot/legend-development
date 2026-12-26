@@ -96,3 +96,9 @@ Nnt relative to Nadk2 rises in a postnatal hippocampal mosaic and mixed human or
 [Challenge the carrier and cell mixture explanations](../axonal_reserve_20261225/pooltransfer.md) · [Assessment](2026-12-26.11.json)
 
 Simple glial dilution fails. Developmental profiles and unrestricted mixtures explain parts of the pattern. Carrier perturbation alone fails to reconstruct the baseline ratio. Keep functional measurements decisive.
+
+## 26 December · Review 12
+
+[Glucose handling and a conditional PDH comparison](../axonal_reserve_20261225/hiftransfer.md) · [Assessment](2026-12-26.12.json)
+
+Pyruvate plus dichloroacetate enters at joint 6. Its strongest component comparison is postischemic histology. Shared glucose signals do not establish PDH inhibition in WOREE. Later ties shift through group size.

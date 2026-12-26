@@ -1,0 +1,27 @@
+{
+  "id": "hiftransfer-scope",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 31,
+  "topics": [
+    "Dichloroacetate",
+    "PDHA1"
+  ],
+  "related": [
+    "finding:hiftransfer-risk",
+    "finding:hiftransfer-test"
+  ],
+  "context": "Human primary PDCD trial, distinct from WOREE.",
+  "endpoint": "Randomized motor outcome.",
+  "finding": "Primary motor endpoint P = 0.512. Regulatory assessment also considered other survival evidence.",
+  "limits": "Different disorder. No combination or WWOX inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "pmid-42770298"
+  ],
+  "show_limits": true,
+  "pmid": "42770298"
+}

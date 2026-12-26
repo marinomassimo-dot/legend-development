@@ -1,0 +1,31 @@
+{
+  "id": "hiftransfer-mef",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "HIF1A",
+    "SLC2A1",
+    "PDK1",
+    "Glucose"
+  ],
+  "related": [
+    "finding:hiftransfer-assay",
+    "finding:hiftransfer-tissue",
+    "finding:hiftransfer-neuron"
+  ],
+  "context": "Wwox deficient MEFs, Figs. 1 to 3.",
+  "endpoint": "Metabolism and RNA.",
+  "finding": "Higher fluorescent signal and lactate with lower ATP and respiration. Four glucose pathway genes and PKM2 higher.",
+  "limits": "No transfer to brain from MEFs alone. Gene-level PKM cannot isolate PKM2.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "pmid-25012504"
+  ],
+  "show_limits": true,
+  "pmid": "25012504"
+}

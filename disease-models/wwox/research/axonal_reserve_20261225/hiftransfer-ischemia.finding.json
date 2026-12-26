@@ -1,0 +1,28 @@
+{
+  "id": "hiftransfer-ischemia",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 27,
+  "topics": [
+    "Dichloroacetate",
+    "Pyruvate",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:hiftransfer-seizure",
+    "finding:hiftransfer-test"
+  ],
+  "context": "Rat transient ischemia, Fig. 1.",
+  "endpoint": "CA1 survival counts, five per arm.",
+  "finding": "Pair 180.6 versus vehicle 68.4 NeuN-positive cells with higher survival than either component.",
+  "limits": "Related investigators. Injury survival is distinct from repeated response or synergy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "pmid-29593636"
+  ],
+  "show_limits": true,
+  "pmid": "29593636"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hiftransfer-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "hiftransfer.md",
+  "source_blob": "9a3ee93135151978f1b1ba00dc8b5a630430d5c2",
+  "line": 33,
+  "topics": [
+    "Pyruvate",
+    "Dichloroacetate",
+    "PDHA1",
+    "PDP1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:pooltransfer-chemistry",
+    "finding:hiftransfer-ischemia",
+    "finding:hiftransfer-seizure",
+    "finding:hiftransfer-human",
+    "finding:hiftransfer-risk"
+  ],
+  "context": "Conditional WOREE comparison.",
+  "endpoint": "Functional benefit beyond the better single.",
+  "finding": "Only if phosphorylation limits residual PDH, compare substrate and PDK inhibition with preserved work.",
+  "limits": "Reject if excitation worsens, inhibition fails or target engagement fails to restore flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.12",
+  "evidence_sets": [
+    "pmid36432491-rat-seizure"
+  ],
+  "show_limits": true,
+  "pmid": "36432491"
+}
