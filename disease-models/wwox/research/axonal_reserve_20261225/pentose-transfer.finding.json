@@ -1,0 +1,32 @@
+{
+  "id": "pentose-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pentose.md",
+  "source_blob": "5865be7761b0ab7d5b696dd2e81dbf0d4efecdd7",
+  "line": 13,
+  "topics": [
+    "RPIA",
+    "WWOX",
+    "G6PD",
+    "TALDO1"
+  ],
+  "related": [
+    "finding:pentose-region",
+    "finding:carbon-neurons",
+    "finding:pentose-conditional"
+  ],
+  "context": "Same P17 study family, hippocampus and cortex.",
+  "endpoint": "Three excitatory gates and two tissue panels.",
+  "finding": "Rpia 0.578–0.685 in excitatory nuclei and 0.704 and 0.659 in bulk. G6pdx direction differs from mosaic.",
+  "limits": "Pooled nuclei, no enzymatic activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.17",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

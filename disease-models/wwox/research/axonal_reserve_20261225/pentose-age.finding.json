@@ -1,0 +1,28 @@
+{
+  "id": "pentose-age",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pentose.md",
+  "source_blob": "5865be7761b0ab7d5b696dd2e81dbf0d4efecdd7",
+  "line": 17,
+  "topics": [
+    "RPIA",
+    "TKT",
+    "PGD"
+  ],
+  "related": [
+    "finding:pentose-bound",
+    "finding:nrfwindow-age"
+  ],
+  "context": "H9 GAD and VGLUT references.",
+  "endpoint": "Month one versus month five.",
+  "finding": "RPIA 3.08 and 2.19 while PGD 1.77 and 1.85.",
+  "limits": "Two libraries per age, technical effects possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.17",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "36202854"
+}

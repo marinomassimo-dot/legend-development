@@ -1,0 +1,31 @@
+{
+  "id": "pentose-mixture",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "pentose.md",
+  "source_blob": "5865be7761b0ab7d5b696dd2e81dbf0d4efecdd7",
+  "line": 21,
+  "topics": [
+    "RPIA",
+    "PGD",
+    "TKT",
+    "TALDO1",
+    "RPE"
+  ],
+  "related": [
+    "finding:pentose-bound",
+    "finding:pentose-transfer"
+  ],
+  "context": "Five-gene human reference analysis.",
+  "endpoint": "Joint compatibility.",
+  "finding": "Main reference profiles exclude a 1.10-fold fit. Filtered individual profiles allow a 1.05-fold fit.",
+  "limits": "Sensitive to reference choice. Weights can absorb technical effects.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.17",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

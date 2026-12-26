@@ -1,0 +1,27 @@
+{
+  "id": "pentose-specificity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pentose.md",
+  "source_blob": "5865be7761b0ab7d5b696dd2e81dbf0d4efecdd7",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "RPIA"
+  ],
+  "related": [
+    "finding:pentose-region",
+    "finding:carbon-guide"
+  ],
+  "context": "Postnatal mosaic, 840 comparison targets.",
+  "endpoint": "Post hoc common-support contrasts.",
+  "finding": "13 other targets as low by normalized expression, nine by detection, 48 by raw UMI per matched unit.",
+  "limits": "No calibrated significance. Conditioning on guide depth weakens one comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.17",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

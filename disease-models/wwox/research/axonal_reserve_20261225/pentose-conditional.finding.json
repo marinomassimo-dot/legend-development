@@ -1,0 +1,30 @@
+{
+  "id": "pentose-conditional",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pentose.md",
+  "source_blob": "5865be7761b0ab7d5b696dd2e81dbf0d4efecdd7",
+  "line": 27,
+  "topics": [
+    "RPIA",
+    "G6PD",
+    "TALDO1"
+  ],
+  "related": [
+    "finding:pentose-protect",
+    "finding:pentose-transfer",
+    "finding:carbon-glia",
+    "finding:pgd-entry"
+  ],
+  "context": "Fly 108Q eye, Fig. 5 and Results referring to supplementary Fig. 4.",
+  "endpoint": "Genetic dependence.",
+  "finding": "Lower G6PD removed rescue by rpi reduction. The authors report a transaldolase requirement as well.",
+  "limits": "No pharmacological proof or direct carbon tracing. Supplementary panel not independently assessed.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.17",
+  "evidence_sets": [
+    "pmid-22040003"
+  ],
+  "show_limits": true,
+  "pmid": "22040003"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "pentose-cost",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "pentose.md",
+  "source_blob": "5865be7761b0ab7d5b696dd2e81dbf0d4efecdd7",
+  "line": 29,
+  "topics": [
+    "RPIA",
+    "Ribitol"
+  ],
+  "related": [
+    "finding:pentose-protect",
+    "finding:pentose-test"
+  ],
+  "context": "Rat cortex, abstract.",
+  "endpoint": "Ribitol exposure.",
+  "finding": "Higher superoxide and antioxidant enzyme activity without detected lipid or protein oxidation.",
+  "limits": "Metabolite exposure is not partial Rpia loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.17",
+  "evidence_sets": [
+    "pmid-24970317"
+  ],
+  "show_limits": true,
+  "pmid": "24970317"
+}

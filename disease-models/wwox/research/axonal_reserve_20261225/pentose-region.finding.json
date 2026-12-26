@@ -1,0 +1,29 @@
+{
+  "id": "pentose-region",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pentose.md",
+  "source_blob": "5865be7761b0ab7d5b696dd2e81dbf0d4efecdd7",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "RPIA",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:carbon-guide",
+    "finding:pentose-specificity",
+    "finding:pentose-transfer"
+  ],
+  "context": "Postnatal Wwox guide glutamatergic nuclei.",
+  "endpoint": "Two controls paired within each comparison.",
+  "finding": "Hippocampal Rpia 0.704 and 0.705. Other regions pooled 1.051 and 1.028.",
+  "limits": "Different Wwox reduction and composition. No formal region interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.17",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

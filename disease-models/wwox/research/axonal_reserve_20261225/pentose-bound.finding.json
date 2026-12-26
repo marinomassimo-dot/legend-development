@@ -1,0 +1,30 @@
+{
+  "id": "pentose-bound",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "pentose.md",
+  "source_blob": "5865be7761b0ab7d5b696dd2e81dbf0d4efecdd7",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "RPIA",
+    "PGD"
+  ],
+  "related": [
+    "finding:pentose-age",
+    "finding:pentose-mixture",
+    "finding:carbon-human"
+  ],
+  "context": "WiBR3 loss contrast against H9 developmental references.",
+  "endpoint": "Conditional PGD range.",
+  "finding": "Matching RPIA within a single averaged gate predicts higher PGD. Allowing both lineages permits the observed decrease.",
+  "limits": "Retrospective reference comparison only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.17",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

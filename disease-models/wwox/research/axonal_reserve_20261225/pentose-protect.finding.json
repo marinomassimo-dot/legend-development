@@ -1,0 +1,27 @@
+{
+  "id": "pentose-protect",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pentose.md",
+  "source_blob": "5865be7761b0ab7d5b696dd2e81dbf0d4efecdd7",
+  "line": 25,
+  "topics": [
+    "RPIA",
+    "NADPH"
+  ],
+  "related": [
+    "finding:pentose-conditional",
+    "finding:pentose-cost"
+  ],
+  "context": "Fly rpi reduction, Figs. 4B and 7Q.",
+  "endpoint": "Whole-fly NADPH and separate retinal protection.",
+  "finding": "NADPH 0.36 versus 0.25 driver control in pmol per microgram. Intact ommatidia 38% to 72–90% in a separate comparison.",
+  "limits": "No demonstration of the responsible cellular compartment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.17",
+  "evidence_sets": [
+    "pmid-22040003"
+  ],
+  "show_limits": true,
+  "pmid": "22040003"
+}
