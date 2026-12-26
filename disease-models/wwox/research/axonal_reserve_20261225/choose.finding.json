@@ -3,7 +3,7 @@
   "classification": "HYPOTHESIS",
   "reading_depth": "queried_not_full_read",
   "source": "README.md",
-  "source_blob": "e4b1a41a26ed68f103bcdd2dcab7cf3dde9fa990",
+  "source_blob": "bb33a8a812087ded697a9ebe86cd1c23df9f0c41",
   "line": 75,
   "topics": [
     "WOREE",
@@ -24,10 +24,10 @@
   ],
   "context": "Conditional research comparison for developmental models.",
   "endpoint": "Separate reserve, recovery and excessive consumption.",
-  "finding": "Compare NAM plus pyruvate with both singles for poor refill when utilization is verified. For low reserve with creatine uptake test loading. For catalytic loss test SARM1 dependency first.",
-  "limits": "Require better subsequent responses at preserved work without excess firing, impaired adaptation or repair. No WOREE benefit established.",
+  "finding": "Compare NAM and pyruvate separately and together if refill is slow and fuel use survives. Test loading for low reserve with creatine uptake. If axonal NAD falls first, test for excess SARM1-dependent NAD consumption.",
+  "limits": "Require improved repeat function at matched work without excess firing, impaired adaptation or repair. Removing the mouse glaucoma comparison removes the preference for the pair. No WOREE benefit established.",
   "attribution": "LEGEND Strategy Lead",
-  "version": "2026-12-25",
+  "version": "2026-12-26",
   "evidence_sets": [
     "shi-2026-whole-brain-perturb",
     "glaucoma-33318177",

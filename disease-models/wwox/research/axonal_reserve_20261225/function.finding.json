@@ -20,9 +20,9 @@
   "context": "Nmnat2 neuropathy mice at six months, preprint Fig. 5b.",
   "endpoint": "Compound muscle action potential at two sites.",
   "finding": "Control versus carrier expression approximately 1.6 to 4.2 mV at the ankle and 1.3 to 3.3 mV at the sciatic notch.",
-  "limits": "Visual means, 7–8 mice per group. Same model, broad expression, muscle and axon changes. No repeated cortical test.",
+  "limits": "Visual means, 7–8 mice per group. One model with broad expression, muscle and axon changes. Greater amplitude does not establish improved propagation. No repeated cortical test.",
   "attribution": "LEGEND Strategy Lead",
-  "version": "2026-12-25",
+  "version": "2026-12-26",
   "evidence_sets": [
     "sarm1-preprint-42926506"
   ],

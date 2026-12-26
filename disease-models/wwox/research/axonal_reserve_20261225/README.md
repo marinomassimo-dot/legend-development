@@ -103,3 +103,15 @@ done
 [Raw-read challenge](reads.md) rechecks the six organoid libraries and the apparent advantage of a riboside precursor. [Compound and substrate review](fuel.md) asks whether mitochondrial NAD, SIRT3 and pyruvate use constrain repeat output, and whether CoQ10 adds anything beyond the pair.
 
 [Why pyruvate can help for different reasons](shuttle.md) checks age, LDH subunits, shuttle compensation and the difference between total NAD(H) and redox recycling.
+
+## If the strongest study is set aside
+
+This is a sensitivity check on the decision. Remove all uses of the same experiment together. An alternative mechanism can remain testable after the reason for preferring it has gone.
+
+| Evidence removed | What remains | Decision under that omission |
+|---|---|---|
+| [Mouse glaucoma, PMID 33318177](https://pmc.ncbi.nlm.nih.gov/articles/PMC7776900/), including the supplementary nerve comparison | [Single-agent responses](shuttle.md) and a [three-component mixture against vehicle](fuel.md) cannot identify the added value of NAM over pyruvate | Withdraw preference for the pair. If NAD availability still limits recovery with pyruvate, retain a four-arm comparison to test the increment. If the single restores function, stop adding components. |
+| [NMNAT2 neuropathy preprint, PMID 42926506](https://pubmed.ncbi.nlm.nih.gov/42926506/), all figures | NAD transport and excessive consumption remain distinct possible causes. The dossier loses its direct functional bridge from greater carrier expression to a peripheral response in this model | Measure both processes. No functional preference for import over SARM1 inhibition follows. Even with the preprint, two stimulation sites and two readouts in one model do not establish better propagation or unchanged SARM1 catalytic rate. See [measurements and limitations](resilience.md). |
+| [Postnatal mosaic, PMID 42039528](https://pmc.ncbi.nlm.nih.gov/articles/PMC13108593/), including every match and alternative scale | [P17 and human measurements](decisions.md) still show that tissue and lineage matter. The matched hippocampal comparison with hundreds of other perturbations disappears | Do not select creatine from the RNA pattern. Low starting phosphocreatine with demonstrable uptake would independently justify a loading comparison. |
+
+The decisive measurement is the incremental next response at comparable work, with acceptable excitation, inhibition and recovery. No transcript quotient, survival count or peripheral response substitutes for that measurement in a developing WWOX-deficient circuit.
