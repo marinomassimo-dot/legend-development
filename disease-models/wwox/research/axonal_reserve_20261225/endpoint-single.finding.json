@@ -1,0 +1,27 @@
+{
+  "id": "endpoint-single",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "endpoint.md",
+  "source_blob": "d7f398f22dc129f5e6a7eaa8c8e57b8e7a4e7a5e",
+  "line": 30,
+  "topics": [
+    "Nicotinamide",
+    "Visual function"
+  ],
+  "related": [
+    "finding:endpoint-trial",
+    "finding:endpoint-choice"
+  ],
+  "context": "Independent normal-tension glaucoma trial, abstract.",
+  "endpoint": "Electrophysiology and visual fields.",
+  "finding": "Nicotinamide alone improved two retinal electrical measures. No group difference detected on three visual field summaries.",
+  "limits": "No head-to-head combination comparison. No WOREE transfer established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.19",
+  "evidence_sets": [
+    "pmid-41167798"
+  ],
+  "show_limits": true,
+  "pmid": "41167798"
+}

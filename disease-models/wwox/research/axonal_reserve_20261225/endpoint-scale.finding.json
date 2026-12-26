@@ -1,0 +1,29 @@
+{
+  "id": "endpoint-scale",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "endpoint.md",
+  "source_blob": "d7f398f22dc129f5e6a7eaa8c8e57b8e7a4e7a5e",
+  "line": 28,
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "Visual function"
+  ],
+  "related": [
+    "finding:endpoint-trial",
+    "finding:endpoint-reuse",
+    "finding:endpoint-choice"
+  ],
+  "context": "Adult glaucoma, NCT03797469 secondary study Tables 2 and 4.",
+  "endpoint": "Location criteria.",
+  "finding": "Stratified odds ratios 3.73 and 5.08 accompany raw differences of 9.38 and 1.21 percentage points.",
+  "limits": "Different thresholds and denominators. Locations cluster within eyes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.19",
+  "evidence_sets": [
+    "nct03797469"
+  ],
+  "show_limits": true,
+  "pmid": "42517851"
+}

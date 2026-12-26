@@ -1,0 +1,29 @@
+{
+  "id": "endpoint-trial",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "endpoint.md",
+  "source_blob": "d7f398f22dc129f5e6a7eaa8c8e57b8e7a4e7a5e",
+  "line": 24,
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "Visual function"
+  ],
+  "related": [
+    "finding:axon-pair",
+    "finding:endpoint-reuse",
+    "finding:endpoint-single"
+  ],
+  "context": "Adult glaucoma, NCT03797469. Results and Table 3.",
+  "endpoint": "Study-eye field improvement, 21 versus 11 completers.",
+  "finding": "Median 15 versus seven improving locations. No significant difference detected in mean deviation or visual field index slopes.",
+  "limits": "Mixture versus placebo. Ten of 42 randomised were outside the final analysis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.19",
+  "evidence_sets": [
+    "nct03797469"
+  ],
+  "show_limits": true,
+  "pmid": "34792559"
+}

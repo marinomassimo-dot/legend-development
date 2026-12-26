@@ -138,3 +138,9 @@ Rpia is lower in two mouse analyses. Human transfer is sensitive to cell state. 
 [When ribose supply could separate two NAD precursors](../axonal_reserve_20261225/ribose.md) · [Assessment](2026-12-26.18.json)
 
 A bypass is testable in neurons. Label retention, local glycolysis and synthesis at matched workload decide what a higher NAD pool means.
+
+## 26 December · Review 19
+
+[Which experiment changes the decision?](../axonal_reserve_20261225/endpoint.md) · [Assessment](2026-12-26.19.json)
+
+Cumulative assessment for reviews 3–19. Arrows track the stated research rationale over this series. Two leading comparisons remain tied. A clinical report and its reanalysis share one evidence family. No WOREE efficacy inference.

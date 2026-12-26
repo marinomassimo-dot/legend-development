@@ -1,0 +1,7 @@
+method	strata	pair_hits	pair_total	control_hits	control_total	raw_pp	standardised_pp	MH_OR
+slope	all	144	1084	22	564	9.3834	9.3306	3.72873
+slope	without_deep	128	994	21	489	8.5828	8.5391	3.2819
+slope	without_mild	35	253	5	137	10.1844	9.9601	4.01316
+difference	all	17	1088	2	572	1.2128	1.3398	5.07539
+difference	without_deep	10	998	2	496	0.5988	0.6245	2.61239
+difference	without_mild	7	255	0	140	2.7451	3.2686	undefined

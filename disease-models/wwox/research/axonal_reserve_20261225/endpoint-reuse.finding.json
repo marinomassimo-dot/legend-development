@@ -1,0 +1,28 @@
+{
+  "id": "endpoint-reuse",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "endpoint.md",
+  "source_blob": "d7f398f22dc129f5e6a7eaa8c8e57b8e7a4e7a5e",
+  "line": 26,
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "Visual function"
+  ],
+  "related": [
+    "finding:endpoint-trial",
+    "finding:endpoint-scale"
+  ],
+  "context": "Reanalysis of NCT03797469. Results, severity-specific slopes.",
+  "endpoint": "Count per eye.",
+  "finding": "Median three versus one. Welch P = 0.022 and Mann–Whitney P = 0.071.",
+  "limits": "Same cohort, different criteria. No independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.19",
+  "evidence_sets": [
+    "nct03797469"
+  ],
+  "show_limits": true,
+  "pmid": "42517851"
+}

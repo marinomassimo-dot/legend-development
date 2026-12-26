@@ -1,0 +1,32 @@
+{
+  "id": "endpoint-choice",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "endpoint.md",
+  "source_blob": "d7f398f22dc129f5e6a7eaa8c8e57b8e7a4e7a5e",
+  "line": 40,
+  "topics": [
+    "WWOX",
+    "Nicotinamide",
+    "Pyruvate",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:axon-pair",
+    "finding:endpoint-scale",
+    "finding:endpoint-single",
+    "finding:ribose-decision",
+    "finding:timing-test"
+  ],
+  "context": "Transfer from an optic nerve component contrast to the design of a WWOX comparison.",
+  "endpoint": "Increment over each constituent.",
+  "finding": "Keep the metabolic pair as a comparator. Require a gain in repeat function beyond each component at comparable workload.",
+  "limits": "No combination tested here demonstrates this in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.19",
+  "evidence_sets": [
+    "glaucoma-33318177"
+  ],
+  "show_limits": true,
+  "pmid": "33318177"
+}
