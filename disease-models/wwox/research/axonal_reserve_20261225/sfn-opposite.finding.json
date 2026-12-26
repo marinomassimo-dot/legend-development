@@ -1,0 +1,28 @@
+{
+  "id": "sfn-opposite",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sfn.md",
+  "source_blob": "3bc89b6d533bd5e24c4513724da6e1b79f952464",
+  "line": 37,
+  "topics": [
+    "SLC1A1",
+    "Glutamate clearance",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:sfn-clearance",
+    "finding:sfn-state"
+  ],
+  "context": "Rat C6 cell line with and without LPS, Fig. 6c–d.",
+  "endpoint": "EAAC1 and glutamate uptake.",
+  "finding": "SFN increased uptake under control conditions and prevented an LPS-associated decrease.",
+  "limits": "Different cell line and transporter context. No WWOX test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.04",
+  "evidence_sets": [
+    "pmid-33079284"
+  ],
+  "show_limits": true,
+  "pmid": "33079284"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "sfn-state",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sfn.md",
+  "source_blob": "3bc89b6d533bd5e24c4513724da6e1b79f952464",
+  "line": 35,
+  "topics": [
+    "Sulforaphane",
+    "SLC7A11",
+    "PGD",
+    "GCLM",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:sfn-pgd",
+    "finding:sfn-clearance"
+  ],
+  "context": "Same astrocyte study. Cytokine state compared with unstimulated cultures.",
+  "endpoint": "Relative Slc7a11 and Pgd response to SFN.",
+  "finding": "The RNA ratio response was 1.16 without and 2.74 with cytokines. The ratio of responses was 2.37, with both replicate-number contrasts above two.",
+  "limits": "Post hoc track ratios. Two replicate labels per condition, no flux or interaction significance inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.04",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

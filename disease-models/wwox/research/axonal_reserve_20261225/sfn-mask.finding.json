@@ -1,0 +1,29 @@
+{
+  "id": "sfn-mask",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sfn.md",
+  "source_blob": "3bc89b6d533bd5e24c4513724da6e1b79f952464",
+  "line": 31,
+  "topics": [
+    "G6PD",
+    "IKBKG",
+    "PGD",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:sfn-pgd",
+    "finding:pgd-entry"
+  ],
+  "context": "GSE237422, mm10 curated transcript spans.",
+  "endpoint": "Specificity of unstranded RNA coverage.",
+  "finding": "G6pdx lies within two alternative opposite-strand Ikbkg spans. Pgd had no such curated overlap.",
+  "limits": "A clean gene-specific PGD versus G6PD induction ratio is unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.04",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

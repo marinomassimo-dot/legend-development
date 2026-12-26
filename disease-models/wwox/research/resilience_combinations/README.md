@@ -48,3 +48,9 @@ Parentheses describe research roles or an existing use elsewhere. They are not a
 [Isocitrate supply and compartment-specific NADPH](../axonal_reserve_20261225/idh1.md) · [Assessment](2026-12-26.03.json)
 
 A conditional trimethyl isocitrate plus NAC comparison joins the experimental probes at 21. The last triple moves to 28 through group size alone. No evidence warrants a change in the leading priorities. The mosaic signal does not establish a general IDH1 increase.
+
+## 26 December · Review 4
+
+[Glial induction and the glutamate trade-off](../axonal_reserve_20261225/sfn.md) · [Assessment](2026-12-26.04.json)
+
+The glial rationale for pyruvate plus sulforaphane strengthens at 12. No direct combination result supports a higher tier. NAC plus sulforaphane remains a leading comparison with unresolved net glutamate exposure. Nuclear NRF2 binding and nascent RNA tracks come from the same study.

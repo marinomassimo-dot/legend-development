@@ -1,0 +1,29 @@
+{
+  "id": "sfn-glia",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sfn.md",
+  "source_blob": "3bc89b6d533bd5e24c4513724da6e1b79f952464",
+  "line": 41,
+  "topics": [
+    "Sulforaphane",
+    "Pentose phosphate pathway",
+    "Astrocytes",
+    "PGD"
+  ],
+  "related": [
+    "finding:sfn-pgd",
+    "finding:sfn-pair"
+  ],
+  "context": "Primary rat astroglia and neurons, Fig. 7A and C.",
+  "endpoint": "PPP estimate from positional glucose oxidation.",
+  "finding": "SFN approximately doubled the glial estimate. Both neuronal oxidation signals fell, but the plotted neuronal difference is labelled non-significant.",
+  "limits": "Quadruplicate flasks, subtraction near zero. No isolated PGD activity. Narrative and graph differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.04",
+  "evidence_sets": [
+    "pmid-22300409"
+  ],
+  "show_limits": true,
+  "pmid": "22300409"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sfn-clearance",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sfn.md",
+  "source_blob": "3bc89b6d533bd5e24c4513724da6e1b79f952464",
+  "line": 37,
+  "topics": [
+    "SLC7A11",
+    "EAAT2",
+    "SLC1A2",
+    "SLC1A3",
+    "Glutamate clearance",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:sfn-state",
+    "finding:sfn-pair"
+  ],
+  "context": "Same GSE237422 astrocyte cultures.",
+  "endpoint": "Changes in relative transcript coverage.",
+  "finding": "Slc7a11 relative to Slc1a2 rose 4.00 and 8.32 times. Against Slc1a3, 4.56 and 6.75.",
+  "limits": "Transport and extracellular glutamate require direct tests. Glutamate uptake can also increase.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.04",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

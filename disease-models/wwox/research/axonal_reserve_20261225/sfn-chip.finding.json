@@ -1,0 +1,30 @@
+{
+  "id": "sfn-chip",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sfn.md",
+  "source_blob": "3bc89b6d533bd5e24c4513724da6e1b79f952464",
+  "line": 29,
+  "topics": [
+    "PGD",
+    "SLC7A11",
+    "NRF2",
+    "NFE2L2",
+    "Sulforaphane"
+  ],
+  "related": [
+    "finding:sfn-pgd",
+    "finding:sfn-state"
+  ],
+  "context": "GSE237423, same study as GSE237422.",
+  "endpoint": "NRF2 ChIP coverage within 2 kb of the selected start.",
+  "finding": "Pgd 5.06 and 3.77. Slc7a11 13.59 and 12.33. Both remain above one after reference adjustment.",
+  "limits": "No input-corrected binding assignment or independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.04",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "sfn-pgd",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "sfn.md",
+  "source_blob": "3bc89b6d533bd5e24c4513724da6e1b79f952464",
+  "line": 27,
+  "topics": [
+    "Sulforaphane",
+    "PGD",
+    "Astrocytes",
+    "NRF2",
+    "NADPH"
+  ],
+  "related": [
+    "finding:pgd-induction",
+    "finding:sfn-chip",
+    "finding:sfn-mask",
+    "finding:sfn-state"
+  ],
+  "context": "Neonatal mouse cortical astrocytes, GSE237422, two biological replicate labels per condition.",
+  "endpoint": "Nascent RNA track ratios vs vehicle without and with cytokines.",
+  "finding": "Pgd 3.65 and 2.87, Me1 2.00 and 1.94, Idh1 0.82 and 0.98. All Pgd treatment libraries exceeded their same-state controls.",
+  "limits": "High glucose. Neither WWOX loss, enzyme activity nor neuronal flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.04",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

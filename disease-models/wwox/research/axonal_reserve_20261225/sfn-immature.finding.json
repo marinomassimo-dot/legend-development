@@ -1,0 +1,28 @@
+{
+  "id": "sfn-immature",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "sfn.md",
+  "source_blob": "3bc89b6d533bd5e24c4513724da6e1b79f952464",
+  "line": 43,
+  "topics": [
+    "Sulforaphane",
+    "Complex I",
+    "Seizures"
+  ],
+  "related": [
+    "finding:sfn-glia",
+    "finding:sfn-pair"
+  ],
+  "context": "Provoked status in 12-day-old rats, Fig. 3B and Discussion.",
+  "endpoint": "Complex I inhibition and seizure behaviour.",
+  "finding": "Approximately 40–46% inhibition remained with pretreatment versus about 60% without. No detected behavioural seizure change.",
+  "limits": "Different injury, no test of recovery during ordinary activity or of WWOX deficiency.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.04",
+  "evidence_sets": [
+    "pmid-36598650"
+  ],
+  "show_limits": true,
+  "pmid": "36598650"
+}
