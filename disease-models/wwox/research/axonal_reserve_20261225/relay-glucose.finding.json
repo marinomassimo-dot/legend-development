@@ -1,0 +1,30 @@
+{
+  "id": "relay-glucose",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 22,
+  "topics": [
+    "GJC2",
+    "Glucose",
+    "Pyruvate",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:relay-plaque",
+    "finding:relay-conduction",
+    "finding:relay-territory"
+  ],
+  "context": "Mouse corpus callosum, glucose deprivation.",
+  "endpoint": "Compound action potential.",
+  "finding": "Oligodendroglial glucose support depended on Cx47. Pyruvate or lactate substitution failed to preserve the response.",
+  "limits": "Deprivation and repeated ordinary work with glucose differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-29490274"
+  ],
+  "show_limits": true,
+  "pmid": "29490274"
+}

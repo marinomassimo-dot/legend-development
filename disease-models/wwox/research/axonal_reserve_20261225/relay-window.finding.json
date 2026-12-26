@@ -1,0 +1,29 @@
+{
+  "id": "relay-window",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 56,
+  "topics": [
+    "SARM1",
+    "Axons",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:relay-rates",
+    "finding:relay-plasticity",
+    "finding:coupling-safeguard"
+  ],
+  "context": "Sensory axon injury, Fig. 7.",
+  "endpoint": "Fate of swellings.",
+  "finding": "About 60% resolved with delayed DSRM3716. About 10% fragmented versus almost all controls.",
+  "limits": "Morphological recovery does not establish restored transmission.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-33406435"
+  ],
+  "show_limits": true,
+  "pmid": "33406435"
+}

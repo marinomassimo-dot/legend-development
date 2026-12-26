@@ -1,0 +1,30 @@
+{
+  "id": "relay-rates",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 30,
+  "topics": [
+    "SARM1",
+    "NMN",
+    "NAD+",
+    "Axons"
+  ],
+  "related": [
+    "finding:relay-reversal",
+    "finding:relay-window",
+    "finding:coupling-budget"
+  ],
+  "context": "Purified human enzyme, Table 1 and Eq. 3.",
+  "endpoint": "Predicted initial velocity relative to 10 and 250 micromolar NMN and NAD.",
+  "finding": "At ratio 0.08 the fitted rate is 1.10 to 1.12 times baseline by halving NAD and 1.91 times by doubling NMN.",
+  "limits": "Sensitivity to Kis only. Separate curves. No axonal threshold or time course.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-35198877"
+  ],
+  "show_limits": true,
+  "pmid": "35198877"
+}

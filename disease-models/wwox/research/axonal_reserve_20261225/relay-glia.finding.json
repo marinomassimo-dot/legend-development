@@ -1,0 +1,32 @@
+{
+  "id": "relay-glia",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 9,
+  "topics": [
+    "WWOX",
+    "Oligodendrocytes",
+    "GJC2",
+    "GJB1",
+    "Myelin"
+  ],
+  "related": [
+    "finding:relay-selection",
+    "finding:relay-plaque",
+    "finding:coupling-mouse"
+  ],
+  "context": "P17 Syn1 hippocampus and cortex.",
+  "endpoint": "Gjc2 relative to myelin marker panels.",
+  "finding": "KO/control relative to Myrf, Mag and Mog is 0.481 and 0.537. Relative to Plp1, Mbp and Cnp it is 0.719 and 0.630.",
+  "limits": "Small bulk groups in one study. Composition and maturation remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

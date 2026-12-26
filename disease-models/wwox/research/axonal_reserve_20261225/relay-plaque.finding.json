@@ -1,0 +1,29 @@
+{
+  "id": "relay-plaque",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 22,
+  "topics": [
+    "GJC2",
+    "GJA1",
+    "Astrocytes",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:relay-glia",
+    "finding:relay-glucose"
+  ],
+  "context": "Mouse glial junctions.",
+  "endpoint": "Cx47 stability.",
+  "finding": "Loss of Cx43 reduced Cx47 protein despite preserved RNA. Channel-deficient Cx43 could maintain stability.",
+  "limits": "Plaques cannot establish metabolic exchange or its direction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-23637189"
+  ],
+  "show_limits": true,
+  "pmid": "23637189"
+}

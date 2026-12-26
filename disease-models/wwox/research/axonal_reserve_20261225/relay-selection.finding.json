@@ -1,0 +1,28 @@
+{
+  "id": "relay-selection",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 20,
+  "topics": [
+    "GJC2",
+    "Oligodendrocytes",
+    "WWOX"
+  ],
+  "related": [
+    "finding:relay-glia",
+    "finding:relay-territory"
+  ],
+  "context": "P17 hippocampus, one pool per arm, five depth bands.",
+  "endpoint": "Gjc2 mean nuclear CPM.",
+  "finding": "Control to KO is 30.69 to 3.14 in the lineage gate and 61.80 to 68.31 with late markers alone.",
+  "limits": "Four KO molecules in the latter gate. Weighted pooled counts reverse the late contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

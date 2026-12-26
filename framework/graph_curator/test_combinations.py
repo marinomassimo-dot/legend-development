@@ -85,6 +85,37 @@ class CombinationReviewTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             read_reviews(self.root, "r", self.nodes)
 
+    def test_delivery_is_separate_and_matches_source(self):
+        folder = self.folder / "delivery"
+        folder.mkdir()
+        file = folder / "2026-01-01.json"
+        part = dict(form="Form", route="Oral", evidence="CSF", exposure="Low",
+                    bottleneck="Unknown", pediatric="Unknown", sources=["ref"])
+        view = dict(method=dict(version=file.stem, base="Base", rule="Rule", delivery="Limit",
+                                ranking="Rank", limitations="Limits", sensitivity="Sensitive"),
+                    sources={"ref": dict(url="https://example.org/", locator="Table", note="Context")},
+                    components={key: part for key in "ABCD"}, rows=[])
+        for i, rank, tier in [(2, 1, "A"), (0, 2, "B"), (1, 2, "B"), (3, None, "H")]:
+            row = self.rows[i]
+            view["rows"].append(dict(id=row["id"], components=row["components"], base_rank=row["rank"],
+                                     rank=rank, tier=tier, reason="Review", delivery="CSF", test="Check"))
+        file.write_text(json.dumps(view))
+        result = read_reviews(self.root, "r", self.nodes)
+        self.assertIn("combo-delivery", render(result, self.nodes))
+        (self.root / "combinations.json").write_text(json.dumps(result))
+        atlas = Atlas(self.root)
+        self.assertEqual(atlas.ranks("combinations", 1)["ranking"][0]["id"], "ab")
+        record = atlas.ranks("resilience", 1, "delivery")["ranking"][0]
+        self.assertEqual((record["id"], record["rank"], record["base_rank"]), ("abc", 1, 3))
+        self.assertEqual(atlas.ranks("combinations", 1, "access and feasibility", 3)["ranking"][0]["rank"], None)
+        for i, delta in [(0, dict(id="ab")), (1, dict(rank=3)), (0, dict(components=["A","B"])),
+                         (3, dict(rank=4, tier="C")), (0, dict(base_rank=2))]:
+            bad = deepcopy(view)
+            bad["rows"][i].update(delta)
+            file.write_text(json.dumps(bad))
+            with self.assertRaises(ValueError):
+                read_reviews(self.root, "r", self.nodes)
+
     def test_history_cannot_be_silently_removed_or_inferred(self):
         self.write(2, self.rows)
         with self.assertRaises(ValueError):

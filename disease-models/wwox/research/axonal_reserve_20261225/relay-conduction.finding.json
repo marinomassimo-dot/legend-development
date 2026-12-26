@@ -1,0 +1,30 @@
+{
+  "id": "relay-conduction",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 24,
+  "topics": [
+    "KCNJ10",
+    "Oligodendrocytes",
+    "ATP",
+    "Axons"
+  ],
+  "related": [
+    "finding:relay-glucose",
+    "finding:relay-myelin",
+    "finding:relay-territory"
+  ],
+  "context": "Mouse optic nerve, glial Kir4.1 loss, Fig. 5j.",
+  "endpoint": "Recovery after 50 Hz.",
+  "finding": "Impaired conduction recovery coexisted with no detected change in initial axonal ATP recovery rate.",
+  "limits": "Six mice, P = 0.54 for ATP recovery. Other circuits can differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-38267524"
+  ],
+  "show_limits": true,
+  "pmid": "38267524"
+}

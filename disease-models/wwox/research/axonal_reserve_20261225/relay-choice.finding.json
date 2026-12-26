@@ -1,0 +1,36 @@
+{
+  "id": "relay-choice",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 52,
+  "topics": [
+    "PVALB",
+    "AUT00206",
+    "Creatine",
+    "Pyruvate",
+    "Phosphocreatine",
+    "GABA"
+  ],
+  "related": [
+    "finding:relay-myelin",
+    "finding:relay-cost",
+    "finding:relay-reserve",
+    "finding:relay-territory",
+    "finding:coupling-partner"
+  ],
+  "context": "Proposed comparison after improvement in recruitment.",
+  "endpoint": "Inhibition per axonal arrival.",
+  "finding": "Separate early reserve depletion from slow refill. Test the triple only for residual failure beyond each pair.",
+  "limits": "Partner and modulator studies do not establish joint benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-38266642",
+    "pmid-17290782",
+    "pmid-31352540"
+  ],
+  "show_limits": true,
+  "pmid": "38266642"
+}

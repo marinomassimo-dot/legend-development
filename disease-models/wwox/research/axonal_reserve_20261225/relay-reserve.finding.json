@@ -1,0 +1,28 @@
+{
+  "id": "relay-reserve",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 50,
+  "topics": [
+    "PVALB",
+    "GABA",
+    "Mitochondria"
+  ],
+  "related": [
+    "finding:relay-cost",
+    "finding:relay-choice"
+  ],
+  "context": "PV mitochondrial redistribution, Figs. 2G and 4J to L.",
+  "endpoint": "Inhibitory recovery after ten trains.",
+  "finding": "Mitochondrial occupancy fell from roughly 74% to 51% with no detected loss of inhibitory recovery.",
+  "limits": "Absence of evidence for a deficit in one model cannot exclude a terminal energy problem in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-34190042"
+  ],
+  "show_limits": true,
+  "pmid": "34190042"
+}

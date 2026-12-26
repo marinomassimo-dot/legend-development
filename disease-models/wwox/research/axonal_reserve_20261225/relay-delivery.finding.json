@@ -1,0 +1,33 @@
+{
+  "id": "relay-delivery",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 60,
+  "topics": [
+    "NAD+",
+    "Creatine",
+    "Nicotinamide",
+    "Ascorbate",
+    "Vitamin E"
+  ],
+  "related": [
+    "finding:relay-choice",
+    "finding:relay-cost",
+    "finding:coupling-exposure"
+  ],
+  "context": "Adult studies, joint C and E versus separate NAM and creatine measurements.",
+  "endpoint": "Sensitivity of the leading delivery tier.",
+  "finding": "Requiring joint exposure and transfer beyond low starting vitamin C leaves no A pair.",
+  "limits": "These are alternative research assumptions. CSF and brain total pools cannot establish neuronal recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-40069789",
+    "pmid-10484486",
+    "pmid-11461772"
+  ],
+  "show_limits": true,
+  "pmid": "40069789"
+}

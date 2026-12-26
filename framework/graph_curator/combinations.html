@@ -43,6 +43,10 @@
 #resilience article b{display:block;font-size:.8rem;color:#436754}
 #resilience .identity small{display:inline;margin-left:.4rem}
 }
+#resilience .orders{display:flex;gap:.45rem;flex-wrap:wrap;margin:.9rem 0}
+#resilience .orders button[aria-pressed=true]{background:#194b3d;color:white}
+#resilience .route{margin-top:.65rem;color:#255848;display:none}
+#resilience .adjusted .route{display:block}
 </style>
 <div class="eyebrow">Mechanism-driven compound combinations · REVIEWED_ON</div>
 <h2 id="combination-heading">Neuronal Resilience &amp; Recovery</h2>
@@ -53,6 +57,7 @@
 <p>Names show the role of each component. A medicine may have an approved use elsewhere. Experimental probes test a mechanism. Neither label establishes a WOREE indication. Supplement status varies by product and country.</p>
 <p><strong>Baseline</strong> marks the first assessment. ↑ / ↓ indicate stronger or weaker support for the stated comparison. → indicates reassessment without a shift. Carried forward means outside this review. A new entry can move others down without changing their evidence. A hold preserves contrary findings and a reason to reopen. Individual agents remain experimental controls. Compare triples with each pair.</p>
 </details>
+ORDER_CONTROLS
 <div class="filters">
 <label>Find a compound or mechanism<input type="search" id="combo-query" placeholder="NAC, pyruvate, GPD2…"></label>
 <label>Composition<select id="combo-size"><option value="">All combinations</option><option value="2">Pairs</option><option value="3">Triples</option></select></label>
@@ -79,7 +84,28 @@
   const byReview = new Set(['New','Strengthened','Weakened','Unresolved','Stable']);
   change.add(new Option('New or reassessed','reviewed'));
   const index = rows.map(r => terms([...r.querySelectorAll('h3,.action,.assessment')].map(e=>e.textContent).join(' ')));
-  let expanded = false;
+  let expanded = false, order = 'position';
+  function switchOrder(key) {
+    order = key;
+    const adjusted = key === 'delivery';
+    const list = byId('combo-rows');
+    list.classList.toggle('adjusted', adjusted);
+    byId('combo-base').setAttribute('aria-pressed',String(!adjusted));
+    byId('combo-delivery').setAttribute('aria-pressed',String(adjusted));
+    const rank = row => Number(row.dataset[key]) || Infinity;
+    for (const row of [...rows].sort((a,b) => rank(a)-rank(b))) {
+      const n = rank(row), label = row.querySelector('.position');
+      label.firstChild.nodeValue = isFinite(n) ? '#' + n : 'Hold';
+      label.querySelector('small').textContent = isFinite(n) && rows.filter(r=>rank(r) === n).length > 1 ? 'Tied' : '';
+      list.append(row);
+    }
+    refresh();
+  }
+  if (byId('combo-delivery')) {
+    if (new URLSearchParams(location.search).get('order') === 'delivery') switchOrder('delivery');
+    byId('combo-base').onclick = () => switchOrder('position');
+    byId('combo-delivery').onclick = () => switchOrder('delivery');
+  }
   function refresh() {
     const words = terms(query.value);
     const filter = words.length || change.value || size.value || evidence.value;
@@ -91,7 +117,7 @@
       const state = d.position === 'hold' ? 'hold' : 'active';
       const review = !change.value || [state,d.trend].includes(change.value) ||
         (change.value === 'reviewed' && byReview.has(d.trend));
-      const preview = d.position !== 'hold' && Number(d.position) <= 5;
+      const preview = d.position !== 'hold' && Number(d[order]) <= 5;
       row.hidden = !(matches && review && (!size.value || d.size === size.value) &&
         (!evidence.value || evidence.value === d.evidence) && (filter || expanded || preview));
       if (!row.hidden) visible++;

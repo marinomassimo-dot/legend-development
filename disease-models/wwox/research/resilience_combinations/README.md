@@ -168,3 +168,9 @@ Keep the energy and redox comparisons tied. Weaken the proposed kinase rationale
 [Does recruiting a neighbour sustain useful inhibition?](../axonal_reserve_20261225/coupling.md) · [Assessment](2026-12-26.23.json)
 
 Add AUT00206 (investigational drug) plus pyruvate on hold as a circuit comparison. Weaken the immediate adjunct rationale for pyruvate plus NB-4746 (investigational drug). The earlier leading pairs remain tied. Count matched functional pairs separately from marker-positive cells.
+
+## 26 December · Review 24
+
+[Glial support, distal energy and effective inhibition](../axonal_reserve_20261225/relay.md) · [Assessment](2026-12-26.24.json)
+
+Two new investigational modulator combinations remain on hold. The [delivery order](delivery/2026-12-26.24.json) applies route and exposure constraints separately from mechanism priority. Read the [sensitivity analysis](delivery/README.md). Only use a sidecar matching the exact edition. Refresh it alongside each subsequent mechanism review.

@@ -342,10 +342,22 @@ class Atlas:
         goal = goal_keys.get(goal.strip().casefold().replace("_", " "), goal)
         scenario = scenario_keys.get(scenario.strip().casefold().replace("_", " "), scenario)
         if goal.strip().casefold() in {"combinations", "resilience", "neuronal resilience & recovery"}:
-            if scenario != "base":
-                raise ValueError("The combination review has one experimental priority order")
-            review = self.read("combinations.json")
+            review = dict(self.read("combinations.json"))
             rows = review.pop("ranking")
+            delivery = review.pop("delivery", None)
+            if scenario in ("delivery", "delivery-adjusted", "accesso_e_fattibilita") and delivery:
+                base = {r["id"]: r for r in rows}
+                rows = [dict(base[x["id"]], rank=x["rank"], base_rank=x["base_rank"],
+                             delivery=x, record=base[x["id"]]["record"].replace("#", "?order=delivery#"))
+                        for x in delivery["rows"]]
+                review.update(scenario="delivery", method=delivery["method"],
+                              scope="Research only. History and change describe mechanism priority.")
+                names = {name for x in rows[offset:offset + max(1, min(25, limit))] for name in x["components"]}
+                parts = {k: v for k, v in delivery["components"].items() if k in names}
+                refs = {ref for v in parts.values() for ref in v["sources"]}
+                review.update(components=parts, sources={k: v for k, v in delivery["sources"].items() if k in refs})
+            elif scenario != "base":
+                raise ValueError("Use base or an available delivery review for combinations")
             return {**review, "total": len(rows), "offset": offset,
                     "ranking": [{**r, "record": urljoin(PUBLIC, r["record"])}
                                 for r in rows[offset:offset + max(1, min(25, limit))]]}
@@ -574,7 +586,7 @@ def main():
 
     @server.tool()
     def legend_rankings(goal: str, limit: int = 5, scenario: str = "base", offset: int = 0) -> dict:
-        """Read combinations (base only, including history and holds), development or post-spasm epilepsy. Use offset to page through up to 25 rows at a time. Scenarios are base, preclinical mechanism, and access and feasibility."""
+        """Read combinations (base or delivery, including history and holds), development or post-spasm epilepsy. Use offset to page through up to 25 rows at a time. Scenarios are base, preclinical mechanism, and access and feasibility."""
         return atlas.ranks(goal, limit, scenario, offset)
 
     @server.tool()

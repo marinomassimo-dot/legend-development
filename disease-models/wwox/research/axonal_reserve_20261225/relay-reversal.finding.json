@@ -1,0 +1,30 @@
+{
+  "id": "relay-reversal",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 42,
+  "topics": [
+    "SARM1",
+    "NAD+",
+    "NMNAT2",
+    "Nicotinamide riboside"
+  ],
+  "related": [
+    "finding:relay-rates",
+    "finding:relay-window",
+    "finding:coupling-marker"
+  ],
+  "context": "Mouse sympathetic cultures, low NMNAT2, Figs. 2 to 5.",
+  "endpoint": "NAD by compartment after NR.",
+  "finding": "Ganglion NAD rose while neurite NAD fell. Removing SARM1 altered the distal response.",
+  "limits": "Reused evidence. No corresponding growth impairment. No direct pair or WWOX result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-39352636"
+  ],
+  "show_limits": true,
+  "pmid": "39352636"
+}

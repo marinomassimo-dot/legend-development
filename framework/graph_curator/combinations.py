@@ -73,8 +73,57 @@ def read_reviews(root, revision, nodes):
     if not history:
         raise ValueError("Missing combination review")
     rows.sort(key=lambda r: (r["rank"] is None, r["rank"] or 0))
-    return {"revision": revision, "reviewed": reviewed, "edition": number, "goal": GOAL, "ranking": rows,
+    report = {"revision": revision, "reviewed": reviewed, "edition": number, "goal": GOAL, "ranking": rows,
             "scope": "Experimental comparisons only. Equal ranks share priority. Null ranks are on hold."}
+
+    sidecar = file.parent / "delivery" / file.name
+    if sidecar.exists():
+        review = json.loads(sidecar.read_text())
+        validate_delivery(review, rows, file.stem)
+        report["delivery"] = review
+    return report
+
+
+def validate_delivery(review, rows, version):
+    """Check that the dated feasibility review can be joined without changing base identities."""
+    base = {r["id"]: r for r in rows}
+    order = review["rows"]
+    if review["method"]["version"] != version or Counter(r["id"] for r in order) != Counter(base.keys()):
+        raise ValueError("Check delivery review coverage and date")
+    previous, first = "", {}
+    for i, item in enumerate(order, 1):
+        key, tier = item["id"], item["tier"]
+        row = base[key]
+        if (item["components"] != row["components"] or item["base_rank"] != row["rank"]
+                or tier not in ("A", "B", "C", "D", "H") or tier < previous
+                or (tier == "H") != (row["rank"] is None)
+                or item["rank"] != (None if tier == "H" else first.setdefault(tier, i))
+                or not all(item[k].strip() for k in ("reason", "test", "delivery"))):
+            raise ValueError(f"Check delivery rank, identity or hold for {key}")
+        previous = tier
+        for name in item["components"]:
+            part = review["components"].get(name, {})
+            if not part.get("sources") or not all(part.get(k, "").strip() for k in
+                    ("form", "route", "exposure", "bottleneck", "pediatric", "evidence")):
+                raise ValueError(f"Incomplete delivery evidence for {name}")
+            for ref in part["sources"]:
+                src = review["sources"].get(ref, {})
+                if not (src.get("url", "").startswith("https://") and src.get("locator") and src.get("note")):
+                    raise ValueError(f"Check delivery citation {ref}")
+
+
+def delivery_details(review, entry):
+    blocks = [f'<h4>Delivery assessment · {escape(entry["delivery"])}</h4>',
+              f'<p>{escape(entry["reason"])} {escape(entry["test"])}</p>']
+    for name in entry["components"]:
+        part = review["components"][name]
+        blocks.append('<h4>' + ' · '.join(escape(part[k]) for k in ("form", "route", "evidence")) + '</h4>')
+        blocks.append('<p>' + ' '.join(escape(part[k]) for k in ("exposure", "bottleneck", "pediatric")) + '</p><ul>')
+        for ref in part["sources"]:
+            src = review["sources"][ref]
+            blocks.append(f'<li><a href="{escape(src["url"])}">{escape(src["locator"])}</a> {escape(src["note"])}</li>')
+        blocks.append('</ul>')
+    return ''.join(blocks)
 
 
 def links(row, nodes):
@@ -97,6 +146,19 @@ def render(result, nodes):
     e = escape
     rows = result["ranking"]
     ties = Counter(row["rank"] for row in rows)
+    delivery = result.get("delivery", {})
+    entries = {item["id"]: item for item in delivery.get("rows", [])}
+    controls = ""
+    if entries:
+        method = delivery["method"]
+        controls = ('<div class="orders" role="group" aria-label="Research order">'
+                    '<button type="button" aria-pressed="true" id="combo-base">Mechanism priority</button>'
+                    '<button type="button" aria-pressed="false" id="combo-delivery">Delivery-adjusted priority</button></div>'
+                    '<p>Compare the original priority with an order that includes absorption, route and evidence of brain exposure. '
+                    'Arrows always describe the mechanism review.</p>'
+                    '<details class="method"><summary>How delivery changes priority</summary>'
+                    + ''.join('<p>'+e(method[k])+'</p>' for k in ("base","rule","delivery","ranking","limitations","sensitivity"))
+                    + '</details>')
     cards = []
     for row in rows:
         rank, old, trend = row["rank"], row["previous_rank"], row["change"]
@@ -113,18 +175,26 @@ def render(result, nodes):
         if past:
             past = '<h4>Earlier reviews</h4><ol>' + past + '</ol>'
         sign = {"Strengthened": "↑ ", "Weakened": "↓ ", "Stable": "→ ", "Unresolved": "? "}.get(trend, "")
+        item = entries.get(row["id"])
+        detail = badge = adjusted = ""
+        if item:
+            other = item["rank"]
+            badge = (f'<small>Mechanism {rank_text} · Delivery #{other} · {item["tier"]}</small>'
+                     if other else '<small>On hold in both orders</small>')
+            adjusted = (f'<div class="route"><strong>{e(item["delivery"])}</strong> · {e(item["reason"])}</div>')
+            detail = delivery_details(delivery, item)
         cards.append(f"""
 <article id="combination-{row['id']}" data-size="{len(row['components'])}" data-trend="{trend}"
- data-position="{rank or 'hold'}" data-evidence="{row['evidence']}">
+ data-delivery="{item['rank'] if item and item['rank'] else 'hold'}" data-position="{rank or 'hold'}" data-evidence="{row['evidence']}">
 <div class="position">{rank_text}<small>{tied}</small></div>
 <div class="identity"><h3><a href="#combination-{row['id']}">{e(row['label'])}</a></h3>
-<span>{row['evidence']}</span><small>{sign}{trend} {movement}</small></div>
+<span>{row['evidence']}</span><small>{sign}{trend} {movement}</small>{badge}</div>
 <div class="action"><b>What it acts on</b>{e(row['mechanism'])}</div>
-<div class="assessment"><b>Updated assessment</b>{e(row['assessment'])}</div>
+<div class="assessment"><b>Updated assessment</b>{e(row['assessment'])}{adjusted}</div>
 <details><summary>Trade-offs, next test and evidence</summary>
 <p><strong>Residual risks and uncertainties</strong> · {e(row['limit'])}</p>
 <p><strong>What would change the decision?</strong> {e(row['test'])}</p>
-<p><strong>{row['reviewed']} (review {row['edition']}) · {trend}</strong> · {e(row['reason'])}</p>{past}
+<p><strong>{row['reviewed']} (review {row['edition']}) · {trend}</strong> · {e(row['reason'])}</p>{detail}{past}
 <h4>Related Atlas findings and study records</h4>
 <small>Links can describe individual components, different models or contrary findings. Several entries may reuse one study.</small>
 {links(row,nodes)}</details></article>""")
@@ -132,4 +202,5 @@ def render(result, nodes):
     return (template.replace("REVIEWED_ON", result["reviewed"] + " · review " + str(result["edition"]))
             .replace("ACTIVE_COUNT", str(len(rows)-ties[None]))
             .replace("HELD_COUNT", str(ties[None]))
+            .replace("ORDER_CONTROLS", controls)
             .replace("COMBINATION_ROWS", "".join(cards)))

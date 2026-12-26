@@ -496,6 +496,8 @@ def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_
     write_json(out / "combinations.json", review)
     brief["combinations"] = {"record": "combinations.json", "goal": review["goal"],
                              "reviewed": review["reviewed"], "count": len(review["ranking"])}
+    if "delivery" in review:
+        brief["combinations"]["orders"] = ["base", "delivery"]
     write_json(out / "indice.json", brief)
     routes = {}
     for key, kind in (

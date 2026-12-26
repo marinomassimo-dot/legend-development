@@ -1,0 +1,29 @@
+{
+  "id": "relay-myelin",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 24,
+  "topics": [
+    "PVALB",
+    "Myelin",
+    "GABA"
+  ],
+  "related": [
+    "finding:relay-conduction",
+    "finding:relay-cost",
+    "finding:coupling-circuit"
+  ],
+  "context": "Demyelinated mouse cortex, Fig. 3.",
+  "endpoint": "PV connection failures.",
+  "finding": "Failures increased from about 5% to 26% across 13 connected pairs.",
+  "limits": "Connection failures do not identify conduction, fewer sites or release.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-35001871"
+  ],
+  "show_limits": true,
+  "pmid": "35001871"
+}

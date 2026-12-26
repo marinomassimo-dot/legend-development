@@ -1,0 +1,30 @@
+{
+  "id": "relay-plasticity",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "relay.md",
+  "source_blob": "84bebb6c8058349fd42effd3b07e6a00746a28be",
+  "line": 56,
+  "topics": [
+    "SARM1",
+    "AMPA",
+    "NMDA",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:relay-window",
+    "finding:relay-reversal",
+    "finding:coupling-adjunct"
+  ],
+  "context": "Hippocampal neurons.",
+  "endpoint": "NMDA-dependent AMPA receptor internalization.",
+  "finding": "Perturbing SARM1 impaired receptor internalization. Monitor plasticity alongside apparent rescue.",
+  "limits": "No clinical inference. Protein removal and catalytic inhibition can differ.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.24",
+  "evidence_sets": [
+    "pmid-39349221"
+  ],
+  "show_limits": true,
+  "pmid": "39349221"
+}
