@@ -85,6 +85,16 @@ class ScientistGraphTest(unittest.TestCase):
             self.assertEqual(g["nodes"]["PMID:12345678"]["kind"], "bibliographic reference")
             self.assertEqual(g["nodes"]["finding:test"]["details"]["evidence_scope"], "exploratory")
             self.assertTrue(any(e[:2] == ("finding:test", "topic:glia") for e in g["edges"]))
+            # The target sorts later. A genuine deletion must still raise a review.
+            later = note.with_name("z.finding.json")
+            later.write_text(json.dumps(dict(data, id="later")))
+            data["related"] = ["finding:later"]
+            linked = classify()
+            self.assertNotIn(path, linked["finding_review"])
+            self.assertTrue(any(e[:2] == ("finding:test", "finding:later") for e in linked["edges"]))
+            later.unlink()
+            self.assertIn("finding:later", commit()["finding_review"][path])
+            del data["related"]
             note.write_text("revised PMID 12345678")
             g = commit()
             self.assertIn(path, g["finding_review"])

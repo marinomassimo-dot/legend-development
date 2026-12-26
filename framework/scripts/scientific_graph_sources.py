@@ -548,8 +548,6 @@ def classified_findings(g, records, files, root):
                 raise ValueError(f"{path}: ambiguous topic {label}")
             g.link(nid, topic, "indexed under topic", path, note)
         for other in related:
-            if other not in g.nodes:
-                review[source] = "Check missing related node " + other
             g.link(nid, other, "related question only", path, note)
     for path in notes.keys() - current:
         review.setdefault(path, "Portfolio source without a classified finding")
@@ -632,6 +630,10 @@ def build(root, commit, files):
         if n["kind"] in ("research strand", "evidence chain"):
             g.link(hub, n["id"], "navigation only", n["path"])
     g.finish()
+    # A linked finding can sort after its source. Use the same targets as finish().
+    for start, target, kind, _, _ in g.pending:
+        if kind == "related question only" and g.aliases.get(target, target) not in g.nodes:
+            review.setdefault(g.nodes[start]["path"], "Check missing related node " + target)
     attach_dossier_decisions(g)
     return {"commit": commit, "finding_review": review, "nodes": g.nodes, "edges": g.edges, "coverage": dict(g.coverage),
             "unresolved": dict(g.unresolved)}
