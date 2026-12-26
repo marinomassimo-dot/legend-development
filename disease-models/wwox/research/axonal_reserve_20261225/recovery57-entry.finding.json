@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-entry",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "GABA",
+    "SLC38A1",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:recovery57-packet",
+    "finding:recovery56-supply"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Glutamine supply needs residual transport",
+  "finding": "The same knockout line showed lower labelled GABA from acetate after ten minutes despite preserved labelled glutamine. Under high potassium, added glutamine increased CA1 GABA staining in controls without a detected increase in mutants.",
+  "limits": "Four animals per tracer group. Staining used two experiments. No measured release or verified genotype by treatment interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-32668809"
+  ],
+  "show_limits": true,
+  "pmid": "32668809",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 13
+}

@@ -370,3 +370,9 @@ Keep the first four-condition redox comparison conditional. Its ability to separ
 [Is the extracellular matrix a contributor to loss of inhibitory reserve?](../axonal_reserve_20261225/recovery56.md) · [Mechanism](2026-12-26.56.json) · [Delivery](delivery/2026-12-26.56.json)
 
 The immediate priority is a time-resolved comparison of protease activity, extracellular matrix integrity and oxidation. NAC plus SB-3CT enters only as a held mechanistic probe. C plus E gains support for comparison under a measured deficit. A residual need for C after NAC is less certain. No ordinal move is supported.
+
+## 2026-12-26T23:48:36Z · Cycle 57
+
+[Recruitment, vesicle supply and the matrix around inhibitory cells](../axonal_reserve_20261225/recovery57.md) · [Mechanism](2026-12-26.57.json) · [Delivery](delivery/2026-12-26.57.json)
+
+Compare glutamine with pyruvate only as a low-priority test of two measured bottlenecks. Creatine with glutamine stays on hold until loading is limiting. The more immediate question is whether excitatory input reaches inhibitory cells. A rise in PV marking or fast recurrence alone can be misleading.

@@ -1,0 +1,30 @@
+{
+  "id": "recovery57-anchor",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "BCAN",
+    "PVALB",
+    "GRIA1",
+    "Perineuronal nets"
+  ],
+  "related": [
+    "finding:recovery57-cell",
+    "finding:recovery57-link",
+    "finding:recovery56-matrix"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Marker recovery and synaptic rescue can separate",
+  "finding": "In Bcan-deficient mouse PV interneurons both BCAN forms restored PV levels. The GPI-anchored BCAN2 restored the excitatory synaptic phenotype where BCAN1 failed. Removing the anchor compromised rescue.",
+  "limits": "A different genotype. A bulk BCAN change in Wwox tissue cannot establish deficient anchored BCAN2 or localisation of its receptor partners.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-28712654"
+  ],
+  "show_limits": true,
+  "pmid": "28712654",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 31
+}

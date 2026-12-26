@@ -1,0 +1,29 @@
+{
+  "id": "recovery57-subtype",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "SST",
+    "PVALB",
+    "MMP9",
+    "SB-3CT"
+  ],
+  "related": [
+    "finding:recovery57-early",
+    "finding:recovery56-cost"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Immediate inhibition can cost plasticity at another synapse",
+  "finding": "With brief induction and SB-3CT, CA3 to CA1 potentiation shifted from 123.0% to 94.3% and SST to principal cell from 125.7% to 99.2%. The corresponding PV values were 115.4% and 110.9%. Longer induction preserved SST plasticity.",
+  "limits": "A smaller PV contrast cannot establish preservation or a subtype interaction. The treated PV within-group test should not be used to claim equivalence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-39242672"
+  ],
+  "show_limits": true,
+  "pmid": "39242672",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 39
+}

@@ -1,0 +1,31 @@
+{
+  "id": "recovery57-link",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery57.md",
+  "topics": [
+    "HAPLN1",
+    "BCAN",
+    "Astrocytes",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery57-mass",
+    "finding:recovery57-cell"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "A link protein gives a different pattern from bulk proteoglycan",
+  "finding": "HAPLN1 was 0.770 across pooled nuclei. Matching astrocyte-enriched groups on depth, detected marker pattern and early, mature and reactive signatures yielded 0.473 and 0.505 with two marker panels. The corresponding BCAN estimates were 1.072 and 0.943.",
+  "limits": "Mature and reactive flags proxy only part of cellular state. Nuclear signal does not identify which cell supplied the extracellular link protein. P17 bulk HAPLN1 was lower in hippocampus but higher in cortex.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 29
+}

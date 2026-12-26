@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 57 · 2026-12-26 23:48:36 UTC
+
+[Galeno order](2026-12-26.57.json) · [Mechanism order](../2026-12-26.57.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery57.md)
+
+Glutamine and sodium pyruvate enter D for mechanistic comparison. Glutamine with creatine stays on hold. The gelatinase strategy weakens within hold.
+
 ### Cycle 56 · 2026-12-26 23:41:26 UTC
 
 [Galeno order](2026-12-26.56.json) · [Mechanism order](../2026-12-26.56.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery56.md)

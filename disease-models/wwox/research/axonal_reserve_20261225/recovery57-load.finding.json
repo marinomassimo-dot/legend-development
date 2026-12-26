@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-load",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "Glutamine",
+    "GABA",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery57-entry",
+    "finding:recovery56-gamma"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Demand changes precursor uptake",
+  "finding": "After elevated potassium, rat CA1 miniature response amplitude increased from 32 to 39 pA by ten minutes in seven cells. System A tracer uptake was 206% of sham in synaptosomes. Added glutamine at rest gave 101% of control response.",
+  "limits": "Drug-sensitive uptake is not selective for SNAT1. An electrogenic substrate can also change activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-20492358"
+  ],
+  "show_limits": true,
+  "pmid": "20492358",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 15
+}

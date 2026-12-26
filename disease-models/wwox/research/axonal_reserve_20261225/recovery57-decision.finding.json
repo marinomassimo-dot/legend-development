@@ -1,0 +1,31 @@
+{
+  "id": "recovery57-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "abstract_only",
+  "source": "recovery57.md",
+  "topics": [
+    "Glutamine",
+    "Pyruvate",
+    "Inhibition",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery57-challenge",
+    "finding:recovery57-snat",
+    "finding:recovery57-local",
+    "finding:recovery57-anchor"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "A selective recovery comparison",
+  "finding": "Separate energy and transmitter limitation when spike arrival is intact. Isolated terminals with pyruvate and glucose showed higher ATP and labelled GABA release, motivating an incremental comparison under constant glucose.",
+  "limits": "The release stimulus included 4-aminopyridine and the glutamine pair was not tested. No evidence of selective benefit in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-17290782"
+  ],
+  "show_limits": true,
+  "pmid": "17290782",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 63
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery57-isoforms",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery57.md",
+  "topics": [
+    "WWOX",
+    "BCAN",
+    "Perineuronal nets"
+  ],
+  "related": [
+    "finding:recovery56-bulk",
+    "finding:recovery56-organoid"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "The bulk BCAN loss persists after removing a short annotation",
+  "finding": "Hippocampal Syn1 loss/control was 0.303 for the 3141 nucleotide Bcan entry alone, 0.290 pooling coding entries and 0.349 with all annotated transcripts. Cortex gave 0.631, 0.631 and 0.659.",
+  "limits": "The other coding entry is only 381 nucleotides in Ensembl release 92. These estimates cannot assign abundance to the two functional protein forms. Zero-containing transcript ratios remain unestimated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 23
+}

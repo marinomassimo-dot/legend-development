@@ -1,0 +1,27 @@
+{
+  "id": "recovery57-salt",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "Pyruvate",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery57-tracer",
+    "finding:recovery57-local"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Systemic pyruvate input remains uncertain",
+  "finding": "The adult sodium pyruvate crossover comparison reported capillary pyruvate of 191 versus 149 micromolar at 60 minutes without a significant treatment effect.",
+  "limits": "Nine participants. Sampling could miss an earlier peak. There was no joint glutamine or brain measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-24841105"
+  ],
+  "show_limits": true,
+  "pmid": "24841105",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 59
+}

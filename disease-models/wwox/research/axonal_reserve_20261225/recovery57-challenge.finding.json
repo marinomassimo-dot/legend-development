@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-challenge",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "Glutamine",
+    "Seizures",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery57-load",
+    "finding:recovery57-seizures"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "An earlier return of abnormal events is also a second response",
+  "finding": "In injured rat cortex selected for a graded response, added glutamine shortened the interval producing 50% recurrence of evoked epileptiform events from 8.2 to 5.9 seconds.",
+  "limits": "Eight slices from four rats. The outcome concerns an induced pathological event in selected tissue.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-17070687"
+  ],
+  "show_limits": true,
+  "pmid": "17070687",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 49
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-snat",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery57.md",
+  "topics": [
+    "SLC38A1",
+    "WWOX",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery57-entry",
+    "finding:recovery57-local"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "No uniform inhibitory transporter loss in the Wwox pool",
+  "finding": "In P17 hippocampal nuclei matched on depth deciles and lineage markers, SLC38A1 loss/control was 1.217 in inhibitory nuclei (weight 39, 43 and 30 observed UMIs on support) versus 0.769 in excitatory nuclei (weight 1184). With three required markers the ratios were 1.290 and 0.756.",
+  "limits": "One pool per group, only eight units of inhibitory overlap at the strict threshold. This does not resolve uptake, recruitment, terminal reserve or a PV-specific effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 19
+}

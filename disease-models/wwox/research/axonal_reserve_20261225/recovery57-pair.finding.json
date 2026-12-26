@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-pair",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery57.md",
+  "topics": [
+    "Glutamine",
+    "Creatine",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery57-mrs",
+    "finding:recovery57-salt"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Actual coadministration does not establish a brain interaction",
+  "finding": "An eight-week sports study assigned ten participants to creatine with glutamine, ten to creatine and nine to placebo.",
+  "limits": "No glutamine-only group, no joint brain readout and no confirmed stereoisomer in the abstract. This does not resolve the neuronal pairing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-12930166"
+  ],
+  "show_limits": true,
+  "pmid": "12930166",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 61
+}

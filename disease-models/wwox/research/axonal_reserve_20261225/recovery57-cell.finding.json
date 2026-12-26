@@ -1,0 +1,30 @@
+{
+  "id": "recovery57-cell",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery57.md",
+  "topics": [
+    "BCAN",
+    "WWOX",
+    "PVALB",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery57-mass",
+    "finding:recovery57-snat"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Opposing contrasts within the same nuclear matrix",
+  "finding": "On depth and marker matched support BCAN was 2.030 in excitatory nuclei and 0.444 in inhibitory nuclei. The latter retained only 27 control and eight loss UMIs. Requiring a third marker yielded 2.056 and 0.511 with only two inhibitory loss UMIs.",
+  "limits": "Low counts make the inhibitory direction exploratory. The prior cortical mosaic PV contrast was 0.979, a reason to challenge generalisation to PV across age, region and model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 27
+}

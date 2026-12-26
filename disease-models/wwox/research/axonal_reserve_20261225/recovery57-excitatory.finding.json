@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-excitatory",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery57.md",
+  "topics": [
+    "Glutamine",
+    "Glutamate",
+    "SLC38A1"
+  ],
+  "related": [
+    "finding:recovery57-challenge",
+    "finding:recovery57-entry"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Excitatory recycling can escape an inhibitory transport control",
+  "finding": "Glutamine supported sustained release during epileptiform activity in disinhibited rat cortex. Excitatory replenishment remained relatively independent of system A transport.",
+  "limits": "A disinhibited preparation cannot predict net circuit response with intact inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-20107056"
+  ],
+  "show_limits": true,
+  "pmid": "20107056",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 51
+}

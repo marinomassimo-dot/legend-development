@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-mrs",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery57.md",
+  "topics": [
+    "Glutamine",
+    "Creatine",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery57-human",
+    "finding:recovery57-tracer"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "The imaging comparison does not confirm tissue repletion",
+  "finding": "A linked spectroscopy study did not detect a significant brain metabolite change following supplementation.",
+  "limits": "Treat the two reports as one cohort family. Glx relative to creatine cannot isolate glutamine or evaluate a creatine-containing combination reliably.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-38114794"
+  ],
+  "show_limits": true,
+  "pmid": "38114794",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 57
+}

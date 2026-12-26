@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-local",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "Glycolysis",
+    "GABA",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:recovery57-load",
+    "finding:recovery56-pgk"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "An energy source near the vesicle can be missed",
+  "finding": "Phosphoenolpyruvate with ADP supported labelled GABA uptake in a crude rat vesicular fraction. Adding the reaction product pyruvate cannot itself recreate that local ATP-generating reaction.",
+  "limits": "Three experiments in a fraction. Alternative ATP supply to intact boutons remains possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-18751889"
+  ],
+  "show_limits": true,
+  "pmid": "18751889",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 17
+}

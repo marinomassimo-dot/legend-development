@@ -1,0 +1,26 @@
+{
+  "id": "recovery57-human",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "Glutamine",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery57-tracer"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "An adult CSF increase under low baseline conditions",
+  "finding": "In nine adults with MELAS, oral glutamine increased mean CSF glutamine from about 336 to 434 micromolar after twelve weeks.",
+  "limits": "Open cohort and low baseline in another disease. No established neuronal response or paediatric transfer.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-36334048"
+  ],
+  "show_limits": true,
+  "pmid": "36334048",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 55
+}

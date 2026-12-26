@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-seizures",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "MMP9",
+    "Seizures",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery57-subtype",
+    "finding:recovery57-band"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Sustained genetic loss offers a warning",
+  "finding": "With constitutive Mmp9 loss, the mean time in provoked seizures during the second hour increased from 19.04 to 46.41 minutes.",
+  "limits": "Seven and eight animals. Lifelong loss and transient gelatinase inhibition are distinct interventions.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-26093382"
+  ],
+  "show_limits": true,
+  "pmid": "26093382",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 43
+}

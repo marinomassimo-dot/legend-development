@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-band",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "MMP9",
+    "PVALB",
+    "Gamma oscillations"
+  ],
+  "related": [
+    "finding:recovery57-subtype",
+    "finding:recovery57-packet"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "A band-specific response can move in opposite directions",
+  "finding": "In juvenile Fmr1-null mice, after SB-3CT, increased WFA and PV measures accompanied greater evoked synchronisation at 40–50 Hz and less at 30–40 Hz.",
+  "limits": "Twelve per group in the frequency comparison. A redistribution across frequencies is not proof of normalised network activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-32374912"
+  ],
+  "show_limits": true,
+  "pmid": "32374912",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 41
+}

@@ -1,0 +1,29 @@
+{
+  "id": "recovery57-early",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "SB-3CT",
+    "MMP9",
+    "Synaptic plasticity",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery56-cost",
+    "finding:recovery57-anchor"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "A late field response can recover despite persistent inhibitory abnormalities",
+  "finding": "In rats given SB-3CT within the first day after trauma, later potentiation at 60 minutes was 157.60% versus 116.69% and at 120 minutes 146.85% versus 112.84%. Spontaneous inhibitory abnormalities persisted.",
+  "limits": "Five to six animals per group. Recovery of a field measure in an injury model cannot establish PV recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-42237180"
+  ],
+  "show_limits": true,
+  "pmid": "42237180",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 37
+}

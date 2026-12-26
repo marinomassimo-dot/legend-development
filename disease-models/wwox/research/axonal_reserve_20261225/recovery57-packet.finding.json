@@ -1,0 +1,29 @@
+{
+  "id": "recovery57-packet",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery57.md",
+  "topics": [
+    "GABA",
+    "SLC38A1",
+    "Glutamine",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery56-supply",
+    "finding:recovery56-spikes"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Terminal GABA can conceal altered vesicle content",
+  "finding": "In Slc38a1-null mice the CA1 terminal GABA signal was maintained, with about 21% higher vesicle density and about 16% less vesicular labelling. In visual cortex gamma shifted from 44 to 37 Hz despite higher spontaneous firing of putative inhibitory units.",
+  "limits": "Distinct regions and readouts. Vesicle size, labelling and density have different denominators. A systemic knockout cannot identify an acute PV-specific requirement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-31050701"
+  ],
+  "show_limits": true,
+  "pmid": "31050701",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 11
+}

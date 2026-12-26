@@ -1,0 +1,28 @@
+{
+  "id": "recovery57-assembly",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery57.md",
+  "topics": [
+    "HAPLN1",
+    "Perineuronal nets",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:recovery57-link",
+    "finding:recovery57-anchor"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "Local assembly is an independent alternative",
+  "finding": "Loss of link protein attenuated net formation and prolonged plasticity. The visual cortex study implicated neuronal production, challenging an inference of glial delivery from the high astrocyte-enriched nuclear signal.",
+  "limits": "The producing cell, matrix localisation and circuit maturation need resolving in the affected region.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "pmid-20566484"
+  ],
+  "show_limits": true,
+  "pmid": "20566484",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 33
+}

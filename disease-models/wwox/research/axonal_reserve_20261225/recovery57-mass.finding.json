@@ -1,0 +1,29 @@
+{
+  "id": "recovery57-mass",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery57.md",
+  "topics": [
+    "WWOX",
+    "BCAN",
+    "Oligodendrocytes",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery57-isoforms",
+    "finding:recovery56-support"
+  ],
+  "context": "Research review 57. Would adding a transmitter precursor improve response reserve, or is the first failure a different signal reaching the interneuron?",
+  "endpoint": "The aggregate nuclear sign reverses",
+  "finding": "At depth of at least 500 UMIs, nuclear BCAN was 90.35 versus 126.13 per million, a ratio of 1.396. With the lineage panel, changing group shares of total RNA accounted arithmetically for +11.17 and changing expression inside groups for +24.61 of the +35.78 difference.",
+  "limits": "The expression component includes residual composition and technical effects. Across panels the share term ranged from +4.93 to +17.14. A nuclear contrast cannot be subtracted from tissue TPM to estimate export.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.57",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "b0db2325e777200d01afcafcecec08a99b311644",
+  "line": 25
+}
