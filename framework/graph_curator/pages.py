@@ -14,6 +14,7 @@ import tempfile
 import sys
 from urllib.parse import quote
 
+import combinations
 from compound_page import compound_page
 from paper_page import locate, summarize as locator_counts, page as paper_page
 from rank_history import check_current, publish as publish_history
@@ -310,9 +311,9 @@ def research_context(graph):
     return brief, full
 
 
-def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_pmids):
+def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_pmids, root=ROOT):
     e = html.escape
-    goals = {"crisi": "Post-spasm epilepsy", "sviluppo": "Development"}
+    goals = {"sviluppo": "Neurodevelopment", "crisi": "Post-spasm epilepsy"}
     compact, full = research_context(graph)
     grouped = defaultdict(dict)
     variants = defaultdict(lambda: defaultdict(dict))
@@ -491,6 +492,10 @@ def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_
         "ranking": groups,
         "compounds": names,
     }
+    review = combinations.read_reviews(root, state["revision"], graph["nodes"])
+    write_json(out / "combinations.json", review)
+    brief["combinations"] = {"record": "combinations.json", "goal": review["goal"],
+                             "reviewed": review["reviewed"], "count": len(review["ranking"])}
     write_json(out / "indice.json", brief)
     routes = {}
     for key, kind in (
@@ -600,6 +605,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_
         if gaps
         else ""
     )
+    orientation["combinations"] = brief["combinations"]
     write_json(out / "orientamento.json", orientation)
     titles = {
         "modello": "WWOX model",
@@ -657,6 +663,7 @@ def dashboard(out, state, graph, dossier_index, bibliography, history, evidence_
         .replace("ROUND_NUMBER", str(brief["iteration"]))
         .replace("NODE_COUNT", format(brief["nodes"], ",").replace(",", "."))
         .replace("EDGE_COUNT", format(brief["edges"], ",").replace(",", "."))
+        .replace("RESILIENCE_PANEL", combinations.render(review, graph["nodes"]))
     )
 
 
@@ -723,7 +730,7 @@ def build(root, out):
     evidence_pmids = evidence_files(out, graph)
     history = json.loads((data / "rank_history.json").read_bytes())
     publish_history(out, state["revision"], history, write_json)
-    dashboard(out, state, graph, dossier_index, bibliography, history, evidence_pmids)
+    dashboard(out, state, graph, dossier_index, bibliography, history, evidence_pmids, root)
     (out / "aggiornamenti.js").write_bytes(
         (Path(__file__).parent / "revision_notice.js").read_bytes()
     )

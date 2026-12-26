@@ -1,0 +1,110 @@
+<section id="resilience" aria-labelledby="combination-heading">
+<style>
+#resilience{--sage:#e6efe7;--line:#cbd9ce;margin:2.3rem 0 2.8rem;border-top:3px solid #14604c;padding-top:1.15rem}
+#resilience .eyebrow{font-size:.77rem;text-transform:uppercase;letter-spacing:.11em;font-weight:700;color:#346654}
+#resilience h2{font-size:clamp(1.95rem,4vw,2.65rem);margin:.5rem 0}
+#resilience h3{margin:0 0 .45rem;font-size:1.02rem;line-height:1.32}
+#resilience h3 a{color:#143d33;text-decoration:none}
+#resilience h3 a:hover{text-decoration:underline}
+#resilience p{margin:.5rem 0}
+#resilience .method{background:var(--sage);padding:.65rem .95rem;margin:.9rem 0;font-size:.92rem}
+#resilience summary{font-weight:600;cursor:pointer;color:#115e4b}
+#resilience .filters{display:flex;flex-wrap:wrap;gap:.7rem;align-items:end;margin:1.2rem 0 .6rem}
+#resilience .filters label{flex:1;min-width:9rem;font-weight:600;font-size:.84rem}
+#resilience .filters label:first-child{flex:2;min-width:min(100%,16rem)}
+#resilience input,#resilience select,#resilience button{display:block;width:100%;margin-top:.25rem;padding:.53rem;border:1px solid #9aafa0;border-radius:5px;font:400 .94rem/1.35 system-ui;color:#193e36;background:white;min-height:2.6rem}
+#resilience button{width:auto;padding-inline:1rem;cursor:pointer}
+#resilience button:hover{background:var(--sage)}
+#resilience :focus-visible{outline:3px solid #b76a00;outline-offset:3px}
+#resilience .status{display:flex;align-items:center;justify-content:space-between;font-size:.88rem;margin:.7rem 0;gap:12px}
+#resilience article,#resilience .columns{display:grid;grid-template-columns:4rem minmax(0,1.05fr) minmax(0,1.27fr) minmax(0,1.45fr);column-gap:1.1rem;padding:1.1rem 1rem;overflow-wrap:anywhere}
+#resilience article{background:#fff;font-size:.93rem;border:1px solid var(--line);border-top:0;scroll-margin-top:2rem}
+#resilience article[hidden]{display:none}
+#resilience article:target{box-shadow:inset 4px 0 #b57420;background:#fffdf6}
+#resilience .columns{background:#194b3d;color:white;font-size:.83rem;font-weight:600;padding-block:.65rem;border-radius:6px 6px 0 0}
+#resilience .position{font:600 1.28rem/1.3 Georgia,serif;color:#155d4c}
+#resilience article small{display:block;margin:.25rem 0;font:500 .8rem/1.5 system-ui}
+#resilience [data-position="hold"] .position,#resilience [data-trend="Weakened"] .identity small{color:#884417}
+#resilience [data-trend="Strengthened"] .identity small{color:#00664c}
+#resilience .identity span{background:#e8f1eb;display:inline-block;padding:.18rem .45rem;font-size:.77rem;font-weight:600;border-radius:4px;color:#245747}
+#resilience [data-evidence="Proposed combination"] .identity span{background:#eef1f7;color:#414e73}
+#resilience [data-evidence="Mixture studied"] .identity span{background:#fbefd9;color:#654710}
+#resilience article details{grid-column:2/-1;margin-top:.7rem;font-size:.88rem}
+#resilience article details[open]{border-top:1px solid var(--line);padding-top:.7rem}
+#resilience h4{margin:.8rem 0 .3rem}
+#resilience li{margin:.4rem 0}
+#resilience article b{display:none}
+#resilience #expand-combinations{margin:1rem auto;color:white;background:#195843}
+#resilience #expand-combinations[hidden]{display:none}
+@media(max-width:850px){
+#resilience .columns{display:none}
+#resilience article{grid-template-columns:3rem 1fr;gap:.55rem .7rem;border-top:1px solid var(--line);margin:.65rem 0;border-radius:6px}
+#resilience .action,#resilience .assessment,#resilience article details{grid-column:1/-1}
+#resilience article b{display:block;font-size:.8rem;color:#436754}
+#resilience .identity small{display:inline;margin-left:.4rem}
+}
+</style>
+<div class="eyebrow">Mechanism-driven compound combinations · REVIEWED_ON</div>
+<h2 id="combination-heading">Neuronal Resilience &amp; Recovery</h2>
+<p>Which combinations deserve the next laboratory comparison in WWOX deficiency? Priorities reflect the value of testing a mechanism. Clinical benefit and safety in WOREE remain unestablished. Research use only.</p>
+<details class="method"><summary>How to read this ranking · ACTIVE_COUNT ranked · HELD_COUNT on hold</summary>
+<p>Equal ranks indicate equal priority, even across different pathways. We weigh relevant WWOX observations, missing function, comparison with individual components, feasibility, transfer across models and evidence against the idea. A more complex combination must explain what the simpler one leaves unresolved.</p>
+<p><strong>Compared with singles</strong> means at least one endpoint has individual comparator arms. <strong>Mixture studied</strong> indicates a combined exposure without a complete component comparison for the question. <strong>Proposed combination</strong> relies on evidence about mechanisms or separate components. None of these labels implies synergy.</p>
+<p><strong>Baseline</strong> marks the first assessment. Later reviews distinguish evidence changes from rank changes. A hold preserves contrary findings and a reason to reopen. Individual agents remain experimental controls. Compare triples with each pair.</p>
+</details>
+<div class="filters">
+<label>Find a compound or mechanism<input type="search" id="combo-query" placeholder="NAC, pyruvate, GPD2…"></label>
+<label>Composition<select id="combo-size"><option value="">All combinations</option><option value="2">Pairs</option><option value="3">Triples</option></select></label>
+<label>Evidence<select id="combo-evidence"><option value="">All evidence</option><option>Compared with singles</option><option>Mixture studied</option><option>Proposed combination</option></select></label>
+<label>Review<select id="combo-change"><option value="">All reviews</option><option value="hold">On hold</option><option value="active">Ranked</option></select></label>
+<button type="button" id="combo-reset">Reset</button></div>
+<div class="status"><span role="status" id="combo-count"></span><a href="combinations.json">Research data (JSON)</a></div>
+<div class="columns" aria-hidden="true"><div>Rank</div><div>Combination</div><div>What it acts on</div><div>Updated assessment</div></div>
+<div id="combo-rows">COMBINATION_ROWS</div>
+<button type="button" id="expand-combinations" aria-controls="combo-rows">Show all combinations</button>
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const rows = [...byId('combo-rows').children];
+  const query = byId('combo-query'), size = byId('combo-size');
+  const evidence = byId('combo-evidence'), change = byId('combo-change');
+  const expand = byId('expand-combinations'), fields = [query, size, evidence, change];
+  for (const trend of new Set(rows.map(r => r.dataset.trend))) change.add(new Option(trend,trend));
+  const terms = text => text.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  const index = rows.map(r => terms([...r.querySelectorAll('h3,.action,.assessment')].map(e=>e.textContent).join(' ')));
+  let expanded = false;
+  function refresh() {
+    const words = terms(query.value);
+    const filter = words.length || change.value || size.value || evidence.value;
+    let visible = 0;
+    rows.forEach((row,i) => {
+      const d = row.dataset;
+      const matches = words.every(w => index[i].some(t => w === 'nac' || w.length < 3 ? t === w : t.includes(w)));
+      const state = d.position === 'hold' ? 'hold' : 'active';
+      const review = !change.value || [state,d.trend].includes(change.value);
+      const preview = d.position !== 'hold' && Number(d.position) <= 5;
+      row.hidden = !(matches && review && (!size.value || d.size === size.value) &&
+        (!evidence.value || evidence.value === d.evidence) && (filter || expanded || preview));
+      if (!row.hidden) visible++;
+    });
+    byId('combo-count').textContent = visible ? 'Showing ' + visible + ' of ' + rows.length + ' combinations' : 'No matches. Try a broader search.';
+    expand.hidden = !!filter || (!expanded && visible === rows.length);
+    expand.textContent = expanded ? 'Show leading groups' : 'Show all ' + rows.length + ' combinations';
+    expand.setAttribute('aria-expanded',String(expanded));
+  }
+  function clear() { fields.forEach(x => x.value = ''); expanded = false; refresh(); }
+  function locate() {
+    const target = rows.find(row => '#'+row.id === location.hash);
+    if (!target) return;
+    clear(); expanded = true; refresh();
+    target.querySelector('details').open = true;
+    target.scrollIntoView();
+  }
+  fields.forEach(f => f.addEventListener('input',refresh));
+  byId('combo-reset').onclick = clear;
+  expand.onclick = () => { expanded = !expanded; refresh(); };
+  window.addEventListener('hashchange',locate);
+  refresh(); locate();
+})();
+</script>
+</section>
