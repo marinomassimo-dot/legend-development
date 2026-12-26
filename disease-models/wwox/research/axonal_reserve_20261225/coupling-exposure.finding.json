@@ -1,0 +1,32 @@
+{
+  "id": "coupling-exposure",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 70,
+  "topics": [
+    "NB-4746",
+    "SARM1",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:axon-risk",
+    "finding:axon-exposure",
+    "finding:receiver-order",
+    "finding:coupling-glia",
+    "finding:coupling-adjunct"
+  ],
+  "context": "Class effect in mouse EAE versus clinical candidate.",
+  "endpoint": "Reversal under incomplete inhibition.",
+  "finding": "A lower exposure to RO-7529 worsened outcomes while a higher exposure improved them. Test declining exposure in stressed tissue.",
+  "limits": "No molecule-specific reversal demonstrated here for NB-4746. No transfer to MY-9B.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "sarm1-42380289",
+    "sarm1-42156967"
+  ],
+  "show_limits": true,
+  "pmid": "42380289"
+}

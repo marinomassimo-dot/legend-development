@@ -1,0 +1,4 @@
+endpoint_retention	lower	independent	upper
+0.5	0	0.25	0.5
+0.56	0.12	0.3136	0.56
+0.62	0.24	0.3844	0.62

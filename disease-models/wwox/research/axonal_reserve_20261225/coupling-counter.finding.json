@@ -1,0 +1,28 @@
+{
+  "id": "coupling-counter",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 60,
+  "topics": [
+    "GABA",
+    "Interneurons",
+    "KCNC1"
+  ],
+  "related": [
+    "finding:coupling-kv",
+    "finding:coupling-partner"
+  ],
+  "context": "Auditory brainstem, Fig. 1.",
+  "endpoint": "Spontaneous inhibitory event frequency.",
+  "finding": "AUT1 reduced frequency from 6.8 to 2.6 Hz, seven cells from five mice.",
+  "limits": "Different modulator and circuit. No prediction of AUT00206 direction in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-34539351"
+  ],
+  "show_limits": true,
+  "pmid": "34539351"
+}

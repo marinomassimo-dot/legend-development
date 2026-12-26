@@ -1,0 +1,33 @@
+{
+  "id": "coupling-four",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 40,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GJD2",
+    "SARM1",
+    "KCNC1",
+    "KCNC2"
+  ],
+  "related": [
+    "finding:coupling-subclass",
+    "finding:receiver-pv",
+    "finding:coupling-guide",
+    "finding:coupling-kv"
+  ],
+  "context": "Isocortex 052 before matching.",
+  "endpoint": "Joint detections with both Kv3 transcripts.",
+  "finding": "All 42 Gjd2 and Sarm1 positive guide nuclei also contained Kcnc1 and Kcnc2. The same held for 4939 of 4952 non-targeting double positives.",
+  "limits": "Almost no added discrimination. No physical interaction or target assignment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

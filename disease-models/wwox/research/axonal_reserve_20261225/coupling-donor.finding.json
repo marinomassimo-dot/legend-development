@@ -1,0 +1,29 @@
+{
+  "id": "coupling-donor",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 52,
+  "topics": [
+    "GJD2",
+    "SARM1",
+    "Axons"
+  ],
+  "related": [
+    "finding:coupling-budget",
+    "finding:receiver-harm",
+    "finding:coupling-glia"
+  ],
+  "context": "Sensory cultures, intact side in Figs. 4d and 4e.",
+  "endpoint": "Intact-side degeneration index.",
+  "finding": "Graph estimates change in opposite directions between two unblocked controls after contralateral injury.",
+  "limits": "No direct test of the two differences. Overlapping fields are possible.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-39809779"
+  ],
+  "show_limits": true,
+  "pmid": "39809779"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "coupling-pairs",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 23,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GJD2"
+  ],
+  "related": [
+    "finding:axon-stain",
+    "finding:coupling-sparse",
+    "finding:coupling-test"
+  ],
+  "context": "Illustrative pair geometry based on hippocampal labelling at two weeks, Fig. 1D.",
+  "endpoint": "Visible double-labelled pairs under independent label loss.",
+  "finding": "With 56% label retention at each endpoint only 31.36% of pairs would remain visible under independence.",
+  "limits": "The endpoint marginals and independence are assumptions. No physical loss or change of coupling was estimated.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "histology-30290271"
+  ],
+  "show_limits": true,
+  "pmid": "30290271"
+}

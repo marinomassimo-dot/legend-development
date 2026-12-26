@@ -1,0 +1,30 @@
+{
+  "id": "coupling-timing",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 21,
+  "topics": [
+    "PVALB",
+    "GJD2",
+    "GABA",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:coupling-circuit",
+    "finding:coupling-test",
+    "finding:receiver-electrical"
+  ],
+  "context": "Shank2-deficient mouse prefrontal cortex, Figs. 4 and 5.",
+  "endpoint": "Neighbour firing and principal-cell restraint in separate recordings.",
+  "finding": "At 10 Hz neighbouring PV cells had about 2.6 times the mean firing rate of controls. Principal-cell suppression waned by about 20 vs 100 ms.",
+  "limits": "Separate recordings. Increased bursting need not cause weak suppression. No WWOX comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-34433814"
+  ],
+  "show_limits": true,
+  "pmid": "34433814"
+}

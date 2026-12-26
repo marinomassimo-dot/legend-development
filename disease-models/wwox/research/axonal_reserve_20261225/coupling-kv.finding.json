@@ -1,0 +1,32 @@
+{
+  "id": "coupling-kv",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 60,
+  "topics": [
+    "KCNC1",
+    "KCNC2",
+    "PVALB",
+    "AUT00206",
+    "GABA"
+  ],
+  "related": [
+    "finding:coupling-circuit",
+    "finding:coupling-timing",
+    "finding:coupling-four",
+    "finding:coupling-partner"
+  ],
+  "context": "Kcnc1 mutant mice, Fig. 6D–G.",
+  "endpoint": "Spike fidelity during repeated drive.",
+  "finding": "AUT00206 improved PV firing fidelity and increased excitability of granule cells.",
+  "limits": "Intracellular ATP and phosphocreatine. No attribution to the Baylor intervention or WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-38266642"
+  ],
+  "show_limits": true,
+  "pmid": "38266642"
+}

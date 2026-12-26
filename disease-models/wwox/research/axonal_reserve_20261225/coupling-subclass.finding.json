@@ -1,0 +1,31 @@
+{
+  "id": "coupling-subclass",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 36,
+  "topics": [
+    "PVALB",
+    "SST",
+    "GJD2",
+    "SARM1",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:coupling-sparse",
+    "finding:receiver-classes",
+    "finding:coupling-four"
+  ],
+  "context": "Mosaic isocortex, non-targeting controls, separate animal, batch and depth matches.",
+  "endpoint": "Joint Gjd2 and Sarm1 detection in subclasses.",
+  "finding": "052 exceeded Sst 053 by 12.76 percentage points. Against chandelier 051 the raw 8.86 point gap shrank to 1.29.",
+  "limits": "RNA localization only. Separate comparisons have different support.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

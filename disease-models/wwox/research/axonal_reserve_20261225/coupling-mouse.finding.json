@@ -1,0 +1,31 @@
+{
+  "id": "coupling-mouse",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 46,
+  "topics": [
+    "GJD2",
+    "SARM1",
+    "cADPR",
+    "Oligodendrocytes"
+  ],
+  "related": [
+    "finding:receiver-exchange",
+    "finding:coupling-trace",
+    "finding:coupling-glia",
+    "finding:coupling-adjunct"
+  ],
+  "context": "Mouse tissue after vector delivery and Cx36 knockdown, Fig. 5.",
+  "endpoint": "Cortical cADPR, CC1 staining and behaviour.",
+  "finding": "After Cx36 knockdown cADPR rose and CC1 labelling fell in wild-type mice. Those changes were absent with Sarm1 loss.",
+  "limits": "Inflammation, glia and electrical activity remain alternatives. No PV-specific mediation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-39809779"
+  ],
+  "show_limits": true,
+  "pmid": "39809779"
+}

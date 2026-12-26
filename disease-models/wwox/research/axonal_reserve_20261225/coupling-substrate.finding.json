@@ -1,0 +1,28 @@
+{
+  "id": "coupling-substrate",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 62,
+  "topics": [
+    "Pyruvate",
+    "GABA",
+    "ATP"
+  ],
+  "related": [
+    "finding:coupling-partner",
+    "finding:receiver-pyr"
+  ],
+  "context": "Isolated nerve terminals with glucose.",
+  "endpoint": "Synaptosomal ATP.",
+  "finding": "Pyruvate increased ATP from 3.48 to 4.38 nmol/mg protein.",
+  "limits": "The labelled GABA release assay used 4-aminopyridine. No PV-specific sustained inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-17290782"
+  ],
+  "show_limits": true,
+  "pmid": "17290782"
+}

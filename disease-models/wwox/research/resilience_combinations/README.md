@@ -162,3 +162,9 @@ Keep the two leading comparisons tied. Prioritise NAM plus pyruvate over NAM plu
 [Can a neuron benefit when its neighbour recovers WWOX?](../axonal_reserve_20261225/receiver.md) · [Assessment](2026-12-26.22.json)
 
 Keep the energy and redox comparisons tied. Weaken the proposed kinase rationale for the triple. Add pyruvate plus NB-4746 (investigational drug) on hold. Separate electrical coordination from transfer of metabolites. [Delivery review](../axonal_reserve_20261225/receiver_pk.md)
+
+## 26 December · Review 23
+
+[Does recruiting a neighbour sustain useful inhibition?](../axonal_reserve_20261225/coupling.md) · [Assessment](2026-12-26.23.json)
+
+Add AUT00206 (investigational drug) plus pyruvate on hold as a circuit comparison. Weaken the immediate adjunct rationale for pyruvate plus NB-4746 (investigational drug). The earlier leading pairs remain tied. Count matched functional pairs separately from marker-positive cells.

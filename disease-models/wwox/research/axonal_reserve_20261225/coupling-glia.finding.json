@@ -1,0 +1,30 @@
+{
+  "id": "coupling-glia",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 54,
+  "topics": [
+    "SARM1",
+    "Glia",
+    "Axons",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:coupling-mouse",
+    "finding:coupling-donor",
+    "finding:axon-catalysis"
+  ],
+  "context": "Fly nerve injury, Figs. 1, 2, 7 and 8.",
+  "endpoint": "Bystander transport and touch response.",
+  "finding": "Glial Draper contributes to suppression of transport. Touch response fell about 40% at three hours and recovered at six hours.",
+  "limits": "Uncertain transfer to mammalian NADase inhibition. No Cx36 assay.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-33296670"
+  ],
+  "show_limits": true,
+  "pmid": "33296670"
+}

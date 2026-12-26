@@ -1,0 +1,33 @@
+{
+  "id": "coupling-partner",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 62,
+  "topics": [
+    "Pyruvate",
+    "KCNC1",
+    "PVALB",
+    "AUT00206",
+    "GABA"
+  ],
+  "related": [
+    "finding:coupling-kv",
+    "finding:coupling-counter",
+    "finding:coupling-substrate",
+    "finding:coupling-test"
+  ],
+  "context": "Conditional factorial comparison in WWOX models.",
+  "endpoint": "Late inhibition beyond both singles.",
+  "finding": "Consider pyruvate only if a Kv3 probe restores firing and a terminal energy deficit still limits output.",
+  "limits": "Proposed only. Hold pending a measured residual deficit and usable exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-38266642",
+    "pmid-17290782"
+  ],
+  "show_limits": true,
+  "pmid": "38266642"
+}

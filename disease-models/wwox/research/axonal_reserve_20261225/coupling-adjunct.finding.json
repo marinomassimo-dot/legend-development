@@ -1,0 +1,33 @@
+{
+  "id": "coupling-adjunct",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 66,
+  "topics": [
+    "WWOX",
+    "Gene therapy",
+    "SARM1",
+    "Axons"
+  ],
+  "related": [
+    "finding:receiver-cortex",
+    "finding:axon-visual",
+    "finding:coupling-safeguard",
+    "finding:coupling-exposure",
+    "finding:coupling-test"
+  ],
+  "context": "Proposed interaction with partial neuronal restoration.",
+  "endpoint": "Added repeat conduction in negative neighbours.",
+  "finding": "A smaller effect near corrected neurons could reflect relief already provided by those contacts.",
+  "limits": "No combined WWOX intervention verified. Test correction and inhibitor effects separately.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-34747138",
+    "visual-43109999"
+  ],
+  "show_limits": true,
+  "pmid": "34747138"
+}

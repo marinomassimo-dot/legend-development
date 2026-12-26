@@ -1,0 +1,28 @@
+{
+  "id": "coupling-chandelier",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 38,
+  "topics": [
+    "PVALB",
+    "Interneurons",
+    "Electrical coupling"
+  ],
+  "related": [
+    "finding:coupling-sparse",
+    "finding:coupling-circuit"
+  ],
+  "context": "Independent mouse neocortical recordings, Fig. 2.",
+  "endpoint": "Coefficient in 11 electrically coupled chandelier pairs.",
+  "finding": "Mean coupling coefficient was 0.05 ± 0.01.",
+  "limits": "Neither molecular permeability nor WWOX status measured.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-22159102"
+  ],
+  "show_limits": true,
+  "pmid": "22159102"
+}

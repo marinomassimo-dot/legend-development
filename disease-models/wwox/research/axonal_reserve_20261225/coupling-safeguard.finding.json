@@ -1,0 +1,29 @@
+{
+  "id": "coupling-safeguard",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 64,
+  "topics": [
+    "PVALB",
+    "SARM1",
+    "GABA"
+  ],
+  "related": [
+    "finding:axon-pvdeletion",
+    "finding:axon-catalysis",
+    "finding:coupling-adjunct"
+  ],
+  "context": "Conditional PV-lineage deletion in male mice, Figs. 4–5.",
+  "endpoint": "Late cell identity and output.",
+  "finding": "Earlier marker counts can miss later changes. Follow lineage survival separately from PV staining.",
+  "limits": "Long-term deletion does not predict the sign of a reversible catalytic inhibitor.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pv-loss-35869039"
+  ],
+  "show_limits": true,
+  "pmid": "35869039"
+}

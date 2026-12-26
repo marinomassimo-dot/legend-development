@@ -1,0 +1,4 @@
+strata	total	guide_strata	chandelier	guides	expected	p_zero
+pooled	1	1	351	99	1.905726	0.145214
+animal_batch	87	46	351	99	1.851497	0.153028
+animal_batch_depth	425	76	351	99	1.685852	0.178125

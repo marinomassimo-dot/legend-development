@@ -1,0 +1,33 @@
+{
+  "id": "coupling-guide",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 42,
+  "topics": [
+    "WWOX",
+    "PVALB",
+    "GJD2",
+    "SARM1",
+    "KCNC1",
+    "KCNC2"
+  ],
+  "related": [
+    "finding:receiver-null",
+    "finding:coupling-four",
+    "finding:coupling-test",
+    "finding:axon-withinpv"
+  ],
+  "context": "Within 052, weight 98 per arm, 45 animals, eight litters.",
+  "endpoint": "Four-way detection after matching.",
+  "finding": "42.86% guide vs 40.20% non-targeting and 39.55% safe-targeting. The difference crosses zero on litter omission.",
+  "limits": "The 98 and 99 guide analyses reuse the same study. Guide labels do not establish protein loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

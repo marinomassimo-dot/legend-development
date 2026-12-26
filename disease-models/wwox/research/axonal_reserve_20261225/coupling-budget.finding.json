@@ -1,0 +1,30 @@
+{
+  "id": "coupling-budget",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 50,
+  "topics": [
+    "NAD+",
+    "NMN",
+    "GJD2",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:coupling-trace",
+    "finding:coupling-donor",
+    "finding:coupling-test"
+  ],
+  "context": "Closed equal-volume system motivated by the proposed model in Fig. 4f.",
+  "endpoint": "Fraction of the starting gap closed at equilibrium.",
+  "finding": "One donor and five identical recipients close one sixth of each recipient gap with passive equilibration alone.",
+  "limits": "Illustrative mass balance. No estimate of neuronal volume, transfer rate or clinical coverage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "pmid-39809779"
+  ],
+  "show_limits": true,
+  "pmid": "39809779"
+}

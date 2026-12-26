@@ -1,0 +1,29 @@
+{
+  "id": "coupling-sparse",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "coupling.md",
+  "source_blob": "f911b2189ed3fa5fb4cd57c14055744c3aca6c23",
+  "line": 38,
+  "topics": [
+    "PVALB",
+    "WWOX",
+    "GJD2"
+  ],
+  "related": [
+    "finding:coupling-pairs",
+    "finding:coupling-subclass",
+    "finding:coupling-chandelier"
+  ],
+  "context": "Mosaic isocortex, conditional fixed guide and annotation margins.",
+  "endpoint": "Absence of chandelier-labelled guide nuclei.",
+  "finding": "No Wwox guides in 051. Under exchangeable assignment within animal, batch and depth, the expected count is 1.69 with 17.8% chance of zero.",
+  "limits": "No direct comparison of Wwox effects between the two subclasses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.23",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}
