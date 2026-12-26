@@ -1,0 +1,29 @@
+{
+  "id": "idh1-support",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 13,
+  "topics": [
+    "IDH1",
+    "NADPH",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:idh1-local",
+    "finding:idh1-young",
+    "finding:idh1-human"
+  ],
+  "context": "Same postnatal mosaic. Support from 40 mice across eight litters.",
+  "endpoint": "Sensitivity to guide depth and mouse omission.",
+  "finding": "Idh1 1.277 and 1.381 became 0.921 and 1.153 after adding guide UMI bins. A mouse omission reached 0.987 against non-targeting controls.",
+  "limits": "Matching changes support. Guide capture can reflect perturbation strength.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

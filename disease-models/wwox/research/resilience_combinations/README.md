@@ -42,3 +42,9 @@ This focused update adds four comparisons and revisits seven. The first two grou
 Use an ordered suffix such as `.02.json` for a second same-day review. Record one role in `component_types` per component in matching order. Keep the underlying names stable. Use Carried forward for entries outside the current question. Each update should explain evidence changes independently of numerical movement. The discovery prompts in Mechanism-Driven Complementarity ask what still fails after the best single or pair, and what would justify removing a partner.
 
 Parentheses describe research roles or an existing use elsewhere. They are not a jurisdiction-specific product catalogue. Examples include [omaveloxolone](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-treatment-friedreichs-ataxia), [idebenone](https://www.ema.europa.eu/en/medicines/human/EPAR/raxone), [probenecid](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65b4888c-d49a-433f-9bfd-17880ae40069), [acetylcysteine](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5558a5f5-e821-473b-7d8a-5d33d09f0586), [NACA](https://www.nacuity.com/our-science/) and [vatiquinone](https://www.curefa.org/drug-development/vatiquinone-ptc-743/). A supplement label does not imply safety. An experimental probe may only be useful as an assay control.
+
+## 26 December · Review 3
+
+[Isocitrate supply and compartment-specific NADPH](../axonal_reserve_20261225/idh1.md) · [Assessment](2026-12-26.03.json)
+
+A conditional trimethyl isocitrate plus NAC comparison joins the experimental probes at 21. The last triple moves to 28 through group size alone. No evidence warrants a change in the leading priorities. The mosaic signal does not establish a general IDH1 increase.

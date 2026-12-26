@@ -1,0 +1,31 @@
+{
+  "id": "idh1-local",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 11,
+  "topics": [
+    "WWOX",
+    "IDH1",
+    "ME1",
+    "PGD",
+    "NADPH"
+  ],
+  "related": [
+    "finding:pgd-alternative",
+    "finding:idh1-support",
+    "finding:idh1-rarity"
+  ],
+  "context": "Postnatal hippocampal glutamatergic nuclei in a mouse mosaic, two shared control references.",
+  "endpoint": "Idh1 and Pgd co-detection.",
+  "finding": "17 of 101 supported Wwox-guide nuclei had Idh1, only five also had Pgd.",
+  "limits": "Sparse nuclear detection. Cannot assign within-cell compensation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "idh1-matrix",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 25,
+  "topics": [
+    "IDH2",
+    "NNT",
+    "NADK2",
+    "NADPH"
+  ],
+  "related": [
+    "finding:idh1-local",
+    "finding:idh1-reverse"
+  ],
+  "context": "Same mouse mosaic and matched references.",
+  "endpoint": "Mitochondrial NADP pool and reduction candidates.",
+  "finding": "Nnt 1.331 and 1.344 with 7 of 8 litters higher against each reference. Idh2 higher and Nadk2 lower.",
+  "limits": "RNA only. Intact protein, direction, strain background and redox cost unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

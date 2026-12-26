@@ -1,0 +1,3 @@
+region	target	n	weight	litters	Idh1_umi	Pgd_umi	Idh1_NT	Pgd_NT	Idh1_safe	Pgd_safe	relative_NT	relative_safe	Wwox_NT	Wwox_safe
+hip	Wwox	117	100	8	22	41	1.276803	0.818129	1.381191	0.849493	1.560637	1.625901	0.794485	0.72722
+other	Wwox	1268	1049	8	157	596	1.072133	0.977214	1.07444	0.995289	1.097133	1.079526	0.92926	0.922525

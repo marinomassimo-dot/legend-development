@@ -1,0 +1,29 @@
+{
+  "id": "idh1-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 19,
+  "topics": [
+    "IDH1",
+    "PGD",
+    "ME1",
+    "Cerebral organoids"
+  ],
+  "related": [
+    "finding:idh1-local",
+    "finding:pgd-transfer"
+  ],
+  "context": "Human organoids in one genetic background, four KO and two WT bulk libraries.",
+  "endpoint": "Human IDH1 and ME1.",
+  "finding": "IDH1 0.962 but 1.384 relative to synaptic markers. ME1 1.357.",
+  "limits": "Composition, normalization and cell state remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

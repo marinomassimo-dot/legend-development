@@ -1,0 +1,4 @@
+metric	all_eligible	nondominated_all	balance_NT	balance_safe	others_ge_both	also_same_sign
+cell	841	63	1.519082	1.698001	21	9
+count	841	75	1.472594	1.621828	21	8
+detection	841	62	1.20658	1.333494	78	22

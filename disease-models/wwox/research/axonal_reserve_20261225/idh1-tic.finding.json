@@ -1,0 +1,29 @@
+{
+  "id": "idh1-tic",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 33,
+  "topics": [
+    "Trimethyl isocitrate",
+    "IDH1",
+    "IDH2",
+    "NADPH"
+  ],
+  "related": [
+    "finding:idh1-gate",
+    "finding:idh1-comparison"
+  ],
+  "context": "DJ-1-null dopaminergic cell line under peroxide stress. Figures 4 and 5.",
+  "endpoint": "NADPH/NADP⁺ and viability.",
+  "finding": "Trimethyl isocitrate pretreatment improved both. Combined IDH1 and IDH2 knockdown removed the viability gain.",
+  "limits": "Does not assign an isoform. No WWOX intervention or firing endpoint.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "pmid-28827794"
+  ],
+  "show_limits": true,
+  "pmid": "28827794"
+}

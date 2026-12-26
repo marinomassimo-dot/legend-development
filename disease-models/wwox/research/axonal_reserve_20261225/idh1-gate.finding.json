@@ -1,0 +1,30 @@
+{
+  "id": "idh1-gate",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 23,
+  "topics": [
+    "ACO1",
+    "IRP1",
+    "IDH1",
+    "Isocitrate",
+    "NADPH"
+  ],
+  "related": [
+    "finding:idh1-local",
+    "finding:idh1-tic"
+  ],
+  "context": "Hippocampal Wwox-guide glutamatergic nuclei.",
+  "endpoint": "Could cytosolic substrate supply constrain usable IDH1?",
+  "finding": "Aco1 was 0.835 and 0.824 with both directions preserved on individual litter and mouse omissions. Test actual isocitrate delivery.",
+  "limits": "Aconitase activity and iron binding cannot be read from RNA. Human bulk disagrees.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

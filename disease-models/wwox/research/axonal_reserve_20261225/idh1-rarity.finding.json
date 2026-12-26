@@ -1,0 +1,29 @@
+{
+  "id": "idh1-rarity",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 15,
+  "topics": [
+    "IDH1",
+    "PGD",
+    "ME1",
+    "NADPH"
+  ],
+  "related": [
+    "finding:idh1-local",
+    "finding:pgd-regional"
+  ],
+  "context": "841 perturbations with comparable coverage in the same source.",
+  "endpoint": "Idh1 relative to geometric mean of Pgd and Me1.",
+  "finding": "21 of 840 others reached both Wwox contrasts. Nine shared all six component directions. With detection alone 78 reached both contrasts.",
+  "limits": "Descriptive and post hoc. Two control arms are reused across perturbations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

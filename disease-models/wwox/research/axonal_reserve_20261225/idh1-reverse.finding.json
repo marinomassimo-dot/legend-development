@@ -1,0 +1,29 @@
+{
+  "id": "idh1-reverse",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 29,
+  "topics": [
+    "IDH1",
+    "IDH2",
+    "NADPH",
+    "Reductive carboxylation"
+  ],
+  "related": [
+    "finding:idh1-matrix",
+    "finding:idh1-flux"
+  ],
+  "context": "Detached tumour spheroids, abstract.",
+  "endpoint": "Direction of carbon and reducing power transfer.",
+  "finding": "Cytosolic reductive metabolism supported mitochondrial redox defence through IDH2.",
+  "limits": "A possible opposite direction. No inference of neuronal flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "pmid-27049945"
+  ],
+  "show_limits": true,
+  "pmid": "27049945"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "idh1-comparison",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 35,
+  "topics": [
+    "Trimethyl isocitrate",
+    "NAC",
+    "Glutathione",
+    "NADPH"
+  ],
+  "related": [
+    "finding:idh1-tic",
+    "finding:idh1-reverse",
+    "finding:pgd-rival"
+  ],
+  "context": "Experimental comparison contingent on impaired recycling after cysteine response.",
+  "endpoint": "Is IDH-dependent reducing power complementary to a precursor?",
+  "finding": "Test the pair against both singles with compartment-resolved redox and repeated inhibitory output.",
+  "limits": "The cited study tested the ester, not the pair. No evidence of human neuronal delivery or benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "pmid-28827794"
+  ],
+  "show_limits": true,
+  "pmid": "28827794"
+}

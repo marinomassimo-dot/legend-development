@@ -1,0 +1,29 @@
+{
+  "id": "idh1-young",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "idh1.md",
+  "source_blob": "910208a38b713956192b3c88976d6d4ba30a510c",
+  "line": 17,
+  "topics": [
+    "IDH1",
+    "PGD",
+    "ME1",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:idh1-local",
+    "finding:idh1-human"
+  ],
+  "context": "P17 mouse hippocampus, excitatory-enriched nuclei.",
+  "endpoint": "Transfer across three cell selections.",
+  "finding": "Idh1 0.977, 0.613 and 0.978. Pgd and Me1 stayed below one.",
+  "limits": "One pooled matrix per genotype. Different ages and models.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.03",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}
