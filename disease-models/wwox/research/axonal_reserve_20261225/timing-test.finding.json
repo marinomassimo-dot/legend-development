@@ -1,0 +1,32 @@
+{
+  "id": "timing-test",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "timing.md",
+  "source_blob": "94b5677ac2c5b0368e4781e7e70e088e05a3da3e",
+  "line": 37,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "GCLM",
+    "Glutamate clearance"
+  ],
+  "related": [
+    "finding:timing-recovery",
+    "finding:timing-entry",
+    "finding:timing-culture",
+    "finding:astrostate-prediction",
+    "finding:gclreserve-test"
+  ],
+  "context": "Experimental comparison for WOREE.",
+  "endpoint": "Exposure-matched timing and inhibition.",
+  "finding": "Separate interference in medium from altered induction and added functional recovery.",
+  "limits": "No order proven superior. Keep both singles at matched endpoints.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.09",
+  "evidence_sets": [
+    "pmid-20541518"
+  ],
+  "show_limits": true,
+  "pmid": "20541518"
+}

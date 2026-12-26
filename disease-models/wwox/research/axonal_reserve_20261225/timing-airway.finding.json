@@ -1,0 +1,28 @@
+{
+  "id": "timing-airway",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "timing.md",
+  "source_blob": "94b5677ac2c5b0368e4781e7e70e088e05a3da3e",
+  "line": 29,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "NRF2"
+  ],
+  "related": [
+    "finding:timing-entry",
+    "finding:timing-neuron"
+  ],
+  "context": "Bronchial epithelial cells, abstract.",
+  "endpoint": "NRF2 and HO-1 induction.",
+  "finding": "NAC pretreatment suppressed SFN-dependent induction.",
+  "limits": "Non-neural cells. No attribution between uptake and signalling.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.09",
+  "evidence_sets": [
+    "pmid-22065904"
+  ],
+  "show_limits": true,
+  "pmid": "22065904"
+}

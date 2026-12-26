@@ -1,0 +1,29 @@
+{
+  "id": "timing-schedule",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "timing.md",
+  "source_blob": "94b5677ac2c5b0368e4781e7e70e088e05a3da3e",
+  "line": 9,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:lipid-gsh",
+    "finding:timing-scale",
+    "finding:timing-long"
+  ],
+  "context": "Replacement study, Fig. 2A and Methods.",
+  "endpoint": "Schedule and sampling.",
+  "finding": "A week with staggered NAC and SFN then a week of SFN, compared with one week of NAC or two of SFN.",
+  "limits": "Sampling described at treatment end. Alignment uncertain for NAC alone. Supplementary Fig. 1A not recovered.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.09",
+  "evidence_sets": [
+    "pmid31145451-rat-acquired-epilepsy"
+  ],
+  "show_limits": true,
+  "pmid": "31145451"
+}

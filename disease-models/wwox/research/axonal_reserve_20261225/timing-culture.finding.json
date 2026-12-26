@@ -1,0 +1,29 @@
+{
+  "id": "timing-culture",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "timing.md",
+  "source_blob": "94b5677ac2c5b0368e4781e7e70e088e05a3da3e",
+  "line": 21,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Mitochondrial membrane potential"
+  ],
+  "related": [
+    "finding:timing-scale",
+    "finding:timing-neuron",
+    "finding:timing-test"
+  ],
+  "context": "Cortical cultures, replacement Fig. 2B.",
+  "endpoint": "SFN before acute NAC under low magnesium.",
+  "finding": "Greater hyperpolarization at 25 and 30 minutes. No antiseizure effect reported in vitro.",
+  "limits": "Antiseizure data not shown. Further from unchallenged signal. No ATP or order comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.09",
+  "evidence_sets": [
+    "pmid31145451-rat-acquired-epilepsy"
+  ],
+  "show_limits": true,
+  "pmid": "31145451"
+}

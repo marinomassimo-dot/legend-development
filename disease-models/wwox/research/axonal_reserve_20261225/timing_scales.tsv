@@ -1,0 +1,4 @@
+readout	sham	vehicle	NAC	SFN	staged	fraction_to_sham	gap_to_best_single	raw_additive	independent_gap_closure	gain_over_raw	gain_over_gap
+GSH	28	8.2	21.5	18.1	27.4	0.969697	5.9	31.4	24.75	-4.0	2.65
+GSSG	0.08	0.28	0.19	0.23	0.15	0.65	0.04	0.14	0.1625	-0.01	0.0125
+GSSG_per_GSH	0.0025	0.035	0.009	0.013	0.0057	0.901538	0.0033	-0.013	0.0046	-0.0187	-0.0011

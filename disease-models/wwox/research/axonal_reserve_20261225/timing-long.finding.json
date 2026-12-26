@@ -1,0 +1,28 @@
+{
+  "id": "timing-long",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "timing.md",
+  "source_blob": "94b5677ac2c5b0368e4781e7e70e088e05a3da3e",
+  "line": 23,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Spontaneous seizures"
+  ],
+  "related": [
+    "finding:timing-schedule",
+    "finding:timing-test"
+  ],
+  "context": "Acquired rat epilepsy, Fig. 3B–E.",
+  "endpoint": "Joint schedule versus vehicle.",
+  "finding": "All challenged animals eventually seized. No detected difference in frequency at two months. About 70% fewer seizures at five months.",
+  "limits": "Nine per arm. No single arms for this endpoint and no developmental WWOX comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.09",
+  "evidence_sets": [
+    "pmid31145451-rat-acquired-epilepsy"
+  ],
+  "show_limits": true,
+  "pmid": "31145451"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "timing-scale",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "timing.md",
+  "source_blob": "94b5677ac2c5b0368e4781e7e70e088e05a3da3e",
+  "line": 11,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:timing-schedule",
+    "finding:timing-culture",
+    "finding:gclreserve-test"
+  ],
+  "context": "Replacement Fig. 2A, five rats per group.",
+  "endpoint": "Visual read-off and two illustrative baselines.",
+  "finding": "GSH near 27.4 under the joint schedule versus roughly 21.5 and 18.1 alone. Illustrative expectations 31.4 and 24.75.",
+  "limits": "Approximate graph readings. Timing and scale preclude a synergy claim.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.09",
+  "evidence_sets": [
+    "pmid31145451-rat-acquired-epilepsy"
+  ],
+  "show_limits": true,
+  "pmid": "31145451"
+}

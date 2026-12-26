@@ -78,3 +78,9 @@ Pyruvate plus NAC strengthens as a discriminating comparison. NAC plus ceftriaxo
 [GCL assembly and ATP sensitivity](../axonal_reserve_20261225/gclreserve.md) · [Assessment](2026-12-26.08.json)
 
 The hippocampal RNA pattern survives transcript checks. The cortical and neuronal comparisons do not support generalization. NAC plus sulforaphane strengthens as a mechanistic comparison.
+
+## 26 December · Review 9
+
+[NAC and sulforaphane exposure order](../axonal_reserve_20261225/timing.md) · [Assessment](2026-12-26.09.json)
+
+Weaken the concurrent interpretation while retaining the staged comparison. Keep the two singles time-matched and compare functional outcomes independently of glutathione pools.

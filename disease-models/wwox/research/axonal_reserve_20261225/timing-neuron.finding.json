@@ -1,0 +1,28 @@
+{
+  "id": "timing-neuron",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "timing.md",
+  "source_blob": "94b5677ac2c5b0368e4781e7e70e088e05a3da3e",
+  "line": 29,
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "ERK"
+  ],
+  "related": [
+    "finding:timing-entry",
+    "finding:timing-culture"
+  ],
+  "context": "Neuronal cells, abstract.",
+  "endpoint": "ERK and LC3-II.",
+  "finding": "NAC pretreatment blocked these SFN-associated signals.",
+  "limits": "NRF2-independent endpoint. Delivery and redox effects unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.09",
+  "evidence_sets": [
+    "pmid-24952354"
+  ],
+  "show_limits": true,
+  "pmid": "24952354"
+}
