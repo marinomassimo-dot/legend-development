@@ -1,0 +1,28 @@
+{
+  "id": "nrfwindow-mixture",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nrfwindow.md",
+  "source_blob": "5858cf555929ceb80924b273c5a0cf9848b3d856",
+  "line": 31,
+  "topics": [
+    "NFE2L2",
+    "PGD",
+    "Cerebral organoids"
+  ],
+  "related": [
+    "finding:nrfwindow-age",
+    "finding:nrfwindow-human"
+  ],
+  "context": "Same four H9 libraries with exclusions.",
+  "endpoint": "Remaining depth and identity support.",
+  "finding": "After excluding likely glia or precursors, NFE2L2 remained lower early. Strict VGLUT PGD approached parity.",
+  "limits": "Strict support only 7 and 16 per library. Exclusions can select different states.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.06",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "36202854"
+}

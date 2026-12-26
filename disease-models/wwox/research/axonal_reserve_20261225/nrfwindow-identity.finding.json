@@ -1,0 +1,30 @@
+{
+  "id": "nrfwindow-identity",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "nrfwindow.md",
+  "source_blob": "5858cf555929ceb80924b273c5a0cf9848b3d856",
+  "line": 9,
+  "topics": [
+    "NRF2",
+    "NFE2L2",
+    "SLC7A11",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:sfn-glia",
+    "finding:nrfwindow-time",
+    "finding:nrfwindow-spheroid"
+  ],
+  "context": "Cortical cultures, Fig. 1e–i.",
+  "endpoint": "Inducibility in neurons vs glia.",
+  "finding": "Robust responses in mixtures with 10% astrocytes despite no corresponding induction of the tested targets in neurons.",
+  "limits": "Agonist and genetic controls differ from WWOX and from sulforaphane.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.06",
+  "evidence_sets": [
+    "pmid-25967870"
+  ],
+  "show_limits": true,
+  "pmid": "25967870"
+}

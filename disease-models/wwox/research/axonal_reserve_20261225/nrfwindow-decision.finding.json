@@ -1,0 +1,31 @@
+{
+  "id": "nrfwindow-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "nrfwindow.md",
+  "source_blob": "5858cf555929ceb80924b273c5a0cf9848b3d856",
+  "line": 41,
+  "topics": [
+    "Sulforaphane",
+    "Synaptic maturation",
+    "NRF2",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:nrfwindow-time",
+    "finding:nrfwindow-energy",
+    "finding:nrfwindow-mouse",
+    "finding:sfn-pair"
+  ],
+  "context": "WOREE transfer question.",
+  "endpoint": "Maturation and next response.",
+  "finding": "Test whether brief glial conditioning preserves neuronal recovery without delaying maturation.",
+  "limits": "Reduced activity or a biochemical gain alone fails the functional test.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.06",
+  "evidence_sets": [
+    "pmid-25967870"
+  ],
+  "show_limits": true,
+  "pmid": "25967870"
+}

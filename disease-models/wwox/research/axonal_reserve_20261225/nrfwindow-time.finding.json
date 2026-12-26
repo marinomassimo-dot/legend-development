@@ -1,0 +1,28 @@
+{
+  "id": "nrfwindow-time",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "nrfwindow.md",
+  "source_blob": "5858cf555929ceb80924b273c5a0cf9848b3d856",
+  "line": 11,
+  "topics": [
+    "NRF2",
+    "Synaptic maturation",
+    "AMPA receptors"
+  ],
+  "related": [
+    "finding:nrfwindow-identity",
+    "finding:nrfwindow-decision"
+  ],
+  "context": "Forced neuronal expression, Fig. 4 and supplementary comparison in Results.",
+  "endpoint": "Developmental window.",
+  "finding": "Early expression approximately halved the AMPAR/NMDAR ratio. No detected AMPAR current change with late-only expression.",
+  "limits": "Forced expression during maturation cannot establish a drug effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.06",
+  "evidence_sets": [
+    "pmid-25967870"
+  ],
+  "show_limits": true,
+  "pmid": "25967870"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "nrfwindow-repair",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "nrfwindow.md",
+  "source_blob": "5858cf555929ceb80924b273c5a0cf9848b3d856",
+  "line": 15,
+  "topics": [
+    "NRF2",
+    "Astrocytes",
+    "Cholesterol",
+    "Remyelination"
+  ],
+  "related": [
+    "finding:nrfwindow-time",
+    "finding:nrfwindow-decision"
+  ],
+  "context": "Adult mouse demyelination, sustained astrocytic Nrf2, Fig. 3.",
+  "endpoint": "Oligodendrocyte loss and repair.",
+  "finding": "Impaired repair in lesions. The oligodendrocyte deficit was not detected without lesions.",
+  "limits": "No inference of impaired developmental myelination after brief exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.06",
+  "evidence_sets": [
+    "pmid-37291151"
+  ],
+  "show_limits": true,
+  "pmid": "37291151"
+}

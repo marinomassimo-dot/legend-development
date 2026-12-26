@@ -1,0 +1,29 @@
+{
+  "id": "nrfwindow-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nrfwindow.md",
+  "source_blob": "5858cf555929ceb80924b273c5a0cf9848b3d856",
+  "line": 35,
+  "topics": [
+    "SLC7A11",
+    "NFE2L2",
+    "Cerebral organoids",
+    "WWOX"
+  ],
+  "related": [
+    "finding:nrfwindow-mouse",
+    "finding:nrfwindow-mixture"
+  ],
+  "context": "WWOX organoid bulk, four KO and two WT.",
+  "endpoint": "Sensitivity to neuronal markers.",
+  "finding": "NFE2L2 0.753 becomes 1.082 and SLC7A11 0.632 becomes 0.909.",
+  "limits": "Reference change cannot provide cell type identification.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.06",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

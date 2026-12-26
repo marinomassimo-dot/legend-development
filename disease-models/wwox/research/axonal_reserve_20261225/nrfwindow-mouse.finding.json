@@ -1,0 +1,31 @@
+{
+  "id": "nrfwindow-mouse",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nrfwindow.md",
+  "source_blob": "5858cf555929ceb80924b273c5a0cf9848b3d856",
+  "line": 37,
+  "topics": [
+    "SLC7A11",
+    "NFE2L2",
+    "PGD",
+    "Astrocytes",
+    "WWOX"
+  ],
+  "related": [
+    "finding:nrfwindow-human",
+    "finding:nrfwindow-identity",
+    "finding:sfn-state"
+  ],
+  "context": "Neuronal Wwox deletion, P17 hippocampal nuclei.",
+  "endpoint": "Astrocyte marker pattern and depth matching.",
+  "finding": "Nfe2l2 0.482 and Slc7a11 0.391. Pgd above unity on only 8 and 12 supported UMIs.",
+  "limits": "One pool per group, no proof of a glial primary defect or of flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.06",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

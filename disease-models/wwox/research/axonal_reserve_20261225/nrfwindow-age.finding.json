@@ -1,0 +1,29 @@
+{
+  "id": "nrfwindow-age",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nrfwindow.md",
+  "source_blob": "5858cf555929ceb80924b273c5a0cf9848b3d856",
+  "line": 29,
+  "topics": [
+    "NRF2",
+    "PGD",
+    "NFE2L2",
+    "Cerebral organoids"
+  ],
+  "related": [
+    "finding:nrfwindow-spheroid",
+    "finding:nrfwindow-mixture"
+  ],
+  "context": "Four H9 libraries, GAD and VGLUT gates.",
+  "endpoint": "Month one relative to month five.",
+  "finding": "NFE2L2 0.218 and 0.381. PGD 1.773 and 1.849.",
+  "limits": "Unperturbed reference. Age and technical effects may coincide.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.06",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "36202854"
+}

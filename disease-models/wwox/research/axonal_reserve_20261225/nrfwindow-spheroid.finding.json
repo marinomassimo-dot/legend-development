@@ -1,0 +1,30 @@
+{
+  "id": "nrfwindow-spheroid",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nrfwindow.md",
+  "source_blob": "5858cf555929ceb80924b273c5a0cf9848b3d856",
+  "line": 19,
+  "topics": [
+    "NFE2L2",
+    "SLC7A11",
+    "PGD",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:nrfwindow-identity",
+    "finding:nrfwindow-age",
+    "finding:sfn-pgd"
+  ],
+  "context": "Unperturbed human cortical spheroids in three age windows.",
+  "endpoint": "HepaCAM relative to Thy1 fraction.",
+  "finding": "NFE2L2 3.69–6.89 and SLC7A11 19.14–47.75 compared with PGD 0.676–1.014.",
+  "limits": "One background, near ages, incomplete separation. Basal RNA only.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.06",
+  "evidence_sets": [
+    "gse99951-ipsc-cortical-spheroids"
+  ],
+  "show_limits": true,
+  "pmid": "28817799"
+}

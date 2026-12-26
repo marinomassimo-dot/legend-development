@@ -60,3 +60,9 @@ The glial rationale for pyruvate plus sulforaphane strengthens at 12. No direct 
 [Vitamin C, vitamin E and preserved activity](../axonal_reserve_20261225/vitamin-ce.md) · [Assessment](2026-12-26.05.json)
 
 The pair stays at 6. A culture comparison supports the membrane branch, but retaining the paired response ratio can conceal loss of both absolute responses. The earlier riboflavin plus ascorbate comparison remains on hold.
+
+## 26 December · Review 6
+
+[Which cell responds, and at which developmental stage?](../axonal_reserve_20261225/nrfwindow.md) · [Assessment](2026-12-26.06.json)
+
+Keep maturation, acute energy and later output separate. The glial comparison now includes two unperturbed human references and a P17 mouse lead.
