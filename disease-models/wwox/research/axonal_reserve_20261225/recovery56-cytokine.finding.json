@@ -1,0 +1,28 @@
+{
+  "id": "recovery56-cytokine",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery56.md",
+  "topics": [
+    "Ascorbic acid",
+    "Vitamin E",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:recovery56-diet",
+    "finding:recovery55-dual"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "A second stress setting leaves the active component open",
+  "finding": "In a related study with IL-1β challenge, combined antioxidant pretreatment shifted the LTP measure from 107.5% to 125.8%, six per group. Hippocampal vitamin C rose without a comparable detected rise in E.",
+  "limits": "Shared laboratory, different stress. No component increment or direct evidence of preserved membrane phospholipids.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "pmid-10995825"
+  ],
+  "show_limits": true,
+  "pmid": "10995825",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 37
+}

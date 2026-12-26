@@ -1,0 +1,28 @@
+{
+  "id": "recovery56-overlap",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery56.md",
+  "topics": [
+    "NAC",
+    "MMP9",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery56-delivery",
+    "finding:recovery56-redundancy"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "The first compound may already alter the matrix branch",
+  "finding": "Reduced thiols including NAC and glutathione interfered with MMP9 activation and catalytic activity in biochemical experiments.",
+  "limits": "The relevant compartment and concentration at neuronal nets are unknown. This is a redundancy test, not evidence that systemic NAC blocks the protease in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "pmid-17015178"
+  ],
+  "show_limits": true,
+  "pmid": "17015178",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 49
+}

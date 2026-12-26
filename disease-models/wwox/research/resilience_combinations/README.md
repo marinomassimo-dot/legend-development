@@ -364,3 +364,9 @@ From cycle 55, record the joint decision instant as `method.updated_at` in the c
 [When antioxidant recovery and inhibitory output diverge](../axonal_reserve_20261225/recovery55.md) · [Mechanism](2026-12-26.55.json) · [Delivery](delivery/2026-12-26.55.json)
 
 Keep the first four-condition redox comparison conditional. Its ability to separate mechanisms survives a weaker prediction of direct benefit. Add NAC plus ascorbate to the lower-priority group with a single-component exit. Rank movement below that tie is arithmetic. No therapy recommendation follows.
+
+## 2026-12-26T23:41:26Z · Cycle 56
+
+[Is the extracellular matrix a contributor to loss of inhibitory reserve?](../axonal_reserve_20261225/recovery56.md) · [Mechanism](2026-12-26.56.json) · [Delivery](delivery/2026-12-26.56.json)
+
+The immediate priority is a time-resolved comparison of protease activity, extracellular matrix integrity and oxidation. NAC plus SB-3CT enters only as a held mechanistic probe. C plus E gains support for comparison under a measured deficit. A residual need for C after NAC is less certain. No ordinal move is supported.

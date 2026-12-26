@@ -1,0 +1,30 @@
+{
+  "id": "recovery56-bulk",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery56.md",
+  "topics": [
+    "ACAN",
+    "BCAN",
+    "HAPLN1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery56-support",
+    "finding:recovery56-trace"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "The bulk matrix ratio separates from the PV signal",
+  "finding": "In P17 Syn1 loss versus control the geometric ACAN/BCAN contrast was 6.046 in hippocampus (3 vs 2 libraries, single omission 4.179–8.748) and 2.306 in cortex (3 vs 4, 1.892–2.900). ACAN alone was 1.756 and 1.455 while BCAN was 0.290 and 0.631.",
+  "limits": "A large part of the hippocampal ratio comes from lower BCAN. Regions from one study family and a distinct mosaic perturbation are not independent replications of a cellular phenotype.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 29
+}

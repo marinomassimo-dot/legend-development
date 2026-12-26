@@ -1,0 +1,28 @@
+{
+  "id": "recovery56-redundancy",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery56.md",
+  "topics": [
+    "NAC",
+    "Ascorbic acid",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery55-dual",
+    "finding:recovery55-joint"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "NAC alone can move both pools",
+  "finding": "In a rat methanol challenge NAC raised brain ascorbate by about 20% and GSH by about 17% relative to the stressed group.",
+  "limits": "The measurements do not identify neurons or establish the mechanism of ascorbate preservation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "pmid-11162875"
+  ],
+  "show_limits": true,
+  "pmid": "11162875",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 43
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery56-supply",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery56.md",
+  "topics": [
+    "GABA",
+    "Glutamine",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery56-spikes",
+    "finding:recovery55-drive"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "More successes can hide smaller packets",
+  "finding": "During repeated activity with neuronal system A transport inhibited, minimal evoked event potency fell to 55% while success counts increased by 30%. The response to photoreleased GABA was 105% of baseline.",
+  "limits": "Small CA1 series, four cells per readout. Glutamine rescued impaired glial synthesis but did not bypass failed neuronal uptake.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "pmid-16914680"
+  ],
+  "show_limits": true,
+  "pmid": "16914680",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 15
+}

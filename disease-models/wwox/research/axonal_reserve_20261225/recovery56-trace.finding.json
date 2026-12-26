@@ -1,0 +1,30 @@
+{
+  "id": "recovery56-trace",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery56.md",
+  "topics": [
+    "MMP9",
+    "ADAMTSL3",
+    "HAPLN1",
+    "GCLM",
+    "GCLC"
+  ],
+  "related": [
+    "finding:recovery56-support",
+    "finding:recovery56-matrix"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "Activity cannot be read from sparse protease counts",
+  "finding": "The original Wwox-guide PV sample contained zero Adamtsl3 and four Mmp9 UMIs on support. Mmp9 was 0.950 with litter omission range 0.391–1.187. Hapln1 was 0.882 with range 0.808–0.932. With Gclm or Gclc guides, the respective targets were 0.560 and 0.743 while Acan was 1.026 and 1.009.",
+  "limits": "Low detection leaves protease state unidentified. Transcript reduction in these samples does not reproduce the extent of conditional deletion or measure extracellular protein.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 27
+}

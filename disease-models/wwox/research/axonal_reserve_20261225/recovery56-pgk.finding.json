@@ -1,0 +1,30 @@
+{
+  "id": "recovery56-pgk",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery56.md",
+  "topics": [
+    "PGK1",
+    "GCLM",
+    "GPX1",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery56-supply",
+    "finding:recovery55-within"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "A glycolytic perturbation gives a different expression pattern",
+  "finding": "In matched PV nuclei with Pgk1 guides, ratios versus the average of both controls were 0.385 for Pgk1, 0.769 for Gclm, 1.158 for Gpx1, 1.273 for Gphn and 1.065 for Gabra1. The lower Gpx1 direction seen with Wwox guides was absent.",
+  "limits": "The perturbations have separate matching support and share controls. Nuclear abundance cannot establish glycolytic flux, synaptic conductance or direction of causality.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 17
+}

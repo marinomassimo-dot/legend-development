@@ -1,0 +1,29 @@
+{
+  "id": "recovery56-organoid",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery56.md",
+  "topics": [
+    "ACAN",
+    "BCAN",
+    "PVALB",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery56-bulk",
+    "finding:recovery56-support"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "The tissue contrast fails a human transfer check",
+  "finding": "In one human organoid line, four KO versus two control libraries, the corresponding ACAN/BCAN contrast was 0.783 with single omission range 0.552–1.110. ACAN and BCAN were 1.129 and 1.442.",
+  "limits": "Mean abundance of ACAN and PVALB was below 0.5 CPM in each arm. The comparison cannot exclude an effect in a more mature preparation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 31
+}

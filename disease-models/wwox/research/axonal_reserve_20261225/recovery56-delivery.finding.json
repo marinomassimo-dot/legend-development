@@ -1,0 +1,28 @@
+{
+  "id": "recovery56-delivery",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery56.md",
+  "topics": [
+    "SB-3CT",
+    "MMP9",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery56-matrix",
+    "finding:recovery56-trace"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "Brain distribution of a gelatinase probe in mice",
+  "finding": "After intraperitoneal dosing in mice the reported total brain to plasma AUC ratio for SB-3CT was 122/179 or about 0.68.",
+  "limits": "Total tissue exposure does not measure free drug at PV nets. The probe also affects MMP2. Human CNS exposure, paired delivery and developmental safety remain unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "pmid-23077716"
+  ],
+  "show_limits": true,
+  "pmid": "23077716",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 47
+}

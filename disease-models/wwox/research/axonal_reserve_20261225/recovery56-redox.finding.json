@@ -1,0 +1,29 @@
+{
+  "id": "recovery56-redox",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery56.md",
+  "topics": [
+    "GCLC",
+    "PVALB",
+    "Perineuronal nets",
+    "OTX2"
+  ],
+  "related": [
+    "finding:recovery55-timing",
+    "finding:recovery56-pgk"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "Redox disruption can precede a net defect",
+  "finding": "Severe disruption of glutathione synthesis in mouse fast-spiking interneurons reduced WFA net and Otx2 measures and extended juvenile-like ocular dominance plasticity.",
+  "limits": "A cell-specific genetic lesion differs from a modest RNA contrast. More plasticity on this endpoint need not imply better circuit stability.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "pmid-25758057"
+  ],
+  "show_limits": true,
+  "pmid": "25758057",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 21
+}

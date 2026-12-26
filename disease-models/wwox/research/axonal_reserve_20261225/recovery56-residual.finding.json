@@ -1,0 +1,28 @@
+{
+  "id": "recovery56-residual",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery56.md",
+  "topics": [
+    "NAC",
+    "Glutathione",
+    "Ascorbic acid"
+  ],
+  "related": [
+    "finding:recovery56-redundancy",
+    "finding:recovery55-opposite"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "Lower oxidation does not guarantee refilling either pool",
+  "finding": "In immature rats with meningitis NAC suppressed the lipid oxidation marker yet failed to prevent loss of cortical ascorbate and glutathione.",
+  "limits": "The two animal contexts are different. This result leaves a residual limitation possible and provides no test of adding ascorbate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "pmid-11557313"
+  ],
+  "show_limits": true,
+  "pmid": "11557313",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 45
+}

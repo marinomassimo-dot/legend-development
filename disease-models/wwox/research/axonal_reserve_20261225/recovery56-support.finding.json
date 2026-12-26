@@ -1,0 +1,29 @@
+{
+  "id": "recovery56-support",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery56.md",
+  "topics": [
+    "WWOX",
+    "ACAN",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery56-matrix",
+    "finding:recovery55-sensitivity"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "Selection changes the contrast before any background exclusion",
+  "finding": "Wwox-guide PV Acan was 0.975 on original support, 0.794 when only the stratum weights changed, then 0.689 after excluding nuclei carrying any of eight background markers. Effective common weight fell from 98 to 23. Wwox itself shifted from 0.763 to 0.970 to 0.963.",
+  "limits": "The restrictive screen nearly removes the target transcript contrast. It cannot certify a cleaner estimate of the Wwox effect. Gpx1 moved from 0.530 to 0.681 to 0.525.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 25
+}

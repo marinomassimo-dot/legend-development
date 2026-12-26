@@ -1,0 +1,30 @@
+{
+  "id": "recovery56-matrix",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery56.md",
+  "topics": [
+    "ADAMTSL3",
+    "MMP9",
+    "ACAN",
+    "PVALB",
+    "Perineuronal nets"
+  ],
+  "related": [
+    "finding:recovery56-redox",
+    "finding:recovery55-regional"
+  ],
+  "context": "Research review 56. Can we tell whether redox loss precedes matrix injury, whether the order is reversed, or whether the apparent link is produced by input selection?",
+  "endpoint": "A reverse sequence also fits an independent developmental model",
+  "finding": "After Adamtsl3 loss, active MMP9 increased at P17. Oxidative damage was not detectably increased at P30 and was higher at P90. A separate P17–20 SB-3CT arm improved P21 WFA, aggrecan and Otx2 measures.",
+  "limits": "Different ages, arms and endpoints. The PV-specific perturbation also altered inhibitory currents, but the early structural intervention did not demonstrate subsequent functional recovery in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.56",
+  "evidence_sets": [
+    "pmid-42277231"
+  ],
+  "show_limits": true,
+  "pmid": "42277231",
+  "source_blob": "0e17074beaa510d2ecd81888f362c47a86f177ee",
+  "line": 23
+}
