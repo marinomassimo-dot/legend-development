@@ -1,0 +1,31 @@
+{
+  "id": "debt-switch",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 43,
+  "topics": [
+    "SARM1",
+    "NADP+",
+    "NMN",
+    "NADK2"
+  ],
+  "related": [
+    "finding:debt-axon",
+    "finding:debt-serial",
+    "finding:debt-kinase",
+    "finding:converge-budget"
+  ],
+  "context": "Human enzyme Table 1, Fig. 3 and Equation 3.",
+  "endpoint": "Recalculated NADP cleavage rate at 100 versus 50 micromolar oxidized NADP.",
+  "finding": "Rate increases around 11–12% without added NMN but decreases around 21% at fixed 5 micromolar NMN.",
+  "limits": "Single fit at each added NMN. No inference on NAD cleavage, NADPH or matrix access.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "pmid-35198877"
+  ],
+  "show_limits": true,
+  "pmid": "35198877"
+}

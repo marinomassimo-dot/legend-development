@@ -1,0 +1,32 @@
+{
+  "id": "debt-reference",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 31,
+  "topics": [
+    "WWOX",
+    "CD38",
+    "GJA1",
+    "NADK2",
+    "NMNAT2"
+  ],
+  "related": [
+    "finding:debt-org",
+    "finding:debt-neighbour",
+    "finding:debt-cd38",
+    "finding:converge-human"
+  ],
+  "context": "Same GSE156243 organoids.",
+  "endpoint": "Alternate denominators.",
+  "finding": "NADK2 changes from 0.694 to 0.999 against a synaptic reference. CD38 is 2.046 but CD38/GJA1 is 0.434.",
+  "limits": "A moving denominator does not correct cellular composition. Low CD38 coverage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

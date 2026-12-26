@@ -1,0 +1,31 @@
+{
+  "id": "debt-org",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 21,
+  "topics": [
+    "WWOX",
+    "SARM1",
+    "NMNAT2",
+    "PARP1",
+    "NAMPT"
+  ],
+  "related": [
+    "finding:debt-reference",
+    "finding:debt-p17",
+    "finding:debt-mosaic"
+  ],
+  "context": "GSE156243 bulk cerebral organoids, four KO and two WT.",
+  "endpoint": "Geometric ratio folds.",
+  "finding": "SARM1/NMNAT2 1.845 and PARP1/NAMPT 1.719. Both remain above one across single omissions.",
+  "limits": "One background. RNA cannot assign NAD consumption or resolve mixed cell types.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "debt-counter",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 75,
+  "topics": [
+    "Sulforaphane",
+    "NRF2",
+    "NADK2",
+    "GSR",
+    "CD38"
+  ],
+  "related": [
+    "finding:debt-glia",
+    "finding:debt-kinase",
+    "finding:converge-chip",
+    "finding:debt-cd38"
+  ],
+  "context": "GSE237423, same study as the astrocyte RNA.",
+  "endpoint": "Reference-adjusted NRF2 coverage near selected starts.",
+  "finding": "Gsr 9.37 and 5.96 versus Nadk2 1.30 and 1.26. Test recycling before assigning a mitochondrial mediator.",
+  "limits": "No input-corrected causal binding or flux. No WWOX perturbation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

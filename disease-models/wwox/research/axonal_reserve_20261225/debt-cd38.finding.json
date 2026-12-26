@@ -1,0 +1,30 @@
+{
+  "id": "debt-cd38",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 39,
+  "topics": [
+    "CD38",
+    "Astrocytes",
+    "Mitochondria",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:debt-reference",
+    "finding:debt-neighbour",
+    "finding:debt-glia"
+  ],
+  "context": "Mouse focal ischaemia, Fig. 4e–i.",
+  "endpoint": "Delayed CD38 suppression.",
+  "finding": "Reduced neuronal mitochondrial measures and worse neurological outcomes challenge indiscriminate CD38 inhibition.",
+  "limits": "Stroke and development differ. Glial contribution requires direct testing.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "pmid-27466127"
+  ],
+  "show_limits": true,
+  "pmid": "27466127"
+}

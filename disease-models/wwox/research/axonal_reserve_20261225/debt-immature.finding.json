@@ -1,0 +1,29 @@
+{
+  "id": "debt-immature",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 83,
+  "topics": [
+    "Sulforaphane",
+    "Complex I",
+    "Seizures"
+  ],
+  "related": [
+    "finding:debt-kinase",
+    "finding:debt-schedule",
+    "finding:debt-triple"
+  ],
+  "context": "Immature rats after induced status, Fig. 3B and Discussion.",
+  "endpoint": "Cortical complex I and acute seizure behaviour.",
+  "finding": "SFN attenuated the complex I deficit from about 60% to 40–46% without an observed acute anticonvulsant effect.",
+  "limits": "No late inference or NADK2 dependence. External injury model.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "pmid-36598650"
+  ],
+  "show_limits": true,
+  "pmid": "36598650"
+}

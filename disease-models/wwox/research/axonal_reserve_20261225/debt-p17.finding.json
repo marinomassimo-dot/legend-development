@@ -1,0 +1,31 @@
+{
+  "id": "debt-p17",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 33,
+  "topics": [
+    "WWOX",
+    "SARM1",
+    "NMNAT2",
+    "PARP1",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:debt-org",
+    "finding:debt-mosaic",
+    "finding:converge-cell"
+  ],
+  "context": "GSE158684 P17 S-KO hippocampal nuclei.",
+  "endpoint": "Matched transcript ratios.",
+  "finding": "Excitatory Sarm1/Nmnat2 0.872. Parp1/Nampt 1.349 despite Parp1 0.947. Inhibitory increase rests on five Sarm1 molecules.",
+  "limits": "Single pooled matrix per genotype, stricter inhibitory selection leaves one molecule.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

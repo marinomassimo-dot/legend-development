@@ -1,0 +1,29 @@
+{
+  "id": "debt-nac",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 89,
+  "topics": [
+    "Nicotinamide",
+    "NAC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:converge-precursors",
+    "finding:debt-choice",
+    "finding:debt-schedule"
+  ],
+  "context": "Hepatic comparison, abstract.",
+  "endpoint": "Conditions for a separate precursor test.",
+  "finding": "Require new GSH limited by cysteine and poor NAD replacement with usable precursors.",
+  "limits": "Liver evidence does not establish neural benefit. NAM could reduce consumption.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "pmid-9013204"
+  ],
+  "show_limits": true,
+  "pmid": "9013204"
+}

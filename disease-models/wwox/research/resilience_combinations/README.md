@@ -150,3 +150,9 @@ Cumulative assessment for reviews 3–19. Arrows track the stated research ratio
 [Can antioxidant recovery hide a debt in NAD metabolism?](../axonal_reserve_20261225/converge.md) · [Assessment](2026-12-26.20.json)
 
 Separate cofactor replacement from antioxidant recycling. NAM plus NAC enters at joint 13 and NADPH plus NAC stays on hold at entry. Later positions shift with group size. The two leading research comparisons remain tied.
+
+## 26 December · Review 21
+
+[Does antioxidant recovery compete with useful activity?](../axonal_reserve_20261225/debt.md) · [Assessment](2026-12-26.21.json)
+
+Keep the two leading comparisons tied. Prioritise NAM plus pyruvate over NAM plus NAC for delayed energy recovery. Hold NAM plus SFN and the proposed triple until each contribution can be distinguished. Tied group changes can shift later positions.

@@ -1,0 +1,31 @@
+{
+  "id": "debt-order",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 15,
+  "topics": [
+    "PARP1",
+    "NAMPT",
+    "NAD+",
+    "ATP",
+    "HK1"
+  ],
+  "related": [
+    "finding:axon-parpfuel",
+    "finding:debt-lag",
+    "finding:debt-serial"
+  ],
+  "context": "Mouse cortical neurons, Figs. 3–4.",
+  "endpoint": "NAMPT inhibition and separate PARP activation.",
+  "finding": "NAD fell to 38% at five hours without a detected ATP deficit after NAMPT inhibition. Glycolytic impairment preceded detectable NAD loss under PARP activation.",
+  "limits": "Distinct interventions and endpoints. No high-demand equivalence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "pmid-24987120"
+  ],
+  "show_limits": true,
+  "pmid": "24987120"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "debt-mosaic",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 35,
+  "topics": [
+    "WWOX",
+    "SARM1",
+    "NMNAT2",
+    "NADK2",
+    "GJD2"
+  ],
+  "related": [
+    "finding:debt-org",
+    "finding:debt-neighbour",
+    "finding:converge-matrix"
+  ],
+  "context": "Hippocampal Wwox guides versus non-target and safe-target.",
+  "endpoint": "Common support and litter sensitivity.",
+  "finding": "Both Sarm1/Nmnat2 omission ranges cross one. Only seven inhibitory guide nuclei on five-band support. Nadk2/Nadk lower with some sensitivity to matching.",
+  "limits": "No independent replication of excess neuronal NAD cleavage.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

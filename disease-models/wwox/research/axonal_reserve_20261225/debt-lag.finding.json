@@ -1,0 +1,30 @@
+{
+  "id": "debt-lag",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 17,
+  "topics": [
+    "Pyruvate",
+    "Glutamine",
+    "PARP1",
+    "Neuronal recovery"
+  ],
+  "related": [
+    "finding:debt-order",
+    "finding:axon-parpfuel",
+    "finding:debt-choice"
+  ],
+  "context": "Cortical neuronal injury, Fig. 2F–I.",
+  "endpoint": "Respiration recalculated from reported means.",
+  "finding": "Substrate arm reached 77% of control basal respiration but 49% of reserve. About 56% of the reserve deficit closed.",
+  "limits": "Panel F specifies glutamine with pyruvate. Cannot assign a single-agent benefit.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "pmid-24987120"
+  ],
+  "show_limits": true,
+  "pmid": "24987120"
+}

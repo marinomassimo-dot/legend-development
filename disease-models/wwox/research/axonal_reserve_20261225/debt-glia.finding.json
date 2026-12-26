@@ -1,0 +1,32 @@
+{
+  "id": "debt-glia",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 59,
+  "topics": [
+    "Sulforaphane",
+    "GSR",
+    "HK1",
+    "HK2",
+    "HK3",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:debt-counter",
+    "finding:debt-protein",
+    "finding:converge-glia"
+  ],
+  "context": "GSE237422 neonatal cortical astrocytes.",
+  "endpoint": "SFN/vehicle nascent RNA, without and with cytokines.",
+  "finding": "Gsr 2.795 and 3.052 with Hk1 0.888 and 0.747. Hk3 rises from a low base. Hk2 varies with context.",
+  "limits": "Two tracks per group. Net glucose phosphorylation unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "gse237422-gse237423-neonatal-astrocytes"
+  ],
+  "show_limits": true,
+  "pmid": "37549281"
+}

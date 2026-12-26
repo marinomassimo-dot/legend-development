@@ -1,0 +1,31 @@
+{
+  "id": "debt-protein",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 79,
+  "topics": [
+    "NRF2",
+    "GSR",
+    "PGD",
+    "NADK2",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:debt-glia",
+    "finding:debt-counter",
+    "finding:sfn-pgd"
+  ],
+  "context": "Independent glial NRF2 overexpression study, Fig. 4, supplement Table S3.",
+  "endpoint": "Rechecked 72 selected proteins.",
+  "finding": "6PGD 3.54-fold, NQO1 3.80 and glutathione reductase 14.95 with SD 15.49. No literal NADK2 or NADKD hit.",
+  "limits": "Filtered list. No negative NADK2 result or direct SFN exposure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "pmid-23922950-table-s3"
+  ],
+  "show_limits": true,
+  "pmid": "23922950"
+}

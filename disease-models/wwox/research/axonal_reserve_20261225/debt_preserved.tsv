@@ -1,0 +1,6 @@
+PMID	endpoint	ratio_to_control
+24987120	NAD	0.377518
+24987120	ATP	0.890504
+24987120	basal_ECAR	1.058544
+38339211	glucose_signal	0.798
+38339211	population_spike_integral	0.993

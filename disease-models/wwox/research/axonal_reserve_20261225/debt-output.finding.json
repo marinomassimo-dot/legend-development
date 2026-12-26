@@ -1,0 +1,29 @@
+{
+  "id": "debt-output",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 9,
+  "topics": [
+    "Neuronal recovery",
+    "G6PD",
+    "Pentose phosphate pathway"
+  ],
+  "related": [
+    "finding:converge-stress",
+    "finding:debt-cost",
+    "finding:debt-lag"
+  ],
+  "context": "Mouse hippocampal slices, Figs. 2–3 and 6.",
+  "endpoint": "Integrated glucose transient and population spikes under G6PD inhibition.",
+  "finding": "Glucose integral 79.8% with spike integral 99.3% of control across six slices. Basal ROS rose.",
+  "limits": "Long spacing between trains. No WWOX or direct test of increased antioxidant allocation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "pmid-38339211"
+  ],
+  "show_limits": true,
+  "pmid": "38339211"
+}

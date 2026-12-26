@@ -1,0 +1,30 @@
+{
+  "id": "debt-neighbour",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "debt.md",
+  "source_blob": "3e9a958ee7dbcd1d47234eab947d44b25b58558b",
+  "line": 37,
+  "topics": [
+    "GJD2",
+    "GJA1",
+    "SARM1",
+    "Axons"
+  ],
+  "related": [
+    "finding:debt-mosaic",
+    "finding:debt-reference",
+    "finding:debt-cd38"
+  ],
+  "context": "Contacting sensory axons after injury, Figs. 3–4.",
+  "endpoint": "Degeneration and connexin identity.",
+  "finding": "Healthy contacts delayed degeneration with evidence implicating neuronal connexin 36. Connexin 43 was tested in a separate non-neural system.",
+  "limits": "No demonstrated neuronal coupling or transferred rescue in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.21",
+  "evidence_sets": [
+    "pmid-39809779"
+  ],
+  "show_limits": true,
+  "pmid": "39809779"
+}
