@@ -229,6 +229,22 @@ class Carry(unittest.TestCase):
                 self.assertEqual((self.wt / "table.tsv").read_text(), target)
                 self.assertEqual((self.root / "table.tsv").read_text(), edited)
 
+    def test_keyed_update_preserves_positional_edits_even_when_line_counts_match(self) -> None:
+        a, b = "RP-1\ta\topen", "RP-2\tb\topen"
+        self.commit_tsv([a, b])
+        src, dst = self.root / "table.tsv", self.wt / "table.tsv"
+        for rows in ([a, "RP-3\tc\topen", b], [b, "RP-1\ta\tclosed"]):
+            with self.subTest(rows=rows):
+                src.write_text(self.tsv(rows))
+                self.assertIn("position", self.run_cli("plan")[1])
+                code, out = self.run_cli("run")
+                self.assertEqual(code, 1, out)
+                self.assertEqual(src.read_text(), self.tsv(rows))
+                self.assertEqual(dst.read_text(), self.tsv([a, b]))
+        dst.write_bytes(src.read_bytes())
+        self.assertEqual(self.run_cli("run")[0], 0)
+        self.assertEqual(self.status(), [])
+
     def test_equal_counts_do_not_verify_a_reordered_table(self) -> None:
         self.commit_tsv(["RP-1\ta\topen", "RP-2\tb\topen"])
         edited = self.tsv(["RP-2\tb\topen", "RP-1\ta\topen"])

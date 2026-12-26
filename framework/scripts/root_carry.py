@@ -161,6 +161,9 @@ def keyed_plan(root: Path, worktree: Path, path: str) -> dict | None:
     if wt is None:
         return {"error": "the worktree's copy has a repeated or empty id, or records that span lines: not carried by id"}
     plan = {"add": [], "replace": [], "already": [], "conflict": [], "deleted": [k for k in head if k not in now]}
+    # Replacing rows in place and appending new IDs cannot reproduce a positional edit.
+    if not plan["deleted"] and list(now) != list(head) + [k for k in now if k not in head] and list(now) != list(wt):
+        return {"error": "CONFLICT: reordered or inserted ids would lose their position"}
     for key, line in now.items():
         if head.get(key) == line:
             continue                                            # not changed in the primary
@@ -292,7 +295,10 @@ def plan(root: Path, worktree: Path, only: str | None) -> list[str]:
         plus, additions_only = added_lines(root, kind, path)
         missing = present(worktree, path, plus)
         keyed = keyed_plan(root, worktree, path) if kind == "MODIFIED" else None
-        if keyed is not None and "error" not in keyed:
+        if keyed is not None and "error" in keyed:
+            out.append(f"  MODIFIED  {path}  ({keyed['error']})")
+            continue
+        if keyed is not None:
             out.append(f"  MODIFIED  {path}  (id-keyed table, carried by id: {len(keyed['add'])} to add, {len(keyed['replace'])} to replace, {len(keyed['already'])} already there, "
                        f"{len(keyed['conflict'])} CONFLICT{': ' + ', '.join(keyed['conflict'][:6]) if keyed['conflict'] else ''}, {len(keyed['deleted'])} deleted in the primary)")
             continue
