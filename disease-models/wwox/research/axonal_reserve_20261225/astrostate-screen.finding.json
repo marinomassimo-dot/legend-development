@@ -1,0 +1,27 @@
+{
+  "id": "astrostate-screen",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 22,
+  "topics": [
+    "SLC7A11",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:astrostate-state",
+    "finding:astrostate-warning"
+  ],
+  "context": "Same two matrices.",
+  "endpoint": "Abundance-matched background.",
+  "finding": "Seven of 364 other features fell at least as far as Slc7a11.",
+  "limits": "Descriptive reference selected on control abundance. No independent replication.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "astrostate-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 28,
+  "topics": [
+    "ATP1A2",
+    "Cerebral organoids",
+    "WWOX"
+  ],
+  "related": [
+    "finding:astrostate-tissue",
+    "finding:nrfwindow-human"
+  ],
+  "context": "Human organoids, bulk.",
+  "endpoint": "ATP1A2 KO/WT CPM.",
+  "finding": "ATP1A2 rose 2.164-fold in the mixed preparation.",
+  "limits": "No independent astrocyte estimate or surface pump measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "astrostate-positive",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 36,
+  "topics": [
+    "Ceftriaxone",
+    "Glutamate clearance"
+  ],
+  "related": [
+    "finding:astrostate-pump",
+    "finding:astrostate-negative"
+  ],
+  "context": "Mouse periplaque cortex, Fig. 6i.",
+  "endpoint": "Glutamate decay.",
+  "finding": "Ceftriaxone shortened decay from 0.64 to 0.10 s.",
+  "limits": "Disease-specific region and exposure. No WWOX pair evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "pmid-27834383"
+  ],
+  "show_limits": true,
+  "pmid": "27834383"
+}

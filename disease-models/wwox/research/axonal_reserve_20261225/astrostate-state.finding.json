@@ -1,0 +1,31 @@
+{
+  "id": "astrostate-state",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 24,
+  "topics": [
+    "SLC7A11",
+    "GFAP",
+    "ATP1A2",
+    "EAAT2",
+    "GJA1"
+  ],
+  "related": [
+    "finding:astrostate-signal",
+    "finding:astrostate-screen",
+    "finding:astrostate-tissue"
+  ],
+  "context": "P17 hippocampus, 15 correlated specifications.",
+  "endpoint": "State and denominator challenge.",
+  "finding": "Slc7a11 0.360 with and 0.366 without Gfap detection. Atp1a2 relative to Slc1a2 ranged from 0.409 to 0.538.",
+  "limits": "Gates vary in support and can select on the denominator.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

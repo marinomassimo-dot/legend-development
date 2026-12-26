@@ -1,0 +1,30 @@
+{
+  "id": "astrostate-pump",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 34,
+  "topics": [
+    "ATP1A2",
+    "EAAT2",
+    "Ceftriaxone",
+    "Potassium"
+  ],
+  "related": [
+    "finding:astrostate-prediction",
+    "finding:astrostate-signal",
+    "finding:astrostate-positive"
+  ],
+  "context": "Atp1a2 mutant mouse cortex, Figs. 2, 5, 7 and 8.",
+  "endpoint": "Tenth transporter and potassium currents.",
+  "finding": "Decay slowed from 7.56 to 9.82 ms and 2.36 to 2.87 s. Ceftriaxone did not measurably increase mutant perisynaptic glial GLT-1a.",
+  "limits": "Different genotype. Currents are proxies.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "pmid-27354390"
+  ],
+  "show_limits": true,
+  "pmid": "27354390"
+}

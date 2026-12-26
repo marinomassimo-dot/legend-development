@@ -1,0 +1,30 @@
+{
+  "id": "astrostate-prediction",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 38,
+  "topics": [
+    "ATP1A2",
+    "SLC7A11",
+    "Glutamate clearance",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:astrostate-tissue",
+    "finding:astrostate-pump",
+    "finding:sfn-pair"
+  ],
+  "context": "WOREE transfer question.",
+  "endpoint": "Matched external glutamate and ionic recovery.",
+  "finding": "Distinguish a post-train gradient cost from altered basal exchange.",
+  "limits": "A transcriptional shift cannot substitute for either measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "pmid-27354390"
+  ],
+  "show_limits": true,
+  "pmid": "27354390"
+}

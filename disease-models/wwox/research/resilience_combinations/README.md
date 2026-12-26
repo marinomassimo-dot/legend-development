@@ -66,3 +66,9 @@ The pair stays at 6. A culture comparison supports the membrane branch, but reta
 [Which cell responds, and at which developmental stage?](../axonal_reserve_20261225/nrfwindow.md) · [Assessment](2026-12-26.06.json)
 
 Keep maturation, acute energy and later output separate. The glial comparison now includes two unperturbed human references and a P17 mouse lead.
+
+## 26 December · Review 7
+
+[Glial exchange and pump challenge](../axonal_reserve_20261225/astrostate.md) · [Assessment](2026-12-26.07.json)
+
+Pyruvate plus NAC strengthens as a discriminating comparison. NAC plus ceftriaxone enters on hold. The older epilepsy and development rankings remain separate.

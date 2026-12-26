@@ -1,0 +1,28 @@
+{
+  "id": "astrostate-glia",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 30,
+  "topics": [
+    "Astrocytes",
+    "WWOX",
+    "GFAP"
+  ],
+  "related": [
+    "finding:astrostate-warning",
+    "finding:astrostate-area"
+  ],
+  "context": "Neuronal WWOX restoration in null mice, Fig. 3E–G.",
+  "endpoint": "P19 hippocampal glial activation.",
+  "finding": "Less activation reported after neuronal restoration.",
+  "limits": "Three per genotype, no xCT measurement or mediation analysis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "pmid-34747138"
+  ],
+  "show_limits": true,
+  "pmid": "34747138"
+}

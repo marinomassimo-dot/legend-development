@@ -1,0 +1,28 @@
+{
+  "id": "astrostate-parallel",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 36,
+  "topics": [
+    "N-acetylcysteine",
+    "Ceftriaxone",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:astrostate-positive",
+    "finding:astrostate-negative"
+  ],
+  "context": "Rat ischaemia, Figs. 1F–G and 2F–G.",
+  "endpoint": "Excess dialysate glutamate.",
+  "finding": "Both pretreatments attenuated the rise in separate arms.",
+  "limits": "No test of combined action. Effect varied over time.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "pmid-29045497"
+  ],
+  "show_limits": true,
+  "pmid": "29045497"
+}

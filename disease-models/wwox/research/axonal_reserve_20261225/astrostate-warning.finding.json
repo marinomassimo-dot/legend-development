@@ -1,0 +1,29 @@
+{
+  "id": "astrostate-warning",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 26,
+  "topics": [
+    "WWOX",
+    "Oligodendrocytes",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:astrostate-unit",
+    "finding:astrostate-signal",
+    "finding:astrostate-glia"
+  ],
+  "context": "P17 marker-enriched nuclear populations.",
+  "endpoint": "Lineage challenge against reported CC1 staining.",
+  "finding": "Wwox 113 vs zero UMIs in 232 vs 59 oligodendrocyte-enriched profiles despite reported preserved WWOX in CC1-positive cells.",
+  "limits": "Different populations and measures. No evidence that this comparison resolves recombination or cell autonomy.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

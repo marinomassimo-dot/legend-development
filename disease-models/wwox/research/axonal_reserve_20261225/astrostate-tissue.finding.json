@@ -1,0 +1,31 @@
+{
+  "id": "astrostate-tissue",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 28,
+  "topics": [
+    "SLC7A11",
+    "ATP1A2",
+    "EAAT2",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:astrostate-state",
+    "finding:astrostate-human"
+  ],
+  "context": "P17 Wwox bulk coding RNA, hippocampus and cortex.",
+  "endpoint": "ATP1A2 relative to SLC1A2.",
+  "finding": "Ratios 0.907 and 0.988 for the two neuronal deletion tissues. Slc7a11 near parity in null hippocampus.",
+  "limits": "Tissue and selected astrocyte nuclei disagree. Same study family.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158681-null-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

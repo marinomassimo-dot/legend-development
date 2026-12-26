@@ -1,0 +1,28 @@
+{
+  "id": "astrostate-area",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "astrostate.md",
+  "source_blob": "ed605a6821954e4ba8273f0899e9a6f9ddc63107",
+  "line": 30,
+  "topics": [
+    "GFAP",
+    "Hippocampus",
+    "WWOX"
+  ],
+  "related": [
+    "finding:astrostate-glia",
+    "finding:astrostate-state"
+  ],
+  "context": "Constitutive mouse Wwox loss, Fig. 4.",
+  "endpoint": "GFAP area fraction.",
+  "finding": "Hippocampal GFAP area rose 30% with stronger changes in CA1 and CA3 than dentate.",
+  "limits": "Area cannot count astrocytes or indicate exchange.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.07",
+  "evidence_sets": [
+    "pmid-30290271"
+  ],
+  "show_limits": true,
+  "pmid": "30290271"
+}
