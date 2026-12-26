@@ -1,0 +1,33 @@
+{
+  "id": "nnt-pool",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 31,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "NADPH",
+    "Nicotinamide",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:nnt-balance",
+    "finding:nnt-human",
+    "finding:nnt-backup",
+    "finding:nnt-reverse",
+    "finding:gclreserve-test"
+  ],
+  "context": "Developing WWOX neural systems.",
+  "endpoint": "Total matrix NADP pool, reduction kinetics and repeat inhibition.",
+  "finding": "A small pool and slow reduction make distinct predictions for NAD precursor plus fuel.",
+  "limits": "Require absolute and fractional measurements at matched work. Benefit untested.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

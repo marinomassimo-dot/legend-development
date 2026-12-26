@@ -1,0 +1,27 @@
+{
+  "id": "nnt-strain",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 23,
+  "topics": [
+    "NNT",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:nnt-reference",
+    "finding:nnt-balance"
+  ],
+  "context": "Animal and injection methods.",
+  "endpoint": "Sequencing versus imaging background.",
+  "finding": "Cas9 cross used for the single-cell arm. Imaging animals cannot assign its Nnt genotype.",
+  "limits": "Verify the allele in actual preparations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "nnt-balance",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 9,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "Hippocampus",
+    "NADPH"
+  ],
+  "related": [
+    "finding:idh1-matrix",
+    "finding:nnt-screen",
+    "finding:nnt-human"
+  ],
+  "context": "Postnatal mouse mosaic, hippocampal glutamatergic nuclei.",
+  "endpoint": "Depth and identity matched Nnt/Nadk2 RNA ratio.",
+  "finding": "1.869 and 2.242 versus two controls, only 1.091 and 1.043 outside hippocampus.",
+  "limits": "Different Wwox reduction elsewhere. 116 and 37 guide UMIs. No coexpression requirement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "nnt-screen",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 11,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "IDH2"
+  ],
+  "related": [
+    "finding:nnt-balance",
+    "finding:nnt-limits"
+  ],
+  "context": "Same source and two shared controls.",
+  "endpoint": "Other perturbations at least as high against both references.",
+  "finding": "Two of 840 for Nnt/Nadk2, seven for detection and 158 for normalized Nnt/Idh2.",
+  "limits": "Selected after inspection. No calibrated enrichment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

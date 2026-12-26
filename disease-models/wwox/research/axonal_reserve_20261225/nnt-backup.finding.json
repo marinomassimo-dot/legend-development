@@ -1,0 +1,28 @@
+{
+  "id": "nnt-backup",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 27,
+  "topics": [
+    "NNT",
+    "NADPH",
+    "IDH2"
+  ],
+  "related": [
+    "finding:nnt-peroxide",
+    "finding:nnt-reverse"
+  ],
+  "context": "Congenic mouse brain mitochondria.",
+  "endpoint": "Alternative reducing sources.",
+  "finding": "Effects of NNT loss depended on available substrates and age. Lower activity in synaptic fractions.",
+  "limits": "No proof of a neuronal defect under ordinary activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "pmid-30281804"
+  ],
+  "show_limits": true,
+  "pmid": "30281804"
+}

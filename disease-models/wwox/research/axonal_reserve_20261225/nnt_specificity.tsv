@@ -1,0 +1,16 @@
+metric	endpoint	fold_NT	fold_safe	eligible_other	other_meeting_rule
+cell	Nnt	1.330797	1.34362	840	5
+cell	Nadk2	0.712102	0.599341	840	16
+cell	Idh2	1.182231	1.104667	840	93
+cell	Nnt/Nadk2	1.868828	2.241829	840	2
+cell	Nnt/Idh2	1.125665	1.216313	840	158
+count	Nnt	1.278458	1.314802	840	7
+count	Nadk2	0.810989	0.667079	840	33
+count	Idh2	1.124206	1.078146	840	140
+count	Nnt/Nadk2	1.576418	1.970984	840	2
+count	Nnt/Idh2	1.13721	1.219503	840	147
+detection	Nnt	1.132153	1.154846	840	54
+detection	Nadk2	0.773388	0.671195	840	18
+detection	Idh2	1.024064	0.975903	840	290
+detection	Nnt/Nadk2	1.463888	1.720583	840	7
+detection	Nnt/Idh2	1.105549	1.183362	840	150

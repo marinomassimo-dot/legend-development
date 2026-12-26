@@ -1,0 +1,28 @@
+{
+  "id": "nnt-limits",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 13,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:nnt-screen",
+    "finding:nnt-pool"
+  ],
+  "context": "Nine matching designs in the same mosaic.",
+  "endpoint": "Direction and support.",
+  "finding": "Nnt remains above one but reaches 1.027. Nadk2 reaches 1.036 against safe controls in 20 depth bands.",
+  "limits": "Support changes, no selective enzyme loss established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

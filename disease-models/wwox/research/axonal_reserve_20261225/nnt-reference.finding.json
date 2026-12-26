@@ -1,0 +1,29 @@
+{
+  "id": "nnt-reference",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 21,
+  "topics": [
+    "NNT",
+    "Hippocampus",
+    "Cortex"
+  ],
+  "related": [
+    "finding:nnt-empty",
+    "finding:nnt-strain"
+  ],
+  "context": "P17 S hippocampus and cortex.",
+  "endpoint": "Centred total Nnt TPM and release 92 coding audit.",
+  "finding": "Folds 0.688 and 0.666. None of six models has a complete ORF matching the reviewed protein length.",
+  "limits": "Sequence representation does not identify strain or enzymatic competence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

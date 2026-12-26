@@ -1,0 +1,28 @@
+{
+  "id": "nnt-reverse",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 29,
+  "topics": [
+    "NNT",
+    "NADH",
+    "NADPH"
+  ],
+  "related": [
+    "finding:nnt-backup",
+    "finding:nnt-pool"
+  ],
+  "context": "Heart under pressure overload.",
+  "endpoint": "Reverse transhydrogenase activity.",
+  "finding": "Maintenance of NADH can draw down antioxidant capacity.",
+  "limits": "Mechanistic warning only for a neuronal comparison.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "pmid-26256392"
+  ],
+  "show_limits": true,
+  "pmid": "26256392"
+}

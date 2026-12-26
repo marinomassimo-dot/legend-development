@@ -1,0 +1,27 @@
+{
+  "id": "nnt-injury",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 29,
+  "topics": [
+    "NNT",
+    "Oxidative stress"
+  ],
+  "related": [
+    "finding:nnt-deletion",
+    "finding:nnt-pool"
+  ],
+  "context": "Postnatal hypoxia and ischemia.",
+  "endpoint": "Substrain effects.",
+  "finding": "Less tissue injury despite greater oxidative DNA damage in B6J than B6N.",
+  "limits": "Multiple substrain differences prevent causal attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "pmid-27620649"
+  ],
+  "show_limits": true,
+  "pmid": "27620649"
+}

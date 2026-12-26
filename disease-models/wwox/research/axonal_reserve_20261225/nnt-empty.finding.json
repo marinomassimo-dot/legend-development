@@ -1,0 +1,28 @@
+{
+  "id": "nnt-empty",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 19,
+  "topics": [
+    "NNT",
+    "WWOX",
+    "Hippocampus"
+  ],
+  "related": [
+    "finding:nnt-balance",
+    "finding:nnt-reference"
+  ],
+  "context": "P17 S-KO and control hippocampal nuclei, same publication as tissue.",
+  "endpoint": "Both Nnt identifiers combined.",
+  "finding": "One UMI in 3182 controls and zero in 2920 loss nuclei.",
+  "limits": "No useful neuronal contrast. A single molecule cannot diagnose failed expression.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

@@ -84,3 +84,9 @@ The hippocampal RNA pattern survives transcript checks. The cortical and neurona
 [NAC and sulforaphane exposure order](../axonal_reserve_20261225/timing.md) · [Assessment](2026-12-26.09.json)
 
 Weaken the concurrent interpretation while retaining the staged comparison. Keep the two singles time-matched and compare functional outcomes independently of glutathione pools.
+
+## 26 December · Review 10
+
+[Pool size versus reducing power](../axonal_reserve_20261225/nnt.md) · [Assessment](2026-12-26.10.json)
+
+Nnt relative to Nadk2 rises in a postnatal hippocampal mosaic and mixed human organoids. P17 nuclei cannot resolve Nnt. A fuel comparison now needs both absolute pool and functional recovery.

@@ -1,0 +1,27 @@
+{
+  "id": "nnt-deletion",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 23,
+  "topics": [
+    "NNT",
+    "NADPH"
+  ],
+  "related": [
+    "finding:nnt-strain",
+    "finding:nnt-pool"
+  ],
+  "context": "Mouse background outside WWOX.",
+  "endpoint": "Exons 7 to 11.",
+  "finding": "The C57BL/6J allele can eliminate NNT protein.",
+  "limits": "No genotype inferred for Wwox cohorts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "pmid-16804088"
+  ],
+  "show_limits": true,
+  "pmid": "16804088"
+}

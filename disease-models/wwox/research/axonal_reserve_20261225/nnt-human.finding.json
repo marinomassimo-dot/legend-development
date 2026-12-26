@@ -1,0 +1,30 @@
+{
+  "id": "nnt-human",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "nnt.md",
+  "source_blob": "78eb39c60f26666e5b9b5107c797f05198172179",
+  "line": 15,
+  "topics": [
+    "NNT",
+    "NADK2",
+    "Organoids",
+    "WWOX"
+  ],
+  "related": [
+    "finding:nnt-balance",
+    "finding:nnt-pool",
+    "finding:idh1-human"
+  ],
+  "context": "WiBR3 week 15 mixed organoids, four KO and two controls.",
+  "endpoint": "NNT/NADK2 within-library log contrast.",
+  "finding": "1.675-fold with one-library omissions 1.578 to 1.834. All four higher than both controls.",
+  "limits": "NADK2 alone separates them and is 0.999 relative to neuronal markers. A mixture explanation remains open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.10",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}
