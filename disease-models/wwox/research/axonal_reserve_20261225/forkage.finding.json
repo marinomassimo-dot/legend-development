@@ -1,0 +1,29 @@
+{
+  "id": "axon-forkage",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 23,
+  "topics": [
+    "Maturation",
+    "GPD2",
+    "PGD",
+    "LDHA"
+  ],
+  "related": [
+    "finding:axon-forkentry",
+    "finding:axon-development"
+  ],
+  "context": "H9 reference organoids without WWOX perturbation. Two libraries per age.",
+  "endpoint": "One versus five months, shared depth and identity support.",
+  "finding": "GPD2 early/late 0.787 in GAD and 0.638 in VGLUT profiles. PGD rises relative to LDHA early in both.",
+  "limits": "Age and processing covary. Transfer to WiBR3 is uncertain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse118697-h9-telencephalon"
+  ],
+  "show_limits": true,
+  "pmid": "36202854"
+}

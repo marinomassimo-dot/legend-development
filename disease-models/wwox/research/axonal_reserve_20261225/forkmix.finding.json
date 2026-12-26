@@ -1,0 +1,33 @@
+{
+  "id": "axon-forkmix",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 41,
+  "topics": [
+    "PGD",
+    "LDHA",
+    "Hippocampus",
+    "Cell composition",
+    "WWOX"
+  ],
+  "related": [
+    "finding:axon-forklineage",
+    "finding:axon-forkmosaic",
+    "finding:axon-forkallele"
+  ],
+  "context": "P17 neuronal deletion, hippocampal tissue versus pooled nuclei.",
+  "endpoint": "Pgd/Ldha loss/control including five-class reweighting.",
+  "finding": "Hippocampal bulk 1.363 versus 0.922 across nuclei. Changing class shares alone gives 0.956. Pooled raw nuclear counts give 0.801.",
+  "limits": "The observed proportions cannot recreate the inversion. Nuclear sampling and within-class changes remain open. No paired specimens established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

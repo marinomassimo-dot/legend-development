@@ -1,0 +1,31 @@
+{
+  "id": "axon-forkag",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 53,
+  "topics": [
+    "G6PD",
+    "PGD",
+    "AG1",
+    "NADPH",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:axon-forkmosaic",
+    "finding:axon-forkglut",
+    "finding:axon-forkalloc"
+  ],
+  "context": "Injured HT22 cells and a separate mouse PTZ model with local exposure.",
+  "endpoint": "Cell redox ratios and mouse kindling.",
+  "finding": "AG1 raised the NADPH ratio in cells. Mouse kindling was reported in 37.5% versus 100% in controls.",
+  "limits": "No WWOX or pyruvate combination evidence. An upstream perturbation cannot locate a PGD block. No demonstrated preservation of ordinary activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "ag1-38875958"
+  ],
+  "show_limits": true,
+  "pmid": "38875958"
+}

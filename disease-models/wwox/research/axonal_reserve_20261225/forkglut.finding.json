@@ -1,0 +1,32 @@
+{
+  "id": "axon-forkglut",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 51,
+  "topics": [
+    "Glutathione",
+    "N-acetylcysteine",
+    "GSS",
+    "Pyruvate",
+    "SLC1A1",
+    "SLC7A11"
+  ],
+  "related": [
+    "finding:axon-forknac",
+    "finding:axon-forkag"
+  ],
+  "context": "EAAC1-deficient mice plus separate glutamate and seizure comparisons.",
+  "endpoint": "Conditional rationale for testing an added cysteine source.",
+  "finding": "If pyruvate leaves limited new GSH synthesis, distinguish cysteine supply from deficient GCL or GSS. Monitor ambient glutamate and the next inhibitory response.",
+  "limits": "No combination benefit established. Separate rodent evidence warns of higher extracellular glutamate.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "eaac1-26572666",
+    "xct-21490221"
+  ],
+  "show_limits": true,
+  "pmid": "26572666"
+}

@@ -115,3 +115,5 @@ This is a sensitivity check on the decision. Remove all uses of the same experim
 | [Postnatal mosaic, PMID 42039528](https://pmc.ncbi.nlm.nih.gov/articles/PMC13108593/), including every match and alternative scale | [P17 and human measurements](decisions.md) still show that tissue and lineage matter. The matched hippocampal comparison with hundreds of other perturbations disappears | Do not select creatine from the RNA pattern. Low starting phosphocreatine with demonstrable uptake would independently justify a loading comparison. |
 
 The decisive measurement is the incremental next response at comparable work, with acceptable excitation, inhibition and recovery. No transcript quotient, survival count or peripheral response substitutes for that measurement in a developing WWOX-deficient circuit.
+
+[Next analysis · Pyruvate, LDH, GPD2 and antioxidant recovery](redox_fork.md) compares hippocampal nuclei with tissue, tests transfer to a second mouse model and defines a conditional choice of research partner.

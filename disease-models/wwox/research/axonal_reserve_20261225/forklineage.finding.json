@@ -1,0 +1,31 @@
+{
+  "id": "axon-forklineage",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 21,
+  "topics": [
+    "GPD2",
+    "GSR",
+    "Riboflavin",
+    "FLAD1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:axon-forkentry",
+    "finding:axon-forkmix",
+    "finding:axon-backup"
+  ],
+  "context": "P17 hippocampal nuclei from neuronal Wwox deletion, one pool per arm.",
+  "endpoint": "Gpd2 matched loss/control across cell gates.",
+  "finding": "Excitatory 0.911–1.014 across three selections. Astrocyte-enriched 0.676 and inhibitory 0.564 under pattern matching.",
+  "limits": "Only 17 control and 6 mutant inhibitory Gpd2 UMIs on shared support. No glial autonomy, enzyme or cofactor evidence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "axon-forkalloc",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 55,
+  "topics": [
+    "AZ67",
+    "PFKFB3",
+    "NADPH",
+    "Pentose phosphate pathway"
+  ],
+  "related": [
+    "finding:axon-forkag",
+    "finding:axon-forkmix",
+    "finding:axon-forkoxid"
+  ],
+  "context": "Neuronal injury models with glutamate or oxygen and glucose deprivation.",
+  "endpoint": "Glucose allocation and repeat function as distinct questions.",
+  "finding": "Preserved PPP flux with AZ67 under injury motivates a probe only if diversion to glycolysis is excessive and residual PPP capacity is present.",
+  "limits": "Mixed WWOX RNA. Require preserved terminal ATP and repeated output. No WWOX combination result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "az67-31406177"
+  ],
+  "show_limits": true,
+  "pmid": "31406177"
+}

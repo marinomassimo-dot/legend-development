@@ -1,0 +1,30 @@
+{
+  "id": "axon-forknac",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 49,
+  "topics": [
+    "Pyruvate",
+    "N-acetylcysteine",
+    "ATP",
+    "Glutamate"
+  ],
+  "related": [
+    "finding:axon-forkglut",
+    "finding:axon-pair",
+    "finding:axon-select"
+  ],
+  "context": "Rat synaptosomes after nitrosative stress, separate interventions.",
+  "endpoint": "ATP and stimulated glutamate release during recovery.",
+  "finding": "Pyruvate partially restored ATP and more than half of stimulated glutamate release. NAC lowered nitrosothiols without reported ATP restoration.",
+  "limits": "NAC ATP data unshown. No combination or WWOX comparison. Excitatory recovery may be adverse.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "terminals-nitrosative-20633346"
+  ],
+  "show_limits": true,
+  "pmid": "20633346"
+}

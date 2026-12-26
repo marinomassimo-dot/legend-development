@@ -1,0 +1,32 @@
+{
+  "id": "axon-forkentry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 19,
+  "topics": [
+    "WWOX",
+    "GPD1",
+    "GPD2",
+    "LDHA",
+    "Pyruvate"
+  ],
+  "related": [
+    "finding:axon-backup",
+    "finding:axon-ldh",
+    "finding:axon-forkage",
+    "finding:axon-forklineage"
+  ],
+  "context": "WiBR3 human organoids, four KO and two WT libraries.",
+  "endpoint": "GPD2 loss/control under alternate denominators.",
+  "finding": "0.642 by CPM, 0.591 against mitochondrial genes, 0.924 against four neuronal markers. The latter spans 0.839–1.017 on single omissions.",
+  "limits": "One background. No assignment to a cell type or demonstration of impaired shuttle flux.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

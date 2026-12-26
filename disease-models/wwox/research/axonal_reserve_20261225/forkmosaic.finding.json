@@ -1,0 +1,32 @@
+{
+  "id": "axon-forkmosaic",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 37,
+  "topics": [
+    "WWOX",
+    "PGD",
+    "LDHA",
+    "G6PD",
+    "Pentose phosphate pathway"
+  ],
+  "related": [
+    "finding:axon-forkmix",
+    "finding:axon-forkallele",
+    "finding:axon-ldh",
+    "finding:axon-forkag"
+  ],
+  "context": "Postnatal mouse mosaic, hippocampal glutamatergic profiles. Eight litters, matched weight 100 per arm.",
+  "endpoint": "Pgd/Ldha guide versus non-targeting and safe-targeting controls.",
+  "finding": "0.695 and 0.690, both below one after every litter omission. Outside hippocampus pooled 1.011 and 1.059. G6pdx/Ldha fails the paired direction check.",
+  "limits": "Post hoc. Only 41 Pgd UMIs on guide support. No proof of NADPH limitation or confirmed knockout.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

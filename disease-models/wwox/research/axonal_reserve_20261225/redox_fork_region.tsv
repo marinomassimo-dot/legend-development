@@ -1,0 +1,3 @@
+region	guide	assigned	weight	litters	Pgd_umi	Ldha_umi	Pgd_NT	Ldha_NT	Pgd_safe	Ldha_safe	ratio_NT	ratio_safe	self_NT	self_safe
+hip	Wwox	117	100	8	41	185	0.818129	1.177847	0.849493	1.231868	0.694597	0.689597	0.794485	0.72722
+other	Wwox	1268	1049	8	596	1669	0.977214	0.966757	0.995289	0.939815	1.010816	1.059026	0.92926	0.922525

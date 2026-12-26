@@ -1,0 +1,30 @@
+{
+  "id": "axon-forkallele",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "redox_fork.md",
+  "source_blob": "40f8a2d79c799a7f429727c331349de815660dc1",
+  "line": 43,
+  "topics": [
+    "WWOX",
+    "PGD",
+    "LDHA",
+    "LDHB",
+    "P47T"
+  ],
+  "related": [
+    "finding:axon-forkmix",
+    "finding:axon-forkmosaic"
+  ],
+  "context": "Older P47T homozygotes versus wild type, four regions.",
+  "endpoint": "Library-level geometric RNA quotient.",
+  "finding": "Hippocampal Pgd/Ldha 0.788 but Pgd/Ldhb 1.186. Pgd/Ldha below one in every region.",
+  "limits": "Regions may share animals. The signal depends on the denominator and does not establish a hippocampal lesion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse215425-p47t-regions"
+  ],
+  "show_limits": true,
+  "pmid": "36828035"
+}
