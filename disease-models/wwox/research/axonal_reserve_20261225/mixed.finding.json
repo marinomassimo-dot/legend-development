@@ -1,0 +1,32 @@
+{
+  "id": "axon-mixed",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "fuel.md",
+  "source_blob": "43eaefab987aed1d0b537a96dfa34629e418aa07",
+  "line": 46,
+  "topics": [
+    "Honokiol",
+    "GABA",
+    "SIRT3",
+    "MPC1"
+  ],
+  "related": [
+    "finding:axon-orthogonal",
+    "finding:axon-coumarin",
+    "finding:axon-propagation"
+  ],
+  "context": "Patch deactivation measurements and separate genetic comparisons.",
+  "endpoint": "Could inhibitory charge increase without a presynaptic rescue?",
+  "finding": "Honokiol prolonged GABA receptor deactivation from 77.1 to 113.5 ms. An increase in inhibitory charge could be postsynaptic.",
+  "limits": "Three patches. A SIRT3-dependent component elsewhere remains possible. Does not verify pyruvate use.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gaba-22445602",
+    "hearing-41354028",
+    "amyloid-34752757"
+  ],
+  "show_limits": true,
+  "pmid": "22445602"
+}

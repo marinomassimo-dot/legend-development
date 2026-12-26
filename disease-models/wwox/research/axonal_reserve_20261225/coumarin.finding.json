@@ -1,0 +1,33 @@
+{
+  "id": "axon-coumarin",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "fuel.md",
+  "source_blob": "43eaefab987aed1d0b537a96dfa34629e418aa07",
+  "line": 42,
+  "topics": [
+    "C12",
+    "SIRT3",
+    "MPC1",
+    "NAD+",
+    "SOD2"
+  ],
+  "related": [
+    "finding:axon-namcheck",
+    "finding:axon-orthogonal",
+    "finding:axon-mixed",
+    "finding:axon-cargo"
+  ],
+  "context": "ALS motor-neuron study, Fig. 6 and supplementary findings by text.",
+  "endpoint": "Chemical comparator for SIRT3.",
+  "finding": "C12 increased SIRT3 thermal stability and decreased mitochondrial acetylation. Higher exposure was cytotoxic.",
+  "limits": "MnSOD deacetylation does not establish MPC1 transport, repeat output or suitability for WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "als-33184465",
+    "coumarin-28711502"
+  ],
+  "show_limits": true,
+  "pmid": "33184465"
+}

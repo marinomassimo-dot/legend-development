@@ -1,0 +1,40 @@
+{
+  "id": "axon-select",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "fuel.md",
+  "source_blob": "43eaefab987aed1d0b537a96dfa34629e418aa07",
+  "line": 48,
+  "topics": [
+    "WWOX",
+    "Nicotinamide",
+    "Pyruvate",
+    "CoQ10",
+    "Creatine",
+    "SARM1",
+    "SLC25A51",
+    "SIRT3"
+  ],
+  "related": [
+    "finding:axon-choose",
+    "finding:axon-fuel",
+    "finding:axon-third",
+    "finding:axon-loading",
+    "finding:axon-probe",
+    "finding:axon-import",
+    "finding:axon-namcheck"
+  ],
+  "context": "Proposed comparison under repeated activity in developing neural models.",
+  "endpoint": "What makes the next compound informative?",
+  "finding": "Slow refill with intact substrate use favours testing NAM and pyruvate. Low starting PCr favours a loading check. A third component needs a residual bottleneck and incremental functional benefit.",
+  "limits": "No head-to-head WOREE efficacy. Reject gains due only to reduced work, increased pathological recruitment or survival bias.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "terminal-37988067",
+    "retina-43099300",
+    "glaucoma-33318177"
+  ],
+  "show_limits": true,
+  "pmid": "37988067"
+}

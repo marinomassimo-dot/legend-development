@@ -1,0 +1,36 @@
+{
+  "id": "axon-salvage",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "reads.md",
+  "source_blob": "6b5613189ad82fabb2d7061afe913c34a544efe5",
+  "line": 46,
+  "topics": [
+    "NMRK1",
+    "NAMPT",
+    "NMNAT2",
+    "MPC1",
+    "MPC2",
+    "SIRT3",
+    "SLC25A51"
+  ],
+  "related": [
+    "finding:axon-route",
+    "finding:axon-denominator",
+    "finding:axon-cargo",
+    "finding:axon-fuel"
+  ],
+  "context": "P17 pooled hippocampal nuclei, three excitatory-enriched gates.",
+  "endpoint": "Does one precursor route appear selectively preserved?",
+  "finding": "Nmrk1 and Nampt both trend down. Mpc1 is 0.505–0.568 and Mpc2 is 0.922–0.974 across definitions.",
+  "limits": "One pool per group. Overlapping gates. Only two control and zero KO Nmrk1 UMIs on broad inhibitory support.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858"
+}

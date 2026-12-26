@@ -1,0 +1,30 @@
+{
+  "id": "axon-survival",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "fuel.md",
+  "source_blob": "43eaefab987aed1d0b537a96dfa34629e418aa07",
+  "line": 20,
+  "topics": [
+    "SARM1",
+    "ATP",
+    "Glycolysis",
+    "Axon"
+  ],
+  "related": [
+    "finding:axon-trains",
+    "finding:axon-dissociation",
+    "finding:axon-triple"
+  ],
+  "context": "Sensory neurons after sustained mitochondrial depolarization, Fig. 4A.",
+  "endpoint": "ATP under Sarm1 deficiency.",
+  "finding": "ATP fell below 15% within four to six hours in both genotypes even though the knockout could survive on residual glycolysis.",
+  "limits": "Severe insult. The order of loss can differ in other models. No matched evoked work.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "cccp-25009267"
+  ],
+  "show_limits": true,
+  "pmid": "25009267"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "axon-route",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "reads.md",
+  "source_blob": "6b5613189ad82fabb2d7061afe913c34a544efe5",
+  "line": 58,
+  "topics": [
+    "NMRK1",
+    "NAMPT",
+    "PNP",
+    "Nicotinamide riboside",
+    "Nicotinamide",
+    "NMNAT2",
+    "SARM1"
+  ],
+  "related": [
+    "finding:axon-salvage",
+    "finding:axon-entry",
+    "finding:axon-nam",
+    "finding:axon-namcheck"
+  ],
+  "context": "Mammalian NR cleavage experiments and WWOX salvage RNA.",
+  "endpoint": "Which precursor reaches axonal NAD?",
+  "finding": "NR can be cleaved to NAM. Relative NMRK1 and NAMPT expression cannot identify routing. Either route still depends on conversion of NMN.",
+  "limits": "No direct flux evidence in WWOX axons. A rise of NMN can be adverse when NMNAT2 is low.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse158684-syn1-p17-hippocampus",
+    "pnp-36265580",
+    "nmnat2-sarm1-39352636"
+  ],
+  "show_limits": true,
+  "pmid": "36265580"
+}

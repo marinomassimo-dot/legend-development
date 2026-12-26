@@ -1,0 +1,33 @@
+{
+  "id": "axon-denominator",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "reads.md",
+  "source_blob": "6b5613189ad82fabb2d7061afe913c34a544efe5",
+  "line": 38,
+  "topics": [
+    "SLC25A51",
+    "SARM1",
+    "SIRT3",
+    "NMNAT2",
+    "CKB",
+    "SLC6A8"
+  ],
+  "related": [
+    "finding:axon-reads",
+    "finding:axon-energyref",
+    "finding:axon-salvage",
+    "finding:axon-loading"
+  ],
+  "context": "Same six public organoid libraries. Reference sensitivity after stringent counting.",
+  "endpoint": "Does the transcript change select a compound?",
+  "finding": "SLC25A51 and SIRT3 are near one per million. NMNAT2 changes from 0.629 to 0.895 using neuronal markers. CKB changes direction.",
+  "limits": "Markers themselves fall. This is not a within-cell measure. Neither resolves function.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "axon-third",
+  "classification": "INFERENCE",
+  "reading_depth": "partial_fulltext_read",
+  "source": "fuel.md",
+  "source_blob": "43eaefab987aed1d0b537a96dfa34629e418aa07",
+  "line": 18,
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "CoQ10",
+    "Ubiquinol",
+    "FSP1"
+  ],
+  "related": [
+    "finding:axon-triple",
+    "finding:axon-pair",
+    "finding:axon-select",
+    "finding:axon-refill"
+  ],
+  "context": "Three-agent axotomy result compared with an earlier two-agent optic nerve study.",
+  "endpoint": "Would adding CoQ10 outperform the pair?",
+  "finding": "No neural comparison isolates the third component. Test the increment over the pair if residual CoQ limitation is measured.",
+  "limits": "Other arms in astrocytoma cells do not settle this. CoQ10 does not identify a reduced formulation or FSP1 engagement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "retina-43099300",
+    "glaucoma-33318177"
+  ],
+  "show_limits": true,
+  "pmid": "43099300"
+}

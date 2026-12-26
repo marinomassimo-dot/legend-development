@@ -1,0 +1,32 @@
+{
+  "id": "axon-entry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "reads.md",
+  "source_blob": "6b5613189ad82fabb2d7061afe913c34a544efe5",
+  "line": 40,
+  "topics": [
+    "SLC16A7",
+    "SLC7A11",
+    "GSS",
+    "Pyruvate",
+    "WWOX"
+  ],
+  "related": [
+    "finding:axon-reads",
+    "finding:axon-refill",
+    "finding:axon-route",
+    "finding:axon-fuel"
+  ],
+  "context": "Public organoids. Exact assignment to a single panel gene.",
+  "endpoint": "Transporter sensitivity to counting rule.",
+  "finding": "SLC16A7 gives 0.870 and 0.567. SLC7A11 gives 0.729 and 0.489. Both are lower under either rule.",
+  "limits": "Neither identifies astrocyte expression, cystine exchange or mitochondrial uptake. GSS in bulk can miss a neuronal bottleneck.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

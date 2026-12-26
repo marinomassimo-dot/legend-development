@@ -1,0 +1,29 @@
+{
+  "id": "axon-reads",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "reads.md",
+  "source_blob": "6b5613189ad82fabb2d7061afe913c34a544efe5",
+  "line": 7,
+  "topics": [
+    "WWOX",
+    "NPY",
+    "POU3F4"
+  ],
+  "related": [
+    "finding:axon-early",
+    "finding:axon-state",
+    "finding:axon-denominator"
+  ],
+  "context": "Same six WiBR3 organoid libraries. 252,931,601 public single-end reads.",
+  "endpoint": "Read assignment sensitivity.",
+  "finding": "Two exact-sequence rules give KO/WT NPY ratios of 0.0089 and 0.0061 versus Salmon 0.0135 per million.",
+  "limits": "One biological background. Disjoint counting rules do not provide disjoint samples. Panel assignment is limited to the reference transcriptome.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

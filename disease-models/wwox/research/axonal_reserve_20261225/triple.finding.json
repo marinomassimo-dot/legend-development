@@ -1,0 +1,32 @@
+{
+  "id": "axon-triple",
+  "classification": "DATA",
+  "reading_depth": "partial_fulltext_read",
+  "source": "fuel.md",
+  "source_blob": "43eaefab987aed1d0b537a96dfa34629e418aa07",
+  "line": 7,
+  "topics": [
+    "Nicotinamide",
+    "Pyruvate",
+    "CoQ10",
+    "ATP",
+    "Axon"
+  ],
+  "related": [
+    "finding:axon-third",
+    "finding:axon-pair",
+    "finding:axon-trains",
+    "finding:axon-fuel"
+  ],
+  "context": "Neonatal mouse retinal ganglion cultures pretreated before axotomy, Fig. 6B, four experiments.",
+  "endpoint": "Median ATP reporter differences versus vehicle.",
+  "finding": "NAM, pyruvate and CoQ10 together gave +0.06 before injury, +0.35 immediately after and +0.74 and +0.83 in surviving and regenerating axons at one day.",
+  "limits": "FRET units. No component attribution, kinetic refill, evoked function or WOREE measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "retina-43099300"
+  ],
+  "show_limits": true,
+  "pmid": "43099300"
+}

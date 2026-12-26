@@ -99,3 +99,5 @@ done
 [Stage and reserve](transition.md) compares human and mouse WWOX models with developmental and seizure controls. It asks which changes could reflect the relative abundance of neural populations.
 
 [Independent challenges](challenge_state.md) tests age and an alternative genetic perturbation, and checks whether a successful SARM1 injury control predicts recovery during repeated stimulation.
+
+[Raw-read challenge](reads.md) rechecks the six organoid libraries and the apparent advantage of a riboside precursor. [Compound and substrate review](fuel.md) asks whether mitochondrial NAD, SIRT3 and pyruvate use constrain repeat output, and whether CoQ10 adds anything beyond the pair.

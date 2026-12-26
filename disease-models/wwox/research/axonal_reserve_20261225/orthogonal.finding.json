@@ -1,0 +1,30 @@
+{
+  "id": "axon-orthogonal",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "fuel.md",
+  "source_blob": "43eaefab987aed1d0b537a96dfa34629e418aa07",
+  "line": 44,
+  "topics": [
+    "SKLB-11A",
+    "SIRT3",
+    "MPC1"
+  ],
+  "related": [
+    "finding:axon-coumarin",
+    "finding:axon-cargo",
+    "finding:axon-mixed",
+    "finding:axon-select"
+  ],
+  "context": "SIRT3 biochemistry and cardiac systems, Figs. 2–4.",
+  "endpoint": "Independent evidence for direct binding and activity.",
+  "finding": "SKLB-11A has structural and mass-spectrometric support in addition to fluorimetry.",
+  "limits": "No verified neuronal transport or WOREE recovery. Require target dependence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "sklb-40454347"
+  ],
+  "show_limits": true,
+  "pmid": "40454347"
+}

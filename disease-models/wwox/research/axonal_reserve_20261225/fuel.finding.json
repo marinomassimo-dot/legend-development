@@ -1,0 +1,33 @@
+{
+  "id": "axon-fuel",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "fuel.md",
+  "source_blob": "43eaefab987aed1d0b537a96dfa34629e418aa07",
+  "line": 26,
+  "topics": [
+    "SIRT3",
+    "Pyruvate",
+    "Lactate",
+    "Ketone bodies",
+    "MPC1",
+    "GABA"
+  ],
+  "related": [
+    "finding:axon-cargo",
+    "finding:axon-entry",
+    "finding:axon-namcheck",
+    "finding:axon-select"
+  ],
+  "context": "Hippocampal terminals, vGLUT1 reporter, Fig. 4F–I.",
+  "endpoint": "Fractional retrieval block following 100 impulses.",
+  "finding": "Control versus Sirt3 knockdown is 0.14 versus 0.40 on lactate plus pyruvate and 0.13 versus 0.36 on beta-hydroxybutyrate. Glucose knockdown is 0.18.",
+  "limits": "Neither a direct inhibitory outcome nor an interaction test. Verify ketone access and use before interpreting failure.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26",
+  "evidence_sets": [
+    "terminal-37988067"
+  ],
+  "show_limits": true,
+  "pmid": "37988067"
+}
