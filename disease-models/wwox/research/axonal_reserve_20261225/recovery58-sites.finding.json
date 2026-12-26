@@ -1,0 +1,28 @@
+{
+  "id": "recovery58-sites",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery58.md",
+  "topics": [
+    "MMP9",
+    "BCAN",
+    "ADAMTS4"
+  ],
+  "related": [
+    "finding:recovery58-bands",
+    "finding:recovery57-subtype"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "Brevican sites narrow the enzyme family",
+  "finding": "The brevican cleavage pattern distinguished an ADAMTS4-compatible Glu395–Ser396 site from the Ala360–Phe361 site preferred by several metalloproteinases. MMP9 was not among the positive enzymes for the latter assay.",
+  "limits": "These biochemical preferences cannot identify an active enzyme in brain from a single fragment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-10986281"
+  ],
+  "show_limits": true,
+  "pmid": "10986281",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 37
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery58-timing",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery58.md",
+  "topics": [
+    "PVALB",
+    "KCNC1",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:recovery58-ampar",
+    "finding:recovery57-anchor"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "Earlier Kv3 activation can cost the first spike",
+  "finding": "At fixed excitatory conductance in WT cortical PV cells, an added Kv3 conductance of 20 nS had no detected effect with half activation at −5 mV but reduced spike probability with half activation at −15 mV.",
+  "limits": "Eight cells and electrical simulation, without AUT00206 or Wwox loss. Do not equate the voltage settings with drug concentrations.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-35727131"
+  ],
+  "show_limits": true,
+  "pmid": "35727131",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 45
+}

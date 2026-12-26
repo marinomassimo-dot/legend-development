@@ -1,0 +1,31 @@
+{
+  "id": "recovery58-decision",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery58.md",
+  "topics": [
+    "PVALB",
+    "WWOX",
+    "AMPA",
+    "Inhibition"
+  ],
+  "related": [
+    "finding:recovery58-exposure",
+    "finding:recovery58-waveform",
+    "finding:recovery58-timing",
+    "finding:recovery58-assembly"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "Where a failed input would change the combination choice",
+  "finding": "If only natural afferents fail while replayed conductance and direct stimulation sustain output, investigate the excitatory input before adding fuel or reducing AMPA drive. If an identical conductance fails at threshold, redirect attention to intrinsic timing.",
+  "limits": "Imposed spikes cannot certify physiological recruitment. Reject the pair if recurrence falls while the normal first response or late inhibition per afferent command worsens.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-25754824"
+  ],
+  "show_limits": true,
+  "pmid": "25754824",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 57
+}

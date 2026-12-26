@@ -1,0 +1,31 @@
+{
+  "id": "recovery58-plat",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery58.md",
+  "topics": [
+    "PLAT",
+    "HAPLN1",
+    "Astrocytes",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery58-fork",
+    "finding:recovery57-plasmin"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "A candidate proteolytic branch has sparse support",
+  "finding": "Post hoc PLAT was 6.784 on matched astrocyte support with five versus 34 molecules in four versus 22 positive nuclei. Capping each at one molecule gave 5.287. One control nucleus accounts for 43% of the weighted control signal.",
+  "limits": "The opposite bulk hippocampal direction of 0.775 and cortical value of 1.166 argue against a general increase. Early astrocyte-enriched strata have no detected control expression.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus",
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 29
+}

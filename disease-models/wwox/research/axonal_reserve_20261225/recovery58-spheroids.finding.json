@@ -1,0 +1,29 @@
+{
+  "id": "recovery58-spheroids",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery58.md",
+  "topics": [
+    "HAPLN1",
+    "BCAN",
+    "SLC7A11",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery58-primary",
+    "finding:recovery57-assembly"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "A second reference reverses both matrix trends",
+  "finding": "In HepaCAM-enriched human spheroids, early to late median FPKM went from 0.100 to 1.145 for HAPLN1, 17.474 to 14.289 for BCAN and 15.417 to 24.643 for SLC7A11.",
+  "limits": "Early six columns, late four, all late columns from one line. The same-line HAPLN1 median starts at 0.174. The two references cannot calibrate a single developmental clock for HAPLN1.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "gse99951-ipsc-cortical-spheroids"
+  ],
+  "show_limits": true,
+  "pmid": "28817799",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 23
+}

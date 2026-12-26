@@ -1,0 +1,28 @@
+{
+  "id": "recovery58-rescue",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery58.md",
+  "topics": [
+    "KCNC1",
+    "PVALB",
+    "AUT00206"
+  ],
+  "related": [
+    "finding:recovery58-timing",
+    "finding:recovery58-wwox"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "The high-frequency comparison remains useful",
+  "finding": "AUT00206 improved PV firing fidelity at 40 and 80 Hz in Kcnc1-R320H heterozygous mice. In a separate heterologous assay WT half activation shifted from +13.1 to −1.1 mV.",
+  "limits": "Different channels, preparations and operating points. Neither the WWOX mechanism nor the identity of the Baylor intervention is established by this study.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-38266642"
+  ],
+  "show_limits": true,
+  "pmid": "38266642",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 47
+}

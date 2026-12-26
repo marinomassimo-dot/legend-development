@@ -1,0 +1,29 @@
+{
+  "id": "recovery58-modules",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery58.md",
+  "topics": [
+    "HAPLN1",
+    "WWOX",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery58-primary",
+    "finding:recovery58-spheroids",
+    "finding:recovery57-link"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "A weak early-state bias does not explain the magnitude of the link protein signal",
+  "finding": "With exact astrocyte marker, depth and state matching, the median Wwox loss/control contrast was 1.123 in 146 early genes and 0.984 in 80 late genes supported by at least 20 combined UMIs. HAPLN1 was 0.473. Eleven early and seven late genes were below 0.5.",
+  "limits": "Reference genes transfer by shared symbol and are correlated. No independent mice within either nuclear pool. Other genes also show large changes and a selective molecular lesion is not established.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 25
+}

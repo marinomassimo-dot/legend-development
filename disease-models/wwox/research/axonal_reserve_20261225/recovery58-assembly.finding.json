@@ -1,0 +1,28 @@
+{
+  "id": "recovery58-assembly",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery58.md",
+  "topics": [
+    "ACAN",
+    "HAPLN1",
+    "Perineuronal nets"
+  ],
+  "related": [
+    "finding:recovery58-bands",
+    "finding:recovery57-assembly"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "Anchoring can survive partial loss of hyaluronan binding",
+  "finding": "Aggrecan fragments lacking functional hyaluronan binding still retained 24.8% and 19.6% of normal immobilisation across four cultures.",
+  "limits": "Alternative anchoring routes are possible. Fragment measurements do not measure an intact PV net.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-40273987"
+  ],
+  "show_limits": true,
+  "pmid": "40273987",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 39
+}

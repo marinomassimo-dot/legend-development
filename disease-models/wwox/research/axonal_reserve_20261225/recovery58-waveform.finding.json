@@ -1,0 +1,28 @@
+{
+  "id": "recovery58-waveform",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery58.md",
+  "topics": [
+    "Glycolysis",
+    "Pyruvate",
+    "Calcium"
+  ],
+  "related": [
+    "finding:recovery58-rescue",
+    "finding:recovery57-local"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "A matched spike count may still give less release",
+  "finding": "Replaying a waveform obtained during glycolytic inhibition despite pyruvate lowered peak calcium current from 1.70 to 1.42 nA in control terminals. Charge declined from 0.75 to 0.71 pC.",
+  "limits": "Seven terminals, an excitatory synapse at reduced temperature. No direct PV measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-27605535"
+  ],
+  "show_limits": true,
+  "pmid": "27605535",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 49
+}

@@ -1,0 +1,30 @@
+{
+  "id": "recovery58-fork",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery58.md",
+  "topics": [
+    "SLC7A11",
+    "SLC1A2",
+    "ATP1A2",
+    "HAPLN1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery58-modules",
+    "finding:recovery55-sfn"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "Clearance, pump and cystine transcripts can diverge",
+  "finding": "On the same support, SLC7A11, ATP1A2 and SLC1A2 were 0.431, 0.591 and 1.314. Capping each nucleus at one observed molecule before library normalisation gave 0.505, 0.868 and 1.180.",
+  "limits": "The pump contrast attenuates strongly. A transcript ratio cannot rank activity, glutamate removal or antioxidant synthesis.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "gse158684-syn1-p17-hippocampus"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 27
+}

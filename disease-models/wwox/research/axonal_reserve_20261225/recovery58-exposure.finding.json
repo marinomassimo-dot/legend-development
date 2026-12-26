@@ -1,0 +1,28 @@
+{
+  "id": "recovery58-exposure",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery58.md",
+  "topics": [
+    "Perampanel",
+    "Exposure",
+    "AMPA"
+  ],
+  "related": [
+    "finding:recovery58-counter",
+    "finding:recovery57-mrs"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "Nominal bath concentration cannot define target exposure",
+  "finding": "Mean free plasma perampanel was 16.3 nM in a cohort of 87 children with refractory epilepsy. The lower bath concentration in the rat preparation is about 15 times this mean.",
+  "limits": "Different compartments, ages and exposures. This is a scale comparison only. The free concentration at PV synapses in WOREE and joint exposure with glutamine are unknown.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-37185798"
+  ],
+  "show_limits": true,
+  "pmid": "37185798",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 55
+}

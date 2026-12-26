@@ -1,0 +1,29 @@
+{
+  "id": "recovery58-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery58.md",
+  "topics": [
+    "NPTX2",
+    "GRIA1",
+    "GRIA4",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery58-wwox",
+    "finding:recovery56-organoid"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "The receptor signs do not transfer to one human line",
+  "finding": "In GSE156243, four KO and two WT organoid libraries, NPTX2, GRIA1 and GRIA4 relative to the same neuronal reference were 3.231, 1.850 and 3.553.",
+  "limits": "GRIA4 averaged only 0.606 versus 1.752 CPM. The matched sign for NPTX2 cannot establish matching receptor biology.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 17
+}

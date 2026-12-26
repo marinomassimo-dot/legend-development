@@ -1,0 +1,30 @@
+{
+  "id": "recovery58-wwox",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery58.md",
+  "topics": [
+    "WWOX",
+    "GRIA1",
+    "GRIA4",
+    "NPTX2"
+  ],
+  "related": [
+    "finding:recovery58-ampar",
+    "finding:recovery57-cell"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "The Wwox pattern challenges a simple pentraxin shortage",
+  "finding": "In P17 Syn1 hippocampus, coding Nptx2 rose 2.138-fold while Gria1 and Gria4 were 0.494 and 0.611. Relative to the geometric mean of SYN1, SNAP25, SYT1 and MAP2, ratios were 2.506, 0.579 and 0.716. In cortex the latter three ratios were 1.349, 0.819 and 0.937.",
+  "limits": "Three versus two and three versus four libraries. Increased transcript may reflect activity, compensation or a changed mixture. It cannot establish release, capture or synaptic recruitment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 15
+}

@@ -1,0 +1,30 @@
+{
+  "id": "recovery58-substrate",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery58.md",
+  "topics": [
+    "PLAT",
+    "PLG",
+    "SERPINI1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery58-plat",
+    "finding:recovery57-plasmin"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "An activator without measured substrate cannot establish a pathway",
+  "finding": "Bulk hippocampal PLG was undetected in controls and averaged 0.012 TPM after loss. SERPINI1 was 0.537 in hippocampus but 1.654 in cortex.",
+  "limits": "An extracellular supply cannot be ruled out from brain RNA. Activator, inhibitor, plasminogen and protease activity require separate readouts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 33
+}

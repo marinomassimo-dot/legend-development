@@ -1,0 +1,29 @@
+{
+  "id": "recovery58-primary",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery58.md",
+  "topics": [
+    "HAPLN1",
+    "BCAN",
+    "SLC7A11",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:recovery57-link",
+    "finding:nrfwindow-spheroid"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "Primary human cortical glia do not share one matrix trend",
+  "finding": "In GSE73721 median astrocyte expression from fetal to postnatal cortex went from 0.95 to 0.25 for HAPLN1, 8.25 to 12.30 for BCAN and 3.1 to 29.6 for SLC7A11.",
+  "limits": "Six versus twelve columns, not necessarily distinct donors. Low HAPLN1 and its higher signal in another cell class limit attribution.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-26687838"
+  ],
+  "show_limits": true,
+  "pmid": "26687838",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 21
+}

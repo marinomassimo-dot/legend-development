@@ -376,3 +376,9 @@ The immediate priority is a time-resolved comparison of protease activity, extra
 [Recruitment, vesicle supply and the matrix around inhibitory cells](../axonal_reserve_20261225/recovery57.md) · [Mechanism](2026-12-26.57.json) · [Delivery](delivery/2026-12-26.57.json)
 
 Compare glutamine with pyruvate only as a low-priority test of two measured bottlenecks. Creatine with glutamine stays on hold until loading is limiting. The more immediate question is whether excitatory input reaches inhibitory cells. A rise in PV marking or fast recurrence alone can be misleading.
+
+## 2026-12-26T23:56:10Z · Cycle 58
+
+[Assembly, cleavage and recruitment of inhibitory neurons](../axonal_reserve_20261225/recovery58.md) · [Mechanism](2026-12-26.58.json) · [Delivery](delivery/2026-12-26.58.json)
+
+Do not infer a general glutamate shortage or excess from tissue RNA. The first weak input and the recovery response must both survive. The glutamine plus perampanel comparison enters only on hold. The Kv3 plus pyruvate rationale weakens within hold. No intervention is established for WOREE.

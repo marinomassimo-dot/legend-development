@@ -1,0 +1,28 @@
+{
+  "id": "recovery58-counter",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery58.md",
+  "topics": [
+    "Perampanel",
+    "GABA",
+    "Interneurons"
+  ],
+  "related": [
+    "finding:recovery58-partner",
+    "finding:recovery58-ampar"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "Less recurrent activity can coincide with lost inhibition",
+  "finding": "In rat amygdala exposed to 4-aminopyridine, perampanel suppressed interneuron bursts and recurrent IPSPs while pyramidal spikes persisted. A similar effect was reported at 250 nM after about 30 minutes.",
+  "limits": "Small samples, physiologically classified interneurons. Loss of synchronised inhibitory events may also interrupt ictal oscillations. This is not a PV-specific treatment result.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-32901915"
+  ],
+  "show_limits": true,
+  "pmid": "32901915",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 53
+}

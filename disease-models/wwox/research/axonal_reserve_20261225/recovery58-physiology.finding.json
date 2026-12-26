@@ -1,0 +1,28 @@
+{
+  "id": "recovery58-physiology",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery58.md",
+  "topics": [
+    "BCAN",
+    "ADAMTS4",
+    "Synaptic plasticity"
+  ],
+  "related": [
+    "finding:recovery58-sites",
+    "finding:recovery58-assembly"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "Physiological remodelling also generates fragments",
+  "finding": "After chemical potentiation the brevican neoepitope rose to 1.49 times baseline at 15 minutes. TIMP3 attenuated protrusion growth from 17.94 to 15.06 per ten micrometres, compared with 13.63 at baseline.",
+  "limits": "No detected early LTP difference. Diffuse pyramidal matrix and net-bearing PV cells need separate interpretation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-41261283"
+  ],
+  "show_limits": true,
+  "pmid": "41261283",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 41
+}

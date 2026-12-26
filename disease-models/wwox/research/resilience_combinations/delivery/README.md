@@ -4,6 +4,12 @@
 
 From cycle 55 onwards, the shared time in delivery method field `updated_at` records the UTC assessment instant for both rankings. Atlas shows it in Rome time and UTC. The separate Atlas revision time describes the source revision. Earlier reviews retain their recorded dates. The table contains research combinations only. Absorption, target exposure, sustained function and efficacy in WOREE are separate questions.
 
+### Cycle 58 · 2026-12-26 23:56:10 UTC
+
+[Galeno order](2026-12-26.58.json) · [Mechanism order](../2026-12-26.58.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery58.md)
+
+The AMPA antagonist and precursor pair is held. Preserving recruitment of inhibition at weak input is a distinct requirement.
+
 ### Cycle 57 · 2026-12-26 23:48:36 UTC
 
 [Galeno order](2026-12-26.57.json) · [Mechanism order](../2026-12-26.57.json) · [Four lines of evidence](../../axonal_reserve_20261225/recovery57.md)

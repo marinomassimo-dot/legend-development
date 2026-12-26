@@ -1,0 +1,29 @@
+{
+  "id": "recovery58-bands",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery58.md",
+  "topics": [
+    "PLAT",
+    "Plasmin",
+    "ADAMTS4",
+    "ACAN"
+  ],
+  "related": [
+    "finding:recovery58-substrate",
+    "finding:recovery57-plasmin"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "A shared pair of bands does not identify a protease",
+  "finding": "Plasmin and ADAMTS4 yielded similar 55 and 65 kDa aggrecan bands with 51% and 66% precursor loss respectively. Conditional PV tPA loss increased net density in sensory cortex.",
+  "limits": "Same source family as the preceding cycle. The cell-specific intervention does not identify the source of a glial transcript signal.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-36199089"
+  ],
+  "show_limits": true,
+  "pmid": "36199089",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 35
+}

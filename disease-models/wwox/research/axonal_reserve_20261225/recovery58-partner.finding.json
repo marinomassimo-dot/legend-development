@@ -1,0 +1,28 @@
+{
+  "id": "recovery58-partner",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery58.md",
+  "topics": [
+    "Perampanel",
+    "AMPA",
+    "Glutamine"
+  ],
+  "related": [
+    "finding:recovery58-transfer",
+    "finding:recovery57-excitatory"
+  ],
+  "context": "Research review 58. When excitation falls, does the circuit preserve recruitment of inhibition and the extracellular anchors that support it?",
+  "endpoint": "A possible intensity-dependent effect remains a conditional comparison",
+  "finding": "Perampanel showed stronger desynchronisation of early AMPA currents under high glutamate and strong stimulation. Weak input could behave differently.",
+  "limits": "Synaptic cleft glutamate after precursor administration is unknown. This does not identify a window in which recurrent excitation is suppressed selectively.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.58",
+  "evidence_sets": [
+    "pmid-41866772"
+  ],
+  "show_limits": true,
+  "pmid": "41866772",
+  "source_blob": "bb3161aa188d5a288a54f08d35c196b8a3bcf88f",
+  "line": 51
+}
