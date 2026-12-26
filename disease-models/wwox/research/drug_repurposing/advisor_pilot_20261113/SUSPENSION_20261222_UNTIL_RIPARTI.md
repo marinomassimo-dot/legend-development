@@ -14,7 +14,7 @@ Both were acted on. **This file exists because the four scheduled triggers that 
 cancelled to honour the suspension, and their prompts existed nowhere but one chat session.** On
 2026-12-22 the Orchestrator spent part of a turn looking for the prompt of recall cron `50151e9f` and
 found it defined nowhere, so it could not be re-armed; re-arming it would have meant inventing the text.
-**That must not happen to these four.** Their texts are reproduced below in full.
+Three prompt bodies survive below. The evening recap survives only as a fragment.
 
 ---
 
@@ -56,6 +56,11 @@ as the cause: `--fallback-model` is an *availability* fallback ("when the main m
 unavailable"), not a safeguard path; and `modelSettings` holds entries only for `claude-opus-5-5` and
 `claude-sonnet-5-5`, i.e. nothing for 5.6, so no effort level is pinned for the model he selected.
 
+**Verification after an authorised restart.** Compare the selected identifier with the resolved model
+reported for the same request in the same session. Record any reported fallback reason. A saved
+default, an alias or a commit attribution alone cannot establish what ran. If the resolved identifier
+is unavailable, leave the discrepancy open. No restart is authorised by this check.
+
 ## Open work, carried but NOT to be started before `RIPARTI`
 
 - **The myelin question**, the most promising open scientific thread: does the myelin deficit follow
@@ -88,10 +93,10 @@ unavailable"), not a safeguard path; and `modelSettings` holds entries only for 
 
 ---
 
-# The four cancelled triggers, verbatim, for re-arming on `RIPARTI`
+# Archived records of the four cancelled triggers
 
-All four were **session-only** and were created by the ADV host. Re-create with `CronCreate` using the
-schedules and prompt texts below, exactly as written.
+All four were **session-only**. After `RIPARTI`, check the original text, dependencies and schedule
+before any re-arming. The recap requires operator input. The separate recall prompt is still missing.
 
 ## 1 — `e9289a30` · evening recap · `2 19,20 * * *` (UTC)
 
