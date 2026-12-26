@@ -294,3 +294,63 @@ The most economical next comparison still uses two active ingredients. The tripl
 [Which observation would change the first comparison?](../axonal_reserve_20261225/recovery44.md) · [Mechanism](2026-12-26.44.json) · [Delivery](delivery/2026-12-26.44.json)
 
 For impaired GSH synthesis use the four-condition comparison. For intact GSH with persistent peroxide stress, check enzyme activity and compartment first. For an isolated PCr deficit use measured loading and a post-load substrate. If inhibition fails independently of both, investigate the receiving cell. No group has established therapeutic exposure or benefit in WOREE.
+
+## 26 December · Review 45
+
+[Low GPX1 and the selenium question](../axonal_reserve_20261225/recovery45.md) · [Mechanism](2026-12-26.45.json) · [Delivery](delivery/2026-12-26.45.json)
+
+Measure enzyme-specific activity at equal substrate availability, then compare native GSH turnover. A selective GPX1 result directs the next question towards protein regulation or damage. Multiple low activities justify checking transport and incorporation.
+
+## 26 December · Review 46
+
+[Can an uptake defect mimic Wwox loss?](../axonal_reserve_20261225/recovery46.md) · [Mechanism](2026-12-26.46.json) · [Delivery](delivery/2026-12-26.46.json)
+
+A bulk serum or whole-brain measurement would leave the main ambiguity intact. Prioritise synaptic delivery and incorporation before introducing the pair.
+
+## 26 December · Review 47
+
+[Does limited glutathione synthesis explain GPX1?](../axonal_reserve_20261225/recovery47.md) · [Mechanism](2026-12-26.47.json) · [Delivery](delivery/2026-12-26.47.json)
+
+Retain the four conditions as the first redox comparison. If GSH rises while peroxide removal stays slow, redirect the next comparison to utilisation. The Gclm result offers a discriminator with limited independent support.
+
+## 26 December · Review 48
+
+[Soluble peroxide and membrane injury](../axonal_reserve_20261225/recovery48.md) · [Mechanism](2026-12-26.48.json) · [Delivery](delivery/2026-12-26.48.json)
+
+Prioritise GPX4 activity as the comparator for lipid injury even though GPX1 is the stronger directly observed PV RNA lead. In the assay, identify the cell lineage independently of current PV expression.
+
+## 26 December · Review 49
+
+[Could less susceptible membrane conceal a defect?](../axonal_reserve_20261225/recovery49.md) · [Mechanism](2026-12-26.49.json) · [Delivery](delivery/2026-12-26.49.json)
+
+Measure the oxidised fraction and absolute oxidised load together with parent lipid abundance per viable cell. A lower absolute signal at unchanged fraction with fewer parent molecules supports remodelling. Check function separately.
+
+## 26 December · Review 50
+
+[Where selenium exposure stops being informative](../axonal_reserve_20261225/recovery50.md) · [Mechanism](2026-12-26.50.json) · [Delivery](delivery/2026-12-26.50.json)
+
+Both selenium pairs stay outside the active order. If a deficit is established, correction alone provides the essential benchmark. An apparent benefit confined to depleted controls would close the WWOX-specific rationale.
+
+## 26 December · Review 51
+
+[When extra GPX1 helps and when it may interfere](../axonal_reserve_20261225/recovery51.md) · [Mechanism](2026-12-26.51.json) · [Delivery](delivery/2026-12-26.51.json)
+
+Record the initial input, late absolute output, second response and later plasticity separately. Protection that depends on a weaker first recruitment or loss of adaptation fails the functional criterion.
+
+## 26 December · Review 52
+
+[Can the chloride disturbance precede the redox marker?](../axonal_reserve_20261225/recovery52.md) · [Mechanism](2026-12-26.52.json) · [Delivery](delivery/2026-12-26.52.json)
+
+The strongest challenge to a single upstream selenium explanation comes from convergence on Gpx1 after other perturbations. Compare onset of peroxide accumulation with chloride recovery in each cell type. A synaptic change leading surface KCC2 loss redirects the next comparison.
+
+## 26 December · Review 53
+
+[Could redox defence compete with local inhibition?](../axonal_reserve_20261225/recovery53.md) · [Mechanism](2026-12-26.53.json) · [Delivery](delivery/2026-12-26.53.json)
+
+Prioritise a direct receptor response if ATP and transmitter delivery have recovered but inhibition remains weak. If conductance is intact and native chloride recovers slowly, return to transporter and ion gradients. This new connection is a hypothesis across experimental systems.
+
+## 26 December · Review 54
+
+[What would change the first comparison now?](../axonal_reserve_20261225/recovery54.md) · [Mechanism](2026-12-26.54.json) · [Delivery](delivery/2026-12-26.54.json)
+
+No change to the order of the 33 active comparisons. The two selenium pairs bring holds to 18. NAC plus sulforaphane and nicotinamide plus pyruvate remain tied for the first mechanistic question. The exposure-adjusted leaders remain nicotinamide plus creatine and vitamins C plus E. No joint benefit in WOREE is established.

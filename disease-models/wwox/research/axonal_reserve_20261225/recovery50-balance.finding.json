@@ -1,0 +1,28 @@
+{
+  "id": "recovery50-balance",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery50.md",
+  "topics": [
+    "Selenium",
+    "Sodium selenite",
+    "Exposure"
+  ],
+  "related": [
+    "finding:recovery45-serum",
+    "finding:recovery48-heart"
+  ],
+  "context": "Research review 50. Can a favourable absorption percentage or brain response in a deficient mouse justify prioritising either pair?",
+  "endpoint": "Absorption and retention diverge",
+  "finding": "In an infant formula isotope study apparent absorption was 73.4% from selenite and 97.1% from selenate. Apparent retention was 63.7% and 60.7% respectively, with no detected difference.",
+  "limits": "Balance measurements include urinary elimination. They cannot establish neuronal delivery, chemical equivalence or a WOREE requirement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.50",
+  "evidence_sets": [
+    "pmid-11756642"
+  ],
+  "show_limits": true,
+  "pmid": "11756642",
+  "source_blob": "7514efae348f2c9f407d0ce63e66de30839dd977",
+  "line": 7
+}

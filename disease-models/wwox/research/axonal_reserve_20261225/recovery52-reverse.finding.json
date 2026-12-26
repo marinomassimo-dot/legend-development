@@ -1,0 +1,29 @@
+{
+  "id": "recovery52-reverse",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery52.md",
+  "topics": [
+    "KCC2",
+    "SLC12A5",
+    "WNK1",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery52-converge",
+    "finding:recovery40-contact"
+  ],
+  "context": "Research review 52. A similar marker can follow a distinct upstream lesion. Which changes distinguish the two guide groups?",
+  "endpoint": "Synaptic changes can precede transporter redistribution",
+  "finding": "GABA-A blockade reduced neuronal surface KCC2 to 78 ± 9% of control without a detected decrease in total protein. WNK1 signalling was implicated.",
+  "limits": "Figures 4 and 6–8, especially 7c–e. Acute receptor blockade differs from WWOX loss. Stable RNA cannot settle surface transport or the direction of causation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.52",
+  "evidence_sets": [
+    "pmid-29176664"
+  ],
+  "show_limits": true,
+  "pmid": "29176664",
+  "source_blob": "89fdb906e3433f187646e526fb1c1517b3ea1d3a",
+  "line": 9
+}

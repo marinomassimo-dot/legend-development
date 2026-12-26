@@ -1,0 +1,28 @@
+{
+  "id": "recovery50-chemistry",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery50.md",
+  "topics": [
+    "Sodium selenite",
+    "NAC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery45-serum",
+    "finding:recovery50-prevention"
+  ],
+  "context": "Research review 50. Can a favourable absorption percentage or brain response in a deficient mouse justify prioritising either pair?",
+  "endpoint": "A thiol can change the exposure itself",
+  "finding": "Pretreatment with NAC or GSH before selenite reduced viability below 10% relative to the corresponding thiol-only groups in transformed cell lines.",
+  "limits": "Figure 3. A high experimental exposure and a sensitive system flag a chemical interaction. This cannot estimate risk at human nutritional exposure or prove neuronal antagonism.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.50",
+  "evidence_sets": [
+    "pmid-22594686"
+  ],
+  "show_limits": true,
+  "pmid": "22594686",
+  "source_blob": "7514efae348f2c9f407d0ce63e66de30839dd977",
+  "line": 11
+}

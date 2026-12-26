@@ -1,0 +1,29 @@
+{
+  "id": "recovery53-receptor",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery53.md",
+  "topics": [
+    "GAPDH",
+    "GABA",
+    "ATP",
+    "Glycolysis"
+  ],
+  "related": [
+    "finding:recovery52-reverse",
+    "finding:recovery40-catalysis"
+  ],
+  "context": "Research review 53. A receptor can lose function even when ATP is supplied. Could a shift in local glucose use compete with maintenance of inhibition?",
+  "endpoint": "A receptor-associated energy requirement",
+  "finding": "At 30 minutes cortical neuronal GABA responses retained about 21% of maximum with intracellular ATP supplied, 79% with added glyceraldehyde 3-phosphate and 53% with added NADH. Blocking GAPDH activity abolished the substrate effect.",
+  "limits": "Figures 5B and 6. Dissociated cells, current rundown and a nonselective inhibitor. These experiments compare neither creatine nor KCC2 transport.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.53",
+  "evidence_sets": [
+    "pmid-15342727"
+  ],
+  "show_limits": true,
+  "pmid": "15342727",
+  "source_blob": "b9496e70b147d5e8b81100b21b69b691c500f16a",
+  "line": 7
+}

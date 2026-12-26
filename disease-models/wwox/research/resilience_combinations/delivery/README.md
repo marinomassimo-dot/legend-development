@@ -1,6 +1,15 @@
-# Delivery-adjusted research priorities | Reviews 35–44
+# Delivery-adjusted research priorities | Reviews 45–54
 
-## Current decision
+The [current order](2026-12-26.54.json) and [mechanism review](../2026-12-26.54.json) contain 51 comparisons. Thirty-three remain active. The [decision history](../axonal_reserve_20261225/selenium_decisions.tsv) records the scientific and delivery effects at each review. Two new pairs are on hold.
+
+- Sodium selenite with NAC has peripheral human data in an unrelated condition. Sodium selenite with vitamin E has mouse cardiac data with an injected ester. Neither establishes joint neuronal exposure or a reversible selenium deficit in WOREE. See [review 50](../axonal_reserve_20261225/recovery50.md).
+- NAC with sulforaphane remains in B. Creatine with pyruvate remains in C. The need for a substrate and the ability to deliver it to an active synapse are separate decisions. The new redox and receptor hypotheses do not change a route classification.
+- Nicotinamide with creatine and vitamins C with E remain tied in A. Requiring joint human central evidence removes the former. Requiring transfer beyond a low baseline also removes the latter. These priorities describe laboratory comparisons only.
+
+## Historical reference · Reviews 35–44
+
+
+### Decision at review 44
 
 The [current order](2026-12-26.44.json) includes the 49 comparisons in the [mechanism review](../2026-12-26.44.json). The [decision history](../axonal_reserve_20261225/bridge_decisions.tsv) shows each targeted change. Galeno reviewed the new compounds, combinations and clinical exposure context. The same rule recomputes all ranks after each decision. A change to a component assessment applies to every row using it. Ties can change a position without changing the level of support.
 

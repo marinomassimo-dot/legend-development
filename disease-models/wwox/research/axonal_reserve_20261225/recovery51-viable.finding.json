@@ -1,0 +1,28 @@
+{
+  "id": "recovery51-viable",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery51.md",
+  "topics": [
+    "GPX1",
+    "Synaptic recovery",
+    "Hypoxia"
+  ],
+  "related": [
+    "finding:recovery47-timing",
+    "finding:recovery50-prevention"
+  ],
+  "context": "Research review 51. Can peroxide handling improve a second response without suppressing a useful adaptive signal?",
+  "endpoint": "A second challenge with a functional endpoint",
+  "finding": "After a second hypoxic episode, 89 ± 7% of GPX1 transgenic mouse hippocampal slices versus 17 ± 7% of controls could generate a CA1 EPSP of at least 3 mV.",
+  "limits": "Figure 2B, 18 slices per arm across six experiments. Stimulus strength could increase. This is a thresholded fraction of slices under severe stress. It cannot establish normal repeated inhibition at fixed input.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.51",
+  "evidence_sets": [
+    "pmid-10759548"
+  ],
+  "show_limits": true,
+  "pmid": "10759548",
+  "source_blob": "df224f3d1c71e8a56bce01528df9fde0593ab4c4",
+  "line": 7
+}

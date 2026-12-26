@@ -1,0 +1,30 @@
+{
+  "id": "recovery50-prevention",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery50.md",
+  "topics": [
+    "SELENOP",
+    "GPX1",
+    "PVALB",
+    "Selenium",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery46-terminal",
+    "finding:recovery50-balance"
+  ],
+  "context": "Research review 50. Can a favourable absorption percentage or brain response in a deficient mouse justify prioritising either pair?",
+  "endpoint": "A real rescue with a defined delivery lesion",
+  "finding": "Selenop-null mice showed reduced somatosensory PV labelling at P35 but no detected loss at P16. Early selenium support prevented seizures. A separate biochemical comparison restored brain GPX1 activity while MSRB recovery was incomplete.",
+  "limits": "Figures 3–6. Prevention with a known delivery lesion leaves established disease, GPX1 mediation and the WWOX context unresolved.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.50",
+  "evidence_sets": [
+    "pmid-36182809"
+  ],
+  "show_limits": true,
+  "pmid": "36182809",
+  "source_blob": "7514efae348f2c9f407d0ce63e66de30839dd977",
+  "line": 9
+}

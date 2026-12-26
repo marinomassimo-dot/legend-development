@@ -1,0 +1,29 @@
+{
+  "id": "recovery52-side",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery52.md",
+  "topics": [
+    "KCC2",
+    "PVALB",
+    "GABA",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery52-reverse",
+    "finding:recovery41-driving"
+  ],
+  "context": "Research review 52. A similar marker can follow a distinct upstream lesion. Which changes distinguish the two guide groups?",
+  "endpoint": "Which cell receives inhibition matters",
+  "finding": "PV-restricted Kcc2 disruption increased spontaneous inhibitory event frequency in CA1 pyramidal cells, with miniature events unchanged and greater susceptibility to provoked seizures.",
+  "limits": "Figures 2–4. Six mice per arm for spontaneous currents. More events do not establish greater circuit protection. PV-cell chloride and recipient-cell chloride require separate assessment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.52",
+  "evidence_sets": [
+    "pmid-35185464"
+  ],
+  "show_limits": true,
+  "pmid": "35185464",
+  "source_blob": "89fdb906e3433f187646e526fb1c1517b3ea1d3a",
+  "line": 11
+}

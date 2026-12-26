@@ -1,0 +1,28 @@
+{
+  "id": "recovery45-serum",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery45.md",
+  "topics": [
+    "Sodium selenite",
+    "NAC",
+    "GPX1",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery45-inversion"
+  ],
+  "context": "Research review 45. Would limited selenium delivery or incorporation explain the Wwox-associated signal in predicted cortical PV cells?",
+  "endpoint": "An exact pair has a peripheral result",
+  "finding": "In 24 adults with HIV assigned to immediate or deferred oral sodium selenite plus NAC, serum selenium increased. Changes in erythrocyte GPx and plasma GSH did not separate the groups.",
+  "limits": "Page 393. No individual component arms, neuronal assay or WOREE comparison. Lack of separation leaves uncertainty.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.45",
+  "evidence_sets": [
+    "pmid-9650013"
+  ],
+  "show_limits": true,
+  "pmid": "9650013",
+  "source_blob": "f386fb52ca892e07fd87a69f69f2d6ee191cf32b",
+  "line": 11
+}

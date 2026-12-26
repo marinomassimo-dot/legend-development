@@ -1,0 +1,31 @@
+{
+  "id": "recovery45-selective",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery45.md",
+  "topics": [
+    "WWOX",
+    "GPX1",
+    "SELENOW",
+    "LRP8",
+    "SEPSECS",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery39-signal",
+    "finding:recovery44-fork"
+  ],
+  "context": "Research review 45. Would limited selenium delivery or incorporation explain the Wwox-associated signal in predicted cortical PV cells?",
+  "endpoint": "A selective RNA contrast",
+  "finding": "Against the average of both control arms, Gpx1 was 0.530 in Wwox-guide PV nuclei. Leaving out each litter gave 0.415–0.594. Lrp8 was 1.029, Selenow 1.010 and the sum of five insertion-pathway transcripts 0.979.",
+  "limits": "Just 23 Gpx1 molecules on guide support. The sum can hide opposite changes. RNA cannot quantify incorporated selenium or catalytic activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.45",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "f386fb52ca892e07fd87a69f69f2d6ee191cf32b",
+  "line": 7
+}

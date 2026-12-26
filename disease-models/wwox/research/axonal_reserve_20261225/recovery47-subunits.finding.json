@@ -1,0 +1,29 @@
+{
+  "id": "recovery47-subunits",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery47.md",
+  "topics": [
+    "GCLM",
+    "GCLC",
+    "GPX1",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery46-support",
+    "finding:recovery39-selection"
+  ],
+  "context": "Research review 47. Does perturbing either GCL subunit reproduce the PV pattern?",
+  "endpoint": "The two subunit perturbations differ",
+  "finding": "PV Gclc and Gclm ratios in the Wwox arm were 0.811 and 0.809 versus the mean control. Gclm guides gave own-target RNA 0.560 and Gpx1 0.760. Gclc guides gave 0.743 and 1.049 respectively.",
+  "limits": "The two manipulations differ in apparent target reduction. Each comparison has weight 74 with separately selected controls. The pattern cannot assign a privileged causal role to GCLM.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.47",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "5d2fd5989f5162becbde98ce7d532ca8d01d7894",
+  "line": 7
+}

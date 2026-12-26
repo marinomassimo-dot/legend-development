@@ -1,0 +1,32 @@
+{
+  "id": "recovery54-redox",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery54.md",
+  "topics": [
+    "WWOX",
+    "NAC",
+    "Sulforaphane",
+    "GPX1",
+    "GPX4"
+  ],
+  "related": [
+    "finding:recovery45-selective",
+    "finding:recovery47-matched",
+    "finding:recovery49-cross",
+    "finding:recovery50-chemistry"
+  ],
+  "context": "Research review 54. Choose the next comparison from the first process that fails during repeated activity. What evidence would retire it?",
+  "endpoint": "First redox comparison",
+  "finding": "If new glutathione is low and induction remains possible, compare control, NAC, sulforaphane and both. If new GSH recovers without peroxide clearance, check GPX1 activity. If membrane damage persists, check GPX4, susceptible lipids and quinol recycling.",
+  "limits": "The PV data nominate a test. They do not predict benefit. Lower extracellular glutamate from fewer spikes or fewer surviving cells would fail the criterion.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.54",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "9caf6b93efd78b27f4bf39828658845dd2fede91",
+  "line": 9
+}

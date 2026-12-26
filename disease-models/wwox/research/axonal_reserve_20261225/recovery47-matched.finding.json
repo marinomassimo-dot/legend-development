@@ -1,0 +1,28 @@
+{
+  "id": "recovery47-matched",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery47.md",
+  "topics": [
+    "GCLM",
+    "GCLC",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery47-subunits"
+  ],
+  "context": "Research review 47. Does perturbing either GCL subunit reproduce the PV pattern?",
+  "endpoint": "A misleading negative control",
+  "finding": "On five-bin four-arm support the Gclc-guide group had Gclc 1.000 of controls. Its near-control Gpx1 provides little leverage against synthesis dependence. On corresponding Gclm support the Gpx1 comparison has only seven molecules per guide group.",
+  "limits": "Requiring shared support can remove the evidence that the perturbation worked. Verify GCL activity, new GSH and GPX1 turnover together.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.47",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "5d2fd5989f5162becbde98ce7d532ca8d01d7894",
+  "line": 9
+}

@@ -1,0 +1,28 @@
+{
+  "id": "recovery45-inversion",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery45.md",
+  "topics": [
+    "GPX1",
+    "GPX4",
+    "SCLY",
+    "Selenium"
+  ],
+  "related": [
+    "finding:recovery45-selective"
+  ],
+  "context": "Research review 45. Would limited selenium delivery or incorporation explain the Wwox-associated signal in predicted cortical PV cells?",
+  "endpoint": "Protein and RNA can move apart",
+  "finding": "In low-selenium Scly-null mouse brain, Gpx1 and Gpx4 RNA rose while the proteins reached about 37% and 60% of diet-matched WT. Brain GPx activity was 43% of WT.",
+  "limits": "Figures 8–10 distinguish whole brain from serum. Loss of recycling under dietary restriction differs from WWOX loss. A normal RNA panel cannot exclude low enzyme activity.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.45",
+  "evidence_sets": [
+    "pmid-22487427"
+  ],
+  "show_limits": true,
+  "pmid": "22487427",
+  "source_blob": "f386fb52ca892e07fd87a69f69f2d6ee191cf32b",
+  "line": 9
+}

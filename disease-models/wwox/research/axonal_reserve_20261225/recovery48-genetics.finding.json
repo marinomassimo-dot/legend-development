@@ -1,0 +1,29 @@
+{
+  "id": "recovery48-genetics",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery48.md",
+  "topics": [
+    "GPX4",
+    "PVALB",
+    "Selenium",
+    "Vitamin E"
+  ],
+  "related": [
+    "finding:recovery47-timing",
+    "finding:recovery45-inversion"
+  ],
+  "context": "Research review 48. Which genetic evidence most directly supports a selenium-dependent vulnerability of PV interneurons?",
+  "endpoint": "A partial genetic reproduction",
+  "finding": "Neuronal Gpx4 loss reproduced part of the cortical PV-marker deficit seen with broader loss of neuronal selenoprotein synthesis. Combined selenium and vitamin E deprivation also reduced PV labelling in cortical cultures with GAD67 preserved.",
+  "limits": "Figures 2–5 and supplement. The early spontaneous discharges were measured in the broader Trsp model. Marker loss can reflect maturation. Cell autonomy and a WWOX mechanism remain open.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.48",
+  "evidence_sets": [
+    "pmid-19890015"
+  ],
+  "show_limits": true,
+  "pmid": "19890015",
+  "source_blob": "1c12f458eca9b25e436a1b25ad9f3ccef593eeba",
+  "line": 7
+}

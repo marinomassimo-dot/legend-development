@@ -1,0 +1,27 @@
+{
+  "id": "recovery46-support",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery46.md",
+  "topics": [
+    "LRP8",
+    "WWOX",
+    "GPX1"
+  ],
+  "related": [
+    "finding:recovery46-parallel"
+  ],
+  "context": "Research review 46. Compare the uptake receptor perturbation with Wwox on separate and shared support. Does the answer change?",
+  "endpoint": "The apparent separation is unstable",
+  "finding": "Requiring the same strata for both guides and both controls, Gpx1 relative to mean control was 0.536 versus 0.922 without depth bins and 0.519 versus 0.484 with five bins. The matched weight fell from 60 to 28 per arm.",
+  "limits": "The stricter comparison has nine versus seven guide molecules. Its direct Wwox to Lrp8 ratio spans 0.765–1.680 across litter omissions. Neither a shared defect nor exclusion of the transport route follows.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.46",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "9a3f7b99860c0ed368b1a3819adf4cf3c6555049",
+  "line": 9
+}

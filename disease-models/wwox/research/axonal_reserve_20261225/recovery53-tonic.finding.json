@@ -1,0 +1,28 @@
+{
+  "id": "recovery53-tonic",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery53.md",
+  "topics": [
+    "Hydrogen peroxide",
+    "GABA",
+    "GPX1"
+  ],
+  "related": [
+    "finding:recovery53-receptor",
+    "finding:recovery51-adapt"
+  ],
+  "context": "Research review 53. A receptor can lose function even when ATP is supplied. Could a shift in local glucose use compete with maintenance of inhibition?",
+  "endpoint": "A peroxide signal can also sustain tonic current",
+  "finding": "Hydrogen peroxide increased tonic GABA-A current in mouse hippocampal preparations. The effect involved an extracellular oxidative reaction and increased GABA potency at low agonist concentrations.",
+  "limits": "Acute exogenous peroxide differs from a change in intracellular GPX1. Separate tonic current and evoked synaptic inhibition.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.53",
+  "evidence_sets": [
+    "pmid-25100596"
+  ],
+  "show_limits": true,
+  "pmid": "25100596",
+  "source_blob": "b9496e70b147d5e8b81100b21b69b691c500f16a",
+  "line": 11
+}

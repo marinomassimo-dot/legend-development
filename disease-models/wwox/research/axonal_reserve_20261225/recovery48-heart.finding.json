@@ -1,0 +1,28 @@
+{
+  "id": "recovery48-heart",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery48.md",
+  "topics": [
+    "Sodium selenite",
+    "Vitamin E",
+    "GPX4"
+  ],
+  "related": [
+    "finding:recovery48-background",
+    "finding:recovery45-serum"
+  ],
+  "context": "Research review 48. Which genetic evidence most directly supports a selenium-dependent vulnerability of PV interneurons?",
+  "endpoint": "The closest combination signal uses another organ",
+  "finding": "In iron-loaded mice, combined oral selenite and injected tocopherol acetate produced higher cardiac GPx activity than either alone, five per group.",
+  "limits": "Different tissue, ester and route. No neuronal GPX4-specific result or interaction estimate. The proposed oral comparison remains unverified.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.48",
+  "evidence_sets": [
+    "pmid-9706279"
+  ],
+  "show_limits": true,
+  "pmid": "9706279",
+  "source_blob": "1c12f458eca9b25e436a1b25ad9f3ccef593eeba",
+  "line": 11
+}

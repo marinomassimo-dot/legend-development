@@ -1,0 +1,34 @@
+{
+  "id": "recovery53-conflict",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery53.md",
+  "topics": [
+    "GAPDH",
+    "GABA",
+    "NADPH",
+    "KCC2",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery53-receptor",
+    "finding:recovery53-divert",
+    "finding:recovery53-tonic",
+    "finding:recovery52-converge"
+  ],
+  "context": "Research review 53. A receptor can lose function even when ATP is supplied. Could a shift in local glucose use compete with maintenance of inhibition?",
+  "endpoint": "A competing demand in the receiving cell",
+  "finding": "If peroxide temporarily diverts glucose away from receptor-associated glycolysis, NADPH could recover while postsynaptic conductance fades at fixed chloride. The Wwox spontaneous current deficit under imposed chloride makes this alternative measurable.",
+  "limits": "Figures 4G–H and internal solution. The study measured none of the proposed metabolic coupling. A preserved direct GABA response with failed axonal recruitment would redirect the investigation upstream.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.53",
+  "evidence_sets": [
+    "pmid-34634460",
+    "pmid-37024754",
+    "pmid-15342727"
+  ],
+  "show_limits": true,
+  "pmid": "34634460",
+  "source_blob": "b9496e70b147d5e8b81100b21b69b691c500f16a",
+  "line": 13
+}

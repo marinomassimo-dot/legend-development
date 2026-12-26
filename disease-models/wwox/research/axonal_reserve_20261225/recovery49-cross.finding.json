@@ -1,0 +1,32 @@
+{
+  "id": "recovery49-cross",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery49.md",
+  "topics": [
+    "GPX1",
+    "GPX4",
+    "ACSL4",
+    "LPCAT3",
+    "AIFM2"
+  ],
+  "related": [
+    "finding:recovery49-remodel",
+    "finding:recovery39-transfer"
+  ],
+  "context": "Research review 49. Lower lipid oxidation could reflect fewer susceptible lipids. Do substrate and defence transcripts move together?",
+  "endpoint": "An adverse transfer check",
+  "finding": "In Syn1 hippocampus, cortex and human organoids respectively, loss/control of within-library ACSL4/GPX4 was 1.685, 1.314 and 0.821. GPX1/GPX4 was 1.990, 1.197 and 0.894. Every single omission retained those directions.",
+  "limits": "Bulk coding mouse TPM and human gene counts reflect different cells, development and assays. Relative to four neuronal markers GPX4 was 0.586, 0.858 and 1.077. No ubiquitous selenium signature.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.49",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "50402313fa9a7e2a564b53014c9c0198b3632b0c",
+  "line": 11
+}

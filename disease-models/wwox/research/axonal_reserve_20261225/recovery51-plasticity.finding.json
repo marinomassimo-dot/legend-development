@@ -1,0 +1,28 @@
+{
+  "id": "recovery51-plasticity",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery51.md",
+  "topics": [
+    "SELENOP",
+    "Synaptic recovery",
+    "Plasticity"
+  ],
+  "related": [
+    "finding:recovery51-viable",
+    "finding:recovery46-terminal"
+  ],
+  "context": "Research review 51. Can peroxide handling improve a second response without suppressing a useful adaptive signal?",
+  "endpoint": "Early strength can conceal a later failure",
+  "finding": "In Selenop-null mice on selenium-rich diet a larger initial CA1 response for a given fibre volley coexisted with absent potentiation after two high-frequency trains. Dietary deprivation in WT impaired potentiation while sparing paired-pulse facilitation.",
+  "limits": "Figures 5–6 share WT controls. Plasticity, survival and repeat transmission answer different questions. Separate genotype from diet.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.51",
+  "evidence_sets": [
+    "pmid-16984644"
+  ],
+  "show_limits": true,
+  "pmid": "16984644",
+  "source_blob": "df224f3d1c71e8a56bce01528df9fde0593ab4c4",
+  "line": 11
+}

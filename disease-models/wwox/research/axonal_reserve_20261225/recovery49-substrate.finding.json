@@ -1,0 +1,28 @@
+{
+  "id": "recovery49-substrate",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery49.md",
+  "topics": [
+    "ACSL4",
+    "LPCAT3",
+    "GPX4",
+    "Ferroptosis"
+  ],
+  "related": [
+    "finding:recovery48-genetics"
+  ],
+  "context": "Research review 49. Lower lipid oxidation could reflect fewer susceptible lipids. Do substrate and defence transcripts move together?",
+  "endpoint": "Substrate availability matters",
+  "finding": "Redox lipidomics identified oxidised arachidonic and adrenic phosphatidylethanolamines during ferroptosis. Limiting incorporation of susceptible fatty acids reduced sensitivity.",
+  "limits": "External experimental systems. The abundance of the unoxidised precursor can change the absolute amount of oxidised product. No ferroptosis diagnosis in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.49",
+  "evidence_sets": [
+    "pmid-27842066"
+  ],
+  "show_limits": true,
+  "pmid": "27842066",
+  "source_blob": "50402313fa9a7e2a564b53014c9c0198b3632b0c",
+  "line": 7
+}

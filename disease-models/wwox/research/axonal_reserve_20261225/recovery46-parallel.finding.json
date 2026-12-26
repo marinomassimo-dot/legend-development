@@ -1,0 +1,28 @@
+{
+  "id": "recovery46-parallel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery46.md",
+  "topics": [
+    "LRP8",
+    "SELENOP",
+    "GPX1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery45-selective"
+  ],
+  "context": "Research review 46. Compare the uptake receptor perturbation with Wwox on separate and shared support. Does the answer change?",
+  "endpoint": "Separate matching suggests divergence",
+  "finding": "Lrp8-guide PV nuclei had Lrp8 at 0.908 and 0.791 of non-target and safe-target controls. Their Gpx1 ratios were 1.074 and 1.220. Wwox-guide Gpx1 was 0.508 and 0.554.",
+  "limits": "Separate matching gives weights 96 and 98. Receptor knockdown is uncertain. Neither arm measures selenium uptake.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.46",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "9a3f7b99860c0ed368b1a3819adf4cf3c6555049",
+  "line": 7
+}

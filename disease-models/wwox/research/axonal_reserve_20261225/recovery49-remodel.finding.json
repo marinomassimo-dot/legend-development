@@ -1,0 +1,30 @@
+{
+  "id": "recovery49-remodel",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery49.md",
+  "topics": [
+    "WWOX",
+    "LPCAT3",
+    "ACSL4",
+    "AIFM2",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery49-substrate",
+    "finding:recovery45-selective"
+  ],
+  "context": "Research review 49. Lower lipid oxidation could reflect fewer susceptible lipids. Do substrate and defence transcripts move together?",
+  "endpoint": "The PV signal has a competing explanation",
+  "finding": "PV Lpcat3 was 0.614 of the mean control versus Acsl4 0.984 and Aifm2 1.104. Against the two controls separately Lpcat3 was 0.646 and 0.586 in PV, 1.584 and 1.379 in other inhibitory cells.",
+  "limits": "Only 12 guide molecules for PV Lpcat3. The direction survives two matching variants. Recovery of lipid composition, FSP1 protein and GPX4 activity cannot be inferred. Gpx4 itself was unavailable under that symbol.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.49",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "50402313fa9a7e2a564b53014c9c0198b3632b0c",
+  "line": 9
+}

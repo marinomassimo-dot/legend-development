@@ -1,0 +1,29 @@
+{
+  "id": "recovery46-terminal",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery46.md",
+  "topics": [
+    "SELENOW",
+    "SELENOP",
+    "GPX4",
+    "Synapse"
+  ],
+  "related": [
+    "finding:recovery46-support",
+    "finding:recovery45-inversion"
+  ],
+  "context": "Research review 46. Compare the uptake receptor perturbation with Wwox on separate and shared support. Does the answer change?",
+  "endpoint": "A second transport readout",
+  "finding": "Synaptosomal selenoprotein W was about 22% of WT in Selenop-null mice, three versus four animals. The GPX4 reduction in that fraction did not reach significance.",
+  "limits": "Synaptosome immunoblots and quantification panel C. Protein delivery in a null animal differs from a nuclear RNA contrast.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.46",
+  "evidence_sets": [
+    "pmid-24392277"
+  ],
+  "show_limits": true,
+  "pmid": "24392277",
+  "source_blob": "9a3f7b99860c0ed368b1a3819adf4cf3c6555049",
+  "line": 11
+}

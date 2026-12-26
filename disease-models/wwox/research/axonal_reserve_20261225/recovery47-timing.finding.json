@@ -1,0 +1,28 @@
+{
+  "id": "recovery47-timing",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery47.md",
+  "topics": [
+    "GPX1",
+    "Glutathione",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery47-matched",
+    "finding:recovery39-state"
+  ],
+  "context": "Research review 47. Does perturbing either GCL subunit reproduce the PV pattern?",
+  "endpoint": "A transient fall can follow injury",
+  "finding": "After rat status epilepticus, neuronal and glial CA1 GPX1 changes opposed each other at 24 hours. Dentate granule GPX1 fell at day three with NeuN preserved and returned to control levels in chronic epilepsy.",
+  "limits": "Figures 1–2. Region and phase can explain a tissue null. These data cannot order events in WWOX PV cells.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.47",
+  "evidence_sets": [
+    "pmid-35453441"
+  ],
+  "show_limits": true,
+  "pmid": "35453441",
+  "source_blob": "5d2fd5989f5162becbde98ce7d532ca8d01d7894",
+  "line": 11
+}

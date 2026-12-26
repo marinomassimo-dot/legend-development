@@ -1,0 +1,30 @@
+{
+  "id": "recovery52-converge",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery52.md",
+  "topics": [
+    "GPX1",
+    "SLC12A5",
+    "WWOX",
+    "PVALB",
+    "GCLM"
+  ],
+  "related": [
+    "finding:recovery47-matched",
+    "finding:recovery40-recipient"
+  ],
+  "context": "Research review 52. A similar marker can follow a distinct upstream lesion. Which changes distinguish the two guide groups?",
+  "endpoint": "A shared low readout with divergent upstream markers",
+  "finding": "On identical four-arm support of weight 37, Gpx1 relative to mean control was 0.459 in Wwox and 0.515 in Slc12a5 guides. Slc12a5 itself was 1.086 and 0.786 respectively. Gclc was 0.732 and 1.083.",
+  "limits": "Seven litters and 11 versus 10 Gpx1 molecules. The direct Gpx1 ratio spans 0.628–1.044 on litter omission. These separate guide arms cannot establish order, mediation or equivalence.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.52",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "89fdb906e3433f187646e526fb1c1517b3ea1d3a",
+  "line": 7
+}

@@ -1,0 +1,27 @@
+{
+  "id": "recovery51-adapt",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery51.md",
+  "topics": [
+    "GPX1",
+    "Glutathione",
+    "Hypoxia"
+  ],
+  "related": [
+    "finding:recovery51-viable"
+  ],
+  "context": "Research review 51. Can peroxide handling improve a second response without suppressing a useful adaptive signal?",
+  "endpoint": "Prior exposure can change the sign",
+  "finding": "In neonatal mouse hypoxia-ischaemia, preconditioning reduced WT injury but reversed the protection associated with transgenic GPx overexpression.",
+  "limits": "Different age and insult, histological outcome. The result challenges universal benefit from raising peroxide removal. No direct comparison with selenite or NAC.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.51",
+  "evidence_sets": [
+    "pmid-17426643"
+  ],
+  "show_limits": true,
+  "pmid": "17426643",
+  "source_blob": "df224f3d1c71e8a56bce01528df9fde0593ab4c4",
+  "line": 9
+}
