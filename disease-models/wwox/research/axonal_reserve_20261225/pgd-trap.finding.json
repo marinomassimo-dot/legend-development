@@ -1,0 +1,31 @@
+{
+  "id": "pgd-trap",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 44,
+  "topics": [
+    "AG1",
+    "G6PD",
+    "PGD",
+    "Pyruvate",
+    "6-phosphogluconate"
+  ],
+  "related": [
+    "finding:axon-forkag",
+    "finding:pgd-entry",
+    "finding:pgd-counter"
+  ],
+  "context": "AG1 enzymology, hippocampal PTZ study and metabolic counterexample.",
+  "endpoint": "Entry versus downstream processing.",
+  "finding": "Deprioritize pyruvate plus AG1 pending evidence for limited G6PD and preserved PGD throughput.",
+  "limits": "No demonstrated pharmacological bypass. Local mouse exposure and a reverse probe affecting PGD leave transfer uncertain.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "pmid-38875958"
+  ],
+  "show_limits": true,
+  "pmid": "38875958"
+}

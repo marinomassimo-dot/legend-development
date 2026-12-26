@@ -1,0 +1,29 @@
+{
+  "id": "pgd-plasticity",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 48,
+  "topics": [
+    "NOX2",
+    "Hippocampus",
+    "Synaptic plasticity",
+    "NADPH"
+  ],
+  "related": [
+    "finding:pgd-oxidase",
+    "finding:pgd-counter"
+  ],
+  "context": "Hippocampal CA1, postsynaptic NOX2 knockdown.",
+  "endpoint": "Long-term depression and basal transmission.",
+  "finding": "NOX2 loss impaired long-term depression while basal transmission appeared preserved.",
+  "limits": "Mechanistic counterexample. A drug intervention need not reproduce genetic loss.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "pmid-30181899"
+  ],
+  "show_limits": true,
+  "pmid": "30181899"
+}

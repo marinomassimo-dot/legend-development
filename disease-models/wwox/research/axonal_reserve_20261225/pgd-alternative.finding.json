@@ -1,0 +1,29 @@
+{
+  "id": "pgd-alternative",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 32,
+  "topics": [
+    "IDH1",
+    "ME1",
+    "PGD",
+    "NADPH"
+  ],
+  "related": [
+    "finding:pgd-regional",
+    "finding:pgd-rival"
+  ],
+  "context": "Wwox guides versus non-targeting and safe-targeting controls.",
+  "endpoint": "Alternative cytosolic NADPH sources.",
+  "finding": "Idh1 1.277 and 1.381, Me1 0.864 and 0.779. Litter omissions preserve these directions.",
+  "limits": "No direction of carbon transfer or proven compensation. P17 strict Pgd/Idh1 reverses.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

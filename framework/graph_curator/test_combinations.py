@@ -70,6 +70,21 @@ class CombinationReviewTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     read_reviews(self.root, "r", self.nodes)
 
+    def test_intraday_sequence_and_types_keep_identity(self):
+        rows = [dict(r, change="Carried forward", reason="Outside review",
+                     component_types=["experimental probe"] * len(r["components"])) for r in self.rows]
+        path = self.folder / "2026-01-01.02.json"
+        path.write_text(json.dumps(rows))
+        result = read_reviews(self.root, "r", self.nodes)
+        row = result["ranking"][0]
+        self.assertEqual(row["label"], "A (experimental probe) + B (experimental probe)")
+        self.assertEqual((row["edition"], row["history"][0]["edition"]), (2,1))
+        self.assertIn("review 2", render(result, self.nodes))
+        rows[0]["component_types"].pop()
+        path.write_text(json.dumps(rows))
+        with self.assertRaises(ValueError):
+            read_reviews(self.root, "r", self.nodes)
+
     def test_history_cannot_be_silently_removed_or_inferred(self):
         self.write(2, self.rows)
         with self.assertRaises(ValueError):

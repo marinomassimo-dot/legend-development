@@ -1,0 +1,30 @@
+{
+  "id": "pgd-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 28,
+  "topics": [
+    "PGD",
+    "PGLS",
+    "G6PD",
+    "Cerebral organoids"
+  ],
+  "related": [
+    "finding:axon-forkentry",
+    "finding:axon-forklineage",
+    "finding:pgd-regional"
+  ],
+  "context": "Human WiBR3 cerebral organoids, four KO and two WT bulk libraries.",
+  "endpoint": "Human PGD relative to PGLS and G6PD.",
+  "finding": "PGD/PGLS 1.143 and PGD/G6PD 1.170, both above one in every omission, despite PGD/LDHA 0.519.",
+  "limits": "One background. Mixed human tissue cannot localize a neuronal effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "34268881"
+}

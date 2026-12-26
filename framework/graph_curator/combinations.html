@@ -50,13 +50,15 @@
 <details class="method"><summary>How to read this ranking · ACTIVE_COUNT ranked · HELD_COUNT on hold</summary>
 <p>Equal ranks indicate equal priority, even across different pathways. We weigh relevant WWOX observations, missing function, comparison with individual components, feasibility, transfer across models and evidence against the idea. A more complex combination must explain what the simpler one leaves unresolved.</p>
 <p><strong>Compared with singles</strong> means at least one endpoint has individual comparator arms. <strong>Mixture studied</strong> indicates a combined exposure without a complete component comparison for the question. <strong>Proposed combination</strong> relies on evidence about mechanisms or separate components. None of these labels implies synergy.</p>
-<p><strong>Baseline</strong> marks the first assessment. Later reviews distinguish evidence changes from rank changes. A hold preserves contrary findings and a reason to reopen. Individual agents remain experimental controls. Compare triples with each pair.</p>
+<p>Names show the role of each component. A medicine may have an approved use elsewhere. Experimental probes test a mechanism. Neither label establishes a WOREE indication. Supplement status varies by product and country.</p>
+<p><strong>Baseline</strong> marks the first assessment. ↑ / ↓ indicate stronger or weaker support for the stated comparison. → indicates reassessment without a shift. Carried forward means outside this review. A new entry can move others down without changing their evidence. A hold preserves contrary findings and a reason to reopen. Individual agents remain experimental controls. Compare triples with each pair.</p>
 </details>
 <div class="filters">
 <label>Find a compound or mechanism<input type="search" id="combo-query" placeholder="NAC, pyruvate, GPD2…"></label>
 <label>Composition<select id="combo-size"><option value="">All combinations</option><option value="2">Pairs</option><option value="3">Triples</option></select></label>
 <label>Evidence<select id="combo-evidence"><option value="">All evidence</option><option>Compared with singles</option><option>Mixture studied</option><option>Proposed combination</option></select></label>
 <label>Review<select id="combo-change"><option value="">All reviews</option><option value="hold">On hold</option><option value="active">Ranked</option></select></label>
+<button type="button" id="combo-latest">New or reassessed</button>
 <button type="button" id="combo-reset">Reset</button></div>
 <div class="status"><span role="status" id="combo-count"></span><a href="combinations.json">Research data (JSON)</a></div>
 <div class="columns" aria-hidden="true"><div>Rank</div><div>Combination</div><div>What it acts on</div><div>Updated assessment</div></div>
@@ -74,6 +76,8 @@
   const labels = rows.map(r => terms(r.querySelector('h3').textContent));
   const aliases = new Set(rows.flatMap(r =>
     Array.from(r.querySelector('h3').textContent.matchAll(/\(([A-Z0-9][A-Za-z0-9-]+)\)/g), m => m[1].toLowerCase())));
+  const byReview = new Set(['New','Strengthened','Weakened','Unresolved','Stable']);
+  change.add(new Option('New or reassessed','reviewed'));
   const index = rows.map(r => terms([...r.querySelectorAll('h3,.action,.assessment')].map(e=>e.textContent).join(' ')));
   let expanded = false;
   function refresh() {
@@ -85,7 +89,8 @@
       const matches = words.every(w => aliases.has(w) ? labels[i].includes(w) :
         index[i].some(t => w.length < 3 ? t === w : t.includes(w)));
       const state = d.position === 'hold' ? 'hold' : 'active';
-      const review = !change.value || [state,d.trend].includes(change.value);
+      const review = !change.value || [state,d.trend].includes(change.value) ||
+        (change.value === 'reviewed' && byReview.has(d.trend));
       const preview = d.position !== 'hold' && Number(d.position) <= 5;
       row.hidden = !(matches && review && (!size.value || d.size === size.value) &&
         (!evidence.value || evidence.value === d.evidence) && (filter || expanded || preview));
@@ -106,6 +111,8 @@
   }
   fields.forEach(f => f.addEventListener('input',refresh));
   byId('combo-reset').onclick = clear;
+  byId('combo-latest').hidden = !rows.some(r => byReview.has(r.dataset.trend));
+  byId('combo-latest').onclick = () => { clear(); change.value = 'reviewed'; refresh(); };
   expand.onclick = () => { expanded = !expanded; refresh(); };
   window.addEventListener('hashchange',locate);
   refresh(); locate();

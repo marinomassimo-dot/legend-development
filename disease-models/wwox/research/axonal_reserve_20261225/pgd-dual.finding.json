@@ -1,0 +1,30 @@
+{
+  "id": "pgd-dual",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 46,
+  "topics": [
+    "Omaveloxolone",
+    "RTA 408",
+    "AEBSF",
+    "NRF2",
+    "NADPH oxidase"
+  ],
+  "related": [
+    "finding:pgd-counter",
+    "finding:pgd-induction"
+  ],
+  "context": "Rat acquired epilepsy after status epilepticus.",
+  "endpoint": "Animals free of seizures across two observation windows.",
+  "finding": "Combination versus vehicle was 7/10 vs 1/10 during weeks 8–12 and 4/10 vs 1/10 across all 12 weeks.",
+  "limits": "Same animals. AEBSF has other targets. The chronic comparison lacked single-agent arms. No WOREE efficacy inference.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "pmid-31382215"
+  ],
+  "show_limits": true,
+  "pmid": "31382215"
+}

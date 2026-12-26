@@ -1,0 +1,32 @@
+{
+  "id": "pgd-induction",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 36,
+  "topics": [
+    "Pyruvate",
+    "Sulforaphane",
+    "PGD",
+    "NRF2",
+    "IDH1",
+    "Astrocytes"
+  ],
+  "related": [
+    "finding:pgd-rival",
+    "finding:pgd-transfer",
+    "finding:axon-forkglut"
+  ],
+  "context": "Non-neural stress response plus separate astrocyte and neuronal literature.",
+  "endpoint": "Could induction and fuel recovery be complementary?",
+  "finding": "Test pyruvate plus sulforaphane only if inducible antioxidant capacity still limits function after energy recovery.",
+  "limits": "NRF2 regulation in non-neural cells does not establish neuronal PGD induction. Developmental and astrocyte effects need separate readouts.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "pmid-22965115"
+  ],
+  "show_limits": true,
+  "pmid": "22965115"
+}

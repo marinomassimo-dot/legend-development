@@ -1,0 +1,30 @@
+{
+  "id": "pgd-protection",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 38,
+  "topics": [
+    "PGD",
+    "Ascorbic acid",
+    "Alpha-tocopherol",
+    "NADPH",
+    "Lipid oxidation"
+  ],
+  "related": [
+    "finding:pgd-regional",
+    "finding:flavin-partner-controls"
+  ],
+  "context": "Neuronal Pgd knockdown in fruit flies.",
+  "endpoint": "Antennal-lobe sensor and optic-lobe degeneration at different ages.",
+  "finding": "Lower NADPH without detected peroxide elevation in young adults. Combined vitamins C and E attenuated degeneration at 30 days.",
+  "limits": "No evidence of faster refill, no component contrast in this comparison and no WWOX intervention.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "pmid-41832615"
+  ],
+  "show_limits": true,
+  "pmid": "41832615"
+}

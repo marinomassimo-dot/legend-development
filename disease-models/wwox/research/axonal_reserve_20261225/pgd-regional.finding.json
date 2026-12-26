@@ -1,0 +1,30 @@
+{
+  "id": "pgd-regional",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 24,
+  "topics": [
+    "WWOX",
+    "PGD",
+    "PGLS",
+    "NADPH"
+  ],
+  "related": [
+    "finding:axon-forkmosaic",
+    "finding:pgd-entry",
+    "finding:pgd-transfer"
+  ],
+  "context": "Mouse mosaic, hippocampal glutamatergic nuclei. Eight litters, matched weight 100 per arm.",
+  "endpoint": "Pgd/Pgls relative to two controls.",
+  "finding": "0.704 and 0.786. Both stayed below one in every single-litter omission.",
+  "limits": "Post hoc. Shared controls and 41 Pgd UMIs on guide support. No enzyme measurement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

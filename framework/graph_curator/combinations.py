@@ -10,13 +10,18 @@ from urllib.parse import quote
 DIRECTORY = Path("disease-models/wwox/research/resilience_combinations")
 GOAL = "Neuronal Resilience & Recovery"
 EVIDENCE = ("Compared with singles", "Mixture studied", "Proposed combination")
-CHANGES = ("Strengthened", "Weakened", "Stable", "Unresolved")
+CHANGES = ("Strengthened", "Weakened", "Stable", "Unresolved", "Carried forward")
 
 
 def read_reviews(root, revision, nodes):
     history, identities, combinations = {}, {}, {}
-    for edition, file in enumerate(sorted((root / DIRECTORY).glob("*.json"))):
-        reviewed = date.fromisoformat(file.stem).isoformat()
+    for edition, file in enumerate(sorted((root / DIRECTORY).glob("*.json"), key=lambda f: f.stem)):
+        # The bare date is the first review. Allow ordered updates on the same UTC day.
+        day, sep, sequence = file.stem.partition(".")
+        if sep and (not re.fullmatch(r"[0-9]{2}", sequence) or int(sequence) < 2):
+            raise ValueError(f"Invalid intraday edition: {file.name}")
+        reviewed = date.fromisoformat(day).isoformat()
+        number = int(sequence or 1)
         rows = json.loads(file.read_text())
         seen = set()
         ranks = Counter(row["rank"] for row in rows)
@@ -53,16 +58,22 @@ def read_reviews(root, revision, nodes):
             row["previous_rank"] = prior[-1]["rank"] if prior else None
             row["history"] = list(prior)
             row["reviewed"] = reviewed
-            row["label"] = " + ".join(parts)
+            row["edition"] = number
+            types = row.get("component_types", [""] * len(parts))
+            if not isinstance(types, list) or len(types) != len(parts) or any(
+                    not isinstance(t, str) or ("component_types" in row and not t.strip()) for t in types):
+                raise ValueError(f"Check component types for {key}")
+            row["label"] = " + ".join(f"{part} ({kind})" if kind else part
+                                     for part, kind in zip(parts, types))
             row["record"] = "index.html#combination-" + key
-            prior.append({k: row[k] for k in ("reviewed", "rank", "assessment", "change", "reason",
+            prior.append({k: row[k] for k in ("reviewed", "edition", "rank", "assessment", "change", "reason",
                                                "evidence", "findings", "papers")})
         if not rows or seen != set(history):
             raise ValueError(f"{file.name}: keep paused combinations with a null rank")
     if not history:
         raise ValueError("Missing combination review")
     rows.sort(key=lambda r: (r["rank"] is None, r["rank"] or 0))
-    return {"revision": revision, "reviewed": reviewed, "goal": GOAL, "ranking": rows,
+    return {"revision": revision, "reviewed": reviewed, "edition": number, "goal": GOAL, "ranking": rows,
             "scope": "Experimental comparisons only. Equal ranks share priority. Null ranks are on hold."}
 
 
@@ -97,11 +108,11 @@ def render(result, nodes):
         rank_text = f'#{rank}' if rank else 'Hold'
         tied = "Tied" if rank and ties[rank] > 1 else ""
         past = "".join(
-            f'<li>{h["reviewed"]} · {h["rank"] or "Hold"} · {h["change"]} — {e(h["assessment"])} '
+            f'<li>{h["reviewed"]} (review {h["edition"]}) · {h["rank"] or "Hold"} · {h["change"]} — {e(h["assessment"])} '
             f'{e(h["reason"])}</li>' for h in reversed(row["history"]))
         if past:
             past = '<h4>Earlier reviews</h4><ol>' + past + '</ol>'
-        sign = {"Strengthened": "↑ ", "Weakened": "↓ ", "Stable": "→ "}.get(trend, "")
+        sign = {"Strengthened": "↑ ", "Weakened": "↓ ", "Stable": "→ ", "Unresolved": "? "}.get(trend, "")
         cards.append(f"""
 <article id="combination-{row['id']}" data-size="{len(row['components'])}" data-trend="{trend}"
  data-position="{rank or 'hold'}" data-evidence="{row['evidence']}">
@@ -113,12 +124,12 @@ def render(result, nodes):
 <details><summary>Trade-offs, next test and evidence</summary>
 <p><strong>Residual risks and uncertainties</strong> · {e(row['limit'])}</p>
 <p><strong>What would change the decision?</strong> {e(row['test'])}</p>
-<p><strong>{row['reviewed']} · {trend}</strong> · {e(row['reason'])}</p>{past}
+<p><strong>{row['reviewed']} (review {row['edition']}) · {trend}</strong> · {e(row['reason'])}</p>{past}
 <h4>Related Atlas findings and study records</h4>
 <small>Links can describe individual components, different models or contrary findings. Several entries may reuse one study.</small>
 {links(row,nodes)}</details></article>""")
     template = Path(__file__).with_name("combinations.html").read_text()
-    return (template.replace("REVIEWED_ON", result["reviewed"])
+    return (template.replace("REVIEWED_ON", result["reviewed"] + " · review " + str(result["edition"]))
             .replace("ACTIVE_COUNT", str(len(rows)-ties[None]))
             .replace("HELD_COUNT", str(ties[None]))
             .replace("COMBINATION_ROWS", "".join(cards)))

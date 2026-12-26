@@ -1,0 +1,32 @@
+{
+  "id": "pgd-rival",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 34,
+  "topics": [
+    "NFE2L2",
+    "NRF2",
+    "PGD",
+    "GSR",
+    "PGLS",
+    "GSS"
+  ],
+  "related": [
+    "finding:pgd-regional",
+    "finding:pgd-induction",
+    "finding:axon-forkglut"
+  ],
+  "context": "Two guide populations in the same postnatal hippocampal screen.",
+  "endpoint": "Distinguish a general NRF2 shift from a relative PGD difference.",
+  "finding": "Both guide groups had lower Pgd. Pgls and Gsr directions differed between Wwox and Nfe2l2 guides.",
+  "limits": "Nfe2l2 counts are sparse. Separate matching, shared source, no proof of target engagement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}

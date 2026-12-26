@@ -32,3 +32,13 @@ Measure the first response, late output and the next response separately. Compar
 Add a complete dated JSON snapshot, keeping identifiers and components fixed. Use competition ranks (1, 1, 3) and a null rank for a hold. Keep prior entries. For each returning combination supply a reason and a change of Strengthened, Weakened, Stable or Unresolved, judged independently of position. Record the evidence that changed the assessment or why it held. New entries receive New after the baseline edition. Each finding identifier must resolve in the public graph. Source links may support only one component or a contrary result.
 
 The dashboard, JSON and read-only ranking tool share the same review. Existing neurodevelopment and post-spasm epilepsy scores remain separate.
+
+## 26 December · Review 2
+
+[Mechanisms, aggregate reanalysis and opposing evidence](../axonal_reserve_20261225/pgd.md) · [Second assessment](2026-12-26.02.json)
+
+This focused update adds four comparisons and revisits seven. The first two groups keep their places. The two new animal comparisons join the group starting at 6. The conditional partner comparisons now start at 12, the first triples at 18, the narrow mechanism probes at 21 and the final triple at 27. Pyruvate plus AG1 moves from 10 to 21 on weaker support for its premise. Other changes in position reflect the size of preceding groups. The original table above describes the first edition.
+
+Use an ordered suffix such as `.02.json` for a second same-day review. Record one role in `component_types` per component in matching order. Keep the underlying names stable. Use Carried forward for entries outside the current question. Each update should explain evidence changes independently of numerical movement. The discovery prompts in Mechanism-Driven Complementarity ask what still fails after the best single or pair, and what would justify removing a partner.
+
+Parentheses describe research roles or an existing use elsewhere. They are not a jurisdiction-specific product catalogue. Examples include [omaveloxolone](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-treatment-friedreichs-ataxia), [idebenone](https://www.ema.europa.eu/en/medicines/human/EPAR/raxone), [probenecid](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65b4888c-d49a-433f-9bfd-17880ae40069), [acetylcysteine](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5558a5f5-e821-473b-7d8a-5d33d09f0586), [NACA](https://www.nacuity.com/our-science/) and [vatiquinone](https://www.curefa.org/drug-development/vatiquinone-ptc-743/). A supplement label does not imply safety. An experimental probe may only be useful as an assay control.

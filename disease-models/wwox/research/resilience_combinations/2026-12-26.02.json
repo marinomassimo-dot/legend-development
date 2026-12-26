@@ -1,0 +1,888 @@
+[
+  {
+    "id": "nam-pyruvate",
+    "rank": 1,
+    "components": [
+      "Nicotinamide (NAM)",
+      "Pyruvate"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "NAD replenishment and fuel use. NAM supplies salvage. Pyruvate can support cytosolic NAD⁺ regeneration or mitochondrial oxidation.",
+    "assessment": "First comparison for slow recovery with usable fuel. In mouse glaucoma, nerve damage was lower with the pair than with either single in a figure estimate.",
+    "limit": "Anatomy in another disease. The estimate fits independent effects. Increased NAD alone can coexist with poor pyruvate oxidation.",
+    "test": "Require faster NAD and phosphocreatine (PCr) recovery and better second-train inhibition. Drop the partner if either single matches the pair at equal work.",
+    "findings": [
+      "pgd-alternative",
+      "pgd-entry",
+      "axon-pair",
+      "axon-refill",
+      "axon-lipoyl",
+      "axon-poolcheck"
+    ],
+    "papers": [
+      "33318177",
+      "42039528"
+    ],
+    "change": "Stable",
+    "reason": "Still the pool and fuel comparison. A restored NAD pool would leave PGD-dependent NADPH production and consumption to be measured separately.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "nac-sfn",
+    "rank": 1,
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "Sulforaphane"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Cysteine supply and inducible antioxidant defence. NAC supplies precursor while sulforaphane can activate NRF2.",
+    "assessment": "First redox comparison if precursor supply and synthesis both limit recovery. In acquired epilepsy in rats, the pair improved hippocampal glutathione measures over both singles.",
+    "limit": "The corrected study compared long-term seizures with vehicle only. Glutamate export may offset a glutathione gain. No proven WOREE benefit.",
+    "test": "Require more newly synthesized neuronal glutathione (GSH) and preserved late inhibition without increased extracellular glutamate. If recycling alone fails, change direction.",
+    "findings": [
+      "pgd-rival",
+      "pgd-induction",
+      "lipid-gsh",
+      "lipid-astro",
+      "coq-gsh-test",
+      "axon-forkglut"
+    ],
+    "papers": [
+      "31145451",
+      "21490221",
+      "20888844",
+      "25967870"
+    ],
+    "change": "Stable",
+    "reason": "The independent astrocyte study supports a possible glial contribution. The guide comparison cannot establish global NRF2 loss. Check neuronal maturation alongside redox recovery.",
+    "component_types": [
+      "medicine and supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "creatine-pyruvate",
+    "rank": 3,
+    "components": [
+      "Creatine",
+      "Pyruvate"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "Starting PCr reserve and recovery. Creatine can expand the buffer. Pyruvate could supply energy to refill it.",
+    "assessment": "Cleanest way to separate storage from refill. A rat metabolic injury study reported less probe oxidation with the mixture, without a detected GSH gain.",
+    "limit": "No single-component arms in that comparison. A larger PCr pool can mimic faster recovery. Pyruvate entry remains uncertain.",
+    "test": "Separate preloading from post-load support. Match initial depletion, pH and spikes. Require faster fractional refill and better next response over each single.",
+    "findings": [
+      "lipid-reserve",
+      "nadpath-carbon",
+      "nadpath-buffer",
+      "axon-reserve"
+    ],
+    "papers": [
+      "31352540",
+      "16736046",
+      "12701813"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "b2-ubiquinol",
+    "rank": 3,
+    "components": [
+      "Riboflavin (B2)",
+      "Ubiquinol"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Flavin availability and membrane protection. Riboflavin supplies FAD precursors. Ubiquinol provides reduced CoQ.",
+    "assessment": "Test when reduced membrane CoQ falls between bouts. Compare FSP1 activity and local reducing power before attributing the loss to flavin supply.",
+    "limit": "Protein stabilization may occur without catalysis. GSH can contribute to recycling. A different CoQ10 preparation cannot validate this pair.",
+    "test": "Require recovery of the membrane CoQ redox state and second response beyond both singles. Reconsider FSP1 mediation if the gain survives loss of its activity.",
+    "findings": [
+      "lipid-recycling",
+      "lipid-fad",
+      "coq-gsh",
+      "coq-surface",
+      "axon-forkentry"
+    ],
+    "papers": [
+      "41826699",
+      "41826758"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "pyruvate-nac",
+    "rank": 3,
+    "components": [
+      "Pyruvate",
+      "N-acetylcysteine (NAC)"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Energy recovery and GSH synthesis. Pyruvate can restore energy. NAC could address residual cysteine limitation.",
+    "assessment": "Test when ATP returns but new GSH lags. In stressed rat terminals the two interventions separated energy and thiol readouts in different arms.",
+    "limit": "Each may already reduce oxidant signals alone. Chemical peroxide removal and excessive glutamate release could mimic or offset benefit.",
+    "test": "Check new GSH separately from recycling. Require more late inhibitory output than either single with stable ambient glutamate and a cell-free peroxide control.",
+    "findings": [
+      "pgd-rival",
+      "pgd-oxidase",
+      "axon-forknac",
+      "axon-forkglut",
+      "axon-forkoxid"
+    ],
+    "papers": [
+      "20633346",
+      "31079872",
+      "42039528",
+      "19503084"
+    ],
+    "change": "Unresolved",
+    "reason": "Lower Gclc and Gss RNA makes conversion a rival to precursor limitation. New GSH synthesis and the cysteine response would distinguish them.",
+    "component_types": [
+      "metabolic substrate",
+      "medicine and supplement"
+    ]
+  },
+  {
+    "id": "nam-creatine",
+    "rank": 6,
+    "components": [
+      "Nicotinamide (NAM)",
+      "Creatine"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "NAD salvage and PCr buffering. Supply NAD precursor alongside creatine for a low starting reserve.",
+    "assessment": "A rat striatal injury experiment supports studying the pair when low NAD and low initial PCr coexist.",
+    "limit": "Lesion protection does not establish a faster refill rate. An increase in total creatine may leave usable PCr unchanged.",
+    "test": "Verify uptake, PCr loading and distal NAD recovery. Drop NAM when loading alone restores repeat output.",
+    "findings": [
+      "axon-choose",
+      "axon-loading",
+      "axon-reserve"
+    ],
+    "papers": [
+      "10727643"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "creatine-coq",
+    "rank": 6,
+    "components": [
+      "Creatine",
+      "Coenzyme Q10 (CoQ10)"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "PCr buffering and electron transfer. Creatine may support reserve while CoQ10 addresses a separate respiratory constraint.",
+    "assessment": "In a rat toxin model the combination improved a glutathione redox measure over singles. Lesion volumes were close to an additive prediction.",
+    "limit": "Survival can change the tissue readout. The report does not establish the same result with ubiquinol or in WWOX neurons.",
+    "test": "Require more useful repeated work and preserved redox recovery at comparable survival. Remove CoQ10 if reserve loading explains the gain.",
+    "findings": [
+      "lipid-reserve",
+      "axon-third"
+    ],
+    "papers": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2866530/"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "b2-naca",
+    "rank": 6,
+    "components": [
+      "Riboflavin (B2)",
+      "N-acetylcysteine amide (NACA)"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Flavin supply and thiol protection. The amide is chemically distinct from ordinary NAC.",
+    "assessment": "In two riboflavin transporter deficiency lines, the estimated neurite length gain over the better single was about 17 and 16 µm.",
+    "limit": "Exploratory bar readings in a different disorder. Related panels reuse biological material. Growth alone cannot establish circuit rescue.",
+    "test": "Verify the amide and intracellular exposure. Require an incremental evoked response after matching neurite mass and connectivity.",
+    "findings": [
+      "flavin-amide",
+      "flavin-partner-controls"
+    ],
+    "papers": [
+      "33468503",
+      "33317017"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "investigational drug"
+    ]
+  },
+  {
+    "id": "nac-probenecid",
+    "rank": 6,
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "Probenecid"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "GSH supply and retention. NAC supports synthesis while probenecid may reduce export.",
+    "assessment": "Consider only if newly made neuronal GSH is lost rapidly. A rat neuronal stretch study found improved retention and injury measures.",
+    "limit": "Retaining GSH in astrocytes might reduce supply to neurons. Transport and channel effects can confound attribution.",
+    "test": "Resolve export and transfer in both directions. Drop retention blockade if neuronal supply or late inhibition worsens despite higher tissue GSH.",
+    "findings": [
+      "lipid-astro",
+      "axon-forkglut"
+    ],
+    "papers": [
+      "26830358",
+      "16539673"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "medicine and supplement",
+      "prescription drug"
+    ]
+  },
+  {
+    "id": "ascorbate-tocopherol",
+    "rank": 6,
+    "components": [
+      "Ascorbic acid",
+      "Alpha-tocopherol (vitamin E)"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "Aqueous and membrane antioxidant protection downstream of a possible PGD limitation.",
+    "assessment": "Closest genetic comparator for PGD loss. Combined vitamins reduced optic-lobe degeneration in flies with neuronal Pgd knockdown.",
+    "limit": "No single-vitamin contrast in that comparison. Tissue protection is compatible with persistently low NADPH. No WWOX intervention.",
+    "test": "Require less lipid damage and preserved second responses over both singles. Measure refill separately to distinguish protection from restoration.",
+    "findings": [
+      "pgd-protection",
+      "pgd-regional"
+    ],
+    "papers": [
+      "41832615"
+    ],
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "omaveloxolone-aebsf",
+    "rank": 6,
+    "components": [
+      "Omaveloxolone (RTA 408)",
+      "AEBSF"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Inducible NRF2 defences plus reduced oxidant generation. A benchmark for acting on supply and demand together.",
+    "assessment": "An acquired epilepsy study in rats compared both components and the pair. Seizure freedom vs vehicle was 4/10 vs 1/10 over 12 weeks, 7/10 vs 1/10 in weeks 8–12.",
+    "limit": "The windows overlap. AEBSF also inhibits serine proteases. The chronic comparison lacked both singles. No direct PGD or WWOX result.",
+    "test": "Require target-specific confirmation, intact maturation and plasticity, and incremental useful inhibition over each component.",
+    "findings": [
+      "pgd-dual",
+      "pgd-plasticity",
+      "pgd-induction"
+    ],
+    "papers": [
+      "31382215",
+      "9148950",
+      "30181899",
+      "25967870"
+    ],
+    "component_types": [
+      "prescription drug",
+      "experimental probe"
+    ]
+  },
+  {
+    "id": "nac-creatine",
+    "rank": 12,
+    "components": [
+      "N-acetylcysteine (NAC)",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Thiol defence and PCr availability. One component could preserve creatine kinase while the other supplies its substrate.",
+    "assessment": "Keep conditional on two measured constraints. The young rat glycine study tested separate pretreatments. Both affected creatine kinase.",
+    "limit": "Overlapping effects on one enzyme may make the pair redundant. The study does not supply a combined arm.",
+    "test": "Measure GSH synthesis, active kinase and PCr loading. Retire the pair if either single fully accounts for functional recovery.",
+    "findings": [
+      "flavin-reserve-exchange",
+      "axon-forkglut",
+      "axon-loading"
+    ],
+    "papers": [
+      "23640702",
+      "6296376"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "medicine and supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "nr-pyruvate",
+    "rank": 12,
+    "components": [
+      "Nicotinamide riboside (NR)",
+      "Pyruvate"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Riboside-derived NAD and pyruvate use. Compare a different entry route into NAD salvage.",
+    "assessment": "Keep as a precursor comparison if NR reaches the relevant compartment. The organoid RNA signal does not establish an NR advantage over NAM.",
+    "limit": "NR cleavage may deliver NAM. Distal NMN accumulation or poor pyruvate entry could defeat the rationale.",
+    "test": "Compare with NAM plus pyruvate at verified exposure. Drop the NR-specific hypothesis if the same metabolites and recovery explain both.",
+    "findings": [
+      "nadpath-decision",
+      "axon-salvage",
+      "axon-antagonism"
+    ],
+    "papers": [
+      "36265580"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "nr-creatine",
+    "rank": 12,
+    "components": [
+      "Nicotinamide riboside (NR)",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Compartmental NAD supply and starting PCr. Creatine addresses reserve while NR supplies a salvage route.",
+    "assessment": "Consider if low starting reserve coexists with demonstrable NR use. The RNA comparisons do not support a universal switch toward creatine.",
+    "limit": "Preloading and post-injury rescue are different questions. A larger somatic NAD pool can hide distal loss.",
+    "test": "Require higher usable PCr and preserved axonal NAD without a rise in SARM1 activity. Compare with the NAM pair and both single agents.",
+    "findings": [
+      "nadpath-decision",
+      "nadpath-fuel",
+      "axon-reserve",
+      "axon-antagonism"
+    ],
+    "papers": [
+      "22521466"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "alcar-creatine",
+    "rank": 12,
+    "components": [
+      "Acetyl-L-carnitine (ALCAR)",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Alternative acetyl supply and PCr buffering. ALCAR might support oxidative refill if its acetyl group reaches neuronal metabolism.",
+    "assessment": "Keep as a bypass question when pyruvate use is impaired. Brain tracer uptake alone cannot establish neuronal oxidation.",
+    "limit": "Rat cortical neurons did not show a respiratory capacity gain in the cited comparison. Acetyl carbon may enter other pools.",
+    "test": "Require neuronal carbon incorporation into oxidative metabolism and faster PCr refill over loaded creatine alone. Control recruitment and lipid incorporation.",
+    "findings": [
+      "nadpath-fuel",
+      "axon-loading"
+    ],
+    "papers": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4949601/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3864688/"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "medicine and supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "lactate-pyruvate",
+    "rank": 12,
+    "components": [
+      "L-lactate",
+      "Pyruvate"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "Monocarboxylate oxidation and cytosolic redox balance. Both fuels share transport and LDH chemistry.",
+    "assessment": "Useful fuel comparator. The mixture supported vesicle cycling during glycolytic blockade in an external preprint.",
+    "limit": "Neither component can be credited separately. A difference within inhibitory neurons alone cannot establish cell-type selectivity.",
+    "test": "Keep glucose constant in a separate transfer test. Require better recovery than either fuel alone and preserved inhibitory charge per delivered spike.",
+    "findings": [
+      "flavin-fuel-class",
+      "axon-fuel"
+    ],
+    "papers": [
+      "38895313",
+      "37988067"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "metabolic substrate",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "pyruvate-sfn",
+    "rank": 12,
+    "components": [
+      "Pyruvate",
+      "Sulforaphane"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Cytosolic NAD⁺ regeneration or mitochondrial fuel use alongside a slower inducible antioxidant response.",
+    "assessment": "Test when ATP recovers before antioxidant capacity. A glial response could help even without direct neuronal PGD induction.",
+    "limit": "NRF2 regulation of PGD in a non-neural model does not establish a neuronal response. Forced neuronal NRF2 expression can impair maturation.",
+    "test": "Compare both singles. Separate glial support from neuronal PGD activity. Require faster NADPH recovery, preserved maturation and a better next response.",
+    "findings": [
+      "pgd-induction",
+      "pgd-rival",
+      "pgd-transfer"
+    ],
+    "papers": [
+      "22965115",
+      "20888844",
+      "25967870"
+    ],
+    "component_types": [
+      "metabolic substrate",
+      "supplement"
+    ]
+  },
+  {
+    "id": "nam-pyruvate-coq",
+    "rank": 18,
+    "components": [
+      "Nicotinamide (NAM)",
+      "Pyruvate",
+      "Coenzyme Q10 (CoQ10)"
+    ],
+    "evidence": "Mixture studied",
+    "mechanism": "NAD salvage, pyruvate use and quinone-dependent electron transfer. CoQ10 would address a residual respiratory limitation.",
+    "assessment": "The mixture preserved an axonal ATP signal after injury relative to vehicle. Start from the NAM and pyruvate comparison.",
+    "limit": "The third component was not isolated. Pretreatment and selection of surviving axons limit transfer.",
+    "test": "Compare all three pairs. Keep CoQ10 only if the triple adds functional recovery over the best pair at comparable axon survival.",
+    "findings": [
+      "axon-triple",
+      "axon-third",
+      "axon-pair"
+    ],
+    "papers": [
+      "43099300"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate",
+      "supplement"
+    ]
+  },
+  {
+    "id": "b2-ubiquinol-creatine",
+    "rank": 18,
+    "components": [
+      "Riboflavin (B2)",
+      "Ubiquinol",
+      "Creatine"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Flavin availability, reduced membrane CoQ and PCr reserve. Creatine would cover residual buffering failure.",
+    "assessment": "Keep for a two-stage question. Establish membrane recovery first, then ask whether inadequate starting PCr still limits the circuit.",
+    "limit": "GPD2 RNA changes depend on cell composition. Three plausible mechanisms do not show that three agents are needed.",
+    "test": "Require a repeat-response gain over every pair at comparable work. Drop creatine if the redox pair restores late function without PCr loading.",
+    "findings": [
+      "lipid-recycling",
+      "lipid-reserve",
+      "coq-flavin-test",
+      "axon-forkentry"
+    ],
+    "papers": [
+      "12701813"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "creatine-pyruvate-nac",
+    "rank": 18,
+    "components": [
+      "Creatine",
+      "Pyruvate",
+      "N-acetylcysteine (NAC)"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Initial PCr, recovery fuel and cysteine supply. NAC would address a residual synthesis constraint after energetic recovery.",
+    "assessment": "Only revisit after a simpler pair leaves a measured limitation. There is no demonstrated three-way benefit in WWOX neurons.",
+    "limit": "Energy and antioxidant effects may overlap. Both apparent extra ATP and lower oxidants can follow reduced firing.",
+    "test": "Compare all pairs and singles. Reject the extra component if work, glutamate control or GSH synthesis fails to improve over the best pair.",
+    "findings": [
+      "lipid-reserve",
+      "axon-forkglut",
+      "axon-forknac"
+    ],
+    "papers": [
+      "20633346"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate",
+      "medicine and supplement"
+    ]
+  },
+  {
+    "id": "pyruvate-ag1",
+    "rank": 21,
+    "components": [
+      "Pyruvate",
+      "AG1"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "NAD⁺ regeneration and NADPH supply. Pyruvate can accept reducing equivalents through LDH. AG1 probes G6PD activity.",
+    "assessment": "Lower priority. AG1 activates G6PD upstream of PGD. Reopen for impaired entry with preserved downstream flux. Local mouse kindling data do not establish this condition.",
+    "limit": "Extra entry could leave 6PG accumulating. Oxidant production may persist with pyruvate. Cell redox ratios and mouse seizures were measured separately.",
+    "test": "Require low G6PD activity, retained PGD capacity and better NADPH and late inhibitory recovery over both singles without extra oxidant injury.",
+    "findings": [
+      "pgd-trap",
+      "pgd-entry",
+      "pgd-transfer",
+      "pgd-oxidase",
+      "axon-forkag",
+      "axon-forkmosaic",
+      "axon-forkmix",
+      "axon-forkallele"
+    ],
+    "papers": [
+      "38875958",
+      "19107988",
+      "31183991",
+      "127127",
+      "19503084"
+    ],
+    "change": "Weakened",
+    "reason": "The apparent PGD/G6PD imbalance changes with cell selection. The hippocampal screen gives no stable evidence of low G6PD entry. The reverse probe also affects PGD.",
+    "component_types": [
+      "metabolic substrate",
+      "experimental probe"
+    ]
+  },
+  {
+    "id": "nam-my9b",
+    "rank": 21,
+    "components": [
+      "Nicotinamide (NAM)",
+      "MY-9B"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "NAD salvage and SARM1 inhibition. MY-9B probes consumption while NAM supplies replacement.",
+    "assessment": "Consider only after distal SARM1 activity is demonstrated. An injured axon can preserve structure without useful transmission.",
+    "limit": "Precursor use depends on residual salvage. A SARM1 effect in another injury model cannot establish the mechanism in WOREE.",
+    "test": "Use a stereochemical control. Require added conduction over inhibition alone and reject a rise in distal injury or pathological firing.",
+    "findings": [
+      "axon-probe",
+      "axon-delay",
+      "axon-risk"
+    ],
+    "papers": [
+      "35994671",
+      "40473123"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "experimental probe"
+    ]
+  },
+  {
+    "id": "pyruvate-az67",
+    "rank": 21,
+    "components": [
+      "Pyruvate",
+      "AZ67"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Fuel supply and glucose allocation. AZ67 probes excessive PFKFB3 activity diverting glucose away from NADPH production.",
+    "assessment": "A mechanism probe only if carbon allocation is abnormal and pentose phosphate capacity remains. WWOX RNA directions differ across models.",
+    "limit": "Reducing glycolysis could worsen ATP availability at terminals, even if GSH improves.",
+    "test": "Measure carbon flux and bouton ATP alongside late inhibition. Reject a redox gain purchased by less work.",
+    "findings": [
+      "pgd-entry",
+      "pgd-transfer",
+      "axon-forkalloc",
+      "axon-forkmix"
+    ],
+    "papers": [
+      "31406177",
+      "42039528",
+      "34268881"
+    ],
+    "change": "Unresolved",
+    "reason": "Diverting more glucose into the pathway still requires downstream capacity. The RNA evidence cannot establish this.",
+    "component_types": [
+      "metabolic substrate",
+      "experimental probe"
+    ]
+  },
+  {
+    "id": "pyruvate-s1qel",
+    "rank": 21,
+    "components": [
+      "Pyruvate",
+      "S1QEL2.1"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Substrate supply and peroxide production. S1QEL2.1 probes electron leak at mitochondrial complex I.",
+    "assessment": "Use for source attribution if oxidants persist after energy recovery. Glycerol phosphate oxidation can involve several respiratory sites.",
+    "limit": "Pyruvate itself consumes peroxide in buffer. The probe can alter NADH oxidation in isolated particles.",
+    "test": "Keep respiration, ATP and delivered work comparable. Drop the probe if cell-free chemistry explains the apparent gain.",
+    "findings": [
+      "pgd-oxidase",
+      "pgd-plasticity",
+      "axon-forkoxid",
+      "axon-backup"
+    ],
+    "papers": [
+      "36862427",
+      "30824536",
+      "9364052",
+      "19503084",
+      "30181899"
+    ],
+    "change": "Stable",
+    "reason": "Retain as a source test. NOX2 is a competing source of oxidants even when pyruvate is available.",
+    "component_types": [
+      "metabolic substrate",
+      "experimental probe"
+    ]
+  },
+  {
+    "id": "creatine-lactate",
+    "rank": 21,
+    "components": [
+      "Creatine",
+      "L-lactate"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "PCr buffering and carbon delivery. Lactate needs cellular entry and oxidation to support refill.",
+    "assessment": "A substrate comparator if lactate use is verified. Recovery after high potassium was similar across fuels in intact slices.",
+    "limit": "Fuel substitution can weaken inhibition despite preserved firing. Lactate and pyruvate share transport constraints.",
+    "test": "Compare against creatine plus pyruvate and both components with glucose held constant. Require faster refill and preserved inhibition.",
+    "findings": [
+      "lipid-reserve",
+      "axon-fuel",
+      "nadpath-fuel"
+    ],
+    "papers": [
+      "12701813",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7350153/"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "ag1-gsk2795039",
+    "rank": 21,
+    "components": [
+      "AG1",
+      "GSK2795039"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "Increase G6PD entry while testing whether activated NOX2 consumes the added reducing power.",
+    "assessment": "A conditional mechanism test. First show an oxidant cost during AG1 exposure with preserved downstream processing.",
+    "limit": "No joint study identified here. NOX2 supports physiological plasticity. Lower ROS alone is insufficient.",
+    "test": "Require independent NOX2 attribution and better late transmission than each single without lost plasticity. Drop the pairing if AG1 does not increase NOX-dependent injury.",
+    "findings": [
+      "pgd-counter",
+      "pgd-oxidase",
+      "pgd-plasticity",
+      "pgd-trap"
+    ],
+    "papers": [
+      "38875958",
+      "40876443",
+      "19503084",
+      "30181899"
+    ],
+    "component_types": [
+      "experimental probe",
+      "experimental drug"
+    ]
+  },
+  {
+    "id": "creatine-lactate-pyruvate",
+    "rank": 27,
+    "components": [
+      "Creatine",
+      "L-lactate",
+      "Pyruvate"
+    ],
+    "evidence": "Proposed combination",
+    "mechanism": "PCr reserve and two interconverting fuels. Lactate might extend a pyruvate response between bouts.",
+    "assessment": "Defer unless a remaining timing deficit survives a simpler fuel and buffer comparison.",
+    "limit": "Shared transport and LDH chemistry may make the second fuel redundant. Vesicle cycling is only one part of recovery.",
+    "test": "Compare all three pairs. Require added late inhibitory function at fixed glucose and matched spikes before retaining both fuels.",
+    "findings": [
+      "flavin-fuel-class",
+      "lipid-reserve",
+      "axon-fuel"
+    ],
+    "papers": [
+      "38895313",
+      "12701813"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "metabolic substrate",
+      "metabolic substrate"
+    ]
+  },
+  {
+    "id": "b2-ascorbate",
+    "rank": null,
+    "components": [
+      "Riboflavin (B2)",
+      "Ascorbic acid"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Antioxidant support alongside flavin supply.",
+    "assessment": "The pair fell short of B2 alone by about 26 and 9 µm in two lines.",
+    "limit": "Exploratory neurite-length estimates in riboflavin transporter deficiency. These panels share material and cannot establish harm or benefit in WOREE.",
+    "test": "Check native ascorbate content and assay interference before attributing any gain to GPD2.",
+    "findings": [
+      "pgd-protection",
+      "flavin-partner-controls",
+      "flavin-asc-specificity"
+    ],
+    "papers": [
+      "33036493",
+      "41832615"
+    ],
+    "change": "Stable",
+    "reason": "Vitamin C plus vitamin E in flies does not reverse the adverse comparison with riboflavin in another model. Keep the specific pair on hold.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "b2-coq",
+    "rank": null,
+    "components": [
+      "Riboflavin (B2)",
+      "Coenzyme Q10 (CoQ10)"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Quinone supply alongside flavin-dependent electron transfer.",
+    "assessment": "The pair fell short of B2 alone by about 26 and 11 µm. The formulation does not establish a result for ubiquinol.",
+    "limit": "Exploratory neurite-length estimates in riboflavin transporter deficiency. These panels share material and cannot establish harm or benefit in WOREE.",
+    "test": "Reopen only with defined quinone chemistry and evidence of a separate CoQ constraint.",
+    "findings": [
+      "flavin-partner-controls",
+      "flavin-amide"
+    ],
+    "papers": [
+      "33036493"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "supplement"
+    ]
+  },
+  {
+    "id": "b2-idebenone",
+    "rank": null,
+    "components": [
+      "Riboflavin (B2)",
+      "Idebenone"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Quinone-dependent electron transfer alongside flavin supply.",
+    "assessment": "The pair trailed the better single by about 84 and 13 µm.",
+    "limit": "Exploratory neurite-length estimates in riboflavin transporter deficiency. These panels share material and cannot establish harm or benefit in WOREE.",
+    "test": "Require a credible explanation for the growth loss and independent preservation of repeated function.",
+    "findings": [
+      "flavin-partner-controls",
+      "flavin-amide"
+    ],
+    "papers": [
+      "33036493"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "prescription drug"
+    ]
+  },
+  {
+    "id": "b2-vatiquinone",
+    "rank": null,
+    "components": [
+      "Riboflavin (B2)",
+      "Vatiquinone (EPI-743)"
+    ],
+    "evidence": "Compared with singles",
+    "mechanism": "Lipid oxidation control alongside flavin supply.",
+    "assessment": "The pair exceeded the better single by about 2 µm in one line and trailed it by about 14 µm in the other.",
+    "limit": "Exploratory neurite-length estimates in riboflavin transporter deficiency. These panels share material and cannot establish harm or benefit in WOREE.",
+    "test": "Require a reproducible increment over both singles across independent backgrounds.",
+    "findings": [
+      "flavin-partner-controls",
+      "flavin-amide"
+    ],
+    "papers": [
+      "33036493"
+    ],
+    "change": "Carried forward",
+    "reason": "Outside the PGD and NADPH comparison. Any change in position reflects the new grouping.",
+    "component_types": [
+      "supplement",
+      "investigational drug"
+    ]
+  }
+]

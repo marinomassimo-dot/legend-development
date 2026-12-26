@@ -1,0 +1,30 @@
+{
+  "id": "pgd-entry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "pgd.md",
+  "source_blob": "918594310158cc71c7032ee88f88ea70c9a909dd",
+  "line": 26,
+  "topics": [
+    "PGD",
+    "G6PD",
+    "AG1",
+    "6-phosphogluconate"
+  ],
+  "related": [
+    "finding:axon-forkag",
+    "finding:pgd-trap",
+    "finding:pgd-regional"
+  ],
+  "context": "Same hippocampal Wwox guide contrast.",
+  "endpoint": "Pgd/G6pdx sensitivity.",
+  "finding": "0.667 and 0.770 by normalized means. Omission maxima 1.038 and 1.081.",
+  "limits": "Only 16 G6pdx UMIs on guide support. Pooled counts and detection are more stable. No demonstrated entry defect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.02",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528"
+}
