@@ -1,0 +1,30 @@
+{
+  "id": "recovery44-cost",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery44.md",
+  "topics": [
+    "Phosphocreatine",
+    "Creatine",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery35-animals",
+    "finding:recovery37-pump",
+    "finding:recovery37-tradeoff",
+    "finding:recovery43-increment"
+  ],
+  "context": "Research review 44. Can we choose between a precursor, an inducer and a reserve intervention without mistaking reduced neural work for recovery?",
+  "endpoint": "A functional benchmark for the reserve branch",
+  "finding": "In fly motor terminals reducing arginine kinase left the initial current comparison unresolved but increased relative depression by pulse 30 at 60 Hz in Figure 3.",
+  "limits": "A different phosphagen, preparation and stimulation regime cannot establish a mammalian frequency threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.44",
+  "evidence_sets": [
+    "pmid-41273355"
+  ],
+  "show_limits": true,
+  "pmid": "41273355",
+  "source_blob": "1aa8ecf37650f4150b24adccfeda9aa161622f5d",
+  "line": 11
+}

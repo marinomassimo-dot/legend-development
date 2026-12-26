@@ -1,0 +1,27 @@
+{
+  "id": "recovery35-nuclei",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery35.md",
+  "topics": [
+    "PVALB",
+    "CKMT1",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery35-animals"
+  ],
+  "context": "Research review 35. Does the GCL and mitochondrial CK pattern concentrate in the same animals or nuclei?",
+  "endpoint": "Same-nucleus check",
+  "finding": "With matched weight 98, GCL and Ckmt1 were both detected at weight 68 versus 67.30 expected within depth bands. NT gave 71.21 versus 71.00 and safe 69.87 versus 69.87.",
+  "limits": "This tests co-detection, not low enzyme activity in one cell. The same observations underlie the earlier fold changes.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.35",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "07f379b19344e6a3620664f361a895a0ed4da689",
+  "line": 9
+}

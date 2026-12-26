@@ -1,0 +1,31 @@
+{
+  "id": "recovery44-choice",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "recovery44.md",
+  "topics": [
+    "NAC",
+    "Nicotinamide",
+    "Creatine",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:recovery44-first",
+    "finding:recovery44-fork",
+    "finding:recovery44-cost",
+    "finding:recovery34-decision"
+  ],
+  "context": "Research review 44. Can we choose between a precursor, an inducer and a reserve intervention without mistaking reduced neural work for recovery?",
+  "endpoint": "When to restore the previous priority",
+  "finding": "Restore the previous six-condition comparison if low native CK activity and slow thiol recovery coexist in a preparation that loads creatine. Otherwise use the simplest comparison that isolates the first confirmed failure.",
+  "limits": "Without the mosaic family, GPX1 loses its WWOX-specific lead. Without the rodent oxidative-challenge studies, the case for preserving CK through GSH becomes much weaker.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.44",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1aa8ecf37650f4150b24adccfeda9aa161622f5d",
+  "line": 13
+}

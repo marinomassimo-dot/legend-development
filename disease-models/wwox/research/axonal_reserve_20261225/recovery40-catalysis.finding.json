@@ -1,0 +1,28 @@
+{
+  "id": "recovery40-catalysis",
+  "classification": "INFERENCE",
+  "reading_depth": "abstract_only",
+  "source": "recovery40.md",
+  "topics": [
+    "CKB",
+    "KCC2",
+    "GABA"
+  ],
+  "related": [
+    "finding:recovery40-contact",
+    "finding:recovery37-pump"
+  ],
+  "context": "Research review 40. Could brain CK affect KCC2 while the presynaptic mitochondrial buffer remains adequate?",
+  "endpoint": "Functional dependence has alternatives",
+  "finding": "Dominant-negative CKB shifted glycine reversal in KCC2-expressing cells and CK inhibition shifted GABA reversal in cortical neurons.",
+  "limits": "Neither identifies a creatine shortage or isolates CK catalysis from protein interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.40",
+  "evidence_sets": [
+    "pmid-16336223"
+  ],
+  "show_limits": true,
+  "pmid": "16336223",
+  "source_blob": "931520e197975ab8dca05e4f1028b97a3da4a48a",
+  "line": 9
+}

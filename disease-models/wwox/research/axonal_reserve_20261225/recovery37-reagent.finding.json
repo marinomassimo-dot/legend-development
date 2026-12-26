@@ -1,0 +1,27 @@
+{
+  "id": "recovery37-reagent",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery37.md",
+  "topics": [
+    "NAC",
+    "CKB",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:recovery37-window"
+  ],
+  "context": "Research review 37. Can a redox intervention restore CK after load, and can the assay itself conceal that effect?",
+  "endpoint": "The readout can contain the intervention",
+  "finding": "The IFCC serum CK method uses NAC for enzyme reactivation. Section 4.2 reports 99% reactivation in a stored-serum example.",
+  "limits": "The serum percentage cannot be transferred to neurons. Reducing assay chemistry can obscure differences between treatment arms.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.37",
+  "evidence_sets": [
+    "pmid-18925260"
+  ],
+  "show_limits": true,
+  "pmid": "18925260",
+  "source_blob": "6ce9253c46072c0457fc7ccb032ad097e917b1ee",
+  "line": 11
+}

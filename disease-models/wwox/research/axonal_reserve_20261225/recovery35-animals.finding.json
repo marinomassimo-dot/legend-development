@@ -1,0 +1,29 @@
+{
+  "id": "recovery35-animals",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery35.md",
+  "topics": [
+    "PVALB",
+    "GCLC",
+    "GCLM",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:recovery27-intersection",
+    "finding:recovery34-robust"
+  ],
+  "context": "Research review 35. Does the GCL and mitochondrial CK pattern concentrate in the same animals or nuclei?",
+  "endpoint": "Animal overlap",
+  "finding": "Against the average control, GCL was lower in 31 of 45 mice and Ckmt1 in 27. Both were lower in 17, compared with 18.6 expected by randomly aligning those signs. The separate comparisons gave 17 versus 19.33 and 16 versus 17.33.",
+  "limits": "These are within-mouse differences between guide-labelled nuclei. Distinct signs are noisy at low support. No excess overlap is apparent.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.35",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "07f379b19344e6a3620664f361a895a0ed4da689",
+  "line": 7
+}

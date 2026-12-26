@@ -1,0 +1,28 @@
+{
+  "id": "recovery42-induction",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery42.md",
+  "topics": [
+    "Sulforaphane",
+    "GCLC",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery39-state",
+    "finding:recovery37-window"
+  ],
+  "context": "Research review 42. Can an inducible antioxidant response preserve reserve under repeated work, and do the human measurements test the relevant pools?",
+  "endpoint": "Induction requires a responsive pathway",
+  "finding": "Sulforaphane increased glutathione synthesis machinery and intracellular GSH in primary rat striatal neuronal cultures under the study conditions.",
+  "limits": "Cultured striatal neurons and oxidative injury cannot establish PV induction or a creatine interaction.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.42",
+  "evidence_sets": [
+    "pmid-21358121"
+  ],
+  "show_limits": true,
+  "pmid": "21358121",
+  "source_blob": "e636db1771909e2e0a645ba58b6ca40e8a820af3",
+  "line": 7
+}

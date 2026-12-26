@@ -1,0 +1,27 @@
+{
+  "id": "recovery38-disease",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery38.md",
+  "topics": [
+    "SLC25A39",
+    "NAC",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery38-transport"
+  ],
+  "context": "Research review 38. Does a change in mitochondrial matrix GSH identify the redox environment of mitochondrial CK?",
+  "endpoint": "Precursor response can miss the relevant pool",
+  "finding": "In Npc1-deficient mice both NAC and glutathione ester increased total GSH. Only the ester restored mitochondrial stores in the comparison in Figure 1.",
+  "limits": "The cholesterol storage disorder provides a counterexample to total-pool inference. It gives no evidence that WOREE has the same barrier.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.38",
+  "evidence_sets": [
+    "pmid-27888692"
+  ],
+  "show_limits": true,
+  "pmid": "27888692",
+  "source_blob": "932e237c92ef15e7f5f0b6e6ba0941bc0a3baa41",
+  "line": 11
+}

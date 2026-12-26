@@ -1,0 +1,28 @@
+{
+  "id": "recovery41-recovery",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery41.md",
+  "topics": [
+    "KCC2",
+    "GABA",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery41-driving",
+    "finding:recovery29-sign"
+  ],
+  "context": "Research review 41. Does a KCC2-directed comparator restore inhibition after chloride loading without changing work or extracellular potassium adversely?",
+  "endpoint": "A positive benchmark for chloride recovery",
+  "finding": "Increasing KCC2 in principal neurons shortened the GABA current recovery time constant after imposed chloride load from 46.5 to 16.6 s in Figure 4, seven cells per arm.",
+  "limits": "The small-cell experiment is a genetic comparison. Neither WOREE nor creatine or OV350 was tested here.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.41",
+  "evidence_sets": [
+    "pmid-30874549"
+  ],
+  "show_limits": true,
+  "pmid": "30874549",
+  "source_blob": "2fb4c713a5bee01ba5f9ca1f5fa630630b0caac6",
+  "line": 9
+}

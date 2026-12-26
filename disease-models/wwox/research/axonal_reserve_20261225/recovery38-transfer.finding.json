@@ -1,0 +1,31 @@
+{
+  "id": "recovery38-transfer",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery38.md",
+  "topics": [
+    "SLC25A39",
+    "PVALB",
+    "NAC"
+  ],
+  "related": [
+    "finding:recovery38-disease",
+    "finding:recovery35-sensitivity"
+  ],
+  "context": "Research review 38. Does a change in mitochondrial matrix GSH identify the redox environment of mitochondrial CK?",
+  "endpoint": "Transporter direction fails to transfer",
+  "finding": "SLC25A39 relative to neuronal markers was 0.830 in hippocampus and 0.650 in cortex versus 1.217 in human organoids. Mosaic PV ratios were 1.016/1.039 and cortical excitatory ratios 1.158/1.158.",
+  "limits": "No generalized mitochondrial import defect is supported. Import can change without lower RNA.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.38",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids",
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "932e237c92ef15e7f5f0b6e6ba0941bc0a3baa41",
+  "line": 13
+}

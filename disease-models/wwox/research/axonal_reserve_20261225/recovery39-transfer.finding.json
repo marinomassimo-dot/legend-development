@@ -1,0 +1,29 @@
+{
+  "id": "recovery39-transfer",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery39.md",
+  "topics": [
+    "GPX1",
+    "Glutathione",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery39-selection"
+  ],
+  "context": "Research review 39. Does Gpx1 warrant a functional check after accounting for sparse detection, cell class and different sources of RNA?",
+  "endpoint": "Tissue check",
+  "finding": "Whole-tissue coding ratios were 0.995 hippocampus and 1.042 cortex. The organoid ratio of 0.669 became 0.963 relative to four neuronal markers.",
+  "limits": "The tissue series do not replicate a general enzyme deficit. Whole tissue can also hide a restricted effect.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.39",
+  "evidence_sets": [
+    "gse158681-syn1-p17-hippocampus",
+    "gse158682-syn1-p17-cortex",
+    "gse156243-week15-cerebral-organoids"
+  ],
+  "show_limits": true,
+  "pmid": "33914858",
+  "source_blob": "c14fe0abb0c4ebd515ec8965eefa2a82c5e3d872",
+  "line": 11
+}

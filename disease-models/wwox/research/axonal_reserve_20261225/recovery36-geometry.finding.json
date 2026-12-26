@@ -1,0 +1,29 @@
+{
+  "id": "recovery36-geometry",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery36.md",
+  "topics": [
+    "PVALB",
+    "NNT",
+    "CKMT1",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery35-animals",
+    "finding:recovery27-intersection"
+  ],
+  "context": "Research review 36. How often does an equally isolated pattern appear when every other perturbation is allowed to define its own thresholds?",
+  "endpoint": "Reversing the comparator",
+  "finding": "Only three other targets were as low as Wwox for both GCL and Ckmt1 against both references. But 33 of 1,118 alternatives had three or fewer neighbours by the same rule. Adding Nnt leaves zero for Wwox and zero for 32 other targets.",
+  "limits": "Adding dimensions makes a zero count easier to obtain. This comparison calibrates a description, not a significance threshold.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.36",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4dbcd268a2721ec57ae066ed39d72491ed1e046c",
+  "line": 7
+}

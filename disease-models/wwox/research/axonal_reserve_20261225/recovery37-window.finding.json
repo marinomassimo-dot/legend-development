@@ -1,0 +1,28 @@
+{
+  "id": "recovery37-window",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery37.md",
+  "topics": [
+    "CKMT1",
+    "CKB",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery37-pump",
+    "finding:recovery25-time"
+  ],
+  "context": "Research review 37. Can a redox intervention restore CK after load, and can the assay itself conceal that effect?",
+  "endpoint": "Time of exposure changes the question",
+  "finding": "In rat cortex GSH prevented but failed to reverse CK inhibition by 3-hydroxykynurenine.",
+  "limits": "An oxidant-specific failure cannot establish universal irreversibility.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.37",
+  "evidence_sets": [
+    "pmid-17097623"
+  ],
+  "show_limits": true,
+  "pmid": "17097623",
+  "source_blob": "6ce9253c46072c0457fc7ccb032ad097e917b1ee",
+  "line": 9
+}

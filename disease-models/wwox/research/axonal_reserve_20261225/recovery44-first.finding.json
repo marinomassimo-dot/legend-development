@@ -1,0 +1,30 @@
+{
+  "id": "recovery44-first",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery44.md",
+  "topics": [
+    "PVALB",
+    "GABA",
+    "KCC2",
+    "CKB"
+  ],
+  "related": [
+    "finding:recovery40-direct",
+    "finding:recovery41-driving",
+    "finding:recovery41-recovery"
+  ],
+  "context": "Research review 44. Can we choose between a precursor, an inducer and a reserve intervention without mistaking reduced neural work for recovery?",
+  "endpoint": "Locate the first failed function",
+  "finding": "The Wwox current deficit under imposed chloride leaves a parallel synaptic limitation open. Compare spike arrival, release, recipient current and suppression of firing under native chloride before selecting a fuel.",
+  "limits": "The Wwox recordings cannot assign the deficit to PV synapses or infer chloride recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.44",
+  "evidence_sets": [
+    "pmid-34634460"
+  ],
+  "show_limits": true,
+  "pmid": "34634460",
+  "source_blob": "1aa8ecf37650f4150b24adccfeda9aa161622f5d",
+  "line": 7
+}

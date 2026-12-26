@@ -1,0 +1,28 @@
+{
+  "id": "recovery41-driving",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery41.md",
+  "topics": [
+    "KCC2",
+    "GABA",
+    "TASK3"
+  ],
+  "related": [
+    "finding:recovery40-catalysis",
+    "finding:recovery40-direct"
+  ],
+  "context": "Research review 41. Does a KCC2-directed comparator restore inhibition after chloride loading without changing work or extracellular potassium adversely?",
+  "endpoint": "The membrane potential moves too",
+  "finding": "In dentate cells after KCC2 reduction, GABA reversal shifted from −82.10 to −73.26 mV while resting potential moved from −89.77 to −83.60. The difference of shifts was only 2.67 mV using rounded means.",
+  "limits": "Figures 1E and 4G show why reversal alone is insufficient. TASK-3 and shunting can alter the firing outcome.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.41",
+  "evidence_sets": [
+    "pmid-31269453"
+  ],
+  "show_limits": true,
+  "pmid": "31269453",
+  "source_blob": "2fb4c713a5bee01ba5f9ca1f5fa630630b0caac6",
+  "line": 7
+}

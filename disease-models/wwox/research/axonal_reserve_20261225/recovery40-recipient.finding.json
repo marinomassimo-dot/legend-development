@@ -1,0 +1,30 @@
+{
+  "id": "recovery40-recipient",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery40.md",
+  "topics": [
+    "CKB",
+    "SLC12A5",
+    "ATP1A3",
+    "NETO2"
+  ],
+  "related": [
+    "finding:recovery40-contact",
+    "finding:recovery29-gradient"
+  ],
+  "context": "Research review 40. Could brain CK affect KCC2 while the presynaptic mitochondrial buffer remains adequate?",
+  "endpoint": "Recipient transcript screen",
+  "finding": "Mosaic cortical excitatory Ckb was 0.990/0.973, Slc12a5 0.968/0.995, Atp1a3 1.002/1.022 and Neto2 0.947/0.999. Wwox RNA itself was near control in that class.",
+  "limits": "A small guide effect weakens the negative test. Neither surface KCC2 nor local CK function can be inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.40",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb",
+    "gse158682-syn1-p17-cortex"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "931520e197975ab8dca05e4f1028b97a3da4a48a",
+  "line": 11
+}

@@ -1,0 +1,30 @@
+{
+  "id": "recovery36-isoform",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery36.md",
+  "topics": [
+    "CKB",
+    "CKMT1",
+    "SLC6A8",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery36-measure",
+    "finding:axon-age",
+    "finding:recovery25-pv"
+  ],
+  "context": "Research review 36. How often does an equally isolated pattern appear when every other perturbation is allowed to define its own thresholds?",
+  "endpoint": "Which CK compartment changes",
+  "finding": "PV Ckmt1 was 0.895/0.891 and 0.850/0.851 against a mitochondrial panel. Ckb was 1.004/1.012 and Slc6a8 was 1.055/1.069 before that panel adjustment.",
+  "limits": "The data motivate an isoform comparison. The marker sum cannot diagnose local CK loss or creatine uptake.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.36",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4dbcd268a2721ec57ae066ed39d72491ed1e046c",
+  "line": 11
+}

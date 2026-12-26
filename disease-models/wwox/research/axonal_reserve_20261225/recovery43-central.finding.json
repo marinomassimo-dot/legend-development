@@ -1,0 +1,28 @@
+{
+  "id": "recovery43-central",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery43.md",
+  "topics": [
+    "NAC",
+    "Glutathione",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery43-joint",
+    "finding:recovery38-disease"
+  ],
+  "context": "Research review 43. What residual defect must survive the best pair before NAC, sulforaphane and creatine merit a joint comparison?",
+  "endpoint": "A route-specific central anchor",
+  "finding": "After neonatal hypoxic ischemic injury, basal ganglia GSH rose 0.30 ± 0.21 mM shortly after IV NAC with or without calcitriol in 21 paired observations. The NAC-only subset of nine went from 1.61 to 1.86 mM.",
+  "limits": "Figure 4a is a tissue measurement after injury. The subset is nested. No oral, SFN or creatine effect can be inferred.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.43",
+  "evidence_sets": [
+    "pmid-29561203"
+  ],
+  "show_limits": true,
+  "pmid": "29561203",
+  "source_blob": "b19dc6103dcfa9ba5df5da28aab60ff525b11b45",
+  "line": 9
+}

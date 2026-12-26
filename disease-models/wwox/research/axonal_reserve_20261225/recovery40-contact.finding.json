@@ -1,0 +1,29 @@
+{
+  "id": "recovery40-contact",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery40.md",
+  "topics": [
+    "CKB",
+    "SLC12A5",
+    "KCC2",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery29-chloride",
+    "finding:recovery36-isoform"
+  ],
+  "context": "Research review 40. Could brain CK affect KCC2 while the presynaptic mitochondrial buffer remains adequate?",
+  "endpoint": "A physical link to the chloride transporter",
+  "finding": "Inoue and colleagues identified a KCC2 interaction with brain CK and reported rat brain association in Figures 1 and 3–4.",
+  "limits": "Physical interaction cannot separate anchoring, enzyme activity and ATP support for the Na/K pump.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.40",
+  "evidence_sets": [
+    "pmid-15094054"
+  ],
+  "show_limits": true,
+  "pmid": "15094054",
+  "source_blob": "931520e197975ab8dca05e4f1028b97a3da4a48a",
+  "line": 7
+}

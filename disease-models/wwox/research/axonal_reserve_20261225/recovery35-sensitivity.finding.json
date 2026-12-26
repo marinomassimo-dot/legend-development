@@ -1,0 +1,29 @@
+{
+  "id": "recovery35-sensitivity",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery35.md",
+  "topics": [
+    "PVALB",
+    "GCLM",
+    "CKMT1",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery35-nuclei",
+    "finding:recovery27-reversible"
+  ],
+  "context": "Research review 35. Does the GCL and mitochondrial CK pattern concentrate in the same animals or nuclei?",
+  "endpoint": "A selection-sensitive premise",
+  "finding": "Excluding every nucleus with any of eight background markers leaves weight 24. GCL approaches parity at 0.957/0.996 while Ckmt1 remains at 0.842/0.843.",
+  "limits": "The strict filter changes the population. It cannot establish contamination or eliminate the original signal.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.35",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "07f379b19344e6a3620664f361a895a0ed4da689",
+  "line": 11
+}

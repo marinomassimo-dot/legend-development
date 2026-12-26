@@ -1,0 +1,27 @@
+{
+  "id": "recovery41-timing",
+  "classification": "INFERENCE",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery41.md",
+  "topics": [
+    "OV350",
+    "KCC2",
+    "CDKL5"
+  ],
+  "related": [
+    "finding:recovery41-probe"
+  ],
+  "context": "Research review 41. Does a KCC2-directed comparator restore inhibition after chloride loading without changing work or extracellular potassium adversely?",
+  "endpoint": "A developmental transfer caveat",
+  "finding": "After developmental treatment in Cdkl5 knockout mice the adult latency to first kainate-induced seizure increased. Figure 5e and Results agree on the endpoint despite an opposing figure heading.",
+  "limits": "This is a distinct disorder and provoked endpoint. Latency does not establish spontaneous control or recovery in WWOX.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.41",
+  "evidence_sets": [
+    "pmid-41709000"
+  ],
+  "show_limits": true,
+  "pmid": "41709000",
+  "source_blob": "2fb4c713a5bee01ba5f9ca1f5fa630630b0caac6",
+  "line": 13
+}

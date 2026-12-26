@@ -1,0 +1,28 @@
+{
+  "id": "recovery39-signal",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery39.md",
+  "topics": [
+    "GPX1",
+    "PVALB",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery31-steps",
+    "finding:recovery38-transport"
+  ],
+  "context": "Research review 39. Does Gpx1 warrant a functional check after accounting for sparse detection, cell class and different sources of RNA?",
+  "endpoint": "A sparse peroxidase signal",
+  "finding": "PV Gpx1 was 0.508/0.554 against the two controls. There were 23 guide-arm UMIs and 19 weighted positive detections. Seven of eight litter contrasts against the mean control were lower. Four of 256 sign assignments were at least as extreme.",
+  "limits": "This was a post hoc feature. GPX1 is distinct from GPX4. Neither peroxide clearance nor a selenium deficit can be diagnosed by this screen.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.39",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "c14fe0abb0c4ebd515ec8965eefa2a82c5e3d872",
+  "line": 7
+}

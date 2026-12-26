@@ -1,0 +1,28 @@
+{
+  "id": "recovery41-probe",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery41.md",
+  "topics": [
+    "KCC2",
+    "OV350",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery41-recovery",
+    "finding:recovery40-recipient"
+  ],
+  "context": "Research review 41. Does a KCC2-directed comparator restore inhibition after chloride loading without changing work or extracellular potassium adversely?",
+  "endpoint": "Direct probe context",
+  "finding": "OV350 lowered estimated intracellular chloride from 7.7 to 5.1 mM in the neuronal comparison in Figure 3C. The ongoing status comparison used diazepam.",
+  "limits": "No evidence of an incremental effect from creatine. Human exposure observations do not verify central KCC2 engagement.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.41",
+  "evidence_sets": [
+    "pmid-36889319"
+  ],
+  "show_limits": true,
+  "pmid": "36889319",
+  "source_blob": "2fb4c713a5bee01ba5f9ca1f5fa630630b0caac6",
+  "line": 11
+}

@@ -1,0 +1,32 @@
+{
+  "id": "recovery43-increment",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery43.md",
+  "topics": [
+    "Glutathione",
+    "Phosphocreatine",
+    "NAC",
+    "Sulforaphane",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery43-joint",
+    "finding:recovery43-central",
+    "finding:recovery37-reagent",
+    "finding:recovery39-state"
+  ],
+  "context": "Research review 43. What residual defect must survive the best pair before NAC, sulforaphane and creatine merit a joint comparison?",
+  "endpoint": "Eight conditions if the third component is justified",
+  "finding": "A valid triple hypothesis needs restoration of redox control by the first pair and a persisting PCr limitation responsive to loading, or the reciprocal pattern.",
+  "limits": "No triple result is available here. The PCr study constrains only one premise.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.43",
+  "evidence_sets": [
+    "pmid-26907087"
+  ],
+  "show_limits": true,
+  "pmid": "26907087",
+  "source_blob": "b19dc6103dcfa9ba5df5da28aab60ff525b11b45",
+  "line": 11
+}

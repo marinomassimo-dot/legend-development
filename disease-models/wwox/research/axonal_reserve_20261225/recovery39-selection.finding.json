@@ -1,0 +1,28 @@
+{
+  "id": "recovery39-selection",
+  "classification": "INFERENCE",
+  "reading_depth": "dataset_only",
+  "source": "recovery39.md",
+  "topics": [
+    "GPX1",
+    "PVALB",
+    "WWOX"
+  ],
+  "related": [
+    "finding:recovery39-signal",
+    "finding:recovery35-sensitivity"
+  ],
+  "context": "Research review 39. Does Gpx1 warrant a functional check after accounting for sparse detection, cell class and different sources of RNA?",
+  "endpoint": "Selection and targeting challenge",
+  "finding": "After excluding all eight background markers the ratios were 0.470/0.583 with six guide UMIs. In the main PV versus other inhibitory contrast, the difference was −14.97/−12.96 CPM, lower in eight and seven litters.",
+  "limits": "The Wwox RNA contrast was itself stronger in PV. Matching guide counts reduced the safe comparison to four lower litters and 50 of 256 sign assignments. Specificity remains unsettled.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.39",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "c14fe0abb0c4ebd515ec8965eefa2a82c5e3d872",
+  "line": 9
+}

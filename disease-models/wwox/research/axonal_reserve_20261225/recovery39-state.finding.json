@@ -1,0 +1,30 @@
+{
+  "id": "recovery39-state",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery39.md",
+  "topics": [
+    "GPX1",
+    "NAC",
+    "Sulforaphane",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery39-transfer",
+    "finding:recovery39-signal",
+    "finding:recovery37-pump"
+  ],
+  "context": "Research review 39. Does Gpx1 warrant a functional check after accounting for sparse detection, cell class and different sources of RNA?",
+  "endpoint": "Substrate or disposal",
+  "finding": "In rat CA1 NAC attenuated the decrease in GPx1 staining after status epilepticus without raising it in control neurons in Figure 3. Test whether replenished GSH shortens peroxide recovery in identified PV cells.",
+  "limits": "The acquired model measures staining and survival. Changes can be secondary to injury. No PV-specific rescue or direct NAC and SFN interaction follows.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.39",
+  "evidence_sets": [
+    "pmid-35453441"
+  ],
+  "show_limits": true,
+  "pmid": "35453441",
+  "source_blob": "c14fe0abb0c4ebd515ec8965eefa2a82c5e3d872",
+  "line": 13
+}

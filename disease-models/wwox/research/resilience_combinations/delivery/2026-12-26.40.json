@@ -1,0 +1,1909 @@
+{
+  "method": {
+    "name": "Neuronal Resilience & Recovery — delivery-adjusted research order",
+    "version": "2026-12-26.40",
+    "source": "disease-models/wwox/research/resilience_combinations/2026-12-26.40.json",
+    "scope": "Oral exposure is the default unless stated. No comparison establishes effective administration to children with WWOX deficiency. Research only.",
+    "base": "Current mechanism ranks by priority band. 0 includes 1, 3, 6. 1 includes 13. 2 includes 20, 23, 32. Band membership follows the scientific group through changes in tie size. Holds remain unranked.",
+    "delivery": "Joint CSF or separate human central evidence for the relevant pools adds zero bands. Indirect CNS evidence or a context-specific delivery restriction adds one. Uncertain systemic increment adds two. Cap at band 3. Investigational access, unsupported human routes or disease-specific safety barriers place an active comparison in band 3. Classify each row once by the controlling barrier. Joint CSF for NAC plus probenecid carries one extra band because the sole joint study used gastric access in severe acute pediatric brain injury and transporter interactions require separate review.",
+    "bands": {
+      "A": "Human central exposure anchors for both components. Verify functional gain.",
+      "B": "One step down for initial evidence or transfer limits. Resolve the specific uncertainty.",
+      "C": "Verify delivery or residual biological need before interpreting a mixture.",
+      "D": "Deferred translation. Probe-only, restricted or multiple unresolved barriers.",
+      "H": "On hold. Preserve the source decision or require a new premise."
+    },
+    "ranking": "Equal tiers share competition rank among active comparisons. Positions within a tie carry no extra weight. Each edition uses current mechanism priority and one controlling exposure constraint. The history records changes even when a tier stays fixed.",
+    "limitations": "Targeted public passages, tables, abstracts, sponsor reports and product information. Negative lookup is not verified absence. No individual dosing, enteral compatibility, local availability or authorization inferred. Total CSF or MRS signals do not resolve viable neuronal exposure, intracellular conversion or repeated function. No benefit assigned to a third ingredient without an omission comparison.",
+    "rule": "For active rows add the following penalties to original band 0/1/2, cap at 3 and map 0/1/2/3 to A/B/C/D. Joint CSF 0 (NAC plus probenecid 1), Separate CNS 0, Indirect CNS 1, Uncertain input 2, Restricted 3, Probe 3. H is never scored.",
+    "sensitivity": "Require joint human central evidence plus transfer beyond a low baseline and no A pair remains. Separate exposure does not establish exposure to the combination or intracellular use. Short-term paediatric creatine data challenge reliance on adult loading."
+  },
+  "sources": {
+    "nam1": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11895359/",
+      "locator": "Results, Figs. 1–3",
+      "note": "Oral nicotinamide in early Alzheimer disease. At 12 months mean plasma 52 µM and CSF 18 µM. Only 6/19 treated participants had elevated CSF nicotinamide."
+    },
+    "nam2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33657413/",
+      "locator": "Abstract, mechanistic assays",
+      "note": "An elevated NMN/NAD⁺ ratio can activate SARM1. This does not establish a harmful effect of NAM in WWOX loss."
+    },
+    "pyr1": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4042581/",
+      "locator": "Table 1 and Results",
+      "note": "Nine men, crossover. Capillary pyruvate at 60 min was 191 ± 51 vs placebo 149 ± 22 µM. No significant treatment effect detected. No early curve or AUC."
+    },
+    "pyr2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38265104/",
+      "locator": "Abstract, Results",
+      "note": "Injected labelled pyruvate generated bicarbonate in visual cortex. This route does not establish oral fuel delivery."
+    },
+    "pyr3": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39546604/",
+      "locator": "Abstract",
+      "note": "Mitochondrial pyruvate uptake supports oxidative ATP production at hippocampal terminals."
+    },
+    "pyr4": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8603231/",
+      "locator": "Results, primary endpoint",
+      "note": "Oral NAM plus pyruvate vs placebo in glaucoma. Retinal functional signal among 32 completers. No single arms or demonstration of cortical exposure. Salt not inferred."
+    },
+    "nac1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3360052/",
+      "locator": "Abstract, crossover",
+      "note": "Six adults. Oral bioavailability was 4.0% for reduced NAC and 9.1% for total NAC."
+    },
+    "nac2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25765302/",
+      "locator": "Abstract, Results",
+      "note": "Adult Parkinson disease, greatest reported group CSF NAC concentration 9.26 ± 1.62 µM."
+    },
+    "nac3": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5762253/",
+      "locator": "Discussion, oral exposure and brain GSH",
+      "note": "No significant brain GSH increase with repeated oral NAC in this small study."
+    },
+    "nac4": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6622811/",
+      "locator": "Figs. 4–5",
+      "note": "Hippocampal glutamate and seizure susceptibility can increase in rodent experiments with different routes."
+    },
+    "nac5": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10613160/",
+      "locator": "Fig. 6b–e",
+      "note": "NAC limited genomic instability in Wwox-null embryonic fibroblasts. No neuronal outcome."
+    },
+    "pro1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28686657/",
+      "locator": "Abstract, Methods and Results",
+      "note": "Severe pediatric brain injury, 7 children per randomized arm. Nasogastric or orogastric NAC plus probenecid vs placebo. At 24 h mean CSF NAC 269.3 ng/mL and probenecid 5.4 µg/mL. No NAC-only arm."
+    },
+    "sfn1": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11782309/",
+      "locator": "Results, blood pharmacokinetics",
+      "note": "Stabilized enteric-coated SFX-01. Parent Cmax 3.86–9.03 ng/mL. Total thiols include conjugates and cannot represent free parent."
+    },
+    "sfn2": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202693/",
+      "locator": "Pharmacokinetic substudy, text after Fig. 2",
+      "note": "Eight active adult participants with subarachnoid hemorrhage. Parent SFN quantifiable in 5/95 CSF samples, SFN-GSH 5/96 and SFN-NAC 0/96. Samples repeat within people."
+    },
+    "sfn3": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2992988/",
+      "locator": "Fig. 2A and Table S2",
+      "note": "At a 500:1 molar excess of NAC in Hep3B cells, SFN-derived radioactivity uptake fell eightfold. Uncertain relevance at human concentrations."
+    },
+    "sfn4": {
+      "url": "https://academic.oup.com/brain/article/142/7/e39/5506575",
+      "locator": "Republished article, Figs. 2–3",
+      "note": "Staged intraperitoneal combination then SFN in rats after status epilepticus. Better redox vs singles. Late seizures tested against vehicle only."
+    },
+    "cr1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10484486/",
+      "locator": "Abstract, quantitative MRS",
+      "note": "Six healthy adults, four weeks of oral creatine monohydrate. Mean brain total creatine rose 8.7%. Regional response differed."
+    },
+    "cr2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17997838/",
+      "locator": "Abstract, oral formulations",
+      "note": "Human plasma comparison of creatine formulations including monohydrate."
+    },
+    "b21": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8604671/",
+      "locator": "Abstract, oral and intravenous PK",
+      "note": "Nine adults. Absorption was saturable with half-time 1.1 hours. Flavocoenzyme release into plasma was small relative to the rise in vitamin."
+    },
+    "uq1": {
+      "url": "https://doi.org/10.1111/ncn3.12566",
+      "locator": "Sections 3.7 and 4",
+      "note": "Repeated oral ubiquinol raised plasma ubiquinol and total CSF CoQ10 in healthy men. Baseline CSF CoQ10 was about 1/1000 of plasma. This is not a treatment partition coefficient."
+    },
+    "q1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24394896/",
+      "locator": "Abstract, crossover",
+      "note": "Two ubiquinone formulations gave very different plasma AUC. The exact product matters."
+    },
+    "q2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22431837/",
+      "locator": "Abstract, Results",
+      "note": "No reduction of CSF F2-isoprostanes in the CoQ arm. This biomarker does not measure uptake."
+    },
+    "naca1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31740394/",
+      "locator": "Abstract, mouse pharmacokinetics",
+      "note": "Mouse oral bioavailability 67% for NACA vs 15% for NAC. These are not human estimates."
+    },
+    "ce1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11461772/",
+      "locator": "Abstract, supplementation groups",
+      "note": "Two groups of ten adults with Alzheimer disease. One month of C plus E increased both plasma and CSF vitamins. Low initial vitamin C limits transfer. E alone increased E but did not reduce lipoprotein oxidizability."
+    },
+    "ce2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21674654/",
+      "locator": "Abstract, brain MRS",
+      "note": "No detected occipital ascorbate increase in replete adults after intravenous vitamin C."
+    },
+    "om1": {
+      "url": "https://www.ema.europa.eu/en/documents/product-information/skyclarys-epar-product-information_en.pdf",
+      "locator": "Skyclarys, sections 4 and 5.2",
+      "note": "Oral exposure in Friedreich ataxia. A high-fat meal markedly altered peak concentration. Check CYP3A interactions in any product-specific assessment."
+    },
+    "ae1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31382215/",
+      "locator": "Animal combination study, rat status epilepticus",
+      "note": "Rodent outcome comparison with RTA 408 and AEBSF. No practical human AEBSF exposure established here."
+    },
+    "dc1": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218679Orig1s000lbl.pdf",
+      "locator": "US Kindosys, sections 1, 5 and 12",
+      "note": "Sodium dichloroacetate oral solution for primary pyruvate dehydrogenase complex deficiency. The label is disease-specific."
+    },
+    "nr1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31278280/",
+      "locator": "Abstract",
+      "note": "Oral NR chloride increased whole-blood NAD⁺ in adults. Blood NAD⁺ does not identify the circulating precursor."
+    },
+    "nr2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35235774/",
+      "locator": "Abstract, NADPARK",
+      "note": "Variable brain NAD signal after NR in adults with Parkinson disease. No cell-specific attribution."
+    },
+    "al1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1541322/",
+      "locator": "Abstract, sequential routes",
+      "note": "Plasma and CSF acetylcarnitine increased in dementia. Intravenous treatment preceded the oral phase."
+    },
+    "al2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18923701/",
+      "locator": "Abstract, Results",
+      "note": "No significant post-dose increment in acetylcarnitine in another oral study. Endogenous levels complicate interpretation."
+    },
+    "la1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39262340/",
+      "locator": "Abstract",
+      "note": "Five men, 15 sessions. No sustained blood lactate increase from tested oral sodium lactate and appreciable gastrointestinal symptoms. Stereochemistry and formulation may differ from other preparations."
+    },
+    "la2": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7350153/",
+      "locator": "Figs. 6–7",
+      "note": "Perisomatic inhibition can fall when lactate replaces glucose despite maintained firing."
+    },
+    "b11": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22305197/",
+      "locator": "Abstract, Results",
+      "note": "Oral thiamine hydrochloride produced systemic exposure in healthy adults. This does not quantify neuronal thiamine diphosphate."
+    },
+    "ag1": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11225908/",
+      "locator": "Experimental mouse model and Fig. 5",
+      "note": "Local G6PD perturbation in a seizure model and separate in vitro redox assays. No verified human oral PK."
+    },
+    "my1": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9436332/",
+      "locator": "Cellular assays and rat dorsal root ganglion comparison",
+      "note": "MY-9B inhibits SARM1 in cells and protects cultured neurites. No direct human brain dosing bridge."
+    },
+    "az1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31406177/",
+      "locator": "Abstract, mouse ischemia",
+      "note": "Mouse brain injury and motor outcomes improved with AZ67. An injured brain does not establish exposure in WOREE."
+    },
+    "sq1": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7511732/",
+      "locator": "Fig. 1",
+      "note": "S1QEL2.1 compared in cell assays. Evidence from a different S1QEL chemical cannot establish its brain exposure."
+    },
+    "gs1": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4545375/",
+      "locator": "Rodent pharmacokinetics",
+      "note": "Brain-to-blood ratios after intraperitoneal delivery were 0.83 in rat and 0.49 in mouse. Rat oral bioavailability was 3% under the reported conditions. Total ratios cannot substitute for free exposure."
+    },
+    "ti1": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5578699/",
+      "locator": "Fig. 5A–B",
+      "note": "Trimethyl isocitrate improved redox ratio and viability in stressed DJ-1-null cells. No systemic or neuronal compartment assignment."
+    },
+    "id1": {
+      "url": "https://www.ema.europa.eu/en/documents/product-information/raxone-epar-product-information_en.pdf",
+      "locator": "Raxone, sections 4 and 5.2",
+      "note": "Food increased oral bioavailability approximately five to sevenfold in the cited product information."
+    },
+    "va1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37552765/",
+      "locator": "Abstract, human mass balance",
+      "note": "Oral labelled vatiquinone ADME study. Recovery of label in excreta cannot be counted as absorbed fraction."
+    },
+    "cf1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24771634/",
+      "locator": "Abstract, ALS PK",
+      "note": "Intravenous ceftriaxone reached CSF in adults. A proposed concentration target derived outside WWOX cannot establish functional benefit."
+    },
+    "bi1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2722429/",
+      "locator": "Abstract",
+      "note": "Human oral biotin bioavailability study. No inference of CNS transporter deficiency."
+    },
+    "np1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38735082/",
+      "locator": "Abstract, ocular hypertension",
+      "note": "A rat retinal combination is distinct from documented import of intact NADPH into brain neurons."
+    },
+    "np2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26564104/",
+      "locator": "Abstract, experimental stroke",
+      "note": "Animal parenteral data in injury. Improvement can arise without intact intracellular import."
+    },
+    "nb1": {
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?id=385567",
+      "locator": "ACTRN12623000476639, Part C and secondary endpoint",
+      "note": "Approximately four healthy adults planned for a CSF sample at two hours after one exposure. No duration estimate from that design."
+    },
+    "nb2": {
+      "url": "https://nurabio.com/news/nura-bio-closes-series-a-financing-with-68-million-in-new-funds-bringing-total-raised-to-140-million/",
+      "locator": "Sponsor disclosure, September 2024",
+      "note": "Sponsor reports plasma and CSF exposure. No concentration values given in the disclosure."
+    },
+    "nb3": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13267061/",
+      "locator": "Fig. 1B–H",
+      "note": "A different SARM1 base-exchange inhibitor worsened EAE at lower exposure. No attribution of that outcome to NB-4746."
+    },
+    "nb4": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42156967/",
+      "locator": "Abstract and article introduction, Fig. 4e–f",
+      "note": "Class concern. The experimental agents NB-7 and compound 14 differ from NB-4746."
+    },
+    "au1": {
+      "url": "https://autifony.com/wp-content/uploads/2022/07/ACNP-2016-AUT00206-Ph1a.pdf",
+      "locator": "Phase 1a sponsor poster, Results",
+      "note": "Adult plasma and exploratory electrophysiology. Selected readouts were unchanged. No direct measurement of human terminal Kv3 engagement."
+    },
+    "au2": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6455362/",
+      "locator": "Conference abstract T108, Results",
+      "note": "Adult ketamine-challenge BOLD response changed. This does not identify presynaptic efficacy."
+    },
+    "au3": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10897515/",
+      "locator": "Fig. 6",
+      "note": "A different genetic model showed altered firing in both inhibitory and excitatory populations. No inference about the identity of an unnamed WWOX intervention."
+    },
+    "cr3": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28572496/",
+      "locator": "Abstract, phosphorus MRS",
+      "note": "After seven days of supplementation, muscle PCr increased in children but investigators found no overall brain PCr response across groups including 15 children. Longer loading and post-activity recovery remain separate questions."
+    },
+    "cr4": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10727643/",
+      "locator": "Abstract, malonate-induced striatal lesions",
+      "note": "The combination with nicotinamide outperformed creatine alone in a lesion model. The abstract does not establish superiority over both constituents, a formal interaction, joint brain exposure or recovery after ordinary activity."
+    },
+    "cr5": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36882863/",
+      "locator": "Abstract, conditional Slc6a8 deletion",
+      "note": "Loss of the creatine transporter restricted to parvalbumin interneurons impaired cortical processing in mice. A requirement for transport in this model does not establish a loading response in WWOX loss."
+    },
+    "cr6": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39792585/",
+      "locator": "Abstract, heterologous efflux and single-cell expression",
+      "note": "SLC22A15-mediated efflux in engineered cells and oligodendrocyte expression support an alternative source of extracellular creatine. Neither direct Cx47 transfer nor local neuronal loading was shown by these assays."
+    },
+    "bhb1": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29163194/",
+      "locator": "Abstract, metabolic studies 1 and 2",
+      "note": "Oral R,R ketone monoester in healthy adults. In the meal comparison (16 participants), peak blood D-BHB was 2.2 mM fed vs 3.3 mM fasted. The salt preparation in this study also supplied L-BHB."
+    },
+    "bhb2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42465365/",
+      "locator": "Abstract, Methods and Results",
+      "note": "After oral ketone monoester, edited brain MRS separated BHB (0.20–0.27 mM) from overlapping 1,3-butanediol (0.25–0.58 mM). The BHB signal has no cell or enantiomer resolution."
+    },
+    "bhb3": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12142574/",
+      "locator": "Abstract, human carbon-13 infusion",
+      "note": "Four volunteers. Plasma BHB 2.25 ± 0.24 mM and apparent brain BHB 0.18 ± 0.06 mM late in the infusion. Label entered glutamate, glutamine and aspartate. Neuronal oxidation was modeled. These IV values cannot calibrate oral delivery."
+    },
+    "bhb4": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11070451/",
+      "locator": "Results, dentate granule cell layer during fuel competition and KCl stimulation, Figs. 3–4 and S8a–l",
+      "note": "With glucose present, acute BHB supplementation did not prevent the stimulation-associated decline of PCr and ATP in hippocampal slices. This measured depletion. The time course of refill and the creatine combination remain open."
+    },
+    "sfn5": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29888232/",
+      "locator": "Abstract, oral pilot and MRS",
+      "note": "Short oral sulforaphane study reported higher blood GSH and a correlation of blood and thalamic GSH changes. A downstream MRS response leaves parent delivery, cell identity and the added effect of NAC unresolved."
+    },
+    "per1": {
+      "url": "https://www.ema.europa.eu/en/documents/product-information/fycompa-epar-product-information_en.pdf",
+      "locator": "Fycompa product information, sections 4 and 5.2",
+      "note": "Oral tablet and suspension. Under high-fat meal conditions the suspension had a roughly 23% lower peak and two-hour later peak than tablets with equivalent AUC. This comparison does not test ubiquinol."
+    },
+    "per2": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11611619/",
+      "locator": "Results, tissue drug concentrations, Figs. 1c–d and 2a",
+      "note": "Glioma surgery pilot. Mean tissue perampanel was 0.80 µM by LC-MS with microscopic hotspots by imaging. No significant within-cohort relationship to adjacent high-frequency oscillations. Total pathological tissue cannot establish unbound neuronal exposure."
+    },
+    "per3": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30909831/",
+      "locator": "Abstract, pediatric serum study",
+      "note": "Children receiving concomitant enzyme-inducing antiseizure drugs had lower serum perampanel concentrations. No estimate for combination with ubiquinol."
+    },
+    "per4": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12539410/",
+      "locator": "PMID 41126967, Methods, reagents and experimental design, in vivo experiment 2 and in vitro experiment 4",
+      "note": "Rat ischemia and neuronal oxygen-glucose deprivation. The culture study used nominal 10 µM perampanel with or without icFSP1. Both designs lacked the injured icFSP1-only arm. Neither tested ubiquinol or a combination interaction."
+    },
+    "per5": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10338336/",
+      "locator": "Results, specificity of icFSP1, Extended Data Fig. 2a–l",
+      "note": "Rat1 fibroblasts lacked synergistic killing and only human FSP1 supported the response in the tested orthologue panel. Establish target engagement independently in rat neurons before attributing reversal to FSP1."
+    },
+    "per6": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30739576/",
+      "locator": "Abstract, Study 232",
+      "note": "Pediatric oral suspension pharmacokinetics in epilepsy. No paired brain concentrations or WOREE-specific assessment."
+    },
+    "cr7": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28079396/",
+      "locator": "Abstract, randomized trial and MRS subsample",
+      "note": "No detectable seven-day gain in brain creatine in healthy youth in the three regions assessed. This and the phosphorus MRS report address distinct pools. Cohort independence was not established."
+    },
+    "cr8": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4974294/",
+      "locator": "MRS methods, Results and Table 2",
+      "note": "Eight-week randomized adjunctive creatine monohydrate trial in young females with SSRI-resistant depression. Frontal PCr relative to total phosphorus changed +4.6%, +4.1% and +9.1% in active arms versus −0.7% on placebo. Across-arm change comparison P = 0.69. No absolute PCr or post-activity refill inference."
+    },
+    "cr9": {
+      "url": "https://www.oatext.com/the-effect-of-creatine-supplementation-on-seizure-control-in-children-under-ketogenic-diet-a-pilot-study.php",
+      "locator": "Results, Table 2 and Fig. 3",
+      "note": "Uncontrolled pediatric series. Six of 22 children improved after creatine was added to a ketogenic diet. All six had already benefited from the diet. No concurrent control, exogenous ketone monoester or demonstration of central co-exposure."
+    },
+    "nac6": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5999009/",
+      "locator": "Results, Fig. 4a and analysis by concurrent calcitriol",
+      "note": "After rewarming in neonatal hypoxic-ischemic encephalopathy, basal ganglia GSH rose 0.30 ± 0.21 mM within 12–30 minutes of IV NAC with or without calcitriol (21 paired scans). In the separate subgroup analysis the NAC-only infusion subgroup (9 infants) went from 1.61 to 1.86 mM. This measures a tissue pool after acute injury. No oral or creatine arm."
+    }
+  },
+  "components": {
+    "Nicotinamide (NAM)": {
+      "form": "Nicotinamide, excluding NR and nicotinic acid",
+      "route": "Oral",
+      "evidence": "Human CSF",
+      "exposure": "Plasma and CSF measured in adults. CSF response varied and methylated products were common.",
+      "bottleneck": "Require distal NAD⁺ synthesis, residual salvage and balanced NMN clearance. A CSF rise cannot resolve these.",
+      "pediatric": "Adult CSF data. Pediatric WOREE kinetics unresolved.",
+      "sources": [
+        "nam1",
+        "nam2",
+        "pyr4"
+      ]
+    },
+    "Pyruvate": {
+      "form": "Sodium pyruvate as reference salt",
+      "route": "Oral",
+      "evidence": "Uncertain systemic increment",
+      "exposure": "The adult oral comparison did not detect a blood increment over placebo. Injected tracer reaches human brain metabolism.",
+      "bottleneck": "Test circulating parent first, then neuronal uptake, cytosolic redox vs mitochondrial use. A missed early peak remains plausible.",
+      "pediatric": "Sparse adult sampling. No transferable pediatric oral exposure curve.",
+      "sources": [
+        "pyr1",
+        "pyr2",
+        "pyr3",
+        "pyr4"
+      ]
+    },
+    "N-acetylcysteine (NAC)": {
+      "form": "N-acetylcysteine, parent thiol",
+      "route": "Oral or studied gastric route",
+      "evidence": "Human CSF",
+      "exposure": "Low parent availability. Oral CSF exposure in adults and gastric joint exposure in pediatric trauma. Cysteine delivery may be indirect.",
+      "bottleneck": "Check new neuronal GSH, glutamate clearance and actual workload. Combined CSF exposure cannot prove neuronal GSH retention.",
+      "pediatric": "Pediatric trauma CSF data involved probenecid. Neonatal GSH increased with IV NAC after hypoxic injury. Neither anchors oral joint exposure in WWOX loss.",
+      "sources": [
+        "nac1",
+        "nac2",
+        "nac3",
+        "nac4",
+        "nac5",
+        "pro1",
+        "nac6"
+      ]
+    },
+    "Sulforaphane": {
+      "form": "Preformed stabilized SFN, SFX-01 as PK reference",
+      "route": "Oral",
+      "evidence": "Sparse human CSF",
+      "exposure": "Parent is measurable in blood but conjugates predominate. CSF parent rarely quantified after hemorrhage. Glucoraphanin alone is a different exposure.",
+      "bottleneck": "Verify time-resolved NRF2 effects in glia and support of neurons. Thiol conjugation can change available parent.",
+      "pediatric": "Adult data from formulation-specific studies. Pediatric formulation and exposure unresolved.",
+      "sources": [
+        "sfn1",
+        "sfn2",
+        "sfn3",
+        "sfn4",
+        "sfn5"
+      ]
+    },
+    "Creatine": {
+      "form": "Creatine monohydrate",
+      "route": "Oral",
+      "evidence": "Human brain MRS",
+      "exposure": "Human plasma data and region-dependent increases in total cerebral creatine after sustained exposure.",
+      "bottleneck": "Separate SLC6A8 uptake, baseline PCr, depletion and refill. Total brain creatine cannot resolve terminal loading or distinguish glial export from Cx47-dependent coupling.",
+      "pediatric": "Seven-day youth studies found no detectable brain loading. Eight-week changes in frontal PCr relative to total phosphorus did not differ significantly across randomized arms. Pediatric recovery kinetics remain unresolved.",
+      "sources": [
+        "cr1",
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6",
+        "cr7",
+        "cr8",
+        "cr9"
+      ]
+    },
+    "Riboflavin (B2)": {
+      "form": "Riboflavin",
+      "route": "Oral",
+      "evidence": "Human blood",
+      "exposure": "Absorption is saturable. Higher circulating vitamin alone offers little information on newly made neuronal flavocoenzymes.",
+      "bottleneck": "Measure transport, RFK and FLAD1 conversion, local FMN/FAD and flavoprotein activity.",
+      "pediatric": "Adult PK. Results in inherited transporter deficiency cannot establish WOREE response.",
+      "sources": [
+        "b21"
+      ]
+    },
+    "Ubiquinol": {
+      "form": "Ubiquinol, reduced CoQ10",
+      "route": "Oral",
+      "evidence": "Human CSF total CoQ",
+      "exposure": "Adult blood and total CSF CoQ10 increase with a specific formulation. CSF oxidation state at the target remains unresolved.",
+      "bottleneck": "Check membrane incorporation and maintenance of reduced CoQ during activity. Endogenous synthesis and recycling confound totals.",
+      "pediatric": "Healthy adult PK. Pediatric delivery and tissue incorporation unresolved.",
+      "sources": [
+        "uq1"
+      ]
+    },
+    "Coenzyme Q10 (CoQ10)": {
+      "form": "CoQ10, redox form unspecified in ranking",
+      "route": "Oral",
+      "evidence": "Human blood",
+      "exposure": "Ubiquinone is the PK comparator. Carrier formulation materially changes plasma exposure. No credit transferred from oral ubiquinol.",
+      "bottleneck": "Verify exact product, tissue incorporation and reduced fraction at the intended membrane.",
+      "pediatric": "No pediatric inference from adult formulation comparisons.",
+      "sources": [
+        "q1",
+        "q2"
+      ]
+    },
+    "N-acetylcysteine amide (NACA)": {
+      "form": "N-acetylcysteine amide, investigational",
+      "route": "Investigational oral",
+      "evidence": "Animal PK",
+      "exposure": "Mouse oral PK is favorable relative to NAC. The amide and its NAC metabolite require separate measurement.",
+      "bottleneck": "Establish intact exposure, availability in the relevant cells and advantage over ordinary NAC.",
+      "pediatric": "Human pediatric neural exposure unresolved.",
+      "sources": [
+        "naca1"
+      ]
+    },
+    "Probenecid": {
+      "form": "Probenecid",
+      "route": "Gastric route studied",
+      "evidence": "Joint human CSF",
+      "exposure": "Both drugs reached CSF in a pediatric trauma study. No NAC-only group to estimate any PK increment.",
+      "bottleneck": "Transport interactions and glial GSH retention could alter neuron supply. Require comparison against NAC alone and co-medication review.",
+      "pediatric": "Direct pediatric exposure in critical illness. No chronic WOREE exposure or compatibility inference.",
+      "sources": [
+        "pro1"
+      ]
+    },
+    "Ascorbic acid": {
+      "form": "Ascorbic acid",
+      "route": "Oral",
+      "evidence": "Joint human CSF",
+      "exposure": "Both vitamins rose in CSF in an adult C/E study with low initial C. Replete adults show a counterexample by brain MRS.",
+      "bottleneck": "Check baseline status and intracellular ascorbate turnover under activity. Plasma loading can leave brain pools unchanged.",
+      "pediatric": "Adult data. Baseline status and neuronal uptake in children unresolved.",
+      "sources": [
+        "ce1",
+        "ce2"
+      ]
+    },
+    "Alpha-tocopherol (vitamin E)": {
+      "form": "Alpha-tocopherol, exact ester to verify",
+      "route": "Oral",
+      "evidence": "Joint human CSF",
+      "exposure": "Plasma and CSF vitamin E rose with C in an adult study. The label alone cannot establish equivalence across esters and carriers.",
+      "bottleneck": "Confirm lipid formulation, membrane incorporation and antioxidant recycling. CSF lipid oxidation is an indirect functional endpoint.",
+      "pediatric": "No transfer of adult CSF response to pediatric WOREE.",
+      "sources": [
+        "ce1"
+      ]
+    },
+    "Omaveloxolone (RTA 408)": {
+      "form": "Omaveloxolone, marketed capsule as reference",
+      "route": "Oral",
+      "evidence": "Human blood",
+      "exposure": "Systemic exposure with a substantial food effect on peak concentration.",
+      "bottleneck": "Establish neural NRF2 activation, exposure with concomitant drugs and tolerable partner chemistry.",
+      "pediatric": "Friedreich ataxia indication is distinct from pediatric WOREE.",
+      "sources": [
+        "om1",
+        "ae1"
+      ]
+    },
+    "AEBSF": {
+      "form": "AEBSF, broad reactive protease inhibitor",
+      "route": "Preclinical only",
+      "evidence": "Animal intervention",
+      "exposure": "Rat combination outcome with no verified human neural PK route.",
+      "bottleneck": "Off-target protease effects make this an unsuitable translational proxy for selective NOX inhibition.",
+      "pediatric": "No supported pediatric delivery path in reviewed material.",
+      "sources": [
+        "ae1"
+      ]
+    },
+    "Dichloroacetate (DCA)": {
+      "form": "Sodium dichloroacetate, US oral solution reference",
+      "route": "Oral",
+      "evidence": "Human regulated product",
+      "exposure": "Oral formulation and systemic PK exist for primary PDCD. This does not establish local neuronal PDH rescue in WWOX.",
+      "bottleneck": "Verify reversible PDK-mediated inhibition, adequate pyruvate delivery and neuropathy and metabolic risks.",
+      "pediatric": "Disease-specific pediatric precedent. No WOREE indication inferred.",
+      "sources": [
+        "dc1"
+      ]
+    },
+    "Nicotinamide riboside (NR)": {
+      "form": "Nicotinamide riboside chloride",
+      "route": "Oral",
+      "evidence": "Human downstream brain signal",
+      "exposure": "Whole-blood NAD⁺ and a variable brain NAD response have been measured in separate human studies.",
+      "bottleneck": "Distinguish NR use from cleavage to NAM and check axonal conversion rather than relying on bulk NAD.",
+      "pediatric": "Adult studies. No pediatric WOREE response established.",
+      "sources": [
+        "nr1",
+        "nr2"
+      ]
+    },
+    "Acetyl-L-carnitine (ALCAR)": {
+      "form": "Acetyl-L-carnitine",
+      "route": "Oral with mixed-route historical data",
+      "evidence": "Human CSF with route caveat",
+      "exposure": "Historical CSF increase followed intravenous then oral treatment. A separate oral study found no significant plasma increment.",
+      "bottleneck": "Establish intact delivery and mitochondrial oxidation rather than glial uptake or lipid incorporation.",
+      "pediatric": "Adult disease cohorts. Pediatric oral-only brain kinetics unresolved.",
+      "sources": [
+        "al1",
+        "al2"
+      ]
+    },
+    "L-lactate": {
+      "form": "L-lactate, sodium lactate as a limited comparator",
+      "route": "Oral reference",
+      "evidence": "Uncertain systemic increment",
+      "exposure": "A small oral salt study found no sustained lactate increment at sampled times. Exact L-isomer comparability requires confirmation.",
+      "bottleneck": "Verify blood and neuronal exposure. Shared monocarboxylate transport can limit both fuels. Preserve inhibitory output.",
+      "pediatric": "Adult tolerability signal and uncertain transfer to pediatric formulations.",
+      "sources": [
+        "la1",
+        "la2"
+      ]
+    },
+    "Thiamine (B1)": {
+      "form": "Thiamine hydrochloride",
+      "route": "Oral",
+      "evidence": "Human blood",
+      "exposure": "Oral systemic availability documented in adults.",
+      "bottleneck": "Check intracellular phosphorylation and mitochondrial delivery of thiamine diphosphate before assuming PDH support.",
+      "pediatric": "No pediatric WOREE cofactor deficit established.",
+      "sources": [
+        "b11"
+      ]
+    },
+    "AG1": {
+      "form": "AG1, research G6PD activator",
+      "route": "Local or cell experiments",
+      "evidence": "Preclinical",
+      "exposure": "Local model and cell activity without a verified oral human route.",
+      "bottleneck": "Verify brain entry, G6PD activation and downstream processing capacity.",
+      "pediatric": "No pediatric delivery bridge identified.",
+      "sources": [
+        "ag1"
+      ]
+    },
+    "MY-9B": {
+      "form": "MY-9B, research SARM1 inhibitor",
+      "route": "Cell exposure",
+      "evidence": "Preclinical",
+      "exposure": "Cultured sensory neuron result. No human central PK verified.",
+      "bottleneck": "Check target-dependent NAD consumption in distal axons and covalent selectivity.",
+      "pediatric": "No pediatric delivery bridge identified.",
+      "sources": [
+        "my1"
+      ]
+    },
+    "AZ67": {
+      "form": "AZ67, research PFKFB3 inhibitor",
+      "route": "Animal experiments",
+      "evidence": "Preclinical",
+      "exposure": "Mouse ischemia results do not quantify effective oral brain exposure in humans.",
+      "bottleneck": "Check neuronal flux and avoid reducing activity-linked ATP supply.",
+      "pediatric": "No pediatric delivery bridge identified.",
+      "sources": [
+        "az1"
+      ]
+    },
+    "S1QEL2.1": {
+      "form": "S1QEL2.1, specific mitochondrial probe",
+      "route": "Cell exposure",
+      "evidence": "Preclinical",
+      "exposure": "Cell assay evidence. No human neuronal exposure verified for this compound.",
+      "bottleneck": "Verify mitochondrial delivery and unchanged respiratory flux while testing oxidant suppression.",
+      "pediatric": "No pediatric delivery bridge identified.",
+      "sources": [
+        "sq1"
+      ]
+    },
+    "GSK2795039": {
+      "form": "GSK2795039, NOX2 research inhibitor",
+      "route": "Animal systemic",
+      "evidence": "Animal PK",
+      "exposure": "Total rodent brain-to-blood data after injection and poor oral availability in one rat experiment.",
+      "bottleneck": "Measure unbound brain exposure and preserve physiological NOX2 signalling.",
+      "pediatric": "No pediatric delivery bridge identified.",
+      "sources": [
+        "gs1"
+      ]
+    },
+    "Trimethyl isocitrate (TIC)": {
+      "form": "Trimethyl isocitrate ester",
+      "route": "Cell exposure",
+      "evidence": "Preclinical",
+      "exposure": "Cellular redox changes after direct exposure. No verified human oral-to-brain PK.",
+      "bottleneck": "Resolve hydrolysis, compartment and IDH1 versus IDH2 attribution.",
+      "pediatric": "No pediatric delivery bridge identified.",
+      "sources": [
+        "ti1"
+      ]
+    },
+    "Idebenone": {
+      "form": "Idebenone, Raxone tablet reference",
+      "route": "Oral",
+      "evidence": "Human regulated product",
+      "exposure": "Oral bioavailability depends strongly on food for this product.",
+      "bottleneck": "Confirm neural reduction and activity rather than generalizing from systemic availability.",
+      "pediatric": "Product use in optic neuropathy does not establish pediatric WOREE suitability.",
+      "sources": [
+        "id1"
+      ]
+    },
+    "Vatiquinone (EPI-743)": {
+      "form": "Vatiquinone, investigational quinone",
+      "route": "Oral",
+      "evidence": "Human systemic study",
+      "exposure": "Human radiolabel mass balance was measured. Absolute brain availability remains unknown.",
+      "bottleneck": "Verify active chemical form and exposure at the intended lipid oxidation target.",
+      "pediatric": "No pediatric WOREE PK bridge identified.",
+      "sources": [
+        "va1"
+      ]
+    },
+    "Ceftriaxone": {
+      "form": "Ceftriaxone, antibacterial agent",
+      "route": "Intravenous",
+      "evidence": "Human CSF",
+      "exposure": "Adult intravenous PK documents CSF access with a substantial administration burden.",
+      "bottleneck": "Central concentration cannot establish glutamate clearance. Chronic antibacterial exposure needs independent justification.",
+      "pediatric": "Adult ALS PK cannot establish pediatric WOREE benefit or feasibility.",
+      "sources": [
+        "cf1"
+      ]
+    },
+    "Biotin (B7)": {
+      "form": "Biotin",
+      "route": "Oral",
+      "evidence": "Human systemic study",
+      "exposure": "Oral uptake has been assessed in humans.",
+      "bottleneck": "Verify relevant deficiency and intracellular enzyme use before extrapolating from transporter disorders.",
+      "pediatric": "No pediatric WOREE indication inferred from other inherited disorders.",
+      "sources": [
+        "bi1"
+      ]
+    },
+    "NADPH": {
+      "form": "Reduced NADPH, extracellular cofactor",
+      "route": "Animal parenteral reference",
+      "evidence": "Preclinical",
+      "exposure": "Animal injury and retinal observations lack evidence for intact delivery into human neurons.",
+      "bottleneck": "Resolve extracellular effects, degradation and compartment-specific NADPH supply.",
+      "pediatric": "No pediatric delivery bridge identified.",
+      "sources": [
+        "np1",
+        "np2"
+      ]
+    },
+    "NB-4746": {
+      "form": "NB-4746, investigational SARM1 inhibitor",
+      "route": "Oral",
+      "evidence": "Sponsor-reported human CSF",
+      "exposure": "Adult exposure reported. Registry planned a single two-hour CSF time. Public quantitative coverage over time remains unresolved.",
+      "bottleneck": "Verify distal engagement throughout falling exposure and exclude paradoxical activation directly for this molecule.",
+      "pediatric": "No pediatric WOREE exposure or response established.",
+      "sources": [
+        "nb1",
+        "nb2",
+        "nb3",
+        "nb4"
+      ]
+    },
+    "AUT00206": {
+      "form": "AUT00206, investigational Kv3 modulator",
+      "route": "Oral",
+      "evidence": "Human plasma and indirect CNS",
+      "exposure": "Adult plasma and challenge biomarkers do not establish terminal exposure or sustained inhibition in WWOX.",
+      "bottleneck": "Confirm axonal recruitment and late inhibitory charge per spike, then measure the remaining energetic constraint.",
+      "pediatric": "Healthy adult and separate disease evidence. Pediatric WOREE delivery remains unresolved.",
+      "sources": [
+        "au1",
+        "au2",
+        "au3"
+      ]
+    },
+    "D-beta-hydroxybutyrate (D-BHB)": {
+      "form": "Exogenous D-BHB delivered as (R)-3-hydroxybutyl (R)-3-hydroxybutyrate ketone monoester",
+      "route": "Oral",
+      "evidence": "Human blood D-BHB and brain BHB by edited MRS",
+      "exposure": "Healthy adult blood D-BHB rises with meal-dependent peaks. Brain BHB after monoester intake is separable from 1,3-butanediol. Mixed salts and a ketogenic diet require independent assessment.",
+      "bottleneck": "Resolve monocarboxylate transport and neuronal ketone oxidation separately. This route can bypass mitochondrial pyruvate entry but still requires cellular uptake, ketolysis and oxidative capacity.",
+      "pediatric": "Adult research formulation. Pediatric WOREE exposure, tolerability and availability of an equivalent preparation remain unverified.",
+      "sources": [
+        "bhb1",
+        "bhb2",
+        "bhb3",
+        "bhb4"
+      ]
+    },
+    "Perampanel": {
+      "form": "Perampanel tablet or oral suspension",
+      "route": "Oral",
+      "evidence": "Pediatric serum and adult surgical brain tissue",
+      "exposure": "Regulated oral formulations have human PK. Diseased brain tissue contained perampanel with substantial spatial heterogeneity. Meal conditions, formulation and concomitant enzyme inducers complicate comparison.",
+      "bottleneck": "Unbound neuronal exposure and FSP1 engagement are unverified. AMPA antagonism could reduce activity and thereby reduce oxidative demand. The ischemia study supplies no perampanel–ubiquinol interaction data.",
+      "pediatric": "Pediatric epilepsy PK exists. Joint pediatric CNS exposure, developmental effects and WOREE-specific target engagement remain open.",
+      "sources": [
+        "per1",
+        "per2",
+        "per3",
+        "per4",
+        "per5",
+        "per6"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "id": "nam-creatine",
+      "components": [
+        "Nicotinamide (NAM)",
+        "Creatine"
+      ],
+      "base_rank": 6,
+      "rank": 1,
+      "tier": "A",
+      "delivery": "Separate CNS",
+      "reason": "Adult CSF NAM responses varied and brain creatine loading was measured separately. Lesion protection beyond creatine alone leaves joint PK and superiority over NAM unresolved.",
+      "test": "Verify NAD and PCr in the same compartment. Require repeat-response recovery beyond both singles at matched depletion and work.",
+      "mechanism_band": 0,
+      "delivery_penalty": 0,
+      "mechanism_change": "Stable",
+      "previous_delivery_rank": 1,
+      "previous_tier": "A",
+      "impact": "Human compartment evidence remains separate. No measurement of local CKB activity follows.",
+      "delivery_history": [
+        {
+          "edition": 26,
+          "status": "Stable",
+          "rank": 1,
+          "tier": "A",
+          "impact": "Variable CSF parent response and a separate adult creatine result. Require joint measurements before inferring delivery.",
+          "prior": 1
+        },
+        {
+          "edition": 34,
+          "status": "Stable",
+          "rank": 1,
+          "tier": "A",
+          "impact": "A is conditional on variable central NAM and independent creatine measurements. No verified joint delivery.",
+          "prior": 1
+        },
+        {
+          "edition": 40,
+          "status": "Stable",
+          "rank": 1,
+          "tier": "A",
+          "impact": "Human compartment evidence remains separate. No measurement of local CKB activity follows.",
+          "prior": 1
+        }
+      ]
+    },
+    {
+      "id": "ascorbate-tocopherol",
+      "components": [
+        "Ascorbic acid",
+        "Alpha-tocopherol (vitamin E)"
+      ],
+      "base_rank": 6,
+      "rank": 1,
+      "tier": "A",
+      "delivery": "Joint CSF",
+      "reason": "C and E rose together in adult CSF. Low initial vitamin C and absence of a C-only arm leave the incremental benefit of E unclear.",
+      "test": "Stratify by starting vitamin status. Compare each single and the pair for membrane protection and sustained output at equal work.",
+      "mechanism_band": 0,
+      "delivery_penalty": 0,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 1,
+      "previous_tier": "A",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 33,
+          "status": "Stable",
+          "rank": 1,
+          "tier": "A",
+          "impact": "Joint adult CSF preserves A under the current rule. Requiring transfer beyond low baseline would lower this pair.",
+          "prior": 1
+        },
+        {
+          "edition": 34,
+          "status": "Stable",
+          "rank": 1,
+          "tier": "A",
+          "impact": "The only A pair with joint central evidence. Requiring transfer beyond low starting status removes this anchor.",
+          "prior": 1
+        }
+      ]
+    },
+    {
+      "id": "nac-sfn",
+      "components": [
+        "N-acetylcysteine (NAC)",
+        "Sulforaphane"
+      ],
+      "base_rank": 1,
+      "rank": 3,
+      "tier": "B",
+      "delivery": "Indirect CNS",
+      "reason": "The staged injected rat study bypassed oral absorption. A human GSH signal leaves sparse parent SFN in CSF unresolved. SFN-NAC can arise from endogenous conjugation.",
+      "test": "Compare staged and concurrent exposure against both singles. Measure free SFN, neuronal GSH synthesis and glutamate recovery.",
+      "mechanism_band": 0,
+      "delivery_penalty": 1,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 3,
+      "previous_tier": "B",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 31,
+          "status": "Strengthened",
+          "rank": 4,
+          "tier": "B",
+          "impact": "Priority stays in B. Staged parenteral evidence and sparse CSF parent detection do not establish oral co-exposure.",
+          "prior": 4
+        },
+        {
+          "edition": 34,
+          "status": "Stable",
+          "rank": 4,
+          "tier": "B",
+          "impact": "B remains appropriate. A conjugate cannot certify exposure to two parents.",
+          "prior": 4
+        },
+        {
+          "edition": 39,
+          "status": "Stable",
+          "rank": 3,
+          "tier": "B",
+          "impact": "A new pharmacodynamic question leaves parent SFN exposure unresolved.",
+          "prior": 3
+        }
+      ]
+    },
+    {
+      "id": "b2-ubiquinol",
+      "components": [
+        "Riboflavin (B2)",
+        "Ubiquinol"
+      ],
+      "base_rank": 3,
+      "rank": 3,
+      "tier": "B",
+      "delivery": "Indirect CNS",
+      "reason": "Adult B2 blood PK and CSF total CoQ after ubiquinol were assessed separately. Active flavin supply and local reduced CoQ remain unresolved.",
+      "test": "Compare new FMN and FAD formation and membrane CoQ redox recovery against both singles at equal work.",
+      "mechanism_band": 0,
+      "delivery_penalty": 1,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 3,
+      "previous_tier": "B",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 32,
+          "status": "Weakened",
+          "rank": 4,
+          "tier": "B",
+          "impact": "Remains B. Neither blood riboflavin nor total CSF CoQ resolves the active membrane pools.",
+          "prior": 4
+        }
+      ]
+    },
+    {
+      "id": "creatine-coq",
+      "components": [
+        "Creatine",
+        "Coenzyme Q10 (CoQ10)"
+      ],
+      "base_rank": 6,
+      "rank": 3,
+      "tier": "B",
+      "delivery": "Indirect CNS",
+      "reason": "Brain creatine loading is plausible. CoQ formulation and membrane uptake remain uncertain.",
+      "test": "Test the actual CoQ formulation and compare post-load recovery with each single.",
+      "mechanism_band": 0,
+      "delivery_penalty": 1,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 3,
+      "previous_tier": "B",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nac-probenecid",
+      "components": [
+        "N-acetylcysteine (NAC)",
+        "Probenecid"
+      ],
+      "base_rank": 6,
+      "rank": 3,
+      "tier": "B",
+      "delivery": "Joint CSF",
+      "reason": "Both were measured after gastric delivery in severe pediatric trauma. Disease state, transporter interactions and absence of an NAC-only arm limit transfer.",
+      "test": "Compare NAC alone against the combination for neuronal supply and glial retention at matched systemic exposure.",
+      "mechanism_band": 0,
+      "delivery_penalty": 1,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 3,
+      "previous_tier": "B",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nac-creatine",
+      "components": [
+        "N-acetylcysteine (NAC)",
+        "Creatine"
+      ],
+      "base_rank": 13,
+      "rank": 3,
+      "tier": "B",
+      "delivery": "Separate CNS",
+      "reason": "Human CSF NAC and brain creatine were measured separately. Neonatal IV NAC raised tissue GSH after injury. Pediatric PCr results leave joint loading and incremental benefit uncertain.",
+      "test": "Check whether either single restores both pools. Require additional late inhibitory output per arriving spike at matched work with new GSH, verified PCr loading and preserved glutamate clearance.",
+      "mechanism_band": 1,
+      "delivery_penalty": 0,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 3,
+      "previous_tier": "B",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 27,
+          "status": "Strengthened",
+          "rank": 1,
+          "tier": "A",
+          "impact": "Moves into A through scientific priority alone. Human CNS observations remain separate. No improvement in exposure evidence.",
+          "prior": 3
+        },
+        {
+          "edition": 34,
+          "status": "Stable",
+          "rank": 1,
+          "tier": "A",
+          "impact": "A is conditional on separate central evidence. Requiring joint exposure would move this pair down. No new PK gain.",
+          "prior": 1
+        },
+        {
+          "edition": 35,
+          "status": "Weakened",
+          "rank": 3,
+          "tier": "B",
+          "impact": "A to B solely through the mechanism band. Separate central observations remain unchanged as an evidence category.",
+          "prior": 1
+        },
+        {
+          "edition": 37,
+          "status": "Unresolved",
+          "rank": 3,
+          "tier": "B",
+          "impact": "No exposure upgrade from enzyme protection in isolated tissue.",
+          "prior": 3
+        }
+      ]
+    },
+    {
+      "id": "bhb-creatine",
+      "components": [
+        "D-beta-hydroxybutyrate (D-BHB)",
+        "Creatine"
+      ],
+      "delivery": "Separate CNS",
+      "reason": "The specified oral monoester and creatine each have human brain measurements in separate studies. Acute BHB failed to spare PCr in stimulated slices. Joint loading and refill remain unverified.",
+      "test": "Match glucose, pH, co-product exposure and spike work. Verify labelled ketone use and PCr loading, then compare absolute PCr gain, fractional half-refill at matched depletion and next-train output against both singles.",
+      "base_rank": 13,
+      "tier": "B",
+      "mechanism_band": 1,
+      "delivery_penalty": 0,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 3,
+      "previous_tier": "B",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "rank": 3,
+      "delivery_history": [
+        {
+          "edition": 30,
+          "status": "New",
+          "rank": 4,
+          "tier": "B",
+          "impact": "Separate human brain measurements allow B. The energy comparison still needs direct target exposure and control of the co-product.",
+          "prior": null
+        }
+      ]
+    },
+    {
+      "id": "nam-pyruvate",
+      "components": [
+        "Nicotinamide (NAM)",
+        "Pyruvate"
+      ],
+      "base_rank": 1,
+      "rank": 9,
+      "tier": "C",
+      "delivery": "Uncertain input",
+      "reason": "Retinal combination results preserve biological interest. The oral sodium pyruvate blood increment remains unresolved even where NAM reaches CSF.",
+      "test": "Establish circulating and neuronal pyruvate use and new NAD before comparing late function against the better single.",
+      "mechanism_band": 0,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 9,
+      "previous_tier": "C",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 34,
+          "status": "Stable",
+          "rank": 9,
+          "tier": "C",
+          "impact": "The systemic pyruvate increment remains uncertain. The NAD mechanism alone cannot clear this barrier.",
+          "prior": 9
+        }
+      ]
+    },
+    {
+      "id": "creatine-pyruvate",
+      "components": [
+        "Creatine",
+        "Pyruvate"
+      ],
+      "base_rank": 3,
+      "rank": 9,
+      "tier": "C",
+      "delivery": "Uncertain input",
+      "reason": "Creatine may load despite inadequate oral delivery of the second fuel.",
+      "test": "Distinguish starting reserve from fractional refill at matched work and verified pyruvate uptake.",
+      "mechanism_band": 0,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 9,
+      "previous_tier": "C",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 25,
+          "status": "Stable",
+          "rank": 8,
+          "tier": "C",
+          "impact": "Short human brain PCr data limit the preload assumption. Pyruvate delivery still controls the tier.",
+          "prior": 8
+        },
+        {
+          "edition": 36,
+          "status": "Stable",
+          "rank": 9,
+          "tier": "C",
+          "impact": "Pyruvate input remains the main route limitation. The isoform check does not alter it.",
+          "prior": 9
+        }
+      ]
+    },
+    {
+      "id": "pyruvate-nac",
+      "components": [
+        "Pyruvate",
+        "N-acetylcysteine (NAC)"
+      ],
+      "base_rank": 3,
+      "rank": 9,
+      "tier": "C",
+      "delivery": "Uncertain input",
+      "reason": "NAC reaches CSF in other settings. Pyruvate delivery and noncellular peroxide scavenging complicate attribution.",
+      "test": "Trace pyruvate carbon and new GSH while controlling extracellular peroxide chemistry.",
+      "mechanism_band": 0,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 9,
+      "previous_tier": "C",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 38,
+          "status": "Stable",
+          "rank": 9,
+          "tier": "C",
+          "impact": "No human route evidence added by the storage disease comparison.",
+          "prior": 9
+        }
+      ]
+    },
+    {
+      "id": "nr-creatine",
+      "components": [
+        "Nicotinamide riboside (NR)",
+        "Creatine"
+      ],
+      "base_rank": 13,
+      "rank": 9,
+      "tier": "C",
+      "delivery": "Indirect CNS",
+      "reason": "Adult brain NAD and creatine changes were measured separately. The active NAD precursor in axons remains uncertain.",
+      "test": "Compare NR with NAM at matched creatine loading and verify distal NAD recovery.",
+      "mechanism_band": 1,
+      "delivery_penalty": 1,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 9,
+      "previous_tier": "C",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "alcar-creatine",
+      "components": [
+        "Acetyl-L-carnitine (ALCAR)",
+        "Creatine"
+      ],
+      "base_rank": 13,
+      "rank": 9,
+      "tier": "C",
+      "delivery": "Indirect CNS",
+      "reason": "Historical CSF evidence combines two routes. Oral acetyl delivery and its oxidative fraction remain uncertain.",
+      "test": "Require acetyl carbon in neuronal oxidative metabolism plus PCr recovery beyond creatine alone.",
+      "mechanism_band": 1,
+      "delivery_penalty": 1,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 9,
+      "previous_tier": "C",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nam-nac",
+      "components": [
+        "Nicotinamide (NAM)",
+        "N-acetylcysteine (NAC)"
+      ],
+      "base_rank": 23,
+      "rank": 9,
+      "tier": "C",
+      "delivery": "Separate CNS",
+      "reason": "Adult CSF evidence exists for both separately. The combination rationale relies on a peripheral injury model.",
+      "test": "Require independently limited neuronal NAD and GSH and incremental functional recovery.",
+      "mechanism_band": 2,
+      "delivery_penalty": 0,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 9,
+      "previous_tier": "C",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "b2-naca",
+      "components": [
+        "Riboflavin (B2)",
+        "N-acetylcysteine amide (NACA)"
+      ],
+      "base_rank": 6,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Restricted",
+      "reason": "Mouse exposure cannot establish pediatric delivery of the investigational amide. A transporter deficiency model is a distinct setting.",
+      "test": "Distinguish NACA from NAC and verify benefit beyond B2 alone.",
+      "mechanism_band": 0,
+      "delivery_penalty": 3,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "omaveloxolone-aebsf",
+      "components": [
+        "Omaveloxolone (RTA 408)",
+        "AEBSF"
+      ],
+      "base_rank": 6,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Probe",
+      "reason": "Oral omaveloxolone cannot compensate for absent human neural exposure evidence for reactive AEBSF.",
+      "test": "Require a selective partner with human delivery evidence and preservation of normal function.",
+      "mechanism_band": 0,
+      "delivery_penalty": 3,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "pyruvate-dca",
+      "components": [
+        "Pyruvate",
+        "Dichloroacetate (DCA)"
+      ],
+      "base_rank": 6,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Restricted",
+      "reason": "The US product is indicated in primary PDCD. Oral pyruvate input remains uncertain and the DCA risk profile needs separate justification.",
+      "test": "Verify reversible PDH inhibition and neuronal substrate delivery before extrapolating.",
+      "mechanism_band": 0,
+      "delivery_penalty": 3,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nr-pyruvate",
+      "components": [
+        "Nicotinamide riboside (NR)",
+        "Pyruvate"
+      ],
+      "base_rank": 13,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Uncertain input",
+      "reason": "The brain NAD signal after NR does not establish a pyruvate increment or the identity of the usable precursor.",
+      "test": "Compare with NAM plus pyruvate after confirming uptake of both fuels.",
+      "mechanism_band": 1,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "pyruvate-sfn",
+      "components": [
+        "Pyruvate",
+        "Sulforaphane"
+      ],
+      "base_rank": 13,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Uncertain input",
+      "reason": "A transient pyruvate increment and delayed NRF2 response may not overlap usefully. CSF SFN was sparse.",
+      "test": "Demonstrate the two effects in sequence with matched evoked work.",
+      "mechanism_band": 1,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "thiamine-pyruvate",
+      "components": [
+        "Thiamine (B1)",
+        "Pyruvate"
+      ],
+      "base_rank": 13,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Uncertain input",
+      "reason": "Oral thiamine exposure does not establish mitochondrial ThDP or delivery of the second substrate.",
+      "test": "Test intact ThDP activation and pyruvate oxidation separately.",
+      "mechanism_band": 1,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nam-pyruvate-coq",
+      "components": [
+        "Nicotinamide (NAM)",
+        "Pyruvate",
+        "Coenzyme Q10 (CoQ10)"
+      ],
+      "base_rank": 20,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Uncertain input",
+      "reason": "Both oral pyruvate input and membrane delivery of the specific CoQ formulation are uncertain.",
+      "test": "Require a residual membrane defect after the energy pair and compare all omissions.",
+      "mechanism_band": 2,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "b2-ubiquinol-creatine",
+      "components": [
+        "Riboflavin (B2)",
+        "Ubiquinol",
+        "Creatine"
+      ],
+      "base_rank": 20,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Indirect CNS",
+      "reason": "Three separate exposure observations leave B2 conversion and local membrane reduction unresolved.",
+      "test": "Verify both redox and storage limits, then compare all two-component omissions.",
+      "mechanism_band": 2,
+      "delivery_penalty": 1,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "creatine-pyruvate-nac",
+      "components": [
+        "Creatine",
+        "Pyruvate",
+        "N-acetylcysteine (NAC)"
+      ],
+      "base_rank": 20,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Uncertain input",
+      "reason": "Separate NAC and creatine delivery cannot establish extra oral pyruvate or a three-way gain.",
+      "test": "Test each omission for repeated function and extracellular glutamate.",
+      "mechanism_band": 2,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "lactate-pyruvate",
+      "components": [
+        "L-lactate",
+        "Pyruvate"
+      ],
+      "base_rank": 23,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Uncertain input",
+      "reason": "Both oral fuel increments are uncertain. Bath exposure bypasses delivery and the fuels share transport.",
+      "test": "Verify separate carbon fluxes under fixed glucose and preserved output.",
+      "mechanism_band": 2,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 28,
+          "status": "Weakened",
+          "rank": 14,
+          "tier": "D",
+          "impact": "Lower mechanism band compounds the route limitation. The two substrates still share entry constraints.",
+          "prior": 14
+        },
+        {
+          "edition": 34,
+          "status": "Weakened",
+          "rank": 15,
+          "tier": "D",
+          "impact": "Reaffirm the earlier change without a second penalty. Shared entry remains unresolved.",
+          "prior": 15
+        }
+      ]
+    },
+    {
+      "id": "pyruvate-ag1",
+      "components": [
+        "Pyruvate",
+        "AG1"
+      ],
+      "base_rank": 23,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Probe",
+      "reason": "Local G6PD activity is an insufficient delivery bridge and pyruvate availability remains uncertain.",
+      "test": "Test entry and downstream processing separately at verified brain exposure.",
+      "mechanism_band": 2,
+      "delivery_penalty": 3,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nam-my9b",
+      "components": [
+        "Nicotinamide (NAM)",
+        "MY-9B"
+      ],
+      "base_rank": 23,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Probe",
+      "reason": "Cultured neuron activity leaves MY-9B brain exposure unresolved. NAM delivery alone cannot support the pair.",
+      "test": "Verify distal SARM1 activity and restored transmission in addition to structural preservation.",
+      "mechanism_band": 2,
+      "delivery_penalty": 3,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "pyruvate-az67",
+      "components": [
+        "Pyruvate",
+        "AZ67"
+      ],
+      "base_rank": 23,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Probe",
+      "reason": "Ischemic mouse activity leaves the oral human route and terminal energy cost unresolved.",
+      "test": "Verify flux diversion without losing terminal ATP or late responses.",
+      "mechanism_band": 2,
+      "delivery_penalty": 3,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "pyruvate-s1qel",
+      "components": [
+        "Pyruvate",
+        "S1QEL2.1"
+      ],
+      "base_rank": 23,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Probe",
+      "reason": "S1QEL2.1 lacks an established human mitochondrial exposure bridge.",
+      "test": "Distinguish site-specific suppression from direct extracellular peroxide consumption.",
+      "mechanism_band": 2,
+      "delivery_penalty": 3,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "creatine-lactate",
+      "components": [
+        "Creatine",
+        "L-lactate"
+      ],
+      "base_rank": 23,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Uncertain input",
+      "reason": "Brain creatine loading does not resolve oral lactate input or preservation of inhibition.",
+      "test": "Verify usable L-lactate and inhibitory charge at fixed glucose and workload.",
+      "mechanism_band": 2,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "ag1-gsk2795039",
+      "components": [
+        "AG1",
+        "GSK2795039"
+      ],
+      "base_rank": 23,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Probe",
+      "reason": "Two research tools with different routes. Rodent total GSK brain ratios do not establish joint human exposure.",
+      "test": "Require simultaneous target activity without loss of normal NOX2-dependent function.",
+      "mechanism_band": 2,
+      "delivery_penalty": 3,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "tic-nac",
+      "components": [
+        "Trimethyl isocitrate (TIC)",
+        "N-acetylcysteine (NAC)"
+      ],
+      "base_rank": 23,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Probe",
+      "reason": "NAC reaches CSF but the ester lacks a verified systemic route to the intended compartment.",
+      "test": "Trace intact ester, release of substrate and NADPH recovery separately.",
+      "mechanism_band": 2,
+      "delivery_penalty": 3,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "creatine-lactate-pyruvate",
+      "components": [
+        "Creatine",
+        "L-lactate",
+        "Pyruvate"
+      ],
+      "base_rank": 32,
+      "rank": 15,
+      "tier": "D",
+      "delivery": "Uncertain input",
+      "reason": "Two fuels have uncertain oral increments and shared uptake. Added creatine cannot settle which was used.",
+      "test": "Resolve both fuel inputs and compare all simpler pairs before assigning benefit.",
+      "mechanism_band": 2,
+      "delivery_penalty": 2,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": 15,
+      "previous_tier": "D",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "b2-ascorbate",
+      "components": [
+        "Riboflavin (B2)",
+        "Ascorbic acid"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Indirect CNS",
+      "reason": "Vitamin availability leaves the unfavorable external comparison unresolved.",
+      "test": "Require an advantage over B2 alone in a matched neural model.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "b2-coq",
+      "components": [
+        "Riboflavin (B2)",
+        "Coenzyme Q10 (CoQ10)"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Indirect CNS",
+      "reason": "Original external comparison was unfavorable and CoQ formulation is unresolved.",
+      "test": "Specify the formulation and demonstrate an increment over B2 alone.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "b2-idebenone",
+      "components": [
+        "Riboflavin (B2)",
+        "Idebenone"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Restricted",
+      "reason": "Product-specific absorption is documented but the external pair comparison was unfavorable.",
+      "test": "Verify intracellular reduction and an advantage over each single.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "b2-vatiquinone",
+      "components": [
+        "Riboflavin (B2)",
+        "Vatiquinone (EPI-743)"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Restricted",
+      "reason": "Investigational drug exposure and an inconsistent external result leave no basis for release.",
+      "test": "Require relevant target exposure and consistent benefit over each single.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nac-ceftriaxone",
+      "components": [
+        "N-acetylcysteine (NAC)",
+        "Ceftriaxone"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Restricted",
+      "reason": "IV CSF access cannot justify antibiotic exposure without a defined clearance defect.",
+      "test": "Verify impaired removal independently of release and preserve normal output.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "thiamine-biotin",
+      "components": [
+        "Thiamine (B1)",
+        "Biotin (B7)"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Indirect CNS",
+      "reason": "Both oral inputs have human precedent. No matching WOREE cofactor defect was established.",
+      "test": "Test whether biotin adds to thiamine after confirming deficiency.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nadph-nac",
+      "components": [
+        "NADPH",
+        "N-acetylcysteine (NAC)"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Probe",
+      "reason": "Rat retinal data leave intact NADPH delivery to neuronal cytosol unresolved.",
+      "test": "Separate extracellular effects from intracellular uptake and newly reduced GSH.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nam-sfn",
+      "components": [
+        "Nicotinamide (NAM)",
+        "Sulforaphane"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Indirect CNS",
+      "reason": "NAM in CSF and sparse SFN detection cannot establish complementary neural effects.",
+      "test": "Retain as a control testing whether pyruvate adds anything.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "nam-pyruvate-sfn",
+      "components": [
+        "Nicotinamide (NAM)",
+        "Pyruvate",
+        "Sulforaphane"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Uncertain input",
+      "reason": "Two input uncertainties and no evidence that the third component resolves a residual failure.",
+      "test": "Test the residual defect after the energy pair and all component omissions.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "pyruvate-nb4746",
+      "components": [
+        "Pyruvate",
+        "NB-4746"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Restricted",
+      "reason": "Sponsor-reported CSF exposure lacks a time course and distal target coverage. Oral pyruvate remains uncertain.",
+      "test": "Verify SARM1-dependent loss after partial correction and preserved conduction as exposure declines.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties."
+    },
+    {
+      "id": "aut00206-pyruvate",
+      "components": [
+        "AUT00206",
+        "Pyruvate"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Restricted",
+      "reason": "Adult AUT00206 plasma and challenge data leave neuronal target coverage open. Pyruvate delivery is an additional uncertainty.",
+      "test": "Require improved firing but persistent terminal ATP loss and then an incremental late inhibitory response.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 29,
+          "status": "Unresolved",
+          "rank": null,
+          "tier": "H",
+          "impact": "Hold persists regardless of route. No evidence that this is the intervention reported by Baylor.",
+          "prior": null
+        }
+      ]
+    },
+    {
+      "id": "aut00206-creatine",
+      "components": [
+        "AUT00206",
+        "Creatine"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Restricted",
+      "reason": "Human brain creatine loading gives a stronger delivery anchor than an acute oral fuel assumption. AUT00206 engagement and reserve failure remain unresolved.",
+      "test": "First show a loading-responsive PCr deficit after firing improves. Compare late inhibitory charge with both singles.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 29,
+          "status": "Unresolved",
+          "rank": null,
+          "tier": "H",
+          "impact": "Hold persists regardless of route. No evidence that this is the intervention reported by Baylor.",
+          "prior": null
+        }
+      ]
+    },
+    {
+      "id": "aut00206-pyruvate-creatine",
+      "components": [
+        "AUT00206",
+        "Pyruvate",
+        "Creatine"
+      ],
+      "base_rank": null,
+      "rank": null,
+      "tier": "H",
+      "delivery": "Restricted",
+      "reason": "Investigational access, unconfirmed pyruvate input and different loading times make an extra component premature.",
+      "test": "Require residual refill failure after verified creatine loading and compare all three pairs at matched spike work.",
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 29,
+          "status": "Unresolved",
+          "rank": null,
+          "tier": "H",
+          "impact": "Hold persists regardless of route. No evidence that this is the intervention reported by Baylor.",
+          "prior": null
+        }
+      ]
+    },
+    {
+      "id": "perampanel-ubiquinol",
+      "components": [
+        "Perampanel",
+        "Ubiquinol"
+      ],
+      "delivery": "Separate CNS",
+      "rank": null,
+      "tier": "H",
+      "reason": "Perampanel in surgical brain tissue and total CSF CoQ after ubiquinol are separate findings. The ischemia model omitted ubiquinol and used an inhibitor with uncertain rat specificity. No joint PK or functional increment verified.",
+      "test": "Verify free perampanel, reduced membrane CoQ and species-valid FSP1 dependence. Compare both singles and the pair for lipid injury and late function at matched evoked work and comparable AMPA blockade where applicable.",
+      "base_rank": null,
+      "mechanism_band": null,
+      "delivery_penalty": null,
+      "mechanism_change": "Carried forward",
+      "previous_delivery_rank": null,
+      "previous_tier": "H",
+      "impact": "Outside the targeted comparison. Recomputed with the current ties.",
+      "delivery_history": [
+        {
+          "edition": 32,
+          "status": "New",
+          "rank": null,
+          "tier": "H",
+          "impact": "Separate human central observations cannot override the missing combination evidence and unresolved mechanism.",
+          "prior": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,18 @@
-# Delivery-adjusted research priorities | Reviews 25–34
+# Delivery-adjusted research priorities | Reviews 35–44
 
 ## Current decision
+
+The [current order](2026-12-26.44.json) includes the 49 comparisons in the [mechanism review](../2026-12-26.44.json). The [decision history](../axonal_reserve_20261225/bridge_decisions.tsv) shows each targeted change. Galeno reviewed the new compounds, combinations and clinical exposure context. The same rule recomputes all ranks after each decision. A change to a component assessment applies to every row using it. Ties can change a position without changing the level of support.
+
+- NAC plus creatine moved from A to B in review 35. The reason is weaker evidence for a shared defect in the same animal. The exposure category remains Separate CNS. Improvement in neonatal GSH after IV NAC and separate creatine measurements do not establish joint exposure. See [review 43](../axonal_reserve_20261225/recovery43.md).
+- A contains nicotinamide plus creatine and C plus E. Requiring joint central measurements removes the first. Requiring evidence outside a low baseline also removes the second. The first tier is a relative ordering of laboratory questions.
+- Sulforaphane plus creatine enters D. The triple with NAC and the investigational OV350 pair are on hold for separate reasons in the [decision review](../axonal_reserve_20261225/recovery44.md). New information about a route does not erase the need to identify the limiting process.
+- Effective exposure, administration feasibility, safety and clinical benefit remain unestablished in WOREE. No administration recommendation is made.
+
+## Historical reference · Reviews 25–34
+
+
+### Decision at review 34
 
 The [current order](2026-12-26.34.json) covers all 46 combinations in the [mechanism review](../2026-12-26.34.json). See the [round decisions](../axonal_reserve_20261225/reserve_decisions.tsv) for changes. Galeno checked the added components, proposals and revised exposure evidence. LEGEND applied the same delivery rule to each new mechanism order. Only changes in band affect the delivery tier. Ties can move the displayed number with no new evidence.
 

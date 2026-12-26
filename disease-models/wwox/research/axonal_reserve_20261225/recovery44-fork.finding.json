@@ -1,0 +1,31 @@
+{
+  "id": "recovery44-fork",
+  "classification": "HYPOTHESIS",
+  "reading_depth": "dataset_only",
+  "source": "recovery44.md",
+  "topics": [
+    "GPX1",
+    "GSR",
+    "SLC7A11",
+    "Glutathione"
+  ],
+  "related": [
+    "finding:recovery39-state",
+    "finding:recovery39-selection",
+    "finding:recovery38-site",
+    "finding:recovery31-steps"
+  ],
+  "context": "Research review 44. Can we choose between a precursor, an inducer and a reserve intervention without mistaking reduced neural work for recovery?",
+  "endpoint": "A bottleneck after synthesis",
+  "finding": "When first recruitment is preserved, compare new GSH with clearance of a matched peroxide load. Persistently slow peroxide removal despite restored GSH redirects the question toward its use or local distribution.",
+  "limits": "The public screen provides no direct evidence of peroxide disposal, GPX activity or treatment response.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.44",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "1aa8ecf37650f4150b24adccfeda9aa161622f5d",
+  "line": 9
+}

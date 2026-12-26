@@ -1,0 +1,28 @@
+{
+  "id": "recovery36-measure",
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "source": "recovery36.md",
+  "topics": [
+    "GCLC",
+    "CKMT1",
+    "PVALB"
+  ],
+  "related": [
+    "finding:recovery36-geometry",
+    "finding:recovery35-nuclei"
+  ],
+  "context": "Research review 36. How often does an equally isolated pattern appear when every other perturbation is allowed to define its own thresholds?",
+  "endpoint": "Metric dependence",
+  "finding": "Using pooled counts, 13 other targets were at least as isolated on the pair. With detection, 427 were. The corresponding counts of targets as low as Wwox were one and 95.",
+  "limits": "The measures weight RNA abundance and detection differently. None directly measures reserve.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.36",
+  "evidence_sets": [
+    "shi-2026-whole-brain-perturb"
+  ],
+  "show_limits": true,
+  "pmid": "42039528",
+  "source_blob": "4dbcd268a2721ec57ae066ed39d72491ed1e046c",
+  "line": 9
+}

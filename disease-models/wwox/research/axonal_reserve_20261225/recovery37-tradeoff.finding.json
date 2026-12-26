@@ -1,0 +1,29 @@
+{
+  "id": "recovery37-tradeoff",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery37.md",
+  "topics": [
+    "Creatine",
+    "CKB",
+    "CKMT1",
+    "Seizures"
+  ],
+  "related": [
+    "finding:recovery37-pump",
+    "finding:recovery29-sign"
+  ],
+  "context": "Research review 37. Can a redox intervention restore CK after load, and can the assay itself conceal that effect?",
+  "endpoint": "More CK activity need not suppress network events",
+  "finding": "Combined brain and mitochondrial CK deficiency strongly attenuated PTZ-induced seizures in mice.",
+  "limits": "Developmental loss differs from acute modulation. Seizure resistance does not establish useful circuit output.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.37",
+  "evidence_sets": [
+    "pmid-19624717"
+  ],
+  "show_limits": true,
+  "pmid": "19624717",
+  "source_blob": "6ce9253c46072c0457fc7ccb032ad097e917b1ee",
+  "line": 13
+}

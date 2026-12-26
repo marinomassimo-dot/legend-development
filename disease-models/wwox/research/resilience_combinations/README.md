@@ -234,3 +234,63 @@ C plus E has the most direct joint central measurement among the first delivery 
 [Which recovery comparison survives the counterchecks?](../axonal_reserve_20261225/recovery34.md) · [Mechanism](2026-12-26.34.json) · [Delivery](delivery/2026-12-26.34.json)
 
 Start the six-condition comparison only after confirming loading and a late deficit. If first recruitment or chloride fails first, resolve that before assigning an energy mechanism. Keep NAC plus sulforaphane and NAM plus pyruvate first for the distinct questions of inducible synthesis and salvage. Under a strict requirement for joint central exposure outside low baseline states, none of the A comparisons survives. The two rankings answer different research questions.
+
+## 26 December · Review 35
+
+[Two lower averages do not establish a shared deficit](../axonal_reserve_20261225/recovery35.md) · [Mechanism](2026-12-26.35.json) · [Delivery](delivery/2026-12-26.35.json)
+
+Reverse the review 27 promotion. Two weaker population means still merit investigation. They do not yet justify assuming the same cells require both agents.
+
+## 26 December · Review 36
+
+[Calibrating an apparently unique intersection](../axonal_reserve_20261225/recovery36.md) · [Mechanism](2026-12-26.36.json) · [Delivery](delivery/2026-12-26.36.json)
+
+A rare intersection makes a good question. Its specificity depends strongly on the readout. Preserve a fuel comparator and avoid upgrading a pair on a zero-neighbour result.
+
+## 26 December · Review 37
+
+[Preventing CK injury versus restarting damaged CK](../axonal_reserve_20261225/recovery37.md) · [Mechanism](2026-12-26.37.json) · [Delivery](delivery/2026-12-26.37.json)
+
+The strongest positive result supports prevention. Post-load rescue remains conditional. Reject CK sufficiency if ionic recovery or useful inhibition remains impaired despite restored enzyme activity.
+
+## 26 December · Review 38
+
+[Where would glutathione have to recover?](../axonal_reserve_20261225/recovery38.md) · [Mechanism](2026-12-26.38.json) · [Delivery](delivery/2026-12-26.38.json)
+
+Measure the matrix for oxidative metabolism and the intermembrane or cytosolic redox environment for CK. Retire a mandatory SLC25A39-to-CK explanation.
+
+## 26 December · Review 39
+
+[What if peroxide disposal limits the benefit of new GSH?](../axonal_reserve_20261225/recovery39.md) · [Mechanism](2026-12-26.39.json) · [Delivery](delivery/2026-12-26.39.json)
+
+Prioritize a GPX activity measurement before invoking another compound. Separate limited substrate from reduced utilization and from a shift in which cells survive.
+
+## 26 December · Review 40
+
+[The recipient may be the energy-sensitive cell](../axonal_reserve_20261225/recovery40.md) · [Mechanism](2026-12-26.40.json) · [Delivery](delivery/2026-12-26.40.json)
+
+Assess both sides of the synapse. Better presynaptic energy can coexist with poor recipient inhibition. A physical interaction alone does not justify adding a chloride modulator.
+
+## 26 December · Review 41
+
+[A shift in reversal does not settle inhibitory function](../axonal_reserve_20261225/recovery41.md) · [Mechanism](2026-12-26.41.json) · [Delivery](delivery/2026-12-26.41.json)
+
+Keep OV350 as a mechanistic probe. Add the combination only to the held list. If the functional deficit persists with chloride corrected and energy adequate, investigate synaptic number, receptor function and recruitment.
+
+## 26 December · Review 42
+
+[When would induction complement a creatine preload?](../axonal_reserve_20261225/recovery42.md) · [Mechanism](2026-12-26.42.json) · [Delivery](delivery/2026-12-26.42.json)
+
+Retain a lower-priority alternative to the thiol precursor. Promote only after induction preserves CK at equal demand and a second deficit specifically benefits from creatine.
+
+## 26 December · Review 43
+
+[Does the third ingredient solve a remaining problem?](../axonal_reserve_20261225/recovery43.md) · [Mechanism](2026-12-26.43.json) · [Delivery](delivery/2026-12-26.43.json)
+
+The most economical next comparison still uses two active ingredients. The triple has a defined reason to reopen. If a pair restores both reserves and late output, stop there.
+
+## 26 December · Review 44
+
+[Which observation would change the first comparison?](../axonal_reserve_20261225/recovery44.md) · [Mechanism](2026-12-26.44.json) · [Delivery](delivery/2026-12-26.44.json)
+
+For impaired GSH synthesis use the four-condition comparison. For intact GSH with persistent peroxide stress, check enzyme activity and compartment first. For an isolated PCr deficit use measured loading and a post-load substrate. If inhibition fails independently of both, investigate the receiving cell. No group has established therapeutic exposure or benefit in WOREE.

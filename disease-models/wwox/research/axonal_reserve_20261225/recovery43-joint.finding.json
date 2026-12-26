@@ -1,0 +1,28 @@
+{
+  "id": "recovery43-joint",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery43.md",
+  "topics": [
+    "NAC",
+    "Sulforaphane",
+    "Creatine"
+  ],
+  "related": [
+    "finding:recovery31-staged",
+    "finding:recovery42-induction"
+  ],
+  "context": "Research review 43. What residual defect must survive the best pair before NAC, sulforaphane and creatine merit a joint comparison?",
+  "endpoint": "A sequence is part of the treatment contrast",
+  "finding": "In the replacement report, Figure 2A estimates from the earlier review were about 27.4 nmol/mg GSH with the joint schedule versus 21.5 with NAC and 18.1 with SFN. Neural cultures used prior SFN exposure.",
+  "limits": "Schedules and time points differ. This is not a matched synergy test. No creatine arm was present.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.43",
+  "evidence_sets": [
+    "pmid31145451-rat-acquired-epilepsy"
+  ],
+  "show_limits": true,
+  "pmid": "31145451",
+  "source_blob": "b19dc6103dcfa9ba5df5da28aab60ff525b11b45",
+  "line": 7
+}

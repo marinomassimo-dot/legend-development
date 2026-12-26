@@ -1,0 +1,27 @@
+{
+  "id": "recovery38-transport",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery38.md",
+  "topics": [
+    "SLC25A39",
+    "Glutathione",
+    "CKMT1"
+  ],
+  "related": [
+    "finding:recovery38-site"
+  ],
+  "context": "Research review 38. Does a change in mitochondrial matrix GSH identify the redox environment of mitochondrial CK?",
+  "endpoint": "Total and mitochondrial pools separate",
+  "finding": "In mammalian cells SLC25A39 loss reduced mitochondrial GSH five- to tenfold with no corresponding whole-cell GSH loss in Figure 2b.",
+  "limits": "This tests mitochondrial import, not CK access or neuronal recovery.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.38",
+  "evidence_sets": [
+    "pmid-34707288"
+  ],
+  "show_limits": true,
+  "pmid": "34707288",
+  "source_blob": "932e237c92ef15e7f5f0b6e6ba0941bc0a3baa41",
+  "line": 9
+}

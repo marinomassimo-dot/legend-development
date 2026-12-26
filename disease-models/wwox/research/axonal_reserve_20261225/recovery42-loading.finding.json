@@ -1,0 +1,27 @@
+{
+  "id": "recovery42-loading",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery42.md",
+  "topics": [
+    "Creatine",
+    "Phosphocreatine"
+  ],
+  "related": [
+    "finding:recovery25-pediatric",
+    "finding:recovery42-sfnpk"
+  ],
+  "context": "Research review 42. Can an inducible antioxidant response preserve reserve under repeated work, and do the human measurements test the relevant pools?",
+  "endpoint": "Relative PCr in a longer young cohort",
+  "finding": "After eight weeks the frontal PCr fraction changed by +4.6%, +4.1% and +9.1% in three active groups versus −0.7% on placebo. The comparison across groups gave p=0.69 in Table 2.",
+  "limits": "Relative phosphorus spectroscopy in young participants receiving concurrent treatment cannot establish absolute neuronal loading or refill in WOREE.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.42",
+  "evidence_sets": [
+    "pmid-26907087"
+  ],
+  "show_limits": true,
+  "pmid": "26907087",
+  "source_blob": "e636db1771909e2e0a645ba58b6ca40e8a820af3",
+  "line": 11
+}

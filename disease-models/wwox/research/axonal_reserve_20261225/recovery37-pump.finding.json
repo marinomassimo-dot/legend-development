@@ -1,0 +1,29 @@
+{
+  "id": "recovery37-pump",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery37.md",
+  "topics": [
+    "CKMT1",
+    "Creatine",
+    "Glutathione",
+    "Na/K ATPase"
+  ],
+  "related": [
+    "finding:recovery36-isoform",
+    "finding:recovery27-reversible"
+  ],
+  "context": "Research review 37. Can a redox intervention restore CK after load, and can the assay itself conceal that effect?",
+  "endpoint": "Mitochondrial protection can spare the wrong endpoint",
+  "finding": "Young rat cortical preparations exposed to 3-methylcrotonylglycine showed up to 65% mitochondrial CK inhibition versus about 20% total. GSH present during challenge prevented mitochondrial CK loss but did not protect synaptic Na/K-ATPase.",
+  "limits": "Figures 3–6 used different fractions and small groups. This does not test NAC, WWOX or recovery after the insult.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.37",
+  "evidence_sets": [
+    "pmid-21993987"
+  ],
+  "show_limits": true,
+  "pmid": "21993987",
+  "source_blob": "6ce9253c46072c0457fc7ccb032ad097e917b1ee",
+  "line": 7
+}

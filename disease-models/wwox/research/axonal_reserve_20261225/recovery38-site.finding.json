@@ -1,0 +1,28 @@
+{
+  "id": "recovery38-site",
+  "classification": "DATA",
+  "reading_depth": "abstract_only",
+  "source": "recovery38.md",
+  "topics": [
+    "CKMT1",
+    "Glutathione",
+    "Mitochondrial intermembrane space"
+  ],
+  "related": [
+    "finding:recovery37-pump",
+    "finding:recovery36-isoform"
+  ],
+  "context": "Research review 38. Does a change in mitochondrial matrix GSH identify the redox environment of mitochondrial CK?",
+  "endpoint": "CK geometry",
+  "finding": "Immunogold microscopy in brain mitochondria placed mitochondrial CK between boundary membranes and at the crista surface.",
+  "limits": "Matrix glutathione cannot serve as a direct measurement of the CK microenvironment.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.38",
+  "evidence_sets": [
+    "pmid-8043295"
+  ],
+  "show_limits": true,
+  "pmid": "8043295",
+  "source_blob": "932e237c92ef15e7f5f0b6e6ba0941bc0a3baa41",
+  "line": 7
+}

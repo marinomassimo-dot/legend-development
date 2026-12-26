@@ -1,0 +1,27 @@
+{
+  "id": "recovery42-sfnpk",
+  "classification": "DATA",
+  "reading_depth": "queried_not_full_read",
+  "source": "recovery42.md",
+  "topics": [
+    "Sulforaphane",
+    "NFE2L2"
+  ],
+  "related": [
+    "finding:recovery42-induction",
+    "finding:recovery31-access"
+  ],
+  "context": "Research review 42. Can an inducible antioxidant response preserve reserve under repeated work, and do the human measurements test the relevant pools?",
+  "endpoint": "The clinical assay tracked metabolites",
+  "finding": "In a paediatric trial of glucoraphanin with myrosinase, week 15 plasma dithiocarbamates were 0.329 versus 0.005 nmol/mL, 21 versus 24 participants, Table 5.",
+  "limits": "This endpoint does not establish free sulforaphane in brain or interchangeability with a stabilized formulation.",
+  "attribution": "LEGEND Strategy Lead",
+  "version": "2026-12-26.42",
+  "evidence_sets": [
+    "pmid-34034808"
+  ],
+  "show_limits": true,
+  "pmid": "34034808",
+  "source_blob": "e636db1771909e2e0a645ba58b6ca40e8a820af3",
+  "line": 9
+}
