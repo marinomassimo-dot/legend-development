@@ -17,7 +17,8 @@
     "finding:nadpath-nuclei",
     "finding:axon-reserve",
     "finding:axon-kinase",
-    "finding:axon-carrier"
+    "finding:axon-carrier",
+    "finding:axon-forkmosaic"
   ],
   "context": "Postnatal mouse guide screen, preprint and UCSC. Eight litters.",
   "endpoint": "Matched Wwox versus non-targeting weighted nuclear expression.",
@@ -29,5 +30,6 @@
     "shi-2026-whole-brain-perturb"
   ],
   "show_limits": true,
-  "pmid": "42039528"
+  "pmid": "42039528",
+  "portfolio": "RP-081"
 }

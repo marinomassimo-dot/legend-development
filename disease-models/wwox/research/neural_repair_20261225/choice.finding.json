@@ -19,7 +19,8 @@
     "finding:repair-xrcc1",
     "finding:repair-mecp2",
     "finding:repair-matrix",
-    "finding:repair-synapse"
+    "finding:repair-synapse",
+    "finding:coq-sirt3-test"
   ],
   "context": "Developing WWOX neural systems, proposed comparison.",
   "endpoint": "Repair preservation and energy recovery at equivalent initial burden.",
@@ -35,5 +36,6 @@
     "nad-nmda-21390294"
   ],
   "show_limits": true,
-  "pmid": "34268881"
+  "pmid": "34268881",
+  "portfolio": "RP-077"
 }

@@ -20,7 +20,8 @@
     "finding:axon-risk",
     "finding:axon-pair",
     "finding:axon-cost",
-    "finding:nadpath-decision"
+    "finding:nadpath-decision",
+    "finding:axon-forkglut"
   ],
   "context": "Conditional research comparison for developmental models.",
   "endpoint": "Separate reserve, recovery and excessive consumption.",
@@ -34,5 +35,6 @@
     "malonate-10727643"
   ],
   "show_limits": true,
-  "pmid": "33318177"
+  "pmid": "33318177",
+  "portfolio": "RP-077"
 }

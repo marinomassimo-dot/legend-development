@@ -15,7 +15,8 @@
   ],
   "related": [
     "finding:axon-forknac",
-    "finding:axon-forkag"
+    "finding:axon-forkag",
+    "finding:coq-gsh-test"
   ],
   "context": "EAAC1-deficient mice plus separate glutamate and seizure comparisons.",
   "endpoint": "Conditional rationale for testing an added cysteine source.",
@@ -28,5 +29,6 @@
     "xct-21490221"
   ],
   "show_limits": true,
-  "pmid": "26572666"
+  "pmid": "26572666",
+  "portfolio": "RP-077"
 }

@@ -21,7 +21,8 @@
     "gse158682-syn1-p17-cortex",
     "gse158681-syn1-p17-hippocampus",
     "gse156243-week15-cerebral-organoids",
-    "gse126075-hnpc-shwwox-cage"
+    "gse126075-hnpc-shwwox-cage",
+    "mtbls12344-wwox-fly-heads"
   ],
   "show_limits": true,
   "version": "2026-12-19.1"

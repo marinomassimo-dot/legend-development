@@ -1,0 +1,23 @@
+{
+  "id": "polyamine-qc-window",
+  "source": "ADV-752_result.md",
+  "source_blob": "be5597f4446b57a4156ec39a2628563aa9deb8e9",
+  "line": 41,
+  "portfolio": "RP-048",
+  "topics": [
+    "Polyamine metabolism"
+  ],
+  "related": [
+    "finding:wwox-polyamine-acetylation-drug-response-hypothesis"
+  ],
+  "classification": "DATA",
+  "reading_depth": "dataset_only",
+  "context": "MTBLS12344 fly head extracts, positive mode. Reconciled scan counts reported in the correction to ADV-752.",
+  "endpoint": "Pooled quality controls with an acetylspermidine candidate signal at a fixed ±15 s tolerance.",
+  "finding": "Allowing gaps between three scans gave 7/12 pools, requiring consecutive scans gave 3/12 and applying peak and blank criteria gave 0/12. Each of five reference channels passed in 12/12 pools.",
+  "limits": "The same pools under different criteria give no independent replications. Mass alone cannot resolve N1 and N8 isomers. This assay cannot establish presence, absence, genotype differences or drug response.",
+  "evidence_sets": [
+    "mtbls12344-wwox-fly-heads"
+  ],
+  "show_limits": true
+}
