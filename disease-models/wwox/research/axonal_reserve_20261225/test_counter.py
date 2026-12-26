@@ -50,7 +50,7 @@ with tempfile.TemporaryDirectory()as d:
     covered[g].update(x[1] for x in hit)
  with tempfile.TemporaryDirectory()as t:
   exe=t+'/counter'
-  subprocess.run(['c++','-std=c++17','-O2','expression_check.cpp','-lz','-o',exe],check=True)
+  subprocess.run(['c++','-std=c++17','-O2',str(Path(__file__).resolve().with_name('expression_check.cpp')),'-lz','-o',exe],check=True)
   result=subprocess.check_output([exe,d/'a.gz',d/'b.gz',d/'reads.gz'],text=True)
  for r in csv.DictReader(io.StringIO(result),delimiter='\t'):
   g=r['gene']
